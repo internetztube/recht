@@ -95,11 +95,11 @@ language_status: "official"
 (3) Die Verbindung von Werken verschiedener Art wie die eines Werkes der Tonkunst mit einem Sprachwerk oder einem Filmwerk begründet an sich keine Miturheberschaft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12024413","since":"1936-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40041607","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Vermutung der Urheberschaft.
-§ 12. (1) Wer auf den Vervielfältigungsstücken eines erschienenen Werkes oder auf einem Urstück eines Werkes der bildenden Künste in der üblichen Weise als Urheber bezeichnet wird, gilt bis zum Beweis des Gegenteils als Urheber (§ 10, Absatz 1) des Werkes, wenn die Bezeichnung in der Angabe seines wahren Namens oder eines von ihm bekanntermaßen gebrauchten Decknamens oder - bei Werken der bildenden Künste - in einem solchen Künstlerzeichen besteht.
-(2) Dasselbe gilt von dem, der bei einem öffentlichen Vortrag, einer öffentlichen Aufführung oder Vorführung oder bei einer Rundfunksendung des Werkes auf die im Absatz 1 angegebene Art als Urheber bezeichnet wird, wenn nicht die im Absatz 1 aufgestellte Vermutung der Urheberschaft für einen anderen spricht.
+**Vermutung der Urheberschaft.**
+§ 12. (1) Wer auf den Vervielfältigungsstücken eines erschienenen Werkes oder auf einem Urstück eines Werkes der bildenden Künste in der üblichen Weise als Urheber bezeichnet wird, gilt bis zum Beweis des Gegenteils als Urheber (§ 10, Absatz 1) des Werkes, wenn die Bezeichnung in der Angabe seines wahren Namens oder eines von ihm bekanntermaßen gebrauchten Decknamens oder bei Werken der bildenden Künste in einem solchen Künstlerzeichen besteht.
+(2) Dasselbe gilt von dem, der bei einem öffentlichen Vortrag, einer öffentlichen Aufführung oder Vorführung, bei einer Rundfunksendung oder öffentlichen Zurverfügungstellung des Werkes auf die im Absatz 1 angegebene Art als Urheber bezeichnet wird, wenn nicht die im Absatz 1 aufgestellte Vermutung der Urheberschaft für einen anderen spricht.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12024414","since":"1936-07-01"} -->
@@ -118,23 +118,23 @@ Vermutung der Urheberschaft.
 (3) Die öffentliche Mitteilung des Inhaltes eines Werkes der Literatur oder der Filmkunst ist dem Urheber vorbehalten, solange weder das Werk noch dessen wesentlicher Inhalt mit Einwilligung des Urhebers veröffentlicht ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12024416","since":"1936-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40041608","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Vervielfältigungsrecht.
-§ 15. (1) Der Urheber hat das ausschließliche Recht, das Werk - gleichviel in welchem Verfahren und in welcher Menge - zu vervielfältigen.
+**Vervielfältigungsrecht.**
+§ 15. (1) Der Urheber hat das ausschließliche Recht, das Werk gleichviel in welchem Verfahren, in welcher Menge und ob vorübergehend oder dauerhaft zu vervielfältigen.
 (2) Eine Vervielfältigung liegt namentlich auch in dem Festhalten des Vortrages oder der Aufführung eines Werkes auf Mitteln zur wiederholbaren Wiedergabe für Gesicht oder Gehör (Bild- oder Schallträger), wie zum Beispiel auf Filmstreifen oder Schallplatten.
 (3) Solchen Schallträgern stehen der wiederholbaren Wiedergabe von Werken dienende Mittel gleich, die ohne Schallaufnahme durch Lochen, Stanzen, Anordnen von Stiften oder auf ähnliche Art hergestellt werden (Drehorgeln, Spieldosen u. dgl.).
 (4) Bei Plänen und Entwürfen zu Werken der bildenden Künste umfaßt das Vervielfältigungsrecht auch das ausschließliche Recht, das Werk danach auszuführen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40012102","since":"2000-10-26","amended_by":"BGBl. I Nr. 110/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40041609","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Verbreitungsrecht.
+**Verbreitungsrecht.**
 § 16. (1) Der Urheber hat das ausschließliche Recht, Werkstücke zu verbreiten. Kraft dieses Rechtes dürfen Werkstücke ohne seine Einwilligung weder feilgehalten noch auf eine Art, die das Werk der Öffentlichkeit zugänglich macht, in Verkehr gebracht werden.
 (2) Solange ein Werk nicht veröffentlicht ist, umfaßt das Verbreitungsrecht auch das ausschließliche Recht, das Werk durch öffentliches Anschlagen, Auflegen, Aushängen, Ausstellen oder durch eine ähnliche Verwendung von Werkstücken der Öffentlichkeit zugänglich zu machen.
-(3) Dem Verbreitungsrecht unterliegen - vorbehaltlich des § 16a - Werkstücke nicht, die mit Einwilligung des Berechtigten durch Übertragung des Eigentums in Verkehr gebracht worden sind; ist aber die Einwilligung nur für ein bestimmtes Gebiet erteilt worden, so bleibt das Recht, die dort in Verkehr gebrachten Werkstücke außerhalb dieses Gebietes zu verbreiten, unberührt; diese Ausnahme gilt nicht für Werkstücke, die in einem Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft oder der Europäischen Freihandelsassoziation mit Einwilligung des Berechtigten in Verkehr gebracht worden sind.
+(3) Dem Verbreitungsrecht unterliegen vorbehaltlich des § 16a Werkstücke nicht, die mit Einwilligung des Berechtigten durch Übertragung des Eigentums in einem Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des Europäischen Wirtschaftsraums in Verkehr gebracht worden sind.
 (4) Dem an einem Werke der bildenden Künste bestehenden Verbreitungsrecht unterliegen Werkstücke nicht, die Zugehör einer unbeweglichen Sache sind.
-(5) Wo sich dieses Gesetz des Ausdrucks "ein Werk verbreiten" bedient, ist darunter nur die nach den Absätzen 1 bis 3 dem Urheber vorbehalten Verbreitung von Werkstücken zu verstehen.
+(5) Wo sich dieses Gesetz des Ausdrucks „ein Werk verbreiten“ bedient, ist darunter nur die nach den Absätzen 1 bis 3 dem Urheber vorbehalten Verbreitung von Werkstücken zu verstehen.
 
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR12036603","since":"1994-01-01","amended_by":"BGBl. Nr. 93/1993"} -->
@@ -176,12 +176,19 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (3) In den Fällen des Abs. 2 gilt das Betreiben der Erdfunkstation beziehungsweise die Auftragserteilung zur Eingabe im Sinn des Abs. 1 als Sendung im Sinn des § 17 Abs. 1.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12024419","since":"1936-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40041610","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Vortrags-, Aufführungs- und Vorführungsrecht.
-§ 18. (1) Der Urheber hat das ausschließliche Recht, ein Sprachwerk öffentlich vorzutragen oder aufzuführen, ein Werk der im § 2, Z. 2, bezeichneten Art, ein Werk der Tonkunst oder ein Filmwerk öffentlich aufzuführen und ein Werk der bildenden Künste durch optische Einrichtung öffentlich vorzuführen.
+**Vortrags-, Aufführungs- und Vorführungsrecht.**
+§ 18. (1) Der Urheber hat das ausschließliche Recht, ein Sprachwerk öffentlich vorzutragen oder aufzuführen, ein Werk der im § 2, Z 2, bezeichneten Art, ein Werk der Tonkunst oder ein Filmwerk öffentlich aufzuführen und ein Werk der bildenden Künste durch optische Einrichtung öffentlich vorzuführen.
 (2) Dabei macht es keinen Unterschied, ob der Vortrag oder die Aufführung unmittelbar oder mit Hilfe von Bild- oder Schallträgern vorgenommen wird.
-(3) Zu den öffentlichen Vorträgen, Aufführungen und Vorführungen gehört auch die Benutzung einer Rundfunksendung zu einer öffentlichen Wiedergabe des gesendeten Werkes durch Lautsprecher oder durch eine andere technische Einrichtung sowie die auf eine solche Art bewirkte öffentliche Wiedergabe von Vorträgen, Aufführungen oder Vorführungen eines Werkes außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfinden.
+(3) Zu den öffentlichen Vorträgen, Aufführungen und Vorführungen gehören auch die Benutzung einer Rundfunksendung oder öffentlichen Zurverfügungstellung eines Werkes zu einer öffentlichen Wiedergabe des gesendeten oder der Öffentlichkeit zur Verfügung gestellten Werkes durch Lautsprecher oder durch eine andere technische Einrichtung sowie die auf eine solche Art bewirkte öffentliche Wiedergabe von Vorträgen, Aufführungen oder Vorführungen eines Werkes außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfinden.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40041611","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**Zurverfügungstellungsrecht**
+§ 18a. (1) Der Urheber hat das ausschließliche Recht, das Werk der Öffentlichkeit drahtgebunden oder drahtlos in einer Weise zur Verfügung zu stellen, dass es Mitgliedern der Öffentlichkeit von Orten und zu Zeiten ihrer Wahl zugänglich ist.
+(2) Wenn sich dieses Gesetz des Ausdrucks „ein Werk der Öffentlichkeit zur Verfügung stellen“ oder „öffentliche Zurverfügungstellung eines Werkes“ bedient, ist darunter nur die dem Urheber nach Abs. 1 vorbehaltene Verwertung zu verstehen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12024420","since":"1936-07-01"} -->
@@ -223,10 +230,10 @@ Vortrags-, Aufführungs- und Vorführungsrecht.
 (4) Geht das Urheberrecht auf mehrere Personen über, so sind auf sie die für Miturheber (§ 11) geltenden Vorschriften entsprechend anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12024425","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
+<!-- {"label":"§ 24","id":"NOR40041612","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-5. Werknutzungsbewilligung und Werknutzungsrecht.
-§ 24. (1) Der Urheber kann anderen gestatten, das Werk auf einzelne oder alle nach den §§ 14 bis 18 dem Urheber vorbehaltenen Verwertungsarten zu benutzen (Werknutzungsbewilligung). Auch kann er einem anderen das ausschließliche Recht dazu einräumen (Werknutzungsrecht).
+**5. Werknutzungsbewilligung und Werknutzungsrecht.**
+§ 24. (1) Der Urheber kann anderen gestatten, das Werk auf einzelne oder alle nach den §§ 14 bis 18a dem Urheber vorbehaltenen Verwertungsarten zu benutzen (Werknutzungsbewilligung). Auch kann er einem anderen das ausschließliche Recht dazu einräumen (Werknutzungsrecht).
 (2) Eine Werknutzungsbewilligung, die vor Einräumung oder Übertragung eines Werknutzungsrechts erteilt worden ist, bleibt gegenüber dem Werknutzungsberechtigten wirksam, wenn mit dem Inhaber der Werknutzungsbewilligung nichts anderes vereinbart ist.
 
 ## § 25
@@ -421,47 +428,61 @@ Filmhersteller.
 § 40g. Der Urheber hat das ausschließliche Recht, ein Datenbankwerk öffentlich wiederzugeben.
 
 ## § 40h
-<!-- {"label":"§ 40h","id":"NOR12040045","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+<!-- {"label":"§ 40h","id":"NOR40041613","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Freie Werknutzungen
-§ 40h. (1) § 42 Abs. 1 gilt für Datenbankwerke, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind, mit der Maßgabe, daß der eigene Gebrauch durch Zwecke der wissenschaftlichen Forschung gerechtfertigt ist und ohne Erwerbszweck geschieht und daß die Quelle angegeben wird.
-(2) § 42 Abs. 3 gilt für Datenbankwerke mit der Maßgabe, daß die Vervielfältigung ohne Erwerbszweck geschieht und daß die Quelle angegeben wird.
+**Freie Werknutzungen**
+§ 40h. (1) § 42 Abs. 1, 3 und 4 ist auf Datenbankwerke nicht anzuwenden. Jedoch darf jede natürliche Person von einem Datenbankwerk, dessen Elemente nicht einzeln mit Hilfe elektronischer Mittel zugänglich sind, einzelne Vervielfältigungsstücke zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke herstellen.
+(2) § 42 Abs. 2 gilt für Datenbankwerke mit der Maßgabe, dass die Vervielfältigung auch auf Papier oder einem ähnlichen Träger zulässig ist.
 (3) Die zur Benutzung eines Datenbankwerks oder eines Teiles desselben berechtigte Person darf die dem Urheber sonst vorbehaltenen Verwertungshandlungen vornehmen, wenn sie für den Zugang zum Inhalt des Datenbankwerks oder des Teiles derselben oder für deren bestimmungsgemäße Benutzung notwendig sind. Auf dieses Recht kann wirksam nicht verzichtet werden; dies schließt Vereinbarungen über den Umfang der bestimmungsgemäßen Benutzung nicht aus.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12024442","since":"1936-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40041614","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-VII. Abschnitt.
-Beschränkungen der Verwertungsrechte.
-1. Freie Werknutzungen.
-Freie Werknutzungen im Interesse der Rechtspflege und der Verwaltung.
-§ 41. Der Benutzung eines Werkes zu Beweiszwecken im Verfahren vor den Gerichten oder vor anderen Behörden sowie für Zwecke der Strafrechtspflege und der öffentlichen Sicherheit steht das Urheberrecht nicht entgegen.
+**VII. Abschnitt.**
+**Beschränkungen der Verwertungsrechte.**
+**1. Freie Werknutzungen.**
+**Freie Werknutzungen im Interesse der Rechtspflege und der Verwaltung**
+§ 41. Der Benutzung eines Werkes zu Zwecken der öffentlichen Sicherheit oder zur Sicherstellung des ordnungsgemäßen Ablaufs von Verwaltungsverfahren, parlamentarischen Verfahren oder Gerichtsverfahren steht das Urheberrecht nicht entgegen.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40041615","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**Flüchtige und begleitende Vervielfältigungen**
+§ 41a. Zulässig ist die vorübergehende Vervielfältigung,
+- 1. wenn sie flüchtig oder begleitend ist und
+- 2. wenn sie ein integraler und wesentlicher Teil eines technischen Verfahrens ist und
+- 3. wenn ihr alleiniger Zweck die Übertragung in einem Netz zwischen Dritten durch einen Vermittler oder eine rechtmäßige Nutzung ist und
+- 4. wenn sie keine eigenständige wirtschaftliche Bedeutung hat.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12038398","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 42","id":"NOR40041616","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Vervielfältigung zum eigenen Gebrauch
-§ 42. (1) Jedermann darf von einem Werk einzelne Vervielfältigungsstücke zum eigenen Gebrauch herstellen.
-(2) Eine Vervielfältigung zum eigenen Gebrauch liegt vorbehaltlich der Abs. 3 und 4 nicht vor, wenn sie zu dem Zweck vorgenommen wird, das Werk mit Hilfe des Vervielfältigungsstückes der Öffentlichkeit zugänglich zu machen. Zum eigenen Gebrauch hergestellte Vervielfältigungsstücke dürfen nicht dazu verwendet werden, das Werk damit der Öffentlichkeit zugänglich zu machen.
-(3) Schulen und Hochschulen dürfen für Zwecke des Unterrichts beziehungsweise der Lehre in dem dadurch gerechtfertigten Umfang Vervielfältigungsstücke in der für eine bestimmte Schulklasse beziehungsweise Lehrveranstaltung erforderlichen Anzahl herstellen (Vervielfältigung zum eigenen Schulgebrauch) und verbreiten. Die Befugnis zur Vervielfältigung zum eigenen Schulgebrauch gilt nicht für Werke, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind.
-(4) Der Öffentlichkeit zugängliche Einrichtungen, die Werkstücke sammeln, dürfen, sofern dies nicht zu Erwerbszwecken geschieht, (Vervielfältigung zum eigenen Gebrauch von Sammlungen)
-- 1. von eigenen Werkstücken jeweils ein Vervielfältigungsstück herstellen; ein solches Vervielfältigungsstück darf statt des vervielfältigten Werkstücks unter denselben Voraussetzungen wie dieses ausgestellt (§ 16 Abs. 2), verliehen (§ 16a) und nach § 56b benützt werden;
-- 2. von veröffentlichten, aber nicht erschienenen oder vergriffenen Werken einzelne Vervielfältigungsstücke herstellen; solange das Werk nicht erschienen beziehungsweise vergriffen ist, dürfen solche Vervielfältigungsstücke ausgestellt (§ 16 Abs. 2), nach § 16a verliehen und nach § 56b benützt werden.
-(5) Die folgenden Vervielfältigungen sind jedoch stets nur mit Einwilligung des Berechtigten zulässig:
-- 1. die Vervielfältigung ganzer Bücher oder Zeitschriften, soweit sie nicht durch Abschreiben vorgenommen wird, ein nicht erschienenes oder vergriffenes Werk betrifft oder unter den Voraussetzungen des Abs. 4 Z 1; dies gilt auch dann, wenn als Vervielfältigungsvorlage nicht das Buch oder die Zeitschrift selbst, sondern eine gleichviel in welchem Verfahren hergestellte Vervielfältigung des Buches oder der Zeitschrift verwendet wird;
+Vervielfältigung zum eigenen und zum privaten Gebrauch
+§ 42. (1) Jedermann darf von einem Werk einzelne Vervielfältigungsstücke auf Papier oder einem ähnlichen Träger zum eigenen Gebrauch herstellen.
+(2) Jedermann darf von einem Werk einzelne Vervielfältigungstücke auf anderen als den in Abs. 1 genannten Trägern zum eigenen Gebrauch zu Zwecken der Forschung herstellen, soweit dies zur Verfolgung nicht kommerzieller Zwecke gerechtfertigt ist.
+(3) Jedermann darf von Werken, die im Rahmen der Berichterstattung über Tagesereignisse veröffentlicht werden, einzelne Vervielfältigungsstücke zum eigenen Gebrauch herstellen, sofern es sich nur um eine analoge Nutzung handelt.
+(4) Jede natürliche Person darf von einem Werk einzelne Vervielfältigungsstücke auf anderen als den in Abs. 1 genannten Trägern zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke herstellen.
+(5) Eine Vervielfältigung zum eigenen oder privaten Gebrauch liegt vorbehaltlich der Abs. 6 und 7 nicht vor, wenn sie zu dem Zweck vorgenommen wird, das Werk mit Hilfe des Vervielfältigungsstückes der Öffentlichkeit zugänglich zu machen. Zum eigenen oder privaten Gebrauch hergestellte Vervielfältigungsstücke dürfen nicht dazu verwendet werden, das Werk damit der Öffentlichkeit zugänglich zu machen.
+(6) Schulen und Universitäten dürfen für Zwecke des Unterrichts beziehungsweise der Lehre in dem dadurch gerechtfertigten Umfang Vervielfältigungsstücke in der für eine bestimmte Schulklasse beziehungsweise Lehrveranstaltung erforderlichen Anzahl herstellen (Vervielfältigung zum eigenen Schulgebrauch) und verbreiten, auf anderen als den im Abs. 1 genannten Trägern aber nur zur Verfolgung nicht kommerzieller Zwecke. Die Befugnis zur Vervielfältigung zum eigenen Schulgebrauch gilt nicht für Werke, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind.
+(7) Der Öffentlichkeit zugängliche Einrichtungen, die Werkstücke sammeln, dürfen Vervielfältigungsstücke herstellen, auf anderen als den im Abs. 1 genannten Trägern aber nur, wenn sie damit keinen unmittelbaren oder mittelbaren wirtschaftlichen oder kommerziellen Zweck verfolgen (Vervielfältigung zum eigenen Gebrauch von Sammlungen), und zwar
+- 1. von eigenen Werkstücken jeweils ein Vervielfältigungsstück; ein solches Vervielfältigungsstück darf statt des vervielfältigten Werkstücks unter denselben Voraussetzungen wie dieses ausgestellt (§ 16 Abs. 2), verliehen (§ 16a) und nach § 56b benützt werden;
+- 2. von veröffentlichten, aber nicht erschienenen oder vergriffenen Werken einzelne Vervielfältigungsstücke; solange das Werk nicht erschienen beziehungsweise vergriffen ist, dürfen solche Vervielfältigungsstücke ausgestellt (§ 16 Abs. 2), nach § 16a verliehen und nach § 56b benützt werden.
+(8) Die folgenden Vervielfältigungen sind jedoch stets nur mit Einwilligung des Berechtigten zulässig:
+- 1. die Vervielfältigung ganzer Bücher, ganzer Zeitschriften oder von Musiknoten; dies gilt auch dann, wenn als Vervielfältigungsvorlage nicht das Buch, die Zeitschrift oder die Musiknoten selbst, sondern eine gleichviel in welchem Verfahren hergestellte Vervielfältigung des Buches, der Zeitschrift oder der Musiknoten verwendet wird; jedoch ist auch in diesen Fällen die Vervielfältigung durch Abschreiben, die Vervielfältigung nicht erschienener oder vergriffener Werke sowie die Vervielfältigung unter den Voraussetzungen des Abs. 7 Z 1 zulässig;
 - 2. die Ausführung eines Werkes der Baukunst nach einem Plan oder Entwurf oder der Nachbau eines solchen Werkes.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR12038399","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 42a","id":"NOR40041617","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
 § 42a. Auf Bestellung dürfen unentgeltlich einzelne Vervielfältigungsstücke auch zum eigenen Gebrauch eines anderen hergestellt werden. Eine solche Vervielfältigung ist jedoch auch entgeltlich zulässig,
 - 1. wenn die Vervielfältigung mit Hilfe reprographischer oder ähnlicher Verfahren vorgenommen wird;
-- 2. wenn ein Werk der Literatur oder Tonkunst durch Abschreiben vervielfältigt wird.
+- 2. wenn ein Werk der Literatur oder Tonkunst durch Abschreiben vervielfältigt wird;
+- 3. wenn es sich um eine Vervielfältigung nach § 42 Abs. 3 handelt.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR12038400","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 42b","id":"NOR40041618","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-§ 42b. (1) Ist von einem Werk, das durch Rundfunk gesendet oder auf einem zu Handelszwecken hergestellten Bild- oder Schallträger festgehalten worden ist, seiner Art nach zu erwarten, daß es durch Festhalten auf einem Bild- oder Schallträger zum eigenen Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Leerkassettenvergütung), wenn Trägermaterial im Inland gewerbsmäßig entgeltlich in den Verkehr kommt; als Trägermaterial gelten unbespielte Bild- oder Schallträger, die für solche Vervielfältigungen geeignet sind, oder andere Bild- oder Schallträger, die hiefür bestimmt sind.
+§ 42b. (1) Ist von einem Werk, das durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt oder auf einem zu Handelszwecken hergestellten Bild- oder Schallträger festgehalten worden ist, seiner Art nach zu erwarten, dass es durch Festhalten auf einem Bild- oder Schallträger nach § 42 Abs. 2 bis 7 zum eigenen oder privaten Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Leerkassettenvergütung), wenn Trägermaterial im Inland gewerbsmäßig entgeltlich in den Verkehr kommt; als Trägermaterial gelten unbespielte Bild- oder Schallträger, die für solche Vervielfältigungen geeignet sind, oder andere Bild- oder Schallträger, die hiefür bestimmt sind.
 (2) Ist von einem Werk seiner Art nach zu erwarten, daß es mit Hilfe reprographischer oder ähnlicher Verfahren zum eigenen Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Reprographievergütung),
 - 1. wenn ein Gerät, das seiner Art nach zur Vornahme solcher Vervielfältigungen bestimmt ist (Vervielfältigungsgerät), im Inland gewerbsmäßig entgeltlich in den Verkehr kommt (Gerätevergütung) und
 - 2. wenn ein Vervielfältigungsgerät in Schulen, Hochschulen, Einrichtungen der Berufsbildung oder der sonstigen Aus- und Weiterbildung, Forschungseinrichtungen, öffentlichen Bibliotheken oder in Einrichtungen betrieben wird, die Vervielfältigungsgeräte entgeltlich bereithalten (Betreibervergütung).
@@ -475,51 +496,58 @@ Vervielfältigung zum eigenen Gebrauch
 (5) Vergütungsansprüche nach den Abs. 1 und 2 können nur von Verwertungsgesellschaften geltend gemacht werden.
 (6) Die Verwertungsgesellschaft hat die angemessene Vergütung zurückzuzahlen
 - 1. an denjenigen, der Trägermaterial oder ein Vervielfältigungsgerät vor der Veräußerung an den Letztverbraucher in das Ausland ausführt;
-- 2. an denjenigen, der Trägermaterial für eine Vervielfältigung zum nichteigenen Gebrauch benutzt, es sei denn, daß der nichteigene Gebrauch eine freie Werknutzung ist; Glaubhaftmachung genügt.
+- 2. an denjenigen, der Trägermaterial für eine Vervielfältigung auf Grund der Einwilligung des Berechtigten benutzt; Glaubhaftmachung genügt.
 
 ## § 42c
-<!-- {"label":"§ 42c","id":"NOR12038401","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 42c","id":"NOR40041619","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Berichterstattung über Tagesereignisse
-§ 42c. Zur Berichterstattung über Tagesereignisse dürfen Werken die bei Vorgängen, über die berichtet wird, öffentlich wahrnehmbar werden, in einem durch den Informationszweck gerechtfertigten Umfang vervielfältigt, verbreitet, durch Rundfunk gesendet und zu öffentlichen Vorträgen, Aufführungen und Vorführungen benutzt werden.
+**Berichterstattung über Tagesereignisse**
+§ 42c. Zur Berichterstattung über Tagesereignisse dürfen Werke, die bei Vorgängen, über die berichtet wird, öffentlich wahrnehmbar werden, in einem durch den Informationszweck gerechtfertigten Umfang vervielfältigt, verbreitet, durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt und zu öffentlichen Vorträgen, Aufführungen und Vorführungen benutzt werden.
+
+## § 42d
+<!-- {"label":"§ 42d","id":"NOR40041620","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**Behinderte Personen**
+§ 42d. (1) Zulässig ist die nicht kommerzielle Benutzung eines erschienenen Werkes durch Vervielfältigung für und Verbreitung an behinderte Personen in einer für sie geeigneten Form, soweit ihnen wegen ihrer Behinderung der Zugang zum Werk durch sinnliche Wahrnehmung eines erschienenen Werkstücks nicht möglich oder erheblich erschwert ist.
+(2) Für die Vervielfältigung und Verbreitung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Dieser Anspruch kann nur von Verwertungsgesellschaften geltend gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12024445","since":"1936-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40041621","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Freie Werknutzungen an Werken der Literatur.
-§ 43. (1) Reden, die in einer zur Besorgung öffentlicher Angelegenheiten zuständigen Versammlung oder im Verfahren vor den Gerichten oder anderen Behörden gehalten werden, sowie öffentlich gehaltene politische Reden dürfen zum Zweck der Berichterstattung vervielfältigt, verbreitet, öffentlich vorgetragen und durch Rundfunk gesendet werden.
+**Freie Werknutzungen an Werken der Literatur.**
+§ 43. (1) Reden, die in einer zur Besorgung öffentlicher Angelegenheiten zuständigen Versammlung oder in Verfahren vor den Gerichten oder anderen Behörden gehalten werden, sowie öffentlich gehaltene politische Reden dürfen zum Zweck der Berichterstattung vervielfältigt, verbreitet, öffentlich vorgetragen, durch Rundfunk gesendet und der Öffentlichkeit zugänglich gemacht werden.
 (2) Ist eine Rede dieser Art auf einem Schallträger festgehalten worden, so darf dieser nur mit Einwilligung des Urhebers verbreitet werden.
-(3) Die Vervielfältigung und Verbreitung der im Absatz 1 bezeichneten Reden in Sammlungen solcher Werke ist dem Urheber vorbehalten.
+(3) Die Vervielfältigung, die Verbreitung und die öffentliche Zurverfügungstellung der im Abs. 1 bezeichneten Reden in Sammlungen solcher Werke sind dem Urheber vorbehalten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12024446","since":"1936-07-01"} -->
+<!-- {"label":"§ 44","id":"NOR40041622","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
 § 44. (1) Einzelne in einer Zeitung oder Zeitschrift enthaltene Aufsätze über wirtschaftliche, politische oder religiöse Tagesfragen dürfen in anderen Zeitungen und Zeitschriften vervielfältigt und verbreitet werden. Dies gilt jedoch nicht, wenn die Vervielfältigung ausdrücklich verboten wird. Zu einem solchen Verbot genügt der Vorbehalt der Rechte bei dem Aufsatz oder am Kopfe der Zeitung oder Zeitschrift.
-(2) In einer Zeitung oder Zeitschrift enthaltene Aufsätze, deren Vervielfältigung nach Absatz 1 zulässig ist, dürfen auch öffentlich vorgetragen und durch Rundfunk gesendet werden.
+(2) In einer Zeitung oder Zeitschrift enthaltene Aufsätze, deren Vervielfältigung nach Abs. 1 zulässig ist, dürfen auch öffentlich vorgetragen, durch Rundfunk gesendet und der Öffentlichkeit zur Verfügung gestellt werden.
 (3) Einfache Mitteilungen darstellende Presseberichte (vermischte Nachrichten, Tagesneuigkeiten) genießen keinen urheberrechtlichen Schutz. Für solche Presseberichte gilt § 79.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12038402","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 45","id":"NOR40041623","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-§ 45. (1) Einzelne Sprachwerke oder Werke der im § 2 Z 3 bezeichneten Art dürfen nach ihrem Erscheinen in einem durch den Zweck gerechtfertigten Umfang vervielfältigt und verbreitet werden:
+§ 45. (1) Zur Verfolgung nicht kommerzieller Zwecke dürfen einzelne Sprachwerke oder Werke der im § 2 Z 3 bezeichneten Art nach ihrem Erscheinen in einem durch den Zweck gerechtfertigten Umfang vervielfältigt, verbreitet und der Öffentlichkeit zur Verfügung gestellt werden.
 - 1. in einer Sammlung, die Werke mehrerer Urheber enthält und ihrer Beschaffenheit und Bezeichnung nach zum Kirchen-, Schul- oder Unterrichtsgebrauch bestimmt ist; ein Werk der im § 2 Z 3 bezeichneten Art darf bloß zur Erläuterung des Inhalts aufgenommen werden;
 - 2. in einem Werk, das seiner Beschaffenheit und Bezeichnung nach zum Schulgebrauch bestimmt ist, bloß zur Erläuterung des Inhalts.
-(2) Auch dürfen erschienene Sprachwerke in einem durch den Zweck gerechtfertigten Umfang zu Rundfunksendungen verwendet werden, deren Benutzung zum Schulgebrauch von der Unterrichtsbehörde für zulässig erklärt worden ist und die als Schulfunk bezeichnet werden.
-(3) Für die Vervielfältigung und Verbreitung nach Abs. 1 und für die Rundfunksendung nach Abs. 2 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
+(2) Auch dürfen zur Verfolgung nicht kommerzieller Zwecke Sprachwerke nach ihrem Erscheinen in einem durch den Zweck gerechtfertigten Umfang zu Rundfunksendungen verwendet werden, deren Benutzung zum Schulgebrauch von der Unterrichtsbehörde für zulässig erklärt worden ist und die als Schulfunk bezeichnet werden.
+(3) Für die Vervielfältigung, die Verbreitung und die öffentliche Zurverfügungstellung nach Abs. 1 und für die Rundfunksendung nach Abs. 2 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12024448","since":"1936-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR40041624","since":"2003-07-01"} -->
 
-§ 46. Zulässig sind die Vervielfältigung und die Verbreitung sowie der öffentliche Vortrag und die Rundfunksendung:
+§ 46. Zulässig sind die Vervielfältigung und die Verbreitung sowie der öffentliche Vortrag, die Rundfunksendung und die öffentliche Zurverfügungstellung:
 - 1. wenn einzelne Stellen eines veröffentlichten Sprachwerkes angeführt werden;
-- 2. wenn einzelne Sprachwerke oder Werke der im § 2, Z. 3, bezeichneten Art nach ihrem Erscheinen in einem durch den Zweck gerechtfertigten Umfang in ein die Hauptsache bildendes wissenschaftliches Werk aufgenommen werden; ein Werk der im § 2, Z. 3, bezeichneten Art darf nur zur Erläuterung des Inhaltes aufgenommen werden.
+- 2. wenn einzelne Sprachwerke oder Werke der im § 2, Z 3, bezeichneten Art nach ihrem Erscheinen in einem durch den Zweck gerechtfertigten Umfang in ein die Hauptsache bildendes wissenschaftliches Werk aufgenommen werden; ein Werk der im § 2, Z 3, bezeichneten Art darf nur zur Erläuterung des Inhaltes aufgenommen werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12024449","since":"1936-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR40041625","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-§ 47. (1) Kleine Teile eines Sprachwerkes oder Sprachwerke von geringem Umfang dürfen nach ihrem Erscheinen als Text eines zum Zweck ihrer Vertonung geschaffenen Werkes der Tonkunst in Verbindung mit diesem vervielfältigt, verbreitet, öffentlich vorgetragen und durch Rundfunk gesendet werden.
+§ 47. (1) Kleine Teile eines Sprachwerkes oder Sprachwerke von geringem Umfang dürfen nach ihrem Erscheinen als Text eines zum Zweck ihrer Vertonung geschaffenen Werkes der Tonkunst in Verbindung mit diesem vervielfältigt, verbreitet, öffentlich vorgetragen, durch Rundfunk gesendet und der Öffentlichkeit zur Verfügung gestellt werden.
 (2) Doch gebührt dem Urheber des vertonten Sprachwerkes ein angemessener Anteil an dem Entgelt, das der zur öffentlichen Aufführung oder Rundfunksendung des Werkes der Tonkunst ausschließlich Berechtigte für die Bewilligung von öffentlichen Aufführungen oder von Rundfunksendungen dieses Werkes in Verbindung mit dem vertonten Sprachwerk erhält.
-(3) Absatz 1 gilt nicht für die Vervielfältigung und Verbreitung von Sprachwerken auf Schallträgern.
+(3) Abs. 1 gilt nicht für die Vervielfältigung und Verbreitung von Sprachwerken auf Schallträgern und für die öffentliche Zurverfügungstellung mit Hilfe eines Schallträgers.
 (4) Absatz 1 gilt ferner weder für Sprachwerke, die ihrer Gattung nach zur Vertonung bestimmt sind, wie die Texte zu Oratorien, Opern, Operetten und Singspielen, noch für Sprachwerke, die als Text eines Werkes der Tonkunst mit einem die Anwendung des Absatzes 1 ausschließenden Vorbehalt erschienen sind.
 
 ## § 48
@@ -537,18 +565,18 @@ Freie Werknutzungen an Werken der Literatur.
 (2) Diese Vorschrift gilt aber nicht, wenn die Mitwirkenden ein Entgelt erhalten; sie gilt ferner nicht, wenn der Vortrag mit Hilfe eines Schallträgers vorgenommen wird, der mit Verletzung eines ausschließlichen Rechtes, das darauf festgehaltene Sprachwerk zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet worden ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12038403","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 51","id":"NOR40041626","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Freie Werknutzungen an Werken der Tonkunst.
-§ 51. (1) Einzelne Werke der Tonkunst dürfen nach ihrem Erscheinen in Form von Notationen in einem durch den Zweck gerechtfertigten Umfang in einem Werk vervielfältigt und verbreitet werden, das seiner Beschaffenheit und Bezeichnung nach zum Schulgebrauch bestimmt ist,
+**Freie Werknutzungen an Werken der Tonkunst.**
+§ 51. (1) Zur Verfolgung nicht kommerzieller Zwecke dürfen einzelne Werke der Tonkunst nach ihrem Erscheinen in Form von Notationen in einem durch den Zweck gerechtfertigten Umfang in einem Werk vervielfältigt, verbreitet und der Öffentlichkeit zur Verfügung gestellt werden, das seiner Beschaffenheit und Bezeichnung nach zum Schulgebrauch bestimmt ist.
 - 1. wenn sie in eine für den Gesangsunterricht bestimmte Sammlung aufgenommen werden, die Werke mehrerer Urheber vereinigt,
 - 2. wenn sie bloß zur Erläuterung des Inhalts aufgenommen werden.
-(2) Für die Vervielfältigung und Verbreitung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
+(2) Für die Vervielfältigung, die Verbreitung und die öffentliche Zurverfügungstellung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12024454","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
+<!-- {"label":"§ 52","id":"NOR40041628","since":"2003-07-01"} -->
 
-§ 52. Zulässig ist die Vervielfältigung und die Verbreitung sowie die öffentliche Aufführung und die Rundfunksendung:
+§ 52. Zulässig sind die Vervielfältigung und die Verbreitung sowie die öffentliche Aufführung, die Rundfunksendung und die öffentliche Zurverfügungstellung:
 - 1. wenn einzelne Stellen eines erschienenen Werkes der Tonkunst in einem selbstständigen neuen Werke der Tonkunst angeführt werden;
 - 2. wenn einzelne Stellen eines veröffentlichten Werkes der Tonkunst in einer literarischen Arbeit angeführt werden;
 - 3. wenn einzelne erschienene Werke der Tonkunst in einem durch den Zweck gerechtfertigten Umfang in ein die Hauptsache bildendes wissenschaftliches Werk aufgenommen werden.
@@ -565,17 +593,17 @@ Freie Werknutzungen an Werken der Tonkunst.
 (3) Die Vorschriften des Absatzes 1 gelten weder für bühnenmäßige Aufführungen einer Oper oder eines anderen mit einem Werke der Literatur verbundenen Werkes der Tonkunst noch für die Aufführung eines Werkes der Tonkunst in Verbindung mit einem Filmwerk oder einem anderen kinematographischen Erzeugnisse.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12038405","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 54","id":"NOR40041629","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Freie Werknutzungen an Werken der bildenden Künste.
+**Freie Werknutzungen an Werken der bildenden Künste.**
 § 54. (1) Es ist zulässig:
-- 1. Werke der bildenden Künste nach bleibend zu einer öffentlichen Sammlung gehörenden Werkstücken in den vom Eigentümer der Sammlung für ihre Besucher herausgegebenen Verzeichnissen zu vervielfältigen und zu verbreiten;
-- 2. veröffentlichte Werke der bildenden Künste nach Werkstücken, die versteigert werden sollen oder sonst zum Kauf angeboten werden, in Verzeichnissen der feilgebotenen Werkstücke oder in ähnlichen Werbeschriften zu vervielfältigen und zu verbreiten; doch dürfen solche Werbeschriften vom Herausgeber nur unentgeltlich oder zu einem die Herstellungskosten nicht übersteigenden Preise verbreitet werden;
-- 3. einzelne erschienene Werke der bildenden Künste in einem seiner Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmten Sprachwerk bloß zur Erläuterung des Inhalts oder in einem solchen Schulbuch zum Zweck der Kunsterziehung der Jugend zu vervielfältigen und zu verbreiten;
-- 3a. einzelne erschienene Werke der bildenden Künste in einem die Hauptsache bildenden wissenschaftlichen Werk zu vervielfältigen und zu verbreiten;
+- 1. Werke der bildenden Künste nach bleibend zu einer öffentlichen Sammlung gehörenden Werkstücken in den vom Eigentümer der Sammlung für ihre Besucher herausgegebenen Verzeichnissen zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen, soweit dies zur Förderung des Besuchs der Sammlung erforderlich ist; jede andere kommerzielle Nutzung ist ausgeschlossen;
+- 2. veröffentlichte Werke der bildenden Künste nach Werkstücken, die versteigert werden sollen oder sonst öffentlich zum Kauf angeboten werden, in Verzeichnissen der feilgebotenen Werkstücke oder in ähnlichen Werbeschriften zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen, soweit dies zur Förderung der Veranstaltung erforderlich ist; doch dürfen solche Werbeschriften vom Herausgeber nur unentgeltlich oder zu einem die Herstellungskosten nicht übersteigenden Preis verbreitet oder der Öffentlichkeit zur Verfügung gestellt werden; jede andere kommerzielle Nutzung ist ausgeschlossen;
+- 3. zur Verfolgung nicht kommerzieller Zwecke einzelne erschienene Werke der bildenden Künste in einem seiner Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmten Sprachwerk bloß zur Erläuterung des Inhalts oder in einem solchen Schulbuch zum Zweck der Kunsterziehung der Jugend zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen;
+- 3a. einzelne erschienene Werke der bildenden Künste in einem die Hauptsache bildenden wissenschaftlichen Werk zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen;
 - 4. veröffentlichte Werke der bildenden Künste bei einem die Hauptsache bildenden wissenschaftlichen oder belehrenden Vortrag bloß zur Erläuterung des Inhaltes durch optische Einrichtungen öffentlich vorzuführen und die dazu notwendigen Vervielfältigungsstücke herzustellen;
-- 5. Werke der Baukunst nach einem ausgeführten Bau oder andere Werke der bildenden Künste nach Werkstücken, die sich an einem dem öffentlichen Verkehr dienenden Orte bleibend befinden, zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen und durch Rundfunk zu senden; ausgenommen sind das Nachbauen von Werken der Baukunst, die Vervielfältigung eines Werkes der Malkunst oder der graphischen Künste zur bleibenden Anbringung an einem Orte der genannten Art sowie die Vervielfältigung von Werken der Plastik durch die Plastik.
-(2) Für die Vervielfältigung und Verbreitung nach Abs. 1 Z 3 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Diese Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
+- 5. Werke der Baukunst nach einem ausgeführten Bau oder andere Werke der bildenden Künste nach Werkstücken, die dazu angefertigt wurden, sich bleibend an einem öffentlichen Ort zu befinden, zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen, durch Rundfunk zu senden und der Öffentlichkeit zur Verfügung zu stellen; ausgenommen sind das Nachbauen von Werken der Baukunst, die Vervielfältigung eines Werkes der Malkunst oder der graphischen Künste zur bleibenden Anbringung an einem Orte der genannten Art sowie die Vervielfältigung von Werken der Plastik durch die Plastik.
+(2) Für die Vervielfältigung, die Verbreitung und die öffentliche Zurverfügungstellung nach Abs. 1 Z 3 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Diese Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12024457","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
@@ -593,11 +621,10 @@ Freie Werknutzungen an Werken der bildenden Künste.
 (3) Absatz 1 gilt nicht, wenn ein Bild- oder Schallträger benutzt wird, der mit Verletzung eines ausschließlichen Rechtes, das darauf festgehaltene Werk zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet worden ist.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR12038406","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 56a","id":"NOR40041630","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Überlassung von Bild- oder Schallträgern an Bundesanstalten für
-audiovisuelle Medien
-§ 56a. (1) Bild- oder Schallträger, auf denen ein veröffentlichtes Werk festgehalten ist, dürfen durch Überlassung an Bundesanstalten für audiovisuelle Medien (§ 30a Forschungsorganisationsgesetz, BGBl. Nr. 341/1981) verbreitet werden. Zum Zweck der Überlassung darf auch eine Vervielfältigung des Bild- oder Schallträgers hergestellt werden.
+**Überlassung von Bild- oder Schallträgern an bestimmte Bundesanstalten**
+§ 56a. (1) Bild- oder Schallträger, auf denen ein veröffentlichtes Werk festgehalten ist, dürfen durch Überlassung an wissenschaftliche Anstalten des öffentlichen Rechts des Bundes, die die Sammlung, Bewahrung und Erschließung von audiovisuellen Medien zur Aufgabe haben und keine kommerziellen Zwecke verfolgen, verbreitet werden. Zum Zweck der Überlassung darf auch eine Vervielfältigung des Bild- oder Schallträgers hergestellt werden.
 (2) Abs. 1 gilt nicht für Bild- oder Schallträger, die mit Verletzung eines ausschließlichen Rechtes, das darauf festgehaltene Werk zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet worden sind.
 
 ## § 56b
@@ -608,10 +635,10 @@ audiovisuelle Medien
 (2) Abs. 1 gilt nicht, wenn ein Bild- oder Schallträger benutzt wird, der mit Verletzung eines ausschließlichen Rechtes, das darauf festgehaltene Werk zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet worden ist.
 
 ## § 56c
-<!-- {"label":"§ 56c","id":"NOR12038408","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 56c","id":"NOR40041631","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Öffentliche Wiedergabe im Unterricht
-§ 56c. (1) Schulen und Hochschulen dürfen für Zwecke des Unterrichts beziehungsweise der Lehre in dem dadurch gerechtfertigten Umfang Werke der Filmkunst und die damit verbundenen Werke der Tonkunst öffentlich aufführen; das Recht zur Aufführung von Spielfilmen steht jedoch nur Hochschulen zu.
+**Öffentliche Wiedergabe im Unterricht**
+§ 56c. (1) Schulen und Universitäten dürfen für Zwecke des Unterrichts beziehungsweise der Lehre in dem dadurch gerechtfertigten Umfang Werke der Filmkunst und die damit verbundenen Werke der Tonkunst öffentlich aufführen.
 (2) Für die öffentliche Aufführung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 (3) Die Abs. 1 und 2 gelten nicht
 - 1. für Filmwerke, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind;
@@ -628,13 +655,17 @@ audiovisuelle Medien
 (2) Für die öffentliche Aufführung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12024459","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
+<!-- {"label":"§ 57","id":"NOR40041632","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Schutz geistiger Interessen bei freien Werknutzungen.
+**Schutz geistiger Interessen bei freien Werknutzungen.**
 § 57. (1) Die Zulässigkeit von Kürzungen, Zusätzen und anderen Änderungen an dem Werke selbst, an dessen Titel oder an der Urheberbezeichnung ist auch bei freien Werknutzungen nach § 21 zu beurteilen. Sinn und Wesen des benutzten Werkes dürfen in keinem Fall enstellt werden.
-(2) Werden Stellen eines Werkes nach § 46, Z. 1, oder § 52 Z 1, auf andere Art als auf Schallträgern oder wird ein Werk ganz oder zum Teil auf Grund der §§ 45, 46, Z. 2, §§ 47, 48, 51, § 52 Z 2 oder 3, oder des § 54, Z. 1 bis 3, vervielfältigt, so ist stets die Quelle deutlich anzugeben. In der Quellenangabe sind der Titel und die Urheberbezeichnung des benutzten Werkes nach den Vorschriften des § 21, Absatz 1, anzuführen. Bei einer nach § 45 zulässigen Benutzung einzelner Teile von Sprachwerken in Schulbüchern muß der Titel des benutzten Werkes nur angegeben werden, wenn dieses nicht mit dem Namen oder Decknamen des Urhebers bezeichnet ist. Werden Stellen oder Teile von Sprachwerken nach § 46 vervielfältigt, so sind sie in der Quellenangabe so genau zu bezeichnen, daß sie in dem benutzten Werke leicht aufgefunden werden können. Wird im Fall einer nach § 46 zulässigen Vervielfältigung das benutzte Werk einer Sammlung entnommen, so ist auch diese anzugeben; dabei kann die Angabe des Titels des Werkes durch einen Hinweis auf die in Betracht kommende Stelle der Sammlung ersetzt werden.
+(2) Werden Stellen eines Werkes nach § 46, Z 1, oder § 52 Z 1, auf andere Art als auf Schallträgern oder wird ein Werk ganz oder zum Teil auf Grund der §§ 45, 46, Z 2, §§ 47, 48, 51, § 52 Z 2 oder 3, oder des § 54 Abs. 1 Z 1 bis 3a, vervielfältigt, so ist stets die Quelle deutlich anzugeben. In der Quellenangabe sind der Titel und die Urheberbezeichnung des benutzten Werkes nach den Vorschriften des § 21, Absatz 1, anzuführen. Bei einer nach § 45 zulässigen Benutzung einzelner Teile von Sprachwerken in Schulbüchern muß der Titel des benutzten Werkes nur angegeben werden, wenn dieses nicht mit dem Namen oder Decknamen des Urhebers bezeichnet ist. Werden Stellen oder Teile von Sprachwerken nach § 46 vervielfältigt, so sind sie in der Quellenangabe so genau zu bezeichnen, daß sie in dem benutzten Werke leicht aufgefunden werden können. Wird im Fall einer nach § 46 zulässigen Vervielfältigung das benutzte Werk einer Sammlung entnommen, so ist auch diese anzugeben; dabei kann die Angabe des Titels des Werkes durch einen Hinweis auf die in Betracht kommende Stelle der Sammlung ersetzt werden.
 (3) In den im § 44, Absatz 1 und 2, bezeichneten Fällen ist außer dem in der benutzten Quelle angeführten Namen oder Decknamen des Urhebers des Aufsatzes auch die Zeitung oder Zeitschrift, aus der der Aufsatz entnommen ist, wenn aber dort eine andere Zeitung oder Zeitschrift als Quelle angeführt ist, diese deutlich anzugeben. Wird die Angabe der Zeitung oder Zeitschrift unterlassen, so stehen ihrem Herausgeber oder, wenn ein solcher nicht genannt ist, ihrem Verleger die gleichen Ansprüche zu wie einem Urheber im Fall einer rechtswidrigen Unterlassung der Angabe der Urheberbezeichnung.
-(4) Ob und inwieweit bei anderen als den in den Absätzen 2 und 3 bezeichneten freien Werknutzungen eine Quellenangabe unterbleiben kann, ist nach den im redlichen Verkehr geltenden Gewohnheiten und Gebräuchen zu beurteilen.
+(3a) Darüber hinaus ist in den folgenden Fällen die Quelle, einschließlich des Namens des Urhebers, anzugeben, es sei denn, dies erweist sich als unmöglich:
+- 1. wenn Werke ganz oder zum Teil auf Grund des § 42c vervielfältigt werden, es sei denn, sie werden in die Berichterstattung nur beiläufig einbezogen;
+- 2. wenn Werke ganz oder zum Teil auf Grund der §§ 43, 54 Abs. 1 Z 4 oder des § 56a vervielfältigt werden;
+- 3. wenn Stellen eines Werkes nach § 46 Z 1 oder § 52 Z 1 auf Schallträgern vervielfältigt werden.
+(4) Ob und inwieweit bei anderen als den in den Abs. 2, 3 und 3a bezeichneten freien Werknutzungen eine Quellenangabe unterbleiben kann, ist nach den im redlichen Verkehr geltenden Gewohnheiten und Gebräuchen zu beurteilen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12024460","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
@@ -663,6 +694,12 @@ Schutz geistiger Interessen bei freien Werknutzungen.
 
 § 59b. (1) Kommt ein Vertrag über die Bewilligung der Weitersendung im Sinn des § 59a nicht zustande, so kann jeder der Beteiligten bei der Schiedsstelle (Art. III UrhGNov. 1980) Vertragshilfe beantragen. Die Schiedsstelle kann den Parteien Vorschläge unterbreiten. Ein solcher Vorschlag gilt als von den Parteien angenommen, wenn keine der Parteien binnen drei Monaten Einwände erhebt.
 (2) Kommt ein Vertrag über die Bewilligung einer Weitersendung im Sinn des § 59a Abs. 1 nur deshalb nicht zustande, weil die Verwertungsgesellschaft oder der berechtigte Rundfunkunternehmer (§ 59a Abs. 3) die Verhandlungen darüber nicht nach Treu und Glauben aufgenommen oder sie ohne triftigen Grund be- oder verhindert hat, dann hat der weitersendende Rundfunkunternehmer einen Anspruch auf Erteilung der Bewilligung zu angemessenen Bedingungen.
+
+## § 59c
+<!-- {"label":"§ 59c","id":"NOR40041633","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**4. Schulbücher**
+§ 59c. Die in § 45 Abs. 1 und 2, in § 51 Abs. 1 und in § 54 Abs. 1 Z 3 bezeichneten Werknutzungen sind auch zur Verfolgung kommerzieller Zwecke zulässig, wenn der Nutzer die hiefür erforderlichen Rechte von der zuständigen Verwertungsgesellschaft (§ 3 VerwGesG, BGBl. Nr. 112/1936) erworben hat. Mit Beziehung auf diese Bewilligung haben auch die Urheber, die mit der Verwertungsgesellschaft keinen Wahrnehmungsvertrag geschlossen haben und deren Rechte auch nicht auf Grund eines Gegenseitigkeitsvertrags mit einer ausländischen Verwertungsgesellschaft wahrgenommen werden, dieselben Rechte und Pflichten wie die Bezugsberechtigten der Verwertungsgesellschaft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12024463","since":"1972-12-31","amended_by":"BGBl. Nr. 492/1972"} -->
@@ -744,19 +781,20 @@ und der bildenden Künste.
 (2) Die §§ 11, 12, 13, 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23, 24, 25 Abs. 1, 2, 3 und 5, §§ 26, 27, 28 Abs. 1, §§ 29, 31, 32, 33 Abs. 2 gelten entsprechend; an die Stelle der im § 31 Abs. 2 genannten Frist von fünf Jahren tritt jedoch eine solche von einem Jahr.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12024474","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+<!-- {"label":"§ 68","id":"NOR40041635","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Schutz geistiger Interessen.
+**Schutz geistiger Interessen.**
 § 68. (1) Auf Verlangen eines nach § 66 Abs. 1 Verwertungsberechtigten ist sein Name (Deckname) auf den Bild- oder Schallträgern anzugeben. Ohne seine Einwilligung darf das nicht geschehen. Die Einwilligung kann zurückgenommen werden, wenn ein Bild- oder Schallträger den Vortrag oder die Aufführung mit solchen Änderungen oder so mangelhaft wiedergibt, daß seine Benutzung geeignet ist, den künstlerischen Ruf des Verwertungsberechtigten zu beeinträchtigen.
-(2) Die im Absatz 1 bezeichneten Rechte enden keinesfalls vor dem Tode des nach § 66 Abs. 1 Verwertungsberechtigten. Nach seinem Tode stehen sie bis zum Erlöschen der Verwertungsrechte den Personen zu, auf die die Verwertungsrechte übergegangen sind.
-(3) Die Abs. 1 und 2 gelten nicht für Personen, die bloß im Chor oder Orchester oder auf ähnliche Art mitwirken.
+(1a) Vorträge oder Aufführungen eines Werkes der Literatur oder Tonkunst dürfen auf eine Art, die sie der Öffentlichkeit zugänglich macht, nicht benutzt werden, wenn der Vortrag oder die Aufführung mit solchen Änderungen oder so mangelhaft wiedergegeben wird, dass dadurch der künstlerische Ruf der nach § 66 Abs. 1 Verwertungsberechtigten beeinträchtigt werden kann. Gleiches gilt für die Verbreitung sowie für die Vervielfältigung zum Zweck der Verbreitung von Bild- oder Schallträgern, auf denen Vorträge oder Aufführungen festgehalten sind.
+(2) Die in den Abs. 1 und 1a bezeichneten Rechte enden keinesfalls vor dem Tod des nach § 66 Abs. 1 Verwertungsberechtigten. Nach seinem Tode stehen sie bis zum Erlöschen der Verwertungsrechte den Personen zu, auf die die Verwertungsrechte übergegangen sind.
+(3) Die Abs. 1, 1a und 2 gelten für diejenigen Personen, die bloß im Chor oder Orchester oder auf ähnliche Art mitwirken, mit der Maßgabe, dass anstelle des Namens des Verwertungsberechtigten der Name des Chores oder Orchesters anzugeben ist und dass diese Rechte gemeinsam mit den Verwertungsrechten erlöschen; § 66 Abs. 2 bis 4 gilt sinngemäß.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12038417","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 69","id":"NOR40041636","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
 Ausnahmen.
 § 69. (1) Zur Vervielfältigung und Verbreitung gewerbsmäßig hergestellter Filmwerke und anderer kinematographischer Erzeugnisse bedarf es der sonst nach § 66 Abs. 1 erforderlichen Einwilligung der Personen nicht, die an den zum Zweck der Herstellung des Filmwerkes oder des kinematographischen Erzeugnisses vorgenommenen Vorträgen oder Aufführungen in Kenntnis dieses Zweckes mitgewirkt haben.
-(2) Zum eigenen Gebrauch darf jedermann durch Rundfunk gesendete Vorträge oder Aufführungen sowie die mit Hilfe eines Bild- oder Schallträgers bewirkte Wiedergabe eines Vortrages oder einer Aufführung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. Solche Bild- oder Schallträger dürfen weder verbreitet noch zu einer Rundfunksendung oder öffentlichen Wiedergabe des Vortrages oder der Aufführung verwendet werden. § 42 Abs. 3 und 4, § 42a und § 42b Abs. 1 und 3 bis 6 gelten entsprechend.
+(2) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person durch Rundfunk gesendete Vorträge oder Aufführungen sowie die mit Hilfe eines Bild- oder Schallträgers bewirkte Wiedergabe eines Vortrages oder einer Aufführung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a, § 42b Abs. 1 und 3 bis 6 gelten entsprechend.
 (3) § 56 Abs. 1 und 3 und § 56a gelten entsprechend.
 
 ## § 70
@@ -773,16 +811,22 @@ Ausnahmen.
 § 71. (1) Vorträge oder Aufführungen eines Werkes der Literatur oder Tonkunst dürfen nur mit Einwilligung der Personen, deren Einwilligung nach § 66 Abs. 1 und 5 zur Festhaltung auf Bild- oder Schallträgern erforderlich ist, durch Lautsprecher oder durch eine andere technische Einrichtung außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfinden, öffentlich wiedergegeben werden; § 66 Abs. 6 gilt entsprechend. Doch bedarf es nur der Einwilligung des Veranstalters der Vorträge oder Aufführungen, wenn diese mit Hilfe von Bild- oder Schallträgern oder Rundfunksendungen vorgenommen werden, die hiezu nach den Vorschriften dieses Abschnittes benutzt werden dürfen.
 (2) Eine dem § 70 entsprechende Rundfunksendung des Vortrages oder der Aufführung eines Werkes der Literatur oder Tonkunst darf zu einer öffentlichen Wiedergabe des Vortrages oder der Aufführung durch Lautsprecher oder durch eine andere technische Einrichtung benutzt werden.
 
-## § 72
-<!-- {"label":"§ 72","id":"NOR12024478","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40041637","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-4. Gemeinsame Vorschriften.
-§ 72. (1) Die §§ 66 bis 71 gelten auch dann, wenn die vorgetragenen oder aufgeführten Werke der Literatur oder Tonkunst den urheberrechtlichen Schutz dieses Gesetzes nicht genießen.
-(2) § 41 gilt für die an Vorträgen und Aufführungen bestehenden Schutzrechte entsprechend.
-(3) Zur Berichterstattung über Tagesereignisse dürfen Vorträge und Aufführungen, die bei Vorgängen, über die berichtet wird, öffentlich wahrnehmbar werden, in einem durch den Informationszweck gerechtfertigten Umfang auf Bild- oder Schallträgern festgehalten, durch Rundfunk gesendet und öffentlich wiedergegeben werden; solche Bild- oder Schallträger dürfen in diesem Umfang vervielfältigt und verbreitet werden. Ob und inwieweit in einem solchen Fall die nach § 66 Abs. 1 Verwertungsberechtigten verlangen können, daß ihr Name auf dem Bild- oder Schallträger angegeben wird, ist nach den im redlichen Verkehr geltenden Gewohnheiten und Gebräuchen zu beurteilen.
-(4) Die Benutzung einzelner Vorträge oder Aufführungen von Werken der Literatur oder Tonkunst zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den Zweck gerechtfertigten Umfang ist zulässig.
+**3a. Verwertung zur öffentlichen Zurverfügungstellung**
+§ 71a. Der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst darf nur mit Einwilligung der Personen, deren Einwilligung nach § 66 Abs. 1 und 5 zur Festhaltung auf Bild- oder Schallträgern erforderlich ist, der Öffentlichkeit zur Verfügung gestellt werden; § 66 Abs. 6 gilt entsprechend.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR40041638","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**4. Gemeinsame Vorschriften.**
+§ 72. (1) Die §§ 66 bis 71a gelten auch dann, wenn die vorgetragenen oder aufgeführten Werke der Literatur oder Tonkunst den urheberrechtlichen Schutz dieses Gesetzes nicht genießen.
+(2) Die §§ 41 und 41a gelten für die an Vorträgen und Aufführungen bestehenden Schutzrechte entsprechend.
+(3) Zur Berichterstattung über Tagesereignisse dürfen Vorträge und Aufführungen, die bei Vorgängen, über die berichtet wird, öffentlich wahrnehmbar werden, in einem durch den Informationszweck gerechtfertigten Umfang auf Bild- oder Schallträgern festgehalten, durch Rundfunk gesendet, öffentlich wiedergegeben und der Öffentlichkeit zur Verfügung gestellt werden; solche Bild- oder Schallträger dürfen in diesem Umfang vervielfältigt und verbreitet werden. In diesen Fällen ist die Quelle anzugeben, es sei denn, dies erweist sich als unmöglich, oder die Vorträge und Aufführungen sind nur beiläufig in die Berichterstattung einbezogen worden.
+(4) Die Benutzung einzelner Vorträge oder Aufführungen von Werken der Literatur oder Tonkunst zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den nicht kommerziellen Zweck gerechtfertigten Umfang ist zulässig. In diesen Fällen ist die Quelle anzugeben, es sei denn, dies erweist sich als unmöglich.
 (5) Vorträge oder Aufführungen von Werken der Literatur oder Tonkunst dürfen durch den Veranstalter auf einem Bild- oder Schallträger festgehalten und mit Hilfe eines solchen Bild- oder Schallträgers oder einer anderen technischen Einrichtung innerhalb des Gebäudes, in dem die Veranstaltung stattfindet, zu dem Zweck wiedergegeben werden, die Veranstaltung in einem anderen Raume wahrnehmbar zu machen.
-(6) Für den Vortrag einer der im § 43 bezeichneten Reden durch den Redner selbst gelten die Vorschriften der §§ 66 bis 71 nicht.
+(6) Für den Vortrag einer der im § 43 bezeichneten Reden durch den Redner selbst gelten die Vorschriften der §§ 66 bis 71a nicht.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12038419","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
@@ -794,16 +838,16 @@ Ausnahmen.
 (2) Derart hergestellte Laufbilder (kinematographische Erzeugnisse) unterliegen, unbeschadet der urheberrechtlichen Vorschriften zum Schutze von Filmwerken, den für Lichtbilder geltenden Vorschriften.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40012103","since":"2000-10-26","amended_by":"BGBl. I Nr. 110/2000"} -->
+<!-- {"label":"§ 74","id":"NOR40041642","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Schutzrecht.
-§ 74. (1) Wer ein Lichtbild aufnimmt (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Lichtbild zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen und durch Rundfunk zu senden. Bei gewerbsmäßig hergestellten Lichtbildern gilt der Inhaber des Unternehmens als Hersteller.
+**Schutzrecht.**
+§ 74. (1) Wer ein Lichtbild aufnimmt (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Lichtbild zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen, durch Rundfunk zu senden und der Öffentlichkeit zur Verfügung zu stellen. Bei gewerbsmäßig hergestellten Lichtbildern gilt der Inhaber des Unternehmens als Hersteller.
 (2) Die dem Hersteller nach Absatz 1 zustehenden Verwertungsrechte sind vererblich und veräußerlich.
 (3) Hat der Hersteller ein Lichtbild mit seinem Namen (Decknamen, Firma) bezeichnet, so sind auch die von anderen hergestellten, zur Verbreitung bestimmten Vervielfältigungsstücke mit einem entsprechenden Hinweis auf den Hersteller zu versehen. Gibt ein derart bezeichnetes Vervielfältigungsstück das Lichtbild mit wesentlichen Änderungen wieder, so ist die Herstellerbezeichnung mit einem entsprechenden Zusatz zu versehen.
 (4) Bei den mit einer Herstellerbezeichnung versehenen Vervielfältigungsstücken darf auch die Gegenstandsbezeichnung von der vom Hersteller angegebenen nur so weit abweichen, als es der Übung des redlichen Verkehrs entspricht.
 (5) Nach dem Tode des Herstellers kommt der ihm durch die Absätze 3 und 4 gewährte Schutz den Personen zu, auf die die Verwertungsrechte übergehen. Werden die Verwertungsrechte auf einen anderen übertragen, so kann dem Erwerber auch das Recht eingeräumt werden, sich als Hersteller des Lichtbildes zu bezeichnen. In diesem Falle gilt der Erwerber fortan als Hersteller und genießt, wenn er als solcher auf den Lichtbildstücken genannt ist, auch Schutz nach den Vorschriften der Absätze 3 und 4.
 (6) Das Schutzrecht an Lichtbildern erlischt fünfzig Jahre nach der Aufnahme, wenn aber das Lichtbild vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(7) Die §§ 5, 7 bis 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a, 17, 17a, 17b, 18 Abs. 3, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2 bis 6, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 36, 37, 41, 42, 42a, 42b, 42c, 54 Abs. 1 Z 3, 3a und 4 und Abs. 2, §§ 56, 56a, 56b, 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a zweiter Satz Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
+(7) Die §§ 5, 7 bis 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a, 17, 17a, 17b, 18 Abs. 3, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2 bis 6, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 36, 37, 41, 41a, 42, 42a, 42b, 42c, 54 Abs. 1 Z 3, 3a und 4 und Abs. 2, §§ 56, 56a, 56b, 57 Abs. 3a Z 1 und 2, 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a zweiter Satz Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12024481","since":"1936-07-01"} -->
@@ -813,25 +857,25 @@ Schutzrecht.
 (2) Vervielfältigungsstücke, deren Herstellung nach Absatz 1 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12038421","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 76","id":"NOR40041643","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-2. Schallträger.
-§ 76. (1) Wer akustische Vorgänge zu ihrer wiederholbaren Wiedergabe auf einem Schallträger festhält (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, den Schallträger zu vervielfältigen und zu verbreiten. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden. Bei gewerbsmäßig hergestellten Schallträgern gilt der Inhaber des Unternehmens als Hersteller.
+**2. Schallträger.**
+§ 76. (1) Wer akustische Vorgänge zu ihrer wiederholbaren Wiedergabe auf einem Schallträger festhält (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, den Schallträger zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden. Bei gewerbsmäßig hergestellten Schallträgern gilt der Inhaber des Unternehmens als Hersteller.
 (2) Dem Absatz 1 zuwider vervielfältigte oder verbreitete Schallträger dürfen zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe nicht benutzt werden.
-(3) Wird ein zu Handelszwecken hergestellter Schallträger zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe benutzt, so hat der Benutzer dem Hersteller (Abs. 1), vorbehaltlich des § 66 Abs. 7 und des vorstehenden Abs. 2, eine angemessene Vergütung zu entrichten. Die im § 66 Abs. 1 bezeichneten Personen haben gegen den Hersteller einen Anspruch auf einen Anteil an dieser Vergütung. Dieser Anteil beträgt mangels Einigung der Berechtigten die Hälfte der dem Hersteller nach Abzug der Einhebungskosten verbleibenden Vergütung. Die Ansprüche des Herstellers und der im § 66 Abs. 1 bezeichneten Personen können nur von Verwertungsgesellschaften oder durch eine einzige Verwertungsgesellschaft geltend gemacht werden.
-(4) Zum eigenen Gebrauch darf jedermann eine mit Hilfe eines Schallträgers bewirkte Wiedergabe auf einem Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. Solche Schallträger dürfen weder verbreitet noch zu einer Rundfunksendung oder öffentlichen Wiedergabe benutzt werden. § 42 Abs. 2 und 3, § 42a und § 42b Abs. 1 und 3 bis 6 gelten entsprechend.
+(3) Wird ein zu Handelszwecken hergestellter oder ein der Öffentlichkeit zur Verfügung gestellter Schallträger zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe benutzt, so hat der Benutzer dem Hersteller (Abs. 1), vorbehaltlich des § 66 Abs. 7 und des vorstehenden Abs. 2, eine angemessene Vergütung zu entrichten. Die im § 66 Abs. 1 bezeichneten Personen haben gegen den Hersteller einen Anspruch auf einen Anteil an dieser Vergütung. Dieser Anteil beträgt mangels Einigung der Berechtigten die Hälfte der dem Hersteller nach Abzug der Einhebungskosten verbleibenden Vergütung. Die Ansprüche des Herstellers und der im § 66 Abs. 1 bezeichneten Personen können nur von Verwertungsgesellschaften oder durch eine einzige Verwertungsgesellschaft geltend gemacht werden.
+(4) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine mit Hilfe eines Schallträgers bewirkte Wiedergabe auf einem Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a, § 42b Abs. 1 und 3 bis 6 und § 56a gelten entsprechend.
 (5) Das Schutzrecht an Schallträgern erlischt fünfzig Jahre nach der Aufnahme, wenn aber der Schallträger vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(6) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 42c, 56, 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(6) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 41a, 42c, 56, 57 Abs. 3a Z 1, 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12038422","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 76a","id":"NOR40041644","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-3. Rundfunksendungen
-§ 76a. (1) Wer Töne oder Bilder durch Rundfunk oder auf eine ähnliche Art sendet (§ 17, Rundfunkunternehmer), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die Sendung gleichzeitig über eine andere Sendeanlage zu senden, die Sendung auf einem Bild- oder Schallträger (besonders auch in Form eines Lichtbildes) festzuhalten, diesen zu vervielfältigen und zu verbreiten. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Bild- oder Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden.
+**3. Rundfunksendungen**
+§ 76a. (1) Wer Töne oder Bilder durch Rundfunk oder auf eine ähnliche Art sendet (§ 17, Rundfunkunternehmer), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die Sendung gleichzeitig über eine andere Sendeanlage zu senden und zu einer öffentlichen Wiedergabe im Sinne des § 18 Abs. 3 an Orten zu benutzen, die der Öffentlichkeit gegen Zahlung eines Eintrittsgeldes zugänglich sind; der Rundfunkunternehmer hat weiter das ausschließliche Recht, die Sendung auf einem Bild- oder Schallträger (insbesondere auch in Form eines Lichtbildes) festzuhalten, diesen zu vervielfältigen, zu verbreiten und zur öffentlichen Zurverfügungstellung zu benutzen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Bild- oder Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden.
 (2) Dem Abs. 1 zuwider vervielfältigte oder verbreitete Bild- oder Schallträger dürfen zu einer Rundfunksendung (§ 17) oder zu einer öffentlichen Wiedergabe nicht benutzt werden.
-(3) Zum eigenen Gebrauch darf jedermann eine Rundfunksendung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. Solche Bild- oder Schallträger dürfen weder verbreitet noch zu einer Rundfunksendung oder zu einer öffentlichen Wiedergabe benutzt werden. § 42 Abs. 3 und 4 gilt entsprechend.
+(3) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine Rundfunksendung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7 und § 42a gelten entsprechend.
 (4) Das Schutzrecht an Rundfunksendungen erlischt fünfzig Jahre nach der Sendung. Die Frist ist nach § 64 zu berechnen.
-(5) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 18 Abs. 2, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 42c, 56, 56a, 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(5) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 18 Abs. 2, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 41a, 42c, 56, 56a, 57 Abs. 3a Z 1, § 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR12038423","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
@@ -850,10 +894,10 @@ Schutzrecht.
 (4) Der Schutz nach diesem Abschnitt berührt nicht die am Inhalt der Datenbank etwa bestehenden Rechte.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR12040046","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+<!-- {"label":"§ 76d","id":"NOR40041645","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Schutzrecht
-§ 76d. (1) Wer die Investition im Sinn des § 76c vorgenommen hat (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die ganze Datenbank oder einen nach Art oder Umfang wesentlichen Teil derselben zu vervielfältigen, zu verbreiten, durch Rundfunk zu senden und öffentlich wiederzugeben. Diesen Verwertungshandlungen stehen die wiederholte und systematische Vervielfältigung, Verbreitung, Rundfunksendung und öffentliche Wiedergabe von unwesentlichen Teilen der Datenbank gleich, wenn diese Handlungen der normalen Verwertung der Datenbank entgegenstehen oder die berechtigten Interessen des Herstellers der Datenbank unzumutbar beeinträchtigen.
+**Schutzrecht**
+§ 76d. (1) Wer die Investition im Sinne des § 76c vorgenommen hat (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die ganze Datenbank oder einen nach Art oder Umfang wesentlichen Teil derselben zu vervielfältigen, zu verbreiten, durch Rundfunk zu senden, öffentlich wiederzugeben und der Öffentlichkeit zur Verfügung zu stellen. Diesen Verwertungshandlungen stehen die wiederholte und systematische Vervielfältigung, Verbreitung, Rundfunksendung und öffentliche Wiedergabe von unwesentlichen Teilen der Datenbank gleich, wenn diese Handlungen der normalen Verwertung der Datenbank entgegenstehen oder die berechtigten Interessen des Herstellers der Datenbank unzumutbar beeinträchtigen.
 (2) Das Verbreitungsrecht des Herstellers umfaßt nicht das Verleihen (§ 16a Abs. 3).
 (3) Die Vervielfältigung eines wesentlichen Teils einer veröffentlichten Datenbank ist zulässig
 - 1. für private Zwecke; dies gilt nicht für eine Datenbank, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind;
@@ -904,22 +948,23 @@ Brief- und Bildnisschutz.
 (2) Absatz 1 gilt auch für Werke der Literatur und der Kunst, die den urheberrechtlichen Schutz dieses Gesetzes nicht genießen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12024488","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
+<!-- {"label":"§ 81","id":"NOR40041646","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
 III. Hauptstück.
 Rechtsdurchsetzung
 I. Abschnitt.
 Zivilrechtliche Vorschriften.
 Unterlassungsanspruch.
-§ 81. (1) Wer in einem auf dieses Gesetz gegründeten Ausschließungsrecht verletzt worden ist oder eine solche Verletzung zu besorgen hat, kann auf Unterlassung klagen. Der Inhaber eines Unternehmens kann hierauf auch dann geklagt werden, wenn eine solche Verletzung im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen worden ist oder droht.
+§ 81. (1) Wer in einem auf dieses Gesetz gegründeten Ausschließungsrecht verletzt worden ist oder eine solche Verletzung zu besorgen hat, kann auf Unterlassung klagen. Der Inhaber eines Unternehmens kann hierauf auch dann geklagt werden, wenn eine solche Verletzung im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen worden ist oder droht; § 81 Abs. 1a gilt sinngemäß.
+(1a) Bedient sich derjenige, der eine solche Verletzung begangen hat oder von dem eine solche Verletzung droht, hiezu der Dienste eines Vermittlers, so kann auch dieser auf Unterlassung nach Abs. 1 geklagt werden. Wenn, bei diesem die Voraussetzungen für einen Ausschluss der Verantwortlichkeit nach den §§ 13 bis 17 ECG vorliegen, kann er jedoch erst nach Abmahnung geklagt werden.
 (2) Einstweilige Verfügungen können erlassen werden, auch wenn die im § 381 der Exekutionsordnung bezeichneten Voraussetzungen nicht zutreffen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12024489","since":"1936-07-01"} -->
+<!-- {"label":"§ 82","id":"NOR40041647","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Beseitigungsanspruch.
-§ 82. (1) Wer in einem auf dieses Gesetz gegründeten Ausschließungsrechte verletzt wird, kann verlangen, daß der dem Gesetz widerstreitende Zustand beseitigt werde.
-(2) Der Verletzte kann insbesondere verlangen, daß die den Vorschriften dieses Gesetzes zuwider hergestellten oder verbreiteten sowie die zur widerrechtlichen Verbreitung bestimmten Vervielfältigungsstücke vernichtet und daß die ausschließlich zur widerrechtlichen Vervielfältigung bestimmten Mittel (Formen, Steine, Platten, Filmstreifen u. dgl.) unbrauchbar gemacht werden.
+**Beseitigungsanspruch.**
+§ 82. (1) Wer in einem auf dieses Gesetz gegründeten Ausschließungsrechte verletzt wird, kann verlangen, daß der dem Gesetz widerstreitende Zustand beseitigt werde; § 81 Abs. 1a gilt sinngemäß.
+(2) Der Verletzte kann insbesondere verlangen, dass die den Vorschriften dieses Gesetzes zuwider hergestellten oder verbreiteten sowie die zur widerrechtlichen Verbreitung bestimmten Vervielfältigungsstücke vernichtet und dass die ausschließlich oder überwiegend zur widerrechtlichen Vervielfältigung bestimmten Mittel (Formen, Steine, Platten, Filmstreifen und dergleichen) unbrauchbar gemacht werden.
 (3) Enthalten die im Absatz 2 bezeichneten Eingriffsgegenstände oder Eingriffsmittel Teile, deren unveränderter Bestand und deren Gebrauch durch den Beklagten das Ausschließungsrecht des Klägers nicht verletzen, so hat das Gericht diese Teile in dem die Vernichtung oder Unbrauchbarmachung aussprechenden Urteil zu bezeichnen. Bei der Vollstreckung sind diese Teile, soweit es möglich ist, von der Vernichtung oder Unbrauchbarmachung auszunehmen, wenn der Verpflichtete die damit verbundenen Kosten im voraus bezahlt. Zeigt sich im Exekutionsverfahren, daß die Unbrauchbarmachung von Eingriffsmitteln unverhältnismäßig große Kosten erfordern würde, und werden diese vom Verpflichteten nicht im voraus bezahlt, so ordnet das Exekutionsgericht nach Einvernehmung der Parteien die Vernichtung dieser Eingriffsmittel an.
 (4) Kann der dem Gesetz widerstreitende Zustand auf eine andere als die im Absatz 2 bezeichnete, mit keiner oder einer geringeren Wertvernichtung verbundene Art beseitigt werden, so kann der Verletzte nur Maßnahmen dieser Art begehren. Namentlich dürfen Werkstücke nicht bloß deshalb vernichtet werden, weil die Quellenangabe fehlt oder dem Gesetz nicht entspricht.
 (5) Statt der Vernichtung von Eingriffsgegenständen oder Unbrauchbarmachung von Eingriffsmitteln kann der Verletzte verlangen, daß ihm die Eingriffsgegenstände oder Eingriffsmittel von ihrem Eigentümer gegen eine angemessene, die Herstellungskosten nicht übersteigende Entschädigung überlassen werden.
@@ -951,43 +996,44 @@ Beseitigungsanspruch.
 (4) Die Veröffentlichung auf Grund eines rechtskräftigen Urteils oder eines anderen vollstreckbaren Exekutionstitels ist vom Medienunternehmer ohne unnötigen Aufschub vorzunehmen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12040042","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
+<!-- {"label":"§ 86","id":"NOR40041648","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Anspruch auf angemessenes Entgelt.
+**Anspruch auf angemessenes Entgelt.**
 § 86. (1) Wer unbefugt
-- 1. ein Werk der Literatur oder Kunst auf eine nach den §§ 14 bis 18 dem Urheber vorbehaltene Verwertungsart benutzt,
+- 1. ein Werk der Literatur oder Kunst auf eine nach den §§ 14 bis 18a dem Urheber vorbehaltene Verwertungsart benutzt,
 - 2. den Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 1 und 5 zuwider auf einem Bild- oder Schallträger festhält oder diesen vervielfältigt oder dem § 66 Abs. 1 und 5 oder dem § 69 Abs. 2 zuwider verbreitet,
-- 3. den Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 7, § 69 Abs. 2, §§ 70 oder 71 zuwider durch Rundfunk sendet oder öffentlich wiedergibt,
+- 3. den Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 7, 69 Abs. 2, §§ 70, 71 oder 71a zuwider durch Rundfunk sendet, öffentlich wiedergibt oder der Öffentlichkeit zur Verfügung stellt,
 - 4. ein Lichtbild oder einen Schallträger auf eine nach den §§ 74 oder 76 dem Hersteller vorbehaltene Verwertungsart benutzt,
 - 5. eine Rundfunksendung auf eine nach § 76a dem Rundfunkunternehmer vorbehaltene Verwertungsart benutzt oder
 - 6. eine Datenbank auf eine nach § 76d dem Hersteller vorbehaltene Verwertungsart benutzt, hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung einzuholen gewesen wäre, ein angemessenes Entgelt zu zahlen.
-(2) Auf ein solches Entgelt besteht aber kein Anspruch, wenn eine Rundfunksendung oder öffentliche Wiedergabe nur deshalb unzulässig gewesen ist, weil sie mit Hilfe von Bild- oder Schallträgern oder Rundfunksendungen vorgenommen worden ist, die nach dem § 50 Abs. 2, § 53 Abs. 2, § 56 Abs. 3, § 56b Abs. 2, § 56c Abs. 3 Z 2, § 56d Abs. 1 Z 2, § 66 Abs. 7, § 69 Abs. 2, §§ 70, 71, 74, 76 oder 76a Abs. 2 und 3 dazu nicht verwendet werden durften, und wenn diese Eigenschaft der Bild- oder Schallträger oder Rundfunksendungen ihrem Benutzer ohne sein Verschulden unbekannt gewesen ist.
+(2) Auf ein solches Entgelt besteht aber kein Anspruch, wenn eine Rundfunksendung, eine öffentliche Wiedergabe oder eine öffentliche Zurverfügungstellung nur deshalb unzulässig gewesen ist, weil sie mit Hilfe von Bild- oder Schallträgern oder Rundfunksendungen vorgenommen worden ist, die nach dem § 50 Abs. 2, § 53 Abs. 2, § 56 Abs. 3, § 56b Abs. 2, § 56c Abs. 3 Z 2, § 56d Abs. 1 Z 2, § 66 Abs. 7, § 69 Abs. 2, §§ 70, 71, 74, 76 oder 76a Abs. 2 und 3 dazu nicht verwendet werden durften, und wenn diese Eigenschaft der Bild- oder Schallträger oder Rundfunksendungen ihrem Benutzer ohne sein Verschulden unbekannt gewesen ist.
 (3) Wer einen Pressebericht dem § 79 zuwider benutzt, hat, auch wenn ihn kein Verschulden trifft, dem Nachrichtensammler ein angemessenes Entgelt zu bezahlen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12024494","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
+<!-- {"label":"§ 87","id":"NOR40041649","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Anspruch auf Schadenersatz und auf Herausgabe
-des Gewinnes.
+**Anspruch auf Schadenersatz und auf Herausgabe des Gewinnes.**
 § 87. (1) Wer durch eine Zuwiderhandlung gegen dieses Gesetz einen anderen schuldhaft schädigt, hat dem Verletzten ohne Rücksicht auf den Grad des Verschuldens auch den entgangenen Gewinn zu ersetzen.
 (2) Auch kann der Verletzte in einem solchen Fall eine angemessene Entschädigung für die in keinem Vermögensschaden bestehenden Nachteile verlangen, die er durch die Handlung erlitten hat.
 (3) Der Verletzte, dessen Einwilligung einzuholen gewesen wäre, kann als Ersatz des ihm schuldhaft zugefügten Vermögensschadens (Abs. 1), wenn kein höherer Schaden nachgewiesen wird, das Doppelte des ihm nach § 86 gebührenden Entgelts begehren.
-(4) Wird ein Werk der Literatur oder Kunst unbefugt vervielfältigt oder verbreitet, so kann der Verletzte, dessen Einwilligung einzuholen gewesen wäre, auch die Herausgabe des Gewinnes verlangen, den der Schädiger durch den schuldhaften Eingriff erzielt hat. Dasselbe gilt, wenn der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 1 zuwider oder eine Rundfunksendung dem § 76a zuwider auf einem Bild- oder Schallträger verwertet oder wenn ein Lichtbild dem § 74 zuwider oder ein Schallträger dem § 76 zuwider vervielfältigt oder verbreitet wird.
+(4) Wird ein Werk der Literatur oder Kunst unbefugt vervielfältigt oder verbreitet, so kann der Verletzte, dessen Einwilligung einzuholen gewesen wäre, auch die Herausgabe des Gewinnes verlangen, den der Schädiger durch den schuldhaften Eingriff erzielt hat. Dasselbe gilt, wenn der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst dem § 66 Abs. 1 zuwider oder eine Rundfunksendung dem § 76a zuwider auf einem Bild- oder Schallträger verwertet oder wenn ein Lichtbild dem § 74 zuwider oder ein Schallträger dem § 76 zuwider vervielfältigt oder verbreitet wird. Dasselbe gilt schließlich, wenn das Zurverfügungstellungsrecht (§ 18a) verletzt wird.
 (5) Neben einem angemessenen Entgelt (§ 86) oder der Herausgabe des Gewinnes (Absatz 4) kann ein Ersatz des Vermögensschadens nur begehrt werden, soweit er das Entgelt oder den herauszugebenden Gewinn übersteigt.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR12038425","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 87a","id":"NOR40041650","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Anspruch auf Rechnungslegung.
-§ 87a. (1) Wer nach diesem Gesetz zur Leistung eines angemessenen Entgelts oder angemessenen Vergütung, eines angemessenen Anteils an einer solchen Vergütung, zum Schadenersatz oder zur Herausgabe des Gewinnes verpflichtet ist, hat dem Anspruchsberechtigten Rechnung zu legen und deren Richtigkeit durch einen Sachverständigen prüfen zu lassen. Wenn sich dabei ein höherer Betrag als aus der Rechnungslegung ergibt, sind die Kosten der Prüfung vom Zahlungspflichtigen zu tragen.
+**Anspruch auf Rechnungslegung.**
+§ 87a. (1) Wer nach diesem Gesetz zur Leistung eines angemessenen Entgelts oder einer angemessenen Vergütung, eines angemessenen Anteils an einer solchen Vergütung, zum Schadenersatz, zur Herausgabe des Gewinnes oder zur Beseitigung verpflichtet ist, hat dem Anspruchsberechtigten Rechnung zu legen und deren Richtigkeit durch einen Sachverständigen prüfen zu lassen. Wenn sich dabei ein höherer Betrag als aus der Rechnungslegung ergibt, sind die Kosten der Prüfung vom Zahlungspflichtigen zu tragen. Wer zur Rechnungslegung verpflichtet ist, hat dem Anspruchsberechtigten darüber hinaus über alle weiteren zur Rechtsverfolgung erforderlichen Umstände Auskunft zu erteilen.
 (2) Wer nach § 42b Abs. 3 Z 1 als Bürge und Zahler haftet, hat dem Anspruchsberechtigten auch anzugeben, von wem er das Trägermaterial oder das Vervielfältigungsgerät bezogen hat, sofern er nicht die Vergütung leistet.
 (3) Die Abs. 1 und 2 gelten sinngemäß auch für denjenigen, der nach § 42b Abs. 3 Z 1 von der Haftung ausgenommen ist.
 
 ## § 87b
-<!-- {"label":"§ 87b","id":"NOR12036616","since":"1993-03-01","amended_by":"BGBl. Nr. 93/1993"} -->
+<!-- {"label":"§ 87b","id":"NOR40041651","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
 Anspruch auf Auskunft
-§ 87b. Wer im Inland Werkstücke verbreitet, an denen das Verbreitungsrecht durch Inverkehrbringen in einem Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft oder der Europäischen Freihandelsassoziation erloschen ist (§ 16 Abs. 3), hat dem Berechtigten auf Verlangen richtig und vollständig Auskunft über Hersteller, Inhalt, Herkunftsland und Menge der verbreiteten Werkstücke zu geben. Anspruch auf Auskunft hat, wem das Recht, die Werkstücke im Inland zu verbreiten, im Zeitpunkt des Erlöschens zugestanden ist.
+§ 87b. (1) Wer im Inland Werkstücke verbreitet, an denen das Verbreitungsrecht durch In-Verkehr-Bringen in einem Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des Europäischen Wirtschaftsraums erloschen ist (§ 16 Abs. 3), hat dem Berechtigten auf Verlangen richtig und vollständig Auskunft über Hersteller, Inhalt, Herkunftsland und Menge der verbreiteten Werkstücke zu geben. Anspruch auf Auskunft hat, wem das Recht, die Werkstücke im Inland zu verbreiten, im Zeitpunkt des Erlöschens zugestanden ist.
+(2) Wer im geschäftlichen Verkehr durch die Herstellung oder Verbreitung von Vervielfältigungsstücken unbefugt ein Werk der Literatur oder Kunst oder einen sonstigen Schutzgegenstand auf eine nach diesem Bundesgesetz dem Rechteinhaber vorbehaltene Verwertungsart benutzt, hat dem Verletzten über die Identität Dritter (Name und Anschrift), die an der Herstellung oder am Vertrieb der Vervielfältigungsstücke beteiligt waren, und über ihre Vertriebswege Auskunft zu geben, sofern dies nicht unverhältnismäßig im Vergleich zur Schwere der Verletzung wäre.
+(3) Vermittler im Sinne des § 81 Abs. 1a haben dem Verletzten Auskunft über die Identität des Verletzers (Name und Anschrift) zu geben.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12024496","since":"1936-07-01"} -->
@@ -1010,22 +1056,65 @@ Anspruch auf Auskunft
 (2) Die Ansprüche der einzelnen Anspruchsberechtigten oder Gruppen von Anspruchsberechtigten gegen die Verwertungsgesellschaft verjähren ohne Rücksicht auf die Kenntnis des Anspruchsberechtigten von den die Zahlungspflicht der Verwertungsgesellschaft begründenden Tatsachen in drei Jahren ab diesem Zeitpunkt.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR12038426","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 90a","id":"NOR40041652","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
+**Mitwirkung der Zollbehörden**
 § 90a. (1) Trägermaterial und Vervielfältigungsgeräte im Sinn des § 42b, die in den zollrechtlichen freien Verkehr übergeführt oder in ein Lager des Typs D im Sinn der zollrechtlichen Vorschriften eingelagert werden, sind vom Anmelder nach Maßgabe der Verordnungen nach den Abs. 3 und 4 mit einem eigenen Anmeldeschein anzumelden. Im Anmeldeschein sind Stückzahl, Art und Warenzeichen der angemeldeten Waren sowie der Name und die Anschrift des Anmelders und des Empfängers der angemeldeten Waren anzugeben; bei Trägermaterial ist überdies die Spieldauer, bei Vervielfältigungsgeräten die Leistungsfähigkeit (Vervielfältigungen je Minute) anzugeben. Der Anmeldeschein ist eine erforderliche Unterlage zur Zollanmeldung im Sinn der zollrechtlichen Vorschriften. Die Anmeldescheine sind von den Zollstellen den Verwertungsgesellschaften, die Ansprüche nach § 42b und in Verbindung damit aus § 69 Abs. 3, § 74 Abs. 7 und § 76 Abs. 4 geltend machen, zu übersenden.
 (2) Von der Anmeldepflicht nach Abs. 1 sind Sendungen ausgenommen, die nach zollrechtlichen Vorschriften eingangsabgabefrei bleiben, im Fall von Trägermaterial überdies Sendungen, die nicht mehr als 100 Stück umfassen.
 (3) Der Bundesminister für Justiz hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu bestimmen, welche nach den Positionen der Kombinierten Nomenklatur (Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den gemeinsamen Zolltarif, ABl. Nr. L 253 vom 11. Oktober 1993, S 1, in der jeweils geltenden Fassung) bezeichnete Waren unter die Anmeldepflicht nach Abs. 1 fallen und welchen Verwertungsgesellschaften die Anmeldescheine zu übersenden sind; die Verordnung hat auch Form und Inhalt des Anmeldescheins zu bestimmen. Die Verordnung hat auf den erforderlichen Verwaltungsaufwand und auf die Bedürfnisse der Verwertungsgesellschaften angemessen Bedacht zu nehmen.
 (4) Der Bundesminister für Justiz kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung weitere Ausnahmen von der Anmeldepflicht vorsehen, wenn das Interesse an der Erleichterung des Warenverkehrs oder der Verwaltungsvereinfachung das Interesse der Verwertungsgesellschaften an der Anmeldung überwiegt.
 (5) Der Anmelder und der im Anmeldeschein genannte Empfänger der angemeldeten Waren haben den in Abs. 1 bezeichneten Verwertungsgesellschaften auf deren Verlangen richtig und vollständig Auskunft über die für die Entstehung der Zahlungspflicht maßgeblichen Umstände zu geben.
 
-## § 91
-<!-- {"label":"§ 91","id":"NOR12038427","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+## § 90b
+<!-- {"label":"§ 90b","id":"NOR40041653","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-II. Abschnitt.
-Strafrechtliche Vorschriften.
-Eingriff.
-§ 91. (1) Wer einen Eingriff der im § 86 Abs. 1 bezeichneten Art begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Der Eingriff ist jedoch dann nicht strafbar, wenn es sich nur um eine unbefugte Vervielfältigung oder um ein unbefugtes Festhalten eines Vortrags oder einer Aufführung jeweils zum eigenen Gebrauch oder unentgeltlich auf Bestellung zum eigenen Gebrauch eines anderen handelt.
-(1a) Ebenso ist zu bestrafen, wer Mittel in Verkehr bringt oder zu Erwerbszwecken besitzt, die ausschließlich dazu bestimmt sind, die unerlaubte Beseitigung oder Umgehung technischer Mechanismen zum Schutz von Computerprogrammen zu erleichtern.
+**Schutz von Computerprogrammen**
+§ 90b. Der Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts an einem Computerprogramm, der sich technischer Mechanismen zum Schutz dieses Programms bedient, kann auf Unterlassung und Beseitigung des dem Gesetz widerstreitenden Zustands klagen, wenn Mittel in Verkehr gebracht oder zu Erwerbszwecken besessen werden, die allein dazu bestimmt sind, die unerlaubte Beseitigung oder Umgehung dieser technischen Mechanismen zu erleichtern. Die §§ 81, 82 Abs. 2 bis 6, §§ 85, 87 Abs. 1 und 2, § 87a Abs. 1, § 88 Abs. 2, §§ 89 und 90 gelten entsprechend.
+
+## § 90c
+<!-- {"label":"§ 90c","id":"NOR40041654","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**Schutz technischer Maßnahmen**
+§ 90c. (1) Der Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts, der sich wirksamer technischer Maßnahmen bedient, um eine Verletzung dieses Rechts zu verhindern oder einzuschränken, kann auf Unterlassung und Beseitigung des dem Gesetz widerstreitenden Zustandes klagen,
+- 1. wenn diese Maßnahmen durch eine Person umgangen werden, der bekannt ist oder den Umständen nach bekannt sein muss, dass sie dieses Ziel verfolgt,
+- 2. wenn Umgehungsmittel hergestellt, eingeführt, verbreitet, verkauft, vermietet und zu kommerziellen Zwecken besessen werden,
+- 3. wenn für den Verkauf oder die Vermietung von Umgehungsmitteln geworben wird oder
+- 4. wenn Umgehungsdienstleistungen erbracht werden.
+(2) Unter wirksamen technischen Maßnahmen sind alle Technologien, Vorrichtungen und Bestandteile zu verstehen, die im normalen Betrieb dazu bestimmt sind, die in Abs. 1 bezeichneten Rechtsverletzungen zu verhindern oder einzuschränken, und die die Erreichung dieses Schutzziels sicherstellen. Diese Voraussetzungen sind nur erfüllt, soweit die Nutzung eines Werks oder sonstigen Schutzgegenstandes kontrolliert wird
+- 1. durch eine Zugangskontrolle,
+- 2. einen Schutzmechanismus wie Verschlüsselung, Verzerrung oder sonstige Umwandlung des Werks oder sonstigen Schutzgegenstands oder
+- 3. durch einen Mechanismus zur Kontrolle der Vervielfältigung.
+(3) Unter Umgehungsmitteln beziehungsweise Umgehungsdienstleistungen sind Vorrichtungen, Erzeugnisse oder Bestandteile beziehungsweise Dienstleistungen zu verstehen,
+- 1. die Gegenstand einer Verkaufsförderung, Werbung oder Vermarktung mit dem Ziel der Umgehung wirksamer technischer Maßnahmen sind,
+- 2. die, abgesehen von der Umgehung wirksamer technischer Maßnahmen, nur einen begrenzten wirtschaftlichen Zweck oder Nutzen haben oder
+- 3. die hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die Umgehung wirksamer technischer Maßnahmen zu ermöglichen oder zu erleichtern.
+(4) Die §§ 81, 82 Abs. 2 bis 6, §§ 85, 87 Abs. 1 und 2, § 87a Abs. 1, § 88 Abs. 2, §§ 89 und 90 gelten entsprechend.
+(5) Die Abs. 1 bis 4 gelten nicht mit Beziehung auf Rechte an Computerprogrammen.
+
+## § 90d
+<!-- {"label":"§ 90d","id":"NOR40041655","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**Schutz von Kennzeichnungen**
+§ 90d. (1) Der Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts, der Kennzeichnungen im Sinne dieser Bestimmung anwendet, kann auf Unterlassung und Beseitigung des dem Gesetz widerstreitenden Zustandes klagen,
+- 1. wenn solche Kennzeichnungen entfernt oder geändert werden,
+- 2. wenn Vervielfältigungsstücke von Werken oder sonstigen Schutzgegenständen, von beziehungsweise auf denen Kennzeichnungen unbefugt entfernt oder geändert worden sind, verbreitet oder zur Verbreitung eingeführt oder für eine Sendung, für eine öffentliche Wiedergabe oder für eine öffentliche Zurverfügungstellung verwendet werden.
+(2) Der Anspruch nach Abs. 1 besteht nur gegen Personen, die die angeführten Handlungen unbefugt und wissentlich vornehmen, wobei ihnen bekannt ist oder den Umständen nach bekannt sein muss, dass sie dadurch die Verletzung eines auf dieses Gesetz gegründeten Ausschließungsrechtes veranlassen, ermöglichen, erleichtern oder verschleiern.
+(3) Unter Kennzeichnungen sind Angaben zu verstehen,
+- 1. die in elektronischer Form festgehalten sind, auch wenn sie durch Zahlen oder in anderer Form verschlüsselt sind,
+- 2. die mit einem Vervielfältigungsstück des Werkes oder sonstigen Schutzgegenstandes verbunden sind oder in Zusammenhang mit dem Werk oder sonstigen Schutzgegenstand gesendet, öffentlich wiedergegeben oder der Öffentlichkeit zur Verfügung gestellt werden und
+- 3. die folgenden Inhalt haben:
+  - a) die Bezeichnung des Werkes oder sonstigen Schutzgegenstandes, des Urhebers oder jedes anderen Rechtsinhabers, sofern alle diese Angaben vom Rechtsinhaber stammen, oder
+  - b) die Modalitäten und Bedingungen für die Nutzung des Werkes oder sonstigen Schutzgegenstands.
+(4) Die §§ 81, 82 Abs. 2 bis 6, §§ 85, 87 Abs. 1 und 2, § 87a Abs. 1, § 88 Abs. 2, §§ 89 und 90 gelten entsprechend.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR40041656","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+
+**II. Abschnitt.**
+**Strafrechtliche Vorschriften.**
+**Eingriff.**
+§ 91. (1) Wer einen Eingriff der im § 86 Abs. 1, § 90b, § 90c Abs. 1 oder § 90d Abs. 1 bezeichneten Art begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Der Eingriff ist jedoch dann nicht strafbar, wenn es sich nur um eine unbefugte Vervielfältigung oder um ein unbefugtes Festhalten eines Vortrags oder einer Aufführung jeweils zum eigenen Gebrauch oder unentgeltlich auf Bestellung zum eigenen Gebrauch eines anderen handelt.
+(Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 32/2003)
 (2) Ebenso ist zu bestrafen, wer als Inhaber oder Leiter eines Unternehmens einen im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangenen Eingriff dieser Art (Abs. 1 und 1a) nicht verhindert.
 (2a) Wer eine nach den Abs. 1, 1a oder 2 strafbare Handlung gewerbsmäßig begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Der Täter ist nur auf Verlangen des in seinem Recht Verletzten zu verfolgen.
@@ -1033,22 +1122,21 @@ Eingriff.
 (5) Das Strafverfahren obliegt dem Einzelrichter des Gerichtshofes erster Instanz.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12036618","since":"1993-03-01","amended_by":"BGBl. Nr. 93/1993"} -->
+<!-- {"label":"§ 92","id":"NOR40041657","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Vernichtung und Unbrauchbarmachung von
-Eingriffsgegenständen und Eingriffsmitteln.
-§ 92. (1) In dem Urteil, womit ein Angeklagter des Vergehens nach § 91 schuldig erkannt wird, ist auf Antrag des Privatanklägers die Vernichtung der zur widerrechtlichen Verbreitung bestimmten Eingriffsgegenstände sowie die Unbrauchbarmachung der ausschließlich zur widerrechtlichen Vervielfältigung bestimmten und der im § 91 Abs. 1a bezeichneten Eingriffsmittel anzuordnen. Solche Eingriffsgegenstände und Eingriffsmittel unterliegen diesen Maßnahmen ohne Rücksicht darauf, wem sie gehören. Bauten sind diesen Maßnahmen nicht unterworfen. Die Vorschriften des § 82, Absatz 3, gelten entsprechend.
+**Vernichtung und Unbrauchbarmachung von Eingriffsgegenständen und Eingriffsmitteln.**
+§ 92. (1) In dem Urteil, womit ein Angeklagter des Vergehens nach § 91 schuldig erkannt wird, ist auf Antrag des Privatanklägers die Vernichtung der zur widerrechtlichen Verbreitung bestimmten Eingriffsgegenstände sowie die Unbrauchbarmachung der ausschließlich oder überwiegend zur widerrechtlichen Vervielfältigung bestimmten und der im § 90b sowie im § 90c Abs. 3 bezeichneten Eingriffsmittel anzuordnen. Solche Eingriffsgegenstände und Eingriffsmittel unterliegen diesen Maßnahmen ohne Rücksicht darauf, wem sie gehören. Bauten sind diesen Maßnahmen nicht unterworfen. Die Vorschriften des § 82, Absatz 3, gelten entsprechend.
 (2) Kann keine bestimmte Person verfolgt oder verurteilt werden, so hat das Strafgericht auf Antrag des Verletzten die im Absatz 1 bezeichneten Maßnahmen im freisprechenden Erkenntnis oder in einem selbständigen Verfahren anzuordnen, wenn die übrigen Voraussetzungen dieser Maßnahmen vorliegen. Im selbständigen Verfahren erkennt hierüber das Gericht, das zur Durchführung des Strafverfahrens zuständig wäre, nachdem die etwa erforderlichen Erhebungen gepflogen worden sind, nach mündlicher Verhandlung durch Urteil. Auf die Verhandlung, die Entscheidung und ihre Veröffentlichung sowie auf die Anfechtung der Entscheidung sind die Vorschriften entsprechend anzuwenden, die für die Entscheidung über den Strafanspruch gelten. Für den Kostenersatz gelten dem Sinne nach die allgemeinen Vorschriften über den Ersatz der Kosten des Strafverfahrens; wird dem Antrag stattgegeben, so trifft die Kostenersatzpflicht die an dem Verfahren als Gegner des Antragstellers Beteiligten.
 (3) In den Fällen der Absätze 1 und 2 sind, soweit es möglich ist, auch die Eigentümer der der Vernichtung oder Unbrauchbarmachung unterliegenden Gegenstände zur Verhandlung zu laden. Sie sind, soweit es sich um die gesetzlichen Voraussetzungen dieser Maßnahmen handelt, berechtigt, tatsächliche Umstände, vorzubringen, Anträge zu stellen und gegen die Entscheidung die nach der Strafprozeßordnung zulässigen Rechtsmittel zu ergreifen. Wegen Nichtigkeit können sie das Urteil auch dann anfechten, wenn das Gericht die ihm nach den Absätzen 1 und 2 zustehenden Befugnisse überschritten hat. Sie können ihre Sache selbst oder durch einen Bevollmächtigten führen und sich eines Rechtsbeistandes aus der Zahl der in die Verteidigerliste eingetragenen Personen bedienen. Die Frist zur Erhebung von Rechtsmitteln beginnt für sie mit der Verkündung des Urteils, auch wenn sie dabei nicht anwesend waren. Gegen ein in ihrer Abwesenheit gefälltes Urteil können sie keinen Einspruch erheben.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12024501","since":"1936-07-01"} -->
+<!-- {"label":"§ 93","id":"NOR40041658","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
 
-Beschlagnahme.
+**Beschlagnahme.**
 § 93. (1) Zur Sicherung der auf Grund des § 92 beantragten Maßnahmen können die ihnen unterliegenden Eingriffsgegenstände und Eingriffsmittel auf Antrag des Privatanklägers vom Strafgericht in Beschlag genommen werden.
 (2) Das Strafgericht hat über einen solchen Antrag sofort zu entscheiden. Es kann die Bewilligung der Beschlagnahme von dem Erlag einer Sicherstellung abhängig machen. Die Beschlagnahme ist auf das unbedingt notwendige Maß zu beschränken. Sie muß aufgehoben werden, wenn eine angemessene Sicherheit dafür geleistet wird, daß die beschlagnahmten Gegenstände nicht auf eine unerlaubte Art benutzt und dem Zugriff des Gerichtes nicht entzogen werden.
 (3) Wird die Beschlagnahme nicht schon früher aufgehoben, so bleibt sie bis zur rechtskräftigen Erledigung des Verfahrens über den Antrag auf Vernichtung der Eingriffsgegenstände oder Unbrauchbarmachung der Eingriffsmittel und, wenn im Urteil hierauf erkannt wird, bis zur Vollstreckung der angeordneten Maßnahmen aufrecht.
-(4) Gegen Beschlüsse, betreffend die Anordnung, Einschränkung oder Aufhebung der Beschlagnahme, kann binnen drei Tagen Beschwerde erhoben werden; sie hat nur dann aufschiebende Wirkung, wenn sie sich gegen die Aufhebung oder Beschränkung der Beschlagnahme richtet.
+(4) Gegen Beschlüsse, betreffend die Anordnung, Einschränkung oder Aufhebung der Beschlagnahme, kann binnen 14 Tagen Beschwerde erhoben werden; sie hat nur dann aufschiebende Wirkung, wenn sie sich gegen die Aufhebung oder Beschränkung der Beschlagnahme richtet.
 (5) Erkennt das Gericht nicht auf Vernichtung oder Unbrauchbarmachung der beschlagnahmten Gegenstände, so hat der Antragsteller dem von der Beschlagnahme Betroffenen alle hiedurch verursachten vermögensrechtlichen Nachteile zu ersetzen. Kommt es infolge einer von den Parteien getroffenen Vereinbarung zu keiner Entscheidung über den Antrag auf Vernichtung oder Unbrauchbarmachung, so kann der Betroffene den Anspruch auf Ersatz nur erheben, wenn er sich ihn in der Vereinbarung vorbehalten hat.
 (6) Der Anspruch auf den nach Absatz 5 gebührenden Ersatz ist im ordentlichen Rechtswege geltend zu machen.
 
@@ -1212,12 +1300,12 @@ Beschlagnahme.
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160366","since":"1998-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40041659","since":"2003-07-01"} -->
 
 **Artikel II**
 **Beziehung zum Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 25/1998, zu BGBl. Nr. 111/1936)**
-Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 96/9/EG des Europäischen Parlaments und des Rates über den rechtlichen Schutz von Datenbanken, ABl. Nr. L 77 vom 27. März 1996, S 20, angepaßt.
+**(Anm.: aus BGBl. I Nr. 32/2003, zu den §§ 12, 15, 16, 18, 18a, 24, 40h, 41, 41a, 42, 42a, 42b, 42c, 42d, 43, 44, 45, 46, 47, 51, 52, 54, 56a, 56c, 57, 59c, 68, 69, 71a, 72, 74, 76, 76a, 76d, 81, 82, 86, 87, 87a, 87b, 90a, 90b, 90c, 90d, 91, 92 und 93, BGBl. Nr. 111/1936)**
+Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 2001/29/EG des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Aspekte des Urheberrechts und der verwandten Schutzrechte in der Informationsgesellschaft, ABl. Nr. L 167 vom 22. Juni 2001, S 10, angepasst.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160192","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
@@ -1228,11 +1316,9 @@ Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 96/9/EG d
 (3) Hat der Urheber (§ 10 Abs. 2 Urheberrechtsgesetz) vor dem Inkrafttreten dieses Bundesgesetzes ein Werknutzungsrecht begründet oder eine Werknutzungsbewilligung erteilt, so erstreckt sich diese Verfügung im Zweifel nicht auf den Zeitraum der durch Abs. 1 bewirkten Verlängerung der Schutzfristen; wer jedoch ein Werknutzungsrecht oder eine Werknutzungsbewilligung gegen Entgelt erworben hat, bleibt gegen Bezahlung einer angemessenen Vergütung zur Werknutzung auch während dieser Verlängerung berechtigt. Dies gilt entsprechend für Verfügungen über die geschützten Rechte an den im Abs. 1 lit. b bis d genannten Vorträgen und Aufführungen, Lichtbildern und Schallträgern.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160367","since":"1998-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40041660","since":"2003-07-01"} -->
 
 **Artikel IV**
-**Anwendung auf bestehende Datenbankwerke und Datenbanken**
-**(Anm.: aus BGBl. I Nr. 25/1998, zu den §§ 40f bis 40h und §§ 76c bis 76e, BGBl. Nr. 111/1936)**
-(1) Die §§ 40f bis 40h UrhG in der Fassung dieses Bundesgesetzes gelten auch für Datenbankwerke, die vor dem 1. Jänner 1998 geschaffen worden sind.
-(2) Die §§ 76c bis 76e UrhG in der Fassung dieses Bundesgesetzes gelten auch für Datenbanken, deren Herstellung zwischen dem 1. Jänner 1983 und dem 31. Dezember 1997 abgeschlossen worden ist. Die Schutzfrist beginnt in diesen Fällen am 1. Jänner 1998.
-(3) § 40h Abs. 2 und § 76e UrhG in der Fassung dieses Bundesgesetzes sind nicht auf Verträge anzuwenden, die vor dem 1. Jänner 1998 geschlossen worden sind.
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 32/2003, zu den §§ 12, 15, 16, 18, 18a, 24, 40h, 41, 41a, 42, 42a, 42b, 42c, 42d, 43, 44, 45, 46, 47, 51, 52, 54, 56a, 56c, 57, 59c, 68, 69, 71a, 72, 74, 76, 76a, 76d, 81, 82, 86, 87, 87a, 87b, 90a, 90b, 90c, 90d, 91, 92 und 93, BGBl. Nr. 111/1936)**
+Die Gesetzmäßigkeit von Vervielfältigungsstücken eines Werks, der Aufzeichnung eines Vortrags oder einer Aufführung, eines Lichtbildes, eines Schallträgers oder der Aufzeichnung einer Rundfunksendung, die vor dem In-Kraft-Treten dieses Gesetzes hergestellt worden sind, ist nach der bisher geltenden Rechtslage zu beurteilen. Soweit die Verbreitung von Vervielfältigungsstücken nach der bisher geltenden Rechtslage zulässig ist, dürfen sie auch weiterhin frei verbreitet werden.
