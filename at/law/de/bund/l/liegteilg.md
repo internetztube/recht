@@ -173,11 +173,6 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 **IV. Übereinstimmung des Grundbuches und der Grundbuchsmappe mit dem Grundkataster.**
 § 26. Soweit die Eintragungen im Gutsbestandsblatte des Grundbuches sich auf Tatsachen beziehen, die aus dem Grundkataster ersichtlich sind, hat das Gericht Veränderungen auf Grund des Anmeldungsbogens ohne Einvernehmung der Parteien von Amts wegen durchzuführen, wenn sich aus dem Grundbuchsstande keine Hindernisse ergeben.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR12023833","since":"1975-07-01"} -->
-
-(Anm.: § 27. aufgehoben durch Art. II Z 2, BGBl. Nr. 238/1975.)
-
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12023835","since":"1969-01-01"} -->
 
