@@ -276,7 +276,7 @@ Mitverwendung an einer Schule im Ausland
 § 14. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12109582","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12110393","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 13 Abs. 1 enthaltene Zitierung.
@@ -304,6 +304,7 @@ Mitverwendung an einer Schule im Ausland
 - 5. die Aufhebung der Anlage 5 Z 5
   - a) hinsichtlich der 1. und 2. Klassen der Fachschulen für wirtschaftliche Berufe mit Ablauf des 31. August 1994,
   - b) hinsichtlich der 3. Klassen der Fachschulen für wirtschaftliche Berufe mit Ablauf des 31. August 1995.
+(10) § 8 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. September 1995 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
