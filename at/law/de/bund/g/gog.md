@@ -720,6 +720,28 @@ Amtshilfe der Sozialversicherungsträger
 
 § 89i. Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
 
+## § 89j
+<!-- {"label":"§ 89j","id":"NOR12016284","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+Ediktsdatei
+§ 89j. (1) Der Bundesminister für Justiz hat eine allgemein zugängliche Datenbank (Ediktsdatei) einzurichten, in die von den Gerichten die Daten jener gerichtlichen Bekanntmachungen aufzunehmen sind, die auf Grund gesetzlicher Vorschriften durch die Aufnahme in die Ediktsdatei bekanntzumachen sind. Wird eine solche Bekanntmachung angeordnet, so treten ihre Wirkungen mit der Aufnahme ihrer Daten in die Ediktsdatei ein.
+(2) Die Daten gerichtlicher Bekanntmachungen, die nicht durch die Aufnahme in die Ediktsdatei bekanntzumachen sind, können zur Erleichterung ihrer Kenntnisnahme nach Maßgabe des Abs. 3 Z 4 in die Ediktsdatei aufgenommen werden; einer solchen Aufnahme in die Ediktsdatei kommt die Wirkung einer gerichtlichen Bekanntmachung jedoch nicht zu.
+(3) Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch durch Verordnung insbesondere festzulegen,
+- 1. welche Übermittlungsstellen für die Abfrage einzurichten sind,
+- 2. welche Abfragen anhand bestimmter Kriterien (etwa zeitliche oder örtliche Grenzen, Verfahrensumstände, Verfahrensarten oder Namen), die eine Vielzahl von Ergebnissen erwarten lassen, auch zulässig und wie diese durchzuführen sind (Sammelabfragen),
+- 3. welche Bedingungen für einen sicheren Betrieb der Ediktsdatei einzuhalten sind sowie
+- 4. - im Fall des Abs. 2 - welche Daten ab welchem Zeitpunkt von den Gerichten in die Ediktsdatei aufzunehmen sind und ab welchem Zeitpunkt diese Daten zur Abfrage nicht mehr zur Verfügung zu stehen haben.
+(4) Fehler von Dateneingaben in die Ediktsdatei und fehlerhafte Abfragemöglichkeiten sind auf Antrag oder von Amts wegen von dem Gericht zu berichtigen, das für jenes Verfahren zuständig ist, in dem die Bekanntmachung vorgenommen worden ist. Der Antrag kann von jedem gestellt werden, der von einem Fehler der Dateneingabe oder ihrer Abfragbarkeit betroffen ist.
+(5) Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung der Ediktsdatei haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+
+## § 89k
+<!-- {"label":"§ 89k","id":"NOR12016285","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+§ 89k. (1) Jedermann kann in die Ediktsdatei durch eine Abfrage mittels automationsunterstützter Datenübermittlung Einsicht nehmen.
+(2) Von allen Bezirksgerichten und von den Gerichtshöfen erster Instanz ist eine Einsicht in die Ediktsdatei durch die Erteilung eines Ausdrucks zu gewähren; von einem Gerichtshof erster Instanz aber nur dann, wenn er für ein Verfahren zuständig ist, in dem die nachgefragten Daten bekanntgemacht werden könnten.
+(3) Kurze Mitteilungen aus der Ediktsdatei sind von den nach Abs. 2 zuständigen Gerichten jedoch mündlich zu erteilen; statt dessen kann eine dementsprechende Einsicht in die Ediktsdatei mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
+(4) Kann eine Einsicht durch Sammelabfrage nicht automationsunterstützt vorgenommen werden, so ist sie schriftlich bei einem Gericht zu beantragen, das für eines der Verfahren zuständig ist, in dem die nachgefragten Daten bekanntgemacht werden könnten.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
