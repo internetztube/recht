@@ -33,6 +33,13 @@ language_status: "official"
 (4) Die Bestimmungen der Abs. 2 und 3 gelten auch, wenn die Stelle des Präsidenten unbesetzt ist.
 (5) Der Präsident kann dem Vizepräsidenten auch, abgesehen vom Falle des Abs. 2, den Vorsitz bei Verhandlungen und Beratungen übertragen. Der Vizepräsident ist berechtigt, an den Verhandlungen, in denen er nicht den Vorsitz führt, als Stimmführer teilzunehmen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12004551","since":"1967-07-01"} -->
+
+§ 5. (1) Der Präsident, der Vizepräsident und die übrigen Mitglieder des Verfassungsgerichtshofes erhalten, wenn sie mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit die ihnen im Monat des Ausscheidens gebührende Geldentschädigung.
+(2) Die Geldentschädigung nach Abs. 1 gebührt nicht, wenn die Amtstätigkeit infolge eines der in § 10 Abs. 1 lit. b oder c genannten Gründe endet.
+(3) (Anm.: Aufgehoben durch BG BGBl. Nr. 200/1967.)
+
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR12004553","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
 
@@ -59,11 +66,6 @@ language_status: "official"
 <!-- {"label":"§ 5g","id":"NOR12004558","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
 
 § 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
-
-## § 5h
-<!-- {"label":"§ 5h","id":"NOR12004559","since":"1965-01-01"} -->
-
-§ 5h. Die Empfänger von Ruhe(Versorgungs)bezügen nach den Bestimmungen der §§ 5b bis 5g, die nicht nach anderen gesetzlichen Bestimmungen krankenversichert sind, unterliegen der Krankenversicherungspflicht nach Maßgabe der Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94/1937; hiebei gilt als Dienstgeber der Bund. Die Ruhe(Versorgungs)bezüge gelten als Bezüge im Sinne des Bundesangestellten-Krankenversicherungsgesetzes 1937.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12004562","since":"1953-07-05"} -->
