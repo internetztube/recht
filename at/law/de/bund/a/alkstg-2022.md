@@ -387,11 +387,11 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 (3) Spirituskontrollmeßapparate und Probenmeßhähne sind vom Bundesamt für Eich- und Vermessungswesen zur Eichung zuzulassen, wenn die Zweckmäßigkeit ihrer Einrichtung und die Tauglichkeit im Hinblick auf die Erfordernisse dieses Bundesgesetzes erfüllt werden. Bei Wiederholungsprüfungen ist die Meßrichtigkeit von Spirituskontrollmeßapparaten und Probenmeßhähnen durch das Zollamt zu prüfen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12053358","since":"1995-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40047848","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Sammelgefäße**
 § 30. (1) Sammelgefäße sind Behälter, in welchen der Alkohol bis zur Entnahme zur Alkoholfeststellung aufbewahrt wird.
-(2) Die Verwendung von Sammelgefäßen ist zu gestatten, wenn nur unter erheblichen Kosten ein Spirituskontrollmeßapparat installiert werden kann, sofern die Gefäße die Alkoholmenge fassen, die in der Verschlußbrennerei innerhalb eines Kalendermonats gewonnen werden kann. Die Finanzlandesdirektion, in deren Bereich der Betrieb gelegen ist, dessen Herstellungsanlage verschlußsicher eingerichtet werden soll, kann die Verwendung von Sammelgefäßen mit kleinerem Rauminhalt zulassen, wenn dies mit dem Umfang des Brennereibetriebes und mit den Grundsätzen einer sparsamen Verwaltung vereinbar ist.
+(2) Die Verwendung von Sammelgefäßen ist zu gestatten, wenn nur unter erheblichen Kosten ein Spirituskontrollmeßapparat installiert werden kann, sofern die Gefäße die Alkoholmenge fassen, die in der Verschlußbrennerei innerhalb eines Kalendermonats gewonnen werden kann. Das Zollamt, in dessen Bereich der Betrieb gelegen ist, dessen Herstellungsanlage verschlußsicher eingerichtet werden soll, kann die Verwendung von Sammelgefäßen mit kleinerem Rauminhalt zulassen, wenn dies mit dem Umfang des Brennereibetriebes und mit den Grundsätzen einer sparsamen Verwaltung vereinbar ist.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40014306","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -589,7 +589,7 @@ verwendet werden.
 (5) Der Inhaber des Steuerlagers hat das Erzeugnis unverzüglich auszuführen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40014340","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 46","id":"NOR40047849","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
 § 46. (1) Wird ein Erzeugnis während der Beförderung nach den §§ 38, 39, 45 oder 48 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, dass es nachweislich untergegangen ist. Schwund steht dem Untergang gleich. Ein Erzeugnis gilt als entzogen, wenn es In den Fällen des § 38 Abs. 3, des § 39 Abs. 2 oder der §§ 45 Abs. 5 und 48 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt wird.
@@ -604,7 +604,7 @@ gilt es als im Steuergebiet dem Steueraussetzungsverfahren entzogen.
 - 1. der Versender,
 - 2. neben dem Versender auch der Empfänger im Steuergebiet, wenn er vor Entstehung der Steuerschuld die Gewahrsame am Erzeugnis erlangt hat,
 - 3. neben dem Versender auch der Beförderer oder Eigentümer des Erzeugnisses, sofern dieser für das innergemeinschaftliche Steuerversandverfahren an Stelle des Versenders Sicherheit geleistet hat.
-Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck. Wird für ein Erzeugnis, das im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass das betreffende Erzeugnis an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreien Erzeugnissen oder von Erzeugnissen unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
+Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck. Wird für ein Erzeugnis, das im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass das betreffende Erzeugnis an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreien Erzeugnissen oder von Erzeugnissen unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
 (6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben oder dass das Erzeugnis nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, an das der zu erstattende Betrag entrichtet wurde.
 
 ## § 47
@@ -620,7 +620,7 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Di
 (2) Das Erzeugnis ist unverzüglich in das Steuerlager oder den Verwendungsbetrieb zu verbringen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40014342","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 49","id":"NOR40047850","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Verbringen außerhalb des Steueraussetzungsverfahrens**
 **Bezug zu gewerblichen Zwecken**
@@ -629,9 +629,9 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Di
 - 2. das außerhalb des Steuergebietes in Empfang genommene Erzeugnis in das Steuergebiet verbringt oder verbringen läßt.
 Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
 (2) Wird ein Erzeugnis aus dem freien Verkehr eines anderen Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, daß es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird. Steuerschuldner ist, wer es in Gewahrsame hält oder verwendet.
-(3) Wer ein Erzeugnis nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Hauptzollamt Innsbruck zu erstatten.
+(3) Wer ein Erzeugnis nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Zollamt Innsbruck zu erstatten.
 (4) In der Anzeige sind die Art des Erzeugnisses, die voraussichtlich benötigte Menge und der Zweck anzugeben, für den das Erzeugnis bezogen, in Gewahrsame gehalten oder verwendet werden soll; dabei ist auch anzugeben, ob gleichartige Erzeugnisse des freien Verkehrs gehandelt, gelagert oder verwendet werden.
-(5) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung dessen beim Hauptzollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
+(5) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung dessen beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12053378","since":"1995-01-01"} -->
@@ -653,7 +653,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (3) Die Steuerschuld für ein Erzeugnis, das nicht steuerfrei ist, entsteht mit dem Verbringen in das Steuergebiet. Steuerschuldner ist die natürliche Person, die das Erzeugnis in das Steuergebiet verbringt oder durch einen nicht gewerblich tätig werdenden Beförderer verbringen läßt. Es gelten die Bestimmungen des § 49 Abs. 3 bis 5.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40014344","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40047851","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Versandhandel**
 § 52. (1) Versandhandel betreibt, wer ein Erzeugnis aus dem freien Verkehr des Mitgliedstaates, in dem er seinen Geschäftssitz hat, an Privatpersonen in anderen Mitgliedstaaten liefert und den Versand des Erzeugnisses an den Erwerber selbst durchführt oder durch andere durchführen läßt (Versandhändler). Als Privatpersonen im Sinne dieser Bestimmung gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des Umsatzsteuergesetzes der Umsatzsteuer unterliegen.
@@ -662,21 +662,21 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (4) Der Steuerschuldner hat für ein Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem im Abs. 3 bezeichneten Zollamt eine Steueranmeldung abzugeben und darin die Steuer selbst zu berechnen. Die Steuer ist spätestens bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Wurde ein Beauftragter (Abs. 5) zugelassen, richtet sich die Zuständigkeit nach Abs. 6.
 (5) Auf Antrag des Versandhändlers kann eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Der Beauftragte wird neben dem Versandhändler Steuerschuldner und hat die sonstigen steuerlichen Pflichten des Versandhändlers zu erfüllen.
 (6) Der Antrag (Abs. 5) ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Name oder die Firma, der Geschäftssitz des Versandhändlers und des Beauftragten, Art und Menge des zu liefernden Erzeugnisses sowie die Höhe der voraussichtlich während zweier Kalendermonaten entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
-(7) Soll ein Erzeugnis nicht nur gelegentlich im Versandhandel geliefert werden, kann das Hauptzollamt Innsbruck auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird.
+(7) Soll ein Erzeugnis nicht nur gelegentlich im Versandhandel geliefert werden, kann das Zollamt Innsbruck auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird.
 (8) Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2 und 4 sinngemäß.
 (9) Wer beabsichtigt, ein Erzeugnis des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies schriftlich bei dem Zollamt anzuzeigen, in dessen Bereich er seinen Geschäftssitz hat. In der Anzeige sind die Art und Menge des Erzeugnisses und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12055419","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 53","id":"NOR40047852","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Verbringen zu gewerblichen Zwecken in andere Mitgliedstaaten oder über das Gebiet anderer Mitgliedstaaten**
 § 53. (1) Wer ein Erzeugnis des freien Verkehrs zu gewerblichen Zwecken, ausgenommen im Versandhandel, in andere Mitgliedstaaten verbringen will, hat das vereinfachte Begleitdokument (§ 50) auszufertigen. Der Lieferer hat die erste Ausfertigung des Begleitdokuments zu seinen Aufzeichnungen zu nehmen. Der Beförderer hat die zweite und dritte Ausfertigung des Begleitdokuments bei der Beförderung des Erzeugnisses mitzuführen.
-(2) In den Fällen des Abs. 1 hat der Lieferer vor der ersten derartigen Verbringung dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck schriftlich anzuzeigen.
-(3) Wird ein Erzeugnis des freien Verkehrs von einem Ort des Steuergebietes auf einem geeigneten Transportweg durch das Gebiet eines anderen Mitgliedstaates zu einem Bestimmungsort im Steuergebiet befördert, ist das Begleitdokument nach § 50 Abs. 1 zu verwenden. Weiters hat der Lieferer die beabsichtigte Beförderung dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck schriftlich anzuzeigen. Der Empfänger hat den Empfang des Erzeugnisses auf dem Begleitdokument zu bestätigen und das Dokument zu seinen Aufzeichnungen zu nehmen.
+(2) In den Fällen des Abs. 1 hat der Lieferer vor der ersten derartigen Verbringung dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck schriftlich anzuzeigen.
+(3) Wird ein Erzeugnis des freien Verkehrs von einem Ort des Steuergebietes auf einem geeigneten Transportweg durch das Gebiet eines anderen Mitgliedstaates zu einem Bestimmungsort im Steuergebiet befördert, ist das Begleitdokument nach § 50 Abs. 1 zu verwenden. Weiters hat der Lieferer die beabsichtigte Beförderung dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck schriftlich anzuzeigen. Der Empfänger hat den Empfang des Erzeugnisses auf dem Begleitdokument zu bestätigen und das Dokument zu seinen Aufzeichnungen zu nehmen.
 (4) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Verbringungen im Sinne des Abs. 3 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40014345","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40047853","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 Steuererstattung oder Steuervergütung bei Verbringen zu gewerblichen
 Zwecken in andere Mitgliedstaaten oder Drittländer
@@ -687,7 +687,7 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (3) Eine Erstattung oder Vergütung nach Abs. 1 wird nur gewährt, wenn das Verfahren nach § 52 oder § 53 eingehalten, die Verbringung dem im Abs. 6 genannten Zollamt vorher angezeigt worden ist und der Berechtigte (Abs. 4) in den Fällen des Abs. 1 Z 1 eine amtliche Bestätigung des anderen Mitgliedstaates darüber, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist, oder in den Fällen des Abs. 1 Z 2 einen Nachweis des Ausgangs des Erzeugnisses aus dem Zollgebiet vorlegt. Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen und wenn Steuerbelange dadurch nicht beeinträchtigt werden kann das Zollamt in Fällen, in denen ein Erzeugnis nicht unmittelbar in ein Drittland ausgeführt werden soll, die Anwendung des Verfahrens nach § 45 dieses Bundesgesetzes jedoch nicht zumutbar ist, zulassen, dass nach Vorliegen eines Nachweises des Ausgangs des Erzeugnisses aus dem Zollgebiet eine Erstattung oder Vergütung nach Abs. 1 Z 2 gewährt wird.
 (4) Erstattungs- oder vergütungsberechtigt ist derjenige, auf dessen Rechnung das Erzeugnis in den anderen Mitgliedstaat verbracht oder in das Drittland ausgeführt wurde.
 (5) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Erzeugnisses folgenden Kalenderjahres zu stellen. Der Inhaber eines Steuerlagers oder ein berechtigter Empfänger kann die Erstattung oder Vergütung der Steuer mit der Steueranmeldung (§ 10) geltend machen und selbst berechnen. Die Vornahme einer solchen Berechnung gilt als Antrag im Sinne des ersten Satzes. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Alkoholsteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im § 10 Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
-(6) Die Erstattung oder Vergütung der Alkoholsteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen dem Hauptzollamt Innsbruck.
+(6) Die Erstattung oder Vergütung der Alkoholsteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen dem Zollamt Innsbruck.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12053383","since":"1995-01-01"} -->
