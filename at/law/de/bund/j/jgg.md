@@ -190,11 +190,11 @@ language_status: "official"
 § 31. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für Jugendstrafsachen die allgemeinen Vorschriften für das Strafverfahren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12040891","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 32","id":"NOR40059117","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 32. (1) Die §§ 427, 455 Abs. 2, 459 zweiter und dritter Satz und 478 StPO sind bei jugendlichen Beschuldigten nicht anzuwenden; ein trotz Ausbleiben des jugendlichen Beschuldigten von der Hauptverhandlung gefälltes Urteil ist nichtig.
-(2) Ein Protokollsvermerk (§ 458 Abs. 2 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
+(2) Ein Protokollsvermerk (§§ 271a Abs. 3 und 458 Abs. 2 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
 (3) Gegen Entscheidungen der Gerichte in Jugendstrafsachen steht den Beteiligten, soweit nicht der Rechtszug ausdrücklich ausgeschlossen oder anders geregelt ist, das binnen vierzehn Tagen einzubringende Rechtsmittel der Beschwerde an den übergeordneten Gerichtshof zu.
 
 ## § 33
@@ -435,10 +435,10 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 § 59. Erfordert die Eigenart eines jugendlichen Strafgefangenen ein Abweichen vom regelmäßigen Strafvollzug, so hat der Anstaltsleiter die notwendigen Abweichungen von den Vorschriften des Strafvollzugsgesetzes und dieses Abschnittes anzuordnen. Dabei dürfen jedoch die dem Strafgefangenen eingeräumten Rechte nicht beeinträchtigt werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12037077","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 60","id":"NOR40059162","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **Kosten des Strafvollzuges**
-§ 60. Die Arbeitsvergütung ist den wegen einer Jugendstraftat verurteilten Personen in gleicher Weise wie Erwachsenen gutzuschreiben. Im übrigen sind sie zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nicht verpflichtet.
+§ 60. Die Arbeitsvergütung ist den wegen einer Jugendstraftat verurteilten Personen in gleicher Weise wie Erwachsenen gutzuschreiben. Im Übrigen sind Jugendliche und erwachsene Strafgefangene, solange sie dem Jugendstrafvollzug unterstellt sind, zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nicht verpflichtet.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR40041481","since":"2003-06-07"} -->
