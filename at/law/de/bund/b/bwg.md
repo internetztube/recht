@@ -1795,9 +1795,9 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 (5) Gegen die Abweisung des Antrages auf Anordnung der Geschäftsaufsicht, gegen die Aufhebung der Geschäftsaufsicht sowie gegen Beschlüsse, womit die Höhe der Vergütung der Aufsichtsperson und der ihr zu ersetzenden Barauslagen bestimmt wird, steht dem Kreditinstitut der Rekurs offen. Andere Entscheidungen können nicht angefochten werden. Gegen die Entscheidungen des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12052460","since":"1994-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR12055930","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 91. Auf öffentliche Bekanntmachungen sind die Vorschriften des § 117 Abs. 2 ZPO entsprechend anzuwenden.
+§ 91. Für die öffentlichen Bekanntmachungen gelten die Vorschriften der Konkursordnung.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12055185","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
