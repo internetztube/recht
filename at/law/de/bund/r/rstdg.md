@@ -66,15 +66,15 @@ Ich gelobe, daß ich die Verfassung und die Gesetze der Republik Österreich unv
 § 6. Die dienstliche Anwesenheit des Richteramtsanwärters hat sich nach den Erfordernissen der Ausbildung zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12103635","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 7","id":"NOR12107789","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Kündigung des Dienstverhältnisses.
+**Kündigung des Dienstverhältnisses**
 § 7. (1) Das Dienstverhältnis kann vom Präsidenten des Oberlandesgerichtes mit Bescheid zum Ende jedes Kalendermonates gekündigt werden. Die Kündigungsfrist beträgt während des ersten halben Jahres des richterlichen Vorbereitungsdienstes ein Monat, danach zwei Monate und nach dem zweiten Jahr des richterlichen Vorbereitungsdienstes drei Monate. Bei der Berechnung der Dauer des richterlichen Vorbereitungsdienstes ist § 13 sinngemäß anzuwenden.
 (2) Kündigungsgründe sind:
 - 1. Mangel oder Wegfall eines Aufnahmeerfordernisses;
 - 2. Nichtablegung der Richteramtsprüfung innerhalb eines halben Jahres oder Nichtbestehen der wiederholten Richteramtsprüfung innerhalb eines Jahres nach Beendigung des vierjährigen Ausbildungsdienstes;
-- 3. Nichtaufnahme in drei Besetzungsvorschläge für Planstellen eines Richters des Bezirksgerichtes bei aufrechter Bewerbung trotz zahlenmäßiger Nichtausschöpfung der Besetzungsvorschläge;
-- 4. Nichtbewerbung nach Erfüllung der Ernennungserfordernisse um zwei verschiedene Planstellen eines Richters des Bezirksgerichtes trotz jeweiliger nachweislicher Aufforderung durch den Präsidenten des Oberlandesgerichtes;
+- 3. Nichtaufnahme in drei Besetzungsvorschläge für Planstellen eines Richters des Bezirksgerichtes oder eines Richters für den Sprengel des Oberlandesgerichtes bei aufrechter Bewerbung trotz zahlenmäßiger Nichtausschöpfung der Besetzungsvorschläge;
+- 4. Nichtbewerbung nach Erfüllung der Ernennungserfordernisse um zwei verschiedene Planstellen eines Richters des Bezirksgerichtes oder eines Richters für den Sprengel des Oberlandesgerichtes trotz jeweiliger nachweislicher Aufforderung durch den Präsidenten des Oberlandesgerichtes;
 - 5. unbefriedigender Arbeitserfolg;
 - 6. pflichtwidriges Verhalten im oder außer Dienst.
 (3) Die Kündigung wegen pflichtwidrigen Verhaltens ist während eines Disziplinarverfahrens über dieses Verhalten unzulässig. Die Kündigung ist auch unzulässig, wenn das pflichtwidrige Verhalten Gegenstand eines Disziplinarverfahrens gewesen ist, das durch Einstellung oder Freispruch geendet hat.
@@ -313,7 +313,7 @@ Bewerbungsgesuche.
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12107793","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 32","id":"NOR12107794","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Besetzungsvorschläge.
 § 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
@@ -363,60 +363,68 @@ Hindernis des Angehörigenverhältnisses
 § 35. Der Bewerber hat im Bewerbungsgesuch auf ein Angehörigenverhältnis nach § 34 zu einem Richter des Gerichtes, bei dem die Planstelle zu besetzen ist, hinzuweisen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12094588","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+<!-- {"label":"§ 36","id":"NOR12107800","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 IV. ABSCHNITT.
 Personalsenate.
-Bildung der Personalsenate.
+Bildung der Personalsenate
 § 36. (1) Bei jedem Gerichtshof ist ein Personalsenat zu bilden.
-(2) Die Personalsenate bestehen aus Mitgliedern kraft Amtes und gewählten Mitgliedern.
-(3) Mitglieder kraft Amtes sind der Präsident und die Vizepräsidenten des Gerichtshofes.
-(4) Die Zahl der gewählten Mitglieder ist bei den Gerichtshöfen erster und zweiter Instanz um eins höher als die Zahl der Mitglieder kraft Amtes; beim Obersten Gerichtshof beträgt sie sechs. Für jedes gewählte Mitglied ist ein Ersatzmann zu wählen, soweit die Zahl der wählbaren Richter hiezu ausreicht.
-(5) Im Falle der Verhinderung von Mitgliedern kraft Amtes haben an Stelle des Präsidenten dessen Stellvertreter, an Stelle der Vizepräsidenten die rangältesten Richter des Gerichtshofes einzutreten, die dem Personalsenat nicht kraft Amtes oder auf Grund der Wahl angehören. Im Falle der Verhinderung gewählter Mitglieder haben die Ersatzmänner nach der Reihenfolge ihrer Wahl einzutreten.
-(6) Die Mitglieder und die Ersatzmänner der Personalsenate sind auf drei Jahre zu wählen. Ihre Funktionsdauer beginnt mit 1. Jänner des ihrer Wahl folgenden Jahres. Scheiden Mitglieder während der Amtsdauer aus, so haben an ihre Stelle die Ersatzmänner nach der Reihenfolge ihrer Wahl zu treten. Reicht die Zahl der Ersatzmänner hiezu nicht aus, so ist für den Rest der Amtsdauer eine Ersatzwahl vorzunehmen. Sie hat erforderlichenfalls auf Beschluß des Personalsenates auch beim Ausscheiden von Ersatzmännern stattzufinden. Bei Durchführung der Ersatzwahl sind die Vorschriften der §§ 37 bis 46 sinngemäß anzuwenden.
+(2) Der Personalsenat besteht aus zwei Mitgliedern kraft Amtes und drei gewählten Mitgliedern (Wahlmitglieder). Sind bei einem Landesgericht und den unterstellten Bezirksgerichten am letzten Tag der Einsichtsfrist (§ 38 Abs. 1) mehr als 100 Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert, so erhöht sich die Zahl der Wahlmitglieder auf fünf.
+(3) Mitglieder kraft Amtes sind der Präsident und ein Vizepräsident des Gerichtshofes. Bei mehreren Vizepräsidenten entscheidet die längere Dienstzeit als Vizepräsident, bei gleichlanger Dienstzeit die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
+(4) Im Falle der Verhinderung von Mitgliedern kraft Amtes haben an Stelle des Präsidenten der nach Abs. 3 bestimmte Vizepräsident, an dessen Stelle der nächste nach Abs. 3 bestimmte Vizepräsident, in Ermangelung eines solchen der auf dieselbe Weise bestimmte Richter des Gerichtshofes, der dem Personalsenat nicht auf Grund der Wahl angehört, einzutreten.
+(5) Für die drei Wahlmitglieder sind sechs Ersatzmitglieder zu wählen. Die Funktionsdauer der Wahlmitglieder und der Ersatzmitglieder beginnt mit dem 1. Jänner des der Wahl folgenden Jahres und beträgt vier Jahre. Sind bei einem Gerichtshof fünf Wahlmitglieder zu wählen, beträgt die Zahl der Ersatzmitglieder zehn.
+(6) Im Fall der Verhinderung oder des Ausscheidens von Wahlmitgliedern oder im Fall des Eintretens eines Vizepräsidenten, der dem Personalsenat schon auf Grund der Wahl angehört, nach Abs. 4 haben die Ersatzmitglieder nach der Zahl ihrer Wahlpunkte einzutreten. Reicht die Zahl der Ersatzmitglieder nicht aus, so ist für den Rest der Funktionsdauer eine Ergänzungswahl durchzuführen, bei der unter sinngemäßer Anwendung der Bestimmungen über die Personalsenatswahl so viele weitere Ersatzmitglieder zu wählen sind, daß wiederum die nach Abs. 5 vorgesehene Zahl an Ersatzmitgliedern erreicht wird; die neugewählten Ersatzmitglieder haben nach den bisherigen Ersatzmitgliedern entsprechend der Zahl ihrer Wahlpunkte einzutreten.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR12107801","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**Bildung der Außensenate**
+§ 36a. (1) Bei jedem Oberlandesgericht und beim Obersten Gerichtshof ist neben dem Personalsenat nach § 36 ein weiterer Personalsenat als Außensenat zu bilden. Die Zuständigkeit des Außensenates ist dann gegeben, wenn sie im Gesetz ausdrücklich festgelegt ist. Soweit die §§ 46a und 46b nicht Sonderbestimmungen für die Außensenate enthalten, sind die Bestimmungen über die Personalsenatswahl mit Ausnahme der §§ 38, 39 Abs. 2 letzter Satz und 40 auch auf die Wahl der Außensenatsmitglieder anzuwenden.
+(2) Der Außensenat setzt sich aus den Mitgliedern kraft Amtes nach § 36 Abs. 3 und 4 und beim Oberlandesgericht aus drei, beim Obersten Gerichtshof aus fünf Außensenatsmitgliedern zusammen.
+(3) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Oberlandesgerichtes werden von den Wahlmitgliedern der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) wählbaren Richter des Oberlandesgerichtssprengels gewählt.
+(4) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Obersten Gerichtshofes werden von den Wahlmitgliedern der Personalsenate der Oberlandesgerichte aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) bei den Oberlandesgerichten und beim Obersten Gerichtshof wählbaren Richter gewählt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12094589","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+<!-- {"label":"§ 37","id":"NOR12107802","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Wahlrecht.
-§ 37. (1) Wahlberechtigt sind beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter.
-(2) Wählbar sind mit Ausnahme der Richter, die dem Personalsenat kraft ihres Amtes angehören, beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter. Für die Wählbarkeit in den Personalsenat des Gerichtshofes erster Instanz ist eine mindestens dreijährige, ab Eintritt in die Gerichtspraxis tatsächlich zurückgelegte Dienstzeit erforderlich. Von der Wählbarkeit sind Richter ausgeschlossen, über die rechtskräftig eine Disziplinarstrafe verhängt wurde, solange diese im Standesausweis nicht gelöscht ist.
-(3) Die Wahlberechtigung und die Wählbarkeit ruhen während der Dauer einer Außerdienststellung, einer Enthebung, einer Suspendierung, eines Urlaubes von mehr als drei Monaten und der Ableistung des ordentlichen oder außerordentlichen Präsenzdienstes.
-(4) Verliert ein Mitglied (Ersatzmann) die Wählbarkeit, so scheidet es aus dem Personalsenat aus.
-(5) Die Ausübung des Wahlrechtes ist Amtspflicht; doch ist die Abgabe leerer Stimmzettel gestattet.
+Wahlrecht
+§ 37. (1) Wahlberechtigt sind - vorbehaltlich des Abs. 3 - beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter. Die Richter für den Sprengel des Oberlandesgerichtes sind beim Oberlandesgericht wahlberechtigt.
+(2) Wählbar sind mit Ausnahme der Richter, die dem Personalsenat kraft ihres Amtes angehören, - vorbehaltlich des Abs. 3 - beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter, sofern sie eine mindestens einjährige auf einer Richterplanstelle zurückgelegte Dienstzeit aufweisen. Die Richter für den Sprengel des Oberlandesgerichtes sind nicht wählbar. Von der Wählbarkeit sind Richter ausgeschlossen, über die rechtskräftig eine Disziplinarstrafe verhängt wurde, so lange diese im Standesausweis nicht gelöscht ist.
+(3) Die Wahlberechtigung und die Wählbarkeit ruhen während der Dauer einer Außerdienststellung, einer Enthebung und einer Suspendierung, die Wählbarkeit ruht während der Dauer eines Karenzurlaubes, einer Dienstzuteilung und während der Ableistung eines Präsenz- oder Zivildienstes.
+(4) Für die Wahlberechtigung und die Wählbarkeit ist der letzte Tag der Einsichtsfrist (§ 38 Abs. 1) der maßgebende Stichtag (Wahlstichtag).
+(5) Verliert ein Mitglied (Ersatzmitglied) die Wählbarkeit, so kann es dem Personalsenat nicht mehr als Wahlmitglied (Ersatzmitglied) angehören. Während der im Abs. 3 angeführten Zeiten ruht die Mitgliedschaft (Ersatzmitgliedschaft) zum Personalsenat.
+(6) Die Ausübung des Wahlrechtes ist Amtspflicht.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12094590","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+<!-- {"label":"§ 38","id":"NOR12107803","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Wahltermin.
-Verzeichnis der wahlberechtigten und wählbaren Richter.
-§ 38. (1) Der Präsident des Gerichtshofes hat spätestens am 1. Oktober des letzten Jahres der Funktionsdauer des Personalsenates Tag und Stunde des Beginnes und des Endes der Wahl des neuen Personalsenates zu bestimmen und den wahlberechtigten Richtern so rechtzeitig bekanntzugeben, daß ihnen die Verständigung spätestens zwei Wochen vor der Wahl zukommt. Diese Verständigung hat auch an Richter zu ergehen, deren Wahlberechtigung ruht.
-(2) Gleichzeitig ist ein Verzeichnis der am Wahltag wahlberechtigten und der am Wahltag wählbaren Richter anzufertigen, durch mindestens zwei Wochen beim Gerichtshof zur Einsicht aufzulegen und beim Gerichtshof erster Instanz auch den unterstellten Bezirksgerichten mitzuteilen. Der Beginn und das Ende der Einsichtsfrist sind bekanntzugeben. Innerhalb der Einsichtsfrist kann jeder Richter gegen die Richtigkeit und Vollständigkeit dieses Verzeichnisses beim Präsidenten des Gerichtshofes schriftlich oder mündlich Einspruch erheben. Hierüber hat bei den Gerichtshöfen erster und zweiter Instanz der Personalsenat des Oberlandesgerichtes, beim Obersten Gerichtshof dessen Personalsenat zu entscheiden.
+**Vorbereitung der Wahl**
+§ 38. (1) Der Präsident des Gerichtshofes hat spätestens am 1. Oktober des letzten Jahres der Funktionsdauer der gewählten Personalsenatsmitglieder den Wahltag, den Zeitraum der Wahl und die zweiwöchige Frist für die Einsicht in das nach Abs. 2 anzulegende Verzeichnis festzulegen und die wahlberechtigten Richter (§ 37 Abs. 1) hievon zu verständigen. Der Tag, an dem die Einsichtsfrist abläuft, und der Wahltag müssen Arbeitstage im November sein, wobei diese Tage nicht mehr als zehn Arbeitstage auseinander liegen dürfen.
+(2) Der Präsident des Gerichtshofes hat ein Verzeichnis der voraussichtlich wahlberechtigten (§ 37 Abs. 1, 3 und 4) und der voraussichtlich wählbaren Richter (§ 37 Abs. 2 bis 4) anzufertigen und durch mindestens zwei Wochen beim Gerichtshof zur Einsicht aufzulegen. Das vom Präsidenten des Gerichtshofes erster Instanz angefertigte Verzeichnis ist in Ablichtungen bei den unterstellten Bezirksgerichten zur Einsicht aufzulegen. Werden während der Einsichtsfrist Ernennungen wirksam oder ergeben sich sonst Änderungen in der Wirksamkeit von im § 37 Abs. 3 aufgezählten Personalmaßnahmen, die im Verzeichnis noch nicht berücksichtigt wurden, hat die Wahlkommission das Verzeichnis von Amts wegen zu ändern.
+(3) Bis zum Ablauf des zweiten Arbeitstages nach Ende der Einsichtsfrist kann jeder Richter gegen die Richtigkeit und Vollständigkeit des Verzeichnisses schriftlich Einspruch erheben. Über Einsprüche gegen das Verzeichnis der wahlberechtigten und der wählbaren Richter entscheidet die Wahlkommission.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12094591","since":"1962-05-01"} -->
+<!-- {"label":"§ 39","id":"NOR12107804","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Wahlkommission.
 Durchführung der Wahl.
-§ 39. (1) Zur Durchführung der Wahl ist eine Wahlkommission zu bilden, die aus dem Präsidenten als Vorsitzenden und den zwei rangältesten Mitgliedern des Gerichtshofes besteht.
+§ 39. (1) Zur Durchführung der Wahl ist eine Wahlkommission zu bilden, die aus dem Präsidenten als Vorsitzenden und den zwei - vom Präsidenten abgesehen - an Lebensjahren ältesten Richtern des Gerichtshofes, die an der persönlichen Ausübung des Wahlrechtes nicht verhindert sind, besteht.
 (2) Die Wahl ist geheim. Das Wahlrecht ist persönlich auszuüben. Der Richter, der infolge Erkrankung, Beurlaubung oder dienstlicher Abwesenheit an der persönlichen Ausübung des Wahlrechtes verhindert ist, kann einen wahlberechtigten Richter zur Ausübung des Stimmrechtes schriftlich bevollmächtigen; die Vollmacht ist zu den Wahlakten zu nehmen.
-(3) Das Wahlrecht ist durch Übergabe oder Übersendung des nicht unterfertigten, unter Umschlag gehaltenen Stimmzettels an die Wahlkommission auszuüben. Die Richter der Bezirksgerichte außerhalb des Sitzes des Gerichtshofes erster Instanz haben am Wahltag ihre Stimmzettel unter Umschlag dem Vorsteher des Bezirksgerichtes zu übergeben, der sie mit einem Verzeichnis der Richter, die das Stimmrecht ausgeübt haben, unverzüglich an die Wahlkommission einzusenden hat.
+(3) Das Wahlrecht ist durch Übergabe der in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettel an die Wahlkommission auszuüben. Die Richter derjenigen Bezirksgerichte, die nicht im selben Amtsgebäude wie der Gerichtshof erster Instanz untergebracht sind, haben am Wahltag die amtlichen Stimmzettel in verschlossenen Wahlkuverts dem Vorsteher des Bezirksgerichtes zu übergeben, der die ungeöffneten Kuverts mit einem Verzeichnis der Richter, die das Stimmrecht ausgeübt haben, unverzüglich der Wahlkommission vorzulegen hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12094592","since":"1962-05-01"} -->
+<!-- {"label":"§ 40","id":"NOR12107805","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Stimmzettel.
-§ 40. (1) Gleichzeitig mit der Bekanntgabe des Zeitpunktes des Beginnes und des Endes der Wahl ist den Richtern ein amtlicher Stimmzettel (Muster in der Anlage) (Anm.: Die Anlage ist nicht darstellbar.) zuzustellen.
-(2) Auf dem Stimmzettel sind durch Druck, Maschinschrift oder sonstige Vervielfältigungen untereinander so viele Zeilen zu setzen und an der linken Seite mit so vielen arabischen Ziffern fortlaufend zu numerieren, als Mitglieder und Ersatzmänner zu wählen sind. Auf der rechten Seite jeder Zeile sind die Wahlpunkte anzugeben. Die Wahlpunkte haben in umgekehrter arithmetischer Reihenfolge zu den links eingesetzten Ziffern zu stehen. Die Mitte jeder Zeile ist für die Ausfüllung durch den Wähler freizuhalten.
+**Stimmzettel**
+§ 40. Unmittelbar nach Ablauf der Einspruchsfrist (§ 38 Abs. 3) ist den wahlberechtigten Richtern je ein amtlicher Stimmzettel nach dem Muster in der Anlage 1 samt einem Wahlkuvert nachweislich zuzustellen. Bei den Gerichtshöfen, bei denen fünf Wahlmitglieder und zehn Ersatzmitglieder zu wählen sind, ist ein Stimmzettel nach dem Muster in der Anlage 2 zuzustellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12094593","since":"1962-05-01"} -->
+<!-- {"label":"§ 41","id":"NOR12107806","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Ausfüllung und Wertung des Stimmzettels.
-§ 41. (1) Von den Wahlberechtigten sind auf dem amtlichen Stimmzettel untereinander so viele Namen zu verzeichnen, als Mitglieder und Ersatzmänner zu wählen sind. Hiebei hat eine getrennte Verzeichnung nach Mitgliedern und Ersatzmännern zu unterbleiben. Enthält ein Stimmzettel mehr Namen, als Mitglieder und Ersatzmänner zu wählen sind, so sind die über diese Zahl im Stimmzettel eingesetzten Namen unberücksichtigt zu lassen. Enthält er weniger Namen, so verliert er deshalb seine Gültigkeit nicht. Andere als die amtlichen Stimmzettel sind ungültig.
-(2) Der auf dem Stimmzettel an erster Stelle gereihte Richter erhält so viele Wahlpunkte, als Mitglieder und Ersatzmänner zu wählen sind; der an zweiter und weiterer Stelle gereihte Richter erhält jeweils um einen Wahlpunkt weniger.
-(3) Ist der Name desselben Richters auf einem Stimmzettel mehrmals verzeichnet, so ist er bei der Zählung der Wahlpunkte nur an der Stelle mit der höchsten Zahl der Wahlpunkte zu berücksichtigen.
-(4) Stimmen, die auf einen nicht wählbaren Richter entfallen, sind ungültig.
+**Ausfüllung und Wertung der Stimmzettel**
+§ 41. (1) Der Wahlberechtigte hat entsprechend den von ihm zu vergebenden Wahlpunkten die Familiennamen der von ihm gewählten Richter in die vorgesehenen Zeilen der amtlichen Stimmzettel einzutragen. Soweit Richter mit demselben Familiennamen wählbar sind, sind bei diesen Richtern jeweils auch die Vornamen einzutragen. Andere Eintragungen als Namen und Namensbestandteile sowie Änderungen des Vordruckes gelten als nicht beigesetzt.
+(2) Jeder auf dem Stimmzettel in eine vorgesehene Zeile eingetragene wählbare Richter erhält die seiner Zeile entsprechenden Wahlpunkte. Es sind nur die in die vorgesehenen Zeilen eingetragenen Namen zu berücksichtigen. Werden in eine Zeile die Namen mehrerer Personen eingetragen oder läßt sich ein Name keiner bestimmten Person zuordnen, so sind alle in diese Zeile eingetragenen Namen unberücksichtigt zu lassen. Änderungen des amtlichen Stimmzettels in den Reihungs- oder Punktespalten bleiben ebenfalls unberücksichtigt.
+(3) Ist der Name desselben Richters auf einem Stimmzettel mehrmals verzeichnet, so ist er bei der Zählung der Wahlpunkte nur an der Stelle mit der höheren Zahl der Wahlpunkte zu berücksichtigen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12094594","since":"1962-05-01"} -->
@@ -425,35 +433,60 @@ Zählung und Verzeichnung der Wahlpunkte.
 § 42. Die Wahlkommission hat die Abgabe des Stimmzettels im Verzeichnis der Wahlberechtigten festzuhalten, nach Schluß der Wahl die auf die einzelnen Richter entfallenden Wahlpunkte zu zählen und die Zahl der Wahlpunkte in der über den Wahlvorgang aufzunehmenden Niederschrift ersichtlich zu machen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12094595","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+<!-- {"label":"§ 43","id":"NOR12107807","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Wertung der Wahlpunkte. Annahme der Wahl.
-§ 43. (1) Von den Richtern, deren Zahl an Wahlpunkten mehr als die Hälfte der Zahl der abgegebenen gültigen Stimmzettel beträgt, sind entsprechend der Zahl der zu wählenden Mitglieder und Ersatzmänner die Richter mit der höheren Zahl an Wahlpunkten als Mitglieder und die Richter mit der niedrigeren Zahl an Wahlpunkten als Ersatzmänner des Personalsenates gewählt.
-(2) Wenn infolge gleicher Zahl an Wahlpunkten mehr Richter, als zu wählen sind, als Mitglieder oder Ersatzmänner in Betracht kommen, so entscheidet das vom Vorsitzenden der Wahlkommission zu ziehende Los darüber, wer als Mitglied und wer als Ersatzmann gewählt ist.
-(3) Beträgt die Zahl der Wahlpunkte nicht mehr als die Hälfte der Zahl der abgegebenen gültigen Stimmzettel, so ist rücksichtlich der noch zu wählenden Mitglieder oder Ersatzmänner zur engeren Wahl zu schreiten.
-(4) Die Annahme der Wahl ist Amtspflicht.
+**Wertung der Wahlpunkte**
+§ 43. Gewählt sind die Richter mit den drei höchsten Punktezahlen. Die sechs Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt. Sind bei einem Gerichtshof fünf Wahlmitglieder zu wählen, so sind die Richter mit den fünf höchsten Punktezahlen gewählt; die zehn Richter mit den nächstniedrigeren Punktezahlen sind Ersatzmitglieder.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12094596","since":"1962-05-01"} -->
+<!-- {"label":"§ 44","id":"NOR12107808","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Engere Wahl.
-§ 44. (1) In die engere Wahl sind von den im ersten Wahlgang nicht gewählten Richtern mit den verhältnismäßig meisten Wahlpunkten doppelt so viele einzubeziehen, als zu wählen sind. Bei Gleichheit der Zahl der Wahlpunkte entscheidet das vom Vorsitzenden der Wahlkommission zu ziehende Los, wer in die engere Wahl zu bringen ist.
-(2) Stimmen, die bei der engeren Wahl auf einen nicht in die engere Wahl gebrachten Richter entfallen, sind ungültig.
-(3) Bei Durchführung der engeren Wahl sind die Bestimmungen der §§ 37 bis 43 sinngemäß anzuwenden.
+**Annahme der Wahl**
+§ 44. (1) Wenn infolge gleicher Zahl an Wahlpunkten mehr Richter, als zu wählen sind, als Mitglieder oder als Ersatzmitglieder in Betracht kommen, so entscheidet das vom Vorsitzenden der Wahlkommission zu ziehende Los darüber, wer als Mitglied und wer als Ersatzmitglied gewählt ist.
+(2) Die Annahme einer Wahl ist vorbehaltlich der §§ 46a Abs. 5 und 46b Abs. 5 Amtspflicht.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12094597","since":"1962-05-01"} -->
+<!-- {"label":"§ 45","id":"NOR12107809","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Beurkundung des Wahlvorganges und Bekanntgabe des Ergebnisses.
 § 45. (1) Über den Wahlvorgang ist eine Niederschrift aufzunehmen, die alles Wesentliche zu enthalten hat, von den Mitgliedern der Wahlkommission zu unterschreiben und mit dem Verzeichnis der Wahlberechtigten, den abgegebenen Stimmzetteln und den allfälligen Vollmachten bei den Justizverwaltungsakten aufzubewahren ist. Jeder Wahlberechtigte kann in diese Akten Einsicht nehmen.
-(2) Das Ergebnis der Wahl ist den Wahlberechtigten schriftlich mitzuteilen. Außerdem ist es beim Gerichtshof erster Instanz dem Präsidenten des Oberlandesgerichtes, beim Oberlandesgericht und beim Obersten Gerichtshof dem Bundesministerium für Justiz bekanntzugeben.
+(2) Das Ergebnis der Wahl ist spätestens am dritten Arbeitstag nach der Wahl durch Aushang an der Gerichtstafel des Gerichtshofes kundzumachen. Außerdem ist es
+- 1. beim Gerichtshof erster Instanz dem Präsidenten des Oberlandesgerichtes,
+- 2. beim Oberlandesgericht (einschließlich der Wahlergebnisse der unterstellten Gerichtshöfe erster Instanz) dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Justiz sowie
+- 3. beim Obersten Gerichtshof dem Bundesministerium für Justiz
+bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österreichischen Justizverwaltung'' zu verlautbaren.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12094598","since":"1962-05-01"} -->
+<!-- {"label":"§ 46","id":"NOR12107810","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Anfechtung der Wahl.
-§ 46. (1) Die Wahl kann von jedem Wahlberechtigten binnen zwei Wochen nach Mitteilung des Wahlergebnisses angefochten werden, wenn eine Vorschrift der §§ 38 bis 44 verletzt, ein Richter zu Unrecht von der Wahl ausgeschlossen, zur Wahl zugelassen oder als gewählt erklärt worden ist. Die Anfechtung ist jedoch ausgeschlossen, wenn sie sich auf Gründe stützt, die bereits durch Einspruch nach § 38 Abs. 2 hätten geltend gemacht werden können oder erfolglos geltend gemacht worden sind.
-(2) Über die Anfechtung entscheidet der Personalsenat des Oberlandesgerichtes, beim Obersten Gerichtshof dessen Personalsenat.
+**Anfechtung der Wahl**
+§ 46. (1) Die Wahl kann von jedem Wahlberechtigten binnen einer Woche nach Kundmachung des Wahlergebnisses angefochten werden, wenn ein Richter zu Unrecht von der Wahl ausgeschlossen, zur Wahl zugelassen oder als gewählt erklärt worden ist. Die Anfechtung darf sich nicht auf Gründe stützen, die bereits durch Einspruch nach § 38 Abs. 3 geltend gemacht worden sind oder geltend gemacht werden hätten können.
+(2) Über die Anfechtung einer bei einem Gerichtshof erster Instanz abgehaltenen Wahl entscheidet der Personalsenat des Oberlandesgerichtes, über die Anfechtung einer bei einem Oberlandesgericht oder beim Obersten Gerichtshof abgehaltenen Wahl entscheidet der Personalsenat des Obersten Gerichtshofes. Die Wahl ist neu durchzuführen, wenn es rechnerisch möglich ist, daß ohne den geltend gemachten Wahlanfechtungsgrund ein anderer Richter als Mitglied oder Ersatzmitglied gewählt gewesen wäre.
+
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR12107811","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**Sonderbestimmungen für die Außensenate bei den Oberlandesgerichten**
+§ 46a. (1) Sobald die Wahlergebnisse bei allen Gerichtshöfen erster Instanz eines Oberlandesgerichtssprengels endgültig feststehen, hat der Präsident des Oberlandesgerichtes die Wahlkommission des Oberlandesgerichtes und die Wahlmitglieder der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels unter Anschluß der Wahlergebnisse dieser Gerichtshöfe und je einer Ausfertigung der beim Oberlandesgericht und bei den unterstellten Gerichtshöfen erster Instanz verwendeten Listen der wählbaren Richter zu einer Sitzung beim Oberlandesgericht einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die drei Außensenatsmitglieder und die sechs Außensenatsersatzmitglieder des Außensenates des Oberlandesgerichtes zu wählen sind. Falls ein Wahlmitglied verhindert ist, hat das nächstberufene Ersatzmitglied des Personalsenates des betreffenden Gerichtshofes erster Instanz teilzunehmen.
+(2) Wählbar sind alle Richter des Oberlandesgerichtssprengels, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richter eingetragen sind.
+(3) Das Wahlrecht ist durch Übergabe des in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettels an die Wahlkommission auszuüben. Es sind Stimmzettel nach dem Muster in der Anlage 3 zu verwenden.
+(4) Gewählt sind die Richter mit den drei höchsten Punktezahlen. Die sechs Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
+(5) Erreicht ein Wahlmitglied oder Ersatzmitglied eines Personalsenates eines Gerichtshofes erster Instanz so viele Wahlpunkte, daß es als Außensenatsmitglied oder Außensenatsersatzmitglied gewählt wäre, hat es gegenüber der Wahlkommission nach der vorläufigen Bekanntgabe des Wahlergebnisses unverzüglich zu erklären, ob es die Wahl annimmt. Diese Erklärung kann nicht widerrufen werden.
+(6) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied oder Außensenatsersatzmitglied an, so scheidet es als Wahlmitglied oder Ersatzmitglied des Personalsenates des Gerichtshofes erster Instanz aus.
+(7) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied (Außensenatsersatzmitglied) nicht an, gilt der Richter mit der nächstniedrigeren Punkteanzahl vorbehaltlich des Abs. 5 als gewählt.
+(8) Das Ergebnis der Wahl ist dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Justiz bekanntzugeben.
+(9) § 46 ist mit der Maßgabe anzuwenden, daß jeder wählbare Richter anfechtungsberechtigt ist. Über die Anfechtung der Wahl entscheidet der Personalsenat des Obersten Gerichtshofes.
+
+## § 46b
+<!-- {"label":"§ 46b","id":"NOR12107812","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**Sonderbestimmungen für den Außensenat des Obersten Gerichtshofes**
+§ 46b. (1) Sobald die Wahlergebnisse bei allen Oberlandesgerichten endgültig feststehen, hat der Präsident des Obersten Gerichtshofes die Wahlkommission des Obersten Gerichtshofes und die Wahlmitglieder der Personalsenate der Oberlandesgerichte unter Anschluß der Wahlergebnisse der Oberlandesgerichte und je einer Ausfertigung der bei den Oberlandesgerichten und beim Obersten Gerichtshof verwendeten Listen der wählbaren Richter zu einer Sitzung beim Obersten Gerichtshof einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die fünf Außensenatsmitglieder und die zehn Außensenatsersatzmitglieder des Personalsenates des Obersten Gerichtshofes (Außensenat) zu wählen sind. Falls ein Wahlmitglied verhindert ist, hat das nächstberufene Ersatzmitglied des Personalsenates des betreffenden Oberlandesgerichtes teilzunehmen.
+(2) Wählbar sind alle Richter des Obersten Gerichtshofes und der Oberlandesgerichte, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richter eingetragen sind.
+(3) Gewählt sind die Richter mit den fünf höchsten Punktezahlen. Die zehn Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
+(4) § 46a Abs. 3, 8 und 9 ist anzuwenden, Abs. 3 mit der Maßgabe, daß Stimmzettel nach dem Muster in der Anlage 4 zu verwenden sind.
+(5) Erreicht ein Wahlmitglied oder Ersatzmitglied eines Personalsenates eines Oberlandesgerichtes soviele Wahlpunkte, daß es als Außensenatsmitglied oder Außensenatsersatzmitglied gewählt wäre, hat es gegenüber der Wahlkommission nach der vorläufigen Bekanntgabe des Wahlergebnisses unverzüglich zu erklären, ob es die Wahl annimmt. Diese Erklärung kann nicht widerrufen werden.
+(6) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied oder Außensenatsersatzmitglied an, so scheidet es als Wahlmitglied oder Ersatzmitglied des Personalsenates des Oberlandesgerichtes aus.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12107813","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -512,7 +545,7 @@ Standesausweis.
 (6) Eine Dienstbeschreibung nach Abs. 2 oder 3 ist auf das nächste Kalenderjahr aufzuschieben, wenn der Richter in dem betreffenden Kalenderjahr weniger als sechs Monate Dienst versehen hat oder wenn sich seine Dienstleistung ausschließlich aus ihm nicht vorwerfbaren Gründen vorübergehend verschlechtert hat.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12107817","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 52","id":"NOR12107841","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Zuständigkeit für die Dienstbeschreibung
 § 52. (1) Für die Dienstbeschreibung der Richter ist zuständig:
@@ -677,11 +710,12 @@ dem Behinderteneinstellungsgesetz
 (3) Im Disziplinar- und im Dienstgerichtsverfahren ist der Dienstweg nicht einzuhalten; ebenso nicht bei Beschwerden an den Verfassungs- und Verwaltungsgerichtshof.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12107127","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 65","id":"NOR12107821","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 VII. ABSCHNITT.
+Rechte.
 Planstellen und Gehaltsgruppen.
-§ 65. Für Richter sind nachstehende Planstellen und Gehaltsgruppen oder feste Gehälter vorgesehen:
+§ 65. (1) Für Richter sind nachstehende Planstellen und Gehaltsgruppen oder feste Gehälter vorgesehen:
 ---------------------------------------------------------------------
 Gehalts-
 Planstelle gruppe
@@ -711,6 +745,12 @@ Senatspräsident des Obersten Gerichtshofes
 Vizepräsident des Obersten Gerichtshofes festes
 Präsident des Obersten Gerichtshofes Gehalt
 ---------------------------------------------------------------------
+(2) Zusätzlich zu den im Abs. 1 vorgesehenen Planstellen der Gehaltsgruppe I können Planstellen auch mit Richtern für den Sprengel des Oberlandesgerichtes (Sprengelrichter) besetzt werden. Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 2 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten für folgende Aufgaben einsetzen:
+- 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Richtern,
+- 2. Vertretung von Richtern hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
+- 3. Entlastung von Richtern, in deren Gerichtsabteilungen Rückstände bestehen oder zu entstehen drohen,
+- 4. Vertretung von Richtern, die von einem Erkenntnis nach Art. 88 Abs. 2 B-VG betroffen sind, sowie von suspendierten oder enthobenen Richtern.
+Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR12110068","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
