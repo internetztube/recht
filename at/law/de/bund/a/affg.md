@@ -13,7 +13,7 @@ language_status: "official"
 # Ausfuhrfinanzierungsförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12090176","since":"1998-09-01","amended_by":"BGBl. I Nr. 81/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12090177","since":"1999-01-01","amended_by":"BGBl. I Nr. 81/1998"} -->
 
 § 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2001 namens des Bundes Haftungen in Form von Garantien für von der Oesterreichischen Kontrollbank Aktiengesellschaft durchzuführende Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, wenn der Erlös der Kreditoperationen
 - a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung übernommen hat, oder
@@ -32,40 +32,33 @@ dient.
 (3) Der Bundesminister für Finanzen ist ermächtigt, für jeweils höchstens 225 Milliarden Schilling der in Abs. 1 genannten Kreditoperationen (Nettoerlös der Kreditoperation ohne Zinsen und Kosten) die Beschaffungskosten durch Zuschüsse zu vermindern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12069160","since":"1995-10-26","amended_by":"BGBl. Nr. 704/1995"} -->
+<!-- {"label":"§ 2","id":"NOR12090178","since":"1999-01-01","amended_by":"BGBl. I Nr. 81/1998"} -->
 
-§ 2. (1) Der Bundesminister für Finanzen darf Haftungen gemäß § 1 nur übernehmen, wenn
-- 1. der jeweils ausstehende Gesamtbetrag der Haftungen 295 Milliarden Schilling nicht übersteigt; dieser Haftungsrahmen bezieht sich auf Grundbeträge der Haftungssummen ohne Zinsen und Kosten;
-einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Schillingwertes der Kreditoperation;
-- 2. die Kreditoperation im Einzelfall den Betrag (Gegenwert) von 12 Milliarden Schilling nicht übersteigt; dieser Haftungsrahmen bezieht sich auf den Grundbetrag der Haftungssumme ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Schillingwertes der Kreditoperation;
-- 3. bei Kreditoperationen in inländischer Währung der nominelle Zinsfuß bezogen auf ein Jahr bei Zinszahlungen im nachhinein nicht mehr als 5 vH über dem am Vortag des Vertragsabschlusses geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) (§ 48 Abs. 2 des Nationalbankgesetzes, BGBl. Nr. 50/1984, in der Fassung des Bundesgesetzes vom 30. Dezember 1991, BGBl. Nr. 697) beträgt;
-- 4. bei Kreditoperationen in ausländischer Währung der nominelle Zinsfuß bezogen auf ein Jahr bei Zinszahlungen im nachhinein nicht mehr als 7 vH über dem arithmetischen Mittel aus den am Vortag des Vertragsabschlusses geltenden offiziellen Diskontsätzen in Belgien, der Bundesrepublik Deutschland, Frankreich, Großbritannien, Italien, Kanada, den Niederlanden, Schweden, der Schweiz und den USA (New York) beträgt;
-- 5. die Laufzeit der Kreditoperationen gemäß § 1 40 Jahre nicht übersteigt;
-- 6. die prozentuelle Gesamtbelastung für den Bund bei Kreditoperationen in inländischer Währung nicht mehr als 2 1/2 vH über den nominellen Zinsfuß gemäß Z 3 und bei Kreditoperationen in ausländischer Währung nicht mehr als 4 vH über dem nominellen Zinsfuß gemäß Z 4 beträgt. Die prozentuelle Gesamtbelastung ist unter Zugrundelegung der folgenden Formel zu errechnen:
-Rückzahlungskurs - Nettoerlös
-der Kreditoperation
-in Hundertsätzen
-100 x (nomineller Zinsfuß + ---------------------------)
-mittlere Laufzeit
--------------------------------------------------------
-Nettoerlös der Kreditoperation in Hundertsätzen;
-- 7. im Fall, daß eine vorzeitige Kündigung der Kreditoperation vereinbart ist, auch bei Kündigung die prozentuelle Gesamtbelastung gemäß Z 6 nicht überschritten wird;
-- 8. die Währung der Kreditoperation auf Schilling oder eine Fremdwährung lautet.
-(2) Fremdwährungsbeträge sind zu dem im amtlichen Kursblatt der Wiener Börse verlautbarten Mittelkurs für Devisen am Tag der Haftungsübernahme auf die genannten Haftungsbeträge anzurechnen; sollte für die Vertragswährung im amtlichen Kursblatt der Wiener Börse ein Kurs nicht verlautbart werden, so hat die Anrechnung zu jenem Kurs zu erfolgen, zu dem die Vertragswährung in Schilling oder im Weg einer an der Wiener Börse notierten Währung umgetauscht wurde.
-(3) Zur Feststellung des Nettoerlöses gemäß Abs. 1 Z 6 sind die Emissions- oder Zuzählungsverluste, Begebungsprovisionen, Werbe- und Druckkosten (Begebungskosten) vom Bruttoerlös in Abzug zu bringen.
-(4) Für die Beurteilung der Gesetzmäßigkeit des nominellen Zinsfußes sowie der prozentuellen Gesamtbelastung im Hinblick auf die zulässigen Höchstsätze gemäß Abs. 1 Z 3, 4 und 6 bei Kreditoperationen, bei welchen die Zinssätze jeweils für bestimmte Zinsperioden variabel festgesetzt werden, ist für die vertragliche Laufzeit der nominelle Zinsfuß sowie die Gesamtbelastung nach der Formel laut Abs. 1 Z 6 für die Vertragswährung am Vortag des Vertragsabschlusses maßgeblich. Bei Inanspruchnahme in einer anderen Währung als in der Vertragswährung sowie einer bereits in Anspruch genommenen Währung anläßlich einer neuen Zinsperiode ist der nominelle Zinsfuß und die prozentuelle Gesamtbelastung nach der Formel laut Abs. 1 Z 6 am Vortag der vertragsnotwendigen Ankündigung dieser Inanspruchnahme im Hinblick auf die zulässigen Höchstsätze gemäß Abs. 1 Z 3, 4 und 6, für die anstelle des Vortages des Vertragsabschlusses der Vortag der vertragsnotwendigen Ankündigung dieser Inanspruchnahme maßgeblich ist, zu beurteilen.
+§ 2. (1) Der Bundesminister für Finanzen darf Haftungen gemäß § 1
+nur übernehmen
+- 1. wenn der jeweils ausstehende Gesamtbetrag der Haftungen den Euro-Betrag nicht übersteigt, der gemäß dem Umrechnungsfaktor einem Betrag von 295 Milliarden Schilling entspricht; dieser Haftungsrahmen bezieht sich auf Grundbeträge der Haftungssummen ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
+- 2. wenn die Kreditoperation im Einzelfall den Betrag (Gegenwert) von 1,1 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf den Grundbetrag der Haftungssumme ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
+- 3. wenn die Laufzeit der Kreditoperationen gemäß § 1 40 Jahre nicht übersteigt;
+- 4. wenn bei Kreditoperationen die prozentuelle Gesamtbelastung definiert als interner Zinsfuß gemäß § 2 Abs. 3 bezogen auf ein Jahr im nachhinein, für den Bund nicht mehr als 15 Prozentpunkte über der am Vortag der Festlegung der Konditionen geltenden Sekundärmarktrendite der entsprechenden Staatsschuldverschreibung beträgt; dabei ist jene in nationaler Währung begebene Staatsschuldverschreibung maßgeblich, deren Restlaufzeit der Laufzeit der Kreditoperation bei Begebung am nächsten kommt; existieren keine Staatsschuldverschreibungen mit vergleichbarer Restlaufzeit, so sind analog in der angegebenen Reihenfolge staatsgarantierte oder von Gebietskörperschaften emittierte Schuldverschreibungen, Schuldverschreibungen internationaler Emittenten oder die Zinssätze im Bankenmarkt maßgeblich (jeweils der „geltende marktübliche Referenzsatz”);
+- 5. wenn bei Kreditoperationen, bei welchen die Zins- oder Kapitalzahlungen variabel in Abhängigkeit von einem geltenden marktüblichen Referenzsatz oder Referenzpreis bestimmt sind, die in Prozent ausgedrückten Kostenbestandteile, definiert als Provisionen, Margen und Agios bezogen auf ein Jahr im nachhinein und berechnet am Vortag der Festlegung der Konditionen nicht mehr als 15 Prozentpunkte betragen;
+- 6. wenn bei Kreditoperationen, deren Kapital- und Zinszahlungen in verschiedenen Währungen denominiert sind oder sein können, die Währung der Zinsbeträge zur Beurteilung der Gesetzmäßigkeit herangezogen wird;
+- 7. wenn im Fall, daß eine vorzeitige Kündigung der Kreditoperation vereinbart ist, auch bei Kündigung die prozentuelle Gesamtbelastung nicht überschritten wird;
+- 8. wenn die Währung der Kreditoperation auf Euro oder die nationale Währungseinheit eines teilnehmenden Mitgliedstaates oder eine Fremdwährung lautet.
+(2) Fremdwährungsbeträge sind zu dem von der Europäischen Zentralbank verlautbarten (Mittel)Kurs für Devisen am Tag der Haftungsübernahme auf die genannten Haftungsbeträge anzurechnen; sollte für die Vertragswährung ein (Mittel)Kurs von der Europäischen Zentralbank nicht verlautbart werden, so hat die Anrechnung zu jenem Kurs zu erfolgen, zu dem die Vertragswährung in Euro umgetauscht wurde. Fand die Haftungsübernahme oder der Umtausch vor dem Tag, an dem Österreich an der dritten Stufe der WWU ohne Ausnahmeregelung im Sinne des Artikels 109k EG-V teilnimmt, statt, ist der auf den Haftungsrahmen angerechnete Schilling-Betrag gemäß dem Umrechnungsfaktor auf die genannten Haftungsbeträge umzurechnen.
+(3) Der interne Zinsfuß ist als jener jährliche, dekursive Zinsfuß definiert, der sich finanzmathematisch aus jenem Abzinsungsfaktor ableitet, zu dem sämtliche während der Laufzeit der Kreditoperation vertraglich bedungenen Zahlungen auf den Barwert zum Zeitpunkt der Begebung abgezinst dem Nettoerlös aus der Kreditoperation entsprechen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12069153","since":"1980-06-28","amended_by":"BGBl. Nr. 268/1980"} -->
+<!-- {"label":"§ 3","id":"NOR12090179","since":"1999-01-01","amended_by":"BGBl. I Nr. 81/1998"} -->
 
 § 3. Haftungsfälle aus Garantien sind gegeben,
 - a) wenn der Kreditnehmer die im Zusammenhang mit einer Kreditoperation bestehenden vertraglichen Verpflichtungen nicht erfüllt;
-- b) wenn der Schillinggegenwert einer auf eine andere Währung als Schilling lautenden Kreditoperation durch Änderung des Austauschverhältnisses zwischen dieser anderen Währung und Schilling am Ende des jeweiligen Zeitraumes, für den der Schillinggegenwert der Kreditoperation zur Finanzierung gemäß § 1 Abs. 1 verwendet wird, höher ist, als der Schillinggegenwert der Kreditoperation in dieser anderen Währung am Anfang des genannten Zeitraumes.
+- b) wenn der Eurogegenwert einer auf eine andere Währung als Euro lautenden Kreditoperation durch Änderung des Austauschverhältnisses zwischen dieser anderen Währung und Euro am Ende des jeweiligen Zeitraumes, für den der Euro-Gegenwert der Kreditoperation zur Finanzierung gemäß § 1 Abs. 1 verwendet wird, höher ist, als der Euro-Gegenwert der Kreditoperation in dieser anderen Währung am Anfang des genannten Zeitraumes. Unter „anderer Währung” ist (i) jede Fremdwährung und
+(ii) für jeden an der WWU teilnehmenden Mitgliedstaat die Währung zu verstehen, die bis zum Zeitpunkt des Wirksamwerdens der dritten Stufe der WWU in diesem Mitgliedstaat galt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12069154","since":"1980-06-28","amended_by":"BGBl. Nr. 268/1980"} -->
+<!-- {"label":"§ 4","id":"NOR12090180","since":"1999-01-01","amended_by":"BGBl. I Nr. 81/1998"} -->
 
-§ 4. Ist bei Garantien gemäß § 1 Abs. 2 lit. b der Schillinggegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes höher als am Anfang dieses Zeitraumes, hat der Bund der Österreichischen Kontrollbank Aktiengesellschaft den Differenzbetrag zu vergüten; ist der Schillinggegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes niederer als am Anfang dieses Zeitraumes, hat die Österreichische Kontrollbank Aktiengesellschaft dem Bund den Differenzbetrag zu vergüten.
+§ 4. Ist bei Garantien gemäß § 1 Abs. 2 lit. b der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes höher als am Anfang dieses Zeitraumes, hat der Bund der Oesterreichischen Kontrollbank Aktiengesellschaft den Differenzbetrag zu vergüten; ist der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes niedriger als am Anfang dieses Zeitraumes, hat die Oesterreichische Kontrollbank Aktiengesellschaft dem Bund den Differenzbetrag zu vergüten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12069155","since":"1980-06-28","amended_by":"BGBl. Nr. 268/1980"} -->
@@ -89,3 +82,23 @@ Nettoerlös der Kreditoperation in Hundertsätzen;
 <!-- {"label":"§ 8","id":"NOR12069159","since":"1978-12-30","amended_by":"BGBl. Nr. 668/1978"} -->
 
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12160918","since":"1999-01-01"} -->
+
+**Artikel I**
+**Begriffsbestimmungen**
+(Anm.: Zu den §§ 1, 2, 3 und 4, BGBl. Nr. 196/1967)
+Im Sinne dieses Bundesgesetzes ist:
+- 1. Umrechnungsfaktor: Der unwiderruflich gemäß Art. 1091 Abs. 4
+erster Satz EG-Vertrag („EG-V”)
+festgelegte Umrechnungskurs, zu dem die Schilling-Währung durch die Euro-Währung
+ersetzt wird.
+2. Umrechnen: Anwendung des Umrechnungsfaktors.
+3. Euro: Die gemeinsame Währung der an der dritten
+Stufe der Wirtschafts- und Währungsunion
+(„WWU”) ohne Ausnahmeregelung im Sinne des
+Art. 109k EG-V teilnehmenden Mitgliedstaaten
+der Europäischen Union in der Übergangszeit
+die Euro- und die Schilling-Einheit
+umfassend.
