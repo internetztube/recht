@@ -42,12 +42,14 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40001057","since":"1999-10-01","amended_by":"BGBl. II Nr. 364/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40049468","since":"2004-01-23","amended_by":"BGBl. II Nr. 46/2004"} -->
 
 **Schlußbestimmungen**
 § 6. (1) Diese Verordnung tritt am 1. Jänner 1994 in Kraft.
 (2) § 1 und TP 28 in der Fassung der Verordnung BGBl. Nr. 453/1995 treten am 1. Juli 1995 in Kraft.
 (3) Die Tarifposten 24, 25, 29 und 31 in der Fassung der Verordnung BGBl. II Nr. 364/1999 treten mit 1. Oktober 1999 in Kraft.
+(4) Die Tarifposten 2 lit. b, 4, 5a, 8 lit. c und d, 9 lit. c, 16, 26, 26a, 28 lit. m, 29 lit. m, 30, 30a, 44, 45, 48 und 50, jeweils in der Fassung der Verordnung BGBl. II Nr. 46/2004, treten mit 1. Februar 2004 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung vor dem BGBl. II Nr. 46/2004 anzuwenden.
+(5) Die Tarifposten 1 und 14 treten mit Ablauf des 31. Jänner 2004 außer Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12082070","since":"1994-01-01"} -->
