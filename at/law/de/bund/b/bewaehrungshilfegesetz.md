@@ -284,6 +284,24 @@ language_status: "official"
 (6) Die Mitglieder des Beirates sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten Wahrnehmungen verpflichtet, deren Geheimhaltung im berechtigten Interesse einer beteiligten Person gelegen ist. Die Verletzung dieser Pflicht auf die in § 301 Abs. 1 des Strafgesetzbuches bezeichnete Weise ist nach dieser Bestimmung zu bestrafen.
 (7) Die Tätigkeit der Vertrauenspersonen ist eine ehrenamtliche.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12028156","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+**SECHSTER ABSCHNITT**
+**Mitwirkung an außergerichtlichen Tatausgleichen und gemeinnützigen Leistungen**
+§ 29. (1) An Bemühungen um außergerichtliche Tatausgleiche (§ 7 des Jugendgerichtsgesetzes 1988) wirken auf Ersuchen der Staatsanwaltschaften und Gerichte Beamte und Vertragsbedienstete des Planstellenbereiches Bewährungshilfe des Bundesministeriums für Justiz mit, die für diese Tätigkeit besonders geeignet sind. Sie berichten der Staatsanwaltschaft oder dem Gericht im Einzelfall über das Ergebnis ihrer Mitwirkung an solchen Bemühungen.
+(2) Die §§ 7, 7a und 11 gelten für die Mitwirkung an außergerichtlichen Tatausgleichen dem Sinne nach.
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR12028157","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+§ 29a. An der Vermittlung von gemeinnützigen Leistungen und anderen Auflagen (§§ 19, 20 des Jugendgerichtsgesetzes 1988) wirken auf Ersuchen der Gerichte Bewährungshelfer mit.
+
+## § 29b
+<!-- {"label":"§ 29b","id":"NOR12028158","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+§ 29b. Die §§ 19, 20 Abs. 1 und 5, 21 sowie der dritte Abschnitt dieses Bundesgesetzes gelten bei der Mitwirkung an Bemühungen um außergerichtliche Tatausgleiche und an der Vermittlung von gemeinnützigen Leistungen und anderen Auflagen dem Sinne nach.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12028159","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
