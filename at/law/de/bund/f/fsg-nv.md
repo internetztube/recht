@@ -52,7 +52,7 @@ language_status: "official"
 (2) Im Rahmen dieses Kurses sollen adäquate Verhaltensstrategien entwickelt werden, um das Lenken von Kraftfahrzeugen unter spezieller Beeinträchtigung zu vermeiden, und zwar durch Aufzeigen der Motive und Probleme für den Missbrauch, Bewusstmachen der Gefahren im Straßenverkehr durch bewusstseinsverändernde und verhaltensbeeinträchtigende Substanzen sowie Entwicklung, Erprobung und ansatzweise Stabilisierung von individuellen Lösungsmöglichkeiten für künftige Vorfallsfreiheit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40035160","since":"2002-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40035169","since":"2003-01-01"} -->
 
 **2. Abschnitt**
 **Kursablauf**
@@ -91,7 +91,7 @@ Die zusätzliche Kurssitzung beim wiederholten Besuch einer Nachschulung innerha
 - 3. keine Übertretung der Bestimmung des § 2 Abs. 3,
 - 4. vollständige Bezahlung der Kursgebühr.
 Wird die Ausstellung einer Kursbesuchsbestätigung aus den in Z 1 bis 3 genannten Gründen verweigert, ist für einen Erwerb einer Kursbesuchsbestätigung ein neuerlicher Nachschulungskurs zu absolvieren.
-(7) Wurde von der Behörde sowohl eine verkehrspsychologische Stellungnahme als auch eine Nachschulung angeordnet, ist vor Absolvierung der Nachschulung die verkehrspsychologische Untersuchung durchzuführen.
+(7) Wurde von der Behörde sowohl eine verkehrspsychologische Stellungnahme als auch eine Nachschulung angeordnet, ist vor Absolvierung der Nachschulung die verkehrspsychologische Untersuchung durchzuführen. Die verkehrspsychologische Stellungnahme und die Nachschulung dürfen in diesen Fällen nicht vom selben Verkehrspsychologen durchgeführt werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40035161","since":"2002-10-01"} -->
