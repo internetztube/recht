@@ -77,16 +77,16 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (7) Dieses Bundesgesetz ist auf schulpflichtige außerordentliche Schüler sinngemäß, auf die übrigen außerordentlichen Schüler nur insoweit anzuwenden, als dies darin ausdrücklich bestimmt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12121762","since":"1986-09-06"} -->
+<!-- {"label":"§ 5","id":"NOR12126551","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Aufnahmsverfahren
-§ 5. (1) Für die Aufnahme in die 1. Stufe der einzelnen Schularten - ausgenommen der Berufsschulen - hat die Schulbehörde erster Instanz, bei allgemeinbildenden Pflichtschulen die Schulbehörde zweiter Instanz, durch Verordnung eine Frist zur Anmeldung festzulegen und jährlich in geeigneter Weise bekanntzumachen. Die Schulbehörde zweiter Instanz kann von einer Anmeldung in die 1. Stufe der Hauptschule oder in den Polytechnischen Lehrgang durch Verordung absehen, wenn gewährleistet ist, daß die Schüler, die gemäß dem Schulpflichtgesetz 1985, BGBl. Nr. 76, eine öffentliche Hauptschule oder einen öffentlichen Polytechnischen Lehrgang zu besuchen haben oder zu deren Besuch berechtigt sind, zu Beginn des Schuljahres in diese Schulen aufgenommen werden. Die näheren Bestimmungen über die Anmeldung und die zur Prüfung der Erfüllung der Voraussetzungen für die Aufnahme erforderlichen Unterlagen sind durch Verordnung der genannten Schulbehörde zu erlassen. (BGBl. Nr. 231/1977, Art. I Z 3)
+§ 5. (1) Für die Aufnahme in die 1. Stufe der einzelnen Schularten - ausgenommen der Berufsschulen - hat die Schulbehörde erster Instanz, bei allgemeinbildenden Pflichtschulen die Schulbehörde zweiter Instanz, durch Verordnung eine Frist zur Anmeldung festzulegen und jährlich in geeigneter Weise bekanntzumachen. Die Schulbehörde zweiter Instanz kann von einer Anmeldung in die 1. Stufe der Hauptschule oder in den Polytechnischen Lehrgang durch Verordung absehen, wenn gewährleistet ist, daß die Schüler, die gemäß dem Schulpflichtgesetz 1985, BGBl. Nr. 76, eine öffentliche Hauptschule oder einen öffentlichen Polytechnischen Lehrgang zu besuchen haben oder zu deren Besuch berechtigt sind, zu Beginn des Schuljahres in diese Schulen aufgenommen werden. Die näheren Bestimmungen über die Anmeldung und die zur Prüfung der Erfüllung der Voraussetzungen für die Aufnahme erforderlichen Unterlagen sind durch Verordnung der genannten Schulbehörde zu erlassen.
 (2) Über die Aufnahme der angemeldeten Aufnahmsbewerber einschließlich jener, die die Voraussetzungen für die Aufnahme als außerordentlicher Schüler erfüllen (§ 4 Abs. 1), hat der Schulleiter zu entscheiden. Die Aufnahme ist durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Die Ablehnung der Aufnahme ist dem Aufnahmsbewerber schriftlich unter Angabe der Gründe mitzuteilen.
 (3) Wenn aus Platzgründen nicht alle Aufnahmsbewerber, die die Voraussetzungen für die Aufnahme als ordentliche Schüler erfüllen (§ 3), in eine Schule, für die kein Schulsprengel besteht, aufgenommen werden können, hat der Schulleiter jene Aufnahmsbewerber abzuweisen, deren Schulweg zu einer anderen Schule gleicher Schulart kürzer oder weniger gefährlich und deren Aufnahme in diese Schule möglich ist, wobei für Schulen, die in Schulformen oder Fachrichtungen gegliedert sind, an die Stelle der Schulart die Schulform bzw. die Fachrichtung tritt. Diese Gründe für eine Abweisung sind jedoch nicht anzuwenden, wenn mindestens ein Bruder oder eine Schwester des Aufnahmsbewerbers bereits Schüler der betreffenden Schule ist. Die Schulbehörde erster Instanz kann bei Bedarf den örtlichen Einzugsbereich von Schulen gleicher Schulart jeweils für die Dauer eines Schuljahres durch Verordnung abgrenzen.
-(4) Wenn unter Bedachtnahme auf Abs. 3 nicht alle Aufnahmsbewerber in eine Schule, für die kein Schulsprengel besteht, aufgenommen werden können, sind alle Aufnahmsbewerber nach ihrer Eignung (Lernerfolg in den bisher zurückgelegten Schulstufen) und dem Ergebnis einer allfälligen Aufnahms- oder Eignungsprüfung zu reihen. Die nach dem Ergebnis der Reihung Geeigneteren sind aufzunehmen.
+(4) Wenn unter Bedachtnahme auf Abs. 3 nicht alle Aufnahmsbewerber in eine Schule, für die kein Schulsprengel besteht, aufgenommen werden können, sind alle Aufnahmsbewerber nach ihrer Eignung (Lernerfolg in den bisher zurückgelegten Schulstufen) und dem Ergebnis einer allfälligen Aufnahms- oder Eignungsprüfung zu reihen. Der Schulgemeinschaftsausschuß kann unter Bedachtnahme auf die Aufgabe der betreffenden Schulart (Form, Fachrichtung) nähere Bestimmungen über die Reihung festlegen. Die nach dem Ergebnis der Reihung Geeigneteren sind aufzunehmen.
 (5) Der Schulleiter hat Aufnahmsbewerber, die bei der Anwendung des Abs. 4 nicht aufgenommen werden können, unverzüglich der Schulbehörde erster Instanz zu melden. Die Schulbehörde erster Instanz hat durch Zuweisung dieser Aufnahmsbewerber an andere Schulen gleicher Schulart bzw. Schulform bzw. Fachrichtung und durch Beratung der Erziehungsberechtigten für die Aufnahme möglichst aller Aufnahmsbewerber in Schulen, die für sie in Betracht kommen, zu sorgen. Wenn sich keine Schulen gleicher Schulart bzw. Schulform bzw. Fachrichtung im Zuständigkeitsbereich der betreffenden Schulbehörde befinden, hat sie diese Aufnahmsbewerber unverzüglich der Schulbehörde zweiter Instanz zu melden.
 (6) Die vorstehenden Absätze gelten nicht für Privatschulen. Die Aufnahme in eine Privatschule erfolgt durch einen Vertrag des bürgerlichen Rechts zwischen dem Schüler und dem Privatschulerhalter. Wenn jedoch ein Aufnahmsbewerber trotz Nichterfüllung der schulrechtlichen Aufnahmsvoraussetzungen aufgenommen wird, ist der Aufnahmevertrag rechtsunwirksam.
-(7) Für die Aufnahme in die Vorschulstufe und die 1. Stufe der Volksschule sowie die Aufnahme in eine Sonderschule gilt das Schulpflichtgesetz 1985 und das Pflichtschulerhaltungsgesetz des betreffenden Bundeslandes. (BGBl. Nr. 367/1982, Art. I Z 3)
+(7) Für die Aufnahme in die Vorschulstufe und die 1. Stufe der Volksschule sowie die Aufnahme in eine Sonderschule gilt das Schulpflichtgesetz 1985 und das Pflichtschulerhaltungsgesetz des betreffenden Bundeslandes.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12121763","since":"1986-09-06"} -->
@@ -312,7 +312,7 @@ Beurteilung des Verhaltens in der Schule
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12126569","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 22","id":"NOR12126570","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung
 § 22. (1) Am Ende eines jeden Unterrichtsjahres, bei lehrgangsmäßigen Berufsschulen am Ende des Lehrganges, ist dem Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen, soweit in den Abs. 7 und 8 nicht anderes bestimmt ist.
@@ -408,17 +408,18 @@ Wiederholen von Schulstufen
 (3) Wenn ein Schüler im Falle der Wiederholung der Schulstufe die nach § 32 zulässige Höchstdauer des Schulbesuches überschreiten würde oder wenn der Schulbesuch gemäß § 33 Abs. 2 lit. f zu beenden ist, darf er die betreffende Schulstufe nicht wiederholen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12121772","since":"1986-09-06"} -->
+<!-- {"label":"§ 28","id":"NOR12126581","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Aufnahme in die 1. Stufe einer Hauptschule, einer mittleren oder
 einer höheren Schule
-§ 28. (1) Der erfolgreiche Abschluß der 4. Stufe der Volksschule als Voraussetzung für die Aufnahme in die 1. Stufe einer Hauptschule oder einer allgemeinbildenden höheren Schule ist gegeben, wenn das Zeugnis über die 4. Stufe der Volksschule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält. Darüber hinaus gilt für die Aufnahme in die erste Klasse einer allgemeinbildenden höheren Schule § 40 Abs. 1 des Schulorganisationsgesetzes. Für eine Aufnahme in die 1. Stufe einer Hauptschule aus einer Sonderschule mit eigenem Lehrplan ist Voraussetzung, daß die Schulbehörde im Rahmen des Verfahrens nach § 8a des Schulpflichtgesetzes 1985 feststellt, daß der Schüler auf Grund seiner Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Hauptschule genügen wird. (BGBl. Nr. 211/1986, Art. I Z 15)
+§ 28. (1) Der erfolgreiche Abschluß der 4. Stufe der Volksschule als Voraussetzung für die Aufnahme in die 1. Stufe einer Hauptschule oder einer allgemeinbildenden höheren Schule ist gegeben, wenn das Zeugnis über die 4. Stufe der Volksschule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält. Darüber hinaus gilt für die Aufnahme in die erste Klasse einer allgemeinbildenden höheren Schule § 40 Abs. 1 des Schulorganisationsgesetzes. Für eine Aufnahme in die 1. Stufe einer Hauptschule aus einer Sonderschule mit eigenem Lehrplan ist Voraussetzung, daß die Schulbehörde im Rahmen des Verfahrens nach § 8a des Schulpflichtgesetzes 1985 feststellt, daß der Schüler auf Grund seiner Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Hauptschule genügen wird.
 (2) Schüler der 4. Stufe der Volksschule, die sich zum Besuch einer allgemeinbildenden höheren Schule angemeldet und dies dem Klassenlehrer mitgeteilt haben, sind - wenn sie die Aufnahmsvoraussetzungen gemäß § 40 Abs. 1 erster Satz des Schulorganisationsgesetzes nicht erfüllen - hievon nachweislich sechs Wochen vor dem Ende des Unterrichtsjahres schriftlich in Kenntnis zu setzen. Der Schüler ist berechtigt, sich in diesem Fall binnen zwei Wochen beim Schulleiter der allgemeinbildenden höheren Schule zur Ablegung der Aufnahmsprüfung gemäß § 40 Abs. 1 zweiter Satz des Schulorganisationsgesetzes anzumelden.
-(3) Der erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht als Voraussetzung für die Aufnahme in die 1. Stufe einer mittleren oder höheren Schule ist gegeben, wenn das Zeugnis über die
-8. Stufe der Volksschule, die 4. Stufe der Hauptschule oder der allgemeinbildenden höheren Schule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält; dabei haben in der Hauptschule und der allgemeinbildenden höheren Schule die Pflichtgegenstände Latein und Geometrisches Zeichnen außer Betracht zu bleiben. Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht im Sinne des ersten Satzes gegeben, wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe in der Volksschule, der Hauptschule oder der allgemeinbildenden höheren Schule den Polytechnischen Lehrgang erfolgreich abgeschlossen hat. Bei der Anwendung des ersten Satzes bleibt bei Zeugnissen über den Besuch der 8. Schulstufe vor dem 1. September 1989 auch ein „Nicht genügend'' in den Pflichtgegenständen Lebende Fremdsprache und Kurzschrift außer Betracht. (BGBl. Nr. 271/1985, Art. IV)
+(3) Der erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht als Voraussetzung für die Aufnahme in die 1. Stufe einer mittleren oder höheren Schule ist gegeben, wenn
+- 1. das Jahreszeugnis der 8. Stufe der Volksschule, der 4. Stufe der Hauptschule oder der 4. oder der 5. Stufe der allgemeinbildenden höheren Schule in allen Pflichtgegenständen (ausgenommen in den Pflichtgegenständen Latein und Geometrisches Zeichnen sowie in zusätzlichen schulautonomen Pflichtgegenständen und in besonderen Pflichtgegenständen an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung) eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend'' enthält oder
+- 2. der Schüler nach mindestens achtjähriger Schullaufbahn einen ausländischen Schulbesuch erfolgreich abgeschlossen hat; wenn das Zeugnis über den ausländischen Schulbesuch keinen Nachweis über den positiven Abschluß in Deutsch enthält, ist eine Externistenprüfung über den Lehrstoff des Unterrichtsgegenstandes Deutsch in der Hauptschule abzulegen.
+Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht gegeben, wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat.
 (4) Zeugnisse von Sonderschulen, in denen der Lehrplan der Volksschule, der Hauptschule oder des Polytechnischen Lehrganges angewendet wird, sind im Sinne der vorstehenden Absätze wie Zeugnisse der Volks- bzw. Hauptschule bzw. des Polytechnischen Lehrganges zu werten.
 (5) Einem Zeugnis im Sinne der vorstehenden Absätze ist die erfolgreiche Ablegung einer Prüfung über den zureichenden Erfolg der Teilnahme an einem gleichwertigen Unterricht im Sinne des Schulpflichtgesetzes 1985 gleichzuhalten.
-(BGBl. Nr. 367/1982, Art. I Z 26)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12125945","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
@@ -487,7 +488,7 @@ Leistungsgruppen
 (BGBl. Nr. 367/1982, Art. I Z 31)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12121776","since":"1988-09-01","amended_by":"BGBl. Nr. 229/1988"} -->
+<!-- {"label":"§ 32","id":"NOR12126585","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 7. ABSCHNITT
 HÖCHSTDAUER UND BEENDIGUNG DES
@@ -496,11 +497,11 @@ Höchstdauer des Schulbesuches
 § 32. (1) Der Besuch einer allgemeinbildenden Pflichtschule ist längstens bis zum Ende des Unterrichtsjahres des auf die Erfüllung der allgemeinen Schulpflicht folgenden Schuljahres zulässig, soweit im Abs. 2 nicht anderes bestimmt ist.
 (2) Schüler von Sonderschulen sind mit Zustimmung des Schulerhalters und mit Bewilligung der Schulbehörde erster Instanz berechtigt, eine Sonderschule über den im Abs. 1 genannten Zeitraum hinaus zu besuchen.
 (3) Der Besuch einer Berufsschule ist längstens bis zum Ende des Unterrichtsjahres zulässig, in dem das Lehrverhältnis endet.
-(4) An der Unterstufe einer allgemeinbildenden höheren Schule sowie an den berufsbildenden mittleren und höheren Schulen darf ein Schüler für die 1. Stufe nicht länger als zwei Schuljahre benötigen. (BGBl. Nr. 367/1982, Art. I Z 32)
+(4) An der Unterstufe einer allgemeinbildenden höheren Schule sowie an den berufsbildenden mittleren und höheren Schulen darf ein Schüler für die 1. Stufe nicht länger als zwei Schuljahre benötigen.
 (5) Zum Abschluß einer mittleren oder höheren Schule mit einer bis drei Schulstufen darf ein Schüler höchstens um ein Schuljahr länger benötigen, als der Zahl der Schulstufen entspricht.
 (6) Zum Abschluß einer mittleren oder höheren Schule mit vier bis neun Schulstufen darf ein Schüler höchstens um zwei Schuljahre länger benötigen, als der Zahl der Schulstufen entspricht.
-(7) Bei der Anwendung des Abs. 6 auf allgemeinbildende höhere Schulen sind in der Volksschuloberstufe oder der Hauptschule oder einer anderen Form der allgemeinbildenden höheren Schule zurückgelegte Schulstufen einzurechnen; wenn der Schüler wegen Unzumutbarkeit des Schulweges die Volksschuloberstufe besucht hat und von dieser in eine niedrigere Stufe der allgemeinbildenden höheren Schule übertritt, ist ein Schuljahr nicht zu berücksichtigen. Die Übergangsstufe des Oberstufenrealgymnasiums, des Aufbaugymnasiums und des Aufbaurealgymnasiums sowie deren allfällige Wiederholung sind auf die zulässige Höchstdauer des Schulbesuches nicht anzurechnen. (BGBl. Nr. 367/1982, Art. I Z 33; BGBl. Nr. 211/1986, Art. I Z 19)
-(8) Auf Ansuchen des Schülers kann die Schulbehörde erster Instanz die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
+(7) Bei der Anwendung des Abs. 6 auf allgemeinbildende höhere Schulen sind in der Volksschuloberstufe oder der Hauptschule oder einer anderen Form der allgemeinbildenden höheren Schule zurückgelegte Schulstufen einzurechnen; wenn der Schüler wegen Unzumutbarkeit des Schulweges die Volksschuloberstufe besucht hat und von dieser in eine niedrigere Stufe der allgemeinbildenden höheren Schule übertritt, ist ein Schuljahr nicht zu berücksichtigen. Die Übergangsstufe des Oberstufenrealgymnasiums, des Aufbaugymnasiums und des Aufbaurealgymnasiums sowie deren allfällige Wiederholung sind auf die zulässige Höchstdauer des Schulbesuches nicht anzurechnen.
+(8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12126587","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
@@ -523,36 +524,36 @@ Beendigung des Schulbesuches
 (8) Für Privatschulen gelten die vorstehenden Bestimmungen mit der Maßgabe, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12125949","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 34","id":"NOR12126588","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 8. ABSCHNITT
-REIFE-, BEFÄHIGUNGS- UND ABSCHLUßPRÜFUNGEN;
-EXTERNISTENPRÜFUNGEN
-Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung
-und Abschlußprüfung
-§ 34. (1) Reifeprüfungen, Reife- und Befähigungsprüfungen, Befähigungsprüfungen und Abschlußprüfungen bestehen aus folgenden Prüfungsformen:
+Reifeprüfungen, Reife- und Diplomprüfungen, Diplomprüfungen,
+Befähigungsprüfungen und Abschlußprüfungen; Externistenprüfungen
+Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung,
+Befähigungsprüfung und Abschlußprüfung
+§ 34. (1) Reifeprüfungen, Reife- und Diplomprüfungen, Diplomprüfungen, Befähigungsprüfungen und Abschlußprüfungen bestehen aus folgenden Prüfungsformen:
 - 1. der Hauptprüfung oder
 - 2. der Vorprüfung und der Hauptprüfung.
-Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat nach den Aufgaben und dem Lehrplan der betreffenden Schularten durch Verordnung die Prüfungsform gemäß Z 1 oder Z 2 festzulegen. Sind Vorprüfungen ein Bestandteil der Reifeprüfung, Reife- und Befähigungsprüfung, der Befähigungsprüfung oder der Abschlußprüfung, so hat der Bundesminister für Unterricht und kulturelle Angelegenheiten überdies zu bestimmen, ob die Vorprüfungen für den Prüfungskandidaten verpflichtend sind. In allen Fällen hat der Bundesminister für Unterricht und kulturelle Angelegenheiten in den Prüfungsvorschriften die Prüfungsgebiete so festzulegen, daß eine Gleichwertigkeit der Prüfungsformen gewährleistet ist.
+Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat nach den Aufgaben und dem Lehrplan der betreffenden Schularten durch Verordnung die Prüfungsform gemäß Z 1 oder Z 2 festzulegen. Sind Vorprüfungen ein Bestandteil der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung, der Befähigungsprüfung oder der Abschlußprüfung, so hat der Bundesminister für Unterricht und kulturelle Angelegenheiten überdies zu bestimmen, ob die Vorprüfungen für den Prüfungskandidaten verpflichtend sind. In allen Fällen hat der Bundesminister für Unterricht und kulturelle Angelegenheiten in den Prüfungsvorschriften die Prüfungsgebiete so festzulegen, daß eine Gleichwertigkeit der Prüfungsformen gewährleistet ist.
 (2) Vorprüfungen bestehen aus einer mündlichen, schriftlichen oder praktischen Prüfung oder aus einer Fachbereichsarbeit.
 (3) Die Hauptprüfung besteht aus
 - 1. einer Klausurprüfung, die schriftliche, graphische oder praktische Arbeiten umfaßt, und
 - 2. einer mündlichen Prüfung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12125950","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 35","id":"NOR12126589","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Prüfungskommission
 § 35. (1) Vorsitzender der Prüfungskommission ist der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor. Wenn seine Inanspruchnahme durch den Prüfungsvorsitz ein mit seinen sonstigen Dienstobliegenheiten nicht vereinbartes Ausmaß erreicht oder er aus sonstigen zwingenden Gründen verhindert ist, hat der Landesschulrat andere Fachleute der betreffenden Schulart mit dem Vorsitz zu betrauen. Als Vorsitzende der Prüfungskommissionen an den Zentrallehranstalten hat der Bundesminister für Unterricht und kulturelle Angelegenheiten Fachleute der betreffenden Schularten zu bestellen. Im Falle der unvorhergesehenen Verhinderung des Vorsitzenden vertritt ihn der Schulleiter. Ein Wechsel des Vorsitzenden zwischen Vorprüfung und Hauptprüfung ist nur im Falle einer Änderung der Geschäftsverteilung des Amtes des Landesschulrates oder bei dauernder Verhinderung des ursprünglich betrauten Vorsitzenden zulässig. Ferner kann der Bundesminister für Unterricht und kulturelle Angelegenheiten in den betreffenden Prüfungsvorschriften aus Zweckmäßigkeitsgründen für die Vorprüfung eine Vorsitzführung durch den Schulleiter für zulässig erklären. Hiebei sind die Dauer der Vorprüfung und der zwischen Vorprüfung und Hauptprüfung liegende Zeitraum zu berücksichtigen.
 (2) Mitglieder der Prüfungskommission sind
-- 1. bei Hauptprüfungen der Schulleiter, der Abteilungsvorstand, die Fachvorstände, der Werkstättenleiter (Bauhofleiter), der Klassenvorstand sowie jene Lehrer, die einen Unterrichtsgegenstand in der betreffenden Klasse zuletzt unterrichtet haben, der zu einem Prüfungsgebiet des betreffenden Prüfungskandidaten gehört (Prüfer);
-- 2. bei Vorprüfungen jene Lehrer, die einen ein Prüfungsgebiet des betreffenden Prüfungskandidaten bildenden Unterrichtsgegenstand in der betreffenden Klasse zum Zeitpunkt der Vorprüfung unterrichten (wenn der Unterrichtsgegenstand vor der Vorprüfung abgeschlossen wurde, zuletzt unterrichtet haben) (Prüfer), sowie der Fachkoordinator, der Fachvorstand und der Werkstättenleiter (Bauhofleiter), sofern deren fachlicher Bereich durch die Vorprüfung berührt wird.
+- 1. bei Hauptprüfungen der Schulleiter, der Abteilungsvorstand, die Fachvorstände, der Werkstättenleiter (Bauhofleiter), der Klassenvorstand sowie jene Lehrer, die einen Unterrichtsgegenstand in der betreffenden Klasse zuletzt unterrichtet haben, der zu einem Prüfungsgebiet des betreffenden Prüfungskandidaten gehört (Prüfer); setzt sich das Prüfungsgebiet (ausgenommen das Prüfungsgebiet „Projekt'' an berufsbildenden höheren Schulen) aus mehreren Unterrichtsgegenständen zusammen oder wurde ein Unterrichtsgegenstand von mehreren Lehrern unterrichtet, so hat der Schulleiter möglichst einen, jedoch höchstens zwei geeignete Lehrer als Prüfer zu bestellen;
+- 2. bei Vorprüfungen jene Lehrer, die einen ein Prüfungsgebiet des betreffenden Prüfungskandidaten bildenden Unterrichtsgegenstand in der betreffenden Klasse zum Zeitpunkt der Vorprüfung unterrichten (wenn der Unterrichtsgegenstand vor der Vorprüfung abgeschlossen wurde, zuletzt unterrichtet haben) (Prüfer), sowie der Fachkoordinator, der Fachvorstand und der Werkstättenleiter (Bauhofleiter), sofern deren fachlicher Bereich durch die Vorprüfung berührt wird. Setzt sich ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen zusammen oder wurde ein Unterrichtsgegenstand von mehreren Lehrern unterrichtet, so hat der Schulleiter möglichst einen, jedoch höchstens zwei geeignete Lehrer als Prüfer zu bestellen.
 Wenn ein Mitglied der Prüfungskommission verhindert ist, hat der Schulleiter einen Vertreter zu bestellen.
 (3) Für einen Beschluß der Prüfungskommission ist die Anwesenheit des Vorsitzenden und von mindestens zwei Dritteln der Mitglieder sowie die unbedingte Mehrheit der von den Mitgliedern abgegebenen Stimmen erforderlich.
 (4) Stimmenthaltungen sind unzulässig. Der Vorsitzende entscheidet im Falle der Stimmengleichheit, stimmt jedoch selbst nicht mit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12126590","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 36","id":"NOR12126591","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Prüfungstermine und Zulassung zur Prüfung
 § 36. (1) Die Schulbehörde erster Instanz hat unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse für Reifeprüfungen, Reife- und Befähigungsprüfungen, für Befähigungs- oder Abschlußprüfungen den Haupt- und die Nebentermine für die Hauptprüfung und die allfällige Vorprüfung zu bestimmen.
@@ -564,7 +565,7 @@ Prüfungstermine und Zulassung zur Prüfung
 (7) Die Ablegung der Prüfung im ersten Nebentermin statt im Haupttermin ist vom Schulleiter auf Ansuchen des Prüfungskandidaten aus wichtigen Gründen zu bewilligen. Zur Ablegung der Hauptprüfung im ersten Nebentermin sind ferner jene Prüfungskandidaten berechtigt, welche die Wiederholungsprüfung erfolgreich abgelegt haben.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12126592","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 37","id":"NOR12126593","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang
 § 37. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart die Prüfungsgebiete zu bestimmen und die näheren Vorschriften über die Durchführung der Prüfungen auf Grund der §§ 35 bis 41 zu erlassen (Prüfungsvorschriften). Ein Prüfungsgebiet hat einen oder mehrere Unterrichtsgegenstände zu umfassen.
@@ -580,23 +581,23 @@ Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang
 (9) Die Vorprüfung in Form einer Fachbereichsarbeit ist als Hausarbeit durchzuführen, während deren Erstellung der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen ist. Auf die Wahrung der Selbständigkeit der Leistungen des Prüfungskandidaten ist zu achten.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12121778","since":"1992-09-01","amended_by":"BGBl. Nr. 233/1990"} -->
+<!-- {"label":"§ 38","id":"NOR12126594","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Beurteilung der Leistungen bei der Prüfung
 § 38. (1) Die Leistungen des Prüfungskandidaten in den einzelnen Prüfungsteilen der Vorprüfung und den einzelnen Prüfungsteilen der Klausurprüfung und der mündlichen Prüfung im Rahmen der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§ 35 Abs. 2) unter Anwendung des § 18 Abs. 2 bis 4 zu beurteilen (Teilbeurteilungen).
 (2) Auf Grund der gemäß Abs. 1 festgesetzten Teilbeurteilungen hat sowohl die Prüfungskommission der Vorprüfung als auch die der Hauptprüfung die Beurteilung der Leistungen in den einzelnen Prüfungsgebieten unter Anwendung des § 18 Abs. 2 bis 4 festzusetzen, wobei eine bessere Note als „Nicht genügend'' auch bei einer auf „Nicht genügend'' lautenden Teilbeurteilung festzusetzen ist, wenn dies dem Gesamtbild der Leistungen in dem betreffenden Prüfungsgebiet entspricht. Werden Teilbeurteilungen der Vorprüfung und der Hauptprüfung in demselben Prüfungsgebiet festgesetzt, hat die Prüfungskommission für die Hauptprüfung auf Grund dieser Teilbeurteilungen eine gemeinsame Beurteilung für das Prüfungsgebiet festzusetzen; hiebei hat eine mit „Nicht genügend'' beurteilte Fachbereichsarbeit außer Betracht zu bleiben.
 (3) Auf Grund der gemäß Abs. 2 festgesetzten Beurteilungen der Leistungen in den Prüfungsgebieten hat die Prüfungskommission für die Hauptprüfung sodann die Gesamtbeurteilung der Leistungen des Prüfungskandidaten festzusetzen.
-(4) Die Gesamtbeurteilung der Reifeprüfung hat zu lauten:
+(4) Die Gesamtbeurteilung der Prüfung hat zu lauten:
 - 1. „mit ausgezeichnetem Erfolg bestanden'', wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut'' und die übrigen Prüfungsgebiete mit „Gut'' beurteilt werden; Beurteilungen mit „Befriedigend'' hindern diese Feststellung nicht, wenn dafür gleich viele Beurteilungen mit „Sehr gut'' über die Hälfte der Prüfungsgebiete hinaus vorliegen;
 - 2. „mit gutem Erfolg bestanden'', wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend'' beurteilt wird und im übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut'' wie mit „Befriedigend'' beurteilt werden;
 - 3. „bestanden'', wenn kein Prüfungsgebiet mit „Nicht genügend'' beurteilt wird und die Voraussetzungen nach Z 1 und Z 2 nicht gegeben sind;
 - 4. „nicht bestanden'', wenn die Leistungen in einem oder in mehreren Prüfungsgebieten mit „Nicht genügend'' beurteilt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12125951","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 39","id":"NOR12126595","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Prüfungszeugnisse
-§ 39. (1) Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist bei der Reifeprüfung in einem Reifeprüfungszeugnis, bei der Reife- und Befähigungsprüfung in einem Reife- und Befähigungsprüfungszeugnis, bei der Befähigungsprüfung in einem Befähigungsprüfungszeugnis und bei der Abschlußprüfung in einem Abschlußprüfungszeugnis zu beurkunden. Die Leistungen des Prüfungskandidaten bei der Vorprüfung sind in einem Vorprüfungszeugnis zu beurkunden. Eine Vorprüfung in Form einer Fachbereichsarbeit ist nur dann durch ein Vorprüfungszeugnis zu beurkunden, wenn die Beurteilung auf „Nicht genügend'' lautet.
+§ 39. (1) Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist bei der Reifeprüfung in einem Reifeprüfungszeugnis, bei der Reife- und Diplomprüfung in einem Reife- und Diplomprüfungszeugnis, bei der Diplomprüfung in einem Diplomprüfungszeugnis, bei der Befähigungsprüfung in einem Befähigungsprüfungszeugnis und bei der Abschlußprüfung in einem Abschlußprüfungszeugnis zu beurkunden. Die Leistungen des Prüfungskandidaten bei der Vorprüfung sind in einem Vorprüfungszeugnis zu beurkunden. Eine Vorprüfung in Form einer Fachbereichsarbeit ist nur dann durch ein Vorprüfungszeugnis zu beurkunden, wenn die Beurteilung auf „Nicht genügend'' lautet.
 (2) Das Zeugnis hat insbesondere zu enthalten:
 - 1. die Bezeichnung, Form bzw. Fachrichtung der Schulart und den Standort der Schule;
 - 2. die Personalien des Prüfungskandidaten;
@@ -605,7 +606,7 @@ Prüfungszeugnisse
 - 5. bei erfolgreicher Ablegung der Prüfung die damit verbundenen Berechtigungen bzw. alle für diese Berechtigungen maßgebenden Angaben;
 - 6. die Entscheidung über Termin und Zulässigkeit einer Wiederholungsprüfung, wenn die Prüfung nicht bestanden wird (§ 40);
 - 7. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden der Prüfungskommission, des Schulleiters, des Abteilungsvorstandes und des Klassenvorstandes (bei Vorprüfungszeugnissen nur die Unterschrift des Vorsitzenden der Prüfungskommission), Rundsiegel der Schule.
-(3) Insoweit es für einzelne Schularten zweckmäßig ist, kann das Reifeprüfungszeugnis, das Reife- und Befähigungsprüfungszeugnis, das Befähigungsprüfungszeugnis oder das Abschlußprüfungszeugnis mit dem Jahreszeugnis der letzten Schulstufe verbunden werden. Sofern der Prüfungskandidat die Reifeprüfung, die Reife- und Befähigungsprüfung, die Befähigungsprüfung oder die Abschlußprüfung nicht bestanden hat, ist die Verbindung des Prüfungszeugnisses mit dem Jahreszeugnis unzulässig.
+(3) Das Prüfungszeugnis gemäß Abs. 1 kann mit dem Jahreszeugnis der letzten Schulstufe verbunden werden, wenn dies für einzelne Schularten zweckmäßig ist. Die Verbindung des Prüfungszeugnisses mit dem Jahreszeugnis ist jedoch unzulässig, wenn der Prüfungskandidat die Prüfung nicht bestanden hat.
 (4) Die Gestaltung der Zeugnisformulare ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten nach den Erfordernissen der einzelnen Schularten zu bestimmen.
 
 ## § 40
@@ -619,16 +620,15 @@ Wiederholung der Prüfung
 (5) Eine letzte Wiederholung kann auf Ansuchen des Prüfungskandidaten innerhalb einer Frist von zwei Jahren nach dem Abschluß der Prüfung von der Schulbehörde erster Instanz bewilligt werden. Die Bewilligung darf nur auf Grund eines Gutachtens der Prüfungskommission (§ 35 Abs. 2) bei Vorliegen wichtiger Gründe oder im Hinblick auf die bisher günstigen Leistungen des Prüfungskandidaten während seines Schulbesuchs erteilt werden. Als wichtige Gründe gelten nur unvorhergesehene oder unabwendbare Ereignisse.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12121779","since":"1992-09-01","amended_by":"BGBl. Nr. 233/1990"} -->
+<!-- {"label":"§ 41","id":"NOR12126596","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
-Zusatzprüfungen zur Reifeprüfung und zur Reife- und
-Befähigungsprüfung
-§ 41. (1) Der Prüfungskandidat der Reifeprüfung oder der Reife- und Befähigungsprüfung kann im Rahmen dieser Prüfungen Zusatzprüfungen zur Reifeprüfung (§ 41 Abs. 2 und § 69 Abs. 2 des Schulorganisationsgesetzes und § 13 Abs. 2 des Land- und forstwirtschaftlichen Bundesschulgesetzes) oder Zusatzprüfungen zur Reife- und Befähigungsprüfung (§ 98 Abs. 3 und § 106 Abs. 4 des Schulorganisationsgesetzes) ablegen, wenn der Gegenstand der Zusatzprüfung an der betreffenden Schule als Unterrichtsgegenstand geführt wird. Er hat sich hiezu spätestens vier Wochen vor der Klausurprüfung beim Schulleiter anzumelden. Der Prüfungskommission (§ 35 Abs. 2) gehört in diesem Fall auch der Lehrer des Prüfungsgegenstandes der Zusatzprüfung an; er hat jedoch nur hinsichtlich dieses Prüfungsgegenstandes Stimmrecht, sofern er nicht ohnehin Mitglied der Prüfungskommission ist. Die Beurteilung der Leistungen des Prüfungskandidaten bei der Zusatzprüfung hat keinen Einfluß auf die Gesamtbeurteilung der Reifeprüfung oder der Reife- und Befähigungsprüfung; sie ist jedoch, sofern die Zusatzprüfung bestanden wird, im Reifezeugnis oder im Reifeprüfungs- oder im Reife- und Befähigungsprüfungszeugnis oder in einem gesonderten Zeugnis zu beurkunden.
-(2) Personen, die eine Reifeprüfung oder eine Reife- und Befähigungsprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen von der Schulbehörde erster Instanz zur Ablegung von Zusatzprüfungen zur Reifeprüfung oder zur Reife- und Befähigungsprüfung einer in Betracht kommenden höheren Schule zuzuweisen. Eine solche Zusatzprüfung kann auch außerhalb der Reifeprüfungstermine der betreffenden Schule stattfinden.
-(3) Die §§ 35 bis 40 sind auf die Zusatzprüfungen zur Reifeprüfung sowie zur Reife- und Befähigungsprüfung sinngemäß anzuwenden.
+Zusatzprüfungen zur Reifeprüfung
+§ 41. (1) Der Prüfungskandidat der Reifeprüfung oder der Reife- und Diplomprüfung kann im Rahmen dieser Prüfungen Zusatzprüfungen zur Reifeprüfung (§ 41 Abs. 2, § 69 Abs. 2, § 98 Abs. 3 und § 106 Abs. 4 des Schulorganisationsgesetzes sowie § 13 des Land- und forstwirtschaftlichen Bundesschulgesetzes) ablegen, wenn der Gegenstand der Zusatzprüfung an der betreffenden Schule als Unterrichtsgegenstand geführt wird. Er hat sich hiezu spätestens vier Wochen vor der Klausurprüfung beim Schulleiter anzumelden. Der Prüfungskommission (§ 35 Abs. 2) gehört in diesem Fall auch der Lehrer des Prüfungsgegenstandes der Zusatzprüfung an; er hat jedoch nur hinsichtlich dieses Prüfungsgegenstandes das Stimmrecht, sofern er nicht ohnehin Mitglied der Prüfungskommission ist. Die Beurteilung der Leistungen des Prüfungskandidaten bei der Zusatzprüfung hat keinen Einfluß auf die Gesamtbeurteilung der Reifeprüfung oder der Reife- und Diplomprüfung; sie ist jedoch, sofern die Zusatzprüfung bestanden wird, im Prüfungszeugnis gemäß § 39 Abs. 1 oder in einem gesonderten Zeugnis zu beurkunden.
+(2) Personen, die eine Reifeprüfung, eine Reife- und Diplomprüfung oder eine Reife- und Befähigungsprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen vom Schulleiter einer in Betracht kommenden höheren Schule zur Ablegung von Zusatzprüfungen gemäß Abs. 1 zuzulassen. Eine solche Zusatzprüfung kann auch außerhalb der Prüfungstermine der betreffenden Schule stattfinden.
+(3) Die §§ 35 bis 40 sind auf die Zusatzprüfungen gemäß Abs. 1 sinngemäß anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12126597","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 42","id":"NOR12126598","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Externistenprüfungen
 § 42. (1) Die mit dem Zeugnis über den erfolgreichen Besuch einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) sowie die mit der erfolgreichen Ablegung einer Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung verbundenen Berechtigungen können auch ohne vorhergegangenen Schulbesuch durch die erfolgreiche Ablegung einer entsprechenden Externistenprüfung erworben werden.
@@ -984,7 +984,7 @@ Klassen- und Schulforum
 (18) In den Angelegenheiten der Klassenforen, des Schulforums sowie des Ausschusses obliegt die Vertretung des Klassenlehrers oder Klassenvorstandes bei dessen Verhinderung einem für ihn vom Schulleiter zu bestellenden Lehrer und die Vertretung des Schulleiters bei dessen Verhinderung einem von ihm namhaft gemachten Lehrer. Bei Verhinderung eines Klassenelternvertreters ist dieser von seinem Stellvertreter zu vertreten. Ein Mitglied, das im Sinne des § 7 AVG 1950 befangen ist, gilt als verhindert. Ein Klassenlehrer (Klassenvorstand), der gleichzeitig Klassenelternvertreter ist, gilt in seiner Funktion als Klassenelternvertreter bei Sitzungen des Schulforums als verhindert. Erziehungsberechtigte, die für mehr als eine Klasse Klassenelternvertreter sind, dürfen in den Sitzungen des Schulforums diese Funktion nur bezüglich einer Klasse ausüben. Hinsichtlich der anderen zu vertretenden Klasse(n) gilt der Klassenelternvertreter als verhindert.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12126613","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 64","id":"NOR12126614","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Schulgemeinschaftsausschuß
 § 64. (1) In den Polytechnischen Lehrgängen, in den Sonderschulen, die nach dem Lehrplan des Polytechnischen Lehrganges geführt werden, in den Berufsschulen und in den mittleren und höheren Schulen ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -1056,17 +1056,17 @@ Schulgesundheitspflege
 § 67. In den Angelegenheiten dieses Bundesgesetzes werden Schüler (Prüfungskandidaten), die nicht eigenberechtigt sind, soweit im folgenden nicht anderes bestimmt ist, von den Erziehungsberechtigten vertreten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12121795","since":"1988-09-01","amended_by":"BGBl. Nr. 229/1988"} -->
+<!-- {"label":"§ 68","id":"NOR12126617","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Handlungsfähigkeit des nichteigenberechtigten Schülers
-§ 68. Ab der 9. Schulstufe ist der nichteigenberechtigte Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen. (BGBl. Nr. 231/1977, Art. I Z 27 lit. a; BGBl. Nr. 211/1986, Art. I Z 41)
+§ 68. Ab der 9. Schulstufe ist der nichteigenberechtigte Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen.
 - a) Ansuchen um Befreiung vom Besuch einzelner Pflichtgegenstände (§ 4 Abs. 4),
-- b) Ansuchen um Bewilligung zur Ablegung der Aufnahms- oder Eignungsprüfung im Herbsttermin oder zu einem späteren Zeitpunkt (§ 6 Abs. 3), (BGBl. Nr. 211/1986, Art. I Z 42)
-- c) Verlangen auf Ausstellung eines Zeugnisses gemäß § 8 Abs. 3, (BGBl. Nr. 211/1986, Art. I Z 42)
-- d) Wahl zwischen alternativen Pflichtgegenständen, späterer Wechsel eines alternativen Pflichtgegenstandes, Weiterführen oder Wechsel des bisher besuchten alternativen Pflichtgegenstandes bzw. der bisher besuchten Fremdsprache anläßlich des Übertrittes in eine andere Schule, Stellung eines Ansuchens um Befreiung von der Teilnahme an einzelnen Pflichtgegenständen (§ 11 Abs. 1 und 3 bis 7), (BGBl. Nr. 211/1986, Art. I Z 42)
-- e) Antrag, Anmeldung und Abmeldung betreffend Teilnahme an Freigegenständen, unverbindlichen Übungen sowie am Förderunterricht (§ 12 Abs. 1, 3, 4 und 6 bis 8), (BGBl. Nr. 143/1980, Art. I Z 4; BGBl. Nr. 211/1986, Art. I Z 42)
-- f) Anmeldung zu schulbezogenen Veranstaltungen (§ 13a), (BGBl. Nr. 211/1986, Art. I Z 42)
-- g) Antrag betreffend Beurteilung fremdsprachiger Schüler (§ 18 Abs. 12), (BGBl. Nr. 211/1986, Art. I Z 43)
+- b) Ansuchen um Bewilligung zur Ablegung der Aufnahms- oder Eignungsprüfung im Herbsttermin oder zu einem späteren Zeitpunkt (§ 6 Abs. 3),
+- c) Verlangen auf Ausstellung eines Zeugnisses gemäß § 8 Abs. 3,
+- d) Wahl zwischen alternativen Pflichtgegenständen, späterer Wechsel eines alternativen Pflichtgegenstandes, Weiterführen oder Wechsel des bisher besuchten alternativen Pflichtgegenstandes bzw. der bisher besuchten Fremdsprache anläßlich des Übertrittes in eine andere Schule, Stellung eines Ansuchens um Befreiung von der Teilnahme an einzelnen Pflichtgegenständen (§ 11 Abs. 1 und 3 bis 7),
+- e) Antrag, Anmeldung und Abmeldung betreffend Teilnahme an Freigegenständen, unverbindlichen Übungen sowie am Förderunterricht (§ 12 Abs. 1, 3, 4 und 6 bis 8),
+- f) Anmeldung zu schulbezogenen Veranstaltungen (§ 13a),
+- g) Antrag betreffend Beurteilung fremdsprachiger Schüler (§ 18 Abs. 12),
 - h) Ansuchen um Stundung der Feststellungsprüfung (§ 20 Abs. 3),
 - i) Ansuchen um Durchführung einer Prüfung über Kenntnisse und Fertigkeiten des praktischen Unterrichtes (§ 20 Abs. 4),
 - j) Verlangen auf Ausstellung eines vorläufigen Jahreszeugnisses (§ 22 Abs. 5),
@@ -1076,13 +1076,13 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 - n) Ansuchen um Bewilligung zur Wiederholung einer Schulstufe (§ 27 Abs. 2),
 - o) Ansuchen um Aufschub der Aufnahmsprüfung anläßlich des Übertrittes in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§ 29 Abs. 5, auch im Zusammenhalt mit § 30),
 - p) Ansuchen um Verlängerung der Höchstdauer für den Abschluß einer höheren Schule (§ 32 Abs. 8),
-- q) Ansuchen um Bewilligung zur Ablegung der Reife-, Befähigungs- oder Abschlußprüfung im ersten Nebentermin (§ 36 Abs. 5),
-- r) Ansuchen um Zulassung zur Wiederholung der Reife-, Befähigungs- oder Abschlußprüfung oder eines Teiles der genannten Prüfungen (§ 40),
-- s) Anmeldung zur Ablegung von Zusatzprüfungen zur Reifeprüfung (§ 41 Abs. 1) und Ansuchen gemäß § 41 Abs. 2,
-- t) Ansuchen um Zulassung zur Ablegung einer Externistenprüfung (§ 42 Abs. 5), Ansuchen um Zulassung zur Wiederholung der im § 42 Abs. 12 genannten Prüfungen, (BGBl. Nr. 367/1982, Art. I Z 39)
+- q) Ansuchen um Bewilligung zur Ablegung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung, der Befähigungsprüfung oder der Abschlußprüfung im ersten Nebentermin (§ 36 Abs. 7),
+- r) Ansuchen um Zulassung zur Wiederholung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung, der Befähigungsprüfung oder der Abschlußprüfung oder eines Teiles der genannten Prüfungen (§ 40),
+- s) Anmeldung zur Ablegung von Zusatzprüfungen zur Reifeprüfung oder zur Reife- und Diplomprüfung (§ 41 Abs. 1) und Ansuchen gemäß § 41 Abs. 2,
+- t) Ansuchen um Zulassung zur Ablegung einer Externistenprüfung (§ 42 Abs. 5), Ansuchen um Zulassung zur Wiederholung der im § 42 Abs. 12 genannten Prüfungen,
 - u) Benachrichtigung von einer Verhinderung am Schulbesuch, Ansuchen um Erteilung der Erlaubnis zum Fernbleiben von der Schule (§ 45 Abs. 3 und 4),
-- v) Ansuchen um Nostrifikation ausländischer Zeugnisse (§ 75 Abs. 1), (BGBl. Nr. 231/1977, Art. I Z 27 lit. c)
-- w) Antrag auf Ausstellung einer Ersatzbestätigung für ein verlorenes Zeugnis (§ 76 Abs. 1), (BGBl. Nr. 231/1977, Art. I Z 27 lit. d)
+- v) Ansuchen um Nostrifikation ausländischer Zeugnisse (§ 75 Abs. 1),
+- w) Antrag auf Ausstellung einer Ersatzbestätigung für ein verlorenes Zeugnis (§ 76 Abs. 1),
 - x) Zustimmung zur Umstufung in die niedrigere Leistungsgruppe gemäß § 31c Abs. 3 letzter Satz.
 
 ## § 69
@@ -1092,7 +1092,7 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 § 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12126618","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 70","id":"NOR12126619","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Verfahren
 § 70. (1) Soweit zur Durchführung von Verfahren auf Grund dieses Bundesgesetzes andere Organe als die Schulbehörden des Bundes (Schulleiter, Lehrerkonferenz, Prüfungskommission usw.) berufen sind, sind in den nachstehend angeführten Angelegenheiten die Abs. 2 bis 4 anzuwenden:
@@ -1117,7 +1117,7 @@ Verfahren
 - f) die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12126620","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 71","id":"NOR12126621","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Berufung
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
@@ -1197,13 +1197,13 @@ Ersatzbestätigungen für verlorene Zeugnisse
 (5) Eine Ersatzbestätigung für ein ausländisches Zeugnis kann bei Vorliegen der im § 75 Abs. 1 genannten Voraussetzungen auch einer Nostrifikation gemäß § 75 unterzogen werden, wobei die beiden Verfahren verbunden werden können.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12125964","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 77","id":"NOR12126622","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
 
 Schulverzeichnisse, Protokolle, Formblätter
 § 77. Die Landesschulräte und, soweit Bedarf nach einer einheitlichen Regelung besteht, der Bundesminister für Unterricht und kulturelle Angelegenheiten haben durch Verordnung nach den Erfordernissen der einzelnen Schularten Bestimmungen über Form, Inhalt, Führung und Aufbewahrung der in den Schulen zu führenden Aufzeichnungen und über die sonstigen bei der Vollziehung dieses Bundesgesetzes zu verwendenden Formblätter zu erlassen. Als solche kommen insbesondere in Betracht:
 - a) Schülerstammblätter, in die die für die Ausstellung von Zeugnissen (§ 22) notwendigen Daten sowie die Noten der Jahreszeugnisse und die darin enthaltenen Entscheidungen und Verfügungen aufzunehmen sind; Gesundheitsblätter;
 - b) Klassenbücher für jede Klasse, die zur Eintragung der Namen der Schüler der Klasse, der Unterrichtsgegenstände eines jeden Schultages, der unterrichtenden Lehrer, des durchgenommenen Lehrstoffes, der vom Unterricht fernbleibenden Schüler und besonderer Vorkommnisse ua. bestimmt werden können;
-- c) Prüfungsprotokoll über die Durchführung von Einstufungsprüfungen (§ 3 Abs. 6), Aufnahms- und Eignungsprüfungen (§§ 6 bis 8), Feststellungsprüfungen (§ 20 Abs. 2), Nachtragsprüfungen (§ 20 Abs. 3), Prüfungen über Kenntnisse und Fertigkeiten des praktischen Unterrichtes (§ 20 Abs. 4), Wiederholungsprüfungen (§ 23), Reife-, Befähigungs- und Abschlußprüfungen (§§ 34 bis 41) und Externistenprüfungen (§ 42), Prüfungen im Berufungsverfahren (§ 71 Abs. 4 und 5); in den Prüfungsprotokollen sind die Prüfungskommission (der bzw. die Prüfer), die Daten des Prüfungskandidaten, die Aufgabenstellungen, die Beschreibung der Leistungen und ihre Beurteilung, die Prüfungsergebnisse und die bei der Prüfung oder auf Grund der Prüfungsergebnisse getroffenen Entscheidungen und Verfügungen zu verzeichnen.
+- c) Prüfungsprotokoll über die Durchführung von Einstufungsprüfungen (§ 3 Abs. 6), Aufnahms- und Eignungsprüfungen (§§ 6 bis 8), Feststellungsprüfungen (§ 20 Abs. 2), Nachtragsprüfungen (§ 20 Abs. 3), Prüfungen über Kenntnisse und Fertigkeiten des praktischen Unterrichtes (§ 20 Abs. 4), Wiederholungsprüfungen (§ 23), Reifeprüfungen, Reife- und Diplomprüfungen, Diplomprüfungen, Befähigungsprüfungen und Abschlußprüfungen (§§ 34 bis 41) und Externistenprüfungen (§ 42), Prüfungen im Berufungsverfahren (§ 71 Abs. 4 und 5); in den Prüfungsprotokollen sind die Prüfungskommission (der bzw. die Prüfer), die Daten des Prüfungskandidaten, die Aufgabenstellungen, die Beschreibung der Leistungen und ihre Beurteilung, die Prüfungsergebnisse und die bei der Prüfung oder auf Grund der Prüfungsergebnisse getroffenen Entscheidungen und Verfügungen zu verzeichnen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12124165","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
