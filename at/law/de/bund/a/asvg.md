@@ -183,7 +183,7 @@ Anm. 2: für 2001: 4 076 S)
   - d) die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40023266","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40023274","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -236,7 +236,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12115835","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40023275","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, ferner der gemäß § 4 Abs. 1 Z 9, 10, 11 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -244,7 +244,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (2) Die Pflichtversicherung der Personen hinsichtlich einer geringfügigen Beschäftigung gemäß § 5 Abs. 2, der selbständig Erwerbstätigen und ihrer Familienangehörigen (§ 8 Abs. 1 Z 3 lit. a und b), der fachkundigen Laienrichter und der fachmännischen Laienrichter sowie der Schöffen und der Geschworenen (§ 8 Abs. 1 Z 3 lit. k), der Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen Ausbildungslehrgängen sowie der Lehrenden bei solchen Lehrgängen, und der Volontäre (§ 8 Abs. 1 Z. 3 lit. c) sowie der Mitglieder der Organe der gesetzlichen beruflichen Vertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und der Dienstgeber (§ 8 Abs. 1 Z. 3 lit. g) beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit bzw. bei nicht fristgerecht erstatteter Meldung (§ 18 GSVG) durch die gemäß § 2 Abs. 1 Z 4 GSVG pflichtversicherten Personen nach Ablauf des Tages, an dem die Meldung beim Versicherungsträger einlangt. Die Pflichtversicherung der im § 3 Abs. 1 Z 2 GSVG genannten Personen beginnt nach Ablauf des Tages, an dem die Meldung beim Versicherungsträger einlangt.
 (3) Die Pflichtversicherung der Vorstandsmitglieder (Geschäftsleiter), der Versicherungsvertreter und der Beiratsmitglieder (§ 8 Abs. 1 Z 3 lit. e) sowie der im § 8 Abs. 1 Z 3 lit. j genannten Personen beginnt mit der Erteilung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit bzw. der Bestellung zum öffentlichen Verwalter, Vorstandsmitglied (Geschäftsleiter), Versicherungsvertreter, Kommissions- oder Beiratsmitglied.
 (4) Die Pflichtversicherung der Angehörigen der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie (§ 8 Abs. 1 Z. 3 lit. d) beginnt mit dem Tage der Aufnahme der versicherungspflichtigen Tätigkeit.
-(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h und i sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient (§ 8 Abs. 1 Z 3 lit. c) und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
+(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 12 und 8 Abs. 1 Z 1 lit. c und e, Z 2, Z 3 lit. h und i sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient (§ 8 Abs. 1 Z 3 lit. c) und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
 (6) Die Krankenversicherung der Pensionisten (§ 8 Abs. 1 Z 1 lit. a, b und d) beginnt mit dem Tage des Anfalls der Pension, die Krankenversicherung der Übergangsgeldbezieher (§ 8 Abs. 1 Z 1 lit. a) beginnt mit dem Tage, ab dem das Übergangsgeld gebührt.
 (7) Wurde ein Antrag auf Zuerkennung einer Pension gestellt, deren Bezug die Krankenversicherung nach § 8 Abs. 1 Z. 1 lit. a, b oder d begründet, so hat der in Betracht kommende Pensionsversicherungsträger bzw. Träger der zusätzlichen Pensionsversicherung zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist sowohl dem Antragsteller als auch dem zuständigen Träger der Krankenversicherung zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 
@@ -288,7 +288,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40023276","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40023277","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -850,7 +850,7 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12113445","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 36","id":"NOR40023448","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Sonstige meldepflichtige Personen (Stellen).**
 § 36. (1) Die in den §§ 33 und 34 bezeichneten Pflichten obliegen:
@@ -862,7 +862,8 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 - 6. für die pflichtversicherten Zeitsoldaten (§ 8 Abs. 1 Z 1 lit. e und Z 5) dem Bundesminister für Landesverteidigung;
 - 7. für die gemäß § 4 Abs. 1 Z 10 pflichtversicherten Personen dem Bund;
 - 8. für die gemäß § 4 Abs. 1 Z 12 pflichtversicherten ehemaligen Militärpersonen auf Zeit dem Bundesministerium für Landesverteidigung;
-- 9. für die pflichtversicherten Auslandsdienstleistenden (§ 8 Abs. 1 Z 4) dem jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes.
+- 9. für die pflichtversicherten Auslandsdienstleistenden (§ 8 Abs. 1 Z 4) dem jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes;
+- 10. für die nach § 8 Abs. 1 Z 2 pflichtversicherten Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) der jeweiligen Universität (Universität der Künste).
 (2) § 35 Abs. 3 gilt entsprechend.
 (3) Die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7) haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
 
@@ -968,7 +969,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 (3) Die Versicherten sind verpflichtet, dem Krankenversicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 51d) maßgebenden Umstände Auskunft zu erteilen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40016384","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 44","id":"NOR40023505","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -985,7 +986,8 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 - 7. bei den nach § 8 Abs. 1 Z 1 lit. e und Z 5 pflichtversicherten Personen das Monatsgeld, die Dienstgradzulage, die Monatsprämie, die Vergütungen nach § 6 Abs. 2 bis 4 des Heeresgebührengesetzes 1992, BGBl. Nr. 422, und die Anerkennungsprämie;
 - 8. bei den nach § 4 Abs. 1 Z 10 pflichtversicherten Personen der Ausbildungsbeitrag (§ 2c Abs. 2 und 3 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86);
 - 9. bei den nach § 4 Abs. 1 Z 12 pflichtversicherten Personen die Geldleistung gemäß § 4 Abs. 1 des Militärberufsförderungsgesetzes;
-- 10. bei Dienstnehmern, für die dem Dienstgeber ein Altersteilzeitgeld, eine Altersteilzeitbeihilfe oder eine Beihilfe zum Solidaritätsprämienmodell gewährt wird – abweichend von Z 1 –, die Beitragsgrundlage vor Herabsetzung der Normalarbeitszeit.
+- 10. bei Dienstnehmern, für die dem Dienstgeber ein Altersteilzeitgeld, eine Altersteilzeitbeihilfe oder eine Beihilfe zum Solidaritätsprämienmodell gewährt wird – abweichend von Z 1 –, die Beitragsgrundlage vor Herabsetzung der Normalarbeitszeit;
+- 11. bei den nach § 8 Abs. 1 Z 2 pflichtversicherten Personen der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit.
 (2) Beitragszeitraum ist der Kalendermonat, der einheitlich mit 30 Tagen anzunehmen ist. Bei geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ist Beitragszeitraum das Kalenderjahr. Ausgenommen hievon sind Fälle einer glaubhaft gemachten Vollversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung sowie einer besonderen Formalversicherung gemäß § 471g, bei denen für den Versicherten Beitragszeitraum der Kalendermonat ist. Aus Gründen der Verwaltungsvereinfachung oder wenn dies zur Sicherung des Beitragseinzuges erforderlich ist, kann die Satzung des Trägers der Krankenversicherung auch längere Beitragszeiträume bis zu einem Vierteljahr bestimmen.
 (3) Der Versicherungsträger kann nach Anhörung der in Betracht kommenden Interessenvertretungen der Dienstnehmer und der Dienstgeber festsetzen, daß bei bestimmten Gruppen von Versicherten, die üblicherweise Trinkgelder erhalten, diese Trinkgelder der Bemessung der Beiträge pauschaliert zugrunde zu legen sind. Die Festsetzung hat unter Bedachtnahme auf die durchschnittliche Höhe der Trinkgelder, wie sie erfahrungsgemäß den Versicherten in dem betreffenden Erwerbszweig zufließen, zu erfolgen. Bei der Festsetzung ist auf Umstände, die erfahrungsgemäß auf die Höhe der Trinkgelder Einfluß haben (zB regionale Unterschiede, Standort und Größe der Betriebe, Art der Tätigkeit) Bedacht zu nehmen. Derartige Festsetzungen sind in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren und haben sodann verbindliche Wirkung.
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
@@ -1173,12 +1175,13 @@ der allgemeinen Beitragsgrundlage.
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40011860","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40023511","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Allgemeine Beiträge für Teilversicherte.**
 § 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
 (2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e und Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 lit. a festgesetzt ist; diese Beiträge sind zur Gänze vom Bund zu tragen.
+(4) Für Teilversicherte nach § 8 Abs. 1 Z 2 sind die Beiträge mit dem gleichen Prozentsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 11) zu bemessen wie er im § 51 Abs. 1 Z 3 lit. a festgesetzt ist; die §§ 51 Abs. 3 Z 2 lit. a und 51a sind so anzuwenden, dass als Dienstgeber die Universität (Universität der Künste) gilt, der der (die) Versicherte angehört.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12113455","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
