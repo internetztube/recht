@@ -243,6 +243,12 @@ b) Im Exekutionsverfahren
 (3) Für Exekutionsanträge nach § 10a EO beträgt die Bemessungsgrundlage 7 950 S.
 (4) Eine Änderung der Bemessungsgrundlage für die Pauschalgebühren tritt nicht ein, wenn das Exekutionsverfahren auf einen Teil des vollstreckbaren oder zu sichernden Anspruches eingeschränkt wird.
 
+## Art. 1 § 19a
+<!-- {"label":"Art. 1 § 19a","id":"NOR12038469","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+Ia. Streitgenossenzuschlag
+§ 19a. Die in den Tarifposten 1 bis 4 angeführten Gebühren erhöhen sich, wenn in einer Rechtssache mehrere Personen gemeinsam einen Anspruch gerichtlich geltend machen oder gerichtlich in Anspruch genommen werden oder wenn mehrere Personen gemeinsam ein Rechtsmittel erheben oder wenn dem Rechtsmittelwerber mehrere Personen als Rechtsmittelgegner gegenüberstehen. Die Erhöhung beträgt 10 vH, wenn zumindest auf einer Seite zwei Streitgenossen (Antragsteller, Antragsgegner), Rechtsmittelwerber oder Rechtsmittelgegner vorhanden sind, und 5 vH für jeden weiteren Streitgenossen (Antragsteller, Antragsgegner), Rechtsmittelwerber oder Rechtsmittelgegner, jedoch nie mehr als insgesamt 50 vH; Erhöhungsbeträge, die auf keinen vollen Schilling lauten, sind auf den nächsthöheren vollen Schillingbetrag aufzurunden.
+
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12033556","since":"1988-01-01","amended_by":"BGBl. Nr. 646/1987"} -->
 
