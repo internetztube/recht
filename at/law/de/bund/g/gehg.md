@@ -2008,25 +2008,30 @@ Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
 halts- I------------------------------------------------------------
 stufe I Schilling
 -------+-------------------------------------------------------------
-1 10 729 11 224 11 339 11 743 11 743 13 364 13 364 13 364 16 297
-2 10 827 11 346 11 500 11 883 11 883 13 663 13 663 13 663 16 297
-3 10 932 11 490 11 682 12 069 12 717 14 019 14 019 14 019 16 297
-4 11 043 11 655 11 885 12 302 12 762 14 436 14 445 14 445 17 175
-5 11 161 11 843 12 110 12 578 12 890 14 907 14 939 15 312 18 104
-6 11 284 12 053 12 357 12 904 13 103 15 431 15 499 15 883 19 086
-7 11 413 12 284 12 625 13 273 13 400 16 007 16 130 16 541 20 121
-8 11 548 12 537 12 914 13 690 13 780 16 636 16 826 17 284 21 210
-9 11 690 12 813 13 226 14 152 14 247 17 318 17 591 18 115 22 348
-10 11 839 13 110 13 558 14 660 14 796 18 054 18 423 19 032 23 540
-11 11 992 13 428 13 912 15 215 15 430 18 842 19 325 20 035 24 787
-12 12 152 13 770 14 287 15 816 16 148 19 683 20 295 21 125 26 084
-13 12 319 14 133 14 684 16 463 16 951 20 576 21 332 22 304 27 435
-14 12 491 14 517 15 102 17 155 17 838 21 522 22 435 23 568 28 840
-15 12 670 14 925 15 541 17 894 18 809 22 520 23 607 24 918 30 294
-16 12 855 15 353 16 002 18 678 19 865 23 573 24 848 26 358 31 803
-17 13 046 15 804 16 485 19 510 21 004 24 679 26 156 27 881 33 365
-(3) Den im § 229 Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 333 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 544 S.
+1 11 040 11 549 11 668 12 084 12 084 13 752 13 752 13 752 16 770
+2 11 141 11 675 11 834 12 228 12 228 14 059 14 059 14 059 16 770
+3 11 249 11 823 12 021 12 419 13 086 14 426 14 426 14 426 16 770
+4 11 363 11 993 12 230 12 659 13 132 14 855 14 864 14 864 17 673
+5 11 485 12 186 12 461 12 943 13 264 15 339 15 372 15 756 18 629
+6 11 611 12 403 12 715 13 278 13 483 15 878 15 948 16 344 19 639
+7 11 744 12 640 12 991 13 658 13 789 16 471 16 598 17 021 20 705
+8 11 883 12 901 13 289 14 087 14 180 17 118 17 314 17 785 21 825
+9 12 029 13 185 13 610 14 562 14 660 17 820 18 101 18 640 22 996
+10 12 182 13 490 13 951 15 085 15 225 18 578 18 957 19 584 24 223
+11 12 340 13 817 14 315 15 656 15 877 19 388 19 885 20 616 25 506
+12 12 504 14 169 14 701 16 275 16 616 20 254 20 884 21 738 26 840
+13 12 676 14 543 15 110 16 940 17 443 21 173 21 951 22 951 28 231
+14 12 853 14 938 15 540 17 652 18 355 22 146 23 086 24 251 29 676
+15 13 037 15 358 15 992 18 413 19 354 23 173 24 292 25 641 31 173
+16 13 228 15 798 16 466 19 220 20 441 24 257 25 569 27 122 32 725
+17 13 424 16 262 16 963 20 076 21 613 25 395 26 915 28 690 34 333
+(3) Den im § 229 Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 401 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 618 S.
 (4) Das Gehalt des Beamten der Post- und Telegraphenverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten der Post- und Telegraphenverwaltung bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
+(5) An Stelle des im Abs. 2 für die Verwendungsgruppe PT 1 vorgesehenen Gehaltes gebührt
+- 1. den Leitern einer Gruppe der Generaldirektion für die Post- und Telegraphenverwaltung und dem Leiter der Post- und Telegraphendirektion für Wien, Niederösterreich und Burgenland ein Gehalt im Ausmaß von 79 000 S und
+- 2. den Leitern der übrigen Post- und Telegraphendirektionen ein Gehalt im Ausmaß von 75 000 S.
+(6) Für die im Abs. 5 Z 1 oder 2 angeführten Beamten gelten durch das Gehalt alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Für diese Beamten gelten 20 vH des Gehaltes als Abgeltung für zeitliche Mehrleistungen. Die §§ 82 b bis 82 d sind auf diese Beamten nicht anzuwenden.
+(7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12 a Abs. 9 nicht in Betracht.''
 
 ## § 82b
 <!-- {"label":"§ 82b","id":"NOR12100318","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
@@ -2041,155 +2046,182 @@ Außerordentliche Vorrückung und Dienstalterszulage
 
 Dienstzulage, Dienstabgeltung
 § 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
--------------+-----------+--------------------------+----------------
-I I in den Gehaltsstufen I ab der
-auf Arbeits- I in der I-----------+--------------I Gehaltsstufe
-plätzen der I Dienst- I 1 bis 10 I 11 bis 14 I 15
-Verwendungs- I zulagen- I-----------+--------------+----------------
-gruppe I gruppe I Schilling
--------------+-----------+-------------------------------------------
-S 10 908 20 827 33 323
-PT 1 1 9 608 12 008 21 615
-2 7 205 9 608 19 212
-3 6 604 9 007 12 008
 ---------------------------------------------------------------------
-1 6 003 8 407 10 207
-PT 2 2 2 401 5 403 7 205
-2 b 842 2 401 7 205
-3 1 202 2 401 4 803
+in den Gehaltsstufen ab der
+auf Arbeits- in der ------------------------- Gehaltsstufe
+plätzen der Dienst- 1 bis 10 11 bis 14 15
+Verwendungs- zulagen- ------------------------------------------
+gruppe gruppe Schilling
 ---------------------------------------------------------------------
-1 1 202 2 401 3 603
-PT 3 2 842 1 681 2 521
-3 600 961 1 320
+PT 1 S 11 224 21 431 34 289
+1 9 887 12 356 22 242
+2 7 414 9 887 19 769
+3 6 796 9 268 12 356
+3 b 6 177 8 651 12 356
 ---------------------------------------------------------------------
-PT 4 1 420 780 1 140
+PT 2 1 6 177 8 651 10 503
+1 b 1 237 5 560 10 503
+2 2 471 5 560 7 414
+2 b 866 2 471 7 414
+3 1 237 2 471 4 942
+3 b 866 2 471 4 942
 ---------------------------------------------------------------------
-PT 5 1 240 360 481
+PT 3 1 1 237 2 471 3 707
+1 b 866 2 471 3 707
+2 866 1 730 2 594
+3 617 989 1 358
+---------------------------------------------------------------------
+PT 4 1 432 803 1 173
+---------------------------------------------------------------------
+PT 5 1 247 370 495
 (2) Den Dienstzulagengruppen werden folgende Richtfunktionen
 zugewiesen:
 ---------------------------------------------------------------------
-in der ! der ! im
-Verwen- ! Dienst- !------------------------------------------------
-dungs- ! zulagen- ! Postdienst ! Postauto-! Fernmelde-! Rechen-
-gruppe ! gruppe ! ! dienst ! dienst ! zentrum
---------+-----------+------------+----------+-----------+------------
-! ! ! ! Leiter !
-! ! ! ! des !
-! ! ! ! Fernmelde-!
-! S ! - ! - ! tech- ! -
-! ! ! ! nischen !
-! ! ! ! Zentral- !
-! ! ! ! amtes !
-!-----------+------------+----------+-----------+------------
-! ! ! Leiter ! Leiter !
-! ! ! der ! des !
-! ! ! Postauto-! Fernmelde-!
-! 1 ! - ! betriebs-! betriebs- ! -
-! ! ! leitung ! amtes !
-! ! ! Wien ! Wien, !
-! ! ! ! Graz oder !
-! ! ! ! Linz !
-PT 1 !-----------+------------+----------+-----------+------------
-! ! ! Leiter ! Leiter !
-! ! ! einer ! eines !
-! 2 ! - ! sonstigen! sonstigen ! -
-! ! ! Postauto-! Fernmelde-!
-! ! ! betriebs-! betriebs- !
-! ! ! leitung ! amtes !
-!-----------+------------+----------+-----------+------------
-! ! ! Stell- ! Stell- !
-! ! ! vertreter! vertreter !
-! ! ! des ! des !
-! 3 ! - ! Leiters ! Leiters ! -
-! ! ! einer ! eines !
-! ! ! Postauto-! Fernmelde-!
-! ! ! betriebs-! betriebs- !
-! ! ! leitung ! amtes !
---------+-----------+------------+----------+-----------+------------
-! ! Leiter ! ! Leiter ! Leiter des
-! ! eines ! ! der ! Rechen-
-! ! Postamtes ! ! Tech- ! zentrums
-! ! I. Klasse, ! ! nischen !
-! 1 ! erster ! - ! Stelle in !
-! ! Stufe ! ! einem !
-! ! ! ! Fernmelde-!
-! ! ! ! betriebs- !
-! ! ! ! amt !
-!-----------+------------+----------+-----------+------------
-! ! Leiter ! Leiter ! Leiter ! Stell-
-! ! eines ! einer ! eines ! vertreter
-! ! Postamtes ! Verwal- ! Betriebs- ! des
-! ! I. Klasse, ! tungsab- ! bezirkes ! Leiters
-! ! zweiter ! teilung ! mit mehr ! des
-! ! Stufe ! in einer ! als ! Rechen-
-! ! ! Postauto-! 15 000 ! zentrums
-! ! ! betriebs-! Teil- !
-! 2 ! ! leitung ! nehmern !
-! ! ! ! oder !
-! ! ! ! eines !
-! ! ! ! Betriebs- !
-! ! ! ! bezirkes !
-! ! ! ! B in !
-! ! ! ! einem !
-! ! ! ! Fernmelde-!
-! ! ! ! betriebs- !
-! ! ! ! amt !
-PT 2 !-----------+------------+----------+-----------+------------
-! ! ! ! Referent !
-! ! ! ! in !
-! ! ! ! gehobener !
-! ! ! ! tech- !
-! ! ! ! nischer !
-! 2b ! - ! - ! Verwendung! -
-! ! ! ! im !
-! ! ! ! Fernmelde-!
-! ! ! ! tech- !
-! ! ! ! nischen !
-! ! ! ! Zentralamt!
-!-----------+------------+----------+-----------+------------
-! ! Leiter ! Leiter ! Leiter ! Leiter der
-! ! eines ! einer ! der ! RZ-Planung
-! 3 ! Postamtes ! Post- ! Strom- !
-! ! I. Klasse, ! garage I ! versor- !
-! ! dritter ! ! gungsauf- !
-! ! Stufe ! ! sicht !
---------+-----------+------------+----------+-----------+------------
-! ! Leiter ! Leiter ! Leiter ! Anwendungs-
-! ! eines ! einer ! einer ! organisator
-! 1 ! Postamtes ! Post- ! Fernmelde-!
-! ! II. Klasse,! garage II! zeugab- !
-! ! erster ! ! teilung !
-! ! Stufe ! ! !
-!-----------+------------+----------+-----------+------------
-! ! Leiter ! Leiter ! Meß- ! Program-
-! ! eines ! einer ! spezialist! mierer
-PT 3 ! 2 ! Postamtes ! Post- ! !
-! ! II. Klasse,! garage ! !
-! ! zweiter ! III ! !
-! ! Stufe ! ! !
-!-----------+------------+----------+-----------+------------
-! ! Leiter ! ! System- !
-! ! eines ! ! techniker/!
-! ! Postamtes ! ! OES im !
-! ! II. Klasse,! ! Turnus- !
-! 3 ! dritter ! - ! dienst ! -
-! ! Stufe ! ! mit !
-! ! ! ! regel- !
-! ! ! ! mäßigem !
-! ! ! ! Nacht- !
-! ! ! ! dienst !
---------+-----------+------------+----------+-----------+------------
-! ! Leiter ! Leiter ! Heim- !
-! ! eines ! einer ! aufsicht !
-PT 4 ! 1 ! Postamtes ! Post- ! in einem ! -
-! ! II. Klasse,! garage ! Lehrlings-!
-! ! vierter ! IV ! wohnheim !
-! ! Stufe ! ! !
---------+-----------+------------+----------+-----------+------------
-! ! Leiter ! ! !
-PT 5 ! 1 ! eines ! - ! - ! -
-! ! Postamtes ! ! !
-! ! III. Klasse! ! !
+in der der im
+Verwendungs- Dienst- ----------------------------------------------
+gruppe zulagen- Verwaltungs- Post- Postauto- Fernmelde-
+gruppe dienst dienst dienst dienst
+---------------------------------------------------------------------
+Leiter einer Leiter des
+Gruppe in Fernmelde-
+S einer Dion - - technischen
+Zentral-
+amtes
+----------------------------------------------------------
+Leiter der Leiter des
+Postauto- Fernmelde-
+1 - - betriebs- betriebs-
+leitung amtes Wien,
+Wien Graz oder
+Linz
+----------------------------------------------------------
+PT 1 Leiter einer Leiter Leiter
+Abteilung in einer eines
+2 einer Dion - sonstigen sonstigen
+Postauto- Fernmelde-
+betriebs- betriebs-
+leitung amtes
+----------------------------------------------------------
+Leiter des Stellver- Stellver-
+Bilanz- und treter des treter des
+Prüfungs- Leiters Leiters
+3 wesens in - einer eines
+der GenDion Postauto- Fernmelde-
+betriebs- betriebs-
+leitung amtes
+----------------------------------------------------------
+3 b Referent A in - - -
+der GenDion
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+in der der im
+Verwendungs- Dienst- ----------------------------------------------
+gruppe zulagen- Verwaltungs- Post- Postauto- Fernmelde-
+gruppe dienst dienst dienst dienst
+---------------------------------------------------------------------
+Referent A Leiter Leiter der
+in einer eines Technischen
+1 Dion Postamtes - Stelle in
+I. Klasse, einem Fern-
+erster meldebe-
+Stufe triebsamt
+----------------------------------------------------------
+Referent B
+in der
+1 b GenDion; - - -
+Referent B 1
+in einer
+Dion
+----------------------------------------------------------
+Stellvertre- Leiter Leiter Leiter
+ter des Lei- eines einer eines
+ters des Postamtes Verwal- Betriebs-
+Rechen- I. Klasse tungsab- bezirkes
+zentrums zweiter teilung mit mehr
+Stufe einer als
+Postauto- 15 000
+2 betriebs- Teilneh-
+PT 2 leitung mern oder
+eines Be-
+triebsbe-
+zirkes B
+in einem
+Fernmelde-
+betriebs-
+amt
+----------------------------------------------------------
+Referent B2 Referent in
+in einer gehobener
+Dion technischer
+2 b - - Verwendung
+im Fernmel-
+detechni-
+schen Zen-
+tralamt
+----------------------------------------------------------
+Leiter der Leiter ei- Leiter ei- Leiter der
+RZ-Planung nes Post- ner Post- Stromver-
+3 amtes garage I sorgungs-
+I. Klasse, aufsicht
+dritter
+Stufe
+----------------------------------------------------------
+Referent
+3 b B 3 in ei- - - -
+ner Dion
+----------------------------------------------------------
+---------------------------------------------------------------------
+in der der im
+Verwendungs- Dienst- ----------------------------------------------
+gruppe zulagen- Verwaltungs- Post- Postauto- Fernmelde-
+gruppe dienst dienst dienst dienst
+---------------------------------------------------------------------
+Anwendungs- Leiter ei- Leiter ei- Leiter ei-
+organisator nes Post- ner Post- ner Pla-
+amtes II. garage II nungs rup-
+1 Klasse, pe in ei-
+erster ner Bau-
+Stufe und Pla-
+nungs-
+stelle
+----------------------------------------------------------
+Referent
+1 b B4 in ei- - - -
+ner Dion
+----------------------------------------------------------
+Program- Leiter ei- Leiter ei- Meßspezia-
+mierer nes Post- ner Post- list
+PT 3 2 amtes II. garage III
+Klasse,
+zweiter
+Stufe
+----------------------------------------------------------
+Leiter ei- System-
+nes Post- techniker
+amtes II. OES im
+Klasse, Turnus-
+3 - dritter - dienst mit
+Stufe regelmä-
+ßigem
+Nacht-
+dienst
+---------------------------------------------------------------------
+Leiter ei- Leiter ei- Heimauf-
+nes Post- ner Post- sicht in
+PT 4 2 - amtes II. garage IV einem
+Klasse, Lehrlings-
+vierter wohnheim
+Stufe
+---------------------------------------------------------------------
+Leiter ei-
+PT 5 2 - nes Post- - -
+amtes III.
+Klasse
+Die in der Tabelle verwendeten Abkürzungen bedeuten:
+- 1. "Dion": Post- und Telegraphendirektion,
+- 2. "GenDion": Generaldirektion für die Post- und Telegraphenverwaltung,
+- 3. "OES": Österreichisches elektronisches System (Österreichisches digitales Telefonsystem) und
+- 4. "RZ": Rechenzentrum.
 (3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen.
 (4) Durch die für die Verwendungsgruppe PT 1 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 (5) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
@@ -2198,14 +2230,14 @@ in der in der für die Verwendung
 Verwendungs- Dienstzulagen- als (im) Schilling
 gruppe gruppe
 ---------------------------------------------------------------------
-PT 5 A Bautruppführer 719
+PT 5 A Bautruppführer 740
 ---------------------------------------------------------------------
 Dienst des
 Facharbeiters
 als Vorarbeiter,
 der im
 einschlägigen
-PT 7 A Lehrberuf 360
+PT 7 A Lehrberuf 370
 verwendet wird
 und mit der
 Überwachung der
@@ -2213,10 +2245,10 @@ Tätigkeit
 anderer Arbeiter
 beauftragt ist
 ---------------------------------------------------------------------
-A Omnibuslenkerdienst 1 752
+A Omnibuslenkerdienst 1 803
 -------------------------------------------------------
 PT 8 Landzustelldienst,
-B Codierer bei 360
+B Codierer bei 370
 automatischen
 Verteilanlagen
 Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt dem Beamten der Verwendungsgruppe PT 8 auch dann, wenn er infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
@@ -2232,7 +2264,7 @@ Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
 § 82d. (1) Dem Beamten der Post- und Telegraphenverwaltung
 gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt - außer im Falle des Abs. 2 - 50 vH des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
 (2) Ist für die dauernde Verwendung in der Verwendungsgruppe PT 2 eine niedrigere Dienstzulage als jene, die dem Beamten in der niedrigeren Verwendungsgruppe gebührt, vorgesehen, so beträgt die ruhegenußfähige Verwendungszulage 50 vH des Betrages, der sich aus dem Unterschiedsbetrag zwischen den Gehältern nach Abs. 1 nach Abzug des Unterschiedsbetrages zwischen den Dienstzulagenansprüchen der niedrigeren und der höheren Verwendungsgruppe ergibt.
-(3) Abs. 1 ist auf Beamte, die solche Tätigkeiten nicht dauernd, aber mindestens während eines Kalendermonates ausüben, mit der Maßgabe anzuwenden, daß hiefür an Stelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Eine in der niedrigeren Verwendungsgruppe gebührende Dienstzulage ist vor Ermittlung des Differenzbetrages dem Gehalt der niedrigeren Verwendungsgruppe zuzuzählen.
+(3) Abs. 1 ist auf Beamte, die solche Tätigkeiten oder eine im § 82 a Abs. 5 angeführte Tätigkeit nicht dauernd, aber mindestens während eines Kalendermonates ausüben, mit der Maßgabe anzuwenden, daß hiefür an Stelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Eine in der niedrigeren Verwendungsgruppe gebührende Dienstzulage ist vor Ermittlung des Differenzbetrages dem Gehalt der niedrigeren Verwendungsgruppe zuzuzählen.
 (4) Wird ein Beamter, der vorübergehend auf einem Arbeitsplatz einer höheren Verwendungsgruppe seiner Besoldungsgruppe verwendet wurde, unmittelbar daran anschließend auf diesem Arbeitsplatz dauernd verwendet und würde der für die dauernde Verwendung vorgesehene Monatsbezug den für die bisherige vorübergehende Verwendung vorgesehenen Monatsbezug (zuzüglich Verwendungsabgeltung) unterschreiten, so gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage im Ausmaß des Unterschiedsbetrages.
 
 ## § 82e
@@ -2423,12 +2455,14 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12104087","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
 
-§ 95. (Anm.: Gegenstandslos)
+Beamte der Post- und Telegraphenverwaltung
+§ 95. Wird ein Beamter gemäß § 240a BDG 1979 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e ergibt. § 12a Abs. 9 letzter Satz ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12104088","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
 
-§ 96. Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, ist mit seiner Vollziehung jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
+**Vollziehung**
+§ 96. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161429","since":"1986-04-01"} -->
@@ -2627,14 +2661,6 @@ durchzuführen.
 **Artikel X**
 **(Anm.: aus BGBl. Nr. 372/1989, zu § 55 Abs. 1, BGBl. Nr. 54/1956)**
 Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
-
-## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12161440","since":"1987-12-01"} -->
-
-Artikel XI
-(Anm.: Zu den §§ 82a bis 82e Gehaltsgesetz 1956,
-BGBl. Nr. 54)
-Wird ein Beamter gemäß Art. VI der BDG-Novelle 1988, BGBl. Nr. 287, in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e des Gehaltsgesetzes 1956 ergibt. § 12a Abs. 9 letzter Satz des Gehaltsgesetzes 1956 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c des Gehaltsgesetzes 1956 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12161498","since":"1989-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
