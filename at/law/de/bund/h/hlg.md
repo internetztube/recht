@@ -81,80 +81,12 @@ language_status: "official"
 (3) Der Vollzug des rechtskräftigen Enteignungsbescheides kann jedoch nicht gehindert werden, sobald der vom Landeshauptmann ermittelte Entschädigungsbetrag, soweit ihn das Eisenbahnunternehmen noch nicht geleistet hat, gerichtlich erlegt ist.
 (4) Für die Rückübereignung sind die Regelungen nach § 20a des Bundesstraßengesetzes 1971 sinngemäß anzuwenden, wenn der für eine Hochleistungsstrecke enteignete Gegenstand ganz oder zum Teil nicht für den Enteignungszweck verwendet wird.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12076506","since":"1989-03-24"} -->
-
-**Abschnitt II**
-**Planungs- und Baugesellschaft**
-§ 7. (1) Für die Planung und den Bau von Hochleistungsstrecken, deren Errichtung nicht von den Österreichischen Bundesbahnen, der Brenner Eisenbahn GmbH oder Dritten vorgenommen wird, ist eine Kapitalgesellschaft in Form einer Aktiengesellschaft (Eisenbahn-Hochleistungsstrecken-AG) zu errichten, deren Anteile bei einem Grundkapital von 436 037 Euro dem Bund zu 100% vorbehalten sind. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für Wissenschaft und Verkehr. Dieser ist berechtigt, der Eisenbahn-Hochleistungsstrecken-AG allgemeine Anweisungen über die Durchführung ihrer Aufgaben im Sinne dieses Bundesgesetzes zu erteilen und Auskünfte über ihre Tätigkeit zu verlangen. Die Satzung hat die Organe zur Durchführung solcher Anweisungen und zur Auskunftserteilung zu verpflichten.
-(2) Die Eisenbahn-Hochleistungsstrecken-AG kann sich als Mitglied an einer Europäischen wirtschaftlichen Interessenvereinigung (Verordnung (EWG) Nr. 2137/85 über die Schaffung einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV), ABl. Nr. L 199 vom 31. Juli 1985, S. 1) oder an sonstigen Gesellschaften als Gesellschafter oder Aktionär beteiligen, wenn dies für die Planung oder den Bau von Hochleistungsstrecken oder von Teilen derselben zweckmäßig ist.
-(3) Die Eisenbahn-Hochleistungsstrecken-AG ist überdies berechtigt, im Zusammenhang mit durch Verordnung übertragenen Aufgaben ergänzende Projekte und Projektsteile zu planen und zu bauen, sofern hiefür die Kostentragung sichergestellt ist.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR40256907","since":"1989-03-24"} -->
-
-§ 8. (1) Der Bundesminister für Wissenschaft und Verkehr kann unter Bedachtnahme auf die bei den Österreichischen Bundesbahnen verfügbaren Kapazitäten nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen der Eisenbahn-Hochleistungsstrecken-AG die Planung und den Bau von Hochleistungsstrecken oder von Teilen derselben durch Verordnung übertragen, wenn
-- 1. deren Durchführung nach den vorgegebenen verkehrspolitischen Grundsätzen geboten ist, und
-- 2. die Durchführung durch die Eisenbahn-Hochleistungsstrecken-AG im Interesse insbesondere einer wirtschaftlichen und zügigen Durchführung liegt.
-(2) Vor Erlassung einer Verordnung zum Bau einer Hochleistungsstrecke oder eines Teiles derselben ist ein Beschluß der Bundesregierung über das gemeinwirtschaftliche Interesse an der vorgesehenen Übertragung zum Bau einzuholen.
-(3) Eine Verordnung nach Abs. 1 bzw. Abs. 2 hat jedenfalls den Umfang der Planungs- bzw. Baumaßnahmen, die der Gesellschaft übertragen werden, festzulegen. Eine Verordnung nach Abs. 2 hat überdies einen Bauzeit- und Kostenrahmen zu enthalten.
-(4) Liegen vor Erlassung einer Verordnung zum Bau einer Hochleistungsstrecke oder eines Teiles derselben die zum Bau erforderlichen behördlichen Genehmigungen noch nicht vor, so kann der Bauzeit- und Kostenrahmen nach Vorliegen dieser Genehmigungen in einer gesonderten Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen festgesetzt werden. Von der Eisenbahn-Hochleistungsstrecken-AG ist ein Bauzeit- und Kostenplan einzuholen.
-
-## § 8a
-<!-- {"label":"§ 8a","id":"NOR12092040","since":"1999-06-01"} -->
-
-§ 8a. Der Bundesminister für Wissenschaft und Verkehr kann nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen die Eisenbahn-Hochleistungsstrecken-AG zur Planung und zum Bau von Hochleistungsstrecken oder von Teilen derselben für Dritte mit Verordnung ermächtigen, wenn
-- 1. dies nach den vorgegebenen verkehrspolitischen Grundsätzen zweckmäßig ist, und
-- 2. die Durchführung für Dritte im Zusammenhang mit den nach § 8 Abs. 1 übertragenen Aufgaben der Eisenbahn-Hochleistungsstrecken-AG zweckmäßig und wirtschaftlich ist, und im Falle der Ermächtigung zum Bau überdies
-- 3. glaubhaft gemacht wird, daß für den Bau die Kostentragung auf rechtsgeschäftlicher Basis mit Dritten sichergestellt ist.
-
-## § 8b
-<!-- {"label":"§ 8b","id":"NOR12092041","since":"1999-06-01"} -->
-
-§ 8b. Vor Erlassung von Verordnungen nach § 8 oder § 8a hat die Eisenbahn-Hochleistungsstrecken-AG die Art, den Umfang sowie die Kosten- und Zeitpläne der Vorhaben glaubhaft zu machen.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR12076508","since":"1989-03-24"} -->
-
-§ 9. Die Mitwirkung der Österreichischen Bundesbahnen an der Planung und dem Bau von Hochleistungsstrecken, soweit sie der Eisenbahn-Hochleistungsstrecken-AG nach § 8 übertragen wurden, ist in einem Kooperationsvertrag zwischen den Österreichischen Bundesbahnen und der Gesellschaft zu regeln.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12076509","since":"1989-03-24"} -->
-
-§ 10. Die Eisenbahn-Hochleistungsstrecken-AG bedarf keiner Konzession nach dem Eisenbahngesetz 1957, soweit sie in Erfüllung der ihr übertragenen Aufgaben nach § 8 tätig ist. Für die Planung und den Bau von Hochleistungsstrecken kommen ihr die Rechte und Pflichten eines Eisenbahnunternehmens zu.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12076510","since":"1989-03-24"} -->
-
-§ 11. Der Bund hat der Eisenbahn-Hochleistungsstrecken-AG die Kosten der Planung und des Baues für die ihr nach § 8 übertragenen Strecken(teile) sowie den daraus erwachsenden Personal- und Sachaufwand einschließlich Kosten für die Nutzung und den Erwerb von Grundflächen nach § 13 zu ersetzen, soweit diese Kosten nicht von Dritten getragen werden. Die Eisenbahn-Hochleistungsstrecken-AG hat hierzu im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr und dem Bundesminister für Finanzen einen jährlichen Finanzplan zu erstellen. Auf die Kosten sind der Eisenbahn-Hochleistungsstrecken-AG die notwendigen Vorschüsse zu leisten.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12076511","since":"1989-03-24"} -->
-
-§ 12. Die Eisenbahn-Hochleistungsstrecken-AG ist so weit von der Körperschaftsteuer, der Gewerbesteuer nach dem Ertrag, von der Vermögensteuer und von dem Erbschaftssteueräquivalent befreit, als sich ihre Tätigkeit auf die Durchführung der ihr gesetzlich zugewiesenen bzw. nach § 8 übertragenen Aufgaben beschränkt.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12076512","since":"1989-03-24"} -->
-
-§ 13. (1) Die Eisenbahn-Hochleistungsstrecken-AG ist berechtigt, die zur Planung oder zum Bau einer Hochleistungsstrecke oder von Teilen derselben benötigten Grundstücke der Eisenbahninfrastruktur gemäß § 2 Bundesbahngesetz 1992 ohne Entrichtung eines Entgeltes zu benützen. Für diese Benützung ist jedoch von der Eisenbahn-Hochleistungsstrecken-AG ein Entgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zu entrichten, wenn die Hochleistungsstrecke oder Teile derselben nach Abschluß des Baues nicht den Österreichischen Bundesbahnen zur Erhaltung und zum Betrieb übergeben werden. Sonstige zur Planung oder zum Bau einer Hochleistungsstrecke oder von Teilen derselben benötigten Grundflächen, die sich im Eigentum der Österreichischen Bundesbahnen oder des Bundes befinden, sind der Eisenbahn-Hochleistungsstrecken-AG gegen Entgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zur Nutzung zu überlassen, es sei denn, sie werden für andere vorrangige Zwecke der abgebenden Bundesstelle benötigt.
-(2) Soweit die Eisenbahn-Hochleistungsstrecken-AG für die ihr nach § 8 übertragenen Strecken(teile) über die in Abs. 1 genannten hinaus weitere Grundflächen benötigt, hat sie diese auf ihre Kosten im Namen der Österreichischen Bundesbahnen zu erwerben. In einer Verordnung nach § 8 kann der Bundesminister für Wissenschaft und Verkehr jedoch festlegen, daß diese Grundflächen auf Kosten der Eisenbahn-Hochleistungsstrecken-AG im Namen der Schieneninfrastrukturfinanzierungs-GmbH zu erwerben sind, wenn dies zur Vorbereitung und zum Abschluß von Verträgen über die Beteiligung Dritter an der Finanzierung (Public-Private-Partnership-Modell) von Hochleistungsstrecken geboten erscheint. Ist ein Erwerb dieser Grundflächen nur im Wege der Enteignung möglich, hat dieser im Namen und auf Kosten der Eisenbahn-Hochleistungsstrecken-AG zu erfolgen; diese Grundflächen sind der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH nach Verwirklichung des Enteignungszweckes von der Eisenbahn-Hochleistungsstrecken-AG unentgeltlich ins Eigentum zu übertragen.
-(3) Die Eisenbahn-Hochleistungsstrecken-AG ist – sofern der frühere Eigentümer nicht einen Rechtsanspruch auf Rückübereignung hat – zur Veräußerung folgender Grundflächen berechtigt:
-- 1. im Namen der Österreichischen Bundesbahnen für Grundflächen der Eisenbahninfrastruktur gemäß § 2 Bundesbahngesetz 1992, die durch den Bau von Hochleistungsstrecken oder von Teilen derselben durch die Eisenbahn-Hochleistungsstrecken-AG für den Eisenbahnbetrieb entbehrlich geworden sind;
-- 2. im Namen des Eigentümers (Abs. 2) für Grundflächen, die gemäß Abs. 2 erworben wurden, jedoch für die Planung und den Bau von Hochleistungsstrecken oder von Teilen derselben nicht oder nicht mehr benötigt werden.
-Der Verkaufserlös aus Veräußerungen ist mit den Kosten nach § 11 zu verrechnen. Die Berechtigung zur Veräußerung durch die Eisenbahn-Hochleistungsstrecken-AG ist mittels Bestätigung durch den Bundesminister für Wissenschaft und Verkehr jeweils nachzuweisen; diese Bestätigungen gelten als öffentliche Urkunden. Vor Ausstellung der Bestätigung zur Berechtigung der Veräußerung von Grundflächen gemäß Z 1 sind die Österreichischen Bundesbahnen anzuhören.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12076513","since":"1989-03-24"} -->
-
-§ 14. (1) Nach Abschluß des Baues von Hochleistungsstrecken oder von Teilen derselben hat die Eisenbahn-Hochleistungsstrecken-AG für den Bund diese Strecken(teile) den Österreichischen Bundesbahnen zum Betrieb und zur Erhaltung zu übergeben. Der Bundesminister für Wissenschaft und Verkehr kann in der Verordnung nach § 8 festlegen, daß diese Strecken(teile) von der Eisenbahn-Hochleistungsstrecken-AG der Schieneninfrastrukturfinanzierungs-GmbH zu übergeben sind, wenn dies für den Abschluß eines Vertrages über die Beteiligung Dritter an der Finanzierung (Public-Private-Partnership-Modell) dieser Strecken(teile) geboten ist.
-(2) Ist einem Dritten die Konzession nach dem Eisenbahngesetz 1957 zum Bau und zum Betrieb einer solchen Strecke (Streckenteiles) verliehen worden, sind diese Strecke (dieser Streckenteil) oder die bis zu diesem Zeitpunkt erbrachten Planungsleistungen sowie erworbene Rechte und Pflichten dem Dritten nach Aufhebung der Verordnung nach § 8 zu übergeben, wenn der Dritte in die erworbenen Rechte und Pflichten eintritt, soweit sie rechtlich überbindbar sind, und wenn der Dritte die bisherigen Kosten ersetzt bzw. diesbezüglich in einem Vertrag über die Beteiligung des Dritten an der Kostentragung (Public-Private-Partnership-Modell) anderes bestimmt ist. § 13 Abs. 1 ist zugunsten des Dritten sinngemäß anzuwenden.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40047908","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Abschnitt III**
 **Vollziehung**
-§ 15. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich § 1 die Bundesregierung, hinsichtlich § 12 der Bundesminister für Finanzen, hinsichtlich § 8, § 8a und § 11 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Wissenschaft und Verkehr betraut.
+§ 15. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 1 die Bundesregierung, im Übrigen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40059889","since":"2004-12-31","amended_by":"BGBl. I Nr. 154/2004"} -->
