@@ -13,18 +13,20 @@ language_status: "official"
 # Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12138742","since":"1995-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40044331","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes gilt als
-- 1. „Tabakerzeugnis“ jedes Erzeugnis, das zum Rauchen, Schnupfen, Lutschen oder Kauen bestimmt ist, sofern es ganz oder teilweise aus Tabak besteht,
-- 2. „Inverkehrbringen“ das im Hinblick auf eine Abgabe an den Verbraucher erforderliche, gewerbsmäßige Vorrätig- und Feilhalten sowie die gewerbsmäßige Abgabe von Tabakerzeugnissen im Inland, wobei ein Inverkehrbringen dann nicht vorliegt, wenn durch geeignete Maßnahmen sichergestellt ist, daß ein Tabakerzeugnis, das den Vorschriften dieses Bundesgesetzes oder der auf seiner Grundlage erlassenen Verordnungen nicht entspricht, nicht an den Verbraucher gelangt,
-- 3. „Nikotin“ das beim Rauchen von Tabakerzeugnissen im Rauch enthaltene Hauptalkaloid der Gruppe der Tabakalkaloide,
-- 4. „Packung“ die verkaufsfertige, zur Abgabe an den Verbraucher bestimmte Endverpackung von Tabakerzeugnissen,
-- 5. „Kondensat (Teer)“ das nikotinfreie trockene Rauchkondensat,
-- 6. „Verbraucher“ jede natürliche Person, die das Tabakerzeugnis für den Eigenverbrauch oder die Weitergabe an bestimmte Dritte für deren Eigenverbrauch erwirbt,
-- 7. „Werbung“ mündliche, schriftliche oder bildliche Kommunikation durch Druckwerke, Rundfunk, Fernsehen oder Film, deren Ziel die Verkaufsförderung für ein Tabakerzeugnis ist, einschließlich jeder Form der Gratisverteilung, der verbilligten Abgabe und der Zusendung sowie des Sponsorings,
-- 8. „Feinschnitt“ Rauchtabak, der auf eine Breite von weniger als 1,4 mm zerkleinert ist.
+- 1. “Tabakerzeugnis” jedes Erzeugnis, das zum Rauchen, Schnupfen, Lutschen oder Kauen bestimmt ist, sofern es ganz oder teilweise aus Tabak, und zwar unabhängig davon, ob es sich um Tabak in gentechnisch veränderter oder unveränderter Form handelt, besteht,
+- 2. “Inverkehrbringen” das im Hinblick auf eine Abgabe an den Verbraucher erforderliche, gewerbsmäßige Vorrätig- und Feilhalten sowie die gewerbsmäßige Abgabe von Tabakerzeugnissen im Inland, wobei ein Inverkehrbringen dann nicht vorliegt, wenn durch geeignete Maßnahmen sichergestellt ist, daß ein Tabakerzeugnis, das den Vorschriften dieses Bundesgesetzes oder der auf seiner Grundlage erlassenen Verordnungen nicht entspricht, nicht an den Verbraucher gelangt,
+- 3. “Nikotin” das beim Konsumieren von Tabakerzeugnissen aufgenommene Hauptalkaloid der Gruppe der Tabakalkaloide,
+- 4. “Packung” die verkaufsfertige, zur Abgabe an den Verbraucher bestimmte Endverpackung von Tabakerzeugnissen,
+- 5. “Kondensat (Teer)” das nikotinfreie trockene Rauchkondensat,
+- 6. “Verbraucher” jede natürliche Person, die das Tabakerzeugnis für den Eigenverbrauch oder die Weitergabe an bestimmte Dritte für deren Eigenverbrauch erwirbt,
+- 7. “Werbung” mündliche, schriftliche oder bildliche Kommunikation durch Druckwerke, Rundfunk, Fernsehen oder Film, deren Ziel die Verkaufsförderung für ein Tabakerzeugnis ist, einschließlich jeder Form der Gratisverteilung, der verbilligten Abgabe und der Zusendung sowie des Sponsorings,
+- 8. “Feinschnitt” Rauchtabak, der auf eine Breite von weniger als 1,4 mm zerkleinert ist,
+- 9. “Inhaltsstoff” jeder bei der Herstellung oder Zubereitung eines Tabakerzeugnisses verwendete und im Endprodukt, auch in veränderter Form, noch vorhandene Stoff oder Bestandteil einschließlich Papier, Filter, Druckerfarbe und Klebstoff, jedoch mit Ausnahme des Tabakblatts und anderer natürlicher oder nicht verarbeiteter Teile der Tabakpflanze,
+- 10. “vermarkten” die Weitergabe von Tabakerzeugnissen durch die Herstellerin oder den Hersteller bzw. die Importeurin oder den Importeur.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12138743","since":"1995-07-01"} -->
@@ -47,53 +49,96 @@ ist verboten.
 (2) Bei der Bestimmung von Höchstmengen gemäß Abs. 1 Z 3 ist auch auf die internationale Vergleichbarkeit der Meßergebnisse im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12138745","since":"1995-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40044332","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
-**Begrenzung des Kondensat(Teer)-Gehalts im Zigarettenrauch**
-§ 4. (1) Der Kondensat(Teer)-Gehalt im Rauch von Zigaretten darf ab 31. Dezember 1995 15 mg pro Zigarette, ab 31. Dezember 1997 12 mg pro Zigarette nicht überschreiten.
-(2) Der Bundesminister für Gesundheit und Konsumentenschutz hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie und auf die internationale Vergleichbarkeit der Meßergebnisse im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union durch Verordnung geeignete Verfahren zur Messung und Kontrolle des Kondensat(Teer)-Gehalts vorzuschreiben.
+**Begrenzung des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts im Zigarettenrauch**
+§ 4. (1) Der Kondensat-(Teer)Gehalt im Rauch einer Zigarette darf 12 mg pro Zigarette nicht übersteigen.
+(2) Ab 1. Jänner 2004 dürfen im Rauch einer Zigarette
+- 1. der Kondensat-(Teer)Gehalt 10 mg,
+- 2. der Nikotingehalt 1,0 mg und
+- 3. der Kohlenmonoxidgehalt 10 mg
+pro Zigarette nicht überschreiten.
+(3) Die in Abs. 2 genannten Höchstmengen an Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalt im Rauch von Zigaretten gelten ab 1. Jänner 2007 auch für im Inland hergestellte Zigaretten, die für den Export aus der Europäischen Union bestimmt sind.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40044333","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+
+**Angabe des Kondesat-(Anm.:richtig: Kondensat-)(Teer-), Nikotin-**
+**und Kohlenmonoxidgehalts**
+§ 4a. Zigarettenpackungen müssen die Angabe des durchschnittlichen Gehalts an Kondensat-(Teer-), Nikotin- und Kohlenmonoxid im Rauch einer Zigarette der betreffenden Sorte aufweisen.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40044334","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+
+**Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidegehalts**
+§ 4b. Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung geeignete Verfahren zur Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts bezüglich der in § 4 festgesetzten Höchstmengen und der gemäß § 4a anzugebenden Mengen vorzuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12138746","since":"1995-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40044335","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
 **Warnhinweise**
-§ 5. (1) Packungen von Tabakerzeugnissen müssen auf der Vorderseite beziehungsweise der am ehesten ins Auge fallenden Seite mit dem Warnhinweis „Rauchen gefährdet die Gesundheit“ versehen sein. Bei Tabakerzeugnissen, die nicht zum Rauchen bestimmt sind, ist an Stelle des Wortes „Rauchen“ das Wort „Tabak“ zu verwenden.
-(2) Packungen von Tabakerzeugnissen müssen ferner mit einem Warnhinweis entsprechend folgenden Regeln versehen sein:
-- 1. Zigarettenpackungen sowie Feinschnittpackungen müssen auf der anderen Breitseite alternierend jeweils einen der folgenden Warnhinweise tragen:
-a)„Rauchen verursacht Krebs“,
-b)„Rauchen verursacht Herz- und Gefäßkrankheiten“, c)„Rauchen gefährdet die Gesundheit Ihres Kindes bereits in der Schwangerschaft“
-d)„Wer das Rauchen aufgibt, verringert das Risiko schwerer
-Erkrankungen“.
-Die Warnhinweise der lit. a bis d müssen mit der gleichen Häufigkeit auf den Packungen einer Sorte erscheinen. Abweichungen dürfen nicht mehr als 5 vH betragen.
-- 2. Packungen jeder Sorte von Zigarren, Zigarillos Pfeifentabak oder anderen zum Rauchen bestimmten Tabakerzeugnissen, mit Ausnahme von Zigaretten und Feinschnitt, müssen alternierend jeweils einen der folgenden Warnhinweise tragen:
-a)„Rauchen verursacht Krebs“,
-b)„Rauchen verursacht Herz- und Gefäßkrankheiten“,
-c)„Rauchen führt zu tödlichen Krankheiten“
-d)„Rauchen gefährdet die Gesundheit Ihrer Mitmenschen“.
-- 3. Packungen von Tabakerzeugnissen, die nicht zum Rauchen bestimmt sind, müssen den Warnhinweis „Verursacht Krebs“ tragen.
-(3) Der Bundesminister für Gesundheit und Konsumentenschutz kann unter Bedachtnahme auf die einschlägigen Rechtsetzungsakte der Europäischen Union durch Verordnung auch andere als die in Abs. 2 genannten Warnhinweise vorschreiben.
-(4) Den Warnhinweisen gemäß Abs. 1 und 2 und einer Verordnung gemäß Abs. 3 sind die Worte „Die EU-Gesundheitsminister:“ voranzustellen.
-(5) Tabakerzeugnisse aus anderen Vertragsparteien des Europäischen Wirtschaftsraumes dürfen an Stelle eines der in Abs. 2 oder einer Verordnung gemäß Abs. 3 angeführten Warnhinweise einen nach den Rechtsvorschriften des Herstellerlandes zulässigen anderen spezifischen Warnhinweis in deutscher Sprache tragen. Bei solchen Tabakerzeugnissen ist die Angabe gemäß Abs. 4 nicht erforderlich, wenn diese Angabe nach den Rechtsvorschriften des Herstellerlandes nicht vorgeschrieben ist.
+§ 5. (1) Packungen von Tabakerzeugnissen, die zum Rauchen bestimmt sind, müssen auf der am ehesten ins Auge fallenden Breitseite (Vorderseite) der Packung mit dem allgemeinen Warnhinweis
+- 1. “Rauchen kann tödlich sein.” oder
+- 2. “Rauchen fügt Ihnen und den Menschen in Ihrer Umgebung erheblichen Schaden zu.” versehen werden.
+(2) Packungen von Tabakerzeugnissen, die zum Rauchen bestimmt sind, müssen ferner auf der anderen am ehesten ins Auge fallenden Breitseite der Packung mit dem ergänzenden Warnhinweis
+- 1. “Raucher sterben früher.”
+- 2. “Rauchen führt zur Verstopfung der Arterien und verursacht Herzinfarkte und Schlaganfälle.”
+- 3. “Rauchen verursacht tödlichen Lungenkrebs.”
+- 4. “Rauchen in der Schwangerschaft schadet Ihrem Kind.”
+- 5. “Schützen Sie Kinder - Lassen Sie sie nicht Ihren Tabakrauch einatmen!”
+- 6. “Ihr Arzt oder Apotheker kann Ihnen dabei helfen, das Rauchen aufzugeben.”
+- 7. “Rauchen macht sehr schnell abhängig: Fangen Sie gar nicht erst an!”
+- 8. “Wer das Rauchen aufgibt, verringert das Risiko tödlicher Herz- und Lungenerkrankungen.”
+- 9. “Rauchen kann zu einem langsamen und schmerzhaften Tod führen.”
+- 10. “Hier finden Sie Hilfe, wenn Sie das Rauchen aufgeben möchten:
+Befragen Sie Ihren Arzt oder Apotheker.”
+- 11. “Rauchen kann zu Durchblutungsstörungen führen und verursacht Impotenz.”
+- 12. “Rauchen lässt Ihre Haut altern.”
+- 13. “Rauchen kann Spermatozoen schädigen und schränkt die Fruchbarkeit ein.” oder
+- 14. “Rauch enthält Benzol, Nitrosamine, Formaldehyd und Blausäure.”
+versehen werden.
+(3) Die unter Abs. 1 und 2 angeführten Warnhinweise sind jeweils alternierend so zu verwenden, dass sie regelmäßig auf den Packungen erscheinen.
+(4) Die in Abs. 1 bis 3 sowie Abs. 5 festgesetzten Bestimmungen sind auch auf jede im Einzelhandelsverkauf verwendete Außenverpackung mit Ausnahme von durchsichtigen zusätzlichen Verpackungen anzuwenden.
+(5) Packungen von Tabakerzeugnissen, die nicht zum Rauchen bestimmt sind, müssen auf der am ehesten ins Auge fallenden Breitseite (Vorderseite) der Packung folgenden Warnhinweis tragen: “Dieses Tabakerzeugnis kann Ihre Gesundheit schädigen und macht abhängig.”
+(6) Tabakerzeugnisse aus anderen Vertragsparteien des Europäischen Wirtschaftsraumes dürfen an Stelle der in den Abs. 1 bis 5 festgesetzten Warnhinweise einen nach den Rechtsvorschriften des Herstellerlandes zulässigen spezifischen Warnhinweis in deutscher Sprache tragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12138747","since":"1995-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40044336","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
-**Form der Anbringung der Warnhinweise**
-§ 6. (1) Bei Zigaretten müssen sowohl der Warnhinweis nach § 5 Abs. 1 als auch der Warnhinweis nach § 5 Abs. 2 Z 1 oder ein entsprechender Warnhinweis gemäß einer Verordnung nach § 5 Abs. 3 jeweils mindestens 4 vH der Fläche der Breitseite einnehmen, auf der sie angebracht sind. Die Warnhinweise müssen deutlich lesbar, fettgedruckt und auf einem kontrastierenden Hintergrund angebracht sein. Sie dürfen nicht auf Transparentfolie oder sonstigem Verpackungspapier, das die Packung umhüllt, oder so angebracht sein, daß sie beim Öffnen der Packung zerstört werden können.
-(2) Auf Packungen anderer Tabakerzeugnisse als Zigaretten müssen sowohl der Warnhinweis nach § 5 Abs. 1 als auch der Warnhinweis nach § 5 Abs. 2 oder ein entsprechender Warnhinweis gemäß einer Verordnung nach § 5 Abs. 3 jeweils mindestens 1 vH der Gesamtfläche der Verpackung einnehmen. Die Warnhinweise sind aufzudrucken oder in anderer Weise unablösbar anzubringen. Sie müssen gut sichtbar, deutlich lesbar und unverwischbar sein und an einer ins Auge fallenden Stelle auf kontrastierendem Hintergrund angebracht sein. Sie dürfen keinesfalls durch andere Angaben oder Bildzeichen verdeckt, verborgen oder getrennt werden.
+**Form der Anbringung der Warnhinweise und der Angabe des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts**
+§ 6. (1) Der Warnhinweis nach § 5 Abs. 1 als auch der Warnhinweis nach § 5 Abs. 5 muss mindestens 30 vH der Außenfläche der entsprechenden Breitseite der Packung einnehmen, auf der er angebracht ist.
+(2) Der ergänzende Warnhinweis nach § 5 Abs. 2 muss mindestens 40 vH der Außenfläche der entsprechenden Breitseite der Packung einnehmen, auf der er angebracht ist.
+(3) Bei Packungen von Tabakerzeugnissen zum Rauchen, die nicht Zigaretten sind, deren am ehesten ins Auge fallende Breitseite mehr als 75 cm2 aufweist, dürfen die allgemeinen als auch die ergänzenden Warnhinweise das in Abs. 1 festgelegte Ausmaß unterschreiten, müssen jedoch eine Fläche von mindestens 22,5 cm2 auf jeder der Breitseiten einnehmen.
+(4) Die Angaben nach § 4a sind auf einer Schmalseite der Zigarettenpackung so aufzudrucken, dass sie mindestens 10 vH der betreffenden Fläche einnehmen.
+(5) Alle Warnhinweise nach § 5 sowie die Angaben betreffend Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalt nach § 4a
+- 1. sind in Helvetica fett schwarz auf weißem Hintergrund zu drucken, wobei eine Punktgröße der Schrift zu wählen ist, dergemäß der aufgedruckte Wortlaut den größtmöglichen Anteil der zur Verfügung stehenden Fläche einnimmt;
+- 2. sind in Kleinschrift mit Ausnahme des ersten Buchstaben des Hinweises und den aus Rechtschreibgründen notwendigen Großbuchstaben aufzudrucken;
+- 3. sind auf der für den Wortlaut bestimmten Fläche parallel zur Oberkante der Packung zu zentrieren;
+- 4. sind auf Packungen von zum Rauchen bestimmten Tabakerzeugnissen mit einem schwarzen Balken von mindestens 3 mm und höchstens 4 mm Breite zu versehen, der den gesamten Text des Warnhinweises umrandet ohne die Lesbarkeit des Warnhinweises zu beeinträchtigen;
+- 5. sind in deutscher Sprache zu verfassen;
+- 6. sind unablösbar und unverwischbar aufzudrucken. Bei anderen Tabakerzeugnissen als Zigaretten dürfen die Warnhinweise auch mittels nicht entfernbarer Aufkleber angebracht werden;
+- 7. dürfen nicht durch andere Angaben oder Bildzeichen verdeckt oder undeutlich gemacht werden;
+- 8. sind an einem nicht aufklappbaren Teil der Packung so anzubringen, dass sie beim Öffnen der Verpackung nicht verdeckt, undeutlich gemacht oder getrennt werden können.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12138748","since":"1995-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40044337","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
-**Angabe des Kondensat(Teer)- und des Nikotingehalts**
-§ 7. (1) Zigarettenpackungen müssen die Angabe des durchschnittlichen Gehalts an Kondensat (Teer) und Nikotin im Rauch einer Zigarette der betreffenden Sorte aufweisen.
-(2) Die Angaben gemäß Abs. 1 müssen auf der Schmalseite der Zigarettenpackung in gut lesbaren Buchstaben auf kontrastierendem Hintergrund aufgedruckt sein und mindestens 4 vH der betreffenden Fläche einnehmen.
-(3) Der Bundesminister für Gesundheit und Konsumentenschutz hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie und auf die internationale Vergleichbarkeit der Meßergebnisse im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union durch Verordnung geeignete Verfahren zur Messung und Kontrolle des gemäß Abs. 1 und 2 anzugebenden Kondensat(Teer)- und Nikotingehalts vorzuschreiben.
+**Sonstige Produktinformationen**
+§ 7. (1) Zur Sicherstellung der Identifizierung und Rückverfolgung sind alle Tabakerzeugnisse in angemessener Form zu kennzeichnen, und zwar unter Angabe der Chargennummer oder einer entsprechenden Kennzeichnung auf der Verpackungseinheit, die die Feststellung des Ortes und des Zeitpunkts der Herstellung ermöglicht.
+(2) Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister kann bei Bedarf auf Grund dieses Gesetzes weitere Kennzeichnungen von Tabakerzeugnissen durch Verordnung festsetzen.
+(3) Auf Packungen dürfen keine Begriffe, Namen, Marken und figurative oder sonstige Zeichen verwendet werden, die den Eindruck erwecken, dass ein bestimmtes Tabakerzeugnis weniger schädlich als andere sei.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12138749","since":"1995-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40044338","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
-§ 8. Wer als Hersteller oder Importeur Zigaretten in Verkehr bringt, hat längstens bis zum 15. Jänner jeden Jahres dem Bundesministerium für Gesundheit und Konsumentenschutz ein Verzeichnis des auf den Packungen angegebenen Kondensat(Teer)- und Nikotingehalts jener Zigaretten zu übermitteln, die er im vergangenen Jahr in Verkehr gebracht hat.
+**Erhebung von verwendeten Inhaltsstoffen und Kondensat-(Teer-),**
+**Nikotin- und Kohlenmonoxidgehalt**
+§ 8. (1) Wer als Hersteller oder Importeur Tabakerzeugnisse in Verkehr bringt, hat längstens bis zum 31. Dezember jeden Jahres dem für Gesundheitsangelegenheiten zuständigen Bundesministerium eine nach Markennamen und Art gegliederte Liste aller Inhaltsstoffe, die bei der Herstellung dieser Tabakerzeugnisse verwendet werden, und ihrer Mengen zu übermitteln.
+(2) Werden Tabakerzeugnisse im Inland unter Lizenz oder über Auftrag ohne Verantwortung des Herstellers für die Spezifikation bezüglich der verwendeten Inhaltsstoffe hergestellt, kann die Übermittlung der Liste nach Abs. 1 durch die Lizenz- oder Auftraggeberin oder den Lizenz- oder Auftraggeber erfolgen. Die Herstellerin oder der Hersteller ist in diesem Falle nur dann von ihrer oder seiner Pflicht nach Abs. 1 entbunden, wenn sie oder er der für Gesundheitsangelegenheiten zuständigen Bundesministerin eine schriftliche Einverständniserklärung der Lizenz- oder Auftraggeberin oder des Lizenz- oder Auftraggebers zur Übernahme dieser Verpflichtung vorlegt.
+(3) Abs. 2 gilt sinngemäß für Importeurinnen oder Importeure, die nicht in den Herstellungsprozess eingebunden waren oder in den Herstellungsprozess im Ausland unter Lizenz oder Auftrag ohne Verantwortung des Herstellers für die Spezifikation bezüglich der verwendeten Inhaltsstoffe eingebunden waren.
+(4) Der Liste gemäß Abs. 1 ist eine Erklärung beizufügen, in der die Gründe für die Hinzufügung der Inhaltsstoffe zu den Tabakerzeugnissen erläutert werden. In dieser Erklärung sind Funktion und Kategorie dieser Inhaltsstoffe anzugeben sowie toxikologische Daten beizufügen, die dem Hersteller oder Importeur über diese Inhaltsstoffe - je nachdem in verbrannter oder unverbrannter Form - vorliegen, insbesondere hinsichtlich ihrer gesundheitlichen Auswirkungen und unter dem Gesichtspunkt jedweder süchtigmachender Wirkung. Die in dieser Erklärung enthaltenen Inhaltsstoffe sind in absteigender Reihenfolge bezüglich des Gewichts jedes Inhaltsstoffes des Erzeugnisses aufzulisten.
+(5) Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister hat unter Bedachtnahme auf das Geschäftsgeheimnis der Hersteller oder Importeure durch Verordnung festzusetzen, in welchem Umfang und welcher Form die Daten nach Abs. 1, Abs. 2, Abs. 3 und Abs. 4 zu übermitteln sind sowie veröffentlicht werden.
+(6) Der Liste gemäß Abs. 1 ist ein Verzeichnis des auf den Packungen angegebenen Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts jener Zigaretten beizufügen, die im vergangenen Jahr durch den betreffenden Hersteller oder Importeur in Verkehr gebracht worden sind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12138750","since":"1995-07-01"} -->
@@ -108,10 +153,10 @@ d)„Rauchen gefährdet die Gesundheit Ihrer Mitmenschen“.
 (7) Auf Antrag des Betriebsinhabers hat der Bund für die entnommene Probe eine von der zuständigen Behörde zu bestimmende Entschädigung in der Höhe des Einstandspreises zu leisten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12138751","since":"1995-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40044339","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
 **Amtliche Untersuchung**
-§ 10. (1) Gemäß § 9 entnommene Proben sind, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, darauf zu untersuchen, ob sie den §§ 3, 4 und 7 dieses Bundesgesetzes und den auf ihrer Grundlage erlassenen Verordnungen entsprechen.
+§ 10. (1) Gemäß § 9 entnommene Proben sind, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, darauf zu untersuchen, ob sie den §§ 3, 4, 4a und 4b dieses Bundesgesetzes und den auf ihrer Grundlage erlassenen Verordnungen entsprechen.
 (2) Der Bundesminister für Gesundheit und Konsumentenschutz hat mit der Untersuchung und Begutachtung von Tabakerzeugnissen gemäß Abs. 1 Prüf- und Überwachungsstellen, die gemäß Akkreditierungsgesetz, BGBl. Nr. 468/1992, hierfür akkreditiert sind, zu beauftragen.
 
 ## § 11
@@ -189,16 +234,14 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Die Beschränkungen des § 11 Abs. 5 gelten bis zum 1. Jänner 2000 nicht für Namen und Symbole von Tabakprodukten, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits für Vereine in Verwendung stehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12138760","since":"1995-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40044340","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
-§ 18. Zigaretten mit einem Kondensat(Teer)-Gehalt von mehr als 12 mg bis maximal 15 mg dürfen noch bis zum 31. Dezember 1999 in Verkehr gebracht werden, wenn sie vor dem 31. Dezember 1997 hergestellt worden sind,
+§ 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
+(2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12138761","since":"1995-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40044341","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
-§ 19. Tabakerzeugnisse in Packungen, die den Vorschriften der §§ 5 bis 7 und einer gemäß § 7 Abs. 3 erlassenen Verordnung nicht entsprechen, dürfen bis 31. Dezember 1996 in Verkehr gebracht werden.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12138762","since":"1995-07-01"} -->
-
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Konsumentenschutz, hinsichtlich der §§ 3 bis 7 sowie des § 11 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die für
+Gesundheitsangelegenheiten zuständige Bundesministerin oder der für
+Gesundheitsangelegenheiten zuständige Bundesminister, hinsichtlich der §§ 3 bis 7 sowie 11 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
