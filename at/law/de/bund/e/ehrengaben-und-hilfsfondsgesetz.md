@@ -33,7 +33,7 @@ language_status: "official"
 (3) Der Vorschrift des Abs. 2 wird auch durch die Einbringung bei einer nicht zuständigen Behörde oder einem Sozialversicherungsträger entsprochen. Das Ansuchen ist unverzüglich an die zuständige Stelle weiterzuleiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12049432","since":"1988-04-22"} -->
+<!-- {"label":"§ 3","id":"NOR12050552","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
 
 **ABSCHNITT II**
 **Hilfsfonds**
@@ -44,7 +44,7 @@ language_status: "official"
 - 3. Personen, die um Verfolgungen aus den in Z 2 angeführten Gründen zu entgehen, ausgewandert sind,
 wenn sie oder ihre Eltern am 13. März 1938 die österreichische Bundesbürgerschaft besessen haben oder in einem vor diesem Tag gelegenen Zeitraum durch mehr als zehn Jahre ununterbrochen ihren Wohnsitz im Gebiet der Republik Österreich hatten.
 (3) An die im Abs. 2 genannten Personen können Zuwendungen vergeben werden, wenn sie keine gleichartigen Zuwendungen aus dem Ausgleichstaxfonds nach dem Invalideneinstellungsgesetz 1969, BGBl. Nr. 22/1970, erhalten können und bedürftig sind.
-(4) Gemeinnützige private Einrichtungen können Zuwendungen erhalten, wenn sie sich überwiegend die Betreuung der im Abs. 2 angeführten Personen zur Aufgabe gestellt haben und diese aus eigenen Mitteln nicht zu finanzieren vermögen.
+(4) Gemeinnützige private Einrichtungen können Zuwendungen erhalten, wenn sie sich überwiegend die Betreuung und Ehrung der im Abs. 2 angeführten Personen und ihrer Hinterbliebenen zur Aufgabe gestellt haben und diese aus eigenen Mitteln nicht zu finanzieren vermögen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12049436","since":"1988-04-22"} -->
