@@ -12,10 +12,44 @@ language_status: "official"
 
 # Arbeitsmarktförderungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12095836","since":"1976-07-01"} -->
+
+**Abschnitt I**
+**Aufgaben der mit der Vollziehung dieses Bundesgesetzes betrauten**
+**Dienststellen der Arbeitsmarktverwaltung**
+§ 1. (1) Die Dienststellen der Arbeitsmarktverwaltung haben im Sinne einer aktiven Arbeitsmarktpolitik zur Erreichung und Aufrechterhaltung der Vollbeschäftigung sowie zur Verhütung von Arbeitslosigkeit dadurch beizutragen, daß sie insbesondere
+- a) Personen bei der Berufswahl und bei einem angestrebten Berufswechsel beraten,
+- b) Personen bei der Erlangung eines Ausbildungs- oder Arbeitsplatzes und bei der Aufrechterhaltung ihrer Beschäftigung oder Ausbildung behilflich sind,
+- c) Dienstgebern bei der Beschaffung geeigneter Arbeitskräfte behilflich sind,
+- d) eine allenfalls notwendige Anpassung an die Erfordernisse des Ausbildungs- oder Arbeitsplatzes fördern.
+(2) Das Bundesministerium für soziale Verwaltung hat für die Arbeitsmarktbeobachtung sowie für die Arbeitsmarkt- und Berufsforschung zu sorgen.
+(3) Das Bundesministerium für soziale Verwaltung hat unter Berücksichtigung der nach Abs. 2 erarbeiteten Unterlagen und nach Anhörung des Beirates für Arbeitsmarktpolitik (§ 41) Maßnahmen für eine den wirtschaftlichen Verhältnissen angepaßte und auf die voraussichtliche wirtschaftliche Entwicklung Rücksicht nehmende Arbeitsmarktpolitik zu treffen. Dabei ist auf übergeordnete volkswirtschaftliche und soziale Gesichtspunkte gebührend Rücksicht zu nehmen.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. Nr. 388/1976)
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12095837","since":"1969-01-01"} -->
 
 § 2. Die Dienststellen der Arbeitsmarktverwaltung haben die für Fragen der Sozial- und Wirtschaftspolitik maßgebenden Stellen über die Lage und die Entwicklung des Arbeitsmarktes in ihrem Bereich in geeigneter Weise laufend zu informieren.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12095838","since":"1976-07-01"} -->
+
+Abschnitt II
+Berufsberatung, Vermittlung von Lehrstellen und sonstigen
+Ausbildungsplätzen
+Begriff
+§ 3. (1) Unter Berufsberatung im Sinne dieses Bundesgesetzes ist die Hilfe zu verstehen, die Personen durch Berufsaufklärung und individuelle Beratung im Hinblick auf ihre Berufswahl und ihr berufliches Fortkommen unter angemessener Berücksichtigung ihrer Fähigkeiten und ihrer Verwendungsmöglichkeiten auf dem Arbeitsmarkt geleistet wird.
+(2) Für die Berufsberatung sowie die Vermittlung von Lehrstellen und sonstigen Ausbildungsplätzen gelten nachstehende Richtlinien:
+- a) die Inanspruchnahme der Berufsberatung und ihrer Vermittlungsdienste ist freiwillig,
+- b) niemand kann gezwungen werden, eine angebotene Lehrstelle oder einen angebotenen Ausbildungsplatz anzutreten,
+- c) niemand kann gezwungen werden, eine ihm von der Berufsberatung empfohlene Person einzustellen,
+- d) die Berufsberatung und die Vermittlung von Lehrstellen und Ausbildungsplätzen sind unentgeltlich und unparteiisch durchzuführen,
+- e) bei der Berufsberatung sind die Berufswünsche und die berufliche Eignung des Ratsuchenden zu berücksichtigen, wobei auch auf die wirtschaftliche Verwendungsmöglichkeit Bedacht zu nehmen ist,
+- f) zu einer der Feststellung der Eignung des Ratsuchenden vorausgehenden psychologischen oder ärztlichen Untersuchung bedarf es der Zustimmung des Ratsuchenden, bei einem Minderjährigen auch des Erziehungsberechtigten (§ 39 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 99/1954),
+- g) auf die Vermittlung einer bestimmten Lehrstelle, eines bestimmten Ausbildungsplatzes oder einer bestimmten Person besteht kein Rechtsanspruch,
+- h) auf die Vermittlung von Lehrstellen und sonstigen Ausbildungsplätzen findet die Vorschrift des § 10 lit g sinngemäß Anwendung.
+(3) Bei der Berufsberatung, insbesondere der zur Schulentlassung kommenden Schüler, ist Bedacht zu nehmen auf die im Sinne des § 2 Schulorganisationsgesetzes 1962, BGBl. Nr. 242, getroffenen Maßnahmen der Schule.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12095839","since":"1973-05-01"} -->
@@ -38,6 +72,15 @@ Durchführung der Berufsberatung
 (2) Darüber hinaus haben die Dienststellen der Arbeitsmarktverwaltung auf Ersuchen der Schulbehörde Fachleute zur Ergänzung des berufsorientierenden Unterrichtes im Polytechnischen Lehrgang zur Verfügung zu stellen und die Schule über deren Wunsch bei generellen Maßnahmen der Berufswahlvorbereitung, wie Führungen in berufskundliche Ausstellungen, in Betriebe und zu Filmveranstaltungen, zu unterstützen.
 (3) Die Vorschriften der Abs. 1 und 2 mit Ausnahme der den Polytechnischen Lehrgang betreffenden Bestimmungen gelten sinngemäß hinsichtlich der allgemeinbildenden höheren Schulen bezüglich entsprechender Maßnahmen für die Schüler der beiden letzten Schulstufen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12095841","since":"1976-07-01"} -->
+
+§ 6. (1) Zu Beginn des Schuljahres haben die Volks-, Haupt- und Sonderschulen, die allgemeinbildenden höheren Schulen sowie die Polytechnischen Lehrgänge alle im § 5 Abs. 1 unter den lit a bis c genannten Schüler dem nach dem Standort der Schule zuständigen Arbeitsamt nach Maßgabe des Abs. 4 zu melden.
+(2) Die allgemeinbildenden höheren Schulen haben jene Schüler, die nach Erfüllung ihrer Schulpflicht die Schule verlassen, sobald dies bekannt wird, und überdies die Schüler der beiden letzten Schulstufen zu Beginn des Schuljahres dem nach dem Standort der Schule zuständigen Landesarbeitsamt nach Maßgabe des Abs. 4 zu melden.
+(3) Die berufsbildenden mittleren und höheren Schulen haben alle vorzeitig ausscheidenden Schüler dem nach ihrem Standort zuständigen Arbeitsamt nach Maßgabe des Abs. 4 zu melden.
+(4) Das Bundesministerium für soziale Verwaltung hat die Form der Meldungen und die inhaltliche Gestaltung der Formulare der Berufsberatungskarten im Einvernehmen mit dem Bundesministerium für Unterricht, soweit davon land- und forstwirtschaftliche Schulen betroffen sind, im Einvernehmen mit dem Bundesministerium für Land- und Forstwirtschaft, festzusetzen.
+(5) Die in den Abs. 1 und 2 genannten Schulen haben bei Vorliegen einer schriftlichen Einverständniserklärung des Erziehungsberechtigten (§ 39 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 99/1954) des Schülers ein Lehrgutachten und, sofern vorhanden, auch ein Schularztgutachten über den betreffenden Schüler dem nach dem Standort der Schule zuständigen Arbeitsamt bzw. Landarbeitsamt für Zwecke der individuellen Berufsberatung zur Verfügung zu stellen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12095842","since":"1969-01-01"} -->
 
@@ -50,6 +93,20 @@ Durchführung der Berufsberatung
 
 § 8. (1) Zur Durchführung der Berufsberatung sind solche Personen heranzuziehen, welche die persönliche Eignung haben und auf Grund ihrer Vorbildung die erforderlichen fachlichen Voraussetzungen besitzen.
 (2) Das Bundesministerium für soziale Verwaltung hat für die fachliche Ausbildung und Fortbildung der in der Berufsberatung tätigen Personen durch geeignete Schulungsmaßnahmen zu sorgen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12095845","since":"1976-07-01"} -->
+
+§ 10. Für die Arbeitsvermittlung gelten insbesondere nachstehende Richtlinien:
+- a) die Inanspruchnahme der Arbeitsvermittlung ist freiwillig,
+- b) niemand kann gezwungen werden, eine ihm angebotene Arbeit anzunehmen - die Bestimmungen des Arbeitslosenversicherungsgesetzes 1958, BGBl. Nr. 199, werden hiedurch nicht berührt,
+- c) niemand kann gezwungen werden, eine angebotene Arbeitskraft einzustellen,
+- d) die Arbeitsvermittlung hat dahin zu wirken, daß Arbeitsuchenden offene Stellen nachgewiesen werden und die Dienstgeber die angeforderten Arbeitskräfte erhalten können,
+- e) die Arbeitsvermittlung ist unentgeltlich und unparteiisch durchzuführen,
+- f) bei der Arbeitsvermittlung sind die Fähigkeiten, Wünsche, die psychische und physische Eignung und die sozialen Verhältnisse des Arbeitsuchenden einerseits und die Wünsche des Dienstgebers und die Erfordernisse des Arbeitsplatzes anderseits zu berücksichtigen.
+- g) Arbeitsuchende dürfen nur zu Arbeiten vermittelt werden, die ihren körperlichen Fähigkeiten angemessen sind, ihre Gesundheit und Sittlichkeit nicht gefährden und angemessen entlohnt sind, wobei als angemessen eine Entlohnung dann gilt, wenn sie den jeweils anzuwendenden kollektivvertraglichen beziehungsweise gesetzlichen Bestimmungen entspricht,
+- h) zu einer der Feststellung der Eignung des Arbeitsuchenden vorausgehenden psychologischen oder ärztlichen Untersuchung bedarf es der Zustimmung des Arbeitsuchenden, bei einem Minderjährigen auch des Erziehungsberechtigten (§ 39 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 99/1954),
+- i) ein Rechtsanspruch auf Vermittlung eines bestimmten Arbeitsplatzes oder einer bestimmten Arbeitskraft besteht nicht.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12095846","since":"1969-01-01"} -->
@@ -93,10 +150,44 @@ Durchführung der Arbeitsvermittlung
 (6) Die Übertragung ist vom Bundesminister für soziale Verwaltung zu widerrufen, wenn die Voraussetzungen, die hiefür maßgebend waren, nicht mehr vorliegen, ferner dann, wenn bei der Durchführung der unentgeltlichen Arbeitsvermittlung gegen die Vorschriften dieses Bundesgesetzes oder gegen die sich aus den Auflagen (Abs. 4) ergebenden Verpflichtungen wiederholt oder in grober Weise verstoßen wurde oder andere öffentliche Interessen verletzt worden sind.
 (7) Die Übertragung kann vom Bundesminister für soziale Verwaltung widerrufen werden, wenn von der erteilten Befugnis während eines Zeitraumes von mindestens zwölf aufeinanderfolgenden Monaten kein Gebrauch gemacht wurde oder während eines solchen Zeitraumes Vermittlungen in so geringem Umfang vorgenommen wurden, daß dies einer Nichtausübung der Vermittlungstätigkeit gleichkommt.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12095857","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+
+§ 18. (1) Der Bundesminister für soziale Verwaltung hat auf Antrag die Ausübung der entgeltlichen Arbeitsvermittlung, das ist im Sinne dieses Bundesgesetzes die auf Gewinn gerichtete Arbeitsvermittlungstätigkeit, physischen Personen ausnahmsweise für eine, mehrere oder alle der nachstehenden Vermittlungsarten zu bewilligen:
+- a) Konzertvermittlung, das ist die Vermittlung von Personen, die bei Instrumental- oder Vokalkonzerten, Gesangs- oder anderen Vorträgen oder Darbietungen, an denen ein Interesse der Kunst oder Wissenschaft besteht, mitwirken,
+- b) Artistenvermittlung, das ist die Vermittlung von Personen, die artistische oder artistisch-künstlerische Leistungen erbringen,
+- c) Bühnenvermittlung, das ist die Vermittlung von Personen, die bühnenkünstlerische Leistungen erbringen,
+- d) Filmvermittlung, das ist die Vermittlung von Personen, die filmkünstlerische Leistungen erbringen,
+- e) Musikervermittlung, das ist die Vermittlung von Personen, die allein oder in Gruppen als Musiker tätig werden.
+Vor der Entscheidung über den Antrag ist der Beirat für Arbeitsmarktpolitik anzuhören.
+(2) Die Ausübung der entgeltlichen Arbeitsvermittlung darf nur bewilligt werden, wenn
+- a) der Antragsteller die österreichische Staatsbürgerschaft besitzt,
+- b) die Gewähr gegeben erscheint, daß der Antragsteller die entgeltliche Arbeitsvermittlung im Einklang mit den Bestimmungen dieses Bundesgesetzes durchführen wird,
+- c) ein Bedarf hiezu nicht nur für einen verhältnismäßig kurzen Zeitraum besteht und
+- d) der Antragsteller die Gewähr dafür bietet, daß er die entgeltliche Arbeitsvermittlung hauptberuflich ausüben wird.
+(3) Für die Durchführung der entgeltlichen Arbeitsvermittlung müssen eigene Geschäftsräume zur Verfügung stehen. Diese Geschäftsräume dürfen nicht mit Räumen in unmittelbarer Verbindung stehen, in denen eine andere selbständige Erwerbstätigkeit ausgeübt wird.
+(4) Die Bewilligung der entgeltlichen Arbeitsvermittlung ist mit Auflagen zu verbinden, die die Einhaltung der Bestimmungen dieses Bundesgesetzes sicherstellen sollen.
+(5) Auf Verlangen ist dem Bundesministerium für soziale Verwaltung, dem zuständigen Landesarbeitsamt sowie dem zuständigen Arbeitsamt Einsicht in die Aufzeichnungen und sonstigen Unterlagen über die Vermittlungstätigkeit zu gewähren und über diese Tätigkeit jede verlangte Auskunft zu erteilen.
+(6) Die Bewilligung ist vom Bundesminister für soziale Verwaltung zu widerrufen, wenn die Voraussetzungen, die hiefür maßgebend waren, nicht mehr vorliegen, ferner dann, wenn bei der Durchführung der entgeltlichen Arbeitsvermittlung gegen die Vorschriften dieses Bundesgesetzes oder gegen die sich aus den Auflagen (Abs. 4) ergebenden Verpflichtungen wiederholt oder in grober Weise verstoßen wurde oder andere öffentliche Interessen verletzt worden sind.
+(7) Die Bewilligung kann vom Bundesminister für soziale Verwaltung widerrufen werden, wenn von der erteilten Befugnis während eines Zeitraumes von mindestens zwölf aufeinanderfolgenden Monaten kein Gebrauch gemacht wurde oder während eines solchen Zeitraumes Vermittlungen in so geringem Umfang vorgenommen wurden, daß dies einer Nichtausübung der Vermittlungstätigkeit gleichkommt.
+(8) Abweichend von der Vorschrift des Abs. 2 lit. a ist Ausländern gegen Nachweisung der materiellen Gegenseitigkeit durch den Staat, dem sie angehören, die Durchführung der entgeltlichen Arbeitsvermittlung zu bewilligen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12095863","since":"1973-05-01"} -->
 
 § 22. Der Bundesminister für soziale Verwaltung hat nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien darüber zu erlassen, in welcher Weise die persönlichen Verhältnisses des Beihilfenwerbers bei Gewährung einer der im § 19 Abs. 1 und § 27 Abs. 1 lit. c genannten Beihilfen zu berücksichtigen sind und inwieweit diese Verhältnisse für die Bemessung der Dauer und Höhe ausschlaggebend sind. Insoweit diese Richtlinien Beihilfen gemäß § 19 Abs. 1 lit. a betreffen, ist auch das Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie herzustellen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12095871","since":"1976-07-01"} -->
+
+Ausbildungs- und Schulungseinrichtungen
+§ 26. (1) Die Durchführung der Maßnahmen gemäß § 19 Abs. 1 lit. a oder b kann von den Dienststellen der Arbeitsmarktverwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik geeigneten Betrieben und Einrichtungen mit deren Zustimmung übertragen werden, sofern durch diese der mit den Maßnahmen angestrebte Erfolg gewährleistet erscheint.
+(2) Sofern es aus arbeitsmarktpolitischen Gründen, insbesondere aus lokalen oder regionalen Umständen am Arbeitsmarkt oder aus in bestimmten Personengruppen gelegenen Gründen, erforderlich ist, kann die Übertragung nach Abs. 1 auch erfolgen, wenn sie nur bei finanzieller Unterstützung für Ausstattungs-, Erweiterungs- oder Errichtungsinvestitionen möglich ist. Eine derartige finanzielle Unterstützung kommt für neu zu schaffende Einrichtungen nur dann in Betracht, wenn solche Einrichtungen nicht bestehen oder bestehende mit Hilfe einer solchen Unterstützung nicht zweckentsprechend ausgebaut werden können.
+(3) Die gemäß Abs. 2 vorgesehene finanzielle Unterstützung kann je nach der finanziellen Lage des Betriebes oder der Einrichtung und der arbeitsmarktpolitischen Dringlichkeit in Form eines unverzinslichen oder verzinslichen Darlehens oder eines Zinsenzuschusses erfolgen. Darlehen sind, falls nicht ein kürzerer Zeitraum vereinbart wurde, längstens innerhalb von 20 Jahren ab dem Tage der Überweisung abzustatten. Verzinsliche Darlehen sind mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen.
+(4) Ist eine Übertragung trotz einer finanziellen Unterstützung nach Abs. 3 nicht möglich, kann sich der Bundesminister für soziale Verwaltung zwecks Ermöglichung einer Übertragung nach Abs. 2 mit einem Zuschuß an Investitionen beteiligen.
+(5) Ist eine Übertragung unter den in den Abs. 2 bis 4 genannten Voraussetzungen nicht zu erwirken, kann der Bundesminister für soziale Verwaltung zur Durchführung der Maßnahmen gemäß § 19 Abs. 1 lit. b erforderlichenfalls auch eigene Einrichtungen schaffen, sofern solche nicht bestehen oder bestehende nicht zweckentsprechend ausgebaut werden können.
+(6) Für die Übertragung nach den Abs. 2 und 4 oder eine Maßnahme nach Abs. 5 ist ein Vorschlag des Beirates für Arbeitsmarktpolitik erforderlich.
+(7) Eine Übertragung nach den Abs. 2 und 4 erfordert überdies, daß betroffene Gemeinden oder Bundesländer angemessene Beihilfen leisten oder sich in anderer Form entsprechend beteiligen. Zum Zwecke der Vorfinanzierung einer solchen Beteiligung kann ein Darlehen an die erwähnten Gebietskörperschaften gewährt werden, wenn die Dringlichkeit der Finanzierung bzw. finanzielle oder administrative Schwierigkeiten es erfordern. Von der Voraussetzung einer Beteiligung kann in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses abgesehen werden.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR12095872","since":"1973-05-01"} -->
@@ -110,6 +201,19 @@ Durchführung der Arbeitsvermittlung
 § 26b. (1) Die Schaffung oder Ausstattung von Kindergartenplätzen kann durch eine finanzielle Unterstützung gefördert werden, wenn eine solche Maßnahme geeignet ist, den im § 19 Abs. 1 lit. l umschriebenen Zweck zu erreichen.
 (2) Die Vorschriften des § 26 Abs. 2 bis 7 gelten sinngemäß.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12095874","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+
+Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
+§ 27. (1) Zum Ausgleich kurzfristiger Beschäftigungsschwankungen können zur Sicherung von Arbeitsplätzen oder zur Schaffung zusätzlicher Arbeitsgelegenheiten Beihilfen gewährt werden, um
+- a) Arbeiten oder Arten von Arbeiten zu fördern, die geeignet sind, Arbeitslosigkeit zu verhüten oder zu verringern, und zwar durch Beschaffung zusätzlicher Arbeitsgelegenheiten für Arbeitslose oder für Arbeitskräfte, die in nächster Zeit infolge einer Betriebseinstellung, -einschränkung oder -umstellung von Arbeitslosigkeit betroffen werden,
+- b) Unternehmen der Bauwirtschaft und der Land- und Forstwirtschaft die Durchführung von Arbeiten in den Wintermonaten zu erleichtern,
+- c) Arbeitnehmern in der Bauwirtschaft und in der Land- und Forstwirtschaft die Arbeit während der Wintermonate zu erleichtern,
+- d) den Lohnausfall bei Kurzarbeit teilweise abzugelten.
+(2) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
+(3) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen nach Abs. 1 zu berücksichtigen.
+(4) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden. Der § 29 Abs. 3 zweiter Satz bleibt unberührt.
+
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12095877","since":"1973-05-01"} -->
 
@@ -120,15 +224,41 @@ Durchführung der Arbeitsvermittlung
 
 § 28b. Beihilfen gemäß § 27 Abs. 1 lit. c können als Zuschuß zu den Kosten für die Winterarbeitskleidung, zu Fahrtkosten für Heimfahrten zum Wohnsitz sowie zur Deckung der erhöhten Kosten des Lebensunterhaltes, wenn die Arbeit während der Wintermonate eine getrennte Haushaltsführung bedingt, gewährt werden. Hat der Dienstnehmer auf Grund gesetzlicher oder vertraglicher Verpflichtungen einen Anspruch auf solche Leistungen, so sind diese unter sinngemäßer Anwendungen des § 27 Abs. 3 dabei zu berücksichtigen. Die Höhe des Zuschusses ist unter Bedachtnahme auf die persönlichen Verhältnisse des Beihilfenwerbers festzulegen.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12095881","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+
+§ 30. Eine Beihilfe gemäß § 27 Abs. 1 lit. d kann auch aus Anlaß von Naturkatastrophen, wie Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz oder ähnlichen Katastrophen vergleichbarer Tragweite, und deren Folgen gewährt werden. Hiebei gelten die Bestimmungen des § 29 mit der Maßgabe, daß die Erfordernisse des Abs. 1 lit. c und des Abs. 2 lit. b entfallen und Abs. 2 lit. a und c sinngemäß gelten.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12095882","since":"1973-05-01","amended_by":"BGBl. Nr. 173/1973"} -->
 
 § 31. Der Bezug von Schlechtwetterentschädigung nach den Vorschriften des Bauarbeiter-Schlechtwetterentschädigungsgesetzes 1957, BGBl. Nr. 129, schließt die Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. d aus.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12095883","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+
+§ 32. (1) Für die Höhe der Beihilfe gemäß § 27 Abs. 1 lit. d sind die im § 29 Abs. 2 lit. c und Abs. 3 festgesetzten Mindestansätze oder Pauschalsätze maßgeblich.
+(2) Anläßlich der Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. d ist zu vereinbaren, daß der Empfänger einer solchen Beihilfe, der eine Vereinbarung gemäß § 29 Abs. 1 lit. c, eine aus den sonstigen Bestimmungen über die Kurzarbeit sich ergebende Pflicht oder eine mit der Beihilfengewährung verbundene Auflage nicht eingehalten hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
+(3) Die Kurzarbeiterunterstützung gilt für die Lohnsteuer als steuerpflichtiger Lohn und für sonstige Abgaben und Beihilfen auf Grund bundesgesetzlicher Vorschriften als Entgelt. Während des Bezuges der Kurzarbeiterunterstützung richten sich die Beiträge und die Leistungen der Sozialversicherung nach der letzten Bemessungsgrundlage vor Eintritt zur Kurzarbeit.
+(4) Eine Lohnsummensteuer hat der Dienstgeber für die Kurzarbeiterunterstützung nicht zu entrichten.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12095884","since":"1973-05-01","amended_by":"BGBl. Nr. 173/1973"} -->
 
 § 33. Die näheren Bestimmungen über die Gewährung von Beihilfen gemäß § 27 Abs. 1 lit. b und d sind vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie zu treffen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12095886","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+
+**Beihilfen zum Ausgleich längerfristiger Beschäftigungsschwierigkeiten**
+§ 35. (1) Zur Schaffung und Sicherung von Arbeitsplätzen in Gebieten, in denen nicht nur kurzfristige Unterbeschäftigung besteht oder die infolge einer Betriebseinschränkung oder -umstellung von Arbeitslosigkeit bedroht werden oder die von einer regionalpolitisch unerwünschten Abwanderung betroffen sind, oder für Personen im Sinne des § 16, die zwar produktiv beschäftigt werden, aber auf unbestimmte Zeit nicht in der Lage sind, die volle Produktivität zu erreichen, können zum Zwecke der Verhütung oder Verringerung von Arbeitslosigkeit Beihilfen gewährt werden, um
+- a) Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten,
+- b) gefährdete Arbeitsplätze durch die Ermöglichung betrieblicher Umstellungsmaßnahmen zu sichern,
+- c) die Übersiedlung und Niederlassung von Schlüsselkräften innerhalb eines Unternehmens sowie die nötige Führung eines getrennten Haushaltes solcher Arbeitskräfte zu erleichtern, falls diese Arbeitskräfte für die gemäß lit. a und b angestrebten Zwecke unbedingt erforderlich sind.
+(2) Beihilfen für Maßnahmen gemäß §§ 19 Abs. 1, 27 Abs. 1 und 35 Abs. 1 dürfen nur gewährt werden, wenn ihre Gewährung volkswirtschaftlich nützlich und im öffentlichen Interesse gelegen ist.
+(3) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
+(4) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen gemäß Abs. 1 zu berücksichtigen.
+(5) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12095889","since":"1973-05-01"} -->
@@ -160,6 +290,14 @@ Durchführung der Arbeitsvermittlung
 **Dienststellen der Arbeitsmarktverwaltung und Beirat für Arbeitsmarktpolitik**
 § 40. (1) Dienststellen der Arbeitsmarktverwaltung im Sinne dieses Bundesgesetzes sind das Bundesministerium für soziale Verwaltung und die diesem unterstehenden Landesarbeitsämter und Arbeitsämter.
 (2) Die Errichtung oder Auflassung von Landesarbeitsämtern und Arbeitsämtern sowie die Festsetzung ihrer Sprengel wird, soweit die Erfüllung der den Dienststellen der Arbeitsmarktverwaltung übertragenen Aufgaben solche Maßnahmen erfordert, durch Verordnung des Bundesministers für soziale Verwaltung getroffen. Sitz und Bereich sind so festzulegen, daß unter Berücksichtigung der Verkehrsbedingungen, des Zeitaufwandes, der für die Inanspruchnahme der Dienststellen notwendig ist, sowie der Güte der zu bietenden Dienstleistungen eine zeitgemäße Betreuung der Bevölkerung bestmöglich gesichert erscheint.
+
+## § 45b
+<!-- {"label":"§ 45b","id":"NOR12095904","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+
+§ 45b. (1) Der Bundesminister für soziale Verwaltung kann nach Anhörung des Beirates für Arbeitsmarktpolitik auf Grund besonderer arbeitsmarktpolitischer Erfordernisse für bestimmte örtliche oder fachliche Bereiche und für eine bestimmte Dauer durch Verordnung festlegen, daß Dienstgeber die bei ihnen vorhandenen offenen Arbeitsplätze, Lehrstellen und sonstigen Ausbildungsplätze dem nach dem Standort des Betriebes zuständigen Arbeitsamt zur Erfüllung der den Dienststellen der Arbeitsmarktverwaltung nach diesem Bundesgesetz übertragenen Aufgaben zu melden haben. Die auf Grund anderer bundesgesetzlicher Vorschriften bereits bestehenden Verpflichtungen dieser Art für Dienstgeber bleiben unberührt.
+(2) Arbeitsplätze, Lehrstellen und sonstige Ausbildungsplätze gelten nicht als offen im Sinne des Abs. 1, wenn sie
+- a) voraussichtlich mit Personen besetzt werden, die bereits in einem Dienstverhältnis zum betreffenden Dienstgeber stehen, oder
+- b) auf Grund einer durch Rechtsvorschriften geregelten Personalplanung festgelegt, jedoch zur Einziehung vorgesehen sind.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12095906","since":"1973-01-01","amended_by":"BGBl. Nr. 185/1985"} -->
