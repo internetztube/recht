@@ -925,7 +925,7 @@ Nichtbefolgen einer Weisung
 (4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31. Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des § 41 Abs. 1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1. Jänner 1998 zu entsprechen.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR12067045","since":"1998-01-10","amended_by":"BGBl. I Nr. 29/1998"} -->
+<!-- {"label":"§ 76c","id":"NOR40007668","since":"2000-05-24","amended_by":"BGBl. I Nr. 28/2000"} -->
 
 § 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -940,6 +940,7 @@ Nichtbefolgen einer Weisung
 (11) (Verfassungsbestimmung) Die §§ 5 Abs. 5 und 12b Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 treten mit 1. Jänner 1998 in Kraft.
 (12) Die §§ 12b Abs. 2 und 4 bis 8, 41 Abs. 3 sowie 76b Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 treten mit 1. Jänner 1998 in Kraft.
 (13) § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 tritt mit 1. Jänner 1999 in Kraft.
+(14) Die §§ 8 Abs. 1, 25a Abs. 2, 27 Abs. 1 Z 2, 31 Abs. 5, 38 Abs. 1 Z 2, 41 Abs. 1, Abs. 2 Z 1 und Abs. 3, 57a Abs. 2, 65, sowie 76b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2000 sowie der Entfall der §§ 10 Abs. 1 und 2, 18a, 25 Abs. 2 Z 2, 28, 31 Abs. 1 Z 1a und 1b, 38 Abs. 1 Z 3 und 4 sowie Abs. 2 und 41 Abs. 2 Z 2 treten mit 1. Juni 2000 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
