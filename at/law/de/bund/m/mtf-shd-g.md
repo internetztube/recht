@@ -108,7 +108,7 @@ language_status: "official"
 - k) die Vornahme von Entseuchungen, sofern diese Tätigkeiten von Organen der Gebietskörperschaften als sanitätspolizeiliche Maßnahmen im Sinne der §§ 8 und 43 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder des § 33 Abs. 1 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, durchgeführt werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40027510","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40037535","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 § 45. (1) Die Ausbildung in den Sanitätshilfsdiensten gemäß § 44 hat in Kursen zu erfolgen.
 (2) Kurse für die Ausbildung in den im § 44 lit. c bis i angeführten Hilfsdiensten dürfen nur in Verbindung mit einer Krankenanstalt eingerichtet werden.
@@ -118,6 +118,7 @@ language_status: "official"
 (6) In den Sanitätshilfsdiensten dürfen nur Personen ausgebildet werden, die den Voraussetzungen des § 9 Abs. 1 lit. a, c und d unter Bedachtnahme auf die Bestimmungen des § 9 Abs. 3, 5 und 7 entsprechen. Das Lebensalter darf nicht unter 17 Jahre betragen. Blinde sind von der Ausbildung zum Heilbademeister und Heilmasseur (§ 44 lit. h) nicht ausgeschlossen, sofern sie sonst körperlich und gesundheitlich geeignet sind; sie können aber nur die Berechtigung zur Ausübung der Heilmassage erlangen.
 (7) Bewerber zur Ausbildung in dem im § 44 lit i angeführten Sanitätshilfsdienst haben neben den im Abs. 6 angeführten Voraussetzungen die bestandene Gesellenprüfung in einem handwerksmäßigen Gewerbe oder den mit Erfolg zurückgelegten Besuch einer gewerblichen Unterrichtsanstalt, der der Ablegung der Gesellenprüfung gleichgehalten wird, nachzuweisen.
 (8) Über die Zulassung von Bewerbern zur Ausbildung hat die Stelle zu entscheiden, die den Kurs veranstaltet. Es sind jene Bewerber zuzulassen, welche die im Abs. 6 und 7 angeführten Voraussetzungen erfüllen. Übersteigt die Zahl der Bewerber die Zahl der verfügbaren Plätze, so sind jene Bewerber zuzulassen, die für die Ausübung der Sanitätshilfsdienste besonders geeignet sind.
+(9) Ausbildungen und Kursabschlussprüfungen (§ 48) in dem im § 44 lit. g angeführten Hilfsdienst dürfen nur mehr bis zum Ablauf des 31. Dezember 2003 durchgeführt bzw. abgelegt werden.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12130875","since":"1961-09-01"} -->
@@ -361,7 +362,7 @@ Zurücknahme der Berufsberechtigung
 (2) Dieses Bundesgesetz tritt am 1. September 1961 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40027516","since":"2002-01-19","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 68","id":"NOR40037541","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 § 68. (1) Die Änderung des Titels, § 1, § 3, § 7 Abs. 5 und 6, § 12 Abs. 1, § 12a, § 14 Abs. 2 und 5, § 18 Abs. 3, § 19a, § 21, § 37 Abs. 1, § 41 Abs. 1 lit. h, § 42, § 43, § 43f Abs. 1 und 4, § 43i Abs. 1, § 45 Abs. 5, § 49 Abs. 1, § 51 lit. i, § 52 Abs. 1 Z 1, 2, 3 und 6 samt Überschrift, § 52 Abs. 2 bis 9, § 52a Abs. 1 bis 5 samt Überschrift, § 52b Abs. 1 und 2 samt Überschrift, § 52c samt Überschrift, § 52d samt Überschrift, § 53 Abs. 2, § 54 Abs. 1 und 4 samt Überschrift, § 56 samt Überschrift, die Überschrift des 2. Hauptstückes des V. Teiles, § 57a samt Überschrift, § 57b Abs. 1, 2, 5 und 6 samt Überschrift, § 58, § 60 und § 68 in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 7 Abs. 3, § 8 Abs. 1, § 14 Abs. 3, § 39 und § 43e in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. September 1993 in Kraft.
@@ -378,6 +379,7 @@ Zurücknahme der Berufsberechtigung
 (Anm.: Abs. 12 wurde nicht vergeben)
 (13) § 52 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 1. Juli 2002 außer Kraft.
 (14) Der Entfall der §§ 44 lit. a, 44a und 51 lit. a sowie § 45 Abs. 2, § 47 Abs. 2, § 49 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002, treten mit 1. Juli 2002 in Kraft.
+(15) Der Entfall der §§ 44 lit. h, 45 Abs. 6 letzter Satz, 47 Abs. 5, 51 lit. h sowie §§ 49, 52 Abs. 7 und 8 in der Fassung des Bundesgesetzes, BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161696","since":"1990-07-27"} -->
