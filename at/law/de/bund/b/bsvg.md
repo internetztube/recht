@@ -263,6 +263,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Fehlen die Unterlagen, sind sie unvollständig oder wird ihre Vorlage verweigert, so ist der Versicherungsträger berechtigt, die für das Versicherungsverhältnis maßgebenden Umstände auf Grund anderer Ermittlungen oder unter Heranziehung der Daten gleichgelagerter oder ähnlicher Betriebe (Versicherungsverhältnisse) festzustellen.
 (6) Der Versicherungsträger ist berechtigt, die zuständigen Behörden zu verständigen, wenn er im Rahmen seiner Tätigkeit zu dem begründeten Verdacht gelangt, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40006031","since":"1999-08-01","amended_by":"BGBl. I Nr. 176/1999"} -->
+
+**Aufzeichnungspflicht**
+§ 20a. Die im § 2 Abs. 1 Z 1 genannten Personen haben die zur Ermittlung der Beitragsgrundlage gemäß § 23 Abs. 4a erforderlichen Aufzeichnungen über die Einnahmen aus den entsprechenden Tätigkeiten zu führen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40006032","since":"1979-01-01"} -->
 
