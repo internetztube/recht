@@ -27,6 +27,20 @@ language_status: "official"
 (2) Die Leiter von Justizanstalten haben solche Umstände, sobald sie ihnen zur Kenntnis kommen, dem zur Mitteilung der betreffenden Verurteilung zuständigen Gericht zu berichten.
 (3) Erlangen inländische Behörden oder Ämter hinsichtlich einer der Bundespolizeidirektion Wien mitgeteilten ausländischen Verurteilung Kenntnis von Umständen der in Abs. 1 bezeichneten Art, so haben sie davon der Bundespolizeidirektion Wien Mitteilung zu machen, falls ihnen nicht bekannt ist, daß dieser Behörde eine entsprechende Mitteilung bereits zugegangen ist.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12027818","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+
+**Mitteilungen über das Ableben von Verurteilten**
+§ 6. Die Bundespolizeidirektion Wien hat von dem ihr von einer Behörde oder Dienststelle mitgeteilten Ableben eines Verurteilten zu benachrichtigen:
+- 1. im Falle einer bedingten Verurteilung oder einer Verurteilung unter bedingter Strafnachsicht oder bedingter Nachsicht der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme das zur Mitteilung der betreffenden Verurteilung zuständige Gericht;
+- 2. wenn der Verurteilte aus einer Freiheitsstrafe oder aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen worden war, das Gericht, das die bedingte Entlassung ausgesprochen hat.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12027819","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+
+**Mitteilungen über spätere Verurteilungen**
+§ 7. Wird der Bundespolizeidirektion Wien die neuerliche Verurteilung einer Person mitgeteilt, die bedingt verurteilt worden ist oder deren Strafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme bedingt nachgesehen oder die bedingt entlassen worden ist, ohne daß bereits eine der im § 2 Abs. 1 Z 4 lit. a, e, f, i, j oder l vorgesehenen Entscheidungen mitgeteilt worden ist, so hat die Bundespolizeidirektion Wien von der neuerlichen Verurteilung das für die in Betracht kommende Entscheidung zuständige Gericht zu benachrichtigen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12027820","since":"1972-07-01","amended_by":"BGBl. Nr. 101/1972"} -->
 
@@ -62,6 +76,32 @@ Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen
 (3) Tilgungen ausländischer Verurteilungen nach dem Recht des Staates, in dem die Verurteilung erfolgt ist, sind in Auskünften und Bescheinigungen zu berücksichtigen, sobald die Tilgung der Bundespolizeidirektion Wien mit einer öffentlichen Urkunde mitgeteilt worden ist.
 (4) Sind im Strafregister keine oder nur solche Verurteilungen enthalten, die in die Auskunft bzw. Bescheinigung nicht aufgenommen werden dürfen, so hat die Auskunft bzw. Bescheinigung zu lauten:
 "Im Strafregister scheint keine Verurteilung auf."
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12027824","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+
+Mitteilungen über Verurteilungen, die in Strafregisterauskünfte
+nicht mehr aufgenommen werden
+§ 12. (1) Die Bundespolizeidirektion Wien hat das Gericht, das in erster Instanz erkannt hat, zu benachrichtigen, wenn eine Verurteilung als getilgt (§ 2 Abs. 1 Z. 4 lit. m und § 11) in Strafregisterauskünfte nicht mehr aufgenommen wird.
+(2) Das Gericht, das in erster Instanz erkannt hat, hat die Mitteilung der Bundespolizeidirektion Wien (Abs. 1) auf der Urschrift des Straferkenntnisses anzumerken.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12027825","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+
+Löschung von Strafregisterdaten
+§ 12a. Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12027826","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+
+§ 13. Die Bundespolizeidirektion Wien hat innerhalb der ersten sechs Monate jedes Kalenderjahres dem Österreichischen Statistischen Zentralamt die zur Erstellung der Kriminalstatistik erforderlichen Daten des Strafregisters bekanntzugeben.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12027827","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+
+Bekanntgabe von Strafregisterdaten zu wissenschaftlichen
+Zwecken
+§ 13a. Die Bundespolizeidirektion Wien hat über die Bestimmungen der §§ 9 und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12027828","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
