@@ -21,11 +21,12 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung bestimmte Spiele als Glücksspiele im Sinne des Abs. 1 zu bezeichnen. Eine solche Verordnung ist nur zu erlassen, wenn sie aus Gründen der Rechtssicherheit entsprechend den ordnungs- und fiskalpolitischen Zielsetzungen dieses Bundesgesetzes erforderlich ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12050457","since":"1990-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12055568","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
 
 § 2. (1) Ausspielungen sind Glücksspiele, bei denen der Unternehmer (Veranstalter) den Spielern für eine vermögensrechtliche Leistung eine vermögensrechtliche Gegenleistung in Aussicht stellt.
 (2) Eine Ausspielung mittels eines Glücksspielapparates liegt vor, wenn die Entscheidung über Gewinn und Verlust durch eine mechanische oder elektronische Vorrichtung herbeigeführt wird.
 (3) Ein Glücksspielautomat ist ein Glücksspielapparat, der die Entscheidung über Gewinn und Verlust selbsttätig herbeiführt oder den Gewinn selbsttätig ausfolgt.
+(4) Eine Ausspielung liegt auch dann vor, wenn die Möglichkeit zur Erlangung der Gegenleistung (Abs. 1) zwar nicht vom Unternehmer (Veranstalter) erbracht wird, aber von diesem oder einem Dritten entsprechend organisiert, veranstaltet oder angeboten wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12050525","since":"1990-01-01"} -->
@@ -34,7 +35,7 @@ language_status: "official"
 § 3. Das Recht zur Durchführung von Glücksspielen ist, soweit in diesem Bundesgesetz nicht anderes bestimmt wird, dem Bund vorbehalten (Glücksspielmonopol).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12051254","since":"1992-01-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 4","id":"NOR12055569","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
 
 Ausnahmen aus dem Glücksspielmonopol
 § 4. (1) Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden, unterliegen nicht dem Glücksspielmonopol, wenn kein Bankhalter mitwirkt oder der Einsatz 5 S nicht übersteigt.
@@ -42,7 +43,7 @@ Ausnahmen aus dem Glücksspielmonopol
 wenn
 - 1. die vermögensrechtliche Leistung des Spielers den Betrag oder den Gegenwert von 5 S nicht übersteigt und
 - 2. der Gewinn den Betrag oder den Gegenwert von 200 S nicht übersteigt.
-(3) Warenausspielungen mittels eines Glücksspielapparates unterliegen nicht dem Glücksspielmonopol, wenn die vermögensrechtliche Leistung den Betrag oder den Gegenwert von 5 S nicht übersteigt und es sich um die Schaustellergeschäfte des "Fadenziehens", "Stoppelziehens", "Glücksrades", "Blinkers", "Fische- oder Entenangelns", "Plattenangelns", "Fische- oder Entenangelns mit Magneten", "Plattenangelns mit Magneten", "Zahlenkesselspiels", "Zetteltopfspiels" sowie um diesen ähnliche Spiele handelt. Eine Warenausspielung liegt nicht vor, wenn die Einlösung des Gewinns in Geld möglich ist.
+(3) Warenausspielungen mittels eines Glücksspielapparates unterliegen nicht dem Glücksspielmonopol, wenn die vermögensrechtliche Leistung den Betrag oder den Gegenwert von 10 S nicht übersteigt und es sich um die Schaustellergeschäfte des „Fadenziehens'', „Stoppelziehens'', „Glücksrades'', „Blinkers'', „Fische- oder Entenangelns'', „Plattenangelns'', „Fische- oder Entenangelns mit Magneten'', „Plattenangelns mit Magneten'', „Zahlenkesselspiels'', „Zetteltopfspiels'' sowie um diesen ähnliche Spiele handelt. Eine Warenausspielung liegt nicht vor, wenn die Einlösung des Gewinns in Geld möglich ist.
 (4) Lebensversicherungsverträge, nach denen die in Ab- und Erlebensfall zu leistende Versicherungssumme für den Fall der Auslosung vorzeitig zu zahlen ist, unterliegen nicht dem Glücksspielmonopol.
 (5) Glückshäfen, Juxausspielungen und Tombolaspiele unterliegen nicht dem Glücksspielmonopol, solange das zusammengerechnete Spielkapital solcher Ausspielungen desselben Veranstalters 50 000 S im Kalenderjahr nicht übersteigt und wenn mit der Ausspielung nicht persönliche Interessen der Veranstalter oder Erwerbszwecke verfolgt werden.
 
@@ -176,7 +177,7 @@ wenn
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12051535","since":"1992-01-11","amended_by":"BGBl. Nr. 23/1992"} -->
+<!-- {"label":"§ 17","id":"NOR12055570","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
 
 Konzessionsabgabe
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
@@ -196,7 +197,7 @@ für alle weiteren Beträge ............ 27,5 vH;
 4. für das Zahlenlotto .................. 27,5 vH;
 5. für Nummernlotterien ................. 17,5 vH.
 (4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich der Sitz des Konzessionärs liegt.
-(5) Die Konzessionsabgabe ist jeweils am 10. des der Leistung der Wetteinsätze folgenden zweiten Kalendermonates fällig. Bis zu diesem Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
+(5) Die Konzessionsabgabe ist jeweils am 20. des der Leistung der Wetteinsätze folgenden Kalendermonats fällig; bei Sofortlotterien berechnet sich die Frist ab dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Wetteinsätze oder Spieleinsätze eingetreten ist. Bis zum Zeitpunkt der Fälligkeit hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze oder Spieleinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
 (6) Der Konzessionär trägt die Wettgebühren nach dem Gebührengesetz, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung für die durchgeführten Glücksspiele.
 (7) Der Bund sorgt für die generelle mediale Unterstützung, ausgenommen die Werbung im engeren Sinne wie insbesondere Inserate und Werbesendungen, der vom Konzessionär betriebenen Spiele. Zu diesem Zweck kann der Konzessionär von der von ihm gemäß Abs. 3 abzuführenden Konzessionsabgabe die von ihm geleisteten Beträge für die generelle mediale Unterstützung im folgenden Ausmaß von der von ihm für ein Kalenderjahr zu leistenden Konzessionsabgabe abziehen:
 von den ersten 1 850 Millionen Schilling
@@ -520,37 +521,48 @@ Straf- und Verfahrensbestimmungen
 - 7. wer in einer Spielbank technische Hilfsmittel mit sich führt, die geeignet sind, sich selbst oder anderen einen Spielvorteil zu verschaffen.
 (2) Gegenstände, mit deren Hilfe in das Glücksspielmonopol eingegriffen wurde, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR12052652","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR12055571","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
 
-§ 53. (1) Besteht der Verdacht, daß mit Glücksspielapparaten oder Glücksspielautomaten, mit denen in das Glücksspielmonopol des Bundes eingegriffen wird, fortgesetzt gegen § 52 Abs. 1 Z 5 verstoßen wird oder wird fortgesetzt oder wiederholt mit solchen gegen § 52 Abs. 1 Z 5 verstoßen, oder besteht der Verdacht, daß durch die Verwendung technischer Hilfsmittel gegen § 52 Abs. 1 Z 7 verstoßen wird oder wird fortgesetzt oder wiederholt mit solchen gegen § 52 Abs. 1 Z 7 verstoßen, so kann die Behörde die Beschlagnahme dieser Glücksspielapparate, Glücksspielautomaten und technischen Hilfsmittel anordnen, und zwar sowohl wenn der Verfall als auch wenn die Einziehung vorgesehen ist.
-(2) Die Organe der öffentlichen Aufsicht können die in Abs. 1 genannten Gegenstände auch aus eigener Macht vorläufig in Beschlag nehmen, um unverzüglich sicherzustellen, daß die Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 und 7 nicht fortgesetzt begangen oder wiederholt werden. Sie haben darüber im Falle des § 52 Abs. 1 Z 5 dem Betroffenen sofort eine Bescheinigung auszustellen oder, wenn ein solcher am Aufstellungsort nicht anwesend ist, dort zu hinterlassen und der Behörde die Anzeige zu erstatten. In der Bescheinigung sind der Eigentümer der Gegenstände, der Veranstalter und der Inhaber aufzufordern, sich binnen vier Wochen bei der Behörde zu melden; außerdem ist auf die Möglichkeit einer selbständigen Beschlagnahme (Abs. 3) hinzuweisen. Tritt bei dieser Amtshandlung der Eigentümer der Gegenstände, der Veranstalter oder der Inhaber auf, so sind ihm die Gründe der Beschlagnahme bekanntzugeben.
-(3) Die Behörde hat in den Fällen des Abs. 2 unverzüglich das Verfahren zur Erlassung des Beschlagnahmebescheides einzuleiten und Ermittlungen zur Feststellung von Identität und Aufenthalt des Eigentümers der Gegenstände, des Veranstalters und des Inhabers zu führen. Soweit nach der vorläufigen Beschlagnahme keine dieser Personen binnen vier Wochen ermittelt werden kann oder sich keine von diesen binnen vier Wochen meldet oder die genannten Personen zwar bekannt, aber unbekannten Aufenthaltes sind, so kann auf die Beschlagnahme selbständig erkannt werden, wenn im übrigen die Voraussetzungen dafür vorliegen. Die Zustellung des Bescheides kann in einem solchen Fall durch öffentliche Bekanntmachung erfolgen.
+Erhöhte Beugestrafe
+§ 52a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1991 vorgesehenen Betrages von 10 000 S der Betrag von 300 000 S.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12055572","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+
+§53. (1) Die Behörde kann die Beschlagnahme der Glücksspielapparate, Glücksspielautomaten, der sonstigen Eingriffsgegenstände und der technischen Hilfsmittel anordnen, und zwar sowohl wenn der Verfall als auch wenn die Einziehung vorgesehen ist, wenn
+- 1. der Verdacht besteht, daß
+  - a) mit Glücksspielapparaten, Glücksspielautomaten oder sonstigen Eingriffsgegenständen, mit denen in das Glücksspielmonopol des Bundes eingegriffen wird, fortgesetzt gegen eine oder mehrere Bestimmungen des §52 Abs.1 verstoßen wird, oder
+  - b) durch die Verwendung technischer Hilfsmittel gegen §52 Abs.1 Z7 verstoßen wird oder
+- 2. fortgesetzt oder wiederholt mit Glücksspielapparaten, Glücksspielautomaten oder sonstigen Eingriffsgegenständen gemäß Z1 lit.a gegen eine oder mehrere Bestimmungen des §52 Abs.1 verstoßen wird oder
+- 3. fortgesetzt oder wiederholt durch die Verwendung technischer Hilfsmittel gegen §52 Abs.1 Z7 verstoßen wird.
+(2) Die Organe der öffentlichen Aufsicht können die in Abs.1 genannten Gegenstände auch aus eigener Macht vorläufig in Beschlag nehmen, um unverzüglich sicherzustellen, daß die Verwaltungsübertretungen gemäß einer oder mehrerer Bestimmungen des §52 Abs.1 nicht fortgesetzt begangen oder wiederholt werden. Sie haben darüber außer im Falle des §52 Abs.1 Z7 dem Betroffenen sofort eine Bescheinigung auszustellen oder, wenn ein solcher am Aufstellungsort nicht anwesend ist, dort zu hinterlassen und der Behörde die Anzeige zu erstatten. In der Bescheinigung sind der Eigentümer der Gegenstände, der Veranstalter und der Inhaber aufzufordern, sich binnen vier Wochen bei der Behörde zu melden; außerdem ist auf die Möglichkeit einer selbständigen Beschlagnahme (Abs.3) hinzuweisen. Tritt bei dieser Amtshandlung der Eigentümer der Gegenstände, der Veranstalter oder der Inhaber auf, so sind ihm die Gründe der Beschlagnahme bekanntzugeben.
+(3) Die Behörde hat in den Fällen des Abs.2 unverzüglich das Verfahren zur Erlassung des Beschlagnahmebescheides einzuleiten und Ermittlungen zur Feststellung von Identität und Aufenthalt des Eigentümers der Gegenstände, des Veranstalters und des Inhabers zu führen. Soweit nach der vorläufigen Beschlagnahme keine dieser Personen binnen vier Wochen ermittelt werden kann oder sich keine von diesen binnen vier Wochen meldet oder die genannten Personen zwar bekannt, aber unbekannten Aufenthaltes sind, so kann auf die Beschlagnahme selbständig erkannt werden, wenn im übrigen die Voraussetzungen dafür vorliegen. Die Zustellung des Bescheides kann in einem solchen Fall durch öffentliche Bekanntmachung erfolgen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12052653","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 54","id":"NOR12055573","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
 
-§ 54. (1) Gegenstände, mit denen gegen § 52 Abs. 1 Z 5 oder Z 7 verstoßen wird, sind zur Verhinderung weiterer Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 oder Z 7 einzuziehen, wenn ihr Eigentümer, der Veranstalter oder der Inhaber innerhalb der letzten fünf Jahre (§ 55 VStG) bereits einmal wegen einer Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 oder Z 7 bestraft wurde.
+§54. (1) Gegenstände, mit denen gegen eine oder mehrere Bestimmungen des §52 Abs.1 verstoßen wird, sind zur Verhinderung weiterer Verwaltungsübertretungen gemäß einer oder mehrerer Bestimmungen des §52 Abs.1 einzuziehen, wenn ihr Eigentümer, der Veranstalter oder der Inhaber innerhalb der letzten fünf Jahre (§55 VStG) bereits einmal wegen einer Verwaltungsübertretung gemäß einer oder mehrerer Bestimmungen des §52 Abs.1 bestraft wurde.
 (2) Die Entscheidung über die Einziehung ist in der Regel im Straferkenntnis zu treffen. Dieses Straferkenntnis ist auch all jenen der Behörde bekannten Personen zuzustellen, die ein Recht auf die von der Einziehung bedrohten Gegenstände haben oder ein solches geltend machen und kann, soweit die Einziehung betroffen ist, von ihnen mit Berufung angefochten werden.
-(3) Gegenstände, die von der Einziehung bedroht sind und auf die eine an der strafbaren Handlung nicht beteiligte Person Rechtsansprüche hat, dürfen nur eingezogen werden, wenn die betreffende Person keine Gewähr dafür bietet, daß die Gegenstände nicht zur Begehung von Verwaltungsübertretungen gemäß § 52 Abs. 1 Z 5 oder Z 7 verwendet werden.
-(4) Kann keine bestimmte Person verfolgt oder bestraft werden, so kann, ohne daß eine rechtskräftige Verwaltungsstrafe wegen Verstoßes gegen § 52 Abs. 1 Z 5 oder Z 7 im Sinne des Abs. 1 vorliegt, auf die Einziehung auch selbständig erkannt werden, wenn mit den Gegenständen gegen § 52 Abs. 1 Z 5 oder Z 7 verstoßen wurde. Die Zustellung solcher Bescheide hat durch öffentliche Bekanntmachung zu erfolgen.
+(3) Gegenstände, die von der Einziehung bedroht sind, und auf die eine an der strafbaren Handlung nicht beteiligte Person Rechtsansprüche hat, dürfen nur eingezogen werden, wenn die betreffende Person keine Gewähr dafür bietet, daß die Gegenstände nicht zur Begehung von Verwaltungsübertretungen gemäß einer oder mehrerer Bestimmungen des §52 Abs.1 verwendet werden.
+(4) Kann keine bestimmte Person verfolgt oder bestraft werden, so kann, ohne daß eine rechtskräftige Verwaltungsstrafe wegen Verstoßes gegen eine oder mehrere Bestimmungen des §52 Abs.1 im Sinne des Abs.1 vorliegt, auf die Einziehung auch selbständig erkannt werden, wenn mit den Gegenständen gegen eine oder mehrere Bestimmungen des §52 Abs.1 verstoßen wurde. Die Zustellung solcher Bescheide hat durch öffentliche Bekanntmachung zu erfolgen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12052654","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 55","id":"NOR12055574","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
 
-§ 55. (1) Beschlagnahmte Gegenstände, die nicht eingezogen werden und die auch nicht gemäß § 17 Abs. 1 oder 2 VStG für verfallen erklärt werden können, sind demjenigen, der ihren rechtmäßigen Erwerb nachweist, dann herauszugeben, wenn keiner der an der Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 oder Z 7 Beteiligten (Veranstalter, Inhaber) innerhalb der letzten fünf Jahre (§ 55 VStG) schon einmal wegen einer solchen Verwaltungsübertretung bestraft worden ist. Die Herausgabe hat mit dem Hinweis zu erfolgen, daß im Falle einer weiteren Verwaltungsübertretung gemäß § 52 Abs. 1 Z 5 oder Z 7 die Gegenstände, mit denen gegen § 52 Abs. 1 Z 5 oder Z 7 verstoßen wird, eingezogen werden. Davon ist auch der Eigentümer der herausgegebenen Gegenstände zu verständigen, soweit er ermittelbar ist und ihm die Gegenstände nicht herausgegeben wurden.
-(2) Sind beschlagnahmte Gegenstande gemäß Abs. 1 innerhalb eines Zeitraumes von drei Jahren nach Rechtskraft der Bestrafung niemanden herauszugeben, so gehen sie in das Eigentum des Bundes über.
+§55. (1) Beschlagnahmte Gegenstände, die nicht eingezogen werden und die auch nicht gemäß §17 Abs.1 oder 2 VStG für verfallen erklärt werden können, sind demjenigen, der ihren rechtmäßigen Erwerb nachweist, dann herauszugeben, wenn keiner der an der Verwaltungsübertretung gemäß einer oder mehrerer Bestimmungen des §52 Abs.1 Beteiligten (Veranstalter, Inhaber) innerhalb der letzten fünf Jahre (§55 VStG) schon einmal wegen einer solchen Verwaltungsübertretung bestraft worden ist. Die Herausgabe hat mit dem Hinweis zu erfolgen, daß im Falle einer weiteren Verwaltungsübertretung gemäß einer oder mehrerer Bestimmungen des §52 Abs.1 die Gegenstände, mit denen gegen eine oder mehrere Bestimmungen des §52 Abs.1 verstoßen wird, eingezogen werden. Davon ist auch der Eigentümer der herausgegebenen Gegenstände zu verständigen, soweit er ermittelbar ist und ihm die Gegenstände nicht herausgegeben wurden.
+(2) Sind beschlagnahmte Gegenstande gemäß Abs.1 innerhalb eines Zeitraumes von drei Jahren nach Rechtskraft der Bestrafung niemanden herauszugeben, so gehen sie in das Eigentum des Bundes über.
 (3) Geld, das sich in beschlagnahmten Gegenständen befindet, ist dem Veranstalter auf die Geldstrafe anzurechnen, ansonsten auszufolgen. Meldet sich der Veranstalter innerhalb eines Zeitraumes von drei Jahren nach Bestrafung oder nach selbständiger Einziehung nicht bei der Behörde, so geht das Geld in das Eigentum des Bundes über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12050519","since":"1990-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR12055575","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
 
 Teilnahme an ausländischen Glücksspielen
 § 56. (1) Verboten ist:
-- 1. Die Teilnahme an ausländischen Glücksspielen, wenn die erforderlichen Einsätze vom Inland aus geleistet werden;
-- 2. das Einsammeln von Einsätzen für ausländische Glücksspiele im Inland;
-- 3. die geschäftsmäßige Überlassung von Spielscheinen für ausländische Glücksspiele im Inland.
-(2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 100 000 S, ansonsten mit einer Geldstrafe bis zu 40 000 S geahndet.
+- 1. Das Entgegennehmen von Einsätzen für ausländische Glücksspiele im Inland;
+- 2. die Zurverfügungstellung oder die Ermöglichung der Zurverfügungstellung von Möglichkeiten zur Teilnahme an ausländischen Glücksspielen aus dem Inland.
+(2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 300 000 S, ansonsten mit einer Geldstrafe bis zu 40 000 S geahndet.
+(3) Verboten ist auch die Teilnahme an ausländischen Glücksspielen, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 100 000 S, ansonsten mit einer Geldstrafe bis zu 20 000 S geahndet.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12051271","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
