@@ -39,3 +39,11 @@ language_status: "official"
 <!-- {"label":"§ 5","id":"NOR12120691","since":"1980-10-01"} -->
 
 § 5. Eine Unterrichtsstunde hat 45 Minuten zu dauern; wenn es jedoch auf Grund der Eigenart von Unterrichtsveranstaltungen – insbesondere wegen der in den Wettkampfregeln vorgeschriebenen Dauer – erforderlich ist, kann hievon abgewichen werden. Längere als im § 4 Abs. 2 und 3 Schulzeitgesetz vorgesehene Pausen sind zu halten, wenn dies nach einzelnen Unterrichtsstunden aus sportmedizinischen Gründen erforderlich ist.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12120692","since":"1995-11-29","amended_by":"BGBl. Nr. 774/1995"} -->
+
+§ 6. (1) Diese Verordnung tritt mit 1. Oktober 1980 in Kraft.
+(2) § 2 Abs. 2 und § 3 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 774/1995 treten wie folgt in Kraft:
+- 1. § 2 Abs. 2 mit 1. Februar 1997 und
+- 2. § 3 mit 1. Jänner 1996.
