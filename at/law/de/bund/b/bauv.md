@@ -1712,7 +1712,7 @@ Betonpumpen, Verteilermaste
 § 150. Arbeitsplätze und die Zugänge zu diesen, Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Aufenthaltsräume, Unterkünfte, sanitäre Einrichtungen sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind in gutem und sicherem Zustand zu erhalten.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40008108","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+<!-- {"label":"§ 151","id":"NOR40009770","since":"2000-07-28","amended_by":"BGBl. II Nr. 232/2000"} -->
 
 Abnahmeprüfungen und wiederkehrende Prüfungen
 § 151. (1) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung sind in den im I. und II. Hauptstück vorgesehenen Fällen durch Abnahmeprüfungen und wiederkehrende Prüfungen auf ihren ordnungsgemäßen Zustand in besonderer Weise zu prüfen.
@@ -1743,7 +1743,7 @@ Abnahmeprüfungen und wiederkehrende Prüfungen
 - 7. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
 - 8. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000) und
 - 9. bei Bauaufzügen mit Personenbeförderung (§ 141 Abs. 3).
-(6) Alle übrigen im I. und II. Hauptstück vorgesehenen wiederkehrenden Prüfungen sind von den in Abs. 5 genannten Personen oder von sonstigen geeigneten, fachkundigen und hierzu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können. Bei Bauaufzügen ohne Personenbeförderung (§ 139 Abs. 8) und Verteilermasten (§ 147 Abs. 7) sind die wiederkehrenden Prüfungen mindestens alle vier Jahre von den in Abs. 5 genannten Personen durchzuführen.
+(6) Alle übrigen im I. und II. Hauptstück vorgesehenen wiederkehrenden Prüfungen sind von den in Abs. 5 genannten Personen oder von sonstigen geeigneten, fachkundigen und hierzu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können. Bei Bauaufzügen ohne Personenbeförderung (§ 139 Abs. 8) und Verteilermasten (§ 147 Abs. 7) sind die wiederkehrenden Prüfungen mindestens alle vier Jahre von den in Abs. 5 genannten Personen oder von Technischen Büros einschlägiger Fachrichtungen durchzuführen.
 (7) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung, für die Abnahmeprüfungen oder wiederkehrende Prüfungen vorgeschrieben sind, dürfen erst verwendet werden, wenn diese Prüfungen durchgeführt und die dabei festgestellten Mängel beseitigt wurden.
 
 ## § 152
