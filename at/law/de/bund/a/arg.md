@@ -289,6 +289,34 @@ Bewachungsgewerbes
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
 - 3. Zur Aufrechterhaltung der ordnungsgemäßen Bewachung kann eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12108824","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+
+Abschnitt 5a
+Sonderbestimmungen für Lenker bestimmter Kraftfahrzeuge
+§ 22a. (1) Auf die Beschäftigung von Lenkern auf Kraftfahrzeugen, die
+- 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
+- 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
+sind die §§ 2 bis 5 und 19 nicht anzuwenden, soweit diese auf die Dauer der wöchentlichen Ruhezeit Bezug nehmen. Auf diese Lenker sind die §§ 22b und 22c anzuwenden.
+(2) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 des Rates über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 1, oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung dieses Abschnittes im Geltungsbereich der Verordnung (EWG) Nr. 3820/85 nicht anzuwenden.
+
+## § 22b
+<!-- {"label":"§ 22b","id":"NOR12108825","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+
+**Wöchentliche Ruhezeit**
+§ 22b. (1) Der Lenker hat in jeder Woche Anspruch auf eine ununterbrochene wöchentliche Ruhezeit von mindestens 45 Stunden. Diese wöchentliche Ruhezeit kann auf 36 zusammenhängende Stunden verkürzt werden. Durch Kollektivvertrag kann zugelassen werden, daß die wöchentliche Ruhezeit außerhalb des Standortes des Fahrzeuges oder des Heimatortes des Lenkers auf 24 zusammenhängende Stunden verkürzt wird. Jede Verkürzung ist durch eine zusammenhängende Ruhezeit auszugleichen, die vor Ende der auf die betreffende Woche folgenden dritten Woche zu nehmen ist. Diese als Ausgleich zustehende Ruhezeit ist zusammen mit einer anderen mindestens achtstündigen Ruhezeit zu gewähren, und zwar über Verlangen des Lenkers am Aufenthaltsort des Fahrzeugs oder am Heimatort des Lenkers.
+(2) Eine wöchentliche Ruhezeit, die in einer Woche beginnt und in die darauffolgende Woche reicht, kann auch der zweiten Woche zugerechnet werden.
+(3) Zwischen zwei wöchentlichen Ruhezeiten dürfen höchstens sechs Tage liegen. Durch Kollektivvertrag kann zugelassen werden, daß im grenzüberschreitenden Personenverkehr mit Ausnahme des Linienverkehrs zwischen zwei wöchentlichen Ruhezeiten höchstens zwölf Tage liegen dürfen und die wöchentlichen Ruhezeiten in einem Durchrechnungszeitraum von zwei Wochen spätestens am Ende der zweiten Woche zusammen gewährt werden.
+
+## § 22c
+<!-- {"label":"§ 22c","id":"NOR12108826","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+
+Abweichungen
+§ 22c. Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von diesem Abschnitt abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
+- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 8, ausgerüstet ist,
+- 2. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
+- 3. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12100011","since":"1984-07-01"} -->
 
@@ -320,11 +348,14 @@ Aushang der Ruhezeitenregelung
 (4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12100015","since":"1984-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR12108827","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber oder deren gesetzliche Vertreter, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 18 und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
+§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 18, 22b, 22c Satz 2 und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
+(1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
 (2) Besteht bei einer Bezirksverwaltungsbehörde (Berghauptmannschaft) der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
+(3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
+(4) Für Verstöße gegen die in Abs. 3 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12100016","since":"1984-07-01"} -->
@@ -381,6 +412,13 @@ Strafbestimmungen
 
 Weitergelten von Rechtsvorschriften
 § 32. Verordnungen, die der Landeshauptmann auf Grund des § 1 Artikel VII oder IX des Gesetzes vom 16. Jänner 1895, RGBl. Nr. 21, betreffend die Regelung der Sonn- und Feiertagsruhe im Gewerbebetriebe, in der Fassung der Gesetze RGBl. Nr. 125/1905, StGBl. Nr. 282/1919 und BGBl. II Nr. 421/1934, BGBl. Nr. 548/1935, 194/1947 und 156/1958 erlassen hat und welche die Beschäftigung von Arbeitnehmern während der Wochenend- und Feiertagsruhe zulassen, gelten nach Inkrafttreten dieses Bundesgesetzes als bundesgesetzliche Regelung. Sie treten mit Neuerlassung der Verordnung des Landeshauptmannes, spätestens jedoch 18 Monate nach Inkrafttreten dieses Bundesgesetzes außer Kraft.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR12108828","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+
+Verweisungen
+§ 32a. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf Rechtsvorschriften der EG verwiesen wird, sind diese in der gemäß Anhang XIII des Abkommens über den Europäischen Wirtschaftsraum nach Maßgabe von Protokoll 1 über horizontale Anpassungen für Österreich jeweils geltenden Fassung anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12108829","since":"1994-06-15","amended_by":"BGBl. Nr. 446/1994"} -->
