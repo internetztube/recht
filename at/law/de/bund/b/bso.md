@@ -565,6 +565,13 @@ Kategorie D 14 Jahre;
 **Motoren und Gemischschmierung**
 § 13.11. Motoren mit Gemischschmierung dürfen nur dann verwendet werden, wenn der Kraftstoff nicht mehr als 2% Öl enthält (Mischungsverhältnis 1 : 50).
 
+## § 1311b
+<!-- {"label":"§ 1311b","id":"NOR40057295","since":"1993-01-27","amended_by":"BGBl. Nr. 58/1993"} -->
+
+**Austausch von Motoren**
+§ 13.11b. (1) Fahrzeuge gemäß § 13.11a Abs. 2 dürfen nur noch mit Motoren (Austauschmotoren) ausgerüstet werden, die mindestens die Abgasgrenzwerte der Stufe 1 der Abgasvorschriften erreichen.
+(2) Mit 1. Jänner 1996 dürfen Fahrzeuge gemäß § 13.11a Abs. 2 nur noch mit Motoren (Austauschmotoren) ausgerüstet werden, die mindestens die Abgasgrenzwerte der Stufe 2 der Abgasvorschriften erreichen.
+
 ## § 1312
 <!-- {"label":"§ 1312","id":"NOR40057140","since":"1976-04-01"} -->
 
