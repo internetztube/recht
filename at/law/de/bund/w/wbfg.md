@@ -177,7 +177,7 @@ Abwasserverwertung
 § 11. Die Förderung der Anlagen zur landwirtschaftlichen Verwertung von Abwässern sowie der Anlagen zur Verbesserung der Wassergüte erfolgt nach den im § 10 für Anlagen in ebener Lage aufgestellten Grundsätzen. Jedoch sind hiebei jene Kosten auszuscheiden, die vom Unternehmen, das die Verunreinigung verursacht, zur Reinhaltung des Gewässers rechtsverbindlich aufgewendet werden müssen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12133993","since":"1989-07-01","amended_by":"BGBl. Nr. 299/1989"} -->
+<!-- {"label":"§ 12","id":"NOR12141257","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
 
 Wasserversorgung, Abwasserableitung, Abwasserbehandlung und
 Klärschlammbehandlung
@@ -191,7 +191,7 @@ Klärschlammbehandlung
 - 2. sofern eine Gebietskörperschaft die Haftung für die Rückzahlung und Verzinsung übernimmt oder sonst eine geeignete Sicherstellung besteht,
   - a) Wassergenossenschaften (§§ 73 ff. Wasserrechtsgesetz 1959),
   - b) Wasserverbänden (§§ 87 ff. Wasserrechtsgesetz 1959),
-  - c) sonstigen Unternehmen zur Wasserversorgung, Abwasserableitung, Abwasserbehandlung oder Klärschlammbehandlung, an denen Gebietskörperschaften zu mehr als der Hälfte beteiligt sind oder die durch Bundes- oder Landesgesetz errichtet worden sind.
+  - c) sonstigen Unternehmen zur Wasserversorgung, Abwasserableitung, Abwasserbehandlung oder Klärschlammbehandlung.
 (4) Bei der Vergabe der Mittel ist besonders auf solche Anlagen Bedacht zu nehmen,
 - 1. die zur Sicherung einer ausreichenden Wasserversorgung in besonders wasserarmen Gebieten errichtet werden;
 - 2. die im Bereich von stark verunreinigten Gewässern oder in Gebieten mit besonders schutzwürdigen Wasservorkommen errichtet werden und der Verbesserung der Wasserbeschaffenheit des Vorfluters und dem Schutz von Wasservorkommen regionaler Bedeutung dienen;
