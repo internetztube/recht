@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Universität Graz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40031550","since":"2002-06-15","amended_by":"BGBl. II Nr. 219/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40039605","since":"2003-03-01","amended_by":"BGBl. II Nr. 157/2003"} -->
 
 §1. An der Universität Graz werden eingerichtet:
 (1) An der Naturwissenschaftlichen Fakultät:
@@ -162,6 +162,30 @@ abgekürzt jeweils
 “Mag. rer. soc.
 oec.”
 ____________________________________________________________________
+Soziologie Bakkalaureatsstudium 6 “Bakkalaurea der
+(gemäß Soziologie Sozial- und
+Anlage 1 Wirtschaftswissen-
+Z6.10 UniStG) schaften” bzw.
+“Bakkalaureus der
+Sozial- und
+Wirtschaftswissen-
+schaften”,
+abgekürzt jeweils
+“Bakk. rer. soc.
+oec.”
+__________________________________________________
+Magisterstudium 3 “Magistra der
+Soziologie Sozial- und
+Wirtschaftswissen-
+schaften” bzw.
+“Magister der
+Sozial- und
+Wirtschaftswissen-
+schaften”,
+abgekürzt jeweils
+“Mag. rer. soc.
+oec.”
+__________________________________________________________________
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40021782","since":"2001-09-01"} -->
