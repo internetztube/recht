@@ -2753,6 +2753,8 @@ Anlage 2 zu § 43 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. 
 Die §§ 45 bis 56, 58 und 59 treten mit 1. Jänner 1995 in Kraft.
 - 28a. (zu § 59 Abs. 1)
 Bis zum 31. Dezember 1999 hat das übergeordnete Kreditinstitut auch für Mutterunternehmen, deren einziger Zweck darin besteht, Beteiligungen an Tochterunternehmen zu erwerben sowie die Verwaltung und Verwertung dieser Beteiligungen wahrzunehmen, sofern diese Tochterunternehmen ausschließlich oder überwiegend Kreditinstitute sind, einen Konzernabschluß und einen Konzernlagebericht zu erstellen.
+- 28b. (zu § 62 Z 1)
+Revisoren, die gemäß den bis zum Inkrafttreten dieser Bestimmung geltenden Vorschriften zur Bankprüfung befugt waren und diese Pflichtprüfungstätigkeit tatsächlich ausgeübt haben, gelten als zugelassene Revisoren im Sinne des § 13 GenRevG 1997. Diese Zulassung als Bankprüfer ist von den Revisoren bis zum 30. September 1999 unter Nachweis der bisherigen Tätigkeit dem Bundesministerium für Justiz zu melden und von diesem in der Liste der zugelassenen Revisoren (§ 13 Abs. 2 GenRevG 1997) ersichtlich zu machen. Die zur Bankprüfung berechtigten Revisoren sind bei der Eintragung in die Liste der zugelassenen Revisoren mit einem Zusatz zu kennzeichnen, der auf die Berechtigung zur Bankprüfung gemäß § 61 BWG hinweist.
 - 29. (zu § 63 Abs. 1)
 § 63 Abs. 1 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1994 beginnen.
 - 30. (zu § 64 Abs. 1 Z 4)
@@ -2760,9 +2762,11 @@ Bis zum 31. Dezember 1999 hat das übergeordnete Kreditinstitut auch für Mutter
 Die Gliederung der im § 64 Abs. 1 Z 4 bestimmten Forderungen und Verbindlichkeiten hat auf der Grundlage der ursprünglich vereinbarten Laufzeit oder Kündigungsfrist zu erfolgen.
 - 30a. (zu § 64 Abs. 4 und 5)
 § 64 Abs. 4 und 5 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1995 beginnen.
-- 30b. (zu § 75 Abs. 3)
+- 30b. (zu § 64 Abs. 6)
+§ 64 Abs. 6 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1998 beginnen.
+- 30c. (zu § 75 Abs. 3)
 Bis zum 31. Dezember 1996 richtet sich der Umfang der Abfrage nach § 75 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 383/1995.
-- 30c. (zu § 77 Abs. 4 und 5)
+- 30d. (zu § 77 Abs. 4 und 5)
 Die Erteilung von Auskünften und die Übermittlung von Informationen gemäß § 77 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 ist ab dem 1. August 1996 zulässig.
 - 31. (zu § 74 Abs. 4 Z 3)
 Bis zum 31. Dezember 1996 hat die Berechnung der Einhaltung der Liquiditätsbestimmungen (auch) auf der Basis von Ursprungslaufzeiten vorgenommen zu werden.
@@ -2770,6 +2774,8 @@ Bis zum 31. Dezember 1996 hat die Berechnung der Einhaltung der Liquiditätsbest
 Die Anmeldung von Forderungen aus sicherungspflichtigen Wertpapierdienstleistungen gemäß § 93 Abs. 3c in der Fassung des Bundesgesetzes BGBl. I Nr. 63/1999 kann ab der Kundmachung des Bundesgesetzes BGBl. I Nr. 63/1999 für alle Sicherungsfälle erfolgen, die ab dem 26. September 1998 eingetreten sind. Die in § 93 Abs. 3c genannte Frist beginnt für vor dem 1. Mai 1999 angemeldete Forderungen ab diesem Tag zu laufen.
 - 32. (zu § 93 Abs. 8)
 Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungspflichtige Einlagen entgegennehmen und keiner vergleichbaren Einlagensicherungseinrichtung angehören, haben diesen Umstand in ihrer Werbung und in der Vertragsurkunde deutlich erkennbar zu machen und gegebenenfalls im Kassensaal der Zweigstelle auszuhängen.
+- 32a. (zu § 93 Abs. 8 und 8a)
+Bei zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/1999 bereits bestehenden Geschäftsverbindungen ist den Einlegern und Anlegern im Rahmen der dem Inkrafttreten nächstfolgenden Kontomitteilung über den Jahresabschluß ein Hinweis auf die Möglichkeit der Übermittlung oder Aushändigung von Informationen über das Sicherungssystem zu übermitteln. Erfolgt die Kommunikation mit dem Einleger oder Anleger nur durch eigenständiges Abfragen der Kontodaten, so ist nach Maßgabe der technischen Möglichkeiten auf die Möglichkeit der Übermittlung oder Aushändigung von Informationen über das Sicherungssystem hinzuweisen.
 - 33. (zu § 94 Abs. 3)
 Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, die in ihrer Firma die Bezeichnung „Finanz-Holding“ oder eine Bezeichnung, in der dieses Wort enthalten ist, verwenden, haben ihre Firma bis zum 1. Jänner 1998 zu ändern.
 
