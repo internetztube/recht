@@ -262,7 +262,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 - 3. die Dienstzulagen nach den §§ 68 und 68a des Richterdienstgesetzes.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12107458","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 13","id":"NOR12109513","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -552,7 +552,7 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12107210","since":"1994-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 22","id":"NOR12109519","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -1180,7 +1180,7 @@ d I 20
 (3) Bei Hochschulprofessoren, bei denen sowohl die Voraussetzungen des Abs. 1 als auch des Abs. 2 zutreffen, ist die Kollegiengeldabgeltung für beide Tätigkeiten gesondert zu ermitteln und zusammenzuzählen; hiedurch darf der Höchstbetrag nicht überschritten werden.
 
 ## § 51b
-<!-- {"label":"§ 51b","id":"NOR12103227","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 51b","id":"NOR12111210","since":"1994-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Amtszulagen
 § 51b. (1) Den in Abs. 4 bis 6 aufgezählten akademischen Funktionären der Universitäten, der Kunsthochschulen sowie der Akademie der bildenden Künste gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
@@ -2098,7 +2098,7 @@ Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach d
 - 2. die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulagen maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12101803","since":"1986-01-01","amended_by":"BGBl. Nr. 295/1985"} -->
+<!-- {"label":"§ 75","id":"NOR12109139","since":"1994-10-01","amended_by":"BGBl. Nr. 523/1994"} -->
 
 ABSCHNITT VIII
 Berufsoffiziere und zeitverpflichtete Soldaten
@@ -2110,7 +2110,7 @@ Gehalt und Dienstalterszulage
 § 75. (1) Für das Gehalt der Berufsoffiziere gelten die Bestimmungen des Abschnittes II mit der Maßgabe, daß die Verwendungsgruppe H 1 der Verwendungsgruppe A und die Verwendungsgruppe H 2 der Verwendungsgruppe B entspricht und daß für Berufsoffiziere der Verwendungsgruppe H 2 die Dienstklassen III bis VIII in Betracht kommen.
 (2) § 29 (mit Ausnahme der Z 2) und § 30a sind auf Berufsoffiziere sinngemäß anzuwenden.
 (3) Bei der Anwendung der Überstellungsbestimmungen gilt die für Berufsoffiziere der Verwendungsgruppe H 1 an Stelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossenes Hochschulstudium.
-(4) § 13 Abs. 1 ist auf Berufsoffiziere mit der Abweichung anzuwenden, daß im Anwendungsbereich des § 80 des Heeresdisziplinargesetzes 1985, BGBl. Nr. 294, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(4) § 13 Abs. 1 ist auf Berufsoffiziere mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 83 des Heeresdisziplinargesetzes 1994 (HDG 1994), BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12108265","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -2165,7 +2165,7 @@ eine Truppendienstzulage von 1 014 S.
 (3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12108268","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 78","id":"NOR12109140","since":"1994-10-01","amended_by":"BGBl. Nr. 523/1994"} -->
 
 UNTERABSCHNITT B
 Zeitverpflichtete Soldaten
@@ -2202,7 +2202,7 @@ und einschlägiger Verwendung Beamten des Krankenpflegefachdienstes und
   - b) der erfolgreich abgeschlossenen Sanitätsgrundausbildung oder einer weiteren erfolgreich abgeschlossenen Sanitätsausbildung im Bundesheer
 und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes
 entsprechen. § 30b Abs. 2 Z 3 lit. b ist nicht anzuwenden.
-(5) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden zeitverpflichteten Soldaten sinngemäß anzuwenden.
+(5) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1994 unterliegenden zeitverpflichteten Soldaten sinngemäß anzuwenden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12095056","since":"1964-08-01","amended_by":"BGBl. Nr. 153/1964"} -->
@@ -2628,7 +2628,7 @@ ABSCHNITT XI
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
 ## § 85d
-<!-- {"label":"§ 85d","id":"NOR12108277","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 85d","id":"NOR12100159","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
 
 § 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 2 291 S.
 (2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sowie der § 77 mit der Maßgabe anzuwenden, daß
