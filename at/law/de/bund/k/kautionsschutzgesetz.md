@@ -55,9 +55,9 @@ language_status: "official"
 - b) wenn es sich um Dienstverhältnisse zwischen Tabaktrafikanten oder Tabakverlegern und ihren Verschleiß- oder Verlagsgehilfen handelt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40255505","since":"1937-07-15"} -->
+<!-- {"label":"§ 7","id":"NOR12092707","since":"1948-04-01","amended_by":"BGBl. Nr. 50/1948"} -->
 
-§ 7. (1) Wer sich entgegen den Bestimmungen des § 1 eine Kaution bestellen läßt oder den Bestimmungen der §§ 2, 3, 5, 6 Absatz 1, zuwiderhandelt, begeht eine Verwaltungsübertretung und wird unbeschadet einer allfälligen strafgerichtlichen Verfolgung von der Bezirksverwaltungsbehörde mit Geld bis zu 2 000 S oder mit Arrest bis zu sechs Monaten bestraft. Diese Strafen können auch nebeneinander verhängt werden.
+§ 7. (1) Wer sich entgegen den Bestimmungen des § 1 eine Kaution bestellen läßt oder den Bestimmungen der §§ 2, 3, 5, 6 Absatz 1, zuwiderhandelt, begeht eine Verwaltungsübertretung und wird unbeschadet einer allfälligen strafgerichtlichen Verfolgung von der Bezirksverwaltungsbehörde mit Geld bis zu 4 000 S oder mit Arrest bis zu sechs Monaten bestraft. Diese Strafen können auch nebeneinander verhängt werden.
 (2) Der Versuch ist strafbar.
 
 ## § 8
