@@ -210,6 +210,12 @@ Mehrleistungszulagen
 § 18. (1) Dem Beamten, der eine in fachlicher Hinsicht zumindest gute Leistung erbringt, die - bezogen auf eine Zeiteinheit - in mengenmäßiger Hinsicht erheblich über der Normalleistung liegt, gebührt eine Mehrleistungszulage.
 (2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12100028","since":"1983-01-01","amended_by":"BGBl. Nr. 49/1983"} -->
+
+Belohnung
+§ 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gezahlt werden. Mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen können Belohnungen auch aus sonstigen besonderen Anlässen gezahlt werden.
+
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12096365","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
 
@@ -534,6 +540,19 @@ von 16 Jahren ............................ 18 Monatsbezüge,
 von 18 Jahren ............................ 20 Monatsbezüge.
 (4) Die Abfertigung eines Universitäts(Hochschul)assistenten, dessen Dienstverhältnis gemäß Abs. 1 geendet hat und der eine ihm angetragene Planstelle im Bundesdienst, für die volle Hochschulbildung vorgeschrieben ist, nicht angenommen hat, darf jedoch im Falle des Abs. 2 fünf Monatsbezüge und im Falle des Abs. 3 zwölf Monatsbezüge nicht übersteigen.
 (5) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 bis 4 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13a Abs. 2 bis 4 hereinzubringen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12100029","since":"1983-01-01","amended_by":"BGBl. Nr. 49/1983"} -->
+
+Vergütung für Mehrdienstleistung
+§ 61. (1) Wird durch dauernde Unterrichtserteilung sowie Einrechnung von Nebenleistungen nach § 9 BLVG und Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
+(2) Bei Lehrern, auf die das BLVG anzuwenden ist, sind der Bemessung der Vergütung die Werteinheiten zugrundezulegen, um die das Ausmaß der Lehrverpflichtung überschritten wird.
+(3) Bei Lehrern, auf die Abs. 2 nicht anzuwenden ist, sind für die Bemessung der Vergütung Mehrleistungswochenstunden nach dem für sie geltenden Höchstausmaß der Lehrverpflichtung mit den Werteinheiten zu berücksichtigen, die sich aus der Teilung der Zahl 21 durch die um 1 erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergeben.
+(4) Die Vergütung beträgt für jede volle Werteinheit im Monat 6,8 vH des Gehaltes des Lehrers; für die Berechnung dieser Vergütung sind Ergänzungszulagen, Teuerungszulagen, die Dienstalterszulage und die Dienstzulage nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 7, 9 bis 13, § 60 und § 85b dem Gehalt zuzurechnen.
+(5) Die Vergütung nach Abs. 1 gebührt auch den Lehrern, die zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, wenn der Grund oder unmittelbar aufeinanderfolgende Gründe der Verhinderung länger als drei aufeinanderfolgende Kalendertage besteht beziehungsweise bestehen. Die Vergütung gebührt in diesem Fall ab dem ersten Tag der Vertretung und beträgt für jede Unterrichtsstunde 25 vH der gemäß Abs. 1 bis 4 für den Monat gebührenden Vergütung.
+(6) Abs. 5 gilt für Lehrer, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die zur Vertretung eines vorübergehend an der Erfüllung seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, mit der Maßgabe, daß an die Stelle der mehr als dreitägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung zumindest vom Ende des Vormittagsunterrichtes bis zum Beginn des Nachtdienstes übernimmt.
+(7) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 ist für die Zeit einer nach Abs. 5 oder 6 zu vergütenden Vertretung einzustellen. Dies gilt nicht, soweit die Verhinderung in der Teilnahme an Schulveranstaltungen (§ 13 des Schulunterrichtsgesetzes, BGBl. Nr. 139/1974) oder in der von der Dienstbehörde genehmigten Teilnahme an Fortbildungs- oder Schulungsveranstaltungen begründet ist.
+(8) Die Vergütung nach Abs. 1 gebührt auch Lehrern, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die vorübergehend - aber nicht zu Vertretungszwecken - zu Mehrdienstleistungen herangezogen werden. Auf das Ausmaß der Vergütung ist Abs. 5 letzter Satz anzuwenden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12098085","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
