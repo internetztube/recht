@@ -13,19 +13,20 @@ language_status: "official"
 # Sparkassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12046994","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12057115","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Begriff
 § 1. (1) Sparkassen sind von Gemeinden oder von Sparkassenvereinen gegründete juristische Personen des privaten Rechts. Sie sind nach Maßgabe der ihnen vom Bundesminister für Finanzen erteilten Konzession Kreditinstitute nach dem Bankwesengesetz (BWG), BGBl. Nr. 532/1993 in der jeweils geltenden Fassung. Sparkassen sind Kaufleute im Sinne des Handelsgesetzbuchs und sind im Firmenbuch einzutragen.
 (2) Gemeinden, Sparkassenvereine sowie sonstige juristische und natürliche Personen sind grundsätzlich von einer Beteiligung am Vermögen oder Gewinn einer Sparkasse ausgeschlossen. Sie können am Gewinn oder Verlust nur über das Partizipationskapital (§ 23 Abs. 4 und 5 BWG) und Ergänzungskapital (§ 23 Abs. 7 BWG) und am Vermögen nur über das Partizipationskapital teilnehmen.
-(3) Sparkassen Aktiengesellschaften sind Kreditinstitute, die durch Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs einer Sparkasse in eine Aktiengesellschaft entstanden sind. Für sie gelten die §§ 23, 24 (einschließlich der Anlage zu § 24 - Prüfungsordnung für Sparkassen), 28 und 29 mit der Maßgabe, daß sich die den Sparkassenrat betreffenden Bestimmungen auf den Aufsichtsrat beziehen.
+(3) Sparkassen Aktiengesellschaften sind Kreditinstitute, die durch Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs einer Sparkasse in eine Aktiengesellschaft entstanden sind. Für sie gelten die §§ 2, 23, 24 (einschließlich der Anlage zu § 24 - Prüfungsordnung für Sparkassen), 28 und 29 mit der Maßgabe, daß sich die den Sparkassenrat betreffenden Bestimmungen auf den Aufsichtsrat beziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12046995","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
+<!-- {"label":"§ 2","id":"NOR12057116","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Gemeindesparkassen
-§ 2. (1) Gemeindesparkassen sind die von Gemeinden im eigenen Wirkungsbereich unter deren Haftung gegründeten Sparkassen. Die Gemeinde (Haftungsgemeinde) haftet für alle Verbindlichkeiten der Sparkasse als Ausfallsbürge im Falle der Zahlungsunfähigkeit gemäß § 1356 ABGB; mehrere Haftungsgemeinden einer Sparkasse haften zur ungeteilten Hand. Bei Zahlungsunfähigkeit einer Sparkassen Aktiengesellschaft haftet die Gemeinde (Haftungsgemeinde) der Sparkasse, die ihr Unternehmen oder ihren bankgeschäftlichen Teilbetrieb in diese Sparkassen Aktiengesellschaft eingebracht hat, in gleicher Weise.
+§ 2. (1) Gemeindesparkassen sind die von Gemeinden im eigenen Wirkungsbereich unter deren Haftung gegründeten Sparkassen. Die Gemeinde (Haftungsgemeinde) haftet für alle Verbindlichkeiten der Sparkasse als Ausfallsbürge im Falle der Zahlungsunfähigkeit gemäß § 1356 ABGB; mehrere Haftungsgemeinden einer Sparkasse haften zur ungeteilten Hand. Bei Zahlungsunfähigkeit einer Sparkassen Aktiengesellschaft (§ 1 Abs. 3) erstreckt sich die Haftung der Gemeinde (Haftungsgemeinde) im Wege über die Sparkasse, die ihr Unternehmen oder ihren bankgeschäftlichen Teilbetrieb in diese Sparkassen Aktiengesellschaft eingebracht hat, auch auf die Verbindlichkeiten der Sparkassen Aktiengesellschaft. Mit der Eintragung der Umwandlung der einbringenden Sparkasse in eine Privatstiftung gemäß § 27a haftet die Gemeinde gemäß Abs. 2a.
 (2) Die Haftungsgemeinde hat der Sparkasse ein für die Aufnahme des Geschäftsbetriebs ausreichendes Grundkapital unentgeltlich zur Verfügung zu stellen, das den voraussichtlichen Aufwand für die Gründung der Sparkasse und den Bedarf für den Geschäftsbetrieb der ersten drei Geschäftsjahre zu decken hat. Das Gründungskapital verbleibt der Sparkasse und ist nicht zurückzuzahlen.
+(2a) Wird die einbringende Sparkasse in eine Privatstiftung umgewandelt, beschränkt sich die Haftung der Gemeinde gemäß Abs. 1 auf jene Verbindlichkeiten, die bis zu dem auf die Eintragung der Umwandlung im Firmenbuch folgenden Bilanzstichtag entstanden sind, einschließlich von dem Grunde nach schon bestehenden vertraglichen Verpflichtungen aus Anwartschaften. Der Umfang der von der Haftung der Gemeinde(n) erfaßten Verbindlichkeiten ist von der Sparkassen Aktiengesellschaft jährlich zum Bilanzstichtag zu ermitteln. Verbindlichkeiten aus Teilschuldverschreibungen sind in Summe darzustellen. Bei Verbindlichkeiten, wo abweichende tatsächliche materielle Laufzeiten vorliegen, kann die zu erwartende Verweildauer herangezogen werden, wenn deren Berechnung nach anerkannten Regeln der Statistik erfolgt. Dabei ist zu berücksichtigen, daß Auszahlungen stets zu Lasten der zuerst einbezahlten Beträge zu erfolgen haben. Für Anwartschaften sind die erforderlichen Rückstellungen anzuführen. Die Plausibilität dieser Aufstellung, das in der Sparkassen Aktiengesellschaft und in der Privatstiftung zur Verfügung stehende Vermögen zur Abdeckung von Risiken sowie die sich daraus ergebende Wahrscheinlichkeit der Inanspruchnahme der Haftungsgemeinde(n) sind durch die Prüfungsstelle des Sparkassen-Prüfungsverbandes im Zuge der Prüfung des Jahresabschlusses zu prüfen. Das Ergebnis dieser Prüfung ist in einen gesonderten haftungsrechtlichen Prüfungsbericht aufzunehmen. Dieser ist dem Vorstand der Sparkassen Aktiengesellschaft gleichzeitig mit dem bankaufsichtlichen Prüfungsbericht zu übermitteln. Der Vorstand der Sparkassen Aktiengesellschaft hat den haftungsrechtlichen Prüfungsbericht längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres der (den) Haftungsgemeinde(n), dem Vorstand der Privatstiftung und dem Bundesminister für Finanzen vorzulegen.
 (3) Die Haftungsgemeinde trifft alle Maßnahmen nach diesem Bundesgesetz im eigenen Wirkungsbereich.
 
 ## § 3
@@ -62,11 +63,11 @@ Statuten
 (7) Die Abs. 3, 4 und 6 gelten sinngemäß auch für eine Änderung der Statuten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12046999","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12057117","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Bildung und Erneuerung
-§ 6. (1) Die Statuten haben die Höchstanzahl der Vereinsmitglieder festzusetzen; die Mindestanzahl beträgt dreißig Vereinsmitglieder. Sinkt ihre Zahl unter die Mindestanzahl, hat die nächste Vereinsversammlung (§ 10 Abs. 1) die erforderlichen Maßnahmen zur Aufnahme weiterer Mitglieder zu treffen.
-(2) Vereinsmitglieder dürfen nur eigenberechtigte natürliche Personen sein. Ausgeschlossen sind Arbeitnehmer der Sparkasse sowie Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vom Antritt eines Gewerbes ausgeschlossen sind.
+§ 6. (1) Die Statuten haben die Höchstanzahl der Vereinsmitglieder festzusetzen; die Mindestanzahl beträgt dreißig Vereinsmitglieder; die Summe der Vereinsmitglieder, die zugleich Arbeitnehmer der Sparkasse, der Sparkassen Aktiengesellschaft oder der Privatstiftung gemäß § 27a sind, darf ein Drittel der Anzahl der Vereinsmitglieder nicht überschreiten. Sinkt die Anzahl der Vereinsmitglieder unter die Mindestanzahl, hat die nächste Vereinsversammlung (§ 10 Abs. 1) die erforderlichen Maßnahmen zur Aufnahme weiterer Mitglieder zu treffen.
+(2) Vereinsmitglieder dürfen nur eigenberechtigte natürliche Personen sein. Ausgeschlossen sind Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, von der Ausübung eines Gewerbes ausgeschlossen sind.
 (3) Die Mitgliedschaft erlischt bei Wegfall einer dieser Voraussetzungen, ferner durch Tod, Austritt oder Ausschluß.
 
 ## § 7
@@ -84,7 +85,7 @@ Bildung und Erneuerung
 (3) Der Vereinsvorsteher und seine Stellvertreter, die den Vereinsvorsteher im Fall dessen Verhinderung in festzusetzender Reihenfolge vertreten, sind von der Vereinsversammlung aus ihrer Mitte für sechs Jahre zu wählen; die Wiederwahl ist zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12047002","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 9","id":"NOR12057118","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Aufgaben der Vereinsversammlung
 § 9. (1) Die Vereinsversammlung hat die dem Landeshauptmann angezeigten Statuten unverändert festzustellen und die Gründung der Sparkasse zu beschließen. In der ersten Sitzung der Vereinsversammlung sind der Vereinsvorsteher und seine Stellvertreter zu wählen. Der Vereinsvorsteher hat als Zustellungsbevollmächtigter alle für die Gründung der Sparkasse erforderlichen Maßnahmen zu veranlassen.
@@ -95,18 +96,20 @@ Aufgaben der Vereinsversammlung
 - 4. die Erstellung der Satzung der Sparkasse;
 - 5. die Entgegennahme des Berichts über den vom Sparkassenrat festgestellten Jahresabschluß, des gebilligten Lageberichts der Sparkasse sowie des Berichts über die Bildung von Rücklagen gemäß § 22 Abs. 2;
 - 6. die Zustimmung zu einem Beschluß des Sparkassenrats über die Verschmelzung oder Auflösung der Sparkasse;
-- 7. die Zustimmung zu einem Beschluß des Vorstands und des Sparkassenrats über die Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs gemäß § 92 BWG in eine Sparkasse Aktiengesellschaft;
-- 8. die Beschlußfassung über die Auflösung des Vereins.
+- 7. die Zustimmung zu einem Beschluß des Vorstandes und des Sparkassenrates über die Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs gemäß § 92 BWG in eine Sparkassen Aktiengesellschaft oder über die formwechselnde Umwandlung einer Sparkasse, die zuvor ihr Unternehmen oder ihren bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht hat, in eine Privatstiftung;
+- 8. die Beschlußfassung über die Auflösung des Vereins;
+- 9. die Zustimmung zu einem Beschluß des Vorstandes und des Aufsichtsrates über den Ausschluß von Begünstigten und die Ergänzung um weitere Begünstigte gemäß § 27a Abs. 4 Z 3 sowie zu Beschlüssen gemäß § 27a Abs. 4 Z 4 und § 27c Abs. 4;
+- 10. die Zustimmung zur Auflösung einer Privatstiftung, die durch Umwandlung einer gemäß § 3 gegründeten Sparkasse (Vereinssparkasse) entstanden ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12047003","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
+<!-- {"label":"§ 10","id":"NOR12057119","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Abhalten der Vereinsversammlung
 § 10. (1) Die ordentliche Vereinsversammlung ist einmal jährlich abzuhalten; außerordentliche Sitzungen sind einzuberufen, wenn dies unter Angabe von Gründen der Landeshauptmann, der Sparkassenrat, der Vorstand der Sparkasse oder mindestens ein Fünftel der Vereinsmitglieder schriftlich verlangen.
 (2) Die Vereinsversammlung ist bei der konstituierenden Sitzung vom Vorsitzenden, der von den Gründungsmitgliedern aus ihrer Mitte zu wählen ist, sonst vom Vereinsvorsteher (Stellvertreter) mindestens zwei Wochen vor dem angegebenen Tag unter Angabe des Orts, der Zeit, des Zwecks und der Tagesordnung schriftlich einzuberufen; etwa vorliegende Wahlvorschläge sind bekanntzugeben. Wird auf Verlangen nicht binnen vier Wochen eine außerordentliche Sitzung abgehalten, so können die Antragsteller diese selbst einberufen.
 (3) Der Vereinsvorsteher oder einer seiner Stellvertreter führt den Vorsitz in der Vereinsversammlung; ist keiner von diesen anwesend, dann hat die Vereinsversammlung für diese Sitzung mit einfacher Mehrheit der abgegebenen Stimmen einen Vorsitzenden zu wählen.
 (4) Die Vereinsversammlung ist beschlußfähig, wenn alle Mitglieder ordnungsgemäß geladen und zumindest die Hälfte der Mitglieder anwesend ist. Trifft die zweite Voraussetzung zum festgesetzten Beginn einer Versammlung nicht zu, ist die Vereinsversammlung eine halbe Stunde nach diesem Zeitpunkt ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlußfähig, sofern darauf in der Einladung hingewiesen worden ist.
-(5) Zu einem gültigen Beschluß ist die einfache Mehrheit der abgegebenen Stimmen erforderlich; Stimmenthaltung gilt nicht als Stimmabgabe. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Zu einem gültigen Beschluß gemäß § 9 Abs. 2 Z 1, 4, 6, 7 und 8 ist die Zweidrittelmehrheit der abgegebenen Stimmen erforderlich.
+(5) Zu einem gültigen Beschluß ist die einfache Mehrheit der abgegebenen Stimmen erforderlich; Stimmenthaltung gilt nicht als Stimmabgabe. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Zu einem gültigen Beschluß gemäß § 9 Abs. 2 Z 1, 4, 6, 7, 8, 9 und 10 ist die Zweidrittelmehrheit der abgegebenen Stimmen erforderlich.
 (6) Über die Vereinsversammlung ist eine Niederschrift aufzunehmen und vom Vorsitzenden zu unterzeichnen. Sie hat insbesondere alle Teilnehmer und das Ergebnis der Abstimmungen zu enthalten.
 
 ## § 11
@@ -116,15 +119,15 @@ Abhalten der Vereinsversammlung
 § 11. (1) Für alle Streitigkeiten aus dem Vereinsverhältnis ist ein Schiedsgericht, bestehend aus zwei Schiedsrichtern und einem Obmann, zuständig. Die Bestellung und die Geschäftsordnung des Schiedsgerichts sind in den Statuten festzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12047005","since":"1979-03-01"} -->
+<!-- {"label":"§ 12","id":"NOR12057120","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Auflösung des Vereins
-§ 12. (1) Die Vereinsversammlung kann die Auflösung des Vereins nur beschließen, wenn sie vorher der Auflösung oder Verschmelzung der Sparkasse zugestimmt hat, diese vom Bundesminister für Finanzen genehmigt und die Abwicklung oder Verschmelzung durchgeführt worden ist.
-(2) Der Landeshauptmann kann den Verein auflösen, wenn trotz vorheriger schriftlicher Mahnung die Vereinsversammlung ihre gesetzlichen Aufgaben nicht erfüllt, der Verein seinen statutengemäßen Wirkungskreis überschreitet oder sonst die Voraussetzungen seines rechtlichen Bestands innerhalb einer vom Landeshauptmann gesetzten angemessenen Frist nicht wiederherstellt. Der Landeshauptmann hat einen Abwickler zu bestellen. Die rechtskräftige Auflösung des Vereins bewirkt die Auflösung der Sparkasse, wenn nicht innerhalb von zwölf Monaten ein Sparkassenverein zum Zweck der Fortführung der Sparkasse neu gebildet wird.
+§ 12. (1) Die Vereinsversammlung kann die Auflösung des Vereins nur beschließen, wenn sie vorher der Auflösung oder Verschmelzung der Sparkasse zugestimmt hat, diese vom Bundesminister für Finanzen genehmigt und die Abwicklung oder Verschmelzung durchgeführt worden ist. Wurde die Sparkasse gemäß § 27a Abs. 1 in eine Privatstiftung umgewandelt, kann ein Beschluß über die Auflösung des Vereins erst nach erfolgter Auflösung der Privatstiftung erfolgen.
+(2) Der Landeshauptmann kann den Verein auflösen, wenn trotz vorheriger schriftlicher Mahnung die Vereinsversammlung ihre gesetzlichen Aufgaben nicht erfüllt, der Verein seinen statutengemäßen Wirkungskreis überschreitet oder sonst die Voraussetzungen seines rechtlichen Bestands innerhalb einer vom Landeshauptmann gesetzten angemessenen Frist nicht wiederherstellt. Der Landeshauptmann hat einen Abwickler zu bestellen. Die rechtskräftige Auflösung des Vereins bewirkt die Auflösung der Sparkasse; wurde die Sparkasse gemäß § 27a Abs. 1 in eine Privatstiftung umgewandelt, bewirkt die rechtskräftige Auflösung des Vereins die Auflösung der Privatstiftung. Dies gilt nicht, wenn innerhalb von zwölf Monaten ein Sparkassenverein zum Zweck der Fortführung der Sparkasse oder der Privatstiftung neu gebildet wird.
 (3) Der Landeshauptmann hat die Auflösung des Vereins im Amtsblatt zur Wiener Zeitung bekanntzumachen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12047006","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 13","id":"NOR12057121","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Satzung der Sparkasse
 § 13. (1) Jede Sparkasse muß eine Satzung haben, die bei einer neugegründeten Gemeindesparkasse von der Haftungsgemeinde (§ 2 Abs. 1), bei einer Vereinssparkasse vom Sparkassenverein (§ 3 Abs. 1) zu erstellen ist.
@@ -138,7 +141,8 @@ Satzung der Sparkasse
 - 7. die Zahl der Mitglieder und der stellvertretenden Mitglieder des Vorstands;
 - 8. die Form der Bekanntmachungen der Sparkasse.
 (3) Die Satzung kann für einzelne Arten von Bankgeschäften, insbesondere für Kreditgeschäfte, Höchstgrenzen (Einzelobligo- und Kontingentgrenzen), Laufzeiten und Sicherheiten näher bestimmen und festlegen, welche Kreditgeschäfte der Zustimmung des Sparkassenrats bedürfen.
-(4) Die Satzung und jede Änderung bedürfen der Bewilligung des Bundesministers für Finanzen. Diese ist zu erteilen, sofern die Satzung oder deren Änderung diesem Bundesgesetz sowie anderen bundesgesetzlichen Vorschriften, insbesondere dem Bankwesengesetz nicht widersprechen. Der Anmeldung zur Eintragung in das Firmenbuch ist die Bewilligung der Satzung anzuschließen. Vor der Eintragung in das Firmenbuch besteht die Sparkasse nicht. Wird vorher im Namen der Sparkasse gehandelt, so haften die Handelnden persönlich als Gesamtschuldner.
+(4) Jede Satzungsänderung ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen.
+(5) Vor der Eintragung in das Firmenbuch besteht die Sparkasse nicht. Wird vorher im Namen der Sparkasse gehandelt, so haften die Handelnden persönlich als Gesamtschuldner.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12047007","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -149,14 +153,14 @@ Satzung der Sparkasse
 (3) Der Sparkassenrat und seine Ausschüsse dürfen höchstens zu einem Drittel aus Mitgliedern der Gemeindevertretung der Haftungsgemeinde(n) oder der Gemeinde am Sitz der Sparkasse bestehen; auf dieses Drittel sind vom Betriebsrat entsendete Mitglieder, die zugleich Mitglieder der Gemeindevertretung sind, nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12047008","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 15","id":"NOR12057122","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
-Persönliche Voraussetzungen für Organmitglieder
+**Persönliche Voraussetzungen für Organmitglieder**
 § 15. (1) Einem Organ einer Sparkasse dürfen nur eigenberechtigte natürliche Personen angehören.
 (2) Für Vorstandsmitglieder von Sparkassen gelten die Bestimmungen des § 5 Abs. 1 BWG.
 (3) Von der Mitgliedschaft im Sparkassenrat sind ausgeschlossen:
 - 1. Arbeitnehmer der Sparkasse, ausgenommen die vom Zentralbetriebsrat (Betriebsrat) entsendeten Mitglieder des Sparkassenrats;
-- 2. Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1973 von der Ausübung eines Gewerbes ausgeschlossen sind.
+- 2. Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1994 von der Ausübung eines Gewerbes ausgeschlossen sind.
 (4) Die Satzung kann weitere Ausschließungsgründe vorsehen.
 
 ## § 16
@@ -229,32 +233,45 @@ Geltendmachung der Haftung
 - 1. des Sparkassenrats und
 - 2. des Vorstands, wenn dies der Sparkassenrat unterläßt, geltend machen; der Landeshauptmann kann sich dabei von der Finanzprokuratur vertreten lassen. Die Rechte des Masseverwalters zur Geltendmachung von Ersatzansprüchen der Gläubiger gegen Organe der Sparkasse bleiben unberührt.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12057123","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
+
+Sektorverbund
+§ 21. (1) Werden durch den Übergang von bestehenden Aktien oder Stimmrechten aus Aktien an Sparkassen Aktiengesellschaften die Anteile der Stimmrechte oder des Kapitals an einer Sparkassen Aktiengesellschaft so verringert, daß eine oder mehrere Sparkassen, Sparkassen Aktiengesellschaften oder Privatstiftungen nach Übergang der Aktien zusammen weniger als 51 vH der Stimmrechte oder des Kapitals hält (halten) oder ist dieser Anteil bereits unterschritten, ist hinsichtlich dieser Aktien, mit denen der Anteil von 51 vH unterschritten würde, oder wenn dieser bereits unter 51 vH liegt, das Verfahren gemäß Abs. 2 bis 6 einzuhalten; dies jedoch nur für den Fall, daß die Aktien oder Stimmrechte daraus an nicht dem Sektorverbund des Sparkassensektors angehörige juristische oder natürliche Personen übergehen sollen. Das Verfahren gemäß Abs. 2 bis 6 gilt unter den angeführten Grundsätzen auch für mittelbar gehaltene Aktien oder Stimmrechte und auch dann, wenn die Beteiligungen, die die mittelbaren Anteilsrechte vermitteln, übergehen sollen.
+(2) Beabsichtigt eine Sparkasse, Sparkassen Aktiengesellschaft oder Privatstiftung, Aktien an einer Sparkassen Aktiengesellschaft bei Vorliegen der in Abs. 1 genannten Voraussetzungen zu übertragen, zu tauschen oder durch andere Anteilsrechte an Rechtsträgern, die nicht dem Sektorverbund angehören, zu ersetzen oder erfolgen Maßnahmen, die einen Übergang der Aktien oder Stimmrechte zur Folge haben, so sind diese vor Übergang oder Untergang im Sparkassensektor zum Aufgriff anzubieten.
+(3) Das Anbot zum Aufgriff ist an das Zentralinstitut zu richten. Die vertragliche Grundlage, nach der der Übergang, Tausch oder Ersatz der Rechte erfolgt, ist nachzuweisen und die Konditionen und Entgelte dafür anzugeben. Das Zentralinstitut kann das Anbot auch vermittelnd an Institute des Sparkassensektors weiterleiten, deren Bilanzsumme größer ist als die des Institutes, von dem die Aktien oder Stimmrechte übergehen sollen. Als Basis gilt die Bilanzsumme des letzten festgestellten Jahresabschlusses. Ist kein Institut mit einer größeren Bilanzsumme Sektormitglied, so ist das Anbot an das Sektorinstitut mit der Bilanzsumme zu leiten, die der Bilanzsumme des Anbieters am nächsten kommt. Das Zentralinstitut oder die Sparkasse, aus der das Zentralinstitut hervorgegangen ist, oder eine aus dieser Sparkasse gewandelte Privatstiftung haben das Anbot an das Sektormitglied mit der größten Bilanzsumme zu legen.
+(4) Das Zentralinstitut hat das Anbot an den im Anbot bezeichneten Empfänger aus dem Kreis der Aufgriffsberechtigten weiterzuleiten, wenn ein solcher bezeichnet wird und dargelegt wird, daß durch einen Aufgriff Kooperationen auf regionaler Ebene gestärkt werden und eine Zusammenarbeit aus regionalen Gesichtspunkten gewünscht ist. Das durch ein derartiges Anbot begründete Aufgriffsrecht geht den anderen in Abs. 3 festgelegten Aufgriffsrechten vor.
+(5) Soweit hinsichtlich des sich aus dem Anbot ergebenden Aufgriffsrechtes nicht innerhalb von drei Monaten ab Einlangen sämtlicher Unterlagen beim Zentralinstitut erklärt wird, daß das Aufgriffsrecht ausgeübt wird, kann der Anbieter hinsichtlich der Anteilsrechte gemäß der vorgelegten vertraglichen Grundlage den Übergang vornehmen. Verzichtserklärungen ersetzen den Fristablauf.
+(6) Für die Durchführung des Aufgriffes gilt der in der vorgelegten vertraglichen Grundlage festgelegte Preis. Gegenleistungen, die nicht in Geld bestehen, sind mit dem Verkehrswert abzugelten.
+
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12047015","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 22","id":"NOR12057124","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Jahresergebnis
 § 22. (1) Die Sparkasse hat für jedes abgelaufene Geschäftsjahr einen Jahresabschluß (Bilanz, Gewinn- und Verlustrechnung sowie Anhang) und Lagebericht zu erstellen. Der sich nach Bildung der Haftrücklage (§ 23 Abs. 6 BWG) ergebende Gewinn zuzüglich eines Gewinnvortrags, abzüglich eines Verlustvortrags, ist nach Zuweisung der Gewinnanteile für Partizipationskapital (§ 23 Abs. 4 und 5 BWG) und Ergänzungskapital (§ 23 Abs. 7 BWG) der Sicherheitsrücklage, den nach den einkommensteuerlichen Bestimmungen zulässigen Rücklagen sowie den Rücklagen für besondere betriebliche Verwendungszwecke der Sparkasse (Sonderrücklagen) zuzuführen oder ist auf neue Rechnung vorzutragen. Das Gründungskapital der Sparkasse und die gebundene Rücklage im Sinne des § 130 Aktiengesetz 1965 sind der Sicherheitsrücklage gleichgestellt.
-(2) Neben den Rücklagen gemäß Abs. 1 kann auch eine Rücklage für Zwecke der Allgemeinheit (Widmungsrücklage) gebildet werden. Die der Widmungsrücklage zugeführten Beträge dürfen, wenn die Eigenmittel der Sparkasse dem Mindesterfordernis des § 22 Abs. 1 BWG entspricht, 5 vom Hundert des Gewinns nicht übersteigen. Dieser Hundertsatz erhöht sich um das Doppelte der Prozentpunkte, um die die Eigenmittel über der Grenze des § 22 Abs. 1 BWG liegt; er darf 30 vom Hundert des Gewinns nicht übersteigen.
+(2) Neben den Rücklagen gemäß Abs. 1 kann auch eine Rücklage für Zwecke der Allgemeinheit (Widmungsrücklage) gebildet werden. Der Widmungsrücklage darf höchstens jener prozentmäßige Anteil des Gewinns zugeführt werden, um den die vorhandenen anrechenbaren Eigenmittel die gemäß § 22 Abs. 1 BWG erforderlichen Eigenmittel übersteigen; dieser Betrag darf 30 vH des Gewinns nicht übersteigen.
 (3) Für Sparkassen, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, bilden die Eigenmittel der Sparkassen Aktiengesellschaft und der Gewinn dieser Sparkassen die Grundlage für die Berechnung der Widmungsrücklage.
 (4) Die Beschlüsse über die Verwendung der Widmungsrücklage bedürfen der Bewilligung des Landeshauptmanns.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12047016","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 23","id":"NOR12057125","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
-Rechnungslegung
+**Rechnungslegung**
 § 23. (1) Das Geschäftsjahr der Sparkasse ist das Kalenderjahr.
-(2) Der Vorstand hat für jedes Geschäftsjahr bis zum 31. März des Folgejahres den Jahresabschluß (Konzernabschluß) unter Verwendung eines Formblatts (Anlagen zu § 43 BWG) aufzustellen und den Lagebericht (Konzernlagebericht) zu verfassen.
+(2) § 43 Abs. 2 BWG ist auch auf Sparkassen anzuwenden, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben.
 (3) Der Vorstand hat den Jahresabschluß (Konzernabschluß) samt Lagebericht (Konzernlagebericht) unverzüglich der Prüfungsstelle (§ 24 Abs. 1) zuzuleiten. Nach der Prüfung durch die Prüfungsstelle sind der Jahresabschluß (Konzernabschluß), der Lagebericht (Konzernlagebericht) und ein Vorschlag für die Gewinnverwendung dem Sparkassenrat vorzulegen; im übrigen gelten die Bestimmungen des BWG über die Rechnungslegung.
-(4) (Anm.: Aufgehoben durch Art. I Z 26, BGBl. Nr. 326/1986.)
+(Anm.: Abs. 4 aufgehoben durch Art. I Z 26, BGBl. Nr. 326/1986.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12047017","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 24","id":"NOR12057126","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Sparkassen-Prüfungsverband
 § 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit dem Sitz in Wien. Dem Prüfungsverband gehören alle Sparkassen und Sparkassen Aktiengesellschaften als seine ausschließlichen Mitglieder an; er hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 - Prüfungsordnung) zur Vornahme der gesetzlichen Prüfungen nach Abs. 2 und jener Prüfungen zu unterhalten, deren Durchführung ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen oder ermöglicht ist. Die Prüfungsstelle hat darüber hinaus in Verbindung mit der Einlagensicherung gemäß § 93 BWG Aufgaben im Rahmen eines Früherkennungssystems der Sparkassen wahrzunehmen.
 (2) Prüfungen im Sinne dieses Bundesgesetzes sind:
 - 1. die Prüfung des Jahresabschlusses;
-- 2. Sonderprüfungen.
+- 2. Sonderprüfungen;
+- 3. Prüfungen gemäß § 2 Abs. 2a;
+- 4. Prüfungen gemäß § 27a Abs. 4 Z 7.
 (3) Die Mitglieder haben den gesamten Aufwand des Prüfungsverbands durch ausreichende Beiträge sowie durch Wert- und Zeitgebühren zu decken.
 (4) Die Höhe der Beiträge bestimmt sich nach der Bilanzsumme des einzelnen Mitglieds zum 31. Dezember des letzten Jahrs, für das sämtliche geprüften Bilanzen der Mitglieder vorliegen.
 (5) Die einheitlich für alle Mitglieder verrechneten Gebühren dürfen die jeweils geltende Zeitgebühr pro Tag und Arbeitskraft sowie die Wertgebühr nach dem Honorartarif der Wirtschaftstreuhänder im Sinne des Wirtschaftstreuhänder-Kammergesetzes, BGBl. Nr. 20/1948, nicht überschreiten.
@@ -307,6 +324,48 @@ Abwicklung
 (7) Das nach Erfüllung oder Sicherstellung aller der Sparkasse bekannten Verbindlichkeiten verbleibende Vermögen geht bei Gemeindesparkassen in das Eigentum der Haftungsgemeinde(n), bei Vereinssparkassen in das Eigentum der Sitzgemeinde über und ist für Zwecke der Allgemeinheit zu verwenden.
 (8) Nach Beendigung der Abwicklung haben die Abwickler dem Sparkassenrat Schlußrechnung zu legen und ihre Entlastung zu beantragen. Nach ihrer Entlastung haben sie dem Landeshauptmann einen Schlußbericht zu erstatten und nach dessen Genehmigung die Löschung der Sparkasse im Firmenbuch zu veranlassen. Der Landeshauptmann hat den Schluß der Abwicklung nach Löschung der Sparkasse im Firmenbuch dem Bundesminister für Finanzen bekanntzugeben.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12057127","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
+
+**Formwechselnde Umwandlung in eine Privatstiftung**
+§ 27a. (1) Sparkassen, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, können durch Beschluß des Vorstandes der Sparkasse nach den folgenden Bestimmungen in eine Privatstiftung gemäß Privatstiftungsgesetz - PSG, BGBl. Nr. 694/1993 in der jeweils geltenden Fassung, umgewandelt werden (formwechselnde Umwandlung). Für solche Privatstiftungen gelten § 21, die §§ 27a bis 27c und § 41 weiter.
+(2) Die formwechselnde Umwandlung gemäß Abs. 1 bedarf der Zustimmung des Sparkassenrates, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt.
+(3) Der Vorstand hat die Stiftungserklärung zu errichten; diese ist dem Bundesminister für Finanzen unverzüglich anzuzeigen.
+(4) Für die Privatstiftung gilt:
+- 1. Als Stifter gilt die Sparkasse; sie kann sich das Recht auf Änderung der Stiftungserklärung, auf Errichtung einer Stiftungszusatzurkunde und auf Widerruf der Privatstiftung sowie sonstige Gestaltungsrechte nicht vorbehalten; bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 3 gegründeten Sparkasse entstanden ist, nimmt die Vereinsversammlung die Rechte des Stifters gemäß PSG wahr, soweit dieses Bundesgesetz nicht andere Regelungen vorsieht;
+- 2. die Privatstiftung ist auf unbestimmte Zeit zu errichten;
+- 3. die Stiftungserklärung hat einen oder mehrere Begünstigte namentlich oder einen Kreis von Begünstigten anzuführen, deren Aufgabenbereich ausschließlich die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben darf; für die Begriffsbestimmung der genannten Zwecke sind die §§ 34 bis 40 der Bundesabgabenordnung, BGBl. Nr. 164/1961 in der jeweils geltenden Fassung, mit der Maßgabe heranzuziehen, daß gemeinnützige Wohnbaugesellschaften nicht dem Kreis der Begünstigten angehören dürfen; der Vorstand hat Begünstigte, die nicht mehr die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke zum Gegenstand haben, auszuschließen; weiters kann die Stiftungserklärung Gebietskörperschaften als Begünstigte vorsehen, wobei Verfügungen der Gebietskörperschaften über Zuwendungen der Privatstiftung den vorgenannten Zwecken zu entsprechen haben; der Vorstand kann die Stiftungserklärung um weitere Begünstigte ergänzen, deren Aufgabenbereich jedenfalls den genannten Zwecken zu entsprechen hat; der Beschluß des Vorstandes über den Ausschluß von Begünstigten oder die Ergänzung um weitere Begünstigte bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
+- 4. das sich aus der Schlußbilanz (Abs. 6) ergebende Vermögen der Sparkasse bleibt der Privatstiftung auf Dauer gewidmet und ist zu erhalten; Begünstigungen dürfen nur aus Erträgen der Privatstiftung zugewendet werden; ist in der Stiftungserklärung der Begünstigte nicht namentlich angeführt, hat der Vorstand der Privatstiftung den oder die Begünstigten im Sinne der Z 3 festzulegen; der Beschluß des Vorstandes bedarf bei Bestehen eines Aufsichtsrates (Abs. 5) dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt;
+- 5. der Letztbegünstigte hat dem Personenkreis der Z 3 zu entsprechen;
+- 6. die Privatstiftung kann in ihrem Namen (§ 2 PSG) auch die Bezeichnung „Sparkasse“ oder eine Bezeichnung, in der das Wort „Sparkasse“ enthalten ist, führen;
+- 7. Gründungsprüfer (§ 11 PSG) und Stiftungsprüfer (§ 20 PSG) ist die Prüfungsstelle des Sparkassen-Prüfungsverbandes, wobei es keiner gesonderten Bestellung bedarf; die Prüfungsstelle des Sparkassen-Prüfungsverbandes kann auch als Sonderprüfer (§ 31 PSG) bestellt werden; sie kann sich bei der Durchführung dieser Prüfungen auf Antrag der Privatstiftung der Mitwirkung eines Stiftungsprüfers im Sinne des § 20 PSG bedienen.
+(5) Für den Vorstand und den Aufsichtsrat einer Privatstiftung gelten:
+- 1. Die bisherigen Mitglieder des Vorstandes der Sparkasse und die bisherigen Mitglieder des Sparkassenrates werden zu Mitgliedern des ersten Vorstandes der Privatstiftung, wobei bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 2 gegründeten Sparkasse entstanden ist, die Anzahl der Vorstandsmitglieder, die dem Vorstand einer Sparkassen Aktiengesellschaft angehören, ein Drittel der Gesamtzahl der Mitglieder des Vorstandes der Privatstiftung nicht überschreiten darf; können demnach nicht alle Mitglieder des Vorstandes der Sparkasse dem Vorstand der Privatstiftung angehören, ist in der Stiftungserklärung festzulegen, welche bisherigen Mitglieder des Vorstandes der Sparkasse zu Mitgliedern des Vorstandes der Privatstiftung werden; ist gemäß Z 3 oder gemäß § 22 PSG ein Aufsichtsrat zu bestellen, werden die bisherigen Mitglieder des Sparkassenrates nicht zu Mitgliedern des ersten Vorstandes sondern zu Mitgliedern des ersten Aufsichtsrates der Privatstiftung;
+- 2. die Bestellung nachfolgender oder zusätzlicher Mitglieder des Vorstandes der Privatstiftung ist bei Bestehen eines Aufsichtsrates von diesem, sonst von den verbleibenden Mitgliedern des Vorstandes der Privatstiftung vorzunehmen; ein gültiger Beschluß des Aufsichtsrates kommt nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande; die Anzahl der Vorstandsmitglieder, die dem Vorstand einer Sparkassen Aktiengesellschaft angehören, darf bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 2 gegründeten Sparkasse entstanden ist, ein Drittel der Gesamtzahl der Mitglieder des Vorstandes der Privatstiftung nicht überschreiten;
+- 3. bei einer Privatstiftung, die durch formwechselnde Umwandlung einer nach § 3 gegründeten Sparkasse entstanden ist, ist ein Aufsichtsrat zu bestellen; die Mitglieder des Aufsichtsrates werden mit Ausnahme des ersten Aufsichtsrates von der Vereinsversammlung gewählt.
+(6) Der Vorstand hat eine Schlußbilanz aufzustellen, die den §§ 189 bis 216 HGB entspricht. § 220 Abs. 3 AktG gilt sinngemäß. Der Vorstand hat die Schlußbilanz dem Bundesminister für Finanzen und dem zuständigen Landeshauptmann unverzüglich vorzulegen.
+(7) Mit der Anmeldung zur Eintragung der Privatstiftung in das Firmenbuch (§ 12 PSG) hat der Vorstand der Sparkasse die Schlußbilanz und einen Prüfungsbericht im Sinne des § 11 PSG vorzulegen.
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR12057128","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
+
+Wirkung der Eintragung der Umwandlung im Firmenbuch
+§ 27b. (1) Mit der Eintragung im Firmenbuch besteht die Sparkasse als Privatstiftung weiter; § 92 Abs. 9 BWG ist für die Privatstiftung anzuwenden.
+(2) Sparkassenvereine bleiben nach der Umwandlung einer Vereinssparkasse bestehen.
+(3) Die Privatstiftung verbleibt im Sektorverbund nach § 92 Abs. 7
+BWG.
+(4) Das Gericht (§ 40 PSG) hat den Beschluß über die Eintragung der Privatstiftung dem Bundesminister für Finanzen und dem für die umwandelnde Sparkasse zuständigen Landeshauptmann zuzustellen.
+
+## § 27c
+<!-- {"label":"§ 27c","id":"NOR12057129","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
+
+Verschmelzung
+§ 27c. (1) Privatstiftungen gemäß § 27a können unter Ausschluß der Abwicklung durch Aufnahme verschmolzen werden.
+(2) Ist die übernehmende Privatstiftung durch formwechselnde Umwandlung einer gemäß § 3 gegründeten Sparkasse und die übertragende Privatstiftung durch formwechselnde Umwandlung einer gemäß § 2 gegründeten Sparkasse entstanden, so verjähren Ansprüche der auf Grund des § 2 Abs. 2a bestehenden Haftung der Gemeinde(n) in fünf Jahren nach dem Rechtsübergang (Abs. 5).
+(3) Der Verschmelzungsvertrag ist schriftlich abzufassen.
+(4) Der Beschluß des Vorstandes über die Verschmelzung bedarf bei Bestehen eines Aufsichtsrates dessen Zustimmung, wobei ein gültiger Beschluß nur bei Anwesenheit von mindestens zwei Dritteln der Mitglieder und einer Zweidrittelmehrheit der abgegebenen Stimmen zustande kommt. Die Begünstigten der übertragenden Privatstiftung werden zu Begünstigten der übernehmenden Privatstiftung.
+(5) Der Vorstand jeder Privatstiftung hat die Verschmelzung zur Eintragung in das Firmenbuch des Sitzes seiner Privatstiftung anzumelden. Mit der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Privatstiftung geht das Vermögen der übertragenden Privatstiftung einschließlich der Schulden auf die übernehmende Privatstiftung über und erlischt die übertragende Privatstiftung. Für den Gläubigerschutz ist § 226 des Aktiengesetzes 1965 in der jeweils geltenden Fassung sinngemäß anzuwenden.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12047021","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
@@ -349,11 +408,11 @@ Prüfungsverband
 (6) Wird der Prüfungsverband nicht rechtzeitig errichtet, hat der Bundesminister für Finanzen unverzüglich einen Regierungskommissär zu bestellen, der die Aufgaben nach § 24 Abs. 7 zu erfüllen hat.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12047032","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 39","id":"NOR12057130","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Kreditvereine
 § 39. (1) Die bei Inkrafttreten dieses Bundesgesetzes bei Sparkassen gemäß § 19 lit. f des Sparkassenregulativs vom 26. September 1844, PGS Nr. 123, eingerichteten Anstalten (Kreditvereine) bleiben bestehen.
-(2) Jede Änderung der Satzung bedarf der Bewilligung des Bundesministers für Finanzen.
+(2) Jede Änderung der Satzung ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen.
 (3) Bei der Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs einer Sparkasse gemäß § 92 BWG ist auch der gesamte Geschäftsbetrieb eines bei dieser Sparkasse bestehenden Kreditvereins in die Sparkassen Aktiengesellschaft einzubringen und bleibt bei dieser bestehen.
 
 ## § 40
@@ -362,20 +421,31 @@ Kreditvereine
 **Weitergeltung von Rechtsvorschriften**
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR12057131","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
+
+Übergangs- und Außerkrafttretensbestimmungen zu § 21
+§ 41. (1) Zum 30. Juni 1997 auf Anteilsrechte bereits bestehende Vorkaufsrechte werden durch die Bestimmungen des § 21 nicht berührt.
+§ 21 ist erst anzuwenden, wenn diese Vorkaufsrechte nicht ausgeübt werden.
+(2) Abs. 1 und § 21 idF des Bundesgesetzes BGBl. I Nr. 184/1998 treten mit 31. Dezember 2005 außer Kraft.
+
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12047035","since":"1995-01-06","amended_by":"BGBl. Nr. 22/1995"} -->
+<!-- {"label":"§ 42","id":"NOR12057132","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Inkrafttreten
 § 42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
 (2) Die nachstehend angeführten Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 treten mit dem 1. Jänner 1994 in Kraft:
 § 1 Abs. 1 und 3, § 6 Abs. 2, § 9 Abs. 2 Z 7, § 14 Abs. 2, § 15, § 20, § 21, § 22 Abs. 1 und 3, § 23 Abs. 2 und 3, § 24 Abs. 1, 2 und 7, § 28 Abs. 2, § 29 Abs. 1, 2, 4 und 5, § 30, §§ 32 bis 37, § 39 Abs. 2, § 41, § 42, § 43, § 44 und § 45 sowie folgende §§ der Anlage zu § 24 - Prüfungsordnung für Sparkassen: § 1 Abs. 2, § 2 Abs. 2, § 3, § 4 Abs. 2, § 5, § 7, § 9, § 10 und § 12.
 (3) § 29 Abs. 1, 2 und 4 sowie § 44 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 treten mit dem 31. Dezember 1994 in Kraft.
+(4) § 1 Abs. 3 zweiter Satz, § 2 Abs. 1, § 2 Abs. 2a, § 6 Abs. 1 und 2, § 9 Abs. 2 Z 7 bis 10, § 10 Abs. 5, § 12 Abs. 1 zweiter Satz, § 12 Abs. 2 letzter Satz, § 13 Abs. 4 und 5, § 15 Abs. 3 Z 2, § 21, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 2, §§ 27a bis 27c, § 39 Abs. 2, § 41, § 42 Abs. 4 und § 43 idF des Bundesgesetzes BGBl. I Nr. 184/1998 treten mit 1. Jänner 1999 in Kraft.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12047036","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 43","id":"NOR12057133","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
 
 Vollziehung
-§ 43. Mit der Vollziehung des § 1 Abs. 1, des § 13 Abs. 4, des § 25 Abs. 4, des § 26 Abs. 1 und 2, des § 27 Abs. 4 und 8 sowie des § 30 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Finanzen betraut.
+§ 43. Mit der Vollziehung dieses Bundesgesetzes ist
+- 1. hinsichtlich des § 1 Abs. 1, § 13 Abs. 5, § 21, § 25 Abs. 4, § 26 Abs. 1 und 2, § 27 Abs. 4 und 8, §§ 27a bis 27c, § 30 sowie § 41 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12047037","since":"1994-12-31","amended_by":"BGBl. Nr. 22/1995"} -->
