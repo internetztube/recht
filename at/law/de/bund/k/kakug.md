@@ -75,11 +75,6 @@ Leichenöffnung (Obduktion).
 (2) Liegt keiner der in Abs. 1 erwähnten Fälle vor und hat der Verstorbene nicht schon bei Lebzeiten einer Obduktion zugestimmt, darf eine Obduktion nur mit Zustimmung der nächsten Angehörigen vorgenommen werden.
 (3) Über jede Obduktion ist eine Niederschrift aufzunehmen und entsprechend zu verwahren.
 
-## § 28b
-<!-- {"label":"§ 28b","id":"NOR12130382","since":"1988-06-16"} -->
-
-§ 28b. (Anm.: aufgehoben durch BGBl. Nr. 282/1988)
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12130385","since":"1957-01-08"} -->
 
@@ -112,11 +107,6 @@ Leichenöffnung (Obduktion).
 - c) Die §§ 16, 23 Abs. 1, 24 Abs. 2, 26, 27, 32 und 35 Abs. 3; die §§ 27a und 28 Abs. 3 finden nur für gemeinnützige Krankenanstalten (§ 16) Anwendung.
 - d) Der § 20 mit der Maßgabe, daß Krankenanstalten, deren Betrieb die Erzielung eines Gewinnes bezweckt, die Arzneimittel aus einer inländischen öffentlichen Apotheke zu beziehen haben.
 (2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12130405","since":"1988-06-16"} -->
-
-§ 45. (Anm.: aufgehoben durch BGBl. Nr. 282/1988)
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12130407","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
