@@ -406,7 +406,7 @@ gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Neb
 (3) Abs. 1 erster Satz gilt nicht für die Leistung von Journaldiensten gemäß § 155 Abs. 5a BDG 1979. Auf die Bemessung der hiefür gebührenden Journaldienstzulage sind die Grundsätze des § 16 Abs. 8 anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40031114","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40047518","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Überstundenvergütung
 § 16. (1) Dem Beamten gebührt für Überstunden,
@@ -420,7 +420,7 @@ ausgeglichen werden, eine Überstundenvergütung.
 (4) Der Überstundenzuschlag beträgt
 - 1. für Überstunden außerhalb der Nachtzeit 50% und
 - 2. für Überstunden während der Nachtzeit (22.00 bis 6.00 Uhr) 100% der Grundvergütung.
-(5) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 49 Abs. 8 BDG 1979 angeführten Frist, wenn feststeht, daß ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird und eine Fristerstreckung mangels Zustimmung des Beamten nicht in Betracht kommt.
+(5) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 49 Abs. 8 BDG 1979 angeführten Frist, wenn feststeht, daß ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird.
 (6) Abrechnungszeitraum für die Überstundenvergütung ist das Kalendervierteljahr. Die im Kalendervierteljahr geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden gemäß § 49 Abs. 4 Z 2 und 3 BDG 1979, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Überstundenvergütung.
 (7) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, weder einen Anspruch auf Freizeitausgleich noch einen Anspruch auf Überstundenvergütung.
 (8) Die Abs. 1 bis 7 sind auf zusätzliche Dienstleistungen im Sinne des § 50c Abs. 3 BDG 1979, des § 23 Abs. 10 MSchG und des § 10 Abs. 12 VKG mit der Maßgabe anzuwenden, daß der Überstundenzuschlag nur für Zeiten gebührt, mit denen der Beamte die volle Wochendienstzeit überschreitet. Werden in einem solchen Fall Dienstleistungen erbracht, die mit verschieden hohen Überstundenzuschlägen abzugelten wären, so sind jene als Überstunden im Sinne des ersten Satzes abzugelten, für die die höheren Überstundenzuschläge gebühren.
@@ -470,10 +470,10 @@ Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)
 (2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung des Bundeskanzlers.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40034587","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40047524","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Belohnung
-§ 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gezahlt werden.
+**Belohnung**
+§ 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gewährt werden.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40047525","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1889,7 +1889,7 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 § 59e. Die Dienstzulagen nach den §§ 57 bis 59d, 71 und 71a und die Ergänzungszulage nach § 58 Abs. 8 sind ruhegenußfähig.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40038856","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 60","id":"NOR40047571","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -1912,15 +1912,15 @@ Schulen
 vorgesehenen Arbeitsplatz verwendet werden,
 gebührt für die Dauer dieser Verwendung eine Dienstzulage. Sie
 beträgt
-_________________________________________________
+___________________________________________________
 in den ab der
 in den Fällen Gehaltsstufen Gehaltsstufe
 der Z 1 bis 9 10
-________________________________
+_________________________________
 Euro
-_________________________________________________
-1 und 2 61,8 71,3
-3 113,1 113,1
+___________________________________________________
+1 und 2 62,9 72,6
+3 115,2 115,2
 § 58 Abs. 7 gilt sinngemäß.
 (2) Die Dienstzulage nach Abs. 1 beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und
 - 1. im Fall des Abs. 1 Z 1 dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe,
@@ -1941,7 +1941,7 @@ und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der
 (8) Wenn in den Fällen des Abs. 6 der Unterricht nur im halben Umfang des Unterrichtes an einer Übungsschule erteilt wird, gebührt die nach Abs. 7 zustehende Dienstzulage im halben Ausmaß.
 
 ## § 60a
-<!-- {"label":"§ 60a","id":"NOR40038857","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 60a","id":"NOR40047573","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Erzieherzulage
 § 60a. (1) Lehrern (Erziehern), die
@@ -1949,17 +1949,17 @@ Erzieherzulage
 - 2. neben ihrer unterrichtlichen Verwendung im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung
 als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine ruhegenußfähige Erzieherzulage.
 (2) Die Erzieherzulage beträgt:
-____________________________________________________________________
+___________________________________________________________
 in der (den) in der Zulagenstufe
-Verwendungs- ___________________________________________________
+Verwendungs- ___________________________________________
 gruppe(n) 1 2 3 4 5
-___________________________________________________
+___________________________________________
 Euro
-____________________________________________________________________
-L 1 361,5 397,1 457,1 517,1 577,1
-L 2a 323,0 348,4 395,7 451,2 508,4
-L 2b 262,1 299,6 340,6 352,4 373,9
-L 3 230,5 241,8 263,5 287,3 311,3
+___________________________________________________________
+L 1 368,2 404,4 465,6 526,7 587,8
+L 2a 329,0 354,8 403,0 459,5 517,8
+L 2b 266,9 305,1 346,9 358,9 380,8
+L 3 234,8 246,3 268,4 292,6 317,1
 (3) Durch die Erzieherzulage werden abgegolten:
 - 1. 1,5 neunstündige Nachtdienste je Woche und
 - 2. alle sonstigen Dienstleistungen, die auf Grund der Tätigkeit als Erzieher zu erbringen und gemäß § 10 BLVG nicht auf die Lehrverpflichtung anzurechnen sind.
@@ -2715,10 +2715,10 @@ A 2000 2001 2002 2003 2004
 §83b. Der Bundeskanzler hat für Beamte des Exekutivdienstes eine Gruppenrechtsschutzversicherung abzuschließen. Gegenstand dieser Versicherung sind die Kosten einer zweckentsprechenden Rechtsverteidigung, die einem Beamten, gegen den wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung Anzeige erstattet wurde, daraus erwachsen. Abweichend von §1 ist diese Versicherung auch für im Exekutivdienst verwendete Vertragsbedienstete abzuschließen.
 
 ## § 83c
-<!-- {"label":"§ 83c","id":"NOR40031175","since":"2002-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 83c","id":"NOR40047594","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Ausgleichsmaßnahme für entgangenes Schmerzensgeld
-§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des dreifachen Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
+§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 Abs. 1 Z 1 und 2 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des dreifachen Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12109250","since":"1995-01-01"} -->
@@ -3466,7 +3466,7 @@ vorgesehene Wertsicherung.
 § 112i. § 23 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, die ab dem 1. Jänner 2003 beantragt werden. Auf Vorschüsse, die vor diesem Zeitpunkt beantragt wurden, ist § 23 Abs. 1 bis 3 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40034644","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 113","id":"NOR40047618","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Vorrückungsstichtag
 § 113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
@@ -3477,7 +3477,7 @@ Vorrückungsstichtag
 (4) (Anm.: aufgehoben durch BGBl. I Nr 119/2002)
 (5) Auf Beamte, die
 - 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten sind und
-- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden sind,
+- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu einer ausgegliederten Einrichtung des Bundes gestanden sind,
 sind die Regelungen des § 12 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
 (6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
 - 1. Wehrdienst als Zeitsoldat nach § 23 WG 2001,
@@ -5282,6 +5282,17 @@ bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 a
 (8) Wird die schriftliche Erklärung nach Ablauf des 31. Dezember 1999 abgegeben, wird die Maßnahme nach Abs. 5 mit dem Monatsersten wirksam, der dem Tag dieser Abgabe folgt.
 (9) Die Fachinspektoren-Zulagenverordnung 1970, BGBl. Nr. 267, gilt als Verordnung im Sinne des Abs. 2. Sie ist ausschließlich auf Anspruchsfälle nach Abs. 2 anzuwenden.
 
+## § 169a
+<!-- {"label":"§ 169a","id":"NOR40047649","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Unterabschnitt J**
+**Universitätslehrer**
+**Besondere Dienstalterszulage**
+§ 169a. (1) Weist ein Universitätsprofessor des Dienststandes, des Ruhestandes oder ein emeritierter Universitätsprofessor Dienstzeiten gemäß § 50a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 auf, die nun auf Grund des angeführten Bundesgesetzes zu berücksichtigen sind, ist auf seinen Antrag die besondere Dienstalterszulage gemäß § 50a entsprechend anzupassen. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Universitätsprofessoren; zuständig ist in diesem Fall das Amt jener Universität, der der Universitätsprofessor zuletzt angehört hat. Antragsberechtigt sind auch Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem vom ersten oder zweiten Satz erfassten Universitätsprofessor oder ehemaligen Universitätsprofessor zusteht.
+(2) Die Anpassung der besonderen Dienstalterszulage nach Abs. 1 wird rückwirkend, frühestens jedoch mit 1. Jänner 1994 wirksam.
+(3) Rechtswirksam sind Anträge gemäß Abs. 1, wenn sie vor Ablauf des 30. Juni 2004 gestellt werden.
+(4) Für besoldungs- und pensionsrechtliche Ansprüche, die aus der Anwendung des Abs. 1 für Zeiten entstehen, die vor dem 1. Juli 2004 liegen, ist der Zeitraum vom 30. September 2003 bis zum 30. Juni 2004 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzuwenden.
+
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12117447","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
@@ -5330,7 +5341,7 @@ Einmalige Abfindung
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40042883","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 175","id":"NOR40047652","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5517,7 +5528,7 @@ Die Aufhebung des § 48 Abs. 5 letzter Satz tritt mit 1. März 1998 in Kraft.
 - 8. § 112e mit 1. Jänner 2000,
 - 9. § 7 Abs. 3, § 20b Abs. 4, § 24a Abs. 6 und § 59b Abs. 3 mit 1. Jänner 2002,
 - 10. § 113c Abs. 1 Z 1 mit 1. Jänner 2003.
-Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 31. August 1999 tritt § 68 samt Überschrift in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 30. Juni 2001 tritt § 160 Abs. 1 letzter Satz in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 113a Abs. 6 bis 8 tritt mit Ablauf des 31. Dezember 2003 außer Kraft. § 113a Abs. 6 bis 8 ist jedoch auch noch im Jahr 2004 anzuwenden, wenn damit Leistungen abgegolten werden, die vor dem Ablauf des 31. Dezember 2003 gemäß § 113a Abs. 6 erbracht worden sind. § 113e samt Überschrift tritt mit Ablauf des 31. März 2005 außer Kraft. Auf die Fortgebühr der Funktionszulage (des Fixgehaltes) ist § 113e auch über den Ablauf des 31. März 2005 hinaus anzuwenden, wenn ihr eine Organisationsänderung im Sinne des § 113e Abs. 1 zugrunde liegt, die vor dem Ablauf des 31. März 2005 erfolgt ist.
+Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 31. August 1999 tritt § 68 samt Überschrift in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 30. Juni 2001 tritt § 160 Abs. 1 letzter Satz in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 113a Abs. 6 bis 8 tritt mit Ablauf des 31. Dezember 2003 außer Kraft. § 113a Abs. 6 bis 8 ist jedoch auch noch im Jahr 2004 anzuwenden, wenn damit Leistungen abgegolten werden, die vor dem Ablauf des 31. Dezember 2003 gemäß § 113a Abs. 6 erbracht worden sind.
 (33) In der Fassung des Bundesgesetzes BGBl. I Nr. 9/1999 treten in Kraft:
 - 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 82a Abs. 1, § 82b Abs. 4, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1, 2 und 4, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 Z 1 bis 6 und Abs. 3, § 115 Abs. 1, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 156b Abs. 2, § 156c und § 156e Abs. 1 mit 1. Jänner 1999,
 - 2. § 63b Abs. 1 und 5 mit 1. April 1999.
@@ -5591,6 +5602,13 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 (44) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
 - 1. § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 65 Abs. 1, § 72 Abs. 1, § 74a Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 109 Abs. 1, § 114 Abs. 2, § 117a Abs. 2, § 118 Abs. 3 bis 5, § 158 Abs. 2, § 165 Abs. 1 und § 170a mit 1. Juli 2003,
 - 2. § 83a Abs. 1 mit 1. Jänner 2004; zugleich tritt § 83a Abs. 1a und 5 außer Kraft.
+(45) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
+- 1. § 15 Abs. 2, 2a und 8, § 16a Abs. 3, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 21 Abs. 10 und 12, § 24 Abs. 1 und 2, § 24a Abs. 3, § 24b Abs. 7, § 25 Abs. 1, § 53a Abs. 4, § 82 Abs. 3, § 83b, § 112f Abs. 2, § 112h, § 171 Abs. 1 und 2 und § 171a mit 1. Mai 2003,
+- 2. §§ 101a, 133b und 153a jeweils samt Überschrift mit 1. Dezember 2003,
+- 3. § 12 Abs. 2 Z 4 lit. d und Abs. 2f, § 20b Abs. 3, § 22 Abs. 14, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 36b Abs. 6, § 40a Abs. 1, § 40b, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 49a Abs. 3 Z 1 und 2, § 49b Z 1 und 2, § 50 Abs. 2 bis 4, § 50a Abs. 1 und Abs. 4, Überschrift zu § 51, § 51 Abs. 1, 2, 5, 8, 9 und 10a, Überschrift zu § 51a, § 51a Abs. 1, Abs. 2 Z 1, Abs. 4 bis 6, Abs. 8 bis 10a und Abs. 12 bis 14, § 52 Abs. 1 und Abs. 7, § 53b Abs. 1, § 54 Abs. 3, § 55 Abs. 1, § 57 Abs. 2, § 58, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 3 und Abs. 4, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und Abs. 2, § 62a, § 63b Abs. 1 und Abs. 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 77a Abs. 4, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 94a Abs. 6, § 98 Abs. 2, § 101 Abs. 2, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 113 Abs. 6 Z 2, Abs. 12a, 13 und 15, § 114 Abs. 2 und Abs. 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und Abs. 3, § 118 Abs. 3, Abs. 4 und Abs. 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131, § 132a, § 140, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1, § 165 Abs. 1, Abs. 3 und Abs. 4, § 231a, sowie die Aufhebung des § 53a und des § 100 Abs. 2 mit 1. Jänner 2004,
+- 3a. die Aufhebung des § 82 Abs. 5 letzter Satz mit 1. Mai 2004,
+- 4. § 61b Abs. 3 mit 1. September 2004,
+- 5. § 7 Abs. 2 und 3, § 12c Abs. 2, § 13c Abs. 5, § 16a Abs. 5, § 21 Abs. 8, § 37 Abs. 8, § 38 Abs. 8, § 78 Abs. 7, § 79 Abs. 8, § 95 Abs. 9, § 96 Abs. 8, § 105a Abs. 6, § 106 Abs. 3b, § 117d Abs. 4, § 117e Abs. 5 und § 122 Abs. 4 mit 1. Jänner 2005.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
