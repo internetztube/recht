@@ -123,7 +123,7 @@ zu leisten.
 (3) Wenn der Zivildienstpflichtige dies innerhalb eines Monates ab Zustellung des Feststellungsbescheides gemäß § 5 Abs. 4 beantragt, und wenn eine entsprechende Zuweisung unter Bedachtnahme auf die Eignung des Zivildienstpflichtigen und auf die Erfordernisse des Zivildienstes möglich ist, hat der Zivildienstpflichtige an Stelle des letzten Monates im Rahmen des ordentlichen Zivildienstes Übungen im Bereich des Zivilschutzes oder Dienst im Katastropheneinsatz im Ausmaß von 30 Tagen zu leisten; hiezu ist er möglichst innerhalb eines Zeitraumes von zwei Jahren nach Ableistung dieses Zivildienstes heranzuziehen. Die Anrechnungsbestimmungen des Abs. 2 gelten.
 (4) Der ordentliche Zivildienst ist, von den im Abs. 3 und in § 12 Abs. 2, § 13 Abs. 1 bis 3, § 19 Abs. 3, § 19a Abs. 5 und § 19b geregelten Ausnahmefällen abgesehen, ohne Unterbrechung zu leisten.
 (5) (Verfassungsbestimmung) Die Dauer der zu leistenden Dienstzeit richtet sich nach der Rechtslage zum Zeitpunkt der Erlassung des Zuweisungsbescheides.
-(Anm.: Abs. 6 tritt erst mit 11.3.1994 in Kraft)
+(6) Zivildienstpflichtige, deren Zivildienstpflicht durch die Zivildienstkommission oder Zivildienstoberkommission verfügt wurde, haben unbeschadet der Anrechnungsbestimmungen des Abs. 2 eine Dienstzeit von acht Monaten zu leisten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12063475","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
