@@ -46,6 +46,16 @@ language_status: "official"
 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12095369","since":"1990-01-01"} -->
+
+§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter den folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Familienzuschlag von monatlich 200 S für jedes sich ständig im Inland aufhaltende Kind, für das ihnen Familienbeihilfe gewährt wird.
+
+## § 9d
+<!-- {"label":"§ 9d","id":"NOR12095373","since":"1990-01-01"} -->
+
+§ 9d. Auf den Familienzuschlag sind die Bestimmungen der Abschnitte I und III dieses Bundesgesetzes betreffend die Familienbeihilfe sinngemäß anzuwenden, soweit in den §§ 9 bis 9c nicht anderes bestimmt ist.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12095375","since":"1978-01-01"} -->
 
@@ -370,6 +380,11 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 <!-- {"label":"§ 39b","id":"NOR12095435","since":"1987-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
 
 § 39b. Der Aufwand für die Förderung der Familienberatungsstellen nach dem Familienberatungsförderungsgesetz, BGBl. Nr. 80/1974, ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+
+## § 39c
+<!-- {"label":"§ 39c","id":"NOR12095436","since":"1990-01-01"} -->
+
+§ 39c. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist den Unternehmen, die Haupt- und Nebenbahnen (§ 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60) betreiben, der Einnahmenausfall aus der Durchführung der Schülerfreifahrten mit solchen Bahnen in Höhe des Differenzbetrages zwischen dem Fahrpreisersatz gemäß § 30f Abs. 1 und 50 vH des gewöhnlichen Fahrpreises (Regeltarif) zu vergüten. § 30f Abs. 1 letzter Satz gilt sinngemäß. Der Betrag ist unter Annahme von monatlich 60 Fahrten pro Schüler zu pauschalieren.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095439","since":"1985-11-27","amended_by":"BGBl. Nr. 479/1985"} -->
