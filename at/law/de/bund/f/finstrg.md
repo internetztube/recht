@@ -35,13 +35,13 @@ Allgemeine Bestimmungen.
 § 1. Finanzvergehen sind die in den §§ 33 bis 52 mit Strafe bedrohten Taten (Handlungen oder Unterlassungen) natürlicher Personen. Finanzvergehen sind auch andere ausdrücklich mit Strafe bedrohte Taten, wenn sie in einem Bundesgesetz als Finanzvergehen oder als Finanzordnungswidrigkeiten bezeichnet sind.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12051684","since":"1993-05-01","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12054007","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§ 2. (1) Abgaben im Sinne dieses Artikels sind:
-- a) die bundesrechtlich geregelten öffentlichen Abgaben sowie die bundesrechtlich geregelten Beiträge an öffentliche Fonds und an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Abgaben und Beiträge von Abgabenbehörden des Bundes zu erheben sind;
+§2. (1) Abgaben im Sinne dieses Artikels sind:
+- a) die bundesrechtlich geregelten und die durch unmittelbar wirksame Rechtsvorschriften der Europäischen Union geregelten öffentlichen Abgaben sowie die bundesrechtlich geregelten Beiträge an öffentliche Fonds und an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Abgaben und Beiträge bei Erhebung im Inland von Abgabenbehörden des Bundes zu erheben sind;
 - b) die Grundsteuer und die Lohnsummensteuer.
-(2) Die Stempel- und Rechtsgebühren und die Konsulargebühren sind keine Abgaben im Sinne des Abs. 1.
-(3) Monopole im Sinne dieses Artikels sind das Branntweinmonopol, das Salzmonopol und das Tabakmonopol.
+(2) Die Stempel- und Rechtsgebühren und die Konsulargebühren sind keine Abgaben im Sinne des Abs.1.
+(3) Monopole im Sinne dieses Artikels sind das Alkoholmonopol, das Salzmonopol und das Tabakmonopol.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12043034","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -56,10 +56,10 @@ Allgemeine Bestimmungen.
 (2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, daß das zur Zeit der Entscheidung erster Instanz geltende Recht in seiner Gesamtauswirkung für den Täter günstiger wäre.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12043036","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12054008","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 § 5. (1) Ein Finanzvergehen ist nur strafbar, wenn es im Inland begangen worden ist.
-(2) Ein Finanzvergehen ist im Inland begangen, wenn der Täter im Inland gehandelt hat oder hätte handeln sollen oder wenn der dem Tatbild entsprechende Erfolg im Inland eingetreten ist oder nach der Vorstellung des Täters hätte eintreten sollen. Wird das Finanzvergehen bei einem vorgeschobenen Zollamt (§ 21 Abs. 1 lit. g des Zollgesetzes 1955) begangen, so gilt es als im Inland begangen.
+(2) Ein Finanzvergehen ist im Inland begangen, wenn der Täter im Inland gehandelt hat oder hätte handeln sollen oder wenn der dem Tatbild entsprechende Erfolg im Inland eingetreten ist oder nach der Vorstellung des Täters hätte eintreten sollen. Wird das Finanzvergehen nicht im Inland, aber im Zollgebiet der Europäischen Union begangen und im Inland entdeckt oder wird es gegenüber einem auf Grund eines zwischenstaatlichen Vertrages im Ausland einschreitenden Organ einer Abgabenbehörde oder der Zollwache begangen, so gilt es als im Inland begangen.
 (3) Niemand darf wegen eines Finanzvergehens an einen fremden Staat ausgeliefert werden, und eine von einer ausländischen Behörde wegen eines solchen Vergehens verhängte Strafe darf im Inland nicht vollstreckt werden, es sei denn, daß in zwischenstaatlichen Verträgen ausdrücklich anderes vorgesehen ist.
 
 ## Art. 1 § 6
@@ -139,27 +139,26 @@ Geldstrafen.
 § 16. Die Mindestgeldstrafe beträgt 100 S. Die Geldstrafen fließen dem Bund zu.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12049686","since":"1988-08-01","amended_by":"BGBl. Nr. 414/1988"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR12054009","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Strafe des Verfalls.
-§ 17. (1) Auf die Strafe des Verfalls darf nur in den im II. Hauptstück dieses Abschnittes vorgesehenen Fällen erkannt werden.
+**Strafe des Verfalls.**
+§17. (1) Auf die Strafe des Verfalls darf nur in den im II. Hauptstück dieses Abschnittes vorgesehenen Fällen erkannt werden.
 (2) Dem Verfall unterliegen:
 - a) die Sachen, hinsichtlich derer das Finanzvergehen begangen wurde, samt Umschließungen;
 - b) die zur Begehung des Finanzvergehens benützten Beförderungsmittel und Behältnisse, wie Koffer, Taschen u. dgl., wenn diese Gegenstände mit besonderen Vorrichtungen versehen waren, welche die Begehung des Finanzvergehens erleichtert haben;
 - c) soweit dies im II. Hauptstück dieses Abschnittes besonders vorgesehen ist,
-  - 1. die Geräte und Vorrichtungen, die zur Erzeugung der in lit. a erwähnten Sachen bestimmt gewesen oder benützt worden sind,
-  - 2. die Rohstoffe, Hilfsstoffe und Halbfabrikate, die zur Erzeugung der in lit. a erwähnten Sachen bestimmt gewesen sind, samt Umschließungen,
-  - 3. die im Inland hergestellten Erzeugnisse aus Branntwein (Branntweinerzeugnisse), hinsichtlich dessen das Finanzvergehen begangen wurde, samt Umschließungen,
-  - 4. die zur Begehung des Finanzvergehens benützten Beförderungsmittel, wenn in ihnen Gegenstände des Finanzvergehens an Stellen verborgen waren, die für die Verwahrung üblicherweise nicht bestimmt sind, oder wenn das betreffende Finanzvergehen wegen der Beschaffenheit der beförderten Sachen ohne Benützung von Beförderungsmitteln nicht hätte begangen werden können.
+  - 1. die Geräte und Vorrichtungen, die zur Erzeugung der in lit.a erwähnten Sachen bestimmt gewesen oder benützt worden sind,
+  - 2. die Rohstoffe, Hilfsstoffe und Halbfabrikate, die zur Erzeugung der in lit.a erwähnten Sachen bestimmt gewesen sind, samt Umschließungen,
+  - 3. die zur Begehung des Finanzvergehens benützten Beförderungsmittel, wenn in ihnen Gegenstände des Finanzvergehens an Stellen verborgen waren, die für die Verwahrung üblicherweise nicht bestimmt sind, oder wenn das betreffende Finanzvergehen wegen der Beschaffenheit der beförderten Sachen ohne Benützung von Beförderungsmitteln nicht hätte begangen werden können.
 Beförderungsmittel, die dem allgemeinen Verkehr dienen und unabhängig von den Weisungen des Fahrgastes oder Benützers verkehren, unterliegen nicht dem Verfall.
-(3) Die im Abs. 2 genannten Gegenstände sind für verfallen zu erklären, wenn sie zur Zeit der Entscheidung im Eigentum oder Miteigentum des Täters oder eines anderen an der Tat Beteiligten stehen. Weisen andere Personen ihr Eigentum an den Gegenständen nach, so ist auf Verfall nur dann zu erkennen, wenn diesen Personen vorzuwerfen ist, daß sie
+(3) Die im Abs.2 genannten Gegenstände sind für verfallen zu erklären, wenn sie zur Zeit der Entscheidung im Eigentum oder Miteigentum des Täters oder eines anderen an der Tat Beteiligten stehen. Weisen andere Personen ihr Eigentum an den Gegenständen nach, so ist auf Verfall nur dann zu erkennen, wenn diesen Personen vorzuwerfen ist, daß sie
 - a) zumindest in auffallender Sorglosigkeit dazu beigetragen haben, daß mit diesen Gegenständen das Finanzvergehen begangen wurde, oder
 - b) beim Erwerb der Gegenstände die deren Verfall begründenden Umstände kannten oder aus auffallender Sorglosigkeit nicht kannten.
 Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, aber eine Person trifft, die für den Eigentümer über den Gegenstand verfügen kann.
-(4) Monopolgegenstände (Branntwein, Salz, Gegenstände des Tabakmonopols) und die zur Wiederverwendung bestimmten Wertzeichen (§ 39 Abs. 2) unterliegen dem Verfall ohne Rücksicht darauf, wem sie gehören. Dies gilt auch für Behältnisse und Beförderungsmittel der im Abs. 2 lit. b bezeichneten Art, es sei denn, daß deren Eigentümer nicht an der Tat beteiligt war, ihn auch sonst kein Vorwurf im Sinne des Abs. 3 trifft und die besonderen Vorrichtungen vor der Entscheidung entfernt werden können; die Kosten haben der Täter und die anderen an der Tat Beteiligten zu ersetzen.
-(5) Wird auf Verfall erkannt, so sind nachgewiesene Pfandrechte oder Zurückbehaltungsrechte dritter Personen an den für verfallen erklärten Gegenständen anzuerkennen, wenn diese Personen kein Vorwurf im Sinne des Abs. 3 trifft.
-(6) Stünde der Verfall zur Bedeutung der Tat oder zu dem den Täter treffenden Vorwurf außer Verhältnis, so tritt an die Stelle des Verfalls nach Maßgabe des § 19 die Strafe des Wertersatzes. Dies gilt nicht für zur Wiederverwendung bestimmte Wertzeichen (§ 39 Abs. 2), für Beförderungsmittel und Behältnisse der im Abs. 2 lit. b bezeichneten Art, deren besondere Vorrichtungen nicht entfernt werden können, und für Monopolgegenstände (Branntwein, Salz, Gegenstände des Tabakmonopols), bei welchen auf Grund ihrer Beschaffenheit oder sonst auf Grund bestimmter Tatsachen zu besorgen ist, daß mit ihnen gegen Monopolvorschriften verstoßen wird.
-(7) Das Eigentum an den für verfallen erklärten Gegenständen geht mit der Rechtskraft der Entscheidung auf den Bund über; Rechte dritter Personen erlöschen, sofern sie nicht gemäß Abs. 5 anerkannt wurden.
+(4) Monopolgegenstände (Gegenstände des Alkoholmonopols, Salz, Gegenstände des Tabakmonopols) und die zur Wiederverwendung bestimmten Wertzeichen (§39 Abs.2) unterliegen dem Verfall ohne Rücksicht darauf, wem sie gehören. Dies gilt auch für Behältnisse und Beförderungsmittel der im Abs.2 lit.b bezeichneten Art, es sei denn, daß deren Eigentümer nicht an der Tat beteiligt war, ihn auch sonst kein Vorwurf im Sinne des Abs.3 trifft und die besonderen Vorrichtungen vor der Entscheidung entfernt werden können; die Kosten haben der Täter und die anderen an der Tat Beteiligten zu ersetzen.
+(5) Wird auf Verfall erkannt, so sind nachgewiesene Pfandrechte oder Zurückbehaltungsrechte dritter Personen an den für verfallen erklärten Gegenständen anzuerkennen, wenn diese Personen kein Vorwurf im Sinne des Abs.3 trifft.
+(6) Stünde der Verfall zur Bedeutung der Tat oder zu dem den Täter treffenden Vorwurf außer Verhältnis, so tritt an die Stelle des Verfalls nach Maßgabe des §19 die Strafe des Wertersatzes. Dies gilt nicht für zur Wiederverwendung bestimmte Wertzeichen (§39 Abs.2), für Beförderungsmittel und Behältnisse der im Abs.2 lit.b bezeichneten Art, deren besondere Vorrichtungen nicht entfernt werden können, und für Monopolgegenstände (Gegenstände des Alkoholmonopols, Salz, Gegenstände des Tabakmonopols), bei welchen auf Grund ihrer Beschaffenheit oder sonst auf Grund bestimmter Tatsachen zu besorgen ist, daß mit ihnen gegen Monopolvorschriften verstoßen wird.
+(7) Das Eigentum an den für verfallen erklärten Gegenständen geht mit der Rechtskraft der Entscheidung auf den Bund über; Rechte dritter Personen erlöschen, sofern sie nicht gemäß Abs.5 anerkannt wurden.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12043049","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -206,7 +205,7 @@ Ersatzfreiheitsstrafen.
 (2) Ist ein Finanzvergehen auf betrügerische Weise oder durch Täuschung begangen worden, so ist die Tat ausschließlich als Finanzvergehen zu ahnden.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR12043054","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR12054010","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 Strafbemessung; Anrechnung der Vorhaft.
 § 23. (1) Grundlage für die Bemessung der Strafe ist die Schuld des Täters.
@@ -217,6 +216,7 @@ Strafbemessung; Anrechnung der Vorhaft.
 - b) sonst nach der Begehung dieser Tat wegen des Verdachts eines Finanzvergehens oder, bei Anrechnung durch das Gericht, wegen des Verdachts einer anderen mit Strafe bedrohten Handlung
 erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf eine andere Strafe angerechnet oder der Verhaftete dafür entschädigt worden ist. Wird auf mehrere Strafen erkannt, so hat die Anrechnung zunächst auf diejenigen Strafen zu erfolgen, die nicht bedingt nachgesehen werden, im übrigen zunächst auf die Freiheitsstrafe, sodann auf die Geldstrafe und schließlich auf den Wertersatz.
 (5) Für die Anrechnung der Vorhaft auf die Geldstrafe und den Wertersatz sind die an deren Stelle tretenden Ersatzfreiheitsstrafen maßgebend.
+(6) Hat der Täter für die Tat, derentwegen er im Inland bestraft wird, schon im Ausland eine Strafe verbüßt, so ist sie auf die im Inland verhängte Strafe anzurechnen.
 
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR12049661","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
@@ -264,16 +264,16 @@ Haftung.
 (8) Bei Gesamtrechtsnachfolge geht die Haftung nach Abs. 1 bis 3 und die sich daraus ergebenden Rechte und Pflichten auf den Rechtsnachfolger über. Ein solcher Haftungsübergang tritt auch bei den keine Gesamtrechtsnachfolge begründenden Umgründungen nach dem Umgründungssteuergesetz ein.
 
 ## Art. 1 § 29
-<!-- {"label":"Art. 1 § 29","id":"NOR12043060","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 29","id":"NOR12054011","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Selbstanzeige.
-§ 29. (1) Wer sich eines Finanzvergehens schuldig gemacht hat, wird insoweit straffrei, als er seine Verfehlung der zur Handhabung der verletzten Abgaben- oder Monopolvorschriften zuständigen Behörde oder einer sachlich zuständigen Finanzstrafbehörde darlegt (Selbstanzeige). Eine Selbstanzeige ist bei Betretung auf frischer Tat ausgeschlossen.
-(2) War mit einer Verfehlung eine Abgabenverkürzung oder ein sonstiger Einnahmenausfall verbunden, so tritt die Straffreiheit nur insoweit ein, als der Behörde ohne Verzug die für die Feststellung der Verkürzung oder des Ausfalls bedeutsamen Umstände offengelegt und die sich daraus ergebenden Beträge, die der Anzeiger schuldet oder für die er zur Haftung herangezogen werden kann, den Abgaben- oder Monopolvorschriften entsprechend entrichtet werden. Werden für die Entrichtung Zahlungserleichterungen gewährt, so darf der Zahlungsaufschub zwei Jahre nicht überschreiten; diese Frist beginnt bei selbst zu berechnenden Abgaben (§§ 201 und 202 BAO) mit der Selbstanzeige, in allen übrigen Fällen mit der Bekanntgabe des Betrages an den Anzeiger zu laufen.
+**Selbstanzeige.**
+§29. (1) Wer sich eines Finanzvergehens schuldig gemacht hat, wird insoweit straffrei, als er seine Verfehlung der zur Handhabung der verletzten Abgaben- oder Monopolvorschriften zuständigen Behörde oder einer sachlich zuständigen Finanzstrafbehörde darlegt (Selbstanzeige). Eine Selbstanzeige ist bei Betretung auf frischer Tat ausgeschlossen.
+(2) War mit einer Verfehlung eine Abgabenverkürzung oder ein sonstiger Einnahmenausfall verbunden, so tritt die Straffreiheit nur insoweit ein, als der Behörde ohne Verzug die für die Feststellung der Verkürzung oder des Ausfalls bedeutsamen Umstände offengelegt und die sich daraus ergebenden Beträge, die der Anzeiger schuldet oder für die er zur Haftung herangezogen werden kann, den Abgaben- oder Monopolvorschriften entsprechend entrichtet werden. Werden für die Entrichtung Zahlungserleichterungen gewährt, so darf der Zahlungsaufschub zwei Jahre nicht überschreiten; diese Frist beginnt bei selbst zu berechnenden Abgaben (§§201 und 202 BAO) mit der Selbstanzeige, in allen übrigen Fällen mit der Bekanntgabe des Betrages an den Anzeiger zu laufen.
 (3) Straffreiheit tritt nicht ein,
-- a) wenn zum Zeitpunkt der Selbstanzeige Verfolgungshandlungen (§ 14 Abs. 3) gegen den Anzeiger, gegen andere an der Tat Beteiligte oder gegen Hehler gesetzt waren,
+- a) wenn zum Zeitpunkt der Selbstanzeige Verfolgungshandlungen (§14 Abs.3) gegen den Anzeiger, gegen andere an der Tat Beteiligte oder gegen Hehler gesetzt waren,
 - b) wenn zum Zeitpunkt der Selbstanzeige die Tat bereits ganz oder zum Teil entdeckt und dies dem Anzeiger bekannt war oder die Entdeckung einer Tat, durch die Zollvorschriften verletzt wurden, unmittelbar bevorstand und dies dem Anzeiger bekannt war, oder
 - c) wenn bei einem vorsätzlich begangenen Finanzvergehen die Selbstanzeige anläßlich einer finanzbehördlichen Nachschau, Beschau, Abfertigung oder Prüfung von Büchern oder Aufzeichnungen nicht schon bei Beginn der Amtshandlung erstattet wird.
-(4) Ungeachtet der Straffreiheit ist auf Verfall von Monopolgegenständen (Branntwein, Salz, Gegenständen des Tabakmonopols) und der im § 39 Abs. 2 genannten Gegenstände zu erkennen. Dies gilt auch für Behältnisse und Beförderungsmittel der im § 17 Abs. 2 lit. b bezeichneten Art, es sei denn, daß die besonderen Vorrichtungen entfernt werden können; die Kosten hat der Anzeiger zu ersetzen. Ein Wertersatz ist nicht aufzuerlegen.
+(4) Ungeachtet der Straffreiheit ist auf Verfall von Monopolgegenständen (Gegenstände des Alkoholmonopols, Salz, Gegenständen des Tabakmonopols) und der im §39 Abs.2 genannten Gegenstände zu erkennen. Dies gilt auch für Behältnisse und Beförderungsmittel der im §17 Abs.2 lit.b bezeichneten Art, es sei denn, daß die besonderen Vorrichtungen entfernt werden können; die Kosten hat der Anzeiger zu ersetzen. Ein Wertersatz ist nicht aufzuerlegen.
 (5) Die Selbstanzeige wirkt nur für die Personen, für die sie erstattet wird.
 
 ## Art. 1 § 30
@@ -312,11 +312,11 @@ Verjährung der Vollstreckbarkeit.
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12050396","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR12054012","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-II. Hauptstück.
-Besonderer Teil.
-Abgabenhinterziehung.
+**II. Hauptstück.**
+**Besonderer Teil.**
+**Abgabenhinterziehung.**
 § 33. (1) Der Abgabenhinterziehung macht sich schuldig, wer vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Abgabenverkürzung bewirkt.
 (2) Der Abgabenhinterziehung macht sich weiters schuldig, wer vorsätzlich
 - a) unter Verletzung der Verpflichtung zur Abgabe von dem § 21 des Umsatzsteuergesetzes 1972 entsprechenden Voranmeldungen eine Verkürzung von Umsatzsteuer (Vorauszahlungen oder Gutschriften) oder
@@ -331,7 +331,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 - f) wenn auf einen Abgabenanspruch zu Unrecht ganz oder teilweise verzichtet oder eine Abgabenschuldigkeit zu Unrecht ganz oder teilweise nachgesehen wurde.
 (4) Der Abgabenhinterziehung macht sich ferner schuldig, wer vorsätzlich eine Abgabenverkürzung dadurch bewirkt, daß er Sachen, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies dem Finanzamt vor der anderweitigen Verwendung anzuzeigen.
 (5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen.
-(6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer (Branntweinaufschlag), so ist auf Verfall nach Maßgabe des § 17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen, bei Hinterziehung des Branntweinaufschlages auch die Branntweinerzeugnisse.
+(6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer, so ist auf Verfall nach Maßgabe des § 17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 34
 <!-- {"label":"Art. 1 § 34","id":"NOR12043065","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -343,46 +343,45 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (4) Die fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet.
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR12043066","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR12054013","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.
-§ 35. (1) Des Schmuggels macht sich schuldig, wer eingangs- oder ausgangsabgabepflichtige Waren vorsätzlich unter Verletzung einer zollrechtlichen Stellungs- oder Erklärungspflicht dem Zollverfahren entzieht.
-(2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs. 1 zu erfüllen, vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Verkürzung von Eingangs- oder Ausgangsabgaben bewirkt; § 33 Abs. 3 gilt entsprechend.
+§ 35. (1) Des Schmuggels macht sich schuldig, wer eingangs- oder ausgangsabgabepflichtige Waren vorsätzlich dem Zollverfahren oder sonst der zollamtlichen Überwachung entzieht.
+(2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs. 1 zu erfüllen, vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht bewirkt, daß eine entstandene Eingangs- oder Ausgangsabgabenschuld nicht oder zu niedrig festgesetzt wird.
 (3) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich ferner schuldig, wer vorsätzlich eine Verkürzung einer solchen Abgabe dadurch bewirkt, daß er Waren, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies dem Zollamt vor der anderweitigen Verwendung anzuzeigen.
-(4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Ware entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des allgemeinen Zollsatzes der auf zwischenstaatliche Vereinbarungen sich gründende Vertragszollsatz oder der auf Gesetz beruhende Vorzugszollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
-(5) Wird im Reiseverkehr eine für nicht zum Handel bestimmte Waren bestehende zollrechtliche Stellungs- oder Erklärungspflicht anläßlich der Durchfuhr von Waren vorsätzlich verletzt und dies beim Grenzaustrittszollamt festgestellt, so ist der Täter nicht wegen Schmuggels strafbar; die Strafbarkeit wegen Verletzung der zollrechtlichen Stellungs- oder Erklärungspflicht nach § 51 Abs. 1 wird hiedurch nicht berührt.
+(4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Waren entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des Regelzollsatzes der Präferenzzollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
 
 ## Art. 1 § 36
-<!-- {"label":"Art. 1 § 36","id":"NOR12043067","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 36","id":"NOR12054014","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Verzollungsumgehung; fahrlässige Verkürzung von Eingangs-
-oder Ausgangsabgaben.
-§ 36. (1) Der Verzollungsumgehung macht sich schuldig, wer die im § 35 Abs. 1 bezeichnete Tat fahrlässig begeht.
-(2) Der fahrlässigen Verkürzung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer die im § 35 Abs. 2 und 3 bezeichneten Taten fahrlässig begeht.
-(3) Die Verzollungsumgehung wird mit einer Geldstrafe bis zum Einfachen des auf die Ware entfallenden Abgabenbetrages, die fahrlässige Verkürzung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Einfachen des Verkürzungsbetrages geahndet. § 35 Abs. 4 zweiter Satz ist anzuwenden.
-(4) § 35 Abs. 5 gilt entsprechend.
+**Verzollungsumgehung; fahrlässige Verkürzung von Eingangs- oder Ausgangsabgaben.**
+§36. (1) Der Verzollungsumgehung macht sich schuldig, wer die im §35 Abs.1 bezeichnete Tat fahrlässig begeht.
+(2) Der fahrlässigen Verkürzung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer die im §35 Abs.2 und 3 bezeichneten Taten fahrlässig begeht.
+(3) Die Verzollungsumgehung wird mit einer Geldstrafe bis zum Einfachen des auf die Ware entfallenden Abgabenbetrages, die fahrlässige Verkürzung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Einfachen des Verkürzungsbetrages geahndet. §35 Abs.4 zweiter Satz ist anzuwenden.
+(4) (Anm.: aufgehoben durch BGBl. Nr.681/1994)
 
 ## Art. 1 § 37
-<!-- {"label":"Art. 1 § 37","id":"NOR12043068","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 37","id":"NOR12054015","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Abgabenhehlerei.
+**Abgabenhehlerei.**
 § 37. (1) Der Abgabenhehlerei macht sich schuldig, wer vorsätzlich
-- a) eine Sache, hinsichtlich welcher ein Schmuggel, eine Verzollungsumgehung, eine Verkürzung von Verbrauchsteuern (Branntweinaufschlag) oder von Eingangs- oder Ausgangsabgaben begangen wurde, oder Erzeugnisse aus Branntwein, hinsichtlich dessen ein solches Finanzvergehen begangen worden ist, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt;
-- b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, eine Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, oder Erzeugnisse aus Branntwein, hinsichtlich dessen das Finanzvergehen begangen worden ist, zu verheimlichen oder zu verhandeln.
-(2) Die Abgabenhehlerei wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages an Verbrauchsteuern (Branntweinaufschlag) oder an Eingangs- oder Ausgangsabgaben geahndet, die auf die verhehlten Sachen oder den Branntwein, der in den verhehlten inländischen Branntweinerzeugnissen enthalten ist, entfallen. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch die Branntweinerzeugnisse.
+- a) eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher ein Schmuggel, eine Verzollungsumgehung, eine Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen wurde, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt;
+- b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, um eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, zu verheimlichen oder zu verhandeln.
+(2) Die Abgabenhehlerei wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages an Verbrauchsteuern oder an Eingangs- oder Ausgangsabgaben geahndet, die auf die verhehlten Sachen oder die Sachen, die in den verhehlten Erzeugnissen enthalten sind, entfallen. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
 (3) Wer eine der im Abs. 1 bezeichneten Taten fahrlässig begeht, ist nur mit Geldstrafe bis zum Einfachen des Verkürzungsbetrages (Abs. 2) zu bestrafen.
 (4) Auf die Geldstrafen nach den Abs. 2 und 3 ist § 35 Abs. 4 zweiter Satz anzuwenden.
-(5) Die Abgabenhehlerei ist auch dann strafbar, wenn die Person, die den Schmuggel, die Verzollungsumgehung oder die Verkürzung von Verbrauchsteuern (Branntweinaufschlag) oder von Eingangs- oder Ausgangsabgaben begangen hat, nicht bestraft werden kann.
+(5) Die Abgabenhehlerei ist auch dann strafbar, wenn die Person, die den Schmuggel, die Verzollungsumgehung oder die Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen hat, nicht bestraft werden kann.
 
 ## Art. 1 § 38
-<!-- {"label":"Art. 1 § 38","id":"NOR12043069","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 38","id":"NOR12054016","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Strafe bei Vorliegen erschwerender Umstände.
+**Strafe bei Vorliegen erschwerender Umstände.**
 § 38. (1) Mit Geldstrafe bis zum Vierfachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen,
-- a) wer einen Schmuggel, eine Hinterziehung von Verbrauchsteuern (Branntweinaufschlag) oder von Eingangs- oder Ausgangsabgaben oder eine Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung);
+- a) wer einen Schmuggel, eine Hinterziehung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben
+oder eine Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung);
 - b) wer den Schmuggel als Mitglied einer Bande von mindestens drei Personen, die sich zum Schmuggeln verbunden haben, unter Mitwirkung (§ 11) eines anderen Bandenmitglieds begeht;
 - c) wer einen Schmuggel begeht, bei dem er oder mit seinem Wissen ein anderer an der Tat Beteiligter eine Waffe oder ein anderes Mittel bei sich führt, wobei es ihm darauf ankommt, damit den Widerstand einer Person zu überwinden oder zu verhindern.
-Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z. 4.
+Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
 (2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs. 1 bezeichneten erschwerenden Umstände umfaßt.
 
 ## Art. 1 § 39
@@ -405,73 +404,42 @@ Strafschärfung bei Rückfall.
 (2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrem Vollzug bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Bestrafte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft vollzogen worden, so beginnt die Frist erst mit Rechtskraft der Entscheidung.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
-## Art. 1 § 42
-<!-- {"label":"Art. 1 § 42","id":"NOR12043073","since":"1976-01-01"} -->
-
-Hinterziehung von Einnahmen des Branntweinmonopols
-oder des Salzmonopols.
-§ 42. (1) Der Hinterziehung von Monopoleinnahmen macht sich schuldig, wer vorsätzlich zu seinem oder eines anderen Vorteil
-- a) bewirkt, daß Branntwein oder Salz zu einem ermäßigten Verkaufspreis abgegeben oder, daß eine Erstattung von Kaufgeld anerkannt wird, obwohl die Voraussetzungen hiefür nicht vorliegen;
-- b) zu einem ermäßigten Verkaufspreis überlassenen Branntwein oder überlassenes Salz zu Zwecken verwendet, für die nach den Monopolvorschriften ein höherer als dieser ermäßigte Verkaufspreis vorgesehen ist;
-- c) vergällten Branntwein oder vergälltes Salz verbotswidrig einem Verfahren unterzieht, durch welches die Wirksamkeit des Vergällungsmittels beseitigt oder in einem solchen Maß gemindert wird, daß dadurch die gewährte Preisermäßigung ihre Berechtigung verliert.
-(2) Die Hinterziehung von Monopoleinnahmen wird mit einer Geldstrafe bis zum Zweifachen des Einnahmenausfalles geahndet, welcher der Monopolverwaltung durch die strafbare Handlung erwachsen ist. Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch Branntweinerzeugnisse.
-
-## Art. 1 § 43
-<!-- {"label":"Art. 1 § 43","id":"NOR12043074","since":"1959-01-01"} -->
-
-Fahrlässige Verkürzung von Einnahmen des Branntweinmonopols
-oder des Salzmonopols.
-§ 43. (1) Der fahrlässigen Verkürzung von Monopoleinnahmen macht sich schuldig, wer die im § 42 bezeichneten strafbaren Handlungen fahrlässig begeht.
-(2) Die fahrlässige Verkürzung von Monopoleinnahmen wird mit einer Geldstrafe bis zum Einfachen des Einnahmenausfalles (§ 42 Abs. 2) geahndet.
-
 ## Art. 1 § 44
-<!-- {"label":"Art. 1 § 44","id":"NOR12043075","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 44","id":"NOR12054017","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Vorsätzliche Eingriffe in die Rechte des Branntweinmonopols,
-des Salzmonopols oder des Tabakmonopols.
+**Vorsätzliche Eingriffe in die Rechte des Alkoholmonopols, des Salzmonopols oder des Tabakmonopols**
 § 44. (1) Des vorsätzlichen Eingriffes in Monopolrechte macht sich schuldig, wer zu seinem oder eines anderen Vorteil vorsätzlich
-- a) die in den Vorschriften über das Branntweinmonopol der Monopolverwaltung vorbehaltenen Rechte dadurch verletzt,
-  - aa) daß er aus den den Monopolbrennereien vorbehaltenen Stoffen Branntwein herstellt,
-  - bb) daß er Branntwein reinigt,
-  - cc) daß er bewirkt, daß ablieferungspflichtiger Branntwein nicht oder nicht zur Gänze oder nicht rechtzeitig abgenommen wird,
-  - dd) daß er mit Branntwein handelt
-oder zum Schutz der Rechte des Branntweinmonopols nach den einschlägigen Vorschriften bestehende Gebote und Verbote verletzt;
-- b) die in den Vorschriften über das Salzmonopol oder das Tabakmonopol enthaltenen Verbote der Erzeugung, Herstellung, Gewinnung, Bearbeitung, Verwendung, Verpfändung oder Veräußerung von Monopolgegenständen oder des Handels mit Monopolgegenständen verletzt; hievon ausgenommen ist der Handel mit den von der Monopolverwaltung in den Verkehr gebrachten Tabakerzeugnissen;
-- c) Monopolgegenstände (§ 17 Abs. 4) einem monopolrechtlichen Einfuhr-, Ausfuhr- oder Durchfuhrverbot zuwider ein-, aus- oder durchführt.
-(2) Der vorsätzliche Eingriff in staatliche Monopolrechte wird mit einer Geldstrafe bis zum Einfachen der Bemessungsgrundlage geahndet.
-Die Bemessungsgrundlage ist zu errechnen:
-- a) bei vorsätzlichen Eingriffen in das Branntweinmonopol nach dem höchsten Verkaufspreis für unverarbeiteten Branntwein, berechnet nach der im Branntwein oder im Branntweinerzeugnis enthaltenen Weingeistmenge,
-- b) bei vorsätzlichen Eingriffen in das Salzmonopol nach dem höchsten Inlandverschleißpreis für Speisesalz,
+- a) die in den Vorschriften über das Alkoholmonopol, das Salzmonopol oder das Tabakmonopol enthaltenen Gebote oder Verbote hinsichtlich der Erzeugung, Herstellung, Gewinnung, Bearbeitung, Verwendung, Verpfändung oder Veräußerung von Monopolgegenständen oder des Handels mit Monopolgegenständen verletzt; hievon ausgenommen ist der Handel mit den von der Monopolverwaltung in den Verkehr gebrachten Tabakerzeugnissen;
+- b) Monopolgegenstände (§ 17 Abs. 4) einem monopolrechtlichen Einfuhr- oder Ausfuhrverbot zuwider ein- oder ausführt.
+(2) Der vorsätzliche Eingriff in Monopolrechte wird mit einer Geldstrafe bis zum Einfachen der Bemessungsgrundlage geahndet. Die Bemessungsgrundlage ist zu errechnen:
+- a) bei vorsätzlichen Eingriffen in das Alkoholmonopol nach dem höchsten Verkaufspreis für unverarbeiteten Alkohol, berechnet nach der im Alkohol oder in einer alkoholhaltigen Ware enthaltenen Alkoholmenge,
+- b) bei vorsätzlichen Eingriffen in das Salzmonopol nach dem gemeinen Wert für Speisesalz,
 - c) bei vorsätzlichen Eingriffen in das Tabakmonopol für Monopolgegenstände, für die ein Inlandverschleißpreis festgesetzt ist, nach diesem, für andere Monopolgegenstände nach dem Inlandverschleißpreis der nach Beschaffenheit und Qualität am nächsten kommenden Monopolgegenstände und, wenn ein solcher Vergleich nicht möglich ist, nach dem gemeinen Wert.
-(3) Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte, Vorrichtungen und Branntweinerzeugnisse.
+(3) Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 45
-<!-- {"label":"Art. 1 § 45","id":"NOR12043076","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 45","id":"NOR12054018","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Fahrlässige Eingriffe in die Rechte des Branntweinmonopols,
-des Salzmonopols oder des Tabakmonopols.
-§ 45. (1) Des fahrlässigen Eingriffes in Monopolrechte macht sich schuldig, wer die im § 44 bezeichneten Handlungen und Unterlassungen fahrlässig begeht.
-(2) Der fahrlässige Eingriff in Monopolrechte wird mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage nach § 44 Abs. 2 geahndet.
+**Fahrlässige Eingriffe in die Rechte des Alkoholmonopols, des Salzmonopols oder des Tabakmonopols.**
+§45. (1) Des fahrlässigen Eingriffes in Monopolrechte macht sich schuldig, wer die im §44 bezeichneten Handlungen und Unterlassungen fahrlässig begeht.
+(2) Der fahrlässige Eingriff in Monopolrechte wird mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage nach §44 Abs.2 geahndet.
 
 ## Art. 1 § 46
-<!-- {"label":"Art. 1 § 46","id":"NOR12043077","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 46","id":"NOR12054019","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Monopolhehlerei.
-§ 46. (1) Der Monopolhehlerei macht sich schuldig, wer vorsätzlich
-- a) Monopolgegenstände (§ 17 Abs. 4), hinsichtlich welcher Monopoleinnahmen verkürzt wurden oder in Monopolrechte eingegriffen wurde, oder Erzeugnisse aus Branntwein, der Gegenstand einer Verkürzung von Monopoleinnahmen oder eines Monopoleingriffes war, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt,
-- b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, eine Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, oder Erzeugnisse aus Branntwein, hinsichtlich dessen das Finanzvergehen begangen worden ist, zu verheimlichen oder zu verhandeln.
-(2) Die Monopolhehlerei wird mit einer Geldstrafe geahndet, und zwar
-- a) bei Verkürzung von Monopoleinnahmen bis zum Zweifachen des Einnahmenausfalles (§ 42 Abs. 2),
-- b) bei einem Monopoleingriff bis zum Einfachen der Bemessungsgrundlage (§ 44 Abs. 2).
-Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch die Branntweinerzeugnisse.
-(3) Wer eine der im Abs. 1 bezeichneten Taten fahrlässig begeht, ist mit einer Geldstrafe bis zum Einfachen des Einnahmenausfalles (§ 42 Abs. 2) oder bis zur Hälfte der Bemessungsgrundlage (§ 44 Abs. 2) zu bestrafen.
-(4) Die Monopolhehlerei ist ohne Rücksicht darauf strafbar, ob die Verkürzung von Monopoleinnahmen oder der Eingriff in Monopolrechte geahndet werden kann.
+**Monopolhehlerei.**
+§ 46. (1) Der Monopolhehlerei macht sich schuldig wer vorsätzlich
+- a) Monopolgegenstände (§ 17 Abs. 4) oder Erzeugnisse aus Monopolgegenständen, hinsichtlich welcher in Monopolrechte eingegriffen wurde, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt,
+- b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, zu verheimlichen oder zu verhandeln.
+(2) Die Monopolhehlerei wird mit einer Geldstrafe bis zum Einfachen der Bemessungsgrundlage (§ 44 Abs. 2) geahndet. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
+(3) Wer eine der im Abs. 1 bezeichneten Taten fahrlässig begeht, ist mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage (§ 44 Abs. 2) zu bestrafen.
+(4) Die Monopolhehlerei ist ohne Rücksicht darauf strafbar, ob der Eingriff in Monopolrechte geahndet werden kann.
 
 ## Art. 1 § 47
-<!-- {"label":"Art. 1 § 47","id":"NOR12049667","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 47","id":"NOR12054020","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-Strafschärfung bei Rückfall.
-§ 47. (1) Ist der Täter schon zweimal wegen eines der in den §§ 42, 44 oder 46 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
+**Strafschärfung bei Rückfall.**
+§ 47. (1) Ist der Täter schon zweimal wegen eines der in den §§ 44 oder 46 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
 (2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrem Vollzug bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Bestrafte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft vollzogen worden, so beginnt die Frist erst mit Rechtskraft der Entscheidung.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
@@ -485,6 +453,17 @@ Verletzung der Verschlußsicherheit.
 - c) Beförderungsmittel, die nach den zollrechtlichen Vorschriften zur Beförderung von Waren unter Zollverschluß zugelassen wurden, so verändert, daß die Voraussetzungen für eine solche Zulassung nicht mehr gegeben sind;
 - d) Beförderungsmittel, die mit geheimen oder schwer zu entdeckenden, zur Aufnahme von Waren geeigneten Räumen oder mit geheimen oder schwer zu entdeckenden Zugängen versehen sind, entgegen den zollrechtlichen Vorschriften verwendet.
 (2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 200.000 S, bei fahrlässiger Begehung 50.000 S beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 272 StGB.
+
+## Art. 1 § 48a
+<!-- {"label":"Art. 1 § 48a","id":"NOR12054021","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+
+Herbeiführung unrichtiger Präferenznachweise
+§ 48a. (1) Der Herbeiführung unrichtiger Präferenznachweise macht sich schuldig, wer
+- 1. in einem Verfahren zur Erteilung eines Präferenznachweises oder
+- 2. bei Ausstellung eines Präferenznachweises oder einer Lieferantenerklärung oder
+- 3. in einem Nachprüfungsverfahren
+vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder unrichtige oder unvollständige Unterlagen vorlegt.
+(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 400 000 S, bei fahrlässiger Begehung 40 000 S beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 228 StGB.
 
 ## Art. 1 § 49
 <!-- {"label":"Art. 1 § 49","id":"NOR12043080","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -502,15 +481,15 @@ Verletzung der Verschlußsicherheit.
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50.000 S geahndet.
 
 ## Art. 1 § 51
-<!-- {"label":"Art. 1 § 51","id":"NOR12043082","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 51","id":"NOR12054022","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 § 51. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich
 - a) eine abgaben- oder monopolrechtliche Anzeige-, Offenlegungs- oder Wahrheitspflicht verletzt,
 - b) eine abgaben- oder monopolrechtliche Verwendungspflicht verletzt,
 - c) eine abgaben- oder monopolrechtliche Pflicht zur Führung oder Aufbewahrung von Büchern oder sonstigen Aufzeichnungen verletzt,
 - d) eine abgaben- oder monopolrechtliche Pflicht zur Ausstellung oder Aufbewahrung von Belegen verletzt,
-- e) Maßnahmen der in den Abgaben- oder Monopolvorschriften vorgesehenen amtlichen Aufsicht erschwert oder verhindert oder die Pflicht, an solchen Maßnahmen mitzuwirken, verletzt,
-- f) eine zollrechtliche Stellungspflicht, eine zollrechtliche Beschränkung für den Zollgrenzbezirk oder eine zollrechtliche Verkehrsbeschränkung verletzt.
+- e) Maßnahmen der in den Abgaben- oder Monopolvorschriften vorgesehenen Zollaufsicht oder sonstigen amtlichen Aufsicht erschwert oder verhindert oder die Pflicht, an solchen Maßnahmen mitzuwirken, verletzt,
+- f) eine zollrechtliche Gestellungspflicht verletzt.
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50.000 S geahndet.
 
 ## Art. 1 § 52
@@ -521,20 +500,19 @@ Selbstverschuldete Berauschung.
 (2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 20.000 S geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
-<!-- {"label":"Art. 1 § 53","id":"NOR12043084","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 53","id":"NOR12054023","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 ZWEITER ABSCHNITT.
 Finanzstrafverfahren.
 ERSTER UNTERABSCHNITT.
 Gemeinsame Bestimmungen.
-Abgrenzung der gerichtlichen von der
-finanzstrafbehördlichen Zuständigkeit.
+**Abgrenzung der gerichtlichen von der finanzstrafbehördlichen Zuständigkeit.**
 § 53. (1) Das Gericht ist zur Ahndung von Finanzvergehen zuständig,
 - a) wenn sich die Strafe wegen erschwerender Umstände nach § 38 richtet,
 - b) wenn das Finanzvergehen vorsätzlich begangen wurde und der Wertbetrag, nach dem sich die Strafdrohung richtet (strafbestimmender Wertbetrag), 1 Million Schilling übersteigt oder wenn die Summe der strafbestimmenden Wertbeträge aus mehreren zusammentreffenden vorsätzlich begangenen Finanzvergehen 1 Million Schilling übersteigt und alle diese Vergehen in die örtliche und sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
 (2) Im Abs. 1 lit. b tritt an die Stelle des Wertbetrages von 1 Million Schilling der Wertbetrag von 500 000 S in den Fällen
 - a) des Schmuggels und der Hinterziehung von Eingangs- oder Ausgangsabgaben (§ 35),
-- b) der Abgabenhehlerei nach § 37 Abs. 1 mit Sachen, hinsichtlich derer ein Schmuggel, eine Verzollungsumgehung oder eine Verkürzung von Eingangs- oder Ausgangsabgaben begangen wurde.
+- b) der Abgabenhehlerei nach § 37 Abs. 1 mit Sachen oder mit Erzeugnissen aus Sachen, hinsichtlich derer ein Schmuggel, eine Verzollungsumgehung oder eine Verkürzung von Eingangs- oder Ausgangsabgaben begangen wurde.
 (3) Ist das Gericht nach den Abs. 1 oder 2 zur Ahndung von Finanzvergehen zuständig, so ist es auch zur Ahndung von mit diesen zusammentreffenden anderen Finanzvergehen zuständig, wenn alle diese Vergehen in die örtliche und sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
 (4) Die Zuständigkeit des Gerichts zur Durchführung des Strafverfahrens gegen den Täter begründet auch dessen Zuständigkeit für die Durchführung des Strafverfahrens gegen die anderen vorsätzlich an der Tat Beteiligten. Wird jemand nach dieser Bestimmung ausschließlich wegen eines sonst in die Zuständigkeit der Finanzstrafbehörde fallenden Finanzvergehens rechtskräftig verurteilt, so sind mit dieser Verurteilung nicht die Folgen einer gerichtlichen Verurteilung, sondern nur die einer Ahndung durch die Finanzstrafbehörde verbunden; dies ist im Urteil festzustellen.
 (5) Finanzordnungswidrigkeiten und die selbstverschuldete Berauschung (§ 52) hat das Gericht niemals zu ahnden.
@@ -580,18 +558,18 @@ Allgemeine Bestimmungen.
 (4) (Anm.: Aufgehoben durch Art. I Z 24 lit. b BG, BGBl. Nr. 335/1975)
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR12043089","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR12054024","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-II. Hauptstück.
+**II. Hauptstück.**
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
-A. Zuständigkeit.
+**A. Zuständigkeit.**
 § 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
-- a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden, und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, die Zollämter Wien, Linz, Salzburg, Graz, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen im Bereich der diesen Zollämtern übergeordneten Finanzlandesdirektionen begangen oder entdeckt worden sind;
-- b) für Abgabenhehlerei und Monopolhehlerei mit Waren oder Monopolgegenständen, mit denen ein Finanzvergehen bei der Einfuhr begangen wurde, oder mit Erzeugnissen aus Branntwein, der Gegenstand eines bei der Einfuhr begangenen Finanzvergehens war, die unter lit. a bezeichneten Zollämter, wenn die Abgabenhehlerei oder Monopolhehlerei im Bereich der diesen Zollämtern übergeordneten Finanzlandesdirektionen begangen oder entdeckt worden ist;
-- c) in allen übrigen Fällen der Abgabenhehlerei oder Monopolhehlerei die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der Monopolvorschriften zuständigen Finanzämter, in deren Bereich die Tat begangen oder entdeckt worden ist;
+- a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, die Hauptzollämter Wien, Linz, Salzburg, Graz, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
+- b) für Abgabenhehlerei und Monopolhehlerei die unter lit. a bezeichneten Zollämter, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
+- c) (Anm.: aufgehoben durch BGBl. Nr. 681/1994)
 - d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
 - e) in den Fällen der §§ 39 und 40 die Finanzämter für Gebühren und Verkehrsteuern in Wien, Linz, Salzburg, Graz, Klagenfurt und Innsbruck sowie das Finanzamt Feldkirch, wenn diese Finanzvergehen im Bereich der diesen Finanzämtern übergeordneten Finanzlandesdirektionen begangen oder entdeckt worden sind;
-- f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgaben- oder Monopolvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
+- f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
 - g) für die unter lit. a und b angeführten Finanzvergehen im vereinfachten Verfahren gemäß § 146 außer den unter lit. a bezeichneten Zollämtern auch alle anderen Zollämter, wenn sie solche Finanzvergehen entdecken oder auf andere Weise von ihnen zuerst Kenntnis erlangen.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
 - a) wenn sich die Strafe wegen Rückfalls nach den §§ 41 oder 47 richtet oder wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 150 000 S, bei allen übrigen Finanzvergehen 300 000 S übersteigt,
@@ -775,15 +753,16 @@ Aufdeckung und Verfolgung der Finanzvergehen.
 § 81. Alle Dienststellen der Gebietskörperschaften mit behördlichem Aufgabenbereich sind verpflichtet, die entweder von ihnen selbst wahrgenommenen oder sonst zu ihrer Kenntnis gelangten Finanzvergehen der nächsten Finanzstrafbehörde erster Instanz mitzuteilen.
 
 ## Art. 1 § 82
-<!-- {"label":"Art. 1 § 82","id":"NOR12043113","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 82","id":"NOR12054025","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 § 82. (1) Die Finanzstrafbehörde erster Instanz hat die ihr gemäß §§ 80 oder 81 zukommenden Verständigungen und Mitteilungen darauf zu prüfen, ob genügende Verdachtsgründe für die Einleitung eines Finanzstrafverfahrens gegeben sind. Das gleiche gilt, wenn sie in anderer Weise, insbesondere aus eigener Wahrnehmung vom Verdacht eines Finanzvergehens Kenntnis erlangt. Die Prüfung ist nach den für die Feststellung des maßgebenden Sachverhalts im Untersuchungsverfahren geltenden Bestimmungen vorzunehmen.
 (2) Ergibt diese Prüfung, daß für die Durchführung des Strafverfahrens das Gericht zuständig ist, so hat die Finanzstrafbehörde das Finanzvergehen ungesäumt der Staatsanwaltschaft anzuzeigen und eine weitere Tätigkeit nur so weit zu entfalten, als dies § 197 vorsieht.
 (3) Ergibt die Prüfung gemäß Abs. 1, daß die Durchführung des Strafverfahrens nicht in die Zuständigkeit des Gerichtes fällt, so hat die Finanzstrafbehörde erster Instanz das Strafverfahren einzuleiten. Von der Einleitung eines Strafverfahrens hat sie nur dann abzusehen und darüber einen Aktenvermerk mit Begründung aufzunehmen,
 - a) wenn die Tat mangels ausreichender Anhaltspunkte voraussichtlich nicht erwiesen werden kann,
 - b) wenn die Tat kein Finanzvergehen bildet,
-- c) wenn der Verdächtige die ihm zur Last gelegte Tat nicht begangen hat oder Umstände vorliegen, welche die Tat rechtfertigen, die Schuld des Täters ausschließen, die Strafbarkeit ausschließen oder aufheben, oder
-- d) wenn Umstände vorliegen, welche die Verfolgung des Täters hindern.
+- c) wenn der Verdächtige die ihm zur Last gelegte Tat nicht begangen hat oder Umstände vorliegen, welche die Tat rechtfertigen, die Schuld des Täters ausschließen, die Strafbarkeit ausschließen oder aufheben,
+- d) wenn Umstände vorliegen, welche die Verfolgung des Täters hindern, oder
+- e) wenn die Tat im Ausland begangen und der Täter dafür schon im Ausland gestraft worden ist und nicht anzunehmen ist, daß die Finanzstrafbehörde eine strengere Strafe verhängen werde.
 
 ## Art. 1 § 83
 <!-- {"label":"Art. 1 § 83","id":"NOR12043114","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -883,10 +862,10 @@ C. Beschlagnahme.
 - b) wenn bezüglich des Inhalts der Sendungen der Verdacht eines Schmuggels oder einer Hinterziehung von Eingangs- oder Ausgangsabgaben besteht.
 
 ## Art. 1 § 90
-<!-- {"label":"Art. 1 § 90","id":"NOR12043120","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 90","id":"NOR12054026","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 § 90. (1) Die beschlagnahmten Gegenstände sind amtlich zu verwahren. Bereitet die amtliche Verwahrung Schwierigkeiten, so sind die Gegenstände einer dritten Person in Verwahrung zu geben; sie können aber auch dem bisherigen Inhaber belassen werden, wenn hiedurch der Zweck der Beschlagnahme nicht gefährdet wird. In solchen Fällen ist ein Verbot zu erlassen, über die Gegenstände zu verfügen, wobei hinsichtlich der Benützung, Pflege und Wertsicherung der Gegenstände die erforderlichen Bedingungen und Auflagen festzulegen sind. Die Gegenstände können auch durch amtliche Verschlüsse gesichert werden.
-(2) Unterliegen die beschlagnahmten Gegenstände raschem Verderben oder einer erheblichen Wertminderung oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren, so können sie von der Finanzstrafbehörde erster Instanz wie finanzbehördlich gepfändete Gegenstände verwertet werden; im Zollgrenzbezirk beschlagnahmte Gegenstände, die raschem Verderben unterliegen, können auch von Organen der Zollgrenzdienststellen im kurzem Weg bestmöglich verwertet werden. Der Beschuldigte und der Eigentümer sind tunlichst vor der Verwertung zu verständigen. Der Erlös tritt an die Stelle der veräußerten Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
+(2) Unterliegen die beschlagnahmten Gegenstände raschem Verderben oder einer erheblichen Wertminderung oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren, so können sie von der Finanzstrafbehörde erster Instanz wie finanzbehördlich gepfändete Gegenstände verwertet werden; in Grenznähe beschlagnahmte Gegenstände, die raschem Verderben unterliegen, können auch von Organen der Zollgrenzdienststellen im kurzem Weg bestmöglich verwertet werden. Der Beschuldigte und der Eigentümer sind tunlichst vor der Verwertung zu verständigen. Der Erlös tritt an die Stelle der veräußerten Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
 (3) Die Verwertung nach Abs. 2 hat jedoch solange zu unterbleiben, als die verfallsbedrohten Gegenstände für Beweiszwecke benötigt werden.
 
 ## Art. 1 § 91
@@ -1102,10 +1081,10 @@ Gang des Verfahrens.
 § 119. Zur Untersuchung des Sachverhaltes kann die Finanzstrafbehörde erster Instanz Ermittlungen und Beweisaufnahmen jeder Art selbst durchführen oder andere Dienststellen der Bundesfinanzverwaltung um deren Durchführung ersuchen.
 
 ## Art. 1 § 120
-<!-- {"label":"Art. 1 § 120","id":"NOR12043150","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 120","id":"NOR12054027","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 § 120. (1) Die Finanzstrafbehörde erster Instanz ist berechtigt, zur Durchführung der Finanzstrafrechtspflege mit allen Dienststellen der Gebietskörperschaften einschließlich jener der Post- und Telegraphenverwaltung, ferner mit anderen Körperschaften des öffentlichen Rechtes und mit der Oesterreichischen Nationalbank in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartige Ersuchschreiben sind mit möglichster Beschleunigung zu beantworten oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
-(2) Die Beantwortung von Ersuchschreiben gemäß Abs. 1, die sich auf Straftaten einer bestimmten Person beziehen, darf mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung Bundesinteressen, die entsprechend zu begründen sind, entgegenstehen.
+(2) Die Beantwortung von Ersuchschreiben gemäß Abs. 1, die sich auf Straftaten einer bestimmten Person beziehen, darf mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
 
 ## Art. 1 § 121
 <!-- {"label":"Art. 1 § 121","id":"NOR12043151","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1126,9 +1105,9 @@ Gang des Verfahrens.
 (2) An Entscheidungen der Gerichte, mit denen im Finanzstrafverfahren auftauchende privatrechtliche Vorfragen als Hauptfragen entschieden worden sind, sind die Finanzstrafbehörden nicht gebunden, es sei denn, daß in dem Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## Art. 1 § 124
-<!-- {"label":"Art. 1 § 124","id":"NOR12043154","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 124","id":"NOR12054028","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§ 124. (1) Wenn im Zuge des Untersuchungsverfahrens festgestellt wird, daß die dem Beschuldigten zur Last gelegte Tat nicht erwiesen werden kann oder daß einer der im § 82 Abs. 3 lit. b bis d genannten Gründe vorliegt, so hat die Finanzstrafbehörde erster Instanz das Strafverfahren mit Bescheid einzustellen. Ausfertigungen des Bescheides sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen. Gegen diesen Bescheid ist ein Rechtsmittel unzulässig.
+§ 124. (1) Wenn im Zuge des Untersuchungsverfahrens festgestellt wird, daß die dem Beschuldigten zur Last gelegte Tat nicht erwiesen werden kann oder daß einer der im § 82 Abs. 3 lit. b bis e genannten Gründe vorliegt, so hat die Finanzstrafbehörde erster Instanz das Strafverfahren mit Bescheid einzustellen. Ausfertigungen des Bescheides sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen. Gegen diesen Bescheid ist ein Rechtsmittel unzulässig.
 (2) Ergibt das Untersuchungsverfahren, daß die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat obliegt (§ 58 Abs. 2), so hat der Vorstand der Finanzstrafbehörde erster Instanz einen Amtsbeauftragten zu bestellen. Dieser hat die Akten dem Spruchsenat mit seiner schriftlichen Stellungnahme zu den Ergebnissen des Untersuchungsverfahrens zuzuleiten. Die Stellungnahme hat insbesondere die deutliche Beschreibung der dem Beschuldigten zur Last gelegten Tat unter Angabe der anzuwendenden Strafvorschrift und des strafbestimmenden Wertbetrages zu enthalten und die Beweismittel zu bezeichnen. Ausfertigungen der Stellungnahme sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
 
 ## Art. 1 § 125
@@ -1222,10 +1201,10 @@ Die Öffentlichkeit ist auszuschließen:
 (3) Die Verhandlungsniederschrift ist vom Verhandlungsleiter und vom Schriftführer zu unterfertigen. Dem Beschuldigten und den Nebenbeteiligten ist auf ihr spätestens unmittelbar nach Beginn der mündlichen Verhandlung gestelltes Verlangen eine Ausfertigung dieser Niederschrift auszufolgen.
 
 ## Art. 1 § 136
-<!-- {"label":"Art. 1 § 136","id":"NOR12043166","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 136","id":"NOR12054034","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-C. Inhalt des Erkenntnisses.
-§ 136. Wenn einer der im § 82 Abs. 3 lit. b bis d genannten Gründe vorliegt oder wenn die dem Beschuldigten zur Last gelegte Tat nicht erwiesen werden kann, ist im Erkenntnis die Einstellung des Strafverfahrens auszusprechen. Sonst ist im Erkenntnis über Schuld und Strafe zu entscheiden.
+**C. Inhalt des Erkenntnisses.**
+§ 136. Wenn einer der im § 82 Abs. 3 lit. b bis e genannten Gründe vorliegt oder wenn die dem Beschuldigten zur Last gelegte Tat nicht erwiesen werden kann, ist im Erkenntnis die Einstellung des Strafverfahrens auszusprechen. Sonst ist im Erkenntnis über Schuld und Strafe zu entscheiden.
 
 ## Art. 1 § 137
 <!-- {"label":"Art. 1 § 137","id":"NOR12043167","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1240,19 +1219,19 @@ C. Inhalt des Erkenntnisses.
 - g) das Datum der mündlichen Verkündung, sonst das Datum der Unterfertigung.
 
 ## Art. 1 § 138
-<!-- {"label":"Art. 1 § 138","id":"NOR12043168","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 138","id":"NOR12054029","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§ 138. (1) Der Spruch hat, soweit er auf Einstellung lautet, die dem Beschuldigten zur Last gelegte Tat zu bezeichnen und die Einstellung des Strafverfahrens anzuordnen.
+§138. (1) Der Spruch hat, soweit er auf Einstellung lautet, die dem Beschuldigten zur Last gelegte Tat zu bezeichnen und die Einstellung des Strafverfahrens anzuordnen.
 (2) Der Spruch hat, soweit er nicht auf Einstellung lautet, zu enthalten:
 - a) die Bezeichnung der Tat, die als erwiesen angenommen wird;
 - b) die angewendete Strafvorschrift;
-- c) den Ausspruch über die Strafe; in den Fällen des § 24 Abs. 2 den Ausspruch über den Aufschub der Strafe;
-- d) die Anrechnung einer allfälligen vorläufigen Verwahrung oder Untersuchungshaft (§ 23 Abs. 4);
-- e) den Ausspruch über den Kostenersatz (§ 185);
+- c) den Ausspruch über die Strafe; in den Fällen des §24 Abs.2 den Ausspruch über den Aufschub der Strafe;
+- d) die Anrechnung einer allfälligen vorläufigen Verwahrung oder Untersuchungshaft (§23 Abs.4) oder einer im Ausland verbüßten Strafe (§23 Abs.6);
+- e) den Ausspruch über den Kostenersatz (§185);
 - f) die allfällige Feststellung, daß bestimmte Personen den Verfall gegen sich gelten zu lassen haben;
-- g) die allfällige Entscheidung darüber, welche Pfand- oder Zurückbehaltungsrechte Dritter an für verfallen erklärten Gegenständen anerkannt oder nicht anerkannt werden, in welcher Höhe die gesicherten Forderungen anerkannt werden und welcher Rang ihnen zukommt; werden sie anerkannt, so ist auch auszusprechen, daß der festgesetzte Wertsatz (§ 19 Abs. 3) nur mit dem Betrag einzufordern ist, der zur Befriedigung der anerkannten Forderungen aus dem Verwertungserlös aufgewendet wird;
-- h) die allfällige Feststellung, daß eine Haftungspflicht für die verhängte Geldstrafe und den auferlegten Wertersatz gemäß § 28 gegeben ist, und die Nennung der Haftungsbeteiligten;
-- i) in den Fällen des § 122 Abs. 2 den Vorbehalt der Entscheidung.
+- g) die allfällige Entscheidung darüber, welche Pfand- oder Zurückbehaltungsrechte Dritter an für verfallen erklärten Gegenständen anerkannt oder nicht anerkannt werden, in welcher Höhe die gesicherten Forderungen anerkannt werden und welcher Rang ihnen zukommt; werden sie anerkannt, so ist auch auszusprechen, daß der festgesetzte Wertsatz (§19 Abs.3) nur mit dem Betrag einzufordern ist, der zur Befriedigung der anerkannten Forderungen aus dem Verwertungserlös aufgewendet wird;
+- h) die allfällige Feststellung, daß eine Haftungspflicht für die verhängte Geldstrafe und den auferlegten Wertersatz gemäß §28 gegeben ist, und die Nennung der Haftungsbeteiligten;
+- i) in den Fällen des §122 Abs.2 den Vorbehalt der Entscheidung.
 
 ## Art. 1 § 139
 <!-- {"label":"Art. 1 § 139","id":"NOR12043169","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1307,12 +1286,12 @@ C. Inhalt des Erkenntnisses.
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR12043176","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR12054030","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
-§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 8 000 S verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
+§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 10 000 S verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - a) Finanzordnungswidrigkeiten,
-- b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. c, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 4 000 S nicht übersteigt.
+- b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. b, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 5 000 S nicht übersteigt.
 
 ## Art. 1 § 147
 <!-- {"label":"Art. 1 § 147","id":"NOR12043177","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1541,10 +1520,10 @@ C. Besondere Bestimmungen.
 § 173. Stirbt der Beschuldigte vor Eintritt der Rechtskraft des Erkenntnisses (der Strafverfügung), so ist das Strafverfahren einzustellen. Stirbt der Bestrafte nach Rechtskraft des Erkenntnisses (der Strafverfügung), so geht die Verbindlichkeit zur Entrichtung von Geldstrafen, Wertersätzen und Kosten nicht auf die Erben über.
 
 ## Art. 1 § 174
-<!-- {"label":"Art. 1 § 174","id":"NOR12043204","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 174","id":"NOR12054031","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 § 174. (1) Verfallene Gegenstände sind unter sinngemäßer Anwendung der Bestimmungen der Abgabenexekutionsordnung über die Verwertung gepfändeter beweglicher Sachen zu verwerten. Sie können aber auch, wenn sie nicht nach § 171 Abs. 4 zu verwerten sind, für die Deckung des Sachaufwandes des Bundes verwendet werden. Gegenstände, die weder verwertet noch verwendet werden können, sind zu vernichten.
-(2) Im Zollgrenzbezirk für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
+(2) In Grenznähe für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
 
 ## Art. 1 § 175
 <!-- {"label":"Art. 1 § 175","id":"NOR12052695","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1736,13 +1715,13 @@ Zu den §§ 9 und 10.
 § 196a. Die Führung von Vorerhebungen und Voruntersuchungen wegen Finanzvergehen, deren Ahndung dem Gericht zusteht, obliegt den Gerichtshöfen erster Instanz. Die Hauptverhandlung und Urteilsfällung obliegt dem Schöffengericht.
 
 ## Art. 1 § 197
-<!-- {"label":"Art. 1 § 197","id":"NOR12043228","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 197","id":"NOR12054032","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 Zu den §§ 24 und 26.
 § 197. (1) Die Gerichte und die Staatsanwaltschaften können bei der Verfolgung der Finanzvergehen die Hilfe der Finanzstrafbehörden, der Zollämter, der Zollwache und ihrer Organe in Anspruch nehmen. Der Hilfe der Sicherheitsbehörden und ihrer Organe dürfen sich die Gerichte und Staatsanwaltschaften nur bedienen, wenn die Finanzstrafbehörden, die Zollämter, die Zollwache oder ihre Organe nicht rechtzeitig zu erreichen sind; sie können sich aber der Sicherheitsbehörden und ihrer Organe stets bedienen, wenn das aufzuklärende Finanzvergehen zugleich auch den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, die kein Finanzvergehen ist.
 (2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung haben, soweit im Abs. 3 nicht anderes bestimmt ist, eine Tätigkeit zur Aufklärung des Vergehens nur so weit zu entfalten, als das Gericht oder die Staatsanwaltschaft darum ersucht.
 (3) Unter den Voraussetzungen der §§ 85, 89, 93, 99 Abs. 2 und 172 können die dort genannten Behörden und Organe Festnahmen, Beschlagnahmen, Personendurchsuchungen, Prüfungen (Nachschauen) und Sicherstellungen vornehmen und auch sonstige Amtshandlungen setzen, wenn diese Maßnahmen keinen Aufschub gestatten und das unverzügliche Einschreiten des Untersuchungsrichters nicht erwirkt werden kann; sie haben aber von ihrem Einschreiten und dessen Ergebnis dem zuständigen Staatsanwalt oder Untersuchungsrichter sogleich Mitteilung zu machen. Hausdurchsuchungen dürfen Organe der Finanzstrafbehörden nur auf richterlichen Befehl vornehmen. Wenn die Einholung des richterlichen Befehles wegen Gefahr im Verzug untunlich ist, so haben sie die Sicherheitsbehörden oder deren Organe um die Vornahme der Hausdurchsuchung zu ersuchen. Die den Organen der Zollämter und der Zollwache in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
-(4) Personen, die nach Abs. 3 festgenommen wurden, sind durch die Finanzstrafbehörde erster Instanz ungesäumt zu vernehmen und, wenn sich dabei ergibt, daß kein Grund zu ihrer weiteren Verwahrung vorhanden sei, sogleich freizulassen, sonst aber binnen 48 Stunden dem Untersuchungsrichter zu überantworten. Für die nach Abs. 3 erfolgten Beschlagnahmen und Sicherstellungen gilt § 54 Abs. 2 sinngemäß mit der Maßgabe, daß die Frist von sechs Wochen vom Zeitpunkt der Beschlagnahme oder der Sicherstellung an zu rechnen ist.
+(4) Personen, die nach Abs. 3 festgenommen wurden, sind durch die Finanzstrafbehörde erster Instanz unverzüglich zur Sache sowie zu den Voraussetzungen der Verwahrungshaft zu vernehmen und, wenn sich dabei ergibt, daß kein Grund zur weiteren Anhaltung vorhanden ist, sogleich freizulassen. Ist jedoch die weitere Anhaltung des Festgenommenen erforderlich so ist er ohne unnötigen Aufschub, längstens aber binnen 48 Stunden nach der Festnahme dem zuständigen Gericht einzuliefern. In diesem Fall ist rechtzeitig der Staatsanwalt zu verständigen; erklärt dieser, daß er keinen Antrag auf Verhängung der Untersuchungshaft stellen werde, so ist der Festgenommene sogleich freizulassen. Eine vorläufige Abnahme der Reisepapiere oder der zur Führung eines Fahrzeuges erforderlichen Papiere mit Zustimmung des Staatsanwaltes nach § 177 Abs. 3 StPO obliegt der Finanzstrafbehörde erster Instanz. Für die nach Abs. 3 erfolgten Beschlagnahmen und Sicherstellungen gilt § 54 Abs. 2 sinngemäß mit der Maßgabe, daß die Frist von sechs Wochen vom Zeitpunkt der Beschlagnahme oder der Sicherstellung an zu rechnen ist.
 (5) Für die Durchführung von Verhaftungen (Vorführungen), Beschlagnahmen, Hausdurchsuchungen und Personendurchsuchungen über richterlichen Befehl gelten die Bestimmungen der Strafprozeßordnung; im übrigen gelten für das Verfahren bei den Amtshandlungen der Finanzstrafbehörden, der Zollämter, der Zollwache und ihrer Organe die Bestimmungen über das verwaltungsbehördliche Finanzstrafverfahren.
 
 ## Art. 1 § 198
@@ -1761,15 +1740,15 @@ Zum IV. Hauptstück.
 (2) Für den Wirtschaftstreuhänder gelten § 39 Abs. 1 und 2, § 40, § 44 Abs. 2 und § 45 StPO sinngemäß. Er kann gleich einem Verteidiger an mündlichen Verhandlungen teilnehmen. Zu Anträgen und Willenserklärungen für den Vertretenen und zur Ausführung von Rechtsmitteln ist er nicht berechtigt.
 
 ## Art. 1 § 200
-<!-- {"label":"Art. 1 § 200","id":"NOR12043231","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 200","id":"NOR12054033","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
 Zu den §§ 47 bis 49.
 § 200. (1) Der Finanzstrafbehörde kommt im Strafverfahren wegen Finanzvergehen kraft Gesetzes die Stellung eines Privatbeteiligten zu.
 (2) Als Ankläger an Stelle des Staatsanwaltes und in der Stellung als Privatbeteiligter hat die Finanzstrafbehörde außer den Rechten, die dem Verletzten in diesen Stellungen sonst zukommen, noch folgende Rechte:
-- a) Sie kann im gleichen Umfang wie der Staatsanwalt gerichtliche Entscheidungen bekämpfen und die Wiederaufnahme des Strafverfahrens verlangen; die Beschwerde gegen die Enthaftung des Beschuldigten hat aber nie aufschiebende Wirkung.
+- a) Sie kann im gleichen Umfang wie der Staatsanwalt gerichtliche Entscheidungen bekämpfen und die Wiederaufnahme des Strafverfahrens verlangen.
 - b) Ihre Nichtigkeitsbeschwerde bedarf nicht der Unterschrift eines Verteidigers.
-- c) Die Anordnung von Haftprüfungsverhandlungen (§ 195 StPO) und von mündlichen Verhandlungen im Rechtsmittelverfahren ist ihr mitzuteilen.
-- d) Ihre Vertreter können bei den Haftprüfungsverhandlungen und bei den mündlichen Verhandlungen im Rechtsmittelverfahren das Wort ergreifen und Anträge stellen.
+- c) Die Anberaumung von Haftverhandlungen (§§ 181 und 182 StPO) und von mündlichen Verhandlungen im Rechtsmittelverfahren ist ihr mitzuteilen.
+- d) Ihre Vertreter können bei den Haftverhandlungen und bei den mündlichen Verhandlungen im Rechtsmittelverfahren das Wort ergreifen und Anträge stellen.
 (3) Die Vermutung des Rücktrittes von der Verfolgung (§ 46 Abs. 3 StPO.) ist gegenüber der Finanzstrafbehörde als Ankläger ausgeschlossen.
 (4) Die besonderen Rechte der Finanzstrafbehörde erstrecken sich auch auf gerichtlich strafbare Handlungen, die keine Finanzvergehen sind, aber mit solchen in derselben Tat zusammentreffen.
 
@@ -2259,6 +2238,19 @@ ARTIKEL III.
 (6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
 (8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12160708","since":"1995-01-01"} -->
+
+**Artikel X**
+**Finanzstrafgesetz**
+**(Anm.:aus BGBl. Nr. 681/1994, zu BGBl. Nr. 129/1958)**
+Das Finanzstrafgesetz, BGBl. Nr. 129/1958, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 799/1993, wird wie folgt geändert:
+(Anm.: Z 1 bis 28 betreffen die Änderungen des Finanzstrafgesetzes)
+- 29. Auf die Hinterziehung von Einnahmen des Branntweinmonopols oder des Salzmonopols, auf die fahrlässige Verkürzung von Einnahmen des Branntweinmonopols oder des Salzmonopols sowie auf Finanzvergehen betreffend den Branntweinaufschlag und den Monopolausgleich und die im § 114 des Alkohol Steuer und Monopolgesetzes genannten Vorschriften ist unabhängig vom Zeitpunkt ihrer Begehung das Finanzstrafgesetz in der bis zum Inkrafttreten dieses Artikels geltenden Fassung weiterhin anzuwenden.
+- 30. Der Artikel X tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union 1) in Kraft.
+________________________
+1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 11 § 2
 <!-- {"label":"Art. 11 § 2","id":"NOR12160669","since":"1993-02-12"} -->
