@@ -1,0 +1,59 @@
+---
+title: "Amnestie 1985"
+short: "Amnestie 1985"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 204/1985"
+source_id: "10002695"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Amnestie 1985
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12033824","since":"1985-05-15"} -->
+
+**Einstellung von Strafverfahren**
+§ 1. (1) Ein Strafverfahren wegen einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung ist nicht einzuleiten und ein bereits eingeleitetes Strafverfahren ist in jeder Lage des Verfahrens einzustellen,
+- 1. wenn die strafbare Handlung vor dem 15. Mai 1955 begangen worden ist und keine strengere Strafe als zehn Jahre Freiheitsstrafe angedroht ist;
+- 2. wenn die strafbare Handlung vor dem 15. Mai 1965 begangen worden ist und keine strengere Strafe als fünf Jahre Freiheitsstrafe angedroht ist;
+- 3. wenn die strafbare Handlung vor dem 15. Mai 1975 begangen worden ist und keine strengere Strafe als drei Jahre Freiheitsstrafe angedroht ist;
+- 4. wenn eine nach den §§ 83, 84, 269 oder 270 StGB zu beurteilende strafbare Handlung vor dem 15. Mai 1980 gegen einen Beamten oder eine Behörde begangen worden ist.
+(2) Auf gerichtlich strafbare Handlungen nach dem Finanzstrafgesetz findet Abs. 1 keine Anwendung.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12033825","since":"1985-05-15"} -->
+
+**Strafnachsicht**
+§ 2. (1) Allen Personen, die vor dem Inkrafttreten dieses Bundesgesetzes ausschließlich wegen einer oder mehrerer der im § 1 bezeichneten strafbaren Handlungen zu einer Freiheitsstrafe rechtskräftig verurteilt worden sind, ist die Freiheitsstrafe nachgesehen, soweit sie noch nicht vollstreckt oder nachgesehen worden ist. § 1 Abs. 2 ist anzuwenden.
+(2) Die nach Abs. 1 nachgesehene Strafe gilt mit dem Tage des Inkrafttretens dieses Bundesgesetzes als vollzogen. Bei Berechnung der Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt ist, ist jedoch, je nach den Umständen, § 43 Abs. 3 oder § 48 Abs. 3 StGB dem Sinne nach anzuwenden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12033827","since":"1985-05-15"} -->
+
+**Verfahren bei Einstellung von Strafverfahren**
+§ 4. (1) Über die Einstellung eines Strafverfahrens entscheidet das Gericht, bei dem das Verfahren anhängig ist. Nach Rechtskraft der Anklage oder Einbringung des Strafantrages obliegt die Entscheidung dem Vorsitzenden (Einzelrichter). Stellt sich die Notwendigkeit der Entscheidung über die Verfahrenseinstellung in der Hauptverhandlung heraus, so entscheidet das erkennende Gericht, im Geschwornengerichtsverfahren der Schwurgerichtshof. Ist gegen ein Urteil ein Rechtsmittel angemeldet oder eingebracht worden, so obliegt die Entscheidung dem Rechtsmittelgericht. Die Entscheidung ergeht jeweils durch Beschluß nach Anhörung des Staatsanwaltes, Oberstaatsanwaltes oder Generalprokurators.
+(2) Der Beschluß auf Einstellung des Verfahrens ist auf Antrag des Beschuldigten (Angeklagten) zu fassen. Von Amts wegen oder auf Antrag des Staatsanwaltes ist nur dann zu entscheiden, wenn
+- 1. sich der Beschuldigte in Untersuchungshaft befindet oder über ihn die Untersuchungshaft verhängt werden müßte,
+- 2. eine Anklageschrift oder ein Strafantrag eingebracht werden müßte,
+- 3. eine Strafverfügung erlassen oder die Hauptverhandlung anberaumt oder durchgeführt werden müßte oder
+- 4. eine Berufung oder Nichtigkeitsbeschwerde gegen das Urteil angemeldet oder eingebracht worden ist.
+(3) Ist in den Fällen des § 1 ein gerichtliches Verfahren noch nicht eingeleitet worden, so tritt an die Stelle der Verfahrenseinstellung die Zurücklegung der Anzeige durch den Staatsanwalt. Die Zurücklegung kann jederzeit auf Begehren des Angezeigten geschehen; von Amts wegen erfolgt sie nur dann, wenn der Staatsanwalt sonst in der Sache eine Amtshandlung vorzunehmen hätte.
+(4) Gegen die Entscheidung des Gerichtes erster Instanz steht dem Beschuldigten (Angeklagten) und dem öffentlichen Ankläger die Beschwerde an den übergeordneten Gerichtshof offen; sie ist binnen vierzehn Tagen einzubringen und hat aufschiebende Wirkung. Gegen Entscheidungen des Untersuchungsrichters ist eine Beschwerde an die Ratskammer zulässig, gegen deren Entscheidung eine Beschwerde an den Gerichtshof zweiter Instanz (§§ 113, 114 StPO).
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12033828","since":"1985-05-15"} -->
+
+**Verfahren bei Strafnachsicht**
+§ 5. (1) Daß die Voraussetzungen einer Strafnachsicht gegeben sind, hat das Gericht, das in erster Instanz erkannt hat, nach Anhörung des Staatsanwaltes durch Beschluß festzustellen. Hat in erster Instanz ein Geschwornen- oder ein Schöffengericht erkannt, so obliegt die Feststellung dem Vorsitzenden.
+(2) Der Beschluß nach Abs. 1 ist auf Antrag des Verurteilten zu fassen, von Amts wegen oder auf Antrag des Staatsanwaltes nur dann, wenn der Vollzug der Freiheitsstrafe anzuordnen oder über einen Strafaufschub zu entscheiden wäre oder wenn sich der Verurteilte bereits zum Vollzug der Freiheitsstrafe in einer Strafvollzugsanstalt oder einem gerichtlichen Gefangenenhaus befindet.
+(3) § 4 Abs. 4 erster Satz ist anzuwenden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12033829","since":"1985-05-15"} -->
+
+**Inkrafttreten und Vollziehung**
+§ 6. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit dem 15. Mai 1985 in Kraft. § 3 tritt mit dem 1. Jänner 1987 in Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut, hinsichtlich des § 3 aber der Bundesminister für Inneres.
