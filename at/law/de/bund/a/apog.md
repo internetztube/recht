@@ -519,6 +519,14 @@ Die für den Bedarf der bewaffneten Macht hinsichtlich des Arzneiwesens erlassen
 **Wirksamkeit des Gesetzes**
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR12128982","since":"1993-02-12","amended_by":"BGBl. Nr. 96/1993"} -->
+
+§ 68a. § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *1) für Österreich in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
+zu einem späteren Zeitpunkt erfolgen.
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12128983","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
