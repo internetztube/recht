@@ -168,6 +168,16 @@ language_status: "official"
 § 57. (1) Für die Dauer einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit oder eines Anspruches auf Wochengeld sind allgemeine Beiträge nur zu entrichten, wenn und solange der (die) Versicherte während einer solchen Zeit Entgelt im Sinne des § 49 fortbezieht.
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
 
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR12093510","since":"1988-07-01"} -->
+
+**Durchführung eines Jahresausgleiches bei der Beitragsermittlung**
+§ 58a. (1) Der Hauptverband kann auf Grund von übereinstimmenden Anträgen der gesetzlichen beruflichen Vertretungen der Dienstnehmer und der Dienstgeber (falls solche nicht bestehen, der Berufsvereinigungen) mit Wirksamkeit ab dem Beginn des der Antragstellung folgenden Kalenderjahres feststellen, daß der für die Beitragseinhebung zuständige Versicherungsträger für bestimmte Gruppen von Versicherten zum Zwecke einer gleichmäßigen Verteilung der zur Beitragspflicht herangezogenen Entgeltteile über die Beitragszeiträume eines Kalenderjahres, in denen Versicherungspflicht bestanden hat, von Amts wegen einen Jahresausgleich bis zum 31. März des folgenden Kalenderjahres durchzuführen hat. § 49 Abs. 4 letzter Satz ist entsprechend anzuwenden.
+(2) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
+- 1. Der Berechnung der auf die Versicherten und deren Dienstgeber entfallenden Beiträge sind ohne Rücksicht auf den tatsächlich erzielten Arbeitsverdienst des Versicherten die für die Beitragszeiträume eines Kalenderjahres geltenden Höchstbeitragsgrundlagen (§ 45 Abs. 1) zugrunde zu legen. Für die Berechnung der Sonderbeiträge ist der 60fache Betrag der für die betreffende Versicherung in Betracht kommenden Höchstbeitragsgrundlage heranzuziehen.
+- 2. Beginnt oder endet das Dienstverhältnis eines Versicherten während eines Kalendermonates, ist das 30fache der in diesem Kalendermonat geltenden Höchstbeitragsgrundlage auf die Zahl der Kalendertage in diesem Kalendermonat, in denen Versicherungspflicht bestanden hat, umzulegen; das gleiche gilt, wenn infolge einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit der Entgeltanspruch geendet hat.
+- 3. Der Jahresausgleich ist nach dem Ende des Kalenderjahres bzw. nach Beendigung des Dienstverhältnisses in der Weise durchzuführen, daß der auf Grund des tatsächlich erzielten Entgeltes einschließlich der fällig gewordenen Sonderzahlungen errechnete Durchschnittsbetrag als Beitragsgrundlage gilt. Hiebei ist der Monat mit 30 Kalendertagen anzusetzen. Falls der auf den Kalendertag entfallende Durchschnittsbetrag niedriger ist als die jeweils in Betracht kommende Höchstbeitragsgrundlage, so hat der für die Beitragseinhebung zuständige Versicherungsträger die auf den Differenzbetrag entfallenden Beiträge dem Dienstgeber rückzuerstatten. Der Dienstgeber ist verpflichtet, den hievon auf den Versicherten entfallenden Beitragsteil spätestens bei der auf die Rückerstattung des Beitrages nächstfolgenden Entgeltzahlung in barem auszufolgen.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12093512","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -353,6 +363,20 @@ language_status: "official"
 § 112. (1) Die Bestimmungen des § 111 sind auf Dienstgeber beziehungsweise deren Bevollmächtigte entsprechend anzuwenden, die der von ihnen nach § 34 Abs. 2 übernommenen Pflicht zur Vorlage von Entgeltlisten nicht oder nicht rechtzeitig nachkommen oder in diesen Listen unwahre Angaben machen oder die die Bestätigung nach § 361 Abs. 3 nicht oder nicht rechtzeitig ausstellen. Die Bestimmungen des § 111 sind auch auf Betriebsinhaber oder deren Beauftragte entsprechend anzuwenden, die das Betreten beziehungsweise Besichtigen des Betriebes (Anstalt, Einrichtung und dergleichen) durch fachkundige Organe der Träger der Unfallversicherung (§ 187 Abs. 2) verweigern.
 (2) Die Bestimmungen des § 111 sind auch auf andere als die im § 111 bezeichneten Personen bei Verstößen gegen die ihnen auf Grund dieses Bundesgesetzes obliegende Melde-, Anzeige- und Auskunftspflicht anzuwenden.
 (3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12093591","since":"1988-07-01","amended_by":"BGBl. Nr. 283/1988"} -->
+
+**Beitragszuschläge.**
+§ 113. (1) Beitragszuschläge können den in § 111 genannten Personen (Stellen) in folgenden Fällen vorgeschrieben werden:
+- 1. Wenn eine Anmeldung zur Pflichtversicherung nicht erstattet worden ist oder wenn das Entgelt nicht gemeldet worden ist, kann ein Beitragszuschlag bis zum Doppelten jener Beiträge, die auf die Zeit ab Beginn der Pflichtversicherung bis zur Feststellung des Fehlens der Anmeldung bzw. bis zur Feststellung des Entgeltes durch den Versicherungsträger entfallen, vorgeschrieben werden.
+- 2. Wenn eine Anmeldung zur Pflichtversicherung verspätet erstattet worden ist oder wenn das Entgelt verspätet gemeldet worden ist, kann ein Beitragszuschlag bis zum Doppelten jener Beiträge, die auf die Zeit ab Beginn der Pflichtversicherung bis zum Eintreffen der verspäteten Anmeldung bzw. bis zum Eintreffen der verspäteten Meldung des Entgeltes beim Versicherungsträger entfallen, vorgeschrieben werden.
+- 3. Wenn ein zu niedriges Entgelt gemeldet worden ist, kann ein Beitragszuschlag bis zum Doppelten der Differenz zwischen den Beiträgen, die sich aus dem zu niedrig gemeldeten Entgelt ergeben, und den zu entrichtenden Beiträgen vorgeschrieben werden.
+Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbesondere die wirtschaftlichen Verhältnisse des Beitragsschuldners und die Art des Meldeverstoßes zu berücksichtigen. Der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen nicht unterschreiten, die ohne seine Vorschreibung aufgrund des § 59 Abs. 1 für die nachzuzahlenden Beiträge zu entrichten gewesen wären.
+(2) Werden vereinbarte oder satzungsmäßig festgesetzte Fristen für die Vorlage von Versicherungs- oder Abrechnungsunterlagen nicht eingehalten, kann ein Beitragszuschlag bis zur Höhe des Zehnfachen der jeweils nach § 45 Abs. 1 in Geltung stehenden Höchstbeitragsgrundlage vorgeschrieben werden.
+(3) Der Beitragszuschlag wird vom Versicherungsträger, an den die Meldung zu erstatten ist oder dem die Unterlagen vorzulegen sind, vorgeschrieben; er berührt die Verpflichtung zur Bezahlung der fälligen Beiträge nicht.
+(4) Die gemäß Abs. 1 vorgeschriebenen Beitragszuschläge sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen. Die gemäß Abs. 2 vorgeschriebenen Beitragszuschläge fließen dem einhebenden Versicherungsträger zu.
+(5) § 83 und § 112 Abs. 3 gelten entsprechend.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
