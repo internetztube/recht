@@ -33,13 +33,9 @@ jeweils mit Durchschnittssätzen angesetzt werden.
 Der Durchschnittssatz beträgt 12% der Umsätze (§ 125 Abs. 1 der Bundesabgabenordnung), höchstens jedoch 5 825 Euro jährlich.
 (3) Der Durchschnittssatz für Vorsteuerbeträge gilt die bei Betriebsausgaben im Sinne des Abs. 2 anfallenden Vorsteuern ab. Der Durchschnittssatz beträgt 12% des sich aus Abs. 2 ergebenden Durchschnittssatzes. Als Vorsteuer darf höchstens ein Betrag von 699 Euro jährlich angesetzt werden. Soweit die abziehbare Vorsteuer nach einem Durchschnittssatz berechnet wird, ist das Unternehmen von der Aufzeichnungspflicht gemäß § 18 Abs. 2 Z 5 und 6 des Umsatzsteuergesetzes 1994 befreit.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40005467","since":"2000-03-29"} -->
-
-§ 3. Die Anwendung der Pauschalierung ist nur zulässig, wenn aus einer der Abgabenbehörde vorgelegten Beilage hervorgeht, daß der Steuerpflichtige von dieser Pauschalierung Gebrauch macht. Der Steuerpflichtige hat in der Beilage die Berechnungsgrundlagen darzustellen.
-
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40025043","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40048991","since":"2003-12-31","amended_by":"BGBl. II Nr. 635/2003"} -->
 
 § 4. (1) Die Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2000 anzuwenden.
 (2) § 2 Abs. 2 und 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 416/2001, sind erstmals bei der Veranlagung für das Kalenderjahr 2002 anzuwenden.
+(3) § 3 in der Fassung vor BGBl. II Nr. 635/2003 ist letztmalig bei der Veranlagung für das Kalenderjahr 2002 anzuwenden.
