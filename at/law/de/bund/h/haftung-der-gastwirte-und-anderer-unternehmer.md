@@ -13,17 +13,17 @@ language_status: "official"
 # Haftung der Gastwirte und anderer Unternehmer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255744","since":"1924-06-14","amended_by":"BGBl. Nr. 168/1924"} -->
+<!-- {"label":"§ 1","id":"NOR40255745","since":"1951-12-30","amended_by":"BGBl. Nr. 259/1951"} -->
 
 § 1.
-(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 4,000.000 K beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
+(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 3000 S beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 (2) Auf die Haftung von Unternehmern, die Stallungen und Aufbewahrungsräume halten, für die bei ihnen eingestellten Tiere und Fahrnisse und die auf diesen befindlichen Sachen (§ 970, Absatz 2, a. b. G. B.) findet die Vorschrift des Absatzes 1 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40255746","since":"1924-06-14","amended_by":"BGBl. Nr. 168/1924"} -->
+<!-- {"label":"§ 2","id":"NOR40255747","since":"1951-12-30","amended_by":"BGBl. Nr. 259/1951"} -->
 
 **§ 2.**
-Die im § 970a a. b. G. B. für Kostbarkeiten, Geld und Wertpapiere aufgestellte Haftungsgrenze wird bis auf weiteres von 1000 K auf 2,000.000 K erhöht.
+Die im § 970a a. b. G. B. für Kostbarkeiten, Geld und Wertpapiere aufgestellte Haftungsgrenze wird bis auf weiteres von 1000 K auf 1500 S erhöht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12023547","since":"1921-12-10"} -->
