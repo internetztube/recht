@@ -20,6 +20,14 @@ language_status: "official"
 (1) Bei den Bezirksgerichten wird die Gerichtsbarkeit durch einen oder mehrere Einzelrichter ausgeübt.
 (Anm.: Abs. 2 bis Abs. 4 aufgehoben durch § 6 Abs. 1 BGBl. Nr. 422/1921 iVm § 74 BGBl. Nr. 376/1921)
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12020783","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 7a. (1) In Rechtsstreitigkeiten über vermögensrechtliche Ansprüche, die vor die Gerichtshöfe erster Instanz gehören, entscheidet ein Mitglied des Gerichtes als Einzelrichter nach den Vorschriften für das Verfahren vor den Gerichtshöfen erster Instanz.
+(2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 500 000 S, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
+(3) Über die Führung des Firmenbuchs und gesellschaftsrechtliche Angelegenheiten, in Kraftloserklärungssachen, über Anträge auf Erlassung von Zahlungsaufträgen im Mandatsverfahren und im Verfahren in Wechselstreitigkeiten, ferner über die Bestätigung der Vollstreckbarkeit und ihre Aufhebung sowie über Anträge auf Exekutionsbewilligung entscheidet beim Gerichtshof in erster Instanz jedenfalls der Einzelrichter.
+(4) Besondere Vorschriften, die die Entscheidung des Gerichtshofs erster Instanz durch den Senat vorsehen, bleiben durch die in den Abs. 1 und 2 getroffene Regelung unberührt.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12020785","since":"1898-01-01"} -->
 

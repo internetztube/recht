@@ -31,11 +31,27 @@ Handelsstand.
 - 8. die Verlagsgeschäfte sowie die sonstigen Geschäfte des Buch- oder Kunsthandels;
 - 9. die Geschäfte der Druckereien, sofern ihr Vertrieb über den Umfang des Handwerks hinausgeht.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12021534","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 2. Ein gewerbliches Unternehmen, das nach Art und Umfang einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, gilt, auch wenn die Voraussetzungen des § 1 Abs. 2 nicht vorliegen, als Handelsgewerbe im Sinne dieses Gesetzbuchs, sofern die Firma des Unternehmers in das Firmenbuch eingetragen worden ist. Der Unternehmer ist verpflichtet, die Eintragung nach den für die Eintragung kaufmännischer Firmen geltenden Vorschriften herbeizuführen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12021535","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 3. (1) Auf den Betrieb der Land- und Forstwirtschaft finden die Vorschriften der §§ 1, 2 keine Anwendung.
+(2) Ist mit dem Betriebe der Land- oder Forstwirtschaft ein Unternehmen verbunden, das nur ein Nebengewerbe des land- oder forstwirtschaftlichen Betriebs darstellt, so findet auf dieses der § 2 mit der Maßgabe Anwendung, daß der Unternehmer berechtigt, aber nicht verpflichtet ist, die Eintragung in das Firmenbuch herbeizuführen; werden in dem Nebengewerbe Geschäfte der im § 1 bezeichneten Art geschlossen, so gilt der Betrieb dessenungeachtet nur dann als Handelsgewerbe, wenn der Unternehmer von der Befugnis, seine Firma gemäß § 2 in das Firmenbuch eintragen zu lassen, Gebrauch gemacht hat. Ist die Eintragung erfolgt, so findet eine Löschung der Firma nur nach den allgemeinen Vorschriften statt, welche für die Löschung kaufmännischer Firmen gelten.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12021536","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
 § 4. (1) Die Vorschriften über die Firma, die Prokura und die Rechnungslegung sind auf Personen nicht anzuwenden, deren Gewerbebetrieb nach Art oder Umfang einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb nicht erfordert.
 (2) Durch eine Vereinigung zum Betrieb eines Gewerbes, auf welches die bezeichneten Vorschriften keine Anwendung finden, kann eine offene Handelsgesellschaft oder eine Kommanditgesellschaft nicht begründet werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12021537","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 5. Ist eine Firma im Firmenbuch eingetragen, so kann gegenüber demjenigen, welcher sich auf die Eintragung beruft, nicht geltend gemacht werden, daß das unter der Firma betriebene Gewerbe kein Handelsgewerbe sei oder daß es zu den im § 4 Abs. 1 bezeichneten Betrieben gehöre.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12021538","since":"1939-03-01"} -->
@@ -47,6 +63,66 @@ Handelsstand.
 <!-- {"label":"§ 7","id":"NOR12021539","since":"1939-03-01"} -->
 
 § 7. Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum Gewerbebetrieb ausgeschlossen oder von gewissen Voraussetzungen abhängig gemacht ist, wird die Anwendung der die Kaufleute betreffenden Vorschriften dieses Gesetzbuchs nicht berührt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12021540","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Zweiter Abschnitt.
+Firmenbuch.
+§ 8. Das Firmenbuch wird von den Gerichten geführt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12021541","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 9. (1) Zur Einsicht in das Hauptbuch und in die zur Urkundensammlung eingereichten Schriftstücke ist jedermann befugt.
+(2) Von den Eintragungen im Hauptbuch und den zur Urkundensammlung eingereichten Schriftstücken können Auszüge (Ausdrucke) gefordert werden. Der Auszug ist zu beglaubigen, sofern nicht auf die Beglaubigung verzichtet wird.
+(3) Der Nachweis, wer der Inhaber einer in das Firmenbuch eingetragenen Firma eines Einzelkaufmannes ist, kann Behörden gegenüber durch ein Zeugnis des Gerichts über die Eintragung geführt werden. Das gleiche gilt von dem Nachweis der Befugnis zur Vertretung eines Einzelkaufmanns oder einer Handelsgesellschaft.
+(4) Das Gericht hat auf Verlangen eine Bescheinigung darüber zu erteilen, daß bezüglich des Gegenstandes einer Eintragung weitere Eintragungen nicht vorhanden sind oder daß eine bestimmte Eintragung nicht erfolgt ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12021542","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 10. (1) Die nach dem Dritten Buch dieses Gesetzes vorzunehmenden Veröffentlichungen sind im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen.
+(2) Die sonstigen Veröffentlichungen, insbesondere die Eintragungen in das Firmenbuch, sind auch im „Zentralblatt für die Eintragungen in das Firmenbuch in der Republik Österreich“ bekanntzumachen. Soweit nicht das Gesetz etwas anderes vorschreibt, werden die Eintragungen ihrem ganzen Inhalt nach veröffentlicht.
+(3) Mit dem Ablauf des Tages, an welchem das letzte der die Bekanntmachung enthaltenden Blätter erschienen ist, gilt die Bekanntmachung als vorgenommen.
+(4) Die Veröffentlichungen sind tunlichst innerhalb eines Zeitraumes von zwei Monaten nach Erteilung der Druckgenehmigung in leicht lesbarer Schrift vorzunehmen; sie können in einer Beilage zum Blatt zusammengefaßt werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12021544","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 12. (1) Die Anmeldungen zur Eintragung in das Firmenbuch sowie die zur Aufbewahrung bei dem Gerichte bestimmten Zeichnungen von Unterschriften sind persönlich bei dem Gerichte zu bewirken oder in öffentlich beglaubigter Form einzureichen.
+(2) Die gleiche Form ist für eine Vollmacht zur Anmeldung erforderlich. Rechtsnachfolger eines Betheiligten haben die Rechtsnachfolge soweit thunlich durch öffentliche Urkunden nachzuweisen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12021545","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 13. Für die Anmeldungen, Zeichnungen, Einreichungen, Eintragungen und Bekanntmachungen von im Inland errichteten Zweigniederlassungen eines Einzelkaufmannes oder einer juristischen Person mit ausländischer Hauptniederlassung oder einer Handelsgesellschaft mit ausländischem Sitz gelten, soweit nicht das ausländische Recht Abweichungen nötig macht, sinngemäß die Vorschriften für Hauptniederlassungen oder Niederlassungen am Sitz der Gesellschaft.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12021546","since":"1991-01-01"} -->
+
+§ 13a. (1) Wird die Hauptniederlassung oder der Sitz eines Rechtsträgers im Inland verlegt, so ist die Verlegung beim Gericht der bisherigen Hauptniederlassung oder des bisherigen Sitzes anzumelden. Führt die Sitzverlegung zu einer Änderung der Zuständigkeit (§ 120 JN), so hat dies das Gericht der bisherigen Hauptniederlassung oder des bisherigen Sitzes dem Gericht der neuen Hauptniederlassung oder des neuen Sitzes mitzuteilen und diese Tatsache im Firmenbuch einzutragen. Der Mitteilung sind die Anmeldung sowie die bei dem bisher zuständigen Gericht aufbewahrten Akten und Urkunden (Urkundensammlung) beizufügen.
+(2) Das Gericht der neuen Hauptniederlassung oder des neuen Sitzes hat zu prüfen, ob die Hauptniederlassung oder der Sitz ordnungsgemäß verlegt und § 30 beachtet ist. Ist dies der Fall, so hat es die Verlegung sowie allenfalls mit der Anmeldung der Sitzverlegung verbundene weitere Anmeldungen einzutragen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12021547","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 14. (1) Der Vorstand (Geschäftsführer) oder die Abwickler (Liquidatoren) einer Kapitalgesellschaft haben auf allen Geschäftsbriefen und Bestellscheinen, die an einen bestimmten Empfänger gerichtet sind, die Rechtsform, den Sitz und die Firmenbuchnummer der Gesellschaft, gegebenenfalls, daß sich die Gesellschaft in Liquidation befindet, sowie das Firmenbuchgericht anzugeben. Werden Angaben über das Kapital der Gesellschaft gemacht, so müssen in jedem Fall das Grund- und Stammkapital sowie bei der Aktiengesellschaft, wenn auf die Aktien der Nennbetrag oder der höhere Ausgabebetrag nicht vollständig, bei der Gesellschaft mit beschränkter Haftung, wenn nicht alle in Geld zu leistenden Einlagen eingezahlt sind, der Gesamtbetrag der ausstehenden Einlagen angegeben werden.
+(2) Auf Geschäftsbriefen und Bestellscheinen, die von einer inländischen Zweigniederlassung einer Kapitalgesellschaft mit ausländischer Hauptniederlassung oder mit ausländischem Sitz benützt werden, sind außer den Angaben nach Abs. 1 die Firmenbuchnummer der Zweigniederlassung und das Firmenbuchgericht anzugeben.
+(3) Der Angaben nach Abs. 1 bedarf es nicht bei Mitteilungen oder Berichten, die im Rahmen einer bestehenden Geschäftsverbindung ergehen und für die üblicherweise Vordrucke verwendet werden, in denen lediglich die im Einzelfall erforderlichen besonderen Angaben eingefügt zu werden brauchen.
+(4) Für Bestellscheine ist Abs. 3 nicht anzuwenden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12021548","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 15. (1) Solange eine in das Firmenbuch einzutragende Tatsache nicht eingetragen und bekannt gemacht ist, kann sie von demjenigen, in dessen Angelegenheiten sie einzutragen war, einem Dritten nicht entgegengesetzt werden, es sei denn, daß sie diesem bekannt war.
+(2) Ist die Tatsache eingetragen und bekanntgemacht worden, so muß ein Dritter sie gegen sich gelten lassen. Dies gilt nicht bei Rechtshandlungen, die innerhalb von 15 Tagen nach der letzten Bekanntmachung vorgenommen werden, sofern der Dritte beweist, daß er die Tatsache weder kannte noch kennen mußte.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12021549","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 16. (1) Ist durch eine rechtskräftige oder vollstreckbare Entscheidung des Prozeßgerichts die Verpflichtung zur Mitwirkung bei einer Anmeldung zum Firmenbuch oder ein Rechtsverhältnis, bezüglich dessen eine Eintragung zu erfolgen hat, gegen einen von mehreren bei der Vornahme der Anmeldung Beteiligten festgestellt, so genügt zur Eintragung die Anmeldung der übrigen Beteiligten. Wird die Entscheidung, auf Grund deren die Eintragung erfolgt ist, aufgehoben, so ist dies auf Antrag eines der Beteiligten in das Firmenbuch einzutragen.
+(2) Ist durch eine rechtskräftige oder vollstreckbare Entscheidung des Prozeßgerichts die Vornahme einer Eintragung für unzulässig erklärt, so darf die Eintragung nicht gegen den Widerspruch desjenigen erfolgen, welcher die Entscheidung erwirkt hat.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12021550","since":"1939-03-01"} -->
@@ -92,16 +168,96 @@ Handelsstand.
 § 24. (1) Wird jemand in ein bestehendes Handelsgeschäft als Gesellschafter aufgenommen oder tritt ein neuer Gesellschafter in eine Handelsgesellschaft ein oder scheidet aus einer solchen ein Gesellschafter aus, so kann ungeachtet dieser Veränderung die bisherige Firma fortgeführt werden.
 (2) Bei dem Ausscheiden eines Gesellschafters, dessen Name in der Firma enthalten ist, bedarf es zur Fortführung der Firma der ausdrücklichen Einwilligung des Gesellschafters oder seiner Erben.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12021558","since":"1991-01-01"} -->
+
+§ 25. (1) Wer ein unter Lebenden erworbenes Handelsgeschäft unter der bisherigen Firma mit oder ohne Beifügung eines das Nachfolgeverhältnis andeutenden Zusatzes fortführt, haftet für alle im Betriebe des Geschäfts begründeten Verbindlichkeiten des früheren Inhabers. Die in dem Betriebe begründeten Forderungen gelten den Schuldnern gegenüber als auf den Erwerber übergegangen, falls der bisherige Inhaber oder seine Erben in die Fortführung der Firma gewilligt haben.
+(2) Eine abweichende Vereinbarung ist einem Dritten gegenüber nur wirksam, wenn sie in das Firmenbuch eingetragen und bekannt gemacht oder von dem Erwerber oder dem Veräußerer dem Dritten mitgeteilt worden ist.
+(3) Wird die Firma nicht fortgeführt, so haftet der Erwerber eines Handelsgeschäfts für die früheren Geschäftsverbindlichkeiten nur, wenn ein besonderer Verpflichtungsgrund vorliegt, insbesondere wenn die Übernahme der Verbindlichkeiten in handelsüblicher Weise von dem Erwerber bekannt gemacht worden ist.
+(4) Wer ein Handelsgeschäft im Weg der Zwangsvollstreckung, des Konkurses, des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger erwirbt, haftet nicht nach Abs. 1.
+(5) Durch diese Bestimmungen wird eine durch andere Vorschriften begründete Haftung für die zu einem übernommenen Vermögen oder Unternehmen gehörenden Schulden nicht berührt.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12021559","since":"1991-01-01"} -->
+
+§ 26. (1) Ist der Erwerber des Handelsgeschäfts auf Grund der Fortführung der Firma oder auf Grund der im § 25 Abs. 3 bezeichneten Bekanntmachung für die früheren Geschäftsverbindlichkeiten haftbar, so verjähren die Ansprüche der Gläubiger gegen den früheren Inhaber mit dem Ablaufe von fünf Jahren, falls nicht nach den allgemeinen Vorschriften die Verjährung schon früher eintritt.
+(2) Die Verjährung beginnt im Falle des § 25 Abs. 1 mit dem Ende des Tages, an welchem der neue Inhaber der Firma in das Firmenbuch des Gerichts der Hauptniederlassung eingetragen worden ist, im Falle des § 25 Abs. 3 mit dem Ende des Tages, an welchem die Kundmachung der Übernahme stattgefunden hat. Konnte der Gläubiger die Leistung erst in einem späteren Zeitpunkte verlangen, so beginnt die Verjährung mit diesem Zeitpunkte.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12021560","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
 
 § 27. (1) Wird ein zu einem Nachlasse gehörendes Handelsgeschäft von dem Erben fortgeführt, so finden auf die Haftung des Erben für die früheren Geschäftsverbindlichkeiten die Vorschriften des § 25 entsprechende Anwendung.
 (2) Die unbeschränkte Haftung nach § 25 Abs. 1 tritt nicht ein, wenn die Fortführung des Geschäfts vor dem Ablauf von drei Monaten eingestellt wird. Die dreimonatige Frist läuft von der Einantwortung der Verlassenschaft oder, wenn dem Erben die Besorgung und Benutzung der Verlassenschaft nach § 810 des österreichischen Bürgerlichen Gesetzbuchs überlassen worden ist, von der Erlassung dieser Anordnung. Ist der Erbe nicht eigenberechtigt und ist für ihn kein gesetzlicher Vertreter bestellt, so endet diese Frist nicht vor dem Ablauf von drei Monaten seit der Bestellung eines gesetzlichen Vertreters oder seit dem Eintritt der unbeschränkten Handlungsfähigkeit des Erben.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12021561","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 28. (1) Tritt jemand als persönlich haftender Gesellschafter oder als Kommanditist in das Geschäft eines Einzelkaufmanns ein, so haftet die Gesellschaft, auch wenn sie die frühere Firma nicht fortführt, für alle im Betriebe des Geschäfts entstandenen Verbindlichkeiten des früheren Geschäftsinhabers. Die in dem Betriebe begründeten Forderungen gelten den Schuldnern gegenüber als auf die Gesellschaft übergegangen.
+(2) Eine abweichende Vereinbarung ist einem Dritten gegenüber nur wirksam, wenn sie in das Firmenbuch eingetragen und bekannt gemacht oder von einem Gesellschafter dem Dritten mitgeteilt worden ist.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12021562","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 29. Jeder Kaufmann ist verpflichtet, seine Firma und den Ort seiner Handelsniederlassung bei dem Gericht, in dessen Bezirke sich die Niederlassung befindet, zur Eintragung in das Firmenbuch anzumelden; er hat seine Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12021563","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30. (1) Jede neue Firma muß sich von allen an demselben Orte oder in derselben Gemeinde bereits bestehenden und in das Firmenbuch eingetragenen Firmen deutlich unterscheiden.
+(2) Hat ein Kaufmann mit einem bereits eingetragenen Kaufmanne die gleichen Vornamen und den gleichen Familiennamen und will auch er sich dieser Namen als seiner Firma bedienen, so muß er der Firma einen Zusatz beifügen, durch den sie sich von der bereits eingetragenen Firma deutlich unterscheidet.
+(3) Besteht an dem Orte oder in der Gemeinde, wo eine Zweigniederlassung errichtet wird, bereits eine gleiche eingetragene Firma, so muß der Firma für die Zweigniederlassung ein der Vorschrift des Abs. 2 entsprechender Zusatz beigefügt werden.
+(4) Durch die Landesregierungen kann bestimmt werden, daß benachbarte Orte oder Gemeinden als ein Ort oder als eine Gemeinde im Sinne dieser Vorschriften anzusehen sind.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12021564","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 31. (1) Eine Änderung der Firma oder ihrer Inhaber sowie die Verlegung der Niederlassung an einen anderen Ort ist nach den Vorschriften des § 29 zur Eintragung in das Firmenbuch anzumelden.
+(2) Das gleiche gilt, wenn die Firma erlischt. Kann die Anmeldung des Erlöschens einer eingetragenen Firma durch die hierzu Verpflichteten nicht auf dem in § 24 FBG bezeichneten Wege innerhalb von zwei Monaten ab Rechtskraft der Verhängung der Zwangsstrafe herbeigeführt werden, so hat das Gericht das Erlöschen von Amts wegen einzutragen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12021565","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 32. (1) Die Insolvenzgesetze bestimmen, inwieweit im Insolvenzverfahren ergangene Entscheidungen einzutragen sind. § 10 Abs. 2 und § 15 sind nicht anzuwenden.
+(2) Für die Zwangsverwaltung gilt § 342 EO.
+(3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR12021566","since":"1991-01-01"} -->
+
+§ 32a. (1) Ist einem Einzelkaufmann oder einem vertretungsbefugten Gesellschafter einer Personengesellschaft des Handelsrechts ein Sachwalter nach § 273 ABGB bestellt, dessen Wirkungskreis die Führung eines Unternehmens oder die Ausübung von Gesellschafterrechten ganz oder teilweise umfaßt, so ist dieser von Amts wegen in das Firmenbuch einzutragen. Ebenso ist die Verlängerung der Minderjährigkeit (§ 173 ABGB) einzutragen. Die Eintragung ist nicht bekanntzumachen. § 15 ist nicht anzuwenden.
+(2) Stirbt ein Einzelkaufmann oder ein vertretungsbefugter Gesellschafter einer Personengesellschaft des Handelsrechts, so ist auf Antrag einzutragen, wen das Verlassenschaftsgericht zum Vertreter des ruhenden Nachlasses in bezug auf die Führung des Unternehmens oder die Ausübung der Gesellschafterrechte bestellt hat.
+(3) Für die nach den vorstehenden Absätzen einzutragenden Personen gilt § 32 Abs. 3 sinngemäß.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12021567","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 33. (1) Eine juristische Person, deren Eintragung in das Firmenbuch mit Rücksicht auf den Gegenstand oder auf die Art und den Umfang ihres Gewerbebetriebs zu erfolgen hat, ist von sämtlichen Mitgliedern des Vorstandes zur Eintragung anzumelden.
+(2) Der Anmeldung sind die Satzung der juristischen Person und die Urkunden über die Bestellung des Vorstandes in Urschrift oder in öffentlich beglaubigter Abschrift beizufügen. Bei der Eintragung sind die Firma und der Sitz der juristischen Person, und die Mitglieder des Vorstandes anzugeben. Besondere Bestimmungen der Satzung über die Befugnis des Vorstandes zur Vertretung der juristischen Person oder über die Zeitdauer des Unternehmens sind gleichfalls einzutragen.
+(3) Die Errichtung einer Zweigniederlassung ist durch den Vorstand unter Beifügung einer öffentlich beglaubigten Abschrift der Satzung anzumelden.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12021568","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 34. (1) Jede Änderung der nach § 33 Abs. 2 einzutragenden Tatsachen oder der Satzung, die Auflösung der juristischen Person, falls sie nicht die Folge der Eröffnung des Konkurses ist, sowie die Personen der Liquidatoren und die besonderen Bestimmungen über ihre Vertretungsbefugnis sind zur Eintragung in das Firmenbuch anzumelden.
+(2) Bei der Eintragung einer Änderung der Satzung genügt, soweit nicht die Änderung die im § 33 Abs. 2 bezeichneten Angaben betrifft, die Bezugnahme auf die bei dem Gericht eingereichten Urkunden über die Änderung.
+(3) Die Anmeldung hat durch den Vorstand oder, sofern die Eintragung erst nach der Anmeldung der ersten Liquidatoren geschehen soll, durch die Liquidatoren zu erfolgen.
+(4) Die Eintragung gerichtlich bestellter Vorstandsmitglieder oder Liquidatoren geschieht von Amtswegen.
+(5) Im Falle des Konkurses finden die Vorschriften des § 32 Anwendung.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12021569","since":"1939-03-01"} -->
 
 § 35. Die Mitglieder des Vorstandes und die Liquidatoren einer juristischen Person haben ihre Unterschrift zur Aufbewahrung bei dem Gerichte zu zeichnen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12021570","since":"1991-01-01"} -->
+
+§ 36. (Anm.: Aufgehoben durch Art. II Z 12 BGBl. Nr. 10/1991)
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12021571","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 37. Wer in seinen Rechten dadurch verletzt wird, daß ein anderer eine Firma unbefugt gebraucht, kann von diesem die Unterlassung des Gebrauchs der Firma verlangen. Ein nach sonstigen Vorschriften begründeter Anspruch auf Schadensersatz bleibt unberührt.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12021582","since":"1939-03-01"} -->
@@ -135,6 +291,13 @@ Handelsstand.
 § 52. (1) Die Prokura ist ohne Rücksicht auf das der Erteilung zu Grunde liegende Rechtsverhältnis jederzeit widerruflich, unbeschadet des Anspruchs auf die vertragsmäßige Vergütung.
 (2) Die Prokura ist nicht übertragbar.
 (3) Die Prokura erlischt nicht durch den Tod des Inhabers des Handelsgeschäfts.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12021587","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 53. (1) Die Erteilung der Prokura ist von dem Inhaber des Handelsgeschäfts zur Eintragung in das Firmenbuch anzumelden. Ist die Prokura als Gesamtprokura erteilt, so muß auch dies zur Eintragung angemeldet werden.
+(2) Der Prokurist hat seine Namensunterschrift mit einem die Prokura andeutenden Zusatz zur Aufbewahrung bei Gericht zu zeichnen.
+(3) Das Erlöschen der Prokura ist in gleicher Weise wie die Erteilung zur Eintragung anzumelden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12021588","since":"1939-03-01"} -->
@@ -245,6 +408,26 @@ Erster Titel.
 § 105. (1) Eine Gesellschaft, deren Zweck auf den Vertrieb eines Handelsgewerbes unter gemeinschaftlicher Firma gerichtet ist, ist eine offene Handelsgesellschaft, wenn bei keinem der Gesellschafter die Haftung gegenüber den Gesellschaftsgläubigern beschränkt ist.
 (2) Auf die offene Handelsgesellschaft finden, soweit nicht in diesem Abschnitt ein anderes vorgeschrieben ist, die Vorschriften des Bürgerlichen Gesetzbuchs über die Gesellschaft Anwendung.
 
+## § 106
+<!-- {"label":"§ 106","id":"NOR12021640","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 106. (1) Die Gesellschaft ist bei dem Gericht, in dessen Bezirke sie ihren Sitz hat, zur Eintragung in das Firmenbuch anzumelden.
+(2) Die Anmeldung hat zu enthalten:
+- 1. den Namen und das Geburtsdatum jedes Gesellschafters, gegebenenfalls seine Firmenbuchnummer;
+- 2. die Firma der Gesellschaft und den Ort, wo sie ihren Sitz hat;
+- 3. den Zeitpunkt, mit welchem die Gesellschaft begonnen hat.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12021641","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 107. Wird die Firma einer Gesellschaft geändert oder der Sitz der Gesellschaft an einen anderen Ort verlegt oder tritt ein neuer Gesellschafter in die Gesellschaft ein, so ist dies ebenfalls zur Eintragung in das Firmenbuch anzumelden.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12021642","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 108. (1) Die Anmeldungen sind von sämtlichen Gesellschaftern zu bewirken.
+(2) Die Gesellschafter, welche die Gesellschaft vertreten sollen, haben ihre Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
+
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12021643","since":"1939-03-01"} -->
 
@@ -333,11 +516,28 @@ Zweiter Titel.
 § 122. (1) Jeder Gesellschafter ist berechtigt, aus der Gesellschaftskasse Geld bis zum Betrage von vier vom Hundert seines für das letzte Geschäftsjahr festgestellten Kapitalanteils zu seinen Lasten zu erheben und, soweit es nicht zum offenbaren Schaden der Gesellschaft gereicht, auch die Auszahlung seines den bezeichneten Betrag übersteigenden Anteils am Gewinne des letzten Jahres zu verlangen.
 (2) Im Übrigen ist ein Gesellschafter nicht befugt, ohne Einwilligung der anderen Gesellschafter seinen Kapitalanteil zu vermindern.
 
+## § 123
+<!-- {"label":"§ 123","id":"NOR12021657","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Dritter Titel.
+**Rechtsverhältnis der Gesellschafter zu Dritten.**
+§ 123. (1) Die Wirksamkeit der offenen Handelsgesellschaft tritt im Verhältnisse zu Dritten mit dem Zeitpunkt ein, in welchem die Gesellschaft in das Firmenbuch eingetragen wird.
+(2) Beginnt die Gesellschaft ihre Geschäfte schon vor der Eintragung, so tritt die Wirksamkeit mit dem Zeitpunkt des Geschäftsbeginns ein, soweit nicht aus dem § 2 sich ein anderes ergibt.
+(3) Eine Vereinbarung, daß die Gesellschaft erst mit einem späteren Zeitpunkt ihren Anfang nehmen soll, ist Dritten gegenüber unwirksam.
+
 ## § 124
 <!-- {"label":"§ 124","id":"NOR12021658","since":"1939-03-01"} -->
 
 § 124. (1) Die offene Handelsgesellschaft kann unter ihrer Firma Rechte erwerben und Verbindlichkeiten eingehen, Eigentum und andere dingliche Rechte an Grundstücken erwerben, vor Gericht klagen und verklagt werden.
 (2) Zur Zwangsvollstreckung in das Gesellschaftsvermögen ist ein gegen die Gesellschaft gerichteter vollstreckbarer Schuldtitel erforderlich.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12021659","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 125. (1) Zur Vertretung der Gesellschaft ist jeder Gesellschafter ermächtigt, wenn er nicht durch den Gesellschaftsvertrag von der Vertretung ausgeschlossen ist.
+(2) Im Gesellschaftsvertrage kann bestimmt werden, daß alle oder mehrere Gesellschafter nur in Gemeinschaft zur Vertretung der Gesellschaft ermächtigt sein sollen (Gesamtvertretung). Die zur Gesamtvertretung berechtigten Gesellschafter können einzelne von ihnen zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Ist der Gesellschaft gegenüber eine Willenserklärung abzugeben, so genügt die Abgabe gegenüber einem der zur Mitwirkung bei der Vertretung befugten Gesellschafter.
+(3) Im Gesellschaftsvertrage kann bestimmt werden, daß die Gesellschafter, wenn nicht mehrere zusammen handeln, nur in Gemeinschaft mit einem Prokuristen zur Vertretung der Gesellschaft ermächtigt sein sollen. Die Vorschriften des Abs. 2 Satz 2, 3 finden in diesem Falle entsprechende Anwendung.
+(4) Der Ausschluß eines Gesellschafters von der Vertretung, die Anordnung einer Gesamtvertretung oder eine gemäß Abs. 3 Satz 1 getroffene Bestimmung sowie jede Änderung in der Vertretungsmacht eines Gesellschafters ist von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12021660","since":"1939-03-01"} -->
@@ -450,6 +650,19 @@ dem Erben nur innerhalb einer Frist von drei Monaten nach dem Zeitpunkt, in welc
 (2) Macht bei einer aus zwei Gesellschaftern bestehenden Gesellschaft ein Privatgläubiger des einen Gesellschafters von der ihm nach § 135 zustehenden Befugnis Gebrauch oder wird über das Vermögen des einen Gesellschafters der Konkurs eröffnet, so ist der andere Gesellschafter berechtigt, das Geschäft in der bezeichneten Weise zu übernehmen.
 (3) Auf die Auseinandersetzung finden die für den Fall des Ausscheidens eines Gesellschafters aus der Gesellschaft geltenden Vorschriften entsprechende Anwendung.
 
+## § 143
+<!-- {"label":"§ 143","id":"NOR12021677","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 143. (1) Die Auflösung der Gesellschaft ist, wenn sie nicht in Folge der Eröffnung des Konkurses über das Vermögen der Gesellschaft eintritt, von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
+(2) Das Gleiche gilt von dem Ausscheiden eines Gesellschafters aus der Gesellschaft.
+(3) Ist anzunehmen, daß der Tod eines Gesellschafters die Auflösung oder das Ausscheiden zur Folge gehabt hat, so kann, auch ohne daß die Erben bei der Anmeldung mitwirken, die Eintragung erfolgen, soweit einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12021678","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 144. (1) Ist die Gesellschaft durch die Eröffnung des Konkurses über ihr Vermögen aufgelöst, der Konkurs aber nach Abschluß eines Zwangsvergleichs aufgehoben oder auf Antrag des Gemeinschuldners eingestellt, so können die Gesellschafter die Fortsetzung der Gesellschaft beschließen.
+(2) Die Fortsetzung ist von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
+
 ## § 145
 <!-- {"label":"§ 145","id":"NOR12021679","since":"1939-03-01"} -->
 
@@ -470,10 +683,23 @@ Fünfter Titel.
 
 § 147. Die Abberufung von Liquidatoren geschieht durch einstimmigen Beschluß der nach § 146 Abs. 2, 3 Beteiligten; sie kann auf Antrag eines Beteiligten aus wichtigen Gründen auch durch das Gericht erfolgen.
 
+## § 148
+<!-- {"label":"§ 148","id":"NOR12021682","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 148. (1) Die Liquidatoren sind von sämmtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden. Das Gleiche gilt von jeder Änderung in den Personen der Liquidatoren oder in ihrer Vertretungsmacht. Im Falle des Todes eines Gesellschafters kann, wenn anzunehmen ist, daß die Anmeldung den Tatsachen entspricht, die Eintragung erfolgen, auch ohne daß die Erben bei der Anmeldung mitwirken, soweit einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
+(2) Die Eintragung gerichtlich bestellter Liquidatoren sowie die Eintragung der gerichtlichen Abberufung von Liquidatoren geschieht von Amtswegen.
+(3) Die Liquidatoren haben ihre Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
+
 ## § 149
 <!-- {"label":"§ 149","id":"NOR12021683","since":"1939-03-01"} -->
 
 § 149. Die Liquidatoren haben die laufenden Geschäfte zu beendigen, die Forderungen einzuziehen, das übrige Vermögen in Geld umzusetzen und die Gläubiger zu befriedigen; zur Beendigung schwebender Geschäfte können sie auch neue Geschäfte eingehen. Die Liquidatoren vertreten innerhalb ihres Geschäftskreises die Gesellschaft gerichtlich und außergerichtlich.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12021684","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 150. (1) Sind mehrere Liquidatoren vorhanden, so können sie die zur Liquidation gehörenden Handlungen nur in Gemeinschaft vornehmen, sofern nicht bestimmt ist, daß sie einzeln handeln können; eine solche Bestimmung ist zur Eintragung in das Firmenbuch anzumelden.
+(2) Durch die Vorschrift des Abs. 1 wird nicht ausgeschlossen, daß die Liquidatoren einzelne von ihnen zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Ist der Gesellschaft gegenüber eine Willenserklärung abzugeben, so findet die Vorschrift des § 125 Abs. 2 Satz 3 entsprechende Anwendung.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12021685","since":"1939-03-01"} -->
@@ -507,10 +733,26 @@ Fünfter Titel.
 
 § 156. Bis zur Beendigung der Liquidation kommen in Bezug auf das Rechtsverhältnis der bisherigen Gesellschafter unter einander sowie der Gesellschaft zu Dritten die Vorschriften des zweiten und dritten Titels zur Anwendung, soweit sich nicht aus dem gegenwärtigen Titel oder aus dem Zwecke der Liquidation ein anderes ergibt.
 
+## § 157
+<!-- {"label":"§ 157","id":"NOR12021691","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 157. (1) Nach der Beendigung der Liquidation ist das Erlöschen der Firma von den Liquidatoren zur Eintragung in das Firmenbuch anzumelden.
+(2) Die Bücher und Papiere der aufgelösten Gesellschaft werden einem der Gesellschafter oder einem Dritten in Verwahrung gegeben. Der Gesellschafter oder der Dritte wird in Ermangelung einer Verständigung durch das Gericht bestimmt, in dessen Bezirke die Gesellschaft ihren Sitz hat.
+(3) Die Gesellschafter und deren Erben behalten das Recht auf Einsicht und Benutzung der Bücher und Papiere.
+
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12021692","since":"1939-03-01"} -->
 
 § 158. Vereinbaren die Gesellschafter statt der Liquidation eine andere Art der Auseinandersetzung, so finden, solange noch ungeteiltes Gesellschaftsvermögen vorhanden ist, im Verhältnisse zu Dritten die für die Liquidation geltenden Vorschriften entsprechende Anwendung.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12021693","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Sechster Titel.
+**Verjährung.**
+§ 159. (1) Die Ansprüche gegen einen Gesellschafter aus Verbindlichkeiten der Gesellschaft verjähren in fünf Jahren nach der Auflösung der Gesellschaft oder nach dem Ausscheiden des Gesellschafters, sofern nicht der Anspruch gegen die Gesellschaft einer kürzeren Verjährung unterliegt.
+(2) Die Verjährung beginnt mit dem Ende des Tages, an welchem die Auflösung der Gesellschaft oder das Ausscheiden des Gesellschafts in das Firmenbuch des für den Sitz der Gesellschaft zuständigen Gerichts eingetragen wird.
+(3) Wird der Anspruch des Gläubigers gegen die Gesellschaft erst nach der Eintragung fällig, so beginnt die Verjährung mit dem Zeitpunkt der Fälligkeit.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12021694","since":"1939-03-01"} -->
@@ -524,6 +766,13 @@ Fünfter Titel.
 **Kommanditgesellschaft.**
 § 161. (1) Eine Gesellschaft, deren Zweck auf den Betrieb eines Handelsgewerbes unter gemeinschaftlicher Firma gerichtet ist, ist eine Kommanditgesellschaft, wenn bei einem oder bei einigen von den Gesellschaftern die Haftung gegenüber den Gesellschaftsgläubigern auf den Betrag einer bestimmten Vermögenseinlage beschränkt ist (Kommanditisten), während bei dem anderen Teile der Gesellschafter eine Beschränkung der Haftung nicht stattfindet (persönlich haftende Gesellschafter).
 (2) Soweit nicht in diesem Abschnitt ein anderes vorgeschrieben ist, finden auf die Kommanditgesellschaft die für die offene Handelsgesellschaft geltenden Vorschriften Anwendung.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12021696","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 162. (1) Die Anmeldung der Gesellschaft hat außer den im § 106 Abs. 2 vorgesehenen Angaben die Bezeichnung der Kommanditisten und den Betrag der Einlage eines jeden von ihnen zu enthalten.
+(2) Bei der Bekanntmachung der Eintragung ist nur die Zahl der Kommanditisten anzugeben; der Name und das Geburtsdatum der Kommanditisten sowie der Betrag ihrer Einlage werden nicht bekanntgemacht.
+(3) Diese Vorschriften finden im Falle des Eintritts eines Kommanditisten in eine bestehende Handelsgesellschaft und im Falle des Ausscheidens eines Kommanditisten aus einer Kommanditgesellschaft entsprechende Anwendung.
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR12021697","since":"1939-03-01"} -->
@@ -577,11 +826,36 @@ Fünfter Titel.
 § 171. (1) Der Kommanditist haftet den Gläubigern der Gesellschaft bis zur Höhe seiner Einlage unmittelbar; die Haftung ist ausgeschlossen, soweit die Einlage geleistet ist.
 (2) Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so wird während der Dauer des Verfahrens das den Gesellschaftsgläubigern nach Abs. 1 zustehende Recht durch den Konkursverwalter ausgeübt.
 
+## § 172
+<!-- {"label":"§ 172","id":"NOR12021706","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 172. (1) Im Verhältnisse zu den Gläubigern der Gesellschaft wird nach der Eintragung in das Firmenbuch die Einlage eines Kommanditisten durch den in der Eintragung angegebenen Betrag bestimmt.
+(2) Auf eine nicht eingetragene Erhöhung der aus dem Firmenbuch ersichtlichen Einlage können sich die Gläubiger nur berufen, wenn die Erhöhung in handelsüblicher Weise kundgemacht oder ihnen in anderer Weise von der Gesellschaft mitgeteilt worden ist.
+(3) Eine Vereinbarung der Gesellschafter, durch die einem Kommanditisten die Einlage erlassen oder gestundet wird, ist den Gläubigern gegenüber unwirksam.
+(4) Soweit die Einlage eines Kommanditisten zurückbezahlt wird, gilt sie den Gläubigern gegenüber als nicht geleistet. Das gleiche gilt, soweit ein Kommanditist Gewinnanteile entnimmt, während sein Kapitalanteil durch Verlust unter den Betrag der geleisteten Einlage herabgemindert ist, oder soweit durch die Entnahme der Kapitalanteil unter den bezeichneten Betrag herabgemindert wird.
+(5) Was ein Kommanditist auf Grund eines im guten Glauben errichteten Jahresabschlusses im guten Glauben als Gewinn bezieht, ist er in keinem Fall zurückzuzahlen verpflichtet.
+
 ## § 173
 <!-- {"label":"§ 173","id":"NOR12021707","since":"1939-03-01"} -->
 
 § 173. (1) Wer in eine bestehende Handelsgesellschaft als Kommanditist eintritt, haftet nach Maßgabe der §§ 171, 172 für die vor seinem Eintritte begründeten Verbindlichkeiten der Gesellschaft, ohne Unterschied, ob die Firma eine Änderung erleidet oder nicht.
 (2) Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
+
+## § 174
+<!-- {"label":"§ 174","id":"NOR12021708","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 174. Eine Herabsetzung der Einlage eines Kommanditisten ist, solange sie nicht in das Firmenbuch des Gerichts, in dessen Bezirke die Gesellschaft ihren Sitz hat, eingetragen ist, den Gläubigern gegenüber unwirksam; Gläubiger, deren Forderungen zur Zeit der Eintragung begründet waren, brauchen die Herabsetzung nicht gegen sich gelten zu lassen.
+
+## § 175
+<!-- {"label":"§ 175","id":"NOR12021709","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 175. Die Erhöhung sowie die Herabsetzung einer Einlage ist durch die sämtlichen Gesellschafter zur Eintragung in das Firmenbuch anzumelden. Die Bekanntmachung der Eintragung erfolgt gemäß § 162 Abs. 2. Auf die Eintragung in das Firmenbuch des Sitzes der Gesellschaft finden die Vorschriften des § 14 keine Anwendung.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR12021710","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 176. (1) Hat die Gesellschaft ihre Geschäfte begonnen, bevor sie in das Firmenbuch des Gerichts, in dessen Bezirke sie ihren Sitz hat, eingetragen ist, so haftet jeder Kommanditist, der dem Geschäftsbeginne zugestimmt hat, für die bis zur Eintragung begründeten Verbindlichkeiten der Gesellschaft gleich einem persönlich haftenden Gesellschafter, es sei denn, daß seine Beteiligung als Kommanditist dem Gläubiger bekannt war. Diese Vorschrift kommt nicht zur Anwendung, soweit sich aus dem § 2 ein anderes ergibt.
+(2) Tritt ein Kommanditist in eine bestehende Handelsgesellschaft ein, so findet die Vorschrift des Abs. 1 Satz 1 für die in der Zeit zwischen seinem Eintritt und dessen Eintragung in das Firmenbuch begründeten Verbindlichkeiten der Gesellschaft entsprechende Anwendung.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR12021711","since":"1939-03-01"} -->
@@ -670,6 +944,21 @@ Fünfter Titel.
 § 188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Konkurses zwischen dem Inhaber des Handelsgeschäfts und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masseverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
 (2) Die Anfechtung ist ausgeschlossen, wenn der Konkurs in Umständen seinen Grund hat, die erst nach der Vereinbarung der Rückgewähr oder des Erlasses eingetreten sind.
 (3) Die Vorschriften der Konkursordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12021413","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Drittes Buch**
+**Rechnungslegung**
+**ERSTER ABSCHNITT**
+**Für Vollkaufleute geltende Vorschriften**
+**ERSTER TITEL**
+**Buchführung, Inventar**
+**Buchführungspflicht**
+§ 189. (1) Der Kaufmann hat Bücher zu führen und in diesen seine Handelsgeschäfte und die Lage seines Vermögens nach den Grundsätzen ordnungsmäßiger Buchführung ersichtlich zu machen. Die Buchführung muß so beschaffen sein, daß sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle und über die Lage des Unternehmens vermitteln kann. Die Geschäftsvorfälle müssen sich in ihrer Entstehung und Abwicklung verfolgen lassen.
+(2) Der Kaufmann hat eine Abschrift (Ablichtung oder Abdruck) der abgesendeten Handelsbriefe zurückzubehalten und diese Abschriften sowie die empfangenen Handelsbriefe geordnet aufzubewahren. Werden die Daten auf elektronischem Weg übertragen, so muß ihre Lesbarkeit in geeigneter Form gesichert sein.
+(3) Der Kaufmann kann zur ordnungsmäßigen Buchführung und zur Aufbewahrung der im Abs. 2 genannten Schriftstücke Datenträger benützen. Hiebei muß die inhaltsgleiche, vollständige und geordnete, hinsichtlich der im Abs. 2 genannten Schriftstücke auch die urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfristen (§ 212) jederzeit gewährleistet sein. Soweit solche Unterlagen nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
+(4) Für Unternehmen, die gemäß § 2 zur Eintragung ihres Unternehmens in das Firmenbuch verpflichtet sind, gelten die Vorschriften dieses Abschnittes schon von dem Zeitpunkt an, in dem diese Verpflichtung entstanden ist.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12021915","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1365,12 +1654,63 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 **Meinungsverschiedenheiten zwischen Gesellschaft und Abschlußprüfer**
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
+## § 277
+<!-- {"label":"§ 277","id":"NOR12021997","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**ZWEITER TITEL**
+**Offenlegung, Veröffentlichung und Vervielfältigung,**
+**Prüfung durch das Firmenbuchgericht**
+**Offenlegung bei Aktiengesellschaften**
+§ 277. (1) Der Vorstand einer Aktiengesellschaft hat den Jahresabschluß unverzüglich nach seiner Behandlung in der Hauptversammlung mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung zum Firmenbuch des Sitzes der Aktiengesellschaft einzureichen. Gleichzeitig sind der Lagebericht, der Bericht des Aufsichtsrats, der Vorschlag für die Verwendung des Ergebnisses und der Beschluß über seine Verwendung einzureichen. Der Vorstand hat unverzüglich nach der Einreichung den Jahresabschluß und den Bestätigungsvermerk zu veröffentlichen und anzugeben, bei welchem Firmenbuch und unter welcher Firmenbuchzahl diese Unterlagen eingereicht worden sind, und die Veröffentlichung zum Firmenbuch mit Angabe des Veröffentlichungsblatts, des Veröffentlichungstages und der Nummer der Veröffentlichung einzureichen. Vom Anhang sind nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis Abs. 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 4 und 10 sowie § 239 Abs. 1 Z 1 und Abs. 2 zu veröffentlichen. Wird der Jahresabschluß bei nachträglicher Prüfung oder Feststellung geändert, so ist auch diese Änderung einzureichen und zu veröffentlichen.
+(2) Der Vorstand hat jedenfalls spätestens bis Ablauf von 13 Monaten nach dem Bilanzstichtag den Jahresabschluß zum Firmenbuch einzureichen.
+(3) In der Veröffentlichung können alle Posten in vollen 1000 Schilling angegeben werden.
+(4) Ist die Aktiengesellschaft verbundenes Unternehmen gemäß § 228 Abs. 3, so hat sie zugleich mit der Veröffentlichung des Jahresabschlusses bekanntzumachen, welchem Konzern sie angehört.
+(5) Für die Wahrung der Fristen ist der Zeitpunkt der Einreichung der Unterlagen bei dem Bekanntmachungsblatt maßgebend.
+(6) Sonstige Veröffentlichungs- und Informationspflichten bleiben unberührt.
+
+## § 278
+<!-- {"label":"§ 278","id":"NOR12021998","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Offenlegung bei kleinen Aktiengesellschaften**
+§ 278. Für die Offenlegung gilt bei kleinen Aktiengesellschaften (§ 221 Abs. 1) folgendes:
+- 1. Die Posten „Rückstellungen für Abfertigungen“ gemäß § 224 Abs. 3 C Z 1 und „Rückstellungen für Pensionen“ gemäß § 224 Abs. 3
+C Z 2 sowie die Posten „Steuerrückstellungen“ gemäß § 224 Abs. 3 C Z 3 und „sonstige Rückstellungen“ gemäß § 224 Abs. 3 C Z 4 können zusammengefaßt werden.
+- 2. Die Posten des § 231 Abs. 2 Z 1 bis 3 und 5 und Abs. 3 Z 1 bis 3 dürfen zu einem Posten unter der Bezeichnung „Rohergebnis“ im Fall des Abs. 2 bzw. „Bruttoergebnis vom Umsatz“ im Fall des Abs. 3 zusammengefaßt werden; die Offenlegung der Angabe gemäß § 237 Z 4 lit. a kann unterbleiben.
+- 3. Die Veröffentlichung des Jahresabschlusses kann durch die Veröffentlichung eines Hinweises auf die Einreichung des Jahresabschlusses zum Firmenbuch ersetzt werden. In diesem Fall hat die Gesellschaft unverzüglich die zur Versendung bestimmten Stücke des Jahresabschlusses zum Firmenbuch des Sitzes der Gesellschaft einzureichen. Das Gericht hat unverzüglich jeweils ein Stück des Jahresabschlusses der nach dem Sitz der Gesellschaft zuständigen Kammer der gewerblichen Wirtschaft, Kammer für Arbeiter und Angestellte, Landwirtschaftskammer und Landarbeiterkammer sowie der Bundeskammer der gewerblichen Wirtschaft und dem Österreichischen Arbeiterkammertag zu senden.
+
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12021999","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
 **Offenlegung bei großen Gesellschaften mit**
 **beschränkter Haftung**
 § 279. § 277 ist auf große Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) sinngemäß anzuwenden; die Erleichterung gemäß § 278 Z 3 kann in Anspruch genommen werden.
+
+## § 280
+<!-- {"label":"§ 280","id":"NOR12022000","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Offenlegung des Konzernabschlusses**
+§ 280. (1) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluß aufzustellen hat, haben den Konzernabschluß mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung gleichzeitig mit dem Jahresabschluß bekanntzumachen und die Bekanntmachung unter Beifügung der bezeichneten Unterlagen und des Konzernlageberichts zum Firmenbuch des Sitzes der Gesellschaft einzureichen. §§ 277 und 279 sind auf die Veröffentlichung des Konzernabschlusses sinngemäß anzuwenden. Die Erleichterung gemäß § 278 Z 3 ist nur zulässig, falls kein Tochterunternehmen eine große Aktiengesellschaft mit dem Sitz im Inland ist.
+(2) Ist ein Tochterunternehmen in einen ausländischen Konzernabschluß mit befreiender Wirkung gemäß § 245 Abs. 1 einbezogen, so hat es diesen in deutscher Sprache bei dem zuständigen Firmenbuchgericht zu hinterlegen; das gleiche gilt, falls eine große Kapitalgesellschaft in einen ausländischen Konzernabschluß einbezogen ist.
+(3) Eine Gesellschaft ist von der Pflicht, einen aufgestellten Konzernabschluß zu veröffentlichen, befreit, wenn
+- 1. am Abschlußstichtag ihres Jahresabschlusses und am vorhergehenden Abschlußstichtag nicht mindestens die doppelten Werte von zwei der drei im § 246 Abs. 1 Z 1 angeführten Merkmale zutreffen oder
+- 2. am Abschlußstichtag eines von ihr aufzustellenden Konzernabschlusses und am vorhergehenden Abschlußstichtag nicht mindestens die doppelten Werte von zwei der drei im § 246 Abs. 1 Z 2 angeführten Merkmale zutreffen.
+(4) Abs. 3 ist nicht anzuwenden, wenn am Abschlußstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluß des Mutterunternehmens einbezogenen Tochterunternehmen ausgegebene Wertpapiere (Wertrechte) an einer österreichischen Börse zum amtlichen Handel zugelassen oder in den geregelten Freiverkehr einbezogen sind.
+
+## § 281
+<!-- {"label":"§ 281","id":"NOR12022001","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Form und Inhalt der Unterlagen bei der Offenlegung, Veröffentlichung und Vervielfältigung**
+§ 281. (1) Bei der vollständigen oder teilweisen Offenlegung des Jahresabschlusses und des Konzernabschlusses und bei der Veröffentlichung oder Vervielfältigung in anderer Form auf Grund des Gesellschaftsvertrags oder der Satzung sind der Jahresabschluß und der Konzernabschluß so wiederzugeben, daß sie den für ihre Aufstellung maßgeblichen Vorschriften entsprechen; sie haben in diesem Rahmen vollständig und richtig zu sein. Das Datum der Feststellung ist anzugeben. Wurde der Jahresabschluß oder der Konzernabschluß auf Grund gesetzlicher Vorschriften durch einen Abschlußprüfer geprüft, so ist jeweils der vollständige Wortlaut des Bestätigungsvermerks oder des Vermerks über dessen Versagung wiederzugeben; wird der Jahresabschluß wegen der Inanspruchnahme von Erleichterungen nur teilweise offengelegt und bezieht sich der Bestätigungsvermerk auf den vollständigen Jahresabschluß, so ist hierauf hinzuweisen.
+(2) Werden der Jahresabschluß oder der Konzernabschluß in Veröffentlichungen und Vervielfältigungen, die nicht durch Gesetz, Gesellschaftsvertrag oder Satzung vorgeschrieben sind, nicht in der gemäß Abs. 1 vorgeschriebenen Form wiedergegeben, so ist jeweils in einer Überschrift darauf hinzuweisen, daß es sich nicht um eine der gesetzlichen Form entsprechende Veröffentlichung handelt. Ein Bestätigungsvermerk darf nicht beigefügt werden. Ist jedoch auf Grund gesetzlicher Vorschriften eine Prüfung durch einen Abschlußprüfer erfolgt, so ist anzugeben, ob der Abschlußprüfer den in gesetzlicher Form erstellten Jahresabschluß oder den Konzernabschluß bestätigt hat oder ob er die Bestätigung eingeschränkt oder versagt hat. Ferner ist anzugeben, bei welchem Firmenbuch und in welcher Nummer des Bekanntmachungsblattes die Offenlegung erfolgt oder daß die Offenlegung noch nicht erfolgt ist.
+
+## § 282
+<!-- {"label":"§ 282","id":"NOR12022002","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**DRITTER TITEL**
+**Prüfungspflicht und Zwangsstrafen**
+**Prüfungspflicht des Firmenbuchgerichts**
+§ 282. (1) Das Gericht hat zu prüfen, ob die gemäß §§ 277 bis 281 vollständig oder teilweise zum Firmenbuch eingereichten Unterlagen vollzählig sind und, sofern vorgeschrieben, bekanntgemacht worden sind.
+(2) Gibt die Prüfung gemäß Abs. 1 Anlaß zu der Annahme, daß von der Größe der Gesellschaft abhängige Vorschriften nicht hätten in Anspruch genommen werden dürfen, so kann das Gericht zu seiner Unterrichtung von der Gesellschaft innerhalb einer angemessenen Frist die Mitteilung der Bilanzsumme, der Umsatzerlöse gemäß § 231 und der durchschnittlichen Zahl der Arbeitnehmer gemäß § 239 Abs. 1 Z 1 verlangen. Unterläßt die Gesellschaft die fristgemäße Mitteilung, so gelten die Vorschriften als zu Unrecht in Anspruch genommen. Das Gericht hat jedoch nur einzuschreiten, wenn ein Gesellschafter, Gläubiger oder der Betriebsrat (Zentralbetriebsrat) dies beantragt. Die Antragsberechtigung ist glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
 
 ## § 283
 <!-- {"label":"§ 283","id":"NOR12022003","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -4950,3 +5290,20 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (12) Sind bei der erstmaligen Anwendung des § 226 Abs. 1 HGB über die Darstellung der Entwicklung des Anlagevermögens die Anschaffungs- oder Herstellungskosten eines Vermögensgegenstands des Anlagevermögens nicht ohne unverhältnismäßige Kosten oder Verzögerungen feststellbar, so dürfen die Buchwerte dieser Vermögensgegenstände aus dem Jahresabschluß des vorhergehenden Geschäftsjahrs als ursprüngliche Anschaffungs- oder Herstellungskosten übernommen und fortgeführt werden. Der erste Satz darf entsprechend auf die Darstellung des Postens „Aufwendungen für das Ingangsetzen Erweitern und Umstellen eines Betriebes“ angewendet werden. Kapitalgesellschaften müssen die Anwendung des ersten und zweiten Satzes im Anhang angeben.
 (13) Der bisherige Wertansatz darf für die am Übergangsstichtag bestehenden Vermögensgegenstände und Schulden beibehalten werden.
 (14) Widersprechen Bestimmungen von Satzungen und Gesellschaftsverträgen zwingenden Bestimmungen dieses Bundesgesetzes, so gelten ab Inkrafttreten dieses Bundesgesetzes die gesetzlichen Bestimmungen.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR12160157","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Sechster Abschnitt**
+**Übergangs- und Schlußbestimmungen**
+**Artikel 25**
+**(Anm.: aus dRGBl. I S 1999/1938, zu § 18, dRGBl. Nr. 219/1897)**
+Die zur Zeit des Inkrafttretens dieser Verordnung im Firmenbuch eingetragenen Firmen können weitergeführt werden, soweit sie nach den bisherigen Vorschriften geführt werden durften.
+
+## Art. 26
+<!-- {"label":"Art. 26","id":"NOR12160158","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Artikel 26**
+**(Anm.: aus dRGBl. I S 1999/1938, zu § 121, dRGBl. Nr. 219/1897)**
+(1) Auf offene Handelsgesellschaften und Kommanditgesellschaften, die vor dem Tage des Inkrafttretens dieser Verordnung in das Firmenbuch eingetragen worden sind, sind die Vorschriften des Handelsgesetzbuchs nur mit folgender Einschränkung anzuwenden: Soweit der Gesellschaftsvertrag nichts anderes bestimmt, sind jedem persönlich haftenden Gesellschafter und jedem Kommanditisten am Schluß eines jeden Geschäftsjahres von seinem Kapitalanteil Zinsen zu vier vom Hundert gutzuschreiben und von den während des Geschäftsjahres auf den Kapitalanteil entnommenen Geldern Zinsen in demselben Maßstab zur Last zu schreiben. Die dem Gesellschafter hiernach zukommenden Zinsen vermehren seinen Kapitalanteil und sind ihm auf sein Verlangen auszuzahlen. Auf den nach Deckung dieser Zinsen verbleibenden Gewinn und auf den durch sie gebildeten oder vermehrten Verlust sind die §§ 120 bis 122 des Handelsgesetzbuchs anzuwenden.
+(2) Findet ein beim Inkrafttreten dieser Verordnung anhängiger Rechtsstreit dadurch seine Erledigung, daß die Haftung der Kommanditisten nach § 171 Abs. 2 des Handelsgesetzbuchs nur noch von dem Konkursverwalter geltend gemacht werden kann, so hat das Gericht die Kosten des Rechtsstreits angemessen zu verteilen.

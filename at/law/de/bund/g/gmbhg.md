@@ -12,16 +12,224 @@ language_status: "official"
 
 # GmbH-Gesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12022986","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+I. Hauptstück.
+Organisatorische Bestimmungen.
+Erster Abschnitt.
+Errichtung der Gesellschaft.
+§ 1.
+(1) Gesellschaften mit beschränkter Haftung können nach Maßgabe der Bestimmungen dieses Gesetzes zu jedem gesetzlich zulässigen Zwecke errichtet werden.
+(2) Von dem Betriebe von Versicherungsgeschäften sowie von der Tätigkeit als politische Vereine sind solche Gesellschaften jedoch ausgeschlossen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12022987","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 2. (1) Vor der Eintragung in das Firmenbuch besteht die Gesellschaft als solche nicht. Wird vorher im Namen der Gesellschaft gehandelt, so haften die Handelnden persönlich zur ungeteilten Hand (Gesamtschuldner).
+(2) Übernimmt die Gesellschaft eine vor ihrer Eintragung in ihrem Namen eingegangene Verpflichtung durch Vertrag mit dem Schuldner in der Weise, daß sie an die Stelle des bisherigen Schuldners tritt, so bedarf es zur Wirksamkeit der Schuldübernahme der Zustimmung des Gläubigers nicht, wenn die Schuldübernahme binnen drei Monaten nach der Eintragung der Gesellschaft vereinbart und dem Gläubiger von der Gesellschaft oder dem Schuldner mitgeteilt wird.
+(3) Verpflichtungen aus Vereinbarungen über Sacheinlagen können nicht übernommen werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12022988","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 3.
+Die Eintragung einer Gesellschaft mit beschränkter Haftung in das Firmenbuch hat zur Voraussetzung:
+- 1. den Abschluß des Gesellschaftsvertrages;
+- 2. die Bestellung der Geschäftsführer (des Vorstandes).
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12022989","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 4.
+(1) Der Gesellschaftsvertrag muß bestimmen:
+- 1. die Firma und den Sitz der Gesellschaft,
+- 2. den Gegenstand des Unternehmens,
+- 3. die Höhe des Stammkapitals,
+- 4. den Betrag der von jedem Gesellschafter auf das Stammkapital zu leistenden Einlage (Stammeinlage).
+(2) Bestimmungen, die den Vorschriften dieses Gesetzes widersprechen, dürfen im Gesellschaftsvertrage nicht getroffen werden und haben keine rechtliche Wirkung.
+(3) Der Gesellschaftsvertrag bedarf der Beurkundung durch einen Notariatsakt. Die Unterzeichnung durch Bevollmächtigte setzt eine besondere, auf dieses einzelne Geschäft ausgestellte beglaubigte Vollmacht voraus, die dem Vertrage anzuschließen ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12022990","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 5.
+(1) Die Firma muß von dem Gegenstande des Unternehmens entlehnt sein oder die Namen aller Gesellschafter oder wenigstens eines derselben enthalten. Die Namen anderer Personen als der Gesellschafter dürfen in die Firma nicht aufgenommen werden. Die Beibehaltung der Firma eines auf die Gesellschaft übergegangenen Unternehmens wird hiedurch nicht ausgeschlossen.
+(2) Die Firma der Gesellschaft muß in allen Fällen die zusätzliche Bezeichnung: "Gesellschaft mit beschränkter Haftung" enthalten; die Bezeichnung kann entsprechend abgekürzt werden.
+(3) In die Firma darf keine Bezeichnung aufgenommen werden, die den nach besonderen Vorschriften errichteten, unter öffentlicher Verwaltung oder Aussicht stehenden Anstalten zukommt, als:
+Sparkasse, Landesbank, Landesanstalt u. dgl. m.
+(4) Als Sitz der Gesellschaft kann nur ein Ort im Inlande bestimmt werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12022991","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 6.
+(1) Stammkapital und Stammeinlage müssen auf einen in Schillingwährung bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 500 000 S erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 1 000 S betragen muß.
+(2) Der Betrag der Stammeinlage kann für die einzelnen Gesellschafter verschieden bestimmt werden.
+(3) Kein Gesellschafter darf bei Errichtung der Gesellschaft mehrere Stammeinlagen übernehmen.
+(4) Soll einem Gesellschafter die Vergütung für Vermögensgegenstände, die von der Gesellschaft übernommen werden, auf die Stammeinlage angerechnet oder sollen einem Gesellschafter besondere Begünstigungen eingeräumt werden, so sind die Person des Gesellschafters, der Gegenstand der Übernahme, der Geldwert, wofür die Vermögensgegenstände übernommen werden, und die besonders eingeräumten Begünstigungen im Gesellschaftsvertrage im einzelnen genau und vollständig festzusetzen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12022992","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 6a.
+(1) Mindestens die Hälfte des Stammkapitals muß durch bar zu leistende Stammeinlagen voll aufgebracht werden, sofern diese nicht gemäß Abs. 2 bis 4 niedriger sind.
+(2) Wird eine Gesellschaft zum ausschließlichen Zwecke der Fortführung eines seit mindestens fünf Jahren bestehenden Unternehmens errichtet und sollen ihr nur der letzte Inhaber (Mitinhaber) des Unternehmens, dessen Ehegatte und Kinder (Stief-, Wahl- und Schwiegerkinder) als Gesellschafter angehören, so findet die Bestimmung des Absatzes 1 nur für denjenigen Teil des Stammkapitals Anwendung, der in anderer Weise als durch die Anrechnung des Unternehmens auf die Stammeinlagen der bezeichneten Gesellschafter aufgebracht wird. Wird die Gesellschaft zu dem angeführten Zwecke erst nach dem Tode des Inhabers (Mitinhabers) errichtet, so stehen den bezeichneten nahen Angehörigen sonstige zum Nachlaß des bisherigen Inhabers (Mitinhabers) berufene Personen gleich.
+(3) Die Bestimmungen des Absatzes 2 finden unter den dort angegebenen Voraussetzungen sinngemäß Anwendung, wenn eine Gesellschaft zum ausschließlichen Zwecke der Fortführung zweier oder mehrerer Unternehmen errichtet wird.
+(4) Soweit nach dem Gesellschaftsvertrag Stammeinlagen nicht bar zu leisten sind und den aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen entsprochen wird, ist Abs. 1 nicht anzuwenden; in diesem Fall sind die §§ 20, 24 bis 27, 29 Abs. 2 und 4, §§ 39 bis 44 sowie § 25 Abs. 4 des Aktiengesetzes 1965 unter Bedachtnahme auf § 271 Abs. 2 bis 4 HGB sinngemäß anzuwenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12022993","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 7.**
+(1) Eine Belohnung für die Gründung der Gesellschaft oder deren Vorbereitung darf einem Gesellschafter aus dem Stammkapitale nicht gewährt werden; insbesondere ist deren Anrechnung auf die Stammeinlage unzulässig.
+(2) Ersatz der Kosten der Errichtung der Gesellschaft kann nur innerhalb des für die Gründungskosten im Gesellschaftsvertrage festgesetzten Höchstbetrages begehrt werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12022994","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 8.**
+(1) Wenn ein oder mehrere Gesellschafter sich neben den Stammeinlagen zu wiederkehrenden, nicht in Geld bestehenden, aber einen Vermögenswert darstellenden Leistungen verpflichten, so sind Umfang und Voraussetzung dieser Leistung sowie für den Fall des Verzuges allenfalls festgesetzte Konventionalstrafen, dann die Grundlagen für die Bemessung einer von der Gesellschaft für die Leistungen zu gewährenden Vergütung im Gesellschaftsvertrage genau zu bestimmen.
+(2) Daselbst ist auch festzusetzen, daß die Übertragung von Geschäftsanteilen der Zustimmung der Gesellschaft bedarf.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12022995","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 9.
+(1) Die Eintragung der Gesellschaft in das Firmenbuch kann nur auf Grund einer Anmeldung erfolgen, die von sämtlichen Geschäftsführern unterzeichnet ist.
+(2) Der Anmeldung sind beizuschließen:
+- 1. der Gesellschaftsvertrag in notarieller Ausfertigung;
+- 2. eine von den Anmeldenden unterfertigte Liste der Gesellschafter, die deren Namen, bei natürlichen Personen auch ihr Geburtsdatum, gegebenenfalls ihre Firmenbuchnummer, die für Zustellungen maßgebliche Anschrift sowie den Betrag der übernommenen Stammeinlagen und der darauf geleisteten Einzahlungen enthält;
+- 3. ein Verzeichnis der Geschäftsführer mit Angabe ihres Namens, Geburtsdatums, ihrer Vertretungsbefugnis, der für Zustellungen maßgeblichen Anschrift und, falls diese nicht im Gesellschaftsvertrag bestellt sind, der Nachweis ihrer Bestellung in beglaubigter Form;
+- 4. soweit ein Aufsichtsrat bestellt ist, ein Verzeichnis seiner Mitglieder mit Angabe ihres Namens und Geburtsdatums.
+(3) Zugleich mit der Anmeldung haben die Geschäftsführer ihre Unterschrift vor dem Registergerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12022996","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 10.
+(1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 1 000 S eingezahlt sein; soweit auf eine Stammeinlage weniger als 1 000 S bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 250 000 S eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
+(2) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift bei einer Bank im Inland oder der Österreichischen Postsparkasse auf ein Konto der Gesellschaft oder der Geschäftsführer zur deren freien Verfügung eingezahlt werden. Forderungen der Geschäftsführer aus diesen Einzahlungen gegen Banken und die Österreichische Postsparkasse gelten als Forderungen der Gesellschaft.
+(3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem aus der Liste ersichtlichen Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis ist im Fall der Einzahlung durch Gutschrift auf ein Konto einer Bank oder der Österreichischen Postsparkasse durch Vorlage einer schriftlichen Bestätigung der Bank oder der Österreichischen Postsparkasse durch Vorlage einer schrftlichen Bestätigung der Bank oder der Österreichischen Postsparkasse zu führen; für die Richtigkeit der Bestätigung ist die Bank oder die Österreichische Postsparkasse der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
+(4) Für einen durch falsche Angaben verursachten Schaden haften die Geschäftsführer der Gesellschaft persönlich zur ungeteilten Hand.
+(5) Diese Ersatzansprüche verjähren in fünf Jahren von der Eintragung der Gesellschaft an.
+(6) Vergleiche und Verzichtleistungen hinsichtlich solcher Ansprüche haben keine rechtliche Wirkung, soweit der Ersatz zur Befriedigung der Gläubiger erforderlich ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12022997","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 11. Die Eintragung der Gesellschaft wird durch Eintragung des Gesellschaftsvertrags in das Firmenbuch vorgenommen. Bei der Eintragung sind die Firma, der Sitz sowie die für Zustellungen maßgebliche Geschäftsanschrift der Gesellschaft, der Tag des Abschlusses des Gesellschaftsvertrags, die Höhe des Stammkapitals, Name und Geburtsdatum der Gesellschafter, gegebenenfalls die Firmenbuchnummer, die Höhe ihrer Stammeinlagen und der darauf geleisteten Einzahlungen, Name und Geburtsdatum des Vorsitzenden, seines Stellvertreters und der übrigen Mitglieder des Aufsichtsrats, allfällige Bestimmungen des Gesellschaftsvertrags über die Zeitdauer der Gesellschaft sowie Name und Geburtsdatum der Geschaftsführer anzugeben. Ferner ist einzutragen, welche Vertretungsbefugnis die Geschäftsführer haben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12022998","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 12. In die Veröffentlichung der Eintragung, für die im übrigen die allgemeinen handelsrechtlichen Vorschriften gelten, sind auch aufzunehmen:
+- 1. wenn der Gesellschaftsvertrag Bestimmungen über die Art enthält, in der die von der Gesellschaft ausgehenden Bekanntmachungen zu veröffentlichen sind, diese Bestimmungen;
+- 2. die im § 6 Abs. 4 bezeichneten Bestimmungen des Gesellschaftsvertrags.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12023001","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Zweiter Abschnitt.**
+**Die gesellschaftlichen Organe.**
+**1. Titel.**
+**Die Geschäftsführer. (Der Vorstand.)**
+**§ 15.**
+(1) Die Gesellschaft muß einen oder mehrere Geschäftsführer haben. Zu Geschäftsführern können nur physische, handlungsfähige Personen bestellt werden. Die Bestellung erfolgt durch Beschluß der Gesellschafter. Werden Gesellschafter zu Geschäftsführern bestellt, so kann dies auch im Gesellschaftsvertrage geschehen, jedoch nur für die Dauer ihres Gesellschaftsverhältnisses.
+(2) Wenn im Gesellschaftsvertrage sämtliche Gesellschafter zu Geschäftsführern bestellt sind, so gelten nur die der Gesellschaft bei Festsetzung dieser Bestimmung angehörenden Personen als die bestellten Geschäftsführer.
+(3) Im Gesellschaftsvertrag kann die Bestellung von Geschäftsführern durch den Bund, ein Land oder durch eine andere öffentlichrechtliche Körperschaft vorbehalten werden.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12023002","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 15a. (1) Soweit die zur Vertretung der Gesellschaft erforderlichen Geschäftsführer fehlen, hat sie in dringenden Fällen das Gericht auf Antrag eines Beteiligten für die Zeit bis zur Behebung des Mangels zu bestellen.
+(2) Dies gilt auch, wenn kein Geschäftsführer seinen gewöhnlichen Aufenthalt im Inland hat.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12023003","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 16. (1) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen durch Beschluß der Gesellschafter jederzeit widerrufen werden.
+(2) Ein Geschäftsführer, der Gesellschafter ist, kann aus einem wichtigen Grund durch gerichtliche Entscheidung abberufen werden. Dabei sind die §§ 117 und 127 des Handelsgesetzbuches sinngemäß anzuwenden.
+(3) Wenn die Bestellung der Geschäftsführer im Gesellschaftsvertrag erfolgt ist, kann die Zulässigkeit des Widerrufes auf wichtige Gründe beschränkt werden. In diesem Fall ist der Widerruf der Bestellung wirksam, solange nicht über seine Unwirksamkeit, insbesondere auch über das Vorliegen eines wichtigen Grundes rechtskräftig entschieden ist (§§ 41, 42 und 44).
+(4) Die Bestimmungen der vorhergehenden Absätze finden keine Anwendung auf Geschäftsführer, die gemäß einer Festsetzung des Gesellschaftsvertrages vom Bund, einem Land oder einer anderen öffentlichrechtlichen Körperschaft bestellt worden sind.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12023004","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 17.
+(1) Die jeweiligen Geschäftsführer und das Erlöschen oder eine Änderung ihrer Vertretungsbefugnis sind ohne Verzug zum Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in beglaubigter Form beizufügen. Zugleich haben neue Geschäftsführer ihre Unterschrift vor dem Gerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
+(2) Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12023005","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 18.
+(1) Die Gesellschaft wird durch die Geschäftsführer gerichtlich und außergerichtlich vertreten.
+(2) Zu Willenserklärungen, insbesondere zur Zeichnung der Geschäftsführer für die Gesellschaft bedarf es der Mitwirkung sämtlicher Geschäftsführer, wenn im Gesellschaftsvertrage nicht etwas anderes bestimmt ist. Die Zeichnung geschieht in der Weise, daß die Zeichnenden zu der Firma der Gesellschaft ihre Unterschrift hinzufügen.
+(3) Der Gesellschaftsvertrag kann, wenn mehrere Geschäftsführer vorhanden sind, zur Vertretung der Gesellschaft auch einen Geschäftsführer in Gemeinschaft mit einem Prokuristen, der zur Mitzeichnung der Firma berechtigt ist (Artikel 41, Absatz 3, H. G. B.), berufen.
+(4) Die Abgabe einer Erklärung und die Behändigung von Vorladungen und anderen Zustellungen an die Gesellschaft geschieht mit rechtlicher Wirkung an jede Person, die zu zeichnen oder mitzuzeichnen befugt ist.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12023006","since":"1906-06-15"} -->
 
 **§ 19.**
 Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschlossenen Rechtsgeschäfte berechtigt und verpflichtet; es ist gleichgültig, ob das Geschäft ausdrücklich im Namen der Gesellschaft geschlossen worden ist oder ob die Umstände ergeben, daß es nach dem Willen der Beteiligten für die Gesellschaft geschlossen werden sollte.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12023007","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 20.**
+(1) Die Geschäftsführer sind der Gesellschaft gegenüber verpflichtet, alle Beschränkungen einzuhalten, die in dem Gesellschaftsvertrage, durch Beschluß der Gesellschafter oder in einer für die Geschäftsführer verbindlichen Anordnung des Aufsichtsrates für den Umfang ihrer Befugnis, die Gesellschaft zu vertreten, festgesetzt sind.
+(2) Gegen dritte Personen hat eine Beschränkung der Vertretungsbefugnis jedoch keine rechtliche Wirkung. Dies gilt insbesondere für den Fall, daß die Vertretung sich nur auf gewisse Geschäfte oder Arten von Geschäften erstrecken oder nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten stattfinden soll, oder daß die Zustimmung der Gesellschafter, des Aufsichtsrates oder eines anderen Organes der Gesellschaft für einzelne Geschäfte gefordert wird.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12023008","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 21.**
+(1) Sind mehrere Geschäftsführer vorhanden, so darf, wenn im Gesellschaftsvertrage nicht etwas anderes bestimmt ist, keiner allein die zur Geschäftsführung gehörenden Handlungen vornehmen, es sei denn, daß Gefahr im Verzug ist.
+(2) Ist nach dem Gesellschaftsvertrage jeder Geschäftsführer für sich allein zur Geschäftsführung berufen, so muß, wenn einer unter ihnen gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, dieselbe unterbleiben, es sei denn, daß der Gesellschaftsvertrag etwas anderes bestimmt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12023009","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 22. (1) Die Geschäftsführer haben Sorge zu tragen, daß die erforderlichen Bücher der Gesellschaft geführt werden.
+(2) Die Generalversammlung kann im Einzelfall die Frist des § 222 Abs. 1 HGB auf Antrag der Geschäftsführer aus wichtigem Grund um längstens zwei Monate verlängern.
+(3) Jedem Gesellschafter sind ohne Verzug nach Aufstellung des Jahresabschlusses samt Lagebericht und des Konzernabschlusses samt Konzernlagebericht Abschriften zuzusenden. Er kann innerhalb von vierzehn Tagen vor der zur Prüfung des Jahresabschlusses berufenen Versammlung der Gesellschafter oder vor Ablauf der für die schriftliche Abstimmung festgesetzten Frist in die Bücher und Schriften der Gesellschaft Einsicht nehmen. Eine Bestimmung, daß den Gesellschaftern das Einsichtsrecht nicht zustehe, oder daß es innerhalb einer kürzeren Frist auszuüben oder sonstigen Beschränkungen unterworfen sei, darf in den Gesellschaftsvertrag nur aufgenommen werden, wenn ein Aufsichtsrat zu bestellen ist.
+(4) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 3 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12023010","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
 § 23. Auf große Gesellschaften (§ 221 HGB) sind die §§ 130 und 260 AktG 1965 sinngemäß anzuwenden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12023011","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 24.**
+(1) Die Geschäftsführer dürfen ohne Einwilligung der Gesellschaft weder Geschäfte in deren Geschäftszweige für eigene oder fremde Rechnung machen, noch bei einer Gesellschaft des gleichen Geschäftszweiges als persönlich haftende Gesellschafter sich beteiligen oder eine Stelle im Vorstande oder Aufsichtsrate oder als Geschäftsführer bekleiden.
+(2) Die Einwilligung kann hinsichtlich der zu Geschäftsführern bestellten Gesellschafter im Gesellschaftsvertrage allgemein ausgesprochen sein. Sie ist außerdem schon dann anzunehmen, wenn bei Bestellung eines Gesellschafters zum Geschäftsführer den übrigen Gesellschaftern eine solche Tätigkeit oder Teilnahme desselben bekannt war und gleichwohl deren Aufgebung nicht ausdrücklich bedungen wurde. Die Einwilligung ist jederzeit widerruflich.
+(3) Die Bestellung von Geschäftsführern, die das im ersten Absatze ausgesprochene Verbot übertreten, kann ohne Verpflichtung zur Leistung einer Entschädigung widerrufen werden. Die Gesellschaft kann überdies Schadenersatz fordern oder statt dessen verlangen, daß die für Rechnung des Geschäftsführers gemachten Geschäfte als für ihre Rechnung geschlossen angesehen werden. Bezüglich der für fremde Rechnung geschlossenen Geschäfte kann sie die Herausgabe der hiefür bezogenen Vergütung oder Abtretung des Anspruches auf die Vergütung begehren.
+(4) Die vorstehend bezeichneten Rechte der Gesellschaft erlöschen in drei Monaten von dem Tage, an dem sämtliche Mitglieder des Aufsichtsrates oder, wenn kein Aufsichtsrat besteht, die übrigen Geschäftsführer von der sie begründenden Tatsache Kenntnis erlangt haben, jedenfalls aber in fünf Jahren von ihrem Entstehen an.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12023012","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§25.
+(1) Die Geschäftsführer sind der Gesellschaft gegenüber verpflichtet, bei ihrer Geschäftsführung die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden.
+(2) Geschäftsführer, die ihre Obliegenheiten verletzen, haften der Gesellschaft zur ungeteilten Hand für den daraus entstandenen Schaden.
+(3) Insbesondere sind sie zum Ersatze verpflichtet, wenn
+- 1. gegen die Vorschriften dieses Gesetzes oder des Gesellschaftsvertrages Gesellschaftsvermögen verteilt wird, namentlich Stammeinlagen oder Nachschüsse an Gesellschafter gänzlich oder teilweise zurückgegeben, Zinsen oder Gewinnanteile ausgezahlt, für die Gesellschaft eigene Geschäftsanteile erworben, zum Pfande genommen oder eingezogen werden;
+- 2. nach dem Zeitpunkte, in dem sie die Eröffnung des Konkurses zu begehren verpflichtet waren, Zahlungen geleistet werden.
+(4) Ein Geschäftsführer haftet der Gesellschaft auch für den ihr aus einem Rechtsgeschäfte erwachsenen Schaden, das er mit ihr im eigenen oder fremden Namen abgeschlossen hat, ohne vorher die Zustimmung des Aufsichtsrates oder, wenn kein Aufsichtsrat besteht, sämtlicher übriger Geschäftsführer erwirkt zu haben.
+(5) Soweit der Ersatz zur Befriedigung der Gläubiger erforderlich ist, wird die Verpflichtung der Geschäftsführer dadurch nicht aufgehoben, daß sie in Befolgung eines Beschlusses der Gesellschafter gehandelt haben.
+(6) Die Ersatzansprüche verjähren in fünf Jahren.
+(7) Auf diese Ersatzansprüche finden die Bestimmungen des §10, Absatz 6, Anwendung.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12023013","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 26. (1) Sobald der Gesellschaft der Übergang eines Geschäftsanteils, die Änderung des Namens, der für Zustellungen maßgeblichen Anschrift, einer Stammeinlage oder der geleisteten Einzahlungen eines Gesellschafters nachgewiesen wird, haben die Geschäftsführer in der zur Vertretung notwendigen Anzahl diese Tatsachen unverzüglich zum Firmenbuch anzumelden. Weiters haben sie jede Änderung der für Zustellungen an die Gesellschaft maßgeblichen Anschrift unverzüglich anzumelden.
+(2) Die Geschäftsführer haften für einen Schaden zur ungeteilten Hand, der durch schuldhaft falsche Angaben nach Abs. 1 oder eine schuldhaft verzögerte Einreichung dieser Angaben verursacht wurde; für die falsche oder verzögerte Angabe der für Zustellungen maßgeblichen Anschrift eines Gesellschafters jedoch nur bei grobem Verschulden. Ersatzansprüche der Gesellschaft verjähren in fünf Jahren nach Anmeldung der Angaben nach Abs. 1 zum Firmenbuch, Ersatzansprüche Dritter nach den allgemeinen Verjährungsregeln.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12023014","since":"1906-06-15"} -->
@@ -29,15 +237,381 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 **§ 27.**
 Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stellvertreter der Geschäftsführer.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12023015","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 28.**
+(1) Der Betrieb von Geschäften der Gesellschaft sowie die Vertretung der Gesellschaft in diesem Geschäftsbetriebe kann auch einzelnen Geschäftsführern und sonstigen Bevollmächtigten oder Beamten der Gesellschaft zugewiesen werden. In diesem Falle bestimmt sich ihre Befugnis nach der ihnen erteilten Vollmacht; sie erstreckt sich im Zweifel auf alle Rechtshandlungen, welche die Ausführung derartiger Geschäfte gewöhnlich mit sich bringt.
+(2) Wenn der Gesellschaftsvertrag nichts anderes bestimmt, kann die Bestellung eines Prokuristen nur durch sämtliche Geschäftsführer, der Widerruf der Prokura durch jeden Geschäftsführer erfolgen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12023016","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+2. Titel.
+**Der Aufsichtsrat.**
+§ 29. (1) Ein Aufsichtrat muß bestellt werden, wenn
+- 1. das Stammkapital 1 000 000 S und die Anzahl der Gesellschafter fünfzig übersteigen, oder
+- 2. die Anzahl der Arbeitnehmer im Durchschnitt dreihundert übersteigt, oder
+- 3. die Gesellschaft Aktiengesellschaften, aufsichtsratspflichtige Gesellschaften mit beschränkter Haftung oder Gesellschaften mit beschränkter Haftung im Sinn des Abs. 2 Z 1 einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht und in beiden Fällen die Anzahl der Arbeitnehmer jener Gesellschaft und dieser Gesellschaften zusammen im Durchschnitt dreihundert übersteigt, oder
+- 4. die Gesellschaft persönlich haftender Gesellschafter einer Kommanditgesellschaft ist und die Anzahl der Arbeitnehmer in ihrem Unternehmen und im Unternehmen der Kommanditgesellschaft im Durchschnitt zusammen dreihundert übersteigt.
+(2) Keine Pflicht zur Bestellung eines Aufsichtsrats besteht
+- 1. im Fall des Abs. 1 Z 2, wenn die Gesellschaft unter einheitlicher Leitung einer aufsichtsratspflichtigen Kapitalgesellschaft steht oder von einer solchen auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht wird und in beiden Fällen die Anzahl der Arbeitnehmer der Gesellschaft im Durchschnitt fünfhundert nicht übersteigt, oder
+- 2. im Fall des Abs. 1 Z 4, wenn neben der Gesellschaft eine natürliche Person, die von der Vertretung der Kommanditgesellschaft nicht ausgeschlossen ist, persönlich haftender Gesellschafter der Kommanditgesellschaft ist.
+(3) Der jeweilige Durchschnitt der Arbeitnehmeranzahl (Abs. 1 und 2) bestimmt sich nach den Arbeitnehmeranzahlen an den jeweiligen Monatsletzten innerhalb des vorangegangenen Kalenderjahrs.
+(4) Die Geschäftsführer haben in den Fällen des Abs. 1 Z 2 bis 4 nach Maßgabe der folgenden Bestimmungen jeweils zum 1. Jänner den Durchschnitt der Arbeitnehmeranzahl der im vorangegangenen Jahr beschäftigten Arbeitnehmer festzustellen. Übersteigt die Durchschnittszahl dreihundert bzw. fünfhundert, so haben sie dies dem Gericht unverzüglich mitzuteilen; die nächste Feststellung der Arbeitnehmeranzahl ist jeweils drei Jahre nach dem im ersten Satz genannten Stichtag zum 1. Jänner durchzuführen. Eine Änderung der Arbeitnehmeranzahl innerhalb der jeweiligen drei Jahre ist auf die Notwendigkeit des Vorhandenseins eines Aufsichtsrats ohne Einfluß. Wird bei einer der Feststellungen ermittelt, daß die Durchschnittszahl dreihundert bzw. fünfhundert nicht übersteigt, so ist die nächste Feststellung jeweils zum 1. Jänner der folgenden Jahre bis zur Feststellung der Überschreitung der Zahlen dreihundert bzw. fünfhundert zu wiederholen.
+(5) Im Fall des Abs. 1 Z 3 haben die vertretungsbefugten Organe der dort genannten Gesellschaften den Geschäftsführern der Gesellschaft auf deren Verlangen die für die Feststellung (Abs. 4) erforderlichen Auskünfte rechtzeitig zu erteilen.
+(6) In anderen als in den im Abs. 1 genannten Fällen kann die Bestellung eines Aufsichtsrats im Gesellschaftsvertrag festgesetzt werden.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12023017","since":"1981-01-01","amended_by":"BGBl. Nr. 320/1980"} -->
 
 § 30. Der Aufsichtsrat besteht aus drei Mitgliedern. Es können auch mehr Mitglieder bestellt werden, soweit dies nicht einer Regelung der Mitgliederzahl im Gesellschaftsvertrag widerspricht.
 
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR12023018","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30a. (1) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Gesellschaften mit beschränkter Haftung und Aktiengesellschaften Aufsichtsratsmitglied ist.
+(2) Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens (§ 115) oder einer Bank, die mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat.
+(3) Sitze, die dieselbe Person in den Aufsichtsräten von Gesellschaften mit beschränkter Haftung und von Aktiengesellschaften innehat, sind zusammenzurechnen.
+(4) Ein Geschäftsführer einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten in Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind (§ 115).
+(5) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
+
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR12023019","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30b. (1) Die Aufsichtsratsmitglieder werden durch Gesellschafterbeschluß gewählt. Falls wenigstens drei Aufsichtsratsmitglieder von derselben Generalversammlung zu wählen sind, kann von einem Drittel des in der Generalversammlung vertretenen Stammkapitals verlangt werden, daß die Wahl für jedes zu bestellende Mitglied des Aufsichtsrats abgesondert erfolge. Ergibt sich vor der Wahl des letzten zu bestellenden Mitglieds, daß wenigstens der dritte Teil aller abgegebenen Stimmen bei allen vorangegangenen Wahlen zugunsten derselben Person, aber ohne Erfolg abgegeben worden ist, so muß diese Person ohne weitere Abstimmung als für die letzte Stelle gewählt erklärt werden. Diese Vorschrift findet auf Wahlen von Mitgliedern des Aufsichtsrats solange keine Anwendung, als sich im Aufsichtsrat ein Mitglied befindet, welches auf die vorbezeichnete Art durch die Minderheit gewählt wurde.
+(2) Kein Aufsichtsratsmitglied kann für längere Zeit als bis zum Gesellschafterbeschluß gewählt werden, der über die Entlastung für das vierte Geschäftsjahr nach der Wahl beschließt; hiebei wird das Geschäftsjahr, in dem das Aufsichtsratsmitglied gewählt wurde, nicht mitgerechnet.
+(3) Die Bestellung zum Aufsichtsratsmitglied kann vor Ablauf der Funktionsperiode durch Gesellschafterbeschluß widerrufen werden. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel der abgegebenen Stimmen umfaßt. Der Gesellschaftsvertrag kann diese Mehrheit durch eine andere ersetzen und noch andere Erfordernisse aufstellen.
+(4) Die Bestellung des ersten Aufsichtsrats bei Errichtung der Gesellschaft gilt bis zum Gesellschafterbeschluß, der nach Ablauf eines Jahres seit der Eintragung der Gesellschaft in das Firmenbuch zur Beschlußfassung über die Entlastung stattfindet. Sie kann vorher durch Gesellschafterbeschluß mit einfacher Stimmenmehrheit widerrufen werden.
+
+## § 30c
+<!-- {"label":"§ 30c","id":"NOR12023020","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30c. (1) Der Gesellschaftsvertrag kann bestimmten Gesellschaftern oder den jeweiligen Inhabern bestimmter Geschäftsanteile das Recht einräumen, Mitglieder in den Aufsichtsrat zu entsenden.
+(2) Das Entsendungsrecht kann nur den Inhabern solcher Geschäftsanteile eingeräumt werden, deren Übertragung an die Zustimmung der Gesellschaft gebunden ist.
+(3) Die entsandten Aufsichtsratsmitglieder können von den Entsendungsberechtigten jederzeit abberufen und durch andere ersetzt werden.
+(4) Liegt in der Person eines entsandten Mitglieds ein wichtiger Grund vor, so hat das Gericht auf Antrag einer Minderheit, deren Anteile zusammen den zehnten Teil des Stammkapitals erreichen, das Mitglied abzuberufen. Dies gilt auch für das gemäß § 30 b Abs. 1 gewählte Aufsichtsratsmitglied.
+(5) Sind die im Gesellschaftsvertrag bestimmten Voraussetzungen des Entsendungsrechts weggefallen, so kann durch Gesellschafterbeschluß das entsandte Mitglied mit einfacher Stimmenmehrheit abberufen werden.
+
+## § 30d
+<!-- {"label":"§ 30d","id":"NOR12023021","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30d. (1) Gehört dem Aufsichtsrat länger als drei Monate weniger als die zur Beschlußfähigkeit nötige Zahl von Mitgliedern an, so hat ihn das Gericht auf Antrag der Geschäftsführer, eines Aufsichtsratsmitglieds oder eines Gesellschafters auf diese Zahl zu ergänzen. Die Geschäftsführer sind verpflichtet, den Antrag zu stellen.
+(2) Wenn ein Aufsichtsrat nach Gesetz oder Gesellschaftsvertrag bestellt werden muß, hat das Gericht die Bestellung gemäß Abs. 1 von Amts wegen vorzunehmen.
+(3) Das Gericht hat die von ihm bestellten Mitglieder abzuberufen, wenn die Voraussetzungen weggefallen sind.
+
+## § 30e
+<!-- {"label":"§ 30e","id":"NOR12023022","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30e. (1) Die Aufsichtsratsmitglieder können nicht zugleich Geschäftsführer oder dauernd Vertreter von Geschäftsführern sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
+(2) Nur für einen im voraus begrenzten Zeitraum können durch Gesellschafterbeschluß einzelne Aufsichtsratsmitglieder zu Vertretern von behinderten Geschäftsführern bestellt werden. In dieser Zeit dürfen sie keine Tätigkeit als Aufsichtsratsmitglied ausüben. Das Wettbewerbsverbot für Geschäftsführer gilt für sie nicht.
+
+## § 30f
+<!-- {"label":"§ 30f","id":"NOR12023023","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30f. (1) Die Geschäftsführer haben jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich mit den Angaben nach § 9 Abs. 2 Z 4 zur Eintragung in das Firmenbuch anzumelden.
+(2) § 26 Abs. 2 gilt sinngemäß.
+
+## § 30g
+<!-- {"label":"§ 30g","id":"NOR12023024","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30g. (1) Aus der Mitte des Aufsichtsrats sind ein Vorsitzender und mindestens ein Stellvertreter zu bestellen. Die Geschäftsführer haben zum Firmenbuch anzumelden, wer gewählt ist.
+(2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
+(3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
+(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 Abs. 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und den Geschäftsführern betreffen.
+(5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen. Der Gesellschaftsvertrag kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben.
+
+## § 30h
+<!-- {"label":"§ 30h","id":"NOR12023025","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30h. (1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat angehören noch Geschäftsführer sind, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden.
+(2) Aufsichtsratsmitglieder, die dem Ausschuß nicht angehören, können an den Ausschußsitzungen teilnehmen, wenn der Gesellschaftsvertrag oder der Vorsitzende des Aufsichtsrats nichts anderes bestimmt.
+(3) Der Gesellschaftsvertrag kann zulassen, daß an den Sitzungen des Aufsichtsrats und seiner Ausschüsse Personen, die dem Aufsichtsrat nicht angehören, an Stelle von Aufsichtsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Aufsichtsratsmitglieder überreichen.
+
+## § 30i
+<!-- {"label":"§ 30i","id":"NOR12023026","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30i. (1) Jedes Aufsichtsratsmitglied oder die Geschäftsführer können unter Angabe des Zwecks und der Gründe verlangen, daß der Vorsitzende des Aufsichtsrats unverzüglich den Aufsichtsrat einberuft. Die Sitzung muß binnen zwei Wochen nach der Einberufung stattfinden.
+(2) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder von den Geschäftsführern geäußerten Verlangen nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
+(3) Der Aufsichtsrat muß mindestens dreimal im Geschäftsjahr eine Sitzung abhalten.
+
+## § 30j
+<!-- {"label":"§ 30j","id":"NOR12023027","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30j. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
+(2) Der Aufsichtsrat kann von den Geschäftsführern jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnen die Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn der Vorsitzende des Aufsichtsrats oder zwei andere Aufsichtsratsmitglieder das Verlangen unterstützen.
+(3) Der Aufsichtsrat kann die Bücher und Schriften der Gesellschaft sowie die Vermögensgegenstände, namentlich die Gesellschaftskasse und die Bestände an Wertpapieren und Waren, einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
+(4) Der Aufsichtsrat hat eine Generalversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
+(5) Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtrats vorgenommen werden:
+- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 HGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben,
+- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 3. die Errichtung und die Schließung von Zweigniederlassungen;
+- 4. Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 6. die Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+- 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
+- 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
+- 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an Geschäftsführer und leitende Angestellte im Sinne des § 80 Abs. 1 des Aktiengesetzes 1965.
+Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften hat er Betragsgrenzen festzusetzen. Der Gesellschaftsvertrag oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
+(6) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Der Gesellschaftsvertrag kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
+
+## § 30k
+<!-- {"label":"§ 30k","id":"NOR12023028","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30k. (1) Der Aufsichtsrat hat den Jahresabschluß, den Vorschlag für die Gewinnverteilung und den Lagebericht zu prüfen und der Generalversammlung darüber zu berichten.
+(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Geschäftsbericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+
+## § 30l
+<!-- {"label":"§ 30l","id":"NOR12023029","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 30l. (1) Der Aufsichtsrat ist befugt, die Gesellschaft bei der Vornahme von Rechtsgeschäften mit den Geschäftsführern zu vertreten und gegen diese durch Gesellschafterbeschluß beschlossenen Rechtsstreitigkeiten zu führen.
+(2) Der Aufsichtsrat hat gegen die Geschäftsführer die von den Gesellschaftern beschlossenen Rechtsstreitigkeiten zu führen, wenn die Gesellschafter nicht besondere Vertreter gewählt haben.
+(3) Der Aufsichtsrat kann, wenn die Verantwortlichkeit eines seiner Mitglieder in Frage kommt, ohne Gesellschafterbeschluß und selbst gegen den Beschluß der Gesellschafter die Geschäftsführer klagen.
+(4) Weitere Obliegenheiten können dem Aufsichtsrat durch den Gesellschaftsvertrag oder durch Gesellschafterbeschluß übertragen werden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12023030","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 31.**
+(1) Den Aufsichtsratsmitgliedern kann für ihre Tätigkeit eine mit ihren Aufgaben und mit der Lage der Gesellschaft in Einklang stehende Vergütung gewährt werden. Ist die Vergütung im Gesellschaftsvertrag festgesetzt, so kann eine Änderung, durch die die Vergütung herabgesetzt wird, durch Gesellschafterbeschluß mit einfacher Stimmenmehrheit beschlossen werden.
+(2) Den Mitgliedern des ersten Aufsichtsrats kann nur durch Gesellschafterbeschluß eine Vergütung für ihre Tätigkeit bewilligt werden. Der Beschluß kann erst gefaßt werden, sobald über die Entlastung des ersten Aufsichtsrats ein Gesellschafterbeschluß gefaßt wird.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12023031","since":"1981-01-01","amended_by":"BGBl. Nr. 320/1980"} -->
 
 § 32. Über die gemäß § 25 Abs. 4 zwischen der Gesellschaft und Geschäftsführern geschlossenen Geschäfte hat der Aufsichtsrat jeweils der nächsten Generalversammlung zu berichten.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12023032","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 33.**
+(1) Die in den § 25 und 27 hinsichtlich der Geschäftsführer getroffenen Anordnungen finden auch auf den Aufsichtsrat Anwendung.
+(2) Sind die Mitglieder des Aufsichtsrates zugleich mit Geschäftsführern zum Ersatze eines Schadens verpflichtet, so haften sie mit diesen zur ungeteilten Hand.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12023033","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**3. Titel.**
+**Die Generalversammlung.**
+**§ 34.**
+(1) Die durch das Gesetz oder den Gesellschaftsvertrag den Gesellschaftern vorbehaltenen Beschlüsse werden in der Generalversammlung gefaßt, es sei denn, daß sämtliche Gesellschafter sich im einzelnen Falle schriftlich mit der zu treffenden Bestimmung oder doch mit der Abstimmung im schriftlichen Wege einverstanden erklären.
+(2) Bei der Abstimmung im schriftlichen Wege wird die nach dem Gesetze oder dem Gesellschaftsvertrage zu einer Beschlußfassung der Generalversammlung erforderliche Mehrheit nicht nach der Zahl der abgegebenen, sondern nach der Gesamtzahl der allen Gesellschaftern zustehenden Stimmen berechnet.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12023034","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 35.
+(1) Der Beschlußfassung der Gesellschafter unterliegen nebst den in diesem Gesetze an anderen Stellen bezeichneten Gegenständen:
+- 1. die Prüfung und Feststellung des Jahresabschlusses, die Verteilung des Bilanzgewinns, falls letzterer im Gesellschaftsvertrag einer besonderen Beschlußfassung von Jahr zu Jahr vorbehalten ist, und die Entlastung der Geschäftsführer sowie des etwa bestehenden Aufsichtsrats; diese Beschlüsse sind in den ersten acht Monaten jedes Geschäftsjahrs für das abgelaufene Geschäftsjahr zu fassen; diese Frist verlängert sich in demselben Ausmaß, wie die Generalversammlung die Frist gemäß § 22 Abs. 2 verlängert; die Generalversammlung kann jedoch im Einzelfall die Frist zur Beschlußfassung durch die Generalversammlung auf Antrag der Geschäftsführer aus wichtigem Grund um längstens weitere zwei Monate verlängern;
+- 2. die Einforderung von Einzahlungen auf die Stammeinlagen;
+- 3. die Rückzahlung von Nachschüssen;
+- 4. die Entscheidung, ob Prokura oder Handelsvollmacht zum gesamten Geschäftsbetriebe erteilt werden darf;
+- 5. die Maßregeln zur Prüfung und Überwachung der Geschäftsführung;
+- 6. die Geltendmachung der Ersatzansprüche, die der Gesellschaft aus der Errichtung oder Geschäftsführung gegen die Geschäftsführer, deren Stellvertreter oder den Aufsichtsrat zustehen, sowie die Bestellung eines Vertreters zur Prozeßführung, wenn die Gesellschaft weder durch die Geschäftsführer noch durch den Aufsichtsrat vertreten werden kann;
+- 7. der Abschluß von Verträgen, durch welche die Gesellschaft vorhandene oder herzustellende, dauernd zu ihrem Geschäftsbetriebe bestimmte Anlagen oder unbewegliche Gegenstände für eine den Betrag des fünften Teiles des Stammkapitals übersteigende Vergütung erwerben soll, sowie die Abänderung solcher Verträge zu Lasten der Gesellschaft, sofern es sich nicht um den Erwerb von Liegenschaften im Wege der Zwangsversteigerung handelt. Dieser Beschluß kann nur mit einer Mehrheit von drei Vierteilen der abgegebenen Stimmen gefaßt werden.
+(2) Die Gegenstände, die der Beschlußfassung durch die Gesellschafter unterliegen sollen, können im Gesellschaftsvertrag vermehrt oder verringert werden. Jedoch muß über die in Abs. 1 Z 1, 3 und 6 bezeichneten Gegenstände immer, über den in Abs. 1 Z 7 bezeichneten Gegenstand jedenfalls in den ersten zwei Jahren nach der Eintragung der Gesellschaft ein Beschluß der Gesellschafter eingeholt werden. Die Fristverlängerungen gemäß § 22 Abs. 2 und gemäß Abs. 1 Z 1 können im Gesellschaftsvertrag der Beschlußfassung durch den Aufsichtsrat übertragen werden.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12023035","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 36.
+(1) Die Versammlung hat am Sitze der Gesellschaft stattzufinden, wenn im Gesellschaftsvertrage nichts anderes bestimmt ist. Sie wird durch die Geschäftsführer berufen, soweit nicht nach dem Gesetze oder dem Gesellschaftsvertrage auch andere Personen dazu befugt sind.
+(2) Die Versammlung ist, soweit nicht eine Beschlußfassung außerhalb derselben zulässig ist, mindestens jährlich einmal und außer den im Gesetze oder im Gesellschaftsvertrage ausdrücklich bestimmten Fällen immer dann zu berufen, wenn es das Interesse der Gesellschaft erfordert, insbesondere ohne Verzug dann, wenn sich ergibt, daß die Hälfte des Stammkapitals verloren gegangen ist. Im letzteren Falle gefaßte Beschlüsse der Versammlung hat der Vorstand dem Handelsgerichte mitzuteilen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12023036","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 37.**
+(1) Die Versammlung muß auch dann ohne Verzug berufen werden, wenn Gesellschafter, deren Stammeinlagen den zehnten Teil oder den im Gesellschaftsvertrage hiefür bestimmten geringeren Teil des Stammkapitals erreichen, die Berufung schriftlich unter Angabe des Zweckes verlangen.
+(2) Wird dem Verlangen von den zur Berufung der Versammlung befugten Organen nicht innerhalb vierzehn Tagen nach der Aufforderung entsprochen oder sind solche Organe nicht vorhanden, so können die Berechtigten unter Mitteilung des Sachverhaltes die Berufung selbst bewirken. Die Versammlung beschließt in diesem Falle darüber, ob die mit der Einberufung verbundenen Kosten von der Gesellschaft zu tragen sind.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12023037","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 38.**
+(1) Die Berufung der Versammlung ist in der durch den Gesellschaftsvertrag bestimmten Form zu veröffentlichen, in Ermanglung einer solchen Festsetzung den einzelnen Gesellschaftern mittels rekommandierten Schreibens bekanntzugeben. Zwischen dem Tage der letzten Verlautbarung oder der Aufgabe der Sendung zur Post und dem Tage der Versammlung muß mindestens der Zeitraum von sieben Tagen liegen.
+(2) Der Zweck der Versammlung (Tagesordnung) ist bei der Berufung möglichst bestimmt zu bezeichnen. Bei beabsichtigten Änderungen des Gesellschaftsvertrages ist deren wesentlicher Inhalt anzugeben.
+(3) Gesellschafter, deren Stammeinlagen den zehnten Teil oder den im Gesellschaftsvertrage hiefür bestimmten geringeren Teil des Stammkapitals erreichen, haben das Recht, in einer von ihnen unterzeichneten Eingabe unter Anführung der Gründe zu verlangen, daß Gegenstände in die kundzumachende Tagesordnung der nächsten Generalversammlung aufgenommen werden, wenn sie dieses Begehren spätestens am dritten Tage nach dem im Absatze 1 bezeichneten Zeitpunkte geltend machen.
+(4) Ist die Versammlung nicht ordnungsgemäß berufen oder ein Gegenstand zur Beschlußfassung gestellt, dessen Verhandlung nicht wenigstens drei Tage vor der Versammlung in der für die Berufung vorgeschriebenen Weise angekündigt wurde, so können Beschlüsse nur gefaßt werden, wenn sämtliche Gesellschafter anwesend oder vertreten sind. Diese Voraussetzungen sind jedoch nicht erforderlich für den in einer Versammlung beantragten Beschluß auf Berufung einer neuerlichen Versammlung.
+(5) Zur Stellung von Anträgen und zu Verhandlungen ohne Beschlußfassung bedarf es der Ankündigung nicht.
+(6) Zur Beschlußfähigkeit der Versammlung ist, insofern das Gesetz oder der Gesellschaftsvertrag nichts anderes bestimmt, erforderlich, daß wenigstens der zehnte Teil des Stammkapitals vertreten ist.
+(7) Im Falle der Beschlußunfähigkeit einer Versammlung ist unter Hinweis auf deren Beschlußunfähigkeit eine zweite Versammlung zu berufen, die auf die Verhandlung der Gegenstände der früheren Versammlung beschränkt und, wenn der Gesellschaftsvertrag nichts anderes bestimmt, ohne Rücksicht auf die Höhe des vertretenen Stammkapitals beschlußfähig ist.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12023038","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 39.
+(1) Die Beschlußfassung der Gesellschafter erfolgt, soweit das Gesetz oder der Gesellschaftsvertrag nichts anderes bestimmt, durch einfache Mehrheit der abgegebenen Stimmen.
+(2) Je einhundert Schilling einer übernommenen Stammeinlage gewähren eine Stimme, wobei Bruchteile unter einhundert Schilling nicht gezählt werden. Im Gesellschaftsvertrage können andere Bestimmungen getroffen werden; jedem Gesellschafter muß aber mindestens eine Stimme zustehen.
+(3) Die Ausübung des Stimmrechtes durch einen Bevollmächtigten ist zulässig. Doch bedarf es hiezu einer schriftlichen, auf die Ausübung dieses Rechtes lautenden Vollmacht. Die gesetzlichen und statutarischen Vertreter nicht handlungsfähiger und juristischer Personen müssen zur Ausübung des Stimmrechtes zugelassen werden und bedürfen hiezu keiner Vollmacht.
+(4) Wer durch die Beschlußfassung von einer Verpflichtung befreit, oder wem ein Vorteil zugewendet werden soll, hat hiebei weder im eigenen noch im fremden Namen das Stimmrecht. Das Gleiche gilt von der Beschlußfassung, welche die Vornahme eines Rechtsgeschäftes mit einem Gesellschafter oder die Einleitung oder Erledigung eines Rechtsstreites zwischen ihm und der Gesellschaft betrifft.
+(5) Wenn ein Gesellschafter selbst zum Geschäftsführer oder Aufsichtsrat oder Liquidator bestellt oder als solcher abberufen werden soll, so ist er bei der Beschlußfassung in der Ausübung seines Stimmrechtes nicht beschränkt.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12023039","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 40.
+(1) Die Beschlüsse der Generalversammlung und die auf schriftlichem Wege gefaßten Beschlüsse der Gesellschafter sind ohne Verzug in ein besonderes Protokollbuch einzutragen, in das jeder Gesellschafter während der Geschäftsstunden Einsicht nehmen kann.
+(2) Jedem Gesellschafter ist ohne Verzug nach Abhaltung der Generalversammlung oder nach einer auf schriftlichem Wege erfolgten Abstimmung der Inhalt der gefaßten Beschlüsse unter Angabe des Tages der Eintragung derselben in das Protokollbuch in einer von den Geschäftsführern unterzeichneten Abschrift (Abdruck) mittels rekommandierten Schreibens zuzusenden.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12023040","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 41.
+(1) Die Nichtigerklärung eines Beschlusses der Gesellschafter kann mittels Klage verlangt werden:
+- 1. wenn der Beschluß nach diesem Gesetze oder dem Gesellschaftsvertrage als nicht zu stande gekommen anzusehen ist;
+- 2. wenn der Beschluß durch seinen Inhalt zwingende Vorschriften des Gesetzes verletzt oder, ohne daß bei der Beschlußfassung die Vorschriften über die Abänderung des Gesellschaftsvertrages eingehalten worden wären, mit letzterem in Widerspruch steht.
+(2) Klageberechtigt ist jeder Gesellschafter, der in der Versammlung der Gesellschafter erschienen ist und gegen den Beschluß Widerspruch zu Protokoll gegeben hat, sowie jeder nicht erschienene Gesellschafter, der zu der Versammlung unberechtigterweise nicht zugelassen oder durch Mängel in der Berufung der Versammlung am Erscheinen gehindert worden ist. Wurde ein Beschluß durch Abstimmung im schriftlichen Wege gefaßt, so ist jeder Gesellschafter klageberechtigt, der seine Stimme gegen den Beschluß abgegeben hat oder bei dieser Abstimmung übergangen worden ist.
+(3) Außerdem sind die Geschäftsführer, der Aufsichtsrat und, wenn der Beschluß eine Maßregel zum Gegenstande hat, durch deren Ausführung die Geschäftsführer oder die Mitglieder des Aufsichtsrates ersatzpflichtig oder strafbar würden, auch jeder einzelne Geschäftsführer und jedes Mitglied des Aufsichtsrates klageberechtigt.
+(4) Die Klage muß binnen einem Monate vom Tage der Eintragung des Beschlusses im Protokollbuche erhoben werden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12023041","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 42.**
+(1) Die Klage auf Nichtigerklärung eines Beschlusses der Gesellschafter ist gegen die Gesellschaft zu richten. Die Gesellschaft wird durch die Geschäftsführer, wenn jedoch Geschäftsführer selbst klagen, durch den Aufsichtsrat vertreten. Wenn sowohl Geschäftsführer als auch Mitglieder des Aufsichtsrates klagen oder wenn kein Aufsichtsrat besteht und ein anderer Vertreter der Gesellschaft nicht vorhanden ist, hat das Gericht einen Kurator zu ernennen.
+(2) Zuständig für die Klage ist ausschließlich der zur Ausübung der Handelsgerichtsbarkeit zuständige Gerichtshof des Sitzes der Gesellschaft.
+(3) Das Gericht kann auf Antrag anordnen, daß der Kläger wegen des der Gesellschaft drohenden Nachteiles eine von dem Gerichte nach freiem Ermessen zu bestimmende Sicherheit zu leisten habe. Hiebei finden hinsichtlich der Festsetzung einer Frist zum Erlage, der eidlichen Bekräftigung der Unfähigkeit zum Erlage und der Folgen des Nichterlages die Vorschriften der Zivilprozeßordnung über die Sicherheitsleistung für Prozeßkosten Anwendung.
+(4) Das Gericht kann die Ausführung des angefochtenen Beschlusses durch einstweilige Verfügung (§ 384 u. f. der Exekutionsordnung) aufschieben, wenn ein der Gesellschaft drohender unwiderbringlicher Nachteil glaubhaft gemacht wird.
+(5) Jeder Gesellschafter kann dem Rechtsstreite auf seine Kosten als Nebenintervenient beitreten.
+(6) Das die Nichtigkeit erklärende Urteil wirkt für und gegen sämtliche Gesellschafter.
+(7) Für einen durch ungegründete Anfechtung des Beschlusses der Gesellschaft entstehenden Schaden haften ihr die Kläger, denen böse Absicht oder grobe Fahrlässigkeit zur Last fallen, persönlich zur ungeteilten Hand.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12023043","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 44.
+(1) Ist die Nichtigkeit eines in das Firmenbuch eingetragenen Beschlusses der Gesellschaft durch Urteil oder Beschluß rechtskräftig ausgesprochen, so hat das Gericht die für nichtig erklärte Eintragung von Amts wegen zu löschen und seinen Ausspruch in gleicher Weise, wie die für nichtig erklärte Eintragung bekannt gemacht worden war, zu veröffentlichen.
+(2) Hatte der Beschluß eine Abänderung des Gesellschaftsvertrages zum Inhalt, so ist mit dem Urteil der vollständige Wortlaut des Gesellschaftsvertrags, wie er sich unter Berücksichtigung des Urteils und aller bisherigen Gesellschaftsvertragsänderungen ergibt, mit der Beurkundung eines Notars über diese Tatsache zum Firmenbuch einzureichen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12023044","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+4. Titel.
+Minderheitsrechte.
+§ 45.
+(1) Ist durch Beschluß der Gesellschafter ein Antrag auf Bestellung von sachverständigen Revisoren zur Prüfung des letzten Jahresabschlusses abgelehnt worden, so kann auf Antrag von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling erreichen, das Handelsgericht des Sitzes der Gesellschaft einen oder mehrere Revisoren bestellen. Dem Antrage ist nur stattzugeben, wenn glaubhaft gemacht wird, daß Unredlichkeiten oder grobe Verletzungen des Gesetzes oder des Gesellschaftsvertrages stattgefunden haben.
+(2) Die betreffenden Gesellschafter können während der Dauer der Revision ihre Geschäftsanteile ohne Zustimmung der Gesellschaft nicht veräußern.
+(3) Das in Absatz 1 erwähnte Gericht hat je nach Lage des Falles einen oder mehrere Revisoren zu bestellen. Sie sind aus Listen zu wählen, deren Feststellung dem Verordnungswege vorbehalten bleibt.
+(4) Die Geschäftsführer und der Aufsichtsrat sind vor der Bestellung der Revisoren zu hören.
+(5) Die Bestellung der Revisoren kann auf Verlangen von einer nach freiem Ermessen des Gerichtes zu bestimmenden Sicherheitsleistung abhängig gemacht werden (§ 42, Absatz 3).
+(6) Die Revisoren haben vor Antritt ihres Amtes den Eid zu leisten, daß sie die ihnen obliegenden Pflichten getreu erfüllen und insbesondere die bei der Revision etwa zu ihrer Kenntnis gelangten Geschäfts- und Betriebsverhältnisse gegenüber jedermann geheimhalten wollen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12023045","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 46.**
+(1) Die Revisoren haben das Recht, in die Bücher, Schriften, Rechnungsbelege und Inventare einzusehen, von den Geschäftsführern, den Mitgliedern des Aufsichtsrates und jedem mit der Rechnungsführung betrauten Angestellten der Gesellschaft Auskünfte und Erläuterungen zur Feststellung der Richtigkeit des letzten Jahresabschlusses abzuverlangen und den Bestand der Gesellschaftskassa sowie die Bestände an Effekten, Schulddokumenten und Waren zu untersuchen. Die verlangten Aufklärungen und Auskünfte müssen von den dazu Aufgeforderten ohne Verzug genau und wahrheitsgemäß gegeben werden. Der Aufsichtsrat ist der Revision beizuziehen. Das Gericht kann nach seinem Ermessen die Zuziehung eines oder mehrerer der Gesuchsteller zur Vornahme der Revision gestatten.
+(2) Die Entlohnung der Revisoren wird von dem Handelsgerichte bestimmt; sie dürfen keine andere wie immer geartete Vergütung annehmen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12023046","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 47.**
+(1) Der Bericht über das Ergebnis der Prüfung, in dem angegeben ist, ob alle Wünsche der Revisoren in Beziehung auf die Vornahme der Revision erfüllt worden sind, und ob der letzte Jahresabschluß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens vermittelt, ist von den Revisoren unverzüglich den Geschäftsführern und dem Aufsichtsrat vorzulegen.
+(2) Die Antragsteller haben das Recht, im Geschäftslokale in den Bericht der Revisoren Einsicht zu nehmen.
+(3) Die Geschäftsführer und der Aufsichtsrat sind verpflichtet, bei der Berufung der nächsten Generalversammlung den Bericht der Revisoren zur Beschlußfassung anzumelden. In der Versammlung muß der Revisionsbericht vollinhaltlich verlesen werden. Die Geschäftsführer und der Aufsichtsrat müssen sich über das Resultat der Revision und über die zur Abstellung der etwa entdeckten Gesetzwidrigkeiten oder Übelstände eingeleiteten Schritte erklären. Außerdem liegt es dem Aufsichtsrate ob, der Generalversammlung über die der Gesellschaft etwa zustehenden Ersatzansprüche Bericht zu erstatten. Ergibt sich aus dem Berichte der Revisoren, daß eine grobe Verletzung des Gesetzes oder des Gesellschaftsvertrages stattgefunden habe, so muß die Generalversammlung unverzüglich einberufen werden.
+(4) Das Gericht entscheidet, wenn eine andere Einigung unter den Beteiligten nicht erfolgt, je nach den Ergebnissen der Revision, ob die Kosten der Untersuchung von dem Gesuchsteller oder von der Gesellschaft zu tragen oder verhältnismäßig zu verteilen sind.
+(5) Erweist sich der Antrag auf Revision nach dem Ergebnisse der Revision als unbegründet, so sind die Antragsteller, denen eine böse Absicht oder grobe Fahrlässigkeit zur Last fällt, für den der Gesellschaft durch den Antrag entstandenen Schaden persönlich zur ungeteilten Hand verhaftet.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12023047","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+48.
+(Anm.: Richtig: § 48.)
+(1) Die der Gesellschaft auf Grund der §§ 10, 25, 27, 33 gegen die Geschäftsführer und gegen die Mitglieder des Aufsichtsrates zustehenden Ersatzansprüche können auch von jedem Gesellschafter, wenn dessen Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling erreichen, geltend gemacht werden, wenn die Verfolgung dieser Ansprüche für die Gesellschaft durch Beschluß der Gesellschafter abgelehnt oder wenn ein darauf abzielender Antrag, obwohl er rechtzeitig (§ 38 Abs. 3) bei den Geschäftsführern angemeldet war, nicht zur Beschlußfassung gebracht worden ist.
+(2) Die Klage muß binnen drei Monaten von dem Tage der erfolgten oder verteilten Beschlußfassung erhoben werden.
+(3) Während der Dauer des Rechtsstreites ist eine Veräußerung der den Klägern gehörigen Geschäftsanteile ohne Zustimmung der Gesellschaft unstatthaft.
+(4) Dem Beklagten ist auf Antrag wegen der ihm drohenden Nachteile von den Klägern eine nach freiem Ermessen des Gerichtes zu bestimmende Sicherheit zu leisten (§ 42, Absatz 3).
+(5) Erweist sich die Klage als unbegründet und fällt dem Kläger bei Anstellung der Klage eine böse Absicht oder grobe Fahrlässigkeit zur Last, so hat er dem Beklagten den Schaden zu ersetzen. Mehrere Kläger haften zur ungeteilten Hand.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12023048","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Dritter Abschnitt.**
+**Abänderungen des Gesellschaftsvertrages.**
+**1. Titel.**
+**Allgemeine Bestimmungen.**
+**§ 49.**
+(1) Eine Abänderung des Gesellschaftsvertrages kann nur durch Beschluß der Gesellschafter erfolgen. Der Beschluß muß notariell beurkundet werden.
+(2) Die Abänderung hat keine rechtliche Wirkung, bevor sie in das Firmenbuch eingetragen ist.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12023049","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 50.**
+(1) Abänderungen des Gesellschaftsvertrages können nur mit einer Mehrheit von drei Vierteilen der abgegebenen Stimmen beschlossen werden. Die Abänderung kann im Gesellschaftsvertrage an weitere Erfordernisse geknüpft sein.
+(2) Die Bestimmung, daß ein Aufsichtsrat zu bestellen sei, und die Herabsetzung der den Geschäftsführern oder den Mitgliedern des Aufsichtsrates nach dem Gesellschaftsvertrage zukommenden Entlohnung kann mit einfacher Stimmenmehrheit beschlossen werden.
+(3) Eine Abänderung des im Gesellschaftsvertrage bezeichneten Gegenstandes des Unternehmens bedarf eines einstimmigen Beschlusses, wenn im Gesellschaftsvertrage nichts anderes festgesetzt ist.
+(4) Eine Vermehrung der den Gesellschaftern nach dem Vertrage obliegenden Leistungen oder eine Verkürzung der einzelnen Gesellschaftern durch den Vertrag eingeräumten Rechte kann nur unter Zustimmung sämtlicher von der Vermehrung oder Verkürzung betroffenen Gesellschafter beschlossen werden.
+(5) Dies gilt insbesondere von Beschlüssen, durch welche Bestimmungen über das Maß, in dem Einzahlungen auf die Stammeinlagen zu leisten sind, in den Gesellschaftsvertrag aufgenommen oder die darüber in dem Gesellschaftsvertrage enthaltenen Bestimmungen abgeändert werden sollen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12023050","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 51.
+(1) Jede Abänderung des Gesellschaftsvertrages ist von sämtlichen Geschäftsführern zum Firmenbuch anzumelden. Der Anmeldung ist der notariell beurkundete Abänderungsbeschluß mit dem Nachweis des gültigen Zustandekommens anzuschließen. Der Anmeldung ist weiters der vollständige Wortlaut des Gesellschaftsvertrags beizufügen; er muß mit der Beurkundung eines Notars versehen sein, daß die geänderten Bestimmungen des Gesellschaftsvertrags mit dem Beschluß über die Änderung des Gesellschaftsvertrags und die unveränderten Bestimmungen mit dem zuletzt zum Firmenbuch eingereichten vollständigen Wortlaut des Gesellschaftsvertrags übereinstimmen.
+(2) Auf die Anmeldung finden die § 11 und 12 sinngemäß Anwendung.
+(3) Die Veröffentlichung von Beschlüssen, die eine Änderung der in früheren Bekanntmachungen verlautbarten Bestimmungen nicht enthalten, hat zu entfallen.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12023051","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+2. Titel.
+Erhöhung des Stammkapitals.
+§ 52.
+(1) Die Erhöhung des Stammkapitals setzt einen Beschluß auf Abänderung des Gesellschaftsvertrages voraus.
+(2) Zur Übernahme der neuen Stammeinlagen können von der Gesellschaft die bisherigen Gesellschafter oder andere Personen zugelassen werden.
+(3) Mangels einer anderweitigen Festsetzung im Gesellschaftsvertrage oder Erhöhungsbeschlusse steht den bisherigen Gesellschaftern binnen vier Wochen vom Tage der Beschlußfassung an ein Vorrecht zur Übernahme der neuen Stammeinlagen nach Verhältnis der bisherigen zu.
+(4) Die Übernahmserklärung bedarf der Beurkundung durch einen Notariatsakt.
+(5) In der Übernahmserklärung dritter Personen muß der Beitritt zur Gesellschaft nach Maßgabe des Gesellschaftsvertrages beurkundet werden. Ferner sind in der Erklärung außer dem Betrage der Stammeinlage auch die sonstigen Leistungen, zu denen der Übernehmer nach dem Gesellschaftsvertrage verpflichtet sein soll, anzugeben.
+(6) Die §§ 6, 6a und 10 sind auf die Erhöhung des Stammkapitals sinngemäß anzuwenden; bei Kapitalerhöhungen mit Sacheinlagen kann der Beschluß nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß angekündigt worden ist.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12023052","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 53.
+(1) Der Beschluß auf Erhöhung des Stammkapitals ist zum Firmenbuch anzumelden, sobald das erhöhte Stammkapital durch Übernahme der Stammeinlagen gedeckt und deren Einzahlung erfolgt ist.
+(2) Der Anmeldung sind beizuschließen:
+- 1. die Übernahmserklärungen in notarieller Ausfertigung oder in beglaubigter Abschrift;
+- 2. eine von den Anmeldenden unterschriebene Liste der Übernehmer der neuen Stammeinlagen, worin der Betrag der von jedem übernommenen Stammeinlage und der darauf geleisteten Einzahlung, ferner bei Übernahme einer neuen Stammeinlage durch einen bisherigen Gesellschafter überdies der gegenwärtige Gesamtbetrag der von demselben übernommenen Stammeinlage anzugeben ist.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12023053","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+3. Titel.
+Herabsetzung des Stammkapitals.
+§ 54.
+(1) Die Herabsetzung des Stammkapitals kann nur auf Grund eines Beschlusses auf Abänderung des Gesellschaftsvertrages und nach Durchführung des in diesem Gesetze bestimmten Aufgebotsverfahrens erfolgen. Der Beschluß muß den Umfang und den Zweck der Herabsetzung des Stammkapitals bestimmt bezeichnen und die Art der Durchführung festsetzen.
+(2) Als Herabsetzung des Stammkapitals gilt jede Verminderung der im Gesellschaftsvertrage bestimmten Höhe des Stammkapitals, mag diese durch eine Rückzahlung von Stammeinlagen an die Gesellschafter, durch eine Herabsetzung des Nennbetrages der Stammeinlagen oder durch die gänzliche oder teilweise Befreiung der Gesellschafter und ihrer haftungspflichtigen Vormänner von der Verpflichtung zur Volleinzahlung der Stammeinlagen erfolgen.
+(3) Eine Herabsetzung des Stammkapitals unter 500 000 S ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 1 000 S herabgesetzt werden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12023054","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 55.**
+(1) Die beabsichtigte Herabsetzung des Stammkapitals ist von sämtlichen Geschäftsführern zum Firmenbuch anzumelden. Das Handelsgericht hat unter sinngemäßer Anwendung des § 11, Absatz 1, über die Eintragung zu beschließen.
+(2) Die Geschäftsführer haben unverzüglich, nachdem sie von der Eintragung benachrichtigt worden sind, die beabsichtigte Herabsetzung des Stammkapitals in den Bekanntmachungsblättern zu veröffentlichen. Hiebei ist bekanntzugeben, daß die Gesellschaft allen Gläubigern, deren Forderungen am Tage der letzten Veröffentlichung dieser Mitteilung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit sei, und daß Gläubiger, die sich nicht binnen drei Monaten von dem bezeichneten Tag an bei der Gesellschaft melden, als der beabsichtigten Herabsetzung des Stammkapitals zustimmend erachtet würden. Bekannten Gläubigern ist diese Mitteilung unmittelbar zu machen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12023055","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 56.
+(1) Die durch Herabsetzung des Stammkapitals bewirkte Abänderung des Gesellschaftsvertrages kann erst nach Ablauf der für die Anmeldung der Gläubiger bestimmten Frist zum Firmenbuch angemeldet werden.
+(2) Der Anmeldung sind beizuschließen:
+- 1. der Nachweis, daß die in § 55, Absatz 2, vorgeschrieben Veröffentlichung erfolgt ist;
+- 2. der Nachweis, daß die Gläubiger, die sich gemeldet haben, befriedigt oder sichergestellt sind;
+- 3. die Erklärung, daß sämtlichen bekannten Gläubigern die Mitteilung im Sinne des § 55, Absatz 2 gemacht worden ist und daß sich andere als die befriedigten oder sichergestellten Gläubiger innerhalb der Frist nicht gemeldet haben;
+- 4. eine auf Grund des Herabsetzungsbeschlusses richtiggestellte Liste der Gesellschafter (§ 26 Abs. 1).
+(3) Ist der Nachweis der Befriedigung oder Sicherstellung von Gläubigern oder die Erklärung über das Ergebnis des Aufgebotsverfahrens falsch, so haften sämtliche Geschäftsführer den Gläubigern, betreffs deren eine falsche Angabe gemacht wurde, für den ihnen dadurch verursachten Schaden zur ungeteilten Hand bis zu dem Betrage, für den aus dem Gesellschaftsvermögen Befriedigung nicht erlangt werden konnte.
+(4) Den Geschäftsführer, der beweist, daß er die Unrichtigkeit des Nachweises oder der Erklärung ungeachtet der Anwendung der Sorgfalt eines ordentlichen Geschäftsmannes nicht gekannt habe, trifft diese Haftung nicht.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12023056","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 57.**
+(1) Zahlungen an die Gesellschafter auf Grund der Herabsetzung des Stammkapitals sind erst nach Eintragung der betreffenden Abänderung des Gesellschaftsvertrages in das Firmenbuch zulässig.
+(2) In dem gleichen Zeitpunkte erlangt auch eine durch die Herabsetzung bezweckte Befreiung von der Verpflichtung zur Leistung der Einzahlungen auf nicht voll eingezahlte Stammeinlagen Wirksamkeit.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12023057","since":"1981-01-01","amended_by":"BGBl. Nr. 320/1980"} -->
@@ -45,11 +619,138 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 § 58.
 Bei Gesellschaften, bei denen die Vermögenssubstanz durch den Geschäftsbetrieb naturgemäß ganz oder größtenteils aufgezehrt werden muß, oder bei denen das Vermögen aus zeitlich beschränkten Rechten besteht, kann die Zurückzahlung von Stammeinlagen im ganzen oder in Teilbeträgen ohne Durchführung des Aufgebotsverfahrens und ohne Rücksicht auf die Höhe des übrig bleibenden Stammkapitals im Gesellschaftsvertrage vorbehalten werden, wenn diese Zurückzahlung nach vollständiger Einzahlung der Stammeinlage und nur aus dem im jeweiligen Bilanzjahre erzielten oder den in den Vorjahren reservierten Reinerträgnissen erfolgt. Ein den zurückgezahlten Stammeinlagen gleichkommender Betrag muß in der Bilanz als Passivpost aufgeführt werden. Art und Voraussetzungen der Zurückzahlung müssen im Gesellschaftsvertrage genau bestimmt werden. Im Fall einer teilweisen Zurückzahlung darf eine Stammeinlage nicht unter 1 000 S herabgesetzt werden.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR12023060","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+II. Hauptstück.
+Rechtsverhältnisse der Gesellschaft und der Gesellschafter.
+Erster Abschnitt.
+Rechtsverhältnisse der Gesellschaft.
+§ 61.
+(1) Die Gesellschaft mit beschränkter Haftung als solche hat selbständig ihre Rechte und Pflichten; sie kann Eigentum und andere dingliche Rechte an Grundstücken erwerben, vor Gericht klagen und geklagt werden.
+(2) Für die Verbindlichkeiten der Gesellschaft haftet ihren Gläubigern nur das Gesellschaftsvermögen.
+(3) Die Gesellschaft gilt als Handelsgesellschaft, auch wenn der Gegenstand des Unternehmens nicht im Betrieb eines Handelsgewerbes besteht.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12023062","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Zweiter Abschnitt**
+**Die Stammeinlagen.**
+**§ 63.**
+(1) Jeder Gesellschafter ist verpflichtet, die von ihm übernommene Stammeinlage in voller Höhe nach Maßgabe des Gesellschaftsvertrages und der von den Gesellschaftern gültig gefaßten Beschlüsse einzuzahlen.
+(2) Soweit durch den Gesellschaftsvertrag oder durch einen gültig gefaßten Abänderungsbeschluß nichts anderes bestimmt ist, sind die Einzahlungen auf die Stammeinlagen von sämtlichen Gesellschaftern nach Verhältnis ihrer in Barem zu leistenden Stammeinlagen zu machen.
+(3) Die Erfüllung dieser Zahlungspflicht kann einzelnen Gesellschaftern weder erlassen noch gestundet werden. Durch Kompensation mit einer Forderung an die Gesellschaft kann ihr nicht genügt werden.
+(4) Ebensowenig findet an dem Gegenstande einer nicht in Geld zu leistenden Einlage wegen Forderungen, die sich nicht auf den Gegenstand beziehen, ein Zurückbehaltungsrecht statt.
+(5) Eine Leistung auf die Stammeinlage, die nicht in barem Gelde besteht, oder die durch Aufrechnung einer für die Überlassung von Vermögensgegenständen zu gewährenden Vergütung bewirkt wird, befreit den Gesellschafter von seiner Verpflichtung zur Zahlung der Stammeinlage nur insoweit, als sie in Ausführung einer im Gesellschaftsvertrage getroffenen Vereinbarung geschieht.
+(6) Vorbehalte und Einschränkungen bei der Übernahme oder Zahlung von Stammeinlagen sind wirkungslos.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12023063","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 64.**
+(1) Jede Einforderung weiterer Einzahlungen nicht voll eingezahlter Stammeinlagen ist unter Angabe des eingeforderten Betrages von sämtlichen Geschäftsführern zum Firmenbuch anzumelden und vom Handelsgerichte zu veröffentlichen.
+(2) Für einen durch Unterlassung der Anmeldung oder durch falsche Angaben verursachten Schaden haften die Geschäftsführer dem dadurch Beschädigten persönlich zur ungeteilten Hand. Diese Ersatzansprüche verjähren in fünf Jahren von dem Tage, an dem die beschädigte Partei von der Einforderung Kenntnis erhalten hat.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12023064","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 65.**
+(1) Ein Gesellschafter, der die auf die Stammeinlage geforderten Einzahlungen nicht rechtzeitig leistet, ist unbeschadet einer weiteren Ersatzpflicht zur Zahlung von Verzugszinsen verpflichtet. Im Gesellschaftsvertrage können für den Fall des Verzuges Konventionalstrafen festgesetzt werden.
+(2) Enthält der Gesellschaftsvertrag keine besonderen Vorschriften darüber, wie die Aufforderung zur Einzahlung zu geschehen hat, so genügt es, wenn die Aufforderung durch ein mit der Geschäftsführung betrautes Organ mittels rekommandierten Schreibens erfolgt ist.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12023065","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 66.**
+(1) Erfolgt die Einzahlung nicht rechtzeitig, so kann die Gesellschaft den säumigen Gesellschaftern unter Bestimmung einer Nachfrist für die Einzahlung den Ausschluß aus der Gesellschaft mittels rekommandierten Schreibens androhen. Die Nachfrist ist mindestens mit einem Monate vom Empfange der Aufforderung an zu bemessen. Einzelne säumige Gesellschafter von der Androhung des Ausschlusses auszunehmen ist unzulässig.
+(2) Nach fruchtlosem Ablaufe der Nachfrist sind die säumigen Gesellschafter durch die Geschäftsführer als ausgeschlossen zu erklären und hievon abermals mittels rekommandierten Schreibens zu benachrichtigen. Mit der Erklärung der Ausschließung ist der Verlust sämtlicher Rechte aus dem Geschäftsanteile, namentlich aller hierauf geleisteten Einzahlungen, verbunden.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12023066","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 67.**
+(1) Für den von dem ausgeschlossenen Gesellschafter nicht bezahlten Betrag der Stammeinlagen samt Verzugszinsen haften der Gesellschaft alle seine Vormänner, die innerhalb der letzten fünf Jahre vor Erlassung der Einzahlungsaufforderung (§ 64) als Gesellschafter im Firmenbuch (§§ 9, 26) verzeichnet waren.
+(2) Ein früherer Rechtsvorgänger haftet nur, soweit die Zahlung von dessen Rechtsnachfolger nicht zu erlangen ist. Dies ist bis zum Beweise des Gegenteils anzunehmen, wenn letzterer innerhalb eines Monats, nachdem er zur Zahlung aufgefordert und der Rechtsvorgänger hievon benachrichtigt worden war, keine Zahlung geleistet hat. Aufforderung und Benachrichtigung haben mittels rekommandierten Schreibens zu erfolgen.
+(3) Der Rechtsvorgänger erwirbt gegen Zahlung des geschuldeten Betrages den Geschäftsanteil des ausgeschlossenen Gesellschafters.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12023067","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 68.
+(1) Ist die Zahlung des rückständigen Betrages von Rechtsvorgängern nicht zu erlangen oder sind keine Rechtsvorgänger vorhanden, so kann die Gesellschaft den Geschäftsanteil verkaufen.
+(2) Innerhalb eines Monats kann der Verkauf aus freier Hand zu einem Preise vorgenommen werden, der den Bilanzwert des Geschäftsanteiles mindestens erreicht. Nach Ablauf der einmonatlichen Frist kann die Gesellschaft den Geschäftsanteil nur im Wege öffentlicher Versteigerung verkaufen lassen.
+(3) Die Versteigerung ist durch ein hiezu befugtes Organ, durch einen Handelsmäkler oder durch das Gericht zu bewirken.
+(4) Der Zuschlag erlangt erst Wirksamkeit, wenn die Gesellschaft der Übertragung des Geschäftsanteils an den Ersteher zustimmt. Diese Zustimmung gilt als erteilt, wenn der Ersteher nicht binnen acht Tagen nach der Versteigerung von der Verweigerung der Zustimmung benachrichtigt worden ist.
+(5) Übersteigt der Erlös den geschuldeten Betrag, so ist der Überschuß zunächst auf den noch unberichtigten Teil der Stammeinlage in Anrechnung zu bringen. Um diesen Betrag vermindert sich die Haftung des ausgeschlossenen Gesellschafters. Ein weiter gehender Überschuß fließt dem ausgeschlossenen Gesellschafter zu.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12023068","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 69.**
+(1) Der säumige Gesellschafter bleibt ungeachtet seines Ausschlusses für den rückständigen Betrag vor allen übrigen verhaftet.
+(2) Ebenso wird durch den Ausschluß die Haftung des säumigen Gesellschafters für weitere Einzahlungen nicht berührt.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12023069","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 70.**
+(1) Soweit eine Stammeinlage weder von den Zahlungspflichtigen eingebracht werden kann, noch durch Verkauf des Geschäftsanteiles gedeckt wird, haben die übrigen Gesellschafter den Fehlbetrag nach Verhältnis ihrer Stammeinlagen aufzubringen.
+(2) Beiträge, die von einzelnen Gesellschaftern nicht zu erlangen sind, werden nach dem bezeichneten Verhältnisse auf die übrigen verteilt.
+(3) Falls der Geschäftsanteil nicht verkauft worden ist, erwerben die Gesellschafter im Verhältnisse ihrer Beitragsleistung einen Anspruch auf den diesem Geschäftsanteile zufallenden Gewinn und Liquidationserlös. Wenn nachträglich der Verkauf stattfindet, sind aus dem Erlöse den Gesellschaftern die von ihnen geleisteten Beiträge zurückzuerstatten, ein allfälliger Überschuß ist nach Vorschrift des § 68, Absatz 5 zu verwenden.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12023070","since":"1906-06-15"} -->
 
 **§ 71.**
 Die in den § 67 und 70 bezeichneten Verpflichtungen können weder ganz noch teilweise erlassen werden.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12023071","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Dritter Abschnitt.**
+**Nachschüsse.**
+**§ 72.**
+(1) Im Gesellschaftsvertrage kann bestimmt werden, daß die Gesellschafter über den Betrag der Stammeinlagen hinaus die Einforderung von weiteren Einzahlungen (Nachschüssen) beschließen können.
+(2) Die Nachschußpflicht muß auf einen nach Verhältnis der Stammeinlagen bestimmten Betrag beschränkt werden; ohne diese Beschränkung ist eine die Nachschußpflicht festsetzende Bestimmung des Gesellschaftsvertrages wirkungslos.
+(3) Die Einzahlung der Nachschüsse ist von sämtlichen Gesellschaftern nach Verhältnis ihrer Stammeinlagen zu leisten.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12023072","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 73.**
+(1) Ist ein Gesellschafter mit der Einzahlung eines eingeforderten Nachschusses säumig, so finden, wenn nicht gleichzeitig mit der Festsetzung der Nachschußpflicht im Gesellschaftsvertrage eine andere Bestimmung getroffen worden ist, die für die Einzahlung von Stammeinlagen geltenden Vorschriften (§ 66 bis 69) Anwendung.
+(2) Ein Rechtsvorgänger haftet nur bis zu dem Betrage, auf den die Nachschußpflicht zur Zeit der Anmeldung seines Austrittes im Gesellschaftsvertrage beschränkt war.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12023073","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 74.**
+(1) Eingezahlte Nachschüsse können, soweit sie nicht zur Deckung eines bilanzmäßigen Verlustes am Stammkapital erforderlich sind, an die Gesellschafter zurückgezahlt werden.
+(2) Die Rückzahlung kann nur an sämtliche Gesellschafter nach Verhältnis ihrer Stammeinlagen und nicht vor Ablauf von drei Monaten erfolgen, nachdem der Rückzahlungsbeschluß in der im § 55 bestimmten Art veröffentlicht worden ist.
+(3) Ist im Gesellschaftsvertrage bestimmt, daß die Einforderung von Nachschüssen schon vor vollständiger Einzahlung der Stammeinlagen zulässig ist, so kann die Zurückzahlung solcher Nachschüsse vor der Volleinzahlung des Stammkapitals nicht erfolgen.
+(4) Rückzahlungen, die ohne Beobachtung dieser Vorschriften erfolgt sind, machen den Empfänger, die mit der Geschäftsführung betrauten Organe und die übrigen Gesellschafter nach Maßgabe der Bestimmungen der § 25 und 83 haftbar.
+(5) Zurückgezahlte Nachschüsse kommen bei der Bestimmung der im Gesellschaftsvertrage festgesetzten Grenze der Nachschußpflicht nicht in Anrechnung.
+(6) In der Bilanz muß den in die Aktiven aufgenommenen Nachschußansprüchen ein gleicher Kapitalsbetrag in den Passiven gegenübergestellt werden.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12023074","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Vierter Abschnitt.**
+**Die Geschäftsanteile.**
+**§ 75.**
+(1) Der Geschäftsanteil jedes Gesellschafters bestimmt sich mangels anderweitiger Festsetzung im Gesellschaftsvertrage nach der Höhe der von ihm übernommenen Stammeinlage.
+(2) Jedem Gesellschafter steht nur ein Geschäftsanteil zu. Übernimmt ein Gesellschafter nach Errichtung der Gesellschaft eine weitere Stammeinlage, so wird sein bisheriger Geschäftsanteil in dem der erhöhten Stammeinlage entsprechenden Verhältnisse erhöht.
+(3) Wenn den Gesellschaftern über ihre Beteiligung Urkunden ausgestellt werden, so ist die Übertragung einer solchen Urkunde durch Indossament wirkungslos. Auch dürfen solche Urkunden nicht auf Inhaber lauten.
+(4) Die Ausstellung von Dividendenscheinen, von deren Einlieferung die Auszahlung des jährlichen Gewinnes abhängig gemacht wird, ist verboten und wirkungslos.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12023075","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 76.
+(1) Die Geschäftsanteile sind übertragbar und vererblich.
+(2) Zur Übertragung von Geschäftsanteilen mittels Rechtsgeschäftes unter Lebenden bedarf es eines Notariatsaktes. Der gleichen Form bedürfen Vereinbarungen über die Verpflichtung eines Gesellschafters zur künftigen Abtretung eines Geschäftsanteiles. Im Gesellschaftsvertrag kann die Übertragung von weiteren Voraussetzungen, insbesondere von der Zustimmung der Gesellschaft abhängig gemacht werden.
+(3) Die Übertragungsbefugnis schließt auch die Befugnis zur vertragsmäßigen Verpfändung in sich. Zu letzterer ist ein Notariatsakt nicht erforderlich.
+(4) Wenn ein Geschäftsanteil, der nur mit Zustimmung der Gesellschaft übertragbar ist, im Exekutionsverfahren verkauft werden soll, hat das Exekutionsgericht den Schätzungswert des Geschäftsanteiles festzustellen und von der Bewilligung des Verkaufes auch die Gesellschaft sowie alle Gläubiger, die bis dahin die gerichtliche Pfändung des Geschäftsanteiles erwirkt haben, unter Bekanntgabe des festgestellten Schätzungswertes zu benachrichtigen. Die Schätzung kann unterbleiben, wenn zwischen dem betreibenden Gläubiger, dem Verpflichteten und der Gesellschaft eine Einigung über den Übernahmspreis zu stande kommt. Wird der Geschäftsanteil nicht innerhalb vierzehn Tagen nach Benachrichtigung der Gesellschaft durch einen von der Gesellschaft zugelassenen Käufer gegen Bezahlung eines den Schätzungswert (Übernahmspreis) erreichenden Kaufschillings übernommen, so geschieht der Verkauf nach den Bestimmungen der Exekutionsordnung, ohne daß zu dieser Übertragung des Geschäftsanteiles die Zustimmung der Gesellschaft erforderlich ist.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12023076","since":"1906-06-15"} -->
@@ -57,11 +758,157 @@ Die in den § 67 und 70 bezeichneten Verpflichtungen können weder ganz noch tei
 **§ 77.**
 Wenn der Gesellschaftsvertrag bestimmt, daß die Zustimmung der Gesellschaft zur Übertragung des Geschäftsanteiles notwendig ist, so kann, falls diese Zustimmung versagt wird, dem betreffenden Gesellschafter, wenn er die Stammeinlage vollständig eingezahlt hat, von dem Handelsgerichte des Sitzes der Gesellschaft die Übertragung des Geschäftsanteiles gestattet werden, wenn ausreichende Gründe für die Verweigerung der Zustimmung nicht vorliegen und wenn die Übertragung ohne Schädigung der Gesellschaft, der übrigen Gesellschafter und der Gläubiger erfolgen kann. Das Gericht hat vor der Entscheidung die Geschäftsführer zu hören. Auch wenn das Gericht die Zustimmung zur Übertragung erteilt hat, kann diese Übertragung dennoch nicht wirksam stattfinden, wenn die Gesellschaft innerhalb eine Monats nach Rechtskraft der Entscheidung dem betreffenden Gesellschafter mittels rekommandierten Schreibens mitteilt, daß sie die Übertragung des betreffenden Geschäftsanteiles zu den gleichen Bedingungen an einen anderen von ihr bezeichneten Erwerber gestatte.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR12023077","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 78.**
+(1) Im Verhältnis zur Gesellschaft gilt nur derjenige als Gesellschafter, der im Firmenbuch als solcher aufscheint.
+(2) Für die zur Zeit der Anmeldung des Überganges eines Geschäftsanteiles auf diesen rückständigen Leistungen ist der Erwerber zur ungeteilten Hand mit dem Rechtvorgänger verhaftet.
+(3) Die Ansprüche der Gesellschaft wider den Rechtsvorgänger erlöschen binnen fünf Jahren vom Tage der Anmeldung des Erwerbers.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12023078","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 79.**
+(1) Die Teilung eines Geschäftsanteiles ist, den Fall der Vererbung ausgenommen, nur zulässig, wenn im Gesellschaftsvertrage den Gesellschaftern die Abtretung von Teilen eines Geschäftsanteiles gestattet ist. Dabei kann die Zustimmung der Gesellschaft zur Abtretung von Teilen überhaupt oder doch zur Abtretung an Personen, die der Gesellschaft nicht schon als Gesellschafter angehören, vorbehalten werden.
+(2) Im Gesellschaftsvertrage kann auch die Zustimmung der Gesellschaft zur Teilung von Geschäftsanteilen verstorbener Gesellschafter unter deren Erben vorbehalten werden.
+(3) Die Zustimmung der Gesellschaft bedarf der schriftlichen Form; sie muß die Person des Erwerbers und den Betrag der Stammeinlage bezeichnen, der von dem Erwerber übernommen wird.
+(4) Die Vorschriften des § 78, ferner jene über den Mindestbetrag einer Stammeinlage und über die Mindesteinzahlung darauf finden auch bei der Teilung von Geschäftsanteilen Anwendung.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12023079","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 80.**
+(1) Gehört ein Geschäftsanteil mehreren Mitberechtigten, so können sie ihre Rechte daraus nur gemeinschaftlich ausüben. Für Leistungen, die auf den Geschäftsanteil zu bewirken sind, haften sie zur ungeteilten Hand.
+(2) Rechtshandlungen, die von der Gesellschaft gegenüber dem Inhaber des Geschäftsanteiles vorzunehmen sind, geschehen, wenn nicht der Gesellschaft ein gemeinsamer Vertreter bekanngegeben worden ist, mit rechtlicher Wirkung gegenüber jedem der Mitberechtigten.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12023080","since":"1906-06-15"} -->
 
 § 81.
 Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft ist verboten und wirkungslos. Zulässig ist der Erwerb im Exekutionswege zur Hereinbringung eigener Forderungen der Gesellschaft.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12023081","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 82.**
+(1) Die Gesellschafter können ihre Stammeinlage nicht zurückfordern; sie haben, solange die Gesellschaft besteht, nur Anspruch auf den nach dem Jahresabschluß als Überschuß der Aktiven über die Passiven sich ergebenden Bilanzgewinn, soweit dieser nicht aus dem Gesellschaftsvertrag oder durch einen Beschluß der Gesellschafter von der Verteilung ausgeschlossen ist.
+(2) Die Verteilung des Bilanzgewinns erfolgt in Ermangelung besonderer Bestimmungen des Gesellschaftsvertrages nach Verhältnis der eingezahlten Stammeinlagen.
+(3) Zinsen von bestimmter Höhe dürfen für die Gesellschafter weder bedungen noch ausbezahlt werden.
+(4) Für wiederkehrende Leistungen, zu denen die Gesellschafter nach dem Gesellschaftsvertrage neben den Stammeinlagen verpflichtet sind (§ 8), darf nach Maßgabe der im Gesellschaftsvertrage festgesetzten Bemessungsgrundsätze eine den Wert dieser Leistungen nicht übersteigende Vergütung ohne Rücksicht darauf bezahlt werden, ob der Jahresabschluß einen Reingewinn ergibt.
+(5) Wird den Geschäftsführern oder dem Aufsichtsrate in der Zeit zwischen dem Schlusse des Geschäftsjahres und der Beschlußfassung der Gesellschafter über den Jahresabschluß bekannt, daß der Vermögensstand der Gesellschaft durch eingetretene Verluste oder Wertverminderungen erheblich und voraussichtlich nicht bloß vorübergehend geschmälert worden ist, so ist der nach der Bilanz sich ergebende Gewinn in einem der erlittenen Schmälerung des Vermögens entsprechenden Betrage von der Verteilung ausgeschlossen und auf Rechnung des laufenden Geschäftsjahres zu übertragen.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12023082","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 83.**
+(1) Gesellschafter, zu deren Gunsten gegen die Vorschriften dieses Gesetzes, gegen die Bestimmungen des Gesellschaftsvertrages oder entgegen einem Gesellschaftsbeschlusse Zahlungen von der Gesellschaft geleistet worden sind, sind der Gesellschaft zum Rückersatze verpflichtet. Was ein Gesellschafter in gutem Glauben als Gewinnanteil bezogen hat, kann er jedoch in keinem Falle zurückzuzahlen verhalten werden.
+(2) Ist die Erstattung weder von dem Empfänger noch von den Geschäftsführern zu erlangen, so haften, insoweit durch die Zahlung das Stammkapital vermindert ist, für den Abgang am Stammkapitale die Gesellschafter nach Verhältnis ihrer Stammeinlagen.
+(3) Beiträge, die von einzelnen Gesellschaftern nicht zu erlangen sind, werden nach dem bezeichneten Verhältnisse auf die übrigen verteilt.
+(4) Zahlungen, die auf Grund der vorstehenden Bestimmungen zu leisten sind, können den Verpflichteten weder ganz noch teilweise erlassen werden.
+(5) Die Ansprüche der Gesellschaft verjähren in fünf Jahren, sofern sie nicht beweist, daß der Ersatzpflichtige die Widerrechtlichkeit der Zahlung kannte.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12023126","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**III. Hauptstück.**
+Auflösung.
+**Erster Abschnitt.**
+Auflösung.
+§84.
+(1) Die Gesellschaft mit beschränkter Haftung wird aufgelöst:
+- 1. durch Ablauf der im Gesellschaftsvertrage bestimmten Zeit;
+- 2. durch Beschluß der Gesellschafter, welcher der notariellen Beurkundung bedarf;
+- 3. durch Beschluß auf Fusion mit einer Aktiengesellschaft oder einer anderen Gesellschaft mit beschränkter Haftung (§96);
+- 4. durch Eröffnung des Konkurses;
+- 5. durch Verfügung der Verwaltungsbehörde;
+- 6. durch Beschluß des Handelsgerichtes.
+(2) Im Gesellschaftsvertrage können weitere Auflösungsgründe festgesetzt sein.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12023084","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 86. (1) Die Auflösung einer Gesellschaft mit beschränkter Haftung kann von der Verwaltungsbehörde verfügt werden:
+- 1. wenn die Gesellschaft die durch die Bestimmungen dieses Gesetzes (§ 1 Abs. 2) gezogenen Grenzen ihres Wirkungskreises überschreitet;
+- 2. wenn die Geschäftsführer im Betrieb des gesellschaftlichen Unternehmens sich einer gerichtlich strafbaren Handlung schuldig machen und nach der Art der begangenen strafbaren Handlung im Zusammenhalt mit dem Charakter des gesellschaftlichen Unternehmens von dem weiteren Betrieb desselben Mißbrauch zu besorgen wäre.
+(2) Die Auflösung zu verfügen ist berufen:
+- 1. wenn es sich um den Betrieb von Versicherungsgeschäften handelt, der Bundesminister für Finanzen;
+- 2. bei anderen Gesellschaften der für den Sitz der Gesellschaft zuständige Landeshauptmann.
+(3) Gegen die Entscheidung des Landeshauptmannes kann binnen zwei Wochen die Berufung an den Bundesminister für Inneres ergriffen werden.
+(4) § 6 Abs. 3 des Kreditwesengesetzes, BGBl. Nr. 63/1979 (Anm. 1), bleibt unberührt.
+(_____________________
+Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Verweisungen auf Bestimmungen des Kreditwesengesetzes an deren Stelle die entsprechenden Bestimmungen des Bankwesengesetzes.)
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12023086","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 88.**
+(1) Die Auflösung der Gesellschaft durch Zeitablauf oder Beschluß der Gesellschafter muß durch die Geschäftsführer sofort zum Firmenbuch angemeldet werden. Die von der Verwaltungsbehörde rechtskräftig verfügte Auflösung ist dem Handelsgerichte von Amts wegen mitzuteilen.
+(2) Das Gericht hat die Auflösung in allen Fällen, und zwar wenn sie durch gerichtliches Erkenntnis rechtskräftig ausgesprochen, oder wenn sie durch Konkurseröffnung erfolgt ist, von Amts wegen ungesäumt unter Ersichtlichmachung der Art der Auflösung in das Firmenbuch einzutragen.
+(3) Kommen die Geschäftsführer einer an sie ergangenen Aufforderung des Gerichtes zur Erstattung der ihnen obliegenden Anmeldung der Auflösung nicht nach, so ist die Aufforderung unter Bestimmung einer Frist mit dem Beisatze zu wiederholen, daß nach Ablauf der Frist die Auflösung unter gleichzeitiger Ernennung der Liquidatoren durch das Gericht von Amts wegen eingetragen würde. Vor Eintragung der Auflösung und Ernennung der Liquidatoren hat das Gericht die Geschäftsführer und nach Ermessen auch einen oder mehrere der mit der Geschäftsführung nicht betrauten Gesellschafter zu vernehmen.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12023087","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Zweiter Abschnitt.
+Liquidation.
+§ 89.
+(1) Der Auflösung der Gesellschaft hat, wenn das Gesetz nichts anderes bestimmt, die Liquidation zu folgen.
+(2) Als Liquidatoren treten die Geschaftsführer ein, wenn nicht durch den Gesellschaftsvertrag oder einen Beschluß der Gesellschafter eine oder mehrere andere Personen dazu bestellt werden. Doch kann das Handelsgericht auch außer dem Falle des § 88 Abs. 3 auf Antrag des Aufsichtsrates oder auf Antrag von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling oder eine im Gesellschaftsvertrag festgelegte geringere Höhe erreichen, aus wichtigen Gründen neben diesen oder an deren Stelle andere Liquidatoren ernennen.
+(3) Gerichtlich ernannte Liquidatoren können aus wichtigen Gründen durch das Gericht, Liquidatoren, die nicht von dem Gerichte ernannt sind, durch Beschluß der Gesellschafter und unter den Voraussetzungen des Absatzes 2 auch durch das Gericht jederzeit abberufen werden.
+(4) Die ersten Liquidatoren sowie ihre Vertretungsbefugnis sind durch die Geschäftsführer, jeder Wechsel der Liquidatoren und jede Änderung ihrer Vertretungsbefugnis sind durch die Liquidatoren zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung sind die Urkunden über die Bestellung oder Abberufung sowie über die Vertretungsbefugnis in Urschrift oder öffentlich beglaubigter Abschrift für das Gericht des Sitzes der Gesellschaft beizufügen. Die Eintragung der gerichtlichen Ernennung oder Abberufung von Liquidatoren in das Firmenbuch erfolgt von Amts wegen.
+(5) Das in § 24 für die Geschäftsführer ausgesprochene Verbot findet auf die Liquidatoren keine Anwendung.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12023088","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 90.
+(1) Bei der Liquidation kommen die Vorschriften der Artikel 136, 137, Absatz 1, und 139 H. G. B. zur Anwendung.
+(2) Die Liquidatoren haben, selbst wenn sie von dem Gerichte ernannt sind, bei der Geschäftsführung den von den Gesellschaftern gefaßten Beschlüssen Folge zu leisten.
+(3) Die Ausschreibung weiterer Einzahlungen auf nicht voll eingezahlte Stammeinlagen ist nach Auflösung der Gesellschaft nur insoweit zulässig, als es zur Befriedigung der Gläubiger erforderlich erscheint. Die Einzahlungen sind stets nach Verhältnis der bis zur Auflösung geleisteten Einzahlungen zu fordern.
+(4) Die Verwertung des Gesellschaftsvermögens durch Veräußerung des Vermögens als Ganzes kann nur auf Grund eines mit einer Mehrheit von drei Vierteilen der abgegebenen Stimmen gefaßten Beschlusses der Gesellschafter erfolgen.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12023089","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 91.**
+(1) Die Liquidatoren haben für den Beginn der Liquidation eine Bilanz (Eröffnungsbilanz) und weiterhin für den Schluß jedes Geschäftsjahres einen Jahresabschluß und einen Lagebericht aufzustellen. § 211 Abs. 1 letzter Halbsatz und Abs. 2 bis 5 des Aktiengesetzes 1965 sind sinngemäß anzuwenden. Die Liquidatoren haben ferner die Auflösung der Gesellschaft in den Bekanntmachungsblättern zu veröffentlichen und dabei die Gläubiger der Gesellschaft aufzufordern, sich bei ihnen zu melden. Bekannte Gläubiger sind hiezu unmittelbar aufzufordern.
+(2) Die bei Auflösung der Gesellschaft vorhandenen und die während der Liquidation eingehenden Gelder sind zur Befriedigung der Gläubiger zu verwenden. Nicht erhobene Schuldbeträge sowie die Beträge für noch nicht fällige oder streitige Forderungen sind zurückzubehalten. Gleiches gilt von schwebenden Verbindlichkeiten.
+(3) Das nach Berichtigung und Sicherstellung der Schulden verbleibende Vermögen dürfen die Liquidatoren nicht vor Ablauf von drei Monaten seit dem Tage der Veröffentlichung der durch Absatz 1 vorgeschriebenen Aufforderung an die Gläubiger unter die Gesellschafter verteilen. Die Verteilung hat in Ermangelung besonderer Bestimmungen des Gesellschaftsvertrages nach dem Verhältnisse der eingezahlten Stammeinlagen zu erfolgen.
+(4) Die von Gläubigern oder Gesellschaftern nicht behobenen Beträge sind vor Beendigung der Liquidation zu Gericht zu erlegen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12023090","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 92.**
+(1) Insoweit die vorstehenden Paragraphen nicht abweichende Anordnungen enthalten, haben alle in diesem Gesetze hinsichtlich der Geschäftsführer getroffenen Bestimmungen sinngemäß auch in Bezug auf die Liquidatoren Anwendung zu finden.
+(2) Auch hinsichtlich der Rechtsverhältnisse der Gesellschafter untereinander und gegenüber der Gesellschaft, sowie der Gesellschaft zu dritten Personen, dann der Rechte und Pflichten und der Verantwortlichkeit des Aufsichtsrates kommen die hierüber in diesem Gesetze getroffenen Anordnungen ungeachtet der Auflösung der Gesellschaft bis zur Beendigung der Liquidation zur Anwendung, soweit sich aus den Bestimmungen dieses Abschnittes und dem Zwecke der Liquidation nicht etwas anderes ergibt.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12023091","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 93.
+(1) Nach Beendigung der Liquidation haben die Liquidatoren unter Nachweisung der durch Beschluß der Gesellschafter erwirkten Entlastung bei dem Handelsgerichte um die Löschung der Liquidationsfirma anzusuchen.
+(2) Das Handelsgericht hat die Löschung in den Bekanntmachungsblättern zu veröffentlichen.
+(3) Die Bücher und Schriften der aufgelösten Gesellschaft sind einem der Gesellschafter oder einem Dritten auf die Dauer von sieben Jahren nach dem Schluß des Kalenderjahres, in dem die Liquidation beendet wurde, zur Aufbewahrung zu übergeben. Die Person des Verwahrers wird in Ermangelung einer Bestimmung des Gesellschaftsvertrages oder eines Beschlusses der Gesellschafter durch das Handelsgericht bestimmt.
+(4) Die Gesellschafter und deren Rechtsnachfolger behalten das Recht auf Einsicht und Benützung der Bücher und Schriften. Gläubiger der Gesellschaft können von dem Gerichte zur Einsicht ermächtigt werden.
+(5) Stellt sich nachträglich noch weiteres, der Verteilung unterliegendes Vermögen heraus, so hat das Handelsgericht der Hauptniederlassung auf Antrag eines Beteiligten die bisherigen Liquidatoren wieder zu berufen oder andere Liquidatoren zu ernennen.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12023092","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 94.**
+(1) Die Bestimmungen über die Liquidation gelangen auch dann zur Anwendung, wenn die Auflösung durch Verfügung der Verwaltungsbehörde oder Beschluß des Handelsgerichtes erfolgt.
+(2) Wurde jedoch in der Verfügung der Verwaltungsbehörde angeordnet, daß die Gesellschaftsorgane sofort ihre Tätigkeit einzustellen haben, so sind die Liquidatoren ausschließlich von dem Handelsgerichte zu ernennen. Zugleich hat das Gericht, und zwar selbst dann, wenn die Bestellung eines Aufsichtsrates im Gesellschaftsvertrage nicht vorgesehen ist, einen Aufsichtsrat zu ernennen, dem die durch das Gesetz dem Aufsichtsrate und der Beschlußfassung der Gesellschafter zugewiesenen Aufgaben zufallen.
+(3) Die Einstellung der Tätigkeit der gesellschaftlichen Organe mit der im zweiten Absatze bezeichneten Wirkung kann von der zur Auflösung zuständigen Verwaltungsbehörde auch gegenüber einer aus anderen Gründen aufgelösten Gesellschaft verfügt werden, wenn einer der in § 86 angeführten Fälle eintritt.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12023093","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§ 95.**
+(1) Die Liquidation unterbleibt, wenn der Bund, ein Land oder eine Gemeinde alle Geschäftsanteile einer Gesellschaft mit beschränkter Haftung zwecks Auflösung der Gesellschaft erworben hat oder das Vermögen einer aufgelösten Gesellschaft als Ganzes einschließlich der Schulden durch Vertrag übernimmt und erklärt, in sämtliche Verpflichtungen der Gesellschaft einzutreten, auf die Durchführung der Liquidation zu verzichten und im Fall der Übernahme durch Vertrag auch die Befriedigung der Gesellschafter zu bewirken.
+(2) Der Anmeldung der Auflösung ist eine mit allen gesetzmäßigen Erfordernissen ihrer Gültigkeit versehene Erklärung über die im Sinne des ersten Absatzes übernommenen Verpflichtungen, der Anmeldung der vertragsmäßigen Übernahme überdies der Vertrag und der ihn genehmigende Beschluß der Gesellschafter anzuschließen.
+(3) Zugleich mit der Eintragung ist die Firma zu löschen. Der Übergang des Vermögens der Gesellschaft und er Schulden ist als im Zeitpunkt der Eintragung bewirkt anzusehen.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12023094","since":"1906-06-15"} -->
@@ -81,6 +928,15 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 
 § 104. Der Bundesminister für Finanzen kann auch bei Gesellschaften mit beschränkter Haftung in den Fällen, in denen sonst kein Staatskommissär und Stellvertreter gemäß § 26 Abs. 1 Kreditwesengesetz zu bestellen ist, diese Aufsichtsorgane bestellen, wenn dies zur Ausübung des Aufsichtsrechtes des Bundesministers für Finanzen nach dem Kreditwesengesetz erforderlich ist.
 
+## § 107
+<!-- {"label":"§ 107","id":"NOR12023105","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+VI. Hauptstück.
+Ausländische Gesellschaften.
+§ 107.
+(1) Gesellschaften der in diesem Gesetze bezeichneten Art, die ihren Sitz außerhalb des Geltungsgebietes dieses Gesetzes haben, können im Inlande durch eine Niederlassung Geschäfte betreiben, wenn sie vor Beginn dieses Geschäftsbetriebes bei dem durch den Sitz der Niederlassung bestimmten Handelsgerichte die Eintragung einer inländischen Niederlassung in das Firmenbuch erwirken.
+(2) Zur Eintragung ist eine Anmeldung erforderlich, der eine beglaubigte Abschrift des Gesellschaftsvertrages und die Zeichnung der zur Zeichnung der Firma der inländischen Niederlassung berechtigten Personen in beglaubigter Form beizuschließen sind. In diese Anmeldung sind ferner die Tätigkeit der Zweigniederlassung, das Register der Gesellschaft und die Nummer der Eintragung in dieses Register aufzunehmen.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12023106","since":"1981-01-01"} -->
 
@@ -89,10 +945,56 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 - 2. daß sie für ihren gesamten Geschäftsbetrieb im Inland eine zur gültigen Zeichnung der Firma ihrer inländischen Niederlassung berechtigte Vertretung bestellt hat, deren Mitglieder im Inland ihren gewöhnlichen Aufenthalt haben;
 - 3. daß in dem Staat, dem die Gesellschaft angehört, die inländischen Gesellschaften gleicher Art zur Errichtung von Niederlassungen auf Grundlage der Gegenseitigkeit gleich den dort einheimischen Gesellschaften zugelassen sind.
 
+## § 109
+<!-- {"label":"§ 109","id":"NOR12023107","since":"1991-01-01"} -->
+
+§ 109.
+(1) Soweit nicht Staatsverträge oder durch das Bundesgesetzblatt kundgemachte Regierungserklärungen bestehen, vermöge deren die ausländische Gesellschaft sich nach ihrer gesetzlichen Grundlage als eine Gesellschaft der in diesem Gesetz bezeichneten Art darstellt und die Gegenseitigkeit verbürgt ist, muß der Nachweis hiefür durch eine vom Bundesminister für Justiz im Zusammenwirken mit den beteiligten Bundesministern ausgestellte Erklärung erbracht werden.
+(2) Kann der Bestand der Gegenseitigkeit nicht nachgewiesen werden, so bedarf es zur Eintragung einer besonderen Zulassungsbewilligung des Ministeriums des Inneren.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12023108","since":"1991-01-01"} -->
+
+§ 110.
+(1) Auf die Anmeldung finden die § 11 und 12 sinngemäß Anwendung.
+(2) Der Veröffentlichung unterliegen ferner Name, Geburtsdatum und die für die Zustellungen maßgebliche Anschrift der für das Inland bestellten Vertreter sowie die Bestimmungen über die Art, in der sie ihre Willenserklärungen abzugeben haben.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12023109","since":"1991-01-01"} -->
+
+§ 111.
+(1) Die Erstattung aller weiteren Anmeldungen zum Firmenbuch liegt der für das Inland bestellten Vertretung der Gesellschaft ob.
+(2) Die Wirksamkeit von Änderungen der in das Firmenbuch eingetragenen Tatsachen ist hinsichtlich der inländischen Niederlassung lediglich nach dem Zeitpunkte der im Inlande erfolgten Eintragung zu beurteilen.
+(3) Werden weitere Niederlassungen im Inlande errichtet, so sind die erste als inländische Hauptniederlassung, die übrigen als inländische Zweigniederlassungen zu bezeichnen. Auf die inländische Hauptniederlassung finden die in dem gegenwärtigen Gesetze bezüglich der Hauptniederlassungen enthaltenen Bestimmungen, auf die Zweigniederlassungen die Vorschriften für Zweigniederlassungen inländischer Gesellschaften sinngemäß Anwendung.
+
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12023110","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
 § 112. Die für das Inland bestellte Vertretung hat über die inländischen Geschäfte gesondert Bücher zu führen.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12023111","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 113.
+(1) Die Auflösung der inländischen Niederlassungen einer ausländischen Gesellschaft kann in sinngemäßer Anwendung des § 86 erfolgen. Außerdem kann sie von der politischen Landesbehörde, in deren Sprengel die inländische Hauptniederlassung ihren Sitz hat, verfügt werden:
+- 1. wenn die Gesellschaft in ihrem Heimatstaate rechtlich zu bestehen aufgehört oder die volle Verfügungs- und Verkehrsfähigkeit hinsichtlich ihres Vermögens verloren hat;
+2.wenn die für das Inland bestellte Vertretung nicht mehr besteht und deren neuerliche Bestellung binnen drei Monaten, nachdem die Gesellschaft vom Handelsgerichte dazu aufgefordert worden ist, nicht erfolgt;
+- 3. wenn sich ergibt, daß der Staat, dem die Gesellschaft angehört, in der Behandlung inländischer Gesellschaften gleicher Art die Gegenseitigkeit nicht beobachtet.
+(2) Die Auflösung ist auf Antrag der Finanzprokuratur durch Beschluß des Handelsgerichtes, in dessen Sprengel die inländische Hauptniederlassung ihren Sitz hat, auszusprechen, wenn die Eintragung entgegen den Vorschriften des § 108 bewilligt wurde; für das Verfahren gelten die Bestimmungen des § 43.
+(3) Die Abwicklung der Geschäfte der inländischen Niederlassungen hat unter sinngemäßer Anwendung der Bestimmungen über die Liquidation von Gesellschaften mit beschränkter Haftung zu erfolgen.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12023112","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 114. Der § 102 ist auf ausländische Gesellschaften sinngemäß anzuwenden. Weitere Einzahlungen auf die nicht voll eingezahlten Stammeinlagen und sonstige Veränderungen des Stammkapitals sind von der für das Inland bestellten Vertretung zum Firmenbuch anzumelden.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12023113","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**VII. Hauptstück.**
+**Konzerne.**
+§ 115. (1) Sind rechtlich selbständige Unternehmen zu wirtschaftlichen Zwecken unter einheitlicher Leitung zusammengefaßt, so bilden sie einen Konzern; die einzelnen Unternehmen sind Konzernunternehmen.
+(2) Steht ein rechtlich selbständiges Unternehmen auf Grund von Beteiligungen oder sonst unmittelbar oder mittelbar unter dem beherrschenden Einfluß eines anderen Unternehmens,so gelten das herrschende und das abhängige Unternehmen zusammen als Konzern und einzeln als Konzernunternehmen.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12023119","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -101,6 +1003,23 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 **Strafbestimmungen, Schlußbestimmung.**
 **§ 121.**
 (Anm.: aufgehoben durch Art. III Z 17 BGBl. Nr. 475/1990)
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12023120","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 122. (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Geschäftsführer, Mitglied des Aufsichtsrates, Beauftragter oder Liquidator
+- 1. in Darstellungen, in Übersichten über den Vermögensstand der Gesellschaft, insbesondere in Jahresabschlüssen, in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft oder in Vorträgen oder Auskünften in der Generalversammlung die Verhältnisse der Gesellschaft unrichtig wiedergibt oder erhebliche Umstände verschweigt,
+- 2. in Auskünften, die nach § 272 HGB einem Abschlußprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Gesellschaft unrichtig wiedergibt oder sonst falsche Angaben macht oder
+- 3. über die im Anhang (§§ 236 bis 240 HGB) oder im Lagebericht (§ 243 HGB) anzugebenden Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
+(2) Ebenso ist zu bestrafen, wer
+- 1. als Geschäftsführer in den zum Zweck der Eintragung der Gesellschaft oder der Eintragung der Erhöhung oder Herabsetzung des Stammkapitals nach den §§ 9 Abs. 2 Z 2, 10 Abs. 3, 53 Abs. 2 Z 2 oder 56 Abs. 2 abzugebenden Erklärungen falsche Angaben macht oder erhebliche Umstände verschweigt oder
+- 2. als Geschäftsführer oder Liquidator bei Angaben nach § 26 die Vermögenslage unrichtig wiedergibt oder erhebliche Umstände verschweigt.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12023123","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 125.
+§ 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12023125","since":"1906-06-15"} -->
@@ -113,6 +1032,18 @@ Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wir
 
 **(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
 § 2. Beträgt das Stammkapital einer am 1. Jänner 1981 bestehenden Gesellschaft zwar mindestens 500 000 S, ist es aber nicht mit dem Betrag von mindestens 250 000 S aufgebracht, so ist bis zum 31. Dezember 1986 der Fehlbetrag auf 250 000 S bar einzuzahlen und nach den für die Gründung geltenden Bestimmungen anzumelden.
+
+## Art. 3 § 3
+<!-- {"label":"Art. 3 § 3","id":"NOR12160161","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
+§ 3. Soweit der Gesellschaftsvertrag einer am 1. Jänner 1981 bestehenden Gesellschaft den Bestimmungen dieses Bundesgesetzes nicht entspricht, ist seine Anpassung zu beschließen und bis zum 31. Dezember 1982 zum Firmenbuch anzumelden. Gesellschaften, die einen den Bestimmungen dieses Bundesgesetzes entsprechenden Gesellschaftsvertrag nicht rechtzeitig angemeldet haben, ist eine Nachfrist von sechs Monaten ab Rechtskraft des Beschlusses mit der Androhung zu setzen, daß sie nach fruchtlosem Ablauf der Nachfrist aufgelöst werden. Die Auflösung darf nur wegen solcher Mängel erfolgen, die im Beschluß, mit dem die Nachfrist gesetzt wurde, bezeichnet worden sind. Bei Anpassung dieses Bundesgesetzes kann eine Bestimmung des Gesellschaftsvertrages, die die Bestellung eines Aufsichtsrats anordnet, aufgehoben werden oder durch eine Bestimmung ersetzt werden, nach der ein Aufsichtsrat bestellt werden kann, aber nicht muß.
+
+## Art. 3 § 4
+<!-- {"label":"Art. 3 § 4","id":"NOR12160162","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
+§ 4. Ist das Stammkapital einer am 1. Jänner 1981 bestehenden Gesellschaft geringer als 500 000 S, so ist bis zum 31. Dezember 1986 eine Kapitalerhöhung auf mindestens diesen Betrag durchzuführen und der Gesellschaftsvertrag diesbezüglich anzupassen und zur Eintragung in das Firmenbuch anzumelden. Die Mindestbareinlagen sind voll einzuzahlen; frühere Bareinzahlungen sind jedoch anzurechnen.
 
 ## Art. 3 § 5
 <!-- {"label":"Art. 3 § 5","id":"NOR12160163","since":"1981-01-01"} -->
@@ -132,11 +1063,23 @@ Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wir
 **(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
 § 7. Werden die Beschlüsse gemäß § 3 oder § 4 rechtzeitig gefaßt, jedoch für nichtig erklärt oder wird eine rechtzeitig beantragte Eintragung des Beschlusses vom Gericht abgelehnt, so läuft eine Nachfrist von sechs Monaten nach rechtskräftiger Feststellung der Nichtigkeit oder ab rechtskräftiger Ablehnung der Eintragung.
 
+## Art. 3 § 8
+<!-- {"label":"Art. 3 § 8","id":"NOR12160166","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
+§ 8. Gesellschaften, deren zum Firmenbuch innerhalb der Nachfrist eingereichter Gesellschaftsvertrag nicht den Bestimmungen dieses Bundesgesetzes entspricht, oder deren, wenn auch an dieses Bundesgesetz angepaßter Gesellschaftsvertrag nicht innerhalb der Nachfrist zum Firmenbuch angemeldet wird, oder die die Beschlüsse nach den vorstehenden Bestimmungen nicht rechtzeitig anmelden, sind vom Gericht von Amts wegen aufzulösen. Die Auflösung tritt mit dem Tag ihrer Eintragung in das Firmenbuch in Wirksamkeit.
+
 ## Art. 3 § 9
 <!-- {"label":"Art. 3 § 9","id":"NOR12160167","since":"1981-01-01"} -->
 
 **(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
 § 9. Für Gesellschafterbeschlüsse nach den vorstehenden Bestimmungen genügt die Mehrheit der abgegebenen Stimmen.
+
+## Art. 3 § 10
+<!-- {"label":"Art. 3 § 10","id":"NOR12160168","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
+§ 10. Eine Gesellschaft, die kein Vollhandelsgewerbe oder kein Handelsgewerbe betreibt, und die gemäß §§ 2 bis 4 zur Einzahlung des Fehlbetrages auf 250 000 S oder zur Kapitalerhöhung verpflichtet ist, kann ihre Umwandlung in sinngemäßer Anwendung des Bundesgesetzes vom 7. Juli 1954, BGBl. Nr. 187, über die Umwandlung von Handelsgesellschaften durch Übertragung des Unternehmens auf einen Gesellschafter (Nachfolgeunternehmer) oder auf eine Erwerbsgesellschaft nach bürgerlichem Recht (Nachfolgeunternehmen) beschließen; der Beschluß ist bis längstens 31. Dezember 1986 zum Firmenbuch anzumelden.
 
 ## Art. 3 § 12
 <!-- {"label":"Art. 3 § 12","id":"NOR12160169","since":"1981-01-01"} -->
@@ -150,6 +1093,26 @@ Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wir
 **(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
 § 13. Die Bestimmungen über die Rechnungslegung, den Geschäftsbericht und die Veröffentlichung des Jahresabschlusses sind erstmals für das nach dem 31. Dezember 1980 beginnende Geschäftsjahr anzuwenden. Die Anwendung auf frühere Geschäftsjahre ist zulässig. Wird von dieser Möglichkeit kein Gebrauch gemacht, so gelten die bisherigen Bestimmungen.
 Auf Gesellschaften, deren Aufsichtsrat nicht nach Gesetz zu bestellen ist, sind die Bestimmungen des § 23 Abs. 1 Z 3 erstmals für das nach dem 31. Dezember 1983 beginnende Geschäftsjahr anzuwenden.
+
+## Art. 4 § 1
+<!-- {"label":"Art. 4 § 1","id":"NOR12160171","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
+§ 1. (1) Beschließt eine Gesellschaft, die gemäß Artikel III §§ 2 und 4 zur Einzahlung des Fehlbetrages auf 250 000 S oder zur Kapitalerhöhung verpflichtet ist, ihre Umwandlung nach dem Bundesgesetz vom 7. Juli 1954, BGBl. Nr. 187, über die Umwandlung von Handelsgesellschaften, durch Übertragung des Unternehmens auf einen Gesellschafter (Nachfolgeunternehmer) oder auf eine offene Handelsgesellschaft oder Kommanditgesellschaft (Nachfolgeunternehmen), und wird der Beschluß bis längstens 31. Dezember 1986 zum Firmenbuch angemeldet, so unterbleibt bei der umgewandelten Gesellschaft, wenn ihre Buchwerte weitergeführt werden, eine Besteuerung gemäß den §§ 18 und 19 Abs. 1 des Körperschaftsteuergesestzes 1966, BGBl. Nr. 156. Bei den Anteilseignern löst eine solche Umwandlung keine Besteuerung vom Einkommen und Ertrag aus.
+(2) Der Abs. 1 ist auch auf Gesellschaften anzuwenden, auf die die Voraussetzungen des Artikels III § 10 zutreffen, wenn im Rahmen der Umwandlung ein Betrieb übertragen wird.
+(3) Der § 3 Abs. 2 und die §§ 4 bis 7 im Artikel II sowie die Artikel VI und VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, sind auf Vorgänge im Sinne der Abs. 1 und 2 entsprechend anzuwenden. Der Abzug von Verlusten gemäß § 18 Abs. 1 Z 4 des Einkommensteuergesetzes 1972, BGBl. Nr. 440, und von Fehlbeträgen gemäß § 6 Abs. 3 des Gewerbesteuergesetzes 1953, BGBl. Nr. 2/1954, die vor der Umwandlung entstanden sind, kann von den Rechtsnachfolgern mit jenem Betrag in Anspruch genommen werden, der sich aus dem Ausmaß ihrer Beteiligung an der umgewandelten Gesellschaft im Zeitpunkt der Umwandlung ergibt und der dem übertragenen Betrieb zugerechnet werden kann; das Ausmaß der Beteiligung verringert sich um jene Anteile, die nach dem 31. Dezember 1979 im Wege der Einzelrechtsnachfolge erworben sind, sofern die vorzutragenden Verluste oder Fehlbeträge nicht erst in Wirtschaftsjahren entstanden sind, die nach dem Anteilserwerb begonnen haben oder in Abgabenvorschriften nicht ausdrücklich etwas anderes vorgesehen ist.
+(4) Scheiden Wirtschaftsgüter aus Anlaß der Umwandlung im Sinne der Abs. 1 bis 3 infolge eines Wechsels der Gewinnermittlungsart aus dem Betriebsvermögen aus oder bleibt ihr Wert beim Rechtsnachfolger außer Ansatz, so sind die stillen Rücklagen, die sich als Unterschiedsbetrag zwischen dem gemeinen Wert und den Buchwerten ergeben, vom Rechtsnachfolger im ersten Wirtschaftsjahr zu versteuern. Dies gilt auch für alle sonstigen Gewinnerhöhungen und Gewinnminderungen, die sich aus dem Wechsel der Gewinnermittlungsart oder der Änderung der Besteuerungsgrundsätze ergeben. Ein sich daraus insgesamt ergebender Gewinn ist bei der Festsetzung der Einkommensteuer als Übergangsgewinn im Sinn des § 37 Abs. 2 Z 3 des Einkommensteuergesetzes zu behandeln.
+(5) Die Abs. 1 bis 4 sind nicht anzuwenden, wenn
+- 1. in die Gesellschaft Betriebe oder Teilbetriebe unter Inanspruchnahme des begünstigten Steuersatzes gemäß § 8 Abs. 3 zweiter Satz des Strukturverbesserungsgesetzes eingebracht und die Beschlüsse nach dem 31. Dezember 1979 zum Firmenbuch angemeldet worden sind, oder
+- 2. das Stammkapital der Gesellschaft nach dem 31. Dezember 1979 durch Kapitalherabsetzung auf einen Betrag von weniger als 500 000 S herabgesetzt worden ist; unberührt davon ist die Kapitalherabsetzung zum Zwecke der Sanierung einer sanierungsbedürftigen Gesellschaft ohne Rückzahlung von Stammeinlagen.
+
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR12160172","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**(Anm.: aus BGBl. Nr. 320/1980, zu RGBl. Nr. 58/1906)**
+§ 2. (1) Beschließt eine Gesellschaft in Anwendung des Artikels III § 5 eine Erhöhung ihres Stammkapitals aus Gesellschaftsmitteln und wird der Beschluß bis längstens 31. Dezember 1986 zum Firmenbuch angemeldet, so löst der Erwerb der neuen Anteilsrechte durch die Gesellschafter keine Besteuerung vom Einkommen und Ertrag aus.
+(2) Der § 1 Abs. 2 und die §§ 2 bis 6 des Bundesgesetzes vom 6. Juli 1966, BGBl. Nr. 157, über steuerliche Maßnahmen bei der Kapitalerhöhung aus Gesellschaftsmitteln, sind entsprechend anzuwenden.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160173","since":"1983-01-01"} -->

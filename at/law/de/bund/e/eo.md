@@ -2403,6 +2403,12 @@ Die Zwangsverwaltung endet mit Ablauf der Zeit, auf welche das gepfändete Recht
 (2) Bedarf die Ausübung des Gewerbes oder der Betrieb eines anderen Unternehmens durch einen Stellvertreter nach den darüber bestehenden Vorschriften der Genehmigung der Verwaltungsbehörden und soll infolge der Bewilligung der Zwangsverwaltung die Geschäftsführung auf den Verwalter selbst übergehen, so ist der Beschluss des Executionsgerichtes, durch welchen der Verwalter ernannt wird, vor Zustellung an die Betheiligten der zuständigen Verwaltungsbehörde zur Genehmigung vorzulegen.
 (3) Gleiches gilt hinsichtlich des über die Verpachtung eines Gewerbes ergehenden Beschlusses, insoferne für die Verpachtung die Einholung der Genehmigung der Verwaltungsbehörde vorgeschrieben ist.
 
+## § 342
+<!-- {"label":"§ 342","id":"NOR12021292","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 342. (1) Ist der Verpflichtete im Firmenbuch eingetragen, so hat das Exekutionsgericht von Amts wegen zu veranlassen, daß die Bewilligung der Zwangsverwaltung und der Verwalter im Firmenbuch eingetragen werden.
+(2) Das Exekutionsgericht kann auch bei Verpflichteten, die nicht im Firmenbuch eingetragen sind, auf Antrag oder von Amts wegen die Bewilligung der Zwangsverwaltung und den Verwalter durch Anzeige in den öffentlichen Blättern oder auf andere ortsübliche Weise verlautbaren lassen.
+
 ## § 343
 <!-- {"label":"§ 343","id":"NOR12021293","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
