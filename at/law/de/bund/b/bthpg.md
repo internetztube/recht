@@ -260,12 +260,13 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12094456","since":"1958-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR12107155","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
 (2) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können vom Tage seiner Kundmachung an erlassen werden, treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
 (3) Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten die Bundestheaterpensionsverordnung, BGBl. Nr. 440/1922, in der Fassung der Verordnung BGBl. Nr. 84/1926, insoweit im § 19 Abs. 5 nichts anderes bestimmt ist, und die Verordnung der Bundesregierung über die Pensionsüberleitung bei den Bundestheaterbediensteten, BGBl. Nr. 130/1951, außer Kraft.
+(4) § 1 Abs. 4 und § 2a Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12094457","since":"1958-09-01"} -->
