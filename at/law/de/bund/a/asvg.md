@@ -6438,6 +6438,14 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 § 459c. Die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
 
+## § 459d
+<!-- {"label":"§ 459d","id":"NOR12094034","since":"1997-01-01"} -->
+
+**Mitwirkung der Abgabenbehörden des Bundes für Zwecke der Feststellung der Pflichtversicherung**
+§ 459d. (1) Die Abgabenbehörden des Bundes haben den Trägern der Sozialversicherung den Inhalt der Mitteilungen gemäß § 109a Abs. 5 des Einkommensteuergesetzes 1988 nach Maßgabe des Abs. 3 zu übermitteln.
+(2) Die übermittelten Daten dürfen nur zur Feststellung der Pflichtversicherung nach diesem Bundesgesetz verwendet werden.
+(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
 ## § 460
 <!-- {"label":"§ 460","id":"NOR12094035","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -6492,6 +6500,16 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Kurzfristig ist das einzelne Beschäftigungsverhältnis, wenn es höchstens zwei unmittelbar aufeinanderfolgende Arbeitstage dauert.
 (3) Arbeitstag im Sinne des Abs. 1 und 2 ist jeder Kalendertag, an dem der unständig beschäftigte Arbeiter in einem Beschäftigungsverhältnis mindestens vier Stunden tätig ist.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 13/1962)
+
+## § 464
+<!-- {"label":"§ 464","id":"NOR12094042","since":"1997-01-01"} -->
+
+**Meldungen.**
+§ 464. (1) Jeder gemäß § 462 Abs. 2 kurzfristig beschäftigte Arbeiter hat sich bei Beginn der Pflichtversicherung (§ 10) unverzüglich bei der für ihn örtlich zuständigen Gebietskrankenkasse (Meldestelle) anzumelden.
+(2) Die zuständige Gebietskrankenkasse (Meldestelle) hat dem so Beschäftigten auf dessen Meldung oder von Amts wegen einen Ausweis auszustellen.
+(3) Der Dienstgeber hat in den ihm vom kurzfristig beschäftigten Arbeiter vorzulegenden Ausweis das genaue Datum der Arbeitstage (§ 462 Abs. 3) bei jeder Lohnzahlung einzutragen. Legt der kurzfristig beschäftigte Arbeiter trotz Aufforderung des Dienstgebers keinen Ausweis vor, so hat der Dienstgeber dies der zuständigen Gebietskrankenkasse (Meldestelle) zu melden. Mit der Eintragung in den Ausweis beziehungsweise mit der Meldung im Sinne des zweiten Satzes hat der Dienstgeber die ihm obliegende Meldepflicht erfüllt. Verweigert der Dienstgeber die Eintragung in den Ausweis, so hat der kurzfristig beschäftigte Arbeiter dies der zuständigen Gebietskrankenkasse (Meldestelle) anzuzeigen. Arbeitstage kurzfristig beschäftigter Arbeiter, die in den Ausweis nicht eingetragen sind und von der zuständigen Gebietskrankenkasse nachträglich festgestellt werden, sind von dieser von Amts wegen in den Ausweis einzutragen.
+(4) Der kurzfristig beschäftigte Arbeiter ist verpflichtet, den Ausweis, wenn er mit Eintragungen ausgefüllt oder so beschädigt ist, daß weitere lesbare Eintragungen nicht mehr möglich sind, bei der zuständigen Gebietskrankenkasse (Meldestelle) zum Umtausch einzureichen. Er hat der zuständigen Gebietskrankenkasse oder deren Beauftragten auf Verlangen bei gleichzeitiger Vorlage des Ausweises Auskunft über alle Beschäftigungen zu geben, die in den Ausweis einzutragen sind. Der Verlust des Ausweises ist der zuständigen Gebietskrankenkasse (Meldestelle) unverzüglich anzuzeigen.
+(5) Auf Zuwiderhandlungen der kurzfristig beschäftigten Arbeiter und ihrer Dienstgeber gegen die Vorschriften der Abs. 1 bis 4 sind die für die Unterlassung der Meldungen geltenden Strafbestimmungen der §§ 111 bis 113 entsprechend anzuwenden.
 
 ## § 465
 <!-- {"label":"§ 465","id":"NOR12094043","since":"1974-01-01"} -->
@@ -7649,25 +7667,6 @@ nicht anzuwenden.
 **(Anm.: aus BGBl. Nr. 749/1988, zu BGBl. Nr. 189/1955)**
 (1) § 239 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist von Amts wegen weiterhin auf männliche Versicherte der Geburtsjahrgänge bis 1927 und auf weibliche Versicherte der Geburtsjahrgänge bis 1932 anzuwenden, wenn dies für den Versicherten (die Versicherte) günstiger ist; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (2) Auf Grund des § 502 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung der 44. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 609/1987, nachentrichtete Beiträge sind vom zuständigen Sozialversicherungsträger von Amts wegen rückzuerstatten, sofern der Versicherte als Pflichtbeitragszeiten geltende Zeiten gemäß § 502 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nachweist.
-
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160980","since":"1958-01-01"} -->
-
-**Artikel III**
-**Stützbeträge aus dem Ausgleichsfonds der Krankenversicherungsträger**
-**(Anm.: Zu ASVG, BGBl. Nr. 189/1955)**
-(1) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues und die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung erhalten aus der gesonderten Rücklage gemäß Abs. 3 für das Geschäftsjahr 1994 Stützbeträge im Ausmaß der Mittel dieser Rücklage zum 31. Dezember 1994.
-(2) Der jedem Träger der Krankenversicherung gemäß Abs. 1 gebührende Anteil an den Stützbeträgen richtet sich nach dem Verhältnis seiner Überweisungen gemäß § 447f des Allgemeinen Sozialversicherungsgesetzes an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zur Gesamtüberweisung aller im Abs. 1 bezeichneten Träger der Krankenversicherung in den Jahren 1991 bis 1994. Der Stützbetrag ist bis Ende Oktober 1994 auf der Basis der Überweisungen in den Jahren 1991 bis 1993 zu bevorschussen, die endgültige Abrechnung ist bis Ende Oktober 1995 vorzunehmen.
-(3) Von der Zuführung der Mittel an die Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes sind in den Geschäftsjahren 1992 bis 1994 jeweils drei Viertel einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
-
-## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160979","since":"1958-01-01"} -->
-
-**Artikel IV**
-**Jahresausgleichszahlung an Rechtsträger von Krankenanstalten**
-**(Anm.: Zu ASVG, BGBl. Nr. 189/1955)**
-(1) Wenn in einem Finanzjahr die Zahl der auf Rechnung eines Krankenversicherungsträgers geleisteten Pflegetage aller Krankenanstalten im Sinne des § 1 Abs. 1 des Bundesgesetzes über die Errichtung eines Krankenanstalten-Zusammenarbeitsfonds, BGBl. Nr. 700/1991, zuzüglich 40% der von allen Krankenversicherungsträgern für medizinische Hauskrankenpflege erbrachten Tage unter die Zahl der auf Rechnung eines Krankenversicherungsträgers geleisteten Pflegetage aller Krankenanstalten des Jahres 1990 sinkt, hat der Hauptverband den Rechtsträgern der Krankenanstalten, bei denen ein Sinken der Zahl der genannten Pflegetage eingetreten ist, eine Jahresausgleichszahlung zu leisten. Die Höhe der den Krankenanstalten in Summe zustehenden Jahresausgleichszahlung bemißt sich nach der Differenz zwischen den von allen Krankenanstalten tatsächlich verrechneten Pflegetagen zuzüglich 40% der von allen Krankenversicherungsträgern für medizinische Hauskrankenpflege erbrachten Tage und der Zahl der Pflegetage des Jahres 1990. Diese Jahresausgleichszahlung ist aber um die Aufwendungen der Krankenversicherungsträger für solche Pflegetage zu vermindern, die dadurch entstanden sind, daß in einer Krankenanstalt die Anzahl der Betten nach dem 31. Dezember 1984 erhöht wurde, obwohl diesbezüglich kein einstimmiger Beschluß in der Fondsversammlung des Krankenanstalten-Zusammenarbeitsfonds zustandegekommen ist. Die Jahresausgleichszahlung ist an den Krankenanstalten-Zusammenarbeitsfonds zu überweisen.
-(2) Die Aufteilung dieser Jahresausgleichszahlung hat auf die Rechtsträger der genannten Krankenanstalten im Verhältnis ihrer Pflegetageverminderung und entsprechend den für sie geltenden Pflegegebührenersätzen zu erfolgen. Die Abwicklung der Jahresausgleichszahlung hat durch die Geschäftsstelle des Krankenanstalten-Zusammenarbeitsfonds zu erfolgen, und zwar auch für das Jahr vor dem Außerkrafttreten der zwischen dem Bund und den Ländern geschlossenen Vereinbarung gemäß Art. 15a B-VG über die Krankenanstaltenfinanzierung für die Jahre 1991 bis einschließlich 1996. Der für die Jahresausgleichszahlung erforderliche Betrag ist von den dem Hauptverband angehörenden Krankenversicherungsträgern (§ 31 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) nach dem selben Schlüssel aufzubringen, der für die Verteilung in § 447f Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes festgesetzt ist.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161112","since":"1991-04-01"} -->
