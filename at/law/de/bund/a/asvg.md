@@ -2252,17 +2252,6 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Die gemäß Abs. 1 vorgeschriebenen Beitragszuschläge sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen. Die gemäß Abs. 2 vorgeschriebenen Beitragszuschläge fließen dem einhebenden Versicherungsträger zu.
 (5) § 83 und § 112 Abs. 3 gelten entsprechend.
 
-## § 114
-<!-- {"label":"§ 114","id":"NOR12093592","since":"1991-01-01"} -->
-
-**Verstöße gegen die Vorschriften über die Einbehaltung und Einzahlung der Beiträge eines Dienstnehmers durch den Dienstgeber**
-§ 114. (1) Ein Dienstgeber, der Beiträge eines Dienstnehmers zur Sozialversicherung einbehalten oder von ihm übernommen und dem berechtigten Versicherungsträger vorenthalten hat, ist vom Gericht mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen; neben der Freiheitsstrafe kann eine Geldstrafe bis zu 360 Tagessätzen verhängt werden.
-(2) Trifft die Pflicht zur Einzahlung der Beiträge eines Dienstnehmers zur Sozialversicherung eine juristische Person, eine Personengesellschaft des Handelsrechtes oder eine Erwerbsgesellschaft, so ist Abs. 1 auf alle natürlichen Personen anzuwenden, die dem zur Vertretung befugten Organ angehören. Dieses Organ ist berechtigt, die Verantwortung für die Einzahlung dieser Beiträge einzelnen oder mehreren Organmitgliedern aufzuerlegen; ist dies der Fall, findet Abs. 1 nur auf sie Anwendung.
-(3) Der nach Abs. 1 oder 2 Verantwortliche ist nicht zu bestrafen, wenn er bis zum Schluß der Verhandlung
-- 1. die ausstehenden Beiträge zur Gänze einzahlt oder
-- 2. sich dem berechtigten Sozialversicherungsträger gegenüber vertraglich zur Nachentrichtung der ausstehenden Beiträge binnen einer bestimmten Zeit verpflichtet.
-(4) Die Strafbarkeit lebt wieder auf, wenn der Zahlungsverpflichtete seine nach Abs. 3 Z. 2 eingegangene Verpflichtung nicht einhält.
-
 ## § 116
 <!-- {"label":"§ 116","id":"NOR40023569","since":"2002-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 

@@ -863,18 +863,18 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 (2) Zieht die Tat eine schwere Dauerfolge (§ 85) nach sich, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat die Tat den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von fünf bis zu zehn Jahren zu bestrafen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40023106","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 88","id":"NOR40059911","since":"2005-03-01","amended_by":"BGBl. I Nr. 152/2004"} -->
 
 **Fahrlässige Körperverletzung**
-§88. (1) Wer fahrlässig einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
+§ 88. (1) Wer fahrlässig einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 (2) Trifft den Täter kein schweres Verschulden und ist entweder
-- 1. die verletzte Person mit dem Täter in auf- oder absteigender Linie verwandt oder verschwägert oder sein Ehegatte, sein Bruder oder seine Schwester oder nach §72 Abs.2 wie ein Angehöriger des Täters zu behandeln,
-- 2. der Täter ein Arzt, die Körperverletzung oder Gesundheitsschädigung in Ausübung der Heilkunde zugefügt worden und aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit von mehr als vierzehntägiger Dauer erfolgt,
+- 1. die verletzte Person mit dem Täter in auf- oder absteigender Linie verwandt oder verschwägert oder sein Ehegatte, sein Bruder oder seine Schwester oder nach § 72 Abs. 2 wie ein Angehöriger des Täters zu behandeln,
+- 2. der Täter ein Angehöriger eines gesetzlich geregelten Gesundheitsberufes, die Körperverletzung oder Gesundheitsschädigung in Ausübung seines Berufes zugefügt worden und aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit von mehr als vierzehntägiger Dauer erfolgt,
 - 3. der Täter eine im Krankenpflegefachdienst, in medizinisch-technischen Diensten oder im Sanitätshilfsdienst tätige Person, die Körperverletzung oder Gesundheitsschädigung in Ausübung eines dieser Berufe zugefügt worden und aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit von mehr als vierzehntägiger Dauer erfolgt oder
 - 4. aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit einer anderen Person von mehr als dreitägiger Dauer erfolgt,
-so ist der Täter nach Abs.1 nicht zu bestrafen.
-(3) In den im §81 Abs.1 Z1 bis 3 bezeichneten Fällen ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(4) Hat die Tat eine schwere Körperverletzung (§84 Abs.1) zur Folge, so ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, in den im §81 Abs. 1 Z1 bis 3 bezeichneten Fällen aber mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+so ist der Täter nach Abs. 1 nicht zu bestrafen.
+(3) In den im § 81 Abs. 1 Z 1 bis 3 bezeichneten Fällen ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(4) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, in den im § 81 Abs. 1 Z 1 bis 3 bezeichneten Fällen aber mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40023107","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
@@ -1168,10 +1168,10 @@ Mißbrauch von Tonaufnahme- oder Abhörgeräten
 (3) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12029664","since":"1975-01-01"} -->
+<!-- {"label":"§ 121","id":"NOR40059912","since":"2005-03-01","amended_by":"BGBl. I Nr. 152/2004"} -->
 
 **Verletzung von Berufsgeheimnissen**
-§ 121. (1) Wer ein Geheimnis offenbart oder verwertet, das den Gesundheitszustand einer Person betrifft und das ihm bei berufsmäßiger Ausübung der Heilkunde, der Krankenpflege, der Geburtshilfe, der Arzneimittelkunde oder Vornahme medizinisch-technischer Untersuchungen oder bei berufsmäßiger Beschäftigung mit Aufgaben der Verwaltung einer Krankenanstalt oder mit Aufgaben der Kranken-, der Unfall-, der Lebens- oder der Sozialversicherung ausschließlich kraft seines Berufes anvertraut worden oder zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine Tätigkeit in Anspruch genommen hat oder für die sie in Anspruch genommen worden ist, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 121. (1) Wer ein Geheimnis offenbart oder verwertet, das den Gesundheitszustand einer Person betrifft und das ihm bei berufsmäßiger Ausübung eines gesetzlich geregelten Gesundheitsberufes oder bei berufsmäßiger Beschäftigung mit Aufgaben der Verwaltung einer Krankenanstalt oder mit Aufgaben der Kranken-, der Unfall-, der Lebens- oder der Sozialversicherung ausschließlich kraft seines Berufes anvertraut worden oder zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine Tätigkeit in Anspruch genommen hat oder für die sie in Anspruch genommen worden ist, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wer die Tat begeht, um sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (3) Ebenso ist ein von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger zu bestrafen, der ein Geheimnis offenbart oder verwertet, das ihm ausschließlich kraft seiner Sachverständigentätigkeit anvertraut worden oder zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine Tätigkeit in Anspruch genommen hat oder für die sie in Anspruch genommen worden ist.
 (4) Den Personen, die eine der in den Abs. 1 und 3 bezeichneten Tätigkeiten ausüben, stehen ihre Hilfskräfte, auch wenn sie nicht berufsmäßig tätig sind, sowie die Personen gleich, die an der Tätigkeit zu Ausbildungszwecken teilnehmen.
@@ -1483,6 +1483,37 @@ Förderungsmißbrauch
 (4) Wer die Tat in bezug auf einen 50 000 Euro übersteigenden Betrag begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (5) Eine Förderung ist eine Zuwendung, die zur Verfolgung öffentlicher Interessen aus öffentlichen Haushalten gewährt wird und für die keine angemessene geldwerte Gegenleistung erbracht wird; ausgenommen sind Zuwendungen mit Sozialleistungscharakter und Zuschüsse nach § 12 des Finanz-Verfassungsgesetzes 1948. Öffentliche Haushalte sind die Haushalte der Gebietskörperschaften, anderer Personen des öffentlichen Rechts, mit Ausnahme der Kirchen und Religionsgesellschaften, sowie der Gesamthaushaltsplan der Europäischen Gemeinschaften und die Haushalte, die von den Europäischen Gemeinschaften oder in deren Auftrag verwaltet werden.
 
+## § 153c
+<!-- {"label":"§ 153c","id":"NOR40059913","since":"2005-03-01","amended_by":"BGBl. I Nr. 152/2004"} -->
+
+**Vorenthalten von Dienstnehmerbeiträgen zur Sozialversicherung**
+§ 153c. (1) Wer als Dienstgeber Beiträge eines Dienstnehmers zur Sozialversicherung dem berechtigten Versicherungsträger vorenthält, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Trifft die Pflicht zur Einzahlung der Beiträge eines Dienstnehmers zur Sozialversicherung eine juristische Person oder eine Personengemeinschaft ohne Rechtspersönlichkeit, so ist Abs. 1 auf alle natürlichen Personen anzuwenden, die dem zur Vertretung befugten Organ angehören. Dieses Organ ist berechtigt, die Verantwortung für die Einzahlung dieser Beiträge einzelnen oder mehreren Organmitgliedern aufzuerlegen; ist dies der Fall, findet Abs. 1 nur auf sie Anwendung.
+(3) Der Täter ist nicht zu bestrafen, wenn er bis zum Schluss der Verhandlung
+- 1. die ausstehenden Beiträge zur Gänze einzahlt oder
+- 2. sich dem berechtigten Sozialversicherungsträger gegenüber vertraglich zur Nachentrichtung der ausstehenden Beiträge binnen einer bestimmten Zeit verpflichtet.
+(4) Die Strafbarkeit lebt wieder auf, wenn der Täter seine nach Abs. 3 Z 2 eingegangene Verpflichtung nicht einhält.
+
+## § 153d
+<!-- {"label":"§ 153d","id":"NOR40059914","since":"2005-03-01","amended_by":"BGBl. I Nr. 152/2004"} -->
+
+Betrügerisches Vorenthalten von Sozialversicherungsbeiträgen und
+Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz
+§ 153d. (1) Wer als Dienstgeber Beiträge zur Sozialversicherung dem berechtigten Versicherungsträger oder Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz der Bauarbeiter-Urlaubs- und Abfertigungskasse betrügerisch vorenthält, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Betrügerisch handelt, wer schon die Anmeldung zur Sozialversicherung oder die Meldung bei der Bauarbeiter-Urlaubs- und Abfertigungskasse mit dem Vorsatz vorgenommen hat, keine ausreichenden Beiträge oder Zuschläge zu leisten.
+(2) Wer Beiträge oder Zuschläge in einem 50 000 Euro übersteigenden Ausmaß vorenthält, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Nach Abs. 1 und 2 ist gleich einem Dienstgeber zu bestrafen, wer die Tat als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, oder zwar ohne Einverständnis mit dem Dienstgeber, aber als dessen leitender Angestellter (§ 309) begeht.
+
+## § 153e
+<!-- {"label":"§ 153e","id":"NOR40059915","since":"2005-03-01","amended_by":"BGBl. I Nr. 152/2004"} -->
+
+Organisierte Schwarzarbeit
+§ 153e. (1) Wer gewerbsmäßig
+- 1. Personen zur selbstständigen oder unselbstständigen Erwerbstätigkeit ohne die erforderliche Anmeldung zur Sozialversicherung oder ohne die erforderliche Gewerbeberechtigung anwirbt, vermittelt oder überlässt,
+- 2. eine größere Zahl illegal erwerbstätiger Personen (Z 1) beschäftigt oder mit der selbstständigen Durchführung von Arbeiten beauftragt oder
+- 3. in einer Verbindung einer größeren Zahl illegal erwerbstätiger Personen (Z 1) führend tätig ist,
+ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Nach Abs. 1 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 309 StGB) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht.
+
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12029700","since":"1975-01-01"} -->
 
@@ -1604,10 +1635,10 @@ Geldwäscherei
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40033819","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 167","id":"NOR40059916","since":"2005-03-01","amended_by":"BGBl. I Nr. 152/2004"} -->
 
-Tätige Reue
-§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Störung der Funktionsfähigkeit eines Computersystems, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, grob fahrlässiger Beeinträchtigung von Gläubigerinteressen, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
+**Tätige Reue**
+§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Störung der Funktionsfähigkeit eines Computersystems, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, grob fahrlässiger Beeinträchtigung von Gläubigerinteressen, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
 (2) Dem Täter kommt tätige Reue zustatten, wenn er, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, wenngleich auf Andringen des Verletzten, so doch ohne hiezu gezwungen zu sein,
 - 1. den ganzen aus seiner Tat entstandenen Schaden gutmacht oder
 - 2. sich vertraglich verpflichtet, dem Verletzten binnen einer bestimmten Zeit solche Schadensgutmachung zu leisten. In letzterem Fall lebt die Strafbarkeit wieder auf, wenn der Täter seine Verpflichtung nicht einhält.
@@ -3081,13 +3112,14 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40009840","since":"2000-08-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40059917","since":"2005-03-01"} -->
 
-**Artikel III**
-**Inkrafttreten und Schlussbestimmungen**
-**(Anm.: aus BGBl. I Nr. 58/2000, zu den §§ 159 und 167, BGBl. Nr. 60/1974)**
-(1) Dieses Bundesgesetz tritt mit 1. August 2000 in Kraft.
-(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+Artikel III
+Ermittlungsbefugnisse der Finanzstrafbehörden, Zollämter und ihrer
+Organe zur Verfolgung des Sozialbetruges
+(Anm.: Zu den §§ 88, 121, 153c bis 153e und 167, BGBl. Nr. 60/1974)
+(1) Die Gerichte und die Staatsanwaltschaften können bei der Verfolgung strafbarer Handlungen nach den §§ 153c bis 153e StGB die Hilfe der Finanzstrafbehörden, der Zollämter und ihrer Organe in Anspruch nehmen. Der Hilfe der Sicherheitsbehörden und ihrer Organe dürfen sich die Gerichte und Staatsanwaltschaften nur bedienen, wenn die Finanzstrafbehörden, die Zollämter oder ihre Organe nicht rechtzeitig zu erreichen sind; sie können sich aber der Sicherheitsbehörden und ihrer Organe stets bedienen, wenn der aufzuklärende Sozialbetrug zugleich auch den Tatbestand einer anderen gerichtlich strafbaren Handlung erfüllt, die kein Finanzvergehen ist.
+(2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung haben eine Tätigkeit zur Aufklärung der in Abs. 1 erwähnten strafbaren Handlungen nur so weit zu entfalten, als das Gericht oder die Staatsanwaltschaft darum ersucht oder soweit im Rahmen einer Prüfung gemäß §§ 86, 89 EStG auf Grund bestimmter Tatsachen anzunehmen ist, der Verdächtige habe eine solche strafbare Handlung begangen. In diesem Umfang gelten die Bestimmungen des § 197 Abs. 3 bis 5 FinStrG sinngemäß.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40017156","since":"2001-03-07"} -->
