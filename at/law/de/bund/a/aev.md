@@ -85,11 +85,11 @@ Eingaben
 - 4. das Gericht, die Geschäftszahl der Eingabe, die Bezeichnung der Rechtssache und, soweit eine solche vorhanden ist, die Bemessungsgrundlage für die Gerichtsgebühren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12034870","since":"1989-12-16"} -->
+<!-- {"label":"§ 13","id":"NOR12040710","since":"1999-08-11","amended_by":"BGBl. II Nr. 266/1999"} -->
 
-Einbringung von Gebühren
+**Einbringung von Gebühren**
 § 13. (1) Wenn die Gerichtsgebühren nicht oder nicht vollständig abgebucht und eingezogen werden konnten, hat die Österreichische Postsparkasse hievon die Buchhaltung des Oberlandesgerichts Wien unter Rückbelastung des Justizkontos (§ 1) zu verständigen; die Buchhaltung des Oberlandesgerichts Wien hat dies dem Gericht mitzuteilen, bei dem die Gebührenpflicht begründet wurde.
-(2) Der Kostenbeamte des Gerichtes hat unter Bedachtnahme auf § 31 GGG einen Zahlungsauftrag zu erlassen, wenn die Gerichtsgebühren durch Abbuchung und Einziehung nicht oder nicht vollständig entrichtet worden sind.
+(2) Liegt die Ursache der unterbliebenen oder unvollständigen Gebührenentrichtung durch Abbuchung und Einziehung im Bereich des Gerichts, etwa in einem Versehen des Kostenbeamten, so hat dieser nochmals einen Gebühreneinzug zu veranlassen. In den übrigen Fällen unterbliebener oder unvollständiger Gebührenentrichtung hat der Kostenbeamte des Gerichts unter Bedachtnahme auf § 31 GGG einen Zahlungsauftrag zu erlassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12034871","since":"1989-12-16"} -->
