@@ -429,6 +429,18 @@ Aufnahme der Pfleglinge.
 § 23. (1) Unbedingt notwendige erste ärztliche Hilfe darf in öffentlichen Krankenanstalten niemandem verweigert werden.
 (2) Kann ein Säugling nur gemeinsam mit der nicht anstaltsbedürftigen Mutter oder einer anderen Begleitperson oder eine anstaltsbedürftige Mutter nur gemeinsam mit ihrem Säugling aufgenommen werden, so sind Mutter (Begleitperson) und Säugling gemeinsam in Krankenanstaltspflege zu nehmen. Durch die Landesgesetzgebung ist unter Berücksichtigung der in der jeweiligen Krankenanstalt gegebenen räumlichen Verhältnisse die Zulässigkeit der Aufnahme sonstiger nicht anstaltsbedürftiger Begleitpersonen vorzusehen.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR12130375","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+
+Entlassung von Pfleglingen.
+§ 24. (1) Pfleglinge, die auf Grund des durch anstaltsärztliche Untersuchung festgestellten Behandlungserfolges der Anstaltspflege nicht mehr bedürfen, sind aus der Anstaltspflege zu entlassen. Anstaltsbedürftige Pfleglinge sind zu entlassen, wenn ihre Überstellung in eine andere Krankenanstalt notwendig wird und sichergestellt ist. Die von der Anstaltsleitung bestimmten Anstaltsärzte haben vor jeder Entlassung durch Untersuchung festzustellen, ob der Pflegling geheilt, gebessert oder ungeheilt entlassen wird.
+(2) Bei der Entlassung eines Pfleglings ist neben dem Entlassungsschein unverzüglich ein Arztbrief anzufertigen, der die für eine allfällige weitere medizinische Betreuung maßgebenden Angaben und Empfehlungen sowie allfällige Anordnungen für die Angehörigen der Gesundheits- und Krankenpflegeberufe im mitverantwortlichen Tätigkeitsbereich zu enthalten hat. Dieser Arztbrief ist nach Entscheidung des Pfleglings
+- 1. diesem, oder
+- 2. dem einweisenden oder weiterbehandelnden Arzt und
+- 3. bei Bedarf der für die weitere Pflege und Betreuung in Aussicht genommenen Einrichtung oder dem entsprechenden Angehörigen der Gesundheits- und Krankenpflegeberufe zu übermitteln. Bei Bedarf sind dem Arztbrief auch Angaben zu Maßnahmen im eigenverantwortlichen Tätigkeitsbereich anzufügen.
+(3) Kann der Pflegling nicht sich selbst überlassen werden, so ist der Träger der öffentlichen Fürsorge vor der Entlassung rechtzeitig zu verständigen.
+(4) Wünschen der Pflegling, seine Angehörigen oder sein gesetzlicher Vertreter die vorzeitige Entlassung, so hat der behandelnde Arzt auf allfällige für die Gesundheit nachteilige Folgen aufmerksam zu machen und darüber eine Niederschrift aufzunehmen. Eine vorzeitige Entlassung ist nicht zulässig, wenn der Pflegling auf Grund besonderer Vorschriften von einer Behörde in Krankenanstaltspflege eingewiesen worden ist.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12130376","since":"1957-01-08"} -->
 
@@ -978,13 +990,15 @@ Die Länder haben die Ausführungsbestimmungen zu Art. I des Bundesgesetzes BGBl
 (3) Die Vollziehung des Art. II Z 43 (§ 46) obliegt dem Bundesminister für Wissenschaft und Forschung, des Art. II Z 44 (§ 50) dem Bundesminister für Justiz und des Art. II Z 45 und 46 (§ 60 und § 62d) dem Bundesminister für Gesundheit, Sport und Konsumentenschutz.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40011646","since":"1995-07-22"} -->
+<!-- {"label":"Art. 4","id":"NOR40011640","since":"1998-07-01"} -->
 
 **Artikel IV**
-**(aus BGBl. Nr. 474/1995, zu § 28a, BGBl. Nr. 1/1957)**
-(1) Die Länder haben die Ausführungsgesetze zu Art. I Z 1 bis 3 sowie zu Art. II innerhalb von sechs Monaten vom Tag der Kundmachung dieses Bundesgesetzes zu erlassen. Die Ausführungsbestimmungen zu Art. 1 Z 1 bis 3 sind mit 1. Jänner 1991 in Kraft zu setzen. Die Ausführungsbestimmungen zu Art. II sind mit dem Zeitpunkt des Außerkrafttretens der im Art. III Abs. 2 genannten Vereinbarung in Kraft zu setzen.
-(2) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich Art. 1 Z 1 bis 3 und Art. II der Bundesminister für Gesundheit und Konsumentenschutz betraut.
-(3) Die Vollziehung des Art. 1 Z 4 und 5 obliegt dem Bundesminister für Gesundheit und Konsumentenschutz.
+**Inkrafttreten und Vollziehung**
+**(aus BGBl. I Nr. 95/1998, zu § 24, BGBl. Nr. 1/1957)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 1998 in Kraft.
+(2) Die Länder haben die Ausführungsgesetze zu Art. III innerhalb von einem Jahr zu erlassen.
+(3) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich des Art. III steht dem Bundesminister für Arbeit, Gesundheit und Soziales zu.
+(4) Mit der Vollziehung der Artikel I und II ist der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40011630","since":"1996-12-31"} -->
