@@ -18,6 +18,14 @@ language_status: "official"
 **Artikel I**
 (Anm.: Änderung des Bundesministeriengesetzes, BGBl. Nr. 389/1973.)
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161769","since":"1984-07-19"} -->
+
+Artikel II
+(Anm.: Zu Art. II § 13, BGBl. Nr. 591/1982)
+- 1. Art. I Z 1 tritt mit 1. November 1982 in Kraft. Art. I Z 2 ist auf steuerbare Umsätze im Sinne des § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972 anzuwenden, die nach dem 31. Dezember 1983 ausgeführt werden.
+- 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR12149193","since":"1982-11-01"} -->
 
@@ -52,6 +60,11 @@ Schnellstraßen-Finanzierungs-Aktiengesellschaft
 
 § 12. (Anm.: Art. II) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und Vermögen, von der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital sowie von der Umsatzsteuer befreit, wenn sich ihre Tätigkeit auf die Durchführung der ihr gesetzlich zugewiesenen Aufgaben beschränkt.
 (2) Eine kumulative Schuldübernahme (Schuldbeitritt) im Sinne des § 3 Abs. 1 ist von Gebühren gem. § 33 TP 7 Gebührengesetz 1957, BGBl. Nr. 267/1957, befreit.
+
+## Art. 2 § 13
+<!-- {"label":"Art. 2 § 13","id":"NOR12149205","since":"1984-07-19"} -->
+
+§ 13. (Anm.: Art. II) Die Umsätze, welche die im § 2 Abs. 3 angeführten Gesellschaften im Rahmen der ihnen gesetzlich zugewiesenen Aufgaben bewirken, sind insoweit von der Umsatzsteuer befreit, als sie mit der Errichtung, Verwaltung und Erhaltung von Bundesstraßen in Zusammenhang stehen, für deren Benützung kein Entgelt (Maut) zu entrichten ist.
 
 ## Art. 3 § 1
 <!-- {"label":"Art. 3 § 1","id":"NOR12149206","since":"1982-11-01"} -->
