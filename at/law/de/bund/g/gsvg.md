@@ -1506,7 +1506,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 111. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12098594","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 112","id":"NOR40011958","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Leistungen**
 § 112. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
@@ -1514,8 +1514,8 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
   - a) die Alterspension (§ 130),
   - b) die vorzeitige Alterspension bei langer Versicherungsdauer (§ 131),
   - c) die vorzeitige Alterspension bei Arbeitslosigkeit (§ 131a),
-  - d) die Gleitpension (§ 131b),
-  - e) die vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 131c);
+  - d) die Gleitpension (§ 131b);
+(Anm.: lit. e aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§ 132);
 - 3. aus dem Versicherungsfall des Todes
   - a) die Hinterbliebenenpensionen (§ 135),
@@ -1697,7 +1697,7 @@ leistungsunwirksamer Ersatzmonat.
 (2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 139) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12116045","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 120","id":"NOR40011959","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Wartezeit**
 § 120. (1) Der Anspruch auf jede der im § 112 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 119 erfüllt ist.
@@ -1711,7 +1711,7 @@ leistungsunwirksamer Ersatzmonat.
   - b) wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, erhöht sich die Wartezeit nach lit. a je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils einen Monat bis zum Höchstausmaß von 180 Monaten;
 - 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
   - a) für die Alterspension 180 Monate;
-  - b) für die vorzeitige Alterspension wegen Erwerbsunfähigkeit 180 Beitragsmonate der Pflichtversicherung;
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 43/2000)
   - c) für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension 240 Monate;
   - d) für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a ASVG beruhen, erworben sind.
 (4) Die gemäß Abs. 3 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
@@ -1723,7 +1723,7 @@ leistungsunwirksamer Ersatzmonat.
 - 1. für die Alterspension und für Leistungen aus einem Versicherungsfall der Erwerbsunfähigkeit und des Todes, wenn bis zum Stichtag
   - a) mindestens 180 Beitragsmonate oder
   - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
-- 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension und die vorzeitige Alterspension wegen Erwerbsunfähigkeit, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind.
+- 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12098608","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -1865,14 +1865,14 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 - 3. Bei Anwendung der Bestimmungen des § 143 sind die Alterspensionen gemäß § 253 Abs. 2 ASVG bzw. § 121 Abs. 2 BSVG der Alterspension gemäß § 130 Abs. 2 gleichzuhalten.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12113580","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 130","id":"NOR40011960","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **2. Unterabschnitt:**
 **Besondere Bestimmungen**
 **Alterspension**
 § 130. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 120) erfüllt ist.
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 139 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 150 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 143 ergebenden Höhe.
-(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 131a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 131), eine Gleitpension (§ 131b) oder eine vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 131c) besteht.
+(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 131a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 131) oder eine Gleitpension (§ 131b) besteht.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12116053","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -1956,21 +1956,8 @@ Anm. 4: für 1999: 24 360 S)
 (9) Bei einem Verzicht auf die Gleitpension gemäß Abs. 7 oder Abs. 8 oder bei Erreichung des Regelpensionsalters ist die gemäß § 139 ermittelte Pension nach § 143 zu erhöhen. Sie gebührt ab dem folgenden Monatsersten als (vorzeitige) Alterspension.
 (10) Ein Antrag auf Gleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
-## § 131c
-<!-- {"label":"§ 131c","id":"NOR12116058","since":"1998-01-01"} -->
-
-**Vorzeitige Alterspension wegen Erwerbsunfähigkeit**
-§ 131c. (1) Anspruch auf vorzeitige Alterspension wegen Erwerbsunfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
-- 1. die Wartezeit erfüllt hat (§ 120),
-- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist und
-- 3. infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, die er (sie) zuletzt durch mindestens 60 Kalendermonate ausgeübt hat, sofern dieser regelwidrige körperliche oder geistige Zustand bereits seit mindestens 20 Wochen andauert.
-Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 131 Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Als Zeiten einer Erwerbstätigkeit gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
-(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
-(4) Ein Antrag auf vorzeitige Alterspension wegen Erwerbsunfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
-
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12113585","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 132","id":"NOR40022485","since":"2000-07-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Erwerbsunfähigkeitspension**
 § 132. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -1987,7 +1974,7 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 113 Abs. 1 
 (4) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 157 Abs. 3 angestrebte Ziel erreicht, fällt die Erwerbsunfähigkeitspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und die jeweils geltende Höchstbeitragsgrundlage (§ 48) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Versicherungsträger erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12098626","since":"1996-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 133","id":"NOR40011962","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -1995,8 +1982,9 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 113 Abs. 1 
 - a) der (die) das 50. Lebensjahr vollendet hat, und
 - b) dessen (deren) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war,
 wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einer selbständigen Erwerbstätigkeit nachzugehen, die eine ähnliche Ausbildung sowie gleichwertige Kenntnisse und Fähigkeiten wie die Erwerbstätigkeit erfordert, die der (die) Versicherte zuletzt durch mindestens 60 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
-(3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 157 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig im Sinne des Abs. 2, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Abs. 2 letzter Satz gilt entsprechend.
-(4) Abweichend von Abs. 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
+(3) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 57. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen.
+(4) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 157 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig im Sinne des Abs. 2, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Abs. 2 letzter Satz gilt entsprechend.
+(5) Abweichend von Abs. 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
 
 ## § 133a
 <!-- {"label":"§ 133a","id":"NOR12098627","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
@@ -2087,11 +2075,11 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 142. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 116a oder § 116b handelt.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR12117788","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 143","id":"NOR40011963","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 143. (1) Wird in den Fällen des § 130 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist. Das gleiche gilt in den Fällen des § 131b Abs. 9.
-(2) In den Fällen der §§ 131, 131a und 131c, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(2) In den Fällen der §§ 131 und 131a, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
 (3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
 - 1. für je zwölf Kalendermonate des Bezuges der Teilpension
   - a) bei einer Teilpension von mehr als 60% mit dem Faktor 1,01,
@@ -2798,7 +2786,7 @@ Die Besorgung aller übrigen den Landesstellen gemäß Abs. 5 zustehenden Aufgab
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12098696","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 198","id":"NOR40015874","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 198. (1) Die Versicherungsvertreter sind von den sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten nach ihrer fachlichen Eignung in die Verwaltungskörper des Versicherungsträgers zu entsenden. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter vom Bundesminister für Arbeit und Soziales zu entsenden. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
@@ -2947,7 +2935,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12098711","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 213","id":"NOR40011965","since":"2000-07-01"} -->
 
 **ABSCHNITT IIIa**
 **Beirat**
@@ -2958,7 +2946,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR12098712","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 214","id":"NOR40011966","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Mitglieder des Beirates**
 § 214. (1) Der beim Versicherungsträger errichtete Beirat besteht aus Vertretern von
@@ -2967,10 +2955,9 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 3. Beziehern einer Leistung nach dem Bundespflegegeldgesetz oder nach einer gleichartigen landesgesetzlichen Vorschrift, sofern sie die Voraussetzungen bezüglich der Altersgrenze für eine Leistung aus einem der Versicherungsfälle des Alters nicht erfüllen.
 (2) Die Beiratsmitglieder müssen im Zeitpunkt ihrer Bestellung das 19. Lebensjahr vollendet und ihren Wohnsitz oder Betriebssitz im Gebiet der Republik Österreich haben. Überdies müssen sie zu diesem Zeitpunkt dem Versicherungsträger als Leistungsberechtigte oder Pflichtversicherte angehören. Beiratsmitglieder können auch Vorstandsmitglieder oder Bedienstete von gemäß § 214b Abs. 2 vorschlagsberechtigten Vereinen und deren Verbänden sein.
 (3) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes sind von der Bestellung als Beiratsmitglied ausgeschlossen.
-(4) § 197 Abs. 5 Z 1 ist mit der Maßgabe anzuwenden, daß Reise- und Aufenthaltskosten
-- 1. höchstens viermal im Kalenderjahr, beschränkt auf die Teilnahme an Sitzungen des Beirates gemäß § 213 Abs. 2,
-- 2. für die Teilnahme an Sitzungen der Generalversammlung und des Vorstandes (§ 225 Abs. 1 Z 5)
-gebühren.
+(4) § 197 Abs. 5 Z 1 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten besteht
+- 1. für die Teilnahme an Sitzungen des Beirates nach § 213 Abs. 2 höchstens viermal im Kalenderjahr,
+- 2. für die Teilnahme an Sitzungen der Generalversammlung, des Vorstandes und seiner Ausschüsse sowie der Landesstellenausschüsse.
 
 ## § 214a
 <!-- {"label":"§ 214a","id":"NOR12098713","since":"1994-01-01"} -->
@@ -2982,7 +2969,7 @@ gebühren.
 (2) § 201 erster und zweiter Satz ist anzuwenden.
 
 ## § 214b
-<!-- {"label":"§ 214b","id":"NOR12098714","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 214b","id":"NOR40011967","since":"2000-07-01"} -->
 
 **Bestellung der Beiratsmitglieder**
 § 214b. (1) Die Mitglieder des beim Versicherungsträger errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung des Versicherungsträgers für die Amtsdauer der Verwaltungskörper (§ 202) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
@@ -3013,7 +3000,7 @@ gebühren.
 - 3. einem Sechstel aus Vertretern der im § 214 Abs. 1 Z 3 bezeichneten Gruppe.
 
 ## § 214e
-<!-- {"label":"§ 214e","id":"NOR12098717","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 214e","id":"NOR40011968","since":"2000-07-01"} -->
 
 **Vorsitz im Beirat, Sitzungen**
 § 214e. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 214 Abs. 1 Z 1 und Z 3 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
@@ -3113,7 +3100,7 @@ gebühren.
 § 224. Die Kosten der vom Bundesminister für Arbeit und Soziales als Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat der Versicherungsträger durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für Arbeit und Soziales nach Anhörung des Versicherungsträgers zu bestimmen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12098729","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 225","id":"NOR40011969","since":"2000-07-01"} -->
 
 **ABSCHNITT VI**
 **Satzung, Krankenordnung und Geschäftsordnungen**
@@ -3601,7 +3588,7 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 § 265. § 131a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 tritt am 1. April 1996 in Kraft.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR40003681","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 266","id":"NOR40022494","since":"2000-07-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Schlußbestimmung zu Art. 35 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
 § 266. (1) Es treten in Kraft:
