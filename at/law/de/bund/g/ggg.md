@@ -49,9 +49,10 @@ Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbst
 - 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von
 Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
 - 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 und 6 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
-- 7. hinsichtlich der in Tarifpost 14 Z 3, 4 und 5 angeführten
-Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
+- 7. hinsichtlich der in Tarifpost 14 Z 3 bis 5 und 8 bis 10
+angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
 - 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
+- 7b. hinsichtlich der in Tarifpost 14 Z 3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
 - 8. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Grundbuchs-, Firmenbuch- und Schiffsregisterauszügen mit deren Bestellung (Veranlassung);
 - 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren
 Beginn.
@@ -67,9 +68,9 @@ Beginn.
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR40047071","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-II. Art der Gebührenentrichtung
+**II. Art der Gebührenentrichtung**
 § 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis e und h, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten, durch Einzahlung auf das Postscheck-(Sonder)Konto des Gerichts, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung bei diesem Gericht entrichtet werden. Wird zur Abfrage aus einer Datenbank eine Übermittlungsstelle in Anspruch genommen, so hat die Verordnung, die die Gebühren bestimmt, auch Art und Zeitpunkt der Entrichtung zu bestimmen; in diesem Fall sind die Gebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
-(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 70 Euro übersteigen. In diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen; auf dem Beleg ist der Vermerk "Gerichtsgebühren" anzubringen und sind die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich.
+(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 70 Euro übersteigen. In diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen; auf dem Beleg ist der Vermerk „Gerichtsgebühren“ anzubringen und sind die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich.
 (3) Als Beleg dient
 - a) der von einem Postamt oder einem Kreditinstitut bestätigte Zahlungsbeleg in Urschrift oder Ablichtung oder
 - b) eine Gleichschrift des spätestens zugleich mit dem Schriftsatz abzusendenden Überweisungsauftrages, wenn darauf der Parteienvertreter oder die öffentlich-rechtliche Körperschaft mit Datum und Unterschrift bestätigt, daß der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
@@ -77,6 +78,7 @@ II. Art der Gebührenentrichtung
 (5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
 (5a) In den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) ist die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt zu entrichten; wurde aber die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet, so ist der Fehlbetrag und der im § 31 Abs. 5 angeführte Mehrbetrag abweichend von dieser Regelung nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
 (6) Die festen Gebühren, die in den Tarifposten 9 lit. d (Abschriftgebühr), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 2 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Bareinzahlung bei Gericht oder durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten zu entrichten; bei Erteilung der Abbuchungsermächtigung können sie auch durch Abbuchung und Einziehung entrichtet werden.
+(6a) Die Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG ist nach Maßgabe dieser Gesetzesbestimmung durch Abbuchung und Einziehung zu entrichten.
 (7) Ist bereits ein Zahlungsauftrag erlassen worden, so können die Gebühren durch Einzahlung oder durch Überweisung auf das Postscheckkonto des Gerichtes oder der Einbringungsstelle entrichtet werden.
 
 ## Art. 1 § 6
@@ -92,9 +94,8 @@ II. Art der Gebührenentrichtung
 <!-- {"label":"Art. 1 § 6a","id":"NOR40047072","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
 Elektronische Einsicht
-§ 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung bei einer Einsicht in die Register, Vormerkungen und Verzeichnisse ist - sofern in den besonderen Bestimmungen sowie in dem diesem Bundesgesetz angeschlossenen Tarif (samt Anmerkungen) nichts anderes vorgesehen ist - eine Gerichtsgebühr von 0,04 Cent je dem Einsichtnehmenden übermittelten Zeichen zu entrichten. Wird zu dieser Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist der Bundesminister für Justiz ermächtigt, unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand Art und Zeitpunkt der Entrichtung der Gerichtsgebühr durch Verordnung zu bestimmen; in diesem Fall sind die Gerichtsgebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
-(2) § 31a ist auf den in Abs. 1 angeführten Gebührenbetrag mit der Maßgabe anzuwenden, dass der aus dem Verhältnis der Indexzahlen berechnete Betrag auf den nächsthöheren Hundertstelcent aufzurunden ist.
-(3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
+§ 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung ist bei einer Einsicht in Geschäftsbehelfe des Exekutionsverfahrens (§ 73a der Exekutionsordnung) eine Justizverwaltungsgebühr von 0,04 Cent je dem Einsichtnehmenden übermitteltem Zeichen und bei einer Einsicht in die Geschäftsregister der Verfahrensautomation Justiz eine Justizverwaltungsgebühr von einem Euro je abgefragtem Geschäftsfall zu entrichten. Wird zur Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist die Justizverwaltungsgebühr dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
+(2) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12039226","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
@@ -188,9 +189,9 @@ Besondere Bestimmungen
 Bewertung einzelner Streitigkeiten
 § 16. (1) Die Bemessungsgrundlage beträgt:
 - 1. 630 Euro bei
-  - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie arbeitsrechtliche Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag verlangt wird;
+  - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie arbeitsrechtliche Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag - sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren - Gegenstand der Klage ist;
   - b) gerichtlichen Kündigungen von Bestandverträgen und Aufträgen zur Übergabe oder Übernahme von Bestandgegenständen;
-  - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag verlangt wird, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
+  - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag - sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren - Gegenstand der Klage ist, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
   - d) Streitigkeiten über die Feststellung der Rechtsunwirksamkeit eines Anerkenntnisses der Vaterschaft auf Grund einer Klage (§ 164a ABGB);
   - e) Streitigkeiten über die Feststellung der Vaterschaft zu einem unehelichen Kinde (§ 164c ABGB);
   - f) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
@@ -914,7 +915,7 @@ I a) 1. Verfahren über die I I 191 Euro
 I Aufteilung ehelichen I I
 I Gebrauchsvermögens und I I
 I ehelicher Ersparnisse I I
-I (§§ 81 bis 96 Ehegesetz), I I
+I (§§ 81 bis 98 Ehegesetz), I I
 I 2. Verfahren über die I I 159 Euro
 I Scheidung einer Ehe nach I I
 I § 55a Ehegesetz; I I
@@ -1034,9 +1035,13 @@ I geltende Recht (§ 282 AußStrG), I
 I 2. für Zwischenbeglaubigungen von Urkunden für den I 10 Euro
 I Auslandsverkehr, I
 I 3. für Anträge um Eintragung in die I 43 Euro
-I Sachverständigen- oder Dolmetscherliste, I
-I einschließlich der Ausstellung des Ausweises I
-I (§§ 8, 14 SDG), I
+I Gerichtssachverständigen- und I
+I Gerichtsdolmetscherliste oder um I
+I Rezertifizierung (§§ 4, 6 SDG) I
+I 3a. für die Zusatzeintragung in die I 150 Euro
+I Gerichtssachverständigen- und I
+I Gerichtsdolmetscherliste gemäß § 3a Abs. 5 I
+I SDG in jedem Kalenderjahr I
 I 4. für Anträge um Eintragung in die Liste der I 69 Euro
 I Verteidiger in Strafsachen(§ 39 Abs. 3 StPO I
 I 1975). I
@@ -1053,6 +1058,23 @@ a) für die Eintragung während des ersten
 Kalenderjahres ............................ 150 Euro
 b) für jede Verlängerung der Eintragung um ein
 Kalenderjahr .............................. 30 Euro
+8. für Anträge auf Eintragung in die Liste der
+Mediatoren (§§ 8 und 11 Abs. 1 des
+Zivilrechts-Mediations-Gesetzes), sowie für
+Anträge auf Aufrechterhaltung dieser
+Eintragung (§ 13 Abs. 2 des
+Zivilrechts-Mediations-Gesetzes) ............. 240 Euro
+9. für Anträge auf Eintragung in die Liste der
+Ausbildungseinrichtungen und Lehrgänge für
+Mediation in Zivilrechtssachen (§ 24 Abs. 1 des
+Zivilrechts-Mediations-Gesetzes)
+a) von Ausbildungseinrichtungen .............. 960 Euro
+b) von Lehrgängen ............................ 480 Euro
+10. für Anträge auf Aufrechterhaltung der
+Eintragung in die Liste der
+Ausbildungseinrichtungen und Lehrgänge für
+Mediation in Zivilrechtssachen (§ 25 Abs. 1 des
+Zivilrechts-Mediations-Gesetzes) ............. 960 Euro
 Anmerkungen
   - 1. Die in der Tarifpost 14 Z 2 angeführte Amtshandlung wird erst
 vorgenommen, wenn die Gebühr hiefür beigebracht wird.
