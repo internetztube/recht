@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12110918","since":"1995-11-08","amended_by":"BGBl. Nr. 737/1995"} -->
+<!-- {"label":"Anl. 1","id":"NOR12110976","since":"1995-12-16","amended_by":"BGBl. Nr. 815/1995"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -163,6 +163,8 @@ Die Bedienung von Glühöfen zur Maskenkonditionierung und oxydierenden Behandlu
 Die Fertigung von keramischen Vielschichtbauelementen, soweit dazu thermische Prozesse notwendig sind, sowie die Durchführung von Messungen an solchen Bauteilen.
 - 19. Herstellung von Leiterplatten in Feinstleitertechnologie
 Das Bohren der Leiterplatten, das galvanische Aufbringen von Kupfer und die Strukturierung der Leiterplatten mittels Fotoprozeß.
+- 20. Herstellung von Aluminium-Getränkedosen
+Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Blankdose, Vorlackieren und Drucken einschließlich der Trocknung, Innenlackieren, Necken und Bördeln, Testen sowie Palettieren.
 IV. Holzverarbeitung
 - 1. Spanplattenerzeugung
 Bedienung der Späneerzeugung und der Trockner, der im kontinuierlichen Stofffluß unmittelbar anschließenden Silo- und Verleimstationen, der Schüttstation und des Formstranges sowie der Heißpressen, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung.
