@@ -63,6 +63,24 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 (1) Außer der durch andere gesetzliche Vorschriften vorgesehenen Schulgeldfreiheit an öffentlichen Pflichtschulen ist auch der Besuch der sonstigen unter dieses Bundesgesetz fallenden öffentlichen Schulen unentgeltlich.
 (2) Die durch gesonderte Vorschriften geregelte oder zu regelnde Einhebung von Lern- und Arbeitsmittelbeiträgen, Unfallversicherungsprämien und eines höchstens kostendeckenden Beitrages für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen wird hiedurch nicht berührt. Sonstige Schulgebühren dürfen nicht eingehoben werden.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12118420","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**§ 12. Organisationsformen der Volksschule**
+(1) Volksschulen sind
+- a) als vierklassige Volksschulen für die erste bis vierte Schulstufe oder
+- b) als ein- bis dreiklassige Volksschulen für die erste bis vierte Schulstufe oder
+- c) als ein- bis achtklassige Volksschulen für die erste bis achte Schulstufe
+zu führen.
+(2) Ferner sind an den Volksschulen nach Möglichkeit Vorschulklassen (Vorschulgruppen) einzurichten. Vorschulklassen sind an allen Schultagen, Vorschulgruppen an zwei oder drei Schultagen einer Woche zu führen.
+(3) Über die Organisationsform gemäß Abs. 1 entscheidet nach den örtlichen Erfordernissen die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12118427","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**Sonderformen der Hauptschule**
+§ 19. Als Sonderformen können Hauptschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12118434","since":"1962-08-09"} -->
 
@@ -90,6 +108,14 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Der Unterricht in den Klassen der allgemeinbildenden höheren Schulen ist durch Fachlehrer zu erteilen.
 (2) Für jede allgemeinbildende höhere Schule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12118457","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Berufsschulen**
+**§ 48. Aufbau der Berufsschulen**
+(1) Die Berufsschulen umfassen so viele Schulstufen (Schuljahre), wie es der Dauer des Lehrverhältnisses (Ausbildungsverhältnisses im Sinne des § 30 Berufsausbildungsgesetz, BGBl. Nr. 142/1969) entspricht, wobei jeder Schulstufe – soweit es die Schülerzahl zuläßt – eine Klasse zu entsprechen hat.
+(2) § 11 Abs. 2 findet Anwendung.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12118459","since":"1962-08-09"} -->
