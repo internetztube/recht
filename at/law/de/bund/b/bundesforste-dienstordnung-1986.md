@@ -1049,9 +1049,9 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110707","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12112014","since":"1996-05-01"} -->
 
-Vergleichsruhe(Versorgungs)genuß
+**Vergleichsruhe(Versorgungs)genuß**
 § 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Kinderzulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
 (2) Bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) gilt das im Monat des Ausscheidens aus dem Dienstverhältnis gebührende Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage und Ergänzungszulage als ruhegenußfähiger Monatsbezug. Die nach Vollendung des 18. Lebensjahres im Dienstverhältnis zu den Österreichischen Bundesforsten zurückgelegte Dienstzeit gilt, soweit im Abs. 6 nicht anderes bestimmt ist, als ruhegenußfähige Bundesdienstzeit. Vordienstzeiten sind unter sinngemäßer Anwendung der für die Anrechnung von Ruhegenußvordienstzeiten für Bundesbeamte jeweils geltenden gesetzlichen Bestimmungen zu berücksichtigen.
 (2a) Bei Bediensteten im Sinne des § 14 Abs. 2, die nicht vollbeschäftigt sind, gilt bei der Ermittlung gemäß Abs. 2 als ruhegenußfähiger Monatsbezug jener Teil des der Einstufung des Bediensteten entsprechenden Monatsbezuges (§ 20 Abs. 3), der seinem durchschnittlichen Beschäftigungsausmaß im Dienstverhältnis zu den Österreichischen Bundesforsten nach Vollendung des 18. Lebensjahres bis zum Ausscheiden aus dem Dienstverhältnis entspricht. Abs. 6 bleibt unberührt.
@@ -1059,6 +1059,7 @@ Vergleichsruhe(Versorgungs)genuß
 (4) Soweit Vordienstzeiten berücksichtigt werden, für die ein Bundesbeamter einen besonderen Pensionsbeitrag zu entrichten hat, ist vom Bediensteten ein besonderer Beitrag zu entrichten. Dieser besondere Beitrag wird nach den für Bundesbeamte jeweils geltenden Bestimmungen mit der Maßgabe festgesetzt, daß die Bemessungsgrundlage des besonderen Beitrages das Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage, Ergänzungszulage und Teuerungszulage bildet, das dem Bediensteten für den ersten vollen Monat seiner Dienstleistung gebührt hat. Der besondere Beitrag ist nach erfolgter Anrechnung durch Abzug vom Monatsbezug, vom Zuschuß nach diesem Abschnitt, von der Abfertigung oder der Abfindung nach Maßgabe der für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen, allenfalls jedoch auf gerichtlichem Weg, hereinzubringen.
 (5) Bei Bediensteten, die auf Grund eines öffentlich-rechtlichen Dienstverhältnisses Anspruch auf einen Ruhegenuß haben, wird die der Ermittlung dieses Ruhegenusses zugrunde gelegte Dienstzeit bei der Ermittlung des Vergleichsruhegenusses nicht berücksichtigt. Dies gilt auch für die Ermittlung des Vergleichsversorgungsgenusses für Hinterbliebene nach solchen Bediensteten.
 (6) Zeiträume, in denen der Bedienstete bei bestehendem Dienstverhältnis keine Bezüge erhalten hat, sind bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) nicht zu berücksichtigen. Dies gilt nicht für die Zeit des Präsenz- oder Zivildienstes, für die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, für die Zeit eines Karenzurlaubes nach § 56a und für die Zeiten, für die der Bedienstete Beiträge (§ 81) im vollen Ausmaß entrichtet hat.
+(7) § 62c des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß an die Stelle des Datums der Einleitung der Versetzung in den Ruhestand das Datum des Antrages auf die Pension aus der gesetzlichen Pensionsversicherung tritt, zu der der Zuschuß nach diesem Abschnitt gebührt.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12110098","since":"1995-01-01"} -->
@@ -1359,7 +1360,7 @@ I Schilling
 (2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12110710","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 101","id":"NOR12111491","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 101. (1) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 51 Abs. 2, die §§ 57 und 57a samt Überschriften und § 93a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1384,6 +1385,7 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 1. § 75 Abs. 1 und 2 in der Fassung des Art. XII Z 2 lit. a des Bundesgesetzes BGBl. Nr. 522/1995 und § 76 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit 1. Jänner 1990,
 - 2. § 75 Abs. 1 und 2 in der Fassung des Art. XII Z 2 lit. b des Bundesgesetzes BGBl. Nr. 522/1995 sowie § 94 und Art. XIII Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit 1. Mai 1995,
 - 3. § 40 Abs. 9 in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
+(12) § 82a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juni 1996 in Kraft.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12110502","since":"1995-05-01"} -->

@@ -24,7 +24,7 @@ Unternehmen, Aufgaben
 (4) Die Österreichischen Bundesbahnen sind nach kaufmännischen Grundsätzen zu führen und zu betreiben. Dies gilt auch für die Verpflichtungen im öffentlichen Interesse.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12078904","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12087685","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 2. Hauptstück
 Eisenbahninfrastruktur
@@ -33,7 +33,7 @@ Eisenbahninfrastruktur
 (3) Die Bereitstellung oder der Ausbau von Eisenbahninfrastruktur im besonderen regionalen Interesse kann davon abhängig gemacht werden, daß entsprechende Beiträge zu den Investitions- und Folgekosten geleistet werden.
 (4) Für die Benützung der Eisenbahninfrastruktur ist ein Benützungsentgelt anzurechnen. Der Bundesminister für öffentliche Wirtschaft und Verkehr legt im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die verkehrspolitischen Grundsätze nach Anhörung der Österreichischen Bundesbahnen die Kriterien für die Höhe des Entgeltes fest.
 (5) Die Österreichischen Bundesbahnen haben den Unternehmensbereich Infrastruktur getrennt von Unternehmensbereichen für das Erbringen von Verkehrsleistungen zu organisieren und das Rechnungswesen jedenfalls so zu gestalten und zu führen, daß der Betrieb der Eisenbahninfrastruktur und die Erbringung von Verkehrsleistungen rechnerisch voneinander getrennt werden. Ein Transfer von Mitteln vom Bereich Eisenbahninfrastruktur zu einem anderen Bereich ist unzulässig.
-(6) Der Bundesminister für öffentliche Wirtschaft und Verkehr legt im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Grundsätze des Bundeshaushaltes einen mehrjährigen Rahmen für Mittel für die Eisenbahninfrastruktur fest.
+(6) Der Bundesminister für öffentliche Wirtschaft und Verkehr legt im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Grundsätze des Bundeshaushaltes einen mehrjährigen Rahmen für Mittel für den Eisenbahninfrastrukturbetrieb und die Eisenbahninfrastrukturerhaltung fest.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12078905","since":"1994-01-01"} -->
@@ -203,14 +203,14 @@ sind mit Inkrafttreten dieses Gesetzes der Gesellschaft Österreichische Bundesb
 § 18. Alle dem bisherigen Wirtschaftskörper „Österreichische Bundesbahnen'' eingeräumten Abgabenbefreiungen gelten in gleicher Weise für die Gesellschaft „Österreichische Bundesbahnen''. Die Gesellschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des bisherigen Wirtschaftskörpers „Österreichische Bundesbahnen'' ein.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12078922","since":"1994-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12087688","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 10. Hauptstück
 Sonderbestimmungen
 § 19. (1) Auf das Unternehmen Österreichische Bundesbahnen finden auch Anwendung:
 - 1. die dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen, ausgenommen die Begünstigungen nach dem Gebührengesetz 1957
 - 2. die Bestimmungen der §§ 14 Abs. 2, 26 Abs. 2 und 29 Abs. 1 zweiter Satz des Eisenbahngesetzes 1957
-- 3. die Bestimmungen des Katastrophenfondsgesetzes 1986.
+- 3. (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 (2) Es gelten nicht die haushaltsrechtlichen Vorschriften des Bundes.
 (3) Das Unternehmen ist vom Handelsgericht Wien unter Angabe der Firma, des Sitzes und des Gegenstandes in das Firmenbuch einzutragen. Die Vorstandsmitglieder, Prokuristen und deren Zeichnungsbefugnis sind vom Vorstand zur Eintragung anzumelden.
 (4) Erwerbsvorgänge zwischen dem Unternehmen und dem Bund im Sinne des § 1 Grunderwerbsteuergesetz 1987 unterliegen, wenn sie auf Grund dieser Gesetzesstelle abgeschlossen werden, nicht der Grunderwerbsteuer.
@@ -268,10 +268,11 @@ Vollziehung
 öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 und § 21 Abs. 1 zweiter bis vierter Satz der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12087656","since":"1996-04-18","amended_by":"BGBl. Nr. 182/1996"} -->
+<!-- {"label":"§ 25","id":"NOR12087691","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 4. Teil
 Inkrafttreten
 § 25. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes nach Maßgabe des Abs. 1 tritt das Bundesbahngesetz, BGBl. Nr. 137/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 151/1984, außer Kraft.
 (3) § 21 Abs. 1 und § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 182/1996 treten mit 1. April 1996 in Kraft.
+(3) Die §§ 2 Abs. 2 und 4, 15 Abs. 1, 21 Abs. 3 sowie § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996 in Kraft.
