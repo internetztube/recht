@@ -1203,7 +1203,7 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 (5) Der Bankprüfer des übergeordneten Kreditinstituts hat die Aufstellung über die Konsolidierung der Eigenmittel in den bankaufsichtlichen Prüfungsbericht aufzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40014732","since":"2001-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40020609","since":"2001-07-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Liquidität**
 § 25. (1) Kreditinstitute haben dafür zu sorgen, ihren Zahlungsverpflichtungen jederzeit nachkommen zu können. Sie haben
@@ -1643,10 +1643,10 @@ sowie
 (2) Jede Werbung über die Bereitschaft zur Kreditgewährung hat - sofern sie Zahlenangaben über den Zinssatz oder die Kreditkosten enthält - den effektiven bzw. den fiktiven Jahreszinssatz, allenfalls an Hand repräsentativer Beispiele, anzugeben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12052404","since":"1994-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40013349","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **Geschäftsbeziehungen zu Jugendlichen**
-§ 36. Kreditinstitute haben in ihren Geschäftsbeziehungen zu Jugendlichen (Personen, die das 19. Lebensjahr noch nicht beendet haben) folgende Sorgfaltspflichten zu beachten:
+§ 36. Kreditinstitute haben in ihren Geschäftsbeziehungen zu Jugendlichen (Personen, die das 18. Lebensjahr noch nicht beendet haben) folgende Sorgfaltspflichten zu beachten:
 - 1. Liegt bei Jugendlichen eine ausdrückliche Zustimmung des gesetzlichen Vertreters nicht vor, ist die Ausgabe von Karten für den Bargeldbezug sowie die Ausgabe von Scheckkarten nicht vor Vollendung des 18. Lebensjahres, bei Vorliegen von regelmäßigen Einkünften nicht vor Vollendung des 17. Lebensjahres des Jugendlichen zulässig;
 - 2. der Geldbezug von Jugendlichen durch Geldausgabeautomaten ist auf wöchentlich 5 000 S zu begrenzen;
 - 3. Z 1 und 2 gelten nicht für Karten, die lediglich zur Abhebung beim ausgebenden Kreditinstitut dienen, sofern dieses die Möglichkeit hat, im Einzelfall über die Berechtigung zur Abhebung zu entscheiden, wenn dadurch eine Kontoüberziehung erfolgen würde;
@@ -1765,7 +1765,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12056767","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 43","id":"NOR40020619","since":"2001-07-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **XII. Rechnungslegung**
 **Allgemeine Bestimmungen**
