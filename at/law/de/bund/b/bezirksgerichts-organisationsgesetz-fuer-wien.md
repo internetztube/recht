@@ -32,11 +32,11 @@ language_status: "official"
 - 12. das Strafbezirksgericht Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12011385","since":"1986-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12012588","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
 
 § 2. Soweit in den §§ 3 bis 5 nichts anderes bestimmt ist, umfaßt der Sprengel
 - 1. des Bezirksgerichtes Innere Stadt Wien die Bezirke I und III bis IX; außerdem
-  - a) in zivilgerichtlichen Rechtshilfesachen auch die Bezirke X bis XIX;
+(Anm.: lit. a aufgehoben durch BGBl. Nr. 291/1988)
   - b) in allen zivilgerichtlichen Angelegenheiten, die nach einer gesetzlichen Vorschrift dem Bezirksgericht am Sitz eines Gerichtshofes I. Instanz in Wien zugewiesen sind, den Sprengel des betreffenden Gerichtshofes;
   - c) in allen Angelegenheiten der Führung der Landtafel, soweit die unbeweglichen Sachen, die bisher Gegenstand der Landtafel waren, in Wien, Niederösterreich oder dem Burgenland liegen, das Gebiet dieser Bundesländer;
   - d) in allen Angelegenheiten der Führung der Bergbücher, soweit das Bergwerkseigentum ganz oder mit seinen Hauptbestandteilen in Wien, Niederösterreich oder dem Burgenland liegt, das Gebiet dieser Bundesländer;
@@ -46,7 +46,7 @@ language_status: "official"
 - 4. des Bezirksgerichtes Fünfhaus die Bezirke XII und XV;
 - 5. des Bezirksgerichtes Hernals die Bezirke XVI und XVII;
 - 6. des Bezirksgerichtes Döbling die Bezirke XVIII und XIX;
-- 7. des Bezirksgerichtes Floridsdorf die Bezirke XX und XXI, außerdem in Rechtssachen nach dem Anerbengesetz, BGBl. Nr. 106/1958, in der jeweils geltenden Fassung sowie in Land- und Fischereipachtsachen auch die Bezirke I bis XIX und XXII;
+- 7. des Bezirksgerichtes Floridsdorf die Bezirke XX und XXI;
 - 8. des Bezirksgerichtes Donaustadt die Bezirke II und XXII;
 - 9. des Bezirksgerichtes Liesing den XXIII. Bezirk.
 
@@ -56,18 +56,15 @@ language_status: "official"
 § 3. Der Sprengel des Bezirksgerichtes für Handelssachen Wien umfaßt die Bezirke I bis XXIII.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12011387","since":"1986-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12012589","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
 
-§ 4. (1) Der Sprengel des Exekutionsgerichtes Wien umfaßt, soweit im Abs. 2 nichts anderes angeordnet ist:
-- 1. in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 EO, ausgenommen die Exekution auf ein in einem öffentlichen Buch eingetragenes unbewegliches Gut durch zwangsweise Pfandrechtsbegründung und durch bücherliche Vormerkung des Pfandrechtes sowie die Exekution auf bücherlich eingetragene Rechte an einem solchen Gut, die Bezirke I und III bis IX;
-- 2. in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 Z 3 und 4 EO auch die Bezirke X bis XIX;
-- 3. in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 19 EO, ausgenommen die Exekution durch zwangsweise Pfandrechtsbegründung und durch bücherliche Vormerkung des Pfandrechtes sowie die Exekution auf bücherlich eingetragene Rechte an einem im § 19 EO angeführten Gut, die im § 2 Z 1 lit. c, d oder e genannten Gebiete.
+§ 4. (1) Der Sprengel des Exekutionsgerichtes Wien umfaßt – soweit im Abs. 2 nichts anderes angeordnet ist – in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 Z 3 und 4 EO die Bezirke I, III bis XV sowie XVIII und XIX.
 (2) Exekutionen nach § 349 EO sind von dem Bezirksgericht durchzuführen, in dessen Sprengel der Bestandgegenstand liegt oder die erste Exekutionshandlung vorzunehmen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12011388","since":"1986-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12012590","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
 
-§ 5. Der Sprengel des Strafbezirksgerichtes Wien umfaßt die Bezirke I und III bis XIX.
+§ 5. Der Sprengel des Strafbezirksgerichtes Wien umfaßt die Bezirke I, III bis XV sowie XVIII und XIX.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011389","since":"1986-01-01"} -->
@@ -112,3 +109,22 @@ language_status: "official"
 <!-- {"label":"§ 12","id":"NOR12011395","since":"1985-05-25"} -->
 
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 3 § 2
+<!-- {"label":"Art. 3 § 2","id":"NOR12160041","since":"1989-01-01"} -->
+
+**Artikel III**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 291/1988, zu § 2, § 4 Abs. 1 und § 5, BGBl. Nr. 203/1985)**
+§ 2. (1) Vorbehaltlich der folgenden Bestimmungen gelten für Verfahren, die vor dem 1. Jänner 1989 anhängig geworden sind, die bisherigen Zuständigkeitsvorschriften.
+(2) Für Rechtshilfeersuchen, deren Datum vor dem 1. Jänner 1989 liegt, gelten die bisherigen Vorschriften.
+(3) Für Exekutionsverfahren, die am 1. Jänner 1989 beim Exekutionsgericht Wien noch anhängig sind und für die nach diesem Bundesgesetz ein anderes Gericht zuständig wäre, gilt:
+- 1. Für Exekutionsverfahren auf unbewegliches Vermögen durch Zwangsversteigerung oder Zwangsverwaltung, die bereits eingeleitet worden sind oder über deren Einleitung noch zu entscheiden ist, bleibt das Exekutionsgericht Wien zuständig;
+- 2. alle anderen Exekutionsverfahren sind dem nach diesem Bundesgesetz zuständigen Gericht zu überweisen.
+(4) Wird ein vom Strafbezirksgericht Wien rechtskräftig beendetes Strafverfahren nach dem 31. Dezember 1988 erneuert (§§ 292, 359, 477 Abs. 1 StPO), so richtet sich die Zuständigkeit nach diesem Bundesgesetz.
+
+## Art. 3 § 3
+<!-- {"label":"Art. 3 § 3","id":"NOR12160042","since":"1989-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 291/1988, zu § 2, § 4 Abs. 1 und § 5, BGBl. Nr. 203/1985)**
+§ 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können Durchführungsverordnungen erlassen und organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I und II sowie dem § 2 Abs. 1 vorbereitet werden. Solche Verordnungen und Maßnahmen dürfen aber erst mit dem im § 1 genannten Zeitpunkt (Anm.: Das ist der 1. Jänner 1989) in Wirksamkeit gesetzt werden.
