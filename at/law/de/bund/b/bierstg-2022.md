@@ -33,10 +33,10 @@ language_status: "official"
 (3) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12053235","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40007943","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
 
 **Steuersätze**
-§ 3. (1) Die Biersteuer beträgt je Hektoliter Bier 20 S je Grad Plato (Steuerklasse).
+§ 3. (1) Die Biersteuer beträgt je Hektoliter Bier 2,08 Euro je Grad Plato (Steuerklasse). Für Bier, für welches die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Biersteuer je Hektoliter Bier 28,70 S je Grad Plato.
 (2) Grad Plato ist der Stammwürzegehalt des Bieres in Gramm je 100 Gramm Bier, wie er sich nach der großen Ballingschen Formel aus dem im Bier vorhandenen Alkohol- und Extraktgehalt errechnet. Bruchteile eines Grades (Nachkommastellen) bleiben außer Betracht.
 (3) Abweichend von Abs. 1 ermäßigt sich der Steuersatz für Bier, das in kleinen unabhängigen Brauereien (Abs. 5) gebraut wurde, ausgenommen Lizenzbier,
 - 1. bei einer Gesamtjahreserzeugung von weniger als 12 500 hl auf 60 vH,
@@ -510,6 +510,11 @@ _______________________________________
 <!-- {"label":"§ 46a","id":"NOR12055517","since":"1996-12-07","amended_by":"BGBl. Nr. 680/1996"} -->
 
 § 46a. § 2 Abs. 2, § 4 Abs. 2 Z 3 und Z 4, § 6 Abs. 1 und 2, § 7 Abs. 3 und 5, § 8, § 10 Abs. 1, 2 und 6, § 12 Abs. 4, § 13 Abs. 2 Z 4, § 14 Abs. 1 Z 2 und Abs. 2 bis 4, § 15 Abs. 2 bis 4, § 16 Abs. 1 vorletzter und letzter Satz und Abs. 3, § 17 Abs. 2, § 18 Abs. 1 erster Satz, Abs. 3 und Abs. 4, § 19 Abs. 2 bis 4, § 20 Abs. 2, § 21, § 22 Abs. 3, § 23 Abs. 3 bis 5, § 25 Abs. 1 und 2, § 28 Abs. 3, § 29 Abs. 1 bis 3, Abs. 5, Abs. 6 und Abs. 7 bis 9, § 30 einschließlich der Überschrift, § 32 Abs. 3, § 33 Abs. 1 Z 3 und Z 4, § 37 Abs. 4, § 38 Abs. 3 Z 2 lit. b und § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 treten am 1. September 1996 in Kraft. § 28 Abs. 4 tritt mit Ablauf des 31. August 1996 außer Kraft.
+
+## § 46b
+<!-- {"label":"§ 46b","id":"NOR40007944","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+
+§ 46b. § 3 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 ist auf Bier anzuwenden, für welches die Steuerschuld nach dem 31. Dezember 2001 entsteht. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 ist weiterhin auf Bier anzuwenden, für welches die Steuerschuld vor dem 1. Juni 2000 entsteht.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12053279","since":"1995-01-01"} -->
