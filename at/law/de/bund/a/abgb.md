@@ -5996,26 +5996,6 @@ Von den Ehe-Pacten.
 **5. Gesetzlicher ehelicher Güterstand.**
 §1237. Haben Eheleute über die Verwendung ihres Vermögens keine besondere Uebereinkunft getroffen, so behält jeder Ehegatte sein voriges Eigenthumsrecht, und auf das, was ein jeder Theil während der Ehe erwirbt, und auf was immer für eine Art überkommt, hat der andere keinen Anspruch.
 
-## § 1238
-<!-- {"label":"§ 1238","id":"NOR12018980","since":"1978-07-01"} -->
-
-§1238. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1978.)
-
-## § 1239
-<!-- {"label":"§ 1239","id":"NOR12018981","since":"1978-07-01"} -->
-
-§1239. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1978.)
-
-## § 1240
-<!-- {"label":"§ 1240","id":"NOR12018982","since":"1978-07-01"} -->
-
-§1240. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1978.)
-
-## § 1241
-<!-- {"label":"§ 1241","id":"NOR12018983","since":"1978-07-01"} -->
-
-§1241. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1078.)
-
 ## § 1242
 <!-- {"label":"§ 1242","id":"NOR12018984","since":"1812-01-01"} -->
 
