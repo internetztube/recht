@@ -190,6 +190,12 @@ Die in § 1 Abs. 2 und 3 angeführten Sonderbestimmungen für das Begleitdokumen
 - 2. die Richtlinie 1999/67/EG der Kommission vom 28. Juni 1999 zur Änderung der Richtlinie 93/49/EWG zur Festlegung der Tabelle mit den Anforderungen an Vermehrungsmaterial und Pflanzen von Zierpflanzenarten gemäß der Richtlinie 91/682/EWG des Rates (ABl. Nr. L 164 vom 30. Juni 1999, S 78) und
 - 3. die Richtlinie 1999/68/EG der Kommission vom 28. Juni 1999 mit zusätzlichen Durchführungsbestimmungen für die von den Versorgern gemäß der Richtlinie 98/56/EG des Rates geführten Sortenlisten für Zierpflanzen (ABl. Nr. L 172 vom 8. Juli 1999, S 42).
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR40027009","since":"2002-01-19","amended_by":"BGBl. II Nr. 30/2002"} -->
+
+In-Kraft-Treten von Novellen
+§ 14. § 12 Abs. 5 nebst Anhang in der Fassung der Verordnung BGBl. II Nr. 30/2002 tritt mit 1. Jänner 2002 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40027010","since":"2002-01-01","amended_by":"BGBl. II Nr. 30/2002"} -->
 
