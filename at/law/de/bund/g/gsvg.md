@@ -188,6 +188,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
 
+## § 104
+<!-- {"label":"§ 104","id":"NOR12098586","since":"1983-01-01"} -->
+
+**Leistungen aus dem Versicherungsfall des Todes**
+§ 104. (1) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) ist ein Bestattungskostenbeitrag im Ausmaß von 6 000 S, im Falle einer Totgeburt im Ausmaß von 1 000 S zu gewähren.
+(2) Vom Bestattungskostenbeitrag werden die Kosten der Bestattung bestritten. Der entsprechende Betrag wird an den gezahlt, der die Kosten der Bestattung bestritten hat. Bleibt ein Überschuß, so sind die im Abs. 3 genannten Personen in der dort angeführten Reihenfolge und unter den dort angeführten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß dem Versicherungsträger.
+(3) Wurden die Bestattungskosten aufgrund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Bestattungskostenbeitrag zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(4) Besteht Anspruch auf Bestattungskostenbeitrag aus einer gesetzlichen Unfallversicherung, so gebührt aus der Krankenversicherung kein Bestattungskostenbeitrag.
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12098587","since":"1983-01-01","amended_by":"BGBl. Nr. 648/1982"} -->
 
@@ -359,6 +368,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Jahresvoranschlag**
 § 215. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 217
+<!-- {"label":"§ 217","id":"NOR12098720","since":"1983-01-01"} -->
+
+**Liquiditätsreserve**
+§ 217. (1) Der Versicherungsträger hat in der Pensionsversicherung durch Einlagen im Sinne des § 218 Abs. 1 Z. 4 eine kurzfristig verfügbare Liquiditätsreserve zu bilden. Die Liquiditätsreserve hat am Ende eines Geschäftsjahres ein Achtundzwanzigstel des Pensionsaufwandes dieses Jahres zu betragen (Sollbetrag).
+(2) Solange der Sollbetrag nicht erreicht ist, ist jährlich mindestens ein Drittel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses der Liquiditätsreserve zuzuführen.
+(3) Bei Bedarf an flüssigen Mitteln zur Behebung einer vorübergehend ungünstigen Kassenlage ist nach Tunlichkeit die Liquiditätsreserve im notwendigen Ausmaß aufzulösen. Jede Verfügung über die Liquiditätsreserve bedarf der vorhergehenden Genehmigung durch den Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen. Sinkt durch Verfügungen über die Liquiditätsreserve deren Stand unter den Sollbetrag, so ist die Liquiditätsreserve nach Wegfall der vorübergehend ungünstigen Kassenlage in entsprechender Anwendung der Bestimmungen der Abs. 1 und 2 auf das Ausmaß des Sollbetrages zu erhöhen.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12098733","since":"1979-01-01"} -->
