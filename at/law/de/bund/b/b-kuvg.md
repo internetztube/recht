@@ -1789,8 +1789,12 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 **Aufgaben des Beirates**
 § 149a. (1) Die Versicherungsanstalt hat zur Wahrnehmung sozialversicherungsrechtlicher Anliegen der Versicherten und der Leistungsbezieher (§ 149b) an ihrem Sitz einen Beirat zu errichten.
 (2) Der Beirat hat jährlich mindestens einmal zusammenzutreten. Er ist vom Vorsitzenden des Beirates einzuberufen.
-(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben der Versicherungsanstalt in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
+(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben der Versicherungsanstalt in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen, Anträge stellen und Stellungnahmen abgeben. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Abweichend davon genügt für die Beschlussfassung über Anträge eines Beiratsmitgliedes nach § 149b Abs. 1 Z 1 oder 3 die absolute Stimmenmehrheit der in diesen Ziffern genannten Beiratsmitglieder.
 (4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
+(5) Der Vorsitzende des Beirates und sein Stellvertreter sind – unbeschadet des Anhörungsrechtes des Beirates in grundsätzlichen Fragen – berechtigt,
+- 1. an den Sitzungen der Generalversammlung und des Vorstandes mit beratender Stimme teilzunehmen;
+- 2. die nach Abs. 3 beschlossenen Anträge und Stellungnahmen des Beirates im zuständigen Verwaltungskörper einzubringen.
+(6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 149b Abs. 1 Z 1 oder 3 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 149b
 <!-- {"label":"§ 149b","id":"NOR40011945","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
@@ -1825,6 +1829,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 - 2. hinsichtlich der Vertreter von bei der Versicherungsanstalt pflichtversicherten Dienstnehmern jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Dienstnehmer gehört,
 - 3. hinsichtlich der Vertreter der im § 149b Abs. 1 Z 3 genannten Leistungsbezieher jenen Vereinen, die von ihrer Tätigkeit her dazu geeignet erscheinen, die Interessen dieses Personenkreises wahrzunehmen oder zumindest wirksam zu fördern.
 (3) Die Bestellungsvorschläge sind spätestens am Tag vor Beginn einer neuen Amtsdauer zugleich mit dem Nachweis der Voraussetzungen nach Abs. 2 bei der Versicherungsanstalt einzubringen.
+(4) Scheidet ein Beiratsmitglied vor Ablauf der Amtsdauer der Verwaltungskörper aus seinem Amt, so hat der Vorstand der Versicherungsanstalt den vorschlagsberechtigten Verein davon unverzüglich zu verständigen und aufzufordern, binnen vier Wochen ein neues Mitglied vorzuschlagen, das abweichend von Abs. 1 vom Vorstand ehestmöglich zu bestellen ist.
 
 ## § 149e
 <!-- {"label":"§ 149e","id":"NOR12095643","since":"1994-01-12"} -->
@@ -1852,7 +1857,8 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 **Vorsitz im Beirat, Sitzungen**
 § 149g. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 149b Abs. 1 Z 1 und 3 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
 (2) Die erstmalige Sitzung des Beirates ist vom Obmann einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann wahrzunehmen.
-(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens zwei Drittel seiner Mitglieder beschlußfähig.
+(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens der Hälfte seiner Mitglieder beschlußfähig.
+(4) Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR12095646","since":"1967-07-01"} -->
