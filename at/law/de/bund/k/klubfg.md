@@ -26,9 +26,9 @@ language_status: "official"
 (BGBl. Nr. 6/1971, Art. I)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12011670","since":"1986-07-01","amended_by":"BGBl. Nr. 214/1986"} -->
+<!-- {"label":"§ 2a","id":"NOR12011872","since":"1987-01-01"} -->
 
-§ 2a. Darüber hinaus gebührt jedem Klub, der in dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates vertreten ist, für je angefangene 50 Abgeordnete ein Beitrag in der Höhe des Jahresbruttobezuges von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
+§ 2a. Darüber hinaus gebührt jedem Klub, der in Ausschüssen des Nationalrates vertreten ist, ein Beitrag in der Höhe des Jahresbruttobezuges von vier Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20. Für Klubs mit mehr als zehn Abgeordneten erhöht sich dieser Beitrag für je 20 angefangene Abgeordnete um den Jahresbruttobezug von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12011368","since":"1985-05-01"} -->
