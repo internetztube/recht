@@ -133,6 +133,13 @@ language_status: "official"
 **Sonderregelung für Pensionisten**
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR40006107","since":"1986-01-01","amended_by":"BGBl. Nr. 113/1986"} -->
+
+**Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
+§ 82a. (1) Der Versicherungsträger hat unbeschadet seiner anderweitigen gesetzlichen Aufgaben sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt, soweit im folgenden nichts anderes bestimmt wird, entsprechend.
+(2) Die im Zusammenhang mit den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40006109","since":"1979-01-01"} -->
 
@@ -193,6 +200,13 @@ language_status: "official"
 (2) Eine Beteiligung des Bundes am Aufwand der ausgezahlten Ausgleichszulagen richtet sich nach dem jeweiligen Finanzausgleichsgesetz.
 (3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR40006248","since":"1986-01-01","amended_by":"BGBl. Nr. 113/1986"} -->
+
+**Angehörige**
+§ 151. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 78.
+(2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 169d
 <!-- {"label":"§ 169d","id":"NOR40006270","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
