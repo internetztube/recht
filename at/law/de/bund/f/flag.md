@@ -435,11 +435,11 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie Bestätigungen der Lehrberechtigten gemäß § 30p Abs. 2 sind von den Stempelgebühren befreit.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12095408","since":"1987-01-01","amended_by":"BGBl. Nr. 652/1989"} -->
+<!-- {"label":"§ 31","id":"NOR12109687","since":"1994-09-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 **ABSCHNITT Ic**
 **Unentgeltliche Schulbücher**
-§ 31. (1) Zur Erleichterung der Lasten, die den Eltern durch die Erziehung und Ausbildung der Kinder erwachsen, sind Schülern, die eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Pflichtschule, mittlere oder höhere Schule im Inland als ordentliche Schüler besuchen oder die die allgemeine Schulpflicht durch Teilnahme an einem Unterricht im Inland gemäß § 11 des Schulpflichtgesetzes 1985 erfüllen, die für den Unterricht notwendigen Schulbücher oder therapeutischen Unterrichtsmittel für Behinderte nach Maßgabe der folgenden Bestimmungen unentgeltlich zur Verfügung zu stellen.
+§ 31. (1) Zur Erleichterung der Lasten, die den Eltern durch die Erziehung und Ausbildung der Kinder erwachsen, sind Schülern, die eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Pflichtschule, mittlere oder höhere Schule im Inland als ordentliche Schüler besuchen oder die die allgemeine Schulpflicht durch Teilnahme an einem Unterricht im Inland gemäß § 11 des Schulpflichtgesetzes 1985 erfüllen, die für den Unterricht notwendigen Schulbücher oder therapeutischen Unterrichtsmittel für Behinderte oder Schulbücher in Blindenschrift (Bücher, Datenträger) nach Maßgabe der folgenden Bestimmungen unentgeltlich zur Verfügung zu stellen.
 (2) Als Pflichtschulen, mittlere Schulen und höhere Schulen im Sinne des Abs. 1 gelten die entsprechenden Schulen einer im Schulorganisationsgesetz, BGBl. Nr. 242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten Schulart einschließlich der Sonderformen der höheren Schulen sowie die Forstfachschulen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440, und die land- und forstwirtschaftlichen Berufsschulen. Ferner gelten als Schulen im Sinne des Abs. 1 die Sonderformen der mittleren Schulen im Sinne des Schulorganisationsgesetzes, die land- und forstwirtschaftlichen Fachschulen, die Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 140/1974, sowie die den Pflichtschulen, mittleren und höheren Schulen vergleichbaren Schulen mit eigenem Organisationsstatut (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962), jeweils unter der Voraussetzung, daß sie entweder in einem Unterrichtsjahr mindestens acht Monate mit mindestens 30 Wochenstunden oder in mehreren Unterrichtsjahren insgesamt mindestens 1200 Unterrichtsstunden, hievon in jedem vollen Unterrichtsjahr jedoch mindestens 500 Unterrichtsstunden in den Pflichtgegenständen umfassen. Zu den Schulen im Sinne des Abs. 1 zählen auch die Vorbereitungslehrgänge der Akademien für Sozialarbeit.
 (3) Bei der Anwendung des Abs. 1 sind Privatschulen, für die
 - a) erstmals um das Öffentlichkeitsrecht angesucht wurde oder
@@ -449,13 +449,13 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 (5) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12095409","since":"1989-09-01","amended_by":"BGBl. Nr. 652/1989"} -->
+<!-- {"label":"§ 31a","id":"NOR12109688","since":"1994-09-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 31a. (1) Als für den Unterricht notwendige Schulbücher gelten Schulbücher einfachster Ausstattung, die zum Gebrauch als Lehrbuch für die jeweilige Schulart und Schulstufe schulbehördlich zugelassen sind und von der Schule als zur Durchführung des Unterrichtes erforderlich bestimmt wurden, sowie die lehrplanmäßig erforderlichen Religionslehrbücher gleicher Ausstattung. Bestehen für einen berufsbildenden Unterricht keine schulbehördlich zugelassenen Schulbücher, gelten auch entsprechende Fachbücher als für den Unterricht notwendige Schulbücher, sofern die Notwendigkeit von der für die Schule zuständigen Schulbehörde erster Instanz bestätigt wird.
 (2) Die einfachste Ausstattung eines Schulbuches ist gegeben, wenn sie bei sorgfältiger Behandlung des Schulbuches die Gebrauchsfähigkeit während der vorgesehenen Benützungsdauer gewährleistet; sie hat den pädagogischen Erfordernissen Rechnung zu tragen.
 (3) Ein Schulbuch, das für mehrere Schulstufen bestimmt ist, ist dem Schüler nur einmal zur Verfügung zu stellen.
 (4) Der Schüler hat keinen Anspruch auf den Ersatz eines verlorenen oder unbrauchbar gewordenen Schulbuches.
-(5) Die Bestimmungen über die Schulbücher sind auch auf therapeutische Unterrichtsmittel für Behinderte anzuwenden, wenn diese Unterrichtsmittel schulbehördlich zugelassen und für den Unterricht erforderlich sind.
+(5) Die Bestimmungen über die Schulbücher sind auch auf therapeutische Unterrichtsmittel für Behinderte und Schulbücher in Blindenschrift (Bücher, Datenträger) anzuwenden, wenn diese Unterrichtsmittel schulbehördlich zugelassen und für den Unterricht erforderlich sind.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR12095410","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
