@@ -607,3 +607,25 @@ Vorschriften des österreichischen Rechts, die Gegenstände betreffen, die in di
 
 **§ 131**
 Der Reichsminister der Justiz wird ermächtigt, die Vorschriften des Bürgerlichen Gesetzbuchs und anderer Gesetze, soweit erforderlich, zu ändern und zu ergänzen, um sie mit den Bestimmungen dieses Gesetzes in Einklang zu bringen, sowie Vorschriften zur Durchführung und Ergänzung dieses Gesetzes zu erlassen.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40140928","since":"1976-01-01"} -->
+
+**Artikel II**
+**Sinngemäße Geltung ehe- und gebührenrechtlicher Bestimmungen**
+**(Anm.: aus BGBl. Nr. 412/1975, zu den §§ 62 – 65 und 105, dRGBl. I S 807/1938)**
+Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann:
+- 1. die §§ 62 bis 65 und 105 des Gesetzes vom 6. Juli 1938, deutsches RGBl. I S. 807, zur Vereinheitlichung des Rechts der Eheschließung und der Ehescheidung, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 108/1973;
+(Anm.: Z 2 degenstandslos aufgrund Art. III Z 2 des BG BGBl. Nr. 566/1983.)
+(Anm.: Z 3 gegenstandslos aufgrund Art. IV des BG BGBl. Nr. 566/1983.)
+(Anm.: Z 4 gegenstandslos aufgrund TP 12 F lit. c Z 3 GGG, BGBl. Nr. 501/1984.)
+
+## Art. 5 § 1
+<!-- {"label":"Art. 5 § 1","id":"NOR40140930","since":"1976-01-01"} -->
+
+**Artikel V**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 412/1975, zu dRGBl. I S 807/1938)**
+§ 1. (1) Dieses Bundesgesetz tritt, soweit nicht der Abs. 2 etwas anderes bestimmt, mit dem 1. Jänner 1976 in Kraft.
+(2) Der Abs. 1 des § 93 des allgemeinen bürgerlichen Gesetzbuchs in der Fassung des Art. I und der Abs. 3 des § 93, soweit er sich auf den Abs. 1 bezieht, sowie der Art. II treten mit dem 1. Jänner 1977 in Kraft.
+(3) Bei den Ehen, die zwischen dem 1. Jänner und dem 31. Dezember 1976 geschlossen werden, erwirbt die Frau wie bisher den Familiennamen des Mannes.
