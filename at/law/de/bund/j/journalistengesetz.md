@@ -13,10 +13,11 @@ language_status: "official"
 # Journalistengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12092353","since":"1955-08-05","amended_by":"BGBl. Nr. 158/1955"} -->
+<!-- {"label":"§ 1","id":"NOR12161616","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
 
-Geltungsgebiet des Gesetzes
-§ 1.
+**Abschnitt 1**
+**Angestellte Journalisten**
+**§ 1.**
 (1) Die Vorschriften dieses Gesetzes gelten für alle mit der Verfassung des Textes oder mit der Zeichnung von Bildern betrauten Mitarbeiter einer Zeitungsunternehmung, die mit festen Bezügen angestellt sind und diese Tätigkeit nicht bloß als Nebenbeschäftigung ausüben (Redakteure, Schriftleiter).
 (2) Die Vorschriften dieses Gesetzes gelten sinngemäß für die Mitarbeiter einer Nachrichtenagentur, einer Rundfunkunternehmung (Ton- oder Bildfunk) oder einer Filmunternehmung, die mit der Gestaltung des Textes oder mit der Herstellung von Bildern (Laufbildern) über aktuelles Tagesgeschehen betraut und mit festen Bezügen angestellt sind und diese Tätigkeit nicht bloß als Nebenbeschäftigung ausüben.
 
@@ -87,10 +88,9 @@ Wechsel der politischen Richtung
 (4) Das Gericht ist an die Entscheidung des Schiedsgerichtes gebunden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12092365","since":"1920-02-29"} -->
+<!-- {"label":"§ 13","id":"NOR12161617","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
 
-Schluß- und Übergangsbestimmungen
-§ 13.
+**§ 13.**
 Insoweit in diesem Gesetze nichts anderes bestimmt ist, bleiben die bestehenden Vorschriften über das Dienstverhältnis der Redakteure unberührt.
 
 ## § 14
@@ -105,12 +105,78 @@ Die Rechte, die den Redakteuren auf Grund dieses Gesetzes zustehen, können durc
 **§ 15.**
 Die Vorschriften dieses Gesetzes finden auch auf die am Tage des Wirksamkeitsbeginnes dieses Gesetzes bestehenden Arbeitsverhältnisse der Redakteure Anwendung.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR12092369","since":"1920-02-29"} -->
+## § 16
+<!-- {"label":"§ 16","id":"NOR12161618","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
 
-§ 17.
+**Abschnitt 2**
+**Ständige freie Mitarbeiter**
+§ 16. (1) Ständiger freier Mitarbeiter im Sinne dieses Bundesgesetzes ist: wer – ohne in einem Arbeitsverhältnis zu stehen – in einem Medienunternehmen oder Mediendienst (ausgenommen im Österreichischen Rundfunk im Sinne des Bundesgesetzes BGBl. Nr. 379/1984) an der inhaltlichen Gestaltung eines Mediums oder der Mitteilungen eines Mediendienstes journalistisch mitwirkt, sofern er diese journalistische Tätigkeit ständig und nicht bloß als Nebenbeschäftigung ausübt, im wesentlichen persönlich erbringt und über keine unternehmerische Struktur verfügt.
+(2) Die in diesem Bundesgesetz verwendeten Begriffe „Medium“, „Medienunternehmen“ und „Mediendienst“ sind im Sinne des § 1 Z 1, 6 und 7 des Mediengesetzes, BGBl. Nr. 314/1981, zu verstehen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12161619","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+**Abschluß von Gesamtverträgen für ständige freie Mitarbeiter**
+§ 17. (1) Durch Gesamtverträge können die Honorarbedingungen und Aufwandsersätze der ständigen freien Mitarbeiter im Sinne des § 16 sowie die Rechtsbezeichnungen der Gesamtvertragsparteien geregelt werden. Die Gesamtverträge bedürfen der Schriftform.
+(2) Zum Abschluß von Gesamtverträgen sind kollektivvertragsfähige juristische Personen befugt. Wird einer auf freiwilliger Mitgliedschaft beruhenden Berufsvereinigung die Kollektivvertragsfähigkeit zuerkannt und schließt diese einen Gesamtvertrag ab, so verliert die in Betracht kommende gesetzliche Interessenvertretung hinsichtlich der Mitglieder der Berufsvereinigung die Fähigkeit zum Abschluß von Gesamtverträgen für die Dauer der Geltung und für den Geltungsbereich des von der Berufsvereinigung abgeschlossenen Gesamtvertrages.
+(3) Die Bestimmungen in Gesamtverträgen können durch Einzelvertrag weder aufgehoben noch beschränkt werden. Sondervereinbarungen sind, sofern sie der Gesamtvertrag nicht ausschließt, nur gültig, soweit sie für die ständigen freien Mitarbeiter im Sinne des § 16 günstiger sind oder Angelegenheiten betreffen, die im Gesamtvertrag nicht geregelt sind.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12161620","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+**Geltungsbereich und Gesamtverträge**
+§ 18. (1) Der Gesamtvertrag erstreckt sich, sofern er nicht anderes bestimmt, innerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches auf ständige freie Mitarbeiter im Sinne des § 16 und auf Medienunternehmen (Mediendienste), die zur Zeit des Abschlusses des Gesamtvertrages Mitglieder einer am Gesamtvertrag beteiligten Körperschaft waren oder später werden (Vertragsparteien).
+(2) Geht der Betrieb oder ein Teil des Betriebes eines Medienunternehmens (Mediendienstes), das (der) einem Gesamtvertrag unterliegt, auf einen Dritten über, so erstreckt sich der Gesamtvertrag auch auf diesen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12161621","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+**Rechtswirkungen der Gesamtverträge**
+§ 19. (1) Der Gesamtvertrag gilt, soweit er nicht die Rechtsbeziehungen zwischen den Vertragsparteien regelt, innerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches als Bestandteil der Verträge, die zwischen den ständigen freien Mitarbeitern im Sinne des § 16 und dem Medienunternehmen (Mediendienst) abgeschlossen werden.
+(2) Enthält der Gesamtvertrag keine Vorschriften über seinen Wirksamkeitsbeginn, so beginnen seine Rechtswirkungen mit dem auf die Kundmachung im „Amtsblatt zur Wiener Zeitung“ folgenden Tag.
+(3) Die Rechtswirkungen des Gesamtvertrages treten auch für nichtvertragsangehörige ständige freie Mitarbeiter im Sinne des § 16 ein, die von einem vertragsangehörigen Medienunternehmen (Mediendienst) beschäftigt werden. Dies gilt jedoch nur solange, als für diese ständigen freien Mitarbeiter im Sinne des § 16 nicht ein anderer Gesamtvertrag abgeschlossen wird.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12161622","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+**Hinterlegung und Kundmachung von Gesamtverträgen**
+§ 20. (1) Jeder Gesamtvertrag ist innerhalb von vierzehn Tagen nach seinem Abschluß von der daran beteiligten Interessenvertretung der ständigen freien Mitarbeiter im Sinne des § 16 in zwei gleichlautenden Ausfertigungen, die von den vertragsschließenden Parteien ordungsgemäß gezeichnet sein müssen, beim Bundesministerium für Arbeit, Gesundheit und Soziales unter Angabe der Anschriften der vertragsschließenden Parteien zu hinterlegen. Auch die an dem Gesamtvertrag beteiligte Interessenvertretung der Medienunternehmen (Mediendienste) ist berechtigt, die von ihr abgeschlossenen Gesamtverträge beim Bundesministerium für Arbeit, Gesundheit und Soziales zu hinterlegen.
+(2) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat eine Ausfertigung des bei ihr hinterlegten Gesamtvertrages dem Hinterleger mit der Bestätigung der durchgeführten Hinterlegung zurückzustellen; eine Ausfertigung ist einem Register der Gesamtverträge einzuverleiben.
+(3) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat den Abschluß eines jeden bei ihm hinterlegten Gesamtvertrages durch Einschaltung im „Amtsblatt zur Wiener Zeitung“ binnen einer Woche nach Vorlage des Gesamtvertrages kundzumachen. Die Kosten der Kundmachung sind von den vertragschließenden Parteien zu gleichen Teilen zu tragen. Weiters hat das Bundesministerium für Arbeit, Gesundheit und Soziales jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung des Gesamtvertrages mit Angabe des Datums seiner Kundmachung im „Amtsblatt zur Wiener Zeitung“ und der Zahl der Registereintragung unverzüglich zu übermitteln.
+(4) Der Hinterleger eines Gesamtvertrages hat je eine Ausfertigung des Gesamtvertrages dem Österreichischen Statistischen Zentralamt in Wien und den nach dem Geltungsbereich des Gesamtvertrages in Betracht kommenden Interessenvertretungen im Medienbereich, sofern diese nicht selbst Vertragsparteien sind, zu übermitteln.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12161623","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+**Abänderung und Verlängerung von Gesamtverträgen**
+§ 21. § 20 gilt sinngemäß auch für Abänderungen und Verlängerungen von Gesamtverträgen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12161624","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+**Geltungsdauer und Verlängerung von Gesamtverträgen**
+§ 22. (1) Enthält der Gesamtvertrag keine Vorschriften über seine Geltungsdauer, so kann er nach Ablauf eines Jahres jederzeit mit einer Frist von drei Monaten zum Letzten eines Kalendermonates gekündigt werden. Die Kündigung bedarf zu ihrer Rechtswirksamkeit der Schriftform und hat gegenüber der anderen Vertragspartei durch eingeschriebenen Brief zu erfolgen.
+(2) Die kündigende Partei hat dem Bundesministerium für Arbeit, Gesundheit und Soziales binnen drei Tagen nach Ablauf der Kündigungsfrist das Erlöschen des Gesamtvertrages anzuzeigen. Zu dieser Anzeige ist auch die andere Vertragspartei berechtigt.
+(3) Verliert eine Berufsvereinigung die Kollektivvertragsfähigkeit, so erlöschen die von ihr abgeschlossenen Gesamtverträge mit dem Tag, an dem die Entscheidung über das Erlöschen der Kollektivvertragsfähigkeit im „Amtsblatt zur Wiener Zeitung“ kundgemacht wird.
+(4) Ein von einer gesetzlichen Interessenvertretung abgeschlossener Gesamtvertrag erlischt für die Mitglieder einer zum Abschluß eines Gesamtvertrages fähigen Berufsvereinigung mit dem Tag, an dem ein von der Berufsvereinigung abgeschlossener Gesamtvertrag wirksam wird.
+(5) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat das Erlöschen des Gesamtvertrages jeweils binnen einer Woche nach dem Einlangen der Anzeige gemäß Abs. 2 sowie nach dem in Abs. 3 und 4 bezeichneten Tag im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Kosten der Kundmachung sind von den Vertragsparteien des erloschenen Gesamtvertrages zu gleichen Teilen zu tragen.
+(6) Das Erlöschen des Gesamtvertrages ist vom Bundesministerium für Arbeit, Gesundheit und Soziales im Kataster der Gesamtverträge vorzumerken.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12161625","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+**Nachwirkung**
+§ 23. Die Rechtswirkungen des Gesamtvertrages bleiben nach seinem Erlöschen für Vertragsverhältnisse, die unmittelbar vor seinem Erlöschen durch ihn erfaßt waren, so lange aufrecht, als für diese Vertragsverhältnisse nicht ein neuer Gesamtvertrag wirksam oder nicht ein neuer Einzelvertrag abgeschlossen wird.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12161626","since":"1999-09-01","amended_by":"BGBl. I Nr. 178/1999"} -->
+
+Abschnitt 3
+Inkrafttreten und Vollziehung
+§ 24.
 (1) Dieses Gesetz tritt mit dem Tage seiner Kundmachung in Wirksamkeit.
-(2) Mit dessen Durchführung sind die Staatssekretäre für Justiz, für soziale Verwaltung und für Inneres und Unterricht betraut.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
+(3) Die Bezeichnung Abschnitt 1, die Überschrift zu § 1, die Bezeichnung Abschnitt 2 samt den §§ 16 bis 23 sowie die Bezeichnung Abschnitt 3, die Überschrift zu § 24 und § 24 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/1999, treten mit 1. September 1999 in Kraft. (Anm.: In der Aufzählung fehlt der Entfall der Überschrift des § 13 sowie die Bezeichnung § 24 Abs. 1.)
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12160959","since":"1984-01-01"} -->
