@@ -63,6 +63,100 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12093438","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**ABSCHNITT II.**
+**Umfang der Versicherung.**
+**1. UNTERABSCHNITT.**
+**Pflichtversicherung.**
+**Vollversicherung.**
+§ 4. (1) In der Kranken-, Unfall- und Pensionsversicherung sind auf Grund dieses Bundesgesetzes versichert (vollversichert), wenn die betreffende Beschäftigung weder gemäß den §§ 5 und 6 von der Vollversicherung ausgenommen ist, noch nach § 7 nur eine Teilversicherung begründet:
+- 1. die bei einem oder mehreren Dienstgebern beschäftigten Dienstnehmer;
+- 2. die in einem Lehrverhältnis stehenden Personen (Lehrlinge);
+- 3. die im Betrieb der Eltern, Großeltern, Wahl- oder Stiefeltern ohne Entgelt regelmäßig beschäftigten Kinder, Enkel, Wahl- oder Stiefkinder, die das 17. Lebensjahr vollendet haben und keiner anderen Erwerbstätigkeit hauptberuflich nachgehen, alle diese soweit es sich nicht um eine Beschäftigung in einem land- oder forstwirtschaftlichen oder gleichgestellten Betrieb (§ 27 Abs. 2) handelt;
+- 4. die zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf nach Abschluß dieser Hochschulbildung beschäftigten Personen, wenn die Ausbildung nicht im Rahmen eines Dienst- oder Lehrverhältnisses erfolgt, jedoch mit Ausnahme der Volontäre;
+- 5. Schüler (Schülerinnen), die in Ausbildung zum Krankenpflegefachdienst oder zum medizinisch-technischen Fachdienst im Sinne des Krankenpflegegesetzes, BGBl. Nr. 102/1961, stehen, bzw. Studierende an einer medizinisch-technischen Akademie nach dem MTD-Gesetz, BGBl. Nr. 460/1992, oder an einer Hebammenakademie nach dem Hebammengesetz, BGBl. Nr. 310/1994;
+- 6. die den Dienstnehmern im Sinne des Abs. 3 gleichgestellten Personen;
+- 7. die Heimarbeiter und die diesen nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen;
+- 8. Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt;
+- 9. Personen mit österreichischer Staatsbürgerschaft, die von einer Entwicklungshilfeorganisation gemäß § 1 Abs. 2 des Entwicklungshilfegesetzes, BGBl. Nr. 474/1974, im Rahmen der Entwicklungshilfe als Entwicklungshelfer oder Experte beschäftigt bzw. ausgebildet werden;
+- 10. Personen, die an einer Eignungsausbildung im Sinne der §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen;
+- 11. Schüler und Studenten (§ 8 Abs. 1 Z 3 lit. h und i), die eine im Rahmen des Lehrplanes bzw. der Studienordnung vorgeschriebene oder übliche praktische Tätigkeit ausüben, wenn diese Tätigkeit nicht im Rahmen eines Dienst- oder Lehrverhältnisses ausgeübt wird;
+- 12. Personen, die eine Geldleistung gemäß § 4 des Militärberufsförderungsgesetzes, BGBl. Nr. 524/1994, beziehen;
+- 13. geistliche Amtsträger der Evangelischen Kirchen AB und HB hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Lehrvikare, Pfarramtskandidaten, Diakonissen und die Mitglieder der evangelischen Kirchenleitung, letztere soweit sie nicht ehrenamtlich tätig sind.
+(2) Dienstnehmer im Sinne dieses Bundesgesetzes ist, wer in einem Verhältnis persönlicher und wirtschaftlicher Abhängigkeit gegen Entgelt beschäftigt wird; hiezu gehören auch Personen, bei deren Beschäftigung die Merkmale persönlicher und wirtschaftlicher Abhängigkeit gegenüber den Merkmalen selbständiger Ausübung der Erwerbstätigkeit überwiegen.
+(3) Den Dienstnehmern stehen, soweit im folgenden nichts Besonderes bestimmt wird, gleich:
+- 1. selbständige Hebammen mit Bewilligung zur freiberuflichen Berufsausübung;
+- 2. in der Krankenpflege selbständig erwerbstätige Personen, die zur Berufsausübung nach den hiefür geltenden Vorschriften berechtigt sind, wenn sie in Ausübung ihres Berufes keine Angestellten beschäftigen;
+- 3. selbständige Lehrer und Erzieher, ferner selbständige Musiker, Artisten und Kabarettisten, alle diese, wenn die betreffende Beschäftigung ihren Hauptberuf und die Hauptquelle ihrer Einnahmen bildet und wenn sie in Ausübung ihres Berufes keine Angestellten beschäftigen;
+- 4. selbständige Pecher, das sind Personen, die, ohne auf Grund eines Dienst- oder Lehrverhältnisses beschäftigt zu sein, durch Gewinnung von Harzprodukten in fremden Wäldern eine saisonmäßig wiederkehrende Erwerbstätigkeit ausüben, sofern sie dieser Erwerbstätigkeit in der Regel ohne Zuhilfenahme familienfremder Arbeitskräfte nachgehen;
+- 5. Markthelfer, die auf den Märkten amtlich zugelassen sind, in keinem Dienstverhältnis stehen, auch nicht Bedienstete einer Gemeinde sind und nicht selbst Dienstnehmer beschäftigen, wenn sie nach den Vorschriften einer Marktordnung zu Arbeitspartien mit einem geschäftsführenden Partieführer zusammengefaßt sind, dem der Verkehr mit den öffentlich-rechtlichen Dienststellen sowie mit den Auftraggebern obliegt;
+- 6. Gepäckträger, die im Sinne der Eisenbahn-Verkehrsordnung von der Eisenbahnverwaltung bestellt sind oder einer Gepäckträgergemeinschaft der Österreichischen Bundesbahnen angehören;
+- 7. Bergführer und Fremdenführer, wenn sie diese Tätigkeit auf Grund einer behördlich erteilten Bewilligung im Hauptberuf selbständig ausüben und auf Grund dieser Tätigkeit nicht Mitglieder einer Kammer der gewerblichen Wirtschaft sind;
+- 8. öffentliche Verwalter, wenn sie nicht unmittelbar vor ihrer Bestellung zu öffentlichen Verwaltern ausschließlich selbständig erwerbstätig gewesen sind;
+- 9. selbständige Winzer, das sind Personen, die, ohne auf Grund eines Dienst- oder Lehrverhältnisses beschäftigt zu sein, durch Bearbeitung fremder Weingärten eine Erwerbstätigkeit ausüben, sofern sie dieser Erwerbstätigkeit in der Regel ohne Zuhilfenahme familienfremder Arbeitskräfte nachgehen;
+- 10. Vorstandsmitglieder (Geschäftsleiter) von Aktiengesellschaften, Sparkassen, Landeshypothekenbanken sowie Versicherungsvereinen auf Gegenseitigkeit und hauptberufliche Vorstandsmitglieder (Geschäftsleiter) von Kreditgenossenschaften, alle diese, soweit sie in dieser Tätigkeit nicht schon aufgrund anderer bundesgesetzlicher Vorschriften in der Kranken-, Unfall- und Pensionsversicherung pflichtversichert sind;
+- 11. Personen hinsichtlich ärztlicher Tätigkeiten im Sinne des § 20a Abs. 1 des Ärztegesetzes 1984, BGBl. Nr. 373, sowie Personen hinsichtlich tierärztlicher Tätigkeiten im Sinne des § 15 Abs. 7 des Tierärztegesetzes 1975, BGBl. Nr. 16.
+(Anm.: Z 12 aufgehoben durch BGBl. Nr. 411/1996)
+(4) In der Kranken-, Unfall- und Pensionsversicherung sind auf Grund dieses Bundesgesetzes nach Maßgabe des § 5a auch Personen versichert, die sich auf bestimmte oder unbestimmte Zeit zu Dienstleistungen für
+- 1. einen Auftraggeber (Dienstgeber) im Rahmen seines Geschäftsbetriebes, seiner Gewerbeberechtigung, seiner berufsrechtlichen Befugnis (Unternehmen, Betrieb usw.) oder seines statutenmäßigen Wirkungsbereiches (Vereinsziel usw.), mit Ausnahme der bäuerlichen Nachbarschaftshilfe,
+- 2. eine Gebietskörperschaft oder eine sonstige juristische Person des öffentlichen Rechts bzw. die von ihnen verwalteten Betriebe, Anstalten, Stiftungen oder Fonds (im Rahmen einer Teilrechtsfähigkeit)
+verpflichten, ohne Dienstnehmer im Sinne des Abs. 2 zu sein, und aus dieser Tätigkeit ein Entgelt beziehen, sofern sie nicht bereits auf Grund dieser Tätigkeit der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegen bzw. unterliegen könnten (§ 2 Abs. 1 FSVG).
+(5) In der Kranken-, Unfall- und Pensionsversicherung sind auf Grund dieses Bundesgesetzes nach Maßgabe des § 5a auch Personen versichert, die infolge einer oder mehrerer vertraglichen Vereinbarungen dienstnehmerähnlich für einen Auftraggeber (Gebietskörperschaft) im Sinne des Abs. 4 Z 1 oder 2 gegen Entgelt beschäftigt sind, sofern sie nicht bereits auf Grund dieser Tätigkeit der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegen bzw. unterliegen könnten (§ 2 Abs. 1 FSVG). Die zur Beurteilung der Dienstnehmerähnlichkeit insbesondere zu prüfende Regelmäßigkeit der Beschäftigung ist jedenfalls dann anzunehmen, wenn
+- 1. mit diesem Auftraggeber (Gebietskörperschaft) innerhalb der letzten sechs vor dem Abschluß der Vereinbarung liegenden aufeinanderfolgenden Kalendermonate, wobei der Kalendermonat der Vereinbarung mitzuzählen ist, mehr als drei Vereinbarungen abgeschlossen wurden oder
+- 2. die mit dem Auftraggeber (Gebietskörperschaft) vereinbarte Tätigkeit sich über mehr als zwei Kalendermonate erstreckt.
+(6) Eine Pflichtversicherung gemäß Abs. 1 schließt für dieselbe Tätigkeit (Leistung) eine Pflichtversicherung gemäß Abs. 4 und 5, eine Pflichtversicherung gemäß Abs. 4 schließt für dieselbe Tätigkeit (Leistung) eine Pflichtversicherung gemäß Abs. 5 aus.
+(7) Ist ein Dienstnehmer (Auftragnehmer) im Sinne des Abs. 2, 4 oder 5 für mehrere rechtlich selbständige Dienstgeber (Auftraggeber) tätig
+- 1. die im Sinne des § 228 Abs. 3 des Handelsgesetzbuches verbunden oder diesen vergleichbar zu wirtschaftlichen Zwecken zusammengefaßt sind oder
+- 2. die Absprachen über die jeweilige Inanspruchnahme des Dienstnehmers (Auftragnehmers) zu einem gemeinsamen Zweck getroffen haben,
+so gelten diese für die Feststellung der Pflichtversicherung gemäß § 4 Abs. 4, 5 und § 5 Abs. 2 letzter Satz als ein einziger Dienstgeber (Auftraggeber).
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12093439","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Ausnahmen von der Vollversicherung.**
+§ 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
+- 1. Die Kinder, Enkel, Wahlkinder, Stiefkinder und Schwiegerkinder eines selbständigen Landwirtes im Sinne des § 2 Abs. 1 Z. 1 des Bauern-Sozialversicherungsgesetzes, wenn sie hauptberuflich in dessen land(forst)wirtschaftlichem Betrieb beschäftigt sind;
+- 2. Dienstnehmer, ihnen gemäß § 4 Abs. 1 Z 6 gleichgestellte Personen, ferner Heimarbeiter und ihnen gleichgestellte Personen sowie Personen gemäß § 4 Abs. 1 Z 11 hinsichtlich einer Beschäftigung, die nach Abs. 2 als geringfügig anzusehen ist;
+  - 3. a) Dienstnehmer hinsichtlich einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zum Bund, zu einem Bundesland, einem Bezirk oder einer Gemeinde sowie zu von diesen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds, ferner die dauernd angestellten Dienstnehmer der gesetzlich anerkannten Religionsgesellschaften und die dauernd angestellten Dienstnehmer und die Vorstandsmitglieder der Z-Länderbank Bank Austria Aktiengesellschaft, der Anteilsverwaltung-Zentralsparkasse und der Salzburger Sparkasse sowie deren Rechtsnachfolger alle diese, wenn
+    - aa) ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht und
+    - bb) sie im Erkrankungsfalle Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben;
+  - b) nicht schon unter lit. a fallende Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis, das die Krankenversicherung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter oder bei der Versicherungsanstalt der österreichischen Eisenbahnen begründet, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht;
+- 4. Universitäts(Hochschul)assistenten, soweit sie nicht unter Z 3 fallen, und die Angestellten des Dorotheums, soweit sie im pragmatischen Dienstverhältnis stehen oder der vom Vorstand des Dorotheums erlassenen und vom Kuratorium genehmigten Dienstordnung unterliegen;
+- 5. die Lehrenden an Einrichtungen, die vorwiegend Erwachsenenbildung im Sinne des § 1 Abs. 2 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, betreiben, sofern diese Tätigkeit nicht den Hauptberuf und die Hauptquelle ihrer Einnahmen bildet;
+- 6. die ständigen Arbeiter des Hauptmünzamtes, die den Bestimmungen über die Ruhe- und Versorgungsgenüsse der Münzarbeiterschaft sowie deren Hinterbliebenen unterstellt sind;
+- 7. Priester der Katholischen Kirche hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie, alle diese Personen, wenn sie nicht in einem Dienstverhältnis zu einer anderen Körperschaft (Person) als ihrer Kirche bzw. deren Einrichtungen (Orden, Kongregation, Anstalt der Evangelischen Diakonie) stehen;
+- 8. Notariatskandidaten im Sinne des Notarversicherungsgesetzes 1972, hinsichtlich einer Beschäftigung, welche die Pensionsversicherung für das Notariat begründet, sowie Rechtsanwaltsanwärter;
+- 9. Dienstnehmer nicht österreichischer Staatsangehörigkeit hinsichtlich einer Beschäftigung bei Dienstgebern, denen Exterritorialität zukommt;
+- 10. den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit gleichgestellte Zwischenmeister (Stückmeister), die als solche in der Gewerblichen Selbständigenkrankenversicherung versichert sind;
+- 11. Zeitsoldaten im Sinne des Wehrgesetzes 1990, BGBl. Nr. 305,
+  - a) hinsichtlich einer Beschäftigung (Ausbildung), die die Teilversicherung in der Kranken- und in der Pensionsversicherung gemäß § 8 Abs. 1 Z 5 begründet;
+  - b) die gemäß § 8 Abs. 1 Z 1 lit. e in der Krankenversicherung teilversichert sind;
+- 12. in einem befristeten öffentlich-rechtlichen Dienstverhältnis ohne Pensionsanwartschaft zu einem Land (zur Gemeinde Wien) stehende Mitglieder von unabhängigen Verwaltungssenaten, wenn sie zum Zweck der Ausübung der Mitgliedschaft zum unabhängigen Verwaltungssenat in einem pensionsversicherungsfreien Dienstverhältnis gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und die Zeit dieses Karenzurlaubes für den Ruhegenuß wirksam ist;
+- 13. gemäß § 4 Abs. 4 oder 5 in Unternehmen, die mindestens wöchentlich erscheinende periodische Druckwerke, die auf Grund ihres Inhaltes über den Kreis der reinen Fachpresse hinausreichen sowie vorwiegend der politischen, allgemein wirtschaftlichen oder kulturellen Information und Meinungsbildung dienen und weder Kundenzeitschriften noch Presseorgane von Interessenvertretungen sein dürfen, herstellen oder vertreiben, Beschäftigte, die diese periodischen Druckwerke vertreiben oder zustellen;
+- 14. gemäß § 4 Abs. 4 oder 5 tätige Amateursportler und -trainer, sofern diese Tätigkeit nicht den Hauptberuf und die Hauptquelle ihrer Einnahmen bildet;
+- 15. gemäß § 4 Abs. 4 oder 5 tätige Kunstschaffende, sofern diese Tätigkeit nicht den Hauptberuf und die Hauptquelle ihrer Einnahmen bildet.
+(2) Eine Beschäftigung gilt als geringfügig im Sinne des Abs. 1 Z. 2,
+- a) wenn sie für eine kürzere Zeit als für eine Woche vereinbart ist und dem Dienstnehmer für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens 173 S (Anm. 1) gebührt,
+- b) wenn sie für mindestens eine Woche oder auf unbestimmte Zeit vereinbart ist und dem Dienstnehmer ohne Rücksicht auf die Zahl der Arbeitstage als wöchentliches Entgelt höchstens 520 S (Anm. 2) oder als monatliches Entgelt höchstens 2 261 S (Anm. 3) gebührt,
+- c) wenn das Entgelt nicht nach zeitlichen Abschnitten, sondern nach einem anderen Maßstab (Akkordlohn, Stücklohn, Leistungen Dritter) vereinbart ist und dem Dienstnehmer in einem Kalendermonat ein Entgelt von höchstens 2 261 S (Anm. 3) gebührt.
+Eine Beschäftigung, die in den in Betracht kommenden Zeitabschnitten ein die obigen Ansätze nicht übersteigendes Entgelt ergibt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit), gilt nicht als geringfügig; ferner gilt eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, nicht als geringfügig, außer für die Dauer der Beschäftigungsverbote gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, und eines Karenzurlaubes gemäß den §§ 15, 15a, 15b und 15d des Mutterschutzgesetzes und den §§ 2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, bei Anspruch auf Wochengeld bzw. auf Karenzurlaubsgeld gemäß den §§ 26 und 26a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609. Als geringfügig gilt ferner nicht eine auf unbestimmte Zeit vereinbarte Beschäftigung, wenn das daraus gebührende Entgelt nur deshalb nicht mehr als 2 261 S (Anm. 3) in einem Monat oder 520 S (Anm. 2) in einer Woche beträgt, weil die Beschäftigung im Laufe des betreffenden Monats oder der betreffenden Woche begonnen hat, geendet hat oder unterbrochen wurde. An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Weiters gelten Beschäftigungen nicht als geringfügig, wenn in einem Kalendermonat die Summe der Entgelte aus einem Dienstverhältnis gemäß § 4 Abs. 2 und Vereinbarungen gemäß § 4 Abs. 4 und 5 zu ein und demselben Auftraggeber (Dienstgeber) den Betrag gemäß § 5 Abs. 2 lit. c übersteigt.
+(_______________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 287 S
+Anm. 2: für 1997: 859 S
+Anm. 3: für 1997: 3 740 S)
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12093440","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Versicherungsgrenze für die gemäß § 4 Abs. 4 und 5 Versicherten**
+§ 5a. (1) Eine Versicherung gemäß § 4 Abs. 4 oder 5 tritt nur dann ein, wenn der Teil des auf einen Kalendermonat entfallenden vereinbarten Entgeltes, der sich aus der Teilung des gesamten vereinbarten Entgeltes durch die Anzahl der für die Tätigkeit (Erbringung der Leistung) vereinbarten Kalendermonate ergibt (monatliches Entgelt), den Betrag von 7 000 S übersteigt. Dabei sind auch Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
+(2) Abweichend von Abs. 1 sind Personen gemäß § 4 Abs. 4 oder 5 auch dann versichert, wenn
+- 1. in einem Kalendermonat die Summe der monatlichen Entgelte (Abs. 1) aus mehreren Vereinbarungen gemäß § 4 Abs. 4 und 5, die mit ein und demselben Auftraggeber (Dienstgeber) abgeschlossen wurden, den Betrag gemäß Abs. 1 übersteigt oder
+- 2. die Höhe des vereinbarten Entgeltes und/oder die Dauer der vereinbarten Tätigkeit (Leistungserbringung) zum Zeitpunkt des Beginnes der Pflichtversicherung nicht feststeht oder
+- 3. in einem Kalendermonat die Summe der Entgelte aus einem oder mehreren Dienstverhältnissen gemäß § 4 Abs. 2 und Vereinbarungen gemäß § 4 Abs. 4 und 5 zu ein und demselben Auftraggeber (Dienstgeber) den Betrag gemäß § 5 Abs. 2 lit. c übersteigt;
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
 
@@ -872,6 +966,36 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 **Bewertung von Sachbezügen.**
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
+## § 51
+<!-- {"label":"§ 51","id":"NOR12093499","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Allgemeine Beiträge für Vollversicherte.**
+§ 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 und 5 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
+- 1. in der Krankenversicherung
+  - a) für Dienstnehmer, deren Beschäftigungsverhältnis durch das Angestelltengesetz, BGBl. Nr. 292/1921, Gutsangestelltengesetz, BGBl. Nr. 538/1923, Journalistengesetz, StGBl. Nr. 88/1920, oder Schauspielergesetz, BGBl. Nr. 441/1922, geregelt ist oder die gemäß § 14 Abs. 1 Z. 2 oder Abs. 4 zur Pensionsversicherung der Angestellten gehören sowie für Versicherte gemäß § 4 Abs. 1 Z 5, 9, 10, 12 und 13 6,3 vH
+  - b) für Dienstnehmer, die unter den Geltungsbereich des Entgeltfortzahlungsgesetzes fallen, für Dienstnehmer, die gemäß § 1 Abs. 3 des Entgeltfortzahlungsgesetzes davon ausgenommen sind und zur Pensionsversicherung der Arbeiter gehören, für alle Versicherten, auf die Art. II, III oder IV des Entgeltfortzahlungsgesetzes anzuwenden ist, sowie für Heimarbeiter 7,4 vH
+  - c) für Dienstnehmer, deren Beschäftigungsverhältnis dem Landarbeitsgesetz 1984, BGBl. Nr. 287,, unterliegt 7,4 vH
+  - d) für Vollversicherte gemäß § 4 Abs. 4 und 5 6 vH
+  - e) für die übrigen Vollversicherten 8,6 vH
+der allgemeinen Beitragsgrundlage;
+- 2. in der Unfallversicherung 1,4 vH
+der allgemeinen Beitragsgrundlage;
+  - 3. a) in der Pensionsversicherung der Arbeiter und Angestellten 18,5 vH,
+  - b) in der knappschaftlichen Pensionsversicherung 24,0 vH
+der allgemeinen Beitragsgrundlage.
+(2) Für die Lehrlinge verringert sich für die Dauer des ersten Lehrjahres der allgemeine Beitrag gemäß Abs. 1 Z 1 um 1,5 vH der allgemeinen Beitragsgrundlage.
+(3) Von den nach Abs. 1 festgesetzten Beiträgen entfallen, unbeschadet der Sondervorschrift des § 53:
+- 1. in der Krankenversicherung je die Hälfte auf den Versicherten und seinen Dienstgeber;
+- 2. in der Unfallversicherung der gesamte Beitrag auf den Dienstgeber;
+- 3. in der Pensionsversicherung, und zwar
+  - a) in der Pensionsversicherung der Arbeiter und Angestellten auf den Versicherten und dessen Dienstgeber je 9,25 vH,
+  - b) in der knappschaftlichen Pensionsversicherung auf den Versicherten 9,25 vH,
+auf dessen Dienstgeber 14,75 vH
+der allgemeinen Beitragsgrundlage.
+(4) Die Bestimmungen der Abs. 1 und 3 gelten auch für die in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5), für die pflichtversicherten Heimarbeiter und die diesen gleichgestellten Personen (§ 4 Abs. 1 Z. 7) sowie für Entwicklungshelfer und Experten (§ 4 Abs. 1 Z. 9) mit der Maßgabe, daß der auf den Dienstgeber entfallende Teil des Beitrages vom Träger der Einrichtung, in der die Ausbildung erfolgt, bzw. vom Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit bzw. von der Entwicklungshilfeorganisation, in der die Pflichtversicherten beschäftigt oder ausgebildet werden, zu tragen ist.
+(5) Für die den Dienstnehmern gleichgestellten Vollversicherten (§ 4 Abs. 1 Z 6 und Abs. 3) sind die Beiträge mit den gleichen Hundertsätzen der allgemeinen Beitragsgrundlage zu bemessen, wie sie für vollversicherte Dienstnehmer in der betreffenden Versicherung für die in Betracht kommende Versichertengruppe gemäß Abs. 1 festgesetzt sind. Diese Beiträge sind zur Gänze vom Versicherten zu tragen; jedoch haben die gemäß § 4 Abs. 3 Z 4 und 9 versicherten Personen gegenüber den Besitzern der Wälder, in denen die Gewinnung von Harzprodukten ausgeübt wird, bzw. gegenüber den Besitzern der Weingärten, in denen sie ihre Tätigkeit ausüben, die gemäß § 4 Abs. 3 Z 10 und 11 versicherten Personen gegenüber den Unternehmungen, bei denen sie tätig sind, Anspruch auf Erstattung der Hälfte der Beiträge.
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 775/1974)
+
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR12093500","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -1101,6 +1225,14 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 § 70. (1) Überschreitet in einem Beitragsjahr (§ 242 Abs. 6) bei einer versicherungspflichtigen Beschäftigung oder bei gleichzeitig ausgeübten versicherungspflichtigen Beschäftigungen oder bei versicherungspflichtigen Beschäftigungen und selbständigen Erwerbstätigkeiten in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung, wobei sich deckende Beitragsmonate nur einmal zu zählen sind, so gilt der Beitrag zur Pensionsversicherung, der auf den Überschreitungsbetrag entfällt, wenn nicht nach Abs. 2 Beiträge erstattet wurden, im Rahmen der Bestimmungen des § 77 Abs. 2 als Beitrag zur Höherversicherung; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen. Beitragsteile, die im Rahmen der Bestimmungen des § 77 Abs. 2 nicht als Beitrag zur Höherversicherung gelten, sind bei Anfall einer Leistung aus den Versicherungsfällen des Alters oder der geminderten Arbeitsfähigkeit aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) in halber Höhe zu erstatten.
 (2) Der (die) Versicherte kann bei sonstigem Ausschluß bis 31. Jänner eines jeden Kalenderjahres für im Vorjahr fällig gewordene Beiträge bei einem der beteiligten Versicherungsträger den Antrag stellen, ihm (ihr) den auf den Überschreitungsbetrag (Abs. 1) entfallenden Beitrag oder den gemäß § 77 Abs. 2 zur Höherversicherung nicht anrechenbaren Beitrag zu erstatten, wobei der halbe Beitragssatz nach Abs. 1 anzuwenden ist. Wird eine Pflichtversicherung, die in dem betreffenden Kalenderjahr eine Mehrfachversicherung bewirkt, erst nach Ablauf des betreffenden Kalenderjahres festgestellt, dann verlängert sich die Antragsfrist bis zum Ende des auf die Feststellung der Mehrfachversicherung folgenden Kalendermonates.
 (3) Der nach Abs. 1 oder Abs. 2 zu erstattende Betrag ist dem auszahlenden Versicherungsträger aus dem Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) zu ersetzen.
+
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR12093525","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Erstattung von Beiträgen in der Krankenversicherung**
+§ 70a. (1) Überschreitet bei einer oder mehreren Pflichtversicherungen nach diesem Bundesgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten mit dem halben Beitragssatz zu erstatten; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 1 lit. d und § 51b sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen.
+(2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
+(3) Der (die) Versicherte kann bei sonstigem Ausschluß bis 31. Jänner eines jeden Kalenderjahres für im Vorjahr fällig gewordene Beiträge bei einem der beteiligten Versicherungsträger den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Kalenderjahre gestellt werden. Er gilt so lange, als der (die) Versicherte bei dem Versicherungsträger versichert ist, bei welchem der Antrag gestellt wurde. Wird eine Pflichtversicherung, die in dem betreffenden Kalenderjahr eine Mehrfachversicherung bewirkt, erst nach dem Ablauf des betreffenden Kalenderjahres festgestellt, dann verlängert sich die Antragsfrist bis zum Ende des auf die Feststellung der Mehrfachversicherung folgenden Kalendermonats.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12093526","since":"1956-01-01"} -->

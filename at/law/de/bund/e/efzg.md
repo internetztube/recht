@@ -101,13 +101,13 @@ in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV 
 § 7. Gesetzliche Vorschriften, Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen, Arbeitsverträge, die den Anspruch auf Fortzahlung des Entgelts bei Arbeitsverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Wartezeit (§ 2 Abs. 1), Verschuldensgrad (§ 2 Abs. 1 und 5) oder Anspruchsdauer (§ 2 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt. Jedoch gelten für die Anspruchsdauer nach diesem Bundesgesetz dessen Bestimmungen an Stelle anderer Regelungen.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12097396","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR12112254","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
 
 **ABSCHNITT 2**
 **ERSTATTUNG DER ARBEITGEBERAUFWENDUNGEN**
 **Erstattungsbetrag**
 § 8. (1) Die Träger der gesetzlichen Krankenversicherung haben den Arbeitgebern
-- a) das an die in der gesetzlichen Krankenversicherung versicherten Arbeitnehmer nach diesem Bundesgesetz gemäß Artikel I, Abschnitt 1 § 2 Abs. 1, 2, 3a, 5 und 6, Artikel II (Hausgehilfen- und Hausangestelltengesetz) Z 1 § 10 Abs. 1, 2, 4 und 5, Artikel III (Hausbesorgergesetz) Z 1 § 14 Abs. 1, 2, 4 und 5 und Artikel IV (Berufsausbildungsgesetz) Z 1 § 17a Abs. 1, 2, 4 und 5 fortgezahlte Entgelt sowie
+- a) das an die in der gesetzlichen Krankenversicherung versicherten Arbeitnehmer nach diesem Bundesgesetz, ausgenommen Personen, die gemäß § 5 Abs. 2 letzter Satz des Allgemeinen Sozialversicherungsgesetzes als nicht geringfügig beschäftigt gelten, gemäß Artikel I, Abschnitt 1 § 2 Abs. 1, 2, 3a, 5 und 6, Artikel II (Hausgehilfen- und Hausangestelltengesetz) Z 1 § 10 Abs. 1, 2, 4 und 5, Artikel III (Hausbesorgergesetz) Z 1 § 14 Abs. 1, 2, 4 und 5 und Artikel IV (Berufsausbildungsgesetz) Z 1 § 17a Abs. 1, 2, 4 und 5 fortgezahlte Entgelt sowie
 - b) einen Pauschalbetrag
 zu erstatten (Erstattungsbetrag).
 (2) Als Pauschalbetrag (Abs. 1 lit. b) sind 27,2 vH des nach § 3 fortgezahlten Entgelts zu leisten.
@@ -152,13 +152,13 @@ In den Fällen der lit. a gilt Abs. 2 zweiter Satz sinngemäß.
 (2) Der Krankenversicherungsträger kann über die im Abs. 1 bezeichneten Fälle hinaus mit den einzelnen Arbeitgebern eine schriftliche Vereinbarung über die Vornahme der Aufrechnung treffen, wenn dies der Verwaltungsvereinfachung dient.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12097401","since":"1988-01-01","amended_by":"BGBl. Nr. 283/1988"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR12112255","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
 
 **Aufbringung der Mittel**
 § 13. (1) Die für die Leistung der Erstattungsbeträge erforderlichen Mittel sind aufzubringen
 - a) durch Beiträge der Arbeitgeber,
 - b) durch einen Beitrag der Allgemeinen Unfallversicherungsanstalt.
-(2) Die Arbeitgeber haben für jeden in der gesetzlichen Krankenversicherung versicherten Arbeitnehmer, soweit er vom Geltungsbereich dieses Bundesgesetzes erfaßt ist, einen Beitrag zu leisten.
+(2) Die Arbeitgeber haben für jeden in der gesetzlichen Krankenversicherung versicherten Arbeitnehmer, ausgenommen Personen, die gemäß § 5 Abs. 2 letzter Satz des Allgemeinen Sozialversicherungsgesetzes als nicht geringfügig beschäftigt gelten, soweit er vom Geltungsbereich dieses Bundesgesetzes erfaßt ist, einen Beitrag zu leisten.
 (3) Unbeschadet der Bestimmungen des § 16 beträgt die Höhe des Beitrages 2,8 vH der allgemeinen Beitragsgrundlage im Sinne des § 44 ASVG. Die auf den Kalendertag entfallende Beitragsgrundlage darf den im § 45 Abs. 1 ASVG bezeichneten Betrag nicht übersteigen.
 (4) Von den auf volle Schillinge gerundeten Sonderzahlungen im Sinne des § 49 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes sind Sonderbeiträge mit dem im Abs. 3 bezeichneten Hundertsatz zu entrichten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum sechzigfachen Betrag der gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes geltenden Höchstbeitragsgrundlage zu berücksichtigen.
 (5) Die Allgemeine Unfallversicherungsanstalt hat jährlich einen Beitrag in der Höhe von 1,5 v. H. der im abgelaufenen Kalenderjahr erwachsenen Aufwendungen an Erstattungsbeträgen zu leisten. Dieser Beitrag ist vorschußweise in monatlichen Raten dem beim Hauptverband errichteten Erstattungsfonds (§ 15) zu überweisen. Der Ausgleich ist innerhalb der ersten sechs Monate des folgenden Kalenderjahres vorzunehmen.
