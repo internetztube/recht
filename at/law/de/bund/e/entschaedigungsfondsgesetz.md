@@ -25,11 +25,26 @@ language_status: "official"
 (3) Der Fonds ist eine Einrichtung der Republik Österreich, unterliegt österreichischem Recht, besitzt eigene Rechtspersönlichkeit und dient ausschließlich gemeinnützigen Zwecken. Der Fonds hat seinen Sitz in Wien. Er ist von allen bundesgesetzlichen Abgaben befreit. Die Leistungen des Fonds erfolgen im Wege der Privatwirtschaftsverwaltung.
 (4) Mit der vollständigen Erfüllung seiner Aufgaben gilt der Fonds als aufgelöst.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40016488","since":"2001-05-28","amended_by":"BGBl. I Nr. 40/2001"} -->
+
+**Mittel des Fonds**
+§ 2. (1) Zur Durchführung seiner Aufgaben wird der Fonds mit einem Betrag von 210 Millionen US-Dollar ausgestattet. Dieser Betrag ist spätestens nach Ablauf von 30 Tagen zur Verfügung zu stellen, nachdem alle in den Vereinigten Staaten am 30. Juni 2001 anhängigen Klagen gegen Österreich oder österreichische Unternehmen, die sich aus oder im Zusammenhang mit der Zeit des Nationalsozialismus oder dem Zweiten Weltkrieg ergeben, abgewiesen worden sind. Davon ausgenommen sind Klagen betreffend vom Versöhnungsfonds, BGBl. I Nr. 74/2000, erfasster Ansprüche, Klagen auf Rückgabe von Kunstgegenständen sowie Klagen auf Naturalrestitutionen gegen Länder oder Gemeinden, sofern diese nicht von der Möglichkeit nach § 38 Gebrauch gemacht haben. Weiters verfügt der Fonds über jene Zinsen, welche durch die Veranlagung durch den Fonds ab dem oben genannten Stichtag für die gesamte Laufzeit des Fonds zum 3-Monats-Euribor-Satz anfallen. Der Fonds ist damit abschließend dotiert. Es besteht keine Nachschusspflicht.
+(1a) Eine Zuwendung an den Fonds bis zum Betrag von 60 Millionen US-Dollar kann auch aus jenen Beträgen erfolgen, die dem Bund gemäß § 69 Abs. 3 Nationalbankgesetz 1984, BGBl. Nr. 50/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 aus dem Geschäftsjahr 2000 zufließen. Der in Abs. 1 genannte Betrag von 210 Millionen US-Dollar bleibt hiedurch unverändert.
+(2) Zuwendungen an den Fonds unterliegen nicht der Erbschafts- und Schenkungssteuer oder ähnlichen bundesgesetzlichen finanziellen Belastungen mit gleichem Ziel oder gleicher Wirkung. Sie können als Betriebsausgaben geltend gemacht werden.
+(3) Erträge des Fondsvermögens und sonstige Einnahmen sind ausschließlich im Sinne des Fondszweckes zu verwenden. Dies schließt die notwendigen Personal-, Sach- und Verwaltungskosten des Fonds, einschließlich der Kosten des Antragskomitees, ein, soweit diese nicht aus dem Budget des Nationalfonds bestritten werden können.
+(4) Die zur Durchführung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte sind von den bundesgesetzlichen Rechtsgebühren befreit.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40016489","since":"2001-05-28"} -->
 
 **Organe des Fonds**
 § 3. (Verfassungsbestimmung) Die Organe des Fonds sind die Organe des Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus, BGBl. Nr. 432/1995 in der jeweils geltenden Fassung, und zwar das Kuratorium und der Generalsekretär. An die Stelle des Komitees tritt das Antragskomitee gemäß § 4. Die Besorgung der administrativen Aufgaben des Fonds und die Vertretung des Fonds nach außen erfolgen, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, gemäß den Grundsätzen des Bundesgesetzes über den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus, BGBl. Nr. 432/1995 in der jeweils geltenden Fassung.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40017645","since":"2001-05-28","amended_by":"BGBl. I Nr. 40/2001"} -->
+
+§ 3a. Der Fonds und der Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus sowie deren Organe haften nicht für Ersatzansprüche, die auf die Wahrnehmung der Aufgaben nach den Bundesgesetzen, die diese Fonds einrichten, gegründet werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40016490","since":"2001-05-28"} -->
