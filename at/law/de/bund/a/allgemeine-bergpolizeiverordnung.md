@@ -394,11 +394,6 @@ Abbau in Kohlengruben.
 
 § 62. Die Vorschriften der §§ 60 und 61 gelten sinngemäß auch für andere motorisch angetriebene Grubenfahrzeuge.
 
-## § 63
-<!-- {"label":"§ 63","id":"NOR40008661","since":"1999-01-01"} -->
-
-§ 63. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
-
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40008662","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -1741,11 +1736,6 @@ Allgemeines.
 § 254. (1) In schlagwettergefährdeten Gruben hat der Betriebsleiter Sorge zu tragen, daß belegte Grubenbaue, in denen das Auftreten von Schlagwettern nicht vollkommen ausgeschlossen ist, regelmäßig nach jeder länger als vier Stunden dauernden Unterbrechung des Ortsbetriebes vor dem Anfahren der Belegschaft durch die Grubenaufseher oder besonders beauftragte erfahrene Arbeiter (Wettermänner) auf das Vorhandensein von Schlagwettern untersucht werden.
 (2) Außerdem haben die zuständigen Grubenaufseher während der Schicht die Wetter der von ihnen befahrenen Belegörter zu untersuchen. Auch die Kürführer sind verpflichtet, ihr Arbeitsort sowohl vor Beginn der Arbeit als auch während der Schicht, insbesondere vor und nach dem Schießen und vor Wiederaufnahme der Arbeit nach Arbeitsunterbrechungen, auf Schlagwetter zu untersuchen.
 
-## § 255
-<!-- {"label":"§ 255","id":"NOR40008853","since":"1999-01-01"} -->
-
-§ 255. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
-
 ## § 256
 <!-- {"label":"§ 256","id":"NOR40008854","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -1935,11 +1925,6 @@ Schießvorschriften.
 <!-- {"label":"§ 289","id":"NOR40008887","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
 § 289. Für die Leitung der Gasschutzwehr ist eine Person zu bestellen, die hiefür die erforderlichen Kenntnisse und Erfahrungen aufweist. Die Bestellung ist der Berghauptmannschaft zu melden.
-
-## § 290
-<!-- {"label":"§ 290","id":"NOR40008888","since":"1999-01-01"} -->
-
-§ 290. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 291
 <!-- {"label":"§ 291","id":"NOR40008889","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
