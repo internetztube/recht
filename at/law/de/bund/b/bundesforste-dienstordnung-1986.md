@@ -350,7 +350,7 @@ erhöht sich um 50 vH.
 (BGBl. Nr. 594/1980, Art. I Z 13)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12103769","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 28","id":"NOR12104258","since":"1989-08-01","amended_by":"BGBl. Nr. 500/1989"} -->
 
 **Zuschläge zu den Verwendungszulagen**
 § 28. (1) Den Bediensteten, auf die § 14 Abs. 1 anzuwenden ist, gebührt nach Maßgabe der folgenden Bestimmungen ein Zuschlag zur Verwendungszulage. Die Höhe dieses Zuschlages richtet sich nach dem Grad der Arbeitsbelastung.
@@ -374,13 +374,18 @@ erhöht sich um 50 vH.
 - 1. Bediensteten des höheren forsttechnischen Dienstes der Verwendungsstufe A 3, die nicht Dienststellenleiter sind, auf die aber § 14 Abs. 1 anzuwenden ist, in dem für 50 Punkte vorgesehenen Ausmaß;
 - 2. Bediensteten des gehobenen Forstdienstes der Verwendungsstufe B 5 mit abgelegter Staatsprüfung für den Försterdienst, die nicht mit der Versehung eines Försterdienstbezirkes betraute Revierförster sind, auf die aber § 14 Abs. 1 anzuwenden ist, in dem für 8 Punkte vorgesehenen Ausmaß.
 (6) Wird ein Dienststellenleiter durch einen oder mehrere Bedienstete des höheren forsttechnischen Dienstes regelmäßig unterstützt, verringert sich die für den Zuschlag zur Verwendungszulage des Dienststellenleiters maßgebende Punktesumme um 20 Punkte. Wird ein mit der Versehung eines Försterdienstbezirkes betrauter Revierförster regelmäßig durch einen oder mehrere Bedienstete des gehobenen Forstdienstes oder des Forstbetriebs- und Forstschutzdienstes oder des Jagd- und Jagdschutzdienstes unterstützt, verringert sich die für den Zuschlag zur Verwendungszulage des Revierförsters maßgebende Punktesumme um 6 Punkte.
-(7) Der Zuschlag zur Verwendungszulage für Oberforstmeister, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ist nach der Summe der Punkte zu bemessen, die der Bemessung des Zuschlages zur Verwendungszulage der Dienststellenleiter des jeweiligen Inspektionsbereiches zugrunde liegen beziehungsweise zugrunde lägen, wobei Abs. 6 nicht anzuwenden ist.
+(7) Der Zuschlag zur Verwendungszulage für Oberforstmeister, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ist wie folgt zu bemessen:
+- 1. Für die Zeit bis zum 30. Juni 1992 richtet sich der Zuschlag zur Verwendungszulage nach der Summe der Punkte, die der Bemessung des Zuschlages zur Verwendungszulage der Dienststellenleiter des jeweiligen Inspektionsbereiches zugrunde liegen oder zugrunde lägen, wobei Abs. 6 nicht anzuwenden ist.
+- 2. Für die Zeit ab dem 1. Juli 1992 gebührt ein Zuschlag zur Verwendungszulage in dem für 470 Punkte vorgesehenen Ausmaß.
 (8) Den Bediensteten des Fischereidienstes und des Forstbetriebs- und Forstschutzdienstes der Verwendungsstufe D 1 gebührt ein Zuschlag zur Verwendungszulage in dem für 10 Punkte vorgesehenen Ausmaß.
 (9) Die Anzahl der Punkte für den Zuschlag zur Verwendungszulage der Bediensteten des Jagd- und Jagdschutzdienstes der Verwendungsstufe D 1 richtet sich nach Ausmaß und Art der Jagdgebietsfläche, der Arrondierung, der Höhenlage, der Begehbarkeit, der Anzahl der Fütterungen und dem Maß der Verwendung im sonstigen Forstbetrieb.
 (10) Die sich gemäß den vorstehenden Bestimmungen ergebende Punktesumme für einen Bediensteten ist ab 0,50 Punkten aufzurunden, ansonsten abzurunden. Abweichend davon ist die Punktesumme gemäß Abs. 7 ab 5 Punkten auf volle 10 Punkte aufzurunden, ansonsten auf volle 10 Punkte abzurunden.
 (11) Bediensteten des höheren forsttechnischen Dienstes der Verwendungsstufe A 3 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 30 beträgt. Bediensteten des gehobenen Forstdienstes der Verwendungsstufe B 5 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 6 beträgt.
 (12) Der Zuschlag zur Verwendungszulage beträgt
-- 1. für Oberforstmeister 19,80 S für jeden vollen Punkt;
+- 1. für Oberforstmeister
+  - a) bis einschließlich des 950. Punktes 19,80 S,
+  - b) ab dem 951. Punkt 4,00 S
+für jeden vollen Punkt;
 - 2. für Bedienstete der Verwendungsstufe A 3
   - a) bis einschließlich des 50. Punktes 106,00 S,
   - b) vom 51. bis einschließlich 65. Punkt 155,30 S,
@@ -403,12 +408,24 @@ für jeden vollen Punkt;
 (15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12103770","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 29","id":"NOR12104259","since":"1989-08-01","amended_by":"BGBl. Nr. 500/1989"} -->
 
 Dienstzulage
 § 29. (1) Den Bediensteten des gehobenen Forstdienstes, die mit der hauptverantwortlichen Leitung der Kanzlei einer Dienststelle betraut sind und die hiefür erforderlichen Kenntnisse durch Absolvierung eines Ausbildungslehrganges erworben haben, gebührt eine Dienstzulage.
 (2) Der Grundbetrag der Dienstzulage beträgt 2 118 S; er erhöht sich um den Betrag von 11,30 S für jeden Zuschlagspunkt, auf den der jeweilige Dienststellenleiter gemäß § 28 Anspruch hat beziehungweise hätte, wobei jedoch § 28 Abs. 6 nicht anzuwenden ist.
 (3) Auf die Einstellung der Dienstzulage ist § 28 Abs. 1 anzuwenden.
+(4) Ist das jeweilige Gehalt (einschließlich der in Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Bediensteten, der sich in der Gehaltsstufe 6 oder in einer höheren Gehaltsstufe befindet, niedriger als das Gehalt (einschließlich der in Z 2 angeführten Zulagen und erhöht um die im Abs. 5 angeführten Beträge), das einem Bediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der Verwendungsstufe B 3 zukommen würde, so gebührt dem Bediensteten eine Ergänzungszulage auf dieses Gehalt (einschließlich der in Z 2 angeführten Zulagen).
+Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
+- 1. beim jeweiligen Gehalt der im Abs. 1 angeführten Bediensteten:
+allfällige Dienstalterszulage, Verwendungszulage, Dienstzulage (Abs. 2) und allfällige Teuerungszulagen,
+- 2. beim Gehalt eines Bediensteten der Verwendungsstufe B 3:
+allfällige Dienstalterszulage, Verwendungszulage und allfällige Teuerungszulagen.
+(5) Bei der Anwendung des Abs. 4 sind dem Gehalt eines Bediensteten der Verwendungsstufe B 3 zuzurechnen:
+- 1. in den Gehaltsstufen 6 bis 10 der für Beamte der Dienstklassen
+III bis V,
+- 2. ab der Gehaltsstufe 11 der für Beamte der Dienstklassen VI bis
+IX
+im § 30 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12102100","since":"1986-06-12"} -->
