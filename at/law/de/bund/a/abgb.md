@@ -953,6 +953,11 @@ Beendigung der Sachwalterschaft (Kuratel)
 **Begriff von Sachen im rechtlichen Sinne.**
 § 285. Alles, was von der Person unterschieden ist, und zum Gebrauche der Menschen dient, wird im rechtlichen Sinne eine Sache genannt.
 
+## § 285a
+<!-- {"label":"§ 285a","id":"NOR12018011","since":"1988-07-01","amended_by":"BGBl. Nr. 179/1988"} -->
+
+§ 285a. Tiere sind keine Sachen; sie werden durch besondere Gesetze geschützt. Die für Sachen geltenden Vorschriften sind auf Tiere nur insoweit anzuwenden, als keine abweichenden Regelungen bestehen.
+
 ## § 286
 <!-- {"label":"§ 286","id":"NOR12018012","since":"1812-01-01"} -->
 
@@ -6694,6 +6699,11 @@ Absonderung des Vermögens in dem Falle:
 <!-- {"label":"§ 1332","id":"NOR12019076","since":"1812-01-01"} -->
 
 § 1332. Der Schade, welcher aus einem minderen Grade des Versehens oder der Nachlässigkeit verursachet worden ist, wird nach dem gemeinen Werthe, den die Sache zur Zeit der Beschädigung hatte, ersetzet.
+
+## § 1332a
+<!-- {"label":"§ 1332a","id":"NOR12019077","since":"1988-07-01","amended_by":"BGBl. Nr. 179/1988"} -->
+
+§ 1332a. Wird ein Tier verletzt, so gebühren die tatsächlich aufgewendeten Kosten der Heilung oder der versuchten Heilung auch dann, wenn sie den Wert des Tieres übersteigen, soweit auch ein verständiger Tierhalter in der Lage des Geschädigten diese Kosten aufgewendet hätte.
 
 ## § 1333
 <!-- {"label":"§ 1333","id":"NOR12019078","since":"1812-01-01"} -->
