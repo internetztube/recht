@@ -502,7 +502,7 @@ Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (3) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40033062","since":"2002-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR40043506","since":"2003-08-27","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **3. Teil**
 **In-Kraft-Treten, Übergangsrecht**
@@ -515,6 +515,7 @@ Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 - 3. unterbrochene Arbeitsverhältnisse unter Anrechnung von Vordienstzeiten bei dem selben Arbeitgeber fortgesetzt werden und durch eine am 1. Juli 2002 anwendbare Bestimmung in einem Kollektivvertrag die Anrechnung von Vordienstzeiten für die Abfertigung festgesetzt wird,
 es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (4) Wird das Dienstverhältnis eines Dienstnehmers nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, nach dem 31. Dezember 2002 mit dem Ende der Gesetzgebungsperiode beendet und schließt dieser Dienstnehmer in den unmittelbar folgenden Gesetzgebungsperioden neuerlich ein solches Dienstverhältnis zum selben Mitglied des Nationalrates ab, gelten die Abfertigungsregelungen nach dem Angestelltengesetz weiter, es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
+(5) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40033063","since":"2002-07-01"} -->
