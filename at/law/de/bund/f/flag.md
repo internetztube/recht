@@ -143,6 +143,23 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 (3) Die Schulfahrtbeihilfe ist nur zu gewähren, wenn der Antragsteller eine Bestätigung der Schule vorlegt, aus der die Staatsbürgerschaft des Schülers, der Schulbesuch und der Wohnort des Schülers hervorgehen.
 (4) Die Schulfahrtbeihilfe wird für ein Schuljahr (Studienjahr) nur einmal, nach Ablauf des Unterrichtsjahres (Sommersemesters) gewährt.
 
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR12095410","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+
+§ 31b. (1) Den im § 31 Abs. 1 genannten Schülern können an Stelle von Schulbüchern Gutscheine zur Anschaffung der Schulbücher (§ 31a) zur Verfügung gestellt werden. Die Gutscheine haben auf ein bestimmtes Schulbuch und dessen Kaufpreis zu lauten; sie erlangen erst durch die Eintragung des Namens des Schülers und der Angabe der Schulklasse, die der Schüler besucht, sowie durch die Unterschrift eines verantwortlichen Organes der Schule und den Aufdruck des Siegels der Schule Gültigkeit.
+(2) Der Bundesminister für Familie, Jugend und Konsumentenschutz ist ermächtigt, über die Auflage, Ausgabe, Annahme und Einlösung der Gutscheine mit einschlägigen Verlags- und Vertriebsunternehmen sowie mit Unternehmen, deren Zweck die Durchführung der vorgenannten Aufgaben ist, Verträge abzuschließen.
+
+## § 31d
+<!-- {"label":"§ 31d","id":"NOR12095412","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+
+§ 31d. (1) Die den Schülern zur Verfügung gestellten Schulbücher oder die mit den Gutscheinen erworbenen Schulbücher gehen in das Eigentum der Schüler über.
+(2) Zu Unrecht erhaltene Schulbücher hat der Schüler zurückzugeben. Für die Rückgabe haftet der Erziehungsberechtigte. Insoweit eine Rückgabe nicht mehr möglich ist, ist der seinerzeitige Anschaffungswert des Schulbuches zu ersetzen. Über die Verpflichtung zur Rückgabe eines Schulbuches oder über die Verpflichtung zum Ersatz des Anschaffungswertes entscheidet die für die Schule, die der Schüler besucht oder besucht hat, örtlich zuständige Finanzlandesdirektion, gegen deren Entscheidung die Berufung an das Bundesministerium für Familie, Jugend und Konsumentenschutz zulässig ist. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+
+## § 31e
+<!-- {"label":"§ 31e","id":"NOR12095413","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+
+§ 31e. Die Schulerhalter haften dem Bund für die richtige Ausgabe der Schulbücher oder der Gutscheine; sie sind zum Ersatz für zu Unrecht ausgefolgte Schulbücher oder Gutscheine verpflichtet. Über die Ersatzansprüche entscheidet die für die jeweilige Schule örtlich zuständige Finanzlandesdirektion. Gegen die Entscheidung der Finanzlandesdirektion ist das Rechtsmittel der Berufung zulässig, über welches das Bundesministerium für Familie, Jugend und Konsumentenschutz entscheidet. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+
 ## § 31f
 <!-- {"label":"§ 31f","id":"NOR12095414","since":"1972-07-28","amended_by":"BGBl. Nr. 284/1972"} -->
 
@@ -172,6 +189,11 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 - b) die gemeinnützigen Krankenanstalten (§ 16 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957).
 (2) Die nach Abs. 1 maßgebende Einwohnerzahl der Gemeinden bestimmt sich nach dem Ergebnis der jeweilig letzten Volkszählung. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR12095442","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+
+§ 42a. Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095444","since":"1968-01-01"} -->
 
@@ -180,6 +202,13 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 - b) von Grundstücken im Sinne des § 1 Abs. 2 Z. 2 des Grundsteuergesetzes 1955, soweit es sich um unbebaute Grundstücke handelt, die nachhaltig land- und forstwirtschaftlich genutzt werden,
 im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundlage hinsichtlich der in lit. a angeführten Betriebe ist der für Zwecke der Grundsteuer ermittelte Meßbetrag. Hinsichtlich der in lit. b angeführten Grundstücke bildet die Beitragsgrundlage ein besonderer Meßbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergeben würde, wenn das Grundstück als land- und forstwirtschaftliches Vermögen im Sinne des Bewertungsgesetzes bewertet worden wäre.
 (2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt zuständig, das für Zwecke der Grundsteuer den Meßbetrag festzusetzen hat; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12095445","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+
+§ 45. (1) Der Beitrag der Länder (Länderbeitrag) beträgt 24 S je Kalenderjahr und Landeseinwohner, soweit dieser das 18. Lebensjahr vollendet hat. Der Bundesminister für Finanzen hat den Länderbeitrag mit je einem Zwölftel von den monatlichen Vorschüssen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben einzubehalten und an den Ausgleichsfonds für Familienbeihilfen, Sektion B, abzuführen.
+(2) Die Zahl der im Abs. 1 genannten Einwohner bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
+(3) Das Bundesministerium für Familie, Jugend und Konsumentenschutz hat den Beitrag der Länder durch Verordnung festzustellen. Die Wirksamkeit einer solchen Verordnung ist im Falle einer Volkszählung mit Beginn des Kalenderjahres festzusetzen, in dem die Ergebnisse der Volkszählung vom Statistischen Zentralamt veröffentlicht werden; im Falle der Änderung von Landesgrenzen mit Beginn des der Änderung folgenden Kalenderjahres.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12095449","since":"1968-01-01"} -->
