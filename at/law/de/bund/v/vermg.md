@@ -490,11 +490,14 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (4) Auszüge gemäß Abs. 2 und Abschriften gemäß Abs. 3 sind nur auf Antrag amtlich zu beglaubigen. Auszüge und Abschriften, die nicht amtlich beglaubigt sind und im Wege der automationsunterstützten Datenverarbeitung hergestellt werden, sind von den Stempelgebühren befreit.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40050144","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 47a","id":"NOR40050145","since":"2005-01-01"} -->
 
-§ 47a. (Anm.: Abs. 1 tritt mit 1.1.2005 in Kraft)
+§ 47a. (1) Jedermann kann kostenlos aus dem Adressregister die in § 9a Abs. 2 Z 1 bis 4, 6, 7 und 10 und § 9a Abs. 3 Z 1 bis 3, 5 und 10 genannten Daten einer einzelnen Adresse abfragen. Die Aufzeichnung von Abfrageergebnissen zum Zweck der kommerziellen Verwertung, insbesondere durch Weitergabe an Dritte, ist unzulässig.
 (2) Abfragen und Auszüge aus dem Adressregister, die über Abs. 1, erster Satz, hinausgehen, sowie die unmittelbare Einsicht in das technische Operat oder das Grundstücksverzeichnis gemäß § 14 Abs. 4 und 6 unterliegen einem Kostenersatz. Der Kostenersatz ist durch den Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung entsprechend dem gemeinen Wert gemäß § 305 ABGB in Form von Bauschbeträgen festzulegen. Der Gemeindebund und der Städtebund sind vor Erlassung der Verordnung anzuhören.
-(Anm.: Abs. 3 tritt mit 1.1.2005 in Kraft)
+(3) Keine Kostenersatzpflicht für Abfragen und Auszüge aus dem Adressregister nach Abs. 2 besteht - sofern damit nicht die Weitergabe an Dritte für kommerzielle Zwecke verbunden ist - für Abfragen durch
+- 1. Behörden, soweit die Abfrage zur Wahrnehmung einer der Behörde gesetzlich übertragenen Aufgabe erforderlich ist,
+- 2. die Bundesanstalt Statistik Österreich für statistische Zwecke und
+- 3. Feuerwehren und Rettungsdienste für Aufgaben des Krisenmanagements und des Einsatz- und Rettungswesens.
 (4) Die auf Grund des Kostenersatzes nach Abs. 2 für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind nach Abzug des laufenden Aufwandes des Bundes für den Betrieb des Adressregisters den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im nachhinein zu überweisen.
 
 ## § 48
