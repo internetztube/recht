@@ -202,6 +202,12 @@ Kundmachung und Veröffentlichung der Satzung
 - 1. weil kollektivvertragsfähige Körperschaften auf Arbeitgeberseite nicht bestehen und
 - 2. sofern eine Regelung von Mindestentgelten und Mindestbeträgen für den Ersatz von Auslagen durch die Erklärung eines Kollektivvertrages zur Satzung nicht erfolgt ist.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12096991","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Bemessung des Mindestentgeltes**
+§ 23. Bei Festsetzung von Mindestentgelten und Mindestbeträgen für den Ersatz von Auslagen ist insbesondere auf deren Angemessenheit und die Entgeltbemessung in verwandten Wirtschaftszweigen Bedacht zu nehmen. Liegen Mindestentgelte unter dem Mindestentgeltniveau in verwandten Wirtschaftszweigen, so ist bei der Neufestsetzung von Mindestentgelten überdies auf dieses Entgeltniveau Bedacht zu nehmen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12096992","since":"1974-07-01"} -->
 
@@ -434,6 +440,17 @@ Stimmberechtigung und Beschlußfassung
 (4) Die Wahl des Wahlvorstandes erfolgt durch Handerheben der wahlberechtigten Arbeitnehmer in der Betriebs(Gruppen)versammlung. Die Betriebs(Gruppen)versammlung kann auch beschließen, die Wahl des Wahlvorstandes mittels Stimmzettels vorzunehmen. Als gewählt gelten die Kandidaten jenes Vorschlages, der die meisten Stimmen auf sich vereint. Bei Stimmengleichheit entscheidet das Los. Wird nur ein Vorschlag erstattet, so gelten ohne eine Abstimmung die Kandidaten dieses Vorschlages als gewählt.
 (5) In neuerrichteten Betrieben hat zur Vorbereitung und Durchführung der erstmaligen Wahl eines Betriebsrates die Betriebs(Gruppen)versammlung die Bestellung des Wahlvorstandes binnen vier Wochen nach dem Tage der Aufnahme des Betriebes vorzunehmen.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR12097023","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Vorbereitung zur Wahl**
+§55. (1) Der Wahlvorstand hat nach seiner Bestellung die Wahl unverzüglich vorzubereiten und innerhalb von vier Wochen durchzuführen. Für die Mitglieder des Wahlvorstandes gelten die §§115 und 116 sinngemäß.
+(2) Der Wahlvorstand hat die Wählerliste zu verfassen und sie zur Einsicht der Wahlberechtigten im Betrieb aufzulegen. Er hat ferner die Wahl in Form einer Wahlkundmachung auszuschreiben, über die gegen die Wählerliste vorgebrachten Einwendungen und darüber zu entscheiden, welche Wahlberechtigten zur brieflichen Stimmabgabe berechtigt sind. Er hat die Wahlvorschläge entgegenzunehmen und über ihre Zulassung zu entscheiden.
+(3) Der Betriebsinhaber hat dem Wahlvorstand die zur Durchführung der Wahl erforderlichen Verzeichnisse der Arbeitnehmer rechtzeitig zur Verfügung zu stellen.
+(4) Die Wahlvorschläge sind schriftlich beim Wahlvorstand einzubringen. Sie sind in Betrieben (Arbeitnehmergruppen) mit weniger als 101 Arbeitnehmern nur dann gültig eingebracht, wenn sie von mindestens doppelt so vielen wahlberechtigten Arbeitnehmern durch Unterschrift unterstützt werden, wie Betriebsratsmitglieder zu wählen sind. In Betrieben (Arbeitnehmergruppen) ab 101 Arbeitnehmern ist für je weitere 100 Arbeitnehmer, in Betrieben (Arbeitnehmergruppen) ab 1001 Arbeitnehmern für je weitere 400 Arbeitnehmer je eine weitere Unterschrift erforderlich. Unterschriften von Wahlwerbern werden auf die erforderliche Zahl von Unterstützungsunterschriften nur bis zur Hälfte dieser Zahl angerechnet. Ist diese Hälftezahl keine ganze Zahl, so ist die nächstniedrigere ganze Zahl heranzuziehen. Unterschriften unter Wahlvorschlägen können nach Überreichung nicht mehr zurückgezogen werden. Der Wahlvorstand hat die zugelassenen Wahlvorschläge zur Einsicht im Betrieb aufzulegen.
+(4a) Bei Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Arbeitnehmerinnen und der Arbeitnehmer Bedacht genommen werden.
+(5) Kommt der Wahlvorstand den im Abs.1 genannten Verpflichtungen nicht oder nur unzureichend nach, so kann er von der Betriebs(Gruppen)versammlung enthoben werden. In diesem Fall ist von dieser Versammlung gleichzeitig ein neuer Wahlvorstand zu bestellen.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12097024","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
 
@@ -561,6 +578,16 @@ Tätigkeitsdauer des Betriebsrates
 (2) Die Beschlüsse werden, soweit in diesem Bundesgesetz oder in der Geschäftsordnung (§70) keine strengeren Erfordernisse festgesetzt sind, mit Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat. Beschlüsse über die Zustimmung des Betriebsrates zur Kündigung oder Entlassung eines Arbeitnehmers bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Besteht ein Betriebsrat nur aus zwei Mitgliedern, kommt ein Beschluß nur bei Übereinstimmung beider Mitglieder zustande.
 (3) Der Beschluß über den Rücktritt des Betriebsrates bedarf der Mehrheit der Stimmen aller Betriebsratsmitglieder.
 
+## § 69
+<!-- {"label":"§ 69","id":"NOR12097040","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Übertragung von Aufgaben**
+§ 69. (1) Der Betriebsrat kann im Einzelfall die Durchführung einzelner seiner Befugnisse einem oder mehreren seiner Mitglieder übertragen.
+(2) Der Betriebsrat kann im Einzelfalle die Vorbereitung und Durchführung seiner Beschlüsse einem Ausschuß übertragen. Einem Ausschuß sollen insbesondere die Vorbereitung und Durchführung von Beschlüssen in den Angelegenheiten der Gleichbehandlung, der Frauenförderung, der Wahrnehmung der Interessen von Arbeitnehmerinnen und Arbeitnehmern mit Familienpflichten sowie der Maßnahmen gegen sexuelle Belästigung übertragen werden.
+(3) Der Betriebsrat kann in der Geschäftsordnung einem Ausschuß in bestimmten Angelegenheiten die Vorbereitung und Durchführung seiner Beschlüsse übertragen. Im übrigen gilt Abs. 2 zweiter Satz.
+(4) In Betrieben (Arbeitnehmergruppen) mit mehr als tausend Arbeitnehmern kann der Betriebsrat in der Geschäftsordnung geschäftsführende Ausschüsse zur selbständigen Beschlußfassung in bestimmten Angelegenheiten errichten. In solchen Ausschüssen muß jede wahlwerbende Gruppe, die ein Mitglied des Betriebsrates stellt, vertreten sein. Die Beschlüsse in diesen Ausschüssen haben einhellig zu erfolgen. Kommt ein Beschluß nicht zustande, entscheidet der Betriebsrat. Das Recht auf Abschluß von Betriebsvereinbarungen und die Wahrnehmung der wirtschaftlichen Mitwirkungsrechte gemäß §§ 108 bis 112 kann den geschäftsführenden Ausschüssen nicht übertragen werden.
+(5) Für die Sitzungen der Ausschüsse gemäß Abs. 2 bis 4 ist § 67 Abs. 4 sinngemäß anzuwenden. Die Mitglieder des Betriebsrates haben das Recht, an allen Ausschußsitzungen als Beobachter teilzunehmen.
+
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12097041","since":"1974-07-01"} -->
 
@@ -634,6 +661,25 @@ Autonome Geschäftsordnung
 - 3. Wahl und Enthebung der Rechnungsprüfer für den Zentralbetriebsratsfonds;
 - 4. Beschlußfassung über die Enthebung des Zentralbetriebsrates;
 - 5. Beschlußfassung über die Fortsetzung der Tätigkeitsdauer des Zentralbetriebsrates (§ 82 Abs. 4).
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12097157","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Abschnitt 6**
+**Zentralbetriebsrat**
+**Zusammensetzung**
+§ 80. (1) Der Zentralbetriebsrat besteht in Unternehmen bis zu tausend Arbeitnehmern aus vier Mitgliedern. Die Zahl der Mitglieder erhöht sich für je weitere fünfhundert Arbeitnehmer, in Unternehmen mit mehr als fünftausend Arbeitnehmern für je weitere tausend Arbeitnehmer um jeweils ein Mitglied. Bruchteile von fünfhundert und tausend werden für voll gerechnet. § 50 Abs. 2 ist sinngemäß anzuwenden.
+(2) Im Zentralbetriebsrat sollen Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12097051","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Berufung**
+§ 81. (1) Die Mitglieder des Zentralbetriebsrates werden von der Gesamtheit der Mitglieder der im Unternehmen errichteten Betriebsräte aus ihrer Mitte nach den Grundsätzen des Verhältniswahlrechtes (§ 51 Abs. 2) geheim gewählt. Jedem wahlberechtigten Betriebsratsmitglied kommen so viele Stimmen zu, als der Zahl der bei der letzten Betriebsratswahl wahlberechtigten Arbeitnehmer, geteilt durch die Anzahl der Gewählten, entspricht.
+(2) Die Wahl hat mittels Stimmzettels, und zwar durch persönliche Stimmabgabe oder durch briefliche Stimmabgabe im Postwege zu erfolgen.
+(3) Bei Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Arbeitnehmerinnen und der Arbeitnehmer, der Gruppen der Arbeiter und Angestellten und der einzelnen Betriebe des Unternehmens im Zentralbetriebsrat Bedacht genommen werden.
+(4) Der Wahlvorstand besteht aus mindestens drei Betriebsratsmitgliedern. Jeder im Unternehmen bestehende Betriebsrat hat eines seiner Mitglieder in den Wahlvorstand zu entsenden. Die Zahl der Mitglieder des Wahlvorstandes kann mit Zustimmung aller im Unternehmen bestellten Betriebsräte bis auf drei herabgesetzt werden. Bestehen in den Betrieben des Unternehmens nur zwei Betriebsräte, so sind zwei Mitglieder des Wahlvorstandes vom Betriebsrat des nach der Zahl der Arbeitnehmer größeren Betriebes zu entsenden. Der Wahlvorstand hat nach seiner Bestellung die Wahl unverzüglich vorzubereiten und innerhalb von vier Wochen durchzuführen.
+(5) Auf die Berufung des Zentralbetriebsrates sind die Vorschriften der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59 und 60 sinngemäß anzuwenden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12097053","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
@@ -757,6 +803,44 @@ Allgemeine Befugnisse
 - 2. die Einführung von Systemen zur Beurteilung von Arbeitnehmern des Betriebes, sofern mit diesen Daten erhoben werden, die nicht durch die betriebliche Verwendung gerechtfertigt sind.
 (2) Die Zustimmung des Betriebsrates gemäß Abs. 1 kann durch Entscheidung der Schlichtungsstelle ersetzt werden. Im übrigen gelten §§ 32 Abs. 2 und 97 Abs. 2 sinngemäß.
 (3) Durch die Abs. 1 und 2 werden die sich aus § 96 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12097070","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Betriebsvereinbarungen
+§ 97. (1) Betriebsvereinbarungen im Sinne des § 29 können in folgenden Angelegenheiten abgeschlossen werden:
+- 1. Allgemeine Ordnungsvorschriften, die das Verhalten der Arbeitnehmer im Betrieb regeln;
+- 1a. Grundsätze der betrieblichen Beschäftigung von Arbeitnehmern, die im Rahmen einer Arbeitskräfteüberlassung tätig sind;
+- 2. generelle Festsetzung des Beginns und Endes der täglichen Arbeitszeit, der Dauer und Lage der Arbeitspausen und der Verteilung der Arbeitszeit auf die einzelnen Wochentage;
+- 3. Art und Weise der Abrechnung und insbesondere Zeit und Ort der Auszahlung der Bezüge;
+- 4. Maßnahmen zur Verhinderung, Beseitigung oder Milderung der Folgen einer Betriebsänderung im Sinne des § 109 Abs. 1 Z 1 bis 6, sofern diese wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich bringt;
+- 5. Art und Umfang der Teilnahme des Betriebsrates an der Verwaltung von betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen;
+- 6. Maßnahmen zur zweckentsprechenden Benützung von Betriebseinrichtungen und Betriebsmitteln;
+- 6a. Maßnahmen zur Verhinderung, Beseitigung, Milderung oder zum Ausgleich von Belastungen der Arbeitnehmer durch Arbeiten im Sinne des Art. VII des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, einschließlich der Verhütung von Unfällen und Berufskrankheiten.
+- 7. Richtlinien für die Vergabe von Werkwohnungen;
+- 8. Maßnahmen und Einrichtungen zur Verhütung von Unfällen und Berufskrankheiten sowie Maßnahmen zum Schutz der Gesundheit der Arbeitnehmer;
+- 9. Maßnahmen zur menschengerechten Arbeitsgestaltung;
+- 10. Grundsätze betreffend den Verbrauch des Erholungsurlaubes;
+- 11. Entgeltfortzahlungsansprüche für den zur Teilnahme an Betriebs(Gruppen-, Betriebshaupt)versammlungen erforderlichen Zeitraum und damit im Zusammenhang stehende Fahrtkostenvergütungen;
+- 12. Erstattung von Auslagen und Aufwendungen sowie Regelung von Aufwandsentschädigungen;
+- 13. Anordnung der vorübergehenden Verkürzung oder Verlängerung der Arbeitszeit;
+- 14. betriebliches Vorschlagswesen;
+- 15. Gewährung von Zuwendungen aus besonderen betrieblichen Anlässen;
+- 16. Systeme der Gewinnbeteiligung;
+- 17. Maßnahmen zur Sicherung der von den Arbeitnehmern eingebrachten Gegenstände;
+- 18. betriebliche Pensions- und Ruhegeldleistungen, ausgenommen jene nach Z 18a;
+- 18a. Errichtung von und Beitritt zu Pensionskassen, Verpflichtungen des Arbeitgebers und Rechte der Anwartschafts- und Leistungsberechtigten, die sich daraus ergeben, Art und Weise der Zahlung und Grundsätze über die Höhe jener Beiträge, zu deren Entrichtung sich der Arbeitnehmer verpflichtet, Mitwirkung der Anwartschafts- und Leistungsberechtigten an der Verwaltung von Pensionskassen, Auflösung von und Austritt aus Pensionskassen und die sich daraus ergebenden Rechtsfolgen;
+- 19. Art und Umfang der Mitwirkung des Betriebsrates an der Planung und Durchführung von Maßnahmen der betrieblichen Berufsausbildung und betrieblicher Schulungs- und Bildungseinrichtungen sowie die Errichtung, Ausgestaltung und Auflösung von betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen;
+- 20. betriebliches Beschwerdewesen;
+- 21. Rechtsstellung der Arbeitnehmer bei Krankheit und Unfall;
+- 22. Kündigungsfristen und Gründe zur vorzeitigen Beendigung des Arbeitsverhältnisses;
+- 23. Feststellung der maßgeblichen wirtschaftlichen Bedeutung eines fachlichen Wirtschaftsbereiches für den Betrieb im Sinne des § 9 Abs. 3;
+- 23a. Festlegung des Beginns und Verlängerung der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches (§ 62b);
+- 24. Maßnahmen im Sinne der §§ 96 Abs. 1 und 96a Abs. 1;
+- 25. Maßnahmen zum Abbau der Benachteiligung von Frauen (Frauenförderpläne) sowie Maßnahmen zur Berücksichtigung von Familienpflichten der Arbeitnehmerinnen und Arbeitnehmer.
+(2) Kommt in den in Abs. 1 Z 1 bis 6 und 6a bezeichneten Angelegenheiten zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle.
+(3) In Betrieben, in denen dauernd nicht mehr als 50 Arbeitnehmer beschäftigt werden, ist die Bestimmung des Abs. 1 Z 7, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt werden, auch die Bestimmung des Abs. 1 Z 4 nicht anzuwenden.
+(4) Die Kündigung einer Betriebsvereinbarung gemäß Abs. 1 Z 18a ist nur hinsichtlich jener Arbeitsverhältnisse wirksam, die nach dem Kündigungstermin begründet werden.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12097071","since":"1974-07-01"} -->
@@ -938,6 +1022,17 @@ Staatliche Wirtschaftskommission
 (6) In der Jugendversammlung sind alle jugendlichen Arbeitnehmer (§123 Abs.3), sowie die Mitglieder des Jugendvertrauensrates, die nicht jugendliche Arbeitnehmer sind, stimmberechtigt, sofern sie am Tag der Jugendversammlung im Betrieb beschäftigt sind. Heimarbeiter, die jugendliche Arbeitnehmer sind, sind nur dann stimmberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt sind.
 (7) Im übrigen sind auf die Einberufung und Durchführung der Jugendversammlung die Bestimmungen der §§43 Abs.2, 45 Abs.3, 46 bis 48 sowie 49 Abs.2 erster und zweiter Satz, und Abs.3 sinngemäß anzuwenden.
 
+## § 125
+<!-- {"label":"§ 125","id":"NOR12097100","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Abschnitt 2**
+**Jugendvertrauensrat**
+**Zahl der Jugendvertrauensratsmitglieder**
+§125. (1) Der Jugendvertrauensrat besteht, soweit Abs.2 nicht anderes bestimmt, in Betrieben mit 5 bis 10 jugendlichen Arbeitnehmern aus einer Person (Jugendvertreter), in Betrieben mit 11 bis 30 jugendlichen Arbeitnehmern aus zwei Mitgliedern, in Betrieben mit 31 bis 50 jugendlichen Arbeitnehmern aus drei Mitgliedern, in Betrieben mit 51 bis 100 jugendlichen Arbeitnehmern aus vier Mitgliedern. In Betrieben mit mehr als 100 jugendlichen Arbeitnehmern erhöht sich für je weitere hundert jugendliche Arbeitnehmer die Zahl der Mitglieder um eines. In Betrieben mit mehr als 1000 jugendlichen Arbeitnehmern erhöht sich die Zahl der Mitglieder für je weitere 500 jugendliche Arbeitnehmer um eines. Bruchteile von hundert bzw. fünfhundert werden für voll gerechnet.
+(2) In Betrieben, in denen sowohl der Gruppe der Arbeiter als auch der Gruppe der Angestellten dauernd mindestens fünf jugendliche Arbeitnehmer angehören, besteht der Jugendvertrauensrat aus von den jugendlichen Arbeitnehmern jeder Gruppe getrennt zu wählenden Mitgliedern. Die Zahl der zu wählenden Mitglieder ergibt sich aus der getrennten Anwendung der Zahlengrenzen des Abs.1 auf die Zahl der jugendlichen Gruppenangehörigen (§41 Abs.3).
+(3) Die Zahl der zu wählenden Mitglieder des Jugendvertrauensrates richtet sich nach der Zahl der jugendlichen Arbeitnehmer am Tag der Wahlausschreibung; bei Berechnung dieser Zahl sind Heimarbeiter nur mitzuzählen, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden. Eine spätere Änderung der Zahl der jugendlichen Arbeitnehmer ist auf die Anzahl der Mitglieder des Jugendvertrauensrates ohne Einfluß. §65 ist sinngemäß anzuwenden.
+(4) Im Jugendvertrauensrat sollen jugendliche Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
+
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12097102","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -1003,6 +1098,17 @@ Aufgaben und Befugnisse des Jugendvertrauensrates
 - 2. der Zentralbetriebsrat.
 (3) Auf die Geschäftsführung ist § 78 Abs. 2 bis 5 sinngemäß anzuwenden. Jeder im Unternehmen bestehende Betriebsrat ist berechtigt, durch mindestens einen Vertreter mit beratender Stimme an der Jugendvertrauensräteversammlung teilzunehmen.
 (4) Der Jugendvertrauensräteversammlung obliegt die Behandlung von Berichten des Zentraljugendvertrauensrates und die Beschlußfassung über seine Enthebung.
+
+## § 131b
+<!-- {"label":"§ 131b","id":"NOR12097108","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Abschnitt 4**
+**Zentraljugendvertrauensrat**
+**Zusammensetzung und Berufung**
+§ 131b. (1) Der Zentraljugendvertrauensrat besteht in Unternehmen bis zu 250 jugendlichen Arbeitnehmern aus vier Mitgliedern, in Unternehmen mit 251 bis 500 jugendlichen Arbeitnehmern aus fünf Mitgliedern und in Unternehmen mit mehr als 500 jugendlichen Arbeitnehmern aus sechs Mitgliedern.
+(2) Die Mitglieder des Zentraljugendvertrauensrates werden von der Gesamtheit der Mitglieder der im Unternehmen errichteten Jugendvertrauensräte aus ihrer Mitte nach den Grundsätzen des Verhältniswahlrechtes (§ 51 Abs. 2) geheim gewählt. Im übrigen findet § 81 sinngemäß Anwendung mit der Maßgabe, daß der Wahlvorstand aus mindestens zwei Jugendvertrauensratsmitgliedern und einem Zentralbetriebsratsmitglied besteht.
+(3) Übersteigt im Unternehmen die Zahl der Betriebe, in denen Jugendvertrauensräte errichtet sind, die Höchstzahl der Mitglieder im Zentraljugendvertrauensrat, so kann dieser für jeden nicht durch ein Mitglied im Zentraljugendvertrauensrat vertretenen Betrieb die Berufung eines weiteren Mitgliedes beschließen. Die Zahl dieser weiteren Mitglieder darf vier nicht überschreiten; sie sind von den Jugendvertrauensräten dieser im Zentraljugendvertrauensrat nicht vertretenen Betriebe zu nominieren.
+(4) Im Zentraljugendvertrauensrat sollen jugendliche Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
 
 ## § 131c
 <!-- {"label":"§ 131c","id":"NOR12097109","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->

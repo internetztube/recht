@@ -100,6 +100,23 @@ in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV 
 **Günstigere Regelungen**
 § 7. Gesetzliche Vorschriften, Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen, Arbeitsverträge, die den Anspruch auf Fortzahlung des Entgelts bei Arbeitsverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Wartezeit (§ 2 Abs. 1), Verschuldensgrad (§ 2 Abs. 1 und 5) oder Anspruchsdauer (§ 2 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt. Jedoch gelten für die Anspruchsdauer nach diesem Bundesgesetz dessen Bestimmungen an Stelle anderer Regelungen.
 
+## Art. 1 § 8
+<!-- {"label":"Art. 1 § 8","id":"NOR12097396","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**ABSCHNITT 2**
+**ERSTATTUNG DER ARBEITGEBERAUFWENDUNGEN**
+**Erstattungsbetrag**
+§ 8. (1) Die Träger der gesetzlichen Krankenversicherung haben den Arbeitgebern
+- a) das an die in der gesetzlichen Krankenversicherung versicherten Arbeitnehmer nach diesem Bundesgesetz gemäß Artikel I, Abschnitt 1 § 2 Abs. 1, 2, 3a, 5 und 6, Artikel II (Hausgehilfen- und Hausangestelltengesetz) Z 1 § 10 Abs. 1, 2, 4 und 5, Artikel III (Hausbesorgergesetz) Z 1 § 14 Abs. 1, 2, 4 und 5 und Artikel IV (Berufsausbildungsgesetz) Z 1 § 17a Abs. 1, 2, 4 und 5 fortgezahlte Entgelt sowie
+- b) einen Pauschalbetrag
+zu erstatten (Erstattungsbetrag).
+(2) Als Pauschalbetrag (Abs. 1 lit. b) sind 27,2 vH des nach § 3 fortgezahlten Entgelts zu leisten.
+(3) Zur Leistung des Erstattungsbetrages ist der Krankenversicherungsträger zuständig, bei dem der Arbeitnehmer auf Grund des Beschäftigungsverhältnisses, aus dem der Anspruch auf Entgeltfortzahlung besteht, zum Zeitpunkt des Eintrittes der Arbeitsunfähigkeit versichert war.
+(4) Der Anspruch auf den Erstattungsbetrag entsteht, sobald der Arbeitgeber das Entgelt im Sinne des Abs. 1 lit. a an den Arbeitnehmer gezahlt und die Voraussetzungen des Abs. 5 erfüllt hat. Der Erstattungsbetrag ist unverzüglich, spätestens binnen vier Wochen nach Entstehen des Erstattungsanspruches auszuzahlen oder anzuweisen.
+(5) Der Arbeitgeber hat den Antrag auf Erstattung bei dem nach Abs. 3 zuständigen Krankenversicherungsträger einzubringen und die für die Feststellung des Anspruches und des Erstattungsbetrages erforderlichen Angaben auf einem vom Hauptverband der österreichischen Sozialversicherungsträger (im folgenden Hauptverband genannt) aufzulegenden Vordruck zu machen. Ist das Entgelt für mehr als drei aufeinanderfolgende Tage fortgezahlt worden, so ist diesem Vordruck eine Bestätigung im Sinne des § 4 Abs. 1 beizulegen. Darüber hinaus kann der zuständige Krankenversicherungsträger in begründeten Fällen für eine bestimmte Zeit eine derartige Bestätigung auch für kürzere Arbeitsverhinderungen verlangen.
+(6) Der Anspruch auf den Erstattungsbetrag besteht nicht, wenn die Entgeltfortzahlung dem Arbeitnehmer wegen einer vom Arbeitgeber vorsätzlich oder grob fahrlässig herbeigeführten Arbeitsunfähigkeit gebührt. Hat der Arbeitgeber die Arbeitsunfähigkeit grob fahrlässig herbeigeführt, kann der Krankenversicherungsträger den Erstattungsbetrag ganz oder teilweise gewähren, wenn die wirtschaftlichen Verhältnisse des Arbeitgebers dies begründen.
+(7) Übersteigt die Summe der allgemeinen Beitragsgrundlage im Sinne des § 44 des Allgemeinen Sozialversicherungsgesetzes der beschäftigten Arbeiter, Angestellten und Lehrlinge das 180fache des im § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Betrages in dem dem Eintritt der Arbeitsunfähigkeit des Arbeitnehmers, für den die Leistung des Erstattungsbetrages beantragt wird, zweitvorangegangenen Kalendermonat, so haben die Träger der Krankenversicherung dem Arbeitgeber, abweichend von Abs. 1, insgesamt nur 70 vH des gemäß Abs. 1 lit. a fortgezahlten Entgelts zu erstatten.
+
 ## Art. 1 § 9
 <!-- {"label":"Art. 1 § 9","id":"NOR12097397","since":"1974-09-01"} -->
 
@@ -202,6 +219,13 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
   - c) die §§ 361, 367 und 368, dessen Abs. 2 auch anzuwenden ist, wenn der Krankenversicherungsträger keinen Bescheid erlassen hat,
   - d) die §§ 409, 410 und 412 bis 414 mit der Maßgabe, daß hinsichtlich des Anspruches auf Leistung von Erstattungsbeträgen der Einspruch an den Landeshauptmann zusteht; eine Berufung an das Bundesministerium für soziale Verwaltung ist ausgeschlossen;
 - 4. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung.
+
+## Art. 1 § 19
+<!-- {"label":"Art. 1 § 19","id":"NOR12097407","since":"1993-01-01"} -->
+
+**Erstattungsansprüche der Arbeitgeber für Pflegefreistellungen nach § 16 Abs. 2 des Urlaubsgesetzes, BGBl. Nr. 390/1976, in der jeweils geltenden Fassung**
+§ 19. (1) Leistet ein Arbeitgeber einem in der gesetzlichen Krankenversicherung versicherten Arbeitnehmer Entgeltfortzahlung auf Grund des § 16 Abs. 2 des Urlaubsgesetzes, BGBl. Nr. 390/1976, in der jeweils geltenden Fassung, so hat ihm auf Antrag der für den Arbeitnehmer jeweils zuständige Krankenversicherungsträger das dafür aufgewendete Bruttoentgelt binnen drei Monaten aus den allgemeinen Mitteln der Krankenversicherung zu erstatten.
+(2) Die Erstattungsregelung gilt für Arbeitnehmer, auf die Abschnitt 2 des Urlaubsgesetzes anzuwenden ist.
 
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12097408","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->

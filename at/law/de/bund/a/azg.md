@@ -94,6 +94,26 @@ Sonderbestimmungen für bestimmte Arbeitnehmer in öffentlichen
 Apotheken und Anstaltsapotheken
 § 19a. Für Arbeitnehmer, die als angestellte Apothekenleiter oder als pharmazeutische Fachkräfte in öffentlichen Apotheken und Anstaltsapotheken beschäftigt sind und deren Arbeitsleistung Bereitschaftszeiten einschließt, können durch Kollektivvertrag abweichend von den §§ 2, 3, 5 Abs. 1, 7 und 12 besondere Regelungen über das Ausmaß der Wochenarbeitsleistung, über die Verlängerung der Arbeitszeit bei Vorliegen eines erhöhten Arbeitsbedarfes, über die Bewertung von Bereitschaftszeiten als Arbeitszeit, über Ruhezeiten sowie über die Art und Höhe der Abgeltung dieser Zeiten getroffen werden.
 
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR12095936","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Abschnitt 6a
+Vertragsrechtliche Bestimmungen
+Geltungsbereich
+§ 19b. (1) Dieser Abschnitt gilt für Arbeitsverhältnisse aller Art. (2) Dieser Abschnitt ist jedoch nicht auf Arbeitnehmer anzuwenden,
+die in einem Arbeitsverhältnis zu einer Gebietskörperschaft oder einem Gemeindeverband stehen. Die Bestimmungen dieses Abschnittes gelten jedoch für Arbeitnehmer, die in einem Arbeitsverhältnis zum Bund stehen, sofern für ihr Arbeitsverhältnis ein Kollektivvertrag wirksam ist.
+(3) Ausgenommen sind weiters
+- 1. Arbeitnehmer, für die die Vorschriften des Landarbeitsgesetzes 1984, BGBl. Nr. 287, gelten;
+- 2. Arbeitnehmer, für die das Hausbesorgergesetz, BGBl. Nr. 16/1970, gilt;
+- 3. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
+- 4. Heimarbeiter im Sinne des Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961.
+
+## § 19d
+<!-- {"label":"§ 19d","id":"NOR12095938","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Unabdingbarkeit
+§ 19d. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse abweichende Regelungen von den Bestimmungen des § 19c Abs. 2 und Abs. 3 Z 2 getroffen werden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095940","since":"1970-01-05"} -->
 

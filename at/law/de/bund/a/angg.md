@@ -18,6 +18,29 @@ language_status: "official"
 **Artikel I.**
 An dem Tage, an dem dieses Gesetz in Wirksamkeit tritt, erlischt die Wirksamkeit des Gesetzes vom 16. Jänner 1910, R. G. Bl. Nr. 20, über den Dienstvertrag der Handlungsgehilfen und anderer Dienstnehmer in ähnlicher Stellung (Handlungsgehilfengesetz) sowie die Wirksamkeit der Verordnung vom 22. März 1921, B. G. Bl. Nr. 187, über die Beschränkung der Kündigung bestimmter Dienstverhältnisse. Gleichzeitig treten die §§ 201, 202, 203, 205 und 208 des allgemeinen Berggesetzes vom 23. Mai 1854, R. G. Bl. Nr. 146, soweit sie sich auf Angestellte beziehen, außer Kraft.
 
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR12092370","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Anwendungsgebiet des Gesetzes**
+§ 1. (1) Dieses Bundesgesetz gilt für das Dienstverhältnis von Personen, die im Geschäftsbetrieb eines Kaufmannes vorwiegend zur Leistung kaufmännischer (Handlungsgehilfen) oder höherer, nicht kaufmännischer Dienste oder zu Kanzleiarbeiten angestellt sind.
+(2) Bei einem Kaufmann angestellte Personen, die nur ausnahmsweise zu kaufmännischen Diensten verwendet werden, sowie Personen, die vorwiegend untergeordnete Verrichtungen leisten, sind nicht als Handlungsgehilfen anzusehen.
+
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR12092371","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**§ 2.**
+(1) Dieses Bundesgesetz findet ferner Anwendung auf das Dienstverhältnis von Personen, die vorwiegend zur Leistung kaufmännischer oder höherer, nicht kaufmännischer Dienste oder zu Kanzleiarbeiten im Geschäftsbetrieb von Unternehmungen, Anstalten oder sonstigen Dienstgebern der nachstehenden Art angestellt sind:
+- 1. In Unternehmungen jeder Art, auf welche die Gewerbeordnung Anwendung findet, ferner in Vereinen und Stiftungen jeder Art;
+- 2. in Kreditanstalten, Sparkassen, Vorschußkassen, Erwerbs- und Wirtschaftsgenossenschaften, Versatz-, Versorgungs- und Rentenanstalten, Krankenkassen, registrierten Hilfskassen, Versicherungsanstalten jeder Art, gleichviel, ob sie private Versicherungsgeschäfte betreiben oder den Zwecken der öffentlich-rechtlichen Versicherung dienen, sowie in Verbänden der genannten Anstalten;
+- 3. in der Schriftleitung, Verwaltung oder dem Verschleiß einer periodischen Druckschrift;
+- 4. in Kanzleien der Rechtsanwälte, Notare und Patentanwälte;
+- 5. bei Zivilingenieuren, nicht autorisierten Architekten und Zivilgeometern;
+- 6. in Tabaktrafiken und Lottokollekturen;
+- 7. bei Handelsmäklern, Privatgeschäftsvermittlungen und Auskunftsbureaus;
+- 8. bei Ärzten, Zahntechnikern, in Privatheil- und -pflegeanstalten und in privaten Unterrichtsanstalten;
+- 9. im Bergbau auf vorbehaltene Mineralien einschließlich der auf Grund der Bergwerksverleihung (§ 131 des allgemeinen Berggesetzes vom 23. Mai 1854, R. G. Bl. Nr. 146) errichteten Werksanlagen.
+(2) Nach Anhörung der Körperschaften, denen die Vertretung der in Betracht kommenden Interessen obliegt, kann mit Genehmigung des Hauptausschusses durch Verordnung die Anwendung dieses Gesetzes auch auf Angestellte bei andern Dienstgebern ausgedehnt werden.
+
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12092372","since":"1921-07-01"} -->
 
@@ -138,6 +161,17 @@ Die Zahlung des dem Angestellten zukommenden fortlaufenden Gehaltes hat spätest
 **§ 19.**
 (1) Das Dienstverhältnis endet mit dem Ablaufe der Zeit, für die es eingegangen wurde.
 (2) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monats vereinbart und während dieser Zeit von jedem Vertragsteil jederzeit gelöst werden.
+
+## Art. 1 § 20
+<!-- {"label":"Art. 1 § 20","id":"NOR12092389","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Kündigung.**
+**§ 20.**
+(1) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden und beträgt die vereinbarte oder tatsächlich geleistete Arbeitszeit bezogen auf den Monat mindestens ein Fünftel des 4,3fachen der durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
+(2) Mangels einer für den Angestellten günstigeren Vereinbarung kann der Dienstgeber das Dienstverhältnis mit Ablauf eines jeden Kalendervierteljahres durch vorgängige Kündigung lösen. Die Kündigungsfrist beträgt sechs Wochen und erhöht sich nach dem vollendeten zweiten Dienstjahr auf zwei Monate, nach dem vollendeten fünften Dienstjahr auf drei, nach dem vollendeten fünfzehnten Dienstjahr auf vier und nach dem vollendeten fünfundzwanzigsten Dienstjahr auf fünf Monate.
+(3) Die Kündigungsfrist kann durch Vereinbarung nicht unter die im Absatz 2 bestimmte Dauer herabgesetzt werden; jedoch kann vereinbart werden, daß die Kündigungsfrist am Fünfzehnten oder am Letzten eines Kalendermonats endigt.
+(4) Mangels einer für ihn günstigeren Vereinbarung kann der Angestellte das Dienstverhältnis mit dem letzten Tage eines Kalendermonats unter Einhaltung einer einmonatigen Kündigungsfrist lösen. Diese Kündigungsfrist kann durch Vereinbarung bis zu einem halben Jahr ausgedehnt werden; doch darf die vom Dienstgeber einzuhaltende Frist nicht kürzer sein als die mit dem Angestellten vereinbarte Kündigungsfrist.
+(5) Ist das Dienstverhältnis nur für die Zeit eines vorübergehenden Bedarfes vereinbart, so kann es während des ersten Monats von beiden Teilen jederzeit unter Einhaltung einer einwöchigen Kündigungsfrist gelöst werden.
 
 ## Art. 1 § 21
 <!-- {"label":"Art. 1 § 21","id":"NOR12092390","since":"1921-07-01"} -->
@@ -289,6 +323,13 @@ Für Streitigkeiten aus den in diesem Gesetze geregelten Dienstverhältnissen si
 **§ 42.**
 (1) Insoweit dieses Gesetz nichts anderes bestimmt, finden die Vorschriften des allgemeinen bürgerlichen Rechtes über den Dienstvertrag auf die in diesem Gesetze geregelten Dienstverhältnisse Anwendung.
 (2) Desgleichen bleiben, insoweit dieses Gesetz nicht etwas anderes bestimmt, die Vorschriften der Gewerbeordnung, mit Ausnahme der §§ 72, 77 und 84, für die in diesem Gesetze geregelten Dienstverhältnisse, auf welche die Gewerbeordnung Anwendung findet, aufrecht.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12092413","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Artikel II**
+(1) Dieses Bundesgesetz findet auch auf das Dienstverhältnis von Personen Anwendung, die vorwiegend zur Leistung kaufmännischer oder höherer, nicht kaufmännischer Dienste oder zu Kanzleiarbeiten bei Wirtschaftstreuhändern angestellt sind. § 7 Abs. 4 mit Ausnahme der Bestimmungen über die Teilnahme an einem Wettbewerb ist auf diese Dienstverhältnisse sinngemäß anzuwenden.
+(2) Dieses Bundesgesetz findet ferner auf die auf einem privatrechtlichen Vertrag beruhenden Dienstverhältnisse von Personen Anwendung, die zur Leistung kaufmännischer oder höherer, nicht kaufmännischer Dienste oder zu Kanzleiarbeiten bei einem durch Bundesgesetz errichteten Fonds mit Rechtspersönlichkeit angestellt sind. Ausgenommen sind Dienstverhältnisse, auf die das Vertragsbedienstetengesetz gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12092414","since":"1921-07-01"} -->
