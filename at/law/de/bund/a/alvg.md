@@ -882,7 +882,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40044068","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40047347","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -952,10 +952,11 @@ Strafbestimmungen
 (67) Die §§ 1 Abs. 2, 15 Abs. 8, 22, 26, 26a und 36 Abs. 8 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
 (68) Die §§ 15 Abs. 1, 21 Abs. 1 sowie 29 bis 32 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
 (69) § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt rückwirkend mit 1. Juli 2002 in Kraft.
-(70) Die §§ 7 Abs. 3 Z 2, 12 Abs. 7, 14 Abs. 5, 15, 36 Abs. 4, 51 Abs. 2 und 69 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
+(70) Die §§ 7 Abs. 3 Z 2, 12 Abs. 7, 14 Abs. 5, 15, 21 Abs. 1, 36 Abs. 4, 51 Abs. 2 und 69 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
 (71) § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Juli 2003 in Kraft und gilt für alle Fälle, in denen der Eintritt in eine Maßnahme nach dem 30. Juni 2003 erfolgt ist.
-(72) Die §§ 1 Abs. 2 lit. e, 6, 21 Abs. 1, 24, 39, 39a und 40 Abs. 1 treten mit 1. Jänner 2004 in Kraft.
-(73) § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Jänner 2004 in Kraft und gilt für Ansprüche auf Altersteilzeitgeld auf Grund von Vereinbarungen, deren Laufzeit nach dem 31. Dezember 2003 beginnt. Für Ansprüche auf Altersteilzeitgeld, die vor dem Ablauf des 31. Dezember 2003 erfolgreich geltend gemacht wurden, gilt § 27 in der bisher anzuwendenden Fassung weiter.
+(72) Die §§ 1 Abs. 2 lit. e, 6, 24, 39 und 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 sowie § 39a in der Fassung der Bundesgesetze BGBl. I Nr. 71/2003 und BGBl. I Nr. 128/2003 treten mit 1. Jänner 2004 in Kraft.
+(73) § 27 in der Fassung der Bundesgesetze BGBl. I Nr. 71/2003 und BGBl. I Nr. 128/2003 tritt mit 1. Jänner 2004 in Kraft und gilt für Ansprüche auf Altersteilzeitgeld auf Grund von Vereinbarungen, deren Laufzeit nach dem 31. Dezember 2003 beginnt. Für Ansprüche auf Altersteilzeitgeld, die vor dem Ablauf des 31. Dezember 2003 erfolgreich geltend gemacht wurden, gilt § 27 in der bisher anzuwendenden Fassung weiter.
+(74) § 12, § 16 Abs. 1 und § 36a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40044069","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -994,7 +995,7 @@ Strafbestimmungen
 nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 im Jahr 2001 festgesetzte Grundbetrag des Arbeitslosengeldes neu festzusetzen. Dabei ist von dem im Jahr 2001 herangezogenen monatlichen Bruttoeinkommen und den zum Zeitpunkt der Geltendmachung nach dem 31. Dezember 2001 maßgeblichen steuer- und abgabenrechtlichen Bestimmungen auszugehen.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40044070","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40047348","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 Übergangsregelungen für Altersteilzeitvereinbarungen
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
@@ -1009,6 +1010,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 - 8. im Jahr 2011 für Frauen, die den 648. und für Männer, die den 708. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
 - 9. im Jahr 2012 für Frauen, die den 654. und für Männer, die den 714. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
 (3) Bei unterschiedlichen wöchentlichen Normalarbeitszeiten oder einer unterschiedlichen Verteilung der wöchentlichen Normalarbeitszeit kann eine Übergangsregelung gemäß Abs. 2 nur in Anspruch genommen werden, wenn die Freizeitphase nicht mehr als zweieinhalb Jahre beträgt.
+(4) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters nur auf Grund des § 607 Abs. 12 und 14 ASVG, des § 298 Abs. 12 und 13a GSVG oder des § 287 Abs. 12 und 13a BSVG vor und wird eine derartige Leistung aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld auf Grund einer Altersteilzeitvereinbarung, die vor dem 1. Jänner 2004 wirksam geworden ist, nicht entgegen.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
