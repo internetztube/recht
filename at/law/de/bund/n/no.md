@@ -50,10 +50,10 @@ language_status: "official"
 (2) Die vorläufige Einstellung der Execution ist aus Anlaß der Erhebung einer solchen Klage auf Begehren des Klägers zu verfügen, wenn durch gerichtlichen Augenschein oder durch vollbeweisende Urkunden dargethan ist, daß der Notariatsact mit Verletzung solcher Vorschriften aufgenommen oder ausgefertigt wurde, von deren Beobachtung die Kraft des Actes als einer öffentlichen Urkunde oder die Executionsfähigkeit desselben in diesem Gesetze abhängig gemacht ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40015654","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40046865","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 5. (1) Neben den Befugnissen nach § 1 steht den Notaren auch das Recht zu, Privaturkunden zu verfassen, Parteien außerbehördlich und vor Verwaltungsbehörden, in Rechtsangelegenheiten außer Streitsachen und, soweit keine Anwaltspflicht besteht, auch im Exekutionsverfahren vor Gericht zu vertreten. Zur Vertretung im Verwaltungsstrafverfahren und vor Finanzstrafbehörden sind Notare jedoch nur dann befugt, wenn sie in die Verteidigerliste eingetragen sind.
-(2) Haben am Amtssitz des Notars nicht wenigstens zwei Rechtsanwälte ihren Kanzleisitz, so ist der Notar, auch wenn Anwaltspflicht besteht, berechtigt, Parteien in Zivilprozessen vor den Bezirksgerichten zu vertreten, von denen er auf Grund der Verteilungsordnung nach § 4 des Bundesgesetzes über die Tätigkeit der Notare als Beauftragte des Gerichtes (Gerichtskommissäre) im Verfahren außer Streitsachen, BGBl. Nr. 343/1970, als Gerichtskommissär herangezogen wird.
+§ 5. (1) Neben den Befugnissen nach § 1 steht den Notaren auch das Recht zu, Privaturkunden zu verfassen, Parteien außerbehördlich, vor Verwaltungsbehörden und - soweit nicht ausschließlich die Vertretung durch einen Rechtsanwalt vorgesehen ist - auch in Verfahren außer Streitsachen und Exekutionsverfahren vor Gericht zu vertreten. Zur Vertretung im Verwaltungsstrafverfahren und vor Finanzstrafbehörden sind Notare jedoch nur dann befugt, wenn sie in die Verteidigerliste eingetragen sind.
+(2) Haben am Amtssitz des Notars nicht wenigstens zwei Rechtsanwälte ihren Kanzleisitz, so ist der Notar, auch wenn Anwaltspflicht besteht, berechtigt, Parteien in Zivilprozessen und in Rechtsangelegenheiten außer Streitsachen vor den Bezirksgerichten zu vertreten, von denen er auf Grund der Verteilungsordnung nach § 4 des Bundesgesetzes über die Tätigkeit der Notare als Beauftragte des Gerichtes (Gerichtskommissäre) im Verfahren außer Streitsachen, BGBl. Nr. 343/1970, als Gerichtskommissär herangezogen wird.
 (3) Die Notare haben alle Geschäfte mit Redlichkeit, Genauigkeit und Fleiß nach den bestehenden Rechtsvorschriften zu versehen und jede Mitwirkung zu verbotenen, verdächtigen oder zum Scheine vorgegebenen Geschäften zu versagen.
 (4) Alle Eingaben, welche die Notare verfassen, müssen von ihnen unterzeichnet sein.
 (4a) Vor allen Gerichten und Verwaltungsbehörden ersetzt die Berufung auf die Bevollmächtigung deren urkundlichen Nachweis.
@@ -984,13 +984,11 @@ Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
 (3) Die in das allgemeine Geschäftsregister einzutragenden Urkunden hat der Notar nach Maßgabe der Richtlinien nach § 140e Abs. 3 zusätzlich im „Urkundenarchiv des österreichischen Notariats” (§ 140e) zu speichern und die Übereinstimmung der Daten mit der Urschrift im Sinn des § 77 zu bestätigen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40015767","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 111","id":"NOR40046866","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 111. (1) Sobald ein Notar in die Kenntniß des Todes einer Person kommt, über deren letztwillige Anordnung er einen Notariatsact aufgenommen, oder welche vor ihm in Gemäßheit des §. 70 eine letztwillige Anordnung mündlich oder schriftlich errichtet hat, hat er, ohne einen Auftrag abzuwarten, die Urschrift der letztwilligen Anordnung und des etwa in Gemäßheit des §. 73 aufgenommenen Protokolles dem Gerichte seines Amtssitzes, oder falls sich das Erbschaftsgericht daselbst befindet, sofort diesem behufs der Kundmachung vorzulegen. Bei dem Gerichte wird unverzüglich in Gegenwart des Notars ein Protokoll über den Zustand der allenfalls angebrachten Siegel und über die Entsiegelung aufgenommen.
-(2) Nach erfolgter Kundmachung werden die vorgelegten Urschriften dem Notare zurückgestellt, welchem obliegt, beglaubigte Abschriften derselben ohne Verzug dem Gerichte zu überreichen.
-(3) Die Kosten der Abschriftnahme hat die Verlassenschaft zu tragen. Letztwillige Anordnungen, welche von dem Notare in Gemäßheit des §. 104 nur in Verwahrung genommen worden sind, hat derselbe dem Gerichte gegen Empfangsbestätigung in Urschrift auszufolgen.
-(4) Ist das Gericht, welches die Kundmachung vornimmt, nicht selbst das Erbschaftsgericht, so hat es die beglaubigte Abschrift oder die Urschrift der nach §. 104 vom Notare blos zur Verwahrung übernommenen letztwilligen Anordnung sammt dem Kundmachungsprotokolle dem Erbschaftsgerichte zu übersenden.
-(5) Abs. 1 gilt nicht, wenn die letztwillige Anordnung nach § 75 widerrufen und der Widerruf vom Notar angemerkt worden ist.
+§ 111. (1) Sobald ein Notar Kenntnis vom Tod einer Person erlangt, über deren letztwillige Anordnung (Testament, Kodizill und Widerrufserklärung), Vermächtnis-, Erb- oder Pflichtteilsvertrag beziehungsweise -verzichtsvertrag oder Aufhebung eines solchen Vertrages er einen Notariatsakt aufgenommen oder eine Urkunde gemäß § 104 oder § 5 nur in Verwahrung genommen hat, oder welche vor ihm eine solche Anordnung gemäß § 70 oder § 75 mündlich oder schriftlich errichtet hat, hat er, ohne einen Auftrag abzuwarten, die Urschrift der letztwilligen Anordnung oder Urkunde und des etwa gemäß § 73 aufgenommenen Protokolls dem zuständigen Gerichtskommissär zur Übernahme gegen Empfangsbestätigung zu übermitteln; dies gilt nicht, wenn die letztwillige Anordnung nach § 75 widerrufen, der Widerruf vom Notar angemerkt worden ist und mit dem Widerruf die ausdrückliche Erklärung verbunden wird, dass die früheren Verfügungen wieder aufleben sollen.
+(2) Der Gerichtskommissär hat unverzüglich ein Protokoll über den Zustand der allenfalls angebrachten Siegel und über die Entsiegelung aufzunehmen. Danach sind die Urschriften mit Ausnahme der gemäß § 104 oder § 5 nur in Verwahrung genommenen Urkunden dem Notar zurückzustellen.
+(3) Die Kosten der Abschriftnahme hat die Verlassenschaft zu tragen.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40015768","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
@@ -1931,6 +1929,21 @@ Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
 **Justizverwaltungsmaßnahmen**
 **(Anm.: aus BGBl. I Nr. 76/2002, zu § 188, RGBl. Nr. 75/1871)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046867","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 5 und 111, RGBl. Nr. 75/1871)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 2
+<!-- {"label":"Art. 32 § 2","id":"NOR40047005","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 5 und 111, RGBl. Nr. 75/1871)**
+§ 2. (1) § 5 NO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Verfahren nach dem 31. Dezember 2004 anhängig gemacht wurde oder das Datum der angefochtenen Entscheidung nach dem 31. Dezember 2004 liegt.
+(2) § 111 NO in der Fassung dieses Bundesgesetzes ist auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden, sofern sie nicht früher hätten eingeleitet werden können.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021908","since":"2002-01-01"} -->
