@@ -23,6 +23,26 @@ Unternehmen, Aufgaben
 (3) Aufgabe der Österreichischen Bundesbahnen ist nach Maßgabe der ihnen unmittelbar auf Grund der Gesetze oder auf Grund behördlicher Genehmigungen zustehenden Berechtigungen die Beförderung von Personen und Gütern sowie die Herstellung und die Unterhaltung aller hiezu notwendigen Einrichtungen und die Besorgung aller damit zusammenhängenden oder dadurch veranlaßten Geschäfte, insbesondere auch der Erwerb von Beteiligungen, welche das Unternehmen fördern. Betriebszweck der Österreichischen Bundesbahnen ist die Sicherstellung einer modernen und leistungsfähigen Verkehrsbedienung, die den Anforderungen des Marktes und den Interessen der Verkehrspolitik entspricht, einschließlich der Erbringung von gemeinwirtschaftlichen Leistungen.
 (4) Die Österreichischen Bundesbahnen sind nach kaufmännischen Grundsätzen zu führen und zu betreiben. Dies gilt auch für die Verpflichtungen im öffentlichen Interesse.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12078904","since":"1994-01-01"} -->
+
+2. Hauptstück
+Eisenbahninfrastruktur
+§ 2. (1) Die Eisenbahninfrastruktur umfaßt den in Anlage 1 Teil A der Verordnung (EWG) Nr. 2598/70 der Kommission vom 18. Dezember 1970 zur Festlegung des Inhaltes der verschiedenen Positionen der Verbuchungsschemata des Anhangs 1 der Verordnung (EWG) Nr. 1108/70 definierten Umfang.
+(2) Der Bund trägt die Kosten für die Bereitstellung und den Ausbau jener Eisenbahninfrastruktur, die zur Erfüllung des Betriebszweckes gemäß § 1 Abs. 5 notwendig ist, soweit die Kosten nicht durch Dritte aufgebracht werden können. Die Bereitstellung und der Ausbau der Eisenbahninfrastruktur hat nach den vom Bundesminister für öffentliche Wirtschaft und Verkehr vorzugebenden verkehrspolitischen Grundsätzen (Verkehrswegeplan) zu erfolgen.
+(3) Die Bereitstellung oder der Ausbau von Eisenbahninfrastruktur im besonderen regionalen Interesse kann davon abhängig gemacht werden, daß entsprechende Beiträge zu den Investitions- und Folgekosten geleistet werden.
+(4) Für die Benützung der Eisenbahninfrastruktur ist ein Benützungsentgelt anzurechnen. Der Bundesminister für öffentliche Wirtschaft und Verkehr legt im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die verkehrspolitischen Grundsätze nach Anhörung der Österreichischen Bundesbahnen die Kriterien für die Höhe des Entgeltes fest.
+(5) Die Österreichischen Bundesbahnen haben den Unternehmensbereich Infrastruktur getrennt von Unternehmensbereichen für das Erbringen von Verkehrsleistungen zu organisieren und das Rechnungswesen jedenfalls so zu gestalten und zu führen, daß der Betrieb der Eisenbahninfrastruktur und die Erbringung von Verkehrsleistungen rechnerisch voneinander getrennt werden. Ein Transfer von Mitteln vom Bereich Eisenbahninfrastruktur zu einem anderen Bereich ist unzulässig.
+(6) Der Bundesminister für öffentliche Wirtschaft und Verkehr legt im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Grundsätze des Bundeshaushaltes einen mehrjährigen Rahmen für Mittel für die Eisenbahninfrastruktur fest.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12078905","since":"1994-01-01"} -->
+
+3. Hauptstück
+Gemeinwirtschaftliche Leistungen
+§ 3. (1) Für die Bestellung von gemeinwirtschaftlichen Leistungen durch den Bundesminister für öffentliche Wirtschaft und Verkehr nach der Verordnung (EWG) Nr. 1191/69 des Rates vom 26. Juni 1969 in der Fassung der Verordnung (EWG) Nr. 1893/91 des Rates vom 20. Juni 1991 hat der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen einen mehrjährigen Bestellrahmen festzulegen.
+(2) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat alljährlich dem Nationalrat einen Bericht über die von ihm bestellten gemeinwirtschaftlichen Leistungen und die eingetretenen Veränderungen vorzulegen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12078906","since":"1993-01-01"} -->
 
@@ -120,6 +140,14 @@ Aufgaben des Bundesministers für öffentliche Wirtschaft und Verkehr
 (3) Der Bundesminister für öffentliche Wirtschaft und Verkehr entscheidet über die Genehmigung des Jahresabschlusses und des Lageberichtes sowie über die Entlastung der Mitglieder des Vorstandes und des Aufsichtsrates, wobei insbesondere auf die Einhaltung der Bestimmungen dieses Bundesgesetzes Bedacht zu nehmen ist.
 (4) Dem Bundesminister für öffentliche Wirtschaft und Verkehr sind vom Vorstand und Aufsichtsrat alle zur Ausübung seiner Aufgaben erforderlichen Auskünfte auf Verlangen zu erteilen.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12078915","since":"1994-01-01"} -->
+
+6. Hauptstück
+Rechnungslegung und Jahresabschluß
+§ 13. (1) Für die Rechnungslegung und den Jahresabschluß gelten - mit Ausnahme der Regelung nach Abs. 2 - die Bestimmungen des Rechnungslegungsgesetzes, BGBl. Nr. 475/1990.
+(2) Der Vorstand hat in den ersten neun Monaten des Geschäftsjahres für das vergangene Geschäftsjahr die Jahresbilanz und die Gewinn- und Verlustrechnung aufzustellen und dem Aufsichtsrat vorzulegen. Der Bundesminister für öffentliche Wirtschaft und Verkehr kann diese Frist über Antrag des Vorstandes um drei Monate verlängern.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12078916","since":"1993-01-01"} -->
 
@@ -135,13 +163,47 @@ Finanz-, Investitions- und Rationalisierungspläne
 § 15. (1) Der Vorstand hat längerfristige Pläne über die vorgesehenen Investitionen und Rationalisierungsmaßnahmen aufzustellen und dem Aufsichtsrat zur Beschlußfassung vorzulegen.
 (2) Der Beschlußfassung durch den Aufsichtsrat unterliegen auch wesentliche Änderungen des jeweils geltenden Planes.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12078918","since":"1994-01-01"} -->
+
+8. Hauptstück
+Gewinn und Verlust
+§ 16. (1) Ein Gewinn ist wie folgt zu verwenden:
+- 1. Zunächst ist ein etwaiger Verlustvortrag zu decken.
+- 2. Ist kein Verlustvortrag zu decken oder übersteigt der Gewinn einen Verlustvortrag, so sind zehn vom Hundert des verbleibenden Gewinnes einer Ausgleichsrücklage zuzuführen, solange diese nicht 5% des Grundkapitals erreicht hat.
+(2) Ein Verlust ist zunächst aus der Ausgleichsrücklage zu decken. Reicht die Ausgleichsrücklage zur Deckung des Verlustes nicht aus, so ist der verbleibende Verlust auf neue Rechnung vorzutragen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12078919","since":"1994-01-01"} -->
+
+9. Hauptstück
+Vermögensübertragung, Abgabenbefreiung
+§ 17. (1) Das bisher im Eigentum des Bundes gestandene, dem Wirtschaftskörper „Österreichische Bundesbahnen'' gewidmete Vermögen einschließlich der Forderungen und Verbindlichkeiten geht im Wege der Gesamtrechtsnachfolge mit dem Inkrafttreten dieses Bundesgesetzes in das Eigentum der Gesellschaft „Österreichische Bundesbahnen'' über. Die Wertansätze für dieses Vermögen sind vom Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen festzulegen. Zum Eigentumsübergang auf die Österreichischen Bundesbahnen ist vom Bundesminister für Finanzen eine Amtsbestätigung auszustellen. Eine solche Amtsbestätigung gilt als Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39.
+(2) Der Bund hat für eine ausreichende Kapitalausstattung der Österreichischen Bundesbahnen zu sorgen, die eine Geschäftsführung auf gesunder finanzieller Basis ermöglicht.
+(3) Die Beteiligungen des Bundes an der Österreichischen Verkehrskreditbank Aktiengesellschaft;
+„KÖB'' Kraftwagenbetrieb der Österreichischen Bundesbahnen Gesellschaft mbH.;
+ÖKOMBI - Österreichische Gesellschaft für den kombinierten Verkehr Gesellschaft mbH.;
+ÖKOMBI - Österreichische Gesellschaft für den kombinierten Verkehr
+Gesellschaft mbH. Co. KG;
+Rail-Tours-Touristik Gesellschaft mbH.;
+ARE-AUSTRIA RAIL ENGINEERING Beratungsgesellschaft mbH;
+Ökombi-Waggonbetriebs-Gesellschaft mbH.;
+EUROFIMA - Europäische Gesellschaft für die Finanzierung von Eisenbahnmaterial, Basel;
+INTERCONTAINER - Internationale Gesellschaft für den Transcontainer-Verkehr, Brüssel;
+INTERFRIGO - Internationale Gesellschaft der Eisenbahnen für
+Kühltransporte, Brüssel;
+HIT RAIL B.V., Amsterdam;
+DACH Hotelzug AG, Gümligen (Schweiz);
+sind mit Inkrafttreten dieses Gesetzes der Gesellschaft Österreichische Bundesbahnen unentgeltlich zu übertragen.
+(4) Für die in den vorstehenden Absätzen geregelten Vermögensübertragungen sind keine bundesgesetzlich geregelten Abgaben zu entrichten. Diese Vermögensübertragungen gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1972 und lösen keine Vorsteuerberichtigung gemäß § 12 Abs. 10 und 11 des Umsatzsteuergesetzes 1972 aus.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078920","since":"1993-01-01"} -->
 
 § 18. Alle dem bisherigen Wirtschaftskörper „Österreichische Bundesbahnen'' eingeräumten Abgabenbefreiungen gelten in gleicher Weise für die Gesellschaft „Österreichische Bundesbahnen''. Die Gesellschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des bisherigen Wirtschaftskörpers „Österreichische Bundesbahnen'' ein.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12078921","since":"1993-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12078922","since":"1994-01-01"} -->
 
 10. Hauptstück
 Sonderbestimmungen
@@ -169,7 +231,7 @@ Bildung der ersten Organe
 (4) Anläßlich der Bestellung des ersten Vorstandes legt der Bundesminister für öffentliche Wirtschaft und Verkehr in einer Weisung die wesentlichen Grundsätze für die dem Vorstand obliegenden Verhandlungen über die Neugestaltung der Arbeitsverhältnisse für neu eintretende Bedienstete fest.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12078924","since":"1993-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12078925","since":"1994-01-01"} -->
 
 2. Abschnitt
 Übernahme der Bediensteten und der Ruhe- und
