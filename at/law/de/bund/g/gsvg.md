@@ -146,7 +146,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 8. (1) Personen, die aus der Pflichtversicherung nach diesem Bundesgesetz ausscheiden, können sich und ihre mitversicherten Familienangehörigen, solange sie ihren Wohnsitz im Inland haben und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, weiterversichern, wenn sie in den vorangegangenen zwölf Monaten mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen nach diesem oder einem anderen Bundesgesetz krankenversichert waren. Die Frist von zwölf Monaten verlängert sich um Zeiten, während derer der Versicherte
 - a) auf Rechnung eines Versicherungsträgers Anstaltspflege erhält oder auf Rechnung eines Versicherungsträgers in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht ist,
 - b) Anspruch auf Pflegegebührenersatz einem Versicherungsträger gegenüber hat,
-- c) ordentlichen oder außerordentlichen Präsenzdienst auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, leistet, sofern infolge dieser Zeiten nicht schon Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz besteht.
+- c) Präsenz- oder Ausbildungsdienst auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, leistet, sofern infolge dieser Zeiten nicht schon Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz besteht.
 (2) Der Versicherungsträger hat dem ausgeschiedenen Versicherten eine Verständigung über das Erlöschen der Pflichtversicherung und über die Voraussetzungen zur Weiterversicherung zuzustellen. Das Recht auf Weiterversicherung ist innerhalb von sechs Monaten ab dem Tag der Zustellung dieser Verständigung beim Versicherungsträger geltend zu machen. Fällt das Ausscheiden aus der Pflichtversicherung in eine der im Abs. 1 lit. a, b oder c genannten Zeiten, so beginnt diese Frist unabhängig von der etwa bereits erfolgten Zustellung der Verständigung erst mit dem Ende der in Betracht kommenden Zeit zu laufen.
 (3) Die Krankenversicherung kann ferner, wenn sie die im Abs. 1 bezeichnete Mindestdauer erreicht hat, fortgesetzt werden
 - 1. nach dem Tode des Versicherten
@@ -207,7 +207,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (4) Der im Abs. 1 genannte Zeitraum, in dem mindestens zwölf Versicherungsmonate erworben sein müssen und die im Abs. 3 genannte Frist von sechs Monaten verlängern sich
 - a) um Zeiten eines Pensionsbezuges wegen Erwerbsunfähigkeit oder geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung,
 - b) um die Dauer eines Pensionsfeststellungsverfahrens bis zur Zustellung des Feststellungsbescheides bzw. bis zur rechtskräftigen Entscheidung im Leistungsstreitverfahren,
-- c) um Zeiten des ordentlichen oder außerordentlichen Präsenzdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990,
+- c) um Zeiten des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990,
 - d) um Zeiten des ordentlichen oder außerordentlichen Zivildienstes auf Grund der Bestimmungen des Zivildienstgesetzes, BGBl. Nr. 187/1974.
 (5) Personen, die in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz 60 Versicherungsmonate – ausgenommen Zeiten der Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes – erworben haben, können das Recht auf Weiterversicherung jederzeit geltend machen oder eine beendete Weiterversicherung erneuern.
 (6) Die Weiterversicherung beginnt, unbeschadet der Bestimmungen des § 115 Abs. 1 Z. 3, mit dem Monatsersten, den der Versicherte wählt, spätestens jedoch mit dem Monatsersten, der auf die Antragstellung folgt. Dem Versicherten steht es frei, in der Folge die Monate zu bestimmen, die er durch Beitragsentrichtung als Monate der Weiterversicherung erwerben will.
@@ -394,9 +394,9 @@ der Beitragsgrundlage (§ 25) zu leisten. Zahlungen, die von einer Einrichtung z
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12115463","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-**Beiträge zur Krankenversicherung während der Leistung des Präsenzdienstes**
-§ 28. (1) Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht die Beitragspflicht des wehrpflichtigen Versicherten. Das gleiche gilt hinsichtlich der Beitragspflicht für den familienversicherten Angehörigen (§ 10).
-(2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 83 des im ordentlichen oder außerordentlichen Präsenzdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe sowie für jeden Familienangehörigen des im ordentlichen oder außerordentlichen Präsenzdienst stehenden Versicherten, für den eine Familienversicherung abgeschlossen wurde (§ 10), den Familienbeitrag in der bisherigen Höhe zu leisten.
+**Beiträge zur Krankenversicherung während der Leistung des Präsenz- oder Ausbildungsdienstes**
+§ 28. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Versicherten. Das gleiche gilt hinsichtlich der Beitragspflicht für den familienversicherten Angehörigen (§ 10).
+(2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 83 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe sowie für jeden Familienangehörigen des im Präsenz- oder Ausbildungsdienst stehenden Versicherten, für den eine Familienversicherung abgeschlossen wurde (§ 10), den Familienbeitrag in der bisherigen Höhe zu leisten.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12113603","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -688,7 +688,7 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
   - b) bei einer Erwerbsunfähigkeit gemäß § 133 Abs. 2 zusätzlich die Aufgabe der die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit, die für die Beurteilung der Erwerbsunfähigkeit maßgeblich war,
 erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 gemäß § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
 (Anm.: Abs. 3 aufgehoben durch Art. I Z 13, BGBl. Nr. 610/1987)
-(4) Entfällt für eine Leistung auf Grund der Bestimmung des § 120 Abs. 2 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Wehrpflichtigen aus dem Präsenzdienst an.
+(4) Entfällt für eine Leistung auf Grund der Bestimmung des § 120 Abs. 2 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Versicherten aus dem Präsenz- oder Ausbildungsdienst an.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12098532","since":"1979-01-01"} -->
@@ -729,8 +729,8 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12115465","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-**Ruhen der Leistungsansprüche bei Ableistung des Präsenzdienstes**
-§ 59. Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht der Anspruch des Wehrpflichtigen bzw. für den Wehrpflichtigen auf Leistungen der Krankenversicherung für seine Person.
+**Ruhen der Leistungsansprüche bei Leistung des Präsenz- oder Ausbildungsdienstes**
+§ 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12113559","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1573,7 +1573,7 @@ leistungsunwirksamer Ersatzmonat.
 (2) Die Wartezeit entfällt für eine Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit oder aus dem Versicherungsfall des Todes,
 - a) wenn der Versicherungsfall die Folge eines Arbeitsunfalles oder einer Berufskrankheit (§§ 175 und 176 bzw. 177 des Allgemeinen Sozialversicherungsgesetzes) ist, der (die) bei einem in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz Pflichtversicherten bzw. bei einem nach § 19a des Allgemeinen Sozialversicherungsgesetzes Selbstversicherten eingetreten ist, oder
 - b) wenn der Stichtag (§ 113 Abs. 2) vor dem vollendeten 27. Lebensjahr des (der) Versicherten liegt und der (die) Versicherte mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes beruhen, erworben hat, oder
-- c) wenn der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige geltenden versorgungsrechtlichen Vorschriften ist.
+- c) wenn der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige oder für Frauen im Ausbildungsdienst geltenden versorgungsrechtlichen Vorschriften ist.
 (3) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 113 Abs. 2) Versicherungsmonate im Sinne dieses Bundesgesetzes in folgender Mindestzahl vorliegen:
 - 1. für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes
   - a) wenn der Stichtag vor Vollendung des 50. Lebensjahres liegt, 60 Monate;
