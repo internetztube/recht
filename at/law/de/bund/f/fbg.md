@@ -1,0 +1,364 @@
+---
+title: "Firmenbuchgesetz"
+short: "FBG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 10/1991"
+source_id: "10002997"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Firmenbuchgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12035627","since":"1991-01-01"} -->
+
+**1. ABSCHNITT**
+**Firmenbuch**
+§ 1. (1) Das Firmenbuch besteht aus dem Hauptbuch und der Urkundensammlung.
+(2) Das Firmenbuch dient der Verzeichnung und Offenlegung von Tatsachen, die nach diesem Bundesgesetz oder nach sonstigen gesetzlichen Vorschriften einzutragen sind.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12035628","since":"1991-01-01"} -->
+
+**Hauptbuch**
+§ 2. Das Hauptbuch ist zur Eintragung der folgenden Rechtsträger bestimmt:
+- 1. Einzelkaufleute;
+- 2. offene Handelsgesellschaften;
+- 3. Kommanditgesellschaften;
+- 4. offene Erwerbsgesellschaften;
+- 5. Kommandit-Erwerbsgesellschaften;
+- 6. Aktiengesellschaften;
+- 7. Gesellschaften mit beschränkter Haftung;
+- 8. Erwerbs- und Wirtschaftsgenossenschaften;
+- 9. Versicherungsvereine auf Gegenseitigkeit;
+- 10. Sparkassen;
+- 11. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12035629","since":"1991-01-01"} -->
+
+**Allgemeine Eintragungen**
+§ 3. Bei allen Rechtsträgern sind einzutragen:
+- 1. die Firmenbuchnummer;
+- 2. die Firma;
+- 3. die Rechtsform;
+- 4. der Sitz und die für Zustellungen maßgebliche Geschäftsanschrift;
+- 5. eine kurze Bezeichnung des Geschäftszweigs nach eigener Angabe;
+- 6. Zweigniederlassungen mit ihrem Ort, der für Zustellungen maßgeblichen Geschäftsanschrift und ihrer Firma, wenn sie von der Firma der Hauptniederlassung abweicht;
+- 7. der Tag der Feststellung der Satzung bzw. des Abschlusses des Gesellschaftsvertrags;
+- 8. Name und Geburtsdatum des Einzelkaufmanns, bei anderen Rechtsträgern ihrer vertretungsbefugten Personen sowie der Beginn und die Art ihrer Vertretungsbefugnis;
+- 9. bei Prokuristen deren Name und Geburtsdatum sowie der Beginn und die Art ihrer Vertretungsbefugnis;
+- 10. Vereinbarungen nach den §§ 25 Abs. 2 und 28 Abs. 2 HGB;
+- 11. die Dauer des Unternehmens, wenn sie begrenzt ist;
+- 12. bei Abwicklung (Liquidation) Name und Geburtsdatum der Abwickler (Liquidatoren) sowie der Beginn und die Art ihrer Vertretungsbefugnis;
+- 13. die im Exekutions- und Insolvenzrecht zur Eintragung in das Firmenbuch vorgesehenen Verfügungsbeschränkungen, deren Aufhebung und die Namen der gesetzlichen Vertreter;
+- 14. die Abweisung eines Antrags auf Eröffnung des Konkurses mangels hinreichenden Vermögens;
+- 15. eine Rechtsnachfolge und ihr Rechtsgrund;
+- 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12035630","since":"1991-01-01"} -->
+
+**Besondere Eintragungen**
+§ 4. Bei Einzelkaufleuten, Personengesellschaften des Handelsrechts und Erwerbsgesellschaften sind ferner einzutragen:
+- 1. der Zusammenschluß nach § 11 des Strukturverbesserungsgesetzes;
+hinsichtlich der Einzelkaufleute und der persönlich haftenden Gesellschafter außerdem:
+- 2. Ehepakte;
+- 3. die Bestellung eines Sachwalters, die Verlängerung der Minderjährigkeit und das Verlassenschaftsprovisorium (§ 32a HGB);
+- 4. Substitutionen und Anordnungen, die ihnen nach den §§ 707 bis 709 ABGB gleichzuhalten sind;
+bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem:
+- 5. der Tag ihres Beginns;
+- 6. Name und Geburtsdatum der nicht vertretungsbefugten persönlich haftenden Gesellschafter, gegebenenfalls ihre Firmenbuchnummer;
+- 7. Name und Geburtsdatum der Kommanditisten, gegebenenfalls ihre Firmenbuchnummer sowie die Höhe ihrer Vermögenseinlagen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12035631","since":"1991-01-01"} -->
+
+§ 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
+- 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
+- 2. die Höhe des Grund- oder Stammkapitals sowie dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse;
+- 3. der Tag der Einreichung des Jahres- und Konzernabschlusses nach den §§ 277, 279 und 280 HGB;
+- 4. die Verschmelzung in den Fällen der §§ 219 ff AktG, die Vermögensübertragung in den Fällen der §§ 235 ff AktG, die Umwandlung in den Fällen der §§ 239 ff AktG und nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, die Fusion nach § 96 GmbHG sowie die Einbringung nach § 1 Abs. 2 und § 8 des Strukturverbesserungsgesetzes;
+- 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
+bei Gesellschaften mit beschränkter Haftung außerdem:
+- 6. Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12035632","since":"1991-01-01"} -->
+
+§ 6. Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
+- 1. das Datum des Genossenschaftsvertrags;
+- 2. die Höhe des Geschäftsanteils und des Haftungsbetrags sowie die Art der Haftung der Genossenschafter;
+- 3. die Art und Weise der von der Genossenschaft ausgehenden Bekanntmachungen;
+- 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz und die Einbringung nach § 1 Abs. 2 des Strukturverbesserungsgesetzes.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12035633","since":"1991-01-01"} -->
+
+§ 7. Bei Versicherungsvereinen auf Gegenseitigkeit sind ferner einzutragen:
+- 1. die Höhe des Gründungsfonds und der Tag, an dem der Geschäftsbetrieb erlaubt worden ist;
+- 2. die Verschmelzung nach § 59 VAG, die Vermögensübertragung nach § 60 VAG und die Umwandlung nach § 61 VAG;
+- 3. Urteile, durch die ein in das Firmenbuch eingetragener Beschluß des obersten Organs eines Versicherungsvereins auf Gegenseitigkeit rechtskräftig für nichtig erklärt wird.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12035634","since":"1991-01-01"} -->
+
+§ 8. Bei Sparkassen ist ferner die Verschmelzung nach § 25 SpG einzutragen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12035635","since":"1991-01-01"} -->
+
+§ 9. Bei allen Rechtsträgern mit Ausnahme der Einzelkaufleute sind die Auflösung und Fortsetzung, bei Personengesellschaften des Handelsrechts und eingetragenen Erwerbsgesellschaften die Auflösung auch dann, wenn gleichzeitig ein neuer Rechtsträger eingetragen wird, einzutragen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12035636","since":"1991-01-01"} -->
+
+**Änderungen (Löschungen)**
+§ 10. (1) Änderungen eingetragener Tatsachen sind, unbeschadet sonstiger gesetzlicher Vorschriften, beim Gericht unverzüglich anzumelden; das Gericht hat die Eintragungen entsprechend zu ändern, im Fall ihrer Unzulässigkeit zu löschen.
+(2) Ist oder wird eine Eintragung in das Firmenbuch wegen Mangels einer wesentlichen Voraussetzung unzulässig, so kann sie das Gericht von Amts wegen löschen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12035637","since":"1991-01-01"} -->
+
+**Vereinfachte Anmeldung**
+§ 11. Anmeldungen, die die für Zustellungen maßgebliche Geschäftsanschrift, den Geschäftszweig, den Vorsitzenden, seine Stellvertreter und die übrigen Mitglieder des Aufsichtsrats sowie die Gesellschafter einer Gesellschaft mit beschränkter Haftung, deren Stammeinlagen oder die darauf geleisteten Einzahlungen betreffen, bedürfen nicht der beglaubigten Form. Es genügt die Unterfertigung namens des Rechtsträgers durch vertretungsbefugte Personen in der zur Vertretung notwendigen Anzahl.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12035638","since":"1991-01-01"} -->
+
+**Urkundensammlung**
+§ 12. Urkunden, auf Grund deren eine Eintragung im Hauptbuch vorgenommen wird oder für die die Aufbewahrung bei Gericht angeordnet ist, sind in die Urkundensammlung aufzunehmen. Dies gilt auch für die Anmeldung, wenn diese selbst Grundlage der Eintragung ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12035639","since":"1991-01-01"} -->
+
+**Mitteilungspflichten**
+§ 13. (1) Die Gerichte und Verwaltungsbehörden, die Staatsanwaltschaften, die zuständigen gesetzlichen Interessenvertretungen, sowie die Notare als Gerichtskommissäre in Verlassenschaftssachen haben die zu ihrer Kenntnis gelangenden Fälle einer unrichtigen, unvollständigen oder unterlassenen Anmeldung oder Eintragung dem Gericht unverzüglich mitzuteilen.
+(2) Die Gewerbebehörde ist verpflichtet, bei den nach § 2 eingetragenen Rechtsträgern den Gewerberechtswortlaut, Gewerbeinhaber, gewerberechtlichen Geschäftsführer oder Pächter sowie sonstige Rechtsverhältnisse gewerberechtlicher Art samt allen die Gewerbeausübung betreffenden Änderungen unverzüglich dem Gericht mitzuteilen. Diese Mitteilung ist in die Urkundensammlung aufzunehmen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12035640","since":"1991-01-01"} -->
+
+**Befassung der zuständigen gesetzlichen Interessenvertretung**
+§ 14. (1) Das Gericht kann in Zweifelsfällen zur Vermeidung unrichtiger Eintragungen die zuständige gesetzliche Interessenvertretung befassen.
+(2) Hat das Gericht die Interessenvertretung um eine Stellungnahme zu einer Eintragungsvoraussetzung, etwa zur Zulässigkeit des Firmenwortlauts oder dazu, ob der Rechtsträger nach Art und Umfang einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, ersucht, und die Interessenvertretung binnen einer vom Gericht gesetzten, mindestens vierzehntägigen Frist keine Stellungnahme abgegeben, so ist anzunehmen, daß die Interessenvertretung die entsprechende Eintragungsvoraussetzung bejaht.
+(3) Die zuständigen gesetzlichen Interessenvertretungen, bei Eintragungen von Erwerbs- oder Wirtschaftsgenossenschaften die hiefür gesetzlich zuständigen Revisionsverbände, haben das Gericht bei der Vermeidung unrichtiger Eintragungen, bei der Berichtigung und Vervollständigung des Firmenbuchs sowie beim Einschreiten wegen unzulässigen Firmengebrauchs zu unterstützen; sie können zu diesem Zweck Anträge stellen und Rechtsmittel erheben.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12035641","since":"1991-01-01"} -->
+
+2. ABSCHNITT
+Verfahren
+Allgemeines
+§ 15. (1) Soweit nichts anderes bestimmt ist, sind die Bestimmungen des Ersten Hauptstückes des Gesetzes vom 9. August 1854, RGBl. Nr. 208, über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen anzuwenden.
+(2) Rechtsträger, die ihre Rechtspersönlichkeit erst durch die Eintragung in das Firmenbuch erlangen, sind im Verfahren über die erste Eintragung parteifähig und von den vorgesehenen Organen zu vertreten.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12035642","since":"1991-01-01"} -->
+
+**Eintragungsbegehren**
+§ 16. Die Anmeldung hat die begehrte Eintragung bestimmt zu bezeichnen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12035643","since":"1991-01-01"} -->
+
+**Verbesserung**
+§ 17. (1) Ist eine Anmeldung zur Eintragung in das Firmenbuch unvollständig oder steht der Eintragung ein sonstiges behebbares Hindernis entgegen, so hat das Gericht dem Antragsteller die Behebung des Mangels aufzutragen, erforderlichenfalls die hiefür notwendigen Anleitungen zu geben und eine angemessene Frist zu setzen; war die Anmeldung gesetzlich befristet und wird der Mangel innerhalb der vom Gericht gesetzten Frist behoben, so ist die Anmeldung als am Tag ihres ersten Einlangens überreicht anzusehen.
+(2) Ein Beschluß nach Abs. 1 kann durch ein abgesondertes Rechtsmittel nicht angefochten werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12035644","since":"1991-01-01"} -->
+
+**Verständigung**
+§ 18. Soll durch eine Verfügung des Gerichts in Rechte eines in das Firmenbuch Eingetragenen eingegriffen werden, so ist dieser hievon zu verständigen; das Gericht hat ihn hiebei unter Setzung einer angemessenen, mindestens vierzehntägigen Frist zur Äußerung aufzufordern und kann im Falle der Nichtäußerung annehmen, daß er der beabsichtigten Verfügung keine Einwendungen entgegensetzt; die Aufforderung hat den Hinweis auf diese Rechtsfolge zu enthalten. Dies gilt jedoch nicht in den Fällen des § 24.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12035645","since":"1991-01-01"} -->
+
+**Unterbrechung des Verfahrens**
+§ 19. (1) Hängt die Entscheidung über eine Eintragung oder Änderung (Löschung) ganz oder zum Teil vom Bestehen oder Nichtbestehen eines Rechtsverhältnisses ab, das Gegenstand eines anderen anhängigen Gerichtsverfahrens ist oder das in einem anhängigen Verwaltungsverfahren festzustellen ist, so kann das Gericht anordnen, daß sein Verfahren so lange unterbrochen wird, bis in Ansehung dieses Rechtsverhältnisses eine rechtskräftige Entscheidung vorliegt.
+(2) Das Gericht hat von einer Unterbrechung abzusehen oder sie aufzuheben und auf Grund der Aktenlage zu entscheiden, wenn das rechtliche oder wirtschaftliche Interesse an einer raschen Erledigung erheblich überwiegt.
+(3) Die Abweisung oder Zurückweisung eines Antrags auf Unterbrechung kann nicht angefochten werden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12035646","since":"1991-01-01"} -->
+
+**Entscheidung des Gerichts**
+§ 20. (1) Der Beschluß des Gerichts über die Eintragung hat deren Wortlaut zu enthalten.
+(2) Der Beschluß des Rechtsmittelgerichts, mit dem eine Eintragung rechtskräftig geändert oder aufgehoben wird, ist vom Gericht erster Instanz zu vollziehen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12035647","since":"1991-01-01"} -->
+
+**Zustellungen**
+§ 21. (1) Der Beschluß über die Eintragung ist dem Antragsteller, der zuständigen gesetzlichen Interessenvertretung, bei Eintragungen von Erwerbs- und Wirtschaftsgenossenschaften dem zuständigen gesetzlichen Revisionsverband und dem Betroffenen zuzustellen.
+(2) Sonstige gesetzliche Zustellungsanordnungen
+bleiben unberührt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12035648","since":"1991-01-01"} -->
+
+**Benachrichtigungen**
+§ 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen.
+(2) Von der Eintragung eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer Erwerbsgesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen ist die Sozialversicherungsanstalt der gewerblichen Wirtschaft unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist, zu benachrichtigen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12035649","since":"1991-01-01"} -->
+
+**Einschreiten von Notaren**
+§ 23. Ist die zu einer Eintragung erforderliche Erklärung von einem Notar beurkundet oder beglaubigt, so gilt dieser als ermächtigt, im Namen des zur Anmeldung Verpflichteten die Eintragung zu beantragen. Der Notar ist auch berechtigt, Zustellungen in Empfang zu nehmen und Rechtsmittel zu erheben.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12035650","since":"1991-01-01"} -->
+
+**Zwangsstrafen**
+§ 24. (1) Wer verpflichtet ist, eine Anmeldung, eine Zeichnung der Namensunterschrift oder eine Einreichung von Schriftstücken zum Firmenbuch vorzunehmen, oder wer eine ihm nicht zustehende Firma gebraucht, ist vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten, seine Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen oder darzutun, daß die Verpflichtung nicht besteht bzw. der Gebrauch der Firma rechtmäßig ist.
+(2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist die Zwangsstrafe bis zu 100 000 S zu erhöhen und der Beschluß über die verhängte Zwangsstrafe auf seine Kosten in den Bekanntmachungsblättern zu veröffentlichen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12035651","since":"1991-01-01"} -->
+
+**Verlust der Vollkaufmannseigenschaft**
+§ 25. (1) Wird eine Firma wegen Verlustes der Vollkaufmannseigenschaft ihres Inhabers im Firmenbuch gelöscht, so kann auf Antrag des Inhabers der Bekanntmachung der Grund der Löschung erwähnt werden.
+(2) Verliert eine eingetragene Personengesellschaft des Handelsrechts die Eigenschaft als Vollkaufmann, so besteht sie als offene Erwerbsgesellschaft oder als Kommandit-Erwerbsgesellschaft weiter. Die Eintragung der Rechtsform und der Firma ist entsprechend den gesetzlichen Erfordernissen zu ändern.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12035652","since":"1991-01-01"} -->
+
+**Berichtigungen**
+§ 26. (1) Schreibfehler und andere offenbare Unrichtigkeiten einer Eintragung sind auf Antrag oder von Amts wegen zu berichtigen.
+(2) Eine öffentliche Bekanntmachung kann unterbleiben, wenn die Berichtigung einen offensichtlich unwesentlichen Punkt der Eintragung betrifft.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12035653","since":"1991-01-01"} -->
+
+**Anträge**
+§ 27. Der Bundesminister für Justiz kann für die Einbringung von Anträgen zum Firmenbuch mit Verordnung die Verwendung von amtlichen Formularen anordnen, um eine zweckmäßige Behandlung der Anträge zu ermöglichen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12035654","since":"1991-01-01"} -->
+
+**3. ABSCHNITT**
+**Bestimmungen für das ADV-Firmenbuch**
+**Umstellung des Firmenbuchs auf ADV**
+§ 28. Der Bundesminister für Justiz wird ermächtigt, die Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung (ADV) nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit anzuordnen; dies auch nur für bestimmte Gerichte, bestimmte Rechtsträger nach § 2 oder bestimmte Teile des Firmenbuchs.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12035655","since":"1991-01-01"} -->
+
+**Datenbank des Firmenbuchs**
+§ 29. (1) Das Hauptbuch ist durch Speicherung der Eintragungen in einer Datenbank zu führen (Datenbank des Firmenbuchs).
+(2) Die Urkundensammlung ist nach Maßgabe der technischen Möglichkeiten als Teil der Datenbank des Firmenbuchs zu speichern.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12035656","since":"1991-01-01"} -->
+
+**Firmenbuchnummer**
+§ 30. In der Datenbank des Firmenbuchs ist jeder Rechtsträger nach § 2 jeweils unter einer fortlaufenden Nummer zu führen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12035657","since":"1991-01-01"} -->
+
+**Löschung von Eintragungen**
+§ 31. Zu löschende Eintragungen sind in der Datenbank des Firmenbuchs entsprechend zu kennzeichnen und müssen weiter abfragbar bleiben (§ 33 Abs. 4).
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12035658","since":"1991-01-01"} -->
+
+**Vollzug**
+§ 32. (1) In die Eintragung ist ein Verweis auf den zugrundeliegenden Gerichtsbeschluß und das Datum des Vollzugs der Eintragung aufzunehmen.
+(2) Nach dem Vollzug dürfen Eingabefehler nur noch im Verfahren nach § 26 berichtigt werden.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12035659","since":"1991-01-01"} -->
+
+**Auszüge und Einsichtnahme bei Gericht**
+§ 33. (1) Die Einsicht in das Hauptbuch (§ 9 HGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
+(2) In die in die Urkundensammlung aufgenommenen Urkunden ist in der Geschäftsstelle des Gerichts Einsicht zu gewähren. Soweit der Inhalt von Urkunden in der Datenbank des Firmenbuchs gespeichert ist (§ 29 Abs. 2), können auf Verlangen auch Ausdrucke dieser Urkunden ausgefertigt werden.
+(3) Auszüge aus dem Firmenbuch sind von jedem in § 120 JN genannten Gerichtshof, nach Maßgabe der technischen Möglichkeiten auch von den Bezirksgerichten zu gewähren.
+(4) Gelöschte Eintragungen werden nur auf besonderen Antrag in den Auszug aufgenommen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12035660","since":"1991-01-01"} -->
+
+**Firmenbuchabfrage**
+§ 34. Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12035661","since":"1991-01-01"} -->
+
+**Einsicht bei Notaren**
+§ 35. Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen für die Firmenbuchabfrage mittels automationsunterstützter Datenübermittlung zu schaffen und jedermann Einsicht in das Firmenbuch zu gewähren (§ 9 HGB).
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12035662","since":"1991-01-01"} -->
+
+**Auflagen**
+§ 36. Für die Abfrage aus dem Firmenbuch können zur Sicherung des ordnungsgemäßen Betriebs Auflagen erteilt werden.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12035663","since":"1991-01-01"} -->
+
+**Haftung des Bundes**
+§ 37. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung des Firmenbuchs haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+
+## Art. 22
+<!-- {"label":"Art. 22","id":"NOR12035684","since":"1991-01-01"} -->
+
+**Artikel XXII**
+**Verweisungen**
+(1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(3) Die Worte „Handelsregister“ und „Genossenschaftsregister“ werden in allen bundesgesetzlichen Regelungen durch das Wort „Firmenbuch“ ersetzt. Dasselbe gilt für Wortverbindungen, in denen diese Worte verwendet werden. Soweit in bundesgesetzlichen Regelungen auf die Abteilungen A oder B (des Handelsregisters) verwiesen wird, hat dieser Hinweis zu entfallen.
+
+## Art. 23
+<!-- {"label":"Art. 23","id":"NOR12035685","since":"1991-01-01"} -->
+
+**Artikel XXIII**
+**Übergangsbestimmungen**
+(1) Das Gericht hat den Beginn der Umstellung des Firmenbuchs auf ADV und den nach § 28 FBG angeordneten Umfang der Umstellung mit Edikt kundzumachen.
+(2) Ab diesem Zeitpunkt werden Neueintragungen nach §§ 3 ff. FBG ausschließlich in der Datenbank des Firmenbuchs (§ 29 FBG) vorgenommen, Folgeeintragungen nur dann, wenn der Rechtsträger nach § 2 FBG bereits zur Gänze in der Datenbank des Firmenbuchs eingetragen ist.
+(3) Das Edikt ist vor Beginn der Umstellung im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
+(4) Aus dem noch nicht auf ADV umgestellten Firmenbuch, den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern sowie den hiezu geführten Akten sind die aufrechten samt den nach §§ 3 ff. FBG zusätzlich vorzunehmenden Eintragungen - letztere nach Maßgabe der in den Akten vorhandenen Unterlagen - in die Datenbank des Firmenbuchs zu übertragen (Datenersterfassung). Bereits gelöschte Eintragungen dürfen in die Datenbank des Firmenbuchs übertragen werden; der Umfang dieser Übertragung ist nach § 28 FBG zu bestimmen.
+(5) Sind die aufrechten Eintragungen eines Rechtsträgers nach § 2 FBG zur Gänze in die Datenbank des Firmenbuchs übertragen, so sind die Blätter im noch nicht auf ADV umgestellten Firmenbuch bzw. in den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern durch einen entsprechenden Vermerk abzuschließen. Die Einsicht in diese Register ist weiterhin jedermann gestattet.
+(6) Ab dem Zeitpunkt der vollständigen Übertragung eines Rechtsträgers (Abs. 5) sind Firmenbuchauszüge nur noch nach § 33 FBG auszufertigen.
+(7) Mit diesem Zeitpunkt ist weiters ein solcher Auszug (einschließlich der übertragenen gelöschten Eintragungen) dem Rechtsträger (§ 2 FBG) mit dem Beifügen zuzustellen, daß er binnen vier Wochen die Berichtigung von Erfassungsfehlern begehren kann. Die Berichtigung umfaßt auch die Aufnahme fehlender Eintragungen.
+(8) Ein solcher Auszug (Abs. 7) ist auch der zuständigen gesetzlichen Interessenvertretung und der zuständigen Gewerbebehörde zuzustellen, die sodann für den betreffenden Rechtsträger die Mitteilung nach § 13 Abs. 2 FBG zu machen hat.
+(9) Die Tatsache, daß die Berichtigungsfrist noch nicht abgelaufen ist, ist in der Datenbank des Firmenbuchs zu vermerken.
+(10) Das Bezirksgericht hat die Tatsache, daß die technischen Möglichkeiten nach § 33 Abs. 3 FBG gegeben sind, mit Edikt bekanntzumachen.
+(11) Die §§ 3 bis 11, 13 Abs. 2 und 29 bis 37 FBG, die §§ 9, 13, 13a des HGB in der Fassung des Art. II dieses Bundesgesetzes, die §§ 29 Abs. 2 Z 3, 33 Abs. 1 Z 3, 91, 233 Abs. 7, 240 Abs. 1 zweiter Satz, 249 des AktG in der Fassung des Art. III dieses Bundesgesetzes, die §§ 9 Abs. 2 Z 2, 3 und 4, 12 und 30f GmbHG in der Fassung des Art. IV dieses Bundesgesetzes, die §§ 5b, 6, 24b des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften in der Fassung des Art. V dieses Bundesgesetzes, Art. 6 Nr. 7 Abs. 2 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich in der Fassung des Art. VII dieses Bundesgesetzes, § 38 des VAG in der Fassung des Art. X dieses Bundesgesetzes, § 120 Abs. 2 und 3 der Jurisdiktionsnorm in der Fassung des Art. XII dieses Bundesgesetzes, § 55 des Gerichtsorganisationsgesetzes in der Fassung des Art. XIII dieses Bundesgesetzes sowie Art. XXII Abs. 3 dritter Satz sind auf einen Rechtsträger ab dem Zeitpunkt seiner vollständigen Übertragung (Abs. 5) anzuwenden.
+(12) § 14 HGB in der Fassung des Art. II Z 5 dieses Bundesgesetzes tritt mit 1. Jänner 1993 in Kraft, kann jedoch schon vor diesem Zeitpunkt vom Rechtsträger angewendet werden.
+(13) Die Liste nach § 26 Abs. 3 GmbHG ist letztmalig im Jänner 1991 vorzulegen.
+(14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
+(15) Eintragungen über Einzelkaufleute, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften, die in der Datenbank des Firmenbuchs vorgenommen wurden, gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
+(16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12035686","since":"1991-01-01"} -->
+
+**Artikel XXIV**
+**Inkrafttreten, Aufhebung von Rechtsvorschriften,**
+Vollziehungsklausel
+(1) Dieses Bundesgesetz tritt, soweit Art. XXIII Abs. 11 bis 14 nichts anderes anordnet, mit 1. Jänner 1991 in Kraft.
+(2) Mit Ablauf des 31. Dezember 1990 treten folgende bundesgesetzliche Rechtsvorschriften außer Kraft:
+- 1. die Verordnung, RGBl. Nr. 71/1873, in betreff der Anlegung und Führung des Genossenschaftsregisters, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976;
+- 2. die §§ 125a bis 130, 132 bis 146 und 148 Abs. 1 des Siebenten Abschnitts „Handelssachen des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, dRGBl. 1898 S 189;
+- 3. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium, betreffend die Bekanntmachung der Eintragungen in das Handelsregister, JMVBl. Nr. 40/1901;
+- 4. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium, betreffend die Änderung des Gebührentarifs für Einschaltungen amtlicher Kundmachungen in das Zentralblatt für die Eintragungen in das Handelsregister, JMVBl. Nr. 38/1902;
+- 5. die Verordnung des Justizministeriums, wo mit Bestimmungen zur Durchführung des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung erlassen werden, JMVBl. Nr. 12/1906;
+- 6. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium, betreffend die Ergänzung des Gebührentarifes für die Einschaltung amtlicher Bekanntmachungen in das Zentralblatt für die Eintragungen in das Handelsregister, JMVBl. Nr. 13/1906;
+- 7. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsministerium über die Veröffentlichung von Beschlüssen der Konkurs- und Ausgleichsgerichte im „Zentralblatt für die Eintragungen in das Handelsregister“, JMVBl. Nr. 7/1915;
+- 8. die Verordnung des Justizministeriums im Einvernehmen mit dem Handelsminister über die Erhöhung der Gebühren für die Einschaltung amtlicher Bekanntmachungen in das Zentralblatt für die Eintragungen in das Handelsregister, JMBl. Nr. 47/1917;
+- 9. § 17 dritter Satz der Verordnung des Justizministers im Einvernehmen mit den beteiligten Ministern über den Konkurs, die Geltendmachung der Haftung und das Ausgleichsverfahren bei Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 105/1918, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 371/1982;
+- 10. die Dienstanweisung des Staatsamtes für Justiz im Einvernehmen mit dem Staatsamte für Handel und Gewerbe, Industrie und Bauten, über eine Erhöhung des Gebührentarifes für die Einschaltung amtlicher Bekanntmachungen in das „Zentralblatt für die Eintragungen in das Handelsregister in Deutschösterreich“, JVBl. Nr. 22/1919, zuletzt geändert durch die Dienstanweisung JABl. Nr. 4/1934;
+- 11. die Dienstanweisung des Bundesministers für Justiz über die Vereinfachung der Geschäfte des Handels- und Genossenschaftsregisters, JABl. Nr. 13/1922;
+- 12. § 2 des Gesetzes über die Neubezeichnung von Blättern für öffentliche Bekanntmachungen, dRGBl. I 1933 S 371;
+- 13. das Gesetz über die Einsicht in gerichtliche öffentliche Bücher und Register, dRGBl. I 1936 S 853;
+- 14. die Handelsregisterverfügung, RMinBlatt I 937 S 515 , DJ 1251;
+- 15. Art. 6 Nr. 8 und 9, Art. 9, Art. 10 Nr. 1 bis 6, Art. 11 und 12 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich, dRGBl. I 1938 S 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 475/1990;
+- 16. die Verordnung des Staatsamtes für Justiz über die Zuständigkeit zur Führung des Handelsregisters, BGBl. Nr. 21/1946.
+(3) Die im Abs. 2 angeführten Rechtsvorschriften sind jedoch nach Maßgabe des Art. XXIII Abs. 11, soweit dies zur Führung des noch nicht auf ADV umgestellten Firmenbuchs erforderlich ist, auf Rechtsträger bis zum Zeitpunkt ihrer vollständigen Übertragung in die Datenbank (Art. XXIII Abs. 5) weiter anzuwenden.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut, hinsichtlich des Art. XX der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 13 Abs. 2 FBG, des Art. XXI und des Art. XXIII Abs. 8, soweit diese Bestimmung sich an die Gewerbebehörden richtet, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz.
