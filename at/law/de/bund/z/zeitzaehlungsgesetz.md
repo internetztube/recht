@@ -20,7 +20,7 @@ language_status: "official"
 (3) Als Sommerzeit im Sinne dieses Gesetzes gilt die gegenüber der Normalzeit um eine Stunde vorverlegte Stundenzählung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253145","since":"1976-02-25"} -->
+<!-- {"label":"§ 2","id":"NOR12148439","since":"1981-02-11","amended_by":"BGBl. Nr. 52/1981"} -->
 
 § 2. (1) Die Bundesregierung wird ermächtigt, aus volkswirtschaftlichen Gründen durch Verordnung den Zeitpunkt der Einführung der Sommerzeit und der Wiedereinführung der Normalzeit zu bestimmen.
 (2) Diese Gründe im Sinne des Abs. 1 sind vor allem folgende:
@@ -28,8 +28,8 @@ language_status: "official"
 - b) Abstimmung mit der Regelung der Stundenzählung anderer Staaten,
 - c) Erzielung eines Erholungsgewinnes der Bevölkerung Österreichs.
 (3) Die Sommerzeit kann innerhalb des Zeitraumes zwischen dem 1. März und dem 31. Oktober eingeführt werden.
-(4) Die Sommerzeit hat jeweils an einem Samstag oder Sonntag zu beginnen. An diesem Tage werden die Uhren von 0 auf 1 Uhr vorgestellt.
-(5) Die Sommerzeit ist jeweils an einem Samstag oder Sonntag zu beenden. An diesem Tage ist die Stunde von 23 Uhr bis 24 Uhr doppelt zu zählen. Die erste dieser doppelt aufscheinenden Stunden ist als 23 A, 23 A 1 Minute usw. bis 23 A 59 Minuten zu bezeichnen, die zweite als 23 B, 23 B 1 Minute usw. bis 23 B 59 Minuten.
+(4) Die Sommerzeit hat jeweils an einem Samstag oder Sonntag zu beginnen und zu enden. Das jeweilige Datum und die Uhrzeit des Beginnes und des Endes der Sommerzeit sind durch Verordnung zu regeln.
+(5) Bei Beendigung der Sommerzeit ist die letzte Stunde doppelt zu zählen. Die erste dieser doppelt zu zählenden Stunden ist mit dem Zusatz A, die zweite mit dem Zusatz B zu bezeichnen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12148440","since":"1976-02-25"} -->
