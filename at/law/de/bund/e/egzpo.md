@@ -234,12 +234,6 @@ Durch vorstehende Bestimmungen werden im übrigen die gesetzlichen Vorschriften 
 Die dermalen in Geltung stehenden Börsenstatuten sind, soweit sie sich auf Schiedsgerichte beziehen, im Sinne der vorstehenden Bestimmungen abzuändern und binnen drei Monaten nach Kundmachung dieses Gesetzes zur Genehmigung vorzulegen.
 Bestimmungen über Schiedsgerichte in neuen Börsenstatuten bedürfen der Genehmigung der im Artikel XXVI, Absatz 1, bezeichneten Ministerien.
 
-## Art. 28
-<!-- {"label":"Art. 28","id":"NOR12020102","since":"1983-05-01"} -->
-
-**Artikel XXVIII.**
-(Anm.: Aufgehoben durch Art. III Z 5 BGBl. Nr. 135/1983.)
-
 ## Art. 29
 <!-- {"label":"Art. 29","id":"NOR12020103","since":"1895-09-23"} -->
 
