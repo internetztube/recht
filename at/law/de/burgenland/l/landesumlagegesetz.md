@@ -25,11 +25,11 @@ Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Bu
 Die Höhe der Landesumlage wird für das Jahr 2000 mit 8,2 % und für das Jahr 2001 mit 7,8 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe festgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12007097","since":"1998-01-01","amended_by":"LGBl. Nr. 20/1998"} -->
+<!-- {"label":"§ 3","id":"LBG40001274","since":"2001-01-01","amended_by":"LGBl. Nr. 13/2001"} -->
 
 **§ 3**
 (1) Die Landesumlage wird auf die Gemeinden im Verhältnis ihrer Finanzkraft aufgeteilt.
-(2) Die Finanzkraft wird nach § 10 Abs. 4 des Finanzausgleichsgesetzes 1997, BGBl. Nr. 201/1996, ermittelt.
+(2) Die Finanzkraft wird nach § 12 Abs. 4 des Finanzausgleichsgesetzes 2001, BGBl. I Nr. 3, ermittelt.
 (3) Eine rechnungsmäßig unter Null sinkende Finanzkraft ist gleich Null zu setzen.
 
 ## § 4
