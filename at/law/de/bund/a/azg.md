@@ -453,7 +453,7 @@ Sonderbestimmungen für Arbeitnehmer in Betrieben des
 (3) Von Abs. 2 Z 2 kann abgewichen werden, wenn dies in unvorhersehbaren Fällen zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils erforderlich ist und andere Maßnahmen nicht zumutbar sind. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse von Abs. 2 Z 2 abweichende Regelungen getroffen werden.
 
 ## § 19d
-<!-- {"label":"§ 19d","id":"NOR12113710","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 19d","id":"NOR40034225","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 Teilzeitarbeit
 § 19d. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Durchschnitt unterschreitet.
@@ -466,7 +466,7 @@ Teilzeitarbeit
 (5) Arbeitnehmern, deren Arbeitszeit bei demselben Arbeitgeber wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß vermindert wird, gebühren im Kalenderjahr der Umstellung sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeitbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
 (6) Teilzeitbeschäftigte Arbeitnehmer dürfen wegen der Teilzeitarbeit gegenüber vollzeitbeschäftigten Arbeitnehmern nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung. Freiwillige Sozialleistungen sind zumindest in jenem Verhältnis zu gewähren, das dem Verhältnis der regelmäßig geleisteten Arbeitszeit zur gesetzlichen oder kollektivvertraglichen Normalarbeitszeit entspricht. Im Streitfall hat der Arbeitgeber zu beweisen, daß eine Benachteiligung nicht wegen der Teilzeitarbeit erfolgt.
 (7) Durch Kollektivvertrag kann festgelegt werden, welcher Zeitraum für die Berechnung der regelmäßig geleisteten Mehrarbeit (Abs. 4) und für die Berechnung der Sozialleistungen (Abs. 6) heranzuziehen ist.
-(8) Die Abs. 2 bis 4 gelten nicht für Teilzeitbeschäftigungen gemäß § 15c des Mutterschutzgesetzes 1979, BGBl. Nr. 221, § 8 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989, oder vergleichbarer österreichischer Rechtsvorschriften.
+(8) Die Abs. 2 bis 4 gelten nicht für Teilzeitbeschäftigungen gemäß den §§ 15h oder 15i des Mutterschutzgesetzes 1979, BGBl. Nr. 221, §§ 8 oder 8a des Väter-Karenzgesetzes, BGBl. Nr. 651/1989, oder vergleichbarer österreichischer Rechtsvorschriften.
 
 ## § 19e
 <!-- {"label":"§ 19e","id":"NOR12113711","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -703,9 +703,9 @@ S. 415/1944.
 (3) Die Normen der kollektiven Rechtsgestaltung im Sinne des § 12a Abs. 5 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40026156","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40034239","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
 
-Inkrafttreten und Vollziehung
+**Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
 (1a) § 11 in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft.
 (1b) Die §§ 19b, 19c, 19d, 20 Abs. 1 und 32a in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -720,8 +720,9 @@ Inkrafttreten und Vollziehung
 (1k) § 1 Abs. 2 Z 5 und § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2000 treten mit 1. Juli 2000 in Kraft.
 (1l) § 28 Abs. 1 bis 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (1m) § 1 Abs. 2 Z 5 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 tritt mit 1. Jänner 2002 in Kraft.
+(1n) § 12a, § 12b, § 12c, § 12d, § 14 Abs. 3, § 19a Abs. 5 und 8, § 20 Abs. 1, § 23, § 24, § 25 Abs. 1, § 28 Abs. 1 sowie § 32c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2002 treten mit 1. August 2002 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 46/1997)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales;
 - b) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für Arbeit, Gesundheit und Soziales;
