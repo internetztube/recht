@@ -383,7 +383,7 @@ Höchststudienbeihilfe für behinderte Studierende
 § 29. Die Höchststudienbeihilfe beträgt für Studierende, die im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, erheblich behindert sind, monatlich 2 100 S mehr als die gemäß den §§ 26 bis 28 zustehende Höchststudienhilfe.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12125518","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
+<!-- {"label":"§ 30","id":"NOR12127353","since":"1999-01-01","amended_by":"BGBl. I Nr. 77/1998"} -->
 
 6. Abschnitt
 Berechnung der Studienbeihilfe
@@ -393,7 +393,7 @@ Höhe der Studienbeihilfe
 - 1. die zumutbare Unterhaltsleistung der Eltern (§ 31 Abs. 1) oder den geringeren Unterhaltsbetrag (§ 31 Abs. 2),
 - 2. die zumutbare Unterhaltsleistung des Ehegatten (§ 31 Abs. 3),
 - 3. die zumutbare Eigenleistung des Studierenden (§ 31 Abs. 4) und
-- 4. den Jahresbetrag der Familienbeihilfe gemäß § 8 Abs. 2 und 3 des Familienlastenausgleichsgesetzes 1967, der für den Studierenden unter Berücksichtigung seines Alters zustünde, auch wenn die sonstigen Anspruchsvoraussetzungen nicht vorliegen.
+- 4. den Jahresbetrag der Familienbeihilfe gemäß § 8 Abs. 2 und 3 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998, der für den Studierenden unter Berücksichtigung seines Alters zustünde, auch wenn die sonstigen Anspruchsvoraussetzungen nicht vorliegen.
 (3) Für Selbsterhalter ist die Höchststudienbeihilfe nicht um die zumutbare Unterhaltsleistung der Eltern zu vermindern.
 (4) Auf die Studienbeihilfe sind Beihilfen auf Grund des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, und Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden anzurechnen. Gebühren diese Leistungen nicht für denselben Zeitraum, so ist nur der auf diesen Zeitraum entfallende Teil anzurechnen; von einer Schul- und Heimbeihilfe ist für jeden Monat der zehnte Teil der zuerkannten Beihilfe anzurechnen.
 (5) Der so errechnete Jahresbetrag ist auf 100 S zu runden und dann durch zehn zu teilen.
