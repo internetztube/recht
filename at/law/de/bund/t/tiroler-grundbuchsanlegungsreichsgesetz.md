@@ -44,6 +44,12 @@ Die Kosten dieses Verfahrens sind, soweit sie nicht durch ein ungerechtfertigtes
 (Anm.: Abs. 1 ist gegenstandslos.)
 Nach Ablauf der zehnjährigen Frist kann nur mehr der ganze Hof der Executionsführung unterzogen werden. Zum Zwecke der Vertheilung des Feilbietungserlöses sind aber die einzelnen Liegenschaften oder Gruppen von Liegenschaften, die eine verschiedene Belastung aufweisen, abgesondert zu schätzen und die ermittelten Schätzungswerte der verhältnismäßigen Auftheilung des Meistbotes zugrunde zu legen.
 
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12021504","since":"1925-01-01"} -->
+
+Artikel IX.
+(Anm.: Aufgehoben durch § 1 PortofreiheitsaufhebungsG, BGBl. Nr. 462/1924.)
+
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12021505","since":"1897-03-24"} -->
 
