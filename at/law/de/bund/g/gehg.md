@@ -215,7 +215,7 @@ Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit
 (9) Ist der jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als der Gehalt, der dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf diesen Gehalt. Ist jedoch der Gehalt, den der Beamte bei einer Überstellung in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe erhält, niedriger als der bisherige Gehalt, so gebührt dem Beamten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf den bisherigen Gehalt. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulage nach § 82c - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulagen nach §§ 44 und 82c dieses Bundesgesetzes sowie nach §§ 68 und 68a des Richterdienstgesetzes - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12103563","since":"1988-10-01","amended_by":"BGBl. Nr. 602/1988"} -->
+<!-- {"label":"§ 13","id":"NOR12105534","since":"1991-07-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -233,7 +233,10 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (7) Dienstbezüge im Sinne der Abs. 5 und 6 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührende Geldleistungen.
 (8) Auf den im Abs. 6 genannten Beamten sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde er für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
 (9) Die Abs. 5 bis 8 sind auf einen Beamten, der Abgeordneter eines Landtages ist nur dann anzuwenden, wenn gemäß Art. 95 Abs. 4 B-VG durch Landesverfassungsgesetz eine dem Art. 59a B-VG entsprechende Regelung getroffen wurde.
-(10) Der Monatsbezug des Beamten, dessen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist, gebührt im halben Ausmaß. Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Wochendienstzeit herabgesetzt worden ist.
+(10) Der Monatsbezug des Beamten gebührt im halben Ausmaß, wenn
+- 1. seine Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist oder
+- 2. er eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
+Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.''
 (11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5, § 59b, § 60 Abs. 8 oder § 60a anzuwenden sind, bleiben vom Abs. 10 unberührt. Die Dienstzulage nach § 49a entfällt abweichend vom Abs. 10 erster Satz für die Dauer der Herabsetzung der Wochendienstzeit zur Gänze.
 
 ## § 13a
@@ -293,13 +296,16 @@ festzusetzen.
 (7) Der Bundeskanzler und der Bundesminister für Finanzen haben, soweit ihnen eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereiche sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12102456","since":"1986-07-01","amended_by":"BGBl. Nr. 387/1986"} -->
+<!-- {"label":"§ 15a","id":"NOR12105535","since":"1991-07-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 15a. (1) Für Zeiträume, in denen die Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist, gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden der Herabsetzung der Wochendienstzeit.
-(2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei sinngemäßer Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Wochendienstzeit herabgesetzt worden ist.
+§ 15a. (1) Für Zeiträume, in denen
+- 1. die Wochendienstzeit nach den §§ 50a oder 50b auf die Hälfte herabgesetzt ist oder
+- 2. der Beamte eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
+gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
+(2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12101000","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 16","id":"NOR12105712","since":"1991-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Überstundenvergütung
 § 16. (1) Dem Beamten gebührt für Überstunden (§ 49 des Beamten-Dienstrechtsgesetzes 1979), die nicht bis zum Ende des auf die Leistung der Überstunden folgenden Monates durch Freizeit ausgeglichen werden, eine Überstundenvergütung. Soweit nicht dienstliche Interessen entgegenstehen, kann die Frist für den Freizeitausgleich auf Antrag des Beamten oder mit dessen Zustimmung erstreckt werden.
@@ -436,7 +442,7 @@ Vergütung nach § 23 des Volksgruppengesetzes
 (5) Die Abs. 1 bis 4 sind auf Beamte, die eine Dienstzulage gemäß § 59a Abs. 2 beziehen, und auf Beamte, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellter Dolmetscher oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12104080","since":"1989-07-22","amended_by":"BGBl. Nr. 344/1989"} -->
+<!-- {"label":"§ 21","id":"NOR12105713","since":"1991-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Besoldung der im Ausland verwendeten Beamten
 § 21. (1) Dem Beamten, der seinen Dienstort in einem Gebiet hat, in dem die österreichische Währung nicht gesetzliches Zahlungsmittel ist, und der dort wohnen muß, gebührt
@@ -450,7 +456,7 @@ Besoldung der im Ausland verwendeten Beamten
 (7) Die Abs. 1 bis 6 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12104505","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 22","id":"NOR12105714","since":"1991-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -864,7 +870,7 @@ Dienstalterszulage
 (2) Für den Leiter der Generalprokuratur fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem seine Dienstzeit, die gemäß § 42 Abs. 6 für die Vorrückung maßgebend ist, die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12103419","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 44","id":"NOR12105715","since":"1991-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Dienstzulage
 § 44. (1) Den Staatsanwälten gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
@@ -1519,7 +1525,7 @@ L 3 2 589 2 715 2 961 3 228 3 497
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12103229","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 61","id":"NOR12105538","since":"1991-07-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Wird durch dauernde Unterrichtserteilung sowie Einrechnung von Nebenleistungen nach § 9 BLVG und Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
@@ -1530,13 +1536,9 @@ Vergütung für Mehrdienstleistung
 (6) Abs. 5 gilt für Lehrer, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die zur Vertretung eines vorübergehend an der Erfüllung seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, mit der Maßgabe, daß an die Stelle der mehr als dreitägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung zumindest vom Ende des Vormittagsunterrichtes bis zum Beginn des Nachtdienstes übernimmt.
 (7) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 ist für die Zeit einer nach Abs. 5 oder 6 zu vergütenden Vertretung einzustellen. Dies gilt nicht, soweit die Verhinderung in der Teilnahme an Schulveranstaltungen (§ 13 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986) oder in der von der Dienstbehörde genehmigten Teilnahme an Fortbildungs- oder Schulungsveranstaltungen begründet ist.
 (8) Die Vergütung nach Abs. 1 gebührt auch Lehrern, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die vorübergehend - aber nicht zu Vertretungszwecken - zu Mehrdienstleistungen herangezogen werden. Auf das Ausmaß der Vergütung ist Abs. 5 letzter Satz anzuwenden.
-(9) Die Abs. 1 bis 8 sind auf Zeiten, mit denen ein von den
-§§ 50a oder 50b BDG 1979 erfaßter Lehrer lediglich das Ausmaß einer
-auf die Hälfte herabgesetzten - und nicht einer vollen -
-Lehrverpflichtung überschreitet, mit der Maßgabe anzuwenden, daß
+(9) Die Abs. 1 bis 8 sind auf Zeiten, mit denen ein Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b auf die Hälfte herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, lediglich das Ausmaß einer auf die Hälfte herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, mit der Abweichung anzuwenden, daß
 - 1. an die Stelle der im Abs. 4 angeführten Vergütung von 6,8 vH eine Vergütung von 5 vH und
-- 2. an die Stelle des im Abs. 5 angeführten Ausmaßes von 25 vH das Ausmaß von 23,1 vH
-tritt.
+- 2. an die Stelle des im Abs. 5 angeführten Ausmaßes von 25 vH das Ausmaß von 23,1 vH tritt.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12101773","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -1714,7 +1716,7 @@ Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschni
 - 2. § 30a auf Wachebeamte aller Verwendungsgruppen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12105719","since":"1991-01-01","amended_by":"BGBl. Nr. 466/1991"} -->
+<!-- {"label":"§ 73","id":"NOR12105720","since":"1991-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Dienstzulagen
 § 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt während der Dauer des provisorischen Dienstverhältnisses 276 S und nach der Definitivstellung
