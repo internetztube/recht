@@ -76,7 +76,7 @@ bekanntzugeben. Mit der Bekanntgabe sind die anspruchsbegründenden Umstände na
 (5) Die §§ 6 und 7 sind anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12104823","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 6","id":"NOR12110608","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Kündigungs- und Entlassungsschutz**
 § 6. (1) Der männliche Arbeitnehmer, der einen Karenzurlaub in Anspruch nimmt, darf weder gekündigt noch entlassen werden, sofern Abs. 4 nicht anderes bestimmt. Der Kündigungs- und Entlassungsschutz beginnt mit der Bekanntgabe eines Karenzurlaubes (§§ 4, 5 Abs. 3, 9), jedoch nicht vor Geburt des Kindes. Der Kündigungs- und Entlassungsschutz endet vier Wochen
@@ -86,7 +86,7 @@ bekanntzugeben. Mit der Bekanntgabe sind die anspruchsbegründenden Umstände na
 - 4. nach dem Ende eines Karenzurlaubes oder einer vereinbarten Teilzeitbeschäftigung, der oder die infolge der Verhinderung einer in Karenzurlaub oder einer Teilzeitbeschäftigung befindlichen Mutter in Anspruch genommen wird.
 (2) Endet der Karenzurlaub gemäß § 3 Abs. 5 vorzeitig, so endet der Kündigungs- und Entlassungsschutz jedenfalls vier Wochen nach dem Ende des Karenzurlaubes.
 (3) Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (§§ 4, 14 a und 15 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung) eines Ausländers wird bis zu dem Tag gehemmt, zu dem das Arbeitsverhältnis unter Bedachtnahme auf den Kündigungs- und Entlassungsschutz rechtsgültig beendet werden kann.
-(4) Die §§ 10 Abs. 3 bis 7, 12 Abs. 1 und 13 MSchG, sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden.
+(4) Die §§ 10 Abs. 3 bis 7 und 13 MSchG sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 12 Abs. 2 und 4 MSchG ist anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12104217","since":"1990-01-01"} -->
@@ -95,7 +95,7 @@ bekanntzugeben. Mit der Bekanntgabe sind die anspruchsbegründenden Umstände na
 § 7. Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15 Abs. 2 MSchG, für den Urlaubsanspruch § 15 Abs. 3 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12106562","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 8","id":"NOR12110609","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Teilzeitbeschäftigung**
 § 8. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Arbeitgeber und Arbeitnehmer zu vereinbaren. In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen beizuziehen.
@@ -119,7 +119,7 @@ bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzur
 (7) Kommt keine Einigung zustande, so kann der Arbeitnehmer den Arbeitgeber auf Einwilligung in eine Teilzeitbeschäftigung einschließlich deren Beginn, Dauer, Lage und Ausmaß klagen. Das Gericht hat die Klage insoweit abzuweisen, als der Arbeitgeber aus sachlichen Gründen die Einwilligung in die begehrte Teilzeitbeschäftigung verweigert hat. In solchen Rechtsstreitigkeiten steht keiner Partei ein Kostenersatzanspruch an die andere zu, ist gegen ein Urteil des Gerichtes erster Instanz eine Berufung nicht zulässig und sind - unabhängig vom Wert des Streitgegenstandes - Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 ZPO sowie wegen Nichtzulassung einer Klagsänderung anfechtbar.
 (8) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Diese Bestätigung ist vom männlichen Arbeitnehmer mitzuunterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 (9) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren dem Arbeitnehmer sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
-(10) Der Kündigungs- und Entlassungsschutz beginnt mit der Erklärung, Teilzeitbeschäftigung in Anspruch nehmen zu wollen, jedoch nicht vor Geburt des Kindes und endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. § 6 Abs. 3 dieses Bundesgesetzes und die §§ 10 Abs. 3 bis 7, 12 Abs. 1 und 13 MSchG, sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsstreites nach Abs. 7, wenn der Arbeitnehmer die Klage bei Gericht binnen vier Monaten nach der Geburt des Kindes eingebracht hat.
+(10) Der Kündigungs- und Entlassungsschutz beginnt mit der Erklärung, Teilzeitbeschäftigung in Anspruch nehmen zu wollen, jedoch nicht vor Geburt des Kindes und endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. § 6 Abs. 3 dieses Bundesgesetzes und die §§ 10 Abs. 3 bis 7 und § 13 MSchG sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 12 Abs. 2 und 4 MSchG ist anzuwenden. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsstreites nach Abs. 7, wenn der Arbeitnehmer die Klage bei Gericht binnen vier Monaten nach der Geburt des Kindes eingebracht hat.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12106563","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -129,7 +129,7 @@ bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzur
 (2) Der Arbeitnehmer hat Beginn und Dauer des Karenzurlaubes unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12109531","since":"1992-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 10","id":"NOR12110610","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 Sonderbestimmungen für Bedienstete des öffentlichen Dienstes
 § 10. (1) Für Bedienstete, die in einem
@@ -146,7 +146,7 @@ stehen, gelten die Abweichungen der folgenden Absätze.
 - 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß der halben regelmäßigen Wochendienstzeit (Lehrverpflichtung) zulässig.
 - 2. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn der Beamte infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
 - 3. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
-- 4. Im § 8 Abs. 10 sind die Verweisungen auf die §§ 10 Abs. 3 bis 7, 12 Abs. 1 und 13 MSchG mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 MSchG ergeben.
+- 4. Im § 8 Abs. 10 ist die Verweisung auf die §§ 10 Abs. 3 bis 7, 12 Abs. 2 und 4 und 13 MSchG mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 MSchG ergeben.
 - 5. Bei der stundenmäßigen Festlegung der Zeiträume, in denen der Beamte Dienst zu versehen hat, ist auf die persönlichen Verhältnisse des Beamten, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, soweit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
 - 6. Die Dienstbehörde kann auf Antrag des Beamten die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
   - a) der Grund für die Teilzeitbeschäftigung weggefallen ist,
@@ -161,13 +161,19 @@ stehen, gelten die Abweichungen der folgenden Absätze.
 RDG.
 (9) § 8 ist auf die übrigen von Abs. 6, 7 und 8a nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
-- 2. im § 8 Abs. 10 die Verweisungen auf die §§ 10 Abs. 3 bis 7, 12 Abs. 1 und 13 MSchG mit den Änderungen anzuwenden sind, die sich aus den §§ 20 bis 22 MSchG ergeben.
+- 2. im § 8 Abs. 10 die Verweisung auf die §§ 10 Abs. 3 bis 7, 12 Abs. 2 und 4 und 13 MSchG mit den Änderungen anzuwenden sind, die sich aus den §§ 20 bis 22 MSchG ergeben.
 (10) Ansprüche nach § 8 haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Für Kinder, die in der Zeit zwischen 30. Juni 1990 und 1. Juli 1991 geboren worden sind, kann der Beamte den Antrag auf Teilzeitbeschäftigung auch nach Ablauf der im § 8 Abs. 6 angeführten Frist stellen. Richter und Richteramtsanwärter können den Antrag auf Teilzeitbeschäftigung für Kinder, die zwischen 30. Juni 1991 und 1. Juli 1992 geboren worden sind, auch nach Ablauf der im § 15c Abs. 6 MSchG angeführten Frist stellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12104514","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12110611","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
+**Unabdingbarkeit**
+§ 11a. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 11 sowie § 12 Abs. 2 zustehen, dürfen soweit sich aus diesem Bundesgesetz nicht anderes ergibt durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12106564","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -189,11 +195,12 @@ RDG.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12109532","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12110612","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 tritt mit 1. Juli 1992 in Kraft.
+(3) § 6 Abs. 4, § 8 Abs. 10, § 10 Abs. 7 Z 4 und Abs. 9 Z 2 sowie § 11a, in der Fassung des Bundesgesetzes BGBl. Nr. 434/1995, treten mit 1. Juli 1995 in Kraft.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
