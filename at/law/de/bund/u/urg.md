@@ -163,10 +163,10 @@ language_status: "official"
 (3) Überbrückungsmaßnahmen, die für die ersten 30 Tage nach Einleitung des Verfahrens ohne Zustimmung des Reorganisationsprüfers vorgenommen werden, können nicht deshalb nach der Konkursordnung angefochten werden, weil der Anfechtungsgegner die Zahlungsunfähigkeit kennen mußte. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus diesen Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12039458","since":"1997-10-01"} -->
+<!-- {"label":"§ 21","id":"NOR40045394","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
 
 **Eigenkapitalersetzende Gesellschafterleistungen**
-§ 21. Reorganisationsmaßnahmen unterliegen nicht den Regeln des Eigenkapitalersatzrechts.
+§ 21. Reorganisationsmaßnahmen unterliegen nicht den Bestimmungen des Eigenkapitalersatzrechts.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40022160","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -198,10 +198,10 @@ language_status: "official"
 - 3. die Veränderung der langfristigen Rückstellungen zu berücksichtigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12039451","since":"1997-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40045395","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
 
 **Haftung des Aufsichtsrats und der Gesellschafterversammlung**
-§ 25. Hat ein Mitglied des vertretungsbefugten Organs die Einleitung des Reorganisationsverfahrens vorgeschlagen, aber nicht die dafür notwendige Zustimmung des Aufsichtsrats bzw. der Gesellschafterversammlung erhalten oder wurde ihm wirksam die Weisung erteilt, das Verfahren nicht einzuleiten, so haftet es nicht. In diesem Fall haften die Mitglieder des Organs, die gegen die Einleitung gestimmt oder die die Weisung erteilt haben, zur ungeteilten Hand nach § 22 Abs. 1 in dem sich aus dieser Bestimmung ergebenden Gesamtumfang, jedoch je Person nur bis zu einer Million Schilling.
+§ 25. Hat ein Mitglied des vertretungsbefugten Organs die Einleitung des Reorganisationsverfahrens vorgeschlagen, aber nicht die dafür notwendige Zustimmung des Aufsichtsrats bzw. der Gesellschafterversammlung erhalten oder wurde ihm wirksam die Weisung erteilt, das Verfahren nicht einzuleiten, so haftet es nicht. In diesem Fall haften die Mitglieder des Organs, die gegen die Einleitung gestimmt oder die die Weisung erteilt haben, zur ungeteilten Hand nach § 22 Abs. 1 in dem sich aus dieser Bestimmung ergebenden Gesamtumfang, jedoch je Person nur bis zu 100 000 Euro.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12039452","since":"1997-10-01"} -->
