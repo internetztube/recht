@@ -695,6 +695,38 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 90. (1) Findet der Staatsanwalt nach Prüfung der Anzeige oder der Akten der – nötigenfalls auf seine Veranlassung zu ergänzenden – Vorerhebungen genügende Gründe, wider eine bestimmte Person das Strafverfahren zu veranlassen, so bringt er entweder den Antrag auf Einleitung der Voruntersuchung (§ 91) oder die Anklageschrift ein. Im entgegengesetzten Falle legt er die an ihn gelangte Anzeige mit kurzer Aufzeichnung der ihn dazu bestimmenden Erwägungen zurück und übersendet dem Untersuchungsrichter die Akten der Vorerhebungen mit der Bemerkung, daß er keinen Grund zur weiteren Verfolgung finde. Der Untersuchungsrichter hat in diesem Falle die Vorerhebungen einzustellen und den etwa verhafteten Beschuldigten sofort auf freien Fuß zu setzen.
 (2) Legt der Staatsanwalt eine Anzeige zurück, so hat er Personen, die bereits als der strafbaren Handlung verdächtig vernommen worden sind (§ 38 Abs. 3) oder nach dem Inhalt der Akten sonst von dem gegen sie gerichteten Verdacht Kenntnis erlangt haben, hievon zu verständigen.
 
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR12040844","since":"2000-01-01"} -->
+
+**IXa. Hauptstück**
+**Vom Rücktritt von der Verfolgung nach Zahlung eines Geldbetrages, nach Erbringung gemeinnütziger Leistungen, nach einer Probezeit und nach außergerichtlichem Tatausgleich (Diversion)**
+**1. Allgemeines**
+§ 90a. (1) Der Staatsanwalt hat nach diesem Hauptstück vorzugehen und von der Verfolgung einer strafbaren Handlung zurückzutreten, wenn auf Grund hinreichend geklärten Sachverhalts feststeht, daß ein Zurücklegen der Anzeige nach § 90 nicht in Betracht kommt, eine Bestrafung jedoch im Hinblick auf
+- 1. die Zahlung eines Geldbetrages (§ 90c) oder
+- 2. die Erbringung gemeinnütziger Leistungen (§ 90d) oder
+- 3. die Bestimmung einer Probezeit, allenfalls in Verbindung mit Bewährungshilfe und der Erfüllung von Pflichten (§ 90f), oder
+- 4. einen außergerichtlichen Tatausgleich (§ 90g)
+nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalten oder der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
+(2) Ein Vorgehen nach diesem Hauptstück ist jedoch nur zulässig, wenn
+- 1. die strafbare Handlung nicht in die Zuständigkeit des Schöffen- oder Geschworenengerichts fällt,
+- 2. die Schuld des Verdächtigen nicht als schwer anzusehen wäre und
+- 3. die Tat nicht den Tod eines Menschen zur Folge gehabt hat.
+
+## § 90b
+<!-- {"label":"§ 90b","id":"NOR12040845","since":"2000-01-01"} -->
+
+§ 90b. Das Gericht hat die für den Staatsanwalt geltenden Bestimmungen dieses Hauptstückes sinngemäß anzuwenden und nach Einleitung der Voruntersuchung oder Erhebung der Anklage das Verfahren wegen einer von Amts wegen zu verfolgenden strafbaren Handlung unter den für den Staatsanwalt geltenden Voraussetzungen bis zum Schluß der Hauptverhandlung mit Beschluß einzustellen.
+
+## § 90c
+<!-- {"label":"§ 90c","id":"NOR12040846","since":"2000-01-01"} -->
+
+**II. Rücktritt von der Verfolgung nach Zahlung eines Geldbetrages**
+§ 90c. (1) Unter den Voraussetzungen des § 90a kann der Staatsanwalt von der Verfolgung einer strafbaren Handlung zurücktreten, wenn der Verdächtige einen Geldbetrag zugunsten des Bundes entrichtet.
+(2) Der Geldbetrag darf den Betrag nicht übersteigen, der einer Geldstrafe von 180 Tagessätzen zuzüglich der im Fall einer Verurteilung zu ersetzenden Kosten des Strafverfahrens (§§ 389 Abs. 2 und 3, 391 Abs. 1) entspricht. Er ist innerhalb von 14 Tagen nach Zustellung der Mitteilung nach Abs. 4 zu bezahlen. Sofern dies den Verdächtigen unbillig hart träfe, kann ihm jedoch ein Zahlungsaufschub für längstens sechs Monate gewährt oder die Zahlung von Teilbeträgen innerhalb dieses Zeitraums gestattet werden.
+(3) Soweit dies möglich und zweckmäßig ist, ist der Rücktritt von der Verfolgung nach Zahlung eines Geldbetrages überdies davon abhängig zu machen, daß der Verdächtige binnen einer zu bestimmenden Frist von höchstens sechs Monaten aus der Tat entstandenen Schaden gutmacht und dies unverzüglich nachweist.
+(4) Der Staatsanwalt hat dem Verdächtigen mitzuteilen, daß die Durchführung eines Strafverfahrens gegen ihn wegen einer bestimmten strafbaren Handlung beabsichtigt sei, aber unterbleiben werde, wenn er einen festgesetzten Geldbetrag und gegebenenfalls Schadensgutmachung in bestimmter Höhe leiste. Des weiteren hat der Staatsanwalt den Verdächtigen im Sinne des § 90j sowie über die Möglichkeit eines Zahlungsaufschubs (Abs. 2) zu belehren, soweit er ihm einen solchen nicht von Amts wegen in Aussicht stellt.
+(5) Nach Leistung des Geldbetrages und allfälliger Schadensgutmachung hat der Staatsanwalt von der Verfolgung zurückzutreten, sofern das Verfahren nicht gemäß § 90h nachträglich einzuleiten oder fortzusetzen ist.
+
 ## § 90d
 <!-- {"label":"§ 90d","id":"NOR12040847","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
@@ -705,6 +737,15 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (4) Der Staatsanwalt hat dem Verdächtigen mitzuteilen, daß die Durchführung eines Strafverfahrens gegen ihn wegen einer bestimmten strafbaren Handlung beabsichtigt sei, aber vorläufig unterbleiben werde, wenn er sich bereit erklärt, binnen bestimmter Frist gemeinnützige Leistungen in nach Art und Ausmaß bestimmter Weise zu erbringen und gegebenenfalls Tatfolgenausgleich zu leisten. Der Staatsanwalt hat den Verdächtigen dabei im Sinne des § 90j zu belehren; er kann auch eine in der Sozialarbeit erfahrene Person um diese Mitteilung und Belehrung sowie darum ersuchen, die gemeinnützigen Leistungen zu vermitteln (§ 29b des Bewährungshilfegesetzes). Die Einrichtung (Abs. 2) hat dem Verdächtigen oder dem Sozialarbeiter eine Bestätigung über die erbrachten Leistungen auszustellen, die unverzüglich vorzulegen ist.
 (5) Nach Erbringung der gemeinnützigen Leistungen und allfälligem Tatfolgenausgleich hat der Staatsanwalt von der Verfolgung endgültig zurückzutreten, sofern das Verfahren nicht gemäß § 90h nachträglich einzuleiten oder fortzusetzen ist.
 
+## § 90e
+<!-- {"label":"§ 90e","id":"NOR12040848","since":"2000-01-01"} -->
+
+§ 90e. (1) Gemeinnützige Leistungen dürfen täglich nicht mehr als acht Stunden, wöchentlich nicht mehr als 40 Stunden und insgesamt nicht mehr als 240 Stunden in Anspruch nehmen; auf eine gleichzeitige Aus- und Fortbildung oder eine Berufstätigkeit des Verdächtigen ist Bedacht zu nehmen. Gemeinnützige Leistungen, die einen unzumutbaren Eingriff in die Persönlichkeitsrechte oder in die Lebensführung des Verdächtigen darstellen würden, sind unzulässig.
+(2) Die Leiter der Staatsanwaltschaften haben jeweils eine Liste von Einrichtungen, die für die Erbringung gemeinnütziger Leistungen geeignet sind, zu führen und erforderlichenfalls zu ergänzen. In diese Liste ist auf Verlangen jedermann Einsicht zu gewähren.
+(3) Fügt der Verdächtige bei der Erbringung gemeinnütziger Leistungen der Einrichtung oder deren Träger einen Schaden zu, so ist auf seine Ersatzpflicht das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965, sinngemäß anzuwenden. Fügt der Verdächtige einem Dritten einen Schaden zu, so haftet dafür neben ihm auch der Bund nach den Bestimmungen des bürgerlichen Rechts. Die Einrichtung oder deren Träger haftet in diesem Fall dem Geschädigten nicht.
+(4) Der Bund hat den Schaden nur in Geld zu ersetzen. Von der Einrichtung, bei der die gemeinnützigen Leistungen erbracht wurden, oder deren Träger kann er Rückersatz begehren, insoweit diesen oder ihren Organen Vorsatz oder grobe Fahrlässigkeit, insbesondere durch Vernachlässigung der Aufsicht oder Anleitung, zur Last fällt. Auf das Verhältnis zwischen dem Bund und dem Verdächtigen ist das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965, sinngemäß anzuwenden.
+(5) Erleidet der Verdächtige bei Erbringung gemeinnütziger Leistungen einen Unfall oder eine Krankheit, so gelten die Bestimmungen der §§ 76 bis 84 des Strafvollzugsgesetzes dem Sinne nach.
+
 ## § 90f
 <!-- {"label":"§ 90f","id":"NOR12040849","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
@@ -713,6 +754,15 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (2) Soweit dies möglich und zweckmäßig ist, ist der vorläufige Rücktritt von der Verfolgung überdies davon abhängig zu machen, daß sich der Verdächtige ausdrücklich bereit erklärt, während der Probezeit bestimmte Pflichten zu erfüllen, die als Weisungen (§ 51 StGB) erteilt werden könnten, und sich durch einen Bewährungshelfer (§ 52 StGB) betreuen zu lassen. Dabei kommt insbesondere die Pflicht in Betracht, den entstandenen Schaden nach Kräften gutzumachen oder sonst zum Ausgleich der Folgen der Tat beizutragen.
 (3) Der Staatsanwalt hat dem Verdächtigen mitzuteilen, daß die Durchführung eines Strafverfahrens gegen ihn wegen einer bestimmten strafbaren Handlung für eine bestimmte Probezeit vorläufig unterbleibe, und ihn im Sinne des § 90j zu belehren. Gegebenenfalls hat der Staatsanwalt dem Verdächtigen mitzuteilen, daß dieser vorläufige Rücktritt von der Verfolgung voraussetze, daß er sich ausdrücklich bereit erklärt, bestimmte Pflichten auf sich zu nehmen und sich von einem Bewährungshelfer betreuen zu lassen (Abs. 2). In diesem Fall kann der Staatsanwalt auch eine in der Sozialarbeit erfahrene Person um die Mitteilung und Belehrung sowie darum ersuchen, den Verdächtigen bei der Erfüllung solcher Pflichten zu betreuen (§ 29b des Bewährungshilfegesetzes).
 (4) Nach Ablauf der Probezeit und Erfüllung allfälliger Pflichten hat der Staatsanwalt von der Verfolgung endgültig zurückzutreten, sofern das Verfahren nicht gemäß § 90h nachträglich einzuleiten oder fortzusetzen ist.
+
+## § 90g
+<!-- {"label":"§ 90g","id":"NOR12040850","since":"2000-01-01"} -->
+
+**V. Rücktritt von der Verfolgung nach außergerichtlichem Tatausgleich**
+§ 90g. (1) Unter den Voraussetzungen des § 90a kann der Staatsanwalt von der Verfolgung einer strafbaren Handlung zurücktreten, wenn der Verdächtige bereit ist, für die Tat einzustehen und sich mit deren Ursachen auseinanderzusetzen, wenn er allfällige Folgen der Tat auf eine den Umständen nach geeignete Weise ausgleicht, insbesondere dadurch, daß er aus der Tat entstandenen Schaden gutmacht oder sonst zum Ausgleich der Folgen der Tat beiträgt, und wenn er erforderlichenfalls Verpflichtungen eingeht, die seine Bereitschaft bekunden, Verhaltensweisen, die zur Tat geführt haben, künftig zu unterlassen.
+(2) Der Verletzte ist in Bemühungen um einen außergerichtlichen Tatausgleich einzubeziehen, soweit er dazu bereit ist. Das Zustandekommen eines Ausgleichs ist von seiner Zustimmung abhängig, es sei denn, daß er diese aus Gründen nicht erteilt, die im Strafverfahren nicht berücksichtigungswürdig sind. Seine berechtigten Interessen sind jedenfalls zu berücksichtigen (§ 90i).
+(3) Der Staatsanwalt kann einen Konfliktregler ersuchen, den Verletzten und den Verdächtigen über die Möglichkeit eines außergerichtlichen Tatausgleichs sowie im Sinne der §§ 90i und 90j zu belehren und bei ihren Bemühungen um einen solchen Ausgleich anzuleiten und zu unterstützen (§ 29a des Bewährungshilfegesetzes).
+(4) Der Konfliktregler hat dem Staatsanwalt über Ausgleichsvereinbarungen zu berichten und deren Erfüllung zu überprüfen. Einen abschließenden Bericht hat er zu erstatten, wenn der Verdächtige seinen Verpflichtungen zumindest soweit nachgekommen ist, daß unter Berücksichtigung seines übrigen Verhaltens angenommen werden kann, er werde die Vereinbarungen weiter einhalten, oder wenn nicht mehr zu erwarten ist, daß ein Ausgleich zustande kommt.
 
 ## § 90h
 <!-- {"label":"§ 90h","id":"NOR12040851","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -726,6 +776,41 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Von der Einleitung oder Fortsetzung des Verfahrens kann jedoch abgesehen werden, wenn dies in den Fällen des Abs. 2 Z 1 aus besonderen Gründen vertretbar erscheint, in den Fällen des Abs. 2 Z 2 und 3 nach den Umständen nicht geboten ist, um den Verdächtigen von strafbaren Handlungen abzuhalten. Im übrigen ist die Einleitung oder Fortsetzung des Verfahrens in den im Abs. 2 angeführten Fällen außer unter den in Z 1 bis 3 angeführten Voraussetzungen nur zulässig, wenn der Verdächtige den dort erwähnten Vorschlag des Staatsanwalts nicht annimmt.
 (4) Wenn der Verdächtige den Geldbetrag nicht vollständig oder nicht rechtzeitig zahlen oder den übernommenen Verpflichtungen nicht vollständig oder nicht rechtzeitig nachkommen kann, weil ihn dies wegen einer erheblichen Änderung der für die Höhe des Geldbetrages oder die Art oder den Umfang der Verpflichtungen maßgeblichen Umstände unbillig hart träfe, so kann der Staatsanwalt die Höhe des Geldbetrages oder die Verpflichtung angemessen ändern.
 (5) Verpflichtungen, die der Verdächtige übernommen, und Zahlungen, zu denen er sich bereit erklärt hat, werden mit der nachträglichen Einleitung oder Fortsetzung des Verfahrens gegenstandslos. Die Bewährungshilfe endet; § 197 bleibt jedoch unberührt. Vom Verdächtigen in diesem Zusammenhang erbrachte Leistungen sind bei einer allfälligen Strafbemessung zu berücksichtigen. Wird der Verdächtige freigesprochen oder sonst außer Verfolgung gesetzt, so sind nur nach § 90c geleistete Geldbeträge zurückzuzahlen, andere Leistungen jedoch nicht zu erstatten.
+
+## § 90i
+<!-- {"label":"§ 90i","id":"NOR12040852","since":"2000-01-01"} -->
+
+**VII. Rechte und Interessen des Verletzten**
+§ 90i. (1) Bei einem Vorgehen nach diesem Hauptstück sind stets die Interessen des Verletzten zu prüfen und, soweit sie berechtigt sind, im größtmöglichen Ausmaß zu fördern. Um beurteilen zu können, ob eine Schadensgutmachung oder ein sonstiger Tatfolgenausgleich möglich und zweckmäßig ist, hat der Staatsanwalt erforderlichenfalls entsprechende Erhebungen zu veranlassen. Der Verletzte hat das Recht, eine Vertrauensperson beizuziehen. Er ist jedenfalls sobald wie möglich umfassend über seine Rechte zu belehren und über geeignete Opferschutzeinrichtungen zu informieren. Vor einem Rücktritt von der Verfolgung ist er zu hören, soweit dies nach Maßgabe seiner Interessen geboten erscheint.
+(2) Der Verletzte ist jedenfalls zu verständigen, wenn sich der Verdächtige bereit erklärt, aus der Tat entstandenen Schaden gutzumachen oder sonst zum Ausgleich der Folgen der Tat beizutragen. Gleiches gilt für den Fall, daß der Verdächtige eine Pflicht übernimmt, welche die Interessen des Verletzten unmittelbar berührt.
+
+## § 90j
+<!-- {"label":"§ 90j","id":"NOR12040853","since":"2000-01-01"} -->
+
+**VIII. Belehrung des Verdächtigen**
+§ 90j. (1) Bei einem Vorgehen nach diesem Hauptstück ist der Verdächtige eingehend über seine Rechtsstellung zu belehren, insbesondere über die Voraussetzungen für einen Rücktritt von der Verfolgung nach diesem Hauptstück, über das Erfordernis seiner Zustimmung, über seine Möglichkeit, eine Einleitung oder Fortsetzung des Verfahrens zu verlangen, und über die sonstigen Umstände, die eine Einleitung oder Fortsetzung des Verfahrens bewirken können (§ 90h Abs. 2), über die Notwendigkeit eines Pauschalkostenbeitrags (§ 388) sowie über die Registrierung nach § 90m.
+(2) Verständigungen und Mitteilungen nach den §§ 90c Abs. 4, 90d Abs. 1 und 4 sowie 90f Abs. 1 und 3 sind dem Verdächtigen selbst zu eigenen Handen zuzustellen. Im übrigen ist auch bei Zustellungen durch den Staatsanwalt § 80 anzuwenden.
+
+## § 90k
+<!-- {"label":"§ 90k","id":"NOR12040854","since":"2000-01-01"} -->
+
+**IX. Gemeinsame Bestimmungen**
+§ 90k. (1) Um die Voraussetzungen für ein Vorgehen nach diesem Hauptstück abzuklären, kann der Staatsanwalt oder das Gericht den Leiter der zuständigen Dienst- oder Geschäftsstelle für den außergerichtlichen Tatausgleich ersuchen, mit dem Verletzten, mit dem Verdächtigen und gegebenenfalls auch mit jener Einrichtung, bei der gemeinnützige Leistungen zu erbringen oder eine Schulung oder ein Kurs zu besuchen wären, Verbindung aufzunehmen und sich dazu zu äußern, ob die Zahlung eines Geldbetrages, die Erbringung gemeinnütziger Leistungen, die Bestimmung einer Probezeit, die Übernahme bestimmter Pflichten, die Betreuung durch einen Bewährungshelfer oder ein außergerichtlicher Tatausgleich zweckmäßig wäre. Zu diesem Zweck kann der Staatsanwalt auch selbst Erhebungen führen sowie den Verletzten, den Verdächtigen und andere Personen hören.
+(2) Die Probezeit nach § 90f Abs. 1 sowie die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 90c Abs. 2 und 3, 90d Abs. 1 und 3) werden in die Verjährungszeit nicht eingerechnet (§ 58 Abs. 3 StGB).
+
+## § 90l
+<!-- {"label":"§ 90l","id":"NOR12040855","since":"2000-01-01"} -->
+
+§ 90l. (1) Der Staatsanwalt kann nach diesem Hauptstück von der Verfolgung zurücktreten, solange er noch nicht Anklage erhoben hat. Danach hat er bei Gericht zu beantragen, das Verfahren einzustellen (§ 90b).
+(2) Gerichtliche Beschlüsse nach diesem Hauptstück sind während der Voruntersuchung vom Untersuchungsrichter, in der Hauptverhandlung vom erkennenden Gericht, sonst vom Vorsitzenden, in der Hauptverhandlung vor dem Geschworenengericht jedoch vom Schwurgerichtshof zu fassen. Bevor das Gericht dem Verdächtigen eine Mitteilung nach den §§ 90c Abs. 4, 90d Abs. 4, 90f Abs. 3 oder einen Beschluß, mit dem das Verfahren eingestellt oder seine Einleitung abgelehnt wird, zustellt, hat es den Staatsanwalt zu hören. Ein solcher Beschluß ist dem Verdächtigen überdies erst dann zuzustellen, wenn er dem Staatsanwalt gegenüber in Rechtskraft erwachsen ist.
+(3) Gegen einen Beschluß, mit dem ein Strafverfahren nach diesem Hauptstück eingestellt oder dessen Einleitung abgelehnt wird (§§ 90c Abs. 5, 90d Abs. 1 und 5, 90f Abs. 1 und 4, 90g Abs. 1 in Verbindung mit § 90b) steht dem Staatsanwalt, gegen eine Abweisung des Antrags auf Einstellung des Strafverfahrens dem Verdächtigen und dem Staatsanwalt die binnen 14 Tagen nach Zustellung einzubringende Beschwerde an den übergeordneten Gerichtshof zu. Solange über eine solche Beschwerde noch nicht entschieden wurde, ist die Durchführung einer Hauptverhandlung nicht zulässig.
+(4) Gegen einen Beschluß, mit dem über die nachträgliche Einleitung oder Fortsetzung des Strafverfahrens entschieden wird (§ 90h), steht dem Verdächtigen und dem Staatsanwalt die binnen 14 Tagen nach Zustellung einzubringende Beschwerde an den übergeordneten Gerichtshof zu. Die Beschwerde gegen die nachträgliche Einleitung oder Fortsetzung des Strafverfahrens hat aufschiebende Wirkung.
+
+## § 90m
+<!-- {"label":"§ 90m","id":"NOR12040856","since":"2000-01-01"} -->
+
+**X. Registrierung**
+§ 90m. Einen nicht bloß vorläufigen Rücktritt von der Verfolgung und eine Einstellung des Verfahrens nach diesem Hauptstück (§§ 90c Abs. 1, 90d Abs. 5, 90f Abs. 4 und 90g Abs. 1) hat die Staatsanwaltschaft im Geschäftsregister derart zu kennzeichnen, daß dieser Umstand im Fall einer automationsunterstützten Namensabfrage für einen Zeitraum von fünf Jahren ab Rechtswirksamkeit des Rücktritts oder der Einstellung angezeigt wird. Wenn das Strafverfahren nach § 90h nachträglich eingeleitet oder fortgesetzt wird, ist diese Kennzeichnung zu löschen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12036939","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
@@ -3579,7 +3664,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 ## § 449
 <!-- {"label":"§ 449","id":"NOR12040876","since":"2000-01-01"} -->
 
-§ 449. Dem durch eine von Amts wegen zu verfolgende strafbare Handlung in seinen Rechten Verletzten steht es frei, sich dem Strafverfahren anzuschließen. Verweigert der zu den Verrichtungen der Staatsanwaltschaft berufene Beamte die Verfolgung, so kann der Privatbeteiligte den Antrag auf gesetzliche Bestrafung stellen (§§ 451 und 457).
+§ 449. Dem durch eine von Amts wegen zu verfolgende strafbare Handlung in seinen Rechten Verletzten steht es frei, sich dem Strafverfahren anzuschließen. Verweigert der zu den Verrichtungen der Staatsanwaltschaft berufene Beamte die Verfolgung, so kann der Privatbeteiligte den Antrag auf gesetzliche Bestrafung stellen (§§ 451 und 457), es sei denn, daß die Verfolgung nach dem IXa. Hauptstück beendet wurde.
 
 ## § 450
 <!-- {"label":"§ 450","id":"NOR12036984","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
