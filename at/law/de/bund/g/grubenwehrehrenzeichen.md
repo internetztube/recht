@@ -44,6 +44,7 @@ language_status: "official"
 § 5. Das unbefugte Tragen des Grubenwehrehrenzeichens wird von der örtlich zuständigen Verwaltungsbehörde erster Instanz als Verwaltungsübertretung mit einer Geldstrafe bis zu 300 S bestraft.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12068673","since":"1954-04-11"} -->
+<!-- {"label":"§ 6","id":"NOR40023548","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 6. Mit dem Vollzug dieses Bundesgesetzes ist das Bundesministerium für Handel und Wiederaufbau betraut.
+§ 6. (1) Mit dem Vollzug dieses Bundesgesetzes ist das Bundesministerium für Handel und Wiederaufbau betraut.
+(2) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
