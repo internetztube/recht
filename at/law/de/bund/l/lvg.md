@@ -57,7 +57,7 @@ language_status: "official"
 (2) Der Titel sowie §1, §2 Abs.2 lit.d bis i und §4 in der Fassung des Bundesgesetzes BGBl. Nr.644/1994 treten mit 1.September 1994 in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12095282","since":"1970-09-01","amended_by":"BGBl. Nr. 249/1970"} -->
+<!-- {"label":"§ 7","id":"NOR12114006","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §7. (1) Mit der Wahrnehmung der dem Bund gemäß Art.14 Abs.8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist das Bundesministerium für Unterricht betraut.
-(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesministerium für Unterricht im Einvernehmen mit dem Bundeskanzleramt, soweit ihre Bestimmungen finanzielle Auswirkungen für den Bund nach sich ziehen, außerdem im Einvernehmen mit dem Bundesministerium für Finanzen zu erlassen. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §2 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §2 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
