@@ -1864,13 +1864,13 @@ in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung ihre Wirksa
 § 170. Arbeitsgemeinschaften im Sinne des § 88a des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in der Fassung BGBl. Nr. 833/1992, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes errichtet sind, können als Konzernvertretungen bis längstens 30. Juni 1995 bestehen bleiben.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12112286","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 171","id":"NOR40003578","since":"1999-12-15","amended_by":"BGBl. I Nr. 14/2000"} -->
 
-V. Teil
-Europäische Betriebsverfassung
-1. Hauptstück
-Allgemeine Bestimmungen
-Geltungsbereich
+**V. Teil**
+**Europäische Betriebsverfassung**
+**1. Hauptstück**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
 § 171. (1) Die Bestimmungen des V. Teiles gelten für
 - 1. Unternehmen, die
   - a) unter den II. Teil fallen, deren
@@ -1882,7 +1882,7 @@ Geltungsbereich
   - b) zentrale Leitung im Inland liegt und die
   - c) mindestens 1 000 Arbeitnehmer in den Mitgliedstaaten und
   - d) jeweils mindestens 150 Arbeitnehmer davon in mindestens zwei der Unternehmensgruppe angehörenden Unternehmen in verschiedenen Mitgliedstaaten beschäftigen.
-(2) Mitgliedstaaten im Sinne des V. Teiles sind die Mitgliedstaaten der Europäischen Union, die das Abkommen über die Sozialpolitik im Anhang des Vertrages zur Gründung der Europäischen Gemeinschaft unterzeichnet haben, sowie die Mitgliedstaaten des Europäischen Wirtschaftsraumes.
+(2) Mitgliedstaaten im Sinne des V. Teiles sind die Mitgliedstaaten der Europäischen Union sowie die anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum.
 (3) Unter zentraler Leitung im Sinne des V. Teiles ist die zentrale Leitung des Unternehmens bzw., im Falle einer Unternehmensgruppe, die zentrale Leitung des herrschenden Unternehmens zu verstehen.
 (4) Liegt die zentrale Leitung nicht in einem Mitgliedstaat, gilt
 - 1. die Leitung des als Vertreter benannten Betriebes oder Unternehmens im Inland oder, in Ermangelung eines solchen,
@@ -2191,17 +2191,21 @@ ist ein Europäischer Betriebsrat nach den Bestimmungen dieses Hauptstückes zu 
 §205. Hinsichtlich der persönlichen Rechte und Pflichten der österreichischen Mitglieder des besonderen Verhandlungsgremiums und des Europäischen Betriebsrates, der Arbeitnehmervertreter, die an einem Unterrichtungs- und Anhörungsverfahren gemäß §190 mitwirken, sowie des Sprechers gemäß §177 Abs.1 sind die Bestimmungen der §§115 Abs.1 erster Satz, Abs.2 erster Satz und 3, 116 sowie 120 bis 122 anzuwenden.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12112321","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 206","id":"NOR40003579","since":"1999-12-15","amended_by":"BGBl. I Nr. 14/2000"} -->
 
-5. Hauptstück
-Schluß- und Übergangsbestimmungen
-Geltende Vereinbarungen
-§ 206. (1) Die Bestimmungen des V. Teiles gelten nicht für Unternehmen bzw. Unternehmensgruppen, in denen vor dem 22. September 1996 eine für alle im Unternehmen bzw. in der Unternehmensgruppe in den Mitgliedstaaten beschäftigten Arbeitnehmer geltende Vereinbarung abgeschlossen wurde, die eine länderübergreifende Unterrichtung und Anhörung der Arbeitnehmer vorsieht.
-(2) Die zentrale Leitung ist verpflichtet, den Abschluß sowie den vollen Wortlaut der Vereinbarung allen im Unternehmen bzw. in der Unternehmensgruppe bestehenden Arbeitnehmervertretungen bis spätestens drei Monate nach dem in Abs. 1 genannten Zeitpunkt zur Kenntnis zu bringen. Die örtlichen Unternehmensleitungen sind verpflichtet, die Vereinbarung binnen drei Tagen nach diesem Zeitpunkt im Betrieb in einem für alle Arbeitnehmer zugänglichen Raum aufzulegen oder in sonst geeigneter Form kundzumachen.
-(3) Wenn eine Vereinbarung gemäß Abs. 1 nicht für alle im Unternehmen bzw. in der Unternehmensgruppe in den Mitgliedstaaten beschäftigten Arbeitnehmer gilt, können die Parteien deren Einbeziehung innerhalb einer Frist von sechs Monaten gerechnet ab dem in Abs. 1 genannten Stichtag nachholen. Für die Einbeziehung ist die Zustimmung der Mehrheit der Vertreter der betroffenen Arbeitnehmer erforderlich.
-(4) Vereinbarungen gemäß Abs. 1, die unter Beteiligung von Arbeitnehmervertretern aus Drittstaaten abgeschlossen wurden, sind gültig.
-(5) Wenn eine Vereinbarung gemäß Abs. 1 befristet abgeschlossen wurde, können die Parteien nach Fristablauf ihre weitere Anwendbarkeit beschließen. Andernfalls finden die Bestimmungen des V. Teiles Anwendung.
-(6) Auf die Arbeitnehmervertreter, die an einem Unterrichtungs- und Anhörungsverfahren gemäß Abs. 1 mitwirken, ist § 205 anzuwenden.
+**5. Hauptstück**
+**Schluß- und Übergangsbestimmungen**
+**Geltende Vereinbarungen**
+§206. (1) Die Bestimmungen des V. Teiles gelten nicht für Unternehmen bzw. Unternehmensgruppen, in denen vor dem 22.September 1996 eine für alle im Unternehmen bzw. in der Unternehmensgruppe in den Mitgliedstaaten beschäftigten Arbeitnehmer geltende Vereinbarung abgeschlossen wurde, die eine länderübergreifende Unterrichtung und Anhörung der Arbeitnehmer vorsieht.
+(2) Die zentrale Leitung ist verpflichtet, den Abschluß sowie den vollen Wortlaut der Vereinbarung allen im Unternehmen bzw. in der Unternehmensgruppe bestehenden Arbeitnehmervertretungen bis spätestens drei Monate nach dem in Abs.1 genannten Zeitpunkt zur Kenntnis zu bringen. Die örtlichen Unternehmensleitungen sind verpflichtet, die Vereinbarung binnen drei Tagen nach diesem Zeitpunkt im Betrieb in einem für alle Arbeitnehmer zugänglichen Raum aufzulegen oder in sonst geeigneter Form kundzumachen.
+(3) Wenn eine Vereinbarung gemäß Abs.1 nicht für alle im Unternehmen bzw. in der Unternehmensgruppe in den Mitgliedstaaten beschäftigten Arbeitnehmer gilt, können die Parteien deren Einbeziehung innerhalb einer Frist von sechs Monaten gerechnet ab dem in Abs.1 genannten Stichtag nachholen. Für die Einbeziehung ist die Zustimmung der Mehrheit der Vertreter der betroffenen Arbeitnehmer erforderlich.
+(4) Vereinbarungen gemäß Abs.1, die unter Beteiligung von Arbeitnehmervertretern aus Drittstaaten abgeschlossen wurden, sind gültig.
+(5) Wenn eine Vereinbarung gemäß Abs.1 befristet abgeschlossen wurde, können die Parteien nach Fristablauf ihre weitere Anwendbarkeit beschließen. Andernfalls finden die Bestimmungen des V. Teiles Anwendung.
+(6) Auf die Arbeitnehmervertreter, die an einem Unterrichtungs- und Anhörungsverfahren gemäß Abs.1 mitwirken, ist §205 anzuwenden.
+(7) Die Bestimmungen des V. Teiles gelten nicht für Unternehmen bzw. Unternehmensgruppen,
+- 1. die erst im Zeitpunkt des Inkrafttretens des §171 Abs.2 in der Fassung dieses Bundesgesetzes in den Geltungsbereich des V. Teiles fallen, und
+- 2. in denen vor dem 15.Dezember 1999 eine für alle im Unternehmen bzw. in der Unternehmensgruppe in den Mitgliedstaaten beschäftigten Arbeitnehmer geltende Vereinbarung abgeschlossen wurde, die eine länderübergreifende Unterrichtung und Anhörung der Arbeitnehmer vorsieht.
+(8) Auf Vereinbarungen gemäß Abs.7 sind die Abs.2 bis 6 anzuwenden, wobei an die Stelle des in Abs.1 genannten Stichtages der in Abs.7 genannte Stichtag tritt.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR12112322","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
