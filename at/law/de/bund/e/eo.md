@@ -309,10 +309,12 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (4) Wenn der Klage rechtskräftig stattgegeben wird, ist die Execution einzustellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12020960","since":"1898-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR12039835","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 38.
-Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorstehenden Bestimmungen bei einem Bezirksgerichte angebracht werden, so ist dieses Gericht zur Verhandlung und Entscheidung über die Klage zuständig, wenngleich die Streitsache sonst zur sachlichen Zuständigkeit eines Gerichtshofes gehören würde.
+**§. 38.**
+(1) Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorstehenden Bestimmungen bei einem Bezirksgerichte angebracht werden, so ist dieses Gericht zur Verhandlung und Entscheidung über die Klage zuständig, wenngleich die Streitsache sonst zur sachlichen Zuständigkeit eines Gerichtshofes gehören würde.
+(2) Für die in den §§ 35, 36 und 37 bezeichneten Klagen kann die inländische Gerichtsbarkeit nach dem § 104 Abs. 1 oder 3 JN nicht begründet werden.
+(3) Der Abs. 2 ist insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12038081","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -487,12 +489,12 @@ Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Ex
 - 4. § 453a Z 6 ZPO und § 89e Abs. 1 GOG sind sinngemäß anzuwenden.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR12038086","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 54b","id":"NOR12039836","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Vereinfachtes Bewilligungsverfahren
 § 54b. (1) Das Gericht hat über einen Exekutionsantrag im vereinfachten Bewilligungsverfahren zu entscheiden, wenn
 - 1. der betreibende Gläubiger Exekution wegen Geldforderungen, nicht jedoch auf das unbewegliche Vermögen beantragt,
-- 2. die hereinzubringende Forderung an Kapital 100 000 S nicht übersteigt; Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind,
+- 2. die hereinzubringende Forderung an Kapital 130 000 S nicht übersteigt; Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind,
 - 3. die Vorlage anderer Urkunden als des Exekutionstitels nicht vorgeschrieben ist,
 - 4. sich der betreibende Gläubiger auf einen inländischen oder rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel stützt und
 - 5. der betreibende Gläubiger nicht bescheinigt hat, daß ein vorhandenes Exekutionsobjekt durch Zustellung der Exekutionsbewilligung vor Vornahme der Pfändung der Exekution entzogen würde.
@@ -625,7 +627,7 @@ Recurs.
 (2) § 517 ZPO gilt nicht für die Exekution auf das unbewegliche Vermögen, für Beschlüsse, mit denen über die Bewilligung, Einstellung, Aufschiebung oder Fortsetzung der Exekution, eine Geldstrafe oder eine Haft entschieden wird, sowie für die im § 402 aufgezählten Beschlüsse.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12038093","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 66","id":"NOR12039837","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 66. (1) Gegen Beschlüsse, durch die
 - 1. Tagsatzungen anberaumt oder erstreckt werden oder
@@ -633,7 +635,7 @@ Recurs.
 - 3. der Auftrag zur Vorlage des Exekutionstitels nach § 54b Abs. 2 oder § 54d Abs. 1 erteilt wird, sowie
 - 4. gegen die zur Durchführung einzelner Exekutionsakte an die Vollstreckungsorgane erlassenen Aufträge
 ist ein abgesondertes Rechtsmittel nicht gestattet.
-(2) Die Höhe einer aufgetragenen Sicherheitsleistung kann nur dann angefochten werden, wenn sie 15 000 S übersteigt.
+(2) Die Höhe einer aufgetragenen Sicherheitsleistung kann nur dann angefochten werden, wenn sie 26 000 S übersteigt.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12020990","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -702,11 +704,11 @@ Exekutionsverfahrens
 (4) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12038098","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 74","id":"NOR12039838","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Kosten der Execution.
 §. 74.
-(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 30 000 S - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
+(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 52 000 S - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
 (2) Der Anspruch auf Ersatz der nicht schon rechtskräftig zuerkannten Exekutionskosten erlischt, wenn deren Bestimmung nicht binnen vier Wochen begehrt wird. Die Frist beginnt mit der Beendigung oder Einstellung der Exekution zu laufen. Entstehen jedoch Kosten erst danach, so gilt § 54 Abs. 2 ZPO.
 (3) Bei der Exekution auf bewegliche körperliche Sachen sind die nach Bewilligung der Exekution entstandenen Kosten erst nach Bericht des Vollstreckungsorgans zu bestimmen.
 (4) Beschlüsse, mit denen die Exekutionskosten bestimmt werden, sind ab deren Erlassung vollstreckbar.
@@ -2764,7 +2766,7 @@ Unpfändbare Forderungen.
 (3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
 
 ## § 290a
-<!-- {"label":"§ 290a","id":"NOR12037589","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 290a","id":"NOR12040436","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Beschränkt pfändbare Forderungen
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
@@ -3746,11 +3748,11 @@ Die Haft kann nicht vollzogen werden, so lange durch sie die Gesundheit des Verp
 Zur Sicherung von Geldforderungen kann auf Grund der von inländischen Civilgerichten in nicht streitigen Rechtsangelegenheiten erlassenen, einstweilen noch nicht vollziehbaren Verfügungen, sowie auf Grund von Endurtheilen und Zahlungsaufträgen inländischer Civilgerichte schon vor Eintritt ihrer Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist auf Antrag die Vornahme von Executionshandlungen bewilligt werden, wenn dem Gerichte glaubhaft gemacht wird, dass ohne diese die Einbringung der gerichtlich zuerkannten Geldforderung vereitelt oder erheblich erschwert werden würde oder daß zum Zweck ihrer Einbringung das Urteil in Staaten vollstreckt werden müßte, die weder das Übereinkommen vom 27. September 1968 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen noch das Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen ratifiziert haben.
 
 ## § 371
-<!-- {"label":"§ 371","id":"NOR12021322","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 371","id":"NOR12039839","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 371.
 Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur Sicherung von Geldforderungen auf Antrag zu bewilligen:
-- 1. auf Grund der infolge Anerkenntnis ergangenen Endurteile erster Instanz (§ 395 der Zivilprozeßordnung), wenn wider diese Urteile Berufung erhoben wurde, auf Grund der nach den §§ 396, 442 der Zivilprozeßordnung gefällten Versäumnisurteile, wenn gegen sie Widerspruch nach den §§ 397a, 398, 442a ZPO erhoben wurde, oder auf Grund eines in zweiter Instanz bestätigten Urteils, wenn wider das Urteil des Berufungsgerichts Revision erhoben wurde;
+- 1. auf Grund der infolge Anerkenntnis ergangenen Endurteile erster Instanz (§ 395 der Zivilprozeßordnung), wenn wider diese Urteile Berufung erhoben wurde, auf Grund der nach den §§ 396, 442 der Zivilprozeßordnung gefällten Versäumnisurteile, wenn gegen sie Widerspruch nach den §§ 397a, 398, 442a ZPO erhoben wurde, auf Grund eines in zweiter Instanz bestätigten Urteils, wenn wider das Urteil des Berufungsgerichts Revision erhoben wurde oder wenn wider ein Urteil zweiter Instanz ein Antrag verbunden mit einer ordentlichen Revision nach § 508 Abs. 1 ZPO gestellt wurde.
 - 2. auf Grund der im § 1 Z. 2 angeführten Zahlungsaufträge (Zahlungsbefehle);
 - 3. auf Grund der im Mahnverfahren ergangenen bedingten Zahlungsbefehle, wenn der Beklagte die Wiedereinsetzung in den vorigen Stand zur Erhebung des Einspruchs beantragt hat;
 - 4. auf Grund von strafgerichtlichen Entscheidungen über privatrechtliche Ansprüche, wenn die Wiederaufnahme des Strafverfahrens bewilligt wurde.
@@ -4157,6 +4159,22 @@ Soweit noch bestehende Vorschriften gewisse Forderungen der Exekution wegen Geld
 § 2. (Anm.: Abs. 1 bis 4 ÜR zu Rechtsvorschriften der Sammelnovelle BGBl. Nr. 135/1983)
 (5) Art. V Z 1 lit. c, 2 und 3 sind auf außergerichtliche Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (Anm.: Abs. 6 ÜR zu einer Rechtsvorschrift der Sammelnovelle BGBl. Nr. 135/1983)
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160348","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: Zu den §§ 38, 54b, 66, 74 und 371 EO, RGBl. Nr. 79/1896)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis 7 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis 13 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 15 und 16 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+- 17. Die Art. VIII Z 4 (§ 74 EO) und XVII Z 1, 2 lit. a und 3 (§§ 11, 23 Abs. 3, und TP 3 RATG) sind auf Vertretungsleistungen anzuwenden, die nach dem 31. Dezember 1997 erbracht worden sind.
+(Anm.: Z 18 bis 20 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160154","since":"1992-03-01"} -->

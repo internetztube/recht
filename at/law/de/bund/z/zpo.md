@@ -214,11 +214,11 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12020158","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 27","id":"NOR12039785","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 30 000 S übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
+§ 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 52 000 S übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
 (2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, auf die erste Tagsatzung und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
-(3) Der Abs. 1 findet ferner keine Anwendung auf eine Tagsatzung, in der ein Klagebegehren mit einem Streitwert bis 30 000 S auf einen solchen über 30 000 S erweitert wird, und schließlich auch nicht auf Vergleiche vor einem Bezirksgericht, selbst wenn deren Betrag oder Geldeswert 30 000 S übersteigt.
+(3) Der Abs. 1 findet ferner keine Anwendung auf eine Tagsatzung, in der ein Klagebegehren mit einem Streitwert bis 52 000 S auf einen solchen über 52 000 S erweitert wird, und schließlich auch nicht auf Vergleiche vor einem Bezirksgericht, selbst wenn deren Betrag oder Geldeswert 52 000 S übersteigt.
 (4) Die Vertretungsbefugnis der Finanzprocuratur bleibt auch in den Fällen, in welchen die Vertretung der Parteien durch Rechtsanwalt geboten ist, unberührt.
 
 ## § 28
@@ -229,18 +229,19 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Wird gegen eine solche Partei während der Dauer des Processes die Disciplinarstrafe der Streichung von der Liste der Rechtsanwälte, der Entsetzung vom Amte, der Versetzung in den Ruhestand oder der Dienstentlassung verhängt, so ist von ihr für das weitere Verfahren, sofern in demselben die Vertretung durch Rechtsanwalt geboten ist, ein Rechtsanwalt zu bestellen. Eine Unterbrechung des Verfahrens findet deshalb nicht statt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12020160","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 29","id":"NOR12039786","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2 b JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 30 000 S übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
+§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2 b JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 52 000 S übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
 (2) Der § 27 Abs. 3 gilt sinngemäß.
 (3) Personen, welche dem Richter als Winkelschreiber bekannt sind, dürfen weder zur Verhandlung, noch zu anderen Processhandlungen als Bevollmächtigte zugelassen werden. Gegen diese Verweigerung der Zulassung ist ein abgesondertes Rechtsmittel nicht statthaft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12020161","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 30","id":"NOR12039787","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 30.
+**§. 30.**
 (1) Bevollmächtigte haben bei der ersten von ihnen in einer Streitsache vorgenommenen Prozeßhandlung ihre Bevollmächtigung durch eine Urkunde (Vollmacht) darzutun, welche in Urschrift oder in beglaubigter Abschrift vorzulegen ist und bei Gericht zurückbehalten werden kann. Geschieht dies mit einer Privaturkunde und entstehen gegen deren Echtheit Bedenken, so kann das Gericht auf Antrag oder von Amts wegen eine gerichtliche oder notarielle Beglaubigung der Unterschrift anordnen; diese Anordnung kann durch ein Rechtsmittel nicht angefochten werden.
 (2) Schreitet ein Rechtsanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
+(2a) Schreitet ein Jugendwohlfahrtsträger als Sachwalter (§ 212 Abs. 2 oder 3 ABGB) oder auf Grund eines gerichtlichen Beschlusses ein, so ist der Abs. 2 sinngemäß anzuwenden.
 (3) Die Erklärung über die ertheilte Bevollmächtigung kann vor Bezirksgerichten, wenn die Partei bei einer in der Streitsache anberaumten Tagsatzung mit dem Bevollmächtigten persönlich vor Gericht erscheint, auch zu gerichtlichem Protokoll aufgenommen werden.
 
 ## § 31
@@ -490,17 +491,17 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 (2) Ergibt sich im Laufe des Rechtsstreites, dass die geleistete Sicherheit nicht hinreicht, so kann der Beklagte die Ergänzung derselben beantragen, sofern nicht ein zur Deckung ausreichender Theil des erhobenen Anspruches unbestritten ist. Einem solchen Antrage kommt aufschiebende Wirkung nicht zu; der Beschluss, wodurch die Ergänzung der Sicherheit angeordnet wird, ist nach eingetretener Rechtskraft vollstreckbar.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12020196","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 63","id":"NOR12039788","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Siebenter Titel**
 **Verfahrenshilfe**
-§ 63. (1) Verfahrenshilfe ist einer Partei so weit zu bewilligen, als sie außerstande ist, die Kosten der Führung des Verfahrens ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten, und die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint. Als notwendiger Unterhalt ist derjenige Unterhalt anzusehen, den die Partei für sich und ihre Familie, für deren Unterhalt sie zu sorgen hat, zu einer einfachen Lebensführung benötigt. Als mutwillig ist die Rechtsverfolgung besonders anzusehen, wenn eine nicht die Verfahrenshilfe beanspruchende Partei bei verständiger Würdigung aller Umstände des Falles, besonders auch der für die Eintreibung ihres Anspruchs bestehenden Aussichten, von der Führung des Verfahrens absehen oder nur einen Teil des Anspruchs geltend machen würde.
+§ 63. (1) Verfahrenshilfe ist einer Partei so weit zur Gänze oder zum Teil zu bewilligen als sie außerstande ist, die Kosten der Führung des Verfahrens ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten, und die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint. Als notwendiger Unterhalt ist derjenige Unterhalt anzusehen, den die Partei für sich und ihre Familie, für deren Unterhalt sie zu sorgen hat, zu einer einfachen Lebensführung benötigt. Als mutwillig ist die Rechtsverfolgung besonders anzusehen, wenn eine nicht die Verfahrenshilfe beanspruchende Partei bei verständiger Würdigung aller Umstände des Falles, besonders auch der für die Eintreibung ihres Anspruchs bestehenden Aussichten, von der Führung des Verfahrens absehen oder nur einen Teil des Anspruchs geltend machen würde.
 (2) Einer juristischen Person oder einem sonstigen parteifähigen Gebilde ist die Verfahrenshilfe zu bewilligen, wenn die zur Führung des Verfahrens erforderlichen Mittel weder von ihr (ihm) noch von den an der Führung des Verfahrens wirtschaftlich Beteiligten aufgebracht werden können und die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint; das gleiche gilt für ein behördlich bestelltes Organ oder einen gesetzlichen Vertreter, die für eine Vermögensmasse auftreten, wenn die zur Führung des Verfahrens erforderlichen Mittel weder aus der Vermögensmasse noch von den an der Führung des Verfahrens wirtschaftlich Beteiligten aufgebracht werden können.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 135/1983)
 (4) Die Bestimmungen über die Verfahrenshilfe gelten auch für den Nebenintervenienten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12020197","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 64","id":"NOR12039789","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 64. (1) Die Verfahrenshilfe kann für einen bestimmten Rechtsstreit und ein spätestens innerhalb eines Jahres nach Abschluß des Rechtsstreits eingeleitetes Vollstreckungsverfahren die folgenden Begünstigungen umfassen:
 - 1. die einstweilige Befreiung von der Entrichtung
@@ -515,7 +516,7 @@ die unter den Buchstaben b bis e und die unter diesem Buchstaben genannten Koste
 - 3. sofern die Vertretung durch einen Rechtsanwalt gesetzlich
 geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläufig unentgeltliche Beigebung eines Rechtsanwalts; dieser bedarf keiner Prozeßvollmacht, jedoch der Zustimmung der Partei zu einem Anerkenntnis, einem Verzicht oder der Schließung eines Vergleiches. § 31 Abs. 2 und 4 sind sinngemäß anzuwenden;
 - 4. sofern in einer Rechtssache, in der die Vertretung durch einen Rechtsanwalt gesetzlich nicht geboten ist und der Partei auch ein Rechtsanwalt nicht beigegeben wird, die Klage bei einem Gericht außerhalb des Bezirksgerichtssprengels angebracht werden soll, in dem die Partei ihren Aufenthalt hat, das Recht, die Klage gemeinsam mit dem Antrag auf Bewilligung der Verfahrenshilfe beim Bezirksgericht ihres Aufenthalts zu Protokoll zu erklären und zu begehren, daß dieses Protokoll dem Prozeßgericht übersendet, und daß von diesem für die Partei zur unentgeltlichen Wahrung ihrer Rechte bei der mündlichen Verhandlung ein Gerichtsbediensteter oder ein Rechtspraktikant als ihr Vertreter bestellt werde; deren Auswahl obliegt dem Vorsteher des Gerichtes.
-(2) Bei Bewilligung der Verfahrenshilfe ist auszusprechen, welche der im Abs. 1 aufgezählten Begünstigungen und in welchem Ausmaß sie gewährt werden. Die Begünstigung nach Abs. 1 Z. 3 darf nur im vollen Ausmaß und nur zusammen mit einer vollen Begünstigung nach Abs. 1 Z. 1 Buchstabe a gewährt werden.
+(2) Bei Bewilligung der Verfahrenshilfe ist auszusprechen, welche der im Abs. 1 aufgezählten Begünstigungen und welche zur Gänze oder zum Teil gewährt werden. Die Begünstigung nach Abs. 1 Z 3 darf nur in vollem Ausmaß gewährt werden.
 (3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs. 1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs. 1 Z 1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden.
 
 ## § 65
@@ -537,10 +538,10 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 § 67. Hat das Gericht die Beigebung eines Rechtsanwalts beschlossen, so hat es den Ausschuß der nach dem Sitz des Prozeßgerichts zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuß einen Rechtsanwalt zum Vertreter bestelle. Wünschen der Partei über die Auswahl dieses Rechtsanwalts ist im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12020201","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+<!-- {"label":"§ 68","id":"NOR12039790","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 68. (1) Die Verfahrenshilfe erlischt mit dem Tod der Partei. Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit für erloschen zu erklären, als Änderungen in den Vermögensverhältnissen der Partei dies erfordern, oder die weitere Rechtsverfolgung oder Rechtsverteidigung als offenbar mutwillig oder aussichtslos erscheint.
-(2) Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit zu entziehen, als sich herausstellt, daß die seinerzeit angenommenen Voraussetzungen nicht gegeben gewesen sind. In diesem Fall hat die Partei die im § 64 Abs. 1 Z. 1 genannten Beträge, von deren Bestreitung sie einstweilen befreit gewesen ist, insoweit zu entrichten bzw. zu ersetzen und den ihr beigegebenen Rechtsanwalt nach dem Tarif zu entlohnen. Über den Entlohnungsanspruch hat das Gericht mit Beschluß zu entscheiden.
+§ 68. (1) Die Verfahrenshilfe erlischt mit dem Tod der Partei. Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit zur Gänze oder zum Teil erloschen zu erklären als Änderungen in den Vermögensverhältnissen der Partei dies erfordern, oder die weitere Rechtsverfolgung oder Rechtsverteidigung als offenbar mutwillig oder aussichtslos erscheint.
+(2) Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit zur Gänze oder zum Teil zu entziehen als sich herausstellt, daß die seinerzeit angenommenen Voraussetzungen nicht gegeben gewesen sind. In diesem Fall hat die Partei die im § 64 Abs. 1 Z. 1 genannten Beträge, von deren Bestreitung sie einstweilen befreit gewesen ist, insoweit zu entrichten bzw. zu ersetzen und den ihr beigegebenen Rechtsanwalt nach dem Tarif zu entlohnen. Über den Entlohnungsanspruch hat das Gericht mit Beschluß zu entscheiden.
 (3) Im Zug eines in den Abs. 1 und 2 vorgesehenen Verfahrens kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
 (4) Erklärt das Gericht die Verfahrenshilfe für erloschen oder entzieht es sie, so bleibt der bestellte Rechtsanwalt noch bis zum Eintritt der Rechtskraft des Beschlusses berechtigt und verpflichtet, für die Partei zu handeln, soweit dies nötig ist, um sie vor Rechtsnachteilen zu schützen. Die Zustellung des Beschlusses, womit das Gericht die Verfahrenshilfe für erloschen erklärt oder entzieht, an den Rechtsanwalt unterbricht den Lauf der Frist zur Beantwortung der Klage bzw. Erhebung von Rechtsmitteln gegen andere Entscheidungen des Gerichtes bis zum Eintritt der Rechtskraft des genannten Beschlusses. Mit dem Eintritt der Rechtskraft beginnt die volle Frist von neuem zu laufen.
 
@@ -555,10 +556,11 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 § 70. Die im § 64 Abs. 1 Z. 1 genannten Beträge, von deren Bestreitung die Partei einstweilen befreit ist, sind unmittelbar beim Gegner einzuheben, soweit diesem die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat. Das Gericht hat auch dann, wenn die Partei zwar obsiegt, aber keinen Kostenersatz beansprucht, darüber zu entscheiden, ob und wieweit der Gegner zum Ersatz der im § 64 Abs. 1 Z. 1 genannten Beträge verpflichtet ist. Ist der Gegner der Partei zum Kostenersatz verpflichtet, so ist bei der Kostenfestsetzung so vorzugehen, als wäre der Rechtsanwalt der Partei nicht vorläufig unentgeltlich beigegeben worden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12020204","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+<!-- {"label":"§ 71","id":"NOR12039791","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 71. (1) Die die Verfahrenshilfe genießende Partei ist mit Beschluß zur Nachzahlung der Beträge zu verpflichten, von deren Berichtigung sie einstweilen befreit gewesen ist und die noch nicht berichtigt sind, wie ebenso zur tarifmäßigen Entlohnung des ihr beigegebenen Rechtsanwalts, soweit und sobald sie ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Nach Ablauf von drei Jahren nach Abschluß des Verfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
+§ 71. (1) Die die Verfahrenshilfe genießende Partei ist mit Beschluß zur gänzlichen oder teilweisen Nachzahlung der Beträge zu verpflichten, von deren Berichtigung sie einstweilen befreit gewesen ist und die noch nicht berichtigt sind, wie ebenso zur tarifmäßigen Entlohnung des ihr beigegebenen Rechtsanwalts, soweit und sobald sie ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Nach Ablauf von drei Jahren nach Abschluß des Verfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
 (2) In dem Beschluß über die Nachzahlung ist der Partei zunächst der Ersatz der im § 64 Abs. 1 Z. 1 Buchstaben b bis f genannten Beträge aufzuerlegen, dann die Leistung der Entlohnung des Rechtsanwalts unter gleichzeitiger Bestimmung ihrer Höhe und endlich die Entrichtung der im § 64 Abs. 1 Z. 1 Buchstabe a genannten Beträge; dieser Beschluß ist erst nach Eintritt der Rechtskraft vollstreckbar.
+(3) In Verfahren nach den Abs. 1 und 2 kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12020205","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
@@ -568,10 +570,11 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 (3) Einer Vertretung durch Rechtsanwälte bedürfen die Parteien bei den nach diesem Titel bei Gericht vorzunehmenden Handlungen auch im Anwaltsprozeß nicht. Rekurse gegen Beschlüsse über die Verfahrenshilfe können auch bei Gerichtshöfen mündlich zu Protokoll erklärt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12020206","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 73","id":"NOR12039792","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 73. (1) Weder der Antrag auf Bewilligung der Verfahrenshilfe noch ein anderer nach diesem Titel zulässiger Antrag berechtigt die Parteien, die Einlassung in den Rechtsstreit oder die Fortsetzung der Verhandlung zu verweigern oder die Erstreckung von Fristen oder die Verlegung von Tagsatzungen zu begehren.
 (2) Hat die beklagte Partei vor Ablauf der Frist, innerhalb deren sie den Einspruch gegen einen Zahlungsbefehl (§ 451), den Widerspruch gegen ein Versäumungsurteil (§§ 397 a, 398, 442 a) einzubringen oder die Klage zu beantworten hätte, die Bewilligung der Verfahrenshilfe einschließlich der Beigebung eines Rechtsanwalts beantragt, so beginnt die Frist zur Einbringung des Einspruchs gegen einen Zahlungsbefehl, des Widerspruchs gegen ein Versäumungsurteil oder der Klagebeantwortung frühestens mit der Zustellung des Bescheides, mit dem der Rechtsanwalt bestellt wird, beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, mit dem die Beigebung eines Rechtsanwalts versagt wird. Der Bescheid über die Bestellung des Rechtsanwalts ist durch das Gericht zuzustellen.
+(3) Wird nach dem Eintritt der Rechtskraft des Beschlusses, mit dem die Beigebung eines Rechtsanwalts versagt wird, von derselben Partei neuerlich ein Antrag gestellt, ihr einen Rechtsanwalt kostenlos beizugeben, so bleibt hievon der weitere Ablauf der schon einmal nach dem Abs. 2 unterbrochenen Frist unberührt.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020207","since":"1898-01-01"} -->
@@ -661,11 +664,11 @@ Ein die Stelle des Schriftsatzes versehendes protokollarisches Anbringen ist nac
 (4) Im Verfahren vor Gerichtshöfen steht die Erlassung dieser Anordnungen dem Vorsitzenden des Senates zu, dem die Rechtssache zugewiesen ist.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12020218","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 85","id":"NOR12039793","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 85.
+**§. 85.**
 (1) Zum Zwecke der Beseitigung von Formgebrechen kann die Partei vorgeladen oder ihr der Schriftsatz mit der Anweisung zur Behebung der gleichzeitig zu bezeichnenden Formgebrechen zurückgestellt werden.
-(2) War bei Überreichung des Schriftsatzes eine Frist einzuhalten, so ist letzterenfalls für die Wiederanbringung eine neuerliche Frist festzusetzen, bei deren Einhaltung der Schriftsatz als am Tage seines ersten Einlangens überreicht anzusehen ist. Eine Verlängerung dieser Frist ist nicht zulässig. Hat eine die Verfahrenshilfe genießende oder beantragende Partei innerhalb der gesetzten Frist die Beigebung eines Rechtsanwalts beantragt, so beginnt diese Frist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, womit die Beigebung eines Rechtsanwalts versagt wird, zu laufen; der Bescheid ist durch das Gericht zuzustellen.
+(2) War bei Überreichung des Schriftsatzes eine Frist einzuhalten, so ist letzterenfalls für die Wiederanbringung eine neuerliche Frist festzusetzen, bei deren Einhaltung der Schriftsatz als am Tage seines ersten Einlangens überreicht anzusehen ist. Eine Verlängerung dieser Frist ist nicht zulässig. Hat eine die Verfahrenshilfe genießende oder beantragende Partei innerhalb der gesetzten Frist die Beigebung eines Rechtsanwalts beantragt, so beginnt diese Frist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, womit die Beigebung eines Rechtsanwalts versagt wird, zu laufen; der Bescheid ist durch das Gericht zuzustellen. Der § 73 Abs. 3 gilt sinngemäß.
 (3) Gegen die auf Grund vorstehender Bestimmungen ergehenden Beschlüsse ist ein abgesondertes Rechtsmittel nicht statthaft; inwiefern deshalb das Aufsichtsrecht der übergeordneten Gerichtsbehörden angerufen werden kann, ist nach den über die innere Einrichtung und Geschäftsordnung der Gerichte erlassenen Vorschriften zu beurtheilen.
 
 ## § 86
@@ -1208,11 +1211,11 @@ Vor dem erkennenden Gerichte verhandeln die Parteien über den Rechtsstreit mün
 Jede Partei hat in ihren Vorträgen alle im einzelnen Falle zur Begründung ihrer Anträge erforderlichen thatsächlichen Umstände der Wahrheit gemäß vollständig und bestimmt anzugeben, die zur Feststellung ihrer Angaben nöthigen Beweise anzubieten, sich über die von ihrem Gegner vorgebrachten thatsächlichen Angaben und angebotenen Beweise mit Bestimmtheit zu erklären, die Ergebnisse der geführten Beweise darzulegen und sich auch über die bezüglichen Ausführungen ihres Gegners mit Bestimmtheit auszusprechen.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12020312","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 179","id":"NOR12039794","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 179.
-(1) Die Parteien können bis zum Schlusse der mündlichen Verhandlung neue auf den Gegenstand dieser Verhandlung bezügliche thatsächliche Behauptungen und Beweismittel vorbringen. Solches Vorbringen kann jedoch vom Gerichte auf Antrag oder von amtswegen als unstatthaft erklärt werden, wenn die neuen Angaben und Beweise offenbar in der Absicht, den Process zu verschleppen, nicht früher vorgebracht wurden und deren Zulassung die Erledigung des Processes erheblich verzögern würde.
-(2) Dafern hiebei auch dem Rechtsanwalt der Partei ein grobes Verschulden zur Last fällt, kann außerdem gegen denselben eine Ordnungsstrafe verhängt werden.
+(1) Die Parteien können bis zum Schlusse der mündlichen Verhandlung neue auf den Gegenstand dieser Verhandlung bezügliche thatsächliche Behauptungen und Beweismittel vorbringen. Solches Vorbringen kann jedoch vom Gericht auf Antrag oder von Amts wegen als unstatthaft erklärt werden, wenn bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel darüber besteht, daß durch die neuen Angaben und Beweise der Prozeß verschleppt werden soll, und die Zulassung des Vorbringens beziehungsweise der Beweise die Erledigung des Prozesses erheblich verzögern würde.
+(2) Dafern hiebei auch dem nicht berufsmäßigen Parteienvertreter ein grobes Verschulden zur Last fällt, kann außerdem gegen denselben eine Ordnungsstrafe verhängt werden.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12020313","since":"1898-01-01"} -->
@@ -1232,11 +1235,11 @@ Processleitung.
 (2) Es kann insbesondere den Parteien aufgetragen werden, binnen einer ihnen gleichzeitig zu bestimmenden Frist die als Beweismittel zu benützenden Urkunden zur Einsicht für den Gegner bei Gericht zu erlegen, und Namen und Wohnort einzuvernehmender Zeugen bekanntzugeben. Wenn die Partei einem solchen Auftrage in der Absicht, den Process zu verschleppen, nicht nachkommt und die geforderten Beweismittel erst bei der fortgesetzten mündlichen Verhandlung vorbringt, so kann dieses Vorbringen vom Senate auf Antrag oder von amtswegen als unstatthaft erklärt werden, falls durch dasselbe die Fortführung der Verhandlung verzögert würde.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR12020315","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 182","id":"NOR12039795","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 182.
+**§. 182.**
 (1) Der Vorsitzende hat bei der mündlichen Verhandlung durch Fragestellung oder in anderer Weise darauf hinzuwirken, dass die für die Entscheidung erheblichen thatsächlichen Angaben gemacht oder ungenügende Angaben über die zur Begründung oder Bekämpfung des Anspruches geltend gemachten Umstände vervollständigt, die Beweismittel für diese Angaben bezeichnet oder die angebotenen Beweise ergänzt und überhaupt alle Aufschlüsse gegeben werden, welche zur wahrheitsmäßigen Feststellung des Thatbestandes der von den Parteien behaupteten Rechte und Ansprüche nothwendig erscheinen.
-(2) Wenn eine Partei in ihrem Vortrage von dem Inhalte eines von ihr überreichten vorbereitenden Schriftsatze abweicht oder wenn die Vorträge der Parteien mit sonstigen von amtswegen zu berücksichtigenden Processacten nicht im Einklange stehen, hat der Vorsitzende darauf aufmerksam zu machen. Ebenso hat er die Bedenken hervorzuheben, welche in Ansehung der von amtswegen zu berücksichtigenden Punkte obwalten. Bei Bedenken gegen die Zuständigkeit des Gerichtes hat er den Parteien vor einer Entscheidung hierüber die Gelegenheit zu einer Heilung der Unzuständigkeit (§ 104 Abs. 3 JN) beziehungsweise zu einem Antrag auf Überweisung der Rechtssache an das zuständige Gericht (§ 261 Abs. 6) zu geben.
+(2) Wenn eine Partei in ihrem Vortrage von dem Inhalte eines von ihr überreichten vorbereitenden Schriftsatze abweicht oder wenn die Vorträge der Parteien mit sonstigen von amtswegen zu berücksichtigenden Processacten nicht im Einklange stehen, hat der Vorsitzende darauf aufmerksam zu machen. Ebenso hat er die Bedenken hervorzuheben, welche in Ansehung der von amtswegen zu berücksichtigenden Punkte obwalten. Bei Bedenken gegen das Vorliegen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit hat er den Parteien vor einer Entscheidung hierüber die Gelegenheit zu einer Heilung nach § 104 JN beziehungsweise zu einem Antrag auf Überweisung der Rechtssache an das zuständige Gericht (§ 261 Abs. 6) zu geben.
 (3) Außer dem Vorsitzenden können auch die anderen Mitglieder des Senates an die Parteien die zur Ermittlung des Streitverhältnisses und zur Feststellung des Thatbestandes geeigneten Fragen richten.
 
 ## § 183
@@ -1628,16 +1631,16 @@ Es kann auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältn
 (3) In Bezug auf Beweismittel, welche sich auf andere als die der ersten Tagsatzung vorbehaltenen Fragen beziehen, kann bei Anberaumung der ersten Tagsatzung eine Verfügung nicht getroffen werden.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR12020364","since":"1898-01-01"} -->
+<!-- {"label":"§ 230","id":"NOR12039796","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 230.
 (1) Auf Grund der Klage hat der Vorsitzende des Senates, welchem die Rechtssache zugewiesen ist, eine Tagsatzung zur mündlichen Verhandlung zu bestimmen.
-(2) Wenn er jedoch der Ansicht ist, dass die Klage wegen Unzuständigkeit des Gerichtes oder wegen des Mangels der Processfähigkeit oder der erforderlichen gesetzlichen Vertretung auf Seiten des Klägers oder Beklagten unzulässig ist, so hat er die Entscheidung des Senates darüber einzuholen, ob die Tagsatzung anzuberaumen oder eine Verfügung im Sinne des §. 6 zu erlassen oder die Klage als zur Bestimmung der Tagsatzung ungeeignet zurückzustellen sei.
+(2) Wenn er jedoch der Ansicht ist, daß die Klage wegen Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit oder wegen des Mangels der Prozeßfähigkeit oder der erforderlichen gesetzlichen Vertretung auf seiten des Klägers oder Beklagten unzulässig ist, so hat er die Entscheidung des Senates darüber einzuholen, ob die Tagsatzung anzuberaumen oder eine Verfügung im Sinne des § 6 zu erlassen oder die Klage als zur Bestimmung der Tagsatzung ungeeignet zurückzustellen sei.
 
 ## § 230a
-<!-- {"label":"§ 230a","id":"NOR12020365","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 230a","id":"NOR12039797","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 230a. Wird die Unzuständigkeit des angerufenen Gerichtes ausgesprochen und die Klage zurückgewiesen, ohne daß der Kläger Gelegenheit hatte, einen Überweisungsantrag nach § 261 Abs. 6 zu stellen, und beantragt der Kläger binnen der Notfrist von vierzehn Tagen nach der Zustellung dieses Beschlusses die Überweisung der Klage an ein anderes Gericht, so hat das ursprünglich angerufene Gericht die Zurückweisung aufzuheben und die Klage dem vom Kläger namhaft gemachten Gericht zu überweisen, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Gegen diesen Beschluß ist, mit Ausnahme der Entscheidung über die Kosten eines allfälligen Zuständigkeitsstreites, ein Rechtsmittel nicht zulässig. Die Gerichtsanhängigkeit wird durch diese Überweisung nicht aufgehoben. Das Gericht, an das die Klage überwiesen worden ist, kann einen Mangel seiner Zuständigkeit nur noch wahrnehmen, wenn der Beklagte rechtzeitig die Einrede der Unzuständigkeit erhebt.
+§ 230a. Wird die sachliche oder örtliche Unzuständigkeit des angerufenen Gerichts ausgesprochen und die Klage zurückgewiesen, ohne daß der Kläger Gelegenheit hatte, einen Überweisungsantrag nach § 261 Abs. 6 zu stellen, und beantragt der Kläger binnen der Notfrist von vierzehn Tagen nach der Zustellung dieses Beschlusses die Überweisung der Klage an ein anderes Gericht, so hat das ursprünglich angerufene Gericht die Zurückweisung aufzuheben und die Klage dem vom Kläger namhaft gemachten Gericht zu überweisen, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Gegen diesen Beschluß ist, mit Ausnahme der Entscheidung über die Kosten eines allfälligen Zuständigkeitsstreites, ein Rechtsmittel nicht zulässig. Die Gerichtsanhängigkeit wird durch diese Überweisung nicht aufgehoben. Das Gericht, an das die Klage überwiesen worden ist, kann einen Mangel seiner Zuständigkeit nur noch wahrnehmen, wenn der Beklagte rechtzeitig die Einrede der Unzuständigkeit erhebt.
 
 ## § 231
 <!-- {"label":"§ 231","id":"NOR12020366","since":"1898-01-01"} -->
@@ -1704,22 +1707,21 @@ Zurücknahme der Klage.
 Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage in Gemäßheit der Bestimmungen dieses Gesetzes als zurückgenommen zu gelten hat.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12020374","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 239","id":"NOR12039798","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Erste Tagsatzung.
 §. 239.
 (1) Die erste Tagsatzung findet vor dem Vorsitzenden des Senates oder vor einem von diesem beauftragten Mitglied des Senates statt.
-(2) Die erste Tagsatzung ist zur Vornahme eines Vergleichsversuches, zur Anmeldung der Einreden der Unzulässigkeit des Rechtsweges, der Unzuständigkeit des Gerichtes, der Streitanhängigkeit und der rechtskräftig entschiedenen Streitsache, sowie zur Entgegennahme der Erklärung des benannten Auctors bestimmt. Bei der ersten Tagsatzung ist ferner der Antrag auf Sicherheitsleistung für die Processkosten zu stellen; auch kann bei der ersten Tagsatzung die Streitsache auf Grund eines Anerkenntnisses oder Verzichtes oder infolge Versäumnis durch Urtheil erledigt oder vom Kläger der Antrag auf Bewilligung der Änderung der Klage angebracht werden.
+(2) Die erste Tagsatzung ist zur Vornahme eines Vergleichsversuchs, zur Anmeldung der Einreden des Fehlens der inländischen Gerichtsbarkeit, der Unzulässigkeit des Rechtsweges, des Fehlens der sachlichen oder örtlichen Zuständigkeit, der Streitanhängigkeit und der rechtskräftig entschiedenen Streitsache sowie zur Entgegennahme der Erklärung des benannten Auktors bestimmt. Bei der ersten Tagsatzung ist ferner der Antrag auf Sicherheitsleistung für die Processkosten zu stellen; auch kann bei der ersten Tagsatzung die Streitsache auf Grund eines Anerkenntnisses oder Verzichtes oder infolge Versäumnis durch Urtheil erledigt oder vom Kläger der Antrag auf Bewilligung der Änderung der Klage angebracht werden.
 (3) Über den Antrag auf Sicherheitsleistung für die Processkosten oder auf Gestattung der Klagsänderung, sowie über den bei der ersten Tagsatzung von einer Partei wegen der Processunfähigkeit eines der Streittheile oder wegen mangelnder Berechtigung der als Vertreter einschreitenden Person gestellten Antrag auf Zurückweisung der Klage ist sogleich bei der ersten Tagsatzung zu verhandeln und zu entscheiden. Auch von amtswegen kann eine Erörterung über die letzteren Punkte oder über eine durch ausdrückliche Vereinbarung der Parteien nicht zu beseitigende Unzuständigkeit des Gerichtes bei der ersten Tagsatzung eingeleitet und auf Grund dessen ein Beschluss über die Einstellung des Verfahrens gefasst werden.
 (4) Alles andere Anbringen und jede andere Entscheidung ist, unbeschadet der Bestimmungen des § 261 Absatz 6, von der ersten Tagsatzung ausgeschlossen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12020375","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 240","id":"NOR12039799","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 240.
-(1) Die Einrede der Unzuständigkeit des Gerichtes muss bei der ersten Tagsatzung angemeldet werden.
-(2) Nach Abhaltung der ersten Tagsatzung kann die Unzuständigkeit des Gerichtes nur noch berücksichtigt werden, wenn das Gericht auch durch ausdrückliche Vereinbarung der Parteien nicht zuständig gemacht werden könnte (§ 104 Abs. 1 und 2 JN) und die Unzuständigkeit noch nicht geheilt ist (§ 104 Abs. 3 JN).
-(3) Die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit und die Rechtskraft eines die Streitsache betreffenden Urtheiles sind jederzeit von amtswegen zu berücksichtigen.
+§ 240. (1) Die Einrede der sachlichen oder örtlichen Unzuständigkeit des Gerichts muß bei der ersten Tagsatzung angemeldet werden.
+(2) Nach Abhaltung der ersten Tagsatzung kann das Fehlen der sachlichen oder örtlichen Zuständigkeit des Gerichts nur noch berücksichtigt werden, wenn das Gericht auch durch ausdrückliche Vereinbarung der Parteien nicht zuständig gemacht werden könnte und die Unzuständigkeit noch nicht geheilt ist (§ 104 JN).
+(3) Das Fehlen der inländischen Gerichtsbarkeit, sofern es nicht geheilt ist (§ 104), die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit und die Rechtskraft eines die Streitsache betreffenden Urteils sind jederzeit von Amts wegen zu berücksichtigen.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12020376","since":"1898-01-01"} -->
@@ -1735,12 +1737,12 @@ Wenn bei der ersten Tagsatzung infolge der vom benannten Auctor abgegebenen Erkl
 (2) Diese findet gleichfalls vor dem Vorsitzenden des Senates oder vor dem von diesem beauftragten Mitgliede des Senates statt.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR12020378","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 243","id":"NOR12039800","since":"1998-01-01"} -->
 
 Beantwortung der Klage.
 §. 243.
 (1) Der mit der Abhaltung der ersten Tagsatzung betraute Richter hat, falls sich nach den Ergebnissen dieser Tagsatzung die Anordnung einer Streitverhandlung als nothwendig darstellt, sogleich bei der Tagsatzung dem Beklagten die Beantwortung der Klagschrift durch Beschluss aufzutragen und für die Beantwortung eine den Umständen des einzelnen Falles angemessene, vier Wochen nicht überschreitende Frist zu bestimmen. Gegen diesen Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig.
-(2) Die Beantwortung hat mittels vorbereitenden Schriftsatzes zu geschehen. Sie hat ein bestimmtes Begehren zu enthalten und, wenn der Klageanspruch bestritten wird, die Tatsachen, auf welche sich die Einwendungen des Beklagten gründen, im einzelnen kurz und vollständig anzugeben und ebenso die Beweismittel im einzelnen genau zu bezeichnen, deren sich der Beklagte zum Nachweise seiner tatsächlichen Behauptungen bei der Verhandlung zu bedienen beabsichtigt. Soferne nicht inzwischen bereits vom Gerichte eine abgesonderte Verhandlung über die vom Beklagten vorgebrachten Einreden der Unzulässigkeit des Rechtsweges, der Unzuständigkeit, der Streitanhängigkeit oder der rechtskräftig entschiedenen Streitsache angeordnet wurde, hat der Beklagte in dem von ihm zu überreichenden Schriftsatze insbesondere auch die zur Begründung dieser Einreden dienenden Umstände anzugeben und die zu deren Bewahrheitung dienenden Beweise zu bezeichnen.
+(2) Die Beantwortung hat mittels vorbereitenden Schriftsatzes zu geschehen. Sie hat ein bestimmtes Begehren zu enthalten und, wenn der Klageanspruch bestritten wird, die Tatsachen, auf welche sich die Einwendungen des Beklagten gründen, im einzelnen kurz und vollständig anzugeben und ebenso die Beweismittel im einzelnen genau zu bezeichnen, deren sich der Beklagte zum Nachweise seiner tatsächlichen Behauptungen bei der Verhandlung zu bedienen beabsichtigt. Sofern nicht inzwischen bereits vom Gericht eine abgesonderte Verhandlung über die vom Beklagten vorgebrachten Einreden des Fehlens der inländischen Gerichtsbarkeit, der Unzulässigkeit des Rechtsweges, des Fehlens der sachlichen oder örtlichen Zuständigkeit, der Streitanhängigkeit oder der rechtskräftig entschiedenen Streitsache angeordnet wurde, hat der Beklagte in dem von ihm zu überreichenden Schriftsatz insbesondere auch die zur Begründung dieser Einreden dienenden Umstände anzugeben und die zu deren Bewahrheitung dienenden Beweise zu bezeichnen.
 (3) In dem Schriftsatz kann der Beklagte auch einen oder mehrere der im § 229 angeführten Anträge stellen.
 (4) Ist nach der Klage, besonders nach dem Inhalt ihr beigelegter Urkunden, anzunehmen, daß sich der Beklagte in den Rechtsstreit einlassen wird, so kann der Vorsitzende, ohne eine erste Tagsatzung anzuberaumen, die Beantwortung der Klage mit schriftlichem Beschluß auftragen; dieser Beschluß kann nicht durch ein Rechtsmittel angefochten werden. Die Einreden und Anträge, die bei sonstigem Ausschluß in der ersten Tagsatzung vorzubringen sind, sind in diesem Fall bei sonstigem Ausschluß in der Klagebeantwortung vorzubringen. Im übrigen sind die bei der ersten Tagsatzung vorzunehmenden Prozeßhandlungen am Beginn der ersten zur mündlichen Streitverhandlung bestimmten Tagsatzung vorzunehmen. Wird die Klagebeantwortung nicht rechtzeitig überreicht, so gilt der § 398.
 
@@ -1773,24 +1775,24 @@ Mündliche Streitverhandlung.
 (3) In der Verhandlung vor dem Einzelrichter eines Landesgerichtes kann der Antrag gestellt werden, in das Urteil einen Beisatz aufzunehmen, daß es in Ausübung der besonderen Gerichtsbarkeit in Handelsrechtssachen in der Verhandlung vor dem Einzelrichter eines selbständigen Handelsgerichtes, daß es in Ausübung der allgemeinen Gerichtsbarkeit gefällt wird. Der beantragte Beisatz ist in das Urteil aufzunehmen, wenn ihn der Richter für zutreffend erachtet.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12020395","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 260","id":"NOR12039801","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 260.
 (1) Die Partei, welche eine der im §. 239 Absatz 2, bezeichneten Einreden erhebt, ist nicht berechtigt, deshalb die Einlassung in die Verhandlung zur Hauptsache zu verweigern. Der Senat kann schon vor Beginn der mündlichen Streitverhandlung die abgesonderte Verhandlung über solche Einreden anordnen; in diesem Falle ist zugleich die Tagsatzung zur Verhandlung über die Einrede von amtswegen anzuberaumen.
 (2) In Bezug auf diese Anordnungen gelten die Vorschriften des §. 192.
-(3) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn eine Partei erst während der mündlichen Streitverhandlung die Unzulässigkeit des Rechtsweges, die Unzuständigkeit des Gerichtes, die Streitanhängigkeit oder das Vorhandensein einer rechtskräftigen Entscheidung über den Klagsanspruch geltend macht (§. 240). Die Partei kann deshalb nicht die weitere Theilnahme an der Verhandlung zur Hauptsache verweigern.
+(3) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn eine Partei erst während der mündlichen Streitverhandlung das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit, die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit oder das Vorhandensein einer rechtskräftigen Entscheidung über den Klagsanspruch geltend macht (§ 240). Die Partei kann deshalb nicht die weitere Teilnahme an der Verhandlung zur Hauptsache verweigern.
 (4) Daß das Gericht nicht den §§ 7 bis 8 JN entsprechend besetzt oder ein nach der Geschäftsverteilung nicht dazu berufener Richter am Verfahren beteiligt ist, kann nicht mehr berücksichtigt werden, wenn sich beide Parteien in die mündliche Streitverhandlung oder in die im Abs. 1 vorgesehene Verhandlung eingelassen haben, ohne diesen Umstand geltend zu machen.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR12020396","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 261","id":"NOR12039802","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 261.
-(1) Über die wegen Unzulässigkeit des Rechtsweges, wegen Unzuständigkeit des Gerichtes, wegen Streitanhängigkeit oder Rechtskraft vorgebrachten Einreden und Anträge ist nach vorgängiger mündlicher Verhandlung zu entscheiden. Die Entscheidung hat mittels Beschlusses zu erfolgen; wurde jedoch über diese Einreden und Anträge in Verbindung mit der Hauptsache verhandelt, so ist die Entscheidung, womit dieselben abgewiesen werden, nicht besonders auszufertigen, sondern in die über die Hauptsache ergehende Entscheidung aufzunehmen.
-(2) Wenn die Einrede oder der Antrag zwar bei der mündlichen Streitverhandlung, jedoch auf Grund abgesonderter Verhandlung verworfen wird, so kann der Senat nach Verkündung des Beschlusses auf Antrag oder von amtswegen anordnen, dass die Verhandlung zur Hauptsache sogleich aufgenommen werde. In diesem Falle ist die verkündete Entscheidung über die Zulässigkeit des Rechtsweges, Zuständigkeit, Streitanhängigkeit oder Rechtskraft nicht besonders auszufertigen, sondern gleichfalls in die Entscheidung aufzunehmen, welche in der Hauptsache gefällt wird. Gegen die wegen Aufnahme der Verhandlung zur Hauptsache ergehende Anordnung ist ein Rechtsmittel nicht zulässig.
-(3) Sofern der Ausspruch über die Zulässigkeit des Rechtsweges, Zuständigkeit, Streitanhängigkeit oder Rechtskraft in die über die Hauptsache ergehende Entscheidung aufgenommen wird, kann derselbe nur mittels des gegen die Entscheidung in der Hauptsache offen stehenden Rechtsmittels angefochten werden.
+(1) Über die wegen des Fehlens der inländischen Gerichtsbarkeit, wegen der Unzulässigkeit des Rechtsweges, wegen des Fehlens der sachlichen oder örtlichen Zuständigkeit, wegen der Streitanhängigkeit oder der Rechtskraft vorgebrachten Einreden oder Anträge ist nach vorgängiger mündlicher Verhandlung zu entscheiden. Die Entscheidung hat mittels Beschlusses zu erfolgen; wurde jedoch über diese Einreden und Anträge in Verbindung mit der Hauptsache verhandelt, so ist die Entscheidung, womit dieselben abgewiesen werden, nicht besonders auszufertigen, sondern in die über die Hauptsache ergehende Entscheidung aufzunehmen.
+(2) Wenn die Einrede oder der Antrag zwar bei der mündlichen Streitverhandlung, jedoch auf Grund abgesonderter Verhandlung verworfen wird, so kann der Senat nach Verkündung des Beschlusses auf Antrag oder von amtswegen anordnen, dass die Verhandlung zur Hauptsache sogleich aufgenommen werde. In diesem Falle ist die verkündete Entscheidung über die inländische Gerichtsbarkeit, die Zulässigkeit des Rechtsweges, die sachliche oder örtliche Zuständigkeit, die Streitanhängigkeit oder die Rechtskraft nicht besonders auszufertigen, sondern gleichfalls in die Entscheidung aufzunehmen, welche in der Hauptsache gefällt wird. Gegen die wegen Aufnahme der Verhandlung zur Hauptsache ergehende Anordnung ist ein Rechtsmittel nicht zulässig.
+(3) Sofern der Ausspruch über die inländische Gerichtsbarkeit, die Zulässigkeit des Rechtsweges, die sachliche oder örtliche Zuständigkeit, die Streitanhängigkeit oder die Rechtskraft in die über die Hauptsache ergehende Entscheidung aufgenommen wird, kann derselbe nur mittels des gegen die Entscheidung in der Hauptsache offen stehenden Rechtsmittels angefochten werden.
 (4) Wenn eine der obgedachten Einreden oder Anträge durch eine abgesonderte Entscheidung abgewiesen wird, ohne dass sogleich zur Verhandlung der Hauptsache übergegangen würde, kann jede Partei nach Rechtskraft des Beschlusses die Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung in der Hauptsache beantragen.
-(5) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn der Senat die Frage der Zulässigkeit des Rechtsweges, der Streitanhängigkeit oder Rechtskraft einer über den Klagsanspruch ergangenen Entscheidung von amtswegen aufwirft und zum Gegenstande der mündlichen Verhandlung macht.
-(6) Wenn der Beklagte die Unzuständigkeit einwendet oder das Gericht seine Zuständigkeit von Amts wegen prüft, kann der Kläger den Antrag stellen, daß das Gericht für den Fall, daß es seine Unzuständigkeit ausspricht, die Klage an das vom Kläger namhaft gemachte Gericht überweise. Diesem Antrage hat das Gericht stattzugeben, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Die Überweisung ist mit dem Beschlusse über die Unzuständigkeit zu verbinden. Über den Antrag kann auch bei der ersten Tagsatzung entschieden werden. Gegen diesen Beschluß ist mit Ausnahme der Entscheidung über die Kosten des Zuständigkeitsstreites ein Rechtsmittel nicht zulässig. Die Streitanhängigkeit wird durch diese Überweisung nicht aufgehoben. Eine neuerliche erste Tagsatzung findet nicht statt, die Beantwortung der Klageschrift ist durch schriftlichen Beschluß aufzutragen. Die neue Verhandlung ist mit Benützung des über die erste Verhandlung aufgenommenen Verhandlungsprotokolles und aller sonstigen Prozeßakten durchzuführen und im Sinne des § 138 einzuleiten. Die Einrede der Unzuständigkeit kann der Beklagte bei dieser Verhandlung nur erheben, bevor er sich in die Verhandlung über die Hauptsache einläßt, und nicht auf Gründe stützen, die mit seinen früheren Behauptungen in Widerspruch stehen.
+(5) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn der Senat die Frage der inländischen Gerichtsbarkeit, der Zulässigkeit des Rechtsweges, der Streitanhängigkeit oder der Rechtskraft einer über den Klagsanspruch ergangenen Entscheidung von Amts wegen aufwirft und zum Gegenstand der mündlichen Verhandlung macht.
+(6) Wenn der Beklagte das Fehlen der sachlichen oder örtlichen Zuständigkeit einwendet oder das Gericht seine Zuständigkeit von Amts wegen prüft, kann der Kläger den Antrag stellen, daß das Gericht für den Fall, daß es seine Unzuständigkeit ausspricht, die Klage an das vom Kläger namhaft gemachte Gericht überweise. Diesem Antrage hat das Gericht stattzugeben, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Die Überweisung ist mit dem Beschlusse über die Unzuständigkeit zu verbinden. Über den Antrag kann auch bei der ersten Tagsatzung entschieden werden. Gegen diesen Beschluß ist mit Ausnahme der Entscheidung über die Kosten des Zuständigkeitsstreites ein Rechtsmittel nicht zulässig. Die Streitanhängigkeit wird durch diese Überweisung nicht aufgehoben. Eine neuerliche erste Tagsatzung findet nicht statt, die Beantwortung der Klageschrift ist durch schriftlichen Beschluß aufzutragen. Die neue Verhandlung ist mit Benützung des über die erste Verhandlung aufgenommenen Verhandlungsprotokolles und aller sonstigen Prozeßakten durchzuführen und im Sinne des § 138 einzuleiten. Die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit kann der Beklagte bei dieser Verhandlung nur erheben, bevor er sich in die Verhandlung über die Hauptsache einläßt (§ 104 JN), und nicht auf Gründe stützen, die mit seinen früheren Behauptungen in Widerspruch stehen.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12020400","since":"1898-01-01"} -->
@@ -1863,12 +1865,12 @@ Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedü
 (2) Eine behufs Glaubhaftmachung eines Umstandes erfolgende Beweisaufnahme ist an die besonderen, für das Beweisverfahren bestehenden Vorschriften nicht gebunden.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR12020410","since":"1898-01-01"} -->
+<!-- {"label":"§ 275","id":"NOR12039803","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Beweisaufnahme.
-§. 275.
+**Beweisaufnahme.**
+**§. 275.**
 (1) Von den Parteien angebotene, jedoch dem Gerichte unerheblich scheinende Beweise sind ausdrücklich zurückzuweisen.
-(2) Die Aufnahme angebotener Beweise kann vom Gerichte auf Antrag oder von amtswegen verweigert werden, wenn es die Überzeugung gewinnt, dass die Beweise nur in der Absicht, den Process zu verschleppen, angeboten werden.
+(2) Die Aufnahme angebotener Beweise kann vom Gericht auf Antrag oder von Amts wegen verweigert werden, wenn bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel darüber besteht, daß durch das Beweisanbot der Prozeß verschleppt werden soll, und die Aufnahme der Beweise die Erledigung des Prozesses erheblich verzögern würde.
 
 ## § 276
 <!-- {"label":"§ 276","id":"NOR12020411","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -1917,11 +1919,13 @@ Beweisaufnahme.
 (2) Muss jedoch die Beweisaufnahme durch einen beauftragten oder ersuchten Richter geschehen und lässt sich der Zeitpunkt der Beendigung derselben nicht mit Sicherheit bestimmen, so ist die Tagsatzung zur Fortsetzung der mündlichen Verhandlung vor dem erkennenden Gerichte nach dem Einlangen der Beweisaufnahme-Acten und Protokolle durch den Vorsitzenden von amtswegen anzuberaumen und den Parteien bekannt zu geben.
 
 ## § 281a
-<!-- {"label":"§ 281a","id":"NOR12020417","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 281a","id":"NOR12039804","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 281a. Ist über die streitigen Tatsachen bereits in einem gerichtlichen Verfahren, an dem die Parteien beteiligt waren, ein Beweis aufgenommen worden, so kann das Protokoll hierüber oder ein schriftliches Sachverständigengutachten verlesen und von einer neuerlichen Beweisaufnahme Abstand genommen werden, wenn
-- 1. nicht eine der Parteien ausdrücklich das Gegenteil beantragt oder
-- 2. das Beweismittel nicht mehr zur Verfügung steht.
+§ 281a. Ist über streitige Tatsachen bereits in einem gerichtlichen Verfahren ein Beweis aufgenommen worden, so kann das Protokoll hierüber oder ein schriftliches Sachverständigengutachten als Beweismittel verwendet und von einer neuerlichen Beweisaufnahme Abstand genommen werden, wenn
+- 1. die Parteien an diesem gerichtlichen Verfahren beteiligt waren und
+  - a) nicht eine der Parteien ausdrücklich das Gegenteil beantragt oder
+  - b) das Beweismittel nicht mehr zur Verfügung steht;
+- 2. die an diesem gerichtlichen Verfahren nicht beteiligt gewesenen Parteien dem ausdrücklich zustimmen.
 
 ## § 282
 <!-- {"label":"§ 282","id":"NOR12020418","since":"1898-01-01"} -->
@@ -2302,17 +2306,16 @@ Ladung.
 (2) Ladungen an selbständige Commandanten der Gendarmerie, der Militärpolizeiwache und der Sicherheitswache sind den Commandanten unmittelbar zuzustellen. Wegen der Zustellung der Ladung an andere Mitglieder dieser Körper ist sich an deren Vorgesetzte zu wenden.
 
 ## § 331
-<!-- {"label":"§ 331","id":"NOR12020467","since":"1898-01-01"} -->
+<!-- {"label":"§ 331","id":"NOR12039805","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 331.
-(1) Steht die als Zeuge zu ladende Person in einem öffentlichen Amte oder Dienste und muss voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren unmittelbarer Vorgesetzter von der ergangenen Ladung zu benachrichtigen.
-(2) Diese Bestimmung ist auch dann anzuwenden, wenn ein Angestellter oder Bediensteter einer mit mechanischen Motoren betriebenen Transportanstalt, ein Berg-, Hütten- oder Walzwerksarbeiter oder eine im Privatforstdienste stehende Person zu laden sind.
+**§. 331.**
+Steht die als Zeuge zu ladende Person in einem öffentlichen Amte oder Dienste und muss voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren unmittelbarer Vorgesetzter von der ergangenen Ladung zu benachrichtigen.
 
 ## § 332
-<!-- {"label":"§ 332","id":"NOR12020468","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 332","id":"NOR12039806","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 332.
-(1) Ist einem Zeugen voraussichtlich eine Vergütung zu leisten und ist dem Beweisführer nicht die Verfahrenshilfe bewilligt, so hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des durch die Vernehmung des Zeugen entstehenden Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. Hievon ist abzusehen, wenn die vom Staatsschatze in dem Verfahren vorläufig zu leistenden Zeugengebühren insgesamt den Betrag von 1000 S voraussichtlich nicht übersteigen und mit ihrer Einbringung bestimmt zu rechnen ist.
+(1) Ist einem Zeugen voraussichtlich eine Vergütung zu leisten und ist dem Beweisführer nicht die Verfahrenshilfe bewilligt, so hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des durch die Vernehmung des Zeugen entstehenden Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. Hievon ist abzusehen, wenn die vom Staatsschatze in dem Verfahren vorläufig zu leistenden Zeugengebühren insgesamt den Betrag von 1 300 S voraussichtlich nicht übersteigen und mit ihrer Einbringung bestimmt zu rechnen ist.
 (2) Bei nicht rechtzeitigem Erlag dieses Vorschusses hat die Ausfertigung der Ladung zu unterbleiben und ist die Verhandlung auf Antrag des Gegners ohne Rücksicht auf die ausständige Beweisaufnahme fortzusetzen (§ 279). Der Beschluß, mit dem der Erlag eines Kostenvorschusses aufgetragen wird, ist nur hinsichtlich seiner Höhe und nur dann anfechtbar, wenn der Gesamtbetrag der einer Partei aufgetragenen Vorschüsse 30 000 S übersteigt.
 
 ## § 333
@@ -2943,11 +2946,11 @@ Schriftliche Ausfertigung.
 (4) Versäumungs-, Verzicht- und Anerkenntnisurteile können in gekürzter Form und mit Benutzung einer Ausfertigung der Klage oder einer Rubrik ausgefertigt werden. Die näheren Vorschriften werden durch Verordnung erlassen.
 
 ## § 417a
-<!-- {"label":"§ 417a","id":"NOR12020555","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 417a","id":"NOR12039807","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 417a. (1) Ist ein Urteil in Anwesenheit beider Parteien mündlich verkündet worden (§ 414) und hat keine der Parteien rechtzeitig eine Berufung gegen das Urteil angemeldet (§ 461 Abs. 2), so können in der schriftlichen Ausfertigung des Urteils die Entscheidungsgründe auf das wesentliche Vorbringen der Parteien und das, was das Gericht davon der Entscheidung zugrundegelegt hat, beschränkt werden, soweit diese Angaben zur Beurteilung der Rechtskraftwirkung des Urteils notwendig sind (gekürzte Urteilsausfertigung).
-(2) Liegen die Voraussetzungen für eine gekürzte Ausfertigung des Urteils vor, so entfällt die Übertragung eines in Kurzschrift oder unter Verwendung eines Schallträgers aufgenommenen Protokolls, wenn nicht binnen einer Woche nach dem Schluß der Verhandlung Protokollabschriften begehrt werden. Nur diejenigen Umstände sind jedenfalls in Vollschrift festzuhalten, die für den Ausgang des Verfahrens von besonderer Bedeutung sind, etwa Anerkenntnisse, Änderungen oder Einschränkungen des Klagebegehrens, die Vorlage von Kostenverzeichnissen und der Schluß der Verhandlung sowie deren Zeitpunkte (Protokollsvermerk).
-(3) Die Abs. 1 und 2 dürfen nur angewendet werden, wenn der Vorsitzende die gekürzte schriftliche Abfassung des Urteils binnen vierzehn Tagen nach der Verkündung zur Ausfertigung abgibt.
+(2) Der Abs. 1 darf nur angewendet werden, wenn der Vorsitzende die gekürzte schriftliche Abfassung des Urteils binnen vierzehn Tagen ab jenem Zeitpunkt zur Ausfertigung abgibt, ab dem für jede Partei die Berufungsanmeldungsfrist (§ 461 Abs. 2) abgelaufen ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/1997)
 
 ## § 418
 <!-- {"label":"§ 418","id":"NOR12020556","since":"1914-08-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -3145,13 +3148,14 @@ Wenn ein nicht ausschließlich zur Ausübung der Gerichtsbarkeit in Handelssache
 In den Ausfertigungen der Urtheile ist insbesondere hervorzuheben, dass für die Ergreifung eines Rechtsmittels gegen das Urtheil, sowie für das Rechtsmittelverfahren überhaupt die Vertretung durch einen Rechtsanwalt erforderlich ist.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR12020588","since":"1993-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 448","id":"NOR12039808","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Mahnverfahren
-§ 448. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 100 000 S nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
+§ 448. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 130 000 S nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
 (2) Ein Zahlungsbefehl darf nicht erlassen werden, wenn
 - 1. die Klage zurückzuweisen ist;
-- 2. nach den Angaben in der Klage oder offenkundig (§ 269) die Forderung nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist.
+- 2. nach den Angaben in der Klage oder offenkundig (§ 269) die Forderung nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist;
+- 3. der Beklagte seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Ausland hat.
 
 ## § 448a
 <!-- {"label":"§ 448a","id":"NOR12160314","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -3178,9 +3182,9 @@ Mahnverfahren
 (3) Gegen die Erlassung des Zahlungsbefehls ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsbefehl enthaltene Kostenentscheidung mit Rekurs angefochten werden.
 
 ## § 451
-<!-- {"label":"§ 451","id":"NOR12020591","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 451","id":"NOR12039809","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 451. (1) Gegen den Zahlungsbefehl steht dem Beklagten der Einspruch zu. Selbst wenn der Streitwert 30 000 S übersteigt, bedarf es dabei nicht der Vertretung durch einen Rechtsanwalt; gleiches gilt für die Zurücknahme des Einspruchs. Schriftliche Einsprüche können auch in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; es genügt, daß aus dem Schriftstück die Absicht, Einspruch zu erheben, deutlich hervorgeht. Der Beklagte, der nicht durch einen Rechtsanwalt vertreten ist, kann Einsprüche und Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand auch beim Bezirksgericht seines Aufenthalts mündlich zu Protokoll geben; dieses hat das Protokoll dem Prozeßgericht unverzüglich zu übersenden.
+§ 451. (1) Gegen den Zahlungsbefehl steht dem Beklagten der Einspruch zu. Selbst wenn der Streitwert 52 000 S übersteigt, bedarf es dabei nicht der Vertretung durch einen Rechtsanwalt; gleiches gilt für die Zurücknahme des Einspruchs. Schriftliche Einsprüche können auch in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; es genügt, daß aus dem Schriftstück die Absicht, Einspruch zu erheben, deutlich hervorgeht. Der Beklagte, der nicht durch einen Rechtsanwalt vertreten ist, kann Einsprüche und Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand auch beim Bezirksgericht seines Aufenthalts mündlich zu Protokoll geben; dieses hat das Protokoll dem Prozeßgericht unverzüglich zu übersenden.
 (2) Die Einspruchsfrist beträgt vierzehn Tage; sie kann nicht verlängert werden. Sie beginnt mit der Zustellung der schriftlichen Ausfertigung des Zahlungsbefehls an den Beklagten.
 
 ## § 452
@@ -3266,16 +3270,16 @@ Verfahren in Ehesachen
 - 10. Wird ein Antrag auf Scheidung nach § 55a EheG gestellt, so ist ein wegen Ehescheidung anhängiger Rechtsstreit zu unterbrechen. Wird dem Scheidungsantrag stattgegeben, so gilt die Scheidungsklage mit Eintritt der Rechtskraft des Scheidungsbeschlusses als zurückgenommen; die Prozeßkosten sind gegeneinander aufzuheben. Wird der Scheidungsantrag zurückgezogen oder rechtskräftig abgewiesen, so ist das unterbrochene Scheidungsverfahren auf Antrag wiederaufzunehmen.
 
 ## § 461
-<!-- {"label":"§ 461","id":"NOR12020602","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 461","id":"NOR12039810","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Vierter Theil.
 Rechtsmittel.
-Erster Abschnitt.
+**Erster Abschnitt.**
 Berufung.
 Zulässigkeit.
 §. 461.
 (1) Gegen die in erster Instanz gefällten Urtheile findet die Berufung statt.
-(2) Gegen ein in Anwesenheit beider Parteien mündlich verkündetes Urteil (§ 414) kann Berufung nur von einer Partei erhoben werden, die diese sofort nach der Verkündung des Urteils mündlich oder binnen einer Woche danach in einem bei dem Prozeßgericht erster Instanz überreichten Schriftsatz oder unter der Voraussetzung des § 434 Abs. 1 durch Erklärung zu gerichtlichem Protokoll angemeldet hat. Wird in dieser Frist ein Antrag im Sinn des § 464 Abs. 3 gestellt, so gilt er als Anmeldung der Berufung.
+(2) Gegen ein in Anwesenheit beider Parteien mündlich verkündetes Urteil (§414) kann Berufung von einer Partei nur erhoben werden, die diese sofort nach der Verkündung des Urteils mündlich oder binnen vierzehn Tagen ab der Zustellung der Protokollsabschrift über jene Tagsatzung zur mündlichen Verhandlung, in der das Urteil verkündet worden ist, in einem bei dem Prozeßgericht erster Instanz überreichten Schriftsatz oder unter der Voraussetzung des §434 Abs.1 durch Erklärung zu gerichtlichem Protokoll angemeldet hat. Wird in dieser Frist ein Antrag im Sinn des §464 Abs.3 gestellt, so gilt er als Anmeldung der Berufung.
 
 ## § 462
 <!-- {"label":"§ 462","id":"NOR12020603","since":"1898-01-01"} -->
@@ -3293,13 +3297,13 @@ Zulässigkeit.
 (2) Im Berufungsverfahren müssen die Parteien durch Rechtsanwälte vertreten sein.
 
 ## § 464
-<!-- {"label":"§ 464","id":"NOR12020605","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 464","id":"NOR12039811","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Berufungsfrist.
-§. 464.
+**Berufungsfrist.**
+**§. 464.**
 (1) Die Berufungsfrist beträgt vier Wochen, sie kann nicht verlängert werden.
 (2) Sie beginnt für jede Partei mit der an sie erfolgten Zustellung der schriftlichen Ausfertigung des Urteils; § 416 Abs. 3 bleibt jedoch unberührt.
-(3) Hat eine die Verfahrenshilfe genießende oder beantragende Partei innerhalb dieser Frist die Beigebung eines Rechtsanwalts beantragt, so beginnt für sie die Berufungsfrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts und einer schriftlichen Urteilsausfertigung an ihn; der Bescheid ist durch das Gericht zuzustellen. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Rechtsanwalts abgewiesen, so beginnt die Berufungsfrist mit dem Eintritt der Rechtskraft des abweisenden Beschlusses.
+(3) Hat eine die Verfahrenshilfe genießende oder beantragende Partei innerhalb dieser Frist die Beigebung eines Rechtsanwalts beantragt, so beginnt für sie die Berufungsfrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts und einer schriftlichen Urteilsausfertigung an ihn; der Bescheid ist durch das Gericht zuzustellen. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Rechtsanwalts abgewiesen, so beginnt die Berufungsfrist mit dem Eintritt der Rechtskraft des abweisenden Beschlusses. Der § 73 Abs. 3 gilt sinngemäß.
 
 ## § 465
 <!-- {"label":"§ 465","id":"NOR12020606","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3329,11 +3333,11 @@ Die Berufungsschrift muss nebst den allgemeinen Erfordernissen eines vorbereiten
 - 5. sofern der Berufungsantrag nicht zu Protokoll gegeben ist (§. 465 Absatz 2), die Unterschrift eines Rechtsanwalts.
 
 ## § 468
-<!-- {"label":"§ 468","id":"NOR12020609","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 468","id":"NOR12039812","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 468.
 (1) Im Falle rechtzeitiger Erhebung der Berufung wird die Berufungsschrift oder eine Abschrift des sie ersetzenden Protokolles dem Gegner des Berufungswerbers unter Bekanntgabe des Berufungsgerichtes zugestellt. Verspätet erhobene Berufungen oder mangels rechtzeitiger Anmeldung der Berufung (§ 461 Abs. 2) unzulässige Berufungen sind vom Prozeßgericht erster Instanz zurückzuweisen.
-(2) Der Berufungsgegner kann binnen der Notfrist von vier Wochen nach der Zustellung der Berufungsschrift oder der Abschrift des sie ersetzenden Protokolls bei dem Prozeßgericht erster Instanz eine Berufungsbeantwortung mittels Schriftsatzes oder, unter der Voraussetzung des § 465 Abs. 2, durch Erklärung zu gerichtlichem Protokoll einbringen. Will der Berufungsgegner zur Widerlegung der in der Berufungsschrift angegebenen Anfechtungsgründe neue, im bisherigen Verfahren noch nicht vorgebrachte Umstände und Beweise benützen, so hat er das bezügliche tatsächliche und Beweisvorbringen bei sonstigem Ausschluß in dieser Berufungsbeantwortung bekanntzugeben.
+(2) Der Berufungsgegner kann binnen der Notfrist von vier Wochen nach der Zustellung der Berufungsschrift oder der Abschrift des sie ersetzenden Protokolls bei dem Prozeßgericht erster Instanz eine Berufungsbeantwortung mittels Schriftsatzes oder, unter der Voraussetzung des § 465 Abs. 2, durch Erklärung zu gerichtlichem Protokoll einbringen. Soweit sich der Berufungswerber nicht ausdrücklich auf Feststellungen des Erstgerichts bezieht, ist der Berufungsgegner – vorbehaltlich des § 473a – nicht gehalten, für ihn nachteilige Feststellungen oder zu seinen Lasten vorgefallene Verfahrensfehler mit der Berufungsbeantwortung zu rügen. Will der Berufungsgegner zur Widerlegung der in der Berufungsschrift angegebenen Anfechtungsgründe neue, im bisherigen Verfahren noch nicht vorgebrachte Umstände und Beweise benützen, so hat er das bezügliche tatsächliche und Beweisvorbringen bei sonstigem Ausschluß in dieser Berufungsbeantwortung bekanntzugeben.
 (3) Auf die Berufungsbeantwortung sind der § 464 Abs. 3 sowie der § 467 Z 4 und 5 sinngemäß anzuwenden.
 (4) Von der Einbringung der Berufungsbeantwortung ist der Berufungswerber durch Übersendung einer Ausfertigung derselben zu verständigen.
 
@@ -3353,16 +3357,16 @@ Vorverfahren.
 Nach dem Einlangen der Berufungsacten beim Berufungsgerichte hat der Vorsteher dieses Gerichtes oder ein vom Vorsteher mit den Verrichtungen eines Vorsitzenden des Berufungssenates betrauter Richter die Berufungsacten einer Prüfung zu unterziehen.
 
 ## § 471
-<!-- {"label":"§ 471","id":"NOR12020612","since":"1898-01-01"} -->
+<!-- {"label":"§ 471","id":"NOR12039813","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 471.
+**§. 471.**
 Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung zur mündlichen Verhandlung anberaumt würde, vor den Berufungssenat zu bringen:
 - 1. wenn das Berufungsgericht zur Entscheidung über die erhobene Berufung nicht zuständig erscheint;
 - 2. wenn die Berufung als gesetzlich unzulässig oder nicht in der gesetzlichen Frist erhoben erscheint;
 - 3. wenn in der Berufungsschrift das Urtheil nicht angegeben ist, wider welches Berufung erhoben wird, wenn die Berufungsschrift keinen oder keinen bestimmten Berufungsantrag enthält, oder wenn die Berufungsgründe weder ausdrücklich noch durch deutliche Hinweisung einzeln angeführt sind;
 - 4. wenn sich die Berufung gegen ein wegen Säumnis einer Partei gefälltes Urtheil darauf gründet, daß eine Versäumung nicht vorliege;
 - 5. wenn das Urtheil oder das der Urtheilsfällung vorangegangene Verfahren als nichtig angefochten wird;
-- 6. wenn der in das Urtheil aufgenommene Ausspruch über die Einrede der Unzuständigkeit oder über die Streitanhängigkeit oder Rechtskraft angefochten wird;
+- 6. wenn der in das Urteil aufgenommene Ausspruch über die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit, über die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit oder die Rechtskraft angefochten wird;
 - 7. wenn der mit der Prüfung der Berufungsacten betraute Richter der Ansicht ist, dass das Urtheil oder das demselben vorangegangene Verfahren an einer vom Berufungswerber nicht geltend gemachten Nichtigkeit leide.
 
 ## § 472
@@ -3379,6 +3383,15 @@ Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung 
 (1) Der Berufungssenat entscheidet in den Fällen des §. 471 über die Berufung in nicht öffentlicher Sitzung und ohne vorhergehende mündliche Verhandlung durch Beschluss.
 (2) Hält der Berufungssenat zur Feststellung der Berufungsgründe oder der Nichtigkeit thatsächliche Aufklärungen seitens der Parteien oder des Gerichtes erster Instanz oder andere vorgängige Erhebungen erforderlich, so sind dieselben anzuordnen und mit Benützung der einschlägigen, in den Berufungsschriften enthaltenen Parteiangaben entweder vom Berufungssenate selbst durchzuführen, oder durch einen beauftragten Richter oder das Processgericht erster Instanz durchführen zu lassen.
 
+## § 473a
+<!-- {"label":"§ 473a","id":"NOR12039814","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+
+§473a. (1) Erwägt das Berufungsgericht, das erstrichterliche Urteil abzuändern oder die Klage ohne Sachentscheidung aus formellen Gründen zurückzuweisen, so darf es nur dann eine solche Entscheidung auf Feststellungen des Erstgerichts gründen, wenn das Berufungsgericht dem Berufungsgegner zuvor mitgeteilt hat, daß es ihm freistehe, Mängel von Tatsachenfeststellungen oder der Beweiswürdigung des Erstgerichts oder des Verfahrens erster Instanz durch Überreichung eines beim Berufungsgericht einzubringenden vorbereitenden Schriftsatzes zu rügen. Dies gilt nicht, wenn der Berufungsgegner die in Betracht kommenden, festgestellten Tatsachen nach §266 zugestanden oder im Berufungsverfahren die genannten Mängel bereits gerügt hat oder nach §468 Abs.2 zweiter Satz zu rügen gehalten war.
+(2) Der Schriftsatz ist innerhalb der vom Berufungsgericht gleichzeitig mit der Mitteilung nach Abs.1 zu bestimmenden, den Umständen des einzelnen Falles angemessenen, vier Wochen nicht überschreitenden Frist einzubringen.
+(3) Der Schriftsatz nach Abs.1 kann nicht durch ein gerichtliches Protokoll ersetzt werden. Für die Behandlung dieses Schriftsatzes tritt das Berufungsgericht an die Stelle des Prozeßgerichts erster Instanz; im übrigen sind die Bestimmungen über die Berufungsbeantwortung anzuwenden.
+(4) Hat der Berufungsgegner zuvor schon eine Berufungsbeantwortung überreicht oder zu gerichtlichem Protokoll erklärt, so ist sein Schriftsatz nach Abs.1 als ein Bestandteil seiner Berufungsbeantwortung, sonst als seine nunmehrige Berufungsbeantwortung anzusehen.
+(5) Das Berufungsgericht kann auch in nicht öffentlicher Sitzung und ohne vorhergehende mündliche Verhandlung eine Mitteilung an den Berufungsgegner nach Abs.1 beschließen und die erforderlichen Anordnungen treffen.
+
 ## § 474
 <!-- {"label":"§ 474","id":"NOR12020615","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -3388,11 +3401,11 @@ Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung 
 (3) Wenn die Berufung im Falle des §. 471, Z 4, als begründet befunden wird, ist das Urtheil aufzuheben und die Rechtssache je nach Vollendung der erstrichterlichen Verhandlung bloß zur neuerlichen Urtheilsfällung oder zur Fortsetzung der Verhandlung und Urtheilsfällung an das Processgericht erster Instanz zurückzuverweisen.
 
 ## § 475
-<!-- {"label":"§ 475","id":"NOR12020616","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 475","id":"NOR12039815","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 475.
-(1) Hat im Falle des §. 471, Z 6, das Gericht erster Instanz mit Unrecht seine Nichtzuständigkeit ausgesprochen, die Streitanhängigkeit ohne Grund angenommen oder eine Entscheidung über den Klagsanspruch mit Unrecht deshalb abgelehnt, weil über denselben bereits rechtskräftig entschieden sei, so wird dem Gerichte erster Instanz vom Berufungsgerichte aufgetragen, sich der Urtheilsfällung in der Hauptsache oder der Verhandlung und Urtheilsfällung zu unterziehen, je nachdem die erstrichterliche Entscheidung nach durchgeführter Verhandlung zur Hauptsache, oder auf Grund abgesonderter Verhandlung über die Unzuständigkeit, Streitanhängigkeit oder Rechtskraft und vor Abschluss der Verhandlung zur Hauptsache erging.
-(2) Wurde jedoch in erster Instanz mit Unrecht die Zuständigkeit des Prozeßgerichts angenommen (§ 471 Z 5, 6 oder 7), so sind unter Aufhebung des erstrichterlichen Urteils auf Antrag oder von Amts wegen die zur Einleitung des Verfahrens vor dem zuständigen Gericht erforderlichen Anordnungen zu treffen.
+**§. 475.**
+(1) Hat im Falle des § 471 Z 6 das Gericht erster Instanz mit Unrecht das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit ausgesprochen, die Streitanhängigkeit ohne Grund angenommen, eine Entscheidung über den Klagsanspruch mit Unrecht deshalb abgelehnt, weil über denselben bereits rechtskräftig entschieden sei oder die Unzulässigkeit des Rechtsweges vorliege, so wird dem Gericht erster Instanz vom Berufungsgericht aufgetragen, sich der Urteilsfällung in der Hauptsache oder der Verhandlung und Urteilsfällung zu unterziehen, je nachdem die erstrichterliche Entscheidung nach durchgeführter Verhandlung zur Hauptsache, oder auf Grund abgesonderter Verhandlung über das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit, über die Streitanhängigkeit, die Rechtskraft oder die Unzulässigkeit des Rechtsweges und vor Abschluß der Verhandlung zur Hauptsache erging.
+(2) Wurde jedoch in erster Instanz mit Unrecht die sachliche oder örtliche Zuständigkeit des Prozeßgerichts angenommen (§ 471 Z 5, 6 oder 7), so sind unter Aufhebung des erstrichterlichen Urteils auf Antrag oder von Amts wegen die zur Einleitung des Verfahrens vor dem zuständigen Gericht erforderlichen Anordnungen zu treffen.
 (3) Wurde vom Gerichte erster Instanz auf die Streitanhängigkeit mit Unrecht keine Rücksicht genommen oder der Antrag, die Klage ohne Verhandlung zur Hauptsache zurückzuweisen, weil über den Klagsanspruch schon rechtskräftig entschieden sei, unrichtiger Weise verworfen, so ist die Klage unter Aufhebung des ergangenen erstrichterlichen Urtheiles vom Berufungsgerichte zurückzuweisen.
 
 ## § 476
@@ -3403,26 +3416,20 @@ Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung 
 (2) Alle von den Parteien bei der ersten Verhandlung abgelegten Geständnisse und alle sonstigen Erklärungen der Parteien behalten ihre Wirksamkeit auch für die neuerliche Verhandlung. Die Parteien können jedoch bei derselben auch solche thatsächliche Behauptungen und Beweise, Angriffs- und Vertheidigungsmittel vorbringen, welche von ihnen bei der ersten Verhandlung nicht geltend gemacht wurden; desgleichen können die Parteien die bei der früheren Verhandlung versäumten oder verweigerten Erklärungen über thatsächliche Behauptungen und Beweisanbietungen bei der späteren Verhandlung nachholen.
 
 ## § 477
-<!-- {"label":"§ 477","id":"NOR12020618","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 477","id":"NOR12039816","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 477.
+**§. 477.**
 (1) Als nichtig (§. 471, Z 5 und 7) ist das angefochtene Urtheil und, soweit der Grund der Nichtigkeit das vorangegangene Verfahren ergreift, auch dieses aufzuheben:
 - 1. wenn an der Entscheidung ein Richter theilnahm, welcher kraft des Gesetzes von der Ausübung des Richteramtes in dieser Rechtssache ausgeschlossen war, oder dessen Ablehnung vom Gerichte als berechtigt erkannt worden ist;
 - 2. wenn das erkennende Gericht nicht vorschriftsmäßig besetzt war;
-- 3. wenn das Urteil von einem Gericht gefällt wurde, das auch nicht durch ausdrückliche Vereinbarung der Parteien für diese Rechtssache zuständig gemacht werden konnte, und seine Unzuständigkeit nicht geheilt ist (§ 104 Abs. 3 JN);
-- 4. wenn einer Partei die Möglichkeit, vor Gericht zu verhandeln,
-durch ungesetzlichen Vorgang, insbesondere durch Unterlassung der Zustellung entzogen wurde;
-- 5. wenn eine Partei in dem Verfahren gar nicht oder, falls sie
-eines gesetzlichen Vertreters bedarf, nicht durch einen solchen vertreten war, sofern die Processführung nicht nachträglich ordnungsmäßig genehmigt wurde;
-- 6. wenn über eine nicht auf den Rechtsweg gehörige Sache erkannt
-wurde;
-- 7. wenn die Öffentlichkeit in ungerechtfertigter Weise
-ausgeschlossen wurde;
-- 8. wenn der Vorschrift des §. 210, Absatz 2, zuwider die Parteien
-oder deren Bevollmächtigte von ihnen abgefasste Entwürfe zu Verhandlungsprotokollen zu den Acten gebracht haben;
-- 9. wenn die Fassung des Urtheiles so mangelhaft ist, dass dessen
-Überprüfung nicht mit Sicherheit vorgenommen werden kann, wenn das Urtheil mit sich selbst in Widerspruch ist oder für die Entscheidung keine Gründe angegeben sind und diesen Mängeln durch eine vom Berufungsgerichte angeordnete Berichtigung des Urtheiles (§. 419) nicht abgeholfen werden kann.
-(2) Eine nachträgliche Genehmigung der Processführung (Z. 5) liegt insbesondere dann vor, wenn der gesetzliche Vertreter, ohne den Mangel der Vertretung geltend zu machen, durch Erstattung der Berufungsschrift oder der Berufungsbeantwortung in das Berufungsverfahren eingetreten ist.
+- 3. wenn das Urteil von einem Gericht gefällt wurde, obwohl der Umstand nicht geheilt ist, daß die inländische Gerichtsbarkeit fehlt oder das Gericht auch nicht durch ausdrückliche Vereinbarung der Parteien für die betreffende Rechtssache sachlich oder örtlich zuständig gemacht werden konnte (§ 104 Abs. 3 bis 5 JN);
+- 4. wenn einer Partei die Möglichkeit, vor Gericht zu verhandeln, durch ungesetzlichen Vorgang, insbesondere durch Unterlassung der Zustellung entzogen wurde;
+- 5. wenn eine Partei in dem Verfahren gar nicht oder, falls sie eines gesetzlichen Vertreters bedarf, nicht durch einen solchen vertreten war, sofern die Processführung nicht nachträglich ordnungsmäßig genehmigt wurde;
+- 6. wenn über eine nicht auf den Rechtsweg gehörige Sache erkannt wurde;
+- 7. wenn die Öffentlichkeit in ungerechtfertigter Weise ausgeschlossen wurde;
+- 8. wenn der Vorschrift des §. 210, Absatz 2, zuwider die Parteien oder deren Bevollmächtigte von ihnen abgefasste Entwürfe zu Verhandlungsprotokollen zu den Acten gebracht haben;
+- 9. wenn die Fassung des Urtheiles so mangelhaft ist, dass dessen Überprüfung nicht mit Sicherheit vorgenommen werden kann, wenn das Urtheil mit sich selbst in Widerspruch ist oder für die Entscheidung keine Gründe angegeben sind und diesen Mängeln durch eine vom Berufungsgerichte angeordnete Berichtigung des Urtheiles (§. 419) nicht abgeholfen werden kann.
+(2) Eine nachträgliche Genehmigung der Processführung (Z 5) liegt insbesondere dann vor, wenn der gesetzliche Vertreter, ohne den Mangel der Vertretung geltend zu machen, durch Erstattung der Berufungsschrift oder der Berufungsbeantwortung in das Berufungsverfahren eingetreten ist.
 (3) Die Nichtigkeit nach Abs. 1 Z 2 liegt nicht vor, wenn an Stelle des Einzelrichters ein Senat entschieden hat.
 
 ## § 478
@@ -3537,10 +3544,10 @@ Das Berufungsgericht hat auf Antrag noch vor Entscheidung über die Berufung dur
 Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandeln und mit Berücksichtigung des in der Berufungsschrift und einer etwa erstatteten Berufungsbeantwortung Vorgebrachten zu entscheiden. Ob ein neues Vorbringen (§. 482 Absatz 2) als zugestanden oder als bestritten anzusehen sei, hat das Berufungsgericht unter Berücksichtigung des angefochtenen Urtheiles und aller sonstigen Processacten erster und zweiter Instanz zu entscheiden.
 
 ## § 492
-<!-- {"label":"§ 492","id":"NOR12020635","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 492","id":"NOR12039817","since":"1998-01-01"} -->
 
 §. 492.
-(1) Die Parteien können auf die Anordnung einer Tagsatzung zur mündlichen Verhandlung über die Berufung verzichten. Hat weder der Berufungswerber in der Berufungsschrift noch der Berufungsgegner in der gemäß § 468 Abs. 2 zur Erstattung der Berufungsbeantwortung offenstehenden Frist die Anberaumung einer mündlichen Berufungsverhandlung ausdrücklich beantragt, so wird angenommen, daß die Parteien auf die Anordnung einer Tagsatzung zur mündlichen Berufungsverhandlung verzichtet haben.
+(1) Die Parteien können auf die Anordnung einer Tagsatzung zur mündlichen Verhandlung über die Berufung verzichten. Hat weder der Berufungswerber in der Berufungsschrift noch der Berufungsgegner in der gemäß § 468 Abs. 2 zur Erstattung der Berufungsbeantwortung oder in der gemäß § 473a Abs. 2 zur Erstattung eines Schriftsatzes offenstehenden Frist die Anberaumung einer mündlichen Berufungsverhandlung ausdrücklich beantragt, so wird angenommen, daß die Parteien auf die Anordnung einer Tagsatzung zur mündlichen Berufungsverhandlung verzichtet haben.
 (2) Die Entscheidung über die Berufung erfolgt dann in nicht öffentlicher Sitzung ohne vorhergehende mündliche Verhandlung. Das Gericht kann jedoch, wenn dies im einzelnen Falle erforderlich erscheint, eine mündliche Verhandlung anordnen.
 
 ## § 493
@@ -3598,15 +3605,18 @@ Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandel
 (4) Das Gleiche gilt, wenn das Berufungsgericht das Urtheil, durch welches eine Wiederaufnahmsklage als unzulässig erkannt wurde, abändert und die Verhandlung in erster Instanz auf die Frage der Zulässigkeit der Wiederaufnahme des Verfahrens beschränkt war.
 
 ## § 500
-<!-- {"label":"§ 500","id":"NOR12020642","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 500","id":"NOR12039818","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 500.(1) Das Urteil oder der Beschluß des Berufungsgerichtes, wodurch die Berufung erledigt wird, ist den Parteien stets in schriftlicher Ausfertigung zuzustellen.
+§ 500. (1) Das Urteil oder der Beschluß des Berufungsgerichts, wodurch die Berufung erledigt wird, ist den Parteien stets in schriftlicher Ausfertigung zuzustellen.
 (2) Das Berufungsgericht hat in seinem Urteil auszusprechen,
-- 1. wenn der Entscheidungsgegenstand nicht ausschließlich in einem Geldbetrag besteht, ob der Wert des Entscheidungsgegenstandes insgesamt 50 000 S übersteigt oder nicht;
-- 2. daß die Revision nach § 502 Abs. 2 jedenfalls unzulässig ist, falls dies - auch unter Bedachtnahme auf § 502 Abs. 3 - zutrifft;
-- 3. falls dies nicht zutrifft, ob die ordentliche Revision nach § 502 Abs. 1 zulässig ist oder nicht.
-(3) Bei dem Ausspruch nach Abs. 2 Z 1 sind die §§ 54 Abs. 2, 55 Abs. 1 bis 3, 56 Abs. 3, 57, 58 und 60 Abs. 2 JN sinngemäß anzuwenden. Der Ausspruch nach Abs. 2 Z 2 bindet weder die Parteien noch die Gerichte. Der Ausspruch nach Abs. 2 Z 3 ist kurz zu begründen.
-(4) Gegen die Aussprüche nach Abs. 2 Z 1 und 2 findet kein Rechtsmittel statt. Die Unrichtigkeit eines Ausspruchs nach Abs. 2 Z 3 kann nur in einer außerordentlichen Revision (§ 505 Abs. 3) beziehungsweise in der Beantwortung einer ordentlichen Revision (§ 507 Abs. 2) geltend gemacht werden.
+- 1. wenn der Entscheidungsgegenstand nicht ausschließlich in einem Geldbetrag besteht, ob der Wert des Entscheidungsgegenstandes insgesamt
+  - a) 52 000 S übersteigt oder nicht;
+  - b) bei Übersteigen von 52 000 S auch 260 000 S übersteigt oder nicht;
+- 2. daß die Revision nach § 502 Abs. 2 jedenfalls unzulässig ist, falls dies - auch unter Bedachtnahme auf § 502 Abs. 4 und 5 -
+zutrifft;
+- 3. falls Z 2 nicht zutrifft, ob die ordentliche Revision nach § 502 Abs. 1 zulässig ist oder nicht.
+(3) Bei den Aussprüchen nach Abs. 2 Z 1 sind die §§ 54 Abs. 2, 55 Abs. 1 bis 3, 56 Abs. 3, 57, 58 und 60 Abs. 2 JN sinngemäß anzuwenden. Der Ausspruch nach Abs. 2 Z 2 bindet weder die Parteien noch die Gerichte. Der Ausspruch nach Abs. 2 Z 3 ist kurz zu begründen.
+(4) Gegen die Aussprüche nach Abs. 2 Z 1 und 2 findet kein Rechtsmittel statt. Die Unrichtigkeit eines Ausspruchs nach Abs. 2 Z 3 kann - außer in einem Antrag nach § 508 - nur in einer außerordentlichen Revision (§ 505 Abs. 4) beziehungsweise in der Beantwortung einer ordentlichen Revision (§§ 507, 507a) geltend gemacht werden.
 
 ## § 500a
 <!-- {"label":"§ 500a","id":"NOR12020643","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3614,23 +3624,25 @@ Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandel
 § 500a. In der Ausfertigung seiner Entscheidung kann das Berufungsgericht die Wiedergabe des Parteivorbringens und der tatsächlichen Entscheidungsgrundlagen auf das beschränken, was zum Verständnis seiner Rechtsausführungen erforderlich ist. Soweit das Berufungsgericht die Rechtsmittelausführungen für nicht stichhältig, hingegen die damit bekämpften Entscheidungsgründe des angefochtenen Urteils für zutreffend erachtet, kann es sich unter Hinweis auf deren Richtigkeit mit einer kurzen Begründung seiner Beurteilung begnügen. Der § 417a ist nicht anzuwenden.
 
 ## § 501
-<!-- {"label":"§ 501","id":"NOR12020644","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 501","id":"NOR12039819","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 501.
-(1) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 15 000 S nicht übersteigt, so kann das Urteil nur wegen Nichtigkeit und wegen einer ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung der Sache angefochten werden. Eine mündliche Verhandlung über die Berufung ist nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
-(2) Der Abs. 1 gilt nicht für die im § 502 Abs. 3 bezeichneten Streitigkeiten.
+§ 501. (1) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 26 000 S nicht übersteigt, so kann das Urteil nur wegen Nichtigkeit und wegen einer ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung der Sache angefochten werden; der § 473a ist nicht anzuwenden. Eine mündliche Verhandlung über die Berufung ist nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
+(2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR12020645","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 502","id":"NOR12039820","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
 **Zulässigkeit.**
-§ 502.(1) Gegen das Urteil des Berufungsgerichts ist die Revision nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
-(2) Die Revision ist jedoch jedenfalls unzulässig, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, (Entscheidungsgegenstand) an Geld oder Geldeswert 50 000 S nicht übersteigt.
-(3) Der Abs. 2 gilt nicht
-- 1. für die im § 49 Abs. 2 Z 1, 2, 2a, 2b und 2c JN bezeichneten familienrechtlichen Streitigkeiten und
-- 2. für die unter § 49 Abs. 2 Z 5 JN fallenden Streitigkeiten, wenn dabei über eine Kündigung, über eine Räumung oder über das Bestehen oder Nichtbestehen des Vertrags entschieden wird.
+§ 502. (1) Gegen das Urteil des Berufungsgerichts ist die Revision nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
+(2) Die Revision ist jedoch jedenfalls unzulässig, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, (Entscheidungsgegenstand) an Geld oder Geldeswert insgesamt 52 000 S nicht übersteigt.
+(3) Weiters ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert zwar 52 000 S, nicht aber insgesamt 260 000 S übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat.
+(4) In den im § 49 Abs. 2 Z 1a und 2 JN bezeichneten familienrechtlichen Streitigkeiten ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand insgesamt 260 000 S nicht übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat; die Abs. 2 und 3 sind nicht anzuwenden.
+(5) Die Abs. 2 und 3 gelten nicht
+- 1. für die im § 49 Abs. 2 Z 1, 2a, 2b und 2c JN bezeichneten familienrechtlichen Streitigkeiten;
+- 2. für die unter § 49 Abs. 2 Z 5 JN fallenden Streitigkeiten, wenn dabei über eine Kündigung, über eine Räumung oder über das Bestehen oder Nichtbestehen des Vertrags entschieden wird;
+- 3. für die unter § 55 Abs. 4 JN fallenden Streitigkeiten.
 
 ## § 503
 <!-- {"label":"§ 503","id":"NOR12020646","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3650,50 +3662,77 @@ Die Revision kann nur aus einem der folgenden Gründe begehrt werden:
 (2) Neue thatsächliche Behauptungen oder Beweise können in der Revisionsinstanz nur zur Unterstützung oder Bekämpfung der Behauptung vorgebracht werden, dass das Urtheil des Berufungsgerichtes wegen eines der im §. 477 bezeichneten Mängel nichtig sei, oder dass das Berufungsverfahren an einem Mangel leide, welcher die erschöpfende Erörterung und gründliche Beurtheilung der Streitsache zu hindern vermochte.
 
 ## § 505
-<!-- {"label":"§ 505","id":"NOR12020648","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 505","id":"NOR12039821","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Erhebung der Revision.
 §. 505.
 (1) Die Revision wird durch Überreichung eines Schriftsatzes (Revisionsschrift) bei dem Processgerichte erster Instanz erhoben. Einer Anmeldung der Revision bedarf es nicht.
 (2) Die Revisionsfrist beträgt vier Wochen von der Zustellung des Berufungserkenntnisses an; sie kann nicht verlängert werden. § 464 Abs. 3 ist sinngemäß anzuwenden.
-(3) Durch die rechtzeitige Erhebung der Revision wird der Eintritt der Rechtskraft und Vollstreckbarkeit des angefochtenen Urtheiles im Umfange der Revisionsanträge bis zur Erledigung des Rechtsmittels gehemmt. Die Erhebung der Revision gegen ein Berufungsurteil, in dem gemäß § 500 Abs. 2 Z 3 ausgesprochen ist, daß die Revision nicht nach § 502 Abs. 1 zulässig sei, (außerordentliche Revision) hemmt jedoch nicht den Eintritt der Vollstreckbarkeit, sondern nur den der Rechtskraft.
+(3) Durch die rechtzeitige Erhebung einer ordentlichen Revision oder eines Antrags nach § 508 Abs. 1 verbunden mit einer ordentlichen Revision wird der Eintritt der Rechtskraft und Vollstreckbarkeit des angefochtenen Urteils im Umfang der Revisionsanträge bis zur Erledigung des Rechtsmittels gehemmt.
+(4) Hat das Berufungsgericht im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nicht nach § 502 Abs. 1 zulässig ist, so kann nur in Streitigkeiten nach § 502 Abs. 5 und in solchen, in denen der Entscheidungsgegenstand insgesamt 260 000 S übersteigt, dennoch eine Revision erhoben werden (außerordentliche Revision). Die Erhebung einer außerordentlichen Revision hemmt nicht den Eintritt der Vollstreckbarkeit, sondern nur den der Rechtskraft.
 
 ## § 506
-<!-- {"label":"§ 506","id":"NOR12020649","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 506","id":"NOR12039822","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 506.
+**§. 506.**
 (1) Die Revisionsschrift muss nebst den allgemeinen Erfordernissen eines Schriftsatzes enthalten:
 - 1. die Bezeichnung des Urtheiles, gegen welches die Revision gerichtet ist;
 - 2. die bestimmte Erklärung, inwieweit das Urteil angefochten wird, die ebenso bestimmte kurze Bezeichnung der Gründe der Anfechtung (Revisionsgründe) und die Erklärung, ob die Aufhebung oder eine Abänderung des Urteils und welche beantragt werde, (Revisionsantrag);
-- 3. das thatsächliche Vorbringen und die Beweismittel, durch welche
-die Wahrheit der im § 503 Z 1 und 2 angegebenen Revisionsgründe erwiesen werden soll;
+- 3. das thatsächliche Vorbringen und die Beweismittel, durch welche die Wahrheit der im § 503 Z 1 und 2 angegebenen Revisionsgründe erwiesen werden soll;
 - 4. die Unterschrift eines Rechtsanwalts;
-- 5. bei einer außerordentlichen Revision (§ 505 Abs. 3) gesondert die Gründe, warum, entgegen dem Ausspruch des Berufungsgerichts, nach § 502 Abs. 1 die Revision für zulässig erachtet wird.
+- 5. bei einer außerordentlichen Revision (§ 505 Abs. 4) gesondert die Gründe, warum, entgegen dem Ausspruch des Berufungsgerichts, nach § 502 Abs. 1 die Revision für zulässig erachtet wird.
 (2) Insoweit die Revision auf den im § 503 Z 4 angegebenen Revisionsgrund gestützt wird, ist in der Revisionsschrift ohne Weitläufigkeiten darzulegen, aus welchen Gründen die rechtliche Beurtheilung der Sache unrichtig erscheint.
 
 ## § 507
-<!-- {"label":"§ 507","id":"NOR12020650","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 507","id":"NOR12039823","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 507.
-(1) Das Prozeßgericht erster Instanz hat Revisionen, die verspätet oder aus einem anderen Grund als dem nach § 502 Abs. 1 unzulässig sind, zurückzuweisen. Findet es keinen Anlaß zur Zurückweisung der Revision, so hat es die Zustellung einer Ausfertigung der Revisionsschrift an den Gegner des Revisionswerbers (Revisionsgegner) zu verfügen. Einwendungen gegen die Rechtzeitigkeit oder Zulässigkeit der Revision kann dieser nicht durch Rekurs, sondern nur in der Revisionsbeantwortung geltend machen.
-(2) Dem Revisionsgegner steht es frei, binnen der Notfrist von vier Wochen ab der Zustellung der Revisionsschrift bei dem Prozeßgericht erster Instanz eine Revisionsbeantwortung mittels Schriftsatzes zu überreichen. Diese Frist beginnt bei einer Revision, deren Zulässigkeit das Berufungsgericht gemäß § 500 Abs. 2 Z 3 ausgesprochen hat, (ordentliche Revision) mit der Zustellung der Revisionsschrift durch das Prozeßgericht; bei einer außerordentlichen Revision (§ 505 Abs. 3) beginnt sie erst mit der Zustellung der Mitteilung des Obersten Gerichtshofs, daß dem Revisionsgegner die Beantwortung der Revision freigestellt werde (§ 508 a). § 464 Abs. 3 ist sinngemäß anzuwenden.
-(3) Auf die Revisionsbeantwortung finden die Bestimmungen des §. 506 mit Ausnahme der unter Abs. 1 Z 1 und 2 angegebenen Erfordernisse sinngemäße Anwendung. Neue Thatsachen und Beweise, welche der Revisionsgegner zur Widerlegung der in der Revisionsschrift angegebenen Revisionsgründe benützen will, werden im Revisionsverfahren nur soweit berücksichtigt, als sie bereits in der Revisionsbeantwortung angeführt sind.
-(4) Von der Einbringung der Revisionsbeantwortung ist der Revisionswerber durch Mittheilung eines Exemplares der Revisionsbeantwortung zu verständigen.
-(5) Die Überreichung der Revisionsschrift und Revisionsbeantwortung kann nicht durch Erklärungen zu gerichtlichem Protokoll ersetzt werden.
+**§. 507.**
+(1) Das Prozeßgericht erster Instanz hat Revisionen zurückzuweisen, die verspätet oder aus einem anderen Grund als dem nach § 502 Abs. 1 unzulässig sind; dies gilt auch für Anträge nach § 508 Abs. 1, die mit einer ordentlichen Revision verbunden sind.
+(2) Findet das Prozeßgericht erster Instanz keinen Anlaß zur Zurückweisung einer Revision oder eines Antrags nach § 508 Abs. 1, der mit einer ordentlichen Revision verbunden ist, so hat es die Zustellung einer Ausfertigung der Revisionsschrift beziehungsweise des Antrags nach § 508 Abs. 1 verbunden mit der Revisionsschrift an den Gegner des Revisionswerbers (Revisionsgegner) zu verfügen.
+(3) Einwendungen gegen die Rechtzeitigkeit oder Zulässigkeit einer Revision oder eines Antrags nach § 508 Abs. 1, der mit einer ordentlichen Revision verbunden ist, kann der Revisionsgegner nicht durch Rekurs, sondern nur in der Revisionsbeantwortung geltend machen.
+(4) Auf die Revisionsbeantwortung finden die Bestimmungen des §. 506 mit Ausnahme der unter Abs. 1 Z 1 und 2 angegebenen Erfordernisse sinngemäße Anwendung. Neue Thatsachen und Beweise, welche der Revisionsgegner zur Widerlegung der in der Revisionsschrift angegebenen Revisionsgründe benützen will, werden im Revisionsverfahren nur soweit berücksichtigt, als sie bereits in der Revisionsbeantwortung angeführt sind.
+(5) Von der Einbringung der Revisionsbeantwortung ist der Revisionswerber durch Mittheilung eines Exemplares der Revisionsbeantwortung zu verständigen.
+(6) Die Überreichung der Revisionsschrift und Revisionsbeantwortung kann nicht durch Erklärungen zu gerichtlichem Protokoll ersetzt werden.
+
+## § 507a
+<!-- {"label":"§ 507a","id":"NOR12039824","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+
+§ 507a. (1) Dem Revisionsgegner steht es frei, binnen der Notfrist von vier Wochen ab der Zustellung der Revisionsschrift eine Revisionsbeantwortung mittels Schriftsatzes zu überreichen.
+(2) Die Frist nach Abs. 1 beginnt
+- 1. bei einer Revision, deren Zulässigkeit das Berufungsgericht nach § 500 Abs. 2 Z 3 ausgesprochen hat, (ordentliche Revision) mit der Zustellung der Revisionsschrift durch das Prozeßgericht;
+- 2. im Falle eines Antrags nach § 508 Abs. 1 verbunden mit einer ordentlichen Revision mit der Zustellung der Mitteilung des Berufungsgerichts, daß dem Revisionsgegner die Beantwortung der Revision freigestellt werde (§ 508 Abs. 5);
+- 3. bei einer außerordentlichen Revision (§ 505 Abs. 4) mit der Zustellung der Mitteilung des Obersten Gerichtshofs, daß dem Revisionsgegner die Beantwortung der Revision freigestellt werde (§ 508a Abs. 2).
+(3) Die Revisionsbeantwortung ist einzubringen:
+- 1. beim Berufungsgericht, wenn dieses dem Revisionsgegner nach § 508 Abs. 5 freigestellt hat, eine Revisionsbeantwortung einzubringen;
+- 2. beim Revisionsgericht, wenn dieses dem Revisionsgegner nach § 508a Abs. 2 freigestellt hat, eine Revisionsbeantwortung einzubringen;
+- 3. sonst beim Prozeßgericht erster Instanz.
+(4) Für die Behandlung der Revisionsbeantwortung tritt im Fall des Abs. 3 Z 1 das Berufungsgericht, im Fall des Abs. 3 Z 2 das Revisionsgericht an die Stelle des Prozeßgerichts erster Instanz.
+(5) Der § 464 Abs. 3 ist sinngemäß anzuwenden.
+
+## § 507b
+<!-- {"label":"§ 507b","id":"NOR12039825","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+
+§ 507b. (1) Nach der Erstattung der Beantwortung einer ordentlichen Revision (§ 507a Abs. 2 Z 1) oder nach dem fruchtlosen Ablauf der hiefür offenstehenden Frist hat das Prozeßgericht erster Instanz diese Schriften samt allen sich auf den Rechtsstreit beziehenden Prozeßakten dem Berufungsgericht vorzulegen, welches diese sodann nach Anschluß der diesen Rechtsstreit betreffenden berufungsgerichtlichen Akten an das Revisionsgericht weiterzubefördern hat.
+(2) Ein Antrag nach § 508 Abs. 1 verbunden mit einer ordentlichen Revision ist dem Berufungsgericht samt allen sich auf den Rechtsstreit beziehenden Prozeßakten sofort vorzulegen.
+(3) Eine außerordentliche Revision (§ 505 Abs. 4) ist dem Revisionsgericht samt allen sich auf den Rechtsstreit beziehenden Prozeßakten sofort und unmittelbar vorzulegen.
+(4) Ordentliche Revisionen, die verspätet oder aus einem anderen Grund als dem nach § 502 Abs. 1 unzulässig sind, hat das Berufungsgericht zurückzuweisen, wenn das Prozeßgericht erster Instanz dies noch nicht getan hat; dies vorbehaltlich des § 508.
 
 ## § 508
-<!-- {"label":"§ 508","id":"NOR12020651","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 508","id":"NOR12039826","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 508. (1) Nach Erstattung der Beantwortung einer ordentlichen Revision (§ 507 Abs. 2) oder nach fruchtlosem Ablauf der hiefür offenstehenden Frist hat das Prozeßgericht erster Instanz diese Schriften samt allen sich auf den Rechtsstreit beziehenden Prozeßakten dem Berufungsgericht vorzulegen, welches diese sodann nach Anschluß der diesen Rechtsstreit betreffenden berufungsgerichtlichen Akten an das Revisionsgericht weiterzubefördern hat.
-(2) Eine außerordentliche Revision (§ 505 Abs. 3) ist dem Revisionsgericht samt allen sich auf den Rechtsstreit beziehenden Prozeßakten sofort und unmittelbar vorzulegen.
-(3) Revisionen, die verspätet oder aus einem anderen Grund als dem nach § 502 Abs. 1 unzulässig sind, hat das Berufungsgericht zurückzuweisen, wenn das Prozeßgericht erster Instanz dies noch nicht getan hat.
+§ 508. (1) Wird in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 52 000 S, nicht aber insgesamt 260 000 S übersteigt (§ 502 Abs. 3), oder in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 260 000 S nicht übersteigt (§ 502 Abs. 4), im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nach § 502 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Berufungsgericht stellen, seinen Ausspruch dahingehend abzuändern, daß die ordentliche Revision doch für zulässig erklärt werde; in diesem Antrag sind die Gründe dafür anzuführen, warum - entgegen dem Ausspruch des Berufungsgerichts - nach § 502 Abs. 1 die ordentliche Revision für zulässig erachtet wird. Mit demselben Schriftsatz ist die ordentliche Revision auszuführen.
+(2) Der Antrag nach Abs. 1 verbunden mit der ordentlichen Revision ist beim Prozeßgericht erster Instanz binnen vier Wochen einzubringen; die Frist beginnt mit der Zustellung des Berufungserkenntnisses zu laufen; sie kann nicht verlängert werden. Die §§ 464 Abs. 3 und 507 Abs. 6 sind sinngemäß anzuwenden.
+(3) Erachtet das Berufungsgericht den Antrag nach Abs. 1 für stichhältig, so hat es seinen Ausspruch mit Beschluß abzuändern und auszusprechen, daß die ordentliche Revision doch nach § 502 Abs. 1 zulässig ist; dieser Beschluß ist kurz zu begründen (§ 500 Abs. 3 letzter Satz).
+(4) Erachtet das Berufungsgericht den Antrag nach Abs. 1 für nicht stichhältig, so hat es diesen samt der ordentlichen Revision mit Beschluß zurückzuweisen; hiebei kann sich das Berufungsgericht mit einem Hinweis auf die Begründung seines aufrechterhaltenen Ausspruchs begnügen, wonach die ordentliche Revision nicht zulässig ist. Gegen diesen Beschluß ist ein Rechtsmittel nicht zulässig.
+(5) Erklärt das Berufungsgericht die ordentliche Revision doch für zulässig (Abs. 3), so hat es diesen Beschluß den Parteien zuzustellen und dem Revisionsgegner außerdem mitzuteilen, daß ihm die Beantwortung der Revision freistehe. Eine vor Zustellung dieser Mitteilung erstattete Revisionsbeantwortung gilt im Fall der Zurückweisung des Antrags samt der ordentlichen Revision (Abs. 4) nicht als zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendig.
+(6) Von einer Mitteilung nach Abs. 5 ist auch das Prozeßgericht erster Instanz zu verständigen.
 
 ## § 508a
-<!-- {"label":"§ 508a","id":"NOR12020652","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 508a","id":"NOR12039827","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Verfahren vor dem Revisionsgerichte.
+**Verfahren vor dem Revisionsgerichte.**
 § 508a. (1) Bei der Prüfung der Zulässigkeit der Revision ist das Revisionsgericht an einen Ausspruch des Berufungsgerichts nach § 500 Abs. 2 Z 3 nicht gebunden.
-(2) Findet das Revisionsgericht nicht schon bei erster Prüfung, daß eine außerordentliche Revision (§ 505 Abs. 3) mangels der Voraussetzungen nach § 502 Abs. 1 zurückzuweisen ist, so hat es dem Revisionsgegner mitzuteilen, daß ihm die Beantwortung der Revision (§ 507) freistehe. Diese Revisionsbeantwortung ist beim Revisionsgericht einzubringen, für ihre Behandlung tritt dieses an die Stelle des Prozeßgerichts erster Instanz. Eine vor Zustellung dieser Mitteilung erstattete Revisionsbeantwortung gilt im Fall der Verwerfung der Revision nicht als zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendig.
+(2) Findet das Revisionsgericht nicht schon bei der ersten Prüfung, daß eine außerordentliche Revision (§ 505 Abs. 4) mangels der Voraussetzungen nach § 502 Abs. 1 zurückzuweisen ist, so hat es dem Revisionsgegner mitzuteilen, daß ihm die Beantwortung der Revision (§§ 507, 507a) freistehe. Eine vor der Zustellung dieser Mitteilung erstattete Revisionsbeantwortung gilt im Fall der Verwerfung der Revision nicht als zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendig.
 (3) Von einer Mitteilung nach Abs. 2 sind auch das Prozeßgericht erster Instanz, das Berufungsgericht und der Revisionswerber zu verständigen. Das Berufungsgericht hat nach dem Einlangen dieser Verständigung dem Revisionsgericht die diesen Rechtsstreit betreffenden berufungsgerichtlichen Akten vorzulegen.
 
 ## § 509
@@ -3705,12 +3744,12 @@ Verfahren vor dem Revisionsgerichte.
 (3) Erhebungen oder Beweisaufnahmen, welche zur Feststellung der im §. 503, Z 1 und 2, angeführten Revisionsgründe nothwendig sind, haben durch einen ersuchten Richter zu erfolgen, welcher die Acten über die stattgefundenen Erhebungen oder Beweisaufnahmen unmittelbar dem Revisionsgerichte vorzulegen hat. Diesen Erhebungen und Beweisaufnahmen sind stets die Parteien zuzuziehen.
 
 ## § 510
-<!-- {"label":"§ 510","id":"NOR12020654","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 510","id":"NOR12039828","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 510.
+**§. 510.**
 (1) Das Revisionsgericht hat in der Regel in der Sache selbst zu entscheiden. Wenn es jedoch das Urtheil des Berufungsgerichtes nach §. 477, Z 4 und 5, als nichtig zu erklären oder aus dem im §. 503 Z 2 bezeichneten Grunde aufzuheben findet und infolge dessen eine neue Verhandlung zur Erledigung der Sache nothwendig erachtet, hat es die Streitsache zu diesem Zwecke an das Berufungsgericht zurückzuverweisen. Wenn das Urteil des Berufungsgerichtes aus dem im § 503 Z 2, bezeichneten Grunde aufzuheben ist und es offenbar einer Verhandlung in erster Instanz bedarf, um die Sache spruchreif zu machen, ist auch das Urteil der ersten Instanz innerhalb der Grenzen der Revisionsanträge aufzuheben und die Streitsache an die erste Instanz zurückzuverweisen. Das Revisionsgericht kann das Urteil des Berufungsgerichts überdies dann aufheben und die Sache zur neuerlichen Entscheidung an dieses zurückverweisen, wenn sich bei einer Revision aus der Lösung einer erheblichen Rechtsfrage (§ 502 Abs. 1) zur abschließenden Entscheidung über den strittigen Anspruch die Notwendigkeit einer näheren Prüfung einzelner Anspruchsgrundlagen oder eingehender Berechnungen ergibt.
 (2) Findet das Revisionsgericht das Urtheil oder Verfahren wegen einer schon in erster Instanz unterlaufenen, von amtswegen wahrzunehmenden Nichtigkeit aufzuheben, so hat die Zurückweisung der Sache an die erste Instanz zu erfolgen (§. 478, Absatz 2 und 3).
-(3) In der Ausfertigung seiner Entscheidung kann das Revisionsgericht die Wiedergabe des Parteivorbringens und der tatsächlichen Entscheidungsgrundlagen auf das beschränken, was zum Verständnis seiner Rechtsausführungen erforderlich ist. Soweit das Revisionsgericht die Rechtsmittelausführungen für nicht stichhältig, hingegen die damit bekämpften Entscheidungsgründe des angefochtenen Urteils für zutreffend erachtet, kann es sich unter Hinweis auf deren Richtigkeit mit einer kurzen Begründung seiner Beurteilung begnügen. Die Beurteilung, daß eine geltend gemachte Mangelhaftigkeit oder Aktenwidrigkeit (§ 503 Z 2 und 3) nicht vorliegen, sowie die Zurückweisung einer außerordentlichen Revision (§ 505 Abs. 3) bedürfen keiner Begründung. Die Zurückweisung einer ordentlichen Revision wegen Fehlens einer erheblichen Rechtsfrage (§ 502 Abs. 1) kann sich auf die Ausführung der Zurückweisungsgründe beschränken.
+(3) In der Ausfertigung seiner Entscheidung kann das Revisionsgericht die Wiedergabe des Parteivorbringens und der tatsächlichen Entscheidungsgrundlagen auf das beschränken, was zum Verständnis seiner Rechtsausführungen erforderlich ist. Bestätigt der Oberste Gerichtshof das Urteil des Berufungsgerichts und erachtet er dessen Begründung für zutreffend, so reicht es aus, wenn er auf deren Richtigkeit hinweist. Die Beurteilung, daß eine geltend gemachte Mangelhaftigkeit oder Aktenwidrigkeit (§ 503 Z 2 und 3) nicht vorliegen, sowie die Zurückweisung einer außerordentlichen Revision (§ 505 Abs. 4) bedürfen keiner Begründung. Die Zurückweisung einer ordentlichen Revision wegen Fehlens einer erheblichen Rechtsfrage (§ 502 Abs. 1) kann sich auf die Ausführung der Zurückweisungsgründe beschränken.
 
 ## § 511
 <!-- {"label":"§ 511","id":"NOR12020655","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
@@ -3748,10 +3787,10 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
 
 ## § 517
-<!-- {"label":"§ 517","id":"NOR12020661","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+<!-- {"label":"§ 517","id":"NOR12039829","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 517.
-(1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 15 000 S, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
+(1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 26 000 S, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
 - 1. wenn die Einleitung oder Fortsetzung des gesetzmäßigen Verfahrens über die Klage verweigert wurde;
 - 2. wenn über den Antrag auf Bestellung einer Sicherheit für die Processkosten oder auf Ergänzung dieser Sicherheit entschieden wurde;
 - 3. wenn dem Begehren um Erstreckung einer Tagsatzung unter Verletzung der Bestimmungen des §. 134 stattgegeben wurde und der Beschluss zugleich gemäß §. 141 anfechtbar ist;
@@ -3761,12 +3800,12 @@ In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Bes
 (2) (Anm.: Aufgehoben durch Art. IV Z 107 lit. b BGBl. Nr. 135/1983)
 
 ## § 518
-<!-- {"label":"§ 518","id":"NOR12020662","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 518","id":"NOR12039830","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 518.
 (1) Im Verfahren über Klagen wegen Störung des Besitzstandes (§. 454) kann nur gegen Beschlüsse, durch welche die Einleitung oder Fortsetzung des Verfahrens über die Klage verweigert wird, und gegen den Endbeschluss Recurs ergriffen werden. Der § 461 Abs. 2 gilt sinngemäß.
 (2) Beschwerden gegen alle anderen im Laufe des Verfahrens gefassten Beschlüsse, und insbesondere gegen die während des Verfahrens erlassenen einstweiligen Verfügungen sind mit dem gegen den Endbeschluss gerichteten Recurs zu verbinden.
-(3) Übersteigt der Wert des Streitgegenstandes nicht den Betrag von 15 000 S, so kann der Endbeschluß nur aus den im § 501 angeführten Gründen angefochten werden.
+(3) Übersteigt der Wert des Streitgegenstandes nicht den Betrag von 26 000 S, so kann der Endbeschluß nur aus den im § 501 angeführten Gründen angefochten werden.
 
 ## § 519
 <!-- {"label":"§ 519","id":"NOR12020663","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3792,14 +3831,14 @@ Erhebung des Recurses.
 (3) Der § 464 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 521a
-<!-- {"label":"§ 521a","id":"NOR12020666","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 521a","id":"NOR12039831","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 521a. (1) Richtet sich ein rechtzeitig erhobener Rekurs gegen
 - 1. einen Endbeschluß,
 - 2. einen Aufhebungsbeschluß nach § 519 Abs. 1 Z 2 oder
 - 3. einen Beschluß, mit dem eine Klage nach Eintritt der Streitanhängigkeit zurückgewiesen oder ein Antrag auf Zurückweisung der Klage verworfen worden ist,
 so ist die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Gegner des Rekurswerbers durch das Prozeßgericht erster Instanz zuzustellen. Der Rekursgegner kann in diesen Fällen binnen der Notfrist von vier Wochen ab der Zustellung des Rekurses bei dem Prozeßgericht erster Instanz eine Rekursbeantwortung anbringen. Der § 520 Abs. 1 letzter Satz und der § 464 Abs. 3 gelten sinngemäß.
-(2) Der Abs. 1 gilt im Fall des Abs. 1 Z 3 auch für Rekurse gegen Entscheidungen des Rekursgerichts, jedoch für außerordentliche Revisionsrekurse mit den Änderungen, die sich aus der sinngemäßen Anwendung der §§ 508 Abs. 2 und 508a ergeben.
+(2) Der Abs. 1 gilt im Fall des Abs. 1 Z 3 auch für Rekurse gegen Entscheidungen des Rekursgerichts, für außerordentliche Revisionsrekurse jedoch mit den Maßgaben, die sich aus der sinngemäßen Anwendung der §§ 507, 507a, 507b und 508a ergeben.
 
 ## § 522
 <!-- {"label":"§ 522","id":"NOR12020667","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3837,25 +3876,27 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 (3) Auf Rekursentscheidungen sind die §§ 500 und 500a sinngemäß anzuwenden.
 
 ## § 527
-<!-- {"label":"§ 527","id":"NOR12020672","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 527","id":"NOR12039832","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 527.
+**§. 527.**
 (1) Wird dem Recurse stattgegeben, so kann das Recursgericht die infolge seines Anspruches etwa erforderlichen weiteren Anordnungen demjenigen Gerichte oder Richter übertragen, von welchem der angefochtene Beschluss erlassen war.
-(2) Wird der angefochtene Beschluß in zweiter Instanz aufgehoben und dem Gericht erster Instanz eine neuerliche, nach Ergänzung des Verfahrens zu fällende Entscheidung aufgetragen, so ist ein Rekurs dagegen nur zulässig, wenn das Rekursgericht dies ausgesprochen hat. Das Rekursgericht darf dies nur aussprechen, wenn es die Voraussetzungen für die Zulässigkeit des Revisionsrekurses nach § 528 für gegeben erachtet.
+(2) Wird der angefochtene Beschluß in zweiter Instanz aufgehoben und dem Gericht erster Instanz eine neuerliche, nach Ergänzung des Verfahrens zu fällende Entscheidung aufgetragen, so ist ein Rekurs dagegen nur zulässig, wenn das Rekursgericht dies ausgesprochen hat. Das Rekursgericht darf dies nur aussprechen, wenn es die Voraussetzungen für die Zulässigkeit des Revisionsrekurses nach § 528 für gegeben erachtet; § 528 Abs. 2 Z 1a, Abs. 2a und 3 gilt nicht.
 
 ## § 528
-<!-- {"label":"§ 528","id":"NOR12020673","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 528","id":"NOR12039833","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 528. (1) Gegen den Beschluß des Rekursgerichtes ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
+§ 528. (1) Gegen den Beschluß des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig,
-- 1. wenn der Entscheidungsgegenstand an Geld oder Geldeswert 50 000 S nicht übersteigt,
+- 1. wenn der Entscheidungsgegenstand an Geld oder Geldeswert insgesamt 52 000 S nicht übersteigt, es sei denn, es handelt sich um Streitigkeiten nach § 502 Abs. 4 oder 5,
+- 1a. - vorbehaltlich des Abs. 2a - in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 52 000 S, nicht aber insgesamt 260 000 S übersteigt (§ 502 Abs. 3), und in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 260 000 S nicht übersteigt (§ 502 Abs. 4), wenn das Gericht zweiter Instanz ausgesprochen hat, daß der Revisionsrekurs nicht zulässig ist,
 - 2. wenn der angefochtene erstrichterliche Beschluß zur Gänze bestätigt worden ist, es sei denn, daß die Klage ohne Sachentscheidung aus formellen Gründen zurückgewiesen worden ist,
 - 3. über den Kostenpunkt,
 - 4. über die Verfahrenshilfe,
 - 5. über die Gebühren der Sachverständigen sowie
 - 6. in Streitigkeiten wegen Besitzstörung (§ 49 Abs. 2 Z 4 JN).
-(3) Hat das Rekursgericht ausgesprochen, daß der ordentliche Revisionsrekurs nicht nach Abs. 1 zulässig ist (§ 526 Abs. 3 in Verbindung mit § 500 Abs. 2 Z 3), so kann dagegen nur ein außerordentlicher Revisionsrekurs erhoben werden, für den sinngemäß die Bestimmungen über die außerordentliche Revision (§ 505 Abs. 3) gelten.
-(4) Findet das Rekursgericht, daß ein gegen den Beschluß eines Gerichtes zweiter Instanz erhobener Rekurs mutwillig oder nur zur Verzögerung der Sache angebracht wurde, so ist gegen den Beschwerdeführer auf eine Mutwillensstrafe zu erkennen.
+(2a) Die Bestimmungen über einen Antrag auf Abänderung des Ausspruchs nach § 500 Abs. 2 Z 3 verbunden mit einer ordentlichen Revision (§ 508) sind sinngemäß anzuwenden.
+(3) Hat das Rekursgericht ausgesprochen, daß der ordentliche Revisionsrekurs nicht nach Abs. 1 zulässig ist (§ 526 Abs. 3 in Verbindung mit § 500 Abs. 2 Z 3), so kann nur in den Fällen des § 505 Abs. 4 ein außerordentlicher Revisionsrekurs erhoben werden. Für diesen gelten die Bestimmungen über die außerordentliche Revision sinngemäß.
+(4) Findet das Rekursgericht, daß ein gegen den Beschluß eines Gerichts zweiter Instanz erhobener Rekurs mutwillig oder nur zur Verzögerung der Sache angebracht wurde, so ist gegen den Beschwerdeführer auf eine Mutwillensstrafe zu erkennen.
 
 ## § 528a
 <!-- {"label":"§ 528a","id":"NOR12020674","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4034,10 +4075,11 @@ In einer zur Geltendmachung einer Forderung an Geld oder anderen vertretbaren Sa
 Wenn die Klage nicht von derjenigen Person, welche nach den der Klage zugrunde liegenden Urkunden als berechtigt erscheint, oder wenn sie gegen eine andere Person als den in diesen Urkunden benannten Verpflichteten erhoben wird, kann dem Antrage auf Erlassung eines Zahlungsauftrages nur dann stattgegeben werden, wenn und soweit durch Urkunden der in §. 548 bezeichneten Beschaffenheit bewiesen wird, daß der Anspruch oder die Verpflichtung ganz oder theilweise von dem ursprünglich Berechtigten oder Verpflichteten auf diejenigen Personen übergegangen sind, von welchen oder wider welche die Klage erhoben wird.
 
 ## § 550
-<!-- {"label":"§ 550","id":"NOR12020696","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 550","id":"NOR12039834","since":"1998-01-01"} -->
 
 §. 550.
 (1) Infolge eines gemäß §§. 548 und 549 gestellten Antrages ist der Zahlungsauftrag ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Beklagten zu erlassen. Falls zur Erlassung des Zahlungsauftrages ein Bezirksgericht zuständig ist, kann der Kläger, insoweit die nach §§. 548 und 549 zur Begründung seiner Ansprüche erforderlichen Urkunden in Urschrift bei eben diesem Gerichte erliegen, die Vorlage der Urkunden durch die Berufung auf die bezüglichen Gerichtsacten ersetzen.
+(1a) Ein Zahlungsauftrag ist nicht zu erlassen, wenn der Beklagte seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Ausland hat.
 (2) In dem Zahlungsauftrage ist auszusprechen, daß der Beklagte binnen vierzehn Tagen nach Zustellung des Zahlungsauftrages bei sonstiger Execution die gegen ihn geltend gemachten Ansprüche nebst den vom Gerichte bestimmten Kosten zu befriedigen oder Einwendungen gegen den Zahlungsauftrag zu erheben habe. Diese Frist kann nicht verlängert werden; es ist jedoch der § 464 Abs. 3 sinngemäß anzuwenden.
 (3) Der Zahlungsauftrag ist dem Beklagten nach den für Klagen geltenden Bestimmungen zuzustellen.
 
@@ -4461,6 +4503,25 @@ Aufhebung des Schiedsspruches
 (5) Betrifft die EO, RGBl. Nr. 79/1896.
 Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (6) Im übrigen ist dieses Bundesgesetz auf Verfahren anzuwenden, in denen die Klage beziehungsweise der Antrag auf Einleitung des Verfahrens nach dem 30. April 1983 bei Gerichte eingelangt ist.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160347","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 27, 29, 63, 64, 68, 71, 73, 85, 179, 182, 230, 230a, 239, 240, 243, 260, 261, 275, 417a, 448, 451, 461, 464, 468, 471, 473a, 475, 477, 492, 500, 501, 502, 505, 506, 507, 507a, 507b, 508, 508a, 510, 517, 518, 521a, 527, 528 und 550, RGBl. Nr. 113/1895)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis 7 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+- 9. Die Art. VII Z 4 bis 9 und 27 (§§ 63, 64, 68, 71, 73, 85 und 464 ZPO) und XXV (§ 31 GGG) sind anzuwenden, wenn der Antrag auf Bewilligung der Verfahrenshilfe nach dem 31. Dezember 1997 gestellt wird.
+- 10. Der Art. VII Z 10 lit. a und 19 (§§ 179 und 275 ZPO) ist auf Verfahren, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits anhängig sind, erst ab dem 1. Juli 1998 anzuwenden.
+(Anm.: Z 11 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 12. Die Art. VII Z 23 (§ 417a ZPO) und 26 (§ 461 ZPO) sowie XXVI Z 10 (§ 75 ASGG) sind anzuwenden, wenn die Entscheidung nach dem 31. Dezember 1997 verkündet worden ist.
+- 13. Die Art. VII Z 28, 30 und 33 (§§ 468, 473a und 492 ZPO). XVII Z 2 lit. b (§ 23 Abs. 9 und 10 RATG) sowie XXVI Z 2 (§ 11a ASGG) sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 1997 liegt.
+- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
+- 15. Die Art. VII Z 43 lit. a (§ 510 Abs. 3 zweiter Satz ZPO) und XXVI Z 8 (§ 48 ASGG) sind anzuwenden, wenn das Datum der Entscheidung des Obersten Gerichtshofs nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 16 bis 20 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160150","since":"1992-03-01"} -->

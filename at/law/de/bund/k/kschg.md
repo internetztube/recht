@@ -171,12 +171,13 @@ Vorzeitige Rückzahlung
 §13. Hat der Verbraucher seine Schuld in Raten zu zahlen und hat sich der Unternehmer für den Fall der Nichtzahlung von Teilbeträgen oder Nebenforderungen das Recht vorbehalten, die sofortige Entrichtung der gesamten noch offenen Schuld zu fordern (Terminsverlust), so darf er dieses Recht nur ausüben, wenn er selbst seine Leistungen bereits erbracht hat, zumindest eine rückständige Leistung des Verbrauchers seit mindestens sechs Wochen fällig ist sowie der Unternehmer den Verbraucher unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12031496","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 14","id":"NOR12039869","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Gerichtsstand
-§ 14. (1) Hat der Verbraucher im Inland seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt oder ist er im Inland beschäftigt, so kann für eine Klage gegen ihn nach den §§ 88, 89, 93 Abs. 2 und 104 Abs. 1 JN nur die Zuständigkeit eines Gerichtes begründet werden, in dessen Sprengel der Wohnsitz, der gewöhnliche Aufenthalt oder der Ort der Beschäftigung liegt.
-(2) Die Unzuständigkeit des Gerichtes ist in jeder Lage des Verfahrens auf Antrag oder von Amts wegen wahrzunehmen; die Bestimmungen über die Heilung der Unzuständigkeit (§ 104 Abs. 3 JN) sind jedoch anzuwenden.
+**Gerichtsstand**
+§ 14. (1) Hat der Verbraucher im Inland seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt oder ist er im Inland beschäftigt, so kann für eine Klage gegen ihn nach den §§ 88, 89, 93 Abs. 2 und 104 Abs. 1 JN nur die Zuständigkeit des Gerichtes begründet werden, in dessen Sprengel der Wohnsitz, der gewöhnliche Aufenthalt oder der Ort der Beschäftigung liegt; dies gilt nicht für Rechtsstreitigkeiten, die bereits entstanden sind.
+(2) Das Fehlen der inländischen Gerichtsbarkeit sowie der örtlichen Zuständigkeit des Gerichts ist in jeder Lage des Verfahrens von Amts wegen wahrzunehmen; die Bestimmungen über die Heilung des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit (§ 104 Abs. 3 JN) sind jedoch anzuwenden.
 (3) Eine Vereinbarung, mit der für eine Klage des Verbrauchers gegen den Unternehmer ein nach dem Gesetz gegebener Gerichtsstand ausgeschlossen wird, ist dem Verbraucher gegenüber rechtsunwirksam.
+(4) Die Abs. 1 bis 3 sind insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12031497","since":"1985-01-01","amended_by":"BGBl. Nr. 456/1984"} -->
@@ -544,3 +545,15 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 **(Anm.: aus BGBl. Nr. 481/1985, zu BGBl. Nr. 140/1979)**
 § 2. (1) Die Art. I und II sind nur anzuwenden, wenn das Scheidungsverfahren nach dem Inkrafttreten dieses Bundesgesetzes eingeleitet worden ist.
 (Anm.: Abs. 2 Zu den §§ 31a und 32 Abs. 1 Z 1 lit. c des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979) Der Art. III ist nur auf Verträge anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes geschlossen werden.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160359","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu § 14 KSchG, BGBl. Nr. 140/1979)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis 7 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)

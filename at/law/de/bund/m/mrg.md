@@ -352,7 +352,7 @@ Wird das Mietverhältnis um die höchstmögliche Restlaufzeit nach § 29 Abs. 1 
 (3) Hat das Gericht (die Gemeinde, § 39) die Überprüfung der von den Mietern gegen die Hauptmietzinsabrechnung der vorausgegangenen zehn Kalenderjahre erhobenen Einwendungen vorbehalten (§ 18 Abs. 3) oder stellt sich während oder nach der Durchführung der aufgetragenen Erhaltungsarbeit heraus, daß sich die veranschlagten Kosten geändert haben und daß daher die zur Finanzierung des Deckungserfordernisses bewilligte Einhebung eines erhöhten Hauptmietzinses zur Deckung eines erhöhten Aufwands nicht ausreicht oder überhöht ist, so ist auf Antrag des Vermieters, des nach § 6 Abs. 2 bestellten Verwalters oder eines Hauptmieters der zur Tilgung des Deckungserfordernisses notwendige erhöhte Hauptmietzins neu zu berechnen und für die restliche Dauer des Verteilungszeitraums dementsprechend zu erhöhen oder zu senken.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12039912","since":"1997-03-01","amended_by":"BGBl. I Nr. 22/1997"} -->
+<!-- {"label":"§ 20","id":"NOR12039870","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Hauptmietzinsabrechnung**
 § 20. (1) Der Vermieter hat in übersichtlicher Form eine Abrechnung über die Einnahmen und Ausgaben eines jeden Kalenderjahres zu legen.
@@ -377,7 +377,7 @@ Wird das Mietverhältnis um die höchstmögliche Restlaufzeit nach § 29 Abs. 1 
   - f) 40 vH des Überschusses der Einnahmen (Z 1) über die Ausgaben (lit. a bis e).
 (2) Der Unterschiedsbetrag, der sich aus der Gegenüberstellung der so ausgewiesenen Einnahmen und Ausgaben eines Kalenderjahres errechnet, ist die Mietzinsreserve oder der Mietzinsabgang des Kalenderjahres.
 (3) Der Vermieter ist verpflichtet, spätestens zum 30. Juni eines jeden Jahres die Abrechnung (Abs. 1) über das vorausgegangene Kalenderjahr beim Hausbesorger oder an einer sonst geeigneten Stelle im Haus zur Einsicht durch die Hauptmieter aufzulegen und den Hauptmietern in geeigneter Weise Einsicht in die Belege zu gewähren. Auf Verlangen eines Hauptmieters sind von der Abrechnung und (oder) den Belegen auf seine Kosten Abschriften (Ablichtungen) anfertigen zu lassen.
-(4) Kommt der Vermieter der in den Abs. 1 und 3 ausgesprochenen Verpflichtung zur Abrechnung und Einsichtgewährung nicht nach, so ist er auf Antrag eines Hauptmieters vom Gericht (der Gemeinde, § 39) dazu zu verhalten. Weigert er sich auch bei der mündlichen Verhandlung vor Gericht (der Gemeinde), die Mietzinsabrechnung zu legen oder die Einsicht in die Belege zu gewähren, oder erscheint er zur Verhandlung nicht, so hat das Gericht (die Gemeinde) auf Antrag eines Hauptmieters dem Vermieter unter Androhung einer Ordnungsstrafe bis zu 20 000 S aufzutragen, binnen einer angemessenen, 14 Tage nicht übersteigenden Frist die Abrechnung zu legen und (oder) die Einsicht in die Belege zu gewähren. Die Ordnungsstrafe ist zu verhängen, wenn dem Auftrag ungerechtfertigterweise nicht entsprochen wird; sie kann auch wiederholt verhängt werden.
+(4) Kommt der Vermieter der in den Abs. 1 und 3 ausgesprochenen Verpflichtung zur Abrechnung und Einsichtgewährung nicht nach, so ist er auf Antrag eines Hauptmieters vom Gericht (der Gemeinde, § 39) dazu zu verhalten. Weigert er sich auch bei der mündlichen Verhandlung vor Gericht (der Gemeinde), die Mietzinsabrechnung zu legen oder die Einsicht in die Belege zu gewähren, oder erscheint er zur Verhandlung nicht, so hat das Gericht (die Gemeinde) auf Antrag eines Hauptmieters dem Vermieter unter Androhung einer Ordnungsstrafe bis zu 26 000 S aufzutragen, binnen einer angemessenen, 14 Tage nicht übersteigenden Frist die Abrechnung zu legen und (oder) die Einsicht in die Belege zu gewähren. Die Ordnungsstrafe ist zu verhängen, wenn dem Auftrag ungerechtfertigterweise nicht entsprochen wird; sie kann auch wiederholt verhängt werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12039913","since":"1997-03-01","amended_by":"BGBl. I Nr. 22/1997"} -->
@@ -582,7 +582,7 @@ Verlängerung der Räumungsfrist im Urteil
 § 36. Der Vermieter, der aus Gründen des § 30 Abs. 2 Z 8, 9, 10, 11, 14, 15 oder 16, ebenso der Vermieter, der auf Grund einer Kündigung nach § 30 Abs. 2 Z 13 wegen des Eintritts eines bestimmten Bedarfes einen gerichtlichen Exekutionstitel auf Räumung des Mietgegenstandes erwirkt hat, der den Mietgegenstand aber nach dessen Räumung entweder gar nicht oder anderweitig verwertet, ohne durch eine mittlerweile eingetretene Änderung der Verhältnisse dazu veranlaßt zu sein, hat dem so ausgemieteten Mieter den durch die Ausmietung tatsächlich erlittenen Schaden zu ersetzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12039917","since":"1997-03-01","amended_by":"BGBl. I Nr. 22/1997"} -->
+<!-- {"label":"§ 37","id":"NOR12039871","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Entscheidungen im Verfahren außer Streitsachen**
 § 37. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel das Miethaus gelegen ist:
@@ -620,7 +620,7 @@ Verlängerung der Räumungsfrist im Urteil
 - 13. Die §§ 146 bis 153 ZPO (Wiedereinsetzung in den vorigen Stand), §§ 168 bis 170 ZPO (Ruhen des Verfahrens) sowie §§ 236 und 259 Abs. 2 ZPO (Zwischenantrag auf Feststellung) sind anzuwenden.
 - 14. Ein Verfahren kann, sofern dies zweckmäßig ist, mit einem anderen Verfahren nach Abs. 1, nach § 26 WEG 1975 oder nach § 22 WGG verbunden oder wegen eines solchen Verfahrens unterbrochen werden.
 - 15. Die Entscheidung in der Sache ergeht mit Sachbeschluß.
-- 16. Vorbehaltlich der Z 17 und 18 gelten für Rekurse der Dritte Abschnitt des Vierten Teiles der Zivilprozeßordnung mit Ausnahme der Bestimmungen über die Unterfertigung eines schriftlichen Rekurses durch einen Rechtsanwalt.
+- 16. Vorbehaltlich der Z 17, 18, und 18a gelten für Rekurse der Dritte Abschnitt des Vierten Teiles der Zivilprozeßordnung mit Ausnahme der Bestimmungen über die Unterfertigung eines schriftlichen Rekurses durch einen Rechtsanwalt.
 - 17. Richtet sich ein Rekurs gegen einen Sachbeschluß, so
   - a) ist der § 517 ZPO nicht anzuwenden;
   - b) beträgt die Frist für den Rekurs vier Wochen;
@@ -629,7 +629,8 @@ Verlängerung der Räumungsfrist im Urteil
   - e) hat der Rekurs aufschiebende Wirkung;
   - f) hat das Rekursgericht, wenn es gegen die im Rekurs ausdrücklich bekämpften Feststellungen Bedenken hat – nach allfälliger Beweiswiederholung oder Beweisergänzung –, selbst Feststellungen zu treffen;
   - g) gilt für die Anberaumung und die Durchführung einer mündlichen Rekursverhandlung die Z 12.
-- 18. Für Rekurse gegen Sachbeschlüsse oder solche nach dem § 527 Abs. 2 ZPO anfechtbare Beschlüsse des Gerichtes zweiter Instanz, mit denen ein Sachbeschluß aufgehoben worden ist, gilt die Z 17 lit. a bis d. Für Rekurse gegen Sachbeschlüsse gilt überdies der § 505 Abs. 3 ZPO entsprechend. Der § 528 Abs. 2 Z 1 und 2 ZPO ist nicht anzuwenden.
+- 18. Für Revisionsrekurse gegen Sachbeschlüsse oder für Rekurse gegen nach § 527 Abs. 2 ZPO anfechtbare Beschlüsse des Gerichtes zweiter Instanz, mit denen ein Sachbeschluß aufgehoben worden ist, gilt die Z 17 lit. a bis d; der § 528 Abs. 2 Z 1 und 2 ZPO ist nicht anzuwenden. Für Revisionsrekurse gegen Sachbeschlüsse gilt überdies der § 505 Abs. 3 und Abs. 4 zweiter Satz ZPO entsprechend; der außerordentliche Revisionsrekurs ist ohne die Einschränkungen nach § 528 Abs. 3 ZPO zulässig.
+  - 18a. Die im § 528 Abs. 2 Z 1a, Abs. 2a und 3 ZPO genannten Rechtsmittelbeschränkungen gelten nur für solche Revisionsrekurse, die sich gegen Sachbeschlüsse in den im Abs. 1 Z 5, 6, 8, 8a, 11, 12, 12a, 13 und 14 angeführten Angelegenheiten richten, und überdies nur dann, wenn der Entscheidungsgegenstand insgesamt 130 000 S nicht übersteigt. Unbeachtlich ist, ob der Entscheidungsgegenstand 52 000 S übersteigt oder nicht. Besteht der Entscheidungsgegenstand in den im ersten Satz angeführten Angelegenheiten nicht ausschließlich in einem Geldbetrag, so hat das Rekursgericht auszusprechen, ob der Wert des Entscheidungsgegenstands insgesamt 130 000 S übersteigt oder nicht.
 - 19. Die Kosten rechtsfreundlicher Vertretung hat grundsätzlich jede Partei selbst zu tragen; einer Partei ist jedoch der Ersatz solcher Kosten aufzutragen, die sie mutwillig durch die Stellung nicht gerechtfertigter Anträge verursacht hat. Inwieweit andere Kosten des Verfahrens von einer Partei zu ersetzen sind oder unter die Parteien zu teilen sind, hat das Gericht in einem Verfahren, an dem zwei Parteien oder zwei Gruppen von Parteien mit widerstreitenden Parteiinteressen beteiligt sind, unter sinngemäßer Anwendung der §§ 41 ff. ZPO zu entscheiden. Liegen diese Voraussetzungen nicht vor, so gilt, daß diese Kosten des Verfahrens von den Parteien nach Billigkeit zu tragen sind; dabei ist zu berücksichtigen, in welchem Ausmaß die Parteien mit ihren Anträgen durchgedrungen sind, in wessen Interesse das Verfahren durchgeführt wurde und welcher nicht zweckentsprechende Verfahrensaufwand zumindest überwiegend durch das Verhalten einzelner Parteien verursacht wurde.
 - 20. Eine Verweisung auf den Rechtsweg ist nicht zulässig.
 - 20a. In den in der Z 2 angeführten Verfahren erstreckt sich die Rechtskraft von antragsstattgebenden Entscheidungen über Feststellungsbegehren auf alle Hauptmieter, die von den Verfahren nach Z 2 und 4 verständigt worden sind.
@@ -951,3 +952,15 @@ Vorzugspfandrecht für Erhaltungsarbeiten
 **Schluß- und Übergangsbestimmungen**
 **(Anm.: aus BGBl. Nr. 654/1989, zu § 37, BGBl. Nr. 520/1981)**
 § 2. Die Art. I bis III sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989 liegt.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160360","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu § 37, BGBl. Nr. 520/1981)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis 13 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 15 bis 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)

@@ -1939,17 +1939,17 @@ Vorschriften über das Finden:
 ## § 389
 <!-- {"label":"§ 389","id":"NOR12039749","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 100S am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 400S werth ist, den Vorfall der Ortsobrigkeit anzeigen.
+§389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 130S am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 500S werth ist, den Vorfall der Ortsobrigkeit anzeigen.
 
 ## § 390
 <!-- {"label":"§ 390","id":"NOR12039750","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 4000S übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
+§390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 5000S übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
 
 ## § 391
 <!-- {"label":"§ 391","id":"NOR12039751","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 2000S erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
+§391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 2500S erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
 
 ## § 392
 <!-- {"label":"§ 392","id":"NOR12018120","since":"1812-01-01"} -->
@@ -8196,6 +8196,34 @@ Insonderheit durch Verzögerung der Zahlung.
 5. Soweit in anderen Bundesgesetzen auf Bestimmungen, besonders auf den Begriff der „Entmündigung“, verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Sinn aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 6. (1) Mit der Vollziehung dieses Bundesgesetzes ist, ausgenommen die Art. VII und VIII, der Bundesminister für Justiz betraut; er hat hinsichtlich des Art. IX Z 6 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 (2) Mit der Vollziehung des Art. VII ist die Bundesregierung, mit der Vollziehung des Art. VIII der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160349","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 389, 390, 391 und 970a ABGB, JGS Nr. 946/1811)**
+- 1. (Anm.: Inkrafttretensbestimmung)
+- 2. (Anm.: Außerkrafttretensbestimmung)
+- 3. Der Art. I Z 1 bis 3 (§§ 389, 390 und 391 ABGB) gilt für Sachen, die nach dem 31. Dezember 1997 gefunden worden sind.
+- 4. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz),
+X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
+- 6. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 7. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 9. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 10. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 11. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 12. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 13. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 14. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 15. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 16. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 17. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 18. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 19. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 20. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160116","since":"1989-08-01"} -->

@@ -473,3 +473,13 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (5) Mit der Vollziehung des § 29 Abs. 2 ist der Bundesminister für Handel, Gewerbe und Industrie betraut.
 _______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160916","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu § 11 und § 13 BGBl. Nr. 411/1975)**
+(Anm.: Z 1 bis 4 betreffen andere Rechtsvorschriften)
+- 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz), X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
+(Anm.: Z 6 bis 20 betreffen andere Rechtsvorschriften)

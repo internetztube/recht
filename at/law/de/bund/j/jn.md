@@ -59,10 +59,10 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 (2) Soweit die Senate der selbständigen Handelsgerichte und die Senate der Landesgerichte in Handelssachen (Handelssenate) über bürgerliche Rechtsstreitigkeiten in erster Instanz und über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelssachen gefällten Urteile der Bezirksgerichte nach den Vorschriften der §§ 480 bis 500 ZPO in zweiter Instanz entscheiden, wird die Stelle eines Mitglieds durch einen fachmännischen Laienrichter aus dem Handelsstand versehen. In allen anderen Fällen sind die Senate der Landes- und Handelsgerichte mit Richtern besetzt.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12020783","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 7a","id":"NOR12039772","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 7a. (1) In Rechtsstreitigkeiten über vermögensrechtliche Ansprüche, die vor die Gerichtshöfe erster Instanz gehören, entscheidet ein Mitglied des Gerichtes als Einzelrichter nach den Vorschriften für das Verfahren vor den Gerichtshöfen erster Instanz.
-(2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 500 000 S, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
+(2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 650 000 S, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
 (3) Über die Führung des Firmenbuchs und gesellschaftsrechtliche Angelegenheiten, in Kraftloserklärungssachen, über Anträge auf Erlassung von Zahlungsaufträgen im Mandatsverfahren und im Verfahren in Wechselstreitigkeiten, ferner über die Bestätigung der Vollstreckbarkeit und ihre Aufhebung sowie über Anträge auf Exekutionsbewilligung entscheidet beim Gerichtshof in erster Instanz jedenfalls der Einzelrichter.
 (4) Besondere Vorschriften, die die Entscheidung des Gerichtshofs erster Instanz durch den Senat vorsehen, bleiben durch die in den Abs. 1 und 2 getroffene Regelung unberührt.
 
@@ -221,23 +221,33 @@ Ein abgelehnter Richter hat bis zur rechtskräftigen Erledigung des Ablehnungsan
 (1) Gerichtliche Organe, auf welche sich die vorstehenden Bestimmungen nicht beziehen, haben, wenn sie sich in einem Verhältnisse befinden, welches einen Richter von der Ausübung des Amtes ausschließen würde, dieses Verhältnis dem Vorsteher des Gerichtes anzuzeigen.
 (2) Der Vorsteher des Gerichtes hat in Ausübung der ihm zustehenden Geschäftsleitung zu bestimmen, ob sich solche gerichtliche Organe der Ausübung ihres Amtes im einzelnen Falle zu enthalten haben.
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR12020804","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12039773","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Dritter Abschnitt.**
 **Zuständigkeit.**
+**Inländische Gerichtsbarkeit**
+§ 27a. (1) Sind für eine bürgerliche Rechtssache die Voraussetzungen für die örtliche Zuständigkeit eines Gerichts gegeben, so besteht die inländische Gerichtsbarkeit, ohne daß eine sonstige Voraussetzung erfüllt sein muß.
+(2) Der Abs. 1 gilt nicht, soweit nach Völkerrecht zur Gänze oder zum Teil ausdrücklich anderes bestimmt ist.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12039774","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+
 **Bestimmung der Zuständigkeit durch den Obersten Gerichtshof.**
-§ 28. (1) Sind für eine bürgerliche Rechtssache die Voraussetzung für die örtliche Zuständigkeit eines inländischen Gerichts im Sinne dieses Gesetzes oder einer anderen Rechtsvorschrift nicht gegeben oder nicht zu ermitteln, so hat der Oberste Gerichtshof aus den sachlich zuständigen Gerichten eines zu bestimmen, welches für die fragliche Rechtssache als örtlich zuständig zu gelten hat, wenn
-- 1. Österreich auf Grund eines völkerrechtlichen Vertrages zur Ausübung von Gerichtsbarkeit verpflichtet ist oder
-- 2. die Rechtsverfolgung im Ausland nicht möglich oder unzumutbar wäre.
-(2) Die Bestimmung hat in streitigen bürgerlichen Rechtssachen auf Antrag einer Partei, sonst aber von Amts wegen zu geschehen. In streitigen bürgerlichen Rechtssachen hat der Kläger das Vorliegen der Voraussetzungen der Z 2 (Anm.: richtig: des Abs. 1 Z 2) zu behaupten und zu bescheinigen.
+§ 28. (1) Sind für eine bürgerliche Rechtssache die Voraussetzungen für die örtliche Zuständigkeit eines inländischen Gerichts im Sinne dieses Gesetzes oder einer anderen Rechtsvorschrift nicht gegeben oder nicht zu ermitteln, so hat der Oberste Gerichtshof aus den sachlich zuständigen Gerichten eines zu bestimmen, welches für die fragliche Rechtssache als örtlich zuständig zu gelten hat, wenn
+- 1. Österreich auf Grund eines völkerrechtlichen Vertrages zur Ausübung von Gerichtsbarkeit verpflichtet ist;
+- 2. der Kläger österreichischer Staatsbürger ist oder seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Inland hat und im Einzelfall die Rechtsverfolgung im Ausland nicht möglich oder unzumutbar wäre;
+- 3. die inländische Gerichtsbarkeit, nicht aber ein örtlich zuständiges Gericht vereinbart worden ist.
+(2) Die Bestimmung eines zuständigen Gerichts hat nach Abs. 1 ohne Bedachtnahme darauf zu erfolgen, ob außer den Voraussetzungen des Abs. 1 Z 2 oder 3 eine weitere erfüllt ist.
+(3) Der Abs. 1 Z 2 und 3 sowie der Abs. 2 sind nicht anzuwenden, soweit nach Völkerrecht oder besonderen gesetzlichen Anordnungen die inländische Gerichtsbarkeit nicht gegeben ist.
+(4) Die Bestimmung eines zuständigen Gerichts hat in streitigen bürgerlichen Rechtssachen auf Antrag einer Partei, sonst aber von Amts wegen zu geschehen. In streitigen bürgerlichen Rechtssachen hat der Kläger das Vorliegen der Voraussetzungen nach Abs. 1 Z 2 oder 3 zu behaupten und zu bescheinigen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12020805","since":"1898-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12039775","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Dauer der Zuständigkeit.
-§. 29.
-Jedes Gericht bleibt in Rechtssachen, welche rechtmäßigerweise bei demselben anhängig gemacht wurden, bis zu deren Beendigung zuständig, wenn sich auch die Umstände, welche bei Einleitung des Verfahrens für die Bestimmung der Zuständigkeit maßgebend waren, während des Verfahrens geändert hätten. Dies gilt jedoch nicht von solchen Änderungen, durch welche die Rechtssache der inländischen Gerichtsbarkeit überhaupt oder doch dem Wirkungskreise der ordentlichen Gerichte entzogen wird.
+**Dauer der Zuständigkeit.**
+**§. 29.**
+Jedes Gericht bleibt in Rechtssachen, welche rechtmäßigerweise bei demselben anhängig gemacht wurden, bis zu deren Beendigung zuständig, wenn sich auch die Umstände, welche bei Einleitung des Verfahrens für die Bestimmung der Zuständigkeit maßgebend waren, während des Verfahrens geändert hätten. Dies gilt jedoch nicht von solchen Änderungen, auf Grund derer Personen Immunität genießen oder die Rechtssache dem Wirkungskreis der ordentlichen Gerichte entzogen ist.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12020806","since":"1898-01-01"} -->
@@ -262,14 +272,13 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (3) Entscheidungen nach Abs. 2, die bei einer Verhandlung vor dem Senat getroffen werden, obliegen diesem, sonstige Entscheidungen nach Abs. 1 oder 2 dem Vorsitzenden des Senates. Für den weiteren Gang des Verfahrens gilt der § 261 Abs. 6 sechster bis achter Satz ZPO sinngemäß. Im übrigen ist der § 31 Abs. 3 anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12020809","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 32","id":"NOR12039776","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Beschränkung der Zuständigkeit auf den
-Gerichtsbezirk
+**Beschränkung der Zuständigkeit auf den Gerichtsbezirk**
 § 32. (1) Jedes Gericht hat die zu seinem Wirkungskreis gehörenden Amtshandlungen innerhalb des ihm zugewiesenen Sprengels selbst vorzunehmen.
 (2) Jedoch dürfen, soweit im § 15 des Zustellgesetzes, BGBl. Nr. 200/1982, nicht anderes bestimmt ist, gerichtliche Amtshandlungen in Kasernen oder auf anderen militärisch genützten Liegenschaften nur nach vorgängiger Anzeige an den Kommandanten und unter Zuziehung eines von diesem beizugebenden Soldaten oder Bediensteten der Heeresverwaltung vorgenommen werden.
-(3) Zur Ausführung der gerichtlichen Verfügungen, die exterritoriale Personen betreffen, ist die Vermittlung des Bundesministeriums für Auswärtige Angelegenheiten in Anspruch zu nehmen.
-(4) Das gilt auch, wenn gerichtliche Amtshandlungen gegen Personen, die der inländischen Gerichtsbarkeit unterliegen, in den Wohnungen exterritorialer Personen vorzunehmen sind.
+(3) Zur Ausführung der gerichtlichen Verfügungen, die Personen betreffen, die Immunität genießen, ist die Vermittlung des Bundesministeriums für Auswärtige Angelegenheiten in Anspruch zu nehmen.
+(4) Das gilt auch, wenn gerichtliche Amtshandlungen gegen Personen, die der inländischen Gerichtsbarkeit unterliegen, in den Wohnungen von Personen vorzunehmen sind, die Immunität genießen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12020810","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -349,27 +358,29 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (3) In nicht streitigen bürgerlichen Rechtssachen jedoch, ferner im Executionsverfahren, sowie bei Erlassung einstweiliger Verfügungen und bei Eröffnung des Concurses hat das Gericht, ohne an die Angaben der Parteien gebunden zu sein, die für die Zuständigkeit maßgebenden Verhältnisse von amtswegen zu untersuchen. Es kann zu diesem Zwecke von den Betheiligten alle nöthigen Aufklärungen fordern.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12020820","since":"1898-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR12039777","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 42.
-(1) Ist die anhängig gewordene Rechtssache der inländischen Gerichtsbarkeit oder doch den ordentlichen Gerichten entzogen, so hat das angerufene Gericht in jeder Lage des Verfahrens seine Unzuständigkeit und die Nichtigkeit des vorangegangenen Verfahrens sofort durch Beschluß auszusprechen. Das Gleiche hat seitens der Gerichte höherer Instanz zu geschehen, wenn der Mangel erst hier offenbar wird.
-(2) Wenn der Mangel erst nach rechtskräftigem Abschlusse des Verfahrens offenbar wird, so ist auf Antrag der obersten Administrativbehörde vom Obersten Gerichtshofe die Nichtigkeit des durchgeführten gerichtlichen Verfahrens auszusprechen.
+**§. 42.**
+(1) Ist die anhängig gewordene Rechtssache der inländischen Gerichtsbarkeit oder doch den ordentlichen Gerichten entzogen, so hat das angerufene Gericht in jeder Lage des Verfahrens seine Unzuständigkeit und die Nichtigkeit des vorangegangenen Verfahrens sofort durch Beschluß auszusprechen; dies gilt nicht, wenn das Fehlen der inländischen Gerichtsbarkeit nach § 104 geheilt ist. Das Gleiche hat seitens der Gerichte höherer Instanz zu geschehen, wenn der Mangel erst hier offenbar wird.
+(2) Ist eine Rechtssache auf Grund einer Immunität der inländischen Gerichtsbarkeit oder doch den ordentlichen Gerichten entzogen und wird ein solcher Mangel erst nach rechtskräftigem Abschluß des Verfahrens offenbar, so ist auf Antrag der obersten Verwaltungsbehörde vom Obersten Gerichtshof die Nichtigkeit des durchgeführten gerichtlichen Verfahrens auszusprechen.
 (3) Ein Ausspruch im Sinne des Absatzes 1 und 2 kann nicht erfolgen, wenn demselben in Ansehung des Grundes der Nichtigkeit eine von demselben oder von einem anderen Gerichte gefällte, noch bindende Entscheidung entgegensteht.
 (4) Die Bestimmungen des Absatzes 1 und 3 haben auch Anwendung zu finden, wenn eine Angelegenheit, welche einen Gegenstand der freiwilligen Gerichtsbarkeit nicht bildet, im Verfahren außer Streitsachen bei Gericht anhängig gemacht wurde.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12020821","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 43","id":"NOR12039778","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 43.
-(1) Hält sich das angerufene Gericht aus anderen als den im §. 42 angeführten Gründen für unzuständig (§. 41, Absatz 2), so ist die Klage von amtswegen zurückzuweisen. Sobald jedoch über die Klage die Tagsatzung zur mündlichen Verhandlung bestimmt, die Beantwortung der Klage aufgetragen (§ 243 Abs. 4 ZPO) oder ein bedingter Zahlungsbefehl (§ 448 ZPO) erlassen worden ist, kann sich das Gericht nur dann für unzuständig erklären, wenn der Beklagte rechtzeitig die Einrede der Unzuständigkeit erhebt oder wenn das Gericht nach den Bestimmungen des gegenwärtigen Gesetzes selbst durch ausdrückliche Vereinbarung der Parteien für die betreffende Rechtssache nicht zuständig gemacht werden kann und die Unzuständigkeit noch nicht geheilt ist (§ 104 Abs. 3).
+(1) Hält sich das angerufene Gericht aus anderen als den im §. 42 angeführten Gründen für unzuständig (§. 41, Absatz 2), so ist die Klage von amtswegen zurückzuweisen. Sobald jedoch über die Klage die Tagsatzung zur mündlichen Verhandlung bestimmt, die Beantwortung der Klage aufgetragen (§ 243 Abs. 4 ZPO) oder ein bedingter Zahlungsbefehl (§ 448 ZPO) erlassen worden ist, kann sich das Gericht nur dann für unzuständig erklären, wenn
+- 1. der Beklagte rechtzeitig die Einrede des Fehlens der sachlichen oder örtlichen Zuständigkeit erhebt;
+- 2. der Umstand noch nicht geheilt ist (§ 104), daß entweder die inländische Gerichtsbarkeit fehlt oder das Gericht nach den Bestimmungen des gegenwärtigen Gesetzes selbst durch ausdrückliche Vereinbarung der Parteien für die betreffende Rechtssache nicht sachlich oder örtlich zuständig gemacht werden kann.
 (2) Dieser Ausspruch erfolgt mittels Beschluss.
 (3) Wenn über die Streitsache der Einzelrichter eines Gerichtshofes zu entscheiden hat (§ 7a), kann die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderer Gerichtshof sachlich zuständig ist. Ebenso kann in Streitsachen, die vor ein Bezirksgericht gehören, die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderes Bezirksgericht sachlich zuständig ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12020822","since":"1985-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 44","id":"NOR12039779","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§. 44.
-(1) Ist für eine zur nichtstreitigen Gerichtsbarkeit gehörige Rechtssache, ferner im Executionsverfahren, im Verfahren bei Erlassung einstweiliger Verfügungen, sowie im Concursverfahren ein anderes als das angerufene Gericht zuständig, so hat letzteres seine Unzuständigkeit in jeder Lage des Verfahrens von amtswegen oder auf Antrag durch Beschluß auszusprechen und, sofern ihm die Bestimmung des zuständigen Gerichtes nach den Verhältnissen des einzelnen Falles möglich ist, die Rechtssache an das zuständige Gericht zu überweisen.
+**§. 44.**
+(1) Ist für eine zur nichtstreitigen Gerichtsbarkeit gehörige Rechtssache, ferner im Exekutionsverfahren, im Verfahren bei Erlassung einstweiliger Verfügungen sowie im Konkursverfahren ein anderes als das angerufene Gericht sachlich oder örtlich zuständig, so hat letzteres seine Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen oder auf Antrag durch Beschluß auszusprechen und, sofern ihm die Bestimmung des zuständigen Gerichts nach den Verhältnissen des einzelnen Falles möglich ist, die Rechtssache an das örtlich oder sachlich zuständige Gericht zu überweisen.
 (2) Von diesem ohne vorhergehende mündliche Verhandlung zu fassenden Überweisungsbeschluß sind die Parteien durch das Gericht zu verständigen, an das die Sache überwiesen worden ist.
 (3) Das Gericht, welches seine Unzuständigkeit ausgesprochen hat, ohne einen Überweisungsbeschluß zu fassen, kann bis zum Eintritt der Rechtskraft jenes Ausspruches alle zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthigen Verfügungen treffen.
 
@@ -397,16 +408,17 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12020827","since":"1993-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 49","id":"NOR12039780","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Zweiter Theil.
 Von der Gerichtsbarkeit in Streitsachen.
 **Erster Abschnitt.**
 Bezirksgerichte.
 §. 49.
-(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 100 000 S nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
+(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 130 000 S nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
 (2) Ohne Rücksicht auf den Wert des Streitgegenstandes gehören vor die Bezirksgerichte:
-- 1. Streitigkeiten über die Vaterschaft zu einem unehelichen Kind und über die dessen Vater der Mutter und dem Kind gegenüber gesetzlich obliegenden Pflichten;
+- 1. Streitigkeiten über die Vaterschaft zu einem unehelichen Kind;
+- 1a. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber diesem und der Mutter des Kindes gesetzlich obliegenden Pflichten;
 - 2. sonstige Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt;
 - 2a. Streitigkeiten über die eheliche Abstammung;
 - 2b. Streitigkeiten über die Scheidung, die Aufhebung oder die Nichtigerklärung einer Ehe oder über das Bestehen oder Nichtbestehen einer Ehe zwischen den Parteien;
@@ -429,10 +441,10 @@ Bezirksgerichte.
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12038555","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 51","id":"NOR12039781","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Handelsgerichte.**
-§ 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 100 000 S übersteigt:
+§ 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 130 000 S übersteigt:
 - 1. Streitigkeiten aus Handelsgeschäften, wenn die Klage gegen einen Kaufmann, eine Handelsgesellschaft oder eine registrierte Genossenschaft gerichtet ist und das Geschäft auf seiten des Beklagten ein Handelsgeschäft ist;
 - 2. Streitigkeiten, die aus den Berufsgeschäften von Handelsmaklern (Sensalen), Wägern, Messern und anderen Personen, die zur Vornahme und Bestätigung solcher Geschäfte im Handelsverkehr bestellt sind, entstehen, wenn diese Streitigkeiten zwischen ihnen und ihren Auftraggebern geführt werden;
 - 3. Streitigkeiten aus den Rechtsverhältnissen der Kaufleute mit ihren Prokuristen, Handlungsbevollmächtigten und Handlungsgehilfen, ferner aus den Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich im Gewerbe des Arbeitgebers verantwortlich gemacht haben, und aus den Rechtsverhältnissen zwischen Dritten und solchen Personen, die wegen mangelnder Prokura oder Handlungsvollmacht haften, soweit nicht das Gewerbegericht zuständig ist;
@@ -450,10 +462,10 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (3) Wo ein selbständiges Handelsgericht nicht besteht, wird die Gerichtsbarkeit in allen vorgenannten Rechtsstreitigkeiten durch die Handelssenate der Landesgerichte ausgeübt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12020831","since":"1993-07-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 52","id":"NOR12039782","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 52.
-(1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 100 000 S nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
+(1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 130 000 S nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
 (2) Im gleichen Umfange sind die etwa an anderen Orten bestehenden besonderen Bezirksgerichte für Handelssachen zur Ausübung der Gerichtsbarkeit in Streitsachen zuständig.
 
 ## § 54
@@ -476,11 +488,11 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (5) Die Abs. 1 bis 4 sind auch für die Besetzung des Gerichts (§ 7a), die Zulässigkeit von Rechtsmitteln und die Berufungsgründe (§ 501 ZPO) maßgebend.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12020835","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 56","id":"NOR12039783","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §. 56.
 (1) Erbietet sich der Kläger an Stelle der angesprochenen Sache eine bestimmte Geldsumme anzunehmen oder stellt er ein alternatives Begehren auf Zuerkennung einer Geldsumme, so ist die in der Klage angegebene Geldsumme für die Beurtheilung der Zuständigkeit und für die Besetzung des Gerichtes (§ 7a) maßgebend.
-(2) In allen anderen Fällen hat der Kläger den Wert eines nicht in einem Geldbetrag bestehenden vermögensrechtlichen Streitgegenstandes in der Klage anzugeben. Dies gilt insbesondere auch in Ansehung von Feststellungsklagen. Unterläßt der Kläger eine Bewertung in einer Klage, so gilt der Betrag von 30 000 S als Streitwert.
+(2) In allen anderen Fällen hat der Kläger den Wert eines nicht in einem Geldbetrag bestehenden vermögensrechtlichen Streitgegenstandes in der Klage anzugeben. Dies gilt insbesondere auch in Ansehung von Feststellungsklagen. Unterläßt der Kläger eine Bewertung in einer Klage, so gilt der Betrag von 52 000 S als Streitwert.
 (3) Bei der Bewertung des Streitgegenstandes sind die dem Kläger etwa obliegenden Gegenleistungen nicht in Abzug zu bringen.
 
 ## § 57
@@ -704,13 +716,6 @@ Streitigkeiten wegen Störung des Besitzes (§. 49, Z 4 (Anm.: richtig: § 49 Ab
 (1) Ist eine Sache in den Sprengeln mehrerer Gerichte gelegen, so hat in allen Fällen, in welchen die Lage der Sache für die Bestimmung des Gerichtsstandes maßgebend ist, der Kläger die Wahl, bei welchem dieser Gerichte er die Klage anbringen wolle. Gleiches gilt, wenn es mit Rücksicht auf die Grenzen verschiedener Gerichtsbezirke zweifelhaft ist, welches von mehreren Gerichten als das nach dem Orte der gelegenen Sache zuständige anzusehen ist.
 (2) Wenn in einer Klage mehrere Ansprüche verbunden werden, welche nach den vorstehenden Bestimmungen mit Rücksicht auf die Lage der Sache, auf welche sie sich beziehen, vor verschiedene Gerichte gehören würden, so kann diese Klage nach Wahl des Klägers bei jedem dieser Gerichte erhoben werden.
 
-## § 85
-<!-- {"label":"§ 85","id":"NOR12020870","since":"1898-01-01"} -->
-
-Exterritoriale Personen.
-§. 85.
-Die Vorschriften über den ausschließlichen Gerichtsstand der gelegenen unbeweglichen Sache (§. 81), sowie über die in §§. 82 und 83 bezeichneten Gerichtsstände finden auch auf exterritoriale Personen und auf diejenigen Personen Anwendung, welche ihren Gerichtsstand vor dem Obersthofmarschallamte haben.
-
 ## § 86a
 <!-- {"label":"§ 86a","id":"NOR12020872","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
 
@@ -855,13 +860,18 @@ Unter mehreren zuständigen Gerichten hat der Kläger die Wahl; dieselbe ist mit
 (2) Bestehen am Sitz einer zur Vertretung eines Minderjährigen berufenen Bezirksverwaltungsbehörde oder einer zur Anstalts- oder Vereinsvormundschaft berufenen Stelle mehrere Bezirksgerichte, so ist für Klagen, die von der betreffenden Stelle in Vertretung des Minderjährigen bei einem Bezirksgericht erhoben werden, auch das Bezirksgericht zuständig, in dessen Sprengel die die Vertretung besorgende Stelle ihren Sitz hat.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12020893","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 104","id":"NOR12039784","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Vereinbarung über die Zuständigkeit der Gerichte.
-§. 104.
-(1) Die Parteien können sich einem oder mehreren Gerichten erster Instanz namentlich angeführter Orte durch ausdrückliche Vereinbarung unterwerfen. Die Vereinbarung muß urkundlich nachgewiesen werden.
+**Vereinbarung über die Zuständigkeit der Gerichte.**
+**§. 104.**
+(1) Die Parteien können sich durch ausdrückliche Vereinbarung unterwerfen:
+- 1. der inländischen Gerichtsbarkeit;
+- 2. einem oder mehreren Gerichten erster Instanz namentlich angeführter Orte.
+Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzung muß nicht erfüllt sein.
 (2) Die Vereinbarung hat nur dann rechtliche Wirkung, wenn sie sich auf einen bestimmten Rechtsstreit oder auf die aus einem bestimmten Rechtsverhältnisse entspringenden Rechtsstreitigkeiten bezieht. Jedoch können Angelegenheiten, welche dem Wirkungskreise der ordentlichen Gerichte überhaupt entzogen sind, durch solche Vereinbarungen nicht vor diese Gerichte, Rechtssachen, welche vor ein Bezirksgericht gehören, nicht vor einen Gerichtshof erster Instanz und ausschließlich den Gerichtshöfen erster Instanz zugewiesene Streitigkeiten nicht vor ein Bezirksgericht gebracht werden.
-(3) Ein an sich sachlich oder örtlich unzuständiges Gericht wird auch dadurch zuständig, daß der Beklagte zur Sache vorbringt (§ 74 ZPO) oder mündlich verhandelt, ohne die Einrede der Unzuständigkeit zu erheben, sofern er dabei durch einen Rechtsanwalt oder einen Notar vertreten ist oder sofern er vorher durch den Richter über die Möglichkeit der Einrede der Unzuständigkeit und deren Wirkung belehrt und diese Belehrung im Verhandlungsprotokoll beurkundet worden ist.
+(3) Ein an sich auf Grund des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit unzuständiges Gericht wird auch dadurch zuständig, daß der Beklagte zur Sache vorbringt (§ 74 ZPO) oder mündlich verhandelt, ohne die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit zu erheben, sofern er dabei durch einen Rechtsanwalt oder einen Notar vertreten ist oder sofern er vorher durch den Richter über die Möglichkeit einer derartigen Einrede und deren Wirkung belehrt und diese Belehrung im Verhandlungsprotokoll beurkundet worden ist.
+(4) In Rechtssachen nach den §§ 81, 83, 83b und 92b kann die inländische Gerichtsbarkeit nach den Abs. 1 oder 3 nicht begründet werden.
+(5) Die Abs. 1 bis 4 sind insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 104a
 <!-- {"label":"§ 104a","id":"NOR12020894","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -1087,3 +1097,18 @@ Fortpflanzungsmedizingesetz
 - 13. Art. II Z 19, 20 und 46 sowie die durch diese Verschiebung der sachlichen Zuständigkeit bedingten Änderungen auf Eheverfahren, die nach dem 31. Dezember 1986 gerichtsanhängig werden; über Eheverfahren einschließlich der damit verbundenen vermögensrechtlichen Streitigkeiten aus dem Eheverhältnis, die vor diesem Zeitpunkt gerichtsanhängig werden, entscheidet ohne Rücksicht auf deren Wert der Einzelrichter des Gerichtshofs nach den hiefür geltenden Vorschriften.
 (2) Art. II Z 51 bis 53 und 54 lit. b sowie Art. IV Z 32 bis 35 sind nach dem 30. April 1983 auch auf Verfahren anzuwenden, die vorher anhängig geworden sind. Verfügungen, mit denen vor dem 1. Mai 1983 Sachen zu Ferialsachen erklärt worden sind, verlieren mit dem 1. Mai 1983 ihre Wirksamkeit.
 (Anm.: Abs. 3 bis Abs. 6 ÜR zu den sonstigen Novellen zu BGBl. Nr. 135/1983.)
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160346","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmunge**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 7a, 27a, 28, 29, 32, 42, 43, 44, 49, 51, 52, 56, 85 und 104 JN, RGBl. Nr. 111/1895)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis Z 7 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis Z 13 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI
+Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 15 bis Z 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
