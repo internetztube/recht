@@ -888,7 +888,7 @@ l 2b 1 I 5.988
 l 3 I 5.688
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12100321","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+<!-- {"label":"§ 44a","id":"NOR12101787","since":"1984-09-01","amended_by":"BGBl. Nr. 268/1985"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -909,14 +909,25 @@ In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1
 - 4. der Entlohnungsgruppe l 2b 2, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Lehrgängen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 237,10S jährlich.
 (5) Vertragslehrern (Kindergärtnerinnen) der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3, 4 oder 5 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, sowie Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden, gebührt für jede Jahreswochenstunde eine Dienstzulage von 188,60S jährlich; sie erhöht sich bei den an Polytechnischen Lehrgängen verwendeten Vertragslehrern um 156,30S. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 56,60S und die für die Verwendung an Polytechnischen Lehrgängen vorgesehene Erhöhung der Dienstzulage 46,90S beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
 (6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 320,60S jährlich.
-(7) Vertragslehrern des Entlohnungsschemas II L, die an Polytechnischen Lehrgängen Deutsch beziehungsweise Mathematik unterrichten, gebührt für die Dauer der Verwendung für jede Jahreswochenstunde eine Dienstzulage in Höhe von
-- 1. 204,80S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
-- 2. 255,80S, wenn sie in zwei oder mehr Schülergruppen oder Klassen leistungsdifferenzierten Unterricht erteilen.
-(8) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht §10 Abs.9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
-in der Entlohnungsgruppe l 1 ................... 30 814S,
+(7) Vertragslehrern des Entlohnungsschemas II L, die an Polytechnischen Lehrgängen Deutsch beziehungsweise Mathematik unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
+- 1. 5 148S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
+- 2. 6 432S, wenn sie in zwei oder mehr Schülergruppen oder Klassen leistungsdifferenzierten Unterricht erteilen.
+(7a) Vertragslehrern des Entlohnungsschemas II L, die an Berufsschulen in den leistungsdifferenzierten Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
+- 1. 5 148S, wenn sie in einer oder zwei,
+- 2. 6 432S, wenn sie in drei oder vier,
+- 3. 7 104S, wenn sie in fünf oder mehr
+Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
+(8) Vertragslehrern (Vertragserziehern) des
+Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel
+ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder
+Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet
+werden, gebührt - sofern nicht §10 Abs.9 BLVG anzuwenden ist
+- für die Dauer der Verwendung eine Erzieherzulage. Die
+Erzieherzulage beträgt jährlich
+in der Entlohnungsgruppe l 1 ................ 30 814S,
 in den Entlohnungsgruppen l 2a .............. 27 219S,
 in den Entlohnungsgruppen l 2b .............. 22 627S,
-in der Entlohnungsgruppe l 3 ................... 16 997S.
+in der Entlohnungsgruppe l 3 ................ 16 997S.
 §60a Abs.3, 4, 8 und 9 des Gehaltsgesetzes1956 ist sinngemäß anzuwenden.
 (9) Vertragslehrern des Entlohnungsschemas II L, die zwar nicht in dem im Abs.8 angeführten Ausmaß, aber mindestens im Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht §10 Abs.9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage im halben Ausmaß der im Abs.8 angeführten Ansätze. §60a Abs.6 bis 9 des Gehaltsgesetzes1956 ist sinngemäß anzuwenden.
 (10) Vertragslehrern des Entlohnungsschemas II L, die mit weniger als dem Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher verwendet werden, gebührt keine Erzieherzulage.
@@ -1067,12 +1078,17 @@ Artikel V
 - 2. für die Zeit vom 1. Mai 1984 bis zum 31. Dezember 1984 die für die Entlohnungsgruppe l 2b 1 vorgesehene Jahresentlohnung, vermindert um 30 vH des Unterschiedsbetrages zwischen der für die Entlohnungsgruppe l 2b 1 vorgesehenen Jahresentlohnung und der Jahresentlohnung, die für die Entlohnungsgruppe l 3 vorgesehen ist.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161348","since":"1984-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161409","since":"1984-09-01"} -->
 
 Artikel VI
-(1) (Anm.: Insbesondere zur Bundesbahn-Besoldungsordnung 1963, BGBl. Nr. 170, und zur Bundesforste-Dienstordnung, BGBl. Nr. 201/1969)
-(2) (Anm.: Zum Vertragsbedienstetengesetz 1948, BGBl. Nr. 86)
-Auf Bundesbedienstete, die nicht Beamte sind und auch nicht unter Abs. 1 fallen, ... sind die §§ 17 bis 19 BDG 1979 und § 13 Abs. 5 bis 9 des Gehaltsgesetzes 1956 sinngemäß mit der Maßgabe anzuwenden, daß der Bemessung der Dienstbezüge nach § 13 Abs. 6 des Gehaltsgesetzes 1956 das Ausmaß der Ruhebezüge zugrunde zu legen ist, das sich für sie bei Anwendung des Pensionsgesetzes, BGBl. Nr. 340/1965, und des Nebengebührenzulagengesetzes ergäbe. Bei der Anwendung aller sozialversicherungsrechtlichen Vorschriften ist von jener Bezugshöhe auszugehen, die sich ohne die Anwendung des § 13 Abs. 5 und 6 des Gehaltsgesetzes 1956 ... ergeben hätte.
+(1) (Anm.: Betrifft das GG; wird hier nur wegen des Verweises im Abs. 4 gebracht.) In der Zeit vom 1. 1. September 1984 bis zum 31. Dezember 1984 ist § 59 Abs. 14a Z 2 lit. a und Z 3 lit. a des Gehaltsgesetzes 1956,
+2. 1. Jänner 1985 bis zum 31. August 1985 ist § 59 b Abs. 2 Z 2
+lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator zwar nicht die Unterrichtstätigkeit der Lehrer für die dort vorgesehenen fünf Schülergruppen, sondern lediglich für drei Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 60 vH der dort vorgesehenen Dienstzulage.
+(2) (Anm.: Betrifft das GG; wird hier nur wegen des Verweises im Abs. 4 gebracht.) In der Zeit vom 1. 1. September 1984 bis zum 31. Dezember 1984 ist § 59 Abs. 14a Z 2 lit. a und Z 3 lit. a des Gehaltsgesetzes 1956,
+2. 1. Jänner 1985 bis zum 31. August 1986 ist § 59 b Abs. 2 Z 2
+lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator zwar nicht die Unterrichtstätigkeit der Lehrer für die dort vorgesehenen fünf Schülergruppen, sondern lediglich für vier Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 80 vH der dort vorgesehenen Dienstzulage.
+(3) (Anm.: Betrifft das GG; wird hier nur wegen des Verweises im Abs. 4 gebracht.) Ergeben sich bei der Anwendung der Abs. 1 oder 2 Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(4) (Anm.: Zu § 41 Abs. 2 VBG 1948) Die Abs. 1 bis 3 sind auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161344","since":"1983-09-01"} -->
