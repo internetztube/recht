@@ -629,3 +629,9 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 <!-- {"label":"§ 72","id":"NOR12011257","since":"1985-01-05"} -->
 
 § 72. Mit der Vollziehung dieses Bundesgesetzes ist, soweit die §§ 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160019","since":"1986-01-01"} -->
+
+**Artikel II**
+Personen, deren Ernennung zum Mitglied des Verwaltungsgerichtshofes vor dem 1. April 1986 liegt, erfüllen durch die Rechtsanwaltsprüfung das Erfordernis der Befähigung zum Richteramt.
