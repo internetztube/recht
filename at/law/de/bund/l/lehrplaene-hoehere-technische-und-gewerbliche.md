@@ -13,33 +13,45 @@ language_status: "official"
 # Lehrpläne - Höhere technische und gewerbliche Lehranstalten
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12103781","since":"1988-08-10","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12104297","since":"1989-12-08","amended_by":"BGBl. Nr. 571/1989"} -->
 
-§ 1. Für die nachstehend genannten Höheren technischen und gewerblichen Lehranstalten werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
-- 1. Höhere Lehranstalt für Chemie - Ausbildungszweig: Technische Chemie (Anlagen 1 und 1.2.1)
-- 2. Höhere Lehranstalt für Chemie - Ausbildungszweig: Biochemie, Biotechnologie und Gentechnik (Anlagen 1 und 1.2.3)
-- 3. Höhere Lehranstalt für Chemie - Ausbildungszweig: Leder- und Naturstofftechnologie (Anlagen 1 und 1.2.4)
-- 4. Höhere Lehranstalt für Elektrotechnik - Ausbildungszweig:
+§ 1. Für die nachstehend genannten Höheren technischen und gewerblichen Lehranstalten werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne erlassen:
+- 1. Höhere Lehranstalt für Bautechnik - Ausbildungszweig: Hochbau (Anlagen 1 und 1.1.1)
+- 2. Höhere Lehranstalt für Bautechnik - Ausbildungszweig: Tiefbau (Anlagen 1 und 1.1.2)
+- 3. Höhere Lehranstalt für Möbelbau und Innenausbau (Anlagen 1 und 1.1.4)
+- 4. Höhere Lehranstalt für Chemie - Ausbildungszweig: Technische Chemie (Anlagen 1 und 1.2.1)
+- 5. Höhere Lehranstalt für Chemie - Ausbildungszweig: Biochemie, Biotechnologie und Gentechnik (Anlagen 1 und 1.2.3)
+- 6. Höhere Lehranstalt für Chemie - Ausbildungszweig: Leder- und Naturstofftechnologie (Anlagen 1 und 1.2.4)
+- 7. Höhere Lehranstalt für Elektrotechnik - Ausbildungszweig:
 Energietechnik und Leistungselektronik (Anlagen 1 und 1.3.1)
-- 5. Höhere Lehranstalt für Elektrotechnik - Ausbildungszweig:
+- 8. Höhere Lehranstalt für Elektrotechnik - Ausbildungszweig:
 Steuerungs- und Regelungstechnik (Anlagen 1 und 1.3.1.1)
-- 6. Höhere Lehranstalt für Elektronik - Ausbildungszweig:
+- 9. Höhere Lehranstalt für Elektronik - Ausbildungszweig:
 Nachrichtentechnik (Anlagen 1 und 1.3.2)
-- 7. Höhere Lehranstalt für Elektronik - Ausbildungszweig:
-Informatik (Anlagen 1 und 1.3.2.1)
-- 8. Höhere Lehranstalt für Elektronik - Ausbildungszweig:
+- 10. Höhere Lehranstalt für Elektronik - Ausbildungszweig: Informatik (Anlagen 1 und 1.3.2.1)
+- 11. Höhere Lehranstalt für Elektronik - Ausbildungszweig:
 Biomedizinische Technik (Anlagen 1 und 1.3.2.2)
-- 9. Höhere Lehranstalt für Berufstätige für Elektrotechnik (Anlagen 2 und 2.3.1)
-- 10. Höhere Lehranstalt für Berufstätige für Elektronik (Anlagen 2 und 2.3.2)
-- 11. Höhere Lehranstalt - Kolleg Elektrotechnik (Anlagen 3 und 3.3.1)
-- 12. Höhere Lehranstalt - Kolleg Elektronik (Anlagen 3 und 3.3.2)
-- 13. Höhere Lehranstalt - Kolleg Mode und Bekleidungstechnik (Anlagen 3 und 3.7)
-- 14. Höhere Lehranstalt für Berufstätige - Kolleg Elektrotechnik (Anlagen 4 und 4.3.1)
-- 15. Höhere Lehranstalt für Berufstätige - Kolleg Elektronik (Anlagen 4 und 4.3.2)
-- 16. Höhere Lehranstalt - Aufbaulehrgang Elektronik (Anlagen 7 und 7.3.2)
-- 17. Höhere Lehranstalt für Fremdenverkehrsberufe - Aufbaulehrgang (Anlage 7.7)
-- 18. Höhere Lehranstalt für Mode und Bekleidungstechnik - Aufbaulehrgang (Anlage 7.8)
-- 19. Höhere Lehranstalt für Berufstätige - Aufbaulehrgang Elektronik (Anlagen 8 und 8.3.2).
+- 12. Höhere Lehranstalt für Maschinenbau - Ausbildungszweig:
+Automatisierungstechnik (Anlagen 1 und 1.4.9)
+- 13. Höhere Lehranstalt für Maschinenbau - Ausbildungszweig:
+Fertigungstechnik (Anlagen 1 und 1.4.10)
+- 14. Höhere Lehranstalt für Textiltechnik - Ausbildungszweig: Weberei und Spinnerei (Anlagen 1 und 1.5.1)
+- 15. Höhere Lehranstalt für Textiltechnik - Ausbildungszweig:
+Wirkerei und Strickerei (Anlagen 1 und 1.5.2)
+- 16. Höhere Lehranstalt für Textilchemie (Anlagen 1 und 1.5.3)
+- 17. Höhere Lehranstalt für Textil-Design (Anlagen 1 und 1.5.4)
+- 18. Höhere Lehranstalt für Berufstätige für Elektrotechnik (Anlagen 2 und 2.3.1)
+- 19. Höhere Lehranstalt für Berufstätige für Elektronik (Anlagen 2 und 2.3.2)
+- 20. Höhere Lehranstalt - Kolleg Technische Chemie (Anlagen 3 und 3.2.1)
+- 21. Höhere Lehranstalt - Kolleg Elektrotechnik (Anlagen 3 und 3.3.1)
+- 22. Höhere Lehranstalt - Kolleg Elektronik (Anlagen 3 und 3.3.2)
+- 23. Höhere Lehranstalt - Kolleg Mode und Bekleidungstechnik (Anlagen 3 und 3.7)
+- 24. Höhere Lehranstalt für Berufstätige - Kolleg Elektrotechnik (Anlagen 4 und 4.3.1)
+- 25. Höhere Lehranstalt für Berufstätige - Kolleg Elektronik (Anlagen 4 und 4.3.2)
+- 26. Höhere Lehranstalt - Aufbaulehrgang Elektronik (Anlagen 7 und 7.3.2)
+- 27. Höhere Lehranstalt für Fremdenverkehrsberufe - Aufbaulehrgang (Anlage 7.7)
+- 28. Höhere Lehranstalt für Mode und Bekleidungstechnik - Aufbaulehrgang (Anlage 7.8)
+- 29. Höhere Lehranstalt für Berufstätige - Aufbaulehrgang Elektronik (Anlagen 8 und 8.3.2).
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12102653","since":"1986-09-01"} -->
@@ -47,10 +59,21 @@ Biomedizinische Technik (Anlagen 1 und 1.3.2.2)
 § 2. Die Landesschulräte werden ferner ermächtigt, zusätzliche Lehrplanbestimmungen für die unverbindlichen Übungen „Chorgesang'' und „Orchesterübungen'' zu erlassen sowie für die unverbindliche Übung „Leibesübungen'' das genaue Stundenausmaß für die einzelnen Jahrgänge festzulegen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12102654","since":"1986-09-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161971","since":"1989-12-08"} -->
 
 Artikel II
-Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 224/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 551/1984, werden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht in den Anlagen 1 bis 6 dieses Bundesgesetzes erfaßt sind, im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen in die in der Rubrik „Lehrverpflichtungsgruppe'' der Stundentafel angeführten Lehrverpflichtungsgruppe eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des genannten Bundesgesetzes erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
+(Anm.: Zu den Anlagen 1, 1.1.1, 1.1.2, 1.1.4, 1.4.9, 1.4.10,
+1.5.1, 1.5.2, 1.5.3, 1.5.4, 3.2.1, 7.7 und 7.8, BGBl. Nr. 412/1986)
+(1) Diese Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) tritt wie folgt in Kraft:
+- 1. für den I. Jahrgang und das 1. Semester mit 1. September 1989,
+- 2. für das 2. Semester mit Beginn des zweiten Semesters des Schuljahres 1989/90,
+- 3. für den II. Jahrgang und das 3. Semester mit 1. September 1990,
+- 4. für das 4. Semester mit Beginn des zweiten Semesters des Schuljahres 1990/91,
+- 5. für den III. Jahrgang mit 1. September 1991,
+- 6. für den IV. Jahrgang mit 1. September 1992 und 7. für den V. Jahrgang mit 1. September 1993.
+(2) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984 enthaltenen Lehrpläne der Höheren
+Lehranstalt für Bautechnik - Hochbau (Anlage 1.1.1), der Höheren
+Lehranstalt für Bautechnik - Tiefbau (Anlage 1.1.2), der Höheren Lehranstalt für Möbelbau und Innenausbau (Anlage 1.1.4), der Höheren Lehranstalten für Textiltechnik - Weberei und Spinnerei (Anlage 1.5.1), - Wirkerei und Strickerei (Anlage 1.5.2) und Textilchemie (Anlage 1.5.3) sowie des Kollegs für technische Chemie (Anlage 3.2.1) außer Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161970","since":"1988-08-10"} -->
