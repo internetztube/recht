@@ -222,11 +222,11 @@ Aufsicht
 (5) Der Konzessionär hat den öffentlichen Notar nach § 16 Abs. 8 und 9 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12050483","since":"1990-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12054943","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Sportförderung
-§ 20. (1) Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der Fassung des Art. II des Bundesgesetzes BGBl. Nr. 292/1986 jährlich einen Grundbetrag in Höhe von 311 Millionen Schilling zur Verfügung.
-(2) Der Grundbetrag verändert sich jährlich in jenem Maße, in dem sich die für den Monat der Aufnahme des Totobetriebes durch den Konzessionär vom Österreichischen Statistischen Zentralamt verlautbarte Indexzahl der Verbraucherpreise zu jener des betreffenden Monats der Folgejahre verändert.
+§ 20. (1) Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der Fassung des Art. II des Bundesgesetzes BGBl. Nr. 292/1986 jährlich einen Grundbetrag in Höhe von 400 Millionen Schilling zur Verfügung.
+(2) Ab dem 1. Jänner 1998 verändert sich der Grundbetrag jährlich in jenem Maße, in dem sich die vom Österreichischen Statistischen Zentralamt im Jänner 1997 verlautbarte Indexzahl der Verbraucherpreise zu jenen des Monats Jänner in den Folgejahren verändert.
 (3) Die Mittel nach Abs. 1 und 2 erhöhen sich um jenen Betrag, um den der dem Toto nach dem Verhältnis der Wetteinsätze des Totos zu den gesamten Wetteinsätzen der vom Konzessionär nach den §§ 6 bis 8 durchgeführten Ausspielungen zuzurechnende Anteil am jährlichen Abgabenertrag des Bundes die Mittel nach Abs. 1 und 2 übersteigt.
 
 ## § 21
