@@ -13,7 +13,7 @@ language_status: "official"
 # Hebammengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12137374","since":"1994-04-29"} -->
+<!-- {"label":"§ 1","id":"NOR40066120","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 1. Abschnitt
 Berufsbezeichnung
@@ -185,12 +185,15 @@ Qualifikationsnachweis - EWR
 (6) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat auf Antrag binnen drei Monaten nach Einreichung der vollständigen Unterlagen eine Bestätigung darüber auszustellen, daß der Qualifikationsnachweis den Anforderungen der Abs. 1 bis 5 entspricht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12137386","since":"1994-04-29"} -->
+<!-- {"label":"§ 13","id":"NOR40031684","since":"2002-06-01","amended_by":"BGBl. I Nr. 92/2002"} -->
 
 Qualifikationsnachweise - außerhalb des EWR
-§ 13. Eine Urkunde über eine Ausbildung in einem ausländischen Staat, der nicht Vertragspartei des EWR-Abkommens ist, gilt als Qualifikationsnachweis, wenn
+§ 13. (1) Eine Urkunde über eine Ausbildung in einem ausländischen Staat, der nicht Vertragspartei des EWR-Abkommens ist, gilt als Qualifikationsnachweis, wenn
 - 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 14 (Nostrifikation) festgestellt oder die Urkunde nach dem Hebammengesetz 1963 oder nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925, gültig erklärt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
+(2) Abweichend von Abs. 1 gilt § 12 für
+- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Hebammenausbildung ausgestellt wurde, und
+- 2. Staatsangehörige einer Vertragspartei des EWR-Abkommens, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Hebammenausbildung ausgestellt wurde.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12137629","since":"1995-01-01"} -->
@@ -275,7 +278,7 @@ Freiberufliche Berufsausübung
 § 20. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12137394","since":"1994-04-29"} -->
+<!-- {"label":"§ 21","id":"NOR40066130","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Vorübergehende freiberufliche Berufsausübung - EWR
 § 21. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens, die über eine Berechtigung zur Ausübung des Hebammenberufes im Herkunftsstaat verfügen, können ihren Beruf in Österreich vorübergehend ausüben, wenn
