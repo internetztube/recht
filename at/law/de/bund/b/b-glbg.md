@@ -275,7 +275,7 @@ Gutachten der Gleichbehandlungskommission
 (8) Kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 51 aufzunehmen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40010306","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 24","id":"NOR40035431","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 § 24. (1) Die oder der Vorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat die Kommission nach Bedarf einzuberufen.
@@ -283,7 +283,7 @@ Gutachten der Gleichbehandlungskommission
 (3) Die Kommission ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (4) Die Kommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
 (5) (Verfassungsbestimmung) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-(6) Die Geschäftsordnung der Kommission ist durch Verordnung der Bundesregierung näher zu regeln.
+(6) Die Geschäftsordnung der Kommission ist durch Verordnung des Bundesministers für soziale Sicherheit und Generationen näher zu regeln.
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundesministerium für soziale Sicherheit und Generationen aufzukommen.
 
 ## § 25
@@ -358,11 +358,11 @@ Aufgaben der Arbeitsgruppen
 (3) Die Arbeitsgruppen können bei Bedarf der Leiterin oder dem Leiter der Zentralstelle bis Ende Jänner eines jeden Jahres einen schriftlichen Bericht über die Verwirklichung der Gleichbehandlung und Frauenförderung im Ressort im vorangegangenen Kalenderjahr vorlegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12106958","since":"1993-02-13"} -->
+<!-- {"label":"§ 30","id":"NOR40035432","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Geschäftsführung der Arbeitsgruppen
 § 30. (1) Auf die Geschäftsführung der Arbeitsgruppen ist § 24 Abs. 1 bis 4 anzuwenden.
-(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung der Bundesregierung näher zu regeln.
+(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung des Bundesministers für soziale Sicherheit und Generationen näher zu regeln.
 (3) Für die Sacherfordernisse der Arbeitsgruppen und für die Besorgung ihrer Kanzleigeschäfte hat die jeweils zuständige Zentralstelle aufzukommen.
 
 ## § 31
@@ -373,16 +373,15 @@ Tätigkeit der Arbeitsgruppen
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40010307","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 32","id":"NOR40035433","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 5. Abschnitt
 Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen
 Einrichtung und Mitgliedschaft
 § 32. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Interministerielle Arbeitsgruppe” genannt) einzurichten.
 (2) Der Interministeriellen Arbeitsgruppe gehören als Mitglieder an:
-- 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen,
-- 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten,
-- 3. eine Vertreterin oder ein Vertreter der Verwaltungsakademie des Bundes.
+- 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen sowie
+- 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten.
 (3) Die im Abs. 2 Z 2 und 3 genannten Mitglieder werden von den genannten Institutionen für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
 (4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister für soziale Sicherheit und Generationen zu führen.
 
