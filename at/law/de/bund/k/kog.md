@@ -187,15 +187,15 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 16. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40042848","since":"2003-08-20","amended_by":"BGBl. I Nr. 70/2003"} -->
+<!-- {"label":"§ 17","id":"NOR40048067","since":"2003-12-31","amended_by":"BGBl. I Nr. 136/2003"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
-(2) Die für die Aufnahme der Tätigkeit der KommAustria, des Bundeskommunikationssenats und der RTR-GmbH notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieses Bundesgesetzes getroffen werden. Die vorbereitenden Maßnahmen hat der Bundeskanzler zu treffen.
-(3) Der Bundeskanzler hat bis zur Bestellung des Leiters der KommAustria einen Bediensteten des Bundeskanzleramtes mit der Funktion des Leiters der Behörde provisorisch zu betrauen.
-(4) Bis zur Bestellung der Geschäftsführer gemäß § 5 Abs. 1 hat der Bundeskanzler einen Geschäftsführer für den Rundfunkbereich und der Bundesminister für Verkehr, Innovation und Technologie einen Geschäftsführer für den Telekommunikationsbereich provisorisch zu bestellen.
-(5) In Angelegenheiten der Telekom-Control-GmbH, die auf Grund der Verschmelzung auf die RTR-GmbH übergegangen sind und die sich auf Sachverhalte vor In-Kraft-Treten dieses Bundesgesetzes beziehen und von der Generalversammlung zu entscheiden sind, nimmt abweichend von § 5 Abs. 1 letzter Satz die Funktion der Generalversammlung der Bundesminister für Verkehr, Innovation und Technologie wahr.
-(6) Personen und Unternehmen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Konzession nach dem TKG innehaben, haben bis zum mit 31. Dezember 2003 Finanzierungsbeiträge nach § 10 KOG idF BGBl. I Nr. 32/2001 zu leisten.
+(2) § 5, §§ 9a bis 9h, § 17 und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft. Die für die Aufnahme der Tätigkeit der RTR-GmbH und des Fachbeirats notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden. Förderungen gemäß § 9b können auch für Projekte gewährt werden, die vor dem In-Kraft-Treten dieses Bundesgesetzes begonnen wurden.
+(3) Personen und Unternehmen, die zum Zeitpunkt des In-Kraft-Tretens des TKG 2003, BGBl. I Nr. 70/2003, eine Konzession nach dem TKG innehaben, haben bis zum 31. Dezember 2003 Finanzierungsbeiträge nach § 10 KOG idF BGBl. I Nr. 32/2001 zu leisten.
+(4) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 tritt mit 1. Jänner 2004 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Presseförderungsgesetzes 2004 und des Publizistikförderungsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 136/2003)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40017155","since":"2001-04-01"} -->
