@@ -1175,6 +1175,29 @@ Wirtschaftliche Informations-, Interventions- und Beratungsrechte
 (3) In Handelsbetrieben, Banken und Versicherungsunternehmen, in denen dauernd mindestens 30 Arbeitnehmer beschäftigt sind, in sonstigen Betrieben, in denen dauernd mindestens 70 Arbeitnehmer beschäftigt sind, sowie in Industrie- und Bergbaubetrieben hat der Betriebsinhaber dem Betriebsrat jährlich, spätestens einen Monat nach der Erstellung eine Abschrift des Jahresabschlusses und des Anhangs mit Ausnahme der Angaben des § 239 Abs. 1 Z 2 bis 4 HGB für das vergangene Geschäftsjahr zu übermitteln. Geschieht dies nicht innerhalb von sechs Monaten nach dem Ende des Geschäftsjahres, so ist dem Betriebsrat durch Vorlage eines Zwischenabschlusses oder anderer geeigneter Unterlagen vorläufig Aufschluß über die wirtschaftliche und finanzielle Lage des Betriebes zu geben. Dem Betriebsrat sind die erforderlichen Erläuterungen und Aufklärungen zu geben.
 (4) Ist im Konzern nach den §§ 244 ff des Handelsgesetzbuches vom 10. Mai 1897, RGBl. S 219, in der jeweils geltenden Fassung, ein Konzernabschluß zu erstellen, so ist der Konzernabschluß samt Konzernanhang einschließlich der erforderlichen Erläuterungen und Aufklärungen spätestens einen Monat nach der Erstellung dem Betriebsrat zu übermitteln.
 
+## § 109
+<!-- {"label":"§ 109","id":"NOR12097084","since":"1994-01-01","amended_by":"BGBl. Nr. 502/1993"} -->
+
+**Mitwirkung bei Betriebsänderungen**
+§109. (1) Der Betriebsinhaber ist verpflichtet, den Betriebsrat von geplanten Betriebsänderungen ehestmöglich, jedenfalls aber so rechtzeitig vor der Betriebsänderung in Kenntnis zu setzen, daß eine Beratung über deren Gestaltung noch durchgeführt werden kann. Als Betriebsänderungen gelten insbesondere
+- 1. die Einschränkung oder Stillegung des ganzen Betriebes oder von Betriebsteilen;
+- 1a. die Auflösung von Arbeitsverhältnissen, die eine Meldepflicht nach §45a Abs.1 Z1 bis 3 Arbeitsmarktförderungsgesetz, BGBl. Nr.31/1969, in der jeweils geltenden Fassung, auslöst,
+- 2. die Verlegung des ganzen Betriebes oder von Betriebsteilen;
+- 3. der Zusammenschluß mit anderen Betrieben;
+- 4. Änderungen des Betriebszwecks, der Betriebsanlagen, der Arbeits- und Betriebsorganisation sowie der Filialorganisation;
+- 5. die Einführung neuer Arbeitsmethoden;
+- 6. die Einführung von Rationalisierungs- und Automatisierungsmaßnahmen von erheblicher Bedeutung;
+- 7. Änderungen der Rechtsform oder der Eigentumsverhältnisse an dem Betrieb.
+(1a) Im Falle einer geplanten Betriebsänderung nach Abs.1 Z1a hat die Information nach Abs.1 erster Satz jedenfalls zu umfassen
+- 1. die Gründe für die Maßnahme,
+- 2. die Zahl und die Verwendung der voraussichtlich betroffenen Arbeitnehmer, deren Qualifikation und Beschäftigungsdauer sowie die Kriterien für die Auswahl dieser Arbeitnehmer,
+- 3. die Zahl und die Verwendung der regelmäßig beschäftigten Arbeitnehmer,
+- 4. den Zeitraum, in dem die geplante Maßnahme verwirklicht werden soll,
+- 5. allfällige zur Vermeidung nachteiliger Folgen für die betroffenen Arbeitnehmer geplante Begleitmaßnahmen.
+Die Information nach Z1 bis 4 hat schriftlich zu erfolgen. Die Informations- und Beratungspflicht trifft den Betriebsinhaber auch dann, wenn die geplante Maßnahme von einem herrschenden Unternehmen veranlaßt wird. Unbeschadet des §92 Abs.2 kann der Betriebsrat der Beratung Sachverständige beiziehen.
+(2) Der Betriebsrat kann Vorschläge aus Verhinderung, Beseitigung oder Milderung von für die Arbeitnehmer nachteiligen Folgen von Maßnahmen gemäß Abs.1 erstatten; hiebei hat der Betriebsrat auch auf die wirtschaftlichen Notwendigkeiten des Betriebes Bedacht zu nehmen.
+(3) Bringt eine Betriebsänderung im Sinne des Abs.1 Z1 bis 6 wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich, so können in Betrieben, in denen dauernd mindestens 20 Arbeitnehmer beschäftigt sind, Maßnahmen zur Verhinderung, Beseitigung oder Milderung dieser Folgen durch Betriebsvereinbarung geregelt werden. Sind mit einer solchen Betriebsänderung Kündigungen von Arbeitnehmern verbunden, so soll die Betriebsvereinbarung auf die Interessen von älteren Arbeitnehmern besonders Bedacht nehmen. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle. Bei der Entscheidung der Schlichtungsstelle ist eine allfällige verspätete oder mangelhafte Information des Betriebsrates (Abs.1) bei der Festsetzung der Maßnahmen zugunsten der Arbeitnehmer in der Weise zu berücksichtigen, daß Nachteile, die die Arbeitnehmer durch die verspätete oder mangelhafte Information erleiden, zusätzlich abzugelten sind.
+
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12097085","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
 
