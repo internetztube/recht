@@ -114,7 +114,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020187","since":"2000-01-14","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40020186","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -282,7 +282,7 @@ entspricht. Während der Freistellung gebühren keine der im Abs. 12 zweiter Sat
 (15) Scheidet der Lehrer vor Ablauf der Rahmenzeit aus dem Dienststand oder aus der Besoldungsgruppe der Lehrer aus, so sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zum Ausscheiden tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist zunächst unter Anwendung des § 39 des Pensionsgesetzes 1965 durch Abzug von den Ruhebezügen des Lehrers hereinzubringen. Gegen eine solche Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden. Ist eine Hereinbringung durch Abzug von den Ruhebezügen nicht möglich, so ist die Ersatzpflicht durch Bescheid festzusetzen. Solche Bescheide sind nach dem VVG, BGBl. Nr. 53/1991, zu vollstrecken.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12110157","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 13a","id":"NOR40010656","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Ersatz zu Unrecht empfangener Leistungen
 § 13a. (1) Zu Unrecht empfangene Leistungen (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen worden sind, dem Bund zu ersetzen.
@@ -290,7 +290,7 @@ Ersatz zu Unrecht empfangener Leistungen
 hereinzubringen; hiebei können Raten festgesetzt werden. Bei der Festsetzung der Raten ist auf die wirtschaftlichen Verhältnisse des Ersatzpflichtigen Rücksicht zu nehmen. Ist die Hereinbringung durch Abzug nicht möglich, so ist der Ersatzpflichtige zum Ersatz zu verhalten. Leistet der Ersatzpflichtige nicht Ersatz, so sind die rückforderbaren Leistungen nach dem VVG, BGBl. Nr. 53/1991, hereinzubringen.
 (3) Die Verpflichtung zum Ersatz ist auf Verlangen mit Bescheid festzustellen.
 (4) Soweit die Ersatzforderung des Bundes durch Abzug hereinzubringen ist, geht sie den Forderungen anderer Personen vor.
-(5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
+(5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für öffentliche Leistung und Sport Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 (6) Übergenüsse, die ausschließlich auf Grund der Rückwirkung
 - 1. einer schriftlichen Erklärung des Beamten nach § 254 Abs. 1 oder 2 BDG 1979 oder nach § 262 Abs. 1 BDG 1979 oder nach § 269 Abs. 1 BDG 1979 oder
 - 2. des Widerrufs einer schriftlichen Erklärung des Beamten nach § 254 Abs. 15 BDG 1979 oder nach § 262 Abs. 11 BDG 1979 oder nach § 269 Abs. 12 BDG 1979
@@ -312,7 +312,7 @@ entstanden sind, sind dem Bund abweichend vom Abs. 1 in jedem Fall zu ersetzen.
 § 14. Wird ein Beamter des Ruhestandes wieder in den Dienststand aufgenommen und ist damit keine Beförderung verbunden, so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innegehabt hat. In diesem Fall ist dem Beamten in der Gehaltsstufe, die er anläßlich der Wiederaufnahme in den Dienststand erhält, die Zeit, die er vor seiner Versetzung in den Ruhestand in dieser Gehaltsstufe verbracht hat, soweit für die Vorrückung anzurechnen, als sie nach den damals geltenden Vorschriften für die Vorrückung wirksam gewesen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12115487","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 15","id":"NOR40010657","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Nebengebühren
 § 15. (1) Nebengebühren sind
@@ -331,22 +331,24 @@ Nebengebühren
 - 13. die Jubiläumszuwendung (§ 20c),
 - 14. die Vergütung nach § 23 des Volksgruppengesetzes, BGBl. Nr. 396/1976 (§ 20d).
 Anspruch auf eine Nebengebühr kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
-(2) Die unter Abs. 1 Z 1, 4 bis 6 und 8 bis 11 angeführten Nebengebühren sowie die im Abs. 1 Z 3 angeführte Sonn- und Feiertagsvergütung können pauschaliert werden, wenn die Dienstleistungen, die einen Anspruch auf eine solche Nebengebühr begründen, dauernd oder so regelmäßig erbracht werden, daß die Ermittlung monatlicher Durchschnittswerte möglich ist. Die Pauschalierung bedarf in den Fällen des Abs. 1 Z 1, 3 bis 6 und 10 der Zustimmung des Bundesministers für Finanzen. Die Festsetzung einheitlicher Pauschale für im wesentlichen gleichartige Dienste ist zulässig. Bei pauschalierten Überstundenvergütungen ist zu bestimmen, welcher Teil der Vergütung den Überstundenzuschlag darstellt.
-(2a) Bei der Aufnahme in das öffentlich-rechtliche Dienstverhältnis bedarf die Pauschalierung abweichend vom Abs. 2 nicht der Zustimmung des Bundesministers für Finanzen, wenn
+(2) Die unter Abs. 1 Z 1, 4 bis 6 und 8 bis 11 angeführten Nebengebühren sowie die im Abs. 1 Z 3 angeführte Sonn- und Feiertagsvergütung können pauschaliert werden, wenn die Dienstleistungen, die einen Anspruch auf eine solche Nebengebühr begründen, dauernd oder so regelmäßig erbracht werden, dass die Ermittlung monatlicher Durchschnittswerte möglich ist (Einzelpauschale). Die Pauschalierung bedarf in den Fällen des Abs. 1 Z 1, 3 bis 6 und 10 der Zustimmung des Bundesministers für öffentliche Leistung und Sport. Die Festsetzung einheitlicher Pauschale für im Wesentlichen gleichartige Dienste ist zulässig (Gruppenpauschale). Bei pauschalierten Nebengebühren für zeitliche Mehrleistungen ist zu bestimmen, welcher Teil der Vergütung den Überstundenzuschlag darstellt.
+(2a) Bei der Aufnahme in das öffentlich-rechtliche Dienstverhältnis bedarf die Pauschalierung abweichend vom Abs. 2 nicht der Zustimmung des Bundesministers für öffentliche Leistung und Sport, wenn
 - 1. der Beamte am Ende des unmittelbar vorangegangenen Dienstverhältnisses als Vertragsbediensteter des Bundes das betreffende Pauschale bereits gemäß § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 15 Abs. 2 bezogen hat und
 - 2. die Anspruchsvoraussetzungen für die Nebengebühr sowie Art und Ausmaß der Dienstleistungen nach wie vor unverändert gegeben sind.
 (3) Das Pauschale hat den ermittelten Durchschnittswerten unter Bedachtnahme auf Abs. 5 angemessen zu sein und ist
-- 1. bei Pauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Hundertsatz des Gehaltes zuzüglich einer allfälligen Dienstalterszulage, Dienstzulage, Funktionszulage, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulage, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Truppendienstzulage, Truppenverwendungszulage, Wachdienstzulage und Teuerungszulage,
-- 2. bei Pauschalierung von Nebengebühren gemäß Abs. 1 Z 2, 4 bis 6, 8 und 9 in einem Hundertsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung und
-- 3. bei den übrigen Nebengebühren in einem Schillingbetrag
+- 1. bei Einzelpauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Hundertsatz des Gehaltes zuzüglich einer allfälligen Dienstalterszulage, Dienstzulage, Funktionszulage, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulage, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Truppendienstzulage, Wachdienstzulage und Teuerungszulage,
+- 2. bei Gruppenpauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Hundertsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung,
+- 3. bei Pauschalierung von Nebengebühren gemäß Abs. 1 Z 2, 4 bis 6, 8 und 9 in einem Hundertsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung und
+- 4. bei den übrigen Nebengebühren in einem Schillingbetrag
 festzusetzen.
 (4) Pauschalierte Nebengebühren sind mit dem jeweiligen Monatsbezug im voraus auszuzahlen.
 (5) Der Anspruch auf pauschalierte Nebengebühren wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die pauschalierte Nebengebühr von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte den Dienst wieder antritt.
 (6) Die pauschalierte Nebengebühr ist neu zu bemessen, wenn sich der ihrer Bemessung zugrunde liegende Sachverhalt wesentlich geändert hat. Die Neubemessung wird im Falle der Erhöhung der pauschalierten Nebengebühr mit dem auf die Änderung folgenden Monatsersten, in allen anderen Fällen mit dem auf die Zustellung des Bescheides folgenden Monatsersten wirksam.
 (7) Tritt ein Beamter mit Anspruch auf eine durch Verordnung pauschalierte Nebengebühr unmittelbar
 - 1. nach Ablauf eines Karenzurlaubes oder
-- 2. im Anschluß an einen Präsenz- oder Zivildienst erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so gebührt ihm diese Nebengebühr für den betreffenden Kalendermonat in dem Ausmaß, das sich aus § 13 Abs. 4 ergibt.
-(8) Der Bundesminister für Finanzen hat, soweit ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
+- 2. im Anschluß an einen Präsenz- oder Zivildienst
+erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so gebührt ihm diese Nebengebühr für den betreffenden Kalendermonat in dem Ausmaß, das sich aus § 13 Abs. 4 ergibt.
+(8) Der Bundesminister für öffentliche Leistung und Sport hat, soweit ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40010659","since":"2000-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -379,12 +381,12 @@ eine Überstundenvergütung.
 (8) Die Abs. 1 bis 7 sind auf zusätzliche Dienstleistungen im Sinne des § 50c Abs. 3 BDG 1979, des § 23 Abs. 6 MSchG und des § 10 Abs. 9 EKUG mit der Maßgabe anzuwenden, daß der Überstundenzuschlag nur für Zeiten gebührt, mit denen der Beamte die volle Wochendienstzeit überschreitet. Werden in einem solchen Fall Dienstleistungen erbracht, die mit verschieden hohen Überstundenzuschlägen abzugelten wären, so sind jene als Überstunden im Sinne des ersten Satzes abzugelten, für die die höheren Überstundenzuschläge gebühren.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12114553","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 16a","id":"NOR40010660","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Pauschalvergütung für verlängerten Dienstplan
 § 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
 (2) Bei der Festsetzung der Pauschalvergütung ist auf das Ausmaß und die Intensität der Inanspruchnahme Bedacht zu nehmen. Eine einheitliche Festsetzung der Höhe der Pauschalvergütung für Beamte gleicher Verwendungsgruppen ist zulässig.
-(3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung des Bundesministers für Finanzen.
+(3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 (4) Auf die Pauschalvergütung ist § 15 Abs. 2 letzter Satz und Abs. 3 bis 6 anzuwenden.
 (5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Pauschalvergütung. In diesem Fall gilt § 15 Abs. 6 zweiter Satz nicht.
 
@@ -399,47 +401,47 @@ Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)
 (5) § 16 Abs. 6 bis 8 ist anzuwenden.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12113886","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 17a","id":"NOR40010661","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Journaldienstzulage
 § 17a. (1) Dem Beamten, der außerhalb der im Dienstplan vorgeschriebenen Dienststunden zu einem Journaldienst herangezogen wird, gebührt für die im Journaldienst enthaltene Bereitschaftszeit und Dienstleistung an Stelle der Vergütungen nach den §§ 16 und 17 eine Journaldienstzulage.
-(2) Die Höhe der Journaldienstzulage ist unter Bedachtnahme auf die Dauer des Dienstes und die durchschnittliche Inanspruchnahme während dieses Dienstes festzusetzen; ihre Bemessung bedarf der Zustimmung des Bundesministers für Finanzen.
+(2) Die Höhe der Journaldienstzulage ist unter Bedachtnahme auf die Dauer des Dienstes und die durchschnittliche Inanspruchnahme während dieses Dienstes festzusetzen; ihre Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR12113887","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 17b","id":"NOR40010662","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Bereitschaftsentschädigung
 § 17b. (1) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden auf Anordnung in einer Dienststelle oder an einem bestimmten anderen Ort aufzuhalten hat, um bei Bedarf auf der Stelle seine dienstliche Tätigkeit aufnehmen zu können, gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, bei deren Bemessung auf die Dauer der Bereitschaft Bedacht zu nehmen ist.
 (2) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden sowohl in seiner Wohnung erreichbar zu halten, als auch von sich aus bei Eintritt von ihm zu beobachtender Umstände seine dienstliche Tätigkeit aufzunehmen hat, gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, bei deren Bemessung auf die Dauer der Bereitschaft und die Häufigkeit allenfalls vorgeschriebener Beobachtungen Bedacht zu nehmen ist.
 (3) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden erreichbar zu halten hat (Rufbereitschaft), gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, deren Höhe nach der Dauer der Bereitschaft zu bemessen ist.
-(4) Die Bemessung der Bereitschaftsentschädigungen nach den Abs. 1 bis 3 bedarf der Zustimmung des Bundesministers für Finanzen.
+(4) Die Bemessung der Bereitschaftsentschädigungen nach den Abs. 1 bis 3 bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12113888","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40010663","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Mehrleistungszulagen
 § 18. (1) Dem Beamten, der eine in fachlicher Hinsicht zumindest gute Leistung erbringt, die - bezogen auf eine Zeiteinheit - in mengenmäßiger Hinsicht erheblich über der Normalleistung liegt, gebührt eine Mehrleistungszulage.
-(2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung des Bundesministers für Finanzen.
+(2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12107170","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 19","id":"NOR40010664","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Belohnung
-§ 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gezahlt werden. Mit Zustimmung des Bundesministers für Finanzen können Belohnungen auch aus sonstigen besonderen Anlässen gezahlt werden.
+§ 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gezahlt werden. Mit Zustimmung des Bundesministers für öffentliche Leistung und Sport können Belohnungen auch aus sonstigen besonderen Anlässen gezahlt werden.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12113873","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 19a","id":"NOR40010665","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Erschwerniszulage
 § 19a. (1) Dem Beamten, der seinen Dienst unter besonderen körperlichen Anstrengungen oder sonstigen besonders erschwerten Umständen verrichten muß, gebührt eine Erschwerniszulage.
-(2) Bei der Bemessung der Erschwerniszulage ist auf die Art und das Ausmaß der Erschwernis angemessen Rücksicht zu nehmen. Die Bemessung der Erschwerniszulage und ihre Pauschalierung bedürfen der Zustimmung des Bundesministers für Finanzen.
+(2) Bei der Bemessung der Erschwerniszulage ist auf die Art und das Ausmaß der Erschwernis angemessen Rücksicht zu nehmen. Die Bemessung der Erschwerniszulage und ihre Pauschalierung bedürfen der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR12113874","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 19b","id":"NOR40010666","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Gefahrenzulage
 § 19b. (1) Dem Beamten, der Dienste verrichtet, die mit besonderen Gefahren für Gesundheit und Leben verbunden sind, gebührt eine Gefahrenzulage.
-(2) Bei der Bemessung der Gefahrenzulage ist auf die Art und das Ausmaß der Gefahr angemessen Rücksicht zu nehmen. Die Bemessung der Gefahrenzulage und ihre Pauschalierung bedürfen der Zustimmung des Bundesministers für Finanzen.
+(2) Bei der Bemessung der Gefahrenzulage ist auf die Art und das Ausmaß der Gefahr angemessen Rücksicht zu nehmen. Die Bemessung der Gefahrenzulage und ihre Pauschalierung bedürfen der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12104570","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -449,11 +451,11 @@ Gefahrenzulage
 (2) Der Ersatz des Mehraufwandes, der einem Beamten durch eine auswärtige Dienstverrichtung oder eine Versetzung entsteht, wird, soweit es sich nicht um den Ersatz eines Schadens handelt, durch ein besonderes Bundesgesetz geregelt.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR12107173","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 20a","id":"NOR40010667","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Fehlgeldentschädigung
 § 20a. (1) Dem Beamten, der in erheblichem Ausmaß mit der Annahme oder Auszahlung von Bargeld, mit dem Verschleiß von Wertzeichen oder mit der Einlösung von Wertpapieren und Zinsscheinen beschäftigt ist, gebührt zum Ausgleich von Verlusten, die ihm durch entschuldbare Fehlleistungen im Verkehr mit Parteien und im inneren Amtsverkehr entstehen können, eine Fehlgeldentschädigung.
-(2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung der Fehlgeldentschädigung und ihre Pauschalierung bedürfen der Zustimmung des Bundesministers für Finanzen.
+(2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung der Fehlgeldentschädigung und ihre Pauschalierung bedürfen der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 20b
 <!-- {"label":"§ 20b","id":"NOR12110712","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -502,17 +504,17 @@ In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug im Zeitpunkt des A
 als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden des Beamten aus dem Dienstverhältnis fällig.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR12113875","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 20d","id":"NOR40010668","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vergütung nach § 23 des Volksgruppengesetzes
 § 20d. (1) Dem Beamten, der bei einer Behörde oder Dienststelle beschäftigt ist, die in der auf Grund des § 2 Abs. 1 Z 3 des Volksgruppengesetzes, BGBl. Nr. 396/1976, ergangenen Verordnung angeführt sind, der die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 des Volksgruppengesetzes beherrscht und diese Sprache in Vollziehung des Volksgruppengesetzes tatsächlich verwendet, gebührt auf Antrag eine monatliche Vergütung.
-(2) Die Vergütung gilt als Erschwerniszulage. Sie ist nach Art und Umfang der tatsächlichen Anwendung der Sprache gemäß Abs. 1 in Prozentsätzen der im § 59a Abs. 2 angeführten Dienstzulage zu bemessen. Die Bemessung bedarf der Zustimmung des Bundesministers für Finanzen.
+(2) Die Vergütung gilt als Erschwerniszulage. Sie ist nach Art und Umfang der tatsächlichen Anwendung der Sprache gemäß Abs. 1 in Prozentsätzen der im § 59a Abs. 2 angeführten Dienstzulage zu bemessen. Die Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 (3) Auf den Anspruch und das Ruhen der Vergütung ist § 15 Abs. 5 und 6 sinngemäß anzuwenden.
 (4) Sind - bezogen auf den Zeitraum eines Kalenderjahres - erhebliche Änderungen in den Bemessungsvoraussetzungen des Abs. 2 eingetreten, so ist die Vergütung mit Beginn des Folgejahres neu festzusetzen.
 (5) Die Abs. 1 bis 4 sind auf Beamte, die eine Dienstzulage gemäß § 59a Abs. 2 beziehen, und auf Beamte, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellter Dolmetscher oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12114555","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 21","id":"NOR40010670","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Besoldung der im Ausland verwendeten Beamten
 § 21. (1) Dem Beamten gebührt, solange er seinen Dienstort im Ausland hat und dort wohnen muß,
@@ -542,7 +544,7 @@ diese Änderung wird mit dem auf den Ablauf dieser Frist folgenden Tag bis zum l
 (9) Der Beamte hat seiner Dienstbehörde alle Tatsachen zu melden, die für die Änderung der Höhe der Auslandsverwendungszulage oder des Auslandsaufenthaltszuschusses von Bedeutung sind. Die Meldung ist zu erstatten:
 - 1. binnen einem Monat nach dem Eintritt der Tatsache oder
 - 2. wenn der Beamte nachweist, daß er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis.
-(10) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung des Bundesministers für Finanzen ausgezahlt werden:
+(10) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung des Bundesministers für öffentliche Leistung und Sport ausgezahlt werden:
 - 1. sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung,
 - 2. die Kaufkraftausgleichszulage und die Auslandsverwendungszulage bis zu drei Monate im voraus. Ein solcher Vorgriff ist längstens binnen einem Jahr durch Abzug von den gebührenden Bezügen hereinzubringen.
 (11) Dem Beamten gebührt auf Antrag ein Folgekostenzuschuß, wenn ihm nach der Verwendung im Ausland
@@ -551,7 +553,7 @@ diese Änderung wird mit dem auf den Ablauf dieser Frist folgenden Tag bis zum l
   - a) durch die Vorbereitung seiner Kinder auf die Eingliederung in das österreichische Schulsystem oder
   - b) wenn diese Eingliederung nicht zumutbar ist, durch die Fortsetzung der fremdsprachigen Schulausbildung seiner Kinder
 entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung liegt und die der Beamte nicht selbst zu vertreten hat.
-(12) Die Kaufkraftausgleichszulage, die Auslandsverwendungszulage, der Auslandsaufenthaltszuschuß und der Folgekostenzuschuß gelten als Aufwandsentschädigung und sind vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen zu bemessen.
+(12) Die Kaufkraftausgleichszulage, die Auslandsverwendungszulage, der Auslandsaufenthaltszuschuß und der Folgekostenzuschuß gelten als Aufwandsentschädigung und sind vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport zu bemessen.
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
@@ -584,24 +586,24 @@ keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 13 Abs. 12 und 13 ergibt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12113660","since":"1998-01-01","amended_by":"BGBl. I Nr. 23/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40010679","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vorschuß und Geldaushilfe
 § 23. (1) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Antrag ein Vorschuß bis zur Höhe des dreifachen Monatsbezuges gewährt werden. Ist das Dienstverhältnis noch provisorisch, so ist die Höhe des Vorschusses mit dem Betrag begrenzt, der dem Beamten im Falle des Ausscheidens aus dem Dienstverhältnis als Abfertigung gebühren würde (§ 27 Abs. 1). Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
 (2) Der Vorschuß ist durch Abzug von den gebührenden Bezügen längstens binnen vier Jahren hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Beamten billige Rücksicht zu nehmen. Der Beamte kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Beamte aus dem Dienststand aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Beamten zustehenden Geldleistungen herangezogen werden.
-(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Monatsbezuges übersteigt oder der binnen einem Zeitraum von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich.
+(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Monatsbezuges übersteigt oder der binnen einem Zeitraum von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für öffentliche Leistung und Sport erforderlich.
 (4) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12113895","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 24","id":"NOR40010681","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Sachleistungen
-§ 24. (1) Werden einem Beamten neben seinem Monatsbezug Sachleistungen gewährt, so hat er hiefür eine angemessene Vergütung zu leisten, die im Wege der Aufrechnung hereingebracht werden kann. Bei der Festsetzung der Höhe der Vergütung ist auf die örtlichen Verhältnisse sowie auf die dem Bund erwachsenden Gestehungskosten Bedacht zu nehmen. Die Höhe der Vergütung wird allgemein von der Bundesregierung durch Verordnung oder im Einzelfall vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesminister für Finanzen festgesetzt.
-(2) Abweichend vom Abs. 1 letzter Satz ist die Höhe der Vergütung für Dienstkleider vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Die Vergütung für Dienstkleider kann ermäßigt oder auch erlassen werden, wenn es das Interesse des Bundes geboten erscheinen läßt. Eine unentgeltliche Überlassung von Dienstkleidern in das Eigentum des Beamten ist jedoch nur zulässig, wenn die Tragdauer abgelaufen ist.
+§ 24. (1) Werden einem Beamten neben seinem Monatsbezug Sachleistungen gewährt, so hat er hiefür eine angemessene Vergütung zu leisten, die im Wege der Aufrechnung hereingebracht werden kann. Bei der Festsetzung der Höhe der Vergütung ist auf die örtlichen Verhältnisse sowie auf die dem Bund erwachsenden Gestehungskosten Bedacht zu nehmen. Die Höhe der Vergütung wird allgemein von der Bundesregierung durch Verordnung oder im Einzelfall vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festgesetzt.
+(2) Abweichend vom Abs. 1 letzter Satz ist die Höhe der Vergütung für Dienstkleider vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzusetzen. Die Vergütung für Dienstkleider kann ermäßigt oder auch erlassen werden, wenn es das Interesse des Bundes geboten erscheinen läßt. Eine unentgeltliche Überlassung von Dienstkleidern in das Eigentum des Beamten ist jedoch nur zulässig, wenn die Tragdauer abgelaufen ist.
 (3) und (4) (Anm.: Aufgehoben durch BGBl. Nr. 387/1986 Art. I Z 3)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40010683","since":"2000-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 24a","id":"NOR40010684","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vergütung für Dienst- und Naturalwohnungen
 § 24a. (1) Der Beamte hat für eine Wohnung oder eine sonstige Räumlichkeit, die ihm nach § 80 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen überlassen oder zugewiesen worden ist, eine monatliche Vergütung zu leisten. Die Vergütung besteht aus der Grundvergütung und den auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteilen an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten.
@@ -626,7 +628,7 @@ vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzins
 - 2. für einen PKW-Abstellplatz in der Höhe des Zehnfachen jenes Betrages festzusetzen, der vom Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR12113898","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 24b","id":"NOR40010686","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 24b. (1) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten hat der Beamte in voller Höhe zu tragen.
 (2) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben richten sich nach dem Verhältnis der Nutzfläche der Wohnung oder sonstigen Räumlichkeit zur Gesamtnutzfläche der Baulichkeit.
@@ -637,7 +639,7 @@ vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzins
 zu erfolgen hat.
 (5) Bei gemischtgenutzten Gebäuden können für die Betriebskosten und die öffentlichen Abgaben sowie für die Heiz- und Warmwasserkosten abweichend von den Abs. 1 bis 4 angemessene monatliche Pauschalbeträge festgesetzt werden.
 (6) Für eine Dienstwohnung auf einer Liegenschaft, die einem Schulwart oder einem in ähnlicher Verwendung stehenden Beamten wegen seiner dienstlichen Aufsichts- oder Betreuungspflicht für diese Liegenschaft überlassen worden ist, hat der Beamte weder die Grundvergütung noch den Anteil an den Betriebskosten und den öffentlichen Abgaben zu entrichten.
-(7) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen, welche Verwendungen in seinem Ressort als ,ähnliche Verwendungen' im Sinne des Abs. 6 anzusehen sind.
+(7) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzusetzen, welche Verwendungen in seinem Ressort als ,ähnliche Verwendungen` im Sinne des Abs. 6 anzusehen sind.
 
 ## § 24c
 <!-- {"label":"§ 24c","id":"NOR12102460","since":"1987-01-01","amended_by":"BGBl. Nr. 387/1986"} -->
@@ -646,11 +648,11 @@ zu erfolgen hat.
 (2) Die im Laufe des Kalenderjahres fällig gewordenen Betriebskosten und öffentlichen Abgaben sowie Heiz- und Warmwasserkosten sind bis spätestens 30. Juni des folgenden Kalenderjahres abzurechnen. Ergibt sich aus der Abrechnung ein Überschuß zugunsten des Beamten, so ist der Überschußbetrag in dem der Abrechnung folgenden Kalendermonat zu erstatten. Ergibt sich aus der Abrechnung ein Fehlbetrag zu Lasten des Beamten, so hat dieser den Fehlbetrag in dem der Abrechnung folgenden Kalendermonat zu entrichten; aus Billigkeitsgründen kann diese Frist erstreckt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12099090","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+<!-- {"label":"§ 25","id":"NOR40010687","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vergütung für Nebentätigkeit
-§ 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundesministers für Finanzen.
-(2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für Finanzen) abzuführen. Für die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, gelten die Vorschriften des Abs. 1.
+§ 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
+(2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für öffentliche Leistung und Sport) abzuführen. Für die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, gelten die Vorschriften des Abs. 1.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40001776","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -1435,12 +1437,12 @@ für den Dekan 70 000 60 000 45 000 30 000
 (9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR12117402","since":"1998-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 53a","id":"NOR40010710","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 53a. (1) Den nichthauptamtlichen Rektoren und Vizerektoren, den Dekanen, Vizedekanen, Studiendekanen, Vizestudiendekanen, den Vorsitzenden der Senate, Universitätskollegien und Fakultätskollegien sowie den Vorsitzenden der Studienkommissionen der Universitäten und der Universitäten der Künste gebührt für die Dauer der tatsächlichen Ausübung der Funktion gemäß UOG 1993 oder gemäß KUOG eine Amtszulage. Den Vorsitzenden der Studienkommissionen gebührt eine Amtszulage überdies nur nach Maßgabe des vollen Wirksamwerdens des Universitäts-Studiengesetzes.
 (2) Bei der Bemessung der Amtszulage ist auf die mit der betreffenden Funktion verbundene besondere Verantwortung und auf die durchschnittliche Mehrbelastung gegenüber der hauptberuflichen Funktion als Universitätslehrer Bedacht zu nehmen. Eine allfällige gänzliche oder teilweise Befreiung von den Dienstpflichten als Universitätslehrer ist zu berücksichtigen.
 (3) Mit dieser Amtszulage gelten alle mit der Ausübung der betreffenden akademischen Funktion verbundenen Mehrbelastungen als abgegolten.
-(4) Die jeweilige Höhe der Amtszulagen für ein Studienjahr ist durch Verordnung des für die Angelegenheiten der Universitäten und der Universitäten der Künste zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+(4) Die jeweilige Höhe der Amtszulagen für ein Studienjahr ist durch Verordnung des für die Angelegenheiten der Universitäten und der Universitäten der Künste zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzusetzen.
 (5) Wird die im Abs. 1 genannte Funktion länger als einen Monat hindurch nicht ausgeübt, ruht der Anspruch auf Amtszulage bis zur Wiederausübung der Funktion.
 (6) Während des Ruhens der Amtszulage gemäß Abs. 5 gebührt dem Stellvertreter die Amtszulage in dem Ausmaß, auf das der Vertretene Anspruch gehabt hätte.
 
@@ -1522,10 +1524,10 @@ Dienstalterszulage
 (2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 3 255 S.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40001889","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40010712","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Dienstzulagen
-§ 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen.
+§ 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung festzusetzen.
 (2) Die Dienstzulage beträgt
 a) für Leiter der Verwendungsgruppe L PA
 ____________________________________________________________________
@@ -1596,7 +1598,7 @@ VI 560 591 640
 (3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, zu zwei Dritteln einzurechnen.
 (4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) sind der Zeit der Innehabung der Funktion gleichzuhalten.
 (5) Leitern der Verwendungsgruppen L 2a 2 oder L 2b 3 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
-(6) Wenn in den Dienstzulagengruppen I erhebliche Unterschiede an Bedeutung und Umfang der darin eingereihten größten Anstalten auftreten, kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung bestimmen, daß die Dienstzulage der Leiter der größten Anstalten, die nach ihrer Bedeutung und nach ihrem Umfang gegenüber den anderen dieser Dienstzulagengruppe zugehörigen Anstalten erheblich hervorragen, um höchstens 15 vH der Dienstzulage erhöht wird. Bei Leitern von Anstalten mit mehr als 40 Klassen tritt an die Stelle der Erhöhung um 15 vH
+(6) Wenn in den Dienstzulagengruppen I erhebliche Unterschiede an Bedeutung und Umfang der darin eingereihten größten Anstalten auftreten, kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung bestimmen, daß die Dienstzulage der Leiter der größten Anstalten, die nach ihrer Bedeutung und nach ihrem Umfang gegenüber den anderen dieser Dienstzulagengruppe zugehörigen Anstalten erheblich hervorragen, um höchstens 15 vH der Dienstzulage erhöht wird. Bei Leitern von Anstalten mit mehr als 40 Klassen tritt an die Stelle der Erhöhung um 15 vH
 - 1. bei 41 bis 50 Klassen eine Erhöhung um 20vH,
 - 2. bei 51 bis 60 Klassen eine Erhöhung um 22,5 vH und
 - 3. bei mehr als 60 Klassen eine Erhöhung um 25 vH.
@@ -1604,7 +1606,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (6a) In ganztägigen Schulformen ist der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) angeführten Funktionen jene Dienstzulagengruppe zugrunde zu legen, die sich ohne Einrechnung der Gruppen des Betreuungsteiles ergeben hätte.
 (7) Die Dienstzulage der Leiter von Unterrichtsanstalten ist für die Bemessung des Ruhegenusses anrechenbar.
 (8) Die Abs. 1 bis 7 sind auf die zu Direktoren ernannten fachlichen Leiter von Universitätsinstituten und auf die zu Direktoren ernannten Leiter von Bundeskonvikten sinngemäß anzuwenden.
-(9) Den Abteilungsleitern an Pädagogischen Instituten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach der Zahl der Lehrer des Betreuungsbereiches der betreffenden Abteilung. Die Einreihung der Abteilungen in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Die Abs. 2, 6 und 7 sind auf Abteilungsleiter an Pädagogischen Instituten sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage im Ausmaß von zwei Dritteln des gemäß Abs. 2 in Betracht kommenden Betragsansatzes gebührt.
+(9) Den Abteilungsleitern an Pädagogischen Instituten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach der Zahl der Lehrer des Betreuungsbereiches der betreffenden Abteilung. Die Einreihung der Abteilungen in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung festzusetzen. Die Abs. 2, 6 und 7 sind auf Abteilungsleiter an Pädagogischen Instituten sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage im Ausmaß von zwei Dritteln des gemäß Abs. 2 in Betracht kommenden Betragsansatzes gebührt.
 (10) Die Dienstzulage des Leiters einer aufgelassenen Unterrichtsanstalt gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt
 - 1. mit Ablauf des zwölften auf die Auflassung der Unterrichtsanstalt folgenden Kalendermonates, wenn sich der Leiter während dieser zwölf Monate nicht um eine Leiter- oder Lehrerplanstelle beworben hat,
 - 2. ansonsten mit Ablauf des zwölften auf die letzte Bewerbung des Leiters um eine Leiter- oder Lehrerplanstelle folgenden Kalendermonates.
@@ -2182,9 +2184,9 @@ Betrauung mit Aufgaben der Schul- oder Fachinspektion
 (8) Die Absätze 1 bis 7 sind auch anzuwenden, wenn ein Schulinspektor oder Fachinspektor oder Beamter des Schulaufsichtsdienstes mit der Funktion eines Schulinspektors oder eines Fachinspektors oder eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR12107179","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 71a","id":"NOR40010716","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-§ 71a. (1) Wird ein Lehrer als Landesjugendreferent oder als Volksbildungsreferent bestellt, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage, die vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre, nicht übersteigen.
+§ 71a. (1) Wird ein Lehrer als Landesjugendreferent oder als Volksbildungsreferent bestellt, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage, die vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport nach Maßgabe seines Aufgabenkreises festgesetzt wird. Die Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), der dem Lehrer gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre, nicht übersteigen.
 (2) Die Dienstzulage nach Abs. 1 ist für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht. Von dieser Dienstzulage und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
 
@@ -2427,7 +2429,7 @@ E 1 1 085
 (4) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12113878","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 82","id":"NOR40010727","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vergütung für besondere Gefährdung
 § 82. (1) Dem exekutivdienstfähigen Beamten des Exekutivdienstes gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 7,30% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
@@ -2435,7 +2437,7 @@ Vergütung für besondere Gefährdung
 (3) Der zuständige Bundesminister hat durch Verordnung
 - 1. jene Verwendungen zu bestimmen, mit deren Ausübung ein höherer Grad an Gefährdung verbunden ist, und hiefür unter Berücksichtigung des zeitlichen Ausmaßes dieser Gefährdung an Stelle des in Abs. 1 genannten Betrages einen entsprechend höheren Vergütungsbetrag festzusetzen und
 - 2. den nach Abs. 2 der Bemessung zugrunde zu legenden Zeitanteil einer außerhalb des Dienstplanes erbrachten Dienstleistung zu bestimmen.
-Die Verordnung bedarf der Zustimmung des Bundesministers für Finanzen.
+Die Verordnung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 (4) Abweichend vom Abs. 2 beträgt die Erhöhung der Vergütung für die Beamten des Sicherheitswachdienstes, des Gendarmeriedienstes und des Kriminaldienstes für jede zu berücksichtigende Stunde, die durch Freizeit ausgeglichen wird, 0,1% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V abzüglich 1/173,2 der sich aus Abs. 1 oder Abs. 3 Z 1 ergebenden Vergütung.
 (5) Ergeben sich bei Berechnung der nach den Abs. 2 und 4 der Bemessung zugrunde zu legenden Stunden Bruchteile von Stunden, so gebührt der verhältnismäßige Teil der Vergütung. Abweichend davon sind für Beamte des Zollwachdienstes Bruchteile im Ausmaß von mehr als 30 Minuten als volle Stunde zu berücksichtigen, Bruchteile bis zu 30 Minuten bleiben unberücksichtigt.
 (6) Auf die nach Abs. 1 und Abs. 3 Z 1 gebührende Vergütung sind anzuwenden:
@@ -3234,10 +3236,10 @@ vorgesehene Wertsicherung.
 (8) Ist dem Beamten zur Reinigung und Pflege seiner Dienstwohnung im Ausland oder für die Ausübung seiner Funktion die Aufnahme von Hausangestellten aufgetragen worden, so gebührt ihm der Ersatz der hiefür notwendigen Kosten unter Aufrechnung eines vom Beamten zu tragenden Eigenanteiles. Dieser Eigenanteil ist mit 40% des Entgeltes für einen Hausangestellten in Österreich und unter Anwendung des § 21 Abs. 2 zu bemessen.
 
 ## § 112f
-<!-- {"label":"§ 112f","id":"NOR12117424","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 112f","id":"NOR40010740","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 112f. (1) Wurde die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen vor dem 1. Juli 1998 Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, gestattet, so ist die Grundvergütung nach § 24a Abs. 4 mit Wirksamkeit vom 1. Juli 1998 neu zu bemessen.
-(2) Übersteigt bei einer Neubemessung nach Abs. 1 die Höhe der Grundvergütung 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, so kann mit Zustimmung des Bundesministers für Finanzen die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
+(2) Übersteigt bei einer Neubemessung nach Abs. 1 die Höhe der Grundvergütung 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, so kann mit Zustimmung des Bundesministers für öffentliche Leistung und Sport die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 112g
 <!-- {"label":"§ 112g","id":"NOR12114603","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -3248,11 +3250,11 @@ vorgesehene Wertsicherung.
 - 3. Für einen Beamten, dessen Monatsbezug mehr als 90 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 100 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 25 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
 
 ## § 112h
-<!-- {"label":"§ 112h","id":"NOR12117425","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 112h","id":"NOR40010741","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 112h. Für die Zeit vom 1. Juli 1998 bis 31. März 2005 ist
 § 24a auf Beamte des Ruhestandes oder Hinterbliebene des Beamten,
-die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundesministers für Finanzen die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
+die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundesministers für öffentliche Leistung und Sport die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40031187","since":"1998-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -3745,7 +3747,7 @@ VI bis IX 2 152
 (2) Die Verwaltungsdienstzulage gebührt nicht für Zeiträume, für die der Beamte gemäß § 131 Anspruch auf die Heeresdienstzulage hat.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12113890","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 121","id":"NOR40010747","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungszulage
 § 121. (1) Dem Beamten der Allgemeinen Verwaltung und dem Beamten in handwerklicher Verwendung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd
@@ -3760,7 +3762,7 @@ nicht übersteigen. In der Dienstklasse III der Verwendungsgruppe A sind für di
 (4) Innerhalb dieser Grenzen ist
 - 1. die Verwendungszulage nach Abs. 1 Z 1 und 2 nach der Höherwertigkeit der Leistung und
 - 2. die Verwendungszulage nach Abs. 1 Z 3 nach dem Grad der höheren Verantwortung und unter entsprechender Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen
-zu bemessen. Die Bemessung bedarf der Zustimmung des Bundesministers für Finanzen.
+zu bemessen. Die Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 (4a) Die Zahl der angeordneten Überstunden und die Menge allfälliger sonstiger Mehrdienstleistungen, die der Bemessung des unter Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen bemessenen Teiles (Mehrleistungsanteiles) der Verwendungszulage nach Abs. 1 Z 3 zugrunde liegen, sind im Laufe des Dezember 1996 für die Zeit ab 1. Jänner 1997 im Verhältnis 85,5 : 83 zu verringern.
 (4b) Der Mehrleistungsanteil dieser Verwendungszulage ist ab dem Tag, mit dem die Verringerung nach Abs. 4a wirksam wird, im Ausmaß von 83% der sich aus den Abs. 2 oder 3 ergebenden Höhe durch Bescheid festzusetzen. Ist die Verwendungszulage in Vorrückungsbeträgen festgesetzt, gelten die der Gehaltsstufe des Beamten näher liegenden Vorrückungsbeträge als Mehrleistungsanteil, die ferner liegenden Vorrückungsbeträge als Funktionsanteil der Verwendungszulage. Ist das Ausmaß des Mehrleistungsanteiles nicht festgesetzt, so ist die gesamte Verwendungszulage nach Abs. 1 Z 3 im Ausmaß von 91,5% durch Bescheid festzusetzen. Wird eine Verwendungszulage nach Abs. 1 Z 3 mit Wirkung vom 1. Jänner 1997 oder mit Wirkung von einem späteren Tag
 - 1. erstmalig bemessen oder
@@ -5009,10 +5011,10 @@ Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit d
 § 166. Dem Beamten des Schulaufsichtsdienstes, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage in der Höhe von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind auf das Erreichen der Dienstalterszulage anzuwenden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12117457","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 167","id":"NOR40010756","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Dienstzulagen
-§ 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
+§ 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12117458","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5022,11 +5024,11 @@ Dienstzulagen
 (2) § 12a Abs. 5 bis 8 und § 12b sind anzuwenden.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12117459","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 169","id":"NOR40010758","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Betrauung mit Aufgaben der Schulaufsicht
 § 169. (1) Ist ein Lehrer vor dem 1. September 1999 mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen seinem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), auf den er Anspruch hätte, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre. Das gleiche gilt sinngemäß, wenn ein Beamter des Schulaufsichtsdienstes mit der Funktion eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
-(2) Ist ein Lehrer vor dem 1. September 1999 mit der Fachinspektion für einzelne Gegenstände betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage hat sich nach dem Aufgabenkreis des Fachinspektors zu richten und ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Die Dienstzulage darf dabei den Unterschiedsbetrag zwischen
+(2) Ist ein Lehrer vor dem 1. September 1999 mit der Fachinspektion für einzelne Gegenstände betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage hat sich nach dem Aufgabenkreis des Fachinspektors zu richten und ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung festzusetzen. Die Dienstzulage darf dabei den Unterschiedsbetrag zwischen
 - 1. dem Gehalt des Fachinspektors (einschließlich der ruhegenußfähigen Zulagen) und
 - 2. dem Gehalt (einschließlich der ruhegenußfähigen Zulagen), das dem Fachinspektor gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes ernannt worden wäre,
 nicht übersteigen.
@@ -5052,11 +5054,11 @@ bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 a
 (2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12117448","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 171","id":"NOR40010761","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Automationsunterstützte Datenverarbeitung
-§ 171. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
-(2) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+§ 171. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für öffentliche Leistung und Sport ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für öffentliche Leistung und Sport ein Mitwirkungsrecht zukommt.
+(2) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12117449","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
