@@ -56,7 +56,7 @@ language_status: "official"
 (6) §1 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2002 tritt mit 1.Juli 2002 in Kraft.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40010287","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40035430","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 §6. (1) Mit der Wahrnehmung der dem Bund gemäß Art.15 Abs.8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport zu erlassen. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §1 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassen. Sofern der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrer anwendbar sind, das Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §1 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
