@@ -49,6 +49,11 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 
 § 2c. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002 tritt mit 1. Juli 2002 in Kraft.
 
+## § 2d
+<!-- {"label":"§ 2d","id":"NOR40037543","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+
+§ 2d. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
 
