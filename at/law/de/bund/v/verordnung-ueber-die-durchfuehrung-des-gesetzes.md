@@ -12,40 +12,6 @@ language_status: "official"
 
 # Verordnung über die Durchführung des Gesetzes, betreffend das Baurecht
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR12023191","since":"1912-07-27"} -->
-
-§ 1.
-Gemäß § 2 des Gesetzes können Kirchen, Pfründen, kirchliche Anstalten oder Gemeinschaften und gemeinnützige Anstalten oder Vereinigungen an ihren Grundstücken ein Baurecht nur begründen, wenn im einzelnen Falle durch Ausspruch der politischen Landesbehörde festgestellt ist, daß die Begründung dem öffentlichen Interesse entspricht. Diese Entscheidung der Verwaltungsbehörde ist für das Gericht bindend und muß mit dem Gesuche um bücherliche Eintragung des Baurechtes urkundlich nachgewiesen werden. Es ist daher Sache des Gesuchstellers, die Entscheidung vor Anbringung des Gesuches einzuholen.
-Wird der Antrag von einer Anstalt oder Vereinigung unter Berufung auf die Gemeinnützigkeit ihres Wirkens gestellt, so hat die politische Landesbehörde auch zu der Vorfrage der Gemeinnützigkeit Stellung zu nehmen.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12023192","since":"1912-07-27"} -->
-
-§ 2.
-Das Gesetz enthält keine Beschränkung des aus der Bedeutung des Wortes abzuleitenden Begriffes der Gemeinnützigkeit. Er kann somit im weitesten Sinne genommen und als dessen Gegensatz ein Wirken im ausschließlichen oder vorwiegenden Interesse einzelner angesehen werden. Stiftungen, Baugenossenschaften, Baugesellschaften und Bauvereine sind insbesondere dann als gemeinnützige Anstalten oder Vereinigungen anzusehen, wenn
-- a) sie nach ihren Satzungen der Verbesserung der Wohnverhältnisse der minder bemittelten Bevölkerung dienen und ausschließlich oder doch vorwiegend die im § 4 des Gesetzes vom 22. Dezember 1910, R. G. Bl. Nr. 242, angeführten Zwecke verfolgen (Bau von Kleinwohnungen, Erwerb der hierzu bestimmten Grundstücke, Erwerb von Häusern mit Kleinwohnungen oder von Häusern, die zu Kleinwohnungen umgestaltet oder umgebaut werden sollen);
-- b) deren Satzungen die an die Mitglieder zu verteilende Dividende auf höchstens fünf Prozent der eingezahlten Anteile beschränken und den Mitgliedern für den Fall der Auflösung der Gesellschaft nicht mehr als die Rückzahlung der eingezahlten Anteilsbeträge zusichern, einen etwaigen Rest des Gesellschaftsvermögens aber für gemeinnützige Zwecke bestimmen (§ 12 des Gesetzes vom 22. Dezember 1910, R. G. Bl. Nr. 242).
-Eine gemäß § 30 des Statuts des staatlichen Wohnungsfürsorgefonds für Kleinwohnungen (Kundmachung des Ministeriums für öffentliche Arbeiten vom 9. Februar 1912, R. G. Bl. Nr. 28) vom Ministerium für öffentliche Arbeiten als gemeinnützig im Sinne des Wohnungsfürsorgegesetzes (§ 12 des Gesetzes vom 22. Dezember 1910, R. G. Bl. Nr. 242) anerkannte Stiftung oder Bauvereinigung ist jedenfalls auch als gemeinnützig im Sinne des Gesetzes, betreffend das Baurecht, anzusehen.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12023193","since":"1912-07-27"} -->
-
-§ 3.
-Bei der Einholung der Entscheidung der Verwaltungsbehörde sind die Baurechtsverträge und die sonst etwa für die Entscheidung über das Vorhandensein des öffentlichen Interesses erforderlichen Behelfe vorzulegen. Außerdem haben Anstalten und Vereinigungen, die unter Berufung auf die Gemeinnützigkeit ihres Wirkens an ihren Grundstücken ein Baurecht bestellen wollen, die Belege (Statuten, Rechenschaftsberichte u. dgl.) zur Klarstellung dieser Vorfrage beizubringen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12023194","since":"1912-07-27"} -->
-
-§ 4.
-Die politische Landesbehörde hat die zur Fällung ihrer Entscheidung erforderlichen Ermittlungen zu pflegen; insbesondere kann ein Gutachten des örtlich zuständigen Wohnungsausschusses, die Äußerung von Gemeindebehörden, Sozialversicherungsanstalten und von Vereinigungen, die sich die Verbesserung des Wohnungswesens zum Ziele setzen, eingeholt werden. Durch diese Ermittlungen darf jedoch die Entscheidung nicht über das Maß des unerläßlichen Bedürfnisses verzögert werden. Den um ihre Äußerung ersuchten Behörden und Körperschaften ist eine angemessen bestimmte, tunlichst kurze Frist zu setzen, nach deren Ablauf ohne Rücksicht auf die ausstehende Äußerung mit der Entscheidung vorzugehen ist. Wenn es sich um eine gemeinnützige Anstalt oder Vereinigung handelt, hat die politische Landesbehörde in der Ausfertigung ihrer Entscheidung, daß die Begründung des Baurechtes dem öffentlichen Interesse entspricht, auch die Erklärung aufzunehmen, daß sie die Vorfrage nach der Gemeinnützigkeit bejaht habe.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12023195","since":"1912-07-27"} -->
-
-§ 5.
-Gegen die Entscheidung der politischen Landesbehörde findet der Rekurs gemäß dem Gesetze vom 12. Mai 1896, R. G. Bl. Nr. 101, statt. Über den Rekurs entscheidet, wenn es sich um die Begründung eines Baurechtes zur Herstellung von Wohnungen handelt, das Ministerium für öffentliche Arbeiten im Einvernehmen mit dem Ministerium des Innern, in allen übrigen Fällen das Ministerium des Innern im Einvernehmen mit den beteiligten Ministerien.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12023196","since":"1912-07-27"} -->
 
