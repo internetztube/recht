@@ -383,18 +383,19 @@ Weitergelten von Rechtsvorschriften
 § 32. Verordnungen, die der Landeshauptmann auf Grund des § 1 Artikel VII oder IX des Gesetzes vom 16. Jänner 1895, RGBl. Nr. 21, betreffend die Regelung der Sonn- und Feiertagsruhe im Gewerbebetriebe, in der Fassung der Gesetze RGBl. Nr. 125/1905, StGBl. Nr. 282/1919 und BGBl. II Nr. 421/1934, BGBl. Nr. 548/1935, 194/1947 und 156/1958 erlassen hat und welche die Beschäftigung von Arbeitnehmern während der Wochenend- und Feiertagsruhe zulassen, gelten nach Inkrafttreten dieses Bundesgesetzes als bundesgesetzliche Regelung. Sie treten mit Neuerlassung der Verordnung des Landeshauptmannes, spätestens jedoch 18 Monate nach Inkrafttreten dieses Bundesgesetzes außer Kraft.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12100021","since":"1991-03-29","amended_by":"BGBl. Nr. 158/1991"} -->
+<!-- {"label":"§ 33","id":"NOR12108829","since":"1994-06-15","amended_by":"BGBl. Nr. 446/1994"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
 (1a) § 17 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 158/1991 tritt mit 31. März 1991 in Kraft.
+(1b) Abschnitt 5a (§§ 22a bis 22c) sowie die §§ 27 Abs. 1, 1a, 3 und 4 und 32a, in der Fassung des Bundesgesetzes, BGBl. Nr. 446/1994, treten mit 1. Juli 1994 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12100022","since":"1984-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR12108830","since":"1994-06-15","amended_by":"BGBl. Nr. 446/1994"} -->
 
 **Vollziehung**
-§ 34. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+§ 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für soziale Verwaltung hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
 - 2. der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung hinsichtlich der Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterstehen;
 - 3. der Bundesminister für Verkehr im Einvernehmen mit dem Bundesminister für soziale Verwaltung hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
@@ -404,3 +405,4 @@ Inkrafttreten
   - a) im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
   - b) im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie hinsichtlich der §§ 12, 14 bis 17;
 - 7. der Bundesminister für soziale Verwaltung hinsichtlich aller anderen Arbeitnehmer.
+(2) Die in Abs. 1 Z 1 bis 3 und 7 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.
