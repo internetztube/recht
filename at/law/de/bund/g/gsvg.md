@@ -1799,6 +1799,17 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 - 1. auf alle Versicherungsfälle des Todes, in denen der Stichtag nach dem 31. Dezember 1994 liegt. In den Fällen des § 145 Abs. 1 Z 4 und 5 ist, sofern der Stichtag der Pension des (der) Verstorbenen vor dem 1. Juli 1993 liegt, § 145 Abs. 1 in der am 30. Juni 1993 geltenden Fassung mit der Maßgabe anzuwenden, daß der Hundertsatz von 60 durch den im § 145 Abs. 1 erster Satz in der ab 1. Jänner 1995 geltenden Fassung genannten Hundertsatz ersetzt wird;
 - 2. auf die gemäß § 136 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 der 4. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 283/1981, gebührenden Witwerpensionen, in denen der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist, mit Ausnahme der im Art. II Abs. 5 der 4. Novelle zum Gewerblichen Sozialversicherungsgesetz bezeichneten Pensionen.
 
+## § 263
+<!-- {"label":"§ 263","id":"NOR12098775","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+§ 263. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 1995 § 34a Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995;
+- 2. mit 1. März 1995 § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995;
+- 3. mit 1. April 1995 die §§ 25 Abs. 2 und 5 sowie 25a Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995;
+- 4. mit 1. Jänner 1996 die §§ 130 Abs. 2, 131 Abs. 1 Z 4 und Abs. 2 bis 4, 131a Abs. 1 bis 3, 131b Abs. 7 und 8, 131c Abs. 2 und 3 und 263 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995.
+(2) Die in Abs. 1 Z 4 genannten Bestimmungen sind ab dem Inkrafttreten nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. Juni 1995 liegt.
+(3) § 131 Abs. 3 in der am 31. Dezember 1995 geltenden Fassung ist für das Kalenderjahr 1995 anzuwenden.
+
 ## § 264
 <!-- {"label":"§ 264","id":"NOR12098776","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
 
