@@ -301,10 +301,8 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 § 18. Die Ausführungsgesetzgebung hat zu bestimmen, daß Stellenausschreibungen entgegen den in Ausführung des § 13a ergangenen landesgesetzlichen Bestimmungen durch private Arbeitsvermittler gemäß den §§ 17ff Arbeitsmarktförderungsgesetz oder durch mit der Arbeitsvermittlung betraute juristische Personen öffentlichen Rechts von der Bezirksverwaltungsbehörde auf Antrag des Stellenwerbers oder der Anwältin für Gleichbehandlungsfragen, sofern eine solche durch die Landesgesetzgebung vorgesehen ist, mit Geldstrafe zu bestrafen sind. Deren Höhe ist von der Ausführungsgesetzgebung festzusetzen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40022256","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40052982","since":"2004-06-24","amended_by":"BGBl. I Nr. 66/2004"} -->
 
-**III. Teil**
-**Schlußbestimmungen**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. Juli 1979 in Kraft. § 2 Abs. 1, 1a, 1b und 2, § 2a Abs. 1, 1a, 2, 5, 5a, 7, 8 und 9, § 3 Abs. 5, § 5 Abs. 3, § 6 Abs. 4, § 6a Abs. 4, § 10 Abs. 1, §§ 10b, 10c und 10d in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) Verordnungen auf Grund des I. Teiles können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Juli 1979 in Kraft gesetzt werden.
 (3) § 12 Abs. 1, 1a, 1b und 2, § 13 Abs. 1, 1a, 2, 5, 5a, 7, 8 und 9 und § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten gegenüber den Ländern mit dem Tage der Kundmachung dieses Bundesgesetzes in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
@@ -312,6 +310,7 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (5) § 12 Abs. 1a und § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/1998 treten gegenüber den Ländern mit 1. Mai 1998 in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten nach diesem Tag zu erlassen.
 (6) § 2a Abs. 7 und § 10d in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (7) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt gegenüber den Ländern mit 1. Juli 2001 in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten nach diesem Tag zu erlassen und haben ein In-Kraft-Treten mit 1. Jänner 2002 vorzusehen.
+(8) §§ 1 bis 16 sowie 22 bis 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2004 sowie der Entfall der Überschriften „I. Teil“, „III. Teil“ und „Schlussbestimmungen“ treten mit 1. Juli 2004 in Kraft. §§ 10a bis 10d sowie der bisherige II. Teil treten mit 30. Juni 2004 außer Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12099286","since":"1979-07-01"} -->
