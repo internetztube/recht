@@ -51,7 +51,7 @@ language_status: "official"
 (2) Die Stempelmarken sind von der Behörde als Nachweis der Entrichtung der Verwaltungsabgabe auf den bei der Behörde verbleibenden Geschäftsstücken (amtlichen Aufzeichnungen) über die Verleihung der Berechtigung oder über die sonstige Amtshandlung, die den Anlaß zur Entrichtung der Verwaltungsabgaben gegeben hat, oder falls ein solches Schriftstück nicht in Betracht kommt, in dem über die betreffende Amtshandlung geführten Vormerk aufzukleben und sodann durch amtliche Überstempelung mit dem Amtssiegel oder einer Stampiglie so zu entwerten, daß der Aufdruck zum Teil auf dem farbigen Feld der Stempelmarke und zum Teil auf dem die Marke tragenden Papier ersichtlich wird; die Entrichtung in bar, durch Erlagschein, mittels Eurochequekarte mit Bankomatfunktion oder Kreditkarte ist in sonstiger geeigneter Weise zu vermerken.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40007802","since":"2000-05-26","amended_by":"BGBl. II Nr. 146/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40025499","since":"2001-12-19","amended_by":"BGBl. II Nr. 462/2001"} -->
 
 **IV. Schlußbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. März 1983 in Kraft.
@@ -59,6 +59,7 @@ language_status: "official"
 (3) Die Tarifposten 324 und 380a bis 380g in der Fassung der Verordnung BGBl. II Nr. 319/1997 treten mit 1. November 1997 in Kraft. Zugleich treten die Tarifposten 320 bis 323 außer Kraft; sie sind jedoch weiter anzuwenden, soweit die entsprechenden Bestimmungen des Kraftfahrgesetzes 1967 noch anzuwenden sind.
 (4) § 6 Abs. 1 und Abs. 2 letzter Teilsatz in der Fassung der Verordnung BGBl. II Nr. 226/1999 treten mit 1. Juli 1999 in Kraft.
 (5) Die festen Abgabenansätze des Tarifes der Bundesverwaltungsabgabenverordnung 1983 in der Fassung der Verordnung BGBl. II Nr. 146/2000 treten mit 1. Juni 2000 in Kraft. Abschnitt XIXa. tritt mit 1. Juli 2000 in Kraft.
+(6) § 6 und die festen Abgabenansätze des Tarifes der Bundesverwaltungsabgabenverordnung 1983, jeweils in der Fassung der Verordnung BGBl. II Nr. 462/2001, treten mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40007803","since":"2000-06-01","amended_by":"BGBl. II Nr. 146/2000"} -->
