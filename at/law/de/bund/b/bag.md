@@ -472,6 +472,66 @@ Körperbehinderte
 (4) Die Lehrlingsstelle hat die Zeit, in der Personen in einer Anstalt für Blinde, Taube oder sonstige Körperbehinderte in einem Lehrberuf ausgebildet werden, auf die Lehrzeit in diesem Lehrberuf anzurechnen, wenn es sich nicht um eine Schule handelt und wenn die im Abs.1 angeführten Voraussetzungen gegeben sind. Im Rahmen des Ermittlungsverfahrens hat die Lehrlingsstelle ein Gutachten des Leiters der Anstalt einzuholen und bei der Entscheidung über das Ausmaß der Anrechnung auf den Ausbildungsstand und das Ausmaß der Behinderung des Antragstellers Bedacht zu nehmen.
 (5) Gegen die Entscheidung der Lehrlingsstelle gemäß Abs.1, 2 oder 4 steht dem Antragsteller, für minderjährige Personen auch dem gesetzlichen Vertreter, das Recht der Berufung an den Landeshauptmann zu.
 
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR12071883","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+
+Ausbilderprüfung
+§ 29a. (1) Zweck der Ausbilderprüfung ist es, festzustellen, ob die Lehrberechtigten und die Ausbilder die für die Ausbildung von Lehrlingen im Sinne des Abs. 2 erforderlichen Kenntnisse besitzen und praktisch anwenden können.
+(2) Die Ausbilderprüfung ist mündlich anhand von Beispielen aus der Ausbildungspraxis nach einer dem Prüfling eingeräumten angemessenen Vorbereitungszeit durchzuführen, wobei sämtliche nachstehend angeführten Aufgabenbereiche zu berücksichtigen sind:
+- a) Festlegen von Ausbildungszielen auf Grund des Berufsbildes,
+- b) Ausbildungsplanung im Betrieb,
+- c) Vorbereitung, Durchführung und Kontrolle der Ausbildung,
+- d) Verhaltensweisen des Ausbilders gegenüber dem Lehrling,
+- e) Fragen betreffend das Berufsausbildungsgesetz, das Kinder- und Jugendbeschäftigungsgesetz, BGBl. Nr. 146/1948, den Arbeitnehmerschutz sowie betreffend die Stellung des dualen Berufsausbildungssystems im österreichischen Bildungssystem.
+(3) Der Landeshauptmann hat in jedem Jahr mindestens zwei Termine für die Abhaltung der Ausbilderprüfung festzulegen und zu veranlassen, daß diese Termine spätestens drei Monate vor Beginn der Ausbilderprüfung im Amtsblatt des Amtes der Landesregierung verlautbart werden. Gleichzeitig hat der Landeshauptmann die für seinen Bereich zuständige Kammer für Arbeiter und Angestellte und die Landeskammer der gewerblichen Wirtschaft von diesen Terminen in Kenntnis zu setzen.
+(4) Für die Ablegung der Ausbilderprüfung ist eine Prüfungstaxe zu entrichten. Die Höhe der Prüfungstaxe ist in der Prüfungsordnung (§ 29d) entsprechend dem besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission zu bestimmen.
+
+## § 29b
+<!-- {"label":"§ 29b","id":"NOR12071884","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+
+Prüfungskommissionen für die Ausbilderprüfung
+§ 29b. (1) Die Ausbilderprüfungen sind, sofern § 23a der Gewerbeordnung 1973 nicht anderes bestimmt, vor Prüfungskommissionen abzulegen, die der Landeshauptmann zu errichten hat. Jede Prüfungskommission besteht aus einem Vorsitzenden und zwei Beisitzern.
+(2) Die Mitglieder der Prüfungskommission müssen die für die Lehrlingsausbildung erforderlichen Kenntnisse sowie entweder
+- a) eine mindestens dreijährige Ausbildungspraxis besitzen und die Lehrabschlußprüfung erfolgreich abgelegt haben bzw. eine diese Prüfung gemäß § 8 Abs. 7 oder § 28 ersetzende Ausbildung oder
+- b) eine mindestens sechsjährige Ausbildungspraxis
+aufweisen.
+(3) Die Vorsitzenden der Prüfungskommissionen sind vom Landeshauptmann auf Grund eines beim Landes-Berufsausbildungsbeirat einzuholenden Vorschlages auf die Dauer von fünf Jahren zu bestellen; wird ein solcher Vorschlag nicht fristgerecht erstattet, so hat der Landeshauptmann die Bestellung der Vorsitzenden nach Anhörung der Kammer für Arbeiter und Angestellte und der Landeskammer der gewerblichen Wirtschaft vorzunehmen. Die Beisitzer sind vom Landeshauptmann für jeden Prüfungstermin gesondert auf Grund von Listen zu bestimmen, die hinsichtlich des einen Beisitzers von der Landeskammer der gewerblichen Wirtschaft und hinsichtlich des anderen Beisitzers von der Kammer für Arbeiter und Angestellte auf die Dauer von fünf Jahren aufzustellen sind. Bei der Zusammensetzung der Prüfungskommission ist nach Möglichkeit auf das berufliche Herkommen des Prüfungswerbers Bedacht zu nehmen.
+(4) Die Bestimmungen des § 22 Abs. 4, 5 dritter bis fünfter Satz, 6, 7 und 9 gelten für die Ausbilderprüfung sinngemäß.
+
+## § 29c
+<!-- {"label":"§ 29c","id":"NOR12071885","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+
+Zulassung zur Ausbilderprüfung
+§ 29c. (1) Zur Ausbilderprüfung ist zuzulassen, wer durch Zeugnisse
+- 1. die erfolgreiche Ablegung der Lehrabschlußrüfung, den Ersatz der Lehrabschlußprüfung gemäß § 8 Abs. 7 oder den erfolgreichen Besuch einer Schule, durch den die Lehrabschlußprüfung auf Grund von Vorschriften gemäß § 28 ersetzt wird, und eine nachfolgende mindestens zweijährige berufliche Praxis oder
+- 2. eine mindestens fünfjährige fachbezogene Tätigkeit, die nicht eine Ausbildungstätigkeit sein muß,
+nachweist.
+(2) Die Zulassung zur Ausbilderprüfung ist nach Wahl des Prüfungswerbers entweder bei dem nach dem Arbeitsort oder bei dem nach dem Wohnort des Prüfungswerbers örtlich zuständigen Landeshauptmann unter Anschluß entsprechender Nachweise im Sinne des Abs. 1, der dem Nachweis des Vor- und Familiennamens dienenden Unterlagen und des Nachweises über die Entrichtung der Prüfungstaxe zu beantragen. Der Landeshauptmann hat über den Antrag zu entscheiden und den Prüfungstermin festzusetzen.
+
+## § 29d
+<!-- {"label":"§ 29d","id":"NOR12071886","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+
+**Prüfungsordnung**
+§29d. Die Prüfungsordnung für die Ausbilderprüfung ist vom Bundesminister für Handel, Gewerbe und Industrie durch Verordnung zu erlassen. Sie hat auf Grund der Bestimmungen dieses Bundesgesetzes die Prüfung einschließlich der Prüfungsniederschrift näher zu regeln sowie Bestimmungen über die Höhe der Prüfungstaxe und der Entschädigung der Mitglieder der Prüfungskommission zu enthalten.
+
+## § 29e
+<!-- {"label":"§ 29e","id":"NOR12071887","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+
+Befangenheit der Mitglieder der Prüfungskommission und
+Prüfungsvorgang
+§ 29e. (1) Vom Amt als Mitglied der Prüfungskommission für die Ausbilderprüfung sind im einzelnen Fall der Arbeitgeber des Prüflings sowie Personen ausgeschlossen, bei denen sonstige wichtige Gründe, insbesondere Verwandtschaft oder Schwägerschaft vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen. Ob Ausschließungsgründe vorliegen, ist nach Tunlichkeit schon vom Landeshauptmann, in jedem Falle aber auch vom Vorsitzenden der Prüfungskommission zu prüfen.
+(2) Die Prüfung ist nicht öffentlich; ausnahmsweise hat jedoch der Vorsitzende der Prüfungskommission einzelne Zuhörer zuzulassen, sofern diese ein berufliches Interesse glaubhaft machen und die räumlichen Verhältnisse die Anwesenheit der Zuhörer ohne Beeinträchtigung des Prüfungsablaufes gestatten.
+(3) Die Prüfung ist vor der gesamten Prüfungskommission abzulegen. Umfang und Niveau der dem Prüfling zu stellenden Aufgaben und Fragen haben dem im § 29a Abs. 1 festgelegten Zweck der Ausbilderprüfung und den Anforderungen der Ausbildungspraxis zu entsprechen.
+(4) Die Prüfungskommission hat auf Grund der Leistungen des Prüflings festzustellen, ob die Ausbilderprüfung bestanden oder nicht bestanden wurde. Für die Beschlüsse der Prüfungskommission ist Stimmenmehrheit erforderlich. Bei der Abstimmung hat der Vorsitzende sein Stimmrecht zuletzt auszuüben. Der Beschluß der Prüfungskommission über das Prüfungsergebnis ist dem Prüfling vom Vorsitzenden nach Abschluß der Prüfung mündlich zu verkünden.
+(5) Die Ausbilderprüfung kann im Falle des Nichtbestehens frühestens nach drei Monaten wiederholt werden.
+
+## § 29f
+<!-- {"label":"§ 29f","id":"NOR12071888","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+
+Prüfungszeugnis
+§ 29f. (1) Der Landeshauptmann hat dem Prüfling nach Ablegung der Ausbilderprüfung ein Prüfungszeugnis auszustellen, das die Beurteilung des Prüfungsergebnisses zu enthalten hat.
+(2) Das Prüfungszeugnis sowie das Zeugnis über den bestandenen Prüfungsteil Ausbilderprüfung gemäß § 350 Abs. 6 letzter Satz der Gewerbeordnung 1973 unterliegen nicht der Gebührenpflicht im Sinne des Gebührengesetzes 1957, BGBl. Nr. 267.
+
 ## § 29g
 <!-- {"label":"§ 29g","id":"NOR12071889","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
 
@@ -479,6 +539,13 @@ Vorbereitung auf die Ausbilderprüfung
 § 29g. (1) Wer anerkannte Kurse zur Vorbereitung auf die Ausbilderprüfung durchführen will, hat einen diesbezüglichen Antrag an den Bundesminister für Handel, Gewerbe und Industrie zu stellen und die die Kursveranstaltung betreffenden Unterlagen anzuschließen. Ergibt sich auf Grund der Prüfung durch den Bundesminister für Handel, Gewerbe und Industrie, daß durch den Kurs die für die Ablegung der Ausbilderprüfung notwendigen Kenntnisse vermittelt werden können, so hat der Bundesminister für Handel, Gewerbe und Industrie dem Antragsteller die Berechtigung zu erteilen, solche Kurse als anerkannte Kurse zu bezeichnen.
 (2) Die von den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie von Bildungseinrichtungen, die von diesen Interessenvertretungen getragen werden, durchgeführten Kurse zur Vorbereitung auf die Ausbilderprüfung dürfen ohne eine Berechtigung gemäß Abs. 1 als anerkannte Kurse bezeichnet werden.
 (3) Wenn die im Abs. 1 genannten Voraussetzungen nicht mehr gegeben sind, ist dem Inhaber der Berechtigung unter Androhung des Entzuges der Berechtigung eine angemessene, höchstens sechs Monate dauernde Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat der Bundesminister für Handel, Gewerbe und Industrie die Berechtigung zu entziehen.
+
+## § 29h
+<!-- {"label":"§ 29h","id":"NOR12071890","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+
+Ersatz der Ausbilderprüfung
+§ 29h. (1) Eine Prüfung, die auf Grund ihres Inhaltes unter Bedachtnahme auf die Aufgabenbereiche der Ausbilderprüfung (§ 29a Abs. 2) der Ausbilderprüfung gleichgehalten werden kann und die in einer Verordnung gemäß Abs. 2 bezeichnet wird, ersetzt die Ausbilderprüfung; die erfolgreiche Ablegung dieser Prüfung gilt als erfolgreiche Ablegung der Ausbilderprüfung.
+(2) Der Bundesminister für Handel, Gewerbe und Industrie hat mit Verordnung festzulegen, welche Prüfungen die Ausbilderprüfung gemäß Abs. 1 ersetzen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12071872","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
