@@ -678,20 +678,19 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (3) Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR12012881","since":"1994-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89a","id":"NOR40007671","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-Elektronische Eingaben und Erledigungen
-(elektronischer Rechtsverkehr)
-§ 89a. (1) Rechtsanwälte, Notare, Körperschaften des öffentlichen Rechts und Rechtsträger, welche einer behördlichen Wirtschaftsaufsicht unterliegen, können, soweit dies durch eine Regelung nach § 89b vorgesehen ist, Eingaben statt mittels eines Schriftstücks elektronisch anbringen.
-(2) Anstelle schriftlicher Ausfertigungen gerichtlicher Erledigungen sowie anstelle von Gleichschriften und Rubriken von Eingaben, die elektronisch angebracht worden sind, kann das Gericht die darin enthaltenen Daten an Einschreiter, die Eingaben elektronisch anbringen (Abs. 1), auch elektronisch übermitteln, sofern nicht zuvor der Empfänger gegenüber einem Gericht dieser Übermittlungsart ausdrücklich widersprochen hat.
+**Elektronische Eingaben und Erledigungen (elektronischer Rechtsverkehr)**
+§89a. (1) Eingaben können, soweit dies durch eine Regelung nach §89b vorgesehen ist, statt mittels eines Schriftstücks elektronisch angebracht werden.
+(2) Anstelle schriftlicher Ausfertigungen gerichtlicher Erledigungen sowie anstelle von Gleichschriften und Rubriken von Eingaben, die elektronisch angebracht worden sind, kann das Gericht die darin enthaltenen Daten an Einschreiter, die Eingaben elektronisch anbringen (Abs.1), auch elektronisch übermitteln.
 
 ## § 89b
-<!-- {"label":"§ 89b","id":"NOR12012873","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89b","id":"NOR40007672","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 89b. (1) Der Bundesminister für Justiz hat nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch
 - 1. die Eingaben zu bestimmen, die elektronisch angebracht werden dürfen,
 - 2. die gerichtlichen Erledigungen zu bestimmen, deren Inhalt anstatt in der Form schriftlicher Ausfertigungen elektronisch übermittelt werden darf.
-(2) Die nähere Vorgangsweise bei diesen elektronischen Übermittlungen ist durch Verordnung des Bundesministers für Justiz zu regeln; dabei ist insbesondere auch festzulegen, auf welche Art und Weise nach Maßgabe der technischen Möglichkeiten der elektronischen Übermittlung zu widersprechen ist (§ 89a Abs. 2). In der Regelung kann vorgeschrieben werden, daß sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
+(2) Die nähere Vorgangsweise bei diesen elektronischen Übermittlungen ist durch Verordnung des Bundesministers für Justiz zu regeln. In der Regelung kann vorgeschrieben werden, daß sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
 <!-- {"label":"§ 89c","id":"NOR12012875","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->

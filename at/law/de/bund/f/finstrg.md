@@ -1789,6 +1789,12 @@ Zu den §§ 47 bis 49.
 (3) Die Vermutung des Rücktrittes von der Verfolgung (§ 46 Abs. 3 StPO.) ist gegenüber der Finanzstrafbehörde als Ankläger ausgeschlossen.
 (4) Die besonderen Rechte der Finanzstrafbehörde erstrecken sich auch auf gerichtlich strafbare Handlungen, die keine Finanzvergehen sind, aber mit solchen in derselben Tat zusammentreffen.
 
+## Art. 1 § 200a
+<!-- {"label":"Art. 1 § 200a","id":"NOR40007673","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+
+Zu den §§ 77 bis 81
+§ 200a. Der Finanzstrafbehörde sind gerichtliche Erledigungen und andere Schriftstücke, die ihr nach den Bestimmungen dieses Bundesgesetzes mitzuteilen sind, grundsätzlich ohne Zustellnachweis zuzustellen. Die Ladung zur Hauptverhandlung, gerichtliche Erledigungen und andere Schriftstücke, gegen die der Finanzstrafbehörde ein Rechtsmittel oder ein Rechtsbehelf zusteht, sind ihr mit Zustellnachweis (§§ 13 bis 20 des Zustellgesetzes) zuzustellen oder durch Telefax oder im elektronischen Rechtsverkehr (§ 89a GOG) zu übermitteln.
+
 ## Art. 1 § 201
 <!-- {"label":"Art. 1 § 201","id":"NOR12043232","since":"1959-01-01"} -->
 
