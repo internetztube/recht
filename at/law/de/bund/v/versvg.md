@@ -1014,6 +1014,12 @@ language_status: "official"
 
 § 158a. Auf Vereinbarungen, die von den Vorschriften des § 153, des § 154 Abs. 1 und des § 156 Abs. 2 zum Nachteil des Versicherungsnehmers abweichen, kann sich der Versicherer nicht berufen.
 
+## § 158b
+<!-- {"label":"§ 158b","id":"NOR12026583","since":"1993-02-12","amended_by":"BGBl. Nr. 90/1993"} -->
+
+**II. Besondere Vorschriften für die Pflichtversicherung.**
+§ 158b. Für eine Haftpflichtversicherung, zu deren Abschluß eine gesetzliche Verpflichtung besteht (Pflichtversicherung), gelten die besonderen Vorschriften der §§ 158c bis 158i.
+
 ## § 158c
 <!-- {"label":"§ 158c","id":"NOR12026584","since":"1959-04-06"} -->
 
@@ -1258,6 +1264,14 @@ language_status: "official"
 <!-- {"label":"§ 191","id":"NOR12026630","since":"1959-04-06"} -->
 
 § 191. Dieses Bundesgesetz tritt drei Monate nach seiner Kundmachung in Kraft.
+
+## § 191a
+<!-- {"label":"§ 191a","id":"NOR12026631","since":"1993-02-12","amended_by":"BGBl. Nr. 90/1993"} -->
+
+§ 191a. (1) § 5a, §§ 158i bis 158m und § 165a sowie § 178 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 90/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum *).
+(2) Diese Bestimmungen sind auf Versicherungsverträge, die vor dem Inkrafttreten geschlossen worden sind, nicht anzuwenden.
+________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
