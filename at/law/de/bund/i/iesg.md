@@ -184,36 +184,34 @@ Widerruf und Rückforderung
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Ausfallgeld-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach dem Ende des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 7 angeführten Fällen. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Ausfallgeld-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12110564","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 12","id":"NOR12112368","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
 
 Aufbringung der Mittel und Deckung des Aufwandes
-§ 12. (1) Der Leistungsaufwand nach diesem Bundesgesetz, gemäß Art. V des Arbeiter-Abfertigungsgesetzes und der Verwaltungsaufwand des Insolvenz-Ausfallgeld-Fonds (§ 13) werden bestritten aus:
+§ 12. (1) Der Leistungsaufwand nach diesem Bundesgesetz und der Verwaltungsaufwand des Insolvenz-Ausfallgeld-Fonds (§ 13) werden bestritten aus:
 - 1. Mitteln, die dem Insolvenz-Ausfallgeld-Fonds auf Grund übergegangener Ansprüche (§ 11) zufließen,
 - 2. Eingängen der gemäß § 16 Abs. 1 verhängten Geldstrafen,
-- 3. Zinsen aus dem Geldverkehr,
-- 4. Darlehensrückzahlungen und
-- 5. einem nach Maßgabe der gemäß Z 1 bis 4 zufließenden Mittel für die ausgeglichene Gebarung des Insolvenz-Ausfallgeld-Fonds im Sinne des Abs. 2 und 3 erforderlichen, mit Verordnung des Bundesministers für soziale Verwaltung jährlich festzusetzenden Zuschlag zu dem vom Arbeitgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages nach § 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, in jeweils geltender Fassung.
-Arbeitgeber, die dem Geltungsbereich des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972, in der jeweils geltenden Fassung für den Sachbereich der Abfertigungsregelung unterliegen, haben für Arbeitnehmer, die Anspruch auf Abfertigung nach dem Bauarbeiter- Urlaubs- und Abfertigungsgesetz haben können, einen niedrigeren Zuschlag zu entrichten; dieser Zuschlag ist mit obiger Verordnung unter Bedachtnahme darauf, daß nach § 1 Abs. 3 Z 5 für solche Abfertigungen kein Anspruch auf Insolvenz-Ausfallgeld besteht, festzusetzen. Der jeweilige Zuschlag ist vom Arbeitgeber zu tragen. Die Arbeitgeber von Personen im Sinne des § 1 Abs. 6 haben für diese Personen keinen Zuschlag zum Arbeitgeberanteil zur Arbeitslosenversicherung zu entrichten.
-(2) Zur Sicherstellung einer ausgeglichenen Gebarung des Insolvenz-Ausfallgeld-Fonds ist der durch die letzte Verordnung festgelegte Zuschlag gemäß Abs. 1 Z 5
+- 3. Zinsen aus dem Geldverkehr und
+- 4. einem nach Maßgabe der gemäß Z 1 bis 3 zufließenden Mittel für die ausgeglichene Gebarung des Insolvenz-Ausfallgeld-Fonds im Sinne der Abs. 2 und 3 erforderlichen, mit Verordnung des Bundesministers für Arbeit und Soziales jährlich festzusetzenden Zuschlag zu dem vom Arbeitgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages nach § 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, in der jeweils geltenden Fassung. Dieser Zuschlag ist vom Arbeitgeber zu tragen. Die Arbeitgeber von Personen im Sinne des § 1 Abs. 6 haben für diese Personen keinen Zuschlag zum Arbeitgeberanteil zur Arbeitslosenversicherung zu entrichten.
+(2) Zur Sicherstellung einer ausgeglichenen Gebarung des Insolvenz-Ausfallgeld-Fonds ist der durch die letzte Verordnung festgelegte Zuschlag gemäß Abs. 1 Z 4
 - 1. zu erhöhen, wenn ein Kredit (§ 13 Abs. 3) aufgenommen werden mußte bzw. der voraussichtliche Leistungsaufwand des laufenden Jahres oder des Folgejahres laut Voranschlag nicht gedeckt ist,
 - 2. zu senken, wenn sich unter Berücksichtigung des Ergebnisses der Bilanz des Vorjahres sowie des voraussichtlichen Gebarungsabschlusses des laufenden Jahres und des Folgejahres laut Voranschlag ein Überschuß ergibt, der 20 vH des durchschnittlichen Leistungsaufwandes dieser Jahre übersteigt.
 (3) Die Erhöhung des Zuschlages gemäß Abs. 2 Z 1 ist so zu bemessen, daß nach Abdeckung allfälliger Kredite (§ 13 Abs. 3) die voraussichtliche Gebarung des laufenden Jahres und des Folgejahres laut Voranschlag einen Überschuß ergibt, der 10 vH des durchschnittlichen Leistungsaufwandes dieser Jahre nicht übersteigt.
-(4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs. 1 Z 5 findet § 5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Ausfallgeld-Fonds (§ 13 Abs. 6) abzuführen.
-(5) Die Mittel des Insolvenz-Ausfallgeld-Fonds gemäß Abs. 1 Z 1 bis 5 sind für den Aufwand gemäß § 12 Abs. 1 zweckgebunden.
+(4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs. 1 Z 4 findet § 5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Ausfallgeld-Fonds (§ 13 Abs. 6) abzuführen.
+(5) Die Mittel des Insolvenz-Ausfallgeld-Fonds gemäß Abs. 1 Z 1 bis 4 sind für den Aufwand gemäß § 12 Abs. 1 zweckgebunden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12110565","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 13","id":"NOR12112370","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
 
 Insolvenz-Ausfallgeld-Fonds
 § 13. (1) Die Mittel gemäß § 12 Abs. 1 sind einem Insolvenz-Ausfallgeld-Fonds (im folgenden „Fonds'' bezeichnet) zuzuführen. Dieser Fonds wird beim Bundesministerium für soziale Verwaltung eingerichtet und besitzt Rechtspersönlichkeit. Der Fonds wird vom Bundesminister für soziale Verwaltung vertreten. Überträgt der Bundesminister für soziale Verwaltung die Verwaltung des Fonds durch Geschäftsordnung an Bundesdienststellen, so hat der Fonds dem Bund den dadurch entstehenden Verwaltungsaufwand jährlich im nachhinein zu vergüten. Die Vergütung wird mit dem 14fachen Jahresbezug eines Beamten der Allgemeinen Verwaltung der Dienstklasse V, Gehaltsstufe 2, einschließlich der Verwaltungsdienstzulage, festgesetzt.
 (2) Der Fonds hat für jedes Geschäftsjahr (Kalenderjahr) einen Voranschlag und ein Bilanz zu erstellen sowie einen Geschäftsbericht zu verfassen. Der Voranschlag muß jeweils bis zum 30. Juni des dem Geschäftsjahr vorangehenden Kalenderjahres, die Bilanz und der Geschäftsbericht bis 30. Juni des dem Geschäftsjahr folgenden Kalenderjahres vorliegen. Die Bilanz ist im „Amtsblatt zur Wiener Zeitung'' zu veröffentlichen.
 (3) Der Fonds ist ermächtigt, zur Überbrückung finanzieller Bedeckungsschwierigkeiten Kredite aufzunehmen.
 (4) Unbeschadet der Vertretung durch die Finanzprokuratur ist der Insolvenz-Ausfallgeld-Fonds ermächtigt, insbesondere für die Geltendmachung und weitere Verfolgung seiner Ansprüche im Sinne des § 11 Abs. 1 hiefür geeignete physische und juristische Personen heranzuziehen bzw. zu beauftragen. Die diesbezüglichen Kosten trägt der Insolvenz-Ausfallgeld-Fonds, wobei der Fonds der Finanzprokuratur für ihre Vertretungsbemühungen jährlich im nachhinein eine Vergütung zu entrichten hat. Die Vergütung wird mit dem 14fachen Jahresbezug eines Beamten der Allgemeinen Verwaltung der Dienstklasse V, Gehaltsstufe 2, einschließlich der Verwaltungsdienstzulage, festgesetzt.
-(5) Der Fonds kann seine Forderungen (§§ 9 und 11) stunden, deren Abstattung in Raten bewilligen und auf seine Forderungen ganz oder teilweise verzichten, wobei die einschlägigen haushaltsrechtlichen Vorschriften des Bundes unter Bedachtnahme auf die §§ 222 Abs. 3, 235 und 236 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in jeweils geltender Fassung, sinngemäß anzuwenden sind; Stundungszinsen sind nicht auszubedingen.
+(5) Der Fonds kann seine Forderungen (§§ 9 und 11) stunden, deren Abstattung in Raten bewilligen und auf seine Forderungen ganz oder teilweise verzichten, wobei die einschlägigen haushaltsrechtlichen Vorschriften des Bundes unter Bedachtnahme auf die §§ 222 Abs. 3, 235 und 236 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in jeweils geltender Fassung, sinngemäß anzuwenden sind.
 (6) Die Mittel des Fonds sind derart anzulegen, daß sie zur Deckung des Aufwandes jederzeit herangezogen werden können.
 (7) Der Fonds ist von den Stempel- und Rechtsgebühren sowie den Gerichts- und Justizverwaltungsgebühren befreit.
 (8) Hinsichtlich der nachstehenden Angelegenheiten von grundsätzlicher Bedeutung sind die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu hören:
-- 1. vor Erlassung einer Verordnung über Höhe und Änderung des Zuschlages gemäß § 12 Abs. 1 Z 5;
+- 1. vor Erlassung einer Verordnung über Höhe und Änderung des Zuschlages gemäß § 12 Abs. 1 Z 4;
 - 2. vor Erstellung des Voranschlages, des Rechnungsabschlusses und des Geschäftsberichtes gemäß § 13 Abs. 2;
 - 3. vor Erlassung von Durchführungsrichtlinien grundsätzlicher Art, insbesondere hinsichtlich der gesicherten Ansprüche im Sinne des § 1 Abs. 2 Z 4.
 
@@ -235,14 +233,21 @@ Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 (4) Wird ein Zwangsausgleich oder Ausgleich nicht erfüllt und werden von den Sozialversicherungsträgern noch aushaftende Dienstnehmerbeitragsanteile in einem nachfolgenden Konkursverfahren geltend gemacht, so hat die Verrechnung nach den Abs. 2 und 3 erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 und bei der Abweisung des Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens nach Abs. 3 Z 4 zu erfolgen. Erlischt die Geschäftsaufsicht durch Eröffnung des Ausgleichs- oder Konkursverfahrens, so hat die Verrechnung erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 bzw. mit der Erfüllung des Ausgleiches gemäß Abs. 3 Z 2 zu erfolgen; der erste Satz ist sinngemäß anzuwenden.
 (5) Auf die Jahresabrechnung nach Abs. 3 hat der Fonds dem Sozialversicherungsträger monatlich Abschlagszahlungen im Ausmaß von je einem Zwölftel der Summe der Vorjahresabrechnungen zu gewähren.
 
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR12112371","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
+
+Ersatz von Abfertigungszahlungen an die Bauarbeiter-Urlaubs- und
+Abfertigungskasse
+§ 13b. Der Insolvenz-Ausfallgeld-Fonds hat der Bauarbeiter-Urlaubs- und Abfertigungskasse jene Abfertigungszahlungen zu ersetzen, die diese gemäß der Abschnitte I und III des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972, in jeweils geltender Fassung, an einen Arbeitnehmer zur Auszahlung gebracht hat, wenn dieser zuletzt bei einem Arbeitgeber beschäftigt war, der im Sinne des § 1 Abs. 1 insolvent ist. Hat die Bauarbeiter-Urlaubs- und Abfertigungskasse die Arbeitnehmer eines solchen Arbeitgebers zur Gänze abgerechnet, so hat sie diese ausbezahlten Beträge unter Anfügung der entsprechenden Nachweise kalendervierteljährlich beim Insolvenz-Ausfallgeld-Fonds geltend zu machen.
+
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12098265","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12112372","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
 
 Rechtshilfe und Auskunftspflicht
 § 14. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse sowie die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sind verpflichtet, die Bundesämter für Soziales und Behindertenwesen und die Gerichte in der Erfüllung ihrer Aufgaben gemäß diesem Bundesgesetz zu unterstützen.
 (2) Der Arbeitgeber, der Arbeitnehmer und die Personen, die Einblick in die Arbeitsentgeltunterlagen haben oder hatten, sowie alle Behörden, Ämter, Träger der Sozialversicherung und die Bauarbeiter-Urlaubs- und Abfertigungskasse sind verpflichtet, dem Masseverwalter (Ausgleichsverwalter) unverzüglich alle Auskünfte zu erteilen, die er für Erklärungen nach § 6 Abs. 5 benötigt.
 (3) Der Arbeitgeber, der Masseverwalter (Ausgleichsverwalter), die Arbeitnehmer sowie die Personen, die Einblick in die Arbeitsentgeltunterlagen haben oder hatten, sind verpflichtet, dem Bundesamt für Soziales und Behindertenwesen bzw. dessen Beauftragten (§ 13 Abs. 4) sowie den Gerichten alle Auskünfte zu erteilen, die zur Durchführung dieses Bundesgesetzes erforderlich sind.
-(4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, auf automationsunterstütztem Wege gespeicherte Daten (§ 31 Abs. 3 Z 15 ASVG) über die Versicherungszeiten des Arbeitnehmers beim insolventen Arbeitgeber im Sinne des § 1 Abs. 1 und die Beträge, mit denen der Arbeitnehmer von diesem Arbeitgeber versichert worden ist, an die Bundesämter für Soziales und Behindertenwesen und Gerichte sowie an das Bundesministerium für soziale Verwaltung zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben bilden.
+(4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, auf automationsunterstütztem Wege gespeicherte Daten (§ 31 Abs. 4 Z 3 ASVG) über die Versicherungszeiten des Arbeitnehmers beim insolventen Arbeitgeber im Sinne des § 1 Abs. 1 und die Beträge, mit denen der Arbeitnehmer von diesem Arbeitgeber versichert worden ist, an die Bundesämter für Soziales und Behindertenwesen und Gerichte sowie an das Bundesministerium für soziale Verwaltung zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben bilden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098266","since":"1978-01-01"} -->
@@ -260,18 +265,18 @@ Strafbestimmungen
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Insolvenz-Ausfallgeld-Fonds zu.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12098268","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 17","id":"NOR12112369","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
 
-Übergangsbestimmungen
-§ 17. (1) Dieses Bundesgesetz ist erstmals anzuwenden, wenn der Konkurs über das Vermögen des Arbeitgebers (ehemaligen Arbeitgebers) nach dem 31. Dezember 1975 eröffnet und am 31. Dezember 1977 noch nicht abgeschlossen worden ist. § 1 Abs. 1 Z 1 bis 3 gelten entsprechend.
-(2) Ansprüche im Sinne des § 1 Abs. 2 aus der Zeit vor dem Inkrafttreten dieses Bundesgesetzes sind so weit gesichert, als die Fälligkeit nach dem 31. Dezember 1974 eingetreten ist.
-(3) Die Frist nach § 6 Abs. 1 endet frühestens 90 Tage nach dem Inkrafttreten dieses Bundesgesetzes. Anträge nach diesem Bundesgesetz können jedoch bereits ab dem 1. Oktober 1977 gestellt werden.
+**Übergangsbestimmungen**
+§17. (1) Dieses Bundesgesetz ist erstmals anzuwenden, wenn der Konkurs über das Vermögen des Arbeitgebers (ehemaligen Arbeitgebers) nach dem 31.Dezember 1975 eröffnet und am 31.Dezember 1977 noch nicht abgeschlossen worden ist. §1 Abs.1 Z1 bis 3 gelten entsprechend.
+(2) Ansprüche im Sinne des §1 Abs.2 aus der Zeit vor dem Inkrafttreten dieses Bundesgesetzes sind so weit gesichert, als die Fälligkeit nach dem 31.Dezember 1974 eingetreten ist.
+(3) Die Frist nach §6 Abs.1 endet frühestens 90 Tage nach dem Inkrafttreten dieses Bundesgesetzes. Anträge nach diesem Bundesgesetz können jedoch bereits ab dem 1.Oktober 1977 gestellt werden.
 (4) Ist ein Insolvenzverfahren vor dem Inkrafttreten dieses Bundesgesetzes eröffnet worden, so hat das Bundesamt für Soziales und Behindertenwesen die zur Beurteilung des Anspruches notwendigen Unterlagen von Amts wegen zu beschaffen, sofern deren Beibringung dem Antragsteller unzumutbar ist.
-(5) Der vom Arbeitgeber zu tragende Zuschlag gemäß § 12 Abs. 1 Z 5 wird bis zum Inkrafttreten der gemäß § 12 Abs. 1 Z 5 erstmals zu erlassenden Verordnung mit 0,1 v. H. festgesetzt.
-(6) Der Reservefonds der Arbeitslosenversicherung (§ 64 AlVG 1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31. Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
+(5) Der vom Arbeitgeber zu tragende Zuschlag gemäß §12 Abs.1 Z4 wird bis zum Inkrafttreten der gemäß §12 Abs.1 Z4 erstmals zu erlassenden Verordnung mit 0,1v.H. festgesetzt.
+(6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12110566","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 17a","id":"NOR12112373","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -280,6 +285,9 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (4) § 1 Abs. 2 Z 4 lit. g, § 1 Abs. 3 Z 2, § 1 Abs. 3 Z 3a, § 1 Abs. 4, § 5 Abs. 4, § 6 Abs. 1, § 7 Abs. 1, § 7 Abs. 6a, § 11 Abs. 3 und § 13 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1994 treten mit 1. März 1994 in Kraft. Sie sind, mit Ausnahme des § 5 Abs. 4, nicht anzuwenden, wenn der Beschluß über die Eröffnung oder der sonst nach § 1 Abs. 1 Z 1 bis 7 maßgebliche Beschluß vor dem genannten Zeitpunkt gefaßt worden ist. § 7 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 153/1994 ist überdies nur für Vorfinanzierungen, die für Zeiträume nach dem 28. Februar 1994 gewährt wurden, anzuwenden.
 (5) Die §§ 1a Abs. 3, 4, 5, 6 Abs. 1, 3 und 4, 7 Abs. 1, 2, 4 und 6, 8 Abs. 2, 10, 13 Abs. 5, 14 Abs. 1, 3, und 4 und 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 2 lit. a des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen regionalen Geschäftsstellen und Landesgeschäftsstellen des Arbeitsmarktservice.
 (6) § 1 Abs. 6 Z 3, 4 und 5, § 12 Abs. 1 Z 5 und Abs. 4 sowie § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft. Sie sind, mit Ausnahme des § 12 Abs. 1 Z 5 und Abs. 4 sowie § 13 Abs. 2 nicht anzuwenden, wenn der Beschluß über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 7 vor dem 1. Mai 1995 gefaßt wurde.
+(7) § 3 Abs. 5 und 6 und § 7 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 treten mit 1. Jänner 1997 in Kraft. Sie sind auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 7 nicht anzuwenden, die vor dem 1. Jänner 1997 gefaßt wurden.
+(8) § 12 Abs. 1, § 12 Abs. 2, § 12 Abs. 4, § 12 Abs. 5, § 13 Abs. 5, § 13 Abs. 8 Z 1, § 13b und § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 treten mit Beginn der Beitragsperiode 1997 in Kraft. Gewährte Darlehen nach § 12 Abs. 1 Z 4 in Verbindung mit § 13 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. Nr. 754/1996 sind nach den bisherigen Bestimmungen abzuwickeln.
+(9) Der vom Arbeitgeber zu tragende Zuschlag gemäß § 12 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 wird für das Beitragsjahr 1997 mit 0,7 vH festgesetzt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
