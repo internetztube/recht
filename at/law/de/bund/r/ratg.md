@@ -137,9 +137,9 @@ Bezirksgerichte fallen ...................... mit 30 000 S,
 b) wegen anderer Vergehen und wegen Verbrechen . mit 60 000 S.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40016650","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40022112","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 11. Bei Anträgen auf Kostenbestimmung und bei Kostenrekursen dient als Bemessungsgrundlage gegenüber dem Gegner der Kostenbetrag, dessen Zuspruch oder Aberkennung ersiegt wird, gegenüber der eigenen Partei der Betrag, dessen Zuspruch oder Aberkennung beantragt wird. Übersteigt der ersiegte oder aberkannte Kostenbetrag nicht 1 300 S, so besteht gegenüber dem Gegner nur ein Anspruch auf Ersatz der Barauslagen.
+§ 11. Bei Anträgen auf Kostenbestimmung und bei Kostenrekursen dient als Bemessungsgrundlage gegenüber dem Gegner der Kostenbetrag, dessen Zuspruch oder Aberkennung ersiegt wird, gegenüber der eigenen Partei der Betrag, dessen Zuspruch oder Aberkennung beantragt wird. Übersteigt der ersiegte oder aberkannte Kostenbetrag nicht 1 300 S, so besteht gegenüber dem Gegner nur ein Anspruch auf Ersatz der Barauslagen. Erster und zweiter Satz gelten sinngemäß auch für Kostenrekursbeantwortungen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40016651","since":"1981-03-10","amended_by":"BGBl. Nr. 116/1981"} -->
@@ -300,7 +300,7 @@ Schluß- und Übergangsbestimmungen
 (Anm.: Z 10 und 11 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40019030","since":"2001-07-01","amended_by":"BGBl. II Nr. 227/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40022113","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Tarif**
 **Tarifpost 1**
@@ -431,7 +431,7 @@ alle Schriftsätze, soweit sie nicht unter Tarifpost 1 oder 2 fallen;
   - b) Schriftsätze, in denen ein Absonderungs- oder ein Aussonderungsrecht geltend gemacht wird;
 - 5. in allen Verfahren:
   - a) Anträge auf Erlassung einstweiliger Verfügungen, Äußerungen des Gegners der gefährdeten Partei zu solchen Anträgen und Widersprüche gegen die bewilligte einstweilige Verfügung;
-  - b) Kostenrekurse:
+  - b) Kostenrekurse und Kostenrekursbeantwortungen:
 bei einer Bemessungsgrundlage
 bis einschließlich 500 S 320 S,
 über 500 S bis einschließlich 1 000 S 480 S,
@@ -463,7 +463,7 @@ für alle Tagsatzungen, soweit sie nicht unter Tarifpost 2 fallen;
 für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 190 721 S,
 für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 95 361 S.
 **B**
-I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Vorstellungen, Rekurse, soweit sie nicht unter Abschnitt A oder C fallen, Rekursbeantwortungen, soweit sie nicht unter Abschnitt C fallen, und Beschwerden:
+I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Vorstellungen, Rekurse und Rekursbeantwortungen, soweit sie nicht unter Abschnitt A oder C fallen, sowie Beschwerden:
 bei einer Bemessungsgrundlage
 bis einschließlich 500 S 400 S,
 über 500 S bis einschließlich 1 000 S 598 S,
@@ -507,7 +507,7 @@ bis einschließlich 500 S 480 S,
 über 100 000 S bis einschließlich 140 000 S 4 771 S,
 über 140 000 S bis einschließlich 500 000 S
 für je angefangene weitere 20 000 S um 480 S mehr,
-- über 500 000 S bis einschließlich 5 000 000 S
+über 500 000 S bis einschließlich 5 000 000 S
 überdies vom Mehrbetrag
 über 500 000 S 1,5 vT,
 über 5 000 000 S
@@ -566,8 +566,7 @@ bis einschließlich 1 000 S 37 S,
 über 10 000 S bis einschließlich 25 000 S 83 S,
 über 25 000 S bis einschließlich 40 000 S 98 S,
 über 40 000 S
-für je angefangene weitere 20 000 S um 29 S mehr
-jedoch nie mehr als 957 S.
+für je angefangene weitere 20 000 S um 29 S mehr, jedoch nie mehr als 957 S.
 **Tarifpost 6**
 Für die Verfassung und Abfertigung von Briefen anderer Art, mit Ausnahme solcher, die sich als Rechtsgutachten oder Vertragsurkunden darstellen:
 das Doppelte der in Tarifpost 5 festgesetzten Entlohnung, jedoch nie mehr als 1 911 S.
@@ -580,7 +579,6 @@ außerdem kann die Vergütung für die Benützung eines Massenbeförderungsmitte
 (3) Nach Abs. 2 sind auch solche außerhalb der Kanzlei verrichteten Geschäfte zu entlohnen, die unter keine andere Tarifpost fallen und regelmäßig durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter vorgenommen werden, z. B. Aktenstudium bei Behörden, Kommissionen zum Referenten, Vornahme eines außergerichtlichen Augenscheins zu Informationszwecken u. dgl.
 **Tarifpost 8**
 (1) Für Besprechungen aller Art, auch im Fernsprechwege, gebührt für jede, wenn auch nur begonnene halbe Stunde:
-bei einer Bemessungsgrundlage
 bis einschließlich 1 000 S 133 S,
 über 1 000 S bis einschließlich 2 500 S 196 S,
 über 2 500 S bis einschließlich 5 000 S 260 S,
