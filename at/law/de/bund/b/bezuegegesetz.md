@@ -26,6 +26,13 @@ Artikel I
 § 2. (1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen.
 (2) Mit dem Ausscheiden aus der Funktion erlischt der Bezugsanspruch.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160007","since":"1983-02-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 51/1983, zu § 25 Abs. 1, BGBl. Nr. 273/1972)**
+Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. Feber 1983 aus ihrer Funktion ausgeschieden sind, ist weiterhin § 25 Abs. 1 des Bezügegesetzes in der am 31. Jänner 1983 geltenden Fassung anzuwenden.
+
 ## Art. 2 § 3
 <!-- {"label":"Art. 2 § 3","id":"NOR12007550","since":"1972-07-01"} -->
 
@@ -71,6 +78,19 @@ Artikel I
 <!-- {"label":"Art. 2 § 11","id":"NOR12007558","since":"1972-07-01"} -->
 
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
+
+## Art. 2 § 12
+<!-- {"label":"Art. 2 § 12","id":"NOR12007559","since":"1983-02-01","amended_by":"BGBl. Nr. 51/1983"} -->
+
+§ 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
+(2) Der monatliche Pensionsbeitrag beträgt für die Mitglieder des Nationalrates und des Bundesrates 13 vH, für die übrigen im § 1 Abs. 1 genannten Organe 16 vH des Bezuges und der Sonderzahlungen.
+(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß § 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
+- a) für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 5 v. H.,
+- b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v. H.,
+- c) für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6 v. H.,
+- d) für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5 v. H.,
+- e) für Zeiten vom 1. Jänner 1981 an 7 v. H.
+der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR12007560","since":"1972-07-01"} -->
@@ -130,6 +150,23 @@ ABSCHNITT II
 Artikel IV
 § 24. (1) Einem Mitglied des Nationalrates oder des Bundesrates gebührt nach Maßgabe der folgenden Bestimmungen auf Antrag ein monatlicher Ruhebezug, wenn die ruhebezugsfähige Gesamtzeit (§ 25 Abs. 2) mindestens zehn Jahre beträgt.
 (2) Der § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
+
+## Art. 4 § 25
+<!-- {"label":"Art. 4 § 25","id":"NOR12007572","since":"1983-02-01","amended_by":"BGBl. Nr. 51/1983"} -->
+
+§ 25. (1) Der Ruhebezug wird auf der Grundlage des nachstehend festgelegten Bezuges und der ruhebezugsfähigen Gesamtdienstzeit ermittelt. Bei der Ermittlung ist von dem Bezug auszugehen, der sich unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen sowie einer allfälligen Amtszulage (§§ 3, 4 und 8 Abs. 1) ergibt. Eine Amtszulage ist bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie bei Mitgliedern des Bundesrates mindestens ein Jahr, bei Mitgliedern des Nationalrates mindestens drei Jahre während der ruhebezugsfähigen Gesamtdienstzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen. Hat ein Mitglied des Bundesrates früher auch dem Nationalrat angehört, dann bildet der Bezug eines Mitgliedes des Nationalrates die Ermittlungsgrundlage, jedoch ohne Hinzurechnung einer allfälligen Amtszulage.
+(2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
+- a) der Zeit der Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates,
+- b) der Zeit der Funktionsausübung als Mitglied eines Landtages, wenn für diese Zeit ein Beitrag nach § 12 Abs. 3 geleistet wird,
+- c) der nach Abs. 3 angerechneten Zeit,
+- d) den nach Abs. 4 angerechneten Zeiten,
+- e) den nach Abs. 5 zugerechneten Zeiträumen.
+Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
+(3) Die Zeit von 1934 bis 1945 ist zur Gänze anzurechnen, wenn das Mitglied des Nationalrates oder des Bundesrates im Jahre 1934
+Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den Wahlen im Jahre 1945 neuerlich als Mitglied des Nationalrates oder Landtages gewählt beziehungsweise von einem neugewählten Landtag in den Bundesrat entsendet wurde.
+(4) Zeiten, die ein Mitglied des Nationalrates oder des Bundesrates vor der Funktionsausübung als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft, als Präsident oder Vizepräsident des Rechnungshofes zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
+(5) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde der Präsident des Nationalrates, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+(6) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung der Bestimmungen des § 6 Abs. 3 des Pensionsgesetzes 1965 in vollen Jahren auszudrücken.
 
 ## Art. 4 § 26
 <!-- {"label":"Art. 4 § 26","id":"NOR12007573","since":"1972-07-01"} -->
