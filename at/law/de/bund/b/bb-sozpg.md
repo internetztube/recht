@@ -40,7 +40,7 @@ Der Zustimmung nach Z 1 beigefügte Bedingungen machen die Zustimmung rechtsunwi
 (3) Der Beamte kann die Erklärung nach Abs. 1 Z 2 nicht widerrufen. Er ist zu dem in der Erklärung angegebenen Datum in den Ruhestand zu versetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40014678","since":"2001-01-01","amended_by":"BGBl. I Nr. 6/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40048643","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Ersatzbetrag und Beitrag zur Deckung des Pensionsaufwandes**
 § 4. (1) Besteht eine bundesgesetzliche Verpflichtung der ausgegliederten Einrichtung, dem Bund einen Beitrag zur Deckung des Pensionsaufwandes für die ihr zur Dienstleistung zugewiesenen Beamten zu leisten, so hat die ausgegliederte Einrichtung dem Bund anstelle dieses Beitrages anlässlich jeder Karenzierung nach § 3 einen Ersatzbetrag von 140 734 S (10 227,5 Euro) zu leisten.
@@ -97,15 +97,14 @@ anzuwenden. § 113c des Gehaltsgesetzes 1956 in der ab 1. Jänner 2003 geltenden
 § 9. Die ausgegliederte Einrichtung kann ihr zur Dienstleistung zugewiesenen Beamten wegen besonderer Leistungen nicht ruhegenussfähige Zuschläge zum Monatsbezug zahlen. Von diesen Zuschlägen ist von der ausgegliederten Einrichtung kein Beitrag zur Deckung des Pensionsaufwandes an den Bund zu leisten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40020053","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40043221","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übergangsbestimmungen**
 § 10. (1) Auf Beamte, die am 31. Dezember 2000 nach § 2 dieses Bundesgesetzes in der an diesem Tag geltenden Fassung karenziert waren, sind dieses Bundesgesetz in der am 31. Dezember 2000 geltenden Fassung sowie die Betriebsvereinbarungen nach § 4 Abs. 1 und 2 in der am 31. Dezember 2000 geltenden Fassung weiter anzuwenden.
 (2) Ersatzbeträge nach § 3 Abs. 1 in der am 31. Dezember 2000 geltenden Fassung, die bereits vor dem 1. September 2000 geleistet worden sind, sind von der Valorisierung nach § 3 Abs. 2 in der am 31. Dezember 2000 geltenden Fassung ausgenommen.
-(3) Für einen am 1. Oktober 2000 in einen Karenzurlaub nach § 2 in der am 31. Dezember 2000 geltenden Fassung befindlichen Beamten tritt an die Stelle des in seiner Erklärung nach § 2 Abs. 1 Z 2 in der am 31. Dezember 2000 geltenden Fassung festgelegten Monatsletzten derjenige Monatsletzte, zu dem der Beamte frühestmöglich seine Versetzung in den Ruhestand durch Erklärung (§ 15 in Verbindung mit §§ 236b oder 236c BDG 1979) bewirken kann. Dies gilt nicht, wenn sich dadurch ein früheres als das in der Erklärung bezeichnete Datum des Ausscheidens aus dem Dienststand ergeben würde. § 236c Abs. 4 BDG 1979 ist nur auf Beamte anzuwenden, die am 30. Juni 2000 bereits ihr 59. Lebensjahr vollendet haben.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 (4) Für die im Abs. 3 angeführten Beamten ersetzt der Bund der ausgegliederten Einrichtung, der der Beamte zur Dienstleistung zugewiesen ist, den aus Leistungen nach § 4 Abs. 1 und 2 in der am 31. Dezember 2000 geltenden Fassung resultierenden Aufwand ab dem jeweiligen Monatsersten, zu dem der Ruhegenuss auf Grund der gemäß § 2 Abs. 1 Z 2 in der am 31. Dezember 2000 geltenden Fassung abgegebenen Erklärung angefallen wäre.
-(5) Für nicht von Abs. 3 erfasste Beamte, die ihr 55. Lebensjahr spätestens am 31. Dezember 2002 vollenden werden, tritt an die Stelle des im § 3 Abs. 1 angeführten 678. Lebensmonats der
-660. Lebensmonat. Im Fall einer Karenzierung eines solchen Beamten vor dem vollendeten 678. Lebensmonat erhöht sich der von der ausgegliederten Einrichtung nach § 4 zu leistende Ersatzbetrag um 30%.
+(5) Für nicht von Abs. 3 erfasste Beamte, die ihr 55. Lebensjahr spätestens am 31. Dezember 2002 vollenden werden, tritt an die Stelle des im § 3 Abs. 1 angeführten 678. Lebensmonats der 660. Lebensmonat. Im Fall einer Karenzierung eines solchen Beamten vor dem vollendeten 678. Lebensmonat erhöht sich der von der ausgegliederten Einrichtung nach § 4 zu leistende Ersatzbetrag um 30%.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40014685","since":"2001-01-01","amended_by":"BGBl. I Nr. 6/2001"} -->
@@ -266,7 +265,7 @@ ab Zustellung der Mitteilung nach § 22a Abs. 2 zustimmt. § 3 Abs. 3 und § 7 d
 (2) Die §§ 17 Abs. 2 bis 4 und 17a sind anzuwenden.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40033191","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 22c","id":"NOR40024790","since":"2001-12-29","amended_by":"BGBl. I Nr. 155/2001"} -->
 
 **2. Unterabschnitt**
 **Vorruhestand für Vertragsbedienstete, deren Arbeitsplätze**
@@ -293,7 +292,7 @@ ab Zustellung der Mitteilung nach § 22c Abs. 2 zustimmt. § 8a Abs. 1 zweiter S
 (2) § 21 Abs. 2 bis 4 ist anzuwenden.
 
 ## § 22e
-<!-- {"label":"§ 22e","id":"NOR40035492","since":"2002-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 22e","id":"NOR40048641","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **3. Unterabschnitt**
 **Karenzurlaub**
@@ -312,7 +311,7 @@ ab Zustellung der Mitteilung nach § 22c Abs. 2 zustimmt. § 8a Abs. 1 zweiter S
 (5) § 67 Abs. 3 des Einkommensteuergesetzes 1988 ist anzuwenden.
 
 ## § 22g
-<!-- {"label":"§ 22g","id":"NOR40043222","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 22g","id":"NOR40024794","since":"2001-12-29","amended_by":"BGBl. I Nr. 155/2001"} -->
 
 **Vorzeitiger Ruhestand**
 § 22g. (1) Der Beamte ist auf seinen schriftlichen Antrag, aus dem Dienststand ausscheiden zu wollen, frühestens mit Ablauf des Monats, in dem er sein 55. Lebensjahr vollendet, in den Ruhestand zu versetzen, wenn kein wichtiger dienstlicher Grund entgegensteht. Der Antrag ist spätestens einen Monat vor dem beabsichtigten Wirksamkeitstermin abzugeben und hat bei sonstiger Unwirksamkeit den beabsichtigten Wirksamkeitstermin der Versetzung in den Ruhestand zu enthalten.
@@ -350,7 +349,7 @@ Ist am 1. Juli 2003 noch kein rechtskräftiger Bescheid über die Versetzung in 
 (6) (Anm.: richtig: (8)) § 22e sowie die Aufhebung des § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40024797","since":"2002-01-01","amended_by":"BGBl. I Nr. 155/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40061807","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Übergangsbestimmungen**
 § 25. (1) Auf Ersatzbeträge nach § 3 Abs. 1 in der am 31. Dezember 2000 geltenden Fassung, die am 1. Jänner 2001 noch nicht geleistet waren, ist § 3 Abs. 1 und 2 in der ab 30. Dezember 1997 geltenden Fassung weiter anzuwenden.
