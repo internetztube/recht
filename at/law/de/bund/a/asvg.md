@@ -93,7 +93,11 @@ language_status: "official"
 (4) Den Dienstnehmern stehen im Sinne dieses Bundesgesetzes Personen gleich, die sich auf Grund freier Dienstverträge auf bestimmte oder unbestimmte Zeit zur Erbringung von Dienstleistungen verpflichten, und zwar für
 - 1. einen Dienstgeber im Rahmen seines Geschäftsbetriebes, seiner Gewerbeberechtigung, seiner berufsrechtlichen Befugnis (Unternehmen, Betrieb usw.) oder seines statutenmäßigen Wirkungsbereiches (Vereinsziel usw.), mit Ausnahme der bäuerlichen Nachbarschaftshilfe,
 - 2. eine Gebietskörperschaft oder eine sonstige juristische Person des öffentlichen Rechts bzw. die von ihnen verwalteten Betriebe, Anstalten, Stiftungen oder Fonds (im Rahmen einer Teilrechtsfähigkeit),
-wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wesentlichen persönlich erbringen und über keine wesentlichen eigenen Betriebsmittel verfügen, sofern sie auf Grund dieser Tätigkeit nicht bereits gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes oder gemäß § 2 Abs. 1 und 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger versichert sind oder sofern es sich nicht um eine (Neben)Tätigkeit im Sinne des § 19 Abs. 1 Z 1 lit. f des Beamten-Kranken- und Unfallversicherungsgesetzes handelt oder sofern diese Personen nicht eine freiberufliche Tätigkeit, die die Zugehörigkeit zu einer gesetzlichen beruflichen Vertretung (Kammer) begründet, ausüben.
+wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wesentlichen persönlich erbringen und über keine wesentlichen eigenen Betriebsmittel verfügen; es sei denn,
+- a) dass sie auf Grund dieser Tätigkeit bereits nach § 2 Abs. 1 Z 1 bis 3 oder nach § 3 Abs. 3 GSVG oder nach § 2 Abs. 1 und 2 FSVG versichert sind oder
+- b) dass es sich bei dieser Tätigkeit um eine (Neben-)Tätigkeit nach § 19 Abs. 1 Z 1 lit. f B-KUVG handelt oder
+- c) dass eine freiberufliche Tätigkeit, die die Zugehörigkeit zu einer gesetzlichen beruflichen Vertretung (Kammer) begründet, ausgeübt wird oder
+- d) dass es sich um eine Tätigkeit als Kunstschaffender, insbesondere als Künstler im Sinne des § 2 Abs. 1 des Künstler-Sozialversicherungsfondsgesetzes, handelt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 39/1997)
 (6) Eine Pflichtversicherung gemäß Abs. 1 schließt für dieselbe Tätigkeit (Leistung) eine Pflichtversicherung gemäß Abs. 4 aus.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
@@ -112,6 +116,9 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 3a. Bedienstete des Bundes,
   - a) deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird oder
   - b) auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
+- 3b. Bedienstete der Länder, Gemeindeverbände und Gemeinden,
+  - a) deren auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruhendes Dienstverhältnis nach Ablauf des 31. Dezember 2000 begründet wird oder
+  - b) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
 - 4. Universitäts(Hochschul)assistenten, soweit sie nicht unter Z 3 fallen, und die Angestellten des Dorotheums, soweit sie im pragmatischen Dienstverhältnis stehen oder der vom Vorstand des Dorotheums erlassenen und vom Kuratorium genehmigten Dienstordnung unterliegen;
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 139/1997)
 - 6. die ständigen Arbeiter des Hauptmünzamtes, die den Bestimmungen über die Ruhe- und Versorgungsgenüsse der Münzarbeiterschaft sowie deren Hinterbliebenen unterstellt sind;
@@ -124,7 +131,8 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - b) die gemäß § 8 Abs. 1 Z 1 lit. e in der Krankenversicherung teilversichert sind;
 - 12. in einem befristeten öffentlich-rechtlichen Dienstverhältnis ohne Pensionsanwartschaft zu einem Land (zur Gemeinde Wien) stehende Mitglieder von unabhängigen Verwaltungssenaten, wenn sie zum Zweck der Ausübung der Mitgliedschaft zum unabhängigen Verwaltungssenat in einem pensionsversicherungsfreien Dienstverhältnis gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und die Zeit dieses Karenzurlaubes für den Ruhegenuß wirksam ist;
 - 13. Erntehelfer nach § 18 Abs. 3 Z 2 des Fremdengesetzes 1997, BGBl. I Nr. 75;
-(Anm.: Z 14 und 15 aufgehoben durch BGBl. I Nr. 139/1997)
+- 14. Rechtsanwälte hinsichtlich einer Beschäftigung, die die Teilnahme an der Versorgungseinrichtung einer Rechtsanwaltskammer begründet;
+(Anm.: Z 15 aufgehoben durch BGBl. I Nr. 139/1997)
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn es
 - 1. für eine kürzere Zeit als einen Kalendermonat vereinbart ist und für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens 287 S (Anm. 1), insgesamt jedoch von höchstens 3 740 S (Anm. 2) gebührt oder
 - 2. für mindestens einen Kalendermonat oder auf unbestimmte Zeit vereinbart ist und im Kalendermonat kein höheres Entgelt als 3 740 S (Anm. 2) gebührt.
@@ -136,10 +144,8 @@ Auch gilt eine Beschäftigung als Hausbesorger nach dem Hausbesorgergesetz, BGBl
 - – eines Karenzurlaubes gemäß den §§ 15, 15a, 15b und 15d MSchG und den §§ 2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, bei Anspruch auf Wochengeld bzw. auf Karenzgeld nach dem Karenzgeldgesetz (KGG), BGBl. I Nr. 47/1997.
 An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 305 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 313 S
-Anm. 2: für 2000: 3 977 S
-für 2001: 4 076 S)
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 313 S
+Anm. 2: für 2001: 4 076 S)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
@@ -156,7 +162,7 @@ für 2001: 4 076 S)
   - b) die angelobten Arbeiter der „Österreichischen Staatsdruckerei“, die der für diese Arbeiter geltenden Vorschrift über die Ruhe- und Versorgungsgenüsse in der jeweils geltenden Fassung unterstellt sind;
   - c) Personen, die bei der Post- und Telegraphenverwaltung in einem vertraglichen Dienstverhältnis stehen und Teilnehmer am ehemaligen Provisionsfonds für Postboten und ihre Hinterbliebenen, BGBl. Nr. 375/1926, waren, sofern sie in die Provisionsanwartschaft des Bundes rückübernommen wurden;
   - d) die provisionsberechtigten ständigen Forstarbeiter der Österreichischen Bundesforste;
-  - e) die Rechtsanwaltsanwärter;
+  - e) die angestellten Rechtsanwälte und die Rechtsanwaltsanwärter;
   - f) die Erntehelfer nach § 18 Abs. 3 Z 2 des Fremdengesetzes 1997;
 - 2. in der Unfall- und Pensionsversicherung
   - a) Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z. 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
@@ -171,7 +177,10 @@ für 2001: 4 076 S)
 - 4. in der Pensionsversicherung
   - a) die Vertragsbediensteten des Bundes, deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird;
   - b) Beamte, auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
-  - c) die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter.
+  - c) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
+    - aa) deren auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruhendes Dienstverhältnis nach Ablauf des 31. Dezember 2000 begründet wird oder
+    - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
+  - d) die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40023266","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -2452,16 +2461,16 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 <!-- {"label":"§ 135","id":"NOR40023655","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Ärztliche Hilfe.**
-§ 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte, durch Wahlärzte (§ 131 Abs. 1), durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen (Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+§ 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 131 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
 - 1. eine auf Grund ärztlicher Verschreibung erforderliche
   - a) physiotherapeutische,
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
 - 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
-- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
-(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten freigestellt sein. Bestehen bei einem Versicherungsträger eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien und bei den freiberuflich tätigen Vertragsärzten gleich hoch sein.
-(3) Bei der Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt oder in eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers hat der Erkrankte einen Krankenschein vorzulegen. Der Hauptverband hat hiefür einen einheitlichen, für alle Versicherungsträger gültigen Vordruck aufzulegen. Für jeden Krankenschein (ausgenommen Überweisungsscheine, Zuweisungsscheine) ist vom Anspruchsberechtigten eine Gebühr von 50 S an den Dienstgeber (§ 361 Abs. 3) bzw. an die sonst zur Ausstellung des Krankenscheines verpflichtete Stelle für Rechnung des Versicherungsträgers zu zahlen. Diese Gebühr darf nicht eingehoben werden
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat.
+(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Bestehen bei einem Versicherungsträger eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
+(3) Bei der Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt, in einer Vertrags-Gruppenpraxis oder in eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers hat der Erkrankte einen Krankenschein vorzulegen. Der Hauptverband hat hiefür einen einheitlichen, für alle Versicherungsträger gültigen Vordruck aufzulegen. Für jeden Krankenschein (ausgenommen Überweisungsscheine, Zuweisungsscheine) ist vom Anspruchsberechtigten eine Gebühr von 50 S an den Dienstgeber (§ 361 Abs. 3) bzw. an die sonst zur Ausstellung des Krankenscheines verpflichtete Stelle für Rechnung des Versicherungsträgers zu zahlen. Diese Gebühr darf nicht eingehoben werden
 - 1. für als Angehörige geltende Kinder (§ 123 Abs. 2 Z 2 bis 6),
 - 2. für
   - a) Bezieher einer Pension nach diesem Bundesgesetz
