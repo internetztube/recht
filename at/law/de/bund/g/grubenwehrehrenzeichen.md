@@ -39,9 +39,9 @@ language_status: "official"
 § 4. Das Ehrenzeichen geht in das Eigentum des Beliehenen über.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12068672","since":"1954-04-11"} -->
+<!-- {"label":"§ 5","id":"NOR40023547","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 5. Das unbefugte Tragen des Grubenwehrehrenzeichens wird von der örtlich zuständigen Verwaltungsbehörde erster Instanz als Verwaltungsübertretung mit einer Geldstrafe bis zu 300 S bestraft.
+§ 5. Das unbefugte Tragen des Grubenwehrehrenzeichens wird von der örtlich zuständigen Verwaltungsbehörde erster Instanz als Verwaltungsübertretung mit einer Geldstrafe bis zu 21 € bestraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40023548","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
