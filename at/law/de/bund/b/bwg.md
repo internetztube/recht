@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12052364","since":"1994-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12054276","since":"1995-01-06","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -55,7 +55,7 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 - 5. die Erteilung von Handelsauskünften;
 - 6. die Erbringung von Schließfachverwaltungsdiensten.
 (3) Kreditinstitute sind auch zur Durchführung der in Abs. 2 genannten sowie aller sonstigen Tätigkeiten berechtigt, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere zur Vermittlung von Bausparverträgen, von Versicherungsverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, zur Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie zum Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
-(4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem EWR-Abkommen ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
+(4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12054277","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
@@ -1844,13 +1844,15 @@ Bis zum 31. Dezember 1996 hat die Berechnung der Einhaltung der Liquiditätsbest
 - 22. die Mündelsicherheitsverordnung, BGBl. Nr. 685/1977.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12052481","since":"1994-01-01"} -->
+<!-- {"label":"§ 107","id":"NOR12054286","since":"1995-01-06","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
 (2) § 1 Abs. 4, § 2 Z 6, 7 und 9, § 8 Abs. 1 bis 4, 6 und 7, § 9 bis § 19, § 20 Abs. 8, § 22 Abs. 3 Z 1 lit. b letzter Halbsatz, Z 2 lit. g letzter Halbsatz, Z 6 zweiter und dritter Halbsatz, Z 7 letzter Halbsatz, Abs. 9 und 10, § 23 Abs. 9 Z 3 lit. a und b, § 77 Abs. 4, § 93 Abs. 7, § 94 Abs. 10, § 98 Abs. 2 Z 1 und 2, § 99 Z 1 und 2 und § 103 Z 7, 8 und 9 lit. a sublit. cc treten mit Inkrafttreten des EWR-Abkommens *1), frühestens mit dem 1. Jänner 1994, in Kraft.
 (3) (Verfassungsbestimmung) § 38 Abs. 5 tritt mit dem 1. Jänner 1994 in Kraft.
-(4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+(4) § 76 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 tritt mit 31. Dezember 1994 in Kraft.
+(5) § 2 Z 5, § 8, § 10 Abs. 8, § 12 Abs. 7, § 14 Abs. 7, § 15 Abs. 2 und 3, § 17 Abs. 2, § 22 Abs. 3 Z 1 lit. b, Z 2 lit. g, Z 6 und 7, Abs. 9 Z 2 und Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 treten mit Inkrafttreten des Beitritts zur Europäischen Union *2) in Kraft.
+(6) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 78 Abs. 1 bis 3 die Bundesregierung;
 - 2. hinsichtlich des § 41 Abs. 7, § 82 Abs. 1 und 4, § 83 bis § 91 sowie § 100 und § 101 der Bundesminister für Justiz;
 - 3. hinsichtlich des § 41 Abs. 1, 2, 3 und 6 zweiter Satz der Bundesminister für Inneres;
@@ -1859,6 +1861,7 @@ Bis zum 31. Dezember 1996 hat die Berechnung der Einhaltung der Liquiditätsbest
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+*2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12052498","since":"1994-01-01"} -->
