@@ -59,17 +59,20 @@ language_status: "official"
 **Meldung der freiwillig Versicherten.**
 § 39. Die nach den §§ 16 bis 20 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem zuständigen Versicherungsträger binnen einer Woche zu melden. Die gemäß § 19a Selbstversicherten haben die Meldungen dem zuständigen Krankenversicherungsträger zu erstatten. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
 
-## § 48
-<!-- {"label":"§ 48","id":"NOR12093496","since":"1956-01-01"} -->
-
-**Allgemeine Beitragsgrundlage bei verspäteter Anmeldung.**
-§ 48. Sind auf Grund verspäteter, unrichtiger oder unterlassener Anmeldung Beiträge nachzuzahlen, so sind sie nach dem Entgelt, auf das gleichartig Versicherte im Zeitpunkt der Nachberechnung Anspruch haben, zu berechnen; für die Beitragszahlung sind auch die sonstigen in diesem Zeitpunkt geltenden Vorschriften anzuwenden.
-
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093498","since":"1956-01-01"} -->
 
 **Bewertung von Sachbezügen.**
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12093506","since":"1968-01-01"} -->
+
+**Beitragspflicht bei nicht rechtzeitiger Meldung von Änderungen im Beschäftigungsverhältnis.**
+§ 56. (1) Für Versicherte, die vom Dienstgeber nicht oder nicht rechtzeitig abgemeldet werden, sind die allgemeinen Beiträge bis zum Zeitpunkt der schriftlichen Abmeldung durch den Dienstgeber, längstens aber für die Dauer von drei Monaten nach dem Ende der Versicherung, weiter zu entrichten.
+(2) Wird die Herabsetzung des Entgeltes vom Dienstgeber nicht oder nicht rechtzeitig gemeldet, so sind die allgemeinen Beiträge bis zum Zeitpunkt der Meldung oder der sonstigen Feststellung auf Grund der bisherigen Beitragsgrundlage zu entrichten.
+(3) Der Versicherungsträger, bei dem die Beiträge einzuzahlen sind, kann auf die Weiterentrichtung der Beiträge über das Ende der Versicherung hinaus (Abs. 1) oder auf die Entrichtung der bisherigen Beiträge (Abs. 2) zur Gänze oder zum Teil verzichten und bereits entrichtete Beiträge dieser Art zurückerstatten.
+(4) Die Verlängerung der Beitragspflicht bewirkt keine Formalversicherung (§ 21).
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12093508","since":"1956-01-01"} -->
@@ -138,6 +141,13 @@ language_status: "official"
 (2) Die Bestimmungen des § 111 sind auch auf andere als die im § 111 bezeichneten Personen bei Verstößen gegen die ihnen auf Grund dieses Bundesgesetzes obliegende Melde-, Anzeige- und Auskunftspflicht anzuwenden.
 (3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
 
+## § 115
+<!-- {"label":"§ 115","id":"NOR12093593","since":"1968-01-01"} -->
+
+**Verschwiegenheitspflicht im Unfallverhütungs- und Betriebskontrolldienst**
+§ 115. (1) Die fachkundigen Organe der Träger der Unfallversicherung (§ 187) sind verpflichtet, über alle ihnen bei Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strenge Verschwiegenheit zu bewahren. An diese Verschwiegenheitspflicht, deren Erfüllung die in Betracht kommenden Bediensteten in einem Diensteid zu geloben haben, sind sie auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden. Wer diese Verschwiegenheitspflicht verletzt oder ein bei Ausübung des Dienstes bekanntgewordenes und als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis zu seinem oder eines anderen Vorteil verwertet, wird, wenn die Handlung nicht nach einem anderen Gesetz einer strengeren Bestrafung unterliegt, von den Gerichten wegen Vergehens mit Arrest von drei Monaten bis zu zwei Jahren bestraft.
+(2) Die Bestimmungen des Abs. 1 gelten entsprechend für die gemäß § 42 Abs. 1 mit der Einsicht beauftragten Bediensteten.
+
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12093596","since":"1967-01-01"} -->
 
@@ -149,6 +159,13 @@ language_status: "official"
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
 
 § 119. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 175 und 176) oder um eine Berufskrankheit (§ 177) handelt.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12093605","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
+
+**Leistungen bei Wechsel der Versicherungszuständigkeit.**
+§ 126. (1) Tritt während der Gewährung (des Ruhens) von Leistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit oder aus dem Versicherungsfall der Mutterschaft eine Änderung in der Versicherungszuständigkeit ein, so bleibt der frühere Versicherungsträger für den betreffenden Versicherungsfall weiter leistungszuständig.
+(2) Tritt im Falle des § 134 Abs. 2 oder 3 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiterzugewähren sind.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12093606","since":"1956-01-01"} -->
@@ -176,6 +193,12 @@ language_status: "official"
 § 163. (1) Solange die Versicherte oder die Angehörige (§ 158 Abs. 1) ihr Kind selbst stillt, gebührt ein Stillgeld bis zur Dauer von zwölf Wochen nach der Entbindung. Die Satzung kann diese Frist bis auf 26 Wochen verlängern. § 162 Abs. 5 gilt entsprechend.
 (2) Das tägliche Stillgeld beträgt für jedes Kind 2 S. Es kann durch die Satzung des Versicherungsträgers bis auf 5 S erhöht werden.
 (3) In der Krankenversicherung der Bezieher einer Rente und in der Krankenversicherung der gemäß § 9 einbezogenen Personen wird Stillgeld nicht gewährt.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12093652","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
+
+**Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld**
+§ 165. Treffen Ansprüche auf Wochengeld und Krankengeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldanspruches wird auf die Höchstdauer des Krankengeldanspruches nicht angerechnet.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12093666","since":"1965-01-01","amended_by":"BGBl. Nr. 301/1964"} -->
@@ -1048,41 +1071,51 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (12) In Fällen, in denen der Stichtag nach dem 31. Dezember 1966 liegt, gelten Zeiten, für die gemäß § 502 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1966 in Geltung gestandenen Fassung durch Nachzahlung von Beiträgen Steigerungsbeträge erworben wurden, als Beitragszeiten der Pflichtversicherung nach § 251 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Artikels I Z. 25 dieses Bundesgesetzes, und zwar in dem Zweig der Pensionsversicherung, den der Versicherungsträger durchführt, der den Erwerb der Steigerungsbeträge bewilligt hat.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161020","since":"1967-06-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161021","since":"1968-01-01"} -->
 
 **Artikel III**
-**(Anm.: aus BGBl. Nr. 201/1967, zu BGBl. Nr. 189/1955)**
-(1) Personen, die nach Artikel II dieses Bundesgesetzes als Pflichtversicherte in die Krankenversicherung einbezogen werden und die am 1. Juni 1967 bei einem Versicherungsunternehmen vertragsmäßig krankenversichert sind, können den Versicherungsvertrag bis 30. November 1967 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
-(2) Versicherungsunternehmen, die das Krankenversicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 1 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 v. H. gewinnerhöhend (verlustmindernd) aufzulösen.
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 6/1968, zu BGBl. Nr. 189/1955)**
+(1) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz am 1. Jänner 1968 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 29. Feber 1968 beim zuständigen Versicherungsträger zu erstatten. Die Bestimmungen der §§ 33 bis 38, 41 bis 43 und 111 bis 113 des Allgemeinen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
+(2) Personen, die am 31. Dezember 1967 nach den in diesem Zeitpunkt geltenden Vorschriften pflichtversichert waren, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange die Beschäftigung, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird. Im übrigen sind die Bestimmungen dieses Bundesgesetzes auf eine solche Pflichtversicherung anzuwenden, jedoch kann der Versicherte bis 30. Juni 1968 bei dem für die Einhebung der Beiträge in Betracht kommenden Versicherungsträger den Antrag stellen, aus der Pflichtversicherung ausgeschieden zu werden; einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Monatsersten stattzugeben.
+(3) Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Kranken- oder Unfallversicherung einbezogen werden und die am 1. Jänner 1968 bei einem Versicherungsunternehmen vertragsmäßig kranken- oder unter Einschluß der Arbeitsunfälle unfallversichert sind, können den Versicherungsvertrag bis 30. Juni 1968 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für den Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
+(4) Versicherungsunternehmen, die das Versicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 3 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 v. H. gewinnerhöhend (verlustmindernd) aufzulösen.
+(5) Personen, die nach den am 31. Dezember 1967 in Geltung gestandenen Vorschriften zur Selbstversicherung in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz nicht berechtigt waren, es aber bei früherem Wirksamkeitsbeginn der Bestimmungen des Artikels I Z. 5 lit. a und b dieses Bundesgesetzes gewesen wären, können das Recht auf Selbstversicherung in der Krankenversicherung noch bis zum 29. Feber 1968 geltend machen. Die Selbstversicherung beginnt in diesen Fällen mit dem 1. Jänner 1968.
+(6) Ist die Ehe vor dem 1. Jänner 1968 aufgelöst worden und war die sechsmonatige Frist des § 18 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes am 31. Dezember 1967 noch nicht abgelaufen, kann der Beitritt zur Selbstversicherung in der Krankenversicherung noch bis 29. Feber 1968 erfolgen.
+(7) Wurde ein Dienstnehmer am 31. Dezember 1967 in demselben Beschäftigungsverhältnis vorübergehend, jedoch noch nicht länger als drei Monate in einer Art beschäftigt, die die Zugehörigkeit zu einem anderen Versicherungsträger begründen würde, so bleibt die Zuständigkeit des bisherigen Versicherungsträgers unberührt, sofern die vorübergehende Beschäftigung nicht über den 31. März 1968 hinaus dauert.
+(8) Wird die Höchstdauer des Krankengeldanspruches durch die Satzung auf Grund der Bestimmungen des § 139 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 40 dieses Bundesgesetzes auf 78 Wochen erhöht, so ist diese Satzungsbestimmung ab ihrem Wirksamkeitsbeginn auch auf Fälle anzuwenden, in denen der Krankengeldanspruch am Beginn der 26. Woche vor dem Wirksamkeitsbeginn der Satzungsänderung noch nicht erschöpft war.
+(9) Die Bestimmungen des Art. I Z. 42, 43, 51, 58 und 63 gelten ab 1. Jänner 1968 auch für Versicherungsfälle, die vor dem 1. Jänner 1968 eingetreten sind.
+(10) § 158 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 45 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, die vor dem 1. Jänner 1968 eingetreten sind, sofern die Entbindung nach dem 31. Dezember 1967 erfolgt.
+(11) Stillgeld gebührt nach Maßgabe der Bestimmungen des § 163 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1968 geltenden Fassung für die weitere Dauer des Anspruches über den 31. Dezember 1968 hinaus, wenn die Entbindung vor dem 1. Jänner 1969 erfolgt ist.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161019","since":"1967-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161022","since":"1968-01-01"} -->
 
 **Artikel IV**
-**(Anm.: aus BGBl. Nr. 67/1967, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, am 1. Jänner 1967 in Kraft.
-(2) Es treten in Kraft
-- a) rückwirkend mit 1. Jänner 1962 die Bestimmungen des Artikels I Z. 22 lit. b und Z. 46;
-- b) rückwirkend mit 1. Juni 1965 die Bestimmungen des Artikels I Z. 30;
-- c) rückwirkend mit 1. Jänner 1966 die Bestimmungen des Artikels I Z. 31;
-- d) mit Beginn der Beitragsperiode Jänner 1967 die Bestimmungen des Artikels I Z. 5;
-- e) mit 1. Jänner 1968 die Bestimmungen des Artikels I Z. 27 lit. b und c und Z. 29.
-(3) Die Bestimmungen des Artikels I Z. 14 und 18 sind nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1966 eingetreten ist.
-(4) Die Bestimmungen des Artikels I Z. 21, 23 und 25 sind nur anzuwenden, wenn der Stichtag nicht vor dem 1. Jänner 1967 liegt.
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 6/1968, zu BGBl. Nr. 189/1955)**
+(1) Für die am 31. Dezember 1967 nach § 17 des Allgemeinen Sozialversicherungsgesetzes Weiterversicherten und die gemäß § 515 Abs. 1 Z. 2 des genannten Gesetzes als Weiterversicherte geltenden Personen kann die Beitragsgrundlage auf Antrag bis auf 6750 S monatlich erhöht werden. Die Erhöhung ist nur zulässig, wenn der Versicherte ein der beantragten höheren Beitragsgrundlage entsprechendes Gesamteinkommen nachweist. Sie wird mit dem der Antragstellung folgenden Monatsersten wirksam. Ein solcher Antrag kann nur bis längstens 31. Dezember 1968 bei sonstigem Ausschluß gestellt werden.
+(2) Die Allgemeine Unfallversicherungsanstalt hat am 10. April 1968 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 195 Millionen Schilling und der Versicherungsanstalt des österreichischen Bergbaues einen Betrag von 5 Millionen Schilling zu überweisen.
+(3) Der gemäß § 80 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes für das Jahr 1968 gebührende Bundesbeitrag vermindert sich um 200 Millionen Schilling.
+(4) Im Jahre 1968 beträgt der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) 10 Millionen Schilling; dieser Betrag ist in zwei gleichen Teilbeträgen am 1. April und am 1. Oktober 1968 dem Hauptverband der österreichischen Sozialversicherungsträger zu überweisen.
+(5) Ist die in Anwendung der Sonderregelung bei Vorliegen von Versicherungszeiten in mehreren Pensions(Renten)versicherungen gebührende Gesamtleistung geringer als die Leistung, welche unter Außerachtlassung der Sonderregelung nur aus einer der beteiligten Versicherungen gebühren würde, so ist zur Gesamtleistung ein Zuschlag in der Höhe des Unterschiedes der beiden Leistungen zu gewähren.
+(6) Die Bestimmungen des Abs. 5 sind auf Antrag auch anzuwenden, wenn der Stichtag vor dem 1. Jänner 1968 liegt. In diesen Fällen gebührt der Zuschlag ab 1. Jänner 1968, wenn der Antrag bis 31. Dezember 1968 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161012","since":"1966-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161023","since":"1968-01-01"} -->
 
 **Artikel V**
-**Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 96/1965, zu BGBl. Nr. 189/1955)**
-(1) Die Allgemeine Unfallversicherungsanstalt hat am 15. April 1966 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 194,5 Millionen Schilling und der Versicherungsanstalt des österreichischen Bergbaues einen Betrag von 5,5 Millionen Schilling zu überweisen.
-(2) Die am 31. Dezember 1955 in Geltung gestandenen Vorschriften über den finanziellen Ausgleich zwischen den Versicherungsträgern in Wanderversicherungsfällen werden aufgehoben.
-(3) Bei der Anwendung der Bestimmungen des § 251a des Allgemeinen Sozialversicherungsgesetzes beziehungsweise der entsprechenden Bestimmungen des § 71 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, des § 65 des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes und des § 20b des Notarversicherungsgesetzes 1938 sind, wenn auch Versicherungszeiten der nach dem Notarversicherungsgesetz 1938 geregelten Pensionsversicherung zu berücksichtigen sind, dem nach den bezogenen Bestimmungen zur Feststellung und Flüssigmachung der Gesamtleistung berufenen Versicherungsträger von den anderen beteiligten Versicherungsträgern die auf diese entfallenden Teilleistungen zu erstatten. Handelt es sich bei dem zur Feststellung und Flüssigmachung der Gesamtleistung berufenen Versicherungsträger um einen Träger der nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz geregelten Pensionsversicherung oder um die Landwirtschaftliche Zuschußrentenversicherungsanstalt, so hat eine Erstattung der auf diese Pensions(Renten)versicherungen entfallenden Teilleistungen zu unterbleiben.
-(4) Für die Erfüllung der Anspruchsvoraussetzung nach den §§ 253b Abs. 1 lit. b beziehungsweise 276b Abs. 1 lit. b des Allgemeinen Sozialversicherungsgesetzes sind, sofern der Stichtag nach dem 31. Mai 1965 liegt, bei weiblichen Versicherten der Geburtsjahrgänge 1906 bis 1916 hinsichtlich der vor dem 1. Jänner 1939 zurückgelegten Beschäftigungszeiten die Bestimmungen des § 229 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß für jedes darnach in Betracht kommende volle Kalenderjahr acht Monate an Ersatzzeit als erworben gelten und daß die sich hienach vor dem 1. Jänner 1939 ergebende Versicherungszeit um acht Zwölftel der Dauer anderer Versicherungszeiten und von Zeiten selbständiger Erwerbstätigkeit aus dem Zeitraum vor dem 1. Jänner 1939 vermindert wird.
-(5) Die bis 31. Dezember 1960 aus Mitteln des Bundes der Pensionsversicherungsanstalt der Arbeiter (der Allgemeinen Invalidenversicherungsanstalt) zur Erfüllung ihrer Aufgaben eingeräumten Kredite zur Deckung des durch die Einnahmen einschließlich der Beiträge des Bundes nicht gedeckten Teiles der Ausgaben dieses Versicherungsträgers gelten mit 31. Dezember 1965 als getilgt.
-(6) Das vom Bund der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt im Zuge der Durchführung der Bestimmung des § 85 Abs. 4 des Sozialversicherungs-Überleitungsgesetzes 1953 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1954 gewährte Darlehen samt den seit Darlehensgewährung aufgelaufenen Zinsen ist mit den Forderungen dieses Versicherungsträgers aus dem Anspruch auf Bundesbeitrag aus der Zeit vor dem 1. Jänner 1961 aufzurechnen; der verbleibende Rest des Darlehens samt Zinsen gilt mit 31. Dezember 1965 als getilgt.
-(7) Die am 31. Dezember 1965 bestandenen Forderungen und Verbindlichkeiten zwischen den Versicherungsträgern auf Grund der Bestimmungen der §§ 73, 247 und 309 des Allgemeinen Sozialversicherungsgesetzes, soweit sie aus der Zeit vor dem 1. Jänner 1960 stammen und noch nicht beglichen sind, gelten mit 31. Dezember 1965 als getilgt.
+**Wirksamkeitsbeginn**
+**(Anm.: aus BGBl. Nr. 6/1968, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit nichts anderes bestimmt wird, am 1. Jänner 1968 in Kraft.
+(2) Es treten in Kraft
+- a) rückwirkend mit dem 1. Juli 1967 die Bestimmungen des Art. I Z. 68 und 76;
+- b) mit dem Beginn der Beitragsperiode Jänner 1968 die Bestimmungen des Art. I Z. 13 bis 16 und 20;
+- c) mit dem 1. Jänner 1969 die Bestimmungen des Art. I Z. 28, 34, 47, 49 und 52.
+(3) § 158 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 45 dieses Bundesgesetzes tritt am 1. Jänner 1969 in Kraft.
+(4) Art. I Z. 48 tritt mit 1. Jänner 1968 mit der Maßgabe in Kraft, daß der erhöhte Entbindungsbeitrag in allen Fällen gebührt, in denen die Entbindung im Jahre 1968 erfolgt.
+(5) § 164 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 49 dieses Bundesgesetzes tritt am 1. Jänner 1969 mit der Maßgabe in Kraft, daß er unabhängig vom Zeitpunkt des Eintrittes des Versicherungsfalles in allen Fällen anzuwenden ist, in denen die Entbindung nach dem 31. Dezember 1968 erfolgt.
+(6) Die Bestimmungen des § 447b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 dieses Bundesgesetzes treten am 1. Jänner 1968 mit der Maßgabe in Kraft, daß im Geschäftsjahr 1968 Anspruch auf Zuschüsse besteht, wenn die Voraussetzungen hiefür im Geschäftsjahr 1967 erfüllt waren; sie treten mit 31. Dezember 1970 außer Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161013","since":"1965-05-01"} -->
