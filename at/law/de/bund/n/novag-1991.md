@@ -13,30 +13,30 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12051109","since":"1991-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR12054296","since":"1995-01-01","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
 - 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen sowie von Vorführkraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1972) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung oder zur gewerblichen Vermietung.
-- 2. Die gewerbliche Vermietung im Inland von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen und von Vorführkraftfahrzeugen durch einen Unternehmer, ausgenommen die gewerbliche Vermietung von Vorführkraftfahrzeugen an Unternehmer im Sinne der Z 1 und zum Zwecke der gewerblichen Weitervermietung.
+- 2. Die gewerbliche Vermietung im Inland von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen und von Vorführkraftfahrzeugen durch einen Unternehmer, ausgenommen die gewerbliche Vermietung von Vorführkraftfahrzeugen an Unternehmer im Sinne der Z 1 und zum Zwecke der gewerblichen Weitervermietung. Der Ort der Vermietung richtet sich nach § 3 Abs. 11 UStG 1972; § 28 Abs. 7 UStG 1994 ist nicht anzuwenden.
 - 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, ausgenommen von Vorführkraftfahrzeugen, sofern die Steuerpflicht nicht bereits nach Z 1 oder 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 Abs. 1 erfolgt ist.
 - 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 1 Abs. 1 Z 2 lit. a UStG 1972) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen und von Vorführkraftfahrzeugen, weiters der Wegfall der Voraussetzungen für eine Steuerbefreiung nach § 3 Z 4. Inland ist das Bundesgebiet, ausgenommen Zollausschlußgebiete (§ 1 Abs. 2 Zollgesetz 1988).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12051110","since":"1991-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR12054297","since":"1995-01-01","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Kraftfahrzeuge**
 § 2. Als Kraftfahrzeuge gelten:
-- 1. Motorräder, auch mit Beiwagen (Nummern 8711 20, 8711 30, 8711 40 und 8711 50 des Zolltarifes),
-- 2. Kraftwagen und andere Kraftfahrzeuge, die hauptsächlich für die Beförderung von Personen gebaut sind (andere als solche der Nummer 8702), einschließlich Kombinationskraftwagen und Rennwagen (Nummer 8703 des Zolltarifes).
+- 1. Krafträder, auch mit Beiwagen (Unterpositionen 8711 20, 8711 30, 8711 40 00 und 8711 50 00 der Kombinierten Nomenklatur),
+- 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12051111","since":"1991-12-31"} -->
+<!-- {"label":"§ 3","id":"NOR12054298","since":"1995-01-01","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
-- 1. Ausfuhrlieferungen. § 6 Z 1 UStG 1972 und § 7 UStG 1972 sind anzuwenden.
-- 2. Vorgänge in bezug auf Kraftwagen und andere Kraftfahrzeuge, die hauptsächlich für die Beförderung von Personen gebaut sind (andere als solche der Nummer 8702), einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektro-hydraulisch angetrieben werden (aus Unternummern 8703 10 und 8703 90 des Zolltarifes).
+- 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten.
+- 2. Vorgänge in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterpositionen 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
 - 3. Vorgänge in bezug auf Fahrschulkraftfahrzeuge, Miet- und Platzkraftwagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung bestimmt sind, und Kraftfahrzeuge, die ohne Absicht auf die Erzielung eines Gewinnes für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, im Wege einer Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, daß der begünstigte Verwendungszweck auf Grund des Zulassungsverfahrens nachgewiesen wird.
   - 4. a) Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
   - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
