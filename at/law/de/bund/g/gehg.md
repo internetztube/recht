@@ -49,6 +49,16 @@ Auszahlung
 (3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
 (4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12098111","since":"1978-01-01"} -->
+
+§ 9. (Anm.: aufgehoben durch das Bundesgesetz BGBl. Nr. 662/1977)
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12098112","since":"1978-01-01"} -->
+
+§ 11. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 662/1977)
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
 
@@ -361,6 +371,11 @@ ABSCHNITT X
 <!-- {"label":"§ 85","id":"NOR12094261","since":"1956-02-01"} -->
 
 § 85. Zulagen, auf die ein Beamter am 13. März 1938 auf Grund des § 14 des Gehaltsgesetzes 1927, BGBl. Nr. 105/1928, Anspruch hatte, gebühren ihm neben dem Monatsbezug in gleicher Höhe mit der Maßgabe weiter, daß die Schillingbeträge als Schillingbeträge im Sinne des Schillinggesetzes, StGBl. Nr. 231/1945, zu gelten haben. Die Bestimmungen der §§ 6, 7, 13, 14, 21, 22, 23 und 27 sind sinngemäß anzuwenden.
+
+## § 85a
+<!-- {"label":"§ 85a","id":"NOR12098117","since":"1978-01-01"} -->
+
+§ 85a. (Anm.: Gegenstandslos)
 
 ## § 85c
 <!-- {"label":"§ 85c","id":"NOR12094483","since":"1959-01-01"} -->
