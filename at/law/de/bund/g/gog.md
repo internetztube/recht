@@ -36,23 +36,6 @@ die Bezirksrichter (Vorsteher der Bezirksgerichte) und die bei den Bezirksgerich
 Die richterlichen Hilfsbeamten sind theils auf bestimmte Dienstorte, theils lediglich für den Sprengel des Oberlandesgerichtes ernannt. Zu den ersteren gehören die Rathssecretäre und Gerichtsadjuncten, solange ihnen nicht das Stimmrecht ertheilt wurde oder sie nicht als Einzelrichter bestellt sind, zu den letzteren die Auscultanten und die für den ganzen Oberlandesgerichtssprengel in bestimmter Anzahl ernannten Gerichtsadjuncten. Diese Anzahl darf in keinem Oberlandesgerichtssprengel den sechsten Theil der auf einen bestimmten Dienstplatz ernannten Gerichtsadjuncten übersteigen; Adjunctenstellen, die aus besonderen Gründen nur vorübergehend zur Besetzung gelangen, sind in diese Zahl nicht einzurechnen.
 Den richterlichen Hilfsbeamten können alle jene Geschäfte des streitigen oder außerstreitigen Verfahrens, sowie des Strafverfahrens übertragen werden, welche nicht eine richterliche Entscheidung enthalten. Die Geschäfte des Untersuchungsrichters, des beauftragten oder ersuchten Richters dürfen Auscultanten nicht übertragen werden.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR12000091","since":"1945-07-10"} -->
-
-Gerichtspraxis.
-§. 16.
-Die Aufnahme in die Gerichtspraxis (Rechtspraxis) steht dem Präsidenten des Oberlandesgerichtes zu. Gegen die Verweigerung ist binnen 14 Tagen die Beschwerde an das Justizministerium zulässig.
-Wer um Aufnahme in die Gerichtspraxis ansucht, hat zu erklären, ob er sich dem Richteramte oder einem anderen juridischen Berufe zu widmen gedenkt. Bei Eintritt in die Gerichtspraxis ist die Ausführung der übertragenen Geschäfte und die Verschwiegenheit in Sachen des Dienstes eidlich zu geloben.
-Der Gerichtshof, bei welchem von Advocaturscandidaten (§. 2, lit. a der Advocatenordnung) die einjährige Gerichtshofspraxis zu vollstrecken ist, wird vom Präsidenten des Oberlandesgerichtes bestimmt. Während derselben sind die Rechtspraktikanten nach Weisung des Vorstehers dieses Gerichtshofes so zu verwenden, daß sie Gelegenheit erhalten, sich die für die Ausübung des Advocatenberufes erforderlichen Kenntnisse anzueignen.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR12000092","since":"1962-05-01"} -->
-
-§. 17.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-Die Bestimmungen des dritten Absatzes des § 15 sind sinngemäß auf die Gerichtspraxis anzuwenden.
-Rechtspraktikanten, welche die von ihnen angelobten Pflichten vernachlässigen oder verletzen, sind durch angemessene Ermahnungen zur Erfüllung ihrer Pflichten anzuhalten. Bleiben die Ermahnungen fruchtlos oder liegt eine schwere Pflichtverletzung vor, so kann vom Oberlandesgerichte der Ausschluß von der Gerichtspraxis mit der Folge ausgesprochen werden, dass der Ausgeschlossene die Gerichtspraxis bei dem Gerichte, bei dem er beschäftigt war, weder fortzusetzen, noch überhaupt wieder aufnehmen kann. In besonders schweren Fällen kann der Ausschluß von allen Gerichten des Oberlandesgerichtssprengels ausgesprochen werden. Gegen den Ausschluss kann binnen 14. Tagen die Beschwerde an den Justizminister erhoben werden.
-
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12000093","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
