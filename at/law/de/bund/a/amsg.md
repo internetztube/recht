@@ -530,10 +530,10 @@ Zweck und Leistungsumfang
 § 37. Die pfändbaren Ansprüche auf Beihilfen zur Deckung des Lebensunterhaltes können nur zur Deckung gesetzlicher Unterhaltsansprüche gegen den Anspruchsberechtigten rechtswirksam übertragen und verpfändet werden; § 291b der Exekutionsordnung, RGBl. Nr. 79/1896, ist anzuwenden. Die Exekutionsordnung regelt, inwieweit Ansprüche auf Beihilfen zur Deckung des Lebensunterhaltes pfändbar sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12108637","since":"1994-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR12116495","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
-3. ABSCHNITT
-Rückforderung
+**5. ABSCHNITT**
+**Rückforderung**
 § 38. (1) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 (2) Forderungen auf Ersatz unberechtigt bezogener Beihilfen oder unberechtigt bezogener Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 können auf Beihilfen mit der Maßgabe aufgerechnet werden, daß dem Empfänger die Hälfte der Leistung frei bleiben muß.
 
