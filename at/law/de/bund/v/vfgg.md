@@ -293,6 +293,11 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 (2) Die Bestimmungen des § 12 dieses Bundesgesetzes sind sinngemäß anzuwenden.
 (3) Im übrigen finden die allgemeinen Vorschriften des Zweiten Abschnittes dieses Bundesgesetzes sinngemäß Anwendung. Ein Kostenzuspruch findet nicht statt.
 
+## § 36g
+<!-- {"label":"§ 36g","id":"NOR12004546","since":"1977-07-01","amended_by":"BGBl. Nr. 298/1977"} -->
+
+§ 36g. Die §§ 36a bis 36f sind sinngemäß auf Verfahren anzuwenden, in denen Meinungsverschiedenheiten zwischen der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, durch den Verfassungsgerichtshof zu entscheiden sind.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12004591","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
 
