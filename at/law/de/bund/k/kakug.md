@@ -920,7 +920,7 @@ Sanitäre Aufsicht.
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40010411","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-§ 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 30 000 S oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
+§ 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 2180 Euro oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR12130424","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
