@@ -13,9 +13,9 @@ language_status: "official"
 # Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055863","since":"1997-02-26"} -->
+<!-- {"label":"§ 1","id":"NOR40045588","since":"2003-10-25","amended_by":"BGBl. II Nr. 498/2003"} -->
 
-§ 1. (1) Die Beihilfe gemäß § 1 Abs. 2 GSBG 1996 beträgt 4,3% der Krankenversicherungsaufwendungen.
+§ 1. (1) Die Beihilfe gemäß § 1 Abs. 2 GSBG 1996 beträgt 4,3% der Krankenversicherungsaufwendungen. Für die dem Hauptverband der österreichischen Sozialversicherungsträger zugeordneten Sozialversicherungsträger wird die Beihilfe für Zeiträume, die nach dem 31. Dezember 2002 liegen, auf 5,07% der Krankenversicherungsaufwendungen angehoben. An den Ausgleichsfonds der Krankenversicherungsträger ist unter Anrechnung auf den Ausgleichssatz von 5,07% ein Pauschale in Höhe von 0,77% der Krankenversicherungsaufwendungen in monatlichen Raten zu überweisen. Auch die an den Ausgleichs-fonds der Krankenversicherungsträger überwiesenen Beträge sind vom Hauptverband der Sozialversicherungsträger in die Jahresabrechnung gemäß § 7 GSBG 1996 einzubeziehen.
 (2) Krankenversicherungsaufwendungen sind Ausgaben, die für Zwecke der sozialen Krankenversicherung getätigt werden. Nicht zu diesen Aufwendungen zählen Abschreibungen (zB Absetzung für Abnutzung, Investitionsfreibetrag), Ausgaben der durchlaufenden Gebarung (zB Ausgleichszahlungen nach dem GSBG 1996) und Rücklagenzuführungen, wohl aber Investitionsausgaben.
 
 ## § 2
@@ -58,8 +58,9 @@ Medizinische und chemische Labordiagnostik 6,7%.
 (3) Entgelte für im Ausland versicherte Patienten - soweit sie nicht über einen Landesfonds oder einen inländischen Sozialversicherungsträger abgerechnet werden - sind solchen für Privatpatienten gleichzusetzen und fallen daher unter die Kürzungsbestimmung des § 2 Abs. 1 GSBG 1996. Falls seitens der Kranken- oder Kuranstalt keine Verrechnung mit dem Patienten oder dessen Versicherung erfolgt, ist für die Ermittlung des Kürzungsbetrages vereinfachend der jeweilige anstaltsbezogene Pflegegebührensatz (inklusive Vorsteuerkostenzuschlag) heranzuziehen.
 (4) Für den Landesfonds oder inländischen Sozialversicherungsträger gilt im Einzelfall als Beihilfenäquivalent 11,1% des Entgelts. Sofern durch einen Dritten an den Landesfonds oder den Sozialversicherungsträger eine Kostenerstattung erfolgt, die ein Beihilfenäquivalent beinhaltet, ist dieses an das Bundesministerium für Finanzen bis zum 20. des auf den Zahlungseingang folgenden Monats abzuführen.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12056704","since":"1998-08-28","amended_by":"BGBl. II Nr. 279/1998"} -->
+## § 6
+<!-- {"label":"§ 6","id":"NOR40045589","since":"2003-10-25","amended_by":"BGBl. II Nr. 498/2003"} -->
 
-§ 5. (1) § 4 Abs. 3 und 4 treten mit 1. Jänner 1998 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 1997 verwirklicht wurden.
+§ 6. (1) § 4 Abs. 3 und 4 treten mit 1. Jänner 1998 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 1997 verwirklicht wurden.
 (2) § 2 Abs. 6 entfällt für Leistungen, die nach dem 30. Juni 1998 erbracht werden.
+(3) § 5 tritt mit 1. November 2003 in Kraft. Beihilfen- und Ausgleichzahlungserklärungen, die nach dem 31. Oktober 2003 von den Einreichstellen weitergeleitet werden, sind dem Finanzamt für Gebühren und Verkehrsteuern in Wien zu übermitteln.
