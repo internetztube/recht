@@ -13,7 +13,7 @@ language_status: "official"
 # Forschungsorganisationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12120701","since":"1993-02-13","amended_by":"BGBl. Nr. 101/1993"} -->
+<!-- {"label":"§ 1","id":"NOR40009339","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
 **A. ALLGEMEINES**
 **Grundsätze und Ziele**
@@ -24,46 +24,18 @@ language_status: "official"
 - 4. die Kooperation zwischen universitärer und außeruniversitärer Forschung,
 - 5. die Kooperation zwischen dem Bund, den Ländern und Gemeinden sowie sonstigen öffentlich-rechtlichen Einrichtungen,
 - 6. die internationale, insbesondere europäische Forschungskooperation,
-- 7. die Bereitstellung angemessener Mittel für Wissenschaft und Forschung.
+- 7. die Bereitstellung angemessener Mittel für Wissenschaft und Forschung,
+- 8. die Gleichbehandlung von Frauen und Männern sowie die Gleichwertigkeit der Frauen- und Geschlechterforschung mit anderen Forschungsbereichen.
 (2) Die Ziele für die Förderung von Wissenschaft und Forschung durch den Bund sowie für die Organisation wissenschaftlicher Einrichtungen des Bundes sind insbesondere:
 - 1. die Erweiterung und Vertiefung der wissenschaftlichen Erkenntnisse,
 - 2. zur Lösung sozialer, wirtschaftlicher, kultureller und wissenschaftlicher Problemstellungen verantwortlich beizutragen, vor allem zur Sicherung und Hebung der allgemeinen Lebensqualität und der wirtschaftlichen Entwicklung,
 - 3. die rasche Verbreitung sowie die Verwertung der Ergebnisse von Wissenschaft und Forschung,
-- 4. die Förderung des wissenschaftlichen Nachwuchses.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12120702","since":"1981-07-25"} -->
-
-**B. BERATUNG UND BERICHTSWESEN**
-**Österreichischer Rat für Wissenschaft und Forschung**
-§ 2. (1) Beim Bundesministerium für Wissenschaft und Forschung ist ein „Österreichischer Rat für Wissenschaft und Forschung” einzurichten. Die Mitglieder des Rates sind vom Bundesminister für Wissenschaft und Forschung für eine Funktionsperiode von 4 Jahren zu bestellen. Sie müssen im Bereich der Forschung und Forschungspolitik qualifiziert sein.
-(2) Dem Österreichischen Rat für Wissenschaft und Forschung hat je ein
-- 1. von der Österreichischen Akademie der Wissenschaften,
-- 2. von der Rektorenkonferenz,
-- 3. von der Bundeskonferenz des wissenschaftlichen und künstlerischen Personals,
-- 4. vom Fonds zur Förderung der wissenschaftlichen Forschung und
-- 5. vom Forschungsförderungsfonds für die gewerbliche Wirtschaft vorgeschlagenes Mitglied anzugehören.
-(3) Der Rat umfaßt acht bis zwölf Mitglieder.
-(4) Den Vorsitz im Österreichischen Rat für Wissenschaft und Forschung führt der Bundesminister für Wissenschaft und Forschung oder ein von ihm beauftragtes Mitglied.
-(5) Für Beratungen im Österreichischen Rat für Wissenschaft und Forschung ist die Anwesenheit der Hälfte der Mitglieder erforderlich. Für eine Beschlußfassung genügt die einfache Mehrheit der abgegebenen Stimmen.
-(6) Der Österreichische Rat für Wissenschaft und Forschung beschließt eine Geschäftsordnung, die der Genehmigung des Bundesministers für Wissenschaft und Forschung bedarf.
-(7) Der Bundesminister für Wissenschaft und Forschung hat eine Tagung des Österreichischen Rates für Wissenschaft und Forschung mindestens einmal im Jahr und außerdem dann einzuberufen, wenn dies wenigstens ein Drittel der Mitglieder verlangt.
-(8) Zur Beratung einzelner Angelegenheiten, insbesondere zur Beratung bei der Vorbereitung der Teilvoranschläge in Angelegenheiten von Wissenschaft und Forschung sowie des gemäß § 8 zu erstellenden Berichtes der Bundesregierung an den Nationalrat, können weitere Experten beigezogen werden.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12120703","since":"1991-07-01"} -->
-
-§ 3. (1) Dem Österreichischen Rat für Wissenschaft und Forschung obliegt:
-- 1. die Beratung bzw. die Erstattung von Vorschlägen an die Bundesregierung in grundsätzlichen Angelegenheiten von Wissenschaft und Forschung, insbesondere hinsichtlich der Festlegung von Förderungsschwerpunkten, der Förderung und der internationalen Kooperation sowie hinsichtlich der Erstellung des Berichtes gemäß § 8 an den Nationalrat,
-- 2. die Beratung bzw. Erstattung von Vorschlägen an die Bundesregierung und die Bundesminister in einzelnen Angelegenheiten von Wissenschaft und Forschung,
-- 3. (Anm.: Aufgehoben durch BGBl. Nr. 407/1991.)
-(2) Dem Österreichischen Rat für Wissenschaft und Forschung sind von den Bundesministerien Gesetz- und Verordnungsentwürfe, die sich mit Angelegenheiten von Wissenschaft und Forschung befassen, zur Begutachtung zu übermitteln.
-(3) Der Österreichische Rat für Wissenschaft und Forschung dient auch zur Beratung der Landesregierungen, wenn er von diesen dazu aufgefordert wird.
+- 4. die Förderung des wissenschaftlichen Nachwuchses, insbesondere die Erhöhung des Frauenanteils im Bereich des universitären und außeruniversitären wissenschaftlichen Nachwuchses.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12120706","since":"1981-07-25"} -->
+<!-- {"label":"§ 6","id":"NOR40009340","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
-**Berichtswesen**
+**B. Berichtswesen**
 § 6. Jeder Bundesminister, der Mittel für die Errichtung und den Ausbau einer wissenschaftlichen Einrichtung, die ein vom Bund verschiedener Rechtsträger ist, oder zur Durchführung von Einzelforschungsvorhaben zur Verfügung stellt oder nachgeordnete Dienststellen seines Ressorts mit der dauernden oder zeitweiligen Durchführung wissenschaftlicher Arbeiten betraut oder für diese Zwecke nachgeordnete Dienststellen einrichtet, hat dem Bundesminister für Wissenschaft und Forschung darüber unverzüglich zu berichten, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
 
 ## § 7
@@ -72,10 +44,10 @@ language_status: "official"
 § 7. Jeder Bundesminister hat vorzusorgen, daß von nachgeordneten Dienststellen seines Bereiches, die mit der Durchführung wissenschaftlicher Arbeiten betraut sind, sowie von Rechtsträgern, die im Rahmen seines Zuständigkeitsbereiches Mittel zu der Durchführung wissenschaftlicher Arbeiten erhalten, ein jährlicher Bericht vorgelegt wird. Diese Berichte haben die wissenschaftlichen Tätigkeiten und Ergebnisse, die Finanzierung, die Personalsituation, die apparative und räumliche Ausstattung sowie allfällige Bedarfsanalysen, hinsichtlich von vom Bund verschiedenen Rechtsträgern nur, soweit diese Angaben im Zusammenhang mit der vom Bund zur Verfügung gestellten Finanzierung stehen, zu enthalten und sind vom zuständigen Bundesminister dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12120700","since":"1991-08-03","amended_by":"BGBl. Nr. 407/1991"} -->
+<!-- {"label":"§ 8","id":"NOR40009341","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
-§ 8. (1) Der Bundesminister für Wissenschaft und Forschung hat dem Nationalrat bis zum 1. Mai eines jeden Jahres unter Bedachtnahme auf die Berichte nach § 4 Abs. 1 lit. c und § 11 Abs. 1 lit. c des Forschungsförderungsgesetzes einen Lagebericht über die aus Bundesmitteln geförderte Forschung in Österreich vorzulegen. Dieser hat insbesondere die jeweils aktuellen Schwerpunkte der Forschungspolitik und der Forschungsförderung zu enthalten.
-(2) Darüber hinaus hat die Bundesregierung dem Nationalrat in Abständen von drei Jahren bis zum 1. Mai des betroffenen Jahres unter Bedachtnahme auf die Berichte nach § 4 Abs. 1 lit. c und § 11 Abs. 1 lit. c des Forschungsförderungsgesetzes einen umfassenden Bericht über die Lage und Bedürfnisse der Forschung in Österreich vorzulegen.
+§ 8. (1) Der Bundesminister für Bildung, Wissenschaft und Kultur hat im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie dem Nationalrat bis zum 1. Juni eines jeden Jahres einen Lagebericht über die aus Bundesmitteln geförderte Forschung, Technologie und Innovation in Österreich vorzulegen.
+(2) Die Bundesregierung hat dem Nationalrat in Abständen von drei Jahren bis zum 1. Juni des betroffenen Jahres einen umfassenden Bericht über die Lage und Bedürfnisse von Forschung, Technologie und Innovation in Österreich vorzulegen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12120708","since":"1981-10-03","amended_by":"BGBl. Nr. 448/1981"} -->
@@ -91,16 +63,15 @@ language_status: "official"
 - 8. Verwertungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12120709","since":"1981-07-25"} -->
+<!-- {"label":"§ 10","id":"NOR40009342","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
-**C. FORSCHUNGSFÖRDERUNGEN UND FORSCHUNGSAUFTRÄGE**
-**DES BUNDES**
+**C. FORSCHUNGSFÖRDERUNGEN UND FORSCHUNGSAUFTRÄGE DES BUNDES**
 **Forschungsförderungen**
-§ 10. Förderungen im Sinn dieses Bundesgesetzes sind Zuwendungen des Bundes, insbesondere Zuschüsse, Ausgaben für zins- und amortisationsbegünstigte Gelddarlehen sowie Annuitäten-, Zinsen- und Kreditkostenzuschüsse, die der Bund als Träger von Privatrechten (Art. 17 Abs. 1 des Bundes-Verfassungsgesetzes) einem von (Anm.: richtig: vom) Bund verschiedenen Rechtsträger aus Bundesmitteln
+§ 10. (1) Förderungen im Sinn dieses Bundesgesetzes sind Zuwendungen des Bundes, insbesondere Zuschüsse, Ausgaben für zins- und amortisationsbegünstigte Gelddarlehen sowie Annuitäten-, Zinsen- und Kreditkostenzuschüsse, die der Bund als Träger von Privatrechten (Art. 17 Abs. 1 des Bundes-Verfassungsgesetzes) einem von (Anm.: richtig: vom) Bund verschiedenen Rechtsträger aus Bundesmitteln
 - 1. für eine förderungswürdige, bereits erbrachte oder beabsichtigte Leistung im Bereich der Wissenschaft und Forschung,
 - 2. für eine förderungswürdige, bereits erbrachte oder beabsichtigte Leistung für wissenschaftliche Veranstaltungen, für wissenschaftliche Ausstellungen, für wissenschaftliche Publikationen und für wissenschaftliche Dokumentation und Information,
-- 3. und für eine förderungswürdige, bereits erbrachte oder beabsichtigte Leistung zur Förderung des wissenschaftlichen Nachwuchses
-gewährt, ohne daß damit unmittelbar dem Bund gegenüber eine angemessene geldwerte Gegenleistung zu erbringen ist.
+- 3. und für eine förderungswürdige, bereits erbrachte oder beabsichtigte Leistung zur Förderung des wissenschaftlichen Nachwuchses gewährt, ohne daß damit unmittelbar dem Bund gegenüber eine angemessene geldwerte Gegenleistung zu erbringen ist.
+(2) Auf förderungswürdige, bereits erbrachte und beabsichtigte Leistungen von jungen universitären und außeruniversitären Forscherinnen ist besonders Bedacht zu nehmen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12120710","since":"1981-07-25"} -->
@@ -115,23 +86,12 @@ gewährt, ohne daß damit unmittelbar dem Bund gegenüber eine angemessene geldw
 § 12. Forschungsaufträge und Aufträge für sonstige wissenschaftliche Untersuchungen (Expertengutachten) im Sinne dieses Bundesgesetzes sind nach den Bestimmungen des Privatrechtes zu beurteilende Vereinbarungen des Bundes mit vom Bund verschiedenen Rechtsträgern im Bereich von Wissenschaft und Forschung gegen eine bestimmte oder bestimmbare Gegenleistung gemäß § 13 Abs. 3.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12120712","since":"1981-07-25"} -->
+<!-- {"label":"§ 13","id":"NOR40009343","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
-§ 13. (1) Die Art der Vergabe von Forschungsaufträgen und Aufträgen für sonstige wissenschaftliche Untersuchungen ist – soweit dafür besondere bundesgesetzliche Regelungen nicht bestehen – nach der Natur der Leistungen sowie den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit der Verwaltung zu bestimmen.
-(2) Innerhalb der nach Abs. 1 festgelegten Vergabeart sind von der vergebenden Stelle ein bzw. nach Möglichkeit mehrere Offerte einzuholen, die insbesondere einen Arbeits-, Finanz- und Zeitplan zu beinhalten haben.
+§ 13. (1) Die Vergabe von Forschungsaufträgen und Aufträgen für sonstige wissenschaftliche Untersuchungen (Expertengutachten) hat, soweit besondere bundesgesetzliche Regelungen nicht bestehen, nach der ÖNORM A 2050 aus 1993 zu erfolgen.
+(2) Zu den Einzelheiten der Vergabe und deren Durchführung hat die Bundesregierung Richtlinien zu erlassen, die dem Rechnungshof zur Kenntnis zu bringen und im “Amtsblatt zur Wiener Zeitung” zu veröffentlichen sind.
 (3) Die Gegenleistung des Bundes für Forschungsaufträge und für Aufträge über sonstige wissenschaftliche Untersuchungen ist auf Grundlage der erforderlichen Kosten zu vereinbaren. Ein darüber hinausgehendes Entgelt kann gewährt werden. Eine Pauschalierung kann vorgenommen werden.
-(4) Die Bundesregierung hat zu Einzelheiten der Vergabe und der Durchführung Richtlinien zu erlassen. In den Richtlinien sind jene Fälle anzuführen, in denen die Vergabe aufgrund einer öffentlichen Ausschreibung zu erfolgen hat und in denen seitens des Auftraggebers eine Projektbegleitung vorzusehen ist. Diese Richtlinien sind dem Rechnungshof zur Kenntnis zu bringen und sodann im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12120713","since":"1981-07-25"} -->
-
-**Berücksichtigung der Auswertung von Ergebnissen**
-**von Forschung und Wissenschaft bei sonstigen**
-**Aufträgen und Förderungen des Bundes**
-§ 14. Auf die mögliche Verwertung von Ergebnissen von Wissenschaft und Forschung im Inland ist
-- 1. bei der Beurteilung des Bestanbotes für sonstige Aufträge des Bundes, die maßgebliche Bedeutung für die wirtschaftliche und soziale Entwicklung haben,
-- 2. sowie bei der Gewährung von sonstigen Förderungen des Bundes für Zwecke der wirtschaftlichen und sozialen Entwicklung unter Berücksichtigung der wirtschaftlichen und sozialen Auswirkungen
-Bedacht zu nehmen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 47/2000)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12120714","since":"1988-01-01","amended_by":"BGBl. Nr. 655/1987"} -->
@@ -160,23 +120,38 @@ Bedacht zu nehmen.
 § 17. Für die dem Bundesminister für Wissenschaft und Forschung unterstehenden wissenschaftlichen Einrichtungen und die Bundesmuseen gelangen neben § 1 die nachstehenden Bestimmungen zur Anwendung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12120717","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+<!-- {"label":"§ 18","id":"NOR40009344","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
 **Geologische Bundesanstalt**
-§ 18. (1) Die Geologische Bundesanstalt ist eine Einrichtung des Bundes. Sie untersteht dem Bundesminister für Wissenschaft und Forschung.
+§ 18. (1) Die Geologische Bundesanstalt ist eine Einrichtung des Bundes und untersteht dem Bundesminister für Bildung, Wissenschaft und Kultur. Sie dient dem Bund als zentrale Informations- und Beratungsstelle im Bereich der Geowissenschaften und hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften, auf die Wirtschaftlichkeit und auf die gesellschaftlichen Bedürfnisse Bedacht zu nehmen.
 (2) Ihre Aufgaben umfassen insbesondere:
-- 1. Untersuchungen und Forschung in den Bereichen der Geowissenschaften und der Geotechnik sowie auf dem Gebiet der mineralischen Roh- und Grundstoffe, im besonderen die Durchforschung des Bundesgebietes nach nutzbaren Lagerstätten und die geologische Landesaufnahme,
-- 2. Gutachten und Planungsunterlagen in diesen Bereichen,
-- 3. Sammlung, Bearbeitung und Evidenthaltung der Ergebnisse ihrer Untersuchungen und Forschung sowie Information und Dokumentation über diese Bereiche.
-(3) Die Anstalt hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften sowie auf die Wirtschaftlichkeit der Durchführung ihrer Aufgaben Bedacht zu nehmen.
-(4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zuläßt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse gelegen sind, sind bevorzugt zu behandeln.
-(5) Der geologischen Bundesanstalt kommt insofern Rechtspersönlichkeit zu, als sie berechtigt ist,
-- 1. durch unentgeltliche Rechtsgeschäfte Vermögen und Rechte zu erwerben und hievon zur Erfüllung ihrer Zwecke Gebrauch zu machen;
-- 2. Verträge über die Durchführung von Arbeiten im Auftrag Dritter in sinngemäßer Anwendung des § 15 Abs. 2 bis 4 abzuschließen;
-- 3. Druckwerke, Ton-, Bild- und sonstige Datenträger, Repliken sowie sonstige Artikel, die mit der Tätigkeit der Anstalt in unmittelbarem Zusammenhang stehen, beispielsweise durch Beteiligung an Gesellschaften und Genossenschaften, herzustellen bzw. zu verlegen und zu vertreiben sowie von ihr entwickelte Methoden zu vertreiben;
+- 1. Untersuchungen und Forschung in den Bereichen der Geowissenschaften und Geotechnik mittels dem jeweiligen Stand der Technik und Forschung entsprechenden Methoden. Im Besonderen sind dies die geowissenschaftliche Landesaufnahme, die Erfassung und Bewertung von geogen bedingten Naturgefahren, von Vorkommen mineralischer Roh- und Grundstoffe mit dem besonderen Zweck der Durchforschung des Bundesgebietes nach nutzbaren Lagerstätten, sowie die hydrogeologische Erfassung und Bewertung von Trink- und Nutzwasservorkommen;
+- 2. Erstellung von Gutachten und Planungsunterlagen in diesen Bereichen;
+- 3. Sammlung, Bearbeitung und Evidenthaltung der Ergebnisse ihrer Untersuchungen und Forschung sowie Dokumentation über diese Bereiche unter Anwendung moderner Informationstechnologien;
+- 4. Zusammenarbeit mit den Einrichtungen des staatlichen Krisenmanagements.
+(3) Die gesammelten und/oder gespeicherten geowissenschaftlichen Daten sind weder amtliche Werke im Sinne des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, noch Daten im Sinne des § 2 des Umweltinformationsgesetzes, BGBl. Nr. 495/1993, mit Ausnahme solcher über die Böden- und Gewässergüte gemäß Abs. 2 Z 3. Entsprechende Daten dienen ausschließlich der Information über Fragen des Umweltschutzes und dürfen keinesfalls kommerziell genutzt werden.
+(4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zulässt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse liegen, sind bevorzugt zu behandeln.
+(5) Der Geologischen Bundesanstalt können vom Bundesminister für Bildung, Wissenschaft und Kultur im öffentlichen Interesse liegende wissenschaftliche Arbeiten übertragen werden. Die ordnungsgemäße Erfüllung der Aufgaben dieser Anstalt darf durch solche Arbeiten nicht beeinträchtigt werden. Ein Anspruch auf ein Entgelt für solche Arbeiten besteht nicht. Der Bundesminister für Bildung, Wissenschaft und Kultur kann der Anstalt auch Forschungsaufträge und Aufträge zur Durchführung sonstiger wissenschaftlicher Untersuchungen unter Anwendung der §§ 12, 13 in Verbindung mit § 18a Abs. 1 Z 2 erteilen.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40009345","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
+
+§ 18a. (1) Der Geologischen Bundesanstalt kommt insofern Rechtspersönlichkeit zu, als sie berechtigt ist, im eigenen Namen
+- 1. durch unentgeltliche Rechtsgeschäfte Vermögen und Rechte zu erwerben;
+- 2. Verträge über die Durchführung wissenschaftlicher Arbeiten in ihrem Aufgabenbereich im Auftrag Dritter (einschließlich Bundesdienststellen) abzuschließen;
+- 3. Druckwerke, Ton-, Bild- und sonstige Datenträger, Repliken sowie sonstige Artikel, die mit der Tätigkeit der Anstalt in unmittelbarem Zusammenhang stehen, beispielsweise durch Beteiligung an Gesellschaften und Genossenschaften herzustellen, zu verlegen und zu vertreiben sowie von ih entwickelte Methoden und deren Ergebnisse zu vertreiben;
 - 4. Fachveranstaltungen durchzuführen;
-- 5. mit Genehmigung des Bundesministers für Wissenschaft und Forschung die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen, deren Zweck ihren Aufgaben (Abs. 2) entspricht, zu erwerben.
-(6) § 31 Abs. 3 und 4 sowie § 31a Abs. 2 bis 8 gelten sinngemäß.
+- 5. mit Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen, deren Zweck ihren Aufgaben entspricht, zu erwerben;
+- 6. Förderungen des Bundes, soweit sie im Zusammenhang mit der Beteiligung an internationalen Forschungsprogrammen stehen, sowie Förderungen anderer Rechtsträger entgegenzunehmen;
+- 7. von Vermögen und Rechten, die sie aus Rechtsgeschäften gemäß Z 1 bis 6 erworben hat, zur Erfüllung ihrer Zwecke Gebrauch zu machen.
+(2) Im Rahmen der Teilrechtsfähigkeit wird die Geologische Bundesanstalt durch ihren Leiter vertreten. Bei der Durchführung von Verträgen im Rahmen der Teilrechtsfähigkeit kann der Leiter den im jeweiligen Vertrag mit der Vertragserfüllung verantwortlich betrauten Dienststellenangehörigen (Projektleiter/Projektleiterin) zum Abschluss der für die Vertragserfüllung erforderlichen Rechtsgeschäfte namens der Anstalt und zur Verfügung über Geldmittel im Rahmen der Einnahmen aus diesen Verträgen ermächtigen. Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
+(3) Auf Arbeitsverhältnisse im Rahmen der Teilrechtsfähigkeit ist das privatrechtlich jeweils erforderliche Gesetz, wie zum Beispiel das Angestelltengesetz, anzuwenden.
+(4) Soweit die Anstalt im Rahmen ihrer Teilrechtsfähigkeit tätig wird, hat sie die Grundsätze eines ordentlichen Kaufmannes zu beachten. Sie hat dem Bundesminister für Bildung, Wissenschaft und Kultur in der von diesem festzusetzenden Form jährlich einen Gebarungsvorschlag sowie einen Rechnungsabschluss vorzulegen. Die Geschäftsabwicklung, die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des Abs. 1 kann die Anstalt selbst besorgen oder durch Dritte besorgen lassen; gegen Entgelt können auch Einrichtungen des Bundes damit beauftragt werden.
+(5) Der Bundesminister für Bildung, Wissenschaft und Kultur kann Wirtschaftstreuhänder mit der Prüfung der teilrechtsfähigen Gebarung der Anstalt hinsichtlich der Erfüllung der Verpflichtungen eines ordentlichen Kaufmanns beauftragen. Die Kosten dafür sind von der Anstalt zu ersetzen.
+(6) Die teilrechtsfähige Einrichtung unterliegt der Aufsicht des Bundesministers für Bildung, Wissenschaft und Kultur sowie der Kontrolle des Rechnungshofes. Hierbei ist § 8 UOG 1993, BGBl. Nr. 805/1993, sinngemäß anzuwenden.
+(7) Die Übernahme von wissenschaftlichen Arbeiten gemäß Abs. 1 Z 2 ist nur zulässig, wenn dadurch die ordnungsgemäße Erfüllung der Aufgaben der Anstalt nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgelts ist zulässig. Die Verträge sind vom Leiter der Geologischen Bundesanstalt zu unterfertigen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages fünf Millionen Schilling übersteigt, bedarf der Vertragsabschluss der vorherigen Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur. Über die Erteilung dieser Genehmigung ist innerhalb eines Monats zu entscheiden. Erfolgt binnen eines Monats keine diesbezügliche Entscheidung des Bundesministers, gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleiche Arbeiten handelt und der Bundesminister für Bildung, Wissenschaft und Kultur den Leiter zum Abschluss solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfs im Einzelfall.
+(8) Die für die Durchführung von Arbeiten gemäß Abs. 1 sowie die für die Inanspruchnahme der Ressourcen der Anstalt gemäß Abs. 4 letzter Satz zu entrichtenden Kostenersätze sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes zweckgebunden für die Nutzung von Personal, Räumen, Geräten und Dienstleistungen der Anstalt zu verwenden.
+(9) Die Geologische Bundesanstalt kann die von ihr genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt wird. Diesbezügliche Vereinbarungen bedürfen jedoch der Genehmigung durch den Bundesminister für Bildung, Wissenschaft und Kultur. Dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen dem Leiter das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Abs. 8 ist sinngemäß anzuwenden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12120718","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
@@ -196,16 +171,16 @@ Bedacht zu nehmen.
 (2) (Anm.: aufgehoben durch BGBl. Nr. 663/1989.)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12120720","since":"1981-07-25"} -->
+<!-- {"label":"§ 21","id":"NOR40009346","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
 § 21. (1) Die Bestimmungen des Lagerstättengesetzes, BGBl. Nr. 246/1947, bleiben unberührt.
-(2) Die Bestimmungen der Allerhöchsten Entschließung vom 15. November 1849 betreffend die Einrichtung einer Geologischen Reichsanstalt treten mit Inkrafttreten dieses Bundesgesetzes außer Kraft. Das der Geologischen Bundesanstalt angeschlossene Museum ist vom Naturhistorischen Museum zu übernehmen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 47/2000)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12120721","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+<!-- {"label":"§ 22","id":"NOR40009348","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
 **Zentralanstalt für Meteorologie und Geodynamik**
-§ 22. (1) Die Zentralanstalt für Meteorologie und Geodynamik ist eine Einrichtung des Bundes. Sie untersteht dem Bundesminister für Wissenschaft und Forschung.
+§ 22. (1) Die Zentralanstalt für Meteorologie und Geodynamik ist eine Einrichtung des Bundes. Sie führt die Kurzbezeichnung “MET AUSTRIA” und untersteht dem Bundesminister für Bildung, Wissenschaft und Kultur.
 (2) Ihre Aufgaben umfassen insbesondere:
 - 1. Führung eines meteorologischen Dienstes insbesondere für synoptische, klimatologische und aerologische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien, Meßnetzen, von geeigneten Einrichtungen zur Beobachtung der freien Atmosphäre und des Empfangs sowie der Verarbeitung von Satellitendaten;
 - 2. Führung eines geophysikalischen Dienstes insbesondere für seismische, erdmagnetische, gravimetrische und geoelektrische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien und Meßnetzen;
@@ -215,14 +190,17 @@ Bedacht zu nehmen.
 - 6. Auskunfts-, Gutachter- und Beratungstätigkeit für die Bundesverwaltung, Gebietskörperschaften und sonstige natürliche und juristische Personen;
 - 7. Förderung der interdisziplinären Zusammenarbeit von Meteorologie und Geophysik mit anderen wissenschaftlichen Fachgebieten;
 - 8. Sammlung, Bearbeitung und Evidenzhaltung der Ergebnisse meteorologischer und geophysikalischer Untersuchungen und Beobachtungen für das gesamte Bundesgebiet sowie Information und Dokumentation in allen Bereichen. Diesbezügliches Datenmaterial ist der Zentralanstalt auf Verlangen von Bundesdienststellen kostenlos zur Verfügung zu stellen.
+- 9. Bereithaltung meteorologischer und geophysikalischer Daten und Informationen für das staatliche Krisenmanagement und vergleichbare internationale Überwachungseinrichtungen hinsichtlich der Beherrschung von der Natur oder von Menschen ausgelöster Katastrophen.
 (3) Die Anstalt hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften sowie auf die Wirtschaftlichkeit der Durchführung ihrer Aufgaben Bedacht zu nehmen.
 (4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zuläßt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse gelegen sind, sind bevorzugt zu behandeln.
 (5) § 2 des Bundesgesetzes vom 22. Oktober 1947 über die Durchforschung des Bundesgebietes nach nutzbaren Mineralien (Lagerstättengesetz), BGBl. Nr. 246, gilt sinngemäß.
+(6) Die meteorologischen und geophysikalischen Daten sind als Datensätze in einer Datenbank gemäß der Urheberrechtsnovelle 1997, BGBl. I Nr. 25/1998, zu halten. Die gesammelten und/oder erstellten Daten sind weder amtliche Werke im Sinne des Urheberrechtsgesetzes noch Daten im Sinne des Umweltinformationsgesetzes, mit Ausnahme solcher über die Boden-, Gewässer- und Luftgüte gemäß Abs. 2 Z 3. Allenfalls gemäß Umweltinformationsgesetz zugänglich gemachte Daten dienen ausschließlich der Information über Fragen des Umweltschutzes und dürfen keinesfalls kommerziell verwendet werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12120722","since":"1990-01-01","amended_by":"BGBl. Nr. 663/1989"} -->
+<!-- {"label":"§ 23","id":"NOR40009352","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
-§ 23. § 18 Abs. 5 und 6 sowie §§ 19 und 20 gelten sinngemäß.
+§ 23. (1) Wissenschaftliche Arbeiten schließen auch Arbeiten ein, die mit standardisierten wissenschaftlichen Methoden Aussagen oder Vorhersagen über die zeitliche und/oder räumliche Verteilung meteorologischer oder geophysikalischer Größen treffen einschließlich der anschaulichen Darstellung und Präsentation der Ergebnisse.
+(2) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12120723","since":"1981-07-25"} -->
@@ -238,11 +216,11 @@ Bedacht zu nehmen.
 (2) Unbeschadet des Abs. 1 ist für das Österreichische Archäologische Institut eine Institutsordnung unter sinngemäßer Anwendung des § 52 und des § 53 des Universitäts-Organisationsgesetzes zu erstellen. Einnahmen des Österreichischen Archäologischen Instituts, die über den Ersatz von Kosten hinausgehen und nicht unter § 24 Abs. 1 zweiter Satz fallen, sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes unter Bedachtnahme auf seine Aufgaben (§ 24 Abs. 2) für Personalausgaben sowie Aufwendungen für Geräte und Einrichtungen sowie Betriebsmittel und sonstige Ausgaben zu verwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12120725","since":"1981-07-25"} -->
+<!-- {"label":"§ 26","id":"NOR40009353","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
 **Institut für Österreichische Geschichtsforschung**
 § 26. (1) Das Institut für Österreichische Geschichtsforschung ist eine Einrichtung des Bundes. Es ist im Sinne des § 2 Abs. 2 des Universitäts-Organisationsgesetzes rechtsfähig. Es untersteht dem Bundesminister für Wissenschaft und Forschung.
-(2) Seine Aufgaben umfassen die Förderung der Erforschung der österreichischen Geschichte und die vertiefte Ausbildung für die Forschungsaufgaben der österreichischen Geschichtswissenschaften unter Einschluß der historischen Hilfswissenschaften, insbesondere auch durch Abhaltung von Lehrgängen, Abnahme von Staatsprüfungen und Vergabe von Stipendien.
+(2) Seine Aufgaben umfassen insbesondere die Förderung der Erforschung der österreichischen Geschichte und die vertiefte Ausbildung für die Forschungsaufgaben der österreichischen Geschichtswissenschaften unter Einschluss der historischen Hilfswissenschaften, insbesondere auch durch Abhaltung von Lehrgängen, Abnahme von Staatsprüfungen und Vergabe von Stipendien.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12120726","since":"1981-07-25"} -->
@@ -401,9 +379,10 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 § 37. Das vom Österreichischen Bundesinstitut für den wissenschaftlichen Film in der Teilrechtsfähigkeit erworbene Vermögen wird der Universitätsbibliothek Wien übertragen. Die Universitätsbibliothek Wien haftet jedoch nur bis zur Höhe des übernommenen Vermögens anteilsmäßig für noch offene, in Geld zu entrichtende Verbindlichkeiten des aufgelösten Instituts.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12127126","since":"1997-04-26","amended_by":"BGBl. I Nr. 49/1997"} -->
+<!-- {"label":"§ 38","id":"NOR40009354","since":"2000-07-01","amended_by":"BGBl. I Nr. 47/2000"} -->
 
-§ 38. § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
+§ 38. (1) § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
+(2) § 1 Abs. 1 Z 7, § 1 Abs. 2 Z 4, die §§ 8, 10, 13, 18 und 18a, § 22 Abs. 1, § 22 Abs. 2 Z 9, § 22 Abs. 6, § 23, § 26 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2000 treten mit 1. Juli 2000 in Kraft und die §§ 2, 3, § 13 Abs. 4, § 14 und § 21 Abs. 2 mit 1. Juli 2000 außer Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12120738","since":"1991-08-03"} -->
