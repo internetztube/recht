@@ -346,11 +346,12 @@ Sonderbestimmungen
 - 3. im Falle des § 33 Abs. 3 der Verordnung über die Abschlußprüfung in den gewerblichen, technischen und kunstgewerblichen Fachschulen, BGBl. Nr. 271/1993, hinsichtlich der Abschlußprüfung in gewerblichen, technischen und kunstgewerblichen Fachschulen bis 31. August 1994.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12122677","since":"1989-08-19"} -->
+<!-- {"label":"§ 12","id":"NOR12124823","since":"1993-04-28","amended_by":"BGBl. Nr. 272/1993"} -->
 
 Inkrafttreten
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht und Kunst, BGBl. Nr. 292/1975, in der Fassung der Verordnungen BGBl. Nr. 236/1978, 235/1982 und 239/1984 außer Kraft.
+(3) § 2 Abs. 6, die Überschrift des § 3, § 3 Abs. 1 und 7, § 6 samt Überschrift, § 7 samt Überschrift, § 10 Abs. 2, § 11 samt Überschrift und die Anlagen 2, 4, 5a, 6, 7, 8, 11 (Anm.: wurde mit BGBl. Nr. 272/1993 nicht novelliert) und 13 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 272/1993 treten mit 1. April 1993 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
