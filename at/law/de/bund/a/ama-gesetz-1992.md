@@ -13,7 +13,7 @@ language_status: "official"
 # AMA-Gesetz 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12089238","since":"1997-12-05","amended_by":"BGBl. I Nr. 133/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12092168","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
 
 § 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
 
@@ -270,7 +270,7 @@ Beitragszweck
 - 5. zur Förderung sonstiger Marketingmaßnahmen (insbesondere damit zusammenhängen der Serviceleistungen und Personalkosten).
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR12087832","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 21b","id":"NOR12092169","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
 
 Begriffsbestimmungen
 § 21b. Im Sinne dieses Abschnitts sind:
@@ -289,10 +289,10 @@ Abnehmer im Sinne des Art. 9 lit. e der Verordnung (EWG) Nr. 3950/92 des Rates �
 - 12. Übernahme: Erwerb der Verfügungsmacht über eine Ware;
 - 13. Erzeugerzusammenschluß: Vereinigung mehrerer Erzeuger in welcher Rechtsform auch immer zum Zweck der gemeinsamen Vermarktung von Obst, Gemüse und Kartoffeln;
 - 14. Weingartenflächen: im Rebflächenverzeichnis eingetragene und bepflanzte Flächen;
-- 15. Wein: Wein im Sinne des § 1 Abs. 1 Weingesetz 1985, BGBl. Nr. 444 in der jeweils geltenden Fassung.
+- 15. Wein: Tafelwein, Landwein und Qualitätswein im Sinne des Weingesetzes 1999, BGBl. I Nr. 141/1999.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR12087833","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 21c","id":"NOR12092170","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
 
 Beitragsgegenstand
 § 21c. (1) Bei
@@ -304,7 +304,7 @@ Beitragsgegenstand
 - 6. Erzeugung von Kartoffeln (ausgenommen Kartoffeln zur Stärke- und Alkoholerzeugung),
 - 7. Erzeugung oder Kultivierung von Gartenbauerzeugnissen,
 - 8. Bewirtschaftung von Weingartenflächen,
-- 9. erstmaligem Inverkehrbringen von Wein in Behältnissen mit einem Inhalt bis zu 50 Litern,
+- 9. erstmaligem Inverkehrbringen von Wein in Behältnissen mit einem Inhalt bis zu 50 Liter sowie in Behältnissen mit einem Inhalt über 50 Liter, soweit diese außerhalb des Bundesgebietes verbracht werden,
 ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (2) Auf eingeführte Waren mit Ursprung im Ausland werden keine Beiträge erhoben, wenn vom Beitragsschuldner der Ursprung im Ausland nachgewiesen wird.
 
@@ -351,7 +351,7 @@ sowie
 0,15 S je Liter Wein.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR12087835","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 21e","id":"NOR12092171","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
 
 **Beitragsschuldner**
 § 21e. (1) Beitragsschuldner ist:
@@ -367,11 +367,11 @@ sowie
 10,0 m2 Freiland, 2,0 m2 Niederglasflächen (befestigte Mist- und Frühbeete), 1,0 m2 Gewächshaus oder beheizbares Folienhaus.
   - b) bei Zier- und Nutzgehölzen oder deren Pflanzgut: 20,0 m2 Freiland.
 Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen Wechsel oder gemischt angebaut, gelten als Flächeneinheit die Quadratmetersätze derjenigen Pflanzen, deren Anbau überwiegt;
-- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen, die je Bewirtschafter ein Gesamtausmaß von 0,3 ha übersteigen, sowie hinsichtlich des Beitrags auf die abgefüllte Menge die Winzergenossenschaft oder der Inhaber des Handelsbetriebs, die (der) Wein, der in Behältnissen mit einem Inhalt bis zu 50 l abgefüllt ist, erstmals in Verkehr bringt.
+- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen, die je Bewirtschafter ein Gesamtausmaß von 0,3 ha übersteigen, sowie hinsichtlich des Beitrags auf die abgefüllte Menge die Winzergenossenschaft oder der Inhaber des Handelsbetriebes, die (der) Wein, der in Behältnissen mit einem Inhalt bis zu 50 Liter abgefüllt ist, erstmals in Verkehr bringt oder in Behältnissen mit einem Inhalt über 50 Liter außerhalb des Bundesgebietes verbringt.
 (2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3 und 4 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR12087836","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 21f","id":"NOR12092172","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
 
 Entstehung der Beitragsschuld
 § 21f. (1) Die Beitragsschuld entsteht
@@ -383,7 +383,7 @@ Entstehung der Beitragsschuld
   - a) § 21c Abs. 1 Z 5 und 6 jeweils am 15. Oktober für die im laufenden Kalenderjahr für die Erzeugung von Gemüse, Obst und Kartoffeln genutzten Flächen,
   - b) § 21c Abs. 1 Z 7 jeweils am 15. April für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten und
   - c) in den Fällen des § 21c Abs. 1 Z 8 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr bewirtschafteten Weingartenflächen,
-- 6. in den Fällen des § 21c Abs. 1 Z 9 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober, erstmals aber am 1. April 1995, für die in den vorangegangenen drei Monaten erstmals in Verkehr gebrachten Mengen an Wein in Behältnissen mit einem 50 Litern.
+- 6. in den Fällen des § 21c Abs. 1 Z 9 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober, erstmals aber am 1. April 1995 für die in den vorangegangenen drei Monaten erstmals in Verkehr gebrachten Mengen an Wein in Behältnissen mit einem Inhalt bis zu 50 Liter sowie erstmals am 1. Jänner 2000 für die in den vorangegangenen drei Monaten außerhalb des Bundesgebietes verbrachten Mengen an Wein in Behältnissen mit einem Inhalt über 50 Liter.
 (2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats an die AMA zu entrichten.
 (3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 5 000 S ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 5 000 S beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
 
@@ -396,9 +396,9 @@ Beitragserklärung
 (3) Stellt die AMA fest, daß der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Verzugszinsen vorschreiben, deren Höhe den Diskontsatz der Oesterreichischen Nationalbank um 6 vH übersteigt.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR12087837","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 21h","id":"NOR12092173","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
 
-Aufzeichnungspflicht
+**Aufzeichnungspflicht**
 § 21h. (1) Der Beitragsschuldner hat zur Feststellung des Beitrags und der Grundlage seiner Berechnung geeignete Aufzeichnungen zu führen, die mindestens zu enthalten haben:
 - 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 4 und 9,
 - 2. Flächeneinheiten, aufgeschlüsselt nach einzelnen Kategorien gemäß § 21e Z 8 lit. a und b und deren überwiegender Bebauung mit den einzelnen Gartenbauerzeugnissen im vergangenen Jahr, in den Fällen des § 21c Abs. 1 Z 7,
@@ -409,7 +409,7 @@ Aufzeichnungspflicht
 - 7. Art und Ausmaß der für die Gemüse-, Obst- und Kartoffelerzeugung genutzten Flächen in den Fällen des § 21c Abs. 1 Z 5 und 6,
 - 8. Anzahl der Flächeneinheiten in den Fällen des § 21c Abs. 1 Z 7,
 - 9. Ausmaß der Weingartenflächen in den Fällen des § 21c Abs. 1 Z 8,
-- 10. Menge des erstmals in Behältnissen mit einem Inhalt bis zu 50 Litern in Verkehr gebrachten Weins in den Fällen des § 21c Abs. 1 Z 9,
+- 10. Menge des erstmals in Behältnissen mit einem Inhalt bis zu 50 Liter in Verkehr gebrachten Weins oder in Behältnissen mit einem Inhalt von 50 Liter oder mehr außerhalb des Bundesgebietes verbrachten Weins in den Fällen des § 21c Abs. 1 Z 9,
 - 11. Name und Anschrift des Beitragsschuldners.
 (2) Die der AMA im Zusammenhang mit der Beitragserhebung bekanntgewordenen Daten dürfen ohne ausdrückliche schriftliche Zustimmung des Beitragsschuldners nur zur Wahrnehmung der auf Grund dieses Abschnitts durchzuführenden Aufgaben herangezogen werden.
 
