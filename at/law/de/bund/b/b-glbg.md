@@ -270,11 +270,11 @@ Gutachten der Gleichbehandlungskommission
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12106953","since":"1993-02-13"} -->
+<!-- {"label":"§ 25","id":"NOR12116408","since":"1999-07-24","amended_by":"BGBl. I Nr. 132/1999"} -->
 
 Verfahren vor der Gleichbehandlungskommission
 § 25. (1) Auf das Verfahren vor der Kommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden.
-(2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, daß eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 3 bis 6 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 40 und 42 bis 44 behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat in diesem Fall darzulegen, daß
+(2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, daß eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 3 bis 7, 46 und 47 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 40 und 42 bis 44 behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat in diesem Fall darzulegen, daß
 - 1. nicht auf das Geschlecht bezogene Gründe für die unterschiedliche Behandlung maßgebend waren oder
 - 2. das Geschlecht unverzichtbare Voraussetzung für die Personalmaßnahme war oder ist.
 (3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
