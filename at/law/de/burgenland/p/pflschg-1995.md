@@ -12,12 +12,23 @@ language_status: "official"
 
 # Burgenländisches Pflichtschulgesetz 1995
 
+## § 1
+<!-- {"label":"§ 1","id":"LBG12006511","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
+
+**Abschnitt I**
+**Allgemeine Bestimmungen**
+**§ 1**
+**Öffentliche Pflichtschulen und öffentliche Schülerheime**
+(1) Öffentliche Pflichtschulen im Sinne dieses Gesetzes sind die vom gesetzlichen Schulerhalter errichteten und erhaltenen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen.
+(2) Öffentliche Schülerheime im Sinne dieses Gesetzes sind die vom gesetzlichen Heimerhalter errichteten und erhaltenen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind.
+(3) Nicht unter die Bestimmungen dieses Gesetzes fallen öffentliche Übungsschulen und öffentliche Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Übungsschulen bestimmt sind.
+
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40016055","since":"1995-06-23"} -->
+<!-- {"label":"§ 2","id":"LBG12006515","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 2**
 **Gesetzliche Schulerhalter und gesetzliche Heimerhalter**
-(1) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volks-, Haupt- oder Sonderschule oder einer öffentlichen Polytechnischen Lehrganges als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
+(1) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volks-, Haupt- oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
 (2) Gesetzliche Schulerhalter sind
 - a) das Land für die Landesberufsschulen Eisenstadt und Pinkafeld sowie für öffentliche Sonderschulen, wenn sich deren Schulsprengel auf das gesamte Landesgebiet erstreckt;
 - b) die Gemeinde oder ein Gemeindeverband für die öffentlichen Pflichtschulen, soferne diese nicht unter lit. a fallen.
@@ -134,7 +145,7 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40016080","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"§ 13","id":"LBG12006516","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 13**
 **Klassenschülerzahl**
@@ -145,15 +156,16 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (5) In den Pflichtgegenständen Werkerziehung und Leibesübungen können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1, 3 und 4 bestimmte Schülerzahl nicht überschritten wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40016057","since":"1995-06-23"} -->
+<!-- {"label":"§ 14","id":"LBG12006517","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **B. Hauptschulen**
 **§ 14**
 **Aufbau**
 (1) Die Hauptschule umfaßt vier Schulstufen (5. bis 8. Schulstufe).
 (2) Die Schüler der Hauptschule sind ohne Berücksichtigung ihrer Leistungsfähigkeit in Klassen zusammenzufassen. Jeder Schulstufe hat eine Klasse zu entsprechen.
-(3) Die Schüler jeder Schulstufe sind in den Pflichtgegenständen Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebende Fremdsprachen entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen.
-(4) Hauptschulen können als ganztägige Hauptschulen geführt werden.
+(3) Die Schüler jeder Schulstufe sind in den Pflichtgegenständen Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebende Fremdsprachen entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit und Schülern ohne sonderpädagogischem Förderbereich entfallen.
+(4) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Hauptschulklassen und Sonderschulklassen gemeinsam geführt werden.
+(5) Hauptschulen können als ganztägige Hauptschulen geführt werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG12006062","since":"1995-06-23","amended_by":"LGBl. Nr. 46/1996"} -->
@@ -170,42 +182,44 @@ Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürf
 (3) Über die Organisationsform entscheidet die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40016058","since":"1995-06-23"} -->
+<!-- {"label":"§ 16","id":"LBG12006518","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 16**
 **Lehrer**
-(1) Der Unterricht in den Hauptschulklassen ist durch Fachlehrer zu erteilen.
+(1) Der Unterricht in den Hauptschulklassen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen.
 (2) Für jede Hauptschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40016059","since":"1995-06-23"} -->
+<!-- {"label":"§ 17","id":"LBG12006519","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 17**
 **Klassenschülerzahl**
 (1) Die Klassenschülerzahl an der Hauptschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
-(2) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 1 und ab sechs Klassen um 2 überschreiten. Wenn bei dieser Relation auf Schulstufen mit Parallelklassen mehrere Leistungsgruppen in einer Schülergruppe geführt werden müßten, darf die Anzahl der Schülergruppen in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 2 und ab sechs Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf an der betreffenden Schule im Durchschnitt 10 nicht unterschreiten. Abweichend von den vorstehenden Bestimmungen dürfen an Hauptschulen mit nur einer einzigen vierten Klasse für diese ab 21 Schülern drei Schülergruppen vorgesehen werden; in diesem Fall bezieht sich die Durchschnittszahl 10 nur auf die fünfte bis siebente Schulstufe der betreffenden Schule. Die Schülerzahl in den Schülergruppen darf 30 nicht übersteigen.
-(3) Der Unterricht ist in Technischem Werken und Textilem Werken ab der Schülerzahl 20, in Geometrischem Zeichnen und in Hauswirtschaft ab der Schülerzahl 16 und in Einführung in die Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Einführung in die Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Falle darf die Teilungszahl 13 Schüler nicht unterschreiten.
-(4) In den Pflichtgegenständen Geometrisches Zeichnen, Technisches Werken, Textiles Werken und Hauswirtschaft sowie bei der Trennung nach Geschlechtern in Leibesübungen können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1 und 3 bestimmte Schülerzahl nicht überschritten wird.
+(2) Die Klassenschülerhöchstzahl beträgt bei Mitaufnahme eines Kindes mit sonderpädagogischem Förderbedarf 27 und verringert sich bei jeder weiteren solchen Mitaufnahme um 1. Sofern hievon wegen der Art und des Ausmaßes der Behinderung sowie des Ausmaßes des zusätzlichen Lehrereinsatzes ein Abweichen erforderlich ist, gilt Abs. 1 zweiter Halbsatz sinngemäß.
+(3) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 1 und ab sechs Klassen um 2 überschreiten. Wenn bei dieser Relation auf Schulstufen mit Parallelklassen mehrere Leistungsgruppen in einer Schülergruppe geführt werden müßten, darf die Anzahl der Schülergruppen in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 2 und ab sechs Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf an der betreffenden Schule im Durchschnitt 10 nicht unterschreiten. Abweichend von den vorstehenden Bestimmungen dürfen an Hauptschulen mit nur einer einzigen vierten Klasse für diese ab 21 Schülern drei Schülergruppen vorgesehen werden; in diesem Fall bezieht sich die Durchschnittszahl 10 nur auf die fünfte bis siebente Schulstufe der betreffenden Schule. Die Schülerzahl in den Schülergruppen darf 30 nicht übersteigen.
+(4) Der Unterricht ist in Technischem Werken und Textilem Werken ab der Schülerzahl 20, in Geometrischem Zeichnen und in Hauswirtschaft ab der Schülerzahl 16 und in Einführung in die Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Einführung in die Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Falle darf die Teilungszahl 13 Schüler nicht unterschreiten.
+(5) In den Pflichtgegenständen Geometrisches Zeichnen, Technisches Werken, Textiles Werken und Hauswirtschaft sowie bei der Trennung nach Geschlechtern in Leibesübungen können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1 und 3 bestimmte Schülerzahl nicht überschritten wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40016060","since":"1995-06-23"} -->
+<!-- {"label":"§ 18","id":"LBG12006520","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **C. Sonderschulen**
 **§ 18**
 **Aufbau**
-(1) Die Sonderschule umfaßt acht, im Falle der Einbeziehung des Polytechnischen Lehrganges neun Schulstufen. Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler; hiebei sind die Vorschriften über den Aufbau der Volksschule (§ 10), der Hauptschule (§ 14) und der Polytechnischen Lehrgänge (§ 22) insoweit sinngemäß anzuwenden, als dies die Aufgabe der Sonderschule zuläßt. Sofern der Schüler auf der betreffenden Schulstufe in den Unterrichtsgegenständen Deutsch und Mathematik nicht entsprechend gefördert werden kann, ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen.
+(1) Die Sonderschule umfaßt acht, im Falle der Einbeziehung der Polytechnischen Schulen neun Schulstufen. Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler; hiebei sind die Vorschriften über den Aufbau der Volksschule (§ 10), der Hauptschule (§ 14) und der Polytechnischen Schulen (§ 22) insoweit sinngemäß anzuwenden, als dies die Aufgabe der Sonderschule zuläßt. Sofern der Schüler auf der betreffenden Schulstufe in den Unterrichtsgegenständen Deutsch und Mathematik nicht entsprechend gefördert werden kann, ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen.
 (2) An den Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, sind nach Möglichkeit Vorschulklassen einzurichten. Vorschulklassen sind an allen Schultagen zu führen.
 (3) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40016061","since":"1995-06-23"} -->
+<!-- {"label":"§ 19","id":"LBG12006523","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 19**
 **Organisationsformen**
 (1) Sonderschulen sind je nach den örtlichen Erfordernissen zu führen
 - a) als selbständige Schulen oder
-- b) als Sonderschulklassen, die einer Volks- oder Hauptschule oder einem Polytechnischen Lehrgang oder einer Sonderschule andere Art angeschlossen sind.
+- b) als Sonderschulklassen, die einer Volks- oder Hauptschule oder
+einer Polytechnischen Schule oder einer Sonderschule andere Art angeschlossen sind.
 Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine integrative Gruppenbildung anzustreben. Ferner können in einer Sonderschulklasse Abteilungen eingerichtet werden, die verschiedenen Sonderschularten entsprechen.
 (2) Folgende Arten von Sonderschulen kommen in Betracht:
 - a) Allgemeine Sonderschule (für leistungsbehinderte oder lernschwache Kinder);
@@ -217,10 +231,10 @@ Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine inte
 - g) Sonderschule für blinde Kinder (Blindeninstitut);
 - h) Sondererziehungsschule (für erziehungsschwierige Kinder);
 - i) Sonderschule für schwerstbehinderte Kinder.
-(3) Die im Absatz 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung “Volksschule”, “Hauptschule” oder “Polytechnischer Lehrgang”, in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
+(3) Die im Absatz 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung “Volksschule”, “Hauptschule” oder “Polytechnische Schule”, in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
 (4) In Krankenanstalten und ähnlichen Einrichtungen können für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen oder ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Hauptschule, des Polytechnischen Lehrganges oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch “Heilstättenschulen” eingerichtet werden.
 (5) Den im Abs. 2 angeführten Arten von Sonderschulen können Klassen für mehrfach behinderte Kinder angeschlossen werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen können auch Sonderschulen für mehrfach behinderte Kinder geführt werden.
-(6) An Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden.
+(6) An Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Schulen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden. Ferner können für Schüler an Volks- und Hauptschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes 1985 eingeleitet wurde, Kurse zur Überprüfung des sonderpädagogischen Förderbedarf durchgeführt werden.
 (7) Über die Organisationsform entscheidet die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
 
 ## § 20
@@ -231,7 +245,7 @@ Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine inte
 Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40016062","since":"1995-06-23"} -->
+<!-- {"label":"§ 21","id":"LBG12006521","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 21**
 **Klassenschülerzahl**
@@ -240,45 +254,45 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 (3) Der Unterricht in Lebender Fremdsprache, Geometrischem Zeichnen, Werkerziehung, Technischem Werken, Textilem Werken, Hauswirtschaft, Informatik und Einführung in die Informatik ist ab der Schülerzahl 10 statt für die gesamte Klasse in Schülergruppen zu erteilen.
 (4) In den im Abs. 3 genannten Gegenständen und in Leibesübungen können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die in den Abs. 1 bis 3 bestimmte Schülerzahl nicht überschritten wird.
 (5) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen.
-(6) An den im § 19 Abs. 3 genannten Sonderschulen mit dem Lehrplan der Hauptschule oder des Polytechnischen Lehrganges sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die Höchstzahl der Schüler in einer Schülergruppe darf die im Abs. 1 genannten Zahlen nicht übersteigen und die durchschnittliche Mindestzahl die Hälfte dieser Zahlen nicht unterschreiten.
+(6) An den im § 19 Abs. 3 genannten Sonderschulen mit dem Lehrplan der Hauptschule oder der Polytechnischen Schule sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die Höchstzahl der Schüler in einer Schülergruppe darf die im Abs. 1 genannten Zahlen nicht übersteigen und die durchschnittliche Mindestzahl die Hälfte dieser Zahlen nicht unterschreiten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40016063","since":"1995-06-23"} -->
+<!-- {"label":"§ 22","id":"LBG12006528","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
-**D. Polytechnische Lehrgänge**
+**D. Polytechnische Schulen**
 **§ 22**
 **Aufbau**
-(1) Der Polytechnische Lehrgang umfaßt ein Schuljahr (9. Schulstufe).
-(2) Die Schüler des Polytechnischen Lehrganges sind unter Bedachtnahme auf eine für die Unterrichtsführung erforderliche Mindestschülerzahl in Klassen zusammenzufassen.
+(1) Die Polytechnische Schule umfaßt ein Schuljahr (9. Schulstufe).
+(2) Die Schüler der Polytechnischen Schule sind unter Bedachtnahme auf eine für die Unterrichtsführung erforderliche Mindestschülerzahl in Klassen zusammenzufassen.
 (3) Die Schüler mehrerer Klassen sind in den Pflichtgegenständen Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebende Fremdsprache entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen.
-(4) Polytechnische Lehrgänge können als ganztägige Polytechnische Lehrgänge geführt werden.
+(4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40016064","since":"1995-06-23"} -->
+<!-- {"label":"§ 23","id":"LBG12006524","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 23**
 **Organisationsformen**
-(1) Der Polytechnische Lehrgang ist als selbständige Schule zu führen. Ist die Schülerzahl für die Führung als selbständige Schule zu gering, so kann der Polytechnische Lehrgang im organisatorischen Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführt werden.
-(2) Neben den allgemeinen Formen des Polytechnischen Lehrganges mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Polytechnischen Lehrgängen oder Klassen an Polytechnischen Lehrgängen zu führen:
-- 1. Polytechnische Lehrgänge mit kroatischer oder ungarischer Unterrichtssprache,
-- 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die an Polytechnischen Lehrgängen mit deutscher Unterrichtssprache eingerichtet sind.
+(1) Die Polytechnische Schule ist als selbständige Schule zu führen. Ist die Schülerzahl für die Führung als selbständige Schule zu gering, so kann die Polytechnische Schule im organisatorischen Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführt werden.
+(2) Neben den allgemeinen Formen der Polytechnischen Schule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Polytechnischen Schulen oder Klassen an Polytechnischen Schulen zu führen:
+- 1. Polytechnische Schule mit kroatischer oder ungarischer Unterrichtssprache,
+- 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die an Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichtet sind.
 (3) Über die Organisationsform entscheidet die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40016065","since":"1995-06-23"} -->
+<!-- {"label":"§ 24","id":"LBG12006512","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 24**
 **Lehrer**
 (1) Der Unterricht in den Klassen des Polytechnischen Lehrganges ist durch Fachlehrer zu erteilen.
-(2) Für die Polytechnischen Lehrgänge sind die erforderlichen Lehrer zu bestellen. Für Polytechnische Lehrgänge, die als selbständige Schule geführt werden, ist überdies ein Leiter zu bestellen.
+(2) Für die Polytechnischen Schulen sind die erforderlichen Lehrer zu bestellen. Für Polytechnische Schulen, die als selbständige Schule geführt werden, ist überdies ein Leiter zu bestellen.
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40016066","since":"1995-06-23"} -->
+<!-- {"label":"§ 25","id":"LBG12006529","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 25**
 **Klassenschülerzahl**
-(1) Die Klassenschülerzahl am Polytechnischen Lehrgang darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden. Für Polytechnische Lehrgänge, die einer Sonderschule angeschlossen sind, gelten die in § 21 genannten Schülerzahlen entsprechend der Behinderungsart.
+(1) Die Klassenschülerzahl in der Polytechnischen Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die in § 21 genannten Schülerzahlen entsprechend der Behinderungsart.
 (2) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen in jedem Pflichtgegenstand die Anzahl der Klassen um 1, ab sechs Klassen um 2 und ab 11 Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf in den einzelnen Schulen im Durchschnitt 10 nicht unterschreiten. Die Schülerzahl in den Schülergruppen darf 30 nicht übersteigen.
 (3) Der Unterricht ist in Maschinschreiben ab der Schülerzahl 25, in Werkerziehung ab der Schülerzahl 20, in Hauswirtschaft und Kinderpflege ab der Schülerzahl 16 und in Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Fall darf die Teilungszahl 13 Schüler nicht unterschreiten.
 (4) In den alternativen Pflichtgegenständen können die Schüler mehrerer Klassen einer Schule zusammengefaßt werden, soweit die auf Grund der Abs. 1 bis 3 bestimmte Schülerzahl nicht überschritten wird; in den Unterrichtsgegenständen Werkerziehung, Hauswirtschaft und Kinderpflege sowie Leibesübungen können die Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden.
@@ -312,12 +326,12 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 (3) Die Bestimmungen des § 12 Abs. 3 sind anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40016067","since":"1995-06-23"} -->
+<!-- {"label":"§ 29","id":"LBG12006530","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 29**
 **Klassenschülerzahl**
 (1) Die Klassenschülerzahl an der Berufsschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; soferne hievon aus besonderen Gründen (zB zur Erhaltung der Verfachlichung oder zur Aufnahme der Berufsschulpflichtigen) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium) zu entscheiden.
-(2) Der Unterricht ist in Leibesübungen ab der Schülerzahl 30, in Maschinschreiben, Textverarbeitung, Warenkunde für Schüler unterschiedlicher Fachbereiche und in den sprachlichen Unterrichtsgegenständen ab der Schülerzahl 25 und in Fachzeichnen, Verkaufskunde, Kundenberatung und in den praktischen Unterrichtsgegenständen ab der Schülerzahl 20, in den praktischen Unterrichtsgegenständen überdies, wenn dies die räumliche oder gerätemäßige Ausstattung erfordert, mit Zustimmung der Landesregierung nach Anhörung des Landesschulrates ab der Schülerzahl 18 statt für die gesamte Klasse in Schülergruppen zu erteilen; dies gilt nicht für die praktischen Unterrichtsgegenstände, soweit die Landesregierung nach Anhörung des Landesschulrates aus Sicherheitsgründen eine niedrigere Zahl für erforderlich hält.
+(2) Der Unterricht ist in Leibesübungen ab der Schülerzahl 30, in Maschinschreiben und Textverarbeitung ab der Schülerzahl 25, in den sprachlichen Unterrichtsgegenständen ab der Schülerzahl 24 und in Fachzeichnen, Verkaufskunde, Kundenberatung, Warenkunde für Schüler unterschiedlicher Fachbereiche und in den praktischen Unterrichtsgegenständen ab der Schülerzahl 20, in den praktischen Unterrichtsgegenständen überdies, wenn dies die räumliche oder gerätemäßige Ausstattung erfordert, mit Zustimmung der Landesregierung nach Anhörung des Landesschulrates ab der Schülerzahl 18 statt für die gesamte Klasse in Schülergruppen zu erteilen; dies gilt nicht für die praktischen Unterrichtsgegenstände, soweit die Landesregierung nach Anhörung des Landesschulrates aus Sicherheitsgründen eine niedrigere Zahl für erforderlich hält.
 (3) Im Hinblick auf die Führung von Leistungsgruppen sind ab der Schülerzahl 20 zwei Schülergruppen zu bilden; darüber hinaus darf jeweils eine weitere Schülergruppe bei mindestens 20 Schülern vorgesehen werden. Die Anzahl der Schülergruppen darf die Anzahl der Parallelklassen um nicht mehr als 1, ab sechs Parallelklassen um nicht mehr als 2, ab 11 Parallelklassen um nicht mehr als 3 und ab 16 Parallelklassen um nicht mehr als 4 übersteigen. Hiebei gelten als Parallelklassen die Klassen für einen Lehrberuf oder eine Gruppe von Lehrberufen eines Lehrganges auf einer Stufe.
 
 ## § 30
@@ -367,14 +381,14 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (2) Sofern die Zahl der in Betracht kommenden Kinder zwar nicht 30, aber mindestens 10 erreicht, sind anstelle einer selbständigen Sonderschule den öffentlichen Volks- oder Hauptschulen angeschlossene Sonderschulklassen zu errichten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40016081","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"§ 35","id":"LBG12006531","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 35**
-**Errichtung öffentlicher Polytechnischer Lehrgänge**
-(1) Öffentliche Polytechnische Lehrgänge haben unter Bedachtnahme auf die für die Schulführung erforderliche Mindestanzahl von 30 Schülern in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg den Polytechnischen Lehrgang besuchen können.
-(2) Öffentliche Polytechnische Lehrgänge können sowohl als selbständige Schulen - bei einer voraussichtlich ständigen Mindestzahl von 90 Schülern - als auch im organisatorischen Zusammenhang mit öffentlichen Volks-, Haupt- oder Sonderschulen bestehen.
-(3) Polytechnische Lehrgänge mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
-(4) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Polytechnischen Lehrgängen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 23 Abs. 2 Z 2 einzurichten. Die hiefür in Betracht kommenden Polytechnischen Lehrgänge und die Volksschulen nach § 32 Abs. 3 erster Satz sind in Anhang D zu diesem Gesetz aufgezählt. Der Anhang D bildet einen Bestandteil dieses Gesetzes.
+**Errichtung öffentlicher Polytechnischer Schulen**
+(1) Öffentliche Polytechnische Schulen haben unter Bedachtnahme auf die für die Schulführung erforderliche Mindestanzahl von 30 Schülern in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg die Polytechnische Schule besuchen können.
+(2) Öffentliche Polytechnische Schulen können sowohl als selbständige Schulen - bei einer voraussichtlich ständigen Mindestzahl von 90 Schülern - als auch im organisatorischen Zusammenhang mit öffentlichen Volks-, Haupt- oder Sonderschulen bestehen.
+(3) Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
+(4) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Polytechnischen Schulen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 23 Abs. 2 Z 2 einzurichten. Die hiefür in Betracht kommenden Polytechnischen Schulen und die Volksschulen nach § 32 Abs. 3 erster Satz sind in Anhang D zu diesem Gesetz aufgezählt. Der Anhang D bildet einen Bestandteil dieses Gesetzes.
 (5) Neben den in Abs. 4 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse für Schulen gemäß § 23 Abs. 2 Z 1 und der Bedarf einer Abteilung für Schulen gemäß § 23 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
 
 ## § 36
@@ -395,13 +409,13 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1, 2 und 4 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40016082","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"§ 38","id":"LBG12006513","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 38**
 **Schulsprengel**
 (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen.
 (2) Der Schulsprengel kann für die Vorschulstufen der Volksschulen und für die Haupt- und Sonderschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und in einen Berechtigungssprengel geteilt werden. Für die zweisprachigen Volksschulen (§ 32 Abs. 3) sind Pflichtsprengel festzusetzen, wobei für Schüler, die nicht im Pflichtsprengel wohnen und die zum zweisprachigen Unterricht angemeldet werden, ein über den Pflichtsprengel hinausgehender Berechtigungssprengel festgelegt werden kann. Ansonsten sind für die in § 32 Abs. 2 und 4 genannten Volksschulen oder Volksschulklassen Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
-(3) Die Schulsprengel der Volksschulen (soweit nicht Abs. 2 in Betracht kommt) und der Polytechnischen Lehrgänge sowie zumindest die Berechtigungssprengel der Vorschulstufen der Volksschulen sowie der Hauptschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinander zu grenzen. Für die Polytechnischen Lehrgänge gemäß § 23 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
+(3) Die Schulsprengel der Volksschulen (soweit nicht Abs. 2 in Betracht kommt) und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Vorschulstufen der Volksschulen sowie der Hauptschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinander zu grenzen. Für die Polytechnischen Schulen gemäß § 23 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
 (4) Für Hauptschulen und Hauptschulklassen mit besonderer Berücksichtigung vor allem der musischen oder sportlichen Ausbildung können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt. Für die Hauptschulen gemäß § 15 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
 (5) Bestehen in einer Gemeinde oder im Gebiet eines Gemeindeverbandes mehrere Schulen derselben Schulart, so kann für mehrere oder alle Schulen derselben Schulart ein gemeinsamer Schulsprengel festgelegt werden. Die Entscheidung darüber, welche dieser Schulen die sprengelangehörigen Schüler zu besuchen haben, fällt in die Zuständigkeit der Gemeinde (des Gemeindeverbandes).
 (6) Soferne sich ein Schulsprengel über das Landesgebiet hinaus oder in das Landesgebiet hinein erstrecken soll, hat die Landesregierung mit den beteiligten Bundesländern das Einvernehmen herzustellen.
@@ -418,23 +432,23 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (14) Zur Entscheidung nach Abs. 12 und 13 berufen ist diejenige Bezirksverwaltungsbehörde und zur Anhörung berufen jener Bezirksschulrat (Kollegium), in deren Bereich die Schule liegt, deren Sprengel der Schulpflichtige angehört. Erstreckt sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke oder liegt die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk, so ist die Landesregierung zur Entscheidung berufen und tritt an die Stelle des anzuhörenden Bezirksschulrates der Landesschulrat (Kollegium).
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40016070","since":"1995-06-23"} -->
+<!-- {"label":"§ 39","id":"LBG12006514","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 39**
 **Bauliche Gestaltung und Einrichtung**
 (1) In jeder Schule ist eine der Anzahl der Klassen entsprechende Zahl von Unterrichts- und Nebenräumen einzurichten.
 (2) Jede Schule hat in ihrer baulichen Gestaltung und in ihrer Einrichtung den Grundsätzen der Pädagogik und der Schulhygiene zu entsprechen und jene Lehrmittel aufzuweisen, die nach dem Lehrplan für die betreffende Schulart notwendig sind. Als staatliche Symbole sind in jedem Klassenraum das Bundes- und das Landeswappen und in jeder Schule ein Bild des Bundespräsidenten anzubringen. In jedem Klassenraum ist überdies ein Kreuz anzubringen.
-(3) Die Schulen, insbesondere die Volks-, Haupt- und Sonderschulen, die Polytechnischen Lehrgänge sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Hauptschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Lehrgänge sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Landesregierung hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und behindertengerechte Gestaltung zu enthalten.
+(3) Die Schulen, insbesondere die Volks-, Haupt- und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Hauptschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Landesregierung hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und behindertengerechte Gestaltung zu enthalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40016071","since":"1995-06-23"} -->
+<!-- {"label":"§ 40","id":"LBG12006532","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 40**
 **Bauplatz-, Bauplan- und Verwendungsbewilligung; Widmung, widmungsgemäße Verwendung und Entwidmung**
 (1) Plätze, Gebäude, einzelne Räume oder sonstige Liegenschaften oder Liegenschaftsteile dürfen für Schulzwecke nur in Verwendung genommen werden, wenn die Landesregierung nach Anhörung des Landesschulrates die Bewilligung hiefür erteilt hat. Im Bewilligungsverfahren hat eine durch Augenschein vorzunehmende Überprüfung durch eine Kommission stattzufinden, der jedenfalls ein Beamter der Schulaufsicht, ein Amtsarzt und ein Beamter des höheren Baudienstes angehören.
 (2) Einer Bewilligung der Landesregierung nach Anhörung des Landesschulrates bedarf - unbeschadet der baurechtlichen Vorschriften - überdies der Bauplan der Herstellung sowie jeder baulichen Umgestaltung eines Schulgebäudes oder sonstiger Schulliegenschaften.
 (3) Nach erteilter Bewilligung gemäß Abs. 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften - soweit sich aus Abs. 4 und 5 nicht anderes ergibt - nur mehr für Schulzwecke verwendet werden.
-(4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der Landesregierung nach Anhörung des Landesschulrates zuführen. Die Landesregierung kann die Mitverwendung von Schulliegenschaften, insbesondere für Zwecke der Volksbildung oder der körperlichen Ertüchtigung generell durch Verordnung bewilligen, soweit öffentliche, insbesondere schulische Interessen nicht beeinträchtigt werden.
+(4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der Landesregierung nach Anhörung des Landesschulrates zuführen. Die Bewilligung ist zu versagen, wenn dadurch die Verwendung für Schulzwecke beeinträchtigt wird. Die Landesregierung kann die Mitverwendung von Schulliegenschaften, insbesondere für Zwecke der Volksbildung oder der körperlichen Ertüchtigung generell durch Verordnung bewilligen, soweit dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird.
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der Landesregierung nach Anhörung des Landesschulrates aufgehoben werden. Die Landesregierung kann nach Anhörung des Landesschulrates die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 41
@@ -462,7 +476,7 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (5) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für den Schulleiter, für die Lehrer und für den Schulwart sowie die öffentlichen Schülerheime.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40016083","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"§ 42","id":"LBG12006525","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 42**
 **Schulerhaltungsbeiträge**
@@ -481,11 +495,11 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 (4) Die Zustimmung des Schulerhalters der sprengelmäßig zuständigen Schule nach Abs. 3 Z 2 lit. b entfällt, wenn
 - a) ein Schulpflichtiger einer sprachlichen Minderheit eine außerhalb des eigenen Schulsprengels liegende zweisprachige Volksschule (§ 11 Abs. 1 Z 2) deshalb besucht, weil im eigenen Schulsprengel eine solche Schule nicht eingerichtet ist;
 - b) Kinder mit sonderpädagogischem Förderbedarf statt einer entsprechenden Sonderschule eine außerhalb des eigenen Schulsprengels liegende allgemeine Schule deshalb besuchen, weil an der allgemeinen Schule des eigenen Schulsprengels eine enstprechende Förderung nicht in gleicher Weise erfolgen kann;
-- c) ein der allgemeinen Schulpflicht unterliegender Schüler gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993, vom Besuch einer Schule ausgeschlossen wurde und eine außerhalb des eigenen Schulsprengels liegende allgemeinbildende Pflichtschule besucht.
+- c) ein der allgemeinen Schulpflicht unterliegender Schüler gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr 472/1986, in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993, vom Besuch einer Schule ausgeschlossen wurde und eine außerhalb des eigenen Schulsprengels liegende allgemeinbildende Pflichtschule besucht.
 (5) Für die Ermittlung der Schulerhaltungsbeiträge hat der ordentliche Schulsachaufwand zur Gänze und der außerordentliche Schulsachaufwand zur Hälfte als Grundlage zu dienen.
 (6) Die Aufteilung der Schulerhaltungsbeiträge nach Abs. 2 und 5 auf die beitragspflichtigen Gebietskörperschaften erfolgt im Verhältnis der Anzahl der am 1. Oktober des laufenden Schuljahres eingeschriebenen Schüler zur Anzahl der in den beteiligten Gebietskörperschaften wohnhaften Schüler. Bei Berufsschulen ist für die Ermittlung der Schülerzahl die Gesamtzahl der in den beteiligten Gemeinden beschäftigten Schüler maßgeblich, die im vorangegangenen Kalenderjahr die Berufsschule besucht haben.
 (7) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schüler, die am 1. Oktober des laufenden Jahres an mindestens drei Tagen der Woche für den Betreuungsteil angemeldet waren - die Beiträge für den ordentlichen Schulsachaufwand, der sich im Freizeitbereich des Betreuungsteiles durch die Bereitstellung der erforderlichen Lehrer oder Erzieher und die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
-(8) Bei Hauptschulen oder Hauptschulklassen nach § 15 Abs. 2 oder solchen mit besonderer Berücksichtigung vor allem der musischen und sportlichen Ausbildung und bei Polytechnischen Lehrgängen oder Klassen an Polytechnischen Lehrgängen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum ordentlichen Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50 v.H. verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum ordentlichen Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schüler der betreffenden Sonderform oder Schule nach § 15 Abs. 2 oder § 23 Abs. 2, für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50 v.H. verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln.
+(8) Bei Hauptschulen oder Hauptschulklassen nach § 15 Abs. 2 oder solchen mit besonderer Berücksichtigung vor allem der musischen und sportlichen Ausbildung und bei Polytechnischen Schulen oder Klassen an Polytechnischen Schulen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum ordentlichen Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50 v.H. verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum ordentlichen Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schüler der betreffenden Sonderform oder Schule nach § 15 Abs. 2 oder § 23 Abs. 2, für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50 v.H. verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln.
 (9) Die Beiträge zum ordentlichen Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. a jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
 (10) Auf eine allfällige Beitragsleistung zum Schulsachaufwand für öffentliche Pflichtschulen außerhalb des Landes finden die Bestimmungen dieses Gesetzes keine Anwendung.
 (11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum außerordentlichen Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Landesregierung zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
@@ -532,11 +546,11 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 (2) Die Landesregierung kann nach Anhörung des Landesschulrates (Kollegium) die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40016084","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"§ 48","id":"LBG12006527","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **Abschnitt IV**
 **Unterrichtszeit**
-**A. Unterrichtszeit für Volks -, Haupt-, Sonderschulen und Polytechnische Lehrgänge**
+**A. Unterrichtszeit für Volks -, Haupt-, Sonderschulen und Polytechnische Schulen**
 **§ 48**
 **Schuljahr**
 (1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien.
@@ -565,14 +579,14 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 (3) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr und längstens 18.00 anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörigen Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteils umfaßt 50 Minuten und die Dauer einer allenfalls vorangehenden Pause, wobei eine Teilung der Stunde zulässig ist.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40016074","since":"1995-06-23"} -->
+<!-- {"label":"§ 50","id":"LBG12006522","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 50**
 **Unterrichtsstunden und Pausen**
 (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Aus zwingenden Gründen - insbesondere wegen der Erreichung von fahrplanmäßigen Verkehrsmitteln durch eine überwiegende Zahl von Schülern - kann die Landesregierung die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen durch Verordnung mit 45 Minuten festsetzen.
 (2) Zwischen den einzelnen Unterrichtsstunden sind ausreichende Pausen in der Dauer von mindestens fünf Minuten vorzusehen. In der Mittagszeit ist eine ausreichende Pause zur Einnahme eines Mittagessens und zur Vermeidung von Überanstrengung der Schüler festzusetzen. Wenn es die Art des Unterrichtsgegenstandes oder die Stundenplangestaltung erfordern, können bis zur 8. Schulstufe höchstens zwei, ab der 9. Schulstufe höchstens drei Unterrichtsstunden ohne Pause aneinander anschließen.
 (3) Unterrichtsstunden, in denen Schüler praktisch tätig sind, können in dem nach der Art des Unterrichtsgegenstandes notwendigen Ausmaß aneinander anschließen, wobei den Schülern die erforderlichen Ruhepausen entsprechend dem Arbeitsablauf einzeln oder in Gruppen zu gewähren sind.
-(4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule oder des Polytechnischen Lehrganges geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche den im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
+(4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche den im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
 
 ## § 51
 <!-- {"label":"§ 51","id":"LBG12006066","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
@@ -628,22 +642,24 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 (2) Beziehen sich die auf Grund des Abschnittes IV zu erlassenden Verordnungen nur auf einzelne Schulen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40016075","since":"1995-06-23"} -->
+<!-- {"label":"§ 57","id":"LBG12006533","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **§ 57**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
 (1) Die Bestimmungen dieses Gesetzes treten wie folgt in Kraft:
-- 1. § 7, § 10 Abs. 4, § 12 Abs. 2 zweiter Satz, § 14 Abs. 4, § 16 Abs. 3, § 18 Abs. 3, § 19 Abs. 1, § 22 Abs. 4 und § 24 Abs. 3 hinsichtlich der 3. und 7. Schulstufe mit 1. September 1996 und hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
+- 1. § 7, § 10 Abs. 4, § 12 Abs. 2 zweiter Satz, § 14 Abs. 5, § 16 Abs. 3, § 18 Abs. 3, § 19 Abs. 1, § 22 Abs. 4 und § 24 Abs. 3
+hinsichtlich der 3. und 7. Schulstufe mit 1. September 1996 und
+hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 2. die übrigen Bestimmungen dieses Gesetzes mit Ablauf des Tages der Kundmachung im Landesgesetzblatt.
 (2) Mit dem Wirksamwerden dieses Gesetzes treten die Bestimmungen des § 7 Abs. 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, und das Gesetz vom 14. Juli 1994 über die äußere Organisation der öffentlichen Pflichtschulen und der öffentlichen Schülerheime (Burgenländisches Pflichtschulgesetz - PflSchG), LGBl. Nr. 53, außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40016088","since":"1996-05-14","amended_by":"LGBl. Nr. 54/1999"} -->
+<!-- {"label":"Art. 2","id":"LBG40016089","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
-**Artikel II (LGBl. Nr. 54/1999)**
-Es treten in Kraft:
-1. Artikel I Ziffer 2, 3, 5 bis 9 mit 1. September 1999.
-2. Artikel I Ziffer 4 mit 1. September 2001.
+**Artikel II (LGBl. Nr. 61/1997)**
+Die Bestimmungen dieses Gesetzes treten wie folgt in Kraft:
+- 1. Art. I Z 1 bis 4, Z 9 bis 11 und Z 13 bis 21 mit 1. September 1997,
+- 2. Art. I Z 5 bis 8 und Z 12 mit 1. September 1997 schulstufenweise aufsteigend.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016085","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
@@ -780,39 +796,39 @@ Hauptschule Rechnitz
 mit den Volksschulen Dürnbach und Weiden bei Rechnitz.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40016087","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"Anl. 4","id":"LBG12006526","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
 
 **Anhang D zum Bgld. Pflichtschul- gesetz (§ 35 Abs. 4)**
-**Polytechnische Lehrgänge im Einzugsgebiet zweisprachiger Volksschulen:**
+**Polytechnische Schulen im Einzugsgebiet zweisprachiger Volksschulen:**
 - 1. in den politischen Bezirken Eisenstadt-Stadt, Rust und Eisenstadt-Umgebung:
-Polytechnischer Lehrgang Eisenstadt
+Polytechnische Schule Eisenstadt
 mit den Volksschulen
 Hornstein, Klingenbach, Siegendorf, Steinbrunn, Trausdorf an der Wulka
 und Wulkaprodersdorf,
-Polytechnischer Lehrgang Rust
+Polytechnische Schule Rust
 mit der Volksschule Oslip;
 - 2. im politischen Bezirk Güssing:
-Polytechnischer Lehrgang Güssing
+Polytechnische Schule Güssing
 mit den Volksschulen
 Güttenbach und Neuberg im Burgenland,
-Polytechnischer Lehrgang Stegersbach
+Polytechnische Schule Stegersbach
 mit der Volksschule Stinatz;
 - 3. im politischen Bezirk Mattersburg:
-Polytechnischer Lehrgang Mattersburg
+Polytechnische Schule Mattersburg
 mit den Volksschulen Antau und Draßburg;
 - 4. im politischen Bezirk Neusiedl am See:
-Polytechnischer Lehrgang Neusiedl am See
+Polytechnische Schule Neusiedl am See
 mit den Volksschulen
 Neudorf, Pama und Parndorf;
 - 5. im politischen Bezirk Oberpullendorf:
-Polytechnischer Lehrgang Großwarasdorf
+Polytechnische Schule Großwarasdorf
 mit den Volksschulen
 Großwarasdorf, Kleinwarasdorf, Nebersdorf, Nikitsch, Kroatisch Geresdorf
 und Kroatisch Minihof,
-Polytechnischer Lehrgang Oberpullendorf
+Polytechnische Schule Oberpullendorf
 mit den Volksschulen
 Frankenau, Kleinmutschen, Unterpullendorf, Kaisersdorf und Weingraben;
 - 6. im politischen Bezirk Oberwart:
-Polytechnischer Lehrgang Oberwart
+Polytechnische Schule Oberwart
 mit den Volksschulen Dürnbach, Siget in der Wart, Spitzzicken, Unterwart und
 Weiden bei Rechnitz.
