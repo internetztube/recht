@@ -126,17 +126,28 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (4) Wird der Urlaub an einem Montag angetreten oder endet er an einem Samstag, so hat dem Urlaubsbeginn oder dem Urlaubsende der arbeitsfreie Sonntag (§ 6 Abs. 1) voranzugehen oder nachzufolgen. An Sonntagen oder gesetzlichen Feiertagen, die in den Urlaub fallen, ist der Dienstnehmer von der Dienstleistung befreit.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40260925","since":"1962-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR12094863","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
 
 **Dienstverhinderung.**
-§ 10. (1) Ist der Dienstnehmer nach Antritt des Dienstes durch Krankheit oder Unglücksfall an der Dienstleistung gehindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er, falls das Dienstverhältnis bereits 14 Tage gedauert hat, seinen Anspruch auf das Entgelt durch 2 Wochen, falls es schon länger als 6 Monate gedauert hat, durch 4 Wochen. Ist die Dienstverhinderung durch einen Arbeitsunfall verursacht worden, so besteht der Anspruch auf Fortzahlung des Entgeltes bereits ab dem Beginn des Dienstverhältnisses.
-(2) Der Dienstnehmer behält ferner, wenn das Dienstverhältnis bereits 14 Tage gedauert hat, für längstens 1 Woche den Anspruch auf das Entgelt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert wird.
+§ 10. (1) Ist der Dienstnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Dienstleistung gehindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er, falls das Dienstverhältnis bereits 14 Tage gedauert hat, seinen Anspruch auf das Entgelt bis zur Dauer von vier Wochen. Der Anspruch auf Entgelt erhöht sich auf die Dauer von sechs Wochen, wenn das Dienstverhältnis fünf Jahre, von acht Wochen, wenn es fünfzehn Jahre und von zehn Wochen, wenn es fünfundzwanzig Jahre ununterbrochen gedauert hat.
+(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Verwaltung gemäß § 12 Abs. 4 Opferfürsorgegesetz, einem Landesinvalidenamt oder einer Landesregierung aufgrund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Arbeitsverhinderung gemäß Abs. 1 gleichzuhalten.
+(3) Ist der Entgeltanspruch nach Abs. 1 und 2 innerhalb eines Dienstjahres ausgeschöpft, so gebührt das Entgelt bei einer weiteren Dienstverhinderung infolge Krankheit (Unglücksfall) innerhalb desselben Dienstjahres jeweils bis zur Dauer von zwei Wochen oder, wenn das Dienstverhältnis schon länger als sechs Monate gedauert hat, jeweils bis zur Dauer von vier Wochen.
+(4) Ist die Dienstverhinderung durch einen Arbeitsunfall oder eine Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung verursacht worden, so besteht der Anspruch auf Fortzahlung des Entgelts bereits ab dem Beginn des Dienstverhältnisses bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Arbeitsverhältnis 15 Jahre ununterbrochen gedauert hat.
+(5) Wird ein in Abs. 2 genannter Aufenthalt nach einem Arbeitsunfall oder einer Berufskrankheit bewilligt oder angeordnet, so richtet sich der Anspruch nach Abs. 4.
+(6) Der Dienstnehmer behält ferner, wenn das Dienstverhältnis bereits 14 Tage gedauert hat, für längstens 1 Woche den Anspruch auf das Entgelt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40260930","since":"1962-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12094864","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
 
-§ 11. (1) Wegen einer Dienstverhinderung aus einem der in § 10 angeführten Gründe kann der Dienstnehmer rechtswirksam nicht entlassen werden, es sei denn, daß die Dienstverhinderung den Zeitraum von 4 Wochen übersteigt. Wird der Dienstnehmer während einer Dienstverhinderung gekündigt oder wird das Dienstverhältnis ohne sein Verschulden vorzeitig aufgelöst, bleiben seine Ansprüche auf das Entgelt während der im § 10 angeführten Zeiträume bestehen, auch wenn das Dienstverhältnis früher endet.
-(2) Die im § 10 angeführten Ansprüche erlöschen mit der Beendigung des Dienstverhältnisses, wenn es infolge Ablaufens der Zeit, für die es eingegangen wurde, oder infolge einer vor Eintritt der Dienstverhinderung ausgesprochenen Kündigung aufgelöst wird. Das gleiche gilt, wenn das Dienstverhältnis mit dem Dienstnehmer aus dessen Verschulden vorzeitig aufgelöst wird.
+§ 11. (1) Wegen einer Dienstverhinderung aus einem der im § 10 Abs. 1 bis 5 angeführten Grunde kann der Dienstnehmer rechtswirksam nicht entlassen werden.
+(2) Wegen einer Dienstverhinderung aus einem der im § 10 Abs. 6 angeführten Gründe kann der Dienstnehmer rechtswirksam nicht entlassen werden, es sei denn, daß die Dienstverhinderung den Zeitraum von vier Wochen übersteigt.
+(3) Wird der Dienstnehmer während einer Dienstverhinderung gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Dienstnehmers, so bleibt der Anspruch auf Fortzahlung des Entgelts während der im § 10 angeführten Zeiträume bestehen, wenngleich das Dienstverhältnis früher endet.
+(4) Die im § 10 angeführten Ansprüche erlöschen mit der Beendigung des Dienstverhältnisses, wenn es infolge Ablaufens der Zeit, für die es eingegangen wurde, oder infolge einer vor Eintritt der Dienstverhinderung ausgesprochenen Kündigung aufgelöst wird. Das gleiche gilt, wenn das Dienstverhältnis mit dem Dienstnehmer aus dessen Verschulden vorzeitig aufgelöst wird.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12094865","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
+
+§ 11a. Die Bestimmungen des Artikels 1, Abschnitt 1, § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 4, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG) sind anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12094866","since":"1962-09-01"} -->
