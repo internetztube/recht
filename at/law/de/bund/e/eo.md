@@ -93,11 +93,32 @@ Wenn zur Exekutionsbewilligung das Exekutionsgericht berufen ist und im Falle de
 (5) Mit dem Antrage auf Aufhebung der Bestätigung kann der Antrag auf Einstellung (§ 39 Z. 9) oder auf Aufschiebung (§ 42 Absatz 2) verbunden werden; diese Anträge sind, wenn sie nicht beim Exekutionsgericht gestellt werden, an dieses zur Erledigung zu leiten.
 (6) Das Recht, die Exekutionsbewilligung auf Grund eines ausländischen Exekutionstitels oder auf Grund von Schiedssprüchen durch Rekurs oder durch die Klage nach § 36 anzufechten, bleibt unberührt.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12020929","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**§. 8.**
+(1) Die Bewilligung der Execution wegen eines Anspruches, den der Verpflichtete nur gegen eine ihm Zug um Zug zu gewährende Gegenleistung zu erfüllen hat, ist von dem Nachweise, dass die Gegenleistung bereits bewirkt oder doch ihre Erfüllung sichergestellt sei, nicht abhängig.
+(2) Die Exekution ist auch hinsichtlich des Anspruchs zu bewilligen, der sich auf Grund einer Wertsicherungsklausel ergibt, wenn
+- 1. die Wertsicherungsklausel an nicht mehr als eine veränderliche Größe anknüpft und
+- 2. der Aufwertungsschlüssel durch eine unbedenkliche Urkunde bewiesen wird. Der Beweis entfällt, wenn Aufwertungsschlüssel ein vom Österreichischen Statistischen Zentralamt verlautbarter Verbraucherpreisindex oder die Höhe des Aufwertungsschlüssels gesetzlich bestimmt ist.
+(3) Ist nach einem Exekutionstitel ein Anspruch wertgesichert zu zahlen, ohne daß hiezu Näheres bestimmt ist, so gilt als Aufwertungsschlüssel der vom Österreichischen Statistischen Zentralamt verlautbarte, für den Monat der Schaffung des Exekutionstitels gültige Verbraucherpreisindex. Der Anspruch vermindert oder erhöht sich in dem Maß, als sich der Verbraucherpreisindex gegenüber dem Zeitpunkt der Schaffung des Exekutionstitels ändert. Änderungen sind so lange nicht zu berücksichtigen, als sie 10% der bisher maßgebenden Indexzahl nicht übersteigen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12020930","since":"1898-01-01"} -->
 
 **§. 9.**
 Zu Gunsten einer anderen als der im Executionstitel als berechtigt bezeichneten Person oder wider einen anderen als den im Executionstitel benannten Verpflichteten kann die Execution nur soweit stattfinden, als durch öffentliche oder öffentlich beglaubigte Urkunden bewiesen wird, dass der im Executionstitel anerkannte Anspruch oder die darin festgestellte Verpflichtung von den daselbst benannten Personen auf diejenigen Personen übergegangen ist, von welchen oder wider welche die Execution beantragt wird.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12020931","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**§. 10.**
+Wenn die in § 7 Abs. 1 und 2, § 8 Abs. 2 und § 9 geforderten urkundlichen Beweise nicht erbracht werden können, muss der Bewilligung der Execution oder ihrer Fortführung die Erwirkung eines gerichtlichen Urtheiles vorausgehen.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12020932","since":"1992-03-01"} -->
+
+§ 10a. (Anm: Aufgehoben durch Art I Z 3 BGBl. Nr. 628/1991.)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12020934","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -111,6 +132,17 @@ Zu Gunsten einer anderen als der im Executionstitel als berechtigt bezeichneten 
 
 **§. 13.**
 Auf Grund einer Entscheidung, in der mehrere von einander unabhängige Ansprüche zuerkannt wurden, kann, wenn nur hinsichtlich einzelner dieser Ansprüche ein die Execution hemmendes Rechtsmittel erhoben wurde, zu Gunsten der übrigen nicht angefochtenen Ansprüche die Execution bewilligt werden, sobald die Entscheidung über diese Ansprüche in Rechtskraft erwachsen ist.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12020936","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**§. 14.**
+(1) Die gleichzeitige Anwendung mehrerer Executionsmittel ist gestattet; die Bewilligung kann jedoch auf einzelne Executionsmittel beschränkt werden, wenn aus dem Executionsantrage offenbar erhellt, dass bereits eines oder mehrere der beantragten Executionsmittel zur Befriedigung des betreibenden Gläubigers hinreichen.
+(2) Ist eine Exekution auf eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung anhängig, so ist zur Hereinbringung derselben Forderung eine Exekution auf bewegliche körperliche Sachen erst dann zu vollziehen, wenn
+- 1. die Exekution nach § 294a erfolglos geblieben ist, weil der Hauptverband der österreichischen Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder
+- 2. der Drittschuldner in seiner Erklärung die gepfändete Forderung nicht als begründet anerkannt oder keine Erklärung abgegeben hat oder
+- 3. der betreibende Gläubiger den Vollzug der Exekution auf bewegliche körperliche Sachen nach Erhalt der Erklärung des Drittschuldners beantragt.
+(3) Eine Exekution nach § 294a darf ein betreibender Gläubiger nach Bewilligung einer Exekution auf bewegliche körperliche Sachen erst dann beantragen, wenn seit Bewilligung ein Jahr vergangen ist oder der betreibende Gläubiger glaubhaft macht, daß er erst nach seinem Antrag auf Exekution auf bewegliche körperliche Sachen erfahren hat, daß dem Verpflichteten Forderungen im Sinn des § 290a zustehen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12020937","since":"1898-01-01"} -->
@@ -260,6 +292,19 @@ Einwendungen gegen den Anspruch.
 (3) Alle Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage oder zur Zeit des Einschreitens bei einer der im vorigen Absatze bezeichneten Behörden vorzubringen imstande war, müssen bei sonstigem Ausschlusse gleichzeitig geltend gemacht werden.
 (4) Wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Execution einzustellen.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12020958","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Einwendungen gegen die Executionsbewilligung.
+§. 36.
+(1) Wenn der Verpflichtete bestreitet:
+- 1. dass die für die Fälligkeit oder Vollstreckbarkeit des Anspruches maßgebenden Thatsachen (§. 7 Absatz 2) oder die angenommene Rechtsnachfolge (§. 9) eingetreten seien;
+- 2. daß sich der Anspruch, zu dessen Hereinbringung die Exekution bewilligt wurde, auf Grund einer Wertsicherungsklausel ergibt;
+- 3. wenn er behauptet, dass der betreibende Gläubiger auf die Einleitung der Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat,
+so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen die Executionsbewilligung angebracht werden können, im Wege der Klage geltend zu machen.
+(2) Die Klage ist bei dem Gerichte anzubringen, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde. Auf diese Klage finden die Bestimmungen des §. 35, vorletzter Absatz, über die Verbindung aller Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage vorzubringen imstande war, sinngemäße Anwendung.
+(3) Wenn der Klage rechtskräftig stattgegeben wird, ist die Execution einzustellen.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12020959","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -275,6 +320,25 @@ Einwendungen gegen den Anspruch.
 
 §. 38.
 Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorstehenden Bestimmungen bei einem Bezirksgerichte angebracht werden, so ist dieses Gericht zur Verhandlung und Entscheidung über die Klage zuständig, wenngleich die Streitsache sonst zur sachlichen Zuständigkeit eines Gerichtshofes gehören würde.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12020961","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Einstellung, Einschränkung und Aufschiebung
+der Execution.
+§. 39.
+(1) Außer den in den §§. 35, 36 und 37 angeführten Fällen ist die Execution unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Executionsacte einzustellen:
+- 1. wenn der ihr zugrunde liegende Executionstitel durch rechtskräftige Entscheidung für ungiltig erkannt, aufgehoben oder sonst für unwirksam erklärt wurde;
+- 2. wenn die Execution auf Sachen, Rechte oder Forderungen geführt wird, die nach den geltenden Vorschriften der Execution überhaupt oder einer abgesonderten Executionsführung entzogen sind;
+- 3. wenn die Execution auf Grund von Urtheilen oder Vergleichen, die gemäß §. 2 der Civilprocessordnung ohne Mitwirkung eines gesetzlichen Vertreters zustande gekommen sind, auf solches Vermögen eines Minderjährigen geführt wird, auf das sich seine freie Verfügung nicht erstreckt;
+- 4. wenn die Execution gegen eine Gemeinde oder eine als öffentlich und gemeinnützig erklärte Anstalt gemäß §. 15 für unzulässig erklärt wurde;
+- 5. wenn die Execution aus anderen Gründen durch rechtskräftige Entscheidung für unzulässig erklärt wurde;
+- 6. wenn der Gläubiger das Executionsbegehren zurückgezogen hat, wenn er auf den Vollzug der bewilligten Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, oder wenn er von der Fortsetzung des Executionsverfahrens abgestanden ist;
+- 7. wenn der Verpflichtete im Falle des §. 12 nach Bewilligung der Execution in Ausübung seines Wahlrechtes eine andere als diejenige Leistung bewirkt hat, auf welche die Execution gerichtet ist;
+- 8. wenn sich nicht erwarten lässt, dass die Fortsetzung oder Durchführung der Execution einen die Kosten dieser Execution übersteigenden Ertrag ergeben wird;
+- 9. wenn die erteilte Bestätigung der Vollstreckbarkeit rechtskräftig aufgehoben wurde.
+(2) In den unter Z. 1, 6 und 7 angegebenen Fällen erfolgt die Einstellung nur auf Antrag, sonst kann sie auch von amtswegen erfolgen; der Einstellung von amtswegen hat jedoch in den unter Z. 2 und 3 angegebenen Fällen, sofern nicht schon eine rechtskräftige Entscheidung über die Unzulässigkeit der Executionsführung vorliegt, eine Einvernehmung der Parteien vorauszugehen. Wenn auf Geldforderungen Exekution geführt wird, gilt die dem Exekutionsgericht erstattete Anzeige des Drittschuldners über die Unzulässigkeit der Exekutionsführung (§ 294 Abs. 4) als Antrag auf Einstellung der Exekution. Im Falle der Einstellung nach Abs. 1 Z. 6 kann die Zustellung des Einstellungsbeschlusses an den Antragsteller unterbleiben.
+(3) Wird auf Ungiltig- oder Unwirksamerklärung oder auf Aufhebung des Executionstitels geklagt oder wird zur Geltendmachung von Einwendungen gegen den Anspruch, gegen die Executionsbewilligung oder gegen die Zulässigkeit der Execution Klage erhoben, so kann der Antrag auf Einstellung der Execution mit der Klage verbunden werden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12020962","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -342,6 +406,36 @@ Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorste
 (1) Das Vollstreckungsorgan darf ohne vorgängige richterliche Weisung mit der Vollziehung der ihm aufgetragenen Executionshandlung nur dann innehalten, wenn ihm dargethan wird, dass der betreibende Gläubiger nach Erlassung des vom Vollstreckungsorgan auszuführenden Auftrages des Executionsgerichtes befriedigt worden ist, Stundung bewilligt hat oder von der Fortsetzung des Executionsverfahrens abgestanden ist.
 (2) Ist vom Verpflichteten eine bestimmte Summe Geld zu leisten, so genügt es, wenn er einen Postaufgabeschein vorlegt, aus dem sich ergibt, dass diese Summe nach dem im ersten Absatze angegebenen Zeitpunkte zur Auszahlung an den Gläubiger bei der Post eingezahlt wurde. In allen übrigen Fällen muss der Nachweis der im ersten Absatze bezeichneten Umstände durch in Urschrift vorgelegte öffentliche oder öffentlich beglaubigte Urkunden erbracht werden.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12020969","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Vermögensverzeichnis
+§ 47. (1) Wenn die Sachen, wegen deren Herausgabe oder Leistung Exekution geführt wird, beim Verpflichteten nicht vorgefunden werden, hat er vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden, oder daß er sie nicht besitze und auch nicht wisse, wo sie sich befinden.
+(2) Der Verpflichtete hat dem Gericht ein Verzeichnis seines Vermögens vorzulegen, hiebei den Ort, an dem sich die einzelnen Vermögensstücke befinden, anzugeben und bei Forderungen deren Grund und die Beweismittel zu bezeichnen. Für das Vermögensverzeichnis ist ein vom Bundesminister für Justiz aufzulegendes und im Amtsblatt der österreichischen Justizverwaltung kundzumachendes Formblatt zu verwenden. Der Verpflichtete hat vor Gericht oder vor dem Vollstreckungsorgan das Vermögensverzeichnis zu unterfertigen und dadurch zu bestätigen, daß seine Angaben richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe, wenn
+- 1. der Vollzug einer Exekution wegen Geldforderungen erfolglos geblieben ist, weil beim Verpflichteten keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zu Gunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder die von dritten Personen in Anspruch genommen werden, oder wenn
+- 2. eine Exekution nach § 294a erfolglos geblieben ist, weil der Hauptverband der österreichischen Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder wenn der Erlös dieser Exekution voraussichtlich nicht ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen.
+(3) Die Finanzprokuratur und das Finanzamt, soweit es nach den geltenden Vorschriften an Stelle der Finanzprokuratur einzuschreiten berufen ist, können die Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht beantragen, wenn die finanzbehördliche Exekution zur Hereinbringung der Steuern, Zuschläge und der den Steuern hinsichtlich der Einbringung gleichgehaltenen Leistungen erfolglos geblieben ist. Der Antrag ist bei dem Bezirksgericht zu stellen, in dessen Sprengel die Exekution erfolglos versucht wurde.
+(4) Das Exekutionsgericht kann auf Anregung des betreibenden Gläubigers oder von Amts wegen noch andere nach den gegebenen Verhältnissen zur Ermittlung der herauszugebenden oder in Exekution zu ziehenden Sachen dienliche Fragen in das Vermögensverzeichnis aufnehmen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12020970","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Erzwingung der Vorlage und Unterfertigung
+des Vermögensverzeichnisses
+§ 48. (1) Erscheint der ordnungsgemäß geladene Verpflichtete ohne genügende Entschuldigung nicht bei Gericht, um das Vermögensverzeichnis vorzulegen und zu unterfertigen, oder verweigert der Verpflichtete ungerechtfertigterweise die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor dem Vollstreckungsorgan, so hat das Gericht die zwangsweise Vorführung des Verpflichteten anzuordnen.
+(2) Wenn der Verpflichtete die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor Gericht ungerechtfertigterweise verweigert, hat das Exekutionsgericht zu deren Erzwingung die Haft zu verhängen. Die Haft ist nach den §§ 360 bis 366 zu vollziehen. Sie darf in ihrer Gesamtdauer sechs Monate nicht überschreiten und endet, sobald der Verpflichtete das Vermögensverzeichnis vorlegt und vor Gericht unterfertigt.
+(3) Der verhaftete Verpflichtete kann zu jeder Zeit beim Bezirksgericht des Haftorts ein Vermögensverzeichnis vorlegen und beantragen, zu dessen Unterfertigung vor diesem Gericht zugelassen zu werden. Dem Antrag ist ohne weiteres Verfahren stattzugeben.
+(4) Die Verhängung der Haft verliert ihre Wirksamkeit, wenn sie nicht innerhalb eines Jahres vollzogen worden ist. Der Verpflichtete kann jedoch neuerlich zur Vorlage eines Vermögensverzeichnisses und zu dessen Unterfertigung vor Gericht verhalten werden. Auch die Haft kann unter den in Abs. 2 bezeichneten Voraussetzungen neuerlich verhängt werden.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12020971","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Neuerliche Vorlage und Unterfertigung eines
+Vermögensverzeichnisses
+§ 49. (1) Wer ein Vermögensverzeichnis nach § 47 Abs. 2 vorgelegt und vor Gericht unterfertigt hat, ist zur neuerlichen Vorlage und Unterfertigung auch dritten Gläubigern gegenüber nur dann verpflichtet, wenn glaubhaft gemacht wird, daß er später Vermögen erworben habe. Gleicher Glaubhaftmachung bedarf es, wenn nach Vollstreckung der sechsmonatigen Haft nach § 48 gegen den Verpflichteten neuerlich zur Erzwingung der Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht die Haft verhängt werden soll. Der Glaubhaftmachung bedarf es jedoch in beiden Fällen nicht, wenn seit Vollstreckung der Haft oder Vorlage des Vermögensverzeichnisses und dessen Unterfertigung vor Gericht oder dem Vollstreckungsorgan mehr als ein Jahr vergangen sind.
+(2) Der Verpflichtete kann nach einer Vermögensangabe nach § 47 Abs. 1 auf Antrag desselben betreibenden Gläubigers und wegen desselben Anspruchs zur nochmaligen Vermögensangabe vor Gericht nur dann verhalten werden, wenn der betreibende Gläubiger glaubhaft macht, daß sich seither die Sachlage in bezug auf die Innehabung der Sachen oder das Wissen des Verpflichteten geändert hat.
+(3) Sind die Voraussetzungen des § 47 Abs. 2 gegeben und ist ein Auftrag zu einer neuerlichen Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung nach Abs. 1 unzulässig, so ist dem betreibenden Gläubiger eine Abschrift des zuletzt vorgelegten und unterfertigten Vermögensverzeichnisses zu übersenden.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12020972","since":"1898-01-01"} -->
 
@@ -368,6 +462,32 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 (1) Die im Executionsverfahren vorkommenden Anträge können, falls in diesem Gesetze nichts anderes bestimmt ist, mittels Schriftsatzes angebracht oder mündlich zu gerichtlichem Protokoll erklärt werden. Wird ein Antrag mündlich vorgebracht, so hat das Gericht die zur Stellung eines dem Gesetze entsprechenden Antrages nöthige Anleitung zu geben.
 (2) Falls ein Antrag mittels Schriftsatz angebracht wird, sind so viele gleichlautende Ausfertigungen des Schriftsatzes zu überreichen, dass jedem der Gegner eine Ausfertigung zugestellt und überdies eine für die Gerichtsacten zurückbehalten werden kann; Abschriften der Beilagen des Schriftsatzes sind dem Gegner nicht zuzustellen. Sofern nach Vorschrift des Gesetzes von der Beschlussfassung über den Antrag außer dem Gegner noch andere Personen zu verständigen sind, hat der Antragsteller dem Schriftsatze die hiezu erforderlichen Rubriken beizulegen.
 (3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurtheilung der Gesetzmäßigkeit des gefaßten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12020976","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§. 54.
+(1) Der Antrag auf Executionsbewilligung muss neben den sonst vorgeschriebenen besonderen Angaben und Belegen enthalten:
+- 1. die genaue Bezeichnung des Antragstellers und desjenigen, wider welchen die Execution geführt werden soll, sowie die Angabe aller für die Ermittlung des Executionsgerichtes wesentlichen Umstände;
+- 2. die bestimmte Angabe des Anspruches, wegen dessen die Execution stattfinden soll, und des dafür vorhandenen Executionstitels. Bei Geldforderungen sind auch
+  - a) der Betrag, der im Exekutionsweg hereingebracht werden soll,
+  - b) die beanspruchten Nebengebühren und
+  - c) der Anspruch, der sich auf Grund einer Wertsicherungsklausel ergibt,
+anzugeben;
+- 3. die Bezeichnung der anzuwendenden Executionsmittel und bei
+Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Execution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Executionsgerichte im Interesse der Executionsführung zu erlassenden Verfügungen von Wichtigkeit sind.
+(2) Stützt sich der Antrag auf einen der im §. 1 Z. 8, 10 bis 12 und 14 angeführten Executionstitel oder auf den von einem Strafgerichte erlassenen Strafbeschluss (§. 1 Z. 9), so muss vom betreibenden Gläubiger eine Bestätigung der erkennenden oder verfügenden Behörde darüber beigebracht werden, dass die Entscheidung oder Verfügung einem die Vollstreckbarkeit hemmenden Rechtszuge nicht unterliegt. Bei Schiedssprüchen (§ 1 Z 16) ist eine Bestätigung der Rechtskraft und der Vollstreckbarkeit im Sinn des § 594 Abs. 2 ZPO beizubringen.
+
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR12020977","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§ 54a. (1) Das Exekutionsverfahren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden.
+(2) Der Bundesminister für Justiz wird ermächtigt, zur Ermöglichung einer zweckmäßigen Behandlung der Eingaben in den mit Hilfe automationsunterstützter Datenverarbeitung geführten Exekutionsverfahren mit Verordnung Formblätter einzuführen, die die Parteien für ihre Eingaben an das Gericht zu verwenden haben. Diese Formblätter sind so zu gestalten, daß sie die Parteien leicht und sicher verwenden können.
+(3) Für das Exekutionsverfahren, das mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt wird, gelten folgende Besonderheiten:
+- 1. Exekutionsanträge und andere Schriftsätze können in einfacher Ausfertigung und ohne Beibringung von Halbschriften überreicht werden;
+- 2. die Zustellung von Ausfertigungen von Schriftsätzen an den Gegner (§ 80 Abs. 1 ZPO) kann entfallen, wenn der Inhalt des Schriftsatzes in der Erledigung des Gerichts vollständig wiedergegeben wird;
+- 3. ergeht ein Auftrag zur Verbesserung einer Eingabe, weil sich der Antragsteller nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen;
+- 4. § 453a Z 6 ZPO und § 89e Abs. 1 GOG sind sinngemäß anzuwenden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12020978","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -508,6 +628,14 @@ Bekanntmachung durch Edict.
 Executionsacten.
 §. 73.
 Die Parteien und alle sonstigen Betheiligten können Einsicht in die das Executionsverfahren betreffenden Acten begehren und auf ihre Kosten von einzelnen Actenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, vom Vorsteher des Executionsgerichtes gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benöthigten Actenstücke dem Vollstreckungsorgane nicht entzogen werden.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12020997","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Kosten der Execution.
+§. 74.
+(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen.
+(2) Der Anspruch auf Ersatz der nicht schon rechtskräftig zuerkannten Exekutionskosten erlischt, wenn deren Bestimmung nicht binnen vier Wochen begehrt wird. Die Frist beginnt mit der Beendigung oder Einstellung der Exekution zu laufen. Entstehen jedoch Kosten erst danach, so gilt § 54 Abs. 2 ZPO.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12020998","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
@@ -1948,6 +2076,12 @@ Pfändung.
 (3) Behaupten dritte Personen bei der Pfändung an den im Protokolle verzeichneten Sachen solche Rechte, welche die Vornahme der Execution unzulässig machen würden, so sind diese Ansprüche im Pfändungsprotokolle anzumerken.
 (4) Der Beschluss, durch welchen die Pfändung bewilligt wurde, ist dem Verpflichteten bei Vornahme der Pfändung zuzustellen. Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, daß sie bei der Pfändung anwesend oder vertreten waren oder daß ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird.
 
+## § 253a
+<!-- {"label":"§ 253a","id":"NOR12021177","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Aufnahme eines Vermögensverzeichnisses
+§ 253a. Der Verpflichtete hat am Vollzugsort dem Vollstreckungsorgan ein Vermögensverzeichnis vorzulegen und es zu unterfertigen, wenn der Vollzug erfolglos geblieben ist, weil beim Verpflichteten keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zu Gunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder welche von dritten Personen in Anspruch genommen werden. Der betreibende Gläubiger kann dem Verpflichteten zur Ermittlung der in Exekution zu ziehenden Sachen Fragen durch das Vollstreckungsorgan stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen.
+
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12021178","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -2242,6 +2376,483 @@ Recurs.
 §. 289.
 Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Beschluss, welcher den Versteigerungstermin bestimmt, findet ein Recurs nicht statt.
 
+## § 290
+<!-- {"label":"§ 290","id":"NOR12021216","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Zweite Abtheilung.
+Exekution auf Geldforderungen.
+Unpfändbare Forderungen.
+§ 290. (1) Unpfändbar sind Forderungen auf folgende Leistungen:
+- 1. Aufwandsentschädigungen, soweit sie den in Ausübung der Berufstätigkeit tatsächlich erwachsenden Mehraufwand abgelten, insbesondere für auswärtige Arbeiten, für Arbeitsmaterial und Arbeitsgerät, das vom Arbeitnehmer selbst beigestellt wird, sowie für Kauf und Reinigen typischer Arbeitskleidung;
+- 2. gesetzliche Beihilfen und Zulagen, die zur Abdeckung des Mehraufwands wegen körperlicher oder geistiger Behinderung, Hilflosigkeit oder Pflegebedürftigkeit zu gewähren sind, wie zB der Hilflosenzuschuß und die Hilflosenzulage;
+- 3. Beihilfen der Arbeitsmarktverwaltung, soweit sie nicht unter § 290a Abs. 1 Z 8 fallen, sowie einem Versehrten gewährte berufliche Maßnahmen der Rehabilitation, die die Fortsetzung der Erwerbstätigkeit ermöglichen;
+- 4. Ersatz der Kosten, die der Arbeitnehmer für seine Vertretung aufwenden muß;
+- 5. Beiträge für Bestattungskosten;
+- 6. Rückersätze und Kostenvergütungen für Sachleistungsansprüche sowie Kostenersätze aus der gesetzlichen Sozialversicherung und Entschädigungen für aufgewendete Heilungskosten;
+- 7. Leistungen aus dem Unterstützungsfonds und besondere Unterstützungen nach den Sozialversicherungsgesetzen;
+- 8. gesetzliche Beihilfen zur Zahlung des Mietzinses oder zur Deckung des sonstigen Wohnungsaufwands;
+- 9. gesetzliche Familienbeihilfe einschließlich Familienzuschlag und Schulfahrtbeihilfe;
+- 10. gesetzliche Leistungen, die aus Anlaß der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das Karenzurlaubsgeld, die Karenzurlaubshilfe, die Teilzeitbeihilfe, die Sondernotstandshilfe für alleinstehende Mütter und das Sonderkarenzurlaubsgeld sowie die Geburtenbeihilfe und die Sonderzahlung zur Geburtenbeihilfe;
+- 11. Beihilfen und Stipendien, die Schülern und Studenten gewährt werden;
+- 12. Nachzahlungen der Differenz zwischen den nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüssen einerseits sowie den Pensionen und den Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, andererseits, sofern sie 5 000 S nicht übersteigen;
+- 13. Nachzahlungen der Differenz bei Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, Beihilfen der Arbeitsmarktverwaltung, die zur Deckung des Lebensunterhalts gewährt werden, und nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüssen, sofern sie 5 000 S nicht übersteigen;
+- 14. Leistungen nach dem Kriegsopferversorgungsgesetz und dem Opferfürsorgegesetz;
+- 15. Leistungen der Tuberkulosehilfe, soweit es sich nicht um regelmäßige Geldbeihilfen handelt;
+- 16. Ansprüche auf die Arbeitsvergütung nach dem Strafvollzugsgesetz und daraus herrührende Beträge.
+(2) Die Unpfändbarkeit gilt nicht, wenn die Exekution wegen einer Forderung geführt wird, zu deren Begleichung die Leistung widmungsgemäß bestimmt ist.
+(3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
+
+## § 290a
+<!-- {"label":"§ 290a","id":"NOR12021217","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Beschränkt pfändbare Forderungen
+§ 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
+- 1. Einkünfte aus einem privat- oder öffentlich-rechtlichen Arbeitsverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis und die gesetzlichen Leistungen an Präsenz- und Zivildienstleistende;
+- 2. sonstige wiederkehrende Vergütungen für Arbeitsleistungen aller Art, die die Erwerbstätigkeit des Verpflichteten vollständig oder zu einem wesentlichen Teil in Anspruch nehmen;
+- 3. Bezüge, die ein Arbeitnehmer zum Ausgleich für Wettbewerbsbeschränkungen für die Zeit nach Beendigung seines Arbeitsverhältnisses beanspruchen kann;
+- 4. Ruhe-, Versorgungs- und andere Bezüge für frühere Arbeitsleistungen, wie zB die Pensionen aus der gesetzlichen Sozialversicherung einschließlich der Ausgleichszulagen und die gesetzlichen Leistungen an Kleinrentner;
+- 5. gesetzliche Leistungen und satzungsgemäße Mehrleistungen, die aus Anlaß einer Beeinträchtigung der Arbeits- oder Erwerbsfähigkeit zu gewähren sind und Entgeltersatzfunktion haben, insbesondere solche der Sozialversicherung; das sind vor allem
+  - a) Versehrtenrente,
+  - b) Versehrtengeld,
+  - c) Übergangsrente,
+  - d) Übergangsgeld,
+  - e) Familien- und Taggeld,
+  - f) Krankengeld;
+- 6. Leistungen der gesetzlichen Sozialversicherung aus dem Versicherungsfall der Mutterschaft, insbesondere das Wochengeld aus der Krankenversicherung und nach dem Betriebshilfegesetz sowie die Sonderunterstützung nach dem Mutterschutzgesetz;
+- 7. Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, wie das Arbeitslosengeld, die Notstandshilfe, die Überbrückungshilfe und die erweiterte Überbrückungshilfe nach dem Überbrückungshilfegesetz sowie die Sonderunterstützung nach dem Sonderunterstützungsgesetz;
+- 8. Beihilfen der Arbeitsmarktverwaltung, die zur Deckung des Lebensunterhalts gewährt werden;
+- 9. wiederkehrende Leistungen aus Versicherungsverträgen, wenn diese Verträge zur Versorgung des Versicherungsnehmers oder seiner unterhaltsberechtigten Angehörigen eingegangen sind;
+- 10. gesetzliche Unterhaltsleistungen;
+- 11. wiederkehrende Leistungen, die auf Grund eines Ausgedingsvertrags oder eines Unterhaltszwecken dienenden Leibrentenvertrags zu gewähren sind;
+- 12. Leistungen wegen Minderung der Erwerbsfähigkeit, für Verdienstentgang, zur Sicherung des Lebensunterhalts und an die Hinterbliebenen für entgangenen Unterhalt, die wegen Tötung, Körperverletzung, Gesundheitsschädigung oder Krankheit zu gewähren sind, insbesondere Schadenersatzrenten.
+(2) Die Pfändung der in Abs. 1 genannten Leistungen umfaßt alle Beträge, die im Rahmen des der gepfändeten Forderung zugrunde liegenden Rechtsverhältnisses geleistet werden; insbesondere umfassen die in Abs. 1 Z 1 und 2 genannten Leistungen alle Vorteile aus diesen Tätigkeiten ohne Rücksicht auf ihre Benennung und Berechnungsart.
+(3) Gesetzliche Ansprüche auf Vorschüsse sowie der Anspruch auf Insolvenz-Ausfallgeld sind wie die Leistungen, für die der Vorschuß gewährt wird, pfändbar.
+
+## § 290b
+<!-- {"label":"§ 290b","id":"NOR12021218","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Sonderzahlungen
+§ 290b. Vom 14. Monatsbezug (Urlaubszuschuß, Urlaubsbeihilfe, Renten- oder Pensionssonderzahlung, die zu den im Mai bezogenen Renten bzw. Pensionen gebührt, und dergleichen) und vom 13. Monatsbezug (Weihnachtszuwendung, Weihnachtsremuneration, Renten- oder Pensionssonderzahlung, die zu den im Oktober bezogenen Renten bzw. Pensionen gebührt, und dergleichen) hat dem Verpflichteten der unpfändbare Freibetrag nach § 291a Abs. 1 Z 1 und Abs. 4 bis 7 zu verbleiben. Wird die Sonderzahlung in Teilzahlungen geleistet, so ist der unpfändbare Freibetrag auf die Teilzahlungen entsprechend deren Höhe aufzuteilen.
+
+## § 290c
+<!-- {"label":"§ 290c","id":"NOR12021219","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Vorschüsse und Nachzahlungen**
+§ 290c. (1) Der Drittschuldner kann für die Einbringung eines dem Verpflichteten gewährten Vorschusses den Betrag, der sich aus dem Unterschied zwischen den in § 292 Abs. 4 genannten Beträgen und dem unpfändbaren Freibetrag ergibt, abziehen. Soweit der Vorschuß daraus nicht gedeckt wird, steht dem Drittschuldner auch ein Abzug vom pfändbaren Betrag zu. Der unpfändbare Freibetrag ist so zu berechnen, als ob kein Vorschuß geleistet worden wäre.
+(2) Beträge zur Rückzahlung eines vom Drittschuldner zugezählten Gelddarlehens sind den Beträgen zur Einbringung eines Vorschusses gleichzuhalten.
+(3) Nachzahlungen sind für den Zeitraum zu berücksichtigen, auf den sie sich beziehen.
+
+## § 291
+<!-- {"label":"§ 291","id":"NOR12021220","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Ermittlung der Berechnungsgrundlage
+§ 291. (1) Bei der Ermittlung der Berechnungsgrundlage für den unpfändbaren Freibetrag (§ 291a) sind vom Gesamtbezug abzuziehen:
+- 1. Beträge, die unmittelbar auf Grund steuer- oder sozialrechtlicher Vorschriften zur Erfüllung gesetzlicher Verpflichtungen des Verpflichteten abzuführen sind;
+- 2. die der Pfändung entzogenen Forderungen und Forderungsteile;
+- 3. Beiträge, die der Verpflichtete an seine betrieblichen und überbetrieblichen Interessenvertretungen zu entrichten hat und auch entrichtet;
+- 4. Beiträge, die der Verpflichtete zu einer Versicherung, deren Leistungen nach Art und Umfang jenen der gesetzlichen Sozialversicherung entsprechen, für sich oder seine unterhaltsberechtigten Angehörigen leistet, sofern kein Schutz aus der gesetzlichen Pflichtversicherung besteht.
+(2) Der sich nach Abs. 1 ergebende Betrag ist abzurunden, und zwar bei Auszahlung für Monate auf einen durch 200, bei Auszahlung für Wochen auf einen durch 50 und bei Auszahlung für Tage auf einen durch 10 teilbaren Betrag.
+
+## § 291a
+<!-- {"label":"§ 291a","id":"NOR12021221","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Unpfändbarer Freibetrag
+(„Existenzminimum'')
+§ 291a. (1) Von dem sich nach § 291 ergebenden Betrag (Berechnungsgrundlage) hat dem Verpflichteten je nach dem Zeitraum, für den die Leistungen gezahlt werden,
+- 1. 6 500 S monatlich,
+- 2. 1 500 S wöchentlich,
+- 3. 220 S täglich
+zu verbleiben (allgemeiner Grundbetrag).
+(2) Der allgemeine Grundbetrag erhöht sich auf
+- 1. 7 000 S monatlich,
+- 2. 1 620 S wöchentlich,
+- 3. 230 S täglich,
+wenn der Verpflichtete im Rahmen des der gepfändeten Forderung zugrunde liegenden Rechtsverhältnisses Leistungen nach § 290b erhält, die jedoch nicht die Höhe der monatlichen Leistung übersteigen (erhöhter allgemeiner Grundbetrag).
+(3) Der allgemeine Grundbetrag erhöht sich auf
+- 1. 7 500 S monatlich,
+- 2. 1 740 S wöchentlich,
+- 3. 250 S täglich,
+wenn der Verpflichtete im Rahmen des der gepfändeten Forderung zugrunde liegenden Rechtsverhältnisses keine Leistungen nach § 290b erhält (erhöhter allgemeiner Grundbetrag).
+(4) Gewährt der Verpflichtete gesetzlichen Unterhalt, so erhöht sich der dem Verpflichteten verbleibende Betrag für jede Person, der Unterhalt gewährt wird, um
+- 1. 1 200 S monatlich,
+- 2. 275 S wöchentlich,
+- 3. 40 S täglich (Unterhaltsgrundbetrag);
+höchstens jedoch um
+- 1. 6 000 S monatlich
+- 2. 1 375 S wöchentlich,
+- 3. 200 S täglich.
+(5) Übersteigt die Berechnungsgrundlage den sich aus Abs. 1 bis 4 ergebenden Betrag, so verbleiben dem Verpflichteten überdies 30% dieses Mehrbetrags (allgemeiner Steigerungsbetrag).
+(6) Gewährt der Verpflichtete gesetzlichen Unterhalt, so kommen für jede Person 10% des Mehrbetrags, höchstens jedoch 50%, hinzu (Unterhaltssteigerungsbetrag).
+(7) Der Teil der Berechnungsgrundlage, der
+- 1. 27 000 S monatlich
+- 2. 6 250 S wöchentlich,
+- 3. 900 S täglich
+übersteigt, ist jedenfalls zur Gänze pfändbar.
+
+## § 291b
+<!-- {"label":"§ 291b","id":"NOR12021222","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Besonderheiten bei Exekutionen wegen
+Unterhaltsansprüchen
+§ 291b. (1) Bei einer Exekution wegen
+- 1. eines gesetzlichen Unterhaltsanspruchs,
+- 2. eines gesetzlichen Unterhaltsanspruchs, der
+auf Dritte übergegangen ist,
+- 3. eines Anspruchs auf Ersatz von Aufwendungen, die der Verpflichtete auf Grund einer gesetzlichen Unterhaltspflicht selbst hätte machen müssen (§ 1042 ABGB), sowie wegen
+- 4. der Prozeß- und Exekutionskosten samt allen Zinsen, die durch die Durchsetzung eines Anspruchs nach Z 1 bis 3 entstanden sind,
+gilt Abs. 2.
+(2) Dem Verpflichteten hat 75% des unpfändbaren Freibetrags nach § 291a zu verbleiben, wobei dem Verpflichteten für jene Personen, die Exekution wegen einer Forderung nach Abs. 1 führen, ein Unterhaltsgrund- und ein Unterhaltssteigerungsbetrag nicht gebührt.
+§ 291a Abs. 7 ist anzuwenden.
+(3) Aus dem Betrag, der sich aus dem Unterschied zwischen den unpfändbaren Freibeträgen bei einer Exekution wegen einer Forderung nach Abs. 1 einerseits und wegen einer sonstigen Forderung andererseits ergibt, sind vorweg die laufenden gesetzlichen Unterhaltsansprüche unabhängig von dem für sie begründeten Pfandrang verhältnismäßig nach der Höhe der laufenden monatlichen Unterhaltsleistung zu befriedigen. Aus dem Rest des Unterschiedsbetrags sind die übrigen in Abs. 1 genannten Forderungen zu befriedigen.
+(4) Gläubigern, die Exekution wegen einer Forderung nach Abs. 1 führen, stehen Zahlungen aus dem nach § 291a pfändbaren Betrag, aus dem Forderungen nach Abs. 1 und sonstige Forderungen rangmäßig zu befriedigen sind, nur zu, soweit ihre Forderungen aus dem in Abs. 3 genannten Unterschiedsbetrag nicht gedeckt werden.
+
+## § 291c
+<!-- {"label":"§ 291c","id":"NOR12021223","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Besonderheiten bei Exekutionen wegen wiederkehrender Leistungen**
+§ 291c. (1) Die Exekution wegen Forderungen auf wiederkehrende Leistungen, die künftig fällig werden, ist nur bei Forderungen
+- 1. nach § 291b Abs. 1 oder
+- 2. auf wiederkehrende Leistungen, die aus Anlaß einer Verletzung am Körper oder an der Gesundheit dem Verletzten oder wegen Tötung seinen Hinterbliebenen zu entrichten sind,
+zulässig, wenn überdies die Exekution zugleich für bereits fällige Ansprüche dieser Art bewilligt wird.
+(2) Die Exekution nach Abs. 1 ist auf Antrag des Verpflichteten einzustellen, wenn er
+- 1. alle fälligen Forderungen gezahlt hat und
+- 2. bescheinigt, daß er künftig seiner Zahlungspflicht nachkommen wird. Das ist insbesondere dann anzunehmen, wenn er die Forderungen für die kommenden zwei Monate
+  - a) entweder auch schon gezahlt oder
+  - b) zugunsten des Gläubigers gerichtlich erlegt hat. Vor der Entscheidung ist der betreibende Gläubiger einzuvernehmen (§ 55 Abs. 1).
+(3) Auf Antrag des betreibenden Gläubigers hat das Gericht bei einer neuerlichen Bewilligung der Exekution auszusprechen, daß das Pfandrecht den ursprünglich begründeten Pfandrang, dessen Datum das Gericht anzugeben hat, erhält.
+
+## § 291d
+<!-- {"label":"§ 291d","id":"NOR12021224","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Beschränkt pfändbare einmalige Leistungen
+§ 291d. (1) Von einmaligen Leistungen, die dem Verpflichteten bei Beendigung seines Arbeitsverhältnisses gebühren, insbesondere von einer Abfertigung, hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate, Wochen oder Tage entspricht, für die diese einmalige Leistung nach dem Gesetz zusteht. Wird die einmalige Leistung in Teilzahlungen geleistet, so ist der unpfändbare Freibetrag auf die Teilzahlungen entsprechend deren Höhe aufzuteilen.
+(2) Von einmaligen Leistungen, die gewährt werden, wenn kein Anspruch auf eine wiederkehrende Leistung besteht, oder die kraft Gesetzes an die Stelle von wiederkehrenden Leistungen treten, wie insbesondere von
+- 1. der Abfindung für eine Hinterbliebenenpension,
+- 2. der Abfertigung für eine Witwer- oder Witwenpension,
+- 3. der Abfertigung für eine Witwer- oder Witwenrente,
+- 4. der Gesamtvergütung für eine vorläufige Versehrtenrente,
+- 5. dem Versehrtengeld aus der Unfallversicherung und
+- 6. dem Übergangsbetrag,
+hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate, für die diese einmalige Leistung gewährt wird, entspricht, mindestens jedoch der unpfändbare Freibetrag für einen Monat.
+(3) Abs. 1 Satz 1 ist auch auf sonstige einmalige Leistungen anzuwenden, wenn diese beschränkt pfändbare Forderungen im Sinn des § 290a sind, die nicht von § 290a Abs. 2 erfaßt werden.
+
+## § 291e
+<!-- {"label":"§ 291e","id":"NOR12021225","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Einmalige Vergütung für persönlich geleistete Arbeiten**
+§ 291e. (1) Ist eine nicht wiederkehrende Vergütung für persönlich geleistete Arbeiten, die die Erwerbstätigkeit des Verpflichteten vollständig oder zu einem wesentlichen Teil in Anspruch nehmen, gepfändet, so hat das Exekutionsgericht dem Verpflichteten auf seinen Antrag so viel zu belassen, wie er während eines angemessenen Zeitraums für seinen notwendigen Unterhalt sowie den Unterhalt der Personen, denen er gesetzlichen Unterhalt gewährt, bedarf. Bei der Entscheidung sind die wirtschaftlichen Verhältnisse des Verpflichteten, insbesondere seine sonstigen Verdienstmöglichkeiten, frei zu würdigen. Dem Verpflichteten ist nicht mehr zu belassen, als ihm nach freier Überzeugung im Sinn des § 273 ZPO verbleiben würde, wenn er Einkünfte im Sinn des § 290a in der Höhe der Vergütung hätte. Der Antrag des Verpflichteten ist insoweit abzuweisen, als die Gefahr besteht, daß der betreibende Gläubiger dadurch schwer geschädigt werden könnte.
+(2) Abs. 1 gilt entsprechend für gepfändete Vergütungen, die dem Verpflichteten für die Gewährung einer Wohngelegenheit oder für die sonstige Benützung einer Sache geschuldet werden, aber zu einem nicht unwesentlichen Teil auch als Entgelt für Arbeitsleistungen, die vom Verpflichteten erbracht wurden, anzusehen sind.
+
+## § 292
+<!-- {"label":"§ 292","id":"NOR12021226","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Zusammenrechnung - Sachleistungen
+§ 292. (1) Hat der Verpflichtete gegen einen Drittschuldner mehrere beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat sie der Drittschuldner zusammenzurechnen.
+(2) Hat der Verpflichtete gegen verschiedene Drittschuldner beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat das Gericht auf Antrag die Zusammenrechnung anzuordnen.
+(3) Bei der Zusammenrechnung mehrerer beschränkt pfändbarer Geldforderungen gegen verschiedene Drittschuldner sind die unpfändbaren Grundbeträge in erster Linie für die Forderung zu gewähren, die die wesentliche Grundlage der Lebenshaltung des Verpflichteten bildet. Das Gericht hat den Drittschuldner zu bezeichnen, der die unpfändbaren Grundbeträge zu gewähren hat.
+(4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten haben jedoch von den Geldforderungen mindestens
+- 1. 3 250 S monatlich,
+- 2. 750 S wöchentlich,
+- 3. 110 S täglich oder
+- 4. bei einer Exekution wegen der in § 291b Abs. 1 genannten Forderungen 75% davon
+zu verbleiben.
+(5) Das Exekutionsgericht hat den Wert der Sachleistungen bei einer Zusammenrechnung
+- 1. nach Abs. 1 auf Antrag,
+- 2. nach Abs. 2 von Amts wegen zugleich mit der Anordnung der Zusammenrechnung
+nach freier Überzeugung im Sinn des § 273 ZPO festzulegen, wobei der gesetzliche Naturalunterhalt so zu bewerten ist, als ob der Unterhalt in Geld zu leisten wäre.
+
+## § 292a
+<!-- {"label":"§ 292a","id":"NOR12021227","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Erhöhung des unpfändbaren Betrags**
+§ 292a. Das Exekutionsgericht hat auf Antrag den unpfändbaren Freibetrag angemessen zu erhöhen, wenn dies mit Rücksicht auf
+- 1. wesentliche Mehrauslagen des Verpflichteten, insbesondere wegen Hilflosigkeit, Gebrechlichkeit oder Krankheit des Verpflichteten oder seiner unterhaltsberechtigten Familienangehörigen, oder
+- 2. unvermeidbare Wohnungskosten, die im Verhältnis zu dem Betrag, der dem Verpflichteten zur Lebensführung verbleibt, unangemessen hoch sind, oder
+- 3. besondere Aufwendungen des Verpflichteten, die in sachlichem Zusammenhang mit seiner Berufsausübung stehen, oder
+- 4. einen Notstand des Verpflichteten infolge eines Unglücks- oder eines Todesfalls oder
+- 5. besonders umfangreiche gesetzliche Unterhaltspflichten des Verpflichteten
+dringend geboten ist und nicht die Gefahr besteht, daß der betreibende Gläubiger dadurch schwer geschädigt werden könnte.
+
+## § 292b
+<!-- {"label":"§ 292b","id":"NOR12021228","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Herabsetzung des unpfändbaren Betrags**
+§ 292b. Das Exekutionsgericht hat auf Antrag
+- 1. den für Forderungen nach § 291b Abs. 1 geltenden unpfändbaren Freibetrag angemessen herabzusetzen, wenn laufende gesetzliche Unterhaltsforderungen durch die Exekution nicht zur Gänze hereingebracht werden können;
+- 2. auszusprechen, daß eine Unterhaltspflicht nicht zu berücksichtigen ist, soweit deren Höhe den hiefür gewährten unpfändbaren Grund- und Steigerungsbetrag nicht erreicht;
+- 3. den unpfändbaren Freibetrag herabzusetzen, wenn der Verpflichtete im Rahmen des Arbeitsverhältnisses Leistungen von Dritten erhält, die nicht von § 290a Abs. 2 erfaßt werden.
+
+## § 292c
+<!-- {"label":"§ 292c","id":"NOR12021229","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Änderung der Voraussetzungen der Unpfändbarkeit**
+§ 292c. Das Exekutionsgericht hat auf Antrag die Beschlüsse, die den unpfändbaren Freibetrag festlegen, entsprechend zu ändern, wenn
+- 1. sich die für die Berechnung des unpfändbaren Freibetrags maßgebenden Verhältnisse geändert haben oder
+- 2. diese Verhältnisse dem Gericht bei der Beschlußfassung nicht vollständig bekannt waren.
+
+## § 292d
+<!-- {"label":"§ 292d","id":"NOR12021230","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Auszahlung des Entgelts an Dritte**
+§ 292d. Wenn
+- 1. der Verpflichtete für den Drittschuldner Arbeitsleistungen erbringt,
+- 2. sich der Drittschuldner dafür verpflichtet hat, als Entgelt an einen Dritten wiederkehrende Leistungen zu erbringen, und
+- 3. auf Grund eines Exekutionstitels gegen den Verpflichteten die Pfändung des Entgeltsanspruchs des Verpflichteten bewilligt wurde,
+erstrecken sich die Wirkungen des Pfandrechts auch auf den Anspruch des Dritten, der ihm gegen den Drittschuldner zusteht. Der Anspruch des Dritten wird insoweit erfaßt, als ob er dem Verpflichteten zustehen würde. Die Exekutionsbewilligung ist mit dem Verfügungsverbot dem Drittberechtigten ebenso wie dem Verpflichteten zuzustellen.
+
+## § 292e
+<!-- {"label":"§ 292e","id":"NOR12021231","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Verschleiertes Entgelt**
+§ 292e. (1) Erbringt der Verpflichtete dem Drittschuldner in einem ständigen Verhältnis Arbeitsleistungen, die nach Art und Umfang üblicherweise vergütet werden, ohne oder gegen eine unverhältnismäßig geringe Gegenleistung, so gilt im Verhältnis des betreibenden Gläubigers zum Drittschuldner ein angemessenes Entgelt als geschuldet.
+(2) Bei der Bemessung des Entgelts ist insbesondere auf
+- 1. die Art der Arbeitsleistung,
+- 2. die verwandtschaftlichen oder sonstigen Beziehungen zwischen dem Drittschuldner und dem Verpflichteten und
+- 3. die wirtschaftliche Leistungsfähigkeit des Drittschuldners
+Rücksicht zu nehmen. Die wirtschaftliche Existenz des Drittschuldners darf nicht beeinträchtigt werden. Das Entgelt gilt ab dem Zeitpunkt der Pfändung als vereinbart.
+
+## § 292f
+<!-- {"label":"§ 292f","id":"NOR12021232","since":"1992-03-01"} -->
+
+Tabelle der unpfändbaren Freibeträge
+§ 292f. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Tabellen für die Berechnung der unpfändbaren Freibeträge (§§ 291a, 291b Abs. 2) kundzumachen. Im Exekutionsbewilligungsbeschluß genügt die Bezugnahme auf die Tabelle.
+
+## § 292g
+<!-- {"label":"§ 292g","id":"NOR12021233","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Festsetzung von Zuschlägen
+§ 292g. Der Bundesminister für Justiz hat durch Verordnung die in §§ 291a und 292 Abs. 4 angeführten Beträge mit Wirksamkeit für das Kalenderjahr im voraus unter Bedachtnahme auf die Entwicklung der Richtsätze für die Ausgleichszulage nach dem ASVG neu festzusetzen.
+
+## § 292h
+<!-- {"label":"§ 292h","id":"NOR12021234","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Kosten des Drittschuldners für die Berechnung
+§ 292h. (1) Dem Drittschuldner steht für die Berechnung des unpfändbaren Teils einer beschränkt pfändbaren Geldforderung
+- 1. bei der ersten Zahlung an den betreibenden Gläubiger 2% von dem dem betreibenden Gläubiger zu zahlenden Betrag, höchstens jedoch 100 S,
+- 2. bei den weiteren Zahlungen 1%, höchstens jedoch 50 S,
+zu. Dieser Betrag ist von dem dem Verpflichteten zustehenden Betrag einzubehalten, sofern dadurch der unpfändbare Betrag nicht geschmälert wird; sonst von dem dem betreibenden Gläubiger zustehenden Betrag.
+(2) Ist die Berechnung des dem Drittschuldner nach Abs. 1 zustehenden Betrags strittig, so hat hierüber das Exekutionsgericht auf Antrag eines Beteiligten zu entscheiden.
+(3) In den Fällen des § 75 hat der betreibende Gläubiger dem Verpflichteten auf dessen Verlangen die Beträge zu ersetzen, die dem Drittschuldner nach Abs. 1 zugekommen sind.
+
+## § 292i
+<!-- {"label":"§ 292i","id":"NOR12021235","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Kontenschutz
+§ 292i. (1) Werden beschränkt pfändbare Geldforderungen auf das Konto des Verpflichteten bei einer Bank oder der Österreichischen Postsparkasse überwiesen, so ist eine Pfändung des Guthabens auf Antrag des Verpflichteten vom Exekutionsgericht insoweit aufzuheben, als das Guthaben dem der Pfändung nicht unterworfenen Teil der Einkünfte für die Zeit von der Pfändung bis zum nächsten Zahlungstermin entspricht.
+(2) Wird ein bei einer Bank oder der Österreichischen Postsparkasse gepfändetes Guthaben eines Verpflichteten, der eine natürliche Person ist, dem betreibenden Gläubiger überwiesen, so darf erst 14 Tage nach der Zustellung des Überweisungsbeschlusses an den Drittschuldner aus dem Guthaben an den betreibenden Gläubiger geleistet oder der Betrag hinterlegt werden.
+(3) Das Exekutionsgericht hat die Pfändung des Guthabens für den Teil vorweg aufzuheben, dessen der Verpflichtete bis zum nächsten Zahlungstermin dringend bedarf, um seinen notwendigen Unterhalt zu bestreiten und seine laufenden gesetzlichen Unterhaltspflichten zu erfüllen. Der vorweg freigegebene Teil des Guthabens darf den Betrag nicht übersteigen, der dem Verpflichteten voraussichtlich nach Abs. 1 zu belassen ist. Der Verpflichtete hat glaubhaft zu machen, daß beschränkt pfändbare Geldforderungen auf das Konto überwiesen worden sind und daß die Voraussetzungen des Satzes 1 vorliegen. Der betreibende Gläubiger ist nicht einzuvernehmen, wenn der damit verbundene Aufschub dem Verpflichteten nicht zuzumuten ist.
+
+## § 292j
+<!-- {"label":"§ 292j","id":"NOR12021236","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Bestimmungen für die Berechnung durch den
+Drittschuldner
+§ 292j. (1) Die Zahlung des Drittschuldners wirkt schuldbefreiend, wenn ihn weder Vorsatz noch grobe Fahrlässigkeit trifft. Dies ist jedenfalls gegeben, wenn der Drittschuldner nach dem Inhalt des Beschlusses, der den unpfändbaren Freibetrag festlegt, leistet.
+(2) Der Drittschuldner hat bei der Berücksichtigung der Unterhaltspflichten von den Angaben des Verpflichteten auszugehen, solange ihm deren Unrichtigkeit nicht bekannt ist.
+(3) Der Drittschuldner darf Entschädigungen nach § 290 Abs. 1 Z 1 höchstens mit einem der Werte berücksichtigen, die
+- 1. im Steuer- oder
+- 2. im Sozialversicherungsrecht oder
+- 3. in Rechtsvorschriften und Kollektivverträgen, die für einen Personenkreis gelten, dem der Verpflichtete angehört, vorgesehen sind.
+(4) Der Drittschuldner hat bei der Berücksichtigung von Sachleistungen einen der in Abs. 3 genannten Werte zugrunde zu legen.
+(5) Der Drittschuldner hat den Gesamtbetrag einer Forderung als pfändungsfrei zu behandeln, wenn die nicht gerundete Berechnungsgrundlage den unpfändbaren Betrag um nicht mehr als
+- 1. 100 S monatlich,
+- 2. 25 S wöchentlich,
+- 3. 5 S täglich
+übersteigt.
+
+## § 292k
+<!-- {"label":"§ 292k","id":"NOR12021237","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Entscheidung des Exekutionsgerichts – Antragsberechtigung**
+§ 292k. (1) Das Exekutionsgericht hat auf Antrag – in den Fällen der Z 1 und 2 nach freier Überzeugung im Sinn des § 273 ZPO – zu entscheiden,
+- 1. ob bei der Berechnung des unpfändbaren Freibetrags Unterhaltspflichten zu berücksichtigen sind oder
+- 2. ob und inwieweit ein Bezug oder Bezugsteil pfändbar ist, insbesondere auch, ob die Entschädigungen nach § 290 Abs. 1 Z 1 dem tatsächlich erwachsenden Mehraufwand entsprechen, oder
+- 3. ob an der Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung, deren Pfändung durch das Gericht bewilligt wurde, tatsächlich ein Pfandrecht begründet wurde.
+(2) Der Drittschuldner kann die von einem Antrag nach Abs. 1 erfaßten Beträge bis zur rechtskräftigen Entscheidung des Gerichts zurückbehalten.
+(3) Antragsberechtigt sind neben den Parteien:
+- 1. der Drittschuldner für einen Antrag nach Abs. 1 sowie auf Änderung der Beschlüsse, die den unpfändbaren Freibetrag festlegen, nach § 292c,
+- 2. ein Dritter, dem der Verpflichtete gesetzlichen Unterhalt zu gewähren hat, für einen Antrag nach Abs. 1 Z 1, auf Erhöhung des unpfändbaren Betrags nach § 292a sowie auf Änderung der Beschlüsse, die den unpfändbaren Freibetrag festlegen, nach § 292c.
+- 3. ein betreibender Gläubiger sonstiger Forderungen, der einem betreibenden Gläubiger, der wegen einer Forderung nach § 291b Abs. 1 Exekution führt, nachfolgt, für einen Antrag nach § 292c.
+In diesen Fällen hat jede Partei ihre Kosten selbst zu tragen.
+(4) Vor der Entscheidung über Anträge nach Abs. 1, auf Zusammenrechnung und Festlegung des Werts der Sachleistungen nach § 292, auf Erhöhung des unpfändbaren Betrags nach § 292a, auf Herabsetzung des unpfändbaren Betrags nach § 292b und auf Änderung der Beschlüsse, die den unpfändbaren Freibetrag festlegen, nach § 292c sind die Parteien einzuvernehmen (§ 55 Abs. 1). In diesen Verfahren kann der betreibende Gläubiger den Ersatz seiner Kosten nur nach den Bestimmungen der ZPO und nur insoweit beanspruchen, als der Verpflichtete dem Antrag nicht zustimmt. Dies gilt auch sinngemäß für einen Anspruch des Verpflichteten auf Kostenersatz.
+
+## § 292l
+<!-- {"label":"§ 292l","id":"NOR12021238","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Aufstellung über die offene Forderung**
+§ 292l. (1) Der Drittschuldner ist berechtigt, bei Gehaltsforderungen oder anderen in fortlaufenden Bezügen bestehenden Forderungen nach vollständiger Zahlung der in der Exekutionsbewilligung genannten festen Beträge das Zahlungsverbot nicht weiter zu berücksichtigen, bis er vom betreibenden Gläubiger eine Aufstellung über die offene Forderung gegen den Verpflichteten erhält; diese Aufstellung ist auch dem Verpflichteten zu übersenden. Der Drittschuldner hat dem betreibenden Gläubiger mindestens vier Wochen vorher schriftlich anzukündigen, daß er von diesem Recht Gebrauch machen wird.
+(2) Der betreibende Gläubiger hat dem Verpflichteten binnen vier Wochen nach dessen schriftlicher Aufforderung eine Quittung über die erhaltenen Beträge zu übersenden und die Höhe der offenen Forderung bekanntzugeben. Die Aufstellung über die Höhe der offenen Forderung ist auch dem Drittschuldner zu übersenden. Eine neuerliche Abrechnung darf der Verpflichtete erst nach Ablauf eines Jahres oder nach Tilgung der festen Beträge verlangen. Kommt der betreibende Gläubiger der Aufforderung nicht nach, so hat das Exekutionsgericht auf Antrag des Verpflichteten die Exekution einzustellen. Vor der Entscheidung ist der betreibende Gläubiger einzuvernehmen (§ 55 Abs. 1).
+(3) Der Drittschuldner kann in den Fällen der Abs. 1 und 2 entsprechend der Aufstellung über die Höhe der offenen Forderung schuldbefreiend zahlen.
+(4) Die Verpflichtung des betreibenden Gläubigers, eine Quittung und eine Aufstellung über die Höhe der offenen Forderung nach Abs. 1 und 2 zu übersenden, besteht nicht, wenn die Exekution nur zur Hereinbringung des laufenden gesetzlichen Unterhalts oder anderer wiederkehrender Leistungen geführt wird.
+
+## § 293
+<!-- {"label":"§ 293","id":"NOR12021239","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Zwingendes Recht.**
+**§. 293.**
+(1) Die Anwendung der Pfändungsbeschränkungen kann durch ein zwischen dem Verpflichteten und dem Gläubiger getroffenes Übereinkommen weder ausgeschlossen noch beschränkt werden.
+(2) Jede diesen Vorschriften widersprechende Verfügung durch Abtretung, Anweisung, Verpfändung oder durch ein anderes Rechtsgeschäft ist ohne rechtliche Wirkung.
+(3) Die Aufrechnung gegen den der Exekution entzogenen Teil der Forderung ist, abgesehen von den Fällen, wo nach bereits bestehenden Vorschriften Abzüge ohne Beschränkung auf den der Exekution unterliegenden Teil gestattet sind, nur zulässig zur Einbringung eines Vorschusses, einer im rechtlichen Zusammenhange stehenden Gegenforderung oder einer Schadenersatzforderung, wenn der Schade vorsätzlich zugefügt wurde.
+(4) Ein Übereinkommen, wodurch eine Forderung bei ihrer Begründung oder später die Eigenschaft einer Forderung anderer Art beigelegt wird, um sie ganz oder teilweise der Exekution oder der Veranschlagung bei Berechnung des der Exekution unterliegenden Teiles von Gesamtbezügen zu entziehen, ist ohne rechtliche Wirkung.
+
+## § 294
+<!-- {"label":"§ 294","id":"NOR12021240","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Pfändung.
+§. 294.
+(1) Die Exekution auf Geldforderungen des Verpflichteten erfolgt durch Pfändung und Überweisung. Sofern nicht die Bestimmung des § 296 zur Anwendung kommt, geschieht die Pfändung dadurch, dass das Gericht, welches die Execution bewilligt, dem Drittschuldner verbietet, an den Verpflichteten zu bezahlen. Zugleich ist dem Verpflichteten selbst jede Verfügung über seine Forderung sowie über das für dieselbe etwa bestellte Pfand und insbesondere die Einziehung der Forderung zu untersagen. Ihm ist aufzutragen, bei beschränkt pfändbaren Geldforderungen unverzüglich dem Drittschuldner allfällige Unterhaltspflichten und das Einkommen der Unterhaltsberechtigten bekanntzugeben.
+(2) Sowohl dem Drittschuldner wie dem Verpflichteten ist hiebei mitzutheilen, dass der betreibende Gläubiger an der betreffenden Forderung ein Pfandrecht erworben hat. Die Zustellung des Zahlungsverbotes ist nach den Vorschriften über die Zustellung von Klagen vorzunehmen.
+(3) Die Pfändung ist mit Zustellung des Zahlungsverbotes an den Drittschuldner als bewirkt anzusehen.
+(4) Der Drittschuldner kann das Zahlungsverbot mit Rekurs anfechten oder dem Exekutionsgericht anzeigen, daß die Exekutionsführung nach den darüber bestehenden Vorschriften unzulässig sei.
+
+## § 294a
+<!-- {"label":"§ 294a","id":"NOR12021241","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Unbekannter Drittschuldner
+§ 294a. (1) Behauptet der Gläubiger, daß dem Verpflichteten Forderungen im Sinn des § 290 a zustünden, er jedoch den bzw. die Drittschuldner nicht kenne, so gelten nachstehende Besonderheiten:
+- 1. Der Drittschuldner muß im Exekutionsantrag nicht, die Forderung muß nicht näher bezeichnet sein. Es ist jedoch das Geburtsdatum des Verpflichteten anzugeben.
+- 2. Nach der Bewilligung der Exekution hat das Exekutionsgericht den Hauptverband der österreichischen Sozialversicherungsträger um die Bekanntgabe zu ersuchen, ob nach den bei ihm gespeicherten Daten (§ 31 Abs. 3 Z 15 ASVG) der Verpflichtete in einer Rechtsbeziehung steht, aus der ihm Forderungen im Sinn des § 290a zustehen können, und bejahendenfalls mit wem.
+- 3. Gibt der Hauptverband der österreichischen Sozialversicherungsträger einen oder mehrere mögliche Drittschuldner bekannt, so hat das Gericht mit den in § 294 vorgesehenen Zustellungen an den Verpflichteten und den bzw. die Drittschuldner vorzugehen.
+(2) Ein Exekutionsantrag nach Abs. 1 darf vor Ablauf eines Jahres nach seiner Einbringung nur dann wiederholt werden, wenn glaubhaft gemacht wird, daß der Verpflichtete inzwischen eine derartige Forderung erworben hat.
+(3) Die Meldebehörden haben Personen, die ihnen eine Ausfertigung eines Exekutionstitels oder eine Ablichtung hievon vorlegen, aus dem Melderegister Auskunft über das Geburtsdatum des im Exekutionstitel genannten Schuldners zu erteilen.
+(4) Die Anfrage an den Hauptverband der österreichischen Sozialversicherungsträger und dessen Antwort sind mit Hilfe automationsunterstützter Datenverarbeitung durchzuführen. Hiefür gilt:
+- 1. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für soziale Verwaltung und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger die Durchführung der Anfrage und ihrer Beantwortung näher zu regeln, um ihre rasche, richtige und kostensparende Durchführung sicherzustellen.
+- 2. Die Sozialversicherungsträger und deren Hauptverband sind verpflichtet, die in Abs. 1 Z 2 angeführten Daten den Gerichten zu übermitteln.
+
+## § 295
+<!-- {"label":"§ 295","id":"NOR12021242","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Pfändung von Forderungen gegen eine juristische Person des öffentlichen Rechts**
+**§. 295.**
+(1) Wird auf eine Geldforderung Exekution geführt, die dem Verpflichteten gegen eine juristische Person des öffentlichen Rechts gebührt, so ist das Zahlungsverbot der Stelle, die zur Anweisung der betreffenden Zahlung berufen ist, und auf Antrag des betreibenden Gläubigers auch dem Organe (Kasse oder Rechnungsdepartement, Rechnungsabteilung), das zur Liquidierung der dem Verpflichteten gebührenden Zahlung berufen ist, zuzustellen. Mit der Zustellung des Zahlungsverbotes an die anweisende Stelle ist die Pfändung als bewirkt anzusehen. Die Angabe des zur Liquidierung berufenen Organes obliegt dem betreibenden Gläubiger. Inwiefern dieses Organ infolge eines empfangenen Zahlungsverbotes die Auszahlung fälliger Beträge an den Verpflichteten vorläufig zurückzuhalten befugt ist, bestimmt sich nach den dafür bestehenden Vorschriften.
+(2) Ergibt sich aus den sonstigen Angaben im Exekutionsantrag, insbesondere über die Art der zu pfändenden Forderung, daß der Empfänger des Zahlungsverbots für diese Forderung nicht anweisende Stelle im Sinn des Abs. 1 ist, so hat er das Zahlungsverbot und den Auftrag zur Drittschuldnererklärung der anweisenden Stelle auf Gefahr des betreibenden Gläubigers weiterzuleiten, wenn er die anweisende Stelle kennt und beide Stellen zur selben juristischen Person des öffentlichen Rechts gehören.
+
+## § 296
+<!-- {"label":"§ 296","id":"NOR12021243","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Pfändung von Forderungen aus Papieren**
+**§. 296.**
+(1) Die Pfändung von Forderungen aus indossablen Papieren sowie solchen, deren Geltendmachung sonst an den Besitz des über die Forderung errichteten Papiers gebunden ist, wird dadurch bewirkt, daß das Vollstreckungsorgan diese Papiere zufolge Auftrags des Exekutionsgerichts unter Aufnahme eines Pfändungsprotokolls (§§ 253, 254 Abs. 1) an sich nimmt und bei Gericht erlegt.
+(2) Für eine später zu Gunsten eines anderen Gläubigers bewilligte Pfändung derselben Forderung gilt die Bestimmung des §. 257.
+
+## § 297
+<!-- {"label":"§ 297","id":"NOR12021244","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Sonderbestimmungen für bei Gericht erliegende Papiere**
+**§. 297.**
+(1) Präsentationen, Protesterhebungen, Notificationen und sonstige Handlungen zur Erhaltung oder Ausübung der Rechte aus den im §. 296 bezeichneten Papieren sind, insolange das Papier bei Gericht erliegt, zufolge Ermächtigung des Executionsgerichtes durch das Vollstreckungsorgan an Stelle des Verpflichteten vorzunehmen. Die Ermächtigung, solche Handlungen mit Rechtswirksamkeit vorzunehmen, kann dem Vollstreckungsorgan von amtswegen oder auf Antrag des Verpflichteten oder des betreibenden Gläubigers ertheilt werden.
+(2) Insbesondere kann das Vollstreckungsorgan vom Executionsgerichte, falls Gefahr im Verzuge ist, ermächtigt werden, die fällige Forderung aus einem derartigen bei Gericht erliegenden Papier einzuziehen. Die eingehenden Beträge sind gerichtlich zu hinterlegen; das für den betreibenden Gläubiger an der Forderung begründete Pfandrecht erstreckt sich auf diese Forderungseingänge.
+(3) Wenn die Einklagung der Forderung zur Unterbrechung der Verjährung oder zur Vermeidung sonstiger Nachtheile nöthig erscheint, hat das Executionsgericht von amtswegen oder auf Antrag zu diesem Zwecke einen Curator zu bestellen.
+
+## § 298
+<!-- {"label":"§ 298","id":"NOR12021245","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Verwahrung eines Handpfands**
+**§. 298.**
+Ein für die gepfändete Forderung bestelltes Handpfand ist auf Antrag des betreibenden Gläubigers in Verwahrung zu nehmen (§. 259). Der Antrag auf Einleitung der Verwahrung kann mit dem Antrage auf Bewilligung der Forderungspfändung verbunden oder abgesondert nach Bewilligung der Pfändung beim Executionsgerichte gestellt werden.
+
+## § 299
+<!-- {"label":"§ 299","id":"NOR12021246","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Umfang des Pfandrechts
+§. 299.
+(1) Das Pfandrecht, welches durch die Pfändung einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erworben wird, erstreckt sich auch auf die nach der Pfändung fällig werdenden Bezüge, das an einer verzinslichen Forderung erwirkte Pfandrecht auf die nach der Pfändung fällig werdenden Zinsen. Wird ein Arbeitsverhältnis nicht mehr als sechs Monate oder werden die Bezüge nach § 290a Abs. 1 Z 7 und 8 und die nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüsse nicht mehr als zwei Monate unterbrochen, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die gegen denselben Drittschuldner nach der Unterbrechung entstehenden und fällig werdenden Forderungen.
+(2) Durch Pfändung eines Diensteinkommens wird insbesondere auch dasjenige Einkommen getroffen, welches der Verpflichtete infolge einer Erhöhung seiner Bezüge, infolge Übertragung eines neuen Amtes, Versetzung in ein anderes Amt oder infolge Versetzung in den Ruhestand erhält. Diese Bestimmung findet jedoch auf den Fall der Änderung des Dienstherrn keine Anwendung. Sinkt das Diensteinkommen unter den unpfändbaren Betrag, erreicht es aber innerhalb von drei Jahren wieder diesen Betrag, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die erhöhten Bezüge. Diese Bestimmungen gelten hinsichtlich der Erhöhung der Bezüge und des Satzes 3 auch für andere Forderungen, die in fortlaufenden Bezügen bestehen.
+(3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbots, aber innerhalb von drei Jahren danach den unpfändbaren Betrag übersteigt.
+
+## § 299a
+<!-- {"label":"§ 299a","id":"NOR12021247","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Anspruch auf einen Entgeltteil gegen einen Dritten**
+§ 299a. (1) Hat auf Grund gesetzlicher Bestimmungen oder vertraglicher Vereinbarung der Arbeitnehmer Anspruch auf einen Teil des Entgelts nicht gegen den Arbeitgeber, sondern gegen einen Dritten, dann erstrecken sich die Wirkungen des dem Arbeitgeber zugestellten Zahlungsverbots auch auf den Anspruch gegen den Dritten. Der Arbeitgeber hat den Dritten vom Zahlungsverbot zu verständigen. Ab diesem Zeitpunkt hat der Dritte das Zahlungsverbot zu beachten. Er hat den Teil des Entgelts, der dem Arbeitnehmer gegen ihn zusteht, dem Arbeitgeber zu zahlen. Diese Zahlung wirkt schuldbefreiend. Der Arbeitgeber hat beide Teile des Entgelts zusammenzurechnen und die Zahlungen vorzunehmen.
+(2) Während der Dauer eines Arbeitsverhältnisses darf der dem Arbeitnehmer gegen den Dritten zustehende Anspruch auf einen Teil des Entgelts nur durch Abs. 1 Satz 1 in Exekution gezogen werden.
+(3) Bei einer vertraglich vereinbarten oder im Gesetz vorgesehenen Direktzahlung des Dritten an den Arbeitnehmer kann der Dritte anstelle der Zahlung des Entgeltteils an den Arbeitgeber diesem lediglich dessen Höhe mitteilen und die Zahlungen nach den Angaben und Berechnungen des Arbeitgebers schuldbefreiend selbst vornehmen.
+(4) Abs. 1 bis 3 gelten nicht für die Abfindung und die Abfertigung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
+
+## § 300
+<!-- {"label":"§ 300","id":"NOR12021248","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Rang der Pfandrechte**
+**§. 300.**
+(1) Wird von mehreren Gläubigern zu verschiedenen Zeiten die Pfändung derselben Forderung erwirkt, so ist für die Beurtheilung der Priorität der hiedurch erworbenen Rechte bei Forderungen aus den im §. 296 bezeichneten Papieren der Zeitpunkt maßgebend, in dem das Papier vom Vollstreckungsorgane in Verwahrung genommen oder die spätere Pfändung auf dem bereits vorhandenen Pfändungsprotokolle angemerkt wurde.
+(2) In allen übrigen Fällen richtet sich die Rangordnung der Pfandrechte nach dem Zeitpunkte, in welchem die zu Gunsten der einzelnen Gläubiger erlassenen Zahlungsverbote an den Drittschuldner oder bei Forderungen gegen eine juristische Person des öffentlichen Rechts an die Stelle gelangt sind, welche zur Anweisung der betreffenden Zahlung berufen ist.
+(3) Erfolgt die Besitznahme der im Absatze 1 bezeichneten Papiere gleichzeitig zu Gunsten mehrerer Gläubiger oder kommen mehrere Zahlungsverbote dem Drittschuldner oder bei Forderungen gegen eine juristische Person des öffentlichen Rechts der anweisenden Stelle am nämlichen Tage zu, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Bei Unzulänglichkeit des gepfändeten Anspruches sind sodann die zu vollstreckenden Forderungen sammt Nebengebüren nach Verhältnis ihrer Gesammtbeträge zu berichtigen.
+
+## § 300a
+<!-- {"label":"§ 300a","id":"NOR12021249","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Pfändung einer übertragenen oder verpfändeten Forderung**
+§ 300a. (1) Das gerichtliche Pfandrecht erfaßt eine Forderung soweit nicht, als diese vor seiner Begründung übertragen wurde.
+(2) Wurde die Forderung vor der Begründung eines gerichtlichen Pfandrechts verpfändet, so steht dies der Begründung eines gerichtlichen Pfandrechts nicht entgegen. § 300 Abs. 2 und 3 über die Rangordnung der Pfandrechte ist sinngemäß anzuwenden. Bei einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erfaßt das vertragliche Pfandrecht nur die Bezüge, die fällig werden, sobald der Anspruch gerichtlich geltend gemacht oder ein Anspruch auf Verwertung besteht und die gerichtliche Geltendmachung bzw. der Verwertungsanspruch dem Drittschuldner angezeigt wurde. Der Drittschuldner hat Zahlungen auf Grund des vertraglichen Pfandrechts erst vorzunehmen, sobald dessen Gläubiger einen Anspruch auf Verwertung hat und dies dem Drittschuldner angezeigt wurde. Davor ist der Drittschuldner auf Verlangen eines Gläubigers verpflichtet, die vom vertraglichen Pfandrecht erfaßten Bezüge nach Maßgabe ihrer Fälligkeit beim Exekutionsgericht zu hinterlegen.
+(3) Daß ein gerichtliches Pfandrecht nach § 291c Abs. 2 erlischt, ist nach Abs. 1 bis 2 unbeachtlich, sobald es wieder auflebt.
+
+## § 301
+<!-- {"label":"§ 301","id":"NOR12021250","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Drittschuldnererklärung
+§. 301.
+(1) Sofern der betreibende Gläubiger nichts anderes beantragt, hat das Gericht dem Drittschuldner gleichzeitig mit dem Zahlungsverbot aufzutragen, sich binnen vier Wochen darüber zu erklären:
+- 1. ob und inwieweit er die gepfändete Forderung als begründet anerkenne und Zahlung zu leisten bereit sei;
+- 2. ob und von welchen Gegenleistungen seine Zahlungspflicht abhängig sei;
+- 3. ob und welche Ansprüche andere Personen auf die gepfändete Forderung erheben, insbesondere solche nach § 300 a;
+- 4. ob und wegen welcher Ansprüche zu Gunsten anderer Gläubiger an der Forderung ein Pfandrecht bestehe, auch wenn das Verfahren nach § 291 c Abs. 2 eingestellt wurde;
+- 5. ob und von welchem Gläubiger, sowie bei welchem Gerichte die gepfändete Forderung eingeklagt sei;
+- 6. bei beschränkt pfändbaren Geldforderungen:
+entsprechend den Angaben des Verpflichteten, ob und in welcher Höhe diesen Unterhaltspflichten treffen sowie ob und in welcher Höhe die Unterhaltsberechtigten ein eigenes Einkommen beziehen;
+- 7. bei Arbeitsentgelt: ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat, wenn ja, welcher Teil und von wem.
+(2) Der Drittschuldner hat seine Erklärung dem Exekutionsgericht, eine Abschrift davon dem betreibenden Gläubiger zu übersenden. Er ist auch berechtigt, seine Erklärung vor dem Exekutionsgericht oder dem Bezirksgericht seines Aufenthalts zu Protokoll zu geben. Dieses Protokoll ist von Amts wegen dem Exekutionsgericht, eine Ausfertigung davon dem betreibenden Gläubiger zu übersenden.
+(3) Hat der Drittschuldner seine Pflichten nach Abs. 1 schuldhaft nicht, vorsätzlich oder grob fahrlässig unrichtig oder unvollständig erfüllt, so ist dem Drittschuldner trotz Obsiegens im Drittschuldnerprozeß (§ 308) der Ersatz der Kosten des Verfahrens aufzuerlegen. § 43 Abs. 2 ZPO gilt sinngemäß. Überdies haftet der Drittschuldner dem betreibenden Gläubiger für den Schaden, der dadurch entsteht, daß er seine Pflichten schuldhaft überhaupt nicht, vorsätzlich oder grob fahrlässig unrichtig oder unvollständig erfüllt hat. Diese Folgen sind dem Drittschuldner bei Zustellung des Auftrags bekanntzugeben.
+
+## § 302
+<!-- {"label":"§ 302","id":"NOR12021251","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Kosten des Drittschuldners für seine Erklärung
+§ 302. (1) Für die mit der Abgabe der Erklärung verbundenen Kosten stehen dem Drittschuldner als Ersatz, soweit nicht höhere Kosten nachgewiesen werden, 150 S zu.
+(2) Die Kosten sind vorläufig vom betreibenden Gläubiger zu tragen; ihm ist deren Ersatz an den Drittschuldner vom Gericht aufzuerlegen. Die zuerkannten Beträge sind von Amts wegen als Kosten des Exekutionsverfahrens zu bestimmen. Mehrere betreibende Gläubiger haben die Kosten zu gleichen Teilen zu tragen.
+(3) Der Drittschuldner ist im Fall des Abs. 1 berechtigt, den ihm als Kostenersatz zustehenden Betrag von 150 S von dem dem Verpflichteten zustehenden Betrag der überwiesenen Forderung einzubehalten, sofern dadurch der unpfändbare Betrag nicht geschmälert wird; sonst von dem dem betreibenden Gläubiger zustehenden Betrag. § 292h Abs. 3 ist anzuwenden.
+
+## § 303
+<!-- {"label":"§ 303","id":"NOR12021252","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Überweisung**
+§ 303. (1) Die gepfändete Geldforderung ist dem betreibenden Gläubiger nach Maßgabe des für ihn begründeten Pfandrechts bis zur Höhe der vollstreckbaren Forderung auf Antrag zur Einziehung oder an Zahlungsstatt zu überweisen.
+(2) Der Antrag auf Überweisung ist mit dem Antrag auf Bewilligung der Pfändung zu verbinden. Über diese Anträge hat das Gericht zugleich zu entscheiden.
+
+## § 304
+<!-- {"label":"§ 304","id":"NOR12021253","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Überweisung von Forderungen aus Papieren**
+**§. 304.**
+(1) Gründet sich die Forderung auf ein durch Indossament übertragbares Papier oder ist sonst deren Geltendmachung an den Besitz des über die Forderung errichteten Papieres gebunden, so ist die Überweisung nur im Gesammtbetrage der gepfändeten Forderung und, falls letzterer den Betrag der vollstreckbaren Forderung übersteigt, nur dann zulässig, wenn vom betreibenden Gläubiger für die Ausfolgung des Überschusses Sicherheit geleistet wird. Dasselbe gilt, wenn die gepfändete Forderung aus anderen Gründen in Ansehung der Übertragung oder Geltendmachung nicht theilbar ist.
+(2) Abs. 1 gilt nicht, falls eine Forderung aus einer Sparurkunde vom Vollstreckungsorgan eingezogen wird (§ 319a).
+
+## § 305
+<!-- {"label":"§ 305","id":"NOR12021254","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Durchführung der Überweisung**
+**§. 305.**
+(1) Die Überweisung geschieht durch Zustellung des dem Überweisungsantrage stattgebenden Beschlusses an den Drittschuldner, bei Forderungen aus indossablen Papieren aber, sowie bei Forderungen, deren Geltendmachung sonst an den Besitz des über die Forderung errichteten Papieres gebunden ist, durch Übergabe des mit der erforderlichen schriftlichen Übertragungserklärung versehenen Papieres an den betreibenden Gläubiger, dem die Forderung überwiesen wurde. Diese Übertragungserklärung ist vom Executionsgerichte oder in dessen Auftrag vom Vollstreckungsorgane abzugeben. Die Wirkungen der Übergabe des Papiers an den betreibenden Gläubiger hat auch die Übergabe einer Sparurkunde an das Vollstreckungsorgan mit einer gerichtlichen Einziehungsermächtigung.
+(2) §§ 295 und 300 Abs. 2 und 3 gelten für die dort genannten Forderungen gegen eine juristische Person des öffentlichen Rechts auch für den Überweisungsbeschluß.
+
+## § 306
+<!-- {"label":"§ 306","id":"NOR12021255","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Auskunftsrecht des betreibenden Gläubigers – Ausfolgung der Urkunden**
+**§. 306.**
+(1) Der Verpflichtete hat dem betreibenden Gläubiger, dem die Forderung überwiesen wurde, die zur Geltendmachung der überwiesenen Forderung nöthigen Auskünfte zu ertheilen und ihm die über die Forderung vorhandenen Urkunden herauszugeben. Wenn sich die Überweisung auf einen Theil der gepfändeten Forderung beschränkt, hat der Gläubiger auf Antrag für die Rückstellung der die ganze Forderung betreffenden Urkunden Sicherheit zu leisten.
+(2) Gegen den Verpflichteten kann die Ausfolgung der Urkunden auf Antrag des betreibenden Gläubigers im Wege der Execution (§§. 346, 347) erwirkt werden. Der Antrag ist beim Executionsgerichte zu stellen. Von dritten Besitzern der Urkunden kann der betreibende Gläubiger die Herausgabe im Klagswege begehren.
+(3) Die erfolgte Überweisung ist vom Gericht auf den dem Gläubiger ausgefolgten Urkunden ersichtlich zu machen.
+
+## § 307
+<!-- {"label":"§ 307","id":"NOR12021256","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Hinterlegung bei Gericht**
+**§. 307.**
+(1) Wird die Forderung, deren Pfändung und Überweisung, wenn auch vorbehaltlich früher erworbener Rechte Dritter, ausgesprochen wurde, nicht nur vom betreibenden Gläubiger, sondern auch von anderen Personen in Anspruch genommen, so ist bei Vorliegen einer unklaren Sach- und Rechtslage der Drittschuldner befugt und auf Antrag eines Gläubigers verpflichtet, den Betrag der Forderung samt Nebengebühren nach Maßgabe ihrer Fälligkeit zugunsten aller dieser Personen beim Exekutionsgericht zu hinterlegen. Über einen solchen Antrag ist nach Einvernehmung des Drittschuldners (§ 55 Abs. 1) durch Beschluß zu entscheiden.
+(2) Die gerichtlich erlegten Beträge sind zu verteilen. Hiefür gelten §§ 285 bis 287 mit der Maßgabe, daß unter Gläubiger nicht nur betreibende Gläubiger, sondern auch solche zu verstehen sind, die in § 300a genannte Rechte an der Forderung haben.
+(3) Falls wegen Bezahlung der Forderung gegen den Drittschuldner Klagen anhängig gemacht wurden, kann dieser nach Bewirkung des Erlages beim Processgerichte beantragen, aus dem Rechtsstreite entlassen zu werden.
+(4) Die Befugnis des Drittschuldners nach Abs. 1 besteht soweit nicht, als ihm ein Antragsrecht nach § 292k zusteht.
+
 ## § 308
 <!-- {"label":"§ 308","id":"NOR12021257","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -2251,6 +2862,51 @@ Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren 
 (2) Einwendungen, welche aus den zwischen dem betreibenden Gläubiger und dem Drittschuldner bestehenden rechtlichen Beziehungen entspringen, können der vom Gläubiger infolge der Überweisung angestrengten Klage nicht entgegengestellt werden.
 (3) Eine vom Verpflichteten vorgenommene Abtretung der überwiesenen Forderung ist auf die durch die Überweisung begründeten Befugnisse des Gläubigers und insbesondere auf dessen Recht, die Leistung des Forderungsgegenstandes zu begehren, ohne Einfluss.
 
+## § 309
+<!-- {"label":"§ 309","id":"NOR12021258","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Von Gegenleistung abhängige Forderung**
+**§. 309.**
+(1) Wenn die Verpflichtung des Drittschuldners zur Leistung von der als Gegenleistung zu bewirkenden Übergabe von Sachen abhängig ist und sich diese im Vermögen des Verpflichteten vorfinden, so hat sie letzterer auf Antrag des betreibenden Gläubigers, dem die Forderung zur Einziehung überwiesen wurde, zum Zwecke ihrer Übergabe an den Drittschuldner herauszugeben.
+(2) Der betreibende Gläubiger kann diese Herausgabe im Wege der Execution (§§. 346 bis 348) bewirken, wenn die Verpflichtung zur Gegenleistung durch ein wider den Drittschuldner erlangtes oder wider den Verpflichteten ergangenes Urtheil festgestellt ist oder durch beweiskräftige Urkunden dem Richter dargethan werden kann.
+(3) Der Antrag auf Bewilligung einer derartigen Executionsführung ist bei dem Gerichte zu stellen, das über den Überweisungsantrag in erster Instanz entschieden hat. Vor Entscheidung über den Antrag ist der Verpflichtete einzuvernehmen.
+
+## § 310
+<!-- {"label":"§ 310","id":"NOR12021259","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Streitverkündung**
+**§. 310.**
+(1) Der betreibende Gläubiger, der die überwiesene Forderung einklagt, hat dem Verpflichteten, wenn dessen Wohnort bekannt und im Inlande befindlich ist, gerichtlich den Streit zu verkünden.
+(2) Jeder Gläubiger, für welchen die eingeklagte Forderung gleichfalls gepfändet ist, kann dem Rechtsstreite auf seine Kosten als Nebenintervenient beitreten. Die Entscheidung, welche in diesem Rechtsstreite über die in der Klage geltend gemachte Forderung gefällt wird, ist für und gegen sämmtliche Gläubiger wirksam, zu deren Gunsten die Pfändung der Forderung erfolgt.
+(3) Die Verzögerung der Beitreibung einer zur Einziehung überwiesenen Forderung, sowie die Unterlassung der Streitverkündung macht den betreibenden Gläubiger, dem die Forderung überwiesen wurde, für allen dem Verpflichteten, sowie den übrigen auf dieselbe Forderung Execution führenden Gläubigern dadurch verursachten Schaden haftbar.
+(4) Im Falle der Verzögerung der Beitreibung kann überdies jeder andere auf dieselbe Forderung Execution führende Gläubiger den Antrag stellen, dass die Überweisung der Forderung an den säumigen Gläubiger aufgehoben und behufs Einziehung der gepfändeten Forderung vom Executionsgerichte ein Curator bestellt werde. Vor der Entscheidung über einen solchen Antrag ist der betreibende Gläubiger einzuvernehmen, dem die Forderung überwiesen wurde.
+
+## § 311
+<!-- {"label":"§ 311","id":"NOR12021260","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Verzicht auf die Rechte aus der Überweisung**
+**§. 311.**
+(1) Der Gläubiger kann auf die durch Überweisung zur Einziehung erworbenen Rechte, unbeschadet seines vollstreckbaren Anspruches und des zu Gunsten desselben an der Forderung des Verpflichteten erworbenen Pfandrechtes, verzichten.
+(2) Die Verzichtleistung erfolgt durch eine bezügliche Mittheilung an das Executionsgericht, welches hievon den Verpflichteten, den Drittschuldner und die übrigen Pfandgläubiger zu verständigen hat. Der Verzicht ist auf den vom Gläubiger zurückzustellenden Urkunden anzumerken.
+(3) Die gesammten durch die Überweisung und insbesondere die durch die Einklagung der überwiesenen Forderung entstandenen Kosten sind vom verzichtleistenden Gläubiger zu tragen.
+
+## § 312
+<!-- {"label":"§ 312","id":"NOR12021261","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Zahlung des Drittschuldners**
+**§. 312.**
+(1) Durch die Zahlung des Drittschuldners wird die Forderung des betreibenden Gläubigers bis zur Höhe des ihm nach Maßgabe seines Pfandrechtes gebürenden Betrages getilgt.
+(2) Das Mehrempfangene hat der betreibende Gläubiger gegen Rückstellung der von ihm geleisteten Sicherheit entweder unmittelbar den bezugsberechtigten Pfandgläubigern auszufolgen oder zu Gericht zu erlegen oder dem Verpflichteten zu übergeben, soweit diesem wegen theilweiser Befreiung der Forderung von der Execution ein Theil der Zahlung gebürt oder der eingegangene Betrag von niemand anderem in Anspruch genommen wird.
+(3) Die Verwendung des dem betreibenden Gläubiger nicht gebürenden Einganges ist auf Antrag schon bei Bewilligung der Überweisung vom Executionsgerichte zu bestimmen. Wird der Antrag abgesondert gestellt, so sind vor der Entscheidung alle Betheiligten einzuvernehmen.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR12021262","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Befreiung des Drittschuldners von der Verbindlichkeit**
+**§. 313.**
+(1) Der Drittschuldner wird nach Verhältnis der von ihm an den betreibenden Gläubiger, welchem die Forderung zur Einziehung überwiesen wurde, geleisteten Zahlung von seiner Verbindlichkeit befreit.
+(2) Die vom betreibenden Gläubiger dem Drittschuldner ertheilten Zahlungsbestätigungen haben dieselbe Wirkung, als wenn sie vom Verpflichteten selbst ausgegangen wären.
+
 ## § 314
 <!-- {"label":"§ 314","id":"NOR12021263","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -2258,6 +2914,14 @@ Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren 
 **§. 314.**
 (1) Wenn die Überweisung zur Einziehung nicht stattfinden kann, weil keiner der betreibenden Gläubiger die nach §. 304 geforderte Sicherheit leistet, oder wenn die Überweisung wegen Verweigerung der im §. 306 bestimmten Sicherheit wieder aufgehoben werden muss, ist vom Executionsgerichte auf Antrag zur Einziehung der gepfändeten Forderung ein Curator zu bestellen.
 (2) Von amtswegen oder auf Antrag kann ferner zur Einziehung der Forderung ein Curator bestellt werden, wenn dieselbe Forderung nach Theilbeträgen verschiedenen Gläubigern zur Einziehung überwiesen wird und sich diese über die Bestellung eines gemeinsamen Bevollmächtigten nicht einigen.
+
+## § 315
+<!-- {"label":"§ 315","id":"NOR12021264","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Rechte des Kurators**
+**§. 315.**
+(1) Dem nach den Bestimmungen dieses Gesetzes (§§. 297, 310 und 314) zur Einziehung einer gepfändeten Forderung gerichtlich bestellten Curator kommen alle Rechte zu, die durch das Gesetz dem betreibenden Gläubiger eingeräumt sind, dem eine Forderung zur Einziehung überwiesen wurde. Das Executionsgericht hat die Thätigkeit des Curators zu überwachen und von amtswegen oder infolge von Erinnerungen, die von den Gläubigern oder vom Verpflichteten gegen das Verhalten des Curators vorgebracht werden, auf Abstellung wahrgenommener Verzögerungen oder anderer Mängel sowie auf thunlichst rasche Ausführung des ertheilten Auftrages zu dringen.
+(2) Die vom Drittschuldner bezahlten Beträge sind gerichtlich zu erlegen; in Bezug auf die Verwendung derselben gelten die Bestimmungen der §§. 285 bis 287 mit der Maßgabe, dass die dem Curator im Processe gegen den Drittschuldner zugesprochenen Kosten zur Vertheilungsmasse zu ziehen und die durch die Bestellung und Thätigkeit des Curators erwachsenden Kosten gleich den Kosten des Versteigerungsverfahrens vor allen anderen Forderungen zu berichtigen sind.
 
 ## § 316
 <!-- {"label":"§ 316","id":"NOR12021265","since":"1898-01-01"} -->
@@ -2277,6 +2941,36 @@ Durch die Überweisung der gepfändeten Forderung an Zahlungsstatt geht die Ford
 - 3. wenn nach erfolgter Überweisung zur Einziehung der Versuch der Einziehung der Forderung aus anderen Gründen als wegen Zahlungsunfähigkeit des Drittschuldners, wegen rechtskräftiger gerichtlicher Aberkennung der Forderung oder wegen Verzichtleistung des zur Einziehung ermächtigten Gläubigers (§. 311) nicht zum Ziele geführt hat, oder wenn sich einer der in Z 1 und 2 angeführten Umstände erst nach erfolgter Überweisung ergibt.
 (2) Vor Beschlussfassung über den Antrag sind die übrigen Gläubiger, welche an der Forderung ein Pfandrecht erworben haben, und, wenn es ohne erhebliche Verzögerung geschehen kann, der Verpflichtete einzuvernehmen. Wird dem Antrage Folge gegeben, so ist ein früher ergangener Überweisungsbeschluss unter Verständigung des Drittschuldners und sämmtlicher übrigen Betheiligten aufzuheben.
 
+## § 318
+<!-- {"label":"§ 318","id":"NOR12021267","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Verkauf einer Forderung
+§. 318.
+(1) Der Verkauf einer gepfändeten Forderung ist unter sinngemäßer Anwendung der Bestimmungen über den Verkauf gepfändeter beweglicher Sachen (§§. 264 bis 276, 278, 281, 282 und 289) zu vollziehen. Dabei hat der Nennwert der Forderung den Ausrufspreis zu bilden. Die über die verkaufte Forderung vorhandenen Urkunden sind dem Käufer bei Erlag des Kaufpreises von dem Vollstreckungsorgane zu übergeben. Betreffs der erforderlichen schriftlichen Übertragungserklärungen haben die Bestimmungen des §. 305 Absatz 1, sinngemäße Anwendung zu finden.
+(2) Für die Verwendung des Verkaufserlöses gelten die Vorschriften der §§. 283 bis 287.
+
+## § 319
+<!-- {"label":"§ 319","id":"NOR12021268","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Verkauf durch Versteigerung oder aus freier Hand – Zwangsverwaltung**
+**§. 319.**
+(1) Die Bewilligung zum Verkaufe der Forderung mittels öffentlicher Versteigerung darf nicht ertheilt werden:
+- 1. wenn für die Forderung ein genügende Deckung bietendes Handpfand bestellt ist;
+- 2. wenn die Forderung dem Verpflichteten gegen den betreibenden Gläubiger selbst zusteht und mit dem zu vollstreckenden Anspruche compensirt werden kann;
+- 3. wenn die Forderung den Bezug jährlicher Renten, Unterhaltsgelder oder anderer wiederkehrender Zahlungen zum Gegenstande hat;
+- 4. wenn sich die Forderung auf eine Sparurkunde gründet;
+- 5. wenn die auf eines der im §. 296 bezeichneten Papiere sich gründende Forderung einen Börsenpreis hat;
+- 6. wenn der Betrag der Forderung nicht mit Bestimmtheit angegeben oder der Bestand der Forderung nicht glaubhaft gemacht werden kann.
+(2) Die Bewilligung zum Verkaufe der Forderung aus freier Hand kann nur ertheilt werden, wenn dem Gerichte vom betreibenden Gläubiger oder vom Verpflichteten ein Käufer namhaft gemacht wird, der sich bereit erklärt, die Forderung zu angemessenen Bedingungen zu übernehmen.
+(3) Sofern die Zwangsverwaltung von Forderungen bewilligt wird, ist dieselbe nach den Vorschriften der §§. 334 bis 339 durchzuführen.
+
+## § 319a
+<!-- {"label":"§ 319a","id":"NOR12021269","since":"1992-03-01"} -->
+
+**Verwertung der Forderung aus einer Sparurkunde**
+§ 319a. (1) Die Forderung aus einer Sparurkunde ist vom Vollstreckungsorgan einzuziehen. Dazu ist das Vollstreckungsorgan mit Beschluß des Exekutionsgerichts zu ermächtigen.
+(2) Dem Vollstreckungsorgan kommen die Befugnisse eines Kurators nach § 315 zu. Das Vollstreckungsorgan ist jedoch nicht berechtigt, die Forderung aus einer Sparurkunde gerichtlich geltend zu machen. Dieses Recht kommt nur dem betreibenden Gläubiger zu, dem die Forderung aus einer Sparurkunde nach § 305 Abs. 1 überwiesen wurde. § 304 Abs. 1 ist anzuwenden.
+
 ## § 320
 <!-- {"label":"§ 320","id":"NOR12021270","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
 
@@ -2286,6 +2980,48 @@ Durch die Überweisung der gepfändeten Forderung an Zahlungsstatt geht die Ford
 (2) Der Antrag auf Bewilligung der Pfändung einer bücherlich sichergestellten Forderung schließt den Antrag auf Bewilligung der bücherlichen Pfandrechtseinverleibung in sich; das die Pfändung bewilligende Gericht hat das zum Vollzuge dieser Einverleibung Erforderliche gleichzeitig mit der Pfändungsbewilligung zu verfügen. Bei Einverleibung dieses Pfandrechtes ist anzugeben, dass dasselbe zum Zwecke der Execution einer vollstreckbaren Geldforderung vom Gerichte bewilligt wird.
 (3) Wenn von mehreren Gläubigern die Pfändung derselben bücherlich sichergestellten Forderung erwirkt wird, so kommen in Betreff der Rangordnung der Pfandrechte die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955 in Anwendung.
 (4) Zugleich mit der Bewilligung der Einverleibung des Pfandrechtes oder der Anmerkung der Vollstreckbarkeit hat das Gericht an den Verpflichteten, sowie an den Drittschuldner die im §. 294 angeführten Verbote zu erlassen.
+
+## § 321
+<!-- {"label":"§ 321","id":"NOR12021271","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Verwertung einer bücherlich sichergestellten Forderung**
+**§. 321.**
+Bücherlich sichergestellte Forderungen dürfen nicht durch Verkauf mittels öffentlicher Versteigerung verwertet werden.
+
+## § 322
+<!-- {"label":"§ 322","id":"NOR12021272","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Überweisung einer bücherlich sichergestellten Forderung zur Einziehung – Anmerkung**
+**§. 322.**
+(1) Die Überweisung einer bücherlich sichergestellten Forderung zur Einziehung ist von amtswegen im öffentlichen Buche anzumerken.
+(2) Außer den im §. 308 angeführten Berechtigungen steht dem betreibenden Gläubiger in diesem Falle die Befugnis zu, die bücherliche Anmerkung der Aufkündigung und der Hypothekarklage zu erwirken und alle Erklärungen namens des Verpflichteten abzugeben, welche zur bücherlichen Löschung des für die überwiesene Forderung einverleibten Pfandrechtes erforderlich sind. Diese Löschungserklärungen bedürfen zu ihrer Wirksamkeit der Genehmigung des Executionsgerichtes.
+
+## § 323
+<!-- {"label":"§ 323","id":"NOR12021273","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Löschung der Anmerkung der Überweisung**
+**§. 323.**
+Wenn der betreibende Gläubiger auf die durch die Überweisung zur Einziehung erworbenen Rechte verzichtet, so ist die Anmerkung der Überweisung von amtswegen zu löschen.
+
+## § 324
+<!-- {"label":"§ 324","id":"NOR12021274","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Überweisung an Zahlungsstatt**
+**§. 324.**
+(1) Wenn eine bücherlich sichergestellte Forderung an Zahlungsstatt überwiesen wird, sind auf Grund der rechtskräftigen gerichtlichen Überweisung und nach Maßgabe derselben die Rechte des Verpflichteten dem betreibenden Gläubiger von amtswegen bücherlich zu übertragen.
+(2) Zugleich mit dieser Übertragung ist die bücherliche Löschung des für den betreibenden Gläubiger nach §. 320 Absatz 1, eingetragenen Pfandrechtes zu verfügen. Die Rechtswirkung dieser Löschung erstreckt sich auf die in der Zwischenzeit auf das Pfandrecht des betreibenden Gläubigers einverleibten Afterpfandrechte; diese sind auf die vom betreibenden Gläubiger durch die Überweisung an Zahlungsstatt erworbene Hypothekarforderung zu übertragen.
+
+## § 325
+<!-- {"label":"§ 325","id":"NOR12021275","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Dritte Abtheilung.**
+**Execution auf Ansprüche auf Herausgabe und Leistung körperlicher Sachen.**
+**Pfändung.**
+**§. 325.**
+(1) Die Pfändung von Ansprüchen des Verpflichteten, welche die Herausgabe oder Leistung körperlicher Sachen zum Gegenstande haben, erfolgt nach den Vorschriften der §§. 294 bis 298.
+(2) Auf die weiteren Executionsschritte haben die Vorschriften der §§. 300 bis 319 unter Berücksichtigung der nachfolgenden Bestimmungen sinngemäße Anwendung zu finden.
+(3) Der mit einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden beschränkt pfändbaren Forderung im rechtlichen Zusammenhang stehende wiederkehrende Anspruch auf Herausgabe und Leistung körperlicher Sachen darf nur durch Zusammenrechnung mit der Forderung selbst in Exekution gezogen werden.
+(4) Unpfändbar sind die nach den Sozialversicherungsgesetzen gewährten Sachleistungen.
 
 ## § 326
 <!-- {"label":"§ 326","id":"NOR12021276","since":"1898-01-01"} -->
@@ -2581,6 +3317,11 @@ Die Haft darf nur verhängt werden, wenn der maßgebliche Sachverhalt bewiesen i
 **§. 365.**
 Die Haft kann nicht vollzogen werden, so lange durch sie die Gesundheit des Verpflichteten einer nahen und erheblichen Gefahr ausgesetzt würde. Sie ist von amtswegen aufzuheben, wenn sich nach ihrem Beginne solche Gefahren einstellen.
 
+## § 366
+<!-- {"label":"§ 366","id":"NOR12021317","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§ 366. Der Vollzug der Haft ist nicht vom Erlag eines Kostenvorschusses abhängig zu machen.
+
 ## § 367
 <!-- {"label":"§ 367","id":"NOR12021318","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -2630,6 +3371,11 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 <!-- {"label":"§ 371a","id":"NOR12021323","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
 
 § 371a. Auf Grund von Endurteilen erster oder zweiter Instanz, wider die Berufung oder Revision erhoben wurde, sind Exekutionshandlungen zur Sicherung von Geldforderungen ohne die im § 370 geforderte Bescheinigung auch dann zulässig, wenn der betreibende Gläubiger eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten durch die Exekutionshandlungen drohenden Schaden (§ 376 Absatz 2) leistet. Vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit darf mit dem Vollzuge der Exekutionshandlungen nicht begonnen werden.
+
+## § 372
+<!-- {"label":"§ 372","id":"NOR12021324","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§ 372. Zur Sicherung noch nicht fälliger Unterhaltsansprüche und noch nicht fälliger Geldrenten wegen Tötung, Verletzung des Körpers oder der Gesundheit kann, soweit § 291c Abs. 1 nicht anzuwenden ist, zugleich mit der Exekution zur Hereinbringung fälliger Beträge Exekution zur Sicherung der innerhalb eines Jahres fällig werdenden Beträge begehrt werden.
 
 ## § 373
 <!-- {"label":"§ 373","id":"NOR12021325","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -2695,6 +3441,12 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 - 2. das gerichtliche Verbot der Veräußerung oder Verpfändung beweglicher körperlicher Sachen mit der Wirkung, dass eine verbotswidrige Veräußerung oder Verpfändung ungiltig ist, dafern nicht der Erwerber infolge sinngemäßer Anwendung der §§. 367 und 456 a. b. G. B. oder durch die Vorschriften der Artikel 306 und 307 des Handelsgesetzbuches geschützt ist;
 - 3. das gerichtliche Drittverbot, wenn der Gegner der gefährdeten Partei an eine dritte Person eine Geldforderung oder einen Anspruch auf Leistung oder Herausgabe von anderen Sachen zu stellen hat. Dieses Verbot wird dadurch vollzogen, dass dem Gegner der gefährdeten Partei jede Verfügung über den Anspruch und insbesondere dessen Einziehung untersagt und an den Dritten der Befehl gerichtet wird, bis auf weitere gerichtliche Anordnung das dem Gegner der gefährdeten Partei Geschuldete nicht zu zahlen und die diesem gebürenden Sachen weder auszufolgen noch sonst in Ansehung ihrer etwas zu unternehmen, was die Executionsführung auf die Geldforderung oder auf die geschuldeten oder herauszugebenden Sachen vereiteln oder erheblich erschweren könnte.
 (4) Ein Verbot der Veräußerung, Belastung oder Verpfändung von Liegenschaften, Liegenschaftsantheilen und bücherlichen Rechten darf zur Sicherung von Geldforderungen nicht erlassen werden; ebensowenig darf zu diesem Zwecke die Verwaltung von Liegenschaften angeordnet werden.
+
+## § 380
+<!-- {"label":"§ 380","id":"NOR12021332","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**§. 380.**
+Soweit Ansprüche und Rechte der Exekution entzogen sind, können sie durch ein gerichtliches Verbot oder durch eine andere einstweilige, zur Sicherung einer Geldforderung angeordnete Verfügung nicht getroffen werden.
 
 ## § 381
 <!-- {"label":"§ 381","id":"NOR12021333","since":"1898-01-01"} -->
@@ -2779,6 +3531,14 @@ Zuständigkeit.
 § 388. (1) Ist nach § 387 für die Bewilligung der einstweiligen Verfügung und für das sich daran anschließende Verfahren ein Gerichtshof zuständig, so entscheidet, vorbehaltlich des Abs. 2, der Vorsitzende des Senats, dem die Angelegenheit zugewiesen ist, über die sich auf einstweilige Verfügungen beziehenden Anträge.
 (2) Bei den im § 387 Abs. 3 erwähnten einstweiligen Verfügungen entscheidet der Senat in der für die Hauptsache vorgesehenen Zusammensetzung. In dringenden Fällen kann jedoch auch in solchen Angelegenheiten der Vorsitzende des Senats allein entscheiden.
 (3) Der erste Satz des Abs. 2 gilt auch für das Rekursverfahren.
+
+## § 389
+<!-- {"label":"§ 389","id":"NOR12021342","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Antrag auf Erlassung einstweiliger Verfügungen.**
+**§. 389.**
+(1) Bei Stellung des Antrages auf Erlassung einstweiliger Verfügungen hat die gefährdete Partei die von ihr begehrte Verfügung, die Zeit, für welche diese in Antrag gebracht wird, sowie den von ihr behaupteten oder ihr bereits zuerkannten Anspruch genau zu bezeichnen und die den Antrag begründenden Thatsachen im einzelnen wahrheitsgemäß darzulegen. Falls nicht dem Antrage die nöthigen Bescheinigungen in urkundlicher Form beiliegen, sind diese Thatsachen und, sofern nicht schon ein den Anspruch zuerkennendes Urtheil vorliegt, auch der von der gefährdeten Partei behauptete Anspruch auf Verlangen des Gerichtes glaubhaft zu machen.
+(2) Bei Forderungen ist insbesondere der geschuldete Geldbetrag oder der Geldwert des sonst zu leistenden Gegenstandes und, falls die antragstellende Partei statt der beantragten einstweiligen Verfügung mit der Sicherstellung durch gerichtliche Hinterlegung einer bestimmten Geldsumme sich begnügen zu wollen erklärt, diese Geldsumme anzugeben.
 
 ## § 390
 <!-- {"label":"§ 390","id":"NOR12021343","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
@@ -2906,3 +3666,29 @@ Soweit noch bestehende Vorschriften gewisse Forderungen der Exekution wegen Geld
 § 2. (Anm.: Abs. 1 bis 4 ÜR zu Rechtsvorschriften der Sammelnovelle BGBl. Nr. 135/1983)
 (5) Art. V Z 1 lit. c, 2 und 3 sind auf außergerichtliche Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (Anm.: Abs. 6 ÜR zu einer Rechtsvorschrift der Sammelnovelle BGBl. Nr. 135/1983)
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12160154","since":"1992-03-01"} -->
+
+Artikel XXXIV
+Schluß- und Übergangsbestimmungen
+(Anm.: Zu den §§ 8 Abs. 2 und 3, 10, 10a, 14 Abs. 2 und 3,
+36 Abs. 1 Z 2, 39 Abs. 2, 47 bis 49; 54 Abs. 1 Z 2 und Abs. 2,
+54a, 74 Abs. 1, 253a, 290 bis 296, 299 bis 307, 319 und 319a,
+325, 366, 372, 380 und 389 der EO, RGBl. Nr. 79/1896.)
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden.
+(4) Die durch Art. I Z 3 (§ 10a EO), Z 8 lit. a (§ 54 Abs. 1 EO), Z 46 lit. b (§ 372 Abs. 2 EO) und Z 48 (§ 389 EO) aufgehobenen oder geänderten Bestimmungen sind auf Exekutionsverfahren weiterhin anzuwenden, wenn der Antrag auf Bewilligung der Exekution vor dem 1. Jänner 1996 gestellt worden ist. Später bedarf es einer ergänzenden Entscheidung, die den hereinzubringenden Betrag zahlenmäßig festlegt (§ 7 EO); ein Verfahren zur Erwirkung einer solchen Entscheidung darf bereits ab dem Inkrafttreten dieses Bundesgesetzes eingeleitet werden; ist ein solches Verfahren am 1. Jänner 1996 anhängig, so kann der Exekutionsantrag auf Grund des Exekutionstitels nach § 10a EO noch bis zum Eintritt der Rechtskraft der ergänzenden Entscheidung gestellt werden.
+(5) § 301 Abs. 3 EO in der Fassung des Art. I Z 24 ist anzuwenden, wenn die mündliche Streitverhandlung erster Instanz nach dem 29. Februar 1992 geschlossen worden ist.
+(6) Anträge nach § 291c Abs. 2 und 3 sowie zusammen mit einem Antrag nach Abs. 2 auch Anträge nach §§ 292, 292a, 292b und 292k EO in der Fassung des Art. I Z 12 können nach dem Inkrafttreten dieses Bundesgesetzes gestellt werden.
+(7) Art. I Z 25 (§ 302 EO) ist auf Drittschuldnererklärungen anzuwenden, die nach dem 29. Februar 1992 abgegeben worden sind.
+(8) § 292h EO in der Fassung des Art. I Z 12 ist auf Zahlungen überwiesener Forderungen anzuwenden, die nach dem 29. Februar 1992 fällig geworden sind.
+(9) Art. I Z 7 (§§ 47 bis 49 EO) und Art. XXVIII sind auf anhängige Exekutionsverfahren anzuwenden, wenn das Datum des Beschlusses nach § 47 EO nach dem 29. Februar 1992 liegt.
+(10) Art. I Z 11 (§ 253a EO) ist auf Vollzüge anzuwenden, die nach dem 29. Februar 1992 stattfinden.
+(11) (Anm.: ÜR zu KO und AO.)
+(12) (Anm.: ÜR zur ZPO.)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(16) § 290 Abs. 1 Z 16 EO in der Fassung des Art. I Z 12 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.

@@ -375,6 +375,12 @@ language_status: "official"
 (2) Die Erhöhung der Witwen(Witwer)rente aus der Unfallversicherung wegen Krankheit oder anderer Gebrechen ist auch für die Zeit der Minderung der Erwerbsfähigkeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren. Das gleiche gilt in der Unfall- und in der Pensionsversicherung für die Erhöhung von Waisenrenten, für die Erhöhung von Renten infolge Zuerkennung von Kinderzuschüssen sowie für die Weitergewährung von Kinderzuschüssen oder Waisenrenten.
 (3) Die Herabsetzung einer Rente (Pension) wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Rentners (Pensionisten) oder seines Kindes (§ 252 Abs. 2 Z. 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
 
+## § 98a
+<!-- {"label":"§ 98a","id":"NOR12093562","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Pfändung von Leistungsansprüchen**
+§ 98a. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
+
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12093565","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -2795,6 +2801,20 @@ Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungs
 (18) Bei der Anwendung des Art. VIII Abs. 2 für das Geschäftsjahr 1978 hat die Restüberweisung gemäß Art. VIII Abs. 3 außer Betracht zu bleiben.
 (19) Die Pensionsversicherungsanstalt der Angestellten hat für die Geschäftsjahre 1978 bis 1980 die Bestimmungen des § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß an die Stelle eines Drittels ein Viertel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses tritt.
 (20) Bei den für die Jahre 1981 bis 1986 gemäß § 447g Abs. 7 des Allgemeinen Sozialversicherungsgesetzes zu erlassenden Verordnungen ist der Finanzausgleich gemäß Art. VIII außer Betracht zu lassen.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR40266698","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden.
+(Anm.: Abs. 4 bis 12 betreffen andere Rechtsvorschriften)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12094188","since":"1972-01-01","amended_by":"BGBl. Nr. 162/1972"} -->

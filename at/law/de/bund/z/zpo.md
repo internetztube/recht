@@ -213,6 +213,14 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (1) Die Parteien können, sofern in diesem Gesetze nicht etwas anderes bestimmt ist, Processhandlungen entweder in Person oder durch Bevollmächtigte vornehmen.
 (2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12020158","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§ 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 30 000 S übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
+(2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, auf die erste Tagsatzung und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
+(3) Der Abs. 1 findet ferner keine Anwendung auf eine Tagsatzung, in der ein Klagebegehren mit einem Streitwert bis 30 000 S auf einen solchen über 30 000 S erweitert wird, und schließlich auch nicht auf Vergleiche vor einem Bezirksgericht, selbst wenn deren Betrag oder Geldeswert 30 000 S übersteigt.
+(4) Die Vertretungsbefugnis der Finanzprocuratur bleibt auch in den Fällen, in welchen die Vertretung der Parteien durch Rechtsanwalt geboten ist, unberührt.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12020159","since":"1988-01-01","amended_by":"BGBl. Nr. 523/1987"} -->
 
@@ -372,6 +380,13 @@ Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung 
 **§. 48.**
 (1) Werden einer Partei dadurch, daß ihr Gegner schuldhaft tatsächliche Anführungen oder Beweisanbietungen verspätet vorbringt, oder lediglich durch Zwischenfälle, die infolge eines Verschuldens des Gegners oder eines ihm widerfahrenen Zufalles im Laufe des Verfahrens eintreten, Kosten verursacht, so kann ihr das Gericht auf Antrag oder von Amts wegen den Ersatz dieser Kosten unabhängig vom Ausgange des Rechtsstreites zusprechen. Ist im Zeitpunkt dieser Entscheidung nicht oder nur mit unverhältnismäßigen Schwierigkeiten festzustellen, welche Kosten durch die Verspätung beziehungsweise den Zwischenfall verursacht worden oder wie hoch sie sind, so ist der Ersatzbetrag in sinngemäßer Anwendung des § 273 zu bestimmen.
 (2) Die Partei, welcher der Ersatz solcher Kosten bereits während des Rechtsstreites zugesprochen wurde, ist zu deren Wiedererstattung auch dann nicht verpflichtet, wenn sie in der Hauptsache zum Ersatze der Gerichtskosten verurtheilt wird.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12020182","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§. 50.
+(1) Die Bestimmungen der §§. 40 bis 49 sind auch für das Rechtsmittelverfahren und für die Entscheidungen maßgebend, welche von den Gerichten zweiter und dritter Instanz über die Kosten des Rechtsmittelverfahrens, sowie im Falle der Änderung einer untergerichtlichen Entscheidung, über die Kosten des gesammten vorausgegangenen Verfahrens zu fällen sind. Der Umstand, dass eine Partei Sprüche der unteren Instanzen für sich hat, ist für die Frage des Kostenersatzes nicht maßgebend.
+(2) Fällt bei einem Rechtsmittel das Rechtsschutzinteresse nachträglich weg, so ist dies bei der Entscheidung über die Kosten des Rechtsmittelverfahrens nicht zu berücksichtigen; würde hiebei die Klärung von Tatsachen einen unverhältnismäßigen Verfahrensaufwand erfordern, so ist über den Kostenersatz nach freier Überzeugung zu entscheiden (§ 273).
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12020183","since":"1898-01-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -4394,6 +4409,19 @@ Aufhebung des Schiedsspruches
 (5) Betrifft die EO, RGBl. Nr. 79/1896.
 Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (6) Im übrigen ist dieses Bundesgesetz auf Verfahren anzuwenden, in denen die Klage beziehungsweise der Antrag auf Einleitung des Verfahrens nach dem 30. April 1983 bei Gerichte eingelangt ist.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12160150","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu den §§ 27 und 50, RGBl. Nr. 113/1895)**
+(Anm.: die Absätze 1-11 betreffen die EO, RGBl. Nr. 79/1896, die Ausgleichsordnung, BGBl. Nr. 331/1934, die Konkursordnung, RGBl. Nr. 337/1914 und das Rechtspflegergesetz, BGBl. Nr. 560/1985)
+(12) Art. XXXI Z 1 ist auf Verfahren anzuwenden, in denen die Klage nach dem 29. Februar 1992 bei Gericht angebracht wird. Art. XXXI Z 2 ist anzuwenden, wenn das Datum der Entscheidung über das Rechtsmittel nach dem 29. Februar 1992 liegt.
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 betrifft die EO, RGBl. Nr. 79/1896)
 
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160149","since":"1989-08-01"} -->
