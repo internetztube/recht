@@ -212,9 +212,9 @@ Verwendungsgruppe D = mittlerer Dienst
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12110488","since":"1995-05-01"} -->
 
-Bezüge
+**Bezüge**
 § 20. (1) Dem Bediensteten gebühren Monatsbezüge.
-(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Verwendungszulagen mit allfälligen Zuschlägen, Dienstzulagen, Leistungszulagen, Haushaltszulage, Ergänzungszulagen, Teuerungszulagen). (BGBl. Nr. 321/1973, Art. I Z 2)
+(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Verwendungszulagen mit allfälligen Zuschlägen, Dienstzulagen, Leistungszulagen, Kinderzulage, Ergänzungszulagen, Teuerungszulagen).
 (3) Nicht vollbeschäftigte Bedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsbezuges.
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
@@ -458,8 +458,8 @@ im § 120 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12110489","since":"1995-05-01"} -->
 
-Haushaltszulage
-§ 31. Dem Bediensteten gebührt eine Haushaltszulage, soweit er nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses Anspruch auf gleichartige Zulagen hat. Der Anspruch auf die Haushaltszulage sowie deren Ausmaß, Anfall und Einstellung richten sich, sofern sich aus § 33 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden gesetzlichen Bestimmungen.
+**Kinderzulage**
+§ 31. Dem Bediensteten gebührt eine Kinderzulage, soweit er nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses Anspruch auf gleichartige Zulagen hat. Der Anspruch auf die Kinderzulage sowie deren Ausmaß, Anfall und Einstellung richten sich, sofern sich aus § 33 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden gesetzlichen Bestimmungen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12102102","since":"1986-06-12"} -->
@@ -721,7 +721,7 @@ so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zug
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, das dem Haushalt des Bediensteten angehört und für dessen Unterhalt überwiegend er und (oder) dessen Ehegatte aufkommt,
 bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
-(6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(6) Die Zeit eines Karenzurlaubes nach Abs. 5 wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 (8) Ein Bediensteter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
@@ -1042,9 +1042,9 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12110701","since":"1995-05-01"} -->
 
-Ausmaß der Zuschüsse
-§ 75. (1) Der Zuschuß für den Bediensteten gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages und zuzüglich allfälliger Kinderzuschüsse hinter dem nach § 76 ermittelten Vergleichsruhegenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsruhegenuß und einer allfälligen Teuerungszulage zurückbleibt.
-(2) Der Zuschuß für den überlebenden Ehegatten und der Zuschuß für den früheren Ehegatten gebühren in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages hinter dem nach § 76 ermittelten Vergleichsversorgungsgenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsversorgungsgenuß und einer allfälligen Teuerungszulage zurückbleibt.
+**Ausmaß der Zuschüsse**
+§ 75. (1) Der Zuschuß für den Bediensteten gebührt in der Höhe jenes Betrages, um den die Pension als der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages und zuzüglich allfälliger Kinderzuschüsse hinter dem nach § 76 ermittelten Vergleichsruhegenuß zuzüglich einer allfälligen Kinderzulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsruhegenuß und einer allfälligen Teuerungszulage zurückbleibt.
+(2) Der Zuschuß für den überlebenden Ehegatten und der Zuschuß für den früheren Ehegatten gebühren in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages hinter dem nach § 76 ermittelten Vergleichsversorgungsgenuß zuzüglich einer allfälligen Kinderzulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsversorgungsgenuß und einer allfälligen Teuerungszulage zurückbleibt.
 (3) Der Zuschuß für die Waise gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung hinter dem nach § 76 ermittelten Vergleichsversorgungsgenuß zuzüglich einer allfälligen für die Waise in Betracht kommenden Zulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsversorgungsgenuß und einer allfälligen Teuerungszulage zurückbleibt.
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
@@ -1072,9 +1072,9 @@ Vergleichsruhe(Versorgungs)genuß
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12110492","since":"1995-05-01"} -->
 
-Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
+**Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag**
 § 78. (1) Stirbt ein ehemaliger Bediensteter, der am Sterbetag Anspruch auf einen Zuschuß gehabt hat, so richtet sich der Anspruch auf Todesfallbeitrag (Bestattungskostenbeitrag) oder die Gewährung eines Pflegekostenbeitrages nach den für die Bundesbeamten geltenden gesetzlichen Bestimmungen.
-(2) Der Todesfallbeitrag beträgt das Dreifache des Zuschusses, auf den der ehemalige Bedienstete am Sterbetag Anspruch gehabt hat.
+(2) Der Todesfallbeitrag beträgt 150% des jeweiligen Gehaltes, das im Gehaltsgesetz 1956 für einen Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V vorgesehen ist.
 (3) Der Bestattungskostenbeitrag oder mehrere Bestattungskostenbeiträge zusammen dürfen die Höhe des in Betracht kommenden Todesfallbeitrages nicht übersteigen.
 (4) Die Pflegekostenbeiträge und die Bestattungskostenbeiträge zusammen dürfen die Höhe des in Betracht kommenden Todesfallbeitrages nicht übersteigen.
 
@@ -1194,12 +1194,11 @@ I I
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12110494","since":"1995-05-01"} -->
 
-Überleitungsbestimmungen für Empfänger von zusätzlichen Leistungen
+**Überleitungsbestimmungen für Empfänger von zusätzlichen Leistungen**
 § 86. (1) Personen, die am 1. Jänner 1969 auf Grund von Verträgen mit den Österreichischen Bundesforsten Anspruch auf zusätzliche Leistungen zu den Pensionen aus der gesetzlichen Pensionsversicherung gehabt haben, gebühren zusätzliche Leistungen nach Abschnitt VII. Für diese Personen gelten aber folgende besondere Bestimmungen:
-- 1. Der für die Ermittlung des Vergleichsruhegenusses maßgebende Hundertsatz ist nach § 7 Abs. 1 des Pensionsgesetzes 1965 neu zu berechnen.
+- 1. Der für die Ermittlung des Vergleichsruhegenusses maßgebende Hundertsatz ist nach § 7 Abs. 1 des Pensionsgesetzes 1965 in der bis 30. April 1995 geltenden Fassung neu zu berechnen.
 - 2. Ist der nach Z 1 neu ermittelte Hundertsatz höher, so ist er der Bemessung des Vergleichsruhegenusses zugrunde zu legen, und zwar bei Bediensteten der Geburtsjahrgänge bis 1903 vom 1. Jänner 1969 an, bei Bediensteten späterer Geburtsjahrgänge von dem der Vollendung des 65. Lebensjahres folgenden Monatsersten an. Bei Bediensteten, denen nach dem Ausscheiden aus dem Dienstverhältnis eine Berufsunfähigkeitspension aus der gesetzlichen Pensionsversicherung zuerkannt wurde, und bei deren Hinterbliebenen sowie bei Hinterbliebenen von Bediensteten, deren Dienstverhältnis durch Tod endet, ist der auf die oben angeführte Weise ermittelte höhere Vergleichsruhegenuß der Berechnung des Zuschusses vom 1. Jänner 1969 an zugrunde zu legen.
-- 3. Für die Anwendung des § 5 Abs. 2 des Pensionsgesetzes 1965 gilt
-Z 2 sinngemäß.
+- 3. Für die Anwendung des § 5 Abs. 2 des Pensionsgesetzes 1965 in der bis 30. April 1995 geltenden Fassung gilt Z 2 sinngemäß.
 (2) Die nach dem 1. Jänner 1969 auf Grund von Verträgen ausgezahlten Leistungen sind auf die nach Abschnitt VII gebührenden Leistungen anzurechnen.
 (3) Ist der nach Abs. 1 ermittelte Zuschuß des Bediensteten niedriger als der nach den bisherigen vertraglichen Bestimmungen ermittelte Zuschuß, so gebührt dem Bediensteten eine Ausgleichszulage in der Höhe des jeweiligen Differenzbetrages. Das gleiche gilt für die Hinterbliebenen des Bediensteten, wenn nicht Abs. 4 anzuwenden ist.
 (4) Sind die nach Abs. 1 ermittelten Zuschüsse der Witwe und Waisen eines Bediensteten zusammen niedriger als der nach den bisherigen vertraglichen Bestimmungen ermittelte Zuschuß der Witwe, so gebührt der Witwe eine Ausgleichszulage im jeweiligen Differenzbetrag.
@@ -1316,42 +1315,19 @@ I Schilling
 
 § 93. Bedienstete, die am 13. März 1938 in einem Vertragsverhältnis bei einem Betrieb gestanden sind, der über den Eigentumsstand der Österreichischen Bundesforste am 13. März 1938 hinaus im Zuge der Liquidierung der Reichsforstverwaltung oder durch besondere Verfügung in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen werden, sind auf ihr Verlangen so zu behandeln, als ob sie während ihrer gesamten Beschäftigung in diesem Betrieb in einem Dienstverhältnis zu den Österreichischen Bundesforsten gestanden wären. Stellen sie dieses Verlangen nicht, so können mit ihnen unter Berücksichtigung der bisherigen Vertragsbestimmungen von diesem Bundesgesetz abweichende Sondervereinbarungen getroffen werden.
 
-## § 93a
-<!-- {"label":"§ 93a","id":"NOR12104645","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
+## § 94
+<!-- {"label":"§ 94","id":"NOR12110708","since":"1995-05-01"} -->
 
-§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Bediensteten, mit denen vor dem 1. Jänner 1995 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1995 um 2,87% erhöht.
+§ 94. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener Bediensteten, mit denen vor dem 1. Jänner 1995 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1995 um 2,87% erhöht.
 (2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 70 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
 (3) Eine Erhöhung nach den Abs. 1 und 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
 
-## § 94
-<!-- {"label":"§ 94","id":"NOR12110708","since":"1995-05-01"} -->
-
-§ 94. Verordnungen auf Grund dieses Bundesgesetzes können mit Wirksamkeit vom 1. Jänner 1969 erlassen werden.
-
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12110496","since":"1995-05-01"} -->
 
-§ 95. Rechtsvorschriften über die Betriebsvertretung werden durch dieses Bundesgesetz nicht berührt.
-
-## § 95a
-<!-- {"label":"§ 95a","id":"NOR12103562","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
-
-§ 95a. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Abs. 1 gilt nicht für die im § 44 Abs. 1 Z 4 und im Abschnitt VIII enthaltenen Zitierungen, ebenso nicht für das im § 71 Abs. 2 Z 4 zitierte Bundesgesetz BGBl. Nr. 202/1949.
-
-## § 95b
-<!-- {"label":"§ 95b","id":"NOR12104268","since":"1990-07-01","amended_by":"BGBl. Nr. 500/1989"} -->
-
-§ 95b. Für die Zeit ab 1. Juli 1992 gebührt Oberforstmeistern, die diese Funktion bereits in der Zeit davor ausgeübt haben, wenn es für sie günstiger ist, anstelle des Zuschlages zur Verwendungszulage nach § 28 Abs. 7 Z 2 und der Dienstzulage nach § 29a weiterhin der Zuschlag zur Verwendungszulage nach der gemäß § 28 Abs. 7 Z 1 zuletzt maßgebend gewesenen Punktezahl, höchstens jedoch bis zum Ausmaß von 950 Punkten.
-
-## § 95c
-<!-- {"label":"§ 95c","id":"NOR12104275","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
-
-Übergangsbestimmung zu § 67
-§ 95c. (1) Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
-(2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
+§ 95. Verordnungen auf Grund dieses Bundesgesetzes können mit Wirksamkeit vom 1. Jänner 1969 erlassen werden.
 
 ## § 95d
 <!-- {"label":"§ 95d","id":"NOR12110100","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -1378,7 +1354,37 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12110497","since":"1995-05-01"} -->
 
-§ 96. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+§ 96. Rechtsvorschriften über die Betriebsvertretung werden durch dieses Bundesgesetz nicht berührt.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12110498","since":"1995-05-01"} -->
+
+§ 97. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+(2) Abs. 1 gilt nicht für die im § 44 Abs. 1 Z 4 und im Abschnitt VIII enthaltenen Zitierungen, ebenso nicht für das im § 71 Abs. 2 Z 4 zitierte Bundesgesetz BGBl. Nr. 202/1949.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12110499","since":"1995-05-01"} -->
+
+§ 98. Für die Zeit ab 1. Juli 1992 gebührt Oberforstmeistern, die diese Funktion bereits in der Zeit davor ausgeübt haben, wenn es für sie günstiger ist, anstelle des Zuschlages zur Verwendungszulage nach § 28 Abs. 7 Z 2 und der Dienstzulage nach § 29a weiterhin der Zuschlag zur Verwendungszulage nach der gemäß § 28 Abs. 7 Z 1 zuletzt maßgebend gewesenen Punktezahl, höchstens jedoch bis zum Ausmaß von 950 Punkten.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12110503","since":"1995-05-01"} -->
+
+**Berücksichtigung von Karenzurlauben für die Vorrückung**
+§ 99. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 56 Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12110500","since":"1995-05-01"} -->
+
+**Übergangsbestimmung zu § 67**
+§ 100. (1) Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
+(2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12110502","since":"1995-05-01"} -->
+
+**Vollziehung**
+§ 102. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161481","since":"1988-07-01"} -->
