@@ -193,6 +193,41 @@ Betreuungseinrichtungen
 - 4. Die Einrichtung hat nach Maßgabe ihrer wirtschaftlichen Leistungsfähigkeit finanziell beizutragen.
 (3) Ist eine Eigenleistung der Einrichtung im Zeitpunkt der Gewährung der Förderung wirtschaftlich nicht zumutbar und liegt ein besonderes arbeitsmarktpolitisches Interesse vor, so kann von der Eigenleistung im Sinne des Abs. 2 Z 4 ausnahmsweise abgesehen werden.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12095860","since":"1990-07-01"} -->
+
+Beihilfen zur Förderung der Erlangung von Arbeits- oder
+Ausbildungsplätzen oder zur Sicherung einer Beschäftigung
+§ 19. (1) Zur Erlangung eines Arbeits- oder Ausbildungsplatzes oder zur Sicherung einer Beschäftigung oder Ausbildung können Beihilfen gewährt werden, um
+- a) die berufliche Ausbildung in einem Lehrberuf zu erleichtern,
+- b) eine Ein-, Um- oder Nachschulung, insbesondere auch nach Wiederantritt der Beschäftigung nach Inanspruchnahme des Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes, oder eine unter lit. a nicht erfaßte berufliche Ausbildung zu erleichtern, eine Arbeitserprobung, eine Berufsvorbereitung oder ein Arbeitstraining zu ermöglichen und eine Weiterentwicklung im Beruf zu fördern,
+- c) Vorstellungen und Bewerbungen zu erleichtern,
+- d) Reisen und Übersiedlungen, die mit dem Arbeitsantritt im Zusammenhang stehen, zu erleichtern,
+- e) die Führung eines getrennten Haushaltes zu erleichtern,
+- f) die Hin- und Rückfahrt zwischen Wohnsitz bzw. Aufenthalt und Arbeitsort zu erleichtern,
+- g) bei der Beschaffung von Arbeitskleidung und Arbeitsausrüstung sowie Behinderten bei der Beschaffung von Arbeitsplatzausrüstung zu helfen,
+- h) den Zeitraum, der zwischen dem Antritt einer neuen Beschäftigung und der ersten Lohnauszahlung liegt, überbrücken zu helfen.
+- i) die Niederlassung an einem vom früheren Wohnort verschiedenen Arbeitsort zu erleichtern,
+- j) die Sicherung eines Heim- oder Wohnplatzes zu erleichtern,
+- k) die Umstellung bei Beendigung eines Dienstverhältnisses infolge einer Einschränkung oder Stillegung eines Betriebes wegen des Vorliegens wirtschaftlicher Schwierigkeiten als Folge des Abschlusses der Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften oder bedeutender Veränderungen der internationalen Wettbewerbsverhältnisse oder einer Strukturbereinigung zu erleichtern,
+- l) die im Zusammenhang mit einer Beschäftigung notwendig werdende Betreuung von Kindern zu erleichtern.
+(2) Beihilfen gemäß Abs. 1 können an beziehungsweise für Personen gewährt werden,
+- a) die einen Beruf erlernen,
+- b) die beschäftigungslos sind,
+- c) die eine qualifiziertere oder produktivere Beschäftigung anstreben,
+- d) die selbständig erwerbstätig sind und sich für eine unselbständige Beschäftigung ausbilden lassen, weil sie infolge von Strukturänderungen zum Wechsel in einen unselbständigen Beruf gezwungen sind,
+- e) deren Arbeitsplätze von einer Betriebseinstellung, -einschränkung oder -umstellung betroffen sind oder in nächster Zeit betroffen werden, oder
+- f) die auf Grund einer Minderung der körperlichen oder geistigen Leistungsfähigkeit eine Erwerbstätigkeit nicht ohne solche Beihilfen
+  - aa) aufnehmen oder
+  - bb) beibehalten können.
+(3) Beihilfen gemäß Abs. 1 dürfen nicht gewährt werden, um
+- a) eine Hochschulausbildung oder
+- b) eine Ausbildung an einer Lehranstalt, deren Lehrprogramme zu staatlich anerkannten Lehrzielen führen,
+zu fördern.
+(4) Ausnahmen von der Bestimmung des Abs. 3 lit. b kann der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik für bestimmte Kategorien von Schulen und schulischen Ausbildungen auf Grund außerordentlicher Bedingungen von Nachfrage oder Angebot auf den in Betracht kommenden Teilarbeitsmärkten festsetzen, wenn Schülerbeihilfen nicht vorgesehen sind oder diese auf Grund der Lebensumstände des Beihilfenwerbers nicht ausreichend erscheinen.
+(5) Für Dienstnehmer, denen die Teilnahme an Maßnahmen gemäß Abs. 1 lit. b vom zuständigen Arbeitsamt bewilligt wurde, kann bei nur teilweiser Freistellung von der Dienstleistung zwischen dem Dienstgeber und dem Dienstnehmer, sofern dies eine kollektivvertragliche Regelung nicht ausdrücklich ausschließt, eine Vereinbarung über die Aliquotierung der Bezüge entsprechend der geleisteten Arbeitszeit getroffen werden.
+(6) Durch die Tätigkeit einer Person auf Grund der Gewährung einer Beihilfe gemäß Abs. 1 lit. b wird kein Dienstverhältnis begründet.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12095861","since":"1983-02-10"} -->
 
@@ -213,6 +248,15 @@ und zwar im Falle der lit. c in der Höhe von höchstens 80 vH des letzten Brutt
 (10) Beihilfen gemäß § 19 Abs. 1 lit. j können den Beihilfenwerbern als Zuschüsse für die ortsüblichen Kosten von festen oder beweglichen Unterkünften im Ausbildungs- oder Arbeitsort gewährt werden, wenn infolge lokaler oder regionaler Besonderheiten des Angebotes oder Bedarfs an Arbeitskräften die Aufnahme einer Ausbildung in einem Lehrberuf oder einer Beschäftigung außerhalb des Wohnortes notwendig ist und nicht durch eine vertragliche Regelung eine Entschädigung für die ortsüblichen Kosten vorgesehen ist. Der Zuschuß kann bis zur halben Höhe der ortsüblichen Kosten bis zum Abschluß der Lehrausbildung bzw. bis zu einem Jahr nach Aufnahme der Beschäftigung gewährt werden. Wenn der arbeitsmarktpolitische Erfolg anders nicht erreichbar wäre, kann in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses die Beihilfe bis zu einem weiteren Jahr gewährt werden.
 (11) Beihilfen gemäß § 19 Abs. 1 lit. k können den Beihilfenwerbern als Zuschuß gewährt werden, wenn hinsichtlich des Wirtschaftszweiges, zu dem der Betrieb gehört, der Bundesminister für soziale Verwaltung einer Feststellung im Sinne des § 1 Abs. 3 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, getroffen hat, der Zusammenhang zwischen der Betriebseinschränkung oder -stillegung und den wirtschaftlichen Schwierigkeiten im Sinne des § 19 Abs. 1 lit. k gegeben ist, der Beihilfenwerber in dem betreffenden Wirtschaftszweig in der Regel mindestens drei Jahre beschäftigt war, mit der Lösung des Beschäftigungsproblems für den Beihilfenwerber eine außergewöhnliche örtliche oder eine mit einer längeren Arbeitsmarktausbildung verbundene berufliche Umstellung verbunden ist und ohne die Gewährung des Zuschusses eine arbeitsmarktpolitisch wünschenswerte Lösung des Beschäftigungsproblems des Beihilfenwerbers nicht möglich wäre. Der Zuschuß kann einmalig bis zu einer Höhe von 20 000 S gewährt werden.
 (12) Beihilfen gemäß § 19 Abs. 1 lit. l können den Beihilfenwerbern als Zuschüsse zu den Kosten der Betreuung gewährt werden, wenn ihnen wegen ihrer Betreuungspflichten für Kinder ohne anderweitige Vorsorge für die Erfüllung dieser Betreuungspflichten die Aufnahme oder Beibehaltung einer Beschäftigung erschwert wäre. Der Zuschuß kann unter Bedachtnahme auf die persönlichen Verhältnisses des Beihilfenwerbers bis zur halben Höhe der tatsächlich entstehenden Kosten, in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses bis zur vollen Höhe dieser Kosten gewährt werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12095862","since":"1990-07-01"} -->
+
+§ 21. (1) Inhabern von Betrieben, die Maßnahmen gemäß § 19 Abs. 1 lit. b im eigenen Interesse durchführen, können Zuschüsse bis zu 50 vH des ihnen entstehenden Personal- und Sachaufwandes als Beihilfen gewährt werden. Bei der Festsetzung der Höhe des Zuschusses ist auf den Nutzen, der sich für die Betriebe aus der Durchführung der Maßnahmen ergibt, und die finanziellen Möglichkeiten der Betriebe Bedacht zu nehmen
+(2) Inhabern von Betrieben, die Maßnahmen gemäß § 19 Abs. 1 lit. a oder b über Ersuchen einer Dienststelle der Arbeitsmarktverwaltung nicht oder nicht ausschließlich im eigenen Interesse durchführen, können Zuschüsse bis zur Höhe des ihnen entstehenden Personal- und Sachaufwandes als Beihilfen gewährt werden.
+(3) Inhabern von Betrieben, die Maßnahmen gemäß § 19 Abs. 1 lit. b im Zusammenhang mit einem Wiederantritt der Beschäftigung nach Inanspruchnahme des Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes durchführen, können Zuschüsse in der Höhe des ihnen entstehenden notwendigen Personal- und Sachaufwandes als Beihilfe gewährt werden.
+(4) Für Einrichtungen, die Maßnahmen gemäß § 19 Abs. 1 lit. a oder b durchführen, können Zuschüsse bis zur Höhe des ihnen entstehenden Personal- und Sachaufwandes als Beihilfen gewährt werden. Von anderen Stellen für diese Zwecke gewährte finanzielle Mittel sind bei der Festsetzung der Höhe des Zuschusses zu berücksichtigen.
+(5) Die Gewährung der Beihilfen kann mit Auflagen verbunden werden, um den mit den Beihilfen angestrebten Erfolg tunlichst zu sichern.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12095863","since":"1973-05-01"} -->
