@@ -454,7 +454,7 @@ Vergütung nach § 23 des Volksgruppengesetzes
 (5) Die Abs. 1 bis 4 sind auf Beamte, die eine Dienstzulage gemäß § 59a Abs. 2 beziehen, und auf Beamte, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellter Dolmetscher oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12106044","since":"1992-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 21","id":"NOR12106045","since":"1992-07-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
 Besoldung der im Ausland verwendeten Beamten
 § 21. (1) Dem Beamten, der seinen Dienstort in einem Gebiet hat, in dem die österreichische Währung nicht gesetzliches Zahlungsmittel ist, und der dort wohnen muß, gebührt
@@ -1905,6 +1905,21 @@ W 2 830
 W 1 951
 (2) Für den Wachebeamten, der auf Grund seiner Ausbildung zur Verwendung als Pilot befähigt ist und als solcher im Rahmen des Exekutivdienstes regelmäßig zu Einsatzflügen herangezogen wird, erhöht sich die Wachdienstzulage um das 6,3fache des im § 73b Abs. 1 genannten Betrages.
 (3) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+
+## § 74b
+<!-- {"label":"§ 74b","id":"NOR12106050","since":"1992-07-01","amended_by":"BGBl. Nr. 314/1992"} -->
+
+Vergütung für Wachebeamte
+§ 74b. (1) Dem Wachebeamten gebührt für wachespezifische Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
+- 1. vom 1. Juli 1992 bis zum 31. Dezember 1992 400 S und
+- 2. ab 1. Jänner 1993 800 S.
+(2) Die Vergütung nach Abs. 1 gebührt dem Wachebeamten im halben Ausmaß, wenn
+- 1. seine Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist oder
+- 2. er eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
+Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.
+(3) Auf die Vergütung nach Abs. 1 sind anzuwenden:
+- 1. § 15 Abs. 1 letzter Satz und
+- 2. die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulagen maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12101803","since":"1986-01-01","amended_by":"BGBl. Nr. 295/1985"} -->
