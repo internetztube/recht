@@ -103,27 +103,27 @@ Antragsberechtigte im Sinne des § 5 Abs. 1 Z 4 sind juristische Personen, die a
 (4) Das Veräußerungs- und Belastungsverbot sowie das Vor- oder Wiederkaufsrecht sind im Grundbuch einzuverleiben. In berücksichtungswürdigen Fällen (z. B. Todesfall, Naturkatastrophe) hat die Behörde schon vor Ablauf der im Abs. 1 bezeichneten Frist die Einwilligung zur Einverleibung der Löschung zu erteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12001400","since":"1970-10-22"} -->
+<!-- {"label":"§ 9","id":"LBG40000682","since":"2000-07-19","amended_by":"LGBl. Nr. 50/2000"} -->
 
 **§ 9**
-Die Behörde kann, wenn sie dies im Hinblick auf das Ziel des Verfahrens (§ 1 Abs. 2) für zweckmäßig erachtet, die zuständigen Grundbuchsgerichte, Bezirksverwaltungsbehörden und Vermessungsämter von der Durchführung und vom Abschluß eines Siedlungsverfahrens verständigen. Die Bestimmungen der §§ 92, 94 bis 100 und 102 bis 106 des Flurverfassungs-Landesgesetzes 1970, LGBl. Nr. 40, gelten sinngemäß.
+Die Behörde kann, wenn sie dies im Hinblick auf das Ziel des Verfahrens (§ 1 Abs. 2) für zweckmäßig erachtet, die zuständigen Grundbuchsgerichte, Bezirksverwaltungsbehörden und Vermessungsämter von der Durchführung und vom Abschluß eines Siedlungsverfahrens verständigen. Die Bestimmungen der §§ 92, 94 bis 100 und 102 bis 106 des Flurverfassungs-Landesgesetzes 1970, LGBl. Nr. 40, in der jeweils geltenden Fassung, gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12001401","since":"1970-10-22"} -->
+<!-- {"label":"§ 10","id":"LBG40000683","since":"2000-07-19","amended_by":"LGBl. Nr. 50/2000"} -->
 
 **§ 10**
-Bescheide nach § 4 Abs. 1, 3 und 4, die der Bestimmung des § 1 Abs. 2 nicht entsprechen oder keinen der im § 2 aufgezählten Vorgänge zum Gegenstand haben, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 lit. d des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172).
+Bescheide nach § 4 Abs. 1, 3 und 4, die der Bestimmung des § 1 Abs. 2 nicht entsprechen oder keinen der im § 2 aufgezählten Vorgänge zum Gegenstand haben, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 Z 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 191/1999).
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12001402","since":"1970-10-22"} -->
+<!-- {"label":"§ 11","id":"LBG40000684","since":"2000-07-19","amended_by":"LGBl. Nr. 50/2000"} -->
 
 **Abschnitt II**
 **Siedlungsverfahren und Grundverkehr sowie abgabenrechtliche Vorschriften**
 **§ 11**
-Die einem Siedlungsverfahren zugrunde liegenden Vereinbarungen und Verträge bedürfen keiner Genehmigung nach dem Grundverkehrsgesetz, LGBl. Nr. 11/1955, in der Fassung der Gesetze LGBl. Nr. 3/1958 und LGBl. Nr. 6/1962.
+Die einem Siedlungsverfahren zugrunde liegenden Vereinbarungen und Verträge bedürfen keiner Genehmigung nach dem Burgenländischen Grundverkehrsgesetz 1995 - Bgld. GVG, LGBl. Nr. 42/1996, in der jeweils geltenden Fassung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12001403","since":"1970-10-22"} -->
+<!-- {"label":"§ 12","id":"LBG40000685","since":"2000-07-19","amended_by":"LGBl. Nr. 50/2000"} -->
 
 **§ 12**
-Für die Durchführung von Amtshandlungen im landwirtschaftlichen Siedlungsverfahren sind keine Verwaltungsabgaben gemäß dem Landes- und Gemeindeverwaltungsabgabengesetz, LGBl. Nr. 20/1969, zu entrichten.
+Für die Durchführung von Amtshandlungen im landwirtschaftlichen Siedlungsverfahren sind keine Verwaltungsabgaben gemäß dem Landes- und Gemeindeverwaltungsabgabengesetz, LGBl. Nr. 20/1969, in der jeweils geltenden Fassung, zu entrichten.
