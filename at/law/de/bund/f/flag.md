@@ -653,11 +653,15 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (7) § 2a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 tritt mit 31. Dezember 1994 außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161166","since":"1986-10-22"} -->
+<!-- {"label":"Art. 2","id":"NOR12161555","since":"1991-12-31"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 556/1986, zu den §§ 32, 36 und 46, BGBl. Nr. 376/1967)**
-(1) Artikel I Z 1 bis 4 und 6 tritt mit 1. Jänner 1987 nach Maßgabe folgender Bestimmungen in Kraft.
-(2) Für die Erlangung des ersten Teiles der erhöhten Geburtenbeihilfe genügt, wenn das Kind vor dem 1. Oktober 1987 geboren wird, der Nachweis der ärztlichen Untersuchungen nach den Rechtsvorschriften in der bisherigen Fassung.
-(3) Für die Erlangung des zweiten Teiles der Geburtenbeihilfe für Kinder, die vor dem 1. Juli 1987 geboren wurden, genügt der Nachweis der ärztlichen Untersuchungen nach den Rechtsvorschriften in der bisherigen Fassung.
-(4) Anspruch auf die Sonderzahlung (§ 32 Abs. 4 des Familienlastenausgleichsgesetzes 1967 in der Fassung des Artikels I Z 4 dieses Bundesgesetzes) besteht für Kinder, die das vierte Lebensjahr nach dem 31. Dezember 1986 vollenden. Für Kinder, die nach dem 31. Dezember 1982 und vor dem 1. Mai 1984 geboren sind, genügt für die Erlangung der Sonderzahlung, abweichend von der Bestimmung im § 32 Abs. 5 des Familienlastenausgleichsgesetzes 1967 in der Fassung des Artikels I Z 4 dieses Bundesgesetzes, der Nachweis, daß das Kind zwischen dem 46. und 52. Lebensmonat einmal ärztlich untersucht wurde.
+**(Anm.: aus BGBl. Nr. 696/1991, zu § 39, BGBl. Nr. 376/1967)**
+Für das Jahr 1992 erhöht sich der gemäß § 39 Abs. 3 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, zu leistende Beitrag des Ausgleichsfonds für Familienbeihilfen zum Gesamtaufwand (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für das Karenzurlaubsgeld im zweiten Lebensjahr des Kindes auf 100 vH. Darunter ist der Gesamtaufwand für Karenzurlaubsgeld ab dem 309. Kalendertag ab Beginn der jeweiligen Karenzurlaubsgeldbezüge bis zum Ende des Leistungsbezuges, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes, bei Karenzurlaubsgeld bei Teilzeitbeschäftigung aber höchstens bis zur Vollendung des dritten Lebensjahres des Kindes, zu verstehen.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161554","since":"1991-12-31"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 696/1991, zu § 40, BGBl. Nr. 376/1967)**
+Der Reservefonds für Familienbeihilfen hat dem Bund (Bundesminister für Finanzen) im Jahr 1992 einen Pauschalbetrag von 100 Millionen Schilling zu zahlen, der ausschließlich für die Schaffung der erforderlichen ADV-Infrastruktur (Hard- und Software) in den mit der Vollziehung des Familienlastenausgleichsgesetzes 1967 befaßten Abgabenbehörden zu verwenden ist.
