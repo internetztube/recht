@@ -665,33 +665,24 @@ Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und a
 ## Anl. 2h
 <!-- {"label":"Anl. 2h","id":"NOR12015156","since":"1995-01-01"} -->
 
-**Anlage zu § 2**
-**H. BUNDESMINISTERIUM FÜR JUSTIZ**
-- 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+H. BUNDESMINISTERIUM FÜR JUGEND UND FAMILIE
+- 1. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung.
+- 2. Angelegenheiten des Familienpolitischen Beirates.
+- 3. Angelegenheiten der Familienberatungsförderung.
+- 4. Angelegenheiten des Familienlastenausgleiches.
+- 5. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
+  - a) Wohnungswesen;
+  - b) öffentliche Abgaben;
+  - c) Gesundheitspflege, Gesundheitserziehung, Gesundheitsberatung und Gesundheitsvorsorge;
+  - d) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschußrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
+  - e) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
+  - f) Volksbildung.
+- 6. Angelegenheiten der Mutterschafts- und der Säuglingsfürsorge.
+- 7. Allgemeine Bevölkerungspolitik.
+- 8. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
+- 9. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
 Dazu gehören insbesondere auch:
-Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
-Urheberrecht und verwandte Schutzrechte.
-Vertragsversicherungsrecht.
-Kartellrecht.
-Angelegenheiten der juristischen Personen des Privatrechts.
-Personenstandsangelegenheiten, die von Justizbehörden zu vollziehen sind.
-Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
-- 2. Angelegenheiten des gerichtlichen Strafrechts.
-- 3. Angelegenheiten des gerichtlichen Medienrechts.
-- 4. Angelegenheiten der Zivil- und Strafgerichtsbarkeit.
-Dazu gehören insbesondere auch:
-Angelegenheiten der Organisation und des Verfahrens der ordentlichen Gerichte, der Kartellgerichte und des schiedsrichterlichen Verfahrens.
-- 5. Angelegenheiten der staatsanwaltschaftlichen Behörden sowie der Verfahren von Verwaltungsbehörden im Dienst der Strafrechtspflege.
-- 6. Angelegenheiten des Vollzuges der Entscheidungen und Verfügungen der Gerichte in Zivil- und Strafrechtssachen.
-Dazu gehören insbesondere auch:
-Exekutionswesen.
-Angelegenheiten des Vollzuges der Verwahrungs- und der Untersuchungshaft sowie von gerichtlichen Strafen, von vorbeugenden Maßnahmen und gerichtlichen Erziehungsmaßnahmen. Angelegenheiten der Resozialisierung einschließlich der Bewährungshilfe.
-Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie von Justizbehörden zu vollziehen sind.
-- 7. Konkurs-, Ausgleichs- und Anfechtungsrecht.
-- 8. Vorsorge für die Errichtung sowie die Organisation und der Betrieb von Anstalten zum Vollzug von Freiheitsstrafen und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen und ihre administrative Verwaltung.
-- 9. Angelegenheiten der Justizverwaltung der in Z 4 genannten Gerichte.
-- 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
-- 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
 
 ## Anl. 2i
 <!-- {"label":"Anl. 2i","id":"NOR12015157","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
@@ -844,3 +835,17 @@ Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspekto
 - 11. Regionalförderung, soweit es sich um einzelbetriebliche Förderungsmaßnahmen im industriell-gewerblichen Bereich handelt.
 - 12. Angelegenheiten des ERP-Fonds.
 - 13. Verkehrspolitische und schiffahrtsspezifische Angelegenheiten des Wasserbaues hinsichtlich Wasserstraßen; verkehrspolitische Angelegenheiten des Straßenbaus.
+
+## Anl. 2o
+<!-- {"label":"Anl. 2o","id":"NOR12015163","since":"1995-01-01"} -->
+
+Anlage zu § 2
+-------------
+O. BUNDESMINISTERIUM FÜR WISSENSCHAFT, FORSCHUNG UND KUNST
+- 1. Koordination der Forschungsvorhaben des Bundes zur Wahrung der allen Verwaltungszweigen gemeinsamen Interessen auf diesem Gebiet sowie die Koordination der Planung des Einsatzes von Bundesmitteln zum Zweck der Forschung.
+- 2. Angelegenheiten der Wissenschaften, insbesondere der wissenschaftlichen Forschung und Lehre.
+Dazu gehören insbesondere auch:
+Angelegenheiten der wissenschaftlichen und künstlerischen Hochschulen sowie anderer wissenschaftlicher Anstalten und Forschungseinrichtungen einschließlich der Österreichischen Akademie der Wissenschaften, die Angelegenheiten der wissenschaftlichen Berufsvorbildung, Berufsausbildung und Berufsfortbildung, des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens, der studentischen Interessenvertretung und der Studienbeihilfen und Stipendien, die Förderung des Baues von Studentenheimen sowie die Angelegenheiten der wissenschaftlichen Sammlungen und Einrichtungen, ausgenommen Angelegenheiten der Österreichischen Nationalbibliothek und der Österreichischen Phonothek.
+- 3. Angelegenheiten der Kunst; Bundestheater.
+- 4. Angelegenheiten der wissenschaftlichen Stiftungen und Fonds.
+- 5. Angelegenheiten der Bundesversuchs- und Forschungsanstalt Arsenal.
