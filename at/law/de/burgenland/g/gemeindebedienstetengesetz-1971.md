@@ -256,12 +256,12 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 (4) Die Beiträge (Abs. 3) sind binnen eines Monates nach Fälligkeit der Bezüge dem Amt der Landesregierung zu überweisen. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12001652","since":"1972-01-01"} -->
+<!-- {"label":"§ 23","id":"LBG40010149","since":"1979-08-01","amended_by":"LGBl. Nr. 25/1980"} -->
 
 **§ 23**
 **Überweisungsbetrag**
 (1) Die Gemeinden und Gemeindeverbände haben die bei Anrechnung von Ruhegenußvordienstzeiten ihnen als Dienstgeber gebührenden Überweisungsbeträge (§§ 308, 311 Abs. 2, 529 ASVG) und besonderen Pensionsbeiträge an das Land abzuführen.
-(2) Das Land hat den Gemeinden (Gemeindeverbänden) die bei Ausscheiden eines Gemeindebeamten aus dem Dienststand zu leistenden Überweisungsbeiträge (§ 311 ASVG) zu ersetzen.
+(2) Das Land hat den Gemeinden (Gemeindeverbänden) die bei Ausscheiden eines Gemeindebeamten aus dem Dienststand zu leistenden Überweisungsbeiträge (§ 311 ASVG) zu ersetzen. Ist die Gemeinde (der Gemeindeverband) gemäß § 26 Gehaltsgesetz 1956 zur Leistung einer Abfertigung an den ausscheidenden Gemeindebeamten verpflichtet und ist die Gemeinde (der Gemeindeverband) deshalb von der Leistung eines Überweisungsbetrages nach § 311 ASVG befreit, so hat das Land der Gemeinde (dem Gemeindeverband) einen Betrag in der Höhe dieses Überweisungsbetrages zu erstatten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12001653","since":"1972-01-01"} -->
