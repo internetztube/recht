@@ -75,6 +75,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Beitragspflicht**
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12095487","since":"1983-01-01","amended_by":"BGBl. Nr. 78/1983"} -->
+
+**Einzahlung der Beiträge**
+§ 23. Die Versicherungsbeiträge samt den Zuschlägen des Dienstgebers sind von diesem bei der Versicherungsanstalt bis zum 15. eines jeden Kalendermonates einzuzahlen, die Sonderbeiträge samt den Zuschlägen des Dienstgebers binnen 14 Tagen nach dem Fälligwerden der Sonderzahlungen. Für nicht rechtzeitig eingezahlte Beiträge und Zuschläge sind Verzugszinsen in der sich nach § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Höhe zu entrichten. Soweit die Versicherungsanstalt Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen ua.) einhebt, wird sie auch dann als deren Vertreter tätig, wenn sie alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12095488","since":"1967-07-01"} -->
 
@@ -197,6 +203,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Bare Leistungen an Stelle von Sachleistungen**
 § 61. Die Versicherungsanstalt kann in der Satzung bestimmen, daß für Versicherte, deren Gehalt oder sonstige monatliche Bezüge einen in der Satzung festzusetzenden Betrag überschreiten, an Stelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 v. H. der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
 
+## § 61b
+<!-- {"label":"§ 61b","id":"NOR12095536","since":"1983-01-01","amended_by":"BGBl. Nr. 78/1983"} -->
+
+**Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
+§ 61b. Die Versicherungsanstalt hat sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12095547","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
 
@@ -254,6 +266,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Bestattungskostenbeitrag**
 § 84. (1) Beim Tode des Versicherten oder des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) wird Bestattungskostenbeitrag gewährt.
 (2) Gebührt auf Grund dienstrechtlicher Vorschriften ein Todesfallbeitrag, so besteht kein Anspruch auf Bestattungskostenbeitrag.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12095565","since":"1983-01-01"} -->
+
+**Anspruchsberechtigte Personen**
+§ 85. (1) Vom Bestattungskostenbeitrag werden die Kosten der Bestattung bestritten. Der entsprechende Betrag wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die im Abs. 2 genannten Personen in der dort angeführten Reihenfolge und unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß der Versicherungsanstalt.
+(2) Wurden die Bestattungskosten aufgrund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Bestattungskostenbeitrag zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(3) Besteht Anspruch auf einen Bestattungskostenbeitrag aus der Unfallversicherung nach diesem oder einem anderen Bundesgesetz, so gebührt aus der Krankenversicherung kein Bestattungskostenbeitrag.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12095566","since":"1982-01-01"} -->
@@ -587,16 +607,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161185","since":"1982-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161186","since":"1983-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 592/1981, zu BGBl. Nr. 200/1967)**
-(1) § 80 des Beamten-Kranken- und Unfallversicherungsgesetzes in der am 31. Dezember 1981 geltenden Fassung ist nur auf Versicherungsfälle anzuwenden, in denen die Entbindung vor dem 1. Jänner 1982 erfolgt ist.
-(2) Bis zur satzungsmäßigen Festsetzung des Ausmaßes des Kostenersatzes bzw. eines Kostenanteiles gemäß den §§ 65 Abs. 2 und 83 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 5 und 8 hat die Übernahme der Kosten für Heilbehelfe und Hilfsmittel bzw. der Ersatz der Reise(Fahrt)kosten nach den am 31. Dezember 1981 in Geltung gestandenen Bestimmungen zu erfolgen.
-(3) Die Bestimmungen der §§ 85 und 86 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 9 und 10 sind nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1981 eingetreten ist.
-(4) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst aufgrund der Bestimmungen des Art. V Z 7 der 37. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 588/1981, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1982 eingetreten ist und der Antrag bis 31. Dezember 1982 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1982 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen mit dem Tag der Antragstellung.
-(5) Leidet ein Versicherter am 1. Jänner 1982 an einer Krankheit, die erst aufgrund der Bestimmungen des Art. V Z 7 der 37. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 588/1981 in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1982 eingetreten ist und der Antrag bis 31. Dezember 1982 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1982 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen mit dem Tag der Antragstellung.
+**(Anm.: aus BGBl. Nr. 78/1983, zu BGBl. Nr. 200/1967)**
+(1) Die Versicherungsanstalt hat eine am 31. Dezember 1982 vorhandene gesonderte Rücklage (§ 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes in der vor dem 1. Jänner 1983 geltenden Fassung) mit Ablauf des 31. Dezember 1982 im Wege über die Vermögensrechnung aufzulösen.
+(2) Der Anspruch auf die Leistungen der Krankenversicherung der Personen, die am 31. Dezember 1982 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Dezember 1982 bestandenen Leistungsanspruch gegeben sind.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161183","since":"1981-01-01"} -->
