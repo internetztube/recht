@@ -212,7 +212,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12052629","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
+<!-- {"label":"§ 15","id":"NOR12053982","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -236,18 +236,18 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 14. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst sowie an politische Parteien;
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
 - 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen;
-- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 des Einkommensteuergesetzes 1988 unterliegen;
+- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen;
 - 18. was bei Herausgabe von Vermögen einer Privatstiftung oder deren Aufhebung erworben wird.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12044899","since":"1968-01-13","amended_by":"BGBl. Nr. 15/1968"} -->
+<!-- {"label":"§ 16","id":"NOR12053983","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 § 16. (1) Wird in einem Lebensversicherungsvertrag vereinbart, daß die Versicherungssumme innerhalb von zwei Monaten nach dem Eintritt des Versicherungsfalles an das jeweils zur Entgegennahme der Einzahlung der Erbschaftssteuer zuständige Finanzamt von der Versicherungsanstalt zur Deckung der Erbschaftssteuer zu überweisen ist, so liegt eine Erbschaftssteuerversicherung vor.
 (2) Das zuständige Finanzamt hat den überwiesenen Betrag in Verwahrung zu nehmen, darf ihn aber nur insoweit als Erbschaftssteuer eines oder mehrerer Erben (Vermächtnisnehmer) verrechnen, als dieser oder diese dem Finanzamt eine Anweisung erteilen. Fällt der Nachlaß mehreren Personen zu, so ist in der Anweisung zu bestimmen, welcher Teil der Versicherungssumme als Erbschaftssteuer jeder einzelnen Person zu verrechnen ist. Wird eine Anweisung bis zur endgültigen Festsetzung der Erbschaftssteuer nicht erteilt, so ist die Versicherungssumme an die Versicherungsanstalt rückzuüberweisen.
 (3) Die Erbschaftssteuer ermäßigt sich um den Betrag, der sich aus der Anwendung des für die Berechnung der Steuer maßgebenden Prozentsatzes auf die als Erbschaftssteuer verrechnete Erbschaftssteuerversicherungssumme jedes Erben (Vermächtnisnehmers) ergibt.
-(4) Die Bestimmungen der Abs. 2 und 3 gelten sinngemäß, wenn ein inländisches Kreditinstitut ein für Zwecke der Entrichtung der Erbschaftssteuer vom Erblasser mindestens fünf Jahre vor seinem Tode gebundenes Sparguthaben oder den Erlös eines für diesen Zweck gebundenen Wertpapierdepots dem nach Abs. 1 zuständigen Finanzamt binnen zwei Monaten nach dem Tode des Erblassers zur Deckung der Erbschaftssteuer überweist und gleichzeitig mit der Überweisung die ununterbrochene Bindung im erforderlichen Zeitraum bescheinigt.
+(Anm. : Abs. 4 aufgehoben durch BGBl. Nr. 680/1994)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12042604","since":"1955-07-15"} -->
@@ -396,4 +396,14 @@ Art. I ist auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1985 verw
 **(Anm.: aus BGBl. Nr. 12/1993, zu § 15, BGBl. Nr. 141/1955)**
 Das Erbschafts- und Schenkungssteuergesetz 1955, BGBl. Nr. 41/1955, zuletzt geändert durch BGBl. Nr. 656/1989, wird wie folgt geändert:
 - 1. (Anm.: Änderung des § 15)
+- 2. Z 1 ist auf Erwerbe von Todes wegen nach Personen anzuwenden, die nach dem 31. Dezember 1992 verstorben sind.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160702","since":"1994-08-27"} -->
+
+**Artikel VIII**
+**Erbschafts- und Schenkungssteuergesetz**
+**(Anm.: aus BGBl. Nr. 680/1994, zu § 15, BGBl. Nr. 141/1955)**
+Das Erbschafts- und Schenkungssteuergesetz 1955, zuletzt geändert durch BGBl. Nr. 694/1993, wird wie folgt geändert:
+(Anm.: Z 1 bis 1a betreffen die Änderungen des Erbschafts- und Schenkungssteuergesetzes)
 - 2. Z 1 ist auf Erwerbe von Todes wegen nach Personen anzuwenden, die nach dem 31. Dezember 1992 verstorben sind.
