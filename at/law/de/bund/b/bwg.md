@@ -1391,12 +1391,12 @@ verlangen.
 (4) Der Bundesminister für Finanzen hat die für die Meldung maßgebende Gliederung der Kreditarten sowie Zeitpunkt, Umfang und Form der Meldungen durch Verordnung festzulegen; bei Erlassung dieser Verordnung hat er auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12052444","since":"1994-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR12054378","since":"1994-12-31","amended_by":"BGBl. Nr. 22/1995"} -->
 
 **Staatskommissär**
 § 76. (1) Sofern gesetzlich nichts anderes bestimmt ist, hat der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bei Kreditinstituten, deren Bilanzsumme 5 Milliarden Schilling übersteigt, einen Staatskommissär und dessen Stellvertreter zu bestellen. Sie sind in dieser Funktion den Weisungen des Bundesministers für Finanzen unterworfen.
 (2) Zum Staatskommissär und zu dessen Stellvertreter dürfen nur eigenberechtigte natürliche Personen mit ordentlichem Wohnsitz im Inland bestellt werden, die
-- 1. Beamte des Aktivstandes oder Vertragsbedienstete im Bundesministerium für Finanzen sind,
+- 1. Beamte des Aktivstandes oder Vertragsbedienstete einer österreichischen Gebietskörperschaft sind,
 - 2. weder einem Organ des Kreditinstitutes angehören noch in einem Abhängigkeitsverhältnis zu diesem stehen und
 - 3. die auf Grund ihrer Ausbildung und ihres beruflichen Werdeganges die erforderlichen Sachkenntnisse besitzen.
 (3) Der Staatskommissär oder dessen Stellvertreter sind vom Bundesminister für Finanzen aus ihrer Funktion abzuberufen, wenn die Voraussetzungen für die Bestellung nach Abs. 2 nicht mehr vorliegen oder anzunehmen ist, daß sie ihre Aufgaben nicht mehr ordnungsgemäß erfüllen werden.
