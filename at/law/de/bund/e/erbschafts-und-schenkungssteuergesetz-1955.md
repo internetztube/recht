@@ -119,11 +119,11 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 (2) Im Falle des § 3 Abs. 1 Z. 8 gilt als Geschenkgeber der zuletzt Berechtigte; in den Fällen des § 2 Abs. 2 Z. 1 und § 3 Abs. 1 Z. 7 ist der Besteuerung das Verwandtschaftsverhältnis des nach der Stiftungsurkunde entferntest Berechtigten zu dem Erblasser oder Geschenkgeber zugrunde zu legen, sofern die Stiftung wesentlich im Interesse einer Familie oder bestimmter Familien gemacht ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12054985","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 8","id":"NOR12055701","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 **3. Berechnung der Steuer.**
 § 8. (1) Die Steuer beträgt bei Erwerben
-| bis einschließlich | in der Steuerklasse |
+| bis einschließlich |
 | Schilling | I | II | III | IV | V |
 | 100.000 | 2 | 4 | 6 | 8 | 14 |
 | 200.000 | 2.5 | 5 | 7.5 | 10 | 16 |
@@ -144,7 +144,7 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 | v. H. des Erwerbes. |
 (2) Die Steuer nach Abs. 1 ist in der Weise zu berechnen, daß von dem Wertbetrag des Erwerbes nach Abzug der Steuer nicht weniger erübrigt wird, als von dem höchsten Wertbetrage der nächstniedrigeren Stufe des Tarifes nach Abzug der nach dieser entfallenden Steuer.
 (3) Die Steuer beträgt ohne Rücksicht auf die Höhe der Zuwendungen 2,5 vH:
-- a) von Zuwendungen an solche inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, sowie an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst, und
+- a) von Zuwendungen an solche inländische juristische Personen, die gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, sowie an inländische Institutionen gesetzlich anerkannter Kirchen und Religionsgesellschaften und
 - b) von Zuwendungen an Privatstiftungen durch den Stifter selbst. Werden zugewendetes Vermögen oder an dessen Stelle getretene Vermögenswerte innerhalb von zehn Jahren, ausgenommen zurück an den Stifter oder zur satzungsgemäßen Erfüllung von angemessenen Unterhaltsleistungen, unentgeltlich veräußert, so ist die Differenz auf die Steuer nach Abs. 1 nachzuerheben.
 (4) Die sich nach den Abs. 1 und 2 oder nach dem Abs. 3 ergebende Steuer erhöht sich bei Zuwendungen
 - a) an den Ehegatten, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Zuwendenden um 2 vH
@@ -212,7 +212,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12054986","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 15","id":"NOR12055702","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -233,7 +233,12 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 11. die üblichen Gelegenheitsgeschenke;
 - 12. Anfälle an den Bund und an Anstalten und Fonds, deren Abgänge der Bund zu decken verpflichtet ist, ferner Anfälle an die übrigen Gebietskörperschaften sowie Anfälle, die ausschließlich Zwecken des Bundes oder einer sonstigen Gebietskörperschaft dienen;
 - 13. Zuwendungen, die der Pflege des Andenkens oder dem Seelenheile des Zuwendenden oder seiner Angehörigen dienen;
-- 14. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst sowie an politische Parteien;
+- 14. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an
+  - a) inländische juristische Personen, die gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen,
+  - b) inländische Institutionen gesetzlich anerkannter Kirchen und Religionsgesellschaften,
+  - c) politische Parteien im Sinne des § 1 Parteiengesetz, BGBl. Nr. 404/1975 in der jeweils geltenden Fassung,
+  - d) ausländische Vereinigungen und Institutionen der in lit. a und b genannten Art, soweit Gegenseitigkeit besteht;
+- 14a. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen, die ausschließlich gemeinnützigen, mildtätigen oder kirchlichen Zwecken gewidmet sind, sofern die Verwendung zu dem begünstigten Zweck gesichert ist; dies gilt auch für solche Zuwendungen in das Ausland, soweit Gegenseitigkeit besteht.
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
 - 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen;
 - 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden.
