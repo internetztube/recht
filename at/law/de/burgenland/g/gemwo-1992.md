@@ -68,7 +68,7 @@ language_status: "official"
 (4) Die Mitglieder der Wahlbehörden dürfen nur einer Wahlbehörde angehören.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40012265","since":"1992-07-01"} -->
+<!-- {"label":"§ 5","id":"LBG12005918","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **§ 5**
 **Örtliche Wahlbehörden**
@@ -76,7 +76,7 @@ language_status: "official"
 - 1. der nächsten allgemeinen Wahlen des Gemeinderates und des Bürgermeisters oder
 - 2. der zweitnächsten allgemeinen Wahlen des Gemeinderates und des Bürgermeisters, wenn infolge vorzeitiger Auflösung des Gemeinderates oder aus sonstigen Gründen in dem Jahr, in dem die allgemeinen Wahlen des Gemeinderates und des Bürgermeisters vorgenommen werden oder im Vorjahr eine Neuwahl des Gemeinderates durchgeführt wurde.
 (2) Die Wahlbehörden bestehen aus einem Vorsitzenden als Wahlleiter oder seinem Stellvertreter sowie einer Anzahl von Beisitzern. Für jeden Beisitzer ist für den Fall seiner Verhinderung ein Ersatzmitglied zu berufen.
-(3) Das Amt des Mitgliedes einer örtlichen Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, der im Amtsbereich der Gemeindewahlbehörde seinen Wohnsitz hat.
+(3) Das Amt des Mitgliedes einer örtlichen Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, der im Amtsbereich der Gemeindewahlbehörde seinen Wohnsitz (§ 17) hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG12004388","since":"1992-07-01"} -->
@@ -171,21 +171,28 @@ Die Zusammensetzung der Landeswahlbehörde und Bezirkswahlbehörden ist vom Land
 Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlußfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlußunfähig wird und deren Dringlichkeit einen Aufschub nicht zuläßt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen. In diesem Falle hat er nach Möglichkeit und unter Berücksichtigung der Stärkeverhältnisse der Parteien Vertrauenspersonen heranzuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40012276","since":"1995-01-01","amended_by":"LGBl. Nr. 10/1995"} -->
+<!-- {"label":"§ 16","id":"LBG40012278","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **3. Abschnitt**
 **Wahlrecht und Wählbarkeit**
 **§ 16**
 **Wahlberechtigung**
-(1) Zur Wahl des Gemeinderates und zur Wahl des Bürgermeisters sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen, am Stichtag das 18. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren ordentlichen Wohnsitz haben.
-(2) Ob die Voraussetzungen nach Abs. 1 zutreffen, ist nach dem Stichtag (§ 3) zu beurteilen.
+(1) Zur Wahl des Gemeinderates sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen oder Angehörige eines anderen Mitgliesstaates der Europäischen Union sind (sofern die letzteren nach den Bestimmungen des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung, in die Gemeinde-Wählerevidenz der Gemeinde eingetragen sind) am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren Wohnsitz (§ 17) haben.
+(2) Zur Wahl des Bürgermeisters sind alle nach Abs. 1 wahlberechtigten Männer und Frauen berechtigt, die die österreichische Staatsbürgerschaft besitzen.
+(3) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40012267","since":"1992-07-01"} -->
+<!-- {"label":"§ 17","id":"LBG40012279","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **§ 17**
-**Ordentlicher Wohnsitz**
-Der ordentliche Wohnsitz einer Person an dem Orte begründet, an dem sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, ihn bis auf weiteres zum Mittelpunkt ihrer Lebensbeziehungen zu wählen. Hiebei ist es unerheblich, ob die Absicht darauf gerichtet war, für immer an diesem Orte zu bleiben.
+**Wohnsitz**
+**(Verfassungsbestimmung)**
+(1) Der Wohnsitz einer Person im Sinne dieses Gesetzes ist jedenfalls an dem Ort begründet, an dem sie ihren Hauptwohnsitz hat.
+(2) Liegt ein Hauptwohnsitz im Burgenland nicht vor, so ist der Wohnsitz einer Person im Sinne dieses Gesetzes auch an dem Ort begründet, an dem sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, diesen zu einem Mittelpunkt ihrer wirtschaftlichen, beruflichen, familiären oder gesellschaftlichen Lebensverhältnisse zu machen, wobei zumindest zwei dieser Kriterien erfüllt sein müssen. Dabei genügt es, daß der Ort nur bis auf weiteres zu diesem Mittelpunkt frei gewählt worden ist.
+(3) Ein Wohnsitz gilt jedenfalls dann nicht als begründet, wenn der Aufenthalt
+- 1. bloß der Erholung oder Wiederherstellung der Gesundheit dient,
+- 2. lediglich zu Urlaubszwecken gewählt wurde oder
+- 3. aus anderen Gründen offensichtlich nur vorübergehend ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12004398","since":"1992-07-01"} -->
@@ -204,14 +211,14 @@ Vom Wahlrecht zum Gemeinderat und zum Bürgermeister ist ausgeschlossen, wer vom
 (3) Zum Bürgermeister wählbar sind alle nach Abs. 1 wählbaren Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40012309","since":"1995-01-01","amended_by":"LGBl. Nr. 10/1995"} -->
+<!-- {"label":"§ 20","id":"LBG12005920","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **4. Abschnitt**
 **Erfassung der Wahlberechtigten**
 **§ 20**
 **Wählerevidenz, Wählerverzeichnisse**
-(1) Von den Gemeinden ist entsprechend den Bestimmungen des Wählerevidenzgesetzes 1973, BGBl. Nr. 601, in der Fassung BGBl. Nr. 427/1985 und BGBl. Nr. 148/1990, eine ständige Evidenz der Wahlberechtigten zu führen; dabei sind jedoch die §§ 2 Abs. 5 und 2a des Wählerevidenzgesetzes 1973 nicht anzuwenden.
-(2) Auf Grundlage der Wählerevidenz nach Abs. 1 sind die Wahlberechtigten von den Gemeinden in Wählerverzeichnisse einzutragen. In die Wählerverzeichnisse sind außer den bereits in die Wählerevidenz eingetragenen Wahlberechtigten auch noch alle österreichischen Staatsbürger aufzunehmen, die am Stichtag (§ 3) das 18. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren ordentlichen Wohnsitz haben.
+(1) Von den Gemeinden ist entsprechend den Bestimmungen des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1995, in der jeweils geltenden Fassung, eine ständige Evidenz der Wahlberechtigten zu führen.
+(2) Auf Grundlage der Wählerevidenz nach Abs. 1 sind die Wahlberechtigten von den Gemeinden in Wählerverzeichnisse einzutragen. Jeder Wahlberechtigte ist in das Wählerverzeichnis derjenigen Gemeinde einzutragen, in der er am Stichtag (§ 3) seinen Wohnsitz (§ 17) hat.
 (3) Jeder Wahlberechtigte darf in einer Gemeinde nur einmal im Wählerverzeichnis eingetragen sein.
 (4) Die Wählerverzeichnisse haben die aus dem Muster in Anlage 1 ersichtlichen Angaben zu enthalten und sind nach Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengel anzulegen.
 
@@ -234,13 +241,13 @@ Vom Wahlrecht zum Gemeinderat und zum Bürgermeister ist ausgeschlossen, wer vom
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40012310","since":"1992-07-01"} -->
+<!-- {"label":"§ 23","id":"LBG12005921","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **§ 23**
 **Einsprüche**
-(1) Innerhalb der Einsichtsfrist (§ 21 Abs. 1) kann jeder Staatsbürger, der entweder im Wählerverzeichnis eingetragen ist oder für sich das Wahlrecht in der Gemeinde in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis wegen Aufnahme vermeintlich Nichtwahlberechtigter oder wegen Nichtaufnahme vermeintlich Wahlberechtigter mündlich oder schriftlich Einspruch erheben.
+(1) Innerhalb der Einsichtsfrist (§ 21 Abs. 1) kann jeder österreichische Staatsbürger und jeder Angehörige eines anderen Mitgliedsstaates der Europäischen Union, der entweder im Wählerverzeichnis eingetragen ist oder für sich das Wahlrecht in der Gemeinde in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis wegen Aufnahme vermeintlich Nichtwahlberechtigter oder wegen Nichtaufnahme vermeintlich Wahlberechtigter mündlich oder schriftlich Einspruch erheben.
 (2) Einsprüche gegen das Wählerverzeichnis sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist erhoben werden oder einlangen.
-(3) Hat der Einspruch das Aufnahmebegehren eines vermeintlich Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege anzuschließen. Wird im Einspruch die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
+(3) Hat der Einspruch das Aufnahmebegehren eines vermeintlichen Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten ausgefülltes Wähleranlageblatt (Muster Anlage 1 Burgenländisches Wählerevidenz-Gesetz, LGBl. Nr. 5,/1996, in der jeweils geltenden Fassung) anzuschließen. Wird im Einspruch die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
 (4) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis Einspruch erhoben wurde, hievon spätestens am Tage nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden.
 (5) Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
 
@@ -308,7 +315,7 @@ Der Antrag hat zu enthalten:
 (6) Die Gemeinde hat spätestens zwei Tage vor dem Wahltag sämtliche gemäß Abs. 4 erteilten Bewilligungen in ein besonderes Verzeichnis (Muster Anlage 2) unter genauer Angabe des Aufenthaltsortes und der Aufenthaltsräumlichkeiten des Wahlberechtigten einzutragen und der Sonderwahlbehörde zu übermitteln.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG12004407","since":"1992-07-01"} -->
+<!-- {"label":"§ 31","id":"LBG40012280","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **5. Abschnitt**
 **Wahlbewerbung**
@@ -316,16 +323,12 @@ Der Antrag hat zu enthalten:
 **Wahlvorschläge für die Wahl des Gemeinderates**
 (1) Die Gemeindewahlbehörde hat wenigstens sechs Wochen vor dem Wahltag eine öffentliche Aufforderung zur Vorlage der Wahlvorschläge für die Wahl des Gemeinderates an der Amtstafel kundzumachen. In der Aufforderung sind der letzte Tag (unter Angabe der Uhrzeit), bis zu dem Wahlvorschläge vorgelegt werden können, die Zahl der zu wählenden Gemeinderatsmitglieder und die Höchstzahl der Wahlwerber, die in den Wahlvorschlag aufgenommen werden dürfen, anzugeben.
 (2) Die wahlwerbenden Parteien haben ihre Wahlvorschläge für die Wahl des Gemeinderates spätestens am 30. Tag vor dem Wahltag bis 13 Uhr der Gemeindewahlbehörde vorzulegen. Diese hat auf dem Wahlvorschlag den Tag und die Uhrzeit seines Einlangens zu vermerken.
-(3) Jeder Wahlvorschlag muß in Gemeinden bis zu 500
-Wahlberechtigten von wenigstens 5, in Gemeinden von 501 bis 1000
-Wahlberechtigten von wenigstens 10, in Gemeinden von 1001 bis 2000
-Wahlberechtigten von wenigstens 15, in Gemeinden von 2001 bis 3000
-Wahlberechtigten von wenigstens 20 und in Gemeinden von mehr als 3000 Wahlberechtigten von wenigstens 30 Wahlberechtigten unterzeichnet sein.
+(3) Jeder Wahlvorschlag muß in Gemeinden bis zu 500 Wahlberechtigten von wenigstens 5, in Gemeinden von 501 bis 1000 Wahlberechtigten von wenigstens 10, in Gemeinden von 1001 bis 2000 Wahlberechtigten von wenigstens 15, in Gemeinden von 2001 bis 3000 Wahlberechtigten von wenigstens 20 und in Gemeinden von mehr als 3000 Wahlberechtigten von wenigstens 30 Wahlberechtigten unterzeichnet sein.
 (4) Der Wahlvorschlag hat zu enthalten:
-- 1. die Bezeichnung der wahlwerbenden Partei in Worten und eine allfällige Kurzbezeichnung in Buchstaben;
+- 1. die Bezeichnung der wahlwerbenden Partei in Worten und eine allfällige Kurzbezeichnung, bestehend aus nicht mehr als fünf Buchstaben, die ein Wort ergeben können;
 - 2. die Parteiliste, das ist ein Verzeichnis von höchstens doppelt so vielen Bewerbern, wie in der Gemeinde Gemeinderatsmitglieder zu wählen sind, in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge, unter Angabe des Familien- und Vornamens, Geburtsjahres, Berufes und Adresse jedes Bewerbers;
 - 3. die Bezeichnung des Zustellungsbevollmächtigten der wahlwerbenden Partei (Familien- und Vorname, Beruf, Adresse).
-(5) In den Wahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hiezu seine Zustimmung schriftlich erklärt hat. Die Erklärung ist dem Wahlvorschlag anzuschließen.
+(5) In den Wahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hiezu seine Zustimmung schriftlich erklärt hat. Die Erklärung ist dem Wahlvorschlag anzuschließen. Ferner sind dem Wahlvorschlag allfällige Erklärungen gemäß § 19 Abs. 2 anzuschließen.
 (6) Wurde innerhalb der festgesetzten Frist kein gültiger Wahlvorschlag eingebracht oder wurden nur Wahlvorschläge eingebracht, die zusammen weniger Bewerber enthalten als Mitglieder des Gemeinderates zu wählen sind, hat die Gemeindewahlbehörde dies sogleich an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist, und der Landesregierung zu berichten. In diesem Falle regelt die Landesregierung die Fortführung der Gemeindegeschäfte.
 
 ## § 32
@@ -424,7 +427,7 @@ Eine Zurückziehung einzelner Unterschriften gemäß § 31 Abs. 3 nach Einlangen
 (3) Ist zum Zeitpunkt der Mitteilung des Todes eines Wahlwerbers nach § 39 Abs. 3 die endgültige Prüfung der Wahlvorschläge noch nicht erfolgt, so ist diese erst am 14. Tag vor dem neuen Wahltag durchzuführen. Ist sie hingegen bereits erfolgt, so findet spätestens am 14. Tag vor dem neuen Wahltag nur mehr die endgültige Prüfung des Wahlvorschlages für die Wahl des Bürgermeisters bzw. des Wahlvorschlages für die Wahl des Gemeinderates jener wahlwerbenden Partei statt, deren Wahlwerber für die Wahl des Bürgermeisters gestorben ist.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40012268","since":"1992-07-01"} -->
+<!-- {"label":"§ 43","id":"LBG40012281","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **§ 43**
 **Entscheidung über die Wahlvorschläge**
@@ -442,7 +445,7 @@ Eine Zurückziehung einzelner Unterschriften gemäß § 31 Abs. 3 nach Einlangen
 - 1. in der Parteiliste nicht wählbare Personen enthalten sind;
 - 2. die Wahlwerber nicht deutlich bezeichnet oder nicht in erkennbarer Reihenfolge angeführt sind;
 - 3. darin Wahlwerber über die zulässige Zahl (§ 31 Abs. 4 Z 2) hinaus enthalten sind;
-- 4. von Wahlwerbern eine schriftliche Zustimmungserklärung (§ 31 Abs. 5) nicht vorliegt.
+- 4. von Wahlwerbern die erforderliche Bescheinigung gemäß § 19 Abs. 2 oder die Erklärungen gemäß § 31 Abs. 5 nicht vorliegen.
 (4) In teilweise ungültigen Wahlvorschlägen für die Wahl des Gemeinderates sind die ungültigen Eintragungen zu streichen.
 (5) Änderungen von Wahlvorschlägen für die Wahl des Gemeinderates sind zurückzuweisen, wenn sie nicht dem § 34 entsprechen.
 (6) Entscheidungen nach Abs. 1 bis 5 sind dem Zustellungsbevollmächtigten der wahlwerbenden Partei unter Angabe der Gründe schriftlich bekanntzugeben. Gegen diese Entscheidungen ist ein ordentliches Rechtsmittel nicht zulässig.
@@ -1207,11 +1210,11 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 (3) Sofern Wahlverfahren, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben, aufgrund eines Einspruches von der Landeswahlbehörde oder aufgrund einer Wahlanfechtung vom Verfassungsgerichtshof aufgehoben werden, finden auf die Wiederholung dieser Wahlverfahren die bisher geltenden Bestimmungen weiterhin Anwendung.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40012283","since":"1995-01-01","amended_by":"LGBl. Nr. 10/1995"} -->
+<!-- {"label":"Art. 2","id":"LBG12005924","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
 
 **Artikel II**
-**(LGBl. Nr. 10/1995)**
-Dieses Gesetz tritt mit 1. Jänner 1995 in Kraft.
+**(LGBl. Nr. 9/1996)**
+Artikel I Z 2, 4, 7, 11 und 12 ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012256","since":"1992-07-01"} -->
