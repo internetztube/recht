@@ -1,0 +1,57 @@
+---
+title: "Exekutionsfähigkeit von Vergleichen von Vertrauensmännern der Gemeinde"
+short: "Exekutionsfähigkeit von Vergleichen von Vertrauensmännern der Gemeinde"
+type: "bundesgesetze"
+first_published: "RGBl. Nr. 150/1869"
+source_id: "10001675"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Exekutionsfähigkeit von Vergleichen von Vertrauensmännern der Gemeinde
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12019826","since":"1869-11-15"} -->
+
+§ 3. Die Abnahme eines Eides ist dem Vermittlungsamte nicht gestattet; auch kann ein Vergleich auf einen abzulegenden Eid vor diesem Amte nicht geschlossen werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12019827","since":"1869-11-15"} -->
+
+§ 4. Kommt ein Vergleich nicht zu Stande, so kann von den abgegebenen Erklärungen einer Partei gegen dieselbe in einem späteren Rechtsstreite kein Gebrauch gemacht werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12019828","since":"1869-11-15"} -->
+
+§ 5. Der abzuschließende Vergleich ist in das bei dem Vermittlungsamte zu führende Amtsbuch einzutragen.
+Diese Eintragung hat zu enthalten:
+a) die Zahl, unter welcher der Vergleich im Amtsbuche eingetragen wird;
+b) die Bezeichnung des Tages, Monates und Jahres des Vergleichsabschlusses;
+c) die genaue Bezeichnung der Parteien und, wenn für dieselben Bevollmächtigte erschienen sind, die genaue Bezeichnung dieser letzteren, sowie ihrer Vollmachten mit der Bemerkung, daß darin die Ermächtigung zum Vergleichsabschlusse enthalten sei;
+d) die Bezeichnung des Streitgegenstandes, über welchen der Vergleich abgeschlossen wurde;
+e) den Vergleich selbst nach seinem wörtlichen Inhalte.
+Ist wegen mangelnder Eigenberechtigung einer der Parteien eine gerichtliche Genehmigung des Vergleiches nothwendig, so ist in dem Amtsbuche zu bemerken, ob diese Genehmigung vorgewiesen oder ob deren nachträgliche Erwirkung vorbehalten worden sei.
+Das in das Amtsbuch Eingetragene ist den Parteien vorzulesen und, daß dieses geschehen sei, in dem Amtsbuche zu bemerken.
+Die Parteien sowohl als auch die Vertrauensmänner, vor welchen der Vergleich abgeschlossen wird, haben das Eingetragene im Amtsbuche zu unterzeichnen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12019829","since":"1869-11-15"} -->
+
+§ 6. Das zur Eintragung der Vergleiche bestimmte Amtsbuch ist vor der Benützung zu binden, als erster, zweiter, dritter Band u.s.w., sowie Seite für Seite mit fortlaufenden Zahlen zu bezeichnen.
+Sämmtliche Blätter des Amtsbuches sind mit einer Schnur zu durchziehen, deren beide Enden auf der letzten Seite mit dem Gemeindesiegel anzuheften sind. Ebenda hat der Gemeindevorsteher unter Beisetzung seiner Unterschrift die Zahl der Blätter anzumerken.
+In das Amtsbuch sind die einzelnen abgeschlossenen Vergleiche nach der Ordnung, in welcher sie abgeschlossen wurden, unter fortlaufenden Nummern einzutragen. Bei neu eröffneten Amtsbüchern hat die Numerirung wieder vom Anfange zu beginnen.
+Das Amtsbuch ist genau und deutlich zu führen. Es darf in demselben nichts radirt, überschrieben oder zwischen den Zeilen eingeschaltet werden. Sind Worte zu durchstreichen, so muß es so geschehen, daß das Durchstrichene leserlich bleibt. Einschaltungen sind am Rande anzubringen und von den Parteien besonders zu unterzeichnen.
+Das Amtsbuch ist durch sorgfältige Aufbewahrung gegen jeden Mißbrauch zu schützen. Dasselbe gilt von den vollgeschriebenen Amtsbüchern. Die von bevollmächtigten Parteien beigebrachten Vollmachten sind im Originale oder in beglaubigter Abschrift bei dem Amte aufzubewahren. (§. 5, lit. c.)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12019830","since":"1869-11-15"} -->
+
+§ 7. Den betheiligten Parteien ist auf mündliches oder schriftliches Ansuchen über den abgeschlossenen Vergleich eine Amtsurkunde auszufertigen.
+Diese Amtsurkunde hat unter Beziehung der Zahl des Bandes des Amtsbuches eine wortgetreue Abschrift des in dasselbe Eingetragenen (§. 5) zu enthalten; sie ist von dem Gemeindevorsteher und einem Mitgliede des Vermittlungsamtes zu unterschreiben und mit dem Gemeindesiegel zu versehen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12019834","since":"1869-11-15"} -->
+
+§ 11. Die Minister der Justiz, des Innern und der Finanzen sind mit dem Vollzuge dieses Gesetzes beauftragt.
