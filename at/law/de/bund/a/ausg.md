@@ -352,16 +352,18 @@ Bestimmungen für die Fälle der §§ 24 und 25
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12110053","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
-Aufnahmeverfahren
-§ 28. (1) Dem nachfolgenden Aufnahmeverfahren sind nur jene Bewerber und Bewerberinnen zu unterziehen, die
+**Aufnahmeverfahren**
+§ 28. (1) Die Art und die Durchführung des in Betracht kommenden Aufnahmeverfahrens sind in den Unterabschnitten B bis F geregelt.
+(2) Von der Durchführung eines Aufnahmeverfahrens nach Abs. 1 kann abgesehen werden, wenn die für die Aufnahme zuständige Dienststelle zur Auffassung gelangt, daß die ausgeschriebene Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann.
+(3) Dem Aufnahmeverfahren nach Abs. 1 oder dem Besetzungsverfahren nach Abs. 2 sind nur jene Bewerber und Bewerberinnen zu unterziehen, die
 - 1. die im § 22 Abs. 1 und 2 angeführten Erfordernisse für die angestrebte Verwendung erfüllen und
 - 2. sich spätestens am letzten Tag der in der Ausschreibung angeführten Bewerbungsfrist beworben haben.
-(2) Wenn es die Rechtsvorschriften ausdrücklich zulassen und weniger Bewerber und Bewerberinnen die im § 22 Abs. 1 angeführten Erfordernisse erfüllen, als Planstellen zu besetzen sind, kann nach diesen Rechtsvorschriften von der Nichterfüllung im § 22 Abs. 1 angeführter Erfordernisse Nachsicht erteilt werden. Eine erteilte Nachsicht gilt auch für die spätere Aufnahme.
-(3) Die Voraussetzung des Abs. 1 Z 2 erfüllen auch Bewerber und Bewerberinnen, die sich längstens ein Jahr vor der betreffenden Ausschreibung um eine Planstelle beworben haben, wenn diese der nun ausgeschriebenen Planstelle (den nun ausgeschriebenen Planstellen) hinsichtlich
+(4) Wenn es die Rechtsvorschriften ausdrücklich zulassen und weniger Bewerber und Bewerberinnen die im § 22 Abs. 1 angeführten Erfordernisse erfüllen, als Planstellen zu besetzen sind, kann nach diesen Rechtsvorschriften von der Nichterfüllung im § 22 Abs. 1 angeführter Erfordernisse Nachsicht erteilt werden. Eine erteilte Nachsicht gilt auch für die spätere Aufnahme oder Besetzung.
+(5) Die Voraussetzung des Abs. 3 Z 2 erfüllen auch Bewerber und Bewerberinnen, die sich längstens ein Jahr vor der betreffenden Ausschreibung um eine Planstelle beworben haben, wenn diese der nun ausgeschriebenen Planstelle (den nun ausgeschriebenen Planstellen) hinsichtlich
 - 1. der Einstufung und der Art der Verwendung und
 - 2. des gewünschten Dienstortes
 entspricht.
-(4) Die Art und die Durchführung des in Betracht kommenden Aufnahmeverfahrens sind in den Unterabschnitten B bis F geregelt.
+(6) Bewerber und Bewerberinnen, die die Erfordernisse des Abs. 3 nicht erfüllen, sind hievon formlos zu verständigen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12105051","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -447,6 +449,16 @@ Verfahren vor der Aufnahmekommission
 - 2. im Überprüfungsverfahren
 keine Parteistellung.
 (2) Die Bewerber und Bewerberinnen haben keinen Anspruch auf Abgeltung aufgelaufener Reise- und Aufenthaltskosten, die aus Anlaß des Aufnahmeverfahrens entstanden sind.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR12110054","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+
+**Nicht berücksichtigte Bewerber und Bewerberinnen**
+§ 36a. (1) Nach der Entscheidung über die Besetzung der Planstelle hat die das Aufnahmeverfahren durchführende Dienststelle alle Bewerber und Bewerberinnen, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
+(2) In der Verständigung ist ausdrücklich darauf hinzuweisen, daß
+- 1. die Bewerbung weiterhin gültig bleibt, wenn der Bewerber oder die Bewerberin innerhalb von zwei Wochen ab der Zustellung schriftlich mitteilt, daß die Bewerbung aufrechtbleiben soll,
+- 2. die Bewerbung aber in keinem Fall länger als ein Jahr gültig sein kann.
+(3) Bei Besetzung einer Planstelle nach § 28 Abs. 2 hat die Verständigung auch den Hinweis zu enthalten, daß von der Durchführung eines Aufnahmeverfahrens abgesehen wurde, weil die Planstelle mit einem oder einer Bundesbediensteten besetzt werden konnte.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12105059","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -615,15 +627,6 @@ ab dem Tag der Befassung zu übermitteln.
 **Aufnahme entgegen dem Gutachten der Aufnahmekommission**
 § 52. Wird ein Bewerber oder eine Bewerberin mit der ausgeschriebenen Planstelle betraut, der oder die nach dem Gutachten der Aufnahmekommission eine geringere Eignung aufweist als wenigstens ein anderer eingeladener Mitbewerber oder eine andere eingeladene Mitbewerberin, so sind der Aufnahmekommission die Gründe mitzuteilen, die für die Betrauung maßgebend waren.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR12105075","since":"1991-09-01"} -->
-
-Nicht berücksichtigte Bewerber und Bewerberinnen
-§ 53. (1) Nach der Entscheidung über die Besetzung der Planstelle hat die das Aufnahmeverfahren durchführende Dienststelle alle Bewerber und Bewerberinnen, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
-(2) In der Verständigung ist ausdrücklich darauf hinzuweisen, daß
-- 1. die Bewerbung weiterhin gültig bleibt, wenn der Bewerber oder die Bewerberin innerhalb von zwei Wochen ab der Zustellung schriftlich mitteilt, daß die Bewerbung aufrecht bleiben soll,
-- 2. die Bewerbung aber in keinem Fall länger als ein Jahr gültig sein kann.
-
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12109182","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
@@ -685,8 +688,8 @@ ab dem Tag der Befassung zu übermitteln.
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12110055","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
-Maßnahme nach der Aufnahme
-§ 58. Die §§ 52 und 53 sind anzuwenden.
+**Maßnahme nach der Aufnahme**
+§ 58. § 52 ist anzuwenden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12105081","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
