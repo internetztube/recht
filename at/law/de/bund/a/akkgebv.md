@@ -39,3 +39,8 @@ ab 1. Jänner 2002 jedoch 36,50 Euro
   - b) zusätzlich zur Gebühr gemäß lit. a für jedes nicht von einer Einschränkung des Akkreditierungsumfanges betroffene Prüf- oder Überwachungsverfahren 500,-
 ab 1. Jänner 2002 jedoch 36,50 Euro
   - c) zusätzlich zur Gebühr gemäß lit. a für jeden der im Zertifizierungsumfang ausgewiesenen Bereiche (Produkte, Personen, Managementsysteme) 30 000 S ab 1. Jänner 2002 jedoch 2 180 Euro.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40025178","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
+
+§ 2. § 1 in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.

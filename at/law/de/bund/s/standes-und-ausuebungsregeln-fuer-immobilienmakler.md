@@ -241,8 +241,9 @@ weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der 
 §27. Die Provision oder sonstige Vergütung für eine nicht unter die §§18 bis 26 fallende Vermittlung von Verträgen, aus denen ein Nutzungs- oder Gebrauchsrecht an Geschäftsräumen aller Art oder an Wohnungen oder Einfamilienhäusern erfließt, darf den Betrag des dreifachen monatlichen Bruttoentgeltes nicht übersteigen. §19 Abs.2 sowie §§20 bis 22 und 24 sind sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12087155","since":"1996-06-29"} -->
+<!-- {"label":"§ 28","id":"NOR40025245","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-5. ABSCHNITT
-Schlußbestimmungen
-§ 28. (1) Gleichzeitig mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 16. Juni 1978, BGBl. Nr. 323, über Ausübungsregeln für Immobilienmakler, zuletzt geändert durch die Verordnung BGBl. Nr. 66/1994, außer Kraft.
+**5. ABSCHNITT**
+**Schlußbestimmungen**
+§28. (1) Gleichzeitig mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 16.Juni 1978, BGBl. Nr.323, über Ausübungsregeln für Immobilienmakler, zuletzt geändert durch die Verordnung BGBl. Nr.66/1994, außer Kraft.
+(2) §15 Abs.2 Z1 und 2 in der Fassung der Verordnung BGBl.II Nr.490/2001 tritt mit 1.Jänner 2002 in Kraft.
