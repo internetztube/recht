@@ -1496,7 +1496,7 @@ der im Zeitpunkt der Feststellung der Berechtigung zur Beitragsentrichtung gelte
 Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem Einlangen beim Versicherungsträger anspruchs- bzw. leistungswirksam.
 
 ## § 107a
-<!-- {"label":"§ 107a","id":"NOR40023082","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 107a","id":"NOR40050058","since":"2003-11-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung nach dem 31. Dezember 1955**
 § 107a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten unter der Voraussetzung, daß eine Beitragszeit nach diesem Bundesgesetz vorangeht oder nachfolgt, überdies bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
@@ -1514,12 +1514,12 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
 besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen hat.
 Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
-(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung) besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
-(7) Im Falle der Abs. 5 und 6 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
+(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung) besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Diese Vermutung kann widerlegt werden.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 145/2003)
 (8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8% der Beitragsgrundlage zu entrichten. Als Beitragsgrundlage gilt die im § 227a Abs. 8 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes genannte.
 
 ## § 107b
-<!-- {"label":"§ 107b","id":"NOR40006140","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+<!-- {"label":"§ 107b","id":"NOR40050059","since":"2003-11-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung vor dem 1. Jänner 1956**
 § 107b. (1) Als Ersatzzeiten aus der Zeit vor dem 1. Jänner 1956 gelten überdies bei einer (einem) Versicherten,
@@ -1527,8 +1527,8 @@ Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgebli
 - 2. die (der) ihr (sein) Kind (§ 107a Abs. 2 Z 1 bis 3) tatsächlich und überwiegend erzogen hat,
 die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
 (2) Liegt die Geburt eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt; endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
-(3) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für den Elternteil, der das Kind tatsächlich und überwiegend erzogen hat. Dabei besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
-(4) Im Falle des Abs. 3 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
+(3) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für den Elternteil, der das Kind tatsächlich und überwiegend erzogen hat. Dabei besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Diese Vermutung kann widerlegt werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 145/2003)
 
 ## § 107c
 <!-- {"label":"§ 107c","id":"NOR40006141","since":"1998-08-01","amended_by":"BGBl. I Nr. 140/1998"} -->
