@@ -89,13 +89,6 @@ Die Verfassungsbestimmung des Artikels I des Naturhöhlengesetzes, BGBl. Nr. 169
 (1) Auf die im Zeitpunkt des Inkrafttretens dieses Bundesverfassungsgesetzes geltenden Rechtsvorschriften, die Angelegenheiten betreffen, für die die Zuständigkeit zur Gesetzgebung und Vollziehung durch dieses Bundesverfassungsgesetz neu geregelt wird, sind die Bestimmungen der §§ 2, 4 Absatz 2, 5 und 6 des Übergangsgesetzes vom 1. Oktober 1920 in der Fassung des BGBl. Nr. 368 vom Jahre 1925 sinngemäß anzuwenden.
 (2) Im Zeitpunkt des Inkrafttretens dieses Bundesverfassungsgesetzes bestehende bundesgesetzliche Vorschriften in Angelegenheiten, die gemäß Artikel 21 Absätze 1 und 2 des Bundes-Verfassungsgesetzes in der Fassung dieses Bundesverfassungsgesetzes in die Zuständigkeit der Länder fallen, bleiben als Bundesgesetze so lange in Kraft, bis die Länder gleichartige Bestimmungen erlassen haben.
 
-## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12007809","since":"1975-01-01"} -->
-
-**Artikel XII**
-(1) Bis zu einer bundesverfassungsgesetzlichen Neuordnung der Zuständigkeiten auf dem Gebiete des land- und forstwirtschaftlichen Schulwesens bleibt das Lehrerdienstrechts-Kompetenzgesetz, BGBl. Nr. 88/1948, soweit es gemäß Artikel X des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215, mit dem das Bundes-Verfassungsgesetz in der Fassung von 1929 hinsichtlich des Schulwesens abgeändert wird, noch in Kraft steht, unberührt.
-(2) Bis zu dem in Abs. 1 bezeichneten Zeitpunkt ist in den Angelegenheiten des Personalvertretungsrechtes der in einem Dienstverhältnis zu einem Lande stehenden Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen die Gesetzgebung Bundessache, die Vollziehung Landessache. Die Absätze 3 und 4 des Artikels 11 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gelten sinngemäß.
-
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12007810","since":"1975-01-01"} -->
 
