@@ -119,8 +119,15 @@ language_status: "official"
 § 14. (1) Der Rechnungshof ist befugt, seinen Kontrollmaßnahmen, insbesondere in den Fällen der §§ 11 und 12, Sachverständige zuzuziehen. Die Auswahl dieser Sachverständigen hat nach Anhören des beteiligten Bundesministeriums zu erfolgen. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden.
 (2) Die Sachverständigen sind zur Wahrung von Geschäfts- und Betriebsgeheimnissen verpflichtet, die ihnen vermöge dieser Tätigkeit zugänglich werden; auf den Mißbrauch solcher Geheimnisse finden die für die Verletzung von Geschäfts- und Betriebsgeheimnissen durch Bedienstete eines Unternehmens geltenden Strafbestimmungen (unlauterer Wettbewerb) sinngemäß Anwendung.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12012768","since":"1990-01-01","amended_by":"BGBl. Nr. 664/1989"} -->
+
+**D. Einkommenserhebung**
+§ 14a. (1) Der Rechnungshof hat bei Unternehmungen und Einrichtungen, die seiner Kontrolle unterliegen und für die eine Berichterstattungspflicht an den Nationalrat besteht, jedes zweite Jahr die durchschnittlichen Einkommen einschließlich aller Sozial- und Sachleistungen von Mitgliedern des Vorstandes und des Aufsichtsrates sowie aller Beschäftigten und ferner zusätzliche Leistungen für Pensionen, die ehemaligen Angehörigen dieses Personenkreises zukommen oder künftig noch zukommen sollen, für die beiden jeweils vorangegangenen Jahre, jedoch nach Jahreswerten getrennt, zu erheben. Für diese Erhebung gelten § 3 Abs. 2 Z 1 und § 4 Abs. 1 sinngemäß.
+(2) In dem darüber dem Nationalrat zu erstattenden Bericht sind die durchschnittlichen Einkommen der genannten Personenkreise getrennt und die erbrachten zusätzlichen Leistungen für Pensionen in einer Summe für jede Unternehmung und für jede Einrichtung gesondert auszuweisen.
+
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12003705","since":"1978-01-01","amended_by":"BGBl. Nr. 541/1977"} -->
+<!-- {"label":"§ 15","id":"NOR12012769","since":"1990-01-01","amended_by":"BGBl. Nr. 664/1989"} -->
 
 II. Abschnitt.
 **Die Aufgaben des Rechnungshofes hinsichtlich der Gebarung des selbständigen Wirkungskreises der Länder, Gemeindeverbände und Gemeinden.**
@@ -128,13 +135,12 @@ II. Abschnitt.
 §15. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich der Länder fallende Gebarung, ferner die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen eines Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Landes bestellt sind, zu überprüfen. Ihm obliegt ferner die Überprüfung der Gebarung von Unternehmungen, an denen das Land allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die das Land allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich des Begriffes einer finanziellen Beteiligung gilt §12 Abs.1 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit der Gebarung, auf ihre Übereinstimmung mit den bestehenden Vorschriften, ferner auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erstrecken; sie umfaßt jedoch nicht die für die Gebarung maßgebenden Beschlüsse der verfassungsmäßig zuständigen Vertretungskörper.
 (2) Wenn eine der im Abs. (1) genannten Unternehmungen, die mit eigener Rechtspersönlichkeit ausgestattet sind, einer Pflichtprüfung unter unmittelbarer oder sinngemäßer Anwendung der Bestimmungen des Aktiengesetzes durch einen von der Landesregierung im Einvernehmen mit dem Rechnungshof bestimmten Abschlußprüfer unterzogen wird, vollzieht der Rechnungshof die Prüfung auf Grund des ihm vorzulegenden Berichtes des Abschlußprüfers. Der Rechnungshof ist befugt, vom Abschlußprüfer weitere Auskünfte einzuholen; wenn es im Einzelfall geboten ist, kann der Rechnungshof auch Auskünfte von der Unternehmung einholen und selbst bei der Unternehmung eine ergänzende Überprüfung vornehmen. Hiebei kann er in sämtliche Rechnungsbücher, -belege und die sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) einschließlich jener des laufenden Geschäftsjahres Einsicht nehmen und alle ihm erforderlich erscheinenden Auskünfte verlangen. Die Landesregierung kann im Einvernehmen mit dem Rechnungshof den Abschlußprüfern Richtlinien für die Durchführung ihrer Prüfungen erteilen. Aus Anlaß der Überprüfung durch Organe des Rechnungshofes sowie bei Veröffentlichung der Prüfungsergebnisse darf das Geschäfts- und Betriebsgeheimnis der überprüften Unternehmung nicht verletzt werden.
 (3) Werden Landesmittel einer öffentlich-rechtlichen Körperschaft oder sonst einem außerhalb der Landesverwaltung stehenden Rechtsträger zur Erfüllung bestimmter Zwecke zur Verfügung gestellt, so kann der Rechnungshof die Verwendung dieser Mittel prüfen. Hiebei finden die Bestimmungen des §13, Abs. (1) und (2), sinngemäß Anwendung.
-(4) Der Rechnungshof hat auf begründetes Ersuchen der Landesregierung innerhalb des im Abs. (1) umschriebenen Wirkungsbereiches besondere Akte der Gebarungsprüfung durchzuführen und das Prüfungsergebnis der Landesregierung mitzuteilen.
+(4) Der Rechnungshof hat auf Beschluß des Landtages oder auf Verlangen der durch Landesverfassungsgesetz bestimmten Anzahl von Mitgliedern eines Landtages in seinen Wirkungsbereich (Abs.1) fallende besondere Akte der Gebarungsüberprüfung durchzuführen. Desgleichen hat der Rechnungshof auf begründetes Ersuchen der Landesregierung in seinen Wirkungsbereich (Abs.1) fallende besondere Akte der Gebarungsüberprüfung durchzuführen und das Prüfungsergebnis der Landesregierung mitzuteilen.
 (5) Die Landesregierungen haben alljährlich die Voranschläge und Rechnungsabschlüsse - letztere vor ihrer Vorlage an den Landtag, spätestens sechs Monate nach Ablauf des Rechnungsjahres - dem Rechnungshof zu übermitteln.
 (6) Der Rechnungshof ist befugt, die Gebarung im ganzen oder hinsichtlich gewisser Teilgebiete zu überprüfen. Zu diesem Zwecke kann er jederzeit alle erforderlichen Auskünfte und die Einsendung von Rechnungsbüchern, -belegen und sonstigen Behelfen (wie Geschäftsstücke, Verträge, Korrespondenzen) verlangen, an Ort und Stelle in die Rechnungsbücher, -belege und die sonstigen Behelfe Einsicht nehmen sowie die Vornahme von Kassen-(Verlagskassen)Prüfungen veranlassen und an diesen Amtshandlungen durch seine Organe teilnehmen.
 (7) Der Rechnungshof ist befugt, bei seiner Überprüfung Sachverständige zuzuziehen, bei deren Auswahl die Landesregierung zu hören ist. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden. Für sie gelten die Bestimmungen des §14, Abs. (2).
-(8) Der Rechnungshof teilt das Ergebnis seiner nach Abs. (1) und
-(4) vorgenommenen Überprüfung der Landesregierung zur Vorlage an den Landtag und zur allfälligen Abgabe einer Äußerung mit, die binnen drei Wochen zu erstatten ist. Die Äußerung der Landesregierung samt einer allfälligen Gegenäußerung des Rechnungshofes ist zugleich mit dem Ergebnis der Überprüfung dem Landtag vorzulegen. Die Landesregierung hat die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen dem Rechnungshof längstens innerhalb dreier Monate bekanntzugeben.
-(9) Der Rechnungshof hat das Ergebnis seiner nach Abs.1 und 3 vorgenommenen Überprüfung auch der Bundesregierung zur Kenntnis zu bringen.
+(8) Der Rechnungshof teilt das Ergebnis seiner Überprüfung der Landesregierung mit. Diese hat hiezu längstens innerhalb dreier Monate unter Bekanntgabe der allenfalls getroffenen Maßnahmen Stellung zu nehmen.
+(9) Der Rechnungshof erstattet dem Landtag über seine Tätigkeit im vorausgegangenen Jahr, die sich auf das betreffende Land bezieht, spätestens bis 31.Dezember jeden Jahres Bericht. Überdies kann der Rechnungshof über einzelne Wahrnehmungen jederzeit an den Landtag berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Landtag der Landesregierung sowie der Bundesregierung mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Landtag zu veröffentlichen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12003706","since":"1948-08-14"} -->
@@ -148,7 +154,7 @@ II. Abschnitt.
 §17. Für die Überprüfung der Gebarung der Gemeindeverbände gelten die Bestimmungen des §18 sinngemäß.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12003708","since":"1978-01-01","amended_by":"BGBl. Nr. 541/1977"} -->
+<!-- {"label":"§ 18","id":"NOR12012770","since":"1990-01-01","amended_by":"BGBl. Nr. 664/1989"} -->
 
 **3. Gemeinden.**
 §18. (1) Der Rechnungshof überprüft die Gebarung der Gemeinden mit mindestens 20000 Einwohnern, ferner die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen der Gemeinde bestellt sind. Ihm obliegt ferner die Überprüfung der Gebarung von Unternehmungen, an denen eine Gemeinde mit mindestens 20000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50v.H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die die Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt §12 Abs.1 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit der Gebarung, auf ihre Übereinstimmung mit den bestehenden Vorschriften, ferner auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erstrecken.
@@ -157,7 +163,8 @@ II. Abschnitt.
 (4) Der Rechnungshof hat auf begründetes Ersuchen der Landesregierung innerhalb des im Abs. (1) umschriebenen Wirkungsbereiches besondere Akte der Gebarungsüberprüfung durchzuführen.
 (5) Die Bürgermeister der im Abs. (1) bezeichneten Gemeinden haben alljährlich die Voranschläge und Rechnungsabschlüsse - letztere vor ihrer Vorlage an den Gemeinderat, spätestens sechs Monate nach Abschluß des Rechnungsjahres - dem Rechnungshof und gleichzeitig der Landesregierung vorzulegen.
 (6) Der Rechnungshof ist befugt, die Gebarung im ganzen oder hinsichtlich gewisser Teilgebiete zu überprüfen. Zu diesem Zwecke kann er jederzeit alle erforderlichen Auskünfte und die Einsendung von Rechnungsbüchern, -belegen und Behelfen (wie Geschäftsstücke, Verträge, Korrespondenzen) verlangen, an Ort und Stelle in die Rechnungsbücher, -belege und sonstigen Behelfe Einsicht nehmen sowie die Vornahme von Kassen-(Verlagskassen)Prüfungen veranlassen und an diesen Amtshandlungen durch seine Organe teilnehmen. Die Bestimmungen des §15 Abs.7 sind sinngemäß anzuwenden.
-(7) Der Rechnungshof teilt das Ergebnis seiner Überprüfung zunächst dem Bürgermeister zur Vorlage an den Gemeinderat und zur allfälligen Abgabe einer Äußerung mit, die binnen drei Wochen zu erstatten ist. Sie ist samt einer allfälligen Gegenäußerung des Rechnungshofes zugleich mit dem Ergebnis der Überprüfung dem Gemeinderat vorzulegen. Nach Ablauf der dreiwöchigen Frist übermittelt der Rechnungshof das Prüfungsergebnis samt einer allfälligen Äußerung des Bürgermeisters und seiner Gegenäußerung der Landesregierung, die die Vorlage dem Landtag mitteilt, und der Bundesregierung. Der Bürgermeister hat die auf Grund des Prüfungsergebnisses des Rechnungshofes getroffenen Maßnahmen dem Rechnungshof längstens innerhalb dreier Monate bekanntzugeben.
+(7) Der Rechnungshof gibt das Ergebnis seiner Überprüfung dem Bürgermeister bekannt. Der Bürgermeister hat hiezu längstens innerhalb dreier Monate unter Bekanntgabe der allenfalls getroffenen Maßnahmen Stellung zu nehmen. Der Rechnungshof hat das Ergebnis seiner Gebarungsüberprüfung samt einer allfälligen Äußerung des Bürgermeisters und einer allfälligen Gegenäußerung des Rechnungshofes der Landesregierung und der Bundesregierung mitzuteilen.
+(8) Der Rechnungshof erstattet dem Gemeinderat über seine Tätigkeit im vorausgegangenen Jahr, soweit sie sich auf die betreffende Gemeinde bezieht, spätestens bis 31.Dezember Bericht. Er hat jeden Bericht gleichzeitig mit der Vorlage an den Gemeinderat auch der Landesregierung sowie der Bundesregierung mitzuteilen; ferner ist dieser Bericht auch in den Bericht an den Landtag (§15 Abs.9) aufzunehmen. Die Berichte des Rechnungshofes sind nach Vorlage an den Gemeinderat zu veröffentlichen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12003709","since":"1978-01-01","amended_by":"BGBl. Nr. 541/1977"} -->
@@ -166,13 +173,14 @@ II. Abschnitt.
 (2) Hiebei sind die Bestimmungen des §18 Abs.1 bis 3 und 6 sowie 7 sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12003710","since":"1948-08-14"} -->
+<!-- {"label":"§ 20","id":"NOR12012771","since":"1990-01-01","amended_by":"BGBl. Nr. 664/1989"} -->
 
-**III. Abschnitt.**
+| III. Abschnitt. |
 **Die Aufgaben des Rechnungshofes hinsichtlich der Gebarung der Träger der Sozialversicherung.**
-§20. (1) Der Rechnungshof ist befugt, unbeschadet der in den Sozialversicherungsvorschriften festgesetzten Aufsicht der Bundesregierung die Gebarung der Träger der Sozialversicherung im ganzen oder hinsichtlich gewisser Teilgebiete unter sinngemäßer Anwendung der Bestimmungen des §2, Abs. (1), zu überprüfen. Zum Zwecke dieser Prüfung kann der Rechnungshof die Einsendung der Jahresvoranschläge, der Jahresrechnungen samt Geschäftsberichten sowie die Erteilung aller ihm erforderlich erscheinenden Aufklärungen und Auskünfte verlangen und erforderlichenfalls an Ort und Stelle in die Rechnungsbücher, -belege und die sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) Einsicht nehmen.
-(2) Bei dieser Überprüfung kann der Rechnungshof Sachverständige zuziehen, bei deren Auswahl das zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufene Bundesministerium zu hören ist. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden; für sie gelten die Bestimmungen des §14, Abs. (2).
+§ 20. (1) Der Rechnungshof ist befugt, unbeschadet der in den Sozialversicherungsvorschriften festgesetzten Aufsicht der Bundesregierung die Gebarung der Träger der Sozialversicherung im ganzen oder hinsichtlich gewisser Teilgebiete unter sinngemäßer Anwendung der Bestimmungen des § 2, Abs. (1), zu überprüfen. Zum Zwecke dieser Prüfung kann der Rechnungshof die Einsendung der Jahresvoranschläge, der Jahresrechnungen samt Geschäftsberichten sowie die Erteilung aller ihm erforderlich erscheinenden Aufklärungen und Auskünfte verlangen und erforderlichenfalls an Ort und Stelle in die Rechnungsbücher, -belege und die sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) Einsicht nehmen.
+(2) Bei dieser Überprüfung kann der Rechnungshof Sachverständige zuziehen, bei deren Auswahl das zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufene Bundesministerium zu hören ist. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden; für sie gelten die Bestimmungen des § 14, Abs. (2).
 (3) Das Ergebnis der Überprüfung ist dem zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufenen Bundesministerium mitzuteilen.
+(4) § 14a gilt auch für die Träger der Sozialversicherung.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12003711","since":"1959-07-31","amended_by":"BGBl. Nr. 179/1959"} -->
@@ -212,3 +220,12 @@ Schlußbestimmungen.
 
 § 26. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut, die hiebei das Einvernehmen mit dem Präsidenten des Rechnungshofes zu pflegen hat.
 (2) Soweit es sich um die Organisation des Rechnungshofes handelt, ist dieses Bundesgesetz durch den Präsidenten des Rechnungshofes zu vollziehen.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160045","since":"1990-01-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 664/1989, zu § 14a)**
+(1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
+(2) (Verfassungsbestimmung) Berichte gemäß Art. I Z 1 sind gemäß § 14a des Rechnungshofgesetzes zu erstatten, auch wenn die ihnen zugrundeliegenden Erhebungen bereits vor dem Inkrafttreten dieses Bundesgesetzes erfolgt sind.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
