@@ -154,10 +154,10 @@ Kürzung und Entfall des Ausbildungsbeitrages
 (3) Für die Zeit, in der der Rechtspraktikant eigenmächtig der Ausbildung fernbleibt, ohne einen Rechtfertigungsgrund zu bescheinigen, entfällt der Ausbildungsbeitrag, wobei Abs. 1 sinngemäß Anwendung findet.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12034244","since":"1988-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12039980","since":"1996-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Haushaltszulage und Fahrtkostenzuschuß
-§ 19. (1) Die für die Bundesbeamten geltenden Bestimmungen betreffend Haushaltszulage und Fahrtkostenzuschuß sind auf Rechtspraktikanten mit der Maßgabe sinngemäß anzuwenden, daß Haushaltszulage und Fahrtkostenzuschuß nur für Zeiträume zustehen, für die ein Ausbildungsbeitrag gebührt, und daß die Auszahlung jeweils gleichzeitig mit dem Ausbildungsbeitrag zu erfolgen hat.
+Kinderzulage und Fahrtkostenzuschuß
+§ 19. (1) Die für die Bundesbeamten geltenden Bestimmungen betreffend Kinderzulage und Fahrtkostenzuschuß sind auf Rechtspraktikanten mit der Maßgabe sinngemäß anzuwenden, daß Kinderzulage und Fahrtkostenzuschuß nur für Zeiträume zustehen, für die ein Ausbildungsbeitrag gebührt, und daß die Auszahlung jeweils gleichzeitig mit dem Ausbildungsbeitrag zu erfolgen hat.
 (2) Der Anspruch auf Fahrtkostenzuschuß entfällt, wenn der Rechtspraktikant aus Gründen, die nicht im Ausbildungsinteresse gelegen sind, auf seinen Wunsch einem anderen als dem der Wohnung nächstgelegenen Bezirksgericht (Gerichtshof erster Instanz) zugewiesen wird.
 (3) Hat der Rechtspraktikant nur deshalb keinen Anspruch auf Fahrtkostenzuschuß, weil er zur Vermeidung regelmäßiger Fahrten zwischen dem Gericht, dem er zur Ausbildung zugewiesen ist, und der nächtsgelegenen (Anm.: richtig: nächstgelegenen) Wohnung sich am Sitz des Ausbildungsgerichtes eine vorübergehende Unterkunft nimmt, so gebührt ihm als Ersatz für die Unterkunftskosten eine Aufwandsentschädigung bis zur Höhe des sonst gebührenden Fahrtkostenzuschusses. Auf diese Aufwandsentschädigung sind § 15 Abs. 5 erster Satz und § 20b Abs. 8 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß anzuwenden.
 
