@@ -412,31 +412,3 @@ Wiederholungsprüfung
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlussprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlussprüfung abgelegt werden.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40032491","since":"2002-06-29"} -->
-
-Verhältniszahlen
-§ 12. (1) Für die Ausbildung im Lehrberuf Schädlingsbekämpfer werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. a des Berufsausbildungsgesetzes (fachlich einschlägig ausgebildete Personen - Lehrlinge) festgelegt:
-1. eine bis zwei fachlich einschlägig
-ausgebildete Personen ........................ zwei Lehrlinge,
-2. drei fachlich einschlägig
-ausgebildete Personen ........................ drei Lehrlinge,
-3. vier bis fünf fachlich einschlägig
-ausgebildete Personen ........................ vier Lehrlinge,
-4. sechs bis sieben fachlich einschlägig
-ausgebildete Personen ........................ fünf Lehrlinge,
-5. acht fachlich einschlägig
-ausgebildete Personen ........................ sechs Lehrlinge,
-6. ab neun fachlich einschlägig
-ausgebildeten Personen auf je drei fachlich
-einschlägig ausgebildete Personen ............ ein weiterer
-Lehrling.
-(2) Auf die Verhältniszahlen sind Lehrlinge im letzten Jahr ihrer Lehrzeit und Lehrlinge, denen mindestens zwei Lehrjahre ersetzt wurden, sowie fachlich einschlägig ausgebildete Personen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind, nicht anzurechnen.
-(3) Werden in einem Betrieb in mehr als einem Lehrberuf Lehrlinge ausgebildet, so sind Personen, die für mehr als einen dieser Lehrberufe fachlich einschlägig ausgebildet sind, nur auf die Verhältniszahl eines dieser Lehrberufe anzurechnen. Wenn aber in einem Betrieb nur eine einzige, jedoch für alle in Betracht kommenden Lehrberufe fachlich einschlägig ausgebildete Person beschäftigt ist, dürfen - unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen - insgesamt höchstens drei Lehrlinge ausgebildet werden.
-(4) Ein Ausbilder ist bei der Ermittlung der Verhältniszahlen gemäß Abs. 1 als eine fachlich einschlägig ausgebildete Person zu zählen. Wenn er jedoch mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, ist er als eine fachlich einschlägig ausgebildete Person bei den Verhältniszahlen aller Lehrberufe zu zählen, in denen er Lehrlinge ausbildet.
-(5) Für die Ausbildung im Lehrberuf Schädlingsbekämpfer werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes (Ausbilder - Lehrlinge) festgelegt:
-- 1. Auf je fünf Lehrlinge zumindest ein Ausbilder, der nicht ausschließlich mit Ausbildungsaufgaben betraut ist,
-- 2. auf je zwölf Lehrlinge zumindest ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist.
-(6) Die Verhältniszahl gemäß Abs. 1 darf jedoch nicht überschritten werden.
-(7) Ein Ausbilder, der mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf - unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes - insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Verhältniszahl gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes der in Betracht kommenden Lehrberufe entspricht.
