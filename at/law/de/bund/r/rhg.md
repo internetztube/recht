@@ -232,12 +232,3 @@ II. Abschnitt.
 
 § 26. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut, die hiebei das Einvernehmen mit dem Präsidenten des Rechnungshofes zu pflegen hat.
 (2) Soweit es sich um die Organisation des Rechnungshofes handelt, ist dieses Bundesgesetz durch den Präsidenten des Rechnungshofes zu vollziehen.
-
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160045","since":"1990-01-01"} -->
-
-**Artikel II**
-**(Anm.: aus BGBl. Nr. 664/1989, zu § 14a)**
-(1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
-(2) (Verfassungsbestimmung) Berichte gemäß Art. I Z 1 sind gemäß § 14a des Rechnungshofgesetzes zu erstatten, auch wenn die ihnen zugrundeliegenden Erhebungen bereits vor dem Inkrafttreten dieses Bundesgesetzes erfolgt sind.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
