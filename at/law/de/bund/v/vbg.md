@@ -2597,7 +2597,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12116862","since":"1999-01-09","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 100","id":"NOR12117146","since":"1999-05-01","amended_by":"BGBl. I Nr. 70/1999"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -2676,7 +2676,7 @@ Die §§ 47a bis 47c samt Überschrift treten mit Ablauf des 31. August 2003 au�
 - 1. das Inhaltsverzeichnis, § 1 Abs. 1, § 2b Abs. 2 Z 1 lit. a, § 2e samt Überschrift, § 3 Abs. 1 Z 1 lit. a, Abs. 4 und Abs. 6, § 4 Abs. 1 und 2, § 4a, § 5, die §§ 5a bis 6c samt Überschriften, § 8a Abs. 1, § 15 Abs. 2 Z 1, § 15a samt Überschrift, die §§ 20 und 21 samt Überschriften, § 22 Abs. 3, § 26 Abs. 2 Z 6 und 8, § 30 Abs. 3 und 5 Z 2, § 32, § 34 Abs. 4 Z 1, § 35 Abs. 2 Z 1 und 2, § 36 Abs. 4, § 37 Abs. 2, § 38 Abs. 1, § 42 Abs. 2, § 47e, § 48 Abs. 1, § 57 Abs. 6 und die §§ 64 bis 75 und 77 bis 98 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 mit 1. Jänner 1999,
 - 2. § 76 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 mit 1. Jänner 2000.
 Mit Ablauf des 31. Dezember 1998 treten § 8 samt Überschrift und § 15 Abs. 8 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
-(22) (Anm.: wurde nicht vergeben)
+(22) Die §§ 29j bis 29l samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 70 1999 (Anm.: richtig: 70/1999) treten mit 1. Juni 1999 in Kraft.
 (23) In der Fassung des Bundesgesetzes BGBl. I Nr. 6/1999 treten in Kraft:
 - 1. § 44e samt Überschrift, soweit sich diese Bestimmung nicht auf § 63b des Gehaltsgesetzes 1956 bezieht, mit 1. September 1998,
 - 2. § 23 mit 1. Jänner 1999 und
