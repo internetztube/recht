@@ -59,11 +59,6 @@ Verfügung über Jahresüberschüsse
 (3) Zum 31. August 1989 ist ein dem § 2 Abs. 2 bis 4 entsprechender Zwischenabschluß (Bilanz und Gewinn- und Verlustrechnung für die Zeit vom 1. Jänner 1989 bis 31. August 1989) zu erstellen.
 (4) Das im Zwischenabschluß zum 31. August 1989 ausgewiesene Fondskapital ist bis längstens 31. Dezember 1989 zu einem Drittel an den Bund und zu zwei Dritteln an die Länder zu überweisen. Der auf die Länder entfallende Betrag ist nach dem im Jahr 1989 geltenden Schlüssel gemäß § 2 Abs. 2 des Wohnbauförderungs-Zweckzuschußgesetzes 1989 auf die Länder aufzuteilen.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR12151570","since":"1989-01-01"} -->
-
-§ 6. (Verfassungsbestimmung) § 7 des Rückzahlungsbegünstigungsgesetzes 1987, BGBl. Nr. 340, ist von den Fonds letztmalig für die Überweisung der im vierten Quartal 1988 rückgeflossenen Beträge anzuwenden.
-
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12151571","since":"1989-01-01"} -->
 
@@ -90,13 +85,13 @@ Verfügung über Jahresüberschüsse
 § 10. (Anm.: Änderung des Bundesgesetzes, mit dem Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds getroffen sowie das Wohnbauförderungsgesetz 1984 und das Bundesfinanzgesetz 1988 geändert werden, BGBl. Nr. 373/1988)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12152930","since":"1992-01-11","amended_by":"BGBl. Nr. 14/1992"} -->
+<!-- {"label":"§ 11","id":"NOR40045902","since":"2003-12-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-**VI. ABSCHNITT**
-**Schlußbestimmungen**
+VI. ABSCHNITT
+Schlußbestimmungen
 § 11. (1) Dieses Bundesgesetz tritt, soweit Abs. 2 und 3 nicht anderes bestimmen, mit 1. Jänner 1989 in Kraft.
 (2) § 3 tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1990 in Kraft.
-(3) (Verfassungsbestimmung) § 6 tritt mit 1. Jänner 1989 in Kraft.
+(3) (aufgehoben durch BGBl. I Nr. 100/2003)
 (4) § 2 Abs. 3 und § 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 14/1992 treten mit dem Ablauf des Tages in Kraft an dem das zuletzt genannte Bundesgesetz kundgemacht worden ist.
 
 ## § 12
