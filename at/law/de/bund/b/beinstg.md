@@ -21,13 +21,13 @@ language_status: "official"
 (2) Die Bestimmungen dieses Artikels treten am 31. Mai 1970 in Kraft; sie treten mit Ablauf des 31. Dezember 1989 außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161212","since":"1982-08-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161213","since":"1986-01-01"} -->
 
 **Artikel II**
-**INKRAFTTRETEN UND VOLLZIEHUNG**
-**(Anm.: aus BGBl. Nr. 360/1982, zu § 5, BGBl. Nr. 22/1970)**
-(1) Die Z 9 des Art. I, soweit sie sich auf § 10 Abs. 2 und 3 bezieht, tritt am 1. Jänner 1983, die Z 14 des Art. I tritt am 1. Juni 1985 und die übrigen Bestimmungen des Art. I dieses Bundesgesetzes treten am 1. August 1982 mit der Maßgabe in Kraft, daß Art. I Z 2 und 8 erstmalig für die Berechnung der Prämien und Ausgleichstaxen für das Kalenderjahr 1982 anzuwenden sind.
-(Anm.: Abs. 2 Vollziehungsklausel)
+**ÜBERGANGSBESTIMMUNGEN**
+**(Anm.: aus BGBl. Nr. 567/1985, zu § 16, BGBl. Nr. 22/1970)**
+(1) Befreiungen von der Vorlage der jährlichen Verzeichnisse gemäß § 16 Abs. 5, die vor Inkrafttreten dieses Bundesgesetzes erteilt worden sind, bleiben bei Fortdauer der Voraussetzungen weiterhin mit der Maßgabe in Kraft, daß diese Befreiungen auch die Befreiung vom Erfordernis der Antragstellung auf Gewährung von Prämien (§ 9a Abs. 1 und 2) mit umfassen.
+(2) Die Verpflichtung zur Zahlung von Verzugs- bzw. Stundungszinsen erstreckt sich auch auf jene Forderungen des Ausgleichstaxfonds, die vor dem Inkrafttreten dieses Bundesgesetzes entstanden aber noch unbeglichen sind. Der Zinsenlauf beginnt mit 1. Jänner 1986.
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12096116","since":"1970-01-21"} -->
