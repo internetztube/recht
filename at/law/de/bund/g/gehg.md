@@ -133,7 +133,7 @@ Auszahlung
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12103475","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 12","id":"NOR12103275","since":"1988-09-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -210,7 +210,7 @@ Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit
 (9) Ist der jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als der Gehalt, der dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf diesen Gehalt. Ist jedoch der Gehalt, den der Beamte bei einer Überstellung in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe erhält, niedriger als der bisherige Gehalt, so gebührt dem Beamten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf den bisherigen Gehalt. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulage nach § 82c - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulagen nach §§ 44 und 82c dieses Bundesgesetzes sowie nach §§ 68 und 68a des Richterdienstgesetzes - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12102963","since":"1987-12-01","amended_by":"BGBl. Nr. 237/1987"} -->
+<!-- {"label":"§ 13","id":"NOR12103778","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -1160,7 +1160,7 @@ Dienstalterszulage
 (2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 2 539 S.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12103493","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 57","id":"NOR12103519","since":"1988-09-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen.
@@ -1313,7 +1313,7 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 (8) Die Dienstzulagen nach den Abs. 1 bis 7 sind ruhegenußfähig, wenn die Verwendung, die den Anspruch auf die Dienstzulage begründet, mindestens ein Jahr gedauert hat und der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand noch in dieser Verwendung gestanden ist. Auf Lehrer, deren Dienstzulage nach § 58 Abs. 7 zu bemessen ist, ist § 58 Abs. 9 zweiter Satz sinngemäß anzuwenden.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR12103496","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 59a","id":"NOR12103566","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 687 S,
@@ -1568,15 +1568,16 @@ Diese Bestimmung ist auf die Vergütungen nach den Abs. 2 und 3 mit der Maßgabe
 (10) Die Vergütungen für Schulpraktika sind semesterweise im nachhinein abzurechnen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12101774","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
+<!-- {"label":"§ 63","id":"NOR12104082","since":"1988-09-01","amended_by":"BGBl. Nr. 344/1989"} -->
 
 Überstellung
 § 63. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12098087","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
+<!-- {"label":"§ 64","id":"NOR12103502","since":"1988-09-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§ 64. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+Überstellung
+§ 64. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12103503","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -2522,7 +2523,7 @@ stufe
 (5) In der Zeit vom 1. Jänner 1984 bis zum 31. Dezember 1985 ist der Bemessung der Dienstzulage nach § 48 Abs. 2 des Gehaltsgesetzes 1956 anstelle des Vorrückungsbetrages von der Gehaltsstufe 17 auf die Gehaltsstufe 18, der sich aus Abs. 3 ergibt, der Vorrückungsbetrag von der Gehaltsstufe 17 auf die Gehaltsstufe 18 zugrundezulegen, der sich gemäß § 55 Abs. 1 des Gehaltsgesetzes 1956 für die Lehrer der Verwendungsgruppe L 1 ergibt.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161477","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"Art. 4","id":"NOR12161488","since":"1988-09-01"} -->
 
 Artikel IV
 (Anm.: Zu § 48 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
@@ -2577,7 +2578,7 @@ Ab 1. 1. 1999: Zu § 156b, BGBl. Nr. 54/1956)
 (6) Die Gehaltsstufe und der Vorrückungstermin von Richtern und Staatsanwälten der Gehaltsgruppe III, die bei der Ernennung auf eine der Gehaltsgruppe III zugeordnete Planstelle auf Grund ihrer gemäß § 66 Abs. 3 des Richterdienstgesetzes bzw. § 42 Abs. 6 des Gehaltsgesetzes 1956 für die Vorrückung ermittelten Dienstzeit noch nicht die Gehaltsstufe 9 erreicht hatten und sich am 1. Mai 1988 noch in der Gehaltsgruppe III im Dienststand befinden, bestimmen sich mit Wirksamkeit vom 1. Mai 1988 so, als hätten § 66 Abs. 12 des Richterdienstgesetzes bzw. § 42 Abs. 3 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, bereits zum Zeitpunkt der betreffenden Ernennung gegolten.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161469","since":"1988-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
 
 **Artikel VII**
 **(Anm.: aus BGBl. Nr. 230/1988, zu §§ 42, 44 und 45, BGBl. Nr. 54/1956)**
@@ -2612,7 +2613,7 @@ durchzuführen.
 Auf die ab 1. Juli 1988 gemäß Art. IV Z 2 gebührenden Bezugsansprüche sind die für die gleiche Zeit ausgezahlten Beträge der Heeresdienstzulage sowie eine allenfalls als Truppenverwendungs-Sonderzulage gewährte Nebengebühr anzurechnen.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12161439","since":"1987-07-01"} -->
+<!-- {"label":"Art. 10","id":"NOR12161512","since":"1988-09-01"} -->
 
 Artikel X
 (Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes BGBl. Nr. 54/1956)
@@ -2634,7 +2635,7 @@ BGBl. Nr. 54)
 Wird ein Beamter gemäß Art. VI der BDG-Novelle 1988, BGBl. Nr. 287, in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e des Gehaltsgesetzes 1956 ergibt. § 12a Abs. 9 letzter Satz des Gehaltsgesetzes 1956 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c des Gehaltsgesetzes 1956 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12161476","since":"1988-07-01"} -->
+<!-- {"label":"Art. 12","id":"NOR12161459","since":"1988-09-01","amended_by":"BGBl. Nr. 572/1988"} -->
 
 Artikel XII
 (Anm.: Zu den §§ 15 bis 20d des Gehaltsgesetzes 1956,
