@@ -12,6 +12,38 @@ language_status: "official"
 
 # Jurisdiktionsnorm
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12020776","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Erster Theil.**
+**Von der Gerichtsbarkeit im allgemeinen.**
+**Erster Abschnitt.**
+**Gerichte und gerichtliche Organe.**
+**Ordentliche Gerichte.**
+**§. 1.**
+Die Gerichtsbarkeit in bürgerlichen Rechtssachen wird, soweit dieselben nicht durch besondere Gesetze vor andere Behörden oder Organe verwiesen sind, durch Bezirksgerichte, Bezirksgerichte für Handelssachen, Landesgerichte, Handelsgerichte, durch Oberlandesgerichte und durch den Obersten Gerichtshof (ordentliche Gerichte) ausgeübt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12020777","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Instanzenverhältnis der Gerichte.**
+**§. 2.**
+(1) In erster Instanz sind zur Ausübung dieser Gerichtsbarkeit die Bezirksgerichte, die Landesgerichte und die Handelsgerichte berufen.
+(2) Besondere Bezirksgerichte für Handelssachen werden zur Ausübung der Gerichtsbarkeit in Handelssachen an allen Orten errichtet, in welchen ein selbständiges Handelsgericht besteht. Durch Verordnung können auch an anderen Orten solche Bezirksgerichte für Handelssachen errichtet werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12020778","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**§. 3.**
+(1) Der Rechtszug gegen Urteile und Beschlüsse der Bezirksgerichte (Berufung, Rekurs) geht in zweiter Instanz an die Landesgerichte. Im Sprengel eines selbständigen Handelsgerichtes geht aber der Rechtszug gegen Urteile und Beschlüsse eines besonderen Bezirksgerichtes für Handelssachen und gegen die in Ausübung der Gerichtsbarkeit in Handelssachen gefällten, entsprechend bezeichneten (§ 446 ZPO.) Urteile eines anderen Bezirksgerichtes an das Handelsgericht.
+(2) In dritter Instanz hat über Rechtsmittel gegen Urtheile und Beschlüsse der Bezirksgerichte (Revision, Recurs) der Oberste Gerichtshof zu entscheiden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12020779","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**§. 4.**
+Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerichten gefällten Urtheile und Beschlüsse geht der Rechtsgang in zweiter Instanz (Berufung, Recurs) an die Oberlandesgerichte, und in dritter Instanz (Revision, Recurs) an den Obersten Gerichtshof.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12020780","since":"1921-06-30","amended_by":"BGBl. Nr. 422/1921"} -->
 
@@ -20,6 +52,12 @@ language_status: "official"
 (1) Bei den Bezirksgerichten wird die Gerichtsbarkeit durch einen oder mehrere Einzelrichter ausgeübt.
 (Anm.: Abs. 2 bis Abs. 4 aufgehoben durch § 6 Abs. 1 BGBl. Nr. 422/1921 iVm § 74 BGBl. Nr. 376/1921)
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12020782","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+§ 7. (1) Bei den Landes- und Handelsgerichten wird die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht andere Vorschriften Abweichendes anordnen, in erster und in zweiter Instanz durch Senate ausgeübt, die aus einem Vorsitzenden und zwei Mitgliedern bestehen.
+(2) Soweit die Senate der selbständigen Handelsgerichte und die Senate der Landesgerichte in Handelssachen (Handelssenate) über bürgerliche Rechtsstreitigkeiten in erster Instanz und über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelssachen gefällten Urteile der Bezirksgerichte nach den Vorschriften der §§ 480 bis 500 ZPO in zweiter Instanz entscheiden, wird die Stelle eines Mitglieds durch einen fachmännischen Laienrichter aus dem Handelsstand versehen. In allen anderen Fällen sind die Senate der Landes- und Handelsgerichte mit Richtern besetzt.
+
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12020783","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
@@ -27,6 +65,14 @@ language_status: "official"
 (2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 500 000 S, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
 (3) Über die Führung des Firmenbuchs und gesellschaftsrechtliche Angelegenheiten, in Kraftloserklärungssachen, über Anträge auf Erlassung von Zahlungsaufträgen im Mandatsverfahren und im Verfahren in Wechselstreitigkeiten, ferner über die Bestätigung der Vollstreckbarkeit und ihre Aufhebung sowie über Anträge auf Exekutionsbewilligung entscheidet beim Gerichtshof in erster Instanz jedenfalls der Einzelrichter.
 (4) Besondere Vorschriften, die die Entscheidung des Gerichtshofs erster Instanz durch den Senat vorsehen, bleiben durch die in den Abs. 1 und 2 getroffene Regelung unberührt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12020784","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**§. 8.**
+(1) Bei den Oberlandesgerichten wird die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht durch die Vorschriften über die innere Einrichtung und die Geschäftsordnung der Gerichte etwas anderes angeordnet ist, in Senaten von drei Richtern ausgeübt, von denen einer den Vorsitz führt.
+(2) Soweit die Oberlandesgerichte über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelsrechtssachen gefällten Urteile der Landes- und Handelsgerichte nach den Vorschriften der §§ 480 bis 500 Z P. O. entscheiden, wird die Stelle eines Mitgliedes des Berufungssenates durch einen fachmännischen Laienrichter aus dem Handelsstande versehen.
+(3) In welcher Art die Gerichtsbarkeit in bürgerlichen Rechtssachen bei dem Obersten Gerichtshofe auszuüben ist, wird durch ein besonderes Statut bestimmt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12020785","since":"1898-01-01"} -->
@@ -141,6 +187,12 @@ Richter sind von der Ausübung des Richteramtes in bürgerlichen Rechtssachen au
 (3) Die wegen Besorgnis der Befangenheit ablehnende Partei hat die vom Richter bestrittenen Ablehnungsgründe glaubhaft zu machen. Wird ein Richter wegen Besorgnis der Befangenheit abgelehnt, bei welchem die Partei vor der Ablehnung sich bereits in eine Verhandlung eingelassen oder Anträge gestellt hat, so ist von der Partei auch glaubhaft zu machen, dass der Ablehnungsgrund erst später entstanden oder ihr erst später bekannt geworden ist.
 (4) Von der Partei behauptete Ausschließungsgründe sind stets von amtswegen festzustellen.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12020799","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**§ 23.**
+Über die Ablehnung entscheidet, falls der abgelehnte Richter einem Bezirksgerichte angehört, der Vorsteher des Bezirksgerichtes und, wenn dieser selbst, allein oder mit andern Richtern des Bezirksgerichtes, abgelehnt wird, das vorgesetzte Landes- oder Handelsgericht, falls der abgelehnte Richter einem Gerichtshofe angehört, dieser Gerichtshof und, wenn dieser durch das Ausscheiden des abgelehnten Richters beschlußunfähig werden sollte, der zunächst übergeordnete Gerichtshof.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12020800","since":"1933-08-10","amended_by":"BGBl. Nr. 346/1933"} -->
 
@@ -238,6 +290,14 @@ Gerichtsbezirk
 **§. 35.**
 (1) Richterliche Amtshandlungen, welche außerhalb einer mündlichen Verhandlung oder außerhalb einer Sitzung vorzunehmen sind, ohne dass die Bedingungen für ein deshalb an ein anderes Gericht zu stellendes Ersuchen vorhanden wären, sind im Verfahren vor Gerichtshöfen einem beauftragten Richter zu übertragen.
 (2) Beschlüsse eines beauftragten Richters können, sofern im Gesetze nichts anderes bestimmt ist, von dem Gerichte, welches den Auftrag ertheilt hat, auf Antrag oder von amtswegen abgeändert werden. Vor der Entscheidung sind die zur Aufklärung des Sachverhaltes erforderlichen Erhebungen zu pflegen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12020813","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+Übertragung des Vollzuges von Amtshandlungen an andere Gerichte §. 36.
+(1) Der Vollzug von Amtshandlungen, die ein Landes-, Handelsgericht oder ein Handels- und Seegericht gemäß § 32 Abs. 1 selbst vorzunehmen hätte, ist einem im Sprengel dieses Gerichtshofes gelegenen Bezirksgerichte zu übertragen, wenn dies entweder durch besondere gesetzliche Vorschriften angeordnet ist, oder wenn dadurch die Behandlung der Sache erleichtert oder unnützer Kostenaufwand vermieden werden kann; gleiches gilt für Amtshandlungen von Bezirksgerichten, soweit sich ihre Zuständigkeit nach besonderen Bestimmungen auf Sprengel anderer Bezirksgerichte erstreckt. Wegen des Vollzuges der außerhalb seines Sprengels vorzunehmenden Amtshandlungen (Rechtshilfe) hat sich das Gericht, bei welchem die Rechtssache anhängig ist, an das Gericht zu wenden, bei welchem oder in dessen Sprengel die Handlung vorzunehmen ist.
+(2) Die Übertragung des Vollzuges von Amtshandlungen an ein anderes Gericht (ersuchter Richter) geschieht durch ein an dasselbe gestelltes Ersuchen. Wird ein ausländisches Gericht ersucht, so sind dabei die besonderen hierauf bezüglichen Anordnungen (Staatsverträge, Regierungserklärungen, Ministerialverordnungen) zu beobachten.
+(3) Um die Aufnahme eines Beweises darf ein Landes- oder Handelsgericht ein Bezirksgericht seines Sprengels nur dann ersuchen, wenn der Aufnahme des Beweises durch das erkennende Gericht unübersteigliche Hindernisse entgegenstehen oder sie unverhältnismäßige Kosten verursachen würde.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12020814","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
@@ -398,6 +458,15 @@ Bei Klagen auf Vornahme von Arbeiten oder anderen persönlichen Leistungen, auf 
 (3) Muss infolge der Ergebnisse solcher Erhebungen und Beweisführungen die Streitsache von dem Gerichtshofe an das Bezirksgericht abgetreten werden, so hat der Kläger die durch diese Erhebungen und Beweisführungen entstandenen Kosten zu tragen oder zu ersetzen. Dasselbe gilt, wenn nach dem Ergebnisse solcher Erhebungen und Beweisführungen der mit mehr als 500 000 S angegebene Wert des Streitgegenstandes den Betrag von 500 000 S nicht übersteigt (§ 7a).
 (4) Außer dem in Absatz 1 bezeichneten Falle ist die in der Klage enthaltene Bewertung des Streitgegenstandes in Ansehung der Zuständigkeit und der Besetzung des Gerichtes (§ 7a) sowohl für das Gericht als für den Gegner bindend.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR12020840","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Bestreitung der Zuständigkeit eines Civil-, Handels- oder bergrechtlichen Senates.**
+**§. 61.**
+(1) Wenn in einer vor dem Civilsenate eines Landesgerichtes verhandelten Rechtssache der Antrag auf Verweisung der Rechtssache vor den Handelssenat desselben Gerichtshofes gestellt wird (Einrede der Unzuständigkeit) und das Gericht dem Antrage noch vor Schluss der Verhandlung zur Hauptsache stattgeben zu müssen erachtet, kann es, sofern der Stand der Verhandlung eine solche Maßregel zweckmäßig erscheinen lässt, zugleich mit der Entscheidung über die Unzuständigkeitseinrede den Beschluss fassen, dass sofort an Stelle eines der Senatsmitglieder ein fachmännischer Beisitzer zu treten habe und die Verhandlung vor dem so veränderten Senate gleich durchzuführen sei.
+(2) Dasselbe kann vermittels Ersatzes des fachmännischen Beisitzers durch einen richterlichen Beamten geschehen, wenn die Unzuständigkeit des Handelssenates deshalb behauptet wird, weil die Rechtssache zur allgemeinen Gerichtsbarkeit gehört.
+(3) Die Entscheidung über die Einrede der Unzuständigkeit ist in diesen Fällen nicht besonders auszufertigen, sondern in die nach Schluss der Verhandlung zur Hauptsache ergehende Entscheidung aufzunehmen.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12020841","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -405,6 +474,12 @@ Bei Klagen auf Vornahme von Arbeiten oder anderen persönlichen Leistungen, auf 
 (1) Wird in den im §. 61 bezeichneten Fällen die Entscheidung über die Einrede der Unzuständigkeit vom Gerichte dem nach Schluss der Verhandlung zur Hauptsache ergehenden Ausspruche vorbehalten, so kann der Vorsitzende, je nachdem die Verweisung an einen Handelssenat oder an einen Civilsenat begehrt wurde, einen fachmännischen Beisitzer oder einen richterlichen Beamten der Verhandlung als Ergänzungsrichter beiziehen. Wird sodann die Einrede der Unzuständigkeit von dem Senate, vor welchem die Verhandlung anberaumt war, auf Grund der Ergebnisse der Verhandlung als gerechtfertigt erkannt, so hat, sofern die vor einem Civilsenate verhandelte Rechtssache vor einen Handelssenat gehört, der als Ergänzungsrichter beigezogene fachmännische Beisitzer zum Zwecke der Entscheidung der Hauptsache an Stelle eines der Mitglieder jenes Senates zu treten. Bei Rechtssachen, welche vor einen Civilsenat gehören, hat hingegen der richterliche Beamte, welcher als Ergänzungsrichter an der Verhandlung theilgenommen hat, an die Stelle des fachmännischen Beisitzers des ursprünglich zur Verhandlung berufenen Senates zu treten. Gegen diese Beschlüsse ist ein abgesondertes Rechtsmittel nicht zulässig.
 (2) Die Veränderung in der Zusammensetzung des Senates und die Namen der Senatsmitglieder, welche an der Urtheilsfällung thatsächlich mitgewirkt haben, sind in diesem Falle bei der Verkündung der Entscheidung stets bekanntzugeben.
 (3) Dasjenige Mitglied des Senates, welches infolge der erhobenen Einrede der Unzuständigkeit vor der Entscheidung der Hauptsache kraft Gerichtsbeschlusses aus dem Senate ausschied, hat sich an der Berathung und Abstimmung über das Urtheil nicht zu betheiligen. Es ist jedoch verpflichtet, dem Vorsitzenden seine Meinung über die Entscheidung der Streitsache in besonderer schriftlicher Ausfertigung innerhalb drei Tagen bekanntzugeben. Dieses Votum ist dem Berathungsprotokolle beizulegen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12020842","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**§. 63.**
+Die Bestimmungen der §§. 61 und 62 sind auch anwendbar, sofern in einer bei einem selbständigen Handelsgerichte angebrachten Rechtssache die Einrede der Unzuständigkeit deshalb erhoben wird, weil die Rechtssache vor das zur Ausübung der allgemeinen Gerichtsbarkeit berufene Landesgericht gehört oder bei diesem, weil die Rechtssache vor das Handelsgericht gehört.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12020843","since":"1898-01-01"} -->
@@ -514,6 +589,14 @@ Verlassenschaftsangelegenheiten.
 **§. 78.**
 (1) Die den Gerichtshöfen erster Instanz zugewiesenen Klagen in Fideicommissangelegenheiten gehören vor den Gerichtshof, von welchem die Gerichtsbarkeit in den nicht streitigen Angelegenheiten des Fideicommisses in erster Instanz ausgeübt wird.
 (2) Klagen in Lehenangelegenheiten, für welche nicht der im §. 77 bezeichnete Gerichtsstand eintritt, sind, wenn das Lehen ein landesfürstliches ist und der Lehensherr an dem Streite theilnimmt, bei dem Gerichtshofe erster Instanz, in dessen Sprengel die Lehenstube ihren Sitz hat, außer diesem Falle aber bei demjenigen Gerichtshofe erster Instanz anzubringen, in dessen Sprengel das Lehen gelegen ist.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12020861","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Klagen von Richtern und gegen Richter.**
+**§. 79.**
+(1) Klagen gegen Personen, die bei dem nach den Bestimmungen über die sachliche und örtliche Zuständigkeit zur Verhandlung und Entscheidung berufenen Bezirksgerichte als Einzelrichter in Verwendung stehen, gehören vor das Landesgericht, in dessen Sprengel sich das Bezirksgericht befindet. Klagen gegen den Vorsteher eines Gerichtshofes erster Instanz, welche vor diesen Gerichtshof oder vor ein im Sprengel desselben gelegenes Bezirksgericht gehören würden, sind bei einem der Gerichtshöfe erster Instanz anzubringen, deren Sprengel an den jenes ersten Gerichtshofes unmittelbar angrenzt.
+(2) Dieselben Vorschriften haben zur Anwendung zu kommen, wenn ein Einzelrichter eine Klage erhebt, für welche an sich das Bezirksgericht, bei dem er zur Zeit thätig ist, zuständig wäre, oder wenn der Vorsteher eines Gerichtshofes erster Instanz in einer Rechtssache als Kläger auftritt, welche durch die Bestimmungen dieses Gesetzes dem Gerichtshofe, dem er vorsteht, oder einem Bezirksgerichte im Gerichtshofsprengel zugewiesen ist.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12020863","since":"1898-01-01"} -->
@@ -831,6 +914,24 @@ Ansprüche des unehelichen Kindes
 (3) Der Abs. 2 gilt sinngemäß für ein Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig, die mündliche Streitverhandlung in erster Instanz aber noch nicht geschlossen ist.
 (4) Die inländische Gerichtsbarkeit in Eheangelegenheiten ist gegeben, wenn einer der Ehegatten österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat.
 
+## § 115
+<!-- {"label":"§ 115","id":"NOR12020912","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Amortisirung von Urkunden.**
+**§. 115.**
+(1) Aufforderungen zum Zwecke der Amortisirung von Staatsobligationen und der denselben gleichgeachteten Creditpapiere sind bei demjenigen Gerichtshofe erster Instanz zu beantragen, an dessen Amtssitze die bezüglichen Creditbücher geführt werden.
+(2) Für die Amortisirung von abhanden gekommenen Wechseln, sowie von Urkunden, deren Amortisirung sich zufolge gesetzlicher Vorschrift nach Artikel 73 der Wechselordnung zu richten hat, ist das Handelsgericht (Handelssenat des Landesgerichtes) des Zahlungsortes zuständig.
+(3) Der Gerichtsstand zur Einleitung und Bewilligung der Amortisirung aller anderen Urkunden ist nach den darüber erlassenen besonderen Bestimmungen zu beurtheilen.
+(4) In Ermangelung einer anderweitigen Vorschrift ist für das Amortisirungsverfahren und die Bewilligung der Amortisirung das Bezirksgericht zuständig, bei welchem die um Amortisirung ansuchende Partei zur Zeit des Ansuchens ihren allgemeinen Gerichtsstand in Streitsachen hat.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12020913","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Fideicommiss-Angelegenheiten.**
+**§. 116.**
+(1) Bei Verhandlungen in nichtstreitigen Fideicommiss-Angelegenheiten einschließlich der Abhandlung des Fideicommissvermögens bei Todesfällen der Besitzer, der Erklärung über die erfolgte Löschung des Fideicommisses und der Bewilligung zu dessen Auflösung hat, soferne nicht in den genehmigten Fideicommissstatuten bezüglich der einzelnen Fideicommisse eine andere Fideicommissinstanz bestimmt ist, dasjenige Landesgericht einzuschreiten, vor welchem der Stifter des Fideicommisses zur Zeit seines Todes seinen allgemeinen Gerichtsstand hatte. Dagegen hat in Bezug auf Fideicommisse, welche schon vor Beginn der Wirksamkeit dieses Gesetzes errichtet wurden, derjenige Gerichtshof einzuschreiten, welcher bisher zur Ausübung der Gerichtsbarkeit in nichtstreitigen Fideicommissangelegenheiten zuständig war.
+(2) Wenn das Fideicommiss durch den Tod des letzten Besitzers erlischt, hat zwar die Verlassenschaftsbehörde des Verstorbenen die Abhandlung zu pflegen, die auf das Fideicommissband bezügliche Erklärung aber, dass das Fideicommiss erloschen sei, steht auch in dem Falle, als das Fideicommissgericht nicht zugleich Abhandlungsbehörde ist, dem Fideicommissgerichte zu.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12020914","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
 
@@ -838,12 +939,42 @@ Ansprüche des unehelichen Kindes
 **§. 117.**
 Die Vornahme aller Realakte, als insbesondere eines Augenscheines und Sachverständigenbefundes, einer Inventur, Schätzung, Feilbietung, Einführung eines Verwalters kommt, soferne nicht bezüglich einzelner Akte oder bestimmter Verfahren etwas anderes angeordnet ist, dem Bezirksgerichte zu, in dessen Sprengel sich die Sache befindet.
 
+## § 118
+<!-- {"label":"§ 118","id":"NOR12020915","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Anlegung und Führung der öffentlichen Bücher.**
+§ 118. Zur Anlegung und Führung der öffentlichen Bücher, für die das Allgemeine Grundbuchsgesetz 1955 gilt, sind nach der Lage der unbeweglichen Sachen zuständig:
+- 1. bei unbeweglichen Sachen, die Gegenstand der Landtafeln sind,
+  - a) das Bezirksgericht für Zivilrechtssachen Graz I für Steiermark,
+  - b) das Bezirksgericht Klagenfurt für Kärnten,
+  - c) das Bezirksgericht Linz für Oberösterreich,
+  - d) das Bezirksgericht Innere Stadt Wien für Wien, Niederösterreich und Burgenland;
+- 2. bei unbeweglichen Sachen, die Gegenstand der Bergbücher sind,
+  - a) das Bezirksgericht für Zivilrechtssachen Graz I für den Sprengel des Landesgerichtes für Zivilrechtssachen Graz,
+  - b) das Bezirksgericht Innsbruck für Tirol und Vorarlberg,
+  - c) das Bezirksgericht Klagenfurt für Kärnten,
+  - d) das Bezirksgericht Leoben für den Sprengel des Landesgerichtes Leoben,
+  - e) das Bezirksgericht Salzburg für Salzburg,
+  - f) das Bezirksgericht Steyr für Oberösterreich,
+  - g) das Bezirksgericht Innere Stadt Wien für Wien, Niederösterreich und Burgenland;
+- 3. bei unbeweglichen Sachen, die Gegenstand der Eisenbahnbücher sind,
+das Bezirksgericht am Sitze des Gerichtshofes, der nach den besonderen Vorschriften zur Anlegung und Führung der Eisenbahnbücher zuständig war, in Wien das Bezirksgericht Innere Stadt Wien, in Graz das Bezirksgericht für Zivilrechtssachen Graz I;
+- 4. bei anderen unbeweglichen Sachen
+das Bezirksgericht, in dessen Sprengel die unbeweglichen Sachen ganz oder mit ihren Hauptbestandteilen liegen.
+
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12020916","since":"1898-01-01"} -->
 
 **Aufkündigung von Hypothekarforderungen.**
 **§. 119.**
 Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Grundbuchsgesetz) hat stets bei dem Grundbuchsgerichte zu erfolgen.
+
+## § 120a
+<!-- {"label":"§ 120a","id":"NOR12020750","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+**Bestätigungen über die Führung der Handelsbücher.**
+**§. 120a.**
+Zur Ertheilung von Bestätigungen über die gesetzmäßige Beschaffenheit der Handelsbücher ist, wenn die Bücher an einem Orte geführt werden, an welchem ein Handelsgericht oder ein Landesgericht seinen Sitz hat, dieser Gerichtshof, sonst aber das Bezirksgericht zuständig, in dessen Sprengel die Handelsbücher geführt werden.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12020918","since":"1898-01-01"} -->

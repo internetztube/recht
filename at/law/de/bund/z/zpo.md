@@ -2924,6 +2924,20 @@ Wenn das Urteil nicht sofort nach Schluß der mündlichen Verhandlung gefällt w
 (2) Das Gericht ist jedoch an seine Entscheidung gebunden, sobald dieselbe verkündet oder im Falle des §. 415 in schriftlicher Abfassung zur Ausfertigung abgegeben ist.
 (3) Ein in Anwesenheit beider Parteien verkündetes Urteil auf Grund von Verzicht oder Anerkenntnis wird mit der Verkündung den Parteien gegenüber wirksam und ist in schriftlicher Ausfertigung nur auf Verlangen der Parteien zuzustellen. Das dem Klagebegehren stattgebende Versäumungsurteil wird dem Kläger gegenüber mit der Verkündung (§ 414 Absatz 1) wirksam, eine Ausfertigung dieses Urteils wird dem Kläger nur auf sein Verlangen behändigt.
 
+## § 417
+<!-- {"label":"§ 417","id":"NOR12020554","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+
+Schriftliche Ausfertigung.
+§. 417.
+(1) Das Urteil hat in schriftlicher Ausfertigung zu enthalten:
+- 1. die Bezeichnung des Gerichtes und die Namen der Richter, die bei der Entscheidung mitgewirkt haben; wenn ein Landesgericht ein Urteil der besonderen Gerichtsbarkeit in Handelssachen oder ein selbständiges Handelsgericht ein Urteil der allgemeinen Gerichtsbarkeit fällt, ist auch dies anzuführen.
+- 2. die Bezeichnung der Parteien nach Namen (Vor- und Zunamen), Beschäftigung, Wohnort und Parteistellung sowie die Bezeichnung ihrer Vertreter; in Personenstandssachen überdies auch den Tag und den Ort der Geburt der Parteien;
+- 3. den Urteilsspruch;
+- 4. die Entscheidungsgründe.
+(2) Der Urteilsspruch und die Entscheidungsgründe sind äußerlich zu sondern. Die Entscheidungsgründe haben in gedrängter Darstellung zu enthalten: das wesentliche Vorbringen und die Anträge der Parteien, die Außerstreitstellungen, die Tatsachenfeststellungen, die Beweiswürdigung und die rechtliche Beurteilung.
+(3) Das auf Grund der §§ 179, 181, Abs. 2, 275, Abs. 2, und 278, Abs. 2, vom Gerichte für unstatthaft erklärte Vorbringen, sowie jene Beweise, deren Benutzung wegen des fruchtlosen Verstreichens einer für die Beweisaufnahme bestimmten Frist nicht gestattet wurde, sind im Urteil anzuführen.
+(4) Versäumungs-, Verzicht- und Anerkenntnisurteile können in gekürzter Form und mit Benutzung einer Ausfertigung der Klage oder einer Rubrik ausgefertigt werden. Die näheren Vorschriften werden durch Verordnung erlassen.
+
 ## § 417a
 <!-- {"label":"§ 417a","id":"NOR12020555","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 

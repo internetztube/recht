@@ -392,11 +392,11 @@ Ort der Begehung
 (3) Unbeschadet der Abs. 1 und 2 gilt als Tatort für ein in einem Film begangenes Medieninhaltsdelikt jeder Ort, an dem der Film im Inland öffentlich vorgeführt worden ist.
 
 ## Art. 1 § 41
-<!-- {"label":"Art. 1 § 41","id":"NOR12012421","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
+<!-- {"label":"Art. 1 § 41","id":"NOR12014361","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 Ergänzende Verfahrensbestimmungen
 § 41. (1) Für das Strafverfahren und das selbständige Verfahren wegen eines Medieninhaltsdelikts gelten, soweit im folgenden nichts anderes bestimmt ist, die Bestimmungen der Strafprozeßordnung 1975.
-(2) Für die im Abs. 1 bezeichneten Verfahren ist das mit der Gerichtsbarkeit in Strafsachen betraute Landesgericht jenes Bundeslandes zuständig, in dem die Tat begangen worden ist. Das Landesgericht für Strafsachen Wien ist jedenfalls zuständig, wenn die mit Strafe bedrohte Handlung in einer inländischen oder ausländischen Rundfunksendung begangen wurde.
+(2) Für die im Abs. 1 bezeichneten Verfahren ist das mit der Gerichtsbarkeit in Strafsachen betraute Landesgericht zuständig, in dessen Sprengel die Tat begangen worden ist. Wurde die mit Strafe bedrohte Handlung in einer inländischen oder ausländischen Rundfunksendung begangen, so ist das Landesgericht für Strafsachen Wien, in Jugendstrafsachen der Jugendgerichtshof Wien zuständig.
 (3) Der Gerichtshof erster Instanz übt seine Tätigkeit in den im Abs. 1 bezeichneten Verfahren, wenn sonst nach Art und Höhe der angedrohten Strafe das Bezirksgericht zuständig wäre, durch den Einzelrichter aus. Dieser ist auch an Stelle des Geschwornen- und Schöffengerichtes zur Verhandlung und Entscheidung im selbständigen Verfahren zuständig.
 (4) In jedem Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz ist § 455 Abs. 3 StPO anwendbar.
 (5) In den im Abs. 1 bezeichneten Verfahren ist der Medieninhaber (Verleger) zur Hauptverhandlung zu laden. Er hat die Rechte des Beschuldigten; insbesondere steht ihm das Recht zu, alle Verteidigungsmittel wie der Beschuldigte vorzubringen und das Urteil in der Hauptsache anzufechten. Doch werden das Verfahren und die Urteilsfällung durch sein Nichterscheinen nicht gehemmt; auch kann er gegen ein in seiner Abwesenheit gefälltes Urteil keinen Einspruch erheben.
