@@ -451,6 +451,13 @@ für 2004: 1 950,70 €)
 § 24c. (1) Pflichtversicherte, deren Beitragsgrundlage auf Grund einer Beitragsgrundlagenoption nach § 23 Abs. 1a gebildet wird, haben einen Zusatzbeitrag im Ausmaß von 3% der Summe der von ihnen zu entrichtenden Beiträge zu leisten.
 (2) Alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
+## § 24d
+<!-- {"label":"§ 24d","id":"NOR40043367","since":"2004-01-01"} -->
+
+**Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
+§ 24d. (1) Die in der Krankenversicherung pflichtversicherten Erwerbstätigen und Pensionisten sowie die Bezieher von Übergangsgeld nach § 156 und freiwillig Versicherte haben einen Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40006038","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
@@ -3297,7 +3304,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 **ABSCHNITT IV**
 **Vermögensverwaltung**
 **Jahresvoranschlag und Gebarungsvorschaurechnung**
-§ 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag und im Zusammenhang damit vierteljährlich für den Bereich der Kranken- und Unfallversicherung eine rollierende Gebarungsvorschaurechnung zu erstellen.
+§ 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag und im Zusammenhang damit vierteljährlich für den Bereich der Kranken-, Unfall- und Pensionsversicherung eine rollierende Gebarungsvorschaurechnung zu erstellen.
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
 
 ## § 204
