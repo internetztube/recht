@@ -373,6 +373,12 @@ Zusatzprüfung(en): ................. Beurteilung: ...........“
 
 § 25. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die §§ 22 und 23.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12120577","since":"1993-10-01","amended_by":"BGBl. Nr. 671/1993"} -->
+
+§ 26. (1) § 1 Abs. 2 Z 8, § 2 Abs. 1 Z 5, § 3 Abs. 1 bis 10, § 6 Abs. 3 lit. b und c, § 9 Abs. 2, 3 und 4, § 20 Abs. 1 Z 3 und Abs. 14 sowie § 24 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) § 1 Abs. 2 und 5a, § 2 Abs. 1a und 2, § 2a, § 3 Abs. 6, 7, 9 und 9a, § 4 Abs. 1a, § 6 Abs. 1, 3, 4 und 6, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 3, § 12 Abs. 1, § 16 Abs. 2, 5 und 6, § 20 Abs. 1, 3, 5, 9, 12, 18 und 19, § 23a sowie die Anlagen 1, 3, 4, 8, 11 und 12 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 671/1993 treten mit 1. September 1993 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
 
