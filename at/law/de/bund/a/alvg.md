@@ -1153,7 +1153,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40003587","since":"2000-02-19","amended_by":"BGBl. I Nr. 15/2000"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40009818","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1207,6 +1207,8 @@ Strafbestimmungen
 (51) § 1 Abs. 1 lit. j, § 25 und § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Juli 1999 in Kraft.
 (52) § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit 1. August 1999 in Kraft und gilt für Geltendmachungen nach dem 31. Juli 1999.
 (53) § 6, § 21 Abs. 1 und 8, § 26 Abs. 5 bis 8, § 27, § 28, § 40 Abs. 1, § 44 Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
+(54) § 16 Abs. 1 und 4, § 42 Abs. 1 und § 43a Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
+(55) § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft und gilt auch für Personen, die am 30. Juni 2000 im Bezug von Arbeitslosengeld gemäß § 18 Abs. 2 lit. b stehen oder deren Anspruch auf eine solche Leistung an diesem Tag gemäß § 16 Abs. 1 ruht.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40003588","since":"2000-02-19","amended_by":"BGBl. I Nr. 15/2000"} -->
