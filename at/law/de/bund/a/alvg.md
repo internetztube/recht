@@ -725,10 +725,8 @@ ein Anspruch auf Wochengeld entstanden ist.
 ## Art. 2 § 32
 <!-- {"label":"Art. 2 § 32","id":"NOR12110582","since":"1996-01-01"} -->
 
-§ 32. (1) Mit 1. Jänner 1995 sind die Karenzurlaubsgeldwerte im Sinne des § 27 Abs. 1 bis 3 um jenen Betrag zu erhöhen, der der Erhöhung des Karenzurlaubsgeldwertes im Sinne des § 27 Abs. 1 um den Anpassungsfaktor (§ 108f ASVG) für das Kalenderjahr 1995 entspricht. Basis für diese Erhöhung sind die Karenzurlaubsgeldwerte des Jahres 1993.
-(2) Mit 1. Jänner 1996 sind die Karenzurlaubsgeldwerte im Sinne des § 27 Abs. 1 bis 3 um jenen Betrag zu erhöhen, der der Erhöhung des Karenzurlaubsgeldwertes im Sinne des § 27 Abs. 1 um den Anpassungsfaktor (§ 108f ASVG) für das Kalenderjahr 1996 entspricht. Basis für diese Erhöhung sind die Karenzurlaubsgeldwerte des Jahres 1995.
-(3) In den Folgejahren sind die geltenden Karenzurlaubsgeldwerte jeweils mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor dieses Kalenderjahres (§ 108f ASVG) zu vervielfachen.
-(4) Bei der Anwendung der Abs. 1 bis 3 sind die vervielfachten Beträge auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
+§ 32. (1) Mit Wirkung ab 1. Jänner 1996 und mit Wirkung ab 1. Jänner der folgenden Jahre ist das Karenzurlaubsgeld gemäß § 27 mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen.
+(2) Bei der Anwendung des Abs. 1 sind die vervielfachten Beträge auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
 
 ## Art. 2 § 32a
 <!-- {"label":"Art. 2 § 32a","id":"NOR12109069","since":"1994-07-01"} -->
