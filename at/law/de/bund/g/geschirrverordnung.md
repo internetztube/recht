@@ -13,11 +13,11 @@ language_status: "official"
 # Geschirrverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40256874","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
+<!-- {"label":"§ 1","id":"NOR12130808","since":"1994-10-13","amended_by":"BGBl. Nr. 823/1994"} -->
 
 § 1. Den in dieser Verordnung enthaltenen Verboten und Beschränkungen unterliegen
 - a) alle Geschirre und Geräte, die zur Gewinnung, Herstellung, Aufnahme, Aufbewahrung oder zum Transport von Lebensmitteln bestimmt sind, soweit sie mit Lebensmitteln in unmittelbare Berührung kommen,
-- b) Kinderspielzeug, das eine Nachbildung von Eß-, Trink- und Kochgeschirren darstellt, sowie Kinderspielzeug für Säuglinge und Kleinkinder (§ 9).
+(Anm.: lit. b aufgehoben durch BGBl. Nr. 823/1994)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12130809","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
@@ -84,13 +84,6 @@ aufzubewahren oder zu verpacken.
 <!-- {"label":"§ 8","id":"NOR12130815","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 8. Es ist verboten, Geschirre und Geräte aus Kautschuk oder Kunststoffen herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen, wenn sie die Lebensmittel in einer Weise verändern, daß diese die menschliche Gesundheit gefährden können.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR12130816","since":"1975-07-01"} -->
-
-§ 9. (1) Die im § 2 Abs. 1, im § 3 und im § 4 Abs. 1 für Geschirre und Geräte vorgesehenen Verbote finden auf die Herstellung, das gewerbsmäßige Feilhalten und Verkaufen von Kinderspielzeug, das eine Nachbildung von Eß-, Trink- und Kochgeschirren darstellt, Anwendung.
-(2) Es ist verboten, Kinderspielzeug im Sinne des Abs. 1 aus Zink, Zinklegierungen oder verzinktem Metall herzustellen, gewerbsmäßig feilzuhalten oder zu verkaufen.
-(3) Es ist verboten, Spielzeug für Säuglinge und Kleinkinder aus Kautschuk oder synthetischem Kautschuk der im § 7 Abs. 1 beschriebenen Beschaffenheit herzustellen, gewerbsmäßig feilzuhalten oder zu verkaufen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12130817","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
