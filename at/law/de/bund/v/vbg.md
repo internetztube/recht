@@ -1624,7 +1624,7 @@ Sonderausbildung
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12108711","since":"1994-05-21","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 76","id":"NOR12109163","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1639,6 +1639,9 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 1. § 59 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. September 1992,
 - 2. § 2c Abs. 2 und 10, § 5 Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 26 Abs. 2 Z 8, § 26 Abs. 2a bis 2e, 7 und 8, § 27, § 27e, § 27g Abs. 2, § 28 Abs. 1, § 28a Abs. 5, § 33, § 33a samt Überschrift, § 36 Abs. 4, § 40 Abs. 3 Z 2 lit. a, § 41 Abs. 1 und 5 Z 2 lit. a, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 48 Abs. 2, § 54 Abs. 1, § 61 Abs. 1, § 70 Abs. 1 und die Anlage zu § 26 Abs. 2a Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. Jänner 1994.
 (5) § 2b Abs. 2 und 2a, § 3 Abs. 1 Z 1 und Abs. 1a, § 6b samt Überschrift, § 34 Abs. 4, § 40 Abs. 2 und § 51 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 treten mit 1. Jänner 1994 in Kraft.
+(6) Es treten in Kraft:
+- 1. § 26 Abs. 2 Z 5, § 62, § 63 Abs. 1, § 68 und § 68a Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1995,
+- 2. § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1998.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
