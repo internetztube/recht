@@ -2591,12 +2591,9 @@ Ab 1. 1. 1999: Zu § 156b, BGBl. Nr. 54/1956)
 <!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
 
 **Artikel VII**
-**(Anm.: aus BGBl. Nr. 230/1988, zu §§ 42, 44 und 45, BGBl. Nr. 54/1956)**
-(1) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der in der Zeit vom 1. Juli 1979 bis einschließlich 31. Dezember 1987 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Dienstzulage, so tritt an die Stelle der Dienstzulage die Ergänzungszulage nach § 66 Abs. 14 des Richterdienstgesetzes bzw. nach § 42 Abs. 5 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes.
-(2) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der vor dem 1. Jänner 1988 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Verwendungszulage nach § 68a des Richterdienstgesetzes oder nach § 45 des Gehaltsgesetzes 1956, jeweils in der Fassung vor diesem Bundesgesetz bzw. nach Art. II Abs. 6 der 7. Pensionsgesetz-Novelle, BGBl. Nr. 558/1980, so ist diese Verwendungszulage auch ab dem 1. Jänner 1988 der Ermittlung des Ruhegenusses bzw. Versorgungsgenusses zugrunde zu legen.
-(3) Die Verwendungszulage nach Abs. 2 erhöht sich jeweils um den Hundertsatz, um den sich das Gehalt der Gehaltsstufe 1 der Gehaltsgruppe I der Richter erhöht.
-(4) Nebengebühren, die auf Grund der im Art. VIII Abs. 2 dieses Bundesgesetzes angeführten Verordnungen (Anm.: Das sind die Verordnung, BGBl. Nr. 240/1979, über die Pauschalierung der Überstundenvergütungen für Richteramtsanwärter und Richter sowie die Verordnung, BGBl. Nr. 241/1979, über die Pauschalierung der Überstundenvergütungen für Staatsanwälte) für Zeiträume nach dem 31. Dezember 1987 ausbezahlt worden sind, sind auf die nach § 68a des Richterdienstgesetzes bzw. nach § 44 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, gebührenden Dienstzulagen anzurechnen.
-(5) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz in der Fassung vor diesem Bundesgesetz, die für Zeiträume vor dem 1. Jänner 1988 erworben worden sind, bleiben unberührt.
+**(Anm.: aus BGBl. Nr. 372/1989, zu § 55 Abs. 1, BGBl. Nr. 54/1956)**
+(1) Lehrern an Volksschulen der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 3 LDG 1984 oder gemäß Anlage 1 Z 24.7 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstzulage gemäß Art. XII der 41. Gehaltsgesetz-Novelle, BGBl. Nr. 656/1983) und dem Gehalt eines Lehrers der Verwendungsgruppe L 2a 2 in derselben Gehaltsstufe.
+(2) Religionslehrern an Volksschulen der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 4 LDG 1984 oder gemäß Anlage 1 Z 24.8 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt eines Lehrers der Verwendungsgruppe L 2a 2 in derselben Gehaltsstufe.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161445","since":"1986-08-01"} -->
@@ -2625,16 +2622,9 @@ Auf die ab 1. Juli 1988 gemäß Art. IV Z 2 gebührenden Bezugsansprüche sind d
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161512","since":"1988-09-01"} -->
 
-Artikel X
-(Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes BGBl. Nr. 54/1956)
-(1) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
-(2) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
-(3) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
-(4) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
-(5) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
-(6) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
-(7) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
-(8) Wird ein Beamter gemäß Abs. 1 bis 7 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e des Gehaltsgesetzes 1956 ergibt. § 12a Abs. 9 letzter Satz des Gehaltsgesetzes 1956 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c des Gehaltsgesetzes 1956 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
+**Artikel X**
+**(Anm.: aus BGBl. Nr. 372/1989, zu § 55 Abs. 1, BGBl. Nr. 54/1956)**
+Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161475","since":"1988-07-01"} -->
