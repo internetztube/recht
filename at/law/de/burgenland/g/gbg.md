@@ -303,3 +303,9 @@ Mit dem Inkrafttreten dieses Gesetzes treten folgende Rechtsvorschriften außer 
 - 1. § 20 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 25/1997;
 - 2. § 12 des Eisenstädter Stadtrechts, LGBl. Nr. 38/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 7/1996;
 - 3. § 12 des Ruster Stadtrechts, LGBl. Nr. 39/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 8/1996.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"LBG40013451","since":"2002-01-16"} -->
+
+**Artikel III (laut LGBl. Nr. 13/2002)**
+(1) Artikel I tritt mit 1. Jänner 2002 in Kraft
