@@ -94,7 +94,7 @@ Dienststellenausschüsse
 (3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der Bundesbediensteten der Dienststelle am Tage der Ausschreibung der Wahl maßgebend. Hiebei sind jene Bundesbediensteten nicht zu berücksichtigen, die dienstzugeteilt sind. Diese Bundesbediensteten sind der Zahl der Bundesbediensteten jener Dienststelle zuzurechnen, der sie angehören. Eine Änderung der Zahl der Bundesbediensteten der Dienststelle ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12106102","since":"1991-09-01","amended_by":"BGBl. Nr. 179/1992"} -->
+<!-- {"label":"§ 9","id":"NOR12106103","since":"1991-11-27","amended_by":"BGBl. Nr. 179/1992"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -199,7 +199,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12105137","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 13","id":"NOR12105638","since":"1991-11-27","amended_by":"BGBl. Nr. 362/1991"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -395,7 +395,7 @@ Rechte und Pflichten der Personalvertreter
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12103052","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 27","id":"NOR12103220","since":"1991-11-27","amended_by":"BGBl. Nr. 148/1988"} -->
 
 § 27. (1) Ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
 (2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder zeitverpflichteter Soldat ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948 zu.
@@ -404,7 +404,8 @@ Rechte und Pflichten der Personalvertreter
 - 2. bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit
 auf den Vertreter sinngemäß anzuwenden, wenn die Vertretungstätigkeit mindestens zwei Wochen ununterbrochen gedauert hat und der Dienststellenleiter von Beginn und Ende der Vertretung ohne unnötigen Aufschub in Kenntnis gesetzt wurde.
 (4) Spricht sich der Ausschuß gegen die Kündigung oder Entlassung aus (Abs. 2), so geht die Zuständigkeit, das Dienstverhältnis durch Kündigung oder Entlassung zu beenden, auf den Leiter der Zentralstelle über. Dieser hat sich vor dem Ausspruch der Kündigung oder Entlassung mit dem für den Bediensteten zuständigen Zentralausschuß (Zentralwahlausschuß) zu beraten.
-(5) Wird ein Universitäts- bzw. Hochschulassistent zum Personalvertreter gewählt und würde seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis unter der Voraussetzung einer entsprechenden einem Weiterbestellungsantrag gleichzuhaltenden Erklärung des Universitäts- bzw. Hochschulassistenten jeweils um einen neuerlichen Weiterbestellungszeitraum im Sinne des § 6 Abs. 3 bzw. 4 des Hochschulassistentengesetzes 1962 jedenfalls aber nicht länger als bis zum Ablauf eines Jahres nach dem Ende der Funktion als Personalvertreter. Eine Verlängerung über die im § 6 Abs. 6 des Hochschulassistentengesetzes 1962 festgesetzten Fristen tritt nur ein, wenn der betreffende Universitäts- bzw. Hochschulassistent die im § 6 Abs. 6 lit. a bzw. lit. b des Hochschulassistentengesetzes 1962 genannten Bedingungen erfüllt. Im Falle des § 6 Abs. 5 des Hochschulassistentengesetzes 1962 wird das Dienstverhältnis nicht verlängert.
+(5) Wird ein Universitäts(Hochschul)assistent im zeitlich befristeten Dienstverhältnis zum Personalvertreter gewählt und würde seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis um die Zeit der Ausübung der Funktion als Personalvertreter, höchstens aber bis zu dem im § 175 Abs. 4 BDG 1979 oder im § 189 Abs. 1 oder Abs. 2 Z 2 BDG 1979 angeführten Höchstausmaß der Gesamtverwendungsdauer.
+(6) Abs. 5 gilt für die Vertragsassistenten mit der Maßgabe, daß die Gesamtverwendungsdauer das im § 51 Abs. 3 Z 2 und 3 des Vertragsbedienstetengesetzes 1948 sowie das im § 52 Abs. 2 des Vertragsbedienstetengesetzes 1948 angeführte Höchstausmaß nicht überschreiten darf.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12103053","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
