@@ -675,15 +675,6 @@ Studienbeihilfe während Auslandsstudien
 § 53. (1) Studierende an Universitäten, Kunsthochschulen und Theologischen Lehranstalten haben während eines Auslandsstudiums in der Dauer von höchstens vier Semestern weiterhin Anspruch auf Studienbeihilfe.
 (2) Studierende an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, Land- und forstwirtschaftlichen berufspädagogischen Akademien und von Fachhochschul-Studiengängen haben während eines Auslandsstudiums in der Dauer von höchstens zwei Semestern weiterhin Anspruch auf Studienbeihilfe.
 
-## § 53a
-<!-- {"label":"§ 53a","id":"NOR12125531","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
-
-**3. Abschnitt**
-**Förderung von Auslandsstudien**
-**Studienbeihilfe während Auslandsstudien**
-§ 53a. (1) Studierende an Universitäten, Kunsthochschulen und Theologischen Lehranstalten haben während eines Auslandsstudiums in der Dauer von höchstens vier Semestern weiterhin Anspruch auf Studienbeihilfe.
-(2) Studierende an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, Land- und forstwirtschaftlichen berufspädagogischen Akademien und von Fachhochschul-Studiengängen haben während eines Auslandsstudiums in der Dauer von höchstens zwei Semestern weiterhin Anspruch auf Studienbeihilfe.
-
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12125532","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
 
