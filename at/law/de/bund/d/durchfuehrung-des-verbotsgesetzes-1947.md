@@ -330,6 +330,11 @@ language_status: "official"
 
 § 49. Der Antrag, einem belasteten Künstler (§ 18, lit. p, des Verbotsgesetzes 1947) die weitere Berufsausübung zu gestatten, kann vom Bundesministerium für Unterricht, den Ämtern der Landesregierungen, der Berufsvertretung des Belasteten, von seinem Dienstgeber oder von ihm selbst bei der Kommission gestellt werden.
 
+## § 50
+<!-- {"label":"§ 50","id":"NOR12003630","since":"1947-06-03","amended_by":"BGBl. Nr. 102/1947"} -->
+
+§ 50. Der Antrag auf Ausschluß eines Künstlers vom öffentlichen Auftreten ((§ 19, Abs. (1), lit. l, des Verbotsgesetzes 1947)) kann vom Bundesministerium für Unterricht, vom Bundesministerium für Inneres (Generaldirektion für die öffentliche Sicherheit), von den Sicherheitsdirektionen, von den Ämtern der Landesregierungen und von der Berufsvertretung des Minderbelasteten gestellt werden.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12003631","since":"1947-04-19"} -->
 
@@ -371,6 +376,11 @@ language_status: "official"
 **Abschnitt VII**
 **Schlußbestimmungen.**
 § 57. Soweit in dieser Verordnung keine Sonderbestimmungen enthalten sind, sind die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes (AVG.) anzuwenden.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12003638","since":"1947-06-03","amended_by":"BGBl. Nr. 102/1947"} -->
+
+§ 58. Die NS.-Registr.-Vdg. vom 11. Juni 1945, St. G. Bl. Nr. 18, die 2. NS.-Registr.-Vdg. vom 30. Juni 1945, St. G. Bl. Nr. 40, die 3. Durchführungsverordnung zum Verbotsgesetz vom 22. August 1945, St. G. Bl. Nr. 131, und die 4. Durchführungsverordnung zum Verbotsgesetz vom 24. Jänner 1946, B. G. Bl. Nr. 24, treten außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12003639","since":"1947-04-19"} -->
