@@ -199,9 +199,9 @@ Beschäftigungsverbote nach der Entbindung
 (3) Wird der Ablauf des Arbeitsverhältnisses gemäß Abs. 1 gehemmt, so besteht bei einem Beschäftigungsverbot gemäß den §§ 4 oder 6 Anspruch auf Wochengeld gemäß den Bestimmungen des ASVG.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40022135","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40052554","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-§ 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 5, 15d Abs. 1 erster Satz in Verbindung mit Abs. 5 und § 15h Abs. 11 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
+§ 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 5, 15d Abs. 1 erster Satz in Verbindung mit Abs. 5 und § 15n Abs. 1 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40052555","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
@@ -282,9 +282,9 @@ und die mit dem Kind im selben Haushalt lebt, hat Anspruch auf Karenz.
 (4) Die §§ 10, 11, 12 Abs. 1, 2 und 4, 13 und 16 sind auf Karenz nach Abs. 1 und 3 mit der Maßgabe anzuwenden, dass anstelle der Bekanntgabe der Schwangerschaft (§ 10 Abs. 2) die Mitteilung von der Annahme an Kindes Statt oder von der Übernahme in Pflege tritt; in beiden Fällen muss mit der Mitteilung das Verlangen auf Gewährung einer Karenz verbunden sein.
 
 ## § 15d
-<!-- {"label":"§ 15d","id":"NOR40022208","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15d","id":"NOR40052557","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Karenz bei Verhinderung des Vaters
+**Karenz bei Verhinderung des Vaters**
 § 15d. (1) Ist der Vater, Adoptiv- oder Pflegevater durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, so ist der Dienstnehmerin auf ihr Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes eine Karenz zu gewähren. Dasselbe gilt bei Verhinderung eines Vaters, Adoptiv- oder Pflegevaters, der zulässigerweise nach Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nimmt.
 (2) Ein unvorhersehbares und unabwendbares Ereignis liegt nur vor bei:
 - 1. Tod,
@@ -294,7 +294,7 @@ Karenz bei Verhinderung des Vaters
 - 5. Wegfall des gemeinsamen Haushaltes des Vaters, Adoptiv- oder Pflegevaters mit dem Kind oder der Betreuung des Kindes.
 (3) Die Dienstnehmerin hat Beginn und voraussichtliche Dauer der Karenz unverzüglich bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 (4) Der Anspruch auf Karenz steht auch dann zu, wenn die Dienstnehmerin bereits Karenz verbraucht, eine vereinbarte Teilzeitbeschäftigung angetreten oder beendet oder für einen späteren Zeitpunkt Karenz oder Teilzeitbeschäftigung angemeldet hat.
-(5) Besteht Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 nicht bereits auf Grund anderer Bestimmungen dieses Bundesgesetzes, so beginnt der Kündigungs- und Entlassungsschutz bei Inanspruchnahme einer Karenz oder einer vereinbarten Teilzeitbeschäftigung wegen Verhinderung des Vaters mit der Meldung und endet vier Wochen nach Beendigung der Karenz oder der Teilzeitbeschäftigung.
+(5) Besteht Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 nicht bereits auf Grund anderer Bestimmungen dieses Bundesgesetzes, so beginnt der Kündigungs- und Entlassungsschutz bei Inanspruchnahme einer Karenz oder einer Teilzeitbeschäftigung wegen Verhinderung des Vaters mit der Meldung und endet vier Wochen nach Beendigung der Karenz oder der Teilzeitbeschäftigung.
 
 ## § 15e
 <!-- {"label":"§ 15e","id":"NOR40022209","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -323,7 +323,7 @@ Karenz bei Verhinderung des Vaters
 §15g. Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Betriebsgeschehnisse, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere Konkurs, Ausgleich, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
 
 ## § 15h
-<!-- {"label":"§ 15h","id":"NOR40052558","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 15h","id":"NOR40052559","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 Abschnitt 6
 Teilzeitbeschäftigung und Änderung der Lage der
@@ -348,40 +348,99 @@ Teilzeitbeschäftigung
 (11) Der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. Dasselbe gilt während eines Rechtsstreites gemäß Abs. 7.
 
 ## § 15i
-<!-- {"label":"§ 15i","id":"NOR40022213","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15i","id":"NOR40052560","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Teilzeitbeschäftigung der Adoptiv- oder Pflegemutter
-§ 15i. (1) Wird anstelle von Karenz Teilzeitbeschäftigung in Anspruch genommen, beträgt die zulässige Dauer der Teilzeitbeschäftigung die doppelte Anzahl der nicht in Anspruch genommenen Monate einer Karenz gemäß § 15c.
-(2) Die Teilzeitbeschäftigung kann
-- 1. unmittelbar mit der Annahme oder Übernahme des Kindes, allein oder gleichzeitig mit dem Vater, oder
-- 2. im Anschluss an eine Karenz oder
-- 3. im Anschluss an eine Teilzeitbeschäftigung des Vaters
-beginnen.
-(3) Im Fall des Abs. 2 Z 1 hat die Dienstnehmerin Beginn und Dauer der Teilzeitbeschäftigung ihrem Dienstgeber unverzüglich bekannt zu geben; in den Fällen des Abs. 2 Z 2 oder 3 spätestens drei Monate vor Ende der Karenz oder vor Ende der Teilzeitbeschäftigung des Vaters.
-(4) Im Übrigen ist § 15h anzuwenden.
+**Vereinbarte Teilzeitbeschäftigung**
+§ 15i. Die Dienstnehmerin, die keinen Anspruch auf Teilzeitbeschäftigung nach § 15h Abs. 1 oder 4 hat, kann mit dem Dienstgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren.
 
 ## § 15j
-<!-- {"label":"§ 15j","id":"NOR40022218","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15j","id":"NOR40052561","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Spätere Geltendmachung der Karenz
-§ 15j. (1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keine Karenz für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nehmen.
-(2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
+**Gemeinsame Bestimmungen zur Teilzeitbeschäftigung**
+§ 15j. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 15h und 15i ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
+(2) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens drei Monate dauern.
+(3) Die Teilzeitbeschäftigung kann frühestens im Anschluss an die Frist gemäß § 5 Abs. 1 und 2, einen daran anschließenden Gebührenurlaub oder eine Dienstverhinderung wegen Krankheit (Unglücksfall) angetreten werden. In diesem Fall hat die Dienstnehmerin dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 5 Abs. 1 bekannt zu geben.
+(4) Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zu einem späteren Zeitpunkt anzutreten, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß § 5 Abs. 1 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat die Dienstnehmerin die Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 5 Abs. 1 bekannt zu geben.
+(5) Die Dienstnehmerin kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Sie hat dies dem Dienstgeber schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(6) Der Dienstgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies der Dienstnehmerin schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(7) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren der Dienstnehmerin sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
+(8) Der Dienstgeber ist verpflichtet, der Dienstnehmerin auf deren Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Die Dienstnehmerin hat diese Bestätigung mit zu unterfertigen.
+(9) Die Teilzeitbeschäftigung der Dienstnehmerin endet vorzeitig mit der Inanspruchnahme einer Karenz oder Teilzeitbeschäftigung nach diesem Bundesgesetz für ein weiteres Kind.
 
 ## § 15k
-<!-- {"label":"§ 15k","id":"NOR40033110","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 15k","id":"NOR40052562","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
+**Verfahren beim Anspruch auf Teilzeitbeschäftigung**
+§ 15k. (1) In Betrieben, in denen ein für die Dienstnehmerin zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen der Dienstnehmerin den Verhandlungen über Beginn, Dauer, Ausmaß oder Lage der Teilzeitbeschäftigung beizuziehen. Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, können im Einvernehmen zwischen Dienstnehmerin und Dienstgeber Vertreter der gesetzlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber den Verhandlungen beigezogen werden. Der Dienstgeber hat das Ergebnis der Verhandlungen schriftlich aufzuzeichnen. Diese Ausfertigung ist sowohl vom Dienstgeber als auch von der Dienstnehmerin zu unterzeichnen; eine Ablichtung ist der Dienstnehmerin auszuhändigen.
+(2) Kommt binnen vier Wochen ab Bekanntgabe keine Einigung über Beginn, Dauer, Ausmaß oder Lage der Teilzeitbeschäftigung zu Stande, kann die Dienstnehmerin die Teilzeitbeschäftigung zu den von ihr bekannt gegebenen Bedingungen antreten, sofern der Dienstgeber nicht binnen weiterer zwei Wochen beim zuständigen Arbeits- und Sozialgericht einen Antrag nach § 433 Abs. 1 ZPO zur gütlichen Einigung gegebenenfalls im Rahmen eines Gerichtstages stellt. Dem Antrag ist das Ergebnis der Verhandlungen nach Abs. 1 anzuschließen.
+(3) Kommt binnen vier Wochen ab Einlangen des Antrags beim Arbeits- und Sozialgericht keine gütliche Einigung zu Stande, hat der Dienstgeber binnen einer weiteren Woche die Dienstnehmerin auf Einwilligung in die von ihm vorgeschlagenen Bedingungen der Teilzeitbeschäftigung beim zuständigen Arbeits- und Sozialgericht zu klagen, andernfalls kann die Dienstnehmerin die Teilzeitbeschäftigung zu den von ihr bekannt gegebenen Bedingungen antreten. Findet der Vergleichsversuch erst nach Ablauf von vier Wochen statt, beginnt die Frist für die Klagseinbringung mit dem auf den Vergleichsversuch folgenden Tag. Das Arbeits- und Sozialgericht hat der Klage des Dienstgebers dann stattzugeben, wenn die betrieblichen Erfordernisse die Interessen der Dienstnehmerin überwiegen. Gibt das Arbeits- und Sozialgericht der Klage des Dienstgebers nicht statt, wird die von der Dienstnehmerin beabsichtigte Teilzeitbeschäftigung mit der Rechtskraft des Urteils wirksam.
+(4) Beabsichtigt die Dienstnehmerin eine Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung, ist Abs. 1 anzuwenden. Kommt binnen vier Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Dienstgeber binnen einer weiteren Woche dagegen Klage beim zuständigen Arbeits- und Sozialgericht erheben. Bringt der Dienstgeber keine Klage ein, wird die von der Dienstnehmerin bekannt gegebene Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung wirksam. Das Arbeits- und Sozialgericht hat der Klage dann stattzugeben, wenn die betrieblichen Erfordernisse gegenüber den Interessen der Dienstnehmerin im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
+(5) Beabsichtigt der Dienstgeber eine Änderung der Teilzeitbeschäftigung oder eine vorzeitige Beendigung, ist Abs. 1 anzuwenden. Kommt binnen vier Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Dienstgeber binnen einer weiteren Woche Klage auf die Änderung oder vorzeitige Beendigung beim Arbeits- und Sozialgericht erheben, andernfalls die Teilzeitbeschäftigung unverändert bleibt. Das Arbeits- und Sozialgericht hat der Klage dann stattzugeben, wenn die betrieblichen Erfordernisse gegenüber den Interessen der Dienstnehmerin im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
+(6) In Rechtsstreitigkeiten nach Abs. 3 bis 5 steht keiner Partei ein Kostenersatzanspruch an die andere zu. Gegen ein Urteil des Gerichtes erster Instanz ist eine Berufung nicht zulässig und sind – unabhängig vom Wert des Streitgegenstandes – Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 Abs. 1 Z 1, 4 und 6 ZPO anfechtbar.
+
+## § 15l
+<!-- {"label":"§ 15l","id":"NOR40052563","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+
+**Verfahren bei der vereinbarten Teilzeitbeschäftigung**
+§ 15l. (1) In Betrieben, in denen ein für die Dienstnehmerin zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen der Dienstnehmerin den Verhandlungen über die Teilzeitbeschäftigung, deren Beginn, Dauer, Lage und Ausmaß beizuziehen.
+(2) Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, so kann die Dienstnehmerin den Dienstgeber auf Einwilligung in eine Teilzeitbeschäftigung einschließlich deren Beginn, Dauer, Lage und Ausmaß klagen. Das Arbeits- und Sozialgericht hat die Klage insoweit abzuweisen, als der Dienstgeber aus sachlichen Gründen die Einwilligung in die begehrte Teilzeitbeschäftigung verweigert hat.
+(3) Beabsichtigt die Dienstnehmerin eine Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung, ist Abs. 1 anzuwenden. Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann die Dienstnehmerin binnen einer weiteren Woche Klage auf eine Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung beim zuständigen Arbeits- und Sozialgericht erheben. Das Arbeits- und Sozialgericht hat die Klage dann abzuweisen, wenn die betrieblichen Erfordernisse gegenüber den Interessen der Dienstnehmerin im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
+(4) Beabsichtigt der Dienstgeber eine Änderung der Teilzeitbeschäftigung oder eine vorzeitige Beendigung, ist Abs. 1 anzuwenden. Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Dienstgeber binnen einer weiteren Woche Klage auf eine Änderung oder vorzeitige Beendigung beim zuständigen Arbeits- und Sozialgericht erheben, andernfalls die Teilzeitbeschäftigung unverändert bleibt. Das Arbeits- und Sozialgericht hat der Klage dann stattzugeben, wenn die betrieblichen Erfordernisse gegenüber den Interessen der Dienstnehmerin im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
+(5) § 15k Abs. 6 ist anzuwenden.
+
+## § 15m
+<!-- {"label":"§ 15m","id":"NOR40052564","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+
+**Karenz an Stelle von Teilzeitbeschäftigung**
+§ 15m. (1) Kommt zwischen der Dienstnehmerin und dem Dienstgeber keine Einigung über eine Teilzeitbeschäftigung nach den §§ 15h und 15i zu Stande, kann die Dienstnehmerin dem Dienstgeber binnen einer Woche bekannt geben, dass sie
+- 1. an Stelle der Teilzeitbeschäftigung oder
+- 2. bis zur Entscheidung des Arbeits- und Sozialgerichtes Karenz, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes, in Anspruch nimmt.
+(2) Gibt das Gericht der Klage des Dienstgebers in einem Rechtsstreit nach § 15k Abs. 3 statt oder der Klage der Dienstnehmerin nach § 15l Abs. 2 nicht statt, kann die Dienstnehmerin binnen einer Woche nach Zugang des Urteils dem Dienstgeber bekannt geben, dass sie Karenz längstens bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nimmt.
+
+## § 15n
+<!-- {"label":"§ 15n","id":"NOR40052565","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+
+**Kündigungs- und Entlassungsschutz bei einer Teilzeitbeschäftigung**
+§ 15n. (1) Der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 beginnt grundsätzlich mit der Bekanntgabe, frühestens jedoch vier Monate vor dem beabsichtigten Antritt der Teilzeitbeschäftigung. Er dauert bis vier Wochen nach dem Ende der Teilzeitbeschäftigung, längstens jedoch bis vier Wochen nach dem Ablauf des vierten Lebensjahres des Kindes. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Verfahrens nach den §§ 15k und 15l.
+(2) Dauert die Teilzeitbeschäftigung länger als bis zum Ablauf des vierten Lebensjahres des Kindes oder beginnt sie nach dem Ablauf des vierten Lebensjahres des Kindes, kann eine Kündigung wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Teilzeitbeschäftigung bei Gericht angefochten werden. § 105 Abs. 5 ArbVG ist anzuwenden.
+(3) Wird während der Teilzeitbeschäftigung ohne Zustimmung des Dienstgebers eine weitere Erwerbstätigkeit aufgenommen, kann der Dienstgeber binnen acht Wochen ab Kenntnis entgegen Abs. 1 und 2 eine Kündigung wegen dieser Erwerbstätigkeit aussprechen.
+
+## § 15o
+<!-- {"label":"§ 15o","id":"NOR40052566","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+
+**Teilzeitbeschäftigung der Adoptiv- oder Pflegemutter**
+§ 15o. Die §§ 15h bis 15n gelten auch für eine Adoptiv- oder Pflegemutter mit der Maßgabe, dass die Teilzeitbeschäftigung frühestens mit der Annahme oder der Übernahme des Kindes beginnen kann. Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zum frühest möglichen Zeitpunkt, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage unverzüglich bekannt zu geben.
+
+## § 15p
+<!-- {"label":"§ 15p","id":"NOR40052567","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+
+**Änderung der Lage der Arbeitszeit**
+§ 15p. Die §§ 15h bis 15o sind auch für eine von der Dienstnehmerin beabsichtigte Änderung der Lage der Arbeitszeit mit der Maßgabe anzuwenden, dass das Ausmaß der Arbeitszeit außer Betracht bleibt.
+
+## § 15q
+<!-- {"label":"§ 15q","id":"NOR40052568","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+
+**Spätere Geltendmachung der Karenz**
+§ 15q. (1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keine Karenz für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nehmen.
+(2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
+
+## § 15r
+<!-- {"label":"§ 15r","id":"NOR40052569","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+
+**Abschnitt 7**
+Sonstige Bestimmungen
 Austritt aus Anlass der Geburt eines Kindes
-§ 15k. Die Dienstnehmerin kann
+§ 15r. Die Dienstnehmerin kann
 - 1. nach der Geburt eines lebenden Kindes während der Schutzfrist nach § 5 Abs. 1,
 - 2. nach der Annahme eines Kindes, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15c Abs. 1 Z 1) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2) innerhalb von acht Wochen,
-- 3. bei Inanspruchnahme einer Karenz nach §§ 15, 15a, 15c, 15d oder 15j bis spätestens drei Monate vor Ende der Karenz
+- 3. bei Inanspruchnahme einer Karenz nach §§ 15, 15a, 15c, 15d oder 15q bis spätestens drei Monate vor Ende der Karenz
 ihren vorzeitigen Austritt aus dem Dienstverhältnis erklären.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12117711","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40052570","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-Dienst(Werks)wohnung
-§ 16. Vereinbarungen, durch die der Anspruch der Dienstnehmerin auf eine beigestellte Dienst(Werks)wohnung oder sonstige Unterkunft berührt wird, müssen während der Dauer des Kündigungs- und Entlassungsschutzes gemäß §§ 10, 12, 15 Abs. 4, 15a Abs. 4 und 5, 15c Abs. 4, 15d Abs. 5 und 15g Abs. 10 und 11 um rechtswirksam zu sein, vor Gericht (§ 92 ASGG) nach Rechtsbelehrung der Dienstnehmerin getroffen werden.
+**Dienst(Werks)wohnung**
+§ 16. Vereinbarungen, durch die der Anspruch der Dienstnehmerin auf eine beigestellte Dienst(Werks)wohnung oder sonstige Unterkunft berührt wird, müssen während der Dauer des Kündigungs- und Entlassungsschutzes gemäß §§ 10, 12, 15 Abs. 4, 15a Abs. 4 und 5, 15c Abs. 4, 15d Abs. 5, 15n Abs. 1, um rechtswirksam zu sein, vor Gericht (§ 92 ASGG) nach Rechtsbelehrung der Dienstnehmerin getroffen werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40052571","since":"2004-06-23"} -->
@@ -404,9 +463,9 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet: „In § 18 wird das Zitat „Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86“ durch das Zitat „Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948“ ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12110938","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 18a","id":"NOR40052573","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
-§ 18a. (1) § 2a Abs. 5 ist für Dienststellen, die nicht unter den II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, fallen, mit der Maßgabe anzuwenden, daß an die Stelle des Betriebsrates die Personalvertretung tritt.
+§ 18a. (1) §§ 2a Abs. 5, 15k Abs. 1 und 15l Abs. 1 ist für Dienststellen, die nicht unter den II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, fallen, mit der Maßgabe anzuwenden, daß an die Stelle des Betriebsrates die Personalvertretung tritt.
 (2) § 2b Abs. 1 und Abs. 2 Satz 1 ist für öffentlich-rechtliche Dienstnehmerinnen mit der Maßgabe anzuwenden, daß die Dienstnehmerin an einem ihrer bisherigen dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz zu verwenden ist.
 
 ## § 19
@@ -436,7 +495,7 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 (2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40048857","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40052574","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
@@ -445,7 +504,7 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 (5) § 15f Abs. 1 dritter Satz ist nicht anzuwenden. Soweit in dienst- und besoldungsrechtlichen Vorschriften nicht anderes bestimmt ist, bleiben Zeiten einer Karenz nach diesem Bundesgesetz bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht.
 (6) §§ 15e Abs. 2, 15h und 15i sind auf Lehrerinnen, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamtinnen des Schulaufsichtsdienstes nicht anzuwenden.
 (7) Eine Beschäftigung im Sinne des § 15e Abs. 3 bedarf der Genehmigung durch die Dienstbehörde (Personalstelle). § 56 Abs. 4 BDG 1979 ist anzuwenden.
-(8) § 15h Abs. 1, 7 und 11 letzter Satz ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985) und Klassenlehrerinnen nicht anzuwenden. Die übrigen Bestimmungen der §§ 15h und 15i sind auf diese Beamtinnen mit folgenden Abweichungen anzuwenden:
+(8) § 15h Abs. 1 ist auf Bundesbeamtinnen, Landeslehrerinnen (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrerinnen (§ 1 LLDG 1985) und Klassenlehrerinnen mit der Maßgabe anzuwenden, dass diese Beamtinnen einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 15h Abs. 1 betreffend Ausmaß und Lage der Teilzeitbeschäftigung und § 15j Abs. 5 und 6 sind mit folgenden Abweichungen anzuwenden:
 - 1. Eine Teilzeitbeschäftigung ist im Ausmaß einer Herabsetzung
   - a) bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) oder
   - b) unter die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) für die beantragte Dauer, während der die Mutter Anspruch auf Kinderbetreuungsgeld hat,
@@ -456,27 +515,34 @@ zu gewähren.
 liegen.
 - 3. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn die Beamtin infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
 - 4. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
-- 5. Im § 15h Abs. 10 und 11 ist die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 ergeben.
+- 5. Im § 15n Abs. 1 ist die Verweisung auf die §§ 10 und 12 mit
+den
+Änderungen anzuwenden, die sich aus den §§ 20 bis 22 ergeben.
 - 6. Bei der stundenmäßigen Festlegung der Zeiträume, in denen die Beamtin Dienst zu versehen hat, ist auf die persönlichen Verhältnisse der Beamtin, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, so weit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
 - 7. Die Dienstbehörde kann auf Antrag der Beamtin eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
   - a) der Grund für die Teilzeitbeschäftigung weggefallen ist und
   - b) keine wichtigen dienstlichen Interessen entgegenstehen.
 - 8. Auf Landeslehrerinnen, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 47 Abs. 3 und 3a LDG 1984 anzuwenden.
-(9) Lassen bei den in Abs. 8 angeführten Beamtinnen die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrerinnen an Unterrichtsstunden) nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
+(9) Lassen bei den in Abs. 8 angeführten Beamtinnen die besonderen
+Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrerinnen an Unterrichtsstunden) nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
 (10) Eine im Abs. 8 angeführte Beamtin kann über die für sie maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrerinnen ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrerinnen nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
-(11) § 15h Abs. 1, 7 und 11 letzter Satz ist auf Richteramtsanwärterinnen und Richterinnen nicht anzuwenden. Die übrigen Bestimmungen der §§ 15h und 15i sind auf Richteramtsanwärterinnen und Richterinnen mit folgenden Abweichungen anzuwenden:
+(11) § 15h Abs. 1 ist auf Richteramtsanwärterinnen und Richterinnen mit der Maßgabe anzuwenden, dass sie Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben.
+Die Bestimmungen des § 15h Abs. 1 betreffend Ausmaß der Teilzeitbeschäftigung und des § 15j Abs. 5 und 6 sind auf Richteramtsanwärterinnen und Richterinnen mit folgenden Abweichungen
+anzuwenden:
 - 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
 - 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
 RDG.
-(12) §§ 15h und 15i sind auf die übrigen von den Abs. 6, 8 und 11 nicht erfassten Bediensteten mit der Maßgabe anzuwenden, dass
+(12) Auf die übrigen von den Abs. 6, 8 und 11 nicht erfassten Bediensteten ist § 15n Abs. 2 letzter Satz nicht und §§ 15h und 15i mit der Maßgabe anzuwenden, dass
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn die Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
-- 2. im § 15h Abs. 10 und 11 die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 ergeben.
+- 2. im § 15n Abs. 1 die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 ergeben.
 (13) § 15f Abs. 4 ist nicht anzuwenden. Wird der gemeinsame Haushalt der Mutter mit dem Kind aufgehoben, so endet die Karenz nach diesem Bundesgesetz. Die Bedienstete gilt ab diesem Zeitpunkt bis zum Ende der ursprünglich nach diesem Bundesgesetz gewährten Karenz als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat die Bedienstete vorzeitig den Dienst anzutreten.
 (14) § 15e Abs. 2 ist auf Richterinnen nicht anzuwenden.
-(15) § 15k ist nicht anzuwenden auf
+(15) § 15r ist nicht anzuwenden auf
 - 1. öffentlich-rechtliche Dienstnehmerinnen und
 - 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas
 anderes angeordnet wird.
+(16) §§ 15i, 15k, 15n Abs. 2 letzter Satz und 15p sind auf öffentlich-rechtliche Dienstnehmerinnen nicht anzuwenden.
+(17) § 15m ist auf Beamtinnen mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß Abs. 8 Z 3 die Dienstnehmerin an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Bescheiderlassung Karenz beanspruchen kann.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40052575","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
