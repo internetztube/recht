@@ -46,7 +46,7 @@ Kärnten ............................................... Anlage 4
 § 4. Artikel I § 1, § 3 und die Anlagen 1 bis 3 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 451/1995 sowie der Entfall des Artikels I § 2 durch die Verordnung BGBl. Nr. 451/1995 treten mit 1. September 1995 in Kraft.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40030036","since":"2001-09-01","amended_by":"BGBl. II Nr. 333/2001"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40041594","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 § 5. (1) Anlage 1 vierter Teil Abschnitt C sowie siebenter Teil Abschnitt B dieser Verordnung in der Fassung der Verordnung 356/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Anlagen 1 vierter und siebenter Teil, 2 siebenter Teil und 3 siebenter Teil dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 303/1998 treten wie folgt in Kraft:
@@ -67,6 +67,7 @@ Ablauf des 31. August 2000, hinsichtlich der 2. Klasse mit
 Ablauf des 31. August 2001, hinsichtlich der 3. Klasse mit
 Ablauf des 31. August 2002 und hinsichtlich der 4. Klasse mit Ablauf des 31. August 2003 außer Kraft.
 (5) Anlage 1 erster, zweiter, dritter, vierter, sechster, siebenter und achter Teil dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 333/2001 tritt mit 1. September 2001 in Kraft.
+(6) Die Anlagen 1, 2, 3 und 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 treten mit 1. September 2003 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40027549","since":"1966-07-16"} -->
