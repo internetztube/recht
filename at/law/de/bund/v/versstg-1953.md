@@ -36,10 +36,10 @@ language_status: "official"
 (2) Als Versicherungsvertrag gilt nicht ein Vertrag, durch den der Versicherer sich verpflichtet, für den Versicherungsnehmer Bürgschaft oder sonstige Sicherheit zu leisten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056043","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40062777","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Versicherungsentgelt**
-§ 3. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Als Versicherungsentgelt gelten weiters Pensionskassenbeiträge an Pensionskassen im Sinne des Pensionskassengesetzes, ausgenommen die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes. Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
+§ 3. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Als Versicherungsentgelt gelten weiters Pensionskassenbeiträge an Pensionskassen im Sinne des Pensionskassengesetzes sowie Beiträge zu ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, ausgenommen die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 18i des Versicherungsaufsichtsgesetzes oder Übertragungsbeträge an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes. Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
@@ -99,14 +99,14 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40041902","since":"2003-06-12","amended_by":"BGBl. I Nr. 33/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40062778","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen:
   - a) 11 vH des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundene Lebensversicherungen auf den Er- oder den Er- und Ablebensfall mit einer Höchstlaufzeit von weniger als zehn Jahren, wenn keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
   - b) 4 vH des Versicherungsentgeltes in allen übrigen Fällen,
-- 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes sowie bei der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 2,5 vH der Beiträge,
+- 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes und bei ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, bei der betrieblichen Kollektivversicherung im Sinne des § 18f des Versicherungsaufsichtsgesetzes sowie bei der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 2,5 vH der Beiträge,
 - 3. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
 - 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 11 vH des Versicherungsentgeltes.
 (1a) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 vH, wenn
@@ -120,9 +120,9 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 - a) Krafträdern um 0,022 Euro je Kubikzentimeter Hubraum;
 - b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, um 0,55 Euro je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens um 5,50 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen höchstens aber um 60 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
 - 2. Die motorbezogene Versicherungssteuer gemäß Z 1 erhöht sich, wenn das Versicherungsentgelt
-  - - halbjährlich zu entrichten ist, um 6%;
-  - - vierteljährlich zu entrichten ist, um 8%;
-  - - monatlich zu entrichten ist, um 10%.
+  - – halbjährlich zu entrichten ist, um 6%;
+  - – vierteljährlich zu entrichten ist, um 8%;
+  - – monatlich zu entrichten ist, um 10%.
 (Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
 - 4. Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
@@ -179,7 +179,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 § 11. Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40018866","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40062779","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -212,23 +212,17 @@ Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
   - d) Versicherungsentgelte gemäß lit. b entfällt, bei Aufforderung an den Versicherer zu entrichten. Die §§ 38 und 39 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Abweichend von § 8 Abs. 1 hat der Versicherer die motorbezogene Versicherungssteuer gemäß lit. c spätestens am 15. September 2000 (Fälligkeitstag) und die motorbezogene Versicherungssteuer gemäß lit. d spätestens am 15. November 2000 (Fälligkeitstag) zu entrichten. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 des Versicherungsvertragsgesetzes 1958 bestimmt hat. Bescheide über die Bewilligung auf Pauschalbesteuerung (§ 5 Abs. 4) der motorbezogenen Versicherungssteuer gelten mit der Maßgabe weiter, dass auf die Zahlung des Versicherungsentgeltes für Kraftfahrzeuge, die in das Pauschalverfahren einbezogen sind, lit. a und b entsprechend anzuwenden ist.
 - 16. § 5 Abs. 7 und § 6 Abs. 3 Z 2a, jeweils in der Fassung vor
 dem Bundesgesetz BGBl. I Nr. 59/2001, sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die vor dem 1. Jänner 2002 fällig werden.
+  - 16. (Anm.: richtig: 17.) § 3 Abs. 1 und § 6 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 22. September 2005 fällig werden.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12160658","since":"1992-07-31"} -->
+<!-- {"label":"Art. 1","id":"NOR40062788","since":"2005-02-16"} -->
 
-**Artikel I**
-**(Anm.: aus BGBl. Nr. 449/1992, zu den §§ 4, 5, 6, 7 und 8, BGBl. Nr. 133/1953)**
-**Abschnitt I**
-(Anm.: Es folgen die Änderungen des Versicherungssteuergesetzes 1953, BGBl. Nr. 133/1953)
-**Abschnitt II**
-- 1. Abschnitt I Z 6 ist ab dem 1. Jänner 1993 anzuwenden.
-- 2. Abschnitt I Z 1 bis 5 ist hinsichtlich der motorbezogenen Versicherungssteuer auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 30. April 1993 fällig werden.
-- 3. Auf die Zahlung von Versicherungsentgelten, die vor dem 1. Mai 1993 fällig geworden sind, ist Abschnitt I Z 1 bis 5 hinsichtlich der motorbezogenen Versicherungssteuer nur soweit anzuwenden, als die Versicherungsentgelte Versicherungszeiträume betreffen, die nach dem 30. April 1993 liegen. Der Versicherungsnehmer hat die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer bei Aufforderung an den Versicherer zu bezahlen. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Die Aufforderung hat so rechtzeitig zu ergehen, daß die Versicherungssteuer vom Versicherungsnehmer bis 30. Juni 1993 entrichtet werden kann.
-- 4. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 Versicherungsvertragsgesetz bestimmt hat.
-- 5. Abweichend von § 8 Abs. 1 ist der Fälligkeitstag für das zweite Kalenderviertel 1993 der 20. August 1993.
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 3 und 6, BGBl. Nr. 133/1953)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160621","since":"1990-07-01"} -->
