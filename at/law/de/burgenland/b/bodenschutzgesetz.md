@@ -24,7 +24,7 @@ Dieses Gesetz bezweckt, die nachhaltige Fruchtbarkeit landwirtschaftlicher Böde
 - b) durch Verhinderung von Bodenabtrag (Bodenerosion) und Bodenverdichtung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12003782","since":"1990-12-21"} -->
+<!-- {"label":"§ 2","id":"LBG40001076","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -36,9 +36,10 @@ Im Sinne dieses Gesetzes gelten
   - c) die Eigenschaft aufweist, Stoffe wie pflanzliche Rückstände, tierische Ausscheidungen und Pflanzenschutzmittel abzubauen oder zu verarbeiten;
 - 3. als Bodenabtrag (Bodenerosion) die Verlagerung von Bodenbestandteilen durch Wasser oder durch Wind;
 - 4. als Bodenverdichtung die Verringerung des Porenvolumens des Bodens;
-- 5. als Klärschlamm der bei der Behandlung von Abwasser in Abwasserreinigungsanlagen anfallende Schlamm. Schlämme (Räumgut) aus Abwasserreinigungsanlagen, in die ausschließlich häusliche Abwässer von nicht mehr als 50 Einwohner eingeleitet werden (Kleinkläranlagen), gelten nicht als Klärschlämme im Sinne dieses Gesetzes;
-- 6. als Müllkompost das in Kompostierungsanlagen aus Hausmüll oder hausmüllähnlichen Abfällen, allenfalls unter Beimengung von Klärschlämmen, gewonnene Endprodukt;
-- 7. als Aufbringung jedes gleichmäßige, flächenhafte Verteilen von Dünger, Klärschlamm oder Müllkompost auf landwirtschaftlich genutzten Böden.
+- 5. als Klärschlamm der bei der Behandlung von Abwasser in Abwasserreinigungsanlagen anfallende Schlamm;
+- 6. als behandelter Klärschlamm ein Klärschlamm, der biologisch, chemisch, thermisch, durch langfristige Lagerung oder durch ein anderes Verfahren so behandelt wurde, dass seine Zersetzbarkeit und die mit seiner Verwendung verbundenen hygienischen Nachteile weitgehend verringert werden;
+- 7. als Müllkompost das in Kompostierungsanlagen aus Hausmüll oder hausmüllähnlichen Abfällen, allenfalls unter Beimengung von Klärschlämmen, gewonnene Endprodukt;
+- 8. als Aufbringung jedes gleichmäßige, flächenhafte Verteilen von Dünger, Klärschlamm oder Müllkompost auf landwirtschaftlich genutzten Böden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12003783","since":"1990-12-21"} -->
@@ -76,7 +77,7 @@ Die Landesregierung hat örtliche, zeitliche und mengenmäßige Beschränkungen 
 (2) Die Landesregierung kann mit Verordnung für einzelne durch Bodenabtrag und Bodenverdichtung besonders gefährdete Lagen zeitlich beschränkte Bewirtschaftungsregeln anordnen. Hiebei können insbesondere der Anbau von Pflanzenarten und die Anwendung von Bearbeitungsmethoden, die den Bodenabtrag oder die Bodenverdichtung begünstigen, verboten, oder pflanzen- und ackerbauliche Maßnahmen, die den Abtrag oder die Verdichtung behindern, angeordnet werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12003786","since":"1991-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40001077","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
 
 **3. Abschnitt**
 **Klärschlamm und Müllkompost**
@@ -88,22 +89,22 @@ Die Landesregierung hat örtliche, zeitliche und mengenmäßige Beschränkungen 
 - b) der Klärschlamm und der Müllkompost die in der Klärschlamm- und Müllkompostverordnung festgelegten Grenzwerte (§ 10) nicht überschreiten und
 - c) sie sich in bezug auf ihren Gehalt an düngewirksamen Stoffen und ihre sonstigen Bestandteile und Eigenschaften zur Aufbringung auf landwirtschaftlichen Böden eignen.
 (3) Der Betreiber einer Anlage darf Klärschlamm oder Müllkompost zum Zwecke der Aufbringung auf landwirtschaftlichen Böden nur abgeben, wenn er der erstmaligen Abgabe und in der Folge innerhalb der in der Klärschlamm- und Müllkompostverordnung festgelegten Zeiträume von einer staatlich autorisierten Untersuchungsanstalt oder von einem Ziviltechniker der Fachgebiete Technische Chemie oder Landwirtschaft ein Zeugnis eingeholt hat, aus dem ihre Eignung gemäß Abs. 2 lit. b und c hervorgeht. Über die seuchenhygienische Eignung zur Aufbringung auf Wiesen und Weiden (§ 7 Abs. 3) ist ein Zeugnis einer für solche Prüfungen zugelassenen Prüfstelle einzuholen. Die Zeugnisse sind in der Anlage an allgemein zugänglicher Stelle auszuhängen.
-(4) Vor dem erstmaligen Aufbringen von Klärschlamm oder Müllkompost und in der Folge innerhalb der in der Klärschlamm- und Müllkompostverordnung festgelegten Zeiträume hat der Betreiber einer Anlage ein Gutachten darüber einzuholen, ob die Aufbringungsfläche zur Aufbringung geeignet ist. Der Eigentümer oder Nutzungsberechtigte muß der Einholung des Gutachtens zustimmen. Das Gutachten muß von einer staatlich autorisierten Untersuchungsanstalt oder von einem Ziviltechniker der Fachgebiete Technische Chemie oder Landwirtschaft stammen. Es hat im Falle der Eignung der Grundfläche auch Aussagen darüber zu enthalten, welche Höchstmenge an Klärschlamm oder Müllkompost der gemäß Abs. 3 untersuchten Art aufgebracht werden darf und welche Zeitabstände bis zur nächsten Aufbringung einzuhalten sind. Das Gutachten ist dem Eigentümer oder Nutzungsberechtigten der Aufbringungsfläche nachweislich zuzustellen.
+(4) Vor dem erstmaligen Aufbringen von Klärschlamm oder Müllkompost und in der Folge innerhalb der in der Klärschlamm- und Müllkompostverordnung festgelegten Zeiträume hat der Betreiber einer Anlage ein Gutachten darüber einzuholen, ob die Aufbringungsfläche zur Aufbringung geeignet ist. Der Eigentümer oder Nutzungsberechtigte muss der Einholung des Gutachtens zustimmen. Das Gutachten muss von einer staatlich autorisierten Untersuchungsanstalt oder von einem Ziviltechniker der Fachgebiete Technische Chemie oder Landwirtschaft stammen. Das Gutachten ist dem Eigentümer oder Nutzungsberechtigten der Aufbringungsfläche nachweislich zuzustellen.
 (5) Bei der Beurteilung, welche Grundflächen für die Aufbringung von Klärschlamm oder Müllkompost geeignet sind, ist neben der Bodenbeschaffenheit insbesondere auch auf deren Lage Bedacht zu nehmen.
-(6) Bei der Beurteilung, welche Höchstmenge an Kärschlamm oder Müllkompost aufgebracht werden darf, ist insbesondere auf die Bodenbeschaffenheit, auf die zusätzliche Verwendung anderer Düngemittel sowie auf die Art der Nutzung der Grundfläche Bedacht zu nehmen.
+(6) Bei der Beurteilung, welche Höchstmenge an Klärschlamm oder Müllkompost aufgebracht werden darf, ist insbesondere auf die Nutzungsart der Grundfläche, die bereits im Boden enthaltenen Nährstoffe, die zusätzliche Verwendung anderer Düngemittel und auf die Ergebnisse der Klärschlamm- und Müllkompostuntersuchung Bedacht zu nehmen. Eine Überdüngung ist jedenfalls zu vermeiden. Jedes Verbringen, das nicht als Aufbringen (§ 2 Z 8) anzusehen ist, ist verboten.
 (7) Der Betreiber der Anlage hat jeweils eine Ausfertigung der Zeugnisse gemäß Abs. 3 und des Gutachtens gemäß Abs. 4 der Behörde vorzulegen.
 (8) Die Kosten für die Boden- und Klärschlamm-(Müllkompost)Untersuchung gemäß Abs. 3 und 4 hat der Betreiber der Anlage zu tragen.
 (9) Der Eigentümer oder Nutzungsberechtigte ist verpflichtet, den Klärschlamm oder Müllkompost auf der Grundfläche, auf die sich das Gutachten angeführten Höchstmengen und Zeitabstände der Aufbringung einzuhalten. Jedes Verbringen von flüssigen Klärschlamm, das nicht als Aufbringen (§ 2 Z 7) anzusehen ist, ist verboten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12003787","since":"1990-12-21"} -->
+<!-- {"label":"§ 7","id":"LBG40001078","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
 
 **§ 7**
 **Verbote**
 (1) Das Aufbringen von Klärschlämmen und Müllkomposten ist jedenfalls verboten
 - a) auf Gemüse-, Heilkräuter- und Beerenobstkulturen;
-- b) auf Wiesen und Weiden vor der letzten Nutzung im Herbst und ab
-dem Monat Mai;
+- b) auf Wiesen und Weiden mindestens vier Wochen vor der ersten
+Mahd bzw. ihrer Beschickung mit Weidevieh bis vor der letzten Nutzung im Herbst;
 - c) auf wassergesättigten und mit Schnee bedeckten Böden;
 - d) auf Böden, auf denen Feldfutter steht;
 - e) in Naturschutzgebieten und Feuchtgebieten;
@@ -112,28 +113,34 @@ Energiewald, befinden.
 (2) Das Aufbringen von Klärschlämmen ist weiters verboten auf durchgefrorenen Böden und auf Böden in Hanglage mit Abschwemmgefahr.
 (3) Für das Aufbringen auf Wiesen und Weiden darf unbeschadet der Bestimmung des Abs. 1 lit. b nur hygienisierter Klärschlamm und Müllkompost (§ 10 Abs. 1 lit. d) aufgebracht werden.
 (4) Die gemeinsame Lagerung von Klärschlamm mit Gülle oder Jauche ist verboten.
-(5) Die Aufbringung von Räumgut aus Senkgruben, mechanischen Hauskläranlagen und Kleinkläranlagen auf landwirtschaftlichen Böden ist verboten. Ausgenommen hievon sind Fäkalien, die über eine Gülle- oder Jauchegrube im eigenen landwirtschaftlichen Betrieb entsorgt werden, wenn ein Anschluß an eine öffentliche Kanalisation nicht möglich ist und eine Abfuhrverpflichtung gemäß § 9 Burgenländisches Kanalanschlußgesetz 1989, LGBl. Nr. 27/1990, nicht besteht.
+(5) Die Aufbringung von Räumgut aus Senkgruben und mechanischen Hauskläranlagen auf landwirtschaftlichen Böden ist verboten. Ausgenommen hievon sind Fäkalien, die über eine Gülle- oder Jauchegrube im eigenen landwirtschaftlichen Betrieb entsorgt werden, wenn ein Anschluss an eine öffentliche Kanalisation nicht möglich ist und eine Abfuhrverpflichtung gemäß § 9 Burgenländisches Kanalanschlußgesetz 1989, LGBl. Nr. 27/1990 idF des Gesetzes LGBl. Nr. 47/1999, nicht besteht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12003788","since":"1991-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40001079","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
 
 **§ 8**
 **Abgabe und Annahme von Klärschlamm und Müllkompost**
 (1) Die Abgabe und Annahme von Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden darf nur dann erfolgen, wenn das Verfügungsrecht über diese Stoffe vom Betreiber der Anlage unmittelbar auf den Eigentümer oder Nutzungsberechtigten des Aufbringungsgrundstückes übergeht.
-(2) Der Betreiber der Anlage, der Klärschlamm oder Müllkompost für die Aufbringung auf landwirtschaftliche Böden abgibt, hat ein Abnehmerverzeichnis zu führen. In das Abnehmerverzeichnis ist jede Abgabe von Klärschlamm oder Müllkompost unter Angabe der Menge, des Namens und der Anschrift des Abnehmers und der Aufbringungsfläche (Grundstücksnummer, Katastralgemeinde, Ausmaß) einzutragen. Das Verzeichnis ist zehn Jahre hindurch, gerechnet nach der letzten Eintragung, aufzubewahren.
-(3) Bei Abgabe von Klärschlamm oder Müllkompost ist ein Lieferschein in zweifacher Ausfertigung auszustellen, der vom Betreiber der Anlage und vom Abnehmer zu unterfertigen ist. Eine Ausfertigung des Lieferscheines verbleibt dem Betreiber, die weitere ist dem Abnehmer auszufolgen. Dem Abnehmer ist eine Information über die Beschaffenheit der abgegebenen Stoffe anzuschließen.
-(4) Erfolgt die Aufbringung durch den Betreiber der Anlage oder durch beauftragte Dritte, so ist die Ausstellung eines Lieferscheines nicht erforderlich.
-(5) Der Betreiber der Anlage hat dem Abnehmer nachweislich Einsicht in das Zeugnis (die Zeugnisse) gemäß § 6 Abs. 3 zu gewähren.
+(2) Bei Abgabe von Klärschlamm oder Müllkompost ist ein Lieferschein in zweifacher Ausfertigung auszustellen, der vom Betreiber der Anlage und vom Abnehmer zu unterfertigen ist. Eine Ausfertigung des Lieferscheines verbleibt dem Betreiber, die weitere ist dem Abnehmer auszufolgen. Dem Abnehmer ist eine Information über die Beschaffenheit der abgegebenen Stoffe anzuschließen.
+(3) Erfolgt die Aufbringung durch den Betreiber der Anlage oder durch beauftragte Dritte, so ist die Ausstellung eines Lieferscheines nicht erforderlich.
+(4) Der Betreiber der Anlage hat dem Abnehmer nachweislich Einsicht in das Zeugnis (die Zeugnisse) gemäß § 6 Abs. 3 zu gewähren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12003789","since":"1991-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40001080","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
 
 **§ 9**
-**Überwachung**
-(1) Die Betreiber von Anlagen, die Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden abgeben, sind verpflichtet, der Behörde über alle Belange der Anlage sowie des Produktes und seiner Verwendung Auskünfte zu erteilen und Einsicht in ihre Unterlagen und Aufzeichnungen zu gewähren, soweit dies zu Erfüllung der der Behörde auf Grund dieses Gesetzes zukommenden Aufgaben erforderlich ist. Den Organen der Behörde ist Zutritt zur Anlage zu gewähren und die Durchführung von Messungen und Probeentnahmen zu gestatten.
-(2) Die Abnehmer von Klärschlamm oder Müllkompost sind verpflichtet, der Behörde über alle Belange der Abnahme und Aufbringung des Klärschlammes (Müllkompostes), über die Ergebnisse von Bodenuntersuchungen sowie über die Bewirtschaftung der Aufbringungsflächen Auskünfte zu erteilen und Einsicht in ihre Unterlagen und Aufzeichnungen zu gewähren, soweit dies zur Erfüllung der der Behörde auf Grund dieses Gesetzes zukommenden Aufgaben erforderlich ist. Die Abnehmer haben weiters den Organen der Behörde den Zutritt zu den Aufbringungsflächen und die Entnahme von Bodenproben zu gestatten.
-(3) Die Behörde kann die Untersuchung eines landwirtschaftlichen Bodens anordnen, wenn der Verdacht besteht, daß die Aufbringung von Klärschlamm oder Müllkompost nicht vorschriftmäßig erfolgt ist oder wenn der Verdacht besteht, daß ungeeignete Stoffe aufgebracht wurden oder daß die zulässige Menge überschritten wurde.
-(4) Erweist sich im Zuge der angeordneten Untersuchung der Verdacht im Sinne des Abs. 3 als begründet, so hat der Eigentümer oder Nutzungsberechtigte die Kosten der Untersuchung zu ersetzen.
+**Aufzeichnungspflicht; Überwachung**
+(1) Die Betreiber von Anlagen, die Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden abgeben, sind verpflichtet, Aufzeichnungen zu führen über
+- a) die gesamten jährlich anfallenden Klärschlamm- und Müllkompostmengen;
+- b) die an die Landwirtschaft jährlich gelieferten Klärschlamm- und Müllkompostmengen;
+- c) die Zusammensetzung und Eigenschaften des Klärschlammes und Müllkompostes (Klärschlamm- und Kompostuntersuchungszeugnisse);
+- d) die Art der Behandlung des Klärschlammes (§ 2 Z 6);
+- e) die Abnehmer von Klärschlamm und Müllkompost (Abnehmerverzeichnis). In das Abnehmerverzeichnis ist jede Abgabe von Klärschlamm oder Müllkompost unter Angabe der Menge, des Namens und der Anschrift des Abnehmers und der Aufbringungsfläche (Grundstücksnummer, Katastralgemeinde, Ausmaß) einzutragen. Dies gilt auch dann, wenn der Betreiber der Anlage den Klärschlamm oder Müllkompost selbst verwendet.
+Die Aufzeichnungen sind 10 Jahre hindurch, gerechnet nach der letzten Eintragung, aufzubewahren.
+(2) Die Betreiber von Anlagen, die Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden abgeben, sind verpflichtet, der Behörde über alle Belange der Anlage sowie des Produktes und seiner Verwendung Auskünfte zu erteilen und Einsicht in ihre Unterlagen und Aufzeichnungen zu gewähren, soweit dies zu Erfüllung der der Behörde auf Grund dieses Gesetzes zukommenden Aufgaben erforderlich ist. Den Organen der Behörde ist Zutritt zur Anlage zu gewähren und die Durchführung von Messungen und Probeentnahmen zu gestatten.
+(3) Die Abnehmer von Klärschlamm oder Müllkompost sind verpflichtet, der Behörde über alle Belange der Abnahme und Aufbringung des Klärschlammes (Müllkompostes), über die Ergebnisse von Bodenuntersuchungen sowie über die Bewirtschaftung der Aufbringungsflächen Auskünfte zu erteilen und Einsicht in ihre Unterlagen und Aufzeichnungen zu gewähren, soweit dies zur Erfüllung der der Behörde auf Grund dieses Gesetzes zukommenden Aufgaben erforderlich ist. Die Abnehmer haben weiters den Organen der Behörde den Zutritt zu den Aufbringungsflächen und die Entnahme von Bodenproben zu gestatten.
+(4) Die Behörde kann die Untersuchung eines landwirtschaftlichen Bodens anordnen, wenn der Verdacht besteht, daß die Aufbringung von Klärschlamm oder Müllkompost nicht vorschriftmäßig erfolgt ist oder wenn der Verdacht besteht, daß ungeeignete Stoffe aufgebracht wurden oder daß die zulässige Menge überschritten wurde.
+(5) Erweist sich im Zuge der angeordneten Untersuchung der Verdacht im Sinne des Abs. 3 als begründet, so hat der Eigentümer oder Nutzungsberechtigte die Kosten der Untersuchung zu ersetzen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12003790","since":"1990-12-21"} -->
@@ -191,16 +198,17 @@ Energiewald, befinden.
 Behörde im Sinne dieses Gesetzes ist die Bezirksverwaltungsbehörde.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12003795","since":"1990-12-21"} -->
+<!-- {"label":"§ 15","id":"LBG40001081","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
 
-§ 15. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 2.000,-- S bis 100.000,-- S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
+**§ 15**
+(1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 2.000,-- S bis 100.000,-- S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
 - a) als Betreiber einer Anlage Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden abgibt, ohne Zeugnisse gemäß § 6 Abs. 3 oder ein Gutachten gemäß § 6 Abs. 4 eingeholt zu haben;
 - b) gegen eine Verpflichtung gemäß § 6 Abs. 9 verstößt;
 - c) gegen ein Verbot gemäß § 7 verstößt;
 - d) Klärschlamm oder Müllkompost entgegen § 8 Abs. 1 abgibt oder
 annimmt;
-- e) kein Abnehmerverzeichnis führt, es nicht zehn Jahre hindurch aufbewahrt oder unvollständige Eintragungen vornimmt (§ 8 Abs. 2);
-- f) den gemäß § 9 Abs. 1 und 2 auferlegten Verpflichtungen zuwiderhandelt;
+- e) kein Abnehmerverzeichnis führt, es nicht zehn Jahre hindurch aufbewahrt oder unvollständige oder unrichtige Eintragungen vornimmt (§ 9 Abs. 1 lit. e);
+- f) den gemäß § 9 Abs. 2 und 3 auferlegten Verpflichtungen zuwiderhandelt;
 - g) den in Verordnungen oder Bescheiden, welche auf Grund des dritten Abschnittes dieses Gesetzes erlassen wurden, enthaltenen Geboten oder Verboten zuwiderhandelt.
 (2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 500,- S bis 30.000,- S zu bestrafen, wer
 - a) Gülle und Jauche entgegen der Bestimmung des § 3 Abs. 1 Z 5 aufbringt oder entgegen der Bestimmung des § 3 Abs. 1 Z 6 verbringt;
@@ -210,8 +218,8 @@ zuwiderhandelt;
 - d) in Verordnungen gemäß § 5 Abs. 2 enthaltenen Bewirtschaftungsregeln zuwiderhandelt;
 - e) als Betreiber einer Anlage ein Zeugnis gemäß § 6 Abs. 3 nicht zur Einsichtnahme auflegt;
 - f) es unterläßt, Zeugnisse und Gutachten gemäß § 6 Abs. 7 vorzulegen;
-- g) keine Lieferscheine ausfertigt oder die Zweitausfertigung dem Abnehmer nicht übergibt (§ 8 Abs. 3);
-- h) keine Einsichtnahme in das Zeugnis gemäß § 8 Abs. 5 gewährt.
+- g) keine Lieferscheine ausfertigt oder die Zweitausfertigung dem Abnehmer nicht übergibt (§ 8 Abs. 2);
+- h) keine Einsichtnahme in das Zeugnis gemäß § 8 Abs. 4 gewährt.
 (3) der Versuch ist strafbar.
 
 ## § 16
