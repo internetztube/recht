@@ -13,10 +13,10 @@ language_status: "official"
 # Übertragungs-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40029113","since":"2002-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40055061","since":"2004-09-01","amended_by":"BGBl. II Nr. 343/2004"} -->
 
-Ausgewähltes Unternehmen
-§ 1. Der Bundesminister für Inneres überträgt mit Wirksamkeit vom 1. April 2002 ihm übertragene Aufgaben der Zivildienstverwaltung nach Durchführung eines Vergabeverfahrens an das Österreichische Rote Kreuz, Generalsekretariat, das diese Aufgaben unter ausschließlicher Inanspruchnahme der Zivildienstverwaltungs Ges. m. b. H. wahrnimmt.
+**Ausgewähltes Unternehmen**
+§ 1. Der Bundesminister für Inneres überträgt ihm übertragene Aufgaben der Zivildienstverwaltung an die Zivildienstverwaltungs Ges. m. b. H.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40029114","since":"2002-04-01"} -->
