@@ -381,15 +381,63 @@ Fahrtenbuch und Kontrollgerät
 (6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr. 3821/85 ausgenommen ist, mit einem derartigen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes und der Schaublätter Vorschriften nach Maßgabe der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12113707","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40051215","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
 
-Abschnitt 5
-Sonderbestimmungen für Arbeitnehmer in Betrieben des
-öffentlichen Verkehrs
-§ 18. (1) Für Arbeitnehmer, die in den dem öffentlichen Verkehr dienenden Haupt- oder Nebenbahnbetrieben, in Straßenbahn- oder Oberleitungsomnibusbetrieben, in Haupt- oder Kleinseilbahnen, im Schiffsdienst von Schiffahrtsunternehmungen und von Hafenbetrieben sowie in Betrieben der Luftfahrt tätig sind, gelten, soweit § 1 Abs. 2 nicht anderes bestimmt, die Bestimmungen der Abschnitte 2 und 3 nach Maßgabe der folgenden Absätze.
+**Abschnitt 5**
+**Sonderbestimmungen für Arbeitnehmer in Betrieben des öffentlichen Verkehrs**
+**Allgemeine Sonderbestimmungen**
+§ 18. (1) In dem öffentlichen Verkehr dienenden Unternehmen gelten, soweit sie nicht nach § 1 Abs. 2 von diesem Bundesgesetz ausgenommen sind, die Bestimmungen dieses Bundesgesetzes nach Maßgabe des Abschnittes 5 für
+- 1. Arbeitnehmer in Haupt- oder Nebenbahnunternehmen gemäß § 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60, die als Fahrpersonal eingesetzt sind oder fahrplangebundene Tätigkeiten ausüben;
+- 2. Arbeitnehmer in Straßenbahn- oder Oberleitungsomnibusunternehmen gemäß § 5 des Eisenbahngesetzes, die
+  - a) als Fahrpersonal eingesetzt sind,
+  - b) fahrplangebundene Tätigkeiten ausüben oder
+  - c) sonstige Tätigkeiten ausüben, die die Kontinuität des Dienstes gewährleisten;
+- 3. Arbeitnehmer in Seilbahnunternehmen gemäß § 2 des Seilbahngesetzes 2003, BGBl. I Nr. 103, die
+  - a) als Fahrpersonal tätig sind,
+  - b) zur Unterstützung oder Sicherung der Passagiere beim Ein- und Aussteigen eingesetzt oder
+  - c) mit der Lawinensicherung, Beschneiung und Pistenpräparierung befasst sind, sofern ein vorhersehbarer übermäßiger Arbeitsanfall besteht;
+- 4. Arbeitnehmer, im Schiffsdienst von Schifffahrts- oder Hafenunternehmen im Sinne des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997;
+- 5. Arbeitnehmer im Schiffsdienst von Schifffahrtsunternehmen im Sinne des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981;
+- 6. Arbeitnehmer, die in Unternehmen nach dem
+  - a) Luftfahrtgesetz 1957, BGBl. Nr. 253,
+  - b) Flughafen-Bodenabfertigungsgesetz, BGBl. I Nr. 97/1998,
+  - c) Bundesgesetz über den Schutz vor Straftaten gegen die Sicherheit von Zivilluftfahrzeugen, BGBl. Nr. 824/1992,
+als Flughafenpersonal oder als Flugsicherungspersonal Tätigkeiten ausüben, die zur Aufrechterhaltung des Luftverkehrs ständig erforderlich sind;
+auch wenn sie kurzfristig andere Tätigkeiten ausüben.
 (2) Durch Kollektivvertrag kann zugelassen werden, daß die nach den §§ 3 oder 5 zulässige wöchentliche Normalarbeitszeit abweichend von § 4 und abweichend von der nach § 3 Abs. 1 zulässigen tägliche Normalarbeitszeit innerhalb eines mehrwöchigen Durchrechnungszeitraumes so verteilt wird, daß im wöchentlichen Durchschnitt die nach den §§ 3 oder 5 zulässige Wochenarbeitszeit nicht überschritten wird. Dabei, sowie in den Fällen der Überstundenarbeit abweichend von § 7 Abs. 1 und 2, darf die Tagesarbeitszeit zehn Stunden, in den Fällen des § 5 jedoch zwölf Stunden, insoweit überschreiten, als dies die Aufrechterhaltung des Verkehrs erfordert.
 (3) Für Arbeitnehmer, deren Arbeitsleistung Warte- und Bereitschaftszeiten einschließt, können durch Kollektivvertrag abweichend von den §§ 2 und 3 besondere Regelungen über das Ausmaß der Wochenarbeitsleistung, über die Bewertung der Warte- und Bereitschaftszeiten als Arbeitszeit sowie über die Art und Höhe der Abgeltung dieser Zeiten getroffen werden.
-(4) Durch Kollektivvertrag kann eine von den §§ 11 und 12 abweichende Regelung zugelassen werden, wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist.
+(4) Durch Kollektivvertrag kann eine von § 11 abweichende Regelung zugelassen werden, wenn es im Interesse der Arbeitnehmer des Unternehmens gelegen oder aus betrieblichen Gründen notwendig ist.
+(5) Abweichungen nach Abs. 2 bis 4 oder §§ 18a bis 18d sind auch durch Betriebsvereinbarungen zulässig, wenn
+- 1. der Kollektivvertrag diese dazu ermächtigt, oder
+- 2. für die betroffenen Arbeitnehmer kein Kollektivvertrag wirksam ist.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40051216","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+
+Arbeitnehmer in Eisenbahn-, Straßenbahn- und Seilbahnunternehmen
+§ 18a. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 1 bis 3 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit auf mindestens acht Stunden verkürzt wird. Diese Verkürzung ist innerhalb der nächsten 21 Tage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. An höchstens zwei Tagen pro Woche kann durch Kollektivvertrag eine Verkürzung auf mindestens sechs Stunden zugelassen werden, wobei die erste Verkürzung innerhalb von sieben Tagen auszugleichen ist, die zweite Verkürzung innerhalb von 14 Tagen.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40051217","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+
+**Arbeitnehmer in Unternehmen der Binnenschifffahrt**
+§ 18b. (1) Für Arbeitnehmer gemäß § 18 Abs. 1 Z 4 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit
+- 1. auf mindestens acht Stunden verkürzt wird. Solche Verkürzungen der Ruhezeit sind innerhalb der nächsten zehn Kalendertage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. Eine Verkürzung auf weniger als zehn Stunden ist nur zulässig, wenn der Kollektivvertrag weitere Maßnahmen zur Sicherstellung der Erholung der Arbeitnehmer vorsieht;
+- 2. in zwei Abschnitten gewährt wird, wobei ein Teil der Ruhezeit mindestens sechs Stunden betragen muss. Ruhezeiten, die gemäß Z 1 auf weniger als zehn Stunden verkürzt wurden, dürfen nicht geteilt werden.
+(2) Abweichend von § 25 hat der Aushang der Arbeitszeiteinteilung an Bord des Schiffes zu erfolgen und sind die Arbeitszeitaufzeichnungen gemäß § 26 an Bord des Schiffes zu führen. Dies gilt jedoch nicht für Fahrzeuge, die nur dem Remork im Sinne des § 2 Z 30 Schifffahrtsgesetz in Häfen dienen.
+
+## § 18c
+<!-- {"label":"§ 18c","id":"NOR40051218","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+
+**Arbeitnehmer in Unternehmen der Seeschifffahrt**
+§ 18c. (1) Arbeitnehmern gemäß § 18 Abs. 1 Z 5 ist abweichend von § 12 nach Beendigung der Tagesarbeitszeit eine ununterbrochene Ruhezeit von mindestens zehn Stunden zu gewähren. Durch Kollektivvertrag kann zugelassen werden, dass diese Ruhezeit in zwei Abschnitten gewährt wird, wobei ein Teil mindestens sechs Stunden betragen muss und zwischen diesen Teilen höchstens 14 Stunden liegen dürfen. In jedem Zeitraum von sieben aufeinander folgenden Tagen hat die Summe dieser Ruhezeiten mindestens 77 Stunden zu betragen.
+(2) Dienstpläne und Arbeitszeitaufzeichnungen im Sinne der §§ 25 und 26 sind in den Arbeitssprachen und in Englisch an Bord der Schiffe aufzulegen bzw. zu führen und haben den Standardmustern der Anhänge I und II der Richtlinie 1999/95/EG zu entsprechen. Eine schriftlich vom Arbeitgeber und vom Arbeitnehmer bestätigte Kopie der Arbeitszeitaufzeichnung ist dem Arbeitnehmer auszuhändigen.
+
+## § 18d
+<!-- {"label":"§ 18d","id":"NOR40051219","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+
+**Arbeitnehmer in Luftfahrtunternehmen**
+§ 18d. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 6 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 zustehende tägliche Ruhezeit auf mindestens zehn Stunden verkürzt wird, wenn in der unmittelbar auf diese verkürzte Ruhezeit folgenden Arbeitszeit spätestens nach sechs Stunden neben der Ruhepause gemäß § 11 zusätzlich eine Ruhepause von 30 Minuten gewährt wird. § 12 Abs. 2 bleibt unberührt.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40008474","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
@@ -494,12 +542,12 @@ Abbau von Zeitguthaben
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40034226","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40051220","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
 
 Abschnitt 7
 Ausnahmen
 Außergewöhnliche Fälle
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 15b, 15e, 16, 18, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -540,10 +588,10 @@ Außergewöhnliche Fälle
 (5) Bei Einführung einer Wochenarbeitszeit von zweiundvierzig Stunden tritt an Stelle des im Abs. 2 genannten Zuschlages von 7,5 vH ein solcher von 5 vH. Eine Arbeitsstunde ist daher dann mit 63 Minuten in Anschlag zu bringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40034228","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40051221","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
 
 Ausnahmen im öffentlichen Interesse
-§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 16, und 18 zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
+§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 16, 18, 18a, 18b Abs. 1, 18c Abs. 1 und 18d zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40034230","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
@@ -595,14 +643,14 @@ Aufzeichnungs- und Auskunftspflicht
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40034236","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 28","id":"NOR40051222","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
-- 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5 oder § 19a Abs. 4 nicht gewähren;
-- 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 1 nicht gewähren;
+- 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5, § 18 Abs. 4, § 18d oder § 19a Abs. 4 nicht gewähren;
+- 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 18a, § 18b Abs. 1, § 18c Abs. 1, § 18d, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 1 nicht gewähren;
 - 3a. zusätzliche Ruhezeiten nach § 12a Abs. 4 bis 6 nicht gewähren;
-- 4. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Aufzeichnungspflichten gemäß § 26 Abs. 1 bis 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
+- 4. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Aufzeichnungspflichten gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
 - 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten;
 - 6. Bescheide gemäß § 4 Abs. 1, § 5 Abs. 3, § 11 Abs. 1, 5 und 6 oder § 12 Abs. 4 nicht einhalten;
 - 7. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen;
@@ -679,6 +727,16 @@ S. 415/1944.
 
 **Außerkrafttreten von Ausnahmegenehmigungen**
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40051223","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+
+Bezugnahme auf Richtlinien
+§ 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung vom 23. November 1993 (ABl. Nr. L 307 vom 13.12.1993 S. 18), geändert durch die Richtlinie 2000/34/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung hinsichtlich der Sektoren und Tätigkeitsbereiche, die von jener Richtlinie ausgeschlossen sind, vom 22. Juni 2000 (ABl. Nr. L 195 vom 01.08.2000 S. 41);
+- 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
+- 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
+- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29).
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12113720","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->

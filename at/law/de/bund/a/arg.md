@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsruhegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40022358","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40051225","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
 
 1. ABSCHNITT
 Geltungsbereich
@@ -22,8 +22,8 @@ Geltungsbereich
 - 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband stehen, soweit sie nicht
   - a) in Betrieben eines Landes, einer Gemeinde oder eines Gemeindeverbandes beschäftigt sind,
   - b) in Betrieben des Bundes beschäftigt sind;
-- 2. Arbeitnehmer der Post- und Telegraphenverwaltung und des Wirtschaftskörpers Österreichische Bundesbahnen, von weiteren Haupt- und Nebenbahnen im Sinne des § 1 I Z 1 Eisenbahngesetz 1957, BGBl. Nr. 60, und von Kraftfahrlinienunternehmungen im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999, soweit für diese Arbeitnehmer zwingende dienstrechtliche Vorschriften über die wöchentliche Ruhezeit gelten;
-- 3. Arbeitnehmer von Schifffahrtsunternehmungen im Sinne des § 75 Schifffahrtsgesetz, BGBl. I Nr. 62/1997, sowie Arbeitnehmer von Luftverkehrsunternehmungen im Sinne des § 101 Luftfahrtgesetz, BGBl. Nr. 253/1957, soweit diese Unternehmungen im internationalen Verkehr tätig sind und für die in diesen Unternehmungen beschäftigten Arbeitnehmer kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten;
+- 2. Arbeitnehmer von Kraftfahrlinienunternehmungen im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999, soweit für diese Arbeitnehmer zwingende dienstrechtliche Vorschriften über die wöchentliche Ruhezeit gelten;
+- 3. fliegendes Personal von Luftverkehrsunternehmen im Sinne des § 101 Luftfahrtgesetz, BGBl. Nr. 253/1957, soweit diese Unternehmen im internationalen Verkehr tätig sind und für das in diesen Unternehmen beschäftigte fliegende Personal kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten;
 - 4. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht bereits unter Z 1 fallen;
 - 5. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
 - 6. Arbeitnehmer, für die folgende Vorschriften gelten:
@@ -31,7 +31,7 @@ Geltungsbereich
   - b) das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962;
   - c) das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599;
   - d) das Landarbeitsgesetz 1984, BGBl. Nr. 287;
-  - e) das Seeschiffahrtsgesetz, BGBl. Nr. 174/1981;
+  - e) das Seeschifffahrtsgesetz, BGBl. Nr. 174/1981, soweit für diese Arbeitnehmer kollektivvertragliche Regelungen entsprechend § 4 des Anhanges der Richtlinie 1999/63/EG gelten;
 - 7. Arbeitnehmer, die dem Bäckereiarbeiter/innengesetz 1996, BGBl. Nr. 410/1996, unterliegen;
 - 8. Arbeitnehmer, die in Theaterbetrieben im Sinne des § 1 Abs. 2 Schauspielergesetz, BGBl. Nr. 441/1922, beschäftigt sind;
 - 9. Heimarbeiter, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
@@ -251,21 +251,22 @@ und Schiffslandeplätzen, Zollfreiläden
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40042427","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40051228","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
 
 5. ABSCHNITT
 Sonderbestimmungen
 Sonderbestimmungen für Arbeitnehmer in Verkehrsbetrieben
 § 19. (1) Für Arbeitnehmer
 - 1. in Verkehrsbetrieben im Sinne des
-  - a) Eisenbahngesetzes 1957,
-  - b) Kraftfahrliniengesetzes (KfLG),
-  - c) Luftfahrtgesetzes,
-  - d) Schifffahrtsgesetzes,
-  - e) Gelegenheitsverkehrsgesetzes 1996, BGBl. Nr. 112,
-  - f) § 156 GewO 1994 (Schlepplifte), sowie
-- 2. in Schlaf-, Liege- und Speisewagenunternehmungen im Rahmen des fahrenden Betriebes der Eisenbahnen
-kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden, soweit diese Arbeitnehmer nicht gemäß § 1 Abs. 2 Z 2 und 3 vom Geltungsbereich ausgenommen sind.
+  - a) Kraftfahrliniengesetzes (KfLG),
+  - b) Gelegenheitsverkehrsgesetzes 1996, BGBl. Nr. 112,
+  - c) Eisenbahngesetzes 1957, BGBl. Nr. 60,
+  - d) Seilbahngesetzes 2003, BGBl. I Nr. 103,
+  - e) Schifffahrtsgesetzes, BGBl. I Nr. 62/1997,
+  - f) Seeschifffahrtsgesetzes,
+- 2. in Schlaf-, Liege- und Speisewagenunternehmungen im Rahmen des fahrenden Betriebes der Eisenbahnen,
+- 3. die in Unternehmen nach dem Luftfahrtgesetz, BGBl. Nr. 253/1957, oder dem Flughafen-Bodenabfertigungsgesetz, BGBl. I Nr. 97/1998, als Flughafenpersonal oder als Flugsicherungspersonal beschäftigt sind,
+kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden, soweit diese Arbeitnehmer nicht gemäß § 1 Abs. 2 Z 2 vom Geltungsbereich ausgenommen sind.
 (2)
 - 1. Die wöchentliche Ruhezeit darf in einzelnen Wochen 36 Stunden unterschreiten oder ganz unterbleiben, wenn in einem kollektivvertraglich festgelegten Zeitraum eine durchschnittliche Ruhezeit von 36 Stunden erreicht wird. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
@@ -371,6 +372,13 @@ bestimmten Dienstleistungsbetrieben
 § 25. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der Ruhezeiten Aufzeichnungen über Ort, Dauer und Art der Beschäftigung aller während der Wochenend-, Wochen-, Ersatz- oder Feiertagsruhe beschäftigten Arbeitnehmer und deren Entlohnung sowie über die gemäß § 6 gewährte Ersatzruhe zu führen.
 (2) Der Arbeitgeber hat der Arbeitsinspektion und ihren Organen die erforderlichen Auskünfte zu erteilen und auf Verlangen die gemäß Abs. 1 zu führenden Aufzeichnungen zur Einsicht vorzulegen.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40051229","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+
+**Sonderbestimmungen für die Schifffahrt**
+§ 25a. (1) Dienstpläne und Arbeitszeitaufzeichnungen im Sinne der §§ 24 und 25 sind für die an Bord beschäftigten Arbeitnehmer an Bord der Schiffe im Sinne des Schifffahrtsgesetzes und des Seeschifffahrtsgesetzes anzubringen bzw. zu führen. Dies gilt jedoch nicht für Fahrzeuge, die nur dem Remork im Sinne des § 2 Z 30 Schifffahrtsgesetz in Häfen dienen.
+(2) An Bord von Schiffen, die unter das Seeschifffahrtsgesetz fallen, sind die Unterlagen gemäß Abs. 1 überdies in den Arbeitssprachen und in Englisch anzubringen bzw. zu führen und haben den Standardmustern der Anhänge I und II der Richtlinie 1999/95/EG zu entsprechen. Eine schriftlich vom Arbeitgeber und vom Arbeitnehmer bestätigte Kopie der Arbeitszeitaufzeichnung ist dem Arbeitnehmer auszuhändigen.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40022365","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
@@ -453,6 +461,16 @@ Strafbestimmungen
 
 **Verweisungen**
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR40051231","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+
+Bezugnahme auf Richtlinien
+§ 32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung vom 23. November 1993 (ABl. Nr. L 307 vom 13.12.1993 S. 18), geändert durch die Richtlinie 2000/34/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung hinsichtlich der Sektoren und Tätigkeitsbereiche, die von jener Richtlinie ausgeschlossen sind vom 22. Juni 2000 (ABl. Nr. L 195 vom 01.08.2000 S. 41);
+- 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
+- 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
+- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29).
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40051232","since":"2004-04-28","amended_by":"BGBl. I Nr. 30/2004"} -->
