@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12037796","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12039591","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 Entstehung der Gebührenpflicht
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -33,9 +33,10 @@ Entstehung der Gebührenpflicht
   - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz mit der Überreichung der Rechtsmittelschrift;
   - d) für das Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses mit der Überreichung des Antrages, bei Protokollaranträgen mit dem Beginn der Niederschrift;
   - e) für das Exekutionsverfahren mit der Überreichung des Exekutionsantrages, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-  - f) für das Konkurs- und Ausgleichsverfahren:
+  - f) für das Konkurs-, Ausgleichs- und Reorganisationsverfahren:
     - aa) für den Konkurs mit der Zustellung des im § 14a Abs. 1 GEG angeführten Beschlusses an den Masseverwalter;
     - bb) für das Ausgleichsverfahren mit der Zustellung des im § 14a Abs. 1 GEG angeführten Beschlusses an den (Ausgleichs)Schuldner;
+    - cc) für das Reorganisationsverfahren mit seiner Aufhebung oder Einstellung (§§ 12 und 13 URG);
   - g) für die Verlassenschaftsabhandlung mit dem Zeitpunkt der Abgabe der Einantwortungsurkunde an die Geschäftsstelle zur Ausfertigung;
   - h) für die in der Tarifpost 12 lit. a bis c angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
   - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren Beendigung;
@@ -108,11 +109,12 @@ Elektronischer Rechtsverkehr
 § 6a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht (§§ 89a bis 89e GOG), so verringern sich die Gerichtsgebühren, die hiefür zu entrichten sind, um 50 S.
 
 ## Art. 1 § 6b
-<!-- {"label":"Art. 1 § 6b","id":"NOR12038468","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 1 § 6b","id":"NOR12039592","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 6b. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung bei einer Einsicht in die Register, Vormerkungen und Verzeichnisse ist - sofern in den besonderen Bestimmungen sowie in den dem vorliegenden Bundesgesetz angeschlossenen Tarif (samt Anmerkungen) nichts anderes vorgesehen ist - eine Gerichtsgebühr von 0,5 Groschen je dem Einsichtnehmenden übermittelten Zeichen zu entrichten. Wird zu dieser Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist der Bundesminister für Justiz ermächtigt, unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand Art und Zeitpunkt der Entrichtung der Gerichtsgebühr durch Verordnung zu bestimmen; in diesem Fall sind die Gerichtsgebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
+§ 6b. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung bei einer Einsicht in die Register, Vormerkungen, Verzeichnisse und in die Ediktsdatei ist - sofern in den besonderen Bestimmungen sowie in den dem vorliegenden Bundesgesetz angeschlossenen Tarif (samt Anmerkungen) nichts anderes vorgesehen ist - eine Gerichtsgebühr von 0,5 Groschen je dem Einsichtnehmenden übermittelten Zeichen zu entrichten. Wird zu dieser Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist der Bundesminister für Justiz ermächtigt, unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand Art und Zeitpunkt der Entrichtung der Gerichtsgebühr durch Verordnung zu bestimmen; in diesem Fall sind die Gerichtsgebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
 (2) Der Bundesminister für Justiz hat durch Verordnung den im Abs. 1 genannten Betrag neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Mai 1996 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Der neue Betrag ist aus dem im Abs. 1 genannten Betrag im Verhältnis der Veränderung der für Mai 1996 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf den nächsthöheren Zehntelgroschen aufzurunden; der neue Betrag gilt ab dem der Verlautbarung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
 (3) § 31a ist auf die im Abs. 1 angeführten Vorgänge nicht anzuwenden.
+(4) Vorgänge nach § 89k Abs. 3 GOG sind gebührenfrei.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12035849","since":"1992-01-01","amended_by":"BGBl. Nr. 694/1991"} -->
@@ -266,16 +268,18 @@ b) Im Exekutionsverfahren
 (4) Die Gerichtsgebühren, die durch das von der Einbringungsstelle beim Oberlandesgericht beantragte Exekutionsverfahren entstehen, erhöhen sich um den im § 6 Abs. 1 GEG 1962 angeführten Betrag; sie gehören zu den Kosten des Exekutionsverfahrens.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR12033558","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR12039593","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 C. BESONDERE BESTIMMUNGEN FÜR SONSTIGE VERFAHRENSARTEN
-I. Zahlungspflicht im Konkurs- und Ausgleichsverfahren
+I. Zahlungspflicht im Konkurs-, Ausgleichs- und
+Reorganisationsverfahren
 § 22. (1) In den Fällen der Tarifpost 6 lit. a Z 1 ist der Masseverwalter verpflichtet, die Pauschalgebühr aus der Konkursmasse zu zahlen. In den Fällen der Tarifpost 6 lit. a Z 2 obliegt die Zahlung der Pauschalgebühr dem Gemeinschuldner, in denen der Tarifpost 6 lit. b dem Schuldner.
 (2) Für die Entrichtung der Pauschalgebühr für das Konkursverfahren sind ferner zahlungspflichtig:
 - 1. in den Fällen der Tarifpost 6 lit. a Z 1 nach Beendigung des Konkurses der Gemeinschuldner;
 - 2. im Falle des Zwangsausgleiches die Personen, welche die Haftung für die Verbindlichkeiten des Gemeinschuldners übernommen haben;
 - 3. in allen Fällen nach Beendigung des Konkurses der Masseverwalter, wenn ihm hinsichtlich der Pauschalgebühr ein Verschulden an einer Gebührenverkürzung zur Last fällt.
 (3) Für die Entrichtung der Pauschalgebühr für das Ausgleichsverfahren sind ferner die Personen, die im Ausgleich eine Haftung für die Verbindlichkeiten des Schuldners übernommen haben, zahlungspflichtig.
+(4) In den Fällen der Tarifpost 6 lit. c ist der Unternehmer, der die Einleitung des Reorganisationsverfahrens beantragt (§ 1 Abs. 1 URG), zur Zahlung der Pauschalgebühr verpflichtet.
 
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR12033559","since":"1985-01-01"} -->
@@ -389,7 +393,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12038600","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12039594","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -531,7 +535,7 @@ Anmerkungen
 - 5. Die Pauschalgebühren nach Tarifpost 4 lit. b umfassen auch die Anträge auf Einverleibung des Pfandrechtes im Range der Anmerkung der Einleitung des Versteigerungsverfahrens (§ 208 EO); die Eintragungsgebühren nach Tarifpost 9 lit. b sind jedoch zu entrichten.
 - 6. Wird in einem Exekutionsantrag neben einer Exekution auf das unbewegliche Vermögen auch die Anwendung anderer Exekutionsmittel beantragt (§ 14 EO), so unterliegt dieser Exekutionsantrag der Pauschalgebühr nach Tarifpost 4 lit. b; daneben ist keine weitere Gerichtsgebühr zu entrichten.
 - 7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 20 000 S.
-III. Konkurs- und Ausgleichsverfahren
+III. Konkurs-, Ausgleichs- und Reorganisationsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -552,31 +556,35 @@ I a) für das Konkursverfahren I
 I 1. im Falle der Beendigung des I
 I Konkurses durch Verteilung I
 I (§ 139 KO) oder durch Zwangs- I
-I ausgleich (§ 157 KO), I 5 vH der Belohnung des
-I I Masseverwalters,
+I ausgleich (§ 157 KO), I 10 vH der Belohnung
+I I des Masseverwalters,
 I I mindestens jedoch
 I I 3 310 S
 I 2. im Falle der Beendigung des I
-I Konkurses wegen mangelnder I
-I Mehrheit von Konkursgläubi- I
-I gern oder mit Einverständnis I
-I der Gläubiger (§§ 166 Abs. 1 I
-I und 167 KO); I 5 vH der Belohnung des
-I I Masseverwalters,
+I Konkurses mit Einverständnis I
+I der Gläubiger (§ 167 KO); I
+I I 10 vH der Belohnung
+I I des Masseverwalters,
 I I mindestens jedoch
 I I 3 310 S
 I b) für das Ausgleichsverfahren im I
 I Falle der gerichtlichen Bestäti- I
-I gung des Ausgleiches (§ 49 AO) I 5 vH der Belohnung des
+I gung des Ausgleiches (§ 49 AO) I 10 vH der Belohnung
+I I des
 I I Ausgleichsverwalters,
 I I mindestens jedoch
 I I 3 310 S
 I I
+I c) für ein Reorganisationsverfahren I 5 vH der Entlohnung
+I im Falle seiner Aufhebung I des
+I oder Einstellung (§§ 12 und 13 I Reorganisations-
+I URG); I prüfers, mindestens
+I I jedoch 3 310 S
 Anmerkungen
 - 1. Die Aufhebung des Konkurses ist davon abhängig, daß die Pauschalgebühr bezahlt wird.
 - 2. Die Pauschalgebühr für das Konkursverfahren ist wie eine Masseforderung (§ 46 KO) zu behandeln. Die Pauschalgebühr für das Ausgleichsverfahren gehört zu den bevorrechteten Forderungen (§ 23 AO).
 - 3. Bei Eigenverwaltung des Schuldners ist keine Pauschalgebühr zu entrichten.
-- 4. Wird das Konkursverfahren durch Zahlungsplan (§ 196 KO) oder durch Einleitung des Abschöpfungsverfahrens (§ 200 Abs. 4 KO) beendet, so ist die Pauschalgebühr nach Tarifpost 6 lit. a Z 1 zu bemessen.
+- 4. Wird das Konkursverfahren durch Zahlungsplan (§ 196 KO) oder durch Einleitung des Abschöpfungsverfahrens (§ 200 Abs. 4 KO) beendet, so ist die Pauschalgebühr nach Tarifpost 6 lit. a Z 1 zu bemessen; die Regelung der Anmerkung 1 ist aber in diesen Fällen nicht anzuwenden.
 IV. Verfahren außer Streitsachen
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -709,178 +717,145 @@ Zu c und d:
 fortsetzungsweise beigesetzt werden, unterliegen der Gebühr nach Tarifpost 9 lit. c; die Gebühr ist auch dann zu entrichten, wenn die Ergänzung ohne Verwendung einer weiteren Seite auf der zur Ausfertigung des ursprünglichen Grundbuchsauszuges verwendeten Seite niedergeschrieben wird. Amtswegige Ergänzungen von Grundbuchsauszügen im Zuge des Zwangsversteigerungsverfahrens und der Zwangsverwaltung sind gebührenfrei.
 - 15. Grundbuchsauszüge (Abschriften) sowie Abschriften nach
 Tarifpost 9 lit. d werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird. Für die Gebührenbemessung nach Tarifpost 9 lit. d ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich.
----------------------------------------------------------------------
-Tarif- I Gegenstand I Maßstab für die I Höhe der
-post I I Gebührenbemessung I Gebühren
--------I------------------------------I-------------------I----------
-10 I D. Firmenbuch- und I I
-I Schiffsregister- I I
-I sachen I I
-I I I
-I I. Firmenbuch. I I
-I Pauschalgebühren für I I
-I folgende Eintragungen: I I
-I a) Eintragungen des I I
-I Rechtsträgers: I I
-I 1. bei Einzelkaufleuten, I I 640 S
-I 2. bei offenen I I 1 170 S
-I Handelsgesellschaften, I I
-I Kommanditgesell- I I
-I schaften, einge- I I
-I tragenen Erwerbs- I I
-I gesellschaften und I I
-I Europäischen I I
-I wirtschaftlichen I I
-I Interessen- I I
-I vereinigungen (EWIV), I I
-I 3. bei I vom Stamm(Grund)- I 5,5 vT
-I Aktiengesellschaften, I kapital oder I
-I Gesellschaften mit I Gründungsfonds I
-I beschränkter Haftung, I I
-I Versicherungsvereinen I I
-I auf Gegenseitigkeit, I I
-I 3a. bei Privatstiftungen, I I 9 500 S
-I 4. in den Fällen, bei I I 1 430 S
-I denen auf Grund I I
-I gesetzlicher I I
-I Vorschriften I I
-I Eintragungen in das I I
-I Firmenbuch I I
-I vorzunehmen sind und I I
-I die nicht unter Z 1 I I
-I bis 3 fallen; I I
-I b) Errichtung von I I
-I Zweigniederlassungen: I I
-I 1. bei Einzelkaufleuten, I I 370 S
-I 2. bei offenen I I 640 S
-I Handelsgesellschaften, I I
-I Kommanditgesell- I I
-I schaften, einge- I I
-I tragenen Erwerbs- I I
-I gesellschaften und I I
-I Europäischen I I
-I wirtschaftlichen I I
-I Interessen- I I
-I vereinigungen (EWIV), I I
-I 3. bei I I 3 420 S
-I Aktiengesellschaften, I I
-I Gesellschaften mit I I
-I beschränkter Haftung, I I
-I 4. bei den nach lit. a I I 770 S
-I Z 4 eingetragenen I I
-I Firmen; I I
-I c) Erhöhung des I von der I 4,5 vT
-I Stamm(Grund)kapitals bei I Kapitalerhöhung I
-I Aktiengesellschaften, I I
-I Gesellschaften mit I I
-I beschränkter Haftung I I
-I sowie des Gründungsfonds I I
-I bei Versicherungsvereinen I I
-I auf Gegenseitigkeit; I I
-I d) Änderungen des I I
-I Gesellschaftsvertrags I I
-I oder der I I
-I Stiftungsurkunde oder des I I
-I Gründungsvertrags, soweit I I
-I sie nicht unter lit. c I I
-I fallen, und Änderungen I I
-I der Firma oder des Namens I I
-I sowie jeder I I
-I Personenwechsel bei den I I
-I Vertretungsberechtigten I I
-I oder Inhabern oder I I
-I sonstige I I
-I gebührenrechtlich I I
-I nicht besonders geregelte I I
-I Eintragungen: I I
-I 1. bei Einzelkaufleuten, I I 370 S
-I 2. bei offenen I I 640 S
-I Handelsgesellschaften, I I
-I Kommanditgesell- I I
-I schaften, einge- I I
-I tragenen Erwerbs- I I
-I gesellschaften und I I
-I Europäischen I I
-I wirtschaftlichen I I
-I Interessen- I I
-I vereinigungen (EWIV), I I
-I 3. bei I I 900 S
-I Aktiengesellschaften, I I
-I Gesellschaften mit I I
-I beschränkter Haftung, I I
-I Versicherungsvereinen I I
-I auf Gegenseitigkeit I I
-I und I I
-I Zweigniederlassungen I I
-I von Gesellschaften, I I
-I bei denen die I I
-I Hauptniederlassung I I
-I ihren Sitz im Ausland I I
-I hat, I I
-I 3a. bei Privatstiftungen I I 750 S
-I 4. bei den nach lit. a I I 770 S
-I Z 4 eingetragenen I I
-I Firmen; I I
-I e) Verschmelzungen von I I 2 760 S
-I Gesellschaften und I I
-I Versicherungsvereinen auf I I
-I Gegenseitigkeit. I I
-I I I
-I I I
-I Pauschalgebühren für I I
-I folgende Eintragungen: I I
-I f) Eintragung der I I 1 430 S
-I Genossenschaft in das I I
-I Firmenbuch, I I
-I g) Änderungen des I I 640 S
-I Genossenschaftsvertrages I I
-I (Statuts), der Firma oder I I
-I jeder Personenwechsel bei I I
-I den I I
-I Vertretungsberechtigten I I
-I oder sonstige I I
-I gebührenrechtlich I I
-I nicht besonders geregelte I I
-I Eintragungen, I I
-I h) Verschmelzungen von Ge- I I 2 760 S
-I nossenschaften. I I
-I I I
-I II. Eintragungen in das I I
-I Schiffsregister. I I
-I a) Eintragungen zum Erwerb I vom Wert des I 1,1 vH
-I einer Schiffshypothek, I Rechtes I
-I b) Pauschalgebühren für I I 590 S
-I sonstige Eintragungen. I I
-I I I
-I III. Firmenbuch- und I für jede I
-I Schiffsregisterauszüge I angefangene Seite I 110 S
-I (Ergänzungen, Abschriften), I I
-I die einer Partei auf ihr I I
-I Verlangen erteilt werden. I I
-I I I
+Tarifpost Gegenstand Höhe der
+Gebühren
+--------------------------------------------------------------------
+10 D. Firmenbuch- und
+Schiffsregistersachen
+I. Firmenbuch
+a) Eingabengebühren für Eingaben
+folgender Rechtsträger:
+1. bei Einzelkaufleuten 250 S
+2. bei offenen
+Handelsgesellschaften 400 S
+3. bei Kommanditgesellschaften 400 S
+4. bei offenen Erwerbsgesellschaften 400 S
+5. bei Kommandit-Erwerbsgesellschaften 400 S
+6. bei Aktiengesellschaften 1 500 S
+7. bei Gesellschaften mit beschränkter
+Haftung 400 S
+8. bei Erwerbs- und
+Wirtschaftsgenossenschaften 300 S
+9. bei Versicherungsvereinen auf
+Gegenseitigkeit 600 S
+10. bei Sparkassen 1 000 S
+11. bei Privatstiftungen 2 000 S
+12. bei Europäischen wirtschaftlichen
+Interessenvereinigungen (EWIV) 2 000 S
+13. bei sonstigen Rechtsträgern gemäß
+§ 2 Z 13 FBG 800 S
+b) Eintragungsgebühren für Neueintragungen
+und Änderungen betreffend:
+1. Firma 100 S
+2. Sitz; bei Zweigniederlassungen Ort
+der Niederlassung 100 S
+3. Geschäftsanschrift 100 S
+4. Kapital (auch Kapitalerhöhung und
+-herabsetzung) 1 500 S
+5. Einreichung des Jahresabschlusses,
+Konzernabschlusses, Durchführung der
+Revision 100 S
+6. Einbringung 1 500 S
+7. Vermögensübertragung 600 S
+8. Übernahme oder Übertragung von
+Betrieben/Teilbetrieben 600 S
+9. Umwandlung einer Kapitalgesellschaft
+gemäß UmwG 3 500 S
+10. Umwandlung einer Kapitalgesellschaft
+gemäß AktG 1965 2 000 S
+11. Spaltung 3 200 S
+12. Realteilung einer
+Personengesellschaft 1 800 S
+13. Verschmelzung 3 200 S
+14. Gesellschaftsvertrag (Erklärung
+über die Errichtung einer
+Gesellschaft mit beschränkter
+Haftung), Genossenschaftsvertrag und
+Gründungsvertrag einer Europäischen
+wirtschaftlichen
+Interessenvereinigung (EWIV) 1 000 S
+15. Satzung, Stiftungs(zusatz)urkunde,
+Verlegungsplan 1 500 S
+16. Änderung der zu Z 14 und 15
+genannten Urkunden 500 S
+c) Eintragungsgebühren für Neueintragungen,
+Änderungen oder Löschungen folgender
+vertretungsberechtigter Personen und
+Funktionen:
+1. Inhaber, Pächter 300 S
+2. persönlich haftender Gesellschafter 400 S
+3. Geschäftsführer 300 S
+4. Vorstand, ständiger Vertreter,
+Hauptbevollmächtigter 600 S
+5. vertretungsbefugtes Organ 600 S
+6. Prokurist 250 S
+7. Geschäftsleiter 100 S
+8. Gesellschafter bei Gesellschaft mit
+beschränkter Haftung 200 S
+9. Kommanditist, Mitglied bei
+Europäischer wirtschaftlicher
+Interessenvereinigung (EWIV) 300 S
+10. Aufsichtsratsmitglied 500 S
+11. Abwickler (Liquidator) 600 S
+12. Revisionsverband und Befreiung von
+der Zugehörigkeit zum
+Revisionsverband 200 S
+13. Sachwalter nach ABGB, gesetzlicher
+Vertreter, Vertreter des ruhenden
+Nachlasses. 100 S
+II. Schiffsregister 1,1 vH vom
+a) Pauschalgebühren für Eintragungen zum Wert des
+Erwerb einer Schiffshypothek Rechtes
+b) Pauschalgebühren für sonstige
+Eintragungen 590 S
+III. Firmenbuch- und
+Schiffsregisterauszüge, die einer Partei
+auf ihr Verlangen erteilt werden
+a) Firmenbuchauszüge für je 12
+angefangene
+Seiten 110 S
+b) Schiffsregisterauszüge (Ergänzungen, für jede
+Abschriften) angefangene
+Seite 50 S
 Anmerkungen
-  - 1. Neben den Pauschalgebühren nach Tarifpost 10 sind in Firmenbuch- und Schiffsregistersachen keine weiteren Gerichtsgebühren zu entrichten; fallen Einschaltungskosten für Veröffentlichungen im Inland an, so ist hiefür jedoch eine zusätzliche Pauschalgebühr von 3 000 S zu entrichten. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
-- 1a. Wird ein Antrag auf Eintragung in das Firmenbuch oder das Schiffsregister rechtskräftig abgewiesen, so ist hiefür eine Pauschalgebühr in der Höhe von einem Viertel der Pauschalgebühr zu entrichten, die im Fall der Bewilligung des Antrags zu bezahlen gewesen wäre.
-- 2. Wird in einer Eingabe gleichzeitig die Eintragung im Firmenbuch
-oder im Schiffsregister verschiedener Gerichte begehrt, so ist die Pauschalgebühr nur einmal zu entrichten.
-- 2a. Eintragungen ausländischer Rechtsträger anläßlich der Eintragung einer inländischen Zweigniederlassung (§ 13 HGB) unterliegen nicht der Gebührenpflicht nach Tarifpost 10 I lit. a, sondern der Gebührenpflicht nach Tarifpost 10 I lit. b.
-- 3. Der Gebührenpflicht nach Tarifpost 10 I lit. b unterliegt die Eintragung von Zweigniederlassungen, deren Hauptniederlassung sich im In- oder Ausland befindet.
-- 3a. Die Eintragung der Erhöhung des Stamm(Grund)kapitals eines
-ausländischen Rechtsträgers mit einer Zweigniederlassung im Inland (§ 13 HGB) unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. d
-Z 3.
-- 3b. Bei Eintragungen, die sich auf Anmeldungen über Änderungen
-beziehen, die nicht der beglaubigten Form bedürfen (§ 11 FBG), ermäßigt sich die in der Tarifpost 10 I lit. d angeführte Gebühr auf die Hälfte.
-- 4. In der Pauschalgebühr für die Eintragung einer Gesellschaft,
-einer Privatstiftung, einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV) oder einer Genossenschaft ist auch die Gebühr für die gleichzeitige Eintragung aller vertretungsberechtigten Personen enthalten. Spätere Eintragungen unterliegen dagegen der Pauschalgebühr nach Tarifpost 10 I lit. d oder g.
-- 5. Bei gleichzeitiger Eintragung oder Löschung von mehreren
-Mitgliedern des Vorstandes oder von Geschäftsführern oder von persönlich haftenden Gesellschaftern oder von Liquidatoren (Abwicklern) oder von Geschäftsleitern oder von Prokuristen oder von mehreren Mitgliedern des Stiftungsvorstands ist die Gebühr nach Tarifpost 10 I lit. d oder g nur einmal zu entrichten.
-- 6. Formwechselnde Umwandlungen bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung, sonstige Umwandlungen von Handelsgesellschaften sowie Spaltungen von Kapitalgesellschaften unterliegen der Pauschalgebühr nach Tarifpost 10 I lit. e. Wird zugleich mit einer der vorgenannten Eintragungen oder mit der Eintragung einer Verschmelzung auch eine Kapitalerhöhung oder eine neue Kapitalgesellschaft eingetragen, so ist neben der Gebühr nach Tarifpost 10 I lit. c bzw. lit. a keine Gebühr nach Tarifpost 10 I lit. e zu entrichten.
-- 7. Anmerkung 7 zur Tarifpost 9 gilt sinngemäß, wenn Pfandrechte für
-dieselbe Forderung an mehreren Schiffen erworben werden.
-- 8. Für Ausdrucke aus dem Firmenbuch (Firmenbuchauszüge), die im Wege der automationsunterstützten Datenverarbeitung hergestellt werden, betragen die Gerichtsgebühren 110 S für je zwölf angefangene Seiten im Format A4. Für die Gebührenbemessung ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich. Die Gebühren für Abfragen nach den §§ 33 ff. FBG bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
-- 9. Ergänzungen, die einem bereits ausgefertigten Firmenbuch- oder
-Schiffsregisterauszug fortsetzungsweise beigesetzt werden, unterliegen der Gebühr nach Tarifpost 10 III; die Gebühr ist auch dann zu entrichten, wenn die Ergänzung ohne Verwendung einer weiteren Seite auf der zur Ausfertigung des ursprünglichen Firmenbuch- oder Schiffsregisterauszuges verwendeten Seite niedergeschrieben wird.
-- 10. Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird.
+Zu Z I lit. a:
+  - 1. Der Eingabengebühr nach Tarifpost 10 I lit. a unterliegen
+Anträge auf Eintragung in das Firmenbuch, sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts sowie Rechtsmittel in Firmenbuchsachen.
+  - 2. Die Eingabengebühr ist nur einmal zu entrichten; dies gilt auch
+dann, wenn die Eingabe mehrere Anträge enthält.
+  - 3. Die Eingabengebühr bestimmt sich nach der bei Einbringung der Eingabe bestehenden Rechtsform des Rechtsträgers.
+  - 4. Die Pflicht zur Entrichtung der Eingabengebühr wird vom Ausgang
+des Verfahrens nicht berührt; dies gilt auch dann, wenn die Eingabe zu keiner Eintragung im Firmenbuch geführt hat.
+  - 5. Die Anregung auf Vornahme einer amtswegigen Löschung ist
+gebührenfrei.
+Zu Z I lit. b und c:
+  - 6. Fallen Einschaltungskosten für Veröffentlichungen im Inland an,
+so ist hiefür eine zusätzliche Gebühr in Höhe von 3 000 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses oder nur die Durchführung der Revision, so ermäßigt sich diese Gebühr auf die Hälfte. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
+  - 7. Die Eintragungsgebühr nach Tarifpost 10 I lit. b und c ist bei
+Zutreffen mehrerer dort angeführter Tatbestände für jede einzelne der Eintragungen zu entrichten.
+  - 8. Bei Eintragungen mehrerer vertretungsberechtigter Personen und Funktionen ist für jede einzelne dieser Eintragungen die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
+  - 9. Wird die Eintragung vertretungsberechtigter Personen und Funktionen geändert oder gelöscht, so ist in den Fällen, in denen gleichzeitig die Neueintragung vertretungsberechtigter Personen und Funktionen erfolgt (Wechsel bei den vertretungsberechtigten Personen und Funktionen), sowohl für die Änderung und Löschung als auch für die Neueintragung die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
+  - 10. Die Eintragungsgebühr für die Neueintragung, Änderung oder
+Löschung vertretungsberechtigter Personen und Funktionen ist auch dann für jede einzelne dieser Eintragungen zu entrichten, wenn sich die Vertretungsbefugnis auf mehrere Personen gemeinsam bezieht (Kollektivvertretung) oder wenn Gegenstand der Eintragung eine Änderung im Vertretungsrecht (Änderung von Kollektivvertretung auf Einzelvertretung oder umgekehrt) ist.
+  - 11. Die Eintragung von Namensänderungen ist von den Eintragungsgebühren befreit.
+  - 12. Eintragungen in das Firmenbuch, die sich auf Änderungen der Höhe der Einlage eines Kommanditisten beziehen, unterliegen der Eintragungsgebühr nach Tarifpost 10 I lit. c Z 9; wird bei mehreren Kommanditisten die Höhe der Einlage geändert, so ist für jede Änderung die Gebühr zu entrichten.
+  - 13. Ausländische Rechtsträger, die im Firmenbuch eingetragen
+werden, weil sie im Inland eine Zweigniederlassung errichten, unterliegen der Gebührenpflicht nach Tarifpost 10 I lit. b und c.
+  - 14. Die Eintragung der Zweigniederlassung eines Rechtsträgers
+unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. b.
+  - 15. Im Fall der Löschung eines Rechtsträgers sind alle damit
+verbundenen Löschungen von den Eintragungsgebühren befreit.
+Zu Z II:
+  - 16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte
+für dieselbe Forderung an mehreren Schiffen erworben werden.
+Zu Z III:
+  - 17. Für Firmenbuchauszüge, die nur mehr im Wege der
+automationsunterstützten Datenverarbeitung hergestellt werden, ist der Gebührenbemessung das Format DIN A4 zugrunde zu legen. Hiebei ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich. Die Gebühren für Abfragen nach den §§ 33 ff. FBG bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
+  - 18. Soweit Firmenbuchauszüge aus dem händisch geführten Firmenbuch
+hergestellt werden, sind die Vorschriften für Schiffsregisterauszüge sinngemäß anzuwenden.
+  - 19. Ergänzungen, die einem bereits ausgefertigten
+Schiffsregisterauszug fortsetzungsweise beigesetzt werden, unterliegen der Gebühr nach Tarifpost 10 III; die Gebühr ist auch dann zu entrichten, wenn die Ergänzung ohne Verwendung einer weiteren Seite auf der zur Ausfertigung des ursprünglichen Schiffsregisterauszuges verwendeten Seite niedergeschrieben wird.
+  - 20. Firmenbuch- oder Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird.
 ---------------------------------------------------------------------
 Tarif-I Gegenstand I Maßstab für die I Höhe der
 post I I Gebührenbemes- I Gebühren
@@ -1125,6 +1100,8 @@ anzusehen.
 die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
   - 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die hiezu erforderlichen Gerichtskostenmarken beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
   - 6. Für unbeglaubigte Aktenabschriften oder -ablichtungen ist eine Gebühr in der Höhe von einem Viertel des in der Tarifpost 15 lit. a angeführten Betrages zu entrichten. Die Gebühr ist durch Verwendung von Gerichtskostenmarken oder - abweichend von der Regelung des § 4 Abs. 6 - unmittelbar bei Gericht zu entrichten.
+  - 6a. Für Ausdrucke aus der Ediktsdatei, die im Wege der
+automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 110 S für je zwölf angefangene Seiten im Format DIN A4. Für die Gebührenbemessung ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich.
   - 7. Abschriften (Duplikate, Abschriften aus der Urkundensammlung
 und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten) und Amtsbestätigungen (Zeugnisse) werden erst ausgefertigt, wenn die Gebühr hiefür beigebracht wird.
 
