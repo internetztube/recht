@@ -92,11 +92,11 @@ language_status: "official"
 § 15. Die Anordnungen der §§ 13 und 14 gelten auch für öffentliche Aufzüge.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12004664","since":"1953-08-08"} -->
+<!-- {"label":"§ 16","id":"NOR12015841","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 16. Unter der in diesem Gesetz erwähnten Behörde ist in der Regel zu verstehen:
 - a) an Orten, die zum Wirkungsbereich einer Bundespolizeibehörde gehören, diese Behörde;
-- b) am Sitze des Landeshauptmannes, wenn sich dort keine Bundespolizeibehörde befindet, der Landeshauptmann;
+- b) am Sitze des Landeshauptmannes, wenn sich dort keine Bundespolizeibehörde befindet, die Sicherheitsdirektion;
 - c) an allen anderen Orten die Bezirksverwaltungsbehörde.
 
 ## § 17
@@ -118,3 +118,8 @@ language_status: "official"
 <!-- {"label":"§ 20","id":"NOR12004668","since":"1953-08-08"} -->
 
 § 20. Das Bundesministerium für Inneres ist mit dem Vollzug dieses Gesetzes betraut.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12015843","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 21. § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
