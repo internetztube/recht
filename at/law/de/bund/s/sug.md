@@ -106,10 +106,11 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 (2) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12111614","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 13","id":"NOR12115374","since":"1998-01-01","amended_by":"BGBl. I Nr. 7/1998"} -->
 
 **Anwendung der Vorschriften des Arbeitslosenversicherungsgesetzes 1958**
 § 13. Die §§ 8, 9 Abs. 1, 11, 12, 17 Abs. 2 und 22 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 sind sinngemäß anzuwenden.
+§ 21a AlVG ist mit der Maßgabe anzuwenden, daß die Summe nach § 21a Abs. 4 AlVG den monatlichen Anspruch auf Sonderunterstützung nicht übersteigen darf, wobei Sonderzahlungen davon nicht berührt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12111615","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
