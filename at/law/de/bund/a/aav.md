@@ -35,7 +35,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (Anm.: Z 7 bis 16 aufgehoben durch BGBl. Nr. 450/1994)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12115172","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40054669","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
 **II. HAUPTSTÜCK**
 **ALLGEMEINE ANFORDERUNGEN UND MASSNAHMEN ZUM SCHUTZ DER ARBEITNEHMER**
@@ -44,27 +44,24 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 **Fußböden in Betriebsräumen**
 § 6. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. II Nr. 368/1998)
 (4) In Betriebsräumen, in denen größere Mengen giftiger, ätzender, leicht entzündlicher, entzündlicher oder schwer entzündlicher Flüssigkeiten erzeugt, verwendet oder gelagert werden, muß der Fußboden flüssigkeitsundurchlässig und gegen die Einwirkung solcher Flüssigkeiten widerstandsfähig sein. Durch Maßnahmen, wie Gefälle des Fußbodens zu Sammelgruben oder entsprechend hohe, flüssigkeitsundurchlässige Wandumfassungen und Türschwellen, muß verhindert sein, daß solche Flüssigkeiten in andere Räume oder ins Freie fließen können.
-(5) Fußböden von explosionsgefährdeten Räumen müssen aus nicht brennbarem Material bestehen, bei dem auch gefahrbringende elektrostatische Aufladungen nicht auftreten.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 309/2004)
 (Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. II Nr. 368/1998)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12115173","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40054670","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-Wände und Decken in Betriebsräumen
-§ 7. (1) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(4) Wände und Decken von explosionsgefährdeten Räumen müssen aus nicht brennbarem Material bestehen und gegenüber angrenzenden Räumen zumindest brandbeständig ausgeführt sein. Wände und Decken von brandgefährdeten Räumen müssen zumindest brandhemmend sein.
-(5) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
+**Wände und Decken in Betriebsräumen**
+§ 7. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. II Nr. 368/1998)
+(4) Wände und Decken von brandgefährdeten Räumen müssen zumindest brandhemmend sein.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 368/1998)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12115174","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40054671","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-Beheizung von Arbeitsräumen und von brand- oder explosionsgefährdeten
-Räumen
-§ 14. (1) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(2) Brandgefährdete Räume und explosionsgefährdete Räume dürfen nur mit geeigneten, entsprechend gesicherten Heizeinrichtungen beheizt werden, die so gestaltet sein müssen, daß Gegenstände auf ihnen nicht abgestellt werden können und sich Staub in gefahrdrohender Menge auf ihnen nicht absetzen kann.
-(3) Elektrische Heizeinrichtungen müssen § 38 entsprechen. Andere als elektrische Heizeinrichtungen, die zur Beheizung von explosionsgefährdeten Räumen verwendet werden, müssen insbesondere so beschaffen sein, daß Gase, Dämpfe und Staub leicht entzündlicher, entzündlicher und schwer entzündlicher Arbeitsstoffe im Gemisch mit Luft nicht gezündet werden können; die Oberflächentemperatur solcher Heizeinrichtungen darf 80 Prozent der Zündtemperatur dieser Arbeitsstoffe nicht überschreiten.
+**Beheizung von Arbeitsräumen und von brand- oder explosionsgefährdeten Räumen**
+§ 14. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 368/1998)
+(2) Brandgefährdete Räume dürfen nur mit geeigneten, entsprechend gesicherten Heizeinrichtungen beheizt werden, die so gestaltet sein müssen, daß Gegenstände auf ihnen nicht abgestellt werden können und sich Staub in gefahrdrohender Menge auf ihnen nicht absetzen kann.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40020068","since":"2002-11-01","amended_by":"BGBl. II Nr. 393/2002"} -->
@@ -106,36 +103,24 @@ Schutzmaßnahmen gegen Lärm und Erschütterungen in Betriebsräumen
 (5) Bei den Verkaufsständen muß für jeden Arbeitnehmer eine freie Bodenfläche von mindestens 1,50 m2 vorhanden sein; Sitze zum Ausruhen sind zur Verfügung zu stellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40008098","since":"2002-10-01","amended_by":"BGBl. II Nr. 352/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40054907","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
 **II. ABSCHNITT**
 **Ausgänge, Verkehrswege**
 **Türen, Tore**
-§ 22. (Anm.: Abs. 1 bis 4aufgehoben durch BGBl. II Nr. 368/1998)
-(5) Flügeltüren und -tore von brandgefährdeten Räumen und von explosionsgefährdeten Räumen müssen zumindest brandhemmend, in der Fluchtrichtung aufgehend und selbstschließend sein.
+§ 22. (Anm.: Abs. 1 bis 4 aufgehoben durch BGBl. II Nr. 368/1998)
+(5) Flügeltüren und -tore von brandgefährdeten Räumen müssen zumindest brandhemmend, in der Fluchtrichtung aufgehend und selbstschließend sein.
 (Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 368/1998, BGBl. II Nr. 352/2002 und BGBl. II Nr. 392/2002)
 (Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 368/1998)
 (Anm.: Abs. 8 bis 10 aufgehoben durch BGBl. II Nr. 164/2000, BGBl. II Nr. 352/2002 und BGBl. II Nr. 392/2002)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12115177","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
+<!-- {"label":"§ 26","id":"NOR40054910","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-Stiegen, Gänge
-§ 26. (1) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(5) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(6) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(7) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(8) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(9) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(10) Explosionsgefährdete Räume und Räume, aus denen Gase oder Dämpfe giftiger oder ätzender Arbeitsstoffe in gefahrdrohender Menge austreten können, dürfen mit Stiegenhäusern nur durch Schleusen, die dem Abs. 4 entsprechen müssen, in Verbindung stehen. Die Behörde hat solche Schleusen vorzuschreiben, wenn im Falle eines Brandes mit einer erfahrungsgemäß starken Rauchentwicklung zu rechnen ist, durch die Stiegenhäuser als Fluchtweg unbenützbar werden können.
-(11) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(12) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(13) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(14) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(15) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
+**Stiegen, Gänge**
+§ 26. (Anm.: Abs. 1 bis 9 aufgehoben durch BGBl. II Nr. 368/1998.)
+(10) Räume, aus denen Gase oder Dämpfe giftiger oder ätzender Arbeitsstoffe in gefahrdrohender Menge austreten können, dürfen mit Stiegenhäusern nur durch Schleusen, die dem Abs. 4 entsprechen müssen, in Verbindung stehen. Die Behörde hat solche Schleusen vorzuschreiben, wenn im Falle eines Brandes mit einer erfahrungsgemäß starken Rauchentwicklung zu rechnen ist, durch die Stiegenhäuser als Fluchtweg unbenützbar werden können.
+(Anm.: Abs. 11 bis 15 aufgehoben durch BGBl. II Nr. 368/1998.)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40193210","since":"2002-11-01"} -->
@@ -226,45 +211,6 @@ Arbeiten unter Einwirkung von Lärm und Erschütterungen
 (9) Strahlmittel, die einen Masseanteil von mehr als zwei Prozent Quarz enthalten, dürfen, ausgenommen in geschlossenen Apparaten, zum Strahlen nicht verwendet werden.
 (10) Leichtmetalle dürfen mit chlorierten Kohlenwasserstoffen nur entfettet werden, wenn diese stabilisiert sind; dies gilt nicht für Perchloräthylen.
 (11) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR12108113","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
-
-Befahren von Behältern, Silos, Schächten, Gruben, Rohrleitungen und
-ähnlichen Betriebseinrichtungen
-§ 59. (1) Wenn Betriebseinrichtungen, wie Behälter, Silos, Schächte, Gruben, Kanäle oder Rohrleitungen, befahren werden, ist eine geeignete, fachkundige Person zu bestellen, welche die notwendigen Schutzmaßnahmen für das Befahren schriftlich anordnet; das Befahren solcher Einrichtungen ist nur mit Zustimmung dieser Person gestattet. Die Einhaltung der Schutzmaßnahmen muß durch eine ständig anwesende Aufsichtsperson sichergestellt sein.
-(2) Maßnahmen nach Abs. 1 sind nicht erforderlich, wenn sichergestellt ist, daß in den Betriebseinrichtungen weder Sauerstoffmangel auftreten kann noch gesundheitsgefährdende oder brandgefährliche Arbeitsstoffe vorhanden sind, die in diesen Einrichtungen enthalten waren, in diese Einrichtungen zur Durchführung von Arbeiten eingebracht wurden oder die sich sonst in diesen Einrichtungen ansammeln können.
-(3) § 41 Abs. 3 ist auf Einstiegs- und Befahröffnungen von Schächten, Gruben, Kanälen und ähnlichen Betriebseinrichtungen anzuwenden.
-(4) Betriebseinrichtungen, bei denen Maßnahmen nach Abs. 1 erforderlich sind, dürfen erst befahren werden, wenn die Aufsichtsperson eine schriftliche Befahrerlaubnis erteilt hat. Diese darf erst erteilt werden, wenn sich die Aufsichtsperson davon überzeugt hat, daß die angeordneten Schutzmaßnahmen durchgeführt sind.
-(5) Vor dem Befahren von Einrichtungen nach Abs. 1 müssen die in diese führenden Leitungen oder sonstigen Beschickungsvorrichtungen sowie die Verbindung mit anderen Betriebseinrichtungen dicht und zuverlässig abgeschlossen sein. Es ist sicherzustellen, daß der Abschluß dieser Leitungen, sonstigen Beschickungsvorrichtungen oder Verbindungen während des Befahrens nicht geöffnet wird. In besonderen Fällen, insbesondere bei automatischen oder ferngesteuerten Absperrvorrichtungen, dürfen zum Abschluß der Zuleitungen nur Blindflansche verwendet werden, sofern die Rohrleitung nicht durch zwei hintereinander angeordnete Vorrichtungen mit einer dazwischenliegenden Öffnung abgesperrt werden kann, durch die das Entstehen eines Überdruckes sicher verhindert wird. Die Verwendung von Steckscheiben in dem im § 43 Abs. 4 angeführten Umfang ist zulässig.
-(6) Vor dem Befahren von Einrichtungen nach Abs. 1, die sich bewegen lassen, wie rotierende Behälter, oder die im Inneren bewegliche Teile, wie Rühr-, Misch- oder Becherwerke, haben, müssen Maßnahmen gegen Ingangsetzen und Bewegen getroffen sein. Als solche Maßnahmen gelten insbesondere allpoliges Abschalten und Versperren des Schalters, erforderlichenfalls mit mehreren Schlössern, Ersatz der Sicherungen durch Sperrstöpsel, Verriegeln der beweglichen Teile oder Feststellen und Versperren vorhandener Bremseinrichtungen. An den Schalt-, Sperr- und Verriegelungsstellen müssen zusätzlich diesbezügliche Warntafeln angebracht sein, die nach Beendigung der Arbeiten zu entfernen sind. Schutzmaßnahmen dürfen nur von der Aufsichtsperson aufgehoben werden.
-(7) Vor dem Befahren von Einrichtungen nach Abs. 1 sind diese nach Bedarf genügend abzukühlen oder zu erwärmen.
-(8) Das Befahren von Einrichtungen, bei denen Maßnahmen nach Abs. 1 erforderlich sind, ist nur unter Anwendung entsprechender Schutzmaßnahmen zulässig. Als Schutzmaßnahmen sind insbesondere das Einblasen von Frischluft möglichst in die Nähe der Atmungsorgane, eine ausreichende, allenfalls mechanische Lüftung der Betriebseinrichtung und das Bereitstellen von geeigneten Atemschutzgeräten außerhalb der Betriebseinrichtung anzuwenden. Das Einblasen von Sauerstoff zur Belüftung ist verboten. Sofern nicht auszuschließen ist, daß in der Betriebseinrichtung ein Sauerstoffmangel oder eine Konzentration von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe im Sinne des § 16 Abs. 2 auftreten kann, darf das Befahren nur mit einem geeigneten Atemschutzgerät und erforderlichenfalls mit einer geeigneten Schutzkleidung erfolgen. Falls das Auftreten einer Konzentration von Gasen, Dämpfen oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe im Sinne des § 16 Abs. 3 nicht ausgeschlossen werden kann, ist ein Befahren der Betriebseinrichtung nicht zulässig.
-(9) An der Einstiegstelle in Einrichtungen, bei denen Maßnahmen nach Abs. 1 erforderlich sind, muß außerhalb der Einrichtung während der Dauer des Befahrens eine mit den Arbeiten vertraute und über die in Betracht kommenden Schutz- und Rettungsmaßnahmen unterrichtete Person ständig anwesend sein; diese Person muß in der Lage sein, den Eingefahrenen, wenn er angeseilt ist, allein zu bergen. Wenn der Einfahrende nicht angeseilt werden kann, wie bei Behinderungen durch Einbauten in der Betriebseinrichtung, muß die im ersten Satz genannte Person Hilfe herbeiholen können, ohne sich entfernen zu müssen; in diesem Fall muß, sofern eine Sichtverbindung mit dem Eingefahrenen nicht besteht und eine Verständigung durch Zuruf nicht möglich ist, durch technische Maßnahmen, wie Funk- oder Fernsprechverbindung, eine verläßliche Überwachung des Eingefahrenen möglich sein. Die Aufgaben der im ersten Satz genannten Person können auch von der Aufsichtsperson nach Abs. 1 wahrgenommen werden.
-(10) Der Einfahrende ist, soweit nicht Befahreinrichtungen eingesetzt werden, unter Verwendung eines Sicherheitsgeschirres so anzuseilen, daß eine allenfalls erforderliche Bergung rasch erfolgen kann. Das Seilende ist außerhalb der Betriebseinrichtung derart zu befestigen, daß es nicht in diese hineinfallen kann; Schlaffseilbildung ist nach Möglichkeit zu vermeiden. Muß die Bergung nach oben erfolgen, so müssen hiezu erforderlichenfalls geeignete Bergeeinrichtungen, wie Seilwinden oder Hubzüge, beigestellt sein. Sofern die Betriebseinrichtung brandgefährliche Arbeitsstoffe enthält, enthalten hat oder sich solche Arbeitsstoffe in der Betriebseinrichtung ansammeln können, dürfen nur kunststoffumhüllte Stahlseile oder Seile mit zumindest gleichwertiger Hitzebeständigkeit verwendet werden. Befahr- und Bergeeinrichtungen müssen entsprechend § 44 Abs. 4 geprüft sein.
-(11) Falls der Einfahrende nicht durch Anseilen gesichert werden kann, müssen geeignete Ausstiegseinrichtungen vorhanden sein, die ein Verlassen der Betriebseinrichtung auch ohne fremde Hilfe ermöglichen.
-(12) Zur Bergung von Eingefahrenen dürfen weitere entsprechend gesicherte und ausgerüstete Personen in die Betriebseinrichtung erst dann einsteigen, wenn zur Sicherung dieser Eingefahrenen genügend Personen anwesend sind.
-(13) In regelmäßig oder öfter befahrenen Schächten, Gruben, Kanälen oder ähnlichen engen Betriebseinrichtungen, in denen Rohrleitungen verlegt sind, die gesundheitsgefährdende, leicht entzündliche, entzündliche oder schwer entzündliche Arbeitsstoffe enthalten, müssen kontinuierlich messende Einrichtungen vorhanden sein. Diese Einrichtungen müssen rechtzeitig vor dem Erreichen einer Konzentration von Gasen oder Dämpfen gesundheitsgefährdender Arbeitsstoffe im Sinne des § 16 Abs. 2 ein Warnsignal geben; dies gilt auch, wenn die Luft einen Volumenanteil von weniger als 17 Prozent Sauerstoff enthält oder eine Konzentration von 10 Prozent der unteren Explosionsgrenze von Gasen oder Dämpfen leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe überschritten wird. Sofern die Möglichkeit einer Messung mit solchen Einrichtungen nicht besteht sowie in nicht regelmäßig oder selten befahrenen Betriebseinrichtungen im Sinne des ersten Satzes, ist vor dem Befahren und während desselben durch andere geeignete Meßeinrichtungen festzustellen, ob solche Konzentrationen vorhanden sind.
-(14) Bei den Einstiegen zu Schächten, Gruben, Kanälen oder ähnlichen engen Betriebseinrichtungen nach Abs. 13 müssen Warntafeln angebracht sein, die auf die Möglichkeit einer Gefährdung hinweisen und den unnötigen Aufenthalt verbieten. In Anlagen mit größeren Ausdehnungen müssen Wege zu den nächstgelegenen Ausstiegen entsprechend gekennzeichnet sein.
-(15) Einrichtungen für die Lagerung von Schüttgütern, wie Silos oder Bunker, denen diese Güter seitlich oder von unten entnommen werden, dürfen, solange sie nicht entleert sind, nur befahren werden, wenn dies unumgänglich notwendig ist; für das Befahren dieser Behälter ist Abs. 1 anzuwenden. Während solche Einrichtungen befahren werden, darf aus ihnen kein Schüttgut entnommen werden; Entleerungsöffnungen müssen, soweit dies möglich ist, geschlossen gehalten sein.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR12108082","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
-
-Arbeiten in oder an Behältern, Silos, Schächten, Gruben,
-Rohrleitungen und ähnlichen Betriebseinrichtungen
-§ 60. (1) Wenn in Betriebseinrichtungen, wie Behältern, Silos, Schächten, Gruben, Kanälen oder Rohrleitungen, Arbeiten durchgeführt werden, ist eine geeignete, fachkundige Person zu bestellen, welche die notwendigen Schutzmaßnahmen für die Durchführung der Arbeiten schriftlich anordnet. Die Einhaltung dieser Schutzmaßnahmen muß durch eine ständig anwesende Aufsichtsperson sichergestellt sein.
-(2) Maßnahmen nach Abs. 1 sind in den im § 59 Abs. 2 angeführten Fällen nicht erforderlich.
-(3) Mit Arbeiten, bei denen Maßnahmen nach Abs. 1 erforderlich sind, darf erst begonnen werden, nachdem die Aufsichtsperson eine schriftliche Erlaubnis erteilt hat. Diese darf erst erteilt werden, wenn sich die Aufsichtsperson davon überzeugt hat, daß die angeordneten Schutzmaßnahmen durchgeführt sind.
-(4) Die nach Abs. 3 zu treffenden Schutzmaßnahmen bei Durchführung von Feuerarbeiten in Betriebseinrichtungen, die brandgefährliche Arbeitsstoffe enthalten, enthalten haben oder in denen sich solche Arbeitsstoffe ansammeln können, sind insbesondere Sperren aller Zuleitungen, Drucklosmachen oder Entleeren, Öffnen der Verschlüsse unter Vermeidung von Funkenbildung, Entfernen allenfalls vorhandener Rückstände, gründliches Spülen mit Wasser, Wasserdampf oder Inertgas sowie eine derartige Reinigung, daß bei späterer Erwärmung keine Brandgefahr oder Explosionsgefahr entstehen kann; Feuerarbeiten sind zB funkenbildende Arbeiten, Arbeiten mit offenen Flammen oder Arbeiten, bei denen ein Erglühen von Teilen oder Funkenbildung eintreten kann. Schutzmaßnahmen sind für sich allein oder erforderlichenfalls in sinnvoller Reihenfolge durchzuführen.
-(5) Bei Feuerarbeiten nach Abs. 4 muß für eine ausreichende, allenfalls mechanische Lüftung gesorgt sein. Gasflaschen müssen außerhalb der Betriebseinrichtung verbleiben.
-(6) Bei Arbeiten in Einrichtungen nach Abs. 1 dürfen Lampen oder Lötwerkzeuge mit flüssigen Brennstoffen nicht verwendet werden. Sofern das Vorhandensein von Gasen oder Dämpfen leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe nicht mit Sicherheit ausgeschlossen ist, dürfen nur explosionsgeschützte Leuchten benützt werden.
-(7) Einrichtungen nach Abs. 1, die brandgefährliche Arbeitsstoffe enthalten, enthalten haben oder in denen sich solche Arbeitsstoffe ansammeln können, dürfen mit offener Flamme nicht ab- oder ausgeleuchtet werden.
-(8) Für Arbeiten an Einrichtungen nach Abs. 1 sind die Abs. 1 bis 7 sinngemäß anzuwenden. Abs. 1 gilt nicht für Arbeiten an Rohrleitungen, die üblicherweise im Rahmen des Gas- und Wasserleitungsinstallationsgewerbes ausgeführt werden.
-(9) Feuerarbeiten an Fässern, Kanistern und ähnlichen Behältern, von denen nicht mit Sicherheit ausgeschlossen werden kann, daß sie brandgefährliche Arbeitsstoffe enthalten haben, dürfen nur durchgeführt werden, wenn die Behälter mit Wasser oder Inertgas vollständig gefüllt sind.
-(10) Geschlossene Einrichtungen nach Abs. 1 dürfen nur dann erhitzt werden, wenn das Entstehen eines unzulässigen Überdruckes durch entsprechende Schutzmaßnahmen verhindert ist.
-(11) Bei Arbeiten an unter Druck stehenden Behältern oder Leitungen hat die im Abs. 1 erster Satz angeführte Person jedenfalls auch festzulegen, unter Einhaltung welcher Bedingungen austretende Gase abgefackelt oder Schrauben nachgezogen oder ausgewechselt werden dürfen. Das Öffnen solcher Behälter ist nur in drucklosem Zustand zulässig.
-(12) Sofern Schüttgut in Einrichtungen, wie Silos oder Bunkern, zur Bildung von Stauungen, Brücken oder Ansätzen neigt, müssen zum Beseitigen der Stauungen oder zum Lockern des Schüttgutes entsprechende Vorrichtungen vorhanden oder geeignete Geräte beigestellt sein; diese Vorrichtungen oder Geräte müssen in der Regel ein Beseitigen von Störungen von außen ermöglichen. Arbeitnehmer dürfen sich im Inneren von solchen Einrichtungen nicht unterhalb von anstehendem oder haftendem Schüttgut aufhalten; solches Schüttgut darf nur von oben her beseitigt werden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40008101","since":"2002-11-01","amended_by":"BGBl. II Nr. 392/2002"} -->
@@ -389,23 +335,14 @@ Rohrleitungen und ähnlichen Betriebseinrichtungen
 (8) Zum Besteigen von Holzmasten sind den Arbeitnehmern geeignete Steigeisen zur Verfügung zu stellen, bei Verwendung von Sicherheitsgürteln ist das Sicherheitsseil um den Mast zu schlingen und der Karabinerhaken in der zweiten Fangöse des Sicherheitsgürtels anzuschlagen. Das Sicherheitsseil ist möglichst kurz zu halten.
 (9) Bei Arbeiten an, über oder in Gewässern müssen, sofern Ertrinkungsgefahr besteht, geeignete Schutz- und Rettungsausrüstungen, wie Schwimmwesten, Schwimmkragen, Rettungsringe, Seile, Wurfleinen oder Haken, erforderlichenfalls auch Fangnetze oder Boote bereitgestellt sein. Nach Möglichkeit sind bei solchen Arbeiten schwimmkundige Personen zu beschäftigen. Bei solchen Arbeiten müssen mit der Handhabung dieser Schutz- und Rettungsausrüstungen unterwiesene Personen in ausreichender Zahl einsatzbereit anwesend sein; mindestens eine Person muß die für die Durchführung der Wiederbelebung notwendigen Kenntnisse besitzen. Mit den Schutz- und Rettungsausrüstungen sind mindestens einmal jährlich Übungen durchzuführen; über die Übungen sind Vormerke zu führen.
 
-## § 73
-<!-- {"label":"§ 73","id":"NOR12108094","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
-
-Arbeitskleidung
-§ 73. (1) Arbeitskleidung, wie Arbeitsanzüge, Arbeitsmäntel oder Wäsche, sowie Arbeitsschuhe müssen für die jeweilige berufliche Tätigkeit geeignet sein und sich in ordnungsgemäßem Zustand befinden. Der Träger darf durch die Beschaffenheit der Kleidung und der Schuhe im Hinblick auf die bestehenden beruflichen Gefahren nicht zusätzlich gefährdet werden; dementsprechend müssen Arbeitskleidung und Arbeitsschuhe ausgewählt sein.
-(2) Sofern die Gefahr besteht, durch bewegte Teile von Betriebseinrichtungen oder Betriebsmitteln sowie durch bewegte Maschinenwerkzeuge oder Werkstücke erfaßt zu werden, müssen die Arbeitnehmer eine enganliegende Arbeitskleidung tragen. In explosionsgefährdeten Räumen darf Arbeitskleidung, die zur Bildung von zündfähigen Funken führen kann, wie Kleidung aus Materialien, die sich elektrostatisch aufladen können, sowie Schuhe mit Eisenbeschlägen nicht getragen werden.
-(3) § 71 Abs. 3 ist auch beim Tragen und Reinigen von Arbeitskleidung anzuwenden. Gegenstände, wie Brillenfassungen, Augenschirme oder Kämme, aus leicht entzündlichen oder leicht brennbaren Kunststoffen, wie Zelluloid, dürfen bei Arbeiten, bei denen sie in Brand geraten können, nicht getragen werden.
-(4) Pantoffel, Schuhe mit Holzsohlen oder offene Schuhe dürfen bei Arbeiten auf Gerüsten, an gefährlichen Maschinen, beim Lenken von Fahrzeugen oder bei Transportarbeiten nicht getragen werden.
-
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12108095","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 74","id":"NOR40054920","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-VII. ABSCHNITT
-Brandschutzmaßnahmen
-Rauchverbot, Verbot der Verwendung von offenem Feuer und Licht
-§ 74. (1) In brandgefährdeten Räumen und in explosionsgefährdeten Räumen sowie an solchen Orten im Freien ist das Rauchen und die Verwendung von offenem Feuer und Licht verboten. Durch deutlich sichtbare und dauerhafte Anschläge ist auf diese Verbote hinzuweisen.
-(2) Schweiß-, Schneide- und Lötarbeiten sowie sonstige funkenbildende Arbeiten in explosionsgefährdeten Räumen und an explosionsgefährdeten Orten sind nur zulässig, wenn durch geeignete Maßnahmen sichergestellt ist, daß für die Dauer dieser Arbeiten Gase, Dämpfe oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe nicht vorhanden sind und sich auch nicht bilden können. In brandgefährdeten Räumen und an brandgefährdeten Orten sind solche Arbeiten nur zulässig, wenn geeignete Maßnahmen getroffen wurden, durch die das Entstehen eines Brandes verhindert wird.
+**VII. ABSCHNITT**
+**Brandschutzmaßnahmen**
+**Rauchverbot, Verbot der Verwendung von offenem Feuer und Licht**
+§ 74. (1) In brandgefährdeten Räumen sowie an solchen Orten im Freien ist das Rauchen und die Verwendung von offenem Feuer und Licht verboten. Durch deutlich sichtbare und dauerhafte Anschläge ist auf diese Verbote hinzuweisen.
+(2) In brandgefährdeten Räumen und an brandgefährdeten Orten sind solche Arbeiten nur zulässig, wenn geeignete Maßnahmen getroffen wurden, durch die das Entstehen eines Brandes verhindert wird.
 (3) Schweiß-, Schneide- und Lötarbeiten sind so durchzuführen, daß durch heiße Metallteile, insbesondere durch Schweißperlen, brennbare oder entzündliche Materialien nicht entzündet werden.
 
 ## § 75
