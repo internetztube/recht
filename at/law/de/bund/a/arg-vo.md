@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12115756","since":"1998-07-30","amended_by":"BGBl. II Nr. 242/1998"} -->
+<!-- {"label":"Anl. 1","id":"NOR12116185","since":"1998-10-23","amended_by":"BGBl. II Nr. 374/1998"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -170,9 +170,11 @@ Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Bla
 Bestücken von Printplatten in Verbindung mit elektromechanischen Großkomponenten (Laufwerken) unter Verwendung der Spitzenfertigungstechnologien des Wellen- und Reflowlötens (Feinstleitertechnik) in Größtserienfertigung.
 IV. Holzverarbeitung
 - 1. Spanplattenerzeugung
-Bedienung der Späneerzeugung und der Trockner, der im kontinuierlichen Stofffluß unmittelbar anschließenden Silo- und Verleimstationen, der Schüttstation und des Formstranges sowie der Heißpressen, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung.
+  - a) Betreiben der Anlagen zur Erzeugung der Vormaterialien, wie Leim bzw. Bindemittel, die auf Grund der vor- oder nachgeschalteten Anlagen eine Kontinuität im Stofffluß bedingen, einschließlich Trocknung, Aufarbeitung und Lagerung;
+  - b) Betreiben der Späneerzeugung und der Trockner, der im kontinuierlichen Stofffluß unmittelbar anschließenden Silo- und Verleimstationen, der Schüttstation und des Formstranges sowie der Heißpressen, Aufteilsäge, Zuschnitt, Nachbearbeitung und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung, der Beharzungs-, Imprägnier- und Beschichtungsanlagen einschließlich Zuschnitt, Nachbearbeitung, Veredelung und Lagerung, der Energieerzeugungs- und Verteilungsanlagen, die für die Aufrechterhaltung des Produktionsbetriebes erforderlich sind, sowie Abluftreinigung.
 - 2. Faserplattenerzeugung
-Bedienung der Defibratoren und Refiner, der Stoffaufbereitungs- und Verleimungsanlagen, der Langsiebmaschine sowie der Heißetagenpresse bzw. der Trockner, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung des gepreßten Produktes.
+  - a) Betreiben der Anlagen zur Erzeugung der Vormaterialien, wie Leim bzw. Bindemittel, die auf Grund der vor- oder nachgeschalteten Anlagen eine Kontinuität im Stofffluß bedingen, einschließlich Trocknung, Aufarbeitung und Lagerung;
+  - b) Betreiben der im kontinuierlichen Stofffluß unmittelbar anschließenden Defibratoren und Refiner, der Materialzufuhr, der Stoffaufbereitungs- und Verleimungsanlagen einschließlich Kalandrierung und Vernadelung, der Langsiebmaschine sowie der Heißetagenpresse bzw. der Trockner, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung des gepreßten Produktes, der Beharzungs-, Imprägnier- und Beschichtungsanlagen einschließlich Zuschnitt, Nachbearbeitung, Veredelung und Lagerung, der Energieerzeugungs- und Verteilungsanlagen, die für die Aufrechterhaltung des Produktionsbetriebes erforderlich sind, sowie Abluft- und Wasserreinigung.
 - 3. Holztrockenkammern
 Die für mehrtägige Holztrocknungsprozesse unbedingt erforderlichen Arbeiten bei Trockenkammern und Trockenkanälen, wie die rechtzeitige Entladung und Beschickung dieser mit vorbereitetem Holz, sowie der Betrieb der Anlagen zur Bereitstellung der Wärmeenergie.
 - 4. Brettschichtholzerzeugung im Durchlaufpressverfahren Beschicken und Bedienen der Vorhobelanlage, der Beleimung und der Durchlaufleimpresse und der Nachhobelung einschließlich Lagerung des fertigen Produktes.
