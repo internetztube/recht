@@ -476,13 +476,13 @@ Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten
 (4) Im übrigen sind auch bei der Ausübung des Wahlrechts nach den Abs. 2 und 3 die Bestimmungen dieses Bundesgesetzes, insbesondere die der §§ 27 und 28 sowie 54 und 56 über die Teilnahme an der Wahl und die Ausübung des Wahlrechts mittels Wahlkarten zu beachten.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40045299","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 59","id":"NOR40047601","since":"2004-04-01","amended_by":"BGBl. I Nr. 132/2003"} -->
 
 **Ausübung des Wahlrechts durch bettlägerige oder in ihrer Freiheit**
 **beschränkte Wahlkartenwähler**
 § 59. (1) Um Wahlberechtigten, die auf Grund eines Antrages gemäß § 26 Abs. 2 eine Wahlkarte besitzen, die Ausübung des Wahlrechts zu erleichtern, haben die Gemeindewahlbehörden, in Wien der Magistrat, spätestens am zweiten Tag vor dem Wahltag besondere Wahlbehörden einzurichten, die diese Personen während der festgesetzten Wahlzeit aufsuchen. Die §§ 39 bis 41 sind zu beachten.
 (2) Bei Ausübung des Wahlrechts vor den besonderen Wahlbehörden ist § 58 Abs. 3 und 4 anzuwenden.
-(3) Die Stimmzettelprüfung durch die besonderen Wahlbehörden umfaßt nur die im § 66 Abs. 4 bestimmte Feststellung. Hinsichtlich der Niederschrift der besonderen Wahlbehörden ist § 67 Abs. 2 Z 1 bis 8, Abs. 3 Z 1 bis 4 und 7 sowie Abs. 4 anzuwenden.
+(3) Die Stimmzettelprüfung durch die besonderen Wahlbehörden umfaßt nur die im § 66 Abs. 2 bestimmte Feststellung. Hinsichtlich der Niederschrift der besonderen Wahlbehörden ist § 67 Abs. 2 Z 1 bis 8, Abs. 3 Z 1 bis 4 und 7 sowie Abs. 4 anzuwenden.
 (4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben unter Bedachtnahme auf die Wahrung des Wahlgeheimnisses jene Wahlbehörde zu bestimmen, welche das Wahlergebnis der besonderen Wahlbehörden festzustellen hat. Diese Wahlbehörde hat sodann die ungeöffnet übernommenen Wahlkuverts der bettlägerigen oder in ihrer Freiheit beschränkten Wähler in die Feststellung ihres eigenen Wahlergebnisses ununterscheidbar einzubeziehen. Die Wahlakten einschließlich der Niederschriften der besonderen Wahlbehörden sind von diesen der feststellenden Wahlbehörde unverzüglich zu überbringen und bilden einen Teil deren Wahlaktes.
 
 ## § 60
@@ -543,19 +543,17 @@ Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten
 (3) Worte, Bemerkungen oder Zeichen, die auf dem amtlichen Stimmzettel außer zur Kennzeichnung der wahlwerbenden Partei oder der Bezeichnung eines Bewerbers angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hierdurch nicht einer der angeführten Ungültigkeitsgründe ergibt. Im Wahlkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12015720","since":"1996-03-15"} -->
+<!-- {"label":"§ 66","id":"NOR40047602","since":"2004-04-01","amended_by":"BGBl. I Nr. 132/2003"} -->
 
 **Stimmzettelprüfung, Stimmenzählung**
 § 66. (1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist und alle bis dahin im Wahllokal oder in dem von der Wahlbehörde bestimmten Warteraum erschienenen Wähler gestimmt haben, erklärt die Wahlbehörde die Stimmabgabe für geschlossen. Nach Abschluß der Stimmabgabe ist das Wahllokal, in welchem nur die Mitglieder der Wahlbehörde, deren Hilfsorgane, die Vertrauenspersonen gemäß § 6 und die Wahlzeugen verbleiben dürfen, zu schließen.
-(2) Der Wahlleiter hat gegebenenfalls die Sitzung der Wahlbehörde so lange zu unterbrechen, bis die Stimmabgabe in allen anderen Mitgliedstaaten der Europäischen Union beendet ist. Den Zeitpunkt der Schließung des letzten Wahllokals im Bereich der Europäischen Union hat der Bundesminister für Inneres den Wahlbehörden spätestens am fünften Tag vor der Wahl im Weg der nachgeordneten Wahlbehörden bekanntzugeben.
-(3) Wird das Wahllokal anläßlich der Unterbrechung der Sitzung gemäß Abs. 2 von so vielen Mitgliedern der Wahlbehörde oder Ersatzbeisitzern verlassen, daß weniger als drei Personen im Wahllokal zurückbleiben, so ist die Wahlurne zu versiegeln und das Wahllokal zu versperren und gleichfalls zu versiegeln. Den Schlüssel, mit dem das Wahllokal versperrt worden ist, hat der Wahlleiter an sich zu nehmen.
-(4) Die Wahlbehörde stellt, allenfalls nach Wiederaufnahme der gemäß Abs. 2 unterbrochenen Sitzung, unter Berücksichtigung der im Abstimmungsverzeichnis vermerkten allfälligen zusätzlichen Angaben zuerst fest, wieviele amtliche Stimmzettel insgesamt ausgegeben wurden, und überprüft, ob diese Anzahl zusammen mit dem noch verbleibenden nicht ausgegebenen Rest die Zahl der vor der Wahlhandlung übernommenen Stimmzettel ergibt.
-(5) Hierauf hat die Wahlbehörde die abgegebenen Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, deren Gültigkeit zu prüfen, die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und festzustellen:
+(2) Die Wahlbehörde stellt unter Berücksichtigung der im Abstimmungsverzeichnis vermerkten allfälligen zusätzlichen Angaben zuerst fest, wieviele amtliche Stimmzettel insgesamt ausgegeben wurden, und überprüft, ob diese Anzahl zusammen mit dem noch verbleibenden nicht ausgegebenen Rest die Zahl der vor der Wahlhandlung übernommenen Stimmzettel ergibt.
+(3) Hierauf hat die Wahlbehörde die abgegebenen Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, deren Gültigkeit zu prüfen, die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und festzustellen:
 - 1. die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen,
 - 2. die Summe der abgegebenen ungültigen Stimmen,
 - 3. die Summe der abgegebenen gültigen Stimmen,
 - 4. die auf die einzelnen Parteien entfallenden abgegebenen gültigen Stimmen (Parteisummen).
-(6) Die nach Abs. 5 getroffenen Feststellungen sind sofort in der Niederschrift zu beurkunden und in den Gemeinden außerhalb Wiens, die in Wahlsprengel eingeteilt sind, der Gemeindewahlbehörde, in den übrigen Gemeinden sowie in Wien der Bezirkswahlbehörde, auf die schnellste Art bekanntzugeben (Sofortmeldung).
+(4) Die nach Abs. 3 getroffenen Feststellungen sind sofort in der Niederschrift zu beurkunden und in den Gemeinden außerhalb Wiens, die in Wahlsprengel eingeteilt sind, der Gemeindewahlbehörde, in den übrigen Gemeinden sowie in Wien der Bezirkswahlbehörde, auf die schnellste Art bekanntzugeben (Sofortmeldung).
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12015721","since":"1996-03-15"} -->
@@ -583,12 +581,12 @@ Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten
 (5) Mit dem Unterfertigen der Niederschrift ist die Wahlhandlung beendet. Die Niederschrift samt ihren Beilagen bildet den Wahlakt der Wahlbehörde.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12015722","since":"1996-03-15"} -->
+<!-- {"label":"§ 68","id":"NOR40047603","since":"2004-04-01","amended_by":"BGBl. I Nr. 132/2003"} -->
 
 **Zusammenrechnung der Sprengelergebnisse außerhalb von Wien**
-§ 68. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 66 Abs. 6 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
-(2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten verschlossen und womöglich im versiegelten Umschlag der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörden haben die von den Sprengelwahlbehörden gemäß § 66 Abs. 5 vorgenommenen Feststellungen auf Grund der Niederschriften rechnerisch zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Für die Niederschrift gilt § 67 Abs. 2 Z 1 bis 5, 7 und
-8. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der im § 66 Abs. 5 gegliederten Form zu enthalten.
+§ 68. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 66 Abs. 4 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
+(2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten verschlossen und womöglich im versiegelten Umschlag der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörden haben die von den Sprengelwahlbehörden gemäß § 66 Abs. 3 vorgenommenen Feststellungen auf Grund der Niederschriften rechnerisch zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Für die Niederschrift gilt § 67 Abs. 2 Z 1 bis 5, 7 und
+8. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der im § 66 Abs. 3 gegliederten Form zu enthalten.
 (3) Den Niederschriften der im Abs. 1 bezeichneten Gemeindewahlbehörden sind die Wahlakten der Sprengelwahlbehörden als Beilage anzuschließen. Sie bilden in diesen Gemeinden den Wahlakt der Gemeindewahlbehörde.
 (4) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterfertigt, so ist der Grund hierfür anzugeben.
 
@@ -773,18 +771,6 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 
 **Verweisungen**
 § 88. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
-
-## § 89
-<!-- {"label":"§ 89","id":"NOR12015743","since":"1996-03-15"} -->
-
-**Bestimmungen für die erste Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament**
-§ 89. (1) Österreicher, die Gelegenheit hatten, Abgeordnete des bestehenden Europäischen Parlaments zu wählen, haben bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament anläßlich ihrer Stimmabgabe schriftlich zu erklären, daß sie nicht gewählt haben. Österreicher, die in Mitgliedstaaten der Europäischen Union ihren Hauptwohnsitz haben, welche gleichzeitig mit Österreich der Europäischen Union beigetreten sind, haben, sofern die erste Wahl in ihrem Wohnsitz-Mitgliedstaat noch nicht stattgefunden hat, anläßlich ihrer Stimmabgabe schriftlich zu erklären, daß sie die von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament wählen wollen. Die Wahlberechtigten können ihre Erklärungen vor der örtlichen Wahlbehörde abgeben oder in der Wahlkarte gemeinsam mit dem verschlossenen Wahlkuvert, jedenfalls aber außerhalb von diesem, weiterleiten. Die Gemeinden haben solche Wahlberechtigte im Wählerverzeichnis, im Fall der Ausstellung einer Wahlkarte auch auf dieser zu kennzeichnen. Einer gekennzeichneten Wahlkarte ist für die Abgabe der Erklärung ein entsprechendes Formular anzuschließen.
-(2) Wähler, die eine Erklärung gemäß Abs. 1 abzugeben haben, diese Erklärung jedoch nicht abgeben, sind zur Stimmabgabe nicht zuzulassen.
-(3) Die Landeswahlbehörde hat bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament bei ihren Ermittlungen gemäß § 76 Abs. 1 bei Wahlkarten, die mit einer Kennzeichnung gemäß Abs. 1 versehen sind, unbeschadet der Beachtung der Bestimmungen über die Stimmabgabe im Ausland (§ 46) zu prüfen, ob die Erklärung gemäß Abs. 1 abgegeben wurde. Fehlt bei einer solchen Wahlkarte die Erklärung, so ist das darin enthaltene Wahlkuvert in die Ergebnisermittlung nicht miteinzubeziehen.
-(4) Bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament hat sich die Bundeswahlbehörde bei der Veröffentlichung nach § 36 Abs. 1 hinsichtlich der Reihenfolge der Parteien abweichend von § 36 Abs. 3, sofern die Parteien zum Zeitpunkt der Wahl im Nationalrat vertreten sind, nach der Zahl der Mandate, die sie bei der letzten Nationalratswahl erreicht haben, zu richten. Ist die Zahl der Mandate gleich, so wird die Reihenfolge nach der bei der letzten Nationalratswahl ermittelten Gesamtsumme der Parteistimmen bestimmt. Sind auch diese gleich, so hat die Bundeswahlbehörde durch Los, welches von dem an Jahren jüngsten Mitglied zu ziehen ist, zu entscheiden.
-(5) Bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament sind die §§ 36 Abs. 5 zweiter Satz und 66 Abs. 2 und 3 nicht anzuwenden.
-(6) Bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament darf das Ende der Wahlzeit (§ 39 Abs. 2) nicht später als auf 18 Uhr festgelegt werden.
-(7) Der Wahltag für die erste Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament wird auf den 13. Oktober 1996 festgesetzt.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40045301","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
