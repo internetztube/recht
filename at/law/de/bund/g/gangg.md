@@ -22,10 +22,11 @@ language_status: "official"
 (4) Für das Dienstverhältnis von Angestellten in Nebengewerben der Land- und Forstwirtschaft gelten die Vorschriften dieses Gesetzes auch dann, wenn das Nebengewerbe nach § 3 des Handelsgesetzbuchs eingetragen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12092505","since":"1923-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40033073","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 § 2. (1) Für die in einem land- oder forstwirtschaftlichen Betriebe (§ 1) eines öffentlichen Fonds, eines Landes, Bezirkes oder einer Gemeinde verwendeten Personen gelten die Bestimmungen dieses Gesetzes, wenn ihr Dienstverhältnis auf einem privatrechtlichen Vertrage beruht.
 (2) Das Dienstverhältnis der in einem land- oder forstwirtschaftlichen Betriebe des Bundes, einer Bundesanstalt oder eines vom Bunde verwalteten Fonds angestellten Personen wird durch die Bestimmungen dieses Gesetzes nicht berührt.
+(3) Im Regelungsbereich des Kollektivvertrages gemäß § 13 Abs. 6 des Bundesforstegesetzes, BGBl. Nr. 793/1996, sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12092506","since":"1923-11-01"} -->
@@ -117,11 +118,11 @@ language_status: "official"
 § 15. Dem Dienstnehmer gebührt in jedem Dienstjahr ein ununterbrochener Urlaub, auf den die Vorschriften des Art. I Abschnitt 1 des Bundesgesetzes vom 7. Juli 1976 betreffend die Vereinheitlichung des Urlaubsrechtes und die Einführung einer Pflegefreistellung, BGBl. Nr. 390, anzuwenden sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12092519","since":"1923-11-01"} -->
+<!-- {"label":"§ 16","id":"NOR40033074","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Endigung des Dienstverhältnisses durch Ablauf der Zeit.**
 § 16. (1) Das Dienstverhältnis endet mit dem Ablaufe der Zeit, für die es eingegangen wurde.
-(2) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Jahres vereinbart und während dieser Zeit von jedem Vertragsteil unter Einhaltung einer vierwöchigen Kündigungsfrist, die nur am letzten Tag eines Kalendermonats enden darf, jederzeit gelöst werden.
+(2) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monats vereinbart und während dieser Zeit von jedem Vertragsteil jederzeit gelöst werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12092520","since":"1994-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -312,10 +313,11 @@ Bei Inanspruchnahme eines Karenzurlaubes (§ 105 LAG) ist der Austritt späteste
 (2) Zur Ermöglichung der Schlichtung von Streitigkeiten aus den in diesem Gesetze geregelten Dienstverhältnissen durch außergerichtlichen Vergleich können nach Anhörung der beteiligten Berufsvereinigungen durch Verordnung Schlichtungsstellen errichtet und Vorschriften über deren Zusammensetzung sowie das von ihnen einzuhaltende Verfahren und die gerichtliche Vollstreckbarkeit der vor den Schlichtungsstellen abgeschlossenen Vergleiche erlassen werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12092545","since":"1923-11-01"} -->
+<!-- {"label":"§ 41","id":"NOR40033075","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Verhältnis zu anderen Gesetzen.**
-§ 41. Insoweit dieses Gesetz nichts anderes bestimmt, finden die Vorschriften des allgemeinen bürgerlichen Rechtes über den Dienstvertrag auf die in diesem Gesetze geregelten Dienstverhältnisse Anwendung.
+§ 41. (1) Insoweit dieses Gesetz nichts anderes bestimmt, finden die Vorschriften des allgemeinen bürgerlichen Rechtes über den Dienstvertrag auf die in diesem Gesetze geregelten Dienstverhältnisse Anwendung.
+(2) Die §§ 22 und 22a sind auf Dienstverhältnisse, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002 liegt, nicht mehr anzuwenden, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird. Sie sind jedoch weiterhin auf Dienstverhältnisse anzuwenden, deren vertraglich vereinbarter Beginn vor dem 1. Jänner 2003 oder dem durch Verordnung festgelegten Zeitpunkt liegt. Soweit eine Vereinbarung gemäß § 47 Abs. 1 und 3 BMVG erfolgt, sind diese Bestimmungen bis zum In-Kraft-Treten dieser Vereinbarung anzuwenden. § 16 Abs. 2 in der Fassung dieses Bundesgesetzes ist auf Dienstverhältnisse anzuwenden, die nach dem 30. Juni 2002 abgeschlossen werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40009762","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
