@@ -343,7 +343,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40044110","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 17a","id":"NOR40047271","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -379,6 +379,8 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (31) § 13 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2001 tritt mit 1. August 2001 in Kraft. In die gemäß § 13 Abs. 1 sechster Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 88/2001 vom Insolvenz-Ausfallgeld-Fonds abgeschlossenen Rechtsgeschäfte tritt die Insolvenz-Ausfallgeld-Fonds-Service GmbH ein. § 13 Abs. 1 siebenter Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 88/2001 ist bis Ablauf des 31. Juli 2001 mit der Maßgabe anzuwenden, dass sieben Zwölftel der festgesetzten Jahresvergütung zu entrichten sind; sie ist spätestens am 1. September 2001 an den Bund zu überweisen.
 (32) § 12 Abs. 1 Z 4 und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2002 und § 13d in der Fassung der Bundesgesetze BGBl. I Nr. 100/2002 und BGBl. I Nr. 158/2002 treten mit 1. Jänner 2003 in Kraft.
 (33) § 12 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Beginn des Beitragszeitraumes 2004 in Kraft.
+(34) § 13d in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 tritt rückwirkend mit 1. Jänner 2003 in Kraft.
+(35) § 12 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 tritt mit 1. Jänner 2004 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
