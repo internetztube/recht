@@ -2290,7 +2290,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 HGB sinngemäß, die §§ 268 bis 273 und 276 HGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40034186","since":"2002-08-10","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 262","id":"NOR40052999","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2304,6 +2304,7 @@ ERSTER ABSCHNITT
 (6) Sollen auf Grund bereits erteilter Ermächtigungen zum Rückkauf eigener Aktien nach dem 31. Dezember 2001 Optionen an Arbeitnehmer, leitende Angestellte und Organmitglieder eingeräumt werden, so sind die §§ 95 und 98 in der Fassung dieses Bundesgesetzes zu beachten.
 (7) § 42 und § 255 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft; § 42 ist auf Gründungsprüfungen anzuwenden, über die der Bericht nach dem 31. Dezember 2002 erstattet wird.
 (8) § 57 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. August 2002 in Kraft.
+(9) § 2 Abs. 2, § 18, § 25 Abs. 2, § 29 Abs. 1, § 35, § 56 Abs. 1 und 3, § 88 Abs. 1, § 92 Abs. 3 und 5, § 102 Abs. 3, § 105 Abs. 2, § 108 Abs. 1, § 225g Abs. 3 und § 225m Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2004 treten am 8. Oktober 2004 in Kraft.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12027510","since":"1966-01-01"} -->
