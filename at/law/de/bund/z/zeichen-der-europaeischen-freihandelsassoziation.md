@@ -36,10 +36,10 @@ Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 26
 Durch diese Kundmachung verliert die Kundmachung des Bundesministers für Handel, Gewerbe und Industrie vom 23. Juni 1970, BGBl. Nr. 214, betreffend Zeichen der Europäischen Freihandelsassoziation ihre Wirksamkeit.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12029471","since":"1974-02-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143023","since":"1986-07-04","amended_by":"BGBl. Nr. 343/1986"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR12029471/image001.png
+/Dokumente/Bundesnormen/NOR40143023/image001.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12029472","since":"1974-02-28"} -->
