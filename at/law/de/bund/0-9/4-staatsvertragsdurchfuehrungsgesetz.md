@@ -51,3 +51,10 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR40268445","since":"1957-06-30"} -->
 
 § 6. Wer einer ihm gemäß § 2 obliegenden Anmeldepflicht nicht oder nicht rechtzeitig nachkommt, begeht eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30.000 S bestraft.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12005622","since":"1957-06-30","amended_by":"BGBl. Nr. 16/1958"} -->
+
+**Artikel III.**
+(1) Dieses Bundesgesetz tritt am 30. Juni 1957 in Kraft.
+(2) Mit der Vollziehung des Artikels I dieses Bundesgesetzes sind die für die Vollziehung der §§ 10 Abs. 2, 19 Abs. 3 und 21 Abs. 2 des 1. Staatsvertragsdurchführungsgesetzes zuständigen Bundesministerien und mit der Vollziehung des Artikels II das Bundesministerium für Finanzen, das Bundesministerium für Justiz und das Bundesministerium für Inneres betraut.
