@@ -1783,11 +1783,6 @@ Vorschriften über das Finden:
 **c) eines Schatzes.**
 § 398. Bestehen die entdeckten Sachen in Geld, Schmuck oder andern Kostbarkeiten, die so lange im Verborgenen gelegen haben, daß man ihren vorigen Eigenthümer nicht mehr erfahren kann, dann heißen sie ein Schatz. Die Entdeckung eines Schatzes ist von der Obrigkeit der Landesstelle anzuzeigen.
 
-## § 399
-<!-- {"label":"§ 399","id":"NOR12018127","since":"1812-01-01"} -->
-
-§ 399. Von einem Schatze wird der dritte Theil zum Staatsvermögen gezogen. Von den zwey übrigen Drittheilen erhält Eines der Finder, das andere der Eigenthümer des Grundes. Ist das Eigenthum des Grundes getheilt, so fällt das Drittheil dem Ober - und Nutzungseigenthümer zu gleichen Theilen zu.
-
 ## § 400
 <!-- {"label":"§ 400","id":"NOR12018128","since":"1812-01-01"} -->
 
