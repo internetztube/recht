@@ -408,10 +408,10 @@ Behinderung der Zollaufsicht
 § 36. Personenvereinigungen ohne eigene Rechtspersönlichkeit können im Zollverfahren durch gemeinsame Abgabe einer Anmeldung oder eines sonstigen Antrags im betreffenden Verfahren gemeinsam als Partei auftreten; kommt es in diesem Verfahren zum Entstehen einer Zollschuld, so sind sie hinsichtlich dieser Schuld Gesamtschuldner. Sie haben einen gemeinsamen Zustellungsbevollmächtigten namhaft zu machen und ausreichende gemeinsame Aufzeichnungen über die den Gegenstand des Verfahrens bildenden Vorgänge zu führen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12054544","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 37","id":"NOR12056737","since":"1998-07-01"} -->
 
 Zu Art. 4 Nr. 19 ZK
-§ 37. Die zur Gestellung von Waren erforderliche Mitteilung kann bei der Zollstelle mündlich, nicht auch fernmündlich, schriftlich oder durch Vorlage von Begleitpapieren erfolgen. Wenn sich die Waren nicht bei der Zollstelle oder bei einem Zollager, einer Freizone, einem Freilager oder an einem sonstigen für Abfertigungen zugelassenen Ort befinden, ist die Gestellung nur wirksam, wenn gleichzeitig eine summarische Anmeldung oder die Anmeldung für das anschließende Zollverfahren abgegeben wird.
+§ 37. Zur Gestellung ist es ausreichend, daß Waren auf verkehrsübliche Weise befördert werden und das einschreitende Zollorgan daher von ihrem Vorhandensein ohne Schwierigkeit Kenntnis erlangen kann. Wenn sich die Waren nicht bei der Zollstelle oder bei einem Zollager, einer Freizone, einem Freilager oder an einem sonstigen für Abfertigungen zugelassenen Ort befinden, ist die Gestellung nur wirksam, wenn gleichzeitig eine summarische Anmeldung oder die Anmeldung für das anschließende Zollverfahren abgegeben wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12056530","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -802,17 +802,17 @@ Zu Art. 236 bis 241 ZK
 § 85. Für die Berechnung der Zinsen nach Artikel 241 ZK gilt § 78 sinngemäß.
 
 ## § 85a
-<!-- {"label":"§ 85a","id":"NOR12056551","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 85a","id":"NOR12056739","since":"1998-07-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 Zu Art. 243 ZK
 § 85a. (1) Soweit nicht in Abgabenvorschriften ein Rechtsbehelf für unzulässig erklärt wird, steht im Rahmen des Geltungsbereichs des § 2 Abs. 1 und 2 als Rechtsbehelf der ersten Stufe (Artikel 243 Abs. 2 Buchstabe a ZK) die Berufung zu
 - 1. gegen Entscheidungen von Zollbehörden,
 - 2. wegen der Behauptung einer Rechtsverletzung durch Ausübung unmittelbarer Befehls- oder Zwangsgewalt durch ein Zollorgan,
 - 3. wegen Verletzung der Entscheidungspflicht, wenn eine Zollbehörde entgegen Artikel 6 Abs. 2 ZK über einen Antrag nicht innerhalb einer im geltenden Recht festgelegten Frist, insbesondere innerhalb der Sechsmonatsfrist gemäß § 311 Abs. 2 erster Satz BAO oder innerhalb der Fristen gemäß Artikel 7 Abs. 1 ZK-DVO entscheidet.
-(2) Die Berufung ist in den Fällen des Abs. 1 Z 1 bei der Behörde, die die Entscheidung erlassen hat, in den Fällen des Abs. 1 Z 2 bei der Behörde, der der Akt unmittelbarer Befehls- oder Zwangsgewalt zuzuordnen ist, einzubringen; in den Fällen des Abs. 1 Z 3 ist die Berufung bei der örtlich zuständigen Finanzlandesdirektion, bei Säumigkeit dieser beim Bundesminister für Finanzen, wenn aber der Bundesminister für Finanzen selbst säumig ist, bei diesem einzubringen.
+(2) Die Berufung gegen Entscheidungen der Hauptzollämter, der Zollämter erster und zweiter Klasse sowie die Berufung gegen die Ausübung unmittelbarer Befehls- oder Zwangsgewalt durch ein Zollorgan ist beim örtlich zuständigen Hauptzollamt, die Berufung gegen die Entscheidungen sonstiger Zollbehörden aber bei diesen einzubringen; in den Fällen des Abs. 1 Z 3 ist die Berufung bei der örtlich zuständigen Finanzlandesdirektion, bei Säumigkeit dieser beim Bundesminister für Finanzen, wenn aber der Bundesminister für Finanzen selbst säumig ist, bei diesem einzubringen.
 
 ## § 85b
-<!-- {"label":"§ 85b","id":"NOR12056552","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 85b","id":"NOR12056740","since":"1998-07-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 85b. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, gelten für die Einbringung der Berufung die §§ 50 Abs. 1 und 244 bis 258 BAO mit der Maßgabe, daß das Recht zur Einbringung einer Berufung gegen einen Eingangsabgabenbescheid innerhalb der dem Anmelder offenstehenden Berufungsfrist auch dem gesamtschuldnerischen Warenempfänger, der die Waren vom Anmelder übernommen hat, zusteht. In den Fällen des § 85a Abs. 1 Z 2 beträgt die Berufungsfrist einen Monat ab dem Zeitpunkt, in dem der Berufungswerber von der Ausübung unmittelbarer Befehls- oder Zwangsgewalt Kenntnis erlangt hat, sofern er aber durch sie behindert war, von seinem Berufungsrecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung.
 Die Berufung hat in diesen Fällen zu enthalten:
@@ -827,7 +827,7 @@ In den Fällen des § 85a Abs. 1 Z 3 besteht keine Befristung; eine solche Beruf
 - b) die Glaubhaftmachung, daß die der Behörde zur Entscheidungsfindung eingeräumte Frist abgelaufen ist,
 - c) die Bezeichnung des unerledigten Antrages,
 - d) das Begehren, in der Sache zu entscheiden.
-(2) Über die Berufung hat die Behörde, die die angefochtene Entscheidung erlassen hat, oder der der Akt unmittelbarer Befehls- oder Zwangsgewalt zuzuordnen ist, in den Fällen der Verletzung der Entscheidungspflicht aber die Behörde, bei der die Berufung gemäß § 85a Abs. 2 einzubringen ist, binnen sechs Monaten nach Einlangen der Berufung mit Berufungsvorentscheidung zu entscheiden.
+(2) Über die Berufungen haben die Zollbehörden, bei denen die Berufungen gemäß § 85a Abs. 2 einzubringen sind, binnen sechs Monaten nach Einlangen der Berufung mit Berufungsvorentscheidung zu entscheiden.
 (3) Die Berufungsbehörde hat, sofern die Berufung nicht zurückzuweisen ist, in der Sache selbst zu entscheiden. Sie hat sowohl im Spruch als auch hinsichtlich der Begründung den Fall nach eigener Anschauung zu beurteilen und kann eine angefochtene Entscheidung nach jeder Richtung abändern oder aufheben oder die Berufung als unbegründet abweisen. Wird einer Berufung gegen die Ausübung unmittelbarer Befehls- oder Zwangsgewalt ganz oder teilweise stattgegeben, so ist dieser Verwaltungsakt insoweit für rechtswidrig zu erklären. Die Berufungsvorentscheidung im Fall der Verletzung der Entscheidungspflicht hat über den bei der säumigen Behörde gestellten Antrag abzusprechen; eine solche Berufung ist abzuweisen, wenn die Verletzung der Entscheidungspflicht nicht ausschließlich auf ein Verschulden der Zollbehörde zurückzuführen ist. Im übrigen gelten, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, für das Berufungsverfahren und die Berufungsvorentscheidung die §§ 273 bis 275, 277, 279 bis 281, 288 und 290 BAO.
 (4) Eine zweite Berufungsvorentscheidung darf - außer wenn sie den Berufungsbegehren vollinhaltlich Rechnung trägt - nur erlassen werden, wenn alle Parteien, die eine Beschwerde (§ 85c Abs. 1) eingelegt haben, schriftlich oder niederschriftlich zustimmen und die Beschwerdefrist für alle Beschwerdeberechtigten abgelaufen ist. Weitere Berufungsvorentscheidungen dürfen nicht ergehen.
 (5) Gegen die Berufungsvorentscheidung ist ein Rechtsbehelf nur gemäß § 85c zulässig.
