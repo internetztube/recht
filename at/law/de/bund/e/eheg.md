@@ -280,11 +280,12 @@ Ehebruch
 (2) Er hat kein Recht auf Scheidung, wenn er dem Ehebruch zugestimmt oder ihn durch sein Verhalten absichtlich ermöglicht oder erleichtert hat.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12024787","since":"1938-08-01"} -->
+<!-- {"label":"§ 48","id":"NOR12035890","since":"1992-07-01"} -->
 
 § 48
 Verweigerung der Fortpflanzung
-Ein Ehegatte kann Scheidung begehren, wenn der andere sich ohne triftigen Grund beharrlich weigert, Nachkommenschaft zu erzeugen oder zu empfangen, oder wenn er rechtswidrig Mittel zur Verhinderung der Geburt anwendet oder anwenden läßt.
+(1) Ein Ehegatte kann Scheidung begehren, wenn der andere sich ohne triftigen Grund beharrlich weigert, Nachkommenschaft zu erzeugen oder zu empfangen, oder wenn er rechtswidrig Mittel zur Verhinderung der Geburt anwendet oder anwenden läßt.
+(2) Ein Ehegatte hat kein Recht auf Scheidung, wenn der andere die Durchführung einer medizinisch unterstützten Fortpflanzung verweigert.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12024788","since":"1938-08-01"} -->
