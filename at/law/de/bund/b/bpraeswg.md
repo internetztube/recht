@@ -26,12 +26,11 @@ language_status: "official"
 (BGBl. Nr. 45/1971 Art. I Z 1)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12007269","since":"1971-02-25"} -->
+<!-- {"label":"§ 3","id":"NOR12013148","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
 § 3. (1) Das Bundesgebiet wird für die Wahl des Bundespräsidenten in neun Wahlkreise eingeteilt. Hiebei bildet jedes Bundesland einen Wahlkreis. Der Wahlkreis führt die Bezeichnung des Bundeslandes und erhält eine Nummer, die sich nach der alphabetischen Reihenfolge der Bundesländer richtet.
-(2) Die Stimmenabgabe erfolgt vor der örtlichen Wahlbehörde. Örtliche Wahlbehörden sind die Gemeindewahlbehörden und Sprengelwahlbehörden.
+(2) Die Stimmenabgabe erfolgt unbeschadet der Bestimmungen über die Stimmenabgabe im Ausland vor der örtlichen Wahlbehörde. Örtliche Wahlbehörden sind die Gemeindewahlbehörden und Sprengelwahlbehörden.
 (3) Jeder politische Bezirk und jede Stadt mit eigenem Status bildet einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk. Im Stimmbezirk werden die Wahlergebnisse der örtlichen Wahlen zusammengefaßt.
-(BGBl. Nr. 45/1971 Art. I Z 1)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12007270","since":"1971-02-25"} -->
@@ -39,11 +38,10 @@ language_status: "official"
 § 4. Wahlberechtigt sind alle Männer und Frauen, die am Stichtage (§ 1 Abs. 1) das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12010220","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
+<!-- {"label":"§ 5","id":"NOR12013149","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
 § 5. (1) Die Wahlberechtigten sind in Wählerverzeichnisse einzutragen, die vor jeder Wahl des Bundespräsidenten neu anzulegen sind.
-(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Einspruchs- und Berufungsverfahren, die Teilnahme an der Wahl, den Ort der Ausübung des Wahlrechtes und die Ausübung der Wahl mittels Wahlkarten gelten im übrigen sinngemäß die Bestimmungen der §§ 26 bis 41, 42 Abs. 1, 2 und 4 und 43 der Nationalrats-Wahlordnung 1971 mit der Maßgabe, daß Abschriften des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigen (§ 7), und die Wahlkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind.
-(BGBl. Nr. 45/1971 Art. I Z 2)
+(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Einspruchs- und Berufungsverfahren, die Teilnahme an der Wahl, den Ort der Ausübung des Wahlrechtes und die Ausübung der Wahl mittels Wahlkarten gelten im übrigen sinngemäß die Bestimmungen der §§ 26 bis 43 der Nationalrats-Wahlordnung 1971 mit der Maßgabe, daß Abschriften des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigen (§ 7).
 (3) (Anm.: Aufgehoben durch BG BGBl. Nr. 355/1982)
 
 ## § 6
@@ -84,9 +82,14 @@ language_status: "official"
 (BGBl. Nr. 45/1971 Art. I Z 4)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12011427","since":"1986-01-01","amended_by":"BGBl. Nr. 522/1985"} -->
+<!-- {"label":"§ 10","id":"NOR12013150","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 10. Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 55 bis 69, des § 70 Abs. 1 erster und zweiter Satz, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74 a der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten, Ausübung der Wahl durch bettlägerige Wahlkartenwähler) sinngemäß, jedoch mit der Maßgabe, daß Wahlzeugen von jedem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlages (§ 9) oder von seinem Bevollmächtigten namhaft gemacht werden können und auch Wahlkartenwähler vom Wahlleiter neben dem Wahlkuvert einen amtlichen Stimmzettel erhalten.
+§ 10. Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 55 bis 62 und 63 bis 69, des § 70 Abs. 1 erster bis fünfter Satz mit der Ergänzung, daß einem Wahlkartenwähler, dem der mit der Wahlkarte ausgehändigte Stimmzettel nicht mehr zur Verfügung steht, neuerlich ein Stimmzettel auszufolgen ist, § 70 Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74a der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten, Ausübung der Wahl durch bettlägerige Wahlkartenwähler) sinngemäß, jedoch mit der Maßgabe, daß Wahlzeugen von jedem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlages (§ 9) oder von seinem Bevollmächtigten namhaft gemacht werden können.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12013151","since":"1990-03-15"} -->
+
+§ 10a. (Verfassungsbestimmung) Für das Abstimmungsverfahren gelten die Bestimmungen des § 62a der Nationalrats-Wahlordnung 1971 (Stimmenabgabe durch Wahlberechtigte im Ausland) sinngemäß.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12010223","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
@@ -100,9 +103,9 @@ language_status: "official"
 (7) Der Strafe nach Abs. 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12010224","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
+<!-- {"label":"§ 12","id":"NOR12013152","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 12. (1) Zur Stimmenabgabe darf nur der vom Wahlleiter gleichzeitig mit dem Wahlkuvert dem Wähler übergebene amtliche Stimmzettel verwendet werden.
+§ 12. (1) Zur Stimmenabgabe darf nur der amtliche Stimmzettel verwendet werden.
 (2) Der Stimmzettel nach § 11 Abs. 2 ist gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welchen Wahlwerber der Wähler wählen wollte. Dies ist der Fall, wenn der Wähler in einem der rechts von dem Namen der Wahlwerber vorgedruckten Kreise ein liegendes Kreuz oder ein anderes Zeichen mit Tinte, Farbstift oder Bleistift anbringt, aus dem unzweideutig hervorgeht, daß er den in derselben Zeile angeführten Wahlwerber wählen will. Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Wählers auf andere Weise, zum Beispiel durch Anhaken, Unterstreichen, sonstige entsprechende Kennzeichnung eines Wahlwerbers oder durch Durchstreichen der übrigen Namen der Wahlwerber, eindeutig zu erkennen ist.
 (3) Der Stimmzettel nach § 11 Abs. 3 ist gültig ausgefüllt, wenn aus ihm der Wille des Stimmberechtigten eindeutig zu erkennen ist. Dies ist der Fall, wenn der Stimmberechtigte am Stimmzettel in einem der neben den Worten "ja" oder "nein" vorgedruckten Kreise einliegendes Kreuz oder ein sonstiges Zeichen mit Tinte, Farbstift oder Bleistift anbringt, aus dem unzweideutig hervorgeht, ob er sich für die Wahl des im Stimmzettel genannten Wahlwerbers ausspricht oder nicht.
 (4) Enthält ein Wahlkuvert mehrere amtliche Stimmzettel nach § 11 Abs. 2, so zählen sie für einen gültigen Stimmzettel, wenn alle auf denselben Wahlwerber lauten, im übrigen aber den sonstigen Erfordernissen für einen gültigen Stimmzettel entsprechen.
@@ -185,11 +188,11 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 (2) Die Kundmachung nach Abs. 1 ist in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag, zu verlautbaren.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12010231","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
+<!-- {"label":"§ 20","id":"NOR12013153","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 20. (1) Die dem ersten Wahlgange zugrunde gelegten Wählerverzeichnisse sind unverändert auch dem zweiten Wahlgang zugrunde zu legen.
-(2) Im übrigen gelten auch für den zweiten Wahlgang die Bestimmungen der §§ 2 bis 6 und 10 bis 17 sinngemäß; doch sind auch Stimmen, die für einen nicht in die engere Wahl gezogenen Wahlwerber abgegeben wurden, ungültig.
-(3) Haben in der engeren Wahl beide Wahlwerber die gleiche Stimmenanzahl erlangt, so ist die engere Wahl unter sinngemäßer Anwendung der Bestimmungen der §§ 18, 19 und 20 Abs. 1 und 2 so lange zu wiederholen, bis sich eine Mehrheit gemäß § 17 erster Satz ergibt.
+§20. (1) Die dem ersten Wahlgange zugrunde gelegten Wählerverzeichnisse sind unverändert auch dem zweiten Wahlgang zugrunde zu legen.
+(2) Im übrigen gelten auch für den zweiten Wahlgang die Bestimmungen der §§2 bis 6 und 10 bis 17 sinngemäß mit der Maßgabe, daß im Ausland lebenden Wahlberechtigten, denen bereits eine Wahlkarte für den ersten Wahlgang ausgestellt worden ist, Wahlkarten ohne neuerlichen Antrag von Amts wegen auszufolgen sind; doch sind auch Stimmen, die für einen nicht in die engere Wahl gezogenen Wahlwerber abgegeben wurden, ungültig.
+(3) Haben in der engeren Wahl beide Wahlwerber die gleiche Stimmenanzahl erlangt, so ist die engere Wahl unter sinngemäßer Anwendung der Bestimmungen der §§18, 19 und 20 Abs.1 und 2 so lange zu wiederholen, bis sich eine Mehrheit gemäß §17 erster Satz ergibt.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12007274","since":"1971-02-25"} -->
@@ -203,7 +206,7 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 § 22. Wurde eine Wahlanfechtung (§ 21 Abs. 2) nicht eingebracht oder ihr vom Verfassungsgerichtshofe nicht stattgegeben, so hat der Bundeskanzler nunmehr das Ergebnis der Wahl des Bundespräsidenten unverzüglich im Bundesgesetzblatte kundzumachen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12010232","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
+<!-- {"label":"§ 23","id":"NOR12013154","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
 § 23. (1) Für die Wahl besteht Wahlpflicht in den Bundesländern, in denen dies durch Landesgesetz angeordnet wird.
 (2) In den Bundesländern, in denen Wahlpflicht besteht, sind die wahlberechtigten und im Wählerverzeichnis eingetragenen Personen verpflichtet, am Wahltag innerhalb der Wahlzeit vor der zuständigen Wahlbehörde zu erscheinen und ihre Stimme abzugeben.
@@ -211,7 +214,7 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 (4) Ein gerechtfertigter Entschuldigungsgrund gemäß Abs. 3 liegt insbesondere vor, wenn
 - 1. ein Wähler durch Krankheit oder Gebrechlichkeit am Erscheinen im Wahllokal verhindert ist;
 - 2. ein Wähler durch Pflichten seines Amtes oder sonst unaufschiebbare Berufspflichten zurückgehalten wird;
-- 3. ein Wähler sich außerhalb des Bundeslandes, für das die Wahlpflicht angeordnet wird, auf Reisen befindet und daher vom Wahlort abwesend ist;
+- 3. ein Wähler sich außerhalb des Bundeslandes, für das die Wahlpflicht angeordnet wird, befindet und daher vom Wahlort abwesend ist;
 - 4. ein Wähler durch Krankheit von Familienmitgliedern oder sonstige unaufschiebbare Familienangelegenheiten zurückgehalten wird;
 - 5. ein Wähler durch Verkehrsstörungen oder sonstige zwingende Umstände an der Erfüllung seiner Wahlpflicht verhindert ist.
 
@@ -228,10 +231,9 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 § 26. Mit der Wahl des Bundespräsidenten darf eine andere Wahl oder eine Volksabstimmung nicht verbunden werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12010234","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
+<!-- {"label":"§ 27","id":"NOR12013155","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich des § 24 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-(BGBl. Nr. 45/1971 Art. III)
+§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5 und 10a im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 24 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12007426","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
