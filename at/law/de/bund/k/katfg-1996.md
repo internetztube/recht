@@ -61,13 +61,14 @@ Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium fü
 (2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
 
 ## Art. 66 § 7
-<!-- {"label":"Art. 66 § 7","id":"NOR12056099","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"Art. 66 § 7","id":"NOR12057736","since":"1999-05-21","amended_by":"BGBl. I Nr. 78/1999"} -->
 
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1996 in Kraft.
 (2) Zum Zeitpunkt der Kundmachung dieses Bundesgesetzes beim Bundesministerium für Finanzen nach dem Katastrophenfondsgesetz 1986 anhängige Anträge sind nach dem Katastrophenfondsgesetz 1996 abzuwickeln. Im Jahr 1996 bereits erfolgte Zahlungen sind auf die Mittel nach diesem Bundesgesetz anzurechnen.
 (2a) § 3 samt Überschrift und § 5 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft.
 (2b) Reservemittel des Fonds können in den Jahren 1996 und 1997 zur Finanzierung der Förderung von Hagelversicherungsprämien verwendet werden.
 (2c) Die zu Ende des Jahres 1997 bestehende Rücklage ist im Haushaltsjahr 1998 aufzulösen, soweit sie den Betrag von 400 Millionen Schilling übersteigt.
+(2d) § 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1999 tritt mit 1. Jänner 1999 in Kraft.
 (3) Dem Nationalrat ist vom Bundesminister für Finanzen bis 31. März 1997 über die Gebarung des Fonds und die Verwendung der Mittel nach dem Katastrophenfondsgesetz 1986 im Jahr 1995 zu berichten.
 (4) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
