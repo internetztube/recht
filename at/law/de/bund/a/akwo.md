@@ -304,16 +304,16 @@ Wählbarkeit
 - 3. abgesehen vom Erfordernis des Wahlalters, von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12115037","since":"1998-09-25"} -->
+<!-- {"label":"§ 30","id":"NOR40025163","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Einbringung der Wahlvorschläge
+**Einbringung der Wahlvorschläge**
 § 30. (1) Die Wahlvorschläge sind bis spätestens zwei Wochen nach dem Stichtag (§ 1) schriftlich bei der Hauptwahlkommission einzubringen. Sie müssen enthalten:
 - 1. die unterscheidende Bezeichnung der wahlwerbenden Gruppe in Worten und eine allfällige Kurzbezeichnung in Buchstaben,
 - 2. die von der wahlwerbenden Gruppe namhaft gemachten Wahlwerber, deren Anzahl jedoch das Doppelte der Kammerratsmandate (§ 2) nicht übersteigen darf; die Wahlwerber sind in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Familien- und Vornamens, des Geburtsdatums, der Sozialversicherungsnummer, der Staatsangehörigkeit, des Arbeitgebers sowie des ordentlichen Wohnsitzes anzuführen,
 - 3. die eigenhändig unterschriebene Erklärung jedes einzelnen im Wahlvorschlag verzeichneten Wahlwerbers, aus der ersichtlich ist, daß er die Voraussetzungen für die Wählbarkeit erfüllt und mit der Aufnahme in den Wahlvorschlag einverstanden ist (Anlage 2),
 - 4. den Familien- und Vornamen und die Anschrift des Zustellungsbevollmächtigten.
 (2) Die Wahlvorschläge müssen von mindestens 300 Wahlberechtigten oder von fünf Kammerräten unterstützt werden. Für jeden Wahlberechtigten, der einen Wahlvorschlag unterstützt, ist eine von diesem eigenhändig unterschriebene Unterstützungserklärung dem Wahlvorschlag anzuschließen, aus welcher seine Identität und Wahlberechtigung hervorgehen (Anlage 3).
-(3) Die wahlwerbenden Gruppen haben für den Wahlvorschlag an die Arbeiterkammer einen Beitrag für die Kosten des Wahlverfahrens in der Höhe von 7 000 S zu leisten. Dieser Beitrag ist gleichzeitig mit der Einbringung des Wahlvorschlages zu erlegen; unterbleibt dies, so gilt der Wahlvorschlag als nicht eingebracht. Der Beitrag ist zurückzuzahlen, wenn der Wahlvorschlag nicht verlautbart wird.
+(3) Die wahlwerbenden Gruppen haben für den Wahlvorschlag an die Arbeiterkammer einen Beitrag für die Kosten des Wahlverfahrens in der Höhe von 510 Euro zu leisten. Dieser Beitrag ist gleichzeitig mit der Einbringung des Wahlvorschlages zu erlegen; unterbleibt dies, so gilt der Wahlvorschlag als nicht eingebracht. Der Beitrag ist zurückzuzahlen, wenn der Wahlvorschlag nicht verlautbart wird.
 (4) Ab dem Zeitpunkt der Einbringung des Wahlvorschlages können auch die Vertrauenspersonen der wahlwerbenden Gruppe für die Hauptwahlkommission (§ 16 Abs. 1) schriftlich namhaft gemacht werden.
 (5) Bei der Erstellung der Wahlvorschläge sollen die wahlwerbenden Gruppen auf eine angemessene Vertretung sowohl der Arbeitnehmergruppen einerseits als auch der Arbeitnehmerinnen und Arbeitnehmer andererseits Bedacht nehmen.
 
@@ -582,13 +582,13 @@ ausgeübt werden.
 § 59. Die Arbeiterkammern haben den Sozialversicherungsträgern und dem Arbeitsmarktservice die tatsächlichen Kosten der Wählererfassung gemäß §§ 20 und 21 zu ersetzen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12115067","since":"1998-09-25"} -->
+<!-- {"label":"§ 60","id":"NOR40025164","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Strafbestimmungen
-§ 60. (1) Wer den ihm gemäß § 20 obliegenden Verpflichtungen trotz nachweislicher Aufforderung nicht oder nicht rechtzeitig nachkommt oder bewußt unwahre Angaben macht, begeht eine Verwaltungsübertretung und wird, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S bestraft.
-(2) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und wird, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 20 000 S bestraft. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
+**Strafbestimmungen**
+§ 60. (1) Wer den ihm gemäß § 20 obliegenden Verpflichtungen trotz nachweislicher Aufforderung nicht oder nicht rechtzeitig nachkommt oder bewußt unwahre Angaben macht, begeht eine Verwaltungsübertretung und wird, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro bestraft.
+(2) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und wird, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 1 450 Euro bestraft. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
 (3) Der Strafe nach Abs. 2 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
-(4) Wer entgegen § 45 Abs. 3 letzter Satz AKG entgeltlich oder unentgeltlich Daten an Datenverarbeitungsinstitute, Adreßbüros oder sonst an Dritte weitergibt, begeht eine Verwaltungsübertretung und ist, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30.000 S zu bestrafen.
+(4) Wer entgegen § 45 Abs. 3 letzter Satz AKG entgeltlich oder unentgeltlich Daten an Datenverarbeitungsinstitute, Adreßbüros oder sonst an Dritte weitergibt, begeht eine Verwaltungsübertretung und ist, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40025165","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
