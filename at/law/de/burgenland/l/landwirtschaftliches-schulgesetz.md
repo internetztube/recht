@@ -53,6 +53,48 @@ Dieses Gesetz gilt für land- und forstwirtschaftliche Schulen einschließlich d
 (Erzieher), des schulärztlichen Dienstes sowie des zur Durchführung von Verwaltungsarbeiten und zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen sonstigen Personals.
 Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung einer Berufs- oder Fachschule sinngemäß anzuwenden.
 
+## § 4
+<!-- {"label":"§ 4","id":"LBG12006384","since":"1986-09-01"} -->
+
+**§ 4**
+**Schulpflichtiger Personenkreis**
+(1) Zum Besuch der land- und forstwirtschaftlichen Berufsschule sind spätestens mit der Vollendung des 16. Lebensjahres die in der Land- und Forstwirtschaft einschließlich ihrer Sondergebiete tätigen Jugendlichen beiderlei Geschlechts verpflichtet, wenn sie keine andere Schule besuchen oder nicht in einer anderen Berufsausbildung stehen. Die land- und forstwirtschaftliche Berufsschulpflicht endet - unbeschadet der Bestimmungen des Abs. 2 - spätestens mit der Vollendung des 18. Lebensjahres.
+(2) Land- und forstwirtschaftliche Lehrlinge haben die Berufsschule während des Lehrverhältnisses zu besuchen, soweit sie diese Schule nicht bereits in Erfüllung der Schulpflicht gemäß Abs. 1 besucht haben.
+(3) Eine Tätigkeit in der Land- und Forstwirtschaft liegt dann vor, wenn der Jugendliche den Hauptteil seiner Arbeitskraft der Land- und Forstwirtschaft zur Verfügung stellt.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG12006385","since":"1986-09-01"} -->
+
+**§ 5**
+**Erfüllung der Schulpflicht**
+(1) Land- und forstwirtschaftliche Lehrlinge haben die dem Lehrverhältnis entsprechenden Fachrichtungen der Berufsschule zu besuchen. Berufsschulspflichtige, die in keinem Lehrverhältnis stehen, haben die Berufsschule jener Fachrichtung zu besuchen, die ihrer Arbeitstätigkeit am ehesten entspricht. Im Zweifel entscheidet die Schulbehörde.
+(2) Besteht eine Berufsschule mit der Fachrichtung des Ausbildungszweiges nicht oder hat der Berufsschulpflichtige keine Möglichkeit, eine Berufsschule einschlägiger Fachrichtung zu besuchen, so hat er seiner Schulpflicht in einer Berufsschule mit der Fachrichtung “Landwirtschaft” nachzukommen.
+(3) Die Berufsschulpflicht kann auch durch den Besuch einer Fachschule der gleichen Fachrichtung erfüllt werden, und zwar:
+- a) durch den Besuch einer Fachschule im Sinne des § 19 Abs. 4 lit. b,
+- b) durch den Besuch der ersten und zweiten Schulstufe einer Fachschule im Sinne des § 19 Abs. 4 lit. d,
+- c) nach Erfüllung der allgemeinen Schulpflicht durch den Besuch der ersten Schulstufe einer Fachschule im Sinne des § 19 Abs. 4 lit. d.
+(4) Die Schulbehörde kann aus organisatorischen Gründen oder zur Gewährleistung einer entsprechenden schulischen Ausbildung (Abs. 1) durch Verordnung bestimmen, daß die Berufsschulpflichtigen ihrer Schulpflicht im Sinne des Abs. 3 lit. a oder c nachzukommen haben. Die Erfüllung der Voraussetzungen gemäß § 21 Abs. 3 ist in diesem Fall nicht erforderlich.
+(5) Insoweit der Besuch der Fachschule die Berufsschule ersetzt, hat der Schüler im Falle des Ausschlusses oder vorzeitigen Austrittes aus der Fachschule die Berufsschule bis zum Ende der Schulpflicht zu besuchen.
+(6) Die in der Berufsschule (Fachschule) eines anderen Bundeslandes zurückgelegte Schulzeit ist unter Bedachtnahme auf die Bestimmungen der Abs. 1 bis 3 und 5 für die Erfüllung der Berufsschulpflicht anzurechnen.
+(7) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule (Fachschule) erfüllt werden, doch ist in diesem Falle der ausreichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen Berufsschule nachzuweisen. Wird ein solcher Nachweis nicht erbracht, so hat die Schulbehörde anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG12002828","since":"1986-09-01"} -->
+
+**§ 6**
+**Befreiung vom Besuch der Berufsschule**
+(1) Die Schulbehörde hat von Amts wegen oder über Ansuchen des für die Erfüllung der Schulpflicht Verantwortlichen körperlich oder geistig Behinderte, denen der Schulbesuch nicht zumutbar ist, von der Schulpflicht ganz oder teilweise zu befreien.
+(2) Die Befreiung ist zu widerrufen, wenn die Voraussetzungen hiefür nicht mehr gegeben sind.
+(3) Die Schulbehörde hat die Gemeinde, in deren Schulpflichtmatrik der Berufsschulpflichtige geführt wird, von der Befreiung bzw. deren Widerruf zu verständigen.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG12006386","since":"1986-09-01"} -->
+
+**§ 7**
+**Verantwortlichkeit für die Erfüllung der Schulpflicht**
+(1) Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, insbesondere für den regelmäßigen Schulbesuch und die Einhaltung der Schulordnung durch den Schüler zu sorgen. Minderjährige Berufsschulpflichtige treten hinsichtlich dieser Pflichten neben die Erziehungsberechigten. Handelt es sich um eigenberechtigte Berufsschulpflichtige, treffen sie diese Pflichten selbst. Sofern der Berufsschulpfichtige im Haushalt des Arbeitgebers (Lehrberechtigten) wohnt, tritt dieser hinsichtlich der im ersten Satz genannten Pflichten an die Stelle der Erziehungsberechtigten.
+(2) Der Arbeitgebern (Lehrberechtigter, Betriebsinhaber) des Schulpflichtigen hat Beginn und Ende des Beschäftigungsverhältnisses binnen zwei Wochen der für die Führung der Schulpflichtmatrik zuständigen Gemeinde zu melden.
+
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12006387","since":"1985-07-30"} -->
 
@@ -62,6 +104,18 @@ Auf die Erhaltung eines Schülerheimes sind die Bestimmungen über die Erhaltung
 (2) Die Berufsschulleitungen haben der Gemeinde, in deren Schulpflichtmatrik der Berufsschulpflichtige geführt wird, den Schuleintritt und den Schulaustritt anzuzeigen.
 (3) Die Erziehungsberechtigten und die Arbeitgeber sind verpflichtet, die Schulpflichtigen der Gemeinde zu melden und Auskünfte zu erteilen. Die Gemeinde hat diese Auskünfte unverzüglich der Schulbehörde zu übermitteln, soweit dies nicht bereits gemäß Abs. 1 erfolgt ist.
 (4) Die Bezirksverwaltungsbehörde - die Schulbehörde in den Freistädten Eisenstadt und Rust - hat darüber zu wachen, daß alle Schulpflichtigen erfaßt werden. Sie hat im Zweifelsfalle von Amts wegen oder auf Antrag der Meldung Verpflichteten über das Bestehen der Schulpflicht zu entscheiden.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG12006388","since":"1986-09-01"} -->
+
+**§ 9**
+**Zuweisung an die Berufsschule**
+(1) Voraussetzung für die Aufnahme eines Schülers in eine öffentliche Berufsschule ist eine Zuweisung durch die Schulbehörde.
+(2) Der Schulpflichtige ist spätestens mit Vollendung des 16. Lebensjahres an eine bestimmte Berufsschule (Abs. 4) zur Erfüllung der Schulpflicht zuzuweisen, sofern die Berufsschulpflicht nicht später eintritt oder festgestellt wird.
+(3) Die Zuweisung hat so rechtzeitig zu erfolgen, daß es dem Schulpflichtigen möglich ist, ab dem festgesetzten Schulbeginn seiner Schulpflicht an der bestimmten Berufsschule nachzukommen. Gleiches gilt bei Zuweisung während des Unterrichtsjahres wegen Stillegung einer Berufsschule, vorübergehender Unterrichtseinstellung oder wegen eines Ausschlusses auf Grund schulrechtlicher Vorschriften. Durch eine spätere Zuweisung erlischt die frühere.
+(4) Bei der Zuweisung des Schulpflichtigen ist auf eine zweckentsprechende Erfüllung der Schulpflicht, insbesondere auf die in Betracht kommende Fachrichtung und die Entfernung der Berufsschule vom Beschäftigungsort des Schulpflichtigen Bedacht zu nehmen.
+(5) Schulpflichtige, die ihrer Schulpflicht nicht an einer privaten land- und forstwirtschaftlichen Berufsschule, an einer land- und forstwirtschaftlichen Fachschule oder an einer in einem anderen Bundesland befindlichen Berufsschule (Fachschule) nachkommen, sind verpflichtet, jene Berufsschule zu besuchen, der sie zugewiesen werden.
+(6) Die Landesregierung wird ermächtigt, durch Vereinbarung mit anderen Ländern die Erfüllung der Schulpflicht durch Schüler anderer Bundesländer an burgenländischen Schulen sowie die Erfüllung der Schulpflicht durch burgenländische Schüler an Schulen anderer Länder zu ermöglichen. Im letzteren Fall hat die Schulbehörde durch Verordnung zu bestimmen, daß alle Schulpflichtigen einer bestimmten Fachrichtung oder die Schüler aus bestimmten Gebieten des Burgenlandes ihrer Schulpflicht an einer solchen Schule zu erfüllen haben. Die in Betracht kommenden Schulpflichtigen sind an diese Schule zuzuweisen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12002829","since":"1985-07-30"} -->
