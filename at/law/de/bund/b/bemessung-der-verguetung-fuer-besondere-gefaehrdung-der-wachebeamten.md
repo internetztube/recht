@@ -13,9 +13,9 @@ language_status: "official"
 # Bemessung der Vergütung für besondere Gefährdung der Wachebeamten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12106174","since":"1992-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR12108392","since":"1994-01-01","amended_by":"BGBl. Nr. 190/1994"} -->
 
-§ 1. Die monatliche Vergütung für besondere Gefährdung beträgt für die innerhalb des Dienstplanes erbrachten Dienstleistungen für Justizwachebeamte und für Erzieher an Justizanstalten (§ 144 Abs. 2 BDG 1979), die ständig im Bereich der Justizanstalten, ausgenommen an der Justizwachschule, unmittelbaren Gefangenenaufsichtsdienst versehen, 9,53% des Gehaltes (einschließlich allfälliger Teuerungszulagen) eines Beamten der Gehaltsstufe 2 der Dienstklasse V.
+§ 1. Die monatliche Vergütung für besondere Gefährdung beträgt für die innerhalb des Dienstplanes erbrachten Dienstleistungen für Justizwachebeamte und für Erzieher an Justizanstalten (§ 144 Abs. 2 BDG 1979), die ständig im Bereich der Justizanstalten, ausgenommen an der Justizwachschule, unmittelbaren Gefangenenaufsichtsdienst versehen, 11,11% des Gehaltes (einschließlich allfälliger Teuerungszulagen) eines Beamten der Gehaltsstufe 2 der Dienstklasse V.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12106175","since":"1992-09-01"} -->
