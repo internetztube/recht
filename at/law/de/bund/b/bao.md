@@ -787,11 +787,6 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 
 § 104. Abgabenbehörden erster Instanz gegenüber besteht die Verpflichtung zur Mitteilung im Sinne des § 8 Abs. 1 des Zustellgesetzes für Abgabepflichtige auch so lange, als von ihnen Abgaben, ausgenommen durch Einbehaltung im Abzugswege zu entrichtende, wiederkehrend zu erheben sind. § 8 Abs. 2 des Zustellgesetzes ist sinngemäß anzuwenden.
 
-## § 106
-<!-- {"label":"§ 106","id":"NOR12043879","since":"1983-03-01"} -->
-
-§106. Zustellungen im Ausland, die nicht gemäß §11 Zustellgesetz bewirkt werden können, sind mittels eingeschriebenen Briefes gegen Rückschein zu bewirken. Ist in dem betreffenden Staat ein Rückschein bei eingeschriebenen Briefen nicht zulässig, so gilt die Zustellung als vollzogen, sobald nach dem Tag der Aufgabe zur Post die doppelte Zeit des regelmäßigen Postenlaufes verstrichen ist.
-
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12043881","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -1004,9 +999,9 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 §136. Wenn in Abgabenerklärungen Wertangaben zu machen sind und der angegebene Wert vom Regelfall (Nennwert, Kurswert, Anschaffungs- oder Herstellungskosten) abweicht, hat der Abgabepflichtige die Tatsachen anzuführen, die für den in der Abgabenerklärung ausgewiesenen Wert maßgebend waren.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12043911","since":"1962-01-01"} -->
+<!-- {"label":"§ 137","id":"NOR12056397","since":"1997-07-12","amended_by":"BGBl. I Nr. 70/1997"} -->
 
-§137. Abgabepflichtige, die gemäß §§124 oder 125 zur Führung von Büchern verpflichtet sind oder Bücher ohne gesetzliche Verpflichtung führen, haben, sofern die Abgabenvorschriften nicht anderes bestimmen, auf Verlangen eine Abschrift ihrer Vermögensübersicht (Bilanz) einzureichen. Wurde eine Gewinn- und Verlustrechnung erstellt, so ist auch diese auf Verlangen beizufügen; das gleiche gilt für Jahresberichte (Geschäftsberichte) oder Treuhandberichte (Wirtschaftsprüfungsberichte).
+§ 137. Abgabepflichtige, die gemäß §§ 124 oder 125 zur Führung von Büchern verpflichtet sind oder Bücher ohne gesetzliche Verpflichtung führen, haben, sofern die Abgabenvorschriften nicht anderes bestimmen, auf Verlangen eine Abschrift der Vermögensübersicht (Jahresabschluß, Bilanz) und der Gewinn- und Verlustrechnung einzureichen. Liegen Jahresberichte (Geschäftsberichte) oder Treuhandberichte (Wirtschaftsprüfungsberichte) vor, so sind auch diese auf Verlangen einzureichen.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12043912","since":"1962-01-01"} -->
