@@ -455,10 +455,12 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (3) Ist der Bezugsberechtigte trunk- oder rauschgiftsüchtig, so kann die Leistung verläßlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für den Bezugsberechtigten ausgezahlt werden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12115478","since":"1997-07-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"§ 49","id":"NOR40022407","since":"2001-09-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-**Gemeinden Jungholz und Mittelberg**
-§ 49. Für den Bereich der Gemeinden Jungholz und Mittelberg können anstelle der Schillingbeträge, die in diesem Bundesgesetz enthalten sind, jene DM-Beträge herangezogen werden, die sich aus der Anwendung der gemäß § 66 AlVG erlassenen Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales ergeben.
+**Abschnitt 11**
+**Finanzierung**
+**Deckung des Aufwandes bei Änderungen**
+§ 49. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes im Falle von Gesetzesänderungen unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen und die Fälligkeit ist jeweils vom Bundesminister für soziale Sicherheit und Generationen auf der Grundlage der von der Niederösterreichischen Gebietskrankenkasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12115539","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
