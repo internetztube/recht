@@ -454,7 +454,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12103457","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 26","id":"NOR12103458","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -797,11 +797,11 @@ Einreihung in Entlohnungsschemas
 (2) Vertragslehrer, die nur zur Vertretung oder sonst für eine vorübergehende Verwendung aufgenommen werden (§ 38 Abs. 3), sind in das Entlohnungsschema II L einzureihen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen, an Berufsschulen und an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12099609","since":"1981-07-01","amended_by":"BGBl. Nr. 307/1981"} -->
+<!-- {"label":"§ 40","id":"NOR12103463","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
-(2) Die im § 161 des Beamten-Dienstrechtsgesetzes 1979 und in der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979 enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
+(2) Die im § 161 des Beamten-Dienstrechtsgesetzes 1979 sowie in den hiezu ergangenen Übergangsregelungen und in der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979 enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
 der Verwendungsgruppe L PA die Entlohnungsgruppe l pa,
 der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
 der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
@@ -812,7 +812,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12103464","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 41","id":"NOR12103465","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
 Monatsentgelt, Dienstzulagen und Erzieherzulage des
 Entlohnungsschemas I L
@@ -890,7 +890,7 @@ l 2b 1 ! 6 888
 l 3 ! 6 564
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12103467","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 44a","id":"NOR12103352","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -956,10 +956,12 @@ Auszahlung der Jahresentlohnung und der Dienstzulagen
 (2) Abs. 1 gilt bei der Anwendung des § 8a Abs. 1 zweiter Satz für die Berechnung des monatlichen Teilbetrages der Dienstzulagen sinngemäß.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12094497","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
+<!-- {"label":"§ 45","id":"NOR12103470","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
-Vergütung für Mehrdienstleistung
-§ 45. Die Vorschriften des § 61 des Gehaltsgesetzes 1956 gelten sinngemäß für Vertragslehrer des Entlohnungsschemas I L.
+Vergütung für Mehrdienstleistung der Vertragslehrer des
+Entlohnungsschemas I L
+§ 45. (1) Soweit Abs. 2 nicht anderes bestimmt, ist § 61 des Gehaltsgesetzes 1956 auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
+(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 9 Z 2 des Gehaltsgesetzes 1956 sinngemäß anzuwenden.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12101047","since":"1985-01-01","amended_by":"BGBl. Nr. 549/1984"} -->
@@ -1057,7 +1059,7 @@ ABSCHNITT III
 Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Dienstverträge, die nach diesem Gesetz vor dem Inkrafttreten des Art. I Z 1 mit den im § 1 Abs. 3 lit. l des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I angeführten Personen abgeschlossen wurden, so lange weiteranzuwenden, als keine Unterstellung unter eine andere Rechtsvorschrift vereinbart wird.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161472","since":"1988-07-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161457","since":"1988-09-01"} -->
 
 Artikel III
 (Anm.: Zu § 36, BGBl. Nr. 86/1948)
@@ -1076,7 +1078,7 @@ sind zunächst jenes Sonderentgelt und die Beträge jener allfälligen, in Schil
 (5) Die nach den Abs. 1 bis 3 in Verbindung mit Abs. 4 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 beziehungsweise im § 70 der Bundesforste-Dienstordnung 1986 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161448","since":"1987-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161456","since":"1988-09-01"} -->
 
 Artikel IV
 (Anm.: Zu den §§ 11, 14, 22, 41 und 44 bis 44c des
@@ -1114,14 +1116,14 @@ ist auf seinen Antrag neu festzusetzen, wenn dieser Vorrückungsstichtag infolge
 durchzuführen.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161344","since":"1983-09-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161505","since":"1988-09-01"} -->
 
 Artikel VII
 (Anm.: Zu den §§ 40, 41, 43 und 44 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
 Sind die Beträge, die sich gemäß ... Art. VI Abs. 2 und 3 für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12161340","since":"1981-09-01"} -->
+<!-- {"label":"Art. 10","id":"NOR12161508","since":"1988-09-01"} -->
 
 **Artikel X**
 **(Anm.: aus BGBl. Nr. 350/1982, zu den §§ 4, 32 und 40, BGBl. Nr. 86/1948)**
@@ -1136,7 +1138,7 @@ Sind die Beträge, die sich gemäß ... Art. VI Abs. 2 und 3 für die monatliche
 (3) Auf das Dienstverhältnis der gemäß Abs. 1 und 2 aufgenommenen Vertragslehrer findet § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 keine Anwendung. Die Vertragslehrer des Entlohnungsschemas I L, auf die Abs. 2 anzuwenden ist und die im Zeitpunkt des Inkrafttretens dieses Art. das 40. Lebensjahr vollendet und eine Dienstzeit von mindestens zehn Jahren zurückgelegt haben, sind in ein Dienstverhältnis auf unbestimmte Zeit überzuleiten; auf diese Dienstverhältnisse ist § 32 Abs. 2 lit. g des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12161368","since":"1984-01-01"} -->
+<!-- {"label":"Art. 11","id":"NOR12161509","since":"1988-09-01"} -->
 
 Artikel XI
 (Anm.: Zu § 36 des Vertragsbedienstetengesetzes 1948,
