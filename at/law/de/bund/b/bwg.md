@@ -2897,7 +2897,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40008270","since":"2000-07-01","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 107","id":"NOR40014765","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -2925,7 +2925,10 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (18) Das Inhaltsverzeichnis hinsichtlich des Abschnittes V, § 2 Z 26, Z 34 lit. a und b, der Entfall von Z 34 lit. c, Z 35 lit. a, b und e, Z 42 bis 45, Z 46 erster Satz, Z 46 lit. b, Z 47 und Z 53 bis 56, § 5 Abs. 1 Z 7, § 22 Abs. 1 Z 2, § 22a, § 22b Abs. 1 bis 3, § 22d Abs. 1, 3 und 4, § 22e samt Überschrift, § 22f, § 22g samt Überschrift, § 22h samt Überschrift, § 22i, § 22l Abs. 1 erster Satz und Abs. 1 Z 1 erster Halbsatz, § 22m Abs. 1, § 22n samt Überschrift, § 22p samt Überschrift, § 23 Abs. 6, § 24 Abs. 1, § 26 samt Überschrift, § 26b Abs. 1 bis 5, § 26b Abs. 7 Z 3, § 42 Abs. 4 Z 4 lit. b bis d, § 60, § 63 Abs. 4 Z 6 lit. b bis d, § 73 Abs. 4 Z 2 lit. b und c, § 93a Abs. 1, der Entfall von § 97 Abs. 1 Z 4 und von § 103 Z 11b, § 103 Z 11d, Z 12 und Z 18a sowie die Anlage 2 zu § 22, Z 1 lit. e in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 treten mit 23. Juli 2000 in Kraft.
 (19) § 31 Abs. 1 und 3, § 32 Abs. 4 und 8, § 40 Abs. 1 Z 1 und 4, Abs. 2, 6 und 7 und § 103b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 treten mit 1. November 2000 in Kraft.
 (20) § 31 Abs. 5, § 40 Abs. 5, § 41 Abs. 1a und 6 und § 99 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 treten mit 1. Juli 2002 in Kraft.
----------------------------------------------------------------------
+(21) § 25 Abs. 10 Z 9 lit. a und § 103 Z 9 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 treten mit 1. Jänner 2001 in Kraft.
+(22) § 3 Abs. 2 Z 5, § 22 Abs. 3 Z 1 lit. a, § 25 Abs. 10 Z 4, § 27 Abs. 2 und 8, § 28 Abs. 2 Z 2, § 31 Abs. 3, § 32 Abs. 4 Z 1 bis 3, § 35 Abs. 1 Z 1 lit. d, § 36 Z 2, § 40 Abs. 1 Z 2 und 4, § 42 Abs. 6, § 59 Abs. 5, § 62 Z 3, § 75 Abs. 1 Z 1, § 76 Abs. 1, § 92 Abs. 1, § 96, § 98 Abs. 1 bis 4 und § 99 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 treten am 1. Jänner 2002 in Kraft.
+(23) § 41 Abs. 1a Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 tritt am 1. Juli 2002 in Kraft.
+--------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
