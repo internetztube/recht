@@ -133,8 +133,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (3) Von Hilfeleistungen sind Personen ausgeschlossen, die auf ihre Schadenersatzansprüche aus dem Verbrechen verzichtet haben oder soweit sie auf Grund ausländischer gesetzlicher Vorschriften gleichartige staatliche Leistungen erhalten können.
 (4) Von Hilfeleistungen nach § 2 Z 1, Z 5 lit. c, Z 6 und Z 7 sind Personen ausgeschlossen, die ein ihnen zumutbares Heil- oder Rehabilitationsverfahren ablehnen oder durch ihr Verhalten den Erfolg eines solchen Verfahrens gefährden oder vereiteln.
 (5) Der Ersatz des Verdienst- oder Unterhaltsentganges (§ 2 Z. 1) ist in dem Ausmaß zu mindern, als es der Beschädigte oder Hinterbliebene vorsätzlich oder grob fahrlässig unterlassen hat, zur Minderung des Schadens beizutragen.
-(6) Pflege- und Blindenzulagen (§ 2 Z 7) sind in dem Ausmaß zu mindern, als der Beschädigte auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen hat. Dies gilt jedoch nicht für Leistungen, die von einem Träger der Sozial- oder Behindertenhilfe gewährt werden.
-(7) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
+(6) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12105943","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
