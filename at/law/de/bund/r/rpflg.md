@@ -382,6 +382,14 @@ language_status: "official"
 § 43. (1) Der Bundesminister für Justiz kann den Präsidenten des Oberlandesgerichtes mit der Abhaltung eines Arbeitsgebietslehrganges für Sachen des Handels- und des Genossenschaftsregisters beauftragen, wenn als Teilnehmer des Lehrganges nur Rechtspflegeranwärter des betreffenden Oberlandesgerichtssprengels in Betracht kommen oder wenn andere dienstliche Gründe die Übertragung notwendig machen.
 (2) Bei derartigen Lehrgängen hat die ansonst dem Bundesminister für Justiz übertragenen Aufgaben der Präsident des Oberlandesgerichtes wahrzunehmen; dies jedoch vorbehaltlich der Ausstellung des Diploms nach § 41 Abs. 6.
 
+## § 44
+<!-- {"label":"§ 44","id":"NOR12033937","since":"1986-11-21","amended_by":"BGBl. Nr. 612/1986"} -->
+
+**IV. ABSCHNITT**
+**Ergänzungs-, Übergangs- und Schlußbestimmungen**
+**Änderungen des Gerichtsorganisationsgesetzes**
+§ 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12033938","since":"1986-01-01"} -->
 
