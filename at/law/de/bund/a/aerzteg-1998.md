@@ -55,7 +55,7 @@ Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 5, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen Erfordernisse, der für den Arzt für Allgemeinmedizin oder für den Facharzt vorgeschriebenen besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
 (2) Allgemeine Erfordernisse im Sinne des Abs. 1 sind
-- 1. die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum,
+- 1. die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft.
 - 2. die Eigenberechtigung,
 - 3. die Vertrauenswürdigkeit,
 - 4. die gesundheitliche Eignung sowie
@@ -278,7 +278,7 @@ Diese Tätigkeiten sind, sofern sie für eigene Patienten vorgenommen werden, vo
 **Erfordernisse zur Berufsausübung**
 § 18. (1) Zur selbständigen Ausübung des zahnärztlichen Berufes bedarf es, unbeschadet der §§ 19, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
 (2) Allgemeine Erfordernisse im Sinne des Abs. 1 sind
-- 1. die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum,
+- 1. die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft,
 - 2. die Eigenberechtigung,
 - 3. die Vertrauenswürdigkeit,
 - 4. die gesundheitliche Eignung sowie
