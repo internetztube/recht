@@ -35,10 +35,10 @@ language_status: "official"
 § 3. Hersteller (§ 1 Abs. 1 Z 1) ist derjenige, der das Endprodukt, einen Grundstoff oder ein Teilprodukt erzeugt hat, sowie jeder, der als Hersteller auftritt, indem er seinen Namen, seine Marke oder ein anderes Erkennungszeichen auf dem Produkt anbringt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12037621","since":"1995-01-01","amended_by":"BGBl. Nr. 510/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12041225","since":"2000-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 **Produkt**
-§ 4. Produkt ist jede bewegliche körperliche Sache, auch wenn sie ein Teil einer anderen beweglichen Sache oder mit einer unbeweglichen Sache verbunden worden ist, einschließlich Energie. Ausgenommen sind land- und forstwirtschaftliche Naturprodukte (das sind Boden-, Viehzucht- und Fischereierzeugnisse) und Wild, solange sie noch keiner ersten Verarbeitung unterzogen worden sind. Diese Ausnahme gilt nicht für land- und forstwirtschaftliche Naturprodukte, die gentechnisch veränderte Organismen im Sinne des Gentechnikgesetzes sind.
+§ 4. Produkt ist jede bewegliche körperliche Sache, auch wenn sie ein Teil einer anderen beweglichen Sache oder mit einer unbeweglichen Sache verbunden worden ist, einschließlich Energie.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12034522","since":"1988-07-01"} -->
@@ -64,14 +64,13 @@ language_status: "official"
 (2) Behauptet ein in Anspruch Genommener, daß das Produkt den Fehler, der den Schaden verursacht hat, noch nicht hatte, als er es in den Verkehr gebracht hat, so hat er dies als unter Berücksichtigung der Umstände wahrscheinlich darzutun.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12037622","since":"1995-01-01","amended_by":"BGBl. Nr. 510/1994"} -->
+<!-- {"label":"§ 8","id":"NOR12041226","since":"2000-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 **Haftungsausschlüsse**
 § 8. Die Haftung kann nicht durch den Mangel eines Verschuldens, sondern nur durch den Nachweis ausgeschlossen werden, daß
 - 1. der Fehler auf eine Rechtsvorschrift oder behördliche Anordnung zurückzuführen ist, der das Produkt zu entsprechen hatte,
 - 2. die Eigenschaften des Produkts nach dem Stand der Wissenschaft und Technik zu dem Zeitpunkt, zu dem es der in Anspruch Genommene in den Verkehr gebracht hat, nicht als Fehler erkannt werden konnten oder
-- 3. – wenn der in Anspruch Genommene nur einen Grundstoff oder ein Teilprodukt hergestellt hat – der Fehler durch die Konstruktion des Produkts, in welches der Grundstoff oder das Teilprodukt eingearbeitet worden ist, oder durch die Anleitungen des Herstellers dieses Produkts verursacht worden ist oder
-- 4. wenn der Fehler ein land- und forstwirtschaftliches Naturprodukt betrifft, das ein gentechnisch veränderter Organismus im Sinne des Gentechnikgesetzes ist, der in Anspruch Genommene diesen Organismus nicht selbst gentechnisch verändert hat.
+- 3. – wenn der in Anspruch Genommene nur einen Grundstoff oder ein Teilprodukt hergestellt hat – der Fehler durch die Konstruktion des Produkts, in welches der Grundstoff oder das Teilprodukt eingearbeitet worden ist, oder durch die Anleitungen des Herstellers dieses Produkts verursacht worden ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12036591","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
