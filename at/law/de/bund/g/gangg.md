@@ -71,6 +71,20 @@ language_status: "official"
 (2) Der Anspruch des Dienstnehmers auf den verhältnismäßigen Anteil des Ernteertrages wird binnen vierzehn Tagen nach Einbringung der Ernte fällig.
 (3) Es kann vereinbart werden, daß dem Dienstnehmer an Stelle des ihm gebührenden Ernteanteiles eine entsprechende Vergütung in Geld zu leisten ist.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12092548","since":"1946-09-27"} -->
+
+§ 15a. (1) Während des Urlaubes behält der Dienstnehmer den Anspruch auf das Entgelt.
+(2) Der Berechnung des Urlaubsentgeltes nach Abs. (1) ist der Gehalt zugrunde zu legen, der sich aus der für den Dienstnehmer geltenden Normalarbeitszeit ergibt.
+(3) Ist Verpflegung vereinbart und nimmt sie der Dienstnehmer während des Urlaubes nicht in Anspruch, so ist ihm an ihrer Stelle ein Betrag in der Höhe seiner auf die Dauer des Urlaubes entfallenden Geldbezüge zu vergüten.
+(4) Die Bezüge nach Abs. (1) bis (3) sind bei Antritt des Urlaubes für die ganze Urlaubsdauer im voraus zu bezahlen.
+(5) Das Urlaubsentgelt ist der Exekution entzogen, soweit sie nicht Unterhaltsansprüche betrifft.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12092549","since":"1946-09-27"} -->
+
+§ 15b. Der Dienstnehmer verliert den Anspruch auf Urlaub, wenn er ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092519","since":"1923-11-01"} -->
 
