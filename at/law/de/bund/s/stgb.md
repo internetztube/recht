@@ -2578,11 +2578,12 @@ Verbotene Intervention
 (2) Unter leitenden Angestellten im Sinne der §§ 305 bis 308 sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluß zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR12029860","since":"1975-01-01"} -->
+<!-- {"label":"§ 310","id":"NOR12036998","since":"1993-09-15","amended_by":"BGBl. Nr. 570/1993"} -->
 
 Verletzung des Amtsgeheimnisses
 § 310. (1) Ein Beamter oder ehemaliger Beamter, der ein ihm ausschließlich kraft seines Amtes anvertrautes oder zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Offenbart der Täter ein Amtsgeheimnis, das verfassungsgefährdende Tatsachen (§ 252 Abs. 3) betrifft, so ist er nach Abs. 1 nur zu bestrafen, wenn er in der Absicht handelt, private Interessen zu verletzen oder der Republik Österreich einen Nachteil zuzufügen. Die irrtümliche Annahme verfassungsgefährdender Tatsachen befreit den Täter nicht von Strafe.
+(2) Ebenso ist zu bestrafen, wer als Mitglied eines nach Art. 52a des Bundes-Verfassungsgesetzes in der Fassung von 1929 eingesetzten ständigen Unterausschusses oder als zur Anwesenheit bei seinen Verhandlungen Berechtigter ein ihm zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
+(3) Offenbart der Täter ein Amtsgeheimnis, das verfassungsgefährdende Tatsachen (§ 252 Abs. 3) betrifft, so ist er nur zu bestrafen, wenn er in der Absicht handelt, private Interessen zu verletzen oder der Republik Österreich einen Nachteil zuzufügen. Die irrtümliche Annahme verfassungsgefährdender Tatsachen befreit den Täter nicht von Strafe.
 
 ## § 311
 <!-- {"label":"§ 311","id":"NOR12029861","since":"1975-01-01"} -->
