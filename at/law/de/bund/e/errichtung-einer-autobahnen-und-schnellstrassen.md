@@ -20,6 +20,16 @@ language_status: "official"
 - b) die Teilstrecke der S 6 Semmering Schnellstraße von Oberdanegg über den Semmering bis St. Michael bei Leoben,
 - c) die Strecke der S 36 Murtal Schnellstraße von St. Michael bei Leoben bis Thalheim bei Judenburg.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12148820","since":"1990-03-22","amended_by":"BGBl. Nr. 159/1990"} -->
+
+§ 1a. (1) Der Bund hat die Planung der im Bundesstraßengesetz 1971, BGBl. Nr. 286, in der Fassung des Bundesgesetzes BGBl. Nr. 165/1986 angeführten Strecken:
+- a) der Bundesautobahn A 4 Ost Autobahn im Abschnitt Parndorf (B 50)–Staatsgrenze bei Nickelsdorf,
+- b) der Bundesstraßenverbindung zwischen der A 2 und der A 4,
+der Autobahnen- und Schnellstraßen Aktiengesellschaft zu übertragen.
+(2) Der Bund kann der Autobahnen- und Schnellstraßen Aktiengesellschaft hinsichtlich der in Abs. 1 genannten Strecken auch den Bau übertragen, insoweit eine besondere Dringlichkeit besteht und damit eine Verbesserung des Planungs- und Ausführungsablaufes zu erwarten ist. Diese Übertragung erfolgt jeweils durch Verordnung des Bundesministers für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen. Die Verordnung hat einen Bauzeit- und Kostenrahmen zu enthalten.
+(3) Der Bund hat der Gesellschaft jährlich die Kosten der Planung und Errichtung einschließlich des Erwerbes der für die Errichtung notwendigen Grundflächen für die ihr nach Abs. 1 und 2 übertragenen Strecken nach einem von der Gesellschaft im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Finanzen zu erstellenden jährlichen Finanzplan zu ersetzen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12148821","since":"1981-06-27"} -->
 
