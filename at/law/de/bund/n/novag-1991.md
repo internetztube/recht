@@ -31,15 +31,17 @@ language_status: "official"
 - 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40013798","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40043811","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
 - 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten.
 - 2. Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
-- 3. Vorgänge in Bezug auf Fahrschulkraftfahrzeuge, Miet-, Taxi- und Gästewagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung, für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, Leichenwagen und Einsatzfahrzeuge der Feuerwehren. Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck auf Grund des Zulassungsverfahrens nachgewiesen wird.
+- 3. Vorgänge in Bezug auf Fahrschulkraftfahrzeuge, Miet-, Taxi- und Gästewagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung, für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, Leichenwagen, Einsatzfahrzeuge der Feuerwehren und Begleitfahrzeuge für Sondertransporte. Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck auf Grund des Zulassungsverfahrens nachgewiesen wird.
   - 4. a) Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
   - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
+  - c) Unterliegt die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die Lieferung (§ 1 Z 1) auch nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
+  - d) Unterläge die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die gewerbliche Vermietung (§ 1 Z 2) nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12051112","since":"1991-12-31"} -->
@@ -133,11 +135,12 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 § 12a. Wird ein Fahrzeug, das gemäß § 1 Z 2 der gewerblichen Vermietung dient, nach Ablauf der Vermietung im Inland nachweisbar in das Ausland verbracht, dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland an den Vermieter vergütet. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12056877","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40043815","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Mitwirkung anderer Behörden**
 § 13. (1) Im Falle einer erstmaligen Zulassung zum Verkehr im Inland hat die Zulassungsbehörde zu überprüfen, ob eine Bescheinigung im Sinne des § 10 vorliegt. Liegt keine Bescheinigung vor, so hat die Zulassungsbehörde auf Grund der zur Zulassung vorgelegten Unterlagen zu prüfen, ob das Kraftfahrzeug von einem inländischen Unternehmer im Inland erworben wurde oder von einem inländischen Unternehmer angemietet worden ist.
 (2) Liegen die Voraussetzungen des Abs. 1 nicht vor und ist der Vorgang nicht gemäß § 3 Z 2 bis 4 befreit, dann darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß hinsichtlich der Normverbrauchsabgabe gegen eine Zulassung keine steuerlichen Bedenken bestehen. Die Bescheinigung ist auszustellen, wenn der Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe entrichtet worden ist. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, dann ist die entrichtete Normverbrauchsabgabe vom Finanzamt zu erstatten.
+(3) Die Zollbehörden sind berechtigt zu überprüfen, ob für im Inland nicht zugelassene Fahrzeuge die Steuerpflicht gemäß § 1 Z 3 entstanden ist. Dabei ist ihr Handeln dem zuständigen Finanzamt zuzurechnen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12051122","since":"1991-12-31"} -->
@@ -146,7 +149,7 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12056878","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 15","id":"NOR40043817","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -154,12 +157,13 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 (3) Abweichend von § 11 Abs. 1 ist der Fälligkeitstag für den Monat Jänner 1992 der 10. April 1992.
 (4) § 6 Abs. 1 zweiter Satz, § 6 Abs. 2, § 6 Abs. 3 zweiter Satz, § 6 Abs. 4 zweiter Satz und § 6 Abs. 5 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
 (5) § 1 Z 3 letzter Satz und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1998, ist auf Vorgänge nach dem 1. Dezember 1997 anzuwenden.
+(6) § 3 Z 4 lit. c und d sind auf Vorgänge nach dem 31. Dezember 2003 anzuwenden. In diesen Fällen ist § 3 Z 4 lit. a nicht mehr anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12051124","since":"1991-12-31"} -->
+<!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Vollziehung**
-§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 6 Abs. 5 erster und zweiter Satz sowie des ersten Halbsatzes des vierten Satzes der Bundesminister für öffentliche Wirtschaft und Verkehr, hinsichtlich des § 13 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
+§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 6 Abs. 5 erster und zweiter Satz sowie des ersten Halbsatzes des vierten Satzes der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des § 13 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, und hinsichtlich des § 3 Z 4 lit. c der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12160684","since":"1993-12-01"} -->
