@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12113413","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12115457","since":"1998-01-10","amended_by":"BGBl. I Nr. 16/1998"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -753,7 +753,7 @@ Gemeinsame Bestimmungen
 (2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR12115450","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR12115470","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 § 36. (1) Der Bundesminister für soziale Verwaltung erläßt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 v. H. des Arbeitslosengeldes sinken. Wurde die Notstandshilfe vor mehr als zwei Jahren zuerkannt, so ist sie mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit Ausnahme der Jahre 1998 und 1999 mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die erste Vervielfachung ist mit Wirkung vom 1. Jänner 1979 vorzunehmen. Die Bestimmung, wonach die Notstandshilfe mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden darf sowie § 21 Abs. 5 finden auf diese Fälle keine Anwendung.
 (2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
@@ -1015,15 +1015,8 @@ Anzeigen
 **Verfahren in Angelegenheiten der Notstandshilfe**
 § 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
-## Art. 5 § 66
-<!-- {"label":"Art. 5 § 66","id":"NOR12098234","since":"1977-12-22"} -->
-
-**ARTIKEL V**
-**Sonderbestimmungen für Zollausschlußgebiete**
-§ 66. Für den Bereich von Zollausschlußgebieten können durch Verordnung an Stelle der Schillingbeträge, die in diesem Bundesgesetz oder in auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, Beträge in der jeweils im Zollausschlußgebiet geltenden Fremdwährung festgesetzt werden, wobei auf das Kursverhältnis und das Verhältnis der Kaufkraft der Fremdwährung zur inländischen Währung Bedacht zu nehmen ist.
-
 ## Art. 5 § 66a
-<!-- {"label":"Art. 5 § 66a","id":"NOR12109101","since":"1995-01-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 5 § 66a","id":"NOR40164452","since":"1998-01-10","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Sonderbestimmungen für Strafgefangene**
 § 66a. (1) Personen, die sich auf Grund eines gerichtlichen Urteils in Strafhaft oder in einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nach den §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches befinden und ihrer Arbeitspflicht gemäß § 44 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, in der jeweils geltenden Fassung nachkommen, sind nach Maßgabe der folgenden Bestimmungen für den Fall der Arbeitslosigkeit versichert.
@@ -1137,7 +1130,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12113429","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12115454","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1167,7 +1160,7 @@ Strafbestimmungen
 (27) § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Mai 1996 in Kraft und mit 31. Dezember 1997 außer Kraft. Damit treten die früheren Bestimmungen wieder in Kraft.
 (28) § 7 Abs. 3 Z 2 und Abs. 4, § 20 Abs. 2 und § 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft und gelten für Ansprüche, deren Anfallstag nach dem 30. April 1996 liegt.
 (29) § 21 Abs. 1 und 2 und § 46 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996 in Kraft.
-(30) § 44 Abs. 1 Z 2 und § 59 samt Überschrift in der Fassung der Bundesgesetze BGBl. Nr. 314/1994 und 201/1996 treten mit dem im Abs. 11 genannten Zeitpunkt in Kraft.
+(Anm.: Abs. 30 aufgehoben durch BGBl. I Nr. 6/1998)
 (31) § 21 Abs. 10 tritt mit Ablauf des 30. April 1996 außer Kraft.
 (32) § 36 Abs. 3 lit. B sublit. c in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 tritt mit 1. April 1996 in Kraft.
 (33) § 12 Abs. 3 lit. g, § 21 Abs. 1, § 25 Abs. 2, § 36 Abs. 3 lit. A und 6, § 42 Abs. 1, § 43, § 49 Abs. 2 und § 81 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1176,14 +1169,14 @@ Strafbestimmungen
 (36) § 1 Abs. 2 lit. e in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Jänner 1997 in Kraft.
 (37) § 81 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Mai 1995 in Kraft.
 (38) § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Jänner 1997 in Kraft.
-(39) Die §§ 6, 12 Abs. 7, 14 Abs. 7 bis 9, 15 Abs. 1, 16 Abs. 1, 18 Abs. 8, 19 Abs. 3, 20 Abs. 2, 23, 25 Abs. 8, 33 Abs. 1 und 4, 34 Abs. 4, 36 Abs. 6, 36a Abs. 1, 36c Abs. 6, 39, 41, 44, 47 Abs. 1, 51, 54 und 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 ist dieses Bundesgesetz weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
+(39) Die §§ 6, 12 Abs. 7, 14 Abs. 7 bis 9, 15 Abs. 1, 16 Abs. 1, 18 Abs. 8, 19 Abs. 3, 20 Abs. 2, 23, 25 Abs. 8, 33 Abs. 1 und 4, 34 Abs. 4, 36 Abs. 6, 36a Abs. 1, 36c Abs. 6, 39, 41, 44, 47 Abs. 1, 51, 54 und 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 ist dieses Bundesgesetz weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden. Bei Mehrlingsgeburten ist § 20 Abs. 5 für Zeiträume nach dem 31. Dezember 1997 jedoch nicht mehr anzuwenden. § 31a Abs. 1 in der am 30. Juni 1997 geltenden Fassung ist mit der Maßgabe anzuwenden, daß an die Stelle des Ausdruckes „Anwartschaft“ der Ausdruck „Voraussetzungen“ tritt. § 26 Abs. 3 lit. e in der am 30. Juni 1997 geltenden Fassung ist auf nach dem 31. Dezember 1997 liegende Zeiträume nicht mehr anzuwenden. Statt dessen sind § 2 Abs. 3 bis 5 und § 45 Abs. 3 KGG in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 mit der Maßgabe anzuwenden, daß an die Stelle des Karenzgeldes das Karenzurlaubsgeld tritt. § 43 Abs. 2 KGG in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 ist mit der Maßgabe anzuwenden, daß an die Stelle des Karenzgeldes das Karenzurlaubsgeld tritt und der Antrag auch bei der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice gestellt werden kann.
 (40) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 tritt mit 1. Jänner 1998 in Kraft und gilt für Zuerkennungen ab 1. Jänner 1998. Für die übrigen Fälle ist diese Bestimmung weiterhin in der am 31. Dezember 1997 geltenden Fassung anzuwenden. Die §§ 33 Abs. 2 und 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 treten mit 1. Jänner 2000 in Kraft und gelten für Fälle, deren Arbeitslosengeld- oder Karenz(urlaubs)geldanspruch frühestens mit Ablauf des 31. Dezember 1999 erschöpft war. Für die übrigen Fälle sind diese Bestimmungen weiterhin in der am 31. Dezember 1999 geltenden Fassung anzuwenden. § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Juli 1997 in Kraft.
 (41) § 1 Abs. 1, 2 und 4, § 6 Abs. 1, § 12 Abs. 3 und 6, § 14 Abs. 8, § 15 Abs. 1 Z 1 lit. f und Abs. 2 Z 1, § 20 Abs. 2, § 21 Abs. 1 und 2, § 26, § 27, § 28, § 36 Abs. 1 und Abs. 3 lit. A, § 40a, § 41 Abs. 1, § 44 Abs. 1, § 46 Abs. 1 und 4 sowie § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
-(42) (Anm.: wurde nicht vergeben)
+(42) Die §§ 12 Abs. 7, 16 Abs. 1 und 2, 18 Abs. 5, 28, 33 Abs. 5, 36 Abs. 3 lit. A und Abs. 6, 36a Abs. 1 und Abs. 5, 43a und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft. § 12 Abs. 3 lit. g und § 21a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft und sind auf Zeiträume nach dem 31. Dezember 1997 anzuwenden. § 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 tritt mit 1. Jänner 1998 in Kraft und gilt für die Auszahlung von Notstandshilfe für Zeiträume nach dem 31. Dezember 1997.
 (43) § 18 Abs. 7 und Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR12113430","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR12115455","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 Außerkrafttreten
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1191,10 +1184,11 @@ Außerkrafttreten
 (3) § 65 Abs. 4 bis 11 treten mit Ablauf des 31. Dezember 1993 außer Kraft.
 (4) Artikel IV tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (5) § 32a ist auf Neuansprüche, die ab 1. Jänner 1996 geltend gemacht werden, nicht mehr anzuwenden und tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
-(6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden.
+(6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden. Soweit § 79 Abs. 39 Abweichendes bestimmt, gilt dieses.
+(7) § 12 Abs. 3 lit. g und § 21a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit Ablauf des 31. Dezember 1999 außer Kraft. Damit treten die früheren Bestimmungen wieder in Kraft.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR12112260","since":"1996-05-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR12115456","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1203,6 +1197,7 @@ Außerkrafttreten
 - 3. ihr Dienstverhältnis auf Grund eines vor dem 1. August 1993 geschlossenen gerichtlichen Vergleiches erst später beendet wurde.
 (2) Abweichend von § 19 ist ein erstmaliger Fortbezug des Arbeitslosengeldes gemäß Abs. 1 nicht zulässig, wenn der Arbeitslose nach einer Bezugsdauer von bis zu einem Monat wieder beim selben Dienstgeber wie vor der Arbeitslosigkeit in ein Dienstverhältnis eingetreten ist. In solch einem Fall gebührt lediglich der restliche Bezug gemäß § 18 Abs. 2 lit. b.
 (3) Freiwillige Zuwendungen des Dienstgebers an ehemalige Dienstnehmer, die auf Grund eines Sozialplanes, der vor dem 1. Mai 1995 abgeschlossen wurde, gewährt werden, gelten nicht als Einkommen im Sinne des § 36a.
+(4) § 66 in der am 31. Dezember 1994 geltenden Fassung ist auf die ehemaligen Zollausschlußgebiete Jungholz und Mittelberg bis zur Herstellung der Währungsunion weiter anzuwenden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
