@@ -1798,6 +1798,11 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (3) Leidet ein Versicherter am 1. August 1996 an einer Krankheit, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 1. Juli 1997 gestellt wird. Die Leistungen sind frühestens ab 1. August 1996 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
 (4) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 1. Juli 1997 gestellt wird. Die Leistungen sind frühestens ab 1. August 1996 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
 
+## § 183
+<!-- {"label":"§ 183","id":"NOR12095686","since":"1996-11-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+§ 183. § 24b in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Jänner 1997 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
