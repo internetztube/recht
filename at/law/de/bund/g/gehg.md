@@ -4483,7 +4483,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12109528","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 161","id":"NOR12110232","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4520,6 +4520,10 @@ Inkrafttreten
 - 3. § 58 Abs. 1 Z 14 bis 17 und § 59b Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. September 1994,
 - 4. § 13 Abs. 2, 7 und 11 und § 22 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Oktober 1994,
 - 5. § 13a Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Jänner 1995.
+(13) Es treten in Kraft:
+- 1. § 12 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1994,
+- 2. § 12 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Juli 1994,
+- 3. § 12 Abs. 2 Z 5 lit. a und Z 6, § 13 Abs. 9a und 9b, § 13a Abs. 6, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 6, § 36 Abs. 5 Z 1, § 39 Abs. 6, § 40a Abs. 1, § 40b Abs. 2, 4a und 5, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 75 Abs. 1a, § 77 Abs. 2 Z 1, § 80 Abs. 5, § 81 Abs. 2, § 82 Abs. 6a, § 83 Abs. 1 und 3, § 85 Abs. 1 und 3, § 87 Abs. 2, § 89 Abs. 1 und 3, § 91 Abs. 1, § 92 Abs. 1a, § 94 Abs. 5 Z 1, § 97 Abs. 6, § 98 Abs. 2, § 101 Abs. 2, § 103 Abs. 2, 3 und 5 Z 1, § 105 Abs. 1, 5 und 11, § 106 Abs. 3b, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, 3a und 4, § 114 Abs. 2 und 3, § 115 Abs. 1, § 118 Abs. 3, 4, 5 und 9 bis 11, § 119 samt Überschrift, § 120 Abs. 1, § 122 Abs. 4, § 123 Abs. 2, § 124 Abs. 2, § 128 Abs. 2, § 130, § 131 Abs. 1, 2 und 4, § 134 Abs. 2a, § 136 Abs. 6 und 8, § 138 Abs. 1, § 139 Z 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 146 Abs. 2a, § 147 Abs. 5 bis 6, § 149 Abs. 1, 2 und 4, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2 und 3, § 154 Abs. 2a und § 155 Abs. 6 und 8 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1995.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
