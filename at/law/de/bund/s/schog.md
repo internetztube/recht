@@ -186,6 +186,13 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (4) Die Höheren Internatsschulen können auch als Anstalten für Knaben oder als Anstalten für Mädchen geführt werden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 327/1988)
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR12118450","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
+
+§ 41. Reifeprüfung.
+(1) Der Bildungsgang der allgemeinbildenden höheren Schulen wird durch die Reifeprüfung abgeschlossen.
+(2) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung aus den Unterrichtsgegenständen Latein, Griechisch oder Darstellende Geometrie abzulegen sind.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12118451","since":"1963-09-01"} -->
 
@@ -403,6 +410,21 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 **§ 116. Berufspädagogische Akademien des Bundes**
 Die öffentlichen Berufspädagogischen Akademien führen die Bezeichnung „Berufspädagogische Akademien des Bundes“. Zur näheren Kennzeichnung kann neben dieser Bezeichnung die Abteilung angeführt werden.
 
+## § 117
+<!-- {"label":"§ 117","id":"NOR12118528","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
+
+**§ 117. Kuratorien der Berufspädagogischen Akademien des Bundes**
+(1) An jeder Berufspädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Berufspädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsvorstände und der Lehrer der Berufspädagogischen Akademie sowie die Beratung des Direktors obliegen.
+(2) Dem Kuratorium haben als Mitglieder anzugehören:
+- a) mit beschließender Stimme:
+der Präsident des Landesschulrates (der Amtsführende Präsident des Landesschulrates), in dessen örtlichem Zuständigkeitsbereich die Berufspädagogische Akademie des Bundes liegt, als Vorsitzender und zehn weitere vom Kollegium des Landesschulrates zu bestellende Mitglieder;
+- b) mit beratender Stimme:
+der Amtsdirektor des Landesschulrates, der (die) für die berufsbildenden Schulen zuständige(n) Landesschulinspektor(en), der Direktor der Berufspädagogischen Akademie des Bundes und vier weitere vom Lehrerkollegium der Berufspädagogischen Akademie des Bundes aus seiner Mitte zu entsendende Lehrer sowie zwei Vertreter der Studierenden und je ein Vertreter der Kammer der gewerblichen Wirtschaft und der Arbeiterkammer des betreffenden Bundeslandes.
+(3) Die nach Abs. 2 lit. a stimmberechtigten Mitglieder des Kuratoriums sind nach dem Stärkeverhältnis der Parteien im Landtag zu bestellen. Für jedes stimmberechtigte Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen.
+(4) Zur Beschlußfassung im Kuratorium ist die Anwesenheit von mindestens der Hälfte der nach Abs. 2 lit. a stimmberechtigten Mitglieder des Kuratoriums erforderlich. Jedem stimmberechtigten Mitglied kommt eine Stimme zu. Eine Übertragung der Stimme auf eine andere Person ist unzulässig und unwirksam. Die Beschlüsse werden mit absoluter Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(5) Der Amtsführende Präsident des Landesschulrates ist berechtigt, an den Sitzungen des Kuratoriums, in denen der Landeshauptmann als Präsident des Landesschulrates den Vorsitz führt, mit beratender Stimme teilzunehmen.
+(6) Die näheren Bestimmungen über die Entsendung der Mitglieder, die Beratung, die Beschlußfassung, das Zusammentreten und die Geschäftsbehandlung der Kuratorien der Berufspädagogischen Akademien des Bundes sind vom Bundesminister für Unterricht und Kunst durch eine Verordnung über die Geschäftsordnung der Kuratorien der Berufspädagogischen Akademien des Bundes festzusetzen.
+
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12118529","since":"1978-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
 
@@ -425,6 +447,22 @@ Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgrei
 (2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 (3) Der Unterricht in den Klassen der Übungsvolksschule und der Übungssonderschule mit der Volksschule vergleichbarer Organisationsform ist, von einzelnen Gegenständen abgesehen, durch Klassenlehrer zu erteilen. Der Unterricht in den Klassen der Übungshauptschule und der Übungssonderschule mit der Hauptschule vergleichbarer Organisationsform ist durch Fachlehrer zu erteilen.
 (4) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12118535","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
+
+§ 124. Pädagogische Akademien des Bundes.
+(1) Die öffentlichen Pädagogischen Akademien haben die Bezeichnung „Pädagogische Akademien des Bundes“ unter Anführung des Bundeslandes, in dem sie errichtet sind, zu führen.
+(2) An jeder Pädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Pädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsvorstände und der Lehrer der Pädagogischen Akademie sowie die Beratung des Direktors obliegen.
+(3) Dem Kuratorium haben als Mitglieder anzugehören:
+- a) mit beschließender Stimme:
+Der Präsident des Landesschulrates (der Amtsführende Präsident des Landesschulrates) als Vorsitzender und zehn weitere vom Kollegium des Landesschulrates zu bestellende Mitglieder;
+- b) mit beratender Stimme:
+Der Amtsdirektor des Landesschulrates, der (die) für die Volks-, Haupt- und Sonderschulen zuständige(n) Landesschulinspektor(en), der Direktor der Pädagogischen Akademie des Bundes und drei weitere vom Lehrerkollegium der Pädagogischen Akademie des Bundes aus seiner Mitte zu entsendende Lehrer sowie zwei Vertreter der Studierenden.
+(4) Die nach Abs. 3 lit. a stimmberechtigten Mitglieder des Kuratoriums sind nach dem Stärkeverhältnis der Parteien im Landtag zu bestellen. Für jedes stimmberechtigte Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen.
+(5) Zur Beschlußfassung im Kuratorium ist die Anwesenheit von mindestens der Hälfte der nach Abs. 3 lit. a stimmberechtigten Mitglieder des Kuratoriums erforderlich. Jedem stimmberechtigten Mitglied kommt eine Stimme zu. Eine Übertragung der Stimme auf eine andere Person ist unzulässig und unwirksam. Die Beschlüsse werden mit absoluter Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(6) Der Amtsführende Präsident des Landesschulrates ist berechtigt, an den Sitzungen des Kuratoriums, in denen der Landeshauptmann als Präsident des Landesschulrates den Vorsitz führt, mit beratender Stimme teilzunehmen.
+(7) Die näheren Bestimmungen über die Entsendung der Mitglieder, die Beratung, die Beschlußfassung, das Zusammentreten und die Geschäftsbehandlung der Kuratorien der Pädagogischen Akademien des Bundes sind vom Bundesministerium für Unterricht durch eine Verordnung über die Geschäftsordnung der Kuratorien der Pädagogischen Akademien des Bundes festzusetzen.
 
 ## § 126a
 <!-- {"label":"§ 126a","id":"NOR12118538","since":"1983-09-01"} -->
@@ -469,6 +507,24 @@ Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgrei
 
 **§ 130.**
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
+
+## § 131b
+<!-- {"label":"§ 131b","id":"NOR12118545","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
+
+**Schulversuche zur Differenzierung an Hauptschulen**
+§ 131b. (1) An Hauptschulen sind Formen der Differenzierung im Hinblick auf die Leistungsfähigkeit der Schüler zu erproben, die gegenüber der Leistungsdifferenzierung an den Hauptschulen gemäß den §§ 16 ff. in flexiblerer Form gestaltet werden.
+(2) Durch Schulversuche gemäß Abs. 1 darf kein zusätzlicher finanzieller Aufwand gegenüber der Hauptschule im Regelschulwesen entstehen.
+(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Hauptschulen betreffen, gilt § 7 mit der Maßgabe, daß derartige Schulversuche 10% der Anzahl der Klassen an öffentlichen Hauptschulen im jeweiligen Bundesland nicht übersteigen dürfen; gleiches gilt sinngemäß für private Hauptschulen mit Öffentlichkeitsrecht.
+
+## § 131d
+<!-- {"label":"§ 131d","id":"NOR12118547","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
+
+§ 131d. (1) Abweichend von der Voraussetzung für die Aufnahme in eine Pädagogische Akademie gemäß § 121 erster Satz können auch Absolventen der Bildungsanstalt für Arbeitslehrerinnen in die Pädagogische Akademie aufgenommen werden, die einen Vorbereitungslehrgang gemäß Abs. 2 erfolgreich abgeschlossen haben.
+(2) An Pädagogischen Akademien und Pädagogischen Instituten kann bei Bedarf nach Maßgabe der folgenden Bestimmungen in den Schuljahren 1986/87 bis 1991/92 ein Vorbereitungslehrgang geführt werden:
+- 1. Der Vorbereitungslehrgang hat in einem zweisemestrigen Bildungsgang Personen mit der Befähigungsprüfung für Arbeitslehrerinnen auf das Lehramtsstudium an der Pädagogischen Akademie vorzubereiten.
+- 2. Im Lehrplan (§ 6) des Vorbereitungslehrganges sind als Pflichtgegenstände vorzusehen: Religion, Humanwissenschaften, Deutsch, Mathematik, Biologie und Umweltkunde, Physik, Chemie sowie alternativ ein erweiterter Unterricht in Deutsch oder in Mathematik. Ferner ist in diesem Lehrplan als Freigegenstand Lebende Fremdsprache vorzusehen.
+(3) Für Absolventen des Vorbereitungslehrganges, die den Studiengang für das Lehramt an Volksschulen besuchen, entfallen die mit der Ausbildung für Werkerziehung (textiler Bereich) zusammenhängenden Pflichtgegenstände und für jene, die den Studiengang für das Lehramt an Hauptschulen oder Polytechnischen Lehrgängen besuchen, entfällt der Pflichtgegenstand gemäß § 120 Abs. 3 lit. b und die diesem entsprechenden Fachdidaktiken; sie sind jedoch zum Besuch dieser Pflichtgegenstände berechtigt.
+(4) Die erfolgreiche Ablegung einer Lehramtsprüfung an einer Pädagogischen Akademie nach dem Besuch eines Vorbereitungslehrganges berechtigt zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
