@@ -13,7 +13,7 @@ language_status: "official"
 # Bgld. Klärschlamm- und Müllkompostverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12004082","since":"1991-10-01"} -->
+<!-- {"label":"§ 1","id":"LBG40001186","since":"2001-02-09","amended_by":"LGBl. Nr. 4/2001"} -->
 
 **§ 1**
 **Beschaffenheit des Klärschlammes und des Müllkompostes**
@@ -25,21 +25,20 @@ Wassergehalt, Trockensubstanz, organische Substanz, Gesamt-Stickstoff, Organisch
 Glührückstand, abbaubare organische Substanz (AOS), pflanzenverfügbares Kalium und Phosphat, Carbonate, Bor (heißwasserlöslich), Wasserkapazität, Feuchtdichte, Pflanzenverträglichkeit, Ballaststoffgehalt (Überkorn, Glas, Kunststoff, Eisen, andere Metalle), Leitfähigkeit.
 (5) Probenentnahme, Probenvorbereitung und Untersuchung sind nach den in Anlage A angeführten Verfahren vorzunehmen.
 (6) Über das Untersuchungsergebnis ist ein Zeugnis nach dem Muster der Anlage B zu erstellen.
-(7) Die Zeiträume, in denen Klärschlamm zu untersuchen ist, werden bei Abwasserreinigungsanlagen je nach Ausbaugröße wie folgt festgelegt:
-51 - 500 Einwohnergleichwerte (EGW): alle 3 Jahre
-501 - 10.000 EGW: jährlich
-10.001 - 50.000 EGW: halbjährlich
-von mehr als 50.000 EGW: vierteljährlich
+(7) Die Zeiträume, in denen Klärschlamm zu untersuchen ist, werden bei Abwasserreinigungsanlagen je nach Ausbaugröße, angegeben in Einwohnerwerten (EW60), wie folgt festgelegt:
+bis 5.000 EW60: jährlich
+5.001 - 50.000 EW60: halbjährlich
+mehr als 50.000 EW60: vierteljährlich
 (8) Sind stark schwankende Belastungen des Klärschlammes durch gewerbliche und industrielle Betriebe bzw. durch Neuanschluß eines für die Klärschlammqualität maßgeblichen Indirekteinleiters zu erwarten, so hat die Behörde kürzere Untersuchungszeiträume anzuordnen.
 (9) Die Untersuchungen bei Kompostierungsanlagen mit einer Kapazität von mehr als 5000 Tonnen pro Jahr sind in einem Abstand von höchstens drei Monaten durchzuführen, sonst im Abstand von einem Jahr
-(10) Klärschlamm und Müllkompost, die zum Aufbringen auf landwirtschaftliche Böden geeignet sind, sind auf Grund ihrer Schadstoffgehalte den Güteklassen I oder II (§ 3 Abs. 1 und 3) zuzuordnen. Klärschlamm und Müllkompost der Güteklasse I können gemäß § 10 Abs. 2 Bgld. Bodenschutzgesetz, LGBl. Nr. 87/1990 wie Dünger verwendet werden; eine Untersuchung gemäß § 2 ist in diesen Fällen nicht erforderlich.
+(10) Klärschlamm und Müllkompost, die zum Aufbringen auf landwirtschaftliche Böden geeignet sind, sind auf Grund ihrer Schadstoffgehalte den Güteklassen I und II (§ 3 Abs. 1 und 3) zuzuordnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12004083","since":"1991-10-01"} -->
+<!-- {"label":"§ 2","id":"LBG40001187","since":"2001-02-09","amended_by":"LGBl. Nr. 4/2001"} -->
 
 **§ 2**
 **Beschaffenheit der Aufbringungsfläche**
-(1) Landwirtschaftliche Böden, auf denen erstmalig Klärschlamm oder Müllkompost der Güteklasse II (§ 3 Abs. 1 und 3) aufgebracht werden soll, sind auf folgende Parameter des Oberbodens zu untersuchen:
+(1) Landwirtschaftliche Böden, auf denen erstmalig Klärschlamm oder Müllkompost aufgebracht werden soll, sind auf folgende Parameter des Oberbodens zu untersuchen:
 organische Substanz (Humusgehalt), pflanzenverfügbares Phosphat, pflanzenverfügbares Kalium pflanzenverfügbares Magnesium, Carbonate, Kalkbedarf (bei pH-Wert unter 6), austauschbare Kationen (Calcium, Magnesium, Kalium, Natrium), lösliche Mikronährstoffe (Eisen, Mangan, Kupfer, Zink, Bor) und Gesamtgehalte von Eisen, Mangan, Kupfer, Zink, Blei, Cadmium, Chrom, Nickel, Quecksilber, sowie pH-Wert, Dichte und Wassergehalt; bei Aufbringung von Müllkompost zusätzlich Leitfähigkeit.
 (2) Landwirtschaftliche Böden sind vor jedem weiteren Aufbringen von Klärschlamm oder Müllkompost der Güteklasse II zu untersuchen, sofern die letzte Untersuchung mehr als 10 Jahre zurückliegt oder seit der letzten Bodenuntersuchung mehr als 15 t Trockensubstanz pro Hektar aufgebracht wurden.
 Diese Untersuchung hat nur mehr folgende Parameter zu umfassen:
@@ -49,51 +48,48 @@ Bei der Aufbringung von Müllkompost der Güteklasse II ist zusätzlich auf die 
 (4) Über das Untersuchungsergebnis ist ein Gutachten nach dem Muster der Anlage C zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12004084","since":"1991-10-01"} -->
+<!-- {"label":"§ 3","id":"LBG40001188","since":"2001-02-09","amended_by":"LGBl. Nr. 4/2001"} -->
 
 **§ 3**
 **Zulässige Grenzwerte im Klärschlamm, Müllkompost und Boden**
 (1) Im Klärschlamm, der auf landwirtschaftlichen Böden aufgebracht werden soll, darf der Schadstoffgehalt, ausgenommen bei Zink (Abs. 2), keinen der nachfolgend angeführten Grenzwerte um mehr als 10 % überschreiten. Bei derartigen Überschreitungen muß aber der Mittelwert der Schadstoffgehalte der letzten drei Untersuchungen (§ 1 Abs. 7) unter den nachstehend angeführten Grenzwerten liegen:
-Güteklasse I Güteklasse II
-Zink ............. 1000 2000 mg/kg Trockensubstanz
-Kupfer ........... 100 500 mg/kg Trockensubstanz
-Chrom ............ 100 500 mg/kg Trockensubstanz
-Blei ............. 100 500 mg/kg Trockensubstanz
-Nickel ........... 60 100 mg/kg Trockensubstanz
-Cadmium .......... 2 10 mg/kg Trockensubstanz
-Quecksilber ...... 2 10 mg/kg Trockensubstanz
+| Güteklasse I | Güteklasse II |
+| Zink ................... | 1000 | 2000 mg/kg | Trockensubstanz |
+| Kupfer ............... | 300 | 500 mg/kg | Trockensubstanz |
+| Chrom ............... | 100 | 500 mg/kg | Trockensubstanz |
+| Blei .................... | 100 | 500 mg/kg | Trockensubstanz |
+| Nickel ................ | 60 | 100 mg/kg | Trockensubstanz |
+| Cadmium ........... | 2 | 10 mg/kg | Trockensubstanz |
+| Quecksilber ........ | 2 | 10 mg/kg | Trockensubstanz |
 (2) Bei Klärschlamm der Güteklasse II darf der Zinkgehalt den in Abs. 1 angeführten Grenzwert um höchstens 50 % überschreiten, wenn bei der Aufbringung (§ 6 Abs. 3) die Aufbringungsmenge so weit eingeschränkt wird, daß die Schadstofffracht den im § 4 Abs. 1 angeführten Wert nicht überschreitet.
 (3) Im Müllkompost, der auf landwirtschaftlichen Böden aufgebracht werden soll, darf der Schadstoffgehalt keinen der nachfolgend angeführten Grenzwerte um mehr als 10 % überschreiten. Bei derartigen Überschreitungen muß aber der Mittelwert der Schadstoffgehalte der letzten drei Untersuchungen (§ 1 Abs. 9) unter den nachstehend angeführten Grenzwerten liegen.
-Güteklasse I Güteklasse II (gem. ÖNORM
-S 2022 vom 1.6.1989)
-Zink ............. 210 1000 mg/kg Trockensubstanz
-Kupfer ........... 70 400 mg/kg Trockensubstanz
-Chrom ............ 70 150 mg/kg Trockensubstanz
-Blei ............. 70 500 mg/kg Trockensubstanz
-Nickel ........... 42 100 mg/kg Trockensubstanz
-Cadmium .......... 0,7 4 mg/kg Trockensubstanz
-Quecksilber ...... 0,7 4 mg/kg Trockensubstanz
+| Güteklasse I | Güteklasse II (gem. ÖNORM S 2022 vom 1.6.1989) |
+| Zink .................. | 210 | 1000 mg/kg | Trockensubstanz |
+| Kupfer .............. | 70 | 400 mg/kg | Trockensubstanz |
+| Chrom .............. | 70 | 150 mg/kg | Trockensubstanz |
+| Blei .................. | 70 | 500 mg/kg | Trockensubstanz |
+| Nickel .............. | 42 | 100 mg/kg | Trockensubstanz |
+| Cadmium ......... | 0,7 | 4 mg/kg | Trockensubstanz |
+| Quecksilber ...... | 0,7 | 4 mg/kg | Trockensubstanz |
 Die Grenzwerte bei Güteklasse I beziehen sich auf einen Glühverlust (GV) von 30 %. Die tatsächlichen Meßwerte sind wie folgt umzurechnen:
-Gemessener Gehalt x 70
-Maßgebender Gehalt bei 30 % GV = ----------------------
-Glührückstand in %
+| Maßgebender Gehalt bei 30 % GV = | Gemessener Gehalt x 70 |
+| Glührückstand in % |
 (4) Klärschlamm und Müllkompost gilt bei der Aufbringung auf Wiesen und Weiden dann als seuchenhygienisch unbedenklich (als hygienisiert), wenn
 - - pro g Schlamm bzw. Müllkompost nicht mehr als 1000 Enterobakteriaceen nachweisbar sind,
 - - 1 g Schlamm bzw. Müllkompost frei von Salmonellen ist und
 - - keine ansteckungsfähigen Wurmeier vorhanden sind.
 (5) Durch die Aufbringung von Klärschlamm oder Müllkompost darf der Schadstoffgehalt der Aufbringungsfläche folgende Werte nicht überschreiten:
-Grenzwerte für Schadstoffe im Boden
-Zink ............... 300 mg/kg Trockensubstanz
-Kupfer ............. 100 mg/kg Trockensubstanz
-Chrom .............. 100 mg/kg Trockensubstanz
-Blei ............... 100 mg/kg Trockensubstanz
-Nickel ............. 60 mg/kg Trockensubstanz
-Cadmium ............ 2 mg/kg Trockensubstanz
-Quecksilber ........ 1,5 mg/kg Trockensubstanz
-Die Grenzwerte gelten für den Schadstoffgehalt einer Mischprobe der obersten 20 cm des untersuchten mineralischen Bodens, die in Umluft von 40 ºC bis zur Gewichtkonstanz getrocknet wurde. Bei Böden, die tiefer als 20 cm gepflügt wurden, ist das Ergebnis der Untersuchungen wie folgt zu korrigieren:
-Gemessener Gehalt x Tiefe der Pflügung in cm
-Maßgebender Gehalt = -------------------------------------------
-20 cm
+| Grenzwerte für Schadstoffe im Boden |
+| Zink .................. | 300 | mg/kg | Trockensubstanz |
+| Kupfer .............. | 100 | mg/kg | Trockensubstanz |
+| Chrom .............. | 100 | mg/kg | Trockensubstanz |
+| Blei .................. | 100 | mg/kg | Trockensubstanz |
+| Nickel .............. | 60 | mg/kg | Trockensubstanz |
+| Cadmium ......... | 2 | mg/kg | Trockensubstanz |
+| Quecksilber ..... | 1,5 | mg/kg | Trockensubstanz |
+Die Grenzwerte gelten für den Schadstoffgehalt einer Mischprobe der obersten 25 cm des untersuchten mineralischen Bodens, die in Umluft von 40° C bis zur Gewichtskonstanz getrocknet wurde. Bei Böden, die tiefer als 25 cm gepflügt wurden, ist das Ergebnis der Untersuchungen wie folgt zu korrigieren:
+| Maßgebender Gehalt = | Gemessener Gehalt x Tiefe der Pflügung in cm |
+| 25 cm |
 Bei Dauergrünland beträgt der Untersuchungshorizont 0 bis 10 cm Tiefe.
 
 ## § 4
@@ -155,16 +151,21 @@ In der Übergangszeit bis 31.12.1993 darf stabilisierter einwandfreier Klärschl
 Diese Verordnung tritt am 1. Oktober 1991 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG12004122","since":"1991-10-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40001189","since":"2001-02-09","amended_by":"LGBl. Nr. 4/2001"} -->
 
-**Anlagen A**
+**Anlage A**
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"LBG40013305","since":"1991-10-01"} -->
 
 **Anlage B**
 
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"LBG40013310","since":"2001-02-09","amended_by":"LGBl. Nr. 4/2001"} -->
+
+**Anlage C**
+
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40013308","since":"1991-10-01"} -->
+<!-- {"label":"Anl. 4","id":"LBG40013311","since":"2001-02-09","amended_by":"LGBl. Nr. 4/2001"} -->
 
 **Anlage D**
