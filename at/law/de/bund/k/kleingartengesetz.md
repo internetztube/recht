@@ -140,10 +140,10 @@ language_status: "official"
 (6) Wenn ein Unterpächter, dem nur aus dem Grunde des Abs. 2 lit. a gekündigt wurde und den an dem Zahlungsrückstand kein grobes Verschulden trifft, vor Schluß der der Entscheidung des Gerichtes erster Instanz unmittelbar vorangehenden Verhandlung den geschuldeten Betrag entrichtet, ist die Kündigung aufzuheben. Der Unterpächter hat jedoch dem Generalpächter die Kosten des Verfahrens zu ersetzen, soweit ihn ohne seine Zahlung eine Kostenersatzpflicht getroffen hätte. Ist die Höhe des geschuldeten Betrages strittig, so hat das Gericht vor Schluß der Verhandlung darüber durch Beschluß zu entscheiden. Ist jedoch auch die Angemessenheit des Unterpachtzinses strittig, so hat das Gericht das Verfahren zu unterbrechen und die Entscheidung der Bezirksverwaltungsbehörde (§ 11 Abs. 4) einzuholen; nach Rechtskraft dieser Entscheidung hat es das unterbrochene Verfahren von Amts wegen aufzunehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40265150","since":"1959-01-10"} -->
+<!-- {"label":"§ 13","id":"NOR12146558","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 § 13. (1) Die Bestimmungen des § 12 Abs. 6 finden sinngemäß Anwendung auf Rechtsstreitigkeiten wegen Aufhebung der Unterpacht und Räumung des Pachtgegenstandes, wenn der Klageanspruch darauf gegründet ist, daß der Unterpächter nach erfolgter Einmahnung mit der Bezahlung des Pachtzinses dergestalt säumig war, daß er mit Ablauf des Termins den rückständigen Pachtzins nicht vollständig entrichtet hatte (§ 1118 ABGB.).
-(2) In Kündigungsstreitigkeiten aus Unterpachtverhältnissen, auf welche die Bestimmungen dieses Bundesgesetzes Anwendung finden, ist gegen ein bestätigendes Urteil des Berufungsgerichtes die Revision nur aus dem im § 503 Z. 4 ZPO. bezeichneten Grund und nur dann zulässig, wenn sie entweder im Urteile des Berufungsgerichtes als zulässig erklärt wurde oder wenn der Fall des § 502 Abs. 5 ZPO. gegeben ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 135/1983)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12146559","since":"1959-01-10"} -->
