@@ -52,6 +52,15 @@ Ernennung der richterlichen und staatsanwaltschaftlichen Beamten.
 §. 18.
 Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlichen Beamten werden durch das gegenwärtige Gesetz nicht berührt.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR12000097","since":"1959-05-22","amended_by":"BGBl. Nr. 126/1959"} -->
+
+Anzeige von Ausschließungs- und Befangenheitsgründen
+§. 22.
+Ein Richter oder richterlicher Hilfsbeamter, dem ein Verhältnis bekannt wird, das ihn im gegebenen Falle nach dem Gesetze von der Ausübung richterlicher Geschäfte ausschließt, hat dieses dem Vorsteher des Gerichtes (vorgesetzten Beamten der Staatsanwaltschaft) unverzüglich anzuzeigen. Erscheint der Vorsteher eines Gerichtes ausgeschlossen, so hat er davon seinem Stellvertreter, falls es aber an einem Stellvertreter fehlt oder durch das Ausscheiden des Vorstehers das Gericht beschlußunfähig würde, dem Vorsteher des übergeordneten Gerichtes Mittheilung zu machen.
+In gleicher Weise haben Richter und diejenigen richterlichen Hilfsbeamten, welchen die Besorgung der Geschäfte eines beauftragten oder ersuchten Richters in bürgerlichen Rechtssachen übertragen ist, von den Gründen Mittheilung zu machen, welche ihre Ablehnung wegen Besorgnis der Befangenheit zu rechtfertigen geeignet sind.
+Infolge einer solchen Mittheilung ist eine gerichtliche Entscheidung über das Vorhandensein des Ausschließungs- oder Befangenheitsgrundes (§. 74 der Strafprocessordnung; §§. 23 bis 25 der Jurisdictionsnorm) zu erwirken.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12000098","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
@@ -70,6 +79,12 @@ Gerichte Bezirksgerichte.
 §. 24.
 Jedes Bezirksgericht ist mit einem Bezirksrichter (Vorsteher des Bezirksgerichtes) und der erforderlichen Anzahl von Einzelrichtern besetzt; außerdem sind nach Bedarf richterliche Hilfsbeamte zu bestellen.
 Als Vorsteher der Bezirksgerichte können aus dem Status der Bezirksrichter, und zwar auch für mehr als ein Drittheil der für jeden Oberlandesgerichtssprengel jeweilig systemisierten Bezirksrichterstellen (Gesetz vom 3. Juni 1894, R. G. Bl. Nr. 106, betreffend die Einreihung eines Theiles der Bezirksrichter in die VII. Rangsclasse), Landesgerichtsräthe bestellt werden.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12000103","since":"1959-05-22"} -->
+
+§. 28.
+(Anm.: Aufgehoben durch Abs. 1 BG, BGBl. Nr. 126/1959)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12000104","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
