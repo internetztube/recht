@@ -398,6 +398,14 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 **Teilnahme des Betriebsinhabers und der überbetrieblichen Interessenvertretungen**
 § 48. Die Betriebs-(Gruppen-, Betriebshaupt)versammlungen sind nicht öffentlich. Jede zuständige freiwillige Berufsvereinigung und die zuständige gesetzliche Interessenvertretung der Arbeitnehmer sind berechtigt, zu allen Betriebsversammlungen Vertreter zu entsenden. Der Betriebsinhaber oder sein Vertretern im Betrieb kann auf Einladung der Einberufer an der Betriebsversammlung teilnehmen. Der Zeitpunkt und die Tagesordnung sind rechtzeitig schriftlich mitzuteilen.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12097017","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+
+Stimmberechtigung und Beschlußfassung
+§ 49. (1) In der Betriebs-(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 18. Lebensjahr vollendet hat, am Tage der Betriebsversammlung im Betrieb beschäftigt ist und nicht gemäß §§ 23 und 24 der Nationalrats-Wahlordnung 1971, BGBl. Nr. 194, vom Wahlrecht zum Nationalrat ausgeschlossen ist. Heimarbeiter sind nur dann stimmberechtigt, wenn sie im Sinne des § 27 Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, regelmäßig beschäftigt werden.
+(2) Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Arbeitnehmer erforderlich. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Beschlüsse über die Enthebung des Betriebsrates (§ 42 Abs. 1 Z 4) oder eines Betriebsratsmitgliedes (§ 42 Abs. 2) bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Beschlüsse über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 bedürfen der Mehrheit von zwei Drittel der für die Wahl des jeweiligen Gruppenbetriebsrates aktiv Wahlberechtigten. Abstimmungen über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 und über Enthebungen haben geheim zu erfolgen.
+(3) Ist bei Beginn der Betriebsversammlung weniger als die Hälfte der stimmberechtigten Arbeitnehmer anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsversammlung ohne Rücksicht auf die Zahl der anwesenden stimmberechtigten Arbeitnehmer beschlußfähig. Diese Bestimmung gilt nicht in den Fällen der §§ 40 Abs. 3 und 42 Abs. 1 Z 3 bis 5 und 8. Wurde eine Betriebsversammlung gemäß § 45 Abs. 2 Z 2 von einer freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer einberufen, so kann die Wahl des Wahlvorstandes nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12097018","since":"1974-07-01","amended_by":"BGBl. Nr. 833/1992"} -->
 
@@ -426,6 +434,15 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 (4) Die Wahl des Wahlvorstandes erfolgt durch Handerheben der wahlberechtigten Arbeitnehmer in der Betriebs(Gruppen)versammlung. Die Betriebs(Gruppen)versammlung kann auch beschließen, die Wahl des Wahlvorstandes mittels Stimmzettels vorzunehmen. Als gewählt gelten die Kandidaten jenes Vorschlages, der die meisten Stimmen auf sich vereint. Bei Stimmengleichheit entscheidet das Los. Wird nur ein Vorschlag erstattet, so gelten ohne eine Abstimmung die Kandidaten dieses Vorschlages als gewählt.
 (5) In neuerrichteten Betrieben hat zur Vorbereitung und Durchführung der erstmaligen Wahl eines Betriebsrates die Betriebs(Gruppen)versammlung die Bestellung des Wahlvorstandes binnen vier Wochen nach dem Tage der Aufnahme des Betriebes vorzunehmen.
 
+## § 56
+<!-- {"label":"§ 56","id":"NOR12097024","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+
+Durchführung der Wahl
+§ 56. (1) Der Wahlvorstand hat die Wahlhandlung zu leiten und das Wahlergebnis festzustellen.
+(2) Jeder Wahlberechtigte hat eine Stimme. Die Wahl hat mittels eines vom Wahlvorstand aufzulegenden einheitlichen Stimmzettels zu erfolgen. Das Wahlrecht ist unbeschadet der Bestimmungen des Abs. 3 persönlich auszuüben.
+(3) Wahlberechtigte, die wegen Urlaubs, Karenzurlaubs, Leistung des Präsenzdienstes oder Krankheit am Wahltag an der Leistung der Dienste oder infolge Ausübung ihres Berufes oder aus anderen wichtigen, ihre Person betreffenden Gründen an der persönlichen Stimmabgabe verhindert sind, haben das Recht auf briefliche Stimmabgabe; diese hat im Postweg zu erfolgen.
+(4) In Betrieben (Arbeitnehmergruppen), in denen erstmals ein Betriebsrat gewählt werden soll oder in denen nicht mehr als 150 Arbeitnehmer wahlberechtigt sind, kann der Wahlvorstand beschließen, keinen einheitlichen Stimmzettel aufzulegen. Eine erstmalige Betriebsratswahl liegt dann vor, wenn im selben Betrieb für dieselbe Arbeitnehmergruppe im Zeitraum von sechs Monaten vor der Wahl des Wahlvorstandes kein funktionsfähiger Betriebsrat bestanden hat.
+
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12097025","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -441,6 +458,13 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 - 2. der Wahlvorstand besteht aus einem wahlberechtigten Arbeitnehmer;
 - 3. es bedarf keiner Einreihung von Wahlvorschlägen im Sinne des § 55 Abs. 4. Wurden solche Wahlvorschläge nicht eingebracht, so ist für jedes Betriebsratsmitglied und für jedes Ersatzmitglied ein gesonderter Wahlgang durchzuführen;
 - 4. erreicht keiner der Wahlvorschläge (Wahlwerber) die Mehrheit, so ist ein zweiter Wahlgang durchzuführen. Im zweiten Wahlgang können gültige Stimmen nur für die beiden Wahlvorschläge (Wahlwerber) abgegeben werden, die im ersten Wahlgang die meisten Stimmen erhalten haben. Bei Stimmengleichheit entscheidet das Los.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12097027","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+
+**Anfechtung**
+§ 59. (1) Die einzelnen Wahlberechtigten und jede wahlwerbende Gruppe sind berechtigt, binnen Monatsfrist vom Tage der Mitteilung des Wahlergebnisses an gerechnet, die Wahl beim Gericht anzufechten, wenn wesentliche Bestimmungen des Wahlverfahrens oder leitende Grundsätze des Wahlrechtes verletzt wurden und hiedurch das Wahlergebnis beeinflußt werden konnte. Ein Anfechtungsgrund liegt auch dann vor, wenn einheitliche Stimmzettel nicht aufgelegt werden, obgleich der Wahlvorstand einen Beschluß im Sinne des § 56 Abs. 4 nicht gefaßt hat. Ein Anfechtungsgrund liegt jedoch nicht vor, wenn trotz eines aufgelegten einheitlichen Stimmzettels Wahlberechtigte mittels anderer Stimmzettel wählen.
+(2) Die in Abs. 1 genannten Anfechtungsberechtigten sowie der Betriebsinhaber sind berechtigt, binnen Monatsfrist vom Tage der Mitteilung des Wahlergebnisses an gerechnet, die Wahl beim Gericht anzufechten, wenn die Wahl ihrer Art oder ihrem Umfang nach oder mangels Vorliegens eines Betriebes nicht durchzuführen gewesen wäre.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12097028","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -798,6 +822,13 @@ Betreuung und des Leiters des sicherheitstechnischen Dienstes
 § 104a. (1) Verlangt der Arbeitnehmer vor der Vereinbarung einer einvernehmlichen Auflösung des Arbeitsverhältnisses gegenüber dem Betriebsinhaber nachweislich, sich mit dem Betriebsrat zu beraten, so kann innerhalb von zwei Arbeitstagen nach diesem Verlangen eine einvernehmliche Lösung rechtswirksam nicht vereinbart werden.
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
+## § 106
+<!-- {"label":"§ 106","id":"NOR12097081","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+
+**Anfechtung von Entlassungen**
+§ 106. (1) Der Betriebsinhaber hat den Betriebsrat von jeder Entlassung eines Arbeitnehmers unverzüglich zu verständigen und innerhalb von drei Arbeitstagen nach erfolgter Verständigung auf Verlangen des Betriebsrates mit diesem die Entlassung zu beraten.
+(2) Die Entlassung kann beim Gericht angefochten werden, wenn ein Anfechtungsgrund im Sinne des § 105 Abs. 3 vorliegt und der betreffende Arbeitnehmer keinen Entlassungsgrund gesetzt hat. Die Entlassung kann nicht angefochten werden, wenn ein Anfechtungsgrund im Sinne des § 105 Abs. 3 Z 2 vorliegt und der Betriebsrat der Entlassung innerhalb der in Abs. 1 genannten Frist ausdrücklich zugestimmt hat. § 105 Abs. 4 bis 7 ist sinngemäß anzuwenden.
+
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12097082","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -887,6 +918,25 @@ Staatliche Wirtschaftskommission
 - 5. sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen den Betriebsinhaber, dessen im Betrieb tätige oder anwesende Familienangehörige oder Arbeitnehmer des Betriebes zuschulden kommen läßt, sofern durch dieses Verhalten eine sinnvolle Zusammenarbeit zwischen Betriebsratsmitglied und Betriebsinhaber nicht mehr zu erwarten ist.
 (2) Das Gericht darf der Entlassung nicht zustimmen, wenn nach den besonderen Umständen des Falles dem Betriebsinhaber die Weiterbeschäftigung des Betriebsratsmitgliedes zumutbar ist.
 (3) In den Fällen des Abs. 1 Z 2 und 5 kann die Entlassung des Betriebsratsmitgliedes gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist sie rechtsunwirksam.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12097099","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+
+**Abschnitt 1**
+**Jugendversammlung**
+§124. (1) Die Jugendversammlung besteht aus der Gesamtheit der jugendlichen Arbeitnehmer des Betriebes und der Mitglieder des Jugendvertrauensrates, die nicht jugendliche Arbeitnehmer sind.
+(2) Der Jugendversammlung obliegt:
+- 1. Behandlung von Berichten des Jugendvertrauensrates;
+- 2. Wahl des Wahlvorstandes für die Wahl des Jugendvertrauensrates;
+- 3. Beschlußfassung über die Enthebung des Jugendvertrauensrates.
+(3) Die Jugendversammlung ist vom Jugendvertrauensrat mindestens einmal in jedem Kalenderhalbjahr einzuberufen.
+(4) Besteht kein Jugendvertrauensrat oder ist er funktionsunfähig, so sind zur Einberufung berechtigt
+- 1. der an Lebensjahren älteste stimmberechtigte jugendliche Arbeitnehmer;
+- 2. sofern Betriebsräte errichtet sind, jeder Betriebsrat;
+- 3. jede zuständige freiwillige Berufsvereinigung oder gesetzliche Interessenvertretung der Arbeitnehmer.
+(5) Jeder im Betrieb bestehende Betriebsrat ist berechtigt, durch mindestens einen Vertreter mit beratender Stimme an der Jugendversammlung teilzunehmen.
+(6) In der Jugendversammlung sind alle jugendlichen Arbeitnehmer (§123 Abs.3), sowie die Mitglieder des Jugendvertrauensrates, die nicht jugendliche Arbeitnehmer sind, stimmberechtigt, sofern sie am Tag der Jugendversammlung im Betrieb beschäftigt sind. Heimarbeiter, die jugendliche Arbeitnehmer sind, sind nur dann stimmberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt sind.
+(7) Im übrigen sind auf die Einberufung und Durchführung der Jugendversammlung die Bestimmungen der §§43 Abs.2, 45 Abs.3, 46 bis 48 sowie 49 Abs.2 erster und zweiter Satz, und Abs.3 sinngemäß anzuwenden.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12097102","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -1067,6 +1117,18 @@ Errichtung und Zusammensetzung
 (2) Die Schlichtungsstelle besteht aus einem Vorsitzenden und vier Beisitzern. Der Vorsitzende ist vom Präsidenten des Gerichtshofes auf einvernehmlichen Antrag der Streitteile zu bestellen. Kommt eine Einigung der Streitteile auf die Person des Vorsitzenden innerhalb von zwei Wochen ab Antragstellung (Abs.1) nicht zustande, so ist er auf Antrag eines der Streitteile vom Präsidenten des Gerichtshofes zu bestellen. Die Bestellung hat aus dem Kreise der Berufsrichter zu erfolgen, die bei dem Gerichtshof mit Arbeits- und Sozialrechtssachen befaßt sind. Sie bedarf der Zustimmung des zu Bestellenden.
 (3) Jeder der Streitteile hat zwei Beisitzer namhaft zu machen, davon einen aus einer Beisitzerliste; der zweite Beisitzer soll aus dem Kreise der im Betrieb Beschäftigten namhaft gemacht werden. Hat einer der Streitteile binnen zwei Wochen ab Antragstellung (Abs.1) die Nominierung der Beisitzer nicht vorgenommen, so hat der Präsident des in Betracht kommenden Gerichtshofes sie aus der Liste der Beisitzer jener Gruppe (Arbeitgeber oder Arbeitnehmer), welcher der Säumige angehört, zu bestellen.
 (4) Die Streitteile haben die Einigung auf die Person des Vorsitzenden und die Nominierung der Beisitzer dem Präsidenten des in Betracht kommenden Gerichtshofes mitzuteilen, der den Vorsitzenden der Schlichtungsstelle und die Beisitzer unverzüglich zu bestellen hat.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12097129","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+
+Beisitzerliste
+§ 145. (1) Der Bundesminister für soziale Verwaltung hat auf Grund von Vorschlägen eine Liste der Beisitzer aus dem Kreise der Arbeitgeber und eine Liste der Beisitzer aus dem Kreise der Arbeitnehmer zu erstellen. Bei Erstattung der Vorschläge und Erstellung der Listen ist auf die fachliche Qualifikation der Beisitzer und auf regionale Gesichtspunkte entsprechend Bedacht zu nehmen.
+(2) Die Vorschläge für die Liste der Beisitzer aus dem Kreise der Arbeitgeber sind von der Bundeskammer der gewerblichen Wirtschaft, jene für die Liste der Beisitzer aus dem Kreise der Arbeitnehmer vom Österreichischen Arbeiterkammertag zu erstatten, wobei die Bundeskammer auf Vorschläge der Landeskammern und der Österreichischen Arbeiterkammertag auf Vorschläge der Arbeiterkammern Bedacht zu nehmen haben.
+(2a) Die Aufnahme von Personen in eine der im Abs. 1 genannten Listen erfolgt für eine Amtsdauer von fünf Jahren. Das Amt von Beisitzern, die innerhalb der allgemeinen fünfjährigen Amtsdauer in die Liste aufgenommen werden, endet mit deren Ablauf. Die infolge des Ablaufs der Amtsdauer ausscheidenden Beisitzer haben ihr Amt bis zur Nachbesetzung auszuüben. Eine neuerliche Aufnahme von ausgeschiedenen Beisitzern ist zulässig.
+(3) Hinsichtlich der Erfordernisse zur Aufnahme von Personen in eine der in Abs. 1 genannten Listen ist § 24 ASGG sinngemäß anzuwenden. Der Bundesminister für soziale Verwaltung kann die Aufnahme einer vorgeschlagenen Person in eine Liste nur verweigern, wenn ein gesetzliches Hindernis vorliegt.
+(4) Die Aufnahme von Personen in eine der im Abs. 1 genannten Listen, die Ablehnung der Aufnahme einer vorgeschlagenen Person sowie die Streichung einer Person aus einer Liste vor Ablauf der Amtsdauer hat mit Bescheid zu erfolgen. § 141 Abs. 6 ist sinngemäß anzuwenden.
+(5) Ausfertigungen der Beisitzerlisten sind den mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshöfen (§ 144 Abs. 1), der Bundeskammer der gewerblichen Wirtschaft und dem Österreichischen Arbeiterkammertag sowie binnen zwei Wochen ab Stellung eines Antrages auf Entscheidung der Schlichtungsstelle den Streitteilen zu übermitteln; dies gilt sinngemäß auch für Änderungen derselben.
+(6) Die in Abs. 1 genannten Listen können bei den mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshöfen (§ 144 Abs. 1) während der Amtsstunden von jedermann eingesehen werden.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12097130","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
