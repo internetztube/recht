@@ -405,6 +405,11 @@ A. Abgabenbehörden.
 2. Sachliche Zuständigkeit und Amtsbereich.
 §52. Unbeschadet anderer gesetzlicher Anordnungen sind für die sachliche Zuständigkeit und für den Amtsbereich der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes, BGBl. Nr.18/1975, maßgeblich.
 
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR12057835","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+§52a. Die sachliche Zuständigkeit einer Abgabenbehörde für die Erhebung von Abgaben endet mit dem Zeitpunkt, in dem eine andere Abgabenbehörde von den ihre Zuständigkeit begründenden Voraussetzungen Kenntnis erlangt. Vom Übergang der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen. Solange eine solche Verständigung nicht ergangen ist, können Anbringen auch noch bei der bisher zuständig gewesenen Abgabenbehörde eingebracht werden.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12050421","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
@@ -1136,15 +1141,15 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12054962","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 158","id":"NOR12057836","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **E. Beistandspflicht.**
 §158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Die Beantwortung von Ersuchschreiben gemäß Abs.1 darf mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind.
 (3) Die Dienststellen der Gebietskörperschaften sind ferner verpflichtet, den Abgabenbehörden jede zur Durchführung der Abgabenerhebung dienliche Hilfe zu leisten. Insbesondere haben die Gerichte Abschriften von abgabenrechtlich bedeutsamen Urteilen, Beschlüssen oder sonstigen Aktenstücken nach näherer Anordnung des Bundesministeriums für Justiz, die im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen ist, den zuständigen Abgabenbehörden zu übermitteln.
 (4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das automationsunterstützt geführte Firmenbuch, in das
-automationsunterstützt geführte Zentrale Melderegister und in das
-automationsunterstützt geführte zentrale Gewerberegister zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
+automationsunterstützt geführte zentrale Melderegister, in das
+automationsunterstützt geführte zentrale Gewerberegister und in das automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß §47 Abs.4 des Kraftfahrgesetzes1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1153,9 +1158,9 @@ automationsunterstützt geführte zentrale Gewerberegister zu nehmen. Die Berech
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12057375","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 160","id":"NOR12057837","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
-§160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß §12 Grunderwerbsteuergesetz1987 vorliegt.
+§160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß §12 Grunderwerbsteuergesetz1987 oder §23a Abs.6 Erbschafts- und Schenkungssteuergesetz1955 vorliegt.
 (2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen, oder wenn eine Selbstberechnungserklärung gemäß §10a Abs.6 Kapitalverkehrsteuergesetz vorliegt. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
 (3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs.1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
@@ -1874,10 +1879,10 @@ A. Ordentliche Rechtsmittel.
 § 248. Der nach Abgabenvorschriften Haftungspflichtige kann unbeschadet der Einbringung einer Berufung gegen seine Heranziehung zur Haftung (Haftungsbescheid, § 224, Abs. 1) innerhalb der für die Einbringung der Berufung gegen den Haftungsbescheid offenstehenden Frist auch gegen den Bescheid über den Abgabenanspruch berufen. Beantragt der Haftungspflichtige die Mitteilung des ihm noch nicht zur Kenntnis gebrachten Abgabenanspruches, so gilt § 245 Abs. 2 und 4 sinngemäß.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR12044024","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 249","id":"NOR12057838","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
-§249. (1) Die Berufung ist bei der Abgabenbehörde einzubringen, die den angefochtenen Bescheid erlassen hat. Die Berufung kann jedoch auch bei der zur Entscheidung über die Berufung zuständigen Abgabenbehörde zweiter Instanz oder im Fall einer Änderung der örtlichen Zuständigkeit bei der neu zuständigen Abgabenbehörde eingebracht werden.
-(2) In den Fällen des §248 kann die Berufung gegen den Bescheid über den Abgabenanspruch auch bei der Abgabenbehörde eingebracht werden, die den Haftungsbescheid erlassen hat.
+§ 249. (1) Die Berufung ist bei der Abgabenbehörde einzubringen, die den angefochtenen Bescheid erlassen hat. Die Berufung kann jedoch auch bei der zur Entscheidung über die Berufung zuständigen Abgabenbehörde zweiter Instanz oder im Fall einer Änderung der Zuständigkeit bei der neu zuständigen Abgabenbehörde eingebracht werden.
+(2) In den Fällen des § 248 kann die Berufung gegen den Bescheid über den Abgabenanspruch auch bei der Abgabenbehörde eingebracht werden, die den Haftungsbescheid erlassen hat.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR12044025","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2246,7 +2251,7 @@ B. Sonstige Maßnahmen.
 (2) Eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1985, BGBl. Nr.10; §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) durch Aufhebung des beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof mit Beschwerde angefochtenen Bescheides gemäß den §§299 oder 300 darf in jedem Abgabenverfahren nur einmal erfolgen.
 
 ## § 303
-<!-- {"label":"§ 303","id":"NOR12044078","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 303","id":"NOR12057839","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 2. Wiederaufnahme des Verfahrens.
 §303. (1) Dem Antrag einer Partei auf Wiederaufnahme eines durch Bescheid abgeschlossenen Verfahrens ist stattzugeben, wenn ein Rechtsmittel gegen den Bescheid nicht oder nicht mehr zulässig ist und
@@ -2255,7 +2260,7 @@ B. Sonstige Maßnahmen.
 - c) der Bescheid von Vorfragen abhängig war und nachträglich über eine solche Vorfrage von der hiefür zuständigen Behörde (Gericht) in wesentlichen Punkten anders entschieden wurde
 und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens einen im Spruch anders lautenden Bescheid herbeigeführt hätte.
 (2) Der Antrag auf Wiederaufnahme gemäß Abs.1 ist binnen einer Frist von drei Monaten von dem Zeitpunkt an, in dem der Antragsteller nachweislich von dem Wiederaufnahmsgrund Kenntnis erlangt hat, bei der Abgabenbehörde einzubringen, die im abgeschlossenen Verfahren den Bescheid in erster Instanz erlassen hat.
-(3) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag auf Wiederaufnahme des Verfahrens auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung örtlich zuständig ist.
+(3) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag auf Wiederaufnahme des Verfahrens auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung zuständig ist.
 (4) Eine Wiederaufnahme des Verfahrens von Amts wegen ist unter den Voraussetzungen des Abs.1 lit.a und c und in allen Fällen zulässig, in denen Tatsachen oder Beweismittel neu hervorkommen, die im Verfahren nicht geltend gemacht worden sind, und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens einen im Spruch anders lautenden Bescheid herbeigeführt hätte.
 
 ## § 303a
@@ -2295,13 +2300,13 @@ eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 (3) Durch die Aufhebung des die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor seiner Wiederaufnahme befunden hat.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR12057378","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 308","id":"NOR12057840","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 3. Wiedereinsetzung in den vorigen Stand.
 §308. (1) Gegen die Versäumung einer Frist (§§108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die die Abgabenbehörde schon früher für unzureichend befunden hat, um die Verlängerung der versäumten Frist zu bewilligen.
 (3) Der Antrag auf Wiedereinsetzung muß binnen einer Frist von drei Monaten nach Aufhören des Hindernisses bei der Abgabenbehörde, bei der die Frist wahrzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Antrages auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz (§276 Abs.1) bei der Abgabenbehörde erster oder zweiter Instanz eingebracht werden. Spätestens gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
-(4) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag (Abs.2) unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung örtlich zuständig ist.
+(4) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag (Abs.2) unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung zuständig ist.
 (5) (Anm.: aufgehoben durch BGBl. Nr.680/1994)
 
 ## § 309
@@ -2327,13 +2332,13 @@ eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 (3) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat. Soweit die versäumte Handlung erst die Einleitung eines Verfahrens zur Folge gehabt hätte, ist durch die Bewilligung der Wiedereinsetzung die ursprünglich versäumte Handlung als rechtzeitig vorgenommen anzusehen.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR12043720","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 311","id":"NOR12057841","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **C. Entscheidungspflicht.**
 §311. (1) Die Abgabenbehörden sind verpflichtet, über die in Abgabenvorschriften vorgesehenen Anbringen (§85) der Parteien ohne unnötigen Aufschub zu entscheiden.
 (2) Werden Bescheide der Abgabenbehörden erster Instanz der Partei nicht innerhalb einer Frist von sechs Monaten nach Einlangen der Anbringen bekanntgegeben (§97), so geht auf schriftliches Verlangen der Partei die Zuständigkeit zur Entscheidung auf die Abgabenbehörde zweiter Instanz über. Für auf Grund von Abgabenerklärungen zu erlassende Bescheide (§§185 ff.) beträgt die Frist ein Jahr, für Bescheide über die Feststellung der Einheitswerte des Grundbesitzes anläßlich einer Hauptfeststellung drei Jahre. Sind einem Bescheid Entscheidungen zugrunde zu legen, die in einem Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheid zu treffen sind, so beginnt die Frist erst, wenn alle zugrunde zu legenden Bescheide erlassen worden sind.
 (3) Werden Bescheide, die von der Abgabenbehörde erster Instanz gemäß den §§295, 296 oder 298 zu erlassen sind, der Partei nicht innerhalb einer Frist von sechs Monaten nach dem Eintritt der Verpflichtung zu ihrer Erlassung bekanntgegeben (§97), so geht auf schriftliches Verlangen der Partei die Zuständigkeit zur Entscheidung auf die Abgabenbehörde zweiter Instanz über.
-(4) Anträge gemäß Abs.2 oder 3 sind unmittelbar bei der Abgabenbehörde zweiter Instanz einzubringen; sie sind abzuweisen, wenn die Verspätung nicht ausschließlich auf ein Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
+(4) Anträge gemäß Abs.2 oder 3 sind bei der Abgabenbehörde zweiter Instanz einzubringen; sie sind abzuweisen, wenn die Verspätung nicht ausschließlich auf ein Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
 (5) Wurde ein Antrag gemäß Abs.3 gestellt und ist eine Berufung gegen den zu ändernden oder aufzuhebenden Bescheid unerledigt, so darf die Abgabenbehörde zweiter Instanz keine Bescheide gemäß den §§295, 296 oder 298 erlassen.
 
 ## § 312
