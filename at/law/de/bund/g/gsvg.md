@@ -318,7 +318,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 - 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 8,4%, in allen übrigen Fällen 6,3% und
 - 3. gemäß § 14a Abs 2 als Beitrag 6,3%
 der Beitragsgrundlage zu leisten.
-(2) In den Fällen des Abs. 1 ist § 27a anzuwenden.
+(2) In den Fällen des Abs. 1 sind die §§ 27a und 27d anzuwenden.
 
 ## § 14g
 <!-- {"label":"§ 14g","id":"NOR12117776","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
@@ -376,7 +376,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 20. (1) Die Leistungsempfänger bzw. Zahlungsempfänger (§ 75) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Anspruchsberechtigte auf Pensionen aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Waisenpensionen haben während des Pensionsbezuges jede Aufnahme einer Erwerbstätigkeit sowie die Höhe des Erwerbseinkommens und jede Änderung der Höhe des Erwerbseinkommens binnen sieben Tagen zu melden, soweit dies für den Fortbestand und das Ausmaß der Bezugsberechtigung maßgebend ist. Einkommensänderungen, die auf Grund der alljährlichen Rentenanpassung in der Kriegsopfer- und Heeresversorgung bewirkt werden, unterliegen nicht der Anzeigeverpflichtung.
 (2) Abs. 1 gilt auch für Personen,
 - 1. die eine Leistung aus einem Versicherungsfall des Alters, der Erwerbsunfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden;
-- 2. die eine Gleitpension (§ 131b) beziehen, mit der Maßgabe, daß auch das jeweilige Ausmaß der wöchentlichen Arbeitszeit zu melden ist.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12098488","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -522,7 +522,7 @@ soweit dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in de
 - a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
 - b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der monatlichen Höchstbeitragsgrundlage gemäß § 25 Abs. 5 beträgt.
 Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
-(4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag (Zusatzbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatzbeitragssatz) zu bemessen ist.
+(4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag (Zusatz- und Ergänzungsbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatz- und Ergänzungsbeitragssatz) zu bemessen ist.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12116023","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -539,7 +539,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (2) Der Beitrag gemäß Abs. 1 beträgt für Familienangehörige im Sinne des § 10 Abs. 1
 - a) vor Vollendung des 18. Lebensjahres 25 vH,
 - b) nach Vollendung des 18. Lebensjahres 100 vH,
-des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind für pflichtversicherte Pensionisten (§ 3 Abs. 1) die für Pflichtversicherte gemäß § 27 Abs. 1 Z 1 und § 27a geltenden Beitragshundertsätze auf die Pension einschließlich der Zuschüsse und Ausgleichszulagen anzuwenden.
+des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind für pflichtversicherte Pensionisten (§ 3 Abs. 1) die für Pflichtversicherte nach den §§ 27 Abs. 1 Z 1, 27a und 27d geltenden Beitragshundertsätze auf die Pension einschließlich der Zuschüsse und Ausgleichszulagen anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40034689","since":"2002-09-01","amended_by":"BGBl. I Nr. 141/2002"} -->
@@ -752,7 +752,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 § 50. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 113 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 113 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
-mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
+mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt. Handelt es sich um eine erstmalige Anpassung, so ist diese erst mit Wirksamkeit ab 1. Jänner des dem Stichtag (§ 113 Abs. 2) zweitfolgenden Kalenderjahres vorzunehmen; abweichend davon ist für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
 (4) An die Stelle des Betrages der Bemessungsgrundlage aus einem früheren Versicherungsfall tritt der Betrag, der sich aus der Vervielfachung dieser Bemessungsgrundlage mit dem Anpassungsfaktor ergibt, der auf die entzogene (erloschene) Pension im Falle ihrer Weitergewährung anzuwenden gewesen wäre. Sind in zeitlicher Folge mehrere Anpassungsfaktoren anzuwenden, ist die Vervielfachung in der Weise vorzunehmen, daß ihr jeweils der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist. Als Anpassungsfaktor für das Jahr 1990 ist das Produkt der Faktoren 1,030 und 1,010 heranzuziehen.
@@ -1668,7 +1668,8 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 - e) auf Beiträge, die gemäß § 33 Abs. 9 aus Mitteln des Bundes zu tragen sind;
 - f) auf Beiträge, die in den Fällen des § 35a wegen Verletzung der Meldepflicht nach dem Allgemeinen Sozialversicherungsgesetz nachzuzahlen waren, soweit diese Meldepflicht anderen Personen als dem Versicherten selbst obliegt;
 - g) auf Beiträge, die nach der Vorschrift des § 35 Abs. 2 zweiter Satz, Abs. 3 oder 4 entrichtet wurden;
-- h) auf Beiträge, die zur Erhöhung von Leistungen gemäß § 143 führen.
+- h) auf Beiträge, die zur Erhöhung von Leistungen gemäß § 143 führen;
+- i) auf Beiträge nach § 25 Abs. 6a, sofern sie binnen drei Monaten ab Verständigung entrichtet wurden.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12116043","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -1759,11 +1760,10 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 <!-- {"label":"§ 122","id":"NOR40043321","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bemessungsgrundlage**
-§ 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) gemäß Abs. 2 aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen. Liegen in dem genannten Zeitraum vorläufige Beitragsgrundlagen gemäß § 25a, die zum Stichtag noch nicht gemäß § 25 Abs. 6 nachbemessen worden sind, so gelten diese vorläufigen Beitragsgrundlagen als Beitragsgrundlagen gemäß § 25 Abs. 2. Die Bemessungsgrundlage ist auf Cent aufzurunden.
-(2) Für die Bildung der Bemessungsgrundlage gemäß Abs. 1 sind, wenn der (die) Versicherte am Stichtag (§ 113 Abs. 2) das Regelpensionsalter (§ 130 Abs. 1) bereits erreicht hat, die 180 höchsten monatlichen Gesamtbeitragsgrundlagen heranzuziehen. Liegt der Stichtag vor dem Zeitpunkt der Erreichung des Regelpensionsalters, aber
-- 1. nach Vollendung des 64. Lebensjahres bei Männern bzw. des 59. Lebensjahres bei Frauen, so erhöht sich das Ausmaß von 180 für jeden Kalendermonat, der zwischen dem Stichtag und dem Monatsersten nach Erreichung des Regelpensionsalters liegt, um jeweils 1,
-- 2. vor Vollendung des 64. Lebensjahres bei Männern bzw. des 59. Lebensjahres bei Frauen, so erhöht sich das Ausmaß von 180 um 12 und zusätzlich für je zwei vollendete Kalendermonate, die zwischen dem Stichtag und dem Monatsersten nach Erreichung des 64. Lebensjahres bei Männern bzw. des 59. Lebensjahres bei Frauen liegen, um jeweils 1
-bis zum Höchstausmaß von 216. Fällt der Zeitpunkt der Vollendung des 64. Lebensjahres bzw. des 59. Lebensjahres bzw. des Regelpensionsalters auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des zweiten Satzes. Liegen weniger Beitragsmonate vor, so sind die monatlichen Gesamtbeitragsgrundlagen der vorhandenen Beitragsgrundlagen heranzuziehen.
+§ 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 480 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag liegenden Kalenderjahrs, geteilt durch 560. Liegen weniger als 480 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Liegen in dem genannten Zeitraum vorläufige Beitragsgrundlagen nach § 25a, die zum Stichtag noch nicht nach § 25 Abs. 6 nachbemessen worden sind, so gelten diese vorläufigen Beitragsgrundlagen als Beitragsgrundlagen nach § 25 Abs. 2. Die Bemessungsgrundlage ist auf Cent aufzurunden.
+(2) Die Zahl der Gesamtbeitragsgrundlagen nach Abs. 1 vermindert sich, so weit dadurch die Bemessungsgrundlage 180 Beitragsmonate nicht unterschreitet,
+- 1. um Zeiten der Erziehung von Kindern im Sinne des § 116a Abs. 2, wobei höchstens 36 Monate je Kind zu berücksichtigen und § 116a Abs. 3 bis 6 – mit Ausnahme des Abs. 3 erster Satz – entsprechend anzuwenden sind, sowie
+- 2. um die Zahl der während der Zeit einer Familienhospizkarenz nach den §§ 14a und 14b AVRAG erworbenen Beitragsmonate.
 (3) Bei der Anwendung des Abs. 1 bleiben außer Betracht:
   - 1. a) Beitragsmonate nach diesem Bundesgesetz, die vor dem 1. Jänner 1958 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
   - b) Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz, die vor dem 1. Jänner 1956 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
@@ -1774,13 +1774,13 @@ bis zum Höchstausmaß von 216. Fällt der Zeitpunkt der Vollendung des 64. Lebe
 - 5. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, für die aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer an den Dienstgeber ein besonderer Pensionsbeitrag geleistet worden ist, sofern für diese Zeiten ein Überweisungsbetrag nach § 175 dieses Bundesgesetzes bzw. § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. § 167 des Bauern-Sozialversicherungsgesetzes geleistet worden ist;
 - 6. Beitragsmonate der Pflichtversicherung, die Zeiten des Bezuges einer Lehrlingsentschädigung gemäß § 17 des Berufsausbildungsgesetzes enthalten.
 (4) Die Bemessungsgrundlage nach Abs. 1 ist für alle Versicherungsmonate anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt wird.
-(5) Bei Anwendung des Abs. 2 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40043324","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bemessungsgrundlage für Zeiten der Kindererziehung (§ 116a)**
-§ 123. (1) Bemessungsgrundlage für Zeiten der Kindererziehung ist der Richtsatz gemäß § 150 Abs. 1 lit. a bb.
+§ 123. (1) Bemessungsgrundlage für Zeiten der Kindererziehung ist der um 50% erhöhte Richtsatz nach § 150 Abs. 1 lit. a sublit. bb.
 (2) Überschneiden sich Zeiten der Kindererziehung mit Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a des Allgemeinen Sozialversicherungsgesetzes oder einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß den §§ 122 bzw. 126 anzuwenden. Überschneiden sich Zeiten der Kindererziehung mit Monaten einer leistungsunwirksamen Ersatzzeit, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß Abs. 1 anzuwenden.
 (3) Überschneiden sich Zeiten der Kindererziehung und andere Versicherungsmonate mit Ausnahme von Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a des Allgemeinen Sozialversicherungsgesetzes, einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes und einer leistungsunwirksamen Ersatzzeit, wird für diese sich überschneidenden Zeiten die Bemessungsgrundlage gemäß den §§ 122 bzw. 126 und die Bemessungsgrundlage gemäß Abs. 1 zusammengezählt.
 (Anm.: Abs. 4 aufgehoben durch Art. 35 Z 35, BGBl. Nr. 201/1996)
@@ -1911,161 +1911,6 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
-## § 131a
-<!-- {"label":"§ 131a","id":"NOR12098622","since":"1996-09-01","amended_by":"BGBl. Nr. 412/1996"} -->
-
-**Vorzeitige Alterspension bei Arbeitslosigkeit**
-§ 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
-- 1. die Wartezeit (§ 120) erfüllt ist,
-- 2. am Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben sind, wobei die im § 120 Abs. 7 genannten Ersatzzeiten als Beitragszeiten der Pflichtversicherung gelten; hat der (die) Versicherte mindestens 120 Beitragsmonate der Pflichtversicherung erworben, so werden Ersatzmonate nach § 116a dieses Bundesgesetzes, nach den §§ 227a und 228a ASVG und nach § 107a BSVG in vollem Umfang berücksichtigt, und
-- 3. der (die) Versicherte am Stichtag (§ 113 Abs. 2) die Voraussetzung des § 131 Abs. 1 Z 4 erfüllt und innerhalb der letzten fünfzehn Monate vor dem Stichtag (§ 113 Abs. 2) mindestens 52 Wochen wegen Arbeitslosigkeit eine Geldleistung aus der Arbeitslosenversicherung bezogen hat,
-für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetzungen für einen solchen Anspruch haben jedoch Beitragsmonate der freiwilligen Versicherung für die Erfüllung der Wartezeit außer Ansatz zu bleiben.
-(2) Dem Bezug von Geldleistungen aus der Arbeitslosenversicherung stehen gleich
-- 1. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 2 des Allgemeinen Sozialversicherungsgesetzes, ausgenommen der Bezug einer Gleitpension,
-- 2. eine Ersatzzeit gemäß § 227 Abs. 1 Z 6 des Allgemeinen Sozialversicherungsgesetzes,
-- 3. ein Zeitraum von höchstens neun Monaten, für den eine Vergütung aus Anlaß der Beendigung des Dienstverhältnisses (§ 49 Abs. 3 Z 7 des Allgemeinen Sozialversicherungsgesetzes) gewährt wird,
-- 4. Zeiten der Arbeitslosigkeit, für die eine Kündigungsentschädigung oder eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) gebührt,
-- 5. Zeiten des Bezuges von Überbrückungshilfe nach dem Überbrückungshilfegesetz,
-- 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder einer Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
-- 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b des Allgemeinen Sozialversicherungsgesetzes, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
-(2a) Fallen in den Zeitraum der letzten 15 Monate vor dem Stichtag gemäß Abs. 1 Z 3 Monate des Bezuges einer Gleitpension, so verlängert sich der Zeitraum um diese Bezugsmonate.
-(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 131 Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 131 Abs. 2 letzter Satz und Abs. 3 ist anzuwenden.
-(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
-(5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 131b Abs. 1 Z 1 lit. b.
-
-## § 131b
-<!-- {"label":"§ 131b","id":"NOR12098623","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
-
-**Gleitpension**
-§ 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
-  - 1. a) die Voraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeit am Stichtag – erfüllt sind oder
-  - b) die Wartezeit (§ 120) erfüllt ist, am Stichtag mindestens 300 Versicherungsmonate erworben sind, innerhalb der letzten 180 Kalendermonate vor der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens 108 Beitragsmonate der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz vorliegen – wobei die im § 120 Abs. 7 genannten Ersatzzeiten als Beitragszeiten der Pflichtversicherung nach dem ASVG gelten – und seit der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens ein Jahr verstrichen ist;
-- 2. die letzten 24 Kalendermonate vor dem Stichtag Beitragsmonate der Pflichtversicherung oder Ersatzmonate auf Grund von Arbeitslosengeldbezug gemäß § 227 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes oder Ersatzmonate gemäß § 227 Abs. 1 Z 6 des Allgemeinen Sozialversicherungsgesetzes sind;
-- 3. der Antrag auf Gleitpension vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) gestellt wird und gleichzeitig
-  - a) im Falle einer im letzten Jahr vor dem Stichtag ausgeübten unselbständigen Erwerbstätigkeit erklärt wird, welches Ausmaß der wöchentlichen Arbeitszeit in diesem Zeitraum zu leisten war, und
-  - b) nachgewiesen wird, daß Teilzeit im Ausmaß von höchstens 28 Wochenstunden oder – im Fall einer Teilzeitbeschäftigung im letzten Jahr vor dem Stichtag – von höchstens 70% der zuletzt geleisteten Arbeitszeit (lit. a) während des Bezuges der Gleitpension ohne Verpflichtung zur Mehrarbeit über diese Höchstgrenzen hinaus vereinbart worden ist bzw. in Anspruch genommen wird.
-(2) Die Gleitpension gebührt bis zum Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) als Teilpension, deren Höhe wie folgt ermittelt wird:
-- 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der nach § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Wenn das Gesamteinkommen 911,99 € (Anm. 1) nicht übersteigt, gebührt die Teilpension
-  - a) in den Fällen des Abs. 1 Z 1 lit. a im Ausmaß von 80%,
-  - b) in den Fällen des Abs. 1 Z 1 lit. b im Ausmaß von 60%
-der nach § 139 ohne den besonderen Steigerungsbetrag (§ 139) ermittelten Pension; andernfalls ist die nach § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
-- 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 911,99 € (Anm. 1) bis 1 215,99 € (Anm. 2) sind 30%,
-  - b) über 1 215,99 € (Anm. 2) bis 1 519,99 € (Anm. 3) sind 40%,
-  - c) über 1 519,99 € (Anm. 3) bis 1 823,98 € (Anm. 4) sind 50% und
-  - d) über 1 823,98 € (Anm. 4) sind 60%
-dieser Gesamteinkommensteile anzurechnen. Der Anrechnungsbetrag darf jedoch das Ausmaß des Erwerbseinkommens nicht überschreiten.
-- 4. Die Teilpension gebührt jedoch im Ausmaß von mindestens 50% und
-  - a) in den Fällen des Abs. 1 Z 1 lit. a von höchstens 80%,
-  - b) in den Fällen des Abs. 1 Z 1 lit. b von höchstens 60%
-der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension.
-An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
-(3) Der Prozentsatz der Teilpension gemäß Abs. 2 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
-- 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 50;
-- 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
-- 3. auf besonderen Antrag des Gleitpensionisten.
-(4) Für das zulässige Höchstausmaß der Arbeitszeit während des Bezuges der Gleitpension ist die im letzten Jahr vor dem Stichtag überwiegende Tätigkeit maßgebend.
-(5) Für unselbständig Erwerbstätige, auf deren Beschäftigungsverhältnis im letzten Jahr vor dem Stichtag keine zwingenden Arbeitszeitbestimmungen Anwendung gefunden haben oder die im letzten Jahr vor dem Stichtag nicht erwerbstätig waren, ist jenes Ausmaß der höchstzulässigen Teilzeitarbeit während des Bezuges der Gleitpension anzuwenden, das für Versicherte maßgeblich ist, die vor dem Stichtag bei Normalarbeitszeitverpflichtung unselbständig erwerbstätig waren; das gleiche gilt für Zeiten der Ausübung einer versicherungspflichtigen selbständigen Erwerbstätigkeit.
-(6) Wird während des Bezuges von Gleitpension die Arbeitszeit gemäß Abs. 1 Z 3 lit. b auf Grund einer oder mehrerer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeiten im Durchschnitt eines Kalendermonates überschritten oder besteht eine die Pflichtversicherung begründende selbständige Erwerbstätigkeit, so fällt die Gleitpension in diesem Kalendermonat weg. § 131 Abs. 2 letzter Satz ist anzuwenden.
-(7) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. a vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, so gebührt die nach § 139 ermittelte Pension als vorzeitige Alterspension bei langer Versicherungsdauer. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Gleitpension als Teilpension im Ausmaß von bis zu 80% der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
-(8) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. b vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, so besteht Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit erst dann, wenn die Anspruchsvoraussetzungen gemäß § 131a Abs. 1 Z 3 erfüllt sind und bei Anspruch auf Arbeitslosengeld dessen Bezugsdauer erschöpft ist. Die vorzeitige Alterspension bei Arbeitslosigkeit gebührt in der Höhe der für die Gleitpension nach § 139 ermittelten Pension. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Gleitpension als Teilpension im Ausmaß von bis zu 60% der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
-(9) Bei einem Verzicht auf die Gleitpension gemäß Abs. 7 oder Abs. 8 oder bei Erreichung des Regelpensionsalters ist die gemäß § 139 ermittelte Pension nach § 143 zu erhöhen. Sie gebührt ab dem folgenden Monatsersten als (vorzeitige) Alterspension.
-(10) Ein Antrag auf Gleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
-(_____________________
-Anm. 1: gemäß BGBl. II Nr. 611/2003 für 2004: 921,11 €
-gemäß BGBl. II Nr. 531/2004 für 2005: 934,93 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 958,30 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 973,63 €
-gemäß BGBl. II Nr. 359/2007 für 2008: 990,18 €
-gemäß BGBl. II Nr. 7/2009 für 2009: 1 021,87 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 1 037,20 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 1 049,65 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 1 077,99 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 1 108,17 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 134,77 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 154,06 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 1 167,91 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 1 177,25 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 1 196,09 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 1 220,01 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 1 241,97 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 1 260,60 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 1 283,29 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 1 357,72 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 1 489,42 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 1 557,93 €
-gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
-Anm. 2: für 2004: 1 228,15 €
-für 2005: 1 246,57 €
-für 2006: 1 277,73 €
-für 2007: 1 298,17 €
-für 2008: 1 320,24 €
-für 2009: 1 362,49 €
-für 2010: 1 382,93 €
-für 2011: 1 399,53 €
-für 2012: 1 437,32 €
-für 2013: 1 477,56 €
-für 2014: 1 513,02 €
-für 2015: 1 538,74 €
-für 2016: 1 557,20 €
-für 2017: 1 569,66 €
-für 2018: 1 594,77 €
-für 2019: 1 626,67 €
-für 2020: 1 655,95 €
-für 2021: 1 680,79 €
-für 2022: 1 711,04 €
-für 2023: 1 810,28 €
-für 2024: 1 985,88 €
-für 2025: 2 077,23 €
-für 2026: 2 133,32 €
-Anm. 3: für 2004: 1 535,19 €
-für 2005: 1 558,22 €
-für 2006: 1 597,18 €
-für 2007: 1 622,73 €
-für 2008: 1 650,32 €
-für 2009: 1 703,13 €
-für 2010: 1 728,68 €
-für 2011: 1 749,42 €
-für 2012: 1 796,65 €
-für 2013: 1 846,96 €
-für 2014: 1 891,29 €
-für 2015: 1 923,44 €
-für 2016: 1 946,52 €
-für 2017: 1 962,09 €
-für 2018: 1 993,48 €
-für 2019: 2 033,35 €
-für 2020: 2 069,95 €
-für 2021: 2 101,00 €
-für 2022: 2 138,82 €
-für 2023: 2 262,87 €
-für 2024: 2 482,37 €
-für 2025: 2 596,56 €
-für 2026: 2 666,67 €
-Anm. 4: für 2004: 1 842,22€
-für 2005: 1 869,85 €
-für 2006: 1 916,60 €
-für 2007: 1 947,27 €
-für 2008: 1 980,37 €
-für 2009: 2 043,74 €
-für 2010: 2 074,40 €
-für 2011: 2 099,29 €
-für 2012: 2 155,97 €
-für 2013: 2 216,34 €
-für 2014: 2 269,53 €
-für 2015: 2 308,11 €
-für 2016: 2 335,81 €
-für 2017: 2 354,50 €
-für 2018: 2 392,17 €
-für 2019: 2 440,01 €
-für 2020: 2 483,93 €
-für 2021: 2 521,19 €
-für 2022: 2 566,57 €
-für 2023: 2 715,43 €
-für 2024: 2 978,83 €
-für 2025: 3 115,86 €
-für 2026: 3 199,99 €)
-
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40050014","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
@@ -2193,7 +2038,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 <!-- {"label":"§ 141","id":"NOR40043329","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Besonderer Steigerungsbetrag für Beiträge zur Höherversicherung**
-§ 141. (1) Für Beiträge zur Höherversicherung, die für Versicherungszeiten geleistet wurden oder gemäß den §§ 127b und 142 als geleistet gelten, ist ein besonderer Steigerungsbetrag zur Alters(Erwerbsunfähigkeits)pension zu gewähren.
+§ 141. (1) Für Beiträge zur Höherversicherung, die für Versicherungszeiten geleistet wurden oder gemäß den §§ 127b, 142 und 143 als geleistet gelten, ist ein besonderer Steigerungsbetrag zur Alters(Erwerbsunfähigkeits)pension zu gewähren.
 (Anm.: Abs. 2 und 3 aufgehoben durch BGBl. Nr. 336/1993)
 (4) Für die Bemessung des besonderen Steigerungsbetrages gemäß Abs. 1 sind Beiträge zur Höherversicherung, die für vor dem 1. Jänner 1986 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit den ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktoren (§ 47) aufzuwerten. Der besondere Steigerungsbetrag beträgt für Beiträge zur Höherversicherung für Versicherungszeiten aus der Zeit vor dem 1. Jänner 1986 monatlich 1 vH der Beiträge zur Höherversicherung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 336/1993)
@@ -2209,18 +2054,10 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 ## § 143
 <!-- {"label":"§ 143","id":"NOR40043330","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
-§ 143. (1) Wird in den Fällen des § 131b Abs. 9, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist.
-(2) In den Fällen der §§ 131 und 131a, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
-(3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
-- 1. für je zwölf Kalendermonate des Bezuges der Teilpension
-  - a) bei einer Teilpension von mehr als 60% mit dem Faktor 1,01,
-  - b) bei einer Teilpension von 40% bis 60% mit dem Faktor 1,02,
-- 2. für je zwölf Kalendermonate des Wegfalles der Teilpension gemäß § 131b Abs. 6 mit dem Faktor 1,04
-zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 61 Abs. 1 ermittelte Teilpension für die Faktorenzuordnung maßgebend. Ein Rest von weniger als zwölf Monaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des um 1 verminderten Faktors zu errechnen und die Summe dieser Beträge aus den restlichen Monaten um 1 erhöht wird. Der sich ergebende Faktor ist auf fünf Dezimalstellen zu runden.
-(4) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 3 der zum auf den Zeitpunkt der Einstellung der Erwerbstätigkeit oder des Erreichens des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
-(5) Der Hundertsatz des Steigerungsbetrages der Pension ist für je zwölf Kalendermonate des Wegfalls der Pension, in denen eine Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger oder dem Bauern-Sozialversicherungsgesetz bestanden hat, mit dem Faktor 1,015 zu vervielfachen. Abs. 3 dritter und vierter Satz sind anzuwenden.
-(6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
+**Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
+§ 143. (1) Wird neben dem Bezug einer Alterspension eine die Pflichtversicherung nach diesem Bundesgesetz oder dem ASVG oder dem BSVG begründende Erwerbstätigkeit ausgeübt, so gebührt dem (der) Versicherten ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist.
+(2) Für die Bemessung des besonderen Höherversicherungsbetrages sind die auf Grund einer Pflichtversicherung nach Abs. 1 nach dem 31. Dezember 2003 geleisteten Beiträge zur Pensionsversicherung, die auf den (die) Versicherte(n) entfallen, mit einem Faktor zu vervielfachen. Dieser Faktor ist durch Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz nach versicherungsmathematischen Grundsätzen unter Berücksichtigung des Lebensalters bei geschlechtsneutraler Bewertung des Einkommens festzusetzen.
+(3) Der besondere Höherversicherungsbetrag gebührt ab jenem Kalenderjahr, das dem Kalenderjahr der Aufnahme der Erwerbstätigkeit folgt; für jedes weitere Kalenderjahr der Erwerbstätigkeit wird der besondere Höherversicherungsbetrag neu festgesetzt. Die aus der besonderen Höherversicherung zustehende Leistung gebührt ab dem der erstmaligen Festsetzung des besonderen Höherversicherungsbetrages folgenden Kalenderjahr; sie ändert sich entsprechend der jeweiligen Neufestsetzung des besonderen Höherversicherungsbetrages.
 
 ## § 143a
 <!-- {"label":"§ 143a","id":"NOR40050019","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -2334,7 +2171,7 @@ gemäß BGBl. II Nr. 611/2003 für 2004: 1 503,50 €)
 **3. Unterabschnitt**
 **Ausgleichszulage und Wertausgleich**
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
-§ 149. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 151 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 150), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension. Dies gilt nicht im Falle des Bezuges einer Gleitpension.
+§ 149. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 151 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 150), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension.
 (2) Bei Feststellung des Anspruches gemäß Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) unter Bedachtnahme auf § 151 Abs. 4 zu berücksichtigen.
 (3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 7 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 216,78 € (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 135) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten (Elternteiles) Abs. 7 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 4 400 € im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf Cent; entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
 (4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
@@ -2354,7 +2191,7 @@ gemäß BGBl. II Nr. 611/2003 für 2004: 1 503,50 €)
 - o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 27% des jeweiligen Richtsatzes, und zwar
+(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 20% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 150 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 150 Abs. 1 lit. a aa, gerundet auf Cent.
 Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 6 ist entsprechend anzuwenden.
@@ -2364,10 +2201,8 @@ Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € 
 (11) Als Einheitswert im Sinne der Abs. 7, 9 und 10 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
 (12) In den Fällen des § 68 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 219,16 €
-gemäß BGBl. II Nr. 479/2002 für 2003: 220,26 €
-Anm. 2: für 2002: 152,18 €
-für 2003: 156,14 €)
+Anm. 1: gemäß BGBl. II Nr. 611/2003 für 2004: 222,46 €
+Anm. 2: für 2004: 159,58 €)
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40043334","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -2375,7 +2210,7 @@ für 2003: 156,14 €)
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 946,60 € (Anm. 1),
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 1 000 € (Anm. 1),
   - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 613,14 € (Anm. 2),
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension 613,14 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
@@ -2389,12 +2224,18 @@ Der Richtsatz nach lit. a erhöht sich um 65,26 € (Anm. 6) für jedes Kind (§
 (4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 479/2002 idF BGBl. II Nr. 146/2003 für 2003: 965,53 €
-Anm. 2: für 2003: 643,51 €
-Anm. 3: für 2003: 240,34 €
-Anm. 4: für 2003: 360,87 €
-Anm. 5: für 2003: 427,07 €
-Anm. 6: für 2003: 68,49 €)
+Anm. 1: gemäß BGBl. II Nr. 611/2003 für 2004: 1 015,00 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 1030,23 €
+Anm. 2: für 2004: 653,19 €
+für 2005: 662,99 €
+Anm. 3: für 2004:243,95 €
+für 2005:247,61 €
+Anm. 4: für 2004: 366,28 €
+für 2005: 371,77 €
+Anm. 5: für 2004: 433,48 €
+für 2005: 439,98 €
+Anm. 6: für 2004: 69,52 €
+für 2005: 70,56 €)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40027125","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
@@ -3923,26 +3764,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 - 2. auf Personen, die bereits am 31. Dezember 1997 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. Dezember 1998 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft beantragen. Diesfalls wird der Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ab dem 1. Jänner 1998 aus Mitteln des Bundes getragen; die zuviel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
 (16) § 60 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 ist mit der Maßgabe anzuwenden, daß Bezüge, die nicht schon von § 23 Abs. 2 des Bezügegesetzes, BGBl. Nr. 273/1972, in der am 31. Juli 1997 geltenden Fassung umfaßt waren, nur dann als Erwerbseinkommen gelten, wenn die jeweilige Funktion, auf Grund deren diese Bezüge gebühren, nach dem 31. Dezember 2000 erstmals oder neuerlich angetreten wird.
 (17) Die §§ 60 Abs. 2 in der Fassung der Z 48 und 132 Abs. 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2000 liegt. Auf Bezieher einer Erwerbsunfähigkeitspension mit Stichtag vor dem 1. Jänner 2001 sind die §§ 60 Abs. 2 in der Fassung der Z 47, 62 Abs. 1, 139, 140 sowie 145 Abs. 1 Z 4 in der am 31. Dezember 1999 geltenden Fassung weiterhin anzuwenden; auf Personen, die am 31. Dezember 2000 Anspruch auf Übergangsgeld haben, ist § 164 Abs. 2 in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
-(18) § 122 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2002 liegt, und zwar mit der Maßgabe, daß das Höchstausmaß von 216 monatlichen Gesamtbeitragsgrundlagen
-im Jahr 2003 durch 182,
-im Jahr 2004 durch 184,
-im Jahr 2005 durch 186,
-im Jahr 2006 durch 188,
-im Jahr 2007 durch 190,
-im Jahr 2008 durch 192,
-im Jahr 2009 durch 194,
-im Jahr 2010 durch 196,
-im Jahr 2011 durch 198,
-im Jahr 2012 durch 200,
-im Jahr 2013 durch 202,
-im Jahr 2014 durch 204,
-im Jahr 2015 durch 206,
-im Jahr 2016 durch 208,
-im Jahr 2017 durch 210,
-im Jahr 2018 durch 212 und
-im Jahr 2019 durch 214,
-monatliche Gesamtbeitragsgrundlagen zu ersetzen ist.
-(18a) Bei Pensionen mit Stichtag nach dem 31. Dezember 2002 und vor dem 1. Jänner 2020 ist § 122 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 mit der Maßgabe anzuwenden, daß für Zwecke einer Vergleichsrechnung jene Bemessungsgrundlage zu ermitteln ist, die heranzuziehen wäre, wenn der (die) Versicherte am Stichtag das Regelpensionsalter bereits erreicht hätte (Vergleichsbemessungsgrundlage). Bei einer Vergleichsbemessungsgrundlage von 726,73 € und weniger darf die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage die Vergleichsbemessungsgrundlage nicht unterschreiten. Bei einer Vergleichsbemessungsgrundlage von 2 906,91 € und mehr darf die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage die Vergleichsbemessungsgrundlage um nicht mehr als 7% unterschreiten. Bei einer Vergleichsbemessungsgrundlage zwischen 726,73 € und 2 906,91 € vermindert sich dieser Prozentsatz im Verhältnis der um 726,73 € verminderten Vergleichsbemessungsgrundlage zu 2 180,19 €. Der so ermittelte Prozentsatz ist auf drei Dezimalstellen zu runden. Die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage darf in diesem Fall die Vergleichsbemessungsgrundlage um nicht mehr als diesen Prozentsatz unterschreiten. Die Bundesregierung hat zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr einen Anpassungsfaktor zu ermitteln und kundzumachen, um den die im zweiten, dritten und vierten Satz genannten Beträge anzupassen sind. Die Höhe dieses Anpassungsfaktors hat sich am Anpassungsfaktor gemäß § 108f ASVG zu orientieren. Der Bundesminister für Arbeit, Gesundheit und Soziales hat den Vorschlag für die Anpassung jedes Jahr bis spätestens 10. November in der Bundesregierung einzubringen. Die Verordnung über die Anpassung ist erstmals im Jahr 2003 zu erlassen.
+(Anm.: Abs. 18 und 18a aufgehoben durch BGBl. I Nr. 71/2003)
 (19) Abweichend von § 132 Abs. 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 darf der Anrechnungsbetrag
 - 1. im Jahr 2001 10%,
 - 2. im Jahr 2002 20%,
@@ -4165,14 +3987,7 @@ im Oktober oder November oder Dezember 2001 der 670. Lebensmonat,
 im Jänner oder Februar oder März 2002 der 672. Lebensmonat,
 im April oder Mai oder Juni 2002 der 674. Lebensmonat,
 im Juli oder August oder September 2002 der 676. Lebensmonat.
-(5) Auf männliche Versicherte, die vor dem 1. Oktober 1945 geboren sind, und auf weibliche Versicherte, die vor dem 1. Oktober 1950 geboren sind, sind die §§ 131 Abs. 1, 131a Abs. 1 und 131b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 so anzuwenden, dass
-- 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
-- 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
-dabei sind auch zu berücksichtigen:
-- – bis zu 60 Ersatzmonate nach den §§ 116a oder 116b dieses Bundesgesetzes oder nach den §§ 227a oder 228a ASVG oder nach den §§ 107a oder 107b BSVG, wenn sie sich nicht mit Beitragsmonaten decken,
-- – Ersatzmonate nach § 227 Abs. 1 Z 3 ASVG, wenn sie sich nicht mit Ersatzmonaten nach § 116a oder nach § 116b decken,
-- – bis zu zwölf Ersatzmonate nach § 116 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 107 Abs. 1 Z 3 BSVG, soweit es sich um Zeiten des Präsenz- oder Zivildienstes handelt.
-§ 139 Abs. 4 ist so anzuwenden, dass das Höchstausmaß der Verminderung höchstens zehn Steigerungspunkte beträgt.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2003)
 (5a) Der Pensionsversicherungsträger wird in den Jahren 2001 bis 2003 ermächtigt, in den Richtlinien nach § 44 Abs. 4 zum Ausgleich besonderer Härten durch die Anhebung des Pensionsanfallsalters vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 164, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Anfallsalters nach Abs. 4 ergibt, zu begrenzen. Abweichend von § 44 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
 (6) § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 139 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 4 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 139 Abs. 2 ermittelten Summe der Steigerungspunkte.
 (7) § 139 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Erwerbsunfähigkeitspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
