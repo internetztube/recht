@@ -69,10 +69,19 @@ Artikel I
 **Artikel III**
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
+## Art. 3 § 10
+<!-- {"label":"Art. 3 § 10","id":"NOR12113992","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+§ 10. (1) Mit der Vollziehung der §§ 1 bis 3 und 6 Z 1 ist der Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung des § 4 ist der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
+(3) Mit der Vollziehung der §§ 5, 7 und 8 ist der Bundesminister für Finanzen betraut.
+(4) Mit der Vollziehung des § 6 Z 2 ist, soweit die Vollziehung nicht den Ländern obliegt, der Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten, soweit es sich jedoch um Dienstverhältnisse handelt, die eine Tätigkeit an land- und forstwirtschaftlichen Berufs- oder anderen Fachschulen betreffen, im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft betraut.
+
 ## Art. 3 § 11
 <!-- {"label":"Art. 3 § 11","id":"NOR12113993","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-§ 11. Die §§ 1, 2 bis 4, 5 Abs. 1, 6, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Karenzurlaubshilfe auf Grund von Geburten vor dem 1. Juli 1997 gilt dieses Bundesgesetz weiterhin in der Fassung der Kundmachung BGBl. Nr. 300/1993.
+§ 11. (1) Die §§ 1, 2 bis 4, 5 Abs. 1, 6, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Karenzurlaubshilfe auf Grund von Geburten vor dem 1. Juli 1997 gilt dieses Bundesgesetz weiterhin in der Fassung der Kundmachung BGBl. Nr. 300/1993.
+(2) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
 
 ## Art. 4 § 10
 <!-- {"label":"Art. 4 § 10","id":"NOR12094890","since":"1963-07-27"} -->
