@@ -4498,6 +4498,13 @@ Teuerungszulagen
 § 157. (1) Sofern es zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzusetzen. Sie können für die einzelnen Teile des Monatsbezuges (§ 3 Abs. 2) auch verschieden hoch festgesetzt werden.
 (2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
 
+## § 157a
+<!-- {"label":"§ 157a","id":"NOR12110723","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Automationsunterstützte Datenverarbeitung
+§ 157a. (1) Im Sinne des § 274a BDG 1979 sind der Bundeskanzler und der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihnen in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundeskanzler oder dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
+(2) Der Bundeskanzler und der Bundesminister für Finanzen sind weiters ermächtigt, Daten aus den von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12109244","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
@@ -4518,7 +4525,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12110487","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 161","id":"NOR12110724","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4563,6 +4570,11 @@ Inkrafttreten
 - 1. § 13 Abs. 9a und § 139 Z 1 mit 1. Jänner 1995,
 - 2. § 3 Abs. 2, § 4 samt Überschrift, § 5 Abs. 6, § 6 Abs. 4 und 5, § 10 Abs. 4, § 12 Abs. 1 bis 4, 6 und 7, § 13 Abs. 10, § 20b Abs. 1 Z 3 und Abs. 3 und 3a, § 20c Abs. 5, § 22 Abs. 2, § 36 Abs. 2 Z 1, § 54 Abs. 3, § 94 Abs. 2 Z 1, § 104 Abs. 1, die §§ 112a und 112b samt Überschriften und § 113 Abs. 5 bis 7 mit 1. Mai 1995,
 - 3. § 22 Abs. 2a letzter Satz und § 61 Abs. 5 bis 13 mit 1. September 1995.
+(15) In der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 treten in Kraft:
+- 1. § 21 Abs. 3 Z 1, § 35 Abs. 6a, § 39 Abs. 6, § 76 Abs. 6a, § 80 Abs. 5, § 93 Abs. 6a, 9 und 10, § 97 Abs. 6, § 105 Abs. 10 und § 131 Abs. 3 mit 1. Jänner 1995,
+- 2. § 20b Abs. 3 und § 113 Abs. 8 mit 1. Mai 1995,
+- 3. § 13 Abs. 10 mit 1. Jänner 1996,
+- 4. § 157a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
