@@ -189,6 +189,7 @@ Entziehung der Eigenschaft
 - 3. daß der vom Bewerber zu leistende Eid den folgenden Wortlaut hat: “Ich schwöre bei Gott dem Allmächtigen und Allwissenden einen reinen Eid, daß ich aus der ...... Sprache in die deutsche und aus der deutschen Sprache in die ...... Sprache stets nach bestem Wissen und Gewissen dolmetschen und übersetzen werde; so wahr mir Gott helfe!”;
 - 4. dass jegliche Anführung von Sprachkenntnissen, welche von der Zertifizierung des Dolmetschers nicht umfasst sind, jedenfalls verbotene Inhalte im Sinne des § 3a Abs. 7 darstellen, gleiches gilt für das Anbot zur (entgeltlichen) Vermittlung von Gerichtsaufträgen;
 - 5. dass die allgemein beeideten und gerichtlich zertifizierten Dolmetscher nach Sprachen geordnet in die Gerichtssachverständigen- und Gerichtsdolmetscherliste einzutragen sind; eine Beschränkung des sachlichen Wirkungsbereichs ist ausgeschlossen;
+- 6. dass auf der Ausweiskarte gemäß § 8 Abs. 2 neben Vor- und Familiennamen sowie dem Datum der Geburt die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Dolmetscher sowie die Sprachen, für die der Dolmetscher zertifiziert ist, anzuführen sind.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40047119","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
