@@ -85,6 +85,13 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 (8) Ist der Teilnehmer verhindert, an der Eignungsausbildung teilzunehmen, so hat er den Hinderungsgrund dem Leiter der Dienststelle, in der die Eignungsausbildung stattfindet, unverzüglich mitzuteilen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen.
 (9) Für die pflichtgemäße Teilnahme an Kursen besteht Anspruch auf Reisegebühen nach Maßgabe der für Bedienstete der Gebührenstufe 1 geltenden Bestimmungen der RGV 1955, BGBl. Nr. 133.
 
+## § 2d
+<!-- {"label":"§ 2d","id":"NOR12102469","since":"1986-08-01"} -->
+
+§ 2d. (1) Teilnehmer an der Eignungsausbildung sind in der Kranken-, Unfall- und Pensionsversicherung nach Maßgabe des ASVG pflichtversichert sowie in der Arbeitslosenversicherung auf Grund des Arbeitslosenversicherungsgesetzes 1977 versichert und sie sind in Angelegenheiten der Arbeitslosenversicherung Dienstnehmern gleichgestellt (§ 1 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977). Die nach diesen Vorschriften dem Dienstgeber obliegenden Aufgaben hat der Bund wahrzunehmen.
+(2) Die §§ 3 bis 9 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gelten für Teilnehmerinnen an der Eignungsausbildung sinngemäß.
+(3) Teilnehmerinnen gebührt für die Zeit, während der sie in sinngemäßer Anwendung des § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 an der Eignungsausbildung nicht teilnehmen können, kein Ausbildungsbeitrag, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des vollen Ausbildungsbeitrages erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf den vollen Ausbildungsbeitrag.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12098119","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
 
@@ -1123,9 +1130,16 @@ Art. VI der 45. Gehaltsgesetz-Novelle, BGBl. Nr. 387/1986, ist auf Vertragslehre
 <!-- {"label":"Art. 6","id":"NOR12161450","since":"1986-08-01"} -->
 
 Artikel VI
-(Anm.: Zu § 41 Abs. 1 des
-Vertragsbedienstetengesetzes 1948, BGBl. Nr.86)
-Die besoldungsrechtliche Stellung des Vertragslehrers der Entlohnungsgruppe l pa des Entlohnungsschemas I L, der sowohl am 30. Juni 1986 als auch am 1. Juli 1986 dieser Entlohnungsgruppe angehört, ist mit Wirkung vom 1. Juli 1986 um sechs Monate zu verbessern.
+(Anm.: Zu § 26 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
+(1) Der Vorrückungsstichtag eines Vertragsbediensteten, der
+- 1. sich bereits am 31. Juli 1986 im Dienstverhältnis befunden hat und
+- 2. vor diesem Zeitpunkt eine nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, geförderte Ausbildung zurückgelegt hat, die die Voraussetzungen des § 26 Abs. 2 Z 4 lit. e des Vertragsbedienstetengesetzes 1948 erfüllt,
+ist auf seinen Antrag neu festzusetzen, wenn dieser Vorrückungsstichtag infolge der Neuregelungen der 37. und 38. Vertragsbedienstetengesetz-Novelle günstiger ist als der bisherige Vorrückungsstichtag.
+(2) Wurde nach Abs. 1 ein neuer Vorrückungsstichtag festgesetzt, ist die besoldungsrechtliche Stellung zu verbessern. Der Zeitraum der Verbesserung ist der Unterschied zwischen dem gemäß § 19 Abs. 6 des Vertragsbedienstetengesetzes 1948 auf den nächstliegenden Vorrückungstermin gerundeten bisherigen Vorrückungsstichtag und dem ebenso gerundeten neuen Vorrückungsstichtag.
+(3) Die Neufestsetzung des Vorrückungsstichtages gemäß Abs. 1 und die Verbesserung der besoldungsrechtlichen Stellung nach Abs. 2 sind,
+- 1. wenn der Antrag gemäß Abs. 1 bis zum 30. Juni 1987 gestellt wird, mit Wirksamkeit vom 1. August 1986,
+- 2. wenn der Antrag gemäß Abs. 1 nach dem 30. Juni 1987 gestellt wird, mit Wirksamkeit von dem auf den Tag der Antragstellung folgenden Monatsersten
+durchzuführen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161344","since":"1983-09-01"} -->
