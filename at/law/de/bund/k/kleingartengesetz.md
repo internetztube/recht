@@ -51,13 +51,13 @@ language_status: "official"
 § 4. Pachtverträge über Grundstücke (Grundstücksteile) zum Zwecke ihrer Weiterverpachtung als Kleingärten (Generalpachtverträge) dürfen bei sonstiger Nichtigkeit nur mit Gebietskörperschaften, mit Kleingärtnervereinen, mit Verbänden der Kleingärtnervereine oder mit Unternehmern, sofern sie die Grundstücke (Grundstücksteile) an ihre Betriebsangehörigen in Unterpacht weitergeben, abgeschlossen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40265143","since":"1959-01-10"} -->
+<!-- {"label":"§ 5","id":"NOR40265144","since":"1989-06-01","amended_by":"BGBl. Nr. 250/1989"} -->
 
 **Pachtzins bei Generalpachtverträgen.**
 § 5. (1) Als Pachtzins darf höchstens ein nach den Umständen des Falles, insbesondere nach der Lage und der Bodenbeschaffenheit des Grundstückes (Grundstücksteiles), angemessener Betrag vereinbart werden.
 (2) Eine Änderung des Pachtzinses während der Vertragsdauer ist zulässig, wenn sich die für die Bemessung maßgeblich gewesenen Umstände wesentlich geändert haben; hiebei bleibt eine Werterhöhung des Grundstückes (Grundstücksteiles) infolge der Tätigkeit oder von Aufwendungen des General-, Unter- oder Einzelpächters außer Betracht.
-(3) Besteht Streit über die Angemessenheit des vereinbarten Pachtzinses (Abs. 1) oder kommt eine Vereinbarung über die Änderung des Pachtzinses (Abs. 2) nicht zustande, so entscheidet auf Antrag eines Vertragsteiles die Bezirksverwaltungsbehörde über die Höhe des Pachtzinses. Eine Entscheidung über die Änderung des Pachtzinses ist nur für die Zeit nach Ablauf des jeweiligen Kalenderjahres zulässig und nur wirksam, wenn sie spätestens drei Monate vor Ablauf des Kalenderjahres beantragt wird.
-(4) Über Berufungen gegen die Entscheidung der Bezirksverwaltungsbehörde (Abs. 3) entscheidet für den Bereich des Landes Wien das Bundesministerium für soziale Verwaltung (Art. 109 des Bundes-Verfassungsgesetzes in der Fassung von 1929), für den Bereich der übrigen Bundesländer der Landeshauptmann in zweiter und letzter Instanz.
+(3) Eine Entscheidung über die Änderung des Pachtzinses ist nur für die Zeit nach Ablauf des jeweiligen Kalenderjahres zulässig und nur wirksam, wenn sie spätestens drei Monate vor Ablauf des Kalenderjahres beantragt wird.
+(Anm.: Abs. 4 aufgehoben durch VfGH, BGBl. Nr. 250/1989)
 (5) Der Anspruch auf Rückforderung von Leistungen, die das nach den Abs. 1 oder 2 zulässige Ausmaß des Pachtzinses übersteigen, verjährt in jedem Fall innerhalb von drei Jahren, gerechnet vorn Zeitpunkt der Leistung. Die Verjährung ist gehemmt, solange ein Verfahren zur Festsetzung der Höhe des Pachtzinses anhängig ist. Auf den Rückforderungsanspruch kann im voraus nicht verzichtet werden.
 
 ## § 6
