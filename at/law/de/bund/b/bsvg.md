@@ -426,6 +426,12 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 **Anwendung des Bauern-Sozialversicherungsgesetzes**
 § 235. Wenn in anderen Gesetzen auf Bestimmungen des Bauern-Pensionsversicherungsgesetzes bzw. des Bauern-Krankenversicherungsgesetzes verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
+## § 235a
+<!-- {"label":"§ 235a","id":"NOR40006349","since":"1986-01-01"} -->
+
+**Sonderbestimmung für Zollausschlußgebiete**
+§ 235a. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
+
 ## § 237
 <!-- {"label":"§ 237","id":"NOR40006351","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
