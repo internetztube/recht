@@ -1,0 +1,183 @@
+---
+title: "Bgld. Bodenschutzgesetz"
+short: "BODENSCHUTZGESETZ"
+type: "landesrecht"
+first_published: "LGBl. Nr. 87/1990"
+source_id: "10000236"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Bgld. Bodenschutzgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG12003781","since":"1990-12-21"} -->
+
+**1. Abschnitt**
+**Allgemeines**
+**§ 1**
+**Ziel des Bodenschutzes**
+Dieses Gesetz bezweckt, die nachhaltige Fruchtbarkeit landwirtschaftlicher Böden zu erhalten und zu verbessern
+- a) durch Schutz vor Schadstoffeinträgen,
+- b) durch Verhinderung von Bodenabtrag (Bodenerosion) und Bodenverdichtung.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG12003782","since":"1990-12-21"} -->
+
+**§ 2**
+**Begriffsbestimmungen**
+Im Sinne dieses Gesetzes gelten
+- 1. als landwirtschaftliche Böden solche Böden, die im Rahmen eines landwirtschaftlichen Betriebes der Erzeugung von Pflanzen dienen, sowie Böden, die ohne erheblichen Aufwand diesem Zwecke zugeführt werden können. Ausgenommen sind Böden, die mit Holzgewächsen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440 in der Fassung BGBl. Nr. 576/1987, bestockt sind;
+- 2. der Boden als nachhaltig fruchtbar, wenn er
+  - a) das ungestörte Wachstum natürlich vorkommender oder angebauter Pflanzen nicht beeinträchtigt.
+  - b) die Entwicklung, den Ertrag und die Güte land- und forstwirtschaftlicher Pflanzen auch langfristig gewährleistet und
+  - c) die Eigenschaft aufweist, Stoffe wie pflanzliche Rückstände, tierische Ausscheidungen und Pflanzenschutzmittel abzubauen oder zu verarbeiten;
+- 3. als Bodenabtrag (Bodenerosion) die Verlagerung von Bodenbestandteilen durch Wasser oder durch Wind;
+- 4. als Bodenverdichtung die Verringerung des Porenvolumens des Bodens;
+- 5. als Klärschlamm der bei der Behandlung von Abwasser in Abwasserreinigungsanlagen anfallende Schlamm. Schlämme (Räumgut) aus Abwasserreinigungsanlagen, in die ausschließlich häusliche Abwässer von nicht mehr als 50 Einwohner eingeleitet werden (Kleinkläranlagen), gelten nicht als Klärschlämme im Sinne dieses Gesetzes;
+- 6. als Müllkompost das in Kompostierungsanlagen aus Hausmüll oder hausmüllähnlichen Abfällen, allenfalls unter Beimengung von Klärschlämmen, gewonnene Endprodukt;
+- 7. als Aufbringung jedes gleichmäßige, flächenhafte Verteilen von Dünger, Klärschlamm oder Müllkompost auf landwirtschaftlich genutzten Böden.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG12003783","since":"1990-12-21"} -->
+
+**2. Abschnitt**
+**Düngung; Bodenabtrag und Bodenverdichtung**
+**§ 3**
+**Düngung**
+(1) Beim Aufbringen von Düngemitteln, ausgenommen Klärschlämmen und Müllkomposten (3. Abschnitt), auf landwirtschaftliche Böden sind folgende Grundsätze zu beachten:
+- 1. bei der Auswahl der Düngemittel und Bemessung der Düngermengen ist auf den Bodentyp, die Bodenverhältnisse, insbesondere auf die bereits im Boden enthaltenen Nährstoffe Bedacht zu nehmen;
+- 2. Überdüngung ist zu vermeiden;
+- 3. der Boden ist in geeigneten Zeitabständen auf seinen
+Versorgungszustand untersuchen zu lassen;
+- 4. der Zeitpunkt der Aufbringung der Düngemittel ist der Wirkungsweise des Düngers im Boden und der Wachstumsentwicklung der Pflanzen anzupassen;
+- 5. Gülle und Jauche dürfen nicht auf wassergesättigten, mit Schnee bedeckten oder durchgefrorenen Böden aufgebracht werden;
+- 6. jedes Verbringen von Gülle und Jauche, das nicht als Aufbringen (§ 2 Z 7) anzusehen ist, ist verboten.
+(2) Ist mit Grund anzunehmen, daß ein Boden die Bodenfruchtbarkeit nachhaltig beeinflussende Schadstoffgehalte aufweist oder der Nährstoffhaushalt eines Bodens durch Überdüngung gestört ist, so hat die Behörde Untersuchungen dieses Bodens von einer staatlich autorisierten Untersuchungsanstalt oder von einem Ziviltechniker der Fachgebiete Technische Chemie oder Landwirtschaft vornehmen zu lassen. Hinsichtlich der Auskunfts- und Duldungspflichten der Grundeigentümer und Nutzungsberechtigten gilt § 9 Abs. 1 und 2 sinngemäß. Die Kosten der Untersuchung sind vom Grundeigentümer oder Nutzungsberechtigten zu erstatten, wenn sich herausstellt, daß die überhöhten Schad- oder Nährstoffgehalte ausschließlich oder überwiegend durch sein Verschulden verursacht worden sind.
+(3) Werden bei Bodenuntersuchungen die Bodenfruchtbarkeit nachhaltig beeinträchtigende Schad- oder Nährstoffgehalte (Abs. 2) festgestellt, so hat die Behörde den Eigentümern oder Nutzungsberechtigten die Erstellung von Dünge- oder Bewirtschaftungsplänen zur Beseitigung oder erreichbaren Verminderung der nachhaltigen Bodenbeeinflussungen vorzuschreiben. Diese Pläne sind der Burgenländischen Landwirtschaftskammer zur Prüfung vorzulegen.
+(4) Kommt ein Eigentümer oder Nutzungsberechtigter seiner Pflicht zur Erstellung eines Dünge- oder Bewirtschaftungsplanes nicht nach oder sind diese Pläne zur Erreichung des im Abs. 3 geplanten Zieles nicht geeignet, so hat die Behörde diese von der Burgenländischen Landwirtschaftskammer, einem Ziviltechniker des Fachgebietes Landwirtschaft oder einer staatlich autorisierten Anstalt erstellen zu lassen. Die Kosten der Planerstellung sind vom Verpflichteten im Verwaltungswege einzubringen.
+(5) Die Eigentümer und Nutzungsberechtigten sind verpflichtet, die gemäß Abs. 3 oder 4 erstellten Pläne einzuhalten.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG12003784","since":"1990-12-21"} -->
+
+**§ 4**
+**Düngeverordnung**
+Die Landesregierung hat örtliche, zeitliche und mengenmäßige Beschränkungen der Dünger- und insbesondere der Gülleaufbringung anzuordnen, wenn dies zur Verhinderung einer Überdüngung erforderlich ist. Hiebei ist festzulegen, welche Art und Menge an Dünger unter Berücksichtigung der Bodeneigenschaften und der Kulturart auf den Boden aufgebracht werden darf.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG12003785","since":"1990-12-21"} -->
+
+**§ 5**
+**Bodenabtrag, Bodenverdichtung**
+(1) Die Bewirtschafter landwirtschaftlicher Böden haben in Lagen, die durch Bodenabtrag und Bodenverdichtung gefährdet sind, diese Gefährdung durch pflanzenbauliche, kulturtechnische und ackerbauliche Maßnahmen hintanzuhalten.
+(2) Die Landesregierung kann mit Verordnung für einzelne durch Bodenabtrag und Bodenverdichtung besonders gefährdete Lagen zeitlich beschränkte Bewirtschaftungsregeln anordnen. Hiebei können insbesondere der Anbau von Pflanzenarten und die Anwendung von Bearbeitungsmethoden, die den Bodenabtrag oder die Bodenverdichtung begünstigen, verboten, oder pflanzen- und ackerbauliche Maßnahmen, die den Abtrag oder die Verdichtung behindern, angeordnet werden.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG12003787","since":"1990-12-21"} -->
+
+**§ 7**
+**Verbote**
+(1) Das Aufbringen von Klärschlämmen und Müllkomposten ist jedenfalls verboten
+- a) auf Gemüse-, Heilkräuter- und Beerenobstkulturen;
+- b) auf Wiesen und Weiden vor der letzten Nutzung im Herbst und ab
+dem Monat Mai;
+- c) auf wassergesättigten und mit Schnee bedeckten Böden;
+- d) auf Böden, auf denen Feldfutter steht;
+- e) in Naturschutzgebieten und Feuchtgebieten;
+- f) auf Flächen, auf denen sich Holzgewächse, ausgenommen
+Energiewald, befinden.
+(2) Das Aufbringen von Klärschlämmen ist weiters verboten auf durchgefrorenen Böden und auf Böden in Hanglage mit Abschwemmgefahr.
+(3) Für das Aufbringen auf Wiesen und Weiden darf unbeschadet der Bestimmung des Abs. 1 lit. b nur hygienisierter Klärschlamm und Müllkompost (§ 10 Abs. 1 lit. d) aufgebracht werden.
+(4) Die gemeinsame Lagerung von Klärschlamm mit Gülle oder Jauche ist verboten.
+(5) Die Aufbringung von Räumgut aus Senkgruben, mechanischen Hauskläranlagen und Kleinkläranlagen auf landwirtschaftlichen Böden ist verboten. Ausgenommen hievon sind Fäkalien, die über eine Gülle- oder Jauchegrube im eigenen landwirtschaftlichen Betrieb entsorgt werden, wenn ein Anschluß an eine öffentliche Kanalisation nicht möglich ist und eine Abfuhrverpflichtung gemäß § 9 Burgenländisches Kanalanschlußgesetz 1989, LGBl. Nr. 27/1990, nicht besteht.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG12003790","since":"1990-12-21"} -->
+
+**§ 10**
+**Klärschlamm- und Müllkompostverordnung**
+(1) Die Landesregierung hat unter Bedachtnahme auf den Stand der Technik und der Wissenschaften zur Gewährleistung einer nachhaltigen Bodenfruchtbarkeit (§ 1) durch Verordnung Bestimmungen zu erlassen über
+- a) die Anzahl und Art der für die Zeugnisse gemäß § 6 Abs. 3 und Gutachten gemäß § 6 Abs. 4 erforderlichen Untersuchungsparameter und Untersuchungsmethoden, abgestuft nach Größe und Art der Anlage;
+- b) die Zeiträume, in denen solche Zeugnisse und Gutachten eingeholt werden müssen, wobei Abstufungen nach Größe und Art der Anlage zulässig sind;
+- c) die Grenzwerte für organische und anorganische Inhaltsstoffe im Boden, Klärschlamm und im Müllkompost;
+- d) die Grenzwerte für den Gehalt an Krankheitserregern im hygienisierten Klärschlamm und Müllkompost;
+- e) die erlaubten Aufbringungszeiten in Hinblick auf besondere Bodennutzungen;
+- f) die zulässigen Aufbringungsmengen einschließlich der Schadstoffrachten;
+- g) nähere Bestimmungen über Inhalt und Form der Zeugnisse und der Lieferscheine gemäß §§ 6 Abs. 3 und 8 Abs. 3 und die Dauer ihrer Aufbewahrung.
+(2) In der Verordnung gemäß Abs. 1 sind zusätzlich niedrigere Grenzwerte festzulegen, bei deren Einhaltung der Klärschlamm und Müllkompost wie Dünger im Sinne des zweiten Abschnittes verwendet werden darf.
+(3) Die Behörde hat im Einzelfall abweichend von den in Abs. 1 lit. b festgelegten Zeiträumen kürzere Untersuchungszeiträume vorzuschreiben, sofern dies im Hinblick auf die Bodenart oder die Belastung des Klärschlamms oder Müllkomposts mit Schadstoffen notwendig erscheint.
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG40014591","since":"1990-12-21"} -->
+
+**§ 11**
+**Unmittelbare behördliche Befehls- und Zwangsgewalt Mitwirkungen**
+Zur Verhinderung einer nach diesem Abschnitt unzulässigen Aufbringung von Klärschlamm und Müllkompost ist die Anwendung unmittelbarer behördlicher Befehls- und Zwangsgewalt zulässig.*)
+*) Der zweite Satz des § 11 betrifft die Mitwirkung der Bundesgendarmerie und der Bundespolizeibehörden bei der Vollziehung des Bodenschutzgesetzes. Die Bundesregierung hat die nach dem Bundesverfassungsgesetz hiefür notwendige Zustimmung verweigert. Diese Bestimmung kann daher nicht kundgemacht werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG12003792","since":"1990-12-21"} -->
+
+**4. Abschnitt**
+**Überwachung des Zustandes der Böden**
+**§ 12**
+**Kontrolle des Belastungsgrades**
+(1) Die Landesregierung hat zur Schaffung der Grundlagen für die Beurteilung des durch Schadstoffeintrag, Bodenabtrag und Verdichtung gegebenen Belastungsgrades und der möglichen Belastbarkeit landwirtschaftlicher Böden mit Schadstoffen laufend Zustandskontrollen zu veranlassen.
+(2) Zu diesem Zweck ist unter Berücksichtigung der bodenkundlichen Verhältnisse und der gegebenen Schadstoffquellen ein Netz ständiger Prüfstandorte einzurichten. Bei Beurteilung der bodenkundlichen Verhältnisse ist auf die Ergebnisse der Österreichischen Bodenkartierung Bedacht zu nehmen. Weiters ist bei der Festlegung dieser Prüfstandorte auch auf die ortsübliche Bewirtschaftung Bedacht zu nehmen.
+(3) Der Zustand des Bodens solcher Prüfstandorte ist durch Wiederholungsuntersuchungen zu kontrollieren. Die Erst- und Wiederholungsuntersuchungen des Bodens dieser Prüfstandorte haben sich auf Bodenproben und, falls erforderlich, auch auf Pflanzenproben zu erstrecken. Jedenfalls sind Pflanzenproben zu nehmen, wenn auf den Prüfstandorten Klärschlamm oder Müllkompost aufgebracht wurde.
+(4) Wird in einer Bodenprobe eines Prüfstandortes ein überhöhter Schadstoffgehalt festgestellt, sind umgehend zwecks Feststellung der Ausdehnung des durch Schadstoffe belasteten Bereiches zusätzlich Proben (einschließlich Pflanzenproben) zu nehmen und zu untersuchen. Vom untersuchungsergebnis ist die Burgenländische Landwirtschaftskammer zu benachrichtigen.
+(5) Bestätigt sich die Überschreitung der Grenzwerte in der erweiterten Untersuchung, hat die Landesregierung die Erstellung eines Gutachtens darüber zu veranlassen, ob durch einen Übergang der Schadstoffe in die Pflanze eine Beeinträchtigung des Bodens für die Erzeugung von Nahrungsmitteln gegeben ist. Dieses Gutachten ist auch der Burgenländischen Landwirtschaftskammer zu übermitteln.
+(6) Die Landesregierung hat durch Verordnung ein landwirtschaftliches Bodenschutzprogramm zu erlassen. Dabei sind insbesondere die Errichtung der Untersuchungsstandorte, Grenzwerte für organische und anorganische Inhaltsstoffe, die Untersuchungsparameter, die Untersuchungsmethoden sowie die Art und Häufigkeit der Probenziehung festzulegen.
+
+## § 13
+<!-- {"label":"§ 13","id":"LBG12003793","since":"1990-12-21"} -->
+
+**§ 13**
+**Versuche und Beratung**
+(1) Die Landesregierung hat als Grundlage für Empfehlungen an die Bewirtschafter landwirtschaftlicher Böden im Rahmen des landwirtschaftlichen Versuchswesens Versuche bezüglich bodenschonender Anbautechnik und Bearbeitung, bodengarefördernder Fruchtfolgen und Optimierung des Dünge- und Pflanzenschutzmitteleinsatzes im Hinblick auf eine nachhaltige Bodenfruchtbarkeit sowie der Verhinderung von Bodenerosion und Bodenverdichtung zu veranlassen. Bei der Auswahl der Versuchsstandorte ist auf die in dem jeweiligen Gebiet am häufigsten vorkommenden Böden Bedacht zu nehmen. Bei der Festlegung der Versuche sind agrarbiologische und ökologische Erkenntnisse nach dem jeweiligen letzten Stand der Technik und der Wissenschaften heranzuziehen.
+(2) Die gemäß Abs. 1 erarbeiteten Versuchs- und Untersuchungsergebnisse sind im Rahmen der landwirtschaftlichen Aus- und Weiterbildung sowie durch die landwirtschaftliche Fachberatung den Eigentümern oder Nutzungsberechtigten landwirtschaftlicher Böden insbesondere durch Demonstrationsversuche zu vermitteln.
+
+## § 14
+<!-- {"label":"§ 14","id":"LBG12003794","since":"1990-12-21"} -->
+
+**5. Abschnitt**
+**Behörden; Strafbestimmungen**
+**§ 14**
+Behörde im Sinne dieses Gesetzes ist die Bezirksverwaltungsbehörde.
+
+## § 15
+<!-- {"label":"§ 15","id":"LBG12003795","since":"1990-12-21"} -->
+
+§ 15. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 2.000,-- S bis 100.000,-- S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
+- a) als Betreiber einer Anlage Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden abgibt, ohne Zeugnisse gemäß § 6 Abs. 3 oder ein Gutachten gemäß § 6 Abs. 4 eingeholt zu haben;
+- b) gegen eine Verpflichtung gemäß § 6 Abs. 9 verstößt;
+- c) gegen ein Verbot gemäß § 7 verstößt;
+- d) Klärschlamm oder Müllkompost entgegen § 8 Abs. 1 abgibt oder
+annimmt;
+- e) kein Abnehmerverzeichnis führt, es nicht zehn Jahre hindurch aufbewahrt oder unvollständige Eintragungen vornimmt (§ 8 Abs. 2);
+- f) den gemäß § 9 Abs. 1 und 2 auferlegten Verpflichtungen zuwiderhandelt;
+- g) den in Verordnungen oder Bescheiden, welche auf Grund des dritten Abschnittes dieses Gesetzes erlassen wurden, enthaltenen Geboten oder Verboten zuwiderhandelt.
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 500,- S bis 30.000,- S zu bestrafen, wer
+- a) Gülle und Jauche entgegen der Bestimmung des § 3 Abs. 1 Z 5 aufbringt oder entgegen der Bestimmung des § 3 Abs. 1 Z 6 verbringt;
+- b) Dünge- oder Bewirtschaftungspläne nicht einhält (§ 3 Abs. 5);
+- c) in Düngeverordnungen gemäß § 4 enthaltenen Beschränkungen
+zuwiderhandelt;
+- d) in Verordnungen gemäß § 5 Abs. 2 enthaltenen Bewirtschaftungsregeln zuwiderhandelt;
+- e) als Betreiber einer Anlage ein Zeugnis gemäß § 6 Abs. 3 nicht zur Einsichtnahme auflegt;
+- f) es unterläßt, Zeugnisse und Gutachten gemäß § 6 Abs. 7 vorzulegen;
+- g) keine Lieferscheine ausfertigt oder die Zweitausfertigung dem Abnehmer nicht übergibt (§ 8 Abs. 3);
+- h) keine Einsichtnahme in das Zeugnis gemäß § 8 Abs. 5 gewährt.
+(3) der Versuch ist strafbar.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG12003796","since":"1990-12-21"} -->
+
+**6. Abschnitt**
+**Inkrafttreten**
+**§ 16**
+(1) Dieses Gesetz tritt - ausgenommen die §§ 6, 8 und 9 - nach Ablauf des Tages der Verlautbarung im Landesgesetzblatt in Kraft.
+(2) Die §§ 6, 8 und 9 treten am 1. 1. 1991 in Kraft.
+(3) Die Verordnungen gemäß § 10 können bereits vor dem in Abs. 2 genannten Zeitpunkt erlassen werden, sie dürfen jedoch erst am 1. 1. 1991 in Kraft treten.
