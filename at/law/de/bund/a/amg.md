@@ -380,12 +380,16 @@ Der Meldung sind beizufügen:
 (4) Die Abgabe von Stoffen und Zubereitungen aus Stoffen im Sinne des § 1 Abs. 3 Z 9 in Selbstbedienung oder durch Versandhandel ist verboten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12139683","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40040029","since":"2002-12-01","amended_by":"BGBl. I Nr. 12/2003"} -->
 
 § 12. (1) Arzneispezialitäten bedürfen keiner Zulassung, wenn
 - 1. diese zur Durchführung der nichtklinischen oder der klinischen Prüfungen bestimmt sind,
 - 2. ein zur selbständigen Berufsausübung im Inland berechtigter Arzt oder Tierarzt bescheinigt, daß die Arzneispezialität zur Abwehr einer Lebensbedrohung oder schweren gesundheitlichen Schädigung dringend benötigt wird und dieser Erfolg mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft voraussichtlich nicht erzielt werden kann, oder
-- 3. die Arzneispezialität zur medizinischen Behandlung für den Fall des Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990, BGBl. Nr. 305, benötigt wird und der Erfolg dieser Behandlung mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand des Wissens voraussichtlich nicht erzielt werden kann.
+- 3. die Arzneispezialität zur medizinischen Behandlung
+  - a) für den Fall eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 2001, BGBl. I Nr. 146, oder
+  - b) in Vorbereitung einer Entsendung nach dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, oder im Rahmen einer solchen Entsendung
+benötigt wird und der Erfolg dieser Behandlung mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft nicht erzielt werden kann,
+- 4. die Arzneispezialität zur Vorbeugung vor oder im Zusammenhang mit einer von einer Katastrophe, terroristischen Bedrohung oder kriegerischen Auseinandersetzung ausgehenden Gefahrensituation angewendet werden soll und der Erfolg mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft nicht erzielt werden kann.
 (2) Wird ein Antrag auf Kostenübernahme einer in Österreich nicht zugelassenen Arzneispezialität bei einem österreichischen Sozialversicherungsträger gestellt, so hat der inländische Hersteller oder der Antragsteller auf Erteilung einer Einfuhrbewilligung nach Arzneiwareneinfuhrgesetz, BGBl. Nr. 179/1970, dem österreichischen Sozialversicherungsträger auf Aufforderung unverzüglich und unentgeltlich jene Informationen zur Verfügung zu stellen, die zumindest den Angaben in der Fachinformation entsprechen.
 
 ## § 13
@@ -1117,7 +1121,7 @@ in deutlich lesbarer Form die wesentlichen Informationen über die Arzneispezial
 (2) Der Bundesminister für Gesundheit und Konsumentenschutz hat in einer Verordnung gemäß § 10 Abs. 5 zu bestimmen, welche Informationen in welcher Ausgestaltung in die Arzneimittelwerbung im Sinne des Abs. 1 aufzunehmen sind.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40027569","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 57","id":"NOR40040030","since":"2002-12-01","amended_by":"BGBl. I Nr. 12/2003"} -->
 
 **VI. ABSCHNITT**
 **Vertrieb**
@@ -1127,7 +1131,10 @@ in deutlich lesbarer Form die wesentlichen Informationen über die Arzneispezial
 - 2. Drogisten oder andere Gewerbetreibende, die gemäß § 59 Abs. 3 zur Abgabe von Arzneimitteln befugt sind,
 - 3. Hersteller ausschließlich zum Zweck der Herstellung von Arzneimitteln oder soweit sie gemäß der Gewerbeordnung 1994 zum Handel mit Arzneimitteln befugt sind,
 - 4. Arzneimittel-Großhändler,
-- 5. Gebietskörperschaften zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben der Impfprophylaxe und Seuchenbekämpfung, sofern die Kosten von ihnen überwiegend getragen werden,
+- 5. Gebietskörperschaften
+  - a) im Zusammenhang mit Aufgaben der Impfprophylaxe oder zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben der Seuchenbekämpfung,
+  - b) zur humanitären Hilfeleistung im Zusammenhang mit einer im Ausland eingetretenen Katastrophe oder einem schweren Unglücksfall,
+  - c) zur Aufrechterhaltung der Arzneimittelversorgung im Inland, wenn dies im Zusammenhang mit einer Katastrophe oder internationalen Krise erforderlich ist,
 - 6. Einrichtungen des Österreichischen Bundesheeres, die der Arzneimittelversorgung des Bundesheeres dienen,
 - 7. Einrichtungen, die vorläufige gerichtliche Verwahrungen beziehungsweise Anhaltungen, gerichtliche Freiheitsstrafen beziehungsweise mit Freiheitsentziehung verbundene vorbeugende gerichtliche Maßnahmen vollziehen, sofern diese Arzneimittel zur Erfüllung ihrer Aufgaben benötigen, und
 - 8. wissenschaftliche Institute und Untersuchungsanstalten der Gebietskörperschaften, sofern diese Arzneimittel zur Erfüllung ihrer Aufgaben benötigen.
