@@ -605,14 +605,14 @@ Wird der Text eines Wechsels geändert, so haften diejenigen, die nach der Ände
 (2) Der Anbringung der Klage stehen in bezug auf die Unterbrechung der wechselrechtlichen Verjährung die vom Beklagten bewirkte Streitverkündigung und die Geltendmachung des Anspruchs in der mündlichen Verhandlung gleich.
 
 ## Art. 72
-<!-- {"label":"Art. 72","id":"NOR40255348","since":"1963-08-11","amended_by":"BGBl. Nr. 190/1963"} -->
+<!-- {"label":"Art. 72","id":"NOR12025884","since":"1978-07-08","amended_by":"BGBl. Nr. 306/1978"} -->
 
 **ZWÖLFTER ABSCHNITT.**
 **Allgemeine Vorschriften.**
 **Artikel 72.**
 (1) Verfällt der Wechsel an einem gesetzlichen Feiertag, so kann die Zahlung erst am nächsten Werktag verlangt werden. Auch alle anderen auf den Wechsel bezüglichen Handlungen, insbesondere die Vorlegung zur Annahme und die Protesterhebung, können nur an einem Werktag stattfinden.
 (2) Fällt der letzte Tag einer Frist, innerhalb deren eine dieser Handlungen vorgenommen werden muß, auf einen gesetzlichen Feiertag, so wird die Frist bis zum nächsten Werktag verlängert. Feiertage, die in den Lauf einer Frist fallen, werden bei der Berechnung der Frist mitgezählt.
-(3) Feiertage im Sinne der vorstehenden Absätze sind außer den Sonntagen die nach dem Feiertagsruhegesetz 1957, BGBl. Nr. 153, in der jeweils geltenden Fassung als Feiertage bestimmten Tage; Samstage und der Karfreitag werden den Feiertagen gleichgestellt.
+(3) Feiertage im Sinne der vorstehenden Absätze sind außer den Sonntagen die nach dem Feiertagsruhegesetz 1957, BGBl. Nr. 153, in der jeweils geltenden Fassung als Feiertage bestimmten Tage; Samstage, der Karfreitag und der 24. Dezember werden den Feiertagen gleichgestellt.
 
 ## Art. 73
 <!-- {"label":"Art. 73","id":"NOR12025885","since":"1955-05-01"} -->
