@@ -1286,6 +1286,13 @@ Schulverzeichnisse, Protokolle, Formblätter
 - 5. § 14 Abs. 7, § 19 Abs. 2, der Entfall des § 22 Abs. 7, § 23 Abs. 1, § 63a Abs. 1 Z 1 lit. k (Ersatz des Strichpunktes durch einen Beistrich) und l, § 64 Abs. 1 Z 1 lit. m und n, § 64 Abs. 7 sowie § 68 lit. h treten mit 1. September 1998 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR12127427","since":"1998-06-01","amended_by":"BGBl. I Nr. 133/1998"} -->
+
+Übergangsrecht
+§ 82a. Abweichend von § 33 Abs. 2 lit. f ist ein Schüler, der die
+1. Stufe einer berufsbildenden mittleren oder höheren Schule oder einer höheren Anstalt der Lehrerbildung und der Erzieherbildung in den Schuljahren 1997/98 bis 2000/01 mit vier oder mehr „Nicht genügend'' in Pflichtgegenständen abgeschlossen hat, zum einmaligen Wiederholen dieser 1. Schulstufe berechtigt; § 27 findet Anwendung.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12127815","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
 
