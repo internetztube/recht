@@ -523,14 +523,6 @@ Postsendungen und telegraphische Depeschen.
 Bei gesetzlichen oder richterlichen Fristen, die in bürgerlichen Rechtssachen einer Partei zur Abgabe von Erklärungen, Anbringung von Anträgen, Überreichung von Schriftsätzen oder zur Vornahme anderer, ein gerichtliches Verfahren betreffenden Handlungen offen stehen, werden die Tage des Postenlaufes in die Frist nicht eingerechnet.
 Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
 
-## § 90
-<!-- {"label":"§ 90","id":"NOR12000166","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
-
-Vertreter für Verfahrenshilfe genießende Parteien
-§. 90.
-(Anm.: Aufgehoben durch Art. VI Z 7 BG, BGBl. Nr. 135/1983)
-Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange unterliegenden streitigen oder in einem außerstreitigen Verfahren bei einem Gerichte außerhalb ihres Wohnsitzes oder ständigen Aufenthaltes Anträge zu stellen oder Erklärungen abzugeben hat, sind die Bestimmungen des § 64, Z. 4, Z. P. O. sinngemäß anzuwenden.
-
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12000167","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
