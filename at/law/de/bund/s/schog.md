@@ -41,15 +41,32 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 § 3. Gliederung der österreichischen Schulen.
 (1) Das österreichische Schulwesen stellt in seinem Aufbau eine Einheit dar. Seine Gliederung wird durch die Alters- und Reifestufen, die verschiedenen Begabungen und durch die Lebensaufgaben und Berufsziele bestimmt. Der Erwerb höherer Bildung und der Übertritt von einer Schulart in eine andere ist allen hiefür geeigneten Schülern zu ermöglichen. Schüler und Eltern sind über die Aufgaben und Voraussetzungen der verschiedenen Schularten zu informieren und insbesondere in der 4. und 8. Schulstufe sowie vor dem Abschluß einer Schulart über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg zu beraten.
 (2) Die Schulen gliedern sich
-- a) nach ihrem Bildungsinhalt in:
-  - aa) allgemeinbildende Schulen,
-  - bb) berufsbildende Schulen,
-  - cc) Anstalten der Lehrerbildung und der Erzieherbildung;
-- b) nach ihrer Bildungshöhe in:
-  - aa) Pflichtschulen,
-  - bb) mittlere Schulen,
-  - cc) höhere Schulen,
-  - dd) Akademien.
+- 1. nach ihrem Bildungsinhalt in:
+  - a) allgemeinbildende Schulen,
+  - b) berufsbildende Schulen,
+  - c) Anstalten der Lehrerbildung und der Erzieherbildung;
+- 2. nach ihrer Bildungshöhe in:
+  - a) Primarschulen,
+  - b) Sekundarschulen,
+  - c) Akademien.
+(3) Primarschulen sind
+- 1. die Volksschule bis einschließlich der 4. Schulstufe,
+- 2. die entsprechenden Stufen der Sonderschule.
+(4) Sekundarschulen sind
+- 1. die Oberstufe der Volksschule,
+- 2. die Hauptschule,
+- 3. der Polytechnische Lehrgang,
+- 4. die entsprechenden Stufen der Sonderschule,
+- 5. die Berufsschulen,
+- 6. die mittleren Schulen,
+- 7. die höheren Schulen.
+(5) Akademien sind
+- 1. die Akademie für Sozialarbeit,
+- 2. die Pädagogische und die Berufspädagogische Akademie,
+- 3. das Pädagogische Institut.
+(6) Pflichtschulen sind
+- 1. die allgemeinbildenden Pflichtschulen (Volksschulen, Hauptschulen, Sonderschulen, Polytechnische Lehrgänge),
+- 2. die berufsbildenden Pflichtschulen (Berufsschulen).
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12118408","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
@@ -157,8 +174,13 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 ## § 8c
 <!-- {"label":"§ 8c","id":"NOR12125580","since":"1994-09-01","amended_by":"BGBl. Nr. 642/1994"} -->
 
-**Studienberechtigungsprüfung**
-§ 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese durch die erfolgreiche Ablegung einer Studienberechtigungsprüfung oder durch Erwerbung des Diplomgrades gemäß § 35 AHStG oder den erfolgreichen Abschluß eines anderen Schulbesuches, für den die Reifeprüfung Aufnahmevoraussetzung ist, ersetzt.
+**Ersatz der Reifeprüfung als Aufnahmsvoraussetzung**
+§ 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
+- 1. den Erwerb des Diplomgrades gemäß § 35 AHStG,
+- 2. den Erwerb des Akademischen Grades gemäß § 5 FHStG,
+- 3. den erfolgreichen Abschluß eines anderen Schulbesuches, für den die Reifeprüfung Aufnahmsvoraussetzung ist,
+- 4. den Erwerb eines ausländischen Zeugnisses, wobei die Gleichwertigkeit dann gegeben ist, wenn mit diesem Zeugnis im Ausstellungsland die allgemeine Voraussetzung zu einem Hochschulbesuch oder zu einem Hochschulbesuch der dem beabsichtigten Schulbesuch entsprechenden Richtung ohne zusätzliche Voraussetzung verbunden ist,
+- 5. die erfolgreiche Ablegung einer einschlägigen Studienberechtigungsprüfung.
 (2) Zur Studienberechtigungsprüfung sind Aufnahmsbewerber zuzulassen, die das 22. Lebensjahr vollendet haben und eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Fachrichtung) nachweisen. Bewerber, die eine Lehrabschlußprüfung gemäß dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969 in seiner jeweils geltenden Fassung, eine mittlere Schule oder eine nach Umfang und Anforderungen gleichwertige inländische Berufsausbildung erfolgreich abgeschlossen und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung eines weiteren Bildungsganges) erreicht haben, sind bereits nach Vollendung des 20. Lebensjahres zuzulassen.
 (3) Die Studienberechtigungsprüfung hat folgende Prüfungsgebiete zu umfassen:
 - 1. einen Aufsatz über ein allgemeines Thema,
@@ -693,7 +715,7 @@ Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fac
   - a) zur Vorbereitung zum Eintritt in den III. Jahrgang einer Höheren technischen oder gewerblichen Lehranstalt oder in einen Aufbaulehrgang entsprechender Fachrichtung ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen und eine Lehrabschlußprüfung in einem der Fachrichtung entsprechenden Lehrberuf erfolgreich abgelegt haben;
   - b) zur Vorbereitung zum Eintritt in eine Höhere technische oder gewerbliche Lehranstalt für Berufstätige ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen haben. Der Bundesminister für Unterricht und Kunst hat durch Verordnung zu bestimmen, daß Personen, die eine Lehrabschlußprüfung in einem der Fachrichtung entsprechenden Lehrberuf abgelegt und den Vorbereitungslehrgang erfolgreich abgeschlossen haben, zum Eintritt in den II. Jahrgang einer Höheren technischen oder gewerblichen Lehranstalt für Berufstätige berechtigt sind, sofern dies im Hinblick auf den Lehrabschluß und die Lehrpläne des betreffenden Vorbereitungslehrganges und der betreffenden Fachrichtung der Höheren technischen oder gewerblichen Lehranstalt für Berufstätige gerechtfertigt ist.
 Schüler, die eine Werkmeisterschule erfolgreich abgeschlossen haben und durch einen zusätzlichen Unterricht die Kenntnisse eines Vorbereitungslehrganges nachweisen, sind den Absolventen des betreffenden Vorbereitungslehrganges gleichgestellt.
-Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abgesehen von der Eignungsprüfung für kunstgewerbliche Meisterschulen und Meisterklassen (Z 1 lit. c) – die Ablegung einer Aufnahmsprüfung nicht erforderlich. Diese Sonderformen können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern sind.
+Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abgesehen von der Eignungsprüfung für kunstgewerbliche Meisterschulen und Meisterklassen (Z 1 lit. c) – die Ablegung einer Aufnahmsprüfung nicht erforderlich. In Vorbereitungslehrgänge können auch Berufsschüler nach erfolgreichem Abschluß der 1. Klasse der Berufsschule aufgenommen werden. Die Sonderformen können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
 (2) Für die Lehrpläne der in Abs. 1 genannten Sonderformen sind die Bestimmungen des § 58 Abs. 4 nach den Erfordernissen der betreffenden Ausbildung sinngemäß anzuwenden. Die Lehrpläne der Vorbereitungslehrgänge gemäß Abs. 1 Z 2 lit. b haben für Bewerber, die keine Lehrabschlußprüfung in einem entsprechenden Lehrberuf erfolgreich abgelegt oder keine einschlägige Fachschule oder Werkmeisterschule erfolgreich abgeschlossen haben, einen zusätzlichen praktischen Unterricht vorzusehen.
 (3) Darüber hinaus können gewerbliche und technische Fachschulen, Lehrgänge und Kurse als Sonderformen unter besonderer Berücksichtigung der Erfordernisse bestimmter Wirtschaftszweige geführt werden, für deren Lehrpläne die Bestimmungen des § 58 Abs. 4 und des § 60 Abs. 2 sinngemäß anzuwenden sind.
 (4) Ferner können gewerbliche, technische und kunstgewerbliche Fachschulen oder einzelne ihrer Klassen als Sonderformen unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrpläne die Bestimmungen des § 58 Abs. 4 sinngemäß anzuwenden sind.
@@ -716,7 +738,7 @@ Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abge
 - a) Handelsschulen für Berufstätige, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Handelsschule zu führen. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 anzuwenden.
 - b) Lehrgänge und Kurse zur Aus- oder Weiterbildung auf verschiedenen kaufmännischen Fachgebieten können mit einer Dauer bis zu einem Jahr geführt werden. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden;
 - c) Speziallehrgänge für Personen, die eine mittlere oder höhere Schule erfolgreich abgeschlossen oder die Lehrabschlußprüfung erfolgreich abgelegt haben, zur Vermittlung einer Spezialausbildung oder Ergänzung ihrer Fachausbildung mit der Dauer bis zu zwei Jahren. Die Speziallehrgänge können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern sind. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden;
-- d) Vorbereitungslehrgänge zur Vorbereitung zum Eintritt in den III. Jahrgang einer Handelsakademie oder in den III. Jahrgang einer Handelsakademie für Berufstätige oder in einen Aufbaulehrgang kaufmännischer Art ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen und die Lehrabschlußprüfung in einem Lehrberuf kaufmännischer Richtung erfolgreich abgelegt haben, mit der Dauer von einem Jahr. Die Vorbereitungslehrgänge können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern sind. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
+- d) Vorbereitungslehrgänge zur Vorbereitung zum Eintritt in den III. Jahrgang einer Handelsakademie oder in den III. Jahrgang einer Handelsakademie für Berufstätige oder in einen Aufbaulehrgang kaufmännischer Art ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen und die Lehrabschlußprüfung in einem Lehrberuf kaufmännischer Richtung erfolgreich abgelegt haben, mit der Dauer von einem Jahr. In Vorbereitungslehrgänge können auch Berufsschüler nach erfolgreichem Abschluß der 1. Klasse der Berufsschule aufgenommen werden. Die Vorbereitungslehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
 Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
 (2) Ferner können Handelsschulen oder einzelne ihrer Klassen als Sonderform unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrplan die Bestimmungen des § 60 Abs. 2 sinngemäß anzuwenden sind.
 
