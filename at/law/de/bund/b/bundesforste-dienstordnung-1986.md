@@ -13,13 +13,18 @@ language_status: "official"
 # Bundesforste-Dienstordnung 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12102070","since":"1986-06-12"} -->
+<!-- {"label":"§ 1","id":"NOR12104255","since":"1989-10-21"} -->
 
-ABSCHNITT I
-ALLGEMEINE BESTIMMUNGEN
-Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz ist, soweit in den Abschnitten VII und VIII nicht anderes bestimmt ist, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen und beim Wirtschaftskörper „Österreichische Bundesforste'' in einem der in der Anlage A angeführten Dienstzweige verwendet werden.
-(2) Auf Personen, die als Ferialpraktikanten, Forstpraktikanten oder Lehrlinge beschäftigt werden, ist dieses Bundesgesetz nicht anzuwenden.
+**ABSCHNITT I**
+**ALLGEMEINE BESTIMMUNGEN**
+**Anwendungsbereich**
+§ 1. (1) Dieses Bundesgesetz ist, soweit in den Abschnitten VII und VIII nicht anderes bestimmt ist, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen und beim Wirtschaftskörper „Österreichische Bundesforste“ in einem der in der Anlage A angeführten Dienstzweige verwendet werden.
+(2) Auf Personen, die als
+- 1. Ferialangestellte,
+- 2. Ferialpraktikanten,
+- 3. Forstpraktikanten oder
+- 4. Lehrlinge
+beschäftigt werden, ist dieses Bundesgesetz nicht anzuwenden. Als Ferialangestellte gelten Personen, die fallweise jeweils bis zu zwölf Wochen insbesondere zur Erleichterung der Urlaubsabwicklung und zur Bewältigung von Arbeitsspitzen aufgenommen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12102071","since":"1986-06-12"} -->
@@ -168,10 +173,10 @@ Nebenbeschäftigung
 (BGBl. Nr. 594/1980, Art. I Z 6)
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12102088","since":"1987-06-20","amended_by":"BGBl. Nr. 238/1987"} -->
+<!-- {"label":"§ 18a","id":"NOR12104256","since":"1989-10-21","amended_by":"BGBl. Nr. 500/1989"} -->
 
 Meldepflicht
-§ 18a. Der Bedienstete hat der Generaldirektion den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, zu melden.
+§ 18a. Der Bedienstete hat der Generaldirektion den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, zu melden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12102089","since":"1986-06-12"} -->
@@ -337,17 +342,16 @@ erhöht sich um 50 vH.
 (3) In der Verwendungsstufe C 1 findet die Vorrückung in die weiteren Zulagenstufen nach jeweils vier Jahren, in den anderen Verwendungsstufen findet die Vorrückung in die weiteren Zulagenstufen nach jeweils fünf Jahren statt. (BGBl. Nr. 594/1980, Art. I Z 12)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12102097","since":"1986-06-12"} -->
+<!-- {"label":"§ 27","id":"NOR12104257","since":"1989-10-21"} -->
 
-Überstellung in eine höhere Verwendungsstufe
+**Überstellung in eine höhere Verwendungsstufe**
 § 27. (1) Wird ein Bediensteter mit einem Arbeitsplatz betraut, der den Anspruch auf eine höhere Verwendungsstufe begründet, und ist die Verwendungszulage in der niedrigsten Zulagenstufe der neuen Verwendungsstufe niedriger als die bisherige Verwendungszulage, so gebührt dem Bediensteten die der bisherigen Verwendungszulage dem Betrage nach entsprechende Zulagenstufe, wenn aber eine solche Zulagenstufe nicht vorgesehen ist, die Zulagenstufe mit der nächsthöheren Verwendungszulage.
 (2) Wird ein Bediensteter in die nächsthöhere Verwendungsstufe seiner Verwendungsgruppe überstellt, so gebührt ihm, wenn es für ihn günstiger ist, abweichend vom Abs. 1 die gegenüber der bisher innegehabten Zulagenstufe der Bezeichnung nach nächstniedrigere Zulagenstufe der neuen Verwendungsstufe.
 (3) Wird der Bedienstete innerhalb seiner Verwendungsgruppe in eine höhere als die nächsthöhere Verwendungsstufe überstellt, so gebührt ihm diejenige Zulagenstufe der neuen Verwendungsstufe, die sich ergäbe, wenn er unmittelbar nacheinander sämtliche dazwischenliegenden Verwendungsstufen aufsteigend unter Anwendung der Abs. 1 beziehungsweise 2 durchlaufen hätte.
 (4) Nach der Überstellung in eine höhere Verwendungsstufe rückt der Bedienstete in die nächsthöhere Zulagenstufe in dem Zeitpunkt vor, in dem er in der bisherigen Verwendungsstufe nach den Abs. 1 bis 3 die Voraussetzung für das Erreichen der nächsthöheren Zulagenstufe der neuen Verwendungsstufe erfüllt hätte, spätestens aber nach Ablauf der im § 26 Abs. 2 und 3 genannten Zeiträume und dem Erreichen der im § 25 Abs. 4 angeführten Gehaltsstufe. Hat der Bedienstete in der bisherigen Verwendungsstufe die höchste Zulagenstufe erreicht, so ist ihm die Zeit, die er in der höchsten Zulagenstufe der bisherigen Verwendungsstufe verbracht hat, bis zum Ausmaß von fünf Jahren in der neuen Zulagenstufe der höheren Verwendungsstufe anzurechnen.
 (5) Die in den Abs. 2 bis 4 angeführten Maßnahmen sind nur insoweit zulässig, als damit nicht eine bessere Einstufung erzielt wird, als sie der Bedienstete erreicht hätte, wenn er die in den bisherigen Verwendungsstufen zurückgelegte Zeit bereits in der neuen Verwendungsstufe zurückgelegt hätte.
-(6) Abweichend von den Abs. 1 bis 3 und 5 gebührt den Bediensteten der Verwendungsstufe A 2 der Zulagenstufe 2 und der Verwendungsstufe A 3 der Zulagenstufe 3, die mit einem Arbeitsplatz der Verwendungsstufe A 1 betraut werden, die Zulagenstufe 2 der Verwendungsstufe A 1.
+(6) Abweichend von den Abs. 1 bis 3 gebührt den Bediensteten der Verwendungsstufe A 2 der Zulagenstufe 2 und der Verwendungsstufe A 3 der Zulagenstufe 3, die mit einem Arbeitsplatz der Verwendungsstufe A 1 betraut werden, die Zulagenstufe 2 der Verwendungsstufe A 1.
 (7) Die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen über den Zeitpunkt der Vorrückung sind auf die Vorrückung in höhere Zulagenstufen sinngemäß anzuwenden.
-(BGBl. Nr. 594/1980, Art. I Z 13)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12104258","since":"1989-08-01","amended_by":"BGBl. Nr. 500/1989"} -->
@@ -578,13 +582,13 @@ Ausmaß des Erholungsurlaubes
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12103559","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 44","id":"NOR12104263","since":"1989-10-21"} -->
 
-Erhöhung des Urlaubsausmaßes für Invalide
+**Erhöhung des Urlaubsausmaßes für Invalide**
 § 44. (1) Der Bedienstete hat Anspruch auf Erhöhung des ihm gemäß § 43 gebührenden Urlaubsausmaßes um zwei Werktage, wenn am Stichtag (§ 43 Abs. 5) eine der folgenden Voraussetzungen gegeben ist:
 - 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, des Opferfürsorgegesetzes oder des Heeresversorgungsgesetzes wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
-- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970;
+- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes;
 - 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969, in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
 (2) Das im Abs. 1 genannte Ausmaß von zwei Werktagen erhöht sich bei einer Minderung der Erwerbsfähigkeit von mindestens
 40 vH auf ........................................ 4 Werktage,
@@ -908,47 +912,44 @@ Anwartschaft
 (3) Die Anwartschaft erlischt jedoch in den Fällen des Abs. 2 Z 3 bei Kündigung durch die Generaldirektion und des Abs. 2 Z 6 nicht, wenn innerhalb von fünf Jahren nach Beendigung des Dienstverhältnisses die Pension aus der gesetzlichen Pensionsversicherung anfällt.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12102143","since":"1986-06-12"} -->
+<!-- {"label":"§ 73","id":"NOR12104264","since":"1989-10-21"} -->
 
-Leistungen
+**Leistungen**
 § 73. (1) Nach Maßgabe der §§ 74 bis 80 gebühren folgende Leistungen:
-- 1. Zuschüsse zu den Pensionen aus der gesetzlichen Pensionsversicherung für den Bediensteten, den überlebenden Ehegatten und die Waisen;
+- 1. Zuschüsse zu den Pensionen aus der gesetzlichen Pensionsversicherung für den Bediensteten, den überlebenden Ehegatten, die Waisen und den früheren Ehegatten;
 - 2. Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag;
 - 3. Sonderzahlungen;
 - 4. Abfindung für den wiederverehelichten überlebenden Ehegatten.
-(BGBl. Nr. 426/1985, Art. IV Z 2)
 (2) Vorschüsse und Geldaushilfen können unter sinngemäßer Anwendung der für Bundesbeamte geltenden pensionsrechtlichen Vorschriften gewährt werden.
-(BGBl. Nr. 321/1973, Art. I Z 6)
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12102144","since":"1986-06-12"} -->
+<!-- {"label":"§ 74","id":"NOR12104265","since":"1989-10-21"} -->
 
-Anspruch auf Zuschüsse
+**Anspruch auf Zuschüsse**
 § 74. (1) Dem Bediensteten, dessen Anwartschaft auf Leistungen nach diesem Abschnitt nicht erloschen ist, gebührt ab dem der Beendigung des Dienstverhältnisses nächstfolgenden Monatsersten, frühestens jedoch ab dem Zeitpunkt, ab dem die Pension aus der gesetzlichen Pensionsversicherung rechtskräftig zuerkannt wird, ein Zuschuß.
-(2) Dem überlebenden Ehegatten eines Bediensteten, dessen Anwartschaft auf Leistungen nach diesem Abschnitt nicht erloschen ist, gebührt ein Zuschuß, wenn er im Sinne der für Bundesbeamte geltenden pensionsrechtlichen Vorschriften versorgungsberechtigt ist. (BGBl. Nr. 426/1985, Art. IV Z 3)
+(2) Dem überlebenden Ehegatten eines Bediensteten, dessen Anwartschaft auf Leistungen nach diesem Abschnitt nicht erloschen ist, gebührt ein Zuschuß, wenn er im Sinne der für Bundesbeamte geltenden pensionsrechtlichen Vorschriften versorgungsberechtigt ist.
 (3) Der Waise eines Bediensteten, dessen Anwartschaft auf Leistungen nach diesem Abschnitt nicht erloschen ist, gebührt ein Zuschuß, wenn sie im Sinne der für Bundesbeamte geltenden pensionsrechtlichen Vorschriften versorgungsberechtigt ist.
+(4) Dem früheren Ehegatten eines Bediensteten, dessen Anwartschaft auf Leistungen nach diesem Abschnitt nicht erloschen ist, gebührt ein Zuschuß, wenn er im Sinne der für Bundesbeamte geltenden pensionsrechtlichen Vorschriften versorgungsberechtigt ist.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12102145","since":"1986-06-12"} -->
+<!-- {"label":"§ 75","id":"NOR12104266","since":"1989-10-21","amended_by":"BGBl. Nr. 500/1989"} -->
 
 Ausmaß der Zuschüsse
-§ 75. (1) Der Zuschuß für den Bediensteten gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages und zuzüglich allfälliger Kinderzuschüsse hinter dem nach § 76 ermittelten Vergleichsruhegenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsruhegenuß und einer allfälligen Teuerungszulage zurückbleibt. (BGBl. Nr. 426/1985, Art. IV Z 4)
-(2) Der Zuschuß für den überlebenden Ehegatten gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages hinter dem nach § 76 ermittelten Vergleichsversorgungsgenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsversorgungsgenuß und einer allfälligen Teuerungszulage zurückbleibt.
-(BGBl. Nr. 426/1985, Art. IV Z 4)
+§ 75. (1) Der Zuschuß für den Bediensteten gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages und zuzüglich allfälliger Kinderzuschüsse hinter dem nach § 76 ermittelten Vergleichsruhegenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsruhegenuß und einer allfälligen Teuerungszulage zurückbleibt.
+(2) Der Zuschuß für den überlebenden Ehegatten und der Zuschuß für den früheren Ehegatten gebühren in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages hinter dem nach § 76 ermittelten Vergleichsversorgungsgenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsversorgungsgenuß und einer allfälligen Teuerungszulage zurückbleibt.
 (3) Der Zuschuß für die Waise gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung hinter dem nach § 76 ermittelten Vergleichsversorgungsgenuß zuzüglich einer allfälligen für die Waise in Betracht kommenden Zulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsversorgungsgenuß und einer allfälligen Teuerungszulage zurückbleibt.
-(4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht. (BGBl. Nr. 426/1985, Art. IV Z 5)
-(BGBl. Nr. 321/1973, Art. I Z 7)
+(4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12102146","since":"1986-06-12"} -->
+<!-- {"label":"§ 76","id":"NOR12104267","since":"1989-10-21","amended_by":"BGBl. Nr. 500/1989"} -->
 
 Vergleichsruhe(Versorgungs)genuß
-§ 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln, wobei § 40 a des Pensionsgesetzes 1965, BGBl. Nr. 340, mit Ausnahme des Abs. 5 anzuwenden ist. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen. (BGBl. Nr. 406/1984, Art. II Z 2)
-(2) Bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) gilt das im Monat des Ausscheidens aus dem Dienstverhältnis gebührende Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage und Ergänzungszulage als ruhegenußfähiger Monatsbezug. Die nach Vollendung des 18. Lebensjahres im Dienstverhältnis zu den Österreichischen Bundesforsten zurückgelegte Dienstzeit gilt, soweit im Abs. 6 nicht anderes bestimmt ist, als ruhegenußfähige Bundesdienstzeit. Vordienstzeiten sind unter sinngemäßer Anwendung der für die Anrechnung von Ruhegenußvordienstzeiten für Bundesbeamte jeweils geltenden gesetzlichen Bestimmungen zu berücksichtigen. (BGBl. Nr. 321/1973, Art. I Z 8)
+§ 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
+(2) Bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) gilt das im Monat des Ausscheidens aus dem Dienstverhältnis gebührende Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage und Ergänzungszulage als ruhegenußfähiger Monatsbezug. Die nach Vollendung des 18. Lebensjahres im Dienstverhältnis zu den Österreichischen Bundesforsten zurückgelegte Dienstzeit gilt, soweit im Abs. 6 nicht anderes bestimmt ist, als ruhegenußfähige Bundesdienstzeit. Vordienstzeiten sind unter sinngemäßer Anwendung der für die Anrechnung von Ruhegenußvordienstzeiten für Bundesbeamte jeweils geltenden gesetzlichen Bestimmungen zu berücksichtigen.
 (3) Vordienstzeiten, für die im Sinne der für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen ein Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen zu leisten wäre, sind bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) zu berücksichtigen.
 (4) Soweit Vordienstzeiten berücksichtigt werden, für die ein Bundesbeamter einen besonderen Pensionsbeitrag zu entrichten hat, sind vom Bediensteten Beiträge zu entrichten. Diese Beiträge werden nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen mit der Maßgabe festgesetzt, daß die Bemessungsgrundlage des Beitrages das Gehalt (zuzüglich Verwendungszulage mit allfälligem Zuschlag, Ergänzungszulage und Teuerungszulagen) bildet, das dem Bediensteten für den ersten vollen Monat seiner Dienstleistung gebührt hat.
 (5) Bei Bediensteten, die auf Grund eines öffentlich-rechtlichen Dienstverhältnisses Anspruch auf einen Ruhegenuß haben, wird die der Ermittlung dieses Ruhegenusses zugrunde gelegte Dienstzeit bei der Ermittlung des Vergleichsruhegenusses nicht berücksichtigt. Dies gilt auch für die Ermittlung des Vergleichsversorgungsgenusses für Hinterbliebene nach solchen Bediensteten.
-(6) Zeiträume, in denen der Bedienstete bei bestehendem Dienstverhältnis keine Bezüge erhalten hat, sind bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) nicht zu berücksichtigen. Dies gilt nicht für die Zeit des Präsenz- oder Zivildienstes, für die Zeit eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 und für die Zeiten, für die der Bedienstete Beiträge (§ 81) im vollen Ausmaß entrichtet hat. (BGBl. Nr. 307/1981, Art. III Z 3)
+(6) Zeiträume, in denen der Bedienstete bei bestehendem Dienstverhältnis keine Bezüge erhalten hat, sind bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) nicht zu berücksichtigen. Dies gilt nicht für die Zeit des Präsenz- oder Zivildienstes, für die Zeit eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 und für die Zeiten, für die der Bedienstete Beiträge (§ 81) im vollen Ausmaß entrichtet hat.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12102147","since":"1986-06-12"} -->
@@ -1427,26 +1428,23 @@ Ablegung einer Prüfung
 (BGBl. Nr. 394/1974, Art. I Z 11)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12102168","since":"1986-06-12"} -->
+<!-- {"label":"Anl. 2","id":"NOR12104269","since":"1989-10-21"} -->
 
-Anlage B
-------------
+**Anlage B**
 Diensttitel
 - 1. Soweit im folgenden nicht anders bestimmt ist, ist die jeweilige Funktionsbezeichnung gleichzeitig der Diensttitel des Bediensteten.
 - 2. Bedienstete im höheren Dienst sind berechtigt,
-  - a) sofern sie das forstwirtschaftliche Studium vollendet haben, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 8 den Diensttitel „Forstrat der Österreichischen Bundesforste'' und ab dem Zeitpunkt des Anfalles der Gehaltsstufe 11 in der Verwendungsstufe A 3 oder ab der Überstellung in die Verwendungsstufen A 1 oder A 2 den Diensttitel „Oberforstrat der Österreichischen Bundesforste'' zu führen,
-  - b) sofern sie ein sonstiges Hochschulstudium vollendet haben, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 8 den Diensttitel „Direktionsrat der Österreichischen Bundesforste'' und ab dem Zeitpunkt des Anfalles der Gehaltsstufe 11 in der Verwendungsstufe A 3 oder ab der Überstellung in die Verwendungsstufen A 1 oder A 2 den Diensttitel „Oberdirektionsrat der Österreichischen Bundesforste'' zu führen.
-(BGBl. Nr. 594/1980, Art. I Z 17)
+  - a) sofern sie das forstwirtschaftliche Studium vollendet haben, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 8 den Diensttitel „Forstrat der Österreichischen Bundesforste“ und ab dem Zeitpunkt des Anfalles der Gehaltsstufe 11 in der Verwendungsstufe A 3 oder ab der Überstellung in die Verwendungsstufen A 1 oder A 2 den Diensttitel „Oberforstrat der Österreichischen Bundesforste“ zu führen,
+  - b) sofern sie ein sonstiges Hochschulstudium vollendet haben, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 8 den Diensttitel „Direktionsrat der Österreichischen Bundesforste“ und ab dem Zeitpunkt des Anfalles der Gehaltsstufe 11 in der Verwendungsstufe A 3 oder ab der Überstellung in die Verwendungsstufen A 1 oder A 2 den Diensttitel „Oberdirektionsrat der Österreichischen Bundesforste“ zu führen.
+  - c) in der Verwendungsstufe A 1 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 12, in der Verwendungsstufe A 2 als Oberforstmeister ab dem Zeitpunkt des Anfalles der Gehaltsstufe 14, in der Verwendungsstufe A 2 als Referatsleiter in der Generaldirektion ab dem Zeitpunkt des Anfalles der Gehaltsstufe 15 und in der Verwendungsstufe A 2 in sonstiger Verwendung ab dem Zeitpunkt des Anfalles der Gehaltsstufe 16 den Diensttitel “Hofrat der Österreichischen Bundesforste” zu führen.
 - 3. Bedienstete im gehobenen Dienst sind berechtigt,
-  - a) wenn sie im gehobenen Forstdienst tätig sind und die Gehaltsstufe 10 erreicht haben, den Diensttitel „Oberförster der Österreichischen Bundesforste'' zu führen; die Generaldirektion kann solchen Bediensteten, wenn sie die Gehaltsstufe 18 erreicht haben und seit mindestens fünf Jahren in einer besonders verantwortungsvollen und herausgehobenen Verwendung stehen, das Recht zur Führung des Diensttitels „Forstverwalter der Österreichischen Bundesforste'' zuerkennen;
+  - a) wenn sie im gehobenen Forstdienst tätig sind und die Gehaltsstufe 10 erreicht haben, den Diensttitel „Oberförster der Österreichischen Bundesforste“ zu führen; die Generaldirektion kann solchen Bediensteten, wenn sie die Gehaltsstufe 18 erreicht haben und seit mindestens fünf Jahren in einer besonders verantwortungsvollen und herausgehobenen Verwendung stehen, das Recht zur Führung des Diensttitels „Forstverwalter der Österreichischen Bundesforste“ zuerkennen;
 die Zahl der mit diesem Diensttitel ausgestatteten Bediensteten darf 20 nicht übersteigen;
-  - b) wenn sie in sonstigen Verwendungen tätig sind, je nach Art ihrer Verwendung in den Verwendungsstufen B 3 oder B 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 11 und in der Verwendungsstufe B 4 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 15 den Diensttitel „Sekretär des Rechnungsdienstes der Österreichischen Bundesforste'', „Sekretär des technischen Dienstes der Österreichischen Bundesforste'' oder „Sekretär des Verwaltungsdienstes der Österreichischen Bundesforste'', in der Verwendungsstufe B 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 und in der Verwendungsstufe B 3 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 17 den Diensttitel „Amtsrat der Österreichischen Bundesforste'', in der Verwendungsstufe B 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 17 den Diensttitel „Amtsdirektor der Österreichischen Bundesforste'' und in der Verwendungsstufe B 1 den Diensttitel „Rechnungsdirektor der Österreichischen Bundesforste'' zu führen;(BGBl. Nr. 594/1980, Art. I Z 18)
-(BGBl. Nr. 394/1976, Art. I Z 12)
-- 4. Bedienstete im Fachdienst sind berechtigt, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 8 den Diensttitel „Kontrollor der Österreichischen Bundesforste'', ab dem Zeitpunkt des Anfalles der Gehaltsstufe 12 oder ab der Überstellung in die Verwendungsstufe C 3 den Diensttitel „Oberkontrollor der Österreichischen Bundesforste'', in den Verwendungsstufen C 3 oder C 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 16 oder ab der Überstellung in die Verwendungsstufe C 1 den Diensttitel „Fachinspektor der Österreichischen Bundesforste'' und in den Verwendungsstufen C 2 und C 1 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 19 den Diensttitel „Fachoberinspektor der Österreichischen Bundesforste'' zu führen. (BGBl. Nr. 398/1975, Art. I Z 8)
+  - b) wenn sie in sonstigen Verwendungen tätig sind, je nach Art ihrer Verwendung in den Verwendungsstufen B 3 oder B 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 11 und in der Verwendungsstufe B 4 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 15 den Diensttitel „Sekretär des Rechnungsdienstes der Österreichischen Bundesforste“, „Sekretär des technischen Dienstes der Österreichischen Bundesforste“ oder „Sekretär des Verwaltungsdienstes der Österreichischen Bundesforste“, in der Verwendungsstufe B 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 und in der Verwendungsstufe B 3 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 17 den Diensttitel „Amtsrat der Österreichischen Bundesforste“, in der Verwendungsstufe B 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 17 den Diensttitel „Amtsdirektor der Österreichischen Bundesforste“ und in der Verwendungsstufe B 1 den Diensttitel „Rechnungsdirektor der Österreichischen Bundesforste“ zu führen;
+- 4. Bedienstete im Fachdienst sind berechtigt, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 8 den Diensttitel „Kontrollor der Österreichischen Bundesforste“, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 12 oder ab der Überstellung in die Verwendungsstufe C 3 den Diensttitel „Oberkontrollor der Österreichischen Bundesforste“, in den Verwendungsstufen C 3 oder C 2 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 16 oder ab der Überstellung in die Verwendungsstufe C 1 den Diensttitel „Fachinspektor der Österreichischen Bundesforste“ und in den Verwendungsstufen C 2 und C 1 ab dem Zeitpunkt des Anfalles der Gehaltsstufe 19 den Diensttitel „Fachoberinspektor der Österreichischen Bundesforste“ zu führen.
 - 5. Bedienstete des mittleren Dienstes sind berechtigt,
-  - a) wenn sie im Fischereidienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberfischer der Österreichischen Bundesforste'' zu führen,
-  - b) wenn sie im Forstbetriebs- und Forstschutzdienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberforstwart der Österreichischen Bundesforste'' zu führen,
-  - c) wenn sie im Jagd- und Jagdschutzdienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberjäger der Österreichischen Bundesforste'' zu führen,
-  - d) wenn sie im mittleren technischen Dienst oder im Verwaltungshilfs- und Kanzleidienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 9 den Diensttitel „Offizial der Österreichischen Bundesforste'' und ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberoffizial der Österreichischen Bundesforste'' zu führen.
-- 6. Ehemalige Bedienstete der Österreichischen Bundesforste dürfen,
-wenn ihr Dienstverhältnis nicht aus ihrem Verschulden oder durch ihren Austritt geendet hat, den zuletzt innegehabten Diensttitel weiterführen, haben aber den Zusatz „i. R.'' (im Ruhestand) anzufügen.
+  - a) wenn sie im Fischereidienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberfischer der Österreichischen Bundesforste“ zu führen,
+  - b) wenn sie im Forstbetriebs- und Forstschutzdienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberforstwart der Österreichischen Bundesforste“ zu führen,
+  - c) wenn sie im Jagd- und Jagdschutzdienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberjäger der Österreichischen Bundesforste“ zu führen,
+  - d) wenn sie im mittleren technischen Dienst oder im Verwaltungshilfs- und Kanzleidienst verwendet werden, ab dem Zeitpunkt des Anfalles der Gehaltsstufe 9 den Diensttitel „Offizial der Österreichischen Bundesforste“ und ab dem Zeitpunkt des Anfalles der Gehaltsstufe 13 den Diensttitel „Oberoffizial der Österreichischen Bundesforste“ zu führen.
+- 6. Ehemalige Bedienstete der Österreichischen Bundesforste dürfen, wenn ihr Dienstverhältnis nicht aus ihrem Verschulden oder durch ihren Austritt geendet hat, den zuletzt innegehabten Diensttitel weiterführen, haben aber den Zusatz „i. R.“ (im Ruhestand) anzufügen.
