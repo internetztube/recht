@@ -12,6 +12,12 @@ language_status: "official"
 
 # Regelung der interkonfessionellen Verhältnisse der Staatsbürger
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40026151","since":"1939-03-03","amended_by":"dRGBl. I S 384/1939"} -->
+
+**§ 3**
+Gemäß § 8 des Gesetzes treten insbesondere die entgegenstehenden Bestimmungen des Gesetzes, wodurch die interkonfessionellen Verhältnisse der Staatsbürger in den darin angegebenen Beziehungen geregelt werden, vom 25. Mai 1868, RGBl. Nr. 49, außer Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40021287","since":"1868-05-26"} -->
 
