@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40014397","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40043751","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -36,11 +36,12 @@ language_status: "official"
 - 8. die Veranlassung von wirtschaftlich sinnvollen Umschuldungsmaßnahmen nach Artikel II § 2 Abs. 1 des Bundesgesetzes über die Regelung finanzieller Beziehungen zwischen dem Bund und der Österreichischen Industrieholding Aktiengesellschaft,
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
 - 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen für sonstige Rechtsträger und Sonderkonten des Bundes nach Aufforderung des Bundesministers für Finanzen.
-(2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Finanzierungsvorhaben mit Auswirkungen auf den Bundeshaushalt zu äußern.
+(2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Kreditoperationen mit Auswirkungen auf den Bundeshaushalt sowie zum Risikomanagement und zum Finanzcontrolling beim Bund zu äußern. Gemeinden und Gemeindeverbände können sich in Finanzierungsfragen nach Befassung des Bundesministers für Finanzen durch die ÖBFA beraten lassen.
 (3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Binnenschifffahrtsfondsgesetzes, BGBl. I Nr. 69/2000, zu besorgen.
 (4) Die Österreichische Bundesfinanzierungsagentur hat nach Aufforderung durch den Bundesminister für Finanzen im Namen und für Rechnung des Bundes unter Beachtung der Ziele gemäß § 2 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986,
 - 1. Kreditoperationen für Länder durchzuführen und abzuschließen und ihnen sodann aus diesen Mitteln Darlehen zu gewähren,
 - 2. Währungstauschverträge abzuschließen, um sodann Verträge mit Ländern einzugehen, um Verpflichtungen aus Kreditoperationen dieser Länder durch inhaltliche Überbindung der Forderungen und Verpflichtungen aus diesen Währungstauschverträgen nachträglich zu ändern.
+(5) Die ÖBFA kann auch im Namen und auf Rechnung sonstiger Rechtsträger, an denen der Bund mehrheitlich beteiligt ist, oder für deren Kreditoperationen der Bund auf Grund einer Ermächtigung im Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG die Haftung als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien übernehmen darf, die Durchführung von Kreditoperationen besorgen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051470","since":"1992-12-05"} -->
@@ -51,7 +52,7 @@ language_status: "official"
 (3) Der Bundesminister für Finanzen hat die Bestellung zum Geschäftsführer zu widerrufen, wenn ein Geschäftsführer eine Weisung gemäß Abs. 2 nicht befolgt. In diesen Fällen ist unverzüglich ein neuer Geschäftsführer zu bestellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12051471","since":"1992-12-05"} -->
+<!-- {"label":"§ 4","id":"NOR40043752","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 4. (1) Jeder der Geschäftsführer ist für sich alleine zur Geschäftsführung berufen. Wenn einer der Geschäftsführer gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, so muß dieselbe vorerst unterbleiben und ist die Entscheidung des Aufsichtsrates einzuholen.
 (2) In den folgenden Angelegenheiten hat die Vornahme von Handlungen der Geschäftsführung einstimmig mit Zustimmung des Aufsichtsrates zu erfolgen:
@@ -60,7 +61,7 @@ language_status: "official"
 - 3. Beurteilung (Rating) der Vertragspartner bei Währungstauschverträgen,
 - 4. Neustrukturierungs- und Umschuldungsmaßnahmen,
 - 5. monatliche Festsetzung der Liquidität des Bundes,
-- 6. Festlegung der Veranlagungsrichtlinien und des Ratings der Schuldner bei Agenden gemäß § 2 Z 2 bis 4 und
+- 6. Festlegung der Veranlagungsrichtlinien und des Ratings der Schuldner bei Agenden gemäß § 2 Abs. 1 Z 2 bis 4 und
 - 7. die Durchführung sonstiger Kreditoperationen.
 (3) Der Vorstand hat dem Bundesminister für Finanzen und dem Aufsichtsrat jährlich Bericht über die Erfüllung der Aufgaben der ÖBFA gemäß § 2 Abs. 1 sowie vierteljährlich Zwischenbericht jeweils binnen vier Wochen nach Ablauf des Berichtszeitraumes zu erstatten.
 
@@ -106,10 +107,11 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40014398","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40043753","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (4) (Verfassungsbestimmung) § 2 Abs. 1 Z 6 tritt mit 1. September 1998 außer Kraft.
 (5) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am Tage nach der Kundmachung dieses Bundesgesetzes in Kraft.
+(6) § 2 Abs. 2 und 5, § 4 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.

@@ -78,7 +78,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40013797","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40043830","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Steuersatz
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -112,11 +112,11 @@ weniger als 18 Tonnen ........................ 75 S;
 Gesamtgewicht von 18 Tonnen oder mehr ........ 85 S,
 höchstens 3 230 S, bei Anhängern
 höchstens 2 550 S;
-    - dd) ab 1. Jänner 2001 bis zum Inkrafttreten einer fahrleistungsabhängigen Maut gemäß § 1 des Bundesstraßenfinanzierungsgesetzes 1996 8,5 Euro, mindestens 73 Euro, höchstens 340 Euro, bei Anhängern höchstens 272 Euro;
-    - ee) ab dem Inkrafttreten einer fahrleistungsabhängigen Maut gemäß § 1 des Bundesstraßenfinanzierungsgesetzes 1996
-      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von weniger als 12 Tonnen 5,09 Euro, mindestens 43,60 Euro;
-      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von 12 Tonnen oder mehr, aber weniger als 18 Tonnen 5,45 Euro;
-      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von 18 Tonnen oder mehr 6,17 Euro, höchstens 246,80 Euro, bei Anhängern höchstens 197,44 Euro.
+    - dd) ab 1. Jänner 2001 bis zum Beginn der Einhebung einer fahrleistungsabhängigen Maut gemäß § 6 Bundesstraßen-Mautgesetz 2002 8,5 Euro, mindestens 73 Euro, höchstens 340 Euro, bei Anhängern höchstens 272 Euro;
+    - ee) ab dem Beginn der Einhebung einer fahrleistungsabhängigen Maut gemäß § 6 Bundesstraßen-Mautgesetz 2002,
+      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis zu 12 Tonnen 5,09 Euro, mindestens 43,60 Euro;
+      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 12 Tonnen bis zu 18 Tonnen 5,45 Euro;
+      - - bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 18 Tonnen 6,17 Euro, höchstens 246,80 Euro, bei Anhängern höchstens 197,44 Euro.
 Die für einen Anhänger errechnete Monatssteuer ist bis zum 31. Dezember 2000 jeweils um 100 S zu verringern, höchstens jedoch um den Betrag, der für den Anhänger an Steuer zu entrichten ist. Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
 (2) Für die Steuerberechnung gemäß Abs. 1 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
