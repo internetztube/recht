@@ -242,6 +242,12 @@ Schlußbestimmungen
 (3) Das Bundesgesetz über den Wirtschaftskörper ,Österreichische Bundesforste, BGBl. Nr. 610/1977, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 367/1981, und § 58 Abs. 8 des Patentgesetzes 1970, BGBl. Nr. 259, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 418/1992, werden nicht berührt.
 (4) § 52 Abs. 2 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, gilt mit der Maßgabe, daß auf dem Gebiet des Fernmeldewesens die Erteilung der Betriebsgenehmigungen, die Überwachung der Zulassungen und der verbindlichen Spezifikationen, die Zuteilung der Frequenzen und die Überwachung der Nutzungsbedingungen von einer von der Generaldirektion für die Post- und Telegraphenverwaltung unabhängigen Sektion des Bundesministeriums für öffentliche Wirtschaft und Verkehr wahrgenommen wird.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12014336","since":"1993-01-15","amended_by":"BGBl. Nr. 25/1993"} -->
+
+§ 17a. (1) (Anm.: Tritt zu einem späteren Zeitpunkt in Kraft)
+(2) § 17 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1993 treten mit 1. Jänner 1993 in Kraft.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
 
