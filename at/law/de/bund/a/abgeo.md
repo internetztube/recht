@@ -207,10 +207,11 @@ language_status: "official"
 (2) Aufforderungen und Mitteilungen, welche wegen Abwesenheit der Person, an welche sie zu richten sind, nicht mündlich geschehen können, sind schriftlich zuzustellen. Die Befolgung dieser Vorschrift ist in der Niederschrift (§ 21) zu bemerken.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12042261","since":"1981-12-02","amended_by":"BGBl. Nr. 521/1981"} -->
+<!-- {"label":"§ 25","id":"NOR12057325","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 **Akteneinsicht.**
-§ 25. Der Abgabenschuldner kann Einsicht in die das Vollstreckungsverfahren betreffenden Akten begehren und auf seine Kosten von einzelnen Aktenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen vom Vorstand des Finanzamtes gestattet werden, insoweit sie ein rechtliches Interesse glaubhaft machen und keine zu beachtende Geheimhaltungspflicht entgegensteht. Durch die Abschriftnahme dürfen jedoch die gerade dringend benötigten Aktenstücke dem Vollstrecker nicht entzogen werden.
+§ 25. (1) Der Abgabenschuldner kann Einsicht in die das Vollstreckungsverfahren betreffenden Akten begehren und auf seine Kosten von einzelnen Aktenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen vom Vorstand des Finanzamtes gestattet werden, insoweit sie ein rechtliches Interesse glaubhaft machen und keine zu beachtende Geheimhaltungspflicht entgegensteht. Durch die Abschriftnahme dürfen jedoch die gerade dringend benötigten Aktenstücke dem Vollstrecker nicht entzogen werden.
+(2) Ist der Abgabenschuldner blind oder hochgradig sehbehindert und nicht vertreten (§§ 80 ff BAO), so ist ihm auf Verlangen der Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12051702","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
