@@ -18,9 +18,10 @@ language_status: "official"
 § 1. Der Bundesminister für Finanzen hat die Anteile des Bundes an der Österreichischen Autobahnen- und Schnellstraßen Aktiengesellschaft (FN 30 647 w, LG Salzburg) und der Alpen Straßen Aktiengesellschaft (FN 34467 m, LG Innsbruck) als Sacheinlage entsprechend den Bestimmungen des Umgründungssteuergesetzes, BGBl. Nr. 699/1991 idF BGBl. Nr. 201/1996, in die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (FN 92191a, HG Wien) ohne Gegenleistung einzubringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12157524","since":"1997-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12159328","since":"1999-07-15","amended_by":"BGBl. I Nr. 107/1999"} -->
 
-§ 2. Der Bundesminister für Finanzen hat der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft das Recht der Fruchtnießung (§§ 509 ff. ABGB) an den bestehenden und künftig zu errichtenden Bundesstraßen A (Bundesautobahnen), mehrspurigen Bundesstraßen S (Bundesschnellstraßen) und Bundesstraßen B, die ähnliche Merkmale wie Bundesstraßen A aufweisen, sowie an Brücken, Tunnels und Gebirgspässen auf sonstigen Bundesstraßen S und Bundesstraßen B, soweit für deren Benützung eine Maut und/oder Benützungsgebühr einzuheben sind, durch einen mit der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuschließenden Vertrag mit Wirksamkeit zum 1. Jänner 1997 zu übertragen.
+§ 2. (1) Der Bundesminister für Finanzen hat der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft das Recht der Fruchtnießung (§§ 509 ff. ABGB) an den bestehenden und künftig zu errichtenden Bundesstraßen A (Bundesautobahnen), mehrspurigen Bundesstraßen S (Bundesschnellstraßen) und Bundesstraßen B, die ähnliche Merkmale wie Bundesstraßen A aufweisen, sowie an Brücken, Tunnels und Gebirgspässen auf sonstigen Bundesstraßen S und Bundesstraßen B, soweit für deren Benützung eine Maut und/oder Benützungsgebühr einzuheben sind, durch einen mit der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuschließenden Vertrag mit Wirksamkeit zum 1. Jänner 1997 zu übertragen.
+(2) Der Bundesminister für Finanzen wird ermächtigt, weitere Bundesstraßenstrecken, soweit für deren Benützung eine Maut gemäß den Bestimmungen des Bundesstraßenfinanzierungsgesetzes 1996, BGBl. Nr. 201/1996, in der jeweils geltenden Fassung, einzuheben ist, der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft durch Fruchtgenußvertrag zu übertragen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12157525","since":"1997-01-01"} -->
