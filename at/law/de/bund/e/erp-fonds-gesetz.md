@@ -80,6 +80,12 @@ Organe des Fonds sind die ERP-Kreditkommission und die Geschäftsführung.
 **§ 24. Anleihemittel aus dem Bezug amerikanischer landwirtschaftlicher Überschußgüter.**
 Das Bundesministerium für Finanzen wird ermächtigt, aus dem Bezug amerikanischer landwirtschaftlicher Überschußgüter entstandene Anleihemittel (SAC-Mittel) dem Fonds zur Verfügung zu stellen, soweit dies nach den für diese Mittel geltenden Abkommen möglich ist. Werden SAC-Mittel des Bundes zur Verfügung gestellt, so sind die näheren Einzelheiten durch Vertrag zwischen dem Bund, vertreten durch das Bundesministerium für Finanzen, und dem Fonds zu regeln.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12068926","since":"1975-01-01","amended_by":"BGBl. Nr. 508/1974"} -->
+
+**Verschwiegenheitspflicht.**
+§ 25. Ein Mitglied der ERP-Kreditkommission (§ 7), ein Mitglied einer Fachkommission oder ein zu den Sitzungen dieser Kommission beigezogener Experte darf ein Geschäfts- oder Betriebsgeheimnis, das ihm in dieser Eigenschaft anvertraut worden oder zugänglich geworden ist, während der Dauer seiner Bestellung und auch nach Erlöschen seiner Funktion nicht offenbaren oder verwerten.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12068927","since":"1962-07-01"} -->
 
