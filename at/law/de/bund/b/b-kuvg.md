@@ -12,6 +12,19 @@ language_status: "official"
 
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12095349","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**ABSCHNITT II**
+**Versicherungsträger**
+**Versicherungsanstalt öffentlich Bediensteter**
+§ 9. (1) Träger der Kranken- und Unfallversicherung nach diesem Bundesgesetz für das gesamte Bundesgebiet ist die Versicherungsanstalt öffentlich Bediensteter mit dem Sitz in Wien.
+(2) Die Versicherungsanstalt öffentlich Bediensteter gehört dem Hauptverband der österreichischen Sozialversicherungsträger an.
+(3) Zur Erfüllung ihrer Aufgaben ist die Versicherungsanstalt nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt,
+- a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung sowie Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten, Krankenanstalten, die vorwiegend der Rehabilitation dienen und Einrichtungen für berufliche Rehabilitation und
+- b) Einrichtungen zur Feststellung des Gesundheitszustandes
+zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12095472","since":"1967-07-01"} -->
 
@@ -123,6 +136,12 @@ language_status: "official"
 - 2. freiwillige Leistungen.
 (2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht.
 
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR12095527","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**Leistungen bei Wechsel der Versicherungszuständigkeit**
+§ 55a. Tritt im Falle des § 55 Abs. 1 zweiter Satz während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Hiebei sind die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12095532","since":"1967-07-01"} -->
 
@@ -187,6 +206,17 @@ language_status: "official"
 § 84. (1) Beim Tode des Versicherten oder des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) wird Bestattungskostenbeitrag gewährt.
 (2) Gebührt auf Grund dienstrechtlicher Vorschriften ein Todesfallbeitrag, so besteht kein Anspruch auf Bestattungskostenbeitrag.
 
+## § 87
+<!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**ABSCHNITT III**
+**Leistungen der Unfallversicherung**
+**1. UNTERABSCHNITT**
+**Gemeinsame Bestimmungen**
+**Aufgaben**
+§ 87. (1) Die Unfallversicherung trifft Vorsorge für die Verhütung von Dienstunfällen und Berufskrankheiten, für die erste Hilfeleistung bei Dienstunfällen sowie für die Unfallheilbehandlung, die Rehabilitation von Versehrten und die Entschädigung nach Dienstunfällen und Berufskrankheiten.
+(2) Die Rehabilitation umfaßt die im Rahmen der Unfallheilbehandlung vorgesehenen medizinischen Maßnahmen, berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Versehrte bis zu einem solchen Grad ihrer Leistungsfähigkeit wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12095569","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
 
@@ -194,6 +224,14 @@ language_status: "official"
 § 89. Der Versicherungsfall gilt als eingetreten:
 - 1. bei Dienstunfällen mit dem Unfallereignis;
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
+
+## § 95a
+<!-- {"label":"§ 95a","id":"NOR12095576","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**2. UNTERABSCHNITT**
+**Leistungen**
+**Verhütung von Dienstunfällen (Berufskrankheiten)**
+§ 95a. Die Versicherungsanstalt kann die vorbeugende Betreuung der von Berufskrankheiten bedrohten Versicherten durchführen.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12095578","since":"1967-07-01"} -->
@@ -207,6 +245,18 @@ language_status: "official"
 **Versagung der Versehrtenrente bei Zuwiderhandlung**
 § 99. Befolgt der Versehrte eine die Unfallheilbehandlung betreffende Anordnung nicht und wird dadurch seine Erwerbsfähigkeit ungünstig beeinflußt, so kann ihm die Versehrtenrente auf Zeit ganz oder teilweise versagt werden, wenn er vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist. Bei der Festsetzung des zeitlichen Ausmaßes sowie des Umfanges der Versagung ist auf die Familien-, Einkommens- und Vermögensverhältnisse des Versehrten und auf den Aufwand, der der Versicherungsanstalt aus der Nichtbefolgung der Anordnung erwächst, Bedacht zu nehmen.
 
+## § 99d
+<!-- {"label":"§ 99d","id":"NOR12095584","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**Zustimmung zur Einleitung von Maßnahmen der Rehabilitation**
+§ 99d. Die Einleitung von Maßnahmen der Rehabilitation der Versicherungsanstalt bedarf der Zustimmung des Versehrten. Vor dessen Entscheidung ist der Versehrte von der Versicherungsanstalt über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Versehrte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+
+## § 99e
+<!-- {"label":"§ 99e","id":"NOR12095585","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**Vereinbarungen zur Durchführung der Rehabilitation**
+§ 99e. Die Versicherungsanstalt hat die von ihr jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
+
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12095586","since":"1967-07-01"} -->
 
@@ -215,6 +265,13 @@ language_status: "official"
 (2) Wenn bei einem Dienstunfall ein Körperersatzstück, ein orthopädischer Behelf oder ein anderes Hilfsmittel schadhaft oder unbrauchbar wird oder verlorengeht, hat die Versicherungsanstalt die Kosten für die Beseitigung des eingetretenen Schadens zu übernehmen.
 (3) Schadhaft oder unbrauchbar gewordene oder verloren gegangene Hilfsmittel sind auf Kosten der Versicherungsanstalt wieder herzustellen oder zu erneuern. Vor Ablauf der festgesetzten Gebrauchsdauer besteht der Anspruch auf Ersatz oder Erneuerung nur, wenn der Versehrte glaubhaft macht, daß ihn an der Beschädigung, Unbrauchbarkeit oder dem Verlust des Hilfsmittels kein Verschulden trifft.
 (4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instandsetzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrage, den die Versicherungsanstalt hätte aufwenden müssen.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12095587","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**Anspruch auf Versehrtenrente**
+§ 101. (1) Anspruch auf Versehrtenrente besteht, wenn die Erwerbsfähigkeit des Versehrten durch die Folgen eines Dienstunfalles oder einer Berufskrankheit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20 v. H. vermindert ist; die Versehrtenrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20 v. H.
+(2) Wegen einer Berufskrankheit im Sinne des § 92 Abs. 3 besteht nur dann Anspruch auf Versehrtenrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus mindestens 50 v. H. beträgt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12095588","since":"1967-07-01"} -->
@@ -245,6 +302,13 @@ language_status: "official"
 **Ruhen der Versehrtenrente bei Anstaltspflege**
 § 106. Wird einem Versehrten wegen der Folgen eines Dienstunfalles oder wegen einer Berufskrankheit Anstaltspflege aus der Unfallversicherung gewährt, so ruht während dieser Zeit die auf Grund dieses Versicherungsfalles gebührende Versehrtenrente einschließlich allfälliger Kinderzuschüsse. Das Ruhen tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Anstaltspflege bzw. vor Beginn einer die Anstaltspflege verursachenden Dienstunfähigkeit gebührte.
 
+## § 107
+<!-- {"label":"§ 107","id":"NOR12095593","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+
+**Vorläufige Versehrtenrente, Gesamtvergütung**
+§ 107. (1) Kann die Versehrtenrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Dienstunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat die Versicherungsanstalt die Versehrtenrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Versehrtenrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 94 Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
+(2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann die Versicherungsanstalt den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 101 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
+
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12095595","since":"1967-07-01"} -->
 
@@ -257,6 +321,12 @@ language_status: "official"
 
 **Höchstausmaß der Hinterbliebenenrente**
 § 116. Die Hinterbliebenenrenten nach Empfängern von Versehrtenrenten dürfen zusammen das Ausmaß der Versehrtenrente (zuzüglich einer allfälligen Zusatzrente) nicht übersteigen. Alle Hinterbliebenenrenten dürfen zusammen 80. v. H. der Bemessungsgrundlage nicht übersteigen. Sie sind innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12095603","since":"1977-01-01"} -->
+
+**Ersatzleistung des Bundes**
+§ 117. Der Bund ersetzt der Versicherungsanstalt die Aufwendungen für Leistungen, die auf Grund von Dienstunfällen im Sinne des § 91 Abs. 2 und von Berufskrankheiten im Sinne des § 92 Abs. 2 gewährt werden. Fließen der Versicherungsanstalt als Folge dieser Versicherungsfälle Zahlungen auf Grund des § 125 zu, so sind sie auf die Ersatzleistung des Bundes anzurechnen.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12095613","since":"1967-07-01"} -->
@@ -366,12 +436,17 @@ language_status: "official"
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161174","since":"1975-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161175","since":"1977-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 780/1974, zu BGBl. Nr. 200/1967)**
-Für rückständige Beiträge aus Kalendermonaten, die vor dem Beginn des Kalendermonates Jänner 1975 liegen, sind die Verzugszinsen, soweit sie nicht bereits vorgeschrieben sind, in entsprechender Anwendung des § 23 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 4 zu berechnen.
+**(Anm.: aus BGBl. Nr. 707/1976, zu BGBl. Nr. 200/1967)**
+(1) Die Bestimmungen des § 56 Abs. 3 Z. 2 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 17 lit. a gelten ab 1. Jänner 1977 auch für Versicherungsfälle, die vor dem 1. Jänner 1977 eingetreten sind.
+(2) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 30 im Einzelfall wie eine Berufskrankheit entschädigt werden könnte, sind, wenn die Voraussetzungen des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes erfüllt werden, die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(3) Leidet ein Versicherter am 1. Jänner 1977 an einer Krankheit, die erst auf Grund des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 30 wie eine Berufskrankheit entschädigt werden könnte, so sind ihm, wenn die Voraussetzungen des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes erfüllt werden, die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(4) Die Bestimmungen der §§ 99a bis 99d des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 32 gelten ab 1. Jänner 1977 auch für Versicherungsfälle, die vor dem 1. Jänner 1977 eingetreten sind.
+(5) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des Art. V Z. 50 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(6) Leidet ein Versicherter am 1. Jänner 1977 an einer Krankheit, die erst auf Grund der Bestimmungen des Art. V Z. 50 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
