@@ -13,7 +13,7 @@ language_status: "official"
 # Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Verkehrs
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12158890","since":"1998-04-01","amended_by":"BGBl. II Nr. 110/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40028091","since":"2002-01-23","amended_by":"BGBl. II Nr. 33/2002"} -->
 
 § 1. (1) Vom Nachtfahrverbot des § 42 Abs. 6 StVO sind Fahrten im Rahmen des Kombinierten Verkehrs im Sinne des § 2 Z 40 KFG 1967 zu und von den nachstehend angeführten Bahnhöfen auf folgenden Straßen und Straßenstrecken in beiden Fahrtrichtungen ausgenommen:
 (2) Zum Wiener Südbahnhof auf der
@@ -34,6 +34,7 @@ Terminalausfahrt 13.
 (6) Zum Bahnhof Brennersee auf der
 1. A 13 Brennerautobahn vom Grenzübergang Brenner bis zur Abfahrt Brennersee, weiter über B 182 Brenner Bundesstraße.
 (7) Zum Salzburger Hauptbahnhof auf der A1 Westautobahn vom Grenzübergang Walserberg bis Abfahrt Salzburg Nord (Exit 288), weiter über die Salzburgerstraße, Vogelweiderstraße, Gnigler Straße, Lastenstraße.
+(8) Zum ÖBB Terminal Wörgl auf der A 12 Inntalautobahn vom Grenzübergang Kiefersfelden bis zur Ausfahrt Wörgl West und weiter über die B 171 Tirolerstraße
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12155688","since":"1995-01-01"} -->
