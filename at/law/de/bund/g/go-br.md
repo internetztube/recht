@@ -169,7 +169,7 @@ language_status: "official"
 (3) Der leitende Bedienstete in Angelegenheiten des Bundesrates führt die Funktionsbezeichnung „Bundesratsdirektor“, sein Stellvertreter die Bezeichnung „Bundesratsvizedirektor“.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12016626","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
+<!-- {"label":"§ 16","id":"NOR12017301","since":"1999-09-01","amended_by":"BGBl. I Nr. 192/1999"} -->
 
 **III. Allgemeine Bestimmungen über den Bundesrat**
 **Gegenstände der Verhandlungen**
@@ -188,6 +188,7 @@ language_status: "official"
 (2) Die im Abs. 1 lit. h bis j angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
 (3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis f angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
 (4) Mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte kann der Bundesrat ferner vor Eingang in die Tagesordnung beschließen, daß auch andere als die im Abs. 1 angeführten Gegenstände mit oder ohne Vorberatung in einem Ausschuß in Verhandlung zu nehmen sind.
+(5) Verhandlungsgegenstände nach § 16 Abs. 1 lit. c gelten mit dem Zeitpunkt, zu dem alle Antragsteller aus dem Bundesrat ausgeschieden sind, als zurückgezogen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12012506","since":"1988-07-01"} -->
@@ -223,14 +224,15 @@ language_status: "official"
 (5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art.51 Abs.5 B-VG oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12012514","since":"1988-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR12017302","since":"1999-09-01","amended_by":"BGBl. I Nr. 192/1999"} -->
 
-Selbständige Anträge von Bundesräten
+**Selbständige Anträge von Bundesräten**
 § 21. (1) Jeder Bundesrat hat das Recht, Selbständige Anträge auf Ausübung der Gesetzesinitiative des Bundesrates oder auf Fassung von sonstigen Beschlüssen zu stellen. Die Einbringung ist nicht an eine Sitzung gebunden.
-(2) Der Antrag muß mit der Formel „Der Bundesrat wolle beschließen'' versehen sein und hat den Wortlaut des vom Bundesrat zu fassenden Beschlusses zu enthalten. Er ist dem Präsidenten schriftlich, mit der eigenhändigen Unterschrift des Antragstellers, zu übermitteln. Jedem Antrag sind mindestens vier Gleichschriften beizulegen. Der Antrag kann auch einen Vorschlag hinsichtlich der Art seiner Vorberatung enthalten.
+(2) Der Antrag muß mit der Formel „Der Bundesrat wolle beschließen“ versehen sein und hat den Wortlaut des vom Bundesrat zu fassenden Beschlusses zu enthalten. Er ist dem Präsidenten schriftlich, mit der eigenhändigen Unterschrift des Antragstellers, zu übermitteln. Jedem Antrag sind mindestens vier Gleichschriften beizulegen. Der Antrag kann auch einen Vorschlag hinsichtlich der Art seiner Vorberatung enthalten.
 (3) Ein Selbständiger Antrag muß mit Einrechnung des Antragstellers von mindestens drei Bundesräten unterstützt sein. Die Unterstützung erfolgt, wenn der Antrag nicht von drei Bundesräten unterfertigt ist, auf die vom Präsidenten im Bundesrat gestellte Unterstützungsfrage durch Handzeichen.
 (4) Ein Selbständiger Antrag kann vom Antragsteller bis zum Eingang in das Abstimmungsverfahren im Ausschuß oder, falls keine Vorberatung beziehungsweise Abstimmung im Ausschuß erfolgt ist, bis der Bundesrat in die Verhandlung über den Antrag eingegangen ist, jederzeit durch eine schriftliche Mitteilung an den Präsidenten zurückgezogen werden. Eine solche Mitteilung ist vom Präsidenten in der nächstfolgenden Sitzung des Bundesrates bekanntzugeben beziehungsweise in gleicher Weise wie die Vorlage selbst zu vervielfältigen und zu verteilen.
 (5) Hat ein Ausschuß die Vorberatung eines Selbständigen Antrages von Bundesräten nicht binnen sechs Monaten nach der Zuweisung begonnen, so kann vom Antragsteller binnen weiterer sechs Monate verlangt werden, daß die Vorberatung innerhalb von zehn Wochen nach der Übergabe des Verlangens aufgenommen wird. Ein solches Verlangen ist dem Präsidenten schriftlich zu übergeben, der hievon im Bundesrat Mitteilung macht und die Verständigung des Vorsitzenden des Ausschusses veranlaßt.
+(6) Selbständige Anträge, die einen Gesetzesvorschlag enthalten und von mindestens einem Drittel der Mitglieder des Bundesrates unterzeichnet sind, sind gemäß Art. 41 Abs. 1 B-VG vom Präsidenten unverzüglich dem Nationalrat zur weiteren geschäftsordnungsmäßigen Behandlung zu übermitteln, wenn dies von den Unterzeichnern verlangt wird.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12012516","since":"1988-07-01"} -->
