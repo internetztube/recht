@@ -18,14 +18,6 @@ language_status: "official"
 **Artikel I**
 (Anm.: Änderung des Bundesministeriengesetzes, BGBl. Nr. 389/1973.)
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161769","since":"1984-07-19"} -->
-
-Artikel II
-(Anm.: Zu Art. II § 13, BGBl. Nr. 591/1982)
-- 1. Art. I Z 1 tritt mit 1. November 1982 in Kraft. Art. I Z 2 ist auf steuerbare Umsätze im Sinne des § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972 anzuwenden, die nach dem 31. Dezember 1983 ausgeführt werden.
-- 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR40013697","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
@@ -34,33 +26,18 @@ Artikel II
 § 1. Der Bund hat eine Gesellschaft mit dem Firmenwortlaut „Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft“ mit dem Sitz in Wien und einem Grundkapital von mindestens 7 Millionen Euro, deren gesamte Anteile dem Bund vorbehalten bleiben, zu errichten.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12158032","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40061697","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
-§ 2. (Anm.: Art. II) (1) Als Unternehmensgegenstand der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist insbesondere vorzusehen, die Finanzierung, die Planung, der Bau und die Erhaltung von Bundesstraßen A (Bundesautobahnen), mehrspurigen Bundesstraßen S (Bundesschnellstraßen) und Bundesstraßen B, die ähnliche Merkmale wie Bundesstraßen A aufweisen, sowie von Brücken, Tunnels und Gebirgspässen auf sonstigen Bundesstraßen S und Bundesstraßen B, soweit diese bemautet werden, in Österreich, einschließlich der hiezu notwendigen und zweckdienlichen Infrastruktur, die Einhebung von Mauten und Benützungsgebühren von den Nutzern dieser Straßen sowie die Bedienung der von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft mit Ermächtigung des Bundesministers für Finanzen gemäß Art. II § 5 des ASFINAG-Gesetzes eingegangenen Verbindlichkeiten, soweit sie für Zwecke der Planung, des Baues und der Erhaltung von Bundesstraßen eingegangen wurden. Zur Erfüllung ihrer Aufgaben oder zur Steigerung ihrer Wirtschaftlichkeit kann die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auch Tochterunternehmen gründen sowie Beteiligungen eingehen.
-(2) Die Autobahnen- und Schnellstraßenfinanzierungs-Aktiengesellschaft hat weiters die Finanzierung jener Baumaßnahmen zu übernehmen, die aus der Erfüllung der zwischen dem Bund, vertreten durch den Bundesminister für Bauten und Technik und den Bundesminister für Finanzen, und einzelnen Bundesländern abgeschlossenen Vereinbarungen über den rascheren Ausbau von Bundesstraßenteilstrecken resultieren.
-Es sind dies die Vereinbarungen mit dem Bundesland
-- a) Burgenland, hinsichtlich der Eisenstädter Schnellstraße S 4 und hinsichtlich der Burgenland Schnellstraße S 31,
-- b) Niederösterreich, hinsichtlich der Kremser Schnellstraße S 33,
-- c) Oberösterreich, hinsichtlich der Innkreis Autobahn A 8,
-- d) Steiermark, hinsichtlich der Süd Autobahn A 2,
-- e) Tirol, hinsichtlich der Inntal Autobahn A 12,
-- f) Vorarlberg, hinsichtlich des Abschnittes Bregenz der Rheintal Autobahn A 14, hinsichtlich des Abschnittes Walgau der Rheintal Autobahn A 14 und hinsichtlich des Abschnittes Feldkirch der Rheintal Autobahn A 14,
-- g) Wien, hinsichtlich der Wagramer Straße (Reichsbrücke) der Angerner Straße B 8, hinsichtlich der Floridsdorfer Brücke der Floridsdorfer Straße B 226, hinsichtlich der Überführung Prager Straße der Donaukanal Schnellstraße S 2, hinsichtlich des Nordknotens der Donaukanal Schnellstraße S 2/Klosterneuburger Straße B 14 und hinsichtlich der Brigittenauer Brücke der Wiener Gürtel Autobahn A 20.
+§ 2. (1) Als Unternehmensgegenstand der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist insbesondere vorzusehen die Finanzierung, die Planung, der Bau und die Erhaltung von Bundesstraßen, einschließlich der hiezu notwendigen und zweckdienlichen Infrastruktur, die Einhebung von zeit- und fahrleistungsabhängigen Mauten von den Nutzern dieser Straßen sowie die Bedienung der von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft mit Ermächtigung des Bundesministers für Finanzen gemäß Art. II § 5 eingegangenen Verbindlichkeiten, soweit sie für Zwecke der Planung, des Baues und der Erhaltung von Bundesstraßen eingegangen wurden. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat weiters die nicht unmittelbar dem Verkehr dienenden Flächen sowie die Grundstücke und Hochbauten, die in das Eigentum der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Grund des Bundesgesetzes über die Auflassung und Übertragung von Bundesstraßen (Artikel 5 des Bundesstraßen-Übertragungsgesetzes, BGBl. I Nr. 50/2002) übertragen wurden, zu verwerten und zu verwalten. Als weiterer Unternehmensgegenstand kann die Durchführung von Teilen der Betriebsagenden im System für digitale Kontrollgeräte im Straßenverkehr vorgesehen werden.
+(2) Zur Erfüllung ihrer Aufgaben oder zur Steigerung ihrer Wirtschaftlichkeit ist die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zur Errichtung von Zweigniederlassungen im In- und Ausland sowie zur Gründung von Tochtergesellschaften und zur Beteiligung an anderen Unternehmen im In- und Ausland berechtigt. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesminister für Verkehr, Innovation und Technologie über alle vorgesehenen Maßnahmen zur Gründung von Tochtergesellschaften und über den Erwerb von Beteiligungen an anderen Unternehmungen im In- und Ausland regelmäßig und eingehend zu berichten.
 (3) Mit dem Bundesgesetz betreffend Maßnahmen im Bereich der Bundesstraßengesellschaften, BGBl. Nr. 826/1992, wurden die Autobahnen- und Schnellstraßen-Aktiengesellschaft, die Pyhrn Autobahn Aktiengesellschaft, die Tauernautobahn Aktiengesellschaft und die Wiener Bundesstraßen Aktiengesellschaft zur Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft sowie die Arlberg Straßentunnel Aktiengesellschaft und die Brenner Autobahn Aktiengesellschaft zur Alpen Straßen Aktiengesellschaft verschmolzen.
 (4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist keine Kreditunternehmung im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979.
 (5) Die Bestimmungen des Wertpapier-Emissionsgesetzes, BGBl. Nr. 65/1979, werden durch dieses Bundesgesetz nicht berührt.
 
-## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR12149195","since":"1982-11-01"} -->
-
-§ 3. (Anm.: Art. II) (1) Die bis zum 31. Dezember 1982 von den in § 2 Abs. 3 angeführten Gesellschaften eingegangenen Verpflichtungen, resultierend aus Kreditoperationen im In- und Ausland, sind ab 1. Jänner 1983 von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu erfüllen.
-(2) Soweit der Bund für die in Abs. 1 genannten Verpflichtungen der in § 2 Abs. 3 angeführten Gesellschaften Haftungen übernommen hat, bleiben diese Haftungen des Bundes im bisherigen Ausmaß bestehen.
-(3) Diese bisher übernommenen Haftungen des Bundes sind mit dem Betrag, mit dem sie zum 31. Dezember 1982 aushaften, auf den in § 6 Abs. 2 lit. a festgesetzten Haftungsrahmen anzurechnen.
-
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR12158033","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40061698","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
-§ 4. (Anm.: Art. II) Den in § 2 Abs. 3 angeführten Gesellschaften werden die Einnahmen aus den von ihnen namens des Bundes eingehobenen Benützungsentgelten insoweit überlassen, als sie damit ihre angemessenen Personal- und Verwaltungskosten, die Kosten der Einhebung der Benützungsentgelte und den Aufwand für die betriebliche und bauliche Erhaltung, nicht aber die Kosten für den Bauaufwand einschließlich allfälliger Erweiterungsmaßnahmen, das Tilgungserfordernis und den Zinsenaufwand aus Kreditoperationen decken können und zur Deckung dieser Ausgaben allfällige Zuschüsse der Bundesländer und sonstige Einnahmen nicht ausreichen. Benützungsentgelte, die nicht zur Deckung dieser Ausgaben dienen, sind an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen. Erweiterungsmaßnahmen können nach der Genehmigung durch den Bundesminister für wirtschaftliche Angelegenheiten bzw. den Bundesminister für Finanzen (§ 8 Abs. 2) durch die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft finanziert werden.
+§ 4. Den in § 2 Abs. 3 angeführten Gesellschaften werden die Einnahmen aus den von ihnen namens der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft eingehobenen Benützungsentgelten insoweit überlassen, als sie damit ihre angemessenen Personal- und Verwaltungskosten, die Kosten der Einhebung der Benützungsentgelte und den Aufwand für die betriebliche und bauliche Erhaltung, nicht aber die Kosten für den Bauaufwand einschließlich allfälliger Erweiterungsmaßnahmen, das Tilgungserfordernis und den Zinsenaufwand aus Kreditoperationen decken können und zur Deckung dieser Ausgaben allfällige Zuschüsse der Bundesländer und sonstige Einnahmen nicht ausreichen. Benützungsentgelte, die nicht zur Deckung dieser Ausgaben dienen, sind an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen. Erweiterungsmaßnahmen können nach der Genehmigung durch den Bundesminister für Verkehr, Innovation und Technologie bzw. den Bundesminister für Finanzen (§ 8 Abs. 2) durch die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft finanziert werden.
 
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR12157543","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -86,15 +63,15 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 § 8. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft wird ermächtigt, im Bereich der Gemeinde Erl Kosten für die Errichtung einer Lärmschutzwand entlang der Autobahn Rosenheim Kiefersfelden auf deutschem Staatsgebiet zu übernehmen.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12149201","since":"1988-07-01","amended_by":"BGBl. Nr. 325/1988"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40061699","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
-§ 9. (Anm.: Art. II) (1) Die Satzung der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft sowie jede Satzungsänderung bedürfen der Zustimmung des Bundesministers für wirtschaftliche Angelegenheiten und des Bundesministers für Finanzen.
-(2) Sowohl der Bundesminister für wirtschaftliche Angelegenheiten als auch der Bundesminister für Finanzen sind berechtigt, von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft jede gewünschte Auskunft über deren Tätigkeit zu verlangen. Die Organe dieser Gesellschaft sind verpflichtet, Aufforderungen zur Auskunftserteilung unverzüglich zu entsprechen. Die Satzung hat die Organe diesbezüglich zu verpflichten.
+§ 9. (1) Die Satzung der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft sowie jede Satzungsänderung bedürfen der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesministers für Finanzen.
+(2) Sowohl der Bundesminister für Verkehr, Innovation und Technologie als auch der Bundesminister für Finanzen sind berechtigt, von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft jede gewünschte Auskunft über deren Tätigkeit zu verlangen. Die Organe dieser Gesellschaft sind verpflichtet, Aufforderungen zur Auskunftserteilung unverzüglich zu entsprechen. Die Satzung hat die Organe diesbezüglich zu verpflichten.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12157544","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40061700","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
-§ 10. (Anm.: Art. II) Der Bund, vertreten durch den Bundesminister für wirtschaftliche Angelegenheiten, hat nach Maßgabe der im jährlichen Bundesfinanzgesetz erteilten Ermächtigung dafür Sorge zu tragen, daß der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die zur Erfüllung ihrer Aufgaben und Aufrechterhaltung der Liquidität und des Eigenkapitals notwendigen Mittel zur Verfügung stehen, soweit die Aufgaben in den jährlich im vorhinein mit dem Bund abgestimmten Kostenplänen für Planung, Bau, Erhaltung, Finanzierung und Verwaltung umfaßt sind.
+§ 10. Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, hat nach Maßgabe der im jährlichen Bundesfinanzgesetz erteilten Ermächtigung dafür Sorge zu tragen, daß der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die zur Erfüllung ihrer Aufgaben und Aufrechterhaltung der Liquidität und des Eigenkapitals notwendigen Mittel zur Verfügung stehen, soweit die Aufgaben in den jährlich im vorhinein mit dem Bund abgestimmten Plan-Gewinn- und Verlustrechnungen und Plan-Bilanzen umfaßt sind.
 
 ## Art. 2 § 12
 <!-- {"label":"Art. 2 § 12","id":"NOR12157545","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -102,11 +79,6 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 § 12. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist von den Kapitalverkehrssteuern, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsabgaben befreit, soweit sich diese Abgaben aus der Durchführung der im Infrastrukturfinanzierungsgesetz 1997, BGBl. I Nr. 113/1997, vorgesehenen Sacheinlagen und der Einräumung des Rechtes der Fruchtnießung ergeben.
 (2) Die auf Grund der in diesem Bundesgesetz vorgesehenen Einbringungen verwirklichten Erwerbsvorgänge sind von der Grunderwerbsteuer und der Kapitalverkehrssteuer befreit.
 (3) (Grundsatzbestimmung) Die auf Grund von bundesgesetzlichen Bestimmungen und auf Grund des Rechtes der Fruchtnießung eingehobenen Mauten, Benützungsgebühren oder Abgaben für die Benützung von Bundesstraßen dürfen nicht mit landesgesetzlich geregelten Abgaben belastet werden. Zur Anpassung entgegenstehender landesgesetzlicher Regelungen wird gemäß § 7 Abs. 4 F-VG 1948 in Verbindung mit Art. 15 Abs. 6 B-VG eine Frist von sechs Monaten bestimmt.
-
-## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR12149205","since":"1984-07-19"} -->
-
-§ 13. (Anm.: Art. II) Die Umsätze, welche die im § 2 Abs. 3 angeführten Gesellschaften im Rahmen der ihnen gesetzlich zugewiesenen Aufgaben bewirken, sind insoweit von der Umsatzsteuer befreit, als sie mit der Errichtung, Verwaltung und Erhaltung von Bundesstraßen in Zusammenhang stehen, für deren Benützung kein Entgelt (Maut) zu entrichten ist.
 
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR12157546","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -118,121 +90,16 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 
 § 15. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft sowie die Gesellschaften, an denen die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft beteiligt ist und auf die sie einen bestimmenden Einfluß hat, können sich von der Finanzprokuratur gemäß Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
 
+## Art. 2 § 15a
+<!-- {"label":"Art. 2 § 15a","id":"NOR40061701","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
+
+§ 15a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist mit Wirksamkeit vom 1. 1. 2004 ermächtigt, jährlich höchstens 1 v.H. von den im Jahr 2003 nach dem Arlberg-Schnellstraßen-Finanzierungsgesetz, BGBl. Nr. 113/1973, dem Bundesgesetz betreffend die Finanzierung der Autobahn Innsbruck-Brenner, BGBl. Nr. 135/1964, dem Karawanken-Autobahn-Finanzierungsgesetz, BGBl. Nr. 442/1978, dem Pyhrn-Autobahn-Finanzierungsgesetz, BGBl. Nr. 479/1971, und dem Tauernautobahn-Finanzierungsgesetz, BGBl. Nr. 115/1969, eingehobenen Netto-Benützungsentgelten für Maßnahmen zur Verbesserung der Umweltsituation in der Umgebung der von den oben genannten Finanzierungsgesetzen erfassten Strecken den Bundesländern zur Verfügung zu stellen. Verändern sich in den Folgejahren die der Autobahnen- und Schnellstraßen-Finanzierung-Aktiengesellschaft auf den genannten Strecken zufließenden Netto-Benützungsentgelte, so sind diese Beträge als Berechnungsgrundlage heranzuziehen.
+(2) Diese Beträge sind quartalsweise auszuzahlen.
+
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40028920","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
 § 16. Art. II § 11, Art. III, Art. VI und Art. VII treten mit Kundmachung des Infrastrukturfinanzierungsgesetzes außer Kraft.
-
-## Art. 4 § 1
-<!-- {"label":"Art. 4 § 1","id":"NOR12149209","since":"1991-08-03"} -->
-
-Artikel IV
-Übertragung der Planung, Errichtung und Erhaltung von
-Bundesstraßenteilstrecken
-§ 1. (1) Der Bund kann den in Artikel II § 2 Abs. 3 angeführten Gesellschaften zusätzlich zu den ihnen bundesgesetzlich übertragenen Aufgaben noch die Planung und Errichtung und teilweise auch die Erhaltung der im folgenden angeführten Bundesstraßenteilstrecken (Autobahnen, Schnellstraßen, Bundesstraßen B) übertragen, sofern der in Artikel II § 6 Abs. 2 angeführte Haftungsrahmen dadurch nicht überschritten wird. Dieser Berechnung sind die Kosten der verkehrswirksamen Abschnitte der zu übertragenden Baumaßnahmen unter Bedachtnahme auf die allfällige Leistung von Zuschüssen gemäß Artikel II § 5 Abs. 1 und verstärkten Kostenersätzen gemäß Artikel II § 10 Abs. 2 zugrunde zu legen.
-(2) Der Zeitpunkt der Übertragung der in den §§ 2 bis 7 angeführten Strecken ist durch den Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung nach Maßgabe konjunkturpolitischer Erfordernisse und vorhandener finanzieller Mittel unter den Voraussetzungen des Abs. 1, letzter Halbsatz, festzusetzen; diese Verordnung hat einen Bauzeit- und Kostenrahmen zu enthalten.
-
-## Art. 4 § 2
-<!-- {"label":"Art. 4 § 2","id":"NOR12149210","since":"1987-07-25"} -->
-
-§ 2. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Brenner Autobahn Aktiengesellschaft zur Planung und Errichtung zu übertragen:
-- a) die Teilstrecke der A 12 Inntal Autobahn von Telfs bis Imst.
-- b) (Anm.: aufgehoben durch Art. I Z 1, BGBl. Nr. 339/1987)
-Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
-
-## Art. 4 § 3
-<!-- {"label":"Art. 4 § 3","id":"NOR12149211","since":"1991-08-03"} -->
-
-§ 3. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Tauernautobahn Aktiengesellschaft zur Planung und zur Errichtung zu übertragen:
-- a) die Teilstrecke der A 10 Tauern Autobahn von Spittal/Drau bis Villach,
-- b) die Teilstrecke der A 11 Karawanken Autobahn von Villach (A 2, A 10) bis Winkl im Rosental,
-- c) A 2 Süd Autobahn im Abschnitt Umfahrung Klagenfurt,
-- d) die Teilstrecke der B 311 Pinzgauer Straße im Abschnitt Umfahrung Zell/See,
-- e) B 311 Pinzgauer Straße/B 312 Loferer Straße im Abschnitt Umfahrung Lofer.
-Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
-Weiters ist der Tauernautobahn Aktiengesellschaft zur Planung, Errichtung und Erhaltung der Vollausbau des Katschberg- und des Tauerntunnels zu übertragen.
-Die Übertragung der Teilstrecke der A 2 Süd Autobahn Umfahrung Klagenfurt zur Planung und Errichtung umfaßt auch die Planung und Errichtung der Verlegung der Bundesstraßen B 83 Kärntner Straße und B 95 Turracher Straße im Bereich des Knotens Klagenfurt/Nord der A 2.
-
-## Art. 4 § 4
-<!-- {"label":"Art. 4 § 4","id":"NOR12149212","since":"1992-10-29"} -->
-
-§ 4. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Arlberg Straßentunnel Aktiengesellschaft zur Planung, zur Errichtung und zur Erhaltung zu übertragen:
-- a) die Teilstrecke der S 16 Arlberg Schnellstraße von Langen bis Danöfen (Vollausbau),
-- b) die Teilstrecke der S 16 Arlberg Schnellstraße von Landeck/West bis Pians.
-Weiters ist der Arlberg Straßentunnel Aktiengesellschaft zur Planung die Teilstrecke der S 16 Arlberg Schnellstraße von Pians bis Flirsch/Ost und die Teilstrecke der B 315 Reschen Straße Umfahrung Landeck sowie zur Erhaltung die Teilstrecke der S 16 Arlberg Schnellstraße von Zams (A 12) bis Landeck/West zu übertragen.
-
-## Art. 4 § 5
-<!-- {"label":"Art. 4 § 5","id":"NOR12149213","since":"1991-08-03"} -->
-
-§ 5. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Autobahnen- und Schnellstraßen-Aktiengesellschaft zur Planung und Errichtung zu übertragen:
-- a) die Teilstrecke der A 8 Innkreis Autobahn von Ried/Innkreis bis Wels,
-- b) die Teilstrecke der A 2 Süd Autobahn von Sinnersdorf bis zur Anschlußstelle Lafnitztal einschließlich der Teilstrecke B 50 Oberwarter Straße Umfahrung Allhau,
-- c) die Teilstrecke der A 4 Ost Autobahn von Fischamend/West bis Parndorf (B 50).
-- d) Die Teilstrecke der A 4 Ostautobahn von Parndorf zur Staatsgrenze bei Nickelsdorf
-Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
-
-## Art. 4 § 6
-<!-- {"label":"Art. 4 § 6","id":"NOR12149214","since":"1992-10-29"} -->
-
-§ 6. (Anm.: Art. IV) (1) Im Falle der Übertragung nach § 1 ist der Pyhrn Autobahn Aktiengesellschaft die ihr bisher nur zur Herstellung und Finanzierung übertragene Teilstrecke der A 9 Pyhrn Autobahn von Friesach bis Graz/Nord zur Erhaltung zu übertragen.
-(2) Im Falle der Übertragung nach § 1 ist der Pyhrn Autobahn Aktiengesellschaft zur Planung, Errichtung und Erhaltung zu übertragen:
-- a) die Teilstrecke der A 9 Pyhrn Autobahn von Sattledt bis Kirchdorf,
-- b) der Vollausbau der Strecke Rottenmann/Süd bis Gaishorn (Umfahrung Trieben),
-- c) die Teilstrecke der A 9 Pyhrn Autobahn vom Knoten Selzthal bis Rottenmann/Süd,
-- d) die Teilstrecke der A 9 Pyhrn Autobahn von Gaishorn bis Traboch.
-Weiters ist der Pyhrn Autobahn Aktiengesellschaft zur Planung und Errichtung die Teilstrecke der A 9 Pyhrn Autobahn von Kirchdorf bis Windischgarsten zu übertragen.
-
-## Art. 4 § 7
-<!-- {"label":"Art. 4 § 7","id":"NOR12149215","since":"1988-07-01"} -->
-
-§ 7. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Wiener Bundesstraßen Aktiengesellschaft zur Planung und Errichtung zu übertragen: die Teilstrecke der A 23 Autobahn Südosttangente Wien von Kaisermühlen (A 22) bis Hirschstetten (B 302).
-Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
-
-## Art. 4 § 8
-<!-- {"label":"Art. 4 § 8","id":"NOR12149216","since":"1988-07-01"} -->
-
-§ 8. (Anm.: Art. IV) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Finanzierung der Aufgaben der Autobahnen- und Schnellstraßen-Aktiengesellschaft bereits ab 1. Jänner 1982 zu übernehmen. In gleicher Weise hat die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die Finanzierung der in Artikel II § 2 Abs. 2 umschriebenen Aufgaben bereits ab 1. Jänner 1982 zu übernehmen. Soweit die Kosten dieser Aufgaben im Jahre 1982 durch den Bund aus den für den Bau und die Erhaltung von Bundesstraßen zweckgebundenen Mitteln bedeckt worden sind, sind sie durch Mittel aus Kreditoperationen, die von der Autobahn- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu tätigen sind, zu ersetzen.
-
-## Art. 4 § 9
-<!-- {"label":"Art. 4 § 9","id":"NOR12149224","since":"1991-08-03"} -->
-
-§ 9. (Anm.: Art. IV) Der Bund kann für die Benützung der nach diesem Artikel an Straßengesellschaften zur Planung und Errichtung übertragenen Straßenstrecken ein Entgelt einheben. Die Strecken, für die ein Entgelt einzuheben ist, sind durch Verordnung nach verkehrspolitischen, funktionellen und wirtschaftlichen Gesichtspunkten festzulegen.
-
-## Art. 4 § 10
-<!-- {"label":"Art. 4 § 10","id":"NOR12149225","since":"1991-08-03"} -->
-
-§ 10. (Anm.: Art. IV) (1) Die Höhe des jeweiligen Entgeltes ist vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach der Fahrzeuggattung festzusetzen. Bei der Festsetzung der Höhe des Entgeltes ist auch auf die Kosten der Herstellung und Erhaltung dieser Strecken und auf die Tarifgestaltung vergleichbarer Straßen Bedacht zu nehmen. Die Höhe des Entgeltes kann auch von anderen Merkmalen als der Fahrzeuggattung, wie Häufigkeit der Benützung, abhängig gemacht werden, soweit dies im Interesse der Wirtschaftlichkeit des Straßenbetriebes geboten ist.
-(2) Einsatzfahrzeuge und Fahrzeuge des Straßendienstes im Sinne der straßenpolizeilichen Vorschriften sowie Fahrzeuge des Bundesheeres oder der Heeresverwaltung, die bei einem Einsatz gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Vorbereitung dieses Einsatzes oder zu Übungszwecken verwendet werden, sind von der Entgeltleistung ausgenommen.
-
-## Art. 4 § 11
-<!-- {"label":"Art. 4 § 11","id":"NOR12149226","since":"1991-08-03"} -->
-
-§ 11. (Anm.: Art. IV) (1) Der Bund hat die Einhebung des Benützungsentgeltes einer oder mehreren der in Artikel II § 2 Abs. 3 genannten Gesellschaften, sofern diese mit der Einhebung von Benützungsentgelten betraut sind, zu übertragen.
-(2) Diese Benützungsentgelte sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen.
-
-## Art. 8 § 1
-<!-- {"label":"Art. 8 § 1","id":"NOR12149229","since":"1991-08-03"} -->
-
-Artikel VIII
-Mauteinhebung an sonstigen Bundesstraßen
-§ 1. Der Bund kann auch für andere als die im Artikel IV § 9 genannten Bundesstraßenstrecken ein Entgelt einheben, insofern dies aus verkehrspolitischen, funktionellen oder wirtschaftlichen Gründen zweckmäßig ist. Die Festlegung jener Bundesstraßenstrecken, für die ein Entgelt einzuheben ist, hat durch Verordnung zu erfolgen. Zur verkehrspolitischen Beurteilung dieser Fragen ist der Bundesminister für öffentliche Wirtschaft und Verkehr zuständig.
-
-## Art. 8 § 2
-<!-- {"label":"Art. 8 § 2","id":"NOR12149230","since":"1991-08-03"} -->
-
-§ 2. (1) (Anm.: Art. VIII) Die Höhe des jeweiligen Entgeltes ist vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach der Fahrzeuggattung festzulegen. Bei der Festsetzung der Höhe des Entgeltes ist auch auf die Kosten der Herstellung und Erhaltung dieser Strecken und auf die Tarifgestaltung vergleichbarer Straßen Bedacht zu nehmen. Die Höhe des Entgeltes kann auch von anderen Merkmalen als der Fahrzeuggattung, wie Häufigkeit der Benützung, abhängig gemacht werden, soweit dies im Interesse der Wirtschaftlichkeit des Straßenbetriebes geboten ist.
-(2) Einsatzfahrzeuge und Fahrzeuge des Straßendienstes im Sinne der straßenpolizeilichen Vorschriften sowie Fahrzeuge des Bundesheeres oder der Heeresverwaltung, die bei einem Einsatz gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Vorbereitung dieses Einsatzes oder zu Übungszwecken verwendet werden, sind von der Entgeltleistung ausgenommen.
-
-## Art. 8 § 3
-<!-- {"label":"Art. 8 § 3","id":"NOR12149231","since":"1991-08-03"} -->
-
-§ 3. (Anm.: Art. VIII) (1) Der Bund hat die Einhebung des Benützungsentgeltes einer der in Artikel II § 2 Abs. 3 genannten Gesellschaften, sofern diese mit der Einhebung von Benützungsentgelten betraut ist, zu übertragen.
-(2) Diese Benützungsentgelte sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen.
-
-## Art. 8 § 4
-<!-- {"label":"Art. 8 § 4","id":"NOR12149232","since":"1991-08-03"} -->
-
-§ 4. (Anm.: Art. VIII) Der Bundesminister für wirtschaftliche Angelegenheiten ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, einem Dritten die Errichtung und Erhaltung einzelner Bundesstraßenstrecken gemäß § 1 zu übertragen. Hiefür kann dem Dritten ein von diesem zu erhebendes Benützungsentgelt überlassen werden, soweit dies zur Abdeckung der von diesem getragenen Ausgaben der Errichtung und Erhaltung dieser Bundesstraßenstrecken, einschließlich einer angemessenen Verzinsung, sowie eines angemessenen Zuschlages für Wagnis und Gewinn erforderlich ist.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40013708","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -242,14 +109,17 @@ Mauteinhebung an sonstigen Bundesstraßen
 Der Bundesminister für Finanzen wird ermächtigt, das Eigentum an Liegenschaften, an denen ein Fruchtgenussrecht gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113, in der jeweils geltenden Fassung besteht, entgeltlich der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft unter Anrechnung des von ihr geleisteten Fruchtgenussentgeltes vertraglich zu übertragen, sofern es sich nicht um unmittelbar dem Verkehr dienende Flächen handelt. Diese Erwerbsvorgänge sind von der Grunderwerbsteuer befreit. Grundlage der Verbücherung sind vom Bundesminister für Finanzen auszustellende Amtsbestätigungen über die übertragenen Eigentumsrechte. Diese Amtsbestätigungen sind öffentliche Urkunden im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39/1955, in der jeweils geltenden Fassung, auf Grund welcher die Einverleibung ob der darin bezeichneten Objekte ohne Vorlage weiterer Urkunden stattfinden kann.
 
 ## Art. 11 § 1
-<!-- {"label":"Art. 11 § 1","id":"NOR40013700","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 11 § 1","id":"NOR40061702","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
-Artikel XI
-Inkrafttreten
-Vollziehung
-§ 1. Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
+**Artikel XI**
+**Inkrafttreten**
+**Vollziehung**
+§ 1. (1) Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
+(2) Dieses Bundesgesetz in der Fassung BGBl. I Nr. 174/2004 tritt am 1. Jänner 2005 in Kraft.
+(3) Die Bestimmungen der Art. II §§ 3 und 13, der Art. IV und VIII treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## Art. 11 § 2
-<!-- {"label":"Art. 11 § 2","id":"NOR40028921","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
+<!-- {"label":"Art. 11 § 2","id":"NOR40061703","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
-§ 2. Mit der Vollziehung sind betraut: Hinsichtlich des Art. II §§ 6, 14, 15 und 16 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II §§ 2 Abs. 2, 8, 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen, hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. V § 1 der Bundesminister für Finanzen, hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. VIII der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. X der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, im übrigen der Bundesminister für Finanzen.
+§ 2. Mit der Vollziehung sind betraut:
+Hinsichtlich des Artikels II § 2 Abs. 1 und 2, §§ 6 und 14 bis 16 der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des Artikels II §§ 4 und 7 bis 10 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Artikels II der Bundesminister für Finanzen, hinsichtlich des Artikels X der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
