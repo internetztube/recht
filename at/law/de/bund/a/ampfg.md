@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111492","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12111493","since":"1996-04-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -79,6 +79,31 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 (3) Soweit die Träger der Krankenversicherung, ausgenommen die Betriebskrankenkassen, an der Durchführung der Einhebung des Arbeitslosenversicherungsbeitrages mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung aus den Beiträgen zur Arbeitslosenversicherung in der Höhe eines Hundertsatzes der abgeführten Beiträge. Das Nähere wird in der Verordnung des Bundesministers für Arbeit und Soziales zu § 82 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes geregelt. Dabei ist die Höhe des Hundertsatzes unter Zugrundelegung der Kostenrechnung festzusetzen.
 (4) Der Bundesminister für Arbeit und Soziales kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12111386","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+
+Arbeitslosenversicherungsbeitrag bei Einstellung Älterer
+§ 5a. (1) Für Dienstgeber, die Personen, die das 50. Lebensjahr erreicht oder überschritten haben, einstellen, vermindert sich der Dienstgeberanteil am Arbeitslosenversicherungsbeitrag (§ 2 Abs. 1 bis 3) für eine solche Person. Die Verminderung beträgt bei Dienstnehmern bis zur Vollendung des 55. Lebensjahres die Hälfte des Dienstgeberanteils am Arbeitslosenversicherungsbeitrag; ab Vollendung des 55. Lebensjahres des Dienstnehmers entfällt der Dienstgeberanteil zur Gänze. Der Entfall tritt auch bei Erreichen des 55. Lebensjahres eines Dienstnehmers ein, wenn der Dienstgeber den Dienstnehmer nach dessen 50. Lebensjahr eingestellt hat.
+(2) Eine Verminderung oder ein Entfall gemäß Abs. 1 tritt nicht ein, wenn der eingestellte Dienstnehmer bereits beim selben Dienstgeber beschäftigt war, es sei denn, der Auflösungszeitpunkt des vorangegangenen Dienstverhältnisses liegt mehr als drei Jahre vor der Einstellung zurück. Weiters tritt der Entfall nicht ein, wenn innerhalb eines Konzernes (§ 15 Aktiengesetz 1965, BGBl. Nr. 98, § 115 GmbH-Gesetz, RGBl. Nr. 58/1906) ein Dienstnehmer von einem rechtlich selbständigen Unternehmen zu einem anderen rechtlich selbständigen Unternehmen wechselt.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR12111387","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+
+Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
+§ 5b. (1) Dienstgeber, die das Dienstverhältnis eines Dienstnehmers, der zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, auflösen, haben einen Beitrag zu entrichten.
+(2) Der Beitrag ist in einem Betrag zu entrichten und ist wie folgt zu bemessen:
+- 1. Beitragsgrundlage ist die gemäß § 2 Abs. 1 und 2 letzte Beitragsgrundlage des gelösten Dienstverhältnisses.
+- 2. Ab Vollendung des 50. Lebensjahres beträgt der Grundbetrag 0,1 vH der Beitragsgrundlage. Dieser Grundbetrag erhöht sich für je drei weitere vollendete Lebensmonate über dem 50. Lebensjahr des ehemaligen Dienstnehmers um 0,1 vH maximal bis zur Höhe des jeweils geltenden Arbeitgeberbeitrages zur Arbeitslosenversicherung.
+- 3. Der Grundbetrag ist mit der Anzahl der Monate, die vom Zeitpunkt der Beendigung des Dienstverhältnisses bis zum Erreichen der gesetzlichen Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer liegen, zu vervielfachen.
+(3) Die Beitragspflicht besteht in jedem Auflösungsfall, außer der Dienstnehmer hat gekündigt, er ist ohne wichtigen Grund vorzeitig ausgetreten, oder es hat ihn ein Verschulden an der Entlassung getroffen. Weiters ist Voraussetzung, daß der Dienstnehmer mindestens zehn Jahre im Unternehmen beschäftigt war, wobei Unterbrechungen der Beschäftigung bis zu einem Jahr eingerechnet werden. Die Beitragspflicht entfällt bei Betriebsstillegung bzw. Teilstillegung. Sie entfällt weiters dann, wenn der Arbeitnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses die gesetzliche Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer erreicht hat oder der Dienstnehmer in diesem Zeitpunkt bereits einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat. Ferner entfällt sie, wenn der Arbeitnehmer aus gesundheitlichen Gründen vorzeitig ausgetreten ist. Sie entfällt auch, wenn im Zusammenhang mit der Auflösung ein Wiedereinstellungsvertrag oder eine Wiedereinstellungszusage (§ 9 Abs. 7 AlVG) vorliegt.
+
+## § 5c
+<!-- {"label":"§ 5c","id":"NOR12111388","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+
+Zuständigkeit, Verfahren
+§ 5c. (1) Die Vorschreibung, Einhebung der Beiträge und Feststellung der Beitragspflicht gemäß § 5b obliegt dem örtlich zuständigen Krankenversicherungsträger nach dem für die Feststellung der Versicherungspflicht und für die Abfuhr der Dienstgeberbeiträge zur Krankenversicherung maßgebenden Verfahren. Im Berufungsverfahren entscheidet der Landeshauptmann endgültig. § 5 Abs. 3 (Einhebungsvergütung) ist anzuwenden.
+(2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12111494","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -94,10 +119,10 @@ Sonstige Beiträge und Überweisungen
 (9) Wenn in einem Jahr durch die Überweisung gemäß Absatz 8 ein Abgang in der Gebarung Arbeitsmarktpolitik entsteht, ist er vom Bund zu tragen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12110409","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 7","id":"NOR12111389","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
 
 Vorschußpflichten und Abrechnung
-§ 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2 Z 1 bis 8, 10 und 11 vorschußweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1 Z 1, 3, 5, 6 und 7 zu.
+§ 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2 Z 1 bis 8, 10 und 11 vorschußweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1 Z 1, 3 und 5 bis 8 zu.
 (2) Der Beitrag gemäß § 1 Abs. 1 Z 4 ist wie folgt zu bevorschussen: Auf der Grundlage des Ergebnisses der Gebarung Arbeitsmarktpolitik des 1. bis 3. Quartals ist eine Prognose des Gebarungsergebnisses des Finanzjahres zu erstellen und ist der voraussichtliche Beitrag in der entsprechenden Höhe zu bevorschussen.
 (3) Die Abgeltung der Personal- und Sachausgaben (§ 1 Abs. 2 Z 1) ist dem Arbeitsmarktservice vorschußweise in monatlichen Teilbeträgen jeweils in Höhe eines Zwölftels des entsprechenden bundesfinanzgesetzlichen Ansatzes jeweils bis zum Fünften des Monats zu überweisen. Am Ende eines Kalenderjahres ist vom Arbeitsmarktservice dem Bund unverzüglich eine vorläufige Abrechnung der Personal- und Sachausgaben zu übermitteln, auf deren Grundlage der vorläufige Ausgleich der Verpflichtungen zwischen Bund und Arbeitsmarktservice zu erfolgen hat.
 (4) Die Ersatzleistungen des Bundes an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 8 sind so rechtzeitig anzuweisen, daß der zwischen dem Arbeitsmarktservice und dem jeweiligen Kreditgeber vereinbarte Tilgungsplan erfüllt werden kann.
