@@ -12,6 +12,15 @@ language_status: "official"
 
 # Gutsangestelltengesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12092504","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Anwendungsgebiet des Gesetzes**
+§ 1. (1) Dieses Bundesgesetz gilt für das Dienstverhältnis von Personen, die in land- und forstwirtschaftlichen Betrieben oder deren Nebengewerben vorwiegend zur Leistung höherer oder kaufmännischer Dienste oder zu Kanzleiarbeiten angestellt sind. Den land- und forstwirtschaftlichen Betrieben im Sinne dieses Gesetzes sind Jagd und Fischerei sowie der nicht gewerbliche Gartenbau gleichzustellen.
+(2) Das Gesetz findet keine Anwendung auf die durch das Angestelltengesetz geregelten Dienstverhältnisse.
+(3) Dienstnehmer im Sinne des Absatzes 1, die in einem kaufmännischen Betriebe zu kaufmännischen Diensten verwendet werden, sind als Handlungsgehilfen nur dann anzusehen, wenn ihre Verwendung in dieser Eigenschaft eine ständige ist.
+(4) Für das Dienstverhältnis von Angestellten in Nebengewerben der Land- und Forstwirtschaft gelten die Vorschriften dieses Gesetzes auch dann, wenn das Nebengewerbe nach § 3 des Handelsgesetzbuchs eingetragen ist.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12092505","since":"1923-11-01"} -->
 
