@@ -222,6 +222,16 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 **Teilnahme des Betriebsinhabers und der überbetrieblichen Interessenvertretungen**
 § 48. Die Betriebs-(Gruppen-, Betriebshaupt)versammlungen sind nicht öffentlich. Jede zuständige freiwillige Berufsvereinigung und die zuständige gesetzliche Interessenvertretung der Arbeitnehmer sind berechtigt, zu allen Betriebsversammlungen Vertreter zu entsenden. Der Betriebsinhaber oder sein Vertretern im Betrieb kann auf Einladung der Einberufer an der Betriebsversammlung teilnehmen. Der Zeitpunkt und die Tagesordnung sind rechtzeitig schriftlich mitzuteilen.
 
+## § 50
+<!-- {"label":"§ 50","id":"NOR12097018","since":"1974-07-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Abschnitt 2**
+**Betriebsrat**
+**Zahl der Betriebsratsmitglieder**
+§ 50. (1) Der Betriebsrat besteht in Betrieben (Arbeitnehmergruppen) mit fünf bis neun Arbeitnehmern aus einer Person, mit zehn bis neunzehn Arbeitnehmern aus zwei Mitgliedern, mit zwanzig bis fünfzig Arbeitnehmern aus drei Mitgliedern, mit einundfünfzig bis hundert Arbeitnehmern aus vier Mitgliedern. In Betrieben (Arbeitnehmergruppen) mit mehr als hundert Arbeitnehmern erhöht sich für je weitere hundert Arbeitnehmer, in Betrieben mit mehr als tausend Arbeitnehmern für je weitere vierhundert Arbeitnehmer die Zahl der Mitglieder des Betriebsrates um ein Mitglied. Bruchteile von hundert bzw. vierhundert werden für voll gerechnet.
+(2) Die Zahl der Mitglieder eines Betriebsrates bestimmt sich nach der Zahl der am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes im Betrieb beschäftigten Arbeitnehmer; bei Berechnung dieser Zahl sind Heimarbeiter nur dann mitzuzählen, wenn sie im Sinne des § 27 Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, regelmäßig beschäftigt werden. Eine spätere Änderung der Zahl der Arbeitnehmer ist auf die Zahl der Mitglieder des Betriebsrates ohne Einfluß.
+(3) Im Betriebsrat sollen Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12097019","since":"1974-07-01"} -->
 
