@@ -227,15 +227,21 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (3) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, hat diese unbeschadet der dem Bundesministerium für Justiz vorbehaltenen Rechte dafür Sorge zu tragen, daß innerhalb des durch die gesetzlichen Bestimmungen und die für die Erfüllung zur Verfügung stehenden Personen und Mittel gezogenen Rahmens die Bewährungshilfe nach einheitlichen Gesichtspunkten und nach den Erkenntnissen über ihre zweckmäßigste Gestaltung durchgeführt wird.
 (4) Der Bundesminister für Justiz hat durch Veröffentlichung im Amtsblatt der österreichischen Justizverwaltung kundzumachen, für den Bereich welcher Dienststellen und an welche Vereinigungen eine Übertragung erfolgt.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12040832","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+
+**Verwendung sensibler Daten**
+§ 25. Private Vereinigungen, denen die Besorgung von Aufgaben nach diesem Bundesgesetz übertragen wurde oder die Einrichtungen für Entlassenenhilfe nach Artikel II des Bundesgesetzes vom 15. Dezember 1980, BGBl. Nr. 578, betreiben, sind zum Zweck der Erfüllung dieser Aufgaben ermächtigt, Daten über Straftaten, strafgerichtliche Verurteilungen und vorbeugende Maßnahmen zu verwenden.
+
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12039019","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 26","id":"NOR12040833","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **Verwendung von Beamten bei einer privaten Vereinigung**
 § 26. (1) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, gilt für die Verwendung der dieser Vereinigung zur Verfügung gestellten Bundesbeamten folgendes:
 - 1. Der Arbeitsplatz des Beamten bei der Vereinigung muß die Erfordernisse des § 36 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, erfüllen.
 - 2. Der Beamte darf für die Dauer der Verwendung bei der Vereinigung nur auf einem Arbeitsplatz verwendet werden, der bis 31. Dezember 1998 gemäß § 137 Abs. 1 BDG 1979 in der Fassung des Besoldungsreform-Gesetzes 1994, BGBl. Nr. 550, bewertet und zugeordnet worden ist.
 - 3. Die Dienstaufsicht des Bundesministeriums für Justiz und der Bundespersonalstelle für Bewährungshilfe (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz und der Bundespersonalstelle vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
-(2) Ab 1. Juli 1997 dürfen einer mit der Führung der Bewährungshilfe betrauten privaten Vereinigung nur Beamte zur Verfügung gestellt werden, die am 30. Juni 1997 im Planstellenbereich Bewährungshilfe ernannt und an diesem Tag einer derartigen Vereinigung zur Verfügung gestellt waren.
+(2) Ab 1. März 1999 dürfen einer mit der Führung der Bewährungshilfe betrauten privaten Vereinigung keine Beamten neu zur Verfügung gestellt werden.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR12039020","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -248,14 +254,14 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (5) Soweit Organen der gesetzlichen Personalvertretung Mitwirkungsrechte gegenüber der Bundespersonalstelle für Bewährungshilfe zukommen, sind sie von dem gemäß § 11 Abs. 1 Z 4 lit. b des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, eingerichteten Fachausschuß wahrzunehmen.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR12039021","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 26b","id":"NOR12040834","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 26b. Ein im § 26 genannter Beamter, der bis zum 31. Dezember 1997 aus dem öffentlich-rechtlichen Dienstverhältnis zum Bund austritt, hat Anspruch darauf, unmittelbar anschließend in ein Angestelltenverhältnis zu der mit der Führung der Bewährungshilfe betrauten privaten Vereinigung, der er zur Verfügung gestellt ist, aufgenommen zu werden. Ansprüche, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses zum Bund beziehen, bleiben hievon unberührt.
+§ 26b. Ein im § 26 genannter Beamter, der bis zum 31. Dezember 1999 aus dem öffentlich-rechtlichen Dienstverhältnis zum Bund austritt, hat Anspruch darauf, unmittelbar anschließend in ein Angestelltenverhältnis zu der mit der Führung der Bewährungshilfe betrauten privaten Vereinigung, der er zur Verfügung gestellt ist, aufgenommen zu werden. Ansprüche, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses zum Bund beziehen, bleiben hievon unberührt.
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR12039022","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 26c","id":"NOR12040835","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 26c. Die im § 26 genannten Beamten können Erklärungen gemäß § 254 Abs. 1 BDG 1979 nur bis 31. Dezember 1998 abgeben.
+§ 26c. Die im § 26 genannten Beamten können Erklärungen gemäß § 254 Abs. 1 BDG 1979 nur bis 31. Dezember 1999 abgeben.
 
 ## § 26d
 <!-- {"label":"§ 26d","id":"NOR12039023","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -268,9 +274,9 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 § 26e. Die Bundespersonalstelle für Bewährungshilfe ist mit Ablauf des Kalenderjahres aufgelöst, in dem die Zahl der in § 26 genannten Beamten unter 40 sinkt.
 
 ## § 26f
-<!-- {"label":"§ 26f","id":"NOR12039025","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 26f","id":"NOR12040836","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 26f. Vertragsbedienstete des Bundes, die am 31. Dezember 1997 einer mit der Führung der Bewährungshilfe betrauten Vereinigung zur Verfügung gestellt sind, scheiden mit Ablauf des 31. Dezember 1997 aus dem Dienstverhältnis zum Bund aus und sind mit Wirksamkeit vom 1. Jänner 1998 Angestellte dieser Vereinigung. Ansprüche, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses zum Bund beziehen, bleiben unberührt.
+§ 26f. Vertragsbedienstete des Bundes, die am 31. Dezember 1999 einer mit der Führung der Bewährungshilfe betrauten Vereinigung zur Verfügung gestellt sind, scheiden mit Ablauf des 31. Dezember 1999 aus dem Dienstverhältnis zum Bund aus und sind mit Wirksamkeit vom 1. Jänner 2000 Angestellte dieser Vereinigung. Ansprüche, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses zum Bund beziehen, bleiben unberührt.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12028154","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
