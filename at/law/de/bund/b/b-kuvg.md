@@ -1782,7 +1782,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann der Versicherungsanstalt die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 149a
-<!-- {"label":"§ 149a","id":"NOR12095639","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 149a","id":"NOR40011944","since":"2000-07-01"} -->
 
 **ABSCHNITT IIa**
 **Beirat**
@@ -1793,7 +1793,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
 
 ## § 149b
-<!-- {"label":"§ 149b","id":"NOR12095640","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 149b","id":"NOR40011945","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Mitglieder des Beirates**
 § 149b. (1) Der bei der Versicherungsanstalt errichtete Beirat besteht aus Vertretern von
@@ -1802,10 +1802,9 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 - 3. Beziehern einer Leistung nach dem Bundespflegegeldgesetz oder nach einer gleichartigen landesgesetzlichen Vorschrift, sofern sie die Voraussetzungen bezüglich der Altersgrenze für einen Ruhegenuß bzw. eine Leistung aus einem der Versicherungsfälle des Alters nicht erfüllen.
 (2) Die Beiratsmitglieder müssen im Zeitpunkt ihrer Bestellung das 19. Lebensjahr vollendet und ihren Wohn- oder Beschäftigungs(Dienst)ort im Bundesgebiet haben und zu diesem Zeitpunkt der Versicherungsanstalt als Leistungsberechtigte oder als pflichtversicherte Dienstnehmer angehören. Beiratsmitglieder können auch Vorstandsmitglieder oder Bedienstete von gemäß § 149d Abs. 2 vorschlagsberechtigten Vereinen und deren Verbänden sein.
 (3) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sind von der Bestellung als Beiratsmitglied ausgeschlossen.
-(4) § 132 Abs. 5 Z 1 ist mit der Maßgabe anzuwenden, daß Reise- und Aufenthaltskosten
-- 1. höchstens viermal im Kalenderjahr, beschränkt auf die Teilnahme an Sitzungen des Beirates gemäß § 149a Abs. 2,
-- 2. für die Teilnahme an Sitzungen der Generalversammlung und des Vorstandes (§ 158)
-gebühren.
+(4) § 132 Abs. 5 Z 1 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten besteht
+- 1. für die Teilnahme an Sitzungen des Beirates nach § 149a Abs. 2 höchstens viermal im Kalenderjahr,
+- 2. für die Teilnahme an Sitzungen der Generalversammlung, des Vorstandes und seiner Ausschüsse sowie der Landesstellenausschüsse.
 
 ## § 149c
 <!-- {"label":"§ 149c","id":"NOR12095641","since":"1994-01-12"} -->
@@ -1817,7 +1816,7 @@ gebühren.
 (2) § 136 erster und zweiter Satz ist anzuwenden.
 
 ## § 149d
-<!-- {"label":"§ 149d","id":"NOR12095642","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 149d","id":"NOR40011946","since":"2000-07-01"} -->
 
 **Bestellung der Beiratsmitglieder**
 § 149d. (1) Die Mitglieder des bei der Versicherungsanstalt errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung der Versicherungsanstalt für die Amtsdauer der Verwaltungskörper (§ 137) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
@@ -1848,7 +1847,7 @@ gebühren.
 - 3. einem Sechstel aus Vertretern der im § 149b Abs. 1 Z 3 bezeichneten Gruppe.
 
 ## § 149g
-<!-- {"label":"§ 149g","id":"NOR12095645","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 149g","id":"NOR40011947","since":"2000-07-01"} -->
 
 **Vorsitz im Beirat, Sitzungen**
 § 149g. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 149b Abs. 1 Z 1 und 3 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
