@@ -48,11 +48,9 @@ Leitung von nachgeordneten Dienststellen
 - 1. im Bereich des Bundeskanzleramtes: Österreichisches Staatsarchiv,
 - 2. im Bereich des Bundesministeriums für auswärtige Angelegenheiten: Kulturinstitute,
 - 3. im Bereich des Bundesministeriums für Wirtschaft und Arbeit:
-  - a) Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland,
-  - b) Bundesamt für Eich- und Vermessungswesen,
-  - c) Bundesgebäudeverwaltungen II,
-  - d) Burghauptmannschaft,
-  - e) Arbeitsinspektorate,
+  - a) Bundesamt für Eich- und Vermessungswesen,
+  - b) Burghauptmannschaft,
+  - c) Arbeitsinspektorate,
 - 4. im Bereich des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz:
   - a) Bundessozialamt,
   - b) Landesstellen des Bundessozialamtes,
