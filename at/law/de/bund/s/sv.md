@@ -258,10 +258,10 @@ so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Glei
 (4) Einzelverschreibungen dürfen im Rahmen von Substitutionsbehandlungen (Abs. 2) nur in begründeten Ausnahmefällen ausgestellt werden. Sie haben eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung zu enthalten. Der Arzt darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen. Eine Ablichtung der Einzelverschreibung ist von der Apotheke nach Abgabe des Substitutionsmittels, spätestens am Ende des Folgemonats, dem Bundesministerium für Arbeit, Gesundheit und Soziales zu übersenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12141438","since":"1998-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40017674","since":"2001-04-07","amended_by":"BGBl. II Nr. 144/2001"} -->
 
 § 22. (1) Die vom Bundesminister für Arbeit, Gesundheit und Soziales in fortlaufender Numerierung in der Österreichischen Staatsdruckerei aufzulegenden Formblätter für die Suchtgift-Dauerverschreibung sind, außer in Fällen begründeten Verdachtes des Suchtgiftmißbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte und Tierärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung zuzusenden. § 18 Abs. 3 zweiter Satz ist anzuwenden.
-(2) Die Teile I, II und III des Formblattes sind zur Vorlage in der Apotheke bestimmt. Sie sind bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Die Teile I und II verbleiben in der Apotheke, wobei Teil I zu Verrechnungszwecken verwendet werden kann. Teil III verbleibt beim vidierenden Amtsarzt. Teil IV verbleibt bei dem Verschreibenden, der diese Durchschriften drei Jahre, nach dem Ausstellungsdatum geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen hat.
+(2) Die Teile I und II des Formblattes sind zur Vorlage in der Apotheke bestimmt. Sie sind bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Die Teile I und II verbleiben in der Apotheke, wobei Teil I zu Verrechnungszwecken verwendet werden kann. Teil III verbleibt beim vidierenden Amtsarzt. Teil IV verbleibt beim Verschreibenden, der diese Durchschriften drei Jahre, nach dem Ausstellungsdatum geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen hat.
 (3) § 18 Abs. 4 sowie die Verschreibungsvorschriften des § 19 gelten auch für die Suchtgift-Dauerverschreibung. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
 
 ## § 23
@@ -594,7 +594,7 @@ Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12141456","since":"1998-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40017675","since":"2001-04-07","amended_by":"BGBl. II Nr. 144/2001"} -->
 
 Anhang V
 V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):
@@ -634,6 +634,7 @@ sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie 
 V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
 MBDB
 MDE
+4-MTA
 THCA
 die Isomere der unter V.2. angeführten Suchtgifte
 die Ester, Äther und Molekülverbindungen der unter V.2. angeführten
