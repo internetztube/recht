@@ -1577,13 +1577,14 @@ sind berechtigt, das vierte Ausbildungsjahr einer Ausbildung im Krankenpflegefac
 unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung von Ausbildungsjahren berechtigt, die Ausbildung nach den Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12143575","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 117","id":"NOR40029501","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
 (3) § 105 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (4) § 105a in der Fassung des Bundesgesetzes BGBl. I Nr. 116/1999 tritt mit 1. Jänner 2002 in Kraft.
+(5) § 36 Abs. 1 bis 3, § 37 Abs. 3, § 40, § 91 und § 105a Abs. 1 Z 4 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, sowie der Entfall des § 36 Abs. 5 treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
