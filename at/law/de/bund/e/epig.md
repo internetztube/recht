@@ -23,6 +23,12 @@ Ermittlung der Krankheit.
 - 2. Bang'sche Krankheit, Diphtherie, übertragbare Gehirnentzündung, übertragbare Genickstarre, Keuchhusten, Körnerkrankheit, (Ägyptische Augenentzündung (Trachom)), Leptospiren-Erkrankungen, Malaria, Rückfallfieber, Scharlach, Trichinose.
 (2) Wenn eine im ersten Absatz nicht bezeichnete Krankheit unter Erscheinungen oder unter Verhältnissen, insbesondere in Kurorten, Anstalten und Internaten, auftritt, die ihre Verbreitung in gefahrdrohender Weise oder im weiteren Umfange besorgen lassen, kann diese Krankheit durch Verordnung allgemein, für eine bestimmte Zeitdauer oder für bestimmt zu bezeichnende Gebiete der Anzeigepflicht unterworfen werden.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12129985","since":"1968-07-01"} -->
+
+Bekämpfung der Tuberkulose.
+§ 1a. (Anm.: Aufgehoben durch BGBl. Nr. 127/1968.)
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12129986","since":"1947-08-22"} -->
 
