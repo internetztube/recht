@@ -121,19 +121,19 @@ Der Betrieb einer öffentlichen Apotheke, welche nicht auf einem Realrechte beru
 In der Konzessionsurkunde ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12142326","since":"1998-04-01","amended_by":"BGBl. I Nr. 53/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40016919","since":"2001-03-03","amended_by":"BGBl. I Nr. 16/2001"} -->
 
 **Sachliche Voraussetzungen der Konzessionserteilung**
 § 10. (1) Die Konzession für eine neu zu errichtende öffentliche Apotheke ist zu erteilen, wenn
 - 1. in der Gemeinde des Standortes der öffentlichen Apotheke ein Arzt seinen ständigen Berufssitz hat und
 - 2. ein Bedarf an einer neu zu errichtenden öffentlichen Apotheke besteht.
 (2) Ein Bedarf besteht nicht, wenn
-- 1. (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 53/1998)
-- 2. die Entfernung zwischen der künftigen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke und der Betriebsstätte der nächstgelegenen bestehenden öffentlichen Apotheke weniger als 500 m beträgt oder
-- 3. die Zahl der von der Betriebsstätte einer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen sich infolge der Neuerrichtung verringert und weniger als 5 500 betragen wird.
-(3) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 53/1998)
+- 1. sich im Umkreis von vier Straßenkilometern um die in Aussicht genommene Betriebsstätte eine ärztliche Hausapotheke befindet und die Zahl der von der in Aussicht genommenen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke aus zu versorgenden Personen weniger als 5 500 beträgt, oder
+- 2. die Entfernung zwischen der in Aussicht genommenen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke und der Betriebsstätte der nächstgelegenen bestehenden öffentlichen Apotheke weniger als 500 m beträgt oder
+- 3. die Zahl der von der Betriebsstätte einer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen sich in Folge der Neuerrichtung verringert und weniger als 5 500 betragen wird.
+(3) Zu versorgende Personen gemäß Abs. 2 Z 1 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der Betriebsstätte der in Aussicht genommenen öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus dieser öffentlichen Apotheke zu versorgen sein werden.
 (4) Zu versorgende Personen gemäß Abs. 2 Z 3 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus dieser bestehenden öffentlichen Apotheke weiterhin zu versorgen sein werden.
-(5) Beträgt die Zahl der ständigen Einwohner im Sinne der Abs. 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigen.
+(5) Beträgt die Zahl der ständigen Einwohner im Sinne der Abs. 3 und 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigten.
 (6) Die Entfernung gemäß Abs. 2 Z 2 darf ausnahmsweise unterschritten werden, wenn es besondere örtliche Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung dringend gebieten.
 (7) Zur Frage des Bedarfes an einer neu zu errichtenden öffentlichen Apotheke ist ein Gutachten der Österreichischen Apothekerkammer einzuholen. Soweit gemäß § 29 Abs. 4 und 5 Ärzte betroffen sind, ist auch ein Gutachten der Österreichischen Ärztekammer einzuholen.
 
@@ -238,12 +238,12 @@ Wenn der Konzessionsinhaber von der Leitung der Apotheke im Sinne der vorstehend
 (Anm.: Abs. 3 aufgehoben durch Art. I Z 18, BGBl. Nr. 502/1984)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12128929","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 19","id":"NOR40016920","since":"2001-03-03","amended_by":"BGBl. I Nr. 16/2001"} -->
 
 § 19.
 Zurücknahme der Konzession.
 Die Zurücknahme der Konzession zum Betriebe einer öffentlichen Apotheke kann erfolgen:
-- 1. wenn die Apotheke binnen einem Jahre nach Ausfolgung der Konzessionsurkunde nicht in Betrieb gesetzt wird;
+- 1. wenn die Apotheke nicht innerhalb von drei Jahren nach Rechtskraft des Konzessionsbescheides eröffnet wird,
 - 2. wenn der Betrieb der Apotheke durch mehr als sechs Monate unterbrochen wird.
 (2) Die Konzession ist zu entziehen, wenn
 - 1. beim Konzessionsinhaber der Mangel einer der in 3 Abs. 1 bezeichneten Konzessionsvoraussetzungen vorliegt;
@@ -327,33 +327,37 @@ Der Partei obliegt es, die zur Anerkennung der Realeigenschaft einer Apotheke er
 § 27. Die Bewilligung zum Betrieb einer Filialapotheke ist von der Behörde zurückzunehmen, wenn in der Umgebung eine neue öffentliche Apotheke in Betrieb genommen wird und die Betriebsstätte der Filialapotheke von der Betriebsstätte der neuen öffentlichen Apotheke nicht mehr als eine Wegstrecke von vier Kilometern entfernt ist. Gegen den Bescheid ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12128940","since":"1907-01-10"} -->
+<!-- {"label":"§ 28","id":"NOR40016932","since":"2001-03-03","amended_by":"BGBl. I Nr. 16/2001"} -->
 
 **Zweiter Abschnitt.**
 Hausapotheken der Ärzte und Tierärzte und pharmazeutische Notapparate.
-§ 28.
-Dispensationsbefugnis der Ärzte im allgemeinen.
-Ärzten ist das Dispensieren von Heilmitteln nur nach Maßgabe der nachstehenden Bestimmungen gestattet.
+**Dispensationsbefugnis der Ärzte im allgemeinen.**
+§ 28. (1) Ärzten ist das Dispensieren von Arzneimitteln nach Maßgabe der nachstehenden Bestimmungen gestattet.
+(2) In Standorten, in denen im Umkreis von vier Straßenkilometern weniger als 5 500 Personen zu versorgen sind, wird die Arzneimittelabgabe durch ärztliche Hausapotheken besorgt, es sei denn, es ist in diesem Gebiet für eine öffentliche Apotheke bereits eine Konzession rechtskräftig erteilt worden oder es sind die Voraussetzungen des Abs. 3 gegeben.
+(3) Eine neue Konzession für eine öffentliche Apotheke ist in Standorten im Sinne des Abs. 2 gemäß § 10 Abs. 2 Z 1 zu erteilen, wenn sich im Umkreis von vier Straßenkilometern um die in Aussicht genommene Betriebsstätte der öffentlichen Apotheke keine ärztliche Hausapotheke befindet.
+(4) In Standorten im Sinne des Abs. 2 darf ein Verfahren auf Erteilung einer Konzession für eine öffentliche Apotheke oder eine Bewilligung zur Haltung einer Hausapotheke nur durchgeführt werden, wenn noch kein Verfahren anhängig ist, das Einfluss auf das später begonnene Verfahren haben kann.
+(5) Durch § 28 werden bestehende öffentliche Apotheken sowie deren Übergang und Fortbetrieb im Sinne der §§ 15 und 46 nicht berührt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12128941","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 29","id":"NOR40016934","since":"2001-03-03","amended_by":"BGBl. I Nr. 16/2001"} -->
 
 **Bewilligung zur Haltung einer ärztlichen Hausapotheke.**
 § 29. (1) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke ist einem praktischen Arzt auf Antrag zu erteilen, wenn sich in der Ortschaft, in welcher der Arzt seinen Berufssitz hat, keine öffentliche Apotheke befindet und der Berufssitz des Arztes von der Betriebsstätte der öffentlichen Apotheke mehr als sechs Straßenkilometer entfernt ist.
 (2) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke ist auf Antrag dem Nachfolger eines praktischen Arztes mit Hausapothekenbewilligung zu erteilen, wenn die Entfernung zwischen dem Berufssitz des hausapothekenführenden Arztes und der Betriebsstätte der nächstgelegenen öffentlichen Apotheke mehr als vier und weniger als sechs Straßenkilometer beträgt.
 (3) Verlegt ein praktischer Arzt seinen Berufssitz in eine andere Ortschaft, so erlischt die für den vorherigen Berufssitz erteilte Bewilligung zur Haltung einer ärztlichen Hausapotheke.
-(4) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke ist bei Neuerrichtung einer öffentlichen Apotheke zurückzunehmen, wenn die Wegstrecke zwischen Berufssitz des Arztes und Betriebsstätte der neu errichteten öffentlichen Apotheke vier Straßenkilometer nicht überschreitet.
-(5) Der Inhaber der neu errichteten öffentlichen Apotheke (Abs. 4) ist verpflichtet, den Zeitpunkt der Inbetriebnahme der Apotheke der Behörde mitzuteilen. Die Behörde hat die Zurücknahme der Hausapothekenbewilligung auf Antrag des Inhabers der öffentlichen Apotheke mit Bescheid so rechtzeitig auszusprechen, daß die Einstellung des Hausapothekenbetriebes mit dem Tag der Inbetriebnahme der öffentlichen Apotheke erfolgt. Gegen einen Bescheid, mit welchem die Hausapothekenbewilligung zurückgenommen wird, ist ein ordentliches Rechtsmittel nicht zulässig.
+(4) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke ist bei Neuerrichtung einer öffentlichen Apotheke zurückzunehmen, wenn die Wegstrecke zwischen Berufssitz des Arztes und Betriebsstätte der neu errichteten öffentlichen Apotheke vier Straßenkilometer nicht überschreitet und in dem rechtskräftigen Bescheid zur Konzessionierung der neuen öffentlichen Apotheke ein Versorgungspotential im Sinne des § 10 von zumindest 5 500 Personen für die neue öffentliche Apotheke festgestellt wurde.
+(5) Der Inhaber der neu errichteten öffentlichen Apotheke ist verpflichtet, den Zeitpunkt der Inbetriebnahme der Apotheke der Behörde mitzuteilen. Die Behörde hat die Zurücknahme der Hausapothekenbewilligung auf Antrag des Inhabers der öffentlichen Apotheke mit Bescheid so rechtzeitig auszusprechen, dass die Einstellung des Hausapothekenbetriebes drei Jahre nach Rechtskraft des Bescheides erfolgt, mit dem die Konzession für die öffentliche Apotheke erteilt wurde. Wird die öffentliche Apotheke nach diesem Zeitpunkt in Betrieb genommen, ist die Hausapothekenbewilligung so zurückzunehmen, dass die Inbetriebnahme der öffentlichen Apotheke und die Einstellung des Hausapothekenbetriebes zum selben Zeitpunkt erfolgen.
 (6) Der Inhaber der neu errichteten öffentlichen Apotheke (Abs. 4) ist bei Einstellung des Hausapothekenbetriebes gemäß Abs. 5 verpflichtet, die nach den jeweils geltenden arzneimittelrechtlichen Vorschriften verwendungsfähigen Vorrate der Hausapotheke auf Begehren des Arztes gemäß § 57 abzulösen.
 (7) Die Verpflichtung zur Ablösung erstreckt sich nur auf solche Mittel, welche der Apotheker zufolge behördlicher Verfügung (§ 7) vorrätig halten muß, und nur auf solche Mengen, welche dem voraussichtlichen Betriebsumfange der neu errichteten Apotheke entsprechen.
 (8) Wird über den Übernahmspreis eine Einigung zwischen den Beteiligten nicht erzielt, so ist dieser Preis im Wege einer Schätzung unter behördlicher Leitung zu ermitteln. Wenn über den Umfang der Ablösung oder deren Bedingungen Streit besteht, so ist der Anspruch im ordentlichen Rechtsweg geltend zu machen.
 (9) Durch die Eröffnung einer Filialapotheke werden Hausapothekenbewilligungen nicht berührt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12128942","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 30","id":"NOR40016935","since":"2001-03-03","amended_by":"BGBl. I Nr. 16/2001"} -->
 
 **Befugnis beim Betrieb ärztlicher Hausapotheken**
 § 30. (1) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke berechtigt einen praktischen Arzt zur Verabreichung von Arzneimitteln an die in seiner Behandlung stehenden Personen, sofern die Behandlung nicht an einem Ort, an dem eine öffentliche Apotheke vorhanden ist, oder im Umkreis von vier Straßenkilometern, gemessen von der Betriebsstätte einer öffentlichen Apotheke, stattfindet. Die zweitgenannte Einschränkung gilt nicht für innerhalb dieses Umkreises rechtmäßig bestehende ärztliche Hausapotheken.
+(1a) Abs. 1 gilt für ärztliche Hausapotheken, die gemäß § 29 Abs. 5 noch in Betrieb bleiben dürfen, mit der Maßgabe, dass der zu ihrem Betrieb berechtigte Arzt auch zur Verabreichung von Arzneimitteln an die in seiner Behandlung stehenden Personen berechtigt ist, wenn sich der Sitz der Hausapotheke an einem Ort befindet, an dem eine öffentliche Apotheke vorhanden ist.
 (2) Mit dem Arzneimittel ist dem Patienten stets das vorschriftsmäßig ausgefertigte und taxierte Rezept auszufolgen.
 (3) Der hausapothekenführende Arzt ist berechtigt und verpflichtet, ein Arzneimittel aus der ärztlichen Hausapotheke zu verabfolgen, wenn es von einem anderen Arzt verordnet wurde und aus einer öffentlichen Apotheke nicht mehr rechtzeitig beschafft werden könnte.
 
@@ -577,15 +581,10 @@ Nähere Bestimmungen über die Handhabung des staatlichen Aufsichtsrechtes könn
 Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apotheken für eigene oder fremde Rechnung bleiben aufrecht.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12161723","since":"1998-08-15","amended_by":"BGBl. I Nr. 120/1998"} -->
+<!-- {"label":"§ 62","id":"NOR40016939","since":"2001-03-03"} -->
 
-**Übergangsvorschrift für den Betrieb von Hausapotheken**
-§ 62. (1) § 29 Abs. 4 und 5 gelten unter den Voraussetzungen, daß
-- 1. die Hausapotheke vor dem 1. Juni 1998 in Betrieb genommen worden ist,
-- 2. die Hausapotheke vom selben Arzt ununterbrochen betrieben wird, und
-- 3. die öffentliche Apotheke, die auf Grund eines Bescheides in Betrieb genommen wird, der nach dem 31. Mai 1998 in Rechtskraft erwachsen ist,
-mit der Wirkung, daß die Zurücknahme der Hausapothekenbewilligung nicht vor dem 31. Mai 2008 erfolgt.
-(2) § 30 Abs. 1 gilt für ärztliche Hausapotheken, die gemäß Abs. 1 in Betrieb bleiben dürfen, mit der Maßgabe, daß der zu ihrem Betrieb berechtigte Arzt auch zur Verabreichung von Arzneimitteln an die in seiner Behandlung stehenden Personen berechtigt ist, wenn sich der Sitz der Hausapotheke an einem Ort befindet, an dem eine öffentliche Apotheke vorhanden ist.
+**Übergangsvorschrift**
+§ 62. Wurde eine Konzession für eine öffentliche Apotheke nach dem 1. April 1998 und vor dem Inkrafttreten dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 erteilt, so ist die Bewilligung zur Haltung einer ärztlichen Hausapotheke, die im Umkreis von vier Straßenkilometern um diese öffentliche Apotheke besteht, mit Ablauf von zwei Jahren nach dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 zurückzunehmen. Erfolgt die Inbetriebnahme der öffentlichen Apotheke aber nach diesem Zeitpunkt, so ist die Bewilligung zur Haltung der ärztlichen Hausapotheke mit Inbetriebnahme dieser öffentlichen Apotheke zurückzunehmen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12128979","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
