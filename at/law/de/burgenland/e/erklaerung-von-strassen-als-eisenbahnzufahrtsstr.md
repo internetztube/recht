@@ -13,14 +13,13 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010393","since":"1982-11-17","amended_by":"LGBl. Nr. 53/1982"} -->
+<!-- {"label":"§ 1","id":"LBG40010394","since":"1987-10-29","amended_by":"LGBl. Nr. 62/1987"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
 - 1. Bruck a.d. Leitha-Bruckneudorf:
 Von der Brucker Bundesstraße bei km. 6,5 bis zum westlichen Ende des Aufnahmegebäudes des Bahnhofes Bruck a.d. Leitha-Bruckneudorf, 135 Meter.
-- 2. Parndorf:
-Von der Brucker Bundesstraße bei km. 29,25 bis zum Aufnahmegeebäude des Bahnhofes Parndorf, 1258 Meter.
+- 2. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
 - 3. Zurndorf:
 Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bahnhofes Zurndorf, 877 Meter.
 - 4. Nickelsdorf:
@@ -80,7 +79,7 @@ Von der Günser Bundesstraße (Bahn-km. 16,151) bis zum Fuße der Güterschuppen
 - 3. Lackendorf-Raiding:
 Von der Gemeindestraße Lackendorf-Raiding bis zum Gütermagazin des Bahnhofes Lackendorf-Raiding, 80 Meter.
 - 4. (aufgelassen gem. der Verordnung LGBl. Nr. 53/1982)
-- 5. St. Martin im Burgenland: Von der Gemeindestraße Lackenbach-St. Martin bis zum Gütermagazin des Bahnhofes St. Martin im Bgld., 200 Meter.
+- 5. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
 - 6. Stoob:
 Von der Pullendorfer Straße (Bahn-km. 33,968) bis zum Fuße der Güterschuppenrampenauffahrt des Bahnhofes Stoob (Bahn-km. 34,108), 150 Meter.
 - 7. Oberpullendorf:
