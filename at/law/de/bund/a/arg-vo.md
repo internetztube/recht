@@ -31,9 +31,9 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12116292","since":"1999-03-13","amended_by":"BGBl. II Nr. 76/1999"} -->
+<!-- {"label":"Anl. 1","id":"NOR12117195","since":"1999-05-27","amended_by":"BGBl. II Nr. 165/1999"} -->
 
-**Anlage**
+Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
 I. Urproduktion
 - 1. Bergbau
@@ -262,7 +262,7 @@ Während der Zeit der Zuckerrüben- und Raffinationskampagne
   - e) Abfüllen von Liefergrünsirup und Melasse.
 - 10. Milch und Milchprodukte
   - a) Rohmilch, Rohrahm, Babymilch und molkereimäßig behandelte Milch
-Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby“ zusätzlich noch die Abfüllung;
+Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby'' zusätzlich noch die Abfüllung;
   - b) Milchprodukte
 Belieferung bei Messe-, Sport-, Fest- und marktähnlichen Veranstaltungen sowie an Bäder und Eissalons. Weiters an Sonn- und Feiertagen vor Werktagen ab 18 Uhr Beginn der notwendigen Vorarbeiten und anschließend die Belieferung des Groß- und Kleinhandels sowie sonstiger Großverbraucher mit Milch und Milchprodukten; bei mehreren aneinanderschließenden Sonn- und Feiertagen am letzten Ruhetag auch Abfüllen der Trinkmilch und flüssiger Milchprodukte;
   - c) Butter
@@ -522,6 +522,8 @@ Bedienen und Überwachen von automatischen Produktionsanlagen zum Abdichten von 
 Einziehen und Einknüpfen am Webstuhl, Bedienen der Webmaschine.
 - 55. Erzeugung von Rapsmethylester und der dabei anfallenden Zwischenprodukte:
 Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses einschließlich allenfalls erforderlicher Ein- und Auslagerungstätigkeiten.
+- 56. Herstellung von Waschmitteln und Waschmittelkonzentraten im Dampftrocknungsverfahren
+Wartung der Dampftrocknungsanlage und Qualitätskontrolle der in dieser Anlage durch überhitzten Wasserdampf erzeugten Produkte.
 X. Energieerzeugungs-, Versorgungs- und Entsorgungsanlagen
 - 1. Anlagen zur Erzeugung, Fortleitung oder Verteilung von elektrischer Energie,
 von Stadt-, Spalt-, Erd- und Heizgas,
