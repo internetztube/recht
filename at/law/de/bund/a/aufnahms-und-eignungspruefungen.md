@@ -48,6 +48,31 @@ Umfang der Eignungsprüfung
 - 2. mündliche Prüfungen,
 - 3. praktische Prüfungen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12119892","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+
+Prüfungsgebiete der Eignungsprüfung an den Bildungsanstalten
+für Kindergartenpädagogik
+§ 5. (1) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik ist jeweils eine schriftliche und eine mündliche Prüfung abzulegen:
+- 1. in Deutsch,
+- 2. in Mathematik.
+Darüber hinaus ist eine praktische Prüfung abzulegen.
+(2) Die schriftlichen und die mündlichen Prüfungen in Deutsch und Mathematik entfallen, wenn diese Pflichtgegenstände in der 4. Klasse der allgemeinbildenden höheren Schule oder in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend'' oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut'' beurteilt worden sind.
+(3) Die schriftliche Prüfung in Deutsch besteht aus einem Aufsatz mit einer Themenstellung, die allgemeinen altersgemäßen Interessen entspricht. Sie dient der Feststellung, ob der Aufnahmsbewerber über
+- 1. eine altersgemäße Sprachbeherrschung,
+- 2. grammatikalische Grundkenntnisse und
+- 3. entsprechende Sicherheit in der Schreibrichtigkeit verfügt.
+Die Arbeitszeit hat eine Stunde zu betragen.
+(4) Die schriftliche Prüfung in Mathematik hat vier voneinander unabhängige Aufgaben zu umfassen. Sie dient der Feststellung des logischen Denkvermögens durch Überprüfung der Fähigkeit, mathematische Gesetzmäßigkeiten (von Zahlen und Raumgebilden) zu erkennen, sowie der Sicherheit und Geläufigkeit im Zahlenrechnen. Die Arbeitszeit hat eine Stunde zu betragen.
+(5) Die mündliche Prüfung in Deutsch und in Mathematik dient der ergänzenden Beurteilung der bei der schriftlichen Prüfung festgestellten Fähigkeiten.
+(6) Die Aufgaben für die schriftliche und die mündliche Prüfung sind dem Lehrplan für die I. Leistungsgruppe der 4. Klasse der Hauptschule für die Pflichtgegenstände Deutsch bzw. Mathematik zu entnehmen, wobei auf die Anforderungen in der Bildungsanstalt für Kindergartenpädagogik Bedacht zu nehmen ist.
+(7) Die praktische Prüfung dient der Überprüfung der
+- 1. musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien, sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
+- 2. Gestaltungsfähigkeit auf dem Gebiet des Werkens und bildnerischen Gestaltens,
+- 3. körperlichen Gewandtheit und Belastbarkeit,
+- 4. sozialen Kontakt- und verbalen Kommunikationsfähigkeit.
+Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
 
@@ -157,6 +182,26 @@ Verhinderung und Rücktritt des Prüfungskandidaten
 § 18. (1) Ist ein Prüfungskandidat an der Ablegung des standardisierten Untersuchungsverfahrens verhindert, darf er das Untersuchungsverfahren in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin nachholen.
 (2) Abs. 1 findet sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat vom standardisierten Untersuchungsverfahren zurücktritt. Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig; die Eignungsuntersuchung ist zu bewerten.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12119907","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+
+Zeugnis
+§ 19. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über das Bewertungsergebnis des Untersuchungsverfahrens und die Gesamtbeurteilung ein Zeugnis auszustellen.
+(2) Das Zeugnisformular für das Zeugnis über das standardisierte Untersuchungsverfahren ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 2 (Anm.: Anlage nicht darstellbar) zu gestalten.
+(3) In das Zeugnis über das standardisierte Untersuchungsverfahren (Anlage 2) (Anm.: Anlage nicht darstellbar) ist ein Vermerk darüber aufzunehmen, welches der nachstehend angeführten Untersuchungsverfahren verwendet wurde:
+- a) Eignungsuntersuchung für Höhere technische und gewerbliche Lehranstalten (mit Ausnahme der Höheren Lehranstalten für Fremdenverkehrsberufe) und für Höhere land- und forstwirtschaftliche Lehranstalten (mit Ausnahme der Höheren Lehranstalten für Land- und Hauswirtschaft)
+- b) Eignungsuntersuchung für Höhere Lehranstalten für Fremdenverkehrsberufe
+- c) Eignungsuntersuchung für Handelsakademien
+- d) Eignungsuntersuchung für Höhere Lehranstalten für wirtschaftliche Berufe und für Höhere Lehranstalten für Land- und Hauswirtschaft
+- e) Eignungsuntersuchung für technische, gewerbliche und kunstgewerbliche Fachschulen (mit Ausnahme der Fachschulen für Fremdenverkehrsberufe, der Fachschulen für Damenkleidermacher und Fachschulen für Herrenkleidermacher)
+- f) Eignungsuntersuchung für Fachschulen für Fremdenverkehrsberufe
+- g) Eignungsuntersuchung für Fachschulen für Damenkleidermacher und für Fachschulen für Herrenkleidermacher
+- h) Eignungsuntersuchung für Handelsschulen
+- i) Eignungsuntersuchung für die dreijährige Fachschule für wirtschaftliche Berufe
+- j) Eignungsuntersuchung für die zweijährige Hauswirtschaftsschule.
+(4) In das Zeugnis über das standardisierte Untersuchungsverfahren (Anlage 2) (Anm.: Anlage nicht darstellbar) ist ferner ein Vermerk darüber aufzunehmen, daß das positive Bewertungsergebnis („bestanden'') des verwendeten Untersuchungsverfahrens für eine berufsbildende höhere Schule den Prüfungskandidaten auch zur Aufnahme in eine gleichartige berufsbildende mittlere Schule berechtigt.
+(5) Sofern ein Prüfungskandidat das standardisierte Untersuchungsverfahren für eine berufsbildende höhere Schule nicht bestanden hat, das Bewertungsergebnis jedoch zur Aufnahme in eine berufsbildende mittlere Schule berechtigt, ist ihm letzteres zugleich mit der Bekanntgabe der Gesamtbeurteilung der Leistungen gemäß § 17 Abs. 4 mitzuteilen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12119909","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
 
@@ -166,6 +211,24 @@ Verhinderung und Rücktritt des Prüfungskandidaten
 § 21. Die Aufnahmsprüfung gemäß § 40 Abs. 1 des Schulorganisationsgesetzes für die erste Klasse einer allgemeinbildenden höheren Schule hat zu umfassen
 - 1. schriftliche Prüfungen,
 - 2. mündliche Prüfungen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12119910","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+
+**Prüfungsgebiete der Aufnahmsprüfung**
+§ 22. (1) Im Rahmen der Aufnahmsprüfung ist jeweils eine schriftliche und eine mündliche Prüfung abzulegen
+- a) in Deutsch,
+- b) in Mathematik.
+Wenn in Deutsch, Lesen oder Mathematik die Beurteilung über die 4. Stufe der Volksschule mit „Sehr gut“ oder „Gut“ erfolgt ist, entfällt die Aufnahmsprüfung im diesbezüglichen Prüfungsgebiet.
+(2) Die schriftliche Prüfung in Deutsch besteht aus einem freien Aufsatz. Die Arbeitszeit hat eine Stunde zu betragen.
+(3) Die schriftliche Prüfung in Mathematik hat vier voneinander unabhängige Aufgaben zu umfassen. Die Arbeitszeit hat eine Stunde zu betragen.
+(4) Die mündliche Prüfung in Deutsch besteht aus
+- a) dem Lesen eines zusammenhängenden Textes im Ausmaß von 20 bis 40 Druckzeilen,
+- b) dem (zusammenfassenden) Nacherzählen des Gelesenen,
+- c) der Besprechung damit zusammenhängender Fragen zur Sprachlehre.
+Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
+(5) Die mündliche Prüfung in Mathematik besteht aus höchstens zwei eingekleideten Rechenaufgaben mit Nebenfragen. Sie dient der Beurteilung der Fähigkeit des Prüfungskandidaten, den Rechenweg aufzufinden, sowie dem Nachweis der Wendigkeit im Kopfrechnen. Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
+(6) Die Aufgaben für die schriftliche und die mündliche Prüfung in Deutsch und in Mathematik (Abs. 2 bis 5) sind dem Bereich des Lehrstoffes der vierten Klasse der Volksschule zu entnehmen. Hiebei sind Aufgabenstellungen mit gehobenem Schwierigkeitsgrad zu wählen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12119911","since":"1975-06-05"} -->
@@ -217,6 +280,27 @@ Beurteilung der Leistungen bei der Aufnahmsprüfung
 § 29. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12119918","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+
+**6. ABSCHNITT**
+**Aufnahmsprüfung in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium und das Realgymnasium für Berufstätige an der Theresianischen Militärakademie**
+**Umfang der Aufnahmsprüfung**
+§ 30. Die Aufnahmsprüfung gemäß § 40 Abs. 3 bis 6 des Schulorganisationsgesetzes in das Oberstufenrealgymnasium sowie in das Aufbaugymnasium und das Aufbaurealgymnasium hat zu umfassen:
+- a) schriftliche Prüfungen,
+- b) mündliche Prüfungen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12119919","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+
+Prüfungsgebiete der Aufnahmsprüfung
+§ 31. (1) Im Rahmen der Aufnahmsprüfung ist jeweils eine schriftliche und eine mündliche Prüfung abzulegen:
+- a) in Deutsch,
+- b) in Lebender Fremdsprache,
+- c) in Mathematik.
+(2) Im Rahmen der Aufnahmsprüfung ist jeweils eine mündliche Prüfung in den nicht in Abs. 1 genannten Unterrichtsgegenständen, ausgenommen Leibesübungen und Werkerziehung, abzulegen.
+(3) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen. Die Aufgaben für die mündliche Prüfung gemäß Abs. 2 sind dem Lehrstoff der 4. Klasse der Hauptschule zu entnehmen, wobei Aufgabenstellungen mit gehobenem Schwierigkeitsgrad zu wählen sind.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12119920","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
 
@@ -236,6 +320,13 @@ Beurteilung der Leistungen bei der Aufnahmsprüfung
 § 34. (1) Dem Prüfungskandidaten sind im Rahmen der mündlichen Prüfung in jedem Prüfungsgebiet zwei voneinander unabhängige Aufgaben vorzulegen.
 (2) Ergibt sich aus der Lösung der Aufgaben keine sichere Beurteilungsgrundlage, so hat der Prüfer eine weitere Aufgabe zu stellen.
 (3) Im übrigen findet § 25 Anwendung.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12119923","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+
+**Arbeitszeit**
+§ 35. (1) Die Arbeitszeit für die schriftliche Prüfung hat in jedem Prüfungsgebiet eine Stunde zu betragen.
+(2) Für die mündliche Prüfung ist in jedem Prüfungsgebiet nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfung darf für ein Prüfungsgebiet 15 Minuten nicht übersteigen, sofern nicht eine weitere Aufgabe (§ 34 Abs. 2) gestellt wurde.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12119924","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
@@ -265,6 +356,12 @@ Beurteilung der Leistungen bei der Aufnahmsprüfung
 **Zeugnis**
 § 39. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12119928","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+
+Übergangsbestimmung
+§ 40. Aufnahmsbewerber, die noch die zweizügige Hauptschule abgeschlossen haben, haben die Aufnahmsprüfung nur insoweit abzulegen, als der gute Gesamterfolg im Sinne des § 30 Abs. 1 des Schulunterrichtsgesetzes in der Fassung BGBl. Nr. 139/1974 nicht erreicht worden ist.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12119929","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
