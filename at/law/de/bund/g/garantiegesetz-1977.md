@@ -152,9 +152,9 @@ Abschnitt II - Ost-West-Fonds
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 7 Abs. 3 der Bundesminister für Justiz betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12057110","since":"1998-07-22","amended_by":"BGBl. I Nr. 89/1998"} -->
+<!-- {"label":"§ 16","id":"NOR40034504","since":"2002-08-14","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-§ 16. § 9, Abschnitt III und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/1998 treten mit 1. Juli 1998 in Kraft.
+§ 16. § 9, Abschnitt III und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/1998 treten mit 1. Juli 1998 in Kraft. Die Änderungen im Gesetzestitel und in § 1 Abs. 1, § 1 Abs. 2, § 1b Abs. 2, § 2, § 3, § 5, § 6 Abs. 1 und Abs. 3 lit. a und lit. b, § 7, § 7a, § 10, § 11 Abs. 1 und 2, § 12, § 14 Abs. 1 und 2 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160529","since":"1981-08-01"} -->
