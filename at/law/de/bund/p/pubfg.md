@@ -119,12 +119,12 @@ Ihm gehören an:
 § 11. Die Bundesregierung hat dem Hauptausschuß des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12015836","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 12","id":"NOR12016408","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
 (2) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1996 in Kraft.
-(3) Mit der Vollziehung dieses Bundesgesetzes und mit der Vertretung des Bundes als Träger von Privatrechten ist die Bundesregierung, hinsichtlich des § 5 der Bundesminister für Justiz betraut. Die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
+(3) Der Titel, § 2 Abs. 2 letzter Satz, § 3 Abs. 2 zweiter Satz, § 7 Abs. 1 bis 4, § 9 Abs. 1 bis 7 und die Paragraphenbezeichnung des neuen § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160070","since":"1991-05-11"} -->
