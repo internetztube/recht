@@ -174,12 +174,6 @@ Auszahlung
 **Ersatz von Übergenüssen und Verjährung**
 § 21. Der Ersatz zu Unrecht empfangener Leistungen (Übergenüsse), die Verjährung des Anspruches auf Leistung und des Rechtes auf Rückforderung zu Unrecht entrichteter Leistungen bestimmen sich nach den §§ 13a und 13b des Gehaltsgesetzes 1956.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR12034247","since":"1988-01-01"} -->
-
-Pfändungsschutz
-§ 22. Bei einer Exekution auf den Ausbildungsbeitrag gilt dieser als ein dem Arbeitseinkommen gleichgestellter Bezug im Sinne des § 2 des Lohnpfändungsgesetzes 1985, BGBl. Nr. 450.
-
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12034248","since":"1988-01-01"} -->
 
@@ -228,3 +222,19 @@ Inkrafttreten und Vollziehung
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
 - 3. die Verordnung RGBl. Nr. 5/1911 zum Vollzuge des Gesetzes über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 24 im Einvernehmen mit dem Bundesminister für Arbeit und Soziales betraut.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12160270","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu § 22, BGBl. Nr. 644/1987)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: tritt mit Ablauf des 31. 12. 2003 außer Kraft, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(Anm.: die Absätze 4 bis 10 betreffen die Exekutionsordnung)
+(Anm.: die Absätze 11 und 12 betreffen die Konkursordnung, die Ausgleichsordnung und die Zivilprozeßordnung)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 Außerkrafttretensbestimmung zur Exekutionsordnung)
