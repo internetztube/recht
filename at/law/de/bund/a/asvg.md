@@ -1374,7 +1374,7 @@ für 1999: 216 617 S)
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12113462","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 76","id":"NOR12117666","since":"1999-07-23","amended_by":"BGBl. I Nr. 121/1999"} -->
 
 **3. UNTERABSCHNITT.**
 **Beiträge zur freiwilligen Versicherung.**
@@ -1394,8 +1394,8 @@ in einer niedrigeren als der nach Abs. 1 Z. 1 in Betracht kommenden Lohnstufe zu
 - a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
 - b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH des Dreißigfachen der Beitragsgrundlage nach Abs. 1 Z. 1 beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
 (4) Die Abs. 2 und 3 gelten nicht für die im § 16 Abs. 2 bezeichneten Personen, sofern ihre Beiträge von der Beitragsgrundlage nach Abs. 1 Z 2 erster Halbsatz berechnet werden.
-(5) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
+(5) Abs. 2 dritter Satz und Abs. 3 zweiter bis vierter Satz gelten nicht für Personen, deren Antrag auf Notstandshilfe wegen Anrechnung von Unterhalt nach § 36 Abs. 3 lit. a AlVG bescheidmäßig abgewiesen worden ist, wenn und solange sie der Arbeitsvermittlung zur Verfügung stehen. Darüber hinaus kann von der Anwendung der zitierten Bestimmungen abgesehen werden, wenn die antragstellende Person nach Scheidung ihrer Ehe auf Grund ihrer geringen Einkommens- und Vermögensverhältnisse eines besonderen sozialen Schutzes bedarf.
+(6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR12093533","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
