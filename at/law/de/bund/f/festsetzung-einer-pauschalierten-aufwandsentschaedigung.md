@@ -23,6 +23,7 @@ language_status: "official"
 § 2. Die Aufwandsentschädigung beträgt für jede Stunde der Dienstleistung 25 S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil der Aufwandsentschädigung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12096468","since":"1973-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40024952","since":"2001-11-10","amended_by":"BGBl. II Nr. 389/2001"} -->
 
-§ 3. Diese Verordnung tritt mit 1. Mai 1973 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. Mai 1973 in Kraft.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 389/2001 tritt mit 1. Jänner 2002 in Kraft.
