@@ -232,7 +232,7 @@ Auslieferungsersuchen
 (2) Das Gericht hat über die Vollstreckung des Europäischen Haftbefehls zu entscheiden und den Beschluss der ausstellenden Justizbehörde mit dem Hinweis zu übermitteln, dass über den Vorrang des Europäischen Haftbefehls der Bundesminister für Justiz entscheiden wird. Das Gericht hat die Akten zusammen mit dem nach den Bestimmungen des ARHG zu fassenden Beschluss über die Zulässigkeit der Auslieferung oder der Zustimmung zur vereinfachten Auslieferung dem Bundesministerium für Justiz vorzulegen. Die Verständigung des Ausstellungsstaats von der Entscheidung des Bundesministers für Justiz erfolgt durch den Untersuchungsrichter.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40051999","since":"2004-05-01"} -->
+<!-- {"label":"§ 24","id":"NOR40059164","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 Durchführung der Übergabe
 § 24. (1) Für die Durchführung der Übergabe der betroffenen Person gilt § 36 ARHG nach Maßgabe der folgenden Bestimmungen. Hinsichtlich der Notwendigkeit von Reisedokumenten gilt § 7 ARHG.
@@ -282,7 +282,7 @@ Wiederaufnahme des Übergabeverfahrens
 § 28. Kosten, die durch die Vollstreckung des Europäischen Haftbefehls im Inland entstehen, hat die Republik Österreich zu tragen. Alle sonstigen Kosten, einschließlich der Kosten der bedingten Übergabe, gehen zu Lasten des Ausstellungsstaats.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40052004","since":"2004-05-01"} -->
+<!-- {"label":"§ 29","id":"NOR40059165","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 Vierter Abschnitt
 Erwirkung der Vollstreckung eines Europäischen Haftbefehls
@@ -439,6 +439,62 @@ Zuständigkeit und Verfahren
 (4) Nach Übernahme der Vollstreckung einer Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme darf ein Strafverfahren wegen der dem Urteil zu Grunde liegenden Tat nicht mehr eingeleitet werden.
 (5) Für den Vollzug, die bedingte Entlassung und das Gnadenrecht gelten die Bestimmungen des österreichischen Rechts.
 (6) Der Vollzug ist jedenfalls zu beenden, wenn die Vollstreckbarkeit der Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nach dem Recht des Ausstellungsstaats erlischt.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40052020","since":"2005-01-01"} -->
+
+**Zweiter Abschnitt**
+**Vollstreckung von Sicherstellungsentscheidungen der Mitgliedstaaten**
+**Voraussetzungen**
+§ 45. (1) Eine Sicherstellungsentscheidung über Beweismittel kann wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und, vorbehaltlich der Bestimmung des Abs. 3, nach dem Recht des Vollstreckungsstaats mit gerichtlicher Strafe bedroht sind.
+(2) Eine Sicherstellungsentscheidung über Vermögensgegenstände, die der nachfolgenden Einziehung, Abschöpfung der Bereicherung oder dem Verfall unterliegen könnten, kann wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und des Vollstreckungsstaats gemäß Abs. 3 eine Sicherstellung ermöglichen.
+(3) Für eine Entscheidung nach Abs. 1 und 2 ist die beiderseitige Strafbarkeit nicht zu prüfen, wenn die der Sicherstellungsentscheidung zu Grunde liegende Straftat von der ausstellenden Justizbehörde einer der im Anhang I angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe bedroht ist, deren Obergrenze mindestens drei Jahre beträgt.
+(4) Die Sicherstellungsentscheidung wird nur vollstreckt, wenn sie von einer Bescheinigung in der im Anhang III bezeichneten Form begleitet ist. Ist die Bescheinigung unvollständig oder entspricht sie offensichtlich nicht der Sicherstellungsentscheidung, so kann der ausstellenden Justizbehörde eine Frist zur Vervollständigung oder Berichtigung gesetzt werden, sofern die vorhandenen Unterlagen für die Entscheidung über die Vollstreckung der Sicherstellungsentscheidung nicht ausreichend sind.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40052021","since":"2005-01-01"} -->
+
+Zuständigkeit und Verfahren
+§ 46. (1) Über die Vollstreckung der Sicherstellungsentscheidung eines anderen Mitgliedstaats entscheidet der Gerichtshof erster Instanz, in dessen Sprengel sich der Vermögensgegenstand oder das Beweismittel befindet. Gegen diesen Beschluss steht dem öffentlichen Ankläger und den Betroffenen die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen. Der Beschwerde kommt keine aufschiebende Wirkung zu. Die ausstellende Justizbehörde ist von der Einbringung einer Beschwerde sowie vom Ausgang des Beschwerdeverfahrens zu verständigen.
+(2) Das Verfahren richtet sich nach den Vorschriften der Strafprozessordnung. Einem Ersuchen um Einhaltung bestimmter, davon abweichender Formvorschriften und Verfahren ist jedoch zu entsprechen, wenn diese mit den Grundsätzen des österreichischen Strafverfahrensrechts vereinbar sind.
+(3) Das Gericht entscheidet so bald wie möglich über die Sicherstellungsentscheidung, nach Möglichkeit innerhalb von 24 Stunden nach deren Erhalt, und teilt seine Entscheidung der ausstellenden Justizbehörde mit.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40052022","since":"2005-01-01"} -->
+
+**Ablehnung der Vollstreckung**
+§ 47. (1) Die Vollstreckung einer Sicherstellungsentscheidung durch eine österreichische Justizbehörde ist unzulässig, wenn
+- 1. die Voraussetzungen nach § 45 nicht vorliegen,
+- 2. nach österreichischem Recht Privilegien oder Immunitäten bestehen, die die Vollstreckung der Sicherstellungsentscheidung unmöglich machen, oder
+- 3. sich aus der Bescheinigung (§ 45 Abs. 4) ergibt, dass durch Vollstreckung einer Verfalls- oder Einziehungsentscheidung der in § 7 Abs. 1 angeführte Grundsatz verletzt wäre.
+(2) In Abgaben-, Steuer-, Zoll- und Devisenstrafsachen kann die Vollstreckung der Sicherstellungsentscheidung nicht mit der Begründung abgelehnt werden, dass nach österreichischem Recht nicht dieselbe Art von Abgaben oder Steuern oder keine Abgaben-, Steuern-, Zoll- oder Devisenbestimmungen derselben Art wie nach dem Recht des Ausstellungsstaats vorgesehen sind.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40052023","since":"2005-01-01"} -->
+
+Aufschub der Vollstreckung
+§ 48. (1) Die Vollstreckung einer Sicherstellungsentscheidung ist aufzuschieben, wenn der Vermögensgegenstand oder das Beweismittel bereits im Zuge eines im Inland anhängigen Verfahrens beschlagnahmt oder mittels einstweiliger Verfügung sichergestellt worden ist.
+(2) Wird die Beschlagnahme oder Sicherstellung im inländischen Verfahren aufgehoben, so ist unverzüglich über die Vollstreckung der Sicherstellungsentscheidung zu entscheiden.
+(3) Die Vollstreckung einer Sicherstellungsentscheidung kann aufgeschoben werden, solange der Zweck laufender Ermittlungen durch sie gefährdet wäre.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40052024","since":"2005-01-01"} -->
+
+**Dauer der Beschlagnahme oder Sicherstellung**
+§ 49. Ist der Sicherstellungsentscheidung kein Ersuchen um Übergabe des Beweismittels oder um Vollstreckung einer Verfalls- oder Einziehungsentscheidung unter Anschluss der zu vollstreckenden Entscheidung angeschlossen, so ist die Beschlagnahme oder Sicherstellung bis zur Entscheidung über ein das Beweismittel oder den Vermögensgegenstand betreffendes Rechtshilfeersuchen des Ausstellungsstaats aufrecht zu erhalten, soweit die Voraussetzungen für die Beschlagnahme oder Sicherstellung nach diesem Abschnitt fortbestehen. Im Übrigen ist nach § 58 dritter Satz ARHG vorzugehen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40052025","since":"2005-01-01"} -->
+
+Verständigungspflicht
+§ 50. Erweist sich die Vollstreckung einer Sicherstellungsentscheidung als unzulässig, tatsächlich unmöglich oder ist die Vollstreckung aufzuschieben, so hat der Untersuchungsrichter die ausstellende Justizbehörde davon unverzüglich zu verständigen. Gleiches gilt für die Erhebung eines Rechtsmittels gegen die Vollstreckung und für die vollzogene Vollstreckung der Sicherstellungsentscheidung.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40052026","since":"2005-01-01"} -->
+
+**Geschäftsweg und Übersetzung**
+§ 51. (1) Für den Geschäftsverkehr zur Vollstreckung einer Sicherstellungsentscheidung findet § 14 sinngemäß Anwendung.
+(2) Die Bescheinigung nach Anhang III zu Sicherstellungsentscheidungen inländischer Gerichte ist in die Amtssprache des Mitgliedstaats zu übersetzen, in dem die Sicherstellungsentscheidung vollstreckt werden soll, soweit dieser nicht die Erklärung abgegeben hat, eine Übersetzung in die deutsche oder eine andere Sprache zu akzeptieren.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40052027","since":"2004-05-01"} -->
