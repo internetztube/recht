@@ -27,21 +27,22 @@ language_status: "official"
 § 2. Die Träger der Rehabilitation haben die von ihnen nach den Bundesgesetzen zu erbringenden Maßnahmen nach den Bestimmungen dieses Abschnittes aufeinander abzustimmen. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12104683","since":"1990-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR12108174","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **Geltungsbereich**
 § 3. (1) Rehabilitationsträger im Sinne des § 2 sind jene Körperschaften, Anstalten und Behörden, die gesetzlich berufen sind, Leistungen der Rehabilitation in folgenden Bereichen zu erbringen:
 - 1. gesetzliche Unfallversicherung,
 - 2. gesetzliche Pensionsversicherung,
-- 3. Arbeitsmarktförderung,
-- 4. Kriegsopferversorgung,
-- 5. Heeresversorgung,
-- 6. Entschädigung von Verbrechensopfern,
-- 7. Opferfürsorge,
-- 8. Behinderteneinstellung,
-- 9. besondere Hilfe für behinderte Menschen (Nationalfonds),
-- 10. Entschädigung von Impfschäden,
-- 11. Tuberkulosehilfe.
+- 3. gesetzliche Krankenversicherung,
+- 4. Arbeitsmarktförderung,
+- 5. Kriegsopferversorgung,
+- 6. Heeresversorgung,
+- 7. Entschädigung von Verbrechensopfern,
+- 8. Opferfürsorge,
+- 9. Behinderteneinstellung,
+- 10. besondere Hilfe für behinderte Menschen (Nationalfonds),
+- 11. Entschädigung von Impfschäden,
+- 12. Tuberkulosehilfe.
 (2) Zweck der Leistungen und Maßnahmen zur Rehabilitation sowie die zu fördernden Personenkreise sind durch jene Bundesgesetze bestimmt, die für die genannten Bereiche gelten.
 
 ## § 4
@@ -88,12 +89,12 @@ language_status: "official"
 (4) Der Bundesbehindertenbeirat schlägt dem Bundesminister für Arbeit und Soziales aus seiner Mitte die Mitglieder des Kuratoriums des Nationalfonds vor (§ 31).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12104691","since":"1990-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12108175","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
 - 2. je ein Vertreter der im Nationalrat vertretenen Parteien,
-- 3. je ein Vertreter des Bundesministeriums für Arbeit und Soziales, des Bundesministeriums für Finanzen, des Bundesministeriums für Umwelt, Jugend und Familie und des Bundeskanzleramtes – Gesundheit und öffentlicher Dienst,
+- 3. je ein Vertreter des Bundesministeriums für Arbeit und Soziales, des Bundesministeriums für Finanzen, des Bundesministeriums für Umwelt, Jugend und Familie und des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz,
 - 4. zwei Vertreter der Bundesländer,
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
@@ -124,20 +125,20 @@ language_status: "official"
 (2) Die Mitgliedschaft im Beirat ist ein unbesoldetes Ehrenamt. Den Mitgliedern (Ersatzmitgliedern) und den gemäß § 9 Abs. 3 beigezogenen Fachleuten gebührt für die Teilnahme an den Sitzungen des Beirates, seiner Ausschüsse und des Kuratoriums der Ersatz der Reise- und Aufenthaltskosten unter Anwendung der für Schöffen und Geschworne geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12104697","since":"1990-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR12108176","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
-§ 12. (1) Die Sitzungen des Beirates werden vom Vorsitzenden nach Bedarf einberufen. Der Beirat ist auch dann einzuberufen, wenn mindestens die Hälfte der Mitglieder dies unter schriftlicher Bekanntgabe des Verhandlungsgegenstandes beantragt.
+§ 12. (1) Die Sitzungen des Beirates werden vom Vorsitzenden nach Bedarf einberufen, mindestens aber einmal im Jahr. Der Beirat ist auch dann einzuberufen, wenn mindestens ein Drittel seiner Mitglieder dies unter schriftlicher Bekanntgabe des Verhandlungsgegenstandes beantragt.
 (2) Die Einladungen an die Mitglieder sollen mit der Tagesordnung nach Möglichkeit 14 Tage vor der Sitzung zugestellt werden.
 (3) Wenn alle Mitglieder ordnungsgemäß geladen sind, ist der Beirat bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlußfähig. Er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
-(4) Der Beirat hat aus seiner Mitte einen Schriftführer zu wählen. Über jede Sitzung ist durch Bedienstete des Bundesministeriums für Arbeit und Soziales ein Protokoll zu führen, das vom Schriftführer und vom Vorsitzenden zu unterfertigen ist. Den Mitgliedern ist eine Protokollausfertigung zu übermitteln.
+(4) Der Beirat hat aus seiner Mitte einen Schriftführer zu wählen. Über jede Sitzung ist durch Bedienstete des Bundesministeriums für Arbeit und Soziales ein Protokoll zu führen, das vom Schriftführer und vom Vorsitzenden zu unterfertigen ist. Den Mitgliedern und Ersatzmitgliedern ist eine Protokollausfertigung zu übermitteln.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12104698","since":"1990-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12108177","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
-§ 13. Der Bundesminister für Arbeit und Soziales hat ein Mitglied von seiner Funktion jedenfalls zu entheben,
+§ 13. Der Bundesminister für Arbeit und Soziales hat ein Mitglied (Ersatzmitglied) von seiner Funktion jedenfalls zu entheben,
 - 1. wenn es dies beantragt;
-- 2. wenn jene Stelle, auf deren Vorschlag das Mitglied bestellt wurde, die Enthebung beantragt;
-- 3. wenn das Mitglied sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
+- 2. wenn jene Stelle, auf deren Vorschlag das Mitglied (Ersatzmitglied) bestellt wurde, die Enthebung beantragt;
+- 3. wenn das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12104699","since":"1990-07-01"} -->
@@ -185,22 +186,22 @@ language_status: "official"
 (3) Beim Aufbau der Dokumentation sowie bei der Auskunftserteilung und Beratung sind erforderlichenfalls Ärzte, Ergotherapeuten, Psychologen, sonstige Sachverständige und das Forschungsinstitut für Orthopädietechnik beizuziehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12104704","since":"1990-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR12108178","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **Organisation des Sozial-Service**
 § 19. Die Landesinvalidenämter haben die zur Durchführung der Hilfe erforderlichen Maßnahmen zu treffen. Insbesondere obliegt ihnen
-- 1. der Aufbau und die Führung einer Dokumentation über alle für die Auskunft, Beratung und Betreuung erforderlichen Unterlagen und Informationen unter Heranziehung der gemäß § 20 Z 3 eingerichteten Dokumentation;
+- 1. der Aufbau und die Führung einer Dokumentation über alle für die Auskunft, Beratung und Betreuung erforderlichen Unterlagen und Informationen;
 - 2. die Beobachtung der Probleme von behinderten und hilfesuchenden Menschen;
 - 3. die Herausgabe von Informationsmaterial für die Auskunft, Beratung und Betreuung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12104705","since":"1990-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR12108179","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 § 20. Zusätzlich zu den im § 19 genannten Aufgaben obliegt dem Landesinvalidenamt für Wien, Niederösterreich und Burgenland
 - 1. die Führung der Zentralen Hilfsmittelberatungsstelle (§ 18) und die Weitergabe der Informationen an die anderen Landesinvalidenämter;
-- 2. die Teilnahme an den Arbeiten des Österreichischen Normungsinstituts;
-- 3. der Aufbau und die Führung einer bundesweiten Dokumentation über alle für die Auskunft, Beratung und Betreuung erforderlichen Unterlagen und die ständige Information der anderen Landesinvalidenämter;
-- 4. die Erstellung und Veröffentlichung eines regelmäßigen Berichtes über die Probleme von behinderten und hilfesuchenden Menschen.
+- 2. die Teilnahme an den Arbeiten des Österreichischen Normungsinstituts.
+- 3. (Anm.: aufgehoben durch BGBl. Nr. 26/1994)
+- 4. (Anm.: aufgehoben durch BGBl. Nr. 26/1994)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12104706","since":"1990-07-01"} -->
@@ -209,7 +210,7 @@ language_status: "official"
 § 21. Der Bundesminister für Arbeit und Soziales kann den Landesinvalidenämtern zur Erreichung des im § 1 umschriebenen Zieles weitere Aufgaben aus den Sachgebieten übertragen, die dem Bundesministerium für Arbeit und Soziales in der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung zugewiesen sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12104707","since":"1990-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR12108180","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **ABSCHNITT IV**
 **BESONDERE HILFE FÜR BEHINDERTE MENSCHEN**
@@ -217,7 +218,8 @@ language_status: "official"
 § 22. (1) Zur zusätzlichen Förderung behinderter Menschen wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Nationalfonds zur besonderen Hilfe für behinderte Menschen“. Leistungen aus dem Fonds sollen für besondere Maßnahmen der medizinischen, beruflichen und sozialen Rehabilitation gewährt werden, sofern keine anderen Förderungsmöglichkeiten bestehen und dadurch soziale Härten beseitigt werden.
 (2) Empfänger von Leistungen aus dem Fonds können nur sein:
 - 1. behinderte Menschen, die österreichische Staatsbürger sind oder ihren ständigen Aufenthalt im Bundesgebiet haben;
-- 2. Vereine mit Sitz im Bundesgebiet.
+- 2. Personen, die nach dem Ableben eines behinderten Menschen Kosten zu tragen haben, für die eine Förderung gemäß Z 1 beantragt war und auch in Betracht gekommen wäre, sofern dadurch eine soziale Härte beseitigt werden kann;
+- 3. Vereine mit Sitz im Bundesgebiet.
 (3) Der Fonds dient ausschließlich gemeinnützigen Zwecken und besitzt eigene Rechtspersönlichkeit. Er hat seinen Sitz und Gerichtsstand in Wien.
 
 ## § 23
@@ -275,10 +277,10 @@ language_status: "official"
 § 30. Alle Organe des Bundes und der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung haben dem Fonds diejenigen Auskünfte zu erteilen, deren dieser zur Beurteilung der Frage bedarf, ob die Voraussetzungen für eine Zuwendung gemäß §§ 22 bis 24 gegeben sind. Die Auskunftspflicht erstreckt sich jedoch nicht auf die Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind. Die Weitergabe solcher Daten ist nur in Durchführung des § 5 Abs. 3 zulässig.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12104716","since":"1990-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR12108181","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **Kuratorium**
-§ 31. (1) Organ des Fonds ist das Kuratorium. Seine Mitglieder werden vom Bundesminister für Arbeit und Soziales unter Bedachtnahme auf die Vorschläge des Bundesbehindertenbeirates bestellt. Dem Kuratorium gehören jedenfalls an:
+§ 31. (1) Organ des Fonds ist das Kuratorium. Seine Mitglieder und Ersatzmitglieder werden vom Bundesminister für Arbeit und Soziales unter Bedachtnahme auf die Vorschläge des Bundesbehindertenbeirates bestellt. Dem Kuratorium gehören jedenfalls an:
 - 1. der Bundesminister für Arbeit und Soziales oder ein von ihm aus dem Stande des Bundesministeriums für Arbeit und Soziales entsandter Beamter als Vorsitzender;
 - 2. je ein Vertreter der im Nationalrat vertretenen Parteien;
 - 3. je ein Vertreter des Bundesministeriums für Arbeit und Soziales und des Bundesministeriums für Finanzen;
@@ -332,61 +334,61 @@ language_status: "official"
 § 35. Der aus der Vollziehung der Bestimmungen über den „Nationalfonds zur besonderen Hilfe für behinderte Menschen“ erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12105885","since":"1991-12-31","amended_by":"BGBl. Nr. 695/1991"} -->
+<!-- {"label":"§ 36","id":"NOR12108182","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **ABSCHNITT V**
 **FÖRDERUNGEN BEI ANKAUF VON KRAFTFAHRZEUGEN**
 § 36. (1) Zuwendungen aus dem Nationalfonds (§ 22 Abs. 1) können außerdem auch bei der Lieferung von Kraftfahrzeugen für behinderte Menschen zur Abgeltung der Belastung gewährt werden, die sich nach dem Normverbrauchsabgabegesetz 1991 ergibt.
-(2) Zuwendungen für die Abgeltung der Mehrbelastung können nach Maßgabe der für diesen Zweck im jeweiligen Bundesfinanzgesetz verfügbaren Ausgabenbeträge unter folgenden Voraussetzungen an behinderte Menschen gewährt werden:
+(2) Zuwendungen für die Abgeltung der Belastung können nach Maßgabe der für diesen Zweck im jeweiligen Bundesfinanzgesetz verfügbaren Ausgabenbeträge unter folgenden Voraussetzungen an behinderte Menschen gewährt werden:
 - 1. Zulassung des Kraftfahrzeuges für den behinderten Menschen;
-- 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der auf Grund der Schwere der Behinderung keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, daß das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird und der Lenker des Kraftfahrzeuges mit ihm im gemeinsamen Haushalt lebt;
+- 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, daß das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird und der Lenker des Kraftfahrzeuges mit ihm im gemeinsamen Haushalt lebt;
 - 3. Nachweis der dauernden starken Gehbehinderung durch einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159, oder Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des zuständigen Landesinvalidenamtes;
 - 4. Nachweis über den durch den behinderten Menschen erfolgten Erwerb des Kraftfahrzeuges.
-(3) Der Berechnung der Mehrbelastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 200 000 S zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zugrunde zu legen.
+(3) Der Berechnung der Belastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 250 000 S zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zugrunde zu legen.
 (4) Die Gewährung einer neuerlichen Zuwendung ist, sofern nicht besonders berücksichtigungswürdige Umstände vorliegen, erst nach Ablauf von fünf Jahren zulässig. Für die Berechnung dieser Frist sind die Daten der Zulassung der Kraftfahrzeuge maßgebend.
 (5) Sofern sich aus der Anwendung des Abs. 2 besondere Härten ergeben, kann das Kuratorium (§ 31) – vorbehaltlich der Zustimmung durch den Bundesminister für Finanzen – eine gleichartige Leistung als Ausgleich gewähren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12104722","since":"1990-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR12108183","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
-§ 37. Der Aufwand, der dem Fonds für die Abgeltung der Mehrbelastung nach § 36 Abs. 1 und 2 erwächst, ist vom Bund zu ersetzen, wobei bedarfsgerechte Vorschüsse zu leisten sind.
+§ 37. Der Aufwand, der dem Fonds für die Abgeltung der Belastung nach § 36 Abs. 1 und 2 erwächst, ist vom Bund zu ersetzen, wobei bedarfsgerechte Vorschüsse zu leisten sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12104723","since":"1990-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR12108184","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 § 38. (1) Ansuchen auf Zuwendungen sind bei dem Landesinvalidenamt einzubringen, in dessen Sprengel der Förderungswerber seinen ständigen Aufenthalt hat. Für Förderungswerber, die ihren ständigen Aufenthalt im Ausland haben, ist das Landesinvalidenamt für Wien, Niederösterreich und Burgenland zuständig.
-(2) Die Entscheidung über die Gewährung von Zuwendungen zur Abgeltung der Mehrbelastung obliegt den Landesinvalidenämtern.
+(2) Die Entscheidung über die Gewährung von Zuwendungen zur Abgeltung der Belastung obliegt den Landesinvalidenämtern.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12104724","since":"1990-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR12108185","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
-§ 39. Die § 22 Abs. 2 Z 1, §§ 25, 26 und 30 sind bei Entscheidungen über die Gewährung von Zuwendungen zur Abgeltung der Mehrbelastung anzuwenden.
+§ 39. Die § 22 Abs. 2 Z 1, §§ 25, 26 und 30 sind bei Entscheidungen über die Gewährung von Zuwendungen zur Abgeltung der Belastung anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12104725","since":"1990-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR12108186","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **ABSCHNITT VI**
 **BEHINDERTENPASS**
-§ 40. (1) Behinderten Menschen,
-- 1. deren Grad der Behinderung oder Minderung der Erwerbsfähigkeit nach bundesgesetzlichen Vorschriften durch Bescheid oder Urteil mit mindestens 50% festgestellt ist oder
-- 2. die nach bundesgesetzlichen Vorschriften wegen Invalidität, Berufsunfähigkeit, Dienstunfähigkeit oder dauernder Erwerbsunfähigkeit Geldleistungen beziehen oder
-- 3. die nach bundesgesetzlichen Vorschriften einen Hilflosenzuschuß, eine Hilflosenzulage, eine Pflegezulage, eine Blindenzulage oder eine gleichartige Leistung erhalten oder
-- 4. für die erhöhte Familienbeihilfe bezogen wird oder die selbst erhöhte Familienbeihilfe beziehen,
-ist auf Antrag vom zuständigen Landesinvalidenamt (§ 45) ein Behindertenpaß auszustellen, sofern sie in Österreich ihren Wohnsitz oder ständigen Aufenthaltsort haben.
+§ 40. (1) Behinderten Menschen mit Wohnsitz oder gewöhnlichem Aufenthalt im Inland und einem Grad der Behinderung oder einer Minderung der Erwerbsfähigkeit von mindestens 50% ist auf Antrag vom zuständigen Landesinvalidenamt (§ 45) ein Behindertenpaß auszustellen, wenn
+- 1. ihr Grad der Behinderung (ihre Minderung der Erwerbsfähigkeit) nach bundesgesetzlichen Vorschriften durch Bescheid oder Urteil festgestellt ist oder
+- 2. sie nach bundesgesetzlichen Vorschriften wegen Invalidität, Berufsunfähigkeit, Dienstunfähigkeit oder dauernder Erwerbsunfähigkeit Geldleistungen beziehen oder
+- 3. sie nach bundesgesetzlichen Vorschriften ein Pflegegeld, eine Pflegezulage, eine Blindenzulage oder eine gleichartige Leistung erhalten oder
+- 4. für sie erhöhte Familienbeihilfe bezogen wird oder sie selbst erhöhte Familienbeihilfe beziehen oder
+- 5. sie dem Personenkreis der begünstigten Behinderten im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, angehören.
 (2) Behinderten Menschen, die nicht dem im Abs. 1 angeführten Personenkreis angehören, ist ein Behindertenpaß auszustellen, wenn und insoweit das Landesinvalidenamt auf Grund von Vereinbarungen des Bundes mit dem jeweiligen Land oder auf Grund anderer Rechtsvorschriften hiezu ermächtigt ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12104726","since":"1990-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR12108187","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
-§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das örtlich zuständige Landesinvalidenamt hat den Grad der Behinderung oder die Minderung der Erwerbsfähigkeit nach den Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, einzuschätzen, wenn
+§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das örtlich zuständige Landesinvalidenamt hat den Grad der Behinderung nach den Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, einzuschätzen, wenn
 - 1. nach bundesgesetzlichen Vorschriften Leistungen wegen einer Behinderung erbracht werden und die hiefür maßgebenden Bestimmungen keine Einschätzung vorsehen oder
-- 2. zwei oder mehr Einschätzungen mit jeweils weniger als 50 % nach bundesgesetzlichen Vorschriften vorliegen und keine Gesamteinschätzung vorgenommen wurde.
-(2) Anträge auf Ausstellung eines Behindertenpasses sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Entscheidung noch kein Jahr vergangen ist.
+- 2. zwei oder mehr Einschätzungen nach bundesgesetzlichen Vorschriften vorliegen und keine Gesamteinschätzung vorgenommen wurde.
+(2) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Entscheidung noch kein Jahr vergangen ist. Dies gilt nicht, wenn eine offenkundige Änderung des Leidenszustandes glaubhaft geltend gemacht wird.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12104727","since":"1990-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR12108188","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
-§ 42. (1) Der Behindertenpaß hat den Vor- und Zunamen, das Geburtsdatum, den Wohnort und einen festgestellten Grad der Behinderung oder die Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom zuständigen Landesinvalidenamt vorzunehmen.
+§ 42. (1) Der Behindertenpaß hat den Vor- und Familiennamen, das Geburtsdatum, eine allfällige Versicherungsnummer, den Wohnort und einen festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom zuständigen Landesinvalidenamt vorzunehmen.
 (2) Der Behindertenpaß ist unbefristet auszustellen, wenn keine Änderung in den Voraussetzungen zu erwarten ist.
 
 ## § 43
@@ -402,10 +404,10 @@ ist auf Antrag vom zuständigen Landesinvalidenamt (§ 45) ein Behindertenpaß a
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12104730","since":"1990-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR12108189","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
-§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses sind unter Anschluß der erforderlichen Nachweise bei dem Landesinvalidenamt einzubringen, in dessen Sprengel der behinderte Mensch seinen ständigen Aufenthalt hat.
-(2) Ein Bescheid ist nur dann zu erteilen, wenn dem Antrag auf Ausstellung eines Behindertenpasses nicht stattgegeben oder der Paß eingezogen wird.
+§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Landesinvalidenamt einzubringen, in dessen Sprengel der behinderte Mensch seinen gewöhnlichen Aufenthalt hat.
+(2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
 (3) Über Berufungen gegen Bescheide des Landesinvalidenamtes gemäß Abs. 2 entscheidet der Landeshauptmann. Gegen seine Entscheidung ist eine weitere Berufung unzulässig.
 
 ## § 46
@@ -419,18 +421,16 @@ ist auf Antrag vom zuständigen Landesinvalidenamt (§ 45) ein Behindertenpaß a
 § 47. Der Bundesminister für Arbeit und Soziales ist ermächtigt, mit Verordnung die näheren Bestimmungen über den nach § 40 auszustellenden Behindertenpaß und damit verbundene Berechtigungen festzusetzen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12104733","since":"1990-07-01"} -->
+<!-- {"label":"§ 48","id":"NOR12108190","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **ABSCHNITT VII**
 **FAHRPREISERMÄSSIGUNGEN**
-§ 48. Folgenden Gruppen behinderter Menschen kann nach Maßgabe der für diesen Zweck im jeweiligen Bundesfinanzgesetz verfügbaren Ausgabenbeträge mit Verordnung der Bundesregierung gemäß § 2 Abs. 4 des Bundesbahngesetzes, BGBl. Nr. 137/1969, auf den Eisenbahnlinien der Österreichischen Bundesbahnen eine Fahrpreisermäßigung eingeräumt werden:
-- 1. Personen, für die eine erhöhte Familienbeihilfe gemäß § 8 Abs. 4 und 7 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, bezogen wird;
-- 2. Beziehern von Hilflosenzuschüssen und Pflegegeldern sowie von anderen vergleichbaren Leistungen auf Grund bundes- oder landesgesetzlicher Vorschriften;
-- 3. Beziehern von Versehrtenrenten nach einer Minderung der Erwerbsfähigkeit von mindestens 70 %;
-- 4. Versorgungsberechtigten nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, ab einer Minderung der Erwerbsfähigkeit von 70 %;
-- 5. begünstigten Behinderten im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ab einem Grad der Behinderung von 70 %;
-- 6. Kriegsbeschädigten ab einer Minderung der Erwerbsfähigkeit von 70 %;
-- 7. blinden Personen.
+§ 48. Für folgende Gruppen behinderter Menschen kann im Rahmen der jeweils im Bundesfinanzgesetz für diesen Zweck verfügbaren Mittel mit Verkehrsunternehmen des öffentlichen Verkehrs eine Fahrpreisermäßigung vereinbart werden:
+- 1. Personen, für die erhöhte Familienbeihilfe bezogen wird oder die selbst erhöhte Familienbeihilfe beziehen, sofern bei ihnen ein Grad der Behinderung von mindestens 70% oder die voraussichtlich dauernde Selbsterhaltungsunfähigkeit festgestellt wurde;
+- 2. Bezieher von Pflegegeld sowie von anderen vergleichbaren Leistungen auf Grund bundes- oder landesgesetzlicher Vorschriften;
+- 3. Bezieher von Versehrtenrenten nach einer Minderung der Erwerbsfähigkeit von mindestens 70%;
+- 4. Bezieher wiederkehrender Geldleistungen nach dem Kriegsopferversorgungsgesetz, BGBl. Nr. 152/1957, dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Impfschadengesetz, BGBl. Nr. 371/1973, und dem Verbrechensopfergesetz, BGBl. Nr. 288/1972, sowie Personen, denen solche Geldleistungen umgewandelt wurden, jeweils ab einer Minderung der Erwerbsfähigkeit von 70%;
+- 5. begünstigte Behinderte im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ab einem Grad der Behinderung von 70%.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12104734","since":"1990-07-01"} -->
@@ -438,14 +438,17 @@ ist auf Antrag vom zuständigen Landesinvalidenamt (§ 45) ein Behindertenpaß a
 § 49. Liegt ein Nachweis über die Zugehörigkeit zu dem im § 48 angeführten Personenkreis nicht vor oder bestehen Zweifel über die Zugehörigkeit, so hat das örtlich zuständige Landesinvalidenamt auf Ansuchen des behinderten Menschen bei Vorliegen der Voraussetzungen eine Bescheinigung über die Zugehörigkeit zum angeführten Personenkreis auszustellen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12104735","since":"1990-07-01"} -->
-
-§ 50. Die Einnahmenausfälle, die den Österreichischen Bundesbahnen durch die Einräumung von Fahrpreisermäßigungen nach § 48 entstehen, sind ihnen nach Maßgabe des § 18 des Bundesbahngesetzes abzugelten.
-
-## § 51
-<!-- {"label":"§ 51","id":"NOR12104736","since":"1990-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR12108212","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
 
 **ABSCHNITT VIII**
+**KOSTENERSATZ FÜR BEHINDERTENORGANISATIONEN**
+§ 50. (1) Der Bundesminister für Arbeit und Soziales hat der Vereinigung, auf die die Voraussetzungen des § 10 Abs. 1 Z 6 zutreffen, den ihr durch die Besorgung der ihr vom Gesetzgeber zugewiesenen Aufgaben, durch ihre koordinierende Tätigkeit auf dem Gebiet der Behindertenhilfe und ihre sonstige im öffentlichen Interesse gelegene Mitwirkung auf diesem Gebiet entstehenden Aufwand im Rahmen der jeweils im Bundesfinanzgesetz für diese Zwecke verfügbaren Mittel durch Gewährung von Förderungen zu ersetzen. Förderungen können auch vorschußweise gewährt werden. Bestehen nebeneinander mehrere Vereinigungen, auf die die Voraussetzungen des § 10 Abs. 1 Z 6 zutreffen, so entscheidet der Bundesminister für Arbeit und Soziales über die Aufteilung der Mittel unter Bedachtnahme auf ihre im öffentlichen Interesse erbrachten Leistungen.
+(2) Vor Gewährung von Förderungen gemäß Abs. 1 hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Förderungen alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Der Förderungswerber hat sich weiters zu verpflichten, bei nicht widmungsgemäßer Verwendung der Förderung oder Nichteinhaltung der angeführten Verpflichtungen die Förderungen dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über dem jeweils für Eskontierungen der Oesterreichischen Nationalbank geltenden Zinsfuß (Anm.: Basiszinssatz) pro Jahr zu verzinsen ist.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12108191","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+
+**ABSCHNITT IX**
 **ORGANISATORISCHE UND ERGÄNZENDE BESTIMMUNGEN**
 **Gebührenfreiheit**
 § 51. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrssteuern, Verwaltungsabgaben sowie Gerichts- und Justizverwaltungsgebühren befreit.
@@ -462,6 +465,24 @@ ist auf Antrag vom zuständigen Landesinvalidenamt (§ 45) ein Behindertenpaß a
 
 **Verwendung von Daten**
 § 53. Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen von den Landesinvalidenämtern zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12108193","since":"1994-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 55. Personen, denen zum 31. Dezember 1993 eine Fahrpreisermäßigung auf Grund von § 48 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 283/1990 eingeräumt war, zählen bis zum 31. Dezember 1994 zum berechtigten Personenkreis des § 48, sofern nicht eine Untersuchung vor diesem Zeitpunkt ergibt, daß die Voraussetzungen des § 48 Z 1 nicht vorliegen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12108194","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+
+**Vollziehung**
+§ 56. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 2 bis 7 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler;
+- 2. hinsichtlich des § 10 Abs. 1 Z 2 die Bundesminister für Arbeit und Soziales, für Finanzen, für Umwelt, Jugend und Familie sowie für Gesundheit, Sport und Konsumentenschutz;
+- 3. hinsichtlich der §§ 29 und 51 die Bundesminister für Finanzen und für Justiz;
+- 4. hinsichtlich der §§ 35, 36 Abs. 1 und 5, 37 und 52 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen;
+- 5. hinsichtlich der §§ 48 und 49 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
+- 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Arbeit und Soziales.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12104741","since":"1990-07-01"} -->
