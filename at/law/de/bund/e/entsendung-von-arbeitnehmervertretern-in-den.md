@@ -122,12 +122,29 @@ die Arbeitnehmervertreter in den Aufsichtsrat. Das gleiche gilt auch für die Ab
 **Auskunftspflicht der Gesellschaft**
 § 14. Der Vorstand der Gesellschaft sowie der Vorsitzende des Aufsichtsrates sind verpflichtet, dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) alle zur Durchführung der Entsendung oder Abberufung der Arbeitnehmervertreter erforderlichen Auskünfte zu geben. Der Vorstand hat insbesondere jede auf Beschluß der Hauptversammlung beruhende Änderung der Zahl der von der Hauptversammlung zu bestellenden Aufsichtsratsmitglieder unverzüglich dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) schriftlich mitzuteilen.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12097257","since":"1990-12-01","amended_by":"BGBl. Nr. 690/1990"} -->
+
+**2. ABSCHNITT**
+§ 15. Die §§ 1 bis 14 sind sinngemäß anzuwenden auf
+- 1. Gesellschaften mit beschränkter Haftung,
+- 2. Versicherungsvereine auf Gegenseitigkeit,
+- 3. die Österreichische Postsparkasse,
+- 4. Genossenschaften, die dauernd mindestens 40 Arbeitnehmer beschäftigen, sowie
+- 5. Sparkassen im Sinne des Sparkassengesetzes, BGBl. Nr. 64/1979, in der jeweils geltenden Fassung.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12097259","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
 
 § 17. (1) Ergibt sich aus der Mitteilung der Unternehmensleitung (§ 16), daß das herrschende Unternehmen höchstens halb so viele Arbeitnehmer beschäftigt als alle beherrschten Unternehmen zusammen, so hat der Vorsitzende des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) des herrschenden Unternehmens unverzüglich eine Sitzung einzuberufen, in der die Zahlen der vom Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) einerseits und von der Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte andererseits in den Aufsichtsrat des herrschenden Unternehmens zu entsendenden Arbeitnehmervertreter zu berechnen sind.
 (2) Diese Berechnung hat mittels einer Wahlzahl zu erfolgen. Diese Wahlzahl ist wie folgt zu berechnen: Die Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer und die Zahl aller in den beherrschten Unternehmen zusammen beschäftigten Arbeitnehmer sind, nach ihrer Größe geordnet, nebeneinander zu schreiben. Unter jede dieser beiden Zahlen ist ihre Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel, Sechstel usw. zu schreiben, wobei diese Zahlen in Dezimalzahlen zu errechnen sind. Sind zwei Arbeitnehmervertreter in den Aufsichtsrat zu entsenden, so gilt als Wahlzahl die zweitgrößte, sind drei Arbeitnehmervertreter in den Aufsichtsrat zu entsenden, so gilt als Wahlzahl die drittgrößte usw. der angeschriebenen Zahlen. Dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) des herrschenden Unternehmens beziehungsweise der Gesamtheit aller in den beherrschten Unternehmen bestellten Betriebsräte steht das Recht zur Entsendung so vieler Arbeitnehmervertreter zu, als die Wahlzahl in der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer beziehungsweise in der Zahl aller in den beherrschten Unternehmen beschäftigten Arbeitnehmer enthalten ist. Haben nach dieser Berechnung der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) des herrschenden Unternehmens und die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte den gleichen Anspruch auf Entsendung eines Arbeitnehmervertreters, so entscheidet das Los.
 (3) Ergibt sich aus der Mitteilung der Unternehmensleitung (§ 16), daß die Voraussetzungen des § 17 Abs. 1 nicht gegeben sind, so hat der Vorsitzende des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) des herrschenden Unternehmens unverzüglich die Vorsitzenden aller in den beherrschten Unternehmen bestellten Betriebsräte schriftlich davon in Kenntnis zu setzen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12097260","since":"1990-12-01","amended_by":"BGBl. Nr. 690/1990"} -->
+
+§ 18. (1) Der Vorsitzende des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) des herrschenden Unternehmens hat das Ergebnis der Berechnung gemäß § 17 Abs. 2 sowie die Unterlagen hiezu unverzüglich den Vorsitzenden aller in den beherrschten Unternehmen bestellten Betriebsräte schriftlich bekanntzugeben, die die Mitglieder des Betriebsrates davon in Kenntnis zu setzen haben.
+(2) Kommt der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) des herrschenden Unternehmens oder dessen Vorsitzender seinen Aufgaben gemäß §§ 16, 17 und 18 Abs. 1 nicht nach, so ist der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß), der nach der Zahl der Arbeitnehmer bei der jeweils letzten (Zentral)Betriebsratswahl die meisten Arbeitnehmer vertritt, oder dessen Vorsitzender zur Wahrnehmung dieser Aufgaben berufen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12097262","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
@@ -137,6 +154,11 @@ die Arbeitnehmervertreter in den Aufsichtsrat. Das gleiche gilt auch für die Ab
 (2) Die Entsendung der Mitglieder des Wahlvorstandes ist dem Vorsitzenden des größten Betriebsrates des nach der Zahl der Arbeitnehmer größten Betriebes anzuzeigen; dieser Betriebsratsvorsitzende hat auch den Wahlvorstand zur konstituierenden Sitzung einzuladen, in der der Vorsitzende des Wahlvorstandes zu wählen ist.
 (3) Das Ergebnis der Wahl hat der Wahlvorstand den Vorsitzenden aller Betriebsräte, dem Vorstand (Geschäftsführer) und dem Vorsitzenden des Aufsichtsrates des herrschenden Unternehmens, den zuständigen freiwilligen Berufsvereinigungen und der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer schriftlich mitzuteilen.
 (4) Die Wahlakten sind vom Betriebsrat, dem der Vorsitzende des Wahlvorstandes angehört, bis zur Beendigung der Tätigkeitsdauer der Arbeitnehmervertreter zu verwahren.
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR12097263","since":"1990-12-01","amended_by":"BGBl. Nr. 690/1990"} -->
+
+§ 20a. Besteht in einem herrschenden Unternehmen kein Zentralbetriebsrat (Betriebsrat, Betriebsausschuß), obwohl ein solcher zu errichten wäre, so kann die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte Arbeitnehmervertreter gemäß § 20 entsenden. Die Aufgaben des Zentralbetriebsrates (Betriebsausschusses, Betriebsrats) des herrschenden Unternehmens oder dessen Vorsitzenden nach §§ 16 bis 18 nimmt der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß), der nach der Zahl der Arbeitnehmer bei der jeweils letzten (Zentral)Betriebsratswahl die meisten Arbeitnehmer vertritt, oder dessen Vorsitzender wahr.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12097264","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
