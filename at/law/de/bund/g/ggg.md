@@ -359,7 +359,7 @@ Bemessungsgrundlagen
 § 31a. Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in den §§ 16, 17 und 19 Abs. 3 angeführten Bemessungsgrundlagen neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Jänner 1992 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für Jänner 1992 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf volle zehn Schilling abzurunden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12037061","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12037444","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -522,20 +522,31 @@ I a) für das Konkursverfahren I
 I 1. im Falle der Beendigung des I
 I Konkurses durch Verteilung I
 I (§ 139 KO) oder durch Zwangs- I
-I ausgleich (§ 157 KO), I 3 600 S
+I ausgleich (§ 157 KO), I 1 vH der Belohnung des
+I I Masseverwalters,
+I I mindestens jedoch
+I I 3 000 S
 I 2. im Falle der Beendigung des I
 I Konkurses wegen mangelnder I
 I Mehrheit von Konkursgläubi- I
 I gern oder mit Einverständnis I
 I der Gläubiger (§§ 166 Abs. 1 I
-I und 167 KO); I 3 000 S
+I und 167 KO); I 1 vH der Belohnung des
+I I Masseverwalters,
+I I mindestens jedoch
+I I 3 000 S
 I b) für das Ausgleichsverfahren im I
 I Falle der gerichtlichen Bestäti- I
-I gung des Ausgleiches (§ 49 AO) I 3 600 S
+I gung des Ausgleiches (§ 49 AO) I 1 vH der Belohnung des
+I I Ausgleichsverwalters,
+I I mindestens jedoch
+I I 3 000 S
 I I
 Anmerkungen
 - 1. Die Aufhebung des Konkurses ist davon abhängig, daß die Pauschalgebühr bezahlt wird.
 - 2. Die Pauschalgebühr für das Konkursverfahren ist wie eine Masseforderung (§ 46 KO) zu behandeln. Die Pauschalgebühr für das Ausgleichsverfahren gehört zu den bevorrechteten Forderungen (§ 23 AO).
+- 3. Bei Eigenverwaltung des Schuldners ist keine Pauschalgebühr zu entrichten.
+- 4. Wird das Konkursverfahren durch Zahlungsplan (§ 196 KO) oder durch Einleitung des Abschöpfungsverfahrens (§ 200 Abs. 4 KO) beendet, so ist die Pauschalgebühr nach Tarifpost 6 lit. a Z 1 zu bemessen.
 IV. Verfahren außer Streitsachen
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
