@@ -68,12 +68,12 @@ language_status: "official"
 § 6. Ist ungeklärt, welcher der im § 3 genannten Rehabilitationsträger zuständig ist, hat jener Rehabilitationsträger, der mit der Durchführung der Rehabilitation zuerst befaßt ist, den zuständigen Rehabilitationsträger zu ermitteln. Im übrigen ist nach § 4 Abs. 2 vorzugehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12108756","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 7","id":"NOR40035664","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Kostentragung**
 § 7. (1) Zur Kostentragung ist jener Rehabilitationsträger vor den übrigen Leistungsträgern verpflichtet, demgegenüber ein Rechtsanspruch auf eine Maßnahme oder Leistung zur Rehabilitation besteht. Besteht gegenüber zwei oder mehreren Rehabilitationsträgern ein Rechtsanspruch auf eine gleichartige Maßnahme oder Leistung zur Rehabilitation, so sind die Kosten von den betroffenen Rehabilitationsträgern nach Maßgabe der gesetzlichen Verpflichtungen einvernehmlich zu tragen.
 (2) Einem Rechtsanspruch ist hinsichtlich der Leistungs- und Kostentragungspflicht die Gewährung von Maßnahmen der Rehabilitation nach pflichtgemäßem Ermessen im Sinne des § 301 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, gleichzuhalten.
-(3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, die Bundesämter für Soziales und Behindertenwesen und das Arbeitsmarktservice einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
+(3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, das Bundesamt für Soziales und Behindertenwesen und das Arbeitsmarktservice einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40018822","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
@@ -89,7 +89,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 60/2001)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40018823","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40035665","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
@@ -99,7 +99,7 @@ language_status: "official"
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
 - 7. sieben Vertreter der organisierten Behinderten und der organisierten Kriegsopfer.
-(2) Den Vorsitz führt der Bundesminister für Arbeit und Soziales oder ein von ihm aus dem Stande der Beamten des Bundesministeriums für Arbeit und Soziales bestellter Vertreter.
+(2) Den Vorsitz führt der Bundesminister für Arbeit und Soziales oder ein von ihm aus dem Stande der Bediensteten des Bundesministeriums für Arbeit und Soziales bestellter Vertreter.
 (3) Der Vorsitzende ist berechtigt, Fachleute mit beratender Stimme beizuziehen. Sind Fragen zu behandeln, durch welche die Zuständigkeit eines Bundesministeriums berührt wird, das nicht im Abs. 1 Z 3 angeführt ist, so hat der Vorsitzende auch einen Vertreter dieses Bundesministeriums als stimmberechtigtes Mitglied beizuziehen.
 (4) Die Funktionsperiode des Beirates beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat der alte Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Beirat zählt auf die vierjährige Funktionsperiode des neuen Beirates.
 (5) Die Bürogeschäfte des Beirates sind vom Bundesministerium für Arbeit und Soziales zu führen.
@@ -150,19 +150,19 @@ language_status: "official"
 (3) Die Bundesregierung hat den Bericht dem Nationalrat vorzulegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12116481","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40035666","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **ABSCHNITT III**
 **AUSKUNFT, BERATUNG UND BETREUUNG**
 **Sozial-Service**
 § 14. (1) Behinderten und von konkreter Behinderung bedrohten Menschen ist zur Bewältigung ihrer Lebensumstände Hilfe zu gewähren, wenn sie aus eigener Kraft nicht fähig sind, ihre Schwierigkeiten zu beseitigen, zu mildern oder deren Verschlimmerung zu verhüten.
 (1a) Über den im Abs. 1 angeführten Personenkreis hinaus können auch an andere Personen Auskünfte erteilt und andere Personen beraten werden, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient.
-(2) Die Hilfe ist von den Bundesämtern für Soziales und Behindertenwesen als Sozial-Service anzubieten und hat alle Sach- und Rechtsfragen zu umfassen, die für den Hilfesuchenden vor allem im Zusammenhang mit der Behinderung von Bedeutung sind.
-(3) Zur Durchführung der Hilfsmaßnahmen ist jenes Bundesamt für Soziales und Behindertenwesen zuständig, in dessen Sprengel der Hilfesuchende seinen ständigen Aufenthalt hat.
-(4) Die Hilfe ist auch außerhalb des Sitzes der Bundesämter für Soziales und Behindertenwesen in Form von mobilen Beratungsdiensten anzubieten. Ständige Beratungsstellen außerhalb des Sitzes der Bundesämter für Soziales und Behindertenwesen sind einzurichten, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(2) Die Hilfe ist vom Bundesamt für Soziales und Behindertenwesen als Sozial-Service anzubieten und hat alle Sach- und Rechtsfragen zu umfassen, die für den Hilfesuchenden vor allem im Zusammenhang mit der Behinderung von Bedeutung sind.
+(3) Zur Durchführung der Hilfsmaßnahmen ist das Bundesamt für Soziales und Behindertenwesen zuständig.
+(4) Die Hilfe ist auch außerhalb des Sitzes des Bundesamtes für Soziales und Behindertenwesen in Form von mobilen Beratungsdiensten anzubieten. Ständige Beratungsstellen außerhalb des Sitzes des Bundesamtes für Soziales und Behindertenwesen sind einzurichten, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12116482","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40035667","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Maßnahmen der Hilfe**
 § 15. (1) Als Maßnahmen der Hilfe kommen vor allem in Betracht:
@@ -171,8 +171,8 @@ language_status: "official"
 - 3. die Unterstützung bei der Erlangung von Hilfen,
 - 4. die Beratung über Hilfsmittel (§ 18),
 - 5. die Vermittlung der Inanspruchnahme aller Arten der Hilfe aus der freien Wohlfahrt.
-(2) Die Bundesämter für Soziales und Behindertenwesen sind verpflichtet, Anträge und Eingaben unverzüglich an die zuständigen Stellen weiterzuleiten.
-(3) Die Bundesämter für Soziales und Behindertenwesen haben mit den Gebietskörperschaften, mit Einrichtungen des öffentlichen und privaten Rechts und mit sonstigen Institutionen zusammenzuarbeiten, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen.
+(2) Das Bundesamt für Soziales und Behindertenwesen ist verpflichtet, Anträge und Eingaben unverzüglich an die zuständigen Stellen weiterzuleiten.
+(3) Das Bundesamt für Soziales und Behindertenwesen hat mit den Gebietskörperschaften, mit Einrichtungen des öffentlichen und privaten Rechts und mit sonstigen Institutionen zusammenzuarbeiten, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12109824","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -188,26 +188,26 @@ language_status: "official"
 (2) Diese Dienste haben die Untersuchung, Beratung und Betreuung durch Ärzte, Psychologen, diplomierte Sozialarbeiter und anderes Fachpersonal zu umfassen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12116484","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+<!-- {"label":"§ 18","id":"NOR40035668","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Hilfsmittelberatung**
-§ 18. (1) Die Bundesämter für Soziales und Behindertenwesen haben über die am österreichischen Markt angebotenen Hilfsmittel für behinderte Menschen zu beraten.
+§ 18. (1) Das Bundesamt für Soziales und Behindertenwesen hat über die am österreichischen Markt angebotenen Hilfsmittel für behinderte Menschen zu beraten.
 (2) Bei der Auskunftserteilung und Beratung sind erforderlichenfalls Ärzte, Ergotherapeuten, Psychologen, sonstige Sachverständige und das Forschungsinstitut für Orthopädietechnik beizuziehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12109827","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 19","id":"NOR40035669","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Organisation des Sozial-Service**
-§ 19. Die Bundesämter für Soziales und Behindertenwesen haben die zur Durchführung der Hilfe erforderlichen Maßnahmen zu treffen. Insbesondere obliegt ihnen
+§ 19. Das Bundesamt für Soziales und Behindertenwesen hat die zur Durchführung der Hilfe erforderlichen Maßnahmen zu treffen. Insbesondere obliegt ihnen
 - 1. der Aufbau und die Führung einer Dokumentation über alle für die Auskunft, Beratung und Betreuung erforderlichen Unterlagen und Informationen;
 - 2. die Beobachtung der Probleme von behinderten und hilfesuchenden Menschen;
 - 3. die Herausgabe von Informationsmaterial für die Auskunft, Beratung und Betreuung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12109829","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 21","id":"NOR40036110","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Zuweisung weiterer Aufgaben**
-§ 21. Der Bundesminister für Arbeit und Soziales kann den Bundesämtern für Soziales und Behindertenwesen zur Erreichung des im § 1 umschriebenen Zieles weitere Aufgaben aus den Sachgebieten übertragen, die dem Bundesministerium für Arbeit und Soziales in der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung zugewiesen sind.
+§ 21. Der Bundesminister für Arbeit und Soziales kann dem Bundesamt für Soziales und Behindertenwesen zur Erreichung des im § 1 umschriebenen Zieles weitere Aufgaben aus den Sachgebieten übertragen, die dem Bundesministerium für Arbeit und Soziales in der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung zugewiesen sind.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40018831","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
@@ -223,10 +223,10 @@ language_status: "official"
 (3) Der Fonds dient ausschließlich gemeinnützigen Zwecken und besitzt eigene Rechtspersönlichkeit. Er hat seinen Sitz und Gerichtsstand in Wien.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40018833","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40035670","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Zuwendungen**
-§ 24. (1) Die Zuwendungen erfolgen nach Maßgabe der Fondsmittel in Form von Geldleistungen entsprechend den vom Bundesminister für soziale Sicherheit und Generationen nach Anhörung des Bundesbehindertenbeirates erlassenen Richtlinien. Diese Richtlinien haben sowohl im Bundesministerium für soziale Sicherheit und Generationen als auch in den Bundesämtern für Soziales und Behindertenwesen zur Einsichtnahme aufzuliegen.
+§ 24. (1) Die Zuwendungen erfolgen nach Maßgabe der Fondsmittel in Form von Geldleistungen entsprechend den vom Bundesminister für soziale Sicherheit und Generationen nach Anhörung des Bundesbehindertenbeirates erlassenen Richtlinien. Diese Richtlinien haben sowohl im Bundesministerium für soziale Sicherheit und Generationen als auch im Bundesamt für Soziales und Behindertenwesen zur Einsichtnahme aufzuliegen.
 (2) Diese Richtlinien haben insbesondere nähere Bestimmungen über die Voraussetzungen, unter denen Hilfen gewährt werden können, sowie über Art und Höhe der Zuwendungen zu enthalten.
 
 ## § 25
@@ -260,10 +260,10 @@ language_status: "official"
 - 2. Zinsen und sonstige Erträgnisse des Fondsvermögens.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12104714","since":"1990-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40035671","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 § 29. (1) Der Fonds gilt abgabenrechtlich als Körperschaft öffentlichen Rechts. Unentgeltliche Zuwendungen an den Fonds unterliegen nicht der Erbschafts- und Schenkungssteuer.
-(2) Der Fonds ist von den Gerichts- und Justizverwaltungsgebühren befreit.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 150/2002)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40018835","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
@@ -296,9 +296,9 @@ language_status: "official"
 (5) Über die Abgeltung nach Abs. 4 hinaus kann die Mehrbelastung nach Maßgabe der Richtlinien gemäß § 34 Abs. 2 teilweise abgegolten werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40018839","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40035672","since":"2003-01-01"} -->
 
-§ 34. (1) Ansuchen auf Gewährung einer Zuwendung können innerhalb von drei Jahren nach Ablauf des Jahres, für das die Abgeltung der Mehrbelastung begehrt wird, bei dem Bundesamt für Soziales und Behindertenwesen eingebracht werden, in dessen Sprengel der Ansuchende seinen ständigen Aufenthalt hat.
+§ 34. (1) Ansuchen auf Gewährung einer Zuwendung können innerhalb von drei Jahren nach Ablauf des Jahres, für das die Abgeltung der Mehrbelastung begehrt wird, beim Bundesamt für Soziales und Behindertenwesen eingebracht werden.
 (2) Die Entscheidung über die Gewährung von Zuwendungen nach diesem Abschnitt hat nach den vom Bundesminister für soziale Sicherheit und Generationen als Verwalter des Fonds erlassenen Richtlinien zu erfolgen. Die Richtlinien haben für Fälle einer teilweisen Abgeltung nach § 33 Abs. 5 vorzusehen, dass eine solche insoweit erfolgt, als durch die Mehrbelastung eine unvermeidliche besondere Härte durch Entfall eines den Umständen nach erheblichen Einkommensteils oder eine Gefährdung des angemessenen Unterhalts bewirkt wird. Dabei ist auf
 - a) die seit dem Eintritt des Versicherungsfalles und dem Inkrafttreten der Steuerpflicht vergangene Zeit,
 - b) das Gesamteinkommen,
@@ -318,7 +318,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (3) Der Fonds ist verpflichtet, die Mittel gemäß Abs. 1 von den übrigen Fondsmitteln zu trennen und in einem gesonderten Verrechnungskreis darzustellen. Die Abrechnung hat mit dem Rechnungsabschluss zu erfolgen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40018841","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 36","id":"NOR40035673","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **ABSCHNITT V**
 **Zuwendungen beim Ankauf von Kraftfahrzeugen**
@@ -329,7 +329,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 - 3. Nachweis, dass der behinderte Mensch auf die Benützung des Kraftfahrzeuges angewiesen ist, durch
   - - einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159;
   - - die Eintragung einer dauernden starken Gehbehinderung, der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder Blindheit im Behindertenpaß gemäß §§ 40 ff;
-  - - eine Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des zuständigen Bundesamtes für Soziales und Behindertenwesen;
+  - - eine Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des Bundesamtes für Soziales und Behindertenwesen;
 - 4. Nachweis über den durch den behinderten Menschen erfolgten Erwerb des Kraftfahrzeuges.
 (3) Der Berechnung der Belastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 18 168 Euro zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zugrunde zu legen.
 (4) Die Gewährung einer neuerlichen Zuwendung ist, sofern nicht besonders berücksichtigungswürdige Umstände vorliegen, erst nach Ablauf von fünf Jahren zulässig. Für die Berechnung dieser Frist sind die Daten der Zulassung der Kraftfahrzeuge maßgebend.
@@ -341,10 +341,9 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 § 37. Der Aufwand, der dem Fonds für die Abgeltung der Belastung nach § 36 Abs. 1 und 2 erwächst, ist vom Bund zu ersetzen, wobei bedarfsgerechte Vorschüsse zu leisten sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12109833","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 38","id":"NOR40035674","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
-§ 38. (1) Ansuchen auf Zuwendungen sind bei dem Bundesamt für Soziales und Behindertenwesen einzubringen, in dessen Sprengel der Förderungswerber seinen ständigen Aufenthalt hat. Für Förderungswerber, die ihren ständigen Aufenthalt im Ausland haben, ist das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland zuständig.
-(2) Die Entscheidung über die Gewährung von Zuwendungen zur Abgeltung der Belastung obliegt den Bundesämtern für Soziales und Behindertenwesen.
+§ 38. Ansuchen auf Zuwendungen sind beim Bundesamt für Soziales und Behindertenwesen einzubringen. Die Entscheidung über die Gewährung von Zuwendungen zur Abgeltung der Belastung obliegt dem Bundesamt für Soziales und Behindertenwesen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12108185","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
@@ -362,11 +361,11 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (4) Nähere Bestimmungen über die Kriterien zur Beurteilung von Blindenführhunden sind vom Bundesminister für Arbeit, Gesundheit und Soziales in Form von Richtlinien festzulegen. Diese Richtlinien haben im Bundesministerium für Arbeit, Gesundheit und Soziales sowie bei allen Rehabilitationsträgern (§ 3) zur Einsichtnahme aufzuliegen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12109834","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 40","id":"NOR40035675","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **ABSCHNITT VI**
 **BEHINDERTENPASS**
-§ 40. (1) Behinderten Menschen mit Wohnsitz oder gewöhnlichem Aufenthalt im Inland und einem Grad der Behinderung oder einer Minderung der Erwerbsfähigkeit von mindestens 50% ist auf Antrag vom zuständigen Bundesamt für Soziales und Behindertenwesen (§ 45) ein Behindertenpaß auszustellen, wenn
+§ 40. (1) Behinderten Menschen mit Wohnsitz oder gewöhnlichem Aufenthalt im Inland und einem Grad der Behinderung oder einer Minderung der Erwerbsfähigkeit von mindestens 50% ist auf Antrag vom Bundesamt für Soziales und Behindertenwesen (§ 45) ein Behindertenpaß auszustellen, wenn
 - 1. ihr Grad der Behinderung (ihre Minderung der Erwerbsfähigkeit) nach bundesgesetzlichen Vorschriften durch Bescheid oder Urteil festgestellt ist oder
 - 2. sie nach bundesgesetzlichen Vorschriften wegen Invalidität, Berufsunfähigkeit, Dienstunfähigkeit oder dauernder Erwerbsunfähigkeit Geldleistungen beziehen oder
 - 3. sie nach bundesgesetzlichen Vorschriften ein Pflegegeld, eine Pflegezulage, eine Blindenzulage oder eine gleichartige Leistung erhalten oder
@@ -375,17 +374,17 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Behinderten Menschen, die nicht dem im Abs. 1 angeführten Personenkreis angehören, ist ein Behindertenpaß auszustellen, wenn und insoweit das Bundesamt für Soziales und Behindertenwesen auf Grund von Vereinbarungen des Bundes mit dem jeweiligen Land oder auf Grund anderer Rechtsvorschriften hiezu ermächtigt ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12109835","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 41","id":"NOR40035676","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
-§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das örtlich zuständige Bundesamt für Soziales und Behindertenwesen hat den Grad der Behinderung nach den Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, einzuschätzen, wenn
+§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das Bundesamt für Soziales und Behindertenwesen hat den Grad der Behinderung nach den Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, einzuschätzen, wenn
 - 1. nach bundesgesetzlichen Vorschriften Leistungen wegen einer Behinderung erbracht werden und die hiefür maßgebenden Bestimmungen keine Einschätzung vorsehen oder
 - 2. zwei oder mehr Einschätzungen nach bundesgesetzlichen Vorschriften vorliegen und keine Gesamteinschätzung vorgenommen wurde.
 (2) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Entscheidung noch kein Jahr vergangen ist. Dies gilt nicht, wenn eine offenkundige Änderung des Leidenszustandes glaubhaft geltend gemacht wird.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12109836","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 42","id":"NOR40035677","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
-§ 42. (1) Der Behindertenpaß hat den Vor- und Familiennamen, das Geburtsdatum, eine allfällige Versicherungsnummer, den Wohnort und einen festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom zuständigen Bundesamt für Soziales und Behindertenwesen vorzunehmen.
+§ 42. (1) Der Behindertenpaß hat den Vor- und Familiennamen, das Geburtsdatum, eine allfällige Versicherungsnummer, den Wohnort und einen festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom Bundesamt für Soziales und Behindertenwesen vorzunehmen.
 (2) Der Behindertenpaß ist unbefristet auszustellen, wenn keine Änderung in den Voraussetzungen zu erwarten ist.
 
 ## § 43
@@ -401,11 +400,12 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12116490","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+<!-- {"label":"§ 45","id":"NOR40035678","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
-§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen, in dessen Sprengel der behinderte Mensch seinen gewöhnlichen Aufenthalt hat.
+§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen.
 (2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
-(3) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß Abs. 2 entscheidet der Landeshauptmann. Gegen seine Entscheidung ist eine weitere Berufung unzulässig.
+(3) (Verfassungsbestimmung) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß Abs. 2 entscheidet die Bundesberufungskommission nach dem Bundesberufungskommissionsgesetz, BGBl. I Nr. 150/2002.
+(4) Gegen die Entscheidung der Bundesberufungskommission ist eine weitere Berufung unzulässig. Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Bundessozialamtes oder der Bundesberufungskommission Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12116491","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
@@ -430,9 +430,9 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 - 5. begünstigte Behinderte im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ab einem Grad der Behinderung von 70%.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12109839","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 49","id":"NOR40035679","since":"2003-01-01"} -->
 
-§ 49. Liegt ein Nachweis über die Zugehörigkeit zu dem im § 48 angeführten Personenkreis nicht vor oder bestehen Zweifel über die Zugehörigkeit, so hat das örtlich zuständige Bundesamt für Soziales und Behindertenwesen auf Ansuchen des behinderten Menschen bei Vorliegen der Voraussetzungen eine Bescheinigung über die Zugehörigkeit zum angeführten Personenkreis auszustellen.
+§ 49. Liegt ein Nachweis über die Zugehörigkeit zu dem im § 48 angeführten Personenkreis nicht vor oder bestehen Zweifel über die Zugehörigkeit, so hat das Bundesamt für Soziales und Behindertenwesen auf Ansuchen des behinderten Menschen bei Vorliegen der Voraussetzungen eine Bescheinigung über die Zugehörigkeit zum angeführten Personenkreis auszustellen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40018842","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
@@ -443,26 +443,26 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Vor Gewährung von Förderungen gemäß Abs. 1 hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Förderungen alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Der Förderungswerber hat sich weiters zu verpflichten, bei nicht widmungsgemäßer Verwendung der Förderung oder Nichteinhaltung der angeführten Verpflichtungen die Förderungen dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz, BGBl. I Nr. 125/1998 pro Jahr zu verzinsen ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12108191","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 51","id":"NOR40035680","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
-**ABSCHNITT IX**
-**ORGANISATORISCHE UND ERGÄNZENDE BESTIMMUNGEN**
+| ABSCHNITT IX |
+| ORGANISATORISCHE UND ERGÄNZENDE BESTIMMUNGEN |
 **Gebührenfreiheit**
-§ 51. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrssteuern, Verwaltungsabgaben sowie Gerichts- und Justizverwaltungsgebühren befreit.
+§ 51. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrssteuern und Verwaltungsabgaben befreit.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40018843","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40035681","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Mitwirkung**
-§ 52. (1) Die Bundesrechenzentrum GmbH hat bei der Durchführung dieses Bundesgesetzes, soweit diese dem Bundesminister für Arbeit und Soziales und den Bundesämtern für Soziales und Behindertenwesen obliegt, mitzuwirken, wenn eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
-(2) Die Träger der Sozialversicherung haben auf Ersuchen der Bundesämter für Soziales und Behindertenwesen im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie auch automationsunterstützt verarbeitete Daten über sozialversicherte Personen betreffend Name, Adresse, Versicherungsnummer, Minderung der Erwerbsfähigkeit, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an die Bundesämter für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
+§ 52. (1) Die Bundesrechenzentrum GmbH hat bei der Durchführung dieses Bundesgesetzes, soweit diese dem Bundesminister für Arbeit und Soziales und dem Bundesamt für Soziales und Behindertenwesen obliegt, mitzuwirken, wenn eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
+(2) Die Träger der Sozialversicherung haben auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie auch automationsunterstützt verarbeitete Daten über sozialversicherte Personen betreffend Name, Adresse, Versicherungsnummer, Minderung der Erwerbsfähigkeit, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40018844","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 53","id":"NOR40035682","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Ermittlung und Verarbeitung von Daten**
-§ 53. (1) Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen von den Bundesämtern für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
-(2) Die Bundesämter für Soziales und Behindertenwesen sind ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
+§ 53. (1) Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen vom Bundesamt für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
+(2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40035683","since":"2002-08-24","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -478,13 +478,14 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 2. Artikel 8 Z 1, § 9 Abs. 2, § 14 Abs. 3, § 24 Abs. 1, § 34 Abs. 1, § 36 Abs. 2 Z 3, § 38, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, 3 und 4, § 49, § 51, § 55 Abs. 3, § 56 Z 6 und 7 sowie die Aufhebung des § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 treten mit 1. Jänner 2003 in Kraft.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40018846","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 55","id":"NOR40035684","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 § 55. (1) Abschnitt IVa dieses Bundesgesetzes gilt für Personen, die einen Rentenanspruch aus der gesetzlichen Unfallversicherung oder einer gesetzlichen Unfallversorgung aus einem spätestens am 30. Juni 2001 eingetretenen Versicherungsfall haben.
-(2) Ansuchen an den Nationalfonds, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2001 bei den Bundesämtern für Soziales und Behindertenwesen eingelangt sind, gelten nach Inkrafttreten dieses Bundesgesetzes als Ansuchen an den Unterstützungsfonds für Menschen mit Behinderung.
+(2) Ansuchen an den Nationalfonds, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2001 beim Bundesamt für Soziales und Behindertenwesen eingelangt sind, gelten nach Inkrafttreten dieses Bundesgesetzes als Ansuchen an den Unterstützungsfonds für Menschen mit Behinderung.
+(3) Die Bestimmung des § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40018847","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 56","id":"NOR40035685","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
 
 **Vollziehung**
 § 56. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -494,7 +495,8 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 - 4. hinsichtlich der §§ 29 und 51 die Bundesminister für Finanzen und für Justiz;
 - 5. hinsichtlich des § 32, des Abschnittes IVa und der §§ 36 Abs. 1, 37 und 52 Abs. 1 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen;
 - 6. hinsichtlich der §§ 48 und 49 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen;
-- 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen.
+- 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen;
+- 7. hinsichtlich des § 45 Abs. 3 (Verfassungsbestimmung) die Bundesregierung.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12104741","since":"1990-07-01"} -->
