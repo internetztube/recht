@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die der Aufsicht des Bundesministers für Unterricht und Kunst unterstehenden Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12110849","since":"1995-09-01","amended_by":"BGBl. Nr. 719/1995"} -->
+<!-- {"label":"§ 2","id":"NOR12115074","since":"1998-09-01","amended_by":"BGBl. II Nr. 339/1998"} -->
 
 § 2. (1) Gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 werden zugewiesen:
 ---------------------------------------------------------------------
@@ -31,7 +31,6 @@ Akademien, 400 Stu- 300 Stu- 200 Stu- weniger
 Religions- dierenden dierenden dierenden Stu-
 pädagogische dierenden
 Akademien
----------------------------------------------------------------------
 ---------------------------------------------------------------------
 der Dienstzulagengruppe
 ------------------------------------------------
@@ -46,7 +45,6 @@ dierenden
 für 300 Stu- 200 Stu- 150 Stu- weniger
 Sozial- dierenden dierenden dierenden Stu-
 arbeit dierenden
----------------------------------------------------------------------
 ---------------------------------------------------------------------
 der Dienstzulagengruppe
 ------------------------------------------------
@@ -67,7 +65,6 @@ einer der Einführung in das praktische Lehramt
 gemäß der Verordnung BGBl. Nr. 271/1937
 entsprechenden Weise vorbereitet werden).
 ---------------------------------------------------------------------
----------------------------------------------------------------------
 der Dienstzulagengruppe
 ------------------------------------------------
 I II III IV V
@@ -84,8 +81,7 @@ selbständige 4 Klassen Klassen
 Schulen ge-
 führte Poly-
 technische
-Lehrgänge
----------------------------------------------------------------------
+Schulen
 ---------------------------------------------------------------------
 der Dienstzulagengruppe
 ------------------------------------------------
@@ -106,7 +102,6 @@ oder 1 unge-
 Klasse teilt
 geteilt
 ---------------------------------------------------------------------
----------------------------------------------------------------------
 der Dienstzulagengruppe
 ------------------------------------------------
 I II III IV V
@@ -116,6 +111,29 @@ konvikte 12 Er- Er- Er- Er-
 ziehungs- ziehungs- ziehungs-ziehungs-
 gruppen gruppen gruppen gruppen
 ---------------------------------------------------------------------
+(1a) Abweichend von Abs. 1 Z 6 bis 10 werden zugewiesen:
+--------------------------------------------------------------------
+der Dienstzulagengruppe
+---------------------------------------------
+I II III
+--------------------------------------------------------------------
+Allgemeinbildende mit mehr als 10 bis 8 und
+Pflichtschulen 12 Klassen 12 Klassen 9 Klassen
+--------------------------------------------------------------------
+Berufsschulen mit mehr als 16 bis 10 bis
+25 Klassen 25 Klassen 15 Klassen
+--------------------------------------------------------------------
+der Dienstzulagengruppe
+---------------------------------------------
+IV V VI
+--------------------------------------------------------------------
+Allgemeinbildende mit 4 bis 2 und 1 Klasse
+Pflichtschulen 7 Klassen 3 Klassen
+--------------------------------------------------------------------
+Berufsschulen mit 5 bis 3 bis 1 und
+9 Klassen 4 Klassen 2 Klassen
+--------------------------------------------------------------------
+sofern diese Schulen von Leitern der Verwendungsgruppen L 2a 2, L 2b 3 oder L 2b 2 geleitet werden.
 (2) An den Berufspädagogischen Akademien erhöhen sich die im Abs. 1 Z 2 genannten Zahlen der Studierenden für jeden zusätzlich zu einem Abteilungsvorstand hinzukommenden Abteilungsvorstand um 50, in der Dienstzulagengruppe I höchstens auf 400, in der Dienstzulagengruppe II höchstens auf 300 und in den Dienstzulagengruppen III und IV höchstens auf 200 Studierende.
 (3) Ferner werden gemäß § 57 Abs. 1 und 9 des Gehaltsgesetzes 1956 die Pädagogischen Institute und deren Abteilungen den Dienstzulagengruppen wie folgt zugewiesen:
 ---------------------------------------------------------------------
@@ -139,7 +157,7 @@ für Burgenland ! I ! IV ! V 1) ! V ! - 1)
 ---------------------------------------------------------------------
 Pädagogisches ! ! ! ! !
 Institut des Bundes ! ! ! ! !
-für Kärnten ! I ! I ! V ! IV ! III
+Bundes für Kärnten ! I ! I ! - 1) ! IV ! II 1)
 ---------------------------------------------------------------------
 Pädagogisches ! ! ! ! !
 Institut des Bundes ! ! ! ! !
@@ -206,11 +224,11 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 (3) Die Dienstzulage für die Leiter der im § 2 Abs. 5 genannten Schulen wird um 15 vH erhöht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12109602","since":"1994-09-01","amended_by":"BGBl. Nr. 746/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12115075","since":"1998-09-01","amended_by":"BGBl. II Nr. 339/1998"} -->
 
 § 4. Für die Einreihung der Schulen in die Dienstzulagengruppen gelten folgende weitere Bestimmungen:
-- 1. Sind einer mittleren oder höheren Schule eine oder mehrere Volks-, Haupt- oder Sonderschulklassen, Klassen des Polytechnischen Lehrganges, Berufsschulklassen, Kindergarten- oder Sonderkindergartenabteilungen oder Hort- oder Sonderhortabteilungen eingegliedert, so ist jede solche Klasse oder Abteilung als eine halbe Klasse der mittleren beziehungsweise höheren Schule zu zählen, wobei ein Bruchteil auf die nächstfolgende ganze Zahl zu erhöhen ist.
-- 2. Die im organisatorischen Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführten Klassen des Polytechnischen Lehrganges sind den Klassen der Schule, der sie angeschlossen sind, hinzuzuzählen.
+- 1. Sind einer mittleren oder höheren Schule eine oder mehrere Volks-, Haupt- oder Sonderschulklassen, Klassen der Polytechnischen Schulen, Berufsschulklassen, Kindergarten- oder Sonderkindergartenabteilungen oder Hort- oder Sonderhortabteilungen eingegliedert, so ist jede solche Klasse oder Abteilung als eine halbe Klasse der mittleren beziehungsweise höheren Schule zu zählen, wobei ein Bruchteil auf die nächstfolgende ganze Zahl zu erhöhen ist.
+- 2. Die im organisatorischen Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführten Klassen der Polytechnischen Schulen sind den Klassen der Schule, der sie angeschlossen sind, hinzuzuzählen.
 - 3. Sind einer Volksschule eine oder mehrere Sonderschulklassen angeschlossen, so ist der tatsächlichen Zahl der Volks- und Sonderschulklassen eine Klasse hinzuzuzählen. Das gleiche gilt sinngemäß, wenn im organisatorischen Zusammenhang mit einer Volksschule Klassen des Polytechnischen Lehrganges geführt werden.
 - 4. Werden an einer Sonderschule im organisatorischen Zusammenhang mit dieser besondere Kurse für Kinder mit physischen oder psychischen Mängeln (zum Beispiel Heilkurse für sprachgestörte Kinder) mit einem eigenen Lehrer geführt, so ist jeder derartige Kurs als eine Klasse der Sonderschule zu zählen.
 - 5. Am Bundes-Blindenerziehungsinstitut in Wien und am Bundesinstitut für Gehörlosenbildung in Wien sowie an sonstigen vollorganisierten Blindeninstituten und Instituten für Gehörlosenbildung ist jede Klasse, Kindergartenabteilung und Erziehungsgruppe als eine Klasse zu zählen.
