@@ -13,51 +13,40 @@ language_status: "official"
 # Aufnahms- und Eignungsprüfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12119888","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 1","id":"NOR12127018","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-1. ABSCHNITT
-Allgemeine Bestimmungen
-Geltungsbereich
-§ 1. (1) Diese Verordnung gilt - soweit im Abs. 2 nicht anderes bestimmt ist - für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren Anstalten der Lehrerbildung und der Erzieherbildung, berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen sowie die Sonderformen der Hauptschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen und standardisierten Untersuchungsverfahren.
-(2) Vom Geltungsbereich dieser Verordnung ausgenommen sind Lehrgänge und Kurse nach den §§ 59 Abs. 1, 61 Abs. 1 lit. b und c, 62a und 63a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, die einjährige Haushaltungsschule, die Fachschulen für Sozialberufe sowie die Kollegs nach den §§ 73 Abs. 1 lit. b, 75 Abs. 1 lit. b und 77 Abs. 1 lit. b des Schulorganisationsgesetzes.
+**1. ABSCHNITT**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren Anstalten der Lehrerbildung und der Erzieherbildung, berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Hauptschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12119889","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+<!-- {"label":"§ 2","id":"NOR12127019","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Zweck der Aufnahms- und Eignungsprüfung
-§ 2. Die Aufnahms- und Eignungsprüfung (das standardisierte Untersuchungsverfahren) dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1 Abs. 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 18, 21 bis 28, 30 bis 38 und 41 bis 43, die körperliche - soweit sie auf Grund der Bestimmungen des Schulorganisationsgesetzes oder des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, im Rahmen der Aufnahms- und Eignungsprüfung (des standardisierten Untersuchungsverfahrens) festzustellen ist - nach § 20 festzustellen.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12119890","since":"1978-04-14"} -->
-
-**Standardisierte Untersuchungsverfahren an Stelle der Aufnahms-**
-**und Eignungsprüfung**
-§ 3. (1) Zur Feststellung der Eignung des Schülers für die berufsbildenden mittleren Schulen, ausgenommen die Forstfachschule, und die berufsbildenden höheren Schulen sind an diesen Schulen an Stelle der Aufnahmsprüfung nach wissenschaftlichen Grundsätzen erstellte und erprobte, vom Bundesminister für Unterricht und Kunst zur Verfügung gestellte Untersuchungsverfahren (standardisierte Untersuchungsverfahren) durchzuführen.
-(2) An den kunstgewerblichen Fachschulen und an den Höheren Lehranstalten für Reproduktions- und Drucktechnik ist zusätzlich zu den standardisierten Untersuchungsverfahren eine Prüfung durchzuführen. Diese Prüfung dient der Feststellung, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 170/1978)
+**Zweck der Aufnahms- und Eignungsprüfung**
+§ 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38, 40 bis 44 und 52 bis 54, die körperliche Eignung nach den §§ 14a und 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12119891","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 4","id":"NOR12127020","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
 2. ABSCHNITT
-Eignungsprüfung an den Anstalten der Lehrerbildung und der
-Erzieherbildung
+Eignungsprüfung an den Anstalten der Lehrerbildung und der Erzieherbildung
 Umfang der Eignungsprüfung
-§ 4. Die Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Erzieher hat zu umfassen:
+§ 4. Die Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik hat zu umfassen:
 - 1. schriftliche Prüfungen,
 - 2. mündliche Prüfungen,
 - 3. praktische Prüfungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12119892","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+<!-- {"label":"§ 5","id":"NOR12127021","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
 Prüfungsgebiete der Eignungsprüfung an den Bildungsanstalten
 für Kindergartenpädagogik
-§ 5. (1) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik ist jeweils eine schriftliche und eine mündliche Prüfung abzulegen:
+§ 5. (1) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik ist eine schriftliche Prüfung abzulegen:
 - 1. in Deutsch,
 - 2. in Mathematik.
-Darüber hinaus ist eine praktische Prüfung abzulegen.
-(2) Die schriftlichen und die mündlichen Prüfungen in Deutsch und Mathematik entfallen, wenn diese Pflichtgegenstände in der 4. Klasse der allgemeinbildenden höheren Schule oder in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend'' oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut'' beurteilt worden sind.
+Sofern schriftliche Prüfungen mit „Nicht genügend'' beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen. Darüber hinaus ist eine praktische Prüfung abzulegen.
+(2) Die schriftlichen Prüfungen in Deutsch und Mathematik entfallen, wenn diese Pflichtgegenstände in der 4. Klasse der allgemeinbildenden höheren Schule oder in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend'' oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut'' beurteilt worden sind.
 (3) Die schriftliche Prüfung in Deutsch besteht aus einem Aufsatz mit einer Themenstellung, die allgemeinen altersgemäßen Interessen entspricht. Sie dient der Feststellung, ob der Aufnahmsbewerber über
 - 1. eine altersgemäße Sprachbeherrschung,
 - 2. grammatikalische Grundkenntnisse und
@@ -143,10 +132,10 @@ Durchführung der mündlichen und der praktischen Prüfung
 (4) Für die Prüfung ist jeweils nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungszeit darf für ein Prüfungsgebiet 20 Minuten nicht überschreiten, sofern nicht eine weitere Frage gemäß Abs. 2 gestellt wurde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12119900","since":"1976-06-05"} -->
+<!-- {"label":"§ 12","id":"NOR12127022","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
 Beurteilung der Leistungen bei der Eignungsprüfung
-§ 12. (1) Die Leistungen des Prüfungskandidaten bei der Eignungsprüfung sind bei jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7 und 9, des § 12 Abs. 1 Z 4, der §§ 13 und 14, des § 15 Abs. 1 lit. a, 2 bis 4 und des § 16 Abs. 1 Z 1 und 4 und Abs. 2 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen Anwendung.
+§ 12. (1) Die Leistungen des Prüfungskandidaten bei der Eignungsprüfung sind bei jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7 und 9, des § 12 Abs. 1 Z 4, der §§ 13 und 14, des § 15 Abs. 1 lit. a und Abs. 2 bis 4, des § 16 Abs. 1 Z 1 und 4 und Abs. 2 sowie § 23a der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der geltenden Fassung Anwendung.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden'' oder wegen mangelnder Eignung „nicht bestanden'' hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
 (3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen und der praktischen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
 (4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
@@ -167,79 +156,65 @@ Beurteilung der Leistungen bei der Eignungsprüfung
 § 14. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR12119903","since":"1976-06-05"} -->
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12127023","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-3. ABSCHNITT
-Standardisierte Untersuchungsverfahren
-Umfang des standardisierten Untersuchungsverfahren
-§ 15. (1) Das standardisierte Untersuchungsverfahren an den im § 3 Abs. 1 genannten Schulen hat zu umfassen:
-- a) Aufgaben, die die geistige Leistungsfähigkeit des Schülers prüfen,
-- b) Aufgaben, die die spezielle Eignung für die betreffende Schulart prüfen.
-(2) Sofern das standardisierte Untersuchungsverfahren über die im Abs. 1 genannten Aufgaben hinaus auch lehrzielorientierte Aufgaben umfaßt, ist hinsichtlich der letztgenannten Aufgaben auf den Lehrplan jener Schulstufe Bedacht zu nehmen, deren erfolgreicher Besuch Mindestvoraussetzung für die Aufnahme in die betreffende Schulart ist.
-(3) Die Arbeitszeit für das standardisierte Untersuchungsverfahren darf höchstens vier Stunden betragen; es darf nicht vor 7.30 Uhr beginnen und hat spätestens um 17.00 Uhr zu enden. Die für die Einführung in das Problem der Aufgabenstellung verwendete Zeit und die für die Beurteilung der Leistungen erforderliche Zeit ist in diese Zeit nicht einzurechnen.
+**Feststellung der körperlichen Eignung im Rahmen der Eignungsprüfung**
+§ 14a. (1) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik eine schulärztliche Untersuchung durchzuführen, in deren Rahmen auch eine Aussage über den Grad etwaiger Sprachfehler und deren Behebbarkeit zu treffen ist. Hilfsbefunde von Fachärzten bzw. von Diplomierten Logopäden können eingeholt werden. Bei unbehebbaren Sprachfehlern ist die körperliche Eignung nicht gegeben.
+(2) Sofern die Feststellung gemäß Abs. 1 ergibt, daß der Aufnahmsbewerber körperlich nicht geeignet ist, ist ihm dies zugleich mit der Bekanntgabe der Gesamtbeurteilung (§ 12 Abs. 4) schriftlich mitzuteilen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12127024","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+
+**3. ABSCHNITT**
+**Aufnahmsprüfung in die 1. Klasse einer berufsbildenden mittleren Schule (mit Ausnahme der Forstfachschule) und in den I. Jahrgang einer berufsbildenden höheren Schule**
+**Umfang der Aufnahmsprüfung**
+§ 15. Die Aufnahmsprüfungen gemäß § 55 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der geltenden Fassung, für die 1. Klasse einer berufsbildenden mittleren Schule mit Ausnahme der Forstfachschule und gemäß § 68 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, und § 12 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, in der geltenden Fassung, für den I. Jahrgang einer berufsbildenden höheren Schule hat zu umfassen:
+- 1. schriftliche Prüfungen,
+- 2. mündliche Prüfungen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12119904","since":"1976-06-05"} -->
+<!-- {"label":"§ 16","id":"NOR12127025","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Durchführung des standardisierten Untersuchungsverfahrens
-§ 16. (1) Der Schulleiter hat die für die ordnungsgemäße Durchführung des standardisierten Untersuchungsverfahrens notwendigen Vorkehrungen, wie die Aufsichtsführung durch Lehrer in jedem Prüfungsraum, zu treffen; dabei ist auf die Zahl der Prüfungskandidaten Bedacht nehmen.
-(2) Die Prüfungskandidaten sind vor Beginn des standardisierten Untersuchungsverfahrens in das Problem der jeweiligen Aufgabenstellung einzuführen.
-(3) Die Prüfungskandidaten sind vor Beginn des standardisierten Untersuchungsverfahrens auf die Folgen des Gebrauches unerlaubter Hilfen gemäß Abs. 4 ausdrücklich hinzuweisen.
-(4) Vorgetäuschte Leistungen (z. B. wegen Gebrauches unerlaubter Hilfen) sind nicht zu beurteilen; in diesem Fall darf sich der Prüfungskandidat dem standardisierten Untersuchungsverfahren im nächstfolgenden Termin nochmals unterziehen.
-(5) Das Verlassen des Prüfungsraumes während des standardisierten Untersuchungsverfahrens ist nur in dringenden Fällen und nur einzeln zu gestatten; das Verlassen jenes Teiles des Schulgebäudes, in dem das Untersuchungsverfahren stattfindet, ist erst nach Ablieferung der Prüfungsarbeit zulässig. Bis zum Abschluß des Prüfungsverfahrens dürfen weder Arbeiten noch Teile davon oder Abschriften aus dem Prüfungsraum fortgenommen werden.
-(6) Jeder Prüfungskandidat hat nach Beendigung der Prüfungsarbeit diese, alle Entwürfe und Aufzeichnungen abzugeben und den Prüfungsraum unverzüglich zu verlassen.
-(7) Über den Verlauf des standardisierten Untersuchungsverfahrens hat der jeweils aufsichtsführende Lehrer ein Protokoll zu führen, in dem Beginn und Ende der Aufsicht, Beginn und Ende der Abwesenheit einzelner Prüfungskandidaten vom Prüfungsraum, der Zeitpunkt der Ablieferung der Prüfungsarbeiten sowie etwaige besondere Vorkommnisse, insbesondere solche nach Abs. 4, zu vermerken sind.
-(8) Jeder Prüfungskandidat hat das standardisierte Untersuchungsverfahren an dem Tag abzuschließen, an dem er damit begonnen hat.
-(9) Tritt während des standardisierten Untersuchungsverfahrens ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf des Untersuchungsverfahrens schwerwiegend beeinträchtigt, so ist dieses unverzüglich abzubrechen. In diesem Falle ist der noch nicht abgeschlossene Teil des Untersuchungsverfahrens im selben Prüfungstermin nachzuholen.
+**Prüfungsgebiete der Aufnahmsprüfung**
+§ 16. (1) Im Rahmen der Aufnahmsprüfung ist eine schriftliche Prüfung abzulegen:
+- 1. in Deutsch,
+- 2. in Lebender Fremdsprache,
+- 3. in Mathematik.
+Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
+(2) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind für die berufsbildenden mittleren Schulen dem Bereich des Lehrstoffes der II. Leistungsgruppe der 4. Klasse der Hauptschule, für die berufsbildenden höheren Schulen dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12119905","since":"1976-06-05"} -->
+<!-- {"label":"§ 17","id":"NOR12127026","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Beurteilung der Leistungen beim standardisierten
-Untersuchungsverfahren
-§ 17. (1) Hinsichtlich der Leistungsbeurteilung des Prüfungskandidaten tritt beim standardisierten Untersuchungsverfahren an die Stelle der Beurteilung der Leistungen in den einzelnen Prüfungsgebieten durch die Prüfer (Einzelbeurteilungen) das Bewertungsergebnis. Grundlage der Bewertung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene geistige Leistungsfähigkeit und spezielle Eignung für die betreffende Schulart. Sofern das Untersuchungsverfahren auch lehrzielorientierte Aufgaben umfaßt, ist die Bewertung der Leistungen überdies die vom Prüfungskandidaten bei der Lösung dieser Aufgaben erwiesene Kenntnis der betreffenden Sachgebiete zugrunde zu legen; hiebei ist auf die Forderung des Lehrplanes jener Schulstufen abzustellen, deren erfolgreicher Besuch Mindestvoraussetzung für die Aufnahme in die betreffende Schulart ist.
-(2) Auf Grund des Bewertungsergebnisses nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden'' oder wegen mangelnder Eignung „nicht bestanden'' hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
-(3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften Prüfungsarbeiten allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
-(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Eignungsuntersuchung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Eignungsuntersuchung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
-(5) Die Gesamtbeurteilung ist in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
+**Auswahl der Aufgabenstellungen, Durchführung der schriftlichen Prüfung und die Verhinderung und Rücktritt des Prüfungskandidaten**
+§ 17. Auf die Auswahl der Aufgabenstellungen, Durchführung der schriftlichen Prüfung und die Verhinderung und den Rücktritt des Prüfungskandidaten von der Aufnahmsprüfung findet § 8, § 9 Abs. 1 bis 9 und § 13 Anwendung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12119906","since":"1976-06-05"} -->
+<!-- {"label":"§ 18","id":"NOR12127027","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Verhinderung und Rücktritt des Prüfungskandidaten
-§ 18. (1) Ist ein Prüfungskandidat an der Ablegung des standardisierten Untersuchungsverfahrens verhindert, darf er das Untersuchungsverfahren in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin nachholen.
-(2) Abs. 1 findet sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat vom standardisierten Untersuchungsverfahren zurücktritt. Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig; die Eignungsuntersuchung ist zu bewerten.
+**Durchführung der mündlichen Prüfung, Arbeitszeit, Dauer der Aufnahmsprüfung, Beurteilung der Leistungen bei der Aufnahmsprüfung und Zeugnis**
+§ 18. (1) Auf die Durchführung der mündlichen Prüfung, die Arbeitszeit, die Dauer der Aufnahmsprüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung und das Zeugnis finden die §§ 34 bis 37 und 39 Anwendung.
+(2) Die Konferenz der Prüfer kann bei Festsetzung des Prüfungsergebnisses für die Aufnahme in eine berufsbildende höhere Schule mit „nicht bestanden“ auf Grund der Leistung des Prüfungskandidaten bei der Aufnahmsprüfung unter Berücksichtigung der bisherigen Schulleistungen feststellen, daß die Aufnahmsprüfung für berufsbildende mittlere Schulen „bestanden“ wurde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12119907","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+<!-- {"label":"§ 19","id":"NOR12127028","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Zeugnis
-§ 19. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über das Bewertungsergebnis des Untersuchungsverfahrens und die Gesamtbeurteilung ein Zeugnis auszustellen.
-(2) Das Zeugnisformular für das Zeugnis über das standardisierte Untersuchungsverfahren ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 2 (Anm.: Anlage nicht darstellbar) zu gestalten.
-(3) In das Zeugnis über das standardisierte Untersuchungsverfahren (Anlage 2) (Anm.: Anlage nicht darstellbar) ist ein Vermerk darüber aufzunehmen, welches der nachstehend angeführten Untersuchungsverfahren verwendet wurde:
-- a) Eignungsuntersuchung für Höhere technische und gewerbliche Lehranstalten (mit Ausnahme der Höheren Lehranstalten für Fremdenverkehrsberufe) und für Höhere land- und forstwirtschaftliche Lehranstalten (mit Ausnahme der Höheren Lehranstalten für Land- und Hauswirtschaft)
-- b) Eignungsuntersuchung für Höhere Lehranstalten für Fremdenverkehrsberufe
-- c) Eignungsuntersuchung für Handelsakademien
-- d) Eignungsuntersuchung für Höhere Lehranstalten für wirtschaftliche Berufe und für Höhere Lehranstalten für Land- und Hauswirtschaft
-- e) Eignungsuntersuchung für technische, gewerbliche und kunstgewerbliche Fachschulen (mit Ausnahme der Fachschulen für Fremdenverkehrsberufe, der Fachschulen für Damenkleidermacher und Fachschulen für Herrenkleidermacher)
-- f) Eignungsuntersuchung für Fachschulen für Fremdenverkehrsberufe
-- g) Eignungsuntersuchung für Fachschulen für Damenkleidermacher und für Fachschulen für Herrenkleidermacher
-- h) Eignungsuntersuchung für Handelsschulen
-- i) Eignungsuntersuchung für die dreijährige Fachschule für wirtschaftliche Berufe
-- j) Eignungsuntersuchung für die zweijährige Hauswirtschaftsschule.
-(4) In das Zeugnis über das standardisierte Untersuchungsverfahren (Anlage 2) (Anm.: Anlage nicht darstellbar) ist ferner ein Vermerk darüber aufzunehmen, daß das positive Bewertungsergebnis („bestanden'') des verwendeten Untersuchungsverfahrens für eine berufsbildende höhere Schule den Prüfungskandidaten auch zur Aufnahme in eine gleichartige berufsbildende mittlere Schule berechtigt.
-(5) Sofern ein Prüfungskandidat das standardisierte Untersuchungsverfahren für eine berufsbildende höhere Schule nicht bestanden hat, das Bewertungsergebnis jedoch zur Aufnahme in eine berufsbildende mittlere Schule berechtigt, ist ihm letzteres zugleich mit der Bekanntgabe der Gesamtbeurteilung der Leistungen gemäß § 17 Abs. 4 mitzuteilen.
+Berechtigungen
+§ 19. (1) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden mittleren Schule sowie die Feststellung gemäß § 18 Abs. 2 gelten als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren Schulen (einschließlich der Forstfachschule).
+(2) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden höheren Schule gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie in die 5. Klasse einer allgemeinbildenden höheren Schule (§§ 30 ff.).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12119908","since":"1994-07-29","amended_by":"BGBl. Nr. 575/1994"} -->
+<!-- {"label":"§ 20","id":"NOR12127029","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
 4. ABSCHNITT
-Feststellung der körperlichen Eignung im Rahmen der Eignungsprüfung an den Anstalten der Lehrerbildung und der Erzieherbildung sowie der
-standardisierten Untersuchungsverfahren
-§ 20. (1) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung und des standardisierten Untersuchungsverfahrens eine schulärztliche Untersuchung durchzuführen.
-(2) Im Rahmen der Feststellung der körperlichen Eignung an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik ist auch eine Aussage über den Grad etwaiger Sprachfehler und deren Behebbarkeit, allenfalls in Zusammenarbeit mit hiefür in Betracht kommenden Lehrern der Schule, zu treffen; Hilfsbefunde von Fachärzten bzw. von Logopäden können eingeholt werden. Bei unbehebbaren Sprachfehlern ist die körperliche Eignung nicht gegeben.
-(3) Sofern die Feststellung gemäß Abs. 1 ergibt, daß der Aufnahmsbewerber körperlich nicht geeignet ist, ist ihm dies zugleich mit der Bekanntgabe der Gesamtbeurteilung (§ 12 Abs. 4, § 17 Abs. 4) schriftlich mitzuteilen.
+Eignungsprüfung an kunstgewerblichen Fachschulen, an höheren
+technischen und gewerblichen Lehranstalten mit besonderen
+Anforderungen in künstlerischer Hinsicht, an kunstgewerblichen
+Meisterschulen und Meisterklassen und an kunstgewerblichen
+Meisterschulen und Meisterklassen für Berufstätige
+§ 20. (1) An den kunstgewerblichen Fachschulen und an den höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht einschließlich ihrer Sonderformen ist eine Eignungsprüfung durchzuführen. Diese Prüfung dient der Feststellung, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
+(2) Hat der Aufnahmsbewerber auch eine Aufnahmsprüfung gemäß den §§ 15 bis 18 abzulegen, ist die Eignungsprüfung gemeinsam mit der Aufnahmsprüfung durchzuführen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12119909","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
@@ -292,17 +267,17 @@ Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
 (5) Die dem Prüfungskandidaten im Rahmen der mündlichen Prüfung gestellten Aufgaben sind im Prüfungsprotokoll zu vermerken.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12119914","since":"1975-06-05"} -->
+<!-- {"label":"§ 26","id":"NOR12127030","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Dauer der Aufnahmsprüfung
-§ 26. Die Aufnahmsprüfung ist an zwei aufeinanderfolgenden Tagen durchzuführen. Am ersten Tag ist die schriftliche Prüfung, am zweiten Tag die mündliche Prüfung durchzuführen. Die schriftliche Prüfung und die mündliche Prüfung darf jeweils nicht vor 7.30 Uhr beginnen und hat spätestens um 17.00 Uhr zu enden.
+**Dauer der Aufnahmsprüfung**
+§ 26. Die schriftliche Prüfung ist an einem Tag durchzuführen, wobei zwischen den schriftlichen Teilprüfungen eine angemessene Pause vorzusehen ist. Die mündliche Prüfung kann am Tag der schriftlichen Prüfung oder an dem der schriftlichen Prüfung folgenden Tag stattfinden. Die schriftliche und die mündliche Prüfung dürfen jeweils nicht vor 7.30 Uhr beginnen und haben spätestens um 17.00 Uhr zu enden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12119915","since":"1975-06-05"} -->
+<!-- {"label":"§ 27","id":"NOR12127031","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Beurteilung der Leistungen bei der Aufnahmsprüfung
-§ 27. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilungen der Leistung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2 und 5 bis 7, des § 14, des § 15 Abs. 1 lit. a und b und Abs. 2 bis 4, des § 16 Abs. 1 Z 1 und 4 und Abs. 2 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen Anwendung.
-(2) Der Gesamtbeurteilung der Leistungen des Prüfungskandidaten sind die Einzelbeurteilungen (Abs. 1) zugrunde zu legen. Die Aufnahmsprüfung ist „bestanden'', wenn die Einzelbeurteilungen zumindest mit „Genügend'' festgesetzt werden. Die Aufnahmsprüfung ist „nicht bestanden'', wenn auch nur eine Einzelbeurteilung mit „Nicht genügend'' festgesetzt wird.
+**Beurteilung der Leistungen bei der Aufnahmsprüfung**
+§ 27. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilungen der Leistung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2 und 5 bis 7, des § 14, des § 15 Abs. 1 lit. a und b und Abs. 2 bis 4, des § 16 Abs. 1 Z 1 und 4 und Abs. 2 sowie § 23a der Leistungsbeurteilungsverordnung Anwendung.
+(2) Der Gesamtbeurteilung der Leistungen des Prüfungskandidaten sind die Einzelbeurteilungen (Abs. 1) zugrunde zu legen. Die Aufnahmsprüfung ist „bestanden“, wenn die Einzelbeurteilungen zumindest mit „Genügend“ festgesetzt werden. Die Aufnahmsprüfung ist „nicht bestanden“, wenn auch nur eine Einzelbeurteilung mit „Nicht genügend“ festgesetzt wird.
 (3) Dem Prüfungskandidaten ist die Gesamtbeurteilung seiner Leistungen bekanntzugeben. Hat er die Aufnahmsprüfung bestanden und wird er in die Schule, an der er die Prüfung abgelegt hat, aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat er die Aufnahmsprüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben. Ferner ist dem Prüfungskandidaten die Gesamtbeurteilung schriftlich bekanntzugeben, wenn er die Aufnahmsprüfung bestanden hat, aber nicht die Aufnahme in die Schule anstrebt, an der er die Prüfung abgelegt hat.
 (4) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Schulleiter und von den Prüfern zu unterfertigen.
 
@@ -320,23 +295,24 @@ Beurteilung der Leistungen bei der Aufnahmsprüfung
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12119918","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+<!-- {"label":"§ 30","id":"NOR12127032","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
 **6. ABSCHNITT**
 **Aufnahmsprüfung in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium und das Realgymnasium für Berufstätige an der Theresianischen Militärakademie**
 **Umfang der Aufnahmsprüfung**
-§ 30. Die Aufnahmsprüfung gemäß § 40 Abs. 3 bis 6 des Schulorganisationsgesetzes in das Oberstufenrealgymnasium sowie in das Aufbaugymnasium und das Aufbaurealgymnasium hat zu umfassen:
-- a) schriftliche Prüfungen,
-- b) mündliche Prüfungen.
+§ 30. Die Aufnahmsprüfung gemäß § 40 Abs. 3 bis 6 des Schulorganisationsgesetzes in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium und das Realgymnasium für Berufstätige an der Theresianischen Militärakademie hat zu umfassen:
+- 1. schriftliche Prüfungen,
+- 2. mündliche Prüfungen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12119919","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+<!-- {"label":"§ 31","id":"NOR12127033","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Prüfungsgebiete der Aufnahmsprüfung
-§ 31. (1) Im Rahmen der Aufnahmsprüfung ist jeweils eine schriftliche und eine mündliche Prüfung abzulegen:
-- a) in Deutsch,
-- b) in Lebender Fremdsprache,
-- c) in Mathematik.
+**Prüfungsgebiete der Aufnahmsprüfung**
+§ 31. (1) Im Rahmen der Aufnahmsprüfung ist eine schriftliche Prüfung abzulegen:
+- 1. in Deutsch,
+- 2. in Lebender Fremdsprache,
+- 3. in Mathematik.
+Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
 (2) Im Rahmen der Aufnahmsprüfung ist jeweils eine mündliche Prüfung in den nicht in Abs. 1 genannten Unterrichtsgegenständen, ausgenommen Leibesübungen und Werkerziehung, abzulegen.
 (3) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen. Die Aufgaben für die mündliche Prüfung gemäß Abs. 2 sind dem Lehrstoff der 4. Klasse der Hauptschule zu entnehmen, wobei Aufgabenstellungen mit gehobenem Schwierigkeitsgrad zu wählen sind.
 
@@ -374,10 +350,10 @@ Prüfungsgebiete der Aufnahmsprüfung
 § 36. Hinsichtlich der Dauer der Aufnahmsprüfung findet § 26 Anwendung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12119925","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+<!-- {"label":"§ 37","id":"NOR12127034","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
 **Beurteilung der Leistungen bei der Aufnahmsprüfung**
-§ 37. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2 und 5 bis 7, des § 14, des § 15 Abs. 1 lit. a und b und Abs. 2 bis 4, des § 16 Abs. 1 Z 1, 2, 4 und Abs. 2 der Verordnung, BGBl. Nr. 371/1974, über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen Anwendung.
+§ 37. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2 und 5 bis 7, des § 14, des § 15 Abs. 1 lit. a und b und Abs. 2 bis 4, des § 16 Abs. 1 Z 1, 2 und 4 und Abs. 2 und § 23a der Leistungsbeurteilungsverordnung Anwendung.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
 (3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
 (4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat er die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
@@ -397,10 +373,10 @@ Prüfungsgebiete der Aufnahmsprüfung
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12119928","since":"1989-08-05","amended_by":"BGBl. Nr. 396/1989"} -->
+<!-- {"label":"§ 40","id":"NOR12127035","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Übergangsbestimmung
-§ 40. Aufnahmsbewerber, die noch die zweizügige Hauptschule abgeschlossen haben, haben die Aufnahmsprüfung nur insoweit abzulegen, als der gute Gesamterfolg im Sinne des § 30 Abs. 1 des Schulunterrichtsgesetzes in der Fassung BGBl. Nr. 139/1974 nicht erreicht worden ist.
+Berechtigungen
+§ 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12119929","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
@@ -518,23 +494,24 @@ Thorax (Cor und Pulmo)
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12119940","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 52","id":"NOR12127036","since":"1997-04-01"} -->
 
-9. ABSCHNITT
-Aufnahmsprüfung in die Forstfachschule
-Umfang der Aufnahmsprüfung
+**9. ABSCHNITT**
+**Aufnahmsprüfung in die Forstfachschule**
+**Umfang der Aufnahmsprüfung**
 § 52. Die Aufnahmsprüfung in die Forstfachschule hat zu umfassen:
-- a) schriftliche Prüfungen,
-- b) mündliche Prüfungen.
+- 1. schriftliche Prüfungen,
+- 2. mündliche Prüfungen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12119941","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 53","id":"NOR12127037","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
-Prüfungsgebiete der Aufnahmsprüfung
-§ 53. (1) Im Rahmen der Aufnahmsprüfung in die Forstfachschule ist jeweils eine schriftliche und eine mündliche Prüfung abzulegen:
-- a) in Deutsch,
-- b) in Rechnen.
-(2) Die schriftliche und die mündliche Prüfung in Rechnen und die schriftliche Prüfung in Deutsch ist nicht abzulegen, wenn der Aufnahmsbewerber den Ersten Klassenzug der Hauptschule oder eine allgemeinbildende höhere Schule besucht hat und das Jahreszeugnis der vierten Stufe im Pflichtgegenstand Mathematik bzw. im Pflichtgegenstand Deutsch keine schlechtere Note als „Gut'' enthält.
+**Prüfungsgebiete der Aufnahmsprüfung**
+§ 53. (1) Im Rahmen der Aufnahmsprüfung in die Forstfachschule ist eine schriftliche Prüfung abzulegen:
+- 1. in Deutsch,
+- 2. in Rechnen.
+Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
+(2) Die schriftliche Prüfung in Deutsch und die schriftliche Prüfung in Rechnen sind nicht abzulegen, wenn der Aufnahmsbewerber die Polytechnische Schule in der 9. Schulstufe oder die Unterrichtsgegenstände Deutsch und Mathematik in der 4. Klasse der Hauptschule in der I. oder II. Leistungsgruppe oder in der 4. Klasse der allgemeinbildenden höheren Schule erfolgreich besucht hat.
 (3) Die schriftliche Prüfung in Deutsch besteht aus einem Aufsatz mit berufsbezogener Themenstellung. Sie dient der Feststellung, ob der Aufnahmsbewerber über berufsadäquate Interessen, Einstellungen, Motivationen und Einfallsreichtum verfügt. Die Arbeitszeit hat eine Stunde zu betragen.
 (4) Die schriftliche Prüfung in Rechnen hat zwei bis vier voneinander unabhängige Aufgaben zu umfassen. Sie dient bei jeweils berufsbezogener Aufgabenstellung der Feststellung der Fähigkeit, mathematische Gesetzmäßigkeiten (von Zahlen und Raumgebilden) zu erkennen, und der Feststellung der Sicherheit und Geläufigkeit im Zahlenrechnen. Die Arbeitszeit hat eine Stunde zu betragen.
 (5) Die mündliche Prüfung in Deutsch und die mündliche Prüfung in Rechnen dient der ergänzenden Beurteilung der bei der schriftlichen Prüfung festzustellenden Fähigkeiten.
@@ -546,26 +523,20 @@ Prüfungsgebiete der Aufnahmsprüfung
 § 54. Auf die Auswahl der Aufgabenstellungen, die Durchführung der schriftlichen und der mündlichen Prüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung, die Verhinderung und den Rücktritt des Prüfungskandidaten und das Zeugnis finden die §§ 8 bis 14 Anwendung, § 10 jedoch nur insoweit, als er sich auf die mündliche Prüfung bezieht, § 12 Abs. 1 mit der Einschränkung, daß die dort angeführten Bestimmungen des § 12 Abs. 1 Z 4 und des § 13 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen nicht anzuwenden sind.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12119943","since":"1994-07-29","amended_by":"BGBl. Nr. 575/1994"} -->
+<!-- {"label":"§ 55","id":"NOR12127038","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
 
 **10. ABSCHNITT**
 **Inkrafttreten**
 § 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
 (2) § 5a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 575/1994 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
+(3) § 1, § 2, der Entfall des § 3 samt Überschrift, § 4, § 5 Abs. 1 und 2, § 12 Abs. 1, § 14a samt Überschrift, der 3. und der
+4. Abschnitt, § 26, § 27 Abs. 1, die Überschrift des 6. Abschnittes, § 30, § 31 Abs. 1, § 37 Abs. 1, § 40 samt Überschrift, § 52, § 53 Abs. 1 und 2 und § 55 Abs. 3 sowie der Entfall der Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 110/1997 treten mit 1. April 1997 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12119944","since":"1975-06-05"} -->
 
 **Anlage 1**
 /Dokumente/Bundesnormen/NOR12119944/image001.png
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12119945","since":"1978-04-14"} -->
-
-Anlage 2
-------------
-(Anm.: Anlage (Zeugnis) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12119946","since":"1975-06-05"} -->
