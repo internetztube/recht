@@ -420,10 +420,10 @@ language_status: "official"
 - 2. bei ihm nachträglich Umstände eintreten oder bekannt werden, die seine Wählbarkeit (§ 21) ausschließen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12115783","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 45","id":"NOR40059673","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Datenschutz im Wahlverfahren**
-§ 45. (1) Die Wahlbehörden sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten, nämlich Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte) des Kammerzugehörigen sowie den Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter) zu ermitteln und zu verarbeiten.
+§ 45. (1) Die Wahlbehörden sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten, nämlich Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte) des Kammerzugehörigen sowie den Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter) zu ermitteln und zu verarbeiten.
 (2) Die Wahlbehörden sind berechtigt, die in Abs. 1 genannten Daten, mit Ausnahme der Staatsangehörigkeit, an die Arbeiterkammer zu übermitteln. Die Arbeiterkammer ist verpflichtet, den Wahlbehörden die in der ständigen Mitgliederevidenz der Arbeiterkammer (§ 17a) verzeichneten Daten zur Verfügung zu stellen.
 (3) Das Wahlbüro ist verpflichtet, auf Verlangen und gegen Ersatz der Kosten den wahlwerbenden Gruppen, die einen gültigen Wahlvorschlag eingebracht haben, die Namen der in der vorläufigen Wählerliste enthaltenen Wahlberechtigten, deren Geburtsdaten, Wohnanschriften und Beschäftigungsorte zu übermitteln, auf Verlangen auch in Form von Datenträgern. Eine Weitergabe dieser Daten durch die wahlwerbenden Gruppen ist verboten.
 
@@ -969,12 +969,12 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (5) Die Arbeiterkammern und die Bundesarbeitskammer haben in den sie betreffenden Aufsichtsverfahren Parteistellung, unbeschadet einer allfälligen Parteistellung weiterer betroffener Personen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12115795","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 92","id":"NOR40059674","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Abschnitt 12**
 **Schlußbestimmungen**
 **Datenschutz**
-§ 92. (1) Die Arbeiterkammern und die Bundesarbeitskammer sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, persönliche, auf das Arbeits- oder Beschäftigungsverhältnis bezogene Daten der kammerzugehörigen Arbeitnehmer zu ermitteln und zu verarbeiten. Zu diesen Daten zählen insbesondere die in § 17a angeführten Daten.
+§ 92. (1) Die Arbeiterkammern und die Bundesarbeitskammer sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, ermächtigt, persönliche, auf das Arbeits- oder Beschäftigungsverhältnis bezogene Daten der kammerzugehörigen Arbeitnehmer zu ermitteln und zu verarbeiten. Zu diesen Daten zählen insbesondere die in § 17a angeführten Daten.
 (2) Die Übermittlung von Daten zwischen Arbeiterkammern oder zwischen Arbeiterkammern und Bundesarbeitskammer ist zulässig.
 (3) Die Arbeiterkammern und die Bundesarbeitskammer sind berechtigt, die zur Vertretung der Arbeitnehmerinteressen erforderlichen Daten im Sinne des Datenschutzgesetzes an kollektivvertragsfähige freiwillige Berufsvereinigungen zu übermitteln. Diese dürfen die übermittelten Daten nicht weitergeben.
 
