@@ -619,6 +619,18 @@ language_status: "official"
 **Beitragsgrundlage bei bisheriger freiwilliger Rentenversicherung.**
 § 521. Für Personen, die nach den bisherigen Bestimmungen in einer Rentenversicherung selbst- oder weiterversichert waren und gemäß § 515 Abs. 1 Z. 2 als Weiterversicherte gelten, ist die Beitragsgrundlage – unbeschadet des § 76 Abs. 2 – der Betrag, der der Höhe des im letzten Beitragszeitraum vor dem 1. Jänner 1956 entrichteten Beitrages unter Berücksichtigung der Beitragssätze nach § 77 entspricht.
 
+## § 522b
+<!-- {"label":"§ 522b","id":"NOR12094127","since":"1957-01-01","amended_by":"BGBl. Nr. 266/1956"} -->
+
+§ 522b. (1) In Fällen der Wanderversicherung ist für die Bemessung der Gesamtleistung jene Bemessungsvorschrift des § 522a anzuwenden, die für den Zweig der Pensionsversicherung gilt, deren Träger die Gesamtleistung zu erbringen hat. Der sich ergebende Mehrbetrag an Rente geht im gleichen Verhältnis zu Lasten der beteiligten Versicherungsträger, in dem sie die nach den bisherigen Vorschriften bemessene Rentenleistung getragen haben.
+(2) Abs. 1 gilt nicht, wenn in der Gesamtleistung eine Teilleistung enthalten ist, die nach § 522a Abs. 4 von der Bemessung auszunehmen ist. In diesen Fällen ist auf den anderen Teil der Gesamtleistung die Bemessungsvorschrift des § 522a anzuwenden, die für den Zweig der Pensionsversicherung gilt, aus dem die Teilleistung gewährt wird. Der Mehrbetrag an Rente geht zu Lasten des Versicherungsträgers dieses Zweiges.
+
+## § 522c
+<!-- {"label":"§ 522c","id":"NOR12094128","since":"1957-01-01","amended_by":"BGBl. Nr. 266/1956"} -->
+
+§ 522c. (1) Die nach den Bestimmungen des § 522a zu bemessenden Renten sind in der Pensionsversicherung der Angestellten und in der knappschaftlichen Pensionsversicherung vom 1. Jänner 1957 an, in der Pensionsversicherung der Arbeiter von dem Tag an zu gewähren, der unter Bedachtnahme auf die Gesamtlage des Bundeshaushaltes, frühestens jedoch mit 1. Jänner 1958, durch Verordnung des Bundesministeriums für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen festzusetzen ist; die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
+(2) In der Pensionsversicherung der Arbeiter sind vom 1. Jänner 1957 an bis zu dem nach Abs. 1 durch Verordnung festzusetzenden Zeitpunkt die nach den bisherigen Vorschriften gebührenden Renten (§ 522a Abs. 3) um zwei Drittel des Mehrbetrages zu erhöhen, der sich bei Anwendung des § 522a Abs. 2 oder des § 522b Abs. 1 ergeben würde; hiezu tritt der sich aus der Erhöhung allfälliger Kinderzuschüsse nach § 522a Abs. 6 ergebende Mehrbetrag.
+
 ## § 523
 <!-- {"label":"§ 523","id":"NOR12094138","since":"1956-01-01"} -->
 
