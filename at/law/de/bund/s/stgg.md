@@ -70,6 +70,12 @@ Das bestehende Gesetz vom 27. October 1862 (Reichs-Gesetz-Blatt Nr. 88) zum Schu
 
 Artikel 10. Das Briefgeheimniß darf nicht verletzt und die Beschlagnahme von Briefen, außer dem Falle einer gesetzlichen Verhaftung oder Haussuchung, nur in Kriegsfällen oder auf Grund eines richterlichen Befehles in Gemäßheit bestehender Gesetze vorgenommen werden.
 
+## Art. 10a
+<!-- {"label":"Art. 10a","id":"NOR12007934","since":"1975-01-01","amended_by":"BGBl. Nr. 8/1974"} -->
+
+Artikel 10a. Das Fernmeldegeheimnis darf nicht verletzt werden.
+Ausnahmen von der Bestimmung des vorstehenden Absatzes sind nur auf Grund eines richterlichen Befehles in Gemäßheit bestehender Gesetze zulässig.
+
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12000051","since":"1867-12-23"} -->
 
