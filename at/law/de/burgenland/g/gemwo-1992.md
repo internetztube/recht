@@ -1,0 +1,1220 @@
+---
+title: "Gemeindewahlordnung 1992"
+short: "GemWO 1992"
+type: "landesrecht"
+first_published: "LGBl. Nr. 54/1992"
+source_id: "10000304"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Gemeindewahlordnung 1992
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG12004384","since":"1992-07-01"} -->
+
+**I. Hauptstück**
+**Allgemeines**
+**§ 1**
+**Anwendungsbereich**
+(1) Die Mitglieder des Gemeinderates und Gemeindevorstandes (Stadtsenates) sowie der Bürgermeister sind in allen Gemeinden des Landes nach den Bestimmungen dieses Gesetzes zu wählen.
+(2) Die Mitglieder des Gemeinderates werden von der Gesamtheit der Wahlberechtigten der Gemeinde auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes gewählt.
+(3) Der Bürgermeister wird außer in den Fällen des Abs. 4 von der Gesamtheit der Wahlberechtigten der Gemeinde auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Mehrheitswahlrechtes gewählt.
+(4) Der Bürgermeister wird in folgenden Fällen vom Gemeinderat aus der Mitte seiner Mitglieder gewählt:
+- 1. wenn kein Wahlvorschlag für die Wahl des Bürgermeisters kundzumachen ist (§ 44 Abs. 6);
+- 2. wenn nur ein Wahlvorschlag für die Wahl des Bürgermeisters kundzumachen ist und der Wahlwerber nicht nach § 72 Abs. 5 als zum Bürgermeister gewählt gilt (§ 72 Abs. 6);
+- 3. wenn auf keine wahlwerbende Partei eines Wahlwerbers für die Wahl des Bürgermeisters ein Mandat zum Gemeinderat entfällt (§ 72 Abs. 7);
+- 4. wenn beide Wahlwerber, zwischen denen eine engere Wahl stattfindet, darauf verzichten, sich dieser Wahl zu stellen oder zwischen dem Tag der ersten Wahl und dem Tag der engeren Wahl sterben (§ 73 Abs. 5 und 6);
+- 5. wenn das Mandat des Bürgermeisters innerhalb eines Jahres vor dem frühestmöglichen Wahltag der allgemeinen Wahlen des Gemeinderates und des Bürgermeisters endet (§ 77 Abs. 3).
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG12004385","since":"1992-07-01"} -->
+
+**II. Hauptstück**
+**Wahl des Gemeinderates und des Bürgermeisters**
+**1. Abschnitt**
+**Wahlsprengel, Wahlausschreibung**
+**§ 2**
+**Wahlsprengel**
+(1) Gemeinden mit mehr als 500 Einwohnern und Gemeinden mit großer räumlicher Ausdehnung können nach Bedarf in zwei oder mehrere Wahlsprengel eingeteilt werden.
+(2) Für jeden Ortsverwaltungsteil (§ 1 Abs. 3 Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965, in der jeweils geltenden Fassung) und jeden Stadtbezirk (§ 2 Abs. 2 Eisenstädter Stadtrecht, LGBl. Nr. 38/1965, in der jeweils geltenden Fassung bzw. Ruster Stadtrecht, LGBl. Nr. 39/1965, in der jeweils geltenden Fassung) ist wenigstens ein Wahlsprengel einzurichten.
+(3) Die Festsetzung und Abgrenzung der Wahlsprengel ist vom Bürgermeister vorzunehmen. Die Anzahl der Wahlsprengel und die Bezeichnung derselben sind mit der Kundmachung der Verordnung der Landesregierung über die Wahlausschreibung (§ 3 Abs. 4) zu verlautbaren.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG12004386","since":"1992-07-01"} -->
+
+**§ 3**
+**Wahlausschreibung, Wahltag, Stichtag**
+(1) Die Wahlen des Gemeinderates und des Bürgermeisters sind von der Landesregierung durch Verordnung im Landesgesetzblatt auszuschreiben. Als Tag der Wahlausschreibung gilt der Tag der Herausgabe des betreffenden Stückes des Landesgesetzblattes.
+(2) Die Verordnung über die Wahlausschreibung hat zu enthalten:
+- 1. den Wahltag; dieser ist auf einen Sonntag oder anderen öffentlichen Ruhetag festzusetzen. Der Wahltag für die allgemeinen Gemeinderatswahlen darf nicht mehr als vier Wochen vor oder nach dem Ablauf von fünf Jahren nach den letzten allgemeinen Gemeinderatswahlen liegen;
+- 2. den Stichtag; dieser muß mindestens zehn Wochen vor dem Wahltag liegen. Er darf aber nicht vor dem Tag der Wahlausschreibung liegen;
+- 3. den Tag der engeren Wahl des Bürgermeisters nach § 73; dieser darf nicht mehr als drei Wochen nach dem Wahltag liegen und muß ebenfalls ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
+(3) Die Wahl des Gemeinderates und des Bürgermeisters ist gleichzeitig durchzuführen, soweit sich aus den §§ 44 Abs. 6, 72 Abs. 6 und 7, 73 Abs. 5 und 6 sowie 77 Abs. 1 zweiter Satz und Abs. 3 nicht anderes ergibt.
+(4) Die Verordnung der Landesregierung über die Wahlausschreibung ist in den Gemeinden durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG12004387","since":"1992-07-01"} -->
+
+**2. Abschnitt**
+**Wahlbehörden**
+**§ 4**
+**Durchführung und Leitung der Wahlen**
+(1) Zur Durchführung und Leitung der Wahlen sind die örtlichen und überörtlichen Wahlbehörden berufen.
+(2) Die Wahlbehörden haben die Geschäfte zu besorgen, die ihnen nach diesem Gesetz zukommen. Sie entscheiden auch in allen Fragen, die sich in ihrem Bereich über das Wahlrecht und dessen Ausübung oder sonst bei der Durchführung der Wahl ergeben. Die Wahlleiter haben neben den ihnen durch dieses Gesetz ausdrücklich übertragenen Aufgaben auch die Sitzungen der Wahlbehörden vorzubereiten und deren Beschlüsse durchzuführen.
+(3) Den Wahlbehörden werden durch den Wahlleiter die notwendigen Hilfskräfte und Hilfsmittel aus dem Stande des Amtes, dem er vorsteht oder von dessen Vorstand er bestellt wird, zugewiesen.
+(4) Die Mitglieder der Wahlbehörden dürfen nur einer Wahlbehörde angehören.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG40012265","since":"1992-07-01"} -->
+
+**§ 5**
+**Örtliche Wahlbehörden**
+(1) Örtliche Wahlbehörden sind die Gemeindewahlbehörden, die Sprengelwahlbehörden und die Sonderwahlbehörden. Sie bleiben im Amt bis zur Ausschreibung
+- 1. der nächsten allgemeinen Wahlen des Gemeinderates und des Bürgermeisters oder
+- 2. der zweitnächsten allgemeinen Wahlen des Gemeinderates und des Bürgermeisters, wenn infolge vorzeitiger Auflösung des Gemeinderates oder aus sonstigen Gründen in dem Jahr, in dem die allgemeinen Wahlen des Gemeinderates und des Bürgermeisters vorgenommen werden oder im Vorjahr eine Neuwahl des Gemeinderates durchgeführt wurde.
+(2) Die Wahlbehörden bestehen aus einem Vorsitzenden als Wahlleiter oder seinem Stellvertreter sowie einer Anzahl von Beisitzern. Für jeden Beisitzer ist für den Fall seiner Verhinderung ein Ersatzmitglied zu berufen.
+(3) Das Amt des Mitgliedes einer örtlichen Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, der im Amtsbereich der Gemeindewahlbehörde seinen Wohnsitz hat.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG12004388","since":"1992-07-01"} -->
+
+**§ 6**
+**Gemeindewahlbehörden**
+(1) Für jede Gemeinde ist eine Gemeindewahlbehörde zu bilden.
+(2) Die Gemeindewahlbehörde besteht aus dem Bürgermeister oder einem von ihm zu bestellenden ständigen Vertreter als Vorsitzenden und Gemeindewahlleiter sowie aus sechs Beisitzern.
+(3) Die Mitglieder (Ersatzmitglieder) der Gemeindewahlbehörde müssen in der Gemeinde wahlberechtigt sein. Dies gilt nicht für den Regierungskommissär (§ 86 Burgenländische Gemeindeordnung) als Vorsitzenden und Gemeindewahlleiter.
+(4) Der Bürgermeister hat für den Fall der vorübergehenden Verhinderung des Gemeindewahlleiters einen Stellvertreter zu bestellen.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG12004389","since":"1992-07-01"} -->
+
+**§ 7**
+**Sprengelwahlbehörden**
+(1) In Gemeinden, die in Wahlsprengel eingeteilt sind, ist für jeden Wahlsprengel eine Sprengelwahlbehörde zu bilden. Die Gemeindewahlbehörde kann in einem Wahlsprengel auch die Geschäfte der Sprengelwahlbehörde versehen.
+(2) Die Sprengelwahlbehörde besteht aus dem vom Bürgermeister zu bestellenden Vorsitzenden als Sprengelwahlleiter sowie aus drei Beisitzern.
+(3) Die Mitglieder der Sprengelwahlbehörde müssen in der Gemeinde wahlberechtigt sein.
+(4) Der Bürgermeister hat für den Fall der vorübergehenden Verhinderung des Sprengelwahlleiters einen Stellvertreter zu bestellen.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG12004390","since":"1992-07-01"} -->
+
+**§ 8**
+**Sonderwahlbehörden**
+(1) Für jede Gemeinde ist wenigstens eine Sonderwahlbehörde zu bilden. Die Festsetzung der Anzahl und Abgrenzung des Tätigkeitsbereiches der Sonderwahlbehörden ist vom Bürgermeister vorzunehmen und mit der Kundmachung der Verordnung der Landesregierung über die Wahlausschreibung (§ 3 Abs. 4) zu verlautbaren. Die Sonderwahlbehörden dürfen den örtlichen Wirkungsbereich der Gemeinde nicht überschreiten.
+(2) Die Sonderwahlbehörde besteht aus dem vom Bürgermeister zu bestellenden Vorsitzenden als Sonderwahlleiter sowie aus drei Beisitzern.
+(3) Die Mitglieder der Sonderwahlbehörde müssen in der Gemeinde wahlberechtigt sein.
+(4) Der Bürgermeister hat für den Fall der vorübergehenden Verhinderung des Sonderwahlleiters einen Stellvertreter zu bestellen.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG12004391","since":"1992-07-01"} -->
+
+**§ 9**
+**Überörtliche Wahlbehörden**
+(1) Überörtliche Wahlbehörden sind die Bezirkswahlbehörden und die Landeswahlbehörde.
+(2) Die für die Wahl des Landtages eingesetzten Bezirkswahlbehörden und die für die Wahl des Landtages eingesetzte Landeswahlbehörde haben auch als Bezirkswahlbehörden bzw. Landeswahlbehörde für die nach diesem Gesetz durchzuführenden Wahlen zu fungieren.
+(3) Den Bezirkswahlbehörden obliegt die Aufsicht über die Gemeinde-, Sprengel- und Sonderwahlbehörden. Die Landeswahlbehörde führt die Oberaufsicht über alle Wahlbehörden.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG12004392","since":"1992-07-01"} -->
+
+**§ 10**
+**Frist zur Bestellung der Sprengelwahlleiter, der Sonderwahlleiter, des ständigen Vertreters und der Stellvertreter, Angelobung, Wirkungskreis der Wahlleiter**
+(1) Die Sprengelwahlleiter, die Sonderwahlleiter und der nach § 6 Abs. 2 zu bestellende ständige Vertreter sowie alle für den Fall einer vorübergehenden Verhinderung zu berufenden Stellvertreter der Wahlleiter sind spätestens am achten Tag nach dem Stichtag zu ernennen.
+(2) Vor Antritt ihres Amtes haben die gemäß Abs. 1 ernannten Organe über Aufforderung desjenigen, der ihre Bestellung vorgenommen hat oder eines von diesem Beauftragten, durch die Worte „Ich gelobe“ strenge Unparteilichkeit und gewissenhafte Erfüllung ihrer Pflichten zu geloben.
+(3) Bis zur Konstituierung der Wahlbehörden haben die Wahlleiter (Stellvertreter) alle unaufschiebbaren Geschäfte, die diesen Wahlbehörden obliegen, zu besorgen und insbesondere auch Eingaben entgegenzunehmen.
+(4) Nach der Konstituierung der Wahlbehörden haben deren Vorsitzende (Stellvertreter) ihre bisherigen Verfügungen den Wahlbehörden zur Kenntnis zu bringen und sodann alle Geschäfte zu führen, die nicht den Wahlbehörden selbst gemäß § 4 Abs. 2 zur Entscheidung vorbehalten sind.
+(5) Den Organen, welche Sprengelwahlleiter, Sonderwahlleiter, ständige Vertreter oder für den Fall der Verhinderung bestimmte Stellvertreter in den Wahlbehörden bestellen können, steht es jederzeit frei, die Berufenen aus der Wahlbehörde zurückzuziehen und durch neue ersetzen zu lassen.
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG12004393","since":"1992-07-01"} -->
+
+**§ 11**
+**Zusammensetzung der örtlichen Wahlbehörden**
+(1) Die Beisitzer und Ersatzmitglieder der Gemeinde-, Sprengel- und Sonderwahlbehörden werden aufgrund von Vorschlägen der wahlwerbenden Parteien unter sinngemäßer Anwendung des § 70 nach ihrer bei der letzten Landtagswahl vor Ausschreibung der allgemeinen Wahlen des Gemeinderates und des Bürgermeisters im Bereich der jeweiligen Gemeinde festgestellten Stärke von der Bezirkswahlbehörde berufen.
+(2) Spätestens am zehnten Tag nach dem Stichtag haben die wahlwerbenden Parteien ihre Vorschläge über die gemäß Abs. 1 zu bestellenden Beisitzer und Ersatzmitglieder der neu zu bildenden Gemeinde-, Sprengel- und Sonderwahlbehörden an den Bezirkswahlleiter zu erstatten.
+(3) Verspätet einlangende Eingaben bleiben unberücksichtigt. Innerhalb der gesetzlichen Frist können Anträge jederzeit ergänzt, geändert oder zurückgezogen werden.
+(4) Wird ein Vorschlag auf Berufung von Beisitzern (Ersatzmitgliedern) nicht rechtzeitig erstattet oder ergänzt, so hat die Bezirkswahlbehörde die erforderliche Zahl von Beisitzern (Ersatzmitgliedern) nach eigenem Ermessen unter Berücksichtigung der Stärkeverhältnisse der wahlwerbenden Parteien zu berufen.
+(5) Scheiden aus einer örtlichen Wahlbehörde Beisitzer (Ersatzmitglieder) aus oder üben sie ihr Amt aus irgend einem Grunde, ausgenommen die vorübergehende Verhinderung, nicht aus, so sind die wahlwerbenden Parteien, die den Vorschlag für deren Berufung erstattet haben, aufzufordern, binnen einer Frist von drei Tagen neue Vorschläge einzubringen. Auch steht es den wahlwerbenden Parteien, die Vorschläge für die Berufung von Beisitzern und Ersatzmitgliedern erstattet haben, jederzeit frei, die Berufenen aus der Wahlbehörde zurückzuziehen und durch neue ersetzen zu lassen.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG12004394","since":"1992-07-01"} -->
+
+**§ 12**
+**Kundmachung der Zusammensetzung**
+Die Zusammensetzung der Landeswahlbehörde und Bezirkswahlbehörden ist vom Landeswahlleiter im Landesamtsblatt für das Burgenland zu verlautbaren. Die Zusammensetzung der Gemeinde-, Sprengel- und Sonderwahlbehörden ist in den Gemeinden vom Bürgermeister durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"LBG12004395","since":"1992-07-01"} -->
+
+**§ 13**
+**Konstituierung der örtlichen Wahlbehörden**
+(1) Spätestens am 21. Tag nach dem Stichtag haben die von ihren Vorsitzenden einzuberufenden örtlichen Wahlbehörden ihre konstituierende Sitzung abzuhalten.
+(2) In dieser Sitzung haben die Beisitzer und Ersatzmitglieder vor Antritt ihres Amtes über Aufforderung des Vorsitzenden der Wahlbehörde durch die Worte „Ich gelobe“ strenge Unparteilichkeit und gewissenhafte Erfüllung ihrer Pflichten zu geloben.
+
+## § 14
+<!-- {"label":"§ 14","id":"LBG12004396","since":"1992-07-01"} -->
+
+**§ 14**
+**Beschlußfähigkeit der örtlichen Wahlbehörden**
+(1) Die örtlichen Wahlbehörden sind beschlußfähig, wenn der Vorsitzende oder sein Stellvertreter und wenigstens zwei Drittel der Beisitzer oder Ersatzmitglieder anwesend sind.
+(2) Die örtlichen Wahlbehörden entscheiden mit Stimmenmehrheit. Der Vorsitzende stimmt nicht mit. Bei Stimmengleichheit gilt jedoch die Anschauung als zum Beschluß erhoben, der er beitritt.
+(3) Ersatzmitglieder werden bei der Beschlußfähigkeit und bei der Abstimmung nur dann berücksichtigt, wenn die Beisitzer, für die sie als Ersatzmitglieder bestellt sind, an der Ausübung ihres Amtes verhindert sind.
+
+## § 15
+<!-- {"label":"§ 15","id":"LBG12004397","since":"1992-07-01"} -->
+
+**§ 15**
+**Selbständige Durchführung von Amtshandlungen durch den Wahlleiter**
+Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlußfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlußunfähig wird und deren Dringlichkeit einen Aufschub nicht zuläßt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen. In diesem Falle hat er nach Möglichkeit und unter Berücksichtigung der Stärkeverhältnisse der Parteien Vertrauenspersonen heranzuziehen.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG40012266","since":"1992-07-01"} -->
+
+**3. Abschnitt**
+**Wahlrecht und Wählbarkeit**
+**§ 16**
+**Wahlberechtigung**
+(1) Zur Wahl des Gemeinderates und zur Wahl des Bürgermeisters sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen, am Stichtag das 19. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren Wohnsitz haben.
+(2) Ob die Voraussetzungen nach Abs. 1 zutreffen, ist nach dem Stichtag (§ 3) zu beurteilen.
+
+## § 17
+<!-- {"label":"§ 17","id":"LBG40012267","since":"1992-07-01"} -->
+
+**§ 17**
+**Ordentlicher Wohnsitz**
+Der ordentliche Wohnsitz einer Person an dem Orte begründet, an dem sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, ihn bis auf weiteres zum Mittelpunkt ihrer Lebensbeziehungen zu wählen. Hiebei ist es unerheblich, ob die Absicht darauf gerichtet war, für immer an diesem Orte zu bleiben.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG12004398","since":"1992-07-01"} -->
+
+**§ 18**
+**Ausschluß vom Wahlrecht**
+Vom Wahlrecht zum Gemeinderat und zum Bürgermeister ist ausgeschlossen, wer vom Wahlrecht in den Burgenländischen Landtag ausgeschlossen ist.
+
+## § 20
+<!-- {"label":"§ 20","id":"LBG40012277","since":"1992-07-01"} -->
+
+**4. Abschnitt**
+**Erfassung der Wahlberechtigten**
+**§ 20**
+**Wählerevidenz, Wählerverzeichnisse**
+(1) Von den Gemeinden ist entsprechend den Bestimmungen des Wählerevidenzgesetzes 1973, BGBl. Nr. 601, in der Fassung BGBl. Nr. 427/1985 und BGBl. Nr. 148/1990, eine ständige Evidenz der Wahlberechtigten zu führen; dabei sind jedoch die §§ 2 Abs. 5 und 2a des Waählerevidenzgesetzes 1973 nicht anzuwenden.
+(2) Auf Grundlage der Wählerevidenz nach Abs. 1 sind die Wahlberechtigten von den Gemeinden in Wählerverzeichnisse einzutragen. In die Wählerverzeichnisse sind außer den bereits in die Wählerevidenz eingetragenen Wahlberechtigten auch noch alle österreichischen Staatsbürger aufzunehmen, die am Stichtag (§ 3) das 19. Lebensjahr vollendet haben, in der Gemeinde ihren ordentlichen Wohnsitz haben und nicht vom Wahlrecht ausgeschlossen.
+(3) Jeder Wahlberechtigte darf in einer Gemeinde nur einmal im Wählerverzeichnis eingetragen sein.
+(4) Die Wählerverzeichnisse haben die aus dem Muster in Anlage 1 ersichtlichen Angaben zu enthalten und sind nach Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengel anzulegen.
+
+## § 21
+<!-- {"label":"§ 21","id":"LBG12004399","since":"1992-07-01"} -->
+
+**§ 21**
+**Auflegung des Wählerverzeichnisses**
+(1) Am 21. Tag nach dem Stichtag hat die Gemeinde das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch zehn Tage während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen, wobei auch an Samstagen, Sonn- und Feiertagen für mindestens zwei Stunden Gelegenheit zur Einsichtnahme geboten werden muß.
+(2) Die Auflegung des Wählerverzeichnisses ist von der Gemeinde vor Beginn der Einsichtsfrist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist. Die Kundmachung hat Beginn und Ende der Einsichtsfrist, die für die Einsichtnahme bestimmten Stunden, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt und Einsprüche eingebracht werden können, und die Bestimmungen des § 23 Abs. 1 und 2 zu enthalten.
+(3) Vom ersten Tag der Auflegung an dürfen Änderungen im Wählerverzeichnis nur mehr aufgrund des Einspruchs- und Berufungsverfahrens (§§ 23 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Wahlberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
+
+## § 22
+<!-- {"label":"§ 22","id":"LBG12004400","since":"1992-07-01"} -->
+
+**§ 22**
+**Ausfolgung von Abschriften an die Parteien**
+(1) Den Gemeinderatsparteien sowie anderen wahlwerbenden Parteien, die sich an der Wahlwerbung beteiligen wollen, sind auf ihr Verlangen spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Abschriften desselben gegen Ersatz der Kosten auszufolgen.
+(2) Die Antragsteller haben dieses Verlangen bei der Gemeinde spätestens am achten Tag nach dem Stichtag zu stellen. Die Anmeldung verpflichtet zur Bezahlung von 50 v.H. der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
+(3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
+
+## § 23
+<!-- {"label":"§ 23","id":"LBG40012310","since":"1992-07-01"} -->
+
+**§ 23**
+**Einsprüche**
+(1) Innerhalb der Einsichtsfrist (§ 21 Abs. 1) kann jeder Staatsbürger, der entweder im Wählerverzeichnis eingetragen ist oder für sich das Wahlrecht in der Gemeinde in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis wegen Aufnahme vermeintlich Nichtwahlberechtigter oder wegen Nichtaufnahme vermeintlich Wahlberechtigter mündlich oder schriftlich Einspruch erheben.
+(2) Einsprüche gegen das Wählerverzeichnis sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist erhoben werden oder einlangen.
+(3) Hat der Einspruch das Aufnahmebegehren eines vermeintlich Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege anzuschließen. Wird im Einspruch die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
+(4) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis Einspruch erhoben wurde, hievon spätestens am Tage nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden.
+(5) Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
+
+## § 24
+<!-- {"label":"§ 24","id":"LBG12004401","since":"1992-07-01"} -->
+
+**Entscheidung über Einsprüche**
+§ 24. (1) Über Einsprüche hat die Gemeindewahlbehörde binnen sechs Tagen nach Ende der Einsichtsfrist (§ 21 Abs. 1) mit Bescheid zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 findet Anwendung. Der Bescheid ist dem Einspruchswerber sowie dem durch die Entscheidung Betroffenen nachweislich zuzustellen.
+(2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde zurückzuweisen.
+
+## § 25
+<!-- {"label":"§ 25","id":"LBG12004402","since":"1992-07-01"} -->
+
+**§ 25**
+**Berufungen**
+(1) Gegen die Entscheidung der Gemeindewahlbehörde kann der Einspruchswerber sowie der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich die Berufung beim Gemeindeamt (Magistrat) einbringen.
+(2) Die Gemeinde hat den Berufungsgegner von der eingebrachten Berufung unverzüglich nachweislich mit dem Beifügen zu verständigen, daß es ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Berufung Einsicht und zu den Berufungsgründen Stellung zu nehmen.
+(3) Die Gemeinde hat sodann die Berufung samt allen Unterlagen unverzüglich der Bezirkswahlbehörde vorzulegen; diese hat binnen vier Tagen nach Einlagen der Berufung zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde, dem Berufungswerber und dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
+(4) Gegen die Entscheidung der Bezirkswahlbehörde ist eine weitere Berufung nicht zulässig.
+(5) Die §§ 23 Abs. 2 und 3 und 24 Abs. 2 sind sinngemäß anzuwenden.
+
+## § 26
+<!-- {"label":"§ 26","id":"LBG12004403","since":"1992-07-01"} -->
+
+**§ 26**
+**Richtigstellung des Wählerverzeichnisses**
+Erfordert die Entscheidung (§§ 24 und 25 Abs. 3) eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich um die Aufnahme eines vorher im Wählerverzeichnis nicht enthaltenen Wahlberechtigten, ist sein Name am Schluß des betreffenden Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen. An der Stelle des Wählerverzeichnisses, an der er ursprünglich einzutragen gewesen wäre, ist auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG12004404","since":"1992-07-01"} -->
+
+**§ 27**
+**Abschluß des Wählerverzeichnisses**
+(1) Nach Beendigung des Einspruchs- und Berufungsverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen.
+(2) Das abgeschlossene Wählerverzeichnis ist der Wahl zugrundezulegen.
+
+## § 28
+<!-- {"label":"§ 28","id":"LBG12004405","since":"1992-07-01"} -->
+
+**§ 28**
+**Teilnahme an der Wahl**
+An der Wahl des Gemeinderates und des Bürgermeisters dürfen nur Wahlberechtigte teilnehmen, deren Namen im abgeschlossen Wählerverzeichnis enthalten sind.
+
+## § 29
+<!-- {"label":"§ 29","id":"LBG12004406","since":"1992-07-01"} -->
+
+**§ 29**
+**Gleiches Wahlrecht**
+(1) Jeder Wahlberechtigte hat für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters je eine Stimme.
+(2) Bei der Wahl des Gemeinderates kann der Wahlberechtigte Wahlwerbern jener Partei, die er wählt, bis zu drei Vorzugsstimmen geben.
+
+## § 31
+<!-- {"label":"§ 31","id":"LBG12004407","since":"1992-07-01"} -->
+
+**5. Abschnitt**
+**Wahlbewerbung**
+**§ 31**
+**Wahlvorschläge für die Wahl des Gemeinderates**
+(1) Die Gemeindewahlbehörde hat wenigstens sechs Wochen vor dem Wahltag eine öffentliche Aufforderung zur Vorlage der Wahlvorschläge für die Wahl des Gemeinderates an der Amtstafel kundzumachen. In der Aufforderung sind der letzte Tag (unter Angabe der Uhrzeit), bis zu dem Wahlvorschläge vorgelegt werden können, die Zahl der zu wählenden Gemeinderatsmitglieder und die Höchstzahl der Wahlwerber, die in den Wahlvorschlag aufgenommen werden dürfen, anzugeben.
+(2) Die wahlwerbenden Parteien haben ihre Wahlvorschläge für die Wahl des Gemeinderates spätestens am 30. Tag vor dem Wahltag bis 13 Uhr der Gemeindewahlbehörde vorzulegen. Diese hat auf dem Wahlvorschlag den Tag und die Uhrzeit seines Einlangens zu vermerken.
+(3) Jeder Wahlvorschlag muß in Gemeinden bis zu 500
+Wahlberechtigten von wenigstens 5, in Gemeinden von 501 bis 1000
+Wahlberechtigten von wenigstens 10, in Gemeinden von 1001 bis 2000
+Wahlberechtigten von wenigstens 15, in Gemeinden von 2001 bis 3000
+Wahlberechtigten von wenigstens 20 und in Gemeinden von mehr als 3000 Wahlberechtigten von wenigstens 30 Wahlberechtigten unterzeichnet sein.
+(4) Der Wahlvorschlag hat zu enthalten:
+- 1. die Bezeichnung der wahlwerbenden Partei in Worten und eine allfällige Kurzbezeichnung in Buchstaben;
+- 2. die Parteiliste, das ist ein Verzeichnis von höchstens doppelt so vielen Bewerbern, wie in der Gemeinde Gemeinderatsmitglieder zu wählen sind, in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge, unter Angabe des Familien- und Vornamens, Geburtsjahres, Berufes und Adresse jedes Bewerbers;
+- 3. die Bezeichnung des Zustellungsbevollmächtigten der wahlwerbenden Partei (Familien- und Vorname, Beruf, Adresse).
+(5) In den Wahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hiezu seine Zustimmung schriftlich erklärt hat. Die Erklärung ist dem Wahlvorschlag anzuschließen.
+(6) Wurde innerhalb der festgesetzten Frist kein gültiger Wahlvorschlag eingebracht oder wurden nur Wahlvorschläge eingebracht, die zusammen weniger Bewerber enthalten als Mitglieder des Gemeinderates zu wählen sind, hat die Gemeindewahlbehörde dies sogleich an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist, und der Landesregierung zu berichten. In diesem Falle regelt die Landesregierung die Fortführung der Gemeindegeschäfte.
+
+## § 32
+<!-- {"label":"§ 32","id":"LBG12004408","since":"1992-07-01"} -->
+
+**§ 32**
+**Unterscheidende Parteibezeichnung**
+(1) Wenn mehrere Wahlvorschläge für die Wahl des Gemeinderates dieselben oder schwer unterscheidbare Bezeichnungen der wahlwerbenden Partei tragen, so hat der Gemeindewahlleiter die Vertreter dieser Wahlvorschläge zu einer gemeinsamen Besprechung zu laden und ein Einvernehmen über die Unterscheidung der Bezeichnung der wahlwerbenden Partei anzubahnen. Gelingt ein Einvernehmen nicht, so hat die Gemeindewahlbehörde Bezeichnungen der wahlwerbenden Partei, die schon auf veröffentlichten Wahlvorschlägen bei der letzten Gemeinderatswahl enthalten waren, zu belassen, die übrigen Wahlvorschläge aber nach dem an erster Stelle vorgeschlagenen Bewerber zu benennen.
+(2) Wahlvorschläge für die Wahl des Gemeinderates ohne ausdrückliche Bezeichnung der wahlwerbenden Partei sind nach dem an erster Stelle vorgeschlagenen Bewerber zu benennen.
+
+## § 33
+<!-- {"label":"§ 33","id":"LBG12004409","since":"1992-07-01"} -->
+
+**§ 33**
+**Wahlvorschlag ohne Zustellungsbevollmächtigten**
+(1) Wenn ein Wahlvorschlag für die Wahl des Gemeinderates keinen Zustellungsbevollmächtigten anführt, so gilt der jeweils an erster Stelle des Wahlvorschlages stehende Bewerber als Zustellungsbevollmächtigter der wahlwerbenden Partei.
+(2) Die Partei kann den Zustellungsbevollmächtigten jederzeit durch einen anderen ersetzen. Solche an die Gemeindewahlbehörde zu richtende Erklärungen bedürfen nur der Unterschrift des letzten Zustellungsbevollmächtigten. Stimmt dieser nicht zu oder ist er nach Ansicht der Gemeindewahlbehörde nicht mehr in der Lage, die Partei zu vertreten, so muß die Erklärung von mindestens der Hälfte der auf dem Wahlvorschlag angeführten Bewerber unterschrieben sein, die im Zeitpunkt der Erklärung die Partei nach Ansicht der Gemeindewahlbehörde noch vertreten können. Können diese Unterschriften nicht beigebracht werden, so genügt die Unterschrift auch eines Bewerbers des Wahlvorschlages, der die Partei nach Ansicht der Gemeindewahlbehörde vertreten kann.
+
+## § 34
+<!-- {"label":"§ 34","id":"LBG12004410","since":"1992-07-01"} -->
+
+**§ 34**
+**Änderung und Zurückziehung von Wahlvorschlägen**
+Eine wahlwerbende Partei kann ihren Wahlvorschlag für die Wahl des Gemeinderates durch eine schriftliche Erklärung ändern oder zurückziehen. Diese Erklärung muß jedoch spätestens am 20. Tage vor dem Wahltag bis 16 Uhr bei der Gemeindewahlbehörde einlangen und von mehr als der Hälfte der Wahlberechtigten, die seinerzeit den Wahlvorschlag unterzeichnet haben, gefertigt sein. Die Vermehrung der Zahl der ursprünglich vorgeschlagenen Bewerber ist nicht zulässig.
+
+## § 35
+<!-- {"label":"§ 35","id":"LBG12004411","since":"1992-07-01"} -->
+
+**§ 35**
+**Zurückziehung von Zustimmungserklärungen**
+Ein Wahlwerber kann bis spätestens am 20. Tag vor dem Wahltag bis 16 Uhr seine Zustimmungserklärung nach § 31 Abs. 5 zurückziehen. Die Zurückziehung der Zustimmungserklärung ist der Gemeindewahlbehörde schriftlich zu erklären. Die Gemeindewahlbehörde hat unverzüglich den Zustellungsbevollmächtigten der betreffenden wahlwerbenden Partei von der Zurückziehung zu verständigen und den Wahlwerber auf der Parteiliste des Wahlvorschlages für die Wahl des Gemeinderates zu streichen.
+
+## § 36
+<!-- {"label":"§ 36","id":"LBG12004412","since":"1992-07-01"} -->
+
+**§ 36**
+**Zurückziehung einzelner Unterschriften nach Einlangen des Wahlvorschlages**
+Eine Zurückziehung einzelner Unterschriften gemäß § 31 Abs. 3 nach Einlangen des Wahlvorschlages bei der Gemeindewahlbehörde ist von dieser nicht zur Kenntnis zu nehmen, es sei denn, daß der Unterzeichner der Gemeindewahlbehörde glaubhaft macht, daß er durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Leistung der Unterschrift bestimmt worden ist und die Zurückziehung der Unterschrift spätestens am 20. Tag vor dem Wahltag bis 16 Uhr erfolgt ist.
+
+## § 37
+<!-- {"label":"§ 37","id":"LBG12004413","since":"1992-07-01"} -->
+
+**§ 37**
+**Ergänzungsvorschläge für die Wahl des Gemeinderates**
+(1) Wenn ein Wahlwerber seine Zustimmung nach § 35 zurückzieht, stirbt oder die Wählbarkeit verliert, wegen mangels der Wählbarkeit oder der schriftlichen Erklärung (§ 31 Abs. 5) gestrichen wird, kann die wahlwerbende Partei ihre Parteiliste durch Nennung eines anderen Bewerbers ergänzen oder die fehlende Erklärung nachbringen. Der neue Wahlwerber ist in der Parteiliste an die Stelle des ausgeschiedenen Wahlwerbers oder im Anschluß an den letzten Wahlwerber zu reihen. Die Reihung der übrigen Wahlwerber der Parteiliste ist dieser Änderung anzupassen. Die Ergänzungsvorschläge, die nur der Unterschrift des Zustellungsbevollmächtigten der wahlwerbenden Partei bedürfen, sowie die Erklärungen müssen jedoch am 16. Tag vor dem Wahltag bis 13 Uhr bei der Gemeindewahlbehörde einlangen.
+(2) Wenn ein Wahlwerber für die Wahl des Bürgermeisters seine Zustimmungserklärung nach § 39 Abs. 1 zurückzieht, vor dem 16. Tag vor dem Wahltag stirbt oder die Wählbarkeit verliert, mangels Wählbarkeit oder der schriftlichen Zustimmungserklärung gestrichen wird (§ 39 Abs. 2), so kann die wahlwerbende Partei des betreffenden Wahlwerbers die Parteiliste ihres Wahlvorschlages für die Wahl des Gemeinderates durch Reihung eines Wahlwerbers der Parteiliste an die erste Stelle ändern. Die Reihung der übrigen Wahlwerber der Parteiliste ist dieser Änderung anzupassen. Die Änderung ist jedoch nur zulässig, wenn der nunmehr an die erste Stelle gereihte Wahlwerber tatsächlich von der wahlwerbenden Partei nach § 39 Abs. 2 als Wahlwerber für die Wahl des Bürgermeisters vorgeschlagen wird und die Änderung spätestens zugleich mit der rechtzeitigen Einbringung des Vorschlages nach § 39 Abs. 2 erfolgt. Die Änderung bedarf der Unterschrift des Zustellungsbevollmächtigten.
+(3) Stirbt ein Wahlwerber für die Wahl des Bürgermeisters nach dem Ablauf des 17. Tages vor dem Wahltag, so ist Abs. 2 sinngemäß anzuwenden.
+
+## § 38
+<!-- {"label":"§ 38","id":"LBG12004414","since":"1992-07-01"} -->
+
+**§ 38**
+**Wahlvorschläge für die Wahl des Bürgermeisters**
+(1) Die Gemeindewahlbehörde hat wenigstens sechs Wochen vor dem Wahltag eine öffentliche Aufforderung zur Vorlage der Wahlvorschläge für die Wahl des Bürgermeisters an der Amtstafel kundzumachen. In der Aufforderung sind die Voraussetzungen der Abs. 2 bis 6 anzugeben.
+(2) Einen Wahlvorschlag für die Wahl des Bürgermeisters darf nur eine wahlwerbende Partei einbringen, die auch einen Wahlvorschlag für die Wahl des Gemeinderates einbringt. Eine wahlwerbende Partei darf nur den in der Parteiliste ihres Wahlvorschlages für die Wahl des Gemeinderates an der ersten Stelle gereihten Wahlwerber als Wahlwerber für die Wahl des Bürgermeisters vorgeschlagen. Der Wahlvorschlag für die Wahl des Bürgermeisters muß - ausgenommen im Falle von Nachwahlen für Bürgermeister - gleichzeitig mit dem Wahlvorschlag für die Wahl des Gemeinderates eingebracht werden.
+(3) Der Wahlvorschlag hat zu enthalten:
+- 1. die Bezeichnung der wahlwerbenden Partei,
+- 2. den Familien- und Vornamen, das Geburtsjahr, den Beruf und die Adresse des Wahlwerbers.
+(4) Der Wahlvorschlag muß von mehr als der Hälfte der Bewerber des von der wahlwerbenden Partei (Abs. 3 Z 1) für die Wahl des Gemeinderates eingebrachten Wahlvorschlages unterfertigt sein.
+(5) Der Wahlwerber, der für die Wahl des Bürgermeisters vorgeschlagen wird, muß hiezu schriftlich seine Zustimmung erklärt haben. Die Zustimmungserklärung ist dem Wahlvorschlag anzuschließen.
+(6) Der Zustellungsbevollmächtigte einer wahlwerbenden Partei für die Wahl des Gemeinderates ist auch Zustellungsbevollmächtigter für den von dieser wahlwerbenden Partei eingebrachten Wahlvorschlag für die Wahl des Bürgermeisters.
+(7) Ändert sich nach § 32 die Bezeichnung einer wahlwerbenden Partei für die Wahl des Gemeinderates, so ändert sich auch die Bezeichnung nach Abs. 3 Z 1 entsprechend.
+
+## § 39
+<!-- {"label":"§ 39","id":"LBG12004415","since":"1992-07-01"} -->
+
+**§ 39**
+**Zurückziehung der Zustimmungserklärung, Tod oder Verlust der Wählbarkeit eines Wahlwerbers für die Wahl des Bürgermeisters**
+(1) Der von einer wahlwerbenden Partei für die Wahl des Bürgermeisters vorgeschlagenen Wahlwerber kann bis spätestens am 20. Tag vor dem Wahltag, 16 Uhr, seine Zustimmungserklärung nach § 38 Abs. 5 zurückziehen. Die Zurückziehung der Zustimmungserklärung ist der Gemeindewahlbehörde schriftlich zu erklären. Die Zustimmungserklärung nach § 38 Abs. 5 gilt als zurückgezogen, wenn der Wahlwerber für die Wahl des Bürgermeisters gemäß § 35 seine Zustimmungserklärung nach § 31 Abs. 5 zurückzieht. Die Gemeindewahlbehörde hat den Zustellungsbevollmächtigten der wahlwerbenden Partei, die den Wahlwerber für die Wahl des Bürgermeisters vorgeschlagen hat, unverzüglich von der Zurückziehung zu verständigen. Sofern der Wahlwerber, der seine Zustimmungserklärung für die Wahl des Bürgermeisters zurückzieht, zugleich Zustellungsbevollmächtigter seiner Partei ist, hat die Gemeindewahlbehörde auch den in der Parteiliste an zweiter Stelle gereihten Wahlwerber von der Zurückziehung der Zustimmungserklärung zu verständigen.
+(2) Wenn ein Wahlwerber für die Wahl des Bürgermeisters nach Abs. 1 seine Zustimmungserklärung zurückzieht, vor dem 16. Tag vor dem Wahltag stirbt oder die Wählbarkeit verliert, mangels Wählbarkeit oder der schriftlichen Erklärung (§ 38 Abs. 5) gestrichen wird, kann die wahlwerbende Partei spätestens am 16. Tag vor dem Wahltag bis 13 Uhr den nach § 37 Abs. 1 oder 2 an die erste Stelle gereihten Wahlwerber als Wahlwerber für die Wahl des Bürgermeisters vorschlagen. Dies gilt auch für den Fall, daß die Zustimmungserklärung nach Abs. 1 letzter Satz als zurückgezogen gilt. Der Ersatzvorschlag hat alle Angaben des Wahlwerbers nach § 38 Abs. 3 Z 2 zu enthalten. § 38 Abs. 4 und 5 ist auf einen solchen Vorschlag anzuwenden.
+(3) Stirbt ein Wahlwerber für die Wahl des Bürgermeisters nach dem Ablauf des 17. Tages vor dem Wahltag, so findet die Wahl des Gemeinderates und des Bürgermeisters nicht an diesem Tag statt. Der Zustellungsbevollmächtigte der wahlwerbenden Partei, die den verstorbenen Wahlwerber vorgeschlagen hat, hat der Gemeindewahlbehörde den Tod des Wahlwerbers unverzüglich mitzuteilen. Die Gemeindewahlbehörde hat den Wahltag für die Wahl des Gemeinderates und des Bürgermeisters und den Tag der engeren Wahl des Bürgermeisters neu festzusetzen. Beide Tage dürfen nicht mehr als drei Wochen nach den in der Wahlausschreibung nach § 3 für die Wahlen des Gemeinderates und des Bürgermeisters bzw. für die engere Wahl des Bürgermeisters festgesetzten Tagen liegen. Die Gemeindewahlbehörde hat unverzüglich die Verschiebung der Wahl unter Angabe des neuen Wahltages für die Wahl des Gemeinderates und des Bürgermeisters und des neuen Tages der engeren Wahl des Bürgermeisters durch öffentlichen Anschlag kundzumachen und ortsüblich bekanntzumachen, wenn dies notwendig und zweckmäßig ist. Die wahlwerbende Partei, die den verstorbenen Wahlwerber vorgeschlagen hat, kann bis spätestens am 16. Tag vor dem neuen Wahltag, 13 Uhr, den nach § 37 Abs. 1 oder 3 an die erste Stelle gereihten Wahlwerber als Wahlwerber für die Wahl des Bürgermeisters vorschlagen; Abs. 2 zweiter und dritter Satz ist anzuwenden. Im Falle der Verschiebung der Wahl richten sich die Fristen nach den §§ 30 Abs. 3 und 6, 42 Abs. 1, 45 Abs. 1 und 3, 50 Abs. 2 und § 58 Abs. 1 nach dem neuen Wahltag.
+
+## § 40
+<!-- {"label":"§ 40","id":"LBG12004416","since":"1992-07-01"} -->
+
+**§ 40**
+**Zurückziehung eines Wahlvorschlages für die Wahl des Bürgermeisters**
+(1) Eine wahlwerbende Partei kann ihren Wahlvorschlag für die Wahl des Bürgermeisters durch eine schriftliche Erklärung ändern oder zurückziehen. Diese Erklärung muß jedoch spätestens am 20. Tag vor dem Wahltag bis 16 Uhr bei der Gemeindewahlbehörde einlangen und von mehr als der Hälfte der Personen, die den Wahlvorschlag nach § 38 Abs. 4 unterfertigt haben, unterzeichnet sein.
+(2) Der Wahlvorschlag für die Wahl des Bürgermeisters gilt als zurückgezogen, wenn die Wählergruppe ihren Wahlvorschlag für die Wahl des Gemeinderates nach § 34 zurückgezogen hat.
+
+## § 41
+<!-- {"label":"§ 41","id":"LBG12004417","since":"1992-07-01"} -->
+
+**§ 41**
+**Behebung von Mängeln**
+(1) Die Gemeindewahlbehörde hat die bei ihr rechtzeitig eingelangten Wahlvorschläge für die Wahl des Gemeinderates und des Bürgermeisters darauf zu prüfen, ob sie dem § 31 bzw. dem § 38 entsprechen und ob die Wahlwerber die Wählbarkeit (§ 19) besitzen. Sie hat die Zustellungsbevollmächtigten der wahlwerbenden Parteien zur Beseitigung festgestellter Mängel aufzufordern. Diese Mängel müssen spätestens am 16. Tag vor dem Wahltag bis 13 Uhr behoben sein.
+(2) Wahlwerber, die auf mehreren Wahlvorschlägen für die Wahl des Gemeinderates bzw. für die Wahl des Bürgermeisters enthalten sind, oder Wahlberechtigte, die mehrere Wahlvorschläge für die Wahl des Gemeinderates unterzeichnet haben, sind von der Gemeindewahlbehörde aufzufordern, sich für einen Wahlvorschlag zu entscheiden. Unterbleibt eine diesbezügliche Erklärung bis zu dem im Abs. 1 genannten Zeitpunkt, so wird der Name nur auf dem als ersten bei der Wahlbehörde eingereichten Wahlvorschlag für die Wahl des Gemeinderates bzw. für die Wahl des Bürgermeisters, auf dem er enthalten war, belassen. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet das vom jüngsten Mitglied der Gemeindewahlbehörde zu ziehende Los. Auf den anderen Wahlvorschlägen wird er gestrichen. Die Unterfertigung eines Wahlvorschlages durch einen Wahlwerber, der auf einem anderen Wahlvorschlag enthalten ist, gilt als nicht erfolgt.
+
+## § 42
+<!-- {"label":"§ 42","id":"LBG12004418","since":"1992-07-01"} -->
+
+**§ 42**
+**Endgültige Prüfung der Wahlvorschläge**
+(1) Am 14. Tag vor dem Wahltag entscheidet die Gemeindewahlbehörde endgültig über die Zulässigkeit und die Reihenfolge der eingereichten Wahlvorschläge für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters. Ist ein Beisitzer der Gemeindewahlbehörde Zustellungsbevollmächtigter oder Wahlwerber einer wahlwerbenden Partei, so bleibt sein Stimmrecht auch bei der Entscheidung über den Wahlvorschlag seiner wahlwerbenden Partei unberührt. Dies gilt auch für den Vorsitzenden der Gemeindewahlbehörde, der Zustellungsbevollmächtiger oder Wahlwerber einer wahlwerbenden Partei ist, hinsichtlich seines Rechtes nach § 14 Abs. 2 dritter Satz.
+(2) In der Niederschrift über diese Sitzung der Gemeindewahlbehörde sind die Entscheidungen mit ihren Gründen und das Abstimmungsverhältnis festzuhalten.
+(3) Ist zum Zeitpunkt der Mitteilung des Todes eines Wahlwerbers nach § 39 Abs. 3 die endgültige Prüfung der Wahlvorschläge noch nicht erfolgt, so ist diese erst am 14. Tag vor dem neuen Wahltag durchzuführen. Ist sie hingegen bereits erfolgt, so findet spätestens am 14. Tag vor dem neuen Wahltag nur mehr die endgültige Prüfung des Wahlvorschlages für die Wahl des Bürgermeisters bzw. des Wahlvorschlages für die Wahl des Gemeinderates jener wahlwerbenden Partei statt, deren Wahlwerber für die Wahl des Bürgermeisters gestorben ist.
+
+## § 43
+<!-- {"label":"§ 43","id":"LBG40012268","since":"1992-07-01"} -->
+
+**§ 43**
+**Entscheidung über die Wahlvorschläge**
+(1) Als ungültig zurückzuweisen sind Wahlvorschläge für die Wahl des Gemeinderates, die
+- 1. nicht rechtzeitig eingereicht wurden (§ 31 Abs. 2);
+- 2. nach Ablauf der im § 41 Abs. 1 festgesetzten Frist nicht von der vorgeschriebenen Zahl wahlberechtigter Personen unterzeichnet sind.
+(2) Als ungültig zurückzuweisen sind Wahlvorschläge für die Wahl des Bürgermeisters, wenn
+- 1. der Wahlvorschlag nicht gleichzeitig mit dem Wahlvorschlag für die Wahl des Gemeinderates eingebracht wurde; dies gilt nicht im Falle des § 77 Abs. 1 letzter Satz und Abs. 3 erster Satz;
+- 2. der Wahlwerber nicht nach § 19 wählbar ist oder er nicht der an erster Stelle gereihte Wahlwerber seiner Parteiliste ist (§ 38 Abs. 2 zweiter Satz);
+- 3. die wahlwerbende Partei einen Wahlvorschlag für die Wahl des Gemeinderates eingebracht hat, der nach Abs. 1 zurückzuweisen ist;
+- 4. der Wahlvorschlag die Angaben nach § 38 Abs. 3 Z 2 nicht enthält;
+- 5. die Zustimmungserklärung nach § 38 Abs. 5 fehlt;
+- 6. im Falle des § 39 Abs. 2 oder 3 kein anderer Wahlwerber für die Wahl des Bürgermeisters namhaft gemacht wurde.
+(3) Teilweise ungültig sind Wahlvorschläge für die Wahl des Gemeinderates, soweit
+- 1. in der Parteiliste nicht wählbare Personen enthalten sind;
+- 2. die Wahlwerber nicht deutlich bezeichnet oder nicht in erkennbarer Reihenfolge angeführt sind;
+- 3. darin Wahlwerber über die zulässige Zahl (§ 31 Abs. 4 Z 2) hinaus enthalten sind;
+- 4. von Wahlwerbern eine schriftliche Zustimmungserklärung (§ 31 Abs. 5) nicht vorliegt.
+(4) In teilweise ungültigen Wahlvorschlägen für die Wahl des Gemeinderates sind die ungültigen Eintragungen zu streichen.
+(5) Änderungen von Wahlvorschlägen für die Wahl des Gemeinderates sind zurückzuweisen, wenn sie nicht dem § 34 entsprechen.
+(6) Entscheidungen nach Abs. 1 bis 5 sind dem Zustellungsbevollmächtigten der wahlwerbenden Partei unter Angabe der Gründe schriftlich bekanntzugeben. Gegen diese Entscheidungen ist ein ordentliches Rechtsmittel nicht zulässig.
+
+## § 44
+<!-- {"label":"§ 44","id":"LBG40012269","since":"1992-07-01"} -->
+
+**§ 44**
+**Kundmachung der Wahlvorschläge**
+(1) Die zugelassenen Wahlvorschläge für die Wahl des Gemeinderates sind unverzüglich an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist. Aus der Veröffentlichung muß der Inhalt der Wahlvorschläge (§ 31 Abs. 4) zur Gänze ersichtlich sein.
+(2) Nach der Veröffentlichung an Wahlvorschlägen festgestellte Mängel berühren die Gültigkeit dieser Wahlvorschläge nicht.
+(3) In der Veröffentlichung sind zunächst die wahlwerbenden Parteien anzuführen, die im zuletzt gewählten Landtag vertreten sind. Für die Reihenfolge ist die Zahl der Mandate, die die wahlwerbenden Parteien bei der letzten Landtagswahl erreicht haben, maßgebend. Dabei sind im zuletzt gewählten Landtag vertretene Parteien, die sich nicht an der Wahl beteiligen, nicht zu berücksichtigen. Ist die Zahl der Mandate gleich, so bestimmt sich die Reihenfolge nach der bei der letzten Landtagswahl ermittelten Gesamtsumme der Parteistimmen; sind auch diese gleich, so entscheidet die Landeswahlbehörde durch das Los, das von dem an Jahren jüngsten Mitglied zu ziehen ist. Die so ermittelte Reihenfolge ist von der Landeswahlbehörde den Gemeinde- und Bezirkswahlbehörden bis spätestens am 30. Tag vor dem Wahltag bekanntzugeben und für die Gemeindewahlbehörde verbindlich.
+(4) Im Anschluß an die nach Abs. 3 gereihten wahlwerbenden Parteien sind die übrigen wahlwerbenden Parteien anzuführen, wobei sich ihre Reihenfolge nach dem Zeitpunkt des Einlangens des Wahlvorschlages bei der Gemeindewahlbehörde zu richten hat. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet über die Reihenfolge die Gemeindewahlbehörde durch das Los, das von dem an Jahren jüngsten Mitglied zu ziehen ist.
+(5) Der zugelassene Wahlvorschlag einer wahlwerbenden Partei für die Wahl des Bürgermeisters ist jeweils im Anschluß an ihren Wahlvorschlag für die Wahl des Gemeinderates kundzumachen.
+(6) Ist kein Wahlvorschlag für die Wahl des Bürgermeisters kundzumachen, so ist der Bürgermeister nach § 81 vom neu gewählten Gemeinderat aus der Mitte seiner Mitglieder zu wählen.
+(7) Im Falle der Verschiebung der Wahl des Gemeinderates und der Wahl des Bürgermeisters nach § 39 Abs. 3 hat die Kundmachungen nach Abs. 1 unverzüglich nach dem Abschluß der endgültigen Prüfung gemäß § 42 Abs. 3 zu erfolgen. Eine bereits erfolgte Kundmachung ist unverzüglich zu entfernen.
+(8) Eine Ausfertigung der Kundmachung ist unverzüglich der Bezirkswahlbehörde vorzulegen, die die Drucklegung der amtlichen Stimmzettel (§ 57) und der Musterstimmzettel (§ 58) zu veranlassen hat.
+
+## § 45
+<!-- {"label":"§ 45","id":"LBG12004419","since":"1992-07-01"} -->
+
+**6. Abschnitt**
+**Abstimmungsverfahren**
+**§ 45**
+**Verfügungen der Gemeindewahlbehörde**
+(1) Die Gemeindewahlbehörde hat spätestens am 14. Tag vor dem Wahltag die Wahllokale, die Verbotszonen und die Wahlzeit nach Maßgabe der folgenden Bestimmungen festzusetzen.
+(2) Die Gemeindewahlbehörde hat jene Wahlbehörde zu bestimmen, welche die bei der Sonderwahlbehörde abgegebenen Stimmzettel in ihre eigenen Feststellungen gemäß § 66 Abs. 4 ununterscheidbar einzubeziehen hat. Wurde ein Ortsverwaltungsteil oder Stadtbezirk als ein Wahlsprengel festgelegt oder in mehrere Wahlsprengel unterteilt, sind die bei der Sonderwahlbehörde abgegebenen Stimmzettel dieses Ortsverwaltungsteiles oder Stadtbezirkes in die Feststellungen der Sprengelwahlbehörde dieses Wahlsprengels, bei mehreren Wahlsprengeln in die Feststellungen der von der Gemeindewahlbehörde zu bestimmenden Sprengelwahlbehörde, ununterscheidbar einzubeziehen.
+(3) Sind im abgeschlossenen Wählerverzeichnis eines Wahlsprengels einer Gemeinde weniger als 50 Wahlberechtigte eingetragen, hat die Gemeindewahlbehörde spätestens am 14. Tag vor dem Wahltag jene Wahlbehörde zu bestimmen, welche für den Fall des § 66 Abs. 9 die bei der Sprengelwahlbehörde abgegebenen Stimmzettel in ihre eigenen Feststellungen gemäß § 66 Abs. 4 ununterscheidbar einzubeziehen hat.
+(4) Die gemäß Abs. 1 getroffenen Verfügungen sind von der Gemeindewahlbehörde spätestens am fünften Tag vor dem Wahltag ortsüblich, jedenfalls durch Anschlag am Gebäude des Wahllokales kundzumachen. In der Kundmachung ist auch an das im § 48 Abs. 1 ausgesprochene Verbot der Wahlwerbung, der Ansammlung von Menschen und des Waffentragens mit dem Beifügen hinzuweisen, daß Übertretungen dieser Verbote bestraft werden.
+(5) Die von der Gemeindewahlbehörde gemäß Abs. 1 getroffenen Verfügungen betreffend die Festsetzung der Wahlzeit sind im Wege der Bezirkswahlbehörde unverzüglich der Landeswahlbehörde mitzuteilen.
+
+## § 46
+<!-- {"label":"§ 46","id":"LBG12004420","since":"1992-07-01"} -->
+
+**§ 46**
+**Wahllokal**
+(1) Das Wahllokal muß für die Durchführung der Wahlhandlung geeignet und mit den erforderlichen Einrichtungsgegenständen ausgestattet sein. Hiezu gehören insbesondere ein Tisch für die Wahlbehörde, in seiner unmittelbaren Nähe ein weiterer Tisch für die Wahlzeugen, eine Wahlurne und eine Wahlzelle.
+(2) Im Gebäude des Wahllokales ist ein entsprechender Warteraum für die Wahlberechtigten vorzusehen.
+(3) In Gemeinden, die in Wahlsprengel eingeteilt sind, ist für jeden Wahlsprengel innerhalb desselben ein Wahllokal zu bestimmen. Das Wahllokal kann aber auch in ein außerhalb des Wahlsprengels liegendes Gebäude verlegt werden, wenn dieses Gebäude ohne besondere Schwierigkeiten von den Wahlberechtigten erreicht werden kann. Auch kann in solchen Gemeinden für mehrere Wahlsprengel ein gemeinsames Wahllokal bestimmt werden, sofern das Lokal ausreichend Raum für die Unterbringung der Wahlbehörden und für die gleichzeitige Durchführung mehrerer Wahlhandlungen bietet und entsprechende Warteräume für die Wähler aufweist.
+
+## § 47
+<!-- {"label":"§ 47","id":"LBG12004421","since":"1992-07-01"} -->
+
+**§ 47**
+**Wahlzelle**
+(1) In jedem Wahllokal muß mindestens eine Wahlzelle vorhanden sein. Um eine raschere Abfertigung der Wähler zu ermöglichen, können in einem Wahllokal auch mehrere Wahlzellen aufgestellt werden, soweit die Überwachung der Wahlhandlung durch die Wahlbehörde dadurch nicht gefährdet wird.
+(2) Die Wahlzelle ist derart herzustellen, daß der Wähler in der Zelle unbeobachtet von allen anderen im Wahllokal anwesenden Personen die Stimmzettel ausfüllen und in das Wahlkuvert geben kann.
+(3) In der Wahlzelle muß ein Tisch oder Stehpult mit Schreibstift vorhanden sein.
+
+## § 48
+<!-- {"label":"§ 48","id":"LBG12004422","since":"1992-07-01"} -->
+
+**§ 48**
+**Verbotszonen**
+(1) Im Gebäude des Wahllokales und in einem von der Gemeindewahlbehörde zu bestimmenden Umkreis ist am Wahltag jede Art der Wahlwerbung, wie Ansprachen an die Wähler, Verteilung von Wahlaufrufen und dergleichen, ferner jede Ansammlung von Menschen, sowie das Tragen von Waffen verboten.
+(2) Vom Waffenverbot gemäß Abs. 1 sind die im Dienst befindlichen Organe des öffentlichen Sicherheitsdienstes ausgenommen.
+
+## § 49
+<!-- {"label":"§ 49","id":"LBG12004423","since":"1992-07-01"} -->
+
+**§ 49**
+**Wahlzeit**
+(1) Der Beginn und die Dauer der Stimmabgabe ist so festzusetzen, daß den Wählern die Ausübung des Wahlrechtes tunlichst gesichert ist.
+(2) Die Wahlzeit darf nicht weniger als zwei Stunden betragen. Dies gilt nicht für die Sonderwahlbehörde.
+(3) Die Wahlzeit der Sonderwahlbehörde endet eine Stunde vor der Wahlzeit der gemäß § 45 Abs. 2 bestimmten Wahlbehörde. Die Wahlzeit der Sprengelwahlbehörde mit weniger als 50 Wahlberechtigten endet eine Stunde vor der Wahlzeit der gemäß § 45 Abs. 3 bestimmten Wahlbehörde.
+
+## § 50
+<!-- {"label":"§ 50","id":"LBG12004424","since":"1992-07-01"} -->
+
+**§ 50**
+**Wahlzeugen**
+(1) Die Zustellungsbevollmächtigten jeder wahlwerbenden Partei, deren Wahlvorschlag veröffentlicht wurde, haben das Recht, zur Abstimmungshandlung und zum Ermittlungsverfahren der Wahlbehörden je zwei in der Gemeinde wahlberechtigte Vertrauenspersonen als Wahlzeugen zu entsenden.
+(2) Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den Zustellungsbevollmächtigten der wahlwerbenden Partei schriftlich namhaft zu machen. Jeder Wahlzeuge erhält von der Bezirkswahlbehörde einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und bei Betreten des Wahllokales der Wahlbehörde vorzuweisen ist.
+(3) Die Wahlzeugen sind berechtigt, während der Wahlzeit im Wahllokal sowie bei den Sitzungen der Wahlbehörden im Rahmen des Ermittlungsverfahrens anwesend zu sein. Ein Einfluß auf das Verfahren steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
+(4) Die Abs. 1 bis 3 sind sinngemäß auf die Sonderwahlbehörden anzuwenden.
+
+## § 51
+<!-- {"label":"§ 51","id":"LBG12004425","since":"1992-07-01"} -->
+
+**§ 51**
+**Sicherung der Ordnung**
+(1) Der Wahlleiter hat für die Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung und für die Beobachtung dieses Gesetzes zu sorgen.
+(2) In das Wahllokal dürfen außer den Mitgliedern und Ersatzmitgliedern der Wahlbehörde, ihren Hilfsorganen und den Wahlzeugen nur die Wähler zur Abgabe ihrer Stimme zugelassen werden. Die Wähler haben das Wahllokal nach Abgabe ihrer Stimme sofort zu verlassen. Zur ungestörten Durchführung der Wahl kann der Wahlleiter verfügen, daß die Wähler nur einzeln in das Wahllokal eingelassen werden.
+(3) Den Anordnungen des Wahlleiters hat jedermann unbedingt Folge zu leisten.
+
+## § 52
+<!-- {"label":"§ 52","id":"LBG12004426","since":"1992-07-01"} -->
+
+**§ 52**
+**Beginn der Wahlhandlung**
+(1) Der Wahlleiter eröffnet zur festgesetzten Stunde die Wahlhandlung und übergibt der Wahlbehörde das Wählerverzeichnis, das Abstimmungsverzeichnis (Muster Anlage 3), die Wahlkuverts und die amtlichen Stimmzettel.
+(2) Unmittelbar vor Beginn der Stimmabgabe hat sich die Wahlbehörde zu überzeugen, daß die Wahlurne leer ist.
+(3) Die Stimmabgabe beginnt damit, daß die wahlberechtigten Mitglieder der Wahlbehörde, die Wahlzeugen sowie die eingeteilten Hilfsorgane ihre Stimmen abgeben. Sie können ihr Wahlrecht bei der Wahlbehörde, der sie angehören, oder bei der sie tätig sein müssen, auch dann ausüben, wenn sie in das Wählerverzeichnis eines anderen Wahlsprengels der Gemeinde eingetragen sind. Wenn sie von diesem Recht Gebrauch machen, ist dies in der Niederschrift festzuhalten.
+(4) Auf die Wahlhandlung vor der Sonderwahlbehörde ist Abs. 1 mit der Maßgabe anzuwenden, daß an Stelle des Wählerverzeichnisses das Verzeichnis gemäß § 30 Abs. 6 zu treten hat. Der Abs. 3 ist nicht anzuwenden.
+(5) Die Sonderwahlbehörde hat sich sodann zu dem im Verzeichnis gemäß § 30 Abs. 6 dargestellten Aufenthaltsorten zu begeben. Durch entsprechende Einrichtungen (Aufstellung eines Wandschirmes udgl.) ist vorzusorgen, daß der Wähler unbeobachtet von allen anderen im Raum befindlichen Personen seinen Stimmzettel ausfüllen und in das vom Wahlleiter zu übergebende Wahlkuvert einlegen kann. Im übrigen sind die §§ 54 und 55 sinngemäß anzuwenden.
+
+## § 53
+<!-- {"label":"§ 53","id":"LBG12004427","since":"1992-07-01"} -->
+
+**§ 53**
+**Persönliche Ausübung des Wahlrechtes**
+(1) Das Wahlrecht ist persönlich auszuüben. Blinde, schwer sehbehinderte und gebrechliche Wähler dürfen sich von einer Geleitperson, die sie selbst auswählen können, führen und sich von dieser bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf die Wahlzelle jeweils nur von einer Person betreten werden.
+(2) Gebrechliche Personen sind solche, die gelähmt oder des Gebrauches der Hände unfähig oder von solcher körperlicher Verfassung sind, daß ihnen das Ausfüllen des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
+(3) Über die Zulässigkeit der Inanspruchnahme einer Geleitperson entscheidet im Zweifelsfalle die Wahlbehörde. Jede Stimmabgabe mit Hilfe einer Geleitperson ist in der Niederschrift zu vermerken.
+
+## § 54
+<!-- {"label":"§ 54","id":"LBG12004428","since":"1992-07-01"} -->
+
+**§ 54**
+**Identitätsfeststellung**
+(1) Jeder Wähler tritt vor die Wahlbehörde, nennt seinen Namen, gibt seine Wohnadresse an und legt, soferne er der Mehrheit der Mitglieder der Wahlbehörde nicht persönlich bekannt ist, eine Urkunde oder sonstige amtliche Bescheinigung vor, aus der seine Identität ersichtlich ist.
+(2) Als Urkunden oder amtliche Bescheinigungen zur Glaubhaftmachung der Identität kommen mit einem Lichtbild ausgestattete Identitätsdokumente (z. B. Reisepaß, Personalausweis, Führerschein, Postschein udgl.) in Betracht.
+(3) Ergeben sich Zweifel über die Identität des Wählers, hat die Wahlbehörde über die Zulassung zur Stimmabgabe zu entscheiden. Gegen die Zulassung zur Stimmabgabe aus diesem Grunde kann von den Mitgliedern der Wahlbehörde, den Wahlzeugen sowie von den allenfalls im Wahllokal befindlichen Wahlberechtigten nur solange Einspruch erhoben werden, als die Person, deren Wahlberechtigung in Zweifel gezogen wird, ihre Stimme nicht abgegeben hat. Die Wahlbehörde hat in jedem Einzelfall vor Fortsetzung der Wahlhandlung zu entscheiden. Gegen diese Entscheidung ist kein Rechtsmittel zulässig.
+
+## § 55
+<!-- {"label":"§ 55","id":"LBG12004429","since":"1992-07-01"} -->
+
+**§ 55**
+**Stimmabgabe**
+(1) Ist der Wähler der Mehrheit der Mitglieder der Wahlbehörde bekannt oder hat er sich entsprechend ausgewiesen und ist er im Wählerverzeichnis eingetragen, so hat ihm der Wahlleiter oder ein vom Wahlleiter bestimmtes Mitglied der Wahlbehörde ein leeres Wahlkuvert und je einen amtlichen Stimmzettel für die Wahl des Gemeinderates und die Wahl des Bürgermeisters zu übergeben. Der Wähler begibt sich hierauf in die Wahlzelle, füllt dort den oder die amtlichen Stimmzettel aus und legt ihn bzw. sie in das Kuvert. Sodann hat er aus der Wahlzelle zu treten und das Wahlkuvert dem Wahlleiter oder einem von diesem bestimmten Mitglied der Wahlbehörde zu übergeben, der es ungeöffnet in die Wahlurne zu geben hat. Mit Zustimmung und unter Aufsicht des Wahlleiters kann der Wähler das Wahlkuvert auch selbst in die Wahlurne geben.
+(2) Ist dem Wähler beim Ausfüllen eines amtlichen Stimmzettels ein Fehler unterlaufen, so ist ihm auf sein Verlangen ein weiterer Stimmzettel auszufolgen; hiebei findet Abs. 1 sinngemäß Anwendung. Der Wähler hat den fehlerhaft ausgefüllten amtlichen Stimmzettel durch Zerreißen vor der Wahlbehörde unbrauchbar zu machen und zwecks Wahrung des Wahlgeheimnisses mit sich zu nehmen.
+(3) Die Aushändigung eines weiteren amtlichen Stimmzettels ist in jedem Falle im Abstimmungsverzeichnis festzuhalten.
+(4) Der Name des Wählers, der seine Stimme abgegeben hat, wird von einem Mitglied oder Hilfsorgan der Wahlbehörde in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen. Gleichzeitig wird sein Name von einem weiteren Mitglied oder Hilfsorgan der Wahlbehörde im Wählerverzeichnis abgestrichen und darin die fortlaufende Zahl des Abstimmungsverzeichnisses in der Rubrik „Abgegebene Stimme“ an entsprechender Stelle (männliche, weibliche Wahlberechtigte) vermerkt.
+(5) Hierauf hat der Wähler das Wahllokal zu verlassen.
+
+## § 56
+<!-- {"label":"§ 56","id":"LBG12004430","since":"1992-07-01"} -->
+
+**7. Abschnitt**
+**Wahlkuverts, Stimmzettel**
+**§ 56**
+**Wahlkuverts**
+(1) Für die Wahl sind undurchsichtige Wahlkuverts in einheitlicher Größe, Form und Farbe zu verwenden.
+(2) Wörter, Bemerkungen oder Zeichen dürfen auf den Wahlkuverts nicht angebracht werden.
+
+## § 57
+<!-- {"label":"§ 57","id":"LBG12004431","since":"1992-07-01"} -->
+
+**§ 57**
+**Amtlicher Stimmzettel**
+(1) Zur Stimmabgabe für die Wahl des Gemeinderates und die Wahl des Bürgermeisters sind zwei getrennte amtliche Stimmzettel zu verwenden. Die amtlichen Stimmzettel sind von der Bezirkswahlbehörde anfertigen zu lassen.
+(2) Der amtliche Stimmzettel für die Wahl des Gemeinderates hat die Bezeichnungen der wahlwerbenden Parteien einschließlich allfälliger Kurzbezeichnungen, die Wahlwerber der Parteien, im übrigen aber die aus dem Muster Anlage 4 und 4a ersichtlichen Angaben zu enthalten. Die Reihung der wahlwerbenden Parteien auf dem amtlichen Stimmzettel richtet sich nach der Reihung der wahlwerbenden Parteien in der Kundmachung nach § 44.
+(3) Der amtliche Stimmzettel für die Wahl des Bürgermeisters hat den Vor- und Familiennamen, das Geburtsjahr sowie den Beruf, im übrigen die aus dem Muster Anlage 5 ersichtlichen Angaben zu enthalten. Sofern es zur Unterscheidung der Wahlwerber mit gleichen oder ähnlichen Vor- und Familiennamen notwendig ist, kann die Gemeindewahlbehörde auch die Aufnahme weiterer Angaben in den amtlichen Stimmzettel, wie etwa die Adresse der Wahlwerber, beschließen. Die Reihung der Wahlwerber auf dem amtlichen Stimmzettel richtet sich nach der Reihung in der Kundmachung nach § 44.
+(4) Stellt die Gemeindewahlbehörde am 14. Tag vor dem Wahltag fest, daß nur ein Wahlvorschlag für die Wahl des Bürgermeisters kundzumachen ist, so hat der amtliche Stimmzettel die Frage „Soll NN das Amt des Bürgermeisters bekleiden?“ und darunter die Worte „Ja“ und „Nein“, jeweils mit einem Kreis, im übrigen die aus dem Muster Anlage 6 ersichtlichen Angaben zu enthalten.
+(5) Die Größe des amtlichen Stimmzettels für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters hat sich nach der Anzahl der in der Gemeinde zu berücksichtigenden Wahlvorschläge zu richten. Das Ausmaß des amtlichen Stimmzettels für die Wahl des Gemeinderates hat zumindest dem Format DIN A4, das Ausmaß des amtlichen Stimmzettels für die Wahl des Bürgermeisters zumindest dem Format DIN A5 zu entsprechen oder hat nach Notwendigkeit jeweils ein Vielfaches davon zu betragen. Die Angaben auf den Stimmzetteln sind in schwarzer Farbe zu drucken und müssen für alle Bezeichnungen der wahlwerbenden Parteien nach Abs. 2 und die Angaben nach Abs. 3 die gleiche Form aufweisen. Bei mehr als dreizeiligen Parteibezeichnungen und bei Kurzbezeichnungen mit mehr als fünf Schriftzeichen kann jedoch die Größe der Schriften dem zur Verfügung stehenden Raum angepaßt werden. Die Parteien und ihre Wahlwerber sind auf dem Stimmzettel für die Wahl des Gemeinderates von links nach rechts in der im § 44 für die Wahlvorschläge vorgeschriebenen Reihenfolge anzuführen. Die Wahlwerber sind mit Familien- und Vornamen sowie Geburtsjahr anzugeben. Die Reihenfolge der Wahlwerber hat jener auf den kundgemachten Wahlvorschlägen zu entsprechen.
+(6) Die amtlichen Stimmzettel nach Abs. 1 sind durch die Bezirksverwaltungsbehörden im Wege der Gemeinden den Gemeinde-, Sprengel- und Sonderwahlbehörden entsprechend der endgültigen Zahl der Wahlberechtigten in der Gemeinde zusätzlich einer Reserve von 20 v. H., zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
+
+## § 58
+<!-- {"label":"§ 58","id":"LBG12004432","since":"1992-07-01"} -->
+
+**§ 58**
+**Zustellung von Musterstimmzetteln**
+(1) Jedem Wahlberechtigten ist je ein Musterstimmzettel (Abs. 2) für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters zur Verfügung zu stellen. Die Gemeinde hat dafür zu sorgen, daß dieser spätestens am vierten Tag vor dem Wahltag bei der im Wählerverzeichnis angeführten Adresse des Wahlberechtigen einlangt. Auf die Ausfolgung eines Musterstimmzettels besteht kein Rechtsanspruch.
+(2) Die Musterstimmzettel haben hinsichtlich der Größe und der darauf befindlichen Angaben den amtlichen Stimmzetteln für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters zu entsprechen. In der Farbe des Papiers haben sie sich jedoch deutlich von diesen zu unterscheiden. Überdies müssen sie den Aufdruck “Muster” und “Ungültiger Stimmzettel” aufweisen.
+(3) Die Musterstimmzettel sind durch die Bezirksverwaltungsbehörden den Gemeinden entsprechend der endgültigen Zahl der Wahlberechtigten in der Gemeinde zur Verfügung zu stellen.
+
+## § 59
+<!-- {"label":"§ 59","id":"LBG12004433","since":"1992-07-01"} -->
+
+**§ 59**
+**Ausfüllen des Stimmzettels für die Wahl des Gemeinderates**
+(1) Der Wähler hat auf dem Stimmzettel für die Wahl des Gemeinderates jene Partei zu bezeichnen, die er wählen will.
+(2) Jeder Wähler ist berechtigt, auf dem Stimmzettel für die Wahl des Gemeinderates Wahlwerbern jener Partei, die erwählt, bis zu drei Vorzugsstimmen zu geben. Zwei davon kann er auf denselben Wahlwerber vereinen. Der Wähler gibt die Vorzugsstimmen, indem er in die auf dem Stimmzettel neben den Namen der Wahlwerber aufscheinenden Kästchen für jede Vorzugsstimme ein liegendes Kreuz oder ein ähnlich deutliches Zeichen einträgt.
+
+## § 60
+<!-- {"label":"§ 60","id":"LBG12004434","since":"1992-07-01"} -->
+
+**§ 60**
+**Ausfüllen des Stimmzettels für die Wahl des Bürgermeisters**
+(1) Der Wähler hat auf dem amtlichen Stimmzettel für die Wahl des Bürgermeisters nach § 57 Abs. 3 jenen Wahlwerber zu bezeichnen, den er wählen will.
+(2) Auf dem amtlichen Stimmzettel für die Wahl des Bürgermeisters nach § 57 Abs. 4 hat der Wähler zu bezeichnen, ob er sich für die Wahl des im Stimmzettel genannten Wahlwerbers ausspricht oder nicht.
+
+## § 61
+<!-- {"label":"§ 61","id":"LBG12004435","since":"1992-07-01"} -->
+
+**8. Abschnitt**
+**Gültigkeit und Ungültigkeit von Stimmzetteln**
+**§ 61**
+**Gültiger Stimmzettel für die Wahl des Gemeinderates**
+(1) Der amtliche Stimmzettel für die Wahl des Gemeinderates ist gültig ausgefüllt, wenn der Wähler durch Anbringen von Zeichen oder Worten auf dem Stimmzettel eindeutig zu erkennen gibt, welche Partei er wählen will. Dies kann insbesondere dadurch geschehen, daß der Wähler ausschließlich entweder
+- 1. in einem einzigen der neben den Parteibezeichnungen vorgedruckten Kreise ein liegendes Kreuz oder ein ähnlich deutliches Zeichen einträgt oder
+- 2. die Parteibezeichnung einer einzigen Partei auf andere Weise anzeichnet oder
+- 3. die Parteibezeichnungen der übrigen Parteien durchstreicht oder
+- 4. die Bezeichnung einer einzigen Partei auf dem Stimmzettel anbringt oder
+- 5. einem oder mehreren Wahlwerbern einer einzigen Partei Vorzugsstimmen gibt oder
+- 6. sämtliche Wahlwerber der übrigen Parteien durchstreicht.
+(2) Auf einem Stimmzettel angebrachte Zeichen oder Worte, die nicht der Bezeichnung der gewählten Partei oder der Vergabe von Vorzugsstimmen dienen, haben auf die Gültigkeit des Stimmzettels keinen Einfluß. Dasselbe gilt von allfälligen Beilagen im Wahlkuvert.
+
+## § 62
+<!-- {"label":"§ 62","id":"LBG12004436","since":"1992-07-01"} -->
+
+**§ 62**
+**Gültiger Stimmzettel für die Wahl des Bürgermeisters**
+(1) Der amtliche Stimmzettel für die Wahl des Bürgermeisters nach § 57 Abs. 3 ist gültig ausgefüllt, wenn der Wähler durch Anbringen von Zeichen oder Worten auf dem Stimmzettel eindeutig zu erkennen gibt, welchen Wahlwerber er wählen will. Dies kann insbesondere dadurch geschehen, daß der Wähler ausschließlich entweder
+- 1. in einem einzigen der neben dem Namen der Wahlwerber vorgedruckten Kreise ein liegendes Kreuz oder ein ähnlich deutliches Zeichen einträgt oder
+- 2. einen einzigen Wahlwerber auf andere Weise anzeichnet oder
+- 3. die Namen der übrigen Wahlwerber durchstreicht oder
+- 4. den Namen eines einzigen Wahlwerbers auf dem Stimmzettel anbringt.
+(2) Der amtliche Stimmzettel für die Wahl des Bürgermeisters nach § 57 Abs. 4 ist gültig ausgefüllt, wenn aus ihm der Wille des Wählers eindeutig zu erkennen ist. Dies ist insbesondere der Fall, wenn der Wähler in einem der neben den Worten “Ja” oder “Nein” vorgedruckten Kreise ein liegendes Kreuz oder ein ähnlich deutliches Zeichen anbringt, aus dem eindeutig hervorgeht, ob er sich für die Wahl des im Stimmzettel genannten Wahlwerbers ausspricht oder nicht. Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Wählers auf andere Weise, zum Beispiel durch Anhaken oder Unterstreichen der Worte “Ja” oder “Nein” oder durch sonstige entsprechende Bezeichnung eindeutig zu erkennen ist.
+(3) Auf einem Stimmzettel angebrachte Zeichen oder Worte, die nicht der Bezeichnung des Wahlwerbers (Stimmzettel nach § 57 Abs. 3) oder zur Bezeichnung des Wortes “Ja” oder “Nein” (Stimmzettel nach § 57 Abs. 4) dienen, haben auf die Gültigkeit des Stimmzettels keinen Einfluß. Dasselbe gilt von allfälligen Beilagen im Wahlkuvert.
+
+## § 63
+<!-- {"label":"§ 63","id":"LBG12004437","since":"1992-07-01"} -->
+
+**§ 63**
+**Ungültiger Stimmzettel für die Wahl des Gemeinderates**
+(1) Der Stimmzettel für die Wahl des Gemeinderates ist ungültig, wenn
+- 1. ein anderer als der amtliche Stimmzettel für die Wahl des Gemeinderates zur Stimmabgabe verwendet wurde oder
+- 2. zwei oder mehrere Parteien angezeichnet wurden oder
+- 3. ausschließlich Wahlwerbern verschiedener Parteien Vorzugsstimmen gegeben wurden oder
+- 4. weder eine Partei angezeichnet noch einem Wahlwerber einer Vorzugsstimme gegeben wurde und auf dem Stimmzettel auch keine Bezeichnung im Sinne des § 61 Abs. 1 Z 4 aufscheint oder
+- 5. die Stimmzettel derart beeinträchtigt wurde, daß die Bezeichnung einer bestimmten Partei oder eines bestimmten Wahlwerbers nicht ersichtlich ist oder
+- 6. aus dem vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht eindeutig hervorgeht, welche Parteiliste er wählen wollte.
+(2) Wahlkuverts, die keinen Stimmzettel für die Wahl des Gemeinderates enthalten, gelten als ungültige Stimmzettel.
+
+## § 64
+<!-- {"label":"§ 64","id":"LBG40012270","since":"1992-07-01"} -->
+
+**§ 64**
+**Ungültige Stimmzettel für die Wahl des Bürgermeisters**
+(1) Der Stimmzettel für die Wahl des Bürgermeisters nach § 57 Abs. 3 ist ungültig, wenn
+- 1. ein anderer als der amtliche Stimmzettel für die Wahl des Bürgermeisters zur Stimmabgabe verwendet wurde oder
+- 2. zwei oder mehrere Wahlwerber angezeichnet wurden oder
+- 3. kein Wahlwerber angezeichnet und auf dem amtlichen Stimmzettel auch keine Bezeichnung im Sinne des § 62 Abs. 1 Z 4 angebracht wurde oder
+- 4. der Stimmzettel derart beeinträchtigt wurde, daß die Bezeichnung eines bestimmten Wahlwerbers nicht ersichtlich ist oder
+- 5. aus dem vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht eindeutig hervorgeht, welchen Wahlwerber er wählen wollte.
+(2) Der Stimmzettel für die Wahl des Bürgermeisters nach § 57 Abs. 4 ist ungültig, wenn
+- 1. ein anderer als der amtliche Stimmzettel zur Abgabe der Stimme verwendet wurde oder
+- 2. der Stimmzettel derart beeinträchtigt wurde, daß aus ihm nicht eindeutig hervorgeht, ob der Wähler die Frage mit “Ja” oder “Nein” beantwortet hat oder
+- 3. überhaupt keine Kennzeichnung des Stimmzettels vorgenommen wurde oder
+- 4. die Frage sowohl mit “Ja” als auch mit “Nein” beantwortet wurde oder
+- 5. aus den vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht eindeutig hervorgeht, ob er die Frage mit “Ja” oder “Nein” beantworten wollte.
+
+## § 65
+<!-- {"label":"§ 65","id":"LBG12004438","since":"1992-07-01"} -->
+
+**§ 65**
+**Mehrere amtliche Stimmzettel in einem Wahlkuvert**
+Enthält ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Gemeinderates, so sind sämtliche Eintragungen auf diesen amtlichen Stimmzetteln als auf einem von ihnen erfolgt anzusehen. Dies gilt sinngemäß für den Fall, daß ein Wahlkuvert mehrere amtliche Stimmzettel für die Wahl des Bürgermeisters enthält. Die Gültigkeit ist nach den §§ 61 bis 64 zu beurteilen.
+
+## § 66
+<!-- {"label":"§ 66","id":"LBG40012271","since":"1992-07-01"} -->
+
+**9. Abschnitt**
+**Ermittlungsverfahren zur Feststellung des Wahlergebnisses**
+**§ 66**
+**Stimmzettelprüfung, Stimmenzählung**
+(1) Wenn die für die Wahlhandlung festgesetzte Wahlzeit abgelaufen ist und alle bis dahin im Wahllokal oder in dem von der Wahlbehörde bestimmten Warteraum erschienenen Wähler gestimmt haben, erklärt die Wahlbehörde die Stimmabgabe für geschlossen. Nach Abschluß der Stimmabgabe ist das Wahllokal, in dem nur die Mitglieder und Ersatzmitglieder der Wahlbehörde, deren Hilfsorgane und die Wahlzeugen verbleiben dürfen, zu schließen.
+(2) Nach Schließung des Wahllokales nach Abs. 1 hat die Wahlbehörde zunächst die nicht zur Ausgabe gelangten amtlichen Stimmzettel zu verpacken und mit einer entsprechenden Aufschrift zu versehen.
+(3) Die Wahlbehörde hat sodann - ausgenommen in den Fällen des Abs. 8 und 9 - die in der Wahlurne befindlichen Wahlkuverts gründlich zu mischen, die Wahlurne zu entleeren und festzustellen:
+- 1. die Zahl der abgegebenen Wahlkuverts,
+- 2. die Zahl der im Abstimmungsverzeichnis eingetragenen Wähler,
+- 3. den mutmaßlichen Grund, wenn die Zahl der abgegebenen Wahlkuverts mit der Zahl der im Abstimmungsverzeichnis eingetragenen Wähler nicht übereinstimmt.
+(4) Die Wahlbehörde öffnet hierauf die von den Wählern abgegebenen Wahlkuverts, entnimmt die Stimmzettel, überprüft deren Gültigkeit, versieht die ungültigen Stimmzettel getrennt für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters mit fortlaufenden Nummern und stellt getrennt für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters fest:
+- 1. die Zahl der abgegebenen gültigen und ungültigen Stimmen,
+- 2. die Zahl der abgegebenen ungültigen Stimmen,
+- 3. die Zahl der abgegebenen gültigen Stimmen,
+- 4. hinsichtlich der Wahl des Gemeinderates die auf die einzelnen Parteien entfallenden abgegebenen gültigen Stimmen (Parteisummen),
+- 5. hinsichtlich der Wahl des Bürgermeisters bei Verwendung von Stimmzetteln nach § 57 Abs. 3 die auf die einzelnen Wahlwerber für die Wahl des Bürgermeisters entfallenden abgegebenen gültigen Stimmen,
+- 6. hinsichtlich der Wahl des Bürgermeisters bei Verwendung von Stimmzetteln nach § 57 Abs. 4 die Summe der abgegebenen gültigen auf „Ja“ lautenden Stimmen und die Summe der abgegebenen gültigen auf „Nein“ lautenden Stimmen.
+(5) Anschließend hat die Wahlbehörde aufgrund der gültigen Stimmzettel für die Wahl des Gemeinderates die von jedem Wahlwerber erreichten Wahlpunkte zu ermitteln. Die Zahl der Wahlpunkte ist durch Zusammenzählen der Listenpunkte und der Vorzugspunkte zu ermitteln. Hiebei ist wie folgt vorzugehen:
+- 1. Der auf dem Stimmzettel an erster Stelle angeführte Wahlwerber erhält je Stimmzettel doppelt so viele Listenpunkte, wie Mandate in der betreffenden Gemeinde zu vergeben sind. Der auf dem Stimmzettel an zweiter Stelle angeführte Wahlwerber erhält einen Punkt weniger, der an dritter Stelle angeführt erhält zwei Punkte weniger und so fort.
+- 2. Für jede Vorzugsstimme erhält der Wahlwerber 20 Vorzugspunkte.
+(6) Die Vergabe von Vorzugsstimmen ist gültig, wenn der Wähler eindeutig zu erkennen gibt, welchen Wahlwerbern der von ihm gewählten Partei er die zulässige Anzahl der Vorzugsstimmen geben will. Die Vergabe von Vorzugsstimmen ist insbesondere ungültig, wenn der Wähler den Wahlwerbern der von ihm gewählten Partei mehr als drei Vorzugsstimmen gibt. Die Vergabe von Vorzugsstimmen an Wahlwerber einer anderen als der gewählten Partei und die Vergabe jener Vorzugsstimmen für denselben Wahlwerber, die über die Anzahl von zwei hinausgehen, gelten als nicht erfolgt.
+(7) Die nach den Abs. 3, 4 und 5 getroffenen Feststellungen sind sofort in der Niederschrift (§ 67) zu beurkunden und in den Gemeinden, die in Wahlsprengel eingeteilt sind, der Gemeindewahlbehörde auf die schnellste Art, wenn möglich telefonisch, bekanntzugeben.
+(8) Die Sonderwahlbehörde hat die nicht zur Ausgabe bzw. Verwendung gelangten amtlichen Stimmzettel zu verpacken, mit einer entsprechenden Aufschrift zu versehen und sodann sämtliche in der Wahlurne befindlichen Wahlkuverts in die Wahlurne der gemäß § 45 Abs. 2 bestimmten Wahlbehörde zu geben. Hiebei ist eine Niederschrift unter sinngemäßer Anwendung des § 67 Abs. 1 Z 1 bis 7 abzufassen. Der Niederschrift sind das Verzeichnis gemäß § 30 Abs. 6 sowie die Unterlagen gemäß § 67 Abs. 2 Z 2, 3 und 6 anzuschließen. § 67 Abs. 3 und 4 ist anzuwenden.
+(9) Die Sprengelwahlbehörden mit weniger als 50 Wahlberechtigten haben vor Entleerung der Wahlurne die Anzahl der im Abstimmungsverzeichnis eingetragenen Wähler festzustellen. Sofern sich bei dieser Sprengelwahlbehörde weniger als 30 Wahlberechtigte an der Wahl beteiligt haben, findet eine Auszählung der Stimmen vor dieser Wahlbehörde nicht statt. Die nicht zur Ausgabe bzw. zur Verwendung gelangten amtlichen Stimmzettel sind zu verpacken, mit einer entsprechenden Aufschrift zu versehen und sodann sämtliche in der Wahlurne befindlichen Wahlkuverts in der Wahlurne der gemäß § 45 Abs. 3 bestimmten Wahlbehörde zu geben. Hiebei ist eine Niederschrift unter sinngemäßer Anwendung des § 67 Abs. 1 Z 1 bis 7 abzufassen. Der Niederschrift sind die Unterlagen gemäß § 67 Abs. 2 Z 1 bis 3 und 6 anzuschließen. § 67 Abs. 3 und 4 ist anzuwenden.
+
+## § 67
+<!-- {"label":"§ 67","id":"LBG12004439","since":"1992-07-01"} -->
+
+**§ 67**
+**Niederschrift über die Stimmenzählung**
+(1) Die Niederschrift (§ 66 Abs. 7) hat, bezüglich der Z 5 und 8 getrennt für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters, zu enthalten:
+- 1. die Bezeichnung der Wahlbehörde und des Wahlortes (Gemeinde, Wahlsprengel, Wahllokal) sowie den Wahltag,
+- 2. die Namen der an- und abwesenden Mitglieder der Wahlbehörde,
+- 3. die Namen der anwesenden Wahlzeugen,
+- 4. Beginn und Ende der Wahlhandlung,
+- 5. die Anzahl der übernommenen amtlichen Stimmzettel,
+- 6. die Beschlüsse der Wahlbehörden über die Zulassung oder Nichtzulassung von Personen zur Stimmabgabe,
+- 7. sonstige Beschlüsse der Wahlbehörde, die während der Wahlhandlung gefaßt wurden (z. B. Unterbrechung der Wahlhandlung),
+- 8. die Feststellungen der Wahlbehörde nach dem § 66 Abs. 3 bis 5, wobei bei festgestellten ungültigen Stimmen auch der Grund der Ungültigkeit anzuführen ist,
+- 9. die Feststellung über die Einbeziehung der bei der Sonderwahlbehörde abgegebenen Stimmzettel,
+- 10. für den Fall des § 66 Abs. 9 die Feststellung über die Einbeziehung der bei der Sprengelwahlbehörde abgegebenen Stimmzettel.
+(2) Der Niederschrift sind, bezüglich der Z 4 bis 6 getrennt für die Wahl des Gemeinderates und für die Wahl des Bürgermeisters, anzuschließen:
+- 1. das Wählerverzeichnis,
+- 2. das Abstimmungsverzeichnis,
+- 3. die Empfangsbestätigung über die Anzahl der übernommenen amtlichen Stimmzettel,
+- 4. die ungültigen Stimmzettel, die gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
+- 5. die gültigen Stimmzettel, wobei jene für die Wahl des Gemeinderates nach Parteien und innerhalb dieser nach Stimmzettel mit und ohne Vorzugsstimmen für einen Wahlwerber und jene für die Wahl des Bürgermeisters nach Wahlwerbern geordnet gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
+- 6. die nicht zur Ausgabe gelangten amtlichen Stimmzettel (§ 66 Abs. 2),
+- 7. die von der Sonderwahlbehörde gemäß § 66 Abs. 8 zweiter Satz verfaßte Niederschrift und die dieser Niederschrift angeschlossenen Unterlagen,
+- 8. die von der Sprengelwahlbehörde gemäß § 66 Abs. 9 vierter Satz verfaßte Niederschrift und die dieser Niederschrift angeschlossenen Unterlagen.
+(3) Die Niederschrift ist von den Mitgliedern der Wahlbehörde zu unterfertigen. Wenn die Niederschrift nicht von allen Mitgliedern unterschrieben wird, ist der Grund hiefür anzugeben. Damit ist die Wahlhandlung beendet.
+(4) Die Niederschrift samt ihren Beilagen bildet den Wahlakt der Wahlbehörde.
+
+## § 68
+<!-- {"label":"§ 68","id":"LBG40012272","since":"1992-07-01"} -->
+
+**§ 68**
+**Zusammenrechnung der Sprengelergebnisse, Übermittlung der Wahlakten**
+(1) In Gemeinden, die in Wahlsprengel eingeteilt sind, hat die Gemeindewahlbehörde die ihr von den Sprengelwahlbehörden bekanntgegebenen Ergebnisse für den gesamten Bereich der Gemeinde zusammenzurechnen.
+(2) Die Sprengelwahlbehörden haben die Wahlakten verschlossen und womöglich im versiegelten Umschlag unverzüglich der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörde hat die von den Sprengelwahlbehörden vorgenommenen Feststellungen aufgrund der Niederschriften zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Für die Niederschrift gilt § 67 Abs. 1 Z 1 bis 8 sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl in der Gemeinde in der im § 66 Abs. 3, 4 und 5 gegliederten Form zu enthalten.
+(3) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wenn die Niederschrift nicht von allen Mitgliedern unterschrieben wird, ist der Grund hiefür anzugeben.
+(4) Den Niederschriften der in Abs. 1 bezeichneten Gemeindewahlbehörden sind die Wahlakten der Sprengelwahlbehörden und der Sonderwahlbehörden anzuschließen. Sie bilden in diesen Gemeinden den Wahlakt der Gemeindewahlbehörde.
+
+## § 69
+<!-- {"label":"§ 69","id":"LBG12004440","since":"1992-07-01"} -->
+
+**§ 69**
+**Maßnahmen bei außergewöhnlichen Ereignissen**
+(1) Wenn Umstände eintreten, die den Anfang, die Fortsetzung oder die Beendigung der Wahlhandlung verhindern, kann jede Wahlbehörde in ihrem Bereich die Wahlhandlung verlängern oder auf den nächsten Tag verschieben.
+(2) Jede Verlängerung oder Verschiebung ist unverzüglich ortsüblich bekanntzumachen, aber auch durch Anschlag an dem Gebäude, in welchem sich das Wahllokal befindet, zu verlautbaren. Die Gemeindewahlbehörde ist hievon auf raschestem Weg zu verständigen.
+(3) Wenn die Stimmabgabe bereits begonnen hatte oder wenn das Ermittlungsverfahren unterbrochen wurde, sind die Wahlakten und die Wahlurne mit den darin enthaltenen Wahlkuverts und Stimmzetteln von der Wahlbehörde bis zur Fortsetzung der Wahlhandlung oder des Ermittlungsverfahrens unter Verschluß zu nehmen und sicher zu verwahren.
+
+## § 70
+<!-- {"label":"§ 70","id":"LBG12004441","since":"1992-07-01"} -->
+
+**§ 70**
+**Wahlzahl, Verteilung der Gemeinderatssitze**
+(1) Die Gemeindewahlbehörde verteilt die zu vergebenden Gemeinderatssitze auf die Wahlvorschläge der wahlwerbenden Parteien aufgrund der Wahlzahl.
+(2) Die Wahlzahl wird wie folgt berechnet: Die Parteisummen werden nach ihrer Größe geordnet nebeneinander geschrieben. Unter jeder Parteisumme wird die Hälfte geschrieben, darunter das Drittel, das Viertel, das Fünftel, das Sechstel usw. (Bruchteile sind zu ermitteln). Alle auf diese Weise ermittelten Teilzahlen, ohne Unterschied, ob sie in den nebeneinander geschriebenen Spalten einmal oder mehrmals vorkommen, und die Parteisummen werden, beginnend mit der größten Parteisumme, nach ihrer Größe geordnet, untereinander geschrieben. Als Wahlzahl gilt die Zahl, die in dieser Reihe die sovielte ist, wie die Zahl der in der Gemeinde zu vergebenden Gemeinderatssitze beträgt.
+(3) Jede Partei erhält soviele Sitze, als die Wahlzahl in ihrer Parteisumme enthalten ist.
+(4) Wenn nach dieser Berechnung zwei oder mehrere wahlwerbende Gruppen auf einen Gemeinderatssitz denselben Anspruch haben, entscheidet das vom Wahlleiter zu ziehende Los.
+
+## § 71
+<!-- {"label":"§ 71","id":"LBG12004442","since":"1992-07-01"} -->
+
+**§ 71**
+**Verteilung der Mandate auf die Wahlwerber**
+(1) Die um eins verringerte Anzahl der Mandate, die gemäß § 70 auf eine Partei entfallen, sind den Wahlwerbern dieser Partei - vorbehaltlich des Abs. 5 - in der Reihenfolge der von ihnen erreichten Wahlpunktezahlen (§ 66 Abs. 5) zuzuweisen.
+(2) Das restliche der Partei zufallende Mandat ist das Vorzugsstimmenmandat. Es erhält der Wahlwerber, dem noch kein Mandat nach Abs. 1 zugewiesen wurde und dessen Vorzugsstimmenzahl
+- 1. größer ist als die der anderen Bewerber seiner Partei, denen kein Mandat nach Abs. 1 oder 5 zugewiesen wurde, und
+- 2. mindestens so groß ist wie 15 v.H. der für seine Partei abgegebenen gültigen Stimmen.
+(3) Kann das Vorzugsstimmenmandat nach Abs. 2 nicht vergeben werden, so ist es dem Wahlwerber der jeweiligen Partei mit der größten Wahlpunktezahl (§ 66 Abs. 5) zuzuweisen, dem noch kein Mandat nach Abs. 1 oder 5 zugewiesen wurde.
+(4) Bei gleicher Wahlpunktezahl in den Fällen der Abs. 1 und 3 entscheidet das Los. Dasselbe gilt, wenn zwei Wahlwerber einer Partei im Fall des Abs. 2 die gleiche Zahl an Vorzugsstimmen haben.
+(5) Hat der Wahlwerber für die Wahl des Bürgermeisters mehr als die Hälfte der für die Wahl des Bürgermeisters abgegebenen gültigen Stimmen erreicht, oder ist er einer der in die engere Wahl gekommenen Wahlwerber oder gilt er nach § 72 Abs. 3 und 4 als zum Bürgermeister gewählt, so ist ihm jedenfalls zuerst ein Mandat zuzuweisen.
+(6) Wahlwerber, die für die Zuweisung eines Mandates nicht in Betracht kommen, gelten in der Reihenfolge der Größe der von ihnen erreichten Wahlpunkte (§ 66 Abs. 5) als Ersatzmitglieder.
+
+## § 72
+<!-- {"label":"§ 72","id":"LBG12004443","since":"1992-07-01"} -->
+
+**§ 72**
+**Ergebnis der Wahl des Bürgermeisters**
+(1) Zum Bürgermeister ist jener Wahlwerber gewählt,
+- 1. auf dessen wahlwerbende Partei mindestens ein Mandat zum Gemeinderat nach § 70 entfällt und
+- 2. der mehr als die Hälfte der für die Wahl des Bürgermeisters abgegebenen gültigen Stimmen erreicht hat.
+(2) Hat kein Wahlwerber eine Mehrheit im Sinne des Abs. 1 für sich, so hat zwischen jenen beiden Wahlwerbern, auf deren wahlwerbende Parteien jeweils mindestens ein Mandat zum Gemeinderat nach § 70 entfällt, und die die meisten gültigen Stimmen für die Wahl des Bürgermeisters erhalten haben, ein zweiter Wahlgang (engere Wahl) stattzufinden. Würden wegen Stimmengleichheit mehr als zwei Wahlwerber in die engere Wahl kommen, so entscheidet das vom jüngsten Mitglied der Gemeindewahlbehörde zu ziehende Los, wer in die engere Wahl kommt.
+(3) Wenn nur zwei Wahlwerber für die Wahl des Bürgermeisters zur Wahl stehen, auf deren wahlwerbende Partei mindestens ein Mandat zum Gemeinderat nach § 70 entfällt und beide Wahlwerber jeweils die Hälfte der abgegebenen gültigen Stimmen erreichen, so gilt jener Wahlwerber als zum Bürgermeister gewählt, dessen wahlwerbende Partei bei der Wahl des Gemeinderates die größere Anzahl an Stimmen erreicht hat. Haben die wahlwerbenden Parteien beider Wahlwerber bei der Wahl des Gemeinderates die gleiche Anzahl an Stimmen erreicht, so entscheidet das vom Wahlleiter zu ziehende Los.
+(4) Als zum Bürgermeister gewählt gilt unabhängig von der Anzahl der für ihn abgegebenen gültigen Stimmen der Wahlwerber jener wahlwerbenden Partei, auf die mindestens ein Mandat zum Gemeinderat nach § 70 entfällt, wenn auf die wahlwerbende Partei der übrigen Wahlwerber für die Wahl des Bürgermeisters kein Mandat nach § 70 entfällt.
+(5) Bei Verwendung von Stimmzetteln nach § 57 Abs. 4 gilt der Wahlwerber als zum Bürgermeister gewählt, wenn
+- 1. auf seine wahlwerbende Partei mindestens ein Mandat zum Gemeinderat entfällt und
+- 2. die Summe der abgegebenen gültigen auf “Ja” lautenden Stimmen, die Summe der abgegebenen gültigen auf “Nein” lautenden Stimmen übersteigt.
+(6) Gilt bei Verwendung von Stimmzetteln nach § 57 Abs. 4 der Wahlwerber nicht nach Abs. 5 als zum Bürgermeister gewählt, so ist der Bürgermeister vom neu gewählten Gemeinderat aus der Mitte seiner Mitglieder zu wählen.
+(7) Entfällt auf keine wahlwerbende Partei eines Wahlwerbers für die Wahl des Bürgermeisters ein Mandat zum Gemeinderat nach § 70, so ist der Bürgermeister nach § 81 vom neu gewählten Gemeinderat aus der Mitte seiner Mitglieder zu wählen.
+
+## § 73
+<!-- {"label":"§ 73","id":"LBG40012273","since":"1992-07-01"} -->
+
+**§ 73**
+**Engere Wahl des Bürgermeisters**
+(1) Die Gemeindewahlbehörde hat die engere Wahl mindestens acht Tage vorher durch öffentlichen Anschlag kundzumachen. Die Kundmachung hat neben dem Tag der engeren Wahl den Vor- und Familiennamen, das Geburtsjahr, den Beruf und die Adresse der in die engere Wahl gekommenen Wahlwerber und die Bezeichnung der wahlwerbenden Partei sowie den Hinweis zu enthalten, daß bei der engeren Wahl nur für einen dieser beiden Wahlwerber die Stimme gültig abgegeben werden kann.
+(2) Der engeren Wahl sind die abgeschlossenen Wählerverzeichnisse der ersten Wahl unverändert zugrunde zu legen.
+(3) Für die engere Wahl des Bürgermeisters ist ein amtlicher Stimmzettel zu verwenden. Dieser hat für jeden der beiden Wahlwerber den Vor- und Familiennamen, das Geburtsjahr sowie den Beruf, im übrigen aber die aus dem Muster Anlage 7 ersichtlichen Angaben zu enthalten. Im übrigen gilt § 57 Abs. 1 letzter Satz, Abs. 3 vorletzter und letzter Satz und Abs. 5 sinngemäß.
+(4) Die Bestimmungen über die Wahl des Bürgermeisters gelten (mit Ausnahme des § 58) auch für die engere Wahl.
+(5) Die engere Wahl findet nicht statt, wenn einer der beiden Wahlwerber darauf verzichtet, sich dieser Wahl zu stellen. In diesem Fall gilt der andere Wahlwerber als gewählt. Die engere Wahl findet auch dann nicht statt, wenn beide Wahlwerber darauf verzichten, sich dieser Wahl zu stellen. In diesem Fall ist der Bürgermeister nach § 81 vom neu gewählten Gemeinderat aus der Mitte seiner Mitglieder zu wählen. Der Verzicht ist bis spätestens am 16. Tag vor dem Tag der engeren Wahl, 13 Uhr, bei der Gemeindewahlbehörde schriftlich zu erklären. Später abgegebene Verzichtserklärungen gelten als nicht erfolgt.
+(6) Stirbt ein Wahlwerber zwischen dem Tag der ersten Wahl und dem Tag der engeren Wahl, so ist § 39 Abs. 2 und 3 sinngemäß anzuwenden. Als Wahlwerber für die engere Wahl des Bürgermeisters darf jedoch nur ein Wahlwerber vorgeschlagen werden, dem nach § 70 ein Mandat zugewiesen wurde oder der für den verstorbenen Wahlwerber als Ersatzmitglied nachrückt. Wird kein Wahlwerber vorgeschlagen, so findet die engere Wahl nicht statt und gilt der andere Wahlwerber als gewählt. Sterben zwischen dem Tag der ersten Wahl und dem Tag der engeren Wahl beide Wahlwerber, so ist der Bürgermeister nach § 81 vom neu gewählten Gemeinderat aus der Mitte seiner Mitglieder zu wählen.
+(7) Erhalten bei der engeren Wahl beide Wahlwerber dieselbe Anzahl an Stimmen, so gilt jener Wahlwerber als zum Bürgermeister gewählt, dessen wahlwerbende Partei bei der Wahl des Gemeinderates die größere Anzahl an Stimmen erreicht hat. Haben die wahlwerbenden Parteien beider Wahlwerber bei der Wahl des Gemeinderates die gleiche Anzahl an Stimmen erreicht, so entscheidet das vom Wahlleiter zu ziehende Los.
+
+## § 74
+<!-- {"label":"§ 74","id":"LBG12004444","since":"1992-07-01"} -->
+
+**§ 74**
+**Ermittlung des Wahlergebnisses**
+(1) Die Gemeindewahlbehörde hat das endgültige Ergebnis der Wahl des Gemeinderates und der Wahl des Bürgermeisters in einer Niederschrift zu beurkunden.
+(2) Die Niederschrift hat mindestens zu enthalten:
+- 1. die Bezeichnung der Gemeindewahlbehörde, den Ort und die Zeit der Amtshandlung,
+- 2. die Namen der an- und abwesenden Mitglieder der Gemeindewahlbehörde,
+- 3. die Namen der anwesenden Wahlzeugen.
+(3) Hinsichtlich der Wahl des Gemeinderates hat die Niederschrift überdies zu enthalten:
+- 1. die Anzahl der auf die einzelnen wahlwerbenden Parteien entfallenden Mandate,
+- 2. die Namen der gewählten Mitglieder des Gemeinderates der einzelnen Gemeinderatsparteien in der ermittelten Reihenfolge unter Anführung der von ihnen erreichten Zahl von Wahlpunkten und Vorzugsstimmen,
+- 3. die Namen der Ersatzmitglieder der einzelnen Parteien in der ermittelten Reihenfolge unter Anführung der von ihnen erreichten Zahl von Wahlpunkten und Vorzugsstimmen,
+(4) Hinsichtlich der Wahl des Bürgermeisters hat die Niederschrift überdies zu enthalten:
+- 1. den Namen des Wahlwerbers, der als Bürgermeister gewählt wurde oder
+- 2. im Falle der engeren Wahl die Namen der Wahlwerber, zwischen denen die engere Wahl stattfindet oder
+- 3. die Feststellung, daß der Bürgermeister vom Gemeinderat zu wählen ist oder
+- 4. im Falle der Verwendung von Stimmzetteln nach § 57 Abs. 4, ob der Wahlwerber als zum Bürgermeister gewählt gilt.
+(5) Die Niederschrift ist von allen Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterschrieben, ist der Grund hiefür anzugeben.
+(6) In Gemeinden, die nicht in Wahlsprengel eingeteilt sind, erfolgt die Ermittlung des Wahlergebnisses im unmittelbaren Anschluß an die Stimmenzählung.
+(7) Die Gemeindewahlbehörde hat das Wahlergebnis unverzüglich der Landeswahlbehörde im Wege der Bezirkswahlbehörde mitzuteilen. Die Landeswahlbehörde kann über die dabei einzuhaltende Vorgangsweise nähere Anordnungen erlassen.
+
+## § 75
+<!-- {"label":"§ 75","id":"LBG12004445","since":"1992-07-01"} -->
+
+**10. Abschnitt**
+**Verlautbarung des Wahlergebnisses, Anfechtung der Wahl, Wiederholungswahlen, Vorzeitige Neuwahlen**
+**§ 75**
+**Verlautbarung des Wahlergebnisses**
+Die Gemeindewahlbehörde hat die Feststellungen gemäß § 74 Abs. 3 und 4 an der Amtstafel anzuschlagen sowie ortsüblich bekanntzumachen, wenn dies notwendig und zweckmäßig ist. Die Kundmachung hat die Bestimmung des § 76 als Belehrung und den Zeitpunkt zu enthalten, wann der Anschlag an der Amtstafel erfolgte.
+
+## § 76
+<!-- {"label":"§ 76","id":"LBG12004446","since":"1992-07-01"} -->
+
+**§ 76**
+**Anfechtung der Wahl**
+(1) Gegen das Ergebnis der Wahl des Gemeinderates und der Wahl des Bürgermeisters kann sowohl wegen behaupteter Unrichtigkeit der ziffernmäßigen Ermittlung des Wahlergebnisses als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Wahlergebnis von Einfluß sein konnten, Einspruch erhoben werden. Der Einspruch ist zu begründen. Er hat aufschiebende Wirkung.
+(2) Zur Erhebung des Einspruches gegen das Ergebnis der Wahl des Gemeinderates ist der Zustellungsbevollmächtigte jeder wahlwerbenden Partei berechtigt, die einen Wahlvorschlag für die Wahl des Gemeinderates eingereicht hat. Zur Erhebung des Einspruches gegen das Ergebnis der Wahl des Bürgermeisters ist der Zustellungsbevollmächtigte jeder wahlwerbenden Partei berechtigt, die einen Wahlvorschlag für die Wahl des Bürgermeisters eingebracht hat.
+(3) Der Einspruch ist innerhalb von acht Tagen nach Kundmachung des Wahlergebnisses (Anschlag an der Amtstafel gemäß § 75) schriftlich bei der Gemeindewahlbehörde einzubringen und binnen drei Tagen samt den dazugehörigen Wahlakten von der Gemeindewahlbehörde im Wege der Bezirkswahlbehörde der Landeswahlbehörde vorzulegen, die endgültig entscheidet. Sofern die Kundmachung des Wahlergebnisses die Feststellung enthält, daß eine engere Wahl des Bürgermeisters stattfindet (§ 74 Abs. 4 Z 2), ist der Einspruch gegen das Ergebnis der Wahl des Gemeinderates oder der Wahl des Bürgermeisters innerhalb von acht Tagen nach Kundmachung des Wahlergebnisses der engeren Wahl einzubringen; findet die engere Wahl aufgrund des § 73 Abs. 5 oder 6 nicht statt, ist der Einspruch gegen das Ergebnis der Wahl des Gemeinderates oder der Wahl des Bürgermeisters innerhalb von acht Tagen nach Kundmachung der Feststellungen gemäß § 74 Abs. 4 einzubringen.
+
+## § 77
+<!-- {"label":"§ 77","id":"LBG12004447","since":"1992-07-01"} -->
+
+**§ 77**
+**Wiederholungswahlen, Vorzeitige Neuwahlen**
+(1) Wenn eine Wahl des Gemeinderates von der Landeswahlbehörde oder vom Verfassungsgerichtshof aufgehoben wird, hat die Landesregierung binnen sechs Wochen nach der Entscheidung der Landeswahlbehörde bzw. nach Zustellung des Erkenntnisses des Verfassungsgerichtshofes die Wiederholungswahl des Gemeinderates und des Bürgermeisters auszuschreiben. Wird nur die Wahl des Bürgermeisters aufgehoben, hat die Landesregierung binnen sechs Wochen nur die Wiederholungswahl des Bürgermeisters auszuschreiben.
+(2) Der neugewählte Gemeinderat und der neugewählte Bürgermeister bleiben grundsätzlich bis zum Ende der laufenden Funktionsperiode im Amt. Bei Auflösung eines Gemeinderates während einer Wahlperiode ist die Neuwahl des Gemeinderates und des Bürgermeisters binnen sechs Monaten auszuschreiben. Wenn diese vorzeitige Neuwahl in dem Jahr, in dem die allgemeinen Gemeinderatswahlen durchgeführt werden, oder im Vorjahr stattgefunden hat, bleibt der neugewählte Gemeinderat und der Bürgermeister bis zur zweitnächsten allgemeinen Gemeinderatswahl im Amt.
+(3) Nimmt ein Bürgermeister seine Wahl zum Bürgermeister oder zum Mitglied des Gemeinderates nicht an oder endet sein Mandat vorzeitig, so hat die Landesregierung binnen sechs Wochen eine Neuwahl des Bürgermeisters auszuschreiben. Dies gilt nicht, wenn das Mandat des Bürgermeisters innerhalb eines Jahres vor dem nach § 3 Abs. 2 Z 1 frühestmöglichen Wahltag endet. In diesem Fall ist der Bürgermeister nach § 81 vom Gemeinderat aus der Mitte seiner Mitglieder zu wählen.
+(4) Auf die Wahl nach Abs. 2 und 3 erster Satz sind die §§ 1 bis 76 sinngemäß anzuwenden. Bei einer Neuwahl des Bürgermeisters nach Abs. 3 erster Satz darf jede Gemeinderatspartei eines ihrer Gemeinderatsmitglieder zur Wahl des Bürgermeisters vorschlagen. Der Wahlvorschlag ist frühestens am Stichtag und spätestens am 30. Tag vor dem Wahltag bis 13 Uhr bei der Gemeindewahlbehörde einzubringen.
+
+## § 78
+<!-- {"label":"§ 78","id":"LBG12004448","since":"1992-07-01"} -->
+
+**§ 78**
+**Annahme der Wahl**
+Die Wahl zum Mitglied des Gemeinderates gilt als angenommen, sofern der Gewählte nicht binnen drei Tagen nach Kundmachung des Wahlergebnisses (Anschlag an der Amtstafel gemäß § 75) die Nichtannahme des Mandates schriftlich erklärt hat. Diese Erklärung ist an den Gemeindewahlleiter zu richten und beim Gemeindeamt (Magistrat) einzubringen. Der Gemeindewahlleiter hat die Nichtannahme der Wahl unverzüglich der Bezirkswahlbehörde und dem Zustellungsbevollmächtigten jener wahlwerbenden Partei, auf deren Wahlvorschlag das Mitglied gewählt wurde, bekanntzugeben.
+
+## § 79
+<!-- {"label":"§ 79","id":"LBG12004449","since":"1992-07-01"} -->
+
+**III. Hauptstück**
+**Wahl des Gemeindevorstandes**
+**(Stadtsenates)**
+**§ 79**
+**Einberufung zur konstituierenden Sitzung**
+(1) Wenn innerhalb der gesetzlichen Frist (§ 76) keine Wahlanfechtung erfolgte oder über den vorgebrachten Einspruch von der Landeswahlbehörde endgültig entschieden worden ist, hat der neugewählte Bürgermeister, wenn dieser jedoch nach § 81 erst vom Gemeinderat aus der Mitte seiner Mitglieder zu wählen ist, das an Jahren älteste Mitglied des neugewählten Gemeinderates, binnen acht Tagen nach Ablauf der Einspruchsfrist oder nach Einlangen der Entscheidung der Landeswahlbehörde die gewählten Gemeinderatsmitglieder zur konstituierenden Sitzung und zur Wahl des Gemeindevorstandes (Stadtsenates) einzuberufen. Diese Sitzung ist innerhalb von acht Tagen nach der Einberufung abzuhalten.
+(2) Wenn nicht wenigstens drei Viertel der Zahl der Gemeinderatsmitglieder zur konstituierenden Sitzung erschienen sind, ist binnen zwei Wochen eine zweite Sitzung einzuberufen, die ohne Rücksicht auf die Zahl der Erschienenen beschlußfähig ist.
+(3) Die Teilnahme an der konstituierenden Gemeinderatssitzung ist Pflicht. Ein Ausbleiben bei der Sitzung oder ein sich Entfernen vor Beendigung der Wahl ist nur aus hinreichenden Gründen zulässig.
+
+## § 80
+<!-- {"label":"§ 80","id":"LBG12004450","since":"1992-07-01"} -->
+
+**§ 80**
+**Leitung der Wahl, Wahlablauf**
+(1) In der konstituierenden Sitzung des Gemeinderates führt der neugewählte Bürgermeister den Vorsitz. Sofern dieser aber erst vom Gemeinderat aus der Mitte seiner Mitglieder zu wählen ist, führt bis zum Abschluß der Wahl des Bürgermeisters das an Jahren älteste Mitglied des Gemeinderates den Vorsitz. Der Vorsitzende hat zwei Vertrauenspersonen aus der Zahl der übrigen Mitglieder des Gemeinderates unter Berücksichtigung der Parteienverhältnisse beizuziehen.
+(2) Der Gemeinderat hat zunächst die Anzahl der in der Gemeinde zu wählenden Vizebürgermeister festzulegen. Diese Festlegung gilt für die gesamte Funktionsperiode.
+(3) Sodann ist die Wahl der einzelnen Mitglieder des Gemeindevorstandes (Stadtsenates) vorzunehmen, wobei zuerst die Wahl des Bürgermeisters nach § 81 durchzuführen ist, wenn dieser vom Gemeinderat aus der Mitte seiner Mitglieder zu wählen ist.
+(4) Die Wahlen sind mittels Stimmzettels vorzunehmen. Über die Gültigkeit oder Ungültigkeit der Stimmzettel entscheidet der Vorsitzende nach Anhörung der Vertrauenspersonen.
+
+## § 81
+<!-- {"label":"§ 81","id":"LBG12004451","since":"1992-07-01"} -->
+
+**§ 81**
+**Wahl des Bürgermeisters durch den Gemeinderat**
+(1) Als gewählt ist derjenige anzusehen, auf welchen mehr als die Hälfte der abgegebenen gültigen Stimmen entfällt. Stimmzettel, die auf nicht wählbare Personen lauten oder die mehr als einen Namen einer wählbaren Person enthalten sowie Stimmzettel, die aus einem sonstigen Grund die Absicht des Wählers nicht eindeutig erkennen lassen, ferner leere Stimmzettel (Kuverts) sind ungültig. Stimmzettel, die auf den Familiennamen eines Gemeinderates lauten, sind gültig, wenn jede Verwechslung ausgeschlossen ist. Stimmzettel, die zwar mehrere Namen, jedoch nur einen wählbaren Bewerber enthalten, sind rücksichtlich dieses Bewerbers gültig.
+(2) Kommt bei der ersten Abstimmung die erforderliche Stimmenmehrheit nicht zustande, ist eine zweite Abstimmung vorzunehmen. Falls sich auch bei dieser nicht die nötige Stimmenmehrheit herausstellt, ist eine engere Wahl durchzuführen. Bei dieser haben sich die Wählenden auf die beiden Personen zu beschränken, die bei der zweiten Abstimmung die relativ meisten Stimmen erhielten. Bei Stimmengleichheit entscheidet das vom an Jahren jüngsten Mitglied des Gemeinderates zu ziehende Los, wer in die engere Wahl einzubeziehen ist. Jede Stimme, die bei der engeren Wahl auf andere Personen fällt, ist ungültig. Ergibt sich bei der engeren Wahl Stimmengleichheit, entscheidet das Los.
+(3) Lehnt der zum Bürgermeister Gewählte ausdrücklich die Annahme dieser Wahl ab, so ist die Wahl abzubrechen und binnen 14 Tagen neuerdings aufgrund derselben Bestimmungen zu veranlassen.
+
+## § 82
+<!-- {"label":"§ 82","id":"LBG40012274","since":"1992-07-01"} -->
+
+**§ 82**
+**Wahl der sonstigen Mitglieder des Gemeindevorstandes (Stadtsenates)**
+(1) Die Gemeindevorstandsstellen (Stadtsenatsstellen) werden in sinngemäßer Anwendung des § 70 auf die einzelnen Gemeinderatsparteien im Verhältnis ihrer Mandatszahl aufgeteilt. Haben zwei oder mehrere Gemeinderatsparteien denselben Anspruch auf eine Stelle im Gemeindevorstand, so fällt die Stelle jener dieser Gemeinderatsparteien zu, die bei der Wahl des Gemeinderates die größere Zahl der auf ihren Wahlvorschlag entfallenden Stimmen (Parteisummen) erreicht hat. Bei gleicher Parteisumme entscheidet das vom an Jahren jüngsten Mitglied des Gemeinderates zu ziehende Los. Die Mitglieder einer Gemeinderatspartei wählen die auf ihre Gemeinderatspartei entfallende Zahl von Gemeindevorstandsmitgliedern (Stadtsenatsmitgliedern) in einem eigenen Wahlgang unter sinngemäßer Anwendung des § 81.
+(2) Gehört der Bürgermeister einer Gemeinderatspartei an, die Anspruch auf Vertretung im Gemeindevorstand (Stadtsenat) hat, ist er in die letzte Zahl der Vorstandsmitglieder (Stadtsenatsmitglieder) seiner Gemeinderatspartei einzurechnen. Gehört der Bürgermeister einer Gemeinderatspartei an, die keinen Anspruch auf Vertretung im Gemeindevorstand (Stadtsenat) hat, ist er in die Gesamtzahl der Gemeindevorstandsstellen (Stadtsenatsstellen) nicht einzurechnen. Gehört der Bürgermeister der größten Gemeinderatspartei an und hat die nächstgrößte Gemeinderatspartei mindestens ein Drittel der Gemeinderatssitze inne, dann beginnt die Reihe der Wahl der übrigen Vorstandsmitglieder (Stadtsenatsmitglieder) mit der nächstgrößten Gemeinderatspartei, so daß der erstgewählte Vizebürgermeister dieser Gemeinderatspartei angehört. Hat hingegen die nächstgrößte Gemeinderatspartei weniger als ein Drittel der Gemeinderatssitze inne, dann fällt ihr ein allfällig zu wählender zweiter Vizebürgermeister jedenfalls dann zu, wenn diese Gemeinderatspartei nach der Wahl des Bürgermeisters und des ersten Vizebürgermeisters Anspruch auf eine Gemeindevorstandsstelle (Stadtsenatsstelle) hat.
+(3) Zur Vornahme der Wahl müssen mindestens drei Viertel der Zahl der Mitglieder des Gemeinderates von der betreffenden Gemeinderatspartei anwesend sein. Ist dies nicht der Fall, ist eine neuerliche Sitzung mit der gleichen Tagesordnung einzuberufen. Wenn auch bei dieser Sitzung die zur Vornahme der Wahl erforderliche Zahl von Mitgliedern der betreffenden Gemeinderatspartei nicht anwesend ist, geht das Wahlrecht an den Gemeinderat über, der an ihrer Stelle unverzüglich die Wahl vornimmt, ohne dabei eine bestimmte Gemeinderatspartei berücksichtigen zu müssen.
+(4) Lehnt der zum Vizebürgermeister bzw. Mitglied des Gemeindevorstandes (Stadtsenates) Gewählte die Annahme dieser Wahl ab, so ist sofort eine neue Wahl durchzuführen.
+
+## § 83
+<!-- {"label":"§ 83","id":"LBG12004452","since":"1992-07-01"} -->
+
+**§ 83**
+**Niederschrift über die Vorstandswahl**
+Über die Durchführung der Wahl des Gemeindevorstandes (Stadtsenates) ist eine Niederschrift aufzunehmen, die vom Leiter der Wahl sowie von sämtlichen anwesenden Mitgliedern des Gemeinderates zu unterfertigen und mit den Akten über die Wahl der Mitglieder des Gemeinderates bei der Gemeinde zu hinterlegen ist.
+
+## § 84
+<!-- {"label":"§ 84","id":"LBG12004453","since":"1992-07-01"} -->
+
+**§ 84**
+**Anfechtung der Vorstandswahl**
+(1) Die Wahl eines aus der Mitte der Mitglieder des Gemeinderates gewählten Bürgermeisters oder der sonstigen Mitglieder des Gemeindevorstandes (Stadtsenates) kann binnen acht Tagen nach der Wahl bei der zuständigen Bezirkswahlbehörde angefochten werden. Hiezu bedarf es eines Antrages von einem Zehntel der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern.
+(2) Die Entscheidung der Bezirkswahlbehörde kann innerhalb von acht Tagen nach Zustellung von einem Zehntel der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern mit Berufung angefochten werden. Die Berufung ist bei der Bezirkswahlbehörde einzubringen und vom Bezirkswahlleiter unverzüglich der Landeswahlbehörde vorzulegen. Diese entscheidet endgültig.
+(3) Eine etwaige Anfechtung der Wahl des Gemeindevorstandes (Stadtsenates) hat keine aufschiebende Wirkung und steht daher der vorzunehmenden Angelobung und dem Antritt des Amtes nicht entgegen.
+
+## § 85
+<!-- {"label":"§ 85","id":"LBG12004454","since":"1992-07-01"} -->
+
+**IV. Hauptstück**
+**Enden der Mandate und Ämter, Besetzung erledigter Stellen**
+**§ 85**
+**Enden des Mandates und Amtes**
+(1) Das Mandat des einzelnen Mitgliedes des Gemeinderates, das Amt des Mitgliedes des Gemeindevorstandes (Stadtsenates) und das Amt des Bürgermeisters endet, abgesehen von den Fällen des Ablebens oder des Ablaufes der Funktionsperiode, durch Verzicht auf ein bereits angenommenes Amt bzw. Mandat oder durch Verlust.
+(2) Der Bürgermeister, falls dessen Amt endet, der Vizebürgermeister, hat das Enden eines Mandates bzw. Amtes (Abs. 1) unverzüglich der Bezirkswahlbehörde und dem Zustellungsbevollmächtigten jener Gemeinderatspartei, auf deren Wahlvorschlag das Mitglied gewählt wurde, bekanntzugeben.
+
+## § 86
+<!-- {"label":"§ 86","id":"LBG12004455","since":"1992-07-01"} -->
+
+**§ 86**
+**Amtsverzicht, Mandatsverzicht**
+(1) Der Verzicht auf ein bereits angenommenes Mandat als Mitglied des Gemeinderates oder auf das Amt des Bürgermeisters ist erst nach Beendigung der Wahl des Gemeindevorstandes (Stadtsenates) zulässig.
+(2) Der Verzicht muß schriftlich erklärt werden. Die Erklärung ist an den Bürgermeister, falls dieser auf sein Amt bzw. Mandat verzichtet, an den Vizebürgermeister zu richten und beim Gemeindeamt (Magistrat) einzubringen.
+(3) Der Verzicht auf das Amt bzw. Mandat wird mit dem Einlangen der Erklärung beim Gemeindeamt (Magistrat) rechtswirksam, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angeführt ist.
+
+## § 87
+<!-- {"label":"§ 87","id":"LBG12004456","since":"1992-07-01"} -->
+
+**§ 87**
+**Mandatsverlust eines Mitgliedes des Gemeinderates**
+(1) Ein Mitglied des Gemeinderates ist seines Mandates verlustig zu erklären, wenn
+- 1. ein Umstand bekannt wird, der ursprünglich seine Wählbarkeit ausgeschlossen hätte,
+- 2. es nach erfolgter Wahl die Wählbarkeit verliert,
+- 3. es die Angelobung nicht in der vorgeschriebenen Weise leistet,
+- 4. es zur konstituierenden Sitzung des Gemeinderates nicht erscheint oder sich aus dieser vor Beendigung der Wahl des Bürgermeisters (§ 81) oder der sonstigen Mitglieder des Gemeindevorstandes (Stadtsenates) entfernt, ohne seine Abwesenheit oder seine Entfernung hinreichend zu rechtfertigen,
+- 5. es sich ohne triftigen Entschuldigungsgrund trotz Aufforderung weigert, sein Mandat auszuüben. Als Weigerung, das Mandat auszuüben, gilt ein dreimaliges, aufeinanderfolgendes, unentschuldigtes Fernbleiben von ordnungsgemäß einberufenen Sitzungen des Gemeinderates.
+(2) Der Mandatsverlust ist mit Bescheid der Landesregierung auszusprechen.
+
+## § 88
+<!-- {"label":"§ 88","id":"LBG12004457","since":"1992-07-01"} -->
+
+**§ 88**
+**Amtsverlust als Mitglied des Gemeindevorstandes (Stadtsenates)**
+(1) Ein Mitglied des Gemeindevorstandes (Stadtsenates) verliert sein Amt, wenn sein Mandat als Mitglied des Gemeinderates endet; der Bürgermeister und der Vizebürgermeister verlieren ihr Amt überdies, wenn sie sich weigern, das Gelöbnis zu leisten.
+(2) Ein vom Bürgermeister verschiedenes Mitglied des Gemeindevorstandes (Stadtsenates) verliert sein Amt überdies, wenn ihm aufgrund eines schriftlichen Antrages, der vom Bürgermeister in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen ist, von den Gemeinderatsmitgliedern seiner Gemeinderatspartei in geheimer Abstimmung das Mißtrauen ausgesprochen wird.
+(3) Bei der Vornahme der Abstimmung nach Abs. 2 müssen mindestens drei Viertel der Mitglieder des Gemeinderates der betreffenden Gemeinderatspartei anwesend sein.
+(4) Der Amtsverlust tritt ein:
+- 1. im Falle des Abs. 1 erster Halbsatz mit der Rechtswirksamkeit des Mandatsverzichtes (§ 86 Abs. 3) oder des den Mandatsverlust feststellenden Bescheides (§ 87 Abs. 2);
+- 2. im Falle des Abs. 1 zweiter Halbsatz mit der Verweigerung des Gelöbnisses;
+- 3. im Falle des Abs. 2 mit der Verkündung des Abstimmungsergebnisses.
+
+## § 89
+<!-- {"label":"§ 89","id":"LBG12004458","since":"1992-07-01"} -->
+
+**§ 89**
+**Amtsverlust des Bürgermeisters**
+(1) Ein von der Gesamtheit der Wahlberechtigten der Gemeinde gewählter Bürgermeister verliert unbeschadet der Bestimmungen des § 88 Abs. 1 sein Amt als Bürgermeister, wenn er durch Volksabstimmung (§ 92 ff) abgesetzt wird.
+(2) Ein vom Gemeinderat aus der Mitte seiner Mitglieder gewählter Bürgermeister verliert unbeschadet der Bestimmungen des § 88 Abs. 1 sein Amt als Bürgermeister, wenn ihm aufgrund eines schriftlichen Antrages, der vom Bürgermeister in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen ist, vom Gemeinderat in geheimer Abstimmung das Mißtrauen ausgesprochen wird. Der Antrag muß von mindestens einem Viertel der Gemeinderatsmitglieder unterfertigt sein.
+(3) Während der Beratung und Beschlußfassung über die Anträge nach Abs. 1 und 2 hat der Vizebürgermeister den Vorsitz zu führen. Der erste Vizebürgermeister hat im Falle der Annahme des Antrages nach Abs. 2 sogleich die Geschäfte zu übernehmen und die erforderlichen Maßnahmen zur Durchführung der Nachwahl des Bürgermeisters nach § 90 einzuleiten.
+
+## § 90
+<!-- {"label":"§ 90","id":"LBG40012275","since":"1992-07-01"} -->
+
+**§ 90**
+**Neubesetzung frei gewordener Ämter**
+(1) Endet das Amt eines vom Gemeinderat aus der Mitte seiner Mitglieder gewählten Bürgermeisters oder eines sonstigen Mitgliedes des Gemeindevorstandes (Stadtsenates) vorzeitig, so ist binnen vier Wochen eine Nachwahl für den restlichen Teil der Funktionsperiode vorzunehmen.
+(2) Zur Nachwahl des Bürgermeisters ist der Gemeinderat vom Vizebürgermeister einzuberufen, der auch den Vorsitz zu führen hat.
+(3) Für die Nachwahlen gelten die §§ 80 Abs. 4 und 81 bis 84 sinngemäß.
+
+## § 91
+<!-- {"label":"§ 91","id":"LBG12004459","since":"1992-07-01"} -->
+
+**§ 91**
+**Ersatzmitglieder**
+(1) Wahlwerber, die für die Zuweisung eines Mandates nicht in Betracht gekommen sind oder ein Mandat nicht angenommen haben, sowie solche, die ihr Mandat angenommen, in der Folge aber darauf verzichtet haben, bleiben Ersatzmitglieder, solange sie nicht ausdrücklich ihre Streichung aus der Liste der Ersatzmitglieder verlangt haben (Abs. 4).
+(2) Ersatzmitglieder werden von der Bezirkswahlbehörde auf freigewordene Mandate berufen. Die Reihenfolge für die Berufung der Ersatzmitglieder bestimmt sich nach § 71.
+(3) Lehnt ein Ersatzmitglied, das auf ein freigewordenes Mandat berufen wird, diese Berufung ab, so bleibt es dennoch auf der Reihe der Liste der Ersatzmitglieder.
+(4) Ein Ersatzmitglied kann jederzeit von der Bezirkswahlbehörde seine Streichung aus der Liste der Ersatzmitglieder verlangen. Der Bezirkswahlleiter hat die erfolgte Streichung dem Zustellungsbevollmächtigten jener Gemeinderatspartei, auf deren Wahlvorschlag das Mitglied gewählt wurde, bekanntzugeben.
+
+## § 92
+<!-- {"label":"§ 92","id":"LBG12004460","since":"1992-07-01"} -->
+
+**V. Hauptstück**
+**Volksabstimmung über die Absetzung des Bürgermeisters**
+**§ 92**
+**Verlangen einer Volksabstimmung**
+(1) Das Recht der Volksabstimmung im Sinne dieses Gesetzes ist das Recht der Gemeindemitglieder zu entscheiden, ob ein von der Gesamtheit der Wahlberechtigten der Gemeinde gewählter Bürgermeister abgesetzt werden soll.
+(2) Eine Volksabstimmung ist durchzuführen, wenn sie der Gemeinderat aufgrund eines schriftlichen Antrages, der vom Bürgermeister in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen ist, mit Zweidrittelmehrheit verlangt. Durch einen derartigen Beschluß ist der Bürgermeister an der ferneren Ausübung seines Amtes nicht verhindert. Der Antrag auf Durchführung einer Volksabstimmung über die Absetzung des Bürgermeisters muß von mindestens einem Viertel der Gemeinderatsmitglieder unterfertigt sein.
+(3) Während der Beratung und Beschlußfassung nach Abs. 2 hat der Vizebürgermeister den Vorsitz zu führen.
+
+## § 93
+<!-- {"label":"§ 93","id":"LBG12004461","since":"1992-07-01"} -->
+
+**§ 93**
+**Anordnung der Volksabstimmung**
+(1) Der Gemeinderat hat innerhalb von vier Wochen durch Verordnung eine Volksabstimmung anzuordnen, wenn er die Durchführung einer Volksabstimmung verlangt.
+(2) Die Verordnung hat zu enthalten:
+- 1. den Tag der Volksabstimmung; dieser ist auf einen Sonntag oder anderen öffentlichen Ruhetag innerhalb von drei Monaten nach Kundmachung der Verordnung (Abs. 3) festzusetzen;
+- 2. den Stichtag; dieser darf nicht vor dem Tag der Anordnung der Volksabstimmung liegen;
+- 3. den Hinweis, daß die Wahlberechtigten der Gemeinde entscheiden werden, ob der Bürgermeister abgesetzt werden soll.
+(3) Die Verordnung ist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist.
+(4) Die Verordnung ist in den letzten vier Wochen vor dem Tag der Abstimmung im Gemeindeamt (Magistrat) während der Amtsstunden zur öffentlichen Einsichtnahme aufzulegen. Überdies muß die Verordnung am Tag der Volksabstimmung in jedem Abstimmungslokal aufliegen.
+
+## § 95
+<!-- {"label":"§ 95","id":"LBG12004462","since":"1992-07-01"} -->
+
+**§ 95**
+**Abstimmungssprengel, Stimmlisten, Abstimmungsverfahren, Maßnahmen bei außergewöhnlichen Ereignissen**
+(1) Wahlsprengel, die anläßlich der letzten Wahl zum Gemeinderat gebildet wurden, sind Abstimmungssprengel für die Volksabstimmung über die Absetzung des Bürgermeisters.
+(2) Für die Erfassung der Stimmberechtigten gelten die §§ 20 bis 30 und für das Abstimmungsverfahren die §§ 45 bis 56 und 69 sinngemäß.
+
+## § 96
+<!-- {"label":"§ 96","id":"LBG12004463","since":"1992-07-01"} -->
+
+**§ 96**
+**Amtlicher Stimmzettel für die Volksabstimmung**
+(1) Der amtliche Stimmzettel darf nur auf Anordnung der Bezirkswahlbehörde hergestellt werden.
+(2) Der amtliche Stimmzettel hat dem Format DIN A5 zu entsprechen und hat die Bezeichnung “Amtlicher Stimmzettel” und “Volksabstimmung” mit Beifügung des Tages sowie die Frage “Soll NN als Bürgermeister abgesetzt werden?” und darunter die Worte “Ja” oder “Nein” jeweils daneben mit einem Kreis, im übrigen die aus dem Muster Anlage 8 ersichtlichen Angaben zu enthalten.
+(3) Die amtlichen Stimmzettel sind durch die Bezirksverwaltungsbehörden im Wege der Gemeinde den örtlichen Wahlbehörden entsprechend der endgültigen Zahl der Wahlberechtigten in der Gemeinde zusätzlich einer Reserve von 5 v.H. zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
+
+## § 97
+<!-- {"label":"§ 97","id":"LBG12004464","since":"1992-07-01"} -->
+
+**§ 97**
+**Gültiger und ungültiger Stimmzettel**
+Für die Gültigkeit des Stimmzettels gilt § 62 Abs. 2 und 3, für die Ungültigkeit des Stimmzettels § 64 Abs. 2 und für die Beurteilung mehrerer amtlicher Stimmzettel in einem Wahlkuvert § 65 sinngemäß.
+
+## § 98
+<!-- {"label":"§ 98","id":"LBG12004465","since":"1992-07-01"} -->
+
+**§ 98**
+**Stimmzettelprüfung, Stimmenzählung**
+(1) Wenn die festgesetzte Abstimmungszeit abgelaufen ist und alle bis dahin im Abstimmungslokal oder im vorgesehenen Warteraum erschienenen Stimmberechtigten abgestimmt haben, hat die Wahlbehörde die Stimmabgabe für geschlossen zu erklären und das Abstimmungslokal, in dem nur die Mitglieder und Ersatzmitglieder der Wahlbehörde, deren Hilfsorgane und die Wahlzeugen verbleiben dürfen, zu schließen.
+(2) Nach Schließung des Abstimmungslokales nach Abs. 1 hat die Wahlbehörde zunächst die nicht zur Ausgabe gelangten amtlichen Stimmzettel zu verpacken und mit einer entsprechenden Aufschrift zu versehen.
+(3) Die Wahlbehörde hat sodann die in der Abstimmungsurne befindlichen Stimmkuverts zu mischen, die Abstimmungsurne zu entleeren und festzustellen:
+- 1. die Zahl der abgegebenen Stimmkuverts,
+- 2. die Zahl der im Abstimmungsverzeichnis eingetragenen
+Stimmberechtigten,
+- 3. den mutmaßlichen Grund, wenn die Zahl der abgegebenen Stimmkuverts mit der Zahl der im Abstimmungsverzeichnis eingetragenen Stimmberechtigten nicht übereinstimmt.
+(4) Die Wahlbehörde hat hierauf die Stimmkuverts zu öffnen, die Stimmzettel zu entnehmen und ihre Gültigkeit zu prüfen. Sie hat die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und festzustellen:
+- 1. die Summe der Stimmberechtigten laut Stimmlisten,
+- 2. die Gesamtsumme der abgegebenen gültigen und ungültigen
+Stimmen,
+- 3. die Summe der abgegebenen ungültigen Stimmen,
+- 4. die Summe der abgegebenen gültigen Stimmen,
+- 5. die Summe der abgegebenen gültigen auf „Ja“ lautenden Stimmen
+und die Summe der abgegebenen gültigen auf „Nein“ lautenden Stimmen.
+(5) Die nach den Abs. 3 und 4 getroffenen Feststellungen sind sofort in der Niederschrift (§ 99) zu beurkunden und in den Gemeinden, die in Abstimmungssprengel eingeteilt sind, der Gemeindewahlbehörde auf die schnellste Art, wenn möglich telefonisch, bekanntzugeben.
+(6) Die Sonderwahlbehörde hat die nicht zur Ausgabe bzw. Verwendung gelangten amtlichen Stimmzettel zu verpacken, mit einer entsprechenden Aufschrift zu versehen und sodann sämtliche in der Abstimmungsurne befindlichen Wahlkuverts in die Abstimmungsurne der gemäß § 45 Abs. 2 bestimmten Wahlbehörde zu geben. Hiebei ist eine Niederschrift unter sinngemäßer Anwendung des § 99 Abs. 1 Z 1 bis 7 abzufassen. Der Niederschrift sind das Verzeichnis gemäß § 30 Abs. 6 sowie die Unterlagen gemäß § 99 Abs. 2 Z 2, 3 und 6 anzuschließen.
+§ 99 Abs. 3 und 4 ist anzuwenden.
+(7) Die Sprengelwahlbehörden mit weniger als 50 Stimmberechtigten haben vor Entleerung der Abstimmungsurne die Anzahl der im Abstimmungsverzeichnis eingetragenen Stimmberechtigten festzustellen. Sofern sich bei dieser Sprengelwahlbehörde weniger als 30 Stimmberechtigte an der Abstimmung beteiligt haben, findet eine Auszählung der Stimmen vor dieser Wahlbehörde nicht statt. Die nicht zur Ausgabe bzw. Verwendung gelangten amtlichen Stimmzettel sind zu verpacken, mit einer entsprechenden Aufschrift zu versehen und sodann sämtliche in der Abstimmungsurne befindlichen Abstimmungskuverts in die Abstimmungsurne der gemäß § 45 Abs. 3 bestimmten Wahlbehörde zu geben. Hiebei ist eine Niederschrift unter sinngemäßer Anwendung des § 99 Abs. 1 Z 1 bis 7 abzufassen. Der Niederschrift sind die Unterlagen gemäß § 99 Abs. 2 Z 1 bis 3 und 6 anzuschließen. § 99 Abs. 3 und 4 ist anzuwenden.
+
+## § 99
+<!-- {"label":"§ 99","id":"LBG12004466","since":"1992-07-01"} -->
+
+**§ 99**
+**Niederschrift**
+(1) Die Niederschrift (§ 98 Abs. 5) hat zu enthalten:
+- 1. die Bezeichnung der Wahlbehörde und des Abstimmungsortes (Gemeinde, Abstimmungssprengel, Abstimmungslokal) sowie den Tag der Volksabstimmung,
+- 2. die Namen der an- und abwesenden Mitglieder der Wahlbehörde,
+- 3. die Namen der anwesenden Wahlzeugen,
+- 4. Beginn und Ende der Abstimmungshandlung,
+- 5. die Anzahl der übernommenen amtlichen Stimmzettel,
+- 6. die Beschlüsse der Wahlbehörde über die Zulassung oder Nichtzulassung von Personen zur Stimmabgabe,
+- 7. sonstige Beschlüsse der Wahlbehörde, die während der Abstimmungshandlung gefaßt wurden (z. B. Unterbrechung der Abstimmungshandlung),
+- 8. die Feststellung der Wahlbehörde nach § 98 Abs. 3 und 4, wobei bei festgestellten ungültigen Stimmen auch der Grund der Ungültigkeit anzuführen ist,
+- 9. die Feststellung über die Einbeziehung der bei der Sonderwahlbehörde abgegebenen Stimmzettel,
+- 10. für den Fall des § 98 Abs. 7 die Feststellung über die Einbeziehung der bei der Sprengelwahlbehörde abgegebenen Stimmzettel.
+(2) Der Niederschrift sind anzuschließen:
+- 1. die Stimmlisten,
+- 2. das Abstimmungsverzeichnis,
+- 3. die Empfangsbestätigung über die Anzahl der übernommenen amtlichen Stimmzettel,
+- 4. die ungültigen Stimmzettel, die gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
+- 5. die gültigen Stimmzettel, die nach “Ja”-Stimmen und “Nein”-Stimmen geordnet gesondert zu verpacken und mit einer entsprechenden Aufschrift zu versehen sind,
+- 6. die nicht zur Ausgabe gelangten amtlichen Stimmzettel,
+- 7. die von der Sonderwahlbehörde gemäß § 98 Abs. 6 zweiter Satz verfaßte Niederschrift und die dieser Niederschrift angeschlossenen Unterlagen,
+- 8. die von der Sprengelwahlbehörde gemäß § 98 Abs. 7 vierter Satz verfaßte Niederschrift und die dieser Niederschrift angeschlossenen Unterlagen.
+(3) Die Niederschrift ist von den Mitgliedern der Wahlbehörde zu unterfertigen. Wenn die Niederschrift nicht von allen Mitgliedern unterschrieben wird, ist der Grund hiefür anzugeben. Damit ist die Abstimmungshandlung beendet.
+(4) Die Niederschrift samt ihren Beilagen bildet den Abstimmungsakt der Wahlbehörde.
+
+## § 100
+<!-- {"label":"§ 100","id":"LBG12004467","since":"1992-07-01"} -->
+
+**§ 100**
+**Zusammenrechnung der Sprengelergebnisse, Übermittlung der Abstimmungsakten**
+(1) In Gemeinden, die in Abstimmungssprengel eingeteilt sind, hat die Gemeindewahlbehörde die ihr von den Sprengelwahlbehörden bekanntgegebenen Ergebnisse für den gesamten Bereich der Gemeinde zusammenzurechnen.
+(2) Die Sprengelwahlbehörden haben die Abstimmungsakten verschlossen und womöglich im versiegelten Umschlag unverzüglich der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörde hat die von den Sprengelwahlbehörden vorgenommenen Feststellungen aufgrund der Niederschriften zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Für die Niederschrift gilt § 99 Abs. 1 Z 1 bis 8 sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Abstimmung in der Gemeinde in der im § 98 Abs. 3 und 4 gegliederten Form zu enthalten.
+(3) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wenn die Niederschrift nicht von allen Mitgliedern unterschrieben wird, ist der Grund hiefür anzugeben.
+(4) Den Niederschriften der in Abs. 1 bezeichneten Gemeindewahlbehörden sind die Abstimmungsakten der Sprengelwahlbehörden und der Sonderwahlbehörden anzuschließen. Sie bilden in diesen Gemeinden den Abstimmungsakt der Gemeindewahlbehörde.
+
+## § 101
+<!-- {"label":"§ 101","id":"LBG12004468","since":"1992-07-01"} -->
+
+**§ 101**
+**Verlautbarung des Abstimmungsergebnisses**
+Die Gemeindewahlbehörde hat das Abstimmungsergebnis unverzüglich durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist.
+
+## § 102
+<!-- {"label":"§ 102","id":"LBG12004469","since":"1992-07-01"} -->
+
+**§ 102**
+**Wirkung der Volksabstimmung**
+(1) Haben an der Volksabstimmung mindestens 40 v.H. der zum Gemeinderat Wahlberechtigten (§ 94 Abs. 1) teilgenommen und lautet mehr als die Hälfte der abgegebenen gültigen Stimmen auf “Ja”, so gilt der Bürgermeister als abgesetzt.
+(2) Der Amtsverlust des Bürgermeisters tritt mit Kundmachung des festgestellten Abstimmungsergebnisses an der Amtstafel ein.
+(3) Der Bürgermeister, im Falle seiner Absetzung der Vizebürgermeister, hat das kundgemachte Abstimmungsergebnis der Landesregierung im Wege der Bezirkshauptmannschaft bekanntzugeben.
+
+## § 103
+<!-- {"label":"§ 103","id":"LBG12004470","since":"1992-07-01"} -->
+
+**§ 103**
+**Anfechtung**
+(1) Gegen das Abstimmungsergebnis kann sowohl wegen behaupteter Unrichtigkeit der ziffernmäßigen Erstellung des Abstimmungsergebnisses als auch wegen angeblicher gesetzwidriger Vorgänge im Abstimmungsverfahren, die auf das Abstimmungsergebnis von Einfluß sein konnten, Einspruch erhoben werden. Der Einspruch ist zu begründen. Er hat keine aufschiebende Wirkung.
+(2) Zur Erhebung des Einspruches ist der Bürgermeister und der Zustellungsbevollmächtigte jeder Gemeinderatspartei berechtigt.
+(3) Der Einspruch ist innerhalb von acht Tagen nach Kundmachung des Abstimmungsergebnisses schriftlich bei der Gemeindewahlbehörde einzubringen und binnen drei Tagen samt den dazugehörigen Abstimmungsakten von der Gemeindewahlbehörde im Wege der Bezirkswahlbehörde der Landeswahlbehörde vorzulegen, die endgültig entscheidet.
+
+## § 104
+<!-- {"label":"§ 104","id":"LBG12004471","since":"1992-07-01"} -->
+
+**VI. Hauptstück**
+**Schlußbestimmungen**
+**§ 104**
+**Meldung von Änderungen**
+Alle Änderungen in der Zusammensetzung der Gemeinderäte und Gemeindevorstände (Stadtsenate) sind jeweils unverzüglich der Landesregierung im Wege der Bezirkshauptmannschaften, bei den Freistädten Eisenstadt und Rust unmittelbar, zu berichten.
+
+## § 105
+<!-- {"label":"§ 105","id":"LBG12004472","since":"1992-07-01"} -->
+
+**§ 105**
+**Schriftliche Anbringen**
+Soweit in diesem Gesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegrafisch, fernschriftlich, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
+
+## § 106
+<!-- {"label":"§ 106","id":"LBG12004473","since":"1992-07-01"} -->
+
+**§ 106**
+**Fristen**
+(1) Der Beginn und der Lauf einer in diesem Gesetz vorgesehenen Frist wird durch Samstage, Sonntage, Feiertage oder den Karfreitag nicht behindert. Fällt das Ende der Frist auf einen solchen Tag, ist der nächste Werktag als letzter Tag der Frist anzusehen.
+(2) Für die Berechnung von Fristen gilt § 32 Allgemeines Verwaltungsverfahrensgesetz 1991.
+(3) Die Tage des Postenlaufes werden in die Frist eingerechnet.
+
+## § 107
+<!-- {"label":"§ 107","id":"LBG12004474","since":"1992-07-01"} -->
+
+**§ 107**
+**Personenbezogene Ausdrücke**
+Wenn Funktionen nach diesem Gesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
+
+## § 108
+<!-- {"label":"§ 108","id":"LBG12004475","since":"1992-07-01"} -->
+
+**§ 108**
+**Eigener Wirkungsbereich der Gemeinde**
+Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständigkeiten der Landesregierung, der Landeswahlbehörde und der Bezirkswahlbehörden und mit Ausnahme der Strafbestimmungen, solche des eigenen Wirkungsbereiches der Gemeinde.
+
+## § 109
+<!-- {"label":"§ 109","id":"LBG12004476","since":"1992-07-01"} -->
+
+**§ 109**
+**Strafbestimmungen**
+(1) Eine Übertretung begeht, wer
+- 1. einen Wahlvorschlag unterzeichnet, ohne hiezu im Sinne dieses Gesetzes befugt zu sein,
+- 2. den Verboten des § 48 über die Wahlwerbung, die Ansammlung von Menschen und das Tragen von Waffen zuwiderhandelt,
+- 3. die Anordnungen des Leiters der Wahlbehörde zur Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung nicht befolgt (§ 51),
+- 4. Wörter, Bemerkungen oder Zeichen auf Wahlkuverts anbringt (§ 56 Abs. 2),
+- 5. unbefugt amtliche Stimmzettel (§§ 57, 73 Abs. 3 und 96) oder dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt.
+(2) Übertretungen nach Abs. 1 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 10.000 S zu bestrafen.
+(3) Bei Übertretungen nach Abs. 1 Z 5 können die betreffenden Stimmzettel für verfallen erklärt werden.
+
+## § 110
+<!-- {"label":"§ 110","id":"LBG12004477","since":"1992-07-01"} -->
+
+**§ 110**
+**Wirksamkeitsbeginn und außer Kraft tretende Vorschriften**
+(1) Dieses Gesetz tritt mit 1. Juli 1992 in Kraft.
+(2) Mit Inkrafttreten dieses Gesetzes tritt die Gemeindewahlordnung 1982, LGBl. Nr. 27, in der Fassung des Gesetzes LGBl. Nr. 43/1987, außer Kraft.
+(3) Sofern Wahlverfahren, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben, aufgrund eines Einspruches von der Landeswahlbehörde oder aufgrund einer Wahlanfechtung vom Verfassungsgerichtshof aufgehoben werden, finden auf die Wiederholung dieser Wahlverfahren die bisher geltenden Bestimmungen weiterhin Anwendung.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40012256","since":"1992-07-01"} -->
+
+**Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40012257","since":"1992-07-01"} -->
+
+**Anlage 2**
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"LBG40012258","since":"1992-07-01"} -->
+
+**Anlage 3**
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"LBG40012259","since":"1992-07-01"} -->
+
+**Anlage 4**
+
+## Anl. 4a
+<!-- {"label":"Anl. 4a","id":"LBG40012260","since":"1992-07-01"} -->
+
+**Anlage 4a**
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"LBG40012261","since":"1992-07-01"} -->
+
+**Anlage 5**
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"LBG40012262","since":"1992-07-01"} -->
+
+**Anlage 6**
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"LBG40012263","since":"1992-07-01"} -->
+
+**Anlage 7**
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"LBG40012264","since":"1992-07-01"} -->
+
+**Anlage 8**
