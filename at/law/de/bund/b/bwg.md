@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40043665","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40043666","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -228,7 +228,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 59. Abfertigungsbeiträge: die Beiträge gemäß §§ 6 und 7 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, die der Mitarbeitervorsorgekasse (MV-Kasse) tatsächlich zugeflossen sind, einschließlich allfälliger Verzugszinsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043667","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40043668","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -271,7 +271,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 - c) sind § 1 Abs. 3, § 25 Abs. 2 bis 14 sowie § 29 nicht anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041809","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40041810","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -1668,7 +1668,7 @@ Hiebei ist:
 (4) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben und bei länger als drei Monate andauernder Kontoüberziehung auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d hinzuweisen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40014742","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40041819","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **Preisaushang und Werbung**
 § 35. (1) Kreditinstitute haben im Kassensaal auszuhängen:
@@ -1681,9 +1681,9 @@ Hiebei ist:
     - bb) der Überziehung von Verbrauchergirokonten
 sowie
 - 2. die Allgemeinen Geschäftsbedingungen;
-- 3. die Angaben über das Sicherungssystem gemäß § 93 Abs. 8 und
-- 8a.
+- 3. die Angaben über das Sicherungssystem gemäß § 93 Abs. 8 und 8a.
 (2) Jede Werbung über die Bereitschaft zur Kreditgewährung hat - sofern sie Zahlenangaben über den Zinssatz oder die Kreditkosten enthält - den effektiven bzw. den fiktiven Jahreszinssatz, allenfalls an Hand repräsentativer Beispiele, anzugeben.
+(3) Kreditinstitute, die das Wechselstubengeschäft betreiben, haben die Preise für die diesbezüglichen typischen Leistungen so auszuzeichnen, dass sie sowohl innerhalb als auch von außerhalb der Betriebsstätte deutlich lesbar sind.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40014743","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
@@ -2161,7 +2161,7 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40043670","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 69","id":"NOR40043671","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **XIV. Aufsicht**
 § 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG und des Immobilien-Investmentfondsgesetzes durch
@@ -2172,7 +2172,7 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und an der Finanzmarktstabilität Bedacht zu nehmen.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40020666","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 69a","id":"NOR40041826","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 § 69a. (1) Die Zuordnung der Kosten der Bankenaufsicht innerhalb des Rechnungskreises 1 gemäß § 19 Abs. 1 Z 1 FMABG zu den kostenpflichtigen Kreditinstituten hat nach den Abs. 2 und 3 zu erfolgen. Kostenpflichtig sind:
 - 1. Kreditinstitute gemäß § 1 Abs. 1;
@@ -2186,9 +2186,12 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (5) Die gemäß Abs. 4 in einem Geschäftsjahr gebildete Rückstellung ist im nächstfolgenden Jahresabschluss der FMA aufzulösen; der hieraus entstehende Ertrag ist abweichend von § 19 Abs. 4 FMABG nur von den Kosten des Rechnungskreises 1 abzuziehen.
 (6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag in Höhe von mehr als 0,8 vT seiner Kostenzahl (Abs. 2), so ist dem Kreditinstitut ein Betrag von 0,8 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
+(8) Kreditinstituten, die ausschließlich zum Betrieb eines oder beider der in § 1 Abs. 1 Z 22 und 23 genannten Geschäfte berechtigt sind, sowie Repräsentanzen von Kreditinstituten (§ 73) ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 1 bis 7 finden auf die Kostenbemessung solcher Institute selbst keine Anwendung, jedoch hat die FMA die solchen Instituten vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG ist bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
+- 1. die Vorauszahlungen jeweils mit 100 vH des Pauschalbetrags zu bemessen sind,
+- 2. und dass im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40043672","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 70","id":"NOR40043673","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 § 70. (1) Zur Erfüllung ihrer Aufgaben nach § 69 Z 1 und 2 kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen und durch die Bankprüfer und andere Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die zuständigen Prüfungs- und Revisionsverbände und durch sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die im § 62 genannten Ausschließungsgründe sind anzuwenden; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2250,7 +2253,7 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40034338","since":"2002-09-01","amended_by":"BGBl. I Nr. 131/2002"} -->
+<!-- {"label":"§ 73","id":"NOR40041829","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen:
@@ -2266,13 +2269,16 @@ verlangen.
 - 10. das Ausscheiden aus der Sicherungseinrichtung;
 - 11. den oder die Verantwortlichen für die interne Revision sowie Änderungen in deren Person;
 - 12. das Absinken der anrechenbaren Eigenmittel durch Tilgungs- und Zinszahlungen auf das kurzfristige nachrangige Kapital unter 120 vH des Eigenmittelerfordernisses gemäß § 22 Abs. 1 Z 1 bis 4;
-- 13. das Ausscheiden aus dem Revisionsverband (dritter Abschnitt des Genossenschaftsrevisionsrechtsänderungsgesetzes 1997 - GenRevRÄG 1997, BGBl. I Nr. 127/1997), sofern das Kreditinstitut die Rechtsform einer Genossenschaft hat oder auf Grund einer Einbringung gemäß § 92 (§ 8a Kreditwesengesetz - KWG, BGBl. Nr. 63/1979) einem genossenschaftlichen Revisionsverband angehört.
-(2) Repräsentanzen haben binnen eines Monats der FMA anzuzeigen:
-- 1. Ihre Eröffnung,
-- 2. den oder die Leiter der Repräsentanz,
-- 3. ihren Sitz,
-- 4. Änderungen der in Z 1 bis 3 genannten Umstände und
-- 5. ihre Schließung.
+- 13. das Ausscheiden aus dem Revisionsverband (dritter Abschnitt des Genossenschaftsrevisionsrechtsänderungsgesetzes 1997 - GenRevRÄG 1997, BGBl. I Nr. 127/1997), sofern das Kreditinstitut die Rechtsform einer Genossenschaft hat oder auf Grund einer Einbringung gemäß § 92 (§ 8a Kreditwesengesetz - KWG, BGBl. Nr. 63/1979) einem genossenschaftlichen Revisionsverband angehört;
+- 14. Jede Änderung der Identität oder Adresse oder des Sitzes der in § 4 Abs. 3 Z 7 genannten Agenten.
+(2) Repräsentanzen haben der FMA anzuzeigen:
+- 1. Den geplanten Zeitpunkt der Eröffnung,
+- 2. die tatsächlich erfolgte Eröffnung,
+- 3. den oder die Leiter der Repräsentanz,
+- 4. ihren Sitz,
+- 5. Änderungen der in Z 1 bis 4 genannten Umstände und
+- 6. ihre Schließung.
+Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der FMA vor ihrer Eröffnung eine Mitteilung der zuständigen Behörde des Sitzstaates zu übermitteln, dass diese keine Bedenken gegen die Errichtung oder den Betrieb der Repräsentanz hat. Weiters haben Repräsentanzen von Kreditinstituten aus Drittländern der FMA vor ihrer Eröffnung mitzuteilen, welche Bankgeschäfte das Kreditinstitut in seinem Sitzstaat betreibt, wer eine qualifizierte Beteiligung am Kreditinstitut hält und welche Aktivitäten im Inland geplant sind. Die FMA hat, unbeschadet § 98 Abs. 1 und § 99 Z 11, den Betrieb der Repräsentanz zu untersagen, wenn die Unbedenklichkeitserklärung der Herkunftsstaatsbehörde nicht vorliegt oder nachträglich eine gegenteilige Erklärung erfolgt, oder wenn der begründete Verdacht besteht, dass entgegen § 1 Abs. 1 konzessionspflichtige Tätigkeiten ausgeübt werden, oder wenn begründete Bedenken bestehen, dass von den Eigentümern eine Gefahr gemäß § 20 Abs. 6 ausgeht oder dass das Kreditinstitut objektiv an Transaktionen mitwirkt, die der Geldwäscherei oder der Terrorismus-Finanzierung dienen. Untersagt die FMA den Betrieb der Repräsentanz, so ist spätestens gleichzeitig die zuständige Behörde des Herkunftsstaates zu verständigen.
 (3) Das übergeordnete Kreditinstitut hat der FMA Name, Rechtsform, Sitz und Sitzstaat einer übergeordneten Finanz-Holdinggesellschaft sowie etwaige Änderungen unverzüglich schriftlich anzuzeigen. Die FMA hat der Europäischen Kommission und den zuständigen Behörden der Mitgliedstaaten eine Liste dieser Finanz-Holdinggesellschaften zu übermitteln.
 (4) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen:
 - 1. Die Kriterien für die Einbeziehung von Positionen in das Wertpapier-Handelsbuch sowie die Änderung dieser Kriterien;
@@ -2649,10 +2655,10 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 § 93c. Die Bestimmungen der §§ 93 bis 93b gelten bei Kreditinstituten gemäß § 1 Abs. 1 und § 9 und Wertpapierfirmen gemäß § 9a, denen die Konzession oder Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen entzogen wurde oder deren diesbezügliche Konzession oder Berechtigung erloschen ist, für alle Einlagen und Forderungen, die bis zum Zeitpunkt des Entzugs oder des Erlöschens dieser Konzession oder Berechtigung entgegengenommen wurden oder entstanden sind, auch dann, wenn der Sicherungsfall gemäß § 93 Abs. 3 Z 1 bis 4 nach dem Entzug oder Erlöschen dieser Konzession oder Berechtigung eingetreten ist. Solche Institute haben alle in den §§ 93 bis 93b genannten Verpflichtungen gegenüber der Sicherungseinrichtung ungeachtet des Entzugs oder Erlöschens der Konzession oder Berechtigung zu erfüllen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40020695","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 94","id":"NOR40041849","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **XX. Bezeichnungsschutz**
-§ 94. (1) Die Bezeichnungen “Geldinstitut”, “Kreditinstitut”, “Kreditunternehmung”, “Kreditunternehmen”, “Bank”, “Bankier” oder eine Bezeichnung in der eines dieser Wörter enthalten ist, dürfen - soweit gesetzlich nichts anderes bestimmt ist - nur Unternehmen, die zum Betrieb von Bankgeschäften berechtigt sind, führen, es sei denn, dass das Unternehmen ausschließlich zum Betrieb von Finanzdienstleistungsgeschäften gemäß § 1 Abs. 1 Z 19 berechtigt ist. Unternehmen, die ausschließlich zum Wechselstubengeschäft berechtigt sind, dürfen sich jedoch nur als Wechselstuben bezeichnen.
+§ 94. (1) Die Bezeichnungen” Geldinstitut”, “Kreditinstitut”, “Kreditunternehmung”, “Kreditunternehmen”, “Bank”, “Bankier” oder eine Bezeichnung in der eines dieser Wörter enthalten ist, dürfen - soweit gesetzlich nichts anderes bestimmt ist - nur Unternehmen, die zum Betrieb von Bankgeschäften berechtigt sind, führen. Unternehmen, die ausschließlich zum Betrieb von Finanzdienstleistungsgeschäften gemäß § 1 Abs. 1 Z 19 oder des Finanztransfergeschäftes gemäß § 1 Abs. 1 Z 23 berechtigt sind, dürfen jedoch die im ersten Satz genannten Bezeichnungen nicht führen. Unternehmen, die ausschließlich zum Wechselstubengeschäft berechtigt sind, dürfen sich nur als Wechselstuben bezeichnen.
 (2) Die Bezeichnung “Sparkasse” oder eine Bezeichnung, in der das Wort “Sparkasse” enthalten ist, bleiben ausschließlich den Kreditinstituten, für die das Sparkassengesetz gilt, sowie der Österreichischen Postsparkasse Aktiengesellschaft vorbehalten; Sparkassen, die ihr Unternehmen oder ihren bankgeschäftlichen Teilbetrieb gemäß § 92 in eine Aktiengesellschaft eingebracht haben, dürfen die Bezeichnung “Sparkasse” nur in Verbindung mit einem auf die Ausgliederung des Bankgeschäfts hinweisenden Zusatz führen. Sparkassen dürfen die Bezeichnung “Sparkasse” auch mit einem Zusatz führen, der auf die Art der Sparkasse, ihren Haftungsträger, ihren Sitz oder ihr Geschäftsgebiet sowie allenfalls auf den Zeitpunkt oder die besonderen Umstände ihrer Gründung hinweist.
 (3) Die Bezeichnung “Finanzinstitut”, “Finanz-Holdinggesellschaft”, “Wertpapierfirma” oder eine Bezeichnung, in der eines dieser Worte enthalten ist, bleibt ausschließlich jeweils Finanzinstituten, Finanz-Holdinggesellschaften und Wertpapierfirmen im Sinne dieses Bundesgesetzes vorbehalten.
 (4) Die Bezeichnung “Volksbank” oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Instituten dieses Sektors vorbehalten.
@@ -2694,7 +2700,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40020697","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40041850","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 § 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
@@ -2721,6 +2727,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 9. die vierteljährliche Bekanntgabe des Kontostandes gemäß § 34 Abs. 4 unterläßt;
 - 10. die in § 35 Abs. 1 und § 103 Z 32 geforderten Angaben im Kassensaal nicht aushängt oder die Information der Einleger unterläßt;
 - 11. die Bereitschaft zur Kreditgewährung im Sinne des § 35 Abs. 2 ohne Angabe des effektiven bzw. des fiktiven Jahreszinssatzes bewirbt;
+- 11a. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 35 000 Euro zu bestrafen.
@@ -2805,19 +2812,14 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) Der Bankprüfer hat die ordnungsmäßige Abwicklung der Einziehung, insbesondere die korrekte Ermittlung der Zuzahlung gemäß Abs. 3 und des Abfindungsbetrages gemäß Abs. 4 sowie die Erfüllung des Abs. 7 zu bestätigen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40028733","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 103","id":"NOR40041852","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
 § 103. Nach dem Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
-- 1. (zu § 2 Z 5)
-Vor Inkrafttreten des EWR-Abkommens gilt nur Österreich als Mitgliedstaat.
-- 2. (zu § 2 Z 8)
-Vor Inkrafttreten des EWR-Abkommens gelten alle Staaten außerhalb Österreichs als Drittland.
-- 3. (zu § 2 Z 13)
-Vor Inkrafttreten des EWR-Abkommens gilt als ausländisches Kreditinstitut, wer außerhalb Österreichs nach den Vorschriften seines Sitzstaates berechtigt ist, Geschäfte nach § 1 Abs. 1 zu betreiben.
-- 4. (zu § 2 Z 14)
-Vor Inkrafttreten des EWR-Abkommens gilt als ausländisches Finanzinstitut, wer außerhalb Österreichs nach den Vorschriften seines Sitzstaates berechtigt ist, Geschäfte nach § 1 Abs. 2 zu betreiben.
+- 1. (zu § 1 Abs. 1 Z 22 und 23)
+Berechtigungen zum Betrieb des Wechselstubengeschäftes und des Finanztransfergeschäftes, die zum Zeitpunkt des In-Kraft-Tretens von § 1 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 auf Grund der GewO 1994 bestanden haben, erlöschen mit Ablauf des 30. Juni 2004.
+(Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 35/2003)
 - 5. (zu § 4 Abs. 1)
 Soweit ein Kreditinstitut bei Inkrafttreten dieses Bundesgesetzes nach den bisherigen gesetzlichen Bestimmungen Bankgeschäfte betreiben durfte, ist eine Konzession gemäß § 4 Abs. 1 nicht erforderlich.
 - 6. (zu § 5 Abs. 1 Z 9)
@@ -2977,7 +2979,7 @@ Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, d
 Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 gelten für neu abgeschlossene Spareinlagenverträge ab dem 1. November 2000. Bei zu diesem Zeitpunkt bestehenden Sparbüchern, die nicht auf Namen des Kunden lauten, insbesondere Überbringersparbücher, dürfen unbeschadet § 40 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 Ein- und Auszahlungen nach dem 30. Juni 2002 nur erfolgen, wenn zuvor die in § 31 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 genannten Voraussetzungen erfüllt wurden.
 
 ## § 103c
-<!-- {"label":"§ 103c","id":"NOR40020701","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 103c","id":"NOR40050310","since":"2004-01-01","amended_by":"BGBl. I Nr. 13/2004"} -->
 
 § 103c. Nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2001 gelten folgende Übergangsbestimmungen:
 - 1. Die Strafbarkeit von Verwaltungsübertretungen gemäß §§ 98 und 99 in der bis 31. März 2002 geltenden Fassung wird durch das In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2001 nicht berührt; derartige Übertretungen bleiben nach §§ 98 und 99 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2001 strafbar.
