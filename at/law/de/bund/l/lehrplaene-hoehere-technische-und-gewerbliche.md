@@ -76,7 +76,7 @@ Artikel III
 Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 324/1975, bekanntgemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12103782","since":"1988-08-10","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 1","id":"NOR12104298","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
 
 Anlage 1
 ------------
@@ -493,69 +493,7 @@ In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Gesc
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
 Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
 LEIBESÜBUNGEN
-Bildungs- und Lehraufgabe:
-Setzen eines möglichst hohen Maßes an Enwicklungsreizen zur Wahrung der Gesundheit und zur Erwerbung einer optimalen Leistungsfähigkeit.
-Ausgleich der gesundheitlichen Schädigungen des Alltagslebens.
-Erarbeiten einer biologisch einwandfreien Haltungs- und Bewegungsform als Grundlage für gute Haltung und Bewegung im Alltag und bei der Arbeit, insbesondere auch als Unterstützung der Ziele des praktischen Unterrichtes.
-Entwickeln des Sinnes für die Schönheit der Bewegung.
-Entfaltung der Freude an der Bewegung und Wecken eines gesunden Leistungswillens.
-Erziehung zur Selbstbeherrschung, zur Hilfsbereitschaft und zu verantwortungsbewußter Einordnung in die Gemeinschaft.
-Einsicht in die biologische, kulturelle und soziale Bedeutung der Leibesübungen. Wecken des Willens zu gesunder Lebensführung. Hinführen zur Natur- und Heimatverbundenheit. Anbahnen des Verständnisses für wertvolle außerschulische Leibesübungen.
-Lehrstoff:
-I. und II. Jahrgang (2 Wochenstunden):
-Kräftigungs-, Schmeidigungs- und Lösungsübungen:
-Übungen zur Vorbeugung und Bekämpfung von Haltungs- und Fußschäden sowie zur Leistungsverbesserung bei den Grundübungen und anderen Übungsgruppen zur täglichen Durcharbeitung des Körpers.
-Haltungs- und bewegungsformende Übungen:
-Anbahnen einer bewußten Arbeit an Haltung und Bewegung auf Grundlage gut ausgewählter Bewegungsaufgaben. Erziehen zu guten Haltungs- und Atmungsgewohnheiten beim Üben, auch im Hinblick auf die Erfordernisse im Alltag und bei der Arbeit.
-Leistungsübungen (einschließlich Kunststücke):
-Grundübungen in möglichst verschiedenartigen Formen (auch in einfachen Sportformen) zur Vertiefung und Erweiterung der Bewegungserfahrung im Laufen, Springen, Steigen, Klettern, Hangeln, Schaukeln, Schwingen, Schwebegehen, Werfen, Stoßen, Fangen, Ziehen und Schieben.
-Schülerinnen: Wettläufe bis 75 m. Kugelstoß bis 4 kg.
-Schüler: Wettläufe bis 100 m, Dauerläufe bis 2 000 m (ohne Schnelligkeitsanforderung), Kugelstoß bis 6 kg. Einfache Griffe und Schwünge des Ringens und aus dem Judo, kurze Ringkämpfe.
-Kunststücke: Grundformen des Bodenturnens, wie Rollen, Rad, Handstand, allenfalls auch Überschläge und Vorübungen zur Bodenkippe. Gerätekünste mit Bevorzugung der schwunghaften Formen und der Gerätesprünge, wie Auf-, Ab-, Um- und Unterschwünge, Hock-, Grätsch- und Drehsprünge. Sprung-, Wurf- und Fangkünste. Gleichgewichtskünste.
-Rudern: Einführungslehrgang.
-Schwimmen: Nichtschwimmerlehrgang. Für Schwimmer: Verbessern der Form, Erlernen einer zweiten Schwimmart. Schwimmen mit einiger Ausdauer (ohne Schnelligkeitsanforderungen); Wettschwimmen mit 50 m auch in Staffelform. Einfache Formen des Wasserspringens. Tauchen über kurze Strecken.
-Winterübungen: Rodeln. Lehrgang für Anfänger und Fortgeschrittene im Eislaufen und Schifahren; Wertungsfahrten im Schifahren.
-Spiele und Tänze:
-Spiele: Vorbereitungsspiele mit verschiedenen Spielgedanken (Zuspielen, Abschießen, Schnappen); mittlere Kampfspiele; Einführen in ein großes Kampfspiel (Schlagball, Korbball, Flugball und andere, für Schüler auch Fußball).
-Tänze und tänzerische Gruppenspiele (einschließlich Vorformen):
-Volkstänze und einfache Gemeinschaftstänze.
-Für Schülerinnen: Gehen, Laufen, Hüpfen und Springen nach einfachen Rhythmen, ebenso räumlich geordnet, auch mit Anpassung an die Partnerin und an die Gruppen. Verbinden dieser Vorformen zu einfachen Tanzspielen nach gegebener oder improvisierter Musik. Schwünge, auch mit Handgeräten, ebenso zeitlich und räumlich geordnet.
-Wanderungen und Schikurse:
-Wanderungen mit einer Gehleistung bis fünf Stunden für eine Ganztagswanderung. Anleiten zu zweckmäßiger Ausrüstung und Verpflegung und zu richtigem Verhalten in der Natur. Orientierungsläufe und Geländespiele.
-Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten
-im Gelände und im Heim.
-Gesundheitslehre:
-Anleitung zu gesunder Lebensführung im besonderen hinsichtlich Ernährung, Genußgifte, Kleidung, Arbeit und Ruhe, Freizeit.
-III. Jahrgang (2 Wochenstunden):
-IV. und. V. Jahrgang (je 1 Wochenstunde):
-Kräftigungs-, Schmeidigungs- und Lösungsübungen:
-Ausgleichsübungen soweit erforderlich. Übungen zur Leistungsverbesserung, abgestimmt auf ausgewählte Übungszweige und auf den persönlichen Bedarf.
-Haltungs- und bewegungsformende Übungen:
-Anleitung zu bewußter Arbeit an Einzelheiten des Bewegungsvorganges
-im Sinne einer Feinformung.
-Leistungsübungen (einschließlich Kunststücke):
-Grundübungen wie bisher unter Berücksichtigung der Sportformen und der persönlichen Eigenheiten in der Ausführungsweise. Schülerinnen:
-Wettläufe bis 100 m, Kugelstoß 4 kg. Schüler: Wettläufe 100 m (für Geübte auch 1 000 m), Dauerläufe ohne Schnelligkeitsanforderung bis 2 000 m (für Geübte auch bis 5 000 m).
-Kunststücke: Bodenturnen und Gerätekünste in einfachen Übungsverbindungen unter Berücksichtigung eines flüssigen Bewegungsablaufes. Schwierigere Gerätesprünge. Gleichgewichtskünste in schwierigeren Formen.
-Rudern: Fortführung des Lehrganges.
-Schwimmen: Feinformung an der individuell günstigen Schwimmart. Dauerschwimmen bis zu 1 000 m (ohne Schnelligkeitsanforderung). Wettschwimmen bis zu 100 m. Wassersprünge vom 1 m- und 3 m-Brett (für Geübte auch von höher).
-Streckentauchen etwa 10 m, Tieftauchen etwa 3 m.
-Rettungsschwimmen.
-Winterübungen: Schifahren: Vervollkommnung des Fahrkönnens. Einführung in Technik und Taktik des Torlaufes, Abfahrtslaufes und Langlaufes. Schiwanderungen.
-Eislaufen: Einige Formen des Schulelaufens und Tanzens. Laufen über
-längere Strecken. Eishockey (Schüler).
-Spiele und Tänze:
-Spiele: Einführen in ein weiteres Kampfspiel. Vervollkommnung von
-Technik und Taktik. Übungen im Schiedsrichtern.
-Tänze und tänzerisches Gruppenspiel (einschließlich Vorformen):
-Weitere Volks- und Gemeinschaftstänze. Für Schülerinnen: Feinere Bewegungsführung im Raum und in der Zeit, allein und in kleineren Gruppen. Selbständiges Gestalten von Bewegungsverbindungen mit Bällen, Schnüren und Reifen und anderen Handgeräten mit der Partnerin oder in der Gruppe.
-Wanderungen und Schikurse:
-Wanderungen mit einer Gehleistung bis sechs Stunden für eine Ganztagswanderung. Weitere Orientierungsläufe und Geländespiele.
-Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten im Gelände und im Heim.
-Gesundheitslehre:
-Belehrung über Wert und Notwendigkeit der Leibesübungen für die Volksgesundheit. Erste Hilfe.
-Didaktische Grundsätze:
-Der Lehrstoff ist nach den besonderen Verhältnissen der Schule auszuwählen, immer aber muß der Gesamterfolg einer vielseitigen Ausbildung gewährleistet sein. Der allgemeine und besondere Übungsbedarf ist zu berücksichtigen. Schulplan und Jahrespläne sind auszuarbeiten. Jede Möglichkeit des Übens im Freien ist zu nützen. Die Schüler sind zu selbständiger Arbeit (Gruppen- und Riegenturnen) und zum Hilfegeben anzuleiten.
+Siehe BGBl. Nr. 37/1989.
 PFLICHTPRAKTIKUM
 Bildungs- und Lehraufgabe:
 Der Schüler soll die im Unterricht der fachtheoretischen und fachpraktischen Unterrichtsgegenstände erworbenen Kenntnisse und Fertigkeiten auf die Berufspraxis seines Fachgebietes anwenden können.
@@ -656,13 +594,7 @@ III., IV. und V. Jahrgang (bis zu 2 Wochenstunden):
 Die jeweilige konkrete Lehrstoffumschreibung und die didaktischen Grundsätze sind in allen Fällen vor Einführung dieses Freigegenstandes dem Bundesministerium für Unterricht, Kunst und Sport zur Genehmigung und zur Einstufung des Unterrichtsgegenstandes in die entsprechende Lehrverpflichtungsgruppe vorzulegen.
 C. UNVERBINDLICHE ÜBUNGEN
 LEIBESÜBUNGEN
-Bildungs- und Lehraufgabe:
-Der Schüler soll in ausgewählten Sportarten überdurchschnittliche Leistungen erbringen.
-Lehrstoff:
-I. bis V. Jahrgang (im I. bis III. Jahrgang bis zu 2 Wochenstunden, im IV. und V. Jahrgang bis zu 3 Wochenstunden):
-Wie im Pflichtgegenstand „Leibesübungen'' (Erweiterung auf zusätzliche Formen).
-Didaktische Grundsätze:
-Wie im Pflichtgegenstand „Leibesübungen''.
+Siehe BGBl. Nr. 37/1989.
 D. FÖRDERUNTERRICHT
 Bildungs- und Lehraufgabe:
 Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
@@ -672,6 +604,634 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes ohne jede Ausweitung in der Breite oder Tiefe. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
+
+## Anl. 1/1
+<!-- {"label":"Anl. 1/1","id":"NOR12104303","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+
+Anlage 1.1.4
+------------
+HÖHERE LEHRANSTALT FÜR MÖBELBAU UND INNENAUSBAU
+I. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände)
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Pflichtgegenstände Summe pflich-
+Jahrgang tungs-
+I. II. III. IV. V. gruppe
+---------------------------------------------------------------------
+1 Religion ........... 2 2 2 2 2 10 (III)
+2 Deutsch ............ 3 2 2 2 2 11 (I)
+3 Lebende Fremdsprache
+(Englisch) ......... 2 2 2 2 2 10 (I)
+4 Geschichte und
+Sozialkunde ........ - - 2 2 4 (III)
+5 Geographie und
+Wirtschaftskunde ... 2 2 - - - 4 (III)
+6 Wirtschaftliche
+Bildung, Rechtskunde
+und Staatsbürgerkunde - - - 2 2 4 III
+7 Betriebstechnik .... - - 2 2 3 7 I
+8 Leibesübungen ...... 2 2 2 1 1 8 (IVa)
+9 Mathematik und
+angewandte Mathematik 3 2 2 2 - 9 (I)
+10 Physik und angewandte
+Physik ............. 2 2 - - - 4 (II)
+11 Chemie, angewandte
+Chemie und
+Umwelttechnik ...... 2 2 - - - 4 II
+12 Darstellende
+Geometrie .......... 2 2 2 - - 6 (I)
+13 Elektronische
+Datenverarbeitung und
+angewandte
+elektronische
+Datenverarbeitung .. - 2 2 - - 4 I
+14 Tischlerkonstruktionen 2 2 2 2 2 10 I
+15 Technologie ........ 2 2 2 2 2 10 I
+16 Innenräume ......... - - 2 2 2 6 I
+17 Baukonstruktion .... 2 2 2 2 2 10 I
+18 Angewandte
+Perspektive *1) .... - - - 2 2 4 (I)
+19 Bau- und Möbelstile - - - 2 2 4 I
+20 REFA ............... - - 2 - - 2 I
+21 Freihandzeichnen ... 2 2 - - - 4 IV
+22 Form und Farbe *1) . - - 2 2 - 4 (III)
+23 Konstruktionsübungen 3 3 3 2 3 14 I
+24 Innenausbau ........ - - - 4 9 13 (I)
+25 Werkstätten-
+laboratorium ....... - - - - 2 2 III
+26 Werkstätte ......... 9 9 9 5 - 32 (Va)
+---------------------------------------------------------------------
+Gesamtwochenstundenzahl 40 40 40 40 40 200
+27 Pflichtpraktikum ... mindestens je vier Wochen vor Eintritt in den
+III. bzw. V. Jahrgang.
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Freigegenstände pflich-
+Jahrgang tungs-
+I. II. III. IV. V. gruppe
+---------------------------------------------------------------------
+Stenotypie ............ 2 2 2 - - (V)
+Zweite lebende
+Fremdsprache *2)
+*5) (.....) ........... - - 3 3 3 (I)
+REFA .................. - - - 2 - I
+Aktuelle Fachgebiete
+*3) (.....) ........... - - 2 2 2 I-VI
+---------------------------------------------------------------------
+Unverbindliche Übungen
+---------------------------------------------------------------------
+Leibesübungen..(bis zu) 2 2 2 2 2 (IVa)
+---------------------------------------------------------------------
+Förderunterricht
+---------------------------------------------------------------------
+Deutsch ............... *4) *4) *4) *4) *4) (I)
+Lebende Fremdsprache
+(Englisch) ............ *4) *4) *4) *4) *4) (I)
+Mathematik und
+angewandte Mathematik *4) *4) *4) *4) (I)
+Darstellende Geometrie *4) *4) *4) (I)
+II. ALLGEMEINES BILDUNGSZIEL
+Siehe Anlage 1.
+III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Siehe Anlage 1.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Siehe Anlage 1.
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN
+UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES
+AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+GRUNDSÄTZE
+Siehe Anlage 1.
+A. PFLICHTGEGENSTÄNDE
+2. DEUTSCH
+Siehe Anlage 1.
+3. LEBENDE FREMDSPRACHE
+(Englisch)
+Siehe Anlage 1.
+- 4. GESCHICHTE UND SOZIALKUNDE
+Siehe Anlage 1.
+- 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+Siehe Anlage 1.
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND
+STAATSBÜRGERKUNDE
+Siehe Anlage 1.
+7. BETRIEBSTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Leistungsbereiche von Betrieben des Fachgebietes kennen. Er soll die Kosten- und Planungsrechnung zur Preisgestaltung, zur Rationalisierung, zur Kontrolle und als Instrument der Unternehmensführung im Fachgebiet einsetzen können.
+Lehrstoff:
+III. Jahrgang (2 Wochenstunden):
+Unternehmensführung:
+Betriebsplanung, Fertigungsplanung, Fertigungssteuerung (Ermittlung und Kontrolle von Vorgabezeiten).
+Kosten- und Planungsrechnung:
+Voll- und Teilkostenrechnung, Aufbau des Betriebsabrechnungsbogens im Mittelbetrieb, Handwerks- und Handelskalkulation.
+IV. Jahrgang (2 Wochenstunden):
+Unternehmensführung:
+Planung (Unternehmensrechtsform, Standortwahl, Planungsdaten),
+Organisation, Personalwesen.
+Kosten- und Planungsrechnung:
+Betriebsüberleitungsbogen, Betriebsabrechnung auf Voll- und Teilkostenbasis, Kalkulationsarten, Platzkostenrechnung, Erstellung von Ausschreibungen und Anboten.
+V. Jahrgang (3 Wochenstunden):
+Unternehmensführung:
+Finanzierung, Absatz, Beschaffung, Einkauf, Lager, Kontrolle.
+Kosten- und Planungsrechnung:
+Betriebsabrechnungsbogen auf Basis interner betrieblicher Leistungsverrechnung und flexibler Grenzplankostenrechnung, Wirtschaftlichkeits- und Investitionsrechnung.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Daher kommt der Bearbeitung von Übungsbeispielen aus der Praxis des Fachgebietes und der Anwendung vorhandener EDV-Programme große Bedeutung zu.
+Zur Abstimmung von Theorie und Praxis sind Absprachen mit den Lehrern der Pflichtgegenstände „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde'', „Technologie'', „Tischlerkonstruktionen'' und „Werkstätte'' erforderlich.
+8. LEIBESÜBUNGEN
+Siehe Anlage 1.
+- 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die Methoden der Analysis, der Numerik und der Statistik auf Aufgaben anderer Unterrichtsgegenstände anwenden können.
+Lehrstoff:
+I. Jahrgang (3 Wochenstunden):
+Algebra:
+Zahlenbereiche, Gleichungen (Terme, lineare Gleichungen und Ungleichungen, Formelumwandlungen, rein quadratische Gleichungen), Funktionen (Darstellung von Funktionen, lineare Funktionen, Kreisfunktionen für einfache trigonometrische Anwendungen).
+Numerik:
+Numerisches Rechnen (Überschlagsrechnungen, Gleitkommazahlen, Zahlen begrenzter Genauigkeit, Gebrauch der in der Praxis üblichen Rechengeräte, Gebrauch von Funktionstafeln).
+Geometrie:
+Planimetrie (Kongruenz, Ähnlichkeit), Trigonometrie des
+rechtwinkeligen Dreiecks.
+II. Jahrgang (2 Wochenstunden):
+Algebra:
+Potenzen mit reellen Exponenten, Rechenoperationen mit Logarithmen, quadratische Gleichungen, Exponentialgleichungen, logarithmische Gleichungen, lineare Gleichungssysteme in 2 Variablen, Kreis- und Arcusfunktionen.
+Geometrie:
+Berechnung des Dreiecks mit Hilfe des Sinus-und des Cosinussatzes.
+III. Jahrgang (2 Wochenstunden):
+Algebra:
+Potenz- und Wurzelfunktionen, Exponentialfunktionen und
+logarithmische Funktionen.
+Analysis:
+Folgen und Reihen, Grenzwertbegriff, Stetigkeit von Funktionen; Differenzenquotient, Differentialquotient, Ableitung reeller Funktionen, Differentiationsregeln, Kurvendiskussion.
+IV. Jahrgang (2 Wochenstunden):
+Analysis:
+Unbestimmtes, bestimmtes Integral.
+Statistik:
+Häufigkeitsverteilungen, Stichprobenkenngrößen, Fehlerrechnung,
+Korrelationsrechnung und Regressionsrechnung.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
+In jedem Jahrgang zwei einstündige Schularbeiten.
+- 10. PHYSIK UND ANGEWANDTE PHYSIK
+Siehe Anlage 1.1.1.
+- 11. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
+Siehe Anlage 1.1.1.
+- 12. DARSTELLENDE GEOMETRIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll aus Rissen eines Objektes dessen Aufbau ablesen und die in der Zeichnung enthaltenen Informationen deuten und konstruktiv verwerten können. Er soll geometrische Formen an technischen Objekten erkennen und mit Hilfe einer Konstruktionszeichnung erfassen sowie eigenständiges technisch-konstruktives Denken unter Anwendung geeigneter Abbildungsmethoden zeichnerisch umsetzen können. Er soll räumliche Gegebenheiten in Handskizzen darstellen können.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle einfache Flächen:
+Räumliches kartesisches Rechtssystem, Parallelprojektion. Aufbauverfahren der Axonometrie, spezielle axonometrische Angabe gemäß ÖNORM A 6240. Anwendung auf prismatische und pyramidenförmige Bauobjekte. Strecke und Gerade, ebene Figur und Ebene, Körper und Fläche. Grundriß, Aufriß und Kreuzriß (Normalrisse in den Koordinatenebenen, Anordnung in der Zeichenebene). Konstruktion axonometrischer Risse aus gegebenen Hauptrissen und umgekehrt. Prismenfläche, Zylinderfläche, Pyramidenfläche und Kegelfläche. Konturerzeugenden von Zylinder- und Kegelflächen.
+Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektionen:
+Angittern in einer Ebene, Schnitte ebenflächig begrenzter Objekte. Seitenrisse als Konstruktionshilfsmittel. Länge einer Strecke, Drehen einer Ebene in eine Hauptebene, orthogonale Lage einer Geraden und einer Ebene. Anwendung auf Holzverbindungen. Netzkonstruktionen.
+Normalriß eines Kreises:
+Festlegen des Normalrisses eines Kreises durch Hauptscheitel und einen Punkt. Normalriß von drehzylindrischen und drehkegelförmigen Objekten.
+II. Jahrgang (2 Wochenstunden):
+Schatten bei Parallelbeleuchtung:
+Parallelschatten an ebenflächig begrenzten Objekten und deren Schlagschatten auf die horizontale Standebene und lotrechte Wandebenen. Schattenkonstruktionen in axonometrischen Rissen.
+Ebene Schnitte von Prismen- und Zylinderflächen:
+Parallelperspektivität und perspektive Affinität. Anwendung auf ebene Schnitte von Prismen- und Zylinderflächen. Parallelriß einer Ellipse, konjugierte Durchmesser. Kreiszylinderflächen und ihre ebenen Schnitte. Verebnungen kreiszylindrischer Flächenstücke.
+Normale Axonometrie:
+Verzerrungen einer normalaxonometrischen Angabe.
+Normalaxonometrischer Riß von zu einer Koordinatenebene parallelen
+Kreisen. Anwendung auf Flächen und Objekte in einfacher Lage zum Koordinatensystem.
+Kugelflächen, Drehkegelflächen und Wendelflächen:
+Normalriß einer Kugelfläche und ihrer ebenen Schnitte, Konturkreise. Ebene Schnitte von Drehkegelflächen. Verebnungen drehkegelförmiger Flächenstücke. Konstruktive Behandlung der Schraublinie und der Wendelfläche. Anwendung auf Treppen.
+III. Jahrgang (2 Wochenstunden):
+Durchdringungen:
+Durchdringungen ebenflächig begrenzter Körper. Anwendung auf Holzverbindungen. Durchdringungen von Zylinderflächen, Kegelflächen und Kugelflächen. Anwendung auf Werkstücke mit Bohrungen und Zapfen.
+Perspektive:
+Zentralprojektion, Fernpunkte und Fluchtpunkte, Ferngeraden und Fluchtgeraden. Durchschnittverfahren bei horizontaler Blickachse. Messen in horizontalen und lotrechten Geraden. Rasterverfahren; Anwendung auf Innenraumperspektiven. Axonometrische Perspektive ebenflächig begrenzter Objekte. Zentralriß von Kreisen in horizontalen und lotrechten Ebenen. Anwendung auf Objekte mit drehzylindrischen und drehkegelförmigen Teilen.
+Didaktische Grundsätze:
+Hauptkriterium für die Auswahl und Gewichtung des Lehrstoffes ist die Verwendbarkeit für den Konstruktionsunterricht der Fachrichtung. Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn die Lösungsstrategien anhand der räumlichen Gegebenheiten - nach Möglichkeit am Originalobjekt oder an einem Modell - entwickelt und in der Konstruktionszeichnung nachvollzogen werden; somit erübrigt sich die Verwendung von Spuren und Rißachsen. Die zunehmende Bedeutung des computerunterstützten Konstruierens legt die konsequente Verwendung eines Koordinatensystems nahe. Zur Stützung der Raumanschauung empfiehlt es sich, axonometrische Risse durchgehend zu verwenden.
+Das Stundenausmaß erzwingt den Verzicht auf die Begriffsbildung Doppelverhältnis sowie auf Hilfsmittel der algebraischen Geometrie.
+Im Themenbereich „Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle Flächen'' ist das Erkennen der für eine Objektform erforderlichen Maße von Bedeutung. Im Sinne der Berufspraxis erscheint es zweckmäßig, auch mit Hauptrissen in getrennter Lage zu arbeiten. Ferner empfiehlt es sich, auf die geometrische Erzeugung auch der Prismen- und Pyramidenflächen als Bewegflächen hinzuweisen.
+Für den Themenbereich „Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektionen'' erweist sich das Zurückführen der Lageaufgaben über Ebenen auf das Angittern und der Maßaufgaben auf die Ermittlung der Länge einer Strecke und der Abmessungen einer ebenen Figur sowie die Bedingung für orthogonale Lage einer Geraden und einer Ebene als ökonomisch. Im Sinne der Berufspraxis erscheint es zweckmäßig, technische Objekte nicht in allgemeiner Lage darzustellen; für anschauliche Darstellungen bietet sich die Axonometrie an.
+Im Themenbereich „Normalriß eines Kreises'' empfiehlt es sich, im I. Jahrgang auf die Einführung konjugierter Durchmesser zu verzichten. Die Verwendung eines zu einer Ellipse perspektiv affinen Kreises erweist sich vorteilhafter als Brennpunkt- und Gegenpunktkonstruktionen.
+Im Themenbereich „Schatten bei Parallelbeleuchtung'' empfiehlt es sich im Sinne der Berufspraxis, durch Schattenkonstruktionen die räumliche Gliederung von Objekten in der Zeichnung zu betonen. Dabei erweist es sich als vorteilhaft, gebrochene Schatten auf verschiedene Bildebenen zu vermeiden.
+Im Themenbereich „Ebene Schnitte von Prismen- und Zylinderflächen'' ermöglichen es die genannten Abbildungen, ebene Schnitte punkt- und tangentenweise zu ermitteln. Die Unterscheidung zwischen der im Raum auftretenden Parallelperspektivität und der perspektiven Affinität in der Zeichenebene ist für das Verständnis wichtig.
+Im Themenbereich „Normale Axonometrie'' ist es zweckmäßig, diese als Sonderfall der im I. Jahrgang behandelten Axonometrie einzuführen. Es empfiehlt sich ihre Anwendung auf solche Objekte zu beschränken, bei denen die Normalprojektion zu konstruktiven Vereinfachungen führt.
+Im Themenbereich „Kugelflächen, Drehkegelflächen und Wendelflächen'' ist es zweckmäßig, zwischen der auf der Fläche liegenden Kontur und dem in der Zeichenebene auftretenden Umriß zu unterscheiden. Gegebenenfalls genügt es, die ebe nen Schnitte von Drehkegelflächen nur punkt- und tangentenweise zu behandeln. Bei wendelflächigen Objekten bietet sich auch der Einsatz der normalen Axonometrie an; es genügt dabei, den axonometrischen Umriß als Hüllkurve festzulegen.
+Im Themenbereich „Durchdringungen'' empfiehlt es sich, Schnittkurven stets auch tangentenweise zu konstruieren. Der Denkweise des Technikers entsprechend sollten komplexe Fortsetzungen, also parasitische Punkte und Ordnungsabzählungen vermieden werden.
+Im Themenbereich „Perspektive'' empfiehlt es sich im Sinne der Berufspraxis, die zweckmäßige Angabe einer Zentralprojektion entsprechend der gewünschten Bildwirkung zu diskutieren. Für unregelmäßige und geometrisch nicht präzise festgelegte Objekte bietet sich das Rasterverfahren an das auch zur Grundlage zur Herstellung von Freihandskizzen eingesetzt werden kann. Gegebenenfalls können die Zentralrisse von Kreisen nur punkt- und tangentenweise behandelt werden. Es ist zweckmäßig, das auch dem I. Jahrgang bekannte axonometrische Prinzip auch zur Ermittlung von Zentralrissen einzusetzen.
+In jedem Jahrgang zwei Schularbeiten.
+- 13. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE
+ELEKTRONISCHE DATENVERARBEITUNG
+Siehe Anlage 1.3.1.
+- 14. TISCHLERKONSTRUKTIONEN
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Konstruktionen des Fachgebietes beherrschen können. Er soll bei der Lösung einschlägiger Aufgaben die Bauteile nach den Erfordernissen der Funktion, Zweckmäßigkeit, Beanspruchung, Wirtschaftlichkeit und Ästhetik selbständig entwerfen und materialgerecht konstruieren können.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Begriffe:
+Möbelkonstruktionen, Bautischlerarbeiten, Innenausbauarbeiten.
+Möbelbau:
+Handwerksmäßige und maschinell herzustellende Holzverbindungen, Verbindungsmittel, Arten, Konstruktionen, Anwendungsbereiche.
+II. Jahrgang (2 Wochenstunden):
+Möbelbau:
+Einfache Möbel und Möbelteile (Tische, Schränke, Laden, Drehtüren).
+Beschläge:
+Arten, Anwendungen, Wirkungsweisen.
+Bautischlerarbeiten:
+Einfache Türen und Fenster.
+III. Jahrgang (2 Wochenstunden):
+Möbelbau:
+Bewegliche Möbelteile (Möbelschiebetüren, Rolläden); Klapp- und Auszugtische, Schranksysteme, Sitzmöbel.
+Bautischlerarbeiten:
+Tür- und Fensterkonstruktionen.
+Innenausbau:
+Wand- und Deckenverkleidungen.
+IV. Jahrgang (2 Wochenstunden):
+Möbelbau:
+Sitz- und Liegemöbel; Polstermöbel. Ladenbau.
+Bautischlerarbeiten:
+Sonderformen von Türen und Fenstern.
+Innenausbau:
+Sonderkonstruktionen für Gewerbebetriebe.
+V. Jahrgang (2 Wochenstunden):
+Möbelbau:
+Sonderformen und Konstruktion für serienmäßige Fertigung; Möbel aus
+Sonderwerkstoffen.
+Bautischlerarbeiten:
+Fixe und versetzbare Holztrennwände, Raumtrenner (Falt- und Harmonikatüren), Fensterwandelemente, Holzstiegen, Sonderkonstruktionen.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Bildungs- und Lehraufgabe erfordert in den einzelnen Themenbereichen die Behandlung der einschlägigen gesetzlichen Vorschriften und Normen. Zweckmäßiger weise werden in jedem Themenbereich die bauphysikalischen Vorkenntnisse der Schüler angesprochen und in die praktische Anwendung umgesetzt.
+Die Anschaulichkeit des Unterrichtes wird durch Modelle, Bilder und Filme sowie durch Exkursionen und Lehrausgänge gefördert.
+Zur Abstimmung von Theorie und Praxis sind Absprachen mit den Lehrern der Pflichtgegenstände „Technologie'', „Baukonstruktion'', „Konstruktionsübungen'' und „Werkstätte'' erforderlich.
+15. TECHNOLOGIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Fachgebiet verwendeten Werkstoffe, Werkzeuge und Maschinen, die einschlägigen Normen und maschintechnischen Grundlagen für Betriebsplanung und Arbeitsvorbereitung unter Berücksichtigung von Einzel- und Serienfertigung kennen. Er soll die für gegebene Aufgaben des Fachgebietes technisch und wirtschaftlich günstigen Werkstoffe auswählen können.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Holz:
+Aufbau und Eigenschaften, Fehler, Krankheiten, Schädlinge (Arten, Auswirkungen), natürliche Trocknung, Lagerung, Einschnitt, Handelsformen, Güteklassen, Messen. Heimische Holzarten (Einteilung, Erkennung, Einsatzmöglichkeiten).
+Hilfswerkzeuge:
+Messen, Anreißen, Schlagen, Schrauben, Spannen (Arten, Wirkungsweise, Verwendung, Instandhaltung).
+Spanabhebende Werkzeuge und Handmaschinen:
+Sägen, Hobeln, Stemmen, Bohren, Raspeln, Feilen (Arten, Wirkungsweise, Verwendung, Instandhaltung).
+Schneidengeometrie:
+Schneidwinkel an Werkzeugen, Bezeichnung und Größe.
+II. Jahrgang (2 Wochenstunden):
+Holz:
+Ausländische Holzarten (Einteilung, Erkennung, Einsatzmöglichkeiten).
+Werkstoffe:
+Holzwerkstoffe, Furniere, Furnierersatzmaterial (Arten, Aufbau, Eigenschaften, Herstellung, Handelsformen, Verarbeitung).
+Leime und Kleber:
+Arten, Herstellung, Eigenschaften, Handelsformen, Verarbeitung,
+Fehler, Entsorgung.
+Werkzeugmetalle:
+Arten, Aufbau, Eigenschaften, Verwendung.
+Holzbearbeitungsmaschinen:
+Theoretische und rechnerische Vorgaben für die maschinelle Bearbeitung, Antriebsarten, Kraftübertragung; Schutzmaßnahmen.
+Maschinen und Sägen:
+Typen, Aufbau, Funktion, Bearbeitungs- und Betriebsdaten, Sicherheitseinrichtungen, Spanungstechnik, Maschinenwerkzeuge, Hilfs- und Zusatzeinrichtungen.
+III. Jahrgang (2 Wochenstunden):
+Oberflächenbehandlung:
+Techniken, Hilfsmittel, Materialien.
+Oberflächenbeschichtung:
+Techniken, Hilfsmittel, Materialien; Oberflächenfehler (Ursachen, Behebung). Entsorgung, Sicherheitsvorkehrungen.
+Maschinen zum Hobeln, Fräsen und Bohren:
+Typen, Aufbau und Funktion, Bearbeitungs- und Betriebsdaten unter Berücksichtigung von Einzel- und Serienfertigung, Spanungstechnik, Sicherheitseinrichtungen.
+IV. Jahrgang (2 Wochenstunden):
+Werkstoffe:
+Glas, Leder, Metalle, Keramik, Marmor, Kunststoffe, Strukturschäume, Dicht- und Dämmstoffe, Beläge, Textilien, Polstermaterial (Arten, Eigenschaften, Anwendungsgebiete, Entsorgung, Sicherheitsbestimmungen).
+Schleifen:
+Maschinen (Typen, Bearbeitungs- und Betriebsdaten, Sicherheitsbestimmungen), Schleifmittel für Holz und Lackschliff.
+Lack- und Leimauftrag:
+Maschinen (Typen, Aufbau und Funktion, Betriebsdaten, Sicherheitseinrichtungen).
+Drechseln:
+Maschinen (Typen, Aufbau und Funktion, Betriebsdaten, Sicherheitseinrichtungen), Kopiereinrichtungen.
+Technische Holztrocknung:
+Verfahren, Systeme.
+V. Jahrgang (2 Wochenstunden):
+Vorrichtungsbau:
+Einsatzmöglichkeiten; hydraulische, pneumatische, elektrische
+Sondervorrichtungen; Schablonen und Lehren.
+Betriebsausstattung:
+Versorgung, Entsorgung, Absaugung, Transporteinrichtungen,
+Fertigungsstraßen, Sicherheitseinrichtungen.
+Industrielle Fertigung:
+Maschinenauswahl, Maschinenanordnung unter Berücksichtigung der Betriebsgrößen und der Betriebsziele.
+Fertigungsvorbereitung:
+Produktionsschema, Produktionsstufen, Arbeitsflußbilder.
+Qualitätskontrolle:
+Güteanforderungen, Toleranznormen, Meß- und Prüftechnik.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Anschaulichkeit des Unterrichtes wird durch Modelle, Bilder und Filme sowie durch Lehrausgänge und Exkursionen gefördert.
+Zur Abstimmung von Theorie und Praxis sind Absprachen mit den Lehrern der Pflichtgegenstände „Chemie, angewandte Chemie und Umwelttechnik'', „Physik und angewandte Physik'', „Tischlerkonstruktionen'', „Baukonstruktion'', „Werkstättenlaboratorium'' und „Werkstätte'' erforderlich.
+16. INNENRÄUME
+Bildungs- und Lehraufgabe:
+Der Schüler soll die widmungsgemäßen Funktionen, Einrichtungen und Ausstattungen von Innenräumen kennen. Er soll gebräuchliche Plandarstellungen unter Beachtung von Vorschriften und Normen beherrschen.
+Lehrstoff:
+III. Jahrgang (2 Wochenstunden):
+Elemente:
+Bestandsaufnahme, Pläne (Symbole, Bemaßung und Beschriftung, Maßstäbe).
+Parameter:
+Menschliche Maße (Körpergröße, Goldener Schnitt, Modular),
+Grundmaße und Funktionen der Einrichtungsgegenstände und Räume.
+Raumgrößen, Flächenbedarf.
+Wohnbereich:
+Einteilung, Zuordnung, Orientierung, Einrichtungs-, Funktions- und Raumerfordernisse.
+Wohntypen:
+Größen und Funktionen.
+IV. Jahrgang (2 Wochenstunden):
+Geschäfte:
+Arten, Größen, Funktion, Einrichtung.
+Büroräume:
+Arten, Größen, Funktion, Einrichtung.
+Fremdenverkehr und Gewerbe:
+Arten, Größen, Funktion, Einrichtung.
+V. Jahrgang (2 Wochenstunden):
+Bauten der Gemeinschaft:
+Arten, Größen, Funktion, Einrichtung.
+Bauten der Kultur, der Industrie und der Wirtschaft:
+Arten, Größen, Funktion, Einrichtung.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes.
+Bildliche Darstellungen erhöhen die Anschaulichkeit; Lehrausgänge und Exkursionen sowie die Besprechung von Ausführungsbeispielen fördern die Praxisnähe des Unterrichtes.
+17. BAUKONSTRUKTION
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für den Innenausbau bedeutsamen Elemente der Baukonstruktion, der Bauphysik und der Baumechanik kennen.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Begriffe:
+Bauwerke (Arten, Konstruktion, Elemente, Bauweisen). Ablauf des Bauvorhabens.
+Wand- und Deckenkonstruktionen:
+Fundamente, Massivwände, Leichtwände, Holzwände. Massiv- und Holzdecken.
+Baustoffe:
+Natürliche und künstliche Bausteine; Beton.
+II. Jahrgang (2 Wochenstunden):
+Dachkonstruktionen:
+Dachstühle; Dachdecker- und Bauspenglerarbeiten. Flachdächer
+(Kalt- und Warmdächer).
+Bauphysik:
+Schall-, Wärme- und Feuchtigkeitsschutz.
+Baustoffe:
+Metalle; Sperr- und Dämmstoffe.
+III. Jahrgang (2 Wochenstunden):
+Statik:
+Lasten, Kräfte, Momente (Arten; Zusammensetzung und Zerlegung). Gleichgewicht (Schwerpunktbestimmung, Standsicherheit). Statisch bestimmt gelagerte Träger (Auflagerkräfte, Schnittgrößen). Flächenmomente zweiter Ordnung (Trägheitsmoment, Widerstandsmoment).
+Festigkeit:
+Beanspruchungsarten (Zug, Druck, Schub, Abscherung, gerade Biegung, Knickung). Zulässige Spannungen, Formänderungen.
+Verbindungen:
+Verbindungs- und Befestigungsmittel.
+IV. Jahrgang (2 Wochenstunden):
+Stiegen:
+Holz-, Massiv- und Stahlkonstruktion.
+Ausbauarbeiten:
+Verputz; Fußböden; Maler- und Tapeziererarbeiten. Platten- und Fliesenlegerarbeiten.
+Haustechnik:
+Heizung, Be- und Entlüftung. Sanitärinstallation. Hauskanal;
+Stark- und Schwachstrominstallation. Einrichtungsgegenstände.
+Baustoffe:
+Verputz, Putzträger.
+V. Jahrgang (2 Wochenstunden):
+Ausbauarbeiten:
+Fenster, Türen und Portale aus Kunststoff und Metall, flexible Zwischenwände. Deckenuntersichten aus Sonderwerkstoffen.
+Bauorganisation:
+Projektablauf, Verantwortungsbereiche.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der modernen Baupraxis. Zweckmäßigerweise werden in jedem Themenbereich die einschlägigen physikalischen Vorkenntnisse der Schüler angesprochen und in die baupraktische Anwendung umgesetzt. Die Bildungs- und Lehraufgabe erfordert in den einzelnen Themenbereichen die Behandlung der einschlägigen Vorschriften, insbesondere der Bauordnung und der Normen. Ein ökologisch maßvoller und wirtschaftlich vertretbarer Einsatz von Energie sollte angestrebt sowie energie- und umweltgerechte Anwendungstechnologien (auf dem jeweiligen Stand der Technik) sollten vermittelt werden.
+Die Anschaulichkeit des Unterrichtes wird durch Modelle, Bilder und Filme sowie durch Lehrausgänge und Exkursionen gefördert.
+Zur Abstimmung von Theorie und Praxis sind Absprachen mit den Lehrern der Pflichtgegenstände „Tischlerkonstruktionen'', „Technologie'', „Innenausbau'', „Konstruktionsübungen'' und „Werkstätte'' erforderlich.
+- 18. ANGEWANDTE PERSPEKTIVE
+Bildungs- und Lehraufgabe:
+Der Schüler soll Einzelgegenstände und Innenräume in den gebräuchlichen Verfahren perspektivisch darstellen können.
+Lehrstoff:
+IV. Jahrgang (2 Wochenstunden):
+Darstellungstechniken:
+Bleistift, Tusche, Kohle, Farbe, Farb- und Rasterfolien.
+Schattenkonstruktionen:
+Parallelbeleuchtung, Zentralbeleuchtung.
+Einzelobjekte:
+Möbel und Einrichtungsgegenstände in Wohnräumen und Büroräumen.
+Innenräume:
+Wohnräume, Büroräume.
+V. Jahrgang (2 Wochenstunden):
+Einzelobjekte:
+Möbel und Einrichtungsgegenstände in Geschäftslokalen und in Räumen
+von Beherbergungs- und Gastgewerbebetrieben.
+Innenräume:
+Geschäftslokale, Beherbergungs- und Gastgewerbebetriebe.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Vielseitigkeit der dargestellten Objekte sowie der Konstruktionsmethoden und Darstellungstechniken. Die Übung der Fertigkeiten steht im Vordergrund des Unterrichts und wird durch Hausübungen gefördert.
+Zur rechtzeitigen Bereitstellung von Entwürfen zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit dem Lehrer des Pflichtgegenstandes „Innenausbau'' erforderlich.
+19. BAU- UND MÖBELSTILE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer und schöpferischer Situation im Verlauf der europäischen Geschichte interpretieren können. Er soll die Wesenszüge der Bau- und Möbelstile, Malerei und Bildhauerei sowie das kunsthistorische Fachvokabular kennen und auf Aufgaben der Praxis anwenden können. Er soll typische Formelemente erfassen und zeichnerisch darstellen können.
+Lehrstoff:
+IV. Jahrgang (2 Wochenstunden):
+Stilelemente:
+Einteilung, Begriffe.
+Stilepochen:
+Ägypten, Griechenland, Rom, frühchristliche Kunst, Byzanz; Romanik,
+Gotik, Renaissance, Barock, Rokoko.
+V. Jahrgang (2 Wochenstunden):
+Stilepochen:
+Empire, Klassizismus; 19. und 20. Jahrhundert.
+Tendenzen der Gegenwart:
+Möbeldesign, Wohnkultur.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Bau- und Möbelstilen untereinander und mit den historischen Rahmenbedingungen.
+Bildliche Darstellungen und Modelle fördern die Anschaulichkeit des Unterrichtes. Das Verständnis der Stilelemente wird durch vom Schüler angefertigte Zeichnungen erhöht.
+Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit dem Lehrer des Pflichtgegenstandes „Geschichte und Sozialkunde''.
+20. REFA
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im REFA-Grundlehrgang definierten Kenntnisse und Fertigkeiten auf dem Gebiet des Arbeitsstudiums beherrschen.
+Lehrstoff:
+III. Jahrgang (2 Wochenstunden):
+Methoden:
+Ergonomie, 6-Stufen-Methode, Wertanalyse; Gestaltung von Materialfluß, Arbeitsplatz und Arbeitsablauf; Arbeitspädagogik und Arbeitssicherheit. Datenerfassung (Ablaufanalyse, Zeitwirtschaft).
+Techniken:
+Systemgestaltung, Leistungsgradbeurteilung, Zeitaufnahme, Arbeitsunterweisung.
+Didaktische Grundsätze
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in der betrieblichen Praxis. Die Regeln werden zweckmäßigerweise aus anschaulichen Beispielen angeleitet. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit dem Lehrer des Pflichtgegenstandes „Betriebstechnik'' erforderlich.
+21. FREIHANDZEICHNEN
+Bildungs- und Lehraufgabe:
+Der Schüler soll Objekte insbesondere deren Proportionen und Farben nach der Natur und aus der Vorstellung zeichnerisch darstellen können. Er soll Zeichnungen gefällig beschriften können.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Schrift:
+Blockschrift, Schriftbild.
+Zeichnen und Malen:
+Räumliches Sehen. Darstellungstechniken. Zeichnen von Linien, Flächen und einfachen Körpern. Zerlegen von Körpern in einfache geometrische Hilfsformen.
+II. Jahrgang (2 Wochenstunden):
+Schrift:
+Ornamentale Schrift, Schriftbild.
+Zeichnen und Malen:
+Räumliches Darstellen; Farbe.
+Skizzieren:
+Darstellung von Möbel, Innenräume und Raumdetails unter besonderer
+Berücksichtigung von Proportion und Maßstab.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis und in anderen Pflichtgegenständen.
+Die Anschaulichkeit des Unterrichtes wird durch Bilder und Filme sowie durch Lehrausgänge gefördert.
+22. FORM UND FARBE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die ästhetischen Formbegriffe und Gestaltungsmöglichkeiten im Fachgebiet kennen. Er soll Zusammenhänge zwischen Material, Konstruktion, Form und Farbe aufzeigen und Gestaltungsprobleme mit Geschmack lösen können.
+Lehrstoff:
+III. Jahrgang (2 Wochenstunden):
+Gestaltungsprinzipien:
+Zusammenhänge zwischen Funktion, Konstruktion, Material, Form und Farbe.
+Farbe:
+Physikalische Parameter, Farbwirkungen, Farbkontraste,
+Farbzusammenstellungen.
+Form:
+Flächenteilungen, Flächenrhythmen, Oberflächenwirkungen.
+IV. Jahrgang (2 Wochenstunden):
+Farbe:
+Formale Ausdehnung von Farben.
+Form:
+Optische Wirkungen geometrischer Flächen und Raumbeziehungen.
+Formvariationen.
+Integration:
+Analyse von Beispielen; Zusammenwirken von Form, Farbe und Material.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl sind die Anwendbarkeit auf Routineaufgaben des Fachgebietes und die Vielseitigkeit der Aufgaben (Arbeiten nach Modellen und Naturobjekten sowie aus der Vorstellung). Die Anschaulichkeit des Unterrichtes wird durch Bilder und Filme sowie durch den Besuch von Ausstellungen gefördert.
+Das durchschnittliche Ausmaß der Übungen beträgt in jedem Jahrgang eine Wochenstunde.
+- 23. KONSTRUKTIONSÜBUNGEN
+Bildungs- und Lehraufgabe:
+Der Schüler soll selbständig normgerechte Fertigungszeichnungen des Fachgebietes nach vorgegebenen und eigenen Entwürfen ausführen können. Er soll einfache Baupläne erstellen können.
+Lehrstoff:
+I. Jahrgang (3 Wochenstunden):
+Elemente:
+Zeichengeräte, Zeichentechniken, Ö-Normen, Planerstellung, Bemaßung
+und Beschriftung.
+Pläne:
+Fertigungszeichnungen einfacher Konstruktionen.
+II. Jahrgang (3 Wochenstunden):
+Pläne:
+Fertigungszeichnungen von Einrichtungsgegenständen nach gegebenen Entwürfen in den verschiedenen Möbelbauarten.
+III. Jahrgang (3 Wochenstunden):
+Pläne:
+Fertigungszeichnungen aus den Themenbereichen Möbel- und Bautischlerarbeiten.
+Naturaufnahmen:
+Aufmaß und Darstellung von Möbel.
+IV. Jahrgang (2 Wochenstunden):
+Pläne:
+Fertigungszeichnungen aus den Themenbereichen Möbelbau- und Bautischlerarbeiten. Detailzeichnungen.
+V. Jahrgang (3 Wochenstunden):
+Pläne:
+Fertigungszeichnungen aus den Themenbereichen Möbelbau- und Bautischlerarbeiten. Detailzeichnungen; Einreich- und Ausführungspläne (Polierpläne).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Tischlerkonstruktionen'', „Technologie'', „Innenausbau'' und „Werkstätte'' erforderlich.
+24. INNENAUSBAU
+Bildungs- und Lehraufgabe:
+Der Schüler soll Aufgaben des Fachgebietes nach gegebener Raumwidmung und Planungsunterlagen selbständig lösen können. Er soll Möblierung und technische Ausstattung von Räumen in verschiedenen Maßstäben darstellen, farblich behandeln sowie Materialvorschläge erstellen können.
+Lehrstoff:
+IV. Jahrgang (4 Wochenstunden):
+Bestandsaufnahme:
+Aufmaß und Aufmaßpläne.
+Pläne:
+Einrichtungs-, Detail- und Adaptierungszeichnungen aus dem Themenbereich Wohnen; Schaubildskizzen.
+Präsentation:
+Projekterläuterung, Materialvorschläge.
+2 komplexe Projekte
+V. Jahrgang (9 Wochenstunden):
+Pläne:
+Einrichtungs-, Detail- und Adaptierungszeichnungen aus den Themenbereichen Geschäfte, Büroräume, Fremdenverkehr, Gewerbe, Kultur, Industrie und Wirtschaft.
+Präsentation:
+Projekterläuterung, Materialvorschläge.
+4 komplexe Projekte
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben aus der Praxis, daher kommt der Besprechung ausgeführter Projekte unter Anwendung vorhandener EDV-Programme große Bedeutung zu.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Tischlerkonstruktionen'', „Baukonstruktion'', „Innenräume'', „Angewandte Perspektive'', „Konstruktionsübungen'' und „Werkstätte'' erforderlich.
+- 25. WERKSTÄTTENLABORATORIUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll Normenprüfungen an Hilfs- und Werkstoffen des Fachgebietes kennen. Er soll die in der Praxis häufigen Aufgaben der Güteprüfung lösen können.
+Lehrstoff:
+V. Jahrgang (2 Wochenstunden):
+Messen:
+Funktion der Meßgeräte, meßtechnische Vorgangsweisen.
+Prüfen:
+Roh- und Hilfsstoffe; Beschichtungen; Brauchbarkeits- und Haltbarkeitsprüfungen.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den fachtheoretischen Unterrichtsgegenständen und im Pflichtgegenstand „Werkstätte'' erworbenen Kenntnissen und Fertigkeiten auf.
+Den Anforderungen der Praxis entsprechend wird von den Schülern die Führung der Übungsprotokolle und die Ausarbeitung der Laboratoriumsberichte verlangt.
+26. WERKSTÄTTE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen.
+Der Schüler soll facheinschlägige Erzeugnisse ausgehend von Fertigungszeichnungen selbständig, sach- und normgerecht herstellen und facheinschlägige praktische Tätigkeiten ausführen können. Er soll den Werkstättenbetrieb nach handwerklichen, wirtschaftlichen und technischen Gesichtspunkten beurteilen können. Er soll die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
+Der Schüler soll die einschlägigen Sicherheits- und Gesundheitsvorschriften kennen und beachten.
+Lehrstoff:
+I. Jahrgang (9 Wochenstunden):
+Grundausbildung:
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Benennen, Handhaben und Instandhalten der Werkzeuge, Maschinen, Geräte, Vorrichtungen, Einrichtungen und Arbeitsbehelfe. Sägen, Hobeln, Stemmen, Bohren, Raspeln, Feilen, Putzen, Schleifen; Messen, Anreißen und Aufreißen. Anfertigen von Holzverbindungen (Fügen, Schlitzen, Zinken, Graten). Oberflächenbehandlung. Herstellen einfacher Werkstücke.
+Maschinenwerkstätte:
+Einfache Arbeiten an den Holzbearbeitungsmaschinen.
+II. Jahrgang (9 Wochenstunden):
+Maschinenwerkstätte:
+Arbeiten an Holzbearbeitungsmaschinen (Sägen, Hobeln, Bohren, Fräsen, Schleifen).
+Leimen, Pressen und Furnieren:
+Zusammensetzen und Furnieren, Leimen und Kleben von Furnieren und Furnierersatzstoffen.
+Oberflächenbehandlung:
+Schleifen, Beizen, Imprägnieren, Lackieren und Spritzlackieren.
+Möbelbau:
+Anfertigen einfacher Möbel in Massiv- und Plattenbauweise;
+Zusammenbau und Einpassen von Möbelteilen und einfachen Bauteilen;
+Anschlagen, Einlassen und Befestigen von Beschlägen; Montieren von Verschlüssen und Schlössern.
+III. Jahrgang (9 Wochenstunden):
+Maschinenwerkstätte:
+Arbeiten an Standardholzbearbeitungsmaschinen, Bedienen von Spezialholzbearbeitungsmaschinen; Fräsen von Profilen an geraden und geschweiften Möbel- und Bauteilen. Anwendung rationeller Fertigungsmethoden und Arbeitsabläufen.
+Möbelbau:
+Anfertigen von Einzel- und Einbaumöbeln (Schrank-, Schreib- und Sitzmöbel); Herstellen von Lehren und Schablonen.
+Bautischlerei:
+Herstellen von Bauteilen, Fenster, Türen und Portalen; Anschlagen
+und Versetzen.
+Oberflächenbehandlung:
+Beizen und Spritzlackieren (Nieder- und Hochdruckspritzen);
+Imprägnieren.
+IV. Jahrgang (5 Wochenstunden):
+Maschinenwerkstätte:
+Arbeiten und Bedienen von programmgesteuerten Holzbearbeitungsmaschinen; Lang- und Formdrechseln; künstliche Holztrocknung.
+Möbelbau:
+Einlegearbeiten; Kröpfen von Profilen; Grundkenntnisse im Kerb- und Flachschnitt.
+Schärfen und Instandhaltung:
+Schärfen und Instandhalten von Maschinenwerkzeugen; Wartung der Maschinen.
+Arbeitsvorbereitung:
+Arbeitsplanung, Steuerung, Kontrolle; Vor- und Nachkalkulation; praktischer Einsatz der elektronischen Datenverarbeitung.
+Didaktische Grundsätze
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der allgemeinen Dienstnehmerschutzverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind dem Schüler im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände von besonderer Wichtigkeit.
+Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
+Damit der Schüler mit der Werkstättenorganisation vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die Organisatorischen Arbeiten vom Auftrag bis zur Abnahme kennenlernt. Der Dokumentation über die durchgeführten Arbeiten dient ein vom Schüler geführtes Arbeitsheft mit chronologischen Eintragungen.
+Schuleigene Baustellen (Außenbaustellen) tragen zur Praxisnähe des Unterrichtes bei; sie bedürfen sorgfältiger Planung um wirtschaftliche Methoden und einen der Praxis entsprechenden Arbeitsablauf zu gewährleisten.
+27. PFLICHTPRAKTIKUM
+Siehe Anlage 1.
+B. FREIGEGENSTÄNDE
+STENOTYPIE
+Siehe Anlage 1.
+ZWEITE LEBENDE FREMDSPRACHE
+(Englisch, Französisch, Italienisch, Spanisch, Russisch,
+Serbokroatisch oder Ungarisch)
+Siehe Anlage 1.
+REFA
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im REFA-Grundlehrgang definierten Kenntnisse und Fertigkeiten auf dem Gebiet des Arbeitsstudiums beherrschen.
+Lehrstoff:
+IV. Jahrgang (2 Wochenstunden):
+Methoden:
+Datenerfassung (Verteilzeitaufnahme, Planzeiten, Multimomentaufnahme); Entgelddifferenzierung; Rechnereinsatz im Arbeitsstudium.
+Techniken:
+Zusammenfassende Fallbeispiele.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in der betrieblichen Praxis. Die Regeln werden zweckmäßigerweise aus anschaulichen Beispielen angeleitet. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit dem Lehrer des Pflichtgegenstandes „Betriebstechnik'' erforderlich.
+AKTUELLE FACHGEBIETE
+Siehe Anlage 1.
+C. UNVERBINDLICHE ÜBUNGEN
+LEIBESÜBUNGEN
+Siehe Anlage 1.
+D. FÖRDERUNTERRICHT
+Siehe Anlage 1.
+---------------------------------------------------------------------
+*1) Mit Übungen.
+*2) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*3) Zeugnissen und anderen Amtsschriften ist in Klammern die
+genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*4) Als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens acht Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*5) Nicht die im Pflichtgegenstand „Lebende Fremdsprache''
+unterrichtete Sprache.
 
 ## Anl. 1/2
 <!-- {"label":"Anl. 1/2","id":"NOR12102662","since":"1987-10-10","amended_by":"BGBl. Nr. 487/1987"} -->
@@ -1352,6 +1912,1149 @@ Siehe Anlage 1.
 *1) Mit Konstruktionsübungen.
 *2) Bei Bedarf im I. bis IV. Jahrgang je 1 oder 2 Kurse zu jeweils höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
 *3) Nicht die im Pflichtgegenstand „Lebende Fremdsprache'' unterrichtete Sprache.
+
+## Anl. 1/4
+<!-- {"label":"Anl. 1/4","id":"NOR12104304","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+
+Anlage 1.4.9
+------------
+LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MASCHINENBAU
+Ausbildungszweig Automatisierungstechnik
+I. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände)
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Pflichtgegenstände Summe pflich-
+Jahrgang tungs-
+I. II. III. IV. V. gruppe
+---------------------------------------------------------------------
+1 Religion ........... 2 2 2 2 2 10 (III)
+2 Deutsch ............ 3 2 2 2 2 11 (I)
+3 Lebende Fremdsprache
+(Englisch) ......... 2 2 2 2 2 10 (I)
+4 Geschichte und
+Sozialkunde ........ - - - 2 2 4 (III)
+5 Geographie und
+Wirtschaftskunde ... 2 2 - - - 4 (III)
+6 Wirtschaftliche
+Bildung, Rechtskunde
+und Staatsbürgerkunde - - - 2 2 4 III
+7 Leibesübungen ...... 2 2 2 1 1 8 (IVa)
+8 Mathematik und
+angewandte Mathematik 4 3 4 3 - 14 (I)
+9 Darstellende
+Geometrie .......... 3 2 - - - 5 (I)
+10 Physik und angewandte
+Physik ............. 2 2 2 - - 6 (II)
+11 Chemie, angewandte
+Chemie und
+Umwelttechnik ...... 2 2 - - - 4 II
+12 Elektronische
+Datenverarbeitung
+und angewandte
+elektronische
+Datenverarbeitung .. - 2 2 - - 4 I
+13 Mechanik ........... 3 2 2 2 2 11 (I)
+14 Fertigungstechnik .. 3 2 2 2 3 12 I
+15 Maschinenelemente .. - 2 2 2 - 6 I
+16 Betriebstechnik .... - - - - 3 3 I
+17 Elektrotechnik und
+Elektronik ......... - 2 3 2 - 7 I
+18 Maschinenkunde ..... - - - 2 2 4 (I)
+19 Prozeßrechentechnik - - - 2 3 5 I
+20 Automatisierungs-
+technik ............ - - 3 3 3 9 I
+21 Manipulationstechnik - - - 2 3 5 I
+22 Konstruktionsübungen 3 2 3 3 4 15 I
+23 Laboratorium ....... - - - 3 3 6 I
+24 Werkstättenlabora-
+torium ............. - - - 3 3 6 III
+25 Werkstätte ......... 9 9 9 - - 27 (Va)
+---------------------------------------------------------------------
+Gesamtwochenstundenzahl 40 40 40 40 40 200
+26 Pflichtpraktikum ... mindestens je vier Wochen vor Eintritt in
+den III. bzw. V. Jahrgang.
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Freigegenstände pflich-
+Jahrgang tungs-
+I. II. III. IV. V. gruppe
+---------------------------------------------------------------------
+Stenotypie ............ 2 2 - - - (V)
+Zweite lebende
+Fremdsprache *1)
+*5) (.....) ........... - - 3 3 3 (I)
+Betriebswirtschaft .... - - - - 2 II
+Aktuelle Fachgebiete
+*2) (.....) ........... - - 2 2 2 I-VI
+---------------------------------------------------------------------
+Unverbindliche Übungen
+---------------------------------------------------------------------
+Leibesübungen (bis zu) 2 2 2 2 2 (IVa)
+---------------------------------------------------------------------
+Förderunterricht
+---------------------------------------------------------------------
+Deutsch ............... *3) *3) *3) *3) *3) (I)
+Lebende Fremdsprache
+(Englisch) ............ *3) *3) *3) *3) *3) (I)
+Mathematik und
+angewandte Mathematik *3) *3) *3) *3) (I)
+II. ALLGEMEINES BILDUNGSZIEL
+Siehe Anlage 1.
+III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Siehe Anlage 1.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Siehe Anlage 1.
+V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN
+UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES
+AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+GRUNDSÄTZE
+A. PFLICHTGEGENSTÄNDE
+2. DEUTSCH
+Siehe Anlage 1.
+3. LEBENDE FREMDSPRACHE
+(Englisch)
+Siehe Anlage 1.
+- 4. GESCHICHTE UND SOZIALKUNDE
+Siehe Anlage 1.
+- 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+Siehe Anlage 1.
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND
+STAATSBÜRGERKUNDE
+Siehe Anlage 1.
+7. LEIBESÜBUNGEN
+Siehe Anlage 1.
+- 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die Methoden der Analysis, der Numerik und der Statistik auf Aufgaben anderer Unterrichtsgegenstände anwenden können.
+Lehrstoff:
+I. Jahrgang (4 Wochenstunden):
+Algebra:
+Zahlenbereiche, Gleichungen (lineare Gleichungen und Ungleichungen, Aquivalenzumformungen von Formeln, lineare Gleichungssysteme bis zu zwei Variablen), Funktionen (Darstellung, lineare Funktionen, quadratische Funktion, Kreisfunktionen für einfache trigonometrische Anwendungen). Addition und Subtraktion von Vektoren, Multiplikation eines Vektors mit einem Skalar.
+Numerik:
+Numerisches Rechnen (Überschlagsrechnungen, Gleitkommazahlen,
+Zahlen begrenzter Genauigkeit, Gebrauch der in der Praxis üblichen
+Rechengeräte, Gebrauch von Funktionstafeln).
+Geometrie:
+Planimetrie (Kongruenz, Ähnlichkeit; Dreieck, Viereck, Vieleck, Kreis; Phytagoräische Lehrsatzgruppe). Trigometrie des rechtwinkeligen Dreiecks.
+II. Jahrgang (3 Wochenstunden):
+Algebra:
+Potenzen mit reellen Exponenten, Rechenoperationen mit Logarithmen, quadratische Gleichungen, Exponentialgleichungen, lineare Gleichungssysteme in mehreren Variablen; näherungsweise Lösung von Gleichungen; Potenz- und Wurzelfunktionen, Kreis- und Arcusfunktionen, Exponentialfunktionen und logarithmische Funktionen, allgemeine Kreisfunktionen; Überlagerung von Schwingungen;
+Parameterdarstellung von Funktionen. Komplexe Zahlen. Vektorrechnung.
+Geometrie:
+Berechnung des Dreiecks mit Hilfe des Sinus- und des Cosinussatzes;
+Oberflächen- und Volumsberechnungen.
+III. Jahrgang (4 Wochenstunden):
+Analysis:
+Zahlenfolgen und Reihen, Differenzengleichungen, Grenzwert, Stetigkeit; Differenzenquotient, Differential, Ableitung reeller Funktionen, Differentiationsregeln, Funktionsdiskussion; unbestimmtes, bestimmtes Integral. Numerische Integration. Matrizenrechnung.
+Statistische Grundlagen der Qualitätssicherung:
+Häufigkeitsverteilungen, Stichprobenkenngrößen, Wahrscheinlichkeitsverteilung, diskrete Verteilungen, Normalverteilung, Prüfverteilung.
+IV. Jahrgang (3 Wochenstunden):
+Analysis:
+Potenzreihen, Taylorreihen; Funktionen mit zwei unabhängigen Variablen, gewöhnliche lineare Differentialgleichungen mit konstanten Koeffizienten; Lösungen für einfache Störfunktionen; Grundlagen der (linearen) Optimierung.
+Statistische Grundlagen der Qualitätssicherung:
+Stichprobenprüfung (Qualitative und quantitative Merkmale, Zuverlässigkeitsprüfung, Stichprobensysteme). Qualitätssicherung im Betrieb.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Insbesondere ist im I. Jahrgang auf das Erreichen der Rechensicherheit Wert zu legen. Die Absprache mit den Lehrern der theoretischen-technischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
+In jedem Jahrgang drei Schularbeiten (im IV. Jahrgang auch zweistündig).
+- 9. DARSTELLENDE GEOMETRIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll aus Rissen eines Objektes dessen Aufbau ablesen und die in der Zeichnung enthaltenen Informationen deuten und konstruktiv verwerten können. Er soll geometrische Formen an technischen Objekten erkennen und mit Hilfe einer Konstruktionszeichnung erfassen sowie eigenständiges technischkonstruktives Denken unter Anwendung geeigneter Abbildungsmethoden zeichnerisch umsetzen können. Er soll mit der Erzeugung und den Gesetzmäßigkeiten der für das Fachgebiet bedeutsamen Kurven, Flächen und Körper vertraut sein. Er soll räumliche Gegebenheiten in Handskizzen darstellen können.
+Lehrstoff:
+I. Jahrgang (3 Wochenstunden):
+Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle einfache Flächen:
+Räumliches kartesisches Rechtssystem, Parallelprojektion. Aufbauverfahren der Axonometrie, spezielle axonometrische Angaben gemäß ÖNORM A 6061. Anwendung auf prismatische und pyramidenförmige Werkstücke. Strecke und Gerade, ebene Figur und Ebene, Körper und Fläche. Aufriß, Grundriß und Kreuzriß (Normalrisse in den Koordinatenebenen, Anordnung in der Zeichenebene). Konstruktion axonometrischer Risse aus gegebenen Hauptrissen und umgekehrt. Prismenfläche, Zylinderfläche, Pyramidenfläche und Kegelfläche. Konturerzeugen von Zylinder- und Kegelflächen.
+Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektionen:
+Angittern in einer Ebene, Schnitte ebenflächig begrenzter Werkstückformen. Seitenrisse als Konstruktionshilfsmittel. Länge einer Strecke, Drehen einer Ebene in eine Hauptebene, orthogonale Lage einer Geraden und einer Ebene. Anwendung auf maschinenbauliche Objekte. Netzkonstruktionen.
+Normalriß eines Kreises:
+Festlegen des Normalrisses eines Kreises durch Hauptscheitel und
+einen Punkt. Normalriß von drehzylindrischen und drehkegelförmigen
+Objekten.
+Kugelflächen:
+Normalriß einer Kugelfläche und ihrer ebenen Schnitte. Konturkreise. Anwendung auf kugelförmige Werkstücke mit prismatischen oder drehzylindrischen bzw. drehkegelförmigen Ansätzen und Bohrungen, bei denen die Drehachse des Drehzylinders bzw. Drehkegels den Kugelmittelpunkt enthält.
+Normale Axonometrie:
+Verzerrungen einer normalaxonometrischen Angabe. Anwendung auf Flächen und Objekte in einfacher Lage zum Koordinatensystem.
+II. Jahrgang (2 Wochenstunden):
+Schnitte von Prismen- und Zylinderflächen:
+Ebene Schnitte von Prismen- und Zylinderflächen;
+Parallelperspektivität und perspektive Affinität. Parallelriß einer Ellipse, konjugierte Durchmesser. Kreiszylinderflächen und ihre ebenen Schnitte. Anwendung auf kreiszylindrische Werkstücke mit Anflachungen und Nuten. Punkt- und tangentenweise Konstruktion der Durchdringungen von Zylinderflächen. Anwendung auf zylindrische Zapfen und Bohrungen. Verebnungen kreiszylindrischer Flächenstücke.
+Drehflächen und Schraubflächen:
+Konstruktive Behandlung von Drehflächen in Grundstellung. Schnitte mit projizierenden Ebenen. Ebene Schnitte von Drehkegelflächen. Verebnungen drehflächenförmiger Flächenstücke. Torusflächen und ihre Anwendungen bei Kugellagern und Krümmern. Durchdringung von Drehflächen mit parallelen oder schneidenden Drehachsen. Anwendungen auf Rohrabzweigungen. Konstruktive Behandlung der Schraublinie. Regelschraubflächen und ihre Anwendung bei Gewinden.
+Kinematik:
+Ebene Zwangläufe mit Kreisen und Geraden als Polkurven.
+Koppelgetriebe (Kurbeltrieb, Geradführungen).
+Algorithmen zur Herstellung von Parallelrissen:
+Darstellung des Zusammenhangs zwischen Konstruktion und numerischer Wiedergabe der Konstruktion mittels moderner Hilfsmittel als Vorbereitung zur Verwendung praxisgerechter Konstruktionshilfen.
+Didaktische Grundsätze:
+Hauptkriterium für die Auswahl und Gewichtung des Lehrstoffes ist die Verwendbarkeit für den Konstruktionsunterricht der Fachrichtung. Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn die Lösungsstrategien anhand der räumlichen Gegebenheiten - nach Möglichkeit am Originalobjekt oder an einem Modell - entwickelt und in der Konstruktionszeichnung nachvollzogen werden; somit erübrigt sich die Verwendung von Spuren und Rißachsen. Die zunehmende Bedeutung des computerunterstützten Konstruierens legt die konsequente Verwendung eines Koordinatensystems nahe. Zur Stützung der Raumanschauung empfiehlt es sich, axonometrische Risse durchgehend zu verwenden.
+Das Stundenausmaß erzwingt den Verzicht auf die Begriffsbildung Fernpunkt, Perspektivität und perspektive Kollineation sowie auf Hilfsmittel der algebraischen Geometrie.
+Im Themenbereich „Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle Flächen'' ist das Erkennen der für eine Objektform erforderlichen Maße von Bedeutung. Im Sinne der Berufspraxis erscheint es zweckmäßig, auch mit Hauptrissen in getrennter Lage zu arbeiten. Ferner empfiehlt es sich, auf die geometrische Erzeugung auch der Prismen- und Pyramidenflächen als Bewegflächen hinzuweisen.
+Für den Themenbereich „Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektionen'' erweist sich das Zurückführen der Lageaufgaben über Ebenen auf das Angittern und der Maßaufgaben auf die Ermittlung der Länge einer Strecke und der Abmessungen einer ebenen Figur sowie die Bedingung für orthogonale Lage einer Geraden und einer Ebene als ökonomisch. Im Sinne der Berufspraxis erscheint es zweckmäßig, technische Objekte nicht in allgemeiner Lage darzustellen; für anschauliche Darstellungen bietet sich die Axonometrie an.
+Im Themenbereich „Normalriß eines Kreises'' empfiehlt es sich, im I. Jahrgang auf die Einführung konjugierter Durchmesser zu verzichten. Die Verwendung eines zu einer Ellipse perspektiv affinen Kreises erweist sich als vorteilhaft als Brennpunkt- und Gegenpunktkonstruktionen.
+Im Themenbereich „Kugelflächen'' ist es zweckmäßig, zwischen der auf der Fläche liegenden Kontur und dem in der Zeichenebene auftretenden Umriß zu unterscheiden.
+Im Themenbereich „Normale Axonometrie'' empfiehlt sich die Beschränkung auf solche Objekte, bei denen die Normalprojektion zu konstruktiven Vereinfachungen führt.
+Im Themenbereich „Schnitte von Prismen- und Zylinderflächen'' ermöglichen es die genannten Abbildungen, ebene Schnitte punkt- und tangentenweise zu übermitteln. Die Unterscheidung zwischen der im Raum auftretenden Parallelperspektivität und der perspektiven Affinität in der Zeichenebene ist für das Verständnis wichtig. Es empfiehlt sich, Durchdringungskurven stets auch tangentenweise zu konstruieren. Der Denkweise des Technikers entspricht der Verzicht auf komplexe Fortsetzungen, also parasitische Punkte und Ordnungsabzählungen.
+Im Themenbereich „Drehflächen und Schraubflächen'' ist es zweckmäßig, zwischen der auf der Fläche liegenden Kontur und dem in der Zeichenebene auftretenden Umriß zu unterscheiden. Gegebenenfalls genügt es, die ebenen Schnitte von Drehkegelflächen nur punkt- und tangentenweise zu behandeln. Bei Durchdringen von Drehflächen reicht die Behandlung unter Verwendung gepaarter Normalprojektionen bei einfachster Aufstellung aus; der Denkweise des Technikers entspricht der Verzicht auf komplexe Fortsetzungen, also parasitische Punkte und Ordnungsabzählungen. Es reicht aus, Schraubgebilde unter Verwendung gepaarter Normalprojektionen zu behandeln, wobei die Schraubachse bezüglich einer Normalprojektion projizierend ist, den Umriß von Regelschraubflächen als Hüllkurve festzulegen und auf die Verwendung von Drehfluchtelementen zu verzichten.
+Im Themenbereich „Algorithmen zur Herstellung von Parallelrissen'' ist es zweckmäßig, das einheitliche Prinzip, welches der Konstruktion von Hauptrissen und von axonometrischen Rissen zugrunde liegt, analytisch zu erfassen und Bedingungen für das Vorliegen eines Normalrisses herzuleiten. Dies wird umso besser gelingen, je konsequenter in den vorhergehenden Themenbereichen das Koordinatensystem benützt und das algorithmische Denken anhand geometrischer Konstruktionsbeschreibungen geschult wurde. Normalaxonometrische Risse der Eckpunkte ebenflächig begrenzter Objekte können rechnerisch ermittelt werden.
+In jedem Jahrgang zwei Schularbeiten.
+- 10. PHYSIK UND ANGEWANDTE PHYSIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll Vorgänge exakt beobachten und beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten erkennen und erklären können.
+Er soll in den für den Ausbildungszweig wichtigen Teilbereichen der Physik und in der naturwissenschaftlichen Weltsicht grundlegende Kenntnisse besitzen.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Allgemeine Physik:
+Aufgaben und Arbeitsweise der Physik. Gesetzliche Maßeinheiten.
+Internationales Einheitensystem (SI). Meßfehler.
+Mechanik des Massenpunktes:
+Kinematik (Geschwindigkeit, Beschleunigung und zusammengesetzte Bewegung bei der Translation). Dynamik (Trägheit, Masse und Kraft, die Newtonschen Axiome). Arbeit, Energie, Energiesatz, Leistung; Impuls, Impulssatz, Zentralkräfte. Gravitation.
+Elektrizität und Magnetismus:
+Elektrische Ladung. Elektrische Leitung in Festkörpern, Flüssigkeiten, Gasen und Vakuum. Magnetisches Feld, magnetischer Fluß, magnetische Induktion. Magnetische Felder von Strömen. Magnetische Eigenschaften der Stoffe. Elektromagnetische Induktion.
+II. Jahrgang (2 Wochenstunden):
+Strahlenoptik:
+Reflexion; Brechung; Lichtgeschwindigkeit.
+Schwingungen und Wellen:
+Schwingungen, Wellen, Interferenz, Beugung. Stehende Wellen.
+Modulation. Schallwellen.
+Wellenoptik:
+Interferenz, Beugung, Polarisation. Spannungsoptik. Absorption,
+Dispersion, Streuung. Dualismus des Lichtes.
+Strahlung:
+Photometrie (Strahlungsfeldgrößen, Einheiten der Lichttechnik, Farben. Lichterzeugung und -verteilung. Gesetze der Temperaturstrahlung. Spektren.
+III. Jahrgang (2 Wochenstunden):
+Temperatur und Wärme:
+Temperaturbegriff, Temperaturmessung. Wärmeenergie, Kalorimetrie.
+Kinetische Gastheorie:
+Gasdruck, Zustandsgleichung idealer Gase. Hauptsätze.
+Wärmeenergie:
+Chemische Energie, Verbrennung, Heizwert, Kernenergie und deren
+physikalische Grundlagen.
+Aggregatzustände:
+Koexistenz von Flüssigkeit und Dampf (Sieden, Hygrometrie, Verdampfungswärme); Koexistenz von Festkörpern und Flüssigkeiten; Reale Gase; Joule-Thomson-Effekt (Gasverflüssigung, Kältemaschine). Vakuum. Tieftemperaturphysik.
+Wärmetransport:
+Mechanismus; Wärmeströmung, Wärmeleitung, Wärmeübergang und
+-durchgang, Wärmestrahlung. Diffusion.
+Weltbild:
+Zusammenhänge der Teilgebiete der klassischen Physik. Auswirkungen der modernen Physik (Relativitätstheorie, Quantenphysik, Kernphysik, sozial- und wirtschaftspolitische Aspekte).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Ausbildungszweiges. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen vom experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von der Erläuterung der gewonnen Erkenntnisse aus dem Bereich des Maschinenbaues.
+Für die Erarbeitung von Kenntnissen ist im Themenbereich „Mechanik des Massenpunktes'' die Absprache mit dem Lehrer des Pflichtgegenstandes „Mechanik'' erforderlich.
+- 11. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
+Siehe Anlage 1.1.1.
+- 12. ELEKTRONISCHE DATENVERARBEITUNG UND
+ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+Siehe Anlage 1.3.1.
+13. MECHANIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die theoretischen Grundlagen für mechanischtechnische Berechnungen und grafische Lösungen von Problemen des Ausbildungszweiges sicher beherrschen. Er soll logische Zusammenhänge erkennen und auf Probleme des Ausbildungszweiges anwenden können.
+Lehrstoff:
+I. Jahrgang (3 Wochenstunden):
+Statik:
+Kraft, starrer Körper, statisches Gleichgewicht, Freimachen von Bauteilen. Ebenes zentrales Kräftesystem, ebenes allgemeines Kräftesystem, Schwerpunkt von Linien, Flächen und Körpern; Standsicherheit.
+Festigkeit:
+Mechanische Spannungsbegriffe (Normal- und Schubspannung). Beanspruchungsarten des geraden Stabes (Zug, Druck). Zulässige Spannung. Spannungs-Dehnungs-Diagramm, Hookesches Gesetz.
+Hydrostatik:
+Druck, Dichte, Kraftwirkungen.
+II. Jahrgang (2 Wochenstunden):
+Statik:
+Statisch bestimmte Systeme (Querkraft- und Momentenverlauf im Balken).
+Reibung:
+Haft- und Gleitreibung, Seilreibung, Lagerreibung, Rollwiderstand;
+technische Anwendungen.
+Festigkeit:
+Biegung, Schub und Torsion gerader Träger.
+III. Jahrgang (2 Wochenstunden):
+Festigkeit:
+Spannungszustände. Festigkeitshypothesen. Zusammengesetzte Beanspruchung, Dauerfestigkeit, Körper gleicher Spannung. Wärmespannungen. Knickung.
+Kinematik:
+Ebene Kinematik des starren Körpers. Relativbewegung.
+Dynamik:
+Punktmasse. Dynamisches Grundgesetz und Impulssatz. Dynamik des starren Körpers (Schwerpunktsatz, Drallsatz, Energiesatz). Dynamik der Relativbewegung. Stoß.
+IV. Jahrgang (2 Wochenstunden):
+Strömung inkompressibler Fluide:
+Kontinuitäts- und Bernoulligleichung. Stationäre reibungsfreie Rohrströmung. Flüssigkeitsreibung. Laminare und turbulente Strömung, Reynoldszahl. Stationäre Rohrströmung mit Reibung. Ausfluß. Kraftwirkung strömender Flüssigkeiten.
+Wärme:
+Thermodynamisches System, Zustandsgrößen, Arbeit und Wärme.
+- 1. Hauptsatz, Zustandsgleichungen idealer Gase, Zustandsänderung idealer Gase, irreversible Vorgänge.
+V. Jahrgang (2 Wochenstunden):
+Wärme:
+Reale Gase und Dämpfe, Mischung von Gasen und Dämpfen. Strömungsvorgänge kompressibler Fluide. Kreisprozesse.
+Festigkeit:
+Statisch unbestimmte Systeme. Biegelinie.
+Rechnergestützte Methoden der Mechanik:
+Finite Elemente. Differenzenmethoden.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis des Ausbildungszweiges.
+Die Praxisnähe wird durch Lösung spezifischer Beispiele sowie durch Einsatz moderner technischer Hilfsmittel einschließlich der elektronischen Datenverarbeitung erhöht.
+Im I., II, III. und IV. Jahrgang je drei Schularbeiten.
+14. FERTIGUNGSTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die in der Praxis des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren und Maschinen im Ausbildungszweig kennen. Er soll für eine gegebene Aufgabe zwischen technischen und wirtschaftlichen sowie ökologischen Kriterien der Einzel-, Reihen- und Massenfertigung entscheiden sowie zweckmäßige Werkstoffe auswählen können.
+Lehrstoff:
+I. Jahrgang (3 Wochenstunden):
+Begriffe:
+Bearbeitungsverfahren, Maschinen und Geräte.
+Werkstoff:
+Einteilung (Eisenwerkstoffe, Nichteisenmetalle und ihre Legierungen, nichtmetallische Werkstoffe, Pulvermetallurgie, Kunststoffe). Normgemäße Bezeichnung, Eigenschaften und Verwendung.
+II. Jahrgang (2 Wochenstunden):
+Werkstoffe:
+Legierungen; Zustandsdiagramme. Wärmebehandlung; Schmiermittel (Eigenschaften, Verwendung). Werkstoffprüfung und Prüfverfahren.
+Spanlose Fertigung:
+Gießen, Schmieden, Walzen, Pressen, Ziehen, Schweißen, Löten, Kleben.
+III. Jahrgang (2 Wochenstunden):
+Spanlose Fertigung:
+Stanztechnik, Stanzwerkzeuge, Schnittwerkzeuge, Ziehwerkzeuge,
+Pressen (Aufbau, Steuerung).
+Spanende Fertigung:
+Schleifen; CNC-Werkzeugmaschinen.
+IV. Jahrgang (2 Wochenstunden):
+Werkstoffe:
+Kunststoffe (Verarbeitungsmethoden, Verarbeitungsmaschinen).
+Spanende Fertigung:
+Drehen, Fräsen, Bohren, Hobeln, Schleifen; Elemente der CNC-Verfahren.
+V. Jahrgang (3 Wochenstunden):
+Spanende Fertigung:
+Feinstbearbeitung.
+Sonderverarbeitungsverfahren, Sondermaschinen:
+Laserstrahlen, Elektronenstrahlen, Flüssigkeitsstrahlen,
+Ultraschall, Erosion.
+Verkettung von Bearbeitungsmaschinen:
+Bearbeitungszentren, Fertigungsstraßen.
+Qualitätssicherung:
+Aufgaben, Maßnahmen; Qualitätsregelkarten, Stichproben- und Auswerteverfahren.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Ausbildungszweiges. Daher wird z. B. im Themenbereich „Werkstoffe'' die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten.
+Als besonders nützlich erweist sich im Zusammenwirken mit den Lehrern der Pflichtgegenstände „Manipulationstechnik'' und „Konstruktionsübungen'' die ausführliche Behandlung von Problematiken der flexiblen Automatisierung. Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik'' sowie „Chemie, angewandte Chemie und Umwelttechnik'' auf.
+15. MASCHINENELEMENTE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Ausbildungszweig gebräuchlichsten Maschinenteile kennen; er soll sie berechnen und normgerecht darstellen können.
+Lehrstoff:
+II. Jahrgang (2 Wochenstunden):
+Verbindungselemente:
+Formschlüssige, kraftschlüssige, stoffschlüssige.
+Elemente der drehenden Bewegung:
+Achsen, Wellen; Lager (Gleitlager, Wälzlager). Kupplungen.
+Ölhydraulik und Pneumatik:
+Drucköl und Druckluft (Erzeugung und Verteilung). Hydraulische und pneumatische Antriebe (Aufbau und Wirkungsweise). Bauelemente der Ölhydraulik. Bauelemente der Pneumatik.
+III. Jahrgang (2 Wochenstunden):
+Federelemente:
+Biegefeder, Torsionsfeder, Silentelemente.
+Zahnräder:
+Ebene Verzahnungen. Stirnräder, Kegelräder, Schraubräder, Schnecke
+und Schneckenräder.
+Zahnradgetriebe:
+Stirnradgetriebe, Kegelradgetriebe, Schraubradgetriebe,
+Schneckengetriebe.
+IV. Jahrgang (2 Wochenstunden):
+Zugmitteltriebe:
+Riementriebe. Kettentriebe.
+Elemente der Fördertechnik:
+Seile, Ketten. Lastaufnahmemittel.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Ausbildungszweig.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik'' und „Fertigungstechnik'' erforderlich.
+Anschauliche Beispiele fördern das Verständnis. Die Praxisnähe des Unterrichtes wird durch Verwendung von Modellen und Abbildungen und durch Aufgabenlösung unter Zuhilfenahme der elektronischen Datenverarbeitung erhöht.
+16. BETRIEBSTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Bedeutung der Organisation im Betrieb, insbesondere für Rationalisierungsmaßnahmen genau kennen. Er soll Zusammenhänge innerhalb eines Betriebes identifizieren und bewährte Methoden der Analyse, Planung und Kontrolle anwenden können.
+Lehrstoff:
+V. Jahrgang (3 Wochenstunden):
+Betriebsorganisation:
+Aufbau- und Ablaufstruktur.
+Fertigungsplanung:
+Forschung, Entwicklung; Arbeitsvorbereitung, Materialwirtschaft.
+Operations Research (Netzplantechnik, Optimierung); Planungs- und Entscheidungstechnik.
+Datenermittlung:
+Zeitarten, Technik der Zeitaufnahme, Systeme vorbestimmter Zeiten.
+Arbeitsgestaltung:
+Arbeitsplatzgestaltung, Arbeitsablaufgestaltung,
+Erzeugnisgestaltung.
+Arbeitsentgelt:
+Arbeitsbewertung, Lohnformen.
+Didaktische Grundsätze:
+Wichtigstes Kriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Ausbildungszweiges. Zweckmäßigerweise wird an Erfahrungen und Vorkenntnissen der Schüler aus den theoretisch-technischen Pflichtgegenständen angeknüpft. Besonders nützlich sind Fallbeispiele und Betriebsbesichtigungen zur Vertiefung der theoretischen Kenntnisse.
+Der Einsatz der elektronischen Datenverarbeitung erweist sich insbesondere in den Themenbereichen „Fertigungsplanung'' und „Datenermittlung'' als zweckmäßig.
+17. ELEKTROTECHNIK UND
+ELEKTRONIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für den Ausbildungszweig bedeutsamen Gesetze der Elektrotechnik und der industriellen Elektronik sowie die Bauarten, die Wirkungsweise und das Betriebsverhalten von elektrischen Maschinen kennen. Er soll die einschlägigen Vorschriften, Normen und Sicherheitsmaßnahmen kennen und beachten.
+Lehrstoff:
+II. Jahrgang (2 Wochenstunden):
+Begriffe:
+Größen und Einheiten. Feldbegriff. Stromarten.
+Gleichstromtechnik:
+Stromleitung in Metallen. Ohmsches Gesetz, Kirchhoffsche Gesetze,
+Schaltungen von Widerständen und Spannungsquellen. Arbeit, Leistung,
+Wirkungsgrad.
+Elektroinstallation:
+Isolierte Leitungen, Installationsmaterial, Schutzmaßnahmen.
+III. Jahrgang (3 Wochenstunden):
+Sinusförmige Größen:
+Darstellung, Phasenverschiebung, Kennwerte (Spitzenwert, Effektivwert, Mittelwert, Gleichrichtmittelwert).
+Wechselstromtechnik:
+Wechselstromwiderstände. Wirk-, Blind- und Scheinleistung. Dreiphasen-Wechselstrom (Drei- und Vierleitersysteme).
+Bauelemente der Elektronik:
+Passive und aktive Bauelemente (Aufbau, Wirkungsweise, Kennlinien, Anwendung). Stromrichterschaltungen.
+IV. Jahrgang (2 Wochenstunden):
+Elektromotorische Antriebe:
+Leistungsermittlung, Betriebsverhalten, Auswahlkriterien.
+Elektrische Maschinen:
+Transformator (Aufbau, Wirkungsweise, Betriebsverhalten). Asynchronmaschine (Aufbau, Wirkungsweise, Betriebsverhalten). Gleichstrommaschine (Aufbau, Wirkungsweise, Betriebsverhalten).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Ausbildungszweiges.
+Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
+18. MASCHINENKUNDE
+Bildungs- und Lehraufgabe:
+Der Schüler soll den Aufbau, die Arbeitsweise, das Betriebsverhalten und die Regelung von Kraft- und Arbeitsmaschinen sowie von Kraftwerksanlagen kennen.
+IV. Jahrgang (2 Wochenstunden):
+Fördermaschinen:
+Hebemaschinen (Winden, Krane, Aufzüge). Stetigförderer,
+Flurförderer.
+Pumpen:
+Verdrängungspumpen, Kreiselpumpen, Vakuumpumpen.
+Wasserkraftanlagen:
+Nieder-, Mittel- und Hochdruckanlagen. Wasserkraftmaschinen
+(Kaplan-, Francis- und Peltonturbinen).
+Verdichter:
+Verdichter mit Verdrängungswirkung, Turboverdichter.
+V. Jahrgang (2 Wochenstunden):
+Verbrennungskraftmaschinen:
+Zweitakt- und Viertaktprinzip; Otto- und Dieselmotoren.
+Wärmekraftanlagen:
+Dampferzeuger (Kessel, Reaktoren), Dampf- und Gasturbinen.
+Kraftwerksbauformen. Alternativenergie.
+Haustechnische Anlagen:
+Heizungsanlagen, Wärmepumpen.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf gängige Aufgaben des Ausbildungszweiges, deshalb kommt dem Betriebsverhalten und der Regelung der einzelnen Maschinen die größte Bedeutung zu. Zur Praxisnähe gehört auch die Behandlung der einschlägigen Vorschriften und Normen.
+Skizzenblätter, Abbildungen und Modelle erhöhen die Anschaulichkeit des Unterrichtes. Überschlägige Berechnungen fördern das konstruktive Denken.
+- 19. PROZESSRECHENTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll typische, logische und technische Strukturen der Hardware und Software von Prozeßrechenanlagen kennen.
+Er soll die Eignung eines Prozeßrechner-Betriebssystems für eine gegebene Anwendung beurteilen können.
+Lehrstoff:
+IV. Jahrgang (2 Wochenstunden):
+Hardware:
+Prozeßrechner und Mikrocomputer (Aufbau, Rechnerperipherie, Prozeßperipherie; Interfacetechnik, standardisierte Bussysteme).
+Software:
+Befehlssatz. Assemblersprachen. Betriebssysteme.
+Softwarearchitektur. Echtzeitsprachen.
+Anwendungen:
+Meßwerterfassung, Meßwertverarbeitung, Steuerung.
+V. Jahrgang (3 Wochenstunden):
+Hardware:
+Datenfernverarbeitung; Netzwerke.
+Anwendungen:
+Regeln mit dem Mikrocomputer. Datenverarbeitung mit Rechnern
+verschiedener Hierarchiestufen. Prozeßgesteuerte Meß- und Übertragungseinrichtungen.
+Kenngrößen von Prozeßrechnersystemen:
+Belastbarkeit, Zuverlässigkeit, Reaktionszeit; Wirtschaftlichkeit.
+Informationsverarbeitung:
+Kanalkapazität. Codierung von Nachrichten, Störsicherheit. Gebräuchliche Datenübertragungssysteme.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf gängige Aufgaben des Ausbildungszweiges. Als besonders nützlich erweist sich die Besprechung und Erstellung von Computerprogrammen im Rahmen des fachtheoretischen Unterrichtes zur Anwendung in den Pflichtgegenständen „Konstruktionsübungen'' und „Laboratorium''. Im Themenbereich „Prozeßrechner'' kommt dem Mikroprozessor besondere Bedeutung zu.
+Das durchschnittliche Ausmaß der das theoretische Wissen begleitenden Programmierübungen beträgt im IV. und V. Jahrgang eine Wochenstunde.
+- 20. AUTOMATISIERUNGSTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll geläufige Verfahren der Meß- und Automatisierungstechnik und ihre häufigsten Anwendungen sowie die einschlägigen Vorschriften und Normen kennen. Er soll einfache Aufgaben der Automatisierung selbständig lösen können.
+Lehrstoff:
+III. Jahrgang (3 Wochenstunden):
+Meßgeräte:
+Maßeinheiten, Meßfehler. Empfindlichkeit, Genauigkeit. Kenngrößen von Meßgeräten. Meßwertaufnehmer, Meßwertumformung und -übertragung. Meßwerke (Aufbau, Anwendung, Bereichserweiterung). Vielfachmeßgeräte. Meßzubehör. Oszilloskop. Schreiber.
+Analoge Meßverfahren:
+Verfahren für elektrische und nichtelektrische Größen.
+Digitaltechnik:
+Logische Verknüpfungen. Codierung. Digitale Meßverfahren (Meßverfahren für Zählgrößen, Analog-Digital-Wandler, Digital-Analog-Wandler).
+IV. Jahrgang (3 Wochenstunden):
+Automatisierung:
+Prozeß, Leiteinrichtung, Signale, Steuerung, Überwachung, Regelung. Eingangsglieder. Übertragungsglieder. Steuerungsglieder, Stellglieder, Blockschaltbild.
+Steuerungstechnik:
+Unterscheidungsmerkmale und Grundstrukturen von Steuerungen. Gesetzmäßiges Erfassen von Steuerungsaufgaben (Wirkungs-, Übersichts-, Blockschalt-, Zeitablauf-, Stromlauf-, Funktionsplan). Kombinatorische und sequentielle Steuerungen. Elektromechanische, elektronische, pneumatische und hydraulische Steuerungssysteme; Kombinationen. Programmierbare Steuerungen.
+Regelungstechnik:
+Regelgröße, Führungsgröße, Störgröße, Regelabweichung. Regelkreis, Regler, Regelstrecke. Regelkreisglieder (Arten. Zeitverhalten. Kennlinien).
+V. Jahrgang (3 Wochenstunden):
+Regelungstechnik:
+Elektrische, pneumatische und hydraulische Ausführung von Reglern und Stellgliedern. Stabilitätskriterien und Optimierung von Regelkreisen. Zweipunkt- und Dreipunktregler. Aufbau digitaler Regelungen. Mikroprozessor als Regler. Auswahlkriterien für Regelungen.
+Fertigungsautomatisierung:
+Manipulatoren, Industrieroboter; Fertigungszentren und Fertigungsstraßen. Anwendungen.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Ausbildungszweiges. Zweckmäßigerweise wird von den im Pflichtgegenstand „Elektrotechnik und Elektronik'' erworbenen Vorkenntnissen ausgegangen.
+- 21. MANIPULATIONSTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll den Aufbau, die Wirkungsweise, den Einsatz sowie die Steuerung moderner Manipulationseinrichtungen auf dem Gebiete der flexiblen Automation kennen. Er soll für eine gegebene Aufgabe das zweckmäßigste Manipulationssystem auswählen können.
+Lehrstoff:
+IV. Jahrgang (2 Wochenstunden):
+Vorrichtungsbau:
+Werkstück- und Werkzeugaufnahme (Bestimmen, Spannen, Stützen). Genormte Bauteile und Baugruppen. Spannmittel und Spanneinrichtungen.
+Werkstücktransport:
+Werkstückmagazine und Werkstückspeicher. Greifereinrichtung, Transporteinrichtung. Einrichtungen zum Werkstückordnen. Maschinenbeschickung.
+V. Jahrgang (3 Wochenstunden):
+Werkstückprüfung:
+Prüfmittel, Prüfgeräte, Prüfmethoden, Meßvorrichtungen.
+Werkzeugspeicherung:
+Werkzeugmagazine (Bauform, Anordnung), Einrichtungen zum Werkzeugwechsel, Werkzeugkennung.
+Industrielle Manipulation:
+Aufbau, Wirkungsweise und Anwendung. Konstruktive Behandlung von Baugruppen. Verkettung von Manipulatoren und Bearbeitungsmaschinen (Fertigungsstraße, Fertigungszentrum, Lagertechnik).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf dem Gebiet der Automatisierung maschinentechnischer Einrichtungen.
+Anschauliche Beispiele fördern das Verständnis. Die Praxisnähe des Unterrichts wird durch Verwendung von Modellen und Abbildungen und durch eine enge Zusammenarbeit mit den Gegenständen „Fertigungstechnik'', „Konstruktionsübungen'' und „Werkstättenlaboratorium'' gefördert.
+- 22. KONSTRUKTIONSÜBUNGEN
+Bildungs- und Lehraufgabe:
+Der Schüler soll selbständig sowie in Gruppenarbeit unter Einhaltung der gültigen Vorschriften und Normen unter Berücksichtigung der wirtschaftlichen und ökologischen Gegebenheiten sowie der Fertigung auf Grund praxisüblicher Konstruktionsunterlagen Entwurfsaufgaben des Ausbildungszweiges lösen und dokumentieren können.
+Lehrstoff:
+I. Jahrgang (3 Wochenstunden):
+Elemente:
+Zeichengeräte, Zeichentechniken, Ö-Normen, Planerstellung, Bemaßung
+und Beschriftung; Toleranzen und Passungen.
+Fertigkeiten:
+Skizzieren und Darstellen einfacher technischer Körper in den drei
+Hauptrissen und in genormter Axonometrie.
+Werkzeichnungen:
+Einfache Normteile und Bauteile nach Vorlage oder Modellaufnahme.
+Stücklisten.
+II. Jahrgang (2 Wochenstunden):
+Verbindungselemente:
+Formschlüssige, kraftschlüssige, stoffschlüssige.
+Elemente der drehenden Bewegung:
+Achsen, Wellen.
+III. Jahrgang (3 Wochenstunden):
+Elemente der drehenden Bewegung:
+Lager, Kupplungen.
+Fertigungstechnik:
+Teileentwicklung für Maschinen der spanabhebenden Fertigung.
+Ölhydraulik und Pneumatik:
+Bauteile, Installations-, Detail- und Verschaltungspläne. Drei komplexe Projekte.
+IV. Jahrgang (3 Wochenstunden):
+Fertigungstechnik:
+Stanzereitechnik.
+Manipulationstechnik:
+Automatische Spanneinrichtungen, Greifereinrichtungen.
+Zwei komplexe Projekte.
+V. Jahrgang (4 Wochenstunden):
+Fertigungstechnik, Elektrotechnik und Elektronik,
+Automatisierungstechnik, Manipulationstechnik:
+Drei komplexe, gegenstandsübergreifende Projekte.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in Entwurfsprobleme sowie die Schulung des konstruktiven Denkens in Bezug auf funktionstreues, wirtschaftliches, fertigungs-, norm- und designgerechtes Gestalten.
+Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Rechenhilfen und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
+23. LABORATORIUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll Planungs-, Meß- und Prüfaufgaben der betrieblichen Laboratoriumspraxis selbständig und sorgfältig ausführen sowie kritisch auswerten können. Er soll für die jeweilige Aufgabe geeigneten Methoden und Geräte unter Beachtung der Sicherheitserfordernisse auswählen können. Er soll Untersuchungsberichte zusammenstellen, auswerten und die Ergebnisse interpretieren können.
+Lehrstoff:
+IV. Jahrgang (3 Wochenstunden):
+V. Jahrgang (3 Wochenstunden):
+Übungen aus den Stoffgebieten „Fertigungstechnik'', „Betriebstechnik'', „Elektrotechnik und Elektronik'', „Maschinenkunde'', „Prozeßrechentechnik'', „Antomatisierungstechnik'' und „Manipulationstechnik'' betreffend den jeweiligen Lehrstoff dieser Pflichtgegenstände.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Vielseitigkeit. der Methoden, die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in die praktischen Probleme der flexiblen Automatisation sowie die vorhandene Laboratoriumsausstattung. Dem Stand der Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von größter Wichtigkeit.
+Manche Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretisch-technischen Pflichtgegenständen. Besonders wertvoll sind Übungen, die den Lehrstoff mehrerer Themenbereiche oder Unterrichtsgegenstände anwenden.
+Die effiziente Arbeit in der Gruppe, die sorgfältige Behandlung der Geräte und die Einhaltung der Sicherheitsvorschriften werden zweckmäßigerweise durch einführende Hinweise und durch lenkendes Eingreifen gewährleistet.
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+- 24. WERKSTÄTTENLABORATORIUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß- und Prüfaufgaben sowie Sonderprobleme der Fertigung, die über den Rahmen der Werkstättenausbildung hinausgehen, lösen und dokumentieren können.
+Lehrstoff:
+IV. Jahrgang (3 Wochenstunden):
+Stoffgebiet programmgesteuerte Werkzeugmaschinen:
+CNC-Programme mit steigendem Schwierigkeitsgrad.
+Stoffgebiet Elektrotechnik:
+Anschließen von elektrischen Maschinen. Inbetriebsetzen von Stromverbrauchern, Meß-, Schalt- und Steuergeräten. Fehlersuche, Aufbau, Prüfen und Reparatur elektronischer Geräte und Systeme.
+Stoffgebiet Steuerungstechnik:
+Elemente der Steuerungstechnik, Bausteine, logische Grundfunktionen, Schaltplanentwurf, Darstellung von Bewegungsabläufen, weg- und zeitabhängige Steuerungen.
+Stoffgebiet Arbeitsvorbereitung:
+Arbeitsplanung und Arbeitssteuerung. Arbeitsaufträge, Vor- und Nachkalkulation. Werkstattzeichnungen, Beschaffungswesen.
+V. Jahrgang (3 Wochenstunden):
+Stoffgebiet programmgesteuerte Werkzeugmaschinen:
+Manuelle und rechnerunterstützte Programmierung; Einsatz
+verschiedener Werkzeuge an der Maschine.
+Stoffgebiet Steuerungstechnik:
+Signalaufnahme und Signalverarbeitung, fest verdrahtete und freiprogrammierbare Steuerungen. Erarbeiten von Lösungsmöglichkeiten komplexer industrieller Steuerungsaufgaben.
+Stoffgebiet Fertigungsmeßtechnik und Qualitätssicherung:
+Messen mit mechanischen und elektrischen Längenmeßgeräten, Lehren, Meß- und Profilprojektoren, Oberflächenrauhigkeitsmessungen, Qualitätsdaten, Aufbereitung, Prüfungsablauf, Fehlerbeseitigung bzw. Verhütung, Qualitätsberichterstattung.
+Stoffgebiet Arbeitsvorbereitung:
+Rechnerunterstützte Arbeitsplanung, Arbeitssteuerung und Arbeitsauftragserstellung, statistische Auswertung. Führung von praxisüblichen Dateien; Lagerhaltung.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretischtechnischen Unterrichtsgegenständen und im Pflichtgegenstand „Werkstätte'' erworbenen Kenntnissen und Fertigkeiten auf. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+25. WERKSTÄTTE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der für den Ausbildungszweig bedeutsamen Werk- und Hilfsstoffe kennen.
+Der Schüler soll facheinschlägige Erzeugnisse nach normgerechten Zeichnungen und Schaltplänen herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
+Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Lehrstoff:
+I. Jahrgang (9 Wochenstunden):
+Grundausbildung:
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Fertigkeiten (Messen, Anreißen, Körnen, Feilen, Schleifen von Hand, Meißeln, Sägen, Bohren, Senken, Gewindeschneiden von Hand, Schaben, Stempeln, Scharfschleifen von Hand, Passen, Reiben von Hand).
+Blechbearbeitung:
+Richten, Biegen, Nieten, Abkanten, Bördeln, Treiben, Schneiden mit der Schere, Weichlöten, Oberflächenschutz durch Anstrich, Kleben, Grundkenntnisse der gebräuchlichen Beschläge.
+Mechanische Werkstätte:
+Fräsen und Hobeln verschiedener Werkstoffe nach Anriß und nach Maß unter Einhalten vorgegebener Toleranzen. Längs-, Plan- und Innendrehen, Einstechen, Abstechen, maschinelles Gewindeschneiden.
+Schmiede:
+Freiformschmieden, Strecken, Breiten, Spitzen, Stauchen, Lochen, Spalten, Absetzen, Richten, Biegen, Kröpfen, Rollen, Verdrehen, Schrotten, Gesenkschmieden. Einfache Glüh- und Härtearbeiten.
+II. Jahrgang (9 Wochenstunden):
+Mechanische Werkstätte:
+Arbeiten mit steigendem Schwierigkeitsgrad an Fräs- und Bohrmaschinen. Stirn- und Mantelfräsen. Einfache Teilkopfarbeiten. Einfache Arbeiten an programmgesteuerten Maschinen. Dreharbeiten mit der Zug- und Leitspindeldrehmaschine zwischen Spitzen, mit Setzstöcken (Lünetten), Planscheiben und Drehdomen. Herstellen von Innen- und Außengewinden, Kordeln, Rändeln, Federwickeln. Einfache Arbeiten an programmgesteuerten Maschinen.
+Schweißerei:
+Sicherheitsvorschriften für die Durchführung von Schweißarbeiten. Gasschmelz-, Elektro- und Schutzgasschweißen (Arbeitsweise und Bedienung von Schweißgeräten. Schweißen von Stumpf-, Kehl- und Ecknähten an verschiedenen Werkstücken und in verschiedenen Positionen, Blech- und Rohrschweißen); Hartlöten, Brennschneiden.
+Montage:
+Zerlegen und Zusammenbau von Maschinen, Baugruppen und Geräten. Justieren, Prüfen und Instandsetzen. Feststellen und Beheben von mechanischen Störungen. Zurichten, Verlegen und Prüfen von druckmittelführenden Leitungen bis 15 mm NW.
+III. Jahrgang (9 Wochenstunden):
+Mechanische Werkstätte:
+Fräs- und Bohrarbeiten mit steigendem Schwierigkeitsgrad. Verzahnungen mit Teilapparat. Fräsen und Bohren nach Koordinatensystem. Arbeiten an numerisch gesteuerten Werkzeugmaschinen (manuelle Programmierung). Dreharbeiten mit steigendem Schwierigkeitsgrad. Formdrehen, Außermittedrehen, Kegeldrehen, Gewindesonderformen, mehrgängige Innen- und Außengewinde, Arbeiten an numerisch gesteuerten Drehmaschinen (manuelle Programmierung).
+Werkzeug- und Vorrichtungsbau:
+Herstellen von Vorrichtungen, Schnitt-, Spritz- und Druckgußwerkzeugen. Wärmebehandlung des Stahles, Härteprüfung. Schleifen und Abziehen von Schneidewerkzeugen. Rund-, Form- und Flachschleifen.
+Werkstätte für Elektrotechnik:
+Niederspannungsinstallation, Zurichten und Verlegen von Leitungen, Herstellen von Verbindungen. Installationsschaltungen. Inbetriebnahme und Wartung von Verteil-, Sicherungs- und Schalteinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen.
+Werkstätte für Meß-, Steuerungs- und Regelungstechnik:
+Visuelles Erkennen verschiedener elektronischer Bauteile. Aufbauen, Inbetriebnahme, Reparatur und Prüfen elektronischer Geräte und Systeme, Anschluß und Verbindungstechnik.
+Didaktische Grundsätze:
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut gemacht werden. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern, ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretischtechnischen Unterrichtsgegenstände sowie des Werkstättenlaboratoriums von besonderer Wichtigkeit.
+Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
+Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten von Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug kann durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert gefördert werden.
+Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+26. PFLICHTPRAKTIKUM
+Siehe Anlage 1.
+B. FREIGEGENSTÄNDE
+STENOTYPIE
+Siehe Anlage 1.
+ZWEITE LEBENDE FREMDSPRACHE
+(Englisch, Französisch, Italienisch, Spanisch, Russisch,
+Serbokroatisch oder Ungarisch)
+Siehe Anlage 1.
+BETRIEBSWIRTSCHAFT
+Siehe Anlage 1.
+AKTUELLE FACHGEBIETE
+Siehe Anlage 1.
+C. UNVERBINDLICHE ÜBUNGEN
+LEIBESÜBUNGEN
+Siehe Anlage 1.
+D. FÖRDERUNTERRICHT
+Siehe Anlage 1.
+---------------------------------------------------------------------
+*1) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*2) In Zeugnissen und anderen Amtsschriften ist in Klammern die
+genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*3) Als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens acht Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*5) Nicht die im Pflichtgegenstand „Lebende Fremdsprache''
+unterrichtete Sprache.
+
+## Anl. 1/5
+<!-- {"label":"Anl. 1/5","id":"NOR12104309","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+
+Anlage 1.5.4
+------------
+LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR TEXTIL-DESIGN
+I. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände)
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Pflichtgegenstände Summe pflich-
+Jahrgang tungs-
+I. II. III. IV. V. gruppe
+---------------------------------------------------------------------
+1 Religion ............. 2 2 2 2 2 10 (III)
+2 Deutsch .............. 3 2 2 2 2 11 (I)
+3 Lebende
+Fremdsprache *1) ..... 2 2 2 2 2 10 (I)
+4 Geschichte und
+Sozialkunde........... - - 2 2 - 4 (III)
+5 Geographie und
+Wirtschaftskunde ..... 2 2 - - - 4 (III)
+6 Wirtschaftliche
+Bildung, Rechtskunde
+und Staatsbürgerkunde - - - 2 2 4 III
+7 Leibesübungen ........ 2 2 2 1 1 8 (IVa)
+8 Mathematik und
+angewandte Mathematik 4 3 3 2 - 12 (I)
+9 Elektronische
+Datenverarbeitung und
+angewandte
+elektronische
+Datenverarbeitung .... - 2 - - - 2 I
+10 Physik und angewandte
+Physik ............... 2 2 - - - 4 II
+11 Chemie, angewandte
+Chemie und
+Umwelttechnik ........ - 2 - - - 4 II
+12 Stilkunde............. - - 2 2 2 6 III
+13 Textilmanagement...... - - - - 2 2 II
+14 Textiltechnologie..... 2 2 2 2 2 10 I
+15 Gestalten *2) ........ 5 4 4 4 4 21 II
+16 Textildesign ......... 4 4 4 4 4 20 III
+17 Dessinatur für die
+Weberei *3) .......... 4 4 4 4 4 20 I
+18 Dessinatur für die
+Wirkerei und
+Strickerei *3) ....... 4 4 4 4 4 20 I
+19 Dessinatur für die
+Druckerei *3) ........ - - 2 2 3 7 I
+20 Modegestaltung und
+Schnittkonstruktion .. - - 2 2 2 6 IVb
+21 Atelier und Werkstätte 2 3 3 3 4 15 Va
+---------------------------------------------------------------------
+Gesamtwochenstundenzahl.. 40 40 40 40 40 200
+22 Pflichtpraktikum ..... mindestens je vier Wochen vor Eintritt in
+den III. bzw. in den V. Jahrgang.
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Freigegenstände pflich-
+Jahrgang Summe tungs-
+I. II. III. IV. V. gruppe
+---------------------------------------------------------------------
+Stenotypie ............... 2 2 - - - 4 (V)
+Zweite lebende
+Fremdsprache *1) *4) (...) - - 3 3 3 9 (I)
+Betriebswirtschaft ....... - - - - 2 2 II
+Aktuelle Fachgebiete
+*5) (.....) .............. - - 2 2 2 6 I-VI
+---------------------------------------------------------------------
+Unverbindliche Übungen
+---------------------------------------------------------------------
+Leibesübungen ... (bis zu) 2 2 2 3 3 12 (IVa)
+---------------------------------------------------------------------
+Förderunterricht
+---------------------------------------------------------------------
+Deutsch .................. *6) (I)
+Lebende
+Fremdsprache (......) .... *6) (I)
+Mathematik und angewandte
+Mathematik ............... *6) (I)
+II. ALLGEMEINES BILDUNGSZIEL
+Siehe Anlage 1.
+III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Siehe Anlage 1.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Siehe Anlage 1.
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE;
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+GRUNDSÄTZE
+A. PFLICHTGEGENSTÄNDE
+2. DEUTSCH
+Siehe Anlage 1.
+- 3. LEBENDE FREMDSPRACHE
+Siehe Anlage 1.
+- 4. GESCHICHTE UND SOZIALKUNDE
+III. Jahrgang (2 Wochenstunden):
+IV. Jahrgang (2 Wochenstunden):
+Im übrigen siehe Anlage 1.
+- 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+Siehe Anlage 1.
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTS- UND STAATSBÜRGERKUNDE
+Siehe Anlage 1.
+7. LEIBESÜBUNGEN
+Siehe Anlage 1.
+- 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+Siehe Anlage 1.2.1.
+- 9. ELEKTRONISCHE DATENVERARBEITUNG
+UND ANGEWANDTE ELEKTRONISCHE
+DATENVERARBEITUNG
+Siehe Anlage 1.2.1.
+- 10. PHYSIK UND ANGEWANDTE PHYSIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll Vorgänge exakt beobachten und beschreiben können. Er soll die kausalen Zusammenhänge physikalischer Vorgänge beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten ableiten und erklären können.
+Er soll in den für das Fachgebiet wichtigen Teilbereichen der Physik grundlegende Kenntnisse besitzen.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Allgemeine Physik:
+Aufgaben und Arbeitsweise der Physik. Gesetzliche Meßeinheiten.
+Internationales Einheitensystem (SI).
+Mechanik:
+Punktmechanik (Kraftbegriff, Translation, Rotation, Impulssatz, Energieerhaltungssatz, Arbeit, Leistung, Wirkungsgrad). Hydro- und Aeromechanik.
+Wärme:
+Temperaturbegriff (Ausdehnung von Festkörpern, Flüssigkeiten und Gasen, Zustandsgleichungen des idealen Gases, Wärme als Energieform, Hauptsätze der Wärmelehre, Wärmeübertragung, Aggregatzustände, Luftfeuchtigkeit).
+II. Jahrgang (2 Wochenstunden):
+Schwingungen und Wellen:
+Mechanische Wellen. (Wasserwellen, Schallwellen, physiologische Akustik). Elektromagnetische Wellen.
+Optik:
+Strahlenoptik. Wellenoptik. Farben. Fotometrie.
+Elektrizität:
+Ladung, elektrisches Feld. Spannung, Strom, Arbeit, Leistung. Elektrizitätsleitung in Festkörpern, Flüssigkeiten und Gasen.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf die Aufgaben der Fachrichtung.
+Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen von dem experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von Erläuterungen der gewonnenen Erkenntnisse anhand von Beispielen.
+- 11. CHEMIE, ANGEWANDTE CHEMIE
+UND UMWELTTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
+Der Schüler soll Strukturen im Aufbau der Materie erkennen und beschreiben können. Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe sowie deren Auswirkungen auf die Umwelt kennen.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Begriffe und Gesetze:
+Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl; Protolyse; Ph-Wert; Redoxreaktion, Elektrolyse, Energieverhältnisse chemischer Reaktionen. Stöchiometrische Gesetze und einfache Berechnungen.
+Anorganische Chemie:
+Metalle, Nichtmetalle (Silikate, Phosphate), textile Werk- und Hilfsstoffe, Wasser, Bleichmittel, Waschmittel; Luft.
+II. Jahrgang (2 Wochenstunden):
+Organische Chemie:
+Kohlenwasserstoffe (molekularer Aufbau, Nomenklatur; Rohstoffbasis); in organischen Werkstoffen des Fachgebietes enthaltene funktionelle Gruppen; Kunststoffe (molekularer Aufbau, Eigenschaften); Organische Werkstoffe (Fasern, Tenside, Avivagen) und Hilfsstoffe.
+Umwelttechnik:
+Luft-, Wasser-, Abwässer- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung). Sondermüll. Biologisch gefährliche Stoffe am Arbeitsplatz. Feuerlöschmittel. Abfallverwertung. Sozial- und wirtschaftspolitische Aspekte (Verursacherprinzip;
+Interessenkonflikte).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, die erforderlichen Versuche, vor allem im II. Jahrgang, durch audiovisuelle Hilfsmittel zu unterstützen.
+12. STILKUNDE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer und schöpferischer Situation im Verlauf der europäischen Geschichte definieren und interpretieren können. Er soll die Wesenszüge der Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst und dem Design, die Entstehung der Produkte und Techniken im Fachgebiet sowie das Kunstfachvokabular kennen und auf Aufgaben der Praxis anwenden können. Er soll typische Formelemente erfassen und zeichnerisch darstellen können.
+Der Schüler soll Produkte des Fachgebietes nach künstlerischen, kunsthandwerklichen und technischen Kriterien beurteilen können.
+Lehrstoff:
+III. Jahrgang (2 Wochenstunden):
+Theorie der Kunst:
+Einteilung, Begriffe. Sonderstellung des Kunstgewerbes.
+Gestaltungsprinzipien, Techniken und Produkte:
+Altertum (Anfänge; Orient, Ägypten, Kreta; Griechenland, Rom); Altchristliche Kultur, Byzanz, Kopten. Wechselbeziehungen zur bildenden Kunst, Architektur, Textilgeschichte, Mode und zur Sozialgeschichte.
+IV. Jahrgang (2 Wochenstunden):
+Theorie der Kunst:
+Gegensätze, Übergänge.
+Gestaltungsprinzipien, Techniken und Produkte:
+Mittelalter (Karolingische Kunst, Romanik. Gotik); 16. bis 18. Jahrhundert (Renaissance. Barock, Rokoko, Empire). Wechselbeziehungen zur bildenden Kunst, Architektur, Textilgeschichte, Mode und zur Sozialgeschichte.
+V. Jahrgang (2 Wochenstunden):
+Gestaltungsprinzipien. Techniken und Produkte:
+19./20. Jahrhundert (Strömungen des 19. Jahrhunderts. Klassizismus, Romantik, Realismus. Idealismus, Historismus, Impressionismus, Jugendstil, Wiener Werkstätte; Klassische Moderne; Gegenwart). Wechselbeziehungen zur bildenden Kunst, Architektur, Textilgeschichte, Mode und zur Sozialgeschichte.
+Geschmacksbildung:
+Künstlerische und kunsthandwerkliche Kriterien.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst, Design und Technik im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
+Der Komplexität der Geschichte der Orientteppicherzeugung entsprechend, empfiehlt sich die ausführliche Behandlung dieses Themas in Form von Längsschnitten.
+Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen, technischen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht.
+Das Verständnis für die selbständige Betrachtung und Interpretation eines Kunstwerkes soll geweckt und als Anregung für das moderne Kunstschaffen angewandt werden.
+Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern der Pflichtgegenstände „Geschichte und Sozialkunde'' sowie der technischen und angewandten künstlerischen Unterrichtsgegenstände.
+13. TEXTILMANAGEMENT
+Bildungs- und Lehraufgabe:
+Der Schüler soll an den für das Textildesign bedeutsamen unternehmerischen Entscheidungen unter Berücksichtigung der Gegebenheiten des Textilmarktes mitwirken können.
+Lehrstoff:
+V. Jahrgang (2 Wochenstunden):
+Marktforschung:
+Auswertung und Interpretation von Marktdaten. Werbepsychologie.
+Trend- und Prognosenerstellung.
+Unternehmensführung:
+Berücksichtigung gesamtwirtschaftlicher, sozialer und umwelttechnischer Aspekte sowie der aktuellen branchenspezifischen Geschmacks- und Marktlage. Managementmethoden. Modelle für die systematische marktgerechte Entwicklung textiler Produkte.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für verbraucher- und marktorientiertes Handeln. Hiefür ist die Verbindung zu den Pflichtgegenständen „Wirtschaftliche Bildung, Rechts- und Staatsbürgerkunde'' und „Textildesign'' besonders nützlich.
+14. TEXTILTECHNOLOGIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Anforderungen an textile Flächen kennen. Er soll die Verfahren zur Herstellung textiler Zwischen- und Endprodukte unter Berücksichtigung der Vorprodukte kennen. Er soll die Voraussetzungen zur Abstimmung von Designs auf das jeweilige Produktionsverfahren kennen.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Faserstoffe:
+Gewinnung, Eigenschaften, Einsatzkriterien.
+Weberei:
+Vorbereitungsarbeiten, Webverfahren, Funktionsgruppen der Webmaschine.
+Wirkerei und Strickerei:
+Maschenbildende Elemente, Maschenbildungsvorgänge, Aufbau und Funktion von Strick- und Wirkmaschinen.
+II. Jahrgang (2 Wochenstunden):
+Garne:
+Garnarten, Konstruktionsdaten, Einsatzbereiche.
+Spinnerei:
+Faseraufbereitung, Spinnverfahren (Verzugs-, Teilungs- und Open-End-Spinnerei). Zwirnen. Spulen.
+III. Jahrgang (2 Wochenstunden):
+Veredlung:
+Vorbehandlung, Bleichen, Färben, Appretur.
+Textildruck:
+Druckarten, Druckverfahren; Druckpastenherstellung;
+Drucknachbehandlung.
+Textilpflege:
+Maschinen und Einrichtungen. Pflegekennzeichenverordnung.
+IV. Jahrgang (2 Wochenstunden):
+Spezielle Textiltechniken:
+Vliestechnik, Tuftingtechnik, Nähwirktechnik, Stickerei,
+Flechttechnik, Bobinettechnik.
+Konfektionstechnik:
+Schnittplanung, Zuschneidetechnik, Nähtechnik, Ausfertigung.
+V. Jahrgang (2 Wochenstunden):
+Qualitätskontrolle:
+Erkennen von Fehlern und Fehlerursachen, Reklamationsbearbeitung; Qualitätsabstimmung zwischen Produktionsstufen. Methoden der statistischen Qualitätskontrolle.
+Produktionsverfahren:
+Wirtschaftliche Aspekte. Umsetzung von Mustertechniken. EDVgestützte Informationsverarbeitung (Maschinensteuerung, Prozeßdatenauswertung).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis der Musterumsetzung und der Produktgestaltung. Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit den Pflichtgegenständen „Dessinatur für die Weberei'', „Dessinatur für die Wirkerei und Strickerei'', Dessinatur für die Druckerei'', „Modegestaltung und Schnittkonstruktion'' sowie „Atelier und Werkstätte'' erforderlich.
+15. GESTALTEN
+Bildungs- und Lehraufgabe:
+Der Schüler soll individuell erarbeitete Farb- und Formgebung auf Textilien anwenden können. Er soll Gestaltungskonzepte analysieren und eigenständige Gestaltungskonzepte verwirklichen können. Er soll in künstlerischen Belangen sensibel, flexibel und kritisch reagieren.
+Der Schüler soll die elektronische Datenverarbeitung für kreative Zwecke nützen können.
+Lehrstoff:
+I. Jahrgang (5 Wochenstunden):
+Darstellungstechniken:
+Darstellungsmittel, -techniken.
+Formen:
+Linien, Flächen, Erfassen und Darstellen symmetrischer und freier
+Formen (Grundriß, Aufriß, Schrägriß). Detaildurchbildung von
+Naturstudien, Vereinfachung.
+Farben:
+Farbgebung, Ordnung der Farben.
+Komposition:
+Harmonische Gruppen.
+II. Jahrgang (4 Wochenstunden):
+Komposition:
+Rhythmische Wiederholung, Reihung. Aufbau dekorativer Formen- und Farbengruppen auf Grund von Naturstudien und eigenen Ideen. Einfühlen in textile Formelemente Raumlösungen. Perspektive (Fluchtpunktbegriff, Meßpunkte, Schatten).
+Farben:
+Spektrum, Doppelspektrum, Licht und Farbe. Additive und subtraktive
+Farbmischung.
+III. Jahrgang (4 Wochenstunden):
+Formen:
+Erfassen und Darstellen der Proportionen des menschlichen Körpers
+in einfacher Linienführung.
+Farben:
+Farbreize und Farbempfindungen.
+Komposition:
+Hell-Dunkel Studien. Farbkontraste.
+IV. Jahrgang (4 Wochenstunden):
+Darstellungstechniken:
+Aktzeichnen in verschiedenen Techniken.
+Formen:
+Erfassen und Darstellen von Verkürzungen Darstellen der Figur in Bewegung. Erfassen der typischen Linienführung und Anwendung im
+bildnerischen Ausdruck. Raumgestaltung.
+Komposition:
+Abstraktion von Naturstudien.
+V. Jahrgang (4 Wochenstunden)
+Darstellungstechniken:
+Moderne Hilfsmittel und Techniken.
+Komposition:
+Architektur im Zusammenhang mit Raumgestaltung. Komposition nach
+eigenen Entwürfen. Analyse von Kunstwerken. Geschmacksbildung.
+Farbe:
+Anwendungen.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der Praxis des Fachgebietes sowie die Förderung der individuellen Begabung und Auffassung der Schüler durch entsprechende Aufgabenstellung des Studiums in der Natur und am Aktmodell. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der Pflichtgegenstände „Stilgeschichte'' und „Textildesign'' wichtig.
+Bildmaterial sowie der Besuch von Ausstellungen und Vorführungen erhöhen die Anschaulichkeit des Unterrichtes.
+16. TEXTILDESIGN
+Bildungs- und Lehraufgabe:
+Der Schüler soll textile Entwürfe unter Berücksichtigung modischer und wirtschaftlicher Aspekte sowie der technischen Durchführbarkeit ausarbeiten und zu Kollektionen zusammenfassen können.
+Der Schüler soll bei der Entwicklung seiner Vorstellungen und bei der Rapportgestaltung die elektronische Datenverarbeitung anwenden können.
+Lehrstoff:
+I. Jahrgang (4 Wochenstunden):
+Komposition:
+Farb- und Formenkomposition. Reziproke Flächenteilungen.
+Rapportieren.
+Weberei:
+Einsystemige Schaft- und Jacquardmuster.
+Wirkerei und Strickerei:
+Ein- und mehrfärbige bindungstechnisch gemusterte Designs.
+Freizeitbekleidung.
+II. Jahrgang (4 Wochenstunden):
+Weberei:
+Einsystemige Schaft- und Jacquardmuster. Musterbildung gemäß den Materialeigenschaften, der Bindungstechnik und der Farbe.
+Strickerei:
+Rundstrickware. Oberbekleidung.
+Druckerei:
+Ein- und mehrfärbige Drucke. Kolorieren.
+III. Jahrgang (4 Wochenstunden):
+Weberei:
+Mehrsystemige Jacquardwaren (Damen- und Herrenoberbekleidung).
+Wirkerei:
+Bindungsgemusterte Kettenwirkware.
+Druckerei:
+Mehrfärbige Drucke in verschiedenen Techniken. Rapportgestaltung
+und Farbstellungen.
+IV. Jahrgang (4 Wochenstunden):
+Weberei:
+Mehrsystemige Jacquardwaren (Darstellung von Bindungsstrukturen).
+Heimtextilien. Raumgestaltung.
+Wirkerei und Strickerei:
+Maschenware in Jacquardtechnik. Heimtextilien.
+Druckerei:
+Effektmöglichkeiten der Drucktechnik.
+V. Jahrgang (4 Wochenstunden):
+Weberei:
+Mehrsystemige Spezialjacquardwaren (Dekor, Gobelin, Teppiche).
+Wirkerei:
+Kettenwirkware für Spitzen und Gardinen.
+Druckerei:
+Großrapportige Entwürfe mit komplexen Effekten.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der Praxis des Fachgebietes und der Beitrag zur Integration textilgeschichtlicher und aktueller Komponenten. Den Anforderungen der Praxis entsprechend, empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung.
+Zwecks rechtzeitiger Erarbeitung von Textildesigns für die Pflichtgegenstände der Dessinatur sowie für die Pflichtgegenstände „Angewandtes künstlerisches Gestalten'' und „Atelier und Werkstätte'' empfiehlt sich die Absprache mit den Lehrern dieser Pflichtgegenstände.
+- 17. DESSINATUR FÜR DIE WEBEREI
+Bildungs- und Lehraufgabe:
+Der Schüler soll aus Entwürfen selbständig unter Berücksichtigung modischer und wirtschaftlicher Aspekte fertigungsgerechte textiltechnische Zeichnungen für die Weberei anfertigen können.
+Der Schüler soll die elektronische Datenverarbeitung in der Musterumsetzung anwenden können.
+Lehrstoff:
+I. Jahrgang (4 Wochenstunden):
+Grundbindungen:
+Patronen; Schnitte. Webschema. Gewebedaten (Einstellung;
+Garnfeinheiten, Gewicht; Einsatzbereiche, Handelsbezeichnungen).
+Patronieren:
+Übertragen von Mustern auf verschiedene Linienpapiereinteilungen;
+Darstellungsmittel, Darstellungstechnik. Rapportanschlüsse.
+II. Jahrgang (4 Wochenstunden):
+Schafttechnik:
+Bindungsaufbau einsystemiger Gewebe. Einstellungs- und Verbrauchsberechnungen.
+Jacquardtechnik:
+Ausführung von Entwürfen in einsystemiger Musterungstechnik.
+Einstellungs- und Verbrauchsberechnungen.
+Analyse:
+Einsystemige Gewebe (Dekomposition; Einsatzbereiche,
+Handelsbezeichnungen).
+III. Jahrgang (4 Wochenstunden):
+Jacquardtechnik:
+Ausführung von Entwürfen in zweisystemiger Musterungstechnik. Bindungskombinationen mit der Schafttechnik. Darstellungsformen, Gewebeschnitte, Leseweisen.
+Analyse:
+Zweisystemige Gewebe (Dekomposition; Einsatzbereiche,
+Handelsbezeichnungen).
+IV. Jahrgang (4 Wochenstunden):
+Jacquardtechnik:
+Ausführung von Entwürfen in drei und mehrsystemiger Musterungstechnik (Schuß- und Kettdouble. Doppelgewebe, figurierte Hohlgewebe).
+Analyse:
+Drei- und mehrsystemige Gewebe (Dekomposition; Einsatzbereiche,
+Handelsbezeichnungen).
+V. Jahrgang (4 Wochenstunden):
+Jacquardtechnik:
+Ausführung von Entwürfen für mehrchorige Möbel- und Dekorstoffe,
+Gobelins. Samte und Teppiche.
+Jacquardkartenschlagen:
+EDV-gerechte Umsetzung von Entwürfen und Anfertigung von Patronen.
+Analyse:
+Mehrchorige Jacquardgewebe (Dekomposition; Einsatzbereiche, Handelsbezeichnungen).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Den Anforderungen der Praxis entsprechend empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung. Besonders nützlich ist die Verbindung zu den Pflichtgegenständen „Textiltechnologie'', „Textildesign'', „Modegestaltung und Schnittkonstruktion'' und „Atelier und Werkstätte''.
+Das durchschnittliche Ausmaß der Übungen beträgt in jedem Jahrgang 2 Wochenstunden.
+- 18. DESSINATUR FÜR DIE
+WIRKEREI UND STRICKEREI
+Bildungs- und Lehraufgabe:
+Der Schüler soll aus Entwürfen selbständig unter Berücksichtigung modischer und wirtschaftlicher Aspekte fertigungsgerechte textiltechnische Zeichnungen für die Wirkerei und Strickerei anfertigen und die Auswirkungen der Bindung auf die Eigenschaften der Ware kennen.
+Der Schüler soll die elektronische Datenverarbeitung in der Musterumsetzung anwenden können.
+Lehrstoff:
+I. Jahrgang (4 Wochenstunden):
+Grundbindungen der Wirk- und Stricktechnik:
+Fachtechnische Darstellung in Warenbild und Patrone; Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
+Patronieren:
+Ausarbeitung von Mustervorstellungen im Warenbild, Strich- und Kästchenpatrone; Teilreihenpatrone.
+II. Jahrgang (4 Wochenstunden):
+Bindungen für Rechts/Links-, Rechts/Rechts- und Links/Links-Gestricke:
+Fachtechnische Darstellung in Warenbild und Patrone. Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
+Patronieren:
+Ausführung von Entwürfen für Flach- und Rundstrickerei.
+III. Jahrgang (4 Wochenstunden):
+Bindungen für kleinrapportige Rechts/Links-Kettengewirke:
+Fachtechnische Darstellung in Warenbild und Patrone; Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
+Patronieren:
+Ausführung von Entwürfen für kleinrapportige Kettengewirke.
+IV. Jahrgang (4 Wochenstunden):
+Spezialtechniken:
+Versatzschematik; Umhängetechnik; Jacquardmustertechnik. Fachtechnische Darstellung in Warenbild und Patrone; Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche Handelsbezeichnungen).
+Patronieren:
+Ausführung von Entwürfen in den Spezialtechniken.
+V. Jahrgang (4 Wochenstunden):
+Bindungen für großrapportige Rechts/Links-Kettengewirke:
+Preß; Filet; Fallblech; Jacquardtechnik. Fachtechnische Darstellung in Warenbild und Patrone. Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
+Patronieren:
+Ausführung von Entwürfen für großrapportige Rechts/Links-Kettengewirke.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Den Anforderungen der Praxis entsprechend, empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung. Besonders nützlich ist die Verbindung zu den Pflichtgegenständen „Textiltechnologie'', „Textildesign''; „Modegestaltung und Schnittkonstruktion'' und „Atelier und Werkstätte''.
+Das durchschnittliche Ausmaß der Übungen beträgt in jedem Jahrgang 2 Wochenstunden.
+- 19. DESSINATUR FÜR DIE DRUCKEREI
+Bildungs- und Lehraufgabe:
+Der Schüler soll aus Entwürfen selbständig, unter Berücksichtigung modischer und wirtschaftlicher Aspekte, fertigungsreife und EDVgerechte textiltechnische Zeichnungen für die Druckerei anfertigen können.
+Lehrstoff:
+III. Jahrgang (2 Wochenstunden):
+Folien für einfärbige Drucke:
+Punkte, Linien, Flächen.
+Folien für mehrfärbige Drucke:
+Punkte, Linien, Flächen.
+IV. Jahrgang (2 Wochenstunden):
+Vervielfältigungen:
+Manuelle und fotografische Verfahren.
+Effekte:
+Rasterungen, Aquarellieren.
+V. Jahrgang (3 Wochenstunden):
+Vervielfältigungen:
+EDV-unterstützte Verfahren.
+Effekte:
+Kombination mit fotografischen Verfahren.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Den Anforderungen der Praxis entsprechend, empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung. Besonders nützlich ist die Verbindung zu den Pflichtgegenständen „Textiltechnologie'', „Textildesign'', „Modegestaltung und Schnittkonstruktion'' und „Atelier und Werkstätte''.
+Im V. Jahrgang beträgt das durchschnittliche Ausmaß der Übungen 2 Wochenstunden.
+20. MODEGESTALTUNG UND
+SCHNITTKONSTRUKTION
+Bildungs- und Lehraufgabe:
+Der Schüler soll die modischen Einsatzbereiche von Stoffen kennen. Er soll Modeentwürfe konzipieren und in verschiedenen Techniken ausführen können.
+Der Schüler soll Modell und Schnitt aufeinander abstimmen können.
+Lehrstoff:
+III. Jahrgang (2 Wochenstunden):
+Modegestaltung:
+Modische Darstellung von Halb- und Ganzfigurinen.
+Schnittkonstruktion:
+Grundschnittgestaltung.
+IV. Jahrgang (2 Wochenstunden):
+Modegestaltung:
+Modegrafische, figurale Darstellungen. Modeentwürfe für
+selbstentworfene Textildesigns.
+Schnittkonstruktion:
+Modische Abwandlungen von Grundschnitten.
+V. Jahrgang (2 Wochenstunden):
+Modegestaltung:
+Kollektionsaufbau.
+Schnittkonstruktion:
+Schnittentwicklungen für Eigenentwürfe.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für die schnittechnische Umsetzbarkeit von Modeentwürfen. Im Themenbereich „Figurale Darstellungen'' ist es nützlich, an Vorkenntnisse aus dem Pflichtgegenstand „Angewandtes künstlerisches Gestalten'' anzuknüpfen.
+- 21. ATELIER UND WERKSTÄTTE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Ausbildungszweig verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben können.
+Der Schüler soll facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
+Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Lehrstoff:
+I. Jahrgang (2 Wochenstunden):
+Grundausbildung:
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung.
+Weberei:
+Vorbereitungsarbeiten. Einziehen. Weben auf Handwebstühlen.
+Wirkerei und Strickerei:
+Stricken auf Handflachstrickmaschinen.
+II. Jahrgang (3 Wochenstunden):
+Weberei:
+Weben auf Schaft- und Jacquardwebstühlen. Mustervariationen. Spezialtechniken. Zusammenhänge zwischen Bindungen und Qualität. Herstellung von Mustern gemäß aktueller modischer Tendenzen.
+Wirkerei und Strickerei:
+Spezial- und Jacquardstrickmaschinen (Mustern, Herstellen einfacher Produkte). Kettenwirkerei.
+III. Jahrgang (3 Wochenstunden):
+Tapisserie:
+Grundtechniken. Gestalten vorgegebener Formen und Effekte.
+Druckerei:
+Grundtechniken. Filmdruckschablonenherstellung. Drucken einfärbiger Designs.
+IV. Jahrgang (3 Wochenstunden):
+Konfektion:
+Arbeiten auf Doppelsteppstich- und Spezialnähmaschinen. Arbeitsgänge rationeller Fertigungstechniken für Strick- und Webwaren (Ober- und Unterbekleidung).
+Druckerei:
+Filmdruckschablonenherstellung. Drucken mehrfärbiger Designs in
+verschiedenen Druckarten. Druckpastenherstellung.
+V. Jahrgang (4 Wochenstunden):
+Weberei:
+Umsetzen von Entwürfen mit und ohne EDV-Unterstützung. Dessinatur.
+Wirkerei und Strickerei:
+Aktuelle modische Muster mit und ohne EDV-Unterstützung.
+Tapisserie:
+Textile Reliefs und Plastiken. Teppichknüpfen.
+Druckerei:
+Spezielle Drucktechniken. Effektmöglichkeiten.
+Didaktische Grundsätze:
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut gemacht werden. Die in der Allgemeinen Arbeitnehmerschutzverordnung (BGBl. Nr. 218/1983 idF BGBl. Nr. 593/1987) und der Maschinen-Schutzvorrichtungsverordnung (BGBl. Nr. 43/1961 idF 592/1987) sowie die im Arbeitnehmerschutzgesetz (BGBl. Nr. 234/1972 idF BGBl. Nr. 393/1986) vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der fachtheoretischen Unterrichtsgegenstände von besonderer Wichtigkeit.
+Hauptkriterium für die Lehrstoffauswahl ist die praktische Anwendbarkeit für die Musterung und Herstellung von Textilien sowie aller einschlägigen Möglichkeiten. Zwecks rechtzeitiger Bereitstellung eigener Ideen empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Textildesign'', Modegestaltung und Schnittkonstruktion'' und „Dessinatur''.
+Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+22. PFLICHTPRAKTIKUM
+Siehe Anlage 1.
+B. FREIGEGENSTÄNDE
+STENOTYPIE
+Siehe Anlage 1.
+ZWEITE LEBENDE FREMDSPRACHE
+Siehe Anlage 1.
+BETRIEBSWIRTSCHAFT
+Siehe Anlage 1.
+AKTUELLE FACHGEBIETE
+Siehe Anlage 1.
+C. UNVERBINDLICHE ÜBUNGEN
+LEIBESÜBUNGEN
+Siehe Anlage 1.
+D. FÖRDERUNTERRICHT
+Siehe Anlage 1.
+---------------------------------------------------------------------
+*1) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*2) Einschließlich angewandter EDV.
+*3) Mit Übungen.
+*4) Nicht die im Pflichtgegenstand „Lebende Fremdsprache''
+unterrichtete Sprache.
+*5) In Zeugnissen und anderen Amtsschriften ist in Klammern die
+genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*6) Bei Bedarf im I. bis IV. Jahrgang je 1 oder 2 Kurse zu jeweils
+höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12103783","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
@@ -2341,6 +4044,482 @@ Wie im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschrä
 Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes ohne jede Ausweitung in der Breite oder Tiefe. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
+
+## Anl. 3/2
+<!-- {"label":"Anl. 3/2","id":"NOR12104310","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+
+Anlage 3.2.1
+------------
+LEHRPLAN DES KOLLEGS FÜR TECHNISCHE CHEMIE
+I. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
+Unterrichtsgegenstände)
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Pflichtgegenstände Summe pflich-
+Jahrgang tungs-
+1. 2. 3. 4. gruppe
+---------------------------------------------------------------------
+1 Religion ............... 1 1 1 1 4 (III)
+2 Wirtschaftliche Bildung,
+Rechts- und
+Staatsbürgerkunde ...... 2 2 - - 4 III
+3 Angewandte Mathematik .. 2 2 - - 4 I
+4 Elektronische
+Datenverarbeitung und
+angewandte elektronische
+Datenverarbeitung ...... - - 2 2 4 I
+5 Mikrobiologie .......... 2 - - - 2 (I)
+6 Stöchiometrie........... 2 2 - - 4 I
+7 Allgemeine und
+anorganische Chemie .... 4 4 2 2 12 I
+8 Analytische Chemie ..... 4 4 4 4 16 (I)
+9 Analytisches Laboratorium 14 16 - - 30 (I)
+10 Organische Chemie ...... 4 4 2 2 12 (I)
+11 Organisch-präparatives
+Laboratorium ........... - - 5 5 10 I
+12 Physikalische Chemie ... 2 2 2 2 8 (I)
+13 Anorganisch-chemische
+Technologie *1)......... - - 4 4 8 I
+14 Organisch-chemische
+Technologie *1) ........ - - 5 5 10 I
+15 Chemisch-technologisches
+Laboratorium ........... - - 10 10 20 I
+16 Chemische
+Verfahrenstechnik ...... 3 3 3 3 12 I
+---------------------------------------------------------------------
+Gesamtstundenzahl ... 40 40 40 40 160
+17 Pflichtpraktikum ....... acht Wochen in der unterrichtsfreien
+Zeit.
+---------------------------------------------------------------------
+Wochenstunden Lehrver-
+Freigegenstände pflich-
+Jahrgang tungs-
+1. 2. 3. 4. gruppe
+---------------------------------------------------------------------
+Aktuelle Fachgebiete
+*2) (.....) ............... 2 2 2 2 I bis VI
+---------------------------------------------------------------------
+Förderunterricht
+---------------------------------------------------------------------
+Angewandte Mathematik ..... *3) (I)
+Fachtheoretische
+Pflichtgegenstände ........ *3) (wie der jeweilige
+Pflichtgegenstand)
+II. ALLGEMEINES BILDUNGSZIEL
+Siehe Anlage 3.
+III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Siehe Anlage 3.
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT AN DEN HÖHEREN TECHNISCHEN
+UND GEWERBLICHEN LEHRANSTALTEN, KOLLEG
+Siehe Anlage 3.
+V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+GRUNDSÄTZE
+A. PFLICHTGEGENSTÄNDE
+- 2. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND
+STAATSBÜRGERKUNDE
+Siehe Anlage 3.
+- 3. ANGEWANDTE MATHEMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Variablen und Funktionen besitzen und mathematische Methoden auf Aufgaben anderer Unterrichtsgegenstände anwenden können.
+Lehrstoff:
+- 1. Semester (2 Wochenstunden):
+Analysis:
+Differential. Funktionsdiskussion.
+Statistik:
+Kenngrößen von Grundgesamtheiten und Stichproben. Fehlerrechnung,
+Regressionsrechnung, Korrelationsrechnung.
+- 2. Semester (2 Wochenstunden):
+Analysis:
+Integrationsmethoden.
+Statistik:
+Häufigkeitsverteilungen, Testverfahren, Varianzanalyse,
+Korrelationsrechnung und Regressionsrechnung.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
+In jedem Semester zwei einstündige Schularbeiten.
+- 4. ELEKTRONISCHE DATENVERARBEITUNG UND
+ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+Bildungs- und Lehraufgabe:
+Der Schüler soll zu einfachen Aufgaben des Fachgebietes Programme in einer mathematisch-technisch orientierten Programmiersprache erstellen, testen und verbessern können. Er soll Programme an einer digitalen Rechenanlage eingeben, ablaufen lassen, auflisten, redigieren, speichern und aufrufen können.
+Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der elektronischen Datenverarbeitung beurteilen können. Er soll die moderne Technik in unsere Kultur integrieren können.
+Lehrstoff:
+- 3. Semester (2 Wochenstunden):
+EDV-Anlagen:
+Aufbau, Funktion, Organisation.
+Algorithmik:
+Systematik der Problemlösung, Strukturelemente, Programmierhilfen.
+- 4. Semester (2 Wochenstunden):
+Rechnerbedienung:
+Programmeingabe, Programmlauf. Programmauflistung, -korrektur,
+-abspeicherung, -aufruf.
+Programmieren:
+Programme ohne Dateizugriff. Anwendungen (Aufgaben des Fachgebietes).
+Auswirkungen der elektronischen Datenverarbeitung:
+Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Volkswirtschaft (Strukturwandel in der Wirtschaft und auf dem Arbeitsmarkt), Sozialpolitik (Beschäftigungspolitik, Arbeitszeit; neue Arbeitsformen und -belastungen), Datenschutz (Persönlichkeitsschutz, Schutz geistigen Eigentums).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Programmieren'', bei den Beispielen auf Aufgaben aus den fachlich-theoretischen Unterrichtsgegenständen. Als Programmierhilfen bewähren sich insbesondere graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
+Für umfangreichere Programme bewährt sich Gruppenarbeit.
+5. MIKROBIOLOGIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die in der Praxis des Fachgebietes gebräuchlichsten Theorien und Methoden der Mikrobiologie kennen.
+Lehrstoff:
+- 1. Semester (2 Wochenstunden):
+Allgemeine und angewandte Mikrobiologie:
+Mikroorganismen, Morphologie, Vermehrung, Systematik, Pathogenese,
+Fermentation, Ökologie.
+Mikrobiologische Arbeitsmethoden:
+Präparationstechnik, Entkeimung, Keimzahlbestimmung, Anreicherungsverfahren. Färbemethoden, physiologische Unterscheidungskriterien; Wachstumskinetik.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis, weshalb besonders auf dem Stand der Naturwissenschaften angepaßte Lehrinhalte zu achten sein wird.
+Die Anschaulichkeit des Unterrichtes wird durch einfache Übungsbeispiele und durch den Einsatz audiovisueller Unterrichtsmittel erhöht.
+6. STÖCHIOMETRIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll Ergebnisse von quantitativen chemischen Analysen rechnerisch auswerten und stöchiometrische Berechnungen durchführen können.
+Lehrstoff:
+- 1. Semester (2 Wochenstunden):
+Chemische Reaktionen:
+Chemische Formeln. Chemische Reaktionsgleichungen. Stoffmenge.
+Umsatzberechnungen. Gravimetrie.
+Volumetrie:
+Bereitung von Maßlösungen. Berechnung von Titrationen (Säure/Base-, Redox-, Fällungs-, Komplexbildungstitrationen).
+- 2. Semester (2 Wochenstunden):
+Gehalt von Lösungen:
+Definition der Gehaltsgrößen. Umrechnung von Gehaltsgrößen.
+Mischungsrechnungen.
+Ionengleichgewichte:
+Säure-Basen-Gleichgewichte, pH-Berechnungen. Löslichkeitsprodukt.
+Komplexbildungsgleichgewichte.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind die Erfordernisse der Praxis in chemischen Laboratorien.
+Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und anorganische Chemie'', „Analytische Chemie'' und „Analytisches Laboratorium''.
+Um Fehler zu vermeiden, erweist es sich als zweckmäßig, Rechenergebnisse durch Schätzen auf ihre mögliche Richtigkeit zu überprüfen sowie die Rechengenauigkeit auf die verwendeten Analysenmethoden abzustimmen.
+Im ersten Semester eine, im zweiten Semester zwei einstündige Schularbeiten.
+- 7. ALLGEMEINE UND ANORGANISCHE CHEMIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe, Gesetze, Eigenschaften und Reaktionen anorganischer Stoffe kennen. Er soll Vorkommen, Herstellungsverfahren, Nutzung der Elemente und ihrer Verbindungen sowie ihre Auswirkungen auf die Umwelt kennen.
+Lehrstoff:
+- 1. Semester (4 Wochenstunden):
+Atombau:
+Kernreaktionen. Wellenmechanisches Atommodell.
+Periodensystem:
+Aufbau, Zusammenhang mit den Elementeigenschaften.
+Bindung:
+Atombindung (Valence-Bond-Theorie, Molekülorbitaltheorie). Ionenbindung. Metallbindung. Ligandenfeldtheorie.
+- 2. Semester (4 Wochenstunden):
+Chemische Reaktion:
+Gleichgewichte. Säure-Base-Theorien.
+Hauptgruppenelemente:
+Elemente der 1. bis 4. Hauptgruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+- 3. Semester (2 Wochenstunden):
+Hauptgruppenelemente:
+Elemente der 5. bis 8. Hauptgruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+Nebengruppenelemente:
+Elemente der 1. und 2. Nebengruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+- 4. Semester (2 Wochenstunden):
+Nebengruppenelemente:
+Elemente der 3. bis 8. Nebengruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis chemischer Gesetzmäßigkeiten und die Häufigkeit des Vorkommens in der Praxis der österreichischen Wirtschaft.
+Im Sinne der Bildungs- und Lehraufgabe kommt dem Umweltschutz und der Sicherheitstechnik im chemischen Laboratorium und Betrieb besondere Bedeutung zu.
+Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der übrigen fachlich-theoretischen Pflichtgegenstände wichtig.
+8. ANALYTISCHE CHEMIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Prinzipien und Methoden der analytischen Chemie im Fachgebiet kennen, über ihren sinnvollen Einsatz und ihre Grenzen zur Lösung praxisnaher Aufgaben Bescheid wissen sowie die Voraussetzungen zum Gelingen experimenteller Vorgänge beherrschen.
+Lehrstoff:
+- 1. Semester (4 Wochenstunden):
+Laboratoriumstechnik:
+Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten.
+Qualitative Analyse:
+Arbeitstechnik im Halbmikromaßstab. Gruppenreaktionen und Identifizierungsreaktionen von Kationen. Identifizierungsreaktionen von Anionen.
+Quantitative Analyse:
+Gravimetrische Analysenverfahren. Volumetrische Analysenverfahren (Säure/Base- und Fällungsreaktionen). Elektrogravimetrie. Potentiometrie.
+- 2. Semester (4 Wochenstunden):
+Qualitative Analyse:
+Systematische Trennungsgänge für Kationen und Anionen. Aufschlußmethoden. Dünnschichtchromatographie. Reinheitsprüfung technischer Stoffe.
+Quantitative Analyse:
+Redoxtitrationen. Komplexometrische Titrationen. Quantitative
+Trennung von Stoffgemischen.
+Instrumentelle Analyse:
+Konduktometrie. Photometrie. Flammenphotometrie.
+- 3. Semester (4 Wochenstunden):
+Analytischer Prozeß:
+Systematik, Teilschritte. Informationstheoretische Grundlagen.
+Elektrochemische Analyse:
+Direktpotentiometrie, Voltammetrie, Coulometrie.
+Optische Analyse:
+Refraktometrie. Polarimetrie. Molekülspektroskopie (UV/VIS-Spektralphotometrie, Fluorimetrie, Nephelometrie, Infrarot-Spektroskopie, RAMAN-Spektroskopie, Mikrowellenspektroskopie). Atomspektroskopie (optische Emissionsspektroskopie, Atomabsorptionsspektroskopie, Röntgenstrahlenemissions- und -fluoreszenzspektroskopie, Elektronenstrahlspektroskopie).
+- 4. Semester (4 Wochenstunden):
+Trennmethoden:
+Chromatographie (Flüssigchromatographie, Gaschromatographie).
+Elektrophorese.
+Molekülspektroskopie:
+Massenspektroskopie. Magnetische Resonanzspektroskopie (NMR, ESR).
+Kernspektroskopie:
+Aktivierungsanalyse. Radionuklide in der chemischen Analyse.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für die praktische Arbeit im Laboratorium sowie der Stand der instrumentellen Analytik. Besonders nützlich im Hinblick auf eine ökonomische Arbeitsweise ist die kritische Behandlung der einzelnen Analysenmethoden (Vor- und Nachteile, Grenzen).
+- 9. ANALYTISCHES LABORATORIUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die Praxis der Fachrichtung notwendigen analytischen Aufgaben lösen sowie die Ergebnisse protokollieren können.
+Der Schüler soll die im chemischen Laboratorium der Fachrichtung verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen handhaben können.
+Lehrstoff:
+- 1. Semester (14 Wochenstunden):
+Laboratoriumstechnik:
+Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten.
+Qualitative Analyse:
+Aufarbeitung einzelner Gruppen des Kationentrennungsganges. Identifizierung von Kationen und Anionen durch Einzelreaktionen.
+Quantitative Analyse:
+Gravimetrie (Fällungen mit verschiedener morphologischer Ausbildung, Verwendung organischer Fällungsreagentien). Volumetrie (Säure/Base- und Fällungsreaktionen).
+- 2. Semester (16 Wochenstunden):
+Qualitative Analyse:
+Vollständiger Trennungsgang für Kationen und Anionen. Identifizierung schwerlöslicher Stoffe. Abschätzen von Mengenverhältnissen in Stoffgemischen sowie des Reinheitsgrades einzelner Stoffe. Identifizierung eines technischen Produktes durch Methodenkombination.
+Quantitative Analyse:
+Redoxtitrationen. Komplexometrische Titrationen. Quantitative
+Trennung von Stoffgemischen.
+Instrumentelle Analyse:
+Elektrogravimetrie. Potentiometrie. Konduktometrie. Photometrie.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichen Analysenverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen.
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'' und „Stöchiometrie''.
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+10. ORGANISCHE CHEMIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die berufliche Praxis der Fachrichtung bedeutsamen Stoffklassen der organischen Chemie, ihre Nutzung und ihre Auswirkungen auf die Umwelt kennen. Er soll den Ablauf der häufigsten organisch-chemischen Reaktionen verstehen. Er soll die Nomenklatur, allgemeine physikalische, chemische sowie physiologische Eigenschaften, Synthesen, Isolierungsverfahren sowie charakteristische Umsetzungen der einzelnen Stoffklassen kennen und anwenden können.
+Lehrstoff:
+- 1. Semester (4 Wochenstunden):
+Reaktionstypen und Reaktionsmechanismen:
+Addition. Eliminierung. Substitution. Umlagerung. Radikalische und
+polare Mechanismen. Mehrzentrenmechanismen.
+Monofunktionelle Stoffklassen:
+Sauerstoffverbindungen. Stickstoffverbindungen.
+Schwefelverbindungen.
+- 2. Semester (4 Wochenstunden):
+Polyfunktionelle Stoffklassen:
+Substituierte Carbonsäuren (Halogen-, Hydroxy-, Oxo- und Aminocarbonsäuren) und Derivate. Monosaccharide.
+Aromatische Verbindungen:
+Benzol und Benzolderivate. Kondensierte Aromaten.
+- 3. Semester (2 Wochenstunden):
+Cyclische Verbindungen:
+Alicyclen. Heterocyclen. Kondensierte Heterocyclen.
+Spezielle Stoffklassen:
+Makromolekulare Stoffe. Farbstoffe und Pigmente.
+Naturstoffe:
+Lipoide. Terpene. Steroide.
+- 4. Semester (2 Wochenstunden):
+Bausteine der Biochemie:
+Proteine. Kohlenhydrate. Lipide. Nucleinsäuren.
+Stoffwechsel:
+Enzyme. Coenzyme. Katalyse. Abbau und Biosynthesen.
+Intermediärstoffwechsel.
+Energieumsatz und Energiespeicherung:
+Atmungslaette. Photosynthese. Oxidative Phosphorylierung.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für die Besonderheiten der Chemie des Kohlenstoffs und die Bedeutung der funktionellen Gruppen für die Eigenschaften und Synthese organischer Verbindungen sowie der Umwelt.
+Durch ständiges Erörtern der gesetzmäßigen Zusammenhänge wird das Verständnis für den Ablauf der organisch-chemischen Reaktionen geschult und erweitert. Zweckmäßigerweise werden auch Sicherheitsbelange besprochen.
+- 11. ORGANISCH-PRÄPARATIVES LABORATORIUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll organische Synthesen durchführen können und die Methoden zur Charakterisierung der Präparate kennen. Er soll die apparativen Hilfsmittel zweckmäßig einsetzen können und die Sicherheitsmaßnahmen zur Verhinderung von Laboratoriumsunfällen beherrschen.
+Der Schüler soll mit den Vorkehrungen zur Entsorgung und Aufarbeitung von Rückständen vertraut sein.
+Lehrstoff:
+- 3. Semester (5 Wochenstunden):
+Organische Laboratoriumstechnik:
+Kristallisieren, Destillieren, Extrahieren, Sublimieren.
+Herstellung organischer Präparate:
+Substitutionsreaktionen. Additionsreaktionen.
+Eliminierungsreaktionen. Redoxreaktionen.
+- 4. Semester (5 Wochenstunden):
+Herstellung organischer Präparate:
+Cyclisierungen. Umlagerungen. Isolierung von Naturstoffen.
+Reinheits- und Identitätsuntersuchungen:
+Spektroskopische Methoden.
+Organische Analyse:
+Substanzklassentrennung. Bestimmung funktioneller Gruppen.
+Derivatisierung.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Verwendbarkeit der experimentellen Methoden und Arbeitstechniken im organisch-chemischen Laboratorium. Zweckmäßigerweise werden daher Ausbeute, Reinheit der Präparate, sorgfältige Literaturarbeit, Arbeitsplanung und Protokollierung der Beobachtungen und Ergebnisse zu beachten sein.
+Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen.
+- 12. PHYSIKALISCHE CHEMIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Wechselwirkungen zwischen stofflichen und energetischen Veränderungen verstehen. Er soll stoffliche Eigenschaften und Vorgänge mit Hilfe mathematischer Formulierungen beschreiben und erklären können. Er soll der Entwicklung des Fachgebietes folgen können.
+Lehrstoff:
+- 1. Semester (2 Wochenstunden):
+Zustandsformen der Materie:
+Zustandsgleichungen der idealen und realen Gase. Kinetische Theorie des idealen Gases. Zustandsgrößen flüssiger und fester Stoffe.
+- 2. Semester (2 Wochenstunden):
+Phasengleichgewichte:
+Phasenumwandlungen von Reinstoffen. Phasengleichgewichte homogener
+und heterogener Mehrstoffsysteme.
+Elektrochemie:
+Polarisationserscheinungen an Grenzflächen. Leitfähigkeit (Temperatur- und Konzentrationsabhängigkeit). Elektrodentypen.
+- 3. Semester (2 Wochenstunden):
+Chemische Thermodynamik:
+Molwärme, innere Energie und Enthalpie. Kalorimetrie und Thermoanalyse. Entropie, freie Energie und Enthalpie. Anwendung thermodynamischer Gesetze zur Berechnung chemischer Gleichgewichte.
+- 4. Semester (2 Wochenstunden):
+Reaktionskinetik:
+Geschwindigkeit, Ordnung und Mechanismus chemischer Reaktionen. Kinetische Meßmethoden. Folge- und Simultanreaktion. Temperaturabhängigkeit der Reaktionsgeschwindigkeit. Homogene und heterogene Katalyse.
+Strukturaufklärung:
+Wechselwirkung von Materie und elektromagnetischer Strahlung.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind zunächst die Anschaulichkeit sowie in zunehmendem Maße der Beitrag zur Schulung des analytischen und kreativen Denkens, wobei zwecks Anwendbarkeit in der Laboratoriumspraxis der Begründungszusammenhang zwischen der chemischen Problemstellung und der physikalischen Lösung im Vordergrund steht.
+Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
+- 13. ANORGANISCH-CHEMISCHE TECHNOLOGIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Gewinnung, die Herstellung, die Eigenschaften und die Verarbeitung anorganischer Rohstoffe, Zwischen- und Endprodukte sowie deren Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Fachgebietes bedeutsam sind.
+Lehrstoff:
+- 3. Semester (4 Wochenstunden):
+Wasser:
+Trink-, Nutz- und Abwasser; Beurteilungskriterien, Anforderungen,
+Aufbereitung. Umwelttechnische Maßnahmen.
+Natriumchlorid:
+Gewinnung, Verwendung, Bedeutung des Salzmonopoles.
+Natriumcarbonat:
+Herstellung (Solvay-Verfahren), Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+Chlor und seine Verbindungen:
+Herstellung, Eigenschaften und Verwendung von Chlor, Chloralkalielektrolyse, Chlorwasserstoff, Salzsäure und technisch eingesetzte Chlorsauerstoffverbindungen. Umwelttechnische Maßnahmen.
+Stickstoff und seine Verbindungen:
+Herstellung, Eigenschaften und Verwendung von Ammoniak (Haber-Bosch-Verfahren), Salpetersäure (Ostwald-Verfahren) und Stickstoffdüngemitteln. Umwelttechnische Maßnahmen.
+Phosphor und seine Verbindungen:
+Rohstoffe, Verarbeitung, Herstellung von Phosphor, Phosphorsäure und ihrer technisch bedeutenden Salze, Herstellung und Bedeutung von Düngemittelphosphaten. Umwelttechnische Maßnahmen.
+Schwefel und seine Verbindungen:
+Rohstoffe, Verarbeitung, Gewinnung und Herstellung von Schwefel,
+Schwefeloxiden; Schwefelsäure (Kontaktverfahren), Eigenschaften,
+Verwendung. Umwelttechnische Maßnahmen.
+Mörtelbindestoffe:
+Rohstoffe, Herstellung von Gips, Magnesiabinder; Baukalke und Zemente (Eigenschaften und Verwendung). Umwelttechnische Maßnahmen.
+- 4. Semester (4 Wochenstunden):
+Keramik:
+Rohstoffe, Verarbeitung, fein- und grobkeramische Erzeugnisse, feuerfeste Materialien. Umwelttechnische Maßnahmen.
+Glas:
+Rohstoffe, Herstellungsverfahren, Glasarten.
+Metalle:
+Definition, Eigenschaften, technische Gewinnungsverfahren.
+Eisen und Stahl:
+Rohstoffe, Herstellung, Verarbeitung, Eigenschaften und Verwendung. Eisenlegierungen (Ferrolegierungen und Edelstähle). Umwelttechnische Maßnahmen.
+Refraktäre Metalle:
+Rohstoffe, Herstellung, Eigenschaften, Verwendung. Umwelttechnische
+Maßnahmen.
+Kupfer und seine Legierungen:
+Rohstoffe, Flotation, Herstellung, Eigenschaften,
+Verwendung. Umwelttechnische Maßnahmen.
+Aluminium und seine Legierungen:
+Rohstoffe, Herstellung, Eigenschaften, Verwendung. Umwelttechnische
+Maßnahmen.
+Energiegewinnung auf Fusions- und Fissionsbasis:
+Kernbrennstofftechnologie, Einsatz im Reaktor. Sicherheits- und Umwelttechnik.
+Korrosion und Korrosionsschutz:
+Definition, Korrosionsarten und -mechanismen, wirtschaftliche
+Bedeutung, Korrosionsschutzmaßnahmen.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind die österreichischen Rohstoffvorkommen und die Verarbeitung in der anorganisch-chemischen Industrie Österreichs.
+- 14. ORGANISCH-CHEMISCHE TECHNOLOGIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Gewinnung, die Eigenschaften und die Verarbeitung organischer Rohstoffe sowie die Eigenschaften und die Verwendung von Verarbeitungsprodukten und ihre Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Fachgebietes bedeutsam sind.
+Lehrstoff:
+- 3. Semester (5 Wochenstunden):
+Rübenzucker und Stärken:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+Erdöl und Erdgas:
+Vorkommen, Exploration, Förderung, Aufbereitung, Transport,
+Eigenschaften. Umwelttechnische Maßnahmen.
+Holz- und Zellstoffverarbeitungsprodukte:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+Braun- und Steinkohle:
+Vorkommen, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+- 4. Semester (5 Wochenstunden):
+Pflanzliche und tierische Öle, Fette und Wachse:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+Erdöl-Verarbeitungsprodukte:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+Kunststoffe:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+Wasch- und Reinigungsmittel:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+Umwelttechnische Maßnahmen.
+Didaktische Grundsätze:
+Hauptkriterien für die Lehrstoffauswahl sind die österreichischen Rohstoffvorkommen und die Möglichkeiten der Verarbeitung von Rohstoffen in der organisch-chemischen Industrie Österreichs.
+- 15. CHEMISCH-TECHNOLOGISCHES LABORATORIUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll einfache technisch-analytische und chemischtechnologische Aufgaben aus der Praxis des Fachgebietes lösen und über die Arbeiten und deren Ergebnisse Bericht erstatten können.
+Lehrstoff:
+- 3. Semester (10 Wochenstunden):
+Anorganisch-technisch-analytische Aufgaben:
+Prüfung (Richtigkeit, Reproduzierbarkeit). Modifizierung und Entwicklung von Analysenmethoden anorganischer Stoffe.
+Organisch-technisch-analytische Aufgaben:
+Prüfung (Richtigkeit, Reproduzierbarkeit). Modifizierung und Entwicklung von Analysenmethoden organischer Stoffe.
+- 4. Semester (10 Wochenstunden):
+Anorganisch-technologische Aufgaben:
+Identifizierung und Charakterisierung anorganischer Rohstoffe, Zwischen- und Fertigprodukte. Anwendungstechnologie.
+Organisch-technologische Aufgaben:
+Identifizierung und Charakterisierung organischer Rohstoffe, Zwischen- und Fertigprodukte. Anwendungstechnologie.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Daher kommt der Arbeits- und Versuchsplanung besondere Bedeutung zu.
+Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Anorganischchemische Technologie'', „Organisch-chemische Technologie'' und „Analytische Chemie'' erforderlich.
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
+- 16. CHEMISCHE VERFAHRENSTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll den Aufbau und die Wirkungsweise der in der Praxis des Fachgebietes verwendeten Maschinen, Apparate und verfahrenstechnischen Operationen einschließlich der Sicherheitsmaßnahmen und des Umweltschutzes kennen. Er soll Materialdurchsatz und Energiebedarf berechnen können.
+Lehrstoff:
+- 1. Semester (3 Wochenstunden):
+Maschinentechnik:
+Technisches Zeichnen. Werkstoffe, Festigkeitslehre.
+Maschinenelemente.
+Mechanische Verfahrenstechnik:
+Trennverfahren (Abscheidung von Partikeln aus Gasen, Abscheidung von Feststoffen aus Flüssigkeiten, Klassieren in Gasen).
+- 2. Semester (3 Wochenstunden):
+Mechanische Verfahrenstechnik:
+Zerkleinerung (Stoffeigenschaften und Maschinen). Agglomeration (Agglomerate und Verfahren). Mischen von Flüssigkeiten und Feststoffen. Lagern von Schüttgütern (Fließverhalten, Bunkern). Hydraulischer und pneumatischer Transport.
+- 3. Semester (3 Wochenstunden):
+Energietechnik:
+Technischer Wärmetransport, Heizen und Kühlen, Wärmeaustauscher.
+Thermische Trennverfahren für fluide Phasen:
+Destillieren, Thermo- und Kryokonzentrieren, Absorption,
+Flüssigkeitsextraktion.
+Thermische Trennverfahren mit festen Phasen:
+Kristallisation, Trocknung, Feststoffextraktion.
+Thermische Trennverfahren an Grenzflächen:
+Sorption, Ionenaustausch, Membranverfahren.
+- 4. Semester (3 Wochenstunden):
+Reaktortechnik:
+Reaktorgrundformen, Reaktormodelle, Verweilzeitverhalten, Reaktoren
+für disperse Systeme, Betriebsbedingungen.
+Meß- und Regelungstechnik:
+Meßtechnik (Aufnehmer, Meßumformer und -umsetzer, Ausgeber). Regelungstechnik (Regeleinrichtungen, Regelkreise, Regler).
+Planung von Anlagen:
+Vorstudien, Projektorganisation, Vorplanung, Detailplanung und Abwicklung, Bauausführung, Montage, Inbetriebnahme.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der chemisch-technischen Praxis, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
+Dem Umweltschutz und den Sicherheitsmaßnahmen im chemischen Betrieb kommen besondere Bedeutung zu.
+Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
+- 17. PFLICHTPRAKTIKUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Unterricht der fachtheoretischen und praktischen Unterrichtsgegenstände erworbenen Kenntnisse, Fertigkeiten und Einstellungen auf die Berufspraxis seines Fachgebietes anwenden können.
+Organisationsform und Inhalt:
+Das Gesamtausmaß der Dauer des Pflichtpraktikums hat mindestens acht Wochen zu betragen. Das Pflichtpraktikum ist in zwei Abschnitte von je vier Wochen Dauer zu teilen.
+Der erste Abschnitt soll vorwiegend handwerklichen Verrichtungen gewidmet sein, während der zweite Abschnitt vorwiegend technische oder betriebsorganisatorische Tätigkeiten umfassen soll, wobei eine nicht facheinschlägige Tätigkeit auf das Pflichtpraktikum nicht anrechenbar ist.
+Nach jedem Praktikum ist von jedem Schüler ein selbstverfaßter Pflichtpraktikumsbericht mit Angaben über die ausgeübten Tätigkeiten und die gemachten Erfahrungen der Schule vorzulegen.
+Didaktische Grundsätze:
+Der erste enge Kontakt mit dem Berufsleben bedarf sorgfältiger Vor- und Nachbereitung durch die Schule. Besonders wichtig ist die Auswertung des zu verfassenden Pflichtpraktikumsberichtes in den fachtheoretischen und praktischen Unterrichtsgegenständen.
+B. FREIGEGENSTÄNDE
+AKTUELLE FACHGEBIETE
+Siehe Anlage 3.
+C. FÖRDERUNTERRICHT
+Siehe Anlage 3.
+---------------------------------------------------------------------
+*1) Einschließlich „Umwelttechnik''.
+*2) In Zeugnissen und anderen Amtsschriften ist in Klammern die
+genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*3) Bei Bedarf in jedem Semester 1 Kurs zu jeweils höchstens
+8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
 
 ## Anl. 3/3
 <!-- {"label":"Anl. 3/3","id":"NOR12103788","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
@@ -4389,7 +6568,7 @@ Siehe Anlage 7.
 *4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
 
 ## Anl. 7/7
-<!-- {"label":"Anl. 7/7","id":"NOR12102666","since":"1987-10-10","amended_by":"BGBl. Nr. 487/1987"} -->
+<!-- {"label":"Anl. 7/7","id":"NOR12104299","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
 
 Anlage 7.7
 --------------
@@ -4997,8 +7176,7 @@ Stetige Unterweisung, besonders vor Beginn, aber auch während des Praxisunterri
 In Verbindung damit sind die Möglichkeiten der Unfallverhütung und Unfallversorgung ebenso zu behandeln wie die Maßnahmen zur Humanisierung der Arbeit und des Arbeitsplatzes.
 Das Betriebspraktikum ist als Blockunterricht zu führen, wobei die Auflösung des Klassenverbandes notwendig sein wird.
 24. LEIBESÜBUNGEN
-Bildungs- und Lehraufgabe, Lehrstoff, didaktische Grundsätze wie im Pflichtgegenstand „Leibesübungen'' der Höheren Lehranstalt für Fremdenverkehrsberufe, IV. und V. Jahrgang.
-I. - III. Jahrgang (je 2 Wochenstunden)
+Siehe Anlage 1.
 PFLICHTPRAKTIKUM
 Das Pflichtpraktikum dient der Ergänzung und Vervollkommnung der in den praktischen Unterrichtsgegenständen erworbenen Kenntnisse und Fertigkeiten sowie der Formung der Persönlichkeit, vor allem der Berufshaltung, durch die Auseinandersetzung mit der Berufswirklichkeit.
 Es ist im Ausmaß von jeweils 8 Wochen in der schulfreien Zeit zwischen den einzelnen Jahrgängen entsprechend dem hiefür abzuschließenden Praktikantenvertrag abzuleisten. Österreicher haben es im Inland zu absolvieren. Im Sinne der Bildungs- und Lehraufgabe sowie der didaktischen Grundsätze des Pflichtgegenstandes „Betriebspraktikum'' ist ein enger Kontakt zwischen Schule und Praxisbetrieb zu halten.
@@ -5156,7 +7334,7 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 *3) Als Kurs für einen oder mehrere Jahrgänge - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang insgesamt zweimal für eine Kursdauer von jeweils höchstens acht Wochen eingerichtet werden.
 
 ## Anl. 7/8
-<!-- {"label":"Anl. 7/8","id":"NOR12102667","since":"1987-10-10","amended_by":"BGBl. Nr. 487/1987"} -->
+<!-- {"label":"Anl. 7/8","id":"NOR12104300","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
 
 Anlage 7.8
 --------------
@@ -5600,119 +7778,7 @@ Fachliteratur, Fachzeitschriften, Gesetzestexte, aktuelle Zeitungsmeldungen sind
 Schularbeiten:
 I. und II. Jahrgang: je vier einstündige Schularbeiten (ab dem II. Jahrgang bei Bedarf zweistündig).
 12. LEIBESÜBUNGEN
-Bildungs- und Lehraufgabe:
-Die Leibesübungen sollen orientiert an der individuellen Entwicklung, der motorischen Lernfähigkeit und dem motorischen Leistungsniveau der Schüler und unter Berücksichtigung der jeweiligen pädagogischen Situation zur personalen und sozialen Entfaltung der Schüler beitragen.
-Durch die Leibesübungen soll ein entwicklungsgemäßes modernes Leistungsniveau erreicht und die Bewegungsfreude, das Spielverlangen, das Leistungsstreben, das Formempfinden und der Gestaltungswille des einzelnen gefördert sowie die Fähigkeit und Bereitschaft zu sinnvoller Zusammenarbeit in der Gruppe angeregt werden.
-Die Leibesübungen sollen durch Gewöhnung und durch Vermitteln von Einsichten in den Wert einer gesunden Lebensführung einen Beitrag zur Gesundheitserziehung und zu sinnvoller Freizeitgestaltung leisten.
-Im besonderen sollen folgende Lehr- und Lernziele angestrebt und möglichst erreicht werden:
-- 1. Entfalten der motorischen Eigenschaften und motorischen Fertigkeiten zur Erlangung der persönlichen Höchstleistung und individuellen Ausdrucksfähigkeit in der Bewegung. Vermitteln von Einsichten in die Zusammenhänge von Form und Leistung, Wecken des Willens zu richtiger Bewegung und Haltung durch
-  - - Schaffen der notwendigen motorischen Voraussetzungen (Ausgleich, Kondition)
-  - - Verbessern der Bewegungseigenschaften (zB Formung des Bewegungsablaufes im Hinblick auf Ökonomie, Harmonie)
-  - - Steigern der individuellen sportmotorischen Leistungen als Anlaß für die Entwicklung der Leistungsbereitschaft und als Grundlage für die Lebenstüchtigkeit
-  - - Gestalten der Bewegung in der Zeit und im Raum nach eigenen und gegebenen Rhythmen als Anregung zu musisch-künstlerischem Bewegungsspiel.
-- 2. Anregen zu partnerschaftlichem Verhalten und Handeln durch aufgabengerechte und von ethischer Verantwortlichkeit getragene Kooperation in
-  - - Spielen
-  - - Gruppenbewerben
-  - - Gruppen-Tänzen und Bewegungsgestaltungen
-  - - Schulveranstaltungen wie Schikursen, Wandertagen, Schullandwochen
-  - - und in allen anderen sich bietenden unterrichtlichen Situationen wie Gruppenarbeit, Sichern und Helfen, Mitarbeit bei der Durchführung von Wettspielen und Wettkämpfen.
-- 3. Vermittlung von Kenntnissen über Leibesübungen und Sport im Hinblick
-  - - auf das Lernen von Bewegungen und die Auswirkungen des Trainings
-  - - auf das allgemeine und spezielle Handlungsgeschehen
-  - - auf die Rolle des Sports in Gesellschaft und Wirtschaft.
-- 4. Hinführen zu freiwilliger auf Einsicht und Verstehen des Wertes begründeter sportlicher Betätigung außerhalb der Schule und über die Schulzeit hinaus durch
-- Pflege von Formen des Freizeitsports.
-- 5. Wecken des Verständnisses und Willens zu gesunder Lebensführung durch Gewöhnung und Unterweisung
-  - - in Belangen der persönlichen Gesundheit
-  - - in Belangen des öffentlichen Gesundheitswesens und des Umweltschutzes.
-Lehrstoff:
-Für das richtige Verständnis des Lehrstoffes ist es wichtig, ihn von den Bildungs- und Lehraufgaben her zu betrachten. Es kommt mithin der Schulung der motorischen Eigenschaften und Fertigkeiten eine grundlegende Bedeutung zu. Dabei ist in den einzelnen Übungsbereichen ihr individual- und/oder sozialbildender Charakter zu berücksichtigen.
-Bezüglich des Zusammenhanges Lernziele - Rahmenlehrplan wird auf den entsprechenden Absatz in den didaktischen Grundsätzen verwiesen. Da im Unterrichtsgegenstand Leibesübungen kein Lehrbuch verwendet wird, stellen die Lernziele exemplarische Konkretisierungen des Rahmenlehrplanes dar.
-I. und II. Jahrgang (je 2 Wochenstunden):
-Ausgleichsübungen und konditionsfördernde Übungen:
-Fortführen der in der Fachschule gepflegten Kräftigungs-, Schmeidigungs- und Lösungsübungen in Spielformen, Zweckformen, Schul- und Sportformen zur Verbesserung der motorischen Eigenschaften Kraft, Schnelligkeit, Ausdauer, Gelenkigkeit und Gleichgewicht; Geschicklichkeit und Gewandtheit auch in Abstimmung auf die jeweilige Leistungsarbeit in den verschiedenen Übungsbereichen. Übungsgruppen zur individuellen täglichen Durcharbeitung.
-Lernziele:
-Gelegentliche Durchführung von Aufgaben, mit denen der Stand bzw. die Verbesserung des motorischen Eigenschaftsniveaus überprüft werden. zB: ABC-Zirkel nach G. Schmidt oder Innsbrucker 10er-Test und Teilaufgaben aus beiden.
-Formende Übungen:
-Gezielte Übungen zur Verbesserung des Bewegungsablaufes bei motorischen Fertigkeiten, wie räumlich-zeitlicher, dynamischer Bewegungsablauf und andere Bewegungseigenschaften (-qualitäten); auch Übungen zur bewußten Erfassung des Bewegungsablaufes durch die Schüler in entwicklungsadäquater Form.
-Gezielte Übungen zur Verbesserung der Atmungs- und Haltungsgewohnheiten bei den Leibesübungen und im Alltag.
-Lernziele:
-Gelegentliche Durchführung von Aufgaben, an denen die einwandfreie Ausführung einer neu erlernten Bewegung (ohne besonderen Leistungsanspruch) überprüft werden kann. zB: Lauf-, Sprung- und Wurftechniken in der Leichtathletik, die Technik der Ballbehandlung bei den einzelnen Spielen uä.
-Grundübungen:
-Aufbauend auf dem im Lehrplan der Fachschule angeführten Übungsgut ist für die Pflege der jeweils entsprechenden Übungen in den einzelnen Übungszweigen zu sorgen.
-Boden- und Geräteturnen:
-Schwierigere Formen bzw. Übungsverbindungen, auch an höhergestellten Geräten, der im Lehrstoff der Fachschule angeführten Übungen.
-Lernziele:
-Boden:
-Schülerinnen:
-Aufschwingen in den flüchtigen Handstand - Abrollen, Strecksprung -
-Radwende - Rolle vorwärts über den flüchtigen Handstand - einige
-Anlaufschritte - Flugrolle.
-Schüler:
-Handstandüberschlag - Flugrolle aus dem Anlauf.
-Sprung:
-Schülerinnen:
-Aus dem Anlauf Nackenkippe auf dem breitgestellten Kasten (100 bis 110 cm hoch).
-Schüler:
-Grätsche über das langgestellte Pferd (120 cm hoch).
-Barren:
-Schüler:
-Einspringen in den Oberarmhang - Schwungstemme vorwärts in den Grätschsitz - Heben in den Oberarmstand - Abrollen in den Grätschsitz - Einschwingen - Kehre oder Wende.
-Schwebebalken (80 cm Höhe):
-Schülerinnen:
-Schräger Anlauf - Sprung zum Außenquersitz - Standwaage -
-Wechselschritt - Radwende.
-Leichtathletik:
-Fortführen der im Lehrplan für die Fachschule angeführten Übungen im Laufen, Springen, Werfen und Stoßen mit erhöhten Anforderungen hinsichtlich Form und Leistung.
-Lernziele Schülerinnen:
-60 m 10,5- 9,5 sec
-100 m 17 -16 sec
-800 m 4:30-4:00 min
-Weitsprung 3,30-3,50 m
-Hochsprung 1,00-1,10 m
-Kugel 4 kg 5,50-6,50 m
-Lernziele Schüler:
-100 m 14,3-13,3 sec
-2000 m 8:15-7:45 min
-Weitsprung 4,30-4,70 m
-Hochsprung 1,20-1,35 m
-Kugel 5 kg 8,00-9,00 m
-Kugel 6 kg 7,00-8,00 m
-Schwimmen:
-Fortsetzung der für die Fachschule angeführten Übungsformen. Verbesserung der individuell günstigsten Schwimmart hinsichtlich Form und Leistung. Dauerschwimmen bis 30 min.
-Lernziele:
-Die für den Helferschein geforderten Leistungen.
-Schilaufen:
-Wiederholung der Grundschule des alpinen Schilaufs, allenfalls Fortgeschrittenenschule, Torlauf, Riesentorlauf, Wertungsfahrten, Geländefahrten; Schiwanderungen und Schitouren; Grundschule des Langlaufes.
-Geländesprünge und Sprünge von kleinen Schneehügeln; Verhalten im winterlichen Gelände.
-Schibobfahren:
-Beherrschung des Gerätes; leichte Abfahrten mit Richtungsänderungen.
-Eislaufen:
-Laufen über längere Strecken ohne Schnelligkeitsanforderungen;
-Schnelläufe bis 100 m; Grundformen des Eiskunstlaufens wie Bogen, Achter, Dreier; einfache Sprünge, einfache Tanzschritte;
-vorbereitende Übungen für Eishockey.
-Spiele:
-Weiterführung der technischen und taktischen Schulung in den
-gewählten großen Kampfspielen.
-Schiedsrichtertätigkeit.
-Gymnastik und Tänze:
-(vorwiegend für Schülerinnen)
-Feinere Bewegungsführung im Raum und in der Zeit, allein und in der Gruppe bei dem für die Fachschule angeführten Übungsgut.
-Selbständiges Gestalten von Bewegungsspielen mit und ohne Handgerät.
-Gesundheitslehre und fachspezifische Information:
-Die im Lehrplan für die Fachschule angeführten Sachbereiche sind nach Aktualität und Interessenlage der Schule eingehender zu behandeln.
-Didaktische Grundsätze:
-Bei der Wahl des Lehrweges sowie bei der Festlegung der Anforderungen sind besonders das motorische Entwicklungs- bzw. Leistungsniveau zu berücksichtigen (Einholen von Informationen, Erhebung des Leistungsstandes). Die Lernbereitschaft soll durch anregende Motivationen geweckt bzw. gesteigert werden.
-Die Lehrstoffhinweise stellen ein entwicklungsgemäßes Übungsangebot dar, das wegen der sehr unterschiedlichen örtlichen Verhältnisse wie Übungsstätten, klimatische Bedingungen und Landschaft weit und offen gehalten ist (Rahmenlehrplan). Es ist die Aufgabe der Leibeserzieher, den Unterricht an die jeweilige pädagogische Situation anzupassen; eine vielseitige Ausbildung soll aber immer gesichert sein.
-Für eine langfristig-aufbauende Unterrichtsplanung sind „Schulpläne'' (Mehrjahreszyklen) bzw. klassenbezogene „Jahrespläne'' (Jahres- und Halbjahreszyklen) auszuarbeiten.
-Sachgerechte methodische Reihen, Riegenarbeit, Gerätebahnen ua. arbeitsintensive Betriebsformen sind für die Steigerung und Sicherung des Unterrichtsertrages wertvolle Hilfen. Dazu gehört auch die Abwicklung des Unterrichts in Kursform, Blockform und in Neigungsgruppen.
-Das Erlernen des Schwimmens soll, wenn nötig, durch Einrichtung eigener Lehrgänge ermöglicht werden (Kurse innerhalb der Pflichtstunden aus Leibesübungen bzw. innerhalb des Freigegenstandes bzw. als Schulschwimmwochen).
-Als Anreiz zur Pflege der Leibesübungen sind jugendgemäße Wettkämpfe (auch Vergleichskämpfe zwischen Schulen) sowie das Erwerben von Leistungsabzeichen (ÖJSTA, ÖSTA, ÖSA und Helferschein) zu fördern.
-Die im Lehrplan angeführten Lernziele sind für Lehrer und Schüler als Orientierungshilfe für den Lernfortschritt gedacht und entsprechen dem durchschnittlichen Leistungsniveau der einzelnen Jahrgänge. Da die Leistungsfähigkeit der Schüler in den Leibesübungen sehr vom Gesundheitszustand, von der psychomotorischen Veranlagung, vom jeweiligen Leistungsstand sowie von den Wohn- und Lebensverhältnissen in den Familien abhängt, wird es immer Schüler geben, deren Leistungen entweder über oder unter den angegebenen Lernzielen liegen.
-Dem individuellen Zuwachs in den wertbaren und meßbaren Leistungen sowie der Mitarbeit ist mehr Bedeutung zuzumessen als den von der psychomotorischen Veranlagung gegebenen Komponenten.
-Als Übungsanreiz bzw. als Leistungskontrolle eignen sich sachgerechte und jugendadäquate, einfache und kombinierte sportmotorische Tests, die auch als ergänzende Beurteilungshilfen herangezogen werden können.
-Tragender Leitgedanke für die praktische Unterrichtsgestaltung sollten bewegungsreiche und freuderfüllte Leibesübungen sein.
-Von der Möglichkeit der Unverbindlichen Übung Leibesübungen ist im Hinblick auf das geringe Stundenausmaß im Pflichtgegenstand und auf das erhöhte Bewegungsbedürfnis der Schüler dieser Schultype weitestgehend Gebrauch zu machen. Dabei ist den freizeitwertigen Übungsbereichen besonderes Augenmerk zu schenken.
+Siehe Anlage 1.
 - 13. FERTIGUNGSPLANUNG UND
 ARBEITSORGANISATION
 Bildungs- und Lehraufgabe:
@@ -6038,8 +8104,7 @@ Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff
 Gelegentliche Zusammenarbeit mit dem Schulchor.
 Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf die allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 LEIBESÜBUNGEN
-Bildungs- und Lehraufgabe, Lehrstoff, didaktische Grundsätze: wie beim gleichnamigen Pflichtgegenstand.
-I. und II. Jahrgang (je 2 Wochenstunden)
+Siehe Anlage 1.
 AKTUELLE FACHGEBIETE
 I. und II. Jahrgang (bis zu je 2 Wochenstunden):
 Bildungs- und Lehraufgabe:
