@@ -25,11 +25,11 @@ language_status: "official"
 § 2. Zur Leitung und Durchführung der Wahl des Bundespräsidenten sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, (NRWO) jeweils im Amt sind. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12014527","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 3","id":"NOR12017058","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 3. (1) Das Bundesgebiet wird für die Wahl des Bundespräsidenten in neun Wahlkreise eingeteilt. Hiebei bildet jedes Bundesland einen Wahlkreis. Der Wahlkreis führt die Bezeichnung des Bundeslandes und erhält eine Nummer, die sich nach der alphabetischen Reihenfolge der Bundesländer richtet.
+§ 3. (1) Das Bundesgebiet wird für die Wahl des Bundespräsidenten in neun Landeswahlkreise eingeteilt. Hiebei bildet jedes Bundesland einen Landeswahlkreis. Der Landeswahlkreis führt die Bezeichnung des Bundeslandes und erhält eine Nummer, die sich nach der alphabetischen Reihenfolge der Bundesländer richtet.
 (2) Die Stimmenabgabe erfolgt unbeschadet der Bestimmungen über die Stimmenabgabe im Ausland vor der örtlichen Wahlbehörde. Örtliche Wahlbehörden sind die Gemeindewahlbehörden und Sprengelwahlbehörden.
-(3) Jeder politische Bezirk, in den Bundesländern Niederösterreich und Vorarlberg jeder Verwaltungsbezirk, und jede Stadt mit eigenem Statut bildet einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk. Im Stimmbezirk werden die Wahlergebnisse der örtlichen Wahlen zusammengefaßt. Die Stimmbezirke der Wahlkreise werden in einem oder mehreren der gemäß § 3 NRWO eingerichteten Regionalwahlkreise entsprechend der Anlage 1 (Anm.: Anlage nicht darstellbar) der NRWO zusammengefaßt.
+(3) Jeder politische Bezirk, in den Bundesländern Niederösterreich und Vorarlberg jeder Verwaltungsbezirk, und jede Stadt mit eigenem Statut bildet einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk. Im Stimmbezirk werden die Wahlergebnisse der örtlichen Wahlen zusammengefaßt. Die Stimmbezirke der Landeswahlkreise werden in einem oder mehreren der gemäß § 3 NRWO eingerichteten Regionalwahlkreise entsprechend der Anlage 1 (Anm.: Anlage nicht darstellbar) der NRWO zusammengefaßt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12007270","since":"1971-02-25"} -->
@@ -37,11 +37,25 @@ language_status: "official"
 § 4. Wahlberechtigt sind alle Männer und Frauen, die am Stichtage (§ 1 Abs. 1) das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12014528","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12017059","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
 § 5. (1) Die Wahlberechtigten sind in Wählerverzeichnisse einzutragen, die vor jeder Wahl des Bundespräsidenten neu anzulegen sind.
-(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Einspruchs- und Berufungsverfahren, die Teilnahme an der Wahl, den Ort der Ausübung des Wahlrechtes und die Ausübung der Wahl mittels Wahlkarten gelten im übrigen sinngemäß die Bestimmungen der §§ 23 bis 40 NRWO mit der Maßgabe, daß Abschriften des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigen (§ 7).
+(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Einspruchs- und Berufungsverfahren, die Teilnahme an der Wahl und den Ort der Ausübung des Wahlrechts gelten im übrigen die §§ 23 bis 37 NRWO mit der Maßgabe, daß Abschriften des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigten (§ 7).
 (3) (Anm.: Aufgehoben durch BG BGBl. Nr. 355/1982)
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12017060","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+
+§ 5a. (1) Wähler, die sich voraussichtlich am Wahltag nicht am Ort (Gemeinde, Wahlsprengel) ihrer Eintragung in das Wählerverzeichnis aufhalten werden und deshalb ihr Wahlrecht nicht ausüben könnten, haben Anspruch auf Ausstellung einer Wahlkarte.
+(2) Anspruch auf Ausstellung einer Wahlkarte für die Ausübung des Wahlrechts haben ferner Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen, oder wegen ihrer Unterbringung in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen unmöglich ist, und sie die Möglichkeit der Stimmabgabe vor einer besonderen Wahlbehörde (§ 73 Abs. 1 NRWO) in Anspruch nehmen wollen, sofern nicht die Ausübung des Wahlrechts gemäß den §§ 72 oder 74 NRWO in Betracht kommt.
+(3) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, daß er auf einen Besuch durch eine gemäß § 73 Abs. 1 NRWO eingerichtete besondere Wahlbehörde verzichtet.
+(4) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung bis spätestens am dritten Tag vor dem Wahltag mündlich oder schriftlich zu beantragen; im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlichen Antrag ist die Identität durch ein Dokument nachzuweisen, beim schriftlichen Antrag kann die Identität auch auf andere Weise glaubhaft gemacht werden. Im Fall des Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 73 Abs. 1 NRWO und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, sowie bei Personen, die sich im öffentlichen Gewahrsam befinden, eine behördliche Bestätigung über die Unterbringung zu enthalten.
+(5) Die Wahlkarte und die Wahlkarte für den zweiten Wahlgang sind jeweils als verschließbarer Briefumschlag herzustellen. Die Wahlkarte hat die in der Anlage 4 ersichtlichen Aufdrucke, die Wahlkarte für den zweiten Wahlgang hat die in der Anlage 5 ersichtlichen Aufdrucke zu tragen. Bei Wahlkarten, die mittels automationsunterstützter Datenverarbeitung ausgestellt werden, genügt anstelle der Unterschrift des Bürgermeisters die Beisetzung seines Namens; eine Beglaubigung durch die Kanzlei ist nicht erforderlich.
+(6) Wird dem Antrag auf Ausstellung einer Wahlkarte stattgegeben, so ist neben der Wahlkarte auch ein amtlicher Stimmzettel gemäß § 11 Abs. 2 und ein verschließbares weißes Wahlkuvert auszufolgen. Sofern die Bundeswahlbehörde die Namen von mehr als zwei Wahlwerbern veröffentlicht hat (§ 9) und der Antrag von einem im Ausland lebenden Wahlberechtigten stammt oder ein entsprechendes Begehren enthält, ist darüber hinaus eine Wahlkarte für den zweiten Wahlgang samt amtlichen Stimmzettel gemäß § 11 Abs. 3 und einem chamois-farbenen verschließbaren Wahlkuvert auszufolgen. Der Stimmzettel gemäß § 11 Abs. 2 und das weiße Wahlkuvert sind in die Wahlkarte zu legen; der Stimmzettel gemäß § 11 Abs. 3 und das chamois-farbene Wahlkuvert sind gegebenenfalls in die Wahlkarte für den zweiten Wahlgang zu legen. Sämtliche Unterlagen sind dem Antragsteller auszufolgen. Der Antragsteller hat die jeweilige Wahlkarte bis zur Stimmabgabe sorgfältig zu verwahren.
+(7) Duplikate für abhanden gekommene oder unbrauchbar gewordene Wahlkarten oder weitere amtliche Stimmzettel dürfen von der Gemeinde nicht ausgefolgt werden.
+(8) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis in der Rubrik „Anmerkung'' bei dem betreffenden Wähler mit dem Wort „Wahlkarte'' in auffälliger Weise (zB mittels Farbstiftes), die Ausstellung einer Wahlkarte für den zweiten Wahlgang ist gegebenenfalls mit dem Ausdruck „Wahlkarte 2'' zu vermerken.
+(9) Im Fall der Ausstellung einer Wahlkarte gemäß Abs. 2 an einen Wahlberechtigten, der sich außerhalb des Ortes seiner Eintragung in das Wählerverzeichnis aufhält, hat die ausstellende Gemeinde diejenige Gemeinde, in deren Bereich sich der Wahlberechtigte aufhält, von der Ausstellung der Wahlkarte mit dem Hinweis zu verständigen, daß dieser von einer besonderen Wahlbehörde aufzusuchen ist.
+(10) Die Zahl der ausgestellten Wahlkarten ist nach Ablauf der im Abs. 4 vorgesehenen Frist im Weg der Bezirkswahlbehörde unverzüglich der Landeswahlbehörde bekanntzugeben (Sofortmeldung). Die Landeswahlbehörde hat die Zahl der in ihrem Bereich ausgestellten Wahlkarten ebenfalls unverzüglich, spätestens jedoch am Tag vor dem Wahltag der Bundeswahlbehörde mitzuteilen. Bei der Bekanntgabe der Zahl der Wahlkarten ist jeweils die Zahl der an im Ausland lebende Wahlberechtigte sowie die Zahl der für den zweiten Wahlgang ausgestellten Wahlkarten getrennt auszuweisen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12007271","since":"1971-02-25"} -->
@@ -51,131 +65,157 @@ language_status: "official"
 (3) Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12014529","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 7","id":"NOR12017061","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 7. (1) Wahlvorschläge für die Wahl des Bundespräsidenten müssen spätestens am dreißigsten Tag vor dem Wahltag bis 17 Uhr der Bundeswahlbehörde vorgelegt werden; § 42 Abs. 1 NRWO ist sinngemäß anzuwenden. Die Wahlvorschläge müssen von wenigstens fünf Mitgliedern des Nationalrates unterschrieben oder von 6 000 Personen, die am Stichtag wahlberechtigt waren, unterstützt sein; hiebei sind den Wahlvorschlägen die ausgefüllten und eigenhändig unterfertigten Unterstützungserklärungen nach Muster der Anlage 1 (Anm.: Anlage nicht darstellbar) anzuschließen. Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, daß die in der Erklärung genannte Person am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Reisepaß, Personalausweis, Führerschein, Postausweis) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen des zu unterstützenden Wahlwerbers enthält und die eigenhändige Unterschrift der die Unterstützungserklärung abgebenden Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Die Gemeinden sind verpflichtet, Bestätigungen auf Unterstützungserklärungen unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen. Eine solche Bestätigung darf für eine Person nur einmal ausgestellt werden.
-(2) Der Wahlvorschlag hat zu enthalten:
+§ 7. (1) Wahlvorschläge für die Wahl des Bundespräsidenten müssen der Bundeswahlbehörde spätestens am dreißigsten Tag vor dem Wahltag bis 17 Uhr vorgelegt werden; § 42 Abs. 1 NRWO ist sinngemäß anzuwenden. Den Wahlvorschlägen sind insgesamt 6 000 Unterstützungserklärungen nach Muster der Anlage 1 (Anm.: Anlage 1 nicht darstellbar) und Auslands-Unterstützungserklärungen nach Muster der Anlage 7 (Anm.: Anlage 7 nicht darstellbar) anzuschließen.
+(2) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, daß die in der Erklärung genannte Person am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen des zu unterstützenden Wahlwerbers enthält und die eigenhändige Unterschrift der die Unterstützungserklärung abgebenden Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Die Gemeinden sind verpflichtet, Unterstützungswilligen Drucksorten nach Muster der Anlage 1 (Anm.: Anlage 1 nicht darstellbar) ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben und Gebühren zur Verfügung zu stellen; hiebei haben sie ihnen allenfalls zur Verfügung stehende, auf den vom Unterstützungswilligen bezeichneten Wahlwerber lautende Drucksorten zu verwenden. Die Bestätigung auf einer Unterstützungserklärung ist unverzüglich auszufertigen.
+(3) Eine Gemeinde hat einem im Ausland wohnenden Wahlberechtigten auf Anforderung ein Formular einer Auslands-Unterstützungserklärung zu übermitteln; die Gemeinde hat in das Formular den Namen und das Geburtsdatum des Unterstützungswilligen einzutragen und durch Eintragung in die entsprechenden Rubriken zu bestätigen, daß der Unterstützungswillige am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen ist.
+(4) Ein im Ausland lebender Wahlberechtigter kann einen Wahlvorschlag unterstützen, in dem er bei einer österreichischen Vertretungsbehörde persönlich erscheint, seine Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachweist und eine Auslands-Unterstützungserklärung, die eine Bestätigung gemäß Abs. 3 aufweist, eigenhändig unterschreibt.
+(5) Für jede Wahl darf für eine Person nur einmal eine Bestätigung entweder auf einer Unterstützungserklärung oder auf einer Auslands-Unterstützungserklärung ausgestellt werden.
+(6) Eine österreichische Vertretungsbehörde hat auf einer vollständig ausgefüllten und mit der Bestätigung einer Gemeinde nach Abs. 3 versehenen Auslands-Unterstützungserklärung gegebenenfalls zu bestätigen, daß der Unterstützungswillige die Unterstützungserklärung vor der Behörde eigenhändig unterschrieben hat.
+(7) Der Wahlvorschlag hat zu enthalten:
 - 1. Vor- und Familiennamen, Geburtsdatum, Geburtsort, Beruf und Wohnort des Wahlwerbers;
 - 2. die Erklärung des Wahlwerbers, daß er der Aufnahme in den Wahlvorschlag zustimmt;
 - 3. die Bezeichnung eines zustellungsbevollmächtigten Vertreters, der ermächtigt ist, die Unterzeichner des Wahlvorschlages zu vertreten, sowie seiner Stellvertreter.
-(3) Dem Wahlvorschlag müssen ferner Bestätigungen der Gemeinde beiliegen, daß der zustellungsbevollmächtigte Vertreter und sein Stellvertreter am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen waren. Sind sie Unterstützer des Wahlvorschlages, so entfallen diese Bestätigungen. Abs. 1 vorletzter und letzter Satz gelten sinngemäß.
-(4) Gleichzeitig mit der Überreichung des Wahlvorschlages (Abs. 1) hat der zustellungsbevollmächtigte Vertreter des Wahlvorschlages bei der Bundeswahlbehörde einen Beitrag zu den Kosten des Wahlverfahrens in der Höhe von 50 000 S bar zu erlegen. Wird der Kostenbeitrag nicht erlegt, so gilt der Wahlvorschlag als nicht eingebracht.
+(8) Dem Wahlvorschlag müssen ferner Bestätigungen der Gemeinde beiliegen, daß der zustellungsbevollmächtigte Vertreter und sein Stellvertreter am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen waren. Sind sie Unterstützer des Wahlvorschlages, so entfallen diese Bestätigungen. Abs. 1 vorletzter und letzter Satz gelten sinngemäß.
+(9) Gleichzeitig mit der Überreichung des Wahlvorschlages (Abs. 1) hat der zustellungsbevollmächtigte Vertreter des Wahlvorschlages bei der Bundeswahlbehörde einen Beitrag zu den Kosten des Wahlverfahren in der Höhe von 50 000 S bar zu erlegen. Anstelle des Barerlags kann auch die Vorlage eines Zahlungsbelegs treten, aus dem die Einzahlung des Kostenbeitrags auf ein Konto des Bundesministeriums für Inneres hervorgeht. Wird der Kostenbeitrag nicht erlegt, so gilt der Wahlvorschlag als nicht eingebracht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12014530","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 8","id":"NOR12017062","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 8. (1) Die Bundeswahlbehörde überprüft unverzüglich, ob die eingelangten Wahlvorschläge den gesetzlichen Erfordernissen (§§ 6 und 7) entsprechen.
+§8. (1) Die Bundeswahlbehörde überprüft unverzüglich, ob die eingelangten Wahlvorschläge den gesetzlichen Erfordernissen (§§6 und 7) entsprechen.
 (2) Ist ein zustellungsbevollmächtigter Vertreter in einem Wahlvorschlag nicht namhaft gemacht, ist er nicht wahlberechtigt oder aus anderen Gründen an der Ausübung seiner Tätigkeit gehindert, so gilt, soweit die Stellvertretung nicht im Wahlvorschlage geregelt ist, der Erstunterzeichnete des Wahlvorschlages als zustellungsbevollmächtigter Vertreter, der jeweils Folgende als sein Stellvertreter.
-(3) Verspätet vorgelegte Wahlvorschläge oder Wahlvorschläge, in denen der namhaft gemachte Wahlwerber nicht wählbar ist, gelten als nicht eingebracht. In beiden Fällen ist der zustellungsbevollmächtigte Vertreter hievon zu verständigen. Weist ein Wahlvorschlag nicht die erforderliche Anzahl von Unterschriften auf oder enthält er nicht die Erklärung des Wahlwerbers, daß er der Aufnahme in den Wahlvorschlag zustimmt, so gilt der Wahlvorschlag dann als nicht eingebracht, wenn die Aufforderung an den zustellungsbevollmächtigten Vertreter, diese Mängel binnen drei Tagen zu beheben, fruchtlos geblieben ist.
-(4) Wenn ein Wahlwerber innerhalb von drei Wochen vor dem Wahltage stirbt, ist die Wahl zu verschieben. Der neue Wahltermin ist von der Bundesregierung so festzusetzen, daß die Wahl mindestens sechs und höchstens zehn Wochen nach dem verschobenen Termin stattfindet. Ein neuer Wahlvorschlag kann nur vom zustellungsbevollmächtigten Vertreter des Wahlvorschlages, mit dem der verstorbene Wahlwerber unterstützt wurde oder von einem seiner Stellvertreter vorgelegt werden. Auch der neue Wahlvorschlag muß von mindestens 6 000 Wahlberechtigten oder von wenigstens fünf Mitgliedern des Nationalrates unterschrieben sein. § 1 Abs. 1 und 2 finden sinngemäß Anwendung.
-(5) Wenn der Wahlwerber verzichtet oder die Wählbarkeit verliert, so kann der zustellungsbevollmächtigte Vertreter den Wahlvorschlag spätestens am siebenundzwanzigsten Tag vor dem Wahltag durch Nennung eines anderen Wahlwerbers ergänzen. Auch die Ergänzung des Wahlvorschlages muß von mindestens 6 000 Wahlberechtigten unterstützt oder von mindestens fünf Mitgliedern des Nationalrates unterschrieben sein. § 7 Abs. 2 Z 1 und 2 sowie § 7 Abs. 3 finden sinngemäß Anwendung.
+(3) Verspätet vorgelegte Wahlvorschläge oder Wahlvorschläge, in denen der namhaft gemachte Wahlwerber nicht wählbar ist, gelten als nicht eingebracht. In beiden Fällen ist der zustellungsbevollmächtigte Vertreter hiervon zu verständigen. Weist ein Wahlvorschlag nicht die erforderliche Anzahl an Unterstützungserklärungen auf oder enthält er nicht die Erklärung des Wahlwerbers, daß er der Aufnahme in den Wahlvorschlag zustimmt, so gilt der Wahlvorschlag dann als nicht eingebracht, wenn die Aufforderung an den zustellungsbevollmächtigten Vertreter, diese Mängel binnen drei Tagen zu beheben, fruchtlos geblieben ist.
+(4) Wenn ein Wahlwerber nach dem im §7 Abs.1 erster Satz genannten Zeitpunkt stirbt, ist die Wahl zu verschieben. Der neue Wahltermin ist von der Bundesregierung so festzusetzen, daß die Wahl mindestens sechs und höchstens zehn Wochen nach dem verschobenen Termin stattfindet. Ein neuer Wahlvorschlag kann nur vom zustellungsbevollmächtigten Vertreter des Wahlvorschlages, mit dem der verstorbene Wahlwerber unterstützt wurde, oder von einem seiner Stellvertreter vorgelegt werden. Auch der neue Wahlvorschlag muß von mindestens 6000 Wahlberechtigten unterstützt sein. Hierbei ist eine Unterstützung durch Wahlberechtigte, die den ursprünglichen Wahlvorschlag unterstützt haben, zulässig. §1 Abs.1 und 2 ist sinngemäß anzuwenden.
+(5) Verzichtet der Wahlwerber oder verliert er die Wählbarkeit, so kann der zustellungsbevollmächtigte Vertreter den Wahlvorschlag spätestens am siebenundzwanzigsten Tag vor dem Wahltag durch Nennung eines anderen Wahlwerbers ergänzen. Auch die Ergänzung des Wahlvorschlages muß von mindestens 6000 Wahlberechtigten unterstützt sein. Hierbei ist eine Unterstützung durch Wahlberechtigte, die den ursprünglichen Wahlvorschlag unterstützt haben, zulässig. §7 Abs.7 Z1 und 2 sowie Abs.8 ist sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12014531","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 9","id":"NOR12017063","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 9. (1) Am vierundzwanzigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die dem Gesetz entsprechenden Wahlvorschläge abzuschließen und im ,Amtsblatt zur Wiener Zeitung' in der Reihenfolge der Zahl der für die Wahlwerber abgegebenen Unterstützungserklärungen zu veröffentlichen; die Unterschrift eines Mitgliedes des Nationalrates gilt hiebei als Unterstützungserklärung von 25 000 Wahlberechtigten. Enthalten mehrere Wahlvorschläge denselben Wahlwerber, so ist der Name dieses Wahlwerbers nur einmal, jedoch unter Anführung der zustellungsbevollmächtigten Vertreter der zugehörigen Wahlvorschläge zu veröffentlichen.
+§ 9. (1) Am vierundzwanzigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die dem Gesetz entsprechenden Wahlvorschläge abzuschließen und im „Amtsblatt zur Wiener Zeitung'' in alphabetischer Reihenfolge der Familiennamen zu veröffentlichen; bei Gleichheit von Familiennamen richtet sich die Reihenfolge subsidiär nach der alphabetischen Reihenfolge der Vornamen; sind auch die Vornamen gleich, so ist der Zeitpunkt der Einbringung des Wahlvorschlages maßgeblich. Enthalten mehrere Wahlvorschläge denselben Wahlwerber, so ist der Name dieses Wahlwerbers nur einmal, jedoch unter Anführung der zustellungsbevollmächtigten Vertreter der zugehörigen Wahlvorschläge zu veröffentlichen.
 (2) Die Kundmachung ist in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag, zu verlautbaren.
-(3) Wird ein Wahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 7 Abs. 4) zurückzuerstatten.
+(3) Wird ein Wahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 7 Abs. 9) zurückzuerstatten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12014532","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 10","id":"NOR12017064","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 10. Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 52 bis 68 Abs. 1 erster und zweiter Satz mit der Ergänzung, daß der Wahlleiter dem Wahlkartenwähler nach Öffnung des ihm von diesem zu übergebenden Briefumschlages den inliegenden amtlichen Stimmzettel samt dem leeren Wahlkuvert zu übergeben und das inliegende verschließbare Wahlkuvert zu vernichten hat, wobei einem Stimmberechtigten, dem der mit der Wahlkarte ausgehändigte Stimmzettel nicht mehr zur Verfügung steht, neuerlich ein Stimmzettel auszufolgen ist, 68 Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie 69 bis 74 NRWO sinngemäß, der § 61 jedoch mit der Maßgabe, daß Wahlzeugen von jedem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlages (§ 9) oder von seinem Bevollmächtigten namhaft gemacht werden können.
+§ 10. (1) Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 52 bis 55, 57 bis 67, 69 bis 73 Abs. 3 erster Satz sowie 73 Abs. 4 bis 74 NRWO, der § 61 NRWO jedoch mit der Maßgabe, daß Wahlzeugen von jedem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlags (§ 9) oder von seinem Bevollmächtigten namhaft gemacht werden können.
+(2) Wahlkartenwähler können ihre Stimme in jedem Wahllokal abgeben.
+(3) Wähler, die sich voraussichtlich am Wahltag im Ausland aufhalten werden, können dort ihr Wahlrecht, wenn sie im Besitz einer Wahlkarte sind, in der Form ausüben, daß sie die Wahlkarte unter Beachtung der Bestimmungen der Abs. 4 bis 9 rechtzeitig an die zuständige Landeswahlbehörde, deren Anschrift auf der Wahlkarte angegeben ist, übermitteln.
+(4) Die Stimmabgabe im Ausland kann unmittelbar nach Erhalt der Wahlkarte, die Stimmabgabe für den zweiten Wahlgang frühestens am elften Tag nach dem Wahltag des ersten Wahlgangs, erfolgen.
+(5) Die Stimmabgabe im Ausland bedarf der Bestätigung auf der Wahlkarte durch
+- 1. eine einem österreichischen Notar vergleichbare Person oder nach dem Recht des Aufenthaltsstaats zur amtlichen Beglaubigung berechtigte Einrichtung oder
+- 2. den Leiter einer österreichischen Vertretungsbehörde oder einen von ihm hierzu bestimmten Beamten oder
+- 3. einen volljährigen Zeugen mit österreichischer Staatsbürgerschaft, der über einen gültigen Reisepaß verfügt, dessen Ausstellungsdaten bei sonstiger Nichtigkeit der Stimmabgabe auf der Wahlkarte einzutragen sind.
+(6) Handelt es sich um wahlberechtigte Mitglieder einer auf Ersuchen einer internationalen Organisation um Hilfeleistung in das Ausland entsendeten Einheit, so ist diese Bestätigung vom Vorgesetzten der Einheit oder einem von diesem hierzu bestimmten Mitglied der Einheit auszustellen.
+(7) Aus der Bestätigung haben die Identität des Wählers sowie der Ort, der Zeitpunkt (Datum und Uhrzeit) hervorzugehen, in welchem er das Wahlkuvert verschlossen in die Wahlkarte zurückgelegt hat. Die Bestätigung muß vor Schließen des letzten Wahllokals in Österreich ausgestellt worden sein.
+(8) Jene Arten der Ausübung des Wahlrechts, die der Aufenthaltsstaat nicht zuläßt, haben zu unterbleiben.
+(9) Die Wahlkarte, samt dem darin enthaltenen ungeöffneten Wahlkuvert muß spätestens am fünften Tag nach dem Wahltag, 12 Uhr, die Wahlkarte für den zweiten Wahlgang am achten Tag nach dem Wahltag, 12 Uhr, bei der zuständigen Landeswahlbehörde einlangen. Wahlkuverts aus verspätet eingelangten Wahlkarten sowie Wahlkuverts aus Wahlkarten für den zweiten Wahlgang, die vor dem in Abs. 4 genannten Zeitpunkt bestätigt worden sind, sind bei der Ermittlung des Wahlergebnisses nicht zu berücksichtigen.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12017065","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+
+§ 10a. (1) Der Wähler hat sich bei der Stimmabgabe zunächst entsprechend auszuweisen (§§ 67 und 70 Abs. 1 NRWO). Ist er im Wählerverzeichnis eingetragen, so hat ihm der Wahlleiter das leere Wahlkuvert und den amtlichen Stimmzettel zu übergeben.
+(2) Dem Wahlkartenwähler hat der Wahlleiter nach Öffnen des ihm von diesem zu übergebenden Briefumschlags (§ 5a Abs. 5) den inliegenden amtlichen Stimmzettel auszuhändigen und anstelle des entnommenen weißen Wahlkuverts ein blaues Wahlkuvert zu übergeben. Das weiße Wahlkuvert hat der Wahlleiter zu vernichten. Der Wahlleiter hat den Wahlkartenwähler ausdrücklich darauf aufmerksam zu machen, daß zur Stimmabgabe der bereits bei der Ausstellung der Wahlkarte ausgefolgte Stimmzettel zu verwenden ist. Hat ein Wahlkartenwähler diesen Stimmzettel jedoch nicht mehr zur Verfügung, so ist ihm ein neuer amtlicher Stimmzettel auszufolgen.
+(3) In einem zweiten Wahlgang ist bei einem Wahlkartenwähler neben dem chamois-farbenen Wahlkuvert auch der Stimmzettel gemäß § 11 Abs. 3 gegen einen Stimmzettel gemäß § 11 Abs. 2 auszutauschen.
+(4) Der Wahlleiter hat den Wähler anzuweisen, sich in die Wahlzelle zu begeben. Dort hat der Wähler den amtlichen Stimmzettel auszufüllen und ihn in das Wahlkuvert zu legen. Anschließend hat er aus der Wahlzelle zu treten und das Wahlkuvert dem Wahlleiter zu übergeben. Dieser hat das Wahlkuvert ungeöffnet in die Wahlurne zu legen.
+(5) Ist dem Wähler beim Ausfüllen des amtlichen Stimmzettels ein Fehler unterlaufen, so ist ihm auf sein Verlangen ein weiterer Stimmzettel auszufolgen. Der Wähler hat den ihm zuerst ausgehändigten amtlichen Stimmzettel vor der Wahlbehörde durch Zerreißen unbrauchbar zu machen und zwecks Wahrung des Wahlgeheimnisses mit sich zu nehmen.
+(6) Die Aushändigung eines weiteren amtlichen Stimmzettels ist in jedem Fall im Abstimmungsverzeichnis festzuhalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12014533","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12017066","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
 § 11. (1) Bei der Wahl des Bundespräsidenten werden amtliche Stimmzettel verwendet.
-(2) Der amtliche Stimmzettel hat die Vor- und Familiennamen der Wahlwerber der behördlich veröffentlichten Wahlvorschläge in der nach § 9 Abs. 1 bestimmten Reihenfolge sowie Rubriken mit einem Kreis, im übrigen aber die aus dem Muster der Anlage 2 (Anm.: Wird aus technischen Gründen nicht wiedergegeben.) ersichtlichen Angaben zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
-(3) Stellt die Bundeswahlbehörde am vierundzwanzigsten Tag vor dem Wahltag fest, daß sich nur ein Wahlwerber um das Amt des Bundespräsidenten bewirbt, so hat der amtliche Stimmzettel die Fragen ,Soll NN das Amt des Bundespräsidenten bekleiden?` oder ,Soll NN für eine weitere Funktionsperiode das Amt des Bundespräsidenten bekleiden?` und darunter die Worte ,ja` und ,nein`, jedes mit einem Kreis, im übrigen aber die aus dem Muster der Anlage 3 (Anm.: Anlage nicht darstellbar) ersichtlichen Angaben zu enthalten.
-(4) Die Größe der amtlichen Stimmzettel hat sich nach der Anzahl der Wahlwerber zu richten und hat zumindest dem Format DIN A5 zu entsprechen. Bei Stimmzetteln nach Abs. 2 ist für alle Wahlwerber die gleiche Größe der Rechtecke und der Druckbuchstaben zu verwenden. Die Farbe aller Druckbuchstaben hat einheitlich schwarz zu sein, und die Trennungslinie der Rechtecke und der Kreise haben in gleicher Stärke ausgeführt zu sein.
-(5) Die Bundeswahlbehörde hat die amtlichen Stimmzettel den Sprengelwahlbehörden in Wien über die Landeswahlbehörde, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaften und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde, zusätzlich einer Reserve von 15% zu übermitteln. Eine weitere Reserve von 5% ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
-(6) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
-(7) Der Strafe nach Abs. 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
+(2) Der amtliche Stimmzettel hat die Vor- und Familiennamen der Wahlwerber der behördlich veröffentlichten Wahlvorschläge in der nach § 9 Abs. 1 bestimmten Reihenfolge sowie Rubriken mit einem Kreis, im übrigen aber die aus dem Muster der Anlage 2 (Anm.: Anlage nicht darstellbar) ersichtlichen Angaben zu enthalten. Hat die Bundeswahlbehörde die Namen von weiblichen Wahlwerbern veröffentlicht, so ist der amtliche Stimmzettel hinsichtlich der weiblichen Form der Funktionsbezeichnung „Bundespräsident” anzupassen. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
+(3) Der amtliche Stimmzettel für eine Stimmabgabe im Ausland im zweiten Wahlgang hat eine Rubrik für die Eintragung des Familiennamens des Wahlwerbers sowie allenfalls weiterer Unterscheidungsmerkmale, den Hinweis, daß er nur für eine Stimmabgabe im Ausland verwendet werden kann, den frühestmöglichen Zeitpunkt für eine Stimmabgabe im Ausland sowie im übrigen die aus dem Muster der Anlage 6 ersichtlichen Angaben, insbesondere den Hinweis, wie der Wähler in Erfahrung bringen kann, ob ein zweiter Wahlgang stattfindet und welche Wahlwerber in die engere Wahl gekommen sind, zu enthalten.
+(4) Stellt die Bundeswahlbehörde am vierundzwanzigsten Tag vor dem Wahltag fest, daß sich nur ein Wahlwerber um das Amt des Bundespräsidenten bewirbt, so hat der amtliche Stimmzettel die Fragen "Soll NN das Amt des Bundespräsidenten bekleiden?" oder "Soll NN für eine weitere Funktionsperiode das Amt des Bundespräsidenten bekleiden?" und darunter die Worte "ja" und "nein", jedes mit einem Kreis, im übrigen aber die aus dem Muster der Anlage 3 (Anm.: Anlage nicht darstellbar) ersichtlichen Angaben zu enthalten.
+(5) Die Größe der amtlichen Stimmzettel hat sich nach der Anzahl der Wahlwerber zu richten und hat zumindest dem Format DIN A5 zu entsprechen. Bei Stimmzetteln nach Abs. 2 ist für alle Wahlwerber die gleiche Größe der Rechtecke und der Druckbuchstaben zu verwenden. Die Farbe aller Druckbuchstaben hat einheitlich schwarz zu sein, und die Trennungslinie der Rechtecke und der Kreise haben in gleicher Stärke ausgeführt zu sein.
+(6) Die Bundeswahlbehörde hat die amtlichen Stimmzettel den Sprengelwahlbehörden in Wien über die Landeswahlbehörde, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaften und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde zusätzlich einer Reserve von 15%, bei einem zweiten Wahlgang von 25%, zu übermitteln. Eine weitere Reserve von 5% ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
+(7) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
+(8) Der Strafe nach Abs. 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12014534","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12017067","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 12. (1) Zur Stimmenabgabe darf nur der amtliche Stimmzettel verwendet werden.
-(2) Der Stimmzettel nach § 11 Abs. 2 ist gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welchen Wahlwerber der Wähler wählen wollte. Dies ist der Fall, wenn der Wähler in einem der rechts von dem Namen der Wahlwerber vorgedruckten Kreise ein liegendes Kreuz oder ein anderes Zeichen mit Tinte, Farbstift, Bleistift oder dergleichen anbringt, aus dem unzweideutig hervorgeht, daß er den in derselben Zeile angeführten Wahlwerber wählen will. Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Wählers auf andere Weise, zum Beispiel durch Anhaken, Unterstreichen, sonstige entsprechende Kennzeichnung eines Wahlwerbers oder durch Durchstreichen der übrigen Namen der Wahlwerber, eindeutig zu erkennen ist.
-(3) Der Stimmzettel nach § 11 Abs. 3 ist gültig ausgefüllt, wenn aus ihm der Wille des Stimmberechtigten eindeutig zu erkennen ist. Dies ist der Fall, wenn der Stimmberechtigte am Stimmzettel in einem der neben den Worten "ja" oder "nein" vorgedruckten Kreise ein liegendes Kreuz oder ein sonstiges Zeichen mit Tinte, Farbstift, Bleistift oder dergleichen anbringt, aus dem unzweideutig hervorgeht, ob er sich für die Wahl des im Stimmzettel genannten Wahlwerbers ausspricht oder nicht.
-(4) Enthält ein Wahlkuvert mehrere amtliche Stimmzettel nach § 11 Abs. 2, so zählen sie für einen gültigen Stimmzettel, wenn alle auf denselben Wahlwerber lauten, im übrigen aber den sonstigen Erfordernissen für einen gültigen Stimmzettel entsprechen.
+§12. (1) Zur Stimmenabgabe darf nur der amtliche Stimmzettel verwendet werden.
+(2) Der Stimmzettel nach §11 Abs.2 ist gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welchen Wahlwerber der Wähler wählen wollte. Dies ist der Fall, wenn der Wähler in einem der rechts von dem Namen der Wahlwerber vorgedruckten Kreise ein liegendes Kreuz oder ein anderes Zeichen mit Tinte, Farbstift, Bleistift oder dergleichen anbringt, aus dem unzweideutig hervorgeht, daß er den in derselben Zeile angeführten Wahlwerber wählen will. Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Wählers auf andere Weise, zum Beispiel durch Anhaken, Unterstreichen, sonstige entsprechende Kennzeichnung eines Wahlwerbers oder durch Durchstreichen der übrigen Namen der Wahlwerber, eindeutig zu erkennen ist.
+(3) Der Stimmzettel nach §11 Abs.3 ist dann gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welchen Wahlwerber der Wahlkartenwähler wählen wollte. Dies ist insbesondere der Fall, wenn der Wähler den Familiennamen des Wahlwerbers, für den Fall einer Namensgleichheit auch ein anderes Unterscheidungsmerkmal, wie Vornamen, Geburtsjahr, Beruf oder Wohnort des Wahlwerbers, angeführt hat.
+(4) Der Stimmzettel nach §11 Abs.4 ist gültig ausgefüllt, wenn aus ihm der Wille des Stimmberechtigten eindeutig zu erkennen ist. Dies ist der Fall, wenn der Stimmberechtigte am Stimmzettel in einem der neben den Worten “ja” oder “nein” vorgedruckten Kreise ein liegendes Kreuz oder ein sonstiges Zeichen mit Tinte, Farbstift, Bleistift oder dergleichen anbringt, aus dem unzweideutig hervorgeht, ob er sich für die Wahl des im Stimmzettel genannten Wahlwerbers ausspricht oder nicht.
+(5) Enthält ein Wahlkuvert mehrere amtliche Stimmzettel nach §11 Abs.2, im Fall einer Stimmabgabe mittels Wahlkarte für den zweiten Wahlgang nach §11 Abs.3, so zählen sie für einen gültigen Stimmzettel, wenn alle auf denselben Wahlwerber lauten, im übrigen aber den sonstigen Erfordernissen für einen gültigen Stimmzettel entsprechen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12010225","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
+<!-- {"label":"§ 13","id":"NOR12017068","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
 § 13. (1) Der Stimmzettel ist ungültig, wenn
-- 1. ein anderer als der amtliche Stimmzettel zur Abgabe der Stimme verwendet wurde oder
-- 2. der Stimmzettel durch Abreißen eines Teiles derart beeinträchtigt wurde, daß aus ihm nicht unzweideutig hervorgeht, welchen Wahlwerber der Wähler wählen wollte, (Stimmzettel nach § 11 Abs. 2) oder ob er die Frage gemäß § 11 Abs. 3 mit "ja" oder "nein" beantwortet hatte oder
-- 3. überhaupt kein Wahlwerber angezeichnet wurde (Stimmzettel nach § 11 Abs. 2) oder überhaupt keine Kennzeichnung vorgenommen wurde (Stimmzettel nach § 11 Abs. 3) oder
-- 4. zwei oder mehrere Wahlwerber angezeichnet wurden (Stimmzettel nach § 11 Abs. 2) oder die Frage gemäß § 11 Abs. 3 sowohl mit "ja" als auch mit "nein" beantwortet wurde oder
-- 5. aus den vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht unzweideutig hervorgeht, welchen Wahlwerber er wählen wollte (Stimmzettel nach § 11 Abs. 2) oder ob er die Frage gemäß § 11 Abs. 3 mit "ja" oder "nein" beantworten wollte.
+- 1. zur Abgabe der Stimme ein anderer als der amtliche Stimmzettel oder der Stimmzettel von einem anderen Wahlgang verwendet wurde oder
+- 2. der Stimmzettel durch Abreißen eines Teiles derart beeinträchtigt wurde, daß aus ihm nicht eindeutig hervorgeht, welchen Wahlwerber der Wähler wählen wollte (Stimmzettel nach § 11 Abs. 2), welchen Wahlwerber er eintragen wollte (Stimmzettel nach § 11 Abs. 3) oder ob er die Frage gemäß § 11 Abs. 4 mit „ja“ oder „nein“ beantwortet hatte oder
+- 3. überhaupt kein Wahlwerber angezeichnet (Stimmzettel nach § 11 Abs. 2) oder eingetragen (Stimmzettel nach § 11 Abs. 3) oder überhaupt keine Kennzeichnung vorgenommen wurde (Stimmzettel nach § 11 Abs. 4) oder
+- 4. zwei oder mehrere Wahlwerber angezeichnet (Stimmzettel nach § 11 Abs. 2) oder eingetragen (Stimmzettel nach § 11 Abs. 3) wurden oder die Frage gemäß § 11 Abs. 4 sowohl mit „ja“ als auch mit „nein“ beantwortet wurde oder
+- 5. ein Wahlwerber eingetragen wurde, dessen Name nicht gemäß § 19 Abs. 1 von der Bundeswahlbehörde kundgemacht worden ist (Stimmzettel nach § 11 Abs. 3), oder
+- 6. aus dem vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung (Stimmzettel nach § 11 Abs. 2) oder der Eintragung (Stimmzettel nach § 11 Abs. 3) nicht eindeutig hervorgeht, welchen Wahlwerber er wählen wollte, oder ob er die Frage gemäß § 11 Abs. 4 mit „ja“ oder „nein“ beantworten wollte.
 (2) Enthält ein Wahlkuvert mehrere Stimmzettel, so zählen sie, wenn sich ihre Ungültigkeit nicht schon aus anderen Gründen ergibt, als ein ungültiger Stimmzettel, wenn sie auf verschiedene Wahlwerber lauten. Leere Wahlkuverts zählen als ungültige Stimmzettel.
-(3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln außer zur Kennzeichnung der Wahlwerber (Stimmzettel nach § 11 Abs. 2) oder zur Bezeichnung des Wortes "ja" oder "nein" (Stimmzettel nach § 11 Abs. 3) angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Wahlkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
+(3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln außer zur Kennzeichnung des Wahlwerbers (Stimmzettel nach § 11 Abs. 2), zur Bezeichnung des Wahlwerbers (Stimmzettel nach § 11 Abs. 3) oder zur Bezeichnung des Wortes „ja“ oder „nein“ (Stimmzettel nach § 11 Abs. 4) angebracht wurden, beeinträchtigen die Gültigkeit eines amtlichen Stimmzettels nicht, wenn sich hierdurch nicht einer der angeführten Ungültigkeitsgründe ergibt. Im Wahlkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12014535","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 14","id":"NOR12017069","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 14. (1) Bei der Verwendung von Stimmzetteln nach § 11 Abs. 2 ist bei der Stimmenzählung
+§ 14. (1) Bei der Verwendung von Stimmzetteln nach § 11 Abs. 2 oder 3 ist bei der Stimmenzählung
 - a) die Summe der abgegebenen gültigen und ungültigen Stimmen,
 - b) die Summe der abgegebenen ungültigen Stimmen,
 - c) die Summe der abgegebenen gültigen Stimmen und
 - d) die Summe der auf die verschiedenen Wahlwerber der behördlich veröffentlichten Wahlvorschläge (§ 9) entfallenen abgegebenen gültigen Stimmen (Wahlwerbersummen)
 festzustellen.
-(2) Bei der Verwendung von Stimmzetteln nach § 11 Abs. 3 ist bei der Stimmenzählung
+(2) Bei der Verwendung von Stimmzetteln nach § 11 Abs. 4 ist bei der Stimmenzählung
 - a) die Summe der abgegebenen gültigen und ungültigen Stimmen,
 - b) die Summe der abgegebenen ungültigen Stimmen,
 - c) die Summe der abgegebenen gültigen Stimmen,
 - d) die Summe der abgegebenen gültigen auf "ja" lautenden Stimmen und
 - e) die Summe der abgegebenen gültigen auf "nein" lautenden Stimmen
 festzustellen.
-(3) Im übrigen gelten für die Feststellung der örtlichen Wahlergebnisse und der Wahlergebnisse in den Wahlkreisen die entsprechenden Bestimmungen der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 und 4, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 1 mit der Ergänzung, daß das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103 und 104 NRWO sinngemäß mit der Maßgabe, daß die von Wahlkartenwählern abgegebenen Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
+(3) Im übrigen gelten für die Feststellung der örtlichen Wahlergebnisse sowie der Wahlergebnisse im Landeswahlkreis und in den Regionalwahlkreisen die entsprechenden Bestimmungen der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 und 4, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 1 mit der Ergänzung, daß das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103 und 104 NRWO sinngemäß mit der Maßgabe, daß die von Wahlkartenwählern abgegebenen Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden, und daß die Sitzung der Landeswahlbehörde, außer nach einem zweiten Wahlgang, unmittelbar nach Ablauf der Frist für das Einlangen der Wahlkarten aus dem Ausland (§ 10 Abs. 9) stattzufinden hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12014536","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 15","id":"NOR12017070","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 15. (1) Jede Landeswahlbehörde hat das Ergebnis der Wahl in ihrem Wahlkreis öffentlich kundzumachen. Die Kundmachung hat bei Verwendung von Stimmzetteln nach § 11 Abs. 2 die Feststellungen nach § 14 Abs. 1 und bei Verwendung von Stimmzetteln nach § 11 Abs. 3 die Feststellungen nach § 14 Abs. 2 zu enthalten.
-(2) Der Zeitpunkt der Kundmachung ist in der Niederschrift der Landeswahlbehörde zu beurkunden; sodann sind die Wahlakten der Landeswahlbehörde ungesäumt der Bundeswahlbehörde unter Verschluß einzusenden.
+§ 15. (1) Jede Landeswahlbehörde hat die endgültig ermittelten Stimmenergebnisse im Landeswahlkreis und in den Regionalwahlkreisen zu verlautbaren. Die Verlautbarung hat bei Verwendung von Stimmzetteln nach § 11 Abs. 2 oder 3 die Feststellungen nach § 14 Abs. 1 und bei Verwendung von Stimmzetteln nach § 11 Abs. 4 die Feststellungen nach § 14 Abs. 2 zu enthalten.
+(2) Der Zeitpunkt der Kundmachung ist in der Niederschrift der Landeswahlbehörde zu beurkunden; sodann sind die Wahlakten der Landeswahlbehörde unter Verschluß der Bundeswahlbehörde so einzusenden oder mit Boten zu übermitteln, daß sie außer nach einem zweiten Wahlgang, spätestens am achten Tag nach der Wahl vorliegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12014537","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 16","id":"NOR12017071","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 16. (1) Dem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlages (§ 9) steht es frei, gegen die ziffernmäßigen Ermittlungen einer Landeswahlbehörde innerhalb von drei Tagen nach der gemäß § 15 erfolgten Verlautbarung bei der Bundeswahlbehörde schriftlich Einspruch zu erheben.
+§ 16. (1) Dem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlags (§ 9) steht es frei, gegen die ziffernmäßigen Ermittlungen einer Landeswahlbehörde innerhalb von achtundvierzig Stunden nach der gemäß § 15 erfolgten Verlautbarung bei der Bundeswahlbehörde schriftlich Einspruch zu erheben.
 (2) In den Einsprüchen ist hinreichend glaubhaft zu machen, warum und inwiefern die ziffernmäßigen Ermittlungen der Landeswahlbehörde nicht den Bestimmungen dieses Bundesgesetzes entsprechen. Fehlt diese Begründung, so kann der Einspruch ohne weitere Überprüfung abgewiesen werden.
 (3) Wird ein hinlänglich begründeter Einspruch erhoben, so überprüft die Bundeswahlbehörde auf Grund der ihr vorliegenden Schriftstücke das Wahlergebnis. Ergibt sich aus diesen Schriftstücken die Unrichtigkeit der Ermittlung, so hat die Bundeswahlbehörde die Ermittlung richtigzustellen, die Verlautbarung der Landeswahlbehörde zu widerrufen und das richtige Ergebnis zu verlautbaren.
 (4) Ergibt die Überprüfung keinen Anlaß zur Richtigstellung der Ermittlung, so hat die Bundeswahlbehörde den Einspruch abzuweisen.
-(5) Die Bundeswahlbehörde stellt bei Verwendung von Stimmzetteln nach § 11 Abs. 2 auf Grund der Ermittlungen der Landeswahlbehörden für das ganze Bundesgebiet
+(5) Die Bundeswahlbehörde stellt bei Verwendung von Stimmzetteln nach § 11 Abs. 2 oder 3 auf Grund der Ermittlungen der Landeswahlbehörden für das ganze Bundesgebiet
 - a) die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen,
 - b) die Gesamtsumme der abgegebenen ungültigen Stimmen,
 - c) die Gesamtsumme der abgegebenen gültigen Stimmen,
 - d) die Gesamtsumme der auf die verschiedenen Wahlwerber der behördlich veröffentlichten Wahlvorschläge (§ 9) entfallenen abgegebenen gültigen Stimmen (Wahlwerbersummen)
 fest. Diese Feststellung ist, wenn der erste Wahlgang zu einem Wahlergebnis nach § 17 geführt hat, zugleich mit diesem Ergebnis (§ 21), wenn aber ein zweiter Wahlgang notwendig wird, gleichzeitig mit den Kundmachungen gemäß § 19 und gemäß § 21 zu verlautbaren.
-(6) Die Bundeswahlbehörde stellt bei Verwendung von Stimmzetteln nach § 11 Abs. 3 auf Grund der Ermittlungen der Landeswahlbehörden für das ganze Bundesgebiet
+(6) Die Bundeswahlbehörde stellt bei Verwendung von Stimmzetteln nach § 11 Abs. 4 auf Grund der Ermittlungen der Landeswahlbehörden für das ganze Bundesgebiet
 - a) die Summe der abgegebenen gültigen und ungültigen Stimmen,
 - b) die Summe der abgegebenen ungültigen Stimmen
 - c) die Summe der abgegebenen gültigen Stimmen
-- d) die Summe der abgegebenen gültigen auf "ja" lautenden Stimmen und
-- e) die Summe der abgegebenen gültigen auf "nein" lautenden Stimmen
+- d) die Summe der abgegebenen gültigen auf „ja“ lautenden Stimmen und
+- e) die Summe der abgegebenen gültigen auf „nein“ lautenden Stimmen
 fest. Diese Feststellung ist zugleich mit der Kundmachung gemäß § 21 zu verlautbaren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12014538","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 17","id":"NOR12017072","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 17. Die Bundeswahlbehörde hat jenen Wahlwerber als gewählt zu erklären, der mehr als die Hälfte aller gültigen Stimmen auf sich vereinigt hat. Bei Verwendung von Stimmzetteln nach § 11 Abs. 3 ist der Wahlwerber als gewählt zu erklären, wenn die Summe der
-abgegebenen gültigen auf "ja" lautenden Stimmen, die Summe der
-abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
+§ 17. Die Bundeswahlbehörde hat jenen Wahlwerber als gewählt zu erklären, der mehr als die Hälfte aller gültigen Stimmen auf sich vereinigt hat. Bei Verwendung von Stimmzetteln nach § 11 Abs. 4 ist der Wahlwerber als gewählt zu erklären, wenn die Summe der abgegebenen gültigen auf „ja“ lautenden Stimmen, die Summe der abgegebenen gültigen auf „nein“ lautenden Stimmen übersteigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12014539","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 18","id":"NOR12017073","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 18. (1) Hat kein Wahlwerber eine Mehrheit im Sinne des § 17 erster Satz für sich, so findet spätestens am fünfunddreißigsten Tage nach dem ersten Wahlgang ein zweiter Wahlgang zwischen jenen beiden Wahlwerbern statt, die im ersten Wahlgang die meisten gültigen Stimmen erhalten haben (engere Wahl). Bei gleicher Stimmenanzahl entscheidet das vom Bundeswahlleiter zu ziehende Los, wer in die engere Wahl einzubeziehen ist.
-(2) Die Bundeswahlbehörde hat die zustellungsbevollmächtigten Vertreter der Wahlvorschläge, deren Wahlwerber in die engere Wahl kommen, hievon mit dem Beifügen zu verständigen, daß es ihnen freistehe, binnen vierundzwanzig Stunden nach Erhalt der Verständigung statt des vorgeschlagenen Wahlwerbers der Bundeswahlbehörde für die engere Wahl einen anderen wählbaren Wahlwerber namhaft zu machen. § 7 Abs. 2 Z 1 und 2, ferner § 8 Abs. 1 gelten sinngemäß. Weiters gelten auch § 8 Abs. 3 und 5 sinngemäß, jedoch mit der Maßgabe, daß die neuen Wahlvorschläge und allenfalls Ergänzungsvorschläge (§ 8 Abs. 5) keiner Unterschrift bedürfen und Ergänzungsvorschläge gleichfalls spätestens vierundzwanzig Stunden nach Erhalt der obigen Verständigung eingebracht werden müssen.
+§ 18. Hat kein Wahlwerber eine Mehrheit im Sinn des § 17 erster Satz für sich, so findet am dritten Sonntag nach dem ersten Wahlgang, für den Fall, daß der erste Wahlgang nicht an einem Sonntag durchgeführt wurde, am vierten Sonntag nach dem ersten Wahlgang, ein zweiter Wahlgang zwischen jenen beiden Wahlwerbern statt, die im ersten Wahlgang die meisten gültigen Stimmen erhalten haben (engere Wahl). Bei gleicher Stimmenanzahl entscheidet das vom Bundeswahlleiter zu ziehende Los, wer in die engere Wahl einzubeziehen ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12014540","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 19","id":"NOR12017074","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 19. (1) Die Bundeswahlbehörde hat die Vornahme einer engeren Wahl mindestens achtzehn Tage vorher durch Kundmachung im ,Amtsblatt zur Wiener Zeitung' anzuordnen. Als Wahltag ist von der Bundeswahlbehörde ein Sonntag oder ein anderer öffentlicher Ruhetag zu bestimmen. Die Kundmachung hat die Namen der in die engere Wahl gekommenen Wahlwerber mit dem Beifügen zu enthalten, daß bei der engeren Wahl gültigerweise nur für einen der beiden Wahlwerber Stimmen abgegeben werden können.
-(2) Die Kundmachung nach Abs. 1 ist in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag, zu verlautbaren.
+§19. (1) Die Bundeswahlbehörde hat die Vornahme einer engeren Wahl spätestens am elften Tag nach dem Wahltag durch Kundmachung im „Amtsblatt zur Wiener Zeitung“ anzuordnen. Die Kundmachung hat die Namen der in die engere Wahl gekommenen Wahlwerber mit dem Beifügen zu enthalten, daß beim zweiten Wahlgang gültigerweise nur für einen der beiden Wahlwerber Stimmen abgegeben werden können.
+(2) Die Kundmachung nach Abs.1 ist in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag zu verlautbaren. Darüber hinaus hat die Bundeswahlbehörde eine telefonische Abfrage im Weg eines Tonbanddienstes zu ermöglichen, welcher zu entnehmen ist, ob ein zweiter Wahlgang angeordnet wurde und gegebenenfalls welche Wahlwerber in die engere Wahl gekommen sind. Die Verlautbarung kann zusätzlich im Weg des Internet erfolgen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12013153","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
@@ -209,9 +249,9 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 - 5. ein Wähler durch Verkehrsstörungen oder sonstige zwingende Umstände an der Erfüllung seiner Wahlpflicht verhindert ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12014542","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 24","id":"NOR12017075","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 24. (1) Die Vorschriften der §§ 122, 123, 124 und 125 NRWO (schriftliche Anbringen und Sofortmeldungen, Fristen, Wahlkosten, Gebührenfreiheit) sind auf die Wahl des Bundespräsidenten anzuwenden.
+§ 24. (1) Die Bestimmungen der §§ 122 bis 126 NRWO sind auf die Wahl des Bundespräsidenten anzuwenden.
 (2) Soweit Termine, die in der NRWO festgesetzt sind, auch im Verfahren für die Wahl des Bundespräsidenten zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 6 NRWO.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
@@ -221,9 +261,9 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 § 26. Mit der Wahl des Bundespräsidenten darf eine andere Wahl oder eine Volksabstimmung nicht verbunden werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12014543","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 27","id":"NOR12017076","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
-§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5 und 10 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 24 bezüglich der Wahlkosten im Einvernehmen mit dem Bundesminister für Finanzen betraut. Die Vollziehung des § 24 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a, 7 Abs. 6 und 10 Abs. 3 bis 9 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 24 bezüglich der Wahlkosten im Einvernehmen mit dem Bundesminister für Finanzen betraut. Die Vollziehung des § 24 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12017077","since":"1998-10-21","amended_by":"BGBl. I Nr. 159/1998"} -->
@@ -231,14 +271,11 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 § 28. Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12014544","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"Anl. 1","id":"NOR12017078","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
 
 Anlage 1
---------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12007427","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
@@ -254,6 +291,43 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 <!-- {"label":"Anl. 3","id":"NOR12007428","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
 
 /Dokumente/Bundesnormen/NOR12007428/hauptdokument.img1is.png
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12017079","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+
+Anlage 4
+(Anm.: Anlage (Formulare) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR12017080","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+
+Anlage 5
+(Anm.: Anlage (Formulare) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR12017081","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+
+Anlage 6
+Papierfarbe; chamois
+Bitte beachten Sie!
+Eine Stimmabgabe für den zweiten Wahlgang darf mit diesem
+Stimmzettel frühestens am XX. XX. XXXX, spätestens am XX. XX. XXXX
+und überdies nur im Ausland erfolgen.
+Bundespräsidentenwahl XXXX
+Amtlicher Stimmzettel
+für den zweiten Wahlgang
+--------------------------------------------------------------------
+In nebenstehende Rubrik den
+Familiennamen des Wahlwerbers,
+erforderlichenfalls ein weiteres
+Unterscheidungsmerkmal (z. B.
+Vorname, Geburtsjahr, Beruf,
+Wohnort des Wahlwerbers),
+eintragen!
+--------------------------------------------------------------------
+Ob ein zweiter Wahlgang stattfindet und - gegebenenfalls - welche Bewerber in die engere Wahl gekommen sind, erfahren Sie unter der österreichischen Telefonnummer +43XXXXXX, über das Internet (http://XXXXXXX) oder bei Ihrer österreichischen Vertretungsbehörde im Ausland.
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12017082","since":"1998-10-21","amended_by":"BGBl. I Nr. 159/1998"} -->
