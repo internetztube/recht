@@ -302,6 +302,32 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (3) Jeder Schulstufe hat eine Klasse zu entsprechen.
 (4) Die Bestimmungen der Abs. 1 und 2 gelten nicht für die im § 37 Abs. 1 Z. 1 und 2 vorgesehenen Sonderformen.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12118445","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
+
+**Formen der allgemeinbildenden höheren Schulen**
+§ 36. Folgende Formen der allgemeinbildenden höheren Schulen – abgesehen von den Sonderformen (§ 37) – kommen in Betracht:
+  - 1. mit Unter- und Oberstufe:
+    - a) das Gymnasium,
+    - b) das Realgymnasium,
+    - c) das Wirtschaftskundliche Realgymnasium;
+  - 2. nur mit Oberstufe: das Oberstufenrealgymnasium.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12118446","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
+
+**§ 37. Sonderformen der allgemeinbildenden höheren Schulen**
+(1) Sonderformen der allgemeinbildenden höheren Schulen sind:
+- 1. das Aufbaugymnasium und das Aufbaurealgymnasium,
+- 2. das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige,
+- 3. allgemeinbildende höhere Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung,
+- 4. allgemeinbildende höhere Schulen für Körperbehinderte.
+(2) Das Aufbaugymnasium und das Aufbaurealgymnasium umfassen eine vierjährige Oberstufe; eine einjährige Übergangsstufe kann eingerichtet werden. Sie sind vornehmlich für Schüler bestimmt, die nach erfolgreichem Abschluß der acht Schulstufen der Volksschule das Bildungsziel einer allgemeinbildenden höheren Schule erreichen wollen. Bei größeren Altersunterschieden sind gesonderte Klassen zu führen.
+(3) Das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige umfassen neun Semester. Sie haben die Aufgabe, Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer allgemeinbildenden höheren Schule zu führen.
+(4) Für Beamte und Vertragsbedienstete in Unteroffiziersfunktion sowie für Wehrpflichtige, die den Wehrdienst als Zeitsoldat leisten, kann an der Theresianischen Militärakademie ein Realgymnasium für Berufstätige in einer gegenüber dem im Abs. 3 genannten Ausmaß verringerten Dauer geführt werden.
+(5) Unter Berücksichtigung der musischen oder der sportlichen Ausbildung können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden. Der Ausbildungsgang umfaßt dieselbe Anzahl von Schulstufen wie die entsprechenden im § 36 genannten Formen, sofern nicht eine Verlängerung zur Erreichung des angestrebten Bildungszieles erforderlich ist.
+(6) Für körperbehinderte Schüler können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12118447","since":"1989-09-01"} -->
 
@@ -311,6 +337,17 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (3) Höhere Internatsschulen können auch als Werkschulheime geführt werden, wobei der Bildungsgang gegenüber dem im § 35 vorgesehenen Ausmaß bis zu einem Schuljahr verlängert werden kann.
 (4) Die Höheren Internatsschulen können auch als Anstalten für Knaben oder als Anstalten für Mädchen geführt werden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 327/1988)
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12118449","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
+
+**Aufnahmsvoraussetzungen**
+§ 40. (1) Die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen.
+(2) Schüler der Hauptschule, deren Jahreszeugnis für die 1., 2. oder 3. Klasse den Vermerk enthält, daß sie im nächsten Unterrichtsjahr in den leistungsdifferenzierten Pflichtgegenständen die höchste Leistungsgruppe zu besuchen haben, und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, zu Beginn des folgenden Schuljahres in die 2., 3. bzw. 4. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes, BGBl. Nr 139/1974). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird.
+(3) Schüler der Hauptschule, deren Jahreszeugnis für die 4. Klasse in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut“ und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, am Beginn des folgenden Schuljahres in die 5. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerber, die diese Voraussetzungen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird.
+(4) Schüler der Volksschuloberstufe haben vor Aufnahme in die allgemeinbildende höhere Schule eine Aufnahmsprüfung abzulegen.
+(5) Die Aufnahme in die Übergangsstufe eines Oberstufenrealgymnasiums setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Bei erfolgreichem Abschluß der Übergangsstufe entfällt die Ablegung einer Aufnahmsprüfung in die 5. Klasse des Oberstufenrealgymnasiums.
+(6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in das Realgymnasium für Berufstätige an der Theresianischen Militärakademie gemäß § 37 Abs. 4 gelten neben den dort genannten Voraussetzungen die Voraussetzungen für die Aufnahme in ein Oberstufenrealgymnasium sinngemäß. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12118450","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
@@ -326,6 +363,21 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (1) Der Unterricht in den Klassen der allgemeinbildenden höheren Schulen ist durch Fachlehrer zu erteilen.
 (2) Für jede allgemeinbildende höhere Schule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12118454","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
+
+§ 45. Allgemeinbildende höhere Bundesschulen.
+(1) Die öffentlichen allgemeinbildenden höheren Schulen sind als „Allgemeinbildende höhere Bundesschulen“ zu bezeichnen.
+(2) Die einzelnen Formen und Sonderformen der allgemeinbildenden höheren Bundesschulen haben folgende Bezeichnungen zu führen:
+Bundesgymnasium,
+Bundesrealgymnasium,
+Wirtschaftskundliches Bundesrealgymnasium,
+Bundes-Oberstufenrealgymnasium,
+Bundes-Aufbaugymnasium und Bundes-Aufbaurealgymnasium,
+Bundesgymnasium für Berufstätige, Bundesrealgymnasium für Berufstätige und Wirtschaftskundliches Bundesrealgymnasium für Berufstätige.
+(3) Die öffentlichen Höheren Internatsschulen führen die Bezeichnung „Höhere Internatsschulen des Bundes (Bundeserziehungsanstalten)“. Werden sie als Werkschulheim geführt, so führen sie die Bezeichnung „Bundeswerkschulheim“. Bei Bundeswerkschulheimen kann überdies die handwerkliche Fachrichtung angeführt werden, die an der Schule unterrichtet wird.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1988)
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12118456","since":"1987-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
@@ -770,7 +822,7 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
 - 3. § 4 Abs. 4 und § 8a Abs. 3 des Schulorganisationsgesetzes finden keine Anwendung.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161641","since":"1983-09-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161640","since":"1993-09-01"} -->
 
 **Artikel VI**
 **(Anm.: aus BGBl. Nr. 365/1982, zu BGBl. Nr. 242/1962)**
