@@ -13,15 +13,16 @@ language_status: "official"
 # Grundbuchsumstellungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12039921","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40045663","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
 
 **1. Abschnitt**
 **ALLGEMEINE BESTIMMUNGEN**
 § 1. (1) Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten die Umstellung des Grundbuchs auf automationsunterstützte Datenverarbeitung (§ 2 Abs. 1) nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit für bestimmte Gerichte mit Verordnung anzuordnen. Für die Landtafel und für das Eisenbahnbuch kann diese Anordnung gesondert getroffen werden.
 (2) Auf das umgestellte Grundbuch sind die geltenden gesetzlichen Bestimmungen nur anzuwenden, soweit im zweiten Abschnitt nichts anderes bestimmt wird.
+(3) Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit die Umstellung der Urkundensammlung auf automationsunterstützte Datenverarbeitung (§ 2 Abs. 3) nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit mit Verordnung anzuordnen; in der Verordnung ist der räumliche, zeitliche und sachliche Anwendungsbereich der Umstellung sowie die Art der Erfassung und Speicherung der Urkunden zu bestimmen. Auf die umgestellte Urkundensammlung sind die geltenden gesetzlichen Bestimmungen nur anzuwenden, soweit im zweiten Abschnitt nichts anderes bestimmt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12039922","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40045664","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
 
 **2. Abschnitt**
 **BESTIMMUNGEN FÜR DAS UMGESTELLTE GRUNDBUCH**
@@ -29,6 +30,7 @@ language_status: "official"
 § 2. (1) Das Hauptbuch ist nur durch Speicherung der Eintragungen in einer Datenbank zu führen und mit dem Grundstücksverzeichnis des Grundsteuer- oder Grenzkatasters zu verknüpfen (Grundstücksdatenbank).
 (2) Die Benützungsarten der Grundstücke sind nicht als Grundbuchseintragung zu führen. Mit den Eintragungen des Hauptbuchs sind jedoch die Eintragungen des Grundsteuer- oder Grenzkatasters über die Benützungsarten, das Flächenausmaß und die Anschrift der Grundstücke wiederzugeben.
 (3) Der Bundesminister für Justiz kann durch Verordnung anordnen, daß weitere Eintragungen des Grundsteuer- oder Grenzkatasters mit den Eintragungen des Hauptbuchs wiedergegeben werden, soweit ein berechtigtes Interesse an einer solchen zusätzlichen Information bei der Grundbuchseinsicht besteht und die Führung der Grundstücksdatenbank dadurch nicht unangemessen erschwert wird.
+(4) Die Urkundensammlung (§ 1 GBG) ist nur durch Speicherung der Urkunden in einer Urkundendatenbank zu führen; die Zurückbehaltung von Abschriften (§ 6 Abs. 1 GBG) hat zu unterbleiben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12032128","since":"1981-01-01"} -->
@@ -48,20 +50,20 @@ language_status: "official"
 (2) Die Hilfsverzeichnisse (Grundstücks-, Anschriften- und Personenverzeichnis) sind nur durch Verknüpfung der in der Grundstücksdatenbank gespeicherten Eintragungen des Grundbuchs und des Grundsteuer- oder Grenzkatasters zu führen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12032130","since":"1981-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40045665","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
 
 **Grundbuchsabschriften und Grundbuchseinsicht bei Gericht**
 § 5. (1) An der Stelle von Grundbuchsauszügen sind Abschriften auszufertigen.
-(2) Die Einsicht in das Hauptbuch und die Hilfsverzeichnisse ist durch die Ausfertigung von Abschriften zu gewähren. Auf Verlangen hat der Grundbuchsführer jedoch kurze Mitteilungen über Eintragungen im Hauptbuch oder in Hilfsverzeichnissen mündlich zu erteilen; statt dessen kann auch die Einsicht in Abschriften oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
-(3) Abschriften aus dem Hauptbuch und den Hilfsverzeichnissen sind nur auf Verlangen mit dem Gerichtssiegel zu versehen und zu unterfertigen.
+(2) Die Einsicht in das Hauptbuch, die Urkundensammlung und die Hilfsverzeichnisse ist durch die Ausfertigung von Abschriften zu gewähren. Auf Verlangen hat der Grundbuchsführer jedoch kurze Mitteilungen über Eintragungen im Hauptbuch oder in Hilfsverzeichnissen mündlich zu erteilen; statt dessen kann auch die Einsicht in Abschriften oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
+(3) Abschriften aus dem Hauptbuch, der Urkundensammlung und den Hilfsverzeichnissen sind nur auf Verlangen mit dem Gerichtssiegel zu versehen und zu unterfertigen.
 (4) Abschriften und Mitteilungen aus dem Personenverzeichnis sind den dort eingetragenen Personen über die sie betreffenden Eintragungen zu erteilen. Darüber hinaus sind Abschriften und Mitteilungen aus dem Personenverzeichnis nur denjenigen Personen, die ein rechtliches Interesse daran darlegen, in dem dadurch gerechtfertigten Umfang zu erteilen. Über die Verweigerung der Erteilung einer Abschrift ist mit Beschluß zu entscheiden. Die Anfechtung dieses Beschlusses richtet sich nach den Vorschriften über das Verfahren außer Streitsachen.
-(5) Abschriften (Abs. 1) und Einsicht (Abs. 2) sind auch über Grundbücher zu gewähren, die bei anderen Gerichten geführt werden.
+(5) Abschriften (Abs. 1) und Einsicht (Abs. 2) sowie Abschriften aus der Urkundensammlung sind auch über Grundbücher zu gewähren, die bei anderen Gerichten geführt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40030067","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40045666","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
 
 **Grundbuchsabfrage**
-§ 6. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Abfrage von Eintragungen des Grundbuchs und der Hilfsverzeichnisse mit Ausnahme des Personenverzeichnisses aus der Grundstücksdatenbank mittels automationsunterstützter Datenverarbeitung (Grundbuchsabfrage) befugt.
+§ 6. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Abfrage des Grundbuchs, der Urkundensammlung und der Hilfsverzeichnisse mit Ausnahme des Personenverzeichnisses aus der Grundstücksdatenbank und der Urkundendatenbank mittels automationsunterstützter Datenverarbeitung (Grundbuchsabfrage) befugt.
 (2) Auch zur Abfrage des Personenverzeichnisses sind jedoch befugt:
 - 1. Notare, um als Gerichtskommissär in Verlassenschaftssachen oder als Erbenmachthaber verbücherte Rechte des Erblassers zu ermitteln, und nach Maßgabe des § 7;
 - 1a. Rechtsanwälte, um als Erbenmachthaber verbücherte Rechte des Erblassers zu ermitteln und um Personen, die im Personenverzeichnis eingetragen sind, Abschriften und Mitteilungen über die sie betreffenden Eintragungen zu erteilen;
@@ -221,11 +223,11 @@ language_status: "official"
 (2) Hinsichtlich der Grundstücksdatenbank ist die Betriebsordnung gemäß § 10 Datenschutzgesetz vom Bundesminister für Justiz im Rahmen seines Wirkungsbereiches im Einvernehmen mit dem Bundesminister für Bauten und Technik zu erlassen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12039927","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
+<!-- {"label":"§ 29","id":"NOR40045667","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
 
 **Gebühren**
 § 29. (1) Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
-(2) Für die Grundbuchsabfrage nach den §§ 6 und 7 sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz in sinngemäßer Anwendung des § 47 Abs. 1 Vermessungsgesetz festzusetzen sind.
+(2) Für die Grundbuchsabfrage nach den §§ 6 und 7 aus der Grundstücksdatenbank sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz in sinngemäßer Anwendung des § 47 Abs. 1 Vermessungsgesetz festzusetzen sind.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12032155","since":"1981-01-01"} -->
