@@ -438,56 +438,56 @@ Gebrauchsmusterverletzungen
 (7) Im übrigen gelten für das Feststellungsverfahren die Bestimmungen über das Verfahren vor der Nichtigkeitsabteilung (§ 36).
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12037494","since":"1994-04-01"} -->
+<!-- {"label":"§ 46","id":"NOR40024943","since":"2002-01-01"} -->
 
 VII. GEBÜHREN
 Anmeldegebühr, Veröffentlichungsgebühr, Zuschlagsgebühr
-§ 46. (1) Bei der Anmeldung eines Gebrauchsmusters ist eine Anmeldegebühr von 700 S zu zahlen. Eine Rückzahlung der Anmeldegebühr erfolgt nicht.
-(2) Für die Veröffentlichung eines Gebrauchsmusters ist eine Veröffentlichungsgebühr von 1 000 S zu zahlen.
-(3) Für die beschleunigte Veröffentlichung und Registrierung eines Gebrauchsmusters (§ 27) ist eine Zuschlagsgebühr von 700 S zu zahlen.
+§ 46. (1) Bei der Anmeldung eines Gebrauchsmusters ist eine Anmeldegebühr von 50 € zu zahlen. Eine Rückzahlung der Anmeldegebühr erfolgt nicht.
+(2) Für die Veröffentlichung eines Gebrauchsmusters ist eine Veröffentlichungsgebühr von 72 € zu zahlen.
+(3) Für die beschleunigte Veröffentlichung und Registrierung eines Gebrauchsmusters (§ 27) ist eine Zuschlagsgebühr von 50 € zu zahlen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12037495","since":"1994-04-01"} -->
+<!-- {"label":"§ 47","id":"NOR40024947","since":"2002-01-01"} -->
 
 Jahresgebühren
 § 47. (1) Für jedes Gebrauchsmuster sind für das zweite und jedes weitere Jahr, gerechnet vom letzten Tag des Monats, in den der Anmeldetag fällt, Jahresgebühren zu zahlen. Erfolgt die Veröffentlichung und Registrierung des Gebrauchsmusters erst nach Ablauf eines Jahres, gerechnet vom letzten Tag des Monats, in den der Anmeldetag fällt, so sind nur für die nach der Veröffentlichung und Registrierung liegenden Jahre Jahresgebühren zu zahlen.
 (2) Die Jahresgebühr beträgt
-für das zweite Jahr .................................. 600 S,
-für das dritte Jahr .................................. 900 S,
-für das vierte Jahr .................................. 1 200 S,
-für das fünfte Jahr .................................. 1 500 S,
-für das sechste Jahr ................................. 1 800 S,
-für das siebente Jahr ................................ 2 100 S,
-für das achte Jahr ................................... 2 400 S,
-für das neunte Jahr .................................. 2 700 S,
-für das zehnte Jahr .................................. 3 000 S.
+für das zweite Jahr .................................. 43 €,
+für das dritte Jahr .................................. 65 €,
+für das vierte Jahr .................................. 87 €,
+für das fünfte Jahr .................................. 109 €,
+für das sechste Jahr ................................. 130 €,
+für das siebente Jahr ................................ 152 €,
+für das achte Jahr ................................... 174 €,
+für das neunte Jahr .................................. 196 €,
+für das zehnte Jahr .................................. 218 €.
 (3) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Anmeldetag fällt. Die Jahresgebühren können frühestens drei Monate vor ihrer Fälligkeit gezahlt werden. Sie sind spätestens innerhalb von sechs Monaten nach ihrer Fälligkeit zu zahlen. Bei jeder Zahlung nach Fälligkeit ist neben der Jahresgebühr ein Zuschlag von 20 vH der Jahresgebühr zu zahlen. Der Zuschlag entfällt bei der ersten an das Patentamt zu zahlenden Jahresgebühr.
-(4) Anstelle der jährlichen Zahlung der Jahresgebühren bis einschließlich jener für das fünfte Jahr kann eine Pauschalgebühr von 3 600 S gezahlt werden. Die Fälligkeit dieser Gebühr sowie die Zahlungsfristen hiefür richten sich nach den Bestimmungen, die auf die erste an das Patentamt zu zahlende Jahresgebühr anzuwenden sind (Abs. 1 und 3). Bei Zahlung nach Fälligkeit ist kein Zuschlag zu zahlen.
-(5) Anstelle der jährlichen Zahlung der Jahresgebühren für das sechste bis zehnte Jahr kann eine Pauschalgebühr von 10 800 S gezahlt werden. Die Fälligkeit dieser Gebühr sowie die Zahlungsfristen hiefür richten sich nach den Bestimmungen, die auf die Jahresgebühr für das sechste Jahr anzuwenden sind (Abs. 1 und 3). Bei Zahlung nach Fälligkeit ist neben dieser Pauschalgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
+(4) Anstelle der jährlichen Zahlung der Jahresgebühren bis einschließlich jener für das fünfte Jahr kann eine Pauschalgebühr von 261 € gezahlt werden. Die Fälligkeit dieser Gebühr sowie die Zahlungsfristen hiefür richten sich nach den Bestimmungen, die auf die erste an das Patentamt zu zahlende Jahresgebühr anzuwenden sind (Abs. 1 und 3). Bei Zahlung nach Fälligkeit ist kein Zuschlag zu zahlen.
+(5) Anstelle der jährlichen Zahlung der Jahresgebühren für das sechste bis zehnte Jahr kann eine Pauschalgebühr von 784 € gezahlt werden. Die Fälligkeit dieser Gebühr sowie die Zahlungsfristen hiefür richten sich nach den Bestimmungen, die auf die Jahresgebühr für das sechste Jahr anzuwenden sind (Abs. 1 und 3). Bei Zahlung nach Fälligkeit ist neben dieser Pauschalgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 (6) Die Gebühren nach den Abs. 2, 4 und 5 können von jeder an dem Gebrauchsmuster interessierten Person eingezahlt werden.
 (7) Alle eingezahlten, noch nicht fällig gewordenen Gebühren gemäß Abs. 2, 4 und 5 werden zurückerstattet, wenn auf das Gebrauchsmuster verzichtet wird oder wenn es sonst vor Fälligkeit in Wegfall kommt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12037496","since":"1994-04-01"} -->
+<!-- {"label":"§ 48","id":"NOR40024949","since":"2002-01-01"} -->
 
 Verfahrensgebühren
 § 48. (1) Die Gebühren betragen für:
-1. die Beschwerde (§ 35) ....................... 900 S;
+1. die Beschwerde (§ 35) ....................... 65 €;
 2. jeden vor der Nichtigkeitsabteilung zu
-verhandelnden Antrag ........................ 2 900 S;
-3. die Berufung (§ 37) ......................... 4 400 S;
+verhandelnden Antrag ........................ 210 €;
+3. die Berufung (§ 37) ......................... 319 €;
 4. den Antrag auf Eintragung des
 Vorbenützerrechtes (§ 5 Abs. 5), auf
 Übertragung unter Lebenden (§ 10), auf
 Eintragung einer Lizenz oder einer
 Lizenzübertragung oder auf eine der sonst
 im § 32 Abs. 1 vorgesehenen Eintragungen in
-das Gebrauchsmusterregister ................. 800 S;
+das Gebrauchsmusterregister ................. 58 €;
 5. den Antrag auf Eintragung einer
-Streitanmerkung (§ 32 Abs. 3) ............... 330 S.
+Streitanmerkung (§ 32 Abs. 3) ............... 23 €.
 (2) Die unter Abs. 1 Z 1 bis 5 festgesetzten Gebühren sind für jede Anmeldung und für jedes Gebrauchsmuster zu zahlen, die Gegenstand der Beschwerde, der Berufung oder des Antrages sind.
 (3) Die Beschwerdegebühr (Abs. 1 Z 1) ist zurückzuerstatten, wenn die Beschwerde im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Von den im Abs. 1 unter Z 2 und 3 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabteilung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zur mündlichen Verhandlung gekommen ist. Von den im Abs. 1 Z 4 und 5 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der Antrag vor der Beschlußfassung zurückgezogen wird.
-(4) Mit Verordnung können besondere Gebühren für amtliche Veröffentlichungen, Beglaubigungen, Registerauszüge, Gebrauchsmusterurkunden, Prioritätsbelege und Amtszeugnisse festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 330 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzs (Anm.: richtig: Patentgesetzes) 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
+(4) Mit Verordnung können besondere Gebühren für amtliche Veröffentlichungen, Beglaubigungen, Registerauszüge, Gebrauchsmusterurkunden, Prioritätsbelege und Amtszeugnisse festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 23 € nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzs (Anm.: richtig: Patentgesetzes) 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
 (5) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund dieses Bundesgesetzes zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren nicht rechtzeitig gezahlt werden.
 
 ## § 49
