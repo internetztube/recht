@@ -25,7 +25,7 @@ Geltungsbereich
 - c) Ausländer hinsichtlich ihrer Tätigkeiten in diplomatischen oder berufskonsularischen Vertretungen oder in mit diplomatischen Vorrechten ausgestatteten zwischenstaatlichen Organisationen oder in ständigen Vertretungen bei solchen Organisationen oder hinsichtlich ihrer Tätigkeiten als Bedienstete solcher Ausländer;
 - d) Ausländer hinsichtlich ihrer seelsorgerischen Tätigkeiten im Rahmen von gesetzlich anerkannten Kirchen und Religionsgesellschaften;
 - e) Ausländer hinsichtlich ihrer Tätigkeiten als Besatzungsmitglieder von See- und Binnenschiffen, es sei denn, sie üben eine Tätigkeit bei einem Unternehmen mit Sitz im Bundesgebiet aus;
-- f) Ausländer hinsichtlich ihrer Tätigkeiten als Ferialpraktikanten;
+- f) (Anm.: aufgehoben durch BGBl. Nr. 895/1995)
 - g) Ausländer hinsichtlich ihrer Tätigkeiten als Berichterstatter für ausländische Medien in Wort, Ton und Bild für die Dauer ihrer Akkreditierung als Auslandskorrespondenten beim Bundeskanzleramt sowie Ausländer hinsichtlich ihrer für die Erfüllung der Aufgaben dieser Berichterstatter unbedingt erforderlichen Tätigkeiten für die Dauer ihrer Notifikation beim Bundeskanzleramt;
 - h) Ausländer, für die das Bundesgesetz über die Gleichstellung von Südtirolern mit österreichischen Staatsbürgern auf bestimmten Verwaltungsgebieten, BGBl. Nr. 57/1979, gilt, hinsichtlich ihrer Tätigkeit als Außerordentliche Universitätsprofessoren, Universitäts- oder Hochschulassistenten;
 - i) Ausländer hinsichtlich ihrer Tätigkeit als Honorarprofessoren, Gastprofessoren, Lektoren, Instruktoren, Lehrbeauftragte oder Vertragsassistenten an österreichischen Universitäten, an der Akademie der bildenden Künste oder an Kunsthochschulen;
@@ -527,18 +527,18 @@ Datenübermittlung
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
 - 1. wer
-  - a) entgegen dem § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§ 4) erteilt noch eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§ 15) ausgestellt wurde, oder
-  - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne daß für den Ausländer eine Beschäftigungsbewilligung (§ 18 Abs. 1, 4 und 7) erteilt wurde, oder
+  - a) entgegen dem § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§ 4) erteilt noch eine Anzeigebestätigung (§ 3 Abs. 5) oder eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§ 15) ausgestellt wurde, oder
+  - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne daß für den Ausländer eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt wurde, oder
   - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt,
 bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafen von 10 000 S bis zu 60 000 S, im Falle der erstmaligen und weiteren Wiederholung von 20 000 S bis zu 120 000 S, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 20 000 S bis zu 120 000 S, im Falle der erstmaligen und weiteren Wiederholung von 40 000 S bis zu 240 000 S;
 - 2. wer
-  - a) entgegen dem § 3 Abs. 3, 4 und 5 einen Ausländer beschäftigt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
-  - b) entgegen dem § 18 Abs. 3, 5 und 6 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
+  - a) entgegen dem § 3 Abs. 3 und 4 einen Ausländer beschäftigt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen,
+  - b) entgegen dem § 18 Abs. 5 und 6 die Arbeitsleistungen eines Ausländers in Anspruch nimmt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
   - c) entgegen dem § 26 Abs. 1 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer nicht bekanntgibt (Anm.: richtig: bekannt gibt), die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte nicht erteilt oder in die erforderlichen Unterlagen nicht Einsicht gewährt,
   - d) entgegen dem § 26 Abs. 2 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
   - e) entgegen dem § 26 Abs. 3 die Durchführung der Amtshandlung beeinträchtigt, oder
   - f) entgegen dem § 26 Abs. 4 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern die Nachweisung oder die Überprüfung der Identität einer Person, die sich an einem im § 26 Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufgehalten hat, verweigert,
-mit Geldstrafe von 2 000 S bis 30 000 S, im Fall der lit. c bis f von 30 000 S bis 50 000 S;
+mit Geldstrafe von 2 000 S bis 30 000 S, im Fall der lit. c bis f von 30 000 S bis 50 000;
 - 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit einer Geldstrafe von 5 000 S bis 30 000 S;
 - 4. wer
   - a) entgegen dem § 3 Abs. 6 einen Ausländer beschäftigt, ohne den Bescheid über die für seine Beschäftigung erteilte Beschäftigungsbewilligung am Arbeitsplatz zur Einsichtnahme bereitzuhalten, oder
