@@ -36,7 +36,7 @@ language_status: "official"
 § 3. In erster Instanz sind die Landesgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12014949","since":"1996-05-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12017593","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **2. Örtliche Zuständigkeiten**
 **1. Unterabschnitt – Arbeitsrechtssachen**
@@ -44,14 +44,14 @@ language_status: "official"
 - 1. in den Fällen der Z 1 bis 3 auch das Gericht, in dessen Sprengel
   - a) der Arbeitnehmer seinen Wohnsitz oder gewöhnlichen Aufenthalt während des Arbeitsverhältnisses hat oder wo er ihn im Zeitpunkt der Beendigung des Arbeitsverhältnisses hatte,
   - b) das Unternehmen seinen Sitz hat,
-  - c) regelmäßig wenigstens ein Teil der Arbeit zu leisten ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu leisten war;
+  - c) regelmäßig wenigstens ein Teil der Arbeit zu leisten ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu leisten war,
   - d) das Entgelt zu zahlen ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu zahlen war oder
   - e) bei grenzüberschreitender Entsendung oder Arbeitskräfteüberlassung aus EWR-Mitgliedstaaten die Arbeit zu leisten ist oder war hinsichtlich der sich aus dem Arbeitsverhältnis während der Dauer der Arbeitsleistung in Österreich ergebenden Ansprüche;
 - 2. in den Fällen der Z 4 nur das Gericht, in dessen Sprengel
   - a) die juristische Person ihren Sitz hat,
   - b) die Ruhegenüsse oder sonstigen Leistungen auszuzahlen sind oder
   - c) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
-- 3. in den Fällen der Z 5, 5a und 6 nur das Gericht, in dessen Sprengel
+- 3. in den Fällen der Z 5 und 6 nur das Gericht, in dessen Sprengel
   - a) die Bauarbeiter-Urlaubskasse beziehungsweise die Gehaltskasse ihren Sitz oder
   - b) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
 (2) Das Wahlrecht des Klägers nach Abs. 1 besteht auch in den Fällen, in denen die Rechtsstreitigkeit von einer im § 52 genannten Person geführt wird.
@@ -720,7 +720,7 @@ Verfahrensvereinfachungen
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12016573","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 65","id":"NOR12017594","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
@@ -731,7 +731,7 @@ Verfahrensvereinfachungen
 - 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, § 30 BPGG, Z 6 bis 8);
 - 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
 - 7. Ansprüche auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
-- 8. Ansprüche auf Sonderruhegeld nach dem Nachtschwerarbeitsgesetz (NSchG), BGBl. Nr. 473/1992, auf Karenzgeld, auf Teilzeitbeihilfe, auf Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe und auf Wiedereinstellungsbeihilfe nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, und auf Teilzeitbeihilfe nach dem Betriebshilfegesetz (BHG), BGBl. Nr. 359/1982.
+- 8. Ansprüche auf Sonderruhegeld nach dem Nachtschwerarbeitsgesetz (NSchG), BGBl. Nr. 473/1992, auf Karenzgeld, auf Teilzeitbeihilfe, auf Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe und auf Wiedereinstellungsbeihilfe nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, und auf Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG
 (2) Unter den Abs. 1 fallen auch Klagen auf Feststellung. Als Feststellung eines Rechtsverhältnisses oder Rechts gilt auch diejenige, daß eine Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist (§ 367 Abs. 1 ASVG).
 
 ## § 66
