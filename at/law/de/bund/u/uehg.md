@@ -13,17 +13,18 @@ language_status: "official"
 # Überbrückungshilfengesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40022418","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40060090","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-Artikel I
-§ 1. (1) Scheidet ein Bundesbediensteter des Dienststandes, der von der Arbeitslosenversicherungspflicht gemäß § 1 Abs. 2 lit. a oder b des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, ausgenommen ist, nach dem Inkrafttreten dieses Bundesgesetzes aus dem Bundesdienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe- oder Versorgungsbezug besteht, so ist ihm auf Antrag für die Zeit, während der er das Arbeitslosengeld erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine Überbrückungshilfe zu gewähren.
-(2) Dem ehemaligen Bundesbediensteten kann auf Antrag nach Ablauf des Zeitraumes, für den ihm die Überbrückungshilfe nach Abs. 1 zusteht, für die Zeit, während der er die Notstandshilfe erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine erweiterte Überbrückungshilfe gewährt werden.
+**ArtikelI**
+§1. (1) Scheidet ein Bundesbediensteter des Dienststandes, der von der Arbeitslosenversicherungspflicht gemäß §1 Abs.2 lit.a oder b des Arbeitslosenversicherungsgesetzes1977 (AlVG), BGBl. Nr.609, ausgenommen ist, nach dem Inkrafttreten dieses Bundesgesetzes aus dem Bundesdienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe- oder Versorgungsbezug besteht, so ist ihm auf Antrag für die Zeit, während der er das Arbeitslosengeld erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine Überbrückungshilfe zu gewähren.
+(2) Dem ehemaligen Bundesbediensteten kann auf Antrag nach Ablauf des Zeitraumes, für den ihm die Überbrückungshilfe nach Abs.1 zusteht, für die Zeit, während der er die Notstandshilfe erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine erweiterte Überbrückungshilfe gewährt werden.
+(3) Wären bei arbeitslosenversicherungspflichtiger Beschäftigung die Voraussetzungen für den Anspruch auf Übergangsgeld gemäß §39a AlVG oder den Pensionsversicherungsanspruch gemäß §34 AlVG erfüllt, so ist an Stelle des Übergangsgeldes eine besondere Überbrückungshilfe und an Stelle des Pensionsversicherungsanspruches gemäß §34 AlVG ein besonderer Pensionsversicherungsanspruch zu gewähren. Soweit die Regelungen für das Übergangsgeld dem Arbeitslosengeld entsprechen, sind auf die besondere Überbrückungshilfe die Regelungen dieses Bundesgesetzes für die Überbrückungshilfe anzuwenden. Soweit die Regelungen für das Übergangsgeld von den Regelungen für das Arbeitslosengeld abweichen, zB hinsichtlich der Anspruchsvoraussetzungen und der Leistungshöhe des Grundbetrages, sind auf die besondere Überbrückungshilfe die Regelungen für das Übergangsgeld anzuwenden.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40022419","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40060091","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-§ 2. (1) Auf die Überbrückungshilfe und die erweiterte Überbrückungshilfe ist, soweit dieses Bundesgesetz nicht Abweichendes bestimmt, das AlVG mit Ausnahme der §§ 1 bis 6, 45, 71 Abs. 1, 74, 75, 77 und 78 anzuwenden, wobei die Überbrückungshilfe dem Arbeitslosengeld und die erweiterte Überbrückungshilfe der Notstandshilfe entspricht.
-(2) Erfüllt der ehemalige Bundesbedienstete zufolge der zu geringen Dauer des letzten öffentlich-rechtlichen Dienstverhältnisses die Anwartschaft im Sinne des § 14 AlVG nicht, so ist bei der Ermittlung der Anwartschaftszeit für die Überbrückungshilfe und bei der Ermittlung der Bezugsdauer der Überbrückungshilfe die Dauer von vorangegangenen arbeitslosenversicherungspflichtigen Beschäftigungen der öffentlichrechtlichen Dienstzeit zuzurechnen.
+§2. (1) Auf die Überbrückungshilfe und die erweiterte Überbrückungshilfe sowie die besondere Überbrückungshilfe und den besonderen Pensionsversicherungsanspruch ist, soweit dieses Bundesgesetz nicht Abweichendes bestimmt, das AlVG mit Ausnahme der §§1 bis 6, 45, 71 Abs.1, 74, 75, 77 und 78 anzuwenden, wobei die Überbrückungshilfe dem Arbeitslosengeld und die erweiterte Überbrückungshilfe der Notstandshilfe sowie die besondere Überbrückungshilfe dem Übergangsgeld und der besondere Pensionsversicherungsanspruch dem Pensionsversicherungsanspruch gemäß §34 AlVG entspricht.
+(2) Erfüllt der ehemalige Bundesbedienstete zufolge der zu geringen Dauer des letzten öffentlich-rechtlichen Dienstverhältnisses die Anwartschaft im Sinne des §14 AlVG nicht, so ist bei der Ermittlung der Anwartschaftszeit für die Überbrückungshilfe und bei der Ermittlung der Bezugsdauer der Überbrückungshilfe die Dauer von vorangegangenen arbeitslosenversicherungspflichtigen Beschäftigungen der öffentlich-rechtlichen Dienstzeit zuzurechnen.
 (3) Soweit den Beziehern von Arbeitslosengeld oder Notstandshilfe Zuschläge und Zuschüsse zu diesen Leistungen gewährt werden, haben auch die Bezieher entsprechender Leistungen nach diesem Bundesgesetz Anspruch auf gleichartige Zuschläge und Zuschüsse.
 
 ## Art. 1 § 3
@@ -49,9 +50,9 @@ Artikel I
 - 2. als Landeslehrer in einem Dienstverhältnis standen, auf das die Bestimmungen des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, oder des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, Anwendung finden.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12094887","since":"1963-07-27"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40060092","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-§ 7. Der Aufwand für die Leistungen nach diesem Bundesgesetz einschließlich der Krankenversicherungsbeiträge ist vom Bund zu tragen. Die im § 6 Z 1 angeführten Fonds, Stiftungen und Anstalten haben dem Bund die für ihre ehemaligen Bediensteten nach diesem Bundesgesetz entstandenen Kosten zu ersetzen.
+§7. Der Aufwand für die Leistungen nach diesem Bundesgesetz einschließlich der Krankenversicherungsbeiträge sowie der Pensionsversicherungsbeiträge für den besonderen Pensionsversicherungsanspruch ist vom Bund zu tragen. Die im §6 Z1 angeführten Fonds, Stiftungen und Anstalten haben dem Bund die für ihre ehemaligen Bediensteten nach diesem Bundesgesetz entstandenen Kosten zu ersetzen.
 
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR12094888","since":"1963-07-27"} -->
