@@ -51,14 +51,14 @@ language_status: "official"
 (6) Als Zigaretten oder Rauchtabak gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen und die sonstigen Voraussetzungen des Abs. 2 oder 3 erfüllen. Erzeugnisse, die keinen Tabak enthalten, gelten nicht als Tabakwaren, wenn sie ausschließlich medizinischen Zwecken dienen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054939","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40007716","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
 - 1. für Zigaretten,
-  - a) wenn die Tabaksteuerschuld nach dem 31. Mai 1996 und vor dem 1. Jänner 1997 entsteht, 246 S je 1 000 Stück und 41,5% des Kleinverkaufspreises (§ 5), mindestens aber 740 S je 1 000 Stück;
-  - b) wenn die Tabaksteuerschuld nach dem 31. Dezember 1996 entsteht, 246 S je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 825 S je 1 000 Stück;
-- 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises;
+  - a) wenn die Tabaksteuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2001 entsteht, 255 S je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 825 S je 1 000 Stück;
+  - b) wenn die Tabaksteuerschuld nach dem 31. Dezember 2000 entsteht, 263 S je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 896 S je 1 000 Stück;
+- 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 450 S je 1 000 Stück;
 - 3. für Feinschnitt 47% des Kleinverkaufspreises;
 - 4. für anderen Rauchtabak 34% des Kleinverkaufspreises.
 (2) Für Zigaretten wird der stückbezogene Steueranteil je begonnene 9 cm Länge, Filter und Mundstück nicht inbegriffen, des Tabakstrangs erhoben.
