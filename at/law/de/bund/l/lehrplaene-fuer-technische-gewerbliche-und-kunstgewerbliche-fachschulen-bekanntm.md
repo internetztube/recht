@@ -81,10 +81,9 @@ Musikinstrumentenbau (Anlagen 1C und 1C.1.6)
 - 56. bis 62. (Anm.: aufgehoben durch BGBl. II Nr. 374/1999)
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12111948","since":"1996-09-01","amended_by":"BGBl. Nr. 281/1996"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40041941","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
 
-§ 2. (1) Die Landesschulräte werden ferner ermächtigt, zusätzliche Lehrplanbestimmungen für die unverbindlichen Übungen „Chorgesang“ und „Orchesterübungen“ zu erlassen sowie für die unverbindliche Übung „Leibesübungen“ das genaue Stundenausmaß für die einzelnen Klassen festzulegen.
-(2) Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz nach den regionalen Gegebenheiten zu erlassen.
+§ 2. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz nach den regionalen Gegebenheiten zu erlassen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12106769","since":"1993-09-01","amended_by":"BGBl. Nr. 702/1993"} -->
@@ -93,7 +92,7 @@ Musikinstrumentenbau (Anlagen 1C und 1C.1.6)
 Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 224/1965 (Anm.: richtig: BGBl. Nr. 244/1965), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 518/1993, wurden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 dieses Bundesgesetzes erfaßt sind, im Einvernehmen mit dem Bundeskanzler in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel der Lehrpläne angeführten Lehrverpflichtungsgruppe eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des genannten Bundesgesetzes erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR40002026","since":"1999-10-01","amended_by":"BGBl. II Nr. 374/1999"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR40041942","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 **Artikel III**
 § 1. (1) Diese Verordnung tritt mit Ausnahme der Lehrpläne für den Religionsunterricht für die 1. Klasse mit 1. September 1986, die
@@ -113,6 +112,11 @@ Zugleich tritt Artikel I § 2 außer Kraft.
 (5) Artikel I § 1 sowie die Anlagen 1B.5.6, 1B.5.7, 1D, 1E, 4A, 4A.1.1, 4A.1.2, 4A.1.3, 2B.5.1, 2B.5.2, 2B.5.3 und 2B.5.4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 374/1999 treten wie folgt in Kraft bzw. außer Kraft:
 - 1. Artikel I § 1 sowie die Anlagen 1B.5.6, 1B.5.7, 1D und 1E treten mit 1. September 1999 in Kraft,
 - 2. die Anlagen 4A, 4A.1.1, 4A.1.2, 4A.1.3, 2B.5.1, 2B.5.2, 2B.5.3 und 2B.5.4 dieser Verordnung treten mit Ablauf des 31. August 1999 außer Kraft.
+(6) Artikel I § 1 und § 2 sowie die Anlagen 1A, 1A.1.1, 1A.1.2, 1A.1.3, 1A.1.4, 1A.2.1, 1A.2.2, 1A.2.3, 1A.3.1, 1A.3.2, 1A.4.1, 1A.4.2, 1A.4.3, 1A.6.1, 1A.6.2, 1A.6.3, 1A.6.4, 1A.6.5, 1A.6.6, 1A.6.7, 1B.2.1, 1B.5.1, 1B.5.2, 1B.5.3, 1B.5.4, 1B.5.5, 1B.5.6, 1B.5.7, 1C.1.1, 1C.1.2, 1C.1.3, 1C.1.4, 1C.1.5, 1C.1.6, 1C.1.7, 1C.1.8, 1C.1.9, 1C.2.1, 1C.2.2, 1C.2.3, 1C.2.4, 1C.2.5, 1C.2.6, 2C.1.1, 1D, 1E, 2E, 3A, 3A.2.1, 3A.3.1, 3A.3.2, 3A.3.3, 3A.3.5, 3A.4.1, 3A.4.2, 3A.5.1 und 3C.1.1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 treten wie folgt in bzw. außer Kraft:
+- 1. Artikel I § 1 tritt mit 1. September 2003 in Kraft;
+- 2. Artikel I § 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 3. die Anlagen 1A, 1A.1.1, 1A.1.2, 1A.1.3, 1A.1.4, 1A.2.1, 1A.2.2, 1A.3.1, 1A.3.2, 1A.4.1, 1A.4.2, 1A.4.3, 1A.6.1, 1A.6.2, 1A.6.4, 1A.6.5, 1A.6.6, 1A.6.7, 1B.5.2, 1B.5.3, 1B.5.4, 1B.5.5, 1B.5.6, 1B.5.7, 1C.1.1, 1C.1.2, 1C.1.3, 1C.1.4, 1C.1.5, 1C.1.6, 1C.1.8, 1C.1.9, 1C.2.2, 1C.2.3, 1C.2.4, 1C.2.6, 1D und 1E treten mit 1. September 2003 in Kraft;
+- 4. die Anlagen 1A.2.3, 1A.6.3, 1B.2.1, 1B.5.1, 1C.1.7, 1C.2.1, 1C.2.5, 2C.1.1, 2E, 3A, 3A.2.1, 3A.3.1, 3A.3.2, 3A.3.3, 3A.3.5, 3A.4.1, 3A.4.2, 3A.5.1 und 3C.1.1 treten mit Ablauf des 31. August 2003 außer Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12110853","since":"1995-09-01","amended_by":"BGBl. Nr. 664/1995"} -->

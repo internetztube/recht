@@ -32,12 +32,12 @@ language_status: "official"
 - 2. Zweisemestriger Vorbereitungslehrgang für Berufstätige für den Eintritt in den III. Jahrgang der Handelsakademie für Berufstätige (Anlage B2B)
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12109923","since":"1994-11-19"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40042027","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
 
-§ 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen für den Erweiterungsbereich nicht erlassen werden, sind diese vom Landesschulrat zu erlassen.
+§ 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40012099","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40042028","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -61,6 +61,7 @@ in Kraft.
 (2) § 1 und § 2, die Abschnitte I, II und V der Anlagen A1 und B1 sowie die Abschnitte I und V der Anlagen A1B, A2, A3, A4, A4B und B2B in der Fassung der Verordnung BGBl. II Nr. 325/2000 treten wie folgt in Kraft:
 - 1. § 1 und § 2, die Abschnitte I und V der Anlagen A1B, A3, A4, A4B und B2B treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. die Abschnitte I, II und V der Anlagen A1 und B1 sowie die Abschnitte I und V der Anlage A2 treten hinsichtlich des I. und II. Jahrganges bzw. hinsichtlich der 1. und 2. Klasse mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und hinsichtlich des III. Jahrganges bzw. der 3. Klasse mit 1. September 2001 in Kraft.
+(3) Die Anlagen A1, A1B, A2, A3, A4, A4B, B1 und B2B dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 treten mit 1. September 2003 in Kraft.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
