@@ -286,23 +286,20 @@ hinsichtlich Nachbarn/Nachbarinnen im Ausland gilt für Staaten, die nicht Vertr
 (2) Die Eigentümer/innen der Liegenschaften, die Betreiber/innen oder ihre Vertreter/innen haben die Kontrollen nach Abs. 1 zu dulden, die zur Durchführung von Kontrollen erforderlichen Auskünfte zu erteilen und erforderliche Unterlagen zur Verfügung zu stellen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40011174","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+<!-- {"label":"§ 23a","id":"NOR40028933","since":"2002-04-01","amended_by":"BGBl. I Nr. 50/2002"} -->
 
 **3. ABSCHNITT**
 **UMWELTVERTRÄGLICHKEITSPRÜFUNG FÜR BUNDESSTRASSEN UND**
 **HOCHLEISTUNGSSTRECKEN**
 **Anwendungsbereich für Bundesstraßen**
 § 23a. (1) Vor Erlassung einer Verordnung gemäß § 4 Abs. 1 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, ist für folgende Vorhaben eine Umweltverträglichkeitsprüfung (§ 1) nach diesem Abschnitt durchzuführen:
-- 1. Neubau von Autobahnen und Schnellstraßen oder ihrer Teilabschnitte, ausgenommen zusätzliche Anschlussstellen,
-- 2. Neubau sonstiger Bundesstraßen oder ihrer Teilabschnitte mit einer durchgehenden Länge von mindestens 10 km,
-- 3. Ausbau einer bestehenden Bundesstraße von zwei auf vier oder mehr Fahrstreifen mit einer durchgehenden Länge von mindestens 10 km,
-- 4. Errichtung einer zweiten Richtungsfahrbahn auf einer durchgehenden Länge von mindestens 10 km.
+- 1. Neubau von Bundesstraßen oder ihrer Teilabschnitte, ausgenommen zusätzliche Anschlussstellen,
+- 2. Ausbau einer bestehenden Bundesstraße von zwei auf vier oder mehr Fahrstreifen mit einer durchgehenden Länge von mindestens 10 km,
+- 3. Errichtung einer zweiten Richtungsfahrbahn auf einer durchgehenden Länge von mindestens 10 km.
 (2) Vor Erlassung einer Verordnung gemäß § 4 Abs. 1 oder 6 des Bundesstraßengesetzes 1971, BGBl. Nr. 286/1971, ist für folgende Vorhaben eine Umweltverträglichkeitsprüfung (§ 1) im vereinfachten Verfahren nach diesem Abschnitt durchzuführen:
-- 1. Neubau von Bundesstraßen und Ausbaumaßnahmen sonstiger Art an Bundesstraßen, wenn ein schutzwürdiges Gebiet der Kategorien A,
-B oder D gemäß Anhang 2 berührt wird und zu erwarten ist, dass unter Berücksichtigung des Ausmaßes und der Nachhaltigkeit der Umweltauswirkungen der schützenswerte Lebensraum (Kategorie B des Anhanges 2) oder der Schutzzweck, für den das schutzwürdige Gebiet (Kategorien A und D des Anhanges 2) festgelegt wurde, wesentlich beeinträchtigt wird; ausgenommen ist die Berührung von schutzwürdigen Gebieten ausschließlich durch Schutzbauten zur Beseitigung von Gefahrenbereichen oder durch auf Grund von Katastrophenfällen, durch die Niveaufreimachung von Eisenbahnkreuzungen oder durch Brückenneubauten bedingte Umlegungen von bestehenden Trassen;
-- 2. Neubau sonstiger Bundesstraßen oder ihrer Teilabschnitte mit einer durchgehenden Länge von mindestens 5 km, wenn eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 15 000 KFZ in einem Prognosezeitraum von fünf Jahren zu erwarten ist;
-- 3. Neubau zusätzlicher Anschlussstellen, wenn die bestehende Bundesstraße in diesem Bereich eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 30 000 KFZ aufweist oder wenn für eine verordnete Bundesstraße in diesem Bereich eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 35 000 KFZ in einem Prognosezeitraum von fünf Jahren zu erwarten ist.
-(3) Bei Vorhaben des Abs. 1 und 2, die die dort festgelegten Schwellenwerte nicht erreichen oder Kriterien nicht erfüllen, die aber mit anderen Vorhaben in einem räumlichen Zusammenhang stehen und mit diesen gemeinsam den jeweiligen Schwellenwert erreichen oder das Kriterium erfüllen, hat die Behörde im Einzelfall festzustellen, ob auf Grund einer Kumulierung der Auswirkungen mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt zu rechnen und daher eine Umweltverträglichkeitsprüfung für das geplante Vorhaben durchzuführen ist. Eine Einzelfallprüfung ist nicht durchzuführen, wenn das beantragte Vorhaben eine Kapazität von weniger als 25% des Schwellenwertes aufweist. Bei der Entscheidung im Einzelfall sind die Kriterien des § 3 Abs. 4 Z 1 bis 3 zu berücksichtigen, § 24 Abs. 3 ist anzuwenden. Die Umweltverträglichkeitsprüfung ist im vereinfachten Verfahren durchzuführen.
+- 1. Ausbaumaßnahmen sonstiger Art an Bundesstraßen, wenn ein schutzwürdiges Gebiet der Kategorien A, B oder D gemäß Anhang 2 berührt wird und zu erwarten ist, dass unter Berücksichtigung des Ausmaßes und der Nachhaltigkeit der Umweltauswirkungen der schützenswerte Lebensraum (Kategorie B des Anhanges 2) oder der Schutzzweck, für den das schutzwürdige Gebiet (Kategorien A und D des Anhanges 2) festgelegt wurde, wesentlich beeinträchtigt wird; ausgenommen ist die Berührung von schutzwürdigen Gebieten ausschließlich durch Schutzbauten zur Beseitigung von Gefahrenbereichen oder durch auf Grund von Katastrophenfällen oder durch Brückenneubauten bedingte Umlegungen von bestehenden Trassen;
+- 2. Neubau zusätzlicher Anschlussstellen, wenn die bestehende Bundesstraße in diesem Bereich eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 30 000 KFZ aufweist oder wenn für eine verordnete Bundesstraße in diesem Bereich eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 35 000 KFZ in einem Prognosezeitraum von fünf Jahren zu erwarten ist;
+- 3. Vorhaben des Abs. 1 Z 2 oder 3 unter 10 km Länge, wenn gemeinsam mit daran unmittelbar anschließenden, noch nicht oder in den letzten zehn Jahren dem Verkehr freigegebenen Teilstücken eine durchgehende Länge von mindestens 10 km erreicht wird.
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"NOR40011175","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
@@ -402,9 +399,9 @@ B oder D gemäß Anhang 2 berührt wird und zu erwarten ist, dass unter Berücks
 - 3. hat die Behörde anschließend eine Ergänzung des Umweltverträglichkeitsgutachtens oder der zusammenfassenden Bewertung zu veranlassen und das Umweltverträglichkeitsgutachten zur öffentlichen Einsichtnahme aufzulegen. § 24e ist mit der Maßgabe anzuwenden, dass die Auflagefrist nur zwei Wochen beträgt.
 
 ## § 24h
-<!-- {"label":"§ 24h","id":"NOR40011185","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+<!-- {"label":"§ 24h","id":"NOR40028934","since":"2002-04-01","amended_by":"BGBl. I Nr. 50/2002"} -->
 
-**Entscheidung**
+**Entscheidung und Nachkontrolle**
 § 24h. (1) Eine Verordnung für Vorhaben, für die gemäß § 23a oder § 23b eine Umweltverträglichkeitsprüfung durchzuführen ist, darf nur erlassen werden, wenn im Hinblick auf eine wirksame Umweltvorsorge zu den anzuwendenden Verwaltungsvorschriften zusätzlich nachstehende Voraussetzungen erfüllt sind:
 - 1. Emissionen von Schadstoffen sind nach dem Stand der Technik zu begrenzen,
 - 2. die Immissionsbelastung zu schützender Güter ist möglichst gering zu halten, wobei jedenfalls Immissionen zu vermeiden sind, die
@@ -417,6 +414,7 @@ B oder D gemäß Anhang 2 berührt wird und zu erwarten ist, dass unter Berücks
 (4) Die für die Entscheidung zur Erlassung der Verordnung wesentlichen Gründe sind schriftlich darzulegen. Ein entsprechendes Schriftstück ist mit den entsprechenden Planunterlagen bei der Behörde und in der Standortgemeinde mindestens acht Wochen zur öffentlichen Einsicht aufzulegen. Diese Auflage ist in geeigneter Form kundzumachen.
 (5) Die für die Erteilung von Genehmigungen im Sinne des § 2 Abs. 3 zuständigen Behörden haben die Abs. 1 und 2 sowie § 17 Abs. 4 und 5 anzuwenden, soweit sie für ihren Wirkungsbereich maßgeblich sind. In diesen Genehmigungsverfahren haben die nach den anzuwendenden Verwaltungsvorschriften und im § 19 Abs. 1 Z 3 bis 6 angeführten Personen Parteistellung mit der Berechtigung, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren wahrzunehmen. Wurde eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren durchgeführt, so können Bürgerinitiativen gemäß § 19 Abs. 4 an den Verfahren als Beteiligte mit dem Recht auf Akteneinsicht teilnehmen. Der wesentliche Inhalt der Entscheidungen sowie die wesentlichen Entscheidungsgründe sind von der Behörde jedenfalls in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen.
 (6) Für die Durchführung von Maßnahmen, die nach den Ergebnissen der Umweltverträglichkeitsprüfung eine Voraussetzung für die Genehmigungsfähigkeit eines Vorhabens bilden, kann das Eigentum an Liegenschaften, die dauernde oder zeitweilige Einräumung, Einschränkung und Aufhebung von dinglichen und obligatorischen Rechten (insbesondere Nutzungs- und Bestandsrechten) an solchen im Wege der Enteignung in Anspruch genommen werden. Dies gilt jedoch nur insoweit, als nicht andere Bundes- oder Landesgesetze eine Enteignung für diesen Zweck vorsehen. Auf Vorhaben des § 23a sind die Bestimmungen der §§ 18 bis 20a des Bundesstraßengesetzes 1971, auf Vorhaben des § 23b die Bestimmungen der §§ 2 und 6 des Hochleistungsstreckengesetzes anzuwenden.
+(7) Die Behörde hat gemeinsam mit den mitwirkenden Behörden das Vorhaben frühestens drei Jahre, spätestens fünf Jahre nach Verkehrsfreigabe daraufhin zu überprüfen, ob bei der Erlassung der Trassenverordnung erfolgte Vorschreibungen erfüllt wurden und ob die Annahmen und Prognosen der Umweltverträglichkeitsprüfung mit den tatsächlichen Auswirkungen des Vorhabens auf die Umwelt übereinstimmen. Die Ergebnisse der Nachkontrolle sind den mitwirkenden Behörden und dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
 
 ## § 24i
 <!-- {"label":"§ 24i","id":"NOR40011187","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
