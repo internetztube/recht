@@ -1554,6 +1554,13 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Bei Anträgen auf die Begünstigung nach § 503 beginnt die Leistung mit dem Ablauf des Monates, in dem der Versicherungsfall eingetreten und die Leistungsvoraussetzungen erfüllt sind, frühestens jedoch ab 1. Mai 1945, auch wenn erst durch eine Begünstigung nach § 502 die Leistungsvoraussetzungen erfüllt sind.
 (3) Wer Begünstigungen nach den §§ 501, 502 Abs. 1 bis 3 und 5 beantragt, hat glaubhaft darzutun, daß ihm aus einem der im § 500 bezeichneten Gründe in seinen sozialversicherungsrechtlichen Verhältnissen ein Nachteil im Sinne der §§ 501 bis 504 erwachsen ist. Zu diesem Zwecke hat er eine Bescheinigung der für seinen Wohnort zuständigen Bezirksverwaltungsbehörde darüber beizubringen, daß der Nachteil durch einen der im § 500 bezeichneten Gründe veranlaßt worden ist. Personen, die nach dem Opferfürsorgegesetz anspruchsberechtigt sind, erbringen den Nachweis durch Vorlage einer Amtsbescheinigung oder eines Opferausweises nach § 4 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, in der letztgeltenden Fassung. Die Bescheinigungen des Landeshauptmannes (Amtsbescheinigungen oder Opferausweise nach § 4 des Opferfürsorgegesetzes) sind für die Versicherungsträger bindend.
 
+## § 506c
+<!-- {"label":"§ 506c","id":"NOR12094107","since":"1988-01-01"} -->
+
+**ABSCHNITT VI**
+**Sonderbestimmung für Zollausschlußgebiete**
+§ 506c. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
+
 ## § 507
 <!-- {"label":"§ 507","id":"NOR12094108","since":"1956-01-01"} -->
 
