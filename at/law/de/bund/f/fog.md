@@ -31,6 +31,26 @@ language_status: "official"
 (7) Der Bundesminister für Wissenschaft und Forschung hat eine Tagung des Österreichischen Rates für Wissenschaft und Forschung mindestens einmal im Jahr und außerdem dann einzuberufen, wenn dies wenigstens ein Drittel der Mitglieder verlangt.
 (8) Zur Beratung einzelner Angelegenheiten, insbesondere zur Beratung bei der Vorbereitung der Teilvoranschläge in Angelegenheiten von Wissenschaft und Forschung sowie des gemäß § 8 zu erstellenden Berichtes der Bundesregierung an den Nationalrat, können weitere Experten beigezogen werden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12120703","since":"1991-07-01"} -->
+
+§ 3. (1) Dem Österreichischen Rat für Wissenschaft und Forschung obliegt:
+- 1. die Beratung bzw. die Erstattung von Vorschlägen an die Bundesregierung in grundsätzlichen Angelegenheiten von Wissenschaft und Forschung, insbesondere hinsichtlich der Festlegung von Förderungsschwerpunkten, der Förderung und der internationalen Kooperation sowie hinsichtlich der Erstellung des Berichtes gemäß § 8 an den Nationalrat,
+- 2. die Beratung bzw. Erstattung von Vorschlägen an die Bundesregierung und die Bundesminister in einzelnen Angelegenheiten von Wissenschaft und Forschung,
+- 3. (Anm.: Aufgehoben durch BGBl. Nr. 407/1991.)
+(2) Dem Österreichischen Rat für Wissenschaft und Forschung sind von den Bundesministerien Gesetz- und Verordnungsentwürfe, die sich mit Angelegenheiten von Wissenschaft und Forschung befassen, zur Begutachtung zu übermitteln.
+(3) Der Österreichische Rat für Wissenschaft und Forschung dient auch zur Beratung der Landesregierungen, wenn er von diesen dazu aufgefordert wird.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12120704","since":"1991-07-01"} -->
+
+§ 4. (Anm.: Aufgehoben durch BGBl. Nr. 407/1991.)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12120705","since":"1991-07-01"} -->
+
+§ 5. (Anm.: Aufgehoben durch BGBl. Nr. 407/1991.)
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12120706","since":"1981-07-25"} -->
 
