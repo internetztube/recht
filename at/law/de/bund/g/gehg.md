@@ -2774,7 +2774,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 89. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12107181","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 90","id":"NOR12107211","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
 
 § 90. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
 (2) Es treten in Kraft:
@@ -2783,6 +2783,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 - 3. § 4 Abs. 7a, § 16 samt Überschrift, § 17 Abs. 5, § 28 Abs. 3, § 30 Abs. 1, § 30b Abs. 2, § 30c Abs. 2, § 38 Abs. 1, § 38a Abs. 1, § 39 Abs. 3, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 73 Abs. 1, § 73a, § 73b Abs. 1, § 74 Abs. 1, § 74b Abs. 1, § 76 Abs. 1, § 76a Abs. 1, § 77 Abs. 1, § 78 Abs. 1, § 79a, § 79b, § 82a Abs. 2, 3 und 5, § 82c Abs. 1, 2 und 5, § 84 Abs. 1, § 84b Abs. 2, § 84c Abs. 1, § 85b Abs. 1, § 85d Abs. 1 und 2, § 85f samt Überschrift, § 86 Abs. 2 und 3 und § 93 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
 - 4. § 60 Abs. 3 in der Fassung des Art. 1 Z 36 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993.
 (3) § 4 Abs. 9, § 12 Abs. 3, § 15 Abs. 2 und 2a, § 19, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 24 Abs. 2, § 55 Abs. 2, § 65 Abs. 2, § 71 Abs. 2, § 71a Abs. 1 und § 73b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
+(4) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Jänner 1994 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12103518","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -3083,13 +3084,17 @@ Artikel XIV
 anzurechnen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12161356","since":"1984-01-01"} -->
+<!-- {"label":"Art. 15","id":"NOR12161562","since":"1993-05-27"} -->
 
-Artikel XV
-(1) (Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes 1956, BGBl. Nr. 54) Durch den Monatsbezug, der für die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung vorgesehen ist, gelten alle Leistungen und Erschwernisse als abgegolten, für die die Beamten der Allgemeinen Verwaltung und in handwerklicher Verwendung, soweit sie sich im Personalstand der Post- und Telegraphenverwaltung befinden, Anspruch auf eine oder mehrere der folgenden Nebengebühren haben:
-- 1. Überstundenvergütung, soweit sie allgemein für Amtsvorstände des ausübenden Post- und Fernmeldedienstes vorgesehen ist (Amtsvorstandspauschale),
-- 2. Erschwerniszulage für Omnibuslenker.
-(2) (Anm.: Zu § 12 PG 1965, BGBl. Nr. 340)
+**Artikel XV**
+**(Verfassungsbestimmung)**
+**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 22 und 90 (ab 20. 7. 1994: § 161), BGBl. Nr. 54/1956)**
+- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
+- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
+- 3. Es treten in Kraft
+  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
+  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
 
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR12161358","since":"1983-09-01"} -->
