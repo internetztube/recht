@@ -561,7 +561,11 @@ des Gehaltes und der ruhegenussfähigen Zulagen
 **Abschnitt V**
 **Todesfallbeitrag, Bestattungskostenbeitrag, Pflegekostenbeitrag**
 **Anspruch auf Todesfallbeitrag**
-§ 38. (1) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+§ 38. (1) Stirbt ein Beamter des Dienststandes, so haben nacheinander Anspruch auf Todesfallbeitrag:
+- a) der überlebende Ehegatte, der am Sterbetag des Beamten mit diesem in häuslicher Gemeinschaft gelebt hat, es sei denn, dass die Gatten nur wegen der Erziehung der Kinder, aus Gesundheitsrücksichten, aus wirtschaftlichen oder ähnlichen nicht in ihren persönlichen Beziehungen gelegenen Gründen abgesondert gelebt haben,
+- b) das Kind, das am Sterbetag des Beamten dessen Haushalt angehört hat. Ist kein anspruchsberechtigtes Kind vorhanden, so ist das Enkelkind anspruchsberechtigt, das am Sterbetag des Beamten dessen Haushalt angehört hat,
+- c) das Kind, das die Kosten der Bestattung ganz oder teilweise bestritten hat. Ist kein anspruchsberechtigtes Kind vorhanden, so ist das Enkelkind anspruchsberechtigt, das die Kosten der Bestattung ganz oder teilweise bestritten hat.
+Der Tod im Monat des Wirksamwerdens der Ruhestandsversetzung ist dem Tod im Dienststand gleichzuhalten.
 (2) Mehreren nebeneinander anspruchsberechtigten Kindern (Enkelkindern) gebührt der Todesfallbeitrag zur ungeteilten Hand.
 (3) Nach einem mehr als drei Jahre abgängigen Beamten besteht unabhängig vom Zeitpunkt des Todes des Beamten kein Anspruch auf Todesfallbeitrag. Es gebührt jedoch statt des Todesfallbeitrages ein Beitrag zur Deckung der Kosten, die durch den Tod des Beamten entstanden sind. Dieser Beitrag darf das Ausmaß des Todesfallbeitrages nicht übersteigen.
 (4) Die Bestimmungen des § 13 Abs. 5 sind sinngemäß anzuwenden.
@@ -724,10 +728,9 @@ angerechnet werden.
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40020651","since":"2001-01-01"} -->
 
-Überleitungsbestimmungen für Leistungsempfänger nach den bisherigen
-pensionsrechtlichen Vorschriften
+**Überleitungsbestimmungen für Leistungsempfänger nach den bisherigen pensionsrechtlichen Vorschriften**
 § 52. (1) Die im Zeitpunkt der Kundmachung der Bundesbahn-Pensionsordnung 1966 nach den bis zu diesem Zeitpunkt geltenden pensionsrechtlichen Bestimmungen bestehenden Ansprüche auf Pensionsversorgung werden durch dieses Bundesgesetz nicht berührt. Die Ruhe- und Versorgungsbezüge, Unterhaltsbeiträge und dergleichen sind, sofern dies für den Anspruchsberechtigten günstiger ist, nach den bis zu diesem Zeitpunkt geltenden pensionsrechtlichen Bestimmungen weiter zu gewähren. Waisen, für die auf Grund der bisher geltenden pensionsrechtlichen Bestimmungen Erziehungsbeiträge gebührt haben und die nach der Bundesbahn-Pensionsordnung 1966 keinen Anspruch auf Waisenversorgung hatten, sind die Erziehungsbeiträge als Waisenversorgungsgenüsse weiter zu gewähren.
-(2) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+(2) Dieses Bundesgesetz ist auf ab 1. Oktober 2000 neu anfallende Ruhe- oder Versorgungsgenüsse anzuwenden. Auf Personen, die am 30. September 2000 Anspruch auf Pensionsversorgung gegen die Österreichischen Bundesbahnen haben, sind die am 30. September geltenden Regelungen über die Pensionsversorgung der Beamten der Österreichischen Bundesbahnen, ihrer Angehörigen und Hinterbliebenen abweichend von § 1 Abs. 1 Z 2 und 3 weiterhin anzuwenden. Abweichend davon gelten die §§ 37 bis 41 dieses Bundesgesetzes sowie § 21 Abs. 3c und 4 des Bundesbahngesetzes 1992, BGBl. Nr. 825, auch für diese Personen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40020653","since":"2000-10-01"} -->
@@ -853,7 +856,7 @@ der Vollpension nicht überschreiten.
 (2) Die §§ 55 bis 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 treten mit 1. Jänner 2001 in Kraft.
 (3) § 64 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/200l tritt mit 1. Jänner 2003 in Kraft.
 (4) § 9 samt Überschrift, § 38 Abs. 1, § 39, § 40 Abs. 1, § 41 Abs. 1, § 52 Abs. 2 und § 62 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 treten mit 1. Jänner 2001 in Kraft.
-(5) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+(5) Ansprüche auf Todesfall- oder Bestattungskostenbeitrag für Todesfälle, die nach dem 31. Dezember 2000 eingetreten sind, können nur bestehen, wenn der Tod im Dienststand eingetreten ist. Ein Pflegekostenbeitrag kann für Todesfälle, die nach dem 31. Dezember 2000 eingetreten sind, nur im Fall des Todes im Dienststand gewährt werden. Auf Todesfälle, die vor dem 1. Jänner 2001 eingetreten sind, sind die §§ 38 bis 41 und die auf sie verweisenden Bestimmungen in der am 31. Dezember 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
