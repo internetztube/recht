@@ -131,19 +131,19 @@ politischer Bezirk;
 (3) Die Bundesanstalt Statistik Österreich hat die Gemeindebogen und Gemeindebestandsbogen den Erhebungsgemeinden auch auf elektronischem Wege unentgeltlich zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40038082","since":"2003-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40047935","since":"2004-01-01","amended_by":"BGBl. II Nr. 564/2003"} -->
 
 Aufwand- und Kostenersatz
 § 9. (1) Die Bundesanstalt Statistik Österreich hat den Erhebungsgemeinden die bei der Mitwirkung an den Erhebungen entstandenen Kosten wie folgt abzufinden:
 - 1. monatlich mit einem Pauschalbetrag für die Mitwirkung bei den Erhebungen gemäß § 4 Abs. 1, der sich aus dem Grundbetrag in der Höhe von 3,58 Euro zuzüglich 0,42 Euro für jeden Beherbergungsbetrieb gemäß § 2 Abs. 1 Z 4 lit. a und b und 0,12 Euro für jeden Beherbergungsbetrieb gemäß § 2 Abs. 1 Z 4 lit. c bis h, Z 5 und 6, bei denen eine Erhebung durchgeführt worden ist, errechnet;
 - 2. für die Mitwirkung bei der Erhebung gemäß § 4 Abs. 2 zusätzlich ein Monatspauschalbetrag gemäß Z 1.
-(2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt "Statistik Österreich" für die Erhebung im Bereich der privaten Beherbergungsbetriebe jährlich einen Kostenersatz in der Höhe von 109 009 Euro zuzüglich der Abfindung der Gemeinden gemäß Abs. 1 für die Mitwirkung an dieser Erhebung.
+(2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt "Statistik Österreich" für die Erhebung im Bereich der privaten Beherbergungsbetriebe jährlich einen Kostenersatz in der Höhe von 112 300 €.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40038084","since":"2003-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40047937","since":"2004-01-01","amended_by":"BGBl. II Nr. 564/2003"} -->
 
 Übergangs- und Schlussbestimmungen
-§ 10. (1) Diese Verordnung tritt abgesehen von Abs. 2 mit 1. Jänner 2003 in Kraft. Sie ist bis 31. Dezember 2003 befristet.
+§ 10. (1) Diese Verordnung tritt mit Ausnahme von Abs. 2 mit 1. Jänner 2004 in Kraft. Die Verordnung tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
 (2) § 17 der Verordnung über statistische Erhebungen auf dem Gebiet des Fremdenverkehrs, BGBl. Nr. 284/1986, in der Fassung BGBl. II Nr. 186/2001 wird wie folgt ergänzt:
 1. In Z 1 durch die Wortfolge "in den Jahren
 2000 bis 2002 .............................. 3,58 Euro"
@@ -151,3 +151,4 @@ Aufwand- und Kostenersatz
 2000 bis 2002 .............................. 0,42 Euro"
 3. In Z 3 durch die Wortfolge "in den Jahren
 2000 bis 2002 .............................. 0,12 Euro"
+(3) § 9 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 564/2003 tritt mit 1. Jänner 2004 in Kraft.
