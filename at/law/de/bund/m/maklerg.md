@@ -207,29 +207,29 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 § 25. Auf Handelsmakler, die die Vermittlung von Warengeschäften im Kleinverkehr besorgen, sind die Bestimmungen über Schlußnoten und Tagebücher nicht anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12038538","since":"1996-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40058539","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 **Besondere Bestimmungen für Versicherungsmakler**
 **Begriff**
 § 26. (1) Versicherungsmakler ist, wer als Handelsmakler Versicherungsverträge vermittelt. Eine bloße Rahmenprovisionsvereinbarung mit einem Versicherer ändert nichts an der Eigenschaft als Versicherungsmakler, ebensowenig eine ständige Betrauung durch den Versicherungskunden.
-(2) Die für Versicherungsmakler geltenden Bestimmungen dieses Bundesgesetzes sind auch auf den anzuwenden, der eine entgeltliche Vermittlungstätigkeit bloß gelegentlich ausübt.
+(2) Die für Versicherungsmakler geltenden Bestimmungen dieses Bundesgesetzes sind auch auf den anzuwenden, der eine entgeltliche Vermittlungstätigkeit bloß gelegentlich ausübt. Weiters sind sie anzuwenden, solange ein Versicherungsvermittler den Versicherungskunden nicht darüber informiert hat, dass er nicht als Versicherungsmakler tätig ist.
 (3) Soweit die §§ 43 ff. des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, anzuwenden sind, ist dieses Bundesgesetz auf die dort geregelten Fragen nicht anzuwenden.
 (4) Die Bestimmungen über Schlußnoten und Tagebücher sind auf den Versicherungsmakler nicht anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12038539","since":"1996-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40058540","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 **Doppeltätigkeit mit überwiegender Interessenwahrung; Vermittlungspflicht**
 § 27. (1) Der Versicherungsmakler hat trotz Tätigkeit für beide Parteien des Versicherungsvertrags überwiegend die Interessen des Versicherungskunden zu wahren.
-(2) Der Versicherungsmakler hat gegenüber dem Versicherungskunden die Pflicht, sich nach Kräften um die Geschäftsvermittlung zu bemühen.
+(2) Der Versicherungsmakler hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen und sich nach Kräften um die Geschäftsvermittlung zu bemühen.
 (3) Der Versicherungsmakler ist mangels abweichender Vereinbarung mit dem Versicherer nicht befugt, Erklärungen und Zahlungen des Versicherungskunden für den Versicherer rechtswirksam entgegenzunehmen. § 2 Abs. 2 bleibt unberührt. Er hat kein Aufrechnungs- oder Zurückbehaltungsrecht an Zahlungen, die er für den Versicherungskunden oder für den Versicherer entgegennimmt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12038540","since":"1996-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40058541","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 **Wahrung der Interessen des Versicherungskunden**
 § 28. Die Interessenwahrung gemäß § 3 Abs. 1 und Abs. 3 und gemäß § 27 Abs. 1 umfaßt die Aufklärung und Beratung des Versicherungskunden über den zu vermittelnden Versicherungsschutz sowie insbesondere auch folgende Pflichten des Versicherungsmaklers:
-- 1. Erstellung einer angemessenen Risikoanalyse und eines angemessenen Deckungskonzepts;
+- 1. Erstellung einer angemessenen Risikoanalyse und eines angemessenen Deckungskonzeptes sowie Erfüllung der Dokumentationspflicht gemäß § 137g GewO 1994;
 - 2. Beurteilung der Solvenz des Versicherers im Rahmen der einem Makler zugänglichen fachlichen Informationen;
 - 3. Vermittlung des nach den Umständen des Einzelfalls bestmöglichen Versicherungsschutzes, wobei sich die Interessenwahrung aus sachlich gerechtfertigten Gründen auf bestimmte örtliche Märkte oder bestimmte Versicherungsprodukte beschränken kann, sofern der Versicherungsmakler dies dem Versicherungskunden ausdrücklich bekanntgibt;
 - 4. Bekanntgabe der für den Versicherungskunden durchgeführten Rechtshandlungen sowie Aushändigung einer Durchschrift der Vertragserklärung des Versicherungskunden, sofern sie schriftlich erfolgte; Aushändigung des Versicherungsscheins (Polizze) sowie der dem Vertrag zugrundeliegenden Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie;
@@ -257,6 +257,11 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 
 **Abrechnung und Fälligkeit**
 § 31. Die Abrechnung der Provisionsansprüche durch den Versicherer hat längstens einen Monat nach der Entstehung des Provisionsanspruchs zu erfolgen. Die Fälligkeit tritt an dem Tag ein, an dem die Abrechnung erfolgt oder spätestens zu erfolgen hat.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40058542","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+
+§ 31a. Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte, bei einem Kreditinstitut geführte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 KO und § 21 AO. Vom Makler entgegengenommene Barbeträge sind unverzüglich auf diese Kundenkonten einzuzahlen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12038544","since":"1996-07-01"} -->
