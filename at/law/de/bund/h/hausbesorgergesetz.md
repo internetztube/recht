@@ -138,6 +138,12 @@ Dienstverhinderung
 
 § 14a. Die Bestimmungen des Artikels I, Abschnitt 1, § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 3, 4, 5, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG) sind anzuwenden.
 
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR12096152","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+§14b. (1) Für die Dauer der Beschäftigungsverbote gemäß §3 Abs.1 und 3 und des §5 Abs.1 des Mutterschutzgesetzes, BGBl. Nr.221/1979, und eines Karenzurlaubes gemäß den §§15, 15a, 15b und 15d MSchG und den §§2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr.651/1989, entfällt der Entgeltanspruch nach §§7 und 12 und der Anspruch auf Materialkostenersatz gemäß §8.
+(2) Für die Dauer einer Freistellung nach §117 ArbVG und der erweiterten Bildungsfreistellung nach §119 ArbVG entfällt der Anspruch auf Materialkostenersatz gemäß §8. Der Anspruch auf Entgelt richtet sich nach den Bestimmungen der §§117 bis 119 ArbVG.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12096153","since":"1984-01-01","amended_by":"BGBl. Nr. 81/1983"} -->
 
@@ -150,6 +156,14 @@ Dienstverhinderung
 
 **Anderweitige Beschäftigung**
 § 16. Dem Hausbesorger ist es gestattet, wenn nichts anderes schriftlich vereinbart worden ist, einen anderen Beruf auszuüben.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12096155","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Vertretung**
+§17. (1) Ist der Hausbesorger verhindert, seinen Obliegenheiten nachzukommen, so hat er auf seine Kosten für eine Vertretung durch eine andere geeignete Person zu sorgen. Dies gilt solange nicht, als der Hausbesorger infolge einer plötzlich auftretenden Dienstverhinderung durch Krankheit oder Unfall dieser Pflicht nicht nachzukommen vermag; hiedurch wird jedoch eine besondere Pflicht des Hauseigentümers, für einen solchen Fall im voraus vorzusorgen, nicht begründet.
+(2) In den Fällen der Dienstverhinderung wegen Krankheit oder Unfall (§14), des Urlaubes (§15) und der Bildungsfreistellung gemäß §118 ArbVG hat der Hauseigentümer dem Hausbesorger die Kosten für die Vertretung bis zum Höchstausmaß des dem Hausbesorger sonst für diesen Zeitraum gebührenden durchschnittlichen Monatsbruttoentgelts zu ersetzen.
+(3) Für die Dauer der Beschäftigungsverbote gemäß §§3 bis 5 Abs.1 MSchG und des Karenzurlaubes (§§15, 15a, 15b und 15d MSchG und §§2, 5 und 9 EKUG), der Freistellung nach §117 ArbVG und der erweiterten Bildungsfreistellung nach §119 ArbVG hat der Hauseigentümer auf seine Kosten für eine Vertretung zu sorgen. Der Anspruch des Hausbesorgers auf Beibehaltung der Dienstwohnung bleibt unberührt. Vereinbarungen mit dem Hausbesorger über Tätigkeiten, die mit der Dienstwohnung in unmittelbarem Zusammenhang stehen, sind für Zeiten des Karenzurlaubes, der Freistellung nach §117 ArbVG und der erweiterten Bildungsfreistellung nach §119 ArbVG zulässig.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12096156","since":"1970-07-01"} -->
