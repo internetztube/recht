@@ -1456,17 +1456,22 @@ Betrügerische Krida
 (2) Der Gläubiger, der den Schuldner zur Sicherstellung oder Zahlung einer ihm zustehenden Forderung verleitet oder die Sicherstellung oder Zahlung annimmt, ist nach Abs. 1 nicht zu bestrafen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12029705","since":"1982-07-01","amended_by":"BGBl. Nr. 205/1982"} -->
+<!-- {"label":"§ 159","id":"NOR40009471","since":"2000-08-01","amended_by":"BGBl. I Nr. 58/2000"} -->
 
-Fahrlässige Krida
-§ 159. (1) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer als Schuldner mehrerer Gläubiger
-- 1. fahrlässig seine Zahlungsunfähigkeit herbeiführt, insbesondere dadurch, daß er übermäßigen Aufwand treibt, leichtsinnig oder unverhältnismäßig Kredit benutzt oder gewährt, einen Bestandteil seines Vermögens verschleudert oder ein gewagtes Geschäft abschließt, das nicht zum ordnungsgemäßen Betrieb seines Geschäftes gehört oder mit seinen Vermögensverhältnissen in auffallendem Widerspruch steht, oder
-- 2. in Kenntnis oder fahrlässiger Unkenntnis seiner Zahlungsunfähigkeit fahrlässig die Befriedigung seiner Gläubiger oder wenigstens eines von ihnen vereitelt oder schmälert, insbesondere dadurch, daß er eine neue Schuld eingeht, eine Schuld zahlt, ein Pfand bestellt oder die Geschäftsaufsicht, das Ausgleichsverfahren oder die Eröffnung des Konkurses nicht rechtzeitig beantragt.
-(2) Ebenso ist zu bestrafen, wer als Schuldner mehrerer Gläubiger fahrlässig, insbesondere auf die in Abs. 1 Z 1 bezeichnete Weise, seine wirtschaftliche Lage derart beeinträchtigt, daß Zahlungsunfähigkeit eingetreten wäre, wenn nicht von einer oder mehreren Gebietskörperschaften ohne Verpflichtung hiezu
-- 1. unmittelbar oder mittelbar Zuwendungen erbracht,
-- 2. vergleichbare Maßnahmen getroffen oder
-- 3. Zuwendungen oder vergleichbare Maßnahmen anderer veranlaßt worden wären.
-(3) Hat der Täter durch die im Abs. 1 mit Strafe bedrohte Handlung die Volkswirtschaft erschüttert oder die wirtschaftliche Existenz vieler Menschen geschädigt oder hat er im Fall des Abs. 2 seine wirtschaftliche Lage derart beeinträchtigt, daß eine dieser Folgen ohne Eingreifen einer Gebietskörperschaft eingetreten wäre, so ist er mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist der Täter der im Abs. 1 oder 2 mit Strafe bedrohten Handlung zu bestrafen, wenn er seine Geschäftsbücher verfälscht, beiseite geschafft oder vernichtet hat.
+Grob fahrlässige Beeinträchtigung von Gläubigerinteressen
+§ 159. (1) Wer grob fahrlässig seine Zahlungsunfähigkeit dadurch herbeiführt, dass er kridaträchtig handelt (Abs. 5), ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer in Kenntnis oder fahrlässiger Unkenntnis seiner Zahlungsunfähigkeit grob fahrlässig die Befriedigung wenigstens eines seiner Gläubiger dadurch vereitelt oder schmälert, dass er nach Abs. 5 kridaträchtig handelt.
+(3) Ebenso ist zu bestrafen, wer grob fahrlässig seine wirtschaftliche Lage durch kridaträchtiges Handeln (Abs. 5) derart beeinträchtigt, dass Zahlungsunfähigkeit eingetreten wäre, wenn nicht von einer oder mehreren Gebietskörperschaften ohne Verpflichtung hiezu unmittelbar oder mittelbar Zuwendungen erbracht,vergleichbare Maßnahmen getroffen oder Zuwendungen oder vergleichbare Maßnahmen anderer veranlasst worden wären.
+(4) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer
+- 1. im Fall des Abs. 1 einen 10 Millionen Schilling übersteigenden Befriedigungsausfall seiner Gläubiger oder wenigstens eines von ihnen bewirkt,
+- 2. im Fall des Abs. 2 einen 10 Millionen Schilling übersteigenden zusätzlichen Befriedigungsausfall seiner Gläubiger oder wenigstens eines von ihnen bewirkt oder
+- 3. durch eine der in den Abs. 1 oder 2 mit Strafe bedrohten Handlungen die wirtschaftliche Existenz vieler Menschen schädigt oder im Fall des Abs. 3 geschädigt hätte.
+(5) Kridaträchtig handelt, wer entgegen Grundsätzen ordentlichen Wirtschaftens
+- 1. einen bedeutenden Bestandteil seines Vermögens zerstört, beschädigt, unbrauchbar macht, verschleudert oder verschenkt,
+- 2. durch ein außergewöhnlich gewagtes Geschäft, das nicht zu seinem gewöhnlichen Wirtschaftsbetrieb gehört, durch Spiel oder Wette übermäßig hohe Beträge ausgibt,
+- 3. übermäßigen, mit seinen Vermögensverhältnissen oder seiner wirtschaftlichen Leistungsfähigkeit in auffallendem Widerspruch stehenden Aufwand treibt,
+- 4. Geschäftsbücher oder geschäftliche Aufzeichnungen zu führen unterlässt oder so führt, dass ein zeitnaher Überblick über seine wahre Vermögens-, Finanz- und Ertragslage erheblich erschwert wird, oder sonstige geeignete und erforderliche Kontrollmaßnahmen, die ihm einen solchen Überblick verschaffen, unterlässt oder 5. Jahresabschlüsse, zu deren Erstellung er verpflichtet ist, zu
+erstellen unterlässt oder auf eine solche Weise oder so spät erstellt, dass ein zeitnaher Überblick über seine wahre Vermögens-, Finanz- und Ertragslage erheblich erschwert wird.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12029706","since":"1975-01-01"} -->
@@ -1533,10 +1538,10 @@ Begehung im Familienkreis
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12040597","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 167","id":"NOR40009472","since":"2000-08-01","amended_by":"BGBl. I Nr. 58/2000"} -->
 
 Tätige Reue
-§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, fahrlässiger Krida, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
+§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, grob fahrlässiger Beeinträchtigung von Gläubigerinteressen, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
 (2) Dem Täter kommt tätige Reue zustatten, wenn er, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, wenngleich auf Andringen des Verletzten, so doch ohne hiezu gezwungen zu sein,
 - 1. den ganzen aus seiner Tat entstandenen Schaden gutmacht oder
 - 2. sich vertraglich verpflichtet, dem Verletzten binnen einer bestimmten Zeit solche Schadensgutmachung zu leisten. In letzterem Fall lebt die Strafbarkeit wieder auf, wenn der Täter seine Verpflichtung nicht einhält.
@@ -2844,6 +2849,15 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 **(Anm.: aus BGBl. Nr. 527/1993, zu den §§ 164, 165, 165a, 167, 278 und 278a, BGBl. Nr. 60/1974)**
 (1) Dieses Bundesgesetz tritt mit 1. Oktober 1993 in Kraft.
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40009840","since":"2000-08-01"} -->
+
+**Artikel III**
+**Inkrafttreten und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 58/2000, zu den §§ 159 und 167, BGBl. Nr. 60/1974)**
+(1) Dieses Bundesgesetz tritt mit 1. August 2000 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160370","since":"1998-10-01"} -->
