@@ -194,7 +194,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 8 oder der Abs. 2a bis 2e, 6 oder 7 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40010648","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 12a","id":"NOR40034585","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
@@ -202,7 +202,7 @@ erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungssti
 - 1. Verwendungsgruppen A 1 bis A 7, B, C, D, E, P 1 bis P 5, L 2b,
 L 3, E 1, E 2a, E 2b, E 2c, W 1, W 2, M BO 1, M BO 2,
 M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh,
-H 2, PT 1 bis PT 9, PF 1 bis PF 9 und K 1 bis K 6;
+H 2, PT 1 bis PT 9, PF 1 bis PF 6 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
 - 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitätsdozenten und Universitätsassistenten.
 (3) Wird ein Beamter aus einer Besoldungs- oder Verwendungsgruppe in eine gleichwertige oder höhere Besoldungs- oder Verwendungsgruppe derselben Ziffer des Abs. 2 überstellt,so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte.
@@ -315,19 +315,14 @@ entspricht. Während der Freistellung gebühren keine der im Abs. 1 zweiter Satz
 Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbehaltenen Beträge dem Beamten nachzuzahlen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40010656","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 13a","id":"NOR40034586","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Ersatz zu Unrecht empfangener Leistungen
 § 13a. (1) Zu Unrecht empfangene Leistungen (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen worden sind, dem Bund zu ersetzen.
-(2) Die rückforderbaren Leistungen sind durch Abzug von den nach diesem Bundesgesetz gebührenden Leistungen
-hereinzubringen; hiebei können Raten festgesetzt werden. Bei der Festsetzung der Raten ist auf die wirtschaftlichen Verhältnisse des Ersatzpflichtigen Rücksicht zu nehmen. Ist die Hereinbringung durch Abzug nicht möglich, so ist der Ersatzpflichtige zum Ersatz zu verhalten. Leistet der Ersatzpflichtige nicht Ersatz, so sind die rückforderbaren Leistungen nach dem VVG, BGBl. Nr. 53/1991, hereinzubringen.
+(2) Die rückforderbaren Leistungen sind durch Abzug von den nach diesem Bundesgesetz gebührenden Leistungen hereinzubringen; hiebei können Raten festgesetzt werden. Bei der Festsetzung der Raten ist auf die wirtschaftlichen Verhältnisse des Ersatzpflichtigen Rücksicht zu nehmen. Ist die Hereinbringung durch Abzug nicht möglich, so ist der Ersatzpflichtige zum Ersatz zu verhalten. Leistet der Ersatzpflichtige nicht Ersatz, so sind die rückforderbaren Leistungen nach dem VVG, BGBl. Nr. 53/1991, hereinzubringen.
 (3) Die Verpflichtung zum Ersatz ist auf Verlangen mit Bescheid festzustellen.
 (4) Soweit die Ersatzforderung des Bundes durch Abzug hereinzubringen ist, geht sie den Forderungen anderer Personen vor.
-(5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für öffentliche Leistung und Sport Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
-(6) Übergenüsse, die ausschließlich auf Grund der Rückwirkung
-- 1. einer schriftlichen Erklärung des Beamten nach § 254 Abs. 1 oder 2 BDG 1979 oder nach § 262 Abs. 1 BDG 1979 oder nach § 269 Abs. 1 BDG 1979 oder
-- 2. des Widerrufs einer schriftlichen Erklärung des Beamten nach § 254 Abs. 15 BDG 1979 oder nach § 262 Abs. 11 BDG 1979 oder nach § 269 Abs. 12 BDG 1979
-entstanden sind, sind dem Bund abweichend vom Abs. 1 in jedem Fall zu ersetzen.
+(5) Übergenüsse, die ausschließlich auf Grund der Rückwirkung des Widerrufs einer schriftlichen Erklärung des Beamten nach § 254 Abs. 15 BDG 1979 oder nach § 262 Abs. 11 BDG 1979 oder nach § 269 Abs. 12 BDG 1979 entstanden sind, sind dem Bund abweichend vom Abs. 1 in jedem Fall zu ersetzen.
 
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR12096521","since":"1973-07-07","amended_by":"BGBl. Nr. 318/1973"} -->
@@ -471,10 +466,10 @@ Mehrleistungszulagen
 (2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40010664","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40034587","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Belohnung
-§ 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gezahlt werden. Mit Zustimmung des Bundesministers für öffentliche Leistung und Sport können Belohnungen auch aus sonstigen besonderen Anlässen gezahlt werden.
+§ 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gezahlt werden.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40010665","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2371,7 +2366,7 @@ Vergütung für die Schul- und Fachinspektion
 (6) Bei der Ernennung oder Überstellung aus einer der Verwendungsgruppen L 2 in die Verwendungsgruppe SI 1 oder FI 1 gebührt dem Schul- oder Fachinspektor das Fixgehalt, das sich ergeben hätte, wenn er zum Beamten der Verwendungsgruppe SI 2 oder FI 2 ernannt und zum Beamten der Verwendungsgruppe SI 1 oder FI 1 überstellt (Abs. 4) worden wäre.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40010715","since":"1999-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 71","id":"NOR40034623","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Betrauung mit Aufgaben der Schul- oder Fachinspektion
 § 71. (1) Wird ein Lehrer mit der Funktion eines Schulinspektors oder eines Fachinspektors betraut, gebühren ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage und eine nicht ruhegenußfähige monatliche Vergütung.
@@ -2380,7 +2375,7 @@ Betrauung mit Aufgaben der Schul- oder Fachinspektion
 (4) Wird ein Lehrer für einen Teil seines Beschäftigungsausmaßes mit einer Inspektionsfunktion im Sinne des Abs. 1 betraut, gebühren ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine nach Abs. 2 ermittelte Dienstzulage und eine nach Abs. 3 ermittelte Vergütung jeweils in der Höhe, die dem Anteil des für die Inspektion vorgesehenen Beschäftigungsausmaßes an einer Vollbeschäftigung entspricht.
 (5) Von der Dienstzulage und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (6) Durch die Dienstzulage und die Vergütung sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht, die auf Grund der Betrauung mit der Funktion eines Schulinspektors oder eines Fachinspektors geleistet werden, abgegolten. 30,89% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(7) Scheidet der Beamte vor Ablauf des Jahres 2002 durch Versetzung oder Übertritt in den Ruhestand aus dem Dienststand aus, sind die Dienstzulagen nach den Abs. 2 und 4 für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer zu diesem Zeitpunkt der Besoldungsgruppe der Lehrer angehört und seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht.
+(7) Die Dienstzulagen nach den Abs. 2 und 4 sind für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer zum Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand der Besoldungsgruppe der Lehrer angehört und seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht.
 (8) Die Absätze 1 bis 7 sind auch anzuwenden, wenn ein Schulinspektor oder Fachinspektor oder Beamter des Schulaufsichtsdienstes mit der Funktion eines Schulinspektors oder eines Fachinspektors oder eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
 
 ## § 71a
@@ -3485,17 +3480,15 @@ vorgesehene Wertsicherung.
 die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundesministers für öffentliche Leistung und Sport die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40031188","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 113","id":"NOR40034643","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Vorrückungsstichtag
 § 113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
 - 1. dem Beamten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst in der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
 - 2. der Beamte beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
-(3) Für Lehrer, die sich am 1. September 1992 im Dienststand befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 12 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
-(4) Diese Maßnahme wird wirksam:
-- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
-- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
+(3) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr 119/2002)
 (5) Auf Beamte, die
 - 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten sind und
 - 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden sind,
@@ -3530,12 +3523,11 @@ gestellt werden.
 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzurechnen.
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR12117428","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 113a","id":"NOR40034645","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Nebengebühren
 § 113a. (1) Die Verordnung des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe” und „Gehobener sozialer Betreuungsdienst”, BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
-(2) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung lautet für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996:
-(Anm.: es folgt der Text des § 2)
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung lautet für die Zeit ab dem 1. Jänner 1997:
 „§ 2. Die pauschalierten Überstunden- und Sonn- und Feiertagsvergütungen werden in Hundertsätzen des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für die nachgenannten Gruppen wie folgt festgesetzt:
 A. für die Verwendungsgruppe B (Entlohnungsgruppe b):
@@ -3563,30 +3555,10 @@ Sozialarbeiter
 a) Überstundenentschädigung ......................... 19,62%
 b) Sonn- und Feiertagsentschädigung ................. 2,91%.”
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
-(5) Beamten, deren Versetzung in den Ruhestand vor dem 16. Februar 1996 eingeleitet worden ist, kann die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges auch dann gewährt werden, wenn sie nach einer Dienstzeit von mindestens 35 Jahren aus dem Dienststand ausscheiden und am Tag des Ausscheidens das 60. Lebensjahr noch nicht vollendet haben. Bescheide, mit denen Beamten, deren Versetzung in den Ruhestand vor dem 16. Februar 1996 eingeleitet worden ist, in Anwendung des § 20c Abs. 3 erster Satz in der Fassung des Art. 2 Z 7 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201, die Gewährung einer Jubiläumszuwendung versagt worden ist, gelten mit dem Inkrafttreten dieser Bestimmung als aufgehoben.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (6) Unter den Voraussetzungen der §§ 17a und 17b des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, insbesondere des § 17a Abs. 5 letzter Satz und des § 17b Abs. 2 letzter Satz, können vom Leiter der in diesen Bestimmungen umschriebenen Organisationseinheit einem Beamten für die Leistungen und seine Leistungsbereitschaft, mit denen er am Erreichen des haushaltsrechtlichen Erfolges in einem bestimmten Kalenderjahr beigetragen hat, eine Leistungsprämie nach Abs. 7 oder Belohnungen nach Abs. 8 gewährt werden.
 (7) Die jederzeit widerrufbare Leistungsprämie umfaßt einen Geldbetrag, der - bezogen auf ein Kalenderjahr - einen halben Monatsbezug des betreffenden Beamten nicht unterschreiten darf. Eine Unterschreitung ist jedoch insoweit zulässig, als der Beamte nicht während des gesamten abgelaufenen Kalenderjahres der betreffenden Organisationseinheit angehört hat.
 (8) An Stelle oder neben der im Abs. 7 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können zB darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 7 angeführte Untergrenze anzurechnen.
-
-## § 113b
-<!-- {"label":"§ 113b","id":"NOR40001939","since":"1999-09-01"} -->
-
-Ruhegenußfähigkeit von Mehrleistungsanteilen bestimmter Zulagen und
-Fixgehälter
-§ 113b. (1) Diese Bestimmung gilt für Beamte, die vor dem 1. Juni 2001 mit Anspruch auf Ruhegenuß nach dem Pensionsgesetz 1965 aus dem Dienststand ausgeschieden sind, für ihre versorgungsberechtigten Hinterbliebenen und die versorgungsberechtigten Hinterbliebenen nach und Angehörigen von Beamten, die vor dem 1. Juni 2001 im Dienststand verstorben sind, wenn der Bemessung ihres Pensionsanspruches (nicht jedoch bloß des Anspruches auf Nebengebührenzulage) ein Mehrleistungsanteil einer der folgenden Zulagen oder eines der folgenden Fixgehälter zugrunde liegt:
-- 1. Funktionszulage nach § 30 Abs. 4, § 74 Abs. 4 oder § 91 Abs. 4,
-- 2. Fixgehalt nach den §§ 31 oder 87,
-- 3. Verwendungszulage nach § 34 Abs. 4 und 5, § 92 Abs. 4 und 5, § 121 Abs. 1 Z 3 oder nach § 30a Abs. 1 Z 3 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
-- 4. Dienstzulage nach den §§ 49a oder 160 und für Beamte der Post- und Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 (für die Zeit vom 1. Juli 1997 bis zum 31. August 1999: nach § 105 Abs. 3; für die Zeit ab dem 1. September 1999: nach § 117c Abs. 2) oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
-- 5. Dienstzulage nach § 169 des Richterdienstgesetzes.
-(2) Für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 die im Verhältnis 85,5 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften zugrunde zu legen.
-(3) Für die Zeit ab dem 1. Jänner 1997 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 zugrunde zu legen:
-- 1. die im Verhältnis 83 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte vor Ablauf des 31. Mai 1997,
-- 2. die im Verhältnis 85,92 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 1997 bis zum Ablauf des 31. Mai 1998,
-- 3. die im Verhältnis 89,06 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 1998 bis zum Ablauf des 31. Mai 1999,
-- 4. die im Verhältnis 92,43 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 1999 bis zum Ablauf des 31. Mai 2000,
-- 5. die im Verhältnis 96,06 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 2000 bis zum Ablauf des 31. Mai 2001
-aus dem Dienststand ausgeschieden ist.
 
 ## § 113c
 <!-- {"label":"§ 113c","id":"NOR40010745","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -3773,7 +3745,7 @@ nicht anzuwenden.
 § 117. Wird ein Beamter gemäß § 249 BDG 1979 in die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der Anwendung des § 107 ergibt. § 12b Abs. 3 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 105 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40013932","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 117a","id":"NOR40034652","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Unterabschnitt D
 Beamte der Post- und Fernmeldehoheitsverwaltung
@@ -3783,27 +3755,27 @@ Anwendungsbereich und Gehalt
 ____________________________________________________________________
 in in der Verwendungsgruppe
 der _____________________________________________________________
-Ge- PF 9 PF 8 PF 7 PF 6 PF 5 PF 4 PF 3 PF 2 PF 1
+Ge- PF 6 PF 5 PF 4 PF 3 PF 2 PF 1
 halts-_____________________________________________________________
 stufe Euro
 ____________________________________________________________________
-1 1138,6 1183,0 1193,4 1229,7 1229,7 1376,1 1376,1 1376,1 1652,5
-2 1147,5 1193,9 1208,0 1242,3 1242,3 1404,0 1404,0 1404,0 1652,5
-3 1156,8 1206,9 1224,2 1258,8 1317,1 1437,5 1437,5 1437,5 1652,5
-4 1166,8 1221,6 1242,4 1279,9 1321,0 1476,3 1477,2 1477,2 1735,9
-5 1177,5 1238,6 1262,5 1304,6 1332,5 1520,4 1523,4 1558,8 1824,1
-6 1188,4 1257,4 1284,6 1333,8 1351,7 1570,0 1576,6 1613,1 1917,2
-7 1200,0 1278,1 1308,8 1367,5 1379,5 1624,7 1636,7 1675,8 2015,7
-8 1212,2 1301,0 1334,8 1406,7 1415,1 1684,6 1702,7 1746,3 2119,0
-9 1224,8 1325,8 1363,3 1449,8 1458,7 1749,5 1775,4 1825,2 2227,3
-10 1238,1 1352,4 1394,2 1497,4 1510,1 1819,5 1854,3 1912,3 2340,5
-11 1252,0 1382,1 1427,4 1549,6 1570,0 1894,2 1940,0 2007,7 2459,0
-12 1266,3 1414,0 1462,5 1606,8 1638,3 1974,2 2032,4 2111,2 2582,1
-13 1281,3 1448,1 1499,7 1668,1 1714,6 2058,9 2130,8 2223,1 2710,4
-14 1296,7 1484,1 1539,0 1733,8 1798,9 2148,7 2235,5 2343,0 2843,9
-15 1312,8 1522,1 1580,6 1804,2 1891,1 2243,6 2346,8 2471,4 2982,0
-16 1329,4 1562,9 1624,4 1878,7 1991,4 2343,7 2464,8 2608,2 3125,2
-17 1346,6 1605,6 1670,2 1957,7 2099,5 2448,6 2589,0 2752,8 3273,7
+1 1229,7 1229,7 1376,1 1376,1 1376,1 1652,5
+2 1242,3 1242,3 1404,0 1404,0 1404,0 1652,5
+3 1258,8 1317,1 1437,5 1437,5 1437,5 1652,5
+4 1279,9 1321,0 1476,3 1477,2 1477,2 1735,9
+5 1304,6 1332,5 1520,4 1523,4 1558,8 1824,1
+6 1333,8 1351,7 1570,0 1576,6 1613,1 1917,2
+7 1367,5 1379,5 1624,7 1636,7 1675,8 2015,7
+8 1406,7 1415,1 1684,6 1702,7 1746,3 2119,0
+9 1449,8 1458,7 1749,5 1775,4 1825,2 2227,3
+10 1497,4 1510,1 1819,5 1854,3 1912,3 2340,5
+11 1549,6 1570,0 1894,2 1940,0 2007,7 2459,0
+12 1606,8 1638,3 1974,2 2032,4 2111,2 2582,1
+13 1668,1 1714,6 2058,9 2130,8 2223,1 2710,4
+14 1733,8 1798,9 2148,7 2235,5 2343,0 2843,9
+15 1804,2 1891,1 2243,6 2346,8 2471,4 2982,0
+16 1878,7 1991,4 2343,7 2464,8 2608,2 3125,2
+17 1957,7 2099,5 2448,6 2589,0 2752,8 3273,7
 (3) Das Gehalt des Beamten der Post- und Fernmeldehoheitsverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1.
 
 ## § 117b
@@ -4002,7 +3974,7 @@ VI bis IX 157,6
 (2) Die Verwaltungsdienstzulage gebührt nicht für Zeiträume, für die der Beamte gemäß § 131 Anspruch auf die Heeresdienstzulage hat.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40031189","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 121","id":"NOR40034653","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Verwendungszulage
 § 121. (1) Dem Beamten der Allgemeinen Verwaltung und dem Beamten in handwerklicher Verwendung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd
@@ -4017,7 +3989,7 @@ nicht übersteigen. In der Dienstklasse III der Verwendungsgruppe A sind für di
 (4) Innerhalb dieser Grenzen ist
 - 1. die Verwendungszulage nach Abs. 1 Z 1 und 2 nach der Höherwertigkeit der Leistung und
 - 2. die Verwendungszulage nach Abs. 1 Z 3 nach dem Grad der höheren Verantwortung und unter entsprechender Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen
-zu bemessen. Die Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
+zu bemessen.
 (4a) Die Zahl der angeordneten Überstunden und die Menge allfälliger sonstiger Mehrdienstleistungen, die der Bemessung des unter Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen bemessenen Teiles (Mehrleistungsanteiles) der Verwendungszulage nach Abs. 1 Z 3 zugrunde liegen, sind im Laufe des Dezember 1996 für die Zeit ab 1. Jänner 1997 im Verhältnis 85,5 : 83 zu verringern.
 (4b) Der Mehrleistungsanteil dieser Verwendungszulage ist ab dem Tag, mit dem die Verringerung nach Abs. 4a wirksam wird, im Ausmaß von 83% der sich aus den Abs. 2 oder 3 ergebenden Höhe durch Bescheid festzusetzen. Ist die Verwendungszulage in Vorrückungsbeträgen festgesetzt, gelten die der Gehaltsstufe des Beamten näher liegenden Vorrückungsbeträge als Mehrleistungsanteil, die ferner liegenden Vorrückungsbeträge als Funktionsanteil der Verwendungszulage. Ist das Ausmaß des Mehrleistungsanteiles nicht festgesetzt, so ist die gesamte Verwendungszulage nach Abs. 1 Z 3 im Ausmaß von 91,5% durch Bescheid festzusetzen. Wird eine Verwendungszulage nach Abs. 1 Z 3 mit Wirkung vom 1. Jänner 1997 oder mit Wirkung von einem späteren Tag
 - 1. erstmalig bemessen oder
@@ -4532,7 +4504,7 @@ wirksam sind.
 - 2. § 121 und § 122 auf Wachebeamte aller Verwendungsgruppen.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40013947","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 140","id":"NOR40034655","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Dienstzulagen
 § 140. (1) Dem Wachebeamten gebührt eine ruhegenußfähige
@@ -4571,7 +4543,7 @@ ab der Dienstklasse V 189,5
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 94/2000)
 (3) Wachebeamten der Grundstufe der Verwendungsgruppe W 2 gebührt nach einer im Exekutivdienst tatsächlich zurückgelegten Dienstzeit von 30 Jahren anstelle der in der Dienstzulagenstufe 2 vorgesehenen Dienstzulage eine Dienstzulage in Höhe von 106,0 Euro.
 (4) Eine Dienstzulage der Dienststufe 1 nach den unter lit. b angeführten Ansätzen gebührt den Wachebeamten der Verwendungsgruppe W 2, die
-- 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 56.3 BDG 1979) gemäß den §§ 25 bis 35 BDG 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 261 Abs. 2 BDG 1979 erfüllt haben oder
+- 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 56.3 BDG 1979) gemäß den §§ 25 bis 31 BDG 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 261 Abs. 2 BDG 1979 erfüllt haben oder
 - 2. die bis zum 31. Dezember 1972 zu Wachebeamten der Verwendungsgruppe W 2 ernannt oder bis zu diesem Zeitpunkt in die Verwendungsgruppe W 2 übernommen wurden,
 wenn ihnen nicht eine Dienstzulage einer höheren Dienststufe gebührt.
 (5) In der Verwendungsgruppe W 2 gebührt die Dienstzulagenstufe 1 ab der Ernennung in die betreffende Grundstufe oder Dienststufe. Die Vorrückungsfrist in die Dienstzulagenstufe 2 beträgt in der Grundstufe 14 und in den anderen Dienststufen vier Jahre. Im Falle der Ernennung auf eine Planstelle der
@@ -4787,16 +4759,16 @@ W 1 79,5
 (6) Im Falle einer Überleitung nach den Abs. 1 bis 5 bleibt § 8 unberührt und ist § 12b nicht anzuwenden.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12110224","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 147","id":"NOR40034656","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Sonderfälle der Überleitung
+**Sonderfälle der Überleitung**
 § 147. (1) Hat ein Wachebeamter am Tag seiner Ernennung in die Dienstklasse VI der Verwendungsgruppe 1 einen Arbeitsplatz dieser Verwendungsgruppe innegehabt, bei dem nach der am 1. Jänner 1994 geübten Beförderungspraxis die in der Dienstklasse V zurückzulegende Wartezeit fünf Jahre übersteigt, so ist die sich aus der Überleitungstabelle ergebende Einstufung bei der Überleitung nach § 146 um das Ausmaß zu verbessern, um das die Wartezeit in die Dienstklasse VI der Verwendungsgruppe W 1 länger war als bei den bestbewerteten Arbeitsplätzen dieser Verwendungsgruppe, höchstens jedoch um eineinhalb Jahre.
 (2) Hat ein Wachebeamter am Tag seiner Überleitung nach § 146 in der Dienstklasse VII der Verwendungsgruppe W 1 einen Arbeitsplatz der betreffenden Verwendungsgruppe inne, bei dem nach der am 1. Jänner 1994 geübten Beförderungspraxis die in der Dienstklasse VI zurückzulegende Wartezeit für die Beförderung in die Dienstklasse VII der Verwendungsgruppe W 1 ausschließlich auf Grund der Arbeitsplatzbewertung sechs Jahre übersteigt, so ist bei der Überleitung die sich aus der Überleitungstabelle ergebende Einstufung um dieses sechs Jahre übersteigende Ausmaß, höchstens jedoch um drei Jahre zu verbessern.
 (3) Hat ein Wachebeamter am Tag seiner Überleitung nach § 146 in der Dienstklasse VIII der Verwendungsgruppe W 1 einen Arbeitsplatz der betreffenden Verwendungsgruppe inne, bei dem nach der am 1. Jänner 1994 geübten Beförderungspraxis die in der Dienstklasse VII zurückzulegende Wartezeit für die Beförderung in die Dienstklasse VIII der Verwendungsgruppe W 1 ausschließlich auf Grund der Arbeitsplatzbewertung fünfeinhalb Jahre übersteigt, so ist bei der Überleitung die sich aus der Überleitungstabelle ergebende Einstufung um dieses fünfeinhalb Jahre übersteigende Ausmaß, höchstens jedoch um drei Jahre zu verbessern.
 (4) Hat ein Wachebeamter am Tag seiner Überleitung nach § 146 in der Dienstklasse V der Verwendungsgruppe W 2 einen Arbeitsplatz der betreffenden Verwendungsgruppe inne, bei dem nach der am 1. Jänner 1994 geübten Beförderungspraxis die in der Dienstklasse IV zurückzulegende Wartezeit für die Beförderung in die Dienstklasse V der Verwendungsgruppe W 2 ausschließlich auf Grund der Arbeitsplatzbewertung sieben Jahre übersteigt, so ist bei der Überleitung die sich aus der Überleitungstabelle ergebende Einstufung um dieses sieben Jahre übersteigende Ausmaß, höchstens jedoch um ein Jahr zu verbessern.
 (5) War der Wachebeamte nach seiner Beförderung in eine in den Abs. 2 bis 4 angeführte Dienstklasse einer dort angeführten entsprechenden Verwendungsgruppe, spätestens aber am Tage seiner Überleitung nach § 146 dauernd mit einem Arbeitsplatz betraut, der höher bewertet oder höher zu bewerten war als der am Tag der Beförderung in die betreffende Dienstklasse innegehabte Arbeitsplatz, ist bei der Anwendung der Abs. 2 bis 4 von diesem höher bewerteten (höher zu bewertenden) Arbeitsplatz auszugehen. War der Wachebeamte innerhalb dieses Zeitraums mit verschiedenen höher bewerteten oder höher zu bewertenden Arbeitsplätzen dauernd betraut, ist dabei vom höchstbewerteten (am höchsten zu bewertenden) Arbeitsplatz auszugehen.
-(5a) Gehört der Wachebeamte am Tag der Überleitung der Gehaltsstufe 10 der Dienstklasse III der Verwendungsgruppe W 3 an und weist er zu diesem Zeitpunkt in dieser Gehaltsstufe eine für die Vorrückung anrechenbare Dienstzeit von mehr als zwei Jahren auf, so ist die sich aus der Überleitungstabelle ergebende Einstufung um dieses zwei Jahre übersteigende Ausmaß zu verbessern.
-(6) Bei der Anwendung der Abs. 1 bis 5a ist nicht zu prüfen, wie lange der Wachebeamte den Arbeitsplatz vor der Beförderung in die betreffende Dienstklasse innegehabt hat. Laufbahnverzögerungen, die sich auf Grund einer Leistungsfeststellung oder anderer, von den Abs. 1 bis 5 nicht erfaßter Umstände ergeben haben, bewirken keine Verbesserung der sich aus der Überleitungstabelle ergebenden Einstufung.
+(Anm.: Abs. 5a aufgehoben durch BGBl. I Nr. 119/2002)
+(6) Bei der Anwendung der Abs. 1 bis 5 ist nicht zu prüfen, wie lange der Wachebeamte den Arbeitsplatz vor der Beförderung in die betreffende Dienstklasse innegehabt hat. Laufbahnverzögerungen, die sich auf Grund einer Leistungsfeststellung oder anderer, von den Abs. 1 bis 5 nicht erfaßter Umstände ergeben haben, bewirken keine Verbesserung der sich aus der Überleitungstabelle ergebenden Einstufung.
 (7) Maßnahmen nach Abs. 1 und nach den jeweils in Betracht kommenden Bestimmungen der Abs. 2 bis 5 sind bei Zutreffen der entsprechenden Voraussetzungen auch nebeneinander möglich.
 
 ## § 148
@@ -5314,7 +5286,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40031202","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 175","id":"NOR40034659","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5563,6 +5535,12 @@ mit 1. Jänner 2002.
 - 8. § 12c Abs. 4 und § 12e Abs. 1 in der Fassung des Art. 2 Z 8a und 8b des eingangs genannten Bundesgesetzes und § 22 Abs. 3a und 10 mit 1. September 2002.
 Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 12 treten mit Ablauf des 31. August 2013 außer Kraft.
 § 121 Abs. 8 tritt mit Ablauf des 31. März 2005 außer Kraft. Auf die Fortgebühr der Verwendungszulage ist § 121 Abs. 8 auch über den Ablauf des 31. März 2005 hinaus anzuwenden, wenn ihr eine Organisationsänderung im Sinne des § 113e Abs. 1 zugrunde liegt, die vor dem Ablauf des 31. März 2005 erfolgt ist. § 83a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 ist auf ab dem 1. Juli 2002 neu anfallende Ruhegenüsse von Amts wegen, auf ab dem 1. Jänner 1998 angefallene Ruhegenüsse dagegen nur auf Antrag anzuwenden. § 23 Abs. 5 ist auf Anzeigen, die ab dem 1. Mai 2002 beim Staatsanwalt oder Gericht einlangen, anzuwenden. § 83c ist auf Dienst- und Arbeitsunfälle, die sich ab dem 1. September 2001 ereignet haben, anzuwenden.
+(42) In der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten in Kraft:
+- 1. § 12 Abs. 1 Z 2, § 12 Abs. 3, 3a, 7 und 10, § 25 Abs. 1 und 1a, § 55 Abs. 1, § 56, § 57 Abs. 1, 6 und 9, § 57 Abs. 2 lit. c und Abs. 5, § 59 Abs. 6, § 59a Abs. 5, § 60 Abs. 1 und 2, § 61b Abs. 3 erster Satz, § 71a Abs. 1 in der Fassung des Art. 2 Z 33 (Anm.: richtig: Z 37), § 113 Abs. 16, § 114 Abs. 2 Z 4, § 167 und § 169 Abs. 2 sowie die Aufhebung des § 12 Abs. 5 mit 1. September 2002,
+- 2. die Aufhebung des § 40c Abs. 5, des § 53b Abs. 5, des § 61a Abs. 3, des § 61b Abs. 4, des § 61c Abs. 2, des § 61d Abs. 2, des § 61e Abs. 3, des § 71 Abs. 5 und 7 und des § 112 Abs. 2 mit Ablauf des 31. Dezember 2002,
+- 3. § 58 Abs. 1 bis 3, § 59 Abs. 4 Z 1 und 2 und die §§ 114a und 115a samt Überschriften mit 1. September 2002,
+- 4. § 23 Abs. 1 bis 3, § 40b, § 66 Abs. 2, § 71 Abs. 1 und 8, § 71a Abs. 1 in der Fassung des Art. 2 Z 34 (Anm.: richtig: Z 38), § 71a Abs. 2, § 82 Abs. 6 und 7, § 82a Abs. 2, § 83 Abs. 3, § 112i, § 113c Abs. 1 und § 113d mit 1. Jänner 2003.
+§ 61b Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit Ablauf des 31. August 2004 außer Kraft. Mit 1. September 2004 tritt § 61b Abs. 3 erster Satz in der bis zum Ablauf des 31. August 2002 geltenden Fassung wieder in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
