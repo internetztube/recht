@@ -493,13 +493,14 @@ bleiben unberührt.
 (16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR40013462","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 24","id":"NOR40053038","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Artikel XXIV**
 **Inkrafttreten, Aufhebung von Rechtsvorschriften,**
 Vollziehungsklausel
 (1) Dieses Bundesgesetz tritt, soweit Art. XXIII Abs. 11 bis 14 nichts anderes anordnet, mit 1. Jänner 1991 in Kraft.
 (1a) § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
+(1b) Art. I § 2 Z 12, Art. I § 5 Z 2, 4a und 6, Art. I § 5a, Art. I § 22 Abs. 2a, Art. I § 33 Abs. 5 und Art. I § 41 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2004 treten am 8. Oktober 2004 in Kraft. Die nach Art. I § 5 Z 2 geforderten Angaben sind mit der nächsten Anmeldung zum Firmenbuch nachzuholen.
 (2) Mit Ablauf des 31. Dezember 1990 treten folgende bundesgesetzliche Rechtsvorschriften außer Kraft:
 - 1. die Verordnung, RGBl. Nr. 71/1873, in betreff der Anlegung und Führung des Genossenschaftsregisters, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976;
 - 2. die §§ 125a bis 130, 132 bis 146 und 148 Abs. 1 des Siebenten Abschnitts „Handelssachen des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, dRGBl. 1898 S 189;
