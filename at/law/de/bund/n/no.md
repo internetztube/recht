@@ -67,6 +67,18 @@ language_status: "official"
 
 § 66. Ein Notariatsact, welcher mit Außerachtlassung der in den §§. 54 bis 65 gebotenen Förmlichkeiten und Vorsichten aufgenommen worden ist, hat nicht die Kraft einer öffentlichen Urkunde.
 
+## § 70
+<!-- {"label":"§ 70","id":"NOR40015720","since":"1947-03-07","amended_by":"BGBl. Nr. 30/1947"} -->
+
+**II. Abschnitt.**
+**Aufnahme von letztwilligen Anordnungen mit der Kraft gerichtlicher letztwilliger Anordnungen.**
+§ 70. Letztwillige Anordnungen, welche vor zwei Notaren oder vor einem Notare und zwei Zeugen mündlich errichtet oder schriftlich übergeben werden, sind den gerichtlichen letztwilligen Anordnungen gleichzuachten, wenn dieselben mit Beobachtung der allgemeinen Vorschriften über die Amtsführung der Notare aufgenommen, beziehungsweise entgegengenommen, und hiebei die für die Aufnahme gerichtlicher letztwilliger Anordnungen in den §§. 569, 587 bis 592 und 594 bis 596 des a. b. G. B. gegebenen Vorschriften und die in den §§. 72 und 73 dieses Gesetzes gebotenen Förmlichkeiten beobachtet worden sind.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR40015722","since":"1947-03-07","amended_by":"BGBl. Nr. 30/1947"} -->
+
+§ 72. Ist der Erblasser blind, taub, stumm oder taubstumm, so müssen auch in diesem Falle die in den §§. 59-61 gegebenen Vorschriften, und wenn wegen der Sprachunkenntniß desselben einer der in den §§. 62-64 bezeichneten Fälle eintritt, auch die dort gegebenen Vorschriften beobachtet werden.
+
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40015740","since":"1932-09-28","amended_by":"BGBl. Nr. 291/1932"} -->
 
