@@ -49,6 +49,7 @@ Aufnahme
 in besonders begründeten Ausnahmefällen abgesehen werden. (BGBl. Nr. 169/1972, Art. I Z 1)
 (3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Dienstzeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 40, 42, 43, 52 und 53 in Anschlag zu bringen. (BGBl. Nr. 384/1977, Art. I Z 1)
 (4) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer von drei Monaten eingegangen werden.
+(5) Abweichend vom Abs. 1 Z 2 gilt für Bedienstete der Verwendungsgruppe D ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12102073","since":"1986-06-12"} -->
@@ -163,6 +164,9 @@ Nebenbeschäftigung
 § 17. (1) Der Bedienstete darf keine Nebenbeschäftigung ausüben, die ihn an der Erfüllung seiner dienstlichen Aufgaben behindert, die Vermutung einer Befangenheit hervorruft oder sonstige wesentliche dienstliche Interessen gefährdet.
 (2) Jede mit nennenswerten Einkünften verbundene Nebenbeschäftigung hat der Bedienstete unverzüglich der Generaldirektion zu melden.
 (BGBl. Nr. 594/1980, Art. I Z 6)
+(3) Der Bedienstete, der sich in einem Karenzurlaub zur Pflege eines behinderten Kindes gemäß § 56a befindet, darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit die Generaldirektion dies genehmigt. Die Genehmigung ist zu versagen
+- 1. in den Fällen des Abs. 1 oder
+- 2. wenn die Ausübung dieser Nebenbeschäftigung dem Grund der Pflege des behinderten Kindes widerstreitet.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12102087","since":"1986-06-12"} -->
@@ -706,17 +710,15 @@ so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zug
 Karenzurlaub
 § 56. (1) Dem Bediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
-(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Bediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die Generaldirektion verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Für
-- 1. die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als sechs Monate dauern soll, und
-- 2. eine Verfügung gemäß Abs. 3
-ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
-(5) Im Fall des Abs. 4 Z 1 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub für die Betreuung eines noch nicht schulpflichtigen
-- 1. eigenen Kindes oder
-- 2. Wahl- oder Pflegekindes
-des Bediensteten gewährt wird und nicht vor Ablauf eines Jahres nach der Geburt des Kindes beginnt.
+(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Bediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die Generaldirektion mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
+(4) Die Gewährung eines Karenzurlaubes, der länger als fünf Jahre dauern soll oder der gemeinsam mit früheren in einem Bundesdienstverhältnis zurückgelegten Karenzurlauben eine Gesamtdauer von fünf Jahren übersteigt, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Karenzurlaube gemäß Abs. 5 sind auf die Gesamtdauer nicht anzurechnen.
+(5) Abweichend vom Abs. 4 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub zur Betreuung
+- 1. eines eigenen Kindes oder
+- 2. eines Wahl- oder Pflegekindes oder
+- 3. eines sonstigen Kindes, das dem Haushalt des Bediensteten angehört und für dessen Unterhalt überwiegend er und (oder) dessen Ehegatte aufkommt,
+bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
 (6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
-(7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12102127","since":"1986-06-12"} -->
