@@ -322,7 +322,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 - 5. die Höhe der Verwaltungskosten (§ 26).
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40036161","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 30","id":"NOR40043504","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Veranlagungsvorschriften**
 § 30. (1) Die MV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
@@ -334,7 +334,8 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 - 5. Anteilscheine von Kapitalanlagefonds gemäß dem I. und Ia. Abschnitt des InvFG 1993 sowie Anteilscheine von Kapitalanlagefonds, die gemäß
   - a) dem II. Abschnitt des InvFG 1993 oder
   - b) dem III. Abschnitt des InvFG 1993
-zum Vertrieb berechtigt sind.
+zum Vertrieb berechtigt sind;
+- 6. Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen.
 (3) Die Veranlagungen des Abs. 2 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
 - 1. Vermögensgegenstände gemäß Abs. 2 Z 1 dürfen nur bis zu einer Höhe von 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens bei der gleichen Kreditinstitutsgruppe (§ 30 BWG) gehalten werden;
 - 2. Wertpapiere gemäß Abs. 2 Z 3 und 4, ausgenommen Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder einer sonstigen Regionalregierung eines anderen EWR-Mitgliedstaates,
@@ -354,13 +355,14 @@ zum Vertrieb berechtigt sind.
   - c) Schuldverschreibungen, die von einem Kreditinstitut ausgegeben werden, das seinen Sitz in einem EWR-Mitgliedstaat hat und auf Grund gesetzlicher Vorschriften zum Schutz der Inhaber dieser Schuldverschreibungen einer besonderen öffentlichen Aufsicht unterliegt, dürfen bis zu 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden. Die Erlöse aus der Emission dieser Schuldverschreibungen sind in Vermögenswerten anzulegen, die während der gesamten Laufzeit der Schuldverschreibungen die sich daraus ergebenden Verbindlichkeiten ausreichend decken und vorrangig für die beim Ausfall des Emittenten fällig werdende Rückzahlung des Kapitals und der Zinsen bestimmt sind. Übersteigt die Veranlagung in solchen Schuldverschreibungen desselben Emittenten 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens, so darf der Gesamtwert solcher Anlagen 80 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens nicht übersteigen;
   - d) die in lit. b und c genannten Wertpapiere bleiben bei der Anwendung der in lit. a vorgesehenen Grenze von 40 vH unberücksichtigt. Die Grenzen der lit. a bis c dürfen nicht kumuliert werden;
   - e) Stammaktien desselben Ausstellers dürfen nur bis zu 7,5 vH des Grundkapitals der ausstellenden Aktiengesellschaft erworben werden; Aktien desselben Ausstellers dürfen nur bis zu 10 vH des Grundkapitals der ausstellenden Aktiengesellschaft erworben werden; Schuldverschreibungen desselben Emittenten dürfen nur bis zu 10 vH des Gesamtemissionsvolumens des Emittenten erworben werden;
-  - f) der Erwerb von nicht voll eingezahlten Aktien und von Bezugsrechten auf solche ist bis zu 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens zulässig, wenn die Veranlagungsbestimmungen dies ausdrücklich für zulässig erklären.
+  - f) der Erwerb von nicht voll eingezahlten Aktien und von Bezugsrechten auf solche ist bis zu 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens zulässig, wenn die Veranlagungsbestimmungen dies ausdrücklich für zulässig erklären;
+- 9. Veranlagungen in Vermögenswerten gemäß Abs. 2 Z 6 sind mit höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt.
 (4) Mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes und der Länder, Guthaben bei Kreditinstituten mit Sitz in EWR-Mitgliedstaaten sowie in Schuldverschreibungen, die von einem Kreditinstitut mit Sitz in einem EWR-Mitgliedstaat ausgegeben wurden, das in Bezug auf diese Schuldverschreibungen einer besonderen staatlichen Aufsicht unterliegt, ist die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungsgemeinschaft leisten, nur bei Veranlagungen gemäß Abs. 2 Z 5 zulässig.
 (5) Wird bei Veranlagungen gemäß Abs. 2 Z 3 und 4, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
 (6) Die Höchstsätze des Abs. 3 Z 1 dürfen während des ersten Jahres ab Bildung einer Veranlagungsgemeinschaft und nach Beginn der Abwicklung des der Veranlagungsgemeinschaft zugeordneten Vermögens vorübergehend überschritten werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40033047","since":"2002-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40043505","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Bewertungsregeln**
 § 31. (1) Die der Veranlagungsgemeinschaft zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -369,7 +371,8 @@ zum Vertrieb berechtigt sind.
 - 3. Forderungswertpapiere und Beteiligungswertpapiere sind
   - a) mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen oder
   - b) mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt;
-- 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen.
+- 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
+- 5. Anteilscheine von Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 ImmoInvFG sowie von Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sind mit dem Rückgabepreis im Sinne des § 11 Abs. 1 ImmoInvFG anzusetzen.
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungsgemeinschaften zugeordneten Vermögenswerte zum Abschlussstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlussstichtag und dem Tag der Aufstellung des Jahresabschlusses bekannt geworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 32
@@ -555,7 +558,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40033066","since":"2002-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40043507","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 Anlage 1
 zu § 40
@@ -580,9 +583,11 @@ V. Forderungswertpapiere auf Euro lautend
 VI. Forderungswertpapiere auf ausländische Währungen lautend
 VII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
 VIII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
-IX. Forderungen
-X. Aktive Rechnungsabgrenzungsposten
-XI. Sonstige Aktiva
+IX. Anteilscheine von Immobilienfonds auf Euro lautend
+X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
+XI. Forderungen
+XII. Aktive Rechnungsabgrenzungsposten
+XIII. Sonstige Aktiva
 PASSIVA
 A. Eigenkapital
 I. Grundkapital
@@ -666,7 +671,7 @@ ____________________________________________________________________
 römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40036162","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"Anl. 2","id":"NOR40043508","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 Anlage 2
 zu § 40
@@ -702,7 +707,9 @@ VIII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländisc
 - 1. börsenotierte Wertpapiere
 - 2. nicht börsenotierte Wertpapiere
 - 3. Anteilscheine von Kapitalanlagefonds
-IX. Forderungen
+IX. Anteilscheine von Immobilienfonds auf Euro lautend
+X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
+XI. Forderungen
 - 1. für ausstehende Beiträge
   - a) laufende Beiträge
   - b) Beiträge aus einer Übertragung gemäß § 47
@@ -712,8 +719,8 @@ IX. Forderungen
 - 3. gegenüber einer anderen Veranlagungsgemeinschaft
 - 4. gegenüber der MV-Kasse AG
 - 5. Sonstige
-X. Aktive Rechnungsabgrenzungsposten
-XI. Sonstige Aktiva
+XII. Aktive Rechnungsabgrenzungsposten
+XIII. Sonstige Aktiva
 PASSIVA
 I. Abfertigungsanwartschaft
 - 1. mit laufenden Beiträgen
