@@ -101,7 +101,8 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12051478","since":"1992-12-05"} -->
+<!-- {"label":"§ 11","id":"NOR12052278","since":"1993-03-17","amended_by":"BGBl. Nr. 185/1993"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+(2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
