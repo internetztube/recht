@@ -558,9 +558,9 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 (10) Abweichend von Abs. 1 ist bei einer Teilzeitbeschäftigung gemäß § 31a das Entgelt einschließlich der anteilsmäßigen Sonderzahlungen heranzuziehen, das bei der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit erzielt worden wäre.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR12098184","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR12107755","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
 
-§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 560/1978, oder dem Bauern-Sozialversicherungsgesetz bzw. dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978,, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuß aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen, haben keinen Anspruch auf Arbeitslosengeld.
+§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 560/1978, oder dem Bauern-Sozialversicherungsgesetz bzw. dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978,, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuß aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen bzw. die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld.
 (2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld bzw. Notstandshilfe umzuwandeln.
 
 ## Art. 2 § 23
@@ -1190,12 +1190,31 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12098248","since":"1993-04-21","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12107759","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 35 in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 tritt mit 1. Jänner 1993 in Kraft.
 (3) § 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 tritt mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
+(Anm.: Abs. 4 wurde nicht vergeben)
+(5) § 9 Abs. 1, § 10 Abs. 1, § 18 Abs. 5 und 6, § 25 Abs. 2 bis 7, § 36 Abs. 3 lit. B sublit. b, c und e sowie § 76 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
+(6) Verordnungen auf Grund des Bundesgesetzes BGBl. Nr. 502/1993 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit dem im Abs. 5 bezeichneten Zeitpunkt in Kraft treten.
+
+## Art. 7 § 80
+<!-- {"label":"Art. 7 § 80","id":"NOR12107760","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+
+Außerkrafttreten
+§ 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
+(2) § 36 Abs. 3 lit. B sublit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit Ablauf des 31. Dezember 1995 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
+
+## Art. 7 § 81
+<!-- {"label":"Art. 7 § 81","id":"NOR12107761","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+
+**Übergangsrecht**
+§ 81. Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
+- 1. ihr Dienstverhältnis vor dem 1. August 1993 gekündigt und auf Grund von Kündigungsfristen oder auch Kündigungsterminen, die auf Gesetz, Normen der kollektiven Rechtsgestaltung oder Vereinbarungen im Arbeitsvertrag beruhen, erst am 31. Juli 1993 oder später beendet wurde oder
+- 2. ihr Dienstverhältnis vor dem 1. August 1993 im Rahmen eines Sozialplanes einvernehmlich aufgelöst und auf Grund der Berücksichtigung von Kündigungsfristen oder auch Kündigungsterminen, die auf Gesetz, Normen der kollektiven Rechtsgestaltung oder Vereinbarungen im Arbeitsvertrag beruhen, welche im Falle einer Kündigung einzuhalten gewesen wären, erst am 31. Juli 1993 oder später beendet wurde, oder
+- 3. ihr Dienstverhältnis auf Grund eines vor dem 1. August 1993 geschlossenen gerichtlichen Vergleiches erst später beendet wurde.
 
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR12161536","since":"1990-07-01"} -->
