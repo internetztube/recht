@@ -214,11 +214,18 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 (4) Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses kürzer als zwei Jahre gedauert, so ist bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung die frühere Arbeitszeit des Arbeitnehmers vor dem Wirksamwerden der Vereinbarung nach Abs. 2 zugrunde zu legen. Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses länger als zwei Jahre gedauert, so ist sofern keine andere Vereinbarung abgeschlossen wird bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung für die Ermittlung des Monatsentgeltes vom Durchschnitt der während der für die Abfertigung maßgeblichen Dienstjahre geleisteten Arbeitszeit auszugehen. Bei der Berechnung der Abfertigung nach dem BUAG ist bei der Berechnung der Stundenzahl nach § 13d Abs. 3 BUAG vorzugehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12112677","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40009767","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Kündigung**
 § 15. (1) Eine Kündigung, die wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 11 bis 14 ausgesprochen wird, kann bei Gericht angefochten werden. § 105 Abs. 5 ArbVG gilt sinngemäß.
 (2) Läßt der Arbeitnehmer eine entgegen Abs. 1 ausgesprochene Kündigung gegen sich gelten, hat er einen Ersatzanspruch im Sinne des § 29 AngG oder des § 1162b ABGB. Bei der Berechnung dieses Ersatzanspruches ist das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt ohne eine Vereinbarung im Sinne der §§ 11 bis 14 zugestanden wäre.
+(3) Ein Arbeitnehmer in einem nicht betriebsratspflichtigen Betrieb, der als Arbeitnehmer den Jahrgängen 1935 bis 1942, als Arbeitnehmerin den Jahrgängen 1940 bis 1947 angehört, kann die Kündigung binnen einer Woche nach Zugang der Kündigung anfechten, wenn die Kündigung sozial ungerechtfertigt und der Arbeitnehmer bereits sechs Monate im Betrieb oder Unternehmen, dem der Betrieb angehört, beschäftigt ist. Sozial ungerechtfertigt ist eine Kündigung, die wesentliche Interessen des Arbeitnehmers beeinträchtigt, es sei denn, der Arbeitgeber erbringt den Nachweis, dass die Kündigung
+- 1. durch Umstände, die in der Person des Arbeitnehmers gelegen sind und die betrieblichen Interessen nachteilig berühren, oder
+- 2. durch betriebliche Erfordernisse, die einer Weiterbeschäftigung des Arbeitnehmers entgegenstehen,
+begründet ist.
+(4) Bei der Prüfung, ob eine Kündigung sozial ungerechtfertigt ist, sind der Umstand einer vieljährigen ununterbrochenen Beschäftigungszeit im Betrieb oder Unternehmen, dem der Betrieb angehört, sowie die wegen des höheren Lebensalters zu erwartenden Schwierigkeiten bei der Wiedereingliederung in den Arbeitsprozess besonders zu berücksichtigen.
+(5) Gibt das Gericht der Anfechtungsklage statt, so ist die Kündigung rechtsunwirksam.
+(6) In Rechtsstreitigkeiten nach Abs. 1 steht keiner Partei ein Kostenersatzanspruch an die andere Partei zu.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12117633","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
