@@ -23,6 +23,6 @@ language_status: "official"
 § 2. Dem Sekretariat und den Bediensteten des Sekretariats des Wassenaar Arrangements werden Privilegien und Immunitäten im gleichen Umfang eingeräumt, wie sie den Vereinten Nationen und ihren vergleichbaren Bediensteten auf Grund von bestehenden Verträgen eingeräumt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12015601","since":"1996-11-30"} -->
+<!-- {"label":"§ 3","id":"NOR12016275","since":"1997-07-18","amended_by":"BGBl. II Nr. 193/1997"} -->
 
-§ 3. Diese Verordnung tritt mit der endgültigen Beendigung des Informationsaustauschs im Rahmen des Wassenaar Arrangements oder mit Inkrafttreten eines Bundesgesetzes über die rechtliche Stellung des Wassenaar Arrangements außer Kraft.
+§ 3. Diese Verordnung tritt mit der endgültigen Beendigung des Informationsaustauschs im Rahmen des Wassenaar Arrangements außer Kraft.
