@@ -573,17 +573,14 @@ ARTIKEL VI
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12010137","since":"1982-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12160097","since":"1997-08-20"} -->
 
-ARTIKEL VII
-Vollziehung
-Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§ 2 bis 5 und des Artikels VI Abs. 1 der Bundesminister für Justiz und der Bundesminister für soziale Verwaltung;
-- 2. hinsichtlich der §§ 1, 6 bis 26, 28 bis 44, 46 Abs. 1 bis 3 und 50 sowie des Artikels V und des Artikels VI Abs. 2 bis 8 der Bundesminister für Justiz;
-- 3. hinsichtlich der §§ 27, 45, 46 Abs. 4 und 49 der Bundesminister für Inneres;
-- 4. hinsichtlich der §§ 47 und 48 der Bundesminister für Inneres und der Bundesminister für Justiz;
-- 5. hinsichtlich des Artikels II der Bundeskanzler und sämtliche Bundesminister und
-- 6. hinsichtlich der Artikel III und IV der Bundeskanzler.
+Artikel VII
+(Anm.: Zu den §§ 8, 8a und 31, BGBl. Nr. 314/1981)
+(1) Der Art. I mit Ausnahme des § 149d Abs. 1 Z 3 und des VII. Abschnittes des XII. Hauptstückes der StPO und der darauf Bezug nehmenden Bestimmungen sowie die Art. II bis IV dieses Bundesgesetzes treten mit 1. Jänner 1998 in Kraft und mit 31. Dezember 2001 außer Kraft. Der VII. Abschnitt des XII. Hauptstückes der StPO und die darauf Bezug nehmenden Bestimmungen sowie der Art. VI dieses Bundesgesetzes treten mit 1. Oktober 1997, § 149d Abs. 1 Z 3 und die darauf Bezug nehmenden Bestimmungen mit 1. Juli 1998 in Kraft und mit 31. Dezember 2001 außer Kraft. Mit dem Außerkrafttreten treten die bisherigen Bestimmungen wieder in Kraft.
+(2) Im Zusammenhang mit Art. I, V und VI dieses Bundesgesetzes können bereits von dem der Kundmachung folgenden Tag an organisatorische und personelle Maßnahmen getroffen sowie Durchführungsverordnungen erlassen werden; letztere dürfen aber erst mit dem Inkrafttreten dieses Bundesgesetzes in Wirksamkeit gesetzt werden.
+(3) Spätestens sechs Monate vor dem Außerkrafttreten nach Abs. 1 haben der Bundesminister für Inneres und der Bundesminister für Justiz dem Nationalrat einen Bericht über die Erfahrungen mit der Anwendung, Durchführung und Kontrolle der besonderen Ermittlungsmaßnahmen vorzulegen.
+(4) Mit der Vollziehung der Art. I bis IV dieses Bundesgesetzes ist der Bundesminister für Justiz, mit der Vollziehung des Art. VI der Bundesminister für Inneres betraut.
 
 ## Art. 8 § 2
 <!-- {"label":"Art. 8 § 2","id":"NOR12160037","since":"1989-01-01"} -->

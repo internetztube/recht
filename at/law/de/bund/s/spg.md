@@ -992,7 +992,7 @@ Sicherheitsbericht
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und die Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, statistische Angaben über die in diesem Jahre gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12066025","since":"1997-01-11","amended_by":"BGBl. I Nr. 12/1997"} -->
+<!-- {"label":"§ 94","id":"NOR12066018","since":"1997-08-20","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 **8. Teil**
 **Schlußbestimmungen**
@@ -1001,7 +1001,9 @@ Sicherheitsbericht
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Die §§ 27a, 88 Abs. 4, 89 Abs. 5 und 92a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996, die §§ 5a, 5b, 48a und 91 Abs. 2 mit 1. August 1996 in Kraft.
 (4) Die §§ 38a, 56 Abs. 1 Z 8 und 84 Abs. 1 in der Fassung des BGBl. Nr. 759/1996 treten mit dem 1. Mai 1997 in Kraft.
-(3) (Anm.: (5)) Die §§ 45 Abs. 3, 46 Abs. 3, 57 Abs. 1 Z 11, 58 Abs. 1 Z 9 sowie § 58 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/1997 treten am 1. Juli 1997 in Kraft.
+(5) Die §§ 45 Abs. 3, 46 Abs. 3, 57 Abs. 1 Z 11, 58 Abs. 1 Z 9 sowie 58 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/1997 treten mit 1. Juli 1997 in Kraft.
+(6) Mit 1. Oktober 1997 treten die §§ 14a, 35 Abs. 1 Z 6, 56 Abs. 1 Z 6 sowie Abs. 3, 57 Abs. 1 Z 10 bis 12, 58 Abs. 2, 71 Abs. 3 bis 5 und 76 Abs. 3 in der Fassung BGBl. I Nr. 104/1997 in Kraft sowie die §§ 56 Abs. 1 Z 6 und 7 sowie Abs. 3 und 5, 67 und 71 Abs. 3 außer Kraft.
+(7) Die §§ 6 Abs. 3, 22 Abs. 1 Z 5, 54a, 62 Abs. 1 und 92 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/1997 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
