@@ -337,7 +337,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (5) Wenn der Ehegatte (Lebensgefährte) als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 Schilling oder als selbständig Erwerbstätiger ein Einkommen gemäß § 36a von mehr als 168 000 Schilling im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 Schilling im Monat erzielt, ist der Teil des Einkommens, der diesen Betrag übersteigt, auf die für Kinder und Enkel, Stiefkinder, Wahl- und Pflegekinder gebührenden Familienzuschläge im Folgemonat anzurechnen. Bei schwankendem Einkommen ist § 6 Abs. 8 der Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der jeweils geltenden Fassung, anzuwenden. Familienzuschläge für Ehegatten (Lebensgefährten) gebühren jedenfalls nur dann, wenn auch Familienzuschläge für minderjährige Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren. Der Familienzuschlag für Ehegatten (Lebensgefährten) gebührt jedoch, wenn für das volljährige Kind, den Enkel, das Stiefkind, Wahl- oder Pflegekind eine Familienbeihilfe wegen Behinderung gebührt.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12112125","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12112126","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 § 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist das Entgelt im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) der letzten 26 Kalenderwochen (182 Kalendertage) bzw. bei monatlicher Auszahlung das Entgelt der letzten 6 Kalendermonate vor dem ersten Tag der zuletzt eingetretenen Arbeitslosigkeit bzw. vor dem Ende der Versicherungspflicht maßgebend. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Zeiten, in denen der Arbeitslose infolge Kurzarbeit oder Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Berechnung des für die Festsetzung der Lohnklasse maßgebenden Entgeltes außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu multiplizieren. Dies stellt das Monatsentgelt dar.
 (2) Werden bei der Ermittlung des maßgeblichen Entgeltes im Sinne des Abs. 1 bzw. 8 Verdienste herangezogen, die weiter als drei Jahre vor dem Tag der Geltendmachung zurückliegen, so ist das Entgelt mit dem seiner zeitlichen Lagerung entsprechenden, am Tag der Geltendmachung in Geltung stehenden Aufwertungsfaktor gemäß § 108c ASVG zu vervielfachen.
@@ -638,7 +638,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (7) Abs. 4 gilt auch für Forderungen auf Ersatz unberechtigt bezogener Beihilfen des Arbeitsmarktservice.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12111692","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR12111693","since":"1996-07-01"} -->
 
 **Abschnitt 2**
 **Karenzurlaubsgeld**
@@ -663,7 +663,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (5) Der Bezug von Karenzurlaubsgeld schließt den Anspruch auf weitere Leistungen nach § 6 Abs. 1 aus.
 
 ## Art. 2 § 26a
-<!-- {"label":"Art. 2 § 26a","id":"NOR12098189","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 2 § 26a","id":"NOR12111694","since":"1996-07-01"} -->
 
 § 26a. (1) Anspruch auf Karenzurlaubsgeld haben
 - 1. Väter,
@@ -680,12 +680,12 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 (3) § 12 Abs. 7, § 26 Abs. 2 bis 5, die §§ 27, 28 und 29 zuzüglich § 16 Abs. 1 lit. h und die §§ 31 und 32 gelten für Väter (Adoptiv-, Pflegeväter) sinngemäß.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR12110579","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR12111695","since":"1996-07-01"} -->
 
 § 27. Das Karenzurlaubsgeld gebührt in der Höhe von 181,30 S täglich.
 
 ## Art. 2 § 28
-<!-- {"label":"Art. 2 § 28","id":"NOR12098191","since":"1977-12-22"} -->
+<!-- {"label":"Art. 2 § 28","id":"NOR12111696","since":"1996-07-01"} -->
 
 § 28. Zum Karenzurlaubsgeld gebühren Familienzuschläge für die im § 20 Abs. 2 angeführten zuschlagsberechtigten Personen, ausgenommen für das neugeborene Kind, sofern die Mutter zum Unterhalt dieser Personen tatsächlich wesentlich beiträgt. Im übrigen ist § 20 Abs. 2 bis 4 sinngemäß anzuwenden. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Familienzuschlag.
 (BGBl. Nr. 289/1976, Art. I Z. 15)
@@ -709,12 +709,12 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 § 30a. Das Karenzurlaubsgeld gebührt auf vorherigen Antrag des Vaters ab dem Tag, ab dem die Mutter auf das Karenzurlaubsgeld verzichtet, frühestens jedoch in unmittelbarem Anschluß an den Wochengeldbezug der Mutter, wenn ein Anspruch auf Wochengeld nicht gegeben ist, frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, im Falle des § 26a Abs. 1 Z 3 frühestens ab dem Tag, ab dem das Kind in unentgeltliche Pflege genommen wird. Gilt für die Mutter das Betriebshilfegesetz, BGBl. Nr. 359/1982, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt der Karenzurlaubsgeldbezug frühestens mit dem im § 3 Abs. 1 Satz 4 Betriebshilfegesetz genannten Zeitpunkt. Ist die Mutter durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind zu betreuen, so gebührt das Karenzurlaubsgeld ab dem dem Tag des Eintrittes des Ereignisses folgenden Tag, jedoch nicht vor Ende des Wochengeldbezuges der Mutter. Wird der Antrag erst später gestellt, so gebührt das Karenzurlaubsgeld rückwirkend bis zu einem Höchstausmaß von einem Monat.
 
 ## Art. 2 § 31
-<!-- {"label":"Art. 2 § 31","id":"NOR12098195","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"Art. 2 § 31","id":"NOR12111697","since":"1996-07-01"} -->
 
 § 31. Das Karenzurlaubsgeld wird im Falle der Gewährung eines Karenzurlaubes für die Dauer dieses Urlaubes gewährt, in diesem und in allen anderen Fällen jedoch nur bis zum Höchstausmaß von zwei Jahren vom Tag der Geburt des Kindes an gerechnet.
 
 ## Art. 2 § 31a
-<!-- {"label":"Art. 2 § 31a","id":"NOR12110580","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 31a","id":"NOR12111698","since":"1996-07-01"} -->
 
 **Karenzurlaubsgeld bei Teilzeitbeschäftigung**
 § 31a. (1) Für den Anspruch auf Karenzurlaubsgeld bei Teilzeitbeschäftigung muß jener Elternteil, der bisher kein Karenzurlaubsgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Anwartschaft gemäß §§ 26 bzw. 26a erfüllen. Der Bezug von Karenzurlaubsgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil das volle Karenzurlaubsgeld gemäß § 27 oder nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, in der jeweils geltenden Fassung, oder nach gleichartigen österreichischen Rechtsvorschriften bezieht. § 26 Abs. 3 lit. a ist bei einer Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen nicht anzuwenden.
@@ -731,7 +731,7 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 (12) Bei Anwendung der Abs. 10 und 11 gelten die Bestimmungen der Abs. 1 bis 9 sinngemäß.
 
 ## Art. 2 § 31b
-<!-- {"label":"Art. 2 § 31b","id":"NOR12110581","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 31b","id":"NOR12111699","since":"1996-07-01"} -->
 
 **Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
 § 31b. (1) Anspruch auf Teilzeitbeihilfe haben Mütter, die die Anwartschaft auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 1 lit. a und Abs. 2 nicht erfüllen und auch keinen Anspruch auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 2 lit. a, b oder d haben, wenn
@@ -811,7 +811,7 @@ B. Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. d
 Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 20 Wochen (§ 18 Abs. 1 erster Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Ausgleichszulagenrichtsatz (§ 293 Abs. 1 lit. a lit. bb ASVG) festgelegt werden; wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 30 Wochen (§ 18 Abs. 1 zweiter Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Existenzminimum gemäß § 291a Abs. 3 der Exekutionsordnung, RGBl. Nr. 79/1896, festgelegt werden. Bei Anschluß von Notstandshilfe an Karenzurlaubsgeld oder Arbeitslosengeld gemäß § 18 Abs. 8 ist jenes Ausmaß des Arbeitslosengeldes maßgeblich, das gebührt hätte, wenn anstelle des Karenzurlaubsgeldes Arbeitslosengeld oder anstelle des Arbeitslosengeldes gemäß § 18 Abs. 8 Arbeitslosengeld gemäß § 18 Abs. 1 beantragt worden wäre. Bei erstmaligen Anträgen auf Notstandshilfe im Anschluß an den Bezug von Arbeitslosengeld bzw. Karenzurlaubsgeld ist diese Bestimmung erst ab dem ersten Tag des Monats, der auf den Zeitraum von sechs Monaten nach dem Anfallstag folgt, anzuwenden. Der Beurteilung der Bezugsdauer des zugrundeliegenden Arbeitslosengeldes ist § 18 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 364/1989 zugrunde zu legen.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR12111703","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR12112158","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 3 lit. g, 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), des Anspruches auf Karenzurlaubsgeld (§ 26 Abs. 4) sowie für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
@@ -954,7 +954,7 @@ Zuständigkeit
 § 45. Streitigkeiten über die Arbeitslosenversicherungspflicht oder über Beiträge zur Arbeitslosenversicherung sind in dem für die gesetzliche Krankenversicherung geltenden Verfahren zu entscheiden. In diesem Verfahren kommt den Landesgeschäftsstellen Parteistellung zu.
 
 ## Art. 3 § 46
-<!-- {"label":"Art. 3 § 46","id":"NOR12110589","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 3 § 46","id":"NOR12111709","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Geltendmachung des Anspruches auf Arbeitslosengeld**
 § 46. (1) Der Anspruch auf Arbeitslosengeld ist vom Arbeitslosen persönlich bei der nach seinem Wohnsitz, mangels eines solchen bei der nach seinem gewöhnlichen Aufenthaltsort zuständigen regionalen Geschäftsstelle geltend zu machen. Für die Geltendmachung des Anspruches ist das hiefür bundeseinheitlich aufgelegte Antragsformular zu verwenden. Der Anspruch gilt erst dann als geltend gemacht, wenn das Antragsformular innerhalb der von der regionalen Geschäftsstelle festgesetzten Frist bei der regionalen Geschäftsstelle persönlich abgegeben wurde. Hat der Arbeitslose die von der regionalen Geschäftsstelle festgesetzte Frist zur Abgabe des Antrages ohne triftigen Grund versäumt, so ist der Anspruch erst ab dem Tag zu beurteilen, an dem der Antrag bei der regionalen Geschäftsstelle abgegeben wurde. Über die Abgabe des Antrages ist dem Antragsteller eine Bestätigung auszustellen. Die Abgabe des Antrages kann auch durch einen Vertreter erfolgen, wenn der Arbeitslose aus zwingenden Gründen, wie Arbeitsaufnahme oder Krankheit, verhindert ist, den Antrag persönlich abzugeben.
@@ -963,7 +963,7 @@ Zuständigkeit
 - 1. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einer regionalen Geschäftsstelle vorgesprochen und stellt sich später heraus, daß hiefür nicht diese, sondern eine andere regionale Geschäftsstelle zuständig ist, so gilt als Tag der Geltendmachung der Tag der Vorsprache bei der erstgenannten regionalen Geschäftsstelle, sofern der Arbeitslose seinen Antrag binnen angemessener Frist bei der an sich zuständigen regionalen Geschäftsstelle einbringt.
 - 2. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einem Amtstag der regionalen Geschäftsstelle vorgesprochen, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern die Vorsprache an dem auf den Eintritt der Arbeitslosigkeit nächstfolgenden Amtstag erfolgt ist.
 - 3. Hat der Arbeitslose seinen Wohnsitz (Aufenthaltsort) nach Eintritt der Arbeitslosigkeit in den Zuständigkeitsbereich einer anderen regionalen Geschäftsstelle verlegt, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern der Arbeitslose binnen angemessener Frist bei der nunmehr zuständigen regionalen Geschäftsstelle zwecks Geltendmachung des Arbeitslosengeldes vorspricht.
-(4) Der Arbeitslose hat seinen Anspruch bei der regionalen Geschäftsstelle nachzuweisen. Er hat eine Bestätigung des Dienstgebers über die Dauer und Art des Dienstverhältnisses, über die Höhe des Entgeltes und über die Art der Lösung des Dienstverhältnisses beizubringen. Der Dienstgeber ist zur Ausstellung dieser Bestätigung verpflichtet. Die näheren Bestimmungen hierüber erläßt der Bundesminister für soziale Verwaltung durch Verordnung. Wenn die regionale Geschäftsstelle dem Arbeitslosen keine zumutbare Arbeit vermitteln kann, hat sie über den Anspruch zu entscheiden.
+(4) Der Arbeitslose hat seinen Anspruch bei der regionalen Geschäftsstelle nachzuweisen. Er hat eine Bestätigung des Dienstgebers über die Dauer und Art des Dienstverhältnisses, die Art der Lösung des Dienstverhältnisses und erforderlichenfalls über die Höhe des Entgeltes beizubringen. Die Bestätigung über die Höhe des Entgeltes ist über Aufforderung durch die regionale Geschäftsstelle beizubringen, wenn keine Jahresbemessungsgrundlage (§ 21 Abs. 1) beim Hauptverband vorliegt. Der Dienstgeber ist zur Ausstellung dieser Bestätigung verpflichtet. Die näheren Bestimmungen hierüber erläßt der Bundesminister für soziale Verwaltung durch Verordnung. Wenn die regionale Geschäftsstelle dem Arbeitslosen keine zumutbare Arbeit vermitteln kann, hat sie über den Anspruch zu entscheiden.
 (5) Wird der Bezug von Arbeitslosengeld unterbrochen oder ruht der Anspruch (§ 16), wobei der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein nicht bekannt ist, so ist der Anspruch auf das Arbeitslosengeld bzw. auf den Fortbezug neuerlich persönlich geltend zu machen. Wenn der Unterbrechungs- bzw. Ruhenszeitraum 62 Tage nicht übersteigt, so genügt für die Geltendmachung die persönliche Wiedermeldung bei der regionalen Geschäftsstelle. Ist aber der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein bekannt und überschreitet die Unterbrechung bzw. das Ruhen den Zeitraum von 62 Tagen nicht, so ist von der regionalen Geschäftsstelle ohne gesonderte Geltendmachung und ohne persönliche Wiedermeldung über den Anspruch zu entscheiden. Der Arbeitslose ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- bzw. Ruhenszeitraum eintreten, der regionalen Geschäftsstelle zu melden. In allen übrigen Fällen ist der Anspruch neuerlich persönlich geltend zu machen.
 
 ## Art. 3 § 47
@@ -1238,7 +1238,7 @@ Außerkrafttreten
 (3) Freiwillige Zuwendungen des Dienstgebers an ehemalige Dienstnehmer, die auf Grund eines Sozialplanes, der vor dem 1. Mai 1995 abgeschlossen wurde, gewährt werden, gelten nicht als Einkommen im Sinne des § 36a.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12161536","since":"1990-07-01"} -->
+<!-- {"label":"Art. 21","id":"NOR12161612","since":"1996-07-01"} -->
 
 Artikel XXI
 Wiedereinstellungsbeihilfe
