@@ -521,7 +521,7 @@ Angelegenheiten der wissenschaftlichen Forschung und der internationalen Mobilit
 - 8. Angelegenheiten der Förderung der Schul- und Kulturfilme.
 
 ## Anl. 2D
-<!-- {"label":"Anl. 2D","id":"NOR40040409","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"Anl. 2D","id":"NOR40040410","since":"2004-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
 
 Anlage zu § 2
 -------------
@@ -531,7 +531,7 @@ D. BUNDESMINISTERIUM FÜR FINANZEN
 Dazu gehören insbesondere auch:
 Erstellung des Bundesfinanzgesetzentwurfes samt Anlagen und Führung des Bundeshaushaltes.
 Budgetäre Angelegenheiten der Europäischen Union. Angelegenheiten der öffentlichen Abgaben und Beiträge, soweit diese Abgaben und Beiträge von Abgabenbehörden des Bundes verwaltet werden.
-Zollwesen einschließlich der Angelegenheiten des Dienstbetriebes der Zollwache.
+Zollwesen.
 Angelegenheiten des Verfahrens, der Erhebung, der Vollstreckung, des Verwaltungsstrafrechts und des Verwaltungsstrafverfahrens auf dem Gebiet der in den Wirkungsbereich des Bundesministeriums für Finanzen fallenden Abgaben und Beiträge.
 Organisatorische Angelegenheiten der Abgaben(Zoll)verwaltung des Bundes.
 - 3. Angelegenheiten des Finanzwesens einschließlich der Finanzpolitik.
@@ -601,7 +601,7 @@ Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelege
 - 8. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission und der Anwältin für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
 
 ## Anl. 2F
-<!-- {"label":"Anl. 2F","id":"NOR40040412","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"Anl. 2F","id":"NOR40040417","since":"2004-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
 
 Anlage zu § 2
 -------------
@@ -629,7 +629,7 @@ Mitwirkung bei anlassbezogener Krisenbewältigung. Internationale Katastrophenhi
 Angelegenheiten des Zivilschutzes, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fallen.
 Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
 - 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
-- 3. Angelegenheiten des Dienstbetriebes der Bundespolizei und der Bundesgendarmerie und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei, der Bundesgendarmerie, der Zollwache und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 - 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
 - 5. Personenstandsangelegenheiten, soweit sie nicht von Justizbehörden zu vollziehen sind.
 Dazu gehören insbesondere auch:
