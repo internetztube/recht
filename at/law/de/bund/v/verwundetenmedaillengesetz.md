@@ -22,13 +22,13 @@ zu verleihen.
 (2) Die Verleihung der Verwundetenmedaille obliegt hinsichtlich der im Abs. 1 lit. a genannten Personen dem Bundesminister für Landesverteidigung, hinsichtlich der im Abs. 1 lit. b genannten Personen dem Bundesminister für Inneres.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12059966","since":"1975-07-09"} -->
+<!-- {"label":"§ 2","id":"NOR40011694","since":"1997-04-22","amended_by":"BGBl. I Nr. 38/1997"} -->
 
 § 2. (1) Die Verwundetenmedaille ist Personen zu verleihen, die
 - 1. als Angehörige des Bundesheeres
   - a) bei Kampfhandlungen während eines Einsatzes im Falle des § 2 Abs. 1 lit. a des Wehrgesetzes, BGBl. Nr. 181/1955, oder
-  - b) infolge ihres Dienstes während eines Auslandseinsatzes gemäß § 1 des Bundesverfassungsgesetzes vom 30. Juni 1965, BGBl. Nr. 173, über die Entsendung österreichischer Einheiten zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen,
-- 2. als Angehörige einer Sicherheitsbehörde infolge ihres Dienstes während eines Auslandseinsatzes gemäß § 1 des Bundesverfassungsgesetzes vom 30. Juni 1965, BGBl. Nr. 173, über die Entsendung österreichischer Einheiten zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen
+  - b) infolge ihres Dienstes während eines Auslandseinsatzes gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
+- 2. als Angehörige einer Sicherheitsbehörde infolge ihres Dienstes während eines Auslandseinsatzes gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
 eine Körperbeschädigung durch unmittelbare oder mittelbare Einwirkung von Kampfmitteln (Verwundung) erlitten haben. Eine Verwundung begründet den Anspruch auf Verleihung der Verwundetenmedaille.
 (2) Personen, die ihre Verwundung infolge einer von ihnen begangenen gerichtlich strafbaren Handlung erlitten haben, sind von der Verleihung der Verwundetenmedaille ausgeschlossen.
 
