@@ -499,16 +499,15 @@ anzuwenden.
 (4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall festzusetzen.
 
 ## § 25d
-<!-- {"label":"§ 25d","id":"NOR12108007","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 25d","id":"NOR40048884","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 §25d. (1) Die gemäß §25c festgesetzte Reisezulage gebührt für die Dauer des Aufenthaltes im Ausland, der bei Dienstreisen vom Inland in das Ausland oder vom Ausland in das Inland jeweils mit dem Grenzübertritt beginnt oder endet. Wird bei solchen Dienstreisen ein Flugzeug benützt, so gilt als Grenzübertritt der Abflug vom bzw. die Ankunft im inländischen Flughafen.
-(2) Die Tagesgebühr richtet sich nach dem Ansatz für jenes Land, in dem sich der Beamte zur Erfüllung seines Dienstauftrages aufhält.
-§17 Abs.1 ist mit der Abweichung anzuwenden, daß Bruchteile eines Tages, die bei der Berechnung der im Ausland zustehenden Tagesgebühren unberücksichtigt bleiben, bei der Berechnung der Tagesgebühr für das Inland einzubeziehen sind.
+(2) Die Tagesgebühr richtet sich nach dem Ansatz für jenes Land, in dem sich der Beamte zur Erfüllung seines Dienstauftrages aufhält. §17 Abs.1 ist mit der Abweichung anzuwenden, daß Bruchteile eines Tages, die bei der Berechnung der im Ausland zustehenden Tagesgebühren unberücksichtigt bleiben, bei der Berechnung der Tagesgebühr für das Inland einzubeziehen sind.
 (3) Ist bei Schiffsreisen die Verpflegung im Fahrpreis enthalten, so gebührt dem Beamten an Stelle des im §13 Abs.6 vorgesehenen Drittels der Tagesgebühr
-in der Gebührenstufe ein Betrag von
-1 95 S
-2a und 2b 135 S
-3 150 S
+| in der Gebührenstufe | ein Betrag von € |
+| 1 | 6,9 |
+| 2a und 2b | 9,8 |
+| 3 | 10,9 |
 (4) Die Nächtigungsgebühr richtet sich nach dem für den Nächtigungsort geltenden Ansatz. Bei Nachtfahrten richtet sich die Nächtigungsgebühr nach dem Ansatz für das Land, das während des überwiegenden Teiles der Nacht durchfahren wird.
 
 ## § 26
@@ -1085,7 +1084,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40035439","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 77","id":"NOR40048890","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1135,6 +1134,11 @@ Mit Ablauf des 31.Juli 1999 tritt §62 samt Überschrift in der bis zu diesem Ze
 (22) In der Fassung des Bundesgesetzes BGBl.I Nr.119/2002 treten in Kraft:
 - 1. §3 Abs.1 Z1 lit.b, Z2 lit.d und e und Z3 lit.e und §74 Z1 lit.e und Z2 lit.d mit 1.September 2002,
 - 2. §35i Abs.5 und §35j samt Überschrift mit 1.Jänner 2003.
+(23) In der Fassung des Bundesgesetzes BGBl.I Nr.130/2003 treten in Kraft:
+- 1. §3 Abs.1 Z4 lit.f sublit.cc mit 1.Jänner 2003,
+- 2. §2 Abs.5, §20 Abs.4, §21 Abs.1, §25c Abs.4, §39a, §49a Abs.1, §67 Abs.2 und §68 Abs.1 mit 1.Mai 2003,
+- 2a. der Entfall von §53 bis §56 mit 1.Mai 2004,
+- 3. §1 Abs.5, §39 Abs.3 mit 1.Jänner 2005.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
