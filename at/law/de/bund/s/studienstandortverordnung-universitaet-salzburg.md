@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Universität Salzburg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40032243","since":"2002-06-25","amended_by":"BGBl. II Nr. 231/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40034595","since":"2002-08-07","amended_by":"BGBl. II Nr. 310/2002"} -->
 
 §1. An der Universität Salzburg werden eingerichtet:
 (1) An der Geisteswissenschaftlichen Fakultät:
@@ -40,36 +40,48 @@ wissenschaft”,
 abgekürzt jeweils
 “Mag. Komm.”
 ____________________________________________________________________
-Deutsche Bakkalaureats- 6 “Bakkalaurea der
-Philologie studium Germanistik Philosophie” bzw.
-“Bakkalaureus der
+Deutsche Philologie Bakkalaureatsstudium 6 “Bakkalaurea
+Germanistik der
+Philosophie”
+bzw.
+“Bakkalaureus
+der
 Philosophie”,
-abgekürzt jeweils
+abgekürzt
+jeweils
 “Bakk. phil.”
-____________________________________________________________________
+________________________________________________
 Magisterstudium 3 “Magistra der
 Germanistik Philosophie”
-bzw. “Magister der
+bzw.
+“Magister der
 Philosophie”,
-abgekürzt jeweils
-“Mag. phil.”
+abgekürzt
+jeweils “Mag.
+phil.”
 ____________________________________________________________________
-Klassische Bakkalaureats- 6 “Bakkalaurea der
-Philologie - studium Philosophie” bzw.
-Griechisch Antike Literatur-, “Bakkalaureus der
-Geistes- und Philosophie”,
-Rezeptionsgeschichte abgekürzt jeweils
+Klassische Bakkalaureatsstudium 6 “Bakkalaurea
+Philologie Antike Literatur-, der
+- Griechisch Geistes- und Philosophie”
+Rezeptionsgeschichte bzw.
+“Bakkalaureus
+der
+Philosophie”,
+abgekürzt
+jeweils
 “Bakk. phil.”
-____________________________________________________________________
+________________________________________________
 Klassische Magisterstudium 3 “Magistra der
-Philologie - Antike Literatur-, Philosophie” bzw.
-Latein Geistes- und “Magister der
-Rezeptionsgeschichte Philosophie”,
-abgekürzt jeweils
-“Mag. phil.”.
+Philologie Antike Literatur-, Philosophie”
+- Latein Geistes- und bzw.
+Rezeptionsgeschichte “Magister der
+Philosophie”,
+abgekürzt
+jeweils “Mag.
+phil.”.”
 ____________________________________________________________________
 (2) An der Naturwissenschaftlichen Fakultät:
-___________________________________________________________________
+____________________________________________________________________
 Studienrichtung Art des Studiendauer akademischer
 Studiums in Semestern Grad
 ____________________________________________________________________
