@@ -156,8 +156,8 @@ Die Restlaufzeit ist von der im Schuldschein festgelegten Darlehenslaufzeit, unb
 (Anm.: es folgt der Text der Novellierungsanordnung)
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161773","since":"1987-11-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161781","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-Artikel II
-(Anm.: Zu BGBl. Nr. 340/1987)
-Der Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds und der Bundes-Wohn- und Siedlungsfonds sind ermächtigt, mit Banken, Versicherungsunternehmen und Ländern Verhandlungen betreffend die Einlösung der aushaftenden Forderungen zu führen und diesbezügliche Vorverträge abzuschließen. Die Ermächtigung zum Abschluß endgültiger Verträge bleibt einer besonderen bundesgesetzlichen Regelung vorbehalten.
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 607/1987, zu BGBl. Nr. 340/1987)**
+Der Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds und der Bundes-Wohn- und Siedlungsfonds sind ermächtigt, mit Kreditinstituten, Versicherungsunternehmen und Ländern Verhandlungen betreffend die Einlösung der aushaftenden Forderungen zu führen und diesbezügliche Vorverträge abzuschließen. Die Ermächtigung zum Abschluß endgültiger Verträge bleibt einer besonderen bundesgesetzlichen Regelung vorbehalten.
