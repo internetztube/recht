@@ -36,7 +36,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12109657","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40002067","since":"2000-01-15","amended_by":"BGBl. II Nr. 431/1999"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -85,13 +85,13 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - c) Arbeitsmarktservice Freistadt in Freistadt für den politischen Bezirk Freistadt
   - d) Arbeitsmarktservice Gmunden in Gmunden für den politischen Bezirk Gmunden
   - e) Arbeitsmarktservice Grieskirchen in Grieskirchen für den politischen Bezirk Grieskirchen
-  - f) Arbeitsmarktservice Kirchdorf an der Krems in Kirchdorf an der Krems für den politischen Bezirk Kirchdorf an der Krems mit Ausnahme der Gemeinden Grünburg und Steinbach an der Steyr
+  - f) Arbeitsmarktservice Kirchdorf an der Krems in Kirchdorf an der Krems für den politischen Bezirk Kirchdorf an der Krems
   - g) Arbeitsmarktservice Linz in Linz für die Stadt Linz und die politischen Bezirke Linz-Land und Urfahr-Umgebung
   - h) Arbeitsmarktservice Perg in Perg für den politischen Bezirk Perg
   - i) Arbeitsmarktservice Ried im Innkreis in Ried im Innkreis für den politischen Bezirk Ried im Innkreis
   - j) Arbeitsmarktservice Rohrbach in Rohrbach für den politischen Bezirk Rohrbach
   - k) Arbeitsmarktservice Schärding in Schärding für den politischen Bezirk Schärding
-  - l) Arbeitsmarktservice Steyr in Steyr für die Stadt Steyr, den politischen Bezirk Steyr-Land und die Gemeinden Grünburg und Steinbach an der Steyr
+  - l) Arbeitsmarktservice Steyr für die Stadt Steyr und den politischen Bezirk Steyr-Land
   - m) Arbeitsmarktservice Vöcklabruck in Vöcklabruck für den politischen Bezirk Vöcklabruck
   - n) Arbeitsmarktservice Wels in Wels für die Stadt Wels und den politischen Bezirk Wels-Land
 - 5. im Bereich der LGS Salzburg:
