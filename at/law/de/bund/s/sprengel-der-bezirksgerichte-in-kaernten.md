@@ -48,6 +48,12 @@ language_status: "official"
 § 13. Der Sprengel des Bezirksgerichts Klagenfurt umfaßt die Stadt mit eigenem Statut Klagenfurt und folgende Gemeinden:
 | Ebental, Grafenstein, Keutschach, Köttmannsdorf, Krumpendorf, Ludmannsdorf, Magdalensberg, Maria Rain, Maria Saal, Maria Wörth, Moosburg, Pörtschach am Wörther See, Poggersdorf, Schiefling am See, Techelsberg am Wörther See. |
 
+## Art. 1 § 20
+<!-- {"label":"Art. 1 § 20","id":"NOR12007455","since":"1979-04-28","amended_by":"BGBl. Nr. 168/1979"} -->
+
+§ 20. Der Sprengel des Bezirksgerichts Sankt Veit an der Glan umfaßt folgende Gemeinden:
+| Althofen, Brückl, Eberstein, Frauenstein, Friesach, Gurk, Guttaring, Hüttenberg, Klein Sankt Paul, Kappel am Krappfeld, Liebenfels, Metnitz, Mölbling, Sankt Georgen am Längsee, Sankt Veit an der Glan, Straßburg, Weitensfeld-Flattnitz. |
+
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR12007458","since":"1977-07-01","amended_by":"BGBl. Nr. 37/1977"} -->
 
