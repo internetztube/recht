@@ -12,6 +12,17 @@ language_status: "official"
 
 # Finanzierung der Autobahn Innsbruck–Brenner
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12146959","since":"1975-12-31","amended_by":"BGBl. Nr. 638/1975"} -->
+
+§ 1. Der Bund hat für die Benützung der im Verzeichnis 1 des Bundesstraßengesetzes 1971, BGBl. Nr. 286, angeführten A 13 Brenner Autobahn ein Entgelt einzuheben. Dieses ist in allgemeinen Richtlinien nach Fahrzeuggattung und Entfernung festzusetzen. Die Höhe des Entgeltes kann auch von anderen Merkmalen abhängig gemacht werden, insoweit dies im Interesse der Wirtschaftlichkeit des Straßenbetriebes geboten ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12146960","since":"1975-12-31","amended_by":"BGBl. Nr. 638/1975"} -->
+
+§ 2. (1) Die Herstellung, Erhaltung und Finanzierung der A 13 Brenner Autobahn sowie die Einhebung des Benützungsentgeltes und der aus Nebenbetrieben gezogenen Entgelte wird einer Kapitalgesellschaft übertragen. Diese Entgelte werden der Kapitalgesellschaft zur Abdeckung der Kosten für die Herstellung, Erhaltung und Finanzierung der A 13 Brenner Autobahn, der Kosten der Einhebung des Benützungsentgeltes sowie der angemessenen Verwaltungskosten überlassen. Darüber hinaus wird dieser Kapitalgesellschaft die Herstellung und Finanzierung jenes Abschnittes der im Verzeichnis 1 des Bundesstraßengesetzes 1971 angeführten A 12 Inntal Autobahn übertragen, der zwischen den Anschlußstellen Innsbruck/Ost und Innsbruck/West liegt.
+(2) Die Kapitalgesellschaft nach Abs. 1 ist in der Form einer Aktiengesellschaft zu errichten (Brenner Autobahn Aktiengesellschaft), deren Anteile bei einem Grundkapital bis zu 10 Millionen Schilling dem Bund mit 90 v. H. und dem Land Tirol mit 10 v. H. und bei einem Grundkapital über 10 Millionen Schilling dem Bund mit 75 v. H. und dem Land Tirol mit 25 v. H. vorbehalten bleiben.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12146961","since":"1971-08-14"} -->
 
@@ -33,6 +44,11 @@ language_status: "official"
 (5) Für die Beurteilung der Gesamtbelastung bei Krediten, bei welchen die Zinssätze jeweils für bestimmte Zeitabschnitte variabel festgesetzt werden, ist für die vertragliche Laufzeit die Gesamtbelastung nach der Formel laut Abs. 2 lit. d zum Zeitpunkt des Vertragsabschlusses maßgebend. Für die Ermittlung der Gesamtbelastung bei Anleihen sind vertraglich vorgesehene Tilgungsmöglichkeiten durch freihändigen Rückkauf nicht zu berücksichtigen.
 (6) Wird die Haftung des Bundes gemäß Abs. 1 und 2 für Fremdwährungsbeträge übernommen, so sind diese zu den im Zeitpunkt der Haftungsübernahme vom Bundesminister für Finanzen jeweils festgesetzten Kassenwerten auf die genannten Höchstbeträge anzurechnen.
 (7) Wird der Bund aus der Haftung in Anspruch genommen oder leistet er zur Vermeidung einer Inanspruchnahme aus der Haftung Zahlungen an die Brenner Autobahn Aktiengesellschaft, so sind die Aufwendungen hiefür aus dem Ertrag der Bundesmineralölsteuer zu bestreiten.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12146962","since":"1975-12-31","amended_by":"BGBl. Nr. 638/1975"} -->
+
+§ 3a. Die Forderung der Kapitalgesellschaft gegen den Bund auf Überlassung der Entgelte gemäß § 2 Abs. 1 ist ab dem Kalenderjahr 1968 höchstens mit dem Betrag in die Jahresabschlüsse der Kapitalgesellschaft einzustellen, den die Kapitalgesellschaft für die Herstellung, Erhaltung und Finanzierung der A 13 Brenner Autobahn sowie für die Kosten der Einhebung der Entgelte gemäß § 2 Abs. 1 und zur Deckung angemessener Verwaltungskosten aufgewendet hat.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR12146963","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
