@@ -1064,12 +1064,12 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 258. Die Abs. 1 und 2 des § 150 in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161314","since":"1991-12-28"} -->
+<!-- {"label":"Art. 2","id":"NOR12161315","since":"1993-05-27"} -->
 
 **Artikel II**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. Nr. 677/1991, zu BGBl. Nr. 560/1978)**
-Den am 31. Dezember 1991 in der Krankenversicherung nach dem Gewerblichen Sozialversicherungsgesetz versicherten Personen ist für die erstmalige Geltendmachung der Berechtigung gemäß § 25 Abs. 7 und 8 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 11 und 12 eine angemessene, vier Wochen nicht unterschreitende Frist einzuräumen, die ab Verständigung des (der) Versicherten über die Möglichkeit der Geltendmachung dieser Berechtigung zu laufen beginnt.
+**Schlußbestimmung**
+**(Anm.: aus BGBl. Nr. 336/1993, zu BGBl. Nr. 560/1978)**
+Für Personen, die gemäß Art. II Abs. 11 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, von der Pflichtversicherung in der Krankenversicherung nach dem Gewerblichen Sozialversicherungsgesetz ausgenommen sind, verliert die Ausnahme ihre Wirksamkeit, wenn dies bis 30. Juni 1994 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft beantragt wird. Die Pflichtversicherung in der Krankenversicherung nach dem Gewerblichen Sozialversicherungsgesetz beginnt in diesen Fällen mit dem Ersten des Kalendermonates, der der Antragstellung folgt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161307","since":"1990-07-01","amended_by":"BGBl. Nr. 741/1990"} -->
