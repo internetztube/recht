@@ -409,6 +409,15 @@ D. Devisen- und Valutengeschäft
 § 56. Die Bank ist berechtigt, Wechsel, Schecks und Auszahlungen auf auswärtige Plätze sowie ausländische Noten und Münzen, ferner im Inland zahlbare, nicht auf inländische Währung lautende Wechsel im Inland und im Ausland zu kaufen und zu verkaufen, Schecks und Anweisungen auf auswärtige Plätze abzugeben, dem Zahlungsverkehr mit dem Ausland dienende Konten zu führen, im Ausland Inkassi zu besorgen und Zahlungen für fremde Rechnung zu leisten, die zur Führung dieses Geschäftszweiges erforderlichen Guthaben zu halten und die zu ihrer fruchtbringenden Anlegung notwendigen geschäftlichen Transaktionen durchzuführen.
 (BGBl. Nr. 276/1969, Art. I Z 24)
 
+## Art. 10 § 57
+<!-- {"label":"Art. 10 § 57","id":"NOR12048324","since":"1986-11-21"} -->
+
+E. Depositen-
+Einlagen- und Girogeschäft
+§ 57. (1) Die Bank ist berechtigt, nach den vom Direktorium festzusetzenden Bestimmungen Edelmetall, Geld, Wertpapiere und Urkunden zur Aufbewahrung und Wertpapiere zur Verwaltung zu übernehmen. (BGBl. Nr. 47/1981, Art. I Z 15)
+(2) Die Bank kann sich von der ihr obliegenden Haftung, wenn eine an den Deponenten gerichtete schriftliche Aufforderung wegen Behebung des Depots innerhalb von 14 Tagen nicht befolgt worden ist, dadurch befreien, daß sie das Depot auf Kosten und Gefahr des Eigentümers zu Gerichtshanden erlegt.
+(BGBl. Nr. 276/1969, Art. I Z 25)
+
 ## Art. 10 § 58
 <!-- {"label":"Art. 10 § 58","id":"NOR12048325","since":"1984-02-01"} -->
 
