@@ -1345,49 +1345,6 @@ d 20
 - 5. Wird im Rahmen einer ergänzenden Lehrveranstaltung Ensembleunterricht erteilt, so ist für die Berechnung der Kollegiengeldabgeltung die Zahl der hiefür notwendigen Semesterstunden maßgebend.
 (3) Bei Hochschulprofessoren, bei denen sowohl die Voraussetzungen des Abs. 1 als auch des Abs. 2 zutreffen, ist die Kollegiengeldabgeltung für beide Tätigkeiten gesondert zu ermitteln und zusammenzuzählen; hiedurch darf der Betrag von 60 741 S nicht überschritten werden.
 
-## § 51b
-<!-- {"label":"§ 51b","id":"NOR12098083","since":"1977-06-18","amended_by":"BGBl. Nr. 318/1977"} -->
-
-Amtszulagen
-§ 51b. (1) Den in Abs. 4 und 5 aufgezählten akademischen Funktionären gemäß UOG an Universitäten sowie den in Abs. 4 bis 6 aufgezählten akademischen Funktionären an Kunsthochschulen und an der Akademie der bildenden Künste in Wien gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
-(2) Die Amtszulagengruppe richtet sich nach der Zahl der ordentlichen inskribierten Hörer des vorangegangenen Studienjahres auf Grund der Österreichischen Hochschulstatistik des Österreichischen Statistischen Zentralamtes.
-(3) Es werden zugewiesen
-------------------------------------------------------------------
-der Amtszu-
-lagengruppe I II III IV
-------------------------------------------------------------------
-Universitäten mehr als mehr als mehr als 2 000 oder
-(Hochschulen) 10 000 5 000 2 000 weniger
-mit Hörern Hörern Hörern Hörern
-------------------------------------------------------------------
-Fakultäten mehr als mehr als mehr als 2 000 oder
-mit 10 000 5 000 2 000 weniger
-Hörern Hörern Hörern Hörern
-(4) Die Amtszulage beträgt im Studienjahr
-------------------------------------------------------------------
-in der Amtszu- I II III IV
-lagengruppe -------------------------------------------------
-Schilling
-------------------------------------------------------------------
-für den Rektor 130 000 105 000 85 000 70 000
-------------------------------------------------------------------
-für den Dekan 70 000 60 000 45 000 30 000
-(5) Dem Stellvertreter des Rektors gebührt eine Amtszulage in der Höhe von 50 vH der Amtszulage des Rektors seiner Universität (Hochschule); dem Stellvertreter des Dekans gebührt eine Amtszulage von 50 vH der Amtszulage des Dekans seiner Fakultät.
-(6) Für Abteilungsleiter an Kunsthochschulen (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten ordentlichen Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
-(7) Wird die Funktion nur während eines Teiles des Studienjahres ausgeübt, so gebührt für jeden vollen Monat der Ausübung ein Zwölftel der Amtszulage.
-(8) Die Amtszulage erhöht sich jeweils zum 1. Oktober eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangen Jahr ansteigt.
-(9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
-
-## § 51c
-<!-- {"label":"§ 51c","id":"NOR12111211","since":"1994-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
-
-§ 51c. (1) Den nicht hauptamtlichen Vizerektoren, den Dekanen, Studiendekanen, Vizestudiendekanen, Vorsitzenden der Senate, Universitätskollegien, Fakultätskollegien und der Studienkommissionen der Universitäten gebührt für die Dauer der tatsächlichen Ausübung der Funktion gemäß UOG 1993 eine Amtszulage.
-(2) Bei der Bemessung der Amtszulage ist auf die mit der betreffenden Funktion verbundene besondere Verantwortung und auf die durchschnittliche Mehrbelastung gegenüber der hauptberuflichen Funktion als Universitätslehrer Bedacht zu nehmen. Eine allfällige gänzliche oder teilweise Befreiung von den Dienstpflichten als Universitätslehrer ist zu berücksichtigen.
-(3) Mit dieser Amtszulage gelten alle mit der Ausübung der betreffenden akademischen Funktion verbundenen Mehrbelastungen als abgegolten.
-(4) Die jeweilige Höhe der Amtszulagen für ein Studienjahr ist durch Verordnung des für die Angelegenheiten der Universitäten zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
-(5) Wird die im Abs. 1 genannte Funktion länger als einen Monat hindurch nicht ausgeübt, ruht der Anspruch auf Amtszulage bis zur Wiederausübung der Funktion.
-(6) Während des Ruhens der Amtszulage gemäß Abs. 5 gebührt dem Stellvertreter die Amtszulage in dem Ausmaß, auf das der Vertretene Anspruch gehabt hätte.
-
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12114570","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
