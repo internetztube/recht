@@ -34,11 +34,6 @@ gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Betr�
 - 7. in bürgerlichen Rechtssachen die Kosten, die von einer
 ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
 
-## § 1a
-<!-- {"label":"§ 1a","id":"NOR12026979","since":"1985-01-01"} -->
-
-§ 1a. (Anm.: Aufgehoben durch BGBl. Nr. 501/1984, Art. II Z 2.)
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12026981","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
 
