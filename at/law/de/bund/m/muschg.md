@@ -21,13 +21,13 @@ Gegenstand des Musterschutzes
 (2) Für neue Muster, die weder ärgerniserregend sind noch gegen die öffentliche Ordnung oder das Doppelschutzverbot verstoßen, kann nach diesem Bundesgesetz Musterschutz erworben werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12035448","since":"1991-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12036233","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
 
 Neuheit
 § 2. (1) Ein Muster gilt nicht als neu, wenn es mit dem Aussehen eines Gegenstandes, der der Öffentlichkeit vor dem Prioritätstag des Musters zugänglich gewesen ist, übereinstimmt oder diesem verwechselbar ähnlich ist und es naheliegt, dieses Aussehen auf die im Warenverzeichnis des Musters enthaltenen Erzeugnisse zu übertragen.
 (2) Für die Anwendung des Abs. 1 bleibt eine Offenbarung außer Betracht, wenn sie nicht früher
 als sechs Monate vor dem Prioritätstag des Musters erfolgt ist und unmittelbar oder mittelbar zurückgeht:
-- 1. auf einen offensichtlichen Mißbrauch zum Nachteil des Anmelders oder seines Rechtsnachfolgers oder
+- 1. auf einen offensichtlichen Mißbrauch zum Nachteil des Anmelders oder seines Rechtsvorgängers oder
 - 2. darauf, daß der Anmelder oder sein Rechtsvorgänger das Muster auf amtlichen oder amtlich anerkannten Ausstellungen im Sinne des Übereinkommens über internationale Ausstellungen, BGBl. Nr. 445/1980, zur Schau gestellt hat.
 (3) Abs. 2 Z 2 ist nur anzuwenden, wenn der Anmelder bei der Einreichung der Anmeldung angibt, daß das Muster bei der Ausstellung zur Schau gestellt worden ist, und hierüber innerhalb von vier Monaten nach der Einreichung eine Bestätigung der Ausstellungsleitung vorlegt. Darin ist der Tag der Ausstellungseröffnung und, sofern die erstmalige Offenbarung nicht gleichzeitig erfolgt ist, auch deren Tag anzugeben. Der Bestätigung ist eine Darstellung des Musters beizufügen, die mit einem Beglaubigungsvermerk der Ausstellungsleitung versehen ist.
 
@@ -112,11 +112,11 @@ Formerfordernisse der Anmeldung
 § 13. Muster, die derselben Klasse angehören, können in einer Sammelanmeldung zusammengefaßt werden. Die Sammelanmeldung darf nicht mehr als fünfzig Muster umfassen. Von der Möglichkeit des § 14 kann jedoch nur für alle in einer Sammelanmeldung zusammengefaßten Muster gemeinsam Gebrauch gemacht werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12035460","since":"1991-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR12036234","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
 
 § 14. Das Exemplar und die Abbildung des Musters sowie die Beschreibung können offen oder in einem versiegelten Umschlag überreicht werden (Geheimmuster). Der Umschlag ist zu öffnen:
-- 1. auf Antrag des Musterinhabers;
-- 2. auf Antrag eines Dritten, sofern dieser nachweist, daß sich der Musterinhaber ihm gegen über auf das Muster berufen hat;
+- 1. auf Antrag des Musteranmelders;
+- 2. auf Antrag eines Dritten, sofern dieser nachweist, daß sich der Musteranmelder ihm gegenüber auf das Muster berufen hat;
 - 3. von Amts wegen achtzehn Monate nach dem Prioritätstag des Musters.
 
 ## § 15
@@ -208,12 +208,12 @@ Aberkennung
 (3) Der Anspruch verjährt gegenüber dem gutgläubigen Musterinhaber innerhalb dreier Jahre vom Tag seiner Eintragung in das Musterregister an. § 49 Abs. 4 und 7 des Patentgesetzes 1970 ist sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12035472","since":"1991-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR12036235","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
 
 IV. ZUSTÄNDIGKEIT UND VERFAHREN
 Allgemeines
 § 26. (1) Zur Beschlußfassung und zu den sonstigen Erledigungen in Angelegenheiten des Musterschutzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Patentamt zuständig. Im Patentamt ist hiezu das nach der Geschäftsverteilung zuständige Mitglied der mit diesen Angelegenheiten betrauten Rechtsabteilung berufen, soweit sie nicht dem Präsidenten, der Beschwerdeabteilung oder der Nichtigkeitsabteilung vorbehalten sind.
-(2) Die §§ 52 bis 56, 58, 60, 61, 64, 66 bis 69, 76 Abs. 1, 4 und 5, 79, 82 bis 86 und 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden. Die Rechtsabteilung ist auch dann zuständige Abteilung im Sinne des § 130 Abs. 1 des Patentgesetzes 1970, wenn die versäumte Handlung bei einer Kammer der gewerblichen Wirtschaft vorzunehmen war.
+(2) Die §§ 52 bis 56, 57 Abs. 2, §§ 57b, 58, 58a, 58b, 60, 61, 64, 66 bis 69, 76 Abs. 1, 4 und 5, §§ 79, 82 bis 86, 126 bis 137 und 172a Abs. 1 des Patentgesetzes 1970 sind sinngemäß anzuwenden. Die Rechtsabteilung ist auch dann zuständige Abteilung im Sinne des § 130 Abs. 1 des Patentgesetzes 1970, wenn die versäumte Handlung bei einer Kammer der gewerblichen Wirtschaft vorzunehmen war.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12035473","since":"1991-01-01"} -->
@@ -262,16 +262,16 @@ Akteneinsicht
 (6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12035478","since":"1991-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR12036236","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
 
 Vertreter
-§ 32. (1) Wer in Angelegenheiten des Musterschutzes vor einer Kammer der gewerblichen Wirtschaft, vor dem Patentamt oder vor dem Obersten Patent- und Markensenat als Vertreter einschreitet, muß seinen Wohnsitz im Inland haben. Er hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
+§ 32. (1) Wer in Angelegenheiten des Musterschutzes vor einer Kammer der gewerblichen Wirtschaft, vor dem Patentamt oder vor dem Obersten Patent- und Markensenat als Vertreter einschreitet, muß seinen Wohnsitz im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis. Eine Bevollmächtigung zur Übertragung eines Musters ist jedoch in jedem Fall durch eine schriftliche Vollmacht darzutun, die ordnungsgemäß beglaubigt sein muß.
-(3) Schreitet ein Vertreter ohne Vollmacht ein oder im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor einer Kammer der gewerblichen Wirtschaft und vor der Rechtsabteilung des Patentamtes nur geltend machen, wenn er einen im Inland wohnhaften Vertreter hat. Vor der Beschwerdeabteilung und vor der Nichtigkeitsabteilung des Patentamtes sowie vor dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen inländischen Rechtsanwalt, Patentanwalt oder Notar vertreten ist.
-(5) Die einem inländischen Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor einer Kammer der gewerblichen Wirtschaft, vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Muster anzumelden, Anmeldungen zurückzuziehen, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertreterkosten anzunehmen sowie einen Stellvertreter zu bestellen.
+(3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor einer Kammer der gewerblichen Wirtschaft und vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Beschwerdeabteilung und vor der Nichtigkeitsabteilung des Patentamtes sowie vor dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist.
+(5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor einer Kammer der gewerblichen Wirtschaft, vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Muster anzumelden, Anmeldungen zurückzuziehen, auf veröffentlichte Muster zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
 (6) Die Bevollmächtigung gemäß Abs. 5 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
-(7) Soll der Vertreter auch ermächtigt sein, auf ein veröffentlichtes Muster (§ 17) ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
+(7) Soll ein Vertreter, der nicht Rechtsanwalt, Patentanwalt oder Notar ist, auch ermächtigt sein, auf ein veröffentlichtes Muster (§ 17) ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12035479","since":"1991-01-01"} -->
@@ -347,7 +347,7 @@ Erneuerungsgebühr
 (2) Die Erneuerungsgebühren können von jede an dem Muster interessierten Person eingezahlt werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12035488","since":"1991-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR12036237","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
 
 Verfahrensgebühren
 § 42. (1) Die Gebühren betragen für:
@@ -365,14 +365,14 @@ Eintragungen in das Musterregister..............700 S;
 b) den Antrag auf Eintragung einer
 Streitanmerkung (§ 22 Abs. 3)...................300 S.
 (2) Die Gebühren gemäß Abs. 1 sind für jedes angemeldete oder geschützte Muster zu zahlen, das Gegenstand des Antrages, der Beschwerde oder der Berufung ist.
-(3) Die Gebühren gemäß Abs. 1 Z 1 und 3 sind zurückzuerstatten, wenn die Beschwerde oder die Berufung im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Von den im Abs. 1 Z 3 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zur mündlichen Verhandlung gekommen ist. Von den im Abs. 1 Z 4 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der Antrag vor der Beschlußfassung zurückgezogen wird.
+(3) Die Gebühren gemäß Abs. 1 Z 1 und 3 sind zurückzuerstatten, wenn die Beschwerde oder die Berufung im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Von den im Abs. 1 Z 2 und 3 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabteilung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zu einer mündlichen Verhandlung gekommen ist. Von den im Abs. 1 Z 4 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der Antrag vor der Beschlußfassung zurückgezogen wird.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12035489","since":"1991-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR12036238","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
 
 Besondere Gebühren
-§ 43. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen sowie für Registerauszüge festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 100 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970 sinngemäß anzuwenden.
-(2) Sind durch eine Verordnung gemäß Abs. 1 Gebühren festgesetzt, so dürfen amtliche Ausfertigungen, Bestätigungen und Beglaubigungen erst nach Zahlung der hierauf entfallenden Gebühren angefertigt und ausgefolgt werden. Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund dieses Bundesgesetzes zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht rechtzeitig gezahlt werden.
+§ 43. (1) Mit Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Veröffentlichungen, Beglaubigungen, Registerauszüge, Musterzertifikate, Prioritätsbelege und Amtszeugnisse festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 100 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970 sinngemäß anzuwenden.
+(2) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund dieses Bundesgesetzes zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht rechtzeitig gezahlt werden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12035490","since":"1991-01-01"} -->
