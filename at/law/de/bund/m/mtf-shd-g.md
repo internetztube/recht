@@ -60,6 +60,30 @@ A. Allgemeines
 (2) Das erste Ausbildungsjahr dient der Vertiefung der Allgemeinbildung und der Vorbereitung auf die Ausbildung im Krankenpflegefachdienst und ist gemäß den einschlägigen schulrechtlichen Vorschriften am Sitz einer Krankenanstalt zu führen.
 (3) Das zweite, dritte und vierte Ausbildungsjahr dient der theoretischen und praktischen Ausbildung in der allgemeinen Krankenpflege und in der Kinderkranken- und Säuglingspflege.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12130825","since":"1993-09-01"} -->
+
+§ 7. (1) Im zweiten, dritten und vierten Ausbildungsjahr darf die Ausbildung in der allgemeinen Krankenpflege nur an allgemeinen Krankenpflegeschulen, die Ausbildung in der Kinderkranken- und Säuglingspflege nur an Kinderkrankenpflegeschulen erfolgen.
+(2) Krankenpflegeschulen dürfen nur an Krankenanstalten errichtet werden, welche die zur praktischen Unterweisung notwendigen Fachabteilungen besitzen, mit den für die Erreichung des Ausbildungszweckes erforderlichen Lehr- und Hilfskräften sowie Lehrmitteln ausgestattet sind und entsprechende Unterbringungsmöglichkeiten für die auszubildenden Personen aufweisen.
+(3) Die medizinisch-wissenschaftliche Leitung einer Krankenpflegeschule obliegt einem (einer) Arzt (Ärztin), der (die) die hiefür erforderliche fachliche Eignung besitzt. Die fachspezifische und organisatorische Leitung einschließlich der Dienstaufsicht und der Internatsleitung obliegt einem(einer) hiefür fachlich und pädagogisch geeigneten Direktor(in), der (die) die Berufsberechtigung zur Ausübung des jeweiligen Krankenpflegefachdienstes besitzt und über die notwendige Berufserfahrung verfügt.
+(4) Die Krankenpflegeschulen sind so zu führen, daß die Erreichung des Ausbildungszieles gewährleistet ist.
+(5) Die Errichtung und Führung einer Krankenpflegeschule bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Krankenpflegeschule den Bestimmungen dieses Bundesgesetzes entspricht. Sie ist zurückzunehmen, wenn die Voraussetzungen für eine dem Gesetz entsprechende Krankenpflegeausbildung nicht mehr gegeben sind.
+(6) Gegen Bescheide des Landeshauptmannes gemäß Abs. 5 ist eine Berufung nicht zulässig.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12130826","since":"1993-09-01"} -->
+
+§ 8. (1) Über die Aufnahme der angemeldeten Aufnahmewerber(innen) entscheidet eine Kommission. Diese setzt sich zusammen aus:
+- 1. dem (der) leitenden Sanitätsbeamten(in) des Landes oder dessen (deren) Stellvertreter(in) als Vorsitzende(n),
+- 2. dem (der) medizinisch-wissenschaftlichen Leiter(in) der Krankenpflegeschule oder dessen (deren) Stellvertreter(in),
+- 3. dem (der) Direktor(in) der Krankenpflegeschule,
+- 4. einem(r) Vertreter(in) des Rechtsträgers der Krankenpflegeschule,
+- 5. einem(r) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstnehmer(innen) aus dem Kreise der Krankenpflegepersonen,
+- 6. einem(r) Schülervertreter(in).
+Wird die Schule nicht von einer Gebietskörperschaft geführt, hat der Kommission auch ein(e) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstgeber anzugehören. Die Kommission ist vom Landeshauptmann für die Dauer von jeweils vier Jahren zu bestellen. Außerdem ist für jedes der Kommissionsmitglieder ein(e) Stellvertreter(in) zu bestellen. Wird die Krankenpflegeschule von einem kirchlichen Rechtsträger geführt, hat an Stelle des (der) Vertreters (Vertreterin) der gesetzlichen Interessenvertretung der Dienstgeber ein(e) Vertreter(in) einer kirchlichen Einrichtung der Kommission anzugehören. Die Zugehörigkeit zur Aufnahmekommission endet vorzeitig, wenn ein Mitglied die Funktion, auf Grund derer seine Bestellung vorgenommen worden ist, verliert.
+(2) Die Kommission ist beschlußfähig, wenn alle Kommissionsmitglieder ordnungsgemäß geladen, und außer dem Vorsitzenden oder dessen Stellvertreter mindestens die Hälfte der übrigen Mitglieder oder deren Stellvertreter anwesend sind. Die Kommission entscheidet mit einfacher Stimmenmehrheit.
+(3) In eine Krankenpflegeschule sind nach Maßgabe der verfügbaren Plätze jene Bewerber(innen) aufzunehmen, welche die im § 9 Abs. 1 in Zusammenhalt mit Abs. 8 angeführten Voraussetzungen erfüllen oder denen gemäß den Bestimmungen des § 9 Abs. 2 und 7 eine Nachsicht hievon erteilt worden ist. Übersteigt die Zahl der Bewerber(innen) die Zahl der verfügbaren Plätze, so sind jene Bewerber(innen) aufzunehmen, die nach dem Urteil der Kommission für die Ausübung des Krankenpflegeberufes besonders geeignet sind.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12130828","since":"1973-09-01"} -->
 
@@ -113,6 +137,22 @@ Ausbildung im Rahmen eines Dienstverhältnisses
 <!-- {"label":"§ 13","id":"NOR12130832","since":"1973-09-01"} -->
 
 § 13. Die näheren Bestimmungen über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über den Lehrplan und den Betrieb von Krankenpflegeschulen sind nach Maßgabe einer geordneten und zweckmäßigen Ausbildung für den Krankenpflegeberuf vom Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen. Hiebei sind insbesondere auch die Unterkunfts- und Ausbildungsbedingungen festzulegen und ist sicherzustellen, daß Schüler(innen) zu einer praktischen Unterweisung am Krankenbett und im Operationssaal erst mit Erreichung des Alters von 17 Jahren und zur praktischen Einführung in das Gebiet der Röntgen- und Isotopenkunde erst nach Vollendung des 18. Lebensjahres herangezogen werden. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12130833","since":"1993-09-01"} -->
+
+C. Prüfungen und Zeugnisse.
+§ 14. (1) Zur Beurteilung des Ausbildungserfolges in der allgemeinen Krankenpflege und in der Kinderkranken- und Säuglingspflege sind Prüfungen abzuhalten.
+(2) Im zweiten, dritten und vierten Ausbildungsjahr sind Einzelprüfungen von den Lehrkräften des betreffenden Unterrichtsfaches abzuhalten, worüber am Ende des jeweiligen Ausbildungsjahres ein Zeugnis auszustellen ist. Darüber hinaus haben sich die Lehrkräfte während der gesamten Ausbildungszeit vom Ausbildungserfolg der Krankenpflegeschüler(innen) laufend zu überzeugen. Am Ende des vierten Ausbildungsjahres ist nach Abschluß der Gesamtausbildung eine kommissionelle Prüfung (Diplomprüfung) abzunehmen.
+(3) Die Mitglieder der Prüfungskommission sind vom Landeshauptmann zu bestellen. Der Prüfungskommission haben anzugehören:
+- 1. der (die) leitende Sanitätsbeamte(in) des Landes oder dessen (deren) Stellvertreter(in) als Vorsitzende(r),
+- 2. der (die) medizinisch-wissenschaftliche Leiter(in) der Krankenpflegeschule,
+- 3. der (die) Direktor(in) der Krankenpflegeschule,
+- 4. ein(e) Vertreter(in) des Rechtsträgers der jeweiligen Krankenpflegeschule,
+- 5. ein(e) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstnehmer(innen).
+Die Vertreter des Rechtsträgers der Krankenpflegeschule und der gesetzlichen Interessenvertretung der Dienstnehmer(innen) haben beratende Stimme. Wird die Krankenpflegeschule nicht von einer Gebietskörperschaft geführt, hat der Kommission auch ein(e) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstgeber anzugehören, dem (der) beratende Stimme zukommt. Wird die Krankenpflegeschule von einem kirchlichen Rechtsträger geführt, hat an Stelle des (der) Vertreters(Vertreterin) der gesetzlichen Interessenvertretung der Dienstgeber ein(e) Vertreter(in) einer kirchlichen Einrichtung der Kommission anzugehören, dem (der) ebenfalls beratende Stimme zukommt.
+(4) Die Zugehörigkeit zur Prüfungskommission endet, wenn ein Mitglied die Funktion, auf Grund der seine Bestellung vorgenommen worden ist, verliert.
+(5) Bei Nichtbestehen einer Einzelprüfung ist diese zu wiederholen. Werden am Ende eines Ausbildungsjahres höchstens zwei Unterrichtsfächer negativ abgeschlossen, so ist in diesen Fächern eine kommissionelle Wiederholungsprüfung abzulegen. Nähere Vorschriften über die Durchführung der Prüfungen, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen die Prüfung oder ein Ausbildungsjahr wiederholt werden kann, sowie über die Form und den Inhalt der auszustellenden Zeugnisse und Diplome sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12130834","since":"1993-01-01"} -->
@@ -210,6 +250,13 @@ Berufsbezeichnungen.
 § 38. (1) Die Ausbildung für den medizinisch-technischen Fachdienst darf nur an Schulen für den medizinisch-technischen Fachdienst erfolgen.
 (2) Schulen für den medizinisch-technischen Fachdienst können nur an Krankenanstalten errichtet werden, welche die zur praktischen Ausbildung notwendigen Fachabteilungen besitzen und mit den für die Erreichung der Ausbildungszwecke erforderlichen Lehr- und Hilfskräften sowie Lehrmitteln ausgestattet sind.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12130859","since":"1993-09-01"} -->
+
+§ 39. (1) Hinsichtlich der Bewilligung der Schulen für den medizinisch-technischen Fachdienst gilt § 7 Abs. 4 bis 6.
+(2) Die medizinisch-wissenschaftliche Leitung einer Schule für den medizinisch-technischen Fachdienst obliegt einem (einer) Arzt (Ärztin), der (die) die hiefür erforderliche fachliche Eignung besitzt.
+(3) Die fachspezifische und organisatorische Leitung einer Schule für den medizinisch-technischen Fachdienst einschließlich der Dienstaufsicht obliegt einem(r) hiefür fachlich und pädagogisch geeigneten Direktor(in), der (die) die Berufsberechtigung zur Ausübung des medizinisch-technischen Fachdienstes besitzt und über die notwendige Berufserfahrung verfügt.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12130860","since":"1973-09-01","amended_by":"BGBl. Nr. 197/1973"} -->
 
@@ -278,6 +325,11 @@ Pflegehelfer
 - 2. im stationären Langzeitbereich in Krankenanstalten oder in Pflegeheimen sowie
 - 3. im Rahmen von Institutionen, die Hauskrankenpflege anbieten,
 zu erfolgen.
+
+## § 43e
+<!-- {"label":"§ 43e","id":"NOR12130868","since":"1993-09-01"} -->
+
+§ 43e. Die medizinisch-wissenschaftliche Leitung eines Lehrganges obliegt einem (einer) Arzt (Ärztin), der (die) die hiefür erforderliche fachliche Eignung besitzt. Die fachspezifische und organisatorische Leitung einschließlich der Dienstaufsicht obliegt einem (einer) hiefür fachlich und pädagogisch geeigneten Direktor(in), der (die) die Berufsberechtigung zur Ausübung des Krankenpflegefachdienstes besitzt und über die notwendige Berufserfahrung verfügt.
 
 ## § 43f
 <!-- {"label":"§ 43f","id":"NOR12130869","since":"1993-01-01"} -->
