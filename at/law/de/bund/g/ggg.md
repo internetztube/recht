@@ -64,24 +64,30 @@ Beginn.
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12033540","since":"1988-01-01","amended_by":"BGBl. Nr. 646/1987"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR12035103","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 II. Art der Gebührenentrichtung
 § 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a, d, e, h, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Gerichtskostenmarken, durch Freistempelabdrucke, durch Einzahlung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung beim Rechnungsführer (bei der Kasse) dieses Gerichtes entrichtet werden.
-(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können die Gebühren, die im Einzelfall 1 000 S übersteigen, auch durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten. In diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen. Auf dem Beleg sind der Vermerk Gerichtsgebühren anzubringen und die am Verfahren beteiligten Parteien genau zu bezeichnen. Für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich.
+(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch
+- 1. durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 1 000 S übersteigen; in diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen; auf dem Beleg sind der Vermerk Gerichtsgebühren anzubringen und die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich;
+- 2. durch Abbuchung und Einziehung entrichten, wenn
+  - a) die kontoführende Stelle (Bank, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und
+  - b) die Eingabe einen Hinweis auf die erteilte Abbuchungsermächtigung, die Angabe des Kontos, von dem die Gebühren einzuziehen sind und allenfalls den höchstens abzubuchenden Betrag enthält.
 (3) Als Beleg dient
 - a) der von einem Postamt oder einer Bank bestätigte Zahlungsbeleg in Urschrift oder Ablichtung oder
 - b) eine Gleichschrift des spätestens zugleich mit dem Schriftsatz abzusendenden Überweisungsauftrages, wenn darauf der Parteienvertreter oder die öffentlich-rechtliche Körperschaft mit Datum und Unterschrift bestätigt, daß der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
-(4) Die festen Gebühren, die in den Tarifposten 9 lit. c (Grundbuchsauszüge), lit. d (Abschriftsgebühr), 10 IV (Registerauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 3 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Verwendung von Gerichtskostenmarken zu entrichten.
-(5) Ist bereits ein Zahlungsauftrag erlassen worden, so können die Gebühren durch Einzahlung oder durch Überweisung auf das Postscheckkonto des Gerichtes oder der Einbringungsstelle entrichtet werden.
+(4) Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung (Abs. 2 Z 2) zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
+(5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
+(6) Die festen Gebühren, die in den Tarifposten 9 lit. c (Grundbuchsauszüge), lit. d (Abschriftsgebühr), 10 IV (Registerauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 3 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Verwendung von Gerichtskostenmarken zu entrichten.
+(7) Ist bereits ein Zahlungsauftrag erlassen worden, so können die Gebühren durch Einzahlung oder durch Überweisung auf das Postscheckkonto des Gerichtes oder der Einbringungsstelle entrichtet werden.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12033541","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12035105","since":"1989-08-01"} -->
 
 Gerichtskostenmarken, Freistempelabdrucke,
 Einzahlung
-§ 5. Gerichtskostenmarken sind Bundesstempelmarken mit dem Aufdruck „Justiz''. Die Gerichtskostenmarken dürfen durch Freistempelabdrucke ersetzt werden. Der Bundesminister für Justiz hat auf Antrag die Verwendung einer Freistempelmaschine (eines Freistempelabdruckes) zur Entrichtung von Gerichtsgebühren zu genehmigen, wenn der Antragsteller glaubhaft macht, daß hiefür nach Art und Umfang seiner Gebührenpflicht ein Bedarf gegeben ist und die Gewähr dafür besteht, daß er die für die Verwendung von Freistempelmaschinen (Abdrucken) festgesetzten Bedingungen einhält. Die erteilte Genehmigung ist zu widerrufen, wenn die für die Genehmigung maßgebenden Voraussetzungen wegfallen, wenn der Berechtigte die für die Verwendung von Freistempelmaschinen festgesetzten Bedingungen nicht einhält oder wenn der begründete Verdacht besteht, daß er Gebühren hinterzogen oder die Freistempelmaschine anderen Personen zur Verwendung überlassen hat. Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung und Einbringung der Gerichts- und Justizverwaltungsgebühren durch Verordnung zu regeln:
-- 1. die näheren Bestimmungen über die Gerichtskostenmarken, insbesondere ihre Herstellung, Ausgabe, Einziehung, Neuauflage, Verwendung und den Umtausch, wobei für den Umtausch unbrauchbarer Gerichtskostenmarken ein Abzug von 20 vH des Wertes vorzuschreiben ist;
+§ 5. Gerichtskostenmarken sind Bundesstempelmarken mit dem Aufdruck „Justiz”. Die Gerichtskostenmarken dürfen durch Freistempelabdrucke ersetzt werden. Der Bundesminister für Justiz hat auf Antrag die Verwendung einer Freistempelmaschine (eines Freistempelabdruckes) zur Entrichtung von Gerichtsgebühren zu genehmigen, wenn der Antragsteller glaubhaft macht, daß hiefür nach Art und Umfang seiner Gebührenpflicht ein Bedarf gegeben ist und die Gewähr dafür besteht, daß er die für die Verwendung von Freistempelmaschinen (Abdrucken) festgesetzten Bedingungen einhält. Die erteilte Genehmigung ist zu widerrufen, wenn die für die Genehmigung maßgebenden Voraussetzungen wegfallen, wenn der Berechtigte die für die Verwendung von Freistempelmaschinen festgesetzten Bedingungen nicht einhält oder wenn der begründete Verdacht besteht, daß er Gebühren hinterzogen oder die Freistempelmaschine anderen Personen zur Verwendung überlassen hat. Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung und Einbringung der Gerichts- und Justizverwaltungsgebühren durch Verordnung zu regeln:
+- 1. die näheren Bestimmungen über die Gerichtskostenmarken, insbesondere ihre Herstellung, Ausgabe, Einziehung, Neuauflage, Verwendung und den Umtausch;
 - 2. die näheren Bestimmungen über die Genehmigung und den Widerruf des Betriebes einer Freistempelmaschine, über die Art der Freistempelmaschinen und deren Abdrucke, über die Überprüfung des Betriebes, über die Anbringung der Freistempelabdrucke sowie über die Verrechnung der Abdrucke durch den Erlag von Kostenvorschüssen;
 - 3. die näheren Bestimmungen über die Einzahlung der Gerichts- und Justizverwaltungsgebühren beim Rechnungsführer oder auf das Postscheck(Sonder)konto des Gerichtes.
 
@@ -268,7 +274,7 @@ außerstreitigen Verfahren
 (2) Zur Entrichtung der Pauschalgebühr sind die Erben verpflichtet; sie sind berechtigt, von Vermächtnisnehmern und Noterben den Ersatz der Gebühr, die auf das auszufolgende Vermögen entfällt, zu fordern, es sei denn, daß ihnen der Erblasser die Gebührenentrichtung auferlegt hat.
 
 ## Art. 1 § 25
-<!-- {"label":"Art. 1 § 25","id":"NOR12033561","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 25","id":"NOR12035106","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 IV. Grundbuchsachen
 Zahlungspflicht für die Eintragungsgebühr
@@ -277,6 +283,7 @@ Zahlungspflicht für die Eintragungsgebühr
 - b) derjenige, dem die Eintragung zum Vorteil gereicht und
 - c) bei Eintragungen im Wege der Zwangsvollstreckung auch der Verpflichtete, soweit die Eintragungsgebühr nicht nach § 75 EO dem Gläubiger zur Last fällt.
 (2) Ist ein nach § 38 lit. c GBG 1955 vorgemerktes Pfandrecht nachträglich gelöscht worden, weil sich in der Folge auf Grund einer rechtskräftigen Entscheidung einer Behörde herausgestellt hat, daß die der Pfandrechtseintragung zugrunde liegende Forderung von Anfang an nicht bestanden hat, so erlischt die im Abs. 1 lit. a vorgesehene Zahlungspflicht. Bereits entrichtete Gerichtsgebühren sind zurückzuzahlen; bei teilweiser Löschung des nach § 38 lit. c GBG 1955 vorgemerkten Pfandrechtes sind entrichtete Gerichtsgebühren verhältnismäßig zurückzuzahlen.
+(3) Die Zahlungspflicht für die Eintragungsgebühr erlischt, wenn die Grundbuchseintragung auf Grund eines Rekurses gegen den Bewilligungsbeschluß gelöscht wird. Bereits entrichtete Gerichtsgebühren sind zurückzuzahlen; bei teilweiser Löschung sind entrichtete Gerichtsgebühren verhältnismäßig zurückzuzahlen.
 
 ## Art. 1 § 26
 <!-- {"label":"Art. 1 § 26","id":"NOR12033562","since":"1985-01-01"} -->
@@ -327,10 +334,10 @@ D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN
 (4) Der Anspruch auf Rückzahlung erlischt drei Jahre nach Ablauf des Kalenderjahres, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12033567","since":"1987-10-01","amended_by":"BGBl. Nr. 292/1987"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR12035107","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 E. FEHLBETRÄGE UND HAFTUNG
-§ 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen.
+§ 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen.
 (2) Für den Mehrbetrag nach Abs. 1 haften als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen die Bevollmächtigten und die gesetzlichen Vertreter, die den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Gebühr begründet wird, verfaßt oder überreicht haben.
 (3) Eine Verpflichtung zur Entrichtung des im Abs. 1 angeführten Mehrbetrages entsteht aber nicht, wenn
 - a) die Gerichtsgebühren spätestens am Tag der Überreichung der Eingabe auf das Postscheck(Sonder)konto des Gerichtes eingezahlt werden oder
@@ -338,7 +345,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12033568","since":"1988-01-01","amended_by":"BGBl. Nr. 646/1987"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12035109","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -372,7 +379,7 @@ Anmerkungen
 - 5. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 1 wird dadurch nicht berührt, daß eine im Verfahren erster Instanz ergangene Entscheidung aufgehoben oder abgeändert wird.
 - 6. Die Pauschalgebühr nach Tarifpost 1 ist nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung erster Instanz das Verfahren fortgesetzt wird.
 - 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
-- 8. Gebührenfrei sind Verfahren (einschließlich Mahnklagen und gerichtliche Aufkündigungen) vor einem Arbeitsgericht bei einem Wert des Streitgegenstandes bis 6 000 S.
+- 8. Gebührenfrei sind Verfahren (einschließlich Mahnklagen und gerichtliche Aufkündigungen) vor einem Arbeitsgericht bei einem Wert des Streitgegenstandes bis 15 000 S.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -398,7 +405,7 @@ Anmerkungen
 - 2. Neben den Pauschalgebühren nach Tarifpost 2 sind in Verfahren zweiter Instanz keine weiteren Gerichtsgebühren zu entrichten. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 - 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
 - 4. Die Pauschalgebühr nach Tarifpost 2 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung zweiter Instanz das Verfahren fortgesetzt oder die zweite Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
-- 5. Gebührenfrei sind arbeitsgerichtliche Rechtsmittelverfahren zweiter Instanz bei einem Wert des Streitgegenstandes bis 6 000 S.
+- 5. Gebührenfrei sind arbeitsgerichtliche Rechtsmittelverfahren zweiter Instanz bei einem Wert des Streitgegenstandes bis 15 000 S.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -422,7 +429,7 @@ ZPO.
 - 2. Die Pauschalgebühr nach Tarifpost 3 ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn über das Rechtsmittel nicht entschieden wird. Nur in den Fällen, in denen eine außerordentliche Revision verworfen (zurückgewiesen) wird, weil die Entscheidung nicht von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, ermäßigt sich die Gebühr auf die Hälfte; bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 3. Neben den Pauschalgebühren nach Tarifpost 3 sind in Verfahren dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
 - 4. Die Pauschalgebühr nach Tarifpost 3 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn die dritte Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
-- 5. Gebührenfrei sind arbeitsgerichtliche Rechtsmittelverfahren dritter Instanz bei einem Wert des Streitgegenstandes bis 6 000 S.
+- 5. Gebührenfrei sind arbeitsgerichtliche Rechtsmittelverfahren dritter Instanz bei einem Wert des Streitgegenstandes bis 15 000 S.
 II. Exekutionsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -465,7 +472,7 @@ Anmerkungen
 - 4. Neben den Pauschalgebühren nach Tarifpost 4 sind in Exekutionsverfahren keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 - 5. Die Pauschalgebühren nach Tarifpost 4 lit. b umfassen auch die Anträge auf Einverleibung des Pfandrechtes im Range der Anmerkung der Einleitung des Versteigerungsverfahrens (§ 208 EO); die Eintragungsgebühren nach Tarifpost 9 lit. b sind jedoch zu entrichten.
 - 6. Wird in einem Exekutionsantrag neben einer Exekution auf das unbewegliche Vermögen auch die Anwendung anderer Exekutionsmittel beantragt (§ 14 EO), so unterliegt dieser Exekutionsantrag der Pauschalgebühr nach Tarifpost 4 lit. b; daneben ist keine weitere Gerichtsgebühr zu entrichten.
-- 7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel von einem Arbeitsgericht (§ 1 Z 11 EO) stammt, bei einem Wert des Streitgegenstandes bis 6 000 S.
+- 7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel von einem Arbeitsgericht (§ 1 Z 11 EO) stammt, bei einem Wert des Streitgegenstandes bis 15 000 S.
 III. Konkurs- und Ausgleichsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -1024,3 +1031,21 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 - 14. Auf Anträge auf Eintragung in die öffentlichen Register ist dieses Bundesgesetz anzuwenden, wenn der Antrag nach dem 31. Dezember 1984 bei Gericht eingelangt ist.
 - 15. Für Abschriften (Duplikate, Abschriften aus der Urkundensammlung oder aus den Registerakten) und Amtsbestätigungen (Zeugnisse), Grundbuchs- und Registerauszüge, die einer Partei ausgestellt werden, sind die Vorschriften dieses Bundesgesetzes nur dann anzuwenden, wenn der Antragsteller die Ausstellung der Urkunde nach dem Inkrafttreten dieses Bundesgesetzes verlangt hat.
 - 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160260","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu den §§ 25, 31 und 32, BGBl. Nr. 501/1984)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 bis Z 4: betreffen andere Gesetzesänderungen)
+- 5. Die Art. II Z 1 (§§ 13 bis 16 AußStrG) und 6 (§§ 227 und 232 AußStrG), X Z 20 bis 24 (§§ 488, 500, 500a, 501 und 502 ZPO), 26 bis 30 (§§ 505 bis 508a ZPO), 31 lit. a und c (§ 510 ZPO), 33 (§ 519 ZPO) und 35 bis 39 (§§ 521 a, 523, 526 bis 528 ZPO), XI Z 2 (§ 83 EO) und 3 (§ 239 EO), XXIV Z 2 bis 6 (§§ 125 bis 129 GBG), XXXVI Z 4 (§ 25 GGG) sowie XXXVII Z 3 bis 5 (§§ 45 bis 47 ASGG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989 liegt.
+(Anm.: betrifft andere Gesetzesänderungen)
+- 7. Anzuwenden sind auf Verfahren, in denen die Klagen bei Gericht angebracht werden
+  - a) nach dem 31. Juli 1989 die Art. V Z 1 (§ 5 NotO), IX Z 1 lit. b (§ 49 JN), 3 (§ 55 JN) und 6 (§ 104 JN), X Z 1 (§ 27 ZPO), 2 (§ 29 ZPO), 14 (§ 451 ZPO), 18 (§ 465 ZPO) und 34 (§ 520 ZPO), XI Z 1 (§ 74 EO), XXII Z 4 (§ 9 AHG), XXX Z 2 (§ 8 StEG) sowie XXXVI Z 5 (§ 31 GGG) und 7 (Anmerkungen zu den TP 1, 2, 3 und 4 GGG);
+  - b) in der Zeit nach dem 31. Juli 1989 und vor dem 1. Juli 1991 die Art. IX Z 2 lit. a (§§ 49, 51 und 52 JN) und X Z 13 lit. a (§ 448 ZPO);
+  - c) nach dem 30. Juni 1991 die Art. XXIX Z 2 (§ 23 RATG) und XXXVI Z 6 (Anm. 2a zur TP 1 GGG);
+  - d) in der Zeit nach dem 30. Juni 1991 und vor dem 1. Juli 1993 die Art. IX Z 2 lit. b (§§ 49, 51 und 52 JN) und X Z 13 lit. b (§ 448 ZPO);
+  - e) nach dem 30. Juni 1993 die Art. IX Z 2 lit. c (§§ 49, 51 und 52 JN) und X Z 13 lit. c (§ 448 ZPO).
+(Anm.: Z 8 bis Z 19: betreffen andere Gesetzesänderungen)
