@@ -1721,10 +1721,10 @@ Finanzstrafregister
 (3) Das Auskunftsrecht der Person, deren Daten erfaßt sind, richtet sich nach den für Betroffene geltenden Bestimmungen des Datenschutzgesetzes.
 
 ## Art. 1 § 194e
-<!-- {"label":"Art. 1 § 194e","id":"NOR12055233","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+<!-- {"label":"Art. 1 § 194e","id":"NOR12055665","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 § 194e. (1) Das Finanzstrafregister ist automationsunterstützt zu führen. Der Bundesminister für Finanzen hat den Beginn der Führung nach den technisch-organisatorischen Gegebenheiten mit Verordnung festzulegen.
-(2) Bei der Führung des Finanzstrafregisters ist das Bundesrechenamt im Umfang des § 2 Abs. 2 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, als Dienstleister heranzuziehen. Das Bundesrechenamt hat den Finanzstrafbehörden und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
+(2) Bei der Führung des Finanzstrafregisters ist die Bundesrechenzentrum GmbH als Dienstleister heranzuziehen. Die Bundesrechenzentrum GmbH hat den Finanzstrafbehörden und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
 
 ## Art. 1 § 195
 <!-- {"label":"Art. 1 § 195","id":"NOR12043225","since":"1959-01-01"} -->

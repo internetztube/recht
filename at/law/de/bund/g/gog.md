@@ -585,24 +585,24 @@ Elektronische Eingaben und Erledigungen
 (2) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen; sie bedürfen weder einer Unterschrift noch einer Beglaubigung. Der Name des Richters oder Rechtspflegers, der die Entscheidung getroffen hat, ist anzuführen.
 
 ## § 89d
-<!-- {"label":"§ 89d","id":"NOR12012877","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89d","id":"NOR12016061","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
-§ 89d. (1) Elektronische Eingaben (§ 89a Abs. 1) gelten als bei Gericht angebracht, wenn ihre Daten zur Gänze beim Bundesrechenamt eingelangt sind. Ist vorgesehen, daß die Eingaben über eine Übermittlungsstelle zu leiten sind (§ 89b Abs. 2), und sind sie auf diesem Weg beim Bundesrechenamt tatsächlich zur Gänze eingelangt, so gelten sie als bei Gericht mit demjenigen Zeitpunkt angebracht, an dem die Übermittlungsstelle dem Einbringer rückgemeldet hatte, daß sie die Daten der Eingabe zur Weiterleitung an das Bundesrechenamt übernommen hat.
+§ 89d. (1) Elektronische Eingaben (§ 89a Abs. 1) gelten als bei Gericht angebracht, wenn ihre Daten zur Gänze bei der Bundesrechenzentrum GmbH eingelangt sind. Ist vorgesehen, daß die Eingaben über eine Übermittlungsstelle zu leiten sind (§ 89b Abs. 2), und sind sie auf diesem Weg bei der Bundesrechenzentrum GmbH tatsächlich zur Gänze eingelangt, so gelten sie als bei Gericht mit demjenigen Zeitpunkt angebracht, an dem die Übermittlungsstelle dem Einbringer rückgemeldet hatte, daß sie die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen hat.
 (2) Elektronisch übermittelte gerichtliche Erledigungen und Eingaben (§ 89a Abs. 2) gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind.
 
 ## § 89e
-<!-- {"label":"§ 89e","id":"NOR12013579","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 89e","id":"NOR12016062","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 § 89e. (1) Personenbezogene Daten im Sinne des Datenschutzgesetzes dürfen nur zur Führung zusammenhängender Verfahren sowie zu statistischen Zwecken verknüpft werden. Die §§ 11 und 12 des Datenschutzgesetzes, BGBl. Nr. 565/1978, sind nicht anzuwenden.
 (2) Der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der elektronischen Übermittlung von Eingaben und Erledigungen, sofern der Fehler entstanden ist
-- 1. bei Daten, die an das Gericht übermittelt worden sind, ab ihrem Einlangen beim Bundesrechenamt;
+- 1. bei Daten, die an das Gericht übermittelt worden sind, ab ihrem Einlangen bei der Bundesrechenzentrum GmbH;
 - 2. bei Daten, die vom Gericht zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers;
 die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 89f
-<!-- {"label":"§ 89f","id":"NOR12012883","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89f","id":"NOR12016063","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
-§ 89f. (1) Dem Bundesrechenamt obliegt nach Maßgabe seiner maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Führung von Gerichtsverfahren als Dienstleister (§ 3 Z 4 DSG), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
+§ 89f. (1) Der Bundesrechenzentrum GmbH obliegt nach Maßgabe seiner maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Führung von Gerichtsverfahren als Dienstleister (§ 3 Z 4 DSG), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
 (2) Die Übermittlung von Daten im Sinn des Abs. 1 durch den Dienstleister an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 3 Z 3 DSG) zulässig; die Bestimmungen, die für das auf automationsunterstützte Datenverarbeitung umgestellte Grundbuch gelten, bleiben jedoch unberührt.
 
 ## § 89g
