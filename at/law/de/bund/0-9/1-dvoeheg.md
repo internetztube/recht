@@ -12,6 +12,26 @@ language_status: "official"
 
 # Erste Durchführungsverordnung zum Ehegesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12024649","since":"1973-07-01"} -->
+
+I. Befreiung von Ehevoraussetzungen und Eheverboten
+§ 1
+(Anm.: Aufgehoben durch Art. III Z 1 BGBl. Nr. 108/1973.)
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12024650","since":"1973-07-01"} -->
+
+§ 2
+(Anm.: Aufgehoben durch Art. III Z 1 BGBl. Nr. 108/1973.)
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12024659","since":"1973-07-01"} -->
+
+§ 11
+(1) Die in den Fällen der §§ 3, 5 und 7 vorgesehenen Entscheidungen sind Justizverwaltungsentscheidungen. (Anm.: Der Rest ist aufgehoben durch Art. III Z 2 BGBl. Nr. 566/1983.)
+(2) Gegen ablehnende Entscheidungen des Oberlandesgerichtspräsidenten ist Beschwerde zulässig. Die Entscheidung über die Beschwerde steht mir zu.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12024661","since":"1938-08-01"} -->
 
@@ -98,6 +118,12 @@ Ist auf Grund einer Nachsicht vom Ehehindernis des Ehebandes nach dem 1. April 1
 **§ 59**
 (1) (Anm.: Änderung des § 759 ABGB, JGS Nr. 946/1811.)
 (2) Ist der Erbfall vor Inkrafttreten des Ehegesetzes eingetreten, so ist § 759 Abs. 2 des Allgemeinen Bürgerlichen Gesetzbuches in seiner bisherigen Fassung anzuwenden; das Verfahren über die Klage kann gemäß den Bestimmungen in den §§ 112 und 117 des Ehegesetzes fortgeführt werden.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12024724","since":"1973-07-01"} -->
+
+§ 61
+(Anm.: Aufgehoben durch Art. III Z 3 BGBl. Nr. 108/1973.)
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12024768","since":"1938-08-01"} -->
