@@ -19,14 +19,16 @@ language_status: "official"
 (2) Kontaktlinsen sind Waren, hinsichtlich derer das Aufsuchen von Privatpersonen zum Zwecke des Sammelns von Bestellungen verboten ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12071059","since":"1977-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12087419","since":"1996-01-12","amended_by":"BGBl. Nr. 13/1996"} -->
 
-§ 2. Das Anpassen von Kontaktlinsen darf nur dann vorgenommen werden, wenn bezüglich jener Person, der Kontaktlinsen angepaßt werden sollen, eine schriftliche Bestätigung eines Facharztes für Augenheilkunde vorliegt, daß keine Krankheit oder kein Zustand des Auges festgestellt worden ist, die das Anpassen von Kontaktlinsen ausschließen.
+§ 2. (1) Die Anpassung von Kontaktlinsen darf nur vorgenommen werden, wenn kein Hinweis auf eine Krankheit oder einen Zustand des Auges vorliegt, die das Anpassen von Kontaktlinsen ausschließen.
+(2) Liegt ein solcher Hinweis vor, hat der Kontaktlinsenoptiker die Anpassungsarbeiten unverzüglich abzubrechen und dem Kunden den Besuch eines Facharztes für Augenheilkunde und Optometrie nachweislich zu empfehlen.
+(3) Der Kontaktlinsenoptiker hat den Kunden, dem Kontaktlinsen angepaßt wurden, auf das Erfordernis regelmäßiger Kontrolluntersuchungen durch einen Facharzt für Augenheilkunde und Optometrie nachweislich hinzuweisen.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12071061","since":"1977-01-01"} -->
+## § 3
+<!-- {"label":"§ 3","id":"NOR12087420","since":"1996-01-12","amended_by":"BGBl. Nr. 13/1996"} -->
 
-§ 4. Der Anpaßraum muß mindestens ausgestattet sein mit:
+§ 3. Der Anpaßraum muß mindestens ausgestattet sein mit:
 - 1. einer beleuchteten Sehprobentafel oder einem Sehzeichenprojektor,
 - 2. einer Refraktionseinheit mit Phoropter oder einem Probiergläserkasten mit Refraktionsmeßbrille,
 - 3. einem Ophtalmometer,
@@ -39,12 +41,7 @@ language_status: "official"
 - 10. Pflegemitteln für Kontaktlinsen,
 - 11. einem Waschbecken mit fließendem Kalt- und Warmwasser.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12071062","since":"1977-01-01"} -->
+## § 4
+<!-- {"label":"§ 4","id":"NOR12087421","since":"1996-01-12","amended_by":"BGBl. Nr. 13/1996"} -->
 
-§ 5. In der Betriebsstätte müssen die für eine individuelle Bearbeitung der Kontaktlinsen und für deren Aufpolieren erforderlichen Geräte und Maschinen vorhanden sein.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12071063","since":"1977-01-01"} -->
-
-§ 6. Diese Verordnung tritt mit 1. Jänner 1977 in Kraft.
+§ 4. In der Betriebsstätte müssen die für eine individuelle Bearbeitung der Kontaktlinsen und für deren Aufpolieren erforderlichen Geräte und Maschinen vorhanden sein.
