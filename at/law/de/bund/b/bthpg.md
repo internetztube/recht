@@ -76,39 +76,38 @@ language_status: "official"
 (7) Kommt der Bundestheaterbedienstete den im Abs. 5 oder 6 vorgesehenen Anordnungen des Dienstgebers nicht nach, entfällt ab dem Zeitpunkt der Weigerung bis zur Erfüllung der vorgesehenen Verpflichtung sein Ruhegenuß. Ebenso entfällt der Ruhegenuß während des Zeitraumes einer nicht genehmigten erwerbsmäßigen Tätigkeit. Ein entstandener Übergenuß ist hereinzubringen. Eine Nachzahlung findet nicht statt.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40020522","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 2a","id":"NOR40035020","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+**Mitwirkung der Pensionsversicherungsanstalt**
+§ 2a. Soweit die Beurteilung eines Rechtsbegriffes in § 2 Abs. 1 und 2 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionsversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) Befund und Gutachen einzuholen.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40035022","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Versetzung (Übertritt) in den dauernden Ruhestand**
-§ 2a. (1) Der Bundestheaterbedienstete ist auf seinen Antrag bei Vorliegen der sonstigen Voraussetzungen (§ 3) frühestens mit Ablauf des Monats, in dem er seinen 738. Lebensmonat vollendet, in den dauernden Ruhestand zu versetzen. Der Antrag kann schon ein Jahr vor Vollendung des 738. Lebensmonats gestellt werden. Der Bundestheaterbedienstete kann ihn bis spätestens einen Monat vor seinem Wirksamwerden widerrufen.
-(2) Der Bundestheaterbedienstete kann vom Dienstgeber – ungeachtet eines noch nicht abgelaufenen Dienstvertrages – in den dauernden Ruhestand versetzt werden:
+§ 2b. (1) Der Bundestheaterbedienstete ist auf seinen Antrag bei Vorliegen der sonstigen Voraussetzungen (§ 3) frühestens mit Ablauf des Monats, in dem er seinen 738. Lebensmonat vollendet, in den dauernden Ruhestand zu versetzen. Der Antrag kann schon ein Jahr vor Vollendung des 738. Lebensmonats gestellt werden. Der Bundestheaterbedienstete kann ihn bis spätestens einen Monat vor seinem Wirksamwerden widerrufen.
+(2) Der Bundestheaterbedienstete kann vom Dienstgeber ungeachtet eines noch nicht abgelaufenen Dienstvertrages in den dauernden Ruhestand versetzt werden:
 - 1. bei dauernder Dienstunfähigkeit, seinen Dienstposten ordnungsgemäß zu versehen, wenn der Bundestheaterbedienstete seinen 738. Lebensmonat bereits vollendet hat, oder
 - 2. bei Änderung in der Organisation oder im Betrieb der Bundestheater oder
-- 3. wenn der Bundestheaterbedienstete seinen 738. Lebensmonat vollendet und Anspruch auf den vollen Ruhegenuss erworben hat;
-ein Bundestheaterbediensteter des künstlerischen Personals nur
-mit Ablauf des Spieljahres oder
+- 3. wenn der Bundestheaterbedienstete seinen 738. Lebensmonat vollendet und Anspruch auf den vollen Ruhegenuss erworben hat; ein Bundestheaterbediensteter des künstlerischen Personals nur mit Ablauf des Spieljahres oder
 - 4. wenn der Bundestheaterbedienstete seinen 738. Lebensmonat vollendet hat und bis zu diesem Zeitpunkt den Anspruch auf den vollen Ruhegenuss zwar erreichen können hätte, aber nur deswegen nicht erreicht hat, weil er seit seiner Unterstellung unter dieses Gesetz aus Gründen, die in seiner Person liegen,
 ausgenommen Krankheit, je Spieljahr den Bundestheatern nicht
 in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 - 5. wenn der Bundestheaterbedienstete seinen 738. Lebensmonat vollendet hat und sich im zeitlichen Ruhestand befindet.
-(3) Der Bundestheaterbedienstete scheidet mit Ablauf des 65. Jahres nach dem Jahre seiner Geburt von Gesetzes wegen aus dem Dienstverhältnis aus, ein Bundestheaterbediensteter des künstlerischen Personals mit Ablauf des Spieljahres, das im 65. Jahr nach dem Jahre seiner Geburt endet; erfüllt er zu diesem Zeitpunkt die Voraussetzungen des § 3, tritt er in den dauernden Ruhestand.
+(3) Der Bundestheaterbedienstete scheidet mit Ablauf des 65. Jahres nach dem Jahre seiner Geburt von Gesetzes wegen aus dem Dienstverhältnis aus, ein Bundestheaterbediensteter des künstlerischen Personals mit Ablauf des Spieljahres, das im 65. Jahr nach dem Jahr seiner Geburt endet; erfüllt er zu diesem Zeitpunkt die Voraussetzungen des § 3, tritt er in den dauernden Ruhestand.
 (4) Aus künstlerischen oder betrieblichen Gründen kann der Fortbestand des Dienstverhältnisses über die Altersgrenze gemäß Abs. 3 hinaus auf jeweils ein Jahr, bei Schauspielern auf jeweils zwei Jahre, vertraglich vereinbart werden, wenn der Bedienstete zu diesem Zeitpunkt
 - 1. die für die Erlangung des Anspruches auf den vollen Ruhegenuß erforderliche Dienstzeit aufweist und
 - 2. bei den Bundestheatern eine tatsächliche Dienstzeit von mindestens zehn Jahren zurückgelegt hat.
-Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
-
-## § 2b
-<!-- {"label":"§ 2b","id":"NOR12094436","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
-
-§ 2b. (1) Das Recht des Dienstgebers, den Dienstvertrag zu kündigen oder nicht zu verlängern, wird durch sein Recht, den Bundestheaterbediensteten in den Ruhestand zu versetzen, nicht berührt.
-(2) Mit der Versetzung oder dem Übertritt in den Ruhestand wird aus dem Dienstverhältnis ein Ruhestandsverhältnis.
-(3) Die künstlerische Dienstunfähigkeit ist durch den Dienstgeber auf Grund eines Gutachtens eines von ihm bestimmten Sachverständigen festzustellen. Der Bundestheaterbedienstete ist verpflichtet, sich einer solchen Begutachtung zu unterziehen. Er ist jedoch berechtigt, selbst ein Sachverständigengutachten vorzulegen.
-(4) Wird ein Bundestheaterbediensteter des Ruhestandes, der vor seiner Ruhestandsversetzung nach einem der Schemata des technischen oder des künstlerischen Personals entlohnt wurde, wieder in den Dienststand aufgenommen (reaktiviert), so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innehatte. In diesem Falle ist dem Bundestheaterbediensteten in der Gehaltsstufe, die er anläßlich der Reaktivierung erhält, die Zeit, die er vor seiner Ruhestandsversetzung in dieser Gehaltsstufe verbracht hat, für die Vorrückung anzurechnen.
-(5) Bei Bundestheaterbediensteten, die nicht unter Abs. 4 fallen, darf bei Wiederaufnahme des Dienstes der Bezug nicht weniger betragen als der bisherige Ruhebezug.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR12111500","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 2c","id":"NOR40220099","since":"2002-08-10","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 § 2c. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
+
+## § 2d
+<!-- {"label":"§ 2d","id":"NOR40035026","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+§ 2d. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40020523","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
@@ -119,12 +118,12 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (3) Im Falle der Auflösung des Dienstverhältnisses wegen groben Verschuldens des Bundestheaterbediensteten gebührt kein Ruhegenuß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40020524","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40035028","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Wahrung der Anwartschaft bei Ausscheiden aus dem Dienstverhältnis**
 § 4. (1) Scheiden Bundestheaterbedienstete, die eine anrechenbare Dienstzeit im Sinne des § 7 Abs. 1 Z. 1 und 2 und Abs. 2 von mindestens 15 Jahren aufweisen, infolge Kündigung durch den Dienstgeber oder Nichterneuerung des Vertrages wegen Weigerung des Dienstgebers, diesen überhaupt oder zu den bisherigen materiellen Bedingungen neuerlich abzuschließen, oder infolge vorzeitiger Auflösung des Dienstverhältnisses durch den Bundestheaterbediensteten aus den Gründen der §§ 21 und 39 des Schauspielergesetzes aus dem Dienstverhältnis aus und sind sie nur deshalb vom Anspruch auf Ruhegenuß ausgeschlossen, weil ihnen das Erfordernis der Dienstunfähigkeit oder des Alters mangelt, so bleibt ihnen die Anwartschaft auf Ruhegenuß gewahrt; dies gilt nicht in den Fällen des § 3 Abs. 3. Für die im § 1 Abs. 2 lit. d genannten Personen sind auch die als Externist verbrachten Vertragszeiten auf diese 15 Dienstjahre anzurechnen.
-(2) Wurde ein Vertrag mit Direktoren, Schauspielern, Solosängern, Kapellmeistern, Regisseuren, Dramaturgen, Ausstattungsvorständen, Bühnenbildnern, Kostümbildnern und Ballettmeistern, die sich besondere Verdienste um die Bundestheater erworben haben, nicht erneuert, kann der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen eine Anwartschaft auf Ruhegenuß auch dann zuerkennen, wenn die Voraussetzungen des Absatzes 1 nicht vorliegen.
-(3) In den Fällen der Abs. 1 und 2 entsteht bei Zutreffen der sonstigen Voraussetzungen der Anspruch auf den Ruhegenuß erst bei Eintritt der Dienstunfähigkeit oder nach Ablauf des Monates, in dem der Bundestheaterbedienstete seinen 738. Lebensmonat vollendet, jedoch frühestens mit Beginn des auf die Geltendmachung des Anspruches folgenden Monates. Der Bemessung des Ruhegenusses sind die anrechenbaren Dienstzeiten (§ 7) bis zum Zeitpunkt des Ausscheidens zugrunde zu legen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2002)
+(3) Im Fall des Abs. 1 entsteht bei Zutreffen der sonstigen Voraussetzungen der Anspruch auf den Ruhegenuß erst bei Eintritt der Dienstunfähigkeit oder nach Ablauf des Monates, in dem der Bundestheaterbedienstete seinen 738. Lebensmonat vollendet, jedoch frühestens mit Beginn des auf die Geltendmachung des Anspruches folgenden Monates. Der Bemessung des Ruhegenusses sind die anrechenbaren Dienstzeiten (§ 7) bis zum Zeitpunkt des Ausscheidens zugrunde zu legen.
 (4) Scheidet ein Bundestheaterbediensteter aus dem Dienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist, so hat der Dienstgeber keinen Überweisungsbetrag nach § 311 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, zu leisten, wenn die Anwartschaft auf einen Ruhe(Versorgungs)genuß gewahrt bleibt (§ 4 Abs. 1). Der Dienstgeber hat binnen 18 Monaten nach Feststellung des Verlustes der Anwartschaft dem Pensionsversicherungsträger, der aus dem die Anwartschaft begründenden Dienstverhältnis zuletzt zuständig gewesen wäre, einen Überweisungsbetrag in der Höhe zu leisten, in der der Überweisungsbetrag zu leisten gewesen wäre, wenn der Dienstnehmer aus dem pensionsversicherungsfreien Dienstverhältnis ohne Wahrung der Anwartschaft auf einen laufenden Ruhe(Versorgungs)genuß ausgeschieden wäre.
 
 ## § 5
@@ -348,7 +347,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (7) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Bundestheaterbedienstete, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,5 Prozentpunkte.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"NOR40031419","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 18g","id":"NOR40035034","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -369,6 +368,8 @@ Pensionsgesetzes 1965 .................... 1 868,3 Euro und
 Pensionsgesetzes 1965 .................... 3 736,6 Euro.
 Ändert sich nach dem 1. Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
 (5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 10 Abs. 2 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
+(5a) Wurden nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 beitragsfrei als Ruhegenussvordienstzeiten angerechnete Monate ganz oder zum Teil durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate für die beitragsgedeckte Gesamtdienstzeit anstelle des besonderen Pensionsbeitrages nach Abs. 4 und 5 der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
+(5b) Abs. 5a ist in allen nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten und in allen zu diesem Zeitpunkt noch nicht rechtskräftig erledigten Verfahren betreffend Bemessung des besonderen Pensionsbeitrages nach Abs. 3 anzuwenden.
 (6) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Bundestheaterbediensteten des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
 
@@ -437,7 +438,7 @@ Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40031422","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40035040","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -488,6 +489,7 @@ Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend
 - 1. § 18i Abs. 2 mit 1. Oktober 2000,
 - 2. § 1 Abs. 3 lit. o und § 18g Abs. 2 Z 5 mit 1. Jänner 2002,
 - 3. § 10 Abs. 2 und 3, § 18c Abs. 2 und 3 und § 18f Abs. 4 Z 1 und Abs. 5 mit 1. Jänner 2003.
+(22) § 1a Abs. 2 und § 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten mit 1. Jänner 2003 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
