@@ -248,8 +248,9 @@ Bestehende Berechtigungen
 (2) Am Tag des Inkrafttretens dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, anhängige Verfahren sind nach der bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 129/1993 geltenden Rechtslage zu Ende zu führen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12087577","since":"1996-03-08"} -->
+<!-- {"label":"§ 21","id":"NOR40026664","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Wirksamkeitsbeginn und Vollziehung**
 § 21. (1) Mit der Vollziehung, ausgenommen § 1 Abs. 3, ist der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 1 Abs. 3 ist die Bundesregierung betraut.
+(3) § 15 Abs. 1, 2 und 4 und § 15a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.

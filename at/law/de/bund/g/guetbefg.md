@@ -384,7 +384,8 @@ Bezugnahme auf Richtlinien
 S 72, in der Fassung der Richtlinie 90/398/EWG, ABl. Nr. L 202 vom 31. Juli 1990, S 46.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12090322","since":"1998-01-10","amended_by":"BGBl. I Nr. 17/1998"} -->
+<!-- {"label":"§ 28","id":"NOR40026661","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Inkrafttreten
-§ 28. § 3 Abs. 3 und § 6 Abs. 1 (Anm.: richtig: idF BGBl. I Nr. 17/1998) treten mit 1. September 1995 in Kraft.
+**Inkrafttreten**
+§ 28. (1) § 3 Abs. 3 und § 6 Abs. 1 (Anm.: richtig: idF BGBl. I Nr. 17/1998) treten mit 1. September 1995 in Kraft.
+(2) § 9 Abs. 9, § 23 Abs. 1, § 23 Abs. 2, § 23 Abs. 4 und § 24, jeweils in der Fassung BGBl. I Nr. 32/2002, treten mit 1. Jänner 2002 in Kraft.

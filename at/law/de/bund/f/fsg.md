@@ -790,7 +790,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40017087","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40026695","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -802,6 +802,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 (7) § 4 Abs. 8, § 26 Abs. 1 bis 3 und § 26 Abs. 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/1998 treten mit 1. November 1997 in Kraft.
 (8) § 41 Abs. 7 tritt mit 1. November 1997 in Kraft.
 (9) § 1 Abs. 6, § 24 Abs. 1, § 31 Abs. 3a, § 38 Abs. 1 und § 40 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2001 treten mit 1. Juli 2001 in Kraft.
+(10) § 37 Abs. 1, § 37 Abs. 3, § 37 Abs. 4, § 37 Abs. 6, § 37 Abs. 7 und § 37a, jeweils in der Fassung BGBl. I Nr. 32/2002, treten mit 1. Jänner 2002 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12159920","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
