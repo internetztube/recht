@@ -139,11 +139,11 @@ Die Erlöschung des Rechtes aus einer Theilschuldverschreibung, welche nach dem 
 Dadurch, daß in Folge der Vinculirung einzelner Theilschuldverschreibungen die Zahlung für dieselben nur an bestimmte Personen erfolgen kann, wird die Anwendbarkeit dieses Gesetzes nicht ausgeschlossen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40271827","since":"1874-05-08"} -->
+<!-- {"label":"§ 17","id":"NOR12019985","since":"1925-09-01","amended_by":"BGBl. Nr. 277/1925"} -->
 
 **§. 17.**
 Auf die vom Staate, einem Lande, einem Bezirke oder einer Gemeinde ausgegebenen Theilschuldverschreibungen finden die Bestimmungen dieses Gesetzes nur dann Anwendung, wenn eine Hypothek zur Sicherstellung der Besitzer der Theilschuldverschreibungen bestellt und hierüber eine Pfandbestellungsurkunde ausgefertigt wird, und auch in diesem Falle nur insoweit, als es sich um die bücherliche Behandlung oder Geltendmachung der Hypothekarrechte handelt.
-Die Ertheilung der in den §§. 14 und 15 bezeichneten Bestätigungen steht, je nachdem die Theilschuldverschreibungen vom Staate oder von einem Lande ausgegeben wurden, dem Finanzminister oder dem Landesausschusse, wenn aber die Theilschuldverschreibungen von einem Bezirke oder von einer Gemeinde ausgegeben wurden, der politischen Landesbehörde zu.
+Die Ertheilung der in den §§. 14 und 15 bezeichneten Bestätigungen steht, je nachdem die Theilschuldverschreibungen vom Staate oder von einem Lande ausgegeben wurden, dem Finanzminister oder dem Landesausschusse, wenn aber die Theilschuldverschreibungen von einem Bezirke oder von einer Gemeinde ausgegeben wurden, der politischen Landesbehörde zu. Wenn die Teilschuldverschreibungen auf einer Eisenbahnanlage sichergestellt sind, ist zur Erteilung der Bestätigungen an Stelle des Bundesministers für Finanzen der Bundesminister für Handel und Verkehr berufen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12019986","since":"1874-05-08"} -->
