@@ -183,12 +183,12 @@ jeweils mit der Maßgabe, daß sie entsprechend einer Verordnung nach Abs. 4b ge
 (2) Zur Erkenntlichmachung von Maßnahmen gemäß § 15 Abs. 2 Z 1 können auch die in der StVO 1960, BGBl. Nr. 159, angeführten Verkehrszeichen verwendet werden.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12137372","since":"1994-04-29","amended_by":"BGBl. Nr. 309/1994"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40022793","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Strafbestimmungen**
 § 16. Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt oder nach anderen Verwaltungsstrafbestimmungen mit einer strengeren Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde
-- 1. mit einer Geldstrafe bis zu 500 000 S zu bestrafen, wer einem Bescheid gemäß § 15 Abs. 3 in Verbindung mit § 15 Abs. 2 Z 2 zuwiderhandelt;
-- 2. mit einer Geldstrafe bis zu 30 000 S zu bestrafen, wer einem sonstigen Bescheid oder einer sonstigen Verordnung gemäß § 15 Abs. 3 zuwiderhandelt.
+- 1. mit einer Geldstrafe bis zu 36 340 Euro zu bestrafen, wer einem Bescheid gemäß § 15 Abs. 3 in Verbindung mit § 15 Abs. 2 Z 2 zuwiderhandelt;
+- 2. mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen, wer einem sonstigen Bescheid oder einer sonstigen Verordnung gemäß § 15 Abs. 3 zuwiderhandelt.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR40022794","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
