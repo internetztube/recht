@@ -20,28 +20,24 @@ Anspruch
 § 1. Zeugen, Sachverständige, Dolmetscher, Geschworne und Schöffen haben für ihre Tätigkeit in gerichtlichen Verfahren, Vertrauenspersonen für ihre Tätigkeit in den im Geschwornen- und Schöffenlistengesetz vorgesehenen Kommissionen Anspruch auf Gebühren nach diesem Bundesgesetz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12030088","since":"1975-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR12035036","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 II. ABSCHNITT
 Zeugen
 Begriff. Anspruchsberechtigung
-§ 2. (1) Als Zeuge im Sinn dieses Bundesgesetzes ist jede Person anzusehen, die innerhalb oder außerhalb eines förmlichen gerichtlichen Beweisverfahrens zu Beweiszwecken, aber nicht als Sachverständiger, Partei oder Parteienvertreter gerichtlich vernommen wird.
+§ 2. (1) Als Zeuge im Sinn dieses Bundesgesetzes ist jede Person anzusehen, die innerhalb oder außerhalb eines förmlichen gerichtlichen Beweisverfahrens zu Beweiszwecken, aber nicht als Sachverständiger, Partei oder Parteienvertreter gerichtlich vernommen oder durch einen gerichtlich bestellten Sachverständigen der Befundaufnahme beigezogen wird.
 (2) Eine Begleitperson des Zeugen ist einem Zeugen gleichzuhalten, wenn der Zeuge wegen seines Alters oder wegen eines Gebrechens der Begleitung bedurft hat; das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattgefunden hat, hat die Notwendigkeit der Begleitperson zu bestätigen.
 (3) Keinen Anspruch auf die Gebühr haben
 - 1. der Zeuge, der die Aussage ungerechtfertigt verweigert,
 - 2. im Strafverfahren der Privatbeteiligte, der statt des öffentlichen Anklägers einschreitet, und der Privatankläger.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12030089","since":"1975-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR12035037","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Umfang der Gebühr
 § 3. (1) Die Gebühr des Zeugen umfaßt
 - 1. den Ersatz der notwendigen Kosten, die durch die Reise an den Ort der Vernehmung, durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden;
-- 2. die Entschädigung für Zeitversäumnis; diese betrifft
-  - a) beim unselbständig Erwerbstätigen den tatsächlich entgangenen Verdienst,
-  - b) beim selbständig Erwerbstätigen das tatsächlich entgangene Einkommen,
-  - c) anstatt der Entschädigung nach den Buchstaben a oder b die angemessenen Kosten für einen notwendigerweise zu bestellenden Stellvertreter,
-  - d) bei ausschließlich im Haushalt Tätigen die angemessenen Kosten für eine notwendigerweise beizuziehende Hilfskraft.
+- 2. die Entschädigung für Zeitversäumnis, soweit er durch die Befolgung der Zeugenpflicht einen Vermögensnachteil erleidet.
 (2) Zeugen, die im öffentlichen Dienst stehen, haben anstatt des Anspruchs nach Abs. 1 Z. 1 Anspruch auf eine Gebühr, wie sie ihnen nach den für sie geltenden Reisegebührenvorschriften zustände, wenn sie über dienstliche Wahrnehmungen vernommen worden sind; das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattgefunden hat, hat diese Tatsache zu bestätigen. Sie haben keinen Anspruch auf Entschädigung für Zeitversäumnis.
 
 ## § 4
@@ -155,19 +151,25 @@ Nächtigung
 § 17. Die Entschädigung für Zeitversäumnis (§ 3 Abs. 1 Z 2) bezieht sich, vorbehaltlich des § 4, auf den Zeitraum, den der Zeuge wegen seiner Vernehmung außerhalb seiner Wohnung bzw. Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit verbringen muß.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12030104","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+<!-- {"label":"§ 18","id":"NOR12035038","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Ausmaß der Entschädigung für Zeitversäumnis
-§ 18. (1) Bei der Entschädigung für Zeitversäumnis nach § 3 Abs. 1 Z 2 Buchstabe a ist das entgangene reine Arbeitseinkommen samt zusätzlichen Vergütungen zu ersetzen.
-(2) Vermag der Zeuge zwar die Tatsache eines Anspruches nach § 3 Abs. 1 Z. 2, nicht aber dessen Höhe zu bescheinigen, so gebührt ihm eine Entschädigung von 52 S für jede, wenn auch nur begonnene Stunde, für die ihm eine Entschädigung für Zeitversäumnis zusteht.
+§ 18. (1) Als Entschädigung für Zeitversäumnis gebühren dem Zeugen
+- 1. 136 S für jede, wenn auch nur begonnene Stunde, für die dem Zeugen eine Entschädigung für Zeitversäumnis zusteht,
+- 2. anstatt der Entschädigung nach Z 1
+  - a) beim unselbständig Erwerbstätigen der tatsächlich entgangene Verdienst,
+  - b) beim selbständig Erwerbstätigen das tatsächlich entgangene Einkommen,
+  - c) anstatt der Entschädigung nach den Buchstaben a) oder b) die angemessenen Kosten für einen notwendigerweise zu bestellenden Stellvertreter,
+  - d) die angemessenen Kosten für eine notwendigerweise beizuziehende Haushaltshilfskraft.
+(2) Im Falle des Abs. 1 Z 1 hat der Zeuge den Grund des Anspruches, im Falle des Abs. 1 Z 2 auch dessen Höhe zu bescheinigen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12030105","since":"1975-05-01"} -->
+<!-- {"label":"§ 19","id":"NOR12035039","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
-Geltendmachung der Gebühr
-§ 19. (1) Der Zeuge hat den Anspruch auf seine Gebühr binnen 14 Tagen, im Fall des § 16 binnen vier Wochen nach Abschluß seiner Vernehmung, oder nachdem er zu Gericht gekommen, aber nicht vernommen worden ist, bei sonstigem Verlust schriftlich oder mündlich bei dem Gericht, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte, geltend zu machen.
-(2) Soweit in diesem Abschnitt nicht anderes bestimmt ist und nicht feste Gebührensätze bestehen, hat der Zeuge die Umstände, die für die Gebührenbestimmung bedeutsam sind, besonders durch Vorlage einer Bestätigung über den Verdienstentgang oder die Entlohnung eines Stellvertreters oder einer Hilfskraft, gegebenenfalls durch Vorlage einer von der zuständigen Dienststelle ausgestellten Bestätigung über die Höhe der sonst zustehenden Reisegebühren (§ 3 Abs. 2), zu bescheinigen.
-(3) Auf seine Ansprüche und die allfällige Notwendigkeit des Beweises oder der Bescheinigung ist der Zeuge in der Ladung aufmerksam zu machen.
+**Geltendmachung der Gebühr**
+§ 19. (1) Der Zeuge hat den Anspruch auf seine Gebühr binnen 14 Tagen, im Fall des § 16 binnen vier Wochen nach Abschluß seiner Vernehmung, oder nachdem er zu Gericht gekommen, aber nicht vernommen worden ist, bei sonstigem Verlust schriftlich oder mündlich bei dem Gericht, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte, geltend zu machen. Dies gilt für die Beiziehung zur Befundaufnahme durch den Sachverständigen (§ 2 Abs. 1) mit der Maßgabe sinngemäß, daß der Zeuge den Anspruch auf seine Gebühr bei dem Gericht geltend zu machen hat, das den Sachverständigen bestellt hat.
+(2) Soweit in diesem Abschnitt nicht anderes bestimmt ist und nicht feste Gebührensätze bestehen, hat der Zeuge die Umstände, die für die Gebührenbestimmung bedeutsam sind, besonders durch Vorlage einer Bestätigung über den Verdienstentgang oder die Entlohnung eines Stellvertreters oder einer Hilfskraft, gegebenenfalls durch Vorlage einer von der zuständigen Dienststelle ausgestellten Bestätigung über die Höhe der sonst zustehenden Reisegebühren § 3 Abs. 2), zu bescheinigen.
+(3) Auf seine Ansprüche und die allfällige Notwendigkeit des Beweises oder der Bescheinigung ist der Zeuge durch das Gericht in der Ladung aufmerksam zu machen. Dies gilt für den Sachverständigen bei dessen Einladung eines Zeugen (§ 2 Abs. 1) sinngemäß.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12030106","since":"1975-05-01"} -->
@@ -178,19 +180,24 @@ Bestimmung der Gebühr
 (3) Die Gebührenbeträge sind auf volle Schilling aufzurunden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12030107","since":"1975-05-01"} -->
+<!-- {"label":"§ 21","id":"NOR12035040","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 Bekanntgabe der Gebühr. Zustellung
-§ 21. Die bestimmte Gebühr ist dem Zeugen mündlich bekanntzugeben;
-eine schriftliche Ausfertigung, binnen acht Tagen, hat nur zu ergehen, wenn es der Zeuge bei der mündlichen Bekanntgabe verlangt;
-über dieses Recht ist der Zeuge bei der mündlichen Bekanntgabe zu belehren. Hat der Zeuge seine Gebühr schriftlich geltend gemacht oder kann über den Antrag nicht sofort entschieden werden, so entfällt die mündliche Bekanntgabe und es ist dem Zeugen, binnen acht Tagen nach dem Einlangen des Begehrens bzw. dem Abschluß der Ermittlungen, eine schriftliche Ausfertigung zuzustellen.
+§ 21. (1) Die bestimmte Gebühr ist dem Zeugen mündlich bekanntzugeben; eine schriftliche Ausfertigung, binnen einer Woche, hat an ihn nur zu ergehen, wenn es der Zeuge bei der mündlichen Bekanntgabe verlangt; über dieses Recht ist der Zeuge bei der mündlichen Bekanntgabe zu belehren. Hat der Zeuge seine Gebühr schriftlich geltend gemacht oder kann über den Antrag nicht sofort entschieden werden, so entfällt die mündliche Bekanntgabe und es ist dem Zeugen, binnen einer Woche nach dem Einlangen des Begehrens bzw. dem Abschluß der Ermittlungen, eine schriftliche Ausfertigung zuzustellen.
+(2) Übersteigt die bestimmte Gebühr 1 000 S, so ist eine schriftliche Ausfertigung der Entscheidung über die Gebührenbestimmung außerdem zuzustellen
+- 1. in Zivilsachen
+  - a) den Parteien und
+  - b) dem Revisor, sofern diese Gebühr nicht ganz aus einem bereits erlegten Vorschuß gezahlt werden kann,
+- 2. in Strafsachen
+  - a) dem Revisor,
+  - b) wenn die Gebühr eines aus dem Ausland geladenen Zeugen bestimmt wurde, überdies dem Privatankläger oder dem gemäß § 48 StPO einschreitenden Privatbeteiligten und dem Beschuldigten (Verdächtigen, Angeklagten, Verurteilten), falls dieser aber vertreten ist, seinem Vertreter bzw. Verteidiger.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12030108","since":"1975-05-01"} -->
+<!-- {"label":"§ 22","id":"NOR12035041","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
-Rechtsmittel
-§ 22. (1) Gegen die Entscheidung über die Gebühr kann nur der Zeuge binnen 14 Tagen die Beschwerde an den Leiter des Gerichtes, hat aber dieser entschieden, an den Leiter des übergeordneten Gerichtshofs, wäre dies aber der Oberste Gerichtshof, an das Bundesministerium für Justiz, erheben. Die Frist beginnt mit der mündlichen Bekanntgabe der Entscheidung an den Zeugen, im Fall der schriftlichen Ausfertigung mit dem Tag nach der Zustellung der Entscheidung. Die angefochtene Entscheidung kann auch zum Nachteil des Zeugen geändert werden. Die Entscheidung über die Beschwerde ist zu begründen und dem Zeugen in schriftlicher Ausfertigung zuzustellen.
-(2) Für die Anfechtung der Entscheidung, mit der ein Antrag auf Gewährung eines Vorschusses (§ 5) ganz oder teilweise abgewiesen worden ist, gilt der Abs. 1 sinngemäß; die vorstehend genannte Entscheidung ist dem Zeugen stets in schriftlicher Ausfertigung zuzustellen. Gegen die Gewährung eines Vorschusses ist ein Rechtsmittel nicht zulässig.
+**Rechtsmittel**
+§ 22. (1) Gegen die Entscheidung über die Gebühr können der Zeuge und unter den Voraussetzungen des § 21 Abs. 2 die dort genannten Personen binnen 14 Tagen die Beschwerde an den Leiter des Gerichtes, hat aber dieser entschieden, an den Leiter des übergeordneten Gerichtshofs, wäre dies aber der Oberste Gerichtshof, an das Bundesministerium für Justiz, erheben. Die Frist beginnt mit der mündlichen Bekanntgabe der Entscheidung an den Zeugen, im Fall der schriftlichen Ausfertigung nach § 21 Abs. 1 oder Abs. 2 mit dem Tag nach der Zustellung der Entscheidung. Die angefochtene Entscheidung kann auch zum Nachteil des Zeugen geändert werden. Die Entscheidung über die Beschwerde ist zu begründen und dem Zeugen, dem Beschwerdeführer und den im § 21 Abs. 2 sonst genannten Personen in schriftlicher Ausfertigung zuzustellen.
+(2) Eine Entscheidung, mit der ein Antrag auf Gewährung eines Vorschusses (§ 5) ganz oder teilweise abgewiesen worden ist, ist dem Zeugen stets in schriftlicher Ausfertigung zuzustellen und kann nur von diesem angefochten werden. Gegen die Gewährung eines Vorschusses ist ein Rechtsmittel nicht zulässig. Im übrigen gilt der Abs. 1 sinngemäß.
 (3) Gegen die Entscheidung über die Beschwerde ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 23
@@ -807,13 +814,6 @@ bis 10.000 S 337 S
 (2) Bei der Schätzung von Hausanteilen ist die Gebühr nach dem Wert des ganzen Hauses, bei der Schätzung von Baugrundanteilen, die im Verhältnis zum Ganzen bestimmt sind (§ 10 GBG 1955), nach dem Wert der ganzen Liegenschaft, bei der Schätzung von zusammenhängenden gleichartigen Grundstücken, die in einer einzigen Grundbuchseinlage (§ 2 GBG 1955) eingetragen sind, vom Gesamtwert aller geschätzten Grundstücke zu bemessen.
 (3) Für die Schätzung einer im Wohnungseigentum stehenden Wohnung oder eines solchen Geschäftsraums ist die Gebühr nach deren oder dessen Schätzwert mit einem Zuschlag von 50 v. H. zu bemessen. Werden mehrere im Wohnungseigentum stehende Wohnungen oder Geschäftsräume einer Liegenschaft geschätzt, so darf die Gebühr für Mühewaltung nicht höher sein, als sie es bei der Schätzung der gesamten Liegenschaft wäre; der Abs. 2 ist in diesem Fall nicht anzuwenden.
 
-## § 52
-<!-- {"label":"§ 52","id":"NOR12030138","since":"1987-05-01"} -->
-
-Sachverständige für die Schätzung von gewöhnlichen
-Gebrauchsgegenständen
-§ 52. Die Gebühr für Mühewaltung für Befund und Gutachen über die Schätzung von gewöhnlichen Gebrauchsgegenständen beträgt für jede, wenn auch nur begonnene Stunde 152 S.
-
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12030139","since":"1975-05-01"} -->
 
@@ -946,3 +946,14 @@ Festsetzung von Zuschlägen
 
 Vollziehung
 § 70. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 59 bis 63 ist der Bundesminister für Justiz, dieser hinsichtlich des § 64 im Einvernehmen mit dem Bundesminister für Finanzen, mit der Vollziehung der §§ 59 bis 63 der Bundesminister für Inneres, dieser hinsichtlich des § 63 im gemeinsamen Vorgehen mit dem Bundesminister für Justiz, betraut.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160257","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu den §§ 2, 3, 18, 19, 21, 22 u. 52, BGBl. Nr. 136/1975)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 bis Z 15: betrifft andere Gesetzesnovellen)
+- 16. Die Art. XXXI (GebAG 1975) und XXXVII Z 1 (§ 32 ASGG) und 2 (§ 42 ASGG) sind auf alle Gebühren für eine Tätigkeit anzuwenden, die nach dem 31. Juli 1989 beendet worden ist.
+(Anm.: Z 17 – Z 19: betrifft andere Gesetzesnovellen)
