@@ -45,10 +45,10 @@ Steuersätze
 (2) Der Berechnung der Steuer für Schaumwein, der sich in einer Umschließung befindet, die nach Handelsbrauch mit an den Verbraucher übergeht, ist die Menge zugrunde zu legen, welche dem Rauminhalt (Nenninhalt) der unmittelbaren Umschließung des Schaumweins entspricht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055335","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40014089","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Steuerbefreiungen
-§ 4. (1) Von der Schaumweinsteuer ist befreit:
+**Steuerbefreiungen**
+§4. (1) Von der Schaumweinsteuer ist befreit:
 - 1. Schaumwein, der für Zwecke des Steuerlagers untersucht und dabei verbraucht wird;
 - 2. Schaumwein, der für Zwecke der amtlichen Aufsicht oder sonstigen behördlichen Aufsicht entnommen wird;
 - 3. Schaumwein, der
@@ -56,23 +56,21 @@ Steuerbefreiungen
   - b) vergällt zur Herstellung von anderen Erzeugnissen als Lebensmitteln,
   - c) unmittelbar oder als Bestandteil von Halbfertigerzeugnissen für die Herstellung von Lebensmitteln, sofern jeweils der Alkoholgehalt fünf Liter reinen Alkohol je 100 Kilogramm des Erzeugnisses nicht überschreitet, oder
   - d) zur Herstellung von Arzneimitteln
-in einem Betrieb verwendet wird, dem die Bewilligung zum unversteuerten Bezug und zur steuerfreien Verwendung von Schaumwein zu den angeführten Zwecken erteilt wurde (Schaumweinverwendungsbetrieb). Für Schaumweinverwendungsbetriebe gelten die Bestimmungen der §§ 9 und 10. Die Betriebsbeschreibung muß nur jene Angaben enthalten, die im Zusammenhang mit der steuerfreien Verwendung des Schaumweins stehen.
-(2) Der Bundesminister für Finanzen wird ermächtigt, durch
-Verordnung
-- 1. im Falle der Einfuhr von Schaumwein dessen Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen er nach der Verordnung (EWG) Nr. 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nr. L 105 S. 1) und anderen von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden kann,
-- 2. die steuerfreie Verbringung von Schaumwein aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln, unter denen eine steuerfreie Einfuhr nach Z 1 erlaubt ist,
-- 3. den steuerfreien Bezug von Schaumwein im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Schaumwein unter Steueraussetzung durch nach Artikel 23 Abs. 1 der im § 1 Abs. 3 genannten Richtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
-- 4. zur Durchführung insbesondere von Artikel 28 der im § 1 Abs. 3 genannten Richtlinie Unternehmen auf Flughäfen, in Flugzeugen oder auf Schiffen zu gestatten, Schaumwein unversteuert zu beziehen und im grenzüberschreitenden Reiseverkehr steuerfrei zum Verbrauch an Bord oder im Rahmen bestimmter Mengen als Reisebedarf an Reisende abzugeben sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
-- 5. die Schaumweinsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
+in einem Betrieb verwendet wird, dem die Bewilligung zum unversteuerten Bezug und zur steuerfreien Verwendung von Schaumwein zu den angeführten Zwecken erteilt wurde (Schaumweinverwendungsbetrieb). Für Schaumweinverwendungsbetriebe gelten die Bestimmungen der §§9 und 10. Die Betriebsbeschreibung muß nur jene Angaben enthalten, die im Zusammenhang mit der steuerfreien Verwendung des Schaumweins stehen. Liegt im Zeitpunkt der Abgabe des Schaumweines keine gültige Bewilligung zum unversteuerten Bezug und zur steuerfreien Verwendung des Schaumweines mehr vor, entsteht die Steuerschuld auch für den Betriebsinhaber.
+(2) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung
+- 1. im Falle der Einfuhr von Schaumwein dessen Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen er nach der Verordnung (EWG) Nr.918/83 des Rates vom 28.März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nr.L105S. 1) und anderen von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden kann,
+- 2. die steuerfreie Verbringung von Schaumwein aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln, unter denen eine steuerfreie Einfuhr nach Z1 erlaubt ist,
+- 3. den steuerfreien Bezug von Schaumwein im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Schaumwein unter Steueraussetzung durch nach Artikel23 Abs.1 der im §1 Abs.3 genannten Richtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
+- 4. zur Durchführung insbesondere von Artikel28 der im §1 Abs.3 genannten Richtlinie Unternehmen auf Flughäfen, in Flugzeugen oder auf Schiffen zu gestatten, Schaumwein unversteuert zu beziehen und im grenzüberschreitenden Reiseverkehr steuerfrei zum Verbrauch an Bord oder im Rahmen bestimmter Mengen als Reisebedarf an Reisende abzugeben sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
+- 5. die Schaumweinsteuer von der Eingangsabgabenfreiheit nach §2 Abs.1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12053284","since":"1995-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40014090","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im
-Steuergebiet
+**Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebiet**
 § 5. (1) Die Steuer wird auf Antrag erstattet oder vergütet für nachweislich im Steuergebiet versteuerten Schaumwein, der in ein Steuerlager aufgenommen worden ist.
 (2) Erstattungs- oder vergütungsberechtigt ist der Inhaber des Steuerlagers.
-(3) Die Erstattung oder Vergütung der Schaumweinsteuer obliegt dem Hauptzollamt, in dessen Bereich sich das Steuerlager befindet.
+(3) Die Erstattung oder Vergütung der Schaumweinsteuer obliegt dem Zollamt, in dessen Bereich sich das Steuerlager befindet.
 (4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme des Schaumweins folgenden Kalenderjahres zu stellen.
 
 ## § 6
@@ -94,14 +92,14 @@ Steuergebiet
 - 4. in den Fällen des Abs.5 der Zollschuldner.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12055337","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40014091","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Anmeldung, Selbstberechnung und Fälligkeit
-§ 7. (1) Der Steuerschuldner hat bis zum 20. eines jeden Kalendermonats bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Schaumweinmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, nach Steuersätzen getrennt, schriftlich anzumelden. Schaumwein, der bis zum Tag der Aufzeichnung (§ 39) aus dem freien Verkehr zurückgenommen worden ist, muß nicht angemeldet werden.
-(2) Der Steuerschuldner hat in der Anmeldung von den anzumeldenden Mengen jene darin enthaltenen Mengen abzuziehen, die auf Schaumwein entfallen, der unter Steueraussetzung verbracht wurde oder nach § 4 von der Schaumweinsteuer befreit ist. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 4 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner die Schaumweinsteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Schaumweinsteuerbeträge abziehen, die gemäß § 5 Abs. 1 oder § 28 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 5 Abs. 1 oder § 28 Abs. 1.
+§ 7. (1) Der Steuerschuldner hat bis zum 20. eines jeden Kalendermonats bei dem Zollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Schaumweinmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, nach Steuersätzen getrennt, schriftlich anzumelden. Schaumwein, der bis zum Tag der Aufzeichnung (§ 39) aus dem freien Verkehr zurückgenommen worden ist, muß nicht angemeldet werden.
+(2) Der Steuerschuldner hat in der Anmeldung von den anzumeldenden Mengen jene darin enthaltenen Mengen abzuziehen, die auf Schaumwein entfallen, der unter Steueraussetzung verbracht wurde oder nach § 4 von der Schaumweinsteuer befreit ist. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 4 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner die Schaumweinsteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Schaumweinsteuerbeträge abziehen, die gemäß § 5 Abs. 1 oder § 28 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 5 Abs. 1 oder § 28 Abs. 1. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Schaumweinsteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt. Sind amtliche Vordrucke oder Muster für die Anmeldungen vorgesehen, so sind diese zu verwenden.
 (3) Der Steuerschuldner hat für jedes Steuerlager eine gesonderte Anmeldung einzureichen. Die Verpflichtung zur Anmeldung besteht auch dann, wenn für die anzumeldenden Mengen keine Schaumweinsteuer zu entrichten ist.
-(4) Entsteht die Steuerschuld nach § 6 Abs. 1, ist die Schaumweinsteuer bis zum 20. des auf das Entstehen der Steuerschuld folgenden dritten Kalendermonats bei dem im Abs. 1 angeführten Hauptzollamt zu entrichten.
-(5) Entsteht die Steuerschuld nach § 6 Abs. 2, so hat der Steuerschuldner die Schaumweinmengen binnen einer Woche nach Entstehen der Steuerschuld bei dem Hauptzollamt, in dessen Bereich sich der Betrieb befindet, schriftlich anzumelden. Weiters hat der Steuerschuldner die auf die anzumeldenden Mengen entfallende Schaumweinsteuer selbst zu berechnen und den errechneten Steuerbetrag bis zum Ablauf der Anmeldefrist zu entrichten.
+(4) Entsteht die Steuerschuld nach § 6 Abs. 1, ist die Schaumweinsteuer bis zum 20. des auf das Entstehen der Steuerschuld folgenden dritten Kalendermonats bei dem im Abs. 1 angeführten Zollamt zu entrichten.
+(5) Entsteht die Steuerschuld nach § 6 Abs. 2, so hat der Steuerschuldner die Schaumweinmengen binnen einer Woche nach Entstehen der Steuerschuld bei dem Zollamt, in dessen Bereich sich der Betrieb befindet, schriftlich anzumelden. Weiters hat der Steuerschuldner die auf die anzumeldenden Mengen entfallende Schaumweinsteuer selbst zu berechnen und den errechneten Steuerbetrag bis zum Ablauf der Anmeldefrist zu entrichten.
 (6) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 
 ## § 8
@@ -115,13 +113,13 @@ Anmeldung, Selbstberechnung und Fälligkeit
 (2) Steuerlager im Sinne dieses Bundesgesetzes sind Erzeugungsstätten oder Schaumweinlager, soweit für diese eine Bewilligung nach § 9 oder § 11 erteilt worden ist, sowie in anderen Mitgliedstaaten gelegene Betriebe, die nach den Bestimmungen dieser Mitgliedstaaten als Steuerlager zugelassen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12055339","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 9","id":"NOR40014092","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Erzeugungsstätten, Erteilung der Bewilligung
+**Erzeugungsstätten, Erteilung der Bewilligung**
 § 9. (1) Erzeugungsstätten im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Räume, die der Herstellung von Schaumwein und der damit verbundenen Lagerung von Schaumwein dienen.
 (2) Wer Schaumwein gewerblich unter Steueraussetzung herstellen will, bedarf einer Bewilligung. Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen, Sicherheit gemäß Abs. 4 leisten, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und sofern kein Ausschließungsgrund (Abs. 5) vorliegt. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Schaumweinsteuer nicht gefährdet wird.
-(3) Der Antrag auf Erteilung der Bewilligung ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich sich die Erzeugungsstätte befindet. Der Antrag muß alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben, eine mit einem Grundriß versehene Beschreibung der Erzeugungsstätte und eine Beschreibung der Herstellung, der Lagerung, der Bearbeitung und des Verbrauches von Schaumwein in der Erzeugungsstätte. Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung der Erzeugungsstätte anzugeben.
-(4) Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Schaumweinsteuer zu leisten, die voraussichtlich auf während eines Kalendermonats aus der Erzeugungsstätte weggebrachten oder in der Erzeugungsstätte zum Verbrauch entnommenen Schaumwein entfällt. Das Zollamt kann auf Antrag die Höhe der Sicherheit bis zu einem Betrag in Höhe der Schaumweinsteuer, die voraussichtlich auf während eines Kalendermonats für aus der Erzeugungsstätte in den freien Verkehr entnommenen Schaumwein entsteht, einschränken, wenn dieser Betrag den nach dem ersten Satz ermittelten Betrag wesentlich unterschreitet und wenn der zur Leistung der Sicherheit Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Schaumweinsteuer hinweisen.
+(3) Der Antrag auf Erteilung der Bewilligung ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich die Erzeugungsstätte befindet. Der Antrag muß alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben, eine mit einem Grundriß versehene Beschreibung der Erzeugungsstätte und eine Beschreibung der Herstellung, der Lagerung, der Bearbeitung und des Verbrauches von Schaumwein in der Erzeugungsstätte. Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung der Erzeugungsstätte anzugeben.
+(4) Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Schaumweinsteuer zu leisten, die voraussichtlich auf während eines Kalendermonats aus der Erzeugungsstätte weggebrachten oder in der Erzeugungsstätte zum Verbrauch entnommenen Schaumwein entfällt. Das Zollamt kann auf Antrag die Höhe der Sicherheit bis zu einem Betrag in Höhe der Schaumweinsteuer, die voraussichtlich während eines Kalendermonats für aus der Erzeugungsstätte in den freien Verkehr entnommenen Schaumwein entsteht, einschränken, wenn dieser Betrag den nach dem ersten Satz ermittelten Betrag wesentlich unterschreitet und wenn der zur Leistung der Sicherheit Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Schaumweinsteuer hinweisen. Bei Vorliegen dieser Voraussetzungen kann das Zollamt weiters in Fällen, in denen in einzelnen Kalendermonaten die Höhe der Sicherheit den monatlichen Durchschnittswert eines Kalenderjahres wesentlich überschreitet, auf Antrag zulassen, dass die Sicherheit unter Zugrundelegung dieses Durchschnittswertes bemessen wird.
 (5) Eine Bewilligung darf nicht erteilt werden,
 - 1. wenn in der Erzeugungsstätte Einrichtungen, die für die Ausübung der amtlichen Aufsicht notwendig sind, nicht vorhanden sind, oder
 - 2. wenn in der Erzeugungsstätte Einrichtungen vorhanden sind, die die amtliche Aufsicht erschweren oder verhindern.
@@ -170,57 +168,60 @@ Schaumweinlager
 (4) Bei einer Beförderung im Steueraussetzungsverfahren hat der Inhaber des abgebenden Steuerlagers, im Falle des Abs.2 der Anmelder oder der Inhaber des beziehenden Steuerlagers Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Schaumweins in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Schaumweinsteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12055344","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 13","id":"NOR40014093","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten
 § 13. (1) Schaumwein darf unter Steueraussetzung im innergemeinschaftlichen Steuerversandverfahren
 - 1. von Inhabern von Steuerlagern und berechtigten Empfängern (§ 14) im Steuergebiet aus Steuerlagern in anderen Mitgliedstaaten bezogen oder
 - 2. aus Steuerlagern im Steuergebiet in Steuerlager oder Betriebe von berechtigten Empfängern (§ 14) in anderen Mitgliedstaaten verbracht oder
 - 3. durch das Steuergebiet befördert
-werden. Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) für den Versand eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der Steuer zu leisten, die bei einer Entnahme des Schaumweins in den freien Verkehr im Steuergebiet entstehen würde. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das im § 9 Abs. 3 bezeichnete Hauptzollamt hat auf Antrag zuzulassen, daß an Stelle des Versenders der Beförderer oder der Eigentümer des Schaumweins Sicherheit leistet. Auf die Verbringung von Schaumwein unter Steueraussetzung aus Steuerlagern im Steuergebiet in Steuerlager im Steuergebiet über das Gebiet eines anderen Mitgliedstaates finden die Bestimmungen über das innergemeinschaftliche Steuerversandverfahren Anwendung.
+werden. Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) für den Versand eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der Steuer zu leisten, die bei einer Entnahme des Schaumweins in den freien Verkehr im Steuergebiet entstehen würde. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das im § 9 Abs. 3 bezeichnete Zollamt hat auf Antrag zuzulassen, daß an Stelle des Versenders der Beförderer oder der Eigentümer des Schaumweins Sicherheit leistet. Auf die Verbringung von Schaumwein unter Steueraussetzung aus Steuerlagern im Steuergebiet in Steuerlager im Steuergebiet über das Gebiet eines anderen Mitgliedstaates finden die Bestimmungen über das innergemeinschaftliche Steuerversandverfahren Anwendung.
 (2) Der Schaumwein ist unverzüglich
 - 1. vom Inhaber des abgebenden Steuerlagers aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen oder
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom berechtigten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen. Mit der Aufnahme ist das innergemeinschaftliche Steuerversandverfahren abgeschlossen.
-(3) Die Steuerschuld entsteht mit der Aufnahme des Schaumweins in den Betrieb des berechtigten Empfängers. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 7 Abs. 1 bis 4 und 6 sinngemäß.
+(3) Die Steuerschuld entsteht mit der Aufnahme des Schaumweins in den Betrieb des berechtigten Empfängers. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 7 Abs. 1 bis 4 und 6 sinngemäß. In jenen Fällen, in denen Schaumwein nicht regelmäßig in den Betrieb aufgenommen wird, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Schaumwein aufgenommen wird, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Schaumweinsteuer hinweisen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12055345","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 14","id":"NOR40014094","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Berechtigte Empfänger
-§ 14. (1) Berechtigte Empfänger im Sinne dieses Bundesgesetzes sind Personen, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, Schaumwein unter Steueraussetzung aus einem anderen Mitgliedstaat zu gewerblichen Zwecken
+**Berechtigte Empfänger**
+§14. (1) Berechtigte Empfänger im Sinne dieses Bundesgesetzes sind Personen, denen von einem anderen Mitgliedstaat oder nach Abs.2 die Bewilligung erteilt worden ist, Schaumwein unter Steueraussetzung aus einem anderen Mitgliedstaat zu gewerblichen Zwecken
 - 1. nicht nur gelegentlich oder
 - 2. im Einzelfall
 zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
-(2) Die Bewilligung nach Abs. 1 Z 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Schaumweinsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Schaumweinsteuer zu leisten, die auf die voraussichtlich während eines Kalendermonats bezogenen Schaumweinmengen entfällt. Im Falle des Abs. 1 Z 2 wird die Bewilligung erteilt, wenn eine Sicherheit in Höhe der im Einzelfall entstehenden Steuer geleistet worden ist. Ist ein Beauftragter (§ 15 Abs. 1) zugelassen worden, kann auf Antrag von der Sicherheitsleistung abgesehen werden, solange keine Anzeichen für eine Gefährdung der Einbringlichkeit der Schaumweinsteuer erkennbar sind. Die Voraussetzungen des ersten bis vierten Satzes gelten nicht für die Bewilligung einer Einrichtung des öffentlichen Rechts.
+(2) Die Bewilligung nach Abs.1 Z1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Schaumweinsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Schaumweinsteuer zu leisten, die auf die voraussichtlich während eines Kalendermonats bezogenen Schaumweinmengen entfällt. Im Falle des Abs.1 Z2 wird die Bewilligung erteilt, wenn eine Sicherheit in Höhe der im Einzelfall entstehenden Steuer geleistet worden ist. Ist ein Beauftragter (§15 Abs.1) zugelassen worden, kann auf Antrag von der Sicherheitsleistung abgesehen werden, solange keine Anzeichen für eine Gefährdung der Einbringlichkeit der Schaumweinsteuer erkennbar sind. Die Voraussetzungen des ersten bis vierten Satzes gelten nicht für die Bewilligung einer Einrichtung des öffentlichen Rechts.
 (3) Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind der Gegenstand und die Anschrift des Betriebes, der den Schaumwein beziehen soll, die Menge des Schaumweins und die Höhe der voraussichtlich während eines Jahres entstehenden Steuer.
-(4) Der Antrag ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat. Für das Erlöschen der Bewilligung gilt § 10 sinngemäß.
+(4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat. Für das Erlöschen der Bewilligung gilt §10 sinngemäß.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12055346","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 15","id":"NOR40014095","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Beauftragter
-§ 15. (1) Auf Antrag des Inhabers eines Steuerlagers in einem anderen Mitgliedstaat kann bei der Belieferung eines berechtigten Empfängers eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Vor der Erteilung der Bewilligung ist Sicherheit in der nach § 14 Abs. 2 vorgeschriebenen Höhe zu leisten. Der Beauftragte wird neben dem berechtigten Empfänger Steuerschuldner.
+**Beauftragter**
+§15. (1) Auf Antrag des Inhabers eines Steuerlagers in einem anderen Mitgliedstaat kann bei der Belieferung eines berechtigten Empfängers eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Vor der Erteilung der Bewilligung ist Sicherheit in der nach §14 Abs.2 vorgeschriebenen Höhe zu leisten. Der Beauftragte wird neben dem berechtigten Empfänger Steuerschuldner.
 (2) Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind der Gegenstand des Betriebes, die Menge des zu liefernden Schaumweins, die Höhe der voraussichtlich während eines Jahres entstehenden Steuer sowie Name und Anschrift der berechtigten Empfänger, für die der Beauftragte tätig werden soll. Weiters hat der Antragsteller die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
-(3) Der Antrag ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Für das Erlöschen der Bewilligung gilt § 10 sinngemäß.
-(4) Für die Anmeldung und Entrichtung der Steuer gilt § 7 Abs. 1 bis 4 und 6 sinngemäß.
+(3) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Für das Erlöschen der Bewilligung gilt §10 sinngemäß.
+(4) Für die Anmeldung und Entrichtung der Steuer gilt §7 Abs.1 bis 4 und 6 sinngemäß.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12055347","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 16","id":"NOR40014096","since":"2001-01-01"} -->
 
-Begleitdokument
-§ 16. (1) Soll Schaumwein unter Steueraussetzung in ein Steuerlager oder in den Betrieb eines berechtigten Empfängers in einem anderen Mitgliedstaat verbracht werden, hat der Versender das nach der Verordnung (EWG) Nr. 2719/92 der Kommission vom 11. September 1992 zum begleitenden Verwaltungsdokument bei der Beförderung verbrauchssteuerpflichtiger Waren unter Steueraussetzung (ABl. EG Nr. L 276 S. 1) vorgeschriebene Versandpapier (begleitendes Verwaltungsdokument) auszufertigen. Als begleitendes Verwaltungsdokument gelten auch Handelsdokumente, wenn sie die gleichen Angaben unter Hinweis auf das entsprechende Feld im Vordruck des begleitenden Verwaltungsdokuments enthalten. Der Beförderer hat die zweite bis vierte Ausfertigung des Begleitdokuments bei der Beförderung des Schaumweins mitzuführen. Der Versender hat die erste Ausfertigung zu seinen Aufzeichnungen zu nehmen.
-(2) An Stelle des im Abs. 1 vorgesehenen Begleitdokuments darf bei der Verbringung von Schaumwein
-- 1. über oder in das Gebiet von EFTA-Ländern das Einheitspapier nach der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. EG Nr. L 302 S. 1),
+**Begleitdokument**
+§16. (1) Soll Schaumwein unter Steueraussetzung in ein Steuerlager oder in den Betrieb eines berechtigten Empfängers in einem anderen Mitgliedstaat verbracht werden, hat der Versender das nach der Verordnung (EWG) Nr.2719/92 der Kommission vom 11.September 1992 zum begleitenden Verwaltungsdokument bei der Beförderung verbrauchssteuerpflichtiger Waren unter Steueraussetzung (ABl. EG Nr.L276S. 1) vorgeschriebene Versandpapier (begleitendes Verwaltungsdokument) auszufertigen. Als begleitendes Verwaltungsdokument gelten auch Handelsdokumente, wenn sie die gleichen Angaben unter Hinweis auf das entsprechende Feld im Vordruck des begleitenden Verwaltungsdokuments enthalten. Der Beförderer hat die zweite bis vierte Ausfertigung des Begleitdokuments bei der Beförderung des Schaumweins mitzuführen. Der Versender hat die erste Ausfertigung zu seinen Aufzeichnungen zu nehmen.
+(2) An Stelle des im Abs.1 vorgesehenen Begleitdokuments darf bei der Verbringung von Schaumwein
+- 1. über oder in das Gebiet von EFTA-Ländern das Einheitspapier nach der Verordnung (EWG) Nr.2913/92 des Rates vom 12.Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. EG Nr.L302S. 1),
 - 2. über das Gebiet eines oder mehrerer Drittländer, die keine EFTA-Länder sind, ein Carnet TIR oder Carnet ATA
 verwendet werden.
-(3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das nach Abs. 2 einzuhaltende Verfahren näher zu regeln.
-(4) Ändert sich während des Versands nach Abs. 1 der Ort der Lieferung oder der Empfänger (Steuerlagerinhaber oder berechtigter Empfänger nach § 14 Abs. 1 Z 1), hat dies der Versender oder der von ihm mit dem Versand Beauftragte unverzüglich dem für den Versender zuständigen Zollamt anzuzeigen. Weiters hat er die erforderlichen Änderungen unverzüglich auf der Rückseite des Begleitdokuments einzutragen.
+(3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das nach Abs.2 einzuhaltende Verfahren näher zu regeln.
+(4) Ändert sich während des Versands nach Abs.1 der Ort der Lieferung oder der Empfänger (Steuerlagerinhaber oder berechtigter Empfänger nach §14 Abs.1 Z1), hat dies der Versender oder der von ihm mit dem Versand Beauftragte unverzüglich dem für den Versender zuständigen Zollamt anzuzeigen. Weiters hat er die erforderlichen Änderungen unverzüglich auf der Rückseite des Begleitdokuments einzutragen.
+(5) Zur Hintanhaltung von Betrugshandlungen im innergemeinschaftlichen Warenverkehr wird der Bundesminister für Finanzen ermächtigt, durch Verordnung vorzusehen, dass das Begleitdokument bereits vor dem Versand des Schaumweins auszustellen und der Behörde eine zusätzliche Ausfertigung davon vor dem Versand zu übermitteln ist. In der Verordnung ist die zuständige Behörde festzulegen. Diese hat die eingelangten Meldungen zu erfassen, zu analysieren und die zuständigen Behörden in betroffenen Mitgliedstaaten über verdächtige Vorgänge möglichst vor dem beabsichtigten Versand zu informieren. Weiters wird der Bundesminister für Finanzen ermächtigt, durch Verordnung Maßnahmen zur Kennzeichnung der Begleitdokumente durch den Versender vorzusehen.
+(6) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Unterzeichnung des Begleitdokuments in Fällen zulassen, in denen das Begleitdokument im Wege der elektronischen oder automatisierten Datenverarbeitung erstellt wird, wenn der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12055348","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 17","id":"NOR40014097","since":"2001-01-01"} -->
 
-§ 17. (1) Wird Schaumwein unter Steueraussetzung aus anderen Mitgliedstaaten im Steuergebiet von Inhabern von Steuerlagern und berechtigten Empfängern bezogen, hat der Beförderer bei der Beförderung ein für den Schaumwein ordnungsgemäß ausgefertigtes Begleitdokument (§ 16 Abs. 1 oder 2) mitzuführen. Zur Erledigung des innergemeinschaftlichen Steuerversandverfahrens hat der Empfänger die dritte und vierte Ausfertigung des Begleitdokuments mit seiner Empfangsbestätigung dem für die amtliche Aufsicht zuständigen Zollamt vorzulegen und anschließend die für den Versender bestimmte dritte Ausfertigung (Rückschein) unverzüglich an den Versender zurückzusenden. Wird das Einheitspapier als Versandpapier verwendet, hat der Empfänger als Rückschein eine Ablichtung des fünften Exemplars des Einheitspapiers mit seiner Empfangsbestätigung unverzüglich an den Versender zurückzusenden. Eine weitere Ablichtung dieses Exemplars hat der Empfänger zu seinen Aufzeichnungen zu nehmen.
+§17. (1) Wird Schaumwein unter Steueraussetzung aus anderen Mitgliedstaaten im Steuergebiet von Inhabern von Steuerlagern und berechtigten Empfängern bezogen, hat der Beförderer bei der Beförderung ein für den Schaumwein ordnungsgemäß ausgefertigtes Begleitdokument (§16 Abs.1 oder 2) mitzuführen. Zur Erledigung des innergemeinschaftlichen Steuerversandverfahrens hat der Empfänger die dritte und vierte Ausfertigung des Begleitdokuments mit seiner Empfangsbestätigung dem für die amtliche Aufsicht zuständigen Zollamt vorzulegen und anschließend die für den Versender bestimmte dritte Ausfertigung (Rückschein) unverzüglich an den Versender zurückzusenden. Wird das Einheitspapier als Versandpapier verwendet, hat der Empfänger als Rückschein eine Ablichtung des fünften Exemplars des Einheitspapiers mit seiner Empfangsbestätigung unverzüglich an den Versender zurückzusenden. Eine weitere Ablichtung dieses Exemplars hat der Empfänger zu seinen Aufzeichnungen zu nehmen.
 (2) Der Bundesminister für Finanzen wird ermächtigt, zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, um in jenen Fällen, in denen Schaumwein häufig und regelmäßig unter Steueraussetzung zwischen zwei Mitgliedstaaten befördert wird, insbesondere zur Erledigung des Begleitdokuments, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
+(3) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Vorlage der dritten Ausfertigung des Begleitdokuments in Fällen zulassen, in denen der mit einer derartigen Vorlage verbundene Verwaltungsaufwand außer Verhältnis zu den Vorteilen der Vorlage steht und der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12055349","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -239,10 +240,10 @@ Verzicht auf die Sicherheitsleistung
 (5) Der Inhaber des Steuerlagers hat den Schaumwein unverzüglich auszuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12055351","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40014099","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 5. Unregelmäßigkeiten im Verkehr unter Steueraussetzung
-§ 20. (1) Wird Schaumwein während der Beförderung nach den §§ 12, 13, 19 oder 22 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, daß er nachweislich untergegangen oder an Personen im Steuergebiet abgegeben worden ist, die zum Bezug von steuerfreiem Schaumwein oder von Schaumwein unter Steueraussetzung berechtigt sind. Schwund steht dem Untergang gleich. Schaumwein gilt als entzogen, wenn er in den Fällen des § 12 Abs. 3, des § 13 Abs. 2, des § 19 Abs. 5 oder des § 22 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt wird.
+§ 20. (1) Wird Schaumwein während der Beförderung nach den §§ 12, 13, 19 oder 22 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, dass er nachweislich untergegangen ist. Schwund steht dem Untergang gleich. Schaumwein gilt als entzogen, wenn er in den Fällen des § 12 Abs. 3, des § 13 Abs. 2, des § 19 Abs. 5 oder des § 22 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt wird.
 (2) Wird im Steuergebiet festgestellt, daß Schaumwein bei der Beförderung aus einem Steuerlager eines anderen Mitgliedstaates dem Steueraussetzungsverfahren entzogen worden ist, und kann nicht ermittelt werden, wo der Schaumwein entzogen worden ist, gilt er als im Steuergebiet entzogen. Der erste Satz gilt sinngemäß, wenn eine sonstige Unregelmäßigkeit festgestellt worden ist, die einem Entziehen aus dem Steueraussetzungsverfahren gleichsteht.
 (3) Ist Schaumwein im innergemeinschaftlichen Steuerversandverfahren aus einem Steuerlager im Steuergebiet an ein Steuerlager, einen berechtigten Empfänger oder eine Ausgangszollstelle in einem anderen Mitgliedstaat versandt worden und führt der Versender nicht innerhalb einer Frist von vier Monaten ab dem Tag des Versandbeginns den Nachweis, daß der Schaumwein
 - 1. am Bestimmungsort angelangt oder
@@ -254,8 +255,8 @@ gilt er als im Steuergebiet dem Steueraussetzungsverfahren entzogen.
 - 1. der Versender,
 - 2. neben dem Versender auch der Empfänger im Steuergebiet, wenn er vor Entstehung der Steuerschuld die Gewahrsame am Schaumwein erlangt hat,
 - 3. neben dem Versender auch der Beförderer oder Eigentümer des Schaumweins, sofern dieser für das innergemeinschaftliche Steuerversandverfahren an Stelle des Versenders Sicherheit geleistet hat.
-Im Falle des Abs. 1 ist auch Steuerschuldner, werden Schaumwein entzogen hat. Die Steuer ist unverzüglich bei dem Hauptzollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck.
-(6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
+Im Falle des Abs. 1 ist auch Steuerschuldner, werden Schaumwein entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck. Wird für Schaumwein, der im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass der betreffende Schaumwein an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreiem Schaumwein oder von Schaumwein unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
+(6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben oder dass der Schaumwein nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12053300","since":"1995-01-01"} -->
@@ -270,7 +271,7 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, werden Schaumwein entzogen hat. Di
 (2) Der Schaumwein ist unverzüglich in das Steuerlager oder den Schaumweinverwendungsbetrieb zu verbringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12053302","since":"1995-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40014100","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 7. Verbringen außerhalb des Steueraussetzungsverfahrens
 Bezug zu gewerblichen Zwecken
@@ -279,9 +280,9 @@ Bezug zu gewerblichen Zwecken
 - 2. den außerhalb des Steuergebietes in Empfang genommenen Schaumwein in das Steuergebiet verbringt oder verbringen läßt.
 Steuerschuldner ist der Bezieher. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
 (2) Wird Schaumwein aus dem freien Verkehr eines Mitgliedstaates in anderen als den im Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, daß er erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten wird. Steuerschuldner ist, wer ihn in Gewahrsame hält.
-(3) Wer Schaumwein nach den Abs. 1 oder 2 beziehen oder in Gewahrsame halten will, hat dies dem Hauptzollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Hauptzollamt Innsbruck zu erstatten.
+(3) Wer Schaumwein nach den Abs. 1 oder 2 beziehen oder in Gewahrsame halten will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Hauptzollamt Innsbruck zu erstatten.
 (4) In der Anzeige sind die Art, die voraussichtlich benötigte Menge des Schaumweins und der Zweck anzugeben, für den der Schaumwein bezogen oder in Gewahrsame gehalten werden soll; dabei ist auch anzugeben, ob gleichartige Schaumweine des freien Verkehrs gehandelt oder gelagert werden.
-(5) Der Steuerschuldner hat für den Schaumwein, für den die Steuerschuld entstanden ist, unverzüglich bei dem Hauptzollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Hauptzollamt Innsbruck eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 20. des auf das Entstehen der Steuerschuld folgenden dritten Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten.
+(5) Der Steuerschuldner hat für den Schaumwein, für den die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Hauptzollamt Innsbruck eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 20. des auf das Entstehen der Steuerschuld folgenden dritten Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12053303","since":"1995-01-01"} -->
@@ -303,18 +304,18 @@ Steuerschuldner ist der Bezieher. Der Bezug durch eine Einrichtung des öffentli
 (3) Die Steuerschuld für Schaumwein, der nicht steuerfrei ist, entsteht mit dem Verbringen in das Steuergebiet. Steuerschuldner ist die natürliche Person, die den Schaumwein in das Steuergebiet verbringt oder durch einen nicht gewerblich tätig werdenden Beförderer verbringen läßt. Es gelten die Bestimmungen des §23 Abs.3 bis 5.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12055354","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 26","id":"NOR40014101","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Versandhandel
 § 26. (1) Versandhandel betreibt, wer Schaumwein aus dem freien Verkehr des Mitgliedstaates, in dem er seinen Geschäftssitz hat, an Privatpersonen in anderen Mitgliedstaaten liefert und den Versand des Schaumweins an den Erwerber selbst durchführt oder durch andere durchführen läßt (Versandhändler). Als Privatpersonen im Sinne dieser Bestimmung gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des Umsatzsteuergesetzes der Umsatzsteuer unterliegen.
 (2) Wird Schaumwein durch einen Versandhändler mit Geschäftssitz in einem anderen Mitgliedstaat in das Steuergebiet geliefert, entsteht die Steuerschuld mit der Auslieferung des Schaumweins an die Privatperson im Steuergebiet. Steuerschuldner ist der Versandhändler.
-(3) Wer als Versandhändler Schaumwein in das Steuergebiet liefern will, hat jede Lieferung vor der Versendung dem Hauptzollamt, in dessen Bereich der Erwerber seinen Wohnsitz (Geschäftssitz) hat, unter Angabe der für die Versteuerung maßgebenden Merkmale anzuzeigen und Sicherheit in Höhe der zu erwartenden Steuerbelastung zu leisten. Wird ein Beauftragter zugelassen (Abs. 5), muß die Sicherheit auch dessen Steuerschuld abdecken.
+(3) Wer als Versandhändler Schaumwein in das Steuergebiet liefern will, hat jede Lieferung vor der Versendung dem Zollamt, in dessen Bereich der Erwerber seinen Wohnsitz (Geschäftssitz) hat, unter Angabe der für die Versteuerung maßgebenden Merkmale anzuzeigen und Sicherheit in Höhe der zu erwartenden Steuerbelastung zu leisten. Wird ein Beauftragter zugelassen (Abs. 5), muß die Sicherheit auch dessen Steuerschuld abdecken.
 (4) Der Steuerschuldner hat für den Schaumwein, für den die Steuerschuld entstanden ist, unverzüglich bei dem im Abs. 3 genannten Zollamt eine Steueranmeldung abzugeben und darin die Steuer selbst zu berechnen. Die Steuer ist spätestens bis zum 20. des auf das Entstehen der Steuerschuld folgenden dritten Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Wurde ein Beauftragter zugelassen (Abs. 5), richtet sich die Zuständigkeit nach Abs. 6.
 (5) Auf Antrag des Versandhändlers kann eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Der Beauftragte wird neben dem Versandhändler Steuerschuldner und hat die sonstigen steuerlichen Pflichten des Versandhändlers zu erfüllen.
-(6) Der Antrag (Abs. 5) ist bei dem Hauptzollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind der Name oder die Firma, der Geschäftssitz des Versandhändlers und des Beauftragten, die Menge des zu liefernden Schaumweins sowie die Höhe der voraussichtlich während zweier Kalendermonate entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
+(6) Der Antrag (Abs. 5) ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind der Name oder die Firma, der Geschäftssitz des Versandhändlers und des Beauftragten, die Menge des zu liefernden Schaumweins sowie die Höhe der voraussichtlich während zweier Kalendermonate entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
 (7) Soll Schaumwein nicht nur gelegentlich im Versandhandel geliefert werden, kann das Hauptzollamt Innsbruck auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 20. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird.
 (8) Für die Anmeldung und Entrichtung der Steuer gilt § 7 Abs. 1 bis 4 und 6 sinngemäß.
-(9) Wer beabsichtigt, Schaumwein des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies schriftlich bei dem Hauptzollamt anzuzeigen, in dessen Bereich er seinen Geschäftssitz hat. In der Anzeige sind die Menge des Schaumweins und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
+(9) Wer beabsichtigt, Schaumwein des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies schriftlich bei dem Zollamt anzuzeigen, in dessen Bereich er seinen Geschäftssitz hat. In der Anzeige sind die Menge des Schaumweins und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12055356","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -327,28 +328,28 @@ oder über das Gebiet anderer Mitgliedstaaten
 (4) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Verbringungen im Sinne des Abs. 3 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet ist und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12053307","since":"1995-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40014102","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuererstattung oder Steuervergütung bei Verbringen zu gewerblichen
 Zwecken in andere Mitgliedstaaten oder Drittländer
 § 28. (1) Die Steuer wird auf Antrag erstattet oder vergütet für nachweislich im Steuergebiet versteuerten Schaumwein, der zu gewerblichen Zwecken (einschließlich Versandhandel)
 - a) in einen anderen Mitgliedstaat verbracht worden ist oder
 - b) unmittelbar in ein Drittland ausgeführt worden ist.
-(2) Eine Erstattung oder Vergütung nach Abs. 1 lit. a wird nur gewährt, wenn der Berechtigte (Abs. 3) eine amtliche Bestätigung des anderen Mitgliedstaates darüber vorlegt, daß der Schaumwein dort ordnungsgemäß steuerlich erfaßt worden ist. Im Falle der Ausfuhr ist der Austritt über die Zollgrenze nachzuweisen.
+(2) Eine Erstattung oder Vergütung nach Abs. 1 wird nur gewährt, wenn das Verfahren nach § 26 oder § 27 eingehalten, die Verbringung dem im Abs. 5 genannten Zollamt vorher angezeigt worden ist und der Berechtigte (Abs. 3) in den Fällen des Abs. 1 lit. a eine amtliche Bestätigung des Mitgliedstaates darüber, dass der Schaumwein dort ordnungsgemäß steuerlich erfasst worden ist, oder in den Fällen des Abs. 1 lit. b einen Nachweis des Ausgangs des Schaumweins aus dem Zollgebiet vorliegt. Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen und wenn Steuerbelange dadurch nicht beeinträchtigt werden kann das Zollamt in Fällen, in denen Schaumwein nicht unmittelbar in ein Drittland ausgeführt werden soll, die Anwendung des Verfahrens nach § 19 dieses Bundesgesetzes jedoch nicht zumutbar ist, zulassen, dass nach Vorliegen eines Nachweises des Ausgangs aus dem Zollgebiet eine Erstattung oder Vergütung nach Abs. 1 lit. b gewährt wird.
 (3) Erstattungs- oder vergütungsberechtigt ist derjenige, auf dessen Rechnung der Schaumwein in den anderen Mitgliedstaat verbracht oder in das Drittland ausgeführt wurde.
 (4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Schaumweins folgenden Kalenderjahres zu stellen.
-(5) Die Erstattung oder Vergütung der Schaumweinsteuer obliegt dem Hauptzollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, dem Hauptzollamt Innsbruck.
+(5) Die Erstattung oder Vergütung der Schaumweinsteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, dem Hauptzollamt Innsbruck.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12055357","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 29","id":"NOR40014103","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-8. Amtliche Aufsicht
-§ 29. (1) Die Herstellung, die Lagerung, die Beförderung, der Handel, die Bearbeitung und die Verwendung von Schaumwein sowie die Tätigkeit des Beauftragten nach § 15 Abs. 1 und § 26 Abs. 5 unterliegen im Steuergebiet der amtlichen Aufsicht.
-(2) Die amtliche Aufsicht umfaßt alle Überwachungsmaßnahmen des Zollamtes, die erforderlich sind, um zu verhindern, daß Schaumwein der Besteuerung entzogen wird.
+**8. Amtliche Aufsicht**
+§29. (1) Die Herstellung, die Lagerung, die Beförderung, der Handel, die Bearbeitung und die Verwendung von Schaumwein sowie die Tätigkeit des Beauftragten nach §15 Abs.1 und §26 Abs.5 unterliegen im Steuergebiet der amtlichen Aufsicht.
+(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamtes, die erforderlich sind, um zu verhindern, dass Schaumwein der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Gemeinschaft entzogen wird.
 (3) Die amtliche Aufsicht obliegt dem Zollamt, in dessen Bereich sich der zu beaufsichtigende Betrieb, der Geschäftssitz des Beauftragten, das zu beaufsichtigende Transportmittel oder Transportbehältnis oder die zu beaufsichtigende Ware befinden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12053309","since":"1995-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40014104","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 30. (1) In Ausübung der amtlichen Aufsicht sind die Zollorgane unbeschadet der Befugnisse, die ihnen nach der Bundesabgabenordnung zustehen, befugt,
 - 1. in Erzeugungsstätten, Betrieben und Transportmitteln Nachschau zu halten;
@@ -357,8 +358,10 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 - 4. die Bestände an Wein und an Schaumwein festzustellen;
 - 5. in Bücher und Aufzeichnungen, die auf Grund gesetzlicher Bestimmungen oder ohne gesetzliche Verpflichtung geführt werden, sowie in die zu den Büchern und Aufzeichnungen gehörenden Belege Einsicht zu nehmen;
 - 6. zu prüfen, ob den Bestimmungen über die Aufzeichnungspflichten (§§ 35 bis 39) entsprochen wurde und ob die Aufzeichnungen fortlaufend, vollständig und richtig geführt werden;
-- 7. Umschließungen, die zur Aufnahme von Schaumwein bestimmt sind oder in denen sich Schaumwein befindet, zu kennzeichnen oder diese Kennzeichnung anzuordnen.
-(2) In Ausübung der amtlichen Aufsicht stehenden Zollorganen auch alle Befugnisse zu, die ihnen nach dem Zollrechts-Durchführungsgesetz eingeräumt sind.
+- 7. Umschließungen, die zur Aufnahme von Schaumwein bestimmt sind oder in denen sich Schaumwein befindet, zu kennzeichnen oder diese Kennzeichnung anzuordnen;
+- 8. anzuordnen, dass in Z 7 angeführte Umschließungen so zu kennzeichnen sind, dass aus der Kennzeichnung der Abnehmer der Ware zu ersehen ist.
+(2) In Ausübung der amtlichen Aufsicht stehen den Zollorganen auch alle Befugnisse zu, die ihnen nach dem Zollrechts-Durchführungsgesetz eingeräumt sind.
+(3) Den Zollorganen sind Organe der mit der Erhebung der Verbrauchsteuern betrauten Verwaltungen anderer Mitgliedstaaten gleichgestellt, wenn sie im Rahmen gemeinschaftlicher Austausch- oder Ausbildungsprogramme Dienststellen der österreichischen Zollverwaltung zugeteilt sind. Eine solche Zuteilung ist nur zulässig, wenn gewährleistet ist, dass das ausländische Organ in der Lage ist, alle Rechte und Pflichten eines österreichischen Zollorganes wahrzunehmen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12053310","since":"1995-01-01"} -->
@@ -366,16 +369,17 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 § 31. Wird Schaumwein im Steuergebiet in Transportbehältnisse abgefüllt, müssen diese mit einer Kennzeichnung versehen sein, aus der das Zollamt, in dessen Bereich die Abfüllung stattgefunden hat, feststellen kann, in welchem Betrieb der Schaumwein in das Transportbehältnis abgefüllt wurde.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12055358","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40014105","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 32. (1) Der Inhaber eines Steuerlagers oder eines Schaumweinverwendungsbetriebes und der berechtigte Empfänger haben durch eine körperliche Bestandsaufnahme festzustellen, welche Mengen an Schaumwein sich am Ende des Zeitraumes, welcher der Gewinnermittlung für Zwecke der Erhebung der Abgaben vom Einkommen zugrunde gelegt wird, im Betrieb befinden und das Ergebnis dieser Bestandsaufnahme binnen vier Wochen dem Hauptzollamt schriftlich mitzuteilen.
-(2) Die im Abs. 1 genannten Personen haben auf Verlangen des Zollamtes aus den nach §§ 35 bis 39 geführten Aufzeichnungen rechnerisch zu ermitteln, welche Schaumweinmengen in einem vom Zollamt zu bestimmenden Zeitraum hergestellt, aufgenommen, zum Verbrauch entnommen, weggebracht, zurückgenommen, steuerfrei verwendet (§ 4 Abs. 1 Z 3), bezogen, unbrauchbar gemacht oder vernichtet wurden oder verlorengegangen sind.
-(3) Die im Abs. 1 genannten Personen, der Beauftragte und derjenige, in dessen Gewahrsame sich ein Transportmittel oder Transportbehältnis befindet, von dem anzunehmen ist, daß damit Schaumwein befördert wird, sind verpflichtet, die Amtshandlungen des Zollamtes ohne jeden Verzug zu ermöglichen, die erforderlichen Hilfsdienste unentgeltlich zu leisten und die nötigen Hilfsmittel unentgeltlich beizustellen.
+§32. (1) Der Inhaber eines Steuerlagers oder eines Schaumweinverwendungsbetriebes und der berechtigte Empfänger haben durch eine körperliche Bestandsaufnahme festzustellen, welche Mengen an Schaumwein sich am Ende des Zeitraumes, welcher der Gewinnermittlung für Zwecke der Erhebung der Abgaben vom Einkommen zugrunde gelegt wird, im Betrieb befinden und das Ergebnis dieser Bestandsaufnahme binnen vier Wochen dem Zollamt schriftlich mitzuteilen.
+(2) Die im Abs.1 genannten Personen haben auf Verlangen des Zollamtes aus den nach §§35 bis 39 geführten Aufzeichnungen rechnerisch zu ermitteln, welche Schaumweinmengen in einem vom Zollamt zu bestimmenden Zeitraum hergestellt, aufgenommen, zum Verbrauch entnommen, weggebracht, zurückgenommen, steuerfrei verwendet (§4 Abs.1 Z3), bezogen, unbrauchbar gemacht oder vernichtet wurden oder verlorengegangen sind.
+(3) Die im Abs.1 genannten Personen, der Beauftragte und derjenige, in dessen Gewahrsame sich ein Transportmittel oder Transportbehältnis befindet, von dem anzunehmen ist, daß damit Schaumwein befördert wird, sind verpflichtet, die Amtshandlungen des Zollamtes ohne jeden Verzug zu ermöglichen, die erforderlichen Hilfsdienste unentgeltlich zu leisten und die nötigen Hilfsmittel unentgeltlich beizustellen.
+(4) Die im Abs.1 angeführten Personen sind verpflichtet, dem Zollamt unverzüglich Umstände anzuzeigen, die den Verdacht auf innergemeinschaftliche Betrugshandlungen oder Finanzvergehen zulassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12055359","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 33","id":"NOR40014106","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 33. Ergeben sich in einem Steuerlager, einem Schaumweinverwendungsbetrieb oder einem Betrieb eines berechtigten Empfängers bei der Aufnahme von Schaumweinbeständen Fehlmengen, deren Entstehen der Betriebsinhaber nicht aufklären kann, so gilt für diese Fehlmengen die Steuerschuld als im Zeitpunkt der Bestandsaufnahme entstanden, soweit sie nicht schon vorher entstanden ist.
+§33. Ergeben sich in einem Steuerlager, einem Schaumweinverwendungsbetrieb oder einem Betrieb eines berechtigten Empfängers bei der Aufnahme von Schaumweinbeständen Fehlmengen, deren Entstehen der Betriebsinhaber nicht aufklären kann, so gilt für diese Fehlmengen die Steuerschuld als im Zeitpunkt der Bestandsaufnahme entstanden, soweit sie nicht schon vorher entstanden ist. Steuerschuldner ist der Betriebsinhaber. §7 Abs.5 gilt sinngemäß.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12055360","since":"1996-09-01"} -->
@@ -389,9 +393,9 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (4) Die Angaben (Abs.2) über mehrere Wegbringungen von Schaumwein, die am selben Tag stattgefunden haben, können in einer Anzeige zusammengefaßt werden, wenn der Schaumwein in denselben Betrieb aufgenommen werden soll. In berücksichtigungswürdigen Einzelfällen kann das Zollamt, in dessen Bereich sich das Steuerlager befindet, auf Antrag des Steuerlagerinhabers weitere Vereinfachungsmaßnahmen zulassen, wenn durch diese Maßnahmen die amtliche Aufsicht nicht erschwert wird.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12055361","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 35","id":"NOR40014107","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-9. Aufzeichnungspflichten
+**9. Aufzeichnungspflichten**
 § 35. (1) Der Inhaber einer Erzeugungsstätte hat Aufzeichnungen zu führen, aus denen hervorgehen muß,
 - 1. wieviel Wein in die Erzeugungsstätte aufgenommen wurde;
 - 2. wieviel Schaumwein in der Erzeugungsstätte hergestellt wurde;
@@ -410,7 +414,7 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 - 5. für den aus der Erzeugungsstätte weggebrachten Schaumwein die Menge und der Tag der Wegbringung; soweit der Schaumwein nicht unmittelbar an Verbraucher abgegeben wird, müssen zusätzlich entweder aus den Aufzeichnungen oder den Belegen der Name oder die Firma und die Anschrift des Abnehmers zu entnehmen sein und,
   - a) wenn der Schaumwein in ein Steuerlager oder einen Schaumweinverwendungsbetrieb aufgenommen werden soll, die Bezeichnung und die Anschrift dieses Betriebes oder,
   - b) wenn der Schaumwein in einen anderen Mitgliedstaat unter Steueraussetzung verbracht werden soll, der Name oder die Firma und die Anschrift des Abnehmers im Mitgliedstaat, oder
-  - c) wenn der Schaumwein aus dem Steuergebiet ausgeführt wurde, der Tag des Austritts über die Zollgrenze;
+  - c) wenn der Schaumwein aus dem Steuergebiet ausgeführt wurde, der Tag des Ausgangs aus dem Zollgebiet;
 - 6. für den in die Erzeugungsstätte zurückgenommenen Schaumwein die Menge und der Tag der Zurücknahme; zusätzlich müssen entweder aus den Aufzeichnungen oder den Belegen der Name oder die Firma und die Anschrift des Abnehmers, der den Schaumwein zurückgegeben hat, zu entnehmen sein und, wenn der Schaumwein aus einem Steuerlager, aus einem anderen Mitgliedstaat oder einem Drittland zurückgenommen wurde, die unter Z 3 lit. a und b aufgezählten Angaben;
 - 7. für den in der Erzeugungsstätte zum menschlichen Genuß unbrauchbar gemachten oder vernichteten Schaumwein die Menge sowie der Tag und die Art des Unbrauchbarmachens oder der Vernichtung.
 
@@ -475,11 +479,11 @@ Steuersätze
 145 Euro je Hektoliter. Für in Z 1 und 2 angeführte Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 2 000 S je Hektoliter.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12055342","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 42","id":"NOR40014109","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Herstellung von Zwischenerzeugnissen
-§ 42. (1) Die Bestimmung des § 6 Abs. 2 über die Entstehung der Steuerschuld bei der Herstellung ohne Bewilligung findet auf Zwischenerzeugnisse keine Anwendung, sofern die für die Bestandteile (Alkohol, alkoholische Getränke) entrichtete Verbrauchsteuer insgesamt nicht niedriger ist als die Steuer für das Zwischenerzeugnis.
-(2) Wer Zwischenerzeugnisse außerhalb eines Steuerlagers zu gewerblichen Zwecken herstellen will, hat dies vor Aufnahme der Herstellung dem Hauptzollamt, in dessen Bereich die Herstellung erfolgen soll, schriftlich anzuzeigen.
+**Herstellung von Zwischenerzeugnissen**
+§42. (1) Die Bestimmung des §6 Abs.2 über die Entstehung der Steuerschuld bei der Herstellung ohne Bewilligung findet auf Zwischenerzeugnisse keine Anwendung, sofern die für die Bestandteile (Alkohol, alkoholische Getränke) entrichtete Verbrauchsteuer insgesamt nicht niedriger ist als die Steuer für das Zwischenerzeugnis.
+(2) Wer Zwischenerzeugnisse außerhalb eines Steuerlagers zu gewerblichen Zwecken herstellen will, hat dies vor Aufnahme der Herstellung dem Zollamt, in dessen Bereich die Herstellung erfolgen soll, schriftlich anzuzeigen.
 (3) Der Inhaber des Betriebes hat unter Angabe des jeweiligen Alkoholgehaltes über die eingesetzten alkoholhaltigen Erzeugnisse und die hergestellten Zwischenerzeugnisse entsprechende Aufzeichnungen zu führen.
 
 ## § 43
@@ -497,16 +501,16 @@ Herstellung von Zwischenerzeugnissen
 (2) § 2 Abs. 2 und 3 findet entsprechende Anwendung.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12055364","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 44","id":"NOR40014110","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Verkehr mit Wein mit anderen Mitgliedstaaten
-§ 44. (1) Der innergemeinschaftliche gewerbliche Verkehr mit Wein und die daran beteiligten Betriebe und Personen unterliegen im Steuergebiet der amtlichen Aufsicht. §§ 29, 30 und 32 Abs. 2 und 3 sind sinngemäß anzuwenden.
-(2) Inhaber von Weinherstellungsbetrieben und anderen Betrieben bedürfen einer Bewilligung nach Abs. 3, wenn sie Wein im innergemeinschaftlichen Steueraussetzungsverfahren an Steuerlager oder berechtigte Empfänger in anderen Mitgliedstaaten versenden wollen.
-(3) Die Bewilligung wird auf Antrag Personen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann das Zollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch steuerliche Belange nicht gefährdet werden. Inhaber von Weinherstellungsbetrieben mit einer durchschnittlichen Erzeugung von weniger als 1000 Hektolitern Wein pro Weinwirtschaftsjahr (1. September eines Jahres bis 31. August des folgenden Jahres) sind von dem Verfahren nach dem ersten Satz befreit (kleine Weinerzeuger); für sie gilt die Bewilligung als erteilt, sobald sie schriftlich dem für die amtliche Aufsicht zuständigen Zollamt anzeigen, daß sie den Versand nach Abs. 2 aufnehmen wollen. In der Anzeige ist die Durchschnittserzeugung anzugeben.
-(4) Der Antrag auf Erteilung der Bewilligung ist bei dem Hauptzollamt, in dessen Bereich sich der Betrieb befindet, schriftlich einzubringen. § 10 über das Erlöschen der Bewilligung gilt sinngemäß.
-(5) Betriebe, deren Inhaber eine Bewilligung nach Abs. 3 besitzen, gelten für den innergemeinschaftlichen Versand und Bezug von Wein als Steuerlager.
-(6) Personen, die zu gewerblichen Zwecken Wein aus Steuerlagern anderer Mitgliedstaaten im innergemeinschaftlichen Steueraussetzungsverfahren lediglich beziehen wollen, bedürfen einer Bewilligung als berechtigte Empfänger. Für die Bewilligung gelten Abs. 3 erster und zweiter Satz und Abs. 4 entsprechend. Für die Bewilligung zum Bezug von Wein im Einzelfall bedarf es lediglich des Antrags. Für die Führung von Aufzeichnungen gilt Abs. 8 sinngemäß.
-(7) Die Bestimmungen der §§ 16, 17 und 19 gelten für das innergemeinschaftliche Steuerversandverfahren sinngemäß.
+**Verkehr mit Wein mit anderen Mitgliedstaaten**
+§44. (1) Der innergemeinschaftliche gewerbliche Verkehr mit Wein und die daran beteiligten Betriebe und Personen unterliegen im Steuergebiet der amtlichen Aufsicht. §§29, 30 und 32 Abs.2 und 3 sind sinngemäß anzuwenden.
+(2) Inhaber von Weinherstellungsbetrieben und anderen Betrieben bedürfen einer Bewilligung nach Abs.3, wenn sie Wein im innergemeinschaftlichen Steueraussetzungsverfahren an Steuerlager oder berechtigte Empfänger in anderen Mitgliedstaaten versenden wollen.
+(3) Die Bewilligung wird auf Antrag Personen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann das Zollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch steuerliche Belange nicht gefährdet werden. Inhaber von Weinherstellungsbetrieben mit einer durchschnittlichen Erzeugung von weniger als 1000 Hektolitern Wein pro Weinwirtschaftsjahr (1.September eines Jahres bis 31.August des folgenden Jahres) sind von dem Verfahren nach dem ersten Satz befreit (kleine Weinerzeuger); für sie gilt die Bewilligung als erteilt, sobald sie schriftlich dem für die amtliche Aufsicht zuständigen Zollamt anzeigen, daß sie den Versand nach Abs.2 aufnehmen wollen. In der Anzeige ist die Durchschnittserzeugung anzugeben.
+(4) Der Antrag auf Erteilung der Bewilligung ist bei dem Zollamt, in dessen Bereich sich der Betrieb befindet, schriftlich einzubringen. §10 über das Erlöschen der Bewilligung gilt sinngemäß.
+(5) Betriebe, deren Inhaber eine Bewilligung nach Abs.3 besitzen, gelten für den innergemeinschaftlichen Versand und Bezug von Wein als Steuerlager.
+(6) Personen, die zu gewerblichen Zwecken Wein aus Steuerlagern anderer Mitgliedstaaten im innergemeinschaftlichen Steueraussetzungsverfahren lediglich beziehen wollen, bedürfen einer Bewilligung als berechtigte Empfänger. Für die Bewilligung gelten Abs.3 erster und zweiter Satz und Abs.4 entsprechend. Für die Bewilligung zum Bezug von Wein im Einzelfall bedarf es lediglich des Antrags. Für die Führung von Aufzeichnungen gilt Abs.8 sinngemäß.
+(7) Die Bestimmungen der §§16, 17 und 19 gelten für das innergemeinschaftliche Steuerversandverfahren sinngemäß.
 (8) Der Steuerlagerinhaber hat über den Zugang und Abgang von Wein, der im innergemeinschaftlichen Steuerversandverfahren befördert wird, Aufzeichnungen zu führen. Bei Wein aus Weintrauben gelten die nach Weinrecht zu führenden Bücher als ausreichende Aufzeichnungen, sofern das Zollamt nicht anderes anordnet.
 
 ## § 45
@@ -518,10 +522,11 @@ Verkehr mit Wein mit anderen Mitgliedstaaten
 (3) Für Versandhändler mit Geschäftssitz im Steuergebiet gilt §26 Abs.9 entsprechend.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12053325","since":"1995-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40014111","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Übergangs- und Schlußbestimmungen
-§ 46. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
+**Übergangs- und Schlußbestimmungen**
+§ 46. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Die Zuständigkeit der Zollämter bestimmt sich, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nach dem Abgabenverwaltungsorganisationsgesetz.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12053326","since":"1995-01-01"} -->
