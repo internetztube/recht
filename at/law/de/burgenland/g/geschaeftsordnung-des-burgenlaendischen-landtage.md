@@ -612,13 +612,15 @@ Landesausschüsse
 (9) Die Bestimmungen über die Bildung der Ausschüsse und die Geschäftsbehandlung in den Ausschüssen (§§ 38 bis 49) sind im übrigen sinngemäß anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG12006557","since":"1998-06-17","amended_by":"LGBl. Nr. 45/1998"} -->
+<!-- {"label":"§ 53","id":"LBG40000674","since":"2000-07-12","amended_by":"LGBl. Nr. 49/2000"} -->
 
-**Untersuchungsausschüsse**
+Untersuchungsausschüsse
 § 53. (1) Der Landtag kann durch Beschluß Untersuchungsausschüsse einsetzen. Der Antrag ist beim Präsidenten des Landtages einzubringen und hat den Gegenstand der Untersuchung sowie die Zusammensetzung des Untersuchungsausschusses zu enthalten. Jedem Untersuchungsausschuß muß jedoch mindestens ein Mitglied jeder in der Präsidialkonferenz vertretenen Partei angehören. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
 (2) An Verhandlungen der Untersuchungsausschüsse des Landtages dürfen Mitglieder der Landesregierung nur auf Grund einer besonderen Einladung teilnehmen.
 (3) Alle öffentlichen Ämter sowie Unternehmungen, Anstalten, Stiftungen und Fonds, die der Kontrolle des Kontrollamtes unterliegen (Artikel 74 Absatz 1 L-VG), sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebung in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
-(4) Für Beweiserhebungen der Untersuchungsausschüsse sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995, sinngemäß anzuwenden.
+(4) Für Beweiserhebungen der Untersuchungsausschüsse sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 29/2000, sinngemäß anzuwenden.
+(5) Die Sitzungen der Untersuchungsausschüsse sind nicht öffentlich, außer der Untersuchungsausschuss beschließt im Einzelfall anderes. Fernseh- sowie Hörfunkaufnahmen und - übertragungen sowie Film-, Lichtbild- und Tonbandaufnahmen mit Ausnahme des amtlichen Tonbandprotokolles sind unzulässig. Die Öffentlichkeit kann auch wieder ausgeschlossen werden, wenn es vom Untersuchungsausschuss nach Entfernung der Zuhörer beschlossen wird. Beschlüsse gemäß § 43 Abs. 1 haben jedenfalls den Ausschluss der Öffentlichkeit zur Folge.
+(6) Der Untersuchungsausschuss hat eine durch ihre Ausbildung und bisherige Tätigkeit besonders qualifizierte Person mit der Leitung des Ermittlungsverfahrens zu betrauen, die insbesondere für die Einhaltung der Verfahrensvorschriften und für den Schutz der Grund- und Persönlichkeitsrechte Sorge zu tragen hat. Diese Person darf nicht dem Landtag angehören und ist im Untersuchungsausschuss nicht stimmberechtigt.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG12004632","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
