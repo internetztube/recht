@@ -38,10 +38,10 @@ language_status: "official"
 (4) Wer einer Privatstiftung nach ihrer Entstehung Vermögen widmet (Zustiftung), erlangt dadurch nicht die Stellung eines Stifters.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12037010","since":"1993-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40022047","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Stiftungsvermögen**
-§ 4. Der Privatstiftung muß ein Vermögen im Wert von mindestens einer Million Schilling gewidmet werden.
+§ 4. Der Privatstiftung muß ein Vermögen im Wert von mindestens 70 000 Euro gewidmet werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12037011","since":"1993-09-01"} -->
@@ -149,10 +149,10 @@ language_status: "official"
 (2) Die Stifter können weitere Organe zur Wahrung des Stiftungszwecks vorsehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12037021","since":"1993-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40022048","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Stiftungsvorstand**
-§ 15. (1) Der Stiftungsvorstand muß aus wenigstens drei Mitgliedern bestehen; zwei Mitglieder müssen ihren gewöhnlichen Aufenthalt im Inland haben.
+§ 15. (1) Der Stiftungsvorstand muss aus wenigstens drei Mitgliedern bestehen; zwei Mitglieder müssen ihren gewöhnlichen Aufenthalt in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, haben.
 (2) Ein Begünstigter, dessen Ehegatte sowie Personen, die mit dem Begünstigten in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, sowie juristische Personen können nicht Mitglieder des Stiftungsvorstands sein.
 (3) Ist ein Begünstigter eine juristische Person, an der eine natürliche Person im Sinn des § 244 Abs. 2 HGB beteiligt ist, so können diese natürliche Person, deren Ehegatte sowie Personen, die mit der natürlichen Person in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, nicht Mitglieder des Stiftungsvorstands sein.
 (4) Der erste Stiftungsvorstand wird vom Stifter oder vom Stiftungskurator (§ 8 Abs. 3 Z 1) bestellt.
