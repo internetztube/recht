@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12115731","since":"1999-01-01","amended_by":"BGBl. I Nr. 96/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12117230","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
@@ -30,7 +30,7 @@ language_status: "official"
 - 10. Kuranstalten
 als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst zur Aufrechterhaltung des Betriebes ununterbrochen erforderlich ist.
 (2) Als Angehörige von Gesundheitsberufen im Sinne dieses Bundesgesetzes gelten
-- 1. Ärzte/Ärztinnen gemäß Ärztegesetz 1984, BGBl. Nr. 373,
+- 1. Ärzte/Ärztinnen gemäß Ärztegesetz 1998, BGBl. I Nr. 169,
 - 2. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
 - 3. Angehörige der gehobenen medizinisch-technischen Dienste gemäß MTD-Gesetz, BGBl. Nr. 460/1992,
 - 4. Angehörige des medizinisch-technischen Fachdienstes gemäß dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
@@ -39,6 +39,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 7. Angehörige des kardiotechnischen Dienstes sowie Kardiotechniker/innen in Ausbildung gemäß Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
 - 8. Gesundheitspsychologen/Gesundheitspsychologinnen und klinische Psychologen/Psychologinnen sowie Psychologen/Psychologinnen im Rahmen des Erwerbs praktischer fachlicher Kompetenz gemäß Psychologengesetz, BGBl. Nr. 360/1990,
 - 9. Psychotherapeuten/Psychotherapeutinnen sowie Psychotherapeuten/Psychotherapeutinnen in Ausbildung gemäß Psychotherapiegesetz, BGBl. Nr. 361/1990.
+- 10. Apothekenleiter/innen gemäß § 37 des Apothekengesetzes, RGBl. Nr. 5/1907 sowie andere vertretungsberechtigte Apotheker/innen in Anstaltsapotheken gemäß § 3a des Apothekengesetzes.
 (3) Dieses Bundesgesetz gilt nicht für leitende Dienstnehmer/innen, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind.
 (4) Dieses Bundesgesetz gilt weiters nicht für die Beschäftigung von Dienstnehmer/innen, für die das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, gilt.
 
@@ -54,7 +55,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 3. Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12115732","since":"1999-01-01","amended_by":"BGBl. I Nr. 96/1998"} -->
+<!-- {"label":"§ 3","id":"NOR12117231","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 **Arbeitszeit**
 § 3. (1) Die Tagesarbeitszeit darf 13 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
@@ -62,19 +63,23 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 1. innerhalb eines Durchrechnungszeitraumes von bis zu 17 Wochen im Durchschnitt 48 Stunden und
 - 2. in den einzelnen Wochen des Durchrechnungszeitraumes 60 Stunden
 nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 bzw. Z 2 bis 9), die den Verhandlungen beizuziehen sind, herzustellen.
+(3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 bzw. Z 2 bis 10), die den Verhandlungen beizuziehen sind, herzustellen.
 (4) Der Durchrechnungszeitraum gemäß § 4 Abs. 1, 4 und 5 kann durch Betriebsvereinbarung (Abs. 3) auf bis zu 26 Wochen ausgedehnt werden.
 (5) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können Regelungen gemäß Abs. 4 im Einvernehmen mit der Personalvertretung getroffen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12113183","since":"1997-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12117232","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
 
 **Verlängerter Dienst**
 § 4. (1) Werden Dienstnehmer/innen während der Arbeitszeit nicht durchgehend in Anspruch genommen, können durch Betriebsvereinbarung längere Arbeitszeiten zugelassen werden, wenn dies aus wichtigen organisatorischen Gründen unbedingt notwendig ist (verlängerte Dienste). Eine Verlängerung ist nur insoweit zulässig, als die zu erwartende Inanspruchnahme innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt 48 Stunden pro Woche nicht überschreitet.
 (2) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können verlängerte Dienste unter den Voraussetzungen des Abs. 1 im Einvernehmen mit der Personalvertretung zugelassen werden.
 (3) Wurden in einer Krankenanstalt, deren Rechtsträger eine Gebietskörperschaft ist und in denen ein Betriebsrat eingerichtet ist, verlängerte Dienste gemäß Abs. 1 für Dienstnehmer/innen zugelassen, die in einem privatrechtlichen Dienstverhältnis stehen, sind verlängerte Dienste im selben Ausmaß auch für Dienstnehmer/innen zulässig, die in einem öffentlich-rechtlichen Dienstverhältnis stehen.
 (4) Bei verlängerten Diensten darf
-- 1. die Arbeitszeit der Ärzte/Ärztinnen 32 Stunden, bei einem verlängerten Dienst, der an einem Samstag vormittag beginnt, 49 Stunden,
+- 1. die Arbeitszeit der
+  - a) Ärzte/Ärztinnen,
+  - b) Apotheker/innen gemäß § 1 Abs. 2 Z 10 und
+  - c) pharmazeutische Hilfskräfte gemäß § 5 Abs. 2 des Apothekengesetzes, soweit diese unter § 1 Abs. 1 letzter Halbsatz fallen,
+32 Stunden, bei einem verlängerten Dienst, der am Vormittag eines Samstages oder eines Tages vor einem Feiertag beginnt, 49 Stunden,
 - 2. die Arbeitszeit der übrigen Dienstnehmer/innen 25 Stunden,
 - 3. die Wochenarbeitszeit innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt 60 Stunden und
 - 4. die Arbeitszeit in den einzelnen Wochen des Durchrechnungszeitraumes 72 Stunden
@@ -83,6 +88,7 @@ nicht überschreiten.
 - 1. ab dem 1. Jänner 2001 auf acht und
 - 2. ab dem 1. Jänner 2004 auf sechs
 verlängerte Dienste. Für die Berechnung zählt eine durchgehende Arbeitszeit von mehr als 32 Stunden als zwei verlängerte Dienste.
+(6) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, daß abweichend von § 2 Z 3 als Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Sonntag bis einschließlich Samstag gilt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12113184","since":"1997-01-01"} -->
