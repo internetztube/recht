@@ -824,6 +824,7 @@ als stiller Gesellschafter vom Werte der
 Vermögenseinlage oder ihrer Erhöhung ................... 2 v.H.
 (2) Wurde über den Gesellschaftsvertrag keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Anmeldung zur Eintragung ins Handelsregister als Urkunde über das Rechtsgeschäft anzusehen.
 (3) Werden in eine Gesellschaft unbewegliche Sachen oder Anteile an Kapitalgesellschaften eingebracht, so finden die Vorschriften des Grunderwerbsteuergesetzes und des Kapitalverkehrsteuergesetzes Anwendung.
+(4) Vereinigungen von Banken sowie von Banken mit Versicherungsunternehmen zur gemeinsamen Kredit- oder Darlehensgewährung sind gebührenfrei.
 Tarifpost
 17 Glücksverträge
 (1) Glücksverträge, wodurch die Hoffnung eines
@@ -874,7 +875,7 @@ mehr als das 21fache bis zum 25fachen .................... 20 vH,
 mehr als das 25fache ..................................... 25 vH.
 III. wenn die Wette im Rahmen des Sporttotos nach § 20a des
 Glücksspielgesetzes, BGBl. Nr. 169/1962, abgeschlossen wird,
-vom Wetteinsatz .......................................... 15 vH.
+vom Wetteinsatz .......................................... 16 vH.
 7. Ausspielungen und sonstige Veranstaltungen,
 die sich an die Öffentlichkeit wenden und bei denen
 den Teilnehmern durch Verlosung Gewinste zukommen
@@ -896,10 +897,10 @@ bestimmten Waren und geldwerten Leistungen ....... 12 v.H.,
 sowie von den in Geld bestehenden Gewinsten ......... 25 v.H.
 8. Zahlenlotto von den Gewinsten ....................... 25 v.H.
 9. Lotto nach § 20a des Glücksspielgesetzes, BGBl. Nr. 169/1962,
-vom Wetteinsatz .......................................... 15 vH.
+vom Wetteinsatz .......................................... 16 vH.
 10. Zusatzspiel nach § 20a des Glücksspielgesetzes, BGBl.
 Nr. 169/1962,
-vom Wetteinsatz .......................................... 15 vH.
+vom Wetteinsatz .......................................... 16 vH.
 (2) Die Gebühren nach Abs. 1 Z 6 bis 10 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
 (3) Die Gewinstgebühren nach Abs. 1 Z 6 II lit. b sind in der Weise zu berechnen, daß von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gebühr nicht weniger erübrigt wird als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der dieser Quote entsprechenden Gebühr.
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
@@ -937,11 +938,11 @@ Kreditvertrages mehrmals verfügen kann .................. 0,8 v.H.;
 - 5. Verträge über Kredite, die aus Mitteln der Exportfonds-Gesellschaft mit beschränkter Haftung refinanziert werden;
 - 6. Verträge über Kredite aus Mitteln des ERP-Fonds (Eigenblock, Nationalbankblock);
 - 7. Verträge über Kredite, die nur in ausländischer Währung in Anspruch genommen werden dürfen;
-- 8. Verträge über Kredite von Bausparkassen an ihre Bausparer;
-- 9. Kreditverträge, die nach dem behördlich oder von einem Landeswohnbaufonds genehmigten Finanzierungsplan zur Finanzierung eines nach den landesgesetzlichen Vorschriften über die Förderung des Wohnbaues und der Wohnhaussanierung geförderten Bauvorhabens erforderlich sind, sofern die Nutzfläche im Sinne des Wohnbauförderungsgesetzes 1984, BGBl. Nr. 482, 150 m2 je Wohnung nicht überschreitet; Gebührenpflicht tritt jedoch ein, sobald die Voraussetzungen für die Befreiung nachträglich wegfallen.
-(5) Bei Umschuldungen, wodurch ein Kreditvertrag aufgehoben, die Kreditsumme zurückgezahlt und als Ersatz ein Kreditvertrag mit einem anderen Kreditgeber abgeschlossen wird, gilt der neue Kreditvertrag gebührenrechtlich als Nachtrag (Aufstockung, Prolongation) des ursprünglichen Kreditvertrages, wenn die Urkunde über den neuen Kreditvertrag einen Vermerk über die Umschuldung enthält und Aufhebung sowie Rückzahlung innerhalb eines Monats ab Beurkundung des neuen Kreditvertrages erfolgen. Der Kreditgeber hat auf Verlangen des Kreditnehmers bei Beendigung des Kreditvertrages dem neuen Kreditgeber alle für die gebührenrechtliche Beurteilung der Umschuldung maßgeblichen Umstände schriftlich mitzuteilen.
-Tarifpost
-20 Vergleiche (außergerichtliche)
+- 8. Verträge über Kredite von Bausparkassen an ihre Bausparer.
+(5) Bei Umschuldungen, wodurch ein Kreditvertrag aufgehoben, die Kreditsumme zurückgezahlt und als Ersatz ein Kreditvertrag mit einem anderen Kreditgeber abgeschlossen wird, gilt der neue Kreditvertrag gebührenrechtlich als Nachtrag (Aufstockung, Prolongation) des ursprünglichen Kreditvertrages, wenn die Urkunde über den neuen Kreditvertrag einen Vermerk über die Umschuldung enthält und Aufhebung sowie Rückzahlung innerhalb eines Monats ab Beurkundung des neuen Kreditvertrages erfolgen. Der Kreditgeber hat auf Verlangen des Kreditnehmers bei Beendigung des Kreditvertrages dem neuen Kreditgeber alle für die gebührenrechtliche Beurteilung der Umschuldung maßgeblichen Umstände schriftlich mitzuteilen;
+9. Kreditverträge, die nach dem behördlich oder von einem Landeswohnbaufonds genehmigten Finanzierungsplan zur Finanzierung eines nach den landesgesetzlichen Vorschriften über die Förderung des Wohnbaues und der Wohnhaussanierung geförderten Bauvorhabens erforderlich sind, sofern die Nutzfläche im Sinne des Wohnbauförderungsgesetzes 1984, BGBl. Nr. 482, 150 m2 je Wohnung nicht überschreitet; Gebührenpflicht tritt jedoch ein, sobald die Voraussetzungen für die Befreiung nachträglich wegfallen.
+Tarifpost 20
+Vergleiche (außergerichtliche)
 (1) Vergleiche (außergerichtliche),
 1. wenn der Gegenstand nicht schätzbar ist, dann
 bei Eintragung der vor Gemeindevermittlungsämtern
@@ -960,7 +961,7 @@ Rechtsstreitigkeiten getroffen wird ................ 1 v.H.
 b) sonst .............................................. 2 v.H.
 vom Gesamtwerte der von jeder Partei übernommenen Leistungen.
 (2) Gebührenfrei sind
-- 1. Unterhaltsvergleiche, die von einer Bezirksverwaltungsbehörde als Amtsvormund abgeschlossen werden;
+- 1. Vergleiche über Unterhaltsansprüche Minderjähriger;
 - 2. Vergleiche mit Versicherungsunternehmungen über Ansprüche aus Kranken- oder Schadensversicherungsverträgen;
 - 3. Vergleiche, die mit einem Sozialhilfeträger über Ersatzansprüche abgeschlossen werden;
 - 4. Vergleiche mit dem Bundesminister für Finanzen namens des Bundes über Ansprüche aus Haftungen nach dem Ausfuhrförderungsgesetz 1964.
@@ -983,7 +984,7 @@ Tarifpost
 (2) Alle Vervielfältigungen eines Wechsels (Secunda, Tertia usw.) sowie alle girierten Wechselkopien unterliegen derselben Gebühr wie das erste Exemplar. Ebenso unterliegt jede schriftliche Prolongation eines Wechsels der gleichen Gebühr wie der Wechsel.
 (3) Die einem Wechsel beigesetzten Einverleibungsbewilligungen und Hypothekarverschreibungen unterliegen den in den Tarifposten 12 und 18 festgesetzten Gebühren. Alle sonstigen wechselrechtlichen Zusätze sind gebührenfrei.
 (4) Für im Ausland ausgestellte und ausschließlich im Auslande zahlbare Wechsel ermäßigt sich die unter Abs. 1 festgesetzte Gebühr auf die Hälfte. Wird ein solcher Wechsel nachträglich im Inlande zahlbar gemacht oder gelangt er im Inlande zu einem amtlichen Gebrauche, so ist beim Eintritt dieses Umstandes die Gebühr auf das unter Abs. 1 festgesetzte Ausmaß zu ergänzen.
-(5) Die Bestimmungen dieser Tarifpost finden auch Anwendung, wenn kaufmännische Anweisungen, wenn Schuldurkunden der Kaufleute über Vorschußgeschäfte auf Wertpapiere oder Waren oder wenn Lagerscheine indossiert werden.
+(5) Dem Wechsel stehen Anweisungen auf einen Kaufmann und Verpflichtungsscheine eines Kaufmannes gleich, wenn sie an Order lauten und über eine Geldleistung ausgestellt sind.
 (6) Die Gebühr ist ohne Rücksicht auf ihre Höhe in Stempelmarken zu entrichten.
 (7) Gebührenfrei sind
 - 1. Finanzwechsel und deren Prolongationen, die für einen ERP-Kredit beigebracht werden müssen, sofern sie mit einem von der Oesterreichischen Nationalbank oder von einem von der Geschäftsführung des ERP-Fonds ermächtigten Kreditinstitut zu fertigenden Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind;
