@@ -1975,7 +1975,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 - 22. die Mündelsicherheitsverordnung, BGBl. Nr. 685/1977.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12055504","since":"1996-08-23","amended_by":"BGBl. Nr. 446/1996"} -->
+<!-- {"label":"§ 107","id":"NOR12055534","since":"1996-12-21","amended_by":"BGBl. Nr. 742/1996"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -1988,6 +1988,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 (5b) Das Inhaltsverzeichnis, § 2 Z 25 bis 27, § 24 Abs. 1 und Abs. 3 Z 2, § 28, § 30, § 33 Abs. 2 Z 5 und 6 und Abs. 9, § 37, § 59, § 70a, § 73 Abs. 3, § 94 Abs. 3, § 98 Abs. 2 Z 5 und 7, § 99 Z 6 und 15, § 99a, § 103 Z 19, 22a, 28a und 33 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 treten mit 1. Jänner 1997 in Kraft.
 (5c) § 2 Z 23 lit. g, § 27, § 74 Abs. 4 Z 1, § 75 Abs. 1, § 97 Abs. 1 Z 6 und § 103 Z 21 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 treten mit 1. Juli 1997 in Kraft.
 (6) § 40 Abs. 1 Z 1 und Z 3, Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 446/1996 tritt mit 1. August 1996 in Kraft. Bei bestehenden zivilrechtlichen Verpflichtungen des Kredit- oder Finanzinstitutes zur Vermögensverwaltung und/oder zur Wiederveranlagung kommt § 40 Abs. 5 jedoch erst am 1. November 1996 zur Anwendung.
+(6a) § 3 Abs. 1 Z 2 tritt mit Eintragung der Einbringung des Unternehmens der Österreichischen Postsparkasse gemäß Art. I § 1 des Bundesgesetzes BGBl. Nr. 742/1996 in das Firmenbuch außer Kraft. Dieser Zeitpunkt ist im Bundesgesetzblatt durch den Bundesminister für Finanzen zu verlautbaren.
 (7) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 78 Abs. 1 bis 3 die Bundesregierung;
 - 2. hinsichtlich des § 41 Abs. 7, § 82 Abs. 1 und 4, § 83 bis § 91 sowie § 100 und § 101 der Bundesminister für Justiz;
