@@ -12,6 +12,11 @@ language_status: "official"
 
 # Lehrplan der Volksschule
 
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR40086231","since":"1991-08-15","amended_by":"BGBl. Nr. 439/1991"} -->
+
+§ 1. Für die Volksschule wird der in Anlage A enthaltene Lehrplan (mit Ausnahme der darin im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht) erlassen.
+
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40226163","since":"1985-09-01"} -->
 
