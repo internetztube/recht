@@ -1065,6 +1065,23 @@ in der Entlohnungsstufe Schilling
 8 24 563
 (2) Vertragsassistenten, die zu einer verantwortlichen Mitarbeit bei Pflichtlehrveranstaltungen herangezogen werden, gebührt eine Kollegiengeldabgeltung unter sinngemäßer Anwendung des § 51 Abs. 8 bzw. des § 51a Abs. 2 Z 2 des Gehaltsgesetzes 1956.
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR12103381","since":"1988-10-01","amended_by":"BGBl. Nr. 602/1988"} -->
+
+Dienstzulage (Forschungszulage)
+§ 54a. (1) Dem Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) nur dann, wenn er vollbeschäftigt ist und die gleiche Tätigkeit ausübt wie ein Universitäts(Hochschul)assistent. Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 75 vH der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 12,5 vH des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+
+## § 54b
+<!-- {"label":"§ 54b","id":"NOR12103383","since":"1988-10-01","amended_by":"BGBl. Nr. 602/1988"} -->
+
+Aufwandsentschädigung
+§ 54b. Dem Vertragsassistenten gebührt eine Aufwandsentschädigung. Sie beträgt in Hundertsätzen des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für
+- 1. vollbeschäftigte Vertragsassistenten gemäß § 51 Abs.
+3 Z 2 und 3 und Abs. 5 ............................. 3,50 vH,
+2. teilbeschäftigte Vertragsassistenten gemäß § 51 Abs.
+3 Z 1 und Abs. 4 ................................... 1,75 vH.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12103205","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
