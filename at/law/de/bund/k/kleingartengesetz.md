@@ -121,6 +121,15 @@ language_status: "official"
 (5) Bei Abschluß des Unterpachtvertrages ist der Generalpächter berechtigt, den Ersatz einer dem bisherigen Unterpächter nach § 16 Abs. 1 geleisteten Entschädigung vom neuen Unterpächter zu verlangen. Ablöseleistungen, die dieses Ausmaß übersteigen, können innerhalb eines Jahres, gerechnet vom Zeitpunkt der Leistung, zurückgefordert werden. Auf den Rückforderungsanspruch kann im voraus nicht verzichtet werden.
 (6) Der Anspruch auf Rückforderung von Leistungen, die das nach den Abs. 1 bis 3 zulässige Ausmaß des Unterpachtzinses übersteigen, verjährt in jedem Fall innerhalb von drei Jahren, gerechnet vom Zeitpunkt der Leistung. Die Verjährung ist gehemmt, solange ein Verfahren zur Festsetzung der Höhe des Unterpachtzinses anhängig ist. Auf den Rückforderungsanspruch kann im voraus nicht verzichtet werden.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12159415","since":"2000-01-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+
+**Abrechnungsvorschriften**
+§ 11a. (1) Der Generalpächter hat die im Lauf des Kalenderjahres fällig gewordenen Pachtzinse, Steuern und öffentlichen Abgaben, Kosten der gemeinsamen Anlagen und Einrichtungen sowie die angemessenen Verwaltungskosten spätestens zum 30. Juni des folgenden Kalenderjahres abzurechnen; er hat die Abrechnung mindestens vier Wochen lang während der vereinsüblichen Betriebs- und Sprechzeiten an einer geeigneten Stelle zur Einsicht durch die Unterpächter aufzulegen und den Unterpächtern in geeigneter Weise Einsicht in die Belege – bei Belegen auf Datenträgern Einsicht in Ausdrucke der Belege – zu gewähren. Auf Verlangen eines Unterpächters sind von der Abrechnung und (oder) den Belegen auf seine Kosten Abschriften (Ablichtungen, weitere Ausdrucke) anfertigen zu lassen. Die Einsichtsmöglichkeit ist mindestens zwei Wochen vor ihrem Beginn an der sonst für Ankündigungen in der Kleingartenanlage üblichen Stelle bekanntzumachen.
+(2) Besteht Streit über die Richtigkeit der Abrechnung oder die Angemessenheit der Verwaltungskosten (§ 11 Abs. 1 lit. c), so entscheidet darüber das Bezirksgericht, in dessen Sprengel der Kleingarten liegt, auf Antrag eines Vertragsteiles im Verfahren außer Streitsachen.
+(3) Der Generalpächter hat spätestens vor Ablauf des laufenden Kalenderjahres mindestens vier Wochen lang während der vereinsüblichen Betriebs- und Sprechzeiten an einer geeigneten Stelle eine Vorausschau aufzulegen, in der für das folgende Kalenderjahr die Höhe des vom Generalpächter zu leistenden Pachtzinses, die in Aussicht genommenen Erhaltungs- und Verbesserungsarbeiten an gemeinsamen Anlagen und Einrichtungen, die erforderlichen Kosten der Verwaltung und die sonst vorhersehbaren Aufwendungen gemäß § 11 Abs. 1 bekanntzugeben sind.
+(4) Kommt der Generalpächter den in den Abs. 1 und 3 ausgesprochenen Verpflichtungen zur Abrechnung, Einsichtgewährung oder Legung der Vorausschau nicht nach, so ist er auf Antrag eines Unterpächters vom Bezirksgericht im Außerstreitverfahren dazu zu verhalten. Weigert er sich auch bei der mündlichen Verhandlung vor Gericht, die Abrechnung oder die Vorausschau zu legen oder die Einsicht in die Belege zu gewähren, oder erscheint er zur Verhandlung nicht, so hat das Gericht auf Antrag eines Unterpächters dem Generalpächter unter Androhung einer Ordnungsstrafe bis zu 26 000 S aufzutragen, binnen einer angemessenen, 14 Tage nicht übersteigenden Frist die Abrechnung oder die Vorausschau zu legen und (oder) die Einsicht in die Belege zu gewähren. Die Ordnungsstrafe ist zu verhängen, wenn dem Auftrag ungerechtfertigterweise nicht entsprochen wird; sie kann auch wiederholt verhängt werden.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12146557","since":"1990-03-22","amended_by":"BGBl. Nr. 158/1990"} -->
 
@@ -200,13 +209,14 @@ language_status: "official"
 (3) Bestehende Generalpachtverträge über kleingärtnerisch genutzte Grundstücke (Grundstücksteile) mit anderen als den im § 4 genannten Vertragsparteien bleiben aufrecht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12146566","since":"1959-01-10"} -->
+<!-- {"label":"§ 21","id":"NOR12159418","since":"2000-01-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
 **ABSCHNITT VI.**
 **Schlußbestimmungen.**
 **Verhältnis zu anderen Rechtsvorschriften.**
 § 21. (1) Durch die Bestimmungen dieses Bundesgesetzes werden die geltenden gesetzlichen Enteignungsbestimmungen nicht berührt.
 (2) Auf Pachtverträge über Kleingärten, die den Bestimmungen dieses Bundesgesetzes unterliegen, finden die Bestimmungen der Reichspachtschutzordnung vom 30. Juli 1940, Deutsches RGBl. I S. 1065, keine Anwendung.
+(3) Die Bestimmungen des § 37 Abs. 3 des Mietrechtsgesetzes sind auf die Verfahren außer Streitsachen nach diesem Bundesgesetz sinngemäß mit der Maßgabe anzuwenden, daß an die Stelle der Vermieter die Generalpächter, an die Stelle der Mieter die Unterpächter sowie an die Stelle der Vereine zum Schutz und zur Vertretung der Interessen der Vermieter (Hausbesitzer) die Dachverbände der Kleingartenvereine treten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12146567","since":"1959-01-10"} -->
