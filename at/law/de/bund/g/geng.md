@@ -602,6 +602,11 @@ Wenn eine Genossenschaft Unternehmungen betreiben will, zu welchen eine staatlic
 **§. 94.**
 Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten Geschäften besitzen, haben im Falle der Aenderung ihrer gegenwärtigen Statuten (§. 91, Absatz 2) die Ausstellung einer abgesonderten Urkunde über die Bedingungen für den Betrieb der concessionirten Unternehmung (Concessionsurkunde) bei sonstigem Erlöschen der Concession zu erwirken.
 
+## § 94a
+<!-- {"label":"§ 94a","id":"NOR12160265","since":"1991-12-07","amended_by":"BGBl. Nr. 625/1991"} -->
+
+§ 94a. § 93 tritt am 31. Dezember 1991 außer Kraft.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
