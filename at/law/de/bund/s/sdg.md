@@ -156,6 +156,11 @@ Inkrafttreten. Außerkrafttreten
 - 3. der § 24 Abs. 2 des Eisenbahnenteignungsgesetzes.
 (2) Der § 76 des Kartellgesetzes bleibt unberührt.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12040661","since":"1998-11-11","amended_by":"BGBl. I Nr. 168/1998"} -->
+
+§ 15a. Die §§ 1, 2, 2a, 3, 4, 4a, 6, 7, 8, 9, 10, 11, 12, 14, 14a bis 14e, 16a und 16b in der Fassung des Bundesgesetzes BGBl. I Nr. 168/1998 treten mit 1. Jänner 1999 in Kraft; die §§ 2, 2a, 4, 4a und 14 sind auf Eintragungsverfahren anzuwenden, bei denen der Antrag nach Inkrafttreten dieses Bundesgesetzes bei dem die Liste führenden Präsidenten eingelangt ist. Sachverständige, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in eine Liste eingetragen sind oder auf Grund eines vor diesem Zeitpunkt gestellten Antrags nach Inkrafttreten eingetragen werden, haben bis spätestens 30. Juni 1999 dem die Liste führenden Präsidenten den Abschluß einer dem § 2a entsprechenden Haftpflichtversicherung nachzuweisen.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12030179","since":"1975-05-01"} -->
 
