@@ -625,12 +625,12 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 (2) Das von einer abgelehnten Person in Sachen des Vollmachtgebers nach der Ablehnung schriftlich oder mündlich Vorgebrachte ist ohne abgabenrechtliche Wirkung.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12043858","since":"1962-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR12050424","since":"1990-01-01","amended_by":"BGBl. Nr. 660/1989"} -->
 
 3. ABSCHNITT.
 Verkehr zwischen Abgabenbehörden, Parteien und sonstigen Personen.
 **A. Anbringen.**
-§85. (1) Anbringen zur Geltendmachung von Rechten oder zur Erfüllung von Verpflichtungen (insbesondere Erklärungen, Anträge, Beantwortungen von Bedenkenvorhalten, Rechtsmittel) sind vorbehaltlich der Bestimmungen des Abs.3 schriftlich, telegraphisch oder durch Fernschreiben einzureichen (Eingaben).
+§85. (1) Anbringen zur Geltendmachung von Rechten oder zur Erfüllung von Verpflichtungen (insbesondere Erklärungen, Anträge, Beantwortungen von Bedenkenvorhalten, Rechtsmittel) sind vorbehaltlich der Bestimmungen des Abs.3 schriftlich einzureichen (Eingaben).
 (2) Formgebrechen von Eingaben wie auch das Fehlen einer Unterschrift berechtigen an sich die Abgabenbehörde nicht zur Zurückweisung. Sie hat dem Einschreiter die Behebung dieser Mängel mit dem Hinweis aufzutragen, daß die Eingabe nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt; werden die Mängel rechtzeitig behoben, gilt die Eingabe als ursprünglich richtig eingebracht.
 (3) Die Abgabenbehörde hat mündliche Anbringen der im Abs.1 bezeichneten Art entgegenzunehmen,
 - a) wenn dies die Abgabenvorschriften vorsehen, oder
@@ -643,6 +643,15 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 <!-- {"label":"§ 86","id":"NOR12043859","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
 § 86. Anbringen, die nicht unter § 85 Abs. 1 fallen, können mündlich vorgebracht werden, soweit nicht die Wichtigkeit oder der Umfang des Anbringens Schriftlichkeit erfordert, in welchem Fall § 85 Abs. 3 mit Ausnahme von lit. a und b sinngemäß anzuwenden ist.
+
+## § 86a
+<!-- {"label":"§ 86a","id":"NOR12050425","since":"1990-01-01","amended_by":"BGBl. Nr. 660/1989"} -->
+
+§86a. (1) Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können auch telegraphisch, fernschriftlich oder, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird, im Wege automationsunterstützter Datenübertragung eingereicht werden. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde kann jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
+(2) Der Bundesminister für Finanzen kann durch Verordnung bestimmen,
+- a) unter welchen Voraussetzungen welche Arten automationsunterstützter Datenübertragung an Abgabenbehörden zugelassen sind,
+- b) daß für bestimmte Arten von Anbringen bestimmte Arten automationsunterstützter Datenübertragung ausgeschlossen sind und
+- c) welche Unterlagen wie lange vom Einschreiter im Zusammenhang mit bestimmten Arten automationsunterstützter Datenübertragung aufzubewahren sind.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12050426","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
@@ -915,26 +924,26 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 (3) Abs. 2 gilt sinngemäß für die Ermittlung der Einkünfte aus Vermietung und Verpachtung und der sonstigen Einkünfte.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12043900","since":"1962-01-01"} -->
+<!-- {"label":"§ 127","id":"NOR12050444","since":"1990-01-01","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§127. (1) Gewerbliche Unternehmer sind verpflichtet, für steuerliche Zwecke ein Wareneingangsbuch zu führen.
-(2) Von der Verpflichtung zur Führung eines Wareneingangsbuches (Abs.1) sind gewerbliche Unternehmer befreit,
-- a) die nach §§124 oder 125 zur Führung von Büchern verpflichtet sind und solche ordnungsmäßig führen;
-- b) die Bücher ohne gesetzliche Verpflichtung ordnungsmäßig führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse machen;
-- c) die durch eine gesetzliche Vorschrift zur Führung von dem Wareneingangsbuch im wesentlichen entsprechenden Aufzeichnungen verpflichtet sind und solche ordnungsmäßig führen.
+§ 127. (1) Gewerbliche Unternehmer sind verpflichtet, für steuerliche Zwecke ein Wareneingangsbuch zu führen.
+(2) Von der Verpflichtung zur Führung eines Wareneingangsbuches (Abs. 1) sind gewerbliche Unternehmer befreit,
+- a) die nach §§ 124 oder 125 zur Führung von Büchern verpflichtet sind,
+- b) die Bücher ohne gesetzliche Verpflichtung führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse machen;
+- c) die durch eine gesetzliche Vorschrift zur Führung von dem Wareneingangsbuch im wesentlichen entsprechenden Aufzeichnungen verpflichtet sind.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12043901","since":"1962-01-01"} -->
+<!-- {"label":"§ 128","id":"NOR12050428","since":"1990-01-01","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §128. (1) In das Wareneingangsbuch (§127) sind alle Waren (einschließlich der Rohstoffe, Halberzeugnisse, Hilfsstoffe und Zutaten) einzutragen, die der Unternehmer zur gewerblichen Weiterveräußerung, sei es in derselben Beschaffenheit, sei es nach vorheriger Bearbeitung oder Verarbeitung, auf eigene oder auf fremde Rechnung erwirbt. Waren, die nach der Art des Betriebes üblicherweise zur gewerblichen Weiterveräußerung erworben werden, sind auch dann einzutragen, wenn sie für betriebsfremde Zwecke verwendet werden.
-(2) Das Wareneingangsbuch muß für jeden Posten der im Abs.1 bezeichneten Waren die folgenden Angaben enthalten:
+(2) Das Wareneingangsbuch muß für die im Abs.1 bezeichneten Waren folgende Angaben enthalten:
 - a) fortlaufende Nummer der Eintragung;
-- b) Tag, an dem der gewerbliche Unternehmer den Warenposten erwirbt (das Eigentum, den Besitz oder die Verfügungsmacht erlangt);
+- b) Tag des Wareneinganges oder der Rechnungsausstellung;
 - c) Name (Firma) und Anschrift des Lieferanten;
-- d) handelsübliche Bezeichnung des Warenpostens;
-- e) Preis des Warenpostens;
-- f) Hinweis auf die Belegsammlung.
-(3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind innerhalb einer Woche, gerechnet von dem Tag an, an dem die Ware erworben wurde, vorzunehmen. Eintragungspflichtige Angaben, die zu diesem Zeitpunkt noch nicht bekannt sind, sind am Tag des Bekanntwerdens nachträglich einzutragen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
+- d) Bezeichnung, wobei eine branchenübliche Sammelbezeichnung genügt;
+- e) Preis;
+- f) Hinweis auf die dazugehörigen Belege.
+(3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind zeitgerecht im Sinne des §131 Abs.1 Z2 zweiter Unterabsatz, bezogen auf den Zeitpunkt des Bekanntwerdens der eintragungspflichtigen Angaben, vorzunehmen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer, unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
 (4) Das Finanzamt kann unter Abweichung von den Bestimmungen des §127 und der Abs.1 bis 3 für einzelne Fälle Erleichterungen bewilligen, wenn die übrigen Bücher und Aufzeichnungen des gewerblichen Unternehmens die Gewähr für eine leichte Überprüfbarkeit des Wareneinganges bieten.
 
 ## § 130
