@@ -51,3 +51,17 @@ Strafbestimmungen
 § 16. (1) Arbeitgeber, die wissentlich unwahre Angaben machen oder vorsätzlich die Erklärung nach § 6 Abs. 4 grundlos verweigern oder ihrer Auskunftspflicht nach § 14 Abs. 3 vorsätzlich nicht nachkommen, begehen, sofern die Tat nicht mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe von S 5 000,- bis 20 000,- zu bestrafen.
 (2) Für mehrere danach strafbare Handlungen ist nur auf eine einzige Strafe zu erkennen.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Insolvenz-Ausfallgeld-Fonds zu.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**Wirksamkeitsbeginn und Vollziehung**
+§ 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
+(2) Die Verordnungen auf Grund dieses Bundesgesetzes können vor dem Inkrafttreten der entsprechenden Bestimmungen erlassen werden, jedoch frühestens mit diesen in Kraft treten.
+(3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. Hinsichtlich der Bestimmungen des § 6 Abs. 4 bis 6, des § 11 Abs. 1 bis 3 und des § 14 Abs. 1 und 3 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Justiz;
+- 2. hinsichtlich der Bestimmungen des § 17 Abs. 6 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen;
+- 3. hinsichtlich der Bestimmungen des § 8 und des § 10 der Bundesminister für Justiz;
+- 4. hinsichtlich der Bestimmung des § 13 Abs. 7 und des § 15 Abs. 1 der Bundesminister für Finanzen sowie der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen;
+- 5. hinsichtlich der Bestimmungen des § 15 Abs. 2 der Bundeskanzler;
+- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
