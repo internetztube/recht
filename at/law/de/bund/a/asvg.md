@@ -2838,6 +2838,12 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 **Verträge für die Durchführung der Untersuchungen nach § 132b mit anderen Vertragspartnern**
 § 351a. Zwischen dem Hauptverband und den in Betracht kommenden Bundesländern und Gemeinden sowie sonstigen Rechtsträgern von Krankenanstalten sind Verträge abzuschließen, die die Durchführung der Untersuchungen nach § 132b in den Vorsorge(Gesunden)-Untersuchungsstellen sowie Spitalsambulanzen und die hiefür zu entrichtenden Vergütungen regeln; diese Verträge bedürfen auch der Zustimmung des beteiligten Trägers der Krankenversicherung.
 
+## § 351b
+<!-- {"label":"§ 351b","id":"NOR12093900","since":"1995-07-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+**Verträge zwischen den Trägern der Pensionsversicherung und den Gebietskörperschaften über die Durchführung medizinischer Begutachtung**
+§ 351b. Zwischen den Trägern der Pensionsversicherung und den in Betracht kommenden Gebietskörperschaften können Verträge abgeschlossen werden, die die Durchführung der medizinischen Begutachtung zur Beurteilung der Voraussetzungen einer Ruhestandsversetzung sowie des Anspruches auf Pflegegeld nach dem Bundespflegegeldgesetz und die hiefür zu entrichtenden Vergütungen regeln.
+
 ## § 352
 <!-- {"label":"§ 352","id":"NOR12093901","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
