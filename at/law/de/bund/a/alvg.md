@@ -170,6 +170,32 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
+## Art. 2 § 14
+<!-- {"label":"Art. 2 § 14","id":"NOR12098176","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Anwartschaft**
+§ 14. (1) Bei der erstmaligen Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft erfüllt, wenn
+- 1. der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 26 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war, wobei höchstens 16 Wochen arbeitslosenversicherungspflichtige Zeiten nach § 25 Abs. 1 und 3 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, herangezogen werden dürfen, und
+- 2. ihm die Arbeitsmarktverwaltung (§ 40 Abs. 1 des Arbeitsmarktförderungsgesetzes) auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen im Sinne des § 19 Abs. 1 des Arbeitsmarktförderungsgesetzes keine zumutbare Beschäftigung vermitteln kann, wobei diesbezüglich der Vermittlungsausschuß des Arbeitsamtes anzuhören ist.
+(2) Bei jeder weiteren Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 20 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Die Anwartschaft ist im Falle einer weiteren Inanspruchnahme auch dann erfüllt, wenn der Arbeitslose die Anwartschaft gemäß § 14 Abs. 1 erster Satz erfüllt.
+(3) In Zeiten empfindlicher Arbeitslosigkeit kann durch Verordnung des Bundesministers für soziale Verwaltung für einzelne Berufsgruppen, in denen die Beschäftigungslage besonders ungünstig ist, bestimmt werden, daß die Anwartschaft auch dann erfüllt ist, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches auf Arbeitslosengeld im Inland insgesamt 26 Wochen arbeitslosenversicherungspflichtig beschäftigt war.
+(4) Auf die Anwartschaft sind folgende im Inland zurückgelegte oder auf Grund inländischer Rechtsvorschriften erworbene Zeiten anzurechnen:
+- a) Zeiten, die der Arbeitslosenversicherungspflicht unterlagen, sowie Zeiten der Selbstversicherung in der Arbeitslosenversicherung;
+- b) die Zeit des Präsenz(Zivil)dienstes, wenn innerhalb der Rahmenfrist mindestens 13 Wochen sonstige Anwartschaftszeiten liegen;
+- c) Zeiten des Bezuges von Wochengeld oder Krankengeld aus einer Krankenversicherung auf Grund eines arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses;
+- d) bei Dienstverhältnissen von Arbeitern, die mindestens eine volle Woche gedauert haben und an einem Freitag oder Samstag enden, der darauffolgende Samstag und Sonntag oder darauffolgende Sonntag;
+- e) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling.
+(5) Ausländische Beschäftigungs- oder Versicherungszeiten sind auf die Anwartschaft anzurechnen, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist. Bei dieser Berücksichtigung ausländischer Beschäftigungs- oder Versicherungszeiten ist die Zurücklegung einer Mindestbeschäftigungszeit im Inland vor der Geltendmachung des Arbeitslosengeldes nicht erforderlich, wenn der Arbeitslose
+- 1. vor seiner letzten Beschäftigung im Ausland insgesamt mindestens 15 Jahre seinen Wohnsitz oder gewöhnlichen Aufenthalt in Österreich gehabt hat oder
+- 2. zwecks Familienzusammenführung nach Österreich übersiedelt ist und sein hier lebender Ehegatte insgesamt mindestens 15 Jahre seinen Wohnsitz oder gewöhnlichen Aufenthalt in Österreich hat und
+in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung oder der Versicherungspflicht im Ausland sich in Österreich arbeitslos meldet.
+(6) Die in den Abs. 4 und 5 angeführten Zeiten dürfen bei der Ermittlung der Anwartschaft nur einmal berücksichtigt werden.
+(7) Zeiten, die für die Beurteilung der Anwartschaft auf Karenzurlaubsgeld herangezogen wurden, sind bei der Beurteilung der Anwartschaft auf Arbeitslosengeld nicht mehr zu berücksichtigen, es sei denn,
+- 1. das Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubsgeldes war, ist während des Bezuges des Karenzurlaubsgeldes gestorben oder
+- 2. es wird Arbeitslosengeld für die Dauer einer Ausbildung gemäß § 18 Abs. 8 in Anspruch genommen.
+(8) Wird nach einem Bezug von Karenzurlaubsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
+(9) Hat ein Elternteil aus Anlaß der Geburt eines Kindes Karenzurlaubsgeld auf Grund einer Anwartschaft im Ausmaß von weniger als 308 Tagen bezogen, dann vermindert sich für ihn die neuerlich erforderliche Anwartschaft auf Arbeitslosengeld für jeden von ihm weniger bezogenen Tag um einen halben Tag. Das Ergebnis ist auf volle Tage aufzurunden.
+
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12098177","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
 
@@ -203,6 +229,38 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 § 17. (1) Sofern sämtliche Voraussetzungen für den Anspruch auf Arbeitslosengeld erfüllt sind und der Anspruch auf Arbeitslosengeld nicht gemäß § 16 ruht, gebührt das Arbeitslosengeld ab dem Tag der Geltendmachung.
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 (BGBl. Nr. 289/1976, Art. I Z. 9)
+
+## Art. 2 § 18
+<!-- {"label":"Art. 2 § 18","id":"NOR12098180","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Dauer des Bezuges**
+§ 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
+(2) Die Bezugsdauer erhöht sich
+- a) auf 39 Wochen, wenn in den letzten zehn Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 312 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 40. Lebensjahr vollendet hat,
+- b) auf 52 Wochen, wenn in den letzten 15 Jahren vor der Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 468 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 50. Lebensjahr vollendet hat,
+- c) auf 209 Wochen, wenn in den letzten 25 Jahren vor der Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 780 Wochen nachgewiesen werden und der Arbeitslose
+  - aa) bei Geltendmachung des Anspruches das 50. Lebensjahr vollendet hat,
+  - bb) bei Eintritt der Arbeitslosigkeit seit mindestens zwölf Monaten seinen Wohnsitz in einer Region hat, für die eine Feststellung nach Abs. 4 erfolgt ist,
+  - cc) vor Eintritt der Arbeitslosigkeit seinen Arbeitsplatz in einer solchen Region hatte oder in einem Betrieb beschäftigt war, der in einer solchen Region seinen Sitz hatte, und
+  - dd) keinen Tatbestand gemäß § 11 gesetzt hat.
+(3) Bei der Festsetzung der Bezugsdauer sind die im § 14 Abs. 4 angeführten Zeiten zu berücksichtigen.
+(4) Der Bundesminister für Arbeit und Soziales stellt nach Anhörung des Beirates für Arbeitsmarktpolitik (§ 41 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969) durch Verordnung fest, daß in einer Region eine nicht saisonbedingte Verringerung des Beschäftigtenstandes größeren Ausmaßes und dadurch eine wesentliche Erhöhung des Zuganges in die Arbeitslosigkeit innerhalb einer bestimmten Zeit, ein Ansteigen der Dauerarbeitslosigkeit oder eine wesentliche Steigerung der Arbeitslosigkeit gegenüber der Vergangenheit durch längere Zeit zu erwarten sind oder vorliegen. In dieser Verordnung ist auch festzulegen, bis zu welchem Zeitpunkt der Geltendmachung von Arbeitslosengeld die Bezugsdauer gemäß Abs. 2 lit. c zuzuerkennen ist.
+(5) Die Bezugsdauer nach Abs. 1 und 2 lit. a und b verlängert sich um höchstens 104 Wochen um Zeiten, in denen der Arbeitslose an einer Maßnahme im Sinne des Abs. 6 teilnimmt. Wenn diese Maßnahme in einer Ausbildung besteht, für die gesetzliche oder auf gesetzlicher Grundlage erlassene Vorschriften eine längere Dauer vorsehen, kann eine über das im vorangegangenen Satz genannte Ausmaß hinausgehende Verlängerung der Bezugsdauer um die Zeit dieser Ausbildung, höchstens jedoch um insgesamt 156 Wochen, festgesetzt werden.
+(6) Eine Maßnahme im Sinne des Abs. 5 ist vom Landesarbeitsamt anzuerkennen, wenn
+- a) das Unternehmen für arbeitslos gewordene Arbeitnehmer eine Einrichtung bereitstellt, die für die Planung und Durchführung von Maßnahmen der in lit. b genannten Art nach einem einheitlichen Konzept verantwortlich ist,
+- b) es sich um Maßnahmen handelt, die dem Arbeitslosen die Wiedererlangung eines Arbeitsplatzes insbesondere durch eine Ausbildung oder Weiterbildung im Rahmen des Unternehmens, der Einrichtung oder von anderen Schulungseinrichtungen erleichtern sollen und nach dem Inhalt und nach den angestrebten Zielen den arbeitsmarktpolitischen Erfordernissen dienen,
+- c) die Maßnahme eine Vollauslastung des Arbeitslosen gleich einem Arbeitnehmer unter Berücksichtigung von Freizeiten, üblichen Urlaubsansprüchen u. dgl. bewirkt,
+- d) die Realisierung des Konzeptes unter Bedachtnahme auf lit. a und b durch ausreichende Bereitstellung der finanziellen, organisatorischen, sachlichen und personellen Voraussetzungen von der Einrichtung sichergestellt ist, und
+- e) dem Arbeitslosen eine Zuschußleistung vom Träger der Einrichtung während seiner Zugehörigkeit zu ihr auf Grund einer Betriebsvereinbarung gewährt wird, der von den für den Wirtschaftszweig in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer zugestimmt worden ist.
+Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehmen oder die Einrichtung, sofern sie Rechtspersönlichkeit besitzt, Parteistellung hat.
+(7) Die Voraussetzungen nach Abs. 6 lit. a und e sind auch erfüllt, wenn
+- a) die Einrichtung ersatzweise, falls das Unternehmen infolge von Insolvenztatbeständen im Sinne des § 1 Abs. 1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr. 324/1977, dazu nicht in der Lage ist, durch eine Gebietskörperschaft oder eine andere geeignete juristische Person bereitgestellt wird und
+- b) dem Arbeitslosen in diesen Fällen eine Zuschußleistung vom Träger der Einrichtung während seiner Zugehörigkeit zu ihr gewährt wird. Vor Festsetzung dieser Zuschußleistung sind die in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und Dienstnehmer anzuhören.
+(8) Das Arbeitslosengeld wird für die Dauer einer Ausbildung maximal für 26 Wochen gewährt, wenn
+- a) ein Arbeitsloser nach einem Karenzurlaub aus Anlaß der Elternschaft und einem Bezug von Karenzurlaubsgeld die Beschäftigung bei seinem Arbeitgeber wieder aufgenommen hat,
+- b) diese Beschäftigung nach Ablauf des arbeitsrechtlichen Kündigungsschutzes vom Arbeitgeber gekündigt wurde und ein Anspruch auf Arbeitslosengeld nach den vorstehenden Absätzen nicht gegeben ist,
+- c) der Arbeitslose sich ohne Verzug, spätestens binnen einer Woche arbeitslos meldet und keine zumutbare Beschäftigung vermittelt werden kann und
+- d) der Arbeitslose sich einer Ausbildung im Rahmen der Arbeitsmarktförderung unterzieht oder deshalb nicht unterzieht, weil von der Arbeitsmarktverwaltung keine geeignete Ausbildung angeboten werden kann.
 
 ## Art. 2 § 19
 <!-- {"label":"Art. 2 § 19","id":"NOR12098181","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
@@ -598,6 +656,23 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 
 § 31. Das Karenzurlaubsgeld wird im Falle der Gewährung eines Karenzurlaubes für die Dauer dieses Urlaubes gewährt, in diesem und in allen anderen Fällen jedoch nur bis zum Höchstausmaß von zwei Jahren vom Tag der Geburt des Kindes an gerechnet.
 
+## Art. 2 § 31a
+<!-- {"label":"Art. 2 § 31a","id":"NOR12098196","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Karenzurlaubsgeld bei Teilzeitbeschäftigung**
+§ 31a. (1) Für den Anspruch auf Karenzurlaubsgeld bei Teilzeitbeschäftigung muß jener Elternteil, der bisher kein Karenzurlaubsgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Anwartschaft gemäß §§ 26 bzw. 26a erfüllen. Der Bezug von Karenzurlaubsgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil das volle Karenzurlaubsgeld gemäß § 27 oder nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, in der jeweils geltenden Fassung, oder nach gleichartigen österreichischen Rechtsvorschriften bezieht. § 26 Abs. 3 lit. a ist bei einer Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen nicht anzuwenden.
+(2) Eine Beschäftigung mit einem Entgelt, das die in § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt, gilt nicht als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen.
+(3) Nimmt jeweils nur ein Elternteil nach dem Ablauf des ersten Lebensjahres des Kindes eine Teilzeitbeschäftigung gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften auf, so gebührt diesem das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung höchstens bis zur Vollendung des dritten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 Abs. 1 oder 2 vermindert sich um den Prozentsatz der Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebührt 50 vH des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3. Unbeschadet § 26a Abs. 2 kann ein Wechsel in der Anspruchsberechtigung einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Karenzurlaubsgeld bei Teilzeitbeschäftigung bezogen hat.
+(4) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung im Sinne des Abs. 3 auf, so gebührt beiden Elternteilen das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 Abs. 1 oder 2 vermindert sich für jeden Elternteil um den Prozentsatz seiner Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebühren jedem Elternteil 50 vH des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3.
+(5) Ist ein Elternteil verhindert, das Kind selbst zu betreuen und nimmt der andere Elternteil gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften eine Teilzeitbeschäftigung auf oder verlängert er diese längstens bis zur Vollendung des dritten Lebensjahres des Kindes, so gilt Abs. 3 sinngemäß.
+(6) Wird im Falle des Abs. 4 die Teilzeitbeschäftigung eines Elternteiles beendet und nimmt dieser Elternteil den Bezug oder Fortbezug des vollen Karenzurlaubsgeldes gemäß § 27 oder nach gleichartigen österreichischen Rechtsvorschriften in Anspruch, so gebührt dem anderen Elternteil ab diesem Zeitpunkt kein Karenzurlaubsgeld wegen Teilzeitbeschäftigung.
+(7) Hat ein Elternteil ein vermindertes Karenzurlaubsgeld wegen Teilzeitbeschäftigung erhalten, ist aber die Teilzeitbeschäftigung während des zweiten Lebensjahres des Kindes ohne sein Verschulden beendet worden und hat er anschließend das volle Karenzurlaubsgeld gemäß § 27 bezogen, so gebührt ihm danach, sofern kein Anspruch auf Arbeitslosengeld besteht, 50 vH des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3 für die Dauer, die dem Bezugszeitraum des verminderten Karenzurlaubsgeldes entspricht.
+(8) Hat ein Elternteil eine Teilzeitbeschäftigung gemäß dem Mutterschutzgesetz oder dem Eltern-Karenzurlaubsgesetz oder nach gleichartigen österreichischen Rechtsvorschriften beantragt oder in Anspruch genommen, aber an Stelle dieser eine gleichwertige Teilzeitbeschäftigung bei einem anderen Arbeitgeber angetreten, so sind die Abs. 1 bis 7 sinngemäß anzuwenden.
+(9) Nimmt ein Elternteil im zweiten Lebensjahr des Kindes keinen Karenzurlaub, aber eine Teilzeitbeschäftigung in Anspruch, die nicht gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder gleichartigen österreichischen Vorschriften vereinbart wurde, so sind die Abs. 1 bis 7 mit der Maßgabe sinngemäß anzuwenden, daß die Arbeitszeit der Teilzeitbeschäftigung drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigen darf.
+(10) Nimmt jeweils nur ein Elternteil im Anschluß an die Frist gemäß § 5 Abs. 1 des Mutterschutzgesetzes 1979 eine Teilzeitbeschäftigung gemäß § 15c des Mutterschutzgesetzes 1979 oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften auf, so gebührt diesem das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des vierten Lebensjahres des Kindes.
+(11) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung im Sinne des Abs. 10 auf, so gebührt beiden Elternteilen das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes.
+(12) Bei Anwendung der Abs. 10 und 11 gelten die Bestimmungen der Abs. 1 bis 9 sinngemäß.
+
 ## Art. 2 § 31b
 <!-- {"label":"Art. 2 § 31b","id":"NOR12098197","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
@@ -700,6 +775,12 @@ Der Anspruch auf Karenzurlaubsgeld ist erschöpft, wenn das Höchstausmaß errei
 **Krankenversicherung der Leistungsbezieher**
 § 40. (1) Die Bezieher von Leistungen nach diesem Bundesgesetz sind während des Leistungsbezuges bei der Gebietskrankenkasse ihres Wohnortes krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
 (2) Abweichend von Abs. 1 sind während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 2 lit. c und eines auf diesem Arbeitslosengeldbezug beruhenden Notstandshilfebezuges sowie während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 5 Bezieher, die während ihres letzten Dienstverhältnisses bei der Versicherungsanstalt des österreichischen Bergbaues krankenversichert waren, bei dieser Versicherungsanstalt, Bezieher, die während des letzten Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse krankenversichert.
+
+## Art. 2 § 40a
+<!-- {"label":"Art. 2 § 40a","id":"NOR12098207","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Unfallversicherung**
+§ 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer von der Arbeitsmarktverwaltung anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld. Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß.
 
 ## Art. 2 § 41
 <!-- {"label":"Art. 2 § 41","id":"NOR12098208","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
