@@ -133,6 +133,17 @@ sind den Trägern der Sozialversicherung aus Mitteln des Bundes gemäß Art. 12 
 (3) Soweit für die Berechnung der Leistung bei Invalidität die am 31. Dezember 1999 geltenden Rechtsvorschriften weiterhin anzuwenden sind, ist auch dieses Bundesgesetz in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
 (4) Wurde eine Leistung, auf die die §§ 4 Abs. 2 und 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 anzuwenden sind, bereits vor dem Inkrafttreten dieses Bundesgesetzes bescheidmäßig festgestellt, so ist die Leistung auf Antrag neu festzustellen.
 
+## § 9d
+<!-- {"label":"§ 9d","id":"NOR40015142","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+
+§ 9d. (1) § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 tritt mit 1. Jänner 2001 in Kraft.
+(2) § 9b in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 tritt mit 31. Dezember 2000 in Kraft.
+
+## § 9e
+<!-- {"label":"§ 9e","id":"NOR40015143","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+
+§ 9e. Die Überschrift zu § 7a sowie § 7a Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 treten mit 1. Jänner 2002 in Kraft.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
 
