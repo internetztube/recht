@@ -643,6 +643,11 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 
 § 72. Mit der Vollziehung dieses Bundesgesetzes ist, soweit die §§ 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
 
+## § 73
+<!-- {"label":"§ 73","id":"NOR12016167","since":"1997-08-14","amended_by":"BGBl. I Nr. 88/1997"} -->
+
+§ 73. § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160019","since":"1986-01-01"} -->
 
