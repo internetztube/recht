@@ -13,12 +13,12 @@ language_status: "official"
 # Bundes-Personalvertretungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12117569","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40048686","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 ABSCHNITT I
 Personalvertretung bei den Dienststellen des Bundes.
 Geltungsbereich
-§ 1. (1) Dieser Abschnitt gilt, soweit die Abschnitte II, IIa, III und V keine Sonderregelungen enthalten, für alle Dienststellen des Bundes, nicht jedoch für jene Betriebe, auf die der II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, anzuwenden ist.
+§ 1. (1) Dieser Abschnitt gilt, soweit die Abschnitte II, III und V keine Sonderregelungen enthalten, für alle Dienststellen des Bundes, nicht jedoch für jene Betriebe, auf die der II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, anzuwenden ist.
 (2) Bedienstete im Sinne dieses Bundesgesetzes sind
 - 1. Bundesbeamte des Dienststandes,
 - 2. Personen, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen,
@@ -667,7 +667,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40031488","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40048695","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -702,6 +702,11 @@ Schlußbestimmungen
 - 1. für die Bediensteten des Sozialen Dienstes und der Wiener Jugendgerichtshilfe der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachausschuss,
 - 2. hinsichtlich der nicht von lit. a erfassten Bediensteten der Justizanstalten der nach § 13 Abs. 1 Z 2 lit. c in der bisherigen Fassung eingerichtete Zentralausschuss.
 Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachausschuss hat gegenüber dem Bundesministerium für Justiz ab 1. Jänner 2002 nur mehr die Personalvertretungsaufgaben für die Beamten der Bewährungshilfe wahrzunehmen.
+(23) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
+- 1. § 9 Abs. 3 lit. b und l mit 1. Jänner 2004,
+- 2. § 25 Abs. 4 und § 29 Abs. 2 lit. a mit 1. November 2004,
+- 3. § 11 Abs. 1 Z 1, 6, 8 und 10 bis 14, § 13 Abs. 1 Z 3 und 5 bis 7 sowie § 20 Abs. 7 mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung; auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode sind diese Bestimmungen anzuwenden.
+- 4. Die Aufhebung des Abschnittes IIa sowie des Art. XI des Bundesgesetzes BGBl. Nr. 148/1988 mit 1. Jänner 2004.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161231","since":"1971-08-06"} -->
