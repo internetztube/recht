@@ -993,18 +993,17 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR12114073","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 75a","id":"NOR40020410","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 § 75a. (1) Die Zeit eines Karenzurlaubes ist, soweit bundesgesetzlich nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
 (2) Abweichend von Abs. 1 ist die Zeit eines Karenzurlaubes für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
 - 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
 - 2. wenn der Karenzurlaub
-  - a) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
-  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
-  - c) zur Ausbildung des Richters für seine dienstliche Verwendung
-gewährt worden ist: für alle von Z 2 erfaßten Karenzurlaube insgesamt drei Jahre.
-(3) In den Fällen des Abs. 2 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages.
+  - a) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder zur Ausbildung des Richters für seine dienstliche Verwendung oder
+  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört,
+gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf Jahre, davon für allfällige von lit. a erfassten Karenzurlaube insgesamt höchstens drei Jahre.
+(3) In den Fällen des Abs. 2 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
 (4) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 75b
@@ -1826,10 +1825,12 @@ Fristen.
 § 166a. (Verfassungsbestimmung) Ein Richter, der vor dem 1. August 1996 gemäß § 83 Abs. 2 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung in den zeitlichen Ruhestand versetzt worden ist, ist nach Einholung von Besetzungsvorschlägen der Personalsenate für die Zeit ab 1. Jänner 1997 durch Ernennung zu reaktivieren. Wenn der Richter zustimmt, kann die Reaktivierung schon zu einem früheren Monatsersten, frühestens jedoch mit 1. August 1996, erfolgen. § 85 Abs. 3 zweiter Satz ist anzuwenden.
 
 ## § 166b
-<!-- {"label":"§ 166b","id":"NOR12114081","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 166b","id":"NOR40020411","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Karenzurlaub
-§ 166b. Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
+**Karenzurlaub**
+§ 166b. (1) Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
+(2) § 75a Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist nicht auf Karenzurlaube anzuwenden, die am Tag des In-Kraft-Tretens des § 75a Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren.
+(3) Für Karenzurlaube nach § 75a Abs. 2 Z 2, die am Tag des In-Kraft-Tretens des § 75a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 75a Abs. 3 bis 30. Juni 2002.
 
 ## § 166c
 <!-- {"label":"§ 166c","id":"NOR40020415","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2030,7 +2031,7 @@ in der Gehaltsstufe 16 ............................. 624 S.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40014205","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 173","id":"NOR40020417","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2095,13 +2096,16 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 (24) § 34 Abs. 1, § 69 Abs. 2, § 70 Abs. 4 Z 1, § 72 Abs. 1 Z 4, § 76b Abs. 2, § 77 Abs. 1 und 5, § 125 Abs. 2 und § 169 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 treten mit 1. Jänner 1999 in Kraft. Mit Ablauf des 30. Juni 2001 tritt § 169 Abs. 1 letzter Satz in der bis dahin geltenden Fassung außer Kraft.
 (25) Art. VI Abs. 1, § 9a Abs. 8, § 66 Abs. 1, § 67 Z 1 und 2, § 68, § 75c Abs. 1 Z 2, § 76c Abs. 3, § 76d Abs. 1 Z 2, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
 (26) Art. VI Abs. 2 und 3, § 74 Abs. 4 und § 75 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
-(27) § 83 Abs. 1, § 87, § 88 Z 1, § 166c samt Überschriften und § 166d in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 treten mit 1. Oktober 2000 in Kraft.
+(27) § 83 Abs. 1, § 87, § 88 Z 1, § 166c samt Überschriften und § 166d in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 treten mit 1. Oktober 2000 in Kraft.
 (28) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
 - 1. § 166c Abs. 1, Abs. 2 Z 3 und 4, Abs. 3, Abs. 6 und Abs. 7 sowie § 166d mit 1. Oktober 2000,
 - 2. § 66 Abs. 1, § 67 und § 168 Abs. 2 in der Fassung des Art. 57 Abschnitt 57.1 des in der Einleitung angeführten Bundesgesetzes mit 1. Jänner 2001,
   - 3. a) § 66 Abs. 1, § 67 und § 168 Abs. 2 in der Fassung des Art. 57 Abschnitt 57.2 des in der Einleitung angeführten Bundesgesetzes,
   - b) § 68, § 166c Abs. 4, § 168a Abs. 2, § 169a und § 170 Abs. 1
 mit 1. Jänner 2002.
+(29) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
+- 1. § 166c Abs. 4 in der bis 31. Dezember 2001 geltenden Fassung mit 1. Jänner 2001,
+- 2. § 68c und § 166c Abs. 4 in der ab 1. Jänner 2002 geltenden Fassung mit 1. Jänner 2002.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -2150,14 +2154,15 @@ Richteramtsanwärter.
 Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40010323","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"Art. 6","id":"NOR40020408","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Artikel VI
 Automationsunterstützte Datenverarbeitung
 (1) Der Bundesminister für Justiz ist ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Richter und Richteramtsanwärter automationsunterstützt zu verarbeiten.
-Soweit eine derartige Verarbeitung nicht als Standardverarbeitung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
+Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
 (2) Der Bundesminister für öffentliche Leistung und Sport ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
 (3) Der Bundesminister für öffentliche Leistung und Sport und der Bundesminister für Finanzen sind ermächtigt, Daten aus den von Abs. 1 erfassten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+(4) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, nach Vorabinformation des Bundesministers für Justiz aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12116582","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
