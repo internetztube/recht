@@ -525,11 +525,11 @@ Hochschulen künstlerischer Richtung
 (2) Wahlberechtigte Bedienstete bei österreichischen Dienststellen im Ausland dürfen ihre Stimme entweder auf dem Weg durch die Post nach § 20 Abs. 7 oder unter Benützung der Dienst- oder Kurierpost abgeben.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR12110044","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 37a","id":"NOR12114681","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 37a. (1) Bedienstete mit österreichischer Staatsbürgerschaft, die am Tage der Ausschreibung der Wahl
 - 1. gemäß § 39a BDG 1979 oder gemäß § 6a des Vertragsbedienstetengesetzes 1948 zu einer im Rahmen der europäischen Integration oder der OECD bestehenden Einrichtung entsandt sind oder
-- 2. gemäß den §§ 1 bis 1b des Bundesverfassungsgesetzes über die Entsendung von Personen und Einheiten zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen, BGBl. Nr. 173/1965, entsendet sind,
+- 2. gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, entsendet sind,
 sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Falle des Verbleibens an ihrer Dienststelle im Inland wahlberechtigt wären.
 (2) Diese Bediensteten dürfen ihre Stimme entweder auf dem Postweg oder - wenn die Verwendung im Ausland erfolgt - unter Benützung der Dienst- oder Kurierpost abgeben.
 (3) Jene Arten der Ausübung des Wahlrechtes, die der betreffende Staat nicht zuläßt, haben zu unterbleiben.
