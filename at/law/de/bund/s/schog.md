@@ -273,6 +273,20 @@ Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fac
 (2) Für jede berufsbildende mittlere Schule sind, sofern sie nicht nach § 54 Abs. 2 einer berufsbildenden höheren Schule eingegliedert ist, ein Leiter sowie die erforderlichen Lehrer, im Falle der Gliederung in Fachabteilungen auch Abteilungsvorstände zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
+## § 62
+<!-- {"label":"§ 62","id":"NOR12118471","since":"1993-01-01","amended_by":"BGBl. Nr. 323/1993"} -->
+
+§ 62. Fachschulen für wirtschaftliche Berufe.
+(1) Die Fachschulen für wirtschaftliche Berufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen der Erwerbung der Befähigung zur Ausübung eines Berufes in den Bereichen der Wirtschaft, Verwaltung, Ernährung, Tourismus und Kultur.
+(2) Fachschulen für wirtschaftliche Berufe sind
+- a) die einjährige Haushaltungsschule,
+- b) die zweijährige Hauswirtschaftsschule,
+- c) die dreijährige Fachschule für wirtschaftliche Berufe.
+(3) In den Lehrplänen (§ 6) der einzelnen Arten der Fachschulen für wirtschaftliche Berufe sind als Pflichtgegenstände vorzusehen:
+- a) Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Leibesübungen; in den Lehrplänen der mehrjährigen Fachschulen für wirtschaftliche Berufe überdies Geschichte und Geographie;
+- b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
+(4) Für die Aufnahme in die einjährige Haushaltungsschule ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12118476","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
 
