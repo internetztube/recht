@@ -219,7 +219,7 @@ Bezüge
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12108347","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 21","id":"NOR12110091","since":"1995-01-01"} -->
 
 Gehalt
 § 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
@@ -273,14 +273,14 @@ Schilling
 (7) Ist das jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als das Gehalt, das dem Bediensteten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Bediensteten eine Ergänzungszulage auf dieses Gehalt. Ist jedoch das Gehalt, das der Bedienstete bei einer Überstellung in eine niedrigere Verwendungsgruppe erhält, niedriger als das bisherige Gehalt, so gebührt dem Bediensteten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende Ergänzungszulage auf das bisherige Gehalt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12108348","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 24","id":"NOR12110092","since":"1995-01-01"} -->
 
 Dienstalterszulage
 § 24. (1) Den Bediensteten gebührt nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe verbrachten Jahren eine Dienstalterszulage.
 (2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 882 S, in der Verwendungsgruppe B 1 624 S, in der Verwendungsgruppe C 1 112 S und in der Verwendungsgruppe D 938 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12108349","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 25","id":"NOR12110093","since":"1995-01-01"} -->
 
 Verwendungszulagen
 § 25. (1) Bediensteten, die durch schriftliche Verfügung der Generaldirektion mit einem der im Abs. 3 genannten Arbeitsplätze definitiv betraut werden, gebührt für die Dauer der Betrauung mit dem Arbeitsplatz eine Verwendungszulage.
@@ -359,7 +359,7 @@ erhöht sich um 50 vH.
 (7) Die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen über den Zeitpunkt der Vorrückung sind auf die Vorrückung in höhere Zulagenstufen sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12108361","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 28","id":"NOR12110094","since":"1995-01-01"} -->
 
 **Zuschläge zu den Verwendungszulagen**
 § 28. (1) Den Bediensteten, auf die § 14 Abs. 1 anzuwenden ist, gebührt nach Maßgabe der folgenden Bestimmungen ein Zuschlag zur Verwendungszulage. Die Höhe dieses Zuschlages richtet sich nach dem Grad der Arbeitsbelastung.
@@ -414,7 +414,7 @@ erhöht sich um 50 vH.
 (15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12108351","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 29","id":"NOR12110095","since":"1995-01-01"} -->
 
 Dienstzulage
 § 29. (1) Den Bediensteten des gehobenen Forstdienstes, die mit der hauptverantwortlichen Leitung der Kanzlei einer Dienststelle betraut sind und die hiefür erforderlichen Kenntnisse durch Absolvierung eines Ausbildungslehrganges erworben haben, gebührt eine Dienstzulage.
@@ -434,7 +434,7 @@ IX
 im § 30 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12108352","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 29a","id":"NOR12110096","since":"1995-01-01"} -->
 
 § 29a. Für die Zeit ab 1. Juli 1992 gebührt den Oberforstmeistern, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ab der Gehaltsstufe 14 eine Dienstzulage im Ausmaß von 3 533 S. Auf die Einstellung der Dienstzulage ist § 28 Abs. 13 anzuwenden.
 
@@ -1045,7 +1045,7 @@ Ausmaß der Zuschüsse
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110705","since":"1994-07-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12110706","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Vergleichsruhe(Versorgungs)genuß
 § 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
@@ -1057,7 +1057,7 @@ Vergleichsruhe(Versorgungs)genuß
 (6) Zeiträume, in denen der Bedienstete bei bestehendem Dienstverhältnis keine Bezüge erhalten hat, sind bei der Ermittlung des Vergleichsruhegenusses (Vergleichsversorgungsgenusses) nicht zu berücksichtigen. Dies gilt nicht für die Zeit des Präsenz- oder Zivildienstes, für die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG, für die Zeit eines Karenzurlaubes nach § 56a und für die Zeiten, für die der Bedienstete Beiträge (§ 81) im vollen Ausmaß entrichtet hat.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12102147","since":"1986-06-12"} -->
+<!-- {"label":"§ 77","id":"NOR12110098","since":"1995-01-01"} -->
 
 Sinngemäße Anwendung des Nebengebührenzulagengesetzes
 § 77. (1) Zum Zwecke der Berücksichtigung von Nebengebührenzulagen bei der Ermittlung des Ausmaßes der Zuschüsse nach § 75 sind die für Bundesbeamte und deren Hinterbliebene jeweils geltenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, mit den sich aus den Abs. 2 bis 4 und aus § 81 ergebenden Abänderungen sinngemäß anzuwenden.
@@ -1314,9 +1314,9 @@ I Schilling
 § 93. Bedienstete, die am 13. März 1938 in einem Vertragsverhältnis bei einem Betrieb gestanden sind, der über den Eigentumsstand der Österreichischen Bundesforste am 13. März 1938 hinaus im Zuge der Liquidierung der Reichsforstverwaltung oder durch besondere Verfügung in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen werden, sind auf ihr Verlangen so zu behandeln, als ob sie während ihrer gesamten Beschäftigung in diesem Betrieb in einem Dienstverhältnis zu den Österreichischen Bundesforsten gestanden wären. Stellen sie dieses Verlangen nicht, so können mit ihnen unter Berücksichtigung der bisherigen Vertragsbestimmungen von diesem Bundesgesetz abweichende Sondervereinbarungen getroffen werden.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR12108359","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 93a","id":"NOR12110099","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
-§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Bediensteten, mit denen vor dem 1. Jänner 1994 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1994 um 2,55% erhöht.
+§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Bediensteten, mit denen vor dem 1. Jänner 1995 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1995 um 2,87% erhöht.
 (2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 70 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
 (3) Eine Erhöhung nach den Abs. 1 und 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
