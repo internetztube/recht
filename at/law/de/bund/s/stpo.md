@@ -4192,6 +4192,14 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (3) Spätestens sechs Monate vor dem Außerkrafttreten nach Abs. 1 haben der Bundesminister für Inneres und der Bundesminister für Justiz dem Nationalrat einen Bericht über die Erfahrungen mit der Anwendung, Durchführung und Kontrolle der besonderen Ermittlungsmaßnahmen vorzulegen.
 (4) Mit der Vollziehung der Art. I bis IV dieses Bundesgesetzes ist der Bundesminister für Justiz, mit der Vollziehung des Art. VI der Bundesminister für Inneres betraut.
 
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40033870","since":"2002-08-14"} -->
+
+**Artikel X**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 134/2002, zu den §§ 45, 83a, 118a, 139, 144a, 145a, 149a – 149i, 149m – 149o, 151, 176, 179a, 180, 245, 252, 414a und 429, BGBl. Nr. 631/1975)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40023828","since":"2002-01-01"} -->
 

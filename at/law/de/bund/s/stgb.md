@@ -1941,17 +1941,19 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Wer sich eine pornographische Darstellung mit Unmündigen (Abs. 1) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (4) Der Täter ist nach Abs. 1, 2 und 3 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
+## § 207b
+<!-- {"label":"§ 207b","id":"NOR40033821","since":"2002-08-14","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+**Sexueller Missbrauch von Jugendlichen**
+§ 207b. (1) Wer an einer Person, die das 16. Lebensjahr noch nicht vollendet hat und aus bestimmten Gründen noch nicht reif genug ist, die Bedeutung des Vorgangs einzusehen oder nach dieser Einsicht zu handeln, unter Ausnützung dieser mangelnden Reife sowie seiner altersbedingten Überlegenheit eine geschlechtliche Handlung vornimmt, von einer solchen Person an sich vornehmen lässt oder eine solche Person dazu verleitet, eine geschlechtliche Handlung an einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer an einer Person, die das 16. Lebensjahr noch nicht vollendet hat, unter Ausnützung einer Zwangslage dieser Person eine geschlechtliche Handlung vornimmt, von einer solchen Person an sich vornehmen lässt oder eine solche Person dazu verleitet, eine geschlechtliche Handlung an einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Wer eine Person, die das 18. Lebensjahr noch nicht vollendet hat, unmittelbar durch ein Entgelt dazu verleitet, eine geschlechtliche Handlung an ihm oder einem Dritten vorzunehmen oder von ihm oder einem Dritten an sich vornehmen zu lassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12029757","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Sittliche Gefährdung von Personen unter sechzehn Jahren
 § 208. Wer eine Handlung, die geeignet ist, die sittliche, seelische oder gesundheitliche Entwicklung von Personen unter sechzehn Jahren zu gefährden, vor einer unmündigen Person oder einer seiner Erziehung, Ausbildung oder Aufsicht unterstehenden Person unter sechzehn Jahren vornimmt, um dadurch sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, es sei denn, daß nach den Umständen des Falles eine Gefährdung der unmündigen oder Person unter sechzehn Jahren ausgeschlossen ist.
-
-## § 209
-<!-- {"label":"§ 209","id":"NOR12029758","since":"1989-01-01"} -->
-
-Gleichgeschlechtliche Unzucht mit Personen unter achtzehn Jahren
-§ 209. Eine Person männlichen Geschlechtes, die nach Vollendung des neunzehnten Lebensjahres mit einer Person, die das vierzehnte, aber noch nicht das achtzehnte Lebensjahr vollendet hat, gleichgeschlechtliche Unzucht treibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12029760","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
@@ -2932,6 +2934,14 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
 (8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40033833","since":"2002-08-14"} -->
+
+**Artikel X**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 134/2002, zu den §§ 20, 20b, 41a, 64, 74, 118a, 119, 119a, 120, 126a 126c, 130, 143, 147, 148a, 165, 166, 167, 207a 207b 209, 216, 222, 225a, 226, 278, 278a 278d, 301 und 320, BGBl. Nr. 60/1974)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40023269","since":"2002-01-01"} -->
