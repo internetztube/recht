@@ -50,14 +50,22 @@ language_status: "official"
 (3) Bei Lebensmitteln aus inländischer Produktion ist § 12 Abs. 10 des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 110/2002, zu beachten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40037166","since":"2002-12-07"} -->
+<!-- {"label":"§ 7","id":"NOR40058712","since":"2004-11-19"} -->
 
-§ 7. In Säuglingsanfangsnahrung und Folgenahrung gemäß § 1 der Verordnung über Säuglingsanfangsnahrung und Folgenahrung, BGBl. Nr. 531/1995, in der jeweils geltenden Fassung, dürfen Rückstände einzelner Schädlingsbekämpfungsmittel im verbrauchsfertig angebotenen oder nach den Anweisungen des Herstellers zubereiteten Erzeugnis nicht die Menge von 0,01 mg/kg überschreiten.
+§ 7. (1) Bei landwirtschaftlichen Erzeugnissen, die für die Herstellung von Säuglingsanfangs- und Folgenahrung gemäß § 1 der Verordnung über Säuglingsanfangsnahrung und Folgenahrung, BGBl. Nr. 531/1995, in der jeweils geltenden Fassung, bestimmt sind, dürfen die in Anhang I der Richtlinie 2003/14/EG zur Änderung der Richtlinie 91/321/EG über Säuglingsanfangsnahrung und Folgenahrung angeführten Schädlingsbekämpfungsmittel nicht verwendet werden. Zu Kontrollzwecken gelten jedoch für verbrauchsfertig angebotene oder nach den Anweisungen des Herstellers zubereitete Erzeugnisse
+- a) die in Tabelle 1 des genannten Anhanges aufgeführten Schädlingsbekämpfungsmittel als nicht verwendet, wenn ihre Rückstände nicht mehr als 0,003 mg/kg betragen. Dieser Wert ist als Bestimmungsgrenze des Analyseverfahrens anzusehen;
+- b) die in Tabelle 2 des genannten Anhanges aufgeführten Schädlingsbekämpfungsmittel als nicht verwendet, wenn ihre Rückstände nicht mehr als 0,003 mg/kg betragen.
+(2) Rückstände anderer Schädlingsbekämpfungsmittel dürfen in Säuglingsanfangs- und Folgenahrung im verbrauchsfertig angebotenen oder nach den Anweisungen des Herstellers zubereiteten Erzeugnis nicht die Menge von 0,01 mg/kg überschreiten.
+(3) Abweichend von Abs. 2 gelten für die in Anhang II der Richtlinie 2003/14/EG aufgeführten Schädlingsbekämpfungsmittel die dort genannten Rückstandshöchstgehalte.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40037167","since":"2002-12-07"} -->
+<!-- {"label":"§ 8","id":"NOR40058713","since":"2004-11-19"} -->
 
-§ 8. In Getreidebeikost und anderer Beikost gemäß § 1 der Beikostverordnung, BGBl. II Nr. 133/1998, in der jeweils geltenden Fassung, dürfen Rückstände einzelner Schädlingsbekämpfungsmittel im verbrauchsfertig angebotenen oder nach den Anweisungen des Herstellers zubereiteten Erzeugnis nicht die Menge von 0,01 mg/kg überschreiten.
+§ 8. (1) Bei landwirtschaftlichen Erzeugnissen, die für die Herstellung von Getreidebeikost und anderer Beikost gemäß § 1 der Beikostverordnung, BGBl. Nr. 133/1998, in der jeweils geltenden Fassung, bestimmt sind, dürfen die in Anhang II der Richtlinie 2003/13/EG zur Änderung der Richtlinie 96/5/EG über Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder angeführten Schädlingsbekämpfungsmittel nicht verwendet werden. Zu Kontrollzwecken gelten jedoch für verbrauchsfertig angebotene oder nach den Anweisungen des Herstellers rekonstituierte Erzeugnisse
+- a) die in Tabelle 1 des genannten Anhanges aufgeführten Schädlingsbekämpfungsmittel als nicht verwendet, wenn ihre Rückstände nicht mehr als 0,003 mg/kg betragen. Dieser Wert ist als Bestimmungsgrenze des Analyseverfahrens anzusehen;
+- b) die in Tabelle 2 des genannten Anhanges aufgeführten Schädlingsbekämpfungsmittel als nicht verwendet, wenn ihre Rückstände nicht mehr als 0,003 mg/kg betragen.
+(2) Rückstände anderer Schädlingsbekämpfungsmittel dürfen in Getreidebeikost und anderer Beikost im verbrauchsfertig angebotenen oder nach den Anweisungen des Herstellers zubereiteten Erzeugnis nicht die Menge von 0,01 mg/kg überschreiten.
+(3) Abweichend von Abs. 2 gelten für die in Anhang I der Richtlinie 2003/13/EG aufgeführten Schädlingsbekämpfungsmittel die dort genannten Rückstandshöchstgehalte.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40037168","since":"2002-12-07"} -->
@@ -70,7 +78,7 @@ language_status: "official"
 (4) Der Bundesminister für soziale Sicherheit und Generationen hat im Sinne der Richtlinie 97/41/EG zur Änderung der Richtlinien 76/895/EWG, 86/362/EWG, 86/363/EWG und 90/642/EWG über die Festsetzung von Höchstgehalten an Rückständen von Schädlingsbekämpfungsmitteln auf und in Obst und Gemüse, Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse der Kommission der Europäischen Gemeinschaft und den übrigen Mitgliedstaaten unverzüglich die gemäß Abs. 3 getroffene Maßnahme zu melden. Weiters ist nach dem dort angeführten Schlichtungsverfahren vorzugehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40047883","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40058714","since":"2004-11-19","amended_by":"BGBl. II Nr. 434/2004"} -->
 
 § 10. Folgende Richtlinien der Europäischen Gemeinschaft sind als innerstaatliches Recht anzuwenden:
 - - 2002/42/EG der Kommission vom 17. Mai 2002 zur Änderung der Anhänge der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Festsetzung von Höchstgehalten an Rückständen von Schädlingsbekämpfungsmitteln (Bentazon und Pyridat) auf und in Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse;
@@ -82,21 +90,27 @@ language_status: "official"
 - - 2002/100/EG der Kommission vom 20. Dezember 2002 zur Änderung der Richtlinie 90/642/EWG des Rates hinsichtlich der Höchstgehalte an Rückständen von Azoxystrobin (auf und in Obst und Gemüse);
 - - 2003/60/EG der Kommission vom 18. Juni 2003 zur Änderung der Anhänge der Richtlinien 76/895/EWG, 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Festsetzung von Höchstgehalten an Rückständen von bestimmten Schädlingsbekämpfungsmitteln in und auf Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse (Cinidon-ethyl, Cyhalofop-butyl, Famoxadon, Florasulam, Flumioxazin, Metalaxyl-M, Picolinafen, Iprovalicarb, Prosulfuron, Sulfosulfuron, Fenhexamid, Acibenzolar-S-methyl, Cyclanilid, Pyraflufen-ethyl, Amitrol, Diquat, Isoproturon, Ethofumesat, Chlorfenapyr, Fentin-acetat und Fentin-hydroxid);
 - - 2003/62/EG der Kommission vom 20. Juni 2003 zur Änderung der Anhänge der Richtlinien 86/362/EWG und 90/642/EWG des Rates hinsichtlich der Rückstandshöchstgehalte für Hexaconazol, Clofentezin, Myclobutanyl und Prochloraz (auf und in Getreide, Obst und Gemüse);
-- - 2003/69/EG der Kommission vom 11. Juli 2003 zur Änderung des Anhangs der Richtlinie 90/642/EG hinsichtlich der Höchstgehalte an Rückständen für Chlormequat, lambda-Cyhalothrin, Kresoxim-methyl, Azoxystrobin und bestimmte Dithiocarbamate (auf und in Obst und Gemüse).
+- - 2003/69/EG der Kommission vom 11. Juli 2003 zur Änderung des Anhangs der Richtlinie 90/642/EG hinsichtlich der Höchstgehalte an Rückständen für Chlormequat, lambda-Cyhalothrin, Kresoxim-methyl, Azoxystrobin und bestimmte Dithiocarbamate (auf und in Obst und Gemüse),
+- - berichtigte Richtlinie 2003/113/EG der Kommisson vom 3. Dezember 2003 zur Änderung der Anhänge der Richtlinien 86/362/EWG und 90/642/EWG des Rates hinsichtlich der Festsetzung von Höchstgehalten an Rückständen von Schädlingsbekämpfungsmitteln (2,4-DB, Linuron, Imazamox, Pendimethalin, Oxasulfuron, Ethoxysulfuron, Foramsulfuron, Oxadiargyl, Cyazofamid) auf und in Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse;
+- - Richtlinie 2003/118/EG der Kommission vom 5. Dezember 2003 zur Änderung der Anhänge der Richtlinien 76/895/EWG, 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Höchstgehalte an Rückständen von Acephat, 2,4-D und Parathion-Methyl (auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse, Getreide und Lebensmitteln tierischen Ursprungs);
+- - Richtlinie 2004/2/EG der Kommission vom 9. Januar 2004 zur Änderung der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Höchstgehalte an Rückständen von Fenamiphos (auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse, Getreide und Lebensmitteln tierischen Ursprungs);
+- - Richtlinie 2004/59/EG der Kommission vom 23. April 2004 zur Änderung der Anhänge der Richtlinie 90/642/EWG des Rates bezüglich der darin festgesetzten Rückstandshöchstgehalte von Bromopropylat (auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse);
+- - Richtlinie 2004/61/EG der Kommission vom 26. April 2004 zur Änderung der Anhänge der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich von Rückstandshöchstgehalten für bestimmte in der Gemeinschaft verbotene Schädlingsbekämpfungsmittel (Quecksilberverbindungen, Camphechlor, 1,2-Dibromethan, 1,2-Dichlorethan, Dinoseb, Binapacryl, Nitrofen und Ethylenoxid auf und in Getreide, Nitrofen, Quecksilberverbindungen, Camphechlor, 1,2-Dichlorethan, Binapacryl, Ethylenoxid, Captafol und Dinoseb auf und in Lebensmitteln tierischen Ursprungs und Quecksilberverbindungen, Aldrin und Dieldrin, Chlordan, HCH, Hexachlorbenzol, Ethylenoxid, Nitrofen, und 1,2-Dichlorethan auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse);
+- - Richtlinie 2004/95/EG der Kommission vom 24. September 2004 zur Änderung der Richtlinie 90/642/EWG des Rates bezüglich der darin festgesetzten Rückstandshöchstgehalte von Bifenthrin und Famoxadon (auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse).
+Für die in der Verordnung genannten Stoffe gelten die Rückstandsdefinitionen der aufgeführten Richtlinien.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40047886","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40058715","since":"2004-11-19","amended_by":"BGBl. II Nr. 434/2004"} -->
 
 § 11. (1) Mit In-Kraft-Treten dieser Verordnung tritt die Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. Nr. 747/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 127/2001, außer Kraft.
-(2) Tiefgekühlte und eingedoste Lebensmittel pflanzlicher und tierischer Herkunft, die nicht der Verordnung BGBl. II Nr. 441/2002, jedoch der Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. Nr. 747/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 127/2001, entsprechen, dürfen bis 31. Dezember 2003 in Verkehr gebracht werden.
-(3) Folgende Lebensmittel, die nicht der Verordnung BGBl. II Nr. 552/2003, jedoch der Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. II Nr. 441/2002, entsprechen, dürfen bis zum nachstehend angeführten Zeitpunkt in Verkehr gebracht werden:
-- - Lebensmittel pflanzlicher und tierischer Herkunft bis 31. Dezember 2003,
-- - Lebensmittel pflanzlicher Herkunft mit den Rückständen Chlorfenapyr, Fentin-acetat und Fentin-hydroxid, die nicht der Richtlinie 2003/69/EG entsprechen, bis 30. Juni 2004,
-- - tiefgekühlte und eingedoste Lebensmittel pflanzlicher und tierischer Herkunft bis 31. Dezember 2004,
-- - tiefgekühlte und eingedoste frische Bohnen mit dem Rückstand Indoxacarb bis 31. Dezember 2005.
+(2) Folgende Lebensmittel, die nicht der Verordnung BGBl. II Nr. 434/2004, jedoch der Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. II Nr. 552/2003, entsprechen, dürfen bis zum nachstehend angeführten Zeitpunkt in Verkehr gebracht werden:
+- - Lebensmittel pflanzlicher und tierischer Herkunft bis 1. September 2005;
+- - tiefgekühlte und eingedoste frische Bohnen mit dem Rückstand Indoxacarb bis 31. Dezember 2005;
+- - tiefgekühlte und eingedoste Lebensmittel pflanzlicher und tierischer Herkunft ausgenommen Säuglingsanfangs- und Folgenahrung sowie Getreidebeikost und andere Beikost bis 31. Dezember 2006.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 434/2004).
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40047887","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40058716","since":"2004-11-19","amended_by":"BGBl. II Nr. 434/2004"} -->
 
 § 12. (1) Durch diese Verordnung werden nachstehende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - - 76/895/EWG ABl. L 340/26 vom 9. Dezember 1976,
@@ -144,11 +158,19 @@ language_status: "official"
 - - 2002/100/EG ABl. L 2/33 vom 7. Jänner 2003,
 - - 2003/60/EG ABl. L 155/15 vom 24. Juni 2003,
 - - 2003/62/EG ABl. L 154/70 vom 21. Juni 2003,
-- - 2003/69/EG ABl. L 175/37 vom 15. Juli 2003.
+- - 2003/69/EG ABl. L 175/37 vom 15. Juli 2003,
+- - 2003/13/EG ABl. L 41/33 vom 14.2.2003,
+- - 2003/14/EG ABl. L 41/37 vom 14.2.2003,
+- - 2003/113/EG ABl. L 324/24 vom 11.12.2003, berichtigt durch ABl. L 98/61 vom 2.4.2004,
+- - 2003/118/EG ABl. L 327/25 vom 16.12.2003,
+- - 2004/2/EG ABl. L 14/10 vom 21.1.2004,
+- - 2004/59/EG ABl. L 120/30 vom 24.4.2004,
+- - 2004/61/EG ABl. L 127/81 vom 29.4.2004,
+- - 2004/95/EG ABl. L 301/42 vom 28.9.2004.
 (2) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften notifiziert.
 
 ## Anl. 1A
-<!-- {"label":"Anl. 1A","id":"NOR40047888","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
+<!-- {"label":"Anl. 1A","id":"NOR40058717","since":"2004-11-19","amended_by":"BGBl. II Nr. 434/2004"} -->
 
 Anlage 1A
 Lebensmittel pflanzlicher Herkunft
