@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010390","since":"1969-03-20","amended_by":"LGBl. Nr. 7/1969"} -->
+<!-- {"label":"§ 1","id":"LBG40010391","since":"1979-09-01","amended_by":"LGBl. Nr. 50/1979"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -71,9 +71,7 @@ Von der Neufelder Landesstraße bis zum Bahnhof Neufeld, 300 Meter.
 Von der Zillingtaler Bezirksstraße km. 0,409 bis zum Bahnhofvorplatz, 6. Meter.
 - 11. Wulkaprodersdorf: Von der Mattersburger Bundesstraße bis zum Bahnhof Wulkaprodersdorf, 430 Meter.)
 C. Im Bezirk Mattersburg
-Bahnhöfe
-- 1. Neudörfl: Von der Gemeindestraße bis zum Magazinplatz des Bahnhofes Neudörfl, 35 Meter.
-- 2. Mattersburg: Von den Grenzsteinen 104 - 105 bis zum Aufnahmsgebäude des Bahnhofes Mattersburg, 234 Meter.
+(Tritt lt. LGBl. Nr. 50/1979 außer Kraft)
 D. Im Bezirk Oberullendorf
 Bahnhöfe
 - 1. Deutschkreutz:
@@ -126,4 +124,4 @@ Von der Gemeinde Urbersdorf bis zum Bahnhofvorplatz, 76 Meter.
 - 3. (aufgehoben gem. der Verordnung LGBl. Nr. 7/1969)
 G. Im Bezirk Jennersdorf
 Bahnhof
-Jennerdorf: Von der Liebauer Bundesstraße bis zum Vorplatz des Bahnhofes, 412 Meter.
+(aufgelassen gem. der Verordnung LGBl. Nr. 50/1979)
