@@ -221,7 +221,7 @@ Mitglieder des Menschenrechtsbeirates
 (6) Der Bundesminister für Inneres hat nach Anhörung des Beirates mit Verordnung eine Geschäftsordnung des Menschenrechtsbeirates zu erlassen und hiebei vorzusehen, daß bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im übrigen regelt die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen, die Kriterien für das Vorliegen einer qualifizierten Mindermeinung und die Durchführung von Besuchen bei Dienststellen durch Delegationen und Kommissionen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40010881","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40060689","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **3. Hauptstück**
 **Begriffsbestimmungen**
@@ -230,7 +230,7 @@ Mitglieder des Menschenrechtsbeirates
 - 1. bei einem gefährlichen Angriff (Abs. 2 und 3) oder
 - 2. sobald sich drei oder mehr Menschen mit dem Vorsatz verbinden, fortgesetzt gerichtlich strafbare Handlungen zu begehen (kriminelle Verbindung).
 (2) Ein gefährlicher Angriff ist die Bedrohung eines Rechtsgutes durch die rechtswidrige Verwirklichung des Tatbestandes einer gerichtlich strafbaren Handlung, die vorsätzlich begangen und nicht bloß auf Begehren eines Beteiligten verfolgt wird, sofern es sich um einen Straftatbestand
-- 1. nach dem Strafgesetzbuch (StGB), BGBl. Nr. 60/1974, ausgenommen die Tatbestände nach den §§ 278 und 278a Abs. 1 StGB, oder
+- 1. nach dem Strafgesetzbuch (StGB), BGBl. Nr. 60/1974, ausgenommen die Tatbestände nach den §§ 278, 278a und 278b StGB, oder
 - 2. nach dem Verbotsgesetz, StGBl. Nr. 13/1945, oder
 - 3. nach dem Suchtmittelgesetz (SMG), BGBl. I Nr. 112/1997,
 handelt, es sei denn um den Erwerb oder Besitz eines Suchtmittels zum eigenen Gebrauch.
@@ -434,7 +434,7 @@ Kriminalpolizeiliche Beratung
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12067199","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40060690","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Identitätsfeststellung
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -449,7 +449,8 @@ Identitätsfeststellung
   - b) um einen Menschen, der auf Grund einer psychischen Krankheit das Leben oder die Gesundheit anderer ernstlich und erheblich gefährdet oder
   - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat.
 - 6. wenn nach den Umständen anzunehmen ist, der Betroffene habe im Zuge einer noch andauernden Reisebewegung die Binnengrenze überschritten oder werde sie überschreiten;
-- 7. wenn der Betroffene entlang eines vom internationalen Durchzugsverkehr benützten Verkehrsweges unter Umständen angetroffen wird, die für grenzüberschreitend begangene gerichtlich strafbare Handlungen typisch sind.
+- 7. wenn der Betroffene entlang eines vom internationalen Durchzugsverkehr benützten Verkehrsweges unter Umständen angetroffen wird, die für grenzüberschreitend begangene gerichtlich strafbare Handlungen typisch sind;
+- 8. wenn dies für die Verhängung eines Betretungsverbotes in einer Schutzzone und die Durchsetzung desselben (§ 36a Abs. 3 und 4) notwendig ist.
 (2) Die Feststellung der Identität ist das Erfassen der Namen, des Geburtsdatums und der Wohnanschrift eines Menschen in dessen Anwesenheit. Sie hat mit der vom Anlaß gebotenen Verläßlichkeit zu erfolgen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben Menschen, deren Identität festgestellt werden soll, hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
 
@@ -475,6 +476,15 @@ Identitätsfeststellung
 (3) Verordnungen gemäß Abs. 1 haben Tag und Uhrzeit ihres Inkrafttretens zu bestimmen. Sie sind auf eine Weise kundzumachen, die geeignet erscheint, einen möglichst weiten Kreis potentiell Betroffener zu erreichen, wie etwa durch Anschlag oder Verlautbarung in Medien. Sie sind aufzuheben, sobald eine Gefährdung nicht mehr zu befürchten ist, und treten jedenfalls drei Monate nach ihrem Wirksamwerden außer Kraft.
 (4) Verordnungen gemäß Abs. 2 sind in geeigneter Weise, wie etwa mittels Megaphon kundzumachen und treten unmittelbar nach ihrer Verlautbarung in Kraft. Die Sicherheitsbehörde hat dafür zu sorgen, daß die Untersagung des Betretens möglichen Betroffenen zur Kenntnis gelangt. Die Verordnung ist aufzuheben, sobald keine Gefahr mehr besteht, und tritt jedenfalls sechs Stunden nach ihrer Erlassung außer Kraft.
 
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40060691","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+
+**Schutzzone**
+§ 36a. (1) Die Sicherheitsbehörde kann einen bestimmten Ort, an dem überwiegend minderjährige Menschen in besonderem Ausmaß von auch nicht unmittelbar gegen sie gerichteten strafbaren Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbaren Handlungen nach dem Suchtmittelgesetz bedroht sind mit Verordnung zur Schutzzone erklären. Die Schutzzone umfasst ein Schutzobjekt, insbesondere Schulen, Kindergärten und Kindertagesheime sowie einen genau zu bezeichnenden Bereich im Umkreis von höchstens 150m um dieses Schutzobjekt und ist nach Maßgabe der Erfordernisse eines wirkungsvollen Schutzes festzulegen.
+(2) Verordnungen nach Abs. 1 haben die genaue Bezeichnung der Schutzzone in ihrem örtlichen und zeitlichen Umfang und den Tag ihres In-Kraft-Tretens zu enthalten. Ihre Wirksamkeit ist auf bestimmte Zeiträume einzuschränken, wenn dies die Gewährleistung eines wirksamen Schutzes nicht beeinträchtigt. Sie sind auf eine Weise kundzumachen, die geeignet erscheint, einen möglichst weiten Kreis potentiell Betroffener zu erreichen. Sie sind aufzuheben, sobald eine Gefährdung nicht mehr zu befürchten ist, und treten jedenfalls sechs Monate nach ihrem Wirksamwerden außer Kraft.
+(3) Im Bereich einer Schutzzone nach Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, anzunehmen ist, dass er strafbare Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbare Handlungen nach dem Suchtmittelgesetz begehen werde, aus der Schutzzone wegzuweisen und ihm das Betreten der Schutzzone zu verbieten. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieses Betretungsverbotes ist unzulässig. Kann er berechtigte Interessen für die Notwendigkeit des Betretens der Schutzzone glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen.
+(4) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich zur Kenntnis zu bringen und von dieser binnen 48 Stunden zu überprüfen. Liegen die Voraussetzungen für die Anordnung des Betretungsverbotes nicht mehr vor, so hat die Sicherheitsbehörde dieses dem Betroffenen gegenüber unverzüglich aufzuheben und ihm die Aufhebung mitzuteilen. Das Betretungsverbot endet jedenfalls mit Ablauf des 30. Tages nach seiner Anordnung.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12063339","since":"1993-05-01"} -->
 
@@ -495,13 +505,13 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (4) Schließlich sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, Menschen von Stellen einer Einrichtung oder Anlage wegzuweisen, die für gefährliche Angriffe gegen Leben oder Gesundheit einer größeren Zahl von Menschen besonders anfällig ist, wenn diese Stelle nicht allgemein zugänglich und für einen solchen gefährlichen Angriff auch tatsächlich geeignet ist.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12067202","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 38a","id":"NOR40060692","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Wegweisung und Betretungsverbot bei Gewalt in Wohnungen
 § 38a. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen, es stehe ein gefährlicher Angriff auf Leben, Gesundheit oder Freiheit bevor, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem die Gefahr ausgeht, aus einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung wegzuweisen. Sie haben ihm zur Kenntnis zu bringen, auf welchen räumlichen Bereich sich die Wegweisung bezieht; dieser Bereich ist nach Maßgabe der Erfordernisse eines wirkungsvollen vorbeugenden Schutzes zu bestimmen.
 (2) Unter den Voraussetzungen des Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einem Menschen das Betreten eines nach Abs. 1 festzulegenden Bereiches zu untersagen; die Ausübung von Zwangsgewalt zur Durchsetzung dieses Betretungsverbotes ist jedoch unzulässig. Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, daß dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, dem Betroffenen alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung abzunehmen; sie sind verpflichtet, ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen. Sofern sich die Notwendigkeit ergibt, daß der Betroffene die Wohnung, deren Betreten ihm untersagt ist, aufsucht, darf er dies nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes tun.
 (3) Im Falle eines Betretungsverbotes sind die Organe des öffentlichen Sicherheitsdienstes verpflichtet, vom Betroffenen die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes oder einer einstweiligen Verfügung nach § 382b EO zu verlangen. Unterläßt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Betroffene hinzuweisen.
-(4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet, den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach § 382b EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 2) zu informieren.
+(4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet, den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach § 382b EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 3) zu informieren.
 (5) Bei der Dokumentation der Anordnung eines Betretungsverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach § 382b EO von Bedeutung sein können.
 (6) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Hiezu kann die Sicherheitsbehörde alle Einrichtungen und Stellen beiziehen, die zur Feststellung des maßgeblichen Sachverhaltes beitragen können. Die Bezirksverwaltungsbehörde als Sicherheitsbehörde kann überdies die im öffentlichen Sanitätsdienst stehenden Ärzte heranziehen. Stellt die Sicherheitsbehörde fest, daß die Voraussetzungen für die Anordnung des Betretungsverbotes nicht bestehen, so hat sie dieses dem Betroffenen gegenüber unverzüglich aufzuheben; der Gefährdete ist unverzüglich darüber zu informieren, daß das Betretungsverbot aufgehoben werde; die Aufhebung des Betretungsverbotes sowie die Information des Gefährdeten haben nach Möglichkeit mündlich oder telefonisch durch ein Organ des öffentlichen Sicherheitsdienstes oder schriftlich durch persönliche Übergabe zu erfolgen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Betretungsverbotes dem Betroffenen auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO bei Gericht zu erlegen.
 (7) Die Einhaltung eines Betretungsverbotes ist zumindest einmal während der ersten drei Tage seiner Geltung durch Organe des öffentlichen Sicherheitsdienstes zu überprüfen. Das Betretungsverbot endet mit Ablauf des zehnten Tages nach seiner Anordnung; es endet im Falle eines binnen dieser Frist eingebrachten Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO mit der Zustellung der Entscheidung des Gerichts an den Antragsgegner, spätestens jedoch mit Ablauf des zwanzigsten Tages nach Anordnung des Betretungsverbotes. Von der Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO hat das Gericht die Sicherheitsbehörde unverzüglich in Kenntnis zu setzen.
@@ -666,13 +676,13 @@ Unmittelbare Zwangsgewalt
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verwendet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40032751","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 53","id":"NOR40060693","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Zulässigkeit der Verarbeitung
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten ermitteln und weiterverarbeiten
 - 1. für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht (§ 19);
 - 2. für die Abwehr krimineller Verbindungen (§§ 16 Abs. 1 Z 2 und 21);
-- 2a. für die erweiterte Gefahrenerforschung (§ 21 Abs. 3), sofern vor Beginn der Ermittlungen ein Verlangen des Rechtsschutzbeauftragten gemäß § 62a Abs. 7 gestellt wurde, erst nach drei Tagen oder nach Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten, es sei denn, es wären zur Abwehr schwerer Gefahr sofortige Ermittlungen erforderlich;
+- 2a. für die erweiterte Gefahrenerforschung (§ 21 Abs. 3) unter den Voraussetzungen des § 62a Abs. 7;
 - 3. für die Abwehr gefährlicher Angriffe (§§ 16 Abs. 2 und 3 sowie 21 Abs. 2);
 - 4. für die Vorbeugung wahrscheinlicher gefährlicher Angriffe gegen Leben, Gesundheit, Sittlichkeit, Freiheit, Vermögen oder Umwelt (§ 22 Abs. 2 und 3) oder für die Vorbeugung gefährlicher Angriffe mittels Kriminalitätsanalyse, wenn nach der Art des Angriffes eine wiederholte Begehung wahrscheinlich ist;
 - 5. für Zwecke der Fahndung (§ 24);
@@ -685,7 +695,7 @@ Zulässigkeit der Verarbeitung
 (5) Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu ermitteln und weiterzuverarbeiten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40010890","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40060694","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Besondere Bestimmungen für die Ermittlung
 § 54. (1) Sollen personenbezogene Daten durch Einholen von Auskünften ermittelt werden, so haben die Sicherheitsbehörden auf den amtlichen Charakter sowie auf die Freiwilligkeit der Mitwirkung hinzuweisen. Der Hinweis kann unterbleiben, wenn wegen wiederholter Kontakte über diese Umstände kein Zweifel besteht.
@@ -698,7 +708,9 @@ Besondere Bestimmungen für die Ermittlung
 - 1. mit Tonaufzeichnungsgeräten, um nichtöffentliche und nicht in Anwesenheit eines Ermittelnden erfolgende Äußerungen aufzuzeichnen;
 - 2. mit Bildaufzeichnungsgeräten, um nichtöffentliches und nicht im Wahrnehmungsbereich eines Ermittelnden erfolgendes Verhalten aufzuzeichnen.
 (4a) Die verdeckte Ermittlung (Abs. 3) und der Einsatz von Bild- und Tonaufzeichnungsgeräten (Abs. 4) sind zur Abwehr einer kriminellen Verbindung nur zulässig, wenn die Begehung von mit beträchtlicher Strafe bedrohten Handlungen (§ 17) zu erwarten ist. Bei jeglichem Einsatz von Bild- und Tonaufzeichnungsgeräten ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren.
+(4b) Die Sicherheitsbehörden sind ermächtigt, verdeckt mittels Einsatz von Kennzeichenerkennungsgeräten personenbezogene Daten für Zwecke der Fahndung (§ 24 SPG) zu verarbeiten. Der Einsatz ist auf maximal einen Monat zu beschränken. Die Daten sind zu löschen, sobald sie für Zwecke der konkreten Fahndung nicht mehr benötigt werden.
 (5) Ist zu befürchten, daß es bei einer Zusammenkunft zahlreicher Menschen zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen werde, so dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln; sie haben dies jedoch zuvor auf solche Weise anzukündigen, daß es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe, die sich während der Zusammenkunft ereignen, verarbeitet werden.
+(6) Ist auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, zu befürchten, dass es an öffentlichen Orten (§ 27 Abs. 2) zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen wird, dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln. Sie haben dies jedoch zuvor auf solche Weise anzukündigen, dass es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe, die sich an diesen öffentlichen Orten ereignen, sowie für Zwecke der Fahndung (§ 24) verwendet werden. Soweit diese Aufzeichnungen nicht zur weiteren Verfolgung auf Grund eines Verdachts strafbarer Handlungen (§ 22 Abs. 3) erforderlich sind, sind sie nach längstens 48 Stunden zu löschen.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40032752","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
@@ -763,24 +775,24 @@ Geheimschutzordnung
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40032754","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 56","id":"NOR40060696","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten nur übermitteln
 - 1. wenn der Betroffene der Übermittlung – bei sensiblen Daten ausdrücklich – zugestimmt hat, wobei ein Widerruf jederzeit möglich ist und die Unzulässigkeit der weiteren Verwendung der Daten bewirkt;
 - 2. inländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist oder für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung einer ihm gesetzlich übertragenen Aufgabe bildet;
-- 3. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 2), soweit dies zum Schutz gefährdeter Menschen erforderlich ist;
+- 3. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 3), soweit dies zum Schutz gefährdeter Menschen erforderlich ist;
 - 4. an einen Menschen, dessen Rechtsgut durch einen gefährlichen Angriff bedroht ist, soweit dies für seine Kenntnis von Art und Umfang der Bedrohung erforderlich ist (§ 22 Abs. 4);
 - 5. wenn lebenswichtige Interessen eines Menschen die Übermittlung erfordern, sensible Daten nur, soweit die Zustimmung des Betroffenen nicht rechtzeitig eingeholt werden kann;
 - 6. für die Zwecke des § 71 Abs. 3 Z 1 an Medienunternehmen oder durch Veröffentlichung durch die Sicherheitsbehörde selbst;
 - 7. für Zwecke wissenschaftlicher Forschung und Statistik nach Maßgabe des § 46 DSG 2000.
 Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personenbezogener Daten für Zwecke der internationalen polizeilichen Amtshilfe sind die Bestimmungen des Polizeikooperationsgesetzes, BGBl. I Nr. 104/1997, anzuwenden.
-(2) Die Übermittlung personenbezogener Daten ist aktenkundig zu machen. Übermittlungen aus einer automationsunterstützt geführten Evidenz können statt dessen protokolliert werden; die Protokollaufzeichnungen können nach drei Jahren gelöscht werden.
+(2) Die Übermittlung personenbezogener Daten ist aktenkundig zu machen. Übermittlungen aus einer automationsunterstützt geführten Evidenz können statt dessen protokolliert werden; die Protokollaufzeichnungen können nach drei Jahren gelöscht werden. Von der Protokollierung ausgenommen sind automatisierte Abfragen gemäß § 54 Abs. 4b, es sei denn, es handelt sich um einen Trefferfall.
 (3) Erweisen sich übermittelte personenbezogene Daten im nachhinein als unvollständig oder unrichtig, so sind sie gegenüber dem Empfänger zu berichtigen, wenn dies zur Wahrung schutzwürdiger Interessen des Betroffenen erforderlich scheint.
 (4) Die Übermittlung personenbezogener Daten an andere Behörden als Sicherheitsbehörden ist unzulässig, wenn für die übermittelnde Stelle Hinweise bestehen, dass hierdurch der Schutz des Redaktionsgeheimnisses (§ 31 Abs. 1 Mediengesetz) umgangen würde.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40032755","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 57","id":"NOR40060697","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Die Sicherheitsbehörden dürfen Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
@@ -797,7 +809,7 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 - 11. der Betroffene einen gefährlichen Angriff begangen hat und zu befürchten ist, er werde im Falle einer gegen ihn geführten Amtshandlung einen gefährlichen Angriff gegen Leben, Gesundheit oder Freiheit begehen;
 - 12. dem Betroffenen ein ausländischer Reisepaß oder Paßersatz entfremdet worden ist.
 (2) Wenn der Zweck einer Datenverarbeitung nicht in der Speicherung von Personendatensätzen gemäß Abs. 1 besteht, dürfen die Sicherheitsbehörden Namen, Geschlecht, Geburtsdatum sowie Geburtsort und Wohnanschrift von Menschen erfassen und zusammen mit Sachen oder rechtserheblichen Tatsachen im Rahmen der Zentralen Informationssammlung für Auskünfte auch an andere Behörden speichern, sofern dies für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist. Hiebei darf die Auswählbarkeit dieser personenbezogenen Daten aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen sein.
-(3) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitsverwaltung und der Strafrechtspflege zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(3) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitsverwaltung, in Angelegenheiten der Verleihung (Zusicherung) der Staatsbürgerschaft und der Strafrechtspflege zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40032756","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
@@ -817,12 +829,12 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 (2) Die Sicherheitsbehörden sind als Auftraggeber verpflichtet, Personendatensätze gemäß § 57 Abs. 1 Z 10 und 11, die drei Jahre, und Personendatensätze gemäß § 57 Abs. 1 Z 1, 3 bis 5, 7 bis 9 und 12, die sechs Jahre unverändert geblieben sind, und auf die der Zugriff nicht gesperrt ist, in der Zentralen Informationssammlung daraufhin zu überprüfen, ob nicht die in Abs. 1 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Personendatensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 1 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, daß der für die Speicherung maßgebliche Grund weiterhin besteht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40032757","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 59","id":"NOR40060698","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Richtigstellung, Aktualisierung und Protokollierung von Daten der
 Zentralen Informationssammlung
 § 59. (1) Die Sicherheitsbehörden haben die von ihnen in der Zentralen Informationssammlung verarbeiteten Daten unter den Voraussetzungen der §§ 61 und 63 Abs. 1 zu aktualisieren oder richtig zu stellen. Eine Aktualisierung oder Richtigstellung von Namen, Geschlecht, früheren Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten darf auch jede andere Sicherheitsbehörde vornehmen. Hievon ist jene Sicherheitsbehörde, die die Daten verarbeitet hat, zu informieren. Bei Einstellung von Ermittlungen oder Beendigung eines Verfahrens einer Staatsanwaltschaft oder eines Strafgerichtes hat die Sicherheitsbehörde die Daten, die sie verarbeitet hat, durch Anmerkung der Einstellung oder Verfahrensbeendigung und des bekannt gewordenen Grundes zu aktualisieren.
-(2) Jede Abfrage und Übermittlung personenbezogener Daten aus der Zentralen Informationssammlung ist zu protokollieren. Die Protokollaufzeichnungen können nach drei Jahren gelöscht werden.
+(2) Jede Abfrage und Übermittlung personenbezogener Daten aus der Zentralen Informationssammlung ist zu protokollieren. Die Protokollaufzeichnungen können nach drei Jahren gelöscht werden. Von der Protokollierung ausgenommen sind automatisierte Abfragen gemäß § 54 Abs. 4b, es sei denn, es handelt sich um einen Trefferfall.
 (3) Erweisen sich aus der Zentralen Informationssammlung übermittelte personenbezogene Daten im Nachhinein als unvollständig oder unrichtig, so ist die Richtigstellung oder Aktualisierung in allen Auskünften, die nach der Richtigstellung oder Aktualisierung erfolgen, zu kennzeichnen.
 
 ## § 60
@@ -841,13 +853,13 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 § 61. Die Sicherheitsbehörden sind ermächtigt, die von ihnen verwendeten personenbezogenen Daten zu aktualisieren, wenn sie aktuellere Daten rechtmäßig ermittelt haben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40032758","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 62","id":"NOR40060699","since":"2005-01-01"} -->
 
 Unterrichtung von Ermittlungen
 § 62. Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten (§ 62a) von der Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§ 54 Abs. 3) oder durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen, sofern die Identität des Betroffenen bekannt ist. Die Unterrichtung hat ohne unvertretbaren Verwaltungsaufwand zu erfolgen; dem Rechtsschutzbeauftragten sind die erforderlichen Auskünfte zu erteilen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40032759","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 62a","id":"NOR40060700","since":"2005-01-01"} -->
 
 Besonderer Rechtsschutz im Ermittlungsdienst
 § 62a. (1) Der Bundesminister für Inneres bestellt nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes einen Rechtsschutzbeauftragten und zwei Stellvertreter für die Dauer von zwei Jahren; Wiederbestellungen sind zulässig.
@@ -1048,9 +1060,9 @@ Vollzugsverwaltung
 (4) Daten von Häftlingen, die nach dem Verwaltungsstrafgesetz oder wegen eines Finanzvergehens angehalten werden, sind nach Ablauf von zwei Jahren ab Entlassung des Betroffenen zu löschen. Alle anderen Daten sind nach Ablauf von drei Jahren ab Entlassung für Zugriffe der Behörden zu sperren. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40032774","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 81","id":"NOR40060702","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-6. Teil
+7. Teil
 Strafbestimmungen
 Störung der öffentlichen Ordnung
 § 81. (1) Wer durch besonders rücksichtsloses Verhalten die öffentliche Ordnung ungerechtfertigt stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
@@ -1078,14 +1090,22 @@ Störung der öffentlichen Ordnung
 § 83. (1) Wer sich in einen die Zurechnungsfähigkeit ausschließenden Rauschzustand versetzt und in diesem Zustand eine Tat begeht, die ihm außer diesem Zustand als Verwaltungsübertretung zugerechnet würde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro zu bestrafen.
 (2) Bei Vorliegen erschwerender Umstände kann anstelle einer Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die im Rauschzustand begangene Tat (begangenen Taten) androht.
 
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR40060703","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+
+Unbefugtes Tragen von Uniformen
+§ 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 bis 3 und 5) an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(2) Der Bundesminister für Inneres bezeichnet durch Verordnung die Uniformen oder Uniformteile im Sinne des Abs. 1.
+
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40021187","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 84","id":"NOR40060705","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
 - 1. einem mit Verordnung gemäß § 36 Abs. 1 erlassenen Verbot zuwider einen Gefahrenbereich betritt oder sich in ihm aufhält oder
 - 2. ein Betretungsverbot gemäß § 38a Abs. 2 mißachtet oder
-- 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt,
+- 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt oder
+- 4. trotz eines Betretungsverbotes eine Schutzzone nach § 36a betritt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
@@ -1103,9 +1123,9 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im F
 (2) Organe des öffentlichen Sicherheitsdienstes, die für den Bundesminister für Inneres oder die Sicherheitsdirektion Exekutivdienst versehen, sind ermächtigt, Maßnahmen zur Verhinderung von Verwaltungsübertretungen nach diesem Teil oder zur Einleitung von Verwaltungsstrafverfahren zu setzen; sie schreiten hiebei als Organe der zuständigen Bezirksverwaltungsbehörde oder Bundespolizeibehörde ein.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40032775","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 87","id":"NOR40060706","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-**7. Teil**
+**8. Teil**
 **Besonderer Rechtsschutz**
 **Recht auf Gesetzmäßigkeit sicherheitspolizeilicher Maßnahmen**
 § 87. Jedermann hat Anspruch darauf, daß ihm gegenüber sicherheitspolizeiliche Maßnahmen nur in den Fällen und der Art ausgeübt werden, die dieses Bundesgesetz vorsieht.
@@ -1164,9 +1184,9 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (2) Die Gebühren sind, soferne sie nicht ohne weiteres entrichtet werden, von den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion von dieser vorzuschreiben.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40032778","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 93","id":"NOR40060707","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-8. Teil
+9. Teil
 Informationspflichten
 Sicherheitsbericht
 § 93. (1) Die Bundesregierung hat dem National- und dem Bundesrat jährlich den Bericht über die innere Sicherheit zu erstatten.
@@ -1181,7 +1201,7 @@ Sicherheitsbericht
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40061585","since":"2004-12-31","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 94","id":"NOR40060708","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1203,6 +1223,12 @@ Sicherheitsbericht
 (15) Die §§ 5 Abs. 5, 10a und 10b, 22 Abs. 1 Z 5, 39 Abs. 4, 51, 53 Abs. 1 bis 3 sowie Abs. 3b und 4, 54a, 54b, 56 Abs. 1, 3 und 4, 57 Abs. 1 und Abs. 3, 58 Abs. 1 Z 6, 59, 62, 62a, 63 Abs. 2, 64 Abs. 1, 65 Abs. 1 und 6, 65a, 67 Abs. 1 und 1a, 70 Abs. 4, 71 Abs. 1, 3 bis 5, 73 Abs. 1 Z 5 und 6, 73 Abs. 4, 75, 79 Abs. 1, 80, 80a, 90 und 96 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Oktober 2002 in Kraft. Die §§ 4 Abs. 3, 14 Abs. 5, 14a, 22 Abs. 1a, 42 Abs. 2 und 3, 42a, 53 Abs. 5 und 96 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Februar 2003 in Kraft. § 62 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2000 sowie die §§ 63 Abs. 3, 71 Abs. 2, 76 Abs. 5 und 88 Abs. 5 treten mit 1. Oktober 2002 außer Kraft.
 (16) Die §§ 16 Abs. 2 Z 1, 35 Abs. 1 Z 7 und 8, 36a, 38a Abs. 4, 53 Abs. 1 Z 2a, 54 Abs. 4b und 6, 56 Abs. 1 Z 3 und Abs. 2, 57 Abs. 3, 59 Abs. 2, 62, 62a Abs. 1, 3 und 7, 80b, 83a, 84 Abs. 1 Z 3 und 4 und 94a in der Fassung BGBl. I Nr. 151/2004 treten mit 1. Jänner 2005 in Kraft. Die §§ 5 Abs. 2, 5a Abs. 3, 7 Abs. 2 und 4a, 8 Abs. 1 und 2, 9 Abs. 1 und 4, 10, 11, 13, 14 Abs. 4, 96 Abs. 6 sowie 97 Abs. 3 in der Fassung des BGBl. I Nr. 151/2004 sowie das Inhaltsverzeichnis treten mit 1. Juli 2005 in Kraft. Die §§ 10a und 10b treten mit Ablauf des 30. Juni 2005 außer Kraft.
 (17) § 83a in der Fassung des Artikels 2 des Bundesgesetzes BGBl. I Nr. 151/2004 tritt mit 1. Juli 2005 in Kraft.
+
+## § 94a
+<!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 94a. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
