@@ -12,16 +12,6 @@ language_status: "official"
 
 # Rechtsanwaltsordnung
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40012431","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
-
-§ 3. (Anm.: aufgehoben durch BGBl. Nr. 556/1985)
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40012435","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
-
-§. 6. (Anm.: aufgehoben durch BGBl. Nr. 556/1985)
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40012443","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
