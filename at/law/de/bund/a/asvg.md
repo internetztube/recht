@@ -252,6 +252,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Meldungen zur Durchführung eines Jahresausgleiches**
 § 34a. Zur Durchführung des im § 58a geregelten Jahresausgleiches haben die Dienstgeber (§ 35) der dort bezeichneten Gruppen von Versicherten dem zuständigen Versicherungsträger Meldungen über die Höhe des in den Beitragszeiträumen des abgelaufenen Kalenderjahres von diesen Personen tatsächlich erzielten Arbeitsverdienstes einschließlich der fällig gewordenen Sonderzahlungen bis längstens 31. Jänner des folgenden Kalenderjahres zu erstatten. In den nach § 41 Abs. 3 vom Hauptverband zu erlassenden verbindlichen Richtlinien über Form und Inhalt der Meldungen (Anzeigen, Listen) sind auch Bestimmungen über die vorstehenden Meldungen aufzunehmen.
 
+## § 34b
+<!-- {"label":"§ 34b","id":"NOR12093476","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Meldungen zum Aufbau einer Evidenz der Arbeiterkammerzugehörigen**
+§ 34b. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern dem zuständigen Träger der Krankenversicherung innerhalb der im § 33 Abs. 1 genannten Fristen zu melden.
+
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR12093480","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
@@ -3653,6 +3659,12 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Elektronische Datenverarbeitung**
 § 460b. Die Versicherungsnummer nach § 31 Abs. 3 Z. 14 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
 
+## § 460c
+<!-- {"label":"§ 460c","id":"NOR12094038","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Berechtigung zur Datenverarbeitung**
+§ 460c. Die Versicherungsträger sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
+
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
 
@@ -4582,6 +4594,16 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 (2) § 264 in der Fassung des Bundesgesetzes BGBl. Nr. 132/1995 ist anzuwenden:
 - 1. auf alle Versicherungsfälle des Todes, in denen der Stichtag nach dem 31. Dezember 1994 liegt. In den Fällen des § 264 Abs. 1 Z 4 und 5 ist, sofern der Stichtag der Pension des (der) Verstorbenen vor dem 1. Juli 1993 liegt, § 264 Abs. 1 in der am 30. Juni 1993 geltenden Fassung mit der Maßgabe anzuwenden, daß der Hundertsatz von 60 durch den im § 264 Abs. 1 erster Satz in der ab 1. Jänner 1995 geltenden Fassung genannten Hundertsatz ersetzt wird;
 - 2. auf die gemäß § 258 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 14 der 36. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 282/1981, gebührenden Witwerpensionen, in denen der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist, mit Ausnahme der im Art. II Abs. 9 der 36. Novelle zum Allgemeinen Sozialversicherungsgesetz bezeichneten Pensionen.
+
+## § 559
+<!-- {"label":"§ 559","id":"NOR12094177","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+§ 559. (1) Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 1995 § 80a Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995;
+- 2. mit 1. Juli 1995 § 351b in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995;
+- 3. mit 1. Jänner 1996 die §§ 253 Abs. 2, 253a Abs. 1 bis 3, 253b Abs. 1 Z 4 und Abs. 2 bis 4, 253c Abs. 7 und 8, 253d Abs. 2 und 3, 276 Abs. 2, 276a Abs. 1 bis 3, 276b Abs. 1 Z 4 und Abs. 2 bis 4, 276c Abs. 7 und 8, 276d Abs. 2 und 3 und 559 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995.
+(2) Die in Abs. 1 Z 3 genannten Bestimmungen sind ab dem Inkrafttreten nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. Juni 1995 liegt.
+(3) Die §§ 253b Abs. 3 und 276b Abs. 3 in der am 31. Dezember 1995 geltenden Fassung sind für das Kalenderjahr 1995 anzuwenden.
 
 ## § 560
 <!-- {"label":"§ 560","id":"NOR12094178","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
