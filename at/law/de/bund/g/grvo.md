@@ -19,10 +19,10 @@ language_status: "official"
 (2) Bei der Gestaltung oder bei der Abänderung der Genossenschaftsverträge (Gesellschaftsverträge, Satzungen) gemeinnütziger Bauvereinigungen ist darauf Bedacht zu nehmen, daß die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Geschäftsgebarung und Verwaltung gewährleistet erscheinen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12148744","since":"1995-01-01","amended_by":"BGBl. Nr. 925/1994"} -->
+<!-- {"label":"§ 2","id":"NOR40015367","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
 
 § 2. (1) Die Geschäftsführung ist insbesondere als ordnungsmäßig anzusehen, wenn die Anzahl der Mitglieder des Vorstandes, der Mitglieder des Aufsichtsrates und der Angestellten von Bauvereinigungen und die für Dienstbezüge, Reisegebühren und Ruhegenüsse oder Entschädigungen aufzuwendenden Beträge angemessen sind. Für die Beurteilung der Angemessenheit sind die finanzielle Leistungskraft der Bauvereinigung, die Summe ihrer Verwaltungseinheiten, der Umfang ihrer Bautätigkeit und die sonstige Struktur des Unternehmens maßgebend.
-(2) Die Kosten für die Tätigkeit des Aufsichtsrates dürfen jährlich 2 v. H. der in der Gewinn- und Verlustrechnung jeweils bei den Aufwendungen ausgewiesenen Verwaltungskosten nicht überschreiten. Sind die Mitglieder des Aufsichtsrates einer Bauvereinigung auf Grund des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung) ehrenamtlich tätig, so ist die Auszahlung einer Aufsichtsratentschädigung unzulässig. Den Mitgliedern des Aufsichtsrates kann jedoch neben dem Auslagenersatz ein Sitzungsgeld gewährt werden, das 700 S je Sitzung nicht übersteigen darf.
+(2) Die Kosten für die Tätigkeit des Aufsichtsrates dürfen jährlich 2 v. H. der in der Gewinn- und Verlustrechnung jeweils bei den Aufwendungen ausgewiesenen Verwaltungskosten nicht überschreiten. Sind die Mitglieder des Aufsichtsrates einer Bauvereinigung auf Grund des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung) ehrenamtlich tätig, so ist die Auszahlung einer Aufsichtsratentschädigung unzulässig. Neben dem Auslagenersatz kann jedoch ein angemessenes Sitzungsgeld gewährt werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12148745","since":"1980-01-01"} -->
@@ -42,23 +42,35 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 § 4. Der Sachaufwand einer Bauvereinigung ist auf die notwendigen Erfordernisse zu beschränken. Bei Anschaffungen größeren Umfanges, die über den gewöhnlichen Geschäftsbetrieb hinausgehen, und bei Vornahme baulicher Maßnahmen mit erheblichem finanziellem Aufwand, sind mehrere Anbote einzuholen. Die Anschaffung und Verwendung von Kraftfahrzeugen für Zwecke der Bauvereinigung muß in einem angemessenen Verhältnis zur finanziellen Leistungskraft und zum Geschäftsumfang der Bauvereinigung stehen. Über die Verwendung von Kraftfahrzeugen sind genaue Aufzeichnungen zu führen und es dürfen nur die dafür nachgewiesenen Kosten den Verwaltungskosten zugerechnet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12148747","since":"1995-01-01","amended_by":"BGBl. Nr. 925/1994"} -->
+<!-- {"label":"§ 5","id":"NOR40015368","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
 
 § 5. (1) Die Grundsätze ordnungsmäßiger Buchführung und Kassenführung sind zu wahren.
-(2) Die Summe der auf allen Baulichkeiten einer Bauvereinigung verrechneten gesamten Verwaltungskosten gemäß § 5 der Entgeltrichtlinienverordnung 1994 (ERVO 1994), BGBl. Nr. 924/1994, darf die Summe der gemäß den §§ 6 und 7 ERVO 1994 jeweilig errechenbaren Pauschalhöchstbeträge nicht übersteigen.
-(3) Die Bauvereinigungen haben ihrer Buchführung den Kontenrahmen gemäß Anlage A (Anm.: Anlage nicht darstellbar) und ihrer Abrechnung den Betriebsabrechnungsbogen gemäß Anlage B (Anm.: Anlage nicht darstellbar) zugrunde zu legen.
+(2) Die Summe der auf allen Baulichkeiten einer Bauvereinigung verrechneten gesamten Verwaltungskosten gemäß § 5 der Entgeltrichtlinienverordnung 1994 (ERVO 1994, BGBl. Nr. 924) darf die Summe der gemäß den §§ 6 und 7 ERVO 1994 jeweilig errechenbaren Pauschalbeträge sowie der Kosten für notwendige und nützliche Informationen der Wohnungsnutzer nicht übersteigen.
+(3) Die Bauvereinigungen haben ihrer Buchführung den Kontenrahmen gemäß Anlage A und ihrer Abrechnung den Betriebsabrechnungsbogen gemäß Anlage B zugrunde zu legen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12148748","since":"1980-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40015369","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
 
-§ 6. (1) Rabatte und Provisionen, die im Zuge des Abschlusses von Rechtsgeschäften von gemeinnützigen Bauvereinigungen erzielt werden, sind als kostenmindernd zu berücksichtigen und dürfen nicht als Ertrag vereinnahmt werden.
-(2) Skonti, die von gemeinnützigen Bauvereinigungen bei der Bezahlung von Betriebskostenrechnungen, von Rechnungen für die ordnungsmäßige Erhaltung und für nützliche Verbesserung geringeren Umfanges erzielt werden, sind als kostenmindernd zu berücksichtigen und dürfen nicht als Ertrag vereinnahmt werden.
-(3) Als Skonti gelten Preisnachlässe für fristgerechte Bezahlung von Rechnungen im branchenüblichen Ausmaß.
+§ 6. Rabatte, Skonti und Provisionen, die im Zuge des Abschlusses von Rechtsgeschäften von gemeinnützigen Bauvereinigungen erzielt werden, sind kostenmindernd zu berücksichtigen und dürfen nicht als Ertrag vereinnahmt werden.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40015370","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
+
+§ 6a. Bei der Vereinbarung angemessener Darlehenskonditionen gemäß § 23 Abs. 1a WGG, die im Zusammenhang mit der Finanzierung ihrer Baulichkeiten eingegangen werden, hat die Bauvereinigung insbesondere
+- 1. die allgemeine Entwicklung am Kapitalmarkt,
+- 2. die von anderen vergleichbaren Bauvereinigungen und sonstigen Wohnraumüberlassern erzielbaren Bedingungen sowie
+- 3. die sich aus den einzelnen Vertragsbestimmungen (insbesondere Zinssatz, Laufzeit, Gleitklauseln und Pönalezahlungen) und Nebenkosten (Gebühren, Kosten von Umfinanzierungen usw.) ergebende Gesamtbelastung zu berücksichtigen.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40015371","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
+
+§ 6b. Bauvereinigungen, die im Mehrheitseigentum von Personen stehen, die ein Unternehmen im Bereich der Finanzierungs- und Versicherungswirtschaft betreiben, haben für alle Finanz- und Versicherungsdienstleistungen mehrere Anbote einzuholen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12148749","since":"1980-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40015372","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
 
-§ 7. Der Ausfall an Miete oder Nutzungsentgelt bei Räumlichkeiten, für die gemäß § 39 Abs. 8 WGG ein Entgelt nach den gemäß § 40 Abs. 1 Z 1 und 2 WGG aufrechterhaltenen Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen und der Verordnung zur Durchführung dieses Gesetzes zu entrichten ist, darf dem nachfolgenden Mieter oder sonstigen Nutzungsberechtigten im Ausmaß des tatsächlichen Ausfalls, höchstens jedoch für einen Zeitraum von sechs Monaten, unter Abzug der für die Zeit des Leerstehens auf diese Räumlichkeiten entfallenden Verwaltungskosten angerechnet werden. Dies gilt nicht für Räumlichkeiten, in deren Entgelt eine Ausfallskomponente enthalten ist.
+§ 7. (1) Aufwendungen für notwendige und nützliche Maßnahmen zur Verwertung von Objekten müssen in einem angemessenen Verhältnis zum Ausfallsrisiko an Mieten und Nutzungsentgelten oder Kaufpreiszahlungen stehen.
+(2) Die Kosten für notwendige und nützliche Informationen der Wohnungsnutzer dürfen ein branchenübliches Maß nicht übersteigen.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12148750","since":"1995-01-01","amended_by":"BGBl. Nr. 925/1994"} -->
