@@ -4065,12 +4065,12 @@ Ersuchen um die Vornahme bücherlicher Eintragungen gehören beim Grundbuchsgeri
 (5) In Spalte 10 sind Bemerkungen über die Überwachung der Ausgleichserfüllung durch Sachwalter der Gläubiger, über den Verbleib des Aktes, dann die Aktenzeichen zusammenhängender Akten, insbesondere des dem Konkurse vorangehenden Ausgleichsverfahrens (des dem Ausgleichsverfahren nachfolgenden Konkursverfahrens), einzutragen.
 
 ## § 439
-<!-- {"label":"§ 439","id":"NOR12004284","since":"1953-01-01"} -->
+<!-- {"label":"§ 439","id":"NOR40020329","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
 § 439. Aktenbildung, Eidesvormerk (Anm.: jetzt: Vermögensverzeichnis).
 (1) Alle das Konkurs(Ausgleichs)verfahren betreffenden Schriftstücke sind zu demselben Akte zu nehmen ohne Rücksicht darauf, ob sie an den Konkurs(Ausgleichs)kommissär oder das Konkurs(Ausgleichs)gericht gerichtet sind.
 (2) Wenn zum Konkurs(Ausgleichs)kommissär der Richter eines Bezirksgerichtes bestellt wird, ist der Akt dem Bezirksgerichte zu übersenden; dieses hat den Akt unter demselben Aktenzeichen fortzuführen und die Aktenübersicht fortzusetzen.
-(3) Nach § 100 KO. und § 38 AusglO. abgelegte Eide sind zur Vormerkung dem Bezirks(Exekutions)gerichte mitzuteilen, in dessen Sprengel der Gemein(Ausgleichs)schuldner seinen ordentlichen Wohnsitz hat.
+(3) Nach § 100 KO. und § 38 AusglO. abgelegte Eide sind zur Vormerkung dem Bezirks(Exekutions)gerichte mitzuteilen, in dessen Sprengel der Gemein(Ausgleichs)schuldner seinen Hauptwohnsitz hat.
 
 ## § 440
 <!-- {"label":"§ 440","id":"NOR12004285","since":"1953-01-01"} -->
