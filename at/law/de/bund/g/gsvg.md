@@ -1210,13 +1210,13 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 (2) Die im Zusammenhang mit den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 103 Abs. 6 zu ersetzen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12098568","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 90","id":"NOR40120892","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Leistungen aus dem Versicherungsfall der Krankheit**
 § 90. (1) Der Versicherungsfall der Krankheit umfaßt:
 - a) Krankenbehandlung, das ist ärztliche Hilfe, Versorgung mit Heilmitteln und Heilbehelfen sowie Hilfe bei körperlichen Gebrechen (§§ 91 bis 93);
 (Anm.: lit. b aufgehoben durch BGBl. Nr. 677/1991)
-- c) erforderlichenfalls Anstaltspflege (§§ 95 bis 98) an Stelle der ärztlichen Hilfe, der Versorgung mit Heilmitteln und jener Heilbehelfe, die nach dem Krankenanstaltengesetz, BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind;
+- c) erforderlichenfalls Anstaltspflege (§§ 95 bis 98) an Stelle der ärztlichen Hilfe, der Versorgung mit Heilmitteln und jener Heilbehelfe, die nach dem Bundesgesetz über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind;
 - d) medizinische Hauskrankenpflege (§ 99).
 (2) Die Krankenbehandlung muß ausreichend und zweckmäßig sein, sie darf jedoch das Maß des Notwendigen nicht überschreiten. Durch die Krankenbehandlung sollen die Gesundheit, die Arbeitsfähigkeit und die Fähigkeit für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, nach Möglichkeit wiederhergestellt, gefestigt oder gebessert werden.
 (3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
@@ -1284,11 +1284,11 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40027119","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 95","id":"NOR40120912","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Umfang und Dauer der Anstaltspflege oder der medizinischen Hauskrankenpflege**
-§ 95. (1) Anstaltspflege in Krankenanstalten im Sinne des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, ist als Pflichtleistung ohne zeitliche Begrenzung zu gewähren, wenn und solange es die Krankheit erfordert. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 99). Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
-(2) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+§ 95. (1) Anstaltspflege in Krankenanstalten im Sinne des Bundesgesetzes über Krankenanstalten und Kuranstalten, ist als Pflichtleistung ohne zeitliche Begrenzung zu gewähren, wenn und solange es die Krankheit erfordert. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 99). Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
+(2) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 des Bundesgesetzes über Krankenanstalten und Kuranstalten), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 KAKuG) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
 
 ## § 96
@@ -3250,11 +3250,11 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Die Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 231a
-<!-- {"label":"§ 231a","id":"NOR40027138","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 231a","id":"NOR40120904","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Abschnitt IX**
 **Elektronische Datenverarbeitung**
-§ 231a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge notwendigen Daten.
+§ 231a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge notwendigen Daten.
 
 ## § 232
 <!-- {"label":"§ 232","id":"NOR12098741","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
