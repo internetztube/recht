@@ -241,6 +241,16 @@ Amtszeit, Amtsstunden, Gerichtsferien und Urlaube.
 **§ 26. Nachtzeit.**
 Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12003871","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§ 27. Gerichtsferien und Urlaube.
+(1) (Anm.: Aufgehoben durch Art. XVII, § 3 Z 7, BGBl. Nr. 135/1983)
+(2) Die gesetzlichen Erholungsurlaube sind tunlichst während der Gerichtsferien zu nehmen, doch muß die zur Besorgung der Ferialgeschäfte erforderliche Zahl von Richtern und sonstigen Bediensteten im Dienste bleiben. Während der Wintermonate kann Urlaubsansuchen nur insoweit stattgegeben werden, als dadurch der volle Gerichtsbetrieb nicht beeinträchtigt wird.
+(3) Richter und sonstige Bedienstete haben ihren Anspruch auf Erholungsurlaub alljährlich bis 1. Mai anzumelden. Zu diesem Zwecke hat der Gerichtsvorsteher den Entwurf eines Urlaubsplanes in Umlauf zu setzen, in den die Urlaubsansuchen unter Angabe der Dauer des Urlaubes, des Antritts- und des Endtages einzutragen sind. Der Gerichtsvorsteher hat darauf hinzuwirken, daß die Anmeldungen nicht im Widerspruch zu den Anforderungen des Dienstes stehen.
+(4) Die Geschäftsverteilung des Gerichtes wird durch die Gerichtsferien und durch die Urlaube nicht berührt; für die beurlaubten Richter und sonstigen Bediensteten hat der Gerichtsvorsteher Vertreter zu bestellen, wenn nicht schon in der Geschäftsverteilung Vorsorge getroffen ist. Wenn es nötig scheint, sind im Urlaubsplane die erforderlichen Vertretungen ersichtlich zu machen und die Zusammensetzung besonderer Ferialsenate zu regeln.
+(5) Der Urlaubsplan ist dem Präsidenten des vorgesetzen Gerichtshofes jährlich bis 10. Mai vorzulegen. Hiebei ist zu berichten, ob und welche Zuteilungen von Richtern und sonstigen Bediensteten zur Aushilfe während der Urlaubszeit erforderlich sind. Auf Grund des vorgelegten Planes hat der Präsident, soweit sein Wirkungskreis reicht, über die Gewährung der angesprochenen Urlaube zu entscheiden sowie die sonst etwa erforderlichen Verfügungen, insbesondere wegen Zuteilung von Ersatzkräften, zu treffen.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12003873","since":"1963-04-26","amended_by":"BGBl. Nr. 93/1963"} -->
 
@@ -284,6 +294,15 @@ Die dem Vollstreckungsbeamten durch die Exekutionsordnung zugewiesenen Geschäft
 (7) Zum allgemeinen Hilfsdienst gehören:
 Saalwärter-, Turhüter- und Zustelldienste, einfache Abschreibarbeiten, Verpackungsarbeiten, Haus- und Reinigungsarbeiten.
 (8) Zur Besorgung des Fachdienstes (Abs. 4) können auch Kanzleibeamte mit Fachprüfung verwendet werden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12003874","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**§ 30. Verwendung der in der Geschäftsstelle bediensteten Personen.**
+(1) (Anm.: Aufgehoben durch Art. XVII § 3 Z 7, BGBl. Nr. 135/1983)
+(2) Bei Gerichtshöfen und bei großen Bezirksgerichten am Sitze der Gerichtshöfe wird ein Beamter des gehobenen Fachdienstes, der die zweite Kanzleiprüfung mit Erfolg abgelegt hat, zur Leitung des gesamten Dienstes in der Geschäftsstelle bestellt. Bei den übrigen Bezirksgerichten ist ein Beamter des gehobenen Fachdienstes oder des Fachdienstes, der auch anderweitig verwendet wird, mit der Aufsicht über die Geschäftsstelle zu betrauen (§ 49 GOG.). Sowohl der Leiter des gesamten Dienstes als der aufsichtsführende Beamte heißen Vorsteher der Geschäftsstelle. Mit den Geschäften des Vorstehers der Geschäftsstelle bei einem Bezirksgericht am Sitz eines Gerichtshofes kann auch der bei letzterem bestellte Vorsteher der Geschäftsstelle betraut werden.
+(3) Zu ständigen Leitern von Geschäftsabteilungen sind Kanzleibeamte oder Beamte des Fachdienstes nach § 29 Abs. 4 lit. h zu bestellen. Die Führung des Handels- und Genossenschaftsregisters, der Amtsrechnung und des Staatsgeldertagebuches sowie die im § 56 Abs. 1 bis 4 GOG. genannten Geschäfte sind Beamten des gehobenen Fachdienstes oder Fachdienstes (§ 29 Abs. 8) für ständig zu übertragen. Kanzleibeamte ohne Fachprüfung dürfen zu solchen Geschäften nur aushilfsweise berufen werden.
+(4) Zur Grundbuchsführung sind Beamte des gehobenen Fachdienstes, des Fachdienstes oder Kanzleidienstes zu verwenden, die die Grundbuchsführerprüfung abgelegt haben. Mit der Leitung des Grundbuchsdienstes bei großen Gerichten sind Beamte des gehobenen Fachdienstes zu betrauen, die auch die zweite Kanzleiprüfung abgelegt haben. Aushilfsweise und vorübergehend kann die Besorgung der Grundbuchsführung auch Beamten übertragen werden, die die Grundbuchsführerprüfung nicht abgelegt haben; doch setzt dies voraus, daß der Gerichtsvorsteher die Geschäftsführung des Grundbuches besonders überwacht (§ 54 GOG.).
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12003875","since":"1953-01-01"} -->
@@ -4764,6 +4783,15 @@ Abt. 10, am...............19....
 (2) Der Urteilsvermerk trägt eine besondere Ordnungsnummer und ist bloß vom Richter zu unterschreiben.
 (3) Wenn nachträglich eine Urteilsausfertigung begehrt wird, ist sie von der Geschäftsstelle auf Grund des Vermerkes herzustellen. Die Ausfertigung hat in diesem Falle nur die im § 417 Abs. 1 Z 1 bis 3 ZPO. bezeichneten Angaben und statt der Begründung die Feststellung zu enthalten, daß die Ausfertigung dem nach § 452 ZPO. verfaßten Urteilsvermerk entspricht.
 
+## § 544
+<!-- {"label":"§ 544","id":"NOR12004389","since":"1983-05-01"} -->
+
+§ 544. Ersatz der Sachverhaltsprotokollierung durch Beweisbeschluß und Urteilstatbestand (Anm.: gegenstandslos).
+(1) Im Verfahren vor den Bezirksgerichten kann die Protokollierung des auf den Sachverhalt bezüglichen Parteivorbringens ersetzt werden:
+- 1. wenn die Streitverhandlung zur Beweisaufnahme durch einen ersuchten Richter erstreckt wird, durch den Beweisbeschluß (§ 444 ZPO.)
+- 2. (Anm.: aufgehoben durch Art. XVII § 3 Z 7, BGBl. Nr. 135/1983)
+(2) Im zweiten Falle hat der Richter binnen drei Tagen nach Schluß der Verhandlung den Urteilstatbestand in der Geschäftsstelle zur Einsicht der Parteien zu hinterlegen; die Parteien sind hievon in der Verhandlung zu verständigen; die Verständigung ist im Protokoll zu beurkunden. Der zu hinterlegende Urteilstatbestand darf weder mit dem Urteilsspruche noch mit den Entscheidungsgründen verbunden sein.
+
 ## § 545
 <!-- {"label":"§ 545","id":"NOR12004390","since":"1953-01-01"} -->
 
@@ -4796,6 +4824,11 @@ Abt. 10, am...............19....
 (1) Mündliche Anträge auf Vorladung des Gegners zu einem Vergleichsversuche nach § 433 ZPO. sind ohne Protokollierung oder Registereintragung vom Leiter der Geschäftsabteilung damit zu erledigen, daß dem Antragsteller nach den vom Richter erteilten Weisungen Tag und Stunde der Vergleichsverhandlung mündlich bekanntgegeben und eine Ladung nach ZPForm. Nr. 28 samt ausgefertigtem Umschlage zur Besorgung der Zustellung an den Gegner übergeben wird.
 (2) Schriftliche Anträge dieser Art sind von der Geschäftsabteilung durch Ladung beider Parteien zu erledigen.
 (3) § 433 ZPO. verfolgt den Zweck, streitige Rechtsverhältnisse in einfachster Weise zu bereinigen. Hingegen sind die Gerichte weder verpflichtet noch berechtigt, zwischen den Parteien außergerichtlich zustande gekommene Vereinbarungen zu beurkunden und vollstreckbar zu machen. Diesem Zwecke hat vielmehr die Einrichtung des vollstreckbaren Notariatsaktes (§ 3 NO.) zu dienen.
+
+## § 548
+<!-- {"label":"§ 548","id":"NOR12004393","since":"1983-05-01"} -->
+
+§ 548. (Anm.: Aufgehoben durch Art. XVII, § 3, Z 7, BGBl. Nr. 135/1983.)
 
 ## § 549
 <!-- {"label":"§ 549","id":"NOR12004394","since":"1953-01-01"} -->
