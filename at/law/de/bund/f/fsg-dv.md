@@ -170,47 +170,48 @@ FSG.
 § 5. Der Antrag auf Erteilung, Ausdehnung, Umschreibung oder Verlängerung einer Lenkberechtigung oder der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40005425","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40049459","since":"2004-01-21","amended_by":"BGBl. II Nr. 42/2004"} -->
 
-Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen
+**Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
 § 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für die Klassen A, B, C, F und G sowie die Unterklasse C1 durch theoretische Unterweisung und praktische Übungen in der Dauer von mindestens sechs Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln. Sie hat folgende Sachgebiete zu umfassen:
-- 1. Bergung aus akuter Gefahr,
-- 2. Lagerung,
-- 3. Maßnahmen bei Atemstillstand,
-- 4. Maßnahmen bei Herzstillstand,
-- 5. Maßnahmen bei Blutungen,
-- 6. Schockbekämpfung.
+  - 1. Bergung aus akuter Gefahr,
+  - 2. Lagerung,
+  - 3. Maßnahmen bei Atemstillstand,
+  - 4. Maßnahmen bei Herzstillstand,
+  - 5. Maßnahmen bei Blutungen,
+  - 6. Schockbekämpfung.
 (2) Der Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen ist durch eine Bescheinigung einer Dienststelle, bei der die Unterweisung vorgenommen wurde, folgender Institutionen zu führen:
-- 1. des Österreichischen Roten Kreuzes,
-- 2. des Arbeiter Samariterbundes,
-- 3. des Hospitaldienstes des souveränen Malteser Ritterordens,
-- 4. einer Ärztekammer,
-- 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
-- 6. der Johanniter-Unfall-Hilfe in Österreich,
-- 7. des Grünen Kreuzes - österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst.
+  - 1. des Österreichischen Roten Kreuzes,
+  - 2. des Arbeiter Samariterbundes,
+  - 3. des Hospitaldienstes des souveränen Malteser Ritterordens,
+  - 4. einer Ärztekammer,
+  - 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
+  - 6. der Johanniter-Unfall-Hilfe in Österreich,
+  - 7. des Grünen Kreuzes - österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst,
+  - 8. sonstiger Einrichtungen, denen gemäß § 45 des Bundesgesetzes über die Ausbildung, Tätigkeiten und Beruf der Sanitäter - SanG, BGBl. I Nr. 30/2002, das Modul zur Ausbildung zum Rettungssanitäter bewilligt wurde.
 (3) Die Bescheinigung gemäß Abs. 2 hat zu enthalten:
-- 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
-- 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat,
-- 3. die Bestätigung einer der in Abs. 2 genannten Organisationen über die ordnungsgemäße Durchführung der Unterweisung und
-- 4. das Datum der Ausstellung.
+  - 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
+  - 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat,
+  - 3. die Bestätigung einer der in Abs. 2 genannten Organisationen über die ordnungsgemäße Durchführung der Unterweisung und
+  - 4. das Datum der Ausstellung.
 (4) Bei mangelnder Mitarbeit des Bewerbers um eine Lenkberechtigung bei der Unterweisung in lebensrettenden Sofortmaßnahmen ist keine Bescheinigung auszustellen.
 (5) Die Unterweisung ist durch Ärzte vorzunehmen. Die in Abs. 2 genannten Organisationen haben, wenn bei ihnen Ärzte für eine Unterweisung nicht in ausreichendem Maße zur Verfügung stehen, wegen der Namhaftmachung von Ärzten mit der örtlich zuständigen Ärztekammer und der ärztlichen Kraftfahrvereinigung Österreichs das Einvernehmen zu pflegen. Stehen Ärzte nicht zur Verfügung, so kann die Unterweisung auch durch Personen, die den in Abs. 2 angeführten Organisationen angehören und nicht Ärzte sind, erfolgen, wenn sie hiezu besonders ausgebildet sind. Die besondere Ausbildung solcher Personen hat nach den Richtlinien dieser Organisationen zu erfolgen.
 (6) Die in Abs. 2 genannte Bescheinigung wird ersetzt durch
-- 1. das Doktorat der gesamten Heilkunde,
-- 2. eine Bescheinigung der in Abs. 2 genannen (Anm.: richtig: genannten) Organisationen über eine abgeschlossene Ausbildung in Erster Hilfe,
-- 3. eine Bescheinigung eines Sozialversicherungsträgers über die Teilnahme an einem Kurs zur Ausbildung in Erster Hilfe,
-- 4. eine Bescheinigung einer öffentlichen Dienststelle, die gemäß § 120 KFG 1967 zur Ausbildung von Kraftfahrern berechtigt ist, über die Teilnahme an einem Kurs in Erster Hilfe,
-5.1. ein Diplom in einem gehobenen Dienst für Gesundheits- und Krankenpflege oder ein Zeugnis über die Abschlußprüfung in der Pflegehilfe,
-5.2. ein Diplom in einem gehobenen medizinisch-technischen Dienst oder einem medizinisch-technischen Fachdienst oder ein Zeugnis in einem Sanitätshilfsdienst oder eine Bescheinigung über die Unterweisung in Erster Hilfe im Rahmen der Ausbildung in diesen Berufen,
-- 6. den Nachweis der abgeschlossenen Sanitätsgrundausbildung beim Bundesheer,
-- 7. eine Bescheinigung des österreichischen Zivilschutzverbandes über die Teilnahme an einem Lehrgang für Selbstschutz-Grundunterweisung,
-- 8. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” des 1. Studienabschnittes der Studienrichtung Medizin,
-- 9. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe im Feuerwehrdienst” eines Landesfeuerwehrverbandes,
-- 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” der Studienrichtung Pharmazie,
-- 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe” an den Bundesanstalten für Leibeserziehung,
-- 12. eine Bescheinigung über die Absolvierung des nach den Richtlinien des Österreichischen Roten Kreuzes geführten Kurses für Erste Hilfe des Österreichischen Bundesheeres,
-- 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erster Hilfe oder
-- 14. eine Bescheinigung über die Teilnahme an einem Grundlehrgang für Zivildienstleistende.
+  - 1. das Doktorat der gesamten Heilkunde,
+  - 2. eine Bescheinigung der in Abs. 2 genannen (Anm.: richtig: genannten) Organisationen über eine abgeschlossene Ausbildung in Erster Hilfe,
+  - 3. eine Bescheinigung eines Sozialversicherungsträgers über die Teilnahme an einem Kurs zur Ausbildung in Erster Hilfe,
+  - 4. eine Bescheinigung einer öffentlichen Dienststelle, die gemäß § 120 KFG 1967 zur Ausbildung von Kraftfahrern berechtigt ist, über die Teilnahme an einem Kurs in Erster Hilfe,
+  - 5.1. ein Diplom in einem gehobenen Dienst für Gesundheits- und Krankenpflege oder ein Zeugnis über die Abschlußprüfung in der Pflegehilfe,
+  - 5.2. ein Diplom in einem gehobenen medizinisch-technischen Dienst oder einem medizinisch-technischen Fachdienst oder ein Zeugnis in einem Sanitätshilfsdienst oder eine Bescheinigung über die Unterweisung in Erster Hilfe im Rahmen der Ausbildung in diesen Berufen,
+  - 6. den Nachweis der abgeschlossenen Sanitätsgrundausbildung beim Bundesheer,
+  - 7. eine Bescheinigung des österreichischen Zivilschutzverbandes über die Teilnahme an einem Lehrgang für Selbstschutz-Grundunterweisung,
+  - 8. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” des 1. Studienabschnittes der Studienrichtung Medizin,
+  - 9. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe im Feuerwehrdienst” eines Landesfeuerwehrverbandes,
+  - 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” der Studienrichtung Pharmazie,
+  - 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe” an den Bundesanstalten für Leibeserziehung,
+  - 12. eine Bescheinigung über die Absolvierung des nach den Richtlinien des Österreichischen Roten Kreuzes geführten Kurses für Erste Hilfe des Österreichischen Bundesheeres,
+  - 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erster Hilfe oder
+  - 14. eine Bescheinigung über die Teilnahme an einem Grundlehrgang für Zivildienstleistende.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12157973","since":"1997-11-01"} -->
