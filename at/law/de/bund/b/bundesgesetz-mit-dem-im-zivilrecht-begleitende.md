@@ -86,11 +86,10 @@ language_status: "official"
 (2) Werden Nennbetragsaktien vor Umstellung der Aktiennennbeträge und des Grundkapitals auf Euro in Stückaktien umgewandelt, so kann die Hauptversammlung auch abweichend von Abs. 1 beschließen, das Grundkapital mit dem vom Rat der Europäischen Union gemäß Artikel 109l Abs. 4 erster Satz des EG-Vertrages unwiderruflich festgelegten Kurs umzurechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12040563","since":"1999-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40023428","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
-**Erhöhung des Grundkapitals aus Gesellschaftsmitteln**
-**zur Anpassung des Grundkapitals und der Aktiennennbeträge**
-§ 9. (1) Für eine Erhöhung des Grundkapitals aus Gesellschaftsmitteln in dem Ausmaß, das erforderlich ist, um die Nennbeträge der Aktien auf volle Euro zu stellen, genügt abweichend von § 2 Abs. 1 Kapitalberichtigungsgesetz in Verbindung mit § 149 Abs. 1 AktG die einfache Mehrheit des bei der Beschlußfassung vertretenen Grundkapitals. Ist der der Beschlußfassung zugrunde liegende Jahresabschluß mit einem uneingeschränkten Bestätigungsvermerk versehen, so können der Bericht des Vorstands und der Prüfungsbericht des Abschlußprüfers (§ 2 Abs. 5 Kapitalberichtigungsgesetz) entfallen.
+**Erhöhung des Grundkapitals aus Gesellschaftsmitteln zur Anpassung des Grundkapitals und der Aktiennennbeträge**
+§ 9. (1) Für eine Erhöhung des Grundkapitals aus Gesellschaftsmitteln in dem Ausmaß, das erforderlich ist, um die Nennbeträge der Aktien auf volle Euro zu stellen, genügt abweichend von § 2 Abs. 1 Kapitalberichtigungsgesetz in Verbindung mit § 149 Abs. 1 AktG die einfache Mehrheit des bei der Beschlußfassung vertretenen Grundkapitals. Ist der der Beschlußfassung zugrunde liegende Jahresabschluß mit einem uneingeschränkten Bestätigungsvermerk versehen, so können der Bericht des Vorstands und der Prüfungsbericht des Abschlußprüfers (§ 2 Abs. 5 Kapitalberichtigungsgesetz) entfallen. Der dieser Kapitalerhöhung aus Gesellschaftsmitteln zugrunde gelegte Jahresabschluss muss abweichend von § 2 Abs. 4 Kapitalberichtigungsgesetz zu einem Stichtag aufgestellt sein, der nicht mehr als zwölf Monate vor der Anmeldung des Beschlusses über diese Kapitalerhöhung zur Eintragung in das Firmenbuch liegt.
 (2) Die einfache Mehrheit des bei der Beschlußfassung vertretenen Grundkapitals genügt auch für mit der Kapitalerhöhung verbundene Beschlüsse über die entsprechende Anpassung eines genehmigten Kapitals und über die Teilung der auf volle Euro gestellten Aktien. Gleiches gilt für mit der Kapitalerhöhung verbundene Beschlüsse über sonstige erforderliche Anpassungen der Satzung an die Bestimmungen dieses Bundesgesetzes, sofern das Verhältnis der mit den Aktien verbundenen Rechte zueinander und das Verhältnis ihrer Nennbeträge zum Nennkapital unverändert bleiben.
 (3) Die Kapitalerhöhung kann durch Erhöhung des Nennbetrags der Aktien oder durch Neueinteilung der Aktiennennbeträge ausgeführt werden. Die Neueinteilung der Nennbeträge bedarf der Zustimmung jener Aktionäre, auf die nicht ihrem Anteil entsprechende volle Aktien oder nur eine geringere Zahl an Aktien als zuvor entfallen; bei teileingezahlten Aktien ist sie ausgeschlossen. § 67 Abs. 1 zweiter Satz AktG ist nicht anzuwenden.
 
@@ -126,6 +125,19 @@ language_status: "official"
 (2) Der Beschluß über die Änderung des Gesellschaftsvertrags hat auf die Anpassung an die Bestimmungen dieses Bundesgesetzes und die damit verbundenen Rechtsfolgen (Art. X § 5 dieses Bundesgesetzes) ausdrücklich hinzuweisen und unabhängig davon, ob sich die bisherigen Verhältnisse durch die Anpassung verändern, die bisherigen und die auf Grund der Anpassung zukünftig bestehenden Verhältnisse (Abs. 1) darzustellen.
 (3) Änderungen des Gesellschaftsvertrags, mit denen dieser an die Bestimmungen dieses Bundesgesetzes angepaßt wird und die die bisherigen Verhältnisse nicht verändern, kann die Generalversammlung in Abweichung von § 50 Abs. 1 GmbHG mit einfacher Mehrheit beschließen. Dies gilt auch dann, wenn der Gesellschaftsvertrag höhere Mehrheiten oder weitere Erfordernisse vorsieht.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR40023429","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+
+**Erhöhung des Stammkapitals**
+§ 14. (1) Für eine Kapitalerhöhung durch bar zu leistende Stammeinlagen um einen Betrag von höchstens 700 Euro, die der Anpassung des Gesellschaftsvertrags an die Bestimmungen dieses Bundesgesetzes dient, findet die Verpflichtung zur Leistung der Mindesteinzahlungen auf die neuen Stammeinlagen keine Anwendung. Werden jedoch Einzahlungen auf die neuen Stammeinlagen geleistet, so ist die Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zum Nachweis der Einzahlungen (§ 10 Abs. 3 GmbHG) nicht erforderlich.
+(2) Für eine Erhöhung des Stammkapitals aus Gesellschaftsmitteln zur Glättung der Stammeinlagen in dem Ausmaß, das erforderlich ist, um das Verhältnis der mit den Stammeinlagen verbundenen Rechte zueinander, das Verhältnis der Nennbeträge der Stammeinlagen zum Stammkapital und das Verhältnis der Stimmrechte beizubehalten, muss der dieser Kapitalerhöhung aus Gesellschaftsmitteln zugrunde gelegte Jahresabschluss abweichend von § 2 Abs. 4 Kapitalberichtigungsgesetz zu einem Stichtag aufgestellt sein, der nicht mehr als zwölf Monate vor der Anmeldung des Beschlusses über diese Kapitalerhöhung zur Eintragung in das Firmenbuch liegt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40023430","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+
+**Herabsetzung des Stammkapitals**
+§ 15. Für eine Herabsetzung des Stammkapitals um einen Betrag von höchstens 700 Euro, die zur Anpassung des Gesellschaftsvertrags an die Bestimmungen dieses Bundesgesetzes in vereinfachter Form vorgenommen werden kann, genügt abweichend von § 50 Abs. 1 GmbHG die einfache Mehrheit der abgegebenen Stimmen; dies gilt auch dann, wenn der Gesellschaftsvertrag höhere Mehrheiten oder weitere Erfordernisse vorsieht. Große Gesellschaften (§ 221 HGB) haben die im Zuge dieser Herabsetzung des Stammkapitals frei werdenden Beträge in die gebundene Kapitalrücklage einzustellen. Kleine und mittelgroße Gesellschaften können diese Beträge in eine nicht gebundene Kapitalrücklage einstellen oder in die Gewinn- und Verlustrechnung aufnehmen. § 59 Abs. 1 GmbHG gilt mit der Einschränkung sinngemäß, dass die §§ 183 und 185 bis 188 AktG mit Ausnahme von § 188 Abs. 1 keine Anwendung finden.
+
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12040575","since":"1999-01-01"} -->
 
@@ -144,3 +156,16 @@ language_status: "official"
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes angeordnet ist, mit 1. Jänner 1999 in Kraft.
 (3) Die Aufhebung des Artikels X § 2 Abs. 3 durch das Bundesgesetz BGBl. I Nr. 41/2001 tritt rückwirkend mit 1. Jänner 1999 in Kraft.
 (3) Art. I § 9 Abs. 1 letzter Satz, §§ 14 und 15 sowie Art. X § 7 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR40024064","since":"2002-01-01"} -->
+
+**Artikel 13**
+**In-Kraft-Treten, Aufhebungen, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 131/2001, zu Art. I § 9, §§ 14 und 15 sowie Art. X § 7, BGBl. I Nr. 125/1998)**
+1. Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+(Anm. : Z 2 und 3 betreffen andere Rechtsvorschriften)
+4. Bis zum Ablauf des 31. Dezember 2001 nicht verwendete Gerichtskostenmarken können bis 30. Juni 2002 an die Rechnungsführer der Gerichte gegen entsprechende Eurobeträge rückverkauft werden.
+5. Freistempelmaschinen mit Gebühreneinstellung sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung beim Oberlandesgericht zur Vorschussabrechnung vorzuführen;
+Überschussbeträge sind in Eurobeträgen zurückzuzahlen; Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wertkarten sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung zur Prüfung zurückzustellen.
+(Anm. : Z 6 und 7 betreffen andere Rechtsvorschriften)
