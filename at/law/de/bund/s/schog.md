@@ -971,7 +971,7 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 **Aufbau der Akademie für Sozialarbeit**
 § 80. (1) Die Akademie für Sozialarbeit umfaßt sechs Semester.
 (2) Die Akademie für Sozialarbeit kann auch als Schule für Berufstätige unter allfälliger entsprechender Verlängerung der Ausbildungsdauer geführt werden.
-(3) An den Akademien für Sozialarbeit können auch Kurse zur Fortbildung und zur Ausbildung in Spezialbereichen der Sozialarbeit für Absolventen der Akademie für Sozialarbeit geführt werden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
 (4) An den einzelnen Akademien für Sozialarbeit ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Akademie für Sozialarbeit und drei von den Lehrern zu wählende Lehrervertreter sowie zwei von der Studentenvertretung zu entsendender Studentenvertreter angehören. An privaten Akademien für Sozialarbeit gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
 
 ## § 81
@@ -984,7 +984,7 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 - c) ergänzende Unterrichtsveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind;
 - d) Praktika.
 (Anm.: Abs. 2 aufgehoben durch Art. I Z 48, BGBl. Nr. 323/1993)
-(3) Für Lehrpläne für Kurse (§ 80 Abs. 3) ist Abs. 1 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
 (4) In den Lehrplänen ist entsprechend den Bildungszielen und Bildungsinhalten der einzelnen Unterrichtsgegenstände festzulegen, ob der Unterricht als Vorlesung, Seminar oder Übung zu erfolgen hat.
 
 ## § 82
@@ -993,7 +993,7 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 § 82. Aufnahmsvoraussetzungen.
 (1) Die Aufnahme in eine Akademie für Sozialarbeit setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule und einer Eignungsprüfung voraus.
 (Anm.: Abs. 2 aufgehoben durch Art. I Z 49, BGBl. Nr. 323/1993)
-(3) In im § 80 Abs. 3 genannte Kurse können auch erfahrene Sozialarbeiter aufgenommen werden, sofern deren erfolgreiche Teilnahme erwartet werden kann.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
 (4) Die näheren Vorschriften über die Eignungsprüfung (Abs. 1) werden durch ein gesondertes Bundesgesetz geregelt.
 
 ## § 83
@@ -1525,17 +1525,17 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 <!-- {"label":"§ 131b","id":"NOR12127410","since":"1998-09-01"} -->
 
 **Schulversuche zur Differenzierung an Hauptschulen**
-§ 131b. (1) An Hauptschulen sind Formen der Differenzierung im Hinblick auf die Leistungsfähigkeit der Schüler zu erproben, die gegenüber der Leistungsdifferenzierung an den Hauptschulen gemäß den §§ 16 ff. in flexiblerer Form gestaltet werden.
+§ 131b. (1) An Hauptschulen sind bis zum Ende des Schuljahres 2002/03 Formen der Differenzierung im Hinblick auf die Leistungsfähigkeit der Schüler zu erproben, die gegenüber der Leistungsdifferenzierung an den Hauptschulen gemäß den §§ 16 ff. in flexiblerer Form gestaltet werden.
 (2) Durch Schulversuche gemäß Abs. 1 darf kein zusätzlicher finanzieller Aufwand gegenüber der Hauptschule im Regelschulwesen entstehen.
-(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Hauptschulen betreffen, gilt § 7 mit der Maßgabe, daß derartige Schulversuche 10% der Anzahl der Klassen an öffentlichen Hauptschulen im jeweiligen Bundesland nicht übersteigen dürfen; gleiches gilt sinngemäß für private Hauptschulen mit Öffentlichkeitsrecht.
+(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Hauptschulen betreffen, gilt § 7 mit der Maßgabe, daß derartige Schulversuche 15% der Anzahl der Klassen an öffentlichen Hauptschulen im Bundesgebiet nicht übersteigen dürfen; gleiches gilt sinngemäß für private Hauptschulen mit Öffentlichkeitsrecht.
 
 ## § 131c
 <!-- {"label":"§ 131c","id":"NOR12127411","since":"1998-09-01"} -->
 
 **Schulversuche zum Schuleingangsbereich**
-§ 131c. (1) Durch die Einbindung der Vorschulstufe in die Grundstufe I sind während der Schuljahre 1993/94 bis 1997/98 in Schulversuchen bei der Klassenbildung flexible Formen für eine bedarfsgerechte, regional abgestimmte schulische Versorgung im Schuleingangsbereich zur individuelleren Förderung der Kinder zu erproben.
+§ 131c. (1) Durch die Einbindung der Vorschulstufe in die Grundstufe I sind während der Schuljahre 1993/94 bis 1998/99 in Schulversuchen bei der Klassenbildung flexible Formen für eine bedarfsgerechte, regional abgestimmte schulische Versorgung im Schuleingangsbereich zur individuelleren Förderung der Kinder zu erproben.
 (2) Durch Schulversuche gemäß Abs. 1 darf kein zusätzlicher finanzieller Aufwand gegenüber der Führung dieses Bereiches im Regelschulwesen entstehen.
-(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Volksschulen betreffen, gilt § 7 mit der Maßgabe, daß im Abs. 7 an die Stelle der Prozentzahl „5 vH“ die Prozentzahl „20 vH“ tritt.
+(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Volksschulen betreffen, findet § 7 Abs. 1 bis 6 Anwendung.
 
 ## § 131d
 <!-- {"label":"§ 131d","id":"NOR12127784","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
