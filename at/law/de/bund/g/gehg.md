@@ -942,9 +942,10 @@ so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage na
 ## § 36a
 <!-- {"label":"§ 36a","id":"NOR12117389","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 36a. Einem Beamten, der dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut ist, gebührt für jene Zeiträume, in denen der neue Bezug niedriger ist als der alte Bezug, eine ruhegenußfähige Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen beiden Bezügen. Durch diese Ergänzungszulage gelten alle Mehrleistungen des Beamten in zeit- und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Ergänzungszulage gelten als Abgeltung für zeitliche Mehrleistungen. Für die Anwendung dieses Abs. bedeuten
-- 1. alter Bezug: Gehalt, Verwaltungsdienstzulage, Verwendungszulage und allfällige Dienstalterszulage und Teuerungszulage, die dem Beamten auf seinem Arbeitsplatz als Beamten der Allgemeinen Verwaltung bei Anwendung der am 1. Jänner 1994 für solche Verwendungen im Rechnungshof geltenden Beförderungspraxis gebührt hätten,
+§ 36a. (1) Einem Beamten, der dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut ist, gebührt für jene Zeiträume, in denen der neue Bezug niedriger ist als der alte Bezug, eine ruhegenußfähige Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen beiden Bezügen. Durch diese Ergänzungszulage gelten alle Mehrleistungen des Beamten in zeit- und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Ergänzungszulage gelten als Abgeltung für zeitliche Mehrleistungen. Für die Anwendung dieses Abs. bedeuten
+- 1. alter Bezug: Gehalt, Verwaltungsdienstzulage, Verwendungszulage, Nebengebühren für zeitliche Mehrleistungen auf Grund der Besonderheiten des jeweiligen Dienstes und allfällige Dienstalterszulage und Teuerungszulage, die dem Beamten auf seinem Arbeitsplatz als Beamten der Allgemeinen Verwaltung bei Anwendung der vor Inkrafttreten des § 254 BDG geltenden hinsichtlich der erforderlichen Gesamtdienstzeit gegenüber diesem Zeitpunkt um zwei Jahre verbesserten Beförderungspraxis gebührt hätten,
 - 2. neuer Bezug: Gehalt, Funktionszulage und allfällige Verwendungszulage, Dienstalterszulage und Teuerungszulage des Beamten in seiner neuen Einstufung.
+(2) Abs. 1 gilt auch für Beamte von Dienststellen gemäß § 254 Abs. 16 BDG, auf die § 31 Abs. 4 anzuwenden ist, sowie diesen Dienststellen dienstzugeteilte Beamte.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12113902","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -2379,6 +2380,31 @@ Die Verordnung bedarf der Zustimmung des Bundesministers für Finanzen.
 (7) Die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes sind auch auf den Erhöhungsbetrag nach den Abs. 2 und 4 anzuwenden.
 (8) Die Abs. 1 bis 7 sind auf die Teilnehmer an der kursmäßigen Grundausbildung an der Justizwachschule nicht anzuwenden.
 
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR12117416","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Vergütung für Erschwernisse und Aufwendungen des
+Exekutivdienstes im Nachtdienst
+§ 82a. (1) Dem Beamten des Exekutivdienstes gebührt für die mit seiner dienstlichen Tätigkeit im Nachtdienst verbundenen Erschwernisse und als Ersatz der in diesem Zusammenhang anfallenden Aufwendungen anstelle der in den §§ 19a und 20 vorgesehenen Nebengebühren für jede Stunde tatsächlich geleisteter dienstlicher Tätigkeit während der Nachtzeit (22.00 Uhr bis 6.00 Uhr) eine Vergütung von 1,025 Promille des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil dieser Vergütung.
+(2) Auf diese Vergütung sind anzuwenden:
+- 1. § 15 Abs. 1 letzter Satz,
+- 2. § 15 Abs. 5,
+- 3. § 15a Abs. 2 und
+- 4. die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
+
+## § 82b
+<!-- {"label":"§ 82b","id":"NOR12117417","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Ausgleichsmaßnahmen für besondere Erschwernisse des Exekutivdienstes im Nachtdienst**
+§ 82b. (1) Einem Beamten des Exekutivdienstes, der in einem Kalenderjahr mindestens 15 Nachtdienste geleistet hat, gebührt für jeden geleisteten Nachtdienst ein Zeitguthaben im Ausmaß von einer Stunde. Der Anspruch entsteht mit dem der Leistung der Nachtdienste jeweils folgenden Monatsersten.
+(2) Nachtdienst gemäß Abs. 1 leistet,
+- 1. wer in der Zeit von 22.00 Uhr bis 6.00 Uhr mindestens vier Stunden seine dienstlichen Tätigkeiten verrichtet und
+- 2. in dem betreffenden Monat Anspruch auf eine Vergütung für besondere Gefährdung nach § 82 hat.
+(3) Der Beamte hat Anspruch, das Zeitguthaben längstens bis zum Ablauf von sechs Monaten nach dem Entstehen des Anspruches zu verbrauchen. Dieser Zeitausgleich ist zu gewähren, soweit nicht zwingende dienstliche Gründe entgegenstehen.
+(4) Der Beamte hat anstelle des entsprechenden Zeitguthabens Anspruch auf Abgeltung der mit der lang andauernden Exekutivdienstleistung während der Nachtzeit verbundenen besonderen Erschwernisse durch eine Anhebung der Vergütung nach § 82a um 4,918 Promille des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung je Nachtdienst im Sinne des Abs. 1, wenn
+- 1. das aus diesem Nachtdienst gebührende Zeitguthaben nicht bis zum Ablauf von sechs Monaten nach dem Entstehen des Anspruches verbraucht wird oder
+- 2. der Beamte für diesen Nachtdienst anstelle des Zeitguthabens eine Abgeltung beantragt.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12116904","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
@@ -3092,10 +3118,10 @@ Schilling
 Pflegedienst-Chargenzulage
 § 111. (1) Beamten des Krankenpflegedienstes gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen eine ruhegenußfähige Pflegedienst-Chargenzulage.
 (2) Die Pflegedienst-Chargenzulage beträgt monatlich
-- 1. für Stationsschwestern (Stationspfleger) und Stationsassistenten 2 196 S,
-- 2. für Oberschwestern (Oberpfleger), Lehrhebammen und Medizinisch-technische Oberassistentinnen (Medizinisch-technische Oberassistenten) 2 826 S,
-- 3. für Oberinnen (Pflegevorsteher) und Leitende
-medizinisch-technische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 3 453 S.
+- 1. für Stationsschwestern (Stationspfleger) und Stationsassistenten 2 251 S,
+- 2. für Oberschwestern (Oberpfleger), Lehrerinnen (Lehrer) für Gesundheits- und Krankenpflege, Lehrhebammen und Medizinisch-technische Oberassistentinnen (Medizinisch-technische Oberassistenten) 2 897 S,
+- 3. für Oberinnen (Pflegevorsteher), Direktorinnen (Direktoren) einer Schule für Gesundheits- und Krankenpflege und Leitende
+medizinisch-technische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 3 539 S.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12116916","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
@@ -3238,38 +3264,9 @@ nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes un
 Nebengebühren
 § 113a. (1) Die Verordnung des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe” und „Gehobener sozialer Betreuungsdienst”, BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
 (2) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung lautet für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996:
+(Anm.: es folgt der Text des § 2)
+(3) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung lautet für die Zeit ab dem 1. Jänner 1997:
 „§ 2. Die pauschalierten Überstunden- und Sonn- und Feiertagsvergütungen werden in Hundertsätzen des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für die nachgenannten Gruppen wie folgt festgesetzt:
-A. für die Verwendungsgruppe B (Entlohnungsgruppe b):
-1. nach Absolvierung der Lehranstalt für gehobene Sozialberufe oder
-mit Dienstprüfung
-a) Überstundenentschädigung ......................... 8,86%
-b) Sonn- und Feiertagsentschädigung ................. 1,57%
-2. nach einer vierjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 10,89%
-b) Sonn- und Feiertagsentschädigung ................. 1,94%
-3. nach einer achtjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 12,92%
-b) Sonn- und Feiertagsentschädigung ................. 2,29%
-B. für die Verwendungsgruppe A (Entlohnungsgruppe a):
-1. a) Überstundenentschädigung ......................... 13,82%
-b) Sonn- und Feiertagsentschädigung ................. 2,05%
-2. nach einer vierjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 17,01%
-b) Sonn- und Feiertagsentschädigung ................. 2,52%
-3. nach einer achtjährigen praktischen Tätigkeit als
-Sozialarbeiter
-a) Überstundenentschädigung ......................... 20,21%
-b) Sonn- und Feiertagsentschädigung ................. 2,99%.
-(3) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung
-lautet für die Zeit ab dem 1. Jänner 1997:
-„§ 2. Die pauschalierten Überstunden- und Sonn- und
-Feiertagsvergütungen werden in Hundertsätzen des Gehaltes
-(einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der
-Dienstklasse V der Beamten der Allgemeinen Verwaltung für die
-nachgenannten Gruppen wie folgt festgesetzt:
 A. für die Verwendungsgruppe B (Entlohnungsgruppe b):
 1. nach Absolvierung der Lehranstalt für gehobene Sozialberufe oder
 mit Dienstprüfung
@@ -3293,9 +3290,12 @@ b) Sonn- und Feiertagsentschädigung ................. 2,45%
 3. nach einer achtjährigen praktischen Tätigkeit als
 Sozialarbeiter
 a) Überstundenentschädigung ......................... 19,62%
-b) Sonn- und Feiertagsentschädigung ................. 2,91%.
+b) Sonn- und Feiertagsentschädigung ................. 2,91%.”
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
 (5) Beamten, deren Versetzung in den Ruhestand vor dem 16. Februar 1996 eingeleitet worden ist, kann die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges auch dann gewährt werden, wenn sie nach einer Dienstzeit von mindestens 35 Jahren aus dem Dienststand ausscheiden und am Tag des Ausscheidens das 60. Lebensjahr noch nicht vollendet haben. Bescheide, mit denen Beamten, deren Versetzung in den Ruhestand vor dem 16. Februar 1996 eingeleitet worden ist, in Anwendung des § 20c Abs. 3 erster Satz in der Fassung des Art. 2 Z 7 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201, die Gewährung einer Jubiläumszuwendung versagt worden ist, gelten mit dem Inkrafttreten dieser Bestimmung als aufgehoben.
+(6) Unter den Voraussetzungen der §§ 17a und 17b des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, insbesondere des § 17a Abs. 5 letzter Satz und des § 17b Abs. 2 letzter Satz, können vom Leiter der in diesen Bestimmungen umschriebenen Organisationseinheit einem Beamten für die Leistungen und seine Leistungsbereitschaft, mit denen er am Erreichen des haushaltsrechtlichen Erfolges in einem bestimmten Kalenderjahr beigetragen hat, eine Leistungsprämie nach Abs. 7 oder Belohnungen nach Abs. 8 gewährt werden.
+(7) Die jederzeit widerrufbare Leistungsprämie umfaßt einen Geldbetrag, der - bezogen auf ein Kalenderjahr - einen halben Monatsbezug des betreffenden Beamten nicht unterschreiten darf. Eine Unterschreitung ist jedoch insoweit zulässig, als der Beamte nicht während des gesamten abgelaufenen Kalenderjahres der betreffenden Organisationseinheit angehört hat.
+(8) An Stelle oder neben der im Abs. 7 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können zB darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 7 angeführte Untergrenze anzurechnen.
 
 ## § 113b
 <!-- {"label":"§ 113b","id":"NOR12117430","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -3306,8 +3306,8 @@ Fixgehälter
 - 1. Funktionszulage nach § 30 Abs. 4, § 74 Abs. 4 oder § 91 Abs. 4,
 - 2. Fixgehalt nach den §§ 31 oder 87,
 - 3. Verwendungszulage nach § 34 Abs. 4 und 5, § 92 Abs. 4 und 5, § 121 Abs. 1 Z 3 oder nach § 30a Abs. 1 Z 3 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
-- 4. Dienstzulage nach den §§ 44 oder 49a und für Beamte der Post- und Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 (für die Zeit ab dem 1. Juli 1997: nach § 105 Abs. 3) oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
-- 5. Dienstzulage nach den §§ 68 und 68a des Richterdienstgesetzes.
+- 4. Dienstzulage nach den §§ 49a oder 156d und für Beamte der Post- und Fernmeldehoheitsverwaltung die Dienstzulage nach § 105 Abs. 4 (für die Zeit ab dem 1. Juli 1997: nach § 105 Abs. 3) oder nach § 82c Abs. 4 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung,
+- 5. Dienstzulage nach § 169 des Richterdienstgesetzes.
 (2) Für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 die im Verhältnis 85,5 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften zugrunde zu legen.
 (3) Für die Zeit ab dem 1. Jänner 1997 sind bei den im Abs. 1 angeführten Personen der Bemessung von Pensionsansprüchen nach dem Pensionsgesetz 1965 zugrunde zu legen:
 - 1. die im Verhältnis 83 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte vor Ablauf des 31. Mai 1997,
@@ -3630,9 +3630,9 @@ Pflegedienstzulage
 Pflegedienst-Chargenzulage
 § 124. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des § 1 Z 1 GuKG berechtigt sind, gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen zusätzlich zur Pflegedienstzulage eine ruhegenußfähige Pflegedienst-Chargenzulage.
 (2) Die Pflegedienst-Chargenzulage beträgt monatlich
-- 1. für Stationspfleger und Stationsschwestern 2 196 S,
-- 2. für Oberpfleger und Oberschwestern 2 826 S,
-- 3. für Pflegevorsteher und Oberinnen 3 453 S.
+- 1. für Stationspfleger und Stationsschwestern 2 251 S,
+- 2. für Oberpfleger und Oberschwestern sowie Lehrer und Lehrerinnen für Gesundheits- und Krankenpflege 2 897 S,
+- 3. für Pflegevorsteher und Oberinnen sowie Direktoren und Direktorinnen einer Schule für Gesundheits- und Krankenpflege 3 539 S.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12109277","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -4876,36 +4876,37 @@ Artikel III der 28. Gehaltsgesetz-Novelle, BGBl. Nr. 396/1975, wird bezüglich d
 <!-- {"label":"Art. 4","id":"NOR12161629","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Artikel IV
-(Anm.: Zu § 48 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+(Anm.: Zu § 48 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956)
 (1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1. Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs. 3.
 (2) Einem Universitäts(Hochschul)assistenten, der vor dem 1. Jänner 1978 im Bezug einer Verwendungszulage gemäß § 30a Abs. 1 Z 2 des Gehaltsgesetzes 1956 im Zusammenhang mit § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1977 geltenden Fassung stand, gebührt ab 1. Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs. 1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß § 48 Abs. 2 des Gehaltsgesetzes 1956 und der ihm vor dem 1. Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1. Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs. 3 heranzuziehen.
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
---------------------------------------------------------------------
+-------------------------------------------------------------
 Gehalt
 Gehaltsstufe Schilling
---------------------------------------------------------------------
-2 21 528
-3 21 528
-4 21 528
-5 21 528
-6 23 047
-7 26 072
-8 27 592
-9 29 109
-10 30 621
-11 32 142
-12 33 656
-13 35 173
-14 36 689
-15 38 203
-16 38 867
-17 39 524
-18 1. und 2. Jahr 40 179
-18 ab 3. Jahr 40 840
+-------------------------------------------------------------
+2 22 066
+3 22 066
+4 22 066
+5 22 066
+6 23 623
+7 26 724
+8 28 282
+9 29 837
+10 31 387
+11 32 946
+12 34 497
+13 36 052
+14 37 606
+15 39 158
+16 39 839
+17 40 512
+18 1. und 2. Jahr 41 183
+18 ab 3. Jahr 41 861
 (4) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 tritt mit 1. Jänner 1993 in Kraft.
 (5) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
 (6) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (7) Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft.
+(8) Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 tritt mit 1. Jänner 1999 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161468","since":"1988-05-01"} -->
