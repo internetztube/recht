@@ -537,7 +537,7 @@ Im Ausland verwendete Vertragsbedienstete
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40010503","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 25","id":"NOR40031206","since":"2002-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vorschuß und Geldaushilfe
 § 25. (1) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Ansuchen ein Vorschuß bis zur Höhe des zweifachen Monatsentgeltes gewährt werden. Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
@@ -545,6 +545,11 @@ Vorschuß und Geldaushilfe
 (3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des zweifachen Monatsentgeltes übersteigt oder der binnen einem Zeitraum von mehr als 18 Monaten zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für öffentliche Leistung und Sport erforderlich.
 (4) Die Bestimmungen der Abs. 1 bis 3 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+(6) Dem Vertragsbediensteten, gegen den Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, ist für die ihm nachweislich zu seiner zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf seinen Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu gewähren, wenn
+- 1. nach Mitteilung des Staatsanwaltes die Anzeige zurückgelegt oder
+- 2. das Strafverfahren eingestellt oder
+- 3. der Vertragsbedienstete freigesprochen
+worden ist.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40031208","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2002"} -->
