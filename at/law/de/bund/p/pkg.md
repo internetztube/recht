@@ -87,24 +87,24 @@ in Folge von Beiträgen des Arbeitgebers und allenfalls auch eigener Beiträge e
 (2) Auf Pensionskassen sind die für Aktiengesellschaften allgemein geltenden gesetzlichen Bestimmungen anzuwenden, soweit sich aus diesem Bundesgesetz nicht anderes ergibt.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12088330","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 6a","id":"NOR40020969","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Eigentümerbestimmungen**
-§ 6a. (1) Wer beabsichtigt, wenigstens 10 vH des Grundkapitals einer Pensionskasse direkt oder indirekt zu halten, hat dies zuvor dem Bundesminister für Finanzen unter Angabe des Betrages dieser Beteiligung schriftlich anzuzeigen.
-(2) Wer beabsichtigt, seine Beteiligung im Ausmaß von wenigstens 10 vH an einer Pensionskasse derart zu erhöhen, daß die Grenzen von 20 vH, 33 vH oder 50 vH des Kapitals erreicht oder überschritten werden, oder die Pensionskasse zu seinem Tochterunternehmen zu machen, hat dies zuvor dem Bundesminister für Finanzen schriftlich anzuzeigen.
-(3) Der Bundesminister für Finanzen hat innerhalb von drei Monaten nach einer Anzeige gemäß Abs. 1 oder 2 die beabsichtigte Beteiligung zu untersagen, wenn die in § 9 Z 2 und 3 genannten Voraussetzungen nicht vorliegen. Wird die Beteiligung nicht untersagt, so kann der Bundesminister für Finanzen eine Frist vorschreiben, innerhalb der die in Abs. 1 und 2 genannten Absichten verwirklicht werden dürfen.
+§ 6a. (1) Wer beabsichtigt, wenigstens 10 vH des Grundkapitals einer Pensionskasse direkt oder indirekt zu halten, hat dies zuvor der FMA unter Angabe des Betrages dieser Beteiligung schriftlich anzuzeigen.
+(2) Wer beabsichtigt, seine Beteiligung im Ausmaß von wenigstens 10 vH an einer Pensionskasse derart zu erhöhen, daß die Grenzen von 20 vH, 33 vH oder 50 vH des Kapitals erreicht oder überschritten werden, oder die Pensionskasse zu seinem Tochterunternehmen zu machen, hat dies zuvor der FMA schriftlich anzuzeigen.
+(3) Die FMA hat innerhalb von drei Monaten nach einer Anzeige gemäß Abs. 1 oder 2 die beabsichtigte Beteiligung zu untersagen, wenn die in § 9 Z 2 und 3 genannten Voraussetzungen nicht vorliegen. Wird die Beteiligung nicht untersagt, so kann die FMA eine Frist vorschreiben, innerhalb der die in Abs. 1 und 2 genannten Absichten verwirklicht werden dürfen.
 (4) Die Meldepflichten gemäß Abs. 1 und 2 gelten in gleicher Weise für die beabsichtigte Aufgabe einer Beteiligung im Sinne von Abs. 1 und für die beabsichtigte Unterschreitung der in Abs. 2 genannten Grenzen für Beteiligungen an einer Pensionskasse.
-(5) Besteht die Gefahr, daß der durch Eigentümer, die zu mehr als 10 vH direkt oder indirekt an der Pensionskasse beteiligt sind, ausgeübte Einfluß den im Interesse einer soliden und umsichtigen Führung der Pensionskasse zu stellenden Ansprüchen nicht genügt, so hat der Bundesminister für Finanzen die zur Abwehr dieser Gefahr oder zur Beendigung eines solchen Zustandes erforderlichen Maßnahmen zu ergreifen. Solche Maßnahmen sind insbesondere:
+(5) Besteht die Gefahr, daß der durch Eigentümer, die zu mehr als 10 vH direkt oder indirekt an der Pensionskasse beteiligt sind, ausgeübte Einfluß den im Interesse einer soliden und umsichtigen Führung der Pensionskasse zu stellenden Ansprüchen nicht genügt, so hat die FMA die zur Abwehr dieser Gefahr oder zur Beendigung eines solchen Zustandes erforderlichen Maßnahmen zu ergreifen. Solche Maßnahmen sind insbesondere:
 - 1. Maßnahmen gemäß § 33 Abs. 4 oder
 - 2. Sanktionen gegen die Mitglieder des Vorstandes gemäß § 33 Abs. 6 Z 2 oder
 - 3. die Stellung des Antrages bei dem für den Sitz der Pensionskasse zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof auf Anordnung des Ruhens der Stimmrechte für jene Aktien, die von den betreffenden Aktionären gehalten werden,
   - a) für die Dauer dieser Gefahr, wobei deren Ende vom Gerichtshof festzustellen ist, oder
   - b) bis zum Erwerb dieser Aktien durch Dritte nach erfolgter Nichtuntersagung gemäß Abs. 3;
 der Gerichtshof entscheidet im Verfahren außer Streitsachen.
-(6) Der Bundesminister für Finanzen hat geeignete Maßnahmen, insbesondere gemäß Abs. 5 Z 1 und 2, gegen die in den Abs. 1 und 2 genannten Aktionäre zu ergreifen, wenn sie ihren Anzeigeverpflichtungen nicht nachkommen oder wenn sie eine Beteiligung entgegen einer Untersagung gemäß Abs. 3 oder außerhalb einer gemäß dieser Bestimmung gesetzten Frist erwerben. Die Stimmrechte für jene Aktien, die von den betreffenden Aktionären gehalten werden, ruhen
-- 1. bis zur Feststellung des Bundesministers für Finanzen, daß der Erwerb der Beteiligung gemäß Abs. 3 nicht untersagt wird oder
-- 2. bis zur Feststellung des Bundesministers für Finanzen, daß der Grund für die erfolgte Untersagung nicht mehr besteht.
-(7) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 5, so hat er gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 9 Z 2 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 6 hat der Bundesminister für Finanzen unverzüglich beim gemäß Abs. 5 zuständigen Gerichtshof die Bestellung eines Treuhänders zu beantragen, sobald ihm bekannt wird, daß die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Die Pensionskasse und die betreffenden Aktionäre haften dafür zur ungeteilten Hand. Gegen Beschlüsse, mit denen die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
+(6) Die FMA hat geeignete Maßnahmen, insbesondere gemäß Abs. 5 Z 1 und 2, gegen die in den Abs. 1 und 2 genannten Aktionäre zu ergreifen, wenn sie ihren Anzeigeverpflichtungen nicht nachkommen oder wenn sie eine Beteiligung entgegen einer Untersagung gemäß Abs. 3 oder außerhalb einer gemäß dieser Bestimmung gesetzten Frist erwerben. Die Stimmrechte für jene Aktien, die von den betreffenden Aktionären gehalten werden, ruhen
+- 1. bis zur Feststellung der FMA, daß der Erwerb der Beteiligung gemäß Abs. 3 nicht untersagt wird oder
+- 2. bis zur Feststellung der FMA, daß der Grund für die erfolgte Untersagung nicht mehr besteht.
+(7) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 5, so hat er gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 9 Z 2 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 6 hat die FMA unverzüglich beim gemäß Abs. 5 zuständigen Gerichtshof die Bestellung eines Treuhänders zu beantragen, sobald ihr bekannt wird, dass die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Die Pensionskasse und die betreffenden Aktionäre haften dafür zur ungeteilten Hand. Gegen Beschlüsse, mit denen die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 (8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 92 Börsegesetz anzuwenden.
 
 ## § 7
@@ -116,7 +116,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (3) Abs. 1 ist auf Veranlagungs- und Risikogemeinschaften mit Nachschußpflicht nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12088332","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40026600","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
 
 **Konzession**
 § 8. (1) Der Betrieb einer Pensionskasse bedarf der Konzession des Bundesministers für Finanzen. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden.
@@ -154,19 +154,19 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 15. kein Mitglied des Vorstandes einer überbetrieblichen Pensionskasse einen anderen Hauptberuf außerhalb des Pensionskassen-, Bank- oder Versicherungswesens sowie der Pensionsvorsorgeberatung ausübt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12088334","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40020973","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-§ 10. (1) Der Bundesminister für Finanzen hat die Konzession zurückzunehmen,
+§ 10. (1) Die FMA hat die Konzession zurückzunehmen,
 - 1. wenn der Geschäftsbetrieb, auf den sie sich bezieht, nicht innerhalb von zwei Jahren nach Konzessionserteilung aufgenommen wurde;
 - 2. wenn die Pensionskasse nicht binnen zwei Jahren nach Konzessionserteilung für mindestens 1 000 Anwartschafts- und Leistungsberechtigte tätig ist;
 - 3. wenn sie durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder sonstwie erschlichen worden ist;
 - 4. wenn die Pensionskasse ihre Verpflichtungen gegenüber den Anwartschafts- und Leistungsberechtigten nicht erfüllt;
 - 5. wenn die Voraussetzungen des § 33 Abs. 6 Z 3 vorliegen.
-(2) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt gesellschaftsrechtlich wie ein Auflösungsbeschluß der Pensionskasse, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Pensionskassengeschäfte als Unternehmensgegenstand aufgegeben werden und die Firma nicht entsprechend dem § 42 geändert wird. Der Bundesminister für Finanzen hat eine Ausfertigung dieses Bescheides dem Registergericht zuzustellen; der Bescheid ist in das Firmenbuch einzutragen.
-(3) Das Gericht hat auf Antrag der Finanzprokuratur, die vom Bundesminister für Finanzen in Anspruch zu nehmen ist, Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist der Bundesminister für Finanzen der Ansicht, daß die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat er im Wege der Finanzprokuratur bei dem für den Sitz der Pensionskasse zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
+(2) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt gesellschaftsrechtlich wie ein Auflösungsbeschluß der Pensionskasse, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Pensionskassengeschäfte als Unternehmensgegenstand aufgegeben werden und die Firma nicht entsprechend dem § 42 geändert wird. Die FMA hat eine Ausfertigung dieses Bescheides dem Registergericht zuzustellen; der Bescheid ist in das Firmenbuch einzutragen.
+(3) Das Gericht hat auf Antrag der FMA Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist die FMA der Ansicht, dass die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat sie bei dem für den Sitz der Pensionskasse zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12088335","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40020975","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 11. (1) Die Konzession erlischt
 - 1. mit ihrer Zurücklegung;
@@ -174,11 +174,11 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 3. mit der Eröffnung des Konkursverfahrens über das Vermögen einer Pensionskasse;
 - 4. mit der Eintragung der Verschmelzung der Pensionskasse mit einer anderen Pensionskasse oder der Eintragung der Umwandlung einer Pensionskasse auf eine andere Pensionskasse in das Firmenbuch;
 - 5. bei Eintritt einer auflösenden Bedingung (§ 8 Abs. 1).
-(2) Das Erlöschen der Konzession ist vom Bundesminister für Finanzen durch Bescheid festzustellen. § 10 Abs. 2 und 3 gelten sinngemäß.
+(2) Das Erlöschen der Konzession ist von der FMA durch Bescheid festzustellen. § 10 Abs. 2 und 3 gelten sinngemäß.
 (3) Die Zurücklegung der Konzession gemäß Abs. 1 Z 1 ist nur wirksam, wenn sie schriftlich erfolgt und zuvor sämtliche Pensionskassengeschäfte abgewickelt worden sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12088336","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40020977","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Veranlagungs- und Risikogemeinschaft**
 § 12. (1) Die Anwartschafts- und Leistungsberechtigten einer Pensionskasse bilden hinsichtlich der versicherungstechnischen Risiken und der Veranlagungsrisiken grundsätzlich eine Gemeinschaft (Veranlagungs- und Risikogemeinschaft).
@@ -192,7 +192,7 @@ Abs. 3 letzter Satz ist auf die Fälle des Abs. 4 nicht anzuwenden. Die Beschrä
 (5) Sowohl die Trennung als auch die Zusammenlegung von Veranlagungs- und Risikogemeinschaften darf nur mit Wirksamkeit zum Bilanzstichtag und nur dann erfolgen, wenn
 - 1. bei Trennung einer Veranlagungs- und Risikogemeinschaft mindestens eine der betroffenen Veranlagungs- und Risikogemeinschaften weiterhin für mindestens 1 000 Anwartschafts- und Leistungsberechtigte geführt wird und
 - 2. der Prüfaktuar bestätigt, daß dadurch die Belange der Anwartschafts- und Leistungsberechtigten nicht beeinträchtigt werden und die Verpflichtungen aus den Pensionskassenverträgen weiterhin als dauernd erfüllbar anzusehen sind.
-Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist dem Bundesminister für Finanzen unter Anschluß der Bestätigung des Prüfaktuars gemäß Z 2 unverzüglich anzuzeigen.
+Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist der FMA unter Anschluß der Bestätigung des Prüfaktuars gemäß Z 2 unverzüglich anzuzeigen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12076912","since":"1990-07-01"} -->
@@ -211,7 +211,7 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
 (4) Bei Eintragungen des Eigentums in das Grundbuch ist auf Ansuchen der Pensionskasse ersichtlich zu machen, welcher Veranlagungs- und Risikogemeinschaft der Vermögenswert gewidmet ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12088337","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 15","id":"NOR40020978","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Pensionskassenvertrag**
 § 15. (1) Der Pensionskassenvertrag ist zwischen der Pensionskasse und dem beitretenden Arbeitgeber abzuschließen. Darin sind entsprechend dem Kollektivvertrag, der Betriebsvereinbarung oder der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz die Ansprüche der Anwartschafts- und Leistungsberechtigten auf Leistungen der Pensionskasse zu regeln.
@@ -242,7 +242,7 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
 - 4. Zahlungsweise und Fälligkeit allfälliger Beitragszahlungen;
 - 5. Zahlungsweise und Fälligkeit der Leistungen.
 Änderungen des Pensionskassenvertrages und der Betriebsvereinbarung in der Mustervereinbarung sind unzulässig und rechtsunwirksam. Eine zwischen der Pensionskasse und dem Arbeitnehmer abgeschlossene Vereinbarung erlischt, sobald der Arbeitgeber seine Zahlungen wieder aufnimmt und der Arbeitnehmer dann noch in einem Arbeitsverhältnis zum Arbeitgeber steht.
-(4) Entspricht ein Pensionskassenvertrag nicht den Vorschriften dieses Bundesgesetzes oder den Vorschriften des § 3 des Betriebspensionsgesetzes, so hat der Bundesminister für Finanzen die Pensionskasse mit der Verbesserung des Vertrages zu beauftragen; kommt die Pensionskasse diesem Auftrag binnen längstens sechs Monaten nicht nach, so ist der Pensionskassenvertrag nichtig.
+(4) Entspricht ein Pensionskassenvertrag nicht den Vorschriften dieses Bundesgesetzes oder den Vorschriften des § 3 des Betriebspensionsgesetzes, so hat die FMA die Pensionskasse mit der Verbesserung des Vertrages zu beauftragen; kommt die Pensionskasse diesem Auftrag binnen längstens sechs Monaten nicht nach, so ist der Pensionskassenvertrag nichtig.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40014392","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -307,7 +307,7 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 § 19a. Die Gebietskrankenkassen sind verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40010118","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
+<!-- {"label":"§ 20","id":"NOR40020980","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Geschäftsplan**
 § 20. (1) Die Pensionskasse hat einen Geschäftsplan zu erstellen. Versicherungstechnische Risiken, die die Pensionskasse auf Grund des Geschäftsplanes nicht selbst tragen kann, sind über Versicherungsunternehmen abzudecken.
@@ -321,15 +321,15 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 - 7. die Formeln für die Berechnung des Mindestertrages gemäß § 2 Abs. 2;
 - 8. die Formeln für die Berechnung der zugeordneten Vermögensteile gemäß § 17 Abs. 4.
 (3) Die Kostenzuschläge im Sinne des Abs. 2 Z 3 haben angemessen und marktüblich zu sein.
-(4) Der Geschäftsplan sowie jede Änderung des Geschäftsplanes bedürfen der Bestätigung durch den Prüfaktuar und der Bewilligung des Bundesministers für Finanzen. Der Prüfaktuar darf den Geschäftsplan nur bestätigen, wenn dieser den anerkannten Regeln der Versicherungsmathematik entspricht. Die Bewilligung des Bundesministers für Finanzen ist zu versagen, wenn die Belange der Anwartschafts- und Leistungsberechtigten nicht ausreichend gewahrt, insbesondere die Verpflichtungen aus den Pensionskassenverträgen nicht als dauernd erfüllbar anzusehen sind.
-(5) Der Bundesminister für Finanzen kann unter Beachtung der anerkannten Regeln der Versicherungsmathematik Kriterien für die Führung der geschäftsplanmäßigen Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten durch Verordnung festsetzen. Bei Erlassung dieser Verordnung hat er
+(4) Der Geschäftsplan sowie jede Änderung des Geschäftsplanes bedürfen der Bestätigung durch den Prüfaktuar und der Bewilligung der FMA. Der Prüfaktuar darf den Geschäftsplan nur bestätigen, wenn dieser den anerkannten Regeln der Versicherungsmathematik entspricht. Die Bewilligung der FMA ist zu versagen, wenn die Belange der Anwartschafts- und Leistungsberechtigten nicht ausreichend gewahrt, insbesondere die Verpflichtungen aus den Pensionskassenverträgen nicht als dauernd erfüllbar anzusehen sind.
+(5) Die FMA kann unter Beachtung der anerkannten Regeln der Versicherungsmathematik Kriterien für die Führung der geschäftsplanmäßigen Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten durch Verordnung festsetzen. Bei Erlassung dieser Verordnung hat sie
 - 1. auf das Erfordernis einer ausreichenden Dotierung dieser Rückstellung, durch die eine kostenfreie Auszahlung der Leistungen gewährleistet sein wird,
 - 2. auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und
 - 3. auf das Interesse der Anwartschafts- und Leistungsberechtigten
 Bedacht zu nehmen.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR12088342","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 20a","id":"NOR40020982","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Aktuar**
 § 20a. (1) Die Pensionskasse hat mindestens einen versicherungsmathematischen Sachverständigen (Aktuar) zu bestellen, der die Erstellung des Geschäftsplanes vorzunehmen oder zu leiten und dessen Einhaltung zu überwachen hat. Soll zum versicherungsmathematischen Sachverständigen ein Mitglied des Vorstandes der Pensionskasse bestellt werden, so obliegt die Bestellung dem Aufsichtsrat.
@@ -337,12 +337,12 @@ Bedacht zu nehmen.
 - 1. der Aktuar einen Tatbestand im Sinne des § 13 Abs. 1 bis 6 GewO 1994 erfüllt;
 - 2. gegen den Aktuar eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung eingeleitet worden ist, bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 3. der Aktuar die zur Erfüllung seiner Aufgaben erforderlichen theoretischen und praktischen versicherungsmathematischen Kenntnisse nicht besitzt oder keine ausreichende Berufserfahrung nachweisen kann.
-(3) Hat nicht mindestens ein Aktuar seinen ordentlichen Wohnsitz im Inland, so hat die Pensionskasse dem Bundesministerium für Finanzen einen inländischen Zustellungsbevollmächtigten namhaft zu machen. Zumindest ein Aktuar muß die deutsche Sprache beherrschen.
-(4) Die Pensionskasse hat jede Bestellung eines Aktuars dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen, der dies binnen eines Monats untersagen kann.
+(3) Hat nicht mindestens ein Aktuar seinen ordentlichen Wohnsitz im Inland, so hat die Pensionskasse der FMA einen inländischen Zustellungsbevollmächtigten namhaft zu machen. Zumindest ein Aktuar muß die deutsche Sprache beherrschen.
+(4) Die Pensionskasse hat jede Bestellung eines Aktuars der FMA unverzüglich schriftlich anzuzeigen, die dies binnen eines Monats untersagen kann.
 (5) Der Aktuar hat seine Tätigkeit unter Beachtung der für seine Tätigkeit maßgeblichen gesetzlichen Vorschriften und aller Fachgrundsätze nach den anerkannten Regeln der Versicherungsmathematik auszuüben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40020984","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40020987","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Prüfaktuar**
 § 21. (1) Die Pensionskasse hat zur versicherungsmathematischen Überprüfung einen unabhängigen versicherungsmathematischen Sachverständigen (Prüfaktuar) zu bestellen. Die Bestellung obliegt dem Aufsichtsrat.
@@ -555,29 +555,29 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (3) Die Einladungen zur Hauptversammlung sind mindestens zwei Wochen vor dem Stichtag gemäß Abs. 1, spätestens zwei Wochen vor der Hauptversammlung, im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen. Ist eine Wahl der Vertreter der Anwartschafts- und Leistungsberechtigten in den Aufsichtsrat vorgesehen, ist dies in der Einladung zur Hauptversammlung bekanntzugeben. Darüber hinaus ist der jeweils zuständige Betriebsrat (§ 27 Abs. 5 Z 3) mindestens zwei Wochen vor dem Stichtag gemäß Abs. 1, spätestens aber zwei Wochen vor der Hauptversammlung schriftlich einzuladen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12088352","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 30","id":"NOR40020992","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Jahresabschluß und Rechenschaftsbericht**
 § 30. (1) Das Geschäftsjahr der Pensionskassen und der Veranlagungs- und Risikogemeinschaften ist das Kalenderjahr.
 (2) Für die Rechnungslegung der Pensionskassen gelten die Vorschriften des HGB, soweit dieses Bundesgesetz nichts anderes bestimmt.
 (3) Neben der Bilanz und der Gewinn- und Verlustrechnung der Pensionskasse, in der die Vermögensgegenstände, Schulden, Erträge und Aufwendungen sämtlicher Veranlagungs- und Risikogemeinschaften einer Pensionskasse in zusammengefaßter Form enthalten sind, ist für jede Veranlagungs- und Risikogemeinschaft ein Rechenschaftsbericht aufzustellen. Der Rechenschaftsbericht ist vom Abschlußprüfer der Pensionskasse zu prüfen.
-(4) Die Bilanz sowie die Gewinn- und Verlustrechnung der Pensionskasse sind entsprechend der Gliederung der in der Anlage 1 enthaltenen Formblätter aufzustellen. Der Rechenschaftsbericht der Veranlagungs- und Risikogemeinschaft ist entsprechend der Gliederung der in der Anlage 2 enthaltenen Formblätter aufzustellen. Der Jahresabschluß und der Rechenschaftsbericht sind so rechtzeitig aufzustellen, daß die Vorlagefrist des § 30a Abs. 1 eingehalten wird. Der Bundesminister für Finanzen kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften oder die Interessen der Anwartschafts- und Leistungsberechtigten dies erfordern.
+(4) Die Bilanz sowie die Gewinn- und Verlustrechnung der Pensionskasse sind entsprechend der Gliederung der in der Anlage 1 enthaltenen Formblätter aufzustellen. Der Rechenschaftsbericht der Veranlagungs- und Risikogemeinschaft ist entsprechend der Gliederung der in der Anlage 2 enthaltenen Formblätter aufzustellen. Der Jahresabschluß und der Rechenschaftsbericht sind so rechtzeitig aufzustellen, daß die Vorlagefrist des § 30a Abs. 1 eingehalten wird. Die FMA kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften oder die Interessen der Anwartschafts- und Leistungsberechtigten dies erfordern.
 (5) Die mit römischen Zahlen versehenen Posten der Bilanz, Gewinn- und Verlustrechnung sowie des Rechenschaftsberichtes sind auch anzuführen, wenn sie keinen Betrag ausweisen. Die Aufnahme weiterer, mit römischen Zahlen versehenen Posten ist nicht zulässig. Im Formblatt B der Anlage 2 brauchen die entsprechenden Beträge des vorangegangenen Geschäftsjahres nicht angegeben werden.
 (6) Der Abschlußprüfer hat diejenigen Teile des Prüfungsberichtes über den Jahresabschluß, die sich auf die Posten Aktiva, Pos. D. und Passiva, Pos. F. der Anlage 1, Formblatt A, sowie auf Pos. I. der Anlage 1, Formblatt B, beziehen, gesondert und aufgeteilt bei den jeweiligen Veranlagungs- und Risikogemeinschaften zu erläutern. Eine gesonderte Erläuterung der die Veranlagungs- und Risikogemeinschaften betreffenden Posten hat im Prüfungsbericht über die Bilanz und die Gewinn- und Verlustrechnung zu unterbleiben.
-(7) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungs- und Risikogemeinschaft keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zu bestätigen: „Die Buchführung und der Abschluß entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungs- und Risikogemeinschaft.“
+(7) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungs- und Risikogemeinschaft keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zu bestätigen: „Die Buchführung und der Abschluß entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungs- und Risikogemeinschaft.``
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12088353","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 30a","id":"NOR40020993","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-§ 30a. (1) Der geprüfte Jahresabschluß der Pensionskasse, die geprüften Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften und der Prüfungsbericht über den Jahresabschluß und die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank vorzulegen.
+§ 30a. (1) Der geprüfte Jahresabschluß der Pensionskasse, die geprüften Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften und der Prüfungsbericht über den Jahresabschluß und die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank vorzulegen.
 (2) Die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind den Mitgliedern des Aufsichtsrates der Pensionskasse sowie für die jeweilige Veranlagungs- und Risikogemeinschaft auf Verlangen den beitragleistenden Arbeitgebern oder den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung der Rechenschaftsberichte.
 (3) Für die Offenlegung für Pensionskassen gilt folgendes:
 - 1. Die offenzulegende Bilanz braucht nur die mit Buchstaben und römischen Zahlen bezeichneten Posten zu enthalten und
 - 2. der offenzulegende Anhang braucht nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1, 2 und 5, § 226 Abs. 1, § 236 Z 1 und 3 und § 239 Abs. 1 Z 1 und Abs. 2 HGB zu enthalten.
-(4) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von den Pensionskassen Auskünfte einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen. Sie hat dem Bundesminister für Finanzen den jederzeitigen automationsunterstützten Zugriff auf die von ihr erhobenen und verarbeiteten Daten über Pensionskassen zu ermöglichen.
+(4) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von den Pensionskassen Auskünfte einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen. Sie hat der FMA den jederzeitigen automationsunterstützten Zugriff auf die von ihr erhobenen und verarbeiteten Daten über Pensionskassen zu ermöglichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40020994","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40020995","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Abschlußprüfer**
 § 31. (1) Zu Abschlussprüfern von Pensionskassen dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden. Ausschließunggründe liegen neben den in § 271 HGB normierten Ausschließungsgründen insbesondere dann vor, wenn der Abschlussprüfer schon in den dem zu prüfenden Geschäftsjahr vorhergehenden sechs Geschäftsjahren die Pensionskasse als Abschlussprüfer geprüft hat; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person durchgeführt wird, auch für den Prüfungsleiter und diejenige Person, die den Bestätigungsvermerk unterfertigt hat.
@@ -600,35 +600,35 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (3) Die interne Revision betreffende Verfügungen müssen von mindestens zwei Mitgliedern des Vorstandes gemeinsam getroffen werden. Die interne Revision hat allen Mitgliedern des Vorstandes zu berichten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12088356","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 33","id":"NOR40020996","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Aufsicht**
-§ 33. (1) Die Pensionskassen unterliegen der Aufsicht des Bundesministers für Finanzen.
-(2) Der Bundesminister für Finanzen hat die Einhaltung der Bestimmungen dieses Bundesgesetzes zu überwachen. Dabei hat er auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen.
-(3) Zur Erfüllung der ihm gemäß Abs. 1 und 2 obliegenden Aufgaben kann der Bundesminister für Finanzen unbeschadet der ihm auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse
-- 1. von den Pensionskassen die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Pensionskassen und ihren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger der Pensionskassen Einsicht nehmen und durch Abschlußprüfer, Prüfaktuare sowie sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen;
-- 2. von den Abschlußprüfern und von den Prüfaktuaren Prüfungsberichte und Auskünfte einholen;
+§ 33. (1) Die Pensionskassen unterliegen der Aufsicht der FMA.
+(2) Die FMA hat die Einhaltung der Bestimmungen dieses Bundesgesetzes zu überwachen. Dabei hat sie auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen.
+(3) Zur Erfüllung der ihr gemäß Abs. 1 und 2 obliegenden Aufgaben kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse
+- 1. von den Pensionskassen die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Pensionskassen und ihren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger der Pensionskassen Einsicht nehmen und durch Abschlussprüfer, Prüfaktuare sowie sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen;
+- 2. von den Abschlussprüfern und von den Prüfaktuaren Prüfungsberichte und Auskünfte einholen und diesen die erforderlichen Auskünfte erteilen; weiters kann sie von dem gemäß Abs. 4 Z 2 bestellten Regierungskommissär alle erforderlichen Auskünfte einholen und diesem erteilen;
 - 3. eigene Prüfer beauftragen;
 - 4. einen Prüfaktuar bestellen, wenn die Pensionskasse ihrer Verpflichtung zur Bestellung eines Prüfaktuars nicht nachkommt.
-(4) Bei Gefahr für die Erfüllung der Verpflichtungen der Pensionskasse kann der Bundesminister für Finanzen zur Abwendung dieser Gefahr befristete Maßnahmen durch Bescheid anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Er kann durch Bescheid insbesondere
-- 1. den Mitgliedern des Vorstands der Pensionskasse unter gleichzeitiger Verständigung des zur Bestellung des Vorstands zuständigen Organs die Geschäftsführung ganz oder teilweise untersagen; das zuständige Organ hat binnen eines Monats die entsprechende Anzahl von Vorstandsmitgliedern neu zu bestellen; die Bestellung bedarf zu ihrer Rechtswirksamkeit der Zustimmung des Bundesministers für Finanzen, die zu versagen ist, wenn die neu bestellten Vorstände nicht geeignet scheinen, eine Abwendung der obigen Gefahr herbeiführen zu können;
+(4) Bei Gefahr für die Erfüllung der Verpflichtungen der Pensionskasse kann die FMA zur Abwendung dieser Gefahr befristete Maßnahmen durch Bescheid anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Sie kann durch Bescheid insbesondere
+- 1. den Mitgliedern des Vorstands der Pensionskasse unter gleichzeitiger Verständigung des zur Bestellung des Vorstands zuständigen Organs die Geschäftsführung ganz oder teilweise untersagen; das zuständige Organ hat binnen eines Monats die entsprechende Anzahl von Vorstandsmitgliedern neu zu bestellen; die Bestellung bedarf zu ihrer Rechtswirksamkeit der Zustimmung der FMA, die zu versagen ist, wenn die neu bestellten Vorstände nicht geeignet scheinen, eine Abwendung der obigen Gefahr herbeiführen zu können;
 - 2. eine fachkundige Aufsichtsperson (Regierungskommissär) bestellen, die dem Berufsstand der Rechtsanwälte oder der Wirtschaftstreuhänder angehört, und der alle Rechte des Abs. 3 Z 1 und 2 zustehen; die Aufsichtsperson hat
   - a) der Pensionskasse alle Geschäfte zu untersagen, die geeignet sind, die obige Gefahr zu vergrößern und
   - b) im Falle, daß der Pensionskasse die Fortführung der Geschäfte ganz oder teilweise untersagt wurde, einzelne Geschäfte zu erlauben, die die obige Gefahr nicht vergrößern;
 - 3. Kapitalherabsetzungen oder Gewinnausschüttungen ganz oder teilweise untersagen;
 - 4. die Fortführung des Geschäftsbetriebes ganz oder teilweise untersagen.
-(5) Der Bundesminister für Finanzen hat vom Österreichischen Rechtsanwaltskammertag und von der Kammer der Wirtschaftstreuhänder Meldungen über geeignete Regierungskommissäre einzuholen. Ist ein Regierungskommissär nach Abs. 4 Z 2 zu bestellen und ist keine Bestellung auf Grund dieser Meldung möglich, so hat der Bundesminister für Finanzen die nach dem Sitz der Pensionskasse zuständige Rechtsanwaltskammer oder die Kammer der Wirtschaftstreuhänder zu benachrichtigen, damit diese einen fachlich geeigneten Rechtsanwalt oder Wirtschaftstreuhänder als Regierungskommissär namhaft machen. Bei Gefahr im Verzug kann der Bundesminister für Finanzen
-- 1. einen Beamten des Bundesministeriums für Finanzen,
-- 2. einen Vertragsbediensteten des Bundesministeriums für Finanzen,
-- 3. einen Rechtsanwalt oder
-- 4. einen Wirtschaftstreuhänder
-vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftstreuhänders nach dem ersten Satz außer Kraft.
-(6) Liegt eine Konzessionsvoraussetzung gemäß § 9 nach Erteilung der Konzession nicht mehr vor oder verletzt eine Pensionskasse Bestimmungen dieses Bundesgesetzes, einer auf Grund dieses Bundesgesetzes erlassenen Verordnung, des Pensionskassenvertrages oder eines Bescheides des Bundesministers für Finanzen (Pensionskassenaufsicht), so hat der Bundesminister für Finanzen
+(4a) Die FMA kann auf Antrag der gemäß Abs. 4 Z 2 oder Abs. 5 bestellten Aufsichtsperson (Regierungskommissär) einen Stellvertreter bestellen, wenn und so lange dies aus wichtigen Gründen, insbesondere wegen vorübergehender Verhinderung der Aufsichtsperson, erforderlich ist. Für die Bestellung des Stellvertreters sowie dessen Rechte und Pflichten finden die für die Aufsichtsperson geltenden Bestimmungen Anwendung. Die Aufsichtsperson (Regierungskommissär) kann sich mit Genehmigung der FMA zur Erfüllung ihrer Aufgaben fachlich geeigneter Personen bedienen, soweit dies nach Umfang und Schwierigkeit der Aufgaben erforderlich ist. Die Genehmigung der FMA hat diese Personen namentlich zu benennen und ist auch der Pensionskasse zuzustellen. Diese Personen handeln auf Weisung und im Namen der Aufsichtsperson (Regierungskommissär) oder ihres Stellvertreters.
+(5) Die FMA hat vom Österreichischen Rechtsanwaltskammertag und von der Kammer der Wirtschaftstreuhänder Meldungen über geeignete Regierungskommissäre einzuholen. Ist ein Regierungskommissär nach Abs. 4 Z 2 oder ein Stellvertreter nach Abs. 4a zu bestellen und ist keine Bestellung auf Grund dieser Meldung möglich, so hat die FMA die nach dem Sitz der Pensionskasse zuständige Rechtsanwaltskammer oder die Kammer der Wirtschaftstreuhänder zu benachrichtigen, damit diese einen fachlich geeigneten Rechtsanwalt oder Wirtschaftsprüfer als Regierungskommissär namhaft machen. Bei Gefahr im Verzug kann die FMA
+- 1. einen Rechtsanwalt oder
+- 2. einen Wirtschaftsprüfer
+vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftsprüfers nach dem ersten Satz außer Kraft.
+(6) Liegt eine Konzessionsvoraussetzung gemäß § 9 nach Erteilung der Konzession nicht mehr vor oder verletzt eine Pensionskasse Bestimmungen dieses Bundesgesetzes, einer auf Grund dieses Bundesgesetzes erlassenen Verordnung, des Pensionskassenvertrages oder eines Bescheides der FMA (Pensionskassenaufsicht), so hat die FMA
 - 1. der Pensionskasse unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Erfüllung ihrer Aufgaben und im Interesse der Leistungsberechtigten angemessen ist;
 - 2. im Wiederholungs- oder Fortsetzungsfall den Mitgliedern des Vorstandes der Pensionskasse die Geschäftsführung ganz oder teilweise zu untersagen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit der Pensionskasse nicht sicherstellen können.
-(7) Dem Regierungskommissär ist nach Beendigung seiner Tätigkeit von der Aufsichtsbehörde eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen steht.
-(8) Die dem Bund durch Maßnahmen nach den Abs. 3, 4 und 7 entstehenden Kosten sind von der betroffenen Pensionskasse zu ersetzen.
+(7) Dem Regierungskommissär ist von der FMA eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und den Aufwendungen hiefür steht. Der Regierungskommissär ist zur Rechnungslegung über das jeweils vorangegangene Quartal sowie nach Beendigung seiner Tätigkeit berechtigt. Die FMA hat die Vergütung unverzüglich nach Rechnungsprüfung zu leisten.
+(8) Die FMA ist zur Information der Öffentlichkeit berechtigt, von ihr getroffene Maßnahmen nach Abs. 4, 5 und 6 durch Abdruck im ,Amtsblatt zur Wiener Zeitung` oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder im Internet bekannt zu machen. Veröffentlichungen von Maßnahmen nach Abs. 6 Z 1 sind jedoch nur vorzunehmen, wenn dies nach Art und Schwere des Verstoßes zur Information der Öffentlichkeit erforderlich ist. Diese Veröffentlichungsmaßnahmen können alternativ oder kumulativ getroffen werden.
+(9) Die Pensionskassen haben unverzüglich alle auf Grund der in § 33 Abs. 2 genannten Bestimmungen ergangenen Bescheide der FMA dem Vorsitzenden des Aufsichtsorgans zur Kenntnis zu bringen.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR12088357","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -650,8 +650,20 @@ verlangen.
 **Staatskommissär**
 § 34. Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes bei jeder Pensionskasse einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 KWG ist mit Ausnahme von Abs. 1 erster Satz anzuwenden.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR40020997","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+
+**Kosten**
+§ 35. (1) Die Zuordnung der Kosten der Pensionskassenaufsicht zu den konzessionierten Pensionskassen (§ 8) hat innerhalb des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 Finanzmarktaufsichtsbehördengesetz (FMABG) nach folgenden Kriterien zu erfolgen:
+- 1. 25 vH der Gesamtkosten des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 FMABG sind von den konzessionierten Pensionskassen zu gleichen Teilen zu tragen;
+- 2. 25 vH der Gesamtkosten des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 FMABG sind von den konzessionierten Pensionskassen im Verhältnis der Anzahl der von einer Pensionskasse geführten
+Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Risikogemeinschaften aller Pensionskassen zu tragen;
+- 3. 25 vH der Gesamtkosten des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 FMABG sind von den konzessionierten Pensionskassen im Verhältnis der Anzahl der Anwartschafts- und Leistungsberechtigten einer Pensionskasse zur Gesamtanzahl der Anwartschafts- und Leistungsberechtigten aller Pensionskassen zu tragen;
+- 4. 25 vH der Gesamtkosten des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 FMABG sind von den konzessionierten Pensionskassen im Verhältnis der von einer Pensionskasse ausgewiesenen Deckungsrückstellung zur Gesamtsumme der ausgewiesenen Deckungsrückstellungen aller Pensionskassen zu tragen.
+(2) Die Gesamtkosten des Rechnungskreises 4 dürfen 0,8 vT jenes Betrages nicht übersteigen, der sich aus der Summe der laufenden Beiträge für Anwartschaftsberechtigte und der Auszahlung von Alterspensionen, Hinterbliebenenpensionen und Invaliditätspensionen für das jeweilige Geschäftsjahr ergibt.
+
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12088358","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 36","id":"NOR40028180","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
 
 **Anzeigepflichten**
 § 36. (1) Die Pensionskasse hat dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen:
@@ -670,12 +682,12 @@ verlangen.
 (3) Abweichend von Abs. 2 muß bei Veranlagungen gemäß § 25 Abs. 1 Z 1 lit. b sublit. aa und Z 3 in bezug auf im Inland gelegene Grundstücke und Gebäude der Nachweis nur jeweils zum Stichtag 30. Juni erbracht werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12076940","since":"1990-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR40020999","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Insolvenz**
 § 37. (1) Über das Vermögen einer Pensionskasse kann ein Ausgleichsverfahren oder ein Vorverfahren nicht eröffnet werden.
 (2) Im Konkurs einer Pensionskasse findet ein Zwangsausgleich nicht statt.
-(3) Der Antrag auf Eröffnung des Konkurses kann nur vom Bundesminister für Finanzen durch die Finanzprokuratur gestellt werden. § 70 der Konkursordnung ist anzuwenden.
+(3) Der Antrag auf Eröffnung des Konkurses kann nur von der FMA gestellt werden. § 70 der Konkursordnung ist anzuwenden.
 (4) Die einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögenswerte bilden im Konkurs eine Sondermasse (§ 48 Abs. 1 der Konkursordnung).
 (5) Durch die Konkurseröffnung enden die Vertragsverhältnisse aus den Pensionskassenverträgen.
 
@@ -696,29 +708,28 @@ verlangen.
 (3) Soweit die den Anwartschafts- und Leistungsberechtigten aus dem Pensionskassenvertrag zustehenden Ansprüche gemäß Abs. 2 nicht zur Gänze befriedigt werden, gehen sie den übrigen Konkursforderungen vor.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12076943","since":"1990-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR40021000","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Auflösung, Verschmelzung und Umwandlung einer Pensionskasse**
-§ 40. Der Beschluß auf Auflösung, Verschmelzung oder Umwandlung einer Pensionskasse bedarf zu seiner Wirksamkeit der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn eine Übertragung der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte nach § 41 unter Berücksichtigung des volkswirtschaftlichen Interesses an der Funktionsfähigkeit der Pensionskassen sowie deren Sicherheit im Interesse der Anwartschafts- und Leistungsberechtigten durchführbar ist.
+§ 40. Der Beschluß auf Auflösung, Verschmelzung oder Umwandlung einer Pensionskasse bedarf zu seiner Wirksamkeit der Bewilligung der FMA. Die Bewilligung ist zu erteilen, wenn eine Übertragung der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte nach § 41 unter Berücksichtigung des volkswirtschaftlichen Interesses an der Funktionsfähigkeit der Pensionskassen sowie deren Sicherheit im Interesse der Anwartschafts- und Leistungsberechtigten durchführbar ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12088359","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 41","id":"NOR40021001","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-**Übertragung des einer Veranlagungs- und Risikogemeinschaft**
-**zugeordneten Vermögens**
-§ 41. (1) Der Bundesminister für Finanzen hat das einer Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen mittels Bescheid auf eine andere Pensionskasse nach Einholung von deren Zustimmung zu übertragen, wenn
+**Übertragung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens**
+§ 41. (1) Die FMA hat das einer Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen mittels Bescheid auf eine andere Pensionskasse nach Einholung von deren Zustimmung zu übertragen, wenn
 - 1. die Konzession der die Veranlagungs- und Risikogemeinschaft verwaltenden Pensionskasse zurückgenommen wird oder erlischt;
 - 2. der Antrag auf Eröffnung des Konkurses der die Veranlagungs- und Risikogemeinschaft verwaltenden Pensionskasse gemäß § 37 Abs. 3 gestellt wird oder
 - 3. ein Antrag auf Auflösung der Pensionskasse gemäß § 40 bewilligt wird.
 (2) Die Auflösung der Pensionskasse und die Übertragung des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens sind im Amtsblatt zur Wiener Zeitung zu verlautbaren.
 (3) Die Übertragung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens auf eine andere Pensionskasse bewirkt deren Eintritt in alle von der früheren Pensionskasse für die Veranlagungs- und Risikogemeinschaft abgeschlossenen Verträge im Wege der Gesamtrechtsnachfolge.
-(4) Der Bundesminister für Finanzen kann bis zur Durchführung der Übertragung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens dessen provisorische Verwaltung durch eine andere Pensionskasse nach Einholung von deren Zustimmung anordnen, wenn dies im Interesse der Anwartschafts- und Leistungsberechtigten liegt.
+(4) Die FMA kann bis zur Durchführung der Übertragung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens dessen provisorische Verwaltung durch eine andere Pensionskasse nach Einholung von deren Zustimmung anordnen, wenn dies im Interesse der Anwartschafts- und Leistungsberechtigten liegt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12077488","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 42","id":"NOR40021002","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Eintragungen in das Firmenbuch**
-§ 42. Eine Pensionskasse und jede nach den §§ 40 und 41 bewilligungspflichtige Veränderung dürfen in das Firmenbuch nur dann eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder in beglaubigter Abschrift (Kopie) vorliegen. Verfügungen und Beschlüsse über solche Firmenbucheintragungen sind dem Bundesminister für Finanzen zuzustellen.
+§ 42. Eine Pensionskasse und jede nach den §§ 40 und 41 bewilligungspflichtige Veränderung dürfen in das Firmenbuch nur dann eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder in beglaubigter Abschrift (Kopie) vorliegen. Verfügungen und Beschlüsse über solche Firmenbucheintragungen sind der FMA zuzustellen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12076946","since":"1990-07-01"} -->
@@ -740,39 +751,40 @@ verlangen.
 § 45. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1950 vorgesehenen Betrages von 10 000 S der Betrag von 20 000 Euro.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12088360","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 46","id":"NOR40021004","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-§ 46. (1) Wer den Bestimmungen der §§ 43 und 44 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 300 000 S, bei fahrlässiger Begehung mit einer Geldstrafe bis zu 150 000 S zu bestrafen.
+§ 46. (1) Wer den Bestimmungen der §§ 43 und 44 zuwider handelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher
+Begehung mit einer Geldstrafe bis zu 20 000 Euro, bei fahrlässiger
+Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
 (3) Die Verjährungsfrist (§ 31 VStG 1950) beträgt bei Verwaltungsübertretungen nach Abs. 1 ein Jahr.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR12088361","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 46a","id":"NOR40021005","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-§ 46a. (1) Wer als Verantwortlicher (§ 9 VStG)
-einer Pensionskasse
-- 1. gegenüber den Anwartschafts- und Leistungsberechtigten der Informationspflicht gemäß § 18 Abs. 1 auch nach Mahnung nicht nachkommt;
-- 2. dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 18 Abs. 2 auch nach Mahnung nicht nachkommt;
-- 3. die Anzeige der beabsichtigten Bestellung des Prüfaktuars nach § 21 Abs. 3 unterläßt;
-- 4. der Vorlagepflicht gemäß § 30a Abs. 1 nicht fristgerecht nachkommt;
-- 5. die Anzeige der Bestellung des Abschlußprüfers nach § 31 Abs. 2 unterläßt;
-- 6. die unverzügliche Anzeige von in § 36 Abs. 1 Z 11 genannten Sachverhalten an den Bundesminister für Finanzen unterläßt;
+§ 46a. (1) Wer als Verantwortlicher (§ 9 VStG) einer Pensionskasse
+- 1. gegenüber den Anwartschafts- und Leistungsberechtigten der Informationspflicht gemäß § 18 Abs. 1 auch nach Mahnung nicht nachkommt,
+- 2. dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 18 Abs. 2 auch nach Mahnung nicht nachkommt,
+- 3. die Anzeige der beabsichtigten Bestellung des Prüfaktuars nach § 21 Abs. 3 unterlässt,
+- 4. der Vorlagepflicht gemäß § 30a Abs. 1 nicht fristgerecht nachkommt,
+- 5. die Anzeige der Bestellung des Abschlussprüfers nach § 31 Abs. 2 unterlässt,
+- 6. die unverzügliche Anzeige von in § 36 Abs. 1 Z 11 genannten Sachverhalten an die FMA unterlässt,
 - 7. den Veranlagungsvorschriften des § 25 zuwiderhandelt oder
 - 8. Pensionskassengeschäfte durchführt, die nicht dem bewilligten Geschäftsplan entsprechen,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde hinsichtlich der Z 1 bis 6 mit Geldstrafe bis zu 30 000 S, hinsichtlich der Z 7 mit Geldstrafe bis zu 150 000 S und hinsichtlich der Z 8 mit Geldstrafe bis zu 300 000 S zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 bis 6 mit Geldstrafe bis zu 2 000 Euro, hinsichtlich der Z 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer als Prüfaktuar
-- 1. den Prüfbericht nach § 21 Abs. 8 dem Bundesminister für Finanzen nicht fristgerecht übermittelt oder
-- 2. die unverzügliche schriftliche Anzeige von in § 21 Abs. 9 genannten Sachverhalten an den Bundesminister für Finanzen unterläßt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde hinsichtlich der Z 1 mit Geldstrafe bis zu 30 000 S, hinsichtlich der Z 2 mit Geldstrafe bis zu 300 000 S zu bestrafen.
-(3) Wer als Abschlußprüfer die unverzügliche schriftliche Anzeige von in § 31 Abs. 3 genannten Sachverhalten an den Bundesminister für Finanzen unterläßt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
-(4) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank erforderliche Maßnahmen nach § 26 Abs. 2 unterläßt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
-(5) Wer als Arbeitgeber oder als Verantwortlicher (§ 9 VStG) des Arbeitgebers dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 18 Abs. 2 auch nach dessen Mahnung nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 30 000 S zu bestrafen.
+- 1. den Prüfbericht nach § 21 Abs. 8 der FMA nicht fristgerecht übermittelt oder
+- 2. die unverzügliche schriftliche Anzeige von in § 21 Abs. 9 genannten Sachverhalten an die FMA unterlässt,
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 mit Geldstrafe bis zu 2 000 Euro, hinsichtlich der Z 2 mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+(3) Wer als Abschlussprüfer die unverzügliche schriftliche Anzeige von in § 31 Abs. 3 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+(4) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank erforderliche Maßnahmen nach § 26 Abs. 2 unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+(5) Wer als Arbeitgeber oder als Verantwortlicher (§ 9 VStG) des Arbeitgebers dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 18 Abs. 2 auch nach dessen Mahnung nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12076952","since":"1990-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR40021006","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 47. (1) Wer eine Pensionskasse ohne die hiefür erforderliche Berechtigung errichtet oder betreibt, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. Neben der Freiheitsstrafe kann auf eine Geldstrafe bis zu 360 Tagessätzen erkannt werden.
-(2) Der Täter ist nur auf Antrag des Bundesministers für Finanzen zu verfolgen.
+(2) Der Täter ist nur auf Antrag der FMA zu verfolgen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12089068","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -804,7 +816,7 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 (8) Die Übertragung der Ansprüche aus einer Lebens- oder Gruppenrentenversicherung ist nach Abs. 1 zulässig, wobei zum Zeitpunkt der Übertragung die Überweisung zur Gänze zu erfolgen hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40021008","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 49","id":"NOR40021009","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
