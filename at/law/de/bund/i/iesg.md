@@ -322,7 +322,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12117165","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 17a","id":"NOR40007777","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -342,6 +342,7 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (15) § 3c Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (16) § 3a Abs. 1 erster Satz, § 6 Abs. 1 Z 5, § 6 Abs. 2 erster Satz, § 7 Abs. 4 zweiter Satz und § 7 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/1999 treten mit 1. Mai 1999 in Kraft. Sie sind, mit Ausnahme des § 6 Abs. 2 erster Satz und § 7 Abs. 4 zweiter Satz, nicht anzuwenden, wenn der Beschluß über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 vor dem 1. Mai 1999 gefaßt wurde.
 (17) § 13c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 73/1999 tritt mit 1. Mai 1999 in Kraft und ist auch auf zu diesem Zeitpunkt anhängige Rechtsvertretungen im Sinne des § 13c Abs. 1 anzuwenden. Die erstmalige Anpassung nach § 13c Abs. 2 hat für das Kalenderjahr 2000 zu erfolgen.
+(18) § 12 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
