@@ -110,6 +110,65 @@ language_status: "official"
 - 4. ein angemessenes Schmerzengeld und
 - 5. im Fall einer Verunstaltung, durch die das bessere Fortkommen des Verletzten verhindert werden kann, eine angemessene Entschädigung.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12026266","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Haftungshöchstbeträge.
+§ 15. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Tötung und Verletzung von Menschen ist der Höhe nach mit folgenden Beträgen begrenzt:
+1. bei einem Unfall aus dem Betrieb einer Eisenbahn mit Ausnahme
+der Haupt- und Kleinseilbahnen, der Schlepplifte, der
+Oberleitungs-Omnibusbetriebe und der nicht öffentlichen Eisenbahnen
+mit
+einem Kapitalsbetrag von ............... 2 000 000 S
+oder mit einem Rentenbetrag von
+jährlich ................................. 150 000 S
+für den einzelnen Verletzten;
+2. bei einem Unfall aus dem Betrieb einer Haupt- oder
+Kleinseilbahn, eines Schleppliftes, eines
+Oberleitungs-Omnibusbetriebes, einer nicht-öffentlichen Eisenbahn
+oder eines Kraftfahrzeugs einschließlich eines
+Oberleitungs-Kraftfahrzeugs mit
+einem Kapitalbetrag von ................ 2 000 000 S
+oder mit einem Rentbetrag von
+jährlich .................................. 90 000 S
+für den einzelnen Verletzten.
+(2) Treffen Schäden, die mit einem Kapitalsbetrag abzufinden sind, mit Schäden zusammen, für die eine Rente zu gewähren ist, so kürzt sich der im Abs. 1 für die Rente festgesetzte Höchstbetrag um den Hundertsatz, den der zu leistende Kapitalsbetrag vom Kapitalshöchstbetrag ausmacht.
+(3) Im Falle der Tötung oder der Verletzung mehrerer Menschen durch dasselbe Ereignis haftet der Halter eines Kraftfahrzeugs insgesamt nur bis zu den im folgenden genannten Höchstbeträgen. Hierbei bleiben hinsichtlich der einzelnen Verletzten die im Abs. 1 Z. 2 genannten Höchstbeträge unberührt. Übersteigen die mehreren Menschen zu leistenden Ersätze (Abs. 1 Z. 2) die nachstehenden Höchstbeträge, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht. Die Gesamthöchstbeträge sind:
+- 1. für den Halter eines jeden Kraftfahrzeugs das Dreifache der im Abs. 1 Z. 2 genannten Höchstbeträge;
+- 2. für den Halter eines Kraftfahrzeugs, das ausschließlich oder vorwiegend zur Beförderung gefährlicher Güter im Sinne der jeweiligen Interntionalen Ordnung für die Beförderung gefährlicher Güter mit der Eisenbahn (RID) (derzeit BGBl. Nr. 137/1967) bestimmt ist und entsprechend der Gefährlichkeit sowie der Menge der zu befördernden Güter gebaut, ausgerüstet und ausgestattet sein muß, bezüglich des Schadens, der auf die gefährliche Beschaffenheit des Gutes zurückzuführen ist, überdies das Siebenfache der im Abs. 1 Z. 2 genannten Höchstbeträge;
+- 3. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen außer dem Lenkerplatz bezüglich der beförderten Menschen überdies das Dreifache und eines Omnibusses mit mehr als 19 Plätzen außer dem Lenkerplatz bezüglich der beförderten Menschen für je angefangene weitere 5 Plätze zusätzlich das Eineinhalbfache der im Abs. 1 Z. 2 genannten Höchstbeträge. Diese zusätzlichen Beträge gelten auch für den Halter eines Lastkraftwagens, der nach den kraftfahrrechtlichen Vorschriften zur Beförderung von mindestens 8 Menschen außer dem Lenker verwendet werden darf, bezüglich der beförderten Menschen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12026267","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§ 16. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Schäden an Sachen ist der Höhe nach mit folgenden Beträgen begrenzt:
+1. bei einem Unfall aus dem Betrieb einer Eisenbahn mit Ausnahme
+der Haupt- und Kleinseilbahnen, der Schlepplifte, der
+Oberleitungs-Omnibusbetriebe und der nicht-öffentlichen Eisenbahnen
+mit
+einem Betrag von ................... 750 000 S
+2. bei einem Unfall aus dem Betrieb einer Haupt- oder
+Kleinseilbahn, eines Schleppliftes, eines
+Oberleitungs-Omnibusbetriebes, einer nicht-öffentlichen Eisenbahn
+oder eines Kraftfahrzeugs einschließlich eines
+Oberleitungs-Kraftfahrzeugs, mit Ausnahme der in der Z. 3 genannten
+Schäden, mit
+einem Betrag von ................... 450 000 S
+3. bei einem Unfall aus dem Betrieb eines Kraftfahrzeugs, das
+ausschließlich oder vorwiegend zur Beförderung gefährlicher Güter im
+Sinne der jeweiligen Internationalen Ordnung für die Beförderung
+gefährlicher Güter mit der Eisenbahn (RID) (derzeit
+BGBl. Nr. 137/1967) bestimmt ist und entsprechend der Gefährlichkeit
+sowie der Menge der zu befördernden Güter gebaut, ausgerüstet und
+ausgestattet sein muß, bezüglich des Schadens, der auf die
+gefährliche Beschaffenheit des Gutes zurückzuführen ist, überdies
+mit
+einem Betrag von ................... 660 000 S
+in allen diesem Fällen auch dann, wenn durch dasselbe Ereignis
+mehrere Sachen beschädigt werden.
+(2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
+(3) Die im Abs. 1 Z. 1 und 2 vorgesehenen Begrenzungen, ausgenommen die für Kraftfahrzeuge, gelten nicht für Schäden an Liegenschaften.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12026268","since":"1959-06-01"} -->
 
@@ -195,3 +254,14 @@ Aufhebung bisheriger Vorschriften.
 (Anm.: Z 2 bis 7 ÜR zu den Artikeln der Sammelnovelle, BGBl. Nr. 91/1976.)
 - 8. Die Art. XXI Z 1 bis 3, XXIII uns XXX gelten nicht für Unfälle, die sich vor Inkrafttreten dieses Bundesgesetzes ereignet haben.
 (Anm.: Z 9 und 10 ÜR zu den Artikeln der Sammelnovelle, BGBl. Nr. 91/1976.)
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160205","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu den §§ 15 und 16, BGBl. Nr. 48/1959)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 Übergangsrecht zu den sonstigen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989.)
+- 3. Die Art. I Z 4 (§ 970a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
+(Anm.: Z 4 bis 19 Übergangsrecht zu den sonstigen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989.)
