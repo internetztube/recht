@@ -57,23 +57,24 @@ Vom Erfordernis der Erfüllung der Anwartschaft gemäß Z 1 ist abzusehen, wenn 
 (2) Wird der Antrag erst später gestellt, so gebührt das Kinderbetreuungsgeld rückwirkend bis zum Höchstausmaß von sechs Monaten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40021456","since":"2002-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40027377","since":"2002-01-09","amended_by":"BGBl. I Nr. 20/2002"} -->
 
 **Anspruchsdauer**
 § 5. (1) Das Kinderbetreuungsgeld gebührt längstens bis zur Vollendung des 36. Lebensmonates des Kindes, soweit im Folgenden nicht anderes bestimmt ist.
-(2) Nimmt nur ein Elternteil Kinderbetreuungsgeld in Anspruch, gebührt dieses längstens bis zur Vollendung des 30. Lebensmonates des Kindes.
+(2) Nimmt nur ein Elternteil Kinderbetreuungsgeld in Anspruch, gebührt dieses längstens bis zur Vollendung des 30. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil Kinderbetreuungsgeld in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 30. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil Kinderbetreuungsgeld beansprucht, höchstens jedoch bis zur Vollendung des 36. Lebensmonates des Kindes.
 (3) Der Bezug von Kinderbetreuungsgeld kann abwechselnd durch beide Elternteile erfolgen, wobei ein zweimaliger Wechsel pro Kind zulässig ist.
 (4) Das Kinderbetreuungsgeld kann jeweils nur in Blöcken von mindestens drei Monaten beansprucht werden, es sei denn, dass der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. In diesem Fall kann ein Wechsel über das in Abs. 3 angeführte Ausmaß erfolgen.
 (5) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit einem neuen Anspruch für ein weiteres Kind. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 (6) Der Anspruch auf Kinderbetreuungsgeld endet vorübergehend bzw. vorzeitig mit einem für einen bestimmten Zeitraum ausgesprochenen Verzicht (§ 2 Abs. 7). Zeitpunkt und Dauer müssen im Vorhinein zu Beginn eines Kalendermonats bekanntgegeben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40021457","since":"2002-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40027379","since":"2002-01-09","amended_by":"BGBl. I Nr. 20/2002"} -->
 
 **Ruhen**
 § 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht,
 - 1. sofern ein Anspruch auf Wochengeld gemäß § 162 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 oder gleichartige Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften oder ein Anspruch auf Wochengeld gemäß § 102a GSVG oder § 98 BSVG besteht, in der Höhe des Wochengeldes oder
 - 2. während eines Auslandsaufenthaltes eines Leistungsbeziehers gem. § 2 Abs. 2, soweit er drei Monate übersteigt.
+Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspruch gemäß Z 1 anlässlich der Geburt eines weiteren Kindes besteht.
 (2) Abs. 1 Z 2 findet keine Anwendung, soweit der Krankenversicherungsträger auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
 
 ## § 7
