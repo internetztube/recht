@@ -2782,7 +2782,7 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40083022","since":"1999-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 176","id":"NOR40083029","since":"1999-02-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Arbeitsunfällen gleichgestellte Unfälle.**
 § 176. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
@@ -2798,7 +2798,7 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 - 9. bei der Ausübung des Wahlrechtes zu einer gesetzlichen beruflichen Vertretung bzw. Betriebsvertretung;
 - 10. in Ausübung der den mit der Sicherung des Schulweges betrauten Personen im Sinne des § 97a der Straßenverkehrsordnung 1960 obliegenden Pflichten;
 - 11. bei Tätigkeiten im Rahmen der Schülermitverwaltung bzw. der Schulgemeinschaftsausschüsse im Sinne der §§ 58, 59, 64 und 65 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, sowie im Rahmen der überschulischen Schülervertretung im Sinne des Schülervertretungengesetzes, BGBl. Nr. 284/1990;
-- 12. bei Tätigkeiten in den Organen der Österreichischen Hochschülerschaft im Sinne des Hochschülerschaftsgesetzes 1973, BGBl. Nr. 309;
+- 12. bei Tätigkeiten in den Organen der Österreichischen Hochschülerschaft im Sinne des Hochschülerschaftsgesetzes 1998, BGBl. I Nr. 22/1999;
 - 13. bei der Teilnahme an Lehrabschlußprüfungen, an Ausbilderprüfungen gemäß § 29a des Berufsausbildungsgesetzes, sowie Meisterprüfungen und sonstigen Befähigungs- und Konzessionsprüfungen, deren Ablegung eine Voraussetzung für die selbständige Erwerbstätigkeit ist, die die Mitgliedschaft nach § 1 Abs. 2 des Wirtschaftskammergesetzes 1998 begründet, oder bei der Teilnahme an Prüfungen im Bereich der Land- und Forstwirtschaft, die mit der Ausübung dieser Erwerbstätigkeit in Zusammenhang stehen, im Bereich der Land- und Forstwirtschaft, sofern die Teilnahme an diesen Prüfungen nicht in den Anwendungsbereich der Z 5 oder 8 fällt.
 (2) Wird durch eine im Abs. 1 angeführte Tätigkeit eine in der Anlage 1 zu diesem Bundesgesetz bezeichnete Krankheit verursacht, so ist sie unter den dort angeführten Voraussetzungen den Berufskrankheiten (§ 177) gleichzustellen.
 (3) Den im Sinne des Abs. 1 Z 2, 3, 6 bis 8, 10 und 13 tätig werdenden Personen werden die Leistungen der Unfallversicherung aus einem bei dieser Tätigkeit eingetretenen Unfall auch gewährt, wenn sie nicht unfallversichert sind.
