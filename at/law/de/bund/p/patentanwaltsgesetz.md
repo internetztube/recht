@@ -133,11 +133,11 @@ language_status: "official"
 § 15. Bei Nichtbestehen der Prüfung kann sie nach einer Frist, die die Kommission unter Berücksichtigung der bei der Prüfung zutage getretenen Wissenslücken festzusetzen hat und die nicht weniger als drei Monate, jedoch nicht mehr als ein Jahr betragen darf, wiederholt werden. Eine zweite Wiederholung der Prüfung ist frühestens nach einem Jahr seit der letzten Prüfung möglich. Eine weitere Wiederholung ist nicht zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12027637","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
+<!-- {"label":"§ 16","id":"NOR12036633","since":"1993-03-01","amended_by":"BGBl. Nr. 109/1993"} -->
 
 **ABSCHNITT III**
 **Rechte und Pflichten der Patentanwälte**
-§ 16. (1) Der Patentanwalt ist zur berufsmäßigen Beratung auf dem Gebiet des Erfindungs-, Kennzeichen- und Musterwesens, ferner zur berufsmäßigen Vertretung vor dem Patentamt und vor dem Obersten Patent- und Markensenat sowie in Angelegenheiten des Musterschutzes vor den zuständigen Verwaltungsbehörden berechtigt.
+§ 16. (1) Der Patentanwalt ist zur berufsmäßigen Beratung auf dem Gebiet des Erfindungs-, Sortenschutz-, Halbleiterschutz-, Kennzeichen- und Musterwesens, ferner zur berufsmäßigen Vertretung vor dem Patentamt und vor dem Obersten Patent- und Markensenat sowie in Angelegenheiten des Sorten- und des Musterschutzes vor den zuständigen Verwaltungsbehörden berechtigt.
 (2) In Rechtsstreitigkeiten, deren Gegenstand Angelegenheiten des Abs. 1 sind, ist auf Antrag einer Partei ihrem Patentanwalt das Wort zu gestatten.
 (3) Patentanwälte, die in Ausübung ihrer Berufstätigkeit an mündlichen Verhandlungen vor der Nichtigkeitsabteilung oder Beschwerdeabteilung des Patentamtes teilnehmen, sind zum Tragen eines Amtskleides berechtigt. Durch Verordnung des Bundesministeriums für Handel, Gewerbe und Industrie werden die näheren Bestimmungen über die Form des Amtskleides getroffen.
 
