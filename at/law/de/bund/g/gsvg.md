@@ -1901,11 +1901,12 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 **Vorzeitige Alterspension wegen Erwerbsunfähigkeit**
 § 131c. (1) Anspruch auf vorzeitige Alterspension wegen Erwerbsunfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
 - 1. die Wartezeit erfüllt hat (§ 120),
-- 2. innerhalb der letzten 36 Kalendermonate vor dem Stichtag 24 Beitragsmonate der Pflichtversicherung oder innerhalb der letzten 180 Kalendermonate vor dem Stichtag 36 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nachweist und
-- 3. infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, die er (sie) zuletzt durch mindestens 60 Kalendermonate ausgeübt hat.
+- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist und
+- 3. infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, die er (sie) zuletzt durch mindestens 60 Kalendermonate ausgeübt hat, sofern dieser regelwidrige körperliche oder geistige Zustand bereits seit mindestens 20 Wochen andauert.
 Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
 (2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 131 Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Als Zeiten einer Erwerbstätigkeit gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
 (3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
+(4) Ein Antrag auf vorzeitige Alterspension wegen Erwerbsunfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12113585","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -2980,6 +2981,12 @@ gebühren.
 (3) In der Kranken- und Pensionsversicherung hat der Versicherungsträger für jede dieser Versicherungen die Erfolgsrechnung und die statistischen Nachweisungen getrennt zu erstellen. Gemeinsame Erträge und Aufwendungen sind auf die genannten Versicherungen nach den Bestimmungen der Rechnungsvorschriften aufzuteilen.
 (4) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) und für die statistischen Nachweisungen (Abs. 2) zu erlassen.
 (5) Der Versicherungsträger hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+
+## § 217
+<!-- {"label":"§ 217","id":"NOR12113594","since":"1998-01-01"} -->
+
+**Gebarungsaufzeichnungen**
+§ 217. Unbeschadet der Bestimmungen des § 216 Abs. 2 hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Kranken- und Pensionsversicherung nach § 2 Abs. 1 Z 4 und § 3 Abs. 1 Z 2 pflichtversicherten Personen zu führen.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12098721","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
