@@ -1406,6 +1406,14 @@ C. Steuermeßbeträge.
 
 § 199. Sind zur Entrichtung einer Abgabe mehrere Personen als Gesamtschuldner verpflichtet, so kann gegen sie ein einheitlicher Abgabenbescheid erlassen werden, und zwar auch dann, wenn nach dem zwischen ihnen bestehenden Rechtsverhältnis die Abgabe nicht von allen Gesamtschuldnern zu tragen ist.
 
+## § 200
+<!-- {"label":"§ 200","id":"NOR12043974","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+
+§ 200. (1) Die Abgabenbehörde kann die Abgabe vorläufig festsetzen, wenn nach den Ergebnissen des Ermittlungsverfahrens die Abgabepflicht zwar noch ungewiß, aber wahrscheinlich oder wenn der Umfang der Abgabepflicht noch ungewiß ist. Die Ersetzung eines vorläufigen durch einen anderen vorläufigen Bescheid ist im Fall der teilweisen Beseitigung der Ungewißheit zulässig.
+(2) Wenn die Ungewißheit (Abs. 1) beseitigt ist, ist die vorläufige Abgabenfestsetzung durch eine endgültige Festsetzung zu ersetzen. Gibt die Beseitigung der Ungewißheit zu einer Berichtigung der vorläufigen Festsetzung keinen Anlaß so ist ein Bescheid zu erlassen, der den vorläufigen zum endgültigen Abgabenbescheid erklärt.
+(3) Die Bestimmungen des Erbschafts- und Schenkungssteuerrechtes über die vorläufige Festsetzung der Erbschafts- und Schenkungssteuer bleiben unberührt.
+(4) Die Abs. 1 und 2 gelten sinngemäß für Bescheide, mit denen festgestellt wird, daß eine Veranlagung unterbleibt, oder die aussprechen, daß eine Abgabe nicht festgesetzt wird.
+
 ## § 201
 <!-- {"label":"§ 201","id":"NOR12043975","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -1469,6 +1477,20 @@ C. Steuermeßbeträge.
 §209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
 (2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt eingebracht wurde.
 
+## § 210
+<!-- {"label":"§ 210","id":"NOR12043985","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+
+6. ABSCHNITT.
+Einhebung der Abgaben.
+A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
+1. Fälligkeit und Entrichtung.
+§ 210. (1) Abgaben werden unbeschadet der in Abgabenvorschriften getroffenen besonderen Regelungen mit Ablauf eines Monates nach Bekanntgabe (§ 97) des Abgabenbescheides fällig. Wenn bei mündlicher Verkündung eines Bescheides auch eine schriftliche Ausfertigung zuzustellen ist, wird die Monatsfrist erst mit der Zustellung der schriftlichen Ausfertigung in Lauf gesetzt.
+(2) Wird ein Bescheid, der eine sonstige Gutschrift (§ 213 Abs. 1) zur Folge hatte, ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben, so ist die sich hiedurch ergebende, dem Gegenstand des aufgehobenen Bescheides zuzuordnende Abgabenschuldigkeit am Tag der Aufhebung fällig. Für die Entrichtung einer solchen Abgabenschuldigkeit steht jedoch eine Nachfrist von einem Monat zu.
+(3) Werden Abgaben, ausgenommen Zölle und sonstige Eingangs- oder Ausgangsabgaben, an einem Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24. Dezember fällig, so gilt als Fälligkeitstag der nächste Tag, der nicht einer der vorgenannten Tage ist.
+(4) Werden Abgaben, ausgenommen Nebenansprüche, später als einen Monat vor ihrer Fälligkeit festgesetzt, so steht dem Abgabepflichtigen für die Entrichtung der Abgabennachforderung eine Nachfrist von einem Monat ab der Bekanntgabe des maßgeblichen Bescheides zu.
+(5) In den im § 228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit steht dem Abgabepflichtigen für deren Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe der Umbuchung, Rückzahlung oder Richtigstellung der Gebarung zu.
+(6) Tritt eine vom Zeitpunkt der Bekanntgabe eines Abgabenbescheides abgeleitete Fälligkeit einer Abgabe zwischen dem 15. Juli und dem 25. August eines Kalenderjahres ein, so steht dem Abgabepflichtigen für die Entrichtung der Abgabe eine Nachfrist von einer Woche zu; dies gilt sinngemäß in jenen Fällen, in denen eine Nachfrist gemäß Abs. 2, 4 oder 5 innerhalb des angeführten Zeitraumes endet.
+
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12043986","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -1488,6 +1510,13 @@ C. Steuermeßbeträge.
 (3) Erfolgt in den Fällen des Abs.1 lit.f die Gutschrift auf Grund eines Schecks im Verrechnungsweg, so gilt Abs.2 sinngemäß.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
+## § 212
+<!-- {"label":"§ 212","id":"NOR12043987","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+
+§212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§213), erstrecken.
+(2) Soweit Abgabenschuldigkeiten, für die infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt, den Betrag von insgesamt 50.000S übersteigen, sind Stundungszinsen in Höhe von 4% über dem im Zeitraum des Zahlungsaufschubes jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
+(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so ist für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
+
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12043988","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -1496,6 +1525,26 @@ C. Steuermeßbeträge.
 (3) Die Gebarung der Gewerbesteuer ist insoweit jeweils voneinander getrennt zu verbuchen, als mehrere Gewerbebetriebe unterhalten werden oder der einheitliche Steuermeßbetrag gemäß §30 Abs.1 Gewerbesteuergesetz1953, BGBl. Nr.2/1954, zu zerlegen ist. Die Gebarung der vom Grundsteuermeßbetrag oder vom Einheitswert wirtschaftlicher Einheiten oder Untereinheiten des Grundbesitzes unmittelbar abhängigen Abgaben oder Beiträge ist getrennt nach diesen wirtschaftlichen Einheiten oder Untereinheiten sowie abgesondert von der Gebarung der übrigen Abgaben zu verbuchen. Im Fall des Wechsels von unbeschränkter und beschränkter Steuerpflicht ist die Gebarung der hievon betroffenen Abgaben je nachdem, ob sie sich auf Zeiträume oder Zeitpunkte vor oder nach diesem Wechsel beziehen, getrennt voneinander zu verbuchen. Die Gebarung der Abgaben, bei denen die Entrichtung durch Hingabe von Wertpapieren zugelassen ist, ist von der Gebarung der übrigen Abgaben getrennt zu verbuchen. Die Gebarung der im Finanzstrafverfahren verhängten Geldstrafen und Wertersätze und der hiebei angefallenen sonstigen Geldansprüche ist von der Gebarung der Abgaben getrennt zu verbuchen.
 (4) Bei Vorliegen eines Gesamtschuldverhältnisses ist eine im Sinn des Abs.1 oder 2 zusammengefaßte Verbuchung der Gebarung mit der Gebarung der vom Gesamtschuldverhältnis nicht umfaßten Abgaben insoweit zulässig, als zumindest einer der Gesamtschuldner alle diese Abgaben schuldet.
 (5) In den Fällen des §19 Abs.2 ist die Gebarung der Abgaben der Personenvereinigung (Personengemeinschaft) auch nach erfolgter Beendigung zusammengefaßt zu verbuchen.
+
+## § 214
+<!-- {"label":"§ 214","id":"NOR12043989","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+
+§214. (1) In den Fällen einer zusammengefaßten Verbuchung der Gebarung sind Zahlungen und sonstige Gutschriften, soweit im folgenden nicht anderes bestimmt ist, auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten zu verrechnen. Haben mehrere Abgabenschuldigkeiten den gleichen Fälligkeitstag und reicht ein zu verrechnender Betrag zu Tilgung aller dieser Schuldigkeiten nicht aus, so ist die Verrechnung in erster Linie auf die früher verbuchten Abgabenschuldigkeiten vorzunehmen. Die Verbuchung von Abgabenschuldigkeiten ist ohne unnötigen Aufschub und in einer von sachlichen Gesichtspunkten bestimmten Reihenfolge vorzunehmen.
+(2) In den Fällen einer gemäß §201 letzter Satz zusammengefaßten Festsetzung von Abgaben gilt Abs.1 mit der Maßgabe, daß als Fälligkeitstag der gesamten Abgabennachforderung der Fälligkeitstag der jüngsten zusammengefaßt festgesetzten Abgabenschuldigkeit anzusehen ist.
+(3) Solange eine Bewilligung von Zahlungserleichterungen wirksam ist, gilt Abs.1 mit der Maßgabe, daß
+- a) hinsichtlich jener Abgabenschuldigkeiten, die den Gegenstand der Bewilligung bilden, die in dieser vorgesehenen Zahlungstermine und
+- b) hinsichtlich der übrigen Abgabenschuldigkeiten Zahlungstermine auf Grund gesetzlich zustehender Nachfristen
+an die Stelle der Fälligkeitstage treten.
+(4) Dem der Abgabenbehörde auf dem Zahlungsbeleg bekanntgegebenen Verwendungszweck entsprechend zu verrechnen sind Zahlungen, soweit sie
+- a) Abgabenschuldigkeiten betreffen, deren Höhe nach den Abgabenvorschriften vom Abgabepflichtigen selbst berechnet wurde, oder
+- b) die in Abgabenvorschriften vorgesehene Abfuhr einbehaltener Abgabenbeträge betreffen, oder
+- c) Abgabenschuldigkeiten betreffen, die auf Grund einer Selbstanzeige festgesetzt wurden, oder
+- d) im Finanzstrafverfahren verhängte Geldstrafen und Wertersätze oder sonstige hiebei angefallene Geldansprüche betreffen.
+Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im Zusammenhang mit einer in den Abgabenvorschriften vorgesehenen Selbstbemessung oder Einbehaltung und Abfuhr von Abgaben entstehen.
+(5) Wurde eine Verrechnungsweisung im Sinn des Abs.4 lit.a oder b erteilt und wurde hiebei irrtümlich eine unrichtige Abgabenart oder ein unrichtiger Zeitraum angegeben, so sind über Antrag die Rechtsfolgen der irrtümlich erteilten Verrechnungsweisung aufzuheben oder nicht herbeizuführen; dies gilt nicht für die vor der Antragstellung durchgeführten Einbringungsmaßnahmen und die im Zusammenhang mit diesen angefallenen Nebengebühren. Der Antrag kann nur binnen zwei Monaten ab Erteilung der unrichtigen Verrechnungsweisung gestellt werden.
+(6) Zahlungen und sonstige Gutschriften, die unter Bezugnahme auf eine Mahnung oder im Zuge eines Vollstreckungsverfahrens erfolgen, sind in erster Linie auf die Abgabenschuldigkeiten zu verrechnen, die Gegenstand der Mahnung oder des Vollstreckungsverfahrens sind.
+(7) In den Fällen einer zusammengefaßten Verbuchung der Gebarung gemäß §213 Abs.4 sind Zahlungen für Rechnung eines Gesamtschuldners, der nicht alle zusammengefaßt verbuchten Abgaben schuldet, ausschließlich auf die ihn betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen, wenn auf dem Zahlungsbeleg ausdrücklich eine diesbezügliche Widmung verfügt wurde. Soweit sich durch nachträgliche Abänderung oder Aufhebung eines maßgeblichen Abgaben- oder Haftungsbescheides erweist, daß die für Rechnung eines Gesamtschuldners zu verrechnen gewesenen Beträge die Abgaben übersteigen, für die er in Anspruch zu nehmen war, ist der übersteigende Betrag durch Umbuchung aus der zusammengefaßten Verbuchung der Gebarung herauszulösen.
+(8) Eine sich aus einem Abgabenbescheid ergebende sonstige Gutschrift ist auf die den Gegenstand des Bescheides betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen; ein sodann noch verbleibender Teil der sonstigen Gutschrift ist für den Fall, daß der Abgabenbescheid die Festsetzung von Vorauszahlungen für einen kürzeren Zeitraum als ein Kalenderjahr zum Gegenstand hat, auf gleichartige, dasselbe Kalenderjahr betreffende ältere verbuchte Vorauszahlungsschuldigkeiten zu verrechnen. Wird ein Abgabenbescheid ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben oder wird durch Bescheid ausgesprochen, daß die Voraussetzungen für eine Abgabenfestsetzung nicht vorliegen, so ist eine sich daraus ergebende sonstige Gutschrift in gleicher Weise zu verrechnen.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR12043990","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1509,6 +1558,17 @@ C. Steuermeßbeträge.
 <!-- {"label":"§ 216","id":"NOR12043991","since":"1962-01-01"} -->
 
 §216. Bestehen zwischen einem Abgabepflichtigen und der Abgabenbehörde Meinungsverschiedenheiten, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, so hat die Abgabenbehörde darüber auf Antrag zu entscheiden (Abrechnungsbescheid).
+
+## § 217
+<!-- {"label":"§ 217","id":"NOR12043992","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+
+**2. Säumniszuschlag.**
+§ 217. (1) Wird eine Abgabe nicht spätestens am Fälligkeitstag entrichtet, so tritt mit Ablauf dieses Tages die Verpflichtung zur Entrichtung eines Säumniszuschlages ein, soweit der Eintritt dieser Verpflichtung nicht gemäß Abs. 2 bis 6 oder § 218 hinausgeschoben wird. Auf Nebengebühren der Abgaben (§ 3 Abs. 2 lit. d) finden die Bestimmungen über den Säumniszuschlag keine Anwendung.
+(2) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages hinsichtlich der erstgenannten Abgabe erst mit Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben ein.
+(3) Beginnt eine gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungsfrist spätestens mit Ablauf des Fälligkeitstages oder einer sonst für die Entrichtung einer Abgabe zustehenden Frist, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der zuletzt endenden Zahlungsfrist ein.
+(4) Wird ein Bescheid, der eine sonstige Gutschrift zur Folge hatte, abgeändert oder in Verbindung mit einer gleichzeitigen Neufestsetzung der Abgabe aufgehoben und ist für die Entrichtung einer allfällig sich daraus ergebenden Abgabennachforderung eine Nachfrist gemäß § 210 Abs. 4 oder 6 zuzuerkennen, so tritt hinsichtlich dieser Abgabennachforderung die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf dieser Nachfrist ein.
+(5) Bei Abgaben, deren Entrichtung nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) vorgesehen ist, tritt die Verpflichtung zur Entrichtung des Säumniszuschlages nur insoweit ein, als die Abgabe nach ihrer Festsetzung (§ 203) nicht innerhalb der gemäß § 210 Abs. 4 oder 6 zustehenden Nachfrist entrichtet wird.
+(6) In den im § 228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der Nachfrist gemäß § 210 Abs. 5 oder 6 ein.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12043993","since":"1982-01-01","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1592,6 +1652,11 @@ C. Steuermeßbeträge.
 - e) wenn die Voraussetzungen für die Erlassung eines Vollstreckungsbescheides gegeben sind (§230 Abs.7);
 - f) bei Nichteinhaltung einer gemäß §§212 Abs.3, 235 Abs.3 oder 237 Abs.2 gesetzten Frist;
 - g) bei Nebenansprüchen.
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR12044004","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
+
+§ 228. Auf Abgabenschuldigkeiten, die infolge einer Umbuchung gemäß § 214 Abs. 7, einer Rückzahlung gemäß § 241 Abs. 1 oder deswegen wiederaufleben, weil eine unrichtige oder nachträglich unrichtig gewordene Verbuchung der Gebarung rückgängig gemacht wird, ist § 227 mit Ausnahme des Abs. 4 anzuwenden. Eine Mahnung ist jedoch nicht erforderlich, wenn dem Abgabepflichtigen spätestens eine Woche vor dem Ablauf der Nachfrist gemäß § 210 Abs. 5 oder 6 eine Verständigung (Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet.
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12044005","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
