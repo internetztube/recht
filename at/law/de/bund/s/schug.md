@@ -1312,7 +1312,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40019438","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 82","id":"NOR40042638","since":"2003-08-13","amended_by":"BGBl. I Nr. 56/2003"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1355,6 +1355,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 - 1. § 3 Abs. 6, § 7 Abs. 1, 3 und 4, § 11 Abs. 6, § 12 Abs. 2 und 9, § 13 Abs. 2, § 14 Abs. 3, 4 und 5, § 15 Abs. 1, 2, 3 und 4, § 17 Abs. 3, § 18 Abs. 7 und 10, § 19 Abs. 2, § 21 Abs. 1, § 22 Abs. 9, § 23 Abs. 5, § 25 Abs. 5b, § 29 Abs. 6, § 31b Abs. 2, § 33 Abs. 2 lit. e, § 42 Abs. 2, 3, 4, 10 und 15, die Überschrift des § 44, § 44 Abs. 1 und 2, § 45 Abs. 4, § 54a Abs. 2 und 3, § 56 Abs. 8, § 59a Abs. 12, § 63a Abs. 5, § 64 Abs. 19, § 66 Abs. 4, § 71 Abs. 2 lit. e, § 75 Abs. 1 und 3, § 76 Abs. 1, § 77 sowie § 83 Abs. 1 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 13 Abs. 3 und 4, § 13a Abs. 2, § 19 Abs. 4, § 21 Abs. 3, § 32 Abs. 3a, § 43 Abs. 1, § 49 Abs. 1, § 57 Abs. 11, § 58 Abs. 5, § 59b samt Überschrift, § 70 Abs. 2a, § 71 Abs. 1 und 2 sowie § 73 Abs. 3a treten mit 1. September 2001 in Kraft;
 - 3. § 82a samt Überschrift tritt mit 1. September 2002 in Kraft.
+(5h) § 32 Abs. 2a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2003 tritt mit 1. September 2003 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
