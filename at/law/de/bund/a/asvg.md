@@ -113,12 +113,6 @@ language_status: "official"
 (2) Tritt an Stelle einer Versehrtenrente Anstaltspflege oder Versehrtengeld, so ruht der Rentenanspruch aus der Pensionsversicherung in der bisherigen Höhe weiter. Lief vor der Anstaltspflege oder dem Bezug des Versehrtengeldes keine Rente, so steht die Anstaltspflege oder der Bezug des Versehrtengeldes für die Anwendung des Abs. 1 dem Bezug der Vollrente gleich.
 (3) Wird die Rente aus der Unfallversicherung abgefunden, so ruht der Rentenanspruch aus der Pensionsversicherung in der sich nach dem Betrage der beiden Ansprüche gemäß Abs. 1 ergebenden Höhe durch so viele Monate, als der Abfindungsbetrag volle Monatsbeträge der Unfallrente enthält.
 
-## § 93
-<!-- {"label":"§ 93","id":"NOR12093556","since":"1958-01-01"} -->
-
-**Zusammentreffen eines Rentenanspruches aus der Pensionsversicherung mit einem Anspruch auf Ruhe(Versorgungs)genuß aus einem pensionsversicherungsfreien Dienstverhältnis.**
-§ 93. Trifft ein Rentenanspruch aus der Pensionsversicherung mit Ausnahme eines Anspruches auf Waisenrente mit einem Anspruch auf einen Ruhe- oder Versorgungsgenuß aus einem pensionsversicherungsfreien Dienstverhältnis zusammen, so ruht der Grundbetrag des Rentenanspruches bei Renten aus eigener Pensionsversicherung mit dem Betrage von 239 S, bei Hinterbliebenenrenten mit dem Betrage von 147 S monatlich.
-
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
 
