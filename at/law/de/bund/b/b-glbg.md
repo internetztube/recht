@@ -27,13 +27,13 @@ Anwendungsbereich
 (3) Der 3. Teil dieses Bundesgesetzes gilt nur für die Dienststellen des Bundes, der 6. Abschnitt des 3. Teiles nur für die im Inland gelegenen Dienststellen des Bundes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12108297","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12111944","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Begriffsbestimmungen
 § 2. (1) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (2) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt, die übrigen Bundesministerien sowie jene Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen und die Dienststellen, die keinem Bundesministerium nachgeordnet sind.
-(3a) Die Generaldirektion der Post- und Telegraphenverwaltung und die Generaldirektion der österreichischen Bundesforste gelten als Zentralstellen. Sie gelten mit den ihnen nachgeordneten Dienststellen jeweils als Ressort.
+(3a) Die Generaldirektion der Österreichischen Bundesforste gilt als Zentralstelle. Sie gilt mit den ihr nachgeordneten Dienststellen als Ressort.
 (4) Vertreterin oder Vertreter des Dienstgebers im Sinne dieses Bundesgesetzes ist jede Bundesministerin, jeder Bundesminister, jede Dienststellenleiterin, jeder Dienststellenleiter, jede und jeder Vorgesetzte sowie jede und jeder Bedienstete, soweit die betreffende Person auf seiten des Dienstgebers maßgebenden Einfluß auf Personalangelegenheiten oder Regelungen gegenüber den Bediensteten hat.
 (5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind Bedienstete, Lehrlinge des Bundes sowie Teilnehmerinnen und Teilnehmer an der Eignungsausbildung des Bundes.
 (6) Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Rechtfertigung vorgenommen wird.
