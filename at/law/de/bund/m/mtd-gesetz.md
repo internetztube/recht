@@ -39,7 +39,7 @@ Berufsbild
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12135884","since":"1992-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR12139590","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -49,6 +49,10 @@ Berufsberechtigung
 (2) Einer Ausbildung gemäß Abs. 1 Z 3 ist gleichgehalten:
 - 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz) oder
 - 2. eine außerhalb Österreichs erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der entsprechenden Fachrichtung des gehobenen medizinisch-technischen Dienstes, die gemäß § 6 oder nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als einem österreichischen Diplom gleichwertig anerkannt wurde, nach Erfüllung der im Anerkennungsbescheid vorgeschriebenen Bedingungen.
+(3) Einem Diplom gemäß Abs. 1 Z 3 ist gleichgehalten:
+- 1. (Anm.: tritt mit 1. 7. 1996 in Kraft)
+- 2. (Anm.: tritt mit 1. 7. 1996 in Kraft)
+- 3. eine von einem Staatsangehörigen eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) in einem anderen EWR-Vertragsstaat erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in einem gehobenen medizinisch-technischen Dienst, wenn die Zulassung zur Berufsausübung gemäß § 6b erteilt wurde und die allenfalls vorgeschriebenen Bedingungen erfüllt wurden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12135885","since":"1992-09-01"} -->
@@ -72,6 +76,24 @@ Nostrifikation ausländischer Urkunden
 (5) Hinsichtlich der Zulassung zur ergänzenden Ausbildung sowie des Ausschlusses von der Ausbildung gilt § 17. Nähere Vorschriften über die Durchführung der Prüfungen, die Wertung der Prüfungsergebnisse und die Voraussetzungen, unter denen eine Prüfung oder die praktische Ausbildung wiederholt werden kann, sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
 (6) Die erfolgreiche Absolvierung der theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung der entsprechenden beruflichen Tätigkeit entsteht erst mit Eintragung.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR12139595","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
+
+Zulassung zur Berufsausübung - EWR
+§ 6b. (1) Staatsangehörigen eines EWR-Vertragsstaates, denen ein Diplom im Sinne der
+- 1. Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), CELEX-Nr.: 389L0048, oder
+- 2. Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, CELEX-Nr.: 392L0051,
+ausgestellt wurde, mit dem eine Ausbildung in einem gehobenen medizinisch-technischen Dienst mit Erfolg abgeschlossen wurde, ist vom Bundesminister für Gesundheit und Konsumentenschutz die Zulassung zur Berufsausübung in dem entsprechenden gehobenen medizinisch-technischen Dienst zu erteilen.
+(2) Die Zulassung zur Berufsausübung ist an die Bedingung
+- 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung oder
+- 2. des Nachweises von Berufserfahrung
+zu knüpfen, wenn sich die absolvierte Ausbildung wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Zur Beurteilung der ausländischen Ausbildung kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
+(3) Ein Anpassungslehrgang ist die Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
+(4) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fähigkeiten des (der) Antragstellers(in) betreffende Prüfung, in Österreich den jeweiligen gehobenen medizinisch-technischen Dienst auszuüben.
+(5) Der (Die) Antragsteller(in) hat neben dem Diplom insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
+(6) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten ab Vorlage der erforderlichen Unterlagen zu erfolgen.
+(7) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung festzulegen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12135888","since":"1992-09-01"} -->
 
@@ -91,6 +113,16 @@ erfolgen.
 (5) Die Berechtigung zur freiberuflichen Berufsausübung ist zu entziehen, wenn die Berechtigung zur Berufsausübung gemäß § 12 zurückgenommen wird.
 (6) Im Zusammenhang mit der freiberuflichen Ausübung der im Abs. 3 genannten Berufe ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12139597","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
+
+Freiberufliche Berufsausübung
+§ 7a. (1) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+(2) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+(3) Staatsangehörigen eines EWR-Vertragsstaates sind auch Beschäftigungszeiten vor Zulassung zur Berufsausübung in Österreich gemäß § 6b anzurechnen, wenn diese in einem anderen EWR-Vertragsstaat befugtermaßen zurückgelegt wurden.
+(4) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+(5) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12135889","since":"1992-09-01"} -->
 
@@ -109,7 +141,7 @@ Fortbildung bei Ausbildung im Ausland
 zu beschränken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12135891","since":"1992-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR12139600","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Berufsbezeichnung
 § 10. (1) Wer zur berufsmäßigen Ausübung der Fachrichtung des gehobenen jeweiligen medizinisch-technischen Dienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung
@@ -121,7 +153,9 @@ Berufsbezeichnung
 - 6. „Diplomierte Logopädin'' - „Diplomierter Logopäde'' (§ 1 Abs. 6);
 - 7. „Diplomierte Orthoptistin'' - „Diplomierter Orthoptist'' (§ 1 Abs. 7)
 zu führen.
-(2) Die Führung anderer als durch dieses Bundesgesetz zugelassener Berufsbezeichnungen sowie die Führung gesetzlich zugelassener oder verwechslungsfähiger anderen Berufsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
+(2) Staatsangehörige eines EWR-Vertragsstaates, die gemäß § 6b zur Berufsausübung zugelassen sind, sind berechtigt, ihre im Heimat- oder Herkunftsmitgliedstaat gültige rechtmäßige Ausbildungsbezeichnung und deren Abkürzung in der Sprache dieses Staates zu führen, sofern diese
+- 1. nicht mit einer Berufsbezeichnung gemäß § 2 ident sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt, und
+- 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, die (der) diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12135892","since":"1992-09-01"} -->
@@ -165,14 +199,14 @@ Zurücknahme der Berufsberechtigung
 (4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 3 ist eine Berufung nicht zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12135897","since":"1992-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR12139607","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Aufnahme in eine medizinisch-technische Akademie
 § 16. (1) Personen, die sich um die Aufnahme in eine medizinischtechnische Akademie bewerben, haben nachzuweisen:
 - 1. die zur Erfüllung der Berufspflichten nötige körperliche, geistige und gesundheitliche Eignung,
 - 2. die Unbescholtenheit,
 - 3. die Reifeprüfung einer allgemeinbildenden höheren Schule, einer berufsbildenden höheren Schule, einer Bildungsanstalt für Kindergartenpädagogik oder eine Bildungsanstalt für Erzieher oder die vor dem Wirksamwerden der diesbezüglichen Bestimmungen des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an einer Mittelschule oder einer anderen mittleren Lehranstalt abgelegte Reifeprüfung, oder
-- 4. einen in Österreich nostrifizierten, der Reifeprüfung gleichwertigen Abschluß im Ausland, oder
+- 4. ein ausländisches Zeugnis, wenn mit diesem Zeugnis im Ausstellungsland die allgemeinen Voraussetzungen zu einem Hochschulbesuch oder zu einem Hochschulbesuch der dem beabsichtigten Schulbesuch entsprechenden Richtung ohne zusätzliche Voraussetzung verbunden ist, oder
 - 5. ein Diplom im Krankenpflegefachdienst gemäß den Bestimmungen des Krankenpflegegesetzes, oder
 - 6. für die Aufnahme in eine medizinisch-technische Akademie für den physiotherapeutischen Dienst, den medizinisch-technischen Laboratoriumsdienst oder den radiologisch-technischen Dienst ein Diplom über eine erfolgreich abgeschlossene Ausbildung im medizinisch-technischen Fachdienst nach den Bestimmungen des Krankenpflegegesetzes, oder
 - 7. die Studienberechtigungsprüfung für das Studium der Medizin.
