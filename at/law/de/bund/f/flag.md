@@ -424,56 +424,40 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12111659","since":"1996-07-01"} -->
 
-§ 33. (1) Anspruch auf den ersten Teil der Geburtenbeihilfe (§ 32 Abs. 2) hat die Mutter, wenn sie oder das Kind die österreichische Staatsbürgerschaft besitzt und wenn sie im Bundesgebiet einen Wohnsitz hat oder zu den im § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, genannten Personen gehört. Die österreichische Staatsbürgerschaft der Mutter wird durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor der Geburt des Kindes ersetzt.
-(2) Anspruch auf den zweiten und dritten Teil der Geburtenbeihilfe (§ 32 Abs. 3) sowie auf die Sonderzahlung (§ 32 Abs. 4) haben
-- a) die Mutter,
-- b) die Wahlmutter,
-- c) die Pflegemutter,
-- d) eine sonstige Person, bei der sich das Kind ständig in unentgeltlicher Pflege befindet.
-Der Anspruch einer in der obigen Aufzählung genannten Person schließt den Anspruch der nachfolgenden Personen aus.
-(3) Eine im Abs. 2 genannte Person hat nur dann Anspruch, wenn sie oder das Kind die österreichische Staatsbürgerschaft besitzt und wenn sie zu dem maßgebenden Stichtag (Abs. 4) im Bundesgebiet einen Wohnsitz hat oder zu den im § 26 Abs. 3 der Bundesabgabenordnung genannten Personen gehört und wenn das Kind zum maßgebenden Stichtag bei ihr haushaltszugehörig ist. Die österreichische Staatsbürgerschaft der Mutter wird durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag ersetzt.
-(4) Maßgebender Stichtag (Abs. 3) für den zweiten Teil der Geburtenbeihilfe ist der Tag, an dem das Kind das erste Lebensjahr vollendet, für den dritten Teil der Geburtenbeihilfe der Tag, an dem das Kind das zweite Lebensjahr vollendet, und für die Sonderzahlung der Tag, an dem das Kind das vierte Lebensjahr vollendet.
-(5) Das Kind hat Anspruch auf die Geburtenbeihilfe (§ 32 Abs. 2 und 3) und auf die Sonderzahlung (§ 32 Abs. 4), wenn
-- a) es die österreichische Staatsbürgerschaft besitzt,
-- b) sich ständig im Bundesgebiet aufhält oder zu den im § 26 Abs. 3 der Bundesabgabenordnung genannten Personen gehört und
-- c) für das Kind keine andere Person Anspruch auf die Geburtenbeihilfe (die Sonderzahlung) hat.
-Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichische Staatsbürgerschaft der Mutter oder durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag (Abs. 4) ersetzt.
+§ 33. (1) Anspruch auf die Kleinkindbeihilfe hat ein Elternteil, der ein nach dem 30. Juni 1996 geborenes Kind in dessen erstem Lebensjahr überwiegend betreut.
+(2) Anspruch auf die Kleinkindbeihilfe besteht dann, wenn der Elternteil oder das Kind die österreichische Staatsbürgerschaft besitzt, er im Bundesgebiet einen Wohnsitz hat und sich das Kind ständig im Bundesgebiet aufhält. § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist anzuwenden. Hat der Elternteil sowohl im Bundesgebiet als auch im Ausland einen Wohnsitz, ist § 2 Abs. 8 anzuwenden. Die österreichische Staatsbürgerschaft wird durch einen dreijährigen ständigen Aufenthalt im Bundesgebiet unmittelbar vor der Geburt des Kindes ersetzt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12111660","since":"1996-07-01"} -->
 
-§ 34. (1) Die Geburtenbeihilfe und die Sonderzahlung sind nur auf Antrag zu gewähren, wobei für jeden Teil der Geburtenbeihilfe und für die Sonderzahlung ein eigener Antrag erforderlich ist. Der Antrag für den ersten Teil der Geburtenbeihilfe ist innerhalb einer Frist von zwei Jahren, gerechnet ab der Geburt des Kindes, zu stellen; die Anträge für den zweiten und dritten Teil der Geburtenbeihilfe und für die Sonderzahlung sind innerhalb einer Frist von zwei Jahren, jeweils gerechnet ab dem maßgebenden Stichtag (§ 33 Abs. 4), zu stellen.
-(2) Die Anträge sind beim Wohnsitzfinanzamt (§ 55 Abs. 2 der Bundesabgabenordnung) einzubringen. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist und in den Fällen des Abs. 4 ist ein Bescheid zu erlassen.
-(3) Nachzuweisen sind
-- a) die Geburt des Kindes durch die Geburtsbestätigung (§ 33 Abs. 1 Z 1 der Personenstandsverordnung, BGBl. Nr. 629/1983) oder durch die Geburtsurkunde,
-- b) die Totgeburt durch die Sterbeurkunde,
-- c) die Vornahme der ärztlichen Untersuchungen durch eine ärztliche Bestätigung.
-(4) Die gemäß § 42 von der Leistung des Dienstgeberbeitrages befreiten Dienstgeber sind verpflichtet, ihren Empfängern von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen die Geburtenbeihilfe und die Sonderzahlung auszuzahlen. Über die Auszahlungsverpflichtung entscheidet das nach Abs. 2 zuständige Finanzamt.
-(5) Minderjährige, die das 15. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Geburtenbeihilfe und auf die Sonderzahlung und zur Empfangnahme der Geburtenbeihilfe und der Sonderzahlung nicht der Einwilligung des gesetzlichen Vertreters, solange dem Finanzamt keine gegenteilige Anordnung des gesetzlichen Vertreters bezüglich der Auszahlung vorliegt.
+§ 34. Kein Anspruch auf die Kleinkindbeihilfe besteht für die Zeit, für die ein Elternteil
+- 1. eine Leistung für die Dauer eines Beschäftigungsverbotes der Mutter nach den §§ 3 und 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221 in der jeweils geltenden Fassung, oder gleichartiger Rechtsvorschriften oder
+- 2. die Betriebshilfe nach § 3 des Betriebshilfegesetzes, BGBl. Nr. 359/1982 in der jeweils geltenden Fassung, oder
+- 3. das nach bundes- oder landesgesetzlichen Regelungen gewährte Karenzurlaubsgeld oder
+- 4. die nach bundes- oder landesgesetzlichen Regelungen gewährte Teilzeitbeihilfe oder
+- 5. eine gleichartige ausländische Beihilfe
+bezieht.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12111661","since":"1996-07-01"} -->
 
-§ 35. (1) Die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen sind von den Trägern der gesetzlichen Krankenversicherung durchzuführen, und zwar
-- a) bei Personen, die in der gesetzlichen Krankenversicherung pflichtversichert oder freiwillig versichert sind, vom Träger dieser Krankenversicherung, bei mehrfacher Krankenversicherung von dem Versicherungsträger, der zuerst in Anspruch genommen wird;
-- b) bei Personen, für die als Angehörige ein Anspruch auf Leistungen der gesetzlichen Krankenversicherung besteht, von dem Versicherungsträger, gegen den sich dieser Leistungsanspruch richtet;
-- c) bei allen übrigen Personen von der nach dem Wohnsitz zuständigen Gebietskrankenkasse.
-(2) Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte oder sonstige Vertragspartner, Schwangeren- oder Mütterberatungsstellen der Länder oder eigene Einrichtungen der Krankenversicherungsträger in Betracht.
-(3) Zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer mit Vollmacht und mit Zustimmung der Ärztekammern in den Bundesländern ist ein Gesamtvertrag abzuschließen, der die Durchführung der im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen und die Vergütung der ärztlichen Leistungen regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen der §§ 338 bis 351 des Allgemeinen Sozialversicherungsgesetzes, des § 181 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, des § 193 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, und des § 128 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967, gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung des Bundesministers für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung der ärztlichen Leistungen, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist.
-(4) Die Kosten für die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen sind für die im Abs. 1 lit. c genannten Personen zur Gänze vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu tragen; für die übrigen Personen sind die Untersuchungskosten zu zwei Drittel vom Bundesminister für Gesundheit, Sport und Konsumentenschutz und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu tragenden Kosten sind gegen Rechnungslegung dem Hauptverband der österreichischen Sozialversicherungsträger zu überweisen, welcher die Aufteilung auf die einzelnen Träger der gesetzlichen Krankenversicherung vorzunehmen hat. Der vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu leistende Kostenersatz kann im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
-(5) Die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen können bei den im § 2 Abs. 1 Z 2 des Beamten-Kranken- und Unfallversicherungsgesetzes genannten Personen und deren Angehörigen, für die Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers vorgesehen ist, auch von dieser durchgeführt werden. Die Kosten für die Untersuchungen werden den Krankenfürsorgeeinrichtungen zu zwei Drittel vom Bundesminister für Gesundheit, Sport und Konsumentenschutz ersetzt, soweit sie die zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer vereinbarten Untersuchungskosten nicht überschreiten (Abs. 3). Der vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu leistende Kostenersatz kann im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
-(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 367/1991)
+§ 35. (1) Die Kleinkindbeihilfe steht nur zu, wenn das monatliche Familieneinkommen den Betrag nicht übersteigt, der dem Richtsatz nach § 293 Abs. 1 lit. a, aa des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, für einen vollen Kalendermonat entspricht. Für jedes Kind, für das Familienbeihilfe gewährt wird, erhöht sich das Familieneinkommen um den im § 293 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, genannten Betrag.
+(2) Als monatliches Familieneinkommen gilt der Gesamtbetrag der steuerpflichtigen Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, die die das Kind betreuende Person und deren im gemeinsamen Haushalt lebender Ehegatte oder Lebensgefährte monatlich beziehen.
+(3) Der Ermittlung der Einkünfte aus nichtselbständiger Arbeit ist § 41 Abs. 4 erster Satz des Einkommensteuergesetzes 1988 zugrunde zu legen.
+(4) Bei Personen, die zur Einkommensteuer veranlagt werden, gilt als monatliches Einkommen ein Zwölftel des sich aus dem letzten Einkommensteuerbescheid ergebenden Gesamtbetrages der Einkünfte. Liegt kein Einkommensteuerbescheid vor oder liegt der letzte Einkommensteuerbescheid weiter als drei Jahre zurück, ist die Höhe des Einkommens glaubhaft zu machen. Ein Verlustausgleich zwischen den Einkünften der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12111662","since":"1996-07-01"} -->
 
-§ 36. Zu Unrecht bezogene Geburtenbeihilfe und eine zu Unrecht bezogene Sonderzahlung sind zurückzuzahlen.
+§ 36. (1) Die Kleinkindbeihilfe wird nur auf Antrag gewährt, der innerhalb einer Frist von zwei Jahren ab Geburt des Kindes beim Wohnsitzfinanzamt einzubringen ist. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+(2) Personen, denen die Kleinkindbeihilfe gewährt wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf die Kleinkindbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder des Kindes zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, an das Wohnsitzfinanzamt zu erfolgen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12111663","since":"1996-07-01"} -->
 
-§ 37. (1) Der Anspruch auf die Geburtenbeihilfe und der Anspruch auf die Sonderzahlung sind gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
-(2) Die Anträge auf Gewährung der Geburtenbeihilfe und der Sonderzahlung, die für die Erlangung der Geburtenbeihilfe und der Sonderzahlung erforderlichen Geburtsbestätigungen (§ 34 Abs. 3 lit. a) und die Bestätigungen über die ärztlichen Untersuchungen sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
+§ 37. (1) Zu Unrecht bezogene Kleinkindbeihilfe ist zurückzuzahlen.
+(2) Der Antrag auf Gewährung der Kleinkindbeihilfe ist von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
+(3) Der Anspruch auf Kleinkindbeihilfe ist gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12111664","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
