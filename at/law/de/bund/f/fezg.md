@@ -143,8 +143,9 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 (2) Mit der Vollziehung des § 6 ist der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40013768","since":"2001-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40026717","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Inkrafttreten, Außerkrafttreten von Rechtsvorschriften**
 § 16. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) Die Bestimmung des § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
