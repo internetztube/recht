@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung von Mehrleistungszulagen für Maschinschreibarbeiten (Schreib- und Ansageprämien) - BMJ
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12096544","since":"1972-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR12107183","since":"1993-05-20","amended_by":"BGBl. Nr. 329/1993"} -->
 
-§ 1. Diese Verordnung ist auf die bei den Gerichten und staatsanwaltschaftlichen Behörden im besonderen Schreibdienst verwendeten Bediensteten und auf die Schriftführer in Strafsachen anzuwenden.
+§ 1. Diese Verordnung ist auf die in den besonderen Schreibdiensten der Gerichte und staatsanwaltschaftlichen Behörden eingesetzten Bediensteten sowie auf die bei Gerichten mit besonderem Schreibdienst als Verhandlungsschriftführer in Strafsachen eingesetzten Bediensteten anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12107184","since":"1993-05-01","amended_by":"BGBl. Nr. 329/1993"} -->
@@ -39,6 +39,7 @@ language_status: "official"
 - 2. alle Briefumschläge mit und ohne Rückschein sowie die Zustellscheine mit 2 Zeilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12096546","since":"1972-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR12107185","since":"1993-05-20","amended_by":"BGBl. Nr. 329/1993"} -->
 
-§ 5. Diese Verordnung tritt mit 1. Dezember 1972 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Dezember 1972 in Kraft.
+(2) § 2 in der Fassung der Verordnung BGBl. Nr. 329/1993 tritt mit 1. Mai 1993 in Kraft.
