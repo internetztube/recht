@@ -159,15 +159,15 @@ Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht and
 (11) Auf dem Gebiete des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiete des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes der Lehrer und Erzieher an solchen Schulen und Schülerheimen wird der Wirkungsbereich des Bundes und der Länder durch ein gesondertes Bundesverfassungsgesetz geregelt.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12006149","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 15","id":"NOR12006148","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
-(2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der das Interesse der Gemeinde zunächst berührt und innerhalb ihrer Grenzen durch ihre eigenen Kräfte besorgt werden kann, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinden entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
+(2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinden entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
 (3) Die landesgesetzlichen Bestimmungen in den Angelegenheiten des Theater- und Kinowesens sowie der öffentlichen Schaustellungen, Darbietungen und Belustigungen haben für den örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden wenigstens die Überwachung der Veranstaltungen, soweit sie sich nicht auf betriebstechnische, bau- und feuerpolizeiliche Rücksichten erstreckt, und die Mitwirkung in erster Instanz bei Verleihung von Berechtigungen, die in solchen Gesetzen vorgesehen werden, zu übertragen.
 (4) Inwieweit im örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden auf dem Gebiet der Straßenpolizei die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
 (5) Soweit Akte der Vollziehung in Bausachen bundeseigene Gebäude betreffen, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesangestellten dienen, fallen diese Akte der Vollziehung in die mittelbare Bundesverwaltung; der Instanzenzug geht bis zum zuständigen Bundesminister. Die Bestimmung der Baulinie und des Niveaus fällt jedoch auch in diesen Fällen in die Vollziehung des Landes.
 (6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, liegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung ob. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft.
-(7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Artikel 11, 12 und 14 Abs. 2 und 3 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache getroffen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an das zuständige Bundesministerium über. Das Nähere können die nach den Artikeln 11, 12 und 14 Abs. 2 und 3 ergehenden Bundesgesetze regeln.
+(7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Artikel 11, 12 und 14 Abs. 2 und 3 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache getroffen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an das zuständige Bundesministerium über. Das Nähere können die nach den Artikel 11, 12 und 14 Abs. 2 und 3 ergehenden Bundesgesetze regeln.
 (8) In Angelegenheiten, die nach Artikel 11 und 12 der Bundesgesetzgebung vorbehalten sind, steht dem Bund das Recht zu, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
 (9) Die Länder sind im Bereich ihrer Gesetzgebung befugt, die zur Regelung des Gegenstandes erforderlichen Bestimmungen auch auf dem Gebiet des Straf- und Zivilrechtes zu treffen.
 
@@ -205,11 +205,11 @@ Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder
 (2) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12002695","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 21","id":"NOR12006150","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 21. (1) Das Dienstrecht, einschließlich des Besoldungssystems und des Disziplinarrechtes, wird für jene Angestellten des Bundes und der Länder, die behördliche Aufgaben zu besorgen haben, nach einheitlichen Grundsätzen durch Bundesgesetz geregelt (Artikel 10, Z 16 und Artikel 12, Z 9). Hiebei wird insbesondere auch festgesetzt, inwieweit bei der Regelung der Rechte und Pflichten dieser Angestellten, unbeschadet der Diensthoheit des Bundes und der Länder, Personalvertretungen teilzunehmen haben.
+Artikel 21. (1) Das Dienstrecht einschließlich des Besoldungssystems und des Disziplinarrechtes wird für jene Angestellten des Bundes und der Länder, die behördliche Aufgaben zu besorgen haben, nach einheitlichen Grundsätzen durch Bundesgesetz geregelt (Artikel 10 Absatz 1 Ziffer 16 und Artikel 12 Absatz 1 Ziffer 8).
 (2) Die Diensthoheit gegenüber den Angestellten des Bundes wird von den obersten Organen des Bundes, die Diensthoheit gegenüber den Angestellten der Länder von den obersten Organen der Länder ausgeübt. Gegenüber den beim Rechnungshof Angestellten wird die Diensthoheit des Bundes vom Präsidenten des Rechnungshofes ausgeübt.
-(3) Die Bestellung und das Dienstrecht jener Angestellten der Gebiets- und Ortsgemeinden, die behördliche Aufgaben zu vollziehen haben, werden im Zusammenhang mit der Organisation der Verwaltung geregelt.
+(3) Die Bestellung und das Dienstrecht jener Angestellten der Gebietsgemeinden, die behördliche Aufgaben zu vollziehen haben, werden in Zusammenhang mit der Organisation der Verwaltung (Artikel 120) geregelt.
 (4) Die Möglichkeit des Wechsels zwischen dem Dienst beim Bund, den Ländern und den Gemeinden bleibt den öffentlichen Angestellten jederzeit gewahrt. Der Dienstwechsel wird im Einvernehmen der zur Ausübung der Diensthoheit berufenen Stellen vollzogen. Durch Bundesgesetz können besondere Einrichtungen zur Erleichterung des Dienstwechsels geschaffen werden.
 (5) Amtstitel für die Organe des Bundes, der Länder und der Gemeinden können durch Bundesgesetz einheitlich festgesetzt werden. Sie sind gesetzlich geschützt.
 
@@ -794,7 +794,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR12006155","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 102","id":"NOR12006154","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeibehörden, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Artikel 20, Absatz 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die nach Artikel 10 ergehenden Bundesgesetze. In den Fällen, in denen die Bundespolizeibehörden in Angelegenheiten des selbständigen Wirkungsbereiches der Länder Vollziehungsakte zu besorgen haben, steht die Befugnis zu Weisungen dem Landeshauptmann zu.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
@@ -802,7 +802,7 @@ Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und
 (3) Dem Bund bleibt es vorbehalten, auch in den im Absatz 2 aufgezählten Angelegenheiten den Landeshauptmann mit der Vollziehung des Bundes zu beauftragen.
 (4) Die Errichtung von eigenen Bundesbehörden für andere als die im Absatz 2 bezeichneten Angelegenheiten kann nur mit Zustimmung der beteiligten Länder erfolgen.
 (5) Im örtlichen Wirkungsbereich einer Bundespolizeibehörde, der eine Bundessicherheitswache beigegeben ist, darf von einer anderen Gebietskörperschaft ein Wachkörper nicht aufgestellt und unterhalten werden. Die Auflösung von Wachkörpern, deren Errichtung oder Beibehaltung im Widerspruch mit dieser Bestimmung steht, fällt in die Vollziehung des Bundes.
-(6) Die Errichtung von Bundespolizeibehörden, die Festsetzung ihres örtlichen Wirkungsbereiches und auf Verwaltungsgebieten, auf denen die nach Artikel 10 ergehenden Bundesgesetze eine Vollziehung durch Bundespolizeibehörden vorsehen, ihres sachlichen Wirkungsbereiches, ferner die Erlassung der besonderen Dienstvorschriften für ihre Organe erfolgen durch Verordnung der Bundesregierung.
+(6) Die Errichtung von Bundespolizeibehörden, die Festsetzung ihres örtlichen Wirkungsbereiches und auf Verwaltungsgebieten, auf denen die nach Artikel 10 ergehenden Bundesgesetze eine Vollziehung durch Bundespolizeibehörden vorsehen, ihres sachlichen Wirkungsbereiches, ferner die Erlassung der besonderen Dienstvorschriften für ihre Organe erfolgen durch Verordnung der Bundesregierung. Soweit einer solchen Behörde die Besorgung von Angelegenheiten übertragen werden soll, die in den selbständigen Vollziehungsbereich des Landes fallen, kann die Verordnung erst erlassen werden, wenn die Übertragung dieser Geschäfte an die Bundespolizeibehörde durch ein Gesetz des betreffenden Landes ausgesprochen worden ist.
 (7) Ergibt sich in einzelnen Gemeinden die Notwendigkeit, wegen Gefährdung der öffentlichen Ruhe und Ordnung besondere Maßnahmen zu treffen, so kann der zuständige Bundesminister mit diesen Maßnahmen für die Dauer der Gefährdung eigene Bundesorgane betrauen.
 
 ## Art. 103
@@ -859,56 +859,95 @@ Artikel 110. Der gemäß Artikel 11, Absatz 5, zur Rechtsprechung oberster Insta
 Artikel 111. In den Angelegenheiten des Bauwesens und des Abgabenwesens steht die Entscheidung in oberster Instanz besonderen Kollegialbehörden zu. Die Zusammensetzung und Bestellung dieser Kollegialbehörden wird landesgesetzlich geregelt.
 
 ## Art. 112
-<!-- {"label":"Art. 112","id":"NOR12002787","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 112","id":"NOR12006157","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 112. (Anm.: Entfallen.)
+Artikel 112.
+Nach Maßgabe der Artikel 108 bis 111 gelten für die Bundeshauptstadt Wien im übrigen die Bestimmungen des Abschnittes C dieses Hauptstückes mit Ausnahme des Artikels 119 Absatz 4 und des Artikels 119a. Artikel 142 Absatz 2 lit. d findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
 
 ## Art. 115
-<!-- {"label":"Art. 115","id":"NOR12002790","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 115","id":"NOR12006158","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-**C. Gemeinden.**
-Artikel 115. Die allgemeine staatliche Verwaltung in den Ländern wird gemäß den nachfolgenden Bestimmungen nach dem Grundsatz der Selbstverwaltung eingerichtet.
+C. Gemeinden.
+Artikel 115.
+(1) Soweit in den folgenden Artikeln von Gemeinden die Rede ist, sind darunter die Ortsgemeinden zu verstehen.
+(2) Soweit nicht ausdrücklich eine Zuständigkeit des Bundes festgesetzt ist, hat die Landesgesetzgebung das Gemeinderecht nach den Grundsätzen der folgenden Artikel dieses Abschnittes zu regeln. Die Zuständigkeit zur Regelung der gemäß den Artikeln 118 und 119 von den Gemeinden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 
 ## Art. 116
-<!-- {"label":"Art. 116","id":"NOR12002791","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 116","id":"NOR12006160","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 116. (1) Verwaltungssprengel und Selbstverwaltungskörper, in die sich die Länder gliedern, sind die Ortsgemeinden und die Gebietsgemeinden.
-(2) Die Ortsgemeinden sind den Gebietsgemeinden und diese den Ländern untergeordnet.
+Artikel 116.
+(1) Jedes Land gliedert sich in Gemeinden. Die Gemeinde ist Gebietskörperschaft mit dem Recht auf Selbstverwaltung und zugleich Verwaltungssprengel. Jedes Grundstück muß zu einer Gemeinde gehören.
+(2) Die Gemeinde ist selbständiger Wirtschaftskörper. Sie hat das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben sowie im Rahmen der Finanzverfassung ihren Haushalt selbständig zu führen und Abgaben auszuschreiben.
+(3) Einer Gemeinde mit mindestens 20.000 Einwohnern ist, wenn Landesinteressen hiedurch nicht gefährdet werden, auf ihren Antrag durch Landesgesetz ein eigenes Statut (Stadtrecht) zu verleihen. Ein solcher Gesetzesbeschluß darf nur mit Zustimmung der Bundesregierung kundgemacht werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß bei dem zuständigen Bundesministerium eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß diese verweigert wird. Eine Stadt mit eigenem Statut hat neben den Aufgaben der Gemeindeverwaltung auch die der Bezirksverwaltung zu besorgen.
+(4) Durch die zuständige Gesetzgebung (Artikel 10 bis 15) kann für einzelne Zwecke die Bildung von Gemeindeverbänden vorgesehen werden. Soweit solche Gemeindeverbände Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen sollen, ist den verbandsangehörigen Gemeinden ein maßgebender Einfluß auf die Besorgung der Aufgaben des Verbandes einzuräumen. Bei der Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR12002792","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 117","id":"NOR12006161","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 117. (1) Ortsgemeinden mit mehr als 20.000 Einwohnern sind auf ihren Antrag zu Gebietsgemeinden zu erklären. Bei ihnen fällt die Bezirksverwaltung mit der Gemeindeverwaltung zusammen.
-(2) Die bisherigen Städte mit eigenem Statut werden Gebietsgemeinden.
+**Artikel117.**
+(1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
+- a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
+- b) der Gemeindevorstand (Stadtrat), bei Städten mit eigenem Statut der Stadtsenat;
+- c) der Bürgermeister.
+(2) Die Wahlen in den Gemeinderat finden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller Staatsbürger statt, die in der Gemeinde ihren ordentlichen Wohnsitz haben. In der Wahlordnung dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger gezogen sein als in der Wahlordnung zum Landtag. Es kann jedoch bestimmt werden, daß das aktive und passive Wahlrecht in den Gemeinderat Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten, dann nicht zukommt, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Die Bestimmungen über die Wahlpflicht bei den Wahlen zum Landtag (Artikel95 Absatz 1 letzter Satz) finden für die Wahlen in den Gemeinderat sinngemäß Anwendung. Die Wahlordnung kann bestimmen, daß die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muß. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+(3) Zu einem Beschluß des Gemeinderates ist die einfache Mehrheit der in beschlußfähiger Anzahl anwesenden Mitglieder desselben erforderlich; es können jedoch für bestimmte Angelegenheiten andere Beschlußfassungserfordernisse vorgesehen werden.
+(4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluß behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
+(5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
+(6) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Verwaltungsbeamter als Magistratsdirektor zu bestellen.
 
 ## Art. 118
-<!-- {"label":"Art. 118","id":"NOR12002793","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 118","id":"NOR12006162","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 118. Die Ortsgemeinden und Gebietsgemeinden sind auch selbständige Wirtschaftskörper; sie haben das Recht, Vermögen aller Art zu besitzen und zu erwerben und innerhalb der Schranken der Bundes- und Landesgesetze darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben, ihren Haushalt selbständig zu führen und Abgaben einzuheben.
+Artikel 118.
+(1) Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
+(2) Der eigene Wirkungsbereich umfaßt neben den im Artikel 116 Absatz 2 angeführten Angelegenheiten alle Angelegenheiten, die im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet sind, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden. Die Gesetze haben derartige Angelegenheiten ausdrücklich als solche des eigenen Wirkungsbereiches der Gemeinde zu bezeichnen.
+(3) Der Gemeinde sind zur Besorgung im eigenen Wirkungsbereich die behördlichen Aufgaben insbesondere in folgenden Angelegenheiten gewährleistet:
+- 1. Bestellung der Gemeindeorgane unbeschadet der Zuständigkeit überörtlicher Wahlbehörden; Regelung der inneren Einrichtungen zur Besorgung der Gemeindeaufgaben;
+- 2. Bestellung der Gemeindebediensteten und Ausübung der Diensthoheit unbeschadet der Zuständigkeit überörtlicher Disziplinar-, Qualifikations- und Prüfungskommissionen;
+- 3. örtliche Sicherheitspolizei (Artikel 15 Absatz 2), örtliche Veranstaltungspolizei;
+- 4. Verwaltung der Verkehrsflächen der Gemeinde, örtliche Straßenpolizei;
+- 5. Flurschutzpolizei;
+- 6. örtliche Marktpolizei;
+- 7. örtliche Gesundheitspolizei, insbesondere auch auf dem Gebiete des Hilfs- und Rettungswesens sowie des Leichen- und Bestattungswesens;
+- 8. Sittlichkeitspolizei;
+- 9. örtliche Baupolizei, soweit sie nicht bundeseigene Gebäude, die öffentlichen Zwecken dienen (Artikel 15 Absatz 5) zum Gegenstand hat;
+örtliche Feuerpolizei; örtliche Raumplanung;
+- 10. öffentliche Einrichtungen zur außergerichtlichen Vermittlung von Streitigkeiten;
+- 11. freiwillige Feilbietungen beweglicher Sachen.
+(4) Die Gemeinde hat die Angelegenheiten des eigenen Wirkungsbereiches im Rahmen der Gesetze und Verordnungen des Bundes und des Landes in eigener Verantwortung frei von Weisungen und - vorbehaltlich der Bestimmungen des Artikels 119a Absatz 5 - unter Ausschluß eines Rechtsmittels an Verwaltungsorgane außerhalb der Gemeinde zu besorgen. Dem Bund und dem Land kommt gegenüber der Gemeinde bei Besorgung ihres eigenen Wirkungsbereiches ein Aufsichtsrecht (Artikel 119a) zu. Die Bestimmungen des Artikels 12 Absatz 2 bleiben unberührt.
+(5) Der Bürgermeister, die Mitglieder des Gemeindevorstandes (Stadtrates, Stadtsenates) und allenfalls bestellte andere Organe der Gemeinde sind für die Erfüllung ihrer dem eigenen Wirkungsbereich der Gemeinde zugehörigen Aufgaben dem Gemeinderat verantwortlich.
+(6) In den Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde das Recht, ortspolizeiliche Verordnungen nach freier Selbstbestimmung zur Abwehr oder zur Beseitigung von das örtliche Gemeinschaftsleben störenden Mißständen zu erlassen, sowie deren Nichtbefolgung als Verwaltungsübertretung zu erklären. Solche Verordnungen dürfen nicht gegen bestehende Gesetze und Verordnungen des Bundes und des Landes verstoßen.
+(7) Auf Antrag einer Gemeinde kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereiches nach Maßgabe des Artikels 119a Absatz 3 durch Verordnung der Landesregierung beziehungsweise durch Verordnung des Landeshauptmannes auf eine staatliche Behörde übertragen werden. Soweit durch eine solche Verordnung eine Zuständigkeit auf eine Bundesbehörde übertragen werden soll, bedarf sie der Zustimmung der Bundesregierung. Soweit durch eine solche Verordnung des Landeshauptmannes eine Zuständigkeit auf eine Landesbehörde übertragen werden soll, bedarf sie der Zustimmung der Landesregierung. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach Absatz 6.
 
 ## Art. 119
-<!-- {"label":"Art. 119","id":"NOR12002794","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 119","id":"NOR12006163","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 119. (1) Die Organe der Ortsgemeinde sind die Ortsgemeindevertretung und das Ortsgemeindeamt, die Organe der Gebietsgemeinde die Gebietsgemeindevertretung und das Gebietsgemeindeamt.
-(2) Die Wahlen in alle Vertretungen finden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller Bundesbürger statt, die im Bereich der zu wählenden Vertretung ihren ordentlichen Wohnsitz haben. Die Erlassung der Wahlordnungen liegt der Landesgesetzgebung ob, in diesen Wahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger gezogen sein als in der Wahlordnung zum Landtag. Die Landesgesetzgebung kann jedoch bestimmen, daß das aktive und passive Wahlrecht in die Ortsgemeindevertretung Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten, dann nicht zukommt, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Die Bestimmungen über die Wahlpflicht bei den Wahlen zum Landtag (Artikel 95, Absatz 1, letzter Satz) finden für die Wahlen in alle Gemeindevertretungen sinngemäß Anwendung. Die Wahlordnung kann bestimmen, daß die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muß. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Für die Wahlen in die Gebietsgemeindevertretungen ist der Gerichtsbezirk Wahlkreis. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen.
-(3) In die Gebietsgemeindevertretungen sind nur Personen wählbar, die im Bereich der Gebietsgemeinde ihren ordentlichen Wohnsitz haben und zum Landtag wählbar sind.
-(4) Die Vertretungen können nach dem Grundsatz der Verhältniswahl aus ihrer Mitte für die einzelnen Zweige der Verwaltung besondere Verwaltungsausschüsse bestellen, die, soweit bestimmte Berufs- oder Interessentengruppen in Betracht kommen, auch noch durch die Heranziehung von Vertretern dieser Berufs- oder Interessentengruppen erweitert werden können.
-(5) Die Leiter der Gebietsgemeindeämter müssen rechtskundige Verwaltungsbeamte sein.
+Artikel 119.
+(1) Der übertragene Wirkungsbereich umfaßt die Angelegenheiten, die die Gemeinde nach Maßgabe der Bundesgesetze im Auftrag und nach den Weisungen des Bundes oder nach Maßgabe der Landesgesetze im Auftrag und nach den Weisungen des Landes zu besorgen hat.
+(2) Die Angelegenheiten des übertragenen Wirkungsbereichtes (Anm.: richtig: Wirkungsbereiches) werden vom Bürgermeister besorgt. Er ist hiebei in den Angelegenheiten der Bundesvollziehung an die Weisungen der zuständigen Organe des Bundes, in den Angelegenheiten der Landesvollziehung an die Weisungen der zuständigen Organe des Landes gebunden und nach Absatz 4 verantwortlich.
+(3) Der Bürgermeister kann einzelne Gruppen von Angelegenheiten des übertragenen Wirkungsbereiches - unbeschadet seiner Verantwortlichkeit - wegen ihres sachlichen Zusammenhanges mit den Angelegenheiten des eigenen Wirkungsbereiches Mitgliedern des Gemeindevorstandes (Stadtrates, Stadtsenates), anderen nach Artikel 117 Absatz 1 geschaffenen Organen oder bei Kollegialorganen deren Mitgliedern zur Besorgung in seinem Namen übertragen. In diesen Angelegenheiten sind die betreffenden Organe oder deren Mitglieder an die Weisungen des Bürgermeisters gebunden und nach Absatz 4 verantwortlich.
+(4) Wegen Gesetzesverletzung sowie wegen Nichtbefolgung einer Verordnung oder einer Weisung können die in den Absätzen 2 und 3 genannten Organe, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, wenn sie auf dem Gebiet der Bundesvollziehung tätig waren, vom Landeshauptmann, wenn sie auf dem Gebiet der Landesvollziehung tätig waren, von der Landesregierung ihres Amtes verlustig erklärt werden. Die allfällige Mitgliedschaft einer solchen Person zum Gemeinderat wird hiedurch nicht berührt.
+
+## Art. 119a
+<!-- {"label":"Art. 119a","id":"NOR12006164","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+
+Artikel 119a.
+(1) Der Bund und das Land üben das Aufsichtsrecht über die Gemeinde dahin aus, daß diese bei Besorgung des eigenen Wirkungsbereiches die Gesetze und Verordnungen nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt.
+(2) Das Land hat ferner das Recht, die Gebarung der Gemeinde auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu überprüfen. Das Ergebnis der Überprüfung ist dem Bürgermeister zur Vorlage an den Gemeinderat zu übermitteln. Der Bürgermeister hat die auf Grund des Überprüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten der Aufsichtsbehörde mitzuteilen.
+(3) Das Aufsichtsrecht und dessen gesetzliche Regelung stehen, insoweit als der eigene Wirkungsbereich der Gemeinde Angelegenheiten aus dem Bereich der Bundesvollziehung umfaßt, dem Bund, im übrigen den Ländern zu; das Aufsichtsrecht ist von den Behörden der allgemeinen staatlichen Verwaltung auszuüben.
+(4) Die Aufsichtsbehörde ist berechtigt, sich über jedwede Angelegenheit der Gemeinde zu unterrichten. Die Gemeinde ist verpflichtet, die von der Aufsichtsbehörde im einzelnen Fall verlangten Auskünfte zu erteilen und Prüfungen an Ort und Stelle vornehmen zu lassen.
+(5) Wer durch den Bescheid eines Gemeindeorgans in Angelegenheiten des eigenen Wirkungsbereiches in seinen Rechten verletzt zu sein behauptet, kann nach Erschöpfung des Instanzenzuges (Artikel 118 Absatz 4) innerhalb von zwei Wochen nach Erlassung des Bescheides dagegen Vorstellung bei der Aufsichtsbehörde erheben. Diese hat den Bescheid, wenn Rechte des Einschreiters durch ihn verletzt werden, aufzuheben und die Angelegenheit zur neuerlichen Entscheidung an die Gemeinde zu verweisen. Für Städte mit eigenem Statut kann die zuständige Gesetzgebung (Absatz 3) anordnen, daß die Vorstellung an die Aufsichtsbehörde nicht stattfindet.
+(6) Die Gemeinde hat im eigenen Wirkungsbereich erlassene Verordnungen der Aufsichtsbehörde unverzüglich mitzuteilen. Die Aufsichtsbehörde hat gesetzwidrige Verordnungen nach Anhörung der Gemeinde durch Verordnung aufzuheben und die Gründe hiefür der Gemeinde gleichzeitig mitzuteilen.
+(7) Sofern die zuständige Gesetzgebung (Absatz 3) als Aufsichtsmittel die Auflösung des Gemeinderates vorsieht, kommt diese Maßnahme in Ausübung des Aufsichtsrechtes des Landes der Landesregierung, in Ausübung des Aufsichtsrechtes des Bundes dem Landeshauptmann zu. Die Zulässigkeit der Ersatzvornahme als Aufsichtsmittel ist auf die Fälle unbedingter Notwendigkeit zu beschränken. Die Aufsichtsmittel sind unter möglichster Schonung erworbener Rechte Dritter zu handhaben.
+(8) Einzelne von der Gemeinde im eigenen Wirkungsbereich zu treffende Maßnahmen, durch die auch überörtliche Interessen in besonderem Maß berührt werden, insbesondere solche von besonderer finanzieller Bedeutung, können durch die zuständige Gesetzgebung (Absatz 3) an eine Genehmigung der Aufsichtsbehörde gebunden werden. Als Grund für die Versagung der Genehmigung darf nur ein Tatbestand vorgesehen werden, der die Bevorzugung überörtlicher Interessen eindeutig rechtfertigt.
+(9) Die Gemeinde hat im aufsichtsbehördlichen Verfahren Parteistellung; sie ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Artikel 131 und 132) und vor dem Verfassungsgerichtshof (Artikel 144) Beschwerde zu führen.
+(10) Die Bestimmungen dieses Artikels sind auf die Aufsicht über Gemeindeverbände, soweit diese Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen (Artikel 116 Absatz 4), entsprechend anzuwenden.
 
 ## Art. 120
-<!-- {"label":"Art. 120","id":"NOR12002795","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 120","id":"NOR12006165","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 120. (1) Die Festsetzung der weiteren Grundsätze für die Organisation der allgemeinen staatlichen Verwaltung in den Ländern nach den Artikeln 115 bis 119 ist Sache der Bundesverfassungsgesetzgebung; die Ausführung liegt den Landesgesetzgebungen ob.
-(2) Welche Verwaltungsgeschäfte sachlich und instanzenmäßig den Vertretungen und Verwaltungsausschüssen sowie den Ämtern zukommen, bestimmen die Bundesgesetzgebung und die Landesgesetzgebungen innerhalb ihrer verfassungsmäßigen Zuständigkeit.
-(3) Hiebei ist jedoch den Ortsgemeinden ein Wirkungsbereich in erster Instanz in folgenden Angelegenheiten gewährleistet:
-- 1. Obsorge für die Sicherheit der Person und des Eigentums (örtliche Sicherheitspolizei);
-- 2. Hilfs- und Rettungswesen;
-- 3. Sorge für die Erhaltung der Straßen, Wege, Plätze und Brücken der Gemeinde;
-- 4. örtliche Straßenpolizei;
-- 5. Flurschutz und Flurpolizei;
-- 6. Markt- und Lebensmittelpolizei;
-- 7. Gesundheitspolizei;
-- 8. Bau- und Feuerpolizei.
+Artikel 120.
+Die Zusammenfassung von Ortsgemeinden zu Gebietsgemeinden, deren Einrichtung nach dem Muster der Selbstverwaltung und die Festsetzung der weiteren Grundsätze für die Organisation der allgemeinen staatlichen Verwaltung in den Ländern ist Sache der Bundesverfassungsgesetzgebung; die Ausführung obliegt den Landesgesetzgebungen.
 
 ## Art. 121
 <!-- {"label":"Art. 121","id":"NOR12006075","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
@@ -1077,12 +1116,13 @@ Artikel 138. (1) Der Verfassungsgerichtshof erkennt ferner über Kompetenzkonfli
 (2) Der Verfassungsgerichtshof stellt weiters auf Antrag der Bundesregierung oder einer Landesregierung fest, ob ein Akt der Gesetzgebung oder Vollziehung gemäß Artikel 10 bis 15 in die Zuständigkeit des Bundes oder der Länder fällt.
 
 ## Art. 139
-<!-- {"label":"Art. 139","id":"NOR12002818","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 139","id":"NOR12006233","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
-Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder
-Landesbehörde auf Antrag eines Gerichtes, sofern aber eine solche Verordnung die Voraussetzung eines Erkenntnisses des Verfassungsgerichtshofes bilden soll, von Amts wegen;
+Artikel 139. (1) Der Verfassungsgerichtshof erkennt:
+über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes, sofern aber eine solche Verordnung die Voraussetzung eines Erkenntnisses des Verfassungsgerichtshofes bilden soll, von Amts wegen;
 über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung;
-über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung.
+über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung;
+über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Artikel 119a Absatz 6 auch auf Antrag der betroffenen Gemeinde.
 (2) Das Erkenntnis des Verfassungsgerichtshofes, mit dem die Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige Behörde zur unverzüglichen Kundmachung der Aufhebung; die Aufhebung tritt am Tag der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate nicht überschreiten darf.
 (3) Wenn die vom Gericht anzuwendende Verordnung bereits außer Kraft getreten ist und der Antrag daher gemäß Artikel 89 Absatz 3 gestellt wurde, hat sich das Erkenntnis des Verfassungsgerichtshofes auf den Ausspruch zu beschränken, ob die Verordnung gesetzwidrig war.
 
@@ -1113,7 +1153,7 @@ Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlver
 (2) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
 
 ## Art. 142
-<!-- {"label":"Art. 142","id":"NOR12006237","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 142","id":"NOR12006236","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
 
 Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird.
 (2) Die Anklage kann erhoben werden:
@@ -1121,7 +1161,7 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 - b) gegen die Mitglieder der Bundesregierung und die ihnen hinsichtlich der Verantwortlichkeit gleichgestellten Organe wegen Gesetzesverletzung: durch Beschluß des Nationalrates;
 - c) gegen die Mitglieder einer Landesregierung und die ihnen hinsichtlich der Verantwortlichkeit durch dieses Gesetz oder durch die Landesverfassung gleichgestellten Organe wegen Gesetzesverletzung: durch Beschluß des zuständigen Landtages;
 - d) gegen einen Landeshauptmann, dessen Stellvertreter (Artikel 105, Absatz 1) oder ein Mitglied der Landesregierung (Artikel 103, Absatz 2 und 3) wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes in Angelegenheiten der mittelbaren Bundesverwaltung, wenn es sich um ein Mitglied der Landesregierung handelt, auch der Weisungen des Landeshauptmannes in diesen Angelegenheiten: durch Beschluß der Bundesregierung;
-- e) (Anm.: lit. e war zum Zeitpunkt des Inkrafttretens des BVG, BGBl. Nr. 215/1962 am 18. 7. 1962 noch nicht in Geltung.)
+- e) gegen Organe der Bundeshauptstadt Wien, soweit sie Aufgaben aus dem Bereich der Bundesvollziehung im selbständigen Wirkungsbereich besorgen, wegen Gesetzesverletzung: durch Beschluß der Bundesregierung;
 - f) gegen einen Landeshauptmann wegen Nichtbefolgung einer Weisung gemäß Artikel 14 Abs. 8: durch Beschluß der Bundesregierung;
 - g) gegen einen Präsidenten oder Amtsführenden Präsidenten des Landesschulrates wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes: durch Beschluß der Bundesregierung.
 (3) Wird von der Bundesregierung gemäß Absatz 2, lit. d, die Anklage nur gegen einen Landeshauptmann oder dessen Stellvertreter erhoben, und erweist es sich, daß einem nach Artikel 103, Absatz 2, mit Angelegenheiten der mittelbaren Bundesverwaltung befaßten anderen Mitglied der Landesregierung ein Verschulden im Sinne des Absatzes 2, lit. d, zur Last fällt, so kann die Bundesregierung jederzeit bis zur Fällung des Erkenntnisses ihre Anklage auch auf dieses Mitglied der Landesregierung ausdehnen.
