@@ -147,7 +147,7 @@ Vorschußpflichten und Abrechnung
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12113808","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 10","id":"NOR12112609","since":"1997-08-15","amended_by":"BGBl. I Nr. 93/1997"} -->
 
 Inkrafttreten
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -158,3 +158,4 @@ Inkrafttreten
 (5) § 5a, § 5b Abs. 2 und 3 und § 5c Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 treten mit 1. Juli 1996 in Kraft.
 (6) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996 tritt mit 1. Juli 1996 in Kraft.
 (7) § 1 Abs. 1 Z 5 und Abs. 2 Z 10 sowie § 6 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ausgaben und Rückflüsse für Ansprüche nach dem Karenzurlaubszuschußgesetz, BGBl. Nr. 297/1995, auf Grund von Geburten vor dem 1. Juli 1997 gilt dieses Bundesgesetz weiterhin in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996.
+(8) § 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/1997 tritt mit 1. Mai 1996 in Kraft.
