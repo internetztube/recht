@@ -39,9 +39,9 @@ language_status: "official"
 § 5. Auf dem Bescheid des Bundesministers für wirtschaftliche Angelegenheiten, mit dem die Zulassung zur Prüfung verfügt wurde, ist zu vermerken, ob der Prüfungswerber für befähigt oder nicht für befähigt erkannt wurde. Außerdem ist ihm darüber ein Prüfungszeugnis auszustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12155489","since":"1994-09-15"} -->
+<!-- {"label":"§ 6","id":"NOR40025246","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-§ 6. Die Prüfungsgebühr beträgt 2 800,-- Schilling.
+§ 6. Die Prüfungsgebühr beträgt 203,48 Euro.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12155490","since":"1994-09-15"} -->
