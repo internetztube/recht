@@ -336,13 +336,14 @@ Eröffnungsbilanz, Spaltungs-, Übernahmeverträge, Umgründungsplan
 § 49. Der Bundesminister für Verkehr, Innovation und Technologie hat alljährlich dem Nationalrat einen Bericht über die von ihm bestellten gemeinwirtschaftlichen Leistungen und die eingetretenen Veränderungen vorzulegen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40048016","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40062375","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-6. Teil
-Sonderbestimmungen
-Abgabenrechtliche Begünstigungen
+**6. Teil**
+**Sonderbestimmungen**
+**Abgabenrechtliche Begünstigungen**
 § 50. (1) Für die in diesem Bundesgesetz geregelten Gründungs-, Umgründungs-, Verschmelzungs- und Umwandlungsvorgänge und die damit im Zusammenhang stehenden Rechtsgeschäfte oder rechtsgeschäftlichen Erklärungen sind keine bundesgesetzlich geregelten Abgaben zu entrichten.
 (2) Die ÖBB-Infrastruktur Bau AG und die ÖBB-Infrastruktur Betrieb AG sind von bundesgesetzlichen Abgaben mit Ausnahme der Umsatzsteuer, von den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsabgaben befreit, soweit sich diese Abgaben und Gebühren aus der Erfüllung der jeweiligen in diesem Bundesgesetz vorgesehenen Aufgaben dieser Gesellschaften ergeben. Diese Befreiung bezieht sich auch auf sämtliche Gebühren, die aus dem Abschluss von Verträgen gemäß § 35 resultieren.
+(3) Die von der ÖBB-Holding AG entrichtete Kommunalsteuer ist von den gemäß § 3 Abs. 4 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993, in der jeweils geltenden Fassung im Unternehmen ÖBB-Gesellschaften zusammengefassten Gesellschaften konzernintern in dem Verhältnis zu tragen, in dem ihre Arbeitslöhne weder dem Bereich Infrastruktur noch der Erbringung gemeinwirtschaftlicher Leistungen zuzuordnen sind.
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40048017","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
@@ -486,10 +487,10 @@ erteilt.
 (13) Der Teilbetrieb Bahnbus der Österreichischen Bundesbahnen kann im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften auch vor der im §7 Abs.1 angeordneten Übertragung des Teilbetriebes Personenverkehr der Österreichischen Bundesbahnen aus den Österreichischen Bundesbahnen abgespalten werden, wobei dieser Teilbetrieb nicht an die ÖBB-Personenverkehr AG übertragen werden muss.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40048023","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 55","id":"NOR40062376","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Vollziehung
-§ 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 2, § 43 und § 47 Abs. 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50, § 50a, § 52 Abs. 1 zweiter bis vierter Satz und § 54 Abs. 10 der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
+§ 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 2, § 43 und § 47 Abs. 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50 Abs. 1 und 2, § 50a, § 52 Abs. 1 zweiter bis vierter Satz und § 54 Abs. 10 der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40060208","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
