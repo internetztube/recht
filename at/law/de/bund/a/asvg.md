@@ -47,6 +47,12 @@ language_status: "official"
 **Meldung in der Krankenversicherung der Rentner.**
 § 38. Die Träger der Pensionsversicherung haben alle für den Beginn und das Ende der Krankenversicherung des Rentners maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung dem zuständigen Träger der Krankenversicherung unverzüglich bekanntzugeben.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12093496","since":"1956-01-01"} -->
+
+**Allgemeine Beitragsgrundlage bei verspäteter Anmeldung.**
+§ 48. Sind auf Grund verspäteter, unrichtiger oder unterlassener Anmeldung Beiträge nachzuzahlen, so sind sie nach dem Entgelt, auf das gleichartig Versicherte im Zeitpunkt der Nachberechnung Anspruch haben, zu berechnen; für die Beitragszahlung sind auch die sonstigen in diesem Zeitpunkt geltenden Vorschriften anzuwenden.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093498","since":"1956-01-01"} -->
 
@@ -98,6 +104,14 @@ language_status: "official"
 **Leistungsansprüche.**
 **Entstehen der Leistungsansprüche.**
 § 85. Die Ansprüche auf die Leistungen aus der Kranken-, Unfall- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die im Zweiten, Dritten und Vierten Teil dieses Bundesgesetzes hiefür vorgesehenen Voraussetzungen erfüllt werden.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12093555","since":"1956-01-01"} -->
+
+**Zusammentreffen eines Rentenanspruches aus der Pensionsversicherung mit einem Rentenanspruch aus der Unfallversicherung.**
+§ 92. (1) Trifft ein Rentenanspruch aus der Pensionsversicherung mit Ausnahme eines Anspruches auf Alters(Knappschaftsalters)rente und eines Anspruches auf Hinterbliebenenrente nach einem Alters(Knappschaftsalters)rentner mit einem Rentenanspruch aus der Unfallversicherung zusammen, so ruht der Rentenanspruch aus der Pensionsversicherung mit dem halben Betrage des niedrigeren der beiden Rentenansprüche.
+(2) Tritt an Stelle einer Versehrtenrente Anstaltspflege oder Versehrtengeld, so ruht der Rentenanspruch aus der Pensionsversicherung in der bisherigen Höhe weiter. Lief vor der Anstaltspflege oder dem Bezug des Versehrtengeldes keine Rente, so steht die Anstaltspflege oder der Bezug des Versehrtengeldes für die Anwendung des Abs. 1 dem Bezug der Vollrente gleich.
+(3) Wird die Rente aus der Unfallversicherung abgefunden, so ruht der Rentenanspruch aus der Pensionsversicherung in der sich nach dem Betrage der beiden Ansprüche gemäß Abs. 1 ergebenden Höhe durch so viele Monate, als der Abfindungsbetrag volle Monatsbeträge der Unfallrente enthält.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
@@ -179,11 +193,24 @@ language_status: "official"
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
+## § 272
+<!-- {"label":"§ 272","id":"NOR12093789","since":"1956-01-01"} -->
+
+**Berufsunfähigkeitsrente bei Arbeitslosigkeit.**
+§ 272. (1) Anspruch auf Berufsunfähigkeitsrente hat, wenn die allgemeinen Voraussetzungen für den Anspruch (§ 235) erfüllt sind, auch der Versicherte, der das 60. Lebensjahr vollendet hat und seit mindestens einem Jahr ununterbrochen arbeitslos im Sinne des § 11 des Arbeitslosenversicherungsgesetzes, BGBl. Nr. 184/1949, in der jeweils geltenden Fassung ist, für die weitere Dauer der Arbeitslosigkeit. Die Rente fällt mit dem Ablauf des Monates weg, in dem der Berechtigte eine pensionsversicherungspflichtige Beschäftigung oder eine selbständige Erwerbstätigkeit antritt. § 253 Abs. 2 und § 254 Abs. 3 sind auf die Berufsunfähigkeitsrente bei Arbeitslosigkeit entsprechend anzuwenden.
+(2) Ist eine Rente nach Abs. 1 wegen Antritt einer Beschäftigung oder selbständigen Erwerbstätigkeit weggefallen und endet die Beschäftigung (Erwerbstätigkeit), so lebt die Rente auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Beschäftigung im früher gewährten Ausmaß wieder auf, und zwar mit dem dem Ende der Beschäftigung folgenden Monatsersten, wenn die Anzeige vor Ablauf des dem Ende der Beschäftigung folgenden Monates erstattet wird, sonst mit dem der Erstattung der Anzeige folgenden Monatsersten.
+
 ## § 282
 <!-- {"label":"§ 282","id":"NOR12093804","since":"1956-01-01"} -->
 
 **Hinterbliebenenrenten.**
 § 282. Anspruch auf Hinterbliebenenrenten besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
+
+## § 290
+<!-- {"label":"§ 290","id":"NOR12093815","since":"1956-01-01"} -->
+
+**Ausstattungsbeitrag.**
+§ 290. § 268 ist mit der Maßgabe anzuwenden, daß als Ausstattungsbeitrag für jeden anrechenbaren Beitragsmonat bis zum Tage der Antragstellung 5 v. H. der Bemessungsgrundlage (§ 238) geleistet wird.
 
 ## § 291
 <!-- {"label":"§ 291","id":"NOR12093816","since":"1956-01-01"} -->
@@ -255,6 +282,170 @@ language_status: "official"
 (2) Wird einer Anordnung des Versicherungsträgers im Sinne des Abs. 1 nicht entsprochen, so kann er der Entscheidung über den Leistungsanspruch den Sachverhalt, soweit er festgestellt ist, zugrunde legen. Dies darf jedoch nur geschehen, wenn die Anordnung unter Androhung der Säumnisfolgen und mit Setzung einer angemessenen Frist vorgenommen wird. Die Anordnung ist aufzuheben, wenn die aufgeforderte Person glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert war, der Anordnung fristgerecht nachzukommen.
 (3) Zur Klärung der Frage, ob ein Krankheitszustand ganz oder teilweise als Berufskrankheit anzusehen ist, kann der Träger der Unfallversicherung eine gutächtliche Äußerung des Arbeitsinspektionsarztes beim Zentralarbeitsinspektorate einholen. Einem Antrage des Arbeitsinspektionsarztes auf Vornahme von Ermittlungen, erforderlichenfalls von weiteren ärztlichen Untersuchungen hat der Versicherungsträger zu entsprechen.
 
+## § 370
+<!-- {"label":"§ 370","id":"NOR12093919","since":"1956-01-01"} -->
+
+**3. UNTERABSCHNITT.**
+**Leistungsstreitverfahren erster Instanz.**
+**Schiedsgerichte, Sitz und Bezeichnung.**
+§ 370. (1) Für jedes Land wird je ein Schiedsgericht der Sozialversicherung errichtet.
+(2) Das Schiedsgericht für das Land Wien und das Schiedsgericht für das Land Niederösterreich haben ihren Sitz in Wien, die Schiedsgerichte für die übrigen Länder in den Landeshauptstädten.
+(3) Die Schiedsgerichte führen die Bezeichnung „Schiedsgericht der Sozialversicherung für .... (folgt der Name des Landes) in .... (folgt der Name der Stadt, in der das Schiedsgericht seinen Sitz hat)“.
+
+## § 371
+<!-- {"label":"§ 371","id":"NOR12093920","since":"1956-01-01"} -->
+
+**Sachliche Zuständigkeit der Schiedsgerichte.**
+§ 371. Die Schiedsgerichte sind in erster Instanz ausschließlich zuständig zur Entscheidung über Streitigkeiten
+- 1. in Leistungssachen nach § 354,
+- 2. in Verfahrenskostensachen nach § 359 Abs. 2 und 4.
+
+## § 372
+<!-- {"label":"§ 372","id":"NOR12093921","since":"1956-01-01"} -->
+
+**Örtliche Zuständigkeit der Schiedsgerichte.**
+§ 372. (1) Die örtliche Zuständigkeit der Schiedsgerichte richtet sich nach dem Wohnsitz (Sitz), in Ermangelung eines solchen nach dem Aufenthaltsort des Klägers im Inland. Mangels eines Wohnsitzes (Sitzes) oder Aufenthaltsortes im Inland ist das Schiedsgericht der Sozialversicherung für Wien zuständig. Die Frage, ob ein Wohnsitz, Sitz oder Aufenthaltsort gegeben ist, ist nach den Vorschriften der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, zu beurteilen.
+(2) Wird die örtliche Zuständigkeit durch den Wohnsitz begründet, so geht sie, wenn der Wohnsitz während eines anhängigen Verfahrens verlegt wird, auf das nach dem neuen Wohnsitz zuständige Schiedsgericht über.
+
+## § 373
+<!-- {"label":"§ 373","id":"NOR12093922","since":"1956-01-01"} -->
+
+**Amtswegige Wahrnehmung der Zuständigkeit durch die Schiedsgerichte.**
+§ 373. Die Schiedsgerichte haben ihre Zuständigkeit von Amts wegen wahrzunehmen.
+
+## § 374
+<!-- {"label":"§ 374","id":"NOR12093923","since":"1956-01-01"} -->
+
+**Streitigkeiten über die örtliche Zuständigkeit.**
+§ 374. (1) Ist das angerufene Schiedsgericht örtlich nicht zuständig, so hat es mit Beschluß, der auch ohne mündliche Verhandlung gefaßt werden kann, seine Unzuständigkeit auszusprechen und die Klage an das örtlich zuständige Schiedsgericht zu überweisen. Das Schiedsgericht, an das die Klage überwiesen wurde, kann seine Unzuständigkeit nicht mehr mit der Begründung aussprechen, daß es nicht örtlich zuständig ist.
+(2) Erklären sich mehrere Schiedsgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Streitsache zuerst anhängig gemacht wurde.
+
+## § 375
+<!-- {"label":"§ 375","id":"NOR12093924","since":"1956-01-01"} -->
+
+**Delegierung.**
+§ 375. (1) Das örtlich zuständige Schiedsgericht hat, wenn es infolge Ablehnung eines Mitgliedes gemäß § 380 an der Ausübung der Gerichtsbarkeit gehindert ist, von Amts wegen die Delegierung eines anderen Schiedsgerichtes beim Oberlandesgericht Wien zu beantragen; dieses entscheidet über den Antrag endgültig.
+(2) Abs. 1 ist entsprechend anzuwenden, wenn Gründe der Zweckmäßigkeit für die Behandlung der Streitsache durch ein anderes als das örtlich zuständige Schiedsgericht sprechen.
+
+## § 376
+<!-- {"label":"§ 376","id":"NOR12093925","since":"1956-01-01"} -->
+
+**Zusammensetzung der Schiedsgerichte.**
+§ 376. (1) Das Schiedsgericht besteht aus einem ständigen Vorsitzenden, der erforderlichen Anzahl von Stellvertretern des Vorsitzenden und aus Beisitzern aus dem Kreise der Versicherten und ihrer Dienstgeber. Die Mitglieder des Schiedsgerichtes dürfen weder Mitglieder von Verwaltungskörpern eines Versicherungsträgers noch Bedienstete eines solchen sein.
+(2) Der ständige Vorsitzende und seine Stellvertreter sind vom Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung aus dem Kreise der bei einem Gericht am Sitze des Schiedsgerichtes ernannten Richter zu bestellen. Wird ein Vorsitzender eines Schiedsgerichtes (dessen Stellvertreter) zur Disziplinarstrafe der Versetzung mit gleichem Rang an einen anderen Dienstort verurteilt, so hat das Disziplinargericht zugleich auf Entsetzung als Vorsitzender (Stellvertreter) des Schiedsgerichtes zu erkennen.
+(3) Die Beisitzer sind auf Grund von Vorschlägen der örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber von dem nach dem Sprengel des Schiedsgerichtes in Betracht kommenden Landeshauptmann auf die Amtsdauer von fünf Jahren zu berufen. Bestehen für einzelne Gruppen von Dienstnehmern keine öffentlich-rechtlichen Interessenvertretungen, so hat der Landeshauptmann für die betreffenden Gruppen Vorschläge des Österreichischen Gewerkschaftsbundes, und zwar der örtlich und sachlich in Betracht kommenden Gewerkschaft einzuholen; bestehen für einzelne Gruppen von Dienstgebern keine öffentlich-rechtlichen Interessenvertretungen, so ist es dem Landeshauptmann anheimgestellt, Vorschläge allenfalls bestehender freier Interessenvertretungen dieser Gruppen einzuholen. Für die Erstattung der Vorschläge ist eine Frist von mindestens einem Monat zu setzen. Soweit innerhalb der gesetzten Frist Vorschläge nicht einlangen, hat der Landeshauptmann die Beisitzer ohne Vorschläge zu berufen.
+(4) Als Beisitzer darf nur berufen werden, wer am Tage der Berufung das 24. Lebensjahr vollendet, seinen Wohn(Beschäftigungs)ort oder Betriebssitz im Sprengel des Schiedsgerichtes hat und im übrigen die persönlichen Voraussetzungen für die Bestellung zum Versicherungsvertreter (§ 420) erfüllt.
+(5) Die Beisitzer haben nach Ablauf der Amtsdauer ihr Amt so lange weiterzuführen, bis die neuen Beisitzer berufen sind.
+
+## § 379
+<!-- {"label":"§ 379","id":"NOR12093928","since":"1956-01-01"} -->
+
+**Entschädigungsansprüche, Ordnungsstrafen und Urlaube für Beisitzer.**
+§ 379. (1) Die Beisitzer haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis. Auf diesen Anspruch sind die für Schöffen geltenden Bestimmungen des Gebührenanspruchsgesetzes, BGBl. Nr. 136/1946, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(2) Der ständige Vorsitzende kann über Beisitzer, die der Sitzung ferngeblieben sind und ihr Fernbleiben nicht innerhalb einer Woche rechtfertigen, oder die ohne hinreichende Begründung wiederholt verspätet zu den Sitzungen eintreffen, oder die sich in anderer Weise ihren Pflichten entziehen, eine Ordnungsstrafe bis zu 1000 S für jeden Fall verhängen. Der Vorsitzende kann ihnen auch den Ersatz des dem Schiedsgerichte, den Parteien oder sonstigen Beteiligten durch das Fernbleiben oder verspätete Erscheinen erwachsenen Aufwandes ganz oder teilweise auferlegen.
+(3) Gegen Verfügungen nach Abs. 2 ist binnen zwei Wochen die Beschwerde an den Präsidenten des Oberlandesgerichtes Wien zulässig; dieser entscheidet endgültig.
+(4) Urlaube der Beisitzer bewilligt der ständige Vorsitzende.
+
+## § 382
+<!-- {"label":"§ 382","id":"NOR12093931","since":"1956-01-01"} -->
+
+**Senate.**
+§ 382. (1) Innerhalb jeder Abteilung sind nach Bedarf ein oder mehrere Senate einzurichten.
+(2) Jeder Senat besteht aus dem ständigen Vorsitzenden oder einem seiner Stellvertreter und zwei Beisitzern, von denen der eine dem Kreise der Dienstnehmer, der andere dem Kreise der Dienstgeber angehören muß. Von den Beisitzern ist tunlichst der eine aus dem Kreise der für die Abteilung in Betracht kommenden Dienstnehmer, der andere aus dem Kreise der Dienstgeber dieser Dienstnehmer zu entnehmen. Je nachdem, ob die Streitsache einen Arbeiter oder Angestellten betrifft, ist der Beisitzer aus dem Kreise der Dienstnehmer nach Tunlichkeit aus dem Kreise der Arbeiter oder Angestellten zu entnehmen.
+
+## § 384
+<!-- {"label":"§ 384","id":"NOR12093934","since":"1956-01-01"} -->
+
+**Wirkung der Einbringung der Klage.**
+§ 384. (1) Durch die rechtzeitige Einbringung der Klage tritt der Bescheid des Versicherungsträgers im Umfang des Klagebegehrens außer Kraft; insoweit werden frühere Bescheide, die durch den außer Kraft getretenen Bescheid abgeändert worden sind, nicht wieder wirksam.
+(2) Der Versicherungsträger hat dem Kläger die Leistung, die Gegenstand der Klage ist, bis zur rechtskräftigen Beendigung des Verfahrens vorläufig insoweit zu gewähren, als dies dem außer Kraft getretenen Bescheid entspricht.
+(3) Die Bestimmung des Abs. 2 gilt nicht, wenn der Versicherungsträger im Hinblick auf eine Änderung der Verhältnisse während des Verfahrens einen neuen Bescheid erläßt, ferner bei Streitigkeiten über die Wiederaufnahme des Heilverfahrens Unfallverletzter.
+
+## § 387
+<!-- {"label":"§ 387","id":"NOR12093937","since":"1956-01-01"} -->
+
+**Grundsätze des schiedsgerichtlichen Verfahrens.**
+§ 387. (1) Die Verhandlungen vor den Schiedsgerichten sind nach den Grundsätzen der Öffentlichkeit, Mündlichkeit, Unmittelbarkeit und freien Beweiswürdigung durchzuführen.
+(2) Die Schiedsgerichte können die Aufnahme ihnen notwendig erscheinender Beweise von Amts wegen anordnen.
+
+## § 389
+<!-- {"label":"§ 389","id":"NOR12093939","since":"1956-01-01"} -->
+
+**Mündliche Verhandlung, Protokoll.**
+§ 389. (1) Der Kläger und der Beklagte sowie ihre Vertreter sind zur mündlichen Verhandlung derart zu laden, daß zwischen der Zustellung der Ladung und der Tagsatzung womöglich nicht mehr als zwei Wochen liegen.
+(2) Ist eine Partei trotz ausgewiesener Ladung zur Verhandlung nicht erschienen, so kann die Verhandlung auch in ihrer Abwesenheit durchgeführt werden.
+(3) Über die mündliche Verhandlung ist ein Protokoll aufzunehmen. Dieses hat die Namen der Mitglieder des Senates, der Parteien und ihrer Vertreter und die wesentlichen Vorkommnisse der Verhandlung zu beurkunden. Das Protokoll ist vom Vorsitzenden und vom Schriftführer, sofern ein solcher der Verhandlung zugezogen war, zu unterfertigen.
+
+## § 392
+<!-- {"label":"§ 392","id":"NOR12093942","since":"1956-01-01"} -->
+
+**Urteil, Verkündung und schriftliche Ausfertigung.**
+§ 392. (1) Das Urteil des Schiedsgerichtes ist, wenn möglich, gleich nach Schluß der Verhandlung zu verkünden. Die Verkündung ist von der Anwesenheit der Parteien unabhängig.
+(2) Das Urteil ist binnen zwei Wochen nach Verkündung oder, wenn es nicht verkündet wurde, binnen zwei Wochen nach der Fällung schriftlich an die Parteien auszufertigen. Gleichzeitig ist auch dem Bundesministerium für soziale Verwaltung und dem Hauptverband je eine schriftliche Ausfertigung des Urteiles zuzustellen.
+(3) Die schriftlichen Ausfertigungen des Urteiles müssen die Namen aller Mitglieder des Senates enthalten, die bei der Schöpfung des Urteiles mitgewirkt haben. Spruch und Begründung sind äußerlich zu sondern. Die Begründung hat eine gedrängte Darstellung des Sachverhaltes zu enthalten.
+(4) Die Urschrift des Urteiles ist vom Vorsitzenden und vom Schriftführer, sofern ein solcher der Verhandlung zugezogen war, zu unterschreiben und beim Akte des Schiedsgerichtes aufzubewahren.
+
+## § 393
+<!-- {"label":"§ 393","id":"NOR12093943","since":"1956-01-01"} -->
+
+**Beschlüsse.**
+§ 393. Alle Entscheidungen des Schiedsgerichtes, die nicht über den erhobenen Anspruch ergehen, erfolgen durch Beschluß.
+
+## § 394
+<!-- {"label":"§ 394","id":"NOR12093944","since":"1956-01-01"} -->
+
+**Rechtsmittelbelehrung.**
+§ 394. Den schriftlichen Ausfertigungen der Entscheidungen ist eine schriftliche Rechtsmittelbelehrung anzuschließen.
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR12093945","since":"1956-01-01"} -->
+
+**Vollstreckung von Urteilen und Beschlüssen der Schiedsgerichte.**
+§ 395. (1) Zur Vollstreckung rechtskräftiger Urteile und Beschlüsse des Schiedsgerichtes und der vor dem Schiedsgericht abgeschlossenen Vergleiche sind die ordentlichen Gerichte berufen. Die Exekution ist bei dem hiefür nach den §§ 18 und 19 der Exekutionsordnung, RGBl. Nr. 79/1896, in der jeweils geltenden Fassung, zuständigen Gericht zu beantragen und nach deren Bestimmungen durchzuführen.
+(2) Auf Antrag einer Partei hat der Vorsitzende des Schiedsgerichtes die Vollstreckbarkeit des Exekutionstitels zu bestätigen.
+
+## § 398
+<!-- {"label":"§ 398","id":"NOR12093948","since":"1956-01-01"} -->
+
+**Aufsicht über die Schiedsgerichte.**
+§ 398. Die Aufsicht über das Schiedsgericht steht dem Präsidenten des Oberlandesgerichtes zu, in dessen Sprengel es seinen Sitz hat. Er kann in die Geschäftsführung des Schiedsgerichtes selbst oder durch einen Vertreter Einsicht nehmen. Wahrgenommene Unregelmäßigkeiten hat er, soweit dies im eigenen Wirkungskreise möglich ist, selbst abzustellen, sonst geeignete Anträge an das Bundesministerium für Justiz zu stellen.
+
+## § 399
+<!-- {"label":"§ 399","id":"NOR12093949","since":"1956-01-01"} -->
+
+**Kosten der Schiedsgerichte.**
+§ 399. (1) Alle den Schiedsgerichten aus ihrer Tätigkeit erwachsenden Kosten sind von den Trägern der Sozialversicherung zu tragen, soweit sie nicht nach § 407 einem anderen auferlegt werden. Hiezu gehört auch die von den Schiedsgerichten für die Besorgung der Kanzleigeschäfte (§ 397) zu leistende Vergütung. Diese ist vom Bundesministerium für Justiz nach Anhörung des Hauptverbandes festzusetzen; sie kann in einem Pauschbetrag bestimmt werden.
+(2) Zur vorläufigen Bestreitung der Kosten der Schiedsgerichte haben die Träger der Sozialversicherung den Schiedsgerichten einen entsprechenden Erlag zu erteilen. Die tatsächlich erwachsenen Kosten haben die ständigen Vorsitzenden der Schiedsgerichte auf die beteiligten Versicherungsträger nach dem Verhältnis der Zahl der Streitigkeiten, an denen diese beteiligt waren, vierteljährlich aufzuteilen. Die hienach zu leistenden Beträge sind von den Versicherungsträgern binnen vier Wochen nach Bekanntgabe zu leisten.
+
+## § 402
+<!-- {"label":"§ 402","id":"NOR12093952","since":"1956-01-01"} -->
+
+**Verfahren.**
+§ 402. (1) Über Berufungen gegen Urteile und über Rekurse gegen Beschlüsse der Schiedsgerichte entscheidet das Oberlandesgericht Wien.
+(2) Die Berufung ist beim Schiedsgericht, dessen Urteil angefochten wird, in zweifacher Ausfertigung binnen vier Wochen nach Zustellung des angefochtenen Urteiles einzubringen. Die Frist zur Erstattung der Berufungsmitteilung beträgt ebenfalls vier Wochen.
+(3) Der Rekurs ist beim Schiedsgericht, dessen Beschluß angefochten wird, in einer Ausfertigung binnen vier Wochen nach Zustellung des angefochtenen Beschlusses einzubringen.
+(4) Verspätet erhobene Berufungen sowie unzulässige oder verspätet erhobene Rekurse sind vom Schiedsgericht zurückzuweisen.
+(5) Das Oberlandesgericht Wien entscheidet über die im § 400 bezeichneten Berufungen und über die im § 401 bezeichneten Rekurse in nichtöffentlicher Sitzung und ohne vorhergehende mündliche Verhandlung. Es kann jedoch auch eine mündliche Berufungsverhandlung auf Antrag oder von Amts wegen anordnen, wenn dies im einzelnen Falle zur Entscheidung über die eingelegte Berufung erforderlich erscheint.
+(6) Je eine schriftliche Ausfertigung der Entscheidung des Oberlandesgerichtes Wien ist auch dem Bundesministerium für soziale Verwaltung und dem Hauptverband zuzustellen.
+(7) Gegen die Entscheidung des Oberlandesgerichtes Wien ist ein weiteres Rechtsmittel ausgeschlossen.
+
+## § 403
+<!-- {"label":"§ 403","id":"NOR12093953","since":"1956-01-01"} -->
+
+§ 403. (1) Auf das Verfahren über die im § 400 bezeichneten Berufungen finden, soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, die Vorschriften des Ersten Abschnittes des Vierten Teiles und des Fünften Teiles der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung sinngemäß Anwendung.
+(2) Auf das Verfahren über die im § 401 bezeichneten Rekurse finden, soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, die Vorschriften des Dritten Abschnittes des Vierten Teiles der Zivilprozeßordnung sinngemäß Anwendung.
+
+## § 405
+<!-- {"label":"§ 405","id":"NOR12093955","since":"1956-01-01"} -->
+
+§ 405. Soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, hat das Oberlandesgericht Wien bei Ausübung der ihm in diesem Unterabschnitt übertragenen Aufgaben die für Oberlandesgerichte geltenden Vorschriften der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, anzuwenden.
+
+## § 407
+<!-- {"label":"§ 407","id":"NOR12093957","since":"1956-01-01"} -->
+
+§ 407. (1) Hat eine Partei oder deren Vertreter durch Mutwillen, Verschleppung oder Irreführung Verfahrenskosten veranlaßt, so kann sie das Schiedsgericht der Sozialversicherung (das Oberlandesgericht Wien) dieser Partei oder diesem Vertreter ohne Rücksicht darauf, daß sie nach sonstigen Vorschriften dieses Bundesgesetzes von einer anderen Partei zu tragen wären, ganz oder teilweise auferlegen.
+(2) Einem Zeugen oder Sachverständigen, der ohne genügenden Grund einer Ladung keine Folge leistet oder die Aussage oder die Abgabe des Gutachtens verweigert, hat das Schiedsgericht der Sozialversicherung (das Oberlandesgericht Wien) den Ersatz der durch diese Säumnis oder Weigerung verursachten Verfahrenskosten aufzuerlegen.
+
 ## § 415
 <!-- {"label":"§ 415","id":"NOR12093965","since":"1956-01-01"} -->
 
@@ -285,11 +476,77 @@ language_status: "official"
 **Nähere Vorschriften über die Führung der Versicherungsunterlagen.**
 § 459. Das Bundesministerium für soziale Verwaltung hat nach Anhörung des Hauptverbandes nähere Vorschriften über den Umfang, den Inhalt und die Form der von den Versicherungsträgern nach § 457 zu führenden Aufzeichnungen sowie über die Mitwirkung der Behörden der Arbeitslosenversicherung und der Kriegsopferversorgung nach § 458 zu erlassen.
 
+## § 469
+<!-- {"label":"§ 469","id":"NOR12094047","since":"1956-01-01"} -->
+
+**Leistungen aus der Unfallversicherung.**
+§ 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
+
 ## § 477
 <!-- {"label":"§ 477","id":"NOR12094065","since":"1956-01-01"} -->
 
 **Erhöhung der Renten bei Entfall des Schadenersatzanspruches gegen das Eisenbahnunternehmen.**
 § 477. Die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
+
+## § 478
+<!-- {"label":"§ 478","id":"NOR12094066","since":"1956-01-01"} -->
+
+**3. UNTERABSCHNITT.**
+**Pensionsversicherung.**
+**Zusätzliche Pensionsversicherung bei der Versicherungsanstalt der österreichischen Eisenbahnen.**
+§ 478. (1) Die Versicherungsanstalt der österreichischen Eisenbahnen ist berechtigt, für in der Pensionsversicherung pflichtversicherte Bedienstete der Österreichischen Bundesbahnen und der Versicherungsanstalt selbst eine zusätzliche Pensionsversicherung durchzuführen.
+(2) Die Durchführung der zusätzlichen Pensionsversicherung wird durch ein besonderes Bundesgesetz geregelt. Bis zum Inkrafttreten des besonderen Bundesgesetzes ist die zusätzliche Pensionsversicherung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und auf die wirtschaftlichen Bedürfnisse der Versicherten durch die Satzung des Versicherungsträgers zu regeln.
+
+## § 484
+<!-- {"label":"§ 484","id":"NOR12094078","since":"1956-01-01"} -->
+
+**Empfänger außerordentlicher Ruhe(Versorgungs)genüsse.**
+§ 484. Personen, die von einer öffentlich-rechtlichen Körperschaft, Anstalt, Stiftung oder einem öffentlichen Fonds, deren Bedienstete nach den Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, in der jeweils geltenden Fassung versichert sind, einen außerordentlichen, nicht auf Rechtsansprüchen beruhenden Ruhe(Versorgungs)genuß oder einen Unterhaltsbeitrag im Sinne des § 98 des Gesetzes vom 25. Jänner 1914, RGBl. Nr. 15 (Dienstpragmatik), oder anderer gleichartiger Vorschriften erhalten, sind nach den gleichen Bestimmungen versicherungspflichtig und für den Fall der Krankheit versichert.
+
+## § 486
+<!-- {"label":"§ 486","id":"NOR12094082","since":"1956-01-01"} -->
+
+**Ruhen des Leistungsanspruches.**
+§ 486. Bei Personen, die nach den Bestimmungen des Ersten Teiles in der Krankenversicherung pflichtversichert sind, tritt ein Ruhen des Anspruches auf Leistungen nach den gesetzlichen Bestimmungen über die Krankenversicherung der Bundesangestellten nicht ein.
+
+## § 489
+<!-- {"label":"§ 489","id":"NOR12094085","since":"1956-01-01"} -->
+
+**Aufnahme in ein öffentlich-rechtliches Dienstverhältnis oder Ausscheiden aus einem solchen.**
+§ 489. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches hinsichtlich der Pflichtversicherung sind in der Krankenversicherung der Bundesangestellten entsprechend anzuwenden.
+
+## § 495
+<!-- {"label":"§ 495","id":"NOR12094091","since":"1956-01-01"} -->
+
+**Übernahme der Ansprüche und Anwartschaften aus der Ruhestands- und Hinterbliebenenversorgung der Notarkasse in München.**
+§ 495. In der Pensionsversicherung bei der Versicherungsanstalt des österreichischen Notariates übernommene Anwartschaften der Ruhestands- und Hinterbliebenenversorgung der ehemaligen Notarkasse in München werden bei Eintritt des Versicherungsfalles in der Leistung nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung über die Pensionsversicherung berücksichtigt. Hiebei gelten die bei der Notarkasse in der Zeit vom 1. Juli 1939 bis 9. April 1945 erworbenen Dienstzeiten (auch die Zeiten eines Anwärterdienstes) als anrechenbare Beitragszeiten. Soweit für die Bemessung der Leistungen die Monatseinkommen zugrunde zu legen sind, von denen der veränderliche Beitrag gemäß § 36 Abs. 2 des Notarversicherungsgesetzes 1938 zu bemessen gewesen wäre, tritt an deren Stelle der auf den Monat entfallende Teil der Jahreseinkünfte, von denen in dem betreffenden Jahre der veränderliche Teil der Abgabe zur Notarkasse bemessen worden ist.
+
+## § 496
+<!-- {"label":"§ 496","id":"NOR12094092","since":"1956-01-01"} -->
+
+**Versicherungsbeiträge.**
+§ 496. Bemessungsgrundlage für den veränderlichen Beitrag der Notare (§ 36 Abs. 2 lit. b des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung) sind die nach den Vorschriften über die Einkommensteuer versteuerbaren Einkünfte des Vormonates aus dem Notariate; im übrigen bleiben die Vorschriften über den veränderlichen Beitrag unverändert.
+
+## § 499
+<!-- {"label":"§ 499","id":"NOR12094095","since":"1956-01-01"} -->
+
+**Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis bei nachfolgendem Übertritt in die Pensionsversicherung nach dem Notarversicherungsgesetz.**
+§ 499. (1) Scheidet nach dem 31. Dezember 1955 ein auf Grund eines Dienstverhältnisses der im § 308 Abs. 1 erwähnten Art beschäftigter Dienstnehmer aus diesem Dienstverhältnis aus, ohne daß ihm ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und wird er sodann nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung pensionsversichert, ohne daß er zwischenweilig nach diesem Bundesgesetz pensionsversichert war, so sind die §§ 311 bis 313 dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß der Überweisungsbetrag (§ 312) an die Versicherungsanstalt des österreichischen Notariates zu leisten ist und die in dem Überweisungsbetrag nach § 311 berücksichtigten Dienstzeiten als Beitragszeiten im Sinne des Notarversicherungsgesetzes gelten.
+(2) Ist ein auf Grund eines Dienstverhältnisses der im § 308 Abs. 1 erwähnten Art beschäftigter Dienstnehmer aus diesem Dienstverhältnis vor dem 1. Jänner 1956 ausgeschieden, ohne daß ihm ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und sodann nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung pensionsversichert worden, ohne daß er zwischenweilig nach anderer gesetzlicher Bestimmung renten- oder pensionsversichert war, so ist Abs. 1 entsprechend mit folgender Maßgabe anzuwenden:
+- 1. Ist das Ausscheiden vor dem 1. August 1951 erfolgt, so ist der Berechnung des Überweisungsbetrages das Entgelt zugrunde zu legen, das der Dienstnehmer im letzten Monat vor dem Ausscheiden bezogen hätte, wenn er in der gleichen Dienststellung und mit der gleichen für die Vorrückung in höhere Bezüge anrechenbaren Dienstzeit erst im August 1951 ausgeschieden wäre.
+- 2. Der Überweisungsbetrag ist höchstens von einem Entgelt von 1800 S, wenn aber das Ausscheiden nach dem 31. Juli 1954 erfolgte, höchstens von einem Entgelt von 2400 S zu berechnen.
+
+## § 504
+<!-- {"label":"§ 504","id":"NOR12094102","since":"1956-01-01"} -->
+
+**Erwerb einer fremden Staatsbürgerschaft.**
+§ 504. Österreichischen Staatsbürgern, die in der im § 500 Abs. 1 angeführten Zeit aus einem der dort angeführten Gründe ausgewandert sind und nach der Auswanderung die Staatsbürgerschaft eines fremden Staates erworben und hiedurch die österreichische Staatsbürgerschaft verloren haben, sind die im § 228 Abs. 1 Z. 1 angeführten Ersatzzeiten bei Zutreffen der sonstigen Voraussetzungen anzurechnen.
+
+## § 505
+<!-- {"label":"§ 505","id":"NOR12094103","since":"1956-01-01"} -->
+
+**Weiterversicherung in der Krankenversicherung.**
+§ 505. Die Frist zur Stellung des Antrages auf Weiterversicherung in der Krankenversicherung endet, wenn der Begünstigte nach dem 31. Dezember 1955 in das Gebiet der Republik Österreich zurückkehrt, mit Ablauf von sechs Monaten nach der Rückkehr.
 
 ## § 507
 <!-- {"label":"§ 507","id":"NOR12094108","since":"1956-01-01"} -->
@@ -362,6 +619,20 @@ language_status: "official"
 **Beitragsgrundlage bei bisheriger freiwilliger Rentenversicherung.**
 § 521. Für Personen, die nach den bisherigen Bestimmungen in einer Rentenversicherung selbst- oder weiterversichert waren und gemäß § 515 Abs. 1 Z. 2 als Weiterversicherte gelten, ist die Beitragsgrundlage – unbeschadet des § 76 Abs. 2 – der Betrag, der der Höhe des im letzten Beitragszeitraum vor dem 1. Jänner 1956 entrichteten Beitrages unter Berücksichtigung der Beitragssätze nach § 77 entspricht.
 
+## § 523
+<!-- {"label":"§ 523","id":"NOR12094138","since":"1956-01-01"} -->
+
+**Berücksichtigung von Beitragsmonaten nach diesem Bundesgesetz in Leistungen aus der Pensionsversicherung nach den bisherigen Vorschriften.**
+§ 523. (1) Ein Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung kann auf Grund der Bestimmungen dieses Bundesgesetzes nicht erworben werden, wenn am 31. Dezember 1955 ein Anspruch auf Invalidenrente, Ruhegeld oder Knappschaftsvollrente läuft oder nachträglich für diesen Zeitpunkt zuerkannt wurde und nicht nachher der Rentenanspruch infolge einer Änderung in dem für den Rentenanspruch maßgebenden Tatbestand weggefallen ist.
+(2) Für Beitragsmonate, die während des Bestandes eines auf Grund der bisherigen Vorschriften zuerkannten Anspruches auf Invalidenrente, Ruhegeld oder Knappschaftsvollrente nach dem 31. Dezember 1955 erworben werden, gebührt auf Antrag nach Erwerbung von je zwölf Beitragsmonaten ein zusätzlicher Steigerungsbetrag zur Rente in der Höhe von 1,2 v. H. des Entgeltes einschließlich von Sonderzahlungen, insoweit für diese Sonderbeiträge entrichtet wurden. Den zusätzlichen Steigerungsbetrag hat der Träger der Rente zu gewähren. Für den Anfall des zusätzlichen Steigerungsbetrages gilt § 97 Abs. 1 erster Satz erster Halbsatz.
+(3) Die zusätzlichen Steigerungsbeträge nach Abs. 2 und nach § 54a Abs. 3 des Sozialversicherungs-Überleitungsgesetzes 1953 in der am 31. Dezember 1955 in Geltung gestandenen Fassung sind bei der Bemessung von nach § 522 Abs. 2 festzustellenden Hinterbliebenenrenten zu berücksichtigen.
+
+## § 524
+<!-- {"label":"§ 524","id":"NOR12094139","since":"1956-01-01"} -->
+
+**Ausschluß der Anwendung des § 362 Abs. 2.**
+§ 524. § 362 Abs. 2 ist nicht anzuwenden, wenn der Antrag auf Zuerkennung einer Invaliditäts- oder Knappschaftsvollrente mangels Vorliegens der Invalidität im Jahre 1955 durch rechtskräftige Entscheidung abgelehnt worden ist.
+
 ## § 525
 <!-- {"label":"§ 525","id":"NOR12094140","since":"1956-01-01"} -->
 
@@ -380,11 +651,28 @@ language_status: "official"
 **Leistungen bei Berufskrankheiten.**
 § 527. Leidet ein Versicherter beim Inkrafttreten dieses Bundesgesetzes an einer Krankheit, die erst auf Grund dieses Bundesgesetzes (Anlage 1) als Berufskrankheit anerkannt worden ist, so werden ihm die Leistungen der Unfallversicherung gewährt, wenn der Versicherungsfall nach dem 31. Dezember 1952 eingetreten ist und der Antrag innerhalb von sechs Monaten nach Kundmachung dieses Bundesgesetzes gestellt wird. Rechtskräftige Entscheidungen stehen nicht entgegen. Die Leistungen werden frühestens vom Inkrafttreten dieses Bundesgesetzes an gewährt.
 
+## § 528
+<!-- {"label":"§ 528","id":"NOR12094143","since":"1956-01-01"} -->
+
+**Höchstbetrag der Bemessungsgrundlage aus der Pensionsversicherung.**
+§ 528. Ist eine Bemessungsgrundlage nach § 238 oder 239 für einen vor dem Jahre 1960 gelegenen Bemessungszeitpunkt festzustellen, so tritt bei Anwendung des § 238 Abs. 4 an Stelle des Betrages von 2600 S
+| wenn der Bemessungszeitpunkt liegt | der Betrag von |
+| im | Jahre | 1956 | …………………………. | 2200 S |
+| ” | ” | 1957 | …………………………. | 2300 S |
+| ” | ” | 1958 | …………………………. | 2400 S |
+| ” | ” | 1959 | …………………………. | 2500 S. |
+
 ## § 528a
 <!-- {"label":"§ 528a","id":"NOR12094144","since":"1956-01-01","amended_by":"BGBl. Nr. 294/1957"} -->
 
 **Ruhen von Leistungsansprüchen bei Auslandsaufenthalt.**
 § 528a. Werden Renten aus der Pensionsversicherung auf Grund zwischenstaatlicher Übereinkommen nach dem Stande vom 1. Jänner 1956 für Zeiten des Auslandsaufenthaltes des Berechtigten gezahlt, so wird dazu die Ausgleichszulage nicht gewährt, solange nicht durch spätere zwischenstaatliche Übereinkommen anderes bestimmt wird.
+
+## § 530
+<!-- {"label":"§ 530","id":"NOR12094147","since":"1956-01-01"} -->
+
+**Zusammentreffen eines Ruhe(Versorgungs)genußanspruches aus einem pensionsversicherungsfreien Dienstverhältnis mit einem Rentenanspruch aus der Pensionsversicherung.**
+§ 530. Ist die Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis vor dem 1. Jänner 1956 unter der Bedingung erfolgt, daß der aus der Pensionsversicherung erwachsende Rentenanspruch auf den Ruhe(Versorgungs)genußanspruch angerechnet wird, so ist auf den Rentenanspruch, wenn er unter Anwendung des bisherigen Rechtes festgestellt ist, § 6 Abs. 2 lit. b und Abs. 4 des Rentenbemessungsgesetzes, BGBl. Nr. 151/1954, sonst § 93 des vorliegenden Bundesgesetzes beim Zusammentreffen mit dem Ruhe(Versorgungs)genußanspruch nicht anzuwenden.
 
 ## § 533
 <!-- {"label":"§ 533","id":"NOR12094150","since":"1956-01-01"} -->
@@ -400,6 +688,31 @@ language_status: "official"
 **Regelung der Beziehungen der Träger der Sozialversicherung und ihrer Verbände zu den im Sechsten Teil genannten Vertragspartnern.**
 § 534. (1) Bis zum Inkrafttreten der auf Grund der Bestimmungen dieses Bundesgesetzes abgeschlossenen Verträge mit den Ärzten und anderen Vertragspartnern zur Erbringung der Sachleistungen der Krankenversicherung sind für die Regelung dieser Beziehungen die im Zeitpunkt der Kundmachung dieses Bundesgesetzes geltenden Verträge maßgebend, soweit diese Verträge nicht den Bestimmungen des § 343 über die Auflösung des Vertragsverhältnisses widersprechen.
 (2) Die Bestimmungen über die Entscheidung von Streitigkeiten aus Verträgen mit den Vertragspartnern sind auch bei Streitigkeiten aus Verträgen, die vor dem 1. Jänner 1956 abgeschlossen worden sind, entsprechend anzuwenden.
+
+## § 535
+<!-- {"label":"§ 535","id":"NOR12094152","since":"1956-01-01"} -->
+
+**4. UNTERABSCHNITT.**
+**Übergangsbestimmungen zum Siebenten Teil (Verfahren) und zum Achten Teil (Aufbau der Verwaltung).**
+**Anwendung der Verfahrensbestimmungen.**
+§ 535. (1) Die Bestimmungen dieses Bundesgesetzes über das Verfahren sind auch auf Verfahren anzuwenden, die am 1. Jänner 1956 anhängig sind. Ist in einem so anhängigen Verfahren ein anderer Versicherungsträger oder eine andere Behörde zur weiteren Durchführung des Verfahrens zuständig, so ist die Sache an diesen (diese) abzugeben.
+(2) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Schiedsgerichten der Sozialversicherung anhängigen Verfahren sind nach den Bestimmungen des 3. und 4. Unterabschnittes des Abschnittes II des Siebenten Teiles dieses Bundesgesetzes unter Bedachtnahme auf die folgenden Abweichungen fortzusetzen:
+- a) die beim Schiedsgericht der Sozialversicherung gegen einen Feststellungsbescheid des Versicherungsträgers erhobene Berufung gilt vom Zeitpunkt ihrer Einbringung als Klage im Sinne des § 383 Abs. 2. Mit dem gleichen Zeitpunkt treten die Wirkungen des § 384 ein;
+- b) die Bestimmung des ersten Satzes des § 383 Abs. 2 ist nicht anzuwenden;
+- c) ein vor einem Schiedsgericht der Sozialversicherung anhängiges Verfahren, in dem Ruhen des Verfahrens eingetreten ist, ist nur fortzusetzen, wenn eine der beiden Parteien innerhalb von drei Monaten nach dem Wirksamkeitsbeginn dieses Bundesgesetzes einen Antrag auf Fortsetzung dieses Verfahrens stellt.
+(3) Sofern durch dieses Bundesgesetz Ansprüche auf Leistungen für Versicherungsfälle vor seinem Wirksamkeitsbeginn eingeräumt werden, steht die Rechtskraft bereits erlassener Bescheide der Anwendung dieser Bestimmungen nicht entgegen.
+(4) Die am 31. Dezember 1955 im Amte befindlichen Beisitzer der Schiedsgerichte scheiden mit 31. Dezember 1956 aus ihrem Amt aus.
+
+## § 536
+<!-- {"label":"§ 536","id":"NOR12094153","since":"1956-01-01"} -->
+
+**Amtsdauer der Verwaltungskörper.**
+§ 536. (1) Die Amtsdauer der am 31. Dezember 1955 im Amte befindlichen Verwaltungskörper endet am 31. Dezember 1958. § 425 zweiter und dritter Satz gelten entsprechend.
+(2) Die Bestimmungen des § 427 Abs. 2, wonach die Mitglieder der Landesstellenausschüsse und die Versicherungsvertreter in den Rentenausschüssen gleichzeitig der Hauptversammlung anzugehören haben, treten mit 1. Jänner 1959 in Kraft.
+(3) Soweit nach den Bestimmungen dieses Bundesgesetzes bei einem Versicherungsträger (Verband) eine Erhöhung der Zahl der Mitglieder der Verwaltungskörper eintritt, sind diese Verwaltungskörper in der Weise zu ergänzen, daß die erforderlichen Versicherungsvertreter von den örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber aus der Mitte der Hauptversammlung neu bestellt werden. Die Amtsdauer endet auch für diese Versicherungsvertreter mit 31. Dezember 1958.
+(4) Unbeschadet der Bestimmungen des Abs. 3 werden beim Hauptverband die am 31. Dezember 1955
+- a) dem Vorstand angehörenden Versicherungsvertreter Mitglieder der Hauptversammlung,
+- b) dem vom Vorstand gemäß § 31 Sozialversicherungs-Überleitungsgesetz 1953 eingesetzten Präsidialausschuß angehörenden Versicherungsvertreter Mitglieder des Vorstandes.
 
 ## § 537
 <!-- {"label":"§ 537","id":"NOR12094154","since":"1956-01-01"} -->
