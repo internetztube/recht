@@ -420,7 +420,7 @@ Rechte und Pflichten der Personalvertreter
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12103220","since":"1991-11-27","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 27","id":"NOR12106033","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
 
 § 27. (1) Ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
 (2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder zeitverpflichteter Soldat ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948 zu.
@@ -429,7 +429,7 @@ Rechte und Pflichten der Personalvertreter
 - 2. bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit
 auf den Vertreter sinngemäß anzuwenden, wenn die Vertretungstätigkeit mindestens zwei Wochen ununterbrochen gedauert hat und der Dienststellenleiter von Beginn und Ende der Vertretung ohne unnötigen Aufschub in Kenntnis gesetzt wurde.
 (4) Spricht sich der Ausschuß gegen die Kündigung oder Entlassung aus (Abs. 2), so geht die Zuständigkeit, das Dienstverhältnis durch Kündigung oder Entlassung zu beenden, auf den Leiter der Zentralstelle über. Dieser hat sich vor dem Ausspruch der Kündigung oder Entlassung mit dem für den Bediensteten zuständigen Zentralausschuß (Zentralwahlausschuß) zu beraten.
-(5) Wird ein Universitäts(Hochschul)assistent im zeitlich befristeten Dienstverhältnis zum Personalvertreter gewählt und würde seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis um die Zeit der Ausübung der Funktion als Personalvertreter, höchstens aber bis zu dem im § 175 Abs. 4 BDG 1979 oder im § 189 Abs. 1 oder Abs. 2 Z 2 BDG 1979 angeführten Höchstausmaß der Gesamtverwendungsdauer.
+(5) Wird ein Universitäts(Hochschul)assistent im zeitlich befristeten Dienstverhältnis zum Personalvertreter gewählt und würde seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis um die Zeit der Ausübung der Funktion als Personalvertreter, höchstens aber bis zu dem im § 175 Abs. 2 BDG 1979 oder im § 189 Abs. 1 oder Abs. 2 Z 2 BDG 1979 angeführten Höchstausmaß der Gesamtverwendungsdauer.
 (6) Abs. 5 gilt für die Vertragsassistenten mit der Maßgabe, daß die Gesamtverwendungsdauer das im § 51 Abs. 3 Z 2 und 3 des Vertragsbedienstetengesetzes 1948 sowie das im § 52 Abs. 2 des Vertragsbedienstetengesetzes 1948 angeführte Höchstausmaß nicht überschreiten darf.
 
 ## § 28
