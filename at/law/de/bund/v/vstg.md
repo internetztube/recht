@@ -108,10 +108,12 @@ language_status: "official"
 (2) Mit dem Tod des Bestraften erlischt die Vollstreckbarkeit der Geldstrafe.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12063097","since":"1991-02-01"} -->
+<!-- {"label":"§ 15","id":"NOR40007763","since":"2000-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Widmung von Geldstrafen**
-§ 15. Geldstrafen sowie der Erlös verfallener Sachen fließen, sofern die Verwaltungsvorschriften nicht anderes bestimmen, für Zwecke der Sozialhilfe dem Land, bestehen aber Sozialhilfeverbände, dem Sozialhilfeverband zu, in dessen Gebiet die Strafe verhängt wurde.
+§ 15. Geldstrafen sowie der Erlös verfallener Sachen fließen, sofern die Verwaltungsvorschriften nicht anderes bestimmen,
+- 1. dem Land für Zwecke der Sozialhilfe, bestehen aber Sozialhilfeverbände, dem Sozialhilfeverband, in dessen Gebiet die Strafe verhängt wurde, zu;
+- 2. dem Bund zu, sofern ein Bundesgesetz im Wirkungsbereich einer Bundespolizeibehörde vollzogen wurde.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12063098","since":"1991-02-01"} -->
