@@ -177,7 +177,7 @@ Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 (4) (Anm.: aufgehoben durch BGBl. Nr. 314/1994)
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12108783","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 27a","id":"NOR40013481","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Arbeitsmarktpolitische Maßnahmen für Klein- und Mittelunternehmen
 § 27a. (1) Beihilfen gemäß § 27 Abs. 1 lit. a an Unternehmen können ausschließlich an Klein- und Mittelunternehmen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten.
@@ -192,7 +192,7 @@ Arbeitsmarktpolitische Maßnahmen für Klein- und Mittelunternehmen
 gewährt werden.
 (6) Die Laufzeit der Darlehen darf längstens 20 Jahre betragen. Ein tilgungsfreier Zeitraum bis zu fünf Jahren ist zulässig. Verzinsliche Darlehen sind mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen.
 (7) Ein Zinsenzuschuß darf erst ab Anfall von Zinsen und nicht länger als fünf Jahre gewährt werden. Bei Vorliegen eines besonderen arbeitsmarktpolitischen Interesses kann dieser Zeitraum auf 20 Jahre verlängert werden.
-(8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, gewährt werden.
+(8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten des Bundes gewährt werden. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 BHG für Haftungsübernahmen die Ausfallsbürgschaft oder die Haftung als Bürge und Zahler (§ 1357 ABGB) in einem im Bundesfinanzgesetz festgelegten Ausmaß zu übernehmen. Zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1995, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2000 eingegangene Haftungsübernahmen gehen mit allen damit verbundenen Rechten und Pflichten mit Ablauf des 31. Dezember 2000 auf den Bund über.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40013482","since":"2000-12-30"} -->
@@ -253,18 +253,24 @@ Das Arbeitsmarktservice hat die gemäß lit. c in Betracht kommenden kollektivve
 (3) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen gemäß Abs. 1 zu berücksichtigen.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR12108784","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 35a","id":"NOR40013483","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen
 § 35a. (1) Beihilfen gemäß § 35 Abs. 1 lit. a an Unternehmen können ausschließlich an Unternehmen in Problemregionen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten.
 (2) Voraussetzung für die Gewährung von Beihilfen gemäß Abs. 1 ist, daß positive Auswirkungen der beabsichtigten Investitionen oder sonstigen Maßnahmen in arbeitsmarktpolitischer, volkswirtschaftlicher und betriebswirtschaftlicher Hinsicht mit besonderer Bedeutung für die jeweilige Region zu erwarten sind. Eine angemessene Beteiligung von Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, an der Maßnahme ist anzustreben.
 (3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Unternehmen in Problemregionen zu erlassen.
+(4) Die Beihilfe kann als Haftungsübernahme in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten des Bundes gewährt werden. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 BHG für Haftungsübernahmen die Ausfallsbürgschaft oder die Haftung als Bürge und Zahler (§ 1357 ABGB) in einem im Bundesfinanzgesetz festgelegten Ausmaß zu übernehmen. Zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1995, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2000 eingegangene Haftungsübernahmen gehen mit allen damit verbundenen Rechten und Pflichten mit Ablauf des 31. Dezember 2000 auf den Bund über.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12108792","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 39. (1) Begehren um Gewährung einer Beihilfe gemäß § 35 Abs. 1 lit. a können bei jeder regionalen Geschäftsstelle oder Landesgeschäftsstelle des Arbeitsmarktservice oder beim Bundesministerium für Arbeit und Soziales eingebracht werden. Über diese Begehren entscheidet der Bundesminister für Arbeit und Soziales nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer, sofern die Gesamtsumme des Begehrens einen Betrag von drei Millionen Schilling übersteigt, im Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten, deren Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können die Anhörung der Interessenvertretungen und der Berufsvereinigungen und das Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten entfallen. In einem solchen Fall sind die Interessenvertretungen und Berufsvereinigungen sowie die Bundesminister für Finanzen und für wirtschaftliche Angelegenheiten ehestmöglich über die getroffenen Maßnahmen in Kenntnis zu setzen.
 (2) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40013484","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 40. Beihilfen nach diesem Bundesgesetz, ausgenommen gemäß § 29, sind aus Bundesmitteln zu bestreiten. Der Bund tritt unmittelbar in alle im Zusammenhang mit Beihilfen an Unternehmen nach diesem Bundesgesetz, ausgenommen gemäß § 29, bestehenden Rechte und Pflichten ein.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40011339","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
