@@ -391,11 +391,11 @@ Anlage 1
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR12060839","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 1a","id":"NOR12064969","since":"1995-01-01","amended_by":"BGBl. Nr. 1071/1994"} -->
 
 Anlage 1a
 ---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12060840","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
@@ -405,11 +405,11 @@ Anlage 2
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR12060841","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 2a","id":"NOR12064970","since":"1995-01-01","amended_by":"BGBl. Nr. 1071/1994"} -->
 
 Anlage 2a
 ---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12060842","since":"1984-01-01"} -->
