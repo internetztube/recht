@@ -26,7 +26,7 @@ language_status: "official"
 (2) Sofern die Bundesregierung zum Abschluß von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zur Erleichterung des Reiseverkehrs zwischenstaatliche Vereinbarungen abschließen, durch die die Staatsbürger berechtigt werden, auch auf Grund anderer als der in Abs. 1 erwähnten Dokumente nach anderen Staaten auszureisen und in das Bundesgebiet einzureisen. In solchen Vereinbarungen kann, wenn sie der Erleichterung des Reiseverkehrs in grenznahe Gebiete von Nachbarstaaten der Republik Österreich dienen, festgelegt werden, daß diese Erleichterung nur für Staatsbürger gilt, die in grenznahen Gebieten der Republik ihren Wohnsitz oder Aufenthalt haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40017731","since":"2001-05-01","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40017732","since":"2001-10-01","amended_by":"BGBl. I Nr. 44/2001"} -->
 
 **Reisepässe**
 § 3. (1) Reisepässe werden ausgestellt als
@@ -35,6 +35,7 @@ language_status: "official"
 - 3. Diplomatenpässe.
 (2) Form und Inhalt der Reisepässe und Paßersätze (Personalausweis, Sammelreisepaß) werden entsprechend den international üblichen Anforderungen an Reisedokumente durch Verordnung des Bundesministers im Einvernehmen mit dem Hauptausschuß des Nationalrates bestimmt. Für Diplomatenpässe ist dabei das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen. Diese Verordnung hat unter Bedachtnahme auf die Handhabbarkeit, Fälschungssicherheit und Maschinenlesbarkeit jedenfalls Angaben über das Format, den Einband, die Anzahl der Seiten und die maschinenlesbare Zone zu enthalten, aus der an identitätsbezogenen Daten nur die Namen, das Geschlecht und das Geburtsdatum erkennbar sein dürfen und die Gültigkeitsdauer des Reisepasses enthalten sein muß.
 (3) Sofern die Ausstellung von Reisepässen und Personalausweisen automationsunterstützt erfolgt, bedürfen sie weder einer Unterschrift noch einer Anführung des Namens des Genehmigenden (§ 18 Abs. 4 AVG).
+(4) Personalausweise dürfen mit einem Datenträger versehen werden, auf dem der Inhaber automationsunterstützt ihn betreffende personenbezogene Daten für seinen persönlichen Gebrauch im Rechtsverkehr verarbeiten darf. Eine Verknüpfung dieser Daten mit Daten der Verordnung nach Abs. 2 darf nicht erfolgen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12063596","since":"1993-01-01"} -->
@@ -233,11 +234,11 @@ language_status: "official"
 (2) Der Bundesminister für Inneres kann überdies durch Verordnung amtlich ausgestellte Ausweise, aus denen die Identität und die Staatsbürgerschaft des Inhabers zu ersehen sind, als Paßersatz anerkennen, wenn gewährleistet ist, daß bei der Ausstellung die Bestimmungen der §§ 8 und 14 sinngemäß angewendet werden und der Ausweis entzogen wird, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ausstellung des Ausweises gerechtfertigt hätten oder rechtfertigen würden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40017737","since":"2001-05-01","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40017738","since":"2001-10-01","amended_by":"BGBl. I Nr. 44/2001"} -->
 
 **Personalausweise**
 § 19. (1) Der Besitz eines Reisepasses schließt die Ausstellung eines Personalausweises, der Besitz eines Personalausweises die Ausstellung eines Reisepasses nicht aus.
-(2) Auf die Ausstellung, die Gültigkeitsdauer und ihre Einschränkung, die Vorlagepflicht, die Versagung und die Entziehung von Personal ausweisen, weiters auf die Miteintragung von Kindern und auf die Ungültigerklärung einer Miteintragung sowie auf die Abnahme von Personalausweisen sind die diesbezüglichen, die gewöhnlichen Reisepässe betreffenden Bestimmungen dieses Bundesgesetzes einschließlich der §§ 9 Abs. 7 und 15 Abs. 5 mit der Maßgabe anzuwenden, daß Entziehungsverfahren oder Verfahren zur Ungültigerklärung der Miteintragung auf gültige Personalausweise beschränkt sind.
+(2) Auf die Ausstellung, die Gültigkeitsdauer und ihre Einschränkung, die Vorlagepflicht, die Versagung und die Entziehung von Personal ausweisen, sowie auf die Abnahme von Personalausweisen sind die diesbezüglichen, die gewöhnlichen Reisepässe betreffenden Bestimmungen dieses Bundesgesetzes einschließlich der §§ 9 Abs. 7 und 15 Abs. 5 mit der Maßgabe anzuwenden, daß Entziehungsverfahren auf gültige Personalausweise beschränkt sind.
 (3) Eine Änderung der die Person oder den Wohnort des Inhabers betreffenden Eintragungen im Personalausweis ist unzulässig.
 (4) Der Geltungsbereich der Personalausweise erstreckt sich auf jene Staaten, die Staatsbürgern die Einreise mit dem Personalausweis gestatten. Diese Staaten werden, wenn die Aufhebung der Paßpflicht auf einer zwischenstaatlichen Vereinbarung beruht, mit der Verlautbarung der zwischenstaatlichen Vereinbarung im Bundesgesetzblatt, in allen anderen Fällen durch Verlautbarung des Bundesministers für Inneres in der „Wiener Zeitung” bekanntgegeben.
 (5) Die Ausstellung, die Entziehung und die Einschränkung von Personalausweisen sowie die Miteintragung von Kindern und die Ungültigerklärung einer Miteintragung obliegt den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dieser, die Entziehung, die Einschränkung der Gültigkeitsdauer sowie die Ungültigerklärung einer Miteintragung auch den Vertretungsbehörden.
