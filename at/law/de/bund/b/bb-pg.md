@@ -41,7 +41,7 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (10) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke wie zB “Beamter” umfassen Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40020558","since":"2000-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40035050","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Versetzung in den dauernden Ruhestand**
 § 2. (1) Angestellte der Österreichischen Bundesbahnen im Sinne des § 1 Abs. 1 Z 1 sind auf ihr Ansuchen von den Österreichischen Bundesbahnen in den dauernden Ruhestand zu versetzen
@@ -55,6 +55,8 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 - 3. wenn sie durch Krankheit ein Jahr ununterbrochen an der Ausübung des Dienstes verhindert wurden und ihre Wiederverwendung nicht zu gewärtigen ist,
 - 4. wenn sie nicht innerhalb von drei Jahren nach der Versetzung in den zeitlichen Ruhestand reaktiviert werden konnten,
 - 5. wenn dienstliche Interessen ihre Entfernung vom Dienst erfordern, ohne dass durch Versetzung auf einen anderen Dienstposten gleichen Ranges Abhilfe getroffen werden kann.
+(3) Soweit die Beurteilung eines Rechtsbegriffes im Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) Befund und Gutachten einzuholen.
+(4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40020559","since":"2000-10-01"} -->
@@ -817,7 +819,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40020663","since":"2001-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40035057","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -828,6 +830,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 3. im Jahr 2003 ................. 30% und
 4. im Jahr 2004 ................. 40%
 der Vollpension nicht überschreiten.
+(4) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist in nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden. § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist bereits in allen zum Zeitpunkt seines In-Kraft-Tretens anhängigen Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
@@ -840,7 +843,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40031447","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 62","id":"NOR40035058","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -855,6 +858,7 @@ der Vollpension nicht überschreiten.
 - 4. § 14b Abs. 1 und 2, § 25 Abs. 3, § 49 Abs. 2 lit. b, § 56 Abs. 2 Z 3 lit. a, b und c, § 57 Abs. 2, § 59 und der Entfall des § 31 mit 1. Jänner 2002,
 - 5. § 16 Abs. 1, § 22 Abs. 3, § 23 samt Überschrift und § 32 Abs. 5 mit 1. April 2002,
 - 6. § 5 in der ab 1. Jänner 2003 geltenden Fassung, § 53c Abs. 3 und § 53d Abs. 3, 4 und 5 mit 1. Jänner 2003.
+(7) § 27 samt Überschrift, § 32 Abs. 3 und 4 und § 54b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten mit 1. Jänner 2003 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
