@@ -26,7 +26,7 @@ language_status: "official"
 (4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 11 bis 15, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40028938","since":"2002-03-30","amended_by":"BGBl. I Nr. 52/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40033068","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Schriftliche Aufzeichnung des Inhalts des Arbeitsvertrages**
 § 2. (1) Der Arbeitgeber hat dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstzettel) auszuhändigen. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit.
@@ -42,7 +42,8 @@ language_status: "official"
 - 9. Anfangsbezug (Grundgehalt, -lohn, weitere Entgeltbestandteile wie zB Sonderzahlungen), Fälligkeit des Entgelts,
 - 10. Ausmaß des jährlichen Erholungsurlaubes,
 - 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit des Arbeitnehmers, sofern es sich nicht um Arbeitsverhältnisse handelt, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, anzuwenden ist, und
-- 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen.
+- 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen,
+- 13. Name und Anschrift der Mitarbeitervorsorgekasse (MV-Kasse) des Arbeitnehmers oder für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/ 1972, unterliegen, Name und Anschrift der Bauarbeiter-Urlaubs- und Abfertigungskasse.
 (3) Hat der Arbeitnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor der Aufnahme der Auslandstätigkeit auszuhändigende Dienstzettel oder schriftliche Arbeitsvertrag zusätzlich folgende Angaben zu enthalten:
 - 1. voraussichtliche Dauer der Auslandstätigkeit,
 - 2. Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in Euro auszuzahlen ist,
