@@ -3426,12 +3426,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 
 **Leistungen der Pensionsversicherung.**
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
-- 1. aus den Versicherungsfällen des Alters
-  - a) die Altersrente (§§ 253, 270),
-  - b) die vorzeitige Altersrente bei Arbeitslosigkeit (§§ 253a, 270),
-  - c) die vorzeitige Altersrente bei langer Versicherungsdauer (§§ 253b, 270),
-  - d) die Gleitpension (§§ 253c, 270);
-(Anm.: lit. e aufgehoben durch BGBl. I Nr. 43/2000)
+- 1. aus dem Versicherungsfall des Alters die Alterspension;
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
   - b) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
@@ -3443,9 +3438,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 1. aus den Versicherungsfällen des Alters
   - a) der Knappschaftssold (§ 275),
   - b) die Knappschaftsaltersrente (§ 276),
-(Anm.: lit. c aufgehoben durch BGBl. I Nr. 71/2003)
-  - d) die vorzeitige Knappschaftsaltersrente bei langer Versicherungsdauer (§ 276),
-(Anm.: lit. e aufgehoben durch BGBl. I Nr. 71/2003)
+(Anm.: lit. c bis e aufgehoben durch BGBl. I Nr. 71/2003)
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
@@ -3777,7 +3770,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
   - a) für die Alterspension (Knappschaftsalterspension) 180 Monate;
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 43/2000)
-  - c) für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer – unbeschadet des § 276 Abs. 2 –, die Gleitpension (Knappschaftsgleitpension) und den Knappschaftssold 240 Monate.
+  - c) für den Knappschaftssold 240 Monate.
 (2) Die gemäß Abs. 1 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
 - 1. im Falle des Abs. 1 Z 1 innerhalb der letzten 120 Kalendermonate vor dem Stichtag liegen; dieser Zeitraum verlängert sich, wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils zwei Kalendermonate bis zum Höchstausmaß von 360 Kalendermonaten;
 - 2. im Falle des Abs. 1 Z 2 lit. a bis c innerhalb der letzten 360 Kalendermonate vor dem Stichtag liegen.
@@ -3787,7 +3780,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - 1. für die Alterspension (Knappschaftsalterspension) und für Leistungen aus einem Versicherungsfall der geminderten Arbeitsfähigkeit und des Todes, wenn bis zum Stichtag
   - a) mindestens 180 Beitragsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a, soweit sie zwölf Versicherungsmonate überschreiten, oder
   - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
-- 2. für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer und die Gleitpension (Knappschaftsgleitpension), wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 71/2003)
 - 3. für eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a beruhen, erworben sind.
 (4a) Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 4 sind auch Ersatzmonate nach § 227a dieses Bundesgesetzes oder nach § 116a GSVG oder nach § 107a BSVG im Ausmaß von höchstens 24 Kalendermonaten je Kind zu berücksichtigen, gezählt ab der Geburt des Kindes, wenn
 - 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
@@ -4054,7 +4047,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
 - 1. die Invalidität (§ 255) voraussichtlich sechs Monate andauert oder andauern würde,
 - 2. die Wartezeit erfüllt ist (§ 236) und
-- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension oder eine vorzeitige Alterspension bei langer Versicherungsdauer nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
+- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
 (2) Anspruch auf Invaliditätspension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
 (3) Nach Anfall einer Pension aus einem Versicherungsfall des Alters nach diesem Bundesgesetz mit Ausnahme des Knappschaftssoldes, nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz sowie nach Anfall einer Pension aus einem Versicherungsfall der Erwerbsunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz kann ein Anspruch auf Invaliditätspension nicht mehr entstehen.
 (4) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 300 Abs. 1), hat Anspruch auf Invaliditätspension, wenn
@@ -6659,7 +6652,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 460b. (1) Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration außer ihrem Beitrag zur gesetzlichen Pensionsversicherung einen Pensionsbeitrag zu leisten; dieser beträgt
 - 1. von den Bezügen bis zur Höchstbeitragsgrundlage (§ 45)
   - a) für Bedienstete, die zuletzt nach dem 31. Dezember 1995 in den Dienst eingetreten sind 1,3%,
-  - b) für Bedienstete, die zuletzt vor dem 1. Jänner 1996 in den Dienst eingetreten sind und – unter Bedachtnahme auf das Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992 – das für den Anspruch auf vorzeitige Alterspension nach § 253b Abs. 1 maßgebende Lebensalter nach dem 1. Juni 2021 erreichen werden 1,3%,
+  - b) für Bedienstete, die zuletzt vor dem 1. Jänner 1996 in den Dienst eingetreten sind und – unter Bedachtnahme auf das Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992 – das für den Anspruch auf Alterspension nach § 253 Abs. 1 maßgebende Lebensalter nach dem 31. Dezember 2024 erreichen werden 1,3%,
   - c) für alle übrigen Bediensteten 2,3%;
 - 2. von den den Höchstbetrag nach Z 1 übersteigenden Bezügen bis zum Zweifachen dieses Höchstbetrages 10,55%,
 - 3. von den den Höchstbetrag nach Z 2 übersteigenden Bezügen 10,8%.
@@ -8683,6 +8676,7 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit (vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit) oder auf vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) oder auf Gleitpension (Knappschaftsgleitpension) haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
 (8a) Auf Personen, die Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit einem Stichtag nach dem 31. Dezember 2003 und vor dem 2. Juni 2004 haben, sind, sofern nicht Abs. 9 anzuwenden ist, die §§ 253 Abs. 3 sowie 253b Abs. 2 und 3 in der am 30. Juni 2004 geltenden Fassung ab 1. Juli 2004 weiterhin anzuwenden. Abs. 11 gilt entsprechend.
 (9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – spätestens am 31. Dezember 2003 erfüllen, sind die §§ 238, 239, 253b, 261, 261b, 284, 284b und 588 Abs. 7 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 588 Abs. 7 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
+(9a) Auf Personen, die am Stichtag (§ 223 Abs. 2) nach Abs. 9, 10, 12 bis 14, 20 oder 22 die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) erfüllen, sind die §§ 254 Abs. 1 Z 3, 271 Abs. 1 Z 3 und 279 Abs. 1 Z 3 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden.
 (10) Die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) sind – mit Ausnahme der §§ 108h Abs. 1, 238, 239, 261, 261b, 284 Z 3 und 284b – auf Versicherungsfälle, in denen der Stichtag nach dem 30. Juni 2004 liegt, weiterhin anzuwenden, jedoch tritt abweichend von § 253b Abs. 1
 - 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte diesen Lebensmonat vollendet
   - – im Juli oder August oder September 2004 der 740. Lebensmonat,
@@ -8833,7 +8827,7 @@ des jeweiligen Richtsatzes.
 - – im Jahr 2021: 9,25 % 90,75 %,
 - – im Jahr 2022: 9,50 % 90,50 %,
 - – im Jahr 2023: 9,75 % 90,25 %,
-- – ab dem Jahr 2024: 10 % 90%.
+- – ab dem Jahr 2024: 10 % 90 %.
 Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Personen, die die Anspruchsvoraussetzungen für eine Alterspension (Knappschaftsalterspension) oder eine vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – in einem der angeführten Kalenderjahre erfüllen, bleiben die dem jeweiligen Kalenderjahr zugeordneten Prozentsätze gewahrt.
 
 ## § 608
@@ -8868,8 +8862,11 @@ Dabei sind jeweils außer Acht zu lassen:
 - 4. die Entwicklungs- und Implementierungskosten für die Einrichtung der Niederösterreichischen Gebietskrankenkasse als Kompetenzzentrum nach § 26 Abs. 3 KBGG, soweit diese Kosten nicht nach § 38 Abs. 3 KBGG abgegolten werden,
 - 5. die Kosten für Maßnahmen, die trägerübergreifende Zielvereinbarungen und das Controlling nach dem 6. Unterabschnitt des Abschnittes III des Ersten Teiles dieses Bundesgesetzes betreffen,
 - 6. die Kosten der Auflösung und Umgestaltung von Organisationseinheiten (insbesondere jener der elektronischen Datenverarbeitung), soweit diese auf Grund der Zusammenführung von gemeinsamen Aufgaben oder der Zusammenführung von Versicherungsträgern (zB nach § 538h) bzw. der Schaffung von Einrichtungen im Sinne des § 81 Abs. 2 dieses Bundesgesetzes entstehen;
-- 7. die Aufwendungen des Hauptverbandes und der Versicherungsträger im Zusammenhang mit der Pensionskassenversorgung der Sozialversicherungsbediensteten und
-- 8. die Aufwendungen und Belastungen für Maßnahmen zur Verringerung der Kosten für nicht auf wissenschaftlicher Grundlage oder nicht auf sonst gesichertem Wissen beruhende medizinische Leistungen (evidence based medicine) bis zu jenem Betrag, der sich aus dem diesbezüglichen Aufwand im Jahre 2003 ergibt. Abs. 8 erster und zweiter Satz gilt entsprechend.
+- 7. die Aufwendungen des Hauptverbandes und der Versicherungsträger im Zusammenhang mit der Pensionskassenversorgung der Sozialversicherungsbediensteten,
+- 8. die Aufwendungen und Belastungen für Maßnahmen zur Verringerung der Kosten für nicht auf wissenschaftlicher Grundlage oder nicht auf sonst gesichertem Wissen beruhende medizinische Leistungen (evidence based medicine) bis zu jenem Betrag, der sich aus dem diesbezüglichen Aufwand im Jahre 2003 ergibt. Abs. 8 erster und zweiter Satz gilt entsprechend,
+- 9. die Aufwendungen im Zusammenhang mit
+  - a) den zusätzlichen Verwaltungskosten auf Grund der EU-Erweiterung mit 1. Mai 2004 und
+  - b) den Vorkehrungen für die Einrichtung von Pensionskonten.
 (8) Abweichend von den Bestimmungen des Abs. 7 darf sich der Verwaltungsaufwand beim Hauptverband und der Verwaltungs- und Verrechnungsaufwand bei jenen Versicherungsträgern, die ihren diesbezüglichen Aufwand bis zum Jahr 2003 im Sinne des § 588 Abs. 14 zurückgeführt haben, im Jahr 2004 bis zu jenem Betrag erhöhen, der sich aus dem jeweiligen Verwaltungs- und Verrechnungsaufwand des Jahres 1999 zuzüglich der Inflationsrate des Jahres 2003 ergibt. Der Verwaltungsaufwand beim Hauptverband und der Verwaltungs- und Verrechnungsaufwand bei jenen Krankenversicherungsträgern, bei denen der Verwaltungsrat die Einhaltung der Zielvereinbarungen nach § 447c Abs. 1 Z 2 festgestellt hat, darf sich ab dem Geschäftsjahr 2005 im jeweiligen Jahr bis zu jenem Betrag erhöhen, der sich aus dem jeweiligen erhöhten Verwaltungs- und Verrechnungsaufwand des Jahres 1999 zuzüglich der Inflationsrate des jeweils vorangegangenen Jahres ergibt. Dies gilt für die Unfall- und Pensionsversicherungsträger mit der Maßgabe, dass die Einhaltung der Zielvereinbarungen nach § 32a von der Geschäftsführung des Hauptverbandes festzustellen ist.
 (9) Falls eine Rahmenvereinbarung über die ärztliche Bewilligung des chef- und kontrollärztlichen Dienstes der Sozialversicherungsträger zwischen dem Hauptverband und der Österreichischen Ärztekammer, Bundeskurie niedergelassene Ärzte bis zum 31. März 2004 nicht zu Stande kommt, ist die Bundesministerin für Gesundheit und Frauen ermächtigt, die Grundsätze der chef- und kontrollärztlichen Bewilligung, insbesondere die Umsetzung der Einholung der chef- und kontrollärztlichen Bewilligung, sowie der nachfolgenden Kontrolle und die Grundsätze der Dokumentation nach § 350 Abs. 3, durch Verordnung zu regeln. Eine nach In-Kraft-Treten der Verordnung abgeschlossene Rahmenvereinbarung und deren Übernahme in die Gesamtverträge kann erst nach Außer-Kraft-Treten der Verordnung in Geltung treten. Für die Umsetzung der Einholung der chef- und kontrollärztlichen Bewilligung sowie der nachfolgenden Kontrolle nach § 350 Abs. 3 hat der Hauptverband gemeinsam mit den Sozialversicherungsträgern bis längstens 31. Dezember 2004 die notwendigen Voraussetzungen zu schaffen. Bis dahin sind die derzeit geltenden Bestimmungen über die chef- und kontrollärztliche Bewilligung anzuwenden.
 (10) Die Verfahrensordnung nach § 351g ist der Bundesministerin für Gesundheit und Frauen vom Hauptverband bis zum 31. März 2004 zur Genehmigung vorzulegen und spätestens mit 1. Juli 2004 in Kraft zu setzen. Die Verfahrensordnung nach § 351g in der jeweils geltenden Fassung ist bis zum In-Kraft-Treten der Verfahrensordnung nach § 351g in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 anzuwenden.
