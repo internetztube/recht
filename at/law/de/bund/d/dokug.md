@@ -122,9 +122,10 @@ language_status: "official"
 (2) Bis zur Erlassung einer Verordnung gemäß § 7 Abs. 3 gilt die Krankenanstaltenkostenrechnungsverordnung (KRV), BGBl. Nr. 328/1977, als Bundesgesetz weiter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12140369","since":"1997-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40048311","since":"2003-12-31","amended_by":"BGBl. I Nr. 144/2003"} -->
 
-§ 12. Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
+§ 12. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
+(2) Die §§ 2 und 3, § 5 Abs. 1, die §§ 7 und 8 sowie der § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2003 treten mit 1. Jänner 2004 in Kraft und sind erstmals auf die für das Jahr 2004 im Jahr 2005 an den Bundesminister für Gesundheit und Frauen zu legenden Berichte anzuwenden. Auf die im Jahr 2004 über das Jahr 2003 und auf die im Jahr 2004 gemäß § 3 Abs. 2 zu legenden Berichte sind die §§ 2 und 3, § 5 Abs. 1, die §§ 7 und 8 sowie der § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40015137","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
