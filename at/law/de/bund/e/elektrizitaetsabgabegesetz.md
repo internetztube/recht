@@ -47,14 +47,14 @@ Bemessungsgrundlage und Höhe der Abgabe
 (2) Die Abgabe beträgt 10 Groschen je kWh.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12055720","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12056892","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **Erhebung der Abgabe**
 § 5. (1) Jeder, der abgabepflichtige Vorgänge im Sinne des § 1 tätigt, hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monat (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte Menge elektrischer Energie selbst zu berechnen und zu entrichten.
 Soweit die tatsächlich gelieferte oder verbrauchte Menge elektrischer Energie nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten Menge elektrischer Energie bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
 (2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Der Abgabenschuldner, der den Gewinn gemäß § 2 Abs. 5 EStG 1988 oder gemäß § 7 Abs. 4 KStG 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermittelt, kann den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen.
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
-(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge und die Quartalsmengen der im vergangenen Jahr gelieferten bzw. verbrauchten elektrischen Energie aufzunehmen.
+(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahr) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge und die Quartalsmengen der im vergangenen Jahr gelieferten bzw. verbrauchten elektrischen Energie aufzunehmen.
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständigen Finanzamt.
 
 ## § 6
