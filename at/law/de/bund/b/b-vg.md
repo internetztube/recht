@@ -68,7 +68,7 @@ Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheit
 Artikel 9. Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12005811","since":"1958-12-17","amended_by":"BGBl. Nr. 271/1958"} -->
+<!-- {"label":"Art. 10","id":"NOR12005929","since":"1961-01-01","amended_by":"BGBl. Nr. 148/1960"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -84,7 +84,7 @@ Urheberrecht; Pressewesen; Enteignung zu Zwecken der Assanierung, sonstige Entei
 Angelegenheiten der Notare, der Rechtsanwälte und verwandter Berufe;
 - 7. Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei; Vereins- und Versammlungsrecht; Personenstandsangelegenheiten einschließlich des Matrikenwesens und der Namensänderung; Fremdenpolizei und Meldewesen; Waffen-, Munitions- und Sprengmittelwesen, Schießwesen;
 - 8. Angelegenheiten des Gewerbes und der Industrie; öffentliche Agentien und Privatgeschäftsvermittlungen; Bekämpfung des unlauteren Wettbewerbes; Patentwesen sowie Schutz von Mustern, Marken und anderen Warenbezeichnungen; Angelegenheiten der Patentanwälte; Ingenieur- und Ziviltechnikerwesen; Kammern für Handel, Gewerbe und Industrie; Einrichtung beruflicher Vertretungen, soweit sie sich auf das ganze Bundesgebiet erstrecken, mit Ausnahme solcher auf land- und forstwirtschaftlichem Gebiet;
-- 9. Verkehrswesen bezüglich der Eisenbahnen, der Schiffahrt und der Luftfahrt; Kraftfahrwesen; Angelegenheiten der wegen ihrer Bedeutung für den Durchzugsverkehr durch Bundesgesetz als Bundesstraßen erklärten Straßenzüge; Strom- und Schiffahrtspolizei; Post-, Telegraphen- und Fernsprechwesen;
+- 9. Verkehrswesen bezüglich der Eisenbahnen, der Schiffahrt und der Luftfahrt; Kraftfahrwesen; Angelegenheiten der wegen ihrer Bedeutung für den Durchzugsverkehr durch Bundesgesetz als Bundesstraßen erklärten Straßenzüge außer der Straßenpolizei; Strom- und Schiffahrtspolizei; Post-, Telegraphen- und Fernsprechwesen;
 - 10. Bergwesen; Forstwesen einschließlich des Triftwesens;
 Wasserrecht; Regulierung und Instandhaltung der Gewässer zum Zwecke der unschädlichen Ableitung der Hochfluten oder zum Zwecke der Schiffahrt und Flößerei; Wildbachverbauung; Bau und Instandhaltung von Wasserstraßen; Normalisierung und Typisierung elektrischer Anlagen und Einrichtungen, Sicherheitsmaßnahmen auf diesem Gebiete;
 Starkstromwegerecht, soweit sich die Leitungsanlage auf zwei oder mehrere Länder erstreckt; Dampfkessel- und Kraftmaschinenwesen;
@@ -101,19 +101,20 @@ Dienstrecht der Bundesangestellten;
 (2) In den nach Absatz 1, Z. 10, ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12002685","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 11","id":"NOR12005930","since":"1961-01-01","amended_by":"BGBl. Nr. 148/1960"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft und Heimatrecht;
 - 2. berufliche Vertretungen, soweit sie nicht unter Artikel 10 fallen, jedoch mit Ausnahme jener auf land- und forstwirtschaftlichem Gebiet;
-- 3. Volkswohnungswesen.
+- 3. Volkswohnungswesen;
+- 4. Straßenpolizei.
 (2) Das Verwaltungsverfahren, die allgemeinen Bestimmungen des Verwaltungsstrafrechtes, das Verwaltungsstrafverfahren und die Verwaltungsvollstreckung werden durch Bundesgesetz geregelt, und zwar, soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, insbesondere auch in den Angelegenheiten des Abgabenwesens.
-(3) Die Durchführungsverordnungen zu den nach den Absätzen 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen.
+(3) Die Durchführungsverordnungen zu den nach den Absätzen 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen. Die Art der Kundmachung von Durchführungsverordnungen, zu deren Erlassung die Länder in den Angelegenheiten des Abs. 1 Z. 4 (Straßenpolizei) bundesgesetzlich ermächtigt werden, kann bundesgesetzlich geregelt werden.
 (4) Die Handhabung der gemäß Absatz 2 ergehenden Gesetze und der hiezu erlassenen Durchführungsverordnungen steht dem Bund oder den Ländern zu, je nachdem, ob die den Gegenstand des Verfahrens bildende Angelegenheit der Vollziehung nach Bundes- oder Landessache ist.
 (5) Die Rechtsprechung oberster Instanz im Verfahren vor den Verwaltungsbehörden wegen Verwaltungsübertretungen steht Verwaltungsstrafsenaten zu, die bei den zuständigen Behörden zu bilden sind. Die Mitglieder der Senate sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Den Vorsitz führt der Vorstand der Behörde oder ein von ihm entsendeter Vertreter, der rechtskundig sein muß. Der Bund bestellt zwei Mitglieder auch in den Fällen, in denen die Senate nicht bei Bundesbehörden gebildet werden. Zur Handhabung des gesetzlich vorgesehenen Gnadenrechtes sind auf Grund der Anträge der Verwaltungsstrafsenate in den Verwaltungsstrafsachen der mittelbaren Bundesverwaltung die Landeshauptmänner, in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder die Landesregierungen berufen. Das Nähere über die Einrichtung der Verwaltungsstrafsenate und ihre Tätigkeit wird durch Bundesgesetz geregelt.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12005812","since":"1958-12-17","amended_by":"BGBl. Nr. 271/1958"} -->
+<!-- {"label":"Art. 12","id":"NOR12005931","since":"1961-01-01","amended_by":"BGBl. Nr. 148/1960"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
 - 1. Organisation der Verwaltung in den Ländern;
@@ -123,8 +124,7 @@ Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessa
 - 5. Bodenreform, insbesondere agrarische Operationen und Wiederbesiedelung;
 - 6. Schutz der Pflanzen gegen Krankheiten und Schädlinge;
 - 7. Elektrizitätswesen, soweit es nicht unter Artikel 10 fällt;
-- 8. Straßenpolizei, soweit sie sich nicht auf Bundesstraßen bezieht und daher unter Artikel 10, Z. 9, fällt;
-- 9. Dienstrecht der Angestellten der Länder, die behördliche Aufgaben zu besorgen haben.
+- 8. Dienstrecht der Angestellten der Länder, die behördliche Aufgaben zu besorgen haben.
 (2) In den Angelegenheiten der Bodenreform (Absatz 1, Z. 5) steht die Entscheidung in oberster Instanz und in der Landesinstanz Senaten zu, die aus dem Vorsitzenden und aus Richtern, Verwaltungsbeamten und Sachverständigen als Mitgliedern bestehen; der in oberster Instanz zur Entscheidung berufene Senat wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren der Senate sowie die Grundsätze für die Einrichtung der mit den Angelegenheiten der Bodenreform sonst noch befaßten Behörden werden durch Bundesgesetz geregelt.
 (3) Wenn und insoweit in den Angelegenheiten des Elektrizitätswesens die Bescheide der Landesinstanzen voneinander abweichen oder die Landesregierung als einzige Landesinstanz zuständig war, geht die Zuständigkeit in einer solchen Angelegenheit, wenn es eine Partei innerhalb der bundesgesetzlich festzusetzenden Frist verlangt, an das sachlich zuständige Bundesministerium über. Sobald dieses entschieden hat, treten die bisher gefällten Bescheide der Landesbehörden außer Kraft.
 
@@ -139,12 +139,12 @@ Artikel 13. Die Zuständigkeiten des Bundes und der Länder auf dem Gebiete des 
 Artikel 14. Auf dem Gebiet des Schul-, Erziehungs- und Volksbildungswesens wird der Wirkungsbereich des Bundes und der Länder durch ein besonderes Bundesverfassungsgesetz geregelt.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12002689","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 15","id":"NOR12005932","since":"1961-01-01","amended_by":"BGBl. Nr. 148/1960"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der das Interesse der Gemeinde zunächst berührt und innerhalb ihrer Grenzen durch ihre eigenen Kräfte besorgt werden kann, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinden entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
 (3) Die landesgesetzlichen Bestimmungen in den Angelegenheiten des Theater- und Kinowesens sowie der öffentlichen Schaustellungen, Darbietungen und Belustigungen haben für den örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden wenigstens die Überwachung der Veranstaltungen, soweit sie sich nicht auf betriebstechnische, bau- und feuerpolizeiliche Rücksichten erstreckt, und die Mitwirkung in erster Instanz bei Verleihung von Berechtigungen, die in solchen Gesetzen vorgesehen werden, zu übertragen.
-(4) Inwieweit im örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden auf dem Gebiet der Straßenpolizei auf anderen als Bundesstraßen die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
+(4) Inwieweit im örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden auf dem Gebiet der Straßenpolizei die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
 (5) Soweit Akte der Vollziehung in Bausachen bundeseigene Gebäude betreffen, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesangestellten dienen, fallen diese Akte der Vollziehung in die mittelbare Bundesverwaltung; der Instanzenzug geht bis zum zuständigen Bundesminister. Die Bestimmung der Baulinie und des Niveaus fällt jedoch auch in diesen Fällen in die Vollziehung des Landes.
 (6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, liegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung ob. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft.
 (7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Artikel 11 und 12 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache getroffen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an das zuständige Bundesministerium über. Das Nähere können die nach den Artikeln 11 und 12 ergehenden Bundesgesetze regeln.
