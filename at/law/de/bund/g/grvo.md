@@ -46,3 +46,30 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 <!-- {"label":"§ 7","id":"NOR12148749","since":"1980-01-01"} -->
 
 § 7. Der Ausfall an Miete oder Nutzungsentgelt bei Räumlichkeiten, für die gemäß § 39 Abs. 8 WGG ein Entgelt nach den gemäß § 40 Abs. 1 Z 1 und 2 WGG aufrechterhaltenen Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen und der Verordnung zur Durchführung dieses Gesetzes zu entrichten ist, darf dem nachfolgenden Mieter oder sonstigen Nutzungsberechtigten im Ausmaß des tatsächlichen Ausfalls, höchstens jedoch für einen Zeitraum von sechs Monaten, unter Abzug der für die Zeit des Leerstehens auf diese Räumlichkeiten entfallenden Verwaltungskosten angerechnet werden. Dies gilt nicht für Räumlichkeiten, in deren Entgelt eine Ausfallskomponente enthalten ist.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12148753","since":"1992-01-01","amended_by":"BGBl. Nr. 549/1991"} -->
+
+**Anlage A zu § 5 Abs. 3**
+**Kontenrahmen der gemeinnützigen Wohnungswirtschaft**
+(Anm.: Anlage A als PDF dokumentiert)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12148754","since":"1992-01-01","amended_by":"BGBl. Nr. 549/1991"} -->
+
+Anlage B
+-------------
+zu § 5 Abs. 3
+Betriebsabrechnungsbogen
+(Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12148755","since":"1992-01-01"} -->
+
+Anlage C/Seite 1
+----------------
+zu § 5 Abs. 3
+Anlage C
+----------------
+Seite 2
+(Anm.: aufgehoben durch BGBl. Nr. 549/1991)
