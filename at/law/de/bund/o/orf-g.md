@@ -725,12 +725,13 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 (6) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40019641","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 49","id":"NOR40033159","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
 (2) Die übrigen Bestimmungen treten mit 1. Jänner 2002 in Kraft. Gleichzeitig treten die §§ 2a, 2b, 2c, 2d, § 3a, die §§ 5a bis 5h, § 20, § 29 und § 29a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2001 außer Kraft.
 (3) Mit Wirkung vom 1. Jänner 2002 erhält § 20a die Bezeichnung „§ 20“ und § 29b die Bezeichnung „§ 29“.
+(4) § 32 Abs. 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
