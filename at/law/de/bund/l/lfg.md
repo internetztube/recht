@@ -1,0 +1,605 @@
+---
+title: "Luftfahrtgesetz"
+short: "LFG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 253/1957"
+source_id: "10011306"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Luftfahrtgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12145646","since":"1958-01-01"} -->
+
+I. Teil: Allgemeine Bestimmungen.
+§ 1. Zivilluftfahrt und Militärluftfahrt.
+Zivilluftfahrt im Sinne dieses Bundesgesetzes ist die gesamte Luftfahrt mit Ausnahme der Militärluftfahrt. Militärluftfahrt ist die der Landesverteidigung dienende Luftfahrt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12145647","since":"1958-01-01"} -->
+
+§ 2. Freiheit des Luftraumes.
+Die Benützung des Luftraumes durch Luftfahrzeuge und Luftfahrtgerät im Fluge ist frei, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12145649","since":"1958-01-01"} -->
+
+§ 4. Luftraumbeschränkungen.
+(1) Für allseits umgrenzte Lufträume können hinsichtlich des Durchfluges von Luftfahrzeugen dauernd oder für bestimmte Zeiträume folgende Beschränkungen bekanntgegeben werden (Luftraumbeschränkungsgebiete):
+- a) das Verbot des Durchfluges (Luftsperrgebiete),
+- b) die Anordnung, daß der Durchflug nur mit bestimmten Einschränkungen zulässig ist (Flugbeschränkungsgebiete), und
+- c) der Hinweis darauf, daß der Durchflug mit Gefahren verbunden ist (Gefahrengebiete).
+(2) Luftraumbeschränkungsgebiete sind so anzuordnen, daß ihre seitliche Begrenzung mit Geländemerkmalen zusammenfällt, die aus der Luft leicht wahrzunehmen sind. Die obere Begrenzung des Luftraumbeschränkungsgebietes ist durch eine waagrechte Fläche zu bilden, deren absolute Höhe über dem Meeresspiegel anzugeben ist. Das gleiche gilt für die untere Begrenzungsfläche, sofern diese sich nicht nach der Erdoberfläche richtet oder mit ihr zusammenfällt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12145654","since":"1958-01-01"} -->
+
+§ 9. Außenlandungen und Außenabflüge.
+(1) Zum Abflug und zur Landung von Luftfahrzeugen dürfen, soweit nicht in den Abs. 2 bis 4 und in § 10 etwas anderes bestimmt ist, nur Flugplätze (§ 58) benützt werden.
+(2) Für Abflüge und Landungen außerhalb eines Flugplatzes (Außenabflüge und Außenlandungen) ist, soweit es sich um Zivilluftfahrzeuge handelt, eine Bewilligung des Landeshauptmannes erforderlich. Die Bewilligung ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen oder ein am Außenabflug oder an der Außenlandung bestehendes öffentliches Interesse ein allenfalls entgegenstehendes öffentliches Interesse überwiegt.
+(3) Außenabflüge und Außenlandungen von Militärluftfahrzeugen sind zulässig, wenn öffentliche Interessen, die das Interesse am Außenabflug beziehungsweise an der Außenlandung überwiegen, nicht entgegenstehen.
+(4) Wenn es sich um die Benützung einer Landfläche handelt, ist die Außenlandung oder der Außenabflug gemäß Abs. 2 oder 3 außerdem nur zulässig, wenn der über das Grundstück Verfügungsberechtigte mit der Benützung einverstanden ist.
+(5) Für Fallschirmabsprünge außerhalb von Flugplätzen gelten die Bestimmungen der Abs. 2 bis 4 sinngemäß.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12145655","since":"1958-01-01"} -->
+
+§ 10. Nichtbewilligungspflichtige Außenlandungen
+und Außenabflüge.
+(1) Die Bestimmungen des § 9 gelten nicht
+- a) für unvorhergesehene, aus Sicherheitsgründen erforderliche oder durch Mangel an Triebkraft oder Auftriebskraft erzwungene Außenlandungen (Notlandungen) und für der Eigenrettung dienende Fallschirmabsprünge,
+- b) für Landungen und Abflüge im Zuge von Rettungs- oder Katastropheneinsätzen sowie bei Unfallsuntersuchungen gemäß § 137 Abs. 1,
+- c) für Außenlandungen von Segelflugzeugen und Freiballonen.
+(2) Im Falle einer Notlandung (Abs. 1 lit. a) ist für den Außenabflug im Zivilluftverkehr eine Bewilligung des Bundesamtes für Zivilluftfahrt erforderlich. Diese ist zu erteilen, wenn die Sicherheit des Außenabfluges gewährleistet ist.
+(3) Im Bereiche der Zivilluftfahrt hat der verantwortliche Pilot (§ 125), bei seinem Ausfall dessen Stellvertreter, eine Außenlandung im Sinne des Abs. 1 lit. a unverzüglich der nächsten Flugsicherungsstelle und dem nächsten Organ des öffentlichen Sicherheitsdienstes zu melden.
+(4) Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, Personen, die eine Schädigung durch eine Außenlandung glaubhaft machen, Namen und Wohnsitz (Sitz) des Luftfahrzeughalters bekanntzugeben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12145657","since":"1958-01-01"} -->
+
+§ 12. Voraussetzungen für die Verwendung im Fluge.
+(1) Soweit in den §§ 7 und 20 nichts anderes bestimmt ist, darf ein Zivilluftfahrzeug im Fluge nur verwendet werden, wenn
+- a) es vom Bundesamt für Zivilluftfahrt durch Bescheid gemäß § 13 zugelassen ist, oder
+- b) die Zulassung in einem anderen Staat vom Bundesamt für Zivilluftfahrt gemäß § 18 durch Bescheid anerkannt worden ist, oder
+- c) die Zulassung in einem anderen Staat auf Grund zwischenstaatlicher Vereinbarungen als anerkannt gilt.
+(2) Militärluftfahrzeuge dürfen im Fluge nur verwendet werden, wenn und solange ihre Lufttüchtigkeit (§ 17) gegeben ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12145658","since":"1958-01-01"} -->
+
+§ 13. Zulassung von Zivilluftfahrzeugen.
+(1) Zivilluftfahrzeuge sind vom Bundesamt für Zivilluftfahrt auf Antrag des Luftfahrzeughalters durch schriftlichen Bescheid (Zulassungsschein) zuzulassen, wenn die in § 14 bezeichneten Voraussetzungen gegeben sind. Die Zulassung ist im Rahmen des Antrages für alle Verwendungsarten auszusprechen, für die das Luftfahrzeug nach seiner Bauart und technischen Ausrüstung geeignet ist.
+(2) Halter eines Zivilluftfahrzeuges ist, wer das Zivilluftfahrzeug auf eigene Rechnung betreibt und jene Verfügungsmacht darüber besitzt, die ein solcher Betrieb voraussetzt.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12145659","since":"1958-01-01"} -->
+
+§ 14. Voraussetzungen für die Zulassung von
+Zivilluftfahrzeugen.
+(1) Ein Zivilluftfahrzeug ist gemäß § 13 zuzulassen, wenn es
+- a) die österreichische Staatszugehörigkeit (§ 15) besitzt,
+- b) lufttüchtig (§ 17) und technisch so ausgerüstet ist, daß das durch seinen Betrieb entstehende Geräusch das nach dem jeweiligen Stande der Technik unvermeidbare Maß nicht übersteigt, und
+- c) in gesetzlich vorgeschriebener Weise haftpflichtversichert ist.
+(2) Für Fallschirme entfällt die Voraussetzung gemäß Abs. 1 lit. a.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12145662","since":"1958-01-01"} -->
+
+§ 17. Lufttüchtigkeit.
+Ein Luftfahrzeug ist lufttüchtig, wenn nach dem jeweiligen Stand der Technik auf Grund seiner Bauart und technischen Ausrüstung die Betriebssicherheit gewährleistet ist.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12145663","since":"1958-01-01"} -->
+
+§ 18. Bescheidmäßige Anerkennung ausländischer
+Zulassungen.
+Ausländische Zulassungen von Zivilluftfahrzeugen sind auf Antrag vom Bundesamt für Zivilluftfahrt durch schriftlichen Bescheid anzuerkennen (§ 12 Abs. 1 lit. b), wenn
+- a) in dem betreffenden Staate die Vorschriften über die Zulassung eines Luftfahrzeuges mindestens die gleichen Anforderungen hinsichtlich der Lufttüchtigkeit stellen wie die entsprechenden österreichischen Vorschriften,
+- b) der Zulassungswerber eine den österreichischen Vorschriften entsprechende Haftpflichtdeckung nachweist,
+- c) österreichische Luftfahrzeuge (§ 15) in dem betreffenden anderen Staat unter den gleichen Voraussetzungen zugelassen werden wie inländische Luftfahrzeuge.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12145664","since":"1958-01-01"} -->
+
+§ 19. Widerruf von Zulassungen und Anerkennungen.
+Zulassungen (§ 12 lit. a) und Anerkennungen ausländischer Zulassungen (§ 12 lit. b) von Zivilluftfahrzeugen sind vom Bundesamt für Zivilluftfahrt zu widerrufen, wenn Tatsachen die Annahme rechtfertigen, daß das Zivilluftfahrzeug nicht mehr lufttüchtig ist. Gleichzeitig mit dem Widerruf ist die Rückgabe der ausgestellten Urkunden vorzuschreiben.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12145665","since":"1958-01-01"} -->
+
+§ 20. Zwischenbewilligung für Zivilluftfahrzeuge.
+(1) Nicht zugelassene Zivilluftfahrzeuge und Zivilluftfahrzeuge, deren ausländische Zulassung nicht gemäß § 12 lit. b und c anerkannt ist, dürfen nur mit schriftlicher Bewilligung des Bundesamtes für Zivilluftfahrt von einem Flugplatz auf einen anderen im Fluge überstellt und außerhalb von Erprobungsbereichen (§ 7) im Fluge technisch erprobt werden (Zwischenbewilligung).
+(2) Das Bundesamt für Zivilluftfahrt hat auf Antrag des Luftfahrzeughalters die Zwischenbewilligung zu erteilen, wenn das Zivilluftfahrzeug verkehrssicher ist und der Luftfahrzeughalter eine den österreichischen Vorschriften entsprechende Haftpflichtdeckung nachgewiesen hat. Insoweit die Verkehrssicherheit es erfordert, ist die Zwischenbewilligung befristet, bedingt oder mit Auflagen zu erteilen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12145667","since":"1958-01-01"} -->
+
+B. Luftfahrtgerät.
+§ 22. Begriffsbestimmung.
+(1) Luftfahrtgerät ist ein zur technischen Ausrüstung oder zum Betrieb eines Luftfahrzeuges bestimmtes, in das Luftfahrzeug nicht eingebautes Gerät oder ein Gerät, das selbständig im Fluge verwendet werden kann, ohne Luftfahrzeug (§ 11) zu sein. Luftfahrtgerät sind insbesondere Startgeräte, Drachen und Fesselballone.
+(2) Militärisches Luftfahrtgerät ist Luftfahrtgerät, das ausschließlich der Landesverteidigung dient. Alles übrige Luftfahrtgerät ist ziviles Luftfahrtgerät.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12145669","since":"1958-01-01"} -->
+
+§ 24. Militärisches Luftfahrtgerät.
+Militärisches Luftfahrtgerät darf nur verwendet werden, wenn und solange seine Betriebssicherheit gewährleistet ist.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12145670","since":"1958-01-01"} -->
+
+III. Teil: Luftfahrtpersonal.
+A.
+Ziviles Luftfahrtpersonal.
+§ 25. Begriffsbestimmung.
+Zum zivilen Luftfahrtpersonal gehören alle in der Zivilluftfahrt tätigen Personen, deren Tätigkeit für die Sicherheit der Luftfahrt von Bedeutung ist und flugtechnische oder flugbetriebliche Kenntnisse voraussetzt.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12145671","since":"1958-01-01"} -->
+
+§ 26. Zivilluftfahrt-Personalausweis.
+Zur Ausübung der in § 25 angeführten Tätigkeiten ist eine Erlaubnis des Bundesamtes für Zivilluftfahrt erforderlich. Diese Erlaubnis ist durch schriftlichen Bescheid zu erteilen (Zivilluftfahrt-Personalausweis). Der Zivilluftfahrt-Personalausweis ist bei Ausübung der erlaubnispflichtigen Tätigkeiten mitzuführen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12145672","since":"1958-01-01"} -->
+
+§ 27. Zivilluftfahrer.
+Zivilluftfahrer ist, wer gemäß § 26 die Erlaubnis besitzt, ein Zivilluftfahrzeug oder im Bereich der Zivilluftfahrt einen nicht nur für die Eigenrettung bestimmten Fallschirm im Fluge zu führen oder technisch zu bedienen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12145677","since":"1958-01-01"} -->
+
+§ 32. Verläßlichkeit.
+Ein Bewerber um einen Zivilluftfahrerschein ist dann als verläßlich anzusehen (§ 30 Abs. 1 lit. b), wenn auf Grund seines bisherigen Verhaltens anzunehmen ist, daß er den aus diesem Bundesgesetz sich ergebenden Verpflichtungen nachkommen wird.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12145678","since":"1958-01-01"} -->
+
+§ 33. Tauglichkeit.
+(1) Über die körperliche und geistige Tauglichkeit (§ 30 Abs. 1 lit. c) hat das Bundesamt für Zivilluftfahrt ein ärztliches Sachverständigengutachten einzuholen.
+(2) Jeder Inhaber eines Zivilluftfahrerscheines ist verpflichtet, das Vorliegen von Umständen, die es als zweifelhaft erscheinen lassen, ob seine körperliche und geistige Tauglichkeit noch gegeben ist, dem Bundesamt für Zivilluftfahrt unverzüglich anzuzeigen.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12145684","since":"1958-01-01"} -->
+
+§ 39. Anerkennung ausländischer Zivilluftfahrerscheine.
+(1) Ausländische Zivilluftfahrerscheine sind, sofern zwischenstaatliche Vereinbarungen nicht etwas anderes bestimmen, vom Bundesamt für Zivilluftfahrt auf Antrag durch schriftlichen Bescheid anzuerkennen, wenn
+- a) im betreffenden Staat die Vorschriften über den Erwerb eines Zivilluftfahrerscheines mindestens die gleichen Anforderungen an Alter, Verläßlichkeit, Tauglichkeit und Befähigung stellen wie die entsprechenden österreichischen Vorschriften,
+- b) österreichische Zivilluftfahrerscheine in dem betreffenden anderen Staat anerkannt werden.
+(2) Österreichischen Staatsbürgern ist ein ausländischer Zivilluftfahrerschein außerdem nur dann anzuerkennen, wenn eine Prüfung durch das Bundesamt für Zivilluftfahrt die Verläßlichkeit des Bewerbers ergeben hat (§ 32).
+(3) Die Bestimmungen des § 33 Abs. 2 gelten sinngemäß.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12145685","since":"1958-01-01"} -->
+
+§ 40. Widerruf und Untersagung.
+(1) Die Erlaubnis zur Ausübung der in § 25 angeführten Tätigkeiten sind vom Bundesamt für Zivilluftfahrt zu widerrufen und die Rückgabe der hierüber ausgestellten Ausweise ist vorzuschreiben, wenn ihr Inhaber zum Führen eines Zivilluftfahrzeuges nicht mehr tauglich oder fachlich befähigt oder nicht mehr verläßlich ist. Das gleiche gilt, wenn sich nachträglich herausstellt, daß eine dieser Eigenschaften im Zeitpunkt der Erteilung der Erlaubnis oder Anerkennung nicht vorhanden war und dieser Mangel noch fortdauert.
+(2) Die Ausübung der in § 25 angeführten Tätigkeiten ist zu untersagen, wenn und insolange dies erforderlich ist, um die betreffende Person von der Wiederholung einer nach diesem Bundesgesetz strafbaren Handlung oder Unterlassung abzuhalten.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12145686","since":"1958-01-01"} -->
+
+§ 41. Einholung eines Gutachtens.
+(1) Vor Erlassung eines Bescheides gemäß § 40 ist das Gutachten eines Kollegiums von drei Sachverständigen einzuholen.
+(2) Die Sachverständigen werden vom Bundesminister für Verkehr und Elektrizitätswirtschaft auf die Dauer von drei Jahren bestellt. Es dürfen nur Personen bestellt werden, die verläßlich und seit mindestens drei Jahren selbst als Zivilluftfahrer tätig sind. Für jeden Sachverständigen ist nach den gleichen Grundsätzen ein Ersatzmann zu bestellen.
+(3) Die Sachverständigen und die Ersatzmänner bekleiden ihr Amt als unentgeltliches Ehrenamt und sind bei ihrer Bestellung mit Handschlag zu verpflichten, ihre Gutachten nach bestem Wissen und Gewissen abzugeben und über die amtlich zu ihrer Kenntnis gelangten Angelegenheiten Stillschweigen zu bewahren.
+(4) Die Sachverständigen und die Ersatzmänner sind vom Bundesminister für Verkehr und Elektrizitätswirtschaft ihres Amtes zu entheben, wenn sie ihre Amtspflichten in schwerwiegender Weise verletzen oder die Voraussetzung ihrer Bestellung nicht mehr erfüllen.
+(5) Das Sachverständigenkollegium ist vom Bundesamt für Zivilluftfahrt unter gleichzeitiger Darstellung des zu begutachtenden Falles so rechtzeitig einzuberufen, daß die Sachverständigen (Ersatzmänner) vorbereitet erscheinen können. Das Gutachten kommt durch Stimmenmehrheit zustande und ist in einer Niederschrift zusammenzufassen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12145687","since":"1958-01-01"} -->
+
+B. Zivilluftfahrerschulen.
+§ 42. Ausbildungsbewilligung.
+Die Ausbildung von Zivilluftfahrern ist nur im Rahmen von Zivilluftfahrerschulen zulässig. Zur Führung von Zivilluftfahrerschulen sowie zu jeder Änderung ihres bescheidmäßig festgelegten Betriebsumfanges ist eine Bewilligung des Bundesamtes für Zivilluftfahrt erforderlich (Ausbildungsbewilligung).
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12145689","since":"1958-01-01"} -->
+
+§ 44. Betriebsaufnahmebewilligung.
+(1) Der Betrieb einer Zivilluftfahrerschule darf erst aufgenommen werden, wenn das Bundesamt für Zivilluftfahrt dies bewilligt hat (Betriebsaufnahmebewilligung). Dieser Bescheid ist schriftlich zu erteilen, andernfalls liegt ein mit Nichtigkeit bedrohter Fehler vor.
+(2) Die Betriebsaufnahmebewilligung ist dem Inhaber einer Ausbildungsbewilligung auf dessen Antrag zu erteilen, wenn er nachweist, daß ein geordneter Lehrbetrieb gewährleistet ist. Insbesondere hat der Bewilligungswerber nachzuweisen, daß
+- a) er auf einem Flugplatz über die erforderlichen Benützungsrechte, die nötigen technischen Einrichtungen und Unterrichtsräume verfügt,
+- b) für diesen Flugplatz ein Übungsbereich (§ 7) festgelegt wurde,
+- c) er Halter (§ 13) der für den Lehrbetrieb geeigneten Luftfahrzeuge ist, und
+- d) die für den Schulbetrieb erforderlichen und geeigneten Zivilfluglehrer zur Verfügung stehen.
+(3) Die Betriebsaufnahmebewilligung ist im Rahmen des Antrages für alle Arten von Ausbildungen zu erteilen, für welche die Zivilluftfahrerschule geeignet ist. Vor Entscheidung über den Antrag ist eine mündliche Verhandlung an Ort und Stelle durchzuführen.
+(4) Falls der Bewilligungswerber nicht selbst Fluglehrer ist, hat er einen für den Betrieb der Zivilluftfahrerschule verantwortlichen Geschäftsführer zu bestellen, der Zivilfluglehrer (§ 47) ist und die für die zuverlässige Führung einer Zivilluftfahrerschule erforderlichen Erfahrungen besitzt.
+(5) Die Bestimmungen des § 43 Abs. 4 gelten sinngemäß.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12145690","since":"1958-01-01"} -->
+
+§ 45. Untersagung des Ausbildungsbetriebes.
+(1) Das Bundesamt für Zivilluftfahrt hat die Ausübung des Ausbildungsbetriebes zu untersagen, wenn eine der Voraussetzungen des § 44 nicht mehr gegeben ist oder im Zeitpunkt der Erteilung der Betriebsaufnahmebewilligung nicht gegeben war und dieser Mangel noch fortdauert.
+(2) Zugleich mit der Untersagung des Ausbildungsbetriebes hat das Bundesamt für Zivilluftfahrt eine angemessene Frist zu bestimmen, innerhalb deren die festgestellten, die Untersagung begründenden Mängel zu beheben sind.
+(3) Ein gemäß Abs. 1 untersagter Ausbildungsbetrieb darf erst auf Grund einer neuerlichen Betriebsaufnahmebewilligung wiederaufgenommen werden. Die Bestimmungen des § 44 Abs. 2 gelten sinngemäß.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12145691","since":"1958-01-01"} -->
+
+§ 46. Widerruf der Ausbildungsbewilligung.
+Die Ausbildungsbewilligung ist vom Bundesamt für Zivilluftfahrt zu widerrufen, wenn
+- a) eine der Voraussetzungen gemäß § 43 Abs. 1 nicht mehr gegeben ist oder im Zeitpunkt der Erteilung der Bewilligung nicht gegeben war und dieser Mangel noch fortdauert, oder
+- b) der Inhaber der Ausbildungsbewilligung nicht innerhalb eines Jahres, gerechnet vom Zeitpunkt der Zustellung der Ausbildungsbewilligung an, um die Betriebsaufnahmebewilligung angesucht hat, oder
+- c) die Betriebsaufnahmebewilligung rechtskräftig versagt worden ist, oder
+- d) der Ausbildungsbetrieb länger als ein Jahr geruht hat, oder
+- e) der Ausbildungsbetrieb gemäß § 45 untersagt wurde und die Mängel nicht fristgerecht behoben worden sind.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12145692","since":"1958-01-01"} -->
+
+§ 47. Zivilfluglehrer.
+(1) Zur Betätigung als Zivilfluglehrer ist eine Erlaubnis des Bundesamtes für Zivilluftfahrt erforderlich. Diese Erlaubnis ist durch schriftlichen Bescheid zu erteilen (Zivilfluglehrerdiplom).
+(2) Das Zivilfluglehrerdiplom berechtigt den Inhaber, theoretischen und praktischen Unterricht an Zivilluftfahrerschulen zur Erlangung der in ihm bezeichneten Arten von Zivilluftfahrerscheinen zu erteilen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12145693","since":"1958-01-01"} -->
+
+§ 48. Voraussetzungen der Ausstellung eines
+Zivilfluglehrerdiploms.
+(1) Ein Zivilfluglehrerdiplom ist auszustellen, wenn der Bewerber
+- a) das 21. Lebensjahr vollendet hat,
+- b) einen Zivilluftfahrerschein jener Art besitzt, für dessen Erwerb er theoretischen und praktischen Unterricht erteilen will,
+- c) die erforderliche praktische Betätigung als Zivilluftfahrer nachweist (§ 49),
+- d) für die Lehrtätigkeit fachlich befähigt ist (§ 50).
+(2) Im Zivilfluglehrerdiplom ist der Umfang der Berechtigung im Rahmen des Antrages nach Maßgabe des Ergebnisses des Ermittlungsverfahrens zu bestimmen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12145695","since":"1958-01-01"} -->
+
+§ 50. Fachliche Befähigung, Zivilfluglehrerprüfung.
+(1) Über die fachliche Befähigung (§ 48 Abs. 1 lit. d) hat das Bundesamt für Zivilluftfahrt ein Gutachten der zuständigen Zivilfluglehrer-Prüfungskommission (Abs. 2) einzuholen. Dieses Gutachten ist auf Grund einer Prüfung (Zivilfluglehrerprüfung) zu erstatten.
+(2) Beim Bundesamt für Zivilluftfahrt sind Zivilfluglehrer-Prüfungskommissionen zu bilden. Die Bestimmungen der §§ 35 bis 38 gelten sinngemäß.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12145696","since":"1958-01-01"} -->
+
+§ 51. Zulassung zur praktischen Ausbildung.
+Personen, die sich der Ausbildung zum Zivilluftfahrer unterziehen wollen, bedürfen für die praktische Ausbildung an Bord eines Luftfahrzeuges im Fluge einer Erlaubnis des Bundesamtes für Zivilluftfahrt. Diese ist zu erteilen, wenn der Bewerber verläßlich und körperlich und geistig tauglich ist (§§ 32 und 33).
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12145697","since":"1958-01-01"} -->
+
+§ 52. Übungs- und Prüfungsflüge.
+(1) Übungs- und Prüfungsflüge ohne Begleitung eines Zivilfluglehrers, die im Rahmen der praktischen Ausbildung zum Zivilluftfahrer erforderlich sind, bedürfen keiner Erlaubnis nach diesem Bundesgesetz. Die Bestimmungen des § 51 bleiben unberührt.
+(2) Bei Übungs- und Prüfungsflügen in Begleitung eines Zivilfluglehrers gilt dieser als verantwortlicher Pilot (§ 125).
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12145698","since":"1958-01-01"} -->
+
+C. Militärisches Luftfahrtpersonal.
+§ 53. Begriffsbestimmung.
+Zum militärischen Luftfahrtpersonal gehören alle in der Militärluftfahrt tätigen Personen, deren Tätigkeit für die Sicherheit der Luftfahrt von Bedeutung ist und flugtechnische oder flugbetriebliche Kenntnisse voraussetzt.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12145699","since":"1958-01-01"} -->
+
+§ 54. Militärluftfahrer.
+Militärluftfahrer ist, wer ein Militärluftfahrzeug oder im Bereich der Militärluftfahrt einen nicht nur für die Eigenrettung bestimmten Fallschirm im Fluge führt oder technisch bedient.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12145700","since":"1958-01-01"} -->
+
+§ 55. Sonstiges militärisches Luftfahrtpersonal.
+Alle nicht unter § 54 fallenden, in der Militärluftfahrt verwendeten Personen im Sinne des § 53 bilden das sonstige militärische Luftfahrtpersonal (Bodenpersonal).
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12145703","since":"1958-01-01"} -->
+
+IV. Teil: Flugplätze.
+A. Gemeinsame Bestimmungen.
+§ 58. Flugplätze.
+(1) Flugplätze sind Land- oder Wasserflächen, die zur ständigen Benützung für den Abflug und für die Landung von Luftfahrzeugen bestimmt sind (Landflugplätze, Wasserflugplätze).
+(2) § 118 des Bundesgesetzes vom 19. Oktober 1934, BGBl. II Nr. 316, betreffend das Wasserrecht, bleibt von den Bestimmungen dieses Bundesgesetzes unberührt.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12145704","since":"1958-01-01"} -->
+
+§ 59. Bodeneinrichtungen.
+Bodeneinrichtungen sind Bauten, Anlagen und sonstige ortsfeste Einrichtungen, die sich auf Flugplätzen befinden und unmittelbar für die Abwicklung des Flugverkehrs bestimmt sind. Ausgenommen sind Flugsicherungsanlagen gemäß § 122.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12145708","since":"1958-01-01"} -->
+
+B. Zivilflugplätze.
+§ 63. Öffentliche und Privatflugplätze.
+Öffentlicher Flugplatz ist ein Zivilflugplatz, für den Betriebspflicht besteht (§ 75 Abs. 5) und der von allen Teilnehmern am Luftverkehr unter den gleichen Bedingungen benützt werden kann. Alle übrigen Zivilflugplätze sind Privatflugplätze.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12145709","since":"1958-01-01"} -->
+
+§ 64. Flughäfen.
+Flughafen ist ein öffentlicher Flugplatz, der für den internationalen Luftverkehr bestimmt ist und über die hiefür erforderlichen Einrichtungen verfügt.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12145710","since":"1958-01-01"} -->
+
+§ 65. Flugfelder.
+(1) Flugfeld ist ein Zivilflugplatz, der nicht Flughafen ist.
+(2) Segelflugfeld ist ein für den Segelflugbetrieb bestimmtes Flugfeld. Motorflugfeld ist ein für den Motorflugbetrieb bestimmtes Flugfeld.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12145714","since":"1958-01-01"} -->
+
+§ 69. Antrag auf Erteilung der
+Zivilflugplatz-Bewilligung.
+(1) Im Antrag auf Erteilung der Zivilflugplatz-Bewilligung sind anzugeben:
+- a) die Art des geplanten Zivilflugplatzes (§§ 63 bis 65),
+- b) die geplanten Bodeneinrichtungen,
+- c) die Arten der Zivilluftfahrzeuge, die diesen Zivilflugplatz benützen sollen,
+- d) ein Vorschlag hinsichtlich der Festlegung der allenfalls erforderlichen Sicherheitszone,
+- e) die voraussichtlichen Luftfahrthindernisse, nach Lage und Höhe bezeichnet,
+- f) die Auswirkungen des Vorhabens auf Rechte Dritter, und
+- g) der Nachweis der für das Vorhaben erforderlichen finanziellen Mittel (Finanzierungsplan).
+(2) Dem Antrag ist ein Lageplan im geeigneten Maßstab mit den Flugplatzgrenzen und sämtlichen projektierten Bodeneinrichtungen in sechsfacher Ausfertigung beizufügen.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12145716","since":"1958-01-01"} -->
+
+§ 71. Voraussetzungen der Zivilflugplatz-Bewilligung.
+(1) Die Zivilflugplatz-Bewilligung ist zu erteilen, wenn
+- a) das Vorhaben vom technischen Standpunkt geeignet und eine sichere Betriebsführung zu erwarten ist,
+- b) der Bewilligungswerber verläßlich und zur Führung des Betriebes geeignet ist,
+- c) die finanziellen Mittel des Bewilligungswerbers die Erfüllung der aus diesem Bundesgesetz für den Flugplatzhalter sich ergebenden Verpflichtungen gewährleisten, und
+- d) sonstige öffentliche Interessen nicht entgegenstehen.
+(2) Voraussetzung für die Erteilung der Zivilflugplatz-Bewilligung eines öffentlichen Flugfeldes ist außerdem, daß ein Bedarf hiefür gegeben ist. Flughäfen dürfen nur bewilligt werden, wenn ihre Errichtung im öffentlichen Interesse gelegen ist. Ein Flughafen ist insbesondere dann nicht im öffentlichen Interesse gelegen, wenn
+- a) er von einem bereits bewilligten und in Betrieb befindlichen Flughafen weniger als 100 km in der Luftlinie entfernt ist und geeignet wäre, dessen Verkehrsaufgaben zu gefährden, und
+- b) der Unternehmer dieses bereits bestehenden Flughafens in der Lage und gewillt ist, binnen sechs Monaten die für den geplanten Flughafen in Aussicht genommenen Aufgaben selbst zu übernehmen.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12145718","since":"1958-01-01"} -->
+
+§ 73 Betriebsaufnahmebewilligung.
+(1) Der Betrieb eines Zivilflugplatzes darf erst aufgenommen werden, wenn die zur Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde (§ 68) dies bewilligt hat (Betriebsaufnahmebewilligung). Der Bescheid über diese Bewilligung ist schriftlich zu erteilen, andernfalls leidet er an einem mit Nichtigkeit bedrohten Fehler.
+(2) Die Betriebsaufnahmebewilligung ist dem Inhaber einer Zivilflugplatz-Bewilligung auf dessen Antrag zu erteilen, wenn er nachweist, daß auf dem errichteten Zivilflugplatz ein geordneter Flugbetrieb gewährleistet ist und der Zivilflugplatz den Anforderungen der Zivilflugplatz-Verordnung (§ 66) entspricht.
+(3) Vor der Entscheidung über den Antrag auf Erteilung der Betriebsaufnahmebewilligung hat die zuständige Behörde eine mündliche Verhandlung an Ort und Stelle vorzunehmen. Hiebei ist zu prüfen, ob die in der Zivilflugplatz-Bewilligung auferlegten Verpflichtungen erfüllt sind.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12145721","since":"1958-01-01"} -->
+
+§ 76. Untersagung des Zivilflugplatzbetriebes.
+(1) Die zur Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde (§ 68) hat die Ausübung des Betriebes eines Zivilflugplatzes zu untersagen, wenn eine der Voraussetzungen der Betriebsaufnahmebewilligung nicht mehr gegeben ist oder im Zeitpunkt der Erteilung dieser Bewilligung nicht gegeben war und dieser Mangel noch fortdauert.
+(2) Gleichzeitig mit der Untersagung der Ausübung des Betriebes hat die Behörde eine angemessene Frist zu bestimmen, innerhalb deren die festgestellten, die Untersagung begründenden Mängel zu beheben sind.
+(3) Ein Zivilflugplatzbetrieb, dessen Ausübung gemäß Abs. 1 untersagt wurde, darf erst auf Grund einer neuerlichen Betriebsaufnahmebewilligung wiederaufgenommen werden. § 73 gilt sinngemäß.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12145722","since":"1958-01-01"} -->
+
+§ 77. Widerruf der Zivilflugplatz-Bewilligung.
+Die Zivilflugplatz-Bewilligung ist von der Behörde, die sie erteilt hat, zu widerrufen, wenn
+- a) eine der Voraussetzungen gemäß § 71 Abs. 1 lit. b und c nicht mehr gegeben ist oder eine der Voraussetzungen gemäß § 71 Abs. 1 im Zeitpunkt der Erteilung der Zivilflugplatz-Bewilligung nicht gegeben war und dieser Mangel noch fortdauert, oder
+- b) der Inhaber der Zivilflugplatz-Bewilligung nicht innerhalb des gemäß § 72 Abs. 1 lit. d festgesetzten Zeitraumes um die Betriebsaufnahmebewilligung angesucht hat, oder
+- c) die Betriebsaufnahmebewilligung rechtskräftig versagt worden ist, oder
+- d) der Flugplatzbetrieb länger als ein Jahr geruht hat, oder
+- e) der Flugplatzbetrieb gemäß § 76 untersagt worden ist und die festgestellten Mängel nicht fristgerecht behoben wurden.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12145724","since":"1958-01-01"} -->
+
+§ 79. Voraussetzungen der Bewilligung von zivilen
+Bodeneinrichtungen.
+(1) Eine Bewilligung gemäß § 78 Abs. 1 ist zu erteilen, wenn das Vorhaben für die Sicherheit der Luftfahrt erforderlich oder dieser förderlich ist.
+(2) Die Bewilligung ist insoweit bedingt oder mit Auflagen zu erteilen, als dies zur Abwendung von Gefahren oder zur Gewährleistung eines zweckentsprechenden Betriebes notwendig ist.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12145725","since":"1958-01-01"} -->
+
+§ 80. Abbruch ziviler Bodeneinrichtungen.
+Der Landeshauptmann hat unter Bedachtnahme auf die Erfordernisse der öffentlichen Sicherheit zu bestimmen, ob und inwieweit nach dem Widerruf einer Zivilflugplatz-Bewilligung der letzte Flugplatzhalter auf seine Kosten Bodeneinrichtungen abzutragen und jenen Zustand wiederherzustellen hat, der vor der Errichtung der zivilen Bodeneinrichtungen bestand.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12145731","since":"1958-01-01"} -->
+
+§ 86. Sicherheitszonen.
+(1) Sicherheitszone ist der Bereich eines Flugplatzes und seiner Umgebung, innerhalb dessen für die Errichtung oder Erweiterung eines Luftfahrthindernisses im Sinne des § 85 Abs. 1 unbeschadet sonstiger gesetzlicher Vorschriften eine Bewilligung nach diesem Bundesgesetz erforderlich ist (Ausnahmebewilligung).
+(2) Für Flughäfen und Militärflugplätze ist eine Sicherheitszone auf jeden Fall, für Flugfelder jedoch nur dann festzulegen, wenn an der Festlegung derselben ein öffentliches Interesse besteht und andere öffentliche Interessen, die allenfalls einer solchen Festlegung entgegenstehen, nicht überwiegen.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12145733","since":"1958-01-01"} -->
+
+§ 88. Sicherheitszonenplan.
+(1) Einen Bestandteil der Sicherheitszonen-Verordnung hat ein Plan der Sicherheitszone mit der Festlegung des Flugplatzbezugspunktes und allfälliger Instrumentenanflugsektoren sowie mit besonderer Kennzeichnung der in dieser Zone bereits bestehenden Luftfahrthindernisse zu bilden (Sicherheitszonenplan).
+(2) Der Flugplatzbezugspunkt ist ungefähr in der Mitte des Systems der Start- und Landeflächen festzulegen.
+(3) Instrumentenanflugsektor ist ein für An- und Abflüge bei schlechten Sichtverhältnissen bestimmter Luftraum über einem Geländesektor, dessen Mittellinie die An- und Abflugrichtung bildet. Die Instrumentenanflugsektoren sind unter Bedachtnahme auf die Flugsicherheit festzulegen.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12145734","since":"1958-01-01"} -->
+
+§ 89. Kundmachung der Sicherheitszonen-Verordnung.
+Die Sicherheitszonen-Verordnung mit Ausnahme des Sicherheitszonenplanes ist in den Gemeinden, auf deren Gebiet sich die Sicherheitszone erstreckt, durch Anschlag an der Amtstafel kundzumachen. Der Sicherheitszonenplan ist in diesen Gemeinden zur Einsichtnahme aufzulegen. Nach der Kundmachung der Sicherheitszonen-Verordnung sind die genannten Gemeinden verpflichtet, in die Verordnung Einsicht zu gewähren.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12145735","since":"1958-01-01"} -->
+
+§ 90. Ersichtlichmachung im Grundbuch.
+Die zur Erteilung von Ausnahmebewilligungen zuständige Behörde (§ 93) hat die sich aus der Sicherheitszonen-Verordnung ergebenden Beschränkungen dem Grundbuchsgericht bekanntzugeben. Die Beschränkungen sind grundbücherlich ersichtlich zu machen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12145744","since":"1958-01-01"} -->
+
+§ 96. Beseitigungspflicht.
+(1) Die zur Erteilung einer Ausnahmebewilligung gemäß § 93 beziehungsweise die zur Erteilung einer Bewilligung gemäß § 94 zuständige Behörde hat unter Bedachtnahme auf die Sicherheit der Luftfahrt und auf den Schutz der Allgemeinheit zu bestimmen, ob, inwieweit und innerhalb welcher Frist Luftfahrthindernisse beziehungsweise die in § 94 bezeichneten Anlagen, die entgegen den Bestimmungen dieses Bundesgesetzes errichtet oder erweitert wurden, von den Eigentümern auf ihre Kosten zu beseitigen, abzuändern oder zu kennzeichnen (§ 95) sind.
+(2) Der Eigentümer von Gegenständen, die durch ihre Beschaffenheit, ihre Lage oder die Art ihrer Lagerung geeignet sind, den Betrieb von Flugsicherungsanlagen (§ 122) zu stören, ist vom Bundesamt für Zivilluftfahrt unter Bedachtnahme auf die Erfordernisse der Verkehrssicherheit durch Bescheid zu verpflichten, diese Gegenstände zu beseitigen. Die Kosten der Beseitigung sowie die damit verbundenen Vermögensnachteile hat der Bund zu ersetzen. Ersatzansprüche sind beim Bundesamt für Zivilluftfahrt zu stellen. Werden diese Ersatzansprüche innerhalb von sechs Monaten nicht anerkannt, so hat auf Antrag des Eigentümers das Gericht im Verfahren außer Streitsachen zu entscheiden.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12145745","since":"1958-01-01"} -->
+
+VI. Teil: Enteignung für Zwecke der Luftfahrt.
+§ 97. Enteignungsrecht.
+Das Eigentum und andere dingliche Rechte können entzogen oder beschränkt werden, wenn darauf im öffentlichen Interesse nicht verzichtet werden kann (Enteignung für Zwecke der Luftfahrt):
+- a) im Bereich der Zivilluftfahrt
+  - aa) zum Zweck der Errichtung oder Erweiterung von Anlagen der Flugsicherung, oder
+  - bb) zum Zweck der Errichtung oder Erweiterung eines Flugplatzes, oder
+  - cc) zum Zweck der Beseitigung von Luftfahrthindernissen oder deren Anpassung an die Bedürfnisse der Sicherheit der Luftfahrt, soweit die im § 96 hiefür vorgesehenen Maßnahmen nicht ausreichen.
+- b) im Bereich der Militärluftfahrt für Zwecke der Landesverteidigung.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12145748","since":"1958-01-01"} -->
+
+§ 100. Zusammentreffen mit anderen
+Enteignungsrechten.
+Das Eigentum und andere dingliche Rechte an Grundstücken, die Zwecken dienen, für die auch nach einem anderen Bundesgesetz ein Enteignungsrecht besteht, können nur mit Zustimmung des zur Vollziehung jenes Bundesgesetzes zuständigen Bundesministeriums enteignet werden.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12145749","since":"1958-01-01"} -->
+
+VII. Teil: Luftverkehrsunternehmen.
+§ 101. Begriffsbestimmung.
+Luftverkehrsunternehmen sind:
+- a) Unternehmen zur gewerbsmäßigen Beförderung von Personen und Sachen mit Luftfahrzeugen (Luftbeförderungsunternehmen),
+- b) Unternehmen zur gewerbsmäßigen Vermietung von Luftfahrzeugen (Luftfahrzeug-Vermietungsunternehmen).
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12145750","since":"1958-01-01"} -->
+
+A. Luftbeförderungsunternehmen.
+§ 102. Arten der Luftbeförderungsunternehmen.
+(1) Ein Luftbeförderungsunternehmen kann sich auf den Fluglinienverkehr (Fluglinienunternehmen), auf den Bedarfsverkehr (Bedarfsunternehmen) oder auf beide Arten der gewerbsmäßigen Luftbeförderung zugleich erstrecken.
+(2) Fluglinienverkehr ist die dem öffentlichen Verkehr dienende flugplanmäßige Beförderung von Personen oder Sachen in Luftfahrzeugen auf bestimmten Strecken. Bedarfsverkehr ist jede andere gewerbsmäßige Beförderung von Personen oder Sachen durch Luftfahrzeuge.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12145753","since":"1958-01-01"} -->
+
+§ 105. Prüfung des Vorhabens.
+(1) Vor Erteilung der Bewilligung ist den in ihrem sachlichen Wirkungsbereich berührten Bundesministerien, dem Land und der Gemeinde der Betriebsstätte sowie der Bundeskammer der gewerblichen Wirtschaft und dem Österreichischen Arbeiterkammertag Gelegenheit zu geben, zu dem Vorhaben Stellung zu nehmen.
+(2) Wenn der Luftbeförderungsunternehmer Fluglinienverkehr betreiben will, ist außerdem jedem Luftbeförderungsunternehmen mit dem Sitz im Inland, das Fluglinienverkehr betreibt, Gelegenheit zur Stellungnahme zu geben.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12145755","since":"1958-01-01"} -->
+
+§ 107. Bescheid über die Beförderungsbewilligung.
+(1) Wenn die in § 106 bezeichneten Voraussetzungen gegeben sind, ist die Beförderungsbewilligung im Rahmen des Antrages zu erteilen. Dies hat durch schriftlichen Bescheid zu geschehen, andernfalls leidet die Bewilligung an einem mit Nichtigkeit bedrohten Fehler.
+(2) Im Bescheid über die Beförderungsbewilligung sind zu bestimmen:
+- a) die Art des Luftbeförderungsunternehmens (§ 102),
+- b) nach Maßgabe des Bedarfes der Umfang der Berechtigung einschließlich des Flugbereiches,
+- c) unter Berücksichtigung des Bedarfes ein angemessener Zeitraum, innerhalb dessen die Betriebsaufnahmebewilligung beantragt werden muß, und
+- d) Bedingungen und Auflagen, soweit sie im Interesse der Verkehrssicherheit und unter Bedachtnahme auf die Verkehrsaufgaben des Unternehmens erforderlich sind.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12145763","since":"1958-01-01"} -->
+
+§ 115. Beförderung von Postsendungen.
+(1) Luftbeförderungsunternehmer haben bei planmäßigen Flügen im Fluglinienverkehr Postsendungen gegen angemessene Vergütung und in jenem Umfang zu befördern, der nach der Leistungsfähigkeit des betreffenden Luftfahrzeuges und unter Beachtung der für die Postbeförderung geltenden zwischenstaatlichen Vereinbarungen zumutbar ist.
+(2) Für diese Sendungen haften die Luftbeförderungsunternehmer der Post gegenüber im selben Umfang, wie die Post nach den geltenden zwischenstaatlichen Vereinbarungen zu haften hat.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12145764","since":"1958-01-01"} -->
+
+B. Luftfahrzeug-Vermietungsunternehmen.
+§ 116. Vermietungsbewilligung.
+(1) Zur gewerbsmäßigen Vermietung von Zivilluftfahrzeugen ist eine Bewilligung des Landeshauptmannes erforderlich (Vermietungsbewilligung).
+(2) Zivilluftfahrzeuge dürfen nur an Personen vermietet werden, die den zur Führung des betreffenden Luftfahrzeuges erforderlichen Zivilluftfahrerschein besitzen.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR12145766","since":"1958-01-01"} -->
+
+§ 118. Widerruf der Vermietungsbewilligung.
+Die Vermietungsbewilligung ist vom Landeshauptmann zu widerrufen, wenn
+- a) eine der Voraussetzungen gemäß § 117 Abs. 1 nicht mehr vorliegt oder im Zeitpunkt der Erteilung der Bewilligung nicht erfüllt war und dieser Mangel noch fortdauert, oder
+- b) der Betrieb länger als ein Jahr geruht hat.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12145771","since":"1958-01-01"} -->
+
+§ 123. Vorarbeiten für Flugsicherungsanlagen.
+(1) Erfordert die Planung von Flugsicherungsanlagen Vorarbeiten auf fremden Grundstücken und will der Grundeigentümer deren Vornahme nicht gestatten, so hat ihn das Bundesamt für Zivilluftfahrt zur Duldung der Vorarbeiten durch Bescheid zu verpflichten (Verpflichtungsbescheid).
+(2) Den durch die Vorarbeiten verursachten Schaden hat der Bund dem Grundeigentümer zu ersetzen. Wird eine Einigung über die Entschädigung nicht erzielt, so entscheidet das Gericht im Verfahren außer Streitsachen. Entschädigungsansprüche sind spätestens drei Monate nach dem Tage geltend zu machen, an dem das Bundesamt für Zivilluftfahrt dem Grundeigentümer die Beendigung der Vorarbeiten nachweislich zur Kenntnis gebracht hat.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12145773","since":"1958-01-01"} -->
+
+§ 125. Verantwortlicher Pilot.
+(1) Im Bereich der Zivilluftfahrt ist verantwortlicher Pilot jener Luftfahrer, der das Luftfahrzeug befehligt.
+(2) Der verantwortliche Pilot hat
+- a) alle zur Aufrechterhaltung von Ordnung und Sicherheit an Bord des Luftfahrzeuges notwendigen Maßnahmen zu treffen,
+- b) strafbare Handlungen an Bord des Luftfahrzeuges unbeschadet der nach sonstigen Rechtsvorschriften bestehenden Anzeigepflichten binnen 48 Stunden dem Bundesamt für Zivilluftfahrt anzuzeigen.
+(3) Die sich aus Abs. 2 ergebenden Verpflichtungen treffen bei Ausfall des verantwortlichen Piloten dessen Stellvertreter.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12145776","since":"1958-01-01"} -->
+
+§ 128. Steigenlassen von Fesselballonen und Drachen.
+(1) Das Steigenlassen von Fesselballonen und Drachen innerhalb von Sicherheitszonen ist verboten.
+(2) Außerhalb von Sicherheitszonen ist für das Steigenlassen von Fesselballonen und Drachen eine Bewilligung des Landeshauptmannes erforderlich, wenn der Fesselballon oder der Drachen Steighöhen von mehr als 100 m ermöglicht.
+(3) Die Bewilligung ist zu erteilen, wenn durch das Steigenlassen des Fesselballons oder des Drachens weder der Luftverkehr noch Personen oder Sachen auf der Erde gefährdet werden können.
+(4) Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Verhinderung von Gefährdungen erforderlich ist.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR12145780","since":"1958-01-01"} -->
+
+§ 132. Besondere Verwendung von Zivilluftfahrzeugen.
+(1) Für die vorübergehende Verwendung von Zivilluftfahrzeugen zu einem Zweck, für den sie nicht zugelassen sind (§ 13 und 18), zum Beispiel für Schleppflüge oder für Flüge mit Akrobatik am Luftfahrzeug, ist die Bewilligung des Bundesamtes für Zivilluftfahrt erforderlich.
+(2) Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit nicht gefährdet ist. Die Bewilligung ist insoweit bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die Sicherheit des Luftverkehrs erforderlich ist.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12145781","since":"1958-01-01"} -->
+
+§ 133. Abwerfen von Sachen.
+(1) Das Abwerfen von Sachen oder Ablassen von festen, flüssigen oder gasförmigen Stoffen aus Zivilluftfahrzeugen im Fluge ist verboten, es sei denn, daß es im Zuge eines Rettungs- oder Katastropheneinsatzes oder aus zwingenden betrieblichen Gründen notwendig ist.
+(2) Der Landeshauptmann hat unbeschadet sonstiger gesetzlicher Vorschriften Ausnahmen von dem in Abs. 1 ausgesprochenen Verbot auf Antrag zu bewilligen, wenn eine Gefährdung von Leben, Gesundheit oder Eigentum nicht zu gewärtigen ist. Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Hintanhaltung von Gefährdungen erforderlich ist.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12145784","since":"1958-01-01"} -->
+
+§ 136. Meldepflicht.
+Die Verpflichtung, wahrgenommene Unfälle und Störungen in der Zivilluftfahrt unverzüglich dem Bundesamt für Zivilluftfahrt zu melden, obliegt:
+- a) den verantwortlichen Piloten,
+- b) den Haltern von Zivilluftfahrzeugen,
+- c) den Zivilflugplatzhaltern,
+- d) den Organen des öffentlichen Sicherheitsdienstes.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12145786","since":"1958-01-01"} -->
+
+§ 138. Zulassung ausländischer Beobachter.
+Der Heimatstaat eines ausländischen Zivilluftfahrzeuges, das im Bundesgebiet verunglückt, ist berechtigt, einen Beobachter zu der Unfallsuntersuchung zu entsenden, wenn er bei Unfällen österreichischer Zivilluftfahrzeuge auf seinem Staatsgebiet einen österreichischen Beobachter zur Unfallsuntersuchung zuläßt. Anderslautende zwischenstaatliche Vereinbarungen bleiben unberührt.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12145791","since":"1958-01-01"} -->
+
+§ 141. Aufsicht.
+(1) Zivilluftfahrerschulen, Zivilflugplätze und Luftverkehrsunternehmen unterliegen der Aufsicht der Behörde, die zur Bewilligung des Betriebes zuständig ist (Aufsichtsbehörde).
+(2) Unternehmer von Zivilluftfahrerschulen, Halter von Zivilflugplätzen und Luftverkehrsunternehmer haben der Aufsichtsbehörde jede im Interesse der Verkehrssicherheit oder der Luftverkehrsstatistik erforderliche Auskunft über ihren Betrieb zu erteilen. Bei juristischen Personen trifft diese Verpflichtung die verantwortlichen Organe.
+(3) Die Aufsichtsbehörde hat den in Abs. 2 erster Satz bezeichneten Personen die Durchführung jener Maßnahmen aufzuerlegen, die zur Wahrung der Sicherheit der Luftfahrt erforderlich sind.
+(4) Haupt- oder Generalversammlungen und Aufsichtsratssitzungen von Kapitalgesellschaften, die Zivilluftfahrerschulen, Zivilflugplätze oder Luftverkehrsunternehmen betreiben, sind der Aufsichtsbehörde rechtzeitig und unter Anschluß der für die Beurteilung der vorgesehenen Beschlüsse erforderlichen Unterlagen anzuzeigen.
+(5) Die Aufsichtsbehörde kann zu den in Abs. 4 bezeichneten Haupt- oder Generalversammlungen und Aufsichtsratssitzungen einen rechtskundigen Vertreter entsenden. Dieser ist berechtigt, an den Haupt- oder Generalversammlungen und Aufsichtsratssitzungen mit beratender Stimme teilzunehmen und alle Aufklärungen zu verlangen, die zur Beurteilung der vorgesehenen Beschlüsse erforderlich sind.
+(6) Im übrigen gelten die Bestimmungen des § 104 des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung sinngemäß.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12145801","since":"1958-01-01"} -->
+
+§ 149. Bestehende Berechtigungen.
+(1) Bestehende Berechtigungen, die auf Grund früherer, die Angelegenheiten dieses Bundesgesetzes regelnder gesetzlicher Vorschriften erteilt wurden, erlöschen, sofern Abs. 3 und § 150 Abs. 1 nichts anderes bestimmen, sechs Monate nach dem Inkrafttreten dieses Bundesgesetzes. Bis dahin sind die Bestimmungen dieses Bundesgesetzes auf solche Berechtigungen anzuwenden.
+(2) Der Inhaber einer in Abs. 1 bezeichneten Berechtigung hat einen Rechtsanspruch auf die Erteilung einer inhaltlich gleichlautenden Berechtigung nach den Bestimmungen dieses Bundesgesetzes, wenn er einen diesbezüglichen Antrag bis zu dem in Abs. 1 bezeichneten Zeitpunkt bei der für die Erteilung der Berechtigung zuständigen Behörde einbringt.
+(3) Wird der Antrag gemäß Abs. 2 eingebracht, so erlischt die in Abs. 1 bezeichnete Berechtigung mit der Erteilung der Berechtigung gemäß Abs. 2.
+(4) Schriften und Amtshandlungen zur Durchführung des Abs. 2 unterliegen keiner bundesrechtlich geregelten öffentlichen Abgabe.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12145802","since":"1958-01-01"} -->
+
+§ 150. Zwischenstaatlicher Luftverkehr.
+(1) Betriebsrechte, die ausländischen Luftbeförderungsunternehmen auf Grund zwischenstaatlicher Luftverkehrsabkommen erteilt wurden, bleiben unberührt. Im übrigen sind jedoch die Bestimmungen dieses Bundesgesetzes auf solche Betriebsrechte anzuwenden.
+(2) Die der Bundesregierung durch zwischenstaatliche Luftverkehrsabkommen eingeräumten Befugnisse, insbesondere die Befugnis, österreichische Luftbeförderungsunternehmen für den Betrieb der in solchen Abkommen vorgesehenen zwischenstaatlichen Fluglinien namhaft zu machen, bleiben unberührt.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12145803","since":"1958-01-01"} -->
+
+§ 151. Haftpflicht.
+(1) Die bisherigen, die Haftpflicht und die Verpflichtung zum Abschluß von Haftpflicht- und Unfallversicherungen in der Luftfahrt regelnden gesetzlichen Vorschriften bleiben, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, unberührt. An die Stelle der darin genannten Reichsmarkbeträge treten Schillingbeträge im Ausmaß des Sechsfachen der Reichsmarkbeträge.
+(2) Besteht auf Grund der Bestimmungen dieses Bundesgesetzes oder der auf Grund desselben zu erlassenden Verordnungen oder Bescheide die Verpflichtung zum Abschluß einer Haftpflichtversicherung, so darf die Tätigkeit, auf die sich die Versicherung bezieht, insolange nicht ausgeübt werden, als die Haftpflichtversicherung nicht in Kraft ist.
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12145804","since":"1958-01-01"} -->
+
+§ 152. Außerkrafttreten bisheriger Rechtsvorschriften.
+(1) Mit dem Inkrafttreten dieses Bundesgesetzes treten alle bisherigen, den Gegenstand dieses Bundesgesetzes regelnden gesetzlichen Vorschriften, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, außer Kraft, insbesondere:
+- a) das Luftverkehrsgesetz in der Fassung der Bekanntmachung vom 21. August 1936, Deutsches RGBl. I S. 653, und der Gesetze vom 27. September 1938, Deutsches RGBl. I S. 1246, und vom 26. Jänner 1943, Deutsches RGBl. I S. 69, mit Ausnahme des ersten, zweiten, dritten und fünften Unterabschnittes des zweiten Abschnittes,
+- b) die Verordnung über Luftverkehr vom 21. August 1936, Deutsches RGBl. I S. 659, in der Fassung der Verordnungen vom 31. März 1937, Deutsches RGBl. I S. 432, vom 12. Juli 1937, Deutsches RGBl. I S. 815, vom 15. Dezember 1937, Deutsches RGBl. I S. 1387, und vom 30. September 1938, Deutsches RGBl. I S. 1327, mit Ausnahme des Abschnittes "K",
+- c) das Gesetz über die Befugnisse der Luftfahrtbehörde bei Ausübung der Luftaufsicht (Luftaufsichtsgesetz) vom 1. Februar 1939, Deutsches RGBl. I S. 131,
+- d) die Durchführungsverordnung zum Gesetz über die Befugnisse der Luftfahrtbehörde bei Ausübung der Luftaufsicht (Luftaufsichtsgesetz) vom 1. Februar 1939, Deutsches RGBl. I S. 134.
+(2) Die Bestimmungen des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, bleiben unberührt.
