@@ -55,7 +55,7 @@ solange sie ihren Wohnsitz im Inland haben.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116098","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 2","id":"NOR12113517","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet der Bestimmung des Abs. 2 – ausgenommen:
@@ -82,7 +82,7 @@ Krankenfürsorgeanstalt der Beamten der Landeshauptstadt Bregenz,
 Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
-- 5. die in § 1 Abs. 1 Z. 8, 9, 10 lit. a, 11 und 12 genannten Personen, sofern sie nach anderer gesetzlicher Bestimmung in der Krankenversicherung pflichtversichert sind, und die in § 1 Abs. 1 Z. 10 lit. b genannten Personen soweit es sich nicht um Bürgermeister und Mitglieder eines Stadtsenates oder eines Gemeindevorstandes (Stadtrates) – ausgenommen Wien – handelt, die für die Dauer dieser Funktion als öffentlich-rechtliche Bedienstete im Sinne des § 1 Abs. 1 Z 1 außer Dienst gestellt sind;
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 139/1997)
 - 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
@@ -237,7 +237,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12117796","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 19","id":"NOR40003714","since":"2000-01-01","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -356,7 +356,7 @@ der Beitragsgrundlage.
 § 24a. Die Versicherungsanstalt hat die in einem Kalendermonat bei ihr eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR12116102","since":"1998-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 24b","id":"NOR12116103","since":"2000-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 24b. (1) Überschreitet bei mehreren Pflichtversicherungen nach diesem Bundesgesetz und dem Allgemeinen Sozialversicherungsgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach diesem Bundesgesetz und nach dem Allgemeinen Sozialversicherungsgesetz die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten mit dem halben Beitragssatz zu erstatten; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 1 lit. d und § 51b des Allgemeinen Sozialversicherungsgesetzes sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen.
