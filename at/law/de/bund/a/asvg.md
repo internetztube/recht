@@ -3538,7 +3538,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR40024477","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 227a","id":"NOR40049408","since":"2003-11-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung nach dem 31. Dezember 1955**
 § 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
@@ -3556,8 +3556,8 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
 besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen hat.
 Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
-(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
-(7) Im Falle der Abs. 5 und 6 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
+(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Diese Vermutung kann widerlegt werden.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 145/2003)
 (8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8% der Beitragsgrundlage zu entrichten. Beitragsgrundlage für den Kalendertag ist der Betrag nach § 76b Abs. 4.
 
 ## § 228
@@ -3582,7 +3582,7 @@ diese Zeiten gelten jedoch nur dann als Ersatzzeiten, wenn ihnen eine Beitrags- 
 (2) Zur Kriegsgefangenschaft im Sinne des Abs. 1 Z. 1 lit. a zählt auch die Heimkehr aus ihr, soweit die Zeit nicht überschritten ist, die der Einberufene bei Berücksichtigung aller Zwischenfälle benötigte, um an seinen letzten Wohnort vor der Einberufung zurückzukehren. Eine Zivilinternierung im Zusammenhang mit dem ersten oder zweiten Weltkrieg ist der Kriegsgefangenschaft gleichzuhalten. Für Personen, die am 13. März 1938 die österreichische Staatsbürgerschaft besessen haben, ist Abs. 1 Z 1 mit der Maßgabe anzuwenden, daß das Erfordernis der österreichischen Staatsbürgerschaft entfällt.
 
 ## § 228a
-<!-- {"label":"§ 228a","id":"NOR12093727","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 228a","id":"NOR40049409","since":"2003-11-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung vor dem 1. Jänner 1956**
 § 228a. (1) Als Ersatzzeiten aus der Zeit vor dem 1. Jänner 1956 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten,
@@ -3590,8 +3590,8 @@ diese Zeiten gelten jedoch nur dann als Ersatzzeiten, wenn ihnen eine Beitrags- 
 - 2. die (der) ihr (sein) Kind (§ 227a Abs. 2 Z 1 bis 3) tatsächlich und überwiegend erzogen hat,
 die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
 (2) Liegt die Geburt eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt; endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
-(3) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für den Elternteil, der das Kind tatsächlich und überwiegend erzogen hat. Dabei besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
-(4) Im Falle des Abs. 3 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
+(3) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für den Elternteil, der das Kind tatsächlich und überwiegend erzogen hat. Dabei besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Diese Vermutung kann widerlegt werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 145/2003)
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12093728","since":"1987-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
