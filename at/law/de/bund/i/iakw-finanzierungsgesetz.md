@@ -18,14 +18,19 @@ language_status: "official"
 § 1. Der Bund hat die Planung, Errichtung, Erhaltung, Verwaltung und Finanzierung des als Bundesgebäude zu errichtenden Internationalen Amtssitz- und Konferenzzentrums Wien einer Aktiengesellschaft zu übertragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40257012","since":"1972-06-07"} -->
+<!-- {"label":"§ 2","id":"NOR40257013","since":"1975-02-19","amended_by":"BGBl. Nr. 87/1975"} -->
 
-§ 2. (1) Der Bund hat der Aktiengesellschaft die Kosten der Planung, Errichtung, Erhaltung, Verwaltung (einschließlich des Personal- und Sachaufwandes) und Finanzierung des Internationalen Amtssitz- und Konferenzzentrums Wien bis zum Höchstbetrag von 6500 Millionen Schilling in unmittelbar aufeinanderfolgenden Jahresteilbeträgen, beginnend mit dem Haushaltsjahr 1972, zu ersetzen, soweit diese Kosten nicht durch eigene Einnahmen der Aktiengesellschaft abgedeckt werden können.
+§ 2. (1) Der Bund hat der Aktiengesellschaft die Kosten der Planung, Errichtung, Erhaltung, Verwaltung (einschließlich des Personal- und Sachaufwandes) und Finanzierung des Internationalen Amtssitz- und Konferenzzentrums Wien bis zum Höchstbetrag von 12.800 Millionen Schilling in unmittelbar aufeinanderfolgenden Jahresteilbeträgen, beginnend mit dem Haushaltsjahr 1972, zu ersetzen, soweit diese Kosten nicht durch eigene Einnahmen der Aktiengesellschaft abgedeckt werden können.
 (2) Der vom Bund zu leistende Kostenersatz beträgt in den Jahren
-1972 bis 1977 je 250 Millionen Schilling,
-1978 bis 1981 je 300 Millionen Schilling,
-1982 bis 1988 je 350 Millionen Schilling und
-beginnend mit dem Jahr 1989 je 400 Millionen Schilling
+| 1972 und 1973 | je 250 Millionen Schilling, |
+| 1974 und 1975 | je 350 Millionen Schilling, |
+| 1976 | 500 Millionen Schilling, |
+| 1977 und 1978 | je 600 Millionen Schilling, |
+| 1979 bis 1981 | je 650 Millionen Schilling, |
+| 1982 bis 1985 | je 700 Millionen Schilling, |
+| 1986 bis 1989 | je 750 Millionen Schilling |
+| und beginnend mit dem Jahre |
+| 1990 | je 800 Millionen Schilling. |
 (3) Die Forderung der Aktiengesellschaft gegen den Bund auf Kostenersatz gemäß Abs. 1 ist höchstens mit jenem Betrag in die Jahresabschlüsse der Aktiengesellschaft einzusetzen, der sich nach Abzug eigener Einnahmen von den Kosten für die Planung, Errichtung, Erhaltung, Verwaltung und Finanzierung des Internationalen Amtssitz- und Konferenzzentrums Wien ergibt.
 
 ## § 3
@@ -39,17 +44,17 @@ beginnend mit dem Jahr 1989 je 400 Millionen Schilling
   - e) die Aktiengesellschaft sich verpflichtet, Finanzierungsmaßnahmen nur mit Zustimmung des Bundesministers für Finanzen als Vertreter des Haftungsträgers Bund (§ 4) vorzubereiten und abzuschließen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40257020","since":"1972-06-07"} -->
+<!-- {"label":"§ 4","id":"NOR40257021","since":"1975-02-19","amended_by":"BGBl. Nr. 87/1975"} -->
 
-§ 4. (1) Der Bundesminister für Finanzen wird ermächtigt, für die von der Aktiengesellschaft zur Planung, Errichtung, Erhaltung, Verwaltung und Finanzierung des als Bundesgebäude zu errichtenden Amtssitzes internationaler Organisationen und des Konferenzzentrums Wien im In- und Ausland durchzuführenden Finanzoperationen (Aufnahme von Anleihen, Darlehen und sonstigen Krediten) die Haftung namens des Bundes als Bürge und Zahler gemäß § 1357 des allgemeinen bürgerlichen Gesetzbuches zu übernehmen.
+§ 4. (1) Der Bundesminister für Finanzen wird ermächtigt, für die von der Aktiengesellschaft zur Planung, Errichtung, Erhaltung, Verwaltung und Finanzierung des als Bundesgebäude zu errichtenden Internationalen Amtssitz- und Konferenzzentrums Wien im In- und Ausland durchzuführenden Finanzoperationen (Aufnahme von Anleihen, Darlehen und sonstigen Krediten) die Haftung namens des Bundes als Bürge und Zahler gemäß § 1357 des allgemeinen bürgerlichen Gesetzbuches zu übernehmen.
 (2) Der Bundesminister für Finanzen darf von der im Abs. 1 erteilten Ermächtigung nur Gebrauch machen, wenn
-- a) der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftungen 6000 Millionen Schilling einschließlich der Zinsen und Kosten nicht übersteigt;
-- b) die Kreditoperation im Einzelfall den Betrag von 1000 Millionen Schilling einschließlich der Zinsen und Kosten nicht übersteigt;
+- a) der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftungen 5100 Millionen Schilling an Kapital und 4800 Millionen Schilling an Zinsen und Kosten nicht übersteigt;
+- b) die Kreditoperation im Einzelfall den Betrag von 800 Millionen Schilling an Kapital und von 800 Millionen Schilling an Zinsen und Kosten nicht übersteigt;
 - c) die Laufzeit der Kreditoperation 30 Jahre nicht übersteigt;
 - d) die prozentuelle Gesamtbelastung bei Anleihen, Darlehen und sonstigen Krediten in inländischer Währung unter Zugrundelegung der folgenden Formel nicht mehr als das Zweieinhalbfache des im Zeitpunkt der Kreditoperation geltenden Zinsfußes für Eskontierungen der Oesterreichischen Nationalbank (§ 48 Abs. 2 des Nationalbankgesetzes 1955, BGBl. Nr. 184, in der Fassung des Bundesgesetzes BGBl. Nr. 276/1969) beträgt:
-/Dokumente/Bundesnormen/NOR40257020/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40257021/hauptdokument.img1is.png
 - e) die prozentuelle Gesamtbelastung bei Anleihen, Darlehen und sonstigen Krediten in ausländischer Währung nach der Formel laut lit. d nicht mehr als das Zweieinhalbfache des arithmetischen Mittels aus den im Zeitpunkt der Kreditoperation geltenden offiziellen Diskontsätzen in Belgien, der Bundesrepublik Deutschland, Frankreich, Großbritannien, den Niederlanden, Schweden, der Schweiz und den USA (New York) beträgt;
-- f) die Kreditoperation in Schilling, Belgischen Francs, Deutschen Mark, Französischen Francs, Holländischen Gulden, Italienischen Lire, Japanischen Yen, Kanadischen Dollar, Luxemburgischen Francs, Pfund Sterling, Schwedischen Kronen, Schweizer Franken, USDollar oder in Rechnungseinheiten, die auf mehreren dieser Währungen beruhen, erfolgt.
+- f) die Kreditoperation in Schilling, Belgischen Francs, Deutschen Mark, Französischen Francs, Holländischen Gulden, Italienischen Lire, Japanischen Yen, Kanadischen Dollar, Luxemburgischen Francs, Pfund Sterling, Schwedischen Kronen, Schweizer Franken, US-Dollar oder in Rechnungseinheiten, die auf mehreren dieser Währungen beruhen, erfolgt.
 (3) Zur Feststellung des Nettoerlöses gemäß Abs. 2 lit. d und e sind die Emissions- und Zuzählungsverluste, Begebungsprovisionen, Werbe- und Druckkosten (Begebungskosten) vom Bruttoerlös in Abzug zu bringen.
 (4) Für die Beurteilung der Gesamtbelastung bei Krediten, bei welchen die Zinssätze jeweils für bestimmte Zeitabschnitte variabel festgesetzt werden, ist für die vertragliche Laufzeit die Gesamtbelastung nach der Formel laut Abs. 2 lit. d zum Zeitpunkt des Vertragsabschlusses maßgebend. Für die Ermittlung der Gesamtbelastung bei Anleihen sind vertraglich vorgesehene Tilgungsmöglichkeiten durch freihändigen Rückkauf nicht zu berücksichtigen.
 (5) Vorzeitige Rückzahlungsermächtigungen (Kündigungsrechte) sind für die Beurteilung der Laufzeit nicht zu berücksichtigen.
