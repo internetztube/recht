@@ -1352,7 +1352,7 @@ Die Einrichtung einzelner Abteilungen kann entfallen, wenn im betreffenden Bunde
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12118543","since":"1993-07-31","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 131","id":"NOR12125493","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1398,6 +1398,7 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 - 7. die Grundsatzbestimmungen des § 8a Abs. 3, § 8d Abs. 3, § 11 Abs. 5, § 13 Abs. 2a, § 18 Abs. 4, § 20 Abs. 3, § 24 Abs. 3, § 25 Abs. 1, § 30 Abs. 4 und § 32 Abs. 3 gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; die Ausführungsbestimmungen sind entsprechend der Z 2 in Kraft zu setzen,
 - 8. die Grundsatzbestimmungen des § 11 Abs. 4, § 13 Abs. 1 und des § 14 Abs. 1 gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; die Ausführungsbestimmungen sind entsprechend der Z 1 (Anm.: richtig: Z 3) in Kraft zu setzen.
 Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits von dem der Kundmachung des genannten Bundesgesetzes im Bundesgesetzblatt folgenden Tag an erlassen werden; sie treten frühestens mit den im ersten Satz dieses Absatzes bezeichneten Zeitpunkten in Kraft.
+(8) § 37 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12118544","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
