@@ -175,19 +175,19 @@ Für die Grundsteuer samt Nebengebühren haftet auf dem Steuergegenstand ein ges
 (2) Für die Zerlegung sind die Verhältnisse in dem Feststellungszeitpunkt maßgebend, auf den der Einheitswert festgestellt ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12042547","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+<!-- {"label":"§ 14","id":"NOR40019005","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-§14. Zerlegungsmaßstab für land- und forstwirtschaftliche Betriebe.
+**§14. Zerlegungsmaßstab für land- und forstwirtschaftliche Betriebe.**
 (1) Bei einem land- und forstwirtschaftlichen Betrieb ist der fünfte Teil des Einheitswertes der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden (Sitzgemeinde). Liegen die Gebäude in mehreren Gemeinden, so ist der fünfte Teil der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Gebäudebestandes befindet. Ist die Zuweisung des fünften Teiles offenbar unbillig, so ist nach billigem Ermessen ein geringerer oder höherer Betrag für die Gebäude zuzuweisen.
 (2) Der Teil des Einheitswertes, der nach Abzug des für die Wohn- und Wirtschaftsgebäude zugewiesenen Betrages verbleibt, ist auf die Gemeinden nach der Ertragsfähigkeit der in den einzelnen Gemeinden gelegenen Flächen zu zerlegen. Dabei sind die bereits nach Abs.1 berücksichtigten Gebäude einschließlich ihrer Grundfläche und die zugehörigen Hofräume und Hausgärten nicht zu berücksichtigen. Weicht die Ertragsfähigkeit der in den einzelnen Gemeinden gelegenen Flächen nicht wesentlich voneinander ab, so ist die Zerlegung nach dem Verhältnis der in den einzelnen Gemeinden gelegenen Flächen vorzunehmen. Dabei sind die Flächen, auf denen die Gebäude stehen und die zugehörigen Hofräume und Hausgärten nicht zu berücksichtigen.
-(3) Übersteigt der Einheitswert nicht den Betrag von 40000S, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Betriebes befindet. Übersteigt der Einheitswert zwar den Betrag von 40000S, würde aber nach den Abs.1 und 2 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 20000S beträgt, so ist dieser Teilbetrag der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden oder, wenn diese in mehreren Gemeinden gelegen sind, jener Gemeinde, in der sich der wertvollste Teil des Gebäudebestandes befindet.
+(3) Übersteigt der Einheitswert nicht den Betrag von 2 900 Euro, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Betriebes befindet. Übersteigt der Einheitswert zwar den Betrag von 2 900 Euro, würde aber nach den Abs.1 und 2 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 1 450Euro beträgt, so ist dieser Teilbetrag der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden oder, wenn diese in mehreren Gemeinden gelegen sind, jener Gemeinde, in der sich der wertvollste Teil des Gebäudebestandes befindet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12042548","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
+<!-- {"label":"§ 15","id":"NOR40019007","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-§15. Zerlegungsmaßstab für Grundstücke.
+**§ 15. Zerlegungsmaßstab für Grundstücke.**
 (1) Bei einem Grundstück ist der Einheitswert auf die beteiligten Gemeinden nach dem Verhältnis zu zerlegen, in dem die Werte der in den einzelnen Gemeinden gelegenen Teile des Grundstückes zueinander stehen.
-(2) Übersteigt der Einheitswert nicht den Betrag von 40000S, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Grundstückes befindet. Übersteigt der Einheitswert zwar den Betrag von 40000S, würde aber nach Abs.1 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 20000S beträgt, so ist dieser Teilbetrag der im Satz 1 bezeichneten Gemeinde zuzuweisen.
+(2) Übersteigt der Einheitswert nicht den Betrag von 2 900 Euro, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Grundstückes befindet. Übersteigt der Einheitswert zwar den Betrag von 2 900 Euro, würde aber nach Abs. 1 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 1 450 Euro beträgt, so ist dieser Teilbetrag der im Satz 1 bezeichneten Gemeinde zuzuweisen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12042549","since":"1980-01-01","amended_by":"BGBl. Nr. 556/1979"} -->
@@ -205,27 +205,26 @@ Für die Grundsteuer samt Nebengebühren haftet auf dem Steuergegenstand ein ges
 (2) Den beteiligten Gemeinden ist der Inhalt der Zerlegungsbescheide schriftlich bekanntzugeben. Die Bekanntgabe bedarf nicht der für die Zerlegungsbescheide vorgesehenen Form; sie kann auch listenmäßig erfolgen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12042551","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+<!-- {"label":"§ 18","id":"NOR40019018","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-UNTERABSCHNITT 2.
-Festsetzung der Steuermeßbeträge.
-§18. Steuermeßbetrag.
-(1) Bei der Berechnung der Grundsteuer ist von einem Steuermeßbetrag auszugehen. Dieser ist durch Anwendung der Steuermeßzahl (§19) auf den Einheitswert zu ermitteln und auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei sind Beträge bis einschließlich 50 Groschen abzurunden, Beträge über 50 Groschen aufzurunden. Steuermeßbeträge unter 2 Schilling sind nicht festzusetzen.
-(2) Im Falle der Belastung des Grundbesitzes mit einem Baurecht ist für die Festsetzung des Steuermeßbetrages ohne Rücksicht auf die Dauer des Baurechtes der Gesamtwert maßgebend, der nach den Bestimmungen des Bewertungsgesetzes1955 für den Grund und Boden einschließlich der Gebäude ermittelt worden ist.
+**UNTERABSCHNITT 2.**
+**Festsetzung der Steuermeßbeträge.**
+**§ 18. Steuermeßbetrag.**
+(1) Bei der Berechnung der Grundsteuer ist von einem Steuermeßbetrag auszugehen. Dieser ist durch Anwendung der Steuermesszahl (§ 19) auf den Einheitswert zu ermitteln und auf volle Cent abzurunden oder aufzurunden. Hiebei sind Beträge bis einschließlich 0,5 Cent abzurunden, Beträge über 0,5 Cent aufzurunden. Steuermessbeträge unter 15 Cent sind nicht festzustellen.
+(2) Im Falle der Belastung des Grundbesitzes mit einem Baurecht ist für die Festsetzung des Steuermeßbetrages ohne Rücksicht auf die Dauer des Baurechtes der Gesamtwert maßgebend, der nach den Bestimmungen des Bewertungsgesetzes 1955 für den Grund und Boden einschließlich der Gebäude ermittelt worden ist.
 (3) Im Falle der Belastung des Grundbesitzes mit einem Erbpachtrecht ist, wenn gegenüber dem Eigentümer des Grund und Bodens und gegenüber dem Berechtigten je ein besonderer Einheitswert festgestellt worden ist, für die Festsetzung des Steuermeßbetrages die Summe der beiden Einheitswerte maßgebend.
-(4) Für Grundbesitz, der für Betriebszwecke der Österreichischen Bundesbahnen benutzt wird und nach §2 Z1 lit.b von der Hälfte der an sich zu entrichtenden Grundsteuer befreit ist, ist die Steuerbefreiung in der Weise durchzuführen, daß der Steuermeßbetrag nur zur Hälfte festgesetzt wird.
+(4) Für Grundbesitz, der für Betriebszwecke der Österreichischen Bundesbahnen benutzt wird und nach § 2 Z 1 lit. b von der Hälfte der an sich zu entrichtenden Grundsteuer befreit ist, ist die Steuerbefreiung in der Weise durchzuführen, daß der Steuermeßbetrag nur zur Hälfte festgesetzt wird.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12042552","since":"1963-01-01","amended_by":"BGBl. Nr. 182/1965"} -->
+<!-- {"label":"§ 19","id":"NOR40019021","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-§19. Steuermeßzahl.
+**§ 19. Steuermeßzahl.**
 Die Steuermeßzahl beträgt:
-- 1. Bei land- und forstwirtschaftlichen Betrieben (§1 Abs.2 Z1) für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes 1.6 vom Tausend, für den Rest des Einheitswertes 2 vom Tausend;
-- 2. bei Grundstücken (§1 Abs.2 Z2) allgemein 2 vom Tausend;
-diese Steuermeßzahl ermäßigt sich
-  - a) bei Einfamilienhäusern für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 0.5 vom Tausend, für die folgenden angefangenen oder vollen 100.000 Schilling des Einheitswertes auf 1 vom Tausend,
-  - b) bei Mietwohngrundstücken und bei gemischtgenutzten Grundstücken für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1 vom Tausend, für die folgenden angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1.5 vom Tausend,
-  - c) bei den übrigen Grundstücken für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1 vom Tausend.
+- 1. Bei land- und forstwirtschaftlichen Betrieben (§ 1 Abs. 2 Z 1) für die ersten angefangenen oder vollen 3 650 Euro des Einheitswertes 1.6 vom Tausend, für den Rest des Einheitswertes 2 vom Tausend;
+- 2. bei Grundstücken (§ 1 Abs. 2 Z 2) allgemein 2 vom Tausend; diese Steuermeßzahl ermäßigt sich
+  - a) bei Einfamilienhäusern für die ersten angefangenen oder vollen 3 650 Euro des Einheitswertes auf 0.5 vom Tausend, für die folgenden angefangenen oder vollen 7 300 Euro des Einheitswertes auf 1 vom Tausend,
+  - b) bei Mietwohngrundstücken und bei gemischtgenutzten Grundstücken für die ersten angefangenen oder vollen 3 650 Euro des Einheitswertes auf 1 vom Tausend, für die folgenden angefangenen oder vollen 3 650 Euro des Einheitswertes auf 1.5 vom Tausend,
+  - c) bei den übrigen Grundstücken für die ersten angefangenen oder vollen 3 650 Euro des Einheitswertes auf 1 vom Tausend.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12042553","since":"1977-06-23","amended_by":"BGBl. Nr. 320/1977"} -->
@@ -269,20 +268,20 @@ Die bisherige Veranlagung gilt bis zu diesem Zeitpunkt.
 (2) Für einen Steuergegenstand, der mit einem anderen Steuergegenstand verbunden wird und dadurch die Eigenschaft als wirtschaftliche Einheit oder Untereinheit verliert, hat der bisherige Steuerpflichtige die Steuer bis zum Ende des Kalenderjahres zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12042557","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+<!-- {"label":"§ 24","id":"NOR40019022","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-UNTERABSCHNITT 3.
-Zerlegung der Steuermeßbeträge.
-§24. Voraussetzung der Zerlegung.
-Erstreckt sich der Steuergegenstand über mehrere Gemeinden, so ist der Steuermeßbetrag zu zerlegen und auf die einzelnen Gemeinden zu verteilen. Die Zerlegungsanteile sind auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei sind Beträge bis einschließlich 50 Groschen abzurunden, Beträge über 50 Groschen aufzurunden.
+**UNTERABSCHNITT 3.**
+**Zerlegung der Steuermeßbeträge.**
+**§ 24. Voraussetzung der Zerlegung.**
+Erstreckt sich der Steuergegenstand über mehrere Gemeinden, so ist der Steuermeßbetrag zu zerlegen und auf die einzelnen Gemeinden zu verteilen. Die Zerlegungsanteile sind auf volle Cent abzurunden oder aufzurunden. Hierbei sind Beträge bis einschließlich 0,5 Cent abzurunden, Beträge über 0,5 Cent aufzurunden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12042558","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+<!-- {"label":"§ 25","id":"NOR40019023","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-§25. Zerlegungsstichtag.
+**§25. Zerlegungsstichtag.**
 (1) Der Zerlegung des Steuermeßbetrages sind die Verhältnisse im Feststellungszeitpunkt zugrunde zu legen, auf den der für die Veranlagung des Steuermeßbetrages maßgebende Einheitswert festgestellt ist.
 (2) Ändern sich die Grundlagen für die Zerlegung, ohne daß der Einheitswert fortgeschrieben oder nachträglich festgestellt wird, so sind die Zerlegungsanteile nach dem Stand vom 1.Jänner des folgenden Jahres neu zu ermitteln.
-(3) Die Zerlegungsanteile eines Grundsteuermeßbetrages sind in den Fällen des Abs.2 nur dann neu zu ermitteln, wenn wenigstens bei einer Gemeinde der neue Anteil um mehr als ein Zehntel, mindestens aber um 100 Schilling von ihrem bisherigen Anteil abweicht.
+(3) Die Zerlegungsanteile eines Grundsteuermeßbetrages sind in den Fällen des Abs.2 nur dann neu zu ermitteln, wenn wenigstens bei einer Gemeinde der neue Anteil um mehr als ein Zehntel, mindestens aber um 10Euro von ihrem bisherigen Anteil abweicht.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12042559","since":"1956-01-01"} -->
@@ -326,13 +325,13 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (6) Das Recht auf Festsetzung der Grundsteuer verjährt spätestens dann, wenn seit der Entstehung des Abgabenanspruches (§ 28 a) fünfzehn Jahre verstrichen sind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12057348","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 29","id":"NOR40019024","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-ABSCHNITT III.
-Entrichtung der Grundsteuer.
+**ABSCHNITT III.**
+**Entrichtung der Grundsteuer.**
 **Fälligkeit**
-§29. (1) Die Grundsteuer wird am 15. Feber, 15.Mai, 15.August und 15.November zu je einem Viertel ihres Jahresbetrages fällig. Abweichend hievon wird die Grundsteuer am 15.Mai mit ihrem Jahresbetrag fällig, wenn dieser 1000 Schilling nicht übersteigt.
-(2) Wird der Jahresbetrag im Laufe eines Kalenderjahres durch einen neuen Steuerbescheid geändert, so bleiben bereits fällig gewordene Beträge (Abs.1) unverändert. Ferner dürfen der innerhalb eines Monates ab Bekanntgabe des neuen Steuerbescheides fällig werdende Betrag sowie der am 15.August fällig werdende Vierteljahresbetrag, sofern die Bekanntgabe des neuen Steuerbescheides nicht spätestens am 8.Juli erfolgt, nicht erhöht werden. Der Unterschiedsbetrag ist anläßlich der der Änderung nächstfolgenden Vierteljahresfälligkeit (Abs.1), in den Fällen des zweiten Satzes anläßlich der der Änderung zweitfolgenden Vierteljahresfälligkeit auszugleichen. Die Termine der Vierteljahresfälligkeiten gelten auch für den Ausgleich bei Jahresbeträgen, die 1000 Schilling nicht übersteigen. Unterschiedsbetrag ist die Differenz zwischen der Summe der von der Änderung nicht berührten Beträge und der Summe jener Beträge, die sich gemäß Abs.1 unter Zugrundelegung des neu festgesetzten Jahresbetrages zu den gleichen Terminen ergeben. Bei einer Erhöhung des Jahresbetrages nach dem 15.Oktober des laufenden Jahres ist der Unterschiedsbetrag innerhalb eines Monates ab Bekanntgabe des diesbezüglichen Bescheides zu entrichten. Bei einer Herabsetzung des Jahresbetrages nach dem 15.November des laufenden Jahres ist der Unterschiedsbetrag gutzuschreiben.
+§ 29. (1) Die Grundsteuer wird am 15. Feber, 15. Mai, 15. August und 15. November zu je einem Viertel ihres Jahresbetrages fällig. Abweichend hievon wird die Grundsteuer am 15. Mai mit ihrem Jahresbetrag fällig, wenn dieser 75 Euro nicht übersteigt.
+(2) Wird der Jahresbetrag im Laufe eines Kalenderjahres durch einen neuen Steuerbescheid geändert, so bleiben bereits fällig gewordene Beträge (Abs. 1) unverändert. Ferner dürfen der innerhalb eines Monates ab Bekanntgabe des neuen Steuerbescheides fällig werdende Betrag sowie der am 15. August fällig werdende Vierteljahresbetrag, sofern die Bekanntgabe des neuen Steuerbescheides nicht spätestens am 8. Juli erfolgt, nicht erhöht werden. Der Unterschiedsbetrag ist anläßlich der der Änderung nächstfolgenden Vierteljahresfälligkeit (Abs. 1), in den Fällen des zweiten Satzes anläßlich der der Änderung zweitfolgenden Vierteljahresfälligkeit auszugleichen. Die Termine der Vierteljahresfälligkeiten gelten auch für den Ausgleich bei Jahresbeträgen, die 75 Euro nicht übersteigen. Unterschiedsbetrag ist die Differenz zwischen der Summe der von der Änderung nicht berührten Beträge und der Summe jener Beträge, die sich gemäß Abs. 1 unter Zugrundelegung des neu festgesetzten Jahresbetrages zu den gleichen Terminen ergeben. Bei einer Erhöhung des Jahresbetrages nach dem 15. Oktober des laufenden Jahres ist der Unterschiedsbetrag innerhalb eines Monates ab Bekanntgabe des diesbezüglichen Bescheides zu entrichten. Bei einer Herabsetzung des Jahresbetrages nach dem 15. November des laufenden Jahres ist der Unterschiedsbetrag gutzuschreiben.
 (3) Wird durch einen Bescheid auch der Jahresbetrag für abgelaufene Kalenderjahre geändert oder erstmalig festgesetzt, so ist eine sich daraus ergebende Nachzahlung innerhalb eines Monates ab Bekanntgabe des Steuerbescheides zu entrichten.
 
 ## § 30
@@ -344,7 +343,7 @@ Entrichtung der Grundsteuer.
 (3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12054927","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40019025","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 ABSCHNITT IV.
 **Übergangs- und Schlußbestimmungen.**
@@ -355,6 +354,8 @@ Rechtsvorschriften.
 (3) Die in diesem Bundesgesetz nicht enthaltenen Vorschriften auf dem Gebiete der Grundsteuer sind unbeschadet der Bestimmungen des Abs.4 letztmalig für das Kalenderjahr 1955 anzuwenden.
 (4) Die im Wohnhaus-Wiederaufbaugesetz vom 16.Juni 1948, BGBl. Nr.130, und im Bundesgesetz vom 11.Juli 1951, BGBl. Nr.157, enthaltenen Vorschriften betreffend Grundsteuer sowie die auf dem Gebiete der Grundsteuer bestehenden Vorschriften über die Förderung von Arbeiterwohnstätten sind weiterhin anzuwenden.
 (5) §29 Abs.1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 ist auf Zeiträume nach dem 31.Dezember 1996 anzuwenden.
+(6) §14 Abs.3, §15 Abs.2, §18 Abs.1 zweiter bis vierter Satz, §19, §24 zweiter und dritter Satz und §25 Abs.3, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, sind erstmals bei Fortschreibungsveranlagungen und Nachveranlagungen der Steuermessbeträge anzuwenden, die Stichtage ab dem 1.Jänner 2002 betreffen.
+(7) §29 Abs.1 und 2 in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 sind erstmals auf Zeiträume nach dem 31.Dezember 2001 anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042567","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
