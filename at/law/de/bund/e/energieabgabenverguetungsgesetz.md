@@ -26,23 +26,24 @@ language_status: "official"
 2. Nicht als Umsätze im Sinne von Abs.1 Z2 gelten Umsätze aus der Gestellung von Arbeitskräften.
 
 ## Art. 62 § 2
-<!-- {"label":"Art. 62 § 2","id":"NOR40018885","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"Art. 62 § 2","id":"NOR40036143","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
-§2. (1) Ein Anspruch auf Vergütung besteht nur für Betriebe, deren Schwerpunkt nachweislich in der Herstellung körperlicher Wirtschaftsgüter besteht.
+§2. (1) Ein Anspruch auf Vergütung besteht für alle Betriebe, soweit sie nicht Erdgas und elektrische Energie liefern oder Wärme (Dampf oder Warmwasser) liefern, das aus Erdgas oder elektrischer Energie erzeugt wurde.
 (2) Über Antrag des Vergütungsberechtigten wird je Kalenderjahr (Wirtschftsjahr (Anm.: richtig: Wirtschaftsjahr)) der Betrag vergütet, der den in §1 genannten Anteil am Nettoproduktionswert übersteigt. Der Antrag hat die im Betrieb verbrauchte Menge an Erdgas und an Elektrizität und die in §1 genannten Beträge zu enthalten. Er ist spätestens bis zum Ablauf von fünf Jahren ab Vorliegen der Voraussetzungen für die Vergütung zu stellen. Der Antrag gilt als Steuererklärung. Der Antrag ist mit Bescheid zu erledigen und hat den Vergütungsbetrag in einer Summe auszuweisen. Der Vergütungsbetrag wird abzüglich eines Selbstbehaltes von höchstens 363Euro gutgeschrieben.
-(3) Ein Anspruch auf Vergütung besteht auch insoweit, als für einen Produktionsprozeß Wärme (bzw. Dampf oder Warmwasser) bezogen wird und die Erzeugung dieser Wärme (bzw. des Dampfes oder des Warmwassers) aus Erdgas (elektrische Energie) erfolgt und die verwendete Menge Erdgas (elektrische Energie) vom Lieferer der Wärme (bzw. des Dampfes oder des Warmwassers) dem Empfänger mitgeteilt wird.
+(3) Ein Anspruch auf Vergütung besteht auch insoweit, als für betriebliche Zwecke Wärme (bzw. Dampf oder Warmwasser) bezogen wird und die Erzeugung dieser Wärme (bzw. des Dampfes oder des Warmwassers) aus Erdgas (elektrische Energie) erfolgt und die verwendete Menge Erdgas (elektrische Energie) vom Lieferer der Wärme (bzw. des Dampfes oder des Warmwassers) dem Empfänger mitgeteilt wird.
 (4) Die Vergütung obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
 
 ## Art. 62 § 3
-<!-- {"label":"Art. 62 § 3","id":"NOR12055009","since":"1996-06-01"} -->
+<!-- {"label":"Art. 62 § 3","id":"NOR40036144","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 §3. Kein Anspruch auf Vergütung besteht:
-- 1. insoweit das Erdgas oder die elektrische Energie für die Erzeugung von Wärme, Dampf oder Warmwasser verwendet wird, ausgenommen unmittelbar für einen Produktionsprozeß,
+- 1. insoweit das Erdgas oder die elektrische Energie für die Erzeugung von Wärme, Dampf oder Warmwasser verwendet wird, ausgenommen unmittelbar für betriebliche Zwecke.
 - 2. insoweit Anspruch auf Vergütung der Erdgasabgabe gemäß §3 Abs.2 Erdgasabgabegesetz besteht.
 
 ## Art. 62 § 4
-<!-- {"label":"Art. 62 § 4","id":"NOR40018886","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"Art. 62 § 4","id":"NOR40036145","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 §4. (1) Dieses Bundesgesetz tritt mit dem Inkrafttreten des Erdgasabgabegesetzes und des Elektrizitätsabgabegesetzes in Kraft.
-§2 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 tritt mit 1.Jänner 2002 in Kraft.
+§2 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 tritt mit 1.Jänner 2002 in Kraft. §2 Abs.1 und §3 Z1 in der Fassung des BGBl.I Nr.158/2002 ist auf Sachverhalte anzuwenden, die nach dem 31.Dezember 2001 und vor dem 1.Jänner 2003 stattfinden.
 (2) Mit der Vollziehung ist der Bundesminister für Finanzen betraut.
+(3) Das Energieabgabenvergütungsgesetz ist auf Sachverhalte anzuwenden, die vor dem 1.Jänner 2003 stattfinden.
