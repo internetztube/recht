@@ -80,6 +80,14 @@ Geltungsbereich
 **Kollektivvertragsfähigkeit juristischer Personen öffentlichen Rechts**
 § 7. Für Arbeitsverhältnisse zu juristischen Personen öffentlichen Rechts, die den Vorschriften dieses Hauptstückes unterliegen, sind diese selbst kollektivvertragsfähig, soweit sie nicht für Arbeitsverhältnisse bestimmter Betriebs- oder Verwaltungsbereiche einer anderen kollektivvertragsfähigen Körperschaft angehören.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12096976","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+Kollektivvertragsangehörigkeit
+§ 8. Kollektivvertragsangehörig sind, sofern der Kollektivvertrag nicht anderes bestimmt, innerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches
+- 1. die Arbeitgeber und die Arbeitnehmer, die zur Zeit des Abschlusses des Kollektivvertrages Mitglieder der am Kollektivvertrag beteiligten Parteien waren oder später werden;
+- 2. die Arbeitgeber, auf die der Betrieb oder ein Teil des Betriebes eines der in Z 1 bezeichneten Arbeitgeber übergeht.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12096977","since":"1974-07-01"} -->
 
@@ -256,6 +264,14 @@ Kundmachung und Veröffentlichung der Satzung
 (3) Kollektivverträge setzen für ihren Geltungsbereich eine festgesetzte Lehrlingsentschädigung außer Kraft; Satzungen nur dann, wenn sie die Lehrlingsentschädigung regeln.
 Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 Abs. 4. § 24 Abs. 4 ist sinngemäß anzuwenden.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12096997","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**5. HAUPTSTÜCK**
+**DIE BETRIEBSVEREINBARUNG**
+**Begriff**
+§ 29. Betriebsvereinbarungen sind schriftliche Vereinbarungen, die vom Betriebsinhaber einerseits und dem Betriebsrat (Betriebsausschuß, Zentralbetriebsrat, Konzernvertretung) andererseits in Angelegenheiten abgeschlossen werden, deren Regelung durch Gesetz oder Kollektivvertrag der Betriebsvereinbarung vorbehalten ist.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12096998","since":"1974-07-01"} -->
 
@@ -263,6 +279,27 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 § 30. (1) Betriebsvereinbarungen sind vom Betriebsinhaber oder vom Betriebsrat im Betrieb aufzulegen oder an sichtbarer für alle Arbeitnehmer zugänglicher Stelle anzuschlagen.
 (2) Enthält die Betriebsvereinbarung keine Bestimmung über ihren Wirksamkeitsbeginn, so tritt ihre Wirkung mit dem auf den Tag der Unterzeichnung folgenden Tag ein.
 (3) Nach Wirksamwerden der Betriebsvereinbarung ist vom Betriebsinhaber den für den Betrieb zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer je eine Ausfertigung der Betriebsvereinbarung zu übermitteln.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12096999","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+Rechtswirkungen
+§ 31. (1) Die Bestimmungen der Betriebsvereinbarung sind, soweit sie nicht die Rechtsbeziehungen zwischen den Vertragsparteien regeln, innerhalb ihres Geltungsbereiches unmittelbar rechtsverbindlich.
+(2) Betriebsvereinbarungen gelten für Heimarbeiter nur, wenn und insoweit diese ausdrücklich in den Geltungsbereich der Betriebsvereinbarung einbezogen sind.
+(3) Die Bestimmungen in Betriebsvereinbarungen können durch Einzelvereinbarung weder aufgehoben noch beschränkt werden. Einzelvereinbarungen sind nur gültig, soweit sie für den Arbeitnehmer günstiger sind oder Angelegenheiten betreffen, die durch Betriebsvereinbarungen nicht geregelt sind. § 3 Abs. 2 ist sinngemäß anzuwenden.
+(4) Die Geltung von Betriebsvereinbarungen wird durch den Übergang des Betriebes auf einen anderen Betriebsinhaber nicht berührt.
+(5) Die Geltung von Betriebsvereinbarungen bleibt für Betriebsteile unberührt, die rechtlich verselbständigt werden.
+(6) Die Geltung von Betriebsvereinbarungen bleibt für Arbeitnehmer von Betrieben oder Betriebsteilen unberührt, die mit einem anderen Betrieb oder Betriebsteil so zusammengeschlossen werden, daß ein neuer Betrieb im Sinne des § 34 entsteht.
+(7) Die Geltung von Betriebsvereinbarungen bleibt für Arbeitnehmer von Betrieben oder Betriebsteilen, die von einem anderen Betrieb aufgenommen werden, insoweit unberührt, als sie Angelegenheiten betreffen, die von den Betriebsvereinbarungen des aufnehmenden Betriebes nicht geregelt werden. Betriebsvereinbarungen im Sinne des § 97 Abs. 1 Z 18 oder Z 18a können für die von einer solchen Maßnahme betroffenen Arbeitnehmer vom Betriebsinhaber des aufzunehmenden Betriebes oder Betriebsteiles unter Einhaltung einer einmonatigen Kündigungsfrist gekündigt werden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12097000","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Geltungsdauer von Betriebsvereinbarungen**
+§ 32. (1) Betriebsvereinbarungen können, soweit sie keine Vorschriften über ihre Geltungsdauer enthalten und Abs. 2 nicht anderes bestimmt, von jedem der Vertragspartner unter Einhaltung einer Frist von drei Monaten zum Letzten eines Kalendermonats schriftlich gekündigt werden.
+(2) In Angelegenheiten, in denen das Gesetz bei Nichtzustandekommen einer Einigung über den Abschluß, die Abänderung und Aufhebung einer Betriebsvereinbarung die Anrufung der Schlichtungsstelle zuläßt, können Betriebsvereinbarungen nicht gekündigt werden.
+(3) Die Rechtswirkungen der Betriebsvereinbarung enden mit ihrem Erlöschen. Ist eine Betriebsvereinbarung durch Kündigung erloschen, so bleiben ihre Rechtswirkungen für Arbeitsverhältnisse, die unmittelbar vor ihrem Erlöschen durch sie erfaßt waren, so lange aufrecht, als für diese Arbeitsverhältnisse nicht eine neue Betriebsvereinbarung wirksam oder mit den betroffenen Arbeitnehmern nicht eine neue Einzelvereinbarung abgeschlossen wird. Eine solche Einzelvereinbarung kann zum Nachteil des Arbeitnehmers im Falle der Kündigung einer Betriebsvereinbarung nach dem Übergang, der rechtlichen Verselbständigung, dem Zusammenschluß oder der Aufnahme eines Betriebes oder Betriebsteiles (§ 31 Abs. 4 bis 7) nicht vor Ablauf eines Jahres nach dem Übergang, der Verselbständigung, dem Zusammenschluß oder der Aufnahme abgeschlossen werden.
+(4) Die Beendigung der Betriebsvereinbarung ist entsprechend der Vorschrift des § 30 Abs. 1 im Betrieb kundzumachen. Der Betriebsinhaber hat die im § 30 Abs. 3 genannten Stellen vom Erlöschen der Betriebsvereinbarung zu verständigen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097001","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
@@ -333,6 +370,33 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 (3) Die Organe der Arbeitnehmerschaft haben ihre Tätigkeit tunlichst ohne Störung des Betriebes zu vollziehen. Sie sind nicht befugt, in die Führung und den Gang des Betriebes durch selbständige Anordnungen einzugreifen.
 (4) Die Organe der Arbeitnehmerschaft können zu ihrer Beratung in allen Angelegenheiten die zuständige freiwillige Berufsvereinigung oder gesetzliche Interessenvertretung der Arbeitnehmer beiziehen. Den Vertretern der zuständigen freiwilligen Berufsvereinigung und der gesetzlichen Interessenvertretung der Arbeitnehmer ist in diesen Fällen, oder soweit dies zur Ausübung der ihnen durch dieses Bundesgesetz eingeräumten Befugnisse sonst erforderlich ist, nach Unterrichtung des Betriebsinhabers oder seines Vertreters Zugang zum Betrieb zu gewähren. Abs. 3 und § 115 Abs. 4 sind sinngemäß anzuwenden.
 (5) Die den zuständigen freiwilligen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer eingeräumten Befugnisse kommen nur jenen freiwilligen Berufsvereinigungen zu, denen gemäß § 5 Kollektivvertragsfähigkeit zuerkannt wurde.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12097008","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+2. HAUPTSTÜCK
+ORGANISATIONSRECHT
+Organe der Arbeitnehmerschaft
+§ 40. (1) In jedem Betrieb, in dem dauernd mindestens fünf stimmberechtigte (§ 49 Abs. 1) Arbeitnehmer beschäftigt werden, sind nach Maßgabe der folgenden Bestimmungen von der Arbeitnehmerschaft Organe zu bilden. Bei der Berechnung dieser Zahl haben Heimarbeiter und die gemäß § 53 Abs. 3 Z 1 vom passiven Wahlrecht zum Betriebsrat ausgeschlossenen Familienangehörigen des Betriebsinhabers außer Betracht zu bleiben.
+(2) Erfüllt sowohl die Gruppe der Arbeiter als auch die Gruppe der Angestellten (§ 41 Abs. 3) die Voraussetzungen des Abs. 1, so sind folgende Organe zu bilden:
+- 1. Die Betriebshauptversammlung;
+- 2. die Gruppenversammlungen der Arbeiter und der Angestellten;
+- 3. die Wahlvorstände für die Betriebsratswahl;
+- 4. die Betriebsräte der Arbeiter und der Angestellten;
+- 5. der Betriebsausschuß;
+- 6. die Rechnungsprüfer.
+(3) Erfüllt nur eine Gruppe die Voraussetzungen des Abs. 1, erfüllen sie beide Gruppen nur in ihrer Gesamtheit oder beschließen die Gruppenversammlungen in getrennten Abstimmungen die Bildung eines gemeinsamen Betriebsrates, so sind folgende Organe zu bilden:
+- 1. Die Betriebsversammlung;
+- 2. der Wahlvorstand für die Betriebsratswahl;
+- 3. der Betriebsrat;
+- 4. die Rechnungsprüfer.
+(4) Wenn ein Unternehmen mehrere Betriebe umfaßt, die eine wirtschaftliche Einheit bilden und vom Unternehmen zentral verwaltet werden, so sind folgende Organe zu bilden:
+- 1. Der Wahlvorstand für die Zentralbetriebsratswahl;
+- 2. der Zentralbetriebsrat;
+- 3. die Betriebsräteversammlung;
+- 4. die Rechnungsprüfer.
+(4a) In Konzernen im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung kann eine Konzernvertretung gebildet werden (§ 88a).
+(5) Unbeschadet der Bestimmungen der Abs. 1 bis 4a sind in Betrieben, in denen dauernd mindestens fünf jugendliche Arbeitnehmer (§ 123 Abs. 3) beschäftigt sind, nach den Bestimmungen des fünften Hauptstückes Jugendvertretungen zu errichten.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12097009","since":"1974-07-01"} -->
@@ -430,6 +494,13 @@ Stimmberechtigung und Beschlußfassung
 (2) Die Wahlen sind nach den Grundsätzen des Verhältniswahlrechtes durchzuführen. Die Berechnung der auf die zugelassenen Wahlvorschläge entfallenden Mitglieder des Betriebsrates hat nach dem System von d’Hondt zu erfolgen. Die Wahlzahl ist in Dezimalzahlen zu errechnen. Haben nach dieser Berechnung mehrere Wahlvorschläge den gleichen Anspruch auf eine Mitgliedsstelle, so entscheidet das Los.
 (3) Wird nur ein Wahlvorschlag eingebracht, so sind die Betriebsratsmitglieder mit einfacher Mehrheit der abgegebenen Stimmen zu wählen.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12097020","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Aktives Wahlrecht**
+§52. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes das 18. Lebensjahr vollendet haben, und an diesem Tag und am Tag der Wahl im Rahmen des Betriebes beschäftigt sind. Heimarbeiter sind nur dann wahlberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
+(2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§41 Abs.2 bis 4) erforderlich.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12097022","since":"1974-07-01"} -->
 
@@ -515,6 +586,20 @@ Tätigkeitsdauer des Betriebsrates
 
 **Verlängerung der Partei- und Prozeßfähigkeit**
 § 62a. Endet die Tätigkeitsdauer des Betriebsrates nach den §§ 61 und 62 Z 1 und 2 während eines Verfahrens vor Gericht oder einer Verwaltungsbehörde, in dem der Betriebsrat Partei ist, so besteht seine Partei- und Prozeßfähigkeit in bezug auf dieses Verfahren bis zu dessen Abschluß, längstens jedoch bis zur Konstituierung eines neuen Betriebsrates, weiter. Dies gilt auch im Falle der Ergreifung eines außerordentlichen Rechtsmittels. Im Falle des § 62 Z 5 besteht die Partei- und Prozeßfähigkeit des Betriebsrates, dessen Wahl angefochten worden ist, in bezug auf dieses gerichtliche Verfahren bis zu dessen Abschluß weiter.
+
+## § 62b
+<!-- {"label":"§ 62b","id":"NOR12097032","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Beibehaltung des Zuständigkeitsbereiches**
+§ 62b. (1) Werden Betriebsteile rechtlich verselbständigt, so bleibt der Betriebsrat für diese verselbständigten Teile bis zur Neuwahl eines Betriebsrates in diesen Teilen, längstens aber bis zum Ablauf von vier Monaten nach der organisatorischen Verselbständigung zur Vertretung der Interessen der Arbeitnehmer im Sinne dieses Bundesgesetzes zuständig, sofern die Zuständigkeit nicht ohnehin wegen des Weiterbestehens einer organisatorischen Einheit (§ 34) im bisherigen Umfang fortdauert. Die vorübergehende Beibehaltung des Zuständigkeitsbereiches gilt nicht, wenn in einem verselbständigten Betriebsteil ein Betriebsrat nicht zu errichten ist.
+(2) Der Beginn der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches kann durch Betriebsvereinbarung festgelegt werden. Die Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches kann über die Dauer von vier Monaten hinaus durch Betriebsvereinbarung bis zum Ablauf der Tätigkeitsdauer des Betriebsrates (§ 61 Abs. 1) verlängert werden.
+(3) Führt die rechtliche Verselbständigung von Betriebsteilen zur dauernden Einstellung des Betriebes oder zum Ausscheiden von Betriebsratsmitgliedern aus dem Betrieb, so treten für die Dauer der vorübergehenden Beibehaltung des Zuständigkeitsbereiches abweichend von § 62 Z 1 die Beendigung der Tätigkeitsdauer des Betriebsrates und abweichend von § 64 Abs. 1 Z 3 das Erlöschen der Mitgliedschaft zum Betriebsrat nicht ein.
+
+## § 62c
+<!-- {"label":"§ 62c","id":"NOR12097033","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+§ 62c. (1) Werden Betriebe oder Betriebsteile zu einem neuen Betrieb im Sinne des § 34 zusammengeschlossen, so bilden die Betriebsräte bis zur Neuwahl eines Betriebsrates, längstens aber bis zum Ablauf eines Jahres nach dem Zusammenschluß, ein Organ der Arbeitnehmerschaft (einheitlicher Betriebsrat); §§ 65 und 66 gelten sinngemäß.
+(2) § 62b Abs. 2 erster Satz und Abs. 3 gelten sinngemäß.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12097034","since":"1974-07-01"} -->
@@ -610,6 +695,38 @@ Autonome Geschäftsordnung
 **Beistellung von Sacherfordernissen**
 § 72. Dem Betriebsrat und dem Wahlvorstand sind zur ordnungsgemäßen Erfüllung ihrer Aufgaben Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse in einem der Größe des Betriebes und den Bedürfnissen des Betriebsrates (Wahlvorstandes) angemessenen Ausmaß vom Betriebsinhaber unentgeltlich zur Verfügung zu stellen. Desgleichen hat der Betriebsinhaber unentgeltlich für die Instandhaltung der bereitgestellten Räume und Gegenstände zu sorgen.
 
+## § 73
+<!-- {"label":"§ 73","id":"NOR12097044","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Abschnitt 3**
+**Betriebsratsfonds**
+**Betriebsratsumlage**
+§ 73. (1) Zur Deckung der Kosten der Geschäftsführung des Betriebsrates und der Konzernvertretung sowie zur Errichtung und Erhaltung von Wohlfahrtseinrichtungen und zur Durchführung von Wohlfahrtsmaßnahmen zugunsten der Arbeitnehmerschaft und der ehemaligen Arbeitnehmer des Betriebes kann von den Arbeitnehmern eine Betriebsratsumlage eingehoben werden. Sie darf höchstens ein halbes Prozent des Bruttoarbeitsentgelts betragen.
+(2) Die Einhebung und Höhe der Betriebsratsumlage beschließt auf Antrag des Betriebsrates die Betriebs(Gruppen)versammlung; zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Arbeitnehmer erforderlich.
+(3) Die Umlagen sind vom Arbeitgeber vom Arbeitsentgelt einzubehalten und bei jeder Lohn(Gehalts)auszahlung an den Betriebsratsfonds abzuführen.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12097045","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Betriebsratsfonds**
+§ 74. (1) Die Eingänge aus der Betriebsratsumlage sowie sonstige für die im § 73 Abs. 1 bezeichneten Zwecke bestimmten Vermögenschaften bilden den mit Rechtspersönlichkeit ausgestatteten Betriebsratsfonds.
+(2) Die Verwaltung des Betriebsratsfonds obliegt dem Betriebsrat. Vertreter des Betriebsratsfonds ist der Vorsitzende des Betriebsrates, bei seiner Verhinderung dessen Stellvertreter.
+(3) Die Mittel des Betriebsratsfonds dürfen nur zu den in § 73 Abs. 1 bezeichneten Zwecken verwendet werden.
+(4) Wird ein Betriebsratsfonds errichtet, hat die Betriebs(Gruppen)versammlung eine Regelung über die Verwaltung und Vertretung des Betriebsratsfonds bei zeitweiligem Fehlen eines ordentlichen Verwaltungs- und Vertretungsorgans zu beschließen. Ein solcher Beschluß hat die notwendige Verwaltungstätigkeit zu umschreiben, die Höchstdauer der vertretungsweisen Verwaltung und das vorgesehene Vertretungs- und Verwaltungsorgan zu bestimmen.
+(5) Hat die Betriebsversammlung einen Beschluß im Sinne des Abs. 4 nicht gefaßt, so obliegt die interimistische Vertretung und Verwaltung des Betriebsratsfonds für die Dauer der Funktionsunfähigkeit des Betriebsrates dem ältesten Rechnungsprüfer, bei Fehlen funktionsfähiger Rechnungsprüfer der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer. Der älteste Rechnungsprüfer oder die zuständige gesetzliche Interessenvertretung können eine Betriebs(Gruppen)versammlung einberufen, die durch Beschluß eine andere Person (Personengruppe) mit der interimistischen Vertretung und Verwaltung beauftragen kann. Die interimistische Vertretung und Verwaltung hat sich auf die Besorgung laufender Angelegenheiten zu beschränken. Der Betriebsratsfonds ist von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer aufzulösen, wenn sich nicht innerhalb eines Jahres ein funktionsfähiger Betriebsrat konstituiert.
+(6) Die Revision der Rechtmäßigkeit der Gebarung und der Verwendung der Mittel des Betriebsratsfonds obliegt der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer.
+(7) Der Betriebsratsfonds ist aufzulösen, wenn der Betrieb dauernd eingestellt wird. Die nähere Regelung ist durch Beschluß der Betriebs(Gruppen)versammlung bei Errichtung des Betriebsratsfonds zu treffen. Spätere Beschlüsse sind gültig, wenn sie mindestens ein Jahr vor der dauernden Betriebseinstellung gefaßt wurden oder in angemessener Weise bei der Verwendung des Fondsvermögens auch jene Arbeitnehmer berücksichtigen, die innerhalb eines Jahres vor der Betriebseinstellung ausgeschieden sind.
+(8) Wird wegen Wegfalls der Voraussetzungen für das Bestehen getrennter Betriebsräte ein gemeinsamer Betriebsrat gewählt, so verschmelzen die bestehenden Betriebsratsfonds zu einem einheitlichen Fonds. Dies gilt sinngemäß auch für den Fall des Zusammenschlusses von Betrieben. Werden infolge Wegfalls der Voraussetzungen für das Bestehen eines gemeinsamen Betriebsrates getrennte Betriebsräte gewählt, so zerfällt der Betriebsratsfonds in getrennte Fonds für jede Arbeitnehmergruppe. Das Vermögen ist nach dem Verhältnis der Zahlen der gruppenangehörigen Arbeitnehmer auf die getrennten Betriebsratsfonds aufzuteilen.
+(9) Wird auf Grund von Beschlüssen der Arbeitnehmergruppen ein gemeinsamer Betriebsrat (§ 40 Abs. 3) errichtet, ist die Verwendung der bestehenden Betriebsratsfonds durch Beschluß der jeweils zuständigen Betriebs(Gruppen)versammlung zu regeln.
+(10) Durch übereinstimmende Beschlüsse der Gruppenversammlungen kann beschlossen werden, daß bei getrennten Betriebsräten der Arbeiter und Angestellten ein Betriebsratsfonds für beide Gruppen errichtet wird, der vom Betriebsausschuß zu verwalten ist. Die Beschlüsse können während der Tätigkeitsdauer nicht mehr rückgängig gemacht werden. Abs. 8 und 9 sind sinngemäß anzuwenden.
+(11) Werden Betriebsteile rechtlich verselbständigt, so ist das Fondsvermögen auf die Fonds jener Betriebsräte, die nach Abschluß dieser Maßnahmen in den Teilen des früher zusammengehörigen Betriebes errichtet sind, verhältnismäßig aufzuteilen, wobei das Verhältnis der Beschäftigungszahl vor der Verselbständigung zu den Beschäftigtenzahlen am Tag der handelsrechtlichen Wirksamkeit der Maßnahmen zu beachten ist. Erfolgt die Konstituierung eines Betriebsrates nicht spätestens sechs Monate nach Ablauf der Fristen gemäß § 62b, so erlischt der Anspruch der Belegschaft in diesem Betriebsteil auf einen Anteil der Mittel des Betriebsratsfonds zugunsten der Belegschaften, die einen Betriebsrat errichtet haben.
+(12) Die zuständige gesetzliche Interessenvertretung der Arbeitnehmer ist von Beschlüssen gemäß Abs. 7, 9 und 10 sowie Maßnahmen gemäß Abs. 8 und 11 zu verständigen. Sie hat die Durchführung der Auflösung, der Zusammenlegung und Trennung von Betriebsratsfonds, die interimistische Verwaltung (Abs. 5) – soweit sie nicht von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer selbst durchgeführt wird – sowie die Vermögensteilung gemäß Abs. 11 zu überwachen.
+(13) Die Durchführung der Auflösung und der Vermögensübertragung bei Zusammenlegung und Trennung obliegt der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer, wenn
+- 1. ein Beschluß der zuständigen Betriebs(Gruppen)versammlung fehlt;
+- 2. der Beschluß nicht den im § 73 Abs. 1 geforderten Verwendungszweck vorsieht oder
+- 3. der Beschluß undurchführbar geworden ist.
+(14) Ein nach Durchführung der Auflösung verbleibender Vermögensüberschuß ist von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer für Wohlfahrtsmaßnahmen oder Wohlfahrtseinrichtungen der Arbeitnehmer zu verwenden.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12097046","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
 
@@ -681,6 +798,28 @@ Autonome Geschäftsordnung
 (4) Der Wahlvorstand besteht aus mindestens drei Betriebsratsmitgliedern. Jeder im Unternehmen bestehende Betriebsrat hat eines seiner Mitglieder in den Wahlvorstand zu entsenden. Die Zahl der Mitglieder des Wahlvorstandes kann mit Zustimmung aller im Unternehmen bestellten Betriebsräte bis auf drei herabgesetzt werden. Bestehen in den Betrieben des Unternehmens nur zwei Betriebsräte, so sind zwei Mitglieder des Wahlvorstandes vom Betriebsrat des nach der Zahl der Arbeitnehmer größeren Betriebes zu entsenden. Der Wahlvorstand hat nach seiner Bestellung die Wahl unverzüglich vorzubereiten und innerhalb von vier Wochen durchzuführen.
 (5) Auf die Berufung des Zentralbetriebsrates sind die Vorschriften der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59 und 60 sinngemäß anzuwenden.
 
+## § 82
+<!-- {"label":"§ 82","id":"NOR12097052","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Tätigkeitsdauer**
+§ 82. (1) Die Tätigkeitsdauer des Zentralbetriebsrates beträgt vier Jahre. § 61 Abs. 1 zweiter Satz und Abs. 2 sind sinngemäß anzuwenden.
+(2) Vor Ablauf der im Abs. 1 bezeichneten Zeit endet die Tätigkeit des Zentralbetriebsrates, wenn
+- 1. das Unternehmen aufgelöst wird;
+- 2. dem Unternehmen nur mehr ein Betrieb angehört;
+- 3. die Zahl der Mitglieder unter drei sinkt;
+- 4. die Betriebsräteversammlung die Enthebung des Zentralbetriebsrates beschließt;
+- 5. der Zentralbetriebsrat den Rücktritt beschließt;
+- 6. das Gericht die Wahl für ungültig erklärt.
+(3) die Mitgliedschaft zum Zentralbetriebsrat erlischt, wenn
+- 1. die Tätigkeitsdauer des Zentralbetriebsrates endet;
+- 2. das Mitglied zurücktritt;
+- 3. die Mitgliedschaft zum Betriebsrat erlischt.
+(4) Hat in einem Unternehmen die Tätigkeit des Zentralbetriebsrates deshalb geendet, weil durch vorübergehende Stillegung von Betrieben dem Unternehmen nur mehr ein Betrieb angehört oder die Zahl der Mitglieder des Zentralbetriebsrates unter drei gesunken ist und wird in der Folge in wenigstens einem dieser stillgelegten Betriebe die Tätigkeit wiederaufgenommen, so können die Mitglieder der Betriebsräte des Unternehmens die Fortsetzung der Tätigkeit des Zentralbetriebsrates bis zur Beendigung seiner ursprünglichen Tätigkeitsdauer beschließen, wenn
+- 1. in dem Betrieb, der seine Tätigkeit wiederaufgenommen hat, ein Beschluß zur Fortsetzung der Tätigkeitsdauer des Betriebsrates (§ 63) gefaßt wurde und
+- 2. die Zahl der im Unternehmen verbliebenen und wiedereingestellten ehemaligen Mitglieder (Ersatzmitglieder) des Zentralbetriebsrates mindestens die Hälfte der Zahl der ursprünglichen Zentralbetriebsratsmandate erreicht.
+(5) Für den Eintritt von Ersatzmitgliedern ist § 65 sinngemäß anzuwenden. Enthält der Wahlvorschlag, dem das ausgeschiedene oder verhinderte Mitglied angehört, kein für ein Nachrücken in Frage kommendes Ersatzmitglied, so entsendet die wahlwerbende Gruppe ein anderes Betriebsratsmitglied in den Zentralbetriebsrat.
+(6) Die Bestimmungen über die Verlängerung der Partei- und Prozeßfähigkeit des Betriebsrates (§ 62a) und über die Beibehaltung des Zuständigkeitsbereiches (§§ 62b und 62c) sind sinngemäß anzuwenden.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12097053","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
 
@@ -693,6 +832,14 @@ Autonome Geschäftsordnung
 **Aufwand**
 § 84. (1) Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse für den Zentralbetriebsrat sind in sinngemäßer Anwendung des § 72 vom Betriebsinhaber zur Verfügung zu stellen.
 (2) Die den einzelnen Mitgliedern des Zentralbetriebsrates in Ausübung ihrer Tätigkeit erwachsenen Barauslagen sind aus dem Zentralbetriebsratsfonds, ist ein solcher nicht errichtet, aus dem Betriebsratsfonds des Betriebes, der das Mitglied in den Zentralbetriebsrat entsendet hat, zu entrichten.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12097055","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Zentralbetriebsratsumlage**
+§ 85. (1) Zur Deckung der Kosten der Geschäftsführung des Zentralbetriebsrates und der Konzernvertretung sowie zur Errichtung und Erhaltung von Wohlfahrtseinrichtungen zugunsten der Arbeitnehmerschaft und der ehemaligen Arbeitnehmer des Unternehmens kann eine Zentralbetriebsratsumlage eingehoben werden. Sie darf höchstens zehn Prozent der Betriebsratsumlage betragen.
+(2) Einhebung und Höhe der Zentralbetriebsratsumlage beschließt auf Antrag des Zentralbetriebsrates oder eines Betriebsrates die Betriebsräteversammlung. Die Zentralbetriebsratsumlage ist aus den in den einzelnen Betrieben des Unternehmens eingehobenen Betriebsratsumlagen zu entrichten.
+(3) Der Arbeitgeber hat die Zentralbetriebsratsumlage von der einbehaltenen Betriebsratsumlage in Abzug zu bringen und unmittelbar an den Zentralbetriebsratsfonds abzuführen.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12097056","since":"1974-07-01"} -->
@@ -712,6 +859,50 @@ Autonome Geschäftsordnung
 **Rechnungsprüfer für den Zentralbetriebsratsfonds**
 § 88. (1) Zur Überprüfung der Verwaltung und Gebarung des Zentralbetriebsratsfonds hat die Betriebsräteversammlung aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen zwei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen dem Zentralbetriebsrat nicht angehören. § 58 Z 4 ist sinngemäß anzuwenden. Die erstmalige Wahl der Rechnungsprüfer hat anläßlich der Beschlußfassung über die Einhebung einer Zentralbetriebsratsumlage zu erfolgen.
 (2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre. Wiederwahl ist zulässig.
+
+## § 88a
+<!-- {"label":"§ 88a","id":"NOR12097059","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Abschnitt 7**
+**Konzernvertretung**
+**Errichtung**
+§ 88a. (1) In einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, in dem in mehr als einem Unternehmen Betriebsräte bestehen, kann eine Konzernvertretung zur Vertretung der gemeinsamen Interessen der in diesem Konzern beschäftigten Arbeitnehmer errichtet werden. Die Konzernvertretung wird mit Zustimmung von mindestens zwei Dritteln der Zentralbetriebsräte errichtet, die zusammen mehr als die Hälfte der im Konzern beschäftigten Arbeitnehmer repräsentieren. Bei der Ermittlung der Zahl der im Konzern beschäftigten Arbeitnehmer sind jeweils die Zahlen der bei den letzten Zentralbetriebsratswahlen im Unternehmen beschäftigten Arbeitnehmer (§ 80) zugrunde zu legen.
+(2) Die Versammlung der Zentralbetriebsratsvorsitzenden im Konzern hat durch Beschluß festzustellen, daß die gemäß Abs. 1 erforderliche Zustimmung zur Errichtung der Konzernvertretung erteilt wurde.
+(3) Die Versammlung der Zentralbetriebsratsvorsitzenden wird von einem Zentralbetriebsratsvorsitzenden einberufen. Diesem obliegt die Leitung der Versammlung.
+(4) Sodann hat sie nach Maßgabe des Abs. 6 die Zahl der jeweiligen Delegierten und Ersatzdelegierten durch Beschluß festzustellen. Die Zentralbetriebsratsvorsitzenden haben bis zu einem vom Einberufer festgesetzten Termin die Delegierten (Ersatzdelegierten) bekanntzugeben.
+(5) Die in Abs. 2 bis 4 vorgesehene Errichtung und Beschickung der Konzernvertretung kann auch in einem schriftlichen Verfahren durchgeführt werden.
+(6) Die Konzernvertretung besteht aus je zwei Delegierten und der erforderlichen Zahl von Ersatzdelegierten jedes im Konzern errichteten Zentralbetriebsrates, sofern er nicht mehr als 500 Arbeitnehmer vertritt. Die Zahl der Delegierten erhöht sich für je weitere 500 von einem Zentralbetriebsrat vertretene Arbeitnehmer um jeweils einen Delegierten. Bruchteile von 500 werden für voll gerechnet. Für die Berechnung der Zahl der Arbeitnehmer ist Abs. 1 letzter Satz sinngemäß anzuwenden. Die Entsendungsberechtigung liegt innerhalb des Zentralbetriebsrates bei der jeweils nach dem d’Hondtschen System an die Reihe kommenden wahlwerbenden Gruppe. Auf eine angemessene Vertretung der Gruppen der Arbeiter und der Angestellten, der einzelnen Betriebe sowie der Arbeitnehmerinnen und der Arbeitnehmer soll Bedacht genommen werden.
+(7) Kommen während der Tätigkeitsdauer der Konzernvertretung neue Unternehmen in den Konzern, so sind die dort errichteten Zentralbetriebsräte berechtigt, die entsprechende Zahl von Delegierten in die Konzernvertretung zu entsenden. Scheiden während der Tätigkeitsdauer Unternehmen aus dem Konzern aus, so endet die Mitgliedschaft der aus diesen Unternehmen entsendeten Delegierten. Dies gilt auch, wenn sich nachträglich herausstellt, daß bei der Errichtung Unternehmen, die nicht zum Konzern gehören, berücksichtigt worden sind oder Unternehmen, die zum Konzern gehören, nicht berücksichtigt worden sind.
+(8) Ist in einem Konzernunternehmen ein Zentralbetriebsrat nicht zu errichten, so nimmt der Betriebsausschuß oder dessen Vorsitzender die Aufgaben nach Abs. 1 bis 7 wahr; besteht kein Betriebsausschuß, so nimmt der Betriebsrat oder dessen Vorsitzender die Aufgaben nach Abs. 1 bis 7 wahr.
+(9) Für die Auflösung der Konzernvertretung gelten die Abs. 1 bis 3 und 5 sinngemäß.
+(10) Bestehen in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung Teilkonzerne, so nehmen aus den Teilkonzernen die in diesen errichteten Konzernvertretungen an der Errichtung der Konzernvertretung unter sinngemäßer Anwendung der Abs. 1 bis 7 und 9 teil.
+
+## § 88b
+<!-- {"label":"§ 88b","id":"NOR12097060","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Konstituierung, Geschäftsführung, Tätigkeitsdauer**
+§ 88b. (1) Der Einberufer der Versammlung der Zentralbetriebsratsvorsitzenden hat die gemäß § 88a Abs. 4 bekanntgegebenen Delegierten zur konstituierenden Sitzung der Konzernvertretung einzuladen und diese bis zur Wahl des Vorsitzenden der Konzernvertretung zu leiten.
+(2) Die Delegierten haben aus ihrer Mitte mit einfacher Mehrheit der abgegebenen Stimmen einen Vorsitzenden und einen oder mehrere Stellvertreter zu wählen. Die Wahl ist gültig, wenn zumindest die Hälfte der Delegierten (§ 88a Abs. 6) anwesend ist.
+(3) Der Vorsitzende vertritt die Konzernvertretung nach außen. Er hat mindestens einmal im Jahr die Konzernvertretung zu einer Sitzung einzuberufen; darüber hinaus auch, wenn dies von mindestens einem Viertel der Delegierten verlangt wird.
+(4) Die Konzernvertretung kann mit Mehrheit von zwei Dritteln ihrer Delegierten eine Geschäftsordnung beschließen. Die Geschäftsordnung kann insbesondere regeln:
+- 1. die Errichtung, Zusammensetzung und Geschäftsführung eines Leitungsausschusses und allenfalls – bei entsprechender Größe der Konzernvertretung oder des Leitungsausschusses – eines Präsidiums;
+- 2. die Bezeichnung der Angelegenheiten, in denen dem Präsidium oder dem Leitungsausschuß das Recht auf selbständige Beschlußfassung, allenfalls nach Rahmenvorgaben der Konzernvertretung, zukommt;
+- 3. die Festlegung von Art und Umfang der Vertretungsmacht der Vorsitzenden (Stellvertreter) des Präsidiums oder Leitungsausschusses;
+- 4. die Beiziehung anderer Betriebsratsmitglieder, die nicht Mitglieder der Konzernvertretung sind, mit beratender Stimme in Angelegenheiten, die die Arbeitnehmer des betreffenden Betriebes berühren.
+(5) Die Tätigkeitsdauer der Konzernvertretung dauert vier Jahre.
+§ 61 Abs. 1 zweiter Satz und Abs. 2 sind sinngemäß anzuwenden. Sie wird vorzeitig beendet
+- 1. durch die Auflösung des Konzerns,
+- 2. durch einen Auflösungsbeschluß im Sinne des § 88a Abs. 9,
+- 3. durch die Funktionsunfähigkeit von so vielen Zentralbetriebsräten (Betriebsausschüssen, Betriebsräten), daß nicht mehr mehr als die Hälfte der Arbeitnehmer im Konzern repräsentiert ist,
+- 4. wenn dies die Konzernvertretung mit einer Mehrheit von zwei Dritteln ihrer Delegierten beschließt oder
+- 5. wenn das Gericht die Errichtung oder den Beschluß gemäß § 88a Abs. 4 für ungültig erklärt; die Klage ist spätestens einen Monat nach Konstituierung der Konzernvertretung einzubringen.
+(6) Die Mitgliedschaft zur Konzernvertretung beginnt mit der Bekanntgabe des Delegierungsbeschlusses (Abs. 7 und § 88a Abs. 6); sie erlischt, wenn
+- 1. die Tätigkeitsdauer der Konzernvertretung endet,
+- 2. die Mitgliedschaft zum Zentralbetriebsrat (Betriebsrat) erlischt,
+- 3. das Mitglied zurücktritt oder abberufen wird.
+(7) Spätestens drei Monate vor Ablauf der Tätigkeitsdauer hat eine vom Vorsitzenden einzuberufende Versammlung der Zentralbetriebsratsvorsitzenden die Zahl der jeweiligen Delegierten und Ersatzdelegierten (§ 88a Abs. 6) für die nächste Tätigkeitsdauer mit Beschluß zu bestimmen. § 88a Abs. 5 gilt sinngemäß. Der Vorsitzende hat die binnen festzusetzender Frist bekanntzugebenden Delegierten zur konstituierenden Sitzung der Konzernvertretung einzuberufen und diese bis zur Neuwahl des Vorsitzenden zu leiten.
+(8) Die Errichtung der Konzernvertretung, die Konstituierung, die Zusammensetzung und allfällige Änderungen der Zusammensetzung, die Geschäftsordnung sowie allfällige Änderungen der Tätigkeitsdauer sind jedem im Konzern bestehenden Unternehmen schriftlich zur Kenntnis zu bringen.
+(9) Im übrigen gelten für die Konzernvertretung die §§ 62a, 65 Abs. 1, 68 und 72 sinngemäß.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12097061","since":"1990-07-01","amended_by":"BGBl. Nr. 282/1990"} -->
@@ -919,6 +1110,32 @@ Betreuung und des Leiters des sicherheitstechnischen Dienstes
 **Anfechtung durch den Arbeitnehmer**
 §107. In Betrieben, in denen Betriebsräte zu errichten sind, solche aber nicht bestehen, kann der betroffene Arbeitnehmer binnen einer Woche nach Zugang der Kündigung oder der Entlassung diese beim Gericht anfechten.
 
+## § 110
+<!-- {"label":"§ 110","id":"NOR12097085","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+Mitwirkung im Aufsichtsrat
+§ 110. (1) In Unternehmen, die in der Rechtsform einer Aktiengesellschaft geführt werden, entsendet der Zentralbetriebsrat oder, sofern nur ein Betrieb besteht, der Betriebsrat aus dem Kreise der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, für je zwei nach dem Aktiengesetz 1965, BGBl. Nr. 98/1965, oder der Satzung bestellte Aufsichtsratsmitglieder einen Arbeitnehmervertreter in den Aufsichtsrat. Ist die Zahl der nach dem Aktiengesetz 1965 oder der Satzung bestellten Aufsichtsratsmitglieder eine ungerade, ist ein weiterer Arbeitnehmervertreter zu entsenden.
+(2) Die Mitglieder des Zentralbetriebsrates (Betriebsrates), die auf dem Vorschlag einer wahlwerbenden Gruppe gewählt wurden, haben das Recht, durch Mehrheitsbeschluß Arbeitnehmervertreter für die Entsendung in den Aufsichtsrat zu nominieren, sowie ihre Abberufung zu verlangen. Dieses Recht steht für so viele Arbeitnehmervertreter zu, wie es dem Verhältnis der Zahl der vorschlagsberechtigten Personen zur Gesamtzahl der Mitglieder des Zentralbetriebsrates (Betriebsrates) entspricht. Listenkoppelung ist zulässig. Bei Erstellung der Nominierungsvorschläge soll auf eine angemessene Vertretung der Gruppe der Arbeiter und Angestellten und der einzelnen Betriebe des Unternehmens Bedacht genommen werden. Der Zentralbetriebsrat (Betriebsrat) ist bei Entsendung und Abberufung der Arbeitnehmervertreter an die Vorschläge der zur Nominierung berechtigten Mitglieder gebunden. Soweit vom Vorschlagsrecht nicht innerhalb von drei Monaten Gebrauch gemacht wird, entsendet der Zentralbetriebsrat (Betriebsrat) die restlichen Arbeitnehmervertreter durch Mehrheitsbeschluß in den Aufsichtsrat.
+(3) Die Arbeitnehmervertreter im Aufsichtsrat üben ihre Funktion ehrenamtlich aus; sie haben Anspruch auf Ersatz der angemessenen Barauslagen. Auf sie finden die Bestimmungen der §§ 86 Abs. 1, 87, 90 Abs. 1 zweiter Satz und Abs. 2 und 98 des Aktiengesetzes 1965, BGBl. Nr. 98/1965, keine Anwendung. § 95 Abs. 2 erster Satz Aktiengesetz 1965 findet mit der Maßgabe Anwendung, daß auch zwei Arbeitnehmervertreter im Aufsichtsrat jederzeit vom Vorstand einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu Konzernunternehmen verlangen können. Ein Beschluß des Aufsichtsrates über die Bestellung und Abberufung von Mitgliedern des Vorstandes bedarf, abgesehen von den allgemeinen Beschlußerfordernissen des Aktiengesetzes, zu seiner Wirksamkeit der Zustimmung der Mehrheit der nach dem Aktiengesetz 1965 oder der Satzung bestellten Mitglieder. Das gleiche gilt für die Wahl des Aufsichtsratsvorsitzenden und seines ersten Stellvertreters. Im übrigen haben die Arbeitnehmervertreter im Aufsichtsrat gleiche Rechte und Pflichten wie nach dem Aktiengesetz 1965 oder der Satzung bestellte Aufsichtsratsmitglieder. Ihre Mitgliedschaft endet mit der Mitgliedschaft zum Betriebsrat oder mit der Abberufung durch die entsendende Stelle. Die Arbeitnehmervertreter im Aufsichtsrat sind vom Zentralbetriebsrat abzuberufen und neu zu entsenden, wenn sich die Zahl der von der Hauptversammlung gewählten Aufsichtsratsmitglieder ändert.
+(4) Die Arbeitnehmervertreter im Aufsichtsrat haben das Recht, für Ausschüsse des Aufsichtsrates Mitglieder mit Sitz und Stimme nach dem in Abs. 1 festgelegten Verhältnis namhaft zu machen. Dies gilt nicht für Ausschüsse, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstandes behandeln.
+(5) Die Abs. 1 bis 4 über die Vertretung der Arbeitnehmer im Aufsichtsrat von Aktiengesellschaften sind sinngemäß anzuwenden auf:
+- 1. Gesellschaften mit beschränkter Haftung,
+- 2. Versicherungsvereine auf Gegenseitigkeit,
+- 3. die Österreichische Postsparkasse,
+- 4. Genossenschaften, die dauernd mindestens 40 Arbeitnehmer beschäftigen, sowie
+- 5. Sparkassen im Sinne des Sparkassengesetzes, BGBl. Nr. 64/1979, in der jeweils geltenden Fassung.
+(6) An der Entsendung von Arbeitnehmervertretern in den Aufsichtsrat einer Aktiengesellschaft (Gesellschaft mit beschränkter Haftung, Genossenschaft), die
+- 1. Aktiengesellschaften,
+- 2. aufsichtsratspflichtige Gesellschaften mit beschränkter Haftung,
+- 3. Gesellschaften mit beschränkter Haftung im Sinne des § 29 Abs. 2 Z 1 GmbHG,
+- 4. aufsichtsratspflichtige Genossenschaften
+einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht, nehmen der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens und die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte teil, sofern das herrschende Unternehmen höchstens halb so viele Arbeitnehmer beschäftigt als alle beherrschten Unternehmen zusammen. Der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens entsendet so viele Arbeitnehmervertreter, als dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. Dieses Recht des Zentralbetriebsrates (Betriebsrates) des herrschenden Unternehmens, unabhängig vom Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer einen Arbeitnehmervertreter zu entsenden, entfällt, wenn sich die Tätigkeit des herrschenden Unternehmens auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die übrigen Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte aus dem Kreis der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen; auf diese Wahl sind die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1 Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sinngemäß anzuwenden. Dieser Absatz gilt nicht für Banken (§ 1 Kreditwesengesetz, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung) und Versicherungsunternehmungen.
+(6a) Abs. 6 gilt auch für herrschende Unternehmen, in denen kein Betriebsrat zu errichten ist, wenn deren Tätigkeit sich nicht nur auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsräte nach Maßgabe der Bestimmungen des Abs. 6 vorletzter Satz zu wählen.
+(6b) Ist in einem Konzern im Sinne der Abs. 6 und 6a eine Konzernvertretung (§ 88a) errichtet, so hat diese die Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden. Die aus dem Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder haben das Recht, so viele Arbeitnehmervertreter vorzuschlagen, wie dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht; die übrigen Arbeitnehmervertreter werden von den aus den Zentralbetriebsräten (Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitglieder vorgeschlagen. Für die Ausübung des Vorschlagsrechts innerhalb der jeweiligen Gruppe der Konzernvertretungsmitglieder gilt Abs. 2 sinngemäß.
+(7) Ist in einer Gesellschaft mit beschränkter Haftung, die persönlich haftender Gesellschafter in einer Kommanditgesellschaft ist, nach Gesetz oder Gesellschaftsvertrag ein Aufsichtsrat zu bestellen, so sind die Arbeitnehmervertreter im Aufsichtsrat der Gesellschaft mit beschränkter Haftung von der Gesamtheit der Mitglieder aller in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft errichteten Betriebsräte aus dem Kreise der Betriebsratsmitglied, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen. Die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1, Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sind sinngemäß anzuwenden.
+(8) Die Mitwirkung von Arbeitnehmern im Kuratorium des Österreichischen Rundfunks richtet sich nach den Bestimmungen des Rundfunkgesetzes.
+(9) (Anm.: aufgehoben durch Art. IV Abs. 1, BGBl. Nr. 321/1987)
+
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12097086","since":"1974-07-01"} -->
 
@@ -943,6 +1160,58 @@ Staatliche Wirtschaftskommission
 (3) Kommt eine Einigung nicht zustande, hat der Betriebsinhaber der Staatlichen Wirtschaftskommission alle zur Behandlung des Einspruchs notwendigen und die ihm bezeichneten Unterlagen zu übermitteln. Die Staatliche Wirtschaftskommission hat in Form eines Gutachtens festzustellen, ob der Einspruch berechtigt ist.
 (4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Bundeskammer der gewerblichen Wirtschaft und vom Österreichischen Arbeiterkammertag entsendet.
 
+## § 113
+<!-- {"label":"§ 113","id":"NOR12097088","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Abschnitt 5**
+**Organzuständigkeit**
+**Kompetenzabgrenzung**
+§ 113. (1) Die der Arbeitnehmerschaft zustehenden Befugnisse werden, soweit nicht anderes bestimmt ist, durch Betriebsräte ausgeübt.
+(2) In Betrieben, in denen ein Betriebsausschuß errichtet ist, werden vom Betriebsausschuß folgende Befugnisse ausgeübt:
+- 1. Beratungsrecht (§ 92);
+- 2. wirtschaftliche Informations- und Interventionsrechte (§ 108);
+- 3. Mitwirkung in wirtschaftlichen Angelegenheiten gemäß §§ 109 bis 112;
+- 4. Abschluß, Änderung und Aufhebung von Betriebsvereinbarungen, deren Geltungsbereich alle im Betriebsausschuß vertretenen Arbeitnehmergruppen erfaßt;
+- 5. soweit die Interessen aller im Betriebsausschuß vertretenen Arbeitnehmergruppen betroffen sind
+  - a) Überwachung der Einhaltung der die Arbeitnehmer betreffenden Vorschriften (§ 89);
+  - b) Recht auf Intervention (§ 90);
+  - c) allgemeines Informationsrecht (§ 91);
+  - d) Mitwirkung an betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen (§§ 94 und 95).
+  - e) Mitwirkung an der Bestellung des Leiters eines sicherheitstechnischen Dienstes oder der Einrichtung einer betriebsärztlichen Betreuung (§ 99a).
+Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betriebsausschuß nicht vertretenen Arbeitnehmergruppe betreffen, können vom Betriebsausschuß nicht ausgeübt werden.
+(3) In Betrieben, in denen ein gemeinsamer Betriebsrat (§ 40 Abs. 3) errichtet ist, werden von diesem sowohl die Befugnisse gemäß Abs. 1 als auch jene gemäß Abs. 2 ausgeübt.
+(4) In Unternehmen, in denen ein Zentralbetriebsrat zu errichten ist, werden folgende Befugnisse von diesem ausgeübt:
+- 1. Mitwirkung in wirtschaftlichen Angelegenheiten gemäß §§ 110 bis 112;
+- 2. soweit sie nicht nur die Interessen der Arbeitnehmerschaft eines Betriebes berühren
+  - a) Recht auf Intervention (§ 90);
+  - b) allgemeines Informationsrecht (§ 91);
+  - c) Beratungsrecht (§ 92);
+  - d) Mitwirkung an betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen (§§ 94 und 95);
+  - e) wirtschaftliche Informations- und Interventionsrechte (§ 108);
+  - f) Mitwirkung bei Betriebsänderungen gemäß § 109;
+- 3. Wahrnehmung der Rechte gemäß § 89 Z 3 hinsichtlich geplanter und in Bau befindlicher Betriebsstätten des Unternehmens, für die noch kein Betriebsrat zuständig ist.
+(5) In Konzernen, in denen eine Konzernvertretung errichtet ist, werden folgende Befugnisse von dieser ausgeübt:
+- 1. Entsendung von Arbeitnehmervertretern in den Aufsichtsrat gemäß § 110 Abs. 6b;
+- 2. soweit die Interessen der Arbeitnehmerschaft von mehr als einem Unternehmen im Konzern betroffen sind:
+  - a) Recht auf Intervention (§ 90);
+  - b) allgemeines Informationsrecht (§ 91);
+  - c) Beratungsrecht (§ 92);
+  - d) Mitwirkung an konzerneigenen Maßnahmen in Zusammenhang mit Schulungs-, Bildungs- und Wohlfahrtseinrichtungen (§§ 94 und 95);
+- 3. soweit die Interessen der Arbeitnehmer mehr als eines Unternehmens im Konzern betroffen sind und eine einheitliche Vorgangsweise, insbesondere durch Konzernrichtlinien, erfolgt:
+  - a) wirtschaftliche Informations- und Interventionsrechte (§ 108);
+  - b) Mitwirkung an Betriebsänderungen gemäß § 109, mit der Maßgabe, daß § 109 Abs. 3 nur bei Betriebsänderungen im Sinne des § 109 Abs. 1 Z 1 bis 4 anzuwenden ist;
+- 4. Wahrnehmung der Rechte gemäß § 89 Z 3 hinsichtlich geplanter und im Bau befindlicher Betriebsstätten eines Unternehmens im Konzern, für das noch kein anderes Organ der Arbeitnehmerschaft zuständig ist.
+Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konzernleitung bzw. an die Unternehmensleitung des in Österreich herrschenden Unternehmens. Von der Konzernvertretung abgeschlossene Betriebsvereinbarungen sind für jene Unternehmen verbindlich, deren Leitungen der Vereinbarung beigetreten sind.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12097089","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Kompetenzübertragung**
+§ 114. (1) Der Betriebsrat und der Betriebsausschuß können dem Zentralbetriebsrat mit dessen Zustimmung die Ausübung ihrer Befugnisse für einzelne Fälle oder für bestimmte Angelegenheiten übertragen.
+(2) In Angelegenheiten nach §§ 96, 96a und 97, die die Interessen der Arbeitnehmer mehr als eines Unternehmens betreffen und in denen eine einheitliche Vorgangsweise des Konzerns, insbesondere durch Konzernrichtlinien, erfolgt, kann der Zentralbetriebsrat der Konzernvertretung mit deren Zustimmung die Ausübung seiner eigenen und ihm übertragenen Befugnisse übertragen, soweit derartige Angelegenheiten nicht ohnedies gemäß § 113 Abs. 5 in die Zuständigkeit der Konzernvertretung fallen. Besteht kein Zentralbetriebsrat, so kann der Betriebsrat (Betriebsausschuß) eine derartige Kompetenzübertragung vornehmen.
+(3) Die Konzernvertretung kann übertragene Befugnisse nur ausüben, wenn eine Kompetenzübertragung durch zumindest zwei Zentralbetriebsräte (Betriebsausschüsse, Betriebsräte) erfolgt ist.
+(4) Beschlüsse im Sinne der Abs. 1 und 2 sind dem Betriebsinhaber umgehend mitzuteilen und erlangen erst mit der Verständigung Rechtswirksamkeit.
+
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12097090","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
 
@@ -959,6 +1228,28 @@ Staatliche Wirtschaftskommission
 
 **Freizeitgewährung**
 § 116. Den Mitgliedern des Betriebsrates ist, unbeschadet einer Bildungsfreistellung nach § 118, die zur Erfüllung ihrer Obliegenheiten erforderliche Freizeit unter Fortzahlung des Entgeltes zu gewähren.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12097092","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Freistellung**
+§117. (1) Auf Antrag des Betriebsrates sind in Betrieben mit mehr als 150 Arbeitnehmern ein, in Betrieben mit mehr als 700 Arbeitnehmern zwei und in Betrieben mit mehr als 3000 Arbeitnehmern drei Mitglieder des Betriebsrates und für je weitere dreitausend Arbeitnehmer ein weiteres Mitglied des Betriebsrates von der Arbeitsleistung unter Fortzahlung des Entgeltes freizustellen.
+(2) In Betrieben, in denen getrennte Betriebsräte der Arbeiter und der Angestellten zu wählen sind, gelten die in Abs.1 angeführten Zahlen für die betreffenden Arbeitnehmergruppen.
+(3) Sind in Betrieben eines Unternehmens, in denen eine Freistellung von Betriebsratsmitgliedern gemäß Abs.1 und 2 nicht möglich ist, mehr als 400 Arbeitnehmer beschäftigt, so ist auf Antrag des Zentralbetriebsrates ein Mitglied desselben unter Fortzahlung des Entgeltes von der Arbeitsleistung freizustellen.
+(4) Bei Berechnung der Zahlengrenzen sind Heimarbeiter nur dann zu berücksichtigen, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
+(5) Sind in einem Konzern im Sinne des §15 des Aktiengesetzes1965 oder des §115 des Gesetzes über Gesellschaften mit beschränkter Haftung, in dem eine Freistellung von Betriebsratsmitgliedern gemäß Abs.1 bis 3 nicht möglich ist, mehr als 400 Arbeitnehmer beschäftigt, und ist eine Konzernvertretung gemäß §88a errichtet, so kann die Konzernvertretung beschließen, daß ein in der Konzernvertretung vertretener Betriebsrat (Zentralbetriebsrat) für eines seiner Mitglieder die Freistellung von der Arbeitsleistung unter Fortzahlung des Entgelts in Anspruch nehmen kann. Der Beschluß der Konzernvertretung und der Freistellungsantrag des Betriebsrates (Zentralbetriebsrates) sind der Konzernleitung und dem Betriebsinhaber des Betriebes, in dem das freizustellende Betriebsratsmitglied beschäftigt ist, zu übermitteln.
+(6) Sinkt im Zuge einer rechtlichen Verselbständigung (§62b) die Anzahl der Arbeitnehmer unter die für den Freistellungsanspruch gemäß Abs.1 bis 3 erforderliche Anzahl, so bleibt die Freistellung bis zum Ablauf der Tätigkeitsdauer des Betriebsrates, dem der Freigestellte angehört, aufrecht. Die Freistellung endet jedoch, wenn ein Betriebsratsmitglied gemäß Abs.5 freigestellt wird.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR12097093","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Bildungsfreistellung**
+§ 118. (1) Jedes Mitglied des Betriebsrates hat Anspruch auf Freistellung von der Arbeitsleistung zur Teilnahme an Schulungs- und Bildungsveranstaltungen bis zum Höchstausmaß von drei Wochen innerhalb einer Funktionsperiode unter Fortzahlung des Entgeltes; in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt sind, hat jedes Mitglied des Betriebsrates Anspruch auf eine solche Freistellung gegen Entfall des Entgeltes.
+(2) Die Dauer der Freistellung kann in Ausnahmefällen bei Vorliegen eines Interesses an einer besonderen Ausbildung bis zu fünf Wochen ausgedehnt werden.
+(3) Die Schulungs- und Bildungsveranstaltungen müssen von kollektivvertragsfähigen Körperschaften der Arbeitnehmer oder der Arbeitgeber veranstaltet sein oder von diesen übereinstimmend als geeignet anerkannt werden und vornehmlich die Vermittlung von Kenntnissen zum Gegenstand haben, die der Ausübung der Funktion als Mitglied des Betriebsrates dienen.
+(4) Der Betriebsrat hat den Betriebsinhaber mindestens vier Wochen vor Beginn des Zeitraumes, für den die Freistellung beabsichtigt ist, in Kenntnis zu setzen. Der Zeitpunkt der Freistellung ist im Einvernehmen zwischen Betriebsinhaber und Betriebsrat festzusetzen, wobei die Erfordernisse des Betriebes einerseits und die Interessen des Betriebsrates und des Betriebsratsmitgliedes andererseits zu berücksichtigen sind. Im Streitfall entscheidet das Gericht.
+(5) Betriebsratsmitglieder, die in der laufenden Funktionsperiode bereits nach § 119 freigestellt worden sind, haben während dieser Funktionsperiode keinen Anspruch auf Freistellung gemäß Abs. 1 und 2.
+(6) Rückt ein Ersatzmitglied des Betriebsrates in das Mandat eines Mitgliedes des Betriebsrates dauernd nach, so hat es nur insoweit einen Anspruch gemäß Abs. 1 und 2, als das ausgeschiedene Mitglied noch keine Bildungsfreistellung in Anspruch genommen hat. Im Falle des Ausscheidens eines Betriebsratsmitglieds im Zuge einer Betriebsänderung hat das nachrückende Ersatzmitglied einen Anspruch jedenfalls in dem Ausmaß, als es dem Verhältnis der noch offenen zur gesamten Tätigkeitsdauer des Betriebsrats entspricht, sofern sich nicht nach dem ersten Satz ein größerer Anspruch ergibt.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12097094","since":"1974-07-01"} -->
@@ -1002,6 +1293,24 @@ Staatliche Wirtschaftskommission
 - 5. sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen den Betriebsinhaber, dessen im Betrieb tätige oder anwesende Familienangehörige oder Arbeitnehmer des Betriebes zuschulden kommen läßt, sofern durch dieses Verhalten eine sinnvolle Zusammenarbeit zwischen Betriebsratsmitglied und Betriebsinhaber nicht mehr zu erwarten ist.
 (2) Das Gericht darf der Entlassung nicht zustimmen, wenn nach den besonderen Umständen des Falles dem Betriebsinhaber die Weiterbeschäftigung des Betriebsratsmitgliedes zumutbar ist.
 (3) In den Fällen des Abs. 1 Z 2 und 5 kann die Entlassung des Betriebsratsmitgliedes gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist sie rechtsunwirksam.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12097098","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**5. HAUPTSTÜCK**
+**JUGENDVERTRETUNG**
+**Organe**
+§123. (1) In jedem Betrieb, in dem dauernd mindestens fünf jugendliche Arbeitnehmer beschäftigt werden, sind folgende Organe zu bilden:
+- 1. Die Jugendversammlung;
+- 2. der Wahlvorstand für die Wahl des Jugendvertrauensrates;
+- 3. der Jugendvertrauensrat.
+Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwenden.
+(2) Umfaßt ein Unternehmen mehrere Betriebe, die eine wirtschaftliche Einheit bilden und vom Unternehmen zentral verwaltet werden, so sind folgende Organe zu bilden:
+- 1. Der Wahlvorstand für die Wahl des Zentraljugendvertrauensrates;
+- 2. der Zentraljugendvertrauensrat;
+- 3. die Jugendvertrauensräteversammlung.
+(3) Jugendliche Arbeitnehmer im Sinne dieses Hauptstückes sind Arbeitnehmer, die das 18. Lebensjahr noch nicht vollendet haben.
+(4) In Konzernen im Sinne des §15 des Aktiengesetzes1965 oder des §115 des Gesetzes über Gesellschaften mit beschränkter Haftung kann eine Konzernjugendvertretung gebildet werden (§131f).
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR12097099","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
@@ -1137,6 +1446,13 @@ Aufgaben und Befugnisse des Jugendvertrauensrates
 (2) Zu den Sitzungen des Zentraljugendvertrauensrates ist der Zentralbetriebsrat einzuladen. Der Zentralbetriebsrat ist berechtigt, an den Sitzungen des Zentraljugendvertrauensrates durch einen Vertreter mit beratender Stimme teilzunehmen. Zu den Sitzungen des Zentralbetriebsrates ist der Zentraljugendvertrauensrat einzuladen. Der Zentraljugendvertrauensrat ist berechtigt, an den Sitzungen des Zentralbetriebsrates durch einen Vertreten mit beratender Stimme teilzunehmen.
 (3) Die Beschlüsse des Zentraljugendvertrauensrates sind dem Zentralbetriebsrat zur Kenntnis zu bringen. Der Zentralbetriebsrat hat über Beschlüsse des Zentraljugendvertrauensrates und über Angelegenheiten der jugendlichen Arbeitnehmer in Anwesenheit des Zentraljugendvertrauensrates oder von diesem entsendeter Mitglieder zu beraten.
 (4) Im übrigen finden die §§ 83 und 84 sinngemäß Anwendung.
+
+## § 131f
+<!-- {"label":"§ 131f","id":"NOR12097112","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Konzernjugendvertretung**
+§ 131f. (1) Sind in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung in mehr als einem Unternehmen Jugendvertrauensräte errichtet, so kann eine Konzernjugendvertretung zur Wahrnehmung der gemeinsamen wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der in der Konzernjugendvertretung vertretenen jugendlichen Arbeitnehmer gebildet werden, für die §§ 88a und 88b sinngemäß gelten.
+(2) Besteht im Konzern eine Konzernvertretung, so hat die Konzernjugendvertretung ihre Aufgaben im Einvernehmen mit dieser wahrzunehmen. § 131d Abs. 2, 3 und 4 gilt sinngemäß.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12097114","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
@@ -1400,6 +1716,12 @@ Trennung gemeinsamer Betriebsratsfonds
 
 Fristenberechnung
 § 169. Für die Berechnung und den Lauf der in diesem Bundesgesetz festgesetzten Fristen gelten die Bestimmungen der §§ 32 und 33 des Allgemeinen Verwaltungsverfahrensgesetzes, BGBl. Nr. 172/1950.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR12097155","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Übergangsbestimmung**
+§ 170. Arbeitsgemeinschaften im Sinne des § 88a des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in der Fassung BGBl. Nr. 833/1992, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes errichtet sind, können als Konzernvertretungen bis längstens 30. Juni 1995 bestehen bleiben.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161246","since":"1987-01-01"} -->
