@@ -90,10 +90,11 @@ Ausmaß des Insolvenz-Ausfallgeldes
 (3) Der Berechnung des Insolvenz-Ausfallgeldes für gesicherte Ansprüche sind unbeschadet des zweiten Satzes nur die gesetzlichen oder kollektivvertraglichen Kündigungsfristen unter Bedachtnahme auf die Kündigungstermine und die gesetzlichen Kündigungsbeschränkungen zugrunde zu legen. Eine einzelvertragliche Anrechnung von Vordienstzeiten ist unter Bedachtnahme auf § 1 Abs. 3 Z 2 der Berechnung des Insolvenz-Ausfallgeldes nur insoweit zugrunde zu legen, als es sich um die Anrechnung von tatsächlich geleisteten Beschäftigungszeiten handelt oder solche Zeiten nicht bereits bei früheren Beendigungsansprüchen berücksichtigt wurden. Der erste und zweite Satz finden auch auf befristete Arbeitsverhältnisse Anwendung; der erste Satz jedoch nur dann, wenn das Arbeitsverhältnis nicht vorher durch Fristablauf endet.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR12112735","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 3a","id":"NOR12112736","since":"1998-04-01","amended_by":"BGBl. I Nr. 107/1997"} -->
 
 Für laufendes Entgelt
-§ 3a. (1) (Anm.: tritt am 1. 4. 1998 in Kraft)
+vor der Insolvenz
+§ 3a. (1) Insolvenz-Ausfallgeld gebührt für das dem Arbeitnehmer für die regelmäßige Arbeitsleistung in der Normalarbeitszeit gebührende Entgelt einschließlich der gebührenden Sonderzahlungen, das vor mehr als sechs Monaten vor dem Stichtag (§ 3 Abs. 1) fällig geworden ist, nur dann, wenn dieses bis zum Stichtag im Verfahren in Arbeitsrechtssachen nach dem Arbeits- und Sozialgerichtsgesetz zulässigerweise geltend gemacht wurde und das diesbezügliche Verfahren gehörig fortgesetzt wird. Der gerichtlichen Geltendmachung steht die Einleitung eines in Normen der kollektiven Rechtsgestaltung vorgesehenen Schlichtungsverfahrens und eines Verfahrens vor der Gleichbehandlungskommission gleich. Die vorstehenden Sätze finden keine Anwendung, soweit eine Differenz zwischen unterkollektivvertraglicher und kollektivvertraglicher Entlohnung beantragt wird.
 bei Konkurseröffnung
 (2) Insolvenz-Ausfallgeld gebührt im Fall der Eröffnung des Konkurses oder Anschlußkonkurses für Ansprüche auf laufendes Entgelt einschließlich der gebührenden Sonderzahlungen
 - 1. bis zur Berichtstagsatzung (§ 91a KO);
