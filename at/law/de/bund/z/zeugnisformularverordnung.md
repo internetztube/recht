@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, (Anm.: Anlage nicht darstellbar) hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12124817","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"§ 3","id":"NOR12125896","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -84,9 +84,13 @@ berechtigt ist, die betreffende Schulstufe zu wiederholen:
 „Er/Sie ist gemäß § 27 Abs. 1 des Schulunterrichtsgesetzes
 berechtigt, die/den . . . Klasse/Jahrgang (. . . Schulstufe) zu
 wiederholen.“ ;
-5. wenn der Schüler gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes
-zur Ablegung einer Wiederholungsprüfung aus einem oder zwei
-Pflichtgegenständen berechtigt ist:
+4a. wenn der Schüler gemäß § 27 Abs. 2 des
+Schulunterrichtsgesetzes berechtigt ist, die betreffende
+Schulstufe zu wiederholen:
+„Er/Sie ist gemäß § 27 Abs. 2 des Schulunterrichtsgesetzes
+berechtigt, die/den ... Klasse/Jahrgang (... Schulstufe) zu
+wiederholen. Eine nochmalige freiwillige Wiederholung ist nicht zulässig.“;
+- 5. wenn der Schüler gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus einem oder zwei Pflichtgegenständen berechtigt ist:
 „Er/Sie ist gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur
 Ablegung einer Wiederholungsprüfung aus dem/den
 Pflichtgegenstand/Pflichtgegenständen
@@ -237,6 +241,7 @@ Pflichtgegenständen . . . . . . . . . . . . . . . . . . gemäß
 (5) In das Jahreszeugnis der Vorschulstufe (Anlage 3) (Anm.: Anlage nicht darstellbar) ist bei Vorliegen der in Abs. 1 Z 16 genannten Voraussetzungen der dort angeführte Vermerk mit der erforderlichen Ergänzung aufzunehmen.
 (6) In das Jahreszeugnis der Sonderschule für mehrfach behinderte Kinder und der Sonderschule für schwerstbehinderte Kinder (Anlage 4) (Anm.: Anlage nicht darstellbar) sind bei Vorliegen der in Abs. 1 Z 7, 9, 10, 12 oder 16 genannten Voraussetzungen die entsprechenden dort angeführten Vermerke mit der erforderlichen Ergänzung aufzunehmen.
 (7) Bei Gliederung einer Schule in Semesterstufen statt Jahresstufen tritt an die Stelle des Jahreszeugnisses ein Semesterzeugnis, auf das die Abs. 1 bis 4 anzuwenden sind.
+(8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12122670","since":"1989-08-19"} -->
@@ -245,13 +250,13 @@ Lehrgangs- und Kurszeugnisse
 § 4. Für die Lehrgangs- und Kurszeugnisse sind die Bestimmungen über die Jahreszeugnisse sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12124818","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12125897","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Abschlußzeugnis
 § 5. (1) Das Abschlußzeugnis ist jeweils mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden.
 (2) In das Abschlußzeugnis sind - ausgenommen das Abschlußzeugnis an Berufsschulen - mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte zutreffendenfalls entsprechende Vermerke über durch den Schulbesuch erworbene Berechtigungen auf Grund von Bestimmungen des Gewerbe- und Berufsausbildungsrechtes. Hiebei ist die Verordnung, auf Grund derer diese Berechtigungen bestehen, zu zitieren. Die Berechtigungen können durch den Hinweis auf die betreffende Verordnung allgemein umschrieben oder auch unter Nennung der Berufe und des Ausmaßes der Berechtigung einzeln angeführt werden;
-- 2. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte die Angabe des Lehrplanes, nach dem unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n) sowie die Wiedergabe der Stundentafel;
+- 2. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte die Angabe des Regellehrplanes, nach dem unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n) sowie die Wiedergabe der Stundentafel einschließlich eines Hinweises auf allfällige Änderungen durch schulautonome Lehrplanbestimmungen;
 - 3. bei berufsbildenden mittleren und höheren Schulen zutreffendenfalls ein Vermerk über die Absolvierung und die Gesamtdauer einer im Lehrplan vorgesehenen freiwilligen praktischen Ausbildung.
 (3) In das Abschlußzeugnis an Berufsschulen sind mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. wenn ein Lehrling die letzte Schulstufe der Berufsschule vor Beendigung des Lehrverhältnisses erfolgreich abgeschlossen hat:
@@ -277,7 +282,7 @@ Lehrberufe. . . . . . . . . . . . . . . . . . . . erreicht und
 damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.''.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12125898","since":"1995-05-06","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"§ 6","id":"NOR12125899","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Reifeprüfungszeugnis, Diplomprüfungszeugnis, Reife- und
 Befähigungsprüfungszeugnis, Befähigungsprüfungszeugnis,
@@ -382,7 +387,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 (Anm.: Anlage 4 Jahreszeugnis und die Änderung, BGBl. Nr. 272/1993, sind als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12122682","since":"1989-08-19"} -->
+<!-- {"label":"Anl. 5","id":"NOR12125901","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Anlage 5
 ------------
@@ -392,7 +397,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 5a
-<!-- {"label":"Anl. 5a","id":"NOR12124826","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"Anl. 5a","id":"NOR12125902","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Anlage 5a
 -----------
@@ -402,7 +407,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12124827","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"Anl. 6","id":"NOR12125903","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Anlage 6
 ------------
@@ -412,7 +417,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12124828","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"Anl. 7","id":"NOR12125904","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Anlage 7
 ------------
@@ -452,7 +457,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR12122687","since":"1989-08-19"} -->
+<!-- {"label":"Anl. 11","id":"NOR12125905","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Anlage 11
 -------------
