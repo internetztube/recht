@@ -384,10 +384,12 @@ Unterlassungsanspruch
 (2) Die Gefahr einer Verwendung und Empfehlung derartiger Bedingungen besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine gemäß § 29 klageberechtigte Einrichtung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12039283","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 29","id":"NOR12041213","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 Klageberechtigung
-§ 29. Der Anspruch kann von der Wirtschaftskammer Österreich, der Bundeskammer für Arbeiter und Angestellte, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund und dem Verein für Konsumenteninformation geltend gemacht werden.
+§ 29. (1) Der Anspruch kann von der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund, dem Verein für Konsumenteninformation und dem Österreichischen Seniorenrat geltend gemacht werden.
+(2) (Anm.: Abs. 2 tritt mit 1. 1. 2001 in Kraft)
+(3) (Anm.: Abs. 3 tritt mit 1. 1. 2001 in Kraft)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12039284","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
@@ -522,7 +524,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR12040150","since":"1998-08-15","amended_by":"BGBl. I Nr. 119/1998"} -->
+<!-- {"label":"§ 41a","id":"NOR12041217","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -532,6 +534,11 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 - 2. § 3 Abs. 3, § 3a, § 4 Abs. 1, § 6 Abs. 1 Z 9, 14 und 15, Abs. 2 Z 6 sowie Abs. 3, § 7, § 16 Abs. 1 Z 1 und Abs. 3, § 19 Z 2, § 20 Abs. 1, § 24 Abs. 1, §§ 25a bis 25d, § 26c Abs. 2, § 26d, § 27a, § 31 Abs. 2, § 31a, § 31f Abs. 1 und 2 sowie § 32 Abs. 1 auf Verträge, die vor dem 1. Jänner 1997 geschlossen worden sind, sowie
 - 3. § 6 Abs. 1 Z 5 und 13 auf Verträge, die vor dem 1. März 1997 geschlossen worden sind.
 (5) § 13a tritt mit dem Tag in Kraft, an dem das Übereinkommen vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht für die Republik Österreich in Kraft tritt; er ist auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen worden sind.
+(6) § 1 Abs. 5, § 5j und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Oktober 1999 in Kraft.
+(7) § 1 Abs. 5 ist auf den Beitritt und die Mitgliedschaft bei Vereinen nicht anzuwenden, wenn der Beitritt vor dem 1. Oktober 1999 erfolgt ist. § 5j ist auf Gewinnzusagen und andere vergleichbare Mitteilungen, die einem bestimmten Verbraucher vor dem 1. Oktober 1999 zugegangen sind, nicht anzuwenden.
+(8) Die §§ 5a bis 5i, 13a Abs. 1, 31a und 32 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Juni 2000 in Kraft.
+(9) Die in Abs. 8 genannten Bestimmungen sind auf Verträge, die vor dem 1. Juni 2000 geschlossen worden sind, nicht anzuwenden.
+(10) Die §§ 28a und 29 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12039297","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
@@ -546,6 +553,14 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 - 1. Dieses Bundesgesetz tritt mit 1. Jänner 1985 in Kraft.
 - 2. Dieses Bundesgesetz ist auf Verträge, die vor seinem Inkrafttreten geschlossen worden sind, nicht anzuwenden.
 - 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161817","since":"1999-08-20"} -->
+
+**Artikel IV**
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 185/1999, zu BGBl. Nr. 140/1979)**
+Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
 
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12160238","since":"1986-01-01"} -->
