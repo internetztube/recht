@@ -12,6 +12,11 @@ language_status: "official"
 
 # Familienlastenausgleichsgesetz 1967
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12095360","since":"1972-09-01","amended_by":"BGBl. Nr. 284/1972"} -->
+
+§ 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12095367","since":"1968-01-01"} -->
 
@@ -58,6 +63,20 @@ language_status: "official"
 - e) wer vorsätzlich oder grob fahrlässig Ersatzansprüche (§ 22) geltend macht, ohne Familienbeihilfe im entsprechenden Ausmaß ausgezahlt zu haben,
 sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei besonders erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
+
+## § 30d
+<!-- {"label":"§ 30d","id":"NOR12095399","since":"1972-09-01","amended_by":"BGBl. Nr. 284/1972"} -->
+
+§ 30d. (1) Die Schulfahrtbeihilfe wird für ein Kind nur einmal gewährt. Wird die Familienbeihilfe für ein Kind gemäß § 12 einer anderen Person als dem Anspruchsberechtigten ausgezahlt, so ist die Schulfahrtbeihilfe für das Kind der Person zu gewähren, der die Familienbeihilfe ausgezahlt wird.
+(2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr (Studienjahr) jedoch höchstens für 10 Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge vor, so ist die Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
+
+## § 30e
+<!-- {"label":"§ 30e","id":"NOR12095400","since":"1972-09-01","amended_by":"BGBl. Nr. 284/1972"} -->
+
+§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 31. Dezember des Kalenderjahres einzubringen, in dem das Schuljahr (Studienjahr) endet, für welches die Schulfahrtbeihilfe begehrt wird. § 10 Abs. 5 ist sinngemäß anzuwenden.
+(2) Zur Entscheidung über einen Antrag auf Gewährung der Schulfahrtbeihilfe ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+(3) Die Schulfahrtbeihilfe ist nur zu gewähren, wenn der Antragsteller eine Bestätigung der Schule vorlegt, aus der die Staatsbürgerschaft des Schülers, der Schulbesuch und der Wohnort des Schülers hervorgehen.
+(4) Die Schulfahrtbeihilfe wird für ein Schuljahr (Studienjahr) nur einmal, nach Ablauf des Unterrichtsjahres (Sommersemesters) gewährt.
 
 ## § 31f
 <!-- {"label":"§ 31f","id":"NOR12095414","since":"1972-07-28","amended_by":"BGBl. Nr. 284/1972"} -->
