@@ -41,6 +41,21 @@ language_status: "official"
 - 2. mit dem Tag des Austrittes;
 - 3. wenn der fällige Beitrag nicht binnen einem Monat nach schriftlicher Mahnung gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40006022","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+
+**3. Unterabschnitt**
+**Formalversicherung**
+§ 12. (1) Hat der Versicherungsträger bei einer nicht der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihm vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Pflichtversicherung als gegeben angesehen und für den vermeintlich Pflichtversicherten die Beiträge für zwei aufeinanderfolgende Vorschreibezeiträume (§ 33 Abs. 1) unbeanstandet angenommen, so besteht ab dem Kalendermonat, für den erstmals Beiträge entrichtet worden sind, eine Formalversicherung. In der Pensionsversicherung bleibt die Geltung der Ausnahmegründe gemäß § 5 unberührt.
+(2) Die Formalversicherung gemäß Abs. 1 endet
+- 1. in der Krankenversicherung und Unfallversicherung mit dem Tag der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung;
+- 2. in der Pensionsversicherung mit dem auf die Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung folgenden Monatsletzten, spätestens jedoch mit dem Tag vor dem Stichtag (§ 104 Abs. 2).
+(3) Abs. 1 gilt entsprechend für den Antrag eines vermeintlich Versicherungsberechtigten auf Weiter- bzw. Selbstversicherung.
+(4) Die Formalversicherung gemäß Abs. 3 endet
+- 1. in der Krankenversicherung und Unfallversicherung mit dem Tag der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung, wenn nicht eine frühere Beendigung gemäß § 8 Abs. 6 bzw. gemäß § 11 Abs. 3 eintritt;
+- 2. in der Pensionsversicherung mit dem auf die Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung folgenden Monatsletzten, wenn nicht eine frühere Beendigung gemäß § 9 Abs. 7 eintritt.
+(5) Die Formalversicherung hat die gleichen Rechtswirkungen wie die Pflichtversicherung bzw. die Weiter- oder Selbstversicherung.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40006024","since":"1979-01-01"} -->
 
@@ -135,6 +150,12 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 § 37. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von land- und forstwirtschaftlichen Betrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR40006059","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+
+**Verwendung der Mittel**
+§ 41. Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40006071","since":"1979-01-01"} -->
 
@@ -159,6 +180,20 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 (4) Treffen mehrere Pensionsansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Pensionsansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Pensions(Renten)ansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe Vollrente aus der gesetzlichen Unfallversicherung höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
 (5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Pensions(Renten)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR40006093","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+
+**Rückforderung zu Unrecht erbrachter Leistungen**
+§ 72. (1) Der Versicherungsträger hat zu Unrecht erbrachte Geldleistungen, sowie den Aufwand für zu Unrecht gewährte Heilbehelfe und Anstaltspflege zurückzufordern, wenn der Leistungsempfänger bzw. Zahlungsempfänger (§ 71) den Bezug durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften und der Auskunftspflicht (§§ 16 bis 18 und 20) herbeigeführt hat oder wenn der Leistungsempfänger bzw. Zahlungsempfänger (§ 71) erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Geldleistungen sind ferner zurückzufordern, wenn und soweit sich wegen eines nachträglich festgestellten Anspruches auf Weiterleistung der Geld- und Sachbezüge herausstellt, daß sie zu Unrecht erbracht wurden.
+(2) Das Recht auf Rückforderung nach Abs. 1
+- a) besteht nicht, wenn der Versicherungsträger zum Zeitpunkt, in dem er erkennen mußte, daß die Leistung zu Unrecht erbracht worden ist, die für eine bescheidmäßige Feststellung erforderlichen Maßnahmen innerhalb einer angemessenen Frist unterlassen hat;
+- b) verjährt binnen drei Jahren nach dem Zeitpunkt, in dem dem Versicherungsträger bekannt geworden ist, daß die Leistung zu Unrecht erbracht worden ist.
+(3) Der Versicherungsträger kann bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers,
+- 1. auf die Rückforderung gemäß Abs. 1 verzichten;
+- 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
+(4) Zur Eintreibung der Forderung des Versicherungsträgers auf Grund der Rückforderungsbescheide ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
+(5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 73 Abs. 1 bezeichneten Leistungen bezogen haben.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40006098","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
@@ -180,6 +215,13 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 **Sonderregelung für Pensionisten**
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40006106","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+
+**Vorsorge(Gesunden)untersuchungen**
+§ 82. (1) Die Versicherten und ihre Angehörigen (§ 78) haben Anspruch auf jährlich eine Vorsorge(Gesunden)untersuchung. Sie ist vom Versicherungsträger nach Maßgabe der gemäß § 132b Abs. 2 des Allgemeinen Sozialversicherungsgesetzes erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger durchzuführen.
+(2) Die im Zusammenhang mit den Vorsorge(Gesunden)untersuchungen entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40006107","since":"1986-01-01","amended_by":"BGBl. Nr. 113/1986"} -->
@@ -367,6 +409,13 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 § 216. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband der österreichischen Sozialversicherungsträger bekanntzugeben.
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
+## § 219a
+<!-- {"label":"§ 219a","id":"NOR40006331","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+
+**Abschnitt IX**
+**Elektronische Datenverarbeitung**
+§ 219a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge notwendigen Daten.
+
 ## § 220
 <!-- {"label":"§ 220","id":"NOR40006332","since":"1979-01-01"} -->
 
@@ -538,18 +587,20 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 „Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 140 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 140 Abs. 7 des Bauern-Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.“
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40006456","since":"1990-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40006460","since":"1990-07-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 644/1989, zu BGBl. Nr. 559/1978)**
-(1) Die Bestimmungen des § 56 Abs. 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 lit. a sind für Witwen(Witwer)pensionen, die bis 31. Dezember 1989 anfallen, mit der Maßgabe anzuwenden, daß ein Ruhen höchstens mit dem Betrag eintritt, um den das im Monat gebührende Erwerbseinkommen 7 233 S übersteigt.
-(2) § 140 Abs. 4, 7 und 9 bis 12 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 lit. b und c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt.
-(3) § 140 Abs. 8 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 lit. c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt. Die Ausgleichszulage bzw. der Mehrbetrag an Ausgleichszulage gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 beim Versicherungsträger gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(4) § 142 Abs. 3 zweiter Satz des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 8 lit. b ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1989, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+**(Anm.: aus BGBl. Nr. 296/1990, zu BGBl. Nr. 559/1978)**
+(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 30. Juni 1990 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 30. Juni 1990 bestandenen Leistungsanspruch gegeben sind.
+(2) § 23 Abs. 4 des Bauern-Sozialversicherungsgesetzes in der am 30. Juni 1990 in Geltung gestandenen Fassung ist weiterhin anzuwenden, soweit der für die Ermittlung der Beitragsgrundlage maßgebende Einkommensteuerbescheid Beträge enthält, die auf eine vorzeitige Abschreibung und auf einen nichtentnommenen Gewinn entfallen. Ist die Rücklage für nichtentnommenen Gewinn gewinnerhöhend aufgelöst oder ist eine Investitionsrücklage gegen den Betrag einer vorzeitigen Abschreibung aufgelöst worden, so ist der darauf entfallende Betrag, der bei Ermittlung einer Beitragsgrundlage nach dem Bauern-Sozialversicherungsgesetz schon einmal berücksichtigt wurde, im gleichen Ausmaß bei Ermittlung der Beitragsgrundlage über Antrag außer Ansatz zu lassen. Der Antrag ist bis zum 31. Dezember des Kalenderjahres beim Versicherungsträger einzubringen, in dem sich die gewinnerhöhende Auflösung bzw. die Auflösung gegen den Betrag einer vorzeitigen Abschreibung auf die Beitragsgrundlage auswirkt. Kann innerhalb dieser Frist der entsprechende rechtskräftige Einkommensteuerbescheid mangels Vorliegens nicht beigebracht werden, so verlängert sich die Antragsfrist bis zum Ablauf des sechsten auf den Eintritt der Rechtskraft des Einkommensteuerbescheides folgenden Kalendermonates.
+(3) Die Bestimmungen des § 51 Abs. 2 Z 1 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 11 lit. b sind von amtswegen auch auf Fälle anzuwenden, in denen der Versicherungsfall vor dem 1. Juli 1990 eingetreten ist.
+(4) Die Bestimmungen des § 113a des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 23 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. Juni 1990 liegt.
+(5) Sind Beitragsgrundlagen gemäß § 17 Abs. 5 lit. a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes oder § 25 Abs. 5 Z 1 des Gewerblichen Sozialversicherungsgesetzes in der bis 31. Dezember 1986 in Geltung gestandenen Fassung für die Bemessung der Pension maßgebend, so ist auf Antrag des Versicherten jene Beitragsgrundlage heranzuziehen, die sich aus der Anwendung des § 25a Abs. 3 und 4 des Gewerblichen Sozialversicherungsgesetzes ergeben hätte.
+(6) Abs. 5 ist auf Antrag des Versicherten auch auf bescheidmäßig zuerkannte Leistungsansprüche anzuwenden, die am 30. Juni 1990 bereits bestanden haben. Eine sich daraus ergebende Erhöhung des Leistungsanspruches gebührt ab 1. Juli 1990.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40006457","since":"1990-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40006461","since":"1990-07-01","amended_by":"BGBl. Nr. 741/1990"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
