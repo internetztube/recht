@@ -80,13 +80,13 @@ vorliegen.
 (4) Vor Gewährung von Zuschüssen hat sich der Empfänger dem Bund gegenüber zu verpflichten, zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Ferner hat sich der Empfänger zu verpflichten, bei nicht widmungsgemäßer Verwendung von Zuschüssen diese dem Bund zurückzuzahlen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12136731","since":"1993-10-21"} -->
+<!-- {"label":"§ 9","id":"NOR40021242","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 9. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 100 000 S zu bestrafen, wer
+§ 9. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 7 260 Euro zu bestrafen, wer
 - 1. entgegen § 4 Abs. 1 gewerbsmäßig sexuelle Handlungen am eigenen Körper duldet oder solche Handlungen an anderen vornimmt;
 - 2. gewerbsmäßig sexuelle Handlungen am eigenen Körper duldet oder solche Handlungen an anderen vornimmt, ohne sich vor der Aufnahme dieser Tätigkeit oder regelmäßig wiederkehrend einer amtsärztlichen Untersuchung gemäß § 4 Abs. 2 zu unterziehen.
-(2) Wer eine der im Abs. 1 bezeichneten Verwaltungsübertretungen begeht, nachdem er innerhalb der letzten drei Jahre schon zweimal nach Abs. 1 bestraft worden ist, ist mit Freiheitsstrafe bis zu sechs Wochen oder mit Geldstrafe bis zu 100 000 S zu bestrafen.
-(3) Eine Verwaltungsübertretung begeht und ist hiefür mit Geldstrafe bis zu 30 000 S zu bestrafen, wer die im § 2 Abs. 1 vorgesehene Meldung nicht oder nicht rechtzeitig (§ 3 Abs. 1) erstattet.
+(2) Wer eine der im Abs. 1 bezeichneten Verwaltungsübertretungen begeht, nachdem er innerhalb der letzten drei Jahre schon zweimal nach Abs. 1 bestraft worden ist, ist mit Freiheitsstrafe bis zu sechs Wochen oder mit Geldstrafe bis zu 7 260 Euro zu bestrafen.
+(3) Eine Verwaltungsübertretung begeht und ist hiefür mit Geldstrafe bis zu 2 180 Euro zu bestrafen, wer die im § 2 Abs. 1 vorgesehene Meldung nicht oder nicht rechtzeitig (§ 3 Abs. 1) erstattet.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12136732","since":"1993-10-21"} -->
