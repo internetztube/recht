@@ -66,7 +66,7 @@ In den Fällen der Z. 1 lit. b sowie in den Fällen der Z. 2 darf diese Haft jed
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 424/1974)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12037082","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 6","id":"NOR40050432","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 **Aufschub des Strafvollzuges aus anderen Gründen**
 § 6. (1) Ist der Verurteilte nach der Art und dem Beweggrund der strafbaren Handlung, derentwegen er verurteilt worden ist, und nach seinem Lebenswandel weder für die Sicherheit des Staates, noch für die der Person oder des Eigentums besonders gefährlich und ist auch nicht seine Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedüftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden, so ist die Einleitung des Vollzuges einer Freiheitsstrafe aufzuschieben,
@@ -77,7 +77,7 @@ In den Fällen der Z. 1 lit. b sowie in den Fällen der Z. 2 darf diese Haft jed
 - 2. wenn das Ausmaß der zu vollziehenden Freiheitsstrafe ein Jahr nicht übersteigt
   - a) auf Antrag des Verurteilten, wenn der Aufschub für das spätere Fortkommen des Verurteilten, für den Wirtschaftsbetrieb, in dem der Verurteilte tätig ist, für den Unterhalt der ihm gegenüber unterhaltsberechtigten Personen oder für die Gutmachung des Schadens zweckmäßiger erscheint als der sofortige Vollzug,
   - b) auf Antrag des Standeskörpers aus militärdienstlichen Gründen im Falle eines Einsatzes des Bundesheeres nach § 2 Abs. 1 des Wehrgesetzes 1990, BGBl. Nr. 305, in der jeweils geltenden Fassung, wenn der Verurteilte Soldat ist.
-Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchstens einem Monat und in den Fällen der Z. 2 lit. a nur für die Dauer von höchstens einem Jahr gestattet werden, in allen Fällen gerechnet von dem Tage an, an dem der Verurteilte die Strafe ohne Aufschub hätte antreten müssen. In den Fällen der Z. 2 lit. a ist auf den Aufschub die im § 3 Abs. 2 genannte Monatsfrist anzurechnen. Einem Antrag des Verurteilten gemäß Z. 1 oder Z. 2 lit. a steht ein Antrag eines Angehörigen, im Fall der Z. 2 lit. a auch ein Antrag des Dienstgebers gleich, wenn der Verurteilte dem Antrag zustimmt.
+Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchstens einem Monat und in den Fällen der Z. 2 lit. a nur für die Dauer von höchstens einem Jahr gestattet werden, in allen Fällen gerechnet von dem Tage an, an dem der Verurteilte die Strafe ohne Aufschub hätte antreten müssen. Einem Antrag des Verurteilten gemäß Z. 1 oder Z. 2 lit. a steht ein Antrag eines Angehörigen, im Fall der Z. 2 lit. a auch ein Antrag des Dienstgebers gleich, wenn der Verurteilte dem Antrag zustimmt.
 (2) Die Einleitung des Vollzuges einer Freiheitsstrafe ist ferner nach Anhörung des Verurteilten aufzuschieben, wenn und solange im Falle eines Verfahrens zur Entscheidung über den nachträglichen Ausspruch der Strafe (§§ 15 Abs. 1, 16 Abs. 1 des Jugendgerichtsgesetzes 1988) oder den Widerruf der bedingten Nachsicht einer Freiheitsstrafe, des Teiles einer Freiheitsstrafe oder einer bedingten Entlassung das dafür nach § 495 StPO oder den §§ 16 oder 179 dieses Bundesgesetzes zuständige Gericht hierüber noch nicht entschieden und im Fall eines nachträglichen Strafausspruches oder Widerrufes nicht ebenfalls den Strafvollzug angeordnet hat.
 (3) Bewilligt das Gericht einen Aufschub des Vollzuges gemäß Abs. 1 Z. 2 lit. a, so hat es dem Verurteilten Weisungen (§ 51 des Strafgesetzbuches) zu erteilen, wenn dies geboten ist, um den Verurteilten vor einem Rückfall zu bewahren.
 (4) Der Aufschub ist zu widerrufen und die Freiheitsstrafe zu vollziehen:
@@ -193,6 +193,11 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 - 1. im Beschwerdeverfahren außer dem Fall der Z 2 das AVG mit Ausnahme der §§ 2 bis 4, 12, 38, 40 bis 44g, 51, 55, 57, 63 bis 66 Abs. 1 und Abs. 3, 67a bis 67g, 73 Abs. 2 und 3 und 75 bis 80,
 - 2. im Beschwerdeverfahren wegen eines Ordnungsstraferkenntnisses das AVG in dem in Z 1 genannten Umfang mit Ausnahme des § 11, sowie die §§ 1 bis 8, 19, 19a, 22, 25, 31, 32, 38, 44a Z 1 bis 3 und 5, 51 Abs. 6, 52 und 64 bis 66 VStG.
 
+## § 11h
+<!-- {"label":"§ 11h","id":"NOR40050433","since":"2004-05-01"} -->
+
+§ 11h. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, und des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, jeweils in der geltenden Fassung, über die Entscheidungsdokumentation Justiz und die allgemeine Zugänglichkeit von Entscheidungen auch auf rechtskräftige Entscheidungen der Vollzugskammern, soweit sie von allgemeinem, über den Einzelfall hinausgehenden Interesse sind, sinngemäß anzuwenden.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40014471","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
@@ -251,17 +256,20 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (2) Wird eine Person, die sich in polizeilichem Gewahrsam befindet, einer Justizanstalt überstellt (eingeliefert), dann sind von der Sicherheitsbehörde gemäß Abs. 1 alle Daten an die Justizanstalt zu übermitteln, die dort zum Vollzug benötigt werden.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR40007682","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 15c","id":"NOR40050434","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 **Löschung von Daten**
-§ 15c. (1) Die Daten sind mit Ausnahme der in Abs. 2 angeführten nach Ablauf von zwei Jahren ab jenem Zeitpunkt zu löschen, ab dem
-- 1. bei Strafgefangenen die Tilgung nach dem Tilgungsgesetz, BGBl. Nr. 68/1972, eingetreten ist;
-- 2. bei Untersuchungshäftlingen eine Mitteilung über eine verfahrensbeendende Entscheidung in der Justizanstalt eingelangt ist, die eine Evidenthaltung der Daten entbehrlich macht;
-- 3. bei sonstigen Haften die Haft beendet wurde.
-(2) Erst 80 Jahre nach dem im Abs. 1 angeführten Zeitpunkt sind zu löschen:
+§ 15c. (1) Die Daten sind mit Ausnahme der in den Abs. 2 bis 4 angeführten wie folgt zu löschen:
+- 1. bei Untersuchungshäftlingen nach Ablauf von zehn Jahren ab jenem Zeitpunkt, ab dem eine Mitteilung über eine verfahrensbeendende Entscheidung in der Justizanstalt eingelangt ist, die eine Evidenthaltung der Daten entbehrlich macht;
+- 2. bei Strafgefangenen, die zu einer zeitlichen Freiheitsstrafe verurteilt wurden, nach Ablauf von zehn Jahren ab dem Zeitpunkt, zu dem die Haft beendet wurde;
+- 3. bei geistig abnormen Rechtsbrechern nach § 21 Abs. 1 StGB nach Ablauf von achtzehn Jahren ab dem Zeitpunkt, ab dem die Unterbringung beendet wurde;
+- 4. bei sonstigen Haften nach Ablauf von zehn Jahren ab jenem Zeitpunkt, ab dem die Haft beendet wurde.
+(2) Wurden an einer Person mehrere Haften oder Unterbringungen vollzogen, so sind die bis zum Beginn der letzten Anhaltung noch nicht gelöschten Daten gemeinsam mit den Daten aus der letzten Anhaltung erst zu dem Zeitpunkt zu löschen, zu dem die längste Frist zur Löschung von Daten endet.
+(3) Erst 80 Jahre nach den in den vorstehenden Absätzen angeführten Zeitpunkten sind zu löschen:
 - 1. Name, Vorname,
 - 2. Geburtsdatum und Geburtsort sowie
 - 3. Anhaltungsart und Anhaltungszeitraum.
+(4) Daten von Strafgefangenen, die zu einer lebenslangen Freiheitsstrafe verurteilt wurden, sind erst 80 Jahre nach Beendigung der Strafhaft zu löschen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12037083","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1188,7 +1196,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 115. Hat sich ein Strafgefangener durch eine Selbstbeschädigung oder durch eine andere Ordnungswidrigkeit vorsätzlich seiner Arbeitspflicht entzogen, so ist dem Strafgefangenen die wegen dieser Ordnungswidrigkeit im Hausarrest zugebrachte Zeit ganz oder teilweise nicht in die Strafzeit einzurechnen. Hierüber hat das Vollzugsgericht auf Antrag des Anstaltsleiters zu entscheiden (§ 16 Abs. 2 Z. 6).
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40014483","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 116","id":"NOR40050435","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 **Verfahren bei Ordnungswidrigkeiten**
 § 116. (1) Über die Verhängung von Ordnungsstrafen hat unbeschadet der Bestimmung des § 108 die Vollzugsbehörde erster Instanz zu entscheiden. Richtet sich die Ordnungswidrigkeit aber gegen die Person des Anstaltsleiters, so steht die Entscheidung der Vollzugskammer zu. Die Zuständigkeit bleibt auch erhalten, wenn der Strafgefangene während eines anhängigen Ordnungsstrafverfahrens in eine andere Anstalt überstellt wird.
@@ -1197,7 +1205,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (4) Ein Straferkenntnis hat, wenn sich die Ordnungswidrigkeit nicht gegen die Person des Anstaltsleiters gerichtet hat, dieser, sonst sein Stellvertreter dem Strafgefangenen zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer Beschwerde (§ 120) zu belehren. Auf sein Verlangen ist ihm eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Der wesentliche Inhalt des Erkenntnisses ist in den Personalakten des Strafgefangenen ersichtlich zu machen.
 (5) Ist ein Strafgefangener der deutschen Sprache nicht hinreichend mächtig, so ist ihm im Ordnungsstrafverfahren die erforderliche Übersetzungshilfe zu leisten.
 (6) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, sind Strafen unverzüglich zu vollziehen. Ist an einem Strafgefangenen die Strafe des Hausarrestes vollzogen worden, so darf eine solche Strafe an ihm erst wieder nach Verstreichen eines der Dauer des vollzogenen Hausarrestes entsprechenden Zeitraumes vollzogen werden.
-(7) Die erkennende Behörde (Abs. 1) kann die im § 109 Z. 2, 3 und 5 angeführten Strafen ganz oder teilweise unbedingt oder unter Bestimmung einer Probezeit von einem bis zu sechs Monaten bedingt nachsehen, mildern oder mildernd umwandeln, wenn dies bei Berücksichtigung aller Umstände zweckmäßiger ist als der Vollzug oder weitere Vollzug der verhängten Strafe. Die Probezeit endet spätestens mit der Entlassung aus der Strafhaft. Wird der Strafgefangene innerhalb der Probezeit wegen einer weiteren Ordnungswidrigkeit schuldig erkannt, so ist die bedingte Nachsicht nach Anhörung des Strafgefangenen zu widerrufen und die Strafe zu vollziehen, sofern es nicht aus besonderen Gründen zweckmäßig erscheint, trotzdem von einem Widerruf abzusehen. Wegen einer in der Probezeit begangenen Ordnungswidrigkeit kann der Widerruf auch noch binnen sechs Wochen nach Ablauf der Probezeit stattfinden.
+(7) Die erkennende Behörde (Abs. 1) kann die im § 109 Z 2 bis 5 angeführten Strafen ganz oder teilweise unbedingt oder unter Bestimmung einer Probezeit von einem bis zu sechs Monaten bedingt nachsehen, mildern oder mildernd umwandeln, wenn dies bei Berücksichtigung aller Umstände zweckmäßiger ist als der Vollzug oder weitere Vollzug der verhängten Strafe. Die Probezeit endet spätestens mit der Entlassung aus der Strafhaft. Wird der Strafgefangene innerhalb der Probezeit wegen einer weiteren Ordnungswidrigkeit schuldig erkannt, so ist die bedingte Nachsicht nach Anhörung des Strafgefangenen zu widerrufen und die Strafe zu vollziehen, sofern es nicht aus besonderen Gründen zweckmäßig erscheint, trotzdem von einem Widerruf abzusehen. Wegen einer in der Probezeit begangenen Ordnungswidrigkeit kann der Widerruf auch noch binnen sechs Wochen nach Ablauf der Probezeit stattfinden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12028279","since":"1970-01-01"} -->
