@@ -25,14 +25,14 @@ Aufnahme in das Dienstverhältnis.
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12107788","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 2","id":"NOR40010324","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Aufnahmeerfordernisse
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
 - 1. die österreichische Staatsbürgerschaft;
 - 2. die volle Handlungsfähigkeit;
 - 3. die uneingeschränkte persönliche, geistige und fachliche Eignung sowie die körperliche Eignung für den Richterberuf;
-  - 4. a) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
+  - 4. a) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - b) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
 und
 - 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von neun Monaten.
@@ -166,7 +166,7 @@ Einrechnung in den Ausbildungsdienst.
 § 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist. Im Einrechnungsbescheid ist festzustellen, ob, welche und in welchem Umfang im § 9 Abs. 2 aufgezählte Ausbildungsstationen ersetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12103644","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 16","id":"NOR40010325","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Richteramtsprüfung.
 § 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
@@ -182,7 +182,7 @@ Richteramtsprüfung.
 - 7. das Dienstrecht der Richter unter Berücksichtigung der Grundzüge des Dienstrechtes der anderen Bundesbediensteten;
 - 8. Verfahrensleitung und Verhandlungsführung durch den Richter sowie Gestaltung richterlicher Entscheidungen.
 (5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
-(6) Hat der Kandidat das Doktorat der Rechtswissenschaften nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Prüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien.
+(6) Hat der Kandidat das Doktorat der Rechtswissenschaften nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Prüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12103645","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -261,7 +261,7 @@ Erste und spätere Planstelle.
 (4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder des Dienstgerichtes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12107790","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 26","id":"NOR40010326","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Ernennungserfordernisse.
 § 26. (1) Zum Richter kann nur ernannt werden, wer
@@ -269,7 +269,7 @@ Ernennungserfordernisse.
 - 2. die Richteramtsprüfung bestanden hat und
 - 3. eine insgesamt vierjährige Rechtspraxis, davon zumindest ein Jahr im richterlichen Vorbereitungsdienst zurückgelegt hat.
 Die restliche Zeit der Rechtspraxis kann in jeder der im § 15 genannten Verwendungen zurückgelegt worden sein. Bei der Berechnung der Dauer der außerhalb des Ausbildungsdienstes zurückgelegten Rechtspraxis ist § 13 anzuwenden.
-(2) Die ordentlichen Professoren der rechtswissenschaftlichen Fakultät einer inländischen Universität, die für die im § 16 Abs. 4 Z. 1 bis 4 angeführten Fächer ernannt sind, können auch ohne die Erfordernisse nach Abs. 1 zu Richtern ernannt werden.
+(2) Universitätsprofessoren der rechtswissenschaftlichen Fakultät einer inländischen Universität, die für die im § 16 Abs. 4 Z 1 bis 4 angeführten Fächer ernannt sind, können auch ohne die Erfordernisse nach Abs. 1 zu Richtern ernannt werden.
 (3) Vom Erfordernis der einjährigen Rechtspraxis im richterlichen Vorbereitungsdienst nach Abs. 1 Z 3 kann der Bundesminister für Justiz Nachsicht erteilen, wenn kein gleichwertiger Mitbewerber aufgetreten ist, der die Ernennungserfordernisse erfüllt.
 
 ## § 27
@@ -2006,7 +2006,7 @@ in der Gehaltsstufe 16 ............................. 624 S.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40002041","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 173","id":"NOR40010336","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
