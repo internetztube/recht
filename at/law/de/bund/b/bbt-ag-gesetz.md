@@ -45,6 +45,15 @@ language_status: "official"
 **Beteiligung des Landes Tirol**
 § 5. Der Bundesminister für Verkehr, Innovation und Technologie wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, dem Land Tirol 50 vH der Aktien an der BBT AG zu veräußern.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40071759","since":"2005-01-01","amended_by":"BGBl. I Nr. 163/2005"} -->
+
+**Erforderliche Mittel**
+§ 6. (1) Der Bundesminister für Verkehr, Innovation und Technologie leistet für den Bund im Einvernehmen mit dem Bundesminister für Finanzen für die Planung des Brenner Basistunnels oder von Teilen desselben im Rahmen der vorbereitenden Arbeiten zur Realisierung des gemeinsamen Teils des Tunnels (Studien, Erkundungen, Untersuchungen) Zuschüsse an die Galleria di Base del Brennero Brenner Basistunnel BBT SE, wenn
+- 1. deren Durchführung nach den vorgegebenen verkehrspolitischen Grundsätzen insbesondere den gemeinschaftlichen Leitlinien für den Ausbau eines transeuropäischen Verkehrsnetzes, des Generalverkehrsplanes oder zwischenstaatlichen Vereinbarungen geboten ist, und
+- 2. dies im Interesse insbesondere einer wirtschaftlichen und zügigen Durchführung liegt.
+(2) Die BBT AG hat dem Bundesminister für Verkehr, Innovation und Technologie für den Brenner Basistunnel oder von Teilen desselben von sich aus oder über Anforderung des Bundesministers für Verkehr, Innovation und Technologie alle für eine Investitionsentscheidung erforderlichen Unterlagen, soweit zweckmäßig und zutreffend, insbesondere eine genaue Beschreibung des Projektes, Kapazitätsanalysen und Prognosen über die erwarteten Verkehrszuwächse, ferner einen Zeitplan mit projektsbezogenen Planungs- und Baufortschritten sowie eine Kostenschätzung, eine Kosten-Nutzen-Analyse, ein Betriebsprogramm und eine Darstellung der mit dem Vorhaben erzielbaren Qualität der Schieneninfrastruktur vorzulegen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40054183","since":"2004-07-28"} -->
 
@@ -52,10 +61,10 @@ language_status: "official"
 § 7. Mit Rechtswirksamkeit des angeordneten Spaltungsvorganges (§ 4) gelten für die BBT AG im Zusammenhang mit der Planung des Brenner Basistunnels sinngemäß die Bestimmungen des Bundesgesetzes zur Errichtung einer „Brenner Eisenbahn GmbH“, BGBl. Nr. 502/1995, mit Ausnahme des § 7 und mit Ausnahme des § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2004.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40054184","since":"2004-07-28"} -->
+<!-- {"label":"§ 8","id":"NOR40071760","since":"2005-01-01","amended_by":"BGBl. I Nr. 163/2005"} -->
 
 **Abgabenrechtliche Begünstigungen**
-§ 8. Die BBT AG ist hinsichtlich aller mit dem Spaltungsvorgang und dem Verschmelzungsvorgang zur Errichtung der im § 3 Abs. 1 angeführten Europäischen Aktiengesellschaft in Zusammenhang stehenden Rechtsakten und Vermögensübertragungen von den Bundesverwaltungsabgaben und den Gerichts- und Justizverwaltungsabgaben befreit.
+§ 8. Die BBT AG ist hinsichtlich aller mit dem Spaltungsvorgang und dem Verschmelzungsvorgang zur Errichtung der im § 3 Abs. 1 angeführten Europäischen Aktiengesellschaft in Zusammenhang stehenden Rechtsakten und Vermögensübertragungen von den Bundesverwaltungsabgaben und den Gerichts- und Justizverwaltungsabgaben befreit. Rechtsvorgänge gemäß § 2 Kapitalverkehrsteuergesetz bei der Galleria di Base del Brennero Brenner Basistunnel BBT SE sind von der Gesellschaftsteuer befreit.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40054185","since":"2004-07-28"} -->
