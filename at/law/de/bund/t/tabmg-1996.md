@@ -41,7 +41,7 @@ language_status: "official"
 (5) Kann die Abgabe von Tabakerzeugnissen unter Freilassung von der Tabaksteuer erfolgen, dürfen solche Tabakerzeugnisse im Rahmen der diplomatischen und berufskonsularischen Beziehungen und zur Durchführung zwischenstaatlicher Verträge sowie auf Flughäfen, in Flugzeugen und auf Donauschiffen an Reisende und als Bordvorrat abgegeben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40034630","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40043957","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **2. Großhandel mit Tabakerzeugnissen**
 **Bewilligung zum Großhandel**
@@ -49,7 +49,7 @@ language_status: "official"
 (2) Die Bewilligung zum Großhandel mit Tabakerzeugnissen ist nur Personen oder Personenvereinigungen zu erteilen, die
 - 1. ihren Sitz oder Hauptwohnsitz in einem EWR-Vertragsstaat haben,
 - 2. gemäß § 13 Abs. 2 oder § 19 des Tabaksteuergesetzes 1995 berechtigt sind, Tabakerzeugnisse unter Steueraussetzung zu lagern oder zu beziehen, es sei denn, es werden ausschließlich Kau- oder Schnupftabake gehandelt,
-- 3. eine Gewerbeberechtigung zur Ausübung des Handelsgewerbes gemäß § 124 Z 10 der Gewerbeordnung 1994, BGBl. Nr. 194, besitzen,
+- 3. eine Gewerbeberechtigung zur Ausübung des Handelsgewerbes gemäß § 5 der Gewerbeordnung 1994, besitzen,
 - 4. nicht Tabaktrafikanten sind und weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sind, das eine Tabaktrafik führt,
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 186/1998)
 - 6. Geschäfts- und Lieferbedingungen gemäß § 10 Abs. 1 und 2 festgelegt haben.
@@ -242,12 +242,12 @@ wenn nach Art und Umfang dieser Tätigkeiten der Charakter eines Tabakfachgesch�
 (4) Andere Tabaktrafiken als Tabakfachgeschäfte gelten als Tabakverkaufsstellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12054705","since":"1996-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40043958","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Neuerrichtung und Verlegung von Tabaktrafiken**
 § 24. (1) Eine Tabaktrafik darf an einem Standort, an dem bisher noch kein solches Geschäft bestand, nur dann errichtet werden, wenn hiefür ein dringender Bedarf besteht und eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabaktrafiken ausgeschlossen erscheint.
 (2) Eine Tabaktrafik darf an einen anderen Standort innerhalb ihres Einzugsgebietes verlegt werden, wenn eine nicht zumutbare Schmälerung des Ertrages benachbarter Tabaktrafiken ausgeschlossen erscheint.
-(3) Vor der Zulassung einer Neuerrichtung, bei einer Standortverlegung vor der entsprechenden Änderung des Bestellungsvertrages, ist von der Monopolverwaltung GmbH ein Gutachten des Landesgremiums der Tabaktrafikanten einzuholen. Spricht sich das Landesgremium gegen die Neuerrichtung oder die Standortverlegung aus, hat die Monopolverwaltung GmbH das Gutachten des Neuerrichtungsbeirates einzuholen. Vor Abgabe des Gutachtens dieses Beirates darf die Neuerrichtung oder die Standortverlegung nicht vorgenommen werden.
+(3) Vor der Zulassung einer Neuerrichtung, bei einer Standortverlegung vor der entsprechenden Änderung des Bestellungsvertrages, ist von der Monopolverwaltung GmbH ein Gutachten des Landesgremiums der Tabaktrafikanten einzuholen. Spricht sich das Landesgremium gegen die Neuerrichtung oder die Standortverlegung aus, kann die Monopolverwaltung GmbH ein Gutachten des Neuerrichtungsbeirates einholen. Vor Abgabe des Gutachtens dieses Beirates darf die Neuerrichtung oder die Standortverlegung nicht vorgenommen werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12054706","since":"1996-01-01"} -->
@@ -455,7 +455,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12054718","since":"1996-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40043959","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -474,7 +474,7 @@ des Nettopreises.
 - 4. Pfeifentabak 30%,
 - 5. andere Tabakerzeugnisse 22%
 des Nettopreises.
-(5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als jene Spanne, die sich bei der niedrigsten Preisklasse mit einem Marktanteil von mehr als 5% ergibt.
+(5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als jene Spanne, die sich bei der niedrigsten Preisklasse mit einem Marktanteil von mehr als 10% ergibt. Hinsichtlich der Kriterien zur Ermittlung dieser Preisklasse finden die Bestimmungen der Preisklassenfeststellungsverordnung, BGBl. II Nr. 225/2003, sinngemäß Anwendung.
 (6) Der Bundesminister für Finanzen hat jährlich nach Vorliegen der Meldungen für ein Kalenderjahr gemäß § 11 Abs. 1 im Amtsblatt zur Wiener Zeitung jene Preisklasse kundzumachen, die der Berechnung der Mindesthandelsspanne gemäß Abs. 5 zugrunde zu legen ist. Die neue Mindesthandelsspanne gilt jeweils ab dem der Kundmachung zweitfolgenden Monatsersten.
 
 ## § 39
@@ -486,10 +486,10 @@ des Nettopreises.
 (3) Inhabern von Tabakverkaufsstellen ist jede andere Form der Werbung für Tabakerzeugnisse und für ihr Unternehmen, soweit sie den Verkauf von Tabakerzeugnissen betrifft, untersagt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40013811","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 40","id":"NOR40043960","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Verkauf von Tabakerzeugnissen in Gaststätten**
-§ 40. (1) Inhaber einer Gewerbeberechtigung zur Ausübung des Gastgewerbes gemäß § 142 Abs. 1 der Gewerbeordnung 1994 oder zur Ausübung der Tätigkeit gemäß § 143 Z 6, 7 oder 8 der Gewerbeordnung 1994, die keine mit diesen Gewerben in Verbindung stehende Tabaktrafik führen, sind berechtigt, Tabakerzeugnisse, die sie in einer Tabaktrafik zu den Kleinverkaufspreisen eingekauft haben, innerhalb ihrer Betriebsräume, einschließlich der Gastgärten, an ihre Gäste zu verkaufen; für den Verkauf können auch Automaten verwendet werden. Das gleiche gilt für die zur Ausübung des Buschenschankes im Sinne der Begriffsbestimmungen des § 2 Abs. 9 der Gewerbeordnung 1994 Berechtigten für die Dauer des Ausschankes.
+§ 40. (1) Inhaber einer Gewerbeberechtigung zur Ausübung des Gastgewerbes gemäß § 111 Abs. 1 der Gewerbeordnung 1994 oder zur Ausübung der Tätigkeit gemäß § 111 Abs. 2 Z 2, 3, 4 oder 5 der Gewerbeordnung 1994, die keine mit diesen Gewerben in Verbindung stehende Tabaktrafik führen, sind berechtigt, Tabakerzeugnisse, die sie in einer Tabaktrafik zu den Kleinverkaufspreisen eingekauft haben, innerhalb ihrer Betriebsräume, einschließlich der Gastgärten, an ihre Gäste zu verkaufen; für den Verkauf können auch Automaten verwendet werden. Das gleiche gilt für die zur Ausübung des Buschenschankes im Sinne der Begriffsbestimmungen des § 2 Abs. 9 der Gewerbeordnung 1994 Berechtigten für die Dauer des Ausschankes.
 (2) Wird eine der im Abs. 1 angeführten gastgewerblichen Tätigkeiten am selben Standort neben anderen Gewerben ausgeübt, so gilt Abs. 1 nur, wenn die Betriebsräume, in denen die gastgewerblichen Dienstleistungen erbracht werden, den Charakter eines Gastgewerbebetriebes aufweisen.
 (3) Die im Abs. 1 bezeichneten Personen dürfen die Tabakerzeugnisse nur zu Preisen verkaufen, die um mindestens zehn Prozent über den Kleinverkaufspreisen liegen.
 
