@@ -36,7 +36,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12044897","since":"1968-02-01","amended_by":"BGBl. Nr. 44/1968"} -->
+<!-- {"label":"§ 4","id":"NOR12049458","since":"1988-07-01"} -->
 
 **§ 4. Ausnahmen von der Besteuerung.**
 (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -49,7 +49,8 @@ language_status: "official"
 - 5. für eine Versicherung von Vieh aus kleinen Viehhaltungen, wenn die Versicherungssumme 50.000 S nicht übersteigt;
 - 6. für eine Versicherung von Vieh bei einem kleinen Viehversicherungsverein;
 - 7. für Feuerversicherungen durch bäuerliche Brandschadenunterstützungsvereine, die vorwiegend die Gewährung von Sachleistungen zum Gegenstand haben;
-- 8. für eine Rückversicherung.
+- 8. für eine Rückversicherung;
+- 9. für Versicherungen, die die Kammern der gewerblichen Wirtschaft und sonstige Kammern der selbständig Erwerbstätigen für die gesetzlich oder kollektivvertraglich geregelten Abfertigungsansprüche der Dienstnehmer ihrer Mitglieder eingehen, soweit die Kammern hinsichtlich dieser Abfertigungsansprüche gegenüber ihren Mitgliedern selbst Versicherer sind.
 (2) Von der Besteuerung ausgenommen ist ferner die Zahlung des Versicherungsentgeltes unmittelbar an einen ausländischen Versicherer durch eine in Österreich beglaubigte diplomatische oder konsularische Vertretung oder durch die Mitglieder oder das sonstige Personal dieser Vertretung, sofern diese Personen Angehörige des Entsendestaates sind und entweder der inländischen Gerichtsbarkeit nicht unterliegen oder als Berufsbeamte außerhalb ihres Amtes in Österreich keine Erwerbstätigkeit ausüben. Die Steuer wird jedoch erhoben, wenn das Versicherungsentgelt an einen inländischen Bevollmächtigten des ausländischen Versicherers gezahlt wird.
 
 ## § 5
