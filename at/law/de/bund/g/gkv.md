@@ -289,15 +289,16 @@ language_status: "official"
 (8) Die verbleibenden Holzmengen und Holzwerkstoffmengen bilden die Fertigmenge. Überschreitet der Anteil an Buchen- oder Eichenholz 10% des Volumens der Fertigmenge, liegt Buchen- oder Eichenholz in erheblichem Umfang vor, es gilt daher das Umluftverbot.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40020047","since":"2001-10-01"} -->
+<!-- {"label":"§ 21","id":"NOR40040063","since":"2003-03-19","amended_by":"BGBl. II Nr. 184/2003"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
 § 21. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
 - 1. die in § 110 Abs. 5 ASchG genannte Verlautbarung von Grenzwerten,
-- 2. der gemäß § 106 Abs. 3 Z 6 ASchG als Bundesgesetz geltende letzte Satz des § 16 Abs. 5 der Allgemeinen Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, idF 450/1994.
+- 2. der gemäß § 110 Abs. 8 ASchG als Bundesgesetz geltende letzte Satz des § 16 Abs. 5 der Allgemeinen Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, idF 450/1994.
 (2) Gemäß § 114 Abs. 3 ASchG wird festgestellt, dass § 71 Abs. 2 ASchG hinsichtlich der Verwendung eindeutig krebserzeugender Arbeitsstoffe gleichzeitig mit dieser Verordnung in Kraft tritt.
 (3) Diese Verordnung tritt mit dem dritten auf ihre Kundmachung folgenden Monatsersten in Kraft.
+(4) Der Titel der Verordnung sowie die Anhänge I/2003, II/2003 und III/2003 in der Fassung BGBl. II Nr. 184/2002 treten mit dem sechsten auf ihre Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40020048","since":"2001-10-01"} -->
