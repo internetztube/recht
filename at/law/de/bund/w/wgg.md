@@ -68,6 +68,24 @@ language_status: "official"
 **Aufsichtsrat**
 § 12. Gemeinnützige Bauvereinigungen müssen, sofern nicht schon in anderen Rechtsvorschriften die Einrichtung eines Aufsichtsrates vorgesehen ist, einen aus mindestens drei Mitgliedern bestehenden Aufsichtsrat haben.
 
+## Art. 1 § 18
+<!-- {"label":"Art. 1 § 18","id":"NOR12148588","since":"1980-01-01"} -->
+
+**Zwingende Vertragsbestimmungen**
+§ 18. In Verträgen im Sinne des § 13 Abs. 1 sind die zu erbringenden Grund- und Baukosten getrennt anzuführen und Berechnungsgrundlagen (Preisbasis) aufzunehmen, die nicht länger als ein Jahr, gerechnet vom Vertragsabschluß, zurückliegen und die, sofern mit der Bauführung nicht innerhalb eines Jahres begonnen wird, mit Baubeginn entsprechend berichtigt werden. Ferner sind in den Miet- und sonstigen Nutzungsverträgen der in § 17 Abs. 4 erster Satz angeführte Zeitpunkt sowie jene Beträge anzuführen, die im Zusammenhang mit dem erstmaligen Bezug des Miet- oder sonstigen Nutzungsgegenstandes als Grund- und Baukostenbeiträge zu leisten waren oder sind.
+
+## Art. 1 § 21
+<!-- {"label":"Art. 1 § 21","id":"NOR12148591","since":"1980-01-01"} -->
+
+**Rechtsunwirksame Vereinbarungen**
+§ 21. (1) Vereinbarungen einer Bauvereinigung mit einem Mieter, sonstigen Nutzungsberechtigten oder Erwerber einer Liegenschaft (Liegenschaftsanteiles) sind insoweit rechtsunwirksam, als sie
+- 1. zum Nachteil des Vertragspartners der Bauvereinigung von den Bestimmungen der §§ 14 bis 20 und 22 abweichen,
+- 2. die dem Erwerber eines Siedlungshauses nach den §§ 918 bis 921, 932 und 934 ABGB zustehenden Rechte beschränken,
+- 3. anläßlich der Übertragung eines Siedlungshauses die Unkündbarkeit von Verwaltungsverträgen für eine fünf Jahre übersteigende Frist vorsehen oder
+- 4. Vereinbarungen vorsehen, die geeignet sind, die dem Eigentümer eines Siedlungshauses zustehenden Nutzungs- und Verfügungsrechte aufzuheben oder zu beschränken, wie insbesondere Vereinbarungen über Vor- und Wiederkaufsrechte.
+(2) Die Bauvereinigung ist verpflichtet, im Falle der Übertragung des Eigentums an einem Siedlungshaus ohne Verzug, längstens jedoch innerhalb eines Jahres nach Erteilung der Benützungsbewilligung, bei allfälligem früheren Beziehen nach diesem Zeitpunkt, die zur Einverleibung des Eigentumsrechtes erforderlichen Anträge zu stellen und die hiefür notwendigen Urkunden zu errichten, sofern nicht sonstige gesetzliche Vorschriften entgegenstehen.
+(3) Ist die Bauvereinigung mit der Stellung der Anträge oder Errichtung der Urkunden nach Abs. 2 säumig, so kann der Erwerber eines Siedlungshauses die Bauvereinigung auf die Einwilligung in die Einverleibung seines Eigentumsrechtes bei dem Bezirksgericht klagen, in dessen Sprengel das Siedlungshaus gelegen ist. Auf dieses Verfahren finden die Bestimmungen der Jurisdiktionsnorm, RGBl. Nr. 111/1895, insbesondere deren § 60 Abs. 2, und die Zivilprozeßordnung, RGBl. Nr. 113/1895, mit der Maßgabe Anwendung, daß § 25 Abs. 2 und 3 des Wohnungseigentumsgesetzes 1975, BGBl. Nr. 417, sinngemäß gilt.
+
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR12148594","since":"1979-03-31"} -->
 
@@ -141,6 +159,12 @@ language_status: "official"
 - 5. § 9 Abs. 1 des Bundesgesetzes vom 3. August 1934, BGBl. II Nr. 195, womit Vorschriften für Erwerbs- und Wirtschaftsgenossenschaften erlassen werden (Genossenschaftsnovelle 1934);
 - 6. § 15 Abs. 2 des Bundesgesetzes vom 15. April 1921, BGBl. Nr. 252, betreffend die Ausgestaltung des Staatlichen Wohnungsfürsorgefonds zu einem Bundes-Wohn- und Siedlungsfonds, hinsichtlich der Ausnahme von den Kündigungsbeschränkungen nach den Bestimmungen der §§ 19 bis 23 des Mietengesetzes.
 (2) Wenn in Bundesgesetzen auf Vorschriften verwiesen wird, die gemäß Abs. 1 ihre Gültigkeit verlieren, so treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes; dies gilt nicht für den Bereich des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12148612","since":"1980-01-01"} -->
+
+**ARTIKEL II**
+(Anm.: Änderung des Wohnbauförderungsgesetzes 1968, BGBl. Nr. 280/1967)
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12148613","since":"1979-03-31"} -->
