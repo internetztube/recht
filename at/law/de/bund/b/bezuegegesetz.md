@@ -94,17 +94,27 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12013330","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12015406","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
-(2) Der monatliche Pensionsbeitrag beträgt für die Mitglieder des Nationalrates und des Bundesrates 13 vH, für die übrigen im § 1 Abs. 1 genannten Organe 16 vH des Bezuges und der Sonderzahlungen.
-(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß § 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
-- 1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 5%,
-- 2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5%,
-- 3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6%,
-- 4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5%,
-- 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 7%,
-- 6. für Zeiten vom 1. Dezember 1990 an 13%
+(2) Der monatliche Pensionsbeitrag beträgt für
+1. die Mitglieder des Nationalrates und des Bundesrates
+a) für Zeiten bis zum Ablauf des 31. Dezember 1995 ...... 13%,
+b) für Zeiten ab dem 1. Jänner 1996 ..................... 14,5%,
+2. die übrigen im § 1 Abs. 1 genannten Organe
+a) für Zeiten bis zum Ablauf des 31. Dezember 1995 ...... 16%,
+b) für Zeiten ab dem 1. Jänner 1996 ..................... 17,5%,
+des Bezuges und der Sonderzahlungen.
+(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
+§ 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu
+leisten. Dieser beträgt
+1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 ..... 5%,
+2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 ..... 5,5%,
+3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 ..... 6%,
+4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 ..... 6,5%,
+5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 ..... 7%,
+6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13%,
+7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 
 ## Art. 2 § 13
@@ -143,10 +153,10 @@ höchste dieser Leistungen betraglich übersteigt. Der erste Satz ist nicht anzu
 (12) Für eine spätere Berechnung eines Anspruches nach den Abs. 7 bis 11 sind die zum Vergleich heranzuziehenden Leistungen nach den Abs. 1, 2 oder 3, die das oberste Organ früher erhalten hat, gemäß Abs. 6a zurückbezahlt hat oder - wenn Abs. 6 nicht anzuwenden gewesen wäre - erhalten hätte sowie nach vergleichbaren landesrechtlichen Vorschriften oder als Mitglied des Europäischen Parlaments oder als Mitglied der Kommission der Europäischen Union von diesen erhaltene Leistungen mit dem Aufwertungsfaktor zu berücksichtigen, um den sich seither die Höhe des Gehaltes eines Bundesbeamten des Dienststandes der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6 geändert hat.
 
 ## Art. 3 § 15
-<!-- {"label":"Art. 3 § 15","id":"NOR12013331","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
+<!-- {"label":"Art. 3 § 15","id":"NOR12015408","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-Artikel III
-§ 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt. Dies gilt jedoch nicht für die Anwendung des § 2 (ausgenommen Abs. 3) und des § 8 Abs. 2.
+**Artikel III**
+§ 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt. Dies gilt jedoch nicht für die Anwendung des § 2 (ausgenommen Abs. 3) und des § 8 Abs. 2 sowie für die Berechnung der ruhebezugsfähigen Gesamtdienstzeit oder der der Bemessung des Ruhe- oder Versorgungsbezuges zugrundezulegenden Funktionsdauer.
 
 ## Art. 3 § 16
 <!-- {"label":"Art. 3 § 16","id":"NOR12015409","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -284,17 +294,24 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 § 23f. Auf die Ermittlung der Höhe der Sonderzahlung ist § 3 Abs. 3 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## Art. 3 § 23g
-<!-- {"label":"Art. 3 § 23g","id":"NOR12015320","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 3 § 23g","id":"NOR12015411","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 23g. (1) Die Mitglieder des Europäischen Parlaments haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
-(2) Der monatliche Pensionsbeitrag für die Mitglieder des Europäischen Parlaments beträgt 13% des Bezuges und der Sonderzahlungen.
-(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß § 44b Abs. 2 Z 3 eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
-- 1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 5%,
-- 2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5%,
-- 3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6%,
-- 4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5%,
-- 5. für Zeiten vom 1. Jänner 1981 bis 3O. November 1990 7%,
-- 6. für Zeiten ab 1. Dezember 1990 13%
+(2) Der monatliche Pensionsbeitrag für die Mitglieder des
+Europäischen Parlaments beträgt
+1. für Zeiten bis zum Ablauf des 31. Dezember 1995 ......... 13 %,
+2. für Zeiten ab dem 1. Jänner 1996 ........................ 14,5%,
+des Bezuges und der Sonderzahlungen.
+(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
+§ 44b Abs. 2 Z 3 eingerechnet, so ist nachträglich ein Beitrag zu
+leisten. Dieser beträgt
+1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 ..... 5 %,
+2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 ..... 5,5%,
+3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 ..... 6 %,
+4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 ..... 6,5%,
+5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 ..... 7 %,
+6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13 %,
+7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 
 ## Art. 3 § 23h
@@ -324,7 +341,7 @@ Artikel IV
 (2) Der § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
 
 ## Art. 4 § 25
-<!-- {"label":"Art. 4 § 25","id":"NOR12015413","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 4 § 25","id":"NOR12015414","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 25. (1) Der Ruhebezug wird auf der Grundlage des nachstehend festgelegten Bezuges und der ruhebezugsfähigen Gesamtdienstzeit ermittelt. Bei der Ermittlung ist von dem Bezug auszugehen, der sich unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen sowie einer allfälligen Amtszulage (§§ 3, 4 und 8 Abs. 1) ergibt. Eine Amtszulage ist bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie bei Mitgliedern des Bundesrates mindestens ein Jahr, bei Mitgliedern des Nationalrates mindestens drei Jahre während der ruhebezugsfähigen Gesamtdienstzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen. Hat ein Mitglied des Bundesrates früher auch dem Nationalrat angehört, dann bildet der Bezug eines Mitgliedes des Nationalrates die Ermittlungsgrundlage, jedoch ohne Hinzurechnung einer allfälligen Amtszulage.
 (2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
@@ -341,10 +358,12 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (6) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung der Bestimmungen des § 6 Abs. 3 des Pensionsgesetzes 1965 in vollen Jahren auszudrücken.
 
 ## Art. 4 § 26
-<!-- {"label":"Art. 4 § 26","id":"NOR12007573","since":"1972-07-01"} -->
+<!-- {"label":"Art. 4 § 26","id":"NOR12015415","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 26. (1) 80 v. H. des Bezuges nach § 25 Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges.
-(2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtzeit von zehn Jahren 60 v. H. der Bemessungsgrundlage nach Abs. 1. Er erhöht sich für jedes weitere Jahr um 2 v. H. dieser Bemessungsgrundlage.
+(2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtdienstzeit von zehn Jahren 60% der Bemessungsgrundlage nach Abs. 1 und erhöht sich
+- 1. für jedes weitere ruhebezugsfähige Jahr um 2% und
+- 2. für jedes restliche bezugsfähige Monat um 0,167% der Bemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
 (3) Der Ruhebezug darf die Bemessungsgrundlage nach Abs. 1 nicht übersteigen.
 
 ## Art. 4 § 27
@@ -395,9 +414,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 § 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR12015084","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR12015424","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§ 31. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden. § 43 Abs. 2 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß der nach § 32 auszuzahlende Ruhebezug die Bemessungsgrundlage des Todesfallbeitrages bildet.
+§ 31. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 4 § 32
 <!-- {"label":"Art. 4 § 32","id":"NOR12007580","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -448,9 +467,11 @@ Artikel VI
 (3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten und des Vizepräsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
 
 ## Art. 6 § 37
-<!-- {"label":"Art. 6 § 37","id":"NOR12007585","since":"1972-07-01"} -->
+<!-- {"label":"Art. 6 § 37","id":"NOR12015417","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§ 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50 v. H. des Bezuges nach § 35 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 6 v. H. dieses Bezuges. Der Ruhebezug darf 80 v. H. des Bezuges nach § 35 Abs. 2 nicht übersteigen.
+§ 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50% des Bezuges nach § 35 Abs. 2 und erhöht sich
+- 1. für jedes weitere Jahr der Funktionsdauer um 6% und
+- 2. für jedes restliche Monat der Funktionsdauer um 0,5% dieses Bezuges. Der Ruhebezug darf 80% des Bezuges nach § 35 Abs. 2 nicht übersteigen.
 
 ## Art. 6 § 38
 <!-- {"label":"Art. 6 § 38","id":"NOR12015328","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -503,10 +524,10 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 38 mit der Maßgabe anzuwenden, daß bei der im § 38 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 35 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## Art. 6 § 44
-<!-- {"label":"Art. 6 § 44","id":"NOR12015088","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 6 § 44","id":"NOR12015425","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20 Abs. 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 anzuwenden.
-(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
+(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
 
 ## Art. 6 § 44a
 <!-- {"label":"Art. 6 § 44a","id":"NOR12015331","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -516,7 +537,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) § 8 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
 
 ## Art. 6 § 44b
-<!-- {"label":"Art. 6 § 44b","id":"NOR12015419","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 6 § 44b","id":"NOR12015420","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 44b. (1) Der Ruhebezug wird auf der Grundlage des nachstehend festgelegten Bezuges und der ruhebezugsfähigen Gesamtdienstzeit ermittelt. Bei der Ermittlung ist von dem Bezug auszugehen, der sich unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen ergibt.
 (2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
@@ -531,10 +552,13 @@ Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (5) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung des § 6 Abs. 3 des Pensionsgesetzes 1965 in vollen Jahren auszudrücken.
 
 ## Art. 6 § 44c
-<!-- {"label":"Art. 6 § 44c","id":"NOR12015333","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44c","id":"NOR12015421","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 44c. (1) 80% des Bezuges nach § 44b Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges.
-(2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtzeit von zehn Jahren 60% der Bemessungsgrundlage nach Abs. 1. Er erhöht sich für jedes weitere Jahr um 2% dieser Bemessungsgrundlage.
+(2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtdienstzeit von zehn Jahren 60% der Bemessungsgrundlage nach Abs. 1 und erhöht sich
+- 1. für jedes weitere Jahr der ruhebezugsfähigen Gesamtdienstzeit um 2% und
+- 2. für jedes restliche Monat der ruhebezugsfähigen Gesamtdienstzeit um 0,167%
+der Bemessungsgrundlage.
 (3) Der Ruhebezug darf die Bemessungsgrundlage nach Abs. 1 nicht übersteigen.
 
 ## Art. 6 § 44d
@@ -581,9 +605,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 § 44i. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 6 § 44j
-<!-- {"label":"Art. 6 § 44j","id":"NOR12015341","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44j","id":"NOR12015426","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§ 44j. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden. § 43 Abs. 2 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß der nach § 44k auszuzahlende Ruhebezug die Bemessungsgrundlage des Todesfallbeitrages bildet.
+§ 44j. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 6 § 44k
 <!-- {"label":"Art. 6 § 44k","id":"NOR12015422","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -627,9 +651,10 @@ ABSCHNITT III
 - 5. § 27 Abs. 1 und 3, § 39 Abs. 1 und 3, § 44d Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1996.
 
 ## Art. 7 § 45a
-<!-- {"label":"Art. 7 § 45a","id":"NOR12014552","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§ 45a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese - soweit nicht ausdrücklich anderes angeordnet wird - in ihrer jeweils geltenden Fassung anzuwenden.
+§ 45a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese soweit nicht ausdrücklich anderes angeordnet wird in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Abweichend von Abs. 1 sind die §§ 8 und 20 des Pensionsgesetzes 1965 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
 
 ## Art. 7 § 45b
 <!-- {"label":"Art. 7 § 45b","id":"NOR12014553","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
