@@ -13,13 +13,13 @@ language_status: "official"
 # Entwicklungsprogramm "Unteres Pinka- und Stremtal"
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12002229","since":"1977-07-12"} -->
+<!-- {"label":"§ 1","id":"LBG40000534","since":"2000-04-19","amended_by":"LGBl. Nr. 32/2000"} -->
 
 **Abschnitt I**
 **Allgemeines**
 **§ 1**
 **Planungsraum**
-Der Planungsraum “Unteres Pinka- und Stremtal” umfaßt die Gebiete der Gemeinden Hannersdorf, Kohfidisch und Deutsch Schützen-Eisenberg (politischer Bezirk Oberwart) sowie der Gemeinden Eberau, Heiligenbrunn und Strem (politischer Bezirk Güssing).
+Der Planungsraum „Unteres Pinka- und Stremtal“ umfasst die Gebiete der Gemeinden Hannersdorf, Kohfidisch und Deutsch Schützen-Eisenberg (politischer Bezirk Oberwart) sowie die Gemeinden Bildein, Eberau, Heiligenbrunn, Moschendorf und Strem (politischer Bezirk Güssing).
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12002230","since":"1977-07-12"} -->
@@ -112,17 +112,11 @@ Zur Verwirklichung der im Abschnitt II genannten Zielsetzungen werden die in den
 (5) Für die Ansiedlung von Betrieben mit lokaler Bedeutung ist durch eine entsprechende Widmung Vorsorge zu treffen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12002239","since":"1977-07-12"} -->
+<!-- {"label":"§ 11","id":"LBG40000535","since":"2000-04-19","amended_by":"LGBl. Nr. 32/2000"} -->
 
 **§ 11**
-**Bauland in Weinberggebieten**
-(1) Die Widmung von Bauland in Weinberggebieten hat nur als Dorfgebiet (§ 14 Abs. 3 lit. f und § 14 c des Raumplanungsgesetzes) zu erfolgen.
-(2) Im Dorfgebiet gem. Abs. 1 sind im Flächenwidmungsplan nach Erfordernis und Zweckmäßigkeit Kellerbauzonen (Abs. 3) und Sonderbauzonen (Abs. 4) gesondert auszuweisen.
-(3) Als Kellerbauzone sind solche Flächen auszuweisen, auf denen zwischen bereits bestehenden Weinkellern nur neue Gebäude dieser Art errichtet werden dürfen.
-(4) Als Sonderbauzone sind solche Flächen auszuweisen, auf denen
-- a) Gruppen alter Keller von besonderer geschichtlicher, künstlerischer oder kultureller Qualität bestehen und Neubauten das Erscheinungsbild dieser Gruppen nicht beeinträchtigen dürfen (Erhaltungszone);
-- b) keine oder nur wenige Gebäude unterschiedlicher Art bestehen und daher für Neubauten keine Angleichung an den Bestand erforderlich ist (Neubauzone).
-(5) Die Kellerbauzone und die Sonderbauzone sind im Flächenwidmungsplan mit einer 0,5 mm starken Randlinie mit innerseitig in Abständen angeführten Buchstaben “Ke” bzw. “So” zu kennzeichnen.
+**Bauland Weinberggebieten**
+Die Widmung von Bauland in Weinberggebieten hat nur als Dorfgebiet (§ 14 Abs. 3 lit. b des Raumplanungsgesetzes) bzw. als Baugebiet für Erholungs- oder Fremdenverkehrseinrichtungen (§ 14 Abs. 3 lit. g des Raumplanungsgesetzes) zu erfolgen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12002240","since":"1977-07-12"} -->
@@ -132,18 +126,23 @@ Zur Verwirklichung der im Abschnitt II genannten Zielsetzungen werden die in den
 Im Flächenwidmungsplan sind bereits vor Festlegung der Trassen von Bundes- und Landesstraßen die für den Ausbau von Ortsdurchfahrten bzw. Ortsumfahrungen erforderlichen Flächen von der Bebauung freizuhalten. Desgleichen sind für Weinberggebiete die erforderlichen Erschließungsstraßen und Sammelparkplätze vorzusehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40010310","since":"1991-12-04","amended_by":"LGBl. Nr. 92/1991"} -->
+<!-- {"label":"§ 13","id":"LBG40000536","since":"2000-04-19","amended_by":"LGBl. Nr. 32/2000"} -->
 
 **§ 13**
 **Grünflächen**
-(1) Die Grünflächen in Weinberggebieten sind im Flächenwidmungsplan nach Erfordernis und Zweckmäßigkeit als Kellerzone (Abs. 2), Sonderzonen (Abs. 3), Weinproduktionszonen (Abs. 4) und Bauverbotszonen (Abs. 5) gesondert auszuweisen.
-(2) Als Kellerzone sind solche Flächen auszuweisen, auf denen zwischen bereits bestehenden Weinkellern nur Neu-, Um- und Zubauten von Kellergebäuden, die dem in ortsüblichem Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen, errichtet werden dürfen.
-(3) Als Sonderzone sind solche Flächen auszuweisen, auf denen Gruppen alter Keller von besonderer historischer, künstlerischer oder kultureller Qualität bestehen und nur Neu-, Um- und Zubauten von Kellergebäuden dieser Art, die dem in ortsüblichem Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen, errichtet werden dürfen.
-(4) Für die Beurteilung, ob im Sinne der Abs. 2 und 3 ein landwirtschaftlicher Betrieb ausgeübt wird, ist es nicht maßgeblich, ob der Betrieb auf die Erzielung eines Gewinnes oder eine kostendeckende Wirtschaftsführung ausgerichtet ist.
-(5) Als Weinproduktionszone sind solche Flächen auszuweisen, die im besonderen Maße für den Weinbau geeignet sind und auf denen keine oder nur wenige landwirtschaftliche Betriebsgebäude bestehen. Neu-, Zu- und Umbauten derartiger Gebäude dürfen nur bei unbedingtem Bedarf und betriebswirtschaftlicher Notwendigkeit errichtet werden.
-(6) Als Bauverbotszone sind solche Flächen auszuweisen, die empfindliche Landschaftsteile wie Kuppen, Hänge, weit sichtbare Stellen usw. umfassen und deren Bebauung aus Gründen des Landschaftsschutzes unzulässig ist.
-(7) Die Zonen nach Abs. 2, 3 und 5 sind im Flächenwidmungsplan mit einer 0,5 mm starken Randlinie mit innerseitig in Abständen angefügten Buchstaben “Ke” (Kellerzone). “So” (Sonderzone), “Wp” (Weinproduktionszone) oder “Fr” (Bauverbotszone) zu kennzeichnen.
-(8) Für Erholungs-, Spiel- und Sportzwecke sind ca. 5 m² Fläche pro Einwohner vorzusehen und im Flächenwidmungsplan entsprechend auszuweisen.
+(1) Die Grünflächen in Weinberggebieten sind im Flächenwidmungsplan nach Erfordernis und Zweckmäßigkeit als Kellerzonen (Abs. 2), Sonderzonen (Abs. 3), Weinproduktionszonen (Abs. 4) oder Freihaltezonen (Abs. 5) gesondert auszuweisen.
+(2) Als Kellerzone sind solche Flächen auszuweisen, die für Kellergebäude, die dem im ortsüblichen Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen, bestimmt sind.
+Änderungen an bestehenden Kellergebäuden für eine nachhaltige touristische Nutzung sind auch ohne Führung eines landwirtschaftlichen Betriebes zulässig, soferne der typische Gebietscharakter gewahrt wird.
+Änderungen an bestehenden Kellergebäuden für Freizeit- und Erholungszwecke sind auch ohne Führung eines landwirtschaftlichen Betriebes zulässig, soferne diese geringfügig sind und der typische Gebietscharakter gewahrt wird.
+(3) Als Sonderzone sind solche Flächen auszuweisen, auf denen Gruppen alter Keller von besonderer historischer, künstlerischer oder kultureller Qualität bestehen. Bei dieser Widmung sind Neubauten von Kellergebäuden oder Änderungen bestehender Keller nur zulässig, wenn sie dieser Art entsprechen und einem im ortsüblichen Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen.
+(4) Als Weinproduktionszone sind solche Flächen auszuweisen, die im besonderen Maße für den Weinbau geeignet sind und auf denen keine oder nur wenige Kellergebäude bestehen.
+Neubauten von Kellergebäuden dürfen nur bei Notwendigkeit im Zusammenhang mit der Weinproduktion errichtet werden.
+Änderungen an bestehenden Kellergebäuden für eine nachhaltige touristische Nutzung sind auch ohne Führung eines landwirtschaftlichen Betriebes zulässig, soferne der typische Gebietscharakter gewahrt wird.
+Änderungen an bestehenden Kellergebäuden für Freizeit- und Erholungszwecke sind auch ohne Führung eines landwirtschaftlichen Betriebes zulässig, soferne diese geringfügig sind und der typische Gebietscharakter gewahrt wird.
+(5) Als Freihaltezone sind solche Flächen auszuweisen, die empfindliche Landschaftsteile wie Kuppen, Hänge, weit sichtbare Stellen usw. umfassen und deren Bebauung aus Gründen des Schutzes des Landschaftsbildes unzulässig ist.
+(6) Für die Beurteilung, ob im Sinne der Abs. 2 und 3 ein landwirtschaftlicher Betrieb ausgeübt wird, ist es nicht maßgeblich, ob der Betrieb auf die Erzielung eines Gewinnes oder eine kostendeckende Wirtschaftsführung ausgerichtet ist. Voraussetzung ist aber, dass die Bewirtschaftung von im Eigentum des Bauwerbers stehenden Weingartenflächen im ortsüblichen Ausmaß gegeben ist.
+(7) Die Gemeinden haben innerhalb von 12 Monaten ab Inkrafttreten dieser Verordnung die Grundsätze der Bebauung für die in ihrem Ortsgebiet befindlichen Zonen gemäß Abs. 2, 3 und 4 festzulegen.
+(8) Die Zonen nach Abs. 2, 3, 4 und 5 sind im Flächenwidmungsplan als Grünfläche mit Sondernutzung mit den Buchstaben „Ke“ (Kellerzone), „So“ (Sonderzone), „Wp“ (Weinproduktionszone) oder „Fr “ (Freihaltezone) zu kennzeichnen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG12002242","since":"1977-07-12"} -->
