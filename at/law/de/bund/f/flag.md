@@ -750,14 +750,24 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (10) Die §§ 39e, 46 sowie 51 Abs. 2 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Jänner 1997 in Kraft; in bezug auf die in § 46 genannten Gebietskörperschaften und gemeinnützigen Krankenanstalten ist Abs. 4 Z 1 und 2 entsprechend anzuwenden.
 (11) § 31g in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. August 1997 in Kraft.
 
+## § 50h
+<!-- {"label":"§ 50h","id":"NOR12112144","since":"1996-08-21","amended_by":"BGBl. Nr. 433/1996"} -->
+
+§ 50h. (1) § 39a Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 433/1996 tritt mit 1. Juli 1996 in Kraft.
+(2) § 39f in der Fassung des Bundesgesetzes BGBl. Nr. 433/1996 tritt mit 1. Juli 1996 in Kraft.
+(3) Die §§ 2 Abs. 1 lit. b erster Satz, g und h, 6 Abs. 2 lit. f und g in der Fassung des Bundesgesetzes BGBl. Nr. 433/1996 treten mit 1. Oktober 1996 in Kraft. § 2 Abs. 1 lit. b zweiter bis neunter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 ist letztmalig für das Wintersemester 1996/97 anzuwenden. Die Voraussetzungen für die Gewährung der Familienbeihilfe nach § 2 Abs. 1 lit. b zweiter bis letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 433/1996 sind auf der Basis des vorangegangenen Studienerfolgs erstmals für das Sommersemester 1997 maßgebend.
+(4) § 31a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 31. Juli 1997 außer Kraft.
+(5) Die §§ 31 Abs. 1, 31a Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 433/1996 treten mit 1. August 1997 in Kraft.
+(6) § 39c tritt mit 31. Dezember 1997 mit der Maßgabe außer Kraft, daß Ansprüche auf Vergütung von Einnahmenausfällen, die bis 31. Dezember 1997 entstanden sind, bis 30. April 1998 geltend gemacht werden können. Die Unterlagen, die zur Errechnung des Einnahmenausfalles erforderlich sind, sind bis zur Entlastung durch die Republik Österreich, längstens jedoch bis 31. Dezember 2003 aufzubewahren.
+
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12109801","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 51","id":"NOR12112145","since":"1996-08-21","amended_by":"BGBl. Nr. 433/1996"} -->
 
 § 51. (1) Der Bundesminister für Familie, Jugend und Konsumentenschutz ist in Angelegenheiten des Familienlastenausgleiches auch Abgabenbehörde im Sinne des § 49 Abs. 1 der Bundesabgabenordnung, BGBl. Nr. 194/1961. Bei der sich hieraus ergebenden Anwendung der Bundesabgabenordnung stehen dem Bundesminister für Familie, Jugend und Konsumentenschutz die dem Bundesminister für Finanzen nach der Bundesabgabenordnung obliegenden Befugnisse zu.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 12 Abs. 2 und des § 28, soweit es sich um die Befreiung von den Gerichts- und Justizverwaltungsgebühren handelt, der Bundesminister für Justiz,
 - 2. hinsichtlich des § 30g Abs. 1 der Bundesminister für Unterricht und Kunst, hinsichtlich der Universitäten und Hochschulen der Bundesminister für Wissenschaft und Forschung, hinsichtlich der im § 30a Abs. 1 lit. c genannten Schulen der Bundesminister für Gesundheit und Umweltschutz, jeweils im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
-- 3. hinsichtlich des § 31c Abs. 3 der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
+- 3. hinsichtlich der §§ 31a Abs. 5 und 31c Abs. 3 der Bundesminister für Umwelt, Jugend und Familie im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten,
 - 4. hinsichtlich der §§ 28, 30i Abs. 2, 30q Abs. 2, 31f und 37 Abs. 2, soweit es sich um die Befreiung von den Stempelgebühren handelt, sowie hinsichtlich des § 39 Abs. 5 lit. a, § 45 Abs. 1 zweiter Satz und § 46a Abs. 3 der Bundesminister für Finanzen,
 - 5. hinsichtlich des § 8 Abs. 6, soweit es sich um die Begutachtung durch ein Bundesamt für Soziales und Behindertenwesen handelt, der Bundesminister für Arbeit und Soziales,
 - 6. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
