@@ -13,7 +13,7 @@ language_status: "official"
 # Rechtsanwaltsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40012427","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40022102","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Rechtsanwaltsordnung.
 I. Abschnitt.
@@ -27,7 +27,7 @@ Erfordernisse zur Ausübung der Rechtsanwaltschaft.
 - e) die mit Erfolg zurückgelegte Rechtsanwaltsprüfung;
 - f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von höchstens 36 Halbtagen;
 - g) der Abschluß einer Haftpflichtversicherung nach § 21a.
-(3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum ist der österreichischen Staatsbürgerschaft gleichzuhalten.
+(3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40012428","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
@@ -348,14 +348,14 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß für nötig findet oder wenn es ein Fünftel der Kammermitglieder verlangt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40012469","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 30","id":"NOR40022105","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 30.
 (1) Um die Eintragung in die Liste der Rechtsanwaltsanwärter zu erwirken, ist beim Eintritte in die Praxis bei einem Rechtsanwalte die Anzeige an den Ausschuß unter Nachweisung (Anm.: jetzt: der österreichischen Staatsbürgerschaft) und der Erfüllung der zum Eintritte in die Gerichtspraxis vorgeschriebenen Erfordernisse zu erstatten und wird diese Praxis erst von dem Tage des Einlangens dieser Anzeige gerechnet.
 (2) Ebenso ist jeder Rechtsanwalt verpflichtet, von jedem Austritte eines Candidaten, sowie von jeder einen Monat übersteigenden Verhinderung desselben in Ausübung dieser Praxis die Anzeige an den Ausschuß zu erstatten.
 (3) Die Eintragung in die Liste ist zu verweigern, wenn der Bewerber eine Handlung begangen hat, die ihn des Vertrauens unwürdig macht. Der Ausschuß hat die etwa notwendigen Erhebungen zu pflegen und, wenn die Eintragung verweigert werden soll, den Bewerber vorher einzuvernehmen.
 (4) Gegen die Verweigerung der Eintragung in die Liste der Rechtsanwaltsanwärter, gegen die Löschung aus dieser Liste und gegen die Verweigerung der Bestätigung der Rechtsanwaltspraxis steht den Beteiligten das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (§§ 59 ff DSt) zu. Die Bestimmungen des zweiten Absatzes des § 5a sind anzuwenden.
-(5) Die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist der österreichischen Staatsbürgerschaft gleichzuhalten.
+(5) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40012470","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -372,7 +372,7 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (5) Das in den bestehenden Gesetzen über das Civil- und Strafverfahren begründete Recht zur Verhängung von Geldstrafen kann auch gegen Rechtsanwälte geübt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40012473","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40022106","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 IV. Abschnitt.
 Erlöschung der Rechtsanwaltschaft.
@@ -390,7 +390,7 @@ Erlöschung der Rechtsanwaltschaft.
 (3) Gegen Entscheidungen nach Abs. 1 und 2, soweit sie nicht auf Grund eines Disziplinarerkenntnisses oder im Rahmen eines Disziplinarverfahrens ergehen, steht dem Rechtsanwalt das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (§§ 59 ff DSt) zu. In den Fällen des Abs. 1 Z 2 und 4 und des Abs. 2 Z 2 und 3 hat die Berufung keine aufschiebende Wirkung.
 (4) Dem Rechtsanwalt ist in den Fällen des Abs. 1 und 2 ein mittlerweiliger Stellvertreter zu bestellen. Ein mittlerweiliger Stellvertreter ist auch bei Erkrankung oder Abwesenheit eines Rechtsanwalts für die Dauer der Verhinderung zu bestellen, wenn der Rechtsanwalt nicht selbst einen Substituten nach § 14 namhaft gemacht hat oder namhaft machen konnte; in diesem Fall kommt dem mittlerweiligen Stellvertreter die Stellung eines Substituten nach § 14 zu.
 (5) Rechtsanwaltsanwärter, die die österreichische Staatsbürgerschaft verloren haben, sind in der Liste zu löschen.
-(6) Abs. 1 Z 1 und Abs. 5 gelten sinngemäß für den Verlust der Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum bleibt.
+(6) Abs. 1 Z 1 und Abs. 5 gelten sinngemäß für den Verlust der Staatsangehörigkeit zu einem der in § 1 Abs. 3 und § 30 Abs. 5 genannten Staaten. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger eines der in § 1 Abs. 3 und § 30 Abs. 5 genannten Staaten bleibt.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40012474","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
