@@ -25,12 +25,12 @@ Gegenstand der Bodenwertabgabe sind die unbebauten Grundstücke gemäß § 55 de
 Bemessungsgrundlage für die Bodenwertabgabe ist der für den Beginn des jeweiligen Kalenderjahres maßgebende Einheitswert des einzelnen Abgabegegenstandes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40260298","since":"1965-07-21","amended_by":"BGBl. Nr. 183/1965"} -->
+<!-- {"label":"§ 3","id":"NOR12045742","since":"1973-08-03","amended_by":"BGBl. Nr. 383/1973"} -->
 
 **§ 3. Befreiungen.**
 (1) Soweit für unbebaute Grundstücke keine Grundsteuer zu entrichten ist, entfällt auch die Entrichtung der Bodenwertabgabe.
 (2) Die Entrichtung der Bodenwertabgabe entfällt außerdem
-- 1. für unbebaute Grundstücke mit einem Einheitswert bis einschließlich 100.000 S,
+- 1. für unbebaute Grundstücke mit einem Einheitswert bis einschließlich 200.000 S,
 - 2. für unbebaute Grundstücke,
   - a) die im Eigentum von Gebietskörperschaften stehen und nicht Betriebsgrundstücke sind oder
   - b) die im Eigentum von gemeinnützigen Bau-, Wohnungs- und Siedlungsvereinigungen stehen, sowie für unbebaute Grundstücke oder für Anteile an solchen Grundstücken, die durch physische oder juristische Personen von diesen Vereinigungen zum Zwecke der Bebauung oder zum Zwecke der Begründung von Wohnungseigentum erworben wurden, oder
@@ -41,11 +41,11 @@ Bemessungsgrundlage für die Bodenwertabgabe ist der für den Beginn des jeweili
 (3) Tritt ein Befreiungsgrund erstmalig ein oder fällt ein Befreiungsgrund weg, so hat der Abgabepflichtige dies dem Finanzamt innerhalb eines Monates anzuzeigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40260304","since":"1965-07-21","amended_by":"BGBl. Nr. 183/1965"} -->
+<!-- {"label":"§ 4","id":"NOR12045743","since":"1973-08-03","amended_by":"BGBl. Nr. 383/1973"} -->
 
 **§ 4. Festsetzung des Jahresbetrages.**
 (1) Für das Kalenderjahr 1961 beträgt die Bodenwertabgabe 2 vom Hundert des maßgebenden Einheitswertes; bei unbebauten Grundstücken mit einem Einheitswert von mehr als 10.000 S bis einschließlich 20.000 S ermäßigt sich die Bodenwertabgabe auf 1 vom Hundert des maßgebenden Einheitswertes.
-(2) Für das Kalenderjahr 1962 und die folgenden Kalenderjahre beträgt die Bodenwertabgabe 1 v. H. des maßgebenden Einheitswertes, soweit dieser 100.000 S übersteigt.
+(2) Für das Kalenderjahr 1962 und die folgenden Kalenderjahre beträgt die Bodenwertabgabe 1 vH des maßgebenden Einheitswertes, soweit dieser 200.000 S übersteigt.
 (3) Der Jahresbetrag der Abgabe ist mit Bescheid festzusetzen. Diese Festsetzung gilt innerhalb des Hauptveranlagungszeitraumes der Grundsteuermeßbeträge auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Bescheid zu erlassen ist.
 
 ## § 5
@@ -86,13 +86,12 @@ Wird auf einem der Bodenwertabgabe unterliegenden unbebauten Grundstück ein Ein
 Die Bodenwertabgabe ist eine ausschließliche Bundesabgabe im Sinne des § 6 Z 1 des Finanz-Verfassungsgesetzes 1948, BGBl. Nr. 45.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160485","since":"1965-07-21"} -->
+<!-- {"label":"Art. 2","id":"NOR12160521","since":"1973-08-03"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 183/1965, zu §§ 3, 4 und 9, BGBl. Nr. 285/1960)**
-(1) Dieses Bundesgesetz ist für Veranlagungszeiträume ab 1. Jänner 1963 anzuwenden.
-(2) Sofern die auf Grund der bisherigen Vorschriften vor der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt ergangenen Abgabebescheide mit den Bestimmungen dieses Bundesgesetzes in Widerspruch stehen, sind sie ohne Rücksicht auf ihre Rechtskraft von Amts wegen oder auf Antrag durch Abgabebescheide zu ersetzen, die den Bestimmungen dieses Bundesgesetzes entsprechen.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+**(Anm.: aus BGBl. Nr. 383/1973, zu §§ 3 und 4, BGBl. Nr. 285/1960)**
+(1) Dieses Bundesgesetz ist für Veranlagungszeiträume ab 1. Jänner 1974 anzuwenden.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40260309","since":"1962-01-06"} -->
