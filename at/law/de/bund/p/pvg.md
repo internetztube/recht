@@ -667,7 +667,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40010272","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 45","id":"NOR40019967","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -697,6 +697,7 @@ Schlußbestimmungen
 - 1. die Aufhebung des Art. XIII Abs. 2 des Bundesgesetzes BGBl. Nr. 148/1988 und des Art. 2 des Bundesgesetzes BGBl. Nr. 179/1992 mit 1. Juli 1999,
 - 2. die Aufhebung des § 46 samt Überschrift und der Entfall des § 11 Abs. 1 Z 1a mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung.
 (19) § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1, 5 und 6, § 41b, § 41c und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
+(21) § 13 Abs. 1 Z 5 und § 36a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten mit 30. September 2001 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161231","since":"1971-08-06"} -->
