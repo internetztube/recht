@@ -198,13 +198,6 @@ Als ein wichtiger Grund, der den Angestellten zum vorzeitigen Austritte berechti
 **§ 32.**
 Trifft beide Teile ein Verschulden an dem Rücktritt oder der vorzeitigen Lösung des Dienstverhältnisses, so hat der Richter nach freiem Ermessen zu entscheiden, ob und in welcher Höhe ein Ersatz gebührt.
 
-## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12092402","since":"1921-07-01"} -->
-
-**Rangordnung der Ansprüche im Konkurs.**
-**§ 33.**
-Insoweit die vom Angestellten auf Grund der §§ 20, 23, 29 und 31 geltend gemachten Forderungen den Betrag des für ein Jahr entfallenden Entgeltes nicht übersteigen, gehören sie in die erste Klasse der Konkursforderungen (§ 51, Z. 2, KO.) und im Ausgleichsverfahren zu den ein Vorrecht genießenden Forderungen (§ 23, Z. 3, Ausgleichsordnung).
-
 ## Art. 1 § 34
 <!-- {"label":"Art. 1 § 34","id":"NOR12092403","since":"1921-07-01"} -->
 
