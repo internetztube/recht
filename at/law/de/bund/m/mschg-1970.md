@@ -127,12 +127,12 @@ Registrierung, Umschreibung und Löschung der Marken
 (5) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12028538","since":"1988-01-01","amended_by":"BGBl. Nr. 653/1987"} -->
+<!-- {"label":"§ 18","id":"NOR12036144","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
-§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 800 S und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 200 S, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 260 S.
-(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 1 800 S und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 4) zu zahlen. Die Höhe des Druckkostenbeitrages hat sich nach dem Umfang der Veröffentlichung zu richten und ist durch Verordnung festzusetzen (§ 70 Abs. 1).
+§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 950 S und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 220 S, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 290 S.
+(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 2 000 S und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 4) zu zahlen. Die Höhe des Druckkostenbeitrages hat sich nach dem Umfang der Veröffentlichung zu richten und ist durch Verordnung festzusetzen (§ 70 Abs. 1).
 (3) Bereits gezahlte Gebühren gemäß Abs. 2 sind zurückzuerstatten, wenn die Anmeldung nicht zur Registrierung führt. Das gleiche gilt für den Druckkostenbeitrag (Abs. 2).
-(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, in der jeweils geltenden Fassung ist neben der an das Internationale Büro zu entrichtenden Gebühr eine Inlandsgebühr von 1 100 S zu zahlen.
+(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, in der jeweils geltenden Fassung ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 1 200 S zu zahlen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12028539","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
@@ -303,9 +303,9 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (BGBl. Nr. 226/1965, Art. I Z. 1)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12028562","since":"1988-01-01","amended_by":"BGBl. Nr. 653/1987"} -->
+<!-- {"label":"§ 40","id":"NOR12036145","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
-§ 40. (1) Für die Beschwerde ist eine Gebühr von 800 S für jede angemeldete oder registrierte Marke, derentwegen Beschwerde erhoben wird, zu entrichten. Für jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag (§ 37) ist eine Gebühr von 2 600 S, für die Berufung (§ 39) eine Gebühr von 4 000 S für jede Marke, auf die sich der Antrag (die Berufung) bezieht, zu entrichten.
+§ 40. (1) Für die Beschwerde ist eine Gebühr von 900 S für jede angemeldete oder registrierte Marke, deretwegen Beschwerde erhoben wird, zu zahlen. Für jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag (§ 37) ist eine Gebühr von 2 900 S, für die Berufung (§ 39) eine Gebühr von 4 400 S für jede Marke, auf die sich der Antrag (die Berufung) bezieht, zu zahlen.
 (2) Die Beschwerdegebühr (Abs. 1) ist zurückzuerstatten, wenn die Beschwerde im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Die Gebühr für die vor der Nichtigkeitsabteilung zu verhandelnden Anträge oder für die Berufung ist zur Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabeitlung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zur mündlichen Verhandlung gekommen ist.
 
 ## § 41
@@ -319,12 +319,11 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (4) Die Bestimmungen des § 76 Abs. 4 und 5 des Patentgesetzes 1970 gelten sinngemäß.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12028564","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 42","id":"NOR12036146","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
-§ 42. (1) Im übrigen sind, soweit im folgenden nichts anderes bestimmt ist, auf das Verfahren die §§ 52 bis 56, 64, 66 bis 73, 79, 82 bis 86, 112 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 129 bis 133 Abs. 2, §§ 134 und 135, 137 bis 145 und 169 des Patentgesetzes 1970, BGBl. Nr. 259 in der jeweils geltenden Fassung, sinngemäß anzuwenden; die im § 132 Abs. 1 lit. b des Patentgesetzes 1970 vorgesehene Verfahrensgebühr entspricht der Anmeldegebühr (§ 18 Abs. 1).
-(2) Die Entrichtung der an das Patentamt zu leistenden Gebühren, mit Ausnahme der Gebühr nach § 19 Abs. 2, ist durch Überreichung der urschriftlichen Einzahlungs- oder Überweisungsbelege, gegebenenfalls der Ersatzbelege nachzuweisen. Werden die Belege nicht innerhalb der zur Nachreichung einzuräumenden Frist überreicht, so ist das Begehren zurückzuweisen.
-(3) Die im § 17 Abs. 4, im § 28 Abs. 6 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
-(4) Bringt der auf Löschung belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung die begehrte Löschung der Marke oder Einschränkung des Waren- oder Dienstleistungsverzeichnisses ohne weiteres Verfahren zu verfügen.
+§ 42. (1) Im übrigen sind, soweit im folgenden nichts anderes bestimmt ist, auf das Verfahren die §§ 52 bis 56, 64, 66 bis 73, 79, 82 bis 86, 112 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 129 bis 133 Abs. 2, §§ 134, 135, 137 bis 145, 169 sowie 172a Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung sinngemäß anzuwenden; die im § 132 Abs. 1 lit. b des Patentgesetzes 1970 vorgesehene Verfahrensgebühr entspricht der Anmeldegebühr (§ 18 Abs. 1).
+(2) Die im § 17 Abs. 4, im § 28 Abs. 6 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
+(3) Bringt der auf Löschung belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung die begehrte Löschung der Marke oder Einschränkung des Waren- oder Dienstleistungsverzeichnisses ohne weiteres Verfahren zu verfügen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12028572","since":"1970-12-01"} -->
@@ -397,16 +396,17 @@ ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (BGBl. Nr. 79/1969, Art. I Z 31)
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12028583","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 61","id":"NOR12036147","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 V. ABSCHNITT
 Vertreter
-§ 61. (1) Wer als Vertreter vor dem Patentamt oder vor dem Obersten Patent- und Markensenat einschreitet, muß seinen Wohnsitz im Inland haben. Er hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
-(2) Schreitet ein Vertreter ohne Vollmacht ein, so ist die vom ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt.
-(3) Wer im Inland keine Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor der Rechtsabteilung nur geltend machen, wenn er einen im Inland wohnhaften Vertreter hat. Vor der Beschwerdeabteilung, der Nichtigkeitsabteilung und dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen inländischen Rechtsanwalt, einen inländischen Patentanwalt oder einen inländischen Notar vertreten ist.
-(4) Wird ein inländischer Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt bevollmächtigt, so ermächtigt ihn die Vollmacht kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere eine Marke anzumelden, Anträge einzuschränken oder zurückzuziehen, auf Markenrechte zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzunehmen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertreterkosten anzunehmen sowie einen Stellvertreter zu bestellen.
-(5) Die Vollmacht gemäß Abs. 4 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
-(6) Ein Vertreter, der nicht inländischer Rechtsanwalt, Patentanwalt oder Notar ist, bedarf zur Löschung einer Marke gemäß § 29 Abs. 1 Z. 1 einer ausdrücklichen Ermächtigung.
+§ 61. (1) Wer als Vertreter vor dem Patentamt oder vor dem Obersten Patent- und Markensenat einschreitet, muß seinen Wohnsitz im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
+(2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
+(3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Beschwerdeabteilung und vor der Nichtigkeitsabteilung des Patentamtes sowie vor dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist.
+(5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Marken anzumelden, Anmeldungen zurückzuziehen, auf Markenrechte zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
+(6) Die Bevollmächtigung gemäß Abs. 5 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
+(7) Soll ein Vertreter, der nicht Rechtsanwalt, Patentantwalt oder Notar ist, auch ermächtigt sein, auf eine Marke ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12028584","since":"1970-12-01"} -->
@@ -455,27 +455,31 @@ Verbandsmarken
 § 68. Auf Verbandsmarken von Verbänden, die ihren Sitz im Ausland haben, und von ausländischen juristischen Personen des öffentlichen Rechtes (ausländische Verbandsmarken) finden die Bestimmungen der §§ 60 und 61 entsprechende Anwendung.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12028591","since":"1970-12-01"} -->
+<!-- {"label":"§ 69","id":"NOR12036148","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 VII. ABSCHNITT
 Verbot der Winkelschreiberei
-(BGBl. Nr. 79/1969, Art. I Z. 32 lit b)
-§ 69. (1) Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde oder in Orten, für die eine Bundespolizeibehörde besteht, von dieser mit Geld bis zu 1000 S oder mit Arrest bis zu zwei Wochen zu bestrafen, wer auf dem Gebiet des Markenschutzes, ohne zur berufsmäßigen Parteienvertretung in Angelegenheiten der in Betracht kommenden Art befugt zu sein, gewerbsmäßig für das Verfahren vor inländischen oder ausländischen Behörden schriftliche Anbringen oder Urkunden verfaßt, einschlägige Auskünfte erteilt, bei inländischen Behörden als Bevollmächtigter von Parteien einschreitet oder sich zu einer dieser Tätigkeiten in schriftlichen oder mündlichen Kundgebungen anbietet (Winkelschreiber).
+§ 69. (1) Wer auf dem Gebiet des Markenschutzes, ohne im Inland zur berufsmäßigen Parteienvertretung in solchen Angelegenheiten befugt zu sein, gewerbsmäßig
+- 1. für das Verfahren vor inländischen oder ausländischen Behörden schriftliche Anbringen oder Urkunden verfaßt,
+- 2. Auskünfte erteilt,
+- 3. vor inländischen Behörden Parteien vertritt oder
+- 4. sich zu einer der unter Z 1 bis 3 erwähnten Tätigkeiten anbietet,
+macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 60 000 S zu bestrafen.
 (2) Die besonderen Vorschriften über die Behandlung der Winkelschreiber bei den ordentlichen Gerichten bleiben unberührt.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12028592","since":"1988-01-01","amended_by":"BGBl. Nr. 653/1987"} -->
+<!-- {"label":"§ 70","id":"NOR12036149","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
-**VIII. ABSCHNITT**
-**Besondere Gebühren**
-§ 70. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen, für Registerauszüge und für schriftliche Auskünfte aus amtlichen Unterlagen festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 100 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Gebühren von der Zahl der Seiten abhängig sind, ist für die Berechnung § 166 Abs. 10 des Patentgesetzes 1970 sinngemäß anzuwenden.
-(2) Sind durch eine Verordnung gemäß Abs. 1 Gebühren festgesetzt, so dürfen amtliche Ausfertigung erst nach Entrichtung der hierauf entfallenden Gebühren angefertigt und ausgefolgt werden. Anträge auf amtliche Veröffentlichungen und solche Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund einer das Markenrecht regelnden Vorschrift zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht entrichtet werden.
+VIII. ABSCHNITT
+Besondere Gebühren
+§ 70. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen sowie für Registerauszüge festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 200 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970, BGBl. Nr. 261 (Anm.: richtig: 259), in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(2) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund einer das Markenrecht regelnden Vorschrift zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht gezahlt werden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12028593","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 71","id":"NOR12036150","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 IX. ABSCHNITT
-Vollziehung
+Vollziehung und Inkrafttreten
 § 71. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 10, 12 bis 14, 23 und 57 der Bundesminister für Handel, Gewerbe und Industrie und der Bundesminister für Justiz,
 - 2. hinsichtlich des § 6 Abs. 2 der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten,
