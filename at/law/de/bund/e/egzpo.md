@@ -210,6 +210,12 @@ Die Bestimmungen der Civilprocessordnung über Rechtsanwälte und deren Stellver
 **Artikel XXXV.**
 Für den Verkehr der Gerichte mit den im Auslande befindlichen Behörden und Parteien sind die in den bestehenden und in Hinkunft zu erlassenden Anordnungen (Staatsverträge, Regierungserklärungen, Ministerialverordnungen) enthaltenen näheren Bestimmungen maßgebend.
 
+## Art. 36
+<!-- {"label":"Art. 36","id":"NOR12020110","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+
+**Artikel XXXVI.**
+Die Vorschriften der Zivilprozeßordnung über die Gerichtsferien finden keine Anwendung auf die Angelegenheiten des strafgerichtlichen und des außerstreitigen Verfahrens. Das Gericht kann jedoch während der Gerichtsferien in Angelegenheiten des außerstreitigen Verfahrens, mit Ausnahme von Grundbuchssachen, Entscheidungen oder Verfügungen unterlassen, soweit eine schleunige Erledigung nicht erforderlich ist.
+
 ## Art. 37
 <!-- {"label":"Art. 37","id":"NOR12020111","since":"1895-09-23"} -->
 
