@@ -70,7 +70,7 @@ nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
 (5) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können Regelungen gemäß Abs. 4 im Einvernehmen mit der Personalvertretung getroffen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12117232","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40048283","since":"2004-01-01","amended_by":"BGBl. I Nr. 146/2003"} -->
 
 **Verlängerter Dienst**
 § 4. (1) Werden Dienstnehmer/innen während der Arbeitszeit nicht durchgehend in Anspruch genommen, können durch Betriebsvereinbarung längere Arbeitszeiten zugelassen werden, wenn dies aus wichtigen organisatorischen Gründen unbedingt notwendig ist (verlängerte Dienste). Eine Verlängerung ist nur insoweit zulässig, als die zu erwartende Inanspruchnahme innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt 48 Stunden pro Woche nicht überschreitet.
@@ -87,10 +87,10 @@ nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
 - 4. die Arbeitszeit in den einzelnen Wochen des Durchrechnungszeitraumes 72 Stunden
 nicht überschreiten.
 (5) Ab 1. Jänner 1998 dürfen innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt höchstens zehn verlängerte Dienste pro Monat gemäß Abs. 1 geleistet werden. Diese Höchstanzahl vermindert sich
-- 1. ab dem 1. Jänner 2001 auf acht und
-- 2. ab dem 1. Jänner 2004 auf sechs
-verlängerte Dienste. Für die Berechnung zählt eine durchgehende Arbeitszeit von mehr als 32 Stunden als zwei verlängerte Dienste.
-(6) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, daß abweichend von § 2 Z 3 als Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Sonntag bis einschließlich Samstag gilt.
+- 1. ab dem 1. Jänner 2001 auf acht verlängerte Dienste und
+- 2. ab dem 1. Jänner 2004 auf sechs verlängerte Dienste. Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass bis zu acht verlängerte Dienste zulässig sind. Abs. 3 ist anzuwenden.
+Für die Berechnung zählt eine durchgehende Arbeitszeit von mehr als 32 Stunden als zwei verlängerte Dienste.
+(6) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass abweichend von § 2 Z 3 als Wochenarbeitszeit die Arbeitszeit innerhalb eines anderen Zeitraumes von 168 aufeinander folgenden Stunden gilt. Eine solche Regelung muss einheitlich für sämtliche Dienstnehmer/innen einer Organisationseinheit, die verlängerte Dienste leisten, getroffen werden. Abs. 3 ist anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12113184","since":"1997-01-01"} -->
@@ -192,11 +192,17 @@ verrichten.
 § 10. Der/die Dienstgeber/in hat in jeder Organisationseinheit an geeigneter, für die Dienstnehmer/innen leicht zugänglicher Stelle einen Aushang über die Diensteinteilung gut sichtbar anzubringen oder den Dienstnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12113190","since":"1997-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40048287","since":"2004-01-01","amended_by":"BGBl. I Nr. 146/2003"} -->
 
 **Aufzeichnungspflicht**
 § 11. (1) Der/die Dienstgeber/in hat zur Überwachung der in diesem Bundesgesetz geregelten Angelegenheiten im Betrieb bzw. in der Dienststelle Aufzeichnungen über die geleisteten Arbeitsstunden zu führen.
 (2) Der/die Dienstgeber/in hat die Vornahme von Arbeiten gemäß § 8 Abs. 1 gesondert aufzuzeichnen.
+(3) Die Verpflichtung zur Führung von Aufzeichnungen über die Ruhepausen gemäß § 6 Abs. 1 und 2 entfällt, wenn
+- 1. durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung
+  - a) Beginn und Ende der Ruhepausen festgelegt werden oder
+  - b) es dem/der Dienstnehmer/in überlassen wird, innerhalb eines festgelegten Zeitraumes die Ruhepausen zu nehmen, und
+- 2. durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung keine längeren Ruhepausen als das Mindestausmaß gemäß § 6 Abs. 1 und 2 vorgesehen sind und
+- 3. von dieser Vereinbarung oder vom getroffenen Einvernehmen nicht abgewichen wird.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40034269","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
