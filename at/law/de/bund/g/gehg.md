@@ -2339,8 +2339,7 @@ wirksam.
 <!-- {"label":"Art. 3","id":"NOR12161393","since":"1985-01-01"} -->
 
 Artikel III
-(Anm.: Zu den §§ 48, 55 und 56 des Gehaltsgesetzes 1956, BGBl.
-Nr. 54)
+(Anm.: Zu den §§ 48, 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
 (1) Die Lehrer des Dienststandes der Verwendungsgruppe L 1 und die Universitäts(Hochschul)assistenten des Dienststandes werden mit Wirkung vom 1. Jänner 1984 wie folgt eingestuft:
 !-------------------------------------------------------------------!
 ! besoldungsrechtliche Stellung, die !
@@ -2383,60 +2382,50 @@ Nr. 54)
 ! 18 mit Dienstalterszulage ! 18 mit Dienstalterszulage!
 !__________________________________!________________________________!
 (2) In den neuen Gehaltsstufen 2 bis 17 tritt durch die Maßnahme nach Abs. 1 keine Änderung des Vorrückungstermines in die nächsthöhere Gehaltsstufe ein. In der Gehaltsstufe 18 fällt die Dienstalterszulage um zwei Jahre vor dem Zeitpunkt an, zu dem sie nach der bisher geltenden Regelung - bezogen auf die für die Vorrückung in höhere Bezüge maßgebende Gesamtdienstzeit - angefallen wäre.
-(3) In der Zeit vom 1. Jänner 1984 bis zum 31. Dezember 1985 gebührt Lehrern der Verwendungsgruppe L 1 und Universitäts(Hochschul)assistenten anstelle des im § 55 Abs. 1 des Gehaltsgesetzes 1956 vorgesehenen Gehaltes ein Gehalt in nachstehend angeführter Höhe:
+(3) In der Zeit vom 1. Jänner bis zum 31. Dezember 1985
+gebührt Lehrern der Verwendungsgruppe L 1 und
+Universitäts(Hochschul)assistenten anstelle des im § 55 Abs. 1 des
+Gehaltsgesetzes 1956 vorgesehenen Gehaltes ein Gehalt in nachstehend
+angeführter Höhe:
 ---------------------------------------------------------------------
-! ! in der Zeit vom !
-! !-----------------------------------------------!
-!in der Gehaltsstufe! 1. Jänner 1984 bis ! 1. Jänner 1985 bis !
-! ! zum 31. Dezember 1984 ! zum 31. Dezember 1985!
-! +-----------------------------------------------!
-! ! Schilling !
-!-------------------!-----------------------!-----------------------!
-! 2 ! 13.992 ! 14.155 !
-! 3 ! 14.535 ! 14.697 !
-! 4 ! 15.077 ! 15.240 !
-! 5 ! 15.691 ! 15.925 !
-! 6 ! 16.488 ! 16.947 !
-! 7 ! 17.752 ! 18.234 !
-! 8 ! 19.015 ! 19.522 !
-! 9 ! 20.277 ! 20.807 !
-! 10 ! 21.540 ! 22.096 !
-! 11 ! 22.803 ! 23.382 !
-! 12 ! 24.065 ! 24.669 !
-! 13 ! 25.328 ! 25.956 !
+in der
+Gehalts- Schilling
+stufe
 ---------------------------------------------------------------------
-! ! in der Zeit vom !
-! !-----------------------------------------------!
-!in der Gehaltsstufe! 1. Jänner 1984 bis ! 1. Jänner 1985 bis !
-! ! zum 31. Dezember 1984 ! zum 31. Dezember 1985!
-! +-----------------------------------------------!
-! ! Schilling !
-!-------------------!-----------------------!-----------------------!
-! 14 ! 26.591 ! 27.243 !
-! 15 ! 27.855 ! 28.530 !
-! 16 ! 29.116 ! 29.817 !
-! 17 ! 30.795 ! 31.344 !
-!18 1. und 2. Jahr ! 32.625 ! 33.174 !
-!18 3. Jahr und ! ! !
-! später ! 33.906 ! 33.906 !
-!___________________!_______________________!_______________________!
+2 14 820
+3 15 388
+4 15 956
+5 16 673
+6 17 744
+7 19 091
+8 20 440
+9 21 785
+10 23 135
+11 24 481
+12 25 828
+13 27 176
+14 28 523
+15 29 871
+---------------------------------------------------------------------
+in der
+Gehalts- Schilling
+stufe
+---------------------------------------------------------------------
+16 31 218
+17 32 817
+18 1. und 2. Jahr 34 733
+18 3. Jahr und später 35 500
 (4) In der Zeit vom 1. Jänner 1984 bis zum 31. Dezember 1985
 beträgt die Dienstalterszulage für Lehrer der Verwendungsgruppe L 1
 und für Universitäts(Hochschul)assistenten abweichend vom § 56
 Abs. 1 des Gehaltsgesetzes 1956
 ---------------------------------------------------------------------
-! ! in der Zeit vom !
-! !------------------------!----------------------!
-!in der Gehaltsstufe! 1. Jänner 1984 bis ! 1. Jänner 1985 bis !
-! ! zum 31. Dezember 1984 ! zum 31. Dezember 1985!
-! !-----------------------------------------------!
-! ! Schilling !
-!-------------------!-----------------------------------------------!
-! ! ! !
-!18 5. und 6.Jahr ! 824 ! 1.648 !
-!18 7. Jahr und ! ! !
-! später ! 2.746,5 ! 2.746,5 !
+in der
+Gehalts- Schilling
+stufe
 ---------------------------------------------------------------------
+18 5. und 6. Jahr 1 725
+18 7. Jahr und später 2 875,5
 (5) In der Zeit vom 1. Jänner 1984 bis zum 31. Dezember 1985 ist der Bemessung der Dienstzulage nach § 48 Abs. 2 des Gehaltsgesetzes 1956 anstelle des Vorrückungsbetrages von der Gehaltsstufe 17 auf die Gehaltsstufe 18, der sich aus Abs. 3 ergibt, der Vorrückungsbetrag von der Gehaltsstufe 17 auf die Gehaltsstufe 18 zugrundezulegen, der sich gemäß § 55 Abs. 1 des Gehaltsgesetzes 1956 für die Lehrer der Verwendungsgruppe L 1 ergibt.
 
 ## Art. 4
@@ -2542,10 +2531,19 @@ wirksam.
 <!-- {"label":"Art. 10","id":"NOR12161385","since":"1985-01-01"} -->
 
 Artikel X
-(1) (Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Sind die Beträge, die sich gemäß Art. IX Abs. 2 für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
-(2) (Anm.: Zu den §§ 55, 59 und 60 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf Überstellungen gemäß Art. V Abs. 2 der 39. Gehaltsgesetz-Novelle und auf Überstellungen gemäß Art. IX Abs. 2 dieses Bundesgesetzes ist § 12a Abs. 9 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß auch die im § 59 Abs. 7 und § 60 Abs. 3 des Gehaltsgesetzes 1956 angeführten Dienstzulagen bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
-(3) (Anm.: Zu § 59 Abs. 13 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf die Berechnung einer allfälligen Dienstzulage nach § 59 Abs. 13 des Gehaltsgesetzes 1956 ist die im Art. V der 39. Gehaltsgesetz-Novelle oder im Art. IX dieses Bundesgesetzes vorgesehene Verminderung des Gehaltes und einer allfälligen Dienstalterszulage nicht anzuwenden.
-(4) (Anm.: Zur Anlage 1 Z 26.2 lit. b BDG 1979, BGBl. Nr. 333)
+(Anm.: Zu § 28 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+(1) Art. IV Abs. 7 der 37. Gehaltsgesetz-Novelle, BGBl. Nr. 306/1981, kann auch auf Beamte angewendet werden, die am 1. Juli 1981 zwar nur die Voraussetzungen der Z 1 und 2 dieser Bestimmung erfüllt haben, aber auf Grund der Aufgaben ihres Arbeitsplatzes nach der bis zu diesem Tag gehandhabten Beförderungspraxis bei der Ernennung in die Dienstklasse IV wie Beamte behandelt worden wären, bei denen alle Voraussetzungen des Art. IV Abs. 7 der 37. Gehaltsgesetz-Novelle vorlagen.
+(2) Bei den unter Abs. 1 fallenden Beamten kann auch die sich aus der Maßnahme nach Art. IV Abs. 7 der 37. Gehaltsgesetz-Novelle ergebende Verbesserung der dienst- und besoldungsrechtlichen Stellung in der Dienstklasse IV vorgenommen werden.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12161386","since":"1985-01-01"} -->
+
+Artikel XI
+(1) (Anm.: Zu § 28 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Dem Beamten der Verwendungsgruppe D gebührt in der Gehaltsstufe 4 der Dienstklasse IV an Stelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe D (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen) vorgesehenen Gehaltes.
+(2) (Anm.: Zu § 39 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Dem Beamten der Verwendungsgruppe P 2 gebührt
+- 1. in der Gehaltsstufe 3 der Dienstklasse IV an Stelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von einem Vorrückungsbetrag) vorgesehenen Gehaltes,
+- 2. in der Gehaltsstufe 4 der Dienstklasse IV an Stelle des dort vorgesehenen Gehaltes ein Gehalt in der Höhe des in der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen) vorgesehenen Gehaltes.
+(3) (Anm.: Änderung der 37. GG-Novelle, BGBl. Nr. 306/1981)
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12161411","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
