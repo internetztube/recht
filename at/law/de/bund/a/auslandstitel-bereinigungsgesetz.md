@@ -34,10 +34,10 @@ language_status: "official"
 (3) Wer infolge einer im Inland nicht rechtswirksamen Maßnahme über seinen Auslandstitel nicht verfügen kann, hat seine Ansprüche binnen drei Monaten nach Inkrafttreten dieses Gesetzes unter Glaubhaftmachung des Sachverhaltes und unter Angabe der Merkmale, insbesondere der Stücknummer, des Auslandstitels dem Bundesministerium für Finanzen anzuzeigen. Entschädigungsansprüche dieser Personen werden besonders geregelt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40222881","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 4","id":"NOR40222882","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 4. (1) Bei Antragstellung hat der Besitzer den Auslandstitel der zur Entscheidung über den Antrag berufenen Stelle (§ 3) vorzulegen und die gemäß § 5 erforderlichen Nachweise zu erbringen. Die vorgelegten Schuldverschreibungen sind bis zur Entscheidung über den Antrag in Verwahrung zu nehmen. Der Feststellungsantrag ist gegen den Schuldner zu richten.
-(2) Durch Verordnung des Bundesministeriums für Finanzen oder durch zwischenstaatliche Abkommen kann bestimmt werden, daß der Auslandstitel auch bei einer Bank oder bei einer anderen geeigneten Stelle hinterlegt werden kann. In dieser Verordnung ist Vorsorge zu treffen, daß die Urkunde nur mit Zustimmung der zur Entscheidung über den Antrag berufenen Stelle (§ 3) freigegeben wird.
+(2) Durch Verordnung des Bundesministeriums für Finanzen oder durch zwischenstaatliche Abkommen kann bestimmt werden, daß der Auslandstitel auch bei einem Kreditinstitut oder bei einer anderen geeigneten Stelle hinterlegt werden kann. In dieser Verordnung ist Vorsorge zu treffen, daß die Urkunde nur mit Zustimmung der zur Entscheidung über den Antrag berufenen Stelle (§ 3) freigegeben wird.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12042523","since":"1954-01-01"} -->
