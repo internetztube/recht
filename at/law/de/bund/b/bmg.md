@@ -770,8 +770,28 @@ Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht u
 - 19. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 - 20. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
-## Anl. 2K
-<!-- {"label":"Anl. 2K","id":"NOR40040419","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+## Anl. 2h
+<!-- {"label":"Anl. 2h","id":"NOR40040414","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+
+Anlage zu § 2
+-------------
+H. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
+Militärische Angelegenheiten.
+Dazu gehören insbesondere auch:
+Angelegenheiten der Besorgung der verfassungsgesetzlich
+festgelegten Aufgaben des Bundesheeres.
+Angelegenheiten der operativen und taktischen Führung des Bundesheeres.
+Angelegenheiten der Militärluftfahrt.
+Angelegenheiten der Bewaffnung und Ausrüstung des Bundesheeres sowie der personellen und materiellen Ergänzung des Bundesheeres.
+Angelegenheiten des militärischen Waffen-, Schieß- und Munitionswesens.
+Angelegenheiten der Wehrtechnik einschließlich der militär-technischen Forschung und Erprobung.
+Angelegenheiten der militärischen Sperrgebiete, soweit sie militärische Belange betreffen.
+Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten der Errichtung, Instandhaltung und Verwaltung aller Bauten, Anlagen und Liegenschaften des Bundes, die dem Bundesministerium, der Heeresverwaltung oder dem Bundesheer dienen, einschließlich des Heeresgeschichtlichen Museums.
+Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
+Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig.
+
+## Anl. 2k
+<!-- {"label":"Anl. 2k","id":"NOR40053683","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
 
 Anlage zu § 2
 -------------
@@ -800,11 +820,11 @@ Die Verwaltung der Anteilsrechte des Bundes an der Autobahnen- und Schnellstraß
 Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspektorates.
 - 11. Die Regulierung des Post- und Telekommunikationswesens. Dazu gehören insbesondere auch die fernmeldetechnischen Angelegenheiten des Hörfunks und des Fernsehens.
 - 12. Angelegenheiten der Schwerpunktsetzung in den nationalen Forschungsprogrammen durch einen Rat für Forschung und Technologieentwicklung.
-- 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Bildung, Wissenschaft und Kultur oder des Bundesministeriums für Wirtschaft und Arbeit fallen. Dazu gehören insbesondere auch die Angelegenheiten des Forschungsförderungsfonds für die gewerbliche Wirtschaft, des Fonds zur Förderung der wissenschaftlichen Forschung und des Innovations- und Technologiefonds.
+- 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Bildung, Wissenschaft und Kultur oder des Bundesministeriums für Wirtschaft und Arbeit fallen. Dazu gehören insbesondere auch die Angelegenheiten der Österreichischen Forschungsförderungsgesellschaft mbH, des Fonds zur Förderung der wissenschaftlichen Forschung und des Innovations- und Technologiefonds.
 - 14. Angelegenheiten des gewerblichen Rechtsschutzes, insbesondere des Patent- und Gebrauchsmusterwesens, einschließlich der Angelegenheiten der Patentanwälte und ihrer beruflichen Vertretung und des Schutzes von Mustern, Marken und anderen Warenbezeichnungen.
 
-## Anl. 2L
-<!-- {"label":"Anl. 2L","id":"NOR40040420","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+## Anl. 2l
+<!-- {"label":"Anl. 2l","id":"NOR40053684","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
 
 **Anlage zu § 2**
 **L. Bundesministerium für Wirtschaft und Arbeit**
@@ -815,8 +835,7 @@ Dienstleistungen.
 Angelegenheiten des Gewerberechts mit Ausnahme von
 Rohrleitungsangelegenheiten.
 Angelegenheiten des Ladenschlusses.
-Gewerbliche und industrielle Forschung.
-Angelegenheiten der betrieblichen Berufsausbildung und Berufsfortbildung.
+Gewerbliche und industrielle Forschung; Angelegenheiten der Österreichischen Forschungsförderungsgesellschaft mbH. Angelegenheiten der betrieblichen Berufsausbildung und Berufsfortbildung.
 - 2. Angelegenheiten des Bergwesens.
 Dazu gehören insbesondere auch:
 Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle, Erdöl und Erdgas.
@@ -897,23 +916,3 @@ Recht der Gesamtarbeitsverträge und der Festsetzung von
 Lohntarifen.
 - 35. Angelegenheiten des Arbeitsmarktes;
 Arbeitslosenversicherung.
-
-## Anl. 2h
-<!-- {"label":"Anl. 2h","id":"NOR40040414","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
-
-Anlage zu § 2
--------------
-H. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
-Militärische Angelegenheiten.
-Dazu gehören insbesondere auch:
-Angelegenheiten der Besorgung der verfassungsgesetzlich
-festgelegten Aufgaben des Bundesheeres.
-Angelegenheiten der operativen und taktischen Führung des Bundesheeres.
-Angelegenheiten der Militärluftfahrt.
-Angelegenheiten der Bewaffnung und Ausrüstung des Bundesheeres sowie der personellen und materiellen Ergänzung des Bundesheeres.
-Angelegenheiten des militärischen Waffen-, Schieß- und Munitionswesens.
-Angelegenheiten der Wehrtechnik einschließlich der militär-technischen Forschung und Erprobung.
-Angelegenheiten der militärischen Sperrgebiete, soweit sie militärische Belange betreffen.
-Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten der Errichtung, Instandhaltung und Verwaltung aller Bauten, Anlagen und Liegenschaften des Bundes, die dem Bundesministerium, der Heeresverwaltung oder dem Bundesheer dienen, einschließlich des Heeresgeschichtlichen Museums.
-Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
-Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig.
