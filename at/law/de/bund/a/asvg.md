@@ -186,14 +186,6 @@ language_status: "official"
 § 160. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 136 und 137 gewährt.
 (2) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagetücher, wasserundurchlässige Einlagen, Hautpulver und dergleichen) beigestellt werden.
 
-## § 163
-<!-- {"label":"§ 163","id":"NOR12093650","since":"1962-01-01"} -->
-
-**Stillgeld.**
-§ 163. (1) Solange die Versicherte oder die Angehörige (§ 158 Abs. 1) ihr Kind selbst stillt, gebührt ein Stillgeld bis zur Dauer von zwölf Wochen nach der Entbindung. Die Satzung kann diese Frist bis auf 26 Wochen verlängern. § 162 Abs. 5 gilt entsprechend.
-(2) Das tägliche Stillgeld beträgt für jedes Kind 2 S. Es kann durch die Satzung des Versicherungsträgers bis auf 5 S erhöht werden.
-(3) In der Krankenversicherung der Bezieher einer Rente und in der Krankenversicherung der gemäß § 9 einbezogenen Personen wird Stillgeld nicht gewährt.
-
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12093652","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
 
@@ -1059,7 +1051,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (2) In der Krankenversicherung nach § 472 des Allgemeinen Sozialversicherungsgesetzes sind die im Kalenderjahr 1968 fällig werdenden Sonderzahlungen (§ 472a Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) bis zum Betrag von 9600 S der Bemessung der Sonderbeiträge zugrunde zu legen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161021","since":"1968-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161026","since":"1969-01-01"} -->
 
 **Artikel III**
 **Übergangsbestimmungen**
