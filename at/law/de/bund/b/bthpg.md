@@ -520,7 +520,7 @@ Pensionsbemessung in Sonderfällen
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40043482","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40048593","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -576,6 +576,9 @@ Pensionsbemessung in Sonderfällen
 - 1. § 2, § 2a, § 4 Abs. 3, § 5a Abs. 1, § 5b Abs. 2 und 8, § 6 Abs. 1, § 18c Abs. 2, § 18g Abs. 1, 2 und 7, § 18h Abs. 1, § 18j samt Überschrift, § 18k samt Überschrift und § 22 Abs. 15 mit 1. Jänner 2004,
 - 2. § 2b mit 1. Jänner 2017.
 § 6 Abs. 3 (Anm.: richtig: § 6 Abs. 3 Z 1 und die Zifferngliederung), § 18a Abs. 1 Z 3, § 18c Abs. 3 und § 18h Abs. 2 treten mit Ablauf des 31. Dezember 2003 außer Kraft.
+(24) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
+- 1. § 18f Abs. 5 mit 1. Dezember 2003,
+- 2. § 5b Abs. 2, 3 und 7, § 18a Abs. 1, § 18f Abs. 4a und 5, § 18h Abs. 1, § 18j Abs. 2 und 5, § 18k sowie die Aufhebung der §§ 8 Abs. 2, 19 bis § 21a samt Überschriften am 1. Jänner 2004.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
