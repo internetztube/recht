@@ -28,11 +28,11 @@ language_status: "official"
 - 2. auf Grund einer Maßnahme der Sozialhilfe oder der vollen Erziehung nach dem öffentlichen Jugendwohlfahrtsrecht in einer Pflegefamilie, in einem Heim oder in einer sonstigen Einrichtung untergebracht ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40281686","since":"1985-11-07"} -->
+<!-- {"label":"§ 3","id":"NOR12033647","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
 § 3. Vorschüsse sind zu gewähren, wenn
 - 1. für den gesetzlichen Unterhaltsanspruch ein im Inland vollstreckbarer Exekutionstitel besteht und
-- 2. eine wegen der laufenden Unterhaltsbeiträge geführte Exekution nach § 6 Abs. 3 des Lohnpfändungsgesetzes 1985 oder, sofern der Unterhaltsschuldner offenbar nicht Bezieher eines Arbeitseinkommens im Sinn des Lohnpfändungsgesetzes 1985 ist, eine Exekution nach § 372 EO auch nur einen in den letzten sechs Monaten vor Stellung des Antrags auf Vorschußgewährung fällig gewordenen Unterhaltsbeitrag nicht voll gedeckt hat; dabei sind hereingebrachte Unterhaltsrückstände auf den laufenden Unterhalt anzurechnen. (BGBl. Nr. 278/1980, Art. I Z 2)
+- 2. eine wegen der laufenden Unterhaltsbeiträge geführte Exekution nach § 291c Abs. 1 EO oder, sofern der Unterhaltsschuldner offenbar keine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung hat, eine Exekution nach § 372 EO auch nur einen in den letzten sechs Monaten vor Stellung des Antrags auf Vorschußgewährung fällig gewordenen Unterhaltsbeitrag nicht voll gedeckt hat; dabei sind hereingebrachte Unterhaltsrückstände auf den laufenden Unterhalt anzurechnen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12033648","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
@@ -205,12 +205,6 @@ language_status: "official"
 **Gebühren**
 § 24. Für das Verfahren über die Gewährung, Weitergewährung oder Erhöhung von Vorschüssen hat der Unterhaltsschuldner eine Pauschalgebühr in der Höhe der Hälfte des rechtskräftig gewährten (weitergewährten) monatlichen Vorschußbetrags zu entrichten; im Fall der rechtskräftigen Erhöhung der Vorschüsse beträgt die Pauschalgebühr die Hälfte des monatlichen Erhöhungsbetrags. Im übrigen sind die Beteiligten des Verfahrens auf Gewährung, Weitergewährung, Änderung oder Einstellung von Vorschüssen von der Pflicht zur Entrichtung von Gebühren und Kosten befreit.
 (BGBl. Nr. 278/1980, Art. I Z 16)
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12033669","since":"1985-11-07"} -->
-
-**Unübertragbarkeit**
-§ 25. Ansprüche auf Vorschüsse nach diesem Bundesgesetz können durch Pfändung, Verpfändung oder Abtretung nicht übertragen werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12033670","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
