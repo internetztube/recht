@@ -751,9 +751,9 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 § 42a. Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12095443","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 43","id":"NOR12109690","since":"1994-07-13","amended_by":"BGBl. Nr. 511/1994"} -->
 
-§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die örtliche Zuständigkeit gilt § 57 Abs. 2 der Bundesabgabenordnung, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
+§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewährt werden, sind dem vorangegangenen Kalendermonat zuzurechnen. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die örtliche Zuständigkeit gilt § 57 Abs. 2 der Bundesabgabenordnung, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
 (2) Die Bestimmungen über den Steuerabzug vom Arbeitslohn (Lohnsteuer) finden sinngemäß Anwendung.
 
 ## § 44
@@ -855,7 +855,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50. Dieses Bundesgesetz tritt am 1. Jänner 1968 in Kraft.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"NOR12095453","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+<!-- {"label":"§ 50a","id":"NOR12109691","since":"1994-07-13","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 50a. (1) Die §§ 9a, 9b Abs. 1 und 35a bis 35f in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 treten mit 1. Jänner 1991 in Kraft.
 (2) Die §§ 30a Abs. 1 und 2 sowie 30b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 treten mit 1. September 1991 in Kraft.
@@ -863,7 +863,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (4) Die §§ 9b Abs. 4, 9c Abs. 1 und 3, 10 Abs. 3, 35 Abs. 3 vierter Satz, 35 Abs. 4 und 5, 39a Abs. 1 und 39e in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 treten an dem der Kundmachung des Bundesgesetzes BGBl. Nr. 367/1991 folgenden Tag in Kraft.
 (5) § 11 tritt mit 31. Dezember 1991 außer Kraft.
 (6) § 35 Abs. 6 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 367/1991 folgenden Tag außer Kraft.
-(7) § 2a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 tritt mit 31. Dezember 1994 außer Kraft.
+(7) § 2a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 tritt mit 30. Juni 1995 außer Kraft.
 
 ## § 50b
 <!-- {"label":"§ 50b","id":"NOR12095454","since":"1992-12-31","amended_by":"BGBl. Nr. 696/1991"} -->
@@ -902,11 +902,14 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - 6. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161555","since":"1991-12-31"} -->
+<!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 696/1991, zu § 39, BGBl. Nr. 376/1967)**
-Für das Jahr 1992 erhöht sich der gemäß § 39 Abs. 3 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, zu leistende Beitrag des Ausgleichsfonds für Familienbeihilfen zum Gesamtaufwand (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für das Karenzurlaubsgeld im zweiten Lebensjahr des Kindes auf 100 vH. Darunter ist der Gesamtaufwand für Karenzurlaubsgeld ab dem 309. Kalendertag ab Beginn der jeweiligen Karenzurlaubsgeldbezüge bis zum Ende des Leistungsbezuges, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes, bei Karenzurlaubsgeld bei Teilzeitbeschäftigung aber höchstens bis zur Vollendung des dritten Lebensjahres des Kindes, zu verstehen.
+**(Anm.: aus BGBl. Nr. 511/1994, zu § 43, BGBl. Nr. 376/1967)**
+Es treten in Kraft:
+- 1. Art. I Z 1 bis 6, 9 und 12 dieses Bundesgesetzes mit 1. Jänner 1994.
+- 2. Art. 1 Z 7 und 8 dieses Bundesgesetzes mit 1.September 1994.
+- 3. Art. I Z 10 dieses Bundesgesetzes ist mit der Maßgabe anzuwenden, daß Dienstgeberbeiträge für Fälligkeitstage vor dem 15. September 1994 insoweit als zum maßgeblichen Fälligkeitstag entrichtet gelten.
 
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR12161574","since":"1993-04-17"} -->
