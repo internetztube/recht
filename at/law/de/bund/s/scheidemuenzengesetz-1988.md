@@ -108,6 +108,16 @@ language_status: "official"
 § 12. (1) Die Münze Österreich Aktiengesellschaft ist ermächtigt, im Rahmen der Kundmachung nach § 9 Sonderanfertigungen von Scheidemünzen herzustellen und selbst in Umlauf zu bringen. Bei Ausgabe dieser Scheidemünzen kann die Münze Österreich Aktiengesellschaft im Einvernehmen mit der Oesterreichischen Nationalbank einen über dem Nennwert liegenden Verkaufspreis festsetzen. Menge und Nennwert dieser Scheidemünzen sind der Oesterreichischen Nationalbank zu melden.
 (2) Die Münze Österreich Aktiengesellschaft ist berechtigt, Scheidemünzen mit einem Feingewicht von einer Troy-Unze und einem Mischungsverhältnis von 999 vT auszuprägen und zum jeweiligen Tageswert für Barrengold (Londoner Goldfixing, umgerechnet zum Devisenmittelkurs an der Wiener Börse für den US-Dollar) zuzüglich einer Prägegebühr in Umlauf zu bringen; gleiches gilt für Scheidemünzen gleicher Feinheit mit einem Bruchteil des Goldgewichtes. Menge und Nennwert dieser Scheidemünzen sind der Oesterreichischen Nationalbank zu melden.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12050025","since":"1989-01-01"} -->
+
+§ 13. (1) Scheidemünzen der nachstehenden Nennwerte sind pro Zahlungsvorgang bis zu den folgenden Gesamtbeträgen in Zahlung zu nehmen:
+- unter 10 g 1 S,
+- unter 50 g 10 S,
+- 50 g bis 1 S 25 S,
+alle übrigen Nennwerte ohne Begrenzung.
+(2) Für die Gebietskörperschaften und ihre Betriebe erhöht sich die Annahmepflicht gegenüber Abs. 1 auf das Doppelte. Die Münze Österreich Aktiengesellschaft und die Oesterreichische Nationalbank haben Scheidemünzen ohne Begrenzung in Zahlung zu nehmen und gegen Banknoten oder andere Scheidemünzen umzutauschen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12050027","since":"1989-01-01"} -->
 
