@@ -281,6 +281,21 @@ Verlassenschaftsangelegenheiten.
 **§. 82.**
 Streitigkeiten wegen Störung des Besitzes (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) an Wasserrechten gehören vor das Gericht, in dessen Sprengel die Störung erfolgte.
 
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR12020866","since":"1914-08-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**Streitigkeiten aus Teilschuldverschreibungen.**
+§ 83a. (1) Streitigkeiten über Ansprüche, die nach dem Gesetze durch oder gegen einen gemeinsamen Kurator geltend gemacht werden müssen, gehören vor jenen Gerichtshof, der den Kurator zu bestellen hat.
+(2) Für Streitigkeiten über Ansprüche aus Teilschuldverschreibungen und ähnlichen Schuldtiteln, auf die gemäß § 17 des Gesetzes vom 24. April 1874, RGBl. Nr. 49, die Bestimmungen dieses Gesetzes keine Anwendung finden, ist das Gericht des allgemeinen Gerichtsstandes des Schuldners ausschließlich zuständig.
+(3) Die Änderung dieser Gerichtsstände durch Vereinbarung der Parteien ist unzulässig.
+
+## § 83b
+<!-- {"label":"§ 83b","id":"NOR12020867","since":"1914-08-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**Streitigkeiten aus dem Verbandsverhältnisse.**
+§ 83b. (1) Streitigkeiten aus dem Rechtsverhältnisse zwischen einer Aktiengesellschaft, Kommanditgesellschaft auf Aktien, einem Aktienvereine, einer Gesellschaft mit beschränkter Haftung oder Erwerbs- und Wirtschaftsgenossenschaft und den Mitgliedern, sofern es sich um Ansprüche handelt, die allen oder einer bestimmten Gruppe von Teilnehmern gemeinsam sind, sowie Klagen wegen Anfechtung der Generalversammlungsbeschlüsse der genannten Vereinigungen gehören vor den sachlich zuständigen Gerichtshof des Sitzes der Vereinigung.
+(2) Die Änderung dieses Gerichtsstandes durch Vereinbarung der Parteien ist unzulässig.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12020869","since":"1898-01-01"} -->
 

@@ -340,6 +340,13 @@ In jedem Schriftsatze sind ferner die thatsächlichen Verhältnisse, durch welch
 (2) Sind die Urkunden dem Gegner bereits bekannt oder von bedeutendem Umfange, so ist es ausreichend, wenn im Schriftsatze die Urkunden genau bezeichnet und das Anerbieten gemacht wird, deren Einsicht dem Gegner zu gewähren, oder dieselben dem Gerichte auf Verlangen vorzulegen.
 (3) Befinden sich die Urkunden nicht in den Händen der Partei, so hat sie anzugeben, auf welche Weise die Herbeischaffung dieser Urkunden zu veranlassen sei.
 
+## § 80
+<!-- {"label":"§ 80","id":"NOR12020213","since":"1914-08-01"} -->
+
+**§. 80.**
+(1) Falls ein Antrag mittels Schriftsatzes gestellt wird, oder eine auch dem Gegner zur Kenntnis zu bringende Mittheilung an das Gericht mittels Schriftsatzes erfolgt, desgleichen von allen vorbereitenden Schriftsätzen, sind, soweit nicht in diesem Gesetze etwas anderes angeordnet wird, so viele gleichlautende Ausfertigungen des Schriftsatzes zu überreichen, dass jedem der Gegner eine Ausfertigung zugestellt und überdies eine für die Gerichtsacten zurückbehalten werden kann. Den Schriftsätzen sind ferner die zur Verständigung sonstiger Betheiligter erforderlichen Rubriken beizulegen.
+(2) Die Rubriken haben die Bezeichnung des Gerichtes, der Parteien und des Streitgegenstandes in der in §. 75 bestimmten Weise zu enthalten. In den zur Herstellung der Ausfertigungen in gekürzter Form mit Benützung der Rubrik geeigneten Fällen ist in die Rubrik anstatt des Streitgegenstandes das Begehren gleichlautend mit dem Schriftsatze aufzunehmen. Die näheren Bestimmungen sind durch Verordnung zu erlassen.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12020214","since":"1898-01-01"} -->
 
@@ -1893,6 +1900,22 @@ Wird in einem Urtheile ein Gegenstand zuerkannt, der nicht in einem Geldbetrage 
 
 **§. 413.**
 Die Berathung und Abstimmung der Richter ist nicht öffentlich. In schwierigeren Fällen kann der Vorsitzende für diese Berathung einen Berichterstatter bestellen.
+
+## § 416
+<!-- {"label":"§ 416","id":"NOR12020553","since":"1914-08-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**§. 416.**
+(1) Das Urtheil wird den Parteien gegenüber erst mit der Zustellung der schriftlichen Urtheilsausfertigung wirksam.
+(2) Das Gericht ist jedoch an seine Entscheidung gebunden, sobald dieselbe verkündet oder im Falle des §. 415 in schriftlicher Abfassung zur Ausfertigung abgegeben ist.
+(3) Ein in Anwesenheit beider Parteien verkündetes Urteil auf Grund von Verzicht oder Anerkenntnis wird mit der Verkündung den Parteien gegenüber wirksam und ist in schriftlicher Ausfertigung nur auf Verlangen der Parteien zuzustellen. Das dem Klagebegehren stattgebende Versäumungsurteil wird dem Kläger gegenüber mit der Verkündung (§ 414 Absatz 1) wirksam, eine Ausfertigung dieses Urteils wird dem Kläger nur auf sein Verlangen behändigt.
+
+## § 418
+<!-- {"label":"§ 418","id":"NOR12020556","since":"1914-08-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**§. 418.**
+(1) Die für die Gerichtsacten bestimmte schriftliche Abfassung des Urtheiles ist vom Vorsitzenden des Senates und vom Schriftführer zu unterschreiben. Wird durch Versäumungsurteil nach dem Begehren des Klägers oder durch Verzicht- oder Anerkenntnisurteil erkannt, so kann die für die Gerichtsakten bestimmte Abfassung des Urteils durch den vom Richter zu unterschreibenden Urteilsvermerk ersetzt werden. Die näheren Vorschriften über den Urteilsvermerk werden durch Verordnung erlassen.
+(2) Der Auszug eines Urtheiles muss nebst dem Urtheilsspruche auch die in §. 417, Z 1 und 2 bezeichneten Angaben enthalten.
+(3) Vor Zustellung der schriftlichen Urtheilsausfertigungen an die Parteien können Auszüge und Abschriften des Urtheiles nicht ertheilt werden.
 
 ## § 425
 <!-- {"label":"§ 425","id":"NOR12020563","since":"1898-01-01"} -->
