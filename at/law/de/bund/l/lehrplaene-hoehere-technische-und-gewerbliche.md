@@ -123,7 +123,7 @@ Artikel III
 (2) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984 enthaltenen Lehrpläne der Höheren Lehranstalt für Berufstätige für Elektrotechnik (Anlage 2.2), der Höheren Lehranstalt für Berufstätige für elektrische Nachrichtentechnik und Elektronik (Anlage 2.3), des Kollegs für Elektrotechnik (Anlage 3.3.1) und des Kollegs für elektrische Nachrichtentechnik und Elektronik (Anlage 3.3.2) außer Kraft.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR12116143","since":"1998-09-12","amended_by":"BGBl. II Nr. 314/1998"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR40001258","since":"1999-10-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Artikel III
 § 1. (1) Diese Verordnung tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) für den I. Jahrgang mit 1. September 1986, den II. Jahrgang mit 1. September 1987, den III. Jahrgang mit 1. September 1988, den IV. Jahrgang mit 1. September 1989 und den V. Jahrgang mit 1. September 1990 in Kraft.
@@ -172,6 +172,19 @@ hinsichtlich des III., IV. und V. Jahrganges mit 1. September 1996 aufsteigend i
 - 3. die Anlage 3.8 hinsichtlich des 1. Semesters mit 1. September 1998 und hinsichtlich der weiteren Semester semesterweise aufsteigend;
 - 4. die Anlage 7.7 nur bezüglich der den II. Abschnitt (Allgemeines Bildungsziel) betreffenden Bestimmungen mit 1. September 1998;
 - 5. die Anlage 7.7, sofern nicht von Z 4 erfasst, hinsichtlich des I. Jahrganges mit 1. September 1998 und hinsichtlich der weiteren Jahrgänge jahrgangsweise aufsteigend.
+(9) Die Anlagen 1.7, 1.8, 1.9, 3.7, 3.8, 7.7, 7.8 und 7.9 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 373/1999 treten wie folgt in Kraft:
+- 1. die Anlagen 1.7, 1.8, 1.9, 3.7, 3.8, 7.7 und 7.8 treten
+hinsichtlich der Änderungen in den Schulautonomen
+Lehrplanbestimmungen mit 1. September 1999 in Kraft,
+- 2. die Anlagen 1.7, 1.8, 1.9, 3.7, 3.8, 7.7, 7.8 und 7.9 treten
+hinsichtlich der Änderungen in den Allgemeinen Didaktischen
+Grundsätzen und hinsichtlich des Betriebsorganisatorischen
+Seminars sowie die Anlage 1.7 hinsichtlich des
+Pflichtgegenstandes „Textverarbeitung und Publishing” mit
+1. September 1999 in Kraft,
+- 3. die Anlagen 1.7, 3.8 und 7.7 treten hinsichtlich des
+Ausbildungsschwerpunktes „Medieninformatik” mit 1. September
+1999 jahrgangsweise bzw. semesterweise aufsteigend in Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12116144","since":"1998-09-12","amended_by":"BGBl. II Nr. 314/1998"} -->
