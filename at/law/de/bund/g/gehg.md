@@ -173,19 +173,20 @@ zurückgelegt worden ist;
   - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
   - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
   - f) in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen Universität oder Hochschule, der Akademie der bildenden Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums eingegangen worden ist;
-- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 233 Abs. 4 BDG 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
-  - a) in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
-  - b) in einer der Verwendungsgruppen B, L 2b, W 1, H 2, K 1 oder
-K 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
+- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des BDG 1979 oder in einer Verordnung zum BDG 1979 für die Verwendung des Beamten
+  - a) in einer der Verwendungsgruppen A 1, M BO 1, M ZO 1 oder PT 1 oder in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist oder
+  - b) in einer der Verwendungsgruppen A 2, B, L 2b, E 1, W 1,
+M BO 2, M ZO 2, H 2, K 1 oder K 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
-- 6. bei Beamten, die in die Verwendungsgruppen B, L 2b, W 1, H 2, PT 1 bis PT 4, K 1 oder K 2 oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
+- 6. bei Beamten, die in die Verwendungsgruppen A 1, A 2, B, L 2b,
+M BO 1, M ZO 1, M BO 2, M ZO 2, H 2, PT 1 bis PT 4, K 1 oder K 2 ersetzt oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
   - a) an einer höheren Schule oder
   - b) - solange der Beamte damals noch keine Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
 bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Beamte der Verwendungsgruppe L 2a 2 oder L 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten in einer der Verwendungsgruppen A, L PA, L 1, S 1, H 1, PT 1, PT 2 (mit Hochschulbildung) oder für einen Richteramtsanwärter, Richter, Staatsanwalt oder Universitäts(Hochschul)assistenten Ernennungserfordernis gewesen ist.
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten in einer der Verwendungsgruppen A 1, A, L PA, L 1, M BO 1, M ZO 1, H 1, PT 1 oder PT 2 (mit Hochschulbildung) oder für einen Richteramtsanwärter, Richter, Staatsanwalt oder Universitäts(Hochschul)assistenten Ernennungserfordernis gewesen ist.
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfaßt bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze
 - 1. anzuwenden sind, höchstens die in den Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer,
 - 2. nicht anzuwenden sind, höchstens das in der Anlage festgesetzte Höchstausmaß.
@@ -214,9 +215,9 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
 (7) Die gemäß Abs. 1 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
-(8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 86 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
+(8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 114 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung soll möglichst gleichzeitig mit der Ernennung des Beamten vorgenommen werden.
-(10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
+(10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12109201","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -349,7 +350,7 @@ Anspruch auf eine Nebengebühr kann immer nur für Zeiträume bestehen, für die
 - 1. der Beamte am Ende des unmittelbar vorangegangenen Dienstverhältnisses als Vertragsbediensteter des Bundes das betreffende Pauschale bereits gemäß § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 15 Abs. 2 bezogen hat und
 - 2. die Anspruchsvoraussetzungen für die Nebengebühr sowie Art und Ausmaß der Dienstleistungen nach wie vor unverändert gegeben sind.
 (3) Das Pauschale hat den ermittelten Durchschnittswerten unter Bedachtnahme auf Abs. 5 angemessen zu sein und ist
-- 1. bei Pauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Hundertsatz des Gehaltes zuzüglich einer allfälligen Dienstalterszulage, Dienstzulage, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulage, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Truppendienstzulage, Truppenverwendungszulage, Wachdienstzulage und Teuerungszulage,
+- 1. bei Pauschalierung der Überstundenvergütung und der Sonn- und Feiertagsvergütung in einem Hundertsatz des Gehaltes zuzüglich einer allfälligen Dienstalterszulage, Dienstzulage, Funktionszulage, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulage, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Truppendienstzulage, Truppenverwendungszulage, Wachdienstzulage und Teuerungszulage,
 - 2. bei Pauschalierung von Nebengebühren gemäß Abs. 1 Z 2, 4 bis 6, 8 und 9 in einem Hundertsatz des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung und
 - 3. bei den übrigen Nebengebühren in einem Schillingbetrag
 festzusetzen.
@@ -3123,10 +3124,19 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütun
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40031184","since":"1995-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-§ 113. (1) (Anm.: tritt mit 1. 1. 1995 in Kraft)
-(2) (Anm.: tritt mit 1. 1. 1995 in Kraft)
-(3) (Anm.: tritt mit 1. 1. 1995 in Kraft)
-(4) (Anm.: tritt mit 1. 1. 1995 in Kraft)
+ABSCHNITT XI
+ÜBERGANGSBESTIMMUNGEN
+UNTERABSCHNITT A
+Allgemeine Übergangsbestimmungen
+§ 113. (1) Wurde ein früheres Bundesdienstverhältnis des Beamten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
+(2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
+- 1. dem Beamten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
+- 2. der Beamte nicht innerhalb von drei Jahren nach Beendigung dieses Bundesdienstverhältnisses ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingegangen ist oder
+- 3. der Beamte beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
+(3) Für Lehrer, die sich am 1. September 1992 im Dienststand befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 12 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
+(4) Diese Maßnahme wird wirksam:
+- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
+- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
 (5) (Anm.: tritt mit 1. 5. 1995 in Kraft)
 (6) (Anm.: tritt mit 1. 5. 1995 in Kraft)
 (7) (Anm.: tritt mit 1. 5. 1995 in Kraft)
