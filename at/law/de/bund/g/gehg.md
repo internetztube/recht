@@ -238,7 +238,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12114547","since":"1997-08-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 13","id":"NOR12114548","since":"1997-08-20","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -4525,7 +4525,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12113088","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 161","id":"NOR12112706","since":"1997-08-20","amended_by":"BGBl. I Nr. 110/1997"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4667,6 +4667,13 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 - 4. § 12 Abs. 3 und 5, § 15 Abs. 2, 2a und 8, § 16a Abs. 3, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19a Abs. 2, § 19b Abs. 2, § 20d Abs. 2, § 24 Abs. 1, § 24a Abs. 3, § 24b Abs. 7, § 39 Abs. 1, § 51c Abs. 4, § 57 Abs. 1, 6 und 9, § 67, § 80 Abs. 1, § 82 Abs. 3, § 97 Abs. 1, § 105 Abs. 6a, § 121 Abs. 4, § 128 Abs. 3, § 142 Abs. 1 und § 157a sowie die Aufhebung des § 105 Abs. 6b und des § 107a samt Überschrift mit 15. Februar 1997,
 - 5. § 10 Abs. 4 Z 2, § 13 Abs. 10, § 15a Abs. 1 Z 1, § 16 Abs. 9, § 21 Abs. 6, § 22 Abs. 10 Z 1, § 36a, § 37 Abs. 7 bis 7b, § 40b Abs. 5 Z 1, § 61 Abs. 13, § 78 Abs. 6 bis 6b, § 83 Abs. 2 Z 1, § 89 Abs. 1, § 95 Abs. 8 bis 8b, § 99, § 112 Abs. 4 Z 1 und § 113a Abs. 5 mit 1. Juli 1997,
 - 6. § 57 Abs. 12 mit 1. September 1997.
+(24) Es treten in Kraft:
+- 1. § 48a samt Überschrift, § 49a Abs. 2 und 3, § 49b Z 1 und 2, § 50 (soweit er sich auf Universitäts(Hochschul)dozenten bezieht) samt Überschrift, § 51 samt Überschrift, § 51a, § 52 samt Überschrift, die §§ 53 und 53a und § 54 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 mit 1. Oktober 1997,
+- 2. die §§ 48 und 49 samt Überschriften, § 50 (soweit er sich nicht auf Universitäts(Hochschul)dozenten bezieht) und § 50a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 mit 1. März 1998,
+- 3. die Aufhebung der §§ 53 und 53a in der Fassung der Bundesgesetze BGBl. Nr. 201/1996 und 375/1996 durch Bundesgesetz BGBl. I Nr. 109/1997 mit 1. Oktober 1997.
+(25) § 52a in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 tritt mit 1. Oktober 1997 in Kraft und mit Ablauf des 28. Februar 1998 außer Kraft.
+(Anm.: Abs. 26 wurde nicht vergeben)
+(27) Die §§ 105 und 105a samt Überschriften und § 113b Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/1997 treten mit 1. Juli 1997 in Kraft.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
