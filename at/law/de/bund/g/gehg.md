@@ -148,7 +148,7 @@ der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnis
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12107457","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 12","id":"NOR40020194","since":"1994-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -335,7 +335,7 @@ festzusetzen.
 (7) Der Bundeskanzler und der Bundesminister für Finanzen haben, soweit ihnen eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereiche sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12105535","since":"1991-07-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 15a","id":"NOR12109517","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 15a. (1) Für Zeiträume, in denen
 - 1. die Wochendienstzeit nach den §§ 50a oder 50b auf die Hälfte herabgesetzt ist oder
@@ -466,7 +466,7 @@ monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerst�
 (9) Der Fahrtkostenzuschuß gilt als Aufwandsentschädigung.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR12103223","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 20c","id":"NOR40020202","since":"1994-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Jubiläumszuwendung
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
@@ -537,11 +537,11 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12105714","since":"1991-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
+<!-- {"label":"§ 22","id":"NOR12107210","since":"1994-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
-(2) Der Pensionsbeitrag beträgt 10,0 vH der Bemessungsgrundlage. Diese besteht aus
+(2) Der Pensionsbeitrag beträgt 10,25% der Bemessungsgrundlage. Diese besteht aus
 - 1. dem Gehalt,
 - 2. den als ruhegenußfähig erklärten Zulagen und
 - 3. den einen Anspruch auf eine Zulage zum Ruhegenuß begründenden Zulagen,
@@ -595,7 +595,7 @@ der Bemessungsgrundlage. Aus wichtigen dienstlichen Gründen kann mit Zustimmung
 - 2. für einen PKW-Abstellplatz in der Höhe des zehnfachen Hauptmietzinses, den der Bund als Vermieter für einen Quadratmeter Nutzfläche einer im Eigentum des Bundes stehenden Wohnung erster Qualität üblicherweise erhalten würde, festzusetzen. Ist die Garage nicht beheizt bzw. der Abstellplatz nicht überdacht, so ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR12102459","since":"1987-01-01","amended_by":"BGBl. Nr. 387/1986"} -->
+<!-- {"label":"§ 24b","id":"NOR12108234","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 24b. (1) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten hat der Beamte in voller Höhe zu tragen.
 (2) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben sowie an den Heiz- und Warmwasserkosten richten sich nach dem Verhältnis der Nutzfläche der Wohnung oder sonstigen Räumlichkeit zur Gesamtnutzfläche der Baulichkeit.
@@ -664,7 +664,7 @@ des Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12107113","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
+<!-- {"label":"§ 28","id":"NOR12108235","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT II
 Beamte der Allgemeinen Verwaltung und in handwerklicher Verwendung
@@ -737,7 +737,7 @@ Dienstalterszulage
 Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12106685","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 30","id":"NOR12108236","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Verwaltungsdienstzulage
 § 30. (1) Dem Beamten der Allgemeinen Verwaltung gebührt neben dem Gehalt eine ruhegenußfähige Verwaltungsdienstzulage. Sie beträgt bei Beamten
@@ -763,7 +763,7 @@ Verwendungszulage, Verwendungsabgeltung
 (6) Hat ein Beamter in einem Dienstbereich, bei dem es gemäß § 41 BDG 1979 nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, während der letzten 15 Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand während insgesamt 144 Monaten hindurch Anspruch auf eine Verwendungszulage nach Abs. 1 Z 3 gehabt und ist dieser Anspruch vor seinem Übertritt oder seiner Versetzung in den Ruhestand weggefallen, so ist diese Zulage nach den der letzten Bemessung zugrundeliegenden Kriterien (Anzahl der Vorrückungsbeträge oder Hundertsätze des Gehaltes der Gehaltsstufe 2 der Dienstklasse V) ruhegenußfähig.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR12108237","since":"1993-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 30b","id":"NOR12108393","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Pflegedienstzulage
 § 30b. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes, BGBl. Nr. 102/1961, oder des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, oder des Hebammengesetzes 1963, BGBl. Nr. 3/1964, berechtigt sind, gebührt für die Dauer der einschlägigen Verwendung eine ruhegenußfähige Pflegedienstzulage.
@@ -775,7 +775,7 @@ Pflegedienstzulage
   - b) ab der Gehaltsstufe 10 der Dienstklasse III 1.676 S.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR12106687","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 30c","id":"NOR12108238","since":"1994-01-01"} -->
 
 Pflegedienst-Chargenzulage
 § 30c. (1) Beamten des Krankenpflegefachdienstes, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes in der jeweils geltenden Fassung berechtigt sind, gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen zusätzlich zur Pflegedienstzulage eine ruhegenußfähige Pflegedienst-Chargenzulage.
@@ -825,7 +825,7 @@ Beförderung
 (3) Ist bei einer Überstellung nach § 12a Abs. 6 oder 7 die bisherige Dienstklasse des Beamten in der neuen Verwendungsgruppe nicht mehr durch Zeitvorrückung erreichbar, so gebühren dem Beamten die höchste Gehaltsstufe der Dienstklasse, die in der niedrigeren Verwendungsgruppe noch durch Zeitvorrückung erreichbar ist, und die entsprechende Dienstalterszulage.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12106688","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 38","id":"NOR12109521","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Exekutivdienst
 § 38. (1) Dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und bei den Sicherheitsdirektionen gebührt,
@@ -846,7 +846,7 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Wachebeamte geltenden Bestimmungen des § 74a Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, daß für die im Abs. 3 Z 3 angeführten Beamten die Bestimmungen für die Wachebeamten des Sicherheitswachdienstes gelten.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12106689","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 38a","id":"NOR12108240","since":"1994-01-01"} -->
 
 Omnibuslenkerzulage
 § 38a. (1) Dem Beamten des Mittleren Post- und Fernmeldedienstes gebührt,
@@ -856,7 +856,7 @@ eine Omnibuslenkerzulage von 737 S.
 (2) Von der Omnibuslenkerzulage und dem der Omnibuslenkerzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12106690","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 39","id":"NOR12108241","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 UNTERABSCHNITT B
 Beamte in handwerklicher Verwendung
@@ -920,7 +920,7 @@ Richteramtsanwärter und Richter
 § 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im Richterdienstgesetz geregelt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12107461","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 42","id":"NOR12108242","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 UNTERABSCHNITT B
 Staatsanwälte
@@ -961,7 +961,7 @@ Das Gehalt des Leiters der Generalprokuratur beträgt 77 504 S.
 (6) Für die Vorrückung der Staatsanwälte ist die Dienstzeit maßgebend, die sich aus der Anwendung der §§ 8 und 10 und der Bestimmungen über den Vorrückungsstichtag ergibt, soweit sie vier Jahre übersteigt. § 66 Abs. 3 und 4 des Richterdienstgesetzes ist sinngemäß anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12106692","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 43","id":"NOR12108243","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstalterszulage
 § 43. (1) Dem Staatsanwalt, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 884 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
@@ -1033,7 +1033,7 @@ Hundertsatz
 § 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Staatsanwalt gemäß § 42 Abs. 6 maßgebend gewesen wäre.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12106693","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 48","id":"NOR12108244","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT IV
 Hochschullehrer
@@ -1101,7 +1101,7 @@ Z 1 lit. a und b und Z 2 lit. a BDG 1979 ............ 4,00 vH,
 lit. c und d und Z 2 lit. b und c BDG 1979 .......... 3,50 vH.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12106694","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 50","id":"NOR12108245","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstalterszulage
 § 50. (1) Dem Universitäts(Hochschul)assistenten gebührt eine Dienstalterszulage nach § 56 Abs. 1.
@@ -1231,7 +1231,7 @@ gemäß § 48 Abs. 2,
 (3) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12107176","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 55","id":"NOR12108246","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT V
 Lehrer
@@ -1267,14 +1267,14 @@ Schilling
 (3) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind auf Lehrer mit der Abweichung anzuwenden, daß an die Stelle des Kalenderjahres das Schuljahr tritt. Als Schuljahr gilt der Zeitraum vom 1. September bis zum 31. August.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12106696","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 56","id":"NOR12108247","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstalterszulage
 § 56. (1) Dem Lehrer, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 2 966 S.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12106697","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 57","id":"NOR12108248","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen.
@@ -1362,7 +1362,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (11) Verringert sich die Dienstzulage nach Abs. 10, ohne daß bis zur Versetzung oder den Übertritt in den Ruhestand neuerlich ein Anspruch auf eine solche Dienstzulage entsteht, ist bei der Ermittlung des ruhegenußfähigen Monatsbezuges die Dienstzulage in jenem Ausmaß zu berücksichtigen, in dem sie unmittelbar vor der Anwendung des Abs. 10 gebührt hat.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12106699","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 58","id":"NOR12108249","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1408,7 +1408,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) Die Dienstzulagen nach den Abs. 2 bis 7 und die Ergänzungszulage nach Abs. 8 sind für die Bemessung des Ruhegenusses anrechenbar. Im Falle des Abs. 7 ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12106701","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 59","id":"NOR12108250","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter an Kunsthochschulen (Kunsthochschul-Organisationsgesetz) sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 2 486 S.
@@ -1476,7 +1476,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (13) Die Dienstzulagen nach den Abs. 1 bis 12 sind ruhegenußfähig, wenn die Verwendung, die den Anspruch auf die Dienstzulage begründet, mindestens ein Jahr gedauert hat und der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand noch in dieser Verwendung gestanden ist. Bei Lehrern, deren Dienstzulage nach § 58 Abs. 7 zu bemessen ist, ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR12107486","since":"1993-09-01","amended_by":"BGBl. Nr. 519/1993"} -->
+<!-- {"label":"§ 59a","id":"NOR12108251","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 836 S,
@@ -1528,7 +1528,7 @@ L 2a 2 L 1
 Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn der Lehrer ununterbrochen durch mindestens zehn Jahre in einer den Anspruch auf diese Dienstzulage begründenden Verwendung gestanden ist und der Anspruch erst in den letzten zwei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand weggefallen ist.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12106703","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 59b","id":"NOR12108252","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt den Lehrern für die Dauer einer der
 nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
@@ -1614,7 +1614,7 @@ bezogen hat. Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anre
 § 59e. Von den Dienstzulagen nach den §§ 59 bis 59d sowie von dem diesen Dienstzulagen entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12106706","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 60","id":"NOR12108253","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -1661,7 +1661,7 @@ eine Dienstzulage von 493 S. Sie erhöht sich bei den an Polytechnischen Lehrgä
 (8) Wenn in den Fällen des Abs. 6 der Unterricht nur im halben Umfang des Unterrichtes an einer Übungsschule erteilt wird, gebührt die nach Abs. 7 zustehende Dienstzulage im halben Ausmaß.
 
 ## § 60a
-<!-- {"label":"§ 60a","id":"NOR12106707","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 60a","id":"NOR12108254","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Erzieherzulage
 § 60a. (1) Lehrern (Erziehern), die
@@ -1733,7 +1733,7 @@ je Studenten, um den die Zahl vier unterschritten wird. Auf die für die Höhe d
 (5) Die Vergütungen für Schulpraktika sind semesterweise im nachhinein abzurechnen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR12106709","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 62a","id":"NOR12108256","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 62a. (1) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten im Rahmen der Einführungsphase des Schulpraktikums betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 5 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
 (2) Für die Mitwirkung an den im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan von Universitätslehrern durchzuführenden Seminarstunden gebührt dem Lehrer der Verwendungsgruppe L 1 eine Vergütung. Die Vergütung beträgt 4 811 S, wenn auf jeden mitwirkenden Lehrer im Durchschnitt wenigstens 10 teilnehmende Studenten entfallen. Diese Vergütung vermindert sich um 5 vH je Studenten, um den die Verhältniszahl 10 unterschritten wird. Bei der Berechnung der Verhältniszahl sind Bruchteile des Berechnungsergebnisses von weniger als 0,5 zu vernachlässigen und Bruchteile von 0,5 und mehr als ganze Zahl zu werten.
@@ -1786,7 +1786,7 @@ so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben w
 (3) Erfüllt ein Lehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen die für Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 2.3 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, sondern lediglich gemäß § 125b, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L2a1 maßgebend war, oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L2a2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12107177","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 65","id":"NOR12108257","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT VI
 Beamte des Schulaufsichtsdienstes
@@ -1879,7 +1879,7 @@ Betrauung mit Aufgaben der Schulaufsicht
 (3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12106711","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 72","id":"NOR12108258","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT VII
 Wachebeamte
@@ -1905,7 +1905,7 @@ Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschni
 - 2. § 30a auf Wachebeamte aller Verwendungsgruppen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12106712","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 73","id":"NOR12108259","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstzulagen
 § 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige
@@ -1967,13 +1967,13 @@ zurückgelegte Zeit bis zum Höchstausmaß von vier Jahren für die Vorrückung 
 (8) Wird ein Beamter der Verwendungsgruppe W 1 in die Dienstklasse V ernannt und ist sein Gehalt (einschließlich einer allfälligen Dienstzulage nach Abs. 1) niedriger als das Gehalt (einschließlich einer allfälligen Dienstzulage nach Abs. 7), auf das er Anspruch hätte, wenn er in der Dienstklasse IV geblieben wäre, so gebührt ihm eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf das bisherige Gehalt (einschließlich einer allfälligen Dienstzulage nach Abs. 7).
 
 ## § 73a
-<!-- {"label":"§ 73a","id":"NOR12106713","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 73a","id":"NOR12108260","since":"1994-01-01"} -->
 
 Besondere Dienstzulage
 § 73a. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 1 004 S, in der Verwendungsgruppe W 2 1 059 S und in der Verwendungsgruppe W 1 1 257 S.
 
 ## § 73b
-<!-- {"label":"§ 73b","id":"NOR12107180","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 73b","id":"NOR12108261","since":"1994-01-01"} -->
 
 Dienstzulage
 § 73b. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 12.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 595 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundeskanzlers.
@@ -2008,7 +2008,7 @@ zweiter Stellvertreter des Leiters einer Zollwachabteilung mit einem Personalsta
 (4) Die im Abs. 1 angeführte Dienstzulage ist auch dann der Bemessung des Ruhegenusses zugrundelegen, wenn sie der Beamte bis zum Beginn einer Dienstunfähigkeit bezogen hat, die für seine Versetzung in den Ruhestand maßgebend war.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12106715","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 74","id":"NOR12108262","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Wachdienstzulage
 § 74. (1) Dem Wachebeamten gebührt,
@@ -2026,7 +2026,7 @@ W 1 989
 (3) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 74a
-<!-- {"label":"§ 74a","id":"NOR12106049","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 74a","id":"NOR12108263","since":"1994-01-01"} -->
 
 Vergütung für besondere Gefährdung
 § 74a. (1) Dem exekutivdienstfähigen Wachebeamten gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 6,35% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
@@ -2046,7 +2046,7 @@ Die Verordnung bedarf der Zustimmung des Bundeskanzlers.
 (8) Die Abs. 1 bis 7 sind auf die Teilnehmer an der kursmäßigen Grundausbildung an der Justizwachschule nicht anzuwenden.
 
 ## § 74b
-<!-- {"label":"§ 74b","id":"NOR12106716","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 74b","id":"NOR12108264","since":"1994-01-01"} -->
 
 Vergütung für Wachebeamte
 § 74b. (1) Dem Wachebeamten gebührt für wachespezifische Belastungen eine monatliche Vergütung von 832 S.
@@ -2074,7 +2074,7 @@ Gehalt und Dienstalterszulage
 (4) § 13 Abs. 1 ist auf Berufsoffiziere mit der Abweichung anzuwenden, daß im Anwendungsbereich des § 80 des Heeresdisziplinargesetzes 1985, BGBl. Nr. 294, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12106717","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 76","id":"NOR12108265","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstzulagen
 § 76. (1) Den Berufsoffizieren gebührt eine ruhegenußfähige
@@ -2100,7 +2100,7 @@ von mindestens acht Jahren oder ab der Ernennung in die Dienstklasse IV einem Ha
 gleichzuhalten.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12106718","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 76a","id":"NOR12108266","since":"1994-01-01"} -->
 
 Heeresdienstzulage
 § 76a. (1) Dem Berufsoffizier gebührt eine für die Bemessung
@@ -2116,7 +2116,7 @@ in der Dienstklasse V ................................. 596 S.
 (2) Für die Anwendung des § 33 Abs. 3 gilt die Heeresdienstzulage als Gehaltsbestandteil.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12106719","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 77","id":"NOR12108267","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 77. (1) Dem Berufsoffizier gebührt,
 - 1. solange er im Truppendienst verwendet wird,
@@ -2126,7 +2126,7 @@ eine Truppendienstzulage von 989 S.
 (3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12106720","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 78","id":"NOR12108268","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 UNTERABSCHNITT B
 Zeitverpflichtete Soldaten
@@ -2172,13 +2172,13 @@ entsprechen. § 30b Abs. 2 Z 3 lit. b ist nicht anzuwenden.
 § 79. Wird ein zeitverpflichteter Soldat in eine andere Dienststufe überstellt, so bleibt er in der erreichten Gehaltsstufe. Eine Änderung des nächsten Vorrückungstermines tritt nicht ein.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR12106721","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 79a","id":"NOR12108269","since":"1994-01-01"} -->
 
 Heeresdienstzulage
 § 79a. Dem zeitverpflichteten Soldaten gebührt eine Heeresdienstzulage in der Höhe von 2 532 S.
 
 ## § 79b
-<!-- {"label":"§ 79b","id":"NOR12106722","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 79b","id":"NOR12108270","since":"1994-01-01"} -->
 
 Truppenverwendungszulage
 § 79b. Dem zeitverpflichteten Soldaten gebührt,
@@ -2226,7 +2226,7 @@ Sterbekostenbeitrag
 (2) Sind anspruchsberechtigte gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teile den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tode gepflegt haben.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12106723","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 82a","id":"NOR12108271","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT IX
 Beamte der Post- und Telegraphenverwaltung
@@ -2275,7 +2275,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR12107465","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 82c","id":"NOR12108272","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Dienstzulage, Dienstabgeltung
 § 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
@@ -2509,7 +2509,7 @@ Anwendungsbereich
 § 83. Dieser Abschnitt ist auf die Besoldungsgruppe der Beamten des Krankenpflegedienstes anzuwenden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12106725","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 84","id":"NOR12108273","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Gehalt
 § 84. (1) Das Gehalt des Beamten des Krankenpflegedienstes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
@@ -2549,7 +2549,7 @@ Dienstalterszulage
 § 84a. Dem Beamten des Krankenpflegedienstes gebührt nach zwei Jahren, die er in der höchsten Gehaltsstufe seiner Verwendungsgruppe verbracht hat, eine ruhegenußfähige Dienstalterszulage im Ausmaß eines Vorrückungsbetrages seiner Verwendungsgruppe. Die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen seiner Verwendungsgruppe. Die §§ 8 und 10 sind auf die Zeiträume von zwei und vier Jahren anzuwenden.
 
 ## § 84b
-<!-- {"label":"§ 84b","id":"NOR12106726","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 84b","id":"NOR12108274","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Pflegedienst-Chargenzulage
 § 84b. (1) Beamten des Krankenpflegedienstes gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen eine ruhegenußfähige Pflegedienst-Chargenzulage.
@@ -2559,7 +2559,7 @@ Pflegedienst-Chargenzulage
 - 3. für Oberinnen (Pflegevorsteher) und Leitende medizinischtechnische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 3 274 S.
 
 ## § 84c
-<!-- {"label":"§ 84c","id":"NOR12106727","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 84c","id":"NOR12108275","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Vergütung für Beamte des Krankenpflegedienstes
 § 84c. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
@@ -2581,7 +2581,7 @@ ABSCHNITT XI
 § 85. (Anm.: aufgehoben durch BGBl. Nr. 518/1993)
 
 ## § 85b
-<!-- {"label":"§ 85b","id":"NOR12106728","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 85b","id":"NOR12108276","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 85b. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 466 S.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
@@ -2592,7 +2592,7 @@ ABSCHNITT XI
 § 85c. (Anm.: Gegenstandslos)
 
 ## § 85d
-<!-- {"label":"§ 85d","id":"NOR12106729","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 85d","id":"NOR12108277","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 2 234 S.
 (2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sowie der § 77 mit der Maßgabe anzuwenden, daß
@@ -2625,7 +2625,7 @@ Dienstalterszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienst
 (7) Ist das jeweilige Gehalt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Beamten höher als das Gehalt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Beamten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Verwendungsgruppe der Beamten des Krankenpflegedienstes zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 85f
-<!-- {"label":"§ 85f","id":"NOR12106730","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 85f","id":"NOR12108278","since":"1994-01-01"} -->
 
 Vergütung im militärluftfahrttechnischen Dienst
 § 85f. (1) Beamten der Allgemeinen Verwaltung, Beamten in handwerklicher Verwendung und Berufsoffizieren gebührt eine monatliche Vergütung, wenn sie
@@ -2684,7 +2684,7 @@ H 1 und A 1 700 3 150
 in dem Ausmaß, das der Arbeitszeit entspricht.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12106731","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 86","id":"NOR12108279","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 86. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
 (2) Ein Beamter, der dem im Abs. 1 umschriebenen
@@ -2876,7 +2876,7 @@ Die besoldungsrechtliche Stellung des Beamten, der sowohl am 31. März als auch 
 Artikel III der 28. Gehaltsgesetz-Novelle, BGBl. Nr. 396/1975, wird bezüglich des Art. II der 4. Schulorganisationsgesetz-Novelle mit 31. August 1993, bezüglich der Schulversuche „Ganztagsschule“ und „Tagesheimschule“ hinsichtlich der Vorschulstufe, der 1., 5. und 9. Schulstufe mit Ablauf des 31. August 1994, hinsichtlich der 2., 6. und 10. Schulstufe mit Ablauf des 31. August 1995, hinsichtlich der 3., 7. und 11. Schulstufe mit Ablauf des 31. August 1996 und hinsichtlich der 4., 8. und 12. Schulstufe mit Ablauf des 31. August 1997 aufgehoben.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161560","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"Art. 4","id":"NOR12161583","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Artikel IV
 (Anm.: Zu § 48 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
@@ -2909,7 +2909,7 @@ Schilling
 (4) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 tritt mit 1. Jänner 1993 in Kraft.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161352","since":"1983-09-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161228","since":"1969-03-01"} -->
 
 Artikel V
 (Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
@@ -3050,7 +3050,7 @@ Artikel XXI
 (Anm.: Abs. 10 und 11 Vollziehungsklausel)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12098113","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+<!-- {"label":"Anl. 1","id":"NOR12108281","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Anlage
 -------------------
