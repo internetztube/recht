@@ -1029,7 +1029,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 gewährt werden.
 (3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten (Vertrags-Gruppenpraxen) in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
-(5) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
+(5) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40022811","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -1314,7 +1314,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 <!-- {"label":"§ 98","id":"NOR40015882","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Beziehungen zu anderen als in § 97 genannten Krankenanstalten**
-§ 98. (1) Der Erkrankte kann auch in eine andere als in § 97 genannte Krankenanstalt aufgenommen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 97 gleichzuhalten. § 149 Abs. 3, 4 und 6 ASVG sind anzuwenden.
+§ 98. (1) Der Erkrankte kann auch in eine andere als in § 97 genannte Krankenanstalt aufgenommen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 97 gleichzuhalten. § 149 Abs. 3, 3a, 3b, 4 und 6 ASVG sind anzuwenden.
 (2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
 
 ## § 98a
@@ -1984,22 +1984,25 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 113 Abs. 1 
 (5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 60), das den Betrag gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 139 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (6) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Die Teilpension gebührt in Höhe der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension, wenn das Gesamteinkommen 12 000 S (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 2. Die Teilpension gebührt in Höhe der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 12 000 S (Anm. 1) bis 18 000 S (Anm. 2) sind 30%,
-  - b) über 18 000 S (Anm. 2) bis 24 000 S (Anm. 3) sind 40% und
-  - c) über 24 000 S (Anm. 3) sind 50%
+  - a) über 897,58 € (Anm. 1) bis 1 346,41 € (Anm. 2) sind 30%,
+  - b) über 1 346,41 € (Anm. 2) bis 1 795,16 € (Anm. 3) sind 40% und
+  - c) über 1 795,16 € (Anm. 3) sind 50%
 dieser Gesamteinkommensteile anzurechnen.
 - 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension noch das Erwerbseinkommen übersteigen.
-An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
 (7) Der Prozentsatz der Teilpension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen, Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 50;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
-(___________________
-Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 12 351 S
-Anm. 2: für 2001: 18 527 S
-Anm. 3: für 2001: 24 702 S)
+(________________
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 907,45 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 911,99 €
+Anm. 2: für 2002: 1 361,22 €
+für 2003: 1 368,03 €
+Anm. 3: für 2002: 1 814,91 €
+für 2003: 1 823,98 €)
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40011962","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
@@ -3834,7 +3837,7 @@ im Jahr 2017 durch 210,
 im Jahr 2018 durch 212 und
 im Jahr 2019 durch 214,
 monatliche Gesamtbeitragsgrundlagen zu ersetzen ist.
-(18a) Bei Pensionen mit Stichtag nach dem 31. Dezember 2002 und vor dem 1. Jänner 2020 ist § 122 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 mit der Maßgabe anzuwenden, daß für Zwecke einer Vergleichsrechnung jene Bemessungsgrundlage zu ermitteln ist, die heranzuziehen wäre, wenn der (die) Versicherte am Stichtag das Regelpensionsalter bereits erreicht hätte (Vergleichsbemessungsgrundlage). Bei einer Vergleichsbemessungsgrundlage von 10 000 S und weniger darf die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage die Vergleichsbemessungsgrundlage nicht unterschreiten. Bei einer Vergleichsbemessungsgrundlage von 40 000 S und mehr darf die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage die Vergleichsbemessungsgrundlage um nicht mehr als 7% unterschreiten. Bei einer Vergleichsbemessungsgrundlage zwischen 10 000 S und 40 000 S vermindert sich dieser Prozentsatz im Verhältnis der um 10 000 S verminderten Vergleichsbemessungsgrundlage zu 30 000 S. Der so ermittelte Prozentsatz ist auf drei Dezimalstellen zu runden. Die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage darf in diesem Fall die Vergleichsbemessungsgrundlage um nicht mehr als diesen Prozentsatz unterschreiten. Die Bundesregierung hat zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr einen Anpassungsfaktor zu ermitteln und kundzumachen, um den die im zweiten, dritten und vierten Satz genannten Schillingbeträge anzupassen sind. Die Höhe dieses Anpassungsfaktors hat sich am Anpassungsfaktor gemäß § 108f ASVG zu orientieren. Der Bundesminister für Arbeit, Gesundheit und Soziales hat den Vorschlag für die Anpassung jedes Jahr bis spätestens 10. November in der Bundesregierung einzubringen. Die Verordnung über die Anpassung ist erstmals im Jahr 2003 zu erlassen.
+(18a) Bei Pensionen mit Stichtag nach dem 31. Dezember 2002 und vor dem 1. Jänner 2020 ist § 122 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 mit der Maßgabe anzuwenden, daß für Zwecke einer Vergleichsrechnung jene Bemessungsgrundlage zu ermitteln ist, die heranzuziehen wäre, wenn der (die) Versicherte am Stichtag das Regelpensionsalter bereits erreicht hätte (Vergleichsbemessungsgrundlage). Bei einer Vergleichsbemessungsgrundlage von 726,73 € und weniger darf die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage die Vergleichsbemessungsgrundlage nicht unterschreiten. Bei einer Vergleichsbemessungsgrundlage von 2 906,91 € und mehr darf die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage die Vergleichsbemessungsgrundlage um nicht mehr als 7% unterschreiten. Bei einer Vergleichsbemessungsgrundlage zwischen 726,73 € und 2 906,91 € vermindert sich dieser Prozentsatz im Verhältnis der um 726,73 € verminderten Vergleichsbemessungsgrundlage zu 2 180,19 €. Der so ermittelte Prozentsatz ist auf drei Dezimalstellen zu runden. Die gemäß § 122 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 zu ermittelnde Bemessungsgrundlage darf in diesem Fall die Vergleichsbemessungsgrundlage um nicht mehr als diesen Prozentsatz unterschreiten. Die Bundesregierung hat zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr einen Anpassungsfaktor zu ermitteln und kundzumachen, um den die im zweiten, dritten und vierten Satz genannten Beträge anzupassen sind. Die Höhe dieses Anpassungsfaktors hat sich am Anpassungsfaktor gemäß § 108f ASVG zu orientieren. Der Bundesminister für Arbeit, Gesundheit und Soziales hat den Vorschlag für die Anpassung jedes Jahr bis spätestens 10. November in der Bundesregierung einzubringen. Die Verordnung über die Anpassung ist erstmals im Jahr 2003 zu erlassen.
 (19) Abweichend von § 132 Abs. 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 darf der Anrechnungsbetrag
 - 1. im Jahr 2001 10%,
 - 2. im Jahr 2002 20%,
