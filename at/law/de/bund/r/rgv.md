@@ -1,0 +1,337 @@
+---
+title: "Reisegebührenvorschrift 1955"
+short: "RGV"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 133/1955"
+source_id: "10008156"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Reisegebührenvorschrift 1955
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12093273","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§2. (1) Eine Dienstreise im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund einer Dienstinstruktion an einen außerhalb des Dienstortes (außerhalb des Ortes der Dienstzuteilung) gelegenen Ort begibt und die Wegstrecke von der Dienststelle zu diesem Ort mehr als 2 Kilometer beträgt. Als Dienstreise gilt auch
+- a) die Reise zur Ablegung dienstrechtlich vorgesehener Fachprüfungen,
+- b) die Reise zum und vom nächstgelegenen Nächtigungsort, falls die Nächtigung im Ort der auswärtigen Dienstverrichtung nachweislich nicht möglich ist,
+- c) unter der Voraussetzung des ersten Satzes die Reisebewegung in den Ort der Dienstzuteilung und zurück.
+(2) Eine Dienstverrichtung im Dienstort im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund seiner Dienstinstruktion im Dienstort zu einer Dienstverrichtungsstelle begibt und die Wegstrecke von der Dienststelle zur Dienstverrichtungsstelle mehr als 2 Kilometer beträgt.
+(3) Eine Dienstzuteilung im Sinne dieser Verordnung liegt vor, wenn ein Beamter an einem anderen Ort als dem Dienstort einer Dienststelle zur vorübergehenden Dienstleistung zugewiesen wird und für die Dauer dieser Verwendung entweder der Dienstaufsicht des Leiters dieser Dienststelle unterliegt oder mit der Leitung der zugewiesenen Dienststelle betraut wird.
+(4) Eine Versetzung im Sinne dieser Verordnung liegt vor, wenn der Beamte in einem neuen Dienstort einer Dienststelle zur dauernden Dienstleistung zugewiesen wird. Als Versetzung gilt auch der mit der Aufnahme eines Vertragsbediensteten des Bundes in das öffentlich-rechtliche Dienstverhältnis verbundene Wechsel des Dienstortes.
+(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann das Bundeskanzleramt festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12093274","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+ABSCHNITT II
+Dienstreisen
+§4. Bei Dienstreisen gebührt dem Beamten:
+- 1. die Reisekostenvergütung; sie umfaßt die Kosten der Beförderung der Person und des notwendigen Reise- und Dienstgepäcks mit einem Massenbeförderungsmittel für die Strecke zwischen der Dienststelle und dem Ort der Dienstverrichtung, die Kosten der Benützung anderer Beförderungsmittel, sowie die Entschädigung für Wegstrecken (Kilometergeld);
+- 2. die Reisezulage; sie dient der Bestreitung des Mehraufwandes für Verpflegung und Unterkunft, sowie zur Deckung der Reiseauslagen, für die in den folgenden Bestimmungen keine besondere Vergütung festgesetzt ist, und umfaßt die Tagesgebühr und die Nächtigungsgebühr.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12093275","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**UNTERABSCHNITT A**
+**Reisekostenvergütung**
+§5. (1) Als Ausgangspunkt und Endpunkt der Reisebewegung ist die Dienststelle anzusehen, der der Beamte zur Dienstleistung zugewiesen ist.
+(2) Bei Verkehrsstörungen hat der Beamte von sonst gegebenen Möglichkeiten einer Fortsetzung der Reisebewegung Gebrauch zu machen, wenn die Fortsetzung eine Verkürzung der Gesamtreisedauer voraussehen läßt und ein damit verbundener Mehraufwand die Kosten der durch die Verkehrsstörung entstandenen Verzögerung nicht oder nicht wesentlich übersteigt.
+(3) Für den Weg zum und vom Bahnhof gebührt der Ersatz der Kosten für die Benützung eines Massenbeförderungsmittels; steht ein solches nicht zur Verfügung und beträgt die Wegstrecke von der Dienststelle zum Bahnhof mehr als zwei Kilometer, so gebührt das Kilometergeld.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12093276","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§6. (1) Massenbeförderungsmittel im Sinne dieser Verordnung ist jedes Beförderungsmittel, das der Vermittlung des Verkehrs zwischen bestimmten Orten (Ortsteilen) dient und dessen Inanspruchnahme mehreren Personen gleichzeitig, jedoch unabhängig voneinander gegen Entrichtung eines allgemein festgesetzten Fahrpreises offen steht. Schnellzüge dürfen für Entfernungen bis zu 50 Bahnkilometern nur mit Bewilligung der Dienststelle benützt werden. Schlafwagenplätze dürfen nur in Ausnahmefällen, Luxuszüge und Flugzeuge in der Regel nur bei Dienstreisen in das Ausland bei zwingender Notwendigkeit benützt werden; in allen diesen Fällen ist überdies die Bewilligung durch den zuständigen Bundesminister erforderlich.
+(2) Massenbeförderungsmittel sind ohne Fahrtunterbrechung zu benützen. Wenn es die Wichtigkeit und Dringlichkeit der Dienstreise verlangt, ist der Beamte verpflichtet, auch die in der Nachtzeit (22 Uhr bis 6 Uhr) verkehrenden Massenbeförderungsmittel zu benützen.
+(3) Führen außer der Eisenbahn noch andere Massenbeförderungsmittel zu demselben Ziel, so dürfen sich bei ihrer Benützung die gesamten Reisegebühren nicht höher stellen als bei Benützung der Eisenbahn.
+(4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12093277","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§8. (1) Für Strecken, die auf Schiffen zurückgelegt werden, gilt §7 Abs.1 erster Satz sinngemäß.
+(2) Werden die gebührenden Schiffsklassen nicht geführt, so darf der Beamte nur die Vergütung nach der nächstniedrigeren, tatsächlich geführten Schiffsklasse verrechnen.
+(3) Ist eine Buchung in der gebührenden Schiffsklasse nicht möglich, so darf die Dienststelle eine höhere Schiffsklasse buchen, wenn der Zweck der Dienstreise sonst nicht erfüllt werden könnte.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12093278","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12093279","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 14. (1) Für die in die Zeit der Dienstreise fallenden Sonn- und Feiertage gebührt dem Beamten die Reisezulage wie für Werktage. Der Beamte ist jedoch nicht berechtigt, eines Sonntages oder Feiertages wegen den Beginn der Dienstreise vorzuverlegen oder die Fortsetzung und Beendigung der Dienstreise zu verzögern.
+(2) Der Beamte, der während der Dienstreise durch Krankheit oder Unfall an der Fortsetzung der Reise verhindert ist, behält bis zur Erlangung der Fähigkeit, in den Dienstort zurückzukehren oder die Dienstreise fortzusetzen, den Anspruch auf die Reisezulage, wenn er den Beginn und das Ende dieser Dienstverhinderung seiner vorgesetzten Dienststelle sofort anzeigt und die Art und voraussichtliche Dauer der Dienstverhinderung durch ein ärztliches Zeugnis nachweist. Für die Dauer eines Krankenhausaufenthaltes gebührt dem Beamten ein Viertel der Tages- und Nächtigungsgebühr. Der Anspruch nach diesem Absatz besteht nicht, wenn der Beamte die Dienstverhinderung vorsätzlich oder grob fahrlässig herbeigeführt hat.
+(3) Stirbt der Beamte während der Dienstreise, so werden die Kosten der Überführung seiner Leiche vom Bund getragen, wenn die Überführung in den ständigen Wohnort oder in einen nicht weiter entfernten Ort des Bundesgebietes erfolgt. Ist die Entfernung des Ortes, in den die Leiche gebracht werden soll, vom Sterbeort größer als die des Sterbeortes vom ständigen Wohnort, so werden die Kosten der Überführung nur für die kürzere Strecke vergütet.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12093280","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 15. (1) Bei Unterbrechung des Urlaubes durch eine Dienstreise oder durch Rückberufung in den Dienstort gebührt die Reisekostenvergütung für die Reise vom Urlaubsort in den Ort der Dienstverrichtung oder in den Dienstort und weiters für die Rückreise in den bisherigen Urlaubsort oder, wenn die Rückreise in den Dienstort erfolgt, für die Reise dorthin. Für die Rückreise in einen anderen als den bisherigen Urlaubsort gebührt die Reisekostenvergütung nur bis zur Höhe der Kosten der Rückreise in den bisherigen Urlaubsort.
+(2) In diesen Fällen gebührt die Reisezulage vom Zeitpunkt des Beginnes der Reisebewegung vom Urlaubsort an und endet mit dem Zeitpunkt der Beendigung der Reisebewegung, für die Reisekostenvergütung gewährt wird. Für die Zeit, in der sich der Beamte während der Urlaubsunterbrechnung im Dienstort aufhält, gebührt keine Reisezulage.
+(3) Für Dienstverrichtungen im Urlaubsort gelten die Bestimmungen über Dienstverrichtungen im Dienstort sinngemäß. Erstreckt sich jedoch die Dienstverrichtung auf mehr als einen Kalendertag, so gebührt dem Beamten die Reisezulage wie bei Dienstreisen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12093281","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§16. (1) Die Dauer einer Dienstreise wird vom Zeitpunkt des Verlassens bis zum Zeitpunkt des Wiederbetretens der Dienststelle berechnet.
+(2) Wird die Dienstreise mit einem Massenbeförderungsmittel begonnen oder beendet und ist die Dienststelle nicht mehr als zwei Kilometer vom Bahnhof entfernt, so gilt
+- a) als Zeitpunkt des Verlassens der Dienststelle der Zeitpunkt, der dreiviertel Stunden vor der fahrplanmäßigen Abfahrtszeit des Massenbeförderungsmittels liegt,
+- b) als Zeitpunkt des Wiederbetretens der Dienststelle der Zeitpunkt, der eine halbe Stunde nach der tatsächlichen Ankunftszeit des Massenbeförderungsmittels liegt.
+(3) Wird die Dienstreise mit einem Massenbeförderungsmittel begonnen oder beendet und ist die Dienststelle mehr als zwei Kilometer vom Bahnhof entfernt, so gilt
+- a) als Zeitpunkt des Verlassens der Dienststelle der Zeitpunkt, der eine halbe Stunde zuzüglich der für den Weg zum Bahnhof erforderlichen Zeit vor der fahrplanmäßigen Abfahrtszeit des Massenbeförderungsmittels liegt,
+- b) als Zeitpunkt des Wiederbetretens der Dienststelle der Zeitpunkt, der eine Viertelstunde zuzüglich der für den Weg vom Bahnhof erforderlichen Zeit nach der tatsächlichen Ankunftszeit des Massenbeförderungsmittels liegt.
+(4) Haltestellen von Massenbeförderungsmitteln, die in größeren Städten den Verkehr innerhalb des Ortes vermitteln, gelten als Bahnhof im Sinne der Abs.2 und 3 nur dann, wenn diese Massenbeförderungsmittel unmittelbar zur Erreichung eines außerhalb des Dienstortes gelegenen Ortes der Dienstverrichtung benützt wurden.
+(5) In den Fällen, in denen der Beamte die Reise nicht von der Dienststelle aus beginnt oder nach ihrer Beendigung nicht unmittelbar in die Dienststelle zurückkehrt, gilt als Zeitpunkt des Beginnes und der Beendigung der Zeitpunkt, in dem der Beamte die Dienststelle verlassen oder wiederbetreten hätte, wenn diese tatsächlich Ausgangspunkt und Endpunkt seiner Reise gewesen wäre.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12093282","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§17. (1) Der Beamte erhält für je 24 Stunden der Dienstreise die volle Tagesgebühr. Bruchteile bis zu fünf Stunden bleiben unberücksichtigt. Für Bruchteile in der Dauer von mehr als fünf Stunden gebührt ein Drittel, für mehr als acht Stunden zwei Drittel der Tagesgebühr. Bruchteile von mehr als zwölf Stunden werden als volle 24 Stunden gerechnet. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet.
+(2) Das Ausmaß der entfallenden Tagesgebühr wird einheitlich nach der Gesamtdauer der Dienstreise festgestellt; hievon ist zunächst das Ausmaß der gemäß §13 Abs.2 nach Tarif I abzugeltenden Tagesgebühr zu ermitteln, der verbleibende Rest wird nach Tarif II abgegolten.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12093283","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§18. (1) Für jede auf der Dienstreise verbrachte Nacht (§6 Abs.2) gebührt, sofern im folgenden nichts anderes bestimmt ist, eine Nächtigungsgebühr. Sie wird nur neben der Tagesgebühr gewährt.
+(2) Für die zur Hinreise in den Ort der Dienstverrichtung und für die zur Rückreise in den Dienstort verwendete Zeit gebührt die Nächtigungsgebühr dann, wenn die Hinreise vor zwei Uhr angetreten oder die Rückreise nach zwei Uhr beendet wird.
+(3) Der Anspruch auf Nächtigungsgebühr entfällt, wenn
+- a) die Gebühr für eine Schlafstelle auf einem Massenbeförderungsmittel ersetzt wird oder die Kosten für die Schlafstelle im Fahrpreis enthalten sind,
+- b) eine Dienstreise in Orte führt, von denen aus der Dienstort unter Benützung eines Massenbeförderungsmittels innerhalb einer Fahrzeit von einer Stunde erreicht werden kann, ohne daß durch die Rückreise eine ununterbrochene elfstündige Ruhezeit verhindert wird.
+In diesen Fällen tritt an die Stelle der Nächtigungsgebühr die Reisekostenvergütung.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12093284","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§19. Bei Dienstreisen eines Beamten in seinen Wohnort oder eines dienstzugeteilten Beamten in seinen Dienstort oder Wohnort gelten für die Zeit des Aufenthaltes im Dienst(Wohn)ort die Bestimmungen über Dienstverrichtungen im Dienstort; hiebei gilt für Dienstverrichtungen im Wohnort die Wohnung als Dienststelle.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12093285","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+ABSCHNITT III
+Dienstverrichtungen im Dienstort
+§20. (1) Bei Dienstverrichtungen im Dienstort gebührt dem Beamten
+- 1. nach Maßgabe der Bestimmungen des Abschnittes II, Unterabschnitt A, der Ersatz der Kosten für die notwendige Benützung eines Massenbeförderungsmittels oder das Kilometergeld sowie der Ersatz der Kosten der Beförderung des erforderlichen Dienstgepäcks;
+- 2. die Tagesgebühr nach Tarif II, wenn der ununterbrochene Aufenthalt außerhalb der Dienststelle die Dauer von zwölf Stunden übersteigt; übersteigt die Dauer des ununterbrochenen Aufenthaltes acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer des ununterbrochenen Aufenthaltes fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet.
+(2) Die Teilnahme an Sitzungen und Beratungen begründet keinen Anspruch auf die Tagesgebühr.
+(3) Für Dienstverrichtungen, die im Dienstort außerhalb der Dienststelle vorgenommen werden und als regelmäßige und in der Natur des Dienstes gelegene Dienstverrichtungen anzusehen sind, besteht kein Anspruch auf eine Vergütung nach Abs.1.
+(4) Beamten, auf die die Bestimmung des Abs.3 Anwendung findet, kann im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen eine besondere Vergütung zuerkannt werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12093286","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**ABSCHNITT IV**
+**Pauschalierung**
+§21. (1) Für Beamte, die in regelmäßiger Wiederkehr Dienstreisen oder Dienstverrichtungen im Dienstort auszuführen haben, kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Bauschvergütung festsetzen. Diese Bauschvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach dieser Verordnung zustehenden Gebühren hinausgeht.
+(2) Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Bauschvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
+(3) Neben der Bauschvergütung erhalten die Beamten die nach dieser Verordnung zustehenden Gebühren, wenn sie Dienstreisen oder Dienstverrichtungen im Dienstort ausführen, für die die Bauschvergütung nicht bestimmt ist.
+(4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12093287","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§24. Im Bezug eines Haushaltungszuschusses stehende Beamte, die länger als drei Monate dienstzugeteilt sind, erhalten nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Dem Familienmitglied gebührt dieselbe Wagen(Schiffs)klasse wie dem Beamten.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12093288","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+ABSCHNITT VII
+Versetzung
+§27. (1) Der Beamte, der an einen anderen Dienstort versetzt wird, hat nach Maßgabe der Bestimmungen dieses Abschnittes Anspruch auf Ersatz der Kosten, die mit der Übersiedlung vom bisherigen Wohnort in den neuen Wohnort verbunden sind (Übersiedlungsgebühren). Ist der Beamte aus Anlaß des Wechsels des Dienstortes nicht in den neuen Dienstort, sondern in einen anderen Ort übersiedelt und tritt dadurch an die Stelle des Anspruches auf Trennungsgebühr der Anspruch auf Trennungszuschuß, so gebührt ihm, falls er von diesem anderen Ort innerhalb eines Zeitraumes von fünf Jahren nach der ersten Übersiedlung in den Dienstort übersiedelt, an Übersiedlungsgebühren der Reisekostenersatz (§29) und der Frachtkostenersatz (§30).
+(2) Der Anspruch auf Übersiedlungsgebühren und auf Trennungsgebühr (Trennungszuschuß) besteht nur im halben Ausmaß, wenn der Beamte die Versetzung erbeten hat. Diese Einschränkung gilt nicht, wenn sich der Beamte um einen ausgeschriebenen Dienstposten beworben hat.
+(3) Ein Anspruch auf Übersiedlungsgebühren besteht nicht im Falle des Diensttausches und bei der Wiedereinstellung im Ruhestand befindlicher Beamter.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12093289","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 28. Übersiedlungsgebühren sind
+- a) der Reisekostenersatz,
+- b) der Frachtkostenersatz,
+- c) die Umzugsvergütung,
+- d) die Mietzinsentschädigung.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12093290","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 35. Für Beamte, die im Bezug der Trennungsgebühr stehen, findet § 24 sinngemäß Anwendung.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12093296","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+Organe der Bundespolizeibehörden
+§43. Dienstverrichtungen im Dienstort begründen bei Wachebeamten und bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Wachebeamten eingesetzt werden, keinen Anspruch auf Reisezulage.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12093297","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§44. Die Bestimmungen der §§41 und 42 finden auf die Wachebeamten der Bundespolizeibehörden sinngemäß Anwendung.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12093298","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+Richter
+§45. Für Richter ohne bestimmten Dienstort, Hilfsrichter und Richteramtsanwärter tritt bei Anwendung des I. Hauptstückes an die Stelle des Dienstortes der ständige Verwendungsort.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12093299","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§46. Die Übersiedlungsgebühren und die Trennungsgebühr (der Trennungszuschuß) entfallen, wenn ein Richter gemäß §6 lit.a des Gesetzes vom 21.Mai 1868, RGBl. Nr.46 (Richterdisziplinargesetz), versetzt wurde.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12093300","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Justizwachebeamte und Jugenderzieher an Justizanstalten**
+§47. (1) Für die mit dem regelmäßigen Dienstbetriebe der Justizanstalt, und zwar sowohl bei der Gefangenenaufsicht als auch im Wirtschafts- und Arbeitsbetriebe verbundenen Gänge und auswärtigen Dienstverrichtungen besteht in der Regel kein Anspruch auf Gebühren nach §4.
+(2) Die für diese Dienste allenfalls anfallenden Gebühren sind in besonderen Vorschriften geregelt.
+(3) Wenn ausnahmsweise die Benützung eines Massenbeförderungsmittels bewilligt und dieses auch tatsächlich benützt wird, gebührt der Ersatz des Fahrpreises für die niedrigste Klasse dieses Massenbeförderungsmittels.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12093301","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§48. Eskorten sind in der niedrigsten Wagen(Schiffs)klasse des Massenbeförderungsmittels zu bewirken; zur Rückreise nach Durchführung der Eskorte gebührt dem Beamten die seiner Gebührenstufe zukommende Wagen(Schiffs)klasse.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12093302","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Lehrer**
+§ 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12093303","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Bodenschätzung**
+§ 50. Für die bei der Bodenschätzung verwendeten Beamten gilt § 64 sinngemäß.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12093304","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+Spielbankaufsicht
+§51. Die Tagesgebühr der mit der Spielbankaufsicht betrauten Beamten der Dienststelle für Staatslotterie kann im Einvernehmen mit dem Bundeskanzleramt abweichend von den Bestimmungen des §13 geregelt werden.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12093305","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Steueraufsicht**
+§ 52. Die den „Dienstort“ und die „Dienststelle“ betreffenden Bestimmungen des I. Hauptstückes haben ohne Rücksicht auf die abweichenden Bestimmungen der Steueraufsichtsvorschrift über den „Standort“ sinngemäß auch für die Steueraufsicht zu gelten.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12093306","since":"1956-02-01"} -->
+
+**Zollwache**
+§53. Die den “Dienstort” und die “Dienststelle” betreffenden Bestimmungen des I. Hauptstückes haben ohne Rücksicht auf die abweichenden Bestimmungen der Zollwachvorschrift über den “Standort” sinngemäß auch für die Zollwache Geltung.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12093307","since":"1956-02-01"} -->
+
+§54. (1) Vorpassen und Streifungen (Patrouillen) geben weder auf die Benützung eines Beförderungsmittels noch auf das Kilometergeld Anspruch.
+(2) Wenn jedoch der Vollzug dieser Dienstverrichtungen im Grenzdienst die Nächtigung und einen mehrtägigen Aufenthalt in einer außerhalb des Standortes gelegenen Unterkunftsstätte (Blockhaus, Schutzhütte u. dgl. ) erfordert, sodaß letztere den Ausgangspunkt der eigentlichen Dienstverrichtung bildet, gebührt für den Weg vom Standorte zu dieser Unterkunft und zurück, wenn er einfach mehr als 2 km beträgt, das Kilometergeld.
+(3) Streifungen und Vorpassen außerhalb des Standortes begründen einen Anspruch auf Tagesgebühr nur dann, wenn die mit der Dienstleistung verbundene Dauer der Abwesenheit von der Dienststelle acht Stunden übersteigt; hiebei gebührt für jede in Anspruch genommene Nachtunterkunft eine Nächtigungsgebühr.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12093308","since":"1956-02-01"} -->
+
+§55. Im Falle der Mitversehung des Steueraufsichtsdienstes oder sonstiger übertragener Dienstverrichtungen durch Zollwachbeamte bei Streifungen (Patrouillen) besteht für diese Dienstleistungen kein Anspruch auf eine besondere Entschädigung.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12093309","since":"1956-02-01"} -->
+
+§56. (1) Bei Erhebungen wegen Übertretung von Abgabenvorschriften, bei Einlieferungen oder bei Mitwirkung zur Aufrechterhaltung der öffentlichen Sicherheit gebührt kein Kilometergeld.
+(2) Die Bestimmungen der §§41 und 42 finden auf Zollwachbeamte sinngemäß Anwendung.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12093310","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Salinen**
+§ 57. Die Beamten der Salinen erhalten für die Befahrung von Gruben keine Entschädigung nach § 11 Abs. 6.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12093311","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Land- und forstwirtschaftliche Betriebe und Anstalten**
+§58. Für Beamte, die in land- und forstwirtschaftlichen Betrieben und Anstalten, mit Ausnahme der Österreichischen Bundesforste, verwendet werden, gilt der Bereich des Betriebes oder der Anstalt als Dienststelle.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12093312","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Wildbach- und Lawinenverbauung und Waldstandsaufnahme**
+§ 60. Für technische Beamte der Wildbach- und Lawinenverbauung und für Beamte, die die Waldstandsaufnahme durchführen, ist § 64 sinngemäß anzuwenden.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12093313","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Agrardienst**
+§ 61. (1) Vermessungen, Absteckungen, Vermarkungen und ähnliche Dienstgänge im Agrardienst, die als regelmäßige Dienstverrichtungen anzusehen und in der Natur des Dienstes gelegen sind, begründen keinen Anspruch auf das Kilometergeld.
+(2) Für technische Beamte im Agrardienst ist bei Durchführung der Feldarbeit § 64 sinngemäß anzuwenden.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12093314","since":"1956-02-01"} -->
+
+**Österreichische Bundesforste**
+§62. Für die Beamten der Österreichischen Bundesforste richten sich die Vergütungen bei Dienstreisen, Dienstverrichtungen im Dienstort, Dienstzuteilungen und Versetzungen nach besonderen Vorschriften.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12093315","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+**Eichdienst**
+§ 63. Die für die Vornahme eichtechnischer Amtshandlungen und für die Durchführung eichpolizeilicher Überprüfungen im Dienstort außerhalb der Dienststelle anfallenden Gebühren sind in besonderen Vorschriften geregelt.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12093316","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 66. Das Schiffspersonal des Wasserbaudienstes erhält für die Zeitdauer seiner Einschiffung auf schwimmenden Fahrzeugen und Geräten, falls diese außerhalb des Bauleitungsbereiches des Beamten eingesetzt sind, an Stelle der Reisezulage eine monatliche Bauschvergütung in Höhe des 30fachen der nach dem 31. Tage zustehenden Tagesgebühr gemäß § 22 Abs. 2.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12093317","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+Straßenbaudienst
+§67. (1) Für die den Beamten des Straßenwärterdienstes obliegenden Dienstverrichtungen gilt die ständig zugewiesene Dienststrecke als Dienststelle.
+(2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12093318","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+Post- und Telegraphenverwaltung
+§68. (1) Inwieweit für Dienstverrichtungen im Bereich der Post- und Telegraphenverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
+(2) Für die Anwendung der Bestimmungen des §2 Abs.4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12093325","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+Berufsoffiziere und Beamte der Heeresverwaltung
+§69. Für die Berufsoffiziere und die Beamten der Heeresverwaltung tritt an die Stelle des Dienstortes (§2 Abs.5) der Garnisonsort. Als im Garnisonsort gelegen sind auch die außerhalb des Gemeindegebietes der Garnison befindlichen Anlagen anzusehen, die für Zwecke der Kommandos, Truppen, Behörden und Anstalten der Garnison bestimmt sind. Das Amt für Landesverteidigung bestimmt im einzelnen, welche Anlagen zu einem Garnisonsort gehören.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12093326","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 70. Die Zuteilungsgebühr und die Trennungsgebühr ist um die in diesen Gebühren enthaltenen Nächtigungsgebühren zu kürzen, wenn von Amts wegen unentgeltlich eine Unterkunft angewiesen wird.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12093327","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§ 71. Der Anspruch auf Zuteilungsgebühr und Trennungsgebühr entfällt für die Zeit, für die ein Anspruch auf Übungs- oder Einsatzgebühr besteht.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12093328","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§72. (1) Verläßt ein Berufsoffizier oder ein Beamter der Heeresverwaltung in einer geschlossenen Formation den Garnisonsort für länger als 24 Stunden, so erhält für je 24 Stunden der Abwesenheit als Übungsgebühr
+- a) der ledige Offizier (Beamte) die um 25vH gekürzte Tagesgebühr nach Tarif II;
+- b) der verheiratete Offizier (Beamte) die Tagesgebühr nach Tarif II,
+in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
+(2) In den Fällen des Einsatzes nach §2 des Wehrgesetzes sind die Bestimmungen des Absatzes 1 mit der Maßgabe anzuwenden, daß die Gebühren von der um ein Drittel erhöhten Tagesgebühr nach Tarif II zu bemessen sind (Einsatzgebühr).
+(3) In den Fällen der Abs.1 und 2 gebührt kein Kilometergeld.
+(4) Im Falle eines Garnisonswechsels haben nur verheiratete Beamte sowie ledige Beamte mit eigenem Haushalt Anspruch auf Übersiedlungsgebühren.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12093330","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§76. Die auf Grund des §3 des Gesetzes vom 22.August 1945, StGBl. Nr.134 (Beamten-Überleitungsgesetz), den Beamten flüssiggemachten Vorschüsse auf die Reise- und Übersiedlungsgebühren gelten die Ansprüche nach dieser Verordnung für die Zeit bis zu ihrem Inkrafttreten ab.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12093331","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+
+§77. Die Verordnung des Bundesministeriums für Justiz im Einvernehmen mit dem Bundeskanzleramt vom 30.Dezember 1947, BGBl. Nr.229, über die gerichtlichen Zehr- und Ganggelder in der geltenden Fassung, sowie die Verordnung der Bundesregierung vom 23.August 1949, BGBl. Nr.218, über Nebengebühren der im Bereich der Post- und Telegraphenverwaltung beschäftigten Vertragsbediensteten, die für einen örtlichen Verwaltungsbereich aufgenommen sind, bleiben unberührt.
