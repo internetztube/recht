@@ -611,17 +611,16 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
 (2) Der Pensionsbeitrag beträgt 12,55% der Bemessungsgrundlage. Diese besteht aus
-- 1. dem Gehalt,
-- 2. den als ruhegenußfähig erklärten Zulagen und
-- 3. den einen Anspruch auf eine Zulage zum Ruhegenuß begründenden Zulagen,
-die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeitrag in der im ersten Satz angeführten Höhe hat der Beamte auch von den Teilen der Sonderzahlung zu entrichten, die den unter Z 1 bis 3 genannten Geldleistungen entsprechen.
+- 1. dem Gehalt und
+- 2. den als ruhegenussfähig erklärten Zulagen,
+die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeitrag in der im ersten Satz angeführten Höhe hat der Beamte auch von den Teilen der Sonderzahlung zu entrichten, die den unter Z 1 und 2 genannten Geldleistungen entsprechen.
 (3) Für Zeiträume, in denen
 - 1. die Wochendienstzeit des Beamten nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG in Anspruch nimmt,
-umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12f Abs. 1, 2 und 4 ergibt.
+umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12f Abs. 1, 2 und 4 ergibt.
 (3a) Für Zeiträume, in denen der Beamte eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 78d Abs. 1 Z 2 BDG 1979 in Anspruch nimmt, umfasst die Bemessungsgrundlage die in Abs. 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12e Abs. 1 ergibt.
-(4) Für Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 8 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, gemäß § 44 Abs. 7 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder gemäß § 44 Abs. 7 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 8 Abs. 9 des Bundeslehrer-Lehrverpflichtungsgesetzes, aus § 44 Abs. 8 des Landeslehrer-Dienstrechtsgesetzes 1984 oder aus § 44 Abs. 8 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ergibt.
-(5) Für die Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, gemäß § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984 oder gemäß § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12f Abs. 3 ergibt.
+(4) Für Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 8 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, gemäß § 44 Abs. 7 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder gemäß § 44 Abs. 7 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 8 Abs. 9 des Bundeslehrer-Lehrverpflichtungsgesetzes, aus § 44 Abs. 8 des Landeslehrer-Dienstrechtsgesetzes 1984 oder aus § 44 Abs. 8 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ergibt.
+(5) Für die Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, gemäß § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984 oder gemäß § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12f Abs. 3 ergibt.
 (6) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte eine Dienstfreistellung für Gemeindemandatare nach § 78a BDG 1979 unter anteiliger Kürzung seiner Bezüge nach § 12e Abs. 1 in Anspruch genommen hat, hat der Beamte einen Pensionsbeitrag auch von den entfallenden Bezügen zu leisten. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 12e Abs. 2 zu bemessen, die dem Ausmaß der Dienstfreistellung entsprechen und von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte.
 (6a) Der Beamte, der die Außerdienststellung nach § 78b BDG 1979 in Anspruch genommen hat, hat Pensionsbeiträge auch von den durch die Außerdienststellung entfallenden Bezügen zu entrichten.
 (7) Der nach § 17 Abs. 1 BDG 1979 freigestellte oder nach § 17 Abs. 3 oder 4 letzter Satz oder § 19 BDG 1979 außer Dienst gestellte Beamte hat Pensionsbeiträge auch von den durch die Freistellung oder Außerdienststellung entfallenden Bezügen zu entrichten. Von Geldleistungen für zeit- und mengenmäßige Mehrleistungen ist ein Pensionsbeitrag nur zu entrichten, soweit sie während der Zeit einer Dienstfreistellung tatsächlich gebührten.
@@ -948,15 +947,7 @@ des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und de
 - 1. dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage oder
 - 2. dem jeweiligen Fixgehalt
 und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
-(3) § 32 ist auf die Ergänzungszulage nach Abs. 2 mit der Maßgabe anzuwenden, daß diese Ergänzungszulage, wenn sie der Beamte im letzten Monat des Aktivstandes bezogen hat, bei einer Anspruchsdauer von
-- 1. vier Jahren im Ausmaß von 50%,
-- 2. fünf Jahren im Ausmaß von 60
-- 3. sechs Jahren im Ausmaß von 70
-- 4. sieben Jahren im Ausmaß von 80
-- 5. acht Jahren im Ausmaß von 90
-- 6. neun Jahren im vollen Ausmaß
-ruhegenußfähig ist. Zeiten, in denen der Beamte Anspruch auf ein Fixgehalt gehabt hat, und Zeiten gemäß § 32 Abs. 4 sind in diese für das Ausmaß des Ruhegenusses maßgebende Zeit einzurechnen.
-(4) Abs. 3 ist nicht anzuwenden, wenn sich der Ruhegenuß des Beamten nach einem Fixgehalt oder einem Gehalt nach § 66 Abs. 1 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5 bemißt.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 138/1997)
 (5) Der Anspruch auf Ergänzungszulage nach den Abs. 1 oder 2 erlischt spätestens drei Jahre nach der Abberufung. Er erlischt schon vorher, wenn
 - 1. der Beamte in dieselbe Funktionsgruppe eingestuft wird wie jene, der die Funktion zugeordnet war, aus der er gemäß § 35 abberufen worden ist, oder in eine höhere Funktionsgruppe eingestuft wird oder
 - 2. der Beamte der Aufforderung der Dienstbehörde, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt.
@@ -1885,17 +1876,10 @@ von 95,6 €. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Lehr
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR40013880","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 59c. (1) Einem Lehrer, der nach § 9 BLVG zur Unterstützung des Schulleiters bestellt ist, gebührt an Schulen mit mindestens zwölf Klassen eine Dienstzulage. Sie beträgt, wenn an einer solchen Schule
+§ 59c. Einem Lehrer, der nach § 9 BLVG zur Unterstützung des Schulleiters bestellt ist, gebührt an Schulen mit mindestens zwölf Klassen eine Dienstzulage. Sie beträgt, wenn an einer solchen Schule
 - 1. auch ein Fachvorstand vorgesehen ist, 33 vH,
 - 2. kein Fachvorstand vorgesehen ist, 50 vH
 der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter seiner Schule wäre.
-(2) Die Dienstzulage nach Abs. 1 ist ruhegenußfähig, wenn der Lehrer die betreffende Dienstzulage oder eine Dienstzulage gemäß § 59 Abs. 1
-- 1. in den letzten drei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand oder
-- 2. durch insgesamt mindestens zehn Jahre - davon jedenfalls während des letzten Jahres vor seiner Versetzung oder seinem Übertritt in den Ruhestand -
-bezogen hat. Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn der Lehrer die betreffende Dienstzulage oder eine Dienstzulage gemäß § 59 Abs. 1 ununterbrochen durch mindestens zehn Jahre bezogen hat und der Anspruch erst in den letzten zwei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand weggefallen ist.
-(3) Abs. 2 ist nicht anzuwenden, wenn für den Lehrer
-- 1. auf Grund einer Verwendung gemäß § 59 Abs. 1 ein Anspruch nach § 59 Abs. 13 oder
-- 2. auf Grund einer Dienstzulage nach § 57, nach § 58 Abs. 1 bis 3 oder nach § 59d ein Pensionsanspruch entstanden ist.
 
 ## § 59d
 <!-- {"label":"§ 59d","id":"NOR12112950","since":"2003-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
@@ -2505,7 +2489,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40038898","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
-Ergänzungszulage
+**Ergänzungszulage**
 § 77. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die der Beamte des Exekutivdienstes nicht zu vertreten hat, gebührt ihm bei Anwendung des § 76 Abs. 1 bis 4 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
 - 1. im ersten Jahr nach der Zuweisung: 90%,
 - 2. im zweiten Jahr nach der Zuweisung: 75
@@ -2526,7 +2510,7 @@ des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und de
 - 1. wenn der Beamte des Exekutivdienstes in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
 - 2. wenn der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion oder
 - 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn der Beamte des Exekutivdienstes während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 77a erhalten hat.
-(7) (Anm.: Tritt mit 1. Jänner 2003 in Kraft)
+(7) In den Fällen des § 76 Abs. 10 gilt Abs. 1 mit der Abweichung, dass die Ergänzungszulage nach den Prozentsätzen des Unterschiedsbetrages zwischen dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
 (8) § 32 ist auf die Ergänzungszulage nach Abs. 7 mit der Maßgabe anzuwenden, dass diese Ergänzungszulage, wenn sie der Beamte des Exekutivdienstes im letzten Monat des Aktivstandes bezogen hat, bei einer Anspruchsdauer von
 - 1. vier Jahren im Ausmaß von 50%,
 - 2. fünf Jahren im Ausmaß von 60%,
@@ -2535,7 +2519,10 @@ des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und de
 - 5. acht Jahren im Ausmaß von 90%,
 - 6. neun Jahren im vollen Ausmaß,
 ruhegenussfähig ist. Zeiten, in denen der Beamte des Exekutivdienstes Anspruch auf ein Fixgehalt gehabt hat, und Zeiten gemäß § 32 Abs. 4 sind in diese für das Ausmaß des Ruhegenusses maßgebende Zeit einzurechnen.
-(9) (Anm.: Tritt mit 1. Jänner 2003 in Kraft)
+(9) Bestand auf dem bisherigen Arbeitsplatz Anspruch auf ein Fixgehalt und
+- 1. sind durch die neue Funktionszulage die Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht nicht abgegolten oder
+- 2. besteht für die neue Verwendung weder Anspruch auf ein Fixgehalt noch auf Funktionszulage,
+so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 
 ## § 77a
 <!-- {"label":"§ 77a","id":"NOR40020324","since":"2000-08-13","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2970,7 +2957,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40010732","since":"2003-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Ergänzungszulage
+**Ergänzungszulage**
 § 94. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die von der Militärperson nicht zu vertreten sind, gebührt ihr bei Anwendung des § 93 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
 - 1. im ersten Jahr nach der Zuweisung: 90%,
 - 2. im zweiten Jahr nach der Zuweisung: 75
@@ -2980,15 +2967,8 @@ des Unterschiedsbetrages zwischen ihrer jeweiligen neuen Funktionszulage und der
 - 1. dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage oder
 - 2. dem jeweiligen Fixgehalt
 und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
-(3) § 88 ist auf die Ergänzungszulage nach Abs. 2 mit der Maßgabe anzuwenden, daß diese Ergänzungszulage, wenn sie die Militärperson im letzten Monat des Aktivstandes bezogen hat, bei einer Anspruchsdauer von
-- 1. vier Jahren im Ausmaß von 50%,
-- 2. fünf Jahren im Ausmaß von 60%,
-- 3. sechs Jahren im Ausmaß von 70%,
-- 4. sieben Jahren im Ausmaß von 80%,
-- 5. acht Jahren im Ausmaß von 90%,
-- 6. neun Jahren im vollen Ausmaß
-ruhegenußfähig ist. Zeiten, in denen die Militärperson Anspruch auf ein Fixgehalt gehabt hat, und Zeiten gemäß § 88 Abs. 4 sind in diese für das Ausmaß des Ruhegenusses maßgebende Zeit einzurechnen.
-(4) Abs. 3 ist nicht anzuwenden, wenn sich der Ruhegenuß der Militärperson nach einem Fixgehalt oder einem Gehalt nach § 66 Abs. 1 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5 bemißt.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 (5) Der Anspruch auf Ergänzungszulage nach den Abs. 1 oder 2 erlischt spätestens drei Jahre nach der Abberufung. Er erlischt schon vorher, wenn
 - 1. die Militärperson in dieselbe Funktionsgruppe eingestuft wird wie jene, der die Funktion zugeordnet war, aus der sie gemäß § 93 abberufen worden ist, oder in eine höhere Funktionsgruppe eingestuft wird oder
 - 2. die Militärperson der Aufforderung der Dienstbehörde, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt.
