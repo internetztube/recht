@@ -1696,16 +1696,6 @@ Maßnahmen nach Absperrung eines Brandherdes.
 Allgemeines.
 § 251. In schlagwettergefährdeten Gruben dürfen Geräte mit offener Flamme oder zündfähiger Funkenbildung nicht verwendet werden. Ausnahmen kann die Berghauptmannschaft im Wettereinziehstrom bewilligen.
 
-## § 252
-<!-- {"label":"§ 252","id":"NOR40008850","since":"1995-01-01"} -->
-
-§ 252. (Anm.: aufgehoben durch BGBl. Nr. 53/1995)
-
-## § 253
-<!-- {"label":"§ 253","id":"NOR40008851","since":"1995-01-01"} -->
-
-§ 253. (Anm.: aufgehoben durch BGBl. Nr. 53/1995)
-
 ## § 254
 <!-- {"label":"§ 254","id":"NOR40008852","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -1786,16 +1776,6 @@ Verbot der Riementriebe.
 
 **4. Sondervorschriften für kohlenstaubgefährdete Gruben. Vermeidung von Staubentwicklung.**
 § 266. In kohlenstaubgefährdeten Gruben ist beim Abbau, bei der Förderung und bei allen anderen Arbeiten unter Tage unnötige Kohlenstaubentwicklung zu vermeiden. Alles Kohlenhauwerk ist so rasch als möglich auszufördern.
-
-## § 267
-<!-- {"label":"§ 267","id":"NOR40008865","since":"1995-01-01"} -->
-
-§ 267. (Anm.: aufgehoben durch BGBl. Nr. 53/1995)
-
-## § 268
-<!-- {"label":"§ 268","id":"NOR40008866","since":"1995-01-01"} -->
-
-§ 268. (Anm.: aufgehoben durch BGBl. Nr. 53/1995)
 
 ## § 269
 <!-- {"label":"§ 269","id":"NOR40008867","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
