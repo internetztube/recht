@@ -777,6 +777,14 @@ Die Bestimmung des §. 367 a. b. G. B. über den Eigenthumserwerb an Sachen, die
 (1) Den Versteigerungstermin bestimmt, sofern nicht das Executionsgericht etwas anderes verfügt, das mit dem Vollzuge des Verkaufes betraute Vollstreckungsorgan. Die Bekanntmachung der Versteigerung hat mittels Edictes zu geschehen. Im Edicte sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können.
 (2) Von der Anberaumung des Versteigerungstermines sind der Verpflichtete und die betreibenden Gläubiger durch Zustellung einer Ausfertigung des Edictes zu verständigen. Die Verständigung kann unterbleiben, soweit dem Verpflichteten und den betreibenden Gläubigern der Versteigerungstermin bereits bei der Vornahme der Pfändung bekanntgegeben wurde; die Kenntnisnahme ist zu bestätigen.
 
+## § 274
+<!-- {"label":"§ 274","id":"NOR12021199","since":"1983-01-01","amended_by":"BGBl. Nr. 652/1982"} -->
+
+§. 274.
+(1) Die Versteigerung erfolgt an dem Orte, an welchem sich die gepfändeten Sachen befinden, wenn sich nicht die Beteiligten über einen anderen Ort einigen oder das Exekutionsgericht auf Antrag eines Beteiligten oder von Amts wegen verfügt, daß die Gegenstände zur Erzielung eines höheren Erlöses an einen anderen Ort zur Versteigerung versendet werden. Letzteres ist namentlich bei Gegenständen von großem Werte, bei Gold- und Silbersachen oder anderen Kostbarkeiten, bei Kunstobjekten, Sammlungen und dergleichen zulässig.
+(2) Für die Kosten einer solchen Versendung gelten die §§ 8 Abs. 1 bis 3 und 16 Abs. 1 und 2 des Auktionshallengesetzes, BGBl. Nr. 181/1962, sinngemäß.
+(3) Im Verordnungswege können besondere Einrichtungen behufs Vornahme der Versteigerungen in öffentlichen Versteigerungslocalen getroffen werden.
+
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12021202","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
