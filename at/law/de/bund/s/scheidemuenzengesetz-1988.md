@@ -71,7 +71,7 @@ language_status: "official"
 (4) Bei Grundbuchseintragungen über Rechte, die gemäß § 1 Abs. 1 und 3 auf die Münze Österreich Aktiengesellschaft übergehen, ist auf deren Antrag die bisherige Bezeichnung des Berechtigten durch die Bezeichnung „Münze Österreich Aktiengesellschaft“ zu ersetzen; § 136 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, ist sinngemäß anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40010248","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40062809","since":"2005-02-16","amended_by":"BGBl. I Nr. 10/2005"} -->
 
 **Scheidemünzen**
 § 8. (1) Scheidemünzen im Sinne dieses Bundesgesetzes sind:
@@ -84,7 +84,7 @@ language_status: "official"
 (3) Bei einer einzelnen Zahlung müssen noch nicht außer Kurs gesetzte Scheidemünzen gemäß Abs. 1
 - 1. von der Oesterreichischen Nationalbank und der Münze Österreich Aktiengesellschaft ohne Begrenzung,
 - 2. von den Gebietskörperschaften bis zu einhundert Stück und
-- 3. von allen übrigen Personen im Ausmaß von bis zu fünfzig Stück gemäß Artikel 11 der Verordnung (EG) Nr. 974/98 über die Einführung des Euro, ABl. Nr. L 139 vom 11. Mai 1998, davon Scheidemünzen gemäß § 12 Abs. 1 Z 1 und Z 3 jedoch nur bis zu zehn Stück,
+- 3. von allen übrigen Personen im Ausmaß von bis zu fünfzig Stück gemäß Artikel 11 der Verordnung (EG) Nr. 974/98 über die Einführung des Euro, ABl. Nr. L 139 vom 11. Mai 1998, davon Scheidemünzen gemäß § 12 Abs. 1 Z 1 und Z 3 jedoch nur bis zu zehn Stück und bis zu einem Gesamthöchstbetrag von 1 000 Euro,
 angenommen werden.
 (4) Die Münze Österreich Aktiengesellschaft ist verpflichtet, noch nicht außer Kurs gesetzte Scheidemünzen ohne Begrenzung gegen Banknoten oder andere Scheidemünzen umzutauschen.
 (5) Die Oesterreichische Nationalbank hat die von der Münze Österreich Aktiengesellschaft geprägten Scheidemünzen gemäß Abs. 1 Z 1 lit. a gegen Bezahlung des vollen Nennwertes zu übernehmen und in Umlauf zu bringen.
