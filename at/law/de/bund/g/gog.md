@@ -423,6 +423,25 @@ Beschwerden, die gegen Oberlandesgerichte oder gegen den Obersten Gerichts- und 
 Gegen Beamte der Gerichtskanzlei und Vollstreckungsbeamte können Beschwerden wegen Nichtbefolgung oder unrichtiger Vollziehung der ihnen gesetzlich obliegenden oder vom Gerichte aufgetragenen Amtshandlungen, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, mündlich oder schriftlich bei den mit der Aufsicht über die Gerichtkanzlei betrauten richterlichen Beamten, bei dem Executionscommissär oder bei dem Vorsteher des Gerichtes angebracht werden, bei dem der Beamte verwendet wird.
 Wer in einer Aufsichtsbeschwerde die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzt oder Richter, Beamte, Parteien, Vertreter, Bevollmächtigte, Zeugen oder Sachverständige grundlos beleidigt, ist, unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Vorsteher des Gerichtes oder der Justizbehörde, bei der die Beschwerde eingebracht wurde, mit einer Ordnungstrafe (§ 220 der Zivilprozeßordnung) zu belegen.
 
+## § 79
+<!-- {"label":"§ 79","id":"NOR12000154","since":"1986-01-01","amended_by":"BGBl. Nr. 560/1985"} -->
+
+Fünfter Abschnitt.
+Behandlung der Geschäfte bei den Gerichten.
+Ausfertigung gerichtlicher Erledigungen.
+§. 79.
+Die schriftlichen Ausfertigungen der Urteile, Beschlüsse, Vergleiche und Bestätigungen der Rechtskraft oder Vollstreckbarkeit werden bei allen Gerichten von der Gerichtskanzlei unter dem Vermerk unterschrieben: "Für die Richtigkeit der Ausfertigung." Ebenso kann in Justizverwaltungssachen auf den Ausfertigungen an die Stelle der Unterschrift dessen, der die Erledigung genehmigt hat, die Beglaubigung durch die Gerichtskanzlei treten. Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+Amtszeugnisse, Ausfolgungsaufträge, die an gerichtliche Depositenstellen gerichtet sind, für das Ausland bestimmte Schreiben, sowie Bestellungsurkunden, die im Justizverwaltungsverfahren ausgefertigt werden, sind vom Vorsitzenden des Senates, vom Einzelrichter oder vom Gerichtsvorsteher eigenhändig zu unterfertigen, der die Erledigung beschlossen hat.
+Bei der schriftlichen Ausfertigung von Beschlüssen in Rechtssachen der streitigen Gerichtsbarkeit kann die Anführung der Namen der Richter durch die Angabe des Senates, der den Beschluß gefaßt hat, und bei Bezirksgerichten, die mit mehreren Einzelrichtern besetzt sind, durch die Angabe der dem betreffenden Richter übertragenen Abtheilung des Gerichtes ersetzt werden. Diese Angaben müssen nicht im Texte des Beschlusses enthalten sein.
+Von mündlich verkündeten Beschlüssen, gegen welche der Partei ein abgesondertes Rechtsmittel nicht zusteht und welche auch nicht das Recht zur sofortigen Executionsführung begründen, sind den bei der Verkündung anwesenden Parteien nur auf Verlangen schriftliche Ausfertigungen zuzustellen.
+In den Ausfertigungen der gerichtlichen Beschlüsse in bürgerlichen Rechtssachen der bedingten Zahlungsbefehle und der Zahlungsaufträge im Mandats- und Wechselverfahren kann die Bezeichnung der Rechtssache, der Parteien, des Streitgegenstandes, der Art und Zeit der Leistung und des Vollzuges durch Bezugnahme auf gleichzeitig mitgeteilte Protokolle, Schriftsätze und Rubriken ersetzt werden. Die Rechtsbelehrung kann, insofern sie nicht nach gesetzlicher Vorschrift einen Bestandteil der Entscheidung zu bilden hat, bei allen gerichtlichen Entscheidungen der Ausfertigung auf abgesondertem Blatte angeschlossen werden. Wenn dem Antrag einer Partei durch Versäumnis- oder Anerkenntnisurteil ohne Änderung stattgegeben wird, ist ihr keine Rechtsbelehrung zuzustellen.
+
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR12000155","since":"1986-01-01"} -->
+
+§ 79a. (1) Dem Bundesrechenamt obliegt nach Maßgabe seiner maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Führung von Gerichtsverfahren als Verarbeiter (§ 3 Z 4 DSG), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
+(2) Die Übermittlung von Daten im Sinn des Abs. 1 durch den Verarbeiter an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 3 Z 3 DSG) zulässig; die Bestimmungen, die für das auf automationsunterstützte Datenverarbeitung umgestellte Grundbuch gelten, bleiben jedoch unberührt.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12000156","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
