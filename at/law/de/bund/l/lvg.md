@@ -18,7 +18,7 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Lehrgängen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12114004","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40018213","since":"2001-09-01","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) Das Vertragsbedienstetengesetz1948, BGBl. Nr.86,
@@ -33,7 +33,14 @@ language_status: "official"
 - g) bezüglich der Zuweisung und Versetzung der Landesvertragslehrer zusätzlich zu §6 des Vertragsbedienstetengesetzes1948 der §19 Abs.1 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
 - h) bezüglich der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 letzter Satz des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist und
 - i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist,
-- j) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern im Sinne des §1 Abs.1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz1984, BGBl. Nr.302, vorgesehenen Regelungen bestimmt.
+- j) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern im Sinne des §1 Abs.1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz1984, BGBl. Nr.302, vorgesehenen Regelungen bestimmt,
+- k) für Vertragslehrer an allgemein bildenden Pflichtschulen an die Stelle der Bestimmungen des Vertragsbedienstetengesetzes1948 über die Lehrverpflichtung und die Abgeltung von Mehrdienstleistungen die Bestimmungen über die Jahresnorm und die Abgeltung von Mehrdienstleistungen des Landeslehrer-Dienstrechtsgesetzes1984 treten. Für teilbeschäftigte Lehrer gelten die Jahresnorm sowie die in §43 Abs.1 Z1 bis 3 vorgesehenen Jahresstunden in dem Prozentausmaß, das der Teilbeschäftigung entspricht, wobei §50 Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 sinngemäß anzuwenden ist.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40018215","since":"2001-09-01","amended_by":"BGBl. I Nr. 47/2001"} -->
+
+§2a. (1) Für Vertragslehrer des Entlohnungsschemas II L an allgemein bildenden Pflichtschulen sind bei Anwendung der §§44 und 44a des Vertragsbedienstetengesetzes1948 der dreiundzwanzigste Teil der Jahresnorm gemäß §43 Abs.1 des Landeslehrerdienstrechtsgesetzes1984 einer Jahreswochenstunde gleichzuhalten.
+(2) Vertragslehrern des Entlohnungsschemas II L an allgemein bildenden Pflichtschulen gebührt für jede gemäß §50 Abs.4 LDG gehaltene Unterrichtsstunde 1,92vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095278","since":"1966-09-01"} -->
