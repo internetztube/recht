@@ -889,7 +889,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12142279","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-§ 45. (1) Die klinische Prüfung eines Arzneimittels darf an Wehrpflichtigen, die einen Präsenzdienst leisten, nicht durchgeführt werden.
+§ 45. (1) Die klinische Prüfung eines Arzneimittels darf an Personen, die einen Präsenz- oder Ausbildungsdienst leisten, nicht durchgeführt werden.
 (2) Die klinische Prüfung eines Arzneimittels darf an Personen, die auf gerichtliche oder behördliche Anordnung angehalten oder gemäß dem Unterbringungsgesetz untergebracht sind oder für die ein Sachwalter bestellt ist, nicht durchgeführt werden, es sei denn, es sind die Voraussetzungen des § 43 gegeben.
 
 ## § 46
