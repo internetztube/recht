@@ -22,6 +22,12 @@ language_status: "official"
 **Geltungsbereich im allgemeinen.**
 § 1. Dieses Bundesgesetz regelt die Allgemeine Sozialversicherung im Inland beschäftigter Personen einschließlich der den Dienstnehmern nach Maßgabe dieses Bundesgesetzes gleichgestellten selbständig Erwerbstätigen und die Krankenversicherung der Rentner aus der Allgemeinen Sozialversicherung.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12093437","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
 
@@ -375,6 +381,30 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 **Aufbringung der Mittel im Falle der Einbeziehung in die Teilversicherung durch Verordnung.**
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
+## § 76
+<!-- {"label":"§ 76","id":"NOR12093532","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**3. UNTERABSCHNITT.**
+**Beiträge zur freiwilligen Versicherung.**
+**Beitragsgrundlage für Selbstversicherte in der Krankenversicherung**
+§ 76. (1) Beitragsgrundlage für den Kalendertag ist für die
+- 1. im § 16 Abs. 1 bezeichneten Selbstversicherten, unbeschadet der Z. 2, der Tageswert der Lohnstufe (§ 46 Abs. 4), in welche die um ein Sechstel ihres Betrages erhöhte Höchstbeitragsgrundlage (§ 45 Abs. 1) fällt,
+- 2. im § 16 Abs. 2 bezeichneten Selbstversicherten der Tageswert der Lohnstufe (§ 46 Abs. 4), in die der gemäß § 76a Abs. 3 genannte, jeweils geltende Betrag fällt; an die Stelle dieser Beitragsgrundlage tritt jedoch die Beitragsgrundlage nach Z 1, wenn der Selbstversicherte
+  - a) ein Einkommen bezieht, das das im § 8 Abs. 4 des Studienförderungsgesetzes 1992 bezeichnete Höchstausmaß jährlich überschreitet oder
+  - b) vor dem gegenwärtigen Studium das Studium im Sinne des § 17 des Studienförderungsgesetzes 1992 gewechselt hat oder die gesamte Anspruchsdauer auf Studienbeihilfe für die Studienrichtung im Sinne des § 18 Abs. 1 und 5 des Studienförderungsgesetzes 1992 ohne wichtige Gründe (§ 19 Abs. 2 bis 4 des Studienförderungsgesetzes 1992) um mehr als vier Semester überschritten hat oder
+  - c) vor dem gegenwärtigen Studium schon ein Hochschulstudium im Sinne der §§ 13 bis 15 des Studienförderungsgesetzes 1992 absolviert hat;
+lit. c ist nicht anzuwenden für Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie sowie für Selbstversicherte, sofern sie während des Hochschulstudiums keine selbständige oder unselbständige Erwerbstätigkeit ausüben; eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das das nach § 5 Abs. 2 lit. c jeweils in Betracht kommende Monatseinkommen nicht übersteigt, bleibt hiebei unberücksichtigt.
+(2) Die Selbstversicherung gemäß § 16 Abs. 1 ist unbeschadet Abs. 3
+- a) auf Antrag des Versicherten,
+- b) in den Fällen, in denen das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält, auch auf Antrag des Ehegatten, der die Ehescheidungsklage eingebracht hat,
+in einer niedrigeren als der nach Abs. 1 Z. 1 in Betracht kommenden Lohnstufe zuzulassen, sofern dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in den Fällen der lit. b nach den wirtschaftlichen Verhältnissen des Ehegatten, der die Ehescheidungsklage eingebracht hat, gerechtfertigt erscheint. Für Selbstversicherte, die Anspruch auf Hilfe zur Sicherung des Lebensbedarfes gegenüber einem Träger der Sozialhilfe oder die gegenüber einem Wohlfahrtsfonds auf Grund einer satzungsmäßigen oder vertraglichen Regelung ganz oder teilweise Anspruch auf Ersatz der Beiträge haben, gilt jedenfalls die nach Abs. 1 Z 1 in Betracht kommende Lohnstufe. Die Selbstversicherung darf jedoch nicht unter dem Tageswert der Lohnstufe (§ 46 Abs. 4), in die der gemäß § 76a Abs. 3 genannte, jeweils geltende Betrag fällt, in den Fällen der lit. b überdies nicht unter der Lohnstufe, in die der zu leistende Unterhaltsbeitrag fällt, zugelassen werden. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Selbstversicherung gestellt wird, ab dem Beginn der Selbstversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Selbstversicherung auf einer niedrigeren als der nach Abs. 1 Z 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 Z 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+(3) Bei Prüfung der wirtschaftlichen Verhältnisse nach Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten, auch geschiedenen Ehegatten, gegenüber dem Versicherten zu berücksichtigen. Als monatliche Unterhaltsverpflichtung gelten, gleichviel, ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, während des Bestandes der Ehe 25 vH, nach Scheidung der Ehe 12,5 vH des nachgewiesenen monatlichen Nettoeinkommens des Unterhaltspflichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
+- a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
+- b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH des Dreißigfachen der Beitragsgrundlage nach Abs. 1 Z. 1 beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
+(4) Die Abs. 2 und 3 gelten nicht für die im § 16 Abs. 2 bezeichneten Personen, sofern ihre Beiträge von der Beitragsgrundlage nach Abs. 1 Z 2 erster Halbsatz berechnet werden.
+(5) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
+
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR12093533","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -484,6 +514,33 @@ für 1997: 1 478 S)
 
 **Verzugszinsen und Verwaltungskostenersätze.**
 § 83. Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Verzugszinsen und Verwaltungskostenersätze bei zwangsweiser Eintreibung.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12093545","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**6. UNTERABSCHNITT.**
+**Unterstützungsfonds.**
+§ 84. (1) Die Versicherungsträger können einen Unterstützungsfonds anlegen.
+(2) Die Träger der Krankenversicherung können dem Unterstützungsfonds
+- a) bis zu 25 vH des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses, der ohne Berücksichtigung dieser Überweisung zu berechnen ist, höchstens jedoch 1 vH der Erträge an Versicherungsbeiträgen, oder
+- b) bis zu 3 vT der Erträge an Versicherungsbeiträgen,
+überweisen. Überweisungen nach lit. b dürfen nur so weit erfolgen, daß die Mittel des Unterstützungsfonds am Ende des Geschäftsjahres den Betrag von 5 vT der Erträge an Versicherungsbeiträgen nicht übersteigen.
+(3) Dem Unterstützungsfonds können
+- 1. die Allgemeine Unfallversicherungsanstalt bis zu 1 vT der Erträge an Versicherungsbeiträgen,
+- 2. die Träger der Pensionsversicherung von den Erträgen an Versicherungsbeiträgen bis zu den nachstehend angeführten Tausendsätzen, und zwar
+  - a) die Pensionsversicherungsanstalt der Arbeiter und die Versicherungsanstalt der österreichischen Eisenbahnen bis zu 1,1 vT,
+  - b) die Pensionsversicherungsanstalt der Angestellten bis zu 1,0 vT und
+  - c) die Versicherungsanstalt des österreichischen Bergbaues bis zu 3,0 vT
+überweisen.
+(4) Die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Unfallversicherung kann zur Auffüllung des Unterstützungsfonds einen Zuschlag zu den Unfallversicherungsbeiträgen bis zu 5 vH dieser Beiträge einheben.
+(5) Überweisungen nach Abs. 3 und 4 dürfen nur so weit erfolgen, daß die Mittel des Unterstützungsfonds am Ende des Geschäftsjahres
+- 1. bei den Trägern der Unfallversicherung den Betrag von 15 vT und
+- 2. bei den Trägern der Pensionsversicherung den nachstehend angeführten Tausendsatz, und zwar
+  - a) bei der Pensionsversicherungsanstalt der Arbeiter und der Versicherungsanstalt der österreichischen Eisenbahnen 2,2 vT,
+  - b) bei der Pensionsversicherungsanstalt der Angestellten 2,0 vT und
+  - c) bei der Versicherungsanstalt des österreichischen Bergbaues 6,0 vT
+der Erträge an Versicherungsbeiträgen nicht übersteigen.
+(6) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des zu Unterstützenden, für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien verwendet werden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12093546","since":"1956-01-01"} -->
@@ -1476,6 +1533,15 @@ für 2001: 7 206 S)
 § 213. (1) Hat die Witwe (der Witwer) eines (einer) Schwerversehrten keinen Anspruch auf Witwen(Witwer)rente, weil der Tod des (der) Versehrten nicht Folge eines Arbeitsunfalles oder einer Berufskrankheit war, so erhält sie (er) als einmalige Witwen(Witwer)beihilfe 40 vH der Bemessungsgrundlage.
 (2) Die Witwen(Witwer)beihilfe wird, wenn der (die) Verstorbene zur Zeit seines (ihres) Todes mehrere Versehrtenrenten bezogen hat, von dem Unfallversicherungsträger ohne Anspruch auf Ersatz gegen die anderen Unfallversicherungsträger gewährt, der die Rente nach der höchsten Bemessungsgrundlage zu leisten hatte.
 (3) § 217 ist entsprechend anzuwenden.
+
+## § 213a
+<!-- {"label":"§ 213a","id":"NOR12093708","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Integritätsabgeltung**
+§ 213a. (1) Wurde der Arbeitsunfall oder die Berufskrankheit durch die grob fahrlässige Außerachtlassung von Arbeitnehmerschutzvorschriften verursacht und hat der Versicherte dadurch eine erhebliche und dauernde Beeinträchtigung der körperlichen oder geistigen Integrität erlitten, so gebührt, wenn wegen der Folgen dieses Arbeitsunfalls oder dieser Berufskrankheit auch ein Anspruch auf Versehrtenrente (§ 203 Abs. 1) besteht, eine angemessene Integritätsabgeltung.
+(2) Die Integritätsabgeltung wird als einmalige Leistung gewährt; sie darf das Doppelte des bei Eintritt des Versicherungsfalles nach § 178 Abs. 2 jeweils geltenden Betrages nicht überschreiten. Wird die Integritätsabgeltung nicht im Kalenderjahr des Eintrittes des Versicherungsfalles zuerkannt, so ist der nach § 178 Abs. 2 bei Eintritt des Versicherungsfalles jeweils geltende Betrag mit dem sich nach Abs. 3 ergebenden Faktor zu vervielfachen. Die Integritätsabgeltung ist entsprechend der Schwere des Integritätsschadens abzustufen.
+(3) Der nach Abs. 2 anzuwendende Faktor ergibt sich aus der Teilung der täglichen Höchstbeitragsgrundlage des Jahres, in dem die Integritätsabgeltung zuerkannt wurde, durch die tägliche Höchstbeitragsgrundlage des Jahres, in dem der Versicherungsfall eingetreten ist.
+(4) Die näheren Bestimmungen zur Durchführung der Abs. 1 und 2, insbesondere über das Ausmaß der Leistung, sind in vom Vorstand im Einvernehmen mit der Kontrollversammlung des Versicherungsträgers zu erlassenden Richtlinien zu regeln, die der Zustimmung des Bundesministers für Arbeit und Soziales bedürfen. Die Richtlinien haben auf das wirtschaftliche Bedürfnis der Versicherten sowie auf den Grad der Beeinträchtigung von Körperfunktionen, den Grad der Verunstaltung des äußerlichen Erscheinungsbildes des Versicherten sowie den Grad einer unfall- oder berufskrankheitsbedingten seelischen Störung Bedacht zu nehmen. Die Richtlinien sind in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
 
 ## § 214
 <!-- {"label":"§ 214","id":"NOR12093709","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
@@ -2669,6 +2735,16 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 **Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles**
 § 369. Im Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles steht den Versicherungsträgern ein Bescheidrecht nicht zu.
 
+## § 409
+<!-- {"label":"§ 409","id":"NOR12093959","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**ABSCHNITT III.**
+**Verfahren in Verwaltungssachen.**
+**1. UNTERABSCHNITT.**
+**Verfahren vor den Versicherungsträgern.**
+**Zuständigkeit der Versicherungsträger in Verwaltungssachen.**
+§ 409. Die Versicherungsträger sind im Rahmen ihrer örtlichen und sachlichen Zuständigkeit zur Behandlung der Verwaltungssachen berufen. Zur Behandlung der Verwaltungssachen, welche die Versicherungspflicht sowie den Beginn und das Ende der Versicherung von Vollversicherten, von in der Kranken- und Unfallversicherung Teilversicherten (§ 7 Z. 1 und § 8 Abs. 1 Z. 4) und von in der Unfall- und Pensionsversicherung Teilversicherten (§ 7 Z. 2) und von in der Unfallversicherung Teilversicherten (§ 7 Z 3 lit. a) und die Beiträge für solche Versicherte betreffen, soweit deren Einhebung den Trägern der Krankenversicherung obliegt, sind, unbeschadet der Bestimmung des § 411, die Träger der Krankenversicherung berufen. Das gleiche gilt für die Zuständigkeit zur Behandlung von Verwaltungssachen, welche die Versicherungsberechtigung sowie den Beginn und das Ende der Versicherung von in der Kranken- und Pensionsversicherung Selbstversicherten (§ 19a) betreffen.
+
 ## § 410
 <!-- {"label":"§ 410","id":"NOR12093960","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -2733,6 +2809,302 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 (3) Die zur Wahrnehmung der Nichtigkeit berufene Behörde kann im Falle der Nichtigkeit in der Sache selbst entscheiden.
 (4) Im Falle der Nichtigerklärung findet keine Nachzahlung und kein Rückersatz von Versicherungsbeiträgen oder Versicherungsleistungen statt. Zeiten, für die bis zur Zustellung des Bescheides über die Nichtigerklärung Beiträge zur Pensionsversicherung geleistet worden sind, gelten als Beitragszeiten dieser Versicherung.
 
+## § 418
+<!-- {"label":"§ 418","id":"NOR12093968","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**ACHTER TEIL.**
+**Aufbau der Verwaltung.**
+**ABSCHNITT I**
+**Haupt-, Landes- und Außenstellen**
+§ 418. (1) Die Verwaltung der Versicherungsträger ist durch Hauptstellen, durch Landesstellen nach Maßgabe der Abs. 3, 5 und 6 und, soweit dies nach Abs. 4 vorgesehen ist, durch Außenstellen zu führen.
+(2) Die Hauptstelle ist am Sitz des Versicherungsträgers zu errichten. Die Hauptstelle hat die Verwaltung des Versicherungsträgers zu führen, soweit nicht einzelne Aufgaben durch Gesetz den Landesstellen zugewiesen sind.
+(3) Die Allgemeine Unfallversicherungsanstalt und die Pensionsversicherungsanstalt der Arbeiter haben Landesstellen in Wien für die Länder Wien, Niederösterreich und Burgenland, in Linz für das Land Oberösterreich, in Salzburg für die Länder Salzburg, Tirol und Vorarlberg sowie in Graz für die Länder Steiermark und Kärnten zu errichten.
+(4) Die Versicherungsträger können, soweit eine im Verhältnis zu den Versicherten und den Dienstgebern örtlich nahe Verwaltung zweckmäßig ist, Außenstellen einrichten.
+(5) Die Landesstellen haben folgende Aufgaben zu besorgen:
+- 1. Entgegennahme von Leistungsanträgen;
+- 2. Mitwirkung an der Durchführung der Rehabilitation im Rahmen der Unfallversicherung und der Pensionsversicherung, Gewährung von Maßnahmen der Gesundheitsvorsorge und ihre Durchführung; Mitwirkung an der Feststellung aller übrigen Leistungen und Vorlage der Leistungsanträge an den zur Entscheidung zuständigen Verwaltungskörper;
+- 3. Standesführung und Kontrolle der im Sprengel der Landesstelle wohnenden Renten(Pensions)empfänger;
+- 4. Bestellung von Bevollmächtigten zur Vertretung der Anstalt bei den für ihren Sprengel in Betracht kommenden Landesgerichten als Arbeits- und Sozialgerichte bzw. dem Arbeits- und Sozialgericht Wien, den Oberlandesgerichten und Landeshauptmännern sowie bei anderen Behörden für die in Betracht kommenden Länder;
+- 5. Mitwirkung bei der Durchführung der Unfallverhütungsvorschriften, bei der Überwachung derselben durch Besichtigung der Betriebe und bei der Vorsorge für erste Hilfeleistung bei Arbeitsunfällen;
+- 6. vorläufige Veranlagung der Vermögensbestände aus den Beitragseingängen;
+- 7. Mitwirkung bei der Durchführung der Personalangelegenheiten der Bediensteten der Landesstelle.
+(6) Die örtliche Zuständigkeit der Landesstellen richtet sich bei Versicherten, die in einem Beschäftigungsverhältnis stehen, nach dem Beschäftigungsort (§ 30 Abs. 2), bei selbständig Erwerbstätigen nach dem Standort des Betriebes, in allen anderen Fällen nach dem Wohnsitz des Versicherten.
+(7) Auftraggeber im Sinne des § 3 Z 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, ist hinsichtlich der im Abs. 5 genannten Aufgaben stets die Hauptstelle des Versicherungsträgers.
+(8) Die den Landesstellen nach den am 31. Dezember 1993 in Geltung stehenden Satzungsbestimmungen übertragenen Aufgaben gelten ab 1. Jänner 1994 als durch den Vorstand gemäß § 434 Abs. 1 übertragene Obliegenheiten.
+
+## § 419
+<!-- {"label":"§ 419","id":"NOR12093969","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**ABSCHNITT II**
+**Verwaltungskörper der Versicherungsträger**
+**Arten der Verwaltungskörper**
+§ 419. (1) Die Verwaltungskörper der Versicherungsträger sind
+- 1. der Vorstand;
+- 2. die Generalversammlung;
+- 3. die Kontrollversammlung.
+(2) Überdies sind Verwaltungskörper bei der Allgemeinen Unfallversicherungsanstalt und der Pensionsversicherungsanstalt der Arbeiter am Sitz der Landesstellen die Landesstellenausschüsse.
+
+## § 422
+<!-- {"label":"§ 422","id":"NOR12093972","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Ablehnung des Amtes und Recht zur Amtsausübung**
+§ 422. (1) Das Amt eines Versicherungsvertreters (Stellvertreters) darf nur aus wichtigen Gründen abgelehnt werden. Nach mindestens zweijähriger Amtsführung kann eine Wiederbestellung für die nächste Amtsdauer abgelehnt werden.
+(2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Bestellung (§ 421) den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 425 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung beim Versicherungsträger zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er bestellt ist, berechtigt.
+
+## § 425
+<!-- {"label":"§ 425","id":"NOR12093975","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Amtsdauer**
+§ 425. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungskörper die Geschäfte solange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
+
+## § 426
+<!-- {"label":"§ 426","id":"NOR12093976","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Zusammensetzung der Verwaltungskörper**
+§ 426. (1) Die Generalversammlung, der Vorstand und die Landesstellenausschüsse der Versicherungsträger werden wie folgt zusammengesetzt:
+- 1. bei der Allgemeinen Unfallversicherungsanstalt je zur Hälfte aus Vertretern der Dienstnehmer und der Dienstgeber;
+- 2. bei der Pensionsversicherungsanstalt der Angestellten, bei der Pensionsversicherungsanstalt der Arbeiter, bei der Versicherungsanstalt der österreichischen Eisenbahnen und bei der Versicherungsanstalt des österreichischen Bergbaues zu zwei Dritteln aus Vertretern der Dienstnehmer und zu einem Drittel aus Vertretern der Dienstgeber;
+- 3. bei den Gebiets- und Betriebskrankenkassen zu vier Fünfteln aus Vertretern der Dienstnehmer und zu einem Fünftel aus Vertretern der Dienstgeber.
+(2) Die Kontrollversammlung der Allgemeinen Unfallversicherungsanstalt wird im gleichen Verhältnis, die Kontrollversammlungen der übrigen im Abs. 1 genannten Versicherungsträger im umgekehrten Verhältnis wie die im Abs. 1 bezeichneten Verwaltungskörper aus Vertretern der Dienstnehmer und der Dienstgeber zusammengesetzt.
+
+## § 427
+<!-- {"label":"§ 427","id":"NOR12093977","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Generalversammlung**
+§ 427. (1) Die Zahl der Versicherungsvertreter in der Generalversammlung beträgt:
+- 1. bei der Allgemeinen Unfallversicherungsanstalt 60;
+- 2. bei der Pensionsversicherungsanstalt der Angestellten 60;
+- 3. bei der Pensionsversicherungsanstalt der Arbeiter 60;
+- 4. bei der Versicherungsanstalt der österreichischen Eisenbahnen 45;
+- 5. bei der Versicherungsanstalt des österreichischen Bergbaues 36;
+- 6. bei den Gebietskrankenkassen je 30;
+- 7. bei den Betriebskrankenkassen je 10.
+(2) Die Mitglieder des Vorstandes und der Landesstellenausschüsse gehören gleichzeitig der Generalversammlung an. Ihre Zahl ist auf die Zahl der Versicherungsvertreter in der Generalversammlung in der Gruppe anzurechnen, der sie im Vorstand und in den Landesstellenausschüssen angehören.
+
+## § 428
+<!-- {"label":"§ 428","id":"NOR12093978","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Vorstand**
+§ 428. Die Zahl der Versicherungsvertreter im Vorstand beträgt:
+- 1. bei der Allgemeinen Unfallversicherungsanstalt 14;
+- 2. bei der Pensionsversicherungsanstalt der Angestellten 12;
+- 3. bei der Pensionsversicherungsanstalt der Arbeiter 15;
+- 4. bei der Versicherungsanstalt der österreichischen Eisenbahnen 12;
+- 5. bei der Versicherungsanstalt des österreichischen Bergbaues 12;
+- 6. bei den Gebietskrankenkassen für die Länder
+  - a) Wien, Niederösterreich, Oberösterreich und Steiermark je 15,
+  - b) Salzburg, Tirol, Vorarlberg, Burgenland und Kärnten je 10;
+- 7. bei den Betriebskrankenkassen je 5.
+
+## § 429
+<!-- {"label":"§ 429","id":"NOR12093979","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Kontrollversammlung**
+§ 429. Die Zahl der Versicherungsvertreter in der Kontrollversammlung beträgt:
+- 1. bei der Allgemeinen Unfallversicherungsanstalt 6;
+- 2. bei der Pensionsversicherungsanstalt der Angestellten 9;
+- 3. bei der Pensionsversicherungsanstalt der Arbeiter 9;
+- 4. bei der Versicherungsanstalt der österreichischen Eisenbahnen 6;
+- 5. bei der Versicherungsanstalt des österreichischen Bergbaues 6;
+- 6. bei den Gebietskrankenkassen je 10;
+- 7. bei den Betriebskrankenkassen je 5.
+
+## § 430
+<!-- {"label":"§ 430","id":"NOR12093980","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Landesstellenausschüsse**
+§ 430. Die Zahl der Versicherungsvertreter in jedem Landesstellenausschuß beträgt:
+- 1. bei der Allgemeinen Unfallversicherungsanstalt 6,
+- 2. bei der Pensionsversicherungsanstalt der Arbeiter 6.
+
+## § 431
+<!-- {"label":"§ 431","id":"NOR12093981","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Vorsitz in den Verwaltungskörpern**
+§ 431. (1) Den Vorsitz im Vorstand und in der Generalversammlung hat der vom Vorstand auf dessen Amtsdauer gewählte Obmann zu führen. Der Obmann ist aus der Mitte des Vorstandes zu wählen. Bei der Allgemeinen Unfallversicherungsanstalt muß der Obmann der Gruppe der Dienstgeber angehören, bei allen anderen Versicherungsträgern der Gruppe der Dienstnehmer. Für die Wahl ist die einfache Mehrheit sowohl aller Versicherungsvertreter im Vorstand als auch jener Gruppe der Versicherungsvertreter im Vorstand, welcher der zu Wählende angehört, erforderlich; bei Stimmengleichheit in der Gruppe der Versicherungsvertreter, welcher der zu Wählende angehört, entscheidet die einfache Mehrheit aller Versicherungsvertreter im Vorstand.
+(2) Im Anschluß an die Wahl des Obmannes sind für diesen aus der Mitte des Vorstandes zwei Stellvertreter zu wählen, und zwar in getrennten Wahlgängen der Versicherungsvertreter aus der Gruppe der Dienstnehmer und der Versicherungsvertreter aus der Gruppe der Dienstgeber. Hiebei ist der erste Obmann-Stellvertreter jener Gruppe zu entnehmen, welcher der Obmann nicht angehört, während der zweite Obmann-Stellvertreter jedenfalls ein Versicherungsvertreter aus der Gruppe der Dienstnehmer zu sein hat.
+(3) Den Vorsitzenden der Kontrollversammlung hat die Versammlung aus ihrer Mitte zu wählen. Im Anschluß daran ist ein Stellvertreter des Vorsitzenden zu wählen. Er ist jener Gruppe zu entnehmen, welcher der Vorsitzende nicht angehört.
+(4) Den Vorsitzenden des Landesstellenausschusses hat dieser Ausschuß aus seiner Mitte zu wählen. Im Anschluß daran ist ein Stellvertreter des Vorsitzenden zu wählen. Abs. 3 letzter Satz ist anzuwenden.
+(5) Die gewählten Obmänner und die sonstigen Vorsitzenden von Verwaltungskörpern sowie ihre Stellvertreter sind, wenn sie die Annahme der Wahl dem zur Wahl berufenen Verwaltungskörper ausdrücklich erklärt haben, sofort oder ab einem anläßlich der Wahl vom Verwaltungskörper festgelegten Zeitpunkt zur Ausübung ihrer Funktion berechtigt.
+(6) Scheidet ein Vorsitzender (Stellvertreter) eines Verwaltungskörpers infolge einer Enthebung von seinem Amt als Versicherungsvertreter (§ 423) aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl seines Nachfolgers und es ist neuerlich eine entsprechende Wahl durchzuführen.
+
+## § 432
+<!-- {"label":"§ 432","id":"NOR12093982","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Angelobung der Versicherungsvertreter**
+§ 432. Die Obmänner und die sonstigen Vorsitzenden der Verwaltungskörper sowie ihre Stellvertreter sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter vom Obmann bzw. vom vorläufigen Verwalter anzugeloben und dabei nachweislich auf ihre Pflichten gemäß § 424 hinzuweisen.
+
+## § 433
+<!-- {"label":"§ 433","id":"NOR12093983","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**ABSCHNITT III**
+**Aufgaben der Verwaltungskörper**
+**Aufgaben der Generalversammlung**
+§ 433. (1) Die Generalversammlung des Versicherungsträgers hat jährlich mindestens einmal zusammenzutreten. Sie ist vom Vorstand einzuberufen. Ihr ist vorbehalten:
+- 1. die Beschlußfassung über den Jahresvoranschlag (Haushaltsplan);
+- 2. die Beschlußfassung über den aus dem Rechnungsabschluß und den Statistischen Nachweisungen bestehenden Jahresbericht des Vorstandes und über dessen Entlastung;
+- 3. die Beschlußfassung über allfällige Zuweisungen an den Unterstützungsfonds;
+- 4. die Beschlußfassung über die Satzung und deren Änderung;
+- 5. die Entscheidung über die Verfolgung von Ansprüchen, die dem Versicherungsträger gegen Mitglieder der Verwaltungskörper aus deren Amtsführung erwachsen, und die Bestellung der zur Verfolgung dieser Ansprüche Beauftragten;
+- 6. die Beschlußfassung über die Zahl der Mitglieder der Beiräte und deren Bestellung.
+(2) Der Generalversammlung einer Betriebskrankenkasse obliegt auch die Stellung eines Antrages auf Auflösung des Versicherungsträgers an das Bundesministerium für Arbeit und Soziales (§ 23 Abs. 3 vorletzter Satz).
+(3) Über die im Abs. 1 Z 2 und 4 und im Abs. 2 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
+
+## § 434
+<!-- {"label":"§ 434","id":"NOR12093984","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Aufgaben des Vorstandes und Vertretung des Versicherungsträgers**
+§ 434. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch das Gesetz der Generalversammlung oder einem Landesstellenausschuß zugewiesen ist, sowie die Vertretung des Versicherungsträgers. Er kann unbeschadet seiner eigenen Verantwortlichkeit Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen sowie einem Landesstellenausschuß einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann bzw. dem Vorsitzenden eines Landesstellenausschusses und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen.
+(2) In jenen Fällen, in denen der Vorstand die Vertretung des Versicherungsträgers übertragen hat, genügt zum Nachweis der Vertretungsbefugnis eine Bescheinigung der Aufsichtsbehörde.
+(3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
+
+## § 435
+<!-- {"label":"§ 435","id":"NOR12093985","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Aufgaben der Landesstellenausschüsse**
+§ 435. (1) Den Landesstellenausschüssen obliegt die Geschäftsführung hinsichtlich der den Landesstellen zugewiesenen Aufgaben. Der Landesstellenausschuß kann unbeschadet seiner eigenen Verantwortlichkeit einzelne seiner Obliegenheiten dem Vorsitzenden und die Besorgung bestimmter laufender Angelegenheiten dem Büro der Landesstelle übertragen.
+(2) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Vorstandes gebunden. Dieser kann auch Beschlüsse der genannten Ausschüsse aufheben oder abändern.
+
+## § 436
+<!-- {"label":"§ 436","id":"NOR12093986","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Aufgaben der Kontrollversammlung**
+§ 436. (1) Die Kontrollversammlung ist berufen, die gesamte Gebarung des Versicherungsträgers ständig zu überwachen, zu diesem Zweck insbesondere die Buch- und Kassenführung und den Rechnungsabschluß zu überprüfen, über ihre Wahrnehmungen Bericht zu erstatten und die entsprechenden Anträge zu stellen. Insbesondere hat sie den Antrag auf Genehmigung des Rechnungsabschlusses und Entlastung des Vorstandes in der Generalversammlung zu stellen.
+(2) Der Vorstand und der leitende Angestellte des Versicherungsträgers sind verpflichtet, der Kontrollversammlung alle Aufklärungen zu geben und alle Belege und Behelfe vorzulegen, die sie zur Ausübung ihrer Tätigkeit benötigt. Der Kontrollversammlung ist vor der Beschlußfassung über den Jahresvoranschlag Gelegenheit zur Stellungnahme zu geben.
+(3) Die Kontrollversammlung ist berechtigt, an den Sitzungen der Generalversammlung und des Vorstandes durch je drei Vertreter mit beratender Stimme teilzunehmen. Sie ist deshalb von jeder Sitzung der Generalversammlung und des Vorstandes ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist sie auch mit den den Mitgliedern der Generalversammlung oder des Vorstandes etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
+(4) Auf Begehren des Vorstandes hat die Kontrollversammlung ihre Anträge samt deren Begründung dem Vorstand auch schriftlich ausgefertigt zu übergeben. Die Kontrollversammlung ist berechtigt, ihre Ausführungen binnen drei Tagen nach der durch den Vorstand erfolgten Beschlußfassung zu ergänzen. Handelt es sich um Beschlüsse des Vorstandes, die zu ihrem Vollzug der Genehmigung der Aufsichtsbehörde bedürfen, so hat er dem Ansuchen um Erteilung dieser Genehmigung die Ausführungen der Kontrollversammlung beizuschließen.
+(5) Die Kontrollversammlung kann mit Zweidrittelmehrheit die Einberufung einer außerordentlichen Generalversammlung beschließen. Der Obmann (Präsident) ist verpflichtet, einen solchen Beschluß der Kontrollversammlung ohne Verzug zu vollziehen.
+(6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
+
+## § 437
+<!-- {"label":"§ 437","id":"NOR12093987","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Zustimmung der Kontrollversammlung**
+§ 437. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
+- 1. die dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
+- 2. die Beschlußfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung, der Krankenbehandlung, der Zahnbehandlung, der Anstaltspflege, der Jugendlichen- und Vorsorge(Gesunden)untersuchungen, der Unfallheilbehandlung, der Rehabilitation, der Maßnahmen zur Festigung der Gesundheit, der Krankheitsverhütung oder der Gesundheitsvorsorge dienen sollen, in eigenen oder fremden Gebäuden, sowie für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung der Kontrollversammlung, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
+- 3. die Beschlußfassung über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2;
+- 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
+- 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
+- 6. der Abschluß von Verträgen mit den im Sechsten Teil bezeichneten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen;
+- 7. die Erlassung von Richtlinien gemäß § 84 Abs. 6 über die Verwendung der Mittel des Unterstützungsfonds.
+(2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
+(3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
+
+## § 438
+<!-- {"label":"§ 438","id":"NOR12093988","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Sitzungen**
+§ 438. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich. Der leitende Angestellte und seine Stellvertreter sind berechtigt, an den Sitzungen der Verwaltungskörper und ihrer Ausschüsse mit beratender Stimme teilzunehmen. Der Obmann kann die Teilnahme von Bediensteten des Versicherungsträgers verfügen.
+(2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit eines Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter beschlußfähig. Der Vorsitzende zählt hiebei auf die erforderliche Mindestzahl von anwesenden Versicherungsvertretern.
+(3) In den Sitzungen der Verwaltungskörper hat auch der Vorsitzende Stimmrecht, bei Stimmengleichheit gibt seine Stimme den Ausschlag, sofern dieses Bundesgesetz nichts anderes bestimmt.
+(4) Verstoßen Beschlüsse eines Verwaltungskörpers gegen eine Rechtsvorschrift oder in einer wichtigen Frage gegen den Grundsatz der Zweckmäßigkeit der Gebarung des Versicherungsträgers, so hat der Obmann oder der Vorsitzende des Verwaltungskörpers ihre Durchführung vorläufig aufzuschieben und unter gleichzeitiger Angabe der Gründe für seine Vorgangsweise die Entscheidung der Aufsichtsbehörde einzuholen.
+
+## § 439
+<!-- {"label":"§ 439","id":"NOR12093989","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper der Versicherungsträger**
+§ 439. (1) An den Sitzungen der Generalversammlung, des Vorstandes und der Landesstellenausschüsse und, insoweit Angelegenheiten zur Erörterung stehen, die Belange der Bediensteten berühren, auch an den Sitzungen der Ausschüsse (§ 434 Abs. 1) ist die Betriebsvertretung des Versicherungsträgers mit zwei Vertretern mit beratender Stimme teilnahmeberechtigt.
+(2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
+
+## § 440
+<!-- {"label":"§ 440","id":"NOR12093990","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**ABSCHNITT IV**
+**Beiräte**
+**Aufgaben des Beirates**
+§ 440. (1) Die Versicherungsträger, ausgenommen die Betriebskrankenkassen, und der Hauptverband haben zur Wahrnehmung sozialversicherungsrechtlicher Anliegen der Versicherten und der Leistungsbezieher (§ 440a) an ihrem Sitz einen Beirat zu errichten.
+(2) Der Beirat hat jährlich mindestens einmal zusammenzutreten. Er ist vom Vorsitzenden des Beirates einzuberufen.
+(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers (Hauptverbandes) in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Der Obmann (Präsident) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
+(4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
+
+## § 440a
+<!-- {"label":"§ 440a","id":"NOR12093991","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Mitglieder des Beirates**
+§ 440a. (1) Die bei den Versicherungsträgern errichteten Beiräte bestehen aus Vertretern von
+- 1. Beziehern einer Pension (Rente), sofern sie auf Dauer aus dem Erwerbsleben ausgeschieden sind,
+- 2. nach diesem Bundesgesetz pflichtversicherten Dienstnehmern,
+- 3. Dienstgebern der in Z 2 bezeichneten Dienstnehmer,
+- 4. Beziehern einer Leistung nach dem Bundespflegegeldgesetz oder nach einer gleichartigen landesgesetzlichen Vorschrift, sofern sie die Voraussetzungen bezüglich der Altersgrenze für eine Leistung aus einem der Versicherungsfälle des Alters nicht erfüllen.
+(2) Die Beiratsmitglieder müssen im Zeitpunkt ihrer Bestellung das 19. Lebensjahr vollendet und ihren Wohnsitz, Beschäftigungsort (ihre Betriebsstätte) im Sprengel des in Betracht kommenden Versicherungsträgers haben. Überdies müssen sie zu diesem Zeitpunkt diesem Versicherungsträger als Leistungsberechtigter, pflichtversicherter Dienstnehmer oder Dienstgeber von solchen angehören. Beiratsmitglieder können auch Vorstandsmitglieder oder Bedienstete von gemäß § 440c Abs. 2 vorschlagsberechtigten Vereinen und deren Verbänden sein.
+(3) Der beim Hauptverband errichtete Beirat setzt sich aus den Vorsitzenden der Beiräte jener Versicherungsträger, welche in der Verbandskonferenz (§ 441 Abs. 2) vertreten sind, zusammen.
+(4) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes sind von der Bestellung als Beiratsmitglied ausgeschlossen.
+(5) § 420 Abs. 5 Z 1 ist mit der Maßgabe anzuwenden, daß Reise- und Aufenthaltskosten
+- 1. höchstens viermal im Kalenderjahr, beschränkt auf die Teilnahme an Sitzungen des Beirates gemäß § 440 Abs. 2,
+- 2. für die Teilnahme an Sitzungen der Generalversammlung (Verbandskonferenz) und des Vorstandes (Verbandsvorstandes) (§ 453 Abs. 1 Z 5)
+gebühren.
+
+## § 440c
+<!-- {"label":"§ 440c","id":"NOR12093993","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Bestellung der Beiratsmitglieder**
+§ 440c. (1) Die Mitglieder des bei den Versicherungsträgern errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung des Versicherungsträgers für die Amtsdauer der Verwaltungskörper (§ 425) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
+(2) Das Vorschlagsrecht steht Vereinen zu, die sich beim Versicherungsträger angemeldet haben und der Generalversammlung glaubhaft machen, daß sie durch die Zahl ihrer Mitglieder und durch die Qualität ihrer Vereinstätigkeit die Interessen des von ihnen vertretenen Personenkreises wirksam vertreten können. Sofern sie diese Voraussetzungen erfüllen, stehen Vorschlagsrechte insbesondere folgenden Vereinen zu:
+- 1. Hinsichtlich der Vertreter von Pensions(Renten)beziehern jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen von Pensions(Renten)beziehern gehört,
+- 2. hinsichtlich der Vertreter von beim Versicherungsträger pflichtversicherten Dienstnehmern jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Dienstnehmer gehört,
+- 3. hinsichtlich der Vertreter von Dienstgebern der beim Versicherungsträger pflichtversicherten Dienstnehmer jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Dienstgeber gehört,
+- 4. hinsichtlich der Vertreter der im § 440a Abs. 1 Z 4 genannten Leistungsbezieher jenen Vereinen, die von ihrer Tätigkeit her dazu geeignet erscheinen, die Interessen dieses Personenkreises wahrzunehmen oder zumindest wirksam zu fördern.
+(3) Die Bestellungsvorschläge sind spätestens am Tag vor Beginn einer neuen Amtsdauer zugleich mit dem Nachweis der Voraussetzungen nach Abs. 2 beim Versicherungsträger einzubringen.
+
+## § 440f
+<!-- {"label":"§ 440f","id":"NOR12093996","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Vorsitz im Beirat, Sitzungen**
+§ 440f. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 440a Abs. 1 Z 1 und Z 4 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
+(2) Die erstmalige Sitzung des Beirates ist vom Obmann des Versicherungsträgers (Präsidenten des Hauptverbandes) einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann (Präsident) wahrzunehmen.
+(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens zwei Drittel seiner Mitglieder beschlußfähig.
+
+## § 441
+<!-- {"label":"§ 441","id":"NOR12093997","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**ABSCHNITT IVa**
+**Verwaltungskörper des Hauptverbandes**
+**Arten und Zusammensetzung der Verwaltungskörper**
+§ 441. (1) Die Verwaltungskörper des Hauptverbandes sind:
+- 1. die Verbandskonferenz,
+  - 2. a) der Verbandsvorstand,
+  - b) das Verbandspräsidium und
+- 3. die Kontrollversammlung.
+(2) Die Verbandskonferenz besteht aus den Obmännern der in § 427 Z 1 bis 6 genannten Versicherungsträger, aus dem Obmann der nach der Versichertenzahl größten Betriebskrankenkasse, dem Obmann der Sozialversicherungsanstalt der gewerblichen Wirtschaft, dem Obmann der Sozialversicherungsanstalt der Bauern und dem Obmann der Versicherungsanstalt öffentlich Bediensteter sowie den Obmann-Stellvertretern der Pensionsversicherungsanstalt der Arbeiter, der Pensionsversicherungsanstalt der Angestellten, einer Gebietskrankenkasse und der Versicherungsanstalt der österreichischen Eisenbahnen aus der Gruppe der Dienstgeber, dem Obmann-Stellvertreter der Allgemeinen Unfallversicherungsanstalt aus der Gruppe der Dienstnehmer und einem Obmann-Stellvertreter der Sozialversicherungsanstalt der Bauern sowie dem Verbandspräsidium (Abs. 5). Für jeden Obmann bzw. Obmann-Stellvertreter ist vom Vorstand des jeweiligen Versicherungsträgers aus seiner Mitte ein Stellvertreter zu entsenden, der von derselben Gruppe der Versicherungsvertreter im Vorstand wie der zu Vertretende zu wählen ist.
+(3) Gehört ein Mitglied der Verbandskonferenz gleichzeitig auch dem Verbandspräsidium an, so ist an seiner Stelle vom Vorstand des jeweiligen Versicherungsträgers aus seiner Mitte ein Versicherungsvertreter in die Verbandskonferenz zu entsenden, der von derselben Gruppe der Versicherungsvertreter im Vorstand wie das Mitglied des Verbandspräsidiums zu wählen ist. Dies gilt nicht für den Obmann der Allgemeinen Unfallversicherungsanstalt, die Obmann-Stellvertreter der Pensionsversicherungsanstalt der Arbeiter und der Pensionsversicherungsanstalt der Angestellten, sofern sie Mitglieder des Verbandspräsidiums sind. In diesem Fall ist an ihrer Stelle der Obmann-Stellvertreter aus der Gruppe der Dienstgeber einer Gebietskrankenkasse zu entsenden, deren Obmann-Stellvertreter nicht in der Verbandskonferenz vertreten ist.
+(4) Der Verbandsvorstand besteht aus sieben von der Verbandskonferenz aus ihrer Mitte zu wählenden Mitgliedern, von denen vier der Gruppe der Dienstnehmer angehören, und aus dem Präsidenten des Hauptverbandes sowie den beiden Vizepräsidenten. § 421 Abs. 7 zweiter und dritter Satz sind anzuwenden.
+(5) Das Verbandspräsidium besteht aus dem Präsidenten sowie den beiden Vizepräsidenten des Hauptverbandes.
+(6) Die Kontrollversammlung besteht aus elf Versicherungsvertretern, von denen
+- 1. vier aus der Gruppe der Dienstnehmer, und zwar je einer von der nach ihrer Versichertenzahl größten Gebietskrankenkasse, der Pensionsversicherungsanstalt der Arbeiter, der Pensionsversicherungsanstalt der Angestellten und der Allgemeinen Unfallversicherungsanstalt,
+- 2. sieben aus der Gruppe der Dienstgeber, und zwar je einer von der nach ihrer Versichertenzahl zweitgrößten Gebietskrankenkasse, der Pensionsversicherungsanstalt der Arbeiter, der Pensionsversicherungsanstalt der Angestellten, der Allgemeinen Unfallversicherungsanstalt, der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern und der Versicherungsanstalt öffentlich Bediensteter,
+anzugehören haben.
+(7) Die Versicherungsvertreter in der Kontrollversammlung sind von den Kontrollversammlungen der nach Abs. 6 in Betracht kommenden Versicherungsträger aus ihrer Mitte zu wählen. Für jeden Versicherungsvertreter in der Kontrollversammlung ist gleichzeitig mit dessen Wahl und auf dieselbe Art ein Stellvertreter zu wählen.
+
+## § 442b
+<!-- {"label":"§ 442b","id":"NOR12094000","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Aufgaben des Verbandspräsidiums**
+§ 442b. Dem Verbandspräsidium obliegt in den im § 442a Abs. 2 Z 2 angeführten Gegenständen die Antragstellung an die Verbandskonferenz gemäß einem Vorschlag durch den Präsidenten, der die Grundsätze und den Zeitrahmen der Ausarbeitung des Antrages zu enthalten hat.
+
+## § 442c
+<!-- {"label":"§ 442c","id":"NOR12094001","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Aufgaben des Verbandsvorstandes**
+§ 442c. (1) Dem Verbandsvorstand obliegt die Geschäftsführung, soweit diese nicht durch Gesetz anderen Verwaltungskörpern des Hauptverbandes zugewiesen ist, sowie die Vertretung des Hauptverbandes. Er kann unbeschadet seiner eigenen Verantwortlichkeit einzelne seiner Obliegenheiten Ausschüssen oder dem Präsidenten und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Hauptverbandes übertragen.
+(2) § 434 Abs. 2 und 3 ist anzuwenden.
+
+## § 442d
+<!-- {"label":"§ 442d","id":"NOR12094002","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Aufgaben und Zustimmung der Kontrollversammlung**
+§ 442d. (1) § 436 ist mit der Maßgabe anzuwenden, daß an die Stelle der Generalversammlung und des Vorstandes die Verbandskonferenz und der Verbandsvorstand des Hauptverbandes treten.
+(2) In folgenden Angelegenheiten bedürfen Beschlüsse der Verbandskonferenz bzw. des Verbandsvorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
+- 1. die dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
+- 2. die Beschlußfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung dienen sollen, in eigenen oder fremden Gebäuden; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung der Kontrollversammlung, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
+- 3. die Beschlußfassung über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2;
+- 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
+- 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
+- 6. die Beschlußfassung über Angelegenheiten gemäß § 31 Abs. 3 Z 9 sowie Abs. 5 Z 1, 2 und 13;
+- 7. die Beschlußfassung über Angelegenheiten gemäß § 31 Abs. 3 Z 11, wenn die Gesamtverträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen.
+§ 437 Abs. 2 und 3 ist mit der Maßgabe anzuwenden, daß an die Stelle des Vorstandes der Verbandsvorstand (die Verbandskonferenz) und an die Stelle der Generalversammlung die Verbandskonferenz tritt.
+(3) Wird in den Fällen des § 447c Abs. 4 eine Entscheidung des Verbandsvorstandes mit Stimmenmehrheit getroffen, so hat die Kontrollversammlung hiezu so rechtzeitig Stellung zu nehmen, daß eine fristgerechte Vorlage an den Bundesminister für Arbeit und Soziales möglich ist.
+
 ## § 443
 <!-- {"label":"§ 443","id":"NOR12094004","since":"1956-01-01"} -->
 
@@ -2741,6 +3113,18 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 **Jahresvoranschlag.**
 § 443. (1) Die Versicherungsträger und der Hauptverband haben für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 444
+<!-- {"label":"§ 444","id":"NOR12094005","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Rechnungsabschluß und Nachweisungen**
+§ 444. (1) Die Versicherungsträger und der Hauptverband haben für jedes Geschäftsjahr einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Bundesministerium für soziale Verwaltung vorzulegen.
+(2) Die Versicherungsträger und der Hauptverband haben statistische Nachweisungen zu verfassen.
+(3) In der Unfall-, Pensions- und Krankenversicherung bei der Versicherungsanstalt der österreichischen Eisenbahnen und in der knappschaftlichen Pensions- und Krankenversicherung bei der Versicherungsanstalt des österreichischen Bergbaues haben die Versicherungsträger für jede dieser Versicherungen die Erfolgsrechnung und die statistischen Nachweisungen getrennt zu erstellen. Gemeinsame Erträge und Aufwendungen sind auf die genannten Versicherungen nach den Bestimmungen der Rechnungsvorschriften aufzuteilen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 294/1990)
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 647/1982)
+(6) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) und für die statistischen Nachweisungen (Abs. 2) zu erlassen.
+(7) Die Träger der Sozialversicherung haben die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
 
 ## § 445
 <!-- {"label":"§ 445","id":"NOR12094007","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
@@ -2752,11 +3136,29 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 - 3. Reichen die Beitragseinnahmen selbst unter Heranziehung der Rücklagen zur Deckung der gesetzlichen Mindestleistungen nicht aus, so hat der Betriebsunternehmer die zur Deckung erforderlichen Zuschüsse zu leisten.
 - 4. Ergibt bei Auflösung der Betriebskrankenkasse die Schlußbilanz einen Fehlbetrag, so hat diesen der Betriebsunternehmer zu decken.
 
+## § 446
+<!-- {"label":"§ 446","id":"NOR12094008","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Vermögensanlage.**
+§ 446. (1) Die zur Anlage verfügbaren Mittel der Versicherungsträger (des Hauptverbandes) sind zinsbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 447 nur angelegt werden:
+- 1. in mündelsicheren, inländischen Wertpapieren;
+- 2. in Darlehen, die nach den Bestimmungen des § 230c ABGB zur Anlegung von Mündelgeld geeignet sind;
+- 3. in inländischen Liegenschaften, wenn deren Erwerb nach den Bestimmungen des § 230d ABGB zur Anlegung von Mündelgeld geeignet ist;
+- 4. in Einlagen bei Kreditunternehmen, die nach Art und Umfang ihres Geschäftsbetriebes, dem Verhältnis ihrer Eigenmittel zu den Gesamtverbindlichkeiten oder zufolge einer bestehenden besonderen Haftung ausreichende Sicherheit bieten.
+(2) Die Träger der Unfall- und Pensionsversicherung haben die zur Anlage nach Abs. 1 bestimmten Mittel auf die einzelnen Länder entsprechend verteilt anzulegen.
+(3) Beschlüsse der Verwaltungskörper über von den Vorschriften der Abs. 1 und 2 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
+
 ## § 446a
 <!-- {"label":"§ 446a","id":"NOR12094009","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
 § 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 447
+<!-- {"label":"§ 447","id":"NOR12094010","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Genehmigung der Veränderungen von Vermögensbeständen**
+§ 447. Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist. Erhaltungs- oder Instandsetzungsarbeiten, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen, fallen nicht unter die Genehmigungspflicht.
 
 ## § 447e
 <!-- {"label":"§ 447e","id":"NOR12094015","since":"1983-01-01"} -->
@@ -2774,6 +3176,62 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 (6) Die sich aus der Anwendung des Abs. 1 für ein Geschäftsjahr ergebenden Zweckzuschüsse dürfen zusammen höchstens 60 v. H. der am Ende des vorangegangenen Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds betragen. Wird diese Grenze überschritten, so sind die Zweckzuschüsse innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
 (7) Nach Vollendung des Vorhabens ist ohne Verzug, längstens jedoch ein Jahr nach Erteilung der Benützungsbewilligung, eine Endabrechnung über die Gesamtkosten vorzulegen.
 (8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
+
+## § 448
+<!-- {"label":"§ 448","id":"NOR12094018","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**ABSCHNITT VI**
+**Aufsicht des Bundes**
+**Aufsichtsbehörden**
+§ 448. (1) Die Versicherungsträger und der Hauptverband samt ihren Anstalten und Einrichtungen unterliegen der Aufsicht des Bundes. Die Aufsicht ist vom Bundesminister für Arbeit und Soziales als oberster Aufsichtsbehörde auszuüben.
+(2) Die unmittelbare Handhabung der Aufsicht über die einzelnen Versicherungsträger obliegt, wenn sich der Sprengel des Versicherungsträgers nicht über mehr als ein Land erstreckt, bei Trägern der Krankenversicherung nur, wenn sie nicht mehr als 400 000 Versicherte aufweisen, dem nach dem Sprengel des Versicherungsträgers zuständigen Landeshauptmann. Gegenüber den sonstigen Versicherungsträgern und gegenüber dem Hauptverband ist der Bundesminister für Arbeit und Soziales zur unmittelbaren Ausübung der Aufsicht berufen.
+(3) Der Bundesminister für Arbeit und Soziales kann bestimmte Bedienstete der obersten Aufsichtsbehörde mit der Aufsicht über die Versicherungsträger (den Hauptverband) betrauen, die seiner unmittelbaren Aufsicht unterstehen; der Landeshauptmann kann bestimmte Bedienstete der unmittelbaren Aufsichtsbehörde mit der Aufsicht über die Versicherungsträger betrauen, die seiner unmittelbaren Aufsicht unterstehen; der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper der im § 427 Z 2 bis 5 genannten Versicherungsträger und des Hauptverbandes einen Vertreter zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der finanziellen Interessen des Bundes betrauten Bediensteten (deren Stellvertretern) sind Aufwandsentschädigungen zu gewähren, deren Höhe 60 vH der niedrigsten Funktionsgebühr (§ 420 Abs. 5) des Vorsitzenden (des Stellvertreters des Vorsitzenden) der Kontrollversammlung des beaufsichtigten Versicherungsträgers (Hauptverbandes) entspricht. Bei mehrfacher Aufsichtstätigkeit gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
+(4) Der Vertreter der Aufsichtsbehörde kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, welche die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben worden ist, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde, bei einem Einspruch des Vertreters des Bundesministers für Finanzen die Entscheidung des Bundesministers für Arbeit und Soziales, die dieser im Einvernehmen mit dem Bundesminister für Finanzen zu treffen hat, einzuholen.
+(5) Wo in sozialversicherungsrechtlichen Vorschriften von der „Aufsichtsbehörde“ die Rede ist, ist hierunter die unmittelbare Aufsichtsbehörde zu verstehen. Der Bundesminister für Arbeit und Soziales ist jedoch als oberste Aufsichtsbehörde jederzeit berechtigt, eine Aufgabe, die der unmittelbaren Aufsichtsbehörde zukommt, an sich zu ziehen.
+
+## § 449
+<!-- {"label":"§ 449","id":"NOR12094019","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Aufgaben der Aufsicht**
+§ 449. (1) Die Aufsichtsbehörden haben die Gebarung der Versicherungsträger (des Hauptverbandes) zu überwachen und darauf hinzuwirken, daß im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie können ihre Aufsicht auf Fragen der Zweckmäßigkeit erstrecken; sie sollen sich in diesem Falle auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsträger (des Hauptverbandes) nicht unnötig eingreifen. Die Aufsichtsbehörden können in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
+(2) Der Aufsichtsbehörde sind auf Verlangen alle Bücher, Rechnungen, Belege, Urkunden, Wertpapiere, Schriften und sonstige Bestände vorzulegen und alle zur Ausübung des Aufsichtsrechtes geforderten Mitteilungen zu machen; alle Verlautbarungen sind der Aufsichtsbehörde unverzüglich zur Kenntnis zu bringen. Diese Verpflichtung trifft die im § 427 Z 2 bis 5 genannten Versicherungsträger, denen der Bund Beiträge gemäß § 80 leistet, auch gegenüber dem Bundesminister für Finanzen. Die oberste Aufsichtsbehörde kann die Satzungen und Krankenordnungen jederzeit überprüfen und Änderungen solcher Bestimmungen verlangen, die mit dem Gesetz in Widerspruch stehen oder dem Zwecke der Versicherung zuwiderlaufen. Wird diesem Verlangen nicht binnen drei Monaten entsprochen, so kann sie die erforderlichen Verfügungen von Amts wegen treffen.
+(3) Die Aufsichtsbehörde kann verlangen, daß die Verwaltungskörper mit einer bestimmten Tagesordnung zu Sitzungen einberufen werden. Wird dem nicht entsprochen, so kann sie die Sitzungen selbst anberaumen und die Verhandlungen leiten. Sie kann zu allen Sitzungen Vertreter entsenden, denen beratende Stimme zukommt. Die Aufsichtsbehörde, der mit der Aufsicht betraute Bedienstete der Aufsichtsbehörde und bei den im § 427 Z 2 bis 5 genannten Versicherungsträgern und beim Hauptverband auch der Vertreter des Bundesministers für Finanzen sind von jeder Sitzung der Verwaltungskörper ebenso in Kenntnis zu setzen wie die Mitglieder dieser Verwaltungskörper; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
+(4) Die oberste Aufsichtsbehörde ist berechtigt, die Versicherungsträger (den Hauptverband) amtlichen Untersuchungen zu unterziehen, wobei sie sich bei Untersuchungen der Versicherungsträger der Mitwirkung des Hauptverbandes sowie geeigneter Sachverständiger bedienen kann. Der Bundesminister für Finanzen ist bei den im § 427 Z 2 bis 5 genannten Versicherungsträgern, denen der Bund Beiträge gemäß § 80 leistet, berechtigt, an der amtlichen Untersuchung des Versicherungsträgers durch einen Vertreter mitzuwirken. Die oberste Aufsichtsbehörde hat eine solche amtliche Untersuchung anzuordnen, wenn der Bundesminister für Finanzen dies zur Wahrung der finanziellen Interessen des Bundes verlangt.
+
+## § 450
+<!-- {"label":"§ 450","id":"NOR12094020","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Entscheidungsbefugnis**
+§ 450. (1) Die oberste Aufsichtsbehörde hat vorbehaltlich der gesetzlichen Bestimmungen über die Zuständigkeit anderer Stellen und unbeschadet der Rechte Dritter bei Streit über Rechte und Pflichten der Verwaltungskörper und deren Mitglieder sowie über die Auslegung der Satzung zu entscheiden.
+(2) Die Aufsichtsbehörde ist berechtigt, wenn ein Träger der Krankenversicherung seiner Verpflichtung zur Abfuhr der anderen Stellen gebührenden Beiträge oder zur Weiterleitung der für fremde Rechnung eingehobenen Beiträge, Umlagen und dergleichen nicht nachkommt, die zur Sicherstellung der pünktlichen Abfuhr erforderlichen Veranlassungen namens des säumigen Trägers der Krankenversicherung selbst zu treffen.
+
+## § 451
+<!-- {"label":"§ 451","id":"NOR12094021","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Vorläufiger Verwalter**
+§ 451. (1) Die oberste Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der im gleichen Verhältnis wie der aufgelöste Verwaltungskörper aus Vertretern der Dienstgeber und der Dienstnehmer bestehen soll und dessen Aufgaben und Befugnisse von der Aufsichtsbehörde bestimmt werden; die Vorschriften der §§ 420 Abs. 2 bis 6 und 432 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 421 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
+(2) Die Bestimmungen des Abs. 1 über die Auflösung eines Verwaltungskörpers und die Übertragung der vorläufigen Geschäftsführung und Vertretung auf einen vorläufigen Verwalter sind entsprechend anzuwenden, solange und soweit ein Verwaltungskörper die ihm obliegenden Geschäfte nicht ausführt.
+(3) Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 200 000 S, über den Abschluß von Verträgen, die den Versicherungsträger für länger als sechs Monate verpflichten, und über den Abschluß, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch die Aufsichtsbehörde.
+
+## § 452
+<!-- {"label":"§ 452","id":"NOR12094022","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Kosten der Aufsicht**
+§ 452. Die Kosten der von der Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger (Hauptverband). Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten haben die Versicherungsträger (der Hauptverband) durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für Arbeit und Soziales nach Anhörung des betreffenden Versicherungsträgers (des Hauptverbandes) zu bestimmen.
+
+## § 454
+<!-- {"label":"§ 454","id":"NOR12094024","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Satzung des Hauptverbandes**
+§ 454. Die Satzung des Hauptverbandes hat außer den im § 453 Abs. 1 Einleitung und Abs. 1 Z 2 genannten Bestimmungen auch Bestimmungen über die Aufbringung der Mittel für die Verbandszwecke zu enthalten.
+
+## § 455
+<!-- {"label":"§ 455","id":"NOR12094025","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Genehmigungspflicht**
+§ 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind binnen vier Monaten nach der Genehmigung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
+(2) Der Hauptverband hat für den Bereich der Krankenversicherung eine Mustersatzung aufzustellen und Bestimmungen dieser Mustersatzung für alle Versicherungsträger oder bestimmte Gruppen von Versicherungsträgern für verbindlich zu erklären, insoweit dies zur Wahrung der Einheitlichkeit der Durchführung sozialversicherungsrechtlicher Bestimmungen notwendig erscheint. Er hat dabei auch auf das Interesse der Versicherten und der Dienstgeber an einer bundeseinheitlichen Vorgangsweise der Versicherungsträger Bedacht zu nehmen. Die Erklärung der Verbindlichkeit von Bestimmungen der Mustersatzung und die Mustersatzung selbst bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales. Abs. 1 ist anzuwenden.
+(3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Generalversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf den Verbandsvorstand über. Sobald die Generalversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß des Verbandsvorstandes mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
 
 ## § 457
 <!-- {"label":"§ 457","id":"NOR12094028","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -2821,6 +3279,16 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
+## § 460a
+<!-- {"label":"§ 460a","id":"NOR12094036","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Verschwiegenheitspflicht der Bediensteten**
+§ 460a. (1) Die Bediensteten haben über alle ihnen in Ausübung des Dienstes oder mit Beziehung auf ihre Stellung bekanntgewordenen Angelegenheiten, die im Interesse des Versicherungsträgers oder der Versicherten, ihrer Angehörigen oder Dienstgeber Geheimhaltung erfordern oder ihnen ausdrücklich als vertraulich bezeichnet worden sind, gegen jedermann, dem sie über solche Angelegenheiten eine dienstliche Mitteilung zu machen nicht verpflichtet sind, Verschwiegenheit zu beobachten.
+(2) Eine Ausnahme von der im Abs. 1 bezeichneten Verpflichtung tritt nur insoweit ein, als ein Bediensteter für einen bestimmten Fall von der Verpflichtung zur Wahrung des Dienstgeheimnisses entbunden wurde.
+(3) Über die im Abs. 1 bezeichnete Verpflichtung hinaus haben die fachkundigen Organe der Träger der Unfallversicherung (§ 187) über alle ihnen bei Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Betriebseinrichtungen, Betriebsmittel, Arbeitsstoffe, Arbeitsvorgänge oder Arbeitsverfahren sowie sonstige Eigentümlichkeiten der Betriebe Verschwiegenheit zu beobachten.
+(4) Die Bestimmungen des Abs. 3 gelten für die gemäß § 42 Abs. 1 mit der Einsicht beauftragten Bediensteten.
+(5) Die im Abs. 1, 3 und 4 bezeichneten Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
