@@ -30,6 +30,14 @@ Aufnahme in das Dienstverhältnis.
 Aufnahmeerfordernisse.
 § 2. Zum Richteramtsanwärter darf nur ein österreichischer Staatsbürger von ehrenhaftem Vorleben ernannt werden, dessen Handlungsfähigkeit nicht beschränkt ist, der die körperliche und geistige Eignung für den Richterberuf besitzt und die in der juristischen Studien- und Staatsprüfungsordnung vorgesehenen Staatsprüfungen mit Erfolg abgelegt hat.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12094555","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+
+Provisorisches Dienstverhältnis. Definitivstellung.
+§ 3. (1) Das Dienstverhältnis ist zunächst provisorisch und wird nach vierjähriger Dauer und bestandener Richteramtsprüfung auf Ansuchen des Richteramtsanwärters definitiv.
+(2) In die provisorische Dienstzeit können die für die Festsetzung des Vorrückungsstichtages berücksichtigten Zeiten ganz oder zum Teil eingerechnet werden. Bei der Einrechnung ist auf die bisherige Berufslaufbahn im Hinblick auf die künftige Verwendung des Richteramtsanwärters Bedacht zu nehmen.
+(3) Während eines Disziplinarverfahrens und vor Ablauf von drei Monaten nach rechtskräftigem Abschluß desselben kann das provisorische Dienstverhältnis des Richteramtsanwärters nicht definitiv werden. Ist das Disziplinarverfahren durch Einstellung oder Freispruch beendet worden, so kann die Definitivstellung mit Wirkung auf einen Zeitpunkt vorgenommen werden, zudem sie ohne das Disziplinarverfahren möglich gewesen wäre.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12094557","since":"1962-05-01"} -->
 
@@ -43,11 +51,34 @@ Ich gelobe, daß ich die Verfassung und die Gesetze der Republik Österreich unv
 Versetzung des Richteramtsanwärters.
 § 6. Der Richteramtsanwärter kann im dienstlichen Interesse von Amts wegen in einen anderen Oberlandesgerichtssprengel versetzt werden; hiebei ist ihm unter Wahrung der dienstlichen Interessen und mit tunlicher Berücksichtigung seiner persönlichen Verhältnisse eine angemessene Übersiedlungsfrist zu gewähren.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12094559","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+
+Auflösung des Dienstverhältnisses.
+§ 7. (1) Das provisorische Dienstverhältnis kann vom Präsidenten des Oberlandesgerichtes durch schriftliche Kündigung zum Ende jedes Kalendermonates gelöst werden. Die Kündigungsfrist beträgt während der ersten sechs Monate des Dienstverhältnisses einen Monat, nach Ablauf von sechs Monaten zwei Monate und nach Vollendung des zweiten Dienstjahres drei Monate. Die Kündigung ist nur mit Angabe eines Grundes möglich.
+(2) Die Gründe zur Auflösung des Dienstverhältnisses sind:
+- 1. Nichtablegung der Richteramtsprüfung innerhalb eines Jahres nach Beendigung des Ausbildungsdienstes oder Nichtbestehen der wiederholten Richteramtsprüfung;
+- 2. Mangel der körperlichen oder geistigen Eignung;
+- 3. unbefriedigender Arbeitserfolg;
+- 4. pflichtwidriges Verhalten im oder außer Dienst;
+- 5. Bedarfsmangel.
+(3) Die Kündigung wegen pflichtwidrigen Verhaltens ist während eines Disziplinarverfahrens über dieses Verhalten unzulässig. Die Kündigung ist auch unzulässig, wenn das pflichtwidrige Verhalten Gegenstand eines Disziplinarverfahrens gewesen ist, das durch Einstellung oder Freispruch geendet hat.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12094560","since":"1962-05-01"} -->
 
 Dienstentlassung infolge Verurteilung.
 § 8. Wird der Richteramtsanwärter zu einer Strafe verurteilt, die den Verlust des Amtes kraft Gesetzes nach sich zieht, so ist vom Präsidenten des Oberlandesgerichtes die Dienstentlassung zu vollziehen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12094561","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+
+II. ABSCHNITT.
+Ausbildung des Richteramtsanwärters.
+Dauer des Ausbildungsdienstes.
+§ 9. (1) Der Richteramtsprüfung hat ein dreijähriger Ausbildungsdienst voranzugehen, der beim Bezirksgericht, beim Gerichtshof erster Instanz und bei der Staatsanwaltschaft bei einem Gerichtshof erster Instanz zu leisten ist.
+(2) Ein Teil des Ausbildungsdienstes kann beim Obersten Gerichtshof, beim Oberlandesgericht, beim Arbeitsgericht, bei einer Anstalt zum Vollzug von Freiheitsstrafen und bei der Finanzprokuratur geleistet werden.
+(3) Die Dienstleistung beim Bezirksgericht und beim Gerichtshof erster Instanz hat mindestens je ein Jahr zu dauern; jede andere der genannten Dienstleistungen darf die Dauer von sechs Monaten nicht überschreiten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12094562","since":"1962-05-01"} -->
@@ -169,6 +200,19 @@ Beginn des Dienstverhältnisses und Dienstantritt.
 § 28. (1) Das öffentlich-rechtliche Dienstverhältnis zur Republik Österreich beginnt mit dem Tag der Zustellung des Ernennungs(Aufnahme)dekretes, es sei denn, daß in diesem ausdrücklich ein späterer Tag bestimmt ist.
 (2) Der Dienst ist an dem im Dekret bezeichneten Tag und, wenn kein Tag angegeben ist, binnen zwei Wochen nach Zustellung des Dekretes anzutreten. Im Fall eines Verzuges tritt die Aufnahme außer Kraft, wenn das Säumnis nicht binnen einer weiteren Frist von zwei Wochen ausreichend gerechtfertigt wird.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12094588","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+
+IV. ABSCHNITT.
+Personalsenate.
+Bildung der Personalsenate.
+§ 36. (1) Bei jedem Gerichtshof ist ein Personalsenat zu bilden.
+(2) Die Personalsenate bestehen aus Mitgliedern kraft Amtes und gewählten Mitgliedern.
+(3) Mitglieder kraft Amtes sind der Präsident und die Vizepräsidenten des Gerichtshofes.
+(4) Die Zahl der gewählten Mitglieder ist bei den Gerichtshöfen erster und zweiter Instanz um eins höher als die Zahl der Mitglieder kraft Amtes; beim Obersten Gerichtshof beträgt sie sechs. Für jedes gewählte Mitglied ist ein Ersatzmann zu wählen, soweit die Zahl der wählbaren Richter hiezu ausreicht.
+(5) Im Falle der Verhinderung von Mitgliedern kraft Amtes haben an Stelle des Präsidenten dessen Stellvertreter, an Stelle der Vizepräsidenten die rangältesten Richter des Gerichtshofes einzutreten, die dem Personalsenat nicht kraft Amtes oder auf Grund der Wahl angehören. Im Falle der Verhinderung gewählter Mitglieder haben die Ersatzmänner nach der Reihenfolge ihrer Wahl einzutreten.
+(6) Die Mitglieder und die Ersatzmänner der Personalsenate sind auf drei Jahre zu wählen. Ihre Funktionsdauer beginnt mit 1. Jänner des ihrer Wahl folgenden Jahres. Scheiden Mitglieder während der Amtsdauer aus, so haben an ihre Stelle die Ersatzmänner nach der Reihenfolge ihrer Wahl zu treten. Reicht die Zahl der Ersatzmänner hiezu nicht aus, so ist für den Rest der Amtsdauer eine Ersatzwahl vorzunehmen. Sie hat erforderlichenfalls auf Beschluß des Personalsenates auch beim Ausscheiden von Ersatzmännern stattzufinden. Bei Durchführung der Ersatzwahl sind die Vorschriften der §§ 37 bis 46 sinngemäß anzuwenden.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12094591","since":"1962-05-01"} -->
 
@@ -284,6 +328,16 @@ Entwurf und Festsetzung der Dienstbeschreibung.
 (3) Vor der Beschlußfassung über die Dienstbeschreibung der bei den Bezirksgerichten verwendeten Richter ist eine Äußerung des Gerichtsvorstehers einzuholen und der Vorsitzende des Rechtsmittelsenates, erforderlichenfalls durch Beiziehung zur Beratung, anzuhören.
 (4) Ist gegen den Richter wegen eines in den Beurteilungszeitraum fallenden Verhaltens ein Disziplinarverfahren eingeleitet worden (§ 123 Abs. 6), so ist das Dienstbeschreibungsverfahren vor dem Personalsenat bis zur rechtskräftigen Beendigung des Disziplinarverfahrens zu unterbrechen.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR12094607","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+
+Mitteilung der Gesamtbeurteilung.
+Rechtsmittel.
+§ 55. (1) Die Gesamtbeurteilung ist dem Beschriebenen in vertraulicher Form schriftlich mitzuteilen.
+(2) Er hat das Recht, bei der Dienststelle seine Dienstbeschreibung einzusehen und diese abzuschreiben.
+(3) Gegen die Gesamtbeurteilung kann der Beschriebene binnen zwei Wochen nach ihrer Mitteilung Beschwerde an den Personalsenat des übergeordneten Gerichtshofes erheben.
+(4) Je eine vom Vorsitzenden des Personalsenates eigenhändig unterschriebene Ausfertigung der Dienstbeschreibung ist der Stelle, die zur Aufbewahrung eines Standesausweises berufen ist, zum Anschluß an den Standesausweis zu übermitteln.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12094608","since":"1962-05-01"} -->
 
@@ -381,6 +435,13 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 § 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn
 - a) er wegen Krankheit oder körperlicher oder geistiger Eigenschaften oder Gebrechen dauernd dienstunfähig ist und das 60. Lebensjahr vollendet hat;
 - b) seine Gesamtbeurteilung durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12094650","since":"1971-08-01"} -->
+
+Verfahren bei der freiwilligen Versetzung in den zeitlichen oder
+dauernden Ruhestand.
+§ 89. (Anm.: Aufgehoben durch Art. I Z 12 BG, BGBl. Nr. 283/1971)
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12094652","since":"1962-05-01"} -->
