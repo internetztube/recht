@@ -13,9 +13,9 @@ language_status: "official"
 # Ausbildungsvorbehaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12140567","since":"1997-09-01","amended_by":"BGBl. I Nr. 108/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12142967","since":"1998-11-11","amended_by":"BGBl. I Nr. 169/1998"} -->
 
-§ 1. (1) Die Ausbildung zu Tätigkeiten, die durch das 1. Bundesgesetz über die Ausübung des ärztlichen Berufes und die Standesvertretung der Ärzte (Ärztegesetz 1984 - ÄrzteG), BGBl. Nr. 373/1984,
+§ 1. (1) Die Ausbildung zu Tätigkeiten, die durch das 1. Bundesgesetz über die Ausübung des ärztlichen Berufes und die Standesvertretung der Ärzte (Ärztegesetz 1998 - ÄrzteG 1998), BGBl. I Nr. 169/1998,
 - 2. Bundesgesetz betreffend die Regelung des Dentistenberufes (Dentistengesetz), BGBl. Nr. 90/1949,
 - 3. Bundesgesetz über den Hebammenberuf (Hebammengesetz - HebG), BGBl. Nr. 310/1994,
 - 4. Bundesgesetz über Gesundheits- und Krankenpflegeberufe (Gesundheits- und Krankenpflegegesetz - GuKG), BGBl. I Nr. 108/1997,
@@ -38,9 +38,9 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 § 2a. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997 tritt mit 1. September 1997 in Kraft.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR12142408","since":"1998-07-22","amended_by":"BGBl. I Nr. 96/1998"} -->
+<!-- {"label":"§ 2b","id":"NOR12142969","since":"1998-11-11","amended_by":"BGBl. I Nr. 169/1998"} -->
 
-§ 2b. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/1998 tritt mit 1. Jänner 1999 in Kraft.
+§ 2b. § 1 in der Fassung BGBl. I Nr. 96/1998 tritt, ausgenommen Z 1, mit 1. Jänner 1999 in Kraft. § 1 Z 1 tritt mit Inkrafttreten des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, in Kraft.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
