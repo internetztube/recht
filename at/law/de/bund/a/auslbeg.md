@@ -13,14 +13,14 @@ language_status: "official"
 # Ausländerbeschäftigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40023447","since":"2001-08-24","amended_by":"BGBl. I Nr. 115/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40033750","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Abschnitt I
 Allgemeine Bestimmungen
 Geltungsbereich
 § 1. (1) Dieses Bundesgesetz regelt die Beschäftigung von Ausländern (§ 2) im Bundesgebiet.
 (2) Die Bestimmungen dieses Bundesgesetzes sind nicht anzuwenden auf
-- a) Flüchtlinge im Sinne der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, in Verbindung mit dem Protokoll BGBl. Nr. 78/1974, die entweder zum dauernden Aufenthalt im Bundesgebiet berechtigt sind oder die mit einem österreichischen Staatsbürger verheiratet sind, es sei denn, daß sie den Ehegatten verlassen haben, oder die ein Kind haben, das österreichischer Staatsbürger ist;
+- a) Ausländer, denen in Österreich Asyl gewährt wurde (§ 1 Z 2 und § 2 des Asylgesetzes 1997 [AsylG], BGBl. I Nr. 76/1997);
 - b) Ausländer hinsichtlich ihrer wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten an Unterrichtsanstalten oder an Instituten wissenschaftlichen, kulturellen oder sozialen Charakters, die auf Grund eines zwischenstaatlichen Kulturabkommens errichtet wurden;
 - c) Ausländer hinsichtlich ihrer Tätigkeiten in diplomatischen oder berufskonsularischen Vertretungen oder in mit diplomatischen Vorrechten ausgestatteten zwischenstaatlichen Organisationen oder in ständigen Vertretungen bei solchen Organisationen oder hinsichtlich ihrer Tätigkeiten als Bedienstete solcher Ausländer;
 - d) Ausländer hinsichtlich ihrer seelsorgerischen Tätigkeiten im Rahmen von gesetzlich anerkannten Kirchen und Religionsgesellschaften;
@@ -31,13 +31,14 @@ Geltungsbereich
 - i) Ausländer hinsichtlich ihrer Tätigkeit als Honorarprofessoren, Gastprofessoren, Lektoren, Instruktoren, Lehrbeauftragte oder Vertragsassistenten an österreichischen Universitäten, an der Akademie der bildenden Künste oder an Kunsthochschulen;
 - j) Ausländer hinsichtlich ihrer Tätigkeit im Rahmen von Aus- und Weiterbildungs- oder Forschungsprogrammen der Europäischen Union;
 - k) (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
-- l) Ausländer, die Ehegatten österreichischer Staatsbürger sind, sowie Kinder (einschließlich Adoptiv- und Stiefkinder) österreichischer Staatsbürger, die noch nicht 21 Jahre alt sind oder denen der österreichische Staatsbürger Unterhalt gewährt;
-- m) Staatsangehörige eines EWR-Mitgliedstaates sowie Ehegatten eines Staatsangehörigen eines EWR-Mitgliedstaates, der eine selbständige oder unselbständige Beschäftigung im Bundesgebiet ausübt, sowie die Kinder dieses Staatsangehörigen, die noch nicht 21 Jahre alt sind oder denen er Unterhalt gewährt, selbst wenn sie nicht die Staatsangehörigkeit eines EWR-Mitgliedstaates besitzen.
+- l) EWR-Bürger, drittstaatsangehörige Ehegatten eines österreichischen Staatsbürgers oder eines anderen EWR-Bürgers sowie drittstaatsangehörige Kinder eines österreichischen Staatsbürgers oder eines anderen EWR-Bürgers (einschließlich Adoptiv- und Stiefkinder), die noch nicht 21 Jahre alt sind oder denen der österreichische Staatsbürger bzw. der EWR-Bürger Unterhalt gewährt, sofern der Ehegatte bzw. das Kind zum Aufenthalt im Bundesgebiet berechtigt sind.
+- m) (Anm.: aufgehoben durch BGBl. I Nr. 126/2002)
 (3) Zwischenstaatliche Vereinbarungen über die Beschäftigung von Ausländern werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 (4) Der Bundesminister für Arbeit, Gesundheit und Soziales kann nach Anhörung des Ausländerausschusses (§ 22) durch Verordnung weitere Ausnahmen vom Geltungsbereich dieses Bundesgesetzes festlegen, sofern es sich um Personengruppen handelt, deren Beschäftigung die allgemeine Lage und Entwicklung des Arbeitsmarktes unter besonderer Berücksichtigung der Schutzinteressen der betroffenen inländischen Arbeitnehmer zuläßt.
+(5) Die Bundesregierung kann auf Vorschlag des Bundesministers für Wirtschaft und Arbeit durch Vereinbarungen mit Nachbarstaaten auf der Grundlage dieses Bundesgesetzes und auf Basis der Gegenseitigkeit Kontingente für die Beschäftigung von Schlüsselkräften (§ 2 Abs. 5) und Pendlern (§ 2 Abs. 8) festlegen. Sie hat dabei die Lage und Entwicklung des Arbeitsmarktes zu berücksichtigen und die Interessenvertretungen der Arbeitgeber und der Arbeitnehmer anzuhören. Die Bundesländer können Vorschläge zum Abschluss solcher Vereinbarungen erstatten. Die in der Niederlassungsverordnung (§ 18 FrG) festgelegte Anzahl von Quotenplätzen wird durch derartige Vereinbarungen nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12112585","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40033751","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Begriffsbestimmungen
 § 2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
@@ -56,17 +57,27 @@ Begriffsbestimmungen
 - 1. ein Gesellschafter einer Personengesellschaft zur Erreichung des gemeinsamen Gesellschaftszweckes oder
 - 2. ein Gesellschafter einer Gesellschaft mit beschränkter Haftung mit einem Geschäftsanteil von weniger als 25%
 Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Arbeitsverhältnis geleistet werden, es sei denn, die regionale Geschäftsstelle des Arbeitsmarktservice stellt auf Antrag fest, daß ein wesentlicher Einfluß auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird. Den Nachweis hiefür hat der Antragsteller zu erbringen.
+(5) Als Schlüsselkräfte gelten Ausländer, die über eine besondere, am inländischen Arbeitsmarkt nachgefragte Ausbildung oder über spezielle Kenntnisse und Fertigkeiten mit entsprechender beruflicher Erfahrung verfügen und für die beabsichtigte Beschäftigung eine monatliche Bruttoentlohnung erhalten, die durchwegs mindestens 60 vH der Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG) zuzüglich Sonderzahlungen zu betragen hat. Überdies muss mindestens eine der folgenden Voraussetzungen erfüllt sein:
+- 1. die beabsichtigte Beschäftigung hat eine besondere, über das betriebsbezogene Interesse hinausgehende Bedeutung für die betroffene Region oder den betroffenen Teilarbeitsmarkt oder
+- 2. die beabsichtigte Beschäftigung trägt zur Schaffung neuer Arbeitsplätze oder zur Sicherung bestehender Arbeitsplätze bei oder
+- 3. der Ausländer übt einen maßgeblichen Einfluss auf die Führung des Betriebes (Führungskraft) aus oder
+- 4. die beabsichtigte Beschäftigung hat einen Transfer von Investitionskapital nach Österreich zur Folge oder
+- 5. der Ausländer verfügt über einen Abschluss einer Hochschul- oder Fachhochschulausbildung oder einer sonstigen fachlich besonders anerkannten Ausbildung.
+(6) EWR-Bürger sind Ausländer, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
+(7) Grenzgänger sind Ausländer, die ihren Wohnsitz in einem Nachbarstaat haben, in den sie täglich zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in einem unmittelbar an diesen Staat grenzenden politischen Bezirk in Österreich oder in den Freistädten Eisenstadt oder Rust aufhalten.
+(8) Pendler sind Ausländer, die einen Wohnsitz in einem Nachbarstaat haben, dessen Staatsangehörigkeit sie besitzen, in den sie zumindest einmal wöchentlich zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in Österreich aufhalten.
+(9) Drittstaaten sind Staaten, die nicht Vertragspartei des EWR-Abkommens sind. Drittstaatsangehörige sind Ausländer, die nicht EWR-Bürger sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40029955","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40033752","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Voraussetzungen für die Beschäftigung von Ausländern
-§ 3. (1) Ein Arbeitgeber darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, einen Ausländer nur beschäftigen, wenn ihm für diesen eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt oder eine Anzeigebestätigung oder eine EU-Entsendebestätigung ausgestellt wurde oder wenn der Ausländer eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein besitzt.
-(2) Ein Ausländer darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, eine Beschäftigung nur antreten und ausüben, wenn für ihn eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt oder eine Anzeigebestätigung oder eine EU-Entsendebestätigung ausgestellt wurde oder wenn er eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein besitzt.
+§ 3. (1) Ein Arbeitgeber darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, einen Ausländer nur beschäftigen, wenn ihm für diesen eine Beschäftigungsbewilligung, eine Zulassung als Schlüsselkraft oder eine Entsendebewilligung erteilt oder eine Anzeigebestätigung ausgestellt wurde oder wenn der Ausländer eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein oder einen Niederlassungsnachweis besitzt.
+(2) Ein Ausländer darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, eine Beschäftigung nur antreten und ausüben, wenn für ihn eine Beschäftigungsbewilligung, eine Zulassung als Schlüsselkraft oder eine Entsendebewilligung erteilt oder eine Anzeigebestätigung ausgestellt wurde oder wenn er eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein oder einen Niederlassungsnachweis besitzt.
 (3) Bei Eintritt eines anderen Arbeitgebers in das Rechtsverhältnis nach § 2 Abs. 2 durch Übergang des Betriebes oder Änderung der Rechtsform gilt bei sonst unverändertem Fortbestand der Voraussetzungen die Beschäftigungsbewilligung als dem neuen Arbeitgeber erteilt.
 (4) Ausländer, die Konzert- oder Bühnenkünstler oder Angehörige der Berufsgruppen Artisten, Film-, Rundfunk- und Fernsehschaffende oder Musiker sind, dürfen
 - a) einen Tag oder
-- b) zur Sicherung eines Konzerts, einer Veranstaltung, einer Vorstellung, einer laufenden Filmproduktion, einer Rundfunk- oder Fernsehlifesendung drei Tage
+- b) vier Wochen im Rahmen einer künstlerischen Gesamtproduktion zur Sicherung eines Konzerts, einer Veranstaltung, einer Vorstellung, einer laufenden Filmproduktion, einer Rundfunk- oder Fernsehlivesendung
 ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom Veranstalter bzw. Produzenten am Tag der Arbeitsaufnahme der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
 (5) Ausländer, die
 - a) ausschließlich zum Zwecke der Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für die Praxis ohne Arbeitspflicht und ohne Entgeltanspruch (Volontäre) bis zu drei Monaten im Kalenderjahr oder
@@ -74,7 +85,7 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Ausländer Hilfsarbeiten, einfache angelernte Tätigkeiten oder Arbeiten auf Baustellen, liegt kein Volontariat im Sinne dieses Bundesgesetzes vor. Als Ferial- oder Berufspraktikum im Sinne dieses Bundesgesetzes gilt nur eine Tätigkeit, welche Schülern eines geregelten Lehr- oder Studienganges an einer inländischen Bildungseinrichtung mit Öffentlichkeitsrecht vorgeschrieben ist. Die Beschäftigung eines ausländischen Volontärs oder Ferial- oder Berufspraktikanten ist vom Inhaber des Betriebs, in dem der/die Ausländer/in beschäftigt wird, spätestens zwei Wochen vor Beginn der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice und der zuständigen Zollbehörde anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen zweier Wochen eine Anzeigebestätigung auszustellen. Nach Ablauf dieser Frist darf die Beschäftigung aber auch vor Ausstellung der Anzeigebestätigung aufgenommen werden. Bei einer allfälligen Ablehnung der Anzeigebestätigung nach Ablauf dieser Frist ist die bereits begonnene Beschäftigung umgehend, spätestens jedoch binnen einer Woche nach Zustellung der Ablehnung, zu beenden. Die Anzeigebestätigung ist nur auszustellen, wenn die Gewähr gegeben ist, daß der wahre wirtschaftliche Gehalt der beabsichtigten Beschäftigung dem eines Volontariates oder Ferial- oder Berufspraktikums entspricht.
 (6) Der Arbeitgeber hat die Beschäftigungsbewilligung, die Entsendebewilligung, die EU-Entsendebestätigung oder die Anzeigebestätigung gemäß Abs. 5 im Betrieb zur Einsichtnahme bereitzuhalten. Der Ausländer hat eine Ausfertigung der Beschäftigungsbewilligung, der Entsendebewilligung, der EU-Entsendebestätigung oder der Anzeigebestätigung gemäß Abs. 5 oder die Arbeitserlaubnis oder den Befreiungsschein oder die ihm gemäß Abs. 8 ausgestellte Bestätigung an seiner jeweiligen Arbeitsstelle zur Einsichtnahme bereitzuhalten.
 (7) Ein Arbeitgeber darf einen Ausländer, auf den zum Zeitpunkt der Beschäftigungsaufnahme die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, auch nach dem Wegfall der dafür maßgeblichen persönlichen Umstände des Ausländers bis zum Ende des Beschäftigungsverhältnisses weiter beschäftigen.
-(8) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 115/2001)
+(8) Familienangehörigen gemäß § 1 Abs. 2 lit. l ist auf deren Antrag von der regionalen Geschäftsstelle des Arbeitsmarktservice eine Bestätigung auszustellen, dass sie vom Geltungsbereich dieses Bundesgesetzes ausgenommen sind.
 (9) Die Beschäftigung eines Volontärs gemäß Abs. 5 kann auf bis zu zwölf Monate verlängert werden, wenn
 - a) der Volontär über eine Ausbildung verfügt, die einer österreichischen Reifeprüfung entspricht, und
 - b) die Ausbildung in Österreich zu einer beruflichen Qualifikation führen soll, die diesem Niveau entspricht, und
@@ -87,7 +98,7 @@ beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Aus
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12112587","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40033753","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Abschnitt II
 Beschäftigungsbewilligung
@@ -107,7 +118,7 @@ Voraussetzungen
 - 10. keine wichtigen Gründe in der Person des Ausländers vorliegen, wie wiederholte Verstöße infolge Ausübung einer Beschäftigung ohne Beschäftigungsbewilligung während der letzten zwölf Monate;
 - 11. die Beschäftigung, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nicht bereits begonnen hat;
 - 12. der Arbeitgeber während der letzten zwölf Monate vor der Antragseinbringung nicht trotz Ablehnung eines Antrages oder ohne einen Antrag auf Beschäftigungsbewilligung eingebracht zu haben, wiederholt Ausländer beschäftigt hat;
-- 13. bei Vorliegen einer Maßnahme im Sinne des § 14 der Ausländer im Heimatstaat angeworben wurde;
+- 13. (Anm.: aufgehoben durch BGBl. I Nr. 126/2002)
 - 14. (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
 - 15. der Arbeitgeber nicht wiederholt seine Meldeverpflichtung hinsichtlich des Beginns (§ 26 Abs. 5 Z 1) oder der Beendigung (§ 26 Abs. 5 Z 2) der Beschäftigung eines Ausländers oder seine Meldeverpflichtung gemäß § 14d Abs. 1 verletzt hat;
 - 16. der Arbeitgeber nicht hinsichtlich dieses oder eines vergleichbaren Arbeitsplatzes innerhalb von sechs Monaten vor oder im Zuge der Antragstellung
@@ -115,17 +126,16 @@ Voraussetzungen
   - b) die Einstellung eines für den konkreten Arbeitsplatz geeigneten Arbeitnehmers, der das 50. Lebensjahr vollendet hat, abgelehnt hat,
 es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ablehnung der Einstellung nicht aufgrund des Alters des Arbeitnehmers erfolgt ist.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
-(5) Soweit Kontingente (§ 12) festgesetzt sind, entfallen die Prüfung der Voraussetzungen nach Abs. 1 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer gemäß § 20 Abs. 2. Soweit Landeshöchstzahlen (§§ 13 und 13a) festgesetzt sind, entfällt bis zum Erreichen von 80 vH der Landeshöchstzahl die Prüfung der Voraussetzungen nach Abs. 1.
-(6) Über bestehende Kontingente (§ 12) hinaus sowie nach Überschreitung festgelegter Landeshöchstzahlen (§§ 13 und 13a) darf eine Beschäftigungsbewilligung nur erteilt werden, wenn
-- 1. der Antrag für einen im § 4b Abs. 1 Z 3 bis 9 genannten oder einen von einer Verordnung gemäß § 12a Abs. 2 erfaßten Ausländer eingebracht wird und
-- 2. die Voraussetzungen der Abs. 1 und 3 vorliegen und
-  - 3. a) der Regionalbeirat einhellig die Erteilung der Beschäftigungsbewilligung befürwortet oder
-  - b) die Beschäftigung des Ausländers aus besonders wichtigen Gründen, insbesondere als Schlüsselkraft zur Erhaltung von Arbeitsplätzen inländischer Arbeitnehmer oder als nachweislich qualifizierte Arbeitskraft im Bereich der Gesundheits- oder Wohlfahrtspflege, notwendig ist oder
-  - c) überbetriebliche gesamtwirtschaftliche Interessen die Beschäftigung des Ausländers erfordern oder
-  - d) die Voraussetzungen des § 18 gegeben sind oder
-  - e) die Beschäftigung auf Grund einer Verordnung gemäß § 9 des Fremdengesetzes 1997 erfolgen soll.
-(7) Unbeschadet des § 12a Abs. 2 dürfen Beschäftigungsbewilligungen nur unter der zusätzlichen Voraussetzung erteilt werden, daß die Bundeshöchstzahl nicht überschritten wird. Dies gilt nicht, wenn die Beschäftigungsbewilligung für einen Ausländer erteilt werden soll, der Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz hat.
-(8) Über Höchstzahlen gemäß § 13 hinaus kann der Bundesminister für Arbeit und Soziales bei Vorliegen außergewöhnlicher Umstände in Einzelfällen Beschäftigungsbewilligungen erteilen. Sonst dürfen über die Höchstzahlen gemäß § 13 hinaus Beschäftigungsbewilligungen nur erteilt werden, wenn der Bundesminister für Arbeit und Soziales dies durch Verordnung für einzelne Berufsgruppen oder Berufsarten oder für den Fall außergewöhnlicher Verhältnisse auf lokalen Arbeitsmärkten festlegt.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 126/2002)
+(6) Nach Überschreitung festgelegter Landeshöchstzahlen gemäß § 13 dürfen weitere Beschäftigungsbewilligungen nur dann erteilt werden, wenn die Voraussetzungen der Abs. 1 bis 3 vorliegen und
+- 1. der Regionalbeirat die Erteilung der Beschäftigungsbewilligung einhellig befürwortet oder
+- 2. die Beschäftigung des Ausländers im Hinblick auf seine fortgeschrittene Integration geboten erscheint oder
+- 3. die Beschäftigung im Rahmen eines Kontingents gemäß § 5 ausgeübt werden soll oder
+- 4. der Ausländer die Voraussetzungen des § 2 Abs. 5 erfüllt oder
+- 5. die Beschäftigung auf Grund einer zwischenstaatlichen Vereinbarung ausgeübt werden soll oder
+- 6. der Ausländer einer Personengruppe angehört, die auch nach Überziehung der Bundeshöchstzahl zu einer Beschäftigung zugelassen werden darf (§ 12a Abs. 2).
+(7) Sofern der Bundesminister für Wirtschaft und Arbeit keine Verordnung zur Überziehung der Bundeshöchstzahl erlassen hat (§ 12a Abs. 2), dürfen nach Überziehung der Bundeshöchstzahl weitere Beschäftigungsbewilligungen nur mehr für Ausländer erteilt werden, die Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, haben oder auf Grund eines Bundesgesetzes, allgemein anerkannter Regeln des Völkerrechts oder sonstiger zwischenstaatlicher Vereinbarungen zu einer Beschäftigung in Österreich zuzulassen sind.
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 126/2002)
 (9) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes entfallen die Prüfung der Voraussetzungen nach Abs. 1 und 6 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Regionalbeirates und des Landesdirektoriums.
 (10) Abs. 3 Z 4 ist hinsichtlich einer Beschäftigung im Sinne des § 2 Abs. 4 als erfüllt anzusehen, wenn die Beschäftigung keine Gefährdung der Lohn- und Arbeitsbedingungen der inländischen Arbeitnehmer mit sich bringt. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
 (11) Der Bundesminister für Arbeit und Soziales kann durch Verordnung für bestimmte Regionen oder fachliche Bereiche, in denen sich der Teilarbeitsmarkt abweichend vom gesamten Arbeitsmarkt entwickelt, festlegen, daß Beschäftigungsbewilligungen für Ausländer nur für jenen fachlichen Bereich erteilt werden dürfen, für welchen die letzte Beschäftigungsbewilligung erteilt wurde. Dabei kann der über eine Niederlassungsbewilligung für jeglichen Aufenthaltszweck verfügende Personenkreis ausgenommen werden für den Fall, daß die Beschäftigung vom Arbeitsmarktservice vermittelt wird.
@@ -139,23 +149,11 @@ es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ableh
 (3) Die Voraussetzung der künstlerischen Tätigkeit des Ausländers im Sinne des Abs. 1 ist bei begründeten Zweifeln glaubhaft zu machen.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR12117635","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 4b","id":"NOR40033754","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Prüfung der Arbeitsmarktlage
-§ 4b. (1) Die Lage und Entwicklung des Arbeitsmarktes im Sinne des § 4 Abs. 1 läßt die Erteilung einer Beschäftigungsbewilligung, insbesondere auch im Rahmen von Verordnungen gemäß § 9 des Fremdengesetzes 1997 für Saisonkräfte, nur zu, wenn für den zu besetzenden Arbeitsplatz keine Arbeitskräfte in folgender Reihenfolge vermittelt werden können:
-- 1. Inländer oder Flüchtlinge gemäß § 1 Abs. 2 lit. a;
-- 2. Befreiungsscheininhaber;
-- 3. Ausländer, die einen Anspruch auf Leistungen aus der Arbeitslosenversicherung ausschließlich durch Beschäftigungsverhältnisse im Inland erworben haben;
-  - 4. a) jugendliche Ausländer, sofern sie das letzte volle Schuljahr vor Beendigung ihrer Schulpflicht gemäß dem Schulpflichtgesetz 1985, BGBl. Nr. 76, in Österreich absolviert haben und wenigstens ein Elternteil, der nach dem Fremdengesetz 1997 niedergelassen ist, während der letzten fünf Jahre mindestens drei Jahre rechtmäßig im Bundesgebiet erwerbstätig war, oder
-  - b) Ausländer, die seit mindestens acht Jahren in Österreich gemäß dem Fremdengesetz 1997 niedergelassen sind;
-- 5. Ausländer, die, sofern sie nicht bereits einer der vorgenannten Personengruppen zuzurechnen sind, von einer Verordnung gemäß § 12a Abs. 2 erfaßt sind und für eine Vermittlung in Betracht kommen;
-- 6. Ausländer, die nach mindestens dreijähriger erlaubter Beschäftigung im Inland einen Leistungsanspruch gemäß Z 3 erschöpft haben und seitdem durchgehend beim Arbeitsmarktservice zur Vermittlung vorgemerkt sind;
-- 7. Ausländer, die sich länger als drei Jahre erlaubt im Bundesgebiet aufhalten und deren Beschäftigung zur Sicherung des Lebensunterhaltes von Ehegatten und minderjährigen Kindern, die von ihnen wirtschaftlich abhängig sind und sich ebensolang im Bundesgebiet rechtmäßig aufhalten, notwendig ist;
-- 8. Ausländer, die sich länger als fünf Jahre erlaubt im Bundesgebiet aufhalten und deren Vermittlung auf offene Stellen nicht aussichtslos erscheint;
-- 9. Asylwerber gemäß § 19 des Asylgesetzes 1997 (AsylG), BGBl. I Nr. 76.
-(2) Die Prüfung der Lage und Entwicklung des Arbeitsmarktes im Sinne des § 4 Abs. 1 entfällt, wenn dem Arbeitgeber für den zu besetzenden Arbeitsplatz eine gültige Sicherungsbescheinigung für den beantragten Ausländer ausgestellt wurde.
-(3) Wird eine Beschäftigungsbewilligung im Rahmen einer Verordnung gemäß § 9 des Fremdengesetzes 1997 für einen Ausländer beantragt, der über keinen Aufenthaltstitel verfügt, sind für den Fall, daß kein Ausländer nach der Reihenfolge des Abs. 1 herangezogen werden kann, auch alle sonstigen Ausländer, die über einen Aufenthaltstitel verfügen, zur Vermittlung auf den zu besetzenden Arbeitsplatz heranzuziehen.
-(4) Bei der Prüfung, ob für den zu besetzenden Arbeitsplatz anstelle des beantragten Ausländers Arbeitskräfte nach der Reihenfolge des Abs. 1 vermittelt werden können, ist zu beachten, daß die zu vermittelnden Arbeitskräfte einen höheren Integrationsgrad aufweisen als der beantragte Ausländer selbst.
+§ 4b. (1) Die Lage und Entwicklung des Arbeitsmarktes (§ 4 Abs. 1) lässt die Erteilung einer Beschäftigungsbewilligung zu, wenn für die vom beantragten Ausländer zu besetzende offene Stelle weder ein Inländer noch ein am Arbeitsmarkt verfügbarer Ausländer zur Verfügung steht, der bereit und fähig ist, die beantragte Beschäftigung zu den gesetzlich zulässigen Bedingungen auszuüben. Unter den verfügbaren Ausländern sind jene mit Anspruch auf Leistungen aus der Arbeitslosenversicherung, Inhaber einer Arbeitserlaubnis, eines Befreiungsscheines oder eines Niederlassungsnachweises sowie türkische Assoziationsarbeitnehmer zu bevorzugen. Der Prüfung ist das im Antrag auf Beschäftigungsbewilligung angegebene Anforderungsprofil, das in den betrieblichen Notwendigkeiten eine Deckung finden muss, zu Grunde zu legen. Den Nachweis über die zur Ausübung der Beschäftigung erforderliche Ausbildung oder sonstige besondere Qualifikationen hat der Arbeitgeber zu erbringen.
+(2) Die Prüfung gemäß Abs. 1 entfällt, wenn dem Arbeitgeber eine Sicherungsbescheinigung für den beantragten Ausländer ausgestellt wurde.
 
 ## § 4c
 <!-- {"label":"§ 4c","id":"NOR12112589","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
@@ -164,6 +162,24 @@ Prüfung der Arbeitsmarktlage
 § 4c. (1) Für türkische Staatsangehörige ist eine Beschäftigungsbewilligung von Amts wegen zu erteilen oder zu verlängern, wenn sie die Voraussetzungen nach Art. 6 Abs. 1 erster und zweiter Unterabsatz oder nach Art. 7 erster Unterabsatz oder nach Art. 7 letzter Satz oder nach Artikel 9 des Beschlusses des Assoziationsrates EWG-Türkei - ARB - Nr. 1/1980 erfüllen.
 (2) Türkischen Staatsangehörigen ist von Amts wegen ein Befreiungsschein auszustellen oder zu verlängern, wenn sie die Voraussetzungen nach Art. 6 Abs. 1 dritter Unterabsatz oder nach Art. 7 zweiter Unterabsatz des ARB Nr. 1/1980 erfüllen.
 (3) Die Rechte türkischer Staatsangehöriger auf Grund der sonstigen Bestimmungen dieses Bundesgesetzes bleiben unberührt. Für die Verfahrenszuständigkeit und die Durchführung der Verfahren gemäß Abs. 1 und 2 gelten, soweit dem nicht Bestimmungen des ARB Nr. 1/1980 entgegenstehen, die Bestimmungen dieses Bundesgesetzes.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40033755","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+
+Kontingente für die befristete Zulassung von Ausländern
+§ 5. (1) Im Falle eines vorübergehenden zusätzlichen Arbeitskräftebedarfs, der aus dem im Inland verfügbaren Arbeitskräftepotenzial nicht abgedeckt werden kann, ist der Bundesminister für Wirtschaft und Arbeit ermächtigt, innerhalb des hiefür nach der Niederlassungsverordnung (§ 18 FrG) vorgegebenen Rahmens jeweils mit Verordnung zahlenmäßige Kontingente
+- 1. für eine zeitlich befristete Zulassung ausländischer Arbeitskräfte in einem bestimmten Wirtschaftszweig, in einer bestimmten Berufsgruppe oder Region oder
+- 2. für die kurzfristige Zulassung ausländischer Erntehelfer, die zur sichtvermerksfreien Einreise in das Bundesgebiet berechtigt sind,
+festzulegen.
+(1a) Die nach § 18 FrG festgelegte Höchstzahl für befristet zugelassene ausländische Arbeitskräfte darf im gewichteten Jahresdurchschnitt nicht überschritten werden; zeitlich begrenzte Überschreitungen dieser Höchstzahl sind zulässig, sofern der Jahresdurchschnitt insgesamt nicht überschritten wird.
+(2) Den Ländern ist die Möglichkeit zu geben, bei der Festlegung von Kontingenten gemäß Abs. 1 Vorschläge über deren Höhe nach Anhörung der Interessenvertretungen der Arbeitgeber und der Arbeitnehmer auf Landesebene sowie unter Berücksichtigung der regionalen Lage und Entwicklung des Arbeitsmarktes zu erstatten. Der Bundesminister für Wirtschaft und Arbeit hat auf die Vorschläge der Länder Bedacht zu nehmen.
+(3) Im Rahmen der gemäß Abs. 1 festgelegten Kontingente dürfen Beschäftigungsbewilligungen
+- 1. für befristet beschäftigte Ausländer mit einer Geltungsdauer von höchstens sechs Monaten und
+- 2. für Erntehelfer mit einer Geltungsdauer von höchstens sechs Wochen
+erteilt werden. Ausländer, die bereits über einen Aufenthaltstitel verfügen, sind dabei zu bevorzugen. Der Bundesminister für Wirtschaft und Arbeit kann festlegen, dass Beschäftigungsbewilligungen für Ausländer gemäß Z 1 um höchstens sechs Monate verlängert werden dürfen, sofern der Arbeitskräftebedarf des Arbeitgebers weiter besteht und nicht anderweitig abgedeckt werden kann. Im Falle einer durchgehenden Beschäftigung bis zu einem Jahr darf eine neue Beschäftigungsbewilligung für denselben Ausländer jedoch frühestens zwei Monate nach Beendigung der letzten bewilligten Beschäftigung erteilt werden.
+(4) Im Falle einer nicht durchgehenden Beschäftigung dürfen für einen Ausländer Beschäftigungsbewilligungen im Rahmen von Kontingenten gemäß Abs. 1 und 2 nur für eine Gesamtdauer von zwölf Monaten innerhalb von 14 Monaten erteilt werden.
+(5) Für Ausländer, die über einen Aufenthaltstitel zum Zweck des Studiums oder einer Schulausbildung verfügen, dürfen Beschäftigungsbewilligungen im Rahmen von Kontingenten gemäß Abs. 1 und 2 nur für eine Gesamtdauer von höchstens drei Monaten pro Kalenderjahr erteilt werden.
+(6) Beschäftigungsbewilligungen mit einer Geltungsdauer von höchstens sechs Wochen, die für einen an sich zur sichtvermerksfreien Einreise berechtigten Ausländer erteilt werden, sind in dessen Reisedokument ersichtlich zu machen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12109372","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -174,14 +190,14 @@ Prüfung der Arbeitsmarktlage
 (3) Wenn unter Aufrechterhaltung des Beschäftigungsverhältnisses Änderungen in Teilen der Beschäftigungsbewilligung eintreten, die sich nach Abs. 1 auf die berufliche Tätigkeit, den Betrieb oder den örtlichen Geltungsbereich beziehen, kann sich die Prüfung der Voraussetzungen für die Beschäftigungsbewilligung auf jene beschränken, die mit diesen Teilen in Zusammenhang stehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12097737","since":"1992-04-01","amended_by":"BGBl. Nr. 684/1991"} -->
+<!-- {"label":"§ 7","id":"NOR40033756","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
-Geltungsdauer
+**Geltungsdauer**
 § 7. (1) Die Beschäftigungsbewilligung ist zu befristen; sie darf jeweils längstens für die Dauer eines Jahres erteilt werden.
 (2) Für die Beschäftigung auf Arbeitsplätzen in Betrieben, die ihrer Art nach nur zu bestimmten Jahreszeiten arbeiten oder die regelmäßig zu gewissen Zeiten des Jahres erheblich verstärkt arbeiten (Saisonbetrieb), ist die Beschäftigungsbewilligung jeweils nur für die nach der Art der Beschäftigung erforderliche Dauer zu erteilen.
-(3) Die Geltungsdauer der im Rahmen von Kontingenten erteilten Beschäftigungsbewilligung ist unter Bedachtnahme auf die Laufzeit des betreffenden Kontingentes zu beschränken. Liegt ein Kontingent mit ganzjähriger Laufzeit vor, so darf die Beschäftigungsbewilligung, wenn sie in der zweiten Hälfte der Laufzeit erteilt wird, längstens bis sechs Monate nach Ablauf des Kontingentes erteilt werden.
+(3) Beschäftigungsbewilligungen, die im Rahmen von Kontingenten gemäß § 5 erteilt werden, dürfen die in der jeweiligen Verordnung festgelegte Geltungsdauer nicht überschreiten.
 (4) Lehrlingen ist die Beschäftigungsbewilligung oder die Arbeitserlaubnis für die Dauer der Lehrzeit und der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung zu erteilen.
-(5) § 11 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, und § 6 Abs. 3 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989, in der jeweils geltenden Fassung bleiben unberührt.
+(5) § 11 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, und § 7 Abs. 2 des Väter-Karenzgesetzes, BGBl. Nr. 651/1989 bleiben unberührt.
 (6) Die Beschäftigungsbewilligung erlischt
 - 1. mit Beendigung der Beschäftigung des Ausländers;
 - 2. wenn binnen sechs Wochen nach Laufzeitbeginn der Beschäftigungsbewilligung eine Beschäftigung nicht aufgenommen wird.
@@ -219,84 +235,65 @@ Von einer beabsichtigten Maßnahme im Sinne der lit. a hat der Arbeitgeber die r
 § 10. Für die Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb dürfen Beschäftigungsbewilligungen nicht erteilt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12117636","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40033757","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Sicherungsbescheinigung
-§ 11. (1) Beabsichtigt ein Arbeitgeber, Ausländer für eine Beschäftigung im Bundesgebiet im Ausland anzuwerben, so ist ihm auf Antrag eine Sicherungsbescheinigung auszustellen. Sie hat zu enthalten, für welche Ausländer oder welche Anzahl von Ausländern bei Vorliegen der Voraussetzungen die Erteilung von Beschäftigungsbewilligungen in Aussicht gestellt wird.
+§ 11. (1) Beabsichtigt ein Arbeitgeber, Ausländer für eine Beschäftigung im Bundesgebiet im Ausland anzuwerben, so ist ihm auf Antrag eine Sicherungsbescheinigung auszustellen. Sie hat zu enthalten, für welche Ausländer oder welche Anzahl von Ausländern bei Vorliegen der Voraussetzungen die Erteilung von Beschäftigungsbewilligungen in Aussicht gestellt wird. Für die Anwerbung von Schlüsselkräften im Ausland gelten die Sonderbestimmungen für die Neuzulassung von Schlüsselkräften (§ 12).
 (2) Die Sicherungsbescheinigung darf nur ausgestellt werden, wenn die Voraussetzungen gemäß § 4 Abs. 1, 2 oder 6 und Abs. 3 Z 1, 4, 6, 8 und 12 vorliegen.
 (3) Die Geltungsdauer der Sicherungsbescheinigung ist mit längstens 26 Wochen zu befristen. Dabei ist auf die voraussichtliche Dauer der Einreise und Aufenthaltsnahme des Ausländers Bedacht zu nehmen. Wurde die Sicherungsbescheinigung für eine kürzere Geltungsdauer ausgestellt, ist eine Verlängerung bis zur Gesamtdauer von 26 Wochen zulässig. In begründeten Fällen ist eine Verlängerung bis zu einer Gesamtdauer von 36 Wochen zulässig.
 (4) Wird dem Antrag nicht oder nicht zur Gänze stattgegeben, ist darüber mit Bescheid abzusprechen.
 (5) Die Sicherungsbescheinigung kann widerrufen werden, wenn sich die nach § 4 Abs. 1, 2 oder 6 oder Abs. 3 Z 4 zu würdigenden Umständen wesentlich ändern.
-(6) § 4 Abs. 7 und 8 gilt für die Ausstellung von Sicherungsbescheinigungen sinngemäß.
+(6) § 4 Abs. 7 gilt für die Ausstellung von Sicherungsbescheinigungen sinngemäß.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12112591","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40033772","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
-Kontingente
-§ 12. (1) Der Bundesminister für soziale Verwaltung kann, sofern es die allgemeine Arbeitsmarkt- und Wirtschaftslage zuläßt, für bestimmte örtliche oder fachliche Bereiche sowie für bestimmte Zeiträume durch Verordnung Kontingente für die Beschäftigung von Ausländern festsetzen oder festgesetzte Kontingente ändern.
-(2) Auf Kontingente sind anzurechnen
-- a) die während der Laufzeit erteilten Beschäftigungsbewilligungen, ausgenommen jene für Lehrlinge,
-- b) die während der Laufzeit ausgestellten Sicherungsbescheinigungen, ausgenommen jene für Lehrlinge, und
-- c) die während der Laufzeit gemeldeten, auf Grund einer Arbeitserlaubnis eingegangenen Arbeitsverhältnisse.
+Abschnitt IIa
+Sonderbestimmungen für die Neuzulassung von Schlüsselkräften
+§ 12. (1) Ausländer, die über keine Niederlassungsbewilligung verfügen, werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn
+- 1. die Voraussetzungen der §§ 2 Abs. 5, 4 Abs. 1 und 3 (mit Ausnahme der Z 7) und 4b vorliegen,
+- 2. keine fremdenrechtlichen Bedenken gegen die Niederlassung bestehen und
+- 3. das in der Niederlassungsverordnung vorgesehene Länderkontingent für Schlüsselkräfte noch nicht ausgeschöpft ist.
+(2) Die Zulassung als Schlüsselkraft ist vom Ausländer zu beantragen. Der Antrag hat auch die begründete Zustimmung des Arbeitgebers zu enthalten (Abs. 1 Z 1). Der Antrag ist vom Arbeitgeber für den Ausländer bei dem nach dem beabsichtigten Wohnsitz des Ausländers zuständigen Landeshauptmann einzubringen.
+(3) Der Landeshauptmann hat den Antrag, sofern dieser nicht gemäß § 10 Abs. 1 oder § 14 Abs. 2 FrG abzuweisen oder gemäß § 22 Abs. 2 FrG zurückzuweisen ist, unverzüglich an die nach dem Betriebssitz des Arbeitgebers zuständige regionale Geschäftsstelle des Arbeitsmarktservice zur Prüfung der in Abs. 1 Z 1 genannten Voraussetzungen zu übermitteln.
+(4) Die regionale Geschäftsstelle des Arbeitsmarktservice hat den Regionalbeirat anzuhören und dem Landeshauptmann binnen drei Wochen das Vorliegen der Voraussetzungen gemäß Abs. 1 Z 1 schriftlich mitzuteilen. Der Landeshauptmann hat, sofern alle Voraussetzungen für die Niederlassung erfüllt sind, die Zulassung zu erteilen (§ 89 Abs. 1a FrG), dem Arbeitgeber eine diesbezügliche Mitteilung zuzustellen und die regionale Geschäftsstelle des Arbeitsmarktservice über die erfolgte Zulassung zu verständigen. Der Landeshauptmann hat im Reisedokument des Ausländers ersichtlich zu machen, dass dieser zur Niederlassung und Beschäftigung als Schlüsselkraft berechtigt ist. Der Landeshauptmann ist verpflichtet, die Zulassung im Unternehmen an die Fremdenpolizeibehörde im Rahmen der zentralen Informationssammlung (§ 99 FrG) zu übermitteln. Die regionale Geschäftsstelle des Arbeitsmarktservice hat unverzüglich nach Beginn der Beschäftigung die Anmeldung der Schlüsselkraft zur Sozialversicherung zu überprüfen. Entspricht die Anmeldung zur Sozialversicherung nicht den im Antrag angegebenen Lohn- und Arbeitsbedingungen, ist die zuständige Fremdenpolizeibehörde zu verständigen (§§ 88, 89 in Verbindung mit § 34 FrG).
+(5) Bei Nichtvorliegen der Voraussetzungen gemäß Abs. 1 Z 1 hat die regionale Geschäftsstelle des Arbeitsmarktservice die Zulassung zu versagen und den diesbezüglichen Bescheid unverzüglich dem Landeshauptmann zur Zustellung an den Arbeitgeber und den Ausländer zu übermitteln. § 89 Abs. 1a vorletzter Satz FrG gilt.
+(6) Die Zulassung als Schlüsselkraft ist einem Ausländer längstens für die Dauer eines Jahres zu erteilen. Sie gilt für einen bestimmten Arbeitgeber im gesamten Bundesgebiet. Bei Wechsel des Arbeitgebers während des ersten Jahres sind die Abs. 1 bis 5 sinngemäß anzuwenden. Nach dem ersten Jahr der Zulassung gelten die sonstigen Bestimmungen dieses Bundesgesetzes.
+(7) Über die Berufung gegen die Ablehnung der Zulassung durch den Landeshauptmann entscheidet der Bundesminister für Inneres. Über die Berufung gegen den Bescheid der regionalen Geschäftsstelle des Arbeitsmarktservice entscheidet die Landesgeschäftsstelle des Arbeitsmarktservice nach Anhörung des Landesdirektoriums. Eine weitere Berufung ist nicht zulässig.
+(8) Die Zulassung von selbständigen Schlüsselkräften erfolgt gemäß den Vorschriften des § 89 Abs. 1a FrG und des § 24.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12112592","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 12a","id":"NOR40033773","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
+Abschnitt IIb
+Höchstzahlen
 Bundeshöchstzahl
 § 12a. (1) Die Gesamtzahl der unselbständig beschäftigten und arbeitslosen Ausländer darf den Anteil von 8 vH am österreichischen Arbeitskräftepotential (Gesamtzahl der unselbständig beschäftigten und arbeitslosen Inländer und Ausländer) nicht übersteigen. Diese Gesamtzahl hat der Bundesminister für Arbeit und Soziales jährlich kundzumachen.
 (2) Über die Gesamtzahl gemäß Abs. 1 hinaus dürfen Sicherungsbescheinigungen und Beschäftigungsbewilligungen bis zu einem Höchstausmaß von 9 vH am österreichischen Arbeitskräftepotential erteilt werden, wenn dies der Bundesminister für Arbeit und Soziales durch Verordnung für einzelne Personengruppen, an deren Beschäftigung öffentliche oder gesamtwirtschaftliche Interessen bestehen, festlegt. Die Verordnung kann eine bestimmte Geltungsdauer der Beschäftigungsbewilligungen, ein Höchstausmaß für alle Überziehungsfälle zusammengerechnet oder bestimmte zahlenmäßige Höchstrahmen für einzelne Gruppen vorsehen.
-(3) Für die Festsetzung der Gesamtzahl gemäß Abs. 1 (Bundeshöchstzahl) ist das durchschnittliche österreichische Arbeitskräftepotential (gemäß Abs. 1) der vorangegangenen zwölf Monate heranzuziehen. Auf die Gesamtzahl sind alle sichergestellten Ausländer (§ 11), alle auf Grund einer gültigen Beschäftigungsbewilligung, einer Arbeitserlaubnis oder eines Befreiungsscheines beschäftigten Ausländer sowie alle bei den Geschäftsstellen des Arbeitsmarktservice arbeitslos vorgemerkten Ausländer mit Ausnahme der arbeitslosen Staatsangehörigen eines EWR-Mitgliedstaates und der arbeitslosen Konventionsflüchtlinge gemäß § 1 Abs. 2 lit. a anzurechnen. Von der Anrechnung ausgenommen sind die auf Grund einer Entsendebewilligung gemäß § 18 Abs. 1 und 7, einer EU-Entsendebestätigung gemäß § 18 Abs. 12 und einer Anzeigebestätigung gemäß § 3 Abs. 5 beschäftigten Ausländer sowie die sichergestellten oder auf Grund einer Beschäftigungsbewilligung gemäß § 4a beschäftigten ausländischen Künstler. Für die Berechnung des Ausschöpfungs- und Überziehungsgrades der Bundeshöchstzahl sind die vom Arbeitsmarktservice Österreich monatlich veröffentlichten Statistiken über die Arbeitsmarktdaten und über die bewilligungspflichtig beschäftigten Ausländer und Ausländerinnen heranzuziehen.
+(3) Für die Festsetzung der Gesamtzahl gemäß Abs. 1 (Bundeshöchstzahl) ist das durchschnittliche österreichische Arbeitskräftepotential (gemäß Abs. 1) der vorangegangenen zwölf Monate heranzuziehen. Auf die Gesamtzahl sind alle sichergestellten Ausländer (§ 11), alle rechtmäßig beschäftigten Schlüsselkräfte (§ 12), alle auf Grund einer gültigen Beschäftigungsbewilligung, einer Arbeitserlaubnis, eines Befreiungsscheines oder eines Niederlassungsnachweises beschäftigten Ausländer sowie alle bei den Geschäftsstellen des Arbeitsmarktservice arbeitslos vorgemerkten Ausländer mit Ausnahme der arbeitslosen Staatsangehörigen eines EWR-Mitgliedstaates und der arbeitslosen Konventionsflüchtlinge gemäß § 1 Abs. 2 lit. a anzurechnen. Von der Anrechnung ausgenommen sind die auf Grund einer Entsendebewilligung gemäß § 18 Abs. 1 und 7, einer EU-Entsendebestätigung gemäß § 18 Abs. 12 und einer Anzeigebestätigung gemäß den §§ 3 Abs. 5 und 18 Abs. 3 beschäftigten Ausländer sowie die sichergestellten oder auf Grund einer Beschäftigungsbewilligung gemäß § 4a beschäftigten ausländischen Künstler. Für die Berechnung des Ausschöpfungs- und Überziehungsgrades der Bundeshöchstzahl sind die vom Arbeitsmarktservice Österreich monatlich veröffentlichten Statistiken über die Arbeitsmarktdaten und über die bewilligungspflichtig beschäftigten Ausländer und Ausländerinnen heranzuziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12097744","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 13","id":"NOR40033774","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
-Höchstzahlen
-§ 13. Der Bundesminister für Arbeit und Soziales kann, wenn es öffentliche oder gesamtwirtschaftliche Interessen, insbesondere im Bereich der Bevölkerungspolitik und der Infrastruktur, oder die Lage und Entwicklung des Arbeitsmarktes erfordern, für das gesamte Bundesgebiet oder für einzelne oder mehrere Bundesländer nach Anhörung des Bundesminister für wirtschaftliche Angelegenheiten sowie der betreffenden Länder durch Verordnung Höchstzahlen für die Beschäftigung von Ausländern festsetzen.
-
-## § 13a
-<!-- {"label":"§ 13a","id":"NOR12097745","since":"1990-10-01"} -->
-
-§ 13a. Der Bundesminister für Arbeit und Soziales kann, abgesehen vom Fall des § 13,
+Landeshöchstzahlen
+§ 13. (1) Der Bundesminister für Wirtschaft und Arbeit ist ermächtigt,
 - 1. auf gemeinsamen Vorschlag der Interessenvertretungen der Arbeitgeber und der Arbeitnehmer,
-- 2. auf Antrag des betreffenden Bundeslandes oder
+- 2. auf Antrag eines Bundeslandes oder
 - 3. zur Sicherung der Bundeshöchstzahl gemäß § 12a
-das für die einzelnen Bundesländer unter Bedachtnahme auf die örtliche Lage und Entwicklung des Arbeitsmarktes bestimmte Höchstausmaß beschäftigter und arbeitsloser Ausländer durch Verordnung bis spätestens 30. November für das nächstfolgende Jahr festsetzen (Landeshöchstzahlen).
-
-## § 13b
-<!-- {"label":"§ 13b","id":"NOR12112593","since":"1998-01-01"} -->
-
-§ 13b. (1) Bei der Festsetzung von Höchstzahlen gemäß den §§ 13 und 13a ist auf die Zahl der beschäftigten und arbeitslosen Ausländer eines der Festsetzung vorangegangenen zwölfmonatigen Vergleichszeitraumes Bedacht zu nehmen. Die Anrechnung auf Höchstzahlen gemäß den §§ 13 und 13a erfolgt nach Maßgabe des § 12a Abs. 3.
-(2) Die sich aus der Festsetzung von Höchstzahlen gemäß den §§ 12a, 13 und 13a ergebenden Beschränkungen sind bei der Erteilung von Beschäftigungsbewilligungen für ausländische Künstler (§ 4a), bei der Erteilung von Entsendebewilligungen (§ 18) und bei der Ausstellung von Anzeigebestätigungen (§ 3 Abs. 5) und EU-Entsendebestätigungen (§ 18 Abs. 12 bis 16) sowie bei der Erteilung von Beschäftigungsbewilligungen für türkische Staatsangehörige (§ 4c) nicht anzuwenden.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12109373","since":"1994-07-01"} -->
-
-Einschränkung im öffentlichen Interesse
-§ 14. (1) Der Bundesminister für soziale Verwaltung kann auf Grund
-- a) eines Regierungsübereinkommens,
-- b) einer drohenden Überlastung der Infrastruktur,
-- c) einer Gefährdung der Volksgesundheit,
-- d) einer Gefährdung der Einhaltung der Höchstzahl gemäß § 13 oder
-- e) eines gemeinsamen Antrages der Bundeskammer der gewerblichen Wirtschaft oder der Präsidentenkonferenz der Landwirtschaftskammern Österreichs einerseits und des Österreichischen Gewerkschaftsbundes andererseits
-durch Verordnung festlegen, daß die Erteilung von Beschäftigungsbewilligungen davon abhängig zu machen ist, daß Ausländer in ihrem Heimatstaat angeworben worden sind. Je nach den Erfordernissen der Wahrung der im § 4 Abs. 1 oder 2 genannten Belange kann eine solche Maßnahme entweder für alle Ausländer oder für Ausländer aus bestimmten Staaten getroffen werden. Eine derartige Verordnung ist im Falle der lit. c im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz zu erlassen.
-(2) Eine solche Maßnahme kann bei Zutreffen der Voraussetzungen nach Abs. 1 für das gesamte Bundesgebiet, für ein Bundesland oder für mehrere Bundesländer verfügt werden, und zwar
-- a) wenn keine Kontingente (§ 12) festgesetzt sind ohne jede Einschränkung und
-- b) wenn Kontingente festgesetzt sind
-  - aa) in den Fällen des Abs. 1 lit. a, c oder e ohne jede Einschränkung und
-  - bb) in den Fällen des Abs. 1 lit. b oder d oberhalb der Kontingente,
-- c) gleichgültig ob Kontingente festgesetzt sind, in den Fällen des Abs. 1 lit. a oder e für bestimmte fachliche Bereiche.
+durch Verordnung für einzelne Bundesländer Höchstzahlen für die beschäftigten und arbeitslosen Ausländer bis spätestens 30. November für das nächstfolgende Jahr festzusetzen. Er hat dabei auf die regionale Lage und Entwicklung des Arbeitsmarktes und auf die Anzahl der im betreffenden Bundesland beschäftigten und arbeitslosen Ausländer im Durchschnitt der vorangegangenen zwölf Monate Bedacht zu nehmen. Auf Landeshöchstzahlen sind beschäftigte und arbeitslose Ausländer nach Maßgabe des § 12a Abs. 3 anzurechnen.
+(2) Die sich aus der Festsetzung von Höchstzahlen gemäß den §§ 12a und 13 ergebenden Beschränkungen gelten nicht für die Erteilung von Beschäftigungsbewilligungen für ausländische Künstler (§ 4a) und türkische Staatsangehörige (§ 4c), für die Erteilung von Entsendebewilligungen (§ 18 Abs. 1) und EU-Entsendebestätigungen (§ 18 Abs. 12 bis 16) und die Ausstellung von Anzeigebestätigungen (§§ 3 Abs. 5, 18 Abs. 3).
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12112594","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 14a","id":"NOR40033775","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
-Abschnitt IIa
+Abschnitt IIc
 Arbeitserlaubnis
 Voraussetzungen und Geltungsbereich
 § 14a. (1) Einem Ausländer ist auf Antrag eine Arbeitserlaubnis auszustellen, wenn der Ausländer in den letzten 14 Monaten insgesamt 52 Wochen im Bundesgebiet im Sinne des § 2 Abs. 2 mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war. Zeiten einer Beschäftigung
 - 1. gemäß § 3 Abs. 5 oder
 - 2. gemäß § 18 oder
-- 3. auf Grund einer Beschäftigungsbewilligung gemäß § 9 des Fremdengesetzes 1997 oder
-- 4. auf Grund einer Beschäftigungsbewilligung, welcher eine Beschäftigung als Grenzgänger gemäß § 1 Abs. 11 des Fremdengesetzes 1997 zugrunde liegt oder
+- 3. im Rahmen eines Kontingents gemäß § 5 oder
+- 4. als Grenzgänger (§ 2 Abs. 7) oder
 - 5. auf Grund einer Beschäftigungsbewilligung für Künstler gemäß § 4a,
 werden nicht berücksichtigt.
 (2) Die Arbeitserlaubnis berechtigt den Ausländer zur Aufnahme einer Beschäftigung im Sinne des § 2 Abs. 2 in jenem Bundesland, für welches die Arbeitserlaubnis ausgestellt wurde, es sei denn, der Geltungsbereich ist durch eine Verordnung gemäß § 14b eingeschränkt. Der örtliche Geltungsbereich der Arbeitserlaubnis erfaßt bei wechselnden Beschäftigungsorten bei einem Arbeitgeber alle betroffenen Bundesländer.
@@ -361,33 +358,27 @@ Verlängerung der Arbeitserlaubnis
 (3) Der Ausländer, dessen Arbeitsverhältnis wegen Untersagung der Beschäftigung gemäß Abs. 1 endet, hat Anspruch auf Schadenersatz wie auf Grund eines berechtigten vorzeitigen Austritts.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12109375","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 15","id":"NOR40033776","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Abschnitt III
 Befreiungsschein
 Voraussetzungen
-§ 15. (1) Einem Ausländer ist auf Antrag ein Befreiungsschein auszustellen, wenn
-- 1. der Ausländer während der letzten acht Jahre mindestens fünf Jahre im Bundesgebiet im Sinne des § 2 Abs. 2 mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war, oder
-- 2. der Ausländer mindestens fünf Jahre mit einem österreichischen Staatsbürger verheiratet war und seinen Wohnsitz im Bundesgebiet hat, oder
-- 3. der Ausländer das 19. Lebensjahr noch nicht vollendet hat (jugendlicher Ausländer) und sich wenigstens ein Elternteil mindestens fünf Jahre rechtmäßig im Bundesgebiet aufgehalten hat, wenn
-  - a) er sich mehr als die halbe Lebenszeit rechtmäßig im Bundesgebiet aufgehalten hat oder
-  - b) er seine Schulpflicht zumindest zur Hälfte im Bundesgebiet erfüllt und auch beendet hat, oder
-- 4. der Ausländer das 19. Lebensjahr vollendet hat, die Voraussetzungen der Z 3 bei Vollendung des 19. Lebensjahres erfüllt waren und er sich während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet aufgehalten hat, oder
-- 5. der Ausländer das 21. Lebensjahr vollendet hat und bis zur Erreichung des 21. Lebensjahres oder darüber hinaus bis zur Beendigung der Unterhaltsgewährung wegen der Staatsbürgerschaft eines Elternteiles nicht dem Geltungsbereich dieses Bundesgesetzes unterlegen ist, wenn er sich während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet aufgehalten hat.
-(2) Der Lauf der Fristen nach Abs. 1 wird durch Zeiten, während derer der Ausländer in seinem Heimatstaat den Wehrdienst oder den Wehrersatzdienst abgeleistet hat, gehemmt.
-(3) Ist der österreichische Staatsbürger verstorben, so entfällt die im Abs. 1 Z 2 normierte Voraussetzung der fünfjährigen Ehedauer. Ist ein Elternteil, der in Österreich gelebt hat, verstorben, so entfällt die im Abs. 1 Z 3 normierte Voraussetzung des fünfjährigen Aufenthaltes wenigstens eines Elternteiles.
-(4) Die regionale Geschäftsstelle des Arbeitsmarktservice kann nach Anhörung des Regionalbeirates bei der Anwendung des § 15 Abs. 1 Z 4 und 5 eine zweieinhalb Jahre übersteigende Abwesenheit vom Bundesgebiet nachsehen, wenn sie durch Studienaufenthalt oder sonstige wichtige soziale, familiäre oder gesundheitliche Gründe bedingt ist.
-(5) Der Befreiungsschein ist jeweils für fünf Jahre auszustellen.
-(6) Der Ablauf des Befreiungsscheines wird während der Dauer eines Lehrverhältnisses und der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung gehemmt.
+§ 15. (1) Einem Ausländer ist, sofern er noch keinen Niederlassungsnachweis hat, auf Antrag ein Befreiungsschein auszustellen, wenn er
+- 1. während der letzten acht Jahre mindestens fünf Jahre im Bundesgebiet mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war oder
+- 2. mindestens fünf Jahre mit einem österreichischen Staatsbürger verheiratet war und seinen Wohnsitz im Bundesgebiet hat oder
+- 3. das letzte volle Schuljahr vor Beendigung seiner Schulpflicht gemäß dem Schulpflichtgesetz 1985, BGBl. Nr. 76, in Österreich absolviert hat, über eine Niederlassungsbewilligung verfügt und wenigstens ein niedergelassener Elternteil während der letzten fünf Jahre mindestens drei Jahre im Bundesgebiet erwerbstätig war oder
+- 4. bisher aus den in § 1 Abs. 2 lit. l genannten Gründen nicht dem Geltungsbereich dieses Bundesgesetzes unterlegen ist und sich während der letzten fünf Jahre mindestens zweieinhalb Jahre rechtmäßig im Bundesgebiet aufgehalten hat.
+(2) Der Lauf von Fristen nach Abs. 1 wird durch Zeiten, in denen der Ausländer in seinem Heimatstaat den Wehrdienst oder den Wehrersatzdienst abgeleistet hat, gehemmt.
+(3) Die Voraussetzung der fünfjährigen Ehedauer gemäß Abs. 1 Z 2 und der dreijährigen Erwerbstätigkeit eines Elternteils gemäß Abs. 1 Z 3 entfällt, wenn der Ehegatte bzw. der erwerbstätige Elternteil verstorben ist.
+(4) Die regionale Geschäftsstelle des Arbeitsmarktservice kann nach Anhörung des Regionalbeirates Unterbrechungen der in Abs. 1 Z 4 geforderten Aufenthaltszeiten nachsehen, wenn der Ausländer glaubhaft machen kann, dass er seinen Aufenthalt wegen eines Studiums oder einer damit im Zusammenhang stehenden beruflichen Tätigkeit oder aus sonstigen wichtigen sozialen, familiären oder gesundheitlichen Gründen unterbrochen hat.
+(5) Der Befreiungsschein ist für fünf Jahre auszustellen.
+(6) Der Ablauf des Befreiungsscheines wird während der Dauer eines Lehrverhältnisses, während der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung oder bis zur rechtskräftigen Entscheidung über einen Antrag auf Erteilung eines Niederlassungsnachweises gehemmt.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12097756","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+<!-- {"label":"§ 15a","id":"NOR40033777","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Verlängerung
-§ 15a. (1) Der Befreiungsschein gemäß § 15 Abs. 1 Z 1 ist zu verlängern, wenn der Ausländer während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet gemäß diesem Bundesgesetz beschäftigt (§ 2 Abs. 2) war. Die Hemmungsgründe gemäß § 15 Abs. 2 sind anzuwenden.
-(2) Der Befreiungsschein nach § 15 Abs. 1 Z 2 ist zu verlängern, wenn der Ausländer mindestens fünf Jahre mit einem österreichischen Staatsbürger verheiratet war und seinen Wohnsitz im Bundesgebiet hat.
-(3) Der Befreiungsschein nach § 15 Abs. 1 Z 3, 4 und 5 ist zu verlängern, wenn sich der Ausländer abgesehen von Zeiten gemäß § 15 Abs. 2 und 4 während der letzten fünf Jahre mindestens zweieinhalb Jahre rechtmäßig im Bundesgebiet aufgehalten hat.
-(4) § 7 Abs. 7 und 8 gilt entsprechend.
+§ 15a. Der Befreiungsschein gemäß § 15 ist zu verlängern, wenn der Ausländer während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet gemäß diesem Bundesgesetz beschäftigt (§ 2 Abs. 2) war. Es gelten die Hemmungsgründe des § 15 Abs. 2. Der Befreiungsschein ist nicht zu verlängern, wenn der Ausländer über einen Niederlassungsnachweis verfügt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12109365","since":"1994-07-01"} -->
@@ -398,20 +389,21 @@ Verlängerung
 (3) Der widerrufene Befreiungsschein ist der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice unverzüglich zurückzustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12097758","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
+<!-- {"label":"§ 17","id":"NOR40033778","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
-Einschränkung des Geltungsbereiches
-§ 17. Wenn die Lage und Entwicklung des Arbeitsmarktes in bestimmten Berufen oder wichtige öffentliche oder gesamtwirtschaftliche Interessen dies erfordern, kann der Bundesminister für soziale Verwaltung nach Anhörung der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer durch Verordnung festlegen, daß Befreiungsscheine für die Beschäftigung in diesen Berufen nicht gelten.
+Abschnitt IIIa
+Aufenthaltsverfestigte Ausländer
+§ 17. Ausländer, die über einen Niederlassungsnachweis (§ 24 FrG) verfügen, sind zur Ausübung einer Beschäftigung im gesamten Bundesgebiet berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12117637","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 18","id":"NOR40033779","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Abschnitt IV
 Betriebsentsandte Ausländer
 Voraussetzungen für die Beschäftigung; Entsendebewilligung
 § 18. (1) Ausländer, die von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt werden, bedürfen, soweit im folgenden nicht anderes bestimmt ist, einer Beschäftigungsbewilligung. Dauern diese Arbeiten nicht länger als sechs Monate, bedürfen Ausländer einer Entsendebewilligung, welche längstens für die Dauer von vier Monaten erteilt werden darf.
 (2) Für Ausländer nach Abs. 1, die ausschließlich im Zusammenhang mit kurzfristigen Arbeitsleistungen, für die ihrer Art nach inländische Arbeitskräfte nicht herangezogen werden, wie geschäftliche Besprechungen, Besuche von Messeveranstaltungen und Kongressen und dergleichen, beschäftigt werden, ist eine Beschäftigungsbewilligung oder Entsendebewilligung nicht erforderlich.
-(3) Bei der Erteilung von Entsendebewilligungen oder der Ausstellung von EU-Entsendebestätigungen sind für die Prüfung des Aufenthaltsrechts die Bestimmungen des Fremdengesetzes 1997 über den vorübergehenden Aufenthalt von Fremden heranzuziehen.
+(3) Für Ausländer, die von ihrem ausländischen Arbeitgeber im Rahmen eines Joint Venture und auf der Grundlage eines betrieblichen Schulungsprogramms nicht länger als sechs Monate zur betrieblichen Einschulung in einen Betrieb mit Betriebssitz im Bundesgebiet entsandt werden, ist keine Entsendebewilligung erforderlich. Die Schulungsmaßnahme ist jedoch vom Inhaber des inländischen Schulungsbetriebes spätestens zwei Wochen vor Beginn der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice unter Nachweis des Joint-Venture-Vertrages und des Schulungsprogramms, in dem Zielsetzungen, Maßnahmen und Dauer der Schulung angegeben sind, anzuzeigen. Die regionale Geschäftsstelle hat binnen zwei Wochen eine Anzeigebestätigung auszustellen. Die betriebliche Einschulung darf erst nach Vorliegen der Anzeigebestätigung begonnen werden.
 (4) Dauert die im Abs. 1 genannte Beschäftigung länger als vier Monate, so ist eine Beschäftigungsbewilligung erforderlich. Der Antrag auf Erteilung der Beschäftigungsbewilligung ist jedenfalls noch vor Ablauf des vierten Monates nach Aufnahme der Arbeitsleistung vom Inhaber des Betriebes, in dem der Ausländer beschäftigt wird, bei der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen. Im Falle der Ablehnung der Beschäftigungsbewilligung ist die Beschäftigung spätestens zwei Wochen nach Zustellung der Entscheidung zu beenden.
 (5) Für Ausländer nach Abs. 1, die im Rahmen zwischenstaatlicher Kulturabkommen beschäftigt werden, ist eine Entsendebewilligung nicht erforderlich. Die Beschäftigung ist von der Einrichtung, in der die Arbeitsleistungen erbracht werden, bzw. vom Veranstalter spätestens am Tage der Arbeitsaufnahme der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
 (6) Für Ausländer nach Abs. 1, die bei Ensemblegastspielen im Theater beschäftigt werden, ist eine Entsendebewilligung nicht erforderlich, wenn die Beschäftigung nicht länger als eine Woche dauert. Die Beschäftigung ist vom Veranstalter spätestens am Tage der Arbeitsaufnahme der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
@@ -429,11 +421,11 @@ Voraussetzungen für die Beschäftigung; Entsendebewilligung
 (16) Die Anzeige gemäß Abs. 12 ist vom Ausländer oder von dessen Arbeitgeber oder vom inländischen Auftraggeber des Arbeitgebers bei der regionalen Geschäftsstelle des Arbeitsmarktservice, in deren Sprengel die Arbeitsleistungen bzw. die Beschäftigung erbracht werden, schriftlich einzubringen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12112596","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 19","id":"NOR40033780","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
-Abschnitt V
-Verfahren
-Antragseinbringung
+**Abschnitt V**
+**Verfahren**
+**Antragseinbringung**
 § 19. (1) Der Antrag auf Ausstellung einer Sicherungsbescheinigung bzw. Erteilung einer Beschäftigungsbewilligung oder Entsendebewilligung ist unbeschadet der Abs. 2 und 3 und des § 18 vom Arbeitgeber bei der regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen, in deren Sprengel der in Aussicht genommene Beschäftigungsort liegt, bei wechselndem Beschäftigungsort bei der nach dem Sitz des Betriebes zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice.
 (2) Wird der Ausländer über den im § 6 Abs. 2 genannten Zeitraum hinaus im Betrieb eines anderen Arbeitgebers beschäftigt, ist die Beschäftigungsbewilligung oder Entsendebewilligung von diesem Arbeitgeber zu beantragen.
 (3) Ist kein Arbeitgeber im Bundesgebiet vorhanden, ist der Antrag nach Abs. 1 für den Fall, daß eine Person im Sinne des § 2 Abs. 3 vorhanden ist, von dieser, in allen anderen Fällen vom Ausländer zu beantragen. Der Antrag ist bei der regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen, in deren Sprengel die Arbeitsleistungen bzw. Beschäftigungen erbracht werden.
@@ -443,6 +435,7 @@ Antragseinbringung
 (7) Bei einer Vermittlung durch die regionale Geschäftsstelle des Arbeitsmarktservice ist bei Vorliegen der Voraussetzungen von Amts wegen die Beschäftigungsbewilligung zu erteilen oder die Arbeitserlaubnis oder der Befreiungsschein auszustellen.
 (8) Bei Anträgen, die auf geringfügige Änderungen des Inhaltes oder die Verlängerung einer Sicherungsbescheinigung, einer Beschäftigungsbewilligung, einer Arbeitserlaubnis oder eines Befreiungsscheines gerichtet sind, kann sich die Prüfung der Voraussetzungen auf jene beschränken, die sich ändern.
 (9) Anträge gemäß Abs. 1, 2, 3, 4, 5 und 8 sind unter Verwendung der bei den Geschäftsstellen des Arbeitsmarktservice aufliegenden Antragsformulare schriftlich einzubringen.
+(10) Die fachliche Zuständigkeit der Geschäftsstellen des Arbeitsmarktservice richtet sich nach der Arbeitsmarktsprengelverordnung, BGBl. Nr. 928/1994, in der jeweils geltenden Fassung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12112597","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
@@ -492,11 +485,12 @@ Vorläufige Berechtigung zur Beschäftigungsaufnahme
 (2) Dem Ausländerausschuß des Landesdirektoriums des Arbeitsmarktservice müssen aus dem Stande der Arbeitgebervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer der gewerblichen Wirtschaft und aus dem Stande der Arbeitnehmervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer für Arbeiter und Angestellte angehören.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12112600","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 24","id":"NOR40033781","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Abschnitt VI
 Gemeinsame Bestimmungen
-§ 24. (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
+Erstellung von Gutachten für selbständige Schlüsselkräfte
+§ 24. Die nach der beabsichtigten Niederlassung der selbständigen Schlüsselkraft zuständige Landesgeschäftsstelle des Arbeitsmarktservice hat binnen drei Wochen das im Rahmen des fremdenrechtlichen Zulassungsverfahrens gemäß § 89 Abs. 1a FrG erforderliche Gutachten über den gesamtwirtschaftlichen Nutzen der Erwerbstätigkeit, insbesondere hinsichtlich des damit verbunden Transfers von Investitionskapital und/oder der Schaffung und Sicherung von Arbeitsplätzen zu erstellen. Vor der Erstellung dieses Gutachtens ist das Landesdirektorium anzuhören.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12111076","since":"1996-06-01","amended_by":"BGBl. Nr. 895/1995"} -->
@@ -505,7 +499,7 @@ Gemeinsame Bestimmungen
 § 25. Die Sicherungsbescheinigung, die Beschäftigungsbewilligung oder Entsendebewilligung, die Arbeitserlaubnis bzw. der Befreiungsschein enthebt den Ausländer nicht der Verpflichtung, den jeweils geltenden Vorschriften über die Einreise und den Aufenthalt von Ausländern nachzukommen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40029957","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40033782","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Überwachung, Auskunfts- und Meldepflicht
 § 26. (1) Die Arbeitgeber sind verpflichtet, den Landesgeschäftsstellen des Arbeitsmarktservice und den regionalen Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung und den Zollbehörden auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer bekanntzugeben. Die Arbeitgeber und die Ausländer sind auf Verlangen verpflichtet, den vorerwähnten Behörden und den Trägern der Krankenversicherung und den Zollbehörden die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte zu erteilen und in die erforderlichen Unterlagen Einsicht zu gewähren. Die Arbeitgeber haben dafür zu sorgen, daß bei ihrer Abwesenheit von der Betriebsstätte oder Arbeitsstelle eine dort anwesende Person den genannten Behörden und Rechtsträgern die erforderlichen Auskünfte erteilt und Einsicht in die erforderlichen Unterlagen gewährt.
@@ -514,8 +508,8 @@ Gemeinsame Bestimmungen
 (4) Die Zollorgane sind im Rahmen ihrer Kontrolltätigkeit nach diesem Bundesgesetz befugt, die Identität von Personen festzustellen sowie Fahrzeuge und sonstige Beförderungsmittel zu überprüfen, wenn Grund zur Annahme besteht, dass es sich bei diesen Personen um ausländische Arbeitskräfte handelt, die beschäftigt werden oder zu Arbeitsleistungen herangezogen werden. Die Zollorgane sind, wenn wegen Gefahr im Verzug das Einschreiten von Organen des öffentlichen Sicherheitsdienstes nicht abgewartet werden kann, auch ermächtigt, Ausländer für die Fremdenpolizeibehörde festzunehmen, wenn Grund zur Annahme besteht, dass diese Ausländer im Bundesgebiet eine Erwerbstätigkeit ausüben oder ausüben wollen, ohne dazu berechtigt zu sein, und sich nicht rechtmäßig im Bundesgebiet aufhalten. Den Zollorganen kommen dabei die im § 35 VStG geregelten Befugnisse der Organe des öffentlichen Sicherheitsdienstes zu. Die Ausländer sind unverzüglich der Fremdenpolizeibehörde oder der nächstgelegenen Sicherheitsdienststelle zu übergeben.
 (4a) Die Feststellung der Identität ist das Erfassen der Namen, des Geburtsdatums und der Wohnanschrift eines Menschen in dessen Anwesenheit. Sie hat mit der vom Anlass gebotenen Verlässlichkeit zu erfolgen. Menschen, deren Identität festgestellt werden soll, sind hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
 (5) Der Arbeitgeber ist verpflichtet,
-- 1. den Beginn der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde, und
-- 2. die Beendigung der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde,
+- 1. den Beginn der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung oder Zulassung als Schlüsselkraft erteilt oder ein Befreiungsschein ausgestellt wurde, und
+- 2. die Beendigung der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung oder Zulassung als Schlüsselkraft erteilt oder ein Befreiungsschein ausgestellt wurde,
 innerhalb von drei Tagen der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zu melden.
 
 ## § 27
@@ -529,14 +523,17 @@ Rechtshilfe und Verständigungspflicht
 (5) Gelangen Behörden, Träger der Sozialversicherung, der Hauptverband der Sozialversicherungsträger oder Geschäftsstellen des Arbeitsmarktservice im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht, daß eine Übertretung nach diesem Bundesgesetz vorliegt, so sind sie verpflichtet, die zuständigen Geschäftsstellen des Arbeitsmarktservice und die zuständige Zollbehörde zu verständigen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40029959","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 27a","id":"NOR40033783","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Datenübermittlung
 § 27a. (1) Die Geschäftsstellen des Arbeitsmarktservice sind verpflichtet, der zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen alle zur Wahrnehmung der in den §§ 26, 27 und 28a AuslBG übertragenen Aufgaben notwendigen persönlichen, auf das Arbeits- und Beschäftigungsverhältnis bezogenen Daten von ausländischen Arbeitnehmern und deren Arbeitgebern automationsunterstützt in einer für die zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen technisch geeigneten Form kostenlos zu übermitteln.
 (2) Die zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen ist verpflichtet, den Geschäftsstellen des Arbeitsmarktservice alle zur Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben notwendigen Daten, die sie im Rahmen von Kontrollen oder bei der Führung der zentralen Verwaltungsstrafevidenz erhoben hat, in einer für das Arbeitsmarktservice technisch geeigneten Form zur Verfügung zu stellen.
+(3) Die Behörde gemäß § 89 FrG hat der Landesgeschäftsstelle des Arbeitsmarktservice zum Zweck der Ermittlung der Höchstzahlen nach diesem Bundesgesetz jeweils bis zum 15. eines Monats über jene Ausländer, die im Vormonat einen Niederlassungsnachweis erhalten haben, automationsunterstützt in einer für das Arbeitsmarktservice technisch geeigneten Form folgende Daten kostenlos zu übermitteln:
+- 1. Namen, Geburtsdatum, Geschlecht und Staatsangehörigkeit des Ausländers sowie
+- 2. das Ausstellungsdatum des Niederlassungsnachweises.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40037107","since":"2002-12-03","amended_by":"BGBl. I Nr. 160/2002"} -->
+<!-- {"label":"§ 28","id":"NOR40037108","since":"2003-01-01","amended_by":"BGBl. I Nr. 160/2002"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -624,7 +621,7 @@ Abgabenrechtliche Bestimmung
 § 31. Befreiungsscheine, die erstmals für Jugendliche im Sinne des § 15 Abs. 1 Z 3 gemäß § 19 Abs. 7 von Amts wegen ausgestellt werden, sind von den Stempelgebühren befreit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40029965","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 32","id":"NOR40033785","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Abschnitt VIII
 Übergangsbestimmungen
@@ -633,6 +630,9 @@ Abschnitt VIII
 (3) Die Nichtanrechnung von Beschäftigungszeiten als Künstler gemäß § 14a Abs. 1 Z 5 gilt nicht für Beschäftigungsverhältnisse, die vor dem 1. Jänner 1998 eingegangen wurden.
 (4) Der Bundesminister für Wirtschaft und Arbeit hat dem Bundesminister für Finanzen die auf der Grundlage des § 28b in seinen vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 68/2002 geltenden Fassungen evident gehaltenen Daten, Bescheide und sonstige Erledigungen zum Zweck der Erteilung von Auskünften nach § 28b Abs. 1 und § 30 Abs. 3 sowie zum Zweck der Beurteilung der Bewilligungsvoraussetzungen nach § 4 Abs. 3 Z 11 und 12 spätestens mit In-Kraft-Treten dieses Bundesgesetzes in automationsunterstützter Form zur Verfügung zu stellen.
 (5) Zugleich mit der Übertragung der Aufgaben nach diesem Bundesgesetz an den Bundesminister für Finanzen gehen die für die Besorgung dieser Aufgaben vorgesehenen Planstellen aus dem Planstellenbereich des Bundesministeriums für Wirtschaft und Arbeit in den Planstellenbereich des Bundesministers für Finanzen über. Bedienstete, die ausschließlich oder überwiegend Aufgaben besorgen, die ab 1. Juli 2002 in den Wirkungsbereich des Bundesministeriums für Finanzen fallen, sind in den Planstellenbereich des Bundesministeriums für Finanzen zu übernehmen. Der Bundesminister für Wirtschaft und Arbeit hat nach Anhörung des zuständigen Zentralausschusses mit Bescheid festzustellen, welche Beamten des Bundesministeriums für Wirtschaft und Arbeit (Zentralleitung und Arbeitsinspektorate) ausschließlich oder überwiegend Aufgaben besorgen, die ab 1. Juli 2002 in den Wirkungsbereich des Bundesministeriums für Finanzen fallen. Für vertraglich Bedienstete tritt an die Stelle des Bescheides eine Dienstgebererklärung.
+(6) Befreiungsscheine, die vor dem 1. Jänner 2003 nach diesem Bundesgesetz ausgestellt wurden, bleiben bis zum Ablauf ihrer jeweiligen Geltungsdauer gültig.
+(7) Verordnungen, die vor dem 1. Jänner 2003 auf Grund des § 9 FrG erlassen wurden, gelten als Verordnungen gemäß § 5 weiter.
+(8) Beschäftigungsbewilligungen, die vor dem 1. Jänner 2003 gemäß § 9 FrG erteilt wurden, sind Beschäftigungsbewilligungen gemäß § 5 gleichzuhalten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
@@ -646,6 +646,12 @@ Abschnitt VIII
 
 **Verweisungen**
 § 33a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR40033786","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40033787","since":"2002-08-14","amended_by":"BGBl. I Nr. 126/2002"} -->
@@ -678,14 +684,15 @@ Abschnitt VIII
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40029967","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 35","id":"NOR40033788","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
 
 Vollziehung
 § 35. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 1 Abs. 2 lit. g der Bundeskanzler;
 - 2. hinsichtlich des § 27 Abs. 3 der Bundesminister für Inneres;
 - 3. hinsichtlich der §§ 3, 26, 27, 27a, 28a, 28b, 30 und 30a soweit Zollbehörden oder deren Organe betroffen sind, der Bundesminister für Finanzen, sonst der Bundesminister für Wirtschaft und Arbeit;
-- 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit.
+- 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit;
+- 5. hinsichtlich des § 12, soweit der Landeshauptmann betroffen ist, und hinsichtlich des § 27a Abs. 3 der Bundesminister für Inneres.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161252","since":"1988-07-01"} -->
