@@ -152,12 +152,13 @@ Energiewald, befinden.
 (3) Die Behörde hat im Einzelfall abweichend von den in Abs. 1 lit. b festgelegten Zeiträumen kürzere Untersuchungszeiträume vorzuschreiben, sofern dies im Hinblick auf die Bodenart oder die Belastung des Klärschlamms oder Müllkomposts mit Schadstoffen notwendig erscheint.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40014591","since":"1990-12-21"} -->
+<!-- {"label":"§ 11","id":"LBG12003791","since":"1992-05-01","amended_by":"LGBl. Nr. 40/1992"} -->
 
 **§ 11**
-**Unmittelbare behördliche Befehls- und Zwangsgewalt Mitwirkungen**
-Zur Verhinderung einer nach diesem Abschnitt unzulässigen Aufbringung von Klärschlamm und Müllkompost ist die Anwendung unmittelbarer behördlicher Befehls- und Zwangsgewalt zulässig.*)
-*) Der zweite Satz des § 11 betrifft die Mitwirkung der Bundesgendarmerie und der Bundespolizeibehörden bei der Vollziehung des Bodenschutzgesetzes. Die Bundesregierung hat die nach dem Bundesverfassungsgesetz hiefür notwendige Zustimmung verweigert. Diese Bestimmung kann daher nicht kundgemacht werden.
+**Unmittelbare behördliche Befehls- und Zwangsgewalt Unterstützung durch Organe des öffentlichen Sicherheitsdienstes**
+(1) Die Organe der Behörde sind befugt, eine nach diesem Abschnitt unzulässige Aufbringung von Klärschlamm oder Müllkompost durch Anwendung unmittelbarer Befehls- und Zwangsgewalt zu verhindern, soweit dies auf andere Weise nicht möglich ist. Die Anwendung von unmittelbarer Zwangsgewalt ist vorher anzudrohen.
+(2) Die Organe des öffentlichen Sicherheitsdienstes haben den Behörden und ihren Organen über deren Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+(3) Die Organe des öffentlichen Sicherheitsdienstes haben Wahrnehmungen über eine nach § 7 Abs. 1 oder 2 verbotene Aufbringung von Klärschlamm oder Müllkompost der Behörde zur Kenntnis zu bringen; solche Mitteilungen sind tunlichst fernmündlich vorzunehmen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12003792","since":"1990-12-21"} -->
