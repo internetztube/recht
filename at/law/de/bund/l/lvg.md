@@ -13,12 +13,12 @@ language_status: "official"
 # Landesvertragslehrpersonengesetz 1966
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12109461","since":"1994-09-01","amended_by":"BGBl. Nr. 644/1994"} -->
+<!-- {"label":"§ 1","id":"NOR40031385","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-§1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Lehrgängen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
+§1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40018213","since":"2001-09-01","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40031386","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) Das Vertragsbedienstetengesetz1948, BGBl. Nr.86,
@@ -35,6 +35,7 @@ language_status: "official"
 - i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist,
 - j) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern im Sinne des §1 Abs.1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz1984, BGBl. Nr.302, vorgesehenen Regelungen bestimmt,
 - k) für Vertragslehrer an allgemein bildenden Pflichtschulen an die Stelle der Bestimmungen des Vertragsbedienstetengesetzes1948 über die Lehrverpflichtung und die Abgeltung von Mehrdienstleistungen die Bestimmungen über die Jahresnorm und die Abgeltung von Mehrdienstleistungen des Landeslehrer-Dienstrechtsgesetzes1984 treten. Für teilbeschäftigte Lehrer gelten die Jahresnorm sowie die in §43 Abs.1 Z1 bis 3 vorgesehenen Jahresstunden in dem Prozentausmaß, das der Teilbeschäftigung entspricht, wobei §50 Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 sinngemäß anzuwenden ist.
+(3) Bei der Besetzung von Leiterstellen ist das in den §§26 und 26a des Landeslehrer-Dienstrechtsgesetzes1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrer mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrern, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums “Leistungsfeststellung” tritt für Landesvertragslehrer die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40018215","since":"2001-09-01","amended_by":"BGBl. I Nr. 47/2001"} -->
@@ -59,7 +60,7 @@ language_status: "official"
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40018216","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40031389","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 §6. (1) Dieses Bundesgesetz tritt am 1.September 1966 in Kraft.
 (2) Der Titel sowie §1, §2 Abs.2 lit.d bis i und §4 in der Fassung des Bundesgesetzes BGBl. Nr.644/1994 treten mit 1.September 1994 in Kraft.
@@ -68,6 +69,7 @@ language_status: "official"
 - 2. §2 Abs.2 mit 1.September 1997.
 (4) §7 in der Fassung des Bundesgesetzes BGBl.I Nr.94/2000 tritt mit 1.April 2000 in Kraft.
 (5) §2 Abs.2 lit.k und §2a in der Fassung des Bundesgesetzes BGBl.I Nr.47/2001 treten mit 1.September 2001 in Kraft und mit Ablauf des 31.August 2005 außer Kraft. Mit 1.September 2005 treten die durch die vorliegenden Bestimmungen mit Wirkung vom 1.September 2001 abgeänderten Rechtsvorschriften in der bis zum 31.August 2001 geltenden, zuletzt durch das Budgetbegleitgesetz2001, BGBl.I Nr.142/2000, geänderten Fassung wieder in Kraft.
+(6) §2 Abs.1 lit.a und Abs.2 lit.a und f in der Fassung des Bundesgesetzes BGBl.I Nr.87/2002 tritt mit 1.September 2002 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40010353","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->

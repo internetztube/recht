@@ -628,9 +628,9 @@ Diese Person ist von der Aufnahmekommission vor Ausarbeitung ihres Gutachtens an
 (5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundesministerium für öffentliche Leistung und Sport anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12109181","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 50","id":"NOR40031498","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Gutachten der Aufnahmekommission
+**Gutachten der Aufnahmekommission**
 § 50. (1) Die Aufnahmekommission hat der das Aufnahmeverfahren durchführenden Dienststelle ein begründetes Gutachten zu übermitteln. Das Gutachten hat zu enthalten, welcher oder welche der eingeladenen Bewerber oder Bewerberinnen für die angestrebte Verwendung am besten geeignet ist.
 (2) Weisen mehrere Personen dieselbe Punktezahl auf und können von diesen nicht alle berücksichtigt werden, so sind im Gutachten ferner zu berücksichtigen:
 - 1. zunächst das Ausmaß einer allfälligen sozialen Bedürftigkeit,
@@ -638,7 +638,7 @@ Gutachten der Aufnahmekommission
   - a) des § 6 Z 3 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947,
   - b) des § 148 Abs. 6 und 7 BDG 1979 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung, und der §§ 151 Abs. 7 und 8 und 186 Abs. 2 BDG 1979,
   - c) des § 53 Z 3 des Vertragsbedienstetengesetzes 1948,
-  - d) des § 33 Abs. 8 und 9 des Wehrgesetzes 1990,
+  - d) des § 63 Abs. 8 und 9 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146,
   - e) des § 12 Abs. 6 und 7 des Wehrgesetzes 1978 in der Fassung der Kundmachung BGBl. Nr. 150/1978 in Verbindung mit Art. VII Abs. 1 des Wehrrechtsänderungsgesetzes 1983, BGBl. Nr. 577, und
 - 3. schließlich der Umstand, daß der Bewerber einen mindestens dreijährigen Wehrdienst als Zeitsoldat geleistet hat, wenn das Ende dieser Dienstleistung nicht länger als vier Jahre zurückliegt.
 (3) Sind bei der Abstimmung Kommissionsmitglieder in der Minderheit geblieben, ist im Gutachten ausdrücklich darauf hinzuweisen. Jedes in der Minderheit gebliebene Kommissionsmitglied kann innerhalb offener Frist ein eigenes Gutachten abgeben.
@@ -1022,7 +1022,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12116396","since":"1999-07-24","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 90","id":"NOR40031499","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -1052,7 +1052,9 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
   - a) die §§ 15a bis 15e samt Überschriften mit 1. Juli 1998,
   - b) § 5 Abs. 2a mit 1. Jänner 1999,
 - 19. § 16 Abs. 1, § 62 Abs. 2, § 70 Abs. 2, § 76 Abs. 2, § 83a und § 86 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 mit 1. Jänner 1999,
-- 20. § 5 Abs. 2a, § 22 Abs. 2 und § 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 mit 1. Jänner 2000.
+- 20. § 5 Abs. 2a, § 22 Abs. 2 und § 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 mit 1. Jänner 2000,
+  - 21. a) § 3, § 20 Abs. 1, § 23 Abs. 3, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1 und § 49 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 mit 1. April 2000,
+  - b) § 5 Abs. 1a, § 5 Abs. 2 erster Satz und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 mit 1. Jänner 2002.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
