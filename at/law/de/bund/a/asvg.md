@@ -1107,6 +1107,12 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 - 4. Angelegenheiten der Überweisungen in der Pensionsversicherung bei der Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis oder beim Ausscheiden aus einem solchen,
 - 5. Streitigkeiten zwischen den Versicherungsträgern bzw. den Versicherungsträgern und dem Hauptverband aus der Durchführung dieses Bundesgesetzes, insbesondere solche gemäß Abschnitt I des Fünften Teiles.
 
+## § 356
+<!-- {"label":"§ 356","id":"NOR12093905","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**Zuständigkeit der Gerichte.**
+§ 356. Zur Entscheidung von Streitigkeiten aus Abschnitt IV des Fünften Teiles, betreffend Schadenersatz und Haftung, sind die ordentlichen Gerichte berufen.
+
 ## § 357
 <!-- {"label":"§ 357","id":"NOR12093906","since":"1983-03-01","amended_by":"BGBl. Nr. 647/1982"} -->
 
@@ -1115,6 +1121,23 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 **Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes.**
 § 357. (1) Für das Verfahren vor den Versicherungsträgern in Leistungssachen und in Verwaltungssachen gelten entsprechend die nachstehenden Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172: § 6 über die Wahrnehmung der Zuständigkeit mit der Maßgabe, daß § 361 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes unberührt bleibt, § 7 über die Befangenheit von Verwaltungsorganen, § 8 über Beteiligte, Parteien, § 9 über Rechts- und Handlungsfähigkeit, §§ 10 bis 12 über Vertreter, §§ 13 bis 17 über Anbringen, Rechtsbelehrung, Niederschriften, Aktenvermerke und Akteneinsicht, § 18 Abs. 1, 2 und 4 über Erledigungen, §§ 21 und 22 über Zustellungen, §§ 32 und 33 über Fristen, § 38 über die Beurteilung von Vorfragen, § 58, §§ 59 bis 61 und § 62 Abs. 4 über Inhalt und Form der Bescheide, §§ 69 und 70 über Wiederaufnahme des Verfahrens, §§ 71 und 72 über Wiedereinsetzung in den vorigen Stand.
 (2) Die in Abs. 1 angeführte Bestimmung des § 18 Abs. 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1950 ist mit der Maßgabe anzuwenden, daß Ausfertigungen, die mittels elektronischer Datenverarbeitungsanlagen hergestellt werden, weder einer Unterschrift noch einer Beglaubigung bedürfen.
+
+## § 358
+<!-- {"label":"§ 358","id":"NOR12093907","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**Feststellung des Sachverhaltes.**
+§ 358. (1) Die Versicherungsträger können Parteien, sonstige Beteiligte und Auskunftspersonen zur Feststellung des Sachverhaltes vernehmen. Leistet die einzuvernehmende Person der Ladung keine Folge oder verweigert sie die Aussage, so kann der Versicherungsträger, wenn es sich um eine Verwaltungssache handelt, die für ihren Wohnort örtlich zuständige Bezirksverwaltungsbehörde, wenn es sich um eine Leistungssache handelt, das für ihren Wohnort örtlich zuständige Bezirksgericht um ihre Vernehmung ersuchen.
+(2) Die Bezirksverwaltungsbehörde beziehungsweise das Bezirksgericht hat einem Ersuchen nach Abs. 1 zu entsprechen; sie haben hiebei die sonst für sie geltenden Verfahrensvorschriften anzuwenden.
+
+## § 359
+<!-- {"label":"§ 359","id":"NOR12093908","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**Kosten des Verfahrens.**
+§ 359. (1) Die Kosten des Verfahrens vor dem Versicherungsträger trägt dieser.
+(2) Parteien, sonstige Beteiligte und Auskunftspersonen, die von einem Versicherungsträger zum Zwecke der Vernehmung oder einer ärztlichen Untersuchung vorgeladen werden, erhalten den Ersatz der notwendigen Barauslagen, die in § 4 Abs. 1 bezeichneten Personen auch den Ersatz des nachgewiesenen Entganges an Arbeitsverdienst, Krankengeld oder Leistungen nach dem Arbeitslosenversicherungsgesetz 1977.
+(3) Wenn ein Anspruchswerber oder Anspruchsberechtigter beantragt, daß ein bestimmter Arzt gutächtlich gehört werde, so kann der Versicherungsträger die Anhörung davon abhängig machen, daß der Antragsteller die Kosten hiefür trägt.
+(4) Kosten, die von einer Partei durch Mutwillen, Verschleppung oder Irreführung veranlaßt worden sind, hat ihr der Versicherungsträger zum Ersatz aufzuerlegen.
+(5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist das gegen Bescheide der Versicherungsträger in Verwaltungssachen vorgesehene Rechtsmittel zulässig.
 
 ## § 364
 <!-- {"label":"§ 364","id":"NOR12093913","since":"1956-01-01"} -->
@@ -1143,328 +1166,6 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 **2. UNTERABSCHNITT.**
 **Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles**
 § 369. Im Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles steht den Versicherungsträgern ein Bescheidrecht nicht zu.
-
-## § 370
-<!-- {"label":"§ 370","id":"NOR12093919","since":"1956-01-01"} -->
-
-**3. UNTERABSCHNITT.**
-**Leistungsstreitverfahren erster Instanz.**
-**Schiedsgerichte, Sitz und Bezeichnung.**
-§ 370. (1) Für jedes Land wird je ein Schiedsgericht der Sozialversicherung errichtet.
-(2) Das Schiedsgericht für das Land Wien und das Schiedsgericht für das Land Niederösterreich haben ihren Sitz in Wien, die Schiedsgerichte für die übrigen Länder in den Landeshauptstädten.
-(3) Die Schiedsgerichte führen die Bezeichnung „Schiedsgericht der Sozialversicherung für .... (folgt der Name des Landes) in .... (folgt der Name der Stadt, in der das Schiedsgericht seinen Sitz hat)“.
-
-## § 371
-<!-- {"label":"§ 371","id":"NOR12093920","since":"1956-01-01"} -->
-
-**Sachliche Zuständigkeit der Schiedsgerichte.**
-§ 371. Die Schiedsgerichte sind in erster Instanz ausschließlich zuständig zur Entscheidung über Streitigkeiten
-- 1. in Leistungssachen nach § 354,
-- 2. in Verfahrenskostensachen nach § 359 Abs. 2 und 4.
-
-## § 372
-<!-- {"label":"§ 372","id":"NOR12093921","since":"1956-01-01"} -->
-
-**Örtliche Zuständigkeit der Schiedsgerichte.**
-§ 372. (1) Die örtliche Zuständigkeit der Schiedsgerichte richtet sich nach dem Wohnsitz (Sitz), in Ermangelung eines solchen nach dem Aufenthaltsort des Klägers im Inland. Mangels eines Wohnsitzes (Sitzes) oder Aufenthaltsortes im Inland ist das Schiedsgericht der Sozialversicherung für Wien zuständig. Die Frage, ob ein Wohnsitz, Sitz oder Aufenthaltsort gegeben ist, ist nach den Vorschriften der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, zu beurteilen.
-(2) Wird die örtliche Zuständigkeit durch den Wohnsitz begründet, so geht sie, wenn der Wohnsitz während eines anhängigen Verfahrens verlegt wird, auf das nach dem neuen Wohnsitz zuständige Schiedsgericht über.
-
-## § 373
-<!-- {"label":"§ 373","id":"NOR12093922","since":"1956-01-01"} -->
-
-**Amtswegige Wahrnehmung der Zuständigkeit durch die Schiedsgerichte.**
-§ 373. Die Schiedsgerichte haben ihre Zuständigkeit von Amts wegen wahrzunehmen.
-
-## § 374
-<!-- {"label":"§ 374","id":"NOR12093923","since":"1956-01-01"} -->
-
-**Streitigkeiten über die örtliche Zuständigkeit.**
-§ 374. (1) Ist das angerufene Schiedsgericht örtlich nicht zuständig, so hat es mit Beschluß, der auch ohne mündliche Verhandlung gefaßt werden kann, seine Unzuständigkeit auszusprechen und die Klage an das örtlich zuständige Schiedsgericht zu überweisen. Das Schiedsgericht, an das die Klage überwiesen wurde, kann seine Unzuständigkeit nicht mehr mit der Begründung aussprechen, daß es nicht örtlich zuständig ist.
-(2) Erklären sich mehrere Schiedsgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Streitsache zuerst anhängig gemacht wurde.
-
-## § 375
-<!-- {"label":"§ 375","id":"NOR12093924","since":"1956-01-01"} -->
-
-**Delegierung.**
-§ 375. (1) Das örtlich zuständige Schiedsgericht hat, wenn es infolge Ablehnung eines Mitgliedes gemäß § 380 an der Ausübung der Gerichtsbarkeit gehindert ist, von Amts wegen die Delegierung eines anderen Schiedsgerichtes beim Oberlandesgericht Wien zu beantragen; dieses entscheidet über den Antrag endgültig.
-(2) Abs. 1 ist entsprechend anzuwenden, wenn Gründe der Zweckmäßigkeit für die Behandlung der Streitsache durch ein anderes als das örtlich zuständige Schiedsgericht sprechen.
-
-## § 376
-<!-- {"label":"§ 376","id":"NOR12093925","since":"1956-01-01"} -->
-
-**Zusammensetzung der Schiedsgerichte.**
-§ 376. (1) Das Schiedsgericht besteht aus einem ständigen Vorsitzenden, der erforderlichen Anzahl von Stellvertretern des Vorsitzenden und aus Beisitzern aus dem Kreise der Versicherten und ihrer Dienstgeber. Die Mitglieder des Schiedsgerichtes dürfen weder Mitglieder von Verwaltungskörpern eines Versicherungsträgers noch Bedienstete eines solchen sein.
-(2) Der ständige Vorsitzende und seine Stellvertreter sind vom Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung aus dem Kreise der bei einem Gericht am Sitze des Schiedsgerichtes ernannten Richter zu bestellen. Wird ein Vorsitzender eines Schiedsgerichtes (dessen Stellvertreter) zur Disziplinarstrafe der Versetzung mit gleichem Rang an einen anderen Dienstort verurteilt, so hat das Disziplinargericht zugleich auf Entsetzung als Vorsitzender (Stellvertreter) des Schiedsgerichtes zu erkennen.
-(3) Die Beisitzer sind auf Grund von Vorschlägen der örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber von dem nach dem Sprengel des Schiedsgerichtes in Betracht kommenden Landeshauptmann auf die Amtsdauer von fünf Jahren zu berufen. Bestehen für einzelne Gruppen von Dienstnehmern keine öffentlich-rechtlichen Interessenvertretungen, so hat der Landeshauptmann für die betreffenden Gruppen Vorschläge des Österreichischen Gewerkschaftsbundes, und zwar der örtlich und sachlich in Betracht kommenden Gewerkschaft einzuholen; bestehen für einzelne Gruppen von Dienstgebern keine öffentlich-rechtlichen Interessenvertretungen, so ist es dem Landeshauptmann anheimgestellt, Vorschläge allenfalls bestehender freier Interessenvertretungen dieser Gruppen einzuholen. Für die Erstattung der Vorschläge ist eine Frist von mindestens einem Monat zu setzen. Soweit innerhalb der gesetzten Frist Vorschläge nicht einlangen, hat der Landeshauptmann die Beisitzer ohne Vorschläge zu berufen.
-(4) Als Beisitzer darf nur berufen werden, wer am Tage der Berufung das 24. Lebensjahr vollendet, seinen Wohn(Beschäftigungs)ort oder Betriebssitz im Sprengel des Schiedsgerichtes hat und im übrigen die persönlichen Voraussetzungen für die Bestellung zum Versicherungsvertreter (§ 420) erfüllt.
-(5) Die Beisitzer haben nach Ablauf der Amtsdauer ihr Amt so lange weiterzuführen, bis die neuen Beisitzer berufen sind.
-
-## § 377
-<!-- {"label":"§ 377","id":"NOR12093926","since":"1962-01-01"} -->
-
-**Ablehnung der Berufung zum Beisitzer, Amtsniederlegung und Amtsenthebung des Beisitzers.**
-§ 377. (1) Die Berufung zum Beisitzer kann abgelehnt oder dieses Amt niedergelegt werden, wenn der Berufene das 65. Lebensjahr überschritten hat, an einem die Amtsführung hindernden Gebrechen leidet oder wenn ein sonstiger die ordnungsgemäße Ausübung des Amtes hindernder Grund vorliegt. Über die Zulässigkeit der Ablehnung oder Niederlegung entscheidet der nach dem Sprengel des Schiedsgerichtes in Betracht kommende Landeshauptmann.
-(2) Gegen seinen Willen kann ein Beisitzer nur durch ein Erkenntnis des Oberlandesgerichtes Wien als Disziplinargericht des Amtes enthoben werden. Auf die Enthebung sind die Bestimmungen des § 21 Abs. 2 des Gerichtsorganisationsgesetzes vom 27. November 1896, RGBl. Nr. 217, sinngemäß anzuwenden. Gegen die Entscheidung des Disziplinargerichtes ist ein Rechtsmittel nicht zulässig.
-(3) Ist ein Beisitzer vor Ablauf der Amtsdauer ausgeschieden, so hat der Landeshauptmann, wenn erforderlich, für die restliche Amtsdauer des Ausgeschiedenen einen neuen Beisitzer zu berufen.
-
-## § 378
-<!-- {"label":"§ 378","id":"NOR12093927","since":"1965-09-01"} -->
-
-**Rechtsstellung der Mitglieder der Schiedsgerichte.**
-§ 378. (1) Der ständige Vorsitzende und seine Stellvertreter üben ihr Amt als Richter im Sinne des Bundes-Verfassungsgesetzes in der Fassung von 1929 aus. Dem ständigen Vorsitzenden obliegt die Leitung des Schiedsgerichtes. Im Fall seiner Verhinderung vertritt ihn der vom Bundesministerium für Justiz hiezu bestimmte Stellvertreter. Die Geschäftsverteilung bei den Schiedsgerichten wird durch den Personalsenat des für Zivilrechtssachen zuständigen Landesgerichtes, in dessen Sprengel das Schiedsgericht seinen Sitz hat, festgesetzt.
-(2) Die Beisitzer haben vor Antritt ihres Amtes dem ständigen Vorsitzenden oder seinem Stellvertreter (Abs. 1) Gehorsam gegen die Verfassung und die übrigen Gesetze der Republik Österreich, gewissenhafte, unparteiische und uneigennützige Erfüllung der Amtspflichten und Bewahrung des Amtsgeheimnisses mit Handschlag zu geloben.
-(3) Die Beisitzer sind bei Ausübung ihres Amtes an keine Weisungen gebunden.
-
-## § 379
-<!-- {"label":"§ 379","id":"NOR12093928","since":"1956-01-01"} -->
-
-**Entschädigungsansprüche, Ordnungsstrafen und Urlaube für Beisitzer.**
-§ 379. (1) Die Beisitzer haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis. Auf diesen Anspruch sind die für Schöffen geltenden Bestimmungen des Gebührenanspruchsgesetzes, BGBl. Nr. 136/1946, in der jeweils geltenden Fassung sinngemäß anzuwenden.
-(2) Der ständige Vorsitzende kann über Beisitzer, die der Sitzung ferngeblieben sind und ihr Fernbleiben nicht innerhalb einer Woche rechtfertigen, oder die ohne hinreichende Begründung wiederholt verspätet zu den Sitzungen eintreffen, oder die sich in anderer Weise ihren Pflichten entziehen, eine Ordnungsstrafe bis zu 1000 S für jeden Fall verhängen. Der Vorsitzende kann ihnen auch den Ersatz des dem Schiedsgerichte, den Parteien oder sonstigen Beteiligten durch das Fernbleiben oder verspätete Erscheinen erwachsenen Aufwandes ganz oder teilweise auferlegen.
-(3) Gegen Verfügungen nach Abs. 2 ist binnen zwei Wochen die Beschwerde an den Präsidenten des Oberlandesgerichtes Wien zulässig; dieser entscheidet endgültig.
-(4) Urlaube der Beisitzer bewilligt der ständige Vorsitzende.
-
-## § 380
-<!-- {"label":"§ 380","id":"NOR12093929","since":"1962-01-01"} -->
-
-**Ablehnung von Mitgliedern des Schiedsgerichtes.**
-§ 380. (1) Für die Ablehnung von Mitgliedern der Schiedsgerichte gelten sinngemäß die Bestimmungen der §§ 19 bis 22 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung. Die Ablehnung ist beim Schiedsgericht zu erklären.
-(2) Über die Ablehnung eines Beisitzers entscheidet der Vorsitzende, über die des ständigen Vorsitzenden oder eines seiner Stellvertreter das Oberlandesgericht Wien. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
-
-## § 381
-<!-- {"label":"§ 381","id":"NOR12093930","since":"1974-01-01"} -->
-
-**Abteilungen des Schiedsgerichtes.**
-§ 381. (1) Bei jedem Schiedsgericht ist zu bilden:
-- a) eine land(forst)wirtschaftliche Abteilung für die Angelegenheiten der Kranken-, Unfall- und Pensionsversicherung der Dienstnehmer in land(forst)wirtschaftlichen Betrieben sowie für die Angelegenheiten der Unfallversicherung der selbständig Erwerbstätigen in land(forst)wirtschaftlichen Betrieben und ihre versicherten Familienangehörigen,
-- b) eine allgemeine Abteilung für die Angelegenheiten anderer Art.
-(2) Überdies können nach Bedarf folgende Abteilungen gebildet werden:
-- a) eine Abteilung für die Dienstnehmer des Bergbaues für die Angelegenheiten der Krankenversicherung und der Pensionsversicherung, soweit zu deren Durchführung die Versicherungsanstalt des österreichischen Bergbaues sachlich zuständig ist,
-- b) eine Abteilung für Eisenbahnbedienstete für die Angelegenheiten der Kranken-, der Unfall- und der Pensionsversicherung, soweit zu deren Durchführung die Versicherungsanstalt der österreichischen Eisenbahnen zuständig ist, ferner für die Angelegenheiten der zusätzlichen Pensionsversicherung von Bediensteten der Privatbahnunternehmungen (§ 479).
-
-## § 382
-<!-- {"label":"§ 382","id":"NOR12093931","since":"1956-01-01"} -->
-
-**Senate.**
-§ 382. (1) Innerhalb jeder Abteilung sind nach Bedarf ein oder mehrere Senate einzurichten.
-(2) Jeder Senat besteht aus dem ständigen Vorsitzenden oder einem seiner Stellvertreter und zwei Beisitzern, von denen der eine dem Kreise der Dienstnehmer, der andere dem Kreise der Dienstgeber angehören muß. Von den Beisitzern ist tunlichst der eine aus dem Kreise der für die Abteilung in Betracht kommenden Dienstnehmer, der andere aus dem Kreise der Dienstgeber dieser Dienstnehmer zu entnehmen. Je nachdem, ob die Streitsache einen Arbeiter oder Angestellten betrifft, ist der Beisitzer aus dem Kreise der Dienstnehmer nach Tunlichkeit aus dem Kreise der Arbeiter oder Angestellten zu entnehmen.
-
-## § 383
-<!-- {"label":"§ 383","id":"NOR12093932","since":"1981-01-01"} -->
-
-**Einleitung des Verfahrens.**
-§ 383. (1) Das Verfahren vor den Schiedsgerichten wird durch Klage eingeleitet.
-(2) Eine Klage in einer Leistungssache nach § 354 Z. 1 oder Z. 4 kann nur erhoben werden,
-- a) wenn der Versicherungsträger über den gegenständlichen Anspruch bzw. über den Antrag auf Feststellung von Versicherungszeiten in der Pensionsversicherung bereits mit Bescheid entschieden hat oder
-- b) wenn er den Bescheid bei Anträgen auf Zuerkennung von Leistungen aus der Unfall- und Pensionsversicherung bzw. auf Feststellung von Versicherungszeiten der Pensionsversicherung innerhalb von neun Monaten, bei Anträgen auf Zuerkennung von Leistungen aus der Krankenversicherung innerhalb von drei Monaten nach Einbringung des Antrages nicht erlassen hat. In den Fällen des § 367 Abs. 1 Z. 2 beginnt diese Frist erst mit der Einbringung des Antrages auf Ausstellung eines Bescheides zu laufen.
-Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von drei Monaten ab Zustellung des Bescheides erhoben werden.
-(3) Eine Klage in einer Leistungssache nach § 354 Z. 2 kann nur erhoben werden, wenn der Versicherungsträger über die Verpflichtung zum Rückersatz einer Versicherungsleistung bereits mit Bescheid entschieden hat. Die Klage muß bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von drei Monaten ab Zustellung des Bescheides erhoben werden.
-(4) Eine Klage in einer Leistungssache nach § 354 Z. 3 kann nur erhoben werden, wenn der Versicherungsträger einen vom Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles geltend gemachten Ersatzanspruch ganz oder teilweise schriftlich abgelehnt hat oder wenn er dem Träger der Sozialhilfe innerhalb von sechs Monaten nach Anmeldung des Anspruches seine Stellungnahme hiezu nicht schriftlich mitgeteilt hat. Die Klage muß bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von einem Monat nach Zustellung der Ablehnung oder nach Ablauf der sechsmonatigen Frist erhoben werden.
-(5) Klagen in Verfahrenskostensachen gemäß § 359 Abs. 2 und 4 können nur erhoben werden, wenn der Versicherungsträger hierüber bereits mit Bescheid entschieden hat. Die Klage muß bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von drei Monaten ab Zustellung des Bescheides erhoben werden.
-(Anm.: Abs. 6 und 7 aufgehoben durch BGBl. Nr. 31/1973)
-
-## § 383a
-<!-- {"label":"§ 383a","id":"NOR12093933","since":"1981-01-01"} -->
-
-**Klage**
-§ 383a. (1) Die Klage hat zu enthalten:
-- 1. eine gedrängte Darstellung des Streitfalls,
-- 2. die Bezeichnung der geltend zu machenden Beweismittel,
-- 3. ein unter Bedachtnahme auf die Art des erhobenen Anspruchs hinreichend bestimmtes Begehren.
-(2) Das Klagebegehren ist auch dann hinreichend bestimmt (Abs. 1 Z. 3), wenn es auf die Leistung bzw. die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 247) „im gesetzlichen Ausmaß“ gerichtet ist und die Darstellung des Streitfalles (Abs. 1 Z. 1) die für die Bestimmung der Leistung dem Grund und der Höhe nach bzw. die für die Feststellung von Versicherungszeiten der Pensionsversicherung dem Grund nach erforderlichen Angaben enthält. Ist das Klagebegehren auf eine Leistung gerichtet, ist die Anführung eines bestimmten Geldbetrages nicht erforderlich, ist es auf die Feststellung von Versicherungszeiten der Pensionsversicherung gerichtet, ist die Anführung einer bestimmten Anzahl von Versicherungsmonaten nicht erforderlich.
-(3) Die Klage ist beim Schiedsgericht schriftlich in zweifacher Ausfertigung zu überreichen oder mündlich zu Protokoll zu geben. Der angefochtene Bescheid ist in Ur- oder Abschrift anzuschließen. Die Klage kann auch beim Versicherungsträger eingebracht werden. Der Versicherungsträger hat die bei ihm eingebrachte Klage unter Beifügung seiner Einwendungen sowie einer Ausfertigung des angefochtenen Bescheides binnen zwei Wochen an das zuständige Schiedsgericht weiterzuleiten.
-(4) Kläger, deren Wohn- oder Beschäftigungsort außerhalb des Ortes liegt, an dem das Schiedsgericht oder der Versicherungsträger seinen Sitz hat, können die Klage beim Bezirksgericht des Wohn- bzw. Beschäftigungsortes zu Protokoll geben. Das Bezirksgericht hat das über die Klage aufgenommene Protokoll unter Anschluß der Urschrift oder einer Abschrift des angefochtenen Bescheides ungesäumt an das zuständige Schiedsgericht weiterzuleiten.
-
-## § 384
-<!-- {"label":"§ 384","id":"NOR12093934","since":"1956-01-01"} -->
-
-**Wirkung der Einbringung der Klage.**
-§ 384. (1) Durch die rechtzeitige Einbringung der Klage tritt der Bescheid des Versicherungsträgers im Umfang des Klagebegehrens außer Kraft; insoweit werden frühere Bescheide, die durch den außer Kraft getretenen Bescheid abgeändert worden sind, nicht wieder wirksam.
-(2) Der Versicherungsträger hat dem Kläger die Leistung, die Gegenstand der Klage ist, bis zur rechtskräftigen Beendigung des Verfahrens vorläufig insoweit zu gewähren, als dies dem außer Kraft getretenen Bescheid entspricht.
-(3) Die Bestimmung des Abs. 2 gilt nicht, wenn der Versicherungsträger im Hinblick auf eine Änderung der Verhältnisse während des Verfahrens einen neuen Bescheid erläßt, ferner bei Streitigkeiten über die Wiederaufnahme des Heilverfahrens Unfallverletzter.
-
-## § 385
-<!-- {"label":"§ 385","id":"NOR12093935","since":"1981-01-01"} -->
-
-**Zurücknahme und Änderung der Klage.**
-§ 385. (1) Im Verfahren über eine Leistungssache nach § 354 Z. 1 oder Z. 4 kann die Klage auch ohne Zustimmung des Beklagten bis zum Schlusse der mündlichen Verhandlung zurückgenommen werden. Hätte der Versicherungsträger, falls die Klage nicht zurückgenommen worden wäre, auch nach dem Zeitpunkt der Zurücknahme der Klage auf Grund der Bestimmungen des § 384 Abs. 2 eine Leistung zu gewähren, so ist er verpflichtet, innerhalb von vier Wochen von dem Zeitpunkt, in dem er von der Zurücknahme der Klage Kenntnis erhalten hat, diese Leistung durch Bescheid festzustellen. Kommt der Versicherungsträger dieser Verpflichtung nicht nach, so kann die Leistung mit Klage (§ 383 Abs. 1) geltend gemacht werden. Die Klage muß innerhalb der unerstreckbaren Frist von drei Monaten nach Ablauf der im zweiten Satz bestimmten Frist bei sonstigem Verlust des Klagerechtes erhoben werden. Im Verfahren über eine Leistungssache nach § 354 Z. 2 kann die Klage nicht zurückgenommen werden.
-(2) Eine Änderung der Klage in einer Leistungssache nach § 354 Z. 1 ist hinsichtlich des Ausmaßes der eingeklagten Versicherungsleistung (des Teiles der Versicherungsleistung), in einer Leistungssache nach § 354 Z. 4 hinsichtlich der eingeklagten Anzahl der festzustellenden Versicherungszeiten der Pensionsversicherung bis zum Schluß der mündlichen Verhandlung, auf welche das Urteil des Schiedsgerichtes ergeht, zulässig; § 383 Abs. 2 erster Satz ist nicht anzuwenden.
-(3) Tritt durch die Klage ein Bescheid des Versicherungsträgers, mit dem er im Hinblick auf eine wesentliche Änderung der Verhältnisse die Leistung neu festgestellt hat, außer Kraft, so ist in dem über diese Klage eingeleiteten Verfahren die Rechtskraft einer den gleichen Anspruch betreffenden früher gefällten Entscheidung des Schiedsgerichtes oder des Oberlandesgerichtes Wien weder von Amts wegen noch auf Einrede zu berücksichtigen.
-
-## § 386
-<!-- {"label":"§ 386","id":"NOR12093936","since":"1974-01-01"} -->
-
-**Vertretung vor dem Schiedsgericht.**
-§ 386. (1) Zur Vertretung vor dem Schiedsgericht sind außer Rechtsanwälten zuzulassen:
-- 1. handlungsfähige nahe Angehörige, und zwar der Ehegatte sowie Eltern, Großeltern, Kinder, Schwiegerkinder, Enkel und Geschwister der Partei oder ihres Ehegatten,
-- 2. der Dienstgeber der Partei oder Personen, die im gleichen Betriebe wie die Partei beschäftigt sind,
-- 3. Bevollmächtigte der gesetzlichen beruflichen Vertretung, kollektivvertragsfähigen Berufsvereinigung oder Gewerkschaft, die nach ihrem Wirkungsbereich für die Partei in Betracht kommt oder im Falle des Aufenthaltes im Inland in Betracht käme,
-- 4. bei juristischen Personen auch ein Mitglied eines geschäftsführenden Organes oder ein eigener Angestellter,
-- 5. bei Sozialversicherungsträgern überdies ein Mitglied eines geschäftsführenden Organs oder ein Angestellter eines anderen Versicherungsträgers oder des Hauptverbandes.
-(2) Mitglieder eines Schiedsgerichtes sind von der Vertretung vor diesem Schiedsgericht ausgeschlossen.
-
-## § 387
-<!-- {"label":"§ 387","id":"NOR12093937","since":"1956-01-01"} -->
-
-**Grundsätze des schiedsgerichtlichen Verfahrens.**
-§ 387. (1) Die Verhandlungen vor den Schiedsgerichten sind nach den Grundsätzen der Öffentlichkeit, Mündlichkeit, Unmittelbarkeit und freien Beweiswürdigung durchzuführen.
-(2) Die Schiedsgerichte können die Aufnahme ihnen notwendig erscheinender Beweise von Amts wegen anordnen.
-
-## § 388
-<!-- {"label":"§ 388","id":"NOR12093938","since":"1973-01-01"} -->
-
-**Vorbereitendes Verfahren.**
-§ 388. (1) Der Vorsitzende hat eine Ausfertigung der Klage oder eine Abschrift des über die Klage aufgenommenen Protokolles (§ 383a Abs. 3 und 4) sowie Abschriften der Beilagen dem Beklagten mit der Aufforderung zustellen zu lassen, innerhalb einer längstens mit zwei Wochen zu bestimmenden Frist seine Einwendungen in zweifacher Ausfertigung schriftlich vorzubringen.
-(2) Eine Ausfertigung der Einwendungen hat der Vorsitzende dem Kläger zustellen zu lassen.
-
-## § 389
-<!-- {"label":"§ 389","id":"NOR12093939","since":"1956-01-01"} -->
-
-**Mündliche Verhandlung, Protokoll.**
-§ 389. (1) Der Kläger und der Beklagte sowie ihre Vertreter sind zur mündlichen Verhandlung derart zu laden, daß zwischen der Zustellung der Ladung und der Tagsatzung womöglich nicht mehr als zwei Wochen liegen.
-(2) Ist eine Partei trotz ausgewiesener Ladung zur Verhandlung nicht erschienen, so kann die Verhandlung auch in ihrer Abwesenheit durchgeführt werden.
-(3) Über die mündliche Verhandlung ist ein Protokoll aufzunehmen. Dieses hat die Namen der Mitglieder des Senates, der Parteien und ihrer Vertreter und die wesentlichen Vorkommnisse der Verhandlung zu beurkunden. Das Protokoll ist vom Vorsitzenden und vom Schriftführer, sofern ein solcher der Verhandlung zugezogen war, zu unterfertigen.
-
-## § 390
-<!-- {"label":"§ 390","id":"NOR12093940","since":"1962-01-01"} -->
-
-**Beschlußfassung des Senates.**
-§ 390. Der Vorsitzende kann außerhalb der mündlichen Verhandlung die zur Vorbereitung der Verhandlung notwendigen prozeßleitenden Verfügungen treffen; im übrigen hat der Senat über Verfügungen, Zwischenentscheidungen und das Urteil in nichtöffentlicher Sitzung zu beschließen. Zur Beschlußfassung ist die Anwesenheit aller Mitglieder erforderlich, die bei der Verhandlung anwesend waren. Auf die Beratung und Abstimmung des Senates finden die Bestimmungen der §§ 10 bis 13 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, sinngemäß Anwendung. Über die nichtöffentliche Sitzung ist ein abgesondertes Protokoll zu führen, in dem das Ergebnis der Beratung und Abstimmung ersichtlich zu machen ist; § 389 Abs. 3 letzter Satz gilt für dieses Protokoll entsprechend.
-
-## § 391
-<!-- {"label":"§ 391","id":"NOR12093941","since":"1981-01-01"} -->
-
-**Urteile, Inhalt.**
-§ 391. (1) Das Schiedsgericht hat über den erhobenen Anspruch mit Urteil zu entscheiden. Über Klagen in Verfahrenskostensachen nach § 359 Abs. 2 und 4 entscheidet der Vorsitzende des Schiedsgerichtes ohne mündliche Verhandlung durch Beschluß.
-(2) Hält das Schiedsgericht den Anspruch für begründet, so hat es im Urteil tunlichst festzustellen:
-- 1. in Leistungssachen nach § 354 Z. 1 bis 3 den Betrag der Leistung und, wenn es sich um eine fortlaufende Leistung handelt, auch deren Beginn. Wird der Anspruch nur als dem Grunde nach zu Recht bestehend erkannt, so hat das Schiedsgericht im Urteil (§ 390 der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung) auch eine vorläufige Zahlung anzuordnen und deren Betrag festzusetzen; die vorläufigen Zahlungen sind nach der endgültigen Festsetzung der Leistung durch den Versicherungsträger auf diese anzurechnen;
-- 2. in Leistungssachen nach § 354 Z. 4 die Anzahl der festzustellenden Versicherungsmonate der Pensionsversicherung.
-(3) In Leistungssachen nach § 354 Z. 1 kann auch zu Leistungen verurteilt werden, die erst nach Erlassung des Urteiles fällig werden.
-(4) Wird eine Klage in einer Leistungssache nach § 354 Z. 2 abgewiesen, weil eine Verpflichtung zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung besteht, so ist im Urteil dem Kläger der Rückersatz der zu Unrecht empfangenen Leistung an den Beklagten aufzuerlegen.
-(5) Im Urteil ist die Frist festzusetzen, binnen der die auferlegte und schon fällige Leistung (vorläufige Zahlung) erfüllt werden muß. Diese Frist ist nach den Umständen des Falles und nach Billigkeit, höchstens jedoch im Ausmaß von vier Wochen zu bestimmen.
-
-## § 392
-<!-- {"label":"§ 392","id":"NOR12093942","since":"1956-01-01"} -->
-
-**Urteil, Verkündung und schriftliche Ausfertigung.**
-§ 392. (1) Das Urteil des Schiedsgerichtes ist, wenn möglich, gleich nach Schluß der Verhandlung zu verkünden. Die Verkündung ist von der Anwesenheit der Parteien unabhängig.
-(2) Das Urteil ist binnen zwei Wochen nach Verkündung oder, wenn es nicht verkündet wurde, binnen zwei Wochen nach der Fällung schriftlich an die Parteien auszufertigen. Gleichzeitig ist auch dem Bundesministerium für soziale Verwaltung und dem Hauptverband je eine schriftliche Ausfertigung des Urteiles zuzustellen.
-(3) Die schriftlichen Ausfertigungen des Urteiles müssen die Namen aller Mitglieder des Senates enthalten, die bei der Schöpfung des Urteiles mitgewirkt haben. Spruch und Begründung sind äußerlich zu sondern. Die Begründung hat eine gedrängte Darstellung des Sachverhaltes zu enthalten.
-(4) Die Urschrift des Urteiles ist vom Vorsitzenden und vom Schriftführer, sofern ein solcher der Verhandlung zugezogen war, zu unterschreiben und beim Akte des Schiedsgerichtes aufzubewahren.
-
-## § 393
-<!-- {"label":"§ 393","id":"NOR12093943","since":"1956-01-01"} -->
-
-**Beschlüsse.**
-§ 393. Alle Entscheidungen des Schiedsgerichtes, die nicht über den erhobenen Anspruch ergehen, erfolgen durch Beschluß.
-
-## § 394
-<!-- {"label":"§ 394","id":"NOR12093944","since":"1956-01-01"} -->
-
-**Rechtsmittelbelehrung.**
-§ 394. Den schriftlichen Ausfertigungen der Entscheidungen ist eine schriftliche Rechtsmittelbelehrung anzuschließen.
-
-## § 395
-<!-- {"label":"§ 395","id":"NOR12093945","since":"1956-01-01"} -->
-
-**Vollstreckung von Urteilen und Beschlüssen der Schiedsgerichte.**
-§ 395. (1) Zur Vollstreckung rechtskräftiger Urteile und Beschlüsse des Schiedsgerichtes und der vor dem Schiedsgericht abgeschlossenen Vergleiche sind die ordentlichen Gerichte berufen. Die Exekution ist bei dem hiefür nach den §§ 18 und 19 der Exekutionsordnung, RGBl. Nr. 79/1896, in der jeweils geltenden Fassung, zuständigen Gericht zu beantragen und nach deren Bestimmungen durchzuführen.
-(2) Auf Antrag einer Partei hat der Vorsitzende des Schiedsgerichtes die Vollstreckbarkeit des Exekutionstitels zu bestätigen.
-
-## § 396
-<!-- {"label":"§ 396","id":"NOR12093946","since":"1983-05-01"} -->
-
-**Anwendung der Zivilprozeßordnung und der Geschäftsordnung für die Gerichte I. und II. Instanz.**
-§ 396. (1) Soweit das Verfahren vor den Schiedsgerichten nicht durch Bestimmungen dieses Bundesgesetzes geregelt ist, sind ergänzend die im Verfahren vor den Bezirksgerichten geltenden Vorschriften der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, mit Ausnahme der Bestimmungen über das Ruhen des Verfahrens (§§ 168 bis 170), über die Gerichtsferien (§§ 222 bis 225), über die Möglichkeit der Abhaltung einer ersten Tagsatzung (§ 440 Abs. 1), über Urteile in Versäumnisfällen (§ 442), über das Mahnverfahren und über die Beschränkung der Berufungsgründe nach § 501 anzuwenden. Eine Partei, die ihren gewöhnlichen Aufenthalt nicht an dem Ort hat, an dem sich der Sitz des Schiedsgerichtes befindet, kann den Antrag auf Bewilligung der Verfahrenshilfe und Bestellung eines Vertreters zur Verfahrenshilfe bei dem Bezirksgericht ihres gewöhnlichen Aufenthaltes zu Protokoll erklären.
-(2) Soweit die Geschäftsführung der Schiedsgerichte nicht durch Bestimmungen dieses Bundesgesetzes geregelt ist, sind hierauf die Vorschriften der Geschäftsordnung für die Gerichte I. und II. Instanz (Geo.), BGBl. Nr. 264/1951, in der jeweils geltenden Fassung, sinngemäß anzuwenden.
-
-## § 397
-<!-- {"label":"§ 397","id":"NOR12093947","since":"1962-01-01"} -->
-
-**Kanzleigeschäfte der Schiedsgerichte.**
-§ 397. (1) Das für Zivilrechtssachen zuständige Landesgericht, in dessen Sprengel das Schiedsgericht seinen Sitz hat, hat dessen Kanzleigeschäfte zu besorgen. Die Kanzleigeschäfte des Schiedsgerichtes in Bregenz werden vom dortigen Bezirksgericht besorgt.
-(2) Dem Gericht, das die Kanzleigeschäfte besorgt, obliegt insbesondere die Übernahme der für das Schiedsgericht bestimmten Eingaben, die Ausfertigung und Zustellung der vom Schiedsgericht schriftlich hinausgegebenen Verfügungen, Beschlüsse und Urteile. Das Gericht hat ferner für die Verhandlungen des Schiedsgerichtes nach Tunlichkeit einen Schriftführer beizustellen.
-
-## § 398
-<!-- {"label":"§ 398","id":"NOR12093948","since":"1956-01-01"} -->
-
-**Aufsicht über die Schiedsgerichte.**
-§ 398. Die Aufsicht über das Schiedsgericht steht dem Präsidenten des Oberlandesgerichtes zu, in dessen Sprengel es seinen Sitz hat. Er kann in die Geschäftsführung des Schiedsgerichtes selbst oder durch einen Vertreter Einsicht nehmen. Wahrgenommene Unregelmäßigkeiten hat er, soweit dies im eigenen Wirkungskreise möglich ist, selbst abzustellen, sonst geeignete Anträge an das Bundesministerium für Justiz zu stellen.
-
-## § 399
-<!-- {"label":"§ 399","id":"NOR12093949","since":"1956-01-01"} -->
-
-**Kosten der Schiedsgerichte.**
-§ 399. (1) Alle den Schiedsgerichten aus ihrer Tätigkeit erwachsenden Kosten sind von den Trägern der Sozialversicherung zu tragen, soweit sie nicht nach § 407 einem anderen auferlegt werden. Hiezu gehört auch die von den Schiedsgerichten für die Besorgung der Kanzleigeschäfte (§ 397) zu leistende Vergütung. Diese ist vom Bundesministerium für Justiz nach Anhörung des Hauptverbandes festzusetzen; sie kann in einem Pauschbetrag bestimmt werden.
-(2) Zur vorläufigen Bestreitung der Kosten der Schiedsgerichte haben die Träger der Sozialversicherung den Schiedsgerichten einen entsprechenden Erlag zu erteilen. Die tatsächlich erwachsenen Kosten haben die ständigen Vorsitzenden der Schiedsgerichte auf die beteiligten Versicherungsträger nach dem Verhältnis der Zahl der Streitigkeiten, an denen diese beteiligt waren, vierteljährlich aufzuteilen. Die hienach zu leistenden Beträge sind von den Versicherungsträgern binnen vier Wochen nach Bekanntgabe zu leisten.
-
-## § 400
-<!-- {"label":"§ 400","id":"NOR12093950","since":"1962-01-01"} -->
-
-**4. UNTERABSCHNITT.**
-**Leistungsstreitverfahren zweiter Instanz.**
-**Berufung.**
-§ 400. (1) Gegen die Urteile der Schiedsgerichte findet die Berufung statt.
-(2) Die Berufung ist nur aus einem der folgenden Gründe zulässig:
-- 1. weil das Urteil wegen eines der im § 477 der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, bezeichneten Mängel nichtig ist. Der im § 477 Z. 6 der Zivilprozeßordnung bezeichnete Mangel liegt vor, wenn das Schiedsgericht über eine Sache entschieden hat, die im § 371 nicht aufgezählt ist;
-- 2. weil das Verfahren an einem Mangel leidet, der, ohne die Nichtigkeit zu bewirken, eine erschöpfende Erörterung und gründliche Beurteilung der Streitsache zu hindern geeignet war;
-- 3. weil dem Urteil in einem wesentlichen Punkt eine tatsächliche Voraussetzung zugrunde gelegt erscheint, die mit den Akten im Widerspruch steht;
-- 4. weil das Urteil auf einer unrichtigen rechtlichen Beurteilung der Sache beruht.
-
-## § 401
-<!-- {"label":"§ 401","id":"NOR12093951","since":"1983-05-01"} -->
-
-**Rekurs**
-§ 401. Beschlüsse des Schiedsgerichtes können mit Rekurs angefochten werden. Dies gilt nicht für Beschlüsse, gegen die nach den Bestimmungen der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, kein abgesondertes oder überhaupt kein Rechtsmittel zugelassen ist; gegen solche Beschlüsse ist ein Rechtsmittel unzulässig. Jedoch ist der § 517 der Zivilprozeßordnung nicht anzuwenden.
-
-## § 402
-<!-- {"label":"§ 402","id":"NOR12093952","since":"1956-01-01"} -->
-
-**Verfahren.**
-§ 402. (1) Über Berufungen gegen Urteile und über Rekurse gegen Beschlüsse der Schiedsgerichte entscheidet das Oberlandesgericht Wien.
-(2) Die Berufung ist beim Schiedsgericht, dessen Urteil angefochten wird, in zweifacher Ausfertigung binnen vier Wochen nach Zustellung des angefochtenen Urteiles einzubringen. Die Frist zur Erstattung der Berufungsmitteilung beträgt ebenfalls vier Wochen.
-(3) Der Rekurs ist beim Schiedsgericht, dessen Beschluß angefochten wird, in einer Ausfertigung binnen vier Wochen nach Zustellung des angefochtenen Beschlusses einzubringen.
-(4) Verspätet erhobene Berufungen sowie unzulässige oder verspätet erhobene Rekurse sind vom Schiedsgericht zurückzuweisen.
-(5) Das Oberlandesgericht Wien entscheidet über die im § 400 bezeichneten Berufungen und über die im § 401 bezeichneten Rekurse in nichtöffentlicher Sitzung und ohne vorhergehende mündliche Verhandlung. Es kann jedoch auch eine mündliche Berufungsverhandlung auf Antrag oder von Amts wegen anordnen, wenn dies im einzelnen Falle zur Entscheidung über die eingelegte Berufung erforderlich erscheint.
-(6) Je eine schriftliche Ausfertigung der Entscheidung des Oberlandesgerichtes Wien ist auch dem Bundesministerium für soziale Verwaltung und dem Hauptverband zuzustellen.
-(7) Gegen die Entscheidung des Oberlandesgerichtes Wien ist ein weiteres Rechtsmittel ausgeschlossen.
-
-## § 403
-<!-- {"label":"§ 403","id":"NOR12093953","since":"1956-01-01"} -->
-
-§ 403. (1) Auf das Verfahren über die im § 400 bezeichneten Berufungen finden, soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, die Vorschriften des Ersten Abschnittes des Vierten Teiles und des Fünften Teiles der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung sinngemäß Anwendung.
-(2) Auf das Verfahren über die im § 401 bezeichneten Rekurse finden, soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, die Vorschriften des Dritten Abschnittes des Vierten Teiles der Zivilprozeßordnung sinngemäß Anwendung.
-
-## § 404
-<!-- {"label":"§ 404","id":"NOR12093954","since":"1980-01-01"} -->
-
-**Gutachten des Oberlandesgerichtes Wien.**
-§ 404. (1) Das Oberlandesgericht Wien hat auf Antrag des Bundesministeriums für Justiz über Rechtsfragen von grundsätzlicher Bedeutung, die in rechtskräftigen Entscheidungen in Leistungssachen, ausgenommen in Streitigkeiten über Ersatzansprüche der Träger der Sozialhilfe, nach diesem oder einem anderen Sozialversicherungsgesetz verschieden entschieden worden sind, ein Gutachten zu beschließen.
-(2) Das Oberlandesgericht Wien beschließt das Gutachten in nichtöffentlicher Sitzung in einem Senat von fünf Richtern. Der Senat setzt sich zusammen aus dem Präsidenten oder Vizepräsidenten des Oberlandesgerichtes Wien als Vorsitzenden und vier Richtern, die Mitglieder von Senaten sein müssen, denen die Entscheidung über Berufungen gemäß § 400 und Rekurse gemäß § 401 übertragen ist.
-(3) Das Oberlandesgericht Wien hat je eine Ausfertigung der von ihm beschlossenen Gutachten den Bundesministerien für Justiz und für soziale Verwaltung zuzustellen. Das Bundesministerium für Justiz hat diese Gutachten im Amtsblatt der österreichischen Justizverwaltung zu veröffentlichen.
-
-## § 405
-<!-- {"label":"§ 405","id":"NOR12093955","since":"1956-01-01"} -->
-
-§ 405. Soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, hat das Oberlandesgericht Wien bei Ausübung der ihm in diesem Unterabschnitt übertragenen Aufgaben die für Oberlandesgerichte geltenden Vorschriften der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, anzuwenden.
-
-## § 406
-<!-- {"label":"§ 406","id":"NOR12093956","since":"1981-01-01"} -->
-
-**5. UNTERABSCHNITT.**
-**Gemeinsame Bestimmungen für das Leistungsstreitverfahren erster und zweiter Instanz.**
-**Kosten der Partei.**
-§ 406. (1) Im Verfahren in Leistungssachen nach § 354 Z. 1, 2 und 4 und in Verfahrenskostensachen nach § 359 Abs. 2 und 4 gelten hinsichtlich der Prozeßkosten folgende Vorschriften:
-- a) Die beklagte Partei hat die Kosten, die ihr durch das Verfahren erwachsen sind, ohne Rücksicht auf dessen Ausgang zu tragen. Das gleiche gilt für den Ersatz der Gebühren der Zeugen, Sachverständigen und Beisitzer;
-- b) ist der Kläger auf Anordnung des Schiedsgerichtes der Sozialversicherung oder des Oberlandesgerichtes Wien zur mündlichen Verhandlung oder auf Anordnung des Schiedsgerichtes beim ärztlichen Sachverständigen erschienen, so werden ihm auf Verlangen die notwendigen Barauslagen und der Entgang an Arbeitsverdienst, an Krankengeld oder an Leistungen nach dem Arbeitslosenversicherungsgesetz 1977. vergütet; sie können vergütet werden, wenn er ohne Anordnung zur mündlichen Verhandlung erschienen ist und das Schiedsgericht der Sozialversicherung oder das Oberlandesgericht Wien ausdrücklich feststellt, daß sein Erscheinen erforderlich war. Diese Kosten hat die beklagte Partei unabhängig vom Ausgang des Verfahrens zu tragen;
-- c) im übrigen hat das Schiedsgericht der Sozialversicherung oder das Oberlandesgericht Wien in seinem Beschluß, der die Streitsache für die Instanz vollständig erledigt, oder im Urteil nach Billigkeit zu bestimmen, ob und welche Kosten die unterliegende beklagte Partei dem Kläger zu ersetzen hat.
-(2) Im Verfahren in Leistungssachen nach § 354 Z. 3 sind hinsichtlich der Prozeßkosten die Vorschriften der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, anzuwenden.
-
-## § 407
-<!-- {"label":"§ 407","id":"NOR12093957","since":"1956-01-01"} -->
-
-§ 407. (1) Hat eine Partei oder deren Vertreter durch Mutwillen, Verschleppung oder Irreführung Verfahrenskosten veranlaßt, so kann sie das Schiedsgericht der Sozialversicherung (das Oberlandesgericht Wien) dieser Partei oder diesem Vertreter ohne Rücksicht darauf, daß sie nach sonstigen Vorschriften dieses Bundesgesetzes von einer anderen Partei zu tragen wären, ganz oder teilweise auferlegen.
-(2) Einem Zeugen oder Sachverständigen, der ohne genügenden Grund einer Ladung keine Folge leistet oder die Aussage oder die Abgabe des Gutachtens verweigert, hat das Schiedsgericht der Sozialversicherung (das Oberlandesgericht Wien) den Ersatz der durch diese Säumnis oder Weigerung verursachten Verfahrenskosten aufzuerlegen.
 
 ## § 410
 <!-- {"label":"§ 410","id":"NOR12093960","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
@@ -2170,7 +1871,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (2) Die Aufteilung dieser Jahresausgleichszahlung hat auf die Rechtsträger der genannten Krankenanstalten im Verhältnis ihrer Pflegetageverminderung und entsprechend den für sie gültigen Pflegegebührenersätzen zu erfolgen. Die Abwicklung der Jahresausgleichszahlung hat durch die Geschäftsstelle des Krankenanstalten-Zusammenarbeitsfonds zu erfolgen, und zwar auch für das Jahr vor dem Außerkrafttreten dieser Vereinbarung. Der für die Jahresausgleichszahlung erforderliche Betrag ist von allen Krankenversicherungsträgern im Verhältnis des Schlüssels gemäß Art. II Abs. 2 aufzubringen. Den dem Ausgleichsfonds der Krankenversicherungsträger angehörenden Krankenversicherungsträgern ist ihr Aufwand für die Jahresausgleichszahlung aus Mitteln der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes zu ersetzen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161084","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
+<!-- {"label":"Art. 5","id":"NOR12161096","since":"1987-01-01"} -->
 
 **Artikel V**
 **Schlußbestimmungen**
@@ -2190,7 +1891,7 @@ für das Jahr 1986 10,3 vH.
 (11) Bei der Anwendung der §§ 108a und 108d des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 21 sind als Aufwertungszahlen für die Jahre 1984 und 1985 die Richtzahlen für diese Jahre heranzuziehen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161092","since":"1986-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161095","since":"1987-01-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**

@@ -1486,6 +1486,12 @@ Sonntagsruhe und Gerichtsferien.
 
 § 222. Die Gerichtsferien dauern vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner.
 
+## § 223
+<!-- {"label":"§ 223","id":"NOR12020357","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+§ 223. (1) Während der Gerichtsferien werden nur in Ferialsachen Tagsatzungen abgehalten. In anderen Sachen dürfen nur erste Tagsatzungen abgehalten und die im § 239 bezeichneten Prozeßhandlungen vorgenommen werden; andere Tagsatzungen dürfen in solchen Sachen nur mit Zustimmung beider Parteien abgehalten werden.
+(2) Auf das Wiedereinsetzungsverfahren, das Verfahren zur Sicherung von Beweisen und das Exekutionsverfahren mit Einschluß der Verhandlung über die Meistbotverteilung haben die Gerichtsferien keinen Einfluß.
+
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12020358","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
