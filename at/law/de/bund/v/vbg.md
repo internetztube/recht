@@ -488,10 +488,9 @@ Anspruch auf Erholungsurlaub
 
 Ausmaß des Erholungsurlaubes
 § 27a. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr:
-- 1. 24 Werktage bei einem Dienstalter von weniger als zehn Jahren,
-- 2. 26 Werktage bei einem Dienstalter von zehn Jahren,
-- 3. 30 Werktage bei einem Dienstalter von 18 Jahren,
-- 4. 32 Werktage bei einem Dienstalter von 25 Jahren.
+- 1. 26 Werktage bei einem Dienstalter von weniger als 18 Jahren,
+- 2. 30 Werktage bei einem Dienstalter von 18 Jahren,
+- 3. 34 Werktage bei einem Dienstalter von 25 Jahren.
 (2) In dem Kalenderjahr, in dem das Dienstverhältnis als Vertragsbediensteter begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub.
 (3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes (§ 29b), so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer des Karenzurlaubes verkürzten Kalenderjahr entspricht.
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
