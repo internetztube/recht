@@ -312,11 +312,11 @@ Verjährung der Vollstreckbarkeit.
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12054012","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR12055226","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
 
-**II. Hauptstück.**
-**Besonderer Teil.**
-**Abgabenhinterziehung.**
+II. Hauptstück.
+Besonderer Teil.
+Abgabenhinterziehung.
 § 33. (1) Der Abgabenhinterziehung macht sich schuldig, wer vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Abgabenverkürzung bewirkt.
 (2) Der Abgabenhinterziehung macht sich weiters schuldig, wer vorsätzlich
 - a) unter Verletzung der Verpflichtung zur Abgabe von dem § 21 des Umsatzsteuergesetzes 1972 entsprechenden Voranmeldungen eine Verkürzung von Umsatzsteuer (Vorauszahlungen oder Gutschriften) oder
@@ -329,7 +329,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 - d) wenn Abgabengutschriften, die nicht bescheidmäßig festzusetzen sind, zu Unrecht oder zu hoch geltend gemacht wurden,
 - e) wenn eine Abgabe zu Unrecht erstattet oder vergütet oder eine außergewöhnliche Belastung zu Unrecht abgegolten wurde, oder
 - f) wenn auf einen Abgabenanspruch zu Unrecht ganz oder teilweise verzichtet oder eine Abgabenschuldigkeit zu Unrecht ganz oder teilweise nachgesehen wurde.
-(4) Der Abgabenhinterziehung macht sich ferner schuldig, wer vorsätzlich eine Abgabenverkürzung dadurch bewirkt, daß er Sachen, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies dem Finanzamt vor der anderweitigen Verwendung anzuzeigen.
+(4) Der Abgabenhinterziehung macht sich ferner schuldig, wer vorsätzlich eine Abgabenverkürzung dadurch bewirkt, daß er Sachen, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies der Abgabenbehörde vor der anderweitigen Verwendung anzuzeigen.
 (5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen.
 (6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer, so ist auf Verfall nach Maßgabe des § 17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
@@ -343,12 +343,14 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (4) Die fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet.
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR12054013","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR12055227","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
 
 Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.
-§ 35. (1) Des Schmuggels macht sich schuldig, wer eingangs- oder ausgangsabgabepflichtige Waren vorsätzlich dem Zollverfahren oder sonst der zollamtlichen Überwachung entzieht.
-(2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs. 1 zu erfüllen, vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht bewirkt, daß eine entstandene Eingangs- oder Ausgangsabgabenschuld nicht oder zu niedrig festgesetzt wird.
-(3) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich ferner schuldig, wer vorsätzlich eine Verkürzung einer solchen Abgabe dadurch bewirkt, daß er Waren, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies dem Zollamt vor der anderweitigen Verwendung anzuzeigen.
+§ 35. (1) Des Schmuggels macht sich schuldig, wer
+- a) eingangsabgabepflichtige Waren vorsätzlich vorschriftswidrig in das Zollgebiet oder aus einer Freizone oder einem Freilager in einen anderen Teil des Zollgebietes verbringt oder der zollamtlichen Überwachung entzieht oder
+- b) ausgangsabgabepflichtige Waren vorsätzlich ohne Abgabe einer Zollanmeldung aus dem Zollgebiet verbringt.
+(2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs. 1 zu erfüllen, vorsätzlich unter Verletzung einer zollrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Verkürzung von Eingangs- oder Ausgangsabgaben bewirkt. Die Abgabenverkürzung ist bewirkt, wenn eine entstandene Eingangs- oder Ausgangsabgabenschuld bei ihrer Entstehung nicht oder zu niedrig festgesetzt wird und in den Fällen des § 33 Abs. 3 lit. b bis f.
+(3) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich ferner schuldig, wer vorsätzlich eine Verkürzung einer solchen Abgabe dadurch bewirkt, daß er eingangs- oder ausgangsabgabepflichtige Waren entgegen einem Verbot oder einer Verpflichtung behandelt, verwendet oder verbraucht, und es unterläßt, dies dem Zollamt vorher anzuzeigen.
 (4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Waren entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des Regelzollsatzes der Präferenzzollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu einem Jahr zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
 
 ## Art. 1 § 36
@@ -405,17 +407,17 @@ Strafschärfung bei Rückfall.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
 ## Art. 1 § 44
-<!-- {"label":"Art. 1 § 44","id":"NOR12054017","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 44","id":"NOR12055228","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
 
 **Vorsätzliche Eingriffe in die Rechte des Alkoholmonopols, des Salzmonopols oder des Tabakmonopols**
-§ 44. (1) Des vorsätzlichen Eingriffes in Monopolrechte macht sich schuldig, wer zu seinem oder eines anderen Vorteil vorsätzlich
-- a) die in den Vorschriften über das Alkoholmonopol, das Salzmonopol oder das Tabakmonopol enthaltenen Gebote oder Verbote hinsichtlich der Erzeugung, Herstellung, Gewinnung, Bearbeitung, Verwendung, Verpfändung oder Veräußerung von Monopolgegenständen oder des Handels mit Monopolgegenständen verletzt; hievon ausgenommen ist der Handel mit den von der Monopolverwaltung in den Verkehr gebrachten Tabakerzeugnissen;
-- b) Monopolgegenstände (§ 17 Abs. 4) einem monopolrechtlichen Einfuhr- oder Ausfuhrverbot zuwider ein- oder ausführt.
+§44. (1) Des vorsätzlichen Eingriffes in Monopolrechte macht sich schuldig, wer zu seinem oder eines anderen Vorteil vorsätzlich
+- a) die in den Vorschriften über das Alkoholmonopol, das Salzmonopol oder das Tabakmonopol enthaltenen Gebote oder Verbote hinsichtlich der Erzeugung, Herstellung, Gewinnung, Bearbeitung, Verwendung, Verpfändung oder Veräußerung von Monopolgegenständen oder des Handels mit Monopolgegenständen verletzt; hievon ausgenommen ist der Handel mit Tabakerzeugnissen, für die Tabaksteuer entrichtet wurde oder die von der Tabaksteuer befreit sind;
+- b) Monopolgegenstände (§17 Abs.4) einem monopolrechtlichen Einfuhr- oder Ausfuhrverbot zuwider ein- oder ausführt.
 (2) Der vorsätzliche Eingriff in Monopolrechte wird mit einer Geldstrafe bis zum Einfachen der Bemessungsgrundlage geahndet. Die Bemessungsgrundlage ist zu errechnen:
 - a) bei vorsätzlichen Eingriffen in das Alkoholmonopol nach dem höchsten Verkaufspreis für unverarbeiteten Alkohol, berechnet nach der im Alkohol oder in einer alkoholhaltigen Ware enthaltenen Alkoholmenge,
 - b) bei vorsätzlichen Eingriffen in das Salzmonopol nach dem gemeinen Wert für Speisesalz,
-- c) bei vorsätzlichen Eingriffen in das Tabakmonopol für Monopolgegenstände, für die ein Inlandverschleißpreis festgesetzt ist, nach diesem, für andere Monopolgegenstände nach dem Inlandverschleißpreis der nach Beschaffenheit und Qualität am nächsten kommenden Monopolgegenstände und, wenn ein solcher Vergleich nicht möglich ist, nach dem gemeinen Wert.
-(3) Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
+- c) bei vorsätzlichen Eingriffen in das Tabakmonopol für Monopolgegenstände, für die ein Kleinverkaufspreis festgesetzt ist, nach diesem, für andere Monopolgegenstände nach dem Kleinverkaufspreis der nach Beschaffenheit und Qualität am nächsten kommenden Monopolgegenstände und, wenn ein solcher Vergleich nicht möglich ist, nach dem gemeinen Wert.
+(3) Auf Verfall ist nach Maßgabe des §17 zu erkennen; er umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 45
 <!-- {"label":"Art. 1 § 45","id":"NOR12054018","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -529,13 +531,6 @@ Gemeinsame Bestimmungen.
 (4) Wird der Finanzstrafbehörde gemäß § 203 die Einleitung der Voruntersuchung oder gemäß § 209 Abs. 2 die Einleitung des Strafverfahrens wegen eines Finanzvergehens mitgeteilt, so hat sie ein wegen desselben Finanzvergehens anhängiges verwaltungsbehördliches Finanzstrafverfahren vorläufig einzustellen; ist bereits der Strafvollzug eingeleitet, so ist er zu unterbrechen.
 (5) Wird das gerichtliche Verfahren rechtskräftig durch eine Entscheidung, die auf der Ablehnung der Zuständigkeit beruht (Unzuständigkeitsentscheidung), beendet, so hat die Finanzstrafbehörde das Finanzstrafverfahren fortzusetzen; einer Bestrafung darf aber kein höherer strafbestimmender Wertbetrag zugrunde gelegt werden, als er der finanzstrafbehördlichen Zuständigkeit entspricht. Der unterbrochene Strafvollzug ist fortzusetzen.
 (6) Wird das gerichtliche Verfahren anders als durch Unzuständigkeitsentscheidung rechtskräftig beendet, so hat die Finanzstrafbehörde ihr Verfahren und den Strafvollzug endgültig einzustellen und eine bereits ergangene Entscheidung außer Kraft zu setzen. Eine bereits vollstreckte Strafe hat das Gericht auf die gerichtliche Strafe wegen des Finanzvergehens anzurechnen.
-
-## Art. 1 § 55
-<!-- {"label":"Art. 1 § 55","id":"NOR12043086","since":"1976-01-01"} -->
-
-Voraussetzung für die Durchführung der mündlichen Verhandlung
-und der Hauptverhandlung.
-§ 55. Im Strafverfahren wegen Hinterziehung oder wegen fahrlässiger Verkürzung von veranlagten Abgaben vom Einkommen oder vom Vermögen, von Gewerbesteuer (mit Ausnahme der Lohnsummensteuer), von Umsatzsteuer oder von Abgabe von alkoholischen Getränken darf, soweit es sich um ein verwaltungsbehördliches Finanzstrafverfahren handelt, die mündliche Verhandlung, soweit es sich um ein gerichtliches Finanzstrafverfahren handelt, die Hauptverhandlung erst durchgeführt werden, wenn das Ergebnis der rechtskräftigen endgültigen Abgabenfestsetzung für den Zeitraum vorliegt, den die strafbare Tat betrifft.
 
 ## Art. 1 § 56
 <!-- {"label":"Art. 1 § 56","id":"NOR12043087","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -1691,6 +1686,45 @@ Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie d
 
 § 194. (1) Wird zum Nachteil des Geschädigten das Finanzstrafverfahren wiederaufgenommen, so ist die Erklärung nach § 190 Abs. 2 oder die Zahlung der anerkannten Entschädigung bis zur rechtskräftigen Beendigung des wiederaufgenommenen Strafverfahrens aufzuschieben. Hievon hat die Finanzprokuratur den Geschädigten in Kenntnis zu setzen. Vor Eintritt der Rechtskraft der Entscheidung im wiederaufgenommenen Strafverfahren kann der Entschädigungsanspruch nicht durch Klage geltend gemacht werden. Ist ein solcher Rechtsstreit bereits anhängig, so hat das Gericht (§ 192) das Verfahren zu unterbrechen.
 (2) Nach Rechtskraft der Entscheidung im wiederaufgenommenen Strafverfahren sind die nach Abs. 1 aufgeschobenen Rechtshandlungen nachzuholen, das unterbrochene Gerichtsverfahren aufzunehmen oder bereits geleistete Entschädigungsbeträge zurückzufordern, es sei denn, daß der Geschädigte diese Beträge gutgläubig verbraucht hat.
+
+## Art. 1 § 194a
+<!-- {"label":"Art. 1 § 194a","id":"NOR12055229","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+
+XV. Hauptstück
+Finanzstrafregister
+§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt für den 1. Bezirk in Wien als Finanzstrafbehörde erster Instanz für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
+
+## Art. 1 § 194b
+<!-- {"label":"Art. 1 § 194b","id":"NOR12055230","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+
+§ 194b. (1) In das Finanzstrafregister sind aufzunehmen:
+- - die persönlichen Daten des Beschuldigten, das sind Namen, frühere Namen und Aliasnamen, Titel, Anschrift, Geburtsdatum und -ort, Staatsangehörigkeit, Geschlecht, Beruf bzw. Tätigkeit, Sozialversicherungsnummer,
+- - die Daten des Finanzvergehens,
+- - die Daten der Verfahrenseinleitung, der Abtretung an eine andere Finanzstrafbehörde und der Anzeige an die Staatsanwaltschaft,
+- - die Daten der das Strafverfahren abschließenden Entscheidung,
+- - die Daten des Strafvollzuges und der Ausübung des Gnadenrechts,
+- - das Datum des Tilgungseintritts.
+(2) Die Finanzstrafbehörden haben die nach Abs. 1 erforderlichen Daten der von ihnen geführten Verfahren laufend dem Finanzstrafregister zu übermitteln.
+(3) Vor Beginn der Führung des Finanzstrafregisters (§ 194e Abs. 1) angefallene Daten nach Abs. 1 sind nur dann in das Finanzstrafregister aufzunehmen, wenn zu diesem Zeitpunkt die ab der Rechtskraft der Strafentscheidung zu berechnenden Tilgungsfristen nach § 186 Abs. 3 und 4 noch nicht abgelaufen sind.
+
+## Art. 1 § 194c
+<!-- {"label":"Art. 1 § 194c","id":"NOR12055231","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+
+§ 194c. (1) Unrichtige, unrichtig gewordene sowie unzulässig aufgenommene Daten sind auf Antrag der Person, deren Daten erfaßt sind, oder von Amts wegen nach den näheren Bestimmungen des Datenschutzgesetzes zu berichtigen oder zu löschen.
+(2) Die erfaßten Daten sind spätestens zwei Jahre nach rechtskräftiger Einstellung des Strafverfahrens, nach Eintritt der Tilgung oder nach Kenntnis des Todes der Person zu löschen.
+
+## Art. 1 § 194d
+<!-- {"label":"Art. 1 § 194d","id":"NOR12055232","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+
+§194d. (1) Auskünfte aus dem Finanzstrafregister sind für finanzstrafrechtliche Zwecke allen Finanzstrafbehörden, Strafgerichten und Staatsanwaltschaften sowie dem Bundesministerium für Finanzen zu erteilen. Nur der zuständigen Finanzstrafbehörde und dem Bundesministerium für Finanzen sind auch Auskünfte zu erteilen, wenn eine Bestrafung bereits getilgt ist oder solange Daten nur über die Einleitung eines Finanzstrafverfahrens wegen Verdachts einer Finanzordnungswidrigkeit erfaßt sind.
+(2) Anderen inländischen Stellen sind über rechtskräftige, noch nicht getilgte Bestrafungen Auskünfte zu erteilen, sofern eine gesetzliche Verpflichtung zur Auskunftserteilung besteht oder die Stellen Gesetze zu vollziehen haben, die an eine Bestrafung wegen eines Finanzvergehens Rechtsfolgen knüpfen. Ausländischen Stellen dürfen Auskünfte über die Daten von Bestraften und von Finanzvergehen nur insoweit erteilt werden, als diesen Stellen Amtshilfe gewährt werden kann.
+(3) Das Auskunftsrecht der Person, deren Daten erfaßt sind, richtet sich nach den für Betroffene geltenden Bestimmungen des Datenschutzgesetzes.
+
+## Art. 1 § 194e
+<!-- {"label":"Art. 1 § 194e","id":"NOR12055233","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+
+§ 194e. (1) Das Finanzstrafregister ist automationsunterstützt zu führen. Der Bundesminister für Finanzen hat den Beginn der Führung nach den technisch-organisatorischen Gegebenheiten mit Verordnung festzulegen.
+(2) Bei der Führung des Finanzstrafregisters ist das Bundesrechenamt im Umfang des § 2 Abs. 2 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, als Dienstleister heranzuziehen. Das Bundesrechenamt hat den Finanzstrafbehörden und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
 
 ## Art. 1 § 195
 <!-- {"label":"Art. 1 § 195","id":"NOR12043225","since":"1959-01-01"} -->
