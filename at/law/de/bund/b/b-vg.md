@@ -81,7 +81,7 @@ Artikel 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihr
 (4) Österreichische Staatsbürgerinnen können freiwillig Dienst im Bundesheer als Soldatinnen leisten und haben das Recht, diesen Dienst zu beenden.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40045735","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 10","id":"NOR40058770","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -122,7 +122,7 @@ Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 (6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40046306","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 11","id":"NOR40060448","since":"2005-01-01","amended_by":"BGBl. I Nr. 118/2004"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft;
@@ -131,7 +131,8 @@ Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in
 - 4. Straßenpolizei;
 - 5. Assanierung;
 - 6. Binnenschifffahrt hinsichtlich der Schifffahrtskonzessionen, Schifffahrtsanlagen und Zwangsrechte an solchen Anlagen, soweit sie sich nicht auf die Donau, den Bodensee, den Neusiedlersee und auf Grenzstrecken sonstiger Grenzgewässer bezieht; Strom- und Schifffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer;
-- 7. Umweltverträglichkeitsprüfung für Vorhaben, bei denen mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist; soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, Genehmigung solcher Vorhaben.
+- 7. Umweltverträglichkeitsprüfung für Vorhaben, bei denen mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist; soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, Genehmigung solcher Vorhaben;
+- 8. Tierschutz, soweit er nicht nach anderen Bestimmungen in Gesetzgebung Bundessache ist, jedoch mit Ausnahme der Ausübung der Jagd oder der Fischerei.
 (2) Soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, werden das Verwaltungsverfahren, die allgemeinen Bestimmungen des Verwaltungsstrafrechtes, das Verwaltungsstrafverfahren und die Verwaltungsvollstreckung auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, insbesondere auch in den Angelegenheiten des Abgabenwesens, durch Bundesgesetz geregelt; abweichende Regelungen können in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen nur dann getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind.
 (3) Die Durchführungsverordnungen zu den nach den Abs. 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen. Die Art der Kundmachung von Durchführungsverordnungen, zu deren Erlassung die Länder in den Angelegenheiten des Abs. 1 Z 4 und 6 bundesgesetzlich ermächtigt werden, kann durch Bundesgesetz geregelt werden.
 (4) Die Handhabung der gemäß Abs. 2 ergehenden Gesetze und der hiezu erlassenen Durchführungsverordnungen steht dem Bund oder den Ländern zu, je nachdem, ob die den Gegenstand des Verfahrens bildende Angelegenheit der Vollziehung nach Bundes- oder Landessache ist.
@@ -139,7 +140,7 @@ Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in
 (6) Soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, werden auch das Bürgerbeteiligungsverfahren für bundesgesetzlich zu bestimmende Vorhaben, die Beteiligung an den einem Bürgerbeteiligungsverfahren nachfolgenden Verwaltungsverfahren und die Berücksichtigung der Ergebnisse des Bürgerbeteiligungsverfahrens bei der Erteilung der für die betroffenen Vorhaben erforderlichen Genehmigungen sowie die Genehmigung der in Art. 10 Abs. 1 Z 9 genannten Vorhaben durch Bundesgesetz geregelt. Für die Vollziehung dieser Vorschriften gilt Abs. 4.
 (7) In den Angelegenheiten des Abs. 1 Z 7 steht nach Erschöpfung des Instanzenzuges im Bereich der Vollziehung jedes Landes die Entscheidung dem unabhängigen Umweltsenat zu. Dieser ist im Übrigen sachlich in Betracht kommende Oberbehörde im Sinne der das Verwaltungsverfahren regelnden Vorschriften. Der unabhängige Umweltsenat besteht aus dem Vorsitzenden, Richtern und anderen rechtskundigen Mitgliedern und wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren des Senates werden durch Bundesgesetz geregelt. Seine Entscheidungen unterliegen nicht der Aufhebung oder Abänderung im Instanzenzug; die Beschwerde an den Verwaltungsgerichtshof ist zulässig.
 (8) Erstreckt sich ein Vorhaben gemäß Abs. 1 Z 7 auf das Gebiet mehrerer Länder, so haben die Landesinstanzen einvernehmlich vorzugehen. Wird eine einvernehmliche Entscheidung nicht innerhalb der bundesgesetzlich festzusetzenden Frist erlassen, so geht die Zuständigkeit auf Antrag einer Landesinstanz oder einer an der Sache beteiligten Partei auf den unabhängigen Umweltsenat über.
-(9) In den in Abs. 1 Z 7 genannten Angelegenheiten stehen der Bundesregierung und den einzelnen Bundesministern gegenüber der Landesregierung die folgenden Befugnisse zu:
+(9) In den in Abs. 1 Z 7 und 8 genannten Angelegenheiten stehen der Bundesregierung und den einzelnen Bundesministern gegenüber der Landesregierung die folgenden Befugnisse zu:
 - 1. die Befugnis, durch Bundesorgane in die Akten der Landesbehörden Einsicht zu nehmen;
 - 2. die Befugnis, die Übermittlung von Berichten über die Vollziehung der vom Bund erlassenen Gesetze und Verordnungen zu verlangen;
 - 3. die Befugnis, alle für die Vorbereitung der Erlassung von Gesetzen und Verordnungen durch den Bund notwendigen Auskünfte über die Vollziehung zu verlangen;
@@ -1682,7 +1683,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40066726","since":"2004-12-31","amended_by":"BGBl. I Nr. 81/2005"} -->
+<!-- {"label":"Art. 151","id":"NOR40066728","since":"2005-01-01","amended_by":"BGBl. I Nr. 81/2005"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
