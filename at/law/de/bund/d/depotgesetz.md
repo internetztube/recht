@@ -210,19 +210,6 @@ Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder z
 - b) an einer Sammelurkunde, die nach den Ausgabebedingungen Schuldverschreibungen oder Investmentzertifikate vertritt, und
 - c) an einer Bundesschuldbuchforderung.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR12028078","since":"1988-01-01"} -->
-
-VI. ABSCHNITT
-§ 25. Depotprüfung. Depotprüfer
-(Anm.: Aufgehoben durch Abschn. II Z 10, BGBl. Nr. 650/1987).
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12028079","since":"1988-01-01"} -->
-
-§ 26. Verschwiegenheitspflicht
-(Anm.: Aufgehoben durch Abschn. II Z 10, BGBl. Nr. 650/1987). Nr. 650/1987).
-
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12028080","since":"1970-01-01"} -->
 
