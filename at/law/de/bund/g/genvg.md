@@ -36,11 +36,11 @@ language_status: "official"
 § 3. Der Verschmelzungsvertrag bedarf der Schriftform.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12035611","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 4","id":"NOR12036752","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 4. (1) Der Vorstand jeder Genossenschaft hat die Verschmelzung zur Eintragung in das Firmenbuch des Sitzes seiner Genossenschaft anzumelden.
 (2) Der Anmeldung sind der Verschmelzungsvertrag, das Gutachten des Revisors und die Niederschriften der Verschmelzungsbeschlüsse in Ausfertigung oder öffentlich beglaubigter Abschrift sowie, wenn die Verschmelzung der behördlichen Genehmigung bedarf, die Genehmigungsurkunde beizufügen.
-(3) Der Anmeldung zum Firmenbuch des Sitzes der übertragenden Genossenschaft ist ferner eine Bilanz der übertragenden Genossenschaft beizufügen, die für einen höchstens sechs Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist (Schlußbilanz). Die Schlußbilanz braucht nicht bekanntgemacht zu werden.
+(3) Der Anmeldung zum Firmenbuch des Sitzes der übertragenden Genossenschaft ist ferner eine Bilanz der übertragenden Genossenschaft beizufügen, die für einen höchstens neun Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist (Schlußbilanz). Die Schlußbilanz braucht nicht bekanntgemacht zu werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12035612","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -49,9 +49,9 @@ language_status: "official"
 (2) Das Gericht des Sitzes der übertragenden Genossenschaft hat von Amts wegen die bei ihm aufbewahrten Urkunden und sonstige Schriftstücke nach der Eintragung der Verschmelzung dem Gericht des Sitzes der übernehmenden Genossenschaft zur Aufbewahrung zu übersenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12032182","since":"1980-06-11"} -->
+<!-- {"label":"§ 6","id":"NOR12036753","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
-§ 6. Für den Gläubigerschutz und für die Wertansätze in den Jahresbilanzen der übernehmenden Genossenschaft gelten die §§ 227 und 228 Abs. 1 des Aktiengesetzes 1965 sinngemäß.
+§ 6. Für den Gläubigerschutz gilt § 227 des Aktiengesetzes 1965 in der jeweils geltenden Fassung sinngemäß.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12035613","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
