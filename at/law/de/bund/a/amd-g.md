@@ -764,11 +764,12 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40019543","since":"2001-08-01"} -->
+<!-- {"label":"§ 69","id":"NOR40042680","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **In-Kraft-Treten**
 §69. (1) Dieses Bundesgesetz tritt mit 1.August 2001 in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Bundesgesetz, mit dem Bestimmungen über den Kabel- und Satellitenrundfunk erlassen werden, BGBl.I Nr.42/1997 in der Fassung BGBl.I Nr.32/2001, außer Kraft.
+(3) §22 samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 tritt mit 1.Juli 2003 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40019544","since":"2001-08-01"} -->
