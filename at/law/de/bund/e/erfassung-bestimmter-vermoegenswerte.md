@@ -25,10 +25,10 @@ language_status: "official"
 § 2. Eine ausländische juristische Person im Sinne dieses Bundesgesetzes ist jede Personen- oder Vermögensverbindung, die im Zeitpunkt einer Maßnahme nach § 1 ihrem Sitz außerhalb des Gebietes der Republik Österreich gehabt hat und nach dem am Ort ihres Sitzes geltenden Recht im eigenen Namen Rechte und Pflichten erwerben konnte.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40220791","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 3","id":"NOR40220792","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 3. (1) Wer im § 1 genannte Vermögenswerte verwahrt, verwaltet, besitzt, nutzt oder auf Grund welchen Titels immer in seiner Verfügungsmacht hat oder wer auf Grund eines unregelmäßigen Verwahrungsvertrages Schuldner solcher Vermögenswerte ist, hat diese innerhalb von sechs Monaten nach dem Inkrafttreten dieses Bundesgesetzes beim Bundesministerium für Finanzen anzumelden.
-(2) Von der Pflicht zur Anmeldung gemäß Abs. 1 ausgenommen sind die nach dem Verwaltergesetz, BGBl. Nr. 100/1953, bestellten öffentlichen Verwalter hinsichtlich der unter ihrer Verwaltung stehenden Vermögenswerte sowie Banken hinsichtlich derjenigen Vermögenswerte, die sie für einen öffentlichen Verwalter verwahren.
+(2) Von der Pflicht zur Anmeldung gemäß Abs. 1 ausgenommen sind die nach dem Verwaltergesetz, BGBl. Nr. 100/1953, bestellten öffentlichen Verwalter hinsichtlich der unter ihrer Verwaltung stehenden Vermögenswerte sowie Kreditinstitute hinsichtlich derjenigen Vermögenswerte, die sie für einen öffentlichen Verwalter verwahren.
 (3) Eine Anmeldung ist auch dann zu erstatten, wenn Zweifel über die Anmeldepflicht bestehen. Die Gründe hiefür sind in der Anmeldung anzugeben.
 (4) Zur Anmeldung ist berechtigt, wer das Vorhandensein von Vermögenswerten, deren Verbleib und ein ihm an diesen zustehendes Recht bescheinigt; dieses Recht zur Anmeldung erlischt mit dem Ablauf von zehn Jahren nach dem Inkrafttreten dieses Bundesgesetzes.
 
