@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12116501","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40007779","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -39,10 +39,11 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 - 7. für Leistungen gemäß Art. XXI des Karenzurlaubserweiterungsgesetzes BGBl. Nr. 408/1990,
 - 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß § 48 Abs. 6 des Arbeitsmarktservicegesetzes,
 - 9. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 4,
-- 10. für Leistungen nach dem Karenzgeldgesetz.
+- 10. für Leistungen nach dem Karenzgeldgesetz,
 - 11. für Aufwendungen des Bundesministers für Arbeit und Soziales gemäß § 59 des Arbeitsmarktservicegesetzes bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
-- 12. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, und
-- 13. für Überweisungen an den Ausgleichsfonds der Träger der Pensionsversicherung gemäß § 6 Abs. 8.
+- 12. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957,
+- 13. für Überweisungen an den Ausgleichsfonds der Träger der Pensionsversicherung gemäß § 6 Abs. 8 und
+- 14. für Zwecke der Budgetkapitel 63 und/oder 64 gemäß § 6 Abs. 7.
 (3) Beihilfen nach dem Arbeitsmarktförderungsgesetz, ausgenommen gemäß § 51a, und Beihilfen nach dem Arbeitsmarktservicegesetz können aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 vorgesehenen Aufwand bedeckt werden.
 
 ## § 2
@@ -126,17 +127,17 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales hat den Sicherungsbeitrag frühestens ab dem Jahr 2001 durch Verordnung so anzupassen, daß absehbar ein ausgeglichenes Verhältnis zwischen dem Aufkommen an Sicherungsbeiträgen und dem entsprechenden Aufwand hergestellt wird. Die Anpassung kann sich über einen mehrjährigen Zeitraum erstrecken.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12112690","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40007780","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-Sonstige Beiträge und Überweisungen
-§ 6. (1) Der Beitrag gemäß § 1 Abs. 1 Z 2 ist jährlich in Höhe von 2 500 Millionen Schilling zu leisten. Dieser Betrag ist jährlich, beginnend mit dem Beitrag für 2000, entsprechend dem vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index zu erhöhen. Basis für die Anpassung ist der Gesamtindex für 1993. Die Erhöhung des genannten Betrages erfolgt jeweils in dem Verhältnis, in dem der Gesamtindex des vorangegangenen Jahres den Gesamtindex des Jahres 1993 übersteigt.
+**Sonstige Beiträge und Überweisungen**
+§ 6. (1) Der Beitrag gemäß § 1 Abs. 1 Z 2 ist jährlich in Höhe von 2 500 Millionen Schilling zu leisten. Dieser Betrag ist jährlich, beginnend mit dem Beitrag für 2001, entsprechend dem vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index zu erhöhen. Basis für die Anpassung ist der Gesamtindex für 1993. Die Erhöhung des genannten Betrages erfolgt jeweils in dem Verhältnis, in dem der Gesamtindex des vorangegangenen Jahres den Gesamtindex des Jahres 1993 übersteigt.
 (2) Für den Beitrag gemäß § 1 Abs. 1 Z 3 gelten hinsichtlich Höhe, Fälligkeit und Abrechnung die Bestimmungen des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376.
 (3) Der Beitrag gemäß § 1 Abs. 1 Z 4 ist, soweit es die Vermögenslage des Arbeitsmarktservice unter Hinzurechnung der Kreditaufnahmemöglichkeiten gemäß § 48 des Arbeitsmarktservicegesetzes zuläßt, zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, wie in einem Kalenderjahr die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 9, die Einnahmen gemäß § 1 Abs. 1, ausgenommen Z 4, übersteigen.
 (4) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 9 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, wie in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 Z 1, ausgenommen Z 4, die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 9, übersteigen.
 (5) Für den Beitrag gemäß § 1 Abs. 1 Z 5 gelten hinsichtlich der Höhe, Fälligkeit und Abrechnung die Bestimmungen des Karenzgeldgesetzes.
 (6) Die Gemeinden haben ein Drittel der Ausgaben für die Sondernotstandshilfe (Leistungsaufwand inklusive Sozialversicherungsbeitrag), die an Mütter und Väter in der jeweiligen Gemeinde ausbezahlt wird, zu tragen. Die Überweisung hat im nachhinein auf Grund der Vorschreibung des Arbeitsmarktservice quartalsweise binnen zwei Wochen zu erfolgen. Wird die Vorschreibung binnen 14 Tagen von der Gemeinde nicht bestritten, so ist die Vorschreibung ein vollstreckbarer Titel. Für die Abrechnung sind zwei Stichtage pro Jahr festzulegen. Wird die Vorschreibung von der Gemeinde bestritten, hat die regionale Geschäftsstelle des Arbeitsmarktservice einen Bescheid zu erlassen. Gegen diesen Bescheid kann die Gemeinde Berufung an den Landeshauptmann erheben, worin sie auch die mangelnde Voraussetzung für die Gewährung der Sondernotstandshilfe wegen Vorliegen einer geeigneten Unterbringungsmöglichkeit für das Kind geltend machen kann. Dieser entscheidet endgültig. In diesem Verfahren kommt der Landesgeschäftsstelle des Arbeitsmarktservice Parteistellung und das Recht der Beschwerde an den Verwaltungs- und den Verfassungsgerichtshof zu. Die näheren Regelungen über die Abwicklung der Vorschreibung und Überweisung hat der Bundesminister für Arbeit und Soziales durch Verordnung festzulegen.
-(7) Das Arbeitsmarktservice hat im Jahre 1995 aus der Gebarung Arbeitsmarktpolitik 871 Millionen Schilling an den Bund zu überweisen. Zu diesem Zweck sind am 1. Juli und 1. Oktober je 300 Millionen Schilling und am 1. Dezember 271 Millionen Schilling zu überweisen.
-(8) Das Arbeitsmarktservice hat jährlich 4 900 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den beim Hauptverband der Sozialversicherungsträger eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zu überweisen. Für die Überweisung im Jahre 1996 ist auch der mit Ende des Jahres 1995 in der Höhe von 939 Millionen Schilling beim Arbeitsmarktservice entstandene Überschuß heranzuziehen. Das Arbeitsmarktservice hat überdies im Jahr 1998 2 048 Millionen Schilling und im Jahr 1999 2 818 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den Ausgleichsfonds der Träger der Pensionsversicherung zu überweisen.
+(7) Das Arbeitsmarktservice hat im Jahre 1995 aus der Gebarung Arbeitsmarktpolitik 871 Millionen Schilling an den Bund zu überweisen. Zu diesem Zweck sind am 1. Juli und 1. Oktober je 300 Millionen Schilling und am 1. Dezember 271 Millionen Schilling zu überweisen. Das Arbeitsmarktservice hat überdies bei einem entsprechenden Auftrag des Bundesministers für Wirtschaft und Arbeit im Jahr 2000 aus der Gebarung Arbeitsmarktpolitik Mittel in einem solchen Ausmaß an den Bund für Zwecke der Budgetkapitel 63 und/oder 64 zu überweisen, als sich gegenüber dem Bundesvoranschlag 2000 ein positiver Saldo ergibt.
+(8) Das Arbeitsmarktservice hat jährlich 4 900 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den beim Hauptverband der Sozialversicherungsträger eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zu überweisen. Für die Überweisung im Jahre 1996 ist auch der mit Ende des Jahres 1995 in der Höhe von 939 Millionen Schilling beim Arbeitsmarktservice entstandene Überschuß heranzuziehen. Das Arbeitsmarktservice hat überdies im Jahr 1998 2 048 Millionen Schilling und im Jahr 1999 2 818 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den Ausgleichsfonds der Träger der Pensionsversicherung zu überweisen. Das Arbeitsmarktservice hat überdies bis zum 1. Oktober 2000 3 100 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zu überweisen.
 (9) Wenn in einem Jahr durch die Überweisung gemäß Absatz 8 ein Abgang in der Gebarung Arbeitsmarktpolitik entsteht, ist er vom Bund zu tragen.
 
 ## § 7
