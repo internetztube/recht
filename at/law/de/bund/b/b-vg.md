@@ -1483,8 +1483,7 @@ Art. 148j. Nähere Bestimmungen zur Ausführung dieses Hauptstückes sind bundes
 Achtes Hauptstück
 Schlußbestimmungen.
 Artikel 149. (1) Neben diesem Gesetz haben im Sinne des Artikels 44, Absatz 1, unter Berücksichtigung der durch dieses Gesetz bedingten Änderungen als Verfassungsgesetze zu gelten:
-Staatsgrundgesetz vom 21. Dezember 1867, R. G. Bl. Nr. 142, über die allgemeinen Rechte der Staatsbürger für die im Reichsrate vertretenen Königreiche und Länder;
-Gesetz vom 27. Oktober 1862, R. G. Bl. Nr. 87, zum Schutze der persönlichen Freiheit;
+Staatsgrundgesetz vom 21. Dezember 1867, R. G. Bl. Nr. 142, über die allgemeinen Rechte der Staatsbürger für die im Reichsrate vertretenen Königreiche und Länder (Anm.: Art. 8 aufgehoben durch Art. 8, BGBl. Nr. 684/1988);
 Gesetz vom 27. Oktober 1862, R. G. Bl. Nr. 88, zum Schutze des Hausrechtes;
 Beschluß der Provisorischen Nationalversammlung vom 30. Oktober 1918, St. G. Bl. Nr. 3;
 Gesetz vom 3. April 1919, St. G. Bl. Nr. 209, betreffend die Landesverweisung und die Übernahme des Vermögens des Hauses Habsburg-Lothringen;
