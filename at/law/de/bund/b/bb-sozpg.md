@@ -114,7 +114,7 @@ Pensionsbeiträge, auf die verzichtet wurde, gelten bei der Anwendung bundesgese
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40010765","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40014023","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 13. (1) Der Gesetzestitel und § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten mit 1. Jänner 1998 in Kraft.
@@ -122,6 +122,9 @@ Pensionsbeiträge, auf die verzichtet wurde, gelten bei der Anwendung bundesgese
 - 1. § 3 samt Überschrift mit 30. Dezember 1997,
 - 2. § 9 samt Überschrift mit 18. August 1999.
 (3) § 2 Abs. 1 und § 14 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 sowie die Aufhebung des § 6 zweiter Satz durch das Bundesgesetz BGBl. I Nr. 95/2000 treten mit 1. Oktober 2000 in Kraft.
+(4) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
+- 1. § 4 Abs. 2 Z 2 mit 1. Jänner 2001,
+- 2. § 3 Abs. 1 mit 1. Jänner 2002.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40010766","since":"2000-10-01","amended_by":"BGBl. I Nr. 95/2000"} -->
