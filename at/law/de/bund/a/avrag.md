@@ -253,7 +253,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40014852","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40022540","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -267,6 +267,7 @@ begründet ist.
 - 8. § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
 - 9. § 15 Abs. 3 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft und gilt für die Kündigung durch den Arbeitgeber, die nach dem 30. Juni 2000 ausgesprochen wird.
 - 10. § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 tritt mit 1. Jänner 2001 in Kraft.
+- 11. § 7b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
