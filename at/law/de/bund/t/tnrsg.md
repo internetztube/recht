@@ -205,14 +205,13 @@ versehen werden.
 (3) In ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffverkehrs sind in ausreichendem Maße Nichtraucherzonen einzurichten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40021270","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40059202","since":"2004-12-31","amended_by":"BGBl. I Nr. 167/2004"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
 - 1. Tabakerzeugnisse entgegen § 2 in Verkehr bringt,
 - 2. gegen die Meldepflicht gemäß § 8 verstößt oder
-- 3. entgegen § 11 Werbung betreibt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
+- 3. entgegen § 11 Werbung oder Sponsoring betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
 (2) Tabakerzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen, es sei denn, es ist gewährleistet, daß sie nicht unter Verletzung der Bestimmungen dieses Bundesgesetzes und seiner Verordnungen in Verkehr gebracht werden.
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, daß der Hersteller oder Importeur von Tabakerzeugnissen die Vorschriften der §§ 3 bis 7 oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
 
@@ -228,10 +227,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 16. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Union verweist, sind deren Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12138759","since":"1995-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40059204","since":"2004-12-31","amended_by":"BGBl. I Nr. 167/2004"} -->
 
-§ 17. (1) § 13 Abs. 2 letzter Satz tritt mit 1. September 1995 in Kraft.
-(2) Die Beschränkungen des § 11 Abs. 5 gelten bis zum 1. Jänner 2000 nicht für Namen und Symbole von Tabakprodukten, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits für Vereine in Verwendung stehen.
+§ 17. (1) Die Bestimmungen der § 1 Z 11, § 2 Abs. 2 und 3, § 13 und § 13a treten mit 1. Jänner 2005 in Kraft.
+(2) Die Bestimmungen der § 1 Z 7 und 7a sowie § 11 treten mit 31. Juli 2005 in Kraft.
+(3) Die Bestimmung des § 14a tritt mit 1. Jänner 2007 in Kraft.
+(4) Die Bestimmungen des § 11 Abs. 4 Z 5 und 6 treten mit Ablauf des 31. Dezembers 2006 außer Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40044340","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
