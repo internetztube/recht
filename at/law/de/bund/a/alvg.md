@@ -27,7 +27,7 @@ language_status: "official"
 - g) Personen, die an einer Eignungsausbildung im Sinne der §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen,
 - h) Zeitsoldaten, soweit sie Anspruch auf berufliche Bildung haben (§§ 33 bzw. 41 Abs. 4 des Wehrgesetzes 1978, BGBl. Nr. 150), im letzten Jahr ihres Wehrdienstes als Zeitsoldaten,
 - i) Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 des Allgemeinen Sozialversicherungsgesetzes berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt,
-- j) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten),
+- j) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten), sowie nicht definitiv bestellt geistliche Amtsträger dieser Kirchen,
 soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert sind oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
 (2) Ausgenommen von der Arbeitslosenversicherungspflicht sind
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
