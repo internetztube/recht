@@ -164,7 +164,7 @@ Vorschußpflichten und Abrechnung
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40011367","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40011369","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
 
 Inkrafttreten
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -182,8 +182,8 @@ Inkrafttreten
 (12) § 1 Abs. 1, § 5b Abs. 4 und § 5d in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 treten mit 1. Oktober 1998 in Kraft.
 (13) § 1 Abs. 3 und § 5b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
 (14) § 1 Abs. 2 Z 12 bis 14 sowie § 6 Abs. 1, 7 letzter Satz und 8 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Juni 2000 in Kraft.
-(15) Die §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 (Anm.: richtig: BGBl. I Nr. 101/2000) treten mit 1. Oktober 2000 in Kraft und gelten für die Begründung und für die Auflösung von Dienstverhältnissen nach dem 30. September 2000.
-(16) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 (Anm.: richtig: BGBl. I Nr. 101/2000) tritt mit 1. Oktober 2000 in Kraft.
+(15) Die §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft und gelten für die Begründung und für die Auflösung von Dienstverhältnissen nach dem 30. September 2000.
+(16) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Oktober 2000 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40011368","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
