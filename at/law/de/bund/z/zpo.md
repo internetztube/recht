@@ -831,6 +831,18 @@ Processleitung.
 (1) Wenn die Fortsetzung einer bereits begonnenen Verhandlung auf eine spätere Tagsatzung verlegt werden muss, hat der Vorsitzende nicht nur, sofern dies möglich ist, die neue Tagsatzung sofort zu bestimmen, sondern zugleich von amtswegen alle Verfügungen zu treffen, welche erforderlich sind, um die Streitsache bei der nächsten Tagsatzung erledigen zu können. Vor Erlassung solcher Verfügungen kann der Vorsitzende, wenn es ihm nöthig scheint, eine Beschlussfassung des Senates einholen.
 (2) Es kann insbesondere den Parteien aufgetragen werden, binnen einer ihnen gleichzeitig zu bestimmenden Frist die als Beweismittel zu benützenden Urkunden zur Einsicht für den Gegner bei Gericht zu erlegen, und Namen und Wohnort einzuvernehmender Zeugen bekanntzugeben. Wenn die Partei einem solchen Auftrage in der Absicht, den Process zu verschleppen, nicht nachkommt und die geforderten Beweismittel erst bei der fortgesetzten mündlichen Verhandlung vorbringt, so kann dieses Vorbringen vom Senate auf Antrag oder von amtswegen als unstatthaft erklärt werden, falls durch dasselbe die Fortführung der Verhandlung verzögert würde.
 
+## § 183
+<!-- {"label":"§ 183","id":"NOR12020316","since":"1922-01-13","amended_by":"BGBl. Nr. 743/1921"} -->
+
+§. 183.
+(1) Behufs Erfüllung der dem Vorsitzenden nach §. 182 obliegenden Verpflichtungen kann der Vorsitzende insbesondere:
+- 1. die Parteien zum persönlichen Erscheinen bei der mündlichen Verhandlung auffordern;
+- 2. verfügen, dass die Parteien in ihren Händen befindliche Urkunden, auf welche sich die eine oder die andere berufen hat, Acten, Auskunftssachen oder Augenscheinsgegenstände, ferner Stammbäume, Pläne, Risse und sonstige Zeichnungen und Zusammenstellungen vorlegen und eine bestimmte Zeit bei Gericht belassen;
+- 3. die Herbeischaffung der bei einer öffentlichen Behörde oder bei einem Notar verwahrten Urkunden, auf welche sich eine der Parteien bezogen hat, der Auskunftssachen und Augenscheinsgegenstände veranlassen;
+- 4. die Vornahme eines Augenscheines unter Zuziehung der Parteien und die Begutachtung durch Sachverständige anordnen, sowie Personen, von denen nach der Klage oder dem Gange der Verhandlung Aufklärung über erhebliche Tatsachen zu erwarten ist, als Zeugen laden oder, falls bereits eine Tagsatzung zur mündlichen Streitverhandlung abgehalten wurde, durch den ersuchten Richter unter Zuziehung der Parteien vernehmen lassen.
+(2) Diese Verfügungen können jedoch vom Vorsitzenden in Ansehung von Urkunden und Zeugen nicht getroffen werden, wenn sich beide Parteien dagegen erklären.
+(3) Solche Erhebungen können selbst vor Beginn der mündlichen Verhandlung angeordnet werden, wenn zu besorgen ist, dass sich andernfalls für die Entscheidung wichtige Umstände nicht mehr feststellen ließen oder ein Beweismittel später nicht mehr oder doch nur unter erheblich schwereren Bedingungen benützt werden könnte.
+
 ## § 184
 <!-- {"label":"§ 184","id":"NOR12020317","since":"1898-01-01"} -->
 
@@ -851,6 +863,14 @@ Processleitung.
 §. 186.
 (1) Wird eine auf die Processleitung bezügliche Anordnung des Vorsitzenden oder eine vom Vorsitzenden oder einem Mitgliede des Senates gestellte Frage von einer der an der Verhandlung betheiligten Personen als unzulässig bestritten, so entscheidet über solchen Widerspruch der Senat.
 (2) Gegen die Entscheidung des Senates ist ein abgesondertes Rechtsmittel nicht zulässig. Gleiches gilt von den gemäß §§. 179, Absatz 1, 181, Absatz 2, und 184, Absatz 2, ergehenden Entscheidungen des Senates.
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR12020320","since":"1922-01-13","amended_by":"BGBl. Nr. 743/1921"} -->
+
+**2. Durch den Senat.**
+**§. 187.**
+(1) Sind bei einem Gerichte mehrere Rechtsstreite anhängig, die zwischen den nämlichen Personen geführt werden oder in welchen die nämliche Person verschiedenen Klägern oder verschiedenen Beklagten als Processgegner gegenübersteht, so können diese Processe, wenn dadurch voraussichtlich deren Erledigung vereinfacht oder beschleunigt oder der Aufwand für die Kosten der Processführung vermindert werden wird, durch Beschluss des Senates zur gemeinsamen Verhandlung verbunden werden.
+(2) Die Verbindung ist auch zulässig, wenn einzelne dieser Rechtsstreite vor den Einzelrichter gehören. Zur Verhandlung und Entscheidung über die verbundenen Rechtsstreite ist der Senat berufen.
 
 ## § 188
 <!-- {"label":"§ 188","id":"NOR12020321","since":"1898-01-01"} -->
@@ -2006,6 +2026,14 @@ Die Bestimmungen der §§. 396 bis 399 sind auch dann anzuwenden, wenn eine der 
 **§. 403.**
 Wird der Antrag, wegen Säumnis einer Partei das Urtheil zu fällen, durch Beschluss zurückgewiesen, dieser Beschluss aber infolge Recurses aufgehoben, so kann das Urtheil ohne Anberaumung einer neuen Tagsatzung gefällt werden.
 
+## § 404
+<!-- {"label":"§ 404","id":"NOR12020541","since":"1922-01-13","amended_by":"BGBl. Nr. 743/1921"} -->
+
+**Urtheilsinhalt.**
+**§. 404.**
+(1) Das in der Hauptsache gefällte Urtheil hat alle die Hauptsache betreffenden Anträge zu erledigen, sofern nicht über einzelne dieser Anträge bereits früher entschieden wurde oder dieselben einer abgesonderten Erledigung vorbehalten werden.
+(2) Mehrere Rechtsstreitigkeiten, die nach § 187 zu gemeinsamer Verhandlung verbunden wurden, können durch ein gemeinschaftliches Urteil entschieden werden, wenn die Verbindung der Verhandlung nicht schon vor Fällung des Urteiles aufgehoben oder nicht über einen der verbundenen Prozesse gemäß § 390 durch besonderes Urteil entschieden wurde.
+
 ## § 405
 <!-- {"label":"§ 405","id":"NOR12020542","since":"1898-01-01"} -->
 
@@ -2324,6 +2352,13 @@ Zeigt sich schon bei Anberaumung der Tagsatzung die Nothwendigkeit, in der Beruf
 
 **§. 490.**
 Das Berufungsgericht hat auf Antrag noch vor Entscheidung über die Berufung durch Beschluss auszusprechen, inwieweit das Urtheil der unteren Instanz als nicht angefochten zur Execution geeignet ist. Gegen diesen Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig.
+
+## § 493
+<!-- {"label":"§ 493","id":"NOR12020636","since":"1922-01-13","amended_by":"BGBl. Nr. 743/1921"} -->
+
+**§. 493.**
+(1) In das Protokoll über die mündliche Berufungsverhandlung ist der Inhalt des thatsächlichen Vorbringens und der Beweisanbietungen der Parteien nur insoweit aufzunehmen, als derselbe von den Angaben der erstrichterlichen Processacten über den Verhandlungsinhalt abweicht.
+(Anm.: Abs. 2 aufgehoben durch Art. IV Z 13, BGBl. Nr. 743/1921)
 
 ## § 494
 <!-- {"label":"§ 494","id":"NOR12020637","since":"1898-01-01"} -->
