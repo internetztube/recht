@@ -158,7 +158,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 <!-- {"label":"§ 5","id":"NOR12111993","since":"1998-01-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Allgemeine Dienstpflichten und Pflichtenangelobung
-§ 5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. § 44 Abs. 3 und § 46 Abs. 1 bis 4 BDG 1979, BGBl. Nr. 333, sind sinngemäß anzuwenden.
+§ 5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. § 44 Abs. 3, § 45a, § 45b und § 46 Abs. 1 bis 4 BDG 1979, BGBl. Nr. 333, sind anzuwenden.
 (2) Der Vertragsbedienstete hat dem Dienstgeber den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, und einer Bescheinigung des Pensionsversicherungsträgers über die vorläufige Krankenversicherung nach § 10 Abs. 7 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu melden.
 (3) Ist eine Dienstverhinderung des Vertragsbediensteten ganz oder teilweise auf das Einwirken Dritter zurückzuführen, so hat der Vertragsbedienstete dies unverzüglich seiner vorgesetzten Dienststelle zu melden. Auf Verlangen der vorgesetzten Dienststelle hat er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekanntzugeben.
 (4) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
@@ -502,7 +502,7 @@ Vorschuß und Geldaushilfe
     - bb) an der Akademie der bildenden Künste oder
     - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule
 zurückgelegt worden ist;
-- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990, BGBl. Nr. 305, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679;
+- 2. die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990, BGBl. Nr. 305, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 3. die Zeit, in der der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
@@ -1485,7 +1485,7 @@ Verwendungsdauer
   - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG,
   - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 bis zu zwei Jahren berücksichtigt werden dürfen;
 - 2. höchstens zwei Jahre
-  - a) um Zeiten der Ableistung des ordentlichen Präsenz- oder Zivildienstes,
+  - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
   - b) um Zeiten eines Karenzurlaubes, bei dem anläßlich der Gewährung verfügt worden ist, daß sich das Dienstverhältnis um die Dauer des Karenzurlaubes verlängert.
 (4) Eine Gesamtbestellungsdauer im zeitlich befristeten Dienstverhältnis gemäß Abs. 2 und 3 von insgesamt sieben Jahren, im Falle der Teilbeschäftigung von insgesamt neun Jahren, darf nicht überschritten werden.
 (5) Die im Abs. 2 angeführte Zeit von vier Jahren verlängert sich ungeachtet des Abs. 4, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um
@@ -1923,6 +1923,7 @@ Verweisungen auf andere Bundesgesetze
 Karenzurlaub
 § 72a. (1) Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
 (2) Auf Karenzurlaube, die gemäß § 29b in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 29b in dieser Fassung weiterhin anzuwenden.
+(3) § 219 Abs. 5b BDG 1979 ist auf Vertragslehrer anzuwenden.
 
 ## § 72b
 <!-- {"label":"§ 72b","id":"NOR12110799","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
