@@ -289,7 +289,7 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie die Schulbestätigungen gemäß § 30e Abs. 3 sind von den Stempelgebühren befreit.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR12111655","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30j","id":"NOR12116968","since":"1998-11-15","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 **Abschnitt Ib**
 **Freifahrten und Fahrtenbeihilfe für Lehrlinge**
@@ -298,13 +298,15 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 - b) ein Fahrausweis zur freien Beförderung des Lehrlings gegen Nachweis eines geleisteten Eigenanteiles des Lehrlings am Fahrpreis in Höhe von 270 S für jedes Lehrjahr an den Lehrling ausgegeben wird.
 Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Lehrlinge in einem gesetzlich anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
+(3) Für Teilnehmer an Lehrgängen und Lehrlingsstiftungen nach dem Jugendausbildungs-Sicherungsgesetz, BGBl. I Nr. 91/1998 (JASG), gilt für die Geltungsdauer des JASG deren Weg zwischen der Wohnung im Inland und dem Ort der Ausbildung als Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte. Für die Erlangung einer Lehrlingsfreifahrt oder einer Fahrtenbeihilfe für Lehrlinge gelten die Teilnehmer nach dem JASG als in einem gesetzlich anerkannten Lehrverhältnis stehend.
 
 ## § 30k
-<!-- {"label":"§ 30k","id":"NOR12111656","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30k","id":"NOR12116969","since":"1998-11-15","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 § 30k. (1) Zur Erlangung der Freifahrt des Lehrlings zwischen der Wohnung und der betrieblichen Ausbildungsstätte ist der hiefür aufgelegte amtliche Vordruck zu verwenden. Darin ist das Lehrverhältnis, der Besuch der Ausbildungsstätte und die Zeitdauer vom Arbeitgeber zu bestätigen. Diese Bestätigung darf nur in der für die Erlangung der notwendigen Fahrausweise erforderlichen Anzahl ausgestellt werden. Die Inanspruchnahme der Lehrlingsfreifahrt ist nur für den Weg zwischen der Wohnung im Inland und der betrieblichen Ausbildungsstätte und darüber hinaus nur für jene Zeiträume zulässig, in denen für den Lehrling ein Anspruch auf Familienbeihilfe besteht, längstens jedoch bis zum Ablauf des Monats, in dem der Lehrling das 26. Lebensjahr vollendet hat.
 (2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B (§ 39), vom Bundesministerium für Umwelt, Jugend und Familie aufzulegen und den Arbeitgebern nach Bedarf zur Verfügung zu stellen.
 (3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt sowie für Vordrucke und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+(4) Die in dem im Abs. 1 zu Erlangung der Freifahrt oder der Fahrtenbeihilfe vorgesehenen Vordruck notwendigen Bestätigungen hat für die in § 30j Abs. 3 genannten Teilnehmer der nach dem JASG zuständige Ausbildungsberechtigte zu leisten.
 
 ## § 30l
 <!-- {"label":"§ 30l","id":"NOR12095407","since":"1992-09-01","amended_by":"BGBl. Nr. 311/1992"} -->
