@@ -124,8 +124,13 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Ab 1. Jänner 1999 beträgt die Familienbeihilfe für jedes Kind 1 425 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
-(3) Die Familienbeihilfe einer Vollwaise (§ 6) beträgt monatlich 1 300 S; sie erhöht sich ab Beginn des Kalendermonats, in dem die Vollwaise das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem die Vollwaise das 19. Lebensjahr vollendet, um monatlich 300 S.
-(4) Ab 1. Jänner 1999 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 1 775 S.
+(3) Ab 1. Jänner 2000 beträgt die Familienbeihilfe monatlich für
+| ab dem Monat der Geburt | ab dem Monat, in dem das Kind das 10. Lebensjahr vollendet | ab dem Monat, in dem das Kind das 19. Lebensjahr vollendet |
+| das 1. Kind | 1 450 S | 1 700 S | 2 000 S |
+| das 2. Kind | 1 625 S | 1 875 S | 2 175 S |
+| das 3. und jedes weitere Kind | 1 800 S | 2 050 S | 2 350 S |
+Die Beträge für das erste Kind gelten für eine Vollwaise (§ 6) entsprechend.
+(4) Ab 1. Jänner 1999 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 1 775 S. Ab 1. Jänner 2000 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 1 800 S.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung eines inländischen Amtsarztes, einer inländischen Universitätsklinik, einer Fachabteilung einer inländischen Krankenanstalt oder eines Mobilen Beratungsdienstes der Bundesämter für Soziales und Behindertenwesen nachzuweisen. Kann auf Grund dieser Bescheinigung die erhöhte Familienbeihilfe nicht gewährt werden, hat das Finanzamt einen Bescheid zu erlassen. Zur Entscheidung über eine Berufung gegen diesen Bescheid hat die Finanzlandesdirektion ein Gutachten des nach dem Wohnsitz des Berufungswerbers zuständigen Bundesamtes für Soziales und Behindertenwesen einzuholen. Benötigt das Bundesamt für Soziales und Behindertenwesen hiefür ein weiteres Sachverständigengutachten, sind die diesbezüglichen Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
@@ -134,7 +139,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12114291","since":"2000-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
 
-§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 1999 beträgt der Mehrkindzuschlag monatlich 200 S für das dritte und jedes weitere Kind.
+§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 1999 beträgt der Mehrkindzuschlag monatlich 200 S für das dritte und jedes weitere Kind. Ab 1. Jänner 2000 beträgt der Mehrkindzuschlag 400 S monatlich für das dritte und jedes weitere Kind.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR12114292","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
