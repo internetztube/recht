@@ -13,7 +13,7 @@ language_status: "official"
 # Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12035242","since":"1991-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12040991","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 **Erster Abschnitt**
 **Allgemeine Bestimmungen**
@@ -22,17 +22,18 @@ language_status: "official"
 (3) Im übrigen obliegt die standesrechtliche Aufsicht dem Ausschuß der Rechtsanwaltskammer (§ 23 der Rechtsanwaltsordnung).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12035243","since":"1991-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12040923","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 2. (1) Durch Verjährung wird die Verfolgung eines Rechtsanwalts wegen eines Disziplinarvergehens ausgeschlossen, wenn
 - 1. innerhalb eines Jahres ab Kenntnis des Kammeranwalts (§ 22 Abs. 1) von dem einem Disziplinarvergehen zugrunde liegenden Sachverhalt oder von allfälligen Wiederaufnahmsgründen kein Untersuchungskommissär bestellt oder
-- 2. innerhalb von fünf Jahren nach der Beendigung eines disziplinären Verhaltens kein Einleitungsbeschluß gefaßt oder ein rechtskräftig beendetes Disziplinarverfahren nicht zu seinem Nachteil wiederaufgenommen worden ist.
+- 2. innerhalb von fünf Jahren nach der Beendigung eines disziplinären Verhaltens kein Einleitungsbeschluß gefaßt oder ein rechtskräftig beendetes Disziplinarverfahren nicht zu seinem Nachteil wiederaufgenommen oder
+- 3. innerhalb von zehn Jahren nach der Beendigung eines disziplinären Verhaltens kein Disziplinarerkenntnis gefällt worden ist.
 (2) Der Lauf der im Abs. 1 genannten Fristen wird gehemmt,
-- 1. wenn wegen des dem Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig ist, für die Dauer dieses Verfahrens;
+- 1. wenn wegen des dem Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig ist oder von der Staatsanwaltschaft Vorerhebungen durch die Sicherheitsbehörden geführt werden, für die Dauer dieses Verfahrens;
 - 2. wenn die Berechtigung eines Rechtsanwalts zur Ausübung der Rechtsanwaltschaft während des Laufes der Verjährungsfrist erlischt, bis zu seiner allfälligen Wiedereintragung in die Liste der Rechtsanwälte.
-(3) Bildet ein Disziplinarvergehen zugleich eine gerichtlich strafbare Handlung und ist die strafrechtliche Verjährungsfrist länger als die im Abs. 1 Z 2 angeführte Frist, so tritt an deren Stelle die strafrechtliche Verjährungsfrist.
+(3) Bildet ein Disziplinarvergehen zugleich eine gerichtlich strafbare Handlung und ist die strafrechtliche Verjährungsfrist länger als die im Abs. 1 Z 2 und 3 angeführten Fristen, so tritt an deren Stelle die strafrechtliche Verjährungsfrist.
 (4) Begeht der Rechtsanwalt innerhalb der Verjährungsfrist erneut ein gleichartiges Disziplinarvergehen, so tritt Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
-(5) Sind seit der Beendigung eines disziplinären Verhaltens zehn Jahre verstrichen, so darf ein Disziplinarerkenntnis nicht mehr gefällt werden.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 71/1999)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12035244","since":"1991-01-01"} -->
@@ -120,13 +121,13 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 (4) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn mindestens vier Senatsmitglieder dafür stimmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12035257","since":"1991-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR12040924","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 **Dritter Abschnitt**
 **Disziplinarstrafen**
 § 16. (1) Disziplinarstrafen sind:
 - 1. schriftlicher Verweis;
-- 2. Geldbuße bis zum Betrag von 500 000 S;
+- 2. Geldbuße bis zum Betrag von 630 000 S;
 - 3. Untersagung der Ausübung der Rechtsanwaltschaft bis zur Dauer eines Jahres oder bei Rechtsanwaltsanwärtern Verlängerung der Dauer der praktischen Verwendung um höchstens ein Jahr;
 - 4. Streichung von der Liste.
 (2) Die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft kann unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren ganz oder teilweise bedingt nachgesehen werden, soweit anzunehmen ist, daß ihre Androhung genügen werde, um den Beschuldigten von weiteren Disziplinarvergehen abzuhalten.
@@ -149,15 +150,17 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 § 18. Nach Verhängung der Disziplinarstrafe der Streichung von der Liste kann ein Rechtsanwalt erst dann erneut in die Liste einer Rechtsanwaltskammer eingetragen werden, wenn er seit der Streichung die Rechtsanwaltschaft insgesamt drei Jahre nicht ausgeübt hat. Wegen Vertrauensunwürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von jeder Rechtsanwaltskammer verweigert werden (§ 5 Abs. 2 der Rechtsanwaltsordnung).
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12035260","since":"1991-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12040925","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 **Vierter Abschnitt**
 **Einstweilige Maßnahmen**
 § 19. (1) Der Disziplinarrat kann gegen einen Rechtsanwalt einstweilige Maßnahmen beschließen, wenn
-- 1. gegen den Rechtsanwalt ein gerichtliches Strafverfahren anhängig ist oder
+- 1. gegen den Rechtsanwalt ein gerichtliches Strafverfahren anhängig ist oder von der Staatsanwaltschaft Vorerhebungen durch die Sicherheitsbehörden geführt werden oder
 - 2. der Rechtsanwalt wegen einer strafbaren Handlung vom Gericht rechtskräftig verurteilt oder
-- 3. die Disziplinarstrafe der Streichung von der Liste ausgesprochen worden ist
+- 3. die Disziplinarstrafe der Streichung von der Liste ausgesprochen worden ist oder
+- 4. gegen den Rechtsanwalt ein Beschluß über die Eröffnung des Konkurs- oder Ausgleichsverfahrens, die Abweisung eines Konkursantrags mangels kostendeckenden Vermögens oder auf Anordnung einstweiliger Vorkehrungen nach § 73 KO ergangen ist
 und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des dem Rechtsanwalt zur Last gelegten Disziplinarvergehens wegen zu besorgender schwerer Nachteile, besonders für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes, erforderlich ist.
+(1a) Der Disziplinarrat kann weiters gegen einen Rechtsanwalt die einstweiligen Maßnahmen der Überwachung der Kanzleiführung durch den Ausschuß oder der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft beschließen, wenn vom Ausschuß unter Vorlage der betreffenden Unterlagen bestimmte Tatsachen angezeigt werden, auf Grund derer der Verdacht eines Disziplinarvergehens und die dringende Besorgnis besteht, daß die weitere Berufsausübung zu einer erheblichen Beeinträchtigung anvertrauten fremden Vermögens, insbesondere im Zusammenhang mit der Fremdgeldgebarung des Rechtsanwalts, führen könnte.
 (2) Vor der Beschlußfassung über eine einstweilige Maßnahme muß der Rechtsanwalt Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Anschuldigungen sowie zu den Voraussetzungen für die Anordnung einer einstweiligen Maßnahme gehabt haben. Hievon kann bei Gefahr im Verzug abgesehen werden, doch ist in diesem Fall dem Rechtsanwalt nach der Beschlußfassung unverzüglich Gelegenheit zur Stellungnahme zu geben.
 (3) Einstweilige Maßnahmen sind:
 - 1. bei Rechtsanwälten
@@ -166,7 +169,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
   - c) das vorläufige Verbot der Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung;
   - d) die vorläufige Untersagung der Ausübung der Rechtsanwaltschaft;
 - 2. bei Rechtsanwaltsanwärtern die Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten oder Verwaltungsbehörden zu vertreten.
-(4) Einstweilige Maßnahmen sind aufzuheben, zu ändern oder durch eine andere zu ersetzen, wenn sich ergibt, daß die Voraussetzungen für die Anordnung nicht oder nicht mehr vorliegen oder sich die Umstände wesentlich geändert haben. Die wegen eines gegen den Rechtsanwalt anhängigen gerichtlichen Strafverfahrens beschlossene einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft tritt spätestens nach sechs Monaten außer Kraft. Sie kann aber mit Beschluß des Disziplinarrats verlängert werden, wenn dies zur Vermeidung von schweren Nachteilen für die Interessen der rechtsuchenden Bevölkerung unbedingt erforderlich ist, und tritt auch in diesem Fall jeweils spätestens nach weiteren sechs Monaten außer Kraft.
+(4) Einstweilige Maßnahmen sind aufzuheben, zu ändern oder durch eine andere zu ersetzen, wenn sich ergibt, daß die Voraussetzungen für die Anordnung nicht oder nicht mehr vorliegen oder sich die Umstände wesentlich geändert haben. Die nach Abs. 1 Z 1, 4 oder Abs. 1a beschlossene einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft tritt spätestens nach sechs Monaten außer Kraft. Sie kann aber mit Beschluß des Disziplinarrats verlängert werden, wenn dies zur Vermeidung von schweren Nachteilen für die Interessen der rechtsuchenden Bevölkerung unbedingt erforderlich ist, und tritt auch in diesem Fall jeweils spätestens nach weiteren sechs Monaten außer Kraft.
 (5) Mit der rechtskräftigen Beendigung des Disziplinarverfahrens treten einstweilige Maßnahmen unbeschadet des § 72 Abs. 3 jedenfalls außer Kraft.
 (6) Beschlüsse über einstweilige Maßnahmen sind dem Rechtsanwalt, dem Kammeranwalt sowie der Oberstaatsanwaltschaft zuzustellen und dem Ausschuß der Rechtsanwaltskammer mitzuteilen.
 (7) Einstweilige Maßnahmen sind bei der Verhängung von Disziplinarstrafen angemessen zu berücksichtigen. Die Zeit, während der die Ausübung der Rechtsanwaltschaft vorläufig untersagt war, ist auf die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft, die Zeit, während der die Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung vorläufig verboten war, auf das mit einer Disziplinarstrafe verbundene Verbot der Aufnahme von Rechtsanwaltsanwärtern anzurechnen.
@@ -195,23 +198,23 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (5) Solange der Angezeigte keine Äußerung erstattet hat, kann der Kammeranwalt unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Bestellung eines Untersuchungskommissärs stellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12035264","since":"1991-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR12040926","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 23. (1) Begründet das einem Rechtsanwalt angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der Disziplinarrat Anzeige an die Staatsanwaltschaft zu erstatten.
-(2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig, so darf bis zu dessen rechtskräftigem Abschluß wegen dieses Vergehens kein Disziplinarerkenntnis gefällt werden.
+(2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig, so darf bis zu dessen rechtskräftigem Abschluß wegen dieses Vergehens kein Disziplinarerkenntnis gefällt werden. Dies gilt sinngemäß, solange von der Staatsanwaltschaft sicherheitsbehördliche Vorerhebungen durchgeführt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12035265","since":"1991-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR12040927","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
-§ 24. (1) Die Strafgerichte sind verpflichtet, den Kammeranwalt von der Einleitung und Beendigung eines gerichtlichen Strafverfahrens gegen sowie von der Verhängung und Aufhebung der Untersuchungshaft über einen Rechtsanwalt oder Rechtsanwaltsanwärter zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils oder der rechtskräftigen Strafverfügung zu übersenden.
+§ 24. (1) Die Strafgerichte sind verpflichtet, den Kammeranwalt von der Einleitung und Beendigung eines gerichtlichen Strafverfahrens gegen sowie von der Verhängung und Aufhebung der Untersuchungshaft über einen Rechtsanwalt oder Rechtsanwaltsanwärter zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils oder der rechtskräftigen Strafverfügung zu übersenden. Die Staatsanwaltschaften sind verpflichtet, den Kammeranwalt von der Veranlassung und Beendigung von Vorerhebungen durch die Sicherheitsbehörden zu verständigen.
 (2) Der Disziplinarrat und die Gerichte sowie die Verwaltungsbehörden sind zur wechselseitigen Hilfeleistung im Rahmen ihres gesetzmäßigen Wirkungsbereichs verpflichtet.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12035266","since":"1991-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR12040928","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 25. (1) Die Durchführung des Disziplinarverfahrens kann wegen Befangenheit der Mitglieder des Disziplinarrats oder aus anderen wichtigen Gründen auf Antrag des Beschuldigten, des Kammeranwalts oder des Disziplinarrats selbst einem anderen Disziplinarrat übertragen werden. Über den Antrag entscheidet die Oberste Berufungs- und Disziplinarkommission ohne mündliche Verhandlung.
-(2) Der Beschuldigte und der Kammeranwalt müssen einen solchen Antrag spätestens zwei Wochen nach Zustellung des Einleitungsbeschlusses beim Disziplinarrat einbringen. Wird im Antrag jedoch glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach Ablauf dieser Frist eingetreten oder dem Antragsteller bekannt geworden sind, so kann der Antrag auch noch nachher, spätestens jedoch innerhalb von zwei Wochen ab Bekanntwerden, eingebracht werden. In diesem Fall ist auch der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
-(3) Hat die Oberste Berufungs- und Disziplinarkommission einen solchen Antrag abgelehnt, so ist ein neuer Antrag unzulässig, es sei denn, es wird im Antrag glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach der Entscheidung eingetreten oder dem Antragsteller bekannt geworden sind. Auch in diesem Fall ist der Antrag innerhalb von zwei Wochen ab Bekanntwerden einzubringen und der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
+(2) Der Beschuldigte und der Kammeranwalt müssen einen solchen Antrag spätestens vier Wochen nach Zustellung des Einleitungsbeschlusses beim Disziplinarrat einbringen. Wird im Antrag jedoch glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach Ablauf dieser Frist eingetreten oder dem Antragsteller bekannt geworden sind, so kann der Antrag auch noch nachher, spätestens jedoch innerhalb von vier Wochen ab Bekanntwerden, eingebracht werden. In diesem Fall ist auch der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
+(3) Hat die Oberste Berufungs- und Disziplinarkommission einen solchen Antrag abgelehnt, so ist ein neuer Antrag unzulässig, es sei denn, es wird im Antrag glaubhaft gemacht, daß die Tatsachen, auf die der Antrag gestützt wird, erst nach der Entscheidung eingetreten oder dem Antragsteller bekannt geworden sind. Auch in diesem Fall ist der Antrag innerhalb von vier Wochen ab Bekanntwerden einzubringen und der Zeitpunkt des Bekanntwerdens im Antrag glaubhaft zu machen.
 (4) Verspätete oder unzulässige Anträge nach Abs. 2 und 3 sind vom Disziplinarrat zurückzuweisen. Gegen einen solchen Beschluß ist ein abgesondertes Rechtsmittel nicht zulässig.
 (5) Wurde die Durchführung eines Disziplinarverfahrens gemäß Abs. 1 einem anderen Disziplinarrat übertragen, so ist zur Verfolgung der Kammeranwalt derjenigen Rechtsanwaltskammer berufen, an deren Disziplinarrat das Verfahren übertragen worden ist. Allfällige Aufträge im Sinn des § 21 sind ihm jedoch vom Ausschuß derjenigen Rechtsanwaltskammer zu erteilen, die gemäß §20 Abs. 1 zur Ausübung der Disziplinargewalt zuständig war.
 
@@ -244,10 +247,10 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) Der Beschluß, daß kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluß), ist dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen. Eine Abschrift dieses Beschlusses ist dem Ausschuß der Rechtsanwaltskammer zu übermitteln. Der Anzeiger ist nach Rechtskraft von dem Ergebnis zu verständigen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12035270","since":"1991-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12040929","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 29. (1) Erachtet der Präsident, daß die Anzeige schon vom Kammeranwalt zurückzulegen gewesen wäre (§ 22 Abs. 2) oder das Disziplinarvergehen nach § 3 nicht zu verfolgen ist, so kann er die Anzeige sogleich einem von ihm zu bestellenden Senat vorlegen, der aus dem Präsidenten oder einem Vizepräsidenten als Vorsitzendem und zwei weiteren Mitgliedern des Disziplinarrats zu bestehen hat; die Bestellung eines Untersuchungskommissärs entfällt.
-(2) Findet der Senat nach Anhörung des Kammeranwalts, daß die Voraussetzungen des Abs. 1 vorliegen, so hat er die Anzeige zurückzulegen (Rücklegungsbeschluß). Dieser Beschluß ist dem Kammeranwalt zuzustellen, der dagegen innerhalb von zwei Wochen Vorstellung erheben kann. Wird keine Vorstellung erhoben, so ist in sinngemäßer Anwendung des § 28 Abs. 3 vorzugehen.
+(2) Findet der Senat nach Anhörung des Kammeranwalts, daß die Voraussetzungen des Abs. 1 vorliegen, so hat er die Anzeige zurückzulegen (Rücklegungsbeschluß). Dieser Beschluß ist dem Kammeranwalt zuzustellen, der dagegen innerhalb von vier Wochen Vorstellung erheben kann. Wird keine Vorstellung erhoben, so ist in sinngemäßer Anwendung des § 28 Abs. 3 vorzugehen.
 (3) Findet der Senat, daß die Voraussetzungen des Abs. 1 nicht vorliegen oder erhebt der Kammeranwalt gegen den Rücklegungsbeschluß Vorstellung, so hat der Präsident gemäß § 27 Abs. 1 vorzugehen.
 
 ## § 30
@@ -430,12 +433,12 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 58. Gegen prozeßleitende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12035300","since":"1991-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR12040930","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 **Siebenter Abschnitt**
 **Oberste Berufungs- und Disziplinarkommission für Rechtsanwälte und Rechtsanwaltsanwärter**
 § 59. (1) Die Oberste Berufungs- und Disziplinarkommission für Rechtsanwälte und Rechtsanwaltsanwärter besteht einschließlich des Präsidenten und des Vizepräsidenten aus mindestens 8 und höchstens 16 Richtern des Obersten Gerichtshofs und aus 32 Rechtsanwälten (Anwaltsrichtern). Sie hat ihren Sitz in Wien.
-(2) Die Richter werden vom Bundesminister für Justiz nach Anhörung des Präsidenten des Obersten Gerichtshofs und des Präsidenten der Obersten Berufungs- und Disziplinarkommission jeweils zum 1. Jänner auf die Dauer von fünf Jahren ernannt. Die Anwaltsrichter werden von den Rechtsanwaltskammern für fünf Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Bundesminister für Justiz und dem Österreichischen Rechtsanwaltskammertag mitzuteilen.
+(2) Die Richter werden vom Bundesminister für Justiz nach Anhörung des Präsidenten des Obersten Gerichtshofs und des Präsidenten der Obersten Berufungs- und Disziplinarkommission jeweils zum 1. Jänner auf die Dauer von fünf Jahren ernannt. Die Anwaltsrichter werden von den Rechtsanwaltskammern für fünf Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Bundesminister für Justiz, dem Österreichischen Rechtsanwaltskammertag und dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen.
 (3) Wählbar sind nur Rechtsanwälte, die seit wenigstens zehn Jahren in die Liste der Rechtsanwälte einer Rechtsanwaltskammer eingetragen sind. Ein Mitglied der Obersten Berufungs- und Disziplinarkommission darf nicht zugleich Mitglied des Ausschusses oder Disziplinarrats, Kammeranwalt oder Stellvertreter des Kammeranwalts einer Rechtsanwaltskammer sein.
 (4) Im übrigen gelten für die Wählbarkeit der Anwaltsrichter, für den Wahlvorgang und für die Ablehnung, Rücklegung sowie das Erlöschen des Amtes sinngemäß die Bestimmungen für den Disziplinarrat (§§ 7, 11 und 13). Über Ablehnung und Rücklegung des Amtes entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Das Amt der Mitglieder der Obersten Berufungs- und Disziplinarkommission aus dem Kreis der Richter erlischt jedenfalls auch dann, wenn der Richter aus dem Personalstand des Obersten Gerichtshofs ausscheidet.
 (5) Scheidet ein Mitglied während der Amtsdauer aus, so ist für den Rest der Amtsdauer ein neues Mitglied nach Abs. 2 zu ernennen beziehungsweise in der nächsten Plenarversammlung zu wählen.
@@ -487,12 +490,12 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 66. Die Anwaltsrichter üben ihr Amt als Ehrenamt aus. Den außerhalb Wiens wohnenden Anwaltsrichtern werden die notwendigen Reise- und Aufenthaltskosten von der Rechtsanwaltskammer ersetzt, die sie gewählt hat.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12035308","since":"1991-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR12040931","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 **Achter Abschnitt**
 **Vollzug der Entscheidungen**
 § 67. (1) Der Ausschuß der Rechtsanwaltskammer, der der Beschuldigte angehört, hat die Entscheidungen des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission zu vollziehen.
-(2) Jede rechtskräftige Disziplinarstrafe ist in ein Register einzutragen, das vom Ausschuß der jeweils zuständigen Rechtsanwaltskammer zu führen ist. Die Einsicht in das Register ist außer dem Rechtsanwalt hinsichtlich der ihn betreffenden Eintragungen nur den Mitgliedern des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission, dem Kammeranwalt und dessen Stellvertretern sowie den Mitgliedern des Ausschusses der Rechtsanwaltskammer soweit gestattet, als dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben erforderlich ist.
+(2) Jede rechtskräftige Verurteilung ist in ein Register einzutragen, das vom Ausschuß der jeweils zuständigen Rechtsanwaltskammer zu führen ist. Die Einsicht in das Register ist außer dem Rechtsanwalt hinsichtlich der ihn betreffenden Eintragungen nur den Mitgliedern des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission, dem Kammeranwalt und dessen Stellvertretern sowie den Mitgliedern des Ausschusses der Rechtsanwaltskammer soweit gestattet, als dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben erforderlich ist.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12035309","since":"1991-01-01"} -->
@@ -523,12 +526,12 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) Eine über den Rechtsanwalt verhängte einstweilige Maßnahme bleibt im Fall des Abs. 1 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vom Ausschuß vollzogen werden darf. § 19 Abs. 4 ist jedoch weiter anzuwenden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12035314","since":"1991-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR12040932","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 **Neunter Abschnitt**
-**Tilgung von Disziplinarstrafen**
-§ 73. (1) Die Tilgung der im Register eingetragenen Disziplinarstrafen tritt nach Ablauf der im § 74 angeführten Fristen kraft Gesetzes ein.
-(2) Getilgte Disziplinarstrafen dürfen in einem Disziplinarverfahren weder berücksichtigt noch in Erkenntnissen und Beschlüssen erwähnt werden.
+**Tilgung von Verurteilungen**
+§ 73. (1) Die Tilgung der im Register eingetragenen Verurteilungen tritt nach Ablauf der im § 74 angeführten Fristen kraft Gesetzes ein.
+(2) Getilgte Verurteilungen dürfen in einem Disziplinarverfahren weder berücksichtigt noch in Erkenntnissen und Beschlüssen erwähnt werden.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12035315","since":"1991-01-01"} -->
@@ -541,23 +544,23 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 - 5. bei Streichung von der Liste zehn Jahre ab Rechtskraft des Disziplinarerkenntnisses, sofern der Rechtsanwalt seit der Streichung die Rechtsanwaltschaft nach Wiedereintragung mindestens fünf Jahre ausgeübt hat.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12035316","since":"1991-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR12040933","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
-§ 75. Wird jemand zu mehr als einer Disziplinarstrafe oder vor Ablauf der Tilgungsfrist erneut zu einer Disziplinarstrafe rechtskräftig verurteilt, so werden alle Disziplinarstrafen nur gemeinsam getilgt. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
+§ 75. Wird jemand zu mehr als einer Disziplinarstrafe oder erneut rechtskräftig verurteilt, bevor eine oder mehrere frühere Verurteilungen getilgt sind, so tritt die Tilgung aller Verurteilungen nur gemeinsam ein. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12035317","since":"1991-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR12040934","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
-§ 76. (1) Der Rechtsanwalt kann die Feststellung beantragen, daß seine Disziplinarstrafe getilgt ist. Dieser Antrag ist beim Disziplinarrat einzubringen, der darüber mit Beschluß zu entscheiden hat. Dieser Beschluß ist dem Antragsteller sowie dem Kammeranwalt zuzustellen und dem Ausschuß der Rechtsanwaltskammer mitzuteilen.
+§ 76. (1) Der Rechtsanwalt kann die Feststellung beantragen, daß seine Verurteilung getilgt ist. Dieser Antrag ist beim Disziplinarrat einzubringen, der darüber mit Beschluß zu entscheiden hat. Dieser Beschluß ist dem Antragsteller sowie dem Kammeranwalt zuzustellen und dem Ausschuß der Rechtsanwaltskammer mitzuteilen.
 (2) Gegen diesen Beschluß steht dem Antragsteller und dem Kammeranwalt das Rechtsmittel der Beschwerde nach Maßgabe der Bestimmungen des sechsten Abschnitts dieses Bundesgesetzes zu.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12035318","since":"1991-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR12040935","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 **Zehnter Abschnitt**
 **Sinngemäße Anwendung von Bestimmungen der Strafprozeßordnung**
 § 77. (1) Für die Berechnung von Fristen, die Beratung und Abstimmung sowie die Wiederaufnahme des Verfahrens gelten sinngemäß die Bestimmungen der Strafprozeßordnung.
-(2) Für die Wiedereinsetzung gelten sinngemäß die Bestimmungen der Strafprozeßordnung mit der Maßgabe, daß die Wiedereinsetzung gegen die Versäumung aller Fristen zulässig ist und daß sie durch einen minderen Grad des Versehens nicht verhindert wird. Über einen Antrag auf Wiedereinsetzung entscheidet die Disziplinarbehörde, bei der die versäumte Prozeßhandlung vorzunehmen war.
+(2) Für die Wiedereinsetzung gelten sinngemäß die Bestimmungen der Strafprozeßordnung mit der Maßgabe, daß die Wiedereinsetzung gegen die Versäumung aller Fristen ausgenommen die Wiedereinsetzungsfrist und die im § 33 Abs. 2 genannte Frist zulässig ist. Über einen Antrag auf Wiedereinsetzung entscheidet die Disziplinarbehörde, bei der die versäumte Prozeßhandlung vorzunehmen war.
 (3) Im übrigen sind die Bestimmungen der Strafprozeßordnung im Disziplinarverfahren auch insoweit sinngemäß anzuwenden, als sich aus diesem Bundesgesetz nichts anderes ergibt und die Anwendung der Bestimmungen der Strafprozeßordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
 
 ## § 78
@@ -577,18 +580,14 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12035324","since":"1991-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->
 
 **Artikel V**
-**Inkrafttreten, Übergangsbestimmungen, Aufhebung**
-1. Dieses Bundesgesetz tritt mit dem 1. Jänner 1991 in Kraft, soweit im folgenden nichts anderes bestimmt ist.
-2. Die Bestimmungen des Art. I über die feste Geschäftsverteilung (§ 15 Abs. 2 und § 63 Abs. 3 DSt 1990) sind auf Verfahren vor dem Disziplinarrat, in denen der Einleitungsbeschluß nach dem 31. Dezember 1990 gefaßt wird, und auf Rechtsmittelverfahren vor der Obersten Berufungs- und Disziplinarkommission, in denen das Rechtsmittel nach dem 31. Dezember 1990 beim Disziplinarrat eingebracht wird, anzuwenden.
-3. Maßnahmen zur Vollziehung des Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes In Wirksamkeit gesetzt werden.
-4. Die Bestimmungen des Art. I über die Zusammensetzung der Disziplinarräte und der Obersten Berufungs- und Disziplinarkommission sowie über die in diesem Zusammenhang vorzunehmenden Wahlen sind spätestens bei der ersten ordentlichen Vollversammlung der Rechtsanwaltskammer nach dem Inkrafttreten dieses Bundesgesetzes zu beachten. Bis dahin bleibt die bisherige Zusammensetzung der Disziplinarräte und der Obersten Berufungs- und Disziplinarkommission aufrecht. Ersatzmitglieder des Disziplinarrats sind den Mitgliedern gleichzuhalten.
-5. Im übrigen sind die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Disziplinarverfahren nach dem Art. 1 fortzuführen. Wegen Disziplinarvergehen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen worden sind, dürfen jedoch Disziplinarstrafen und einstweilige Maßnahmen, die nach den bisherigen Bestimmungen nicht oder nicht in dem Ausmaß vorgesehen waren, nicht verhängt werden.
-6. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter vom 1. April 1872, RGBl. Nr. 40, nach Maßgabe der Z 2 bis 5 außer Kraft.
-7. Die Höhe der für die Leistungen der nach § 45a der Rechtsanwaltsordnung in der Fassung des Art. II dieses Bundesgesetzes bestellten Rechtsanwälte zu zahlenden Pauschalvergütung für das Jahr 1991 hat der Bundeskanzler spätestens zum 31. März 1992 im Einvernehmen mit dem Bundesminister für Finanzen und dem Hauptausschuß des Nationalrats durch Verordnung unter Berücksichtigung der Anzahl der Bestellungen und des Umfangs der Leistungen im Jahr 1991 sowie in Annäherung an die Entlohnung, die nach den Standesrichtlinien der Rechtsanwälte als angemessen angesehen wird, festzusetzen und spätestens zum 30. September 1992 an den Österreichischen Rechtsanwaltskammertag zu zahlen.
-8. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 71/1999, zu den §§ 2, 16, 19, 23, 24, 25, 29, 59, 67, 73, 75, 76 und 77, BGBl. Nr. 474/1990)**
+- 1. Dieses Bundesgesetz tritt soweit im folgenden nichts anderes bestimmt ist mit dem 1. Juni 1999 in Kraft.
+(Anm.: Z 2 bis 10 betreffen andere Rechtsvorschriften)
+- 11. Art. IV (Disziplinarstatut) ist auf Disziplinarvergehen anzuwenden, die nach dem 31. Mai 1999 begangen werden.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12035325","since":"1991-01-01"} -->
