@@ -1,0 +1,102 @@
+---
+title: "Geschäftsordnung der Bundesentschädigungskommission"
+short: "Geschäftsordnung der Bundesentschädigungskommission"
+type: "verordnungen"
+first_published: "BGBl. Nr. 202/1959"
+source_id: "10000327"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Geschäftsordnung der Bundesentschädigungskommission
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12005897","since":"1959-09-12"} -->
+
+§ 2. (1) Die Bundesentschädigungskommission ist für das ganze Bundesgebiet zuständig.
+(2) Die Bestimmung der sachlichen und örtlichen Zuständigkeit von Senaten, die bei einer Finanzlandesdirektion, die ihren Sitz außerhalb Wiens hat, gebildet werden (Außensenat), obliegt dem Bundesministerium für Finanzen.
+(3) Die im Sprengel eines Außensenates anfallenden Sachen kann der Vorsitzende der Bundesentschädigungskommission nur dann einem Senat in Wien zuweisen, wenn ein Mitglied aus dem Richterstande bei dem Außensenat sich aus Gründen des § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1950 einer Amtstätigkeit zu enthalten hat.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12005898","since":"1959-09-12"} -->
+
+§ 4. (1) Dem Vorsitzenden der Bundesentschädigungskommission obliegt ferner die Besorgung der laufenden Geschäfte der Bundesentschädigungskommission, soweit die Besorgung nicht von ihm der Geschäftsstelle (§ 10) übertragen wird.
+(2) Der Vorsitzende der Bundesentschädigungskommission hat die Tätigkeit der Geschäftsstellen zu überwachen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12005899","since":"1959-09-12"} -->
+
+§ 5. Die Befugnisse des Vorsitzenden der Bundesentschädigungskommission stehen im Falle seiner Verhinderung dem Stellvertreter zu. Er ist berechtigt, einen Teil seiner Befugnisse für bestimmte Angelegenheiten oder im Einzelfall seinem Stellvertreter zu übertragen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12005900","since":"1959-09-12"} -->
+
+| III. Verfahren. |
+§ 6. (1) Der Vorsitzende jedes Senates hat die zur Verhandlung und Entscheidung nötigen Vorbereitungen zu treffen. Er hat die Geschäfte unter die Mitglieder zu verteilen; er kann einen Berichterstatter bestellen.
+(2) Der Vorsitzende des Senates hat die Sitzungen und Verhandlungen zu leiten.
+(3) Soweit eine Beeidigung von Sachverständigen erforderlich ist, hat sie der Vorsitzende des Senates vorzunehmen.
+(4) Der Vorsitzende des Senates hat die Abstimmung zu leiten.
+(5) Der Vorsitzende des Senates hat die Durchführung der Beschlüsse des Senates zu überwachen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12005901","since":"1959-09-12"} -->
+
+§ 7. (1) Der Senat faßt seine Beschlüsse mit Stimmenmehrheit. Eine Stimmenthaltung ist nicht zulässig.
+(2) Die Stimmen sind in nachstehender Reihenfolge abzugeben:
+- a) In Senaten nach § 1 Abs. 1 stimmt zuerst das Mitglied der zweiten Gruppe, sodann das Mitglied der ersten Gruppe (§ 21 des Besatzungsschädengesetzes) und zuletzt der Vorsitzende ab.
+- b) In verstärkten Senaten nach § 1 Abs. 2 stimmen die Mitglieder der zweiten Gruppe zuerst, und zwar das dem Lebensalter jüngere Mitglied vor dem älteren; sodann stimmen die Mitglieder der ersten Gruppe, und zwar das rangjüngere Mitglied vor dem rangälteren. Ein Beamter der Verwendungsgruppe B stimmt jedenfalls vor einem Beamten der Verwendungsgruppe A. Zuletzt stimmt der Vorsitzende ab.
+- c) Im Senat nach § 1 Abs. 3 stimmt das rangältere Mitglied vor dem rangjüngeren und zuletzt der Vorsitzende ab.
+Ist ein Berichterstatter bestellt, so stimmt dieser zuerst ab.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12005902","since":"1959-09-12"} -->
+
+§ 8. Bilden sich in Beziehung auf Beträge, über welche zu entscheiden ist, mehr als zwei Meinungen, deren keine die Mehrheit für sich hat, so ist die für den geringsten Betrag abgegebene Stimme der für den nächsthöheren Betrag abgegebenen hinzuzuzählen, damit sich die Stimmenmehrheit ergibt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12005903","since":"1959-09-12"} -->
+
+§ 9. In den Niederschriften über Sitzungen oder Verhandlungen ist auch das Abstimmungsergebnis zu beurkunden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12005904","since":"1959-09-12"} -->
+
+| IV. Bearbeitung der Geschäftsstücke. |
+§ 10. (1) Die Kanzleigeschäfte der Bundesentschädigungskommission sind von einer Geschäftsstelle zu besorgen, deren Personal vom Bundesministerium für Finanzen beigestellt wird.
+(2) Die Kanzleigeschäfte eines Außensenates sind von einer Geschäftsstelle zu besorgen, deren Personal von jener Finanzlandesdirektion beizustellen ist, bei der der Außensenat gebildet wird.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12005905","since":"1959-09-12"} -->
+
+§ 11. (1) Die im Zusammenhang mit dem Einlauf und der Abfertigung von Geschäftsstücken der Bundesentschädigungskommission sich ergebenden Arbeiten (mit Ausnahme der Reinschriften) sind von der Einlauf- und Abgangstelle des Bundesministeriums für Finanzen zu besorgen. Auf jedem einlaufenden Geschäftsstück ist sogleich ein Eingangsvermerk anzubringen.
+(2) Die Geschäftsstelle hat insbesondere folgende Behelfe zu führen:
+- a) je ein Register für die im § 12 genannten Geschäftsfälle;
+- b) ein für alle Register gemeinsames Namensverzeichnis (Kartei);
+- c) eine Sammlung der nach § 26 des Besatzungsschädengesetzes zu erstattenden Gutachten.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12005906","since":"1959-09-12"} -->
+
+§ 13. (1) Die Geschäftsstelle hat die Ausführung der schriftlichen Arbeiten zu besorgen.
+(2) Die schriftlichen Ausfertigungen der Bundesentschädigungskommission sind mit der eigenhändigen Unterschrift des Vorsitzenden der Bundesentschädigungskommission oder des Vorsitzenden des betreffenden Senates zu versehen. An die Stelle der eigenhändigen Unterschrift kann die Beglaubigung des vervielfältigten Namenszeichens durch die Geschäftsstelle treten.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12005907","since":"1959-09-12"} -->
+
+§ 14. (1) Die Bundesentschädigungskommission hat Dienstsiegel, die die Bezeichnung „Bundesentschädigungskommission“ und das Bundeswappen enthalten, zu führen.
+(2) Die Siegel sind für die Ausfertigung von Entscheidungen der Bundesentschädigungskommission zu verwenden. Die Siegel werden vom Leiter der Geschäftsstelle verwahrt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12005908","since":"1959-09-12"} -->
+
+§ 15. (1) Von jeder Entscheidung der Bundesentschädigungskommission ist eine Ausfertigung dem Bundesministerium für Finanzen zu übersenden.
+(2) Außensenate haben überdies eine Ausfertigung ihrer Entscheidung dem Vorsitzenden der Bundesentschädigungskommission zu übermitteln.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12005909","since":"1959-09-12"} -->
+
+| V. Geldgebarung. |
+§ 16. (1) Die von der Bundesentschädigungskommission zuerkannten Entschädigungsbeträge sind von jener Finanzlandesdirektion anzuweisen, die den Entschädigungsfall behandelt hat. Die von der Bundesentschädigungskommission zuerkannten Härteausgleichsbeträge sind durch die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland, Entschädigungsabteilung, Wien, I., Wollzeile 1, anzuweisen.
+(2) Zahlungen auf Grund der Entscheidungen der Bundesentschädigungskommission sind von den Finanzlandesdirektionen binnen vier Wochen nach der an sie erfolgten Zustellung der schriftlichen Ausfertigung der Entscheidung zu vollziehen.
