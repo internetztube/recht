@@ -354,11 +354,11 @@ Tagebuch
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12011491","since":"1986-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR40059115","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 Einsicht in Behelfe und Unterlagen der staatsanwaltschaftlichen
 Behörden
-§ 35. (1) Das Recht auf Einsicht in Tagebücher steht unbeschadet der nachstehenden Bestimmungen nur staatsanwaltschaftlichen Behörden und dem Bundesministerium für Justiz sowie im erforderlichen Umfang jenen Behörden zu, die mit einem Straf- oder Disziplinarverfahren gegen einen Staatsanwalt befaßt sind.
+§ 35. (1) Das Recht auf Einsicht in Tagebücher steht unbeschadet der nachstehenden Bestimmungen nur staatsanwaltschaftlichen Behörden und dem Bundesministerium für Justiz sowie im erforderlichen Umfang jenen Behörden zu, die mit einem Straf- oder Disziplinarverfahren gegen einen Staatsanwalt oder mit einem Verfahren nach dem Amtshaftungsgesetz, BGBl. Nr. 20/1949, gegen den Bund wegen behaupteter Rechtsverletzung eines Organs einer staatsanwaltschaftlichen Behörde befaßt sind.
 (2) Gesetzliche Bestimmungen, wonach einer gesetzgebenden Körperschaft oder der Volksanwaltschaft ein Recht auf Einsicht in Tagebücher zusteht, bleiben unberührt.
 (3) Darüber hinaus kann das Bundesministerium für Justiz oder die Oberstaatsanwaltschaft zum Zwecke der wissenschaftlichen Forschung oder aus anderen vergleichbar wichtigen Gründen Einsicht in Tagebücher gestatten. In diesem Fall soll die Einsicht nicht gewährt werden, bevor seit Zurücklegung der Anzeige oder sonstiger Beendigung des Verfahrens zehn Jahre vergangen sind.
 (4) Bei begründetem rechtlichen Interesse ist in die dem Tagebuch angeschlossenen Anzeigen und Berichte über sicherheitsbehördliche und andere Erhebungen Einsicht zu gewähren, in der Regel jedoch erst nach Zurücklegung der Anzeige, Einstellung oder Abbrechung (§ 412 StPO) des Verfahrens.
