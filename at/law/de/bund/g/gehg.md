@@ -3084,8 +3084,14 @@ Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12111221","since":"1996-05-01"} -->
 
-Überstellung
-§ 107. Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen sinngemäß anzuwenden.
+**Überstellung**
+§ 107. Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen sinngemäß anzuwenden.
+
+## § 107a
+<!-- {"label":"§ 107a","id":"NOR12111222","since":"1996-05-01"} -->
+
+Nebengebühren
+§ 107a. Soweit mit der Anwendung des § 15 auf Beamte des PTA-Bereiches keine Belastungen des Bundeshaushaltes verbunden sind, entfällt die Zustimmung des Bundeskanzlers.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12109236","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
