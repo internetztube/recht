@@ -27,12 +27,15 @@ language_status: "official"
 (2) Besteht eine Topographie aus einer Anordnung an sich alltäglicher Teile, so wird sie dennoch insoweit geschützt, als die Anordnung in ihrer Gesamtheit Eigenart aufweist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12034550","since":"1988-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR12038769","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
 
-Anspruch auf Schutz
+**Anspruch auf Schutz**
 § 3. (1) Anspruch auf Halbleiterschutz hat der Schöpfer der Topographie.
 (2) Ist die Topographie im Rahmen eines Dienstverhältnisses oder sonst im Auftrag eines anderen geschaffen worden, so steht der Anspruch auf Halbleiterschutz, wenn nichts anderes vereinbart wurde, dem Dienstgeber oder dem Auftraggeber zu.
-(3) Kann der nach Abs. 1 oder 2 Anspruchsberechtigte seinen Anspruch mangels Vorliegen der Voraussetzungen nach § 5 nicht geltend machen und ist die Topographie zuvor von einem anderen noch nicht, oder nur vertraulich geschäftlich verwertet worden, so steht der Anspruch demjenigen zu, der vom Anspruchsberechtigten die ausschließliche Zustimmung erhalten hat, die Topographie erstmals im Inland nicht nur vertraulich geschäftlich zu verwerten. Mit der Geltendmachung dieses Anspruches durch Anmeldung erlischt der auf Abs. 1 und 2 gestützte Anspruch.
+(3) Kann der nach Abs. 1 oder 2 Anspruchsberechtigte seinen Anspruch mangels Vorliegen der Voraussetzungen nach § 5 nicht geltend machen, so steht der Anspruch, wenn die Topographie zuvor noch nicht oder nur vertraulich geschäftlich verwertet worden ist, demjenigen zu, der
+- 1. die Topographie zuerst in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum nicht nur vertraulich geschäftlich verwertet hat, und
+- 2. vom Anspruchsberechtigten die ausschließliche Zustimmung erhalten hat, die Topographie im gesamten Geltungsgebiet des Abkommens über den Europäischen Wirtschaftsraum nicht nur vertraulich geschäftlich zu verwerten.
+Mit der Geltendmachung dieses Anspruches durch Anmeldung erlischt der auf Abs. 1 und 2 gestützte Anspruch.
 (4) Der Anspruch auf Halbleiterschutz (Abs. 1 bis 3) ist übertragbar.
 
 ## § 4
@@ -44,16 +47,21 @@ Anspruch auf Schutz
 - 2. beim Patentamt angemeldet worden ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12034552","since":"1988-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR12038770","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
 
-Geltendmachung des Anspruches
-§ 5. (1) Der Anspruch auf Halbleiterschutz (§ 3) kann nur von österreichischen Staatsbürgern sowie von natürlichen Personen, die ihren ständigen Wohnsitz im Inland haben, und von juristischen Personen und Personengesellschaften des Handelsrechtes, die im Inland eine tatsächliche und nicht nur zum Schein bestehende Niederlassung besitzen, geltend gemacht werden.
-(2) Andere können den Anspruch auf Halbleiterschutz nur geltend machen, wenn sie die Staatsangehörigkeit eines Staates haben, der den Personen oder Gesellschaften gemäß Abs. 1 gleichen Schutz gewährt oder wenn sie in einem solchen Staat ihren ständigen Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende Niederlassung besitzen und die Gegenseitigkeit durch zwischenstaatliche Vereinbarung oder durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt worden ist.
+**Geltendmachung des Anspruches**
+§ 5. (1) Der Anspruch auf Halbleiterschutz (§ 3) kann nur von
+- 1. natürlichen Personen, die Staatsangehörige eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum sind oder die ihren gewöhnlichen Aufenthaltsort in einem dieser Staaten haben, sowie
+- 2. juristischen Personen, die eine tatsächliche und nicht nur zum Schein bestehende gewerbliche Niederlassung oder Handelsniederlassung in einem dieser Staaten haben,
+geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften gleichgestellt, die nach dem auf sie anwendbaren Recht Träger von Rechten und Pflichten sein können, ohne juristische Personen zu sein.
+(2) Andere können den Anspruch auf Halbleiterschutz nur geltend machen, wenn
+- 1. sie hiezu auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Rechtes der Europäischen Gemeinschaft berechtigt sind, oder
+- 2. der Staat, dessen Staatsangehörigkeit sie besitzen oder in dem sie ihren gewöhnlichen Aufenthaltsort oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche Niederlassung oder Handelsniederlassung haben, den gemäß Abs. 1 Berechtigten gleichen Schutz gewährt, und die Gegenseitigkeit durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt worden ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12034553","since":"1988-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR12038771","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
 
-Wirkung des Schutzes
+**Wirkung des Schutzes**
 § 6. (1) Das Halbleiterschutzrecht hat die Wirkung, daß der Schutzrechtsinhaber jedem Dritten verbieten kann, im geschäftlichen Verkehr
 - 1. die Topographie oder deren selbständig verwertbare Teile nachzubilden oder Darstellungen zur Herstellung der Topographie anzufertigen;
 - 2. Darstellungen zur Herstellung der Topographie oder das die Topographie oder deren selbständig verwertbare Teile enthaltende Halbleitererzeugnis anzubieten, in Verkehr zu bringen oder zu vertreiben oder zu den genannten Zwecken einzuführen.
@@ -61,11 +69,12 @@ Wirkung des Schutzes
 - 1. Handlungen, die zu nichtgeschäftlichen Zwecken vorgenommen werden,
 - 2. die Nachbildung der Topographie zum Zwecke der Analyse, der Bewertung oder der Lehre oder
 - 3. die geschäftliche Verwertung einer Topographie, die auf Grund einer solchen Analyse oder Bewertung geschaffen wurde und selbst Eigenart (§ 2) aufweist.
+(3) Das ausschließliche Recht gemäß Abs. 1 Z 2 erstreckt sich nicht auf Handlungen, welche vorgenommen werden, wenn die Topographie oder das Halbleitererzeugnis bereits von dem zur Erteilung der Zustimmung für das Inverkehrbringen Berechtigten selbst oder mit seiner Zustimmung in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in Verkehr gebracht worden ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12034554","since":"1988-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR12038772","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
 
-§ 7. Die Wirkung des Halbleiterschutzrechtes tritt gegenüber demjenigen nicht ein, der ein Halbleitererzeugnis erwirbt, ohne zu wissen oder wissen zu müssen, daß es eine geschützte Topographie enthält; sobald er weiß oder wissen muß, daß die Topographie durch ein Halbleiterschutzrecht geschützt ist, muß er dem Schutzrechtsinhaber auf dessen Verlangen für die weitere geschäftliche Verwertung des vorher erworbenen Halbleitererzeugnisses ein nach den Umständen angemessenes Entgelt bezahlen. Der Schutzrechtsinhaber hat Anspruch auf Rechnungslegung nach § 151 des Patentgesetzes 1970, BGBl. Nr. 259.
+§ 7. Die Wirkung des Halbleiterschutzrechtes tritt gegenüber demjenigen nicht ein, der ein Halbleitererzeugnis erwirbt, ohne zu wissen oder wissen zu müssen, daß es eine geschützte Topographie enthält; sobald er weiß oder wissen muß, daß die Topographie durch ein Halbleiterschutzrecht geschützt ist, muß er dem Schutzrechtsinhaber auf dessen Verlangen für die weitere geschäftliche Verwertung des vorher erworbenen Halbleitererzeugnisses ein Entgelt bezahlen, das einer angemessenen Lizenzgebühr entspricht. Der Schutzrechtsinhaber hat Anspruch auf Rechnungslegung nach § 151 des Patentgesetzes 1970, BGBl. Nr. 259.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12034555","since":"1988-10-01"} -->
@@ -162,11 +171,11 @@ Verfahren
 § 17. Soweit nichts anderes bestimmt ist, finden auf das Verfahren die §§ 52 bis 56, 64, 66 bis 73, 77 bis 79, 82 bis 86, 112 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 129 bis 145, 168 und 169 des Patentgesetzes 1970 sinngemäß Anwendung; die im § 132 Abs. 1 lit b des Patentgesetzes 1970 vorgesehene Verfahrensgebühr entspricht der Anmeldegebühr in Patentsachen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12034565","since":"1988-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR12038773","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
 
-Akteneinsicht
+**Akteneinsicht**
 § 18. (1) Die an einem Verfahren Beteiligten sind zur Einsicht in die das Verfahren betreffenden Akten berechtigt.
-(2) In Akten, die erteilte Halbleiterschutzrechte betreffen, kann - ausgenommen Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile - vorbehaltlich der nachfolgenden Bestimmungen jedermann Einsicht nehmen. Dieser Einsicht unterliegen auch die bei der Anmeldung gemäß § 9 Abs. 2 Z 2 vorgelegten Unterlagen und das gegebenenfalls vorgelegte Halbleitererzeugnis selbst, allerdings mit der Maßgabe, daß Einsicht in Unterlagen, die Betriebs- oder Geschäftsgeheimnisse enthalten und vom Anmelder bei der Anmeldung als solche gekennzeichnet worden sind, nur in einem Nichtigkeits-, Aberkennungs- oder Feststellungsverfahren auf Anordnung der Nichtigkeitsabteilung oder in einem Rechtsstreit über die Verletzung des Halbleiterschutzrechtes auf Anordnung des Gerichtes gegenüber den Personen gewährt wird, die an dem Nichtigkeits-, Aberkennungs- oder Feststellungsverfahren oder an dem Rechtsstreit beteiligt sind. Unterlagen, die zur Identifizierung oder Veranschaulichung der Topographie erforderlich sind, dürfen nicht in ihrer Gesamtheit als Betriebs- oder Geschäftsgeheimnisse gekennzeichnet werden.
+(2) In Akten, die eingetragene Halbleiterschutzrechte betreffen, kann – ausgenommen Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile – vorbehaltlich der nachfolgenden Bestimmungen jedermann Einsicht nehmen. Dieser Einsicht unterliegen auch die bei der Anmeldung gemäß § 9 Abs. 2 Z 2 vorgelegten Unterlagen und das gegebenenfalls vorgelegte Halbleitererzeugnis selbst, allerdings mit der Maßgabe, daß Einsicht in Unterlagen, die Betriebs- oder Geschäftsgeheimnisse enthalten und vom Anmelder bei der Anmeldung als solche gekennzeichnet worden sind, nur in einem Nichtigkeits-, Aberkennungs- oder Feststellungsverfahren auf Anordnung der Nichtigkeitsabteilung oder in einem Rechtsstreit über die Verletzung des Halbleiterschutzrechtes auf Anordnung des Gerichtes gegenüber den Personen gewährt wird, die an dem Nichtigkeits-, Aberkennungs- oder Feststellungsverfahren oder an dem Rechtsstreit beteiligt sind. Unterlagen, die zur Identifizierung oder Veranschaulichung der Topographie erforderlich sind, dürfen nicht in ihrer Gesamtheit als Betriebs- oder Geschäftsgeheimnisse gekennzeichnet werden.
 (3) Die Geheimhaltung nach Abs. 2 steht der Akteneinsicht durch denjenigen nicht entgegen, dem gegenüber sich der Schutzrechtsinhaber auf sein Schutzrecht berufen hat.
 
 ## § 19
@@ -182,10 +191,10 @@ Akteneinsicht
 § 20. Wer Gegenstände in einer Weise bezeichnet, die geeignet ist, den Eindruck zu erwecken, daß sie Halbleiterschutz genießen, hat auf Verlangen Auskunft darüber zu geben, auf welches Schutzrecht sich die Bezeichnung stützt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12034568","since":"1988-10-01"} -->
+<!-- {"label":"§ 21","id":"NOR12038774","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
 
 Verletzung von Halbleiterschutzrechten
-§ 21. (1) Wer in seinem Halbleiterschutzrecht verletzt worden ist (§ 6), kann in sinngemäßer Anwendung der §§ 147 bis 154 und 164 des Patentgesetzes 1970 auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe der Bereicherung, angemessene Entschädigung sowie auf Rechnungslegung klagen. Auf Unterlassung und Urteilsveröffentlichung kann auch derjenige klagen, der eine solche Verletzung zu besorgen hat.
+§ 21. (1) Wer in seinem Halbleiterschutzrecht verletzt worden ist (§ 6), kann in sinngemäßer Anwendung der §§ 147 bis 154 des Patentgesetzes 1970 auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe der Bereicherung, angemessene Entschädigung sowie auf Rechnungslegung klagen. Auf Unterlassung und Urteilsveröffentlichung kann auch derjenige klagen, der eine solche Verletzung zu besorgen hat.
 (2) Einstweilige Verfügungen können erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen. Das Gericht kann bei Vorliegen rücksichtswürdiger Gründe eine von ihm erlassene einstweilige Verfügung aufheben, wenn der Gegner angemessene Sicherheit leistet.
 
 ## § 22
