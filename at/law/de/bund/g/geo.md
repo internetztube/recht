@@ -13,7 +13,7 @@ language_status: "official"
 # Geschäftsordnung für die Gerichte I. und II. Instanz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12003845","since":"1995-07-06","amended_by":"BGBl. Nr. 436/1995"} -->
+<!-- {"label":"§ 1","id":"NOR12015509","since":"1995-08-12","amended_by":"BGBl. Nr. 544/1995"} -->
 
 **I. Hauptstück.**
 **Aufbau und Grundsätze des gerichtlichen Dienstes.**
@@ -21,7 +21,7 @@ language_status: "official"
 **Allgemeiner Aufbau der Gerichte.**
 § 1. Gerichtsvorsteher - Gerichtsabteilungen.
 (1) An der Spitze des Gerichtshofes steht der Präsident, an der Spitze des Bezirksgerichtes der Gerichtsvorsteher. Sie sind Träger der Justizverwaltung und vertreten das Gericht nach außen.
-(2) Die Befugnisse und Obliegenheiten, die diese Geschäftsordnung dem Gerichtsvorsteher zuweist, kommen bei den Oberlandesgerichten und den Gerichtshöfen erster Instanz deren jeweiligen Präsidenten zu.
+(2) Die Befugnisse und Obliegenheiten, die diese Geschäftsordnung dem Gerichtsvorsteher zuweist, kommen bei den Oberlandesgerichten und den Gerichtshöfen erster Instanz deren jeweiligem Präsidenten zu.
 (3) Bei Gerichten mit mehr als einem Richter sind Gerichtsabteilungen zu bilden, denen bestimmte Gruppen von Geschäften zuzuweisen sind. Jede Gerichtsabteilung ist mit einem Richter als Leiter und, wenn ihre Geschäfte in Senaten zu erledigen sind, mit der entsprechenden Anzahl von Richtern als Mitgliedern zu besetzen. Bei großen Gerichtshöfen können mehrere Gerichtsabteilungen mit gleichartigem Geschäftskreis zu einer Gruppe vereinigt werden. Die Ratskammer, der Personalsenat, der Verwaltungssenat (§ 73 Abs. 2 GOG.), Senatsmitglieder, die einer Senatsabteilung zugewiesene Geschäfte selbständig zu besorgen haben (§ 21), sowie die Disziplinarsenate und die Disziplinarkommission sind nicht besondere Gerichtsabteilungen.
 (4) Rechtspfleger gehören zur Gerichtsabteilung des Richters, der die Erledigung an sich ziehen kann; doch kann in diesem Falle die Abteilung in mehrere Unterabteilungen zerlegt werden.
 (5) Die Gerichtsabteilungen werden mit fortlaufenden Zahlen bezeichnet. Wenn mehrere Abteilungen zu einer Gruppe vereinigt sind, können sie mit derselben Zahl unter Anfügung von Buchstaben bezeichnet werden. Bei den Einzelrichterabteilungen für das vereinfachte Verfahren ist der Zahl der Buchstabe “E” beizusetzen. Abteilungen die nur eine Gattung von Geschäften zu bearbeiten haben, können durch eine Angabe über den Geschäftskreis bezeichnet werden, zum Beispiel Prozeßabteilung 1, Einzelrichterabteilung 8, Exekutionsabteilung, Schöffengerichtsabteilung 7a, Abteilung 49 für Konkurs- und Ausgleichssachen.
@@ -922,33 +922,33 @@ Ausweise, wiederkehrende Berichte, statistischer Dienst.
 (3) Anordnungen des Gerichtsvorstehers gemäß § 5 Abs. 3 können im Aufsichtswege abgeändert werden. Eine für mehrere oder alle Gerichte des Sprengels bestimmte Anordnung dieser Art gilt als allgemeine Weisung nach Abs. 2.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12003940","since":"1995-07-06","amended_by":"BGBl. Nr. 436/1995"} -->
+<!-- {"label":"§ 95","id":"NOR12015510","since":"1995-08-12","amended_by":"BGBl. Nr. 544/1995"} -->
 
 **Nachschauen**
 § 95. (1) Die Präsidenten der Gerichtshöfe haben im Rahmen der Erfüllung der den Organen der Justizverwaltung übertragenen Aufgaben (§ 73 Abs. 1 GOG) bei den ihnen unterstellten Gerichten regelmäßig Nachschauen vorzunehmen, die Präsidenten der Gerichtshöfe erster Instanz jedoch nur, soweit die Nachschau nicht durch den Präsidenten des Oberlandesgerichts vorgenommen wird.
 (2) Die Nachschau soll in der Weise einer stichprobenartigen Untersuchung durchgeführt und auf ausgewählte Gerichtsabteilungen oder Geschäftskreise eingeschränkt werden; dies vor allem auf Grund von gewonnenen Erfahrungen, den Berichten der letzten inneren Revision und Nachschau, allfälligen Mitteilungen von Vorsitzenden der Rechtsmittelsenate sowie den Auswertungen der automationsunterstützt geführten Geschäftsbehelfe und aktuellen Prüflisten. Eine nähere Überprüfung eines Bereichs ist aber dann vorzunehmen, wenn in diesem auf Grund der Vorbereitungen oder der zwischenweiligen Ergebnisse der Nachschau dienstaufsichtsbehördliche Maßnahmen erforderlich erscheinen.
-(3) Im Rahmen der Nachschau ist unter Bedachtnahme auf die richterliche Unabhängigkeit vor allem zu prüfen, ob die Rechtspflege gesetzmäßig und effizient ausgeübt wird sowie ob die Auslastung der Richter, der Rechtspfleger und möglichst auch der weiteren Gerichtsbediensteten angemessen und gleichmäßig ist; zu diesem Zweck sind stichprobenartig Akten und Geschäftsbehelfe einzusehen, Verhandlungen zu besuchen sowie Gespräche insbesondere mit jenen Richtern, Rechtspflegern und weiteren Gerichtsbediensteten zu führen, deren Geschäfte Gegenstand der Nachschau sind.
-(4) Die Nachschau ist bei den Gerichtshöfen erster Instanz in Abständen von höchstens drei Jahren, bei den Bezirksgerichten in solchen von zwei Jahren vorzunehmen. Fällt in die jeweilige Frist eine innere Revision (§ 98 Abs. 1), die das gesamte Gericht erfaßt, so berechnet sich diese Frist ab dieser inneren Revision.
+(3) Im Rahmen der Nachschau ist unter Bedachtnahme auf die richterliche Unabhängigkeit (§ 73 Abs. 2 GOG) vor allem zu prüfen, ob die Rechtspflege gesetzmäßig und effizient ausgeübt wird sowie ob die Auslastung der Richter, der Rechtspfleger und möglichst auch der weiteren Gerichtsbediensteten angemessen und gleichmäßig ist; zu diesem Zweck sind stichprobenartig Akten und Geschäftsbehelfe einzusehen, Verhandlungen zu besuchen sowie Gespräche insbesondere mit jenen Richtern, Rechtspflegern und weiteren Gerichtsbediensteten zu führen, deren Geschäfte Gegenstand der Nachschau sind.
+(4) Die Nachschau ist bei den Gerichtshöfen erster Instanz in Abständen von höchstens drei Jahren, bei den Bezirksgerichten in solchen von höchstens zwei Jahren vorzunehmen. Fällt in die jeweilige Frist eine innere Revision (§ 98 Abs. 1), die das gesamte Gericht erfaßt, so beginnt diese Frist ab dieser inneren Revision neu zu laufen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12003941","since":"1995-07-06","amended_by":"BGBl. Nr. 436/1995"} -->
+<!-- {"label":"§ 96","id":"NOR12015511","since":"1995-08-12","amended_by":"BGBl. Nr. 544/1995"} -->
 
 § 96. (1) Der Präsident, der eine Nachschau vornimmt, hat sogleich die auf Grund seiner Feststellungen gebotenen Maßnahmen zu treffen oder in die Wege zu leiten und erforderlichenfalls Hilfe anzubieten. Er hat dem überprüften Gericht das Ergebnis seiner Nachschau zur Kenntnis zu bringen, die Mängel, soweit sie nicht geringfügig sind und im kurzen Weg abgestellt wurden, mit den zuständigen Richtern, Rechtspflegern oder weiteren Gerichtsbediensteten in geeigneter Weise zu erörtern und erforderlichenfalls die Behebung der Mängel zu überwachen sowie Vorkehrungen zu ihrer künftigen Vermeidung zu treffen.
 (2) Die wesentlichen Ergebnisse der Nachschau (hervorzuhebende Feststellungen; allfällige erhebliche Mängel, besondere Verfügungen, in die Wege geleitete Maßnahmen und angebotene Hilfen; ein abschließender Befund) sind schriftlich kurz festzuhalten. Sind im Rahmen einer Nachschau erhebliche Mängel festgestellt oder besondere Verfügungen getroffen worden, so ist dies dem Bundesministerium für Justiz mitzuteilen; sonst ist das Bundesministerium für Justiz von den wesentlichen Ergebnissen durchgeführter Nachschauen zusammengefaßt jeweils zum 1. April und 1. Oktober eines jeden Jahres in Kenntnis zu setzen.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12003942","since":"1995-07-06","amended_by":"BGBl. Nr. 436/1995"} -->
+<!-- {"label":"§ 97","id":"NOR12015512","since":"1995-08-12","amended_by":"BGBl. Nr. 544/1995"} -->
 
 **Ergänzende Vorsorgen**
 § 97. (1) Die Präsidenten der Oberlandesgerichte haben zumindest zweimal jährlich mit den Präsidenten der unterstellten Gerichtshöfe erster Instanz die Sicherung der personellen und sachlichen Voraussetzungen für den Betrieb der Gerichte, die aktuellen Fragen der Dienstaufsicht und die in Betracht kommenden Förderungen der Rechtspflege zu erörtern (Präsidentenkonferenz).
 (2) Die Präsidenten der Oberlandesgerichte sollen weiters durch geeignete Maßnahmen die unmittelbaren Kontakte zwischen ihnen und den Richtern, den Rechtspflegern und den weiteren Gerichtsbediensteten ihres Sprengels fördern.
-(3) Die Präsidenten der Gerichtshöfe erster Instanz haben durch häufige Amtsbesuche einen persönlichen Kontakt mit den Richtern, den Rechtspflegern und den weiteren Gerichtsbediensteten ihres Sprengels zu halten und sich durch Gespräche mit ihnen sowie durch andere geeignete Maßnahmen eine unmittelbare Kenntnis über die Personalverhältnisse zu verschaffen und sich über die Bedürfnisse des Sprengels, den Stand und Gang der Geschäfte sowie nach Möglichkeit auch über die Anliegen jedes einzelnen zu informieren.
+(3) Die Präsidenten der Gerichtshöfe erster Instanz haben durch häufige Amtsbesuche einen persönlichen Kontakt mit den Richtern, den Rechtspflegern und den weiteren Gerichtsbediensteten ihres Sprengels zu halten, sich durch Gespräche mit ihnen sowie durch andere geeignete Maßnahmen eine unmittelbare Kenntnis über die Personalverhältnisse zu verschaffen und sich über die Bedürfnisse des Sprengels, den Stand und Gang der Geschäfte sowie nach Möglichkeit auch über die Anliegen jedes einzelnen zu informieren.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12003943","since":"1995-07-06","amended_by":"BGBl. Nr. 436/1995"} -->
+<!-- {"label":"§ 98","id":"NOR12015513","since":"1995-08-12","amended_by":"BGBl. Nr. 544/1995"} -->
 
-§ 98. Sonstige Untersuchungen.
-(1) Die innere Revision (§§ 78a, 78b GOG) ist durch Erlaß des Bundesministeriums für Justiz näher zu regeln.
+**§ 98. Sonstige Untersuchungen.**
+(1) Die innere Revision (§§ 78a, 78b GOG) ist durch Erlaß des Bundesministers für Justiz näher zu regeln.
 (2) Welche Befugnisse dem Rechnungshofe zur Überprüfung der Gebarung der Gerichte in staatswirtschaftlicher Hinsicht zustehen, ergibt sich aus dem Rechnungshofgesetz 1948, BGBl. Nr. 144.
 
 ## § 99
