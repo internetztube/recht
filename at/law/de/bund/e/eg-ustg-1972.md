@@ -118,6 +118,26 @@ Maßnahmen zur Zwischenfinanzierung der Vorratsentlastung
 - 5. Der Bundesminister für Finanzen wird weiters ermächtigt, die gemäß Z. 1 entstandenen Verpflichtungen durch Hinausschieben der Fälligkeit bei sonst unveränderten Bedingungen zu prolongieren oder auch zur Erstreckung der Tilgungsverpflichtungen zu konvertieren. Durch diese Kreditoperationen darf der jeweilige Stand der Verpflichtungen den gemäß Z. 1 festgelegten Gesamtbetrag und, im Falle der Konversion, die gemäß Z. 1 sich ergebende Gesamtbelastung nicht übersteigen.
 - 6. Die Verrechnung aus einer Prolongation oder Konversion gemäß Z. 5 hat in der Anlehensgebarung zu erfolgen.
 
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12045387","since":"1982-01-01","amended_by":"BGBl. Nr. 520/1981"} -->
+
+**Artikel XII**
+**Änderungen auf dem Gebiete des Zivilrechtes**
+- 1. Umstellung langfristiger Verträge
+Beruht eine Leistung auf einem Vertrag, der vor dem 1. Jänner 1973 geschlossen worden ist, und hat sich die umsatzsteuerliche Belastung der Leistung nach dem Umsatzsteuergesetz 1972 für einen Vertragsteil nicht unerheblich erhöht oder vermindert, so kann im ersten Fall der Leistende, im zweiten Fall der Empfänger der Leistung einen angemessenen Ausgleich verlangen; dies gilt nicht, soweit die Vertragsteile etwas anderes vereinbart haben.
+- 2. Sondervorschriften über Mietverträge
+(Anm.: Aufgehoben durch BG BGBl. Nr. 520/1981.)
+- 3. Ersatzrechtliche Sondervorschriften
+Der Umstand, daß jemand, der Anspruch auf Ersatz für eine Sache oder Leistung hat, als Unternehmer zum Abzug von Vorsteuern (§ 12 des Umsatzsteuergesetzes 1972) berechtigt ist, berührt an sich die Bemessung des Ersatzes nicht. Schließt der Ersatzbetrag auch Umsatzsteuer ein, so erwächst jedoch dem Ersatzpflichtigen gegen den Ersatzberechtigten ein Rückersatzanspruch in der Höhe des Umsatzsteuerbetrages, sobald und soweit ihn der Ersatzberechtigte als Vorsteuer abziehen könnte. Dient der Ersatzbetrag dazu, die Wiederbeschaffung oder Wiederherstellung einer Sache oder Leistung zu ermöglichen, so ist als Zeitpunkt, in dem der Ersatzberechtigte den Vorsteuerabzug geltend machen könnte, der Zeitpunkt anzusehen, in dem er dies unter Annahme einer unverzüglichen Wiederbeschaffung oder Wiederherstellung tun könnte. Der Ersatzberechtigte ist verpflichtet, dem Ersatzpflichtigen Auskunft über den Vorsteuerabzug zu geben und ihm in die darauf bezüglichen Belege Einsicht zu gewähren.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR12045388","since":"1982-01-01","amended_by":"BGBl. Nr. 520/1981"} -->
+
+**Artikel XIII**
+**Änderungen des Wohnhaus-Wiederaufbaugesetzes**
+- 1. Die Beiträge nach § 7 Abs. 1 Z 2 lit. a und b sowie § 7a Wohnhaus-Wiederaufbaugesetz, BGBl. Nr. 130/1948, in der am 31. Dezember 1972 geltenden Fassung, sind, wenn sie jährlich entrichtet werden, letztmals am 15. Mai 1972 in Höhe eines Jahresbetrages, und wenn sie vierteljährlich entrichtet werden, letztmals am 15. Feber 1973 in Höhe eines Viertels des Jahresbetrages für 1972 zu entrichten. Die Erhebung rückständiger Beiträge wird hiedurch nicht berührt.
+- 2. (Anm.: Aufgehoben durch BG BGBl. Nr. 520/1981)
+
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR12045389","since":"1973-01-01"} -->
 
