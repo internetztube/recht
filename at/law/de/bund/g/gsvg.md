@@ -94,7 +94,7 @@ Die Ausnahme tritt frühestens mit Beginn des Kalenderjahres, in dem der Antrag 
 (5) War die Pflichtversicherung in einer anderen gesetzlichen Krankenversicherung bzw. die Mitgliedschaft zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers nicht länger als sechs Monate unterbrochen oder waren die Voraussetzungen für eine Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz nicht länger als sechs Monate weggefallen, so lebt die Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz im Sinne des Abs. 4 wieder auf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12117248","since":"1998-01-01","amended_by":"BGBl. I Nr. 86/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40049994","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ausnahmen von der Pflichtversicherung für einzelne Berufsgruppen**
 § 5. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung oder in der Kranken- oder Pensionsversicherung sind Personen ausgenommen, wenn diese Personen auf Grund ihrer Zugehörigkeit zu einer gesetzlichen beruflichen Vertretung (Kammer) und auf Grund der Ausübung einer selbständigen Erwerbstätigkeit im Sinne des § 2 Abs. 1 Z 4 Anspruch auf Leistungen haben, die den Leistungen nach diesem Bundesgesetz gleichartig oder zumindest annähernd gleichwertig sind, und zwar
@@ -310,7 +310,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 - 3. in allen übrigen Fällen jene Einkünfte (§ 25) und/oder jene Pensionsleistungen und/oder jene Alters(Todes)versorgungsleistungen, welche auf Grund einer Tätigkeit bezogen werden, die auf Grund einer Ausnahme gemäß § 5 nicht die Pflichtversicherung in der Krankenversicherung begründet; bei Bezug einer Pensionsleistung und einer Alters(Todes)versorgungsleistung jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage.
 
 ## § 14f
-<!-- {"label":"§ 14f","id":"NOR40022457","since":"2001-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 14f","id":"NOR40043289","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
@@ -370,7 +370,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 19. Die gemäß den §§ 8, 9 und 12 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem Versicherungsträger binnen der im § 18 Abs. 1 genannten Frist zu melden. Für die in der Krankenversicherung mitversicherten Familienangehörigen (§ 10) obliegt die gleiche Meldepflicht demjenigen, der die Anmeldung vorgenommen hat.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12098487","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40043290","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Meldungen der Zahlungsempfänger (Leistungswerber)**
 § 20. (1) Die Leistungsempfänger bzw. Zahlungsempfänger (§ 75) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Anspruchsberechtigte auf Pensionen aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Waisenpensionen haben während des Pensionsbezuges jede Aufnahme einer Erwerbstätigkeit sowie die Höhe des Erwerbseinkommens und jede Änderung der Höhe des Erwerbseinkommens binnen sieben Tagen zu melden, soweit dies für den Fortbestand und das Ausmaß der Bezugsberechtigung maßgebend ist. Einkommensänderungen, die auf Grund der alljährlichen Rentenanpassung in der Kriegsopfer- und Heeresversorgung bewirkt werden, unterliegen nicht der Anzeigeverpflichtung.
@@ -408,7 +408,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40037500","since":"2003-01-01","amended_by":"BGBl. II Nr. 279/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40049996","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -502,7 +502,7 @@ der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirts
 (2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 83 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe sowie für jeden Familienangehörigen des im Präsenz- oder Ausbildungsdienst stehenden Versicherten, für den eine Familienversicherung abgeschlossen wurde (§ 10), den Familienbeitrag in der bisherigen Höhe zu leisten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40043293","since":"2003-04-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40043294","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 3,75 vH einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -510,7 +510,7 @@ der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirts
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 231%, in den Jahren 1999 und 2000 jeweils 250%, im Jahr 2001 219% und in den Jahren 2002 und 2003 jeweils 201%, der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40027104","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 30","id":"NOR40043295","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beiträge zur Weiterversicherung in der Krankenversicherung**
 § 30. (1) Beitragsgrundlage für Weiterversicherte in der Krankenversicherung ist die Höchstbeitragsgrundlage (§ 25 Abs. 5).
@@ -532,7 +532,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (2) Der Beitrag gemäß Abs. 1 ist durch die Satzung festzusetzen. Er darf höchstens 100% des Beitrages der Versicherten zur Pflichtversicherung auf Grund der vorläufigen Beitragsgrundlage (§ 25a) betragen. Die Beiträge sind so festzusetzen, daß mit dem sich hieraus ergebenden Beitragsaufkommen der laufende Aufwand der Zusatzversicherung gedeckt und weiters die Ansammlung bzw. die Erhaltung einer gesonderten Barreserve in der Höhe des dreifachen durchschnittlichen Monatsaufwandes der Zusatzversicherung der letzten zwei Geschäftsjahre sichergestellt erscheint.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12098503","since":"1992-01-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 32","id":"NOR40043296","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beiträge zur Familienversicherung in der Krankenversicherung**
 § 32. (1) Versicherte, die gemäß § 10 eine Familienversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten (Familienbeitrag).
@@ -660,7 +660,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, zulässig.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40043298","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 43a","id":"NOR40043299","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Informations- und Aufklärungspflicht**
 § 43a. Der Versicherungsträger und das Bundesministerium für soziale Sicherheit und Generationen sowie das Bundesministerium für Gesundheit und Frauen haben die Versicherten (LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Der Versicherungsträger hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für soziale Sicherheit und Generationen bzw. des Bundesministeriums für Gesundheit und Frauen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für soziale Sicherheit und Generationen bzw. das Bundesministerium für Gesundheit und Frauen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
@@ -746,7 +746,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 § 49. Die Höchstbeitragsgrundlage ist kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12098525","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 50","id":"NOR40043300","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 50. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
@@ -849,7 +849,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 § 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40017992","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 60","id":"NOR40049998","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 60. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -944,7 +944,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Pensionen verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12117768","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 71","id":"NOR40049999","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Aufrechnung**
 § 71. (1) Der Versicherungsträger darf auf die von ihm zu erbringenden Geldleistungen aufrechnen:
@@ -1238,7 +1238,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40021920","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 92","id":"NOR40050001","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Heilmittel**
 § 92. (1) Heilmittel werden gegen ärztliche Verordnung ohne zeitliche Begrenzung als Pflichtleistung unbeschadet der Bestimmungen des Abs. 3 gewährt.
@@ -1370,7 +1370,7 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40037503","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 100","id":"NOR40050004","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1555,7 +1555,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (5) In den Kalenderjahren 1956 und 1957 erworbene Beitragszeiten der Pensionsversicherung selbständiger bildender Künstler nach dem Allgemeinen Sozialversicherungsgesetz werden in die Pensionsversicherung nach diesem Bundesgesetz übernommen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40017999","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 116","id":"NOR40050007","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzzeiten**
 § 116. (1) Als Ersatzzeiten gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
@@ -1644,7 +1644,7 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 § 117. Zeiten einer Anhaltung, in Ansehung derer ein österreichisches Gericht rechtskräftig einen Entschädigungsanspruch für strafgerichtliche Anhaltung oder Verurteilung zuerkannt hat, und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erworben wurden, gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz erworben hat, als Versicherungszeiten dieser Pensionsversicherung. Hiebei gelten die vor dem Zeitpunkt, ab dem von der betreffenden Versichertengruppe (§ 2 bzw. § 3) erstmals Beiträge zur Gewerblichen Selbständigen-Pensionsversicherung entrichtet werden konnten, gelegenen Anhaltungszeiten als Ersatzzeiten und die nach diesem Zeitpunkt gelegenen Anhaltungszeiten als Beitragszeiten der Pflichtversicherung. Die auf diese Beitragszeiten entfallenden Beiträge hat der Bund an den Versicherungsträger nach den jeweils in Geltung gestandenen Vorschriften nachzuentrichten. Die Beitragsgrundlage ist unter Zugrundelegung der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte aus der im § 116 Abs. 1 Z. 1 genannten Erwerbstätigkeit zu ermitteln; § 127 Abs. 8 ist entsprechend anzuwenden. Für das Ausmaß der Beiträge gilt der nach der zeitlichen Lagerung der Zeiten jeweils in Betracht kommende Beitragssatz. Als Beitragsgrundlage im Sinne des § 127 gilt bei Beitragszeiten die für die Beitragsbemessung herangezogene Beitragsgrundlage, bei Ersatzzeiten der auf den Versicherungsmonat entfallende Teil der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte des Versicherten aus der im § 116 Abs. 1 Z. 1 angeführten Erwerbstätigkeit.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR12116042","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 117a","id":"NOR40050010","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 117a. Der Versicherte ist berechtigt, frühestens zwei Jahre vor Vollendung eines für eine Leistung aus einem Versicherungsfall des Alters maßgebenden Lebensalters beim Versicherungsträger einen Antrag auf Feststellung der nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten zu stellen. Für die Antragstellung ist § 113 Abs. 2 entsprechend anzuwenden.
@@ -1656,7 +1656,7 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 § 117b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 117a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12113576","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 118","id":"NOR40043314","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Unwirksame Beiträge**
 § 118. (1) Beiträge, die nach dem Stichtag (§ 113 Abs. 2) für einen anderen Zeitraum als für das letzte dem Stichtag unmittelbar vorangehende Kalendervierteljahr und für das Kalendervierteljahr, in das der Stichtag fällt, geleistet werden, sind für die Leistung aus dem eingetretenen Versicherungsfall unwirksam.
@@ -1705,7 +1705,7 @@ leistungsunwirksamer Ersatzmonat.
 (3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 139) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40022781","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 120","id":"NOR40050011","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Wartezeit**
 § 120. (1) Der Anspruch auf jede der im § 112 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 119 erfüllt ist.
@@ -1756,7 +1756,7 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 - 9. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruch geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruch geendet hat.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40021938","since":"2003-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 122","id":"NOR40043321","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bemessungsgrundlage**
 § 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) gemäß Abs. 2 aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen. Liegen in dem genannten Zeitraum vorläufige Beitragsgrundlagen gemäß § 25a, die zum Stichtag noch nicht gemäß § 25 Abs. 6 nachbemessen worden sind, so gelten diese vorläufigen Beitragsgrundlagen als Beitragsgrundlagen gemäß § 25 Abs. 2. Die Bemessungsgrundlage ist auf Cent aufzurunden.
@@ -1777,7 +1777,7 @@ bis zum Höchstausmaß von 216. Fällt der Zeitpunkt der Vollendung des 64. Lebe
 (5) Bei Anwendung des Abs. 2 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12113578","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 123","id":"NOR40043324","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bemessungsgrundlage für Zeiten der Kindererziehung (§ 116a)**
 § 123. (1) Bemessungsgrundlage für Zeiten der Kindererziehung ist der Richtsatz gemäß § 150 Abs. 1 lit. a bb.
@@ -1912,7 +1912,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 131a
-<!-- {"label":"§ 131a","id":"NOR40022787","since":"2002-01-01"} -->
+<!-- {"label":"§ 131a","id":"NOR12098622","since":"1996-09-01","amended_by":"BGBl. Nr. 412/1996"} -->
 
 **Vorzeitige Alterspension bei Arbeitslosigkeit**
 § 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -1934,7 +1934,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 131b Abs. 1 Z 1 lit. b.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40037505","since":"2003-01-01"} -->
+<!-- {"label":"§ 131b","id":"NOR12098623","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Gleitpension**
 § 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -2067,7 +2067,7 @@ für 2025: 3 115,86 €
 für 2026: 3 199,99 €)
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40022487","since":"2002-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 132","id":"NOR40050014","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Erwerbsunfähigkeitspension**
 § 132. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -2106,7 +2106,7 @@ Anm. 3: für 2002: 1 814,91 €
 für 2003: 1 823,98 €)
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40011962","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 133","id":"NOR40050017","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -2178,7 +2178,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 138. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 128 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40018006","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 139","id":"NOR40050018","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Alters(Erwerbsunfähigkeits)pension, Ausmaß**
 § 139. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Erwerbsunfähigkeitspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 141 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 125).
@@ -2190,7 +2190,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (7) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12098636","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 141","id":"NOR40043329","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Besonderer Steigerungsbetrag für Beiträge zur Höherversicherung**
 § 141. (1) Für Beiträge zur Höherversicherung, die für Versicherungszeiten geleistet wurden oder gemäß den §§ 127b und 142 als geleistet gelten, ist ein besonderer Steigerungsbetrag zur Alters(Erwerbsunfähigkeits)pension zu gewähren.
@@ -2207,7 +2207,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 142. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 116a oder § 116b handelt.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40018007","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 143","id":"NOR40043330","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 143. (1) Wird in den Fällen des § 131b Abs. 9, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist.
@@ -2223,7 +2223,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
 
 ## § 143a
-<!-- {"label":"§ 143a","id":"NOR40018008","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 143a","id":"NOR40050019","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 143a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 130 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 120) zum Steigerungsbetrag nach § 139 eine Erhöhung um 4% der Gesamtbemessungsgrundlage (§ 125). Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4%. Der Prozentsatz ist auf drei Dezimalstellen zu runden. § 139 Abs. 6 ist so anzuwenden, dass sich der Prozentsatz von 80 für je sechs volle Monate der späteren Inanspruchnahme der Alterspension um 1 bis zum Höchstausmaß von 90 erhöht.
@@ -2329,7 +2329,7 @@ gemäß BGBl. II Nr. 611/2003 für 2004: 1 503,50 €)
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40027123","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 149","id":"NOR40043333","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage und Wertausgleich**
@@ -2370,7 +2370,7 @@ Anm. 2: für 2002: 152,18 €
 für 2003: 156,14 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40038779","since":"2003-01-01","amended_by":"BGBl. I Nr. 8/2003"} -->
+<!-- {"label":"§ 150","id":"NOR40043334","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2487,7 +2487,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40037524","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 160","id":"NOR40050024","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2511,7 +2511,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40080814","since":"1999-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 162","id":"NOR40080815","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Soziale Maßnahmen**
 § 162. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die medizinischen und beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 157 Abs. 3 angestrebten Zieles beizutragen.
@@ -2568,7 +2568,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 168. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40037525","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 169","id":"NOR40050027","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 169. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -2626,7 +2626,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 § 171. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 61a durch die Unterbringung des Erkrankten in einer der im § 169 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 170 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 61a ruht) nicht gewährt.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR40027127","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 172","id":"NOR40050029","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **ABSCHNITT V**
 **Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis und Ausscheiden aus einem solchen**
@@ -2650,10 +2650,10 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 (8) Bei Anwendung der Abs. 1 und 5 sind Versicherungsmonate nach diesem Bundesgesetz, die auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz als Versicherungsmonate gelten, nur einfach zu zählen und nur einer der in Betracht kommenden Versicherungen, und zwar in folgender Reihenfolge, zuzuordnen: Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz, Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40027128","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 173","id":"NOR40034699","since":"2004-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
 
 **Fälligkeit des Überweisungsbetrages**
-§ 173. Der Überweisungsbetrag nach § 172 Abs. 1 ist binnen 18 Monaten nach Einlangen des Anrechnungsbescheides beim zuständigen Versicherungsträger zu leisten. Innerhalb der gleichen Frist sind auch die Beiträge nach § 172 Abs. 3 zu erstatten. Im Fall des § 172 Abs. 3 vorletzter Satz tritt an die Stelle des Anrechnungsbescheides der Antrag des (der) Versicherten. Bei verspäteteter Flüssigmachung ist der Überweisungsbetrag mit dem für das Jahr, in dem der Anrechnungsbescheid bzw. der Antrag beim Versicherungsträger einlangt, geltenden Aufwertungsfaktor nach § 47 aufzuwerten.
+§ 173. Der Überweisungsbetrag nach § 172 Abs. 1 ist binnen 18 Monaten nach Einlangen des Anrechnungsbescheides beim zuständigen Versicherungsträger zu leisten; wird jedoch ein Verfahren zur Versetzung in den Ruhestand eingeleitet, so ist der Überweisungsbetrag unverzüglich zu leisten. Innerhalb der gleichen Frist sind auch die Beiträge nach § 172 Abs. 3 zu erstatten. Im Fall des § 172 Abs. 3 vorletzter Satz tritt an die Stelle des Anrechnungsbescheides der Antrag des (der) Versicherten. Bei verspäteteter Flüssigmachung (Anm.: richtig: verspäteter Flüssigmachung) ist der Überweisungsbetrag mit dem für das Jahr, in dem der Anrechnungsbescheid bzw. der Antrag beim Versicherungsträger einlangt, geltenden Aufwertungsfaktor nach § 47 aufzuwerten.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40027129","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
@@ -2673,7 +2673,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 (4) Wurde beim Ausscheiden eines Dienstnehmers aus dem pensionsversicherungsfreien Dienstverhältnis ein widerruflicher oder befristeter außerordentlicher Ruhe(Versorgungs)genuß in der Höhe eines normalmäßigen Ruhe(Versorgungs)genusses gewährt, so besteht die Verpflichtung des Dienstgebers zur Rückzahlung des Überweisungsbetrages gemäß Abs. 1 erst nach Wegfall dieses außerordentlichen Ruhe(Versorgungs)genusses.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12098673","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 176","id":"NOR40050030","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Fälligkeit der Rückzahlung des Überweisungsbetrages**
 § 176. Der Überweisungsbetrag ist binnen 18 Monaten nach dem Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis zurückzuzahlen. § 173 letzter Satz gilt entsprechend.
@@ -2749,7 +2749,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 184. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12098683","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 185","id":"NOR40050031","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzanspruch des Trägers der Sozialhilfe**
 § 185. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat der Versicherungsträger dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen gemäß den Bestimmungen der §§ 186 und 187 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe die erwachsenen Kosten so weit zu ersetzen, als dem Versicherungsträger selbst Kosten für derartige Sachleistungen erwachsen wären. Das gleiche gilt, wenn Angehörige des Berechtigten unterstützt werden, für solche Ansprüche, die dem Berechtigten mit Rücksicht auf diese Angehörigen zustehen.
@@ -3136,7 +3136,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (4) Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40027133","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 215","id":"NOR40050032","since":"2004-01-01"} -->
 
 **ABSCHNITT IV**
 **Vermögensverwaltung**
@@ -3181,7 +3181,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 § 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 43 Abs. 2.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40043343","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 219","id":"NOR40043344","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
 § 219. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
@@ -3335,7 +3335,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 229e. Die Kammern der freien Berufe (gesetzliche Interessenvertretungen) haben dem Versicherungsträger für die Selbstversicherung in der Krankenversicherung nach § 14a jährlich bis spätestens Ende Jänner eines jeden Jahres eine Liste der per 1. Jänner dieses Jahres eingetragenen Mitglieder zu übermitteln und alle Änderungen hinsichtlich dieser Mitglieder einmal monatlich bekanntzugeben.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40043357","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 230","id":"NOR40050033","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **ABSCHNITT VIII**
 **Bedienstete**
@@ -3888,7 +3888,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 § 272. § 145 Abs. 5 Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Jänner 1997 in Kraft.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR40022496","since":"2002-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 273","id":"NOR40043361","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Schlußbestimmungen zu Art. 8, Abschnitt I des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt I der 22. Novelle)**
 § 273. (1) Es treten in Kraft:
@@ -4130,7 +4130,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 § 285. Die §§ 131 Abs. 1 Z 4 und Abs. 3 sowie 131a Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR40034705","since":"2002-09-01","amended_by":"BGBl. I Nr. 141/2002"} -->
+<!-- {"label":"§ 286","id":"NOR40043362","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Schlussbestimmungen zu Art. 2 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
 § 286. (1) Es treten in Kraft:
@@ -4324,7 +4324,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40043364","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 298","id":"NOR40060154","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
@@ -4659,7 +4659,7 @@ Die Bestimmungen des § 128 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes 
 (Anm.: Abs. 17 bis 20 betreffen andere Rechtsvorschriften)
 
 ## Art. 34
-<!-- {"label":"Art. 34","id":"NOR12161313","since":"1992-03-01"} -->
+<!-- {"label":"Art. 34","id":"NOR40259600","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
 
 **Artikel XXXIV**
 **Schluß- und Übergangsbestimmungen**
