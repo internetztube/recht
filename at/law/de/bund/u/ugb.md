@@ -12,6 +12,766 @@ language_status: "official"
 
 # Unternehmensgesetzbuch
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12021538","since":"1939-03-01"} -->
+
+§ 6. (1) Die in Betreff der Kaufleute gegebenen Vorschriften finden auch auf die Handelsgesellschaften Anwendung.
+(2) Die Rechte und Pflichten eines Vereins, dem das Gesetz ohne Rücksicht auf den Gegenstand des Unternehmens die Eigenschaft eines Kaufmanns beilegt, werden durch die Vorschrift des § 4 Abs. 1 nicht berührt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12021539","since":"1939-03-01"} -->
+
+§ 7. Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum Gewerbebetrieb ausgeschlossen oder von gewissen Voraussetzungen abhängig gemacht ist, wird die Anwendung der die Kaufleute betreffenden Vorschriften dieses Gesetzbuchs nicht berührt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12021550","since":"1939-03-01"} -->
+
+**Dritter Abschnitt.**
+**Handelsfirma.**
+§ 17. (1) Die Firma eines Kaufmanns ist der Name, unter dem er im Handel seine Geschäfte betreibt und die Unterschrift abgibt.
+(2) Ein Kaufmann kann unter seiner Firma klagen und verklagt werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12021551","since":"1939-03-01"} -->
+
+§ 18. (1) Ein Kaufmann, der sein Geschäft ohne Gesellschafter oder nur mit einem stillen Gesellschafter betreibt, hat seinen Familiennamen mit mindestens einem ausgeschriebenen Vornamen als Firma zu führen.
+(2) Der Firma darf kein Zusatz beigefügt werden, der ein Gesellschaftsverhältnis andeutet oder sonst geeignet ist, eine Täuschung über die Art oder den Umfang des Geschäfts oder die Verhältnisse des Geschäftsinhabers herbeizuführen. Zusätze, die zur Unterscheidung der Person oder des Geschäfts dienen, sind gestattet.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12021552","since":"1939-03-01"} -->
+
+§ 19. (1) Die Firma einer offenen Handelsgesellschaft hat den Namen wenigstens eines der Gesellschafter mit einem das Vorhandensein einer Gesellschaft andeutenden Zusatz oder die Namen aller Gesellschafter zu enthalten.
+(2) Die Firma einer Kommanditgesellschaft hat den Namen wenigstens eines persönlich haftenden Gesellschafters mit einem das Vorhandensein einer Gesellschaft andeutenden Zusatze zu enthalten.
+(3) Die Beifügung von Vornamen ist nicht erforderlich.
+(4) Die Namen anderer Personen als der persönlich haftenden Gesellschafter dürfen in die Firma einer offenen Handelsgesellschaft oder einer Kommanditgesellschaft nicht aufgenommen werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12021554","since":"1939-03-01"} -->
+
+§ 21. Wird ohne eine Änderung der Person der Name des Geschäftsinhabers oder der in der Firma enthaltene Name eines Gesellschafters geändert, so kann die bisherige Firma fortgeführt werden.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12021556","since":"1939-03-01"} -->
+
+§ 23. Die Firma kann nicht ohne das Handelsgeschäft, für welches sie geführt wird, veräußert werden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12021557","since":"1939-03-01"} -->
+
+§ 24. (1) Wird jemand in ein bestehendes Handelsgeschäft als Gesellschafter aufgenommen oder tritt ein neuer Gesellschafter in eine Handelsgesellschaft ein oder scheidet aus einer solchen ein Gesellschafter aus, so kann ungeachtet dieser Veränderung die bisherige Firma fortgeführt werden.
+(2) Bei dem Ausscheiden eines Gesellschafters, dessen Name in der Firma enthalten ist, bedarf es zur Fortführung der Firma der ausdrücklichen Einwilligung des Gesellschafters oder seiner Erben.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12021569","since":"1939-03-01"} -->
+
+§ 35. Die Mitglieder des Vorstandes und die Liquidatoren einer juristischen Person haben ihre Unterschrift zur Aufbewahrung bei dem Gerichte zu zeichnen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12021582","since":"1939-03-01"} -->
+
+**Fünfter Abschnitt.**
+**Prokura und Handlungsvollmacht.**
+§ 48. (1) Die Prokura kann nur von dem Inhaber des Handelsgeschäfts oder seinem gesetzlichen Vertreter und nur mittels ausdrücklicher Erklärung erteilt werden.
+(2) Die Erteilung kann an mehrere Personen gemeinschaftlich erfolgen (Gesamtprokura).
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12021583","since":"1939-03-01"} -->
+
+§ 49. (1) Die Prokura ermächtigt zu allen Arten von gerichtlichen und außergerichtlichen Geschäften und Rechtshandlungen, die der Betrieb eines Handelsgewerbes mit sich bringt.
+(2) Zur Veräußerung und Belastung von Grundstücken ist der Prokurist nur ermächtigt, wenn ihm diese Befugnis besonders erteilt ist.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12021584","since":"1939-03-01"} -->
+
+§ 50. (1) Eine Beschränkung des Umfanges der Prokura ist Dritten gegenüber unwirksam.
+(2) Dies gilt insbesondere von der Beschränkung, daß die Prokura nur für gewisse Geschäfte oder gewisse Arten von Geschäften oder nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten ausgeübt werden soll.
+(3) Eine Beschränkung der Prokura auf den Betrieb einer von mehreren Niederlassungen des Geschäftsinhabers ist Dritten gegenüber nur wirksam, wenn die Niederlassungen unter verschiedenen Firmen betrieben werden. Eine Verschiedenheit der Firmen im Sinne dieser Vorschrift wird auch dadurch begründet, daß für eine Zweigniederlassung der Firma ein Zusatz beigefügt wird, der sie als Firma der Zweigniederlassung bezeichnet.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12021585","since":"1939-03-01"} -->
+
+§ 51. Der Prokurist hat in der Weise zu zeichnen, daß er der Firma seinen Namen mit einem die Prokura andeutenden Zusatze beifügt.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12021586","since":"1939-03-01"} -->
+
+§ 52. (1) Die Prokura ist ohne Rücksicht auf das der Erteilung zu Grunde liegende Rechtsverhältnis jederzeit widerruflich, unbeschadet des Anspruchs auf die vertragsmäßige Vergütung.
+(2) Die Prokura ist nicht übertragbar.
+(3) Die Prokura erlischt nicht durch den Tod des Inhabers des Handelsgeschäfts.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12021588","since":"1939-03-01"} -->
+
+§ 54. (1) Ist jemand ohne Erteilung der Prokura zum Betrieb eines Handelsgewerbes oder zur Vornahme einer bestimmten zu einem Handelsgewerbe gehörigen Art von Geschäften oder zur Vornahme einzelner zu einem Handelsgewerbe gehöriger Geschäfte ermächtigt, so erstreckt sich die Vollmacht (Handlungsvollmacht) auf alle Geschäfte und Rechtshandlungen, die der Betrieb eines derartigen Handelsgewerbes oder die Vornahme derartiger Geschäfte gewöhnlich mit sich bringt.
+(2) Zur Veräußerung oder Belastung von Grundstücken, zur Eingebung von Wechselverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozeßführung ist der Handlungsbevollmächtigte nur ermächtigt, wenn ihm eine solche Befugnis besonders erteilt ist.
+(3) Sonstige Beschränkungen der Handlungsvollmacht braucht in Dritter nur dann gegen sich gelten zu lassen, wenn er sie kannte oder kennen mußte.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12021589","since":"1939-03-01"} -->
+
+§ 55. (1) Die Vorschriften des § 54 finden auch auf Handlungsbevollmächtigte Anwendung, die als Handlungsreisende zur Vornahme von Geschäften an Orten verwendet werden, an denen sich eine Niederlassung des Geschäftsinhabers nicht befindet.
+(2) Die Reisenden gelten insbesondere für ermächtigt, den Kaufpreis aus den von ihnen abgeschlossenen Verkäufen einzuziehen und dafür Zahlungsfristen zu bewilligen.
+(3) Die Anzeige von Mängeln einer Ware, die Erklärung, daß eine Ware zur Verfügung gestellt werde, sowie andere Erklärungen solcher Art können dem anwesenden Reisenden gegenüber abgegeben werden.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12021590","since":"1939-03-01"} -->
+
+§ 56. Wer in einem Laden oder in einem offenen Warenlager angestellt ist, gilt als ermächtigt zu Verkäufen und Empfangnahmen, die in einem derartigen Laden oder Warenlager gewöhnlich geschehen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12021591","since":"1939-03-01"} -->
+
+§ 57. Der Handlungsbevollmächtigte hat sich bei der Zeichnung jedes eine Prokura andeutenden Zusatzes zu enthalten; er hat mit einem das Vollmachtsverhältnis ausdrückenden Zusatze zu zeichnen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12021592","since":"1939-03-01"} -->
+
+§ 58. Der Handlungsbevollmächtigte kann ohne Zustimmung des Inhabers des Handelsgeschäfts seine Handlungsvollmacht auf einen anderen nicht übertragen.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12021639","since":"1939-03-01"} -->
+
+Zweites Buch.
+Handelsgesellschaften und stille Gesellschaft.
+**Erster Abschnitt.**
+Offene Handelsgesellschaft.
+Erster Titel.
+**Errichtung der Gesellschaft.**
+§ 105. (1) Eine Gesellschaft, deren Zweck auf den Vertrieb eines Handelsgewerbes unter gemeinschaftlicher Firma gerichtet ist, ist eine offene Handelsgesellschaft, wenn bei keinem der Gesellschafter die Haftung gegenüber den Gesellschaftsgläubigern beschränkt ist.
+(2) Auf die offene Handelsgesellschaft finden, soweit nicht in diesem Abschnitt ein anderes vorgeschrieben ist, die Vorschriften des Bürgerlichen Gesetzbuchs über die Gesellschaft Anwendung.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12021643","since":"1939-03-01"} -->
+
+Zweiter Titel.
+**Rechtsverhältnis der Gesellschafter unter einander.**
+§ 109. Das Rechtsverhältnis der Gesellschafter untereinander richtet sich zunächst nach dem Gesellschaftsvertrage; die Vorschriften der §§ 110 bis 122 finden nur insoweit Anwendung, als nicht durch den Gesellschaftsvertrag ein anderes bestimmt ist.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12021644","since":"1939-03-01"} -->
+
+§ 110. (1) Macht der Gesellschafter in den Gesellschaftsangelegenheiten Aufwendungen, die er den Umständen nach für erforderlich halten darf, oder erleidet er unmittelbar durch seine Geschäftsführung oder aus Gefahren, die mit ihr untrennbar verbunden sind, Verluste, so ist ihm die Gesellschaft zum Ersatze verpflichtet.
+(2) Aufgewendetes Geld hat die Gesellschaft von der Zeit der Aufwendung an zu verzinsen.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12021645","since":"1939-03-01"} -->
+
+§ 111. (1) Ein Gesellschafter, der seine Geldeinlage nicht zur rechten Zeit einzahlt oder eingenommenes Gesellschaftsgeld nicht zur rechten Zeit an die Gesellschaftskasse abliefert oder unbefugt Geld aus der Gesellschaftskasse für sich entnimmt, hat Zinsen von dem Tage an zu entrichten, an welchem die Zahlung oder die Ablieferung hätte geschehen sollen oder die Herausnahme des Geldes erfolgt ist.
+(2) Die Geltendmachung eines weiteren Schadens ist nicht ausgeschlossen.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12021646","since":"1939-03-01"} -->
+
+§ 112. (1) Ein Gesellschafter darf ohne Einwilligung der anderen Gesellschafter weder in dem Handelszweige der Gesellschaft Geschäfte machen noch an einer anderen gleichartigen Handelsgesellschaft als persönlich haftender Gesellschafter Teil nehmen.
+(2) Die Einwilligung zur Teilnahme an einer anderen Gesellschaft gilt als erteilt, wenn den übrigen Gesellschaftern bei Eingehung der Gesellschaft bekannt ist, daß der Gesellschafter an einer anderen Gesellschaft als persönlich haftender Gesellschafter teilnimmt, und gleichwohl die Aufgabe dieser Beteiligung nicht ausdrücklich bedungen wird.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12021647","since":"1939-03-01"} -->
+
+§ 113. (1) Verletzt ein Gesellschafter die ihm nach § 112 obliegende Verpflichtung, so kann die Gesellschaft Schadensersatz fordern; sie kann statt dessen von dem Gesellschafter verlangen, daß er die für eigene Rechnung gemachten Geschäfte als für Rechnung der Gesellschaft eingegangen gelten lasse und die aus Geschäften für fremde Rechnung bezogene Vergütung herausgebe oder seinen Anspruch auf die Vergütung abtrete.
+(2) Über die Geltendmachung dieser Ansprüche beschließen die übrigen Gesellschafter.
+(3) Die Ansprüche verjähren in drei Monaten von dem Zeitpunkt an, in welchem die übrigen Gesellschafter von dem Abschlusse des Geschäfts oder von der Teilnahme des Gesellschafters an der anderen Gesellschaft Kenntnis erlangen; sie verjähren ohne Rücksicht auf diese Kenntnis in fünf Jahren von ihrer Entstehung an.
+(4) Das Recht der Gesellschafter, die Auflösung der Gesellschaft zu verlangen, wird durch diese Vorschriften nicht berührt.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12021648","since":"1939-03-01"} -->
+
+§ 114. (1) Zur Führung der Geschäfte der Gesellschaft sind alle Gesellschafter berechtigt und verpflichtet.
+(2) Ist im Gesellschaftsvertrage die Geschäftsführung einem Gesellschafter oder mehreren Gesellschaftern übertragen, so sind die übrigen Gesellschafter von der Geschäftsführung ausgeschlossen.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12021649","since":"1939-03-01"} -->
+
+§ 115. (1) Steht die Geschäftsführung allen oder mehreren Gesellschaftern zu, so ist jeder von ihnen allein zu handeln berechtigt; widerspricht jedoch ein anderer geschäftsführender Gesellschafter der Vornahme einer Handlung, so muß diese unterbleiben.
+(2) Ist im Gesellschaftsvertrage bestimmt, daß die Gesellschafter, denen die Geschäftsführung zusteht, nur zusammen handeln können, so bedarf es für jedes Geschäft der Zustimmung aller geschäftsführenden Gesellschafter, es sei denn, daß Gefahr im Verzug ist.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12021650","since":"1939-03-01"} -->
+
+§ 116. (1) Die Befugnis zur Geschäftsführung erstreckt sich auf alle Handlungen, die der gewöhnliche Betrieb des Handelsgewerbes der Gesellschaft mit sich bringt.
+(2) Zur Vornahme von Handlungen, die darüber hinausgehen, ist ein Beschluß sämtlicher Gesellschafter erforderlich.
+(3) Zur Bestellung eines Prokuristen bedarf es der Zustimmung aller geschäftsführenden Gesellschafter, es sei denn, daß Gefahr im Verzug ist. Der Widerruf der Prokura kann von jedem der zur Erteilung oder zur Mitwirkung bei der Erteilung befugten Gesellschafter erfolgen.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12021651","since":"1939-03-01"} -->
+
+§ 117. Die Befugnis zur Geschäftsführung kann einem Gesellschafter auf Antrag der übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Geschäftsführung.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR12021653","since":"1939-03-01"} -->
+
+§ 119. (1) Für die von den Gesellschaftern zu fassenden Beschlüsse bedarf es der Zustimmung aller zur Mitwirkung bei der Beschlußfassung berufenen Gesellschafter.
+(2) Hat nach dem Gesellschaftsvertrage die Mehrheit der Stimmen zu entscheiden, so ist die Mehrheit im Zweifel nach der Zahl der Gesellschafter zu berechnen.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12021655","since":"1939-03-01"} -->
+
+§ 121. (1) Von dem Jahresgewinne gebührt jedem Gesellschafter zunächst ein Anteil in Höhe von vier vom Hundert seines Kapitalanteils. Reicht der Jahresgewinn hierzu nicht aus, so bestimmen sich die Anteile nach einem entsprechend niedrigeren Satze.
+(2) Bei der Berechnung des nach Abs. 1 einem Gesellschafter zukommenden Gewinnanteils werden Leistungen, die der Gesellschafter im Laufe des Geschäftsjahrs als Einlage gemacht hat, nach dem Verhältnisse der seit der Leistung abgelaufenen Zeit berücksichtigt. Hat der Gesellschafter im Laufe des Geschäftsjahrs Geld auf seinen Kapitalanteil entnommen, so werden die entnommenen Beträge nach dem Verhältnisse der bis zur Entnahme abgelaufenen Zeit berücksichtigt.
+(3) Derjenige Teil des Jahresgewinns, welcher die nach den Abs. 1, 2 zu berechnenden Gewinnanteile übersteigt, sowie der Verlust eines Geschäftsjahrs wird unter die Gesellschafter nach Köpfen verteilt.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12021656","since":"1939-03-01"} -->
+
+§ 122. (1) Jeder Gesellschafter ist berechtigt, aus der Gesellschaftskasse Geld bis zum Betrage von vier vom Hundert seines für das letzte Geschäftsjahr festgestellten Kapitalanteils zu seinen Lasten zu erheben und, soweit es nicht zum offenbaren Schaden der Gesellschaft gereicht, auch die Auszahlung seines den bezeichneten Betrag übersteigenden Anteils am Gewinne des letzten Jahres zu verlangen.
+(2) Im Übrigen ist ein Gesellschafter nicht befugt, ohne Einwilligung der anderen Gesellschafter seinen Kapitalanteil zu vermindern.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12021658","since":"1939-03-01"} -->
+
+§ 124. (1) Die offene Handelsgesellschaft kann unter ihrer Firma Rechte erwerben und Verbindlichkeiten eingehen, Eigentum und andere dingliche Rechte an Grundstücken erwerben, vor Gericht klagen und verklagt werden.
+(2) Zur Zwangsvollstreckung in das Gesellschaftsvermögen ist ein gegen die Gesellschaft gerichteter vollstreckbarer Schuldtitel erforderlich.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12021660","since":"1939-03-01"} -->
+
+§ 126. (1) Die Vertretungsmacht der Gesellschafter erstreckt sich auf alle gerichtlichen und außergerichtlichen Geschäfte und Rechtshandlungen einschließlich der Veräußerung und Belastung von Grundstücken sowie der Erteilung und des Widerrufs einer Prokura.
+(2) Eine Beschränkung des Umfanges der Vertretungsmacht ist Dritten gegenüber unwirksam; dies gilt insbesondere von der Beschränkung, daß sich die Vertretung nur auf gewisse Geschäfte oder Arten von Geschäften erstrecken oder daß sie nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten stattfinden soll.
+(3) In Betreff der Beschränkung auf den Betrieb einer von mehreren Niederlassungen der Gesellschaft finden die Vorschriften des § 50 Abs. 3 entsprechende Anwendung.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12021661","since":"1939-03-01"} -->
+
+§ 127. Die Vertretungsmacht kann einem Gesellschafter auf Antrag der übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Vertretung der Gesellschaft.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12021662","since":"1939-03-01"} -->
+
+§ 128. Die Gesellschafter haften für die Verbindlichkeiten der Gesellschaft den Gläubigern als Gesamtschuldner persönlich. Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12021663","since":"1939-03-01"} -->
+
+§ 129. (1) Wird ein Gesellschafter wegen einer Verbindlichkeit der Gesellschaft in Anspruch genommen, so kann er Einwendungen, die nicht in seiner Person begründet sind, nur insoweit geltend machen, als sie von der Gesellschaft erhoben werden können.
+(2) Der Gesellschafter kann die Befriedigung des Gläubigers verweigern, solange der Gesellschaft das Recht zusteht, das ihrer Verbindlichkeit zu Grunde liegende Rechtsgeschäft anzufechten.
+(3) Die gleiche Befugnis hat der Gesellschafter, solange sich der Gläubiger durch Aufrechnung gegen eine fällige Forderung der Gesellschaft befriedigen kann.
+(4) Aus einem gegen die Gesellschaft gerichteten vollstreckbaren Schuldtitel findet die Zwangsvollstreckung gegen die Gesellschafter nicht statt.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12021664","since":"1939-03-01"} -->
+
+§ 130. (1) Wer in eine bestehende Gesellschaft eintritt, haftet gleich den anderen Gesellschaftern nach Maßgabe der §§ 128, 129 für die vor seinem Eintritte begründeten Verbindlichkeiten der Gesellschaft, ohne Unterschied, ob die Firma eine Änderung erleidet oder nicht.
+(2) Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR12021665","since":"1939-03-01"} -->
+
+Vierter Titel.
+Auflösung der Gesellschaft und Ausscheiden von Gesellschaftern.
+§ 131. Die offene Handelsgesellschaft wird aufgelöst:
+- 1. durch den Ablauf der Zeit, für welche sie eingegangen ist;
+- 2. durch Beschluß der Gesellschafter;
+- 3. durch die Eröffnung des Konkurses über das Vermögen der Gesellschaft;
+- 4. durch den Tod eines Gesellschafters, sofern nicht aus dem Gesellschaftsvertrage sich ein anderes ergibt;
+- 5. durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters;
+- 6. durch Kündigung und durch gerichtliche Entscheidung.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR12021666","since":"1939-03-01"} -->
+
+§ 132. Die Kündigung eines Gesellschafters kann, wenn die Gesellschaft für unbestimmte Zeit eingegangen ist, nur für den Schluß eines Geschäftsjahrs erfolgen; sie muß mindestens sechs Monate vor diesem Zeitpunkte stattfinden.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12021667","since":"1939-03-01"} -->
+
+§ 133. (1) Auf Antrag eines Gesellschafters kann die Auflösung der Gesellschaft vor dem Ablaufe der für ihre Dauer bestimmten Zeit oder bei einer für unbestimmte Zeit eingegangenen Gesellschaft ohne Kündigung durch gerichtliche Entscheidung ausgesprochen werden, wenn ein wichtiger Grund vorliegt.
+(2) Ein solcher Grund ist insbesondere vorhanden, wenn ein anderer Gesellschafter eine ihm nach dem Gesellschaftsvertrag obliegende wesentliche Verpflichtung vorsätzlich oder aus grober Fahrlässigkeit verletzt oder wenn die Erfüllung einer solchen Verpflichtung unmöglich wird.
+(3) Eine Vereinbarung, durch welche das Recht des Gesellschafters, die Auflösung der Gesellschaft zu verlangen, ausgeschlossen oder diesen Vorschriften zuwider beschränkt wird, ist nichtig.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12021668","since":"1939-03-01"} -->
+
+§ 134. Eine Gesellschaft, die für die Lebenszeit eines Gesellschafters eingegangen ist oder nach dem Ablaufe der für ihre Dauer bestimmten Zeit stillschweigend fortgesetzt wird, steht im Sinne der Vorschriften der §§ 132, 133 einer für unbestimmte Zeit eingegangenen Gesellschaft gleich.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12021669","since":"1939-03-01"} -->
+
+§ 135. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht ist, auf Grund eines nicht bloß vorläufig vollstreckbaren Schuldtitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahrs für diesen Zeitpunkt kündigen.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12021670","since":"1939-03-01"} -->
+
+§ 136. Wird die Gesellschaft in anderer Weise als durch Kündigung aufgelöst, so gilt die Befugnis eines Gesellschafters zur Geschäftsführung zu seinen Gunsten gleichwohl als fortbestehend, bis er von der Auflösung Kenntnis erlangt oder die Auflösung kennen muß.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR12021671","since":"1939-03-01"} -->
+
+§ 137. (1) Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst, so hat der Erbe des verstorbenen Gesellschafters den übrigen Gesellschaftern den Tod unverzüglich anzuzeigen und bei Gefahr im Verzuge die von seinem Erblasser zu besorgenden Geschäfte fortzuführen, bis die übrigen Gesellschafter in Gemeinschaft mit ihm anderweit Fürsorge treffen können. Die übrigen Gesellschafter sind in gleicher Weise zur einstweiligen Fortführung der von ihnen zu besorgenden Geschäfte verpflichtet. Die Gesellschaft gilt insoweit als fortbestehend.
+(2) Die Vorschriften des Abs. 1 Satz 2, 3 finden auch im Falle der Auflösung der Gesellschaft durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters Anwendung.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12021672","since":"1939-03-01"} -->
+
+§ 138. Ist im Gesellschaftsvertrage bestimmt, daß, wenn ein Gesellschafter kündigt oder stirbt oder wenn der Konkurs über sein Vermögen eröffnet wird, die Gesellschaft unter den übrigen Gesellschaftern fortbestehen soll, so scheidet mit dem Zeitpunkt, in welchem mangels einer solchen Bestimmung die Gesellschaft aufgelöst werden würde, der Gesellschafter, in dessen Person das Ereignis eintritt, aus der Gesellschaft aus.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12021674","since":"1939-03-01"} -->
+
+§ 140. (1) Tritt in der Person eines Gesellschafters ein Umstand ein, der nach § 133 für die übrigen Gesellschafter das Recht begründet, die Auflösung der Gesellschaft zu verlangen, so kann vom Gericht anstatt der Auflösung die Ausschließung dieses Gesellschafters aus der Gesellschaft ausgesprochen werden, sofern die übrigen Gesellschafter dies beantragen.
+(2) Für die Auseinandersetzung zwischen der Gesellschaft und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkte maßgebend, in welchem die Klage auf Ausschließung erhoben ist.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12021675","since":"1939-03-01"} -->
+
+§ 141. (1) Macht ein Privatgläubiger eines Gesellschafters von dem ihm nach § 135 zustehenden Rechte Gebrauch, so können die übrigen Gesellschafter auf Grund eines von ihnen gefaßten Beschlusses dem Gläubiger erklären, daß die Gesellschaft unter ihnen fortbestehen solle. In diesem Falle scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus.
+(2) Diese Vorschriften finden im Falle der Eröffnung des Konkurses über das Vermögen eines Gesellschafters mit der Maßgabe Anwendung, daß die Erklärung gegenüber dem Konkursverwalter zu erfolgen hat und daß der Gemeinschuldner mit dem Zeitpunkte der Eröffnung des Konkurses als aus der Gesellschaft ausgeschieden gilt.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12021676","since":"1939-03-01"} -->
+
+§ 142. (1) Sind nur zwei Gesellschafter vorhanden, so kann, wenn in der Person des einen von ihnen die Voraussetzungen vorliegen, unter welchen bei einer größeren Zahl von Gesellschaftern seine Ausschließung aus der Gesellschaft zulässig sein würde, der andere Gesellschafter auf seinen Antrag vom Gerichte für berechtigt erklärt werden, das Geschäft ohne Liquidation mit Aktiven und Passiven zu übernehmen.
+(2) Macht bei einer aus zwei Gesellschaftern bestehenden Gesellschaft ein Privatgläubiger des einen Gesellschafters von der ihm nach § 135 zustehenden Befugnis Gebrauch oder wird über das Vermögen des einen Gesellschafters der Konkurs eröffnet, so ist der andere Gesellschafter berechtigt, das Geschäft in der bezeichneten Weise zu übernehmen.
+(3) Auf die Auseinandersetzung finden die für den Fall des Ausscheidens eines Gesellschafters aus der Gesellschaft geltenden Vorschriften entsprechende Anwendung.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12021679","since":"1939-03-01"} -->
+
+Fünfter Titel.
+**Liquidation der Gesellschaft.**
+§ 145. (1) Nach der Auflösung der Gesellschaft findet die Liquidation statt, sofern nicht eine andere Art der Auseinandersetzung von den Gesellschaftern vereinbart oder über das Vermögen der Gesellschaft der Konkurs eröffnet ist.
+(2) Ist die Gesellschaft durch Kündigung des Gläubigers eines Gesellschafters oder durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Konkursverwalters unterbleiben.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR12021680","since":"1939-03-01"} -->
+
+§ 146. (1) Die Liquidation erfolgt, sofern sie nicht durch Beschluß der Gesellschafter oder durch den Gesellschaftsvertrag einzelnen Gesellschaftern oder anderen Personen übertragen ist, durch sämtliche Gesellschafter als Liquidatoren. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen.
+(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Bezirke die Gesellschaft ihren Sitz hat; das Gericht kann in einem solchen Falle Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern im Falle des § 135 auch der Gläubiger, durch den die Kündigung erfolgt ist.
+(3) Ist über das Vermögen eines Gesellschafters der Konkurs eröffnet, so tritt der Konkursverwalter an die Stelle des Gesellschafters.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12021681","since":"1939-03-01"} -->
+
+§ 147. Die Abberufung von Liquidatoren geschieht durch einstimmigen Beschluß der nach § 146 Abs. 2, 3 Beteiligten; sie kann auf Antrag eines Beteiligten aus wichtigen Gründen auch durch das Gericht erfolgen.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12021683","since":"1939-03-01"} -->
+
+§ 149. Die Liquidatoren haben die laufenden Geschäfte zu beendigen, die Forderungen einzuziehen, das übrige Vermögen in Geld umzusetzen und die Gläubiger zu befriedigen; zur Beendigung schwebender Geschäfte können sie auch neue Geschäfte eingehen. Die Liquidatoren vertreten innerhalb ihres Geschäftskreises die Gesellschaft gerichtlich und außergerichtlich.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12021685","since":"1939-03-01"} -->
+
+§ 151. Eine Beschränkung des Umfanges der Befugnisse der Liquidatoren ist Dritten gegenüber unwirksam.
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12021686","since":"1939-03-01"} -->
+
+§ 152. Gegenüber den nach § 146 Abs. 2, 3 Beteiligten haben die Liquidatoren, auch wenn sie vom Gerichte bestellt sind, den Anordnungen Folge zu leisten, welche die Beteiligten in Betreff der Geschäftsführung einstimmig beschließen.
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12021687","since":"1939-03-01"} -->
+
+§ 153. Die Liquidatoren haben ihre Unterschrift in der Weise abzugeben, daß sie der bisherigen, als Liquidationsfirma zu bezeichnenden Firma ihren Namen beifügen.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12021688","since":"1939-03-01"} -->
+
+§ 154. Die Liquidatoren haben bei dem Beginne sowie bei der Beendigung der Liquidation eine Bilanz aufzustellen.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12021689","since":"1939-03-01"} -->
+
+§ 155. (1) Das nach Berichtigung der Schulden verbleibende Vermögen der Gesellschaft ist von den Liquidatoren nach dem Verhältnisse der Kapitalanteile, wie sie sich auf Grund der Schlußbilanz ergeben, unter die Gesellschafter zu verteilen.
+(2) Das während der Liquidation entbehrliche Geld wird vorläufig verteilt. Zur Deckung noch nicht fälliger oder streitiger Verbindlichkeiten sowie zur Sicherung der den Gesellschaftern bei der Schlußverteilung zukommenden Beträge ist das Erforderliche zurückzubehalten. Die Vorschriften des § 122 Abs. 1 finden während der Liquidation keine Anwendung.
+(3) Entsteht über die Verteilung des Gesellschaftsvermögens Streit unter den Gesellschaftern, so haben die Liquidatoren die Verteilung bis zur Entscheidung des Streites auszusetzen.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12021690","since":"1939-03-01"} -->
+
+§ 156. Bis zur Beendigung der Liquidation kommen in Bezug auf das Rechtsverhältnis der bisherigen Gesellschafter unter einander sowie der Gesellschaft zu Dritten die Vorschriften des zweiten und dritten Titels zur Anwendung, soweit sich nicht aus dem gegenwärtigen Titel oder aus dem Zwecke der Liquidation ein anderes ergibt.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12021692","since":"1939-03-01"} -->
+
+§ 158. Vereinbaren die Gesellschafter statt der Liquidation eine andere Art der Auseinandersetzung, so finden, solange noch ungeteiltes Gesellschaftsvermögen vorhanden ist, im Verhältnisse zu Dritten die für die Liquidation geltenden Vorschriften entsprechende Anwendung.
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR12021694","since":"1939-03-01"} -->
+
+§ 160. Die Unterbrechung der Verjährung gegenüber der aufgelösten Gesellschaft wirkt auch gegenüber den Gesellschaftern, welche der Gesellschaft zur Zeit der Auflösung angehört haben.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12021695","since":"1939-03-01"} -->
+
+**Zweiter Abschnitt.**
+**Kommanditgesellschaft.**
+§ 161. (1) Eine Gesellschaft, deren Zweck auf den Betrieb eines Handelsgewerbes unter gemeinschaftlicher Firma gerichtet ist, ist eine Kommanditgesellschaft, wenn bei einem oder bei einigen von den Gesellschaftern die Haftung gegenüber den Gesellschaftsgläubigern auf den Betrag einer bestimmten Vermögenseinlage beschränkt ist (Kommanditisten), während bei dem anderen Teile der Gesellschafter eine Beschränkung der Haftung nicht stattfindet (persönlich haftende Gesellschafter).
+(2) Soweit nicht in diesem Abschnitt ein anderes vorgeschrieben ist, finden auf die Kommanditgesellschaft die für die offene Handelsgesellschaft geltenden Vorschriften Anwendung.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12021697","since":"1939-03-01"} -->
+
+§ 163. Für das Verhältnis der Gesellschafter unter einander gelten in Ermangelung abweichender Bestimmungen des Gesellschaftsvertrags die besonderen Vorschriften der §§ 164 bis 169.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12021698","since":"1939-03-01"} -->
+
+§ 164. Die Kommanditisten sind von der Führung der Geschäfte der Gesellschaft ausgeschlossen; sie können einer Handlung der persönlich haftenden Gesellschafter nicht widersprechen, es sei denn, daß die Handlung über den gewöhnlichen Betrieb des Handelsgewerbes der Gesellschaft hinausgeht. Die Vorschriften des § 116 Abs. 3 bleiben unberührt.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12021699","since":"1939-03-01"} -->
+
+§ 165. Die §§ 112, 113 finden auf die Kommanditisten keine Anwendung.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12021701","since":"1939-03-01"} -->
+
+§ 167. (1) Die Vorschriften des § 120 über die Berechnung des Gewinns oder Verlustes gelten auch für den Kommanditisten.
+(2) Jedoch wird der einem Kommanditisten zukommende Gewinn seinem Kapitalanteile nur so lange zugeschrieben, als dieser den Betrag der bedungenen Einlage nicht erreicht.
+(3) An dem Verluste nimmt der Kommanditist nur bis zum Betrage seines Kapitalanteils und seiner noch rückständigen Einlage teil.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12021702","since":"1939-03-01"} -->
+
+§ 168. (1) Die Anteile der Gesellschafter am Gewinne bestimmen sich, soweit der Gewinn den Betrag von vier vom Hundert der Kapitalanteile nicht übersteigt, nach den Vorschriften des § 121 Abs. 1, 2.
+(2) In Ansehung des Gewinns, welcher diesen Betrag übersteigt, sowie in Ansehung des Verlustes gilt, soweit nicht ein anderes vereinbart ist, ein den Umständen nach angemessenes Verhältnis der Anteile als bedungen.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12021703","since":"1939-03-01"} -->
+
+§ 169. (1) Der § 122 findet auf den Kommanditisten keine Anwendung. Dieser hat nur Anspruch auf Auszahlung des ihm zukommenden Gewinns; er kann auch die Auszahlung des Gewinns nicht fordern, solange sein Kapitalanteil durch Verlust unter den auf die bedungene Einlage geleisteten Betrag herabgemindert ist oder durch die Auszahlung unter diesen Betrag herabgemindert werden würde.
+(2) Der Kommanditist ist nicht verpflichtet, den bezogenen Gewinn wegen späterer Verluste zurückzuzahlen.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR12021704","since":"1939-03-01"} -->
+
+§ 170. Der Kommanditist ist zur Vertretung der Gesellschaft nicht ermächtigt.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12021705","since":"1939-03-01"} -->
+
+§ 171. (1) Der Kommanditist haftet den Gläubigern der Gesellschaft bis zur Höhe seiner Einlage unmittelbar; die Haftung ist ausgeschlossen, soweit die Einlage geleistet ist.
+(2) Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so wird während der Dauer des Verfahrens das den Gesellschaftsgläubigern nach Abs. 1 zustehende Recht durch den Konkursverwalter ausgeübt.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR12021707","since":"1939-03-01"} -->
+
+§ 173. (1) Wer in eine bestehende Handelsgesellschaft als Kommanditist eintritt, haftet nach Maßgabe der §§ 171, 172 für die vor seinem Eintritte begründeten Verbindlichkeiten der Gesellschaft, ohne Unterschied, ob die Firma eine Änderung erleidet oder nicht.
+(2) Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
+
+## § 177
+<!-- {"label":"§ 177","id":"NOR12021711","since":"1939-03-01"} -->
+
+§ 177. Der Tod eines Kommanditisten hat die Auflösung der Gesellschaft nicht zur Folge.
+
+## § 343
+<!-- {"label":"§ 343","id":"NOR12021772","since":"1939-03-01"} -->
+
+Viertes Buch.
+Handelsgeschäfte.
+**Erster Abschnitt.**
+**Allgemeine Vorschriften.**
+§ 343. (1) Handelsgeschäfte sind alle Geschäfte eines Kaufmanns, die zum Betriebe seines Handelsgewerbes gehören.
+(2) Die im § 1 Abs. 2 bezeichneten Geschäfte sind auch dann Handelsgeschäfte, wenn sie von einem Kaufmann im Betriebe seines gewöhnlich auf andere Geschäfte gerichteten Handelsgewerbes geschlossen werden.
+
+## § 344
+<!-- {"label":"§ 344","id":"NOR12021773","since":"1939-03-01"} -->
+
+§ 344. (1) Die von einem Kaufmanne vorgenommenen Rechtsgeschäfte gelten im Zweifel als zum Betriebe seines Handelsgewerbes gehörig.
+(2) Die von einem Kaufmanne gezeichneten Schuldscheine gelten als im Betriebe seines Handelsgewerbes gezeichnet, sofern nicht aus der Urkunde sich das Gegenteil ergibt.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR12021774","since":"1939-03-01"} -->
+
+§ 345. Auf ein Rechtsgeschäft, das für einen der beiden Teile ein Handelsgeschäft ist, kommen die Vorschriften über Handelsgeschäfte für beide Teile gleichmäßig zur Anwendung, soweit nicht aus diesen Vorschriften sich ein anderes ergibt.
+
+## § 346
+<!-- {"label":"§ 346","id":"NOR12021775","since":"1939-03-01"} -->
+
+§ 346. Unter Kaufleuten ist in Ansehung der Bedeutung und Wirkung von Handlungen und Unterlassungen auf die im Handelsverkehre geltenden Gewohnheiten und Gebräuche Rücksicht zu nehmen.
+
+## § 347
+<!-- {"label":"§ 347","id":"NOR12021776","since":"1939-03-01"} -->
+
+§ 347. (1) Wer aus einem Geschäfte, das auf seiner Seite ein Handelsgeschäft ist, einem Anderen zur Sorgfalt verpflichtet ist, hat für die Sorgfalt eines ordentlichen Kaufmanns einzustehen.
+(2) Unberührt bleiben die Vorschriften des Bürgerlichen Gesetzbuchs, nach welchen der Schuldner in bestimmten Fällen nur grobe Fahrlässigkeit zu vertreten oder nur für diejenige Sorgfalt einzustehen hat, welche er in eigenen Angelegenheiten anzuwenden pflegt.
+
+## § 351
+<!-- {"label":"§ 351","id":"NOR12021780","since":"1939-03-01"} -->
+
+§ 351. Die Vorschriften der §§ 348 bis 350 finden auf die im § 4 bezeichneten Gewerbetreibenden keine Anwendung.
+
+## § 352
+<!-- {"label":"§ 352","id":"NOR12021782","since":"1939-03-01"} -->
+
+§ 352. (1) Die Höhe der gesetzlichen Zinsen, mit Einschluß der Verzugszinsen, ist bei beiderseitigen Handelsgeschäften fünf vom Hundert für das Jahr. Das Gleiche gilt, wenn für eine Schuld aus einem solchen Handelsgeschäfte Zinsen ohne Bestimmung des Zinsfußes versprochen sind.
+(2) Ist in diesem Gesetzbuche die Verpflichtung zur Zahlung von Zinsen ohne Bestimmung der Höhe ausgesprochen, so sind darunter Zinsen zu fünf vom Hundert für das Jahr zu verstehen.
+
+## § 354
+<!-- {"label":"§ 354","id":"NOR12021784","since":"1939-03-01"} -->
+
+§ 354. (1) Wer in Ausübung seines Handelsgewerbes einem anderen Geschäfte besorgt oder Dienste leistet, kann dafür auch ohne Verabredung Provision und, wenn es sich um Aufbewahrung handelt, Lagergeld nach den an dem Orte üblichen Sätzen fordern.
+(2) Für Darlehen, Vorschüsse, Auslagen und andere Verwendungen kann er vom Tage der Leistung an Zinsen berechnen.
+
+## § 355
+<!-- {"label":"§ 355","id":"NOR12021785","since":"1939-03-01"} -->
+
+§ 355. (1) Steht Jemand mit einem Kaufmanne derart in Geschäftsverbindung, daß die aus der Verbindung entspringenden beiderseitigen Ansprüche und Leistungen nebst Zinsen in Rechnung gestellt und in regelmäßigen Zeitabschnitten durch Verrechnung und Feststellung des für den einen oder anderen Teil sich ergebenden Überschusses ausgeglichen werden (laufende Rechnung, Kontokorrent), so kann derjenige, welchem bei dem Rechnungsabschluß ein Überschuß gebührt, von dem Tage des Abschlusses an Zinsen von dem Überschusse verlangen, auch soweit in der Rechnung Zinsen enthalten sind.
+(2) Der Rechnungsabschluß geschieht jährlich einmal, sofern nicht ein anderes bestimmt ist.
+(3) Die laufende Rechnung kann im Zweifel auch während der Dauer einer Rechnungsperiode jederzeit mit der Wirkung gekündigt werden, daß derjenige, welchem nach der Rechnung ein Überschuß gebührt, dessen Zahlung beanspruchen kann.
+
+## § 356
+<!-- {"label":"§ 356","id":"NOR12021786","since":"1939-03-01"} -->
+
+§ 356. (1) Wird eine Forderung, die durch Pfand, Bürgschaft oder in anderer Weise gesichert ist, in die laufende Rechnung aufgenommen, so wird der Gläubiger durch die Anerkennung des Rechnungsabschlusses nicht gehindert, aus der Sicherheit insoweit Befriedigung zu suchen, als sein Guthaben aus der laufenden Rechnung und die Forderung sich decken.
+(2) Haftet ein Dritter für eine in die laufende Rechnung aufgenommene Forderung als Gesamtschuldner, so findet auf die Geltendmachung der Forderung gegen ihn die Vorschrift des Abs. 1 entsprechende Anwendung.
+
+## § 357
+<!-- {"label":"§ 357","id":"NOR12021787","since":"1939-03-01"} -->
+
+§ 357. Hat der Gläubiger eines Beteiligten die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was seinem Schuldner als Überschuß aus der laufenden Rechnung zukommt, so können dem Gläubiger gegenüber Schuldposten, die nach der Pfändung durch neue Geschäfte entstehen, nicht in Rechnung gestellt werden. Geschäfte, die auf Grund eines schon vor der Pfändung bestehenden Rechtes oder einer schon vor diesem Zeitpunkte bestehenden Verpflichtung des Drittschuldners vorgenommen werden, gelten nicht als neue Geschäfte im Sinne dieser Vorschrift.
+
+## § 364
+<!-- {"label":"§ 364","id":"NOR12021794","since":"1939-03-01"} -->
+
+§ 364. (1) Durch das Indossament gehen alle Rechte aus dem indossierten Papier auf den Indossatar über.
+(2) Dem legitimierten Besitzer der Urkunde kann der Schuldner nur solche Einwendungen entgegensetzen, welche die Gültigkeit seiner Erklärung in der Urkunde betreffen oder sich aus dem Inhalte der Urkunde ergeben oder ihm unmittelbar gegen den Besitzer zustehen.
+(3) Der Schuldner ist nur gegen Aushändigung der quittierten Urkunde zur Leistung verpflichtet.
+
+## § 365
+<!-- {"label":"§ 365","id":"NOR12021795","since":"1939-03-01"} -->
+
+§ 365. (1) In Betreff der Form des Indossaments, in Betreff der Legitimation des Besitzers und der Prüfung der Legitimation sowie in Betreff der Verpflichtung des Besitzers zur Herausgabe, finden die Vorschriften der Artikel 11 bis 13, 36, 74 der Wechselordnung entsprechende Anwendung.
+(2) Ist die Urkunde vernichtet oder abhanden gekommen, so unterliegt sie der Kraftloserklärung im Wege des Aufgebotsverfahrens. Ist das Aufgebotsverfahren eingeleitet, so kann der Berechtigte, wenn er bis zur Kraftloserklärung Sicherheit bestellt, Leistung nach Maßgabe der Urkunde von dem Schuldner verlangen.
+
+## § 368
+<!-- {"label":"§ 368","id":"NOR12021798","since":"1939-03-01"} -->
+
+§ 368. (1) Bei dem Verkauf eines Pfandes tritt, wenn die Verpfändung auf der Seite des Pfandgläubigers und des Verpfänders ein Handelsgeschäft ist, an die Stelle der im § 1234 des Bürgerlichen Gesetzbuchs bestimmten Frist von einem Monat eine solche von einer Woche.
+(2) Diese Vorschrift findet auf das gesetzliche Pfandrecht des Kommissionärs, des Spediteurs, des Lagerhalters und des Frachtführers entsprechende Anwendung, auf das Pfandrecht des Spediteurs und des Frachtführers auch dann, wenn nur auf ihrer Seite der Speditions- oder Frachtvertrag ein Handelsgeschäft ist.
+
+## § 370
+<!-- {"label":"§ 370","id":"NOR12021800","since":"1939-03-01"} -->
+
+§ 370. (1) Das Zurückbehaltungsrecht kann auch wegen nicht fälliger Forderungen geltend gemacht werden:
+- 1. wenn über das Vermögen des Schuldners der Konkurs eröffnet ist oder der Schuldner seine Zahlungen eingestellt hat;
+- 2. wenn eine Zwangsvollstreckung in das Vermögen des Schuldners ohne Erfolg versucht ist.
+(2) Der Geltendmachung des Zurückbehaltungsrechts steht die Anweisung des Schuldners oder die Übernahme der Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, nicht entgegen, sofern die im Abs. 1 Nr. 1, 2 bezeichneten Tatsachen erst nach der Übergabe des Gegenstandes oder nach der Übernahme der Verpflichtung dem Gläubiger bekannt werden.
+
+## § 373
+<!-- {"label":"§ 373","id":"NOR12021803","since":"1939-03-01"} -->
+
+**Zweiter Abschnitt.**
+**Handelskauf.**
+§ 373. (1) Ist der Käufer mit der Annahme der Ware im Verzuge, so kann der Verkäufer die Ware auf Gefahr und Kosten des Käufers in einem öffentlichen Lagerhaus oder sonst in sicherer Weise hinterlegen.
+(2) Er ist ferner befugt, nach vorgängiger Androhung die Ware öffentlich versteigern zu lassen; er kann, wenn die Ware einen Börsen- oder Marktpreis hat, nach vorgängiger Androhung den Verkauf auch aus freier Hand durch einen zu solchen Verkäufen öffentlich ermächtigten Handelsmäkler oder durch eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise bewirken. Ist die Ware dem Verderb ausgesetzt und Gefahr im Verzuge, so bedarf es der vorgängigen Androhung nicht; dasselbe gilt, wenn die Androhung aus anderen Gründen untunlich ist.
+(3) Der Selbsthilfeverkauf erfolgt für Rechnung des säumigen Käufers.
+(4) Der Verkäufer und der Käufer können bei der öffentlichen Versteigerung mitbieten.
+(5) Im Falle der öffentlichen Versteigerung hat der Verkäufer den Käufer von der Zeit und dem Orte der Versteigerung vorher zu benachrichtigen; von dem vollzogenen Verkaufe hat er bei jeder Art des Verkaufs dem Käufer unverzüglich Nachricht zu geben. Im Falle der Unterlassung ist er zum Schadenersatze verpflichtet. Die Benachrichtigungen dürfen unterbleiben, wenn sie untunlich sind.
+
+## § 374
+<!-- {"label":"§ 374","id":"NOR12021804","since":"1939-03-01"} -->
+
+§ 374. Durch die Vorschriften des § 373 werden die Befugnisse nicht berührt, welche dem Verkäufer nach dem Bürgerlichen Gesetzbuche zustehen, wenn der Käufer im Verzuge der Annahme ist.
+
+## § 376
+<!-- {"label":"§ 376","id":"NOR12021806","since":"1939-03-01"} -->
+
+§ 376. (1) Ist bedungen, daß die Leistung des einen Teiles genau zu einer festbestimmten Zeit oder innerhalb einer festbestimmten Frist bewirkt werden soll, so kann der andere Teil, wenn die Leistung nicht zu der bestimmten Zeit oder nicht innerhalb der bestimmten Frist erfolgt, von dem Vertrage zurücktreten oder, falls der Schuldner im Verzug ist, statt der Erfüllung Schadensersatz wegen Nichterfüllung verlangen. Erfüllung kann er nur beanspruchen, wenn er sofort nach dem Ablaufe der Zeit oder der Frist dem Gegner anzeigt, daß er auf Erfüllung bestehe.
+(2) Wird Schadensersatz wegen Nichterfüllung verlangt und hat die Ware einen Börsen- oder Marktpreis, so kann der Unterschied des Kaufpreises und des Börsen- oder Marktpreises zur Zeit und am Orte der geschuldeten Leistung gefordert werden.
+(3) Das Ergebnis eines anderweit vorgenommenen Verkaufs oder Kaufes kann, falls die Ware einen Börsen- oder Marktpreis hat, dem Ersatzanspruche nur zu Grunde gelegt werden, wenn der Verkauf oder Kauf sofort nach dem Ablaufe der bedungenen Leistungszeit oder Leistungsfrist bewirkt ist. Der Verkauf oder Kauf muß, wenn er nicht in öffentlicher Versteigerung geschieht, durch einen zu solchen Verkäufen oder Käufen öffentlich ermächtigten Handelsmäkler oder eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise erfolgen.
+(4) Auf den Verkauf mittelst öffentlicher Versteigerung findet die Vorschrift des § 373 Abs. 4 Anwendung. Von dem Verkauf oder Kaufe hat der Gläubiger den Schuldner unverzüglich zu benachrichtigen; im Falle der Unterlassung ist er zum Schadensersatze verpflichtet.
+
+## § 377
+<!-- {"label":"§ 377","id":"NOR12021807","since":"1939-03-01"} -->
+
+§ 377. (1) Ist der Kauf für beide Teile ein Handelsgeschäft, so hat der Käufer die Ware unverzüglich nach der Ablieferung durch den Verkäufer, soweit dies nach ordnungsmäßigem Geschäftsgange tunlich ist, zu untersuchen und, wenn sich ein Mangel zeigt, dem Verkäufer unverzüglich Anzeige zu machen.
+(2) Unterläßt der Käufer die Anzeige, so gilt die Ware als genehmigt, es sei denn, daß es sich um einen Mangel handelt, der bei der Untersuchung nicht erkennbar war.
+(3) Zeigt sich später ein solcher Mangel, so muß die Anzeige unverzüglich nach der Entdeckung gemacht werden; anderenfalls gilt die Ware auch in Ansehung dieses Mangels als genehmigt.
+(4) Zur Erhaltung der Rechte des Käufers genügt die rechtzeitige Absendung der Anzeige.
+(5) Hat der Verkäufer den Mangel arglistig verschwiegen, so kann er sich auf diese Vorschriften nicht berufen.
+
+## § 378
+<!-- {"label":"§ 378","id":"NOR12021808","since":"1939-03-01"} -->
+
+§ 378. Die Vorschriften des § 377 finden auch dann Anwendung, wenn eine andere als die bedungene Ware oder eine andere als die bedungene Menge von Waren geliefert ist, sofern die gelieferte Ware nicht offensichtlich von der Bestellung so erheblich abweicht, daß der Verkäufer die Genehmigung des Käufers als ausgeschlossen betrachten mußte.
+
+## § 379
+<!-- {"label":"§ 379","id":"NOR12021809","since":"1939-03-01"} -->
+
+§ 379. (1) Ist der Kauf für beide Teile ein Handelsgeschäft, so ist der Käufer, wenn er die ihm von einem anderen Orte übersendete Ware beanstandet, verpflichtet, für ihre einstweilige Aufbewahrung zu sorgen.
+(2) Er kann die Ware, wenn sie dem Verderb ausgesetzt und Gefahr im Verzug ist, unter Beobachtung der Vorschriften des § 373 verkaufen lassen.
+
+## § 381
+<!-- {"label":"§ 381","id":"NOR12021811","since":"1939-03-01"} -->
+
+§ 381. (1) Die in diesem Abschnitte für den Kauf von Waren getroffenen Vorschriften gelten auch für den Kauf von Wertpapieren.
+(2) Sie finden auch Anwendung, wenn aus einem von dem Unternehmer zu beschaffenden Stoffe eine nicht vertretbare bewegliche Sache herzustellen ist.
+
+## § 383
+<!-- {"label":"§ 383","id":"NOR12021813","since":"1939-03-01"} -->
+
+**Dritter Abschnitt.**
+**Kommissionsgeschäft.**
+§ 383. Kommissionär ist, wer es gewerbsmäßig übernimmt, Waren oder Wertpapiere für Rechnung eines anderen (des Kommittenten) in eigenem Namen zu kaufen oder zu verkaufen.
+
+## § 384
+<!-- {"label":"§ 384","id":"NOR12021814","since":"1939-03-01"} -->
+
+§ 384. (1) Der Kommissionär ist verpflichtet, das übernommene Geschäft mit der Sorgfalt eines ordentlichen Kaufmanns auszuführen; er hat hierbei das Interesse des Kommittenten wahrzunehmen und dessen Weisungen zu befolgen.
+(2) Er hat dem Kommittenten die erforderlichen Nachrichten zu geben, insbesondere von der Ausführung der Kommission unverzüglich Anzeige zu machen; er ist verpflichtet, dem Kommittenten über das Geschäft Rechenschaft abzulegen und ihm dasjenige herauszugeben, was er aus der Geschäftsbesorgung erlangt hat.
+(3) Der Kommissionär haftet dem Kommittenten für die Erfüllung des Geschäfts, wenn er ihm nicht zugleich mit der Anzeige von der Ausführung der Kommission den Dritten namhaft macht, mit dem er das Geschäft abgeschlossen hat.
+
+## § 386
+<!-- {"label":"§ 386","id":"NOR12021816","since":"1939-03-01"} -->
+
+§ 386. (1) Hat der Kommissionär unter dem ihm gesetzten Preise verkauft oder hat er den ihm für den Einkauf gesetzten Preis überschritten, so muß der Kommittent, falls er das Geschäft als nicht für seine Rechnung abgeschlossen zurückweisen will, dies unverzüglich auf die Anzeige von der Ausführung des Geschäfts erklären; anderenfalls gilt die Abweichung von der Preisbestimmung als genehmigt.
+(2) Erbietet sich der Kommissionär zugleich mit der Anzeige von der Ausführung des Geschäfts zur Deckung des Preisunterschieds, so ist der Kommittent zur Zurückweisung nicht berechtigt. Der Anspruch des Kommittenten auf den Ersatz eines den Preisunterschied übersteigenden Schadens bleibt unberührt.
+
+## § 387
+<!-- {"label":"§ 387","id":"NOR12021817","since":"1939-03-01"} -->
+
+§ 387. (1) Schließt der Kommissionär zu vorteilhafteren Bedingungen ab, als sie ihm von dem Kommittenten gesetzt worden sind, so kommt dies dem Kommittenten zustatten.
+(2) Dies gilt insbesondere, wenn der Preis, für welchen der Kommissionär verkauft, den von dem Kommittenten bestimmten niedrigsten Preis übersteigt oder wenn der Preis, für welchen er einkauft, den von dem Kommittenten bestimmten höchsten Preis nicht erreicht.
+
+## § 388
+<!-- {"label":"§ 388","id":"NOR12021818","since":"1939-03-01"} -->
+
+§ 388. (1) Befindet sich das Gut, welches dem Kommissionär zugesendet ist, bei der Ablieferung in einem beschädigten oder mangelhaften Zustande, der äußerlich erkennbar ist, so hat der Kommissionär die Rechte gegen den Frachtführer oder Schiffer zu wahren, für den Beweis des Zustandes zu sorgen und dem Kommittenten unverzüglich Nachricht zu geben; im Falle der Unterlassung ist er zum Schadensersatze verpflichtet.
+(2) Ist das Gut dem Verderb ausgesetzt oder treten später Veränderungen an dem Gute ein, die dessen Entwertung befürchten lassen, und ist keine Zeit vorhanden, die Verfügung des Kommittenten einzuholen, oder ist der Kommittent in der Erteilung der Verfügung säumig, so kann der Kommissionär den Verkauf des Gutes nach Maßgabe der Vorschriften des § 373 bewirken.
+
+## § 389
+<!-- {"label":"§ 389","id":"NOR12021819","since":"1939-03-01"} -->
+
+§ 389. Unterläßt der Kommittent über das Gut zu verfügen, obwohl er dazu nach Lage der Sache verpflichtet ist, so hat der Kommissionär die nach § 373 dem Verkäufer zustehenden Rechte.
+
+## § 390
+<!-- {"label":"§ 390","id":"NOR12021820","since":"1939-03-01"} -->
+
+§ 390. (1) Der Kommissionär ist für den Verlust und die Beschädigung des in seiner Verwahrung befindlichen Gutes verantwortlich, es sei denn, daß der Verlust oder die Beschädigung auf Umständen beruht, die durch die Sorgfalt eines ordentlichen Kaufmanns nicht abgewendet werden konnten.
+(2) Der Kommissionär ist wegen der Unterlassung der Versicherung des Gutes nur verantwortlich, wenn er von dem Kommittenten angewiesen war, die Versicherung zu bewirken.
+
+## § 391
+<!-- {"label":"§ 391","id":"NOR12021821","since":"1939-03-01"} -->
+
+§ 391. Ist eine Einkaufskommission erteilt, die für beide Teile ein Handelsgeschäft ist, so finden in Bezug auf die Verpflichtung des Kommittenten, das Gut zu untersuchen und dem Kommissionär von den entdeckten Mängeln Anzeige zu machen, sowie in Bezug auf die Sorge für die Aufbewahrung des beanstandeten Gutes und auf den Verkauf bei drohendem Verderbe die für den Käufer geltenden Vorschriften der §§ 377 bis 379 entsprechende Anwendung. Der Anspruch des Kommittenten auf Abtretung der Rechte, die dem Kommissionär gegen den Dritten zustehen, von welchem er das Gut für Rechnung des Kommittenten gekauft hat, wird durch eine verspätete Anzeige des Mangels nicht berührt.
+
+## § 392
+<!-- {"label":"§ 392","id":"NOR12021822","since":"1939-03-01"} -->
+
+§ 392. (1) Forderungen aus einem Geschäfte, das der Kommissionär abgeschlossen hat, kann der Kommittent dem Schuldner gegenüber erst nach der Abtretung geltend machen.
+(2) Jedoch gelten solche Forderungen, auch wenn sie nicht abgetreten sind, im Verhältnisse zwischen dem Kommittenten und dem Kommissionär oder dessen Gläubigern als Forderungen des Kommittenten.
+
+## § 393
+<!-- {"label":"§ 393","id":"NOR12021823","since":"1939-03-01"} -->
+
+§ 393. (1) Wird von dem Kommissionär ohne Zustimmung des Kommittenten einem Dritten ein Vorschuß geleistet oder Kredit gewährt, so handelt der Kommissionär auf eigene Gefahr.
+(2) Insoweit jedoch der Handelsgebrauch am Orte des Geschäfts die Stundung des Kaufpreises mit sich bringt, ist in Ermangelung einer anderen Bestimmung des Kommittenten auch der Kommissionär dazu berechtigt.
+(3) Verkauft der Kommissionär unbefugt auf Kredit, so ist er verpflichtet, dem Kommittenten sofort als Schuldner des Kaufpreises die Zahlung zu leisten. Wäre beim Verkaufe gegen bar der Preis geringer gewesen, so hat der Kommissionär nur den geringeren Preis und, wenn dieser niedriger ist als der ihm gesetzte Preis, auch den Unterschied nach § 386 zu vergüten.
+
+## § 394
+<!-- {"label":"§ 394","id":"NOR12021824","since":"1939-03-01"} -->
+
+§ 394. (1) Der Kommissionär hat für die Erfüllung der Verbindlichkeit des Dritten, mit dem er das Geschäft für Rechnung des Kommittenten abschließt, einzustehen, wenn dies von ihm übernommen oder am Orte seiner Niederlassung Handelsgebrauch ist.
+(2) Der Kommissionär, der für den Dritten einzustehen hat, ist dem Kommittenten für die Erfüllung im Zeitpunkte des Verfalls unmittelbar insoweit verhaftet, als die Erfüllung aus dem Vertragsverhältnisse gefordert werden kann. Er kann eine besondere Vergütung (Delkredereprovision) beanspruchen.
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR12021825","since":"1939-03-01"} -->
+
+§ 395. Ein Kommissionär, der den Ankauf eines Wechsels übernimmt, ist verpflichtet, den Wechsel, wenn er ihn indossiert, in üblicher Weise und ohne Vorbehalt zu indossieren.
+
+## § 397
+<!-- {"label":"§ 397","id":"NOR12021827","since":"1939-03-01"} -->
+
+§ 397. Der Kommissionär hat an dem Kommissionsgute, sofern er es im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann, ein Pfandrecht wegen der auf das Gut verwendeten Kosten, der Provision, der auf das Gut gegebenen Vorschüsse und Darlehen, der mit Rücksicht auf das Gut gezeichneten Wechsel oder in anderer Weise eingegangenen Verbindlichkeiten sowie wegen aller Forderungen aus laufender Rechnung in Kommissionsgeschäften.
+
+## § 398
+<!-- {"label":"§ 398","id":"NOR12021828","since":"1939-03-01"} -->
+
+§ 398. Der Kommissionär kann sich, auch wenn er Eigentümer des Kommissionsguts ist, für die im § 397 bezeichneten Ansprüche nach Maßgabe der für das Pfandrecht geltenden Vorschriften aus dem Gute befriedigen.
+
+## § 399
+<!-- {"label":"§ 399","id":"NOR12021829","since":"1939-03-01"} -->
+
+§ 399. Aus den Forderungen, welche durch das für Rechnung des Kommittenten geschlossene Geschäft begründet sind, kann sich der Kommissionär für die im § 397 bezeichneten Ansprüche vor dem Kommittenten und dessen Gläubigern befriedigen.
+
+## § 400
+<!-- {"label":"§ 400","id":"NOR12021830","since":"1939-03-01"} -->
+
+§ 400. (1) Die Kommission zum Einkauf oder zum Verkaufe von Waren, die einen Börsen- oder Marktpreis haben, sowie von Wertpapieren, bei denen ein Börsen- oder Marktpreis amtlich festgestellt wird, kann, wenn der Kommittent nicht ein anderes bestimmt hat, von dem Kommissionär dadurch ausgeführt werden, daß er das Gut, welches er einkaufen soll, selbst als Verkäufer liefert oder das Gut, welches er verkaufen soll, selbst als Käufer übernimmt.
+(2) Im Falle einer solchen Ausführung der Kommission beschränkt sich die Pflicht des Kommissionärs, Rechenschaft über die Abschließung des Kaufes oder Verkaufs abzulegen, auf den Nachweis, daß bei dem berechneten Preise der zur Zeit der Ausführung der Kommission bestehende Börsen- oder Marktpreis eingehalten ist. Als Zeit der Ausführung gilt der Zeitpunkt, in welchem der Kommissionär die Anzeige von der Ausführung zur Absendung an den Kommittenten abgegeben hat.
+(3) Ist bei einer Kommission, die während der Börsen- oder Marktzeit auszuführen war, die Ausführungsanzeige erst nach dem Schlusse der Börse oder des Marktes zur Absendung abgegeben, so darf der berechnete Preis für den Kommittenten nicht ungünstiger sein als der Preis, der am Schlusse der Börse oder des Marktes bestand.
+(4) Bei einer Kommission, die zu einem bestimmten Kurse (erster Kurs, Mittelkurs, letzter Kurs) ausgeführt werden soll, ist der Kommissionär ohne Rücksicht auf den Zeitpunkt der Absendung der Ausführungsanzeige berechtigt und verpflichtet, diesen Kurs dem Kommittenten in Rechnung zu stellen.
+(5) Bei Wertpapieren und Waren, für welche der Börsen- oder Marktpreis amtlich festgestellt wird, kann der Kommissionär im Falle der Ausführung der Kommission durch Selbsteintritt dem Kommittenten keinen ungünstigeren Preis als den amtlich festgestellten in Rechnung stellen.
+
+## § 401
+<!-- {"label":"§ 401","id":"NOR12021831","since":"1939-03-01"} -->
+
+§ 401. (1) Auch im Falle der Ausführung der Kommission durch Selbsteintritt hat der Kommissionär, wenn er bei Anwendung pflichtmäßiger Sorgfalt die Kommission zu einem günstigeren als dem nach § 400 sich ergebenden Preise ausführen konnte, dem Kommittenten den günstigeren Preis zu berechnen.
+(2) Hat der Kommissionär vor der Absendung der Ausführungsanzeige aus Anlaß der erteilten Kommission an der Börse oder am Markte ein Geschäft mit einem Dritten abgeschlossen, so darf er dem Kommittenten keinen ungünstigeren als den hierbei vereinbarten Preis berechnen.
+
+## § 402
+<!-- {"label":"§ 402","id":"NOR12021832","since":"1939-03-01"} -->
+
+§ 402. Die Vorschriften des § 400 Abs. 2 bis 5 und des § 401 können nicht durch Vertrag zum Nachteile des Kommittenten abgeändert werden.
+
+## § 403
+<!-- {"label":"§ 403","id":"NOR12021833","since":"1939-03-01"} -->
+
+§ 403. Der Kommissionär, der das Gut selbst als Verkäufer liefert oder als Käufer übernimmt, ist zu der gewöhnlichen Provision berechtigt und kann die bei Kommissionsgeschäften sonst regelmäßig vorkommenden Kosten berechnen.
+
+## § 404
+<!-- {"label":"§ 404","id":"NOR12021834","since":"1939-03-01"} -->
+
+§ 404. Die Vorschriften der §§ 397, 398 finden auch im Falle der Ausführung der Kommission durch Selbsteintritt Anwendung.
+
+## § 405
+<!-- {"label":"§ 405","id":"NOR12021835","since":"1939-03-01"} -->
+
+§ 405. (1) Zeigt der Kommissionär die Ausführung der Kommission an, ohne ausdrücklich zu bemerken, daß er selbst eintreten wolle, so gilt dies als Erklärung, daß die Ausführung durch Abschluß des Geschäfts mit einem Dritten für Rechnung des Kommittenten erfolgt sei.
+(2) Eine Vereinbarung zwischen dem Kommittenten und dem Kommissionär, daß die Erklärung darüber, ob die Kommission durch Selbsteintritt oder durch Abschluß mit einem Dritten ausgeführt sei, später als am Tage der Ausführungsanzeige abgegeben werden dürfe, ist nichtig.
+(3) Widerruft der Kommittent die Kommission und geht der Widerruf dem Kommissionär zu, bevor die Ausführungsanzeige zur Absendung abgegeben ist, so steht dem Kommissionär das Recht des Selbsteintritts nicht mehr zu.
+
+## § 407
+<!-- {"label":"§ 407","id":"NOR12021837","since":"1939-03-01"} -->
+
+**Vierter Abschnitt.**
+**Speditionsgeschäft.**
+§ 407. (1) Spediteur ist, wer es gewerbsmäßig übernimmt, Güterversendungen durch Frachtführer oder durch Verfrachter von Seeschiffen für Rechnung eines anderen (des Versenders) in eigenem Namen zu besorgen.
+(2) Auf die Rechte und Pflichten des Spediteurs finden, soweit dieser Abschnitt keine Vorschriften enthält, die für den Kommissionär geltenden Vorschriften, insbesondere die Vorschriften der §§ 388 bis 390 über die Empfangnahme, die Aufbewahrung und die Versicherung des Gutes, Anwendung.
+
+## § 408
+<!-- {"label":"§ 408","id":"NOR12021838","since":"1939-03-01"} -->
+
+§ 408. (1) Der Spediteur hat die Versendung, insbesondere die Wahl der Frachtführer, Verfrachter und Zwischenspediteure, mit der Sorgfalt eines ordentlichen Kaufmanns auszuführen; er hat hierbei das Interesse des Versenders wahrzunehmen und dessen Weisungen zu befolgen.
+(2) Der Spediteur ist nicht berechtigt, dem Versender eine höhere als die mit dem Frachtführer oder dem Verfrachter bedungene Fracht zu berechnen.
+
+## § 409
+<!-- {"label":"§ 409","id":"NOR12021839","since":"1939-03-01"} -->
+
+§ 409. Der Spediteur hat die Provision zu fordern, wenn das Gut dem Frachtführer oder dem Verfrachter zur Beförderung übergeben ist.
+
+## § 410
+<!-- {"label":"§ 410","id":"NOR12021840","since":"1939-03-01"} -->
+
+§ 410. Der Spediteur hat wegen der Fracht, der Provision, der Auslagen und Verwendungen sowie wegen der auf das Gut gegebenen Vorschüsse ein Pfandrecht an dem Gute, sofern er es noch im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann.
+
+## § 411
+<!-- {"label":"§ 411","id":"NOR12021841","since":"1939-03-01"} -->
+
+§ 411. (1) Bedient sich der Spediteur eines Zwischenspediteurs, so hat dieser zugleich die seinem Vormanne zustehenden Rechte, insbesondere dessen Pfandrecht, auszuüben.
+(2) Soweit der Vormann wegen seiner Forderung von dem Nachmanne befriedigt wird, geht die Forderung und das Pfandrecht des Vormanns auf den Nachmann über. Dasselbe gilt von der Forderung und dem Pfandrecht des Frachtführers, soweit der Zwischenspediteur ihn befriedigt.
+
+## § 412
+<!-- {"label":"§ 412","id":"NOR12021842","since":"1939-03-01"} -->
+
+§ 412. (1) Der Spediteur ist, wenn nicht ein anderes bestimmt ist, befugt, die Beförderung des Gutes selbst auszuführen.
+(2) Macht er von dieser Befugnis Gebrauch, so hat er zugleich die Rechte und Pflichten eines Frachtführers oder Verfrachters; er kann die Provision, die bei Speditionsgeschäften sonst regelmäßig vorkommenden Kosten sowie die gewöhnliche Fracht verlangen.
+
+## § 413
+<!-- {"label":"§ 413","id":"NOR12021843","since":"1939-03-01"} -->
+
+§ 413. (1) Hat sich der Spediteur mit dem Versender über einen bestimmten Satz der Beförderungskosten geeinigt, so hat er ausschließlich die Rechte und Pflichten eines Frachtführers. Er kann in einem solchen Falle Provisionen nur verlangen, wenn es besonders vereinbart ist.
+(2) Bewirkt der Spediteur die Versendung des Gutes zusammen mit den Gütern anderer Versender auf Grund eines für seine Rechnung über eine Sammelladung geschlossenen Frachtvertrags, so finden die Vorschriften des Abs. 1 Anwendung, auch wenn eine Einigung über einen bestimmten Satz der Beförderungskosten nicht stattgefunden hat. Der Spediteur kann in diesem Falle eine den Umständen nach angemessene Fracht, höchstens aber die für die Beförderung des einzelnen Gutes gewöhnliche Fracht verlangen.
+
+## § 414
+<!-- {"label":"§ 414","id":"NOR12021844","since":"1939-03-01"} -->
+
+§ 414. (1) Die Ansprüche gegen den Spediteur wegen Verlustes, Minderung, Beschädigung oder verspäteter Ablieferung des Gutes verjähren in einem Jahre. Die Verjährungsfrist kann durch Vertrag verlängert werden.
+(2) Die Verjährung beginnt im Falle der Beschädigung oder Minderung mit dem Ablaufe des Tages, an welchem die Ablieferung stattgefunden hat, im Falle des Verlustes oder der verspäteten Ablieferung mit dem Ablaufe des Tages, an welchem die Ablieferung hätte bewirkt sein müssen.
+(3) Die im Abs. 1 bezeichneten Ansprüche können nach der Vollendung der Verjährung nur aufgerechnet werden, wenn vorher der Verlust, die Minderung, die Beschädigung oder die verspätete Ablieferung dem Spediteur angezeigt oder die Anzeige an ihn abgesendet worden ist. Der Anzeige an den Spediteur steht es gleich, wenn gerichtliche Beweisaufnahme zur Sicherung des Beweises beantragt oder in einem zwischen dem Versender und dem Empfänger oder einem späteren Erwerber des Gutes wegen des Verlustes, der Minderung, der Beschädigung oder der verspäteten Ablieferung anhängigen Rechtsstreite dem Spediteur der Streit verkündet wird.
+(4) Diese Vorschriften finden keine Anwendung, wenn der Spediteur den Verlust, die Minderung, die Beschädigung oder die verspätete Ablieferung des Gutes vorsätzlich herbeigeführt hat.
+
 ## § 416
 <!-- {"label":"§ 416","id":"NOR12021846","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
 
@@ -63,3 +823,2022 @@ language_status: "official"
 <!-- {"label":"§ 424","id":"NOR12021854","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
 
 § 424. Ist von dem Lagerhalter ein Lagerschein ausgestellt, der durch Indossament übertragen werden kann, so hat, wenn das Gut von dem Lagerhalter übernommen ist, die Übergabe des Lagerscheins an denjenigen, welcher durch den Schein zur Empfangnahme des Gutes legitimiert wird, für den Erwerb von Rechten an dem Gute dieselben Wirkungen wie die Übergabe des Gutes.
+
+## § 425
+<!-- {"label":"§ 425","id":"NOR12021855","since":"1939-03-01"} -->
+
+**Sechster Abschnitt.**
+**Frachtgeschäft.**
+§ 425. Frachtführer ist, wer es gewerbsmäßig übernimmt, die Beförderung von Gütern zu Lande oder auf Flüssen oder sonstigen Binnengewässern auszuführen.
+
+## § 426
+<!-- {"label":"§ 426","id":"NOR12021856","since":"1939-03-01"} -->
+
+§ 426. (1) Der Frachtführer kann die Ausstellung eines Frachtbriefs verlangen.
+(2) Der Frachtbrief soll enthalten:
+- 1. den Ort und den Tag der Ausstellung;
+- 2. den Namen und den Wohnort des Frachtführers;
+- 3. den Namen dessen, an welchen das Gut abgeliefert werden soll (des Empfängers);
+- 4. den Ort der Ablieferung;
+- 5. die Bezeichnung des Gutes nach Beschaffenheit, Menge und Merkzeichen;
+- 6. die Bezeichnung der für eine zoll- oder steueramtliche Behandlung oder polizeiliche Prüfung nötigen Begleitpapiere;
+- 7. die Bestimmung über die Fracht sowie im Falle ihrer Vorausbezahlung einen Vermerk über die Vorausbezahlung;
+- 8. die besonderen Vereinbarungen, welche die Beteiligten über andere Punkte, namentlich über die Zeit, innerhalb welcher die Beförderung bewirkt werden soll, über die Entschädigung wegen verspäteter Ablieferung und über die auf dem Gute haftenden Nachnahmen, getroffen haben;
+- 9. die Unterschrift des Absenders; eine im Wege der mechanischen Vervielfältigung hergestellte Unterschrift ist genügend.
+(3) Der Absender haftet dem Frachtführer für die Richtigkeit und die Vollständigkeit der in den Frachtbrief aufgenommenen Angaben.
+
+## § 427
+<!-- {"label":"§ 427","id":"NOR12021857","since":"1939-03-01"} -->
+
+§ 427. Der Absender ist verpflichtet, dem Frachtführer die Begleitpapiere zu übergeben, welche zur Erfüllung der Zoll-, Steuer- oder Polizeivorschriften vor der Ablieferung an den Empfänger erforderlich sind. Er haftet dem Frachtführer, sofern nicht diesem ein Verschulden zur Last fällt, für alle Folgen, die aus dem Mangel, der Unzulänglichkeit oder der Unrichtigkeit der Papiere entstehen.
+
+## § 428
+<!-- {"label":"§ 428","id":"NOR12021858","since":"1939-03-01"} -->
+
+§ 428. (1) Ist über die Zeit, binnen welcher der Frachtführer die Beförderung bewirken soll, nichts bedungen, so bestimmt sich die Frist, innerhalb deren er die Reise anzutreten und zu vollenden hat, nach dem Ortsgebrauche. Besteht ein Ortsgebrauch nicht, so ist die Beförderung binnen einer den Umständen nach angemessenen Frist zu bewirken.
+(2) Wird der Antritt oder die Fortsetzung der Reise ohne Verschulden des Absenders zeitweilig verhindert, so kann der Absender von dem Vertrage zurücktreten; er hat jedoch den Frachtführer, wenn diesem kein Verschulden zur Last fällt, für die Vorbereitung der Reise, die Wiederausladung und den zurückgelegten Teil der Reise zu entschädigen. Über die Höhe der Entschädigung entscheidet der Ortsgebrauch; besteht ein Ortsgebrauch nicht, so ist eine den Umständen nach angemessene Entschädigung zu gewähren.
+
+## § 429
+<!-- {"label":"§ 429","id":"NOR12021859","since":"1939-03-01"} -->
+
+§ 429. (1) Der Frachtführer haftet für den Schaden, der durch Verlust oder Beschädigung des Gutes in der Zeit von der Annahme bis zur Ablieferung oder durch Versäumung der Lieferzeit entsteht, es sei denn, daß der Verlust, die Beschädigung oder die Verspätung auf Umständen beruht, die durch die Sorgfalt eines ordentlichen Frachtführers nicht abgewendet werden konnten.
+(2) Für den Verlust oder die Beschädigung von Kostbarkeiten, Kunstgegenständen, Geld und Wertpapieren haftet der Frachtführer nur, wenn ihm diese Beschaffenheit oder der Wert des Gutes bei der Übergabe zur Beförderung angegeben worden ist.
+
+## § 430
+<!-- {"label":"§ 430","id":"NOR12021860","since":"1939-03-01"} -->
+
+§ 430. (1) Muß auf Grund des Frachtvertrags von dem Frachtführer für gänzlichen oder teilweisen Verlust des Gutes Ersatz geleistet werden, so ist der gemeine Handelswert und in dessen Ermangelung der gemeine Wert zu ersetzen, welchen Gut derselben Art und Beschaffenheit am Orte der Ablieferung in dem Zeitpunkte hatte, in welchem die Ablieferung zu bewirken war; hiervon kommt in Abzug, was in Folge des Verlustes an Zöllen und sonstigen Kosten sowie an Fracht erspart ist.
+(2) Im Falle der Beschädigung ist der Unterschied zwischen dem Verkaufswerte des Gutes im beschädigten Zustand und dem gemeinen Handelswert oder dem gemeinen Werte zu ersetzen, welchen das Gut ohne die Beschädigung am Orte und zur Zeit der Ablieferung gehabt haben würde; hiervon kommt in Abzug, was infolge der Beschädigung an Zöllen und sonstigen Kosten erspart ist.
+(3) Ist der Schaden durch Vorsatz oder grobe Fahrlässigkeit des Frachtführers herbeigeführt, so kann Ersatz des vollen Schadens gefordert werden.
+
+## § 431
+<!-- {"label":"§ 431","id":"NOR12021861","since":"1939-03-01"} -->
+
+§ 431. Der Frachtführer hat ein Verschulden seiner Leute und ein Verschulden anderer Personen, deren er sich bei der Ausführung der Beförderung bedient, in gleichem Umfange zu vertreten wie eigenes Verschulden.
+
+## § 432
+<!-- {"label":"§ 432","id":"NOR12021862","since":"1939-03-01"} -->
+
+§ 432. (1) Übergibt der Frachtführer zur Ausführung der von ihm übernommenen Beförderung das Gut einem anderen Frachtführer, so haftet er für die Ausführung der Beförderung bis zur Ablieferung des Gutes an den Empfänger.
+(2) Der nachfolgende Frachtführer tritt dadurch, daß er das Gut mit dem ursprünglichen Frachtbrief annimmt, diesem gemäß in den Frachtvertrag ein und übernimmt die selbständige Verpflichtung, die Beförderung nach dem Inhalte des Frachtbriefs auszuführen.
+(3) Hat auf Grund dieser Vorschriften einer der beteiligten Frachtführer Schadensersatz geleistet, so steht ihm der Rückgriff gegen denjenigen zu, welcher den Schaden verschuldet hat. Kann dieser nicht ermittelt werden, so haben die beteiligten Frachtführer den Schaden nach dem Verhältnis ihrer Anteile an der Fracht gemeinsam zu tragen, soweit nicht festgestellt wird, daß der Schaden nicht auf ihrer Beförderungsstrecke entstanden ist.
+
+## § 433
+<!-- {"label":"§ 433","id":"NOR12021863","since":"1939-03-01"} -->
+
+§ 433. (1) Der Absender kann den Frachtführer anweisen, das Gut anzuhalten, zurückzugeben oder an einen anderen als den im Frachtbriefe bezeichneten Empfänger auszuliefern. Die Mehrkosten, die durch eine solche Verfügung entstehen, sind dem Frachtführer zu erstatten.
+(2) Das Verfügungsrecht des Absenders erlischt, wenn nach der Ankunft des Gutes am Orte der Ablieferung der Frachtbrief dem Empfänger übergeben oder von dem Empfänger Klage gemäß § 435 gegen den Frachtführer erhoben wird. Der Frachtführer hat in einem solchen Falle nur die Anweisungen des Empfängers zu beachten; verletzt er diese Verpflichtung, so ist er dem Empfänger für das Gut verhaftet.
+
+## § 434
+<!-- {"label":"§ 434","id":"NOR12021864","since":"1939-03-01"} -->
+
+§ 434. Der Empfänger ist vor der Ankunft des Gutes am Orte der Ablieferung dem Frachtführer gegenüber berechtigt, alle zur Sicherstellung des Gutes erforderlichen Maßregeln zu ergreifen und dem Frachtführer die zu diesem Zwecke notwendigen Anweisungen zu erteilen. Die Auslieferung des Gutes kann er vor dessen Ankunft am Orte der Ablieferung nur fordern, wenn der Absender den Frachtführer dazu ermächtigt hat.
+
+## § 435
+<!-- {"label":"§ 435","id":"NOR12021865","since":"1939-03-01"} -->
+
+§ 435. Nach der Ankunft des Gutes am Orte der Ablieferung ist der Empfänger berechtigt, die durch den Frachtvertrag begründeten Rechte gegen Erfüllung der sich daraus ergebenden Verpflichtungen in eigenem Namen gegen den Frachtführer geltend zu machen, ohne Unterschied, ob er hierbei in eigenem oder in fremdem Interesse handelt. Er ist insbesondere berechtigt, von dem Frachtführer die Übergabe des Frachtbriefs und die Auslieferung des Gutes zu verlangen. Dieses Recht erlischt, wenn der Absender dem Frachtführer eine nach § 433 noch zulässige entgegenstehende Anweisung erteilt.
+
+## § 436
+<!-- {"label":"§ 436","id":"NOR12021866","since":"1939-03-01"} -->
+
+§ 436. Durch Annahme des Gutes und des Frachtbriefs wird der Empfänger verpflichtet, dem Frachtführer nach Maßgabe des Frachtbriefs Zahlung zu leisten.
+
+## § 437
+<!-- {"label":"§ 437","id":"NOR12021867","since":"1939-03-01"} -->
+
+§ 437. (1) Ist der Empfänger des Gutes nicht zu ermitteln oder verweigert er die Annahme oder ergibt sich ein sonstiges Ablieferungshindernis, so hat der Frachtführer den Absender unverzüglich hiervon in Kenntnis zu setzen und dessen Anweisungen einzuholen.
+(2) Ist dies den Umständen nach nicht tunlich oder der Absender mit der Erteilung der Anweisung säumig oder die Anweisung nicht ausführbar, so ist der Frachtführer befugt, das Gut in einem öffentlichen Lagerhaus oder sonst in sicherer Weise zu hinterlegen. Er kann, falls das Gut dem Verderben ausgesetzt und Gefahr im Verzug ist, das Gut auch gemäß § 373 Abs. 2 bis 4 verkaufen lassen.
+(3) Von der Hinterlegung und dem Verkaufe des Gutes hat der Frachtführer den Absender und den Empfänger unverzüglich zu benachrichtigen, es sei denn, daß dies untunlich ist; im Falle der Unterlassung ist er zum Schadensersatze verpflichtet.
+
+## § 438
+<!-- {"label":"§ 438","id":"NOR12021868","since":"1939-03-01"} -->
+
+§ 438. (1) Ist die Fracht nebst den sonst auf dem Gute haftenden Forderungen bezahlt und das Gut angenommen, so sind alle Ansprüche gegen den Frachtführer aus dem Frachtvertrag erloschen.
+(2) Diese Vorschrift findet keine Anwendung, soweit die Beschädigung oder Minderung des Gutes vor dessen Annahme durch amtlich bestellte Sachverständige festgestellt ist.
+(3) Wegen einer Beschädigung oder Minderung des Gutes, die bei der Annahme äußerlich nicht erkennbar ist, kann der Frachtführer auch nach der Annahme des Gutes und der Bezahlung der Fracht in Anspruch genommen werden, wenn der Mangel in der Zeit zwischen der Übernahme des Gutes durch den Frachtführer und der Ablieferung entstanden ist und die Feststellung des Mangels durch amtlich bestellte Sachverständige unverzüglich nach der Entdeckung und spätestens binnen einer Woche nach der Annahme beantragt wird. Ist dem Frachtführer der Mangel unverzüglich nach der Entdeckung und binnen der bezeichneten Frist angezeigt, so genügt es, wenn die Feststellung unverzüglich nach dem Zeitpunkte beantragt wird, bis zu welchem der Eingang einer Antwort des Frachtführers unter regelmäßigen Umständen erwartet werden darf.
+(4) Die Kosten einer von dem Empfangsberechtigten beantragten Feststellung sind von dem Frachtführer zu tragen, wenn ein Verlust oder eine Beschädigung ermittelt wird, für welche der Frachtführer Ersatz leisten muß.
+(5) Der Frachtführer kann sich auf diese Vorschriften nicht berufen, wenn er den Schaden durch Vorsatz oder grobe Fahrlässigkeit herbeigeführt hat.
+
+## § 439
+<!-- {"label":"§ 439","id":"NOR12021869","since":"1939-03-01"} -->
+
+§ 439. Auf die Verjährung der Ansprüche gegen den Frachtführer wegen Verlustes, Minderung, Beschädigung oder verspäteter Ablieferung des Gutes finden die Vorschriften des § 414 entsprechende Anwendung. Dies gilt nicht für die im § 432 Abs. 3 bezeichneten Ansprüche.
+
+## § 440
+<!-- {"label":"§ 440","id":"NOR12021870","since":"1939-03-01"} -->
+
+§ 440. (1) Der Frachtführer hat wegen aller durch den Frachtvertrag begründeten Forderungen, insbesondere der Fracht- und Liegegelder, der Zollgelder und anderer Auslagen, sowie wegen der auf das Gut geleisteten Vorschüsse ein Pfandrecht an dem Gute.
+(2) Das Pfandrecht besteht, solange der Frachtführer das Gut noch im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann.
+(3) Auch nach der Ablieferung dauert das Pfandrecht fort, sofern der Frachtführer es binnen drei Tagen nach der Ablieferung gerichtlich geltend macht und das Gut noch im Besitze des Empfängers ist.
+(4) Die im § 1234 Abs. 1 des Bürgerlichen Gesetzbuchs bezeichnete Androhung des Pfandverkaufs sowie die in den §§ 1237, 1241 des Bürgerlichen Gesetzbuchs vorgesehenen Benachrichtigungen sind an den Empfänger zu richten. Ist dieser nicht zu ermitteln oder verweigert er die Annahme des Gutes, so hat die Androhung und Benachrichtigung gegenüber dem Absender zu erfolgen.
+
+## § 441
+<!-- {"label":"§ 441","id":"NOR12021871","since":"1939-03-01"} -->
+
+§ 441. (1) Der letzte Frachtführer hat, falls nicht im Frachtbrief ein anderes bestimmt ist, bei der Ablieferung auch die Forderungen der Vormänner sowie die auf dem Gute haftenden Nachnahmen einzuziehen und die Rechte der Vormänner, insbesondere auch das Pfandrecht, auszuüben. Das Pfandrecht der Vormänner besteht so lange als das Pfandrecht des letzten Frachtführers.
+(2) Wird der vorhergehende Frachtführer von dem nachfolgenden befriedigt, so gehen seine Forderung und sein Pfandrecht auf den letzteren über.
+(3) In gleicher Art gehen die Forderung und das Pfandrecht des Spediteurs auf den nachfolgenden Spediteur und den nachfolgenden Frachtführer über.
+
+## § 442
+<!-- {"label":"§ 442","id":"NOR12021872","since":"1939-03-01"} -->
+
+§ 442. Der Frachtführer, welcher das Gut ohne Bezahlung abliefert und das Pfandrecht nicht binnen drei Tagen nach der Ablieferung gerichtlich geltend macht, ist den Vormännern verantwortlich. Er wird, ebenso wie die vorhergehenden Frachtführer und Spediteure, des Rückgriffs gegen die Vormänner verlustig. Der Anspruch gegen den Empfänger bleibt in Kraft.
+
+## § 443
+<!-- {"label":"§ 443","id":"NOR12021873","since":"1939-03-01"} -->
+
+§ 443. (1) Bestehen an demselben Gut mehrere nach den §§ 397, 410, 421, 440 begründete Pfandrechte, so geht unter denjenigen Pfandrechten, welche durch die Versendung oder durch die Beförderung des Gutes entstanden sind, das später entstandene dem früher entstandenen vor.
+(2) Diese Pfandrechte haben sämmtlich den Vorrang vor dem nicht aus der Versendung entstandenen Pfandrechte des Kommissionärs und des Lagerhalters sowie vor dem Pfandrechte des Spediteurs und des Frachtführers für Vorschüsse.
+
+## § 444
+<!-- {"label":"§ 444","id":"NOR12021874","since":"1939-03-01"} -->
+
+§ 444. Über die Verpflichtung zur Auslieferung des Gutes kann von dem Frachtführer ein Ladeschein ausgestellt werden.
+
+## § 445
+<!-- {"label":"§ 445","id":"NOR12021875","since":"1939-03-01"} -->
+
+§ 445. (1) Der Ladeschein soll enthalten:
+- 1. den Ort und den Tag der Ausstellung;
+- 2. den Namen und den Wohnort des Frachtführers;
+- 3. den Namen des Absenders;
+- 4. den Namen desjenigen, an welchen oder an dessen Order das Gut abgeliefert werden soll; als solcher gilt der Absender, wenn der Ladeschein nur an Order gestellt ist;
+- 5. den Ort der Ablieferung;
+- 6. die Bezeichnung des Gutes nach Beschaffenheit, Menge und Merkzeichen;
+- 7. die Bestimmung über die Fracht und über die auf dem Gute haftenden Nachnahmen sowie im Falle der Vorausbezahlung der Fracht einen Vermerk über die Vorausbezahlung.
+(2) Der Ladeschein muß von dem Frachtführer unterzeichnet sein.
+(3) Der Absender hat dem Frachtführer auf Verlangen eine von ihm unterschriebene Abschrift des Ladescheins auszuhändigen.
+
+## § 446
+<!-- {"label":"§ 446","id":"NOR12021876","since":"1939-03-01"} -->
+
+§ 446. (1) Der Ladeschein entscheidet für das Rechtsverhältnis zwischen dem Frachtführer und dem Empfänger des Gutes; die nicht in den Ladeschein aufgenommenen Bestimmungen des Frachtvertrags sind dem Empfänger gegenüber unwirksam, sofern nicht der Ladeschein ausdrücklich auf sie Bezug nimmt.
+(2) Für das Rechtsverhältnis zwischen dem Frachtführer und dem Absender bleiben die Bestimmungen des Frachtvertrags maßgebend.
+
+## § 447
+<!-- {"label":"§ 447","id":"NOR12021877","since":"1939-03-01"} -->
+
+§ 447. (1) Zum Empfange des Gutes legitimiert ist derjenige, an welchen das Gut nach dem Ladeschein abgeliefert werden soll oder auf welchen der Ladeschein, wenn er an Order lautet, durch Indossament übertragen ist.
+(2) Der zum Empfange Legitimierte hat schon vor der Ankunft des Gutes am Ablieferungsorte die Rechte, welche dem Absender in Ansehung der Verfügung über das Gut zustehen, wenn ein Ladeschein nicht ausgestellt ist.
+(3) Der Frachtführer darf einer Anweisung des Absenders, das Gut anzuhalten, zurückzugeben oder an einen anderen als den durch den Ladeschein legitimierten Empfänger auszuliefern, nur Folge leisten, wenn ihm der Ladeschein zurückgegeben wird; verletzt er diese Verpflichtung, so ist er dem rechtmäßigen Besitzer des Ladescheins für das Gut verhaftet.
+
+## § 448
+<!-- {"label":"§ 448","id":"NOR12021878","since":"1939-03-01"} -->
+
+§ 448. Der Frachtführer ist zur Ablieferung des Gutes nur gegen Rückgabe des Ladescheins, auf dem die Ablieferung des Gutes bescheinigt ist, verpflichtet.
+
+## § 449
+<!-- {"label":"§ 449","id":"NOR12021879","since":"1939-03-01"} -->
+
+§ 449. Im Falle des § 432 Abs. 1 wird der nachfolgende Frachtführer, der das Gut auf Grund des Ladescheins übernimmt, nach Maßgabe des Scheines verpflichtet.
+
+## § 450
+<!-- {"label":"§ 450","id":"NOR12021880","since":"1939-03-01"} -->
+
+§ 450. Die Übergabe des Ladescheins an denjenigen, welcher durch den Schein zur Empfangnahme des Gutes legitimiert wird, hat, wenn das Gut von dem Frachtführer übernommen ist, für den Erwerb von Rechten an dem Gute dieselben Wirkungen wie die Übergabe des Gutes.
+
+## § 476
+<!-- {"label":"§ 476","id":"NOR12022007","since":"1939-03-01"} -->
+
+§ 476. Wird ein Schiff oder eine Schiffspart veräußert, während sich das Schiff auf der Reise befindet, so ist im Verhältnisse zwischen dem Veräußerer und dem Erwerber in Ermangelung einer anderen Vereinbarung anzunehmen, daß dem Erwerber der Gewinn der laufenden Reise gebühre oder der Verlust der laufenden Reise zur Last falle.
+
+## § 477
+<!-- {"label":"§ 477","id":"NOR12022008","since":"1939-03-01"} -->
+
+§ 477. Durch die Veräußerung eines Schiffes oder einer Schiffspart wird in den persönlichen Verpflichtungen des Veräußerers gegen Dritte nichts geändert.
+
+## § 478
+<!-- {"label":"§ 478","id":"NOR12022009","since":"1939-03-01"} -->
+
+§ 478. (1) Zubehör eines Schiffes sind auch die Schiffsboote.
+(2) Im Zweifel werden Gegenstände, die in das Schiffsinventar eingetragen sind, als Zubehör des Schiffes angesehen.
+
+## § 480
+<!-- {"label":"§ 480","id":"NOR12022011","since":"1939-03-01"} -->
+
+§ 480. (1) Als Heimatshafen des Schiffes gilt der Hafen, von welchem aus die Seefahrt mit dem Schiffe betrieben wird.
+(2) Die Vorschriften dieses Gesetzbuchs, welche sich auf den Aufenthalt des Schiffes im Heimatshafen beziehen, können durch die Landesgesetze auf alle oder einige Häfen des Reviers des Heimatshafens ausgedehnt werden.
+
+## § 482
+<!-- {"label":"§ 482","id":"NOR12022013","since":"1939-03-01"} -->
+
+§ 482. (1) Die Zwangsversteigerung eines Schiffes im Wege der Zwangsvollstreckung darf nicht angeordnet werden, wenn das Schiff zum Abgehen fertig (segelfertig) ist. Auch darf ein segelfertiges Schiff nicht mit Arrest belegt werden.
+(2) Diese Vorschriften finden keine Anwendung, wenn die Schuld, wegen deren die Zwangsversteigerung oder der Arrest stattfinden soll, zum Behufe der bevorstehenden Reise eingegangen ist.
+
+## § 484
+<!-- {"label":"§ 484","id":"NOR12022015","since":"1939-03-01"} -->
+
+**Zweiter Abschnitt.**
+**Reeder und Reederei.**
+§ 484. Reeder ist der Eigentümer eines ihm zum Erwerbe durch die Seefahrt dienenden Schiffes.
+
+## § 486
+<!-- {"label":"§ 486","id":"NOR12022017","since":"1939-03-01"} -->
+
+§ 486. (1) Der Reeder haftet für den Anspruch eines Dritten nicht persönlich, sondern nur mit Schiff und Fracht:
+- 1. wenn der Anspruch auf ein Rechtsgeschäft gegründet wird, welches der Schiffer als solcher kraft seiner gesetzlichen Befugnisse und nicht mit Bezug auf eine besondere Vollmacht geschlossen hat;
+- 2. wenn der Anspruch auf die Nichterfüllung oder auf die unvollständige oder mangelhafte Erfüllung eines von dem Reeder abgeschlossenen Vertrags gegründet wird, sofern die Ausführung des Vertrags zu den Dienstobliegenheiten des Schiffers gehört hat, ohne Unterschied, ob die Nichterfüllung oder die unvollständige oder mangelhafte Erfüllung von einer Person der Schiffsbesatzung verschuldet ist oder nicht;
+- 3. wenn der Anspruch auf das Verschulden einer Person der Schiffsbesatzung gegründet wird.
+(2) Diese Vorschrift findet in den Fällen der Nr. 1, 2 keine Anwendung, wenn den Reeder selbst in Ansehung der Vertragserfüllung ein Verschulden trifft oder wenn er die Vertragserfüllung besonders gewährleistet hat.
+
+## § 487
+<!-- {"label":"§ 487","id":"NOR12022018","since":"1939-03-01"} -->
+
+§ 487. Der Reeder haftet für die Forderungen der zur Schiffsbesatzung gehörenden Personen aus den Dienst- und Heuerverträgen nicht nur mit Schiff und Fracht, sondern persönlich.
+
+## § 488
+<!-- {"label":"§ 488","id":"NOR12022019","since":"1939-03-01"} -->
+
+§ 488. Der Reeder als solcher kann wegen eines jeden Anspruchs, ohne Unterschied, ob er persönlich oder nur mit Schiff und Fracht haftet, vor dem Gerichte des Heimatshafens (§ 480) belangt werden.
+
+## § 511
+<!-- {"label":"§ 511","id":"NOR12022042","since":"1939-03-01"} -->
+
+**Dritter Abschnitt.**
+**Schiffer.**
+§ 511. Der Führer des Schiffes (Schiffskapitän, Schiffer) ist verpflichtet, bei allen Dienstverrichtungen, namentlich bei der Erfüllung der von ihm auszuführenden Verträge, die Sorgfalt eines ordentlichen Schiffers anzuwenden. Er haftet für jeden durch sein Verschulden entstehenden Schaden, insbesondere für den Schaden, welcher aus der Verletzung der in diesem und den folgenden Abschnitten ihm auferlegten Pflichten entsteht.
+
+## § 512
+<!-- {"label":"§ 512","id":"NOR12022043","since":"1939-03-01"} -->
+
+§ 512. (1) Diese Haftung des Schiffers besteht nicht nur gegenüber dem Reeder, sondern auch gegenüber dem Befrachter, Ablader und Ladungsempfänger, dem Reisenden, der Schiffsbesatzung und demjenigen Schiffsgläubiger, dessen Forderung aus einem Kreditgeschäfte (§ 528) entstanden ist, insbesondere dem Bodmereigläubiger.
+(2) Der Schiffer wird dadurch, daß er auf Anweisung des Reeders gehandelt hat, den übrigen vorgenannten Personen gegenüber von der Haftung nicht befreit.
+(3) Durch eine solche Anweisung wird auch der Reeder persönlich verpflichtet, wenn er bei der Erteilung der Anweisung von dem Sachverhältnis unterrichtet war.
+
+## § 513
+<!-- {"label":"§ 513","id":"NOR12022044","since":"1939-03-01"} -->
+
+§ 513. Der Schiffer hat vor dem Antritte der Reise dafür zu sorgen, daß das Schiff in seetüchtigem Stande, gehörig eingerichtet und ausgerüstet, gehörig bemannt und verproviantiert ist und daß die zum Ausweise für Schiff, Besatzung und Ladung erforderlichen Papiere an Bord sind.
+
+## § 514
+<!-- {"label":"§ 514","id":"NOR12022045","since":"1939-03-01"} -->
+
+§ 514. (1) Der Schiffer hat zu sorgen für die Tüchtigkeit der Gerätschaften zum Laden und Löschen sowie für die gehörige Stauung nach Seemannsbrauch, auch wenn die Stauung durch besondere Stauer bewirkt wird.
+(2) Er hat dafür zu sorgen, daß das Schiff nicht überladen und daß es mit dem nötigen Ballast und der erforderlichen Garnierung versehen wird.
+
+## § 515
+<!-- {"label":"§ 515","id":"NOR12022046","since":"1939-03-01"} -->
+
+§ 515. (1) Wenn der Schiffer im Auslande die dort geltenden Vorschriften, insbesondere die Polizei-, Steuer- und Zollgesetze, nicht beobachtet, so hat er den daraus entstehenden Schaden zu ersetzen.
+(2) Desgleichen hat er den Schaden zu ersetzen, welcher daraus entsteht, daß er Güter ladet, von denen er wußte oder wissen mußte, daß sie Kriegskontrebande seien.
+
+## § 516
+<!-- {"label":"§ 516","id":"NOR12022047","since":"1939-03-01"} -->
+
+§ 516. (1) Sobald das Schiff zum Abgehen fertig ist, hat der Schiffer die Reise bei der ersten günstigen Gelegenheit anzutreten.
+(2) Auch wenn er durch Krankheit oder anderer Ursachen verhindert ist, das Schiff zu führen, darf er den Abgang des Schiffes oder die Weiterfahrt nicht ungebührlich aufhalten; er muß vielmehr, wenn Zeit und Umstände gestatten, die Anordnung des Reeders einzuholen, diesem ungesäumt die Verhinderung anzeigen und für die Zwischenzeit die geeigneten Vorkehrungen treffen, im entgegengesetzten Falle einen anderen Schiffer einsetzen. Für diesen Stellvertreter ist er nur insofern verantwortlich, als ihm bei dessen Wahl ein Verschulden zur Last fällt.
+
+## § 517
+<!-- {"label":"§ 517","id":"NOR12022048","since":"1939-03-01"} -->
+
+§ 517. (1) Vom Beginne des Ladens an bis zur Beendigung der Löschung darf der Schiffer das Schiff gleichzeitig mit dem Steuermanne nur in dringenden Fällen verlassen; er hat in solchen Fällen zuvor aus den Schiffsoffizieren oder der übrigen Mannschaft einen geeigneten Vertreter zu bestellen.
+(2) Dasselbe gilt auch vor dem Beginne des Ladens und nach der Beendigung der Löschung, wenn das Schiff in einem nicht sicheren Hafen oder auf einer nicht sicheren Reede liegt.
+(3) Bei drohender Gefahr oder wenn das Schiff sich in See befindet, muß der Schiffer an Bord sein, sofern nicht eine dringende Notwendigkeit seine Abwesenheit rechtfertigt.
+
+## § 518
+<!-- {"label":"§ 518","id":"NOR12022049","since":"1939-03-01"} -->
+
+§ 518. Wenn der Schiffer in Fällen der Gefahr mit den Schiffsoffizieren einen Schiffsrat zu halten für angemessen findet, so ist er gleichwohl an die gefaßten Beschlüsse nicht gebunden; er bleibt stets für die von ihm getroffenen Maßregeln verantwortlich.
+
+## § 519
+<!-- {"label":"§ 519","id":"NOR12022050","since":"1939-03-01"} -->
+
+§ 519. (1) Auf jedem Schiffe muß ein Tagebuch geführt werden, in welches für jede Reise alle erheblichen Begebenheiten, seit mit dem Einnehmen der Ladung oder des Ballastes begonnen ist, einzutragen sind.
+(2) Das Tagebuch wird unter der Aufsicht des Schiffers von dem Steuermann und im Falle der Verhinderung des letzteren von dem Schiffer selbst oder unter seiner Aufsicht von einem durch ihn zu bestimmenden geeigneten Schiffsmanne geführt.
+
+## § 520
+<!-- {"label":"§ 520","id":"NOR12022051","since":"1939-03-01"} -->
+
+§ 520. (1) Von Tag zu Tag sind in das Tagebuch einzutragen:
+die Beschaffenheit von Wind und Wetter;
+die von dem Schiffe gehaltenen Kurse und zurückgelegten Entfernungen;
+die ermittelte Breite und Länge;
+der Wasserstand bei den Pumpen.
+(2) Ferner sind in das Tagebuch einzutragen:
+die durch das Lot ermittelte Wassertiefe;
+jedes Annehmen eines Lotsen und die Zeit seiner Ankunft und seines Abganges;
+die Veränderungen im Personal der Schiffsbesatzung;
+die im Schiffsrate gefaßten Beschlüsse;
+alle Unfälle, die dem Schiffe oder der Ladung zustoßen, und eine Beschreibung dieser Unfälle.
+(3) Auch die auf dem Schiffe begangenen strafbaren Handlungen und die verhängten Disziplinarstrafen sowie die vorgekommenen Geburts- und Sterbefälle sind in das Tagebuch einzutragen.
+(4) Die Eintragungen müssen, soweit nicht die Umstände es hindern, täglich geschehen.
+(5) Das Tagebuch ist von dem Schiffer und dem Steuermanne zu unterschreiben.
+
+## § 521
+<!-- {"label":"§ 521","id":"NOR12022052","since":"1939-03-01"} -->
+
+§ 521. Die Landesgesetze können bestimmen, daß auf kleineren Fahrzeugen (Küstenfahrern und dergleichen) die Führung eines Tagebuches nicht erforderlich ist.
+
+## § 522
+<!-- {"label":"§ 522","id":"NOR12022053","since":"1939-03-01"} -->
+
+§ 522. (1) Der Schiffer hat über alle Unfälle, die sich während der Reise ereignen, sie mögen den Verlust oder die Beschädigung des Schiffes oder der Ladung, das Einlaufen in einen Nothafen oder einen sonstigen Nachteil zur Folge haben, mit Zuziehung aller Personen der Schiffsbesatzung oder einer genügenden Anzahl von ihnen eine Verklarung abzulegen.
+(2) Die Verklarung ist ohne Verzug zu bewirken, und zwar:
+im Bestimmungshafen oder bei mehreren Bestimmungshäfen in demjenigen, welchen das Schiff nach dem Unfalle zuerst erreicht;
+im Nothafen, sofern in diesem repariert oder gelöscht wird;
+am ersten geeigneten Orte, wenn die Reise endet, ohne daß der Bestimmungshafen erreicht wird.
+(3) Ist der Schiffer gestorben oder außerstande, die Aufnahme der Verklarung zu bewirken, so ist hierzu der im Range nächste Schiffsoffizier berechtigt und verpflichtet.
+
+## § 523
+<!-- {"label":"§ 523","id":"NOR12022054","since":"1939-03-01"} -->
+
+§ 523. Die Verklarung muß einen Bericht über die erheblichen Begebenheiten der Reise, namentlich eine vollständige und deutliche Erzählung der erlittenen Unfälle unter Angabe der zur Abwendung oder Verringerung der Nachteile angewendeten Mittel, enthalten.
+
+## § 524
+<!-- {"label":"§ 524","id":"NOR12022055","since":"1939-03-01"} -->
+
+§ 524. (1) Im Gebiete dieses Gesetzbuchs muß die Verklarung, unter Vorlegung des Tagebuchs und eines Verzeichnisses aller Personen der Schiffsbesatzung, bei dem zuständigen Gericht angemeldet werden.
+(2) Das Gericht hat nach Eingang der Anmeldung sobald als tunlich die Verklarung aufzunehmen.
+(3) Der dazu anberaumte Termin wird in geeigneter Weise öffentlich bekanntgemacht, sofern die Umstände einen solchen Aufenthalt gestatten.
+(4) Die Interessenten von Schiff und Ladung sowie die etwa sonst bei dem Unfalle Beteiligten sind berechtigt, selbst oder durch Vertreter der Ablegung der Verklarung beizuwohnen.
+(5) Die Verklarung geschieht auf der Grundlage des Tagebuchs. Kann das geführte Tagebuch nicht beigebracht werden oder ist ein Tagebuch nicht geführt (§ 521), so ist der Grund hiervon anzugeben.
+
+## § 525
+<!-- {"label":"§ 525","id":"NOR12022056","since":"1939-03-01"} -->
+
+§ 525. (1) Der Richter ist befugt, außer den gestellten noch andere Personen der Schiffsbesatzung, deren Abhörung er angemessen findet, zu vernehmen. Er kann zum Zwecke besserer Aufklärung dem Schiffer sowie jeder anderen Person der Schiffsbesatzung geeignete Fragen zur Beantwortung vorlegen.
+(2) Der Schiffer und die zugezogenen übrigen Personen der Schiffsbesatzung haben ihre Aussagen zu beschwören.
+(3) Die über die Verklarung aufgenommene Verhandlung ist in Urschrift aufzubewahren und jedem Beteiligten auf Verlangen eine beglaubigte Abschrift zu erteilen.
+
+## § 526
+<!-- {"label":"§ 526","id":"NOR12022057","since":"1939-03-01"} -->
+
+§ 526. (1) Rechtsgeschäfte, die der Schiffer eingeht, während sich das Schiff im Heimathafen befindet, sind für den Reeder nur dann verbindlich, wenn der Schiffer auf Grund einer Vollmacht gehandelt hat oder wenn ein anderer besonderer Verpflichtungsgrund vorhanden ist.
+(2) Zur Annahme der Schiffsmannschaft ist der Schiffer auch im Heimatshafen befugt.
+
+## § 527
+<!-- {"label":"§ 527","id":"NOR12022058","since":"1939-03-01"} -->
+
+§ 527. (1) Befindet sich das Schiff außerhalb des Heimatshafens, so ist der Schiffer Dritten gegenüber kraft seiner Anstellung befugt, für den Reeder alle Geschäfte und Rechtshandlungen vorzunehmen, welche die Ausrüstung, die Bemannung, die Verproviantierung und die Erhaltung des Schiffes sowie überhaupt die Ausführung der Reise mit sich bringen.
+(2) Diese Befugnis erstreckt sich auch auf die Eingehung von Frachtverträgen; sie erstreckt sich ferner auf die Anstellung von Klagen, die sich auf den Wirkungskreis des Schiffers beziehen.
+
+## § 528
+<!-- {"label":"§ 528","id":"NOR12022059","since":"1939-03-01"} -->
+
+§ 528. (1) Zur Aufnahme von Darlehen, zur Eingehung von Käufen auf Borg sowie zum Abschluß ähnlicher Kreditgeschäfte ist der Schiffer nur dann befugt, wenn es zur Erhaltung des Schiffes oder zur Ausführung der Reise notwendig, und nur insoweit, als es zur Befriedigung des Bedürfnisses erforderlich ist. Ein Bodmereigeschäft einzugehen, ist er nur dann befugt, wenn es zur Ausführung der Reise notwendig, und nur insoweit, als es zur Befriedigung des Bedürfnisses erforderlich ist.
+(2) Die Gültigkeit des Geschäfts ist weder von der wirklichen Verwendung noch von der Zweckmäßigkeit der unter mehreren Kreditgeschäften getroffenen Wahl noch von dem Umstand abhängig, ob dem Schiffer das erforderliche Geld zur Verfügung gestanden hat, es sei denn, daß der Dritte in bösem Glauben war.
+
+## § 529
+<!-- {"label":"§ 529","id":"NOR12022060","since":"1939-03-01"} -->
+
+§ 529. Auf den persönlichen Kredit des Reeders Geschäfte abzuschließen, insbesondere Wechselverbindlichkeiten für den Reeder einzugehen, ist der Schiffer nur auf Grund einer ihn hierzu ermächtigenden Vollmacht (§ 486, Abs. 1, Nr. 1) befugt. Verhaltungsmaßregeln und dienstliche Anweisungen, die der Schiffer vom Reeder erhält, genügen nicht, die persönliche Haftung des Reeders dem Dritten gegenüber zu begründen.
+
+## § 530
+<!-- {"label":"§ 530","id":"NOR12022061","since":"1939-03-01"} -->
+
+§ 530. (1) Die Befugnis zum Verkaufe des Schiffes hat der Schiffer nur im Falle dringender Notwendigkeit und nur, nachdem diese durch das Ortsgericht nach Anhörung von Sachverständigen und mit Zuziehung des deutschen Konsuls, wo ein solcher vorhanden, festgestellt ist.
+(2) Ist keine Gerichtsbehörde und auch keine andere Behörde, welche die Untersuchung übernimmt, am Orte vorhanden, so hat der Schiffer zur Rechtfertigung seines Verfahrens das Gutachten von Sachverständigen einzuholen, und, wenn dies nicht möglich ist, sich mit anderen Beweisen zu versehen.
+(3) Der Verkauf muß öffentlich geschehen.
+
+## § 531
+<!-- {"label":"§ 531","id":"NOR12022062","since":"1939-03-01"} -->
+
+§ 531. Der Reeder, welcher die gesetzlichen Befugnisse des Schiffers beschränkt hat, kann dem Dritten die Nichteinhaltung dieser Beschränkungen nur entgegensetzen, wenn sie dem Dritten bekannt waren.
+
+## § 532
+<!-- {"label":"§ 532","id":"NOR12022063","since":"1939-03-01"} -->
+
+§ 532. Hat der Schiffer ohne besonderen Auftrag für Rechnung des Reeders aus eigenen Mitteln Vorschüsse geleistet oder sich persönlich verpflichtet, so stehen ihm gegen den Reeder wegen des Ersatzes keine größeren Rechte als einem Dritten zu.
+
+## § 533
+<!-- {"label":"§ 533","id":"NOR12022064","since":"1939-03-01"} -->
+
+§ 533. (1) Durch ein Rechtsgeschäft, welches der Schiffer in seiner Eigenschaft als Führer des Schiffes, sei es mit, sei es ohne Bezeichnung des Reeders, innerhalb seiner gesetzlichen Befugnisse schließt, wird der Reeder dem Dritten gegenüber berechtigt und die Haftung des Reeders mit Schiff und Fracht begründet.
+(2) Der Schiffer selbst wird dem Dritten durch das Rechtsgeschäft nicht verpflichtet, es sei denn, daß er eine Gewährleistung für die Erfüllung übernimmt oder seine Befugnisse überschreitet. Die Haftung des Schiffers nach Maßgabe der §§ 511, 512 wird hierdurch nicht ausgeschlossen.
+
+## § 534
+<!-- {"label":"§ 534","id":"NOR12022065","since":"1939-03-01"} -->
+
+§ 534. (1) Auch dem Reeder gegenüber sind für den Umfang der Befugnisse des Schiffers die Vorschriften der §§ 526 bis 530 maßgebend, soweit nicht der Reeder diese Befugnisse beschränkt hat.
+(2) Der Schiffer ist verpflichtet, von dem Zustande des Schiffes, den Begebnissen der Reisen, den von ihm geschlossenen Verträgen und den anhängig gewordenen Prozessen den Reeder in fortlaufender Kenntnis zu erhalten und in allen erheblichen Fällen, namentlich in den Fällen der §§ 528, 530 oder wenn er eine Reise zu ändern oder einzustellen sich genötigt findet oder bei außergewöhnlichen Reparaturen und Anschaffungen, die Erteilung von Verhaltungsmaßregeln nachzusuchen, sofern die Umstände es gestatten.
+(3) Zu außergewöhnlichen Reparaturen und Anschaffungen, selbst wenn er sie mit den ihm zur Verfügung stehenden Mitteln des Reeders bestreiten kann, darf er nur im Falle der Notwendigkeit schreiten.
+(4) Wenn er sich das zur Bestreitung eines Bedürfnisses nötige Geld nicht anders verschaffen kann als durch Bodmerei oder durch den Verkauf von entbehrlichem Schiffszubehör oder von entbehrlichen Schiffsvorräten, so hat er diejenige Maßregel zu ergreifen, welche für den Reeder mit dem geringsten Nachteile verbunden ist.
+(5) Er muß dem Reeder nach der Rückkehr in den Heimatshafen und außerdem, so oft es verlangt wird, Rechnung legen.
+
+## § 535
+<!-- {"label":"§ 535","id":"NOR12022066","since":"1939-03-01"} -->
+
+§ 535. (1) Im Interesse der Ladungsbeteiligten hat der Schiffer während der Reise zugleich für das Beste der Ladung nach Möglichkeit Sorge zu tragen.
+(2) Werden zur Abwendung oder Verringerung eines Verlustes besondere Maßregeln erforderlich, so liegt ihm ob, das Interesse der Ladungsbeteiligten als deren Vertreter wahrzunehmen, wenn tunlich ihre Anweisungen einzuholen und, soweit es den Verhältnissen entspricht, zu befolgen, sonst aber nach eigenem Ermessen zu verfahren und überhaupt tunlichst dafür zu sorgen, daß die Ladungsbeteiligten von solchen Vorfällen und den dadurch veranlaßten Maßregeln schleunigst in Kenntnis gesetzt werden.
+(3) Er ist in solchen Fällen namentlich auch berechtigt, die Ladung ganz oder zu einem Teile zu löschen, äußerstenfalls, wenn ein erheblicher Verlust wegen drohenden Verderbs oder aus sonstigen Gründen anders nicht abzuwenden ist, zu verkaufen oder behufs der Beschaffung der Mittel zu ihrer Erhaltung und Weiterbeförderung zu verbodmen sowie im Falle der Anhaltung oder Aufbringung zu reklamieren oder, wenn sie auf andere Weise seiner Verfügung entzogen ist, ihre Wiedererlangung außergerichtlich und gerichtlich zu betreiben.
+
+## § 536
+<!-- {"label":"§ 536","id":"NOR12022067","since":"1939-03-01"} -->
+
+§ 536. (1) Wird die Fortsetzung der Reise in der ursprünglichen Richtung durch einen Zufall verhindert, so ist der Schiffer befugt, die Reise in einer anderen Richtung fortzusetzen oder sie auf kürzere oder längere Zeit einzustellen oder nach dem Abgangshafen zurückzukehren, je nachdem es den Verhältnissen und den möglichst zu berücksichtigenden Anweisungen entspricht.
+(2) Im Falle der Auflösung des Frachtvertrags hat er nach den Vorschriften des § 632 zu verfahren.
+
+## § 537
+<!-- {"label":"§ 537","id":"NOR12022068","since":"1939-03-01"} -->
+
+§ 537. Auf den persönlichen Kredit der Ladungsbeteiligten Geschäfte abzuschließen, ist der Schiffer auch in den Fällen des § 535 nur auf Grund einer ihn hierzu ermächtigenden Vollmacht befugt.
+
+## § 538
+<!-- {"label":"§ 538","id":"NOR12022069","since":"1939-03-01"} -->
+
+§ 538. Außer den Fällen des § 535 ist der Schiffer zur Verbodmung der Ladung oder zur Verfügung über Ladungsteile durch Verkauf oder Verwendung nur befugt, soweit es zum Zwecke der Fortsetzung der Reise notwendig ist.
+
+## § 539
+<!-- {"label":"§ 539","id":"NOR12022070","since":"1939-03-01"} -->
+
+§ 539. Gründet sich das Bedürfnis auf eine große Haverei und kann der Schiffer ihm durch verschiedene Maßregeln abhelfen, so hat er diejenige Maßregel zu ergreifen, welche für die Beteiligten mit dem geringsten Nachteile verbunden ist.
+
+## § 540
+<!-- {"label":"§ 540","id":"NOR12022071","since":"1939-03-01"} -->
+
+§ 540. (1) Liegt der Fall einer großen Haverei nicht vor, so ist der Schiffer zur Verbodmung der Ladung oder zur Verfügung über Ladungsteile durch Verkauf oder Verwendung nur befugt, wenn er dem Bedürfnis auf anderem Wege nicht abhelfen kann oder wenn die Wahl eines anderen Mittels einen unverhältnismäßigen Schaden für den Reeder zur Folge haben würde.
+(2) Auch in diesen Fällen kann er die Ladung nur zusammen mit dem Schiffe und der Fracht verbodmen (§ 680, Abs. 2).
+(3) Er hat die Verbodmung vor dem Verkaufe zu wählen, es sei denn, daß die Verbodmung einen unverhältnismäßigen Schaden für den Reeder zur Folge haben würde.
+
+## § 542
+<!-- {"label":"§ 542","id":"NOR12022073","since":"1939-03-01"} -->
+
+§ 542. In Bezug auf die Gültigkeit der in den Fällen der §§ 535, 538 bis 540 von dem Schiffer abgeschlossenen Rechtsgeschäfte finden die Vorschriften des § 528, Abs. 2, Anwendung.
+
+## § 543
+<!-- {"label":"§ 543","id":"NOR12022074","since":"1939-03-01"} -->
+
+§ 543. Was der Schiffer vom Befrachter, Ablader oder Ladungsempfänger außer der Fracht als Kaplaken, Primage oder sonst als Belohnung oder Entschädigung, gleichviel unter welchem Namen, erhält, hat er dem Reeder als Einnahme in Rechnung zu bringen.
+
+## § 544
+<!-- {"label":"§ 544","id":"NOR12022075","since":"1939-03-01"} -->
+
+§ 544. Der Schiffer darf ohne Einwilligung des Reeders für eigene Rechnung keine Güter verladen. Handelt er dieser Vorschrift zuwider, so hat er dem Reeder die höchste am Abladungsorte zur Abladungszeit für solche Reisen und Güter bedungene Fracht zu erstatten, unbeschadet des Anspruchs des Reeders auf den Ersatz eines ihm verursachten höheren Schadens.
+
+## § 546
+<!-- {"label":"§ 546","id":"NOR12022077","since":"1939-03-01"} -->
+
+§ 546. Erfolgt die Entlassung, weil der Schiffer untüchtig befunden ist oder weil er seiner Pflicht nicht genügt, so erhält er nur dasjenige, was er von der Heuer einschließlich aller sonst bedungenen Vorteile bis dahin verdient hat.
+
+## § 550
+<!-- {"label":"§ 550","id":"NOR12022081","since":"1939-03-01"} -->
+
+§ 550. Endet die Rückreise des Schiffes nicht in dem Heimatshafen und war der Schiffer für die Ausreise und die Rückreise oder auf unbestimmte Zeit angestellt, so hat der Schiffer Anspruch auf freie Rückbeförderung nach dem Hafen, wo er geheuert worden ist, und auf Fortbezug der Heuer während der Reise oder nach seiner Wahl auf eine entsprechende Vergütung.
+
+## § 551
+<!-- {"label":"§ 551","id":"NOR12022082","since":"1939-03-01"} -->
+
+§ 551. (1) Der Schiffer, welcher auf unbestimmte Zeit angestellt ist, muß, sobald er eine Reise angetreten hat, im Dienste verbleiben, bis das Schiff in den Heimatshafen oder in einen inländischen Hafen zurückgekehrt und die Entlöschung erfolgt ist.
+(2) Er kann jedoch seine Entlassung fordern, wenn seit der ersten Abreise zwei oder drei Jahre verflossen sind, je nachdem sich das Schiff zur Zeit der Kündigung in einem europäischen oder in einem außereuropäischen Hafen befindet. Er hat in einem solchen Falle dem Reeder die zu seiner Ersetzung erforderliche Zeit zu gewähren und den Dienst inzwischen fortzusetzen, jedenfalls die laufende Reise zu beendigen.
+(3) Ordnet der Reeder sofort nach der Kündigung die Rückreise an, so ist der Schiffer verpflichtet, das Schiff zurückzuführen.
+
+## § 552
+<!-- {"label":"§ 552","id":"NOR12022083","since":"1939-03-01"} -->
+
+§ 552. Die Schiffspart, mit welcher der Schiffer auf Grund einer mit den übrigen Reedern getroffenen Vereinbarung als Mitreeder an dem Schiffe beteiligt ist, ist im Falle seiner unfreiwilligen Entlassung auf sein Verlangen von den Mitreedern gegen Auszahlung des durch Sachverständige zu bestimmenden Schätzungswerts zu übernehmen. Dieses Recht des Schiffers erlischt, wenn er die Erklärung, davon Gebrauch zu machen, ohne Grund verzögert.
+
+## § 554
+<!-- {"label":"§ 554","id":"NOR12022085","since":"1939-03-01"} -->
+
+§ 554. (1) Stirbt der Schiffer nach dem Antritte des Dienstes, so hat der Reeder die bis zum Todestage verdiente Heuer einschließlich aller sonst bedungenen Vorteile zu entrichten; ist der Tod nach dem Antritte der Reise erfolgt, so hat der Reeder auch die Beerdigungskosten zu tragen.
+(2) Wird der Schiffer bei Verteidigung des Schiffes getötet, so hat der Reeder überdies eine angemessene Belohnung zu zahlen.
+
+## § 555
+<!-- {"label":"§ 555","id":"NOR12022086","since":"1939-03-01"} -->
+
+§ 555. Auch nach dem Verluste des Schiffes ist der Schiffer verpflichtet, noch für die Verklarung zu sorgen und überhaupt das Interesse des Reeders solange wahrzunehmen, als es erforderlich ist. Er hat für diese Zeit Anspruch auf Fortbezug der Heuer und auf Erstattung der Kosten des Unterhalts. Außerdem kann er freie Rückbeförderung (§ 547) oder nach seiner Wahl eine entsprechende Vergütung beanspruchen.
+
+## § 556
+<!-- {"label":"§ 556","id":"NOR12022087","since":"1939-03-01"} -->
+
+**Vierter Abschnitt.**
+**Frachtgeschäft zur Beförderung von Gütern.**
+§ 556. Der Frachtvertrag zur Beförderung von Gütern bezieht sich entweder
+- 1. auf das Schiff im ganzen oder einen verhältnismäßigen Teil oder einen bestimmt bezeichneten Raum des Schiffes oder
+- 2. auf einzelne Güter (Stückgüter).
+
+## § 557
+<!-- {"label":"§ 557","id":"NOR12022088","since":"1939-03-01"} -->
+
+§ 557. Wird das Schiff im ganzen oder zu einem verhältnismäßigen Teile oder wird ein bestimmt bezeichneter Raum des Schiffes verfrachtet, so kann jede Partei verlangen, daß über den Vertrag eine schriftliche Urkunde (Chartepartie) errichtet wird.
+
+## § 558
+<!-- {"label":"§ 558","id":"NOR12022089","since":"1939-03-01"} -->
+
+§ 558. In der Verfrachtung eines ganzen Schiffes ist die Kajüte nicht einbegriffen; es dürfen jedoch ohne Einwilligung des Befrachters in die Kajüte keine Güter verladen werden.
+
+## § 560
+<!-- {"label":"§ 560","id":"NOR12022091","since":"1939-03-01"} -->
+
+§ 560. (1) Der Schiffer hat zur Einnahme der Ladung das Schiff an den vom Befrachter oder, wenn das Schiff an mehrere verfrachtet ist, von sämtlichen Befrachtern ihm angewiesenen Platz hinzulegen.
+(2) Erfolgt die Anweisung nicht rechtzeitig oder wird nicht von sämtlichen Befrachtern derselbe Platz angewiesen oder gestatten die Wassertiefe, die Sicherheit des Schiffes oder die örtlichen Verordnungen oder Einrichtungen die Befolgung der Anweisung nicht, so hat der Schiffer an dem ortsüblichen Ladungsplatz anzulegen.
+
+## § 561
+<!-- {"label":"§ 561","id":"NOR12022092","since":"1939-03-01"} -->
+
+§ 561. Sofern nicht durch Vertrag oder durch die örtlichen Verordnungen des Abladungshafens und in deren Ermangelung durch einen daselbst bestehenden Ortsgebrauch ein anderes bestimmt ist, sind die Güter von dem Befrachter kostenfrei bis an das Schiff zu liefern, dagegen die Kosten der Einladung in das Schiff von dem Verfrachter zu tragen.
+
+## § 562
+<!-- {"label":"§ 562","id":"NOR12022093","since":"1939-03-01"} -->
+
+§ 562. (1) Der Verfrachter ist verpflichtet, statt der vertragsmäßigen Güter andere, von dem Befrachter zur Verschiffung nach demselben Bestimmungshafen ihm angebotene Güter anzunehmen, wenn dadurch seine Lage nicht erschwert wird.
+(2) Diese Vorschrift findet keine Anwendung, wenn die Güter im Vertrage nicht bloß nach Art oder Gattung, sondern speziell bezeichnet sind.
+
+## § 565
+<!-- {"label":"§ 565","id":"NOR12022099","since":"1939-03-01"} -->
+
+§ 565. (1) Der Verfrachter ist nicht befugt, ohne Erlaubnis des Befrachters die Güter in ein anderes Schiff zu verladen. Handelt er dieser Vorschrift zuwider, so ist er für jeden daraus entstehenden Schaden verantwortlich, es sei denn, daß der Schaden auch dann entstanden und dem Befrachter zur Last gefallen sein würde, wenn die Güter nicht in ein anderes Schiff verladen worden wären.
+(2) Auf Umladungen in ein anderes Schiff, die in Fällen der Not nach dem Antritte der Reise erfolgen, finden die Vorschriften des Abs. 1 keine Anwendung.
+
+## § 566
+<!-- {"label":"§ 566","id":"NOR12022100","since":"1939-03-01"} -->
+
+§ 566. (1) Ohne Zustimmung des Abladers dürfen dessen Güter weder auf das Verdeck verladen noch an die Seiten des Schiffes gehängt werden.
+(2) Die Landesgesetze können bestimmen, daß diese Vorschrift, soweit sie die Beladung des Verdecks betrifft, auf die Küstenschiffahrt keine Anwendung findet.
+
+## § 567
+<!-- {"label":"§ 567","id":"NOR12022101","since":"1939-03-01"} -->
+
+§ 567. (1) Bei der Verfrachtung eines Schiffes im ganzen hat der Schiffer, sobald er zur Einnahme der Ladung fertig und bereit ist, dies dem Befrachter anzuzeigen.
+(2) Mit dem auf die Anzeige folgenden Tage beginnt die Ladezeit.
+(3) Über die Ladezeit hinaus hat der Verfrachter auf die Abladung noch länger zu warten, wenn es vereinbart ist (Überliegezeit).
+(4) Für die Ladezeit kann, sofern nicht das Gegenteil bedungen ist, keine besondere Vergütung verlangt werden. Dagegen hat der Befrachter dem Verfrachter für die Überliegezeit eine Vergütung (Liegegeld) zu gewähren.
+
+## § 568
+<!-- {"label":"§ 568","id":"NOR12022102","since":"1939-03-01"} -->
+
+§ 568. (1) Ist die Dauer der Ladezeit durch Vertrag nicht festgesetzt, so wird sie durch die örtlichen Verordnungen des Abladungshafens und in deren Ermangelung durch den daselbst bestehenden Ortsgebrauch bestimmt. Besteht auch ein solcher Ortsgebrauch nicht, so gilt als Ladezeit eine den Umständen des Falles angemessene Frist.
+(2) Ist eine Überliegezeit, nicht aber deren Dauer, durch Vertrag bestimmt, so beträgt die Überliegezeit vierzehn Tage.
+(3) Enthält der Vertrag nur die Festsetzung eines Liegegeldes, so ist anzunehmen, daß eine Überliegezeit ohne Bestimmung der Dauer vereinbart ist.
+
+## § 569
+<!-- {"label":"§ 569","id":"NOR12022103","since":"1939-03-01"} -->
+
+§ 569. (1) Ist die Dauer der Ladezeit oder der Tag, mit welchem die Ladezeit enden soll, durch Vertrag bestimmt, so beginnt die Überliegezeit ohne weiteres mit dem Ablaufe der Ladezeit.
+(2) In Ermangelung einer solchen vertragsmäßigen Bestimmung beginnt die Überliegezeit erst, nachdem der Verfrachter dem Befrachter erklärt hat, daß die Ladezeit abgelaufen sei. Der Verfrachter kann schon innerhalb der Ladezeit dem Befrachter erklären, an welchem Tage er die Ladezeit für abgelaufen halte. In diesem Falle ist zum Ablaufe der Ladezeit und zum Beginne der Überliegezeit eine neue Erklärung des Verfrachters nicht erforderlich.
+
+## § 570
+<!-- {"label":"§ 570","id":"NOR12022104","since":"1939-03-01"} -->
+
+§ 570. (1) Nach dem Ablaufe der Ladezeit oder, wenn eine Überliegezeit vereinbart ist, nach dem Ablaufe der Überliegezeit ist der Verfrachter nicht verpflichtet, auf die Abladung noch länger zu warten. Er muß jedoch seinen Willen, nicht länger zu warten, spätestens drei Tage vor dem Ablaufe der Ladezeit oder der Überliegezeit dem Befrachter erklären.
+(2) Ist dies nicht geschehen, so läuft die Ladezeit oder Überliegezeit nicht eher ab, als bis die Erklärung nachgeholt ist und seit dem Tage der Abgabe der Erklärung drei Tage verstrichen sind.
+(3) Die in den Abs. 1, 2 erwähnten drei Tage werden in allen Fällen als ununterbrochen fortlaufende Tage nach dem Kalender gezählt.
+
+## § 571
+<!-- {"label":"§ 571","id":"NOR12022105","since":"1939-03-01"} -->
+
+§ 571. Die in den §§ 569, 570 bezeichneten Erklärungen des Verfrachters sind an keine besondere Form gebunden. Weigert sich der Befrachter, den Empfang einer solchen Erklärung in genügender Weise zu bescheinigen, so ist der Verfrachter befugt, eine öffentliche Urkunde darüber auf Kosten des Befrachters errichten zu lassen.
+
+## § 572
+<!-- {"label":"§ 572","id":"NOR12022106","since":"1939-03-01"} -->
+
+§ 572. (1) Das Liegegeld ist, wenn es nicht durch Vertrag bestimmt ist, nach billigem Ermessen zu bestimmen.
+(2) Hierbei ist auf die näheren Umstände des Falles, insbesondere auf die Heuerbeträge und die Unterhaltskosten der Schiffsbesatzung, sowie auf den dem Verfrachter entgehenden Frachtverdienst Rücksicht zu nehmen.
+
+## § 573
+<!-- {"label":"§ 573","id":"NOR12022107","since":"1939-03-01"} -->
+
+§ 573. (1) Bei der Berechnung der Lade- und Überliegezeit werden die Tage in ununterbrochen fortlaufender Reihenfolge gezählt; insbesondere kommen in Ansatz die Sonntage und die Feiertage sowie diejenigen Tage, an welchen der Befrachter durch Zufall die Ladung zu liefern verhindert ist.
+(2) Nicht in Ansatz kommen jedoch die Tage, an denen durch Wind und Wetter oder durch irgendeinen anderen Zufall entweder
+- 1. die Lieferung nicht nur der bedungenen, sondern jeder Art von Ladung an das Schiff oder
+- 2. die Übernahme der Ladung
+verhindert ist.
+
+## § 574
+<!-- {"label":"§ 574","id":"NOR12022108","since":"1939-03-01"} -->
+
+§ 574. Für die Tage, die der Verfrachter wegen Verhinderung der Lieferung jeder Art von Ladung länger warten muß, gebührt ihm Liegegeld, selbst wenn die Verhinderung während der Ladezeit eintritt. Dagegen ist für die Tage, die er wegen Verhinderung der Übernahme der Ladung länger warten muß, Liegegeld nicht zu entrichten, selbst wenn die Verhinderung während der Überliegezeit eintritt.
+
+## § 575
+<!-- {"label":"§ 575","id":"NOR12022109","since":"1939-03-01"} -->
+
+§ 575. Sind für die Dauer der Ladezeit nach § 568 die örtlichen Verordnungen oder der Ortsgebrauch maßgebend, so kommen bei der Berechnung der Ladezeit die Vorschriften der §§ 573, 574 nur insoweit zur Anwendung, als die örtlichen Verordnungen oder der Ortsgebrauch nichts Abweichendes bestimmen.
+
+## § 576
+<!-- {"label":"§ 576","id":"NOR12022110","since":"1939-03-01"} -->
+
+§ 576. Hat sich der Verfrachter ausbedungen, daß die Abladung bis zu einem bestimmten Tage beendigt sein muß, so wird er durch die Verhinderung der Lieferung jeder Art von Ladung (§ 573, Abs. 2, Nr. 1) zum längeren Warten nicht verpflichtet.
+
+## § 577
+<!-- {"label":"§ 577","id":"NOR12022111","since":"1939-03-01"} -->
+
+§ 577. (1) Soll der Verfrachter die Ladung von einem Dritten erhalten und ist dieser Dritte ungeachtet der von dem Verfrachter in ortsüblicher Weise kundgemachten Bereitschaft zum Laden nicht zu ermitteln oder verweigert er die Lieferung der Ladung, so hat der Verfrachter den Befrachter schleunigst hiervon zu benachrichtigen und nur bis zum Ablaufe der Ladezeit, nicht auch während der etwa vereinbarten Überliegezeit auf die Abladung zu warten, es sei denn, daß er von dem Befrachter oder einem Bevollmächtigten des Befrachters noch innerhalb der Ladezeit eine entgegengesetzte Anweisung erhält.
+(2) Ist für die Ladezeit und die Löschzeit zusammen eine ungeteilte Frist bestimmt, so wird für den im Abs. 1 erwähnten Fall die Hälfte dieser Frist als Ladezeit angesehen.
+
+## § 578
+<!-- {"label":"§ 578","id":"NOR12022112","since":"1939-03-01"} -->
+
+§ 578. Der Verfrachter hat auf Verlangen des Befrachters die Reise auch ohne die volle bedungene Ladung anzutreten. Es gebührt ihm aber alsdann nicht nur die volle Fracht und das etwaige Liegegeld, sondern er ist auch berechtigt, soweit ihm durch die Unvollständigkeit der Ladung die Sicherheit für die volle Fracht entgeht, die Bestellung einer anderweitigen Sicherheit zu fordern. Außerdem sind ihm die Mehrkosten, die ihm infolge der Unvollständigkeit der Ladung etwa erwachsen, durch den Befrachter zu erstatten.
+
+## § 579
+<!-- {"label":"§ 579","id":"NOR12022113","since":"1939-03-01"} -->
+
+§ 579. Hat der Befrachter bis zum Ablaufe der Zeit, während welcher der Verfrachter auf die Abladung zu warten verpflichtet ist (Wartezeit), die Abladung nicht vollständig bewirkt, so ist der Verfrachter befugt, sofern der Befrachter nicht von dem Vertrage zurücktritt, die Reise anzutreten und die im § 578 bezeichneten Forderungen geltend zu machen.
+
+## § 580
+<!-- {"label":"§ 580","id":"NOR12022114","since":"1939-03-01"} -->
+
+§ 580. (1) Der Befrachter kann vor dem Antritte der Reise, sei diese eine einfache oder eine zusammengesetzte, von dem Vertrag unter der Verpflichtung zurücktreten, die Hälfte der bedungenen Fracht als Fautfracht zu zahlen.
+(2) Im Sinne dieser Vorschrift wird die Reise schon dann als angetreten erachtet:
+- 1. wenn der Befrachter den Schiffer bereits abgefertigt hat;
+- 2. wenn er die Ladung bereits ganz oder zu einem Teile geliefert hat und die Wartezeit verstrichen ist.
+
+## § 581
+<!-- {"label":"§ 581","id":"NOR12022115","since":"1939-03-01"} -->
+
+§ 581. (1) Macht der Befrachter von dem im § 580 bezeichneten Rechte Gebrauch, nachdem Ladung geliefert ist, so hat er auch die Kosten der Einladung und Wiederausladung zu tragen und für die Zeit der Wiederausladung, soweit sie nicht in die Ladezeit fällt, Liegegeld (§ 572) zu zahlen. Die Wiederausladung ist mit möglichster Beschleunigung zu bewirken.
+(2) Der Verfrachter ist verpflichtet, den Aufenthalt, den die Wiederausladung verursacht, selbst dann sich gefallen zu lassen, wenn dadurch die Wartezeit überschritten wird. Für die Zeit nach dem Ablaufe der Wartezeit hat er Anspruch auf Liegegeld und auf Ersatz des durch die Überschreitung der Wartezeit entstandenen Schadens, soweit der letztere den Betrag dieses Liegegeldes übersteigt.
+
+## § 582
+<!-- {"label":"§ 582","id":"NOR12022116","since":"1939-03-01"} -->
+
+§ 582. (1) Nachdem die Reise im Sinne des § 580 angetreten ist, kann der Befrachter nur gegen Berichtigung der vollen Fracht sowie aller sonstigen Forderungen des Verfrachters (§ 614) und gegen Berichtigung oder Sicherstellung der im § 615 bezeichneten Forderungen von dem Vertrage zurücktreten und die Wiederausladung der Güter fordern.
+(2) Im Falle der Wiederausladung hat der Befrachter nicht nur die hierdurch entstehenden Mehrkosten, sondern auch den Schaden zu ersetzen, welcher aus dem durch die Wiederausladung verursachten Aufenthalte dem Verfrachter entsteht.
+(3) Zum Zwecke der Wiederausladung der Güter die Reise zu ändern oder einen Hafen anzulaufen, ist der Verfrachter nicht verpflichtet.
+
+## § 583
+<!-- {"label":"§ 583","id":"NOR12022117","since":"1939-03-01"} -->
+
+§ 583. Der Befrachter ist statt der vollen Fracht nur zwei Dritteile als Fautfracht zu zahlen verpflichtet, wenn das Schiff zugleich auf Rückladung verfrachtet ist oder in Ausführung des Vertrags zur Einnahme der Ladung eine Fahrt aus einem anderen Hafen zu machen hat und in diesen beiden Fällen der Rücktritt früher erklärt wird, als die Rückreise oder die Reise aus dem Abladungshafen im Sinne des § 580 angetreten ist.
+
+## § 584
+<!-- {"label":"§ 584","id":"NOR12022118","since":"1939-03-01"} -->
+
+§ 584. (1) Bei anderen zusammengesetzten Reisen erhält der Verfrachter, wenn der Befrachter den Rücktritt erklärt, bevor in Bezug auf den letzten Reiseabschnitt die Reise im Sinne des § 580 angetreten ist, als Fautfracht zwar die volle Fracht, es kommt von dieser jedoch ein angemessener Bruchteil in Abzug, sofern die Umstände die Annahme begründen, daß der Verfrachter infolge der Aufhebung des Vertrags Kosten erspart und Gelegenheit zu anderweitigem Frachtverdienste gehabt habe.
+(2) Der Abzug darf in keinem Falle die Hälfte der Fracht übersteigen.
+
+## § 585
+<!-- {"label":"§ 585","id":"NOR12022119","since":"1939-03-01"} -->
+
+§ 585. Liefert der Befrachter bis zum Ablauf der Wartezeit keine Ladung, so ist der Verfrachter an seine Verpflichtungen aus dem Vertrage nicht länger gebunden und befugt, gegen den Befrachter dieselben Ansprüche geltend zu machen, welche ihm zugestanden haben würden, wenn der Befrachter von dem Vertrage zurückgetreten wäre (§§ 580, 583, 584).
+
+## § 586
+<!-- {"label":"§ 586","id":"NOR12022120","since":"1939-03-01"} -->
+
+§ 586. (1) Auf die Fautfracht wird die Fracht, welche der Verfrachter für andere Ladungsgüter erhält, nicht angerechnet. Die Vorschrift des § 584, Abs. 1, bleibt unberührt.
+(2) Der Anspruch des Verfrachters auf Fautfracht ist nicht davon abhängig, daß er die im Vertrage bezeichnete Reise ausführt.
+(3) Durch die Fautfracht werden die Ansprüche des Verfrachters auf Liegegeld und die übrigen ihm etwa zustehenden Forderungen (§ 614) nicht ausgeschlossen.
+
+## § 587
+<!-- {"label":"§ 587","id":"NOR12022121","since":"1939-03-01"} -->
+
+§ 587. Ist ein verhältnismäßiger Teil oder ein bestimmt bezeichneter Raum des Schiffes verfrachtet, so gelten die Vorschriften der §§ 567 bis 586 mit folgenden Abweichungen:
+- 1. Der Verfrachter erhält in den Fällen, in denen er sich nach diesen Vorschriften mit einem Teile der Fracht begnügen müßte, als Fautfracht die volle Fracht, es sei denn, daß sämtliche Befrachter zurücktreten oder keine Ladung liefern. Von der vollen Fracht kommt jedoch die Fracht für diejenigen Güter in Abzug, welche der Verfrachter an Stelle der nicht gelieferten annimmt.
+- 2. In den Fällen der §§ 581, 582 kann der Befrachter die Wiederausladung nicht verlangen, wenn sie eine Verzögerung der Reise zur Folge haben oder eine Umladung nötig machen würde, es sei denn, daß alle übrigen Befrachter zustimmen. Außerdem ist der Befrachter verpflichtet, sowohl die Kosten als auch den Schaden zu ersetzen, welche durch die Wiederausladung entstehen. Machen sämtliche Befrachter von dem Rechte des Rücktritts Gebrauch, so hat es bei den Vorschriften der §§ 581, 582 sein Bewenden.
+
+## § 588
+<!-- {"label":"§ 588","id":"NOR12022122","since":"1939-03-01"} -->
+
+§ 588. (1) Hat der Frachtvertrag Stückgüter zum Gegenstande, so muß der Befrachter auf die Aufforderung des Schiffers ohne Verzug die Abladung bewirken.
+(2) Ist der Befrachter säumig, so ist der Verfrachter nicht verpflichtet, auf die Lieferung der Güter zu warten; der Befrachter muß, wenn die Reise ohne die Güter angetreten wird, gleichwohl die volle Fracht entrichten. Es kommt von der letzteren jedoch die Fracht für diejenigen Güter in Abzug, welche der Verfrachter an Stelle der nichtgelieferten annimmt.
+(3) Der Verfrachter, der den Anspruch auf die Fracht gegen den säumigen Befrachter geltend machen will, ist bei Verlust des Anspruchs verpflichtet, dies dem Befrachter vor der Abreise kundzugeben. Auf diese Erklärung finden die Vorschriften des § 571 Anwendung.
+
+## § 589
+<!-- {"label":"§ 589","id":"NOR12022123","since":"1939-03-01"} -->
+
+§ 589. (1) Nach der Abladung kann der Befrachter auch gegen Berichtigung der vollen Fracht sowie aller sonstigen Forderungen des Verfrachters (§ 614) und gegen Berichtigung oder Sicherstellung der im § 615 bezeichneten Forderungen nur nach Maßgabe des § 587 Nr. 2 Abs. 1, von dem Vertrage zurücktreten und die Wiederausladung der Güter fordern.
+(2) Die Vorschrift des § 582, Abs. 3, findet Anwendung.
+
+## § 590
+<!-- {"label":"§ 590","id":"NOR12022124","since":"1939-03-01"} -->
+
+§ 590. Ist ein Schiff auf Stückgüter angelegt und die Zeit der Abreise nicht festgesetzt, so hat auf Antrag des Befrachters der Richter nach den Umständen des Falles den Zeitpunkt zu bestimmen, über welchen hinaus der Antritt der Reise nicht verschoben werden darf.
+
+## § 591
+<!-- {"label":"§ 591","id":"NOR12022125","since":"1939-03-01"} -->
+
+§ 591. Bei jeder Art von Frachtvertrag hat der Befrachter innerhalb der Zeit, binnen welcher die Güter zu liefern sind, dem Schiffer zugleich alle zur Verschiffung der Güter erforderlichen Papiere zuzustellen.
+
+## § 592
+<!-- {"label":"§ 592","id":"NOR12022126","since":"1939-03-01"} -->
+
+§ 592. (1) Der Schiffer hat zur Löschung der Ladung das Schiff an den Platz hinzulegen, der ihm von demjenigen, an welchen die Ladung abzuliefern ist (Empfänger), oder, wenn die Ladung an mehrere Empfänger abzuliefern ist, von sämtlichen Empfängern angewiesen wird.
+(2) Erfolgt die Anweisung nicht rechtzeitig oder wird nicht von sämtlichen Empfängern derselbe Platz angewiesen oder gestatten die Wassertiefe, die Sicherheit des Schiffes oder die örtlichen Verordnungen oder Einrichtungen die Befolgung der Anweisung nicht, so hat der Schiffer an dem ortsüblichen Löschungsplatz anzulegen.
+
+## § 593
+<!-- {"label":"§ 593","id":"NOR12022127","since":"1939-03-01"} -->
+
+§ 593. Sofern nicht durch Vertrag oder durch die örtlichen Verordnungen des Löschungshafens und in deren Ermangelung durch einen daselbst bestehenden Ortsgebrauch ein anderes bestimmt ist, werden die Kosten der Ausladung aus dem Schiffe von dem Verfrachter, alle übrigen Kosten der Löschung von dem Ladungsempfänger getragen.
+
+## § 594
+<!-- {"label":"§ 594","id":"NOR12022128","since":"1939-03-01"} -->
+
+§ 594. (1) Bei der Verfrachtung eines Schiffes im ganzen hat der Schiffer, sobald er zum Löschen fertig und bereit ist, dies dem Empfänger anzuzeigen.
+(2) Ist der Empfänger dem Schiffer unbekannt, so ist die Anzeige durch öffentliche Bekanntmachung in ortsüblicher Weise zu bewirken.
+(3) Mit dem auf die Anzeige folgenden Tage beginnt die Löschzeit.
+(4) Über die Löschzeit hinaus hat der Verfrachter nur dann auf die Abnahme der Ladung noch länger zu warten, wenn es vereinbart ist (Überliegezeit).
+(5) Für die Löschzeit kann, sofern nicht das Gegenteil bedungen ist, keine besondere Vergütung verlangt werden. Dagegen ist dem Verfrachter für die Überliegezeit eine Vergütung (Liegegeld) zu gewähren.
+(6) In Ansehung der Höhe des Liegegeldes finden die Vorschriften des § 572 Anwendung.
+
+## § 595
+<!-- {"label":"§ 595","id":"NOR12022129","since":"1939-03-01"} -->
+
+§ 595. (1) Ist die Dauer der Löschzeit durch Vertrag nicht festgesetzt, so wird sie durch die örtlichen Verordnungen des Löschungshafens und in deren Ermangelung durch den daselbst bestehenden Ortsgebrauch bestimmt. Besteht auch ein solcher Ortsgebrauch nicht, so gilt als Löschzeit eine den Umständen des Falles angemessene Frist.
+(2) Ist eine Überliegezeit, nicht aber deren Dauer, durch Vertrag bestimmt, so beträgt die Überliegezeit vierzehn Tage.
+(3) Enthält der Vertrag nur die Festsetzung eines Liegegeldes, so ist anzunehmen, daß eine Überliegezeit ohne Bestimmung der Dauer vereinbart sei.
+
+## § 596
+<!-- {"label":"§ 596","id":"NOR12022130","since":"1939-03-01"} -->
+
+§ 596. (1) Ist die Dauer der Löschzeit oder der Tag, mit welchem die Löschzeit enden soll, durch Vertrag bestimmt, so beginnt die Überliegezeit ohne weiteres mit dem Ablaufe der Löschzeit.
+(2) In Ermangelung einer solchen vertragsmäßigen Bestimmung beginnt die Überliegezeit erst, nachdem der Verfrachter dem Empfänger erklärt hat, daß die Löschzeit abgelaufen sei. Der Verfrachter kann schon innerhalb der Löschzeit dem Empfänger erklären, an welchem Tage er die Löschzeit für abgelaufen halte. In diesem Falle ist zum Ablaufe der Löschzeit und zum Beginne der Überliegezeit eine neue Erklärung des Verfrachters nicht erforderlich.
+(3) Auf die im Abs. 2 erwähnten Erklärungen des Verfrachters finden die Vorschriften des § 571 Anwendung.
+
+## § 597
+<!-- {"label":"§ 597","id":"NOR12022131","since":"1939-03-01"} -->
+
+§ 597. (1) Bei der Berechnung der Lösch- und Überliegezeit werden die Tage in ununterbrochen fortlaufender Reihenfolge gezählt; insbesondere kommen in Ansatz die Sonntage und die Feiertage sowie diejenigen Tage, an welchen der Empfänger durch Zufall die Ladung abzunehmen verhindert ist.
+(2) Nicht in Ansatz kommen jedoch die Tage, an denen durch Wind und Wetter oder durch irgendeinen anderen Zufall entweder
+- 1. die Beförderung nicht nur der im Schiffe befindlichen, sondern jeder Art von Ladung von dem Schiffe an das Land oder
+- 2. die Ausladung aus dem Schiffe
+verhindert ist.
+
+## § 598
+<!-- {"label":"§ 598","id":"NOR12022132","since":"1939-03-01"} -->
+
+§ 598. Für die Tage, die der Verfrachter wegen der Verhinderung der Beförderung jeder Art von Ladung von dem Schiffe an das Land länger warten muß, gebührt ihm Liegegeld, selbst wenn die Verhinderung während der Löschzeit eintritt. Dagegen ist für die Tage, die er wegen Verhinderung der Ausladung aus dem Schiffe länger warten muß, Liegegeld nicht zu entrichten, selbst wenn die Verhinderung während der Überliegezeit eintritt.
+
+## § 599
+<!-- {"label":"§ 599","id":"NOR12022133","since":"1939-03-01"} -->
+
+§ 599. Sind für die Dauer der Löschzeit nach § 595 die örtlichen Verordnungen oder der Ortsgebrauch maßgebend, so kommen bei der Berechnung der Löschzeit die Vorschriften der §§ 597, 598 nur insoweit zur Anwendung, als die örtlichen Verordnungen oder der Ortsgebrauch nichts Abweichendes bestimmen.
+
+## § 600
+<!-- {"label":"§ 600","id":"NOR12022134","since":"1939-03-01"} -->
+
+§ 600. Hat sich der Verfrachter ausbedungen, daß die Löschung bis zu einem bestimmten Tage beendigt sein muß, so wird er durch die Verhinderung der Beförderung jeder Art von Ladung von dem Schiffe an das Land (§ 597, Abs. 2, Nr. 1) zum längeren Warten nicht verpflichtet.
+
+## § 601
+<!-- {"label":"§ 601","id":"NOR12022135","since":"1939-03-01"} -->
+
+§ 601. (1) Wenn sich der Empfänger zur Abnahme der Güter bereit erklärt, die Abnahme aber über die von ihm einzuhaltenden Fristen verzögert, so ist der Schiffer befugt, die Güter unter Benachrichtigung des Empfängers in einem öffentlichen Lagerhaus oder sonst in sicherer Weise zu hinterlegen.
+(2) Der Schiffer ist verpflichtet, in dieser Weise zu verfahren und zugleich den Befrachter davon in Kenntnis zu setzen, wenn der Empfänger die Annahme der Güter verweigert oder sich über die Annahme auf die im § 594 vorgeschriebene Anzeige nicht erklärt oder wenn der Empfänger nicht zu ermitteln ist.
+
+## § 602
+<!-- {"label":"§ 602","id":"NOR12022136","since":"1939-03-01"} -->
+
+§ 602. Soweit durch die Säumnis des Empfängers oder durch das Hinterlegungsverfahren die Löschzeit ohne Verschulden des Schiffers überschritten wird, hat der Verfrachter Anspruch auf Liegegeld (§ 594), unbeschadet des Rechtes, für diese Zeit, soweit sie keine vertragsmäßige Überliegezeit ist, einen höheren Schaden geltend zu machen.
+
+## § 603
+<!-- {"label":"§ 603","id":"NOR12022137","since":"1939-03-01"} -->
+
+§ 603. Die Vorschriften der §§ 594 bis 602 kommen auch zur Anwendung, wenn ein verhältnismäßiger Teil oder ein bestimmt bezeichneter Raum des Schiffes verfrachtet ist.
+
+## § 604
+<!-- {"label":"§ 604","id":"NOR12022138","since":"1939-03-01"} -->
+
+§ 604. (1) Stückgüter hat der Empfänger auf die Aufforderung des Schiffers ohne Verzug abzunehmen. Ist der Empfänger dem Schiffer unbekannt, so ist die Aufforderung durch öffentliche Bekanntmachung in ortsüblicher Weise zu bewirken.
+(2) In Ansehung des Rechtes und der Verpflichtung des Schiffers, die Güter zu hinterlegen, gelten die Vorschriften des § 601. Die im § 601 vorgeschriebene Benachrichtigung des Befrachters kann durch öffentliche, in ortsüblicher Weise zu bewirkende Bekanntmachung erfolgen.
+(3) Für die Tage, um welche durch die Säumnis des Empfängers oder durch das Hinterlegungsverfahren die Frist, binnen welcher das Schiff würde entlöscht worden sein, überschritten ist, hat der Verfrachter Anspruch auf Liegegeld (§ 594), unbeschadet des Rechtes, einen höheren Schaden geltend zu machen.
+
+## § 605
+<!-- {"label":"§ 605","id":"NOR12022139","since":"1939-03-01"} -->
+
+§ 605. Hat bei der Verfrachtung des Schiffes im ganzen oder eines verhältnismäßigen Teiles oder eines bestimmt bezeichneten Raumes des Schiffes der Befrachter Unterfrachtverträge über Stückgüter geschlossen, so bleiben für die Rechte und Pflichten des ursprünglichen Verfrachters die Vorschriften der §§ 594 bis 602 maßgebend.
+
+## § 614
+<!-- {"label":"§ 614","id":"NOR12022148","since":"1939-03-01"} -->
+
+§ 614. (1) Durch die Annahme der Güter wird der Empfänger verpflichtet, nach Maßgabe des Frachtvertrags oder des Konnossements, auf deren Grund die Empfangnahme geschieht, die Fracht nebst allen Nebengebühren sowie das etwaige Liegegeld zu bezahlen, die ausgelegten Zölle und übrigen Auslagen zu erstatten und die ihm sonst obliegenden Verpflichtungen zu erfüllen.
+(2) Der Verfrachter hat die Güter gegen Zahlung der Fracht und gegen Erfüllung der übrigen Verpflichtungen des Empfängers auszuliefern.
+
+## § 615
+<!-- {"label":"§ 615","id":"NOR12022149","since":"1939-03-01"} -->
+
+§ 615. (1) Der Verfrachter ist nicht verpflichtet, die Güter früher auszuliefern, als bis die darauf haftenden Beiträge zur großen Haverei, Bergungs- und Hilfskosten und Bodmereigelder bezahlt oder sichergestellt sind.
+(2) Ist die Verbodmung für Rechnung des Reeders geschehen, so gilt diese Vorschrift unbeschadet der Verpflichtung des Verfrachters, für die Befreiung der Güter von der Bodmereischuld noch vor der Auslieferung zu sorgen.
+
+## § 616
+<!-- {"label":"§ 616","id":"NOR12022150","since":"1939-03-01"} -->
+
+§ 616. (1) Der Verfrachter ist nicht verpflichtet, die Güter, mögen sie verdorben oder beschädigt sein oder nicht, für die Fracht an Zahlung Statt anzunehmen.
+(2) Sind jedoch Behältnisse, die mit flüssigen Waren angefüllt waren, während der Reise ganz oder zum größeren Teile ausgelaufen, so können sie dem Verfrachter für die Fracht und seine übrigen Forderungen (§ 614) an Zahlung Statt überlassen werden.
+(3) Durch die Vereinbarung, daß der Verfrachter nicht für Leckage haftet, oder durch die Klausel: „frei von Leckage“ wird dieses Recht nicht ausgeschlossen. Das Recht erlischt, sobald die Behältnisse in den Gewahrsam des Abnehmers gelangt sind.
+(4) Ist die Fracht in Bausch und Bogen bedungen und sind nur einige Behältnisse ganz oder zum größeren Teile ausgelaufen, so können diese für einen verhältnismäßigen Teil der Fracht und der übrigen Forderungen des Verfrachters an Zahlung Statt überlassen werden.
+
+## § 617
+<!-- {"label":"§ 617","id":"NOR12022151","since":"1939-03-01"} -->
+
+§ 617. (1) Für Güter, die durch irgendeinen Unfall verlorengegangen sind, ist keine Fracht zu bezahlen und die etwa vorausbezahlte zu erstatten, sofern nicht das Gegenteil bedungen ist.
+(2) Diese Vorschrift kommt auch zur Anwendung, wenn das Schiff im ganzen oder ein verhältnismäßiger oder ein bestimmt bezeichneter Raum des Schiffes verfrachtet ist. Sofern in einem solchen Falle das Frachtgeld in Bausch und Bogen bedungen ist, berechtigt der Verlust eines Teiles der Güter zu einem verhältnismäßigen Abzuge von der Fracht.
+
+## § 618
+<!-- {"label":"§ 618","id":"NOR12022152","since":"1939-03-01"} -->
+
+§ 618. (1) Ungeachtet der nicht erfolgten Ablieferung ist die Fracht zu zahlen für Güter, deren Verlust infolge ihrer natürlichen Beschaffenheit, namentlich durch inneren Verderb, Schwinden, gewöhnliche Leckage, eingetreten ist, sowie für Tiere, die unterwegs gestorben sind.
+(2) Inwieweit die Fracht für Güter zu ersetzen ist, die in Fällen der großen Haverei aufgeopfert worden sind, wird durch die Vorschriften über die große Haverei bestimmt.
+
+## § 619
+<!-- {"label":"§ 619","id":"NOR12022153","since":"1939-03-01"} -->
+
+§ 619. (1) Für Güter, die ohne Abrede über die Höhe der Fracht zur Beförderung übernommen sind, ist die am Abladungsorte zur Abladungszeit übliche Fracht zu zahlen.
+(2) Für Güter, die über das mit dem Befrachter vereinbarte Maß hinaus zur Beförderung übernommen sind, ist die Fracht nach dem Verhältnisse der bedungenen Fracht zu zahlen.
+
+## § 620
+<!-- {"label":"§ 620","id":"NOR12022154","since":"1939-03-01"} -->
+
+§ 620. Ist die Fracht nach Maß, Gewicht oder Menge der Güter bedungen, so ist im Zweifel anzunehmen, daß Maß, Gewicht oder Menge der abgelieferten und nicht der eingelieferten Güter für die Höhe der Fracht entscheiden soll.
+
+## § 621
+<!-- {"label":"§ 621","id":"NOR12022155","since":"1939-03-01"} -->
+
+§ 621. (1) Außer der Fracht können Kaplaken, Prämien und dergleichen nicht gefordert werden, sofern sie nicht ausbedungen sind.
+(2) Die gewöhnlichen und ungewöhnlichen Kosten der Schiffahrt, wie Lotsengeld, Hafengeld, Leuchtfeuergeld, Schlepplohn, Quarantänegelder, Auseisungskosten und dergleichen, fallen in Ermangelung einer entgegenstehenden Abrede dem Verfrachter allein zur Last, selbst wenn er zu den Maßregeln, welche die Auslagen verursacht haben, auf Grund des Frachtvertrags nicht verpflichtet war.
+(3) Die Fälle der großen Haverei sowie die Fälle der Aufwendung von Kosten zur Erhaltung, Bergung und Rettung der Ladung werden durch die Vorschriften des Abs. 2 nicht berührt.
+
+## § 622
+<!-- {"label":"§ 622","id":"NOR12022156","since":"1939-03-01"} -->
+
+§ 622. (1) Ist die Fracht nach Zeit bedungen, so beginnt sie in Ermangelung einer anderen Abrede mit dem Tage zu laufen, der auf denjenigen folgt, an welchem der Schiffer anzeigt, daß er zur Einnahme der Ladung, oder bei einer Reise in Ballast, daß er zum Antritte der Reise fertig und bereit sei, sofern aber bei einer Reise in Ballast diese Anzeige am Tage vor dem Antritte der Reise noch nicht erfolgt ist, mit dem Tage, an welchem die Reise angetreten wird.
+(2) Ist Liegegeld oder Überliegezeit bedungen, so beginnt in allen Fällen die Zeitfracht erst mit dem Tage zu laufen, an welchem der Antritt der Reise erfolgt.
+(3) Die Zeitfracht endet mit dem Tage, an welchem die Löschung vollendet ist.
+(4) Wird die Reise ohne Verschulden des Verfrachters verzögert oder unterbrochen, so muß für die Zwischenzeit die Zeitfracht fortentrichtet werden, jedoch unbeschadet der Vorschriften der §§ 637, 638.
+
+## § 623
+<!-- {"label":"§ 623","id":"NOR12022157","since":"1939-03-01"} -->
+
+§ 623. (1) Der Verfrachter hat wegen der im § 614 erwähnten Forderungen ein Pfandrecht an den Gütern.
+(2) Das Pfandrecht besteht, solange die Güter zurückbehalten oder hinterlegt sind; es dauert auch nach der Ablieferung fort, sofern es binnen dreißig Tagen nach der Beendigung der Ablieferung gerichtlich geltend gemacht wird und das Gut noch im Besitze des Empfängers ist.
+(3) Die nach § 366, Abs. 3, § 368 für das Pfandrecht des Frachtführers geltenden Vorschriften finden auch auf das Pfandrecht des Verfrachters Anwendung.
+(4) Die im § 1234, Abs. 1, des Bürgerlichen Gesetzbuchs bezeichnete Androhung des Pfandverkaufs sowie die in den §§ 1237, 1241 des Bürgerlichen Gesetzbuchs vorgesehenen Benachrichtigungen sind an den Empfänger zu richten. Ist dieser nicht zu ermitteln oder verweigert er die Annahme des Gutes, so hat die Androhung und Benachrichtigung gegenüber dem Absender zu erfolgen.
+
+## § 624
+<!-- {"label":"§ 624","id":"NOR12022158","since":"1939-03-01"} -->
+
+§ 624. (1) Im Falle des Streites über die Forderungen des Verfrachters ist dieser zur Auslieferung der Güter verpflichtet, sobald die streitige Summe öffentlich hinterlegt ist.
+(2) Nach der Ablieferung der Güter ist der Verfrachter zur Erhebung der hinterlegten Summe gegen angemessene Sicherheitsleistung berechtigt.
+
+## § 625
+<!-- {"label":"§ 625","id":"NOR12022159","since":"1939-03-01"} -->
+
+§ 625. Hat der Verfrachter die Güter ausgeliefert, so kann er sich wegen der gegen den Empfänger ihm zustehenden Forderungen (§ 614) nicht an dem Befrachter erholen. Nur soweit sich der Befrachter mit dem Schaden des Verfrachters bereichern würde, findet ein Rückgriff statt.
+
+## § 626
+<!-- {"label":"§ 626","id":"NOR12022160","since":"1939-03-01"} -->
+
+§ 626. Hat der Verfrachter die Güter nicht ausgeliefert und von dem Rechte des Pfandverkaufs Gebrauch gemacht, jedoch durch den Verkauf seine vollständige Befriedigung nicht erhalten, so kann er sich an dem Befrachter erholen, soweit er wegen seiner Forderungen aus dem zwischen ihm und dem Befrachter abgeschlossenen Frachtvertrage nicht befriedigt ist.
+
+## § 628
+<!-- {"label":"§ 628","id":"NOR12022162","since":"1939-03-01"} -->
+
+§ 628. (1) Der Frachtvertrag tritt außer Kraft, ohne daß ein Teil zur Entschädigung des anderen verpflichtet ist, wenn vor dem Antritte der Reise durch einen Zufall:
+- 1. das Schiff verlorengeht, insbesondere
+wenn es verunglückt,
+wenn es als reparaturunfähig oder reparaturunwürdig kondemniert (§ 479) und in dem letzteren Falle unverzüglich öffentlich verkauft wird,
+wenn es geraubt wird,
+wenn es aufgebracht oder angehalten und für gute Prise erklärt wird,
+oder
+- 2. die im Frachtvertrage nicht bloß nach Art oder Gattung, sondern speziell bezeichneten Güter verlorengehen
+oder
+- 3. die nicht im Frachtvertrage speziell bezeichneten Güter verlorengehen, nachdem sie bereits an Bord gebracht oder behufs der Einladung in das Schiff an der Ladungsstelle vom Schiffer übernommen worden sind.
+(2) Gehen im Falle des Abs. 1, Nr. 3, die Güter noch innerhalb der Wartezeit (§ 579) verloren, so tritt der Vertrag nicht außer Kraft, sofern der Befrachter sich unverzüglich bereit erklärt, statt der verlorengegangenen andere Güter (§ 562) zu liefern, und mit der Lieferung noch innerhalb der Wartezeit beginnt. Er hat die Abladung der anderen Güter binnen kürzester Frist zu vollenden, die Mehrkosten dieser Abladung zu tragen und, soweit durch sie die Wartezeit überschritten wird, den dem Verfrachter daraus entstehenden Schaden zu ersetzen.
+
+## § 629
+<!-- {"label":"§ 629","id":"NOR12022163","since":"1939-03-01"} -->
+
+§ 629. (1) Jeder Teil ist befugt, von dem Vertrage zurückzutreten, ohne zur Entschädigung verpflichtet zu sein:
+- 1. wenn vor dem Antritt der Reise
+das Schiff mit Embargo belegt oder für den Dienst des Reichs
+oder einer fremden Macht in Beschlag genommen,
+der Handel mit dem Bestimmungsort untersagt,
+der Abladungs- oder Bestimmungshafen blockiert, die Ausfuhr der nach dem Frachtvertrage zu verschiffenden Güter
+aus dem Abladungshafen oder ihre Einfuhr in den Bestimmungshafen verboten,
+durch eine andere Verfügung von hoher Hand das Schiff
+am Auslaufen oder die Reise oder die Versendung der nach dem Frachtvertrage zu liefernden Güter verhindert wird.
+In allen diesen Fällen berechtigt jedoch die Verfügung von hoher Hand nur dann zum Rücktritte, wenn das eingetretene Hindernis nicht voraussichtlich von nur unerheblicher Dauer ist;
+- 2. wenn vor dem Antritte der Reise ein Krieg ausbricht, infolgedessen das Schiff oder die nach dem Frachtvertrage zu verschiffenden Güter oder beide nicht mehr als frei betrachtet werden können und der Gefahr der Aufbringung ausgesetzt würden.
+(2) Die Ausübung der im § 562 dem Befrachter erteilten Befugnis wird durch diese Vorschriften nicht ausgeschlossen.
+
+## § 630
+<!-- {"label":"§ 630","id":"NOR12022164","since":"1939-03-01"} -->
+
+§ 630. (1) Geht das Schiff nach dem Antritte der Reise durch einen Zufall verloren (§ 628, Abs. 1, Nr. 1), so endet der Frachtvertrag. Jedoch hat der Befrachter, soweit Güter geborgen oder gerettet werden, die Fracht im Verhältnisse der zurückgelegten zur ganzen Reise zu zahlen (Distanzfracht).
+(2) Die Distanzfracht ist nur soweit zu zahlen, als der gerettete Wert der Güter reicht.
+
+## § 631
+<!-- {"label":"§ 631","id":"NOR12022165","since":"1939-03-01"} -->
+
+§ 631. Bei der Berechnung der Distanzfracht kommt in Anschlag nicht allein das Verhältnis der bereits zurückgelegten zu der noch zurückzulegenden Entfernung, sondern auch das Verhältnis des Aufwandes an Kosten und Zeit, der Gefahren und Mühen, welche durchschnittlich mit dem vollendeten Teile der Reise verbunden sind, zu denen des nicht vollendeten Teiles.
+
+## § 632
+<!-- {"label":"§ 632","id":"NOR12022166","since":"1939-03-01"} -->
+
+§ 632. (1) Die Auflösung des Frachtvertrags ändert nichts in den Verpflichtungen des Schiffers, bei Abwesenheit der Beteiligten auch nach dem Verluste des Schiffes für das Beste der Ladung zu sorgen (§§ 535 bis 537). Der Schiffer ist demzufolge berechtigt und verpflichtet, und zwar im Falle der Dringlichkeit auch ohne vorherige Anfrage, je nachdem es den Umständen entspricht, entweder die Ladung für Rechnung der Beteiligten mittelst eines anderen Schiffes nach dem Bestimmungshafen befördern zu lassen oder die Auflagerung oder den Verkauf der Ladung zu bewirken und im Falle der Weiterbeförderung oder Auflagerung, behufs der Beschaffung der hiezu sowie zur Erhaltung der Ladung nötigen Mittel, einen Teil davon zu verkaufen oder im Falle der Weiterbeförderung die Ladung ganz oder zu einem Teile zu verbodmen.
+(2) Der Schiffer ist jedoch nicht verpflichtet, die Ladung auszuantworten oder zur Weiterbeförderung einem anderen Schiffer zu übergeben, bevor die Distanzfracht nebst den sonstigen Forderungen des Verfrachters (§ 614) und die auf der Ladung haftenden Beiträge zur großen Haverei, Bergungs- und Hilfskosten und Bodmereigelder bezahlt oder sichergestellt sind.
+(3) Auch für die Erfüllung der nach Abs. 1 dem Schiffer obliegenden Pflichten haftet der Reeder mit dem Schiffe, soweit etwas davon gerettet ist, und mit der Fracht.
+
+## § 633
+<!-- {"label":"§ 633","id":"NOR12022167","since":"1939-03-01"} -->
+
+§ 633. Gehen nach dem Antritte der Reise die Güter durch einen Zufall verloren, so endet der Frachtvertrag, ohne daß ein Teil zur Entschädigung des anderen verpflichtet ist; insbesondere ist die Fracht weder ganz noch teilweise zu zahlen, sofern nicht im § 618 das Gegenteil bestimmt ist.
+
+## § 634
+<!-- {"label":"§ 634","id":"NOR12022168","since":"1939-03-01"} -->
+
+§ 634. (1) Ereignet sich nach dem Antritte der Reise einer der im § 629 erwähnten Zufälle, so ist jeder Teil befugt, von dem Vertrage zurückzutreten, ohne zur Entschädigung verpflichtet zu sein.
+(2) Tritt jedoch einer der im § 629, Abs. 1, Nr. 1, bezeichneten Zufälle ein, so muß, bevor der Rücktritt stattfindet, auf die Beseitigung des Hindernisses drei oder fünf Monate gewartet werden, je nachdem sich das Schiff in einem europäischen oder in einem außereuropäischen Hafen befindet.
+(3) Die Frist wird, wenn der Schiffer das Hindernis während des Aufenthalts in einem Hafen erfährt, von dem Tage der erhaltenen Kunde, andernfalls von dem Tage an berechnet, an welchem der Schiffer, nachdem er davon in Kenntnis gesetzt worden ist, mit dem Schiffe zuerst einen Hafen erreicht.
+(4) Die Ausladung des Schiffes erfolgt mangels einer anderweitigen Vereinbarung in dem Hafen, in welchem es sich zur Zeit der Erklärung des Rücktritts befindet.
+(5) Für den zurückgelegten Teil der Reise ist der Befrachter Distanzfracht (§§ 630, 631) zu zahlen verpflichtet.
+(6) Ist das Schiff infolge des Hindernisses in den Abgangshafen oder in einen anderen Hafen zurückgekehrt, so wird bei der Berechnung der Distanzfracht der dem Bestimmungshafen nächste Punkt, welchen das Schiff erreicht hat, behufs der Feststellung der zurückgelegten Entfernung zum Anhalte genommen.
+(7) Der Schiffer ist auch in den vorstehenden Fällen verpflichtet, vor und nach der Auflösung des Frachtvertrags für das Beste der Ladung nach Maßgabe der §§ 535 bis 537, 632 zu sorgen.
+
+## § 635
+<!-- {"label":"§ 635","id":"NOR12022169","since":"1939-03-01"} -->
+
+§ 635. Muß das Schiff, nachdem es die Ladung eingenommen hat, vor dem Antritte der Reise im Abladungshafen oder nach dem Antritte der Reise in einem Zwischen- oder Nothafen infolge eines der im § 629 erwähnten Ereignisse liegen bleiben, so werden die Kosten des Aufenthalts, auch wenn die Erfordernisse der großen Haverei nicht vorliegen, über Schiff, Fracht und Ladung nach den Grundsätzen der großen Haverei verteilt, gleichviel ob demnächst der Vertrag aufgehoben oder vollständig erfüllt wird. Zu den Kosten des Aufenthalts werden alle im § 706, Nr. 4, Abs. 2, aufgeführten Kosten gezählt, diejenigen des Ein- und Auslaufens jedoch nur, wenn wegen des Hindernisses ein Nothafen angelaufen ist.
+
+## § 636
+<!-- {"label":"§ 636","id":"NOR12022170","since":"1939-03-01"} -->
+
+§ 636. (1) Wird nur ein Teil der Ladung vor dem Antritte der Reise durch einen Zufall betroffen, der, wenn er die ganze Ladung betroffen hätte, nach den §§ 628, 629 den Vertrag aufgelöst oder die Parteien zum Rücktritte berechtigt haben würde, so ist der Befrachter nur befugt, entweder statt der vertragsmäßigen andere Güter abzuladen, sofern durch deren Beförderung die Lage des Verfrachters nicht erschwert wird (§ 562), oder von dem Vertrag unter der Verpflichtung zurückzutreten, die Hälfte der bedungenen Fracht und die sonstigen Forderungen des Verfrachters zu berichtigen (§§ 580, 581). Bei der Ausübung dieser Rechte ist der Befrachter nicht an die sonst einzuhaltende Zeit gebunden; er hat sich aber ohne Verzug zu erklären, von welchem der beiden Rechte er Gebrauch machen wolle, und, wenn er die Abladung anderer Güter wählt, die Abladung binnen kürzester Frist zu bewirken, auch die Mehrkosten dieser Abladung zu tragen und, soweit durch sie die Wartezeit überschritten wird, den dem Verfrachter daraus entstehenden Schaden zu ersetzen.
+(2) Macht er von keinem der beiden Rechte Gebrauch, so hat er auch für den durch den Zufall betroffenen Teil der Ladung die volle Fracht zu entrichten. Den durch Krieg, durch ein Einfuhr- oder Ausfuhrverbot oder durch eine andere Verfügung von hoher Hand unfrei gewordenen Teil der Ladung ist er jedenfalls aus dem Schiffe herauszunehmen verbunden.
+(3) Tritt der Zufall nach dem Antritte der Reise ein, so hat der Befrachter für den dadurch betroffenen Teil der Ladung die volle Fracht auch dann zu entrichten, wenn der Schiffer diesen Teil in einem anderen als dem Bestimmungshafen zu löschen sich genötigt gefunden und hierauf mit oder ohne Aufenthalt die Reise fortgesetzt hat.
+(4) Die Vorschriften der §§ 617, 618 bleiben unberührt.
+
+## § 637
+<!-- {"label":"§ 637","id":"NOR12022172","since":"1939-03-01"} -->
+
+§ 637. (1) Abgesehen von den Fällen der §§ 629 bis 636 hat ein Aufenthalt, den die Reise vor oder nach ihrem Antritte durch Naturereignisse oder andere Zufälle erleidet, auf die Rechte und Pflichten der Parteien keinen Einfluß, es sei denn, daß der erkennbare Zweck des Vertrags durch einen solchen Aufenthalt vereitelt wird. Der Befrachter ist jedoch befugt, während jedes durch einen Zufall entstandenen voraussichtlich längeren Aufenthalts die bereits in das Schiff geladenen Güter auf seine Gefahr und Kosten gegen Sicherheitsleistung für die rechtzeitige Wiedereinladung auszuladen. Unterläßt er die Wiedereinladung, so hat er die volle Fracht zu zahlen. In jedem Falle hat er den Schaden zu ersetzen, der aus der von ihm veranlaßten Wiederausladung entsteht.
+(2) Ist der Aufenthalt durch eine Verfügung von hoher Hand herbeigeführt, so ist für die Dauer der Verfügung keine Fracht zu bezahlen, wenn diese nach Zeit bedungen war (§ 622).
+
+## § 638
+<!-- {"label":"§ 638","id":"NOR12022173","since":"1939-03-01"} -->
+
+§ 638. Muß das Schiff während der Reise ausgebessert werden, so hat der Befrachter die Wahl, ob er die ganze Ladung an dem Orte, wo sich das Schiff befindet, gegen Berichtigung der vollen Fracht und der übrigen Forderungen des Verfrachters (§ 614) und gegen Berichtigung oder Sicherstellung der im § 615 bezeichneten Forderungen zurücknehmen oder die Wiederherstellung abwarten will. Im letzteren Falle ist für die Dauer der Ausbesserung keine Fracht zu bezahlen, wenn diese nach Zeit bedungen war.
+
+## § 639
+<!-- {"label":"§ 639","id":"NOR12022174","since":"1939-03-01"} -->
+
+§ 639. Wird der Frachtvertrag nach den §§ 628 bis 634 aufgelöst, so werden die Kosten der Ausladung aus dem Schiffe von dem Verfrachter, die übrigen Löschungskosten von dem Befrachter getragen. Hat der Zufall jedoch nur die Ladung betroffen, so fallen die sämtlichen Kosten der Löschung dem Befrachter zur Last. Dasselbe gilt, wenn im Falle des § 636 ein Teil der Ladung gelöscht wird. Muß in einem solchen Falle behufs der Löschung ein Hafen angelaufen werden, so hat der Befrachter auch die Hafenkosten zu tragen.
+
+## § 640
+<!-- {"label":"§ 640","id":"NOR12022175","since":"1939-03-01"} -->
+
+§ 640. (1) Die §§ 628 bis 639 kommen auch zur Anwendung, wenn das Schiff zur Einnahme der Ladung eine Zureise in Ballast nach dem Abladungshafen zu machen hat. Die Reise gilt aber in einem solchen Falle erst dann als angetreten, wenn sie aus dem Abladungshafen angetreten ist. Wird der Vertrag, nachdem das Schiff den Abladungshafen erreicht hat, wenn auch vor dem Antritte der Reise aus dem letzteren, aufgelöst, so erhält der Verfrachter für die Zureise eine nach den Grundsätzen der Distanzfracht (§ 631) zu bemessende Entschädigung.
+(2) In anderen Fällen einer zusammengesetzten Reise kommen die §§ 628 bis 639 insoweit zur Anwendung, als die Natur und der Inhalt des Vertrags nicht entgegenstehen.
+
+## § 641
+<!-- {"label":"§ 641","id":"NOR12022176","since":"1939-03-01"} -->
+
+§ 641. (1) Bezieht sich der Vertrag nicht auf das Schiff im ganzen, sondern nur auf einen verhältnismäßigen Teil oder einen bestimmt bezeichneten Raum des Schiffes oder auf Stückgüter, so gelten die Vorschriften der §§ 628 bis 640 mit folgenden Abweichungen:
+- 1. in den Fällen der §§ 629, 634 ist jeder Teil sogleich nach dem Eintritte des Hindernisses und ohne Rücksicht auf dessen Dauer befugt, von dem Vertrage zurückzutreten;
+- 2. im Falle des § 636 kann von dem Befrachter das Recht, von dem Vertrage zurückzutreten, nicht ausgeübt werden;
+- 3. im Falle des § 637 steht dem Befrachter das Recht der einstweiligen Löschung nur zu, wenn die übrigen Befrachter ihre Genehmigung erteilen;
+- 4. im Falle des § 638 kann der Befrachter die Güter gegen Entrichtung der vollen Fracht und der übrigen Forderungen nur zurücknehmen, wenn während der Ausbesserung die Löschung dieser Güter ohnehin erfolgt ist.
+(2) Die Vorschriften der §§ 587, 589 bleiben unberührt.
+
+## § 664
+<!-- {"label":"§ 664","id":"NOR12022201","since":"1939-03-01"} -->
+
+**Fünfter Abschnitt.**
+**Frachtgeschäft zur Beförderung von Reisenden.**
+§ 664. Ist der Reisende in dem Überfahrtsvertrage genannt, so ist er nicht befugt, das Recht auf die Überfahrt an einen anderen abzutreten.
+
+## § 665
+<!-- {"label":"§ 665","id":"NOR12022202","since":"1939-03-01"} -->
+
+§ 665. Der Reisende ist verpflichtet, alle die Schiffsordnung betreffenden Anweisungen des Schiffers zu befolgen.
+
+## § 666
+<!-- {"label":"§ 666","id":"NOR12022203","since":"1939-03-01"} -->
+
+§ 666. Der Reisende, der sich vor oder nach dem Antritte der Reise nicht rechtzeitig an Bord begibt, hat das volle Überfahrtsgeld zu bezahlen, wenn der Schiffer die Reise antritt oder fortsetzt, ohne auf ihn zu warten.
+
+## § 667
+<!-- {"label":"§ 667","id":"NOR12022204","since":"1939-03-01"} -->
+
+§ 667. (1) Wenn der Reisende vor dem Antritte der Reise den Rücktritt von dem Überfahrtsvertrag erklärt oder stirbt oder durch Krankheit oder einen anderen in seiner Person sich ereignenden Zufall zurückzubleiben genötigt wird, so ist nur die Hälfte des Überfahrtsgeldes zu zahlen.
+(2) Wenn nach dem Antritt der Reise der Rücktritt erklärt wird oder einer der erwähnten Zufälle sich ereignet, so ist das volle Überfahrtsgeld zu zahlen.
+
+## § 668
+<!-- {"label":"§ 668","id":"NOR12022205","since":"1939-03-01"} -->
+
+§ 668. Der Überfahrtsvertrag tritt außer Kraft, wenn durch einen Zufall das Schiff verlorengeht (§ 628, Abs. 1 Nr. 1).
+
+## § 669
+<!-- {"label":"§ 669","id":"NOR12022206","since":"1939-03-01"} -->
+
+§ 669. (1) Der Reisende ist befugt, von dem Vertrage zurückzutreten, wenn ein Krieg ausbricht, infolgedessen das Schiff nicht mehr als frei betrachtet werden kann und der Gefahr der Aufbringung ausgesetzt wäre, oder wenn die Reise durch eine das Schiff betreffende Verfügung von hoher Hand aufgehalten wird.
+(2) Das Recht des Rücktritts steht auch dem Verfrachter zu, wenn er in einem der vorstehenden Fälle die Reise aufgibt oder wenn das Schiff hauptsächlich zur Beförderung von Gütern bestimmt ist und die Unternehmung unterbleiben muß, weil die Güter ohne sein Verschulden nicht befördert werden können.
+
+## § 670
+<!-- {"label":"§ 670","id":"NOR12022207","since":"1939-03-01"} -->
+
+§ 670. (1) In allen Fällen, in denen nach den §§ 668, 669 der Überfahrtsvertrag aufgelöst wird, ist kein Teil zur Entschädigung des anderen verpflichtet.
+(2) Ist jedoch die Auflösung erst nach dem Antritte der Reise erfolgt, so hat der Reisende das Überfahrtsgeld nach dem Verhältnisse der zurückgelegten zur ganzen Reise zu zahlen.
+(3) Bei der Berechnung des zu zahlenden Betrags ist die Vorschrift des § 631 maßgebend.
+
+## § 671
+<!-- {"label":"§ 671","id":"NOR12022208","since":"1939-03-01"} -->
+
+§ 671. (1) Muß das Schiff während der Reise ausgebessert werden, so hat der Reisende, auch wenn er die Ausbesserung nicht abwartet, das volle Überfahrtsgeld zu zahlen. Wartet er die Ausbesserung ab, so hat ihm der Verfrachter bis zum Wiederantritte der Reise ohne besondere Vergütung Wohnung zu gewähren, auch die nach dem Überfahrtsvertrag in Ansehung der Beköstigung ihm obliegenden Pflichten weiter zu erfüllen.
+(2) Erbietet sich jedoch der Verfrachter, den Reisenden mit einer anderen gleich guten Schiffsgelegenheit ohne Beeinträchtigung der übrigen vertragsmäßigen Rechte des Reisenden nach dem Bestimmungshafen zu befördern und weigert sich der Reisende, von dem Anerbieten Gebrauch zu machen, so hat er auf Gewährung von Wohnung und Kost bis zum Wiederantritte der Reise nicht weiter Anspruch.
+
+## § 672
+<!-- {"label":"§ 672","id":"NOR12022209","since":"1939-03-01"} -->
+
+§ 672. Für die Beförderung des Reiseguts, welches der Reisende nach dem Überfahrtsvertrag an Bord zu bringen befugt ist, hat er, wenn nicht ein anderes bedungen ist, neben dem Überfahrtsgeld keine besondere Vergütung zu zahlen.
+
+## § 674
+<!-- {"label":"§ 674","id":"NOR12022211","since":"1939-03-01"} -->
+
+§ 674. (1) Der Verfrachter hat wegen des Überfahrtsgeldes an den von dem Reisenden an Bord gebrachten Sachen ein Pfandrecht.
+(2) Das Pfandrecht besteht jedoch nur, solange die Sachen zurückbehalten oder hinterlegt sind.
+
+## § 676
+<!-- {"label":"§ 676","id":"NOR12022213","since":"1939-03-01"} -->
+
+§ 676. Wird ein Schiff zur Beförderung von Reisenden einem Dritten verfrachtet, sei es im ganzen oder zu einem Teile oder dergestalt, daß eine bestimmte Zahl von Reisenden befördert werden soll, so gelten für das Rechtsverhältnis zwischen dem Verfrachter und dem Dritten die Vorschriften des vierten Abschnitts, soweit die Natur der Sache ihre Anwendung zuläßt.
+
+## § 677
+<!-- {"label":"§ 677","id":"NOR12022214","since":"1939-03-01"} -->
+
+§ 677. Wenn in den folgenden Abschnitten dieses Buches die Fracht erwähnt wird, so sind darunter, sofern nicht das Gegenteil bestimmt ist, auch die Überfahrtsgelder zu verstehen.
+
+## § 678
+<!-- {"label":"§ 678","id":"NOR12022215","since":"1939-03-01"} -->
+
+§ 678. Die auf das Auswanderungswesen sich beziehenden Landesgesetze werden, auch soweit sie privatrechtliche Vorschriften enthalten, durch die Vorschriften dieses Abschnitts nicht berührt.
+
+## § 700
+<!-- {"label":"§ 700","id":"NOR12022237","since":"1939-03-01"} -->
+
+**Siebenter Abschnitt.**
+**Haverei.**
+**Erster Titel.**
+**Große (gemeinschaftliche) Haverei und besondere Haverei.**
+§ 700. (1) Alle Schäden, die dem Schiffe oder der Ladung oder beiden zum Zwecke der Errettung beider aus einer gemeinsamen Gefahr von dem Schiffer oder auf dessen Geheiß vorsätzlich zugefügt werden, sowie auch die durch solche Maßregeln ferner verursachten Schäden, ingleichen die Kosten, die zu demselben Zwecke aufgewendet werden, sind große Haverei.
+(2) Die große Haverei wird von Schiff, Fracht und Ladung gemeinschaftlich getragen.
+
+## § 701
+<!-- {"label":"§ 701","id":"NOR12022238","since":"1939-03-01"} -->
+
+§ 701. (1) Alle nicht zur großen Haverei gehörigen, durch einen Unfall verursachten Schäden und Kosten, soweit die letzteren nicht unter den § 621 fallen, sind besondere Haverei.
+(2) Die besondere Haverei wird von den Eigentümern des Schiffes und der Ladung, von jedem für sich allein, getragen.
+
+## § 702
+<!-- {"label":"§ 702","id":"NOR12022239","since":"1939-03-01"} -->
+
+§ 702. (1) Die Anwendung der Vorschriften über die große Haverei wird dadurch nicht ausgeschlossen, daß die Gefahr infolge des Verschuldens eines Dritten oder auch eines Beteiligten herbeigeführt ist.
+(2) Der Beteiligte, welchem ein solches Verschulden zur Last fällt, kann jedoch nicht allein wegen des ihm entstandenen Schadens keine Vergütung fordern, sondern ist auch den Beitragspflichtigen für den Verlust verantwortlich, den sie dadurch erleiden, daß der Schaden als große Haverei zur Verteilung kommt.
+(3) Ist die Gefahr durch eine Person der Schiffsbesatzung verschuldet, so trägt die Folgen dieses Verschuldens auch der Reeder nach Maßgabe der §§ 485, 486.
+
+## § 703
+<!-- {"label":"§ 703","id":"NOR12022240","since":"1939-03-01"} -->
+
+§ 703. Die Havereiverteilung tritt nur ein, wenn sowohl das Schiff als auch die Ladung, und zwar jeder dieser Gegenstände entweder ganz oder teilweise wirklich gerettet worden ist.
+
+## § 704
+<!-- {"label":"§ 704","id":"NOR12022241","since":"1939-03-01"} -->
+
+§ 704. Die Verpflichtung, von einem geretteten Gegenstande beizutragen, wird dadurch, daß der Gegenstand später von einer besonderen Haverei betroffen wird, nur dann vollständig aufgehoben, wenn der Gegenstand ganz verloren geht.
+
+## § 705
+<!-- {"label":"§ 705","id":"NOR12022242","since":"1939-03-01"} -->
+
+§ 705. (1) Der Anspruch auf Vergütung einer zur großen Haverei gehörenden Beschädigung wird durch eine besondere Haverei, die den beschädigten Gegenstand später trifft, sei es, daß er von neuem beschädigt wird oder ganz verlorengeht, nur dann aufgehoben, wenn der spätere Unfall mit dem früheren in keinem Zusammenhange steht, und nur insoweit, als der spätere Unfall auch den früheren Schaden nach sich gezogen haben würde, wenn dieser nicht bereits entstanden gewesen wäre.
+(2) Sind jedoch vor dem Eintritt des späteren Unfalls zur Wiederherstellung des beschädigten Gegenstandes bereits Aufwendungen gemacht, so bleibt rücksichtlich dieser der Anspruch auf Vergütung bestehen.
+
+## § 706
+<!-- {"label":"§ 706","id":"NOR12022243","since":"1939-03-01"} -->
+
+§ 706. Große Haverei liegt namentlich in den nachstehenden Fällen vor, vorausgesetzt, daß zugleich die Erfordernisse der §§ 700, 702, 703 insoweit vorhanden sind, als in den folgenden Vorschriften nichts besonderes bestimmt ist:
+- 1. Wenn Waren, Schiffsteile oder Schiffsgerätschaften über Bord geworfen, Masten gekappt, Taue oder Segel weggeschnitten, Anker, Ankertaue oder Ankerketten geschlippt oder gekappt werden.
+Sowohl diese Schäden selbst als die durch solche Maßregeln an Schiff oder Ladung ferner verursachten Schäden gehören zur großen Haverei.
+- 2. Wenn zur Erleichterung des Schiffes die Ladung ganz oder teilweise in Leichterfahrzeuge übergeladen wird.
+Es gehört zur großen Haverei sowohl der Leichterlohn als der Schaden, der bei dem Überladen in das Leichterfahrzeug oder bei dem Rückladen in das Schiff der Ladung oder dem Schiffe zugefügt wird, sowie der Schaden, den die Ladung auf dem Leichterfahrzeug erleidet.
+Muß die Erleichterung im regelmäßigen Verlaufe der Reise erfolgen, so liegt große Haverei nicht vor.
+- 3. Wenn das Schiff absichtlich auf den Strand gesetzt wird, jedoch nur, wenn es zum Zwecke der Abwendung des Unterganges oder der Nehmung geschieht.
+Sowohl die durch die Strandung einschließlich der Abbringung entstehenden Schäden als auch die Kosten der Abbringung gehören zur großen Haverei.
+Wird das behufs der Abwendung des Untergangs auf den Strand gesetzte Schiff nicht abgebracht oder nach der Abbringung reparaturunfähig befunden (§ 479), so findet eine Havereiverteilung nicht statt.
+Strandet das Schiff, ohne daß die Strandung zur Rettung von Schiff und Ladung vorsätzlich herbeigeführt ist, so gehören zwar nicht die durch die Strandung veranlaßten Schäden, wohl aber die auf die Abbringung verwendeten Kosten und die zu diesem Zwecke dem Schiffe oder der Ladung absichtlich zugefügten Schäden zur großen Haverei.
+- 4. Wenn das Schiff zur Vermeidung einer dem Schiffe und der Ladung im Falle der Fortsetzung der Reise drohenden gemeinsamen Gefahr in einen Nothafen einläuft, insbesondere wenn das Einlaufen zur notwendigen Ausbesserung eines Schadens erfolgt, den das Schiff während der Reise erlitten hat.
+Es gehören in diesem Falle zur großen Haverei die Kosten des Einlaufens und des Auslaufens, die das Schiff selbst treffenden Aufenthaltskosten, die der Schiffsbesatzung während des Aufenthalts gebührende Heuer und Kost, die Auslagen für die Unterbringung der Schiffsbesatzung am Lande, solange die Besatzung nicht an Bord verbleiben kann, ferner, falls die Ladung wegen des Grundes, welcher das Einlaufen in den Nothafen herbeigeführt hat, gelöscht werden muß, die Kosten des Verbringens von Bord und an Bord sowie die Kosten der Aufbewahrung der Ladung am Lande bis zu dem Zeitpunkte, in welchem sie wieder an Bord gebracht werden kann.
+Die sämtlichen Aufenthaltskosten kommen nur für die Zeit der Fortdauer des Grundes in Rechnung, der das Einlaufen in den Nothafen herbeigeführt hat. Liegt der Grund in einer notwendigen Ausbesserung des Schiffes, so kommen außerdem die Aufenthaltskosten nur bis zu dem Zeitpunkt in Rechnung, in welchem die Ausbesserung hätte vollendet sein können.
+Die Kosten der Ausbesserung des Schiffes gehören nur insoweit zur großen Haverei, als der auszubessernde Schaden selbst große Haverei ist.
+- 5. Wenn das Schiff gegen Feinde oder Seeräuber verteidigt wird. Die bei der Verteidigung dem Schiffe oder der Ladung zugefügten Beschädigungen, der dabei verbrauchte Schießbedarf und, falls eine Person der Schiffsbesatzung bei der Verteidigung verwundet oder getötet wird, die Heilungs- und Begräbniskosten sowie die nach den §§ 553, 554 dieses Gesetzbuchs und den §§ 49, 51 der Seemannsordnung zu zahlenden Belohnungen bilden die große Haverei.
+- 6. Wenn im Falle der Anhaltung des Schiffes durch Feinde oder Seeräuber Schiff und Ladung losgekauft werden.
+Was zum Loskaufe gegeben ist, bildet nebst den durch den Unterhalt und die Auslösung der Geiseln entstehenden Kosten die große Haverei.
+- 7. Wenn die Beschaffung der zur Deckung der großen Haverei während der Reise erforderlichen Gelder Verluste und Kosten verursacht oder wenn durch die Auseinandersetzung unter den Beteiligten Kosten entstehen.
+Diese Verluste und Kosten gehören gleichfalls zur großen Haverei.
+Dahin werden insbesondere gezählt der Verlust an den während der Reise verkauften Gütern; die Bodmereiprämie, wenn das erforderliche Geld durch Bodmerei aufgenommen wird, und wenn dies nicht der Fall ist, die Prämie für die Versicherung des aufgewendeten Geldes, die Kosten für die Ermittlung der Schäden und für die Aufmachung der Rechnung über die große Haverei (Dispache).
+
+## § 707
+<!-- {"label":"§ 707","id":"NOR12022244","since":"1939-03-01"} -->
+
+§ 707. Nicht als große Haverei, sondern als besondere Haverei werden angesehen:
+- 1. die Verluste und Kosten, welche, wenn auch während der Reise, aus der infolge einer besonderen Haverei nötig gewordenen Beschaffung von Geld entstehen;
+- 2. die Reklamekosten, auch wenn Schiff und Ladung zusammen und beide mit Erfolg reklamiert werden;
+- 3. die durch Prangen verursachte Beschädigung des Schiffes, seines Zubehörs und der Ladung, selbst wenn, um der Strandung oder Nehmung zu entgehen, geprangt worden ist.
+
+## § 709
+<!-- {"label":"§ 709","id":"NOR12022246","since":"1939-03-01"} -->
+
+§ 709. (1) Der an dem Schiffe oder dem Zubehör des Schiffes entstandene, zur großen Haverei gehörige Schaden ist, wenn die Ausbesserung während der Reise erfolgt, am Orte der Ausbesserung und vor dieser, sonst an dem Orte, wo die Reise endet, durch Sachverständige zu ermitteln und zu schätzen. Die Taxe muß die Veranschlagung der erforderlichen Ausbesserungskosten enthalten. Sie ist, wenn während der Reise ausgebessert wird, für die Schadensberechnung insoweit maßgebend, als nicht die Ausführungskosten unter den Anschlagssummen bleiben. War die Aufnahme einer Taxe nicht ausführbar, so entscheidet der Betrag der auf die erforderlichen Ausbesserungen wirklich verwendeten Kosten.
+(2) Soweit die Ausbesserung nicht während der Reise geschieht, ist die Abschätzung für die Schadensberechnung ausschließlich maßgebend.
+
+## § 710
+<!-- {"label":"§ 710","id":"NOR12022247","since":"1939-03-01"} -->
+
+§ 710. (1) Der nach Maßgabe des § 709 ermittelte volle Betrag der Ausbesserungskosten bestimmt die zu leistende Vergütung, wenn das Schiff zur Zeit der Beschädigung noch nicht ein volles Jahr zu Wasser war.
+(2) Dasselbe gilt von der Vergütung für einzelne Teile des Schiffes, namentlich für die Metallhaut, sowie für einzelne Teile des Zubehörs, wenn solche Teile noch nicht ein volles Jahr in Gebrauch waren.
+(3) In den übrigen Fällen wird von dem vollen Betrage wegen des Unterschieds zwischen alt und neu ein Dritteil, bei den Ankerketten ein Sechsteil, bei den Ankern jedoch nichts abgezogen.
+(4) Von dem vollen Betrage kommen ferner in Abzug der volle Erlös oder Wert der noch vorhandenen alten Stücke, welche durch neue ersetzt sind oder zu ersetzen sind.
+(5) Findet ein solcher Abzug und zugleich der Abzug wegen des Unterschieds zwischen alt und neu statt, so ist zuerst dieser letztere und sodann von dem verbleibenden Betrage der andere Abzug zu machen.
+
+## § 711
+<!-- {"label":"§ 711","id":"NOR12022248","since":"1939-03-01"} -->
+
+§ 711. (1) Die Vergütung für aufgeopferte Güter wird durch den Marktpreis bestimmt, welchen Güter derselben Art und Beschaffenheit am Bestimmungsorte bei dem Beginne der Löschung des Schiffes haben.
+(2) In Ermangelung eines Marktpreises oder sofern über den Marktpreis oder dessen Anwendung, insbesondere mit Rücksicht auf die Beschaffenheit der Güter, Zweifel bestehen, wird der Preis durch Sachverständige ermittelt.
+(3) Von dem Preise kommt in Abzug, was an Fracht, Zöllen und Kosten infolge des Verlustes der Güter erspart wird.
+(4) Zu den aufgeopferten Gütern gehören auch diejenigen, welche zur Deckung der großen Haverei verkauft worden sind (§ 706, Nr. 7).
+
+## § 712
+<!-- {"label":"§ 712","id":"NOR12022249","since":"1939-03-01"} -->
+
+§ 712. Die Vergütung für Güter, die eine zur großen Haverei gehörige Beschädigung erlitten haben, wird bestimmt durch den Unterschied zwischen dem durch Sachverständige zu ermittelnden Verkaufswerte, welchen die Güter im beschädigten Zustande am Bestimmungsorte bei dem Beginn der Löschung des Schiffes haben, und dem im § 711 bezeichneten Preise nach Abzug der Zölle und Kosten, soweit sie infolge der Beschädigung erspart sind.
+
+## § 713
+<!-- {"label":"§ 713","id":"NOR12022250","since":"1939-03-01"} -->
+
+§ 713. Die vor, bei oder nach dem Havereifall entstandenen, zur großen Haverei nicht gehörenden Wertsverringerungen und Verluste sind bei der Berechnung der Vergütung (§§ 711, 712) in Abzug zu bringen.
+
+## § 714
+<!-- {"label":"§ 714","id":"NOR12022251","since":"1939-03-01"} -->
+
+§ 714. Endet die Reise für Schiff und Ladung nicht im Bestimmungshafen, sondern an einem anderen Orte, so tritt dieser letztere, endet sie durch Verlust des Schiffes, so tritt der Ort, wohin die Ladung in Sicherheit gebracht ist, für die Ermittlung der Vergütung an die Stelle des Bestimmungsorts.
+
+## § 715
+<!-- {"label":"§ 715","id":"NOR12022252","since":"1939-03-01"} -->
+
+§ 715. Die Vergütung für entgangene Fracht wird bestimmt durch den Frachtbetrag, welcher für die aufgeopferten Güter zu entrichten gewesen sein würde, wenn sie mit dem Schiffe an dem Orte ihrer Bestimmung oder, wenn dieser von dem Schiffe nicht erreicht wird, an dem Orte angelangt wären, wo die Reise endet.
+
+## § 716
+<!-- {"label":"§ 716","id":"NOR12022253","since":"1939-03-01"} -->
+
+§ 716. Der gesamte Schaden, welcher die große Haverei bildet, wird über das Schiff, die Ladung und die Fracht nach dem Verhältnisse des Wertes des Schiffes und der Ladung und des Betrags der Fracht verteilt.
+
+## § 717
+<!-- {"label":"§ 717","id":"NOR12022254","since":"1939-03-01"} -->
+
+§ 717. (1) Das Schiff nebst Zubehör trägt bei:
+- 1. mit dem Werte, welchen es in dem Zustand am Ende der Reise bei dem Beginne der Löschung hat;
+- 2. mit dem als große Haverei in Rechnung kommenden Schaden an Schiff und Zubehör.
+(2) Von dem im Abs. 1, Nr. 1, bezeichneten Werte ist der noch vorhandene Wert derjenigen Ausbesserungen und Anschaffungen abzuziehen, welche erst nach dem Havereifall erfolgt sind.
+
+## § 718
+<!-- {"label":"§ 718","id":"NOR12022255","since":"1939-03-01"} -->
+
+§ 718. Die Ladung trägt bei:
+- 1. mit den am Ende der Reise bei dem Beginne der Löschung noch vorhandenen Gütern oder, wenn die Reise durch den Verlust des Schiffes endet (§ 714), mit den in Sicherheit gebrachten Gütern, soweit in beiden Fällen diese Güter sich zur Zeit des Havereifalls an Bord des Schiffes oder eines Leichterfahrzeugs (§ 706, Nr. 2) befunden haben;
+- 2. mit den aufgeopferten Gütern (§ 711).
+
+## § 719
+<!-- {"label":"§ 719","id":"NOR12022256","since":"1939-03-01"} -->
+
+§ 719. Bei der Ermittelung des Beitrags kommt in Ansatz:
+- 1. für Güter, die unversehrt sind, der Marktpreis oder der durch Sachverständige zu ermittelnde Preis (§ 711), welchen sie am Ende der Reise bei dem Beginn und am Orte der Löschung des Schiffes oder, wenn die Reise durch Verlust des Schiffes endet (§ 714), zur Zeit und am Orte der Bergung haben, nach Abzug der Fracht, Zölle und sonstigen Kosten;
+- 2. für Güter, die während der Reise verdorben sind oder eine zur großen Haverei nicht gehörige Beschädigung erlitten haben, der durch Sachverständige zu ermittelnde Verkaufswert (§ 712), welchen die Güter im beschädigten Zustande zu der in Nr. 1 erwähnten Zeit und an dem dort bezeichneten Ort haben, nach Abzug der Fracht, Zölle und sonstigen Kosten;
+- 3. für Güter, die aufgeopfert worden sind, der Betrag, welcher dafür nach § 711 als große Haverei in Rechnung kommt;
+- 4. für Güter, die eine zur großen Haverei gehörige Beschädigung erlitten haben, der nach Nr. 2 zu ermittelnde Wert, welchen die Güter im beschädigten Zustande haben, und der Wertsunterschied, welcher nach § 712 für die Beschädigung als große Haverei in Rechnung kommt.
+
+## § 720
+<!-- {"label":"§ 720","id":"NOR12022257","since":"1939-03-01"} -->
+
+§ 720. Sind Güter geworfen, so haben sie zu der gleichzeitigen oder einer späteren großen Haverei im Falle ihrer Bergung nur beizutragen, wenn der Eigentümer eine Vergütung verlangt.
+
+## § 721
+<!-- {"label":"§ 721","id":"NOR12022258","since":"1939-03-01"} -->
+
+§ 721. (1) Die Frachtgelder tragen bei mit zwei Dritteilen:
+- 1. des Bruttobetrags, welcher verdient ist;
+- 2. des Betrags, welcher nach § 715 als große Haverei in Rechnung kommt.
+(2) Überfahrtsgelder tragen bei mit dem Betrage, welcher im Falle des Verlustes des Schiffes eingebüßt wäre (§ 670), nach Abzug der Kosten, die alsdann erspart sein würden.
+
+## § 722
+<!-- {"label":"§ 722","id":"NOR12022259","since":"1939-03-01"} -->
+
+§ 722. Haftet auf einem beitragspflichtigen Gegenstand eine durch einen späteren Notfall begründete Forderung, so trägt der Gegenstand nur mit seinem Werte nach Abzug dieser Forderung bei.
+
+## § 724
+<!-- {"label":"§ 724","id":"NOR12022261","since":"1939-03-01"} -->
+
+§ 724. (1) Wenn nach dem Havereifall und bis zum Beginne der Löschung am Ende der Reise ein beitragspflichtiger Gegenstand ganz verlorengeht (§ 704) oder zu einem Teile verlorengeht oder im Werte verringert, insbesondere gemäß § 722 mit einer Forderung belastet wird, so tritt eine verhältnismäßige Erhöhung der von den übrigen Gegenständen zu entrichtenden Beiträge ein.
+(2) Ist der Verlust oder die Wertsverringerung erst nach dem Beginne der Löschung erfolgt, so geht der Beitrag, welcher auf den Gegenstand fällt, soweit dieser zur Berichtigung des Beitrags unzureichend geworden ist, den Vergütungsberechtigten verloren.
+
+## § 725
+<!-- {"label":"§ 725","id":"NOR12022262","since":"1939-03-01"} -->
+
+§ 725. Die Vergütungsberechtigten haben wegen der von dem Schiffe und der Fracht zu entrichtenden Beiträge die Rechte von Schiffsgläubigern. Auch in Ansehung der beitragspflichtigen Güter steht ihnen an den einzelnen Gütern wegen des von diesen zu entrichtenden Beitrags ein Pfandrecht zu. Das Pfandrecht kann jedoch nach der Auslieferung der Güter nicht zum Nachteile des dritten Erwerbers, welcher den Besitz in gutem Glauben erlangt hat, geltend gemacht werden.
+
+## § 726
+<!-- {"label":"§ 726","id":"NOR12022263","since":"1939-03-01"} -->
+
+§ 726. (1) Eine persönliche Verpflichtung zur Entrichtung des Beitrags wird durch den Havereifall an sich nicht begründet.
+(2) Der Empfänger beitragspflichtiger Güter wird jedoch, wenn ihm bei der Annahme der Güter bekannt ist, daß davon ein Beitrag zu entrichten ist, für den letzteren bis zu dem Werte, welchen die Güter zur Zeit ihrer Auslieferung haben, insoweit persönlich verpflichtet, als der Beitrag, falls die Auslieferung nicht erfolgt wäre, aus den Gütern hätte geleistet werden können.
+
+## § 727
+<!-- {"label":"§ 727","id":"NOR12022264","since":"1939-03-01"} -->
+
+§ 727. Die Feststellung und Verteilung der Schäden erfolgt an dem Bestimmungsort und, wenn dieser nicht erreicht wird, in dem Hafen, wo die Reise endet.
+
+## § 728
+<!-- {"label":"§ 728","id":"NOR12022265","since":"1939-03-01"} -->
+
+§ 728. (1) Der Schiffer ist verpflichtet, die Aufmachung der Dispache ohne Verzug zu veranlassen. Handelt er dieser Verpflichtung zuwider, so macht er sich jedem Beteiligten verantwortlich.
+(2) Wird die Aufmachung der Dispache nicht rechtzeitig veranlaßt, so kann jeder Beteiligte die Aufmachung in Antrag bringen und betreiben.
+
+## § 729
+<!-- {"label":"§ 729","id":"NOR12022266","since":"1939-03-01"} -->
+
+§ 729. (1) Im Gebiete dieses Gesetzbuchs wird die Dispache durch die ein für allemal bestellten oder in deren Ermangelung durch die vom Gerichte besonders ernannten Personen (Dispacheure) aufgemacht.
+(2) Jeder Beteiligte ist verpflichtet, die zur Aufmachung der Dispache erforderlichen Urkunden, soweit er sie zu seiner Verfügung hat, namentlich Chartepartien, Konnossemente und Fakturen, dem Dispacheur mitzuteilen.
+
+## § 730
+<!-- {"label":"§ 730","id":"NOR12022267","since":"1939-03-01"} -->
+
+§ 730. Für die von dem Schiffe zu leistenden Beiträge ist den Ladungsbeteiligten Sicherheit zu bestellen, bevor das Schiff den Hafen verlassen darf, in welchem nach § 727 die Feststellung und Verteilung der Schäden zu erfolgen hat.
+
+## § 731
+<!-- {"label":"§ 731","id":"NOR12022268","since":"1939-03-01"} -->
+
+§ 731. (1) Der Schiffer darf Güter, auf denen Havereibeiträge haften, vor der Berichtigung oder Sicherstellung der letzteren (§ 615) nicht ausliefern, widrigenfalls er, unbeschadet der Haftung der Güter, für die Beiträge persönlich verantwortlich wird.
+(2) Hat der Reeder die Handlungsweise des Schiffers angeordnet, so kommen die Vorschriften des § 512, Abs. 2, 3, zur Anwendung.
+(3) Das an den beitragspflichtigen Gütern den Vergütungsberechtigten zustehende Pfandrecht wird für diese durch den Verfrachter ausgeübt. Die Geltendmachung des Pfandrechts durch den Verfrachter erfolgt nach Maßgabe der Vorschriften, die für das Pfandrecht des Verfrachters wegen der Fracht und der Auslagen gelten.
+
+## § 733
+<!-- {"label":"§ 733","id":"NOR12022270","since":"1939-03-01"} -->
+
+§ 733. Die in den Fällen der §§ 635, 732 zu entrichtenden Beiträge und eintretenden Vergütungen stehen in allen rechtlichen Beziehungen den Beiträgen und Vergütungen in den Fällen der großen Haverei gleich.
+
+## § 751
+<!-- {"label":"§ 751","id":"NOR12022288","since":"1939-03-01"} -->
+
+§ 751. (1) Wegen der Bergungs- und Hilfskosten, insbesondere auch wegen des Berge- und Hilfslohns, steht dem Gläubiger ein Pfandrecht an den geborgenen oder geretteten Gegenständen, an den geborgenen Gegenständen bis zur Sicherheitsleistung zugleich das Zurückbehaltungsrecht zu.
+(2) Auf die Geltendmachung des Pfandrechts finden die Vorschriften des § 696 entsprechende Anwendung.
+
+## § 752
+<!-- {"label":"§ 752","id":"NOR12022289","since":"1939-03-01"} -->
+
+§ 752. (1) Der Schiffer darf die Güter vor der Befriedigung oder Sicherstellung des Gläubigers weder ganz noch teilweise ausliefern, widrigenfalls er dem Gläubiger insoweit persönlich verpflichtet wird, als dieser aus den ausgelieferten Gütern zur Zeit der Auslieferung hätte befriedigt werden können.
+(2) Hat der Reeder die Handlungsweise des Schiffers angeordnet, so kommen die Vorschriften des § 512, Abs. 2, 3, zur Anwendung.
+
+## § 753
+<!-- {"label":"§ 753","id":"NOR12022290","since":"1939-03-01"} -->
+
+§ 753. (1) Eine persönliche Verpflichtung zur Entrichtung der Bergungs- und Hilfskosten wird durch die Bergung oder Rettung an sich nicht begründet.
+(2) Der Empfänger von Gütern wird jedoch, wenn ihm bei der Annahme der Güter bekannt ist, daß davon Bergungs- oder Hilfskosten zu berichtigen sind, für diese Kosten insoweit persönlich verpflichtet, als sie, falls die Auslieferung nicht erfolgt wäre, aus den Gütern hätten berichtigt werden können.
+(3) Sind noch andere Gegenstände gemeinschaftlich mit den ausgelieferten Gütern geborgen oder gerettet, so geht die persönliche Haftung des Empfängers über den Betrag nicht hinaus, welcher bei einer Verteilung der Kosten über sämtliche Gegenstände auf die ausgelieferten Güter fällt.
+
+## § 755
+<!-- {"label":"§ 755","id":"NOR12022292","since":"1939-03-01"} -->
+
+§ 755. (1) Den Schiffsgläubigern, welchen das Schiff nicht schon durch Verbodmung verpfändet ist, steht ein gesetzliches Pfandrecht an dem Schiffe und dem Zubehöre des Schiffes zu.
+(2) Das Pfandrecht ist gegen jeden dritten Besitzer des Schiffes verfolgbar.
+
+## § 756
+<!-- {"label":"§ 756","id":"NOR12022293","since":"1939-03-01"} -->
+
+§ 756. Das gesetzliche Pfandrecht eines jeden dieser Schiffsgläubiger erstreckt sich außerdem auf die Bruttofracht derjenigen Reise, aus welcher seine Forderung entstanden ist.
+
+## § 757
+<!-- {"label":"§ 757","id":"NOR12022294","since":"1939-03-01"} -->
+
+§ 757. Als eine Reise im Sinne dieses Abschnitts wird diejenige angesehen, zu welcher das Schiff von neuem ausgerüstet oder welche entweder auf Grund eines neuen Frachtvertrags oder nach vollständiger Löschung der Ladung angetreten wird.
+
+## § 758
+<!-- {"label":"§ 758","id":"NOR12022295","since":"1939-03-01"} -->
+
+§ 758. Den im § 754 unter Nr. 3 aufgeführten Schiffsgläubigern steht wegen der aus einer späteren Reise entstandenen Forderungen zugleich ein gesetzliches Pfandrecht an der Fracht der früheren Reisen zu, sofern die verschiedenen Reisen unter denselben Dienst- und Heuervertrag fallen.
+
+## § 759
+<!-- {"label":"§ 759","id":"NOR12022296","since":"1939-03-01"} -->
+
+§ 759. (1) Auf das dem Bodmereigläubiger nach § 679 zustehende Pfandrecht finden dieselben Vorschriften Anwendung, welche für das gesetzliche Pfandrecht der übrigen Schiffsgläubiger gelten.
+(2) Der Umfang des Pfandrechts des Bodmereigläubigers bestimmt sich jedoch nach dem Inhalte des Bodmereivertrags (§ 680).
+
+## § 760
+<!-- {"label":"§ 760","id":"NOR12022297","since":"1939-03-01"} -->
+
+§ 760. Das einem Schiffsgläubiger zustehende Pfandrecht gilt in gleichem Maße für Kapital, Zinsen, Bodmereiprämie und Kosten.
+
+## § 761
+<!-- {"label":"§ 761","id":"NOR12022298","since":"1939-03-01"} -->
+
+§ 761. (1) Die Befriedigung des Schiffsgläubigers aus dem Schiffe und der Fracht erfolgt nach den für die Zwangsvollstreckung geltenden Vorschriften.
+(2) Die Klage kann sowohl gegen den Reeder als gegen den Schiffer gerichtet werden, gegen den letzteren auch dann, wenn sich das Schiff im Heimatshafen (§ 480) befindet; das gegen den Schiffer ergangene Urteil ist auch gegenüber dem Reeder wirksam.
+
+## § 762
+<!-- {"label":"§ 762","id":"NOR12022299","since":"1939-03-01"} -->
+
+§ 762. (1) Auf die Rechte eines Schiffsgläubigers hat es keinen Einfluß, daß der Reeder für die Forderung bei deren Entstehung oder später zugleich persönlich verpflichtet wird.
+(2) Diese Vorschrift findet insbesondere auf die Forderungen der Schiffsbesatzung aus den Dienst- und Heuerverträgen Anwendung.
+
+## § 763
+<!-- {"label":"§ 763","id":"NOR12022300","since":"1939-03-01"} -->
+
+§ 763. Gehört das Schiff einer Reederei, so haften das Schiff und die Fracht den Schiffsgläubigern in gleicher Weise, als wenn das Schiff nur einem Reeder gehörte.
+
+## § 764
+<!-- {"label":"§ 764","id":"NOR12022301","since":"1939-03-01"} -->
+
+§ 764. (1) Das Pfandrecht der Schiffsgläubiger am Schiffe erlischt außer dem Falle der im Inland erfolgten Zwangsversteigerung des Schiffes auch durch den von dem Schiffer im Falle zwingender Notwendigkeit auf Grund seiner gesetzlichen Befugnisse bewirkten Verkauf des Schiffes (§ 530); an die Stelle des Schiffes tritt für die Schiffsgläubiger das Kaufgeld, solange es bei dem Käufer aussteht oder noch in den Händen des Schiffers ist.
+(2) Diese Vorschriften finden auch auf sonstige Pfandrechte am Schiffe Anwendung.
+
+## § 765
+<!-- {"label":"§ 765","id":"NOR12022302","since":"1939-03-01"} -->
+
+§ 765. Wird außer den im § 764 bezeichneten Fällen das Schiff veräußert, so ist der Erwerber berechtigt, die Ausschließung der unbekannten Schiffsgläubiger mit ihren Pfandrechten im Wege des Aufgebotsverfahrens zu beantragen.
+
+## § 766
+<!-- {"label":"§ 766","id":"NOR12022303","since":"1939-03-01"} -->
+
+§ 766. In Ansehung des Schiffes haben die Bewachungs- und Verwahrungskosten seit der Einbringung in den letzten Hafen (§ 754, Nr. 1) vor allen anderen Forderungen der Schiffsgläubiger den Vorzug.
+
+## § 767
+<!-- {"label":"§ 767","id":"NOR12022304","since":"1939-03-01"} -->
+
+§ 767. (1) Von den im § 754 unter Nr. 2 bis 9 aufgeführten Forderungen gehen die die letzte Reise (§ 757) betreffenden Forderungen, zu welchen auch die nach der Beendigung der letzten Reise entstandenen Forderungen gerechnet werden, den Forderungen vor, welche die früheren Reisen betreffen.
+(2) Von den Forderungen, welche nicht die letzte Reise betreffen, gehen die eine spätere Reise betreffenden denjenigen vor, welche eine frühere Reise betreffen.
+(3) Den im § 754 unter Nr. 3 aufgeführten Schiffsgläubigern gebührt jedoch wegen der eine frühere Reise betreffenden Forderungen dasselbe Vorzugsrecht, welches ihnen wegen der eine spätere Reise betreffenden Forderungen zusteht, sofern die verschiedenen Reisen unter denselben Dienst- oder Heuervertrag fallen.
+(4) Wenn die Bodmereireise mehrere Reisen im Sinne des § 757 umfaßt, so steht der Bodmereigläubiger denjenigen Schiffsgläubigern nach, deren Forderungen die nach der Vollendung der ersten dieser Reisen angetretenen späteren Reisen betreffen.
+
+## § 771
+<!-- {"label":"§ 771","id":"NOR12022308","since":"1939-03-01"} -->
+
+§ 771. (1) Das Pfandrecht der Schiffsgläubiger an der Fracht (§ 756) ist nur so lange wirksam, als die Fracht noch aussteht oder die Frachtgelder in den Händen des Schiffers sind.
+(2) Auch auf dieses Pfandrecht finden die Vorschriften der §§ 766 bis 770 über die Rangordnung Anwendung.
+(3) Im Falle der Abtretung der Fracht kann das Pfandrecht der Schiffsgläubiger, solange die Fracht noch aussteht oder die Frachtgelder in den Händen des Schiffers sind, auch dem neuen Gläubiger gegenüber geltend gemacht werden.
+(4) Soweit der Reeder die Fracht einzieht, haftet er den Schiffsgläubigern, welchen das Pfandrecht dadurch ganz oder zu einem Teile entgeht, persönlich, und zwar einem jeden in Höhe desjenigen Betrags, welcher sich für ihn bei einer Verteilung des eingezogenen Betrags nach der gesetzlichen Rangordnung ergibt.
+(5) Dieselbe persönliche Haftung des Reeders tritt ein in Ansehung der am Abladungsorte zur Abladungszeit üblichen Fracht für die Güter, welche für seine Rechnung abgeladen sind.
+
+## § 772
+<!-- {"label":"§ 772","id":"NOR12022309","since":"1939-03-01"} -->
+
+§ 772. Verwendet der Reeder die Fracht zur Befriedigung eines oder mehrerer Gläubiger, denen ein Pfandrecht an der Fracht zusteht, so ist er den Gläubigern, welchen der Vorzug gebührt hätte, nur insoweit verantwortlich, als er sie wissentlich verkürzt hat.
+
+## § 773
+<!-- {"label":"§ 773","id":"NOR12022310","since":"1939-03-01"} -->
+
+§ 773. Soweit der Reeder in den Fällen der §§ 764, 765 das Kaufgeld einzieht, haftet er den Schiffsgläubigern, deren Pfandrechte infolge der Zwangsversteigerung, des Verkaufs oder des Aufgebotsverfahrens erloschen sind, in gleicher Weise persönlich wie den Gläubigern einer Reise im Falle der Einziehung der Fracht (§§ 771, 772).
+
+## § 774
+<!-- {"label":"§ 774","id":"NOR12022311","since":"1939-03-01"} -->
+
+§ 774. (1) Sendet der Reeder, nachdem er von der Forderung eines Schiffsgläubigers, für die er nur mit Schiff und Fracht haftet, Kenntnis erhalten hat, das Schiff zu einer neuen Reise (§ 757) in See, ohne daß das Interesse des Schiffsgläubigers es gebietet, so wird er für die Forderung in Höhe desjenigen Betrags zugleich persönlich verpflichtet, welcher sich für den Gläubiger ergeben haben würde, falls der Wert, den das Schiff bei dem Antritte der Reise hatte, unter die Schiffsgläubiger nach der gesetzlichen Rangordnung verteilt worden wäre.
+(2) Es wird vermutet, daß der Gläubiger bei dieser Verteilung seine vollständige Befriedigung erlangt haben würde.
+(3) Die persönliche Verpflichtung des Reeders, welche aus der Einziehung der dem Gläubiger haftenden Fracht entsteht (§ 771), wird durch diese Vorschriften nicht berührt.
+
+## § 775
+<!-- {"label":"§ 775","id":"NOR12022312","since":"1939-03-01"} -->
+
+§ 775. (1) Die Vergütung für Aufopferung oder Beschädigung in Fällen der großen Haverei tritt für die Schiffsgläubiger an die Stelle desjenigen, wofür die Vergütung bestimmt ist.
+(2) Dasselbe gilt von der Entschädigung, die im Falle des Verlustes oder der Beschädigung des Schiffes oder wegen entzogener Fracht im Falle des Verlustes oder der Beschädigung von Gütern dem Reeder von demjenigen zu zahlen ist, welcher den Schaden durch eine rechtswidrige Handlung verursacht hat.
+(3) Ist die Vergütung oder Entschädigung von dem Reeder eingezogen, so haftet er in Höhe des eingezogenen Betrags den Schiffsgläubigern in gleicher Weise persönlich wie den Gläubigern einer Reise im Falle der Einziehung der Fracht (§§ 771, 772).
+
+## § 776
+<!-- {"label":"§ 776","id":"NOR12022313","since":"1939-03-01"} -->
+
+§ 776. Treffen Schiffsgläubiger, die ihr Pfandrecht verfolgen, mit anderen Pfandgläubigern oder sonstigen Gläubigern zusammen, so haben die Schiffsgläubiger den Vorzug.
+
+## § 777
+<!-- {"label":"§ 777","id":"NOR12022314","since":"1939-03-01"} -->
+
+§ 777. (1) Von den auf den Gütern wegen der Fracht, der Bodmereigelder, der Beiträge zur großen Haverei und der Bergungs- und Hilfskosten (§§ 623, 679, 725, 751) haftenden Pfandrechten steht das wegen der Fracht allen übrigen nach; unter diesen übrigen hat das später entstandene vor dem früher entstandenen den Vorzug; die gleichzeitig entstandenen sind gleichberechtigt. Die Forderungen aus den von dem Schiffer aus Anlaß desselben Notfalls abgeschlossenen Geschäften gelten als gleichzeitig entstanden.
+(2) In den Fällen der großen Haverei und des Verlustes oder der Beschädigung durch rechtswidrige Handlungen kommen die Vorschriften des § 775 und im Falle des von dem Schiffer zur Abwendung oder Verringerung eines Verlustes nach Maßgabe des § 535, Abs. 3, bewirkten Verkaufs die Vorschriften des § 764 und, wenn derjenige, für dessen Rechnung der Verkauf geschehen ist, das Kaufgeld einzieht, auch die Vorschrift des § 773 zur Anwendung.
+
+## § 778
+<!-- {"label":"§ 778","id":"NOR12022315","since":"1939-03-01"} -->
+
+**Zehnter Abschnitt.**
+**Versicherung gegen die Gefahren der Seeschiffahrt.**
+**Erster Titel.**
+**Allgemeine Vorschriften.**
+§ 778. Jedes in Geld schätzbare Interesse, welches jemand daran hat, daß Schiff oder Ladung die Gefahren der Seeschiffahrt besteht, kann Gegenstand der Seeversicherung sein.
+
+## § 779
+<!-- {"label":"§ 779","id":"NOR12022316","since":"1939-03-01"} -->
+
+§ 779. (1) Es können insbesondere versichert werden:
+das Schiff;
+die Fracht;
+die Überfahrtsgelder;
+die Güter;
+die Bodmereigelder;
+die Havereigelder;
+andere Forderungen, zu deren Deckung Schiff, Fracht, Überfahrtsgelder oder Güter dienen;
+der von der Ankunft der Güter am Bestimmungsort erwartete Gewinn (imaginäre Gewinn);
+die zu verdienende Provision;
+die von dem Versicherer übernommene Gefahr (Rückversicherung).
+(2) In der einen dieser Versicherungen ist die andere nicht enthalten.
+
+## § 780
+<!-- {"label":"§ 780","id":"NOR12022317","since":"1939-03-01"} -->
+
+§ 780. Die Heuerforderung des Schiffers und der Schiffsmannschaft kann nicht versichert werden.
+
+## § 781
+<!-- {"label":"§ 781","id":"NOR12022318","since":"1939-03-01"} -->
+
+§ 781. (1) Der Versicherungsnehmer kann entweder sein eigenes Interesse (Versicherung für eigene Rechnung) oder das Interesse eines Dritten (Versicherung für fremde Rechnung) und im letzteren Falle mit oder ohne Bezeichnung der Person des Versicherten unter Versicherung bringen.
+(2) Es kann im Vertrag auch unbestimmt gelassen werden, ob die Versicherung für eigene oder für fremde Rechnung genommen wird (für Rechnung „wen es angeht“). Ergibt sich bei einer Versicherung für Rechnung „wen es angeht“, daß sie für fremde Rechnung genommen ist, so kommen die Vorschriften über die Versicherung für fremde Rechnung zur Anwendung.
+(3) Die Versicherung gilt als für eigene Rechnung des Versicherungsnehmers geschlossen, wenn der Vertrag nicht ergibt, daß sie für fremde Rechnung oder für Rechnung „wen es angeht“ genommen ist.
+
+## § 783
+<!-- {"label":"§ 783","id":"NOR12022320","since":"1939-03-01"} -->
+
+§ 783. (1) Wird die Versicherung von einem Bevollmächtigten, einem Geschäftsführer ohne Auftrag oder einem sonstigen Vertreter des Versicherten in dessen Namen geschlossen, so ist im Sinne dieses Gesetzbuchs weder der Vertreter Versicherungsnehmer noch die Versicherung selbst eine Versicherung für fremde Rechnung.
+(2) Im Zweifel wird angenommen, daß selbst die auf das Interesse eines benannten Dritten sich beziehende Versicherung eine Versicherung für fremde Rechnung sei.
+
+## § 784
+<!-- {"label":"§ 784","id":"NOR12022321","since":"1939-03-01"} -->
+
+§ 784. Der Versicherer ist verpflichtet, eine von ihm unterzeichnete Urkunde (Police) über den Versicherungsvertrag dem Versicherungsnehmer auf dessen Verlangen auszuhändigen.
+
+## § 785
+<!-- {"label":"§ 785","id":"NOR12022322","since":"1939-03-01"} -->
+
+§ 785. (1) Auf die Gültigkeit des Versicherungsvertrags hat es keinen Einfluß, daß zur Zeit des Abschlusses die Möglichkeit des Eintritts eines zu ersetzenden Schadens schon ausgeschlossen oder der zu ersetzende Schaden bereits eingetreten ist.
+(2) Waren jedoch beide Teile von dem Sachverhältnis unterrichtet, so ist der Vertrag als Versicherungsvertrag ungültig.
+(3) Wußte nur der Versicherer, daß die Möglichkeit des Eintritts eines zu ersetzenden Schadens schon ausgeschlossen war, oder wußte nur der Versicherungsnehmer, daß der zu ersetzende Schaden schon eingetreten war, so ist der Vertrag für den anderen, von dem Sachverhältnisse nicht unterrichteten Teil unverbindlich. Im zweiten Falle kann der Versicherer, auch wenn er die Unverbindlichkeit des Vertrags geltend macht, die volle Prämie beanspruchen.
+(4) Im Falle, daß der Vertrag für den Versicherungsnehmer durch einen Vertreter abgeschlossen wird, kommt die Vorschrift des § 806, Abs. 2, im Falle der Versicherung für fremde Rechnung die Vorschrift des § 807 und im Falle der Versicherung mehrerer Gegenstände oder einer Gesamtheit von Gegenständen die Vorschrift des § 810 zur Anwendung.
+
+## § 786
+<!-- {"label":"§ 786","id":"NOR12022323","since":"1939-03-01"} -->
+
+§ 786. (1) Der volle Wert des versicherten Gegenstandes ist der Versicherungswert.
+(2) Die Versicherungssumme kann den Versicherungswert nicht übersteigen.
+(3) Soweit die Versicherungssumme den Versicherungswert übersteigt (Überversicherung), hat die Versicherung keine rechtliche Geltung.
+
+## § 792
+<!-- {"label":"§ 792","id":"NOR12022329","since":"1939-03-01"} -->
+
+§ 792. Erreicht die Versicherungssumme den Versicherungswert nicht, so haftet der Versicherer im Falle eines teilweisen Schadens für den Betrag des letzteren nur nach dem Verhältnisse der Versicherungssumme zum Versicherungswerte.
+
+## § 793
+<!-- {"label":"§ 793","id":"NOR12022330","since":"1939-03-01"} -->
+
+§ 793. (1) Wird durch Vereinbarung der Parteien der Versicherungswert auf eine bestimmte Summe (Taxe) festgestellt (taxierte Police), so ist die Taxe unter den Parteien für den Versicherungswert maßgebend.
+(2) Der Versicherer kann jedoch eine Herabsetzung der Taxe fordern, wenn sie wesentlich übersetzt ist; ist imaginärer Gewinn taxiert, so kann der Versicherer eine Herabsetzung der Taxe fordern, wenn sie den Gewinn übersteigt, der zur Zeit des Abschlusses des Vertrags nach kaufmännischer Berechnung möglicherweise zu erwarten war.
+(3) Eine Police mit der Bestimmung: „vorläufig taxiert“ wird, solange die Taxe nicht in eine feste verwandelt ist, einer nicht taxierten Police (offenen Police) gleichgeachtet.
+(4) Bei der Versicherung von Fracht ist die Taxe in bezug auf einen von dem Versicherer zu ersetzenden Schaden nur maßgebend, wenn es besonders bedungen ist.
+
+## § 794
+<!-- {"label":"§ 794","id":"NOR12022331","since":"1939-03-01"} -->
+
+§ 794. Wenn in einem Vertrage mehrere Gegenstände oder eine Gesamtheit von Gegenständen unter einer Versicherungssumme begriffen, aber für einzelne dieser Gegenstände besondere Taxen vereinbart sind, so gelten die Gegenstände, welche besonders taxiert sind, auch als abgesondert versichert.
+
+## § 795
+<!-- {"label":"§ 795","id":"NOR12022332","since":"1939-03-01"} -->
+
+§ 795. (1) Als Versicherungswert des Schiffes gilt, wenn die Parteien nicht eine andere Grundlage für die Schätzung vereinbaren, der Wert, welchen das Schiff in dem Zeitpunkte hat, in welchem die Gefahr für den Versicherer zu laufen beginnt.
+(2) Diese Vorschrift kommt auch zur Anwendung, wenn der Versicherungswert des Schiffes taxiert ist.
+
+## § 798
+<!-- {"label":"§ 798","id":"NOR12022335","since":"1939-03-01"} -->
+
+§ 798. (1) Ist bei der Versicherung der Fracht nicht bestimmt, ob sie ganz oder ob nur ein Teil versichert werden soll, so gilt die ganze Fracht als versichert.
+(2) Ist nicht bestimmt, ob die Brutto- oder die Nettofracht versichert werden soll, so gilt die Bruttofracht als versichert.
+(3) Sind die Fracht der Hinreise und die Fracht der Rückreise unter einer Versicherungssumme versichert, ohne daß bestimmt ist, welcher Teil der Versicherungssumme auf die Fracht der Hinreise und welcher Teil auf die Fracht der Rückreise fallen soll, so wird die Hälfte auf die Fracht der Hinreise, die Hälfte auf die Fracht der Rückreise gerechnet.
+
+## § 799
+<!-- {"label":"§ 799","id":"NOR12022336","since":"1939-03-01"} -->
+
+§ 799. (1) Als Versicherungswert der Güter gilt, wenn die Parteien nicht eine andere Grundlage für die Schätzung vereinbaren, derjenige Wert, welchen die Güter am Orte und zur Zeit der Abladung haben, unter Hinzurechnung aller Kosten bis an Bord einschließlich der Versicherungskosten.
+(2) Die Fracht sowie die Kosten während der Reise und am Bestimmungsorte werden nur hinzugerechnet, sofern es vereinbart ist.
+(3) Diese Vorschriften kommen auch zur Anwendung, wenn der Versicherungswert der Güter taxiert ist.
+
+## § 800
+<!-- {"label":"§ 800","id":"NOR12022337","since":"1939-03-01"} -->
+
+§ 800. Sind die Ausrüstungskosten oder die Heuer, sei es selbständig, sei es durch Versicherung der Bruttofracht, versichert oder sind bei der Versicherung von Gütern die Fracht oder die Kosten während der Reise und am Bestimmungsorte versichert, so leistet der Versicherer für denjenigen Teil der Kosten, der Heuer oder der Fracht keinen Ersatz, welcher infolge eines Unfalls erspart wird.
+
+## § 801
+<!-- {"label":"§ 801","id":"NOR12022338","since":"1939-03-01"} -->
+
+§ 801. (1) Bei der Versicherung von Gütern ist der imaginäre Gewinn oder die Provision, auch wenn der Versicherungswert der Güter taxiert ist, als mitversichert nur anzusehen, sofern es im Vertrage bestimmt ist.
+(2) Ist im Falle der Mitversicherung des imaginären Gewinns der Versicherungswert taxiert, aber nicht bestimmt, welcher Teil der Taxe sich auf den imaginären Gewinn beziehen soll, so wird angenommen, daß zehn Prozent der Taxe auf den imaginären Gewinn fallen. Wenn im Falle der Mitversicherung des imaginären Gewinns der Versicherungswert nicht taxiert ist, so werden als imaginärer Gewinn zehn Prozent des Versicherungswertes der Güter (§ 799) als versichert betrachtet.
+(3) Die Vorschriften des Abs. 2 kommen auch im Falle der Mitversicherung der Provision mit der Maßgabe zur Anwendung, daß an die Stelle der zehn Prozent zwei Prozent treten.
+
+## § 802
+<!-- {"label":"§ 802","id":"NOR12022339","since":"1939-03-01"} -->
+
+§ 802. Ist der imaginäre Gewinn oder die Provision selbständig versichert, der Versicherungswert jedoch nicht taxiert, so wird im Zweifel angenommen, daß die Versicherungssumme zugleich als Taxe des Versicherungswerts gelten soll.
+
+## § 803
+<!-- {"label":"§ 803","id":"NOR12022340","since":"1939-03-01"} -->
+
+§ 803. (1) Die Bodmereigelder können einschließlich der Bodmereiprämie für den Bodmereigläubiger versichert werden.
+(2) Ist bei der Versicherung von Bodmereigeldern nicht angegeben, welche Gegenstände verbodmet sind, so wird angenommen, daß Bodmereigelder auf Schiff, Fracht und Ladung versichert sind. Hierauf kann sich, wenn in Wirklichkeit nicht alle diese Gegenstände verbodmet sind, nur der Versicherer berufen.
+
+## § 804
+<!-- {"label":"§ 804","id":"NOR12022341","since":"1939-03-01"} -->
+
+§ 804. (1) Hat der Versicherer seine Verpflichtungen erfüllt, so tritt er, soweit er einen Schaden vergütet hat, dessen Erstattung der Versicherte von einem Dritten zu fordern befugt ist, in die Rechte des Versicherten gegen den Dritten ein, jedoch unbeschadet der Vorschriften des § 775, Abs. 2, und des § 777, Abs. 2.
+(2) Der Versicherte ist verpflichtet, dem Versicherer, wenn er es verlangt, auf dessen Kosten eine öffentlich beglaubigte Anerkennungsurkunde über den Eintritt in die Rechte gegen den Dritten zu erteilen.
+(3) Der Versicherte ist verantwortlich für jede Handlung, durch die er jene Rechte beeinträchtigt.
+
+## § 805
+<!-- {"label":"§ 805","id":"NOR12022342","since":"1939-03-01"} -->
+
+§ 805. (1) Ist eine Forderung versichert, zu deren Deckung eine den Gefahren der See ausgesetzte Sache dient, so ist der Versicherte im Falle eines Schadens verpflichtet, dem Versicherer, nachdem dieser seine Verpflichtungen erfüllt hat, seine Rechte gegen den Schuldner insoweit abzutreten, als der Versicherer Ersatz geleistet hat.
+(2) Der Versicherte ist nicht verpflichtet, die ihm gegen den Schuldner zustehenden Rechte geltend zu machen, bevor er den Versicherer in Anspruch nimmt.
+
+## § 806
+<!-- {"label":"§ 806","id":"NOR12022343","since":"1939-03-01"} -->
+
+**Zweiter Titel.**
+**Anzeigen bei dem Abschlusse des Vertrags.**
+§ 806. (1) Der Versicherungsnehmer ist sowohl im Falle der Versicherung für eigene Rechnung als im Falle der Versicherung für fremde Rechnung verpflichtet, bei dem Abschlusse des Vertrags dem Versicherer alle ihm bekannten Umstände anzuzeigen, die wegen ihrer Erheblichkeit für die Beurteilung der von dem Versicherer zu tragenden Gefahr geeignet sind, auf den Entschluß des letzteren, sich auf den Vertrag überhaupt oder unter denselben Bestimmungen einzulassen, Einfluß zu üben.
+(2) Wenn der Vertrag für den Versicherungsnehmer durch einen Vertreter abgeschlossen wird, so sind auch die dem Vertreter bekannten Umstände anzuzeigen.
+
+## § 813
+<!-- {"label":"§ 813","id":"NOR12022350","since":"1939-03-01"} -->
+
+§ 813. (1) Wird statt der versicherten Reise, bevor die Gefahr für den Versicherer zu laufen begonnen hat, eine andere Reise angetreten, so ist der Versicherer bei der Versicherung von Schiff und Fracht von jeder Haftung frei, bei anderen Versicherungen trägt er die Gefahr für die andere Reise nur dann, wenn die Veränderung der Reise weder von dem Versicherten noch in dessen Auftrag oder mit dessen Zustimmung bewirkt ist.
+(2) Wird die versicherte Reise verändert, nachdem die Gefahr für den Versicherer zu laufen begonnen hat, so haftet der Versicherer nicht für die nach der Veränderung der Reise eintretenden Unfälle. Er haftet jedoch für diese Unfälle, wenn die Veränderung weder von dem Versicherten noch in dessen Auftrag oder mit dessen Zustimmung bewirkt oder wenn sie durch einen Notfall verursacht ist, es sei denn, daß sich der Notfall auf eine Gefahr gründet, die der Versicherer nicht zu tragen hat.
+(3) Die Reise ist verändert, sobald der Entschluß, sie nach einem anderen Bestimmungshafen zu richten, zur Ausführung gebracht wird, sollten sich auch die Wege nach beiden Bestimmungshäfen noch nicht geschieden haben. Diese Vorschrift gilt sowohl für die Fälle des Abs. 1 als für die Fälle des Abs. 2.
+
+## § 814
+<!-- {"label":"§ 814","id":"NOR12022351","since":"1939-03-01"} -->
+
+§ 814. (1) Wenn von dem Versicherten oder in dessen Auftrag oder mit dessen Zustimmung der Antritt oder die Vollendung der Reise ungebührlich verzögert, von dem der versicherten Reise entsprechenden Wege abgewichen oder ein Hafen angelaufen wird, dessen Angehung als in der versicherten Reise begriffen nicht erachtet werden kann, oder wenn der Versicherte in anderer Weise eine Vergrößerung oder Veränderung der Gefahr veranlaßt, namentlich eine in dieser Beziehung erteilte besondere Zusage nicht erfüllt, so haftet der Versicherer nicht für die später sich ereignenden Unfälle.
+(2) Diese Wirkung tritt jedoch nicht ein:
+- 1. wenn anzunehmen ist, daß die Vergrößerung oder Veränderung der Gefahr keinen Einfluß auf den späteren Unfall hat üben können;
+- 2. wenn die Vergrößerung oder Veränderung der Gefahr, nachdem die Gefahr für den Versicherer bereits zu laufen begonnen hat, durch einen Notfall verursacht ist, es sei denn, daß sich der Notfall auf eine Gefahr gründet, die der Versicherer nicht zu tragen hat;
+- 3. wenn der Schiffer zu der Abweichung von dem Wege durch das Gebot der Menschlichkeit genötigt worden ist.
+
+## § 815
+<!-- {"label":"§ 815","id":"NOR12022352","since":"1939-03-01"} -->
+
+§ 815. Wird bei dem Abschlusse des Vertrags der Schiffer bezeichnet, so ist in dieser Bezeichnung allein noch nicht die Zusage enthalten, daß der benannte Schiffer die Führung des Schiffes behalten werde.
+
+## § 816
+<!-- {"label":"§ 816","id":"NOR12022353","since":"1939-03-01"} -->
+
+§ 816. Bei der Versicherung von Gütern haftet der Versicherer für keinen Unfall, soweit die Beförderung der Güter nicht mit dem dazu bestimmten Schiffe geschieht. Er haftet jedoch nach Maßgabe des Vertrags, wenn die Güter, nachdem die Gefahr für ihn bereits zu laufen begonnen hat, ohne Auftrag und ohne Zustimmung des Versicherten in anderer Art als mit dem zur Beförderung bestimmten Schiffe weiterbefördert werden oder wenn dies infolge eines Unfalls geschieht, es sei denn, daß sich der Unfall auf eine Gefahr gründet, die der Versicherer nicht zu tragen hat.
+
+## § 817
+<!-- {"label":"§ 817","id":"NOR12022354","since":"1939-03-01"} -->
+
+§ 817. (1) Bei der Versicherung von Gütern ohne Bezeichnung des Schiffes oder der Schiffe (in unbestimmten oder unbenannten Schiffen) hat der Versicherte, sobald er Nachricht erhält, in welches Schiff versicherte Güter abgeladen sind, diese Nachricht dem Versicherer mitzuteilen.
+(2) Im Falle der Nichterfüllung dieser Verpflichtung haftet der Versicherer für keinen Unfall, der den abgeladenen Gütern zustößt.
+
+## § 818
+<!-- {"label":"§ 818","id":"NOR12022355","since":"1939-03-01"} -->
+
+§ 818. Jeder Unfall ist, sobald der Versicherungsnehmer oder der Versicherte, wenn dieser von der Versicherung Kenntnis hat, Nachricht von dem Unfall erhält, dem Versicherer anzuzeigen, widrigenfalls der Versicherer befugt ist, von der Entschädigungssumme den Betrag abzuziehen, um den sie sich bei rechtzeitiger Anzeige gemindert hätte.
+
+## § 819
+<!-- {"label":"§ 819","id":"NOR12022356","since":"1939-03-01"} -->
+
+§ 819. (1) Der Versicherte ist verpflichtet, wenn sich ein Unfall zuträgt, sowohl für die Rettung der versicherten Sachen als für die Abwendung größerer Nachteile tunlichst zu sorgen.
+(2) Er hat jedoch, wenn tunlich, über die erforderlichen Maßregeln vorher mit dem Versicherer Rücksprache zu nehmen.
+
+## § 820
+<!-- {"label":"§ 820","id":"NOR12022357","since":"1939-03-01"} -->
+
+**Vierter Titel.**
+**Umfang der Gefahr.**
+§ 820. (1) Der Versicherer trägt alle Gefahren, denen Schiff oder Ladung während der Dauer der Versicherung ausgesetzt sind, soweit nicht durch die nachfolgenden Vorschriften oder durch Vertrag ein anderes bestimmt ist.
+(2) Er trägt insbesondere:
+- 1. die Gefahr der Naturereignisse und der sonstigen Seeunfälle, auch wenn diese durch das Verschulden eines Dritten veranlaßt sind, wie Eindringen des Seewassers, Strandung, Schiffbruch, Sinken, Feuer, Explosion, Blitz, Erdbeben, Beschädigung durch Eis usw.;
+- 2. die Gefahr des Krieges und der Verfügungen von hoher Hand;
+- 3. die Gefahr des auf Antrag eines Dritten angeordneten, von dem Versicherten nicht verschuldeten Arrestes;
+- 4. die Gefahr des Diebstahls sowie die Gefahr des Seeraubs, der Plünderung und sonstiger Gewalttätigkeiten;
+- 5. die Gefahr der Verbodmung der versicherten Güter zur Fortsetzung der Reise oder der Verfügung über die Güter durch Verkauf oder durch Verwendung zu gleichem Zwecke (§§ 538 bis 541, 732);
+- 6. die Gefahr der Unredlichkeit oder des Verschuldens einer Person der Schiffsbesatzung, sofern daraus für den versicherten Gegenstand ein Schaden entsteht;
+- 7. die Gefahr des Zusammenstoßes von Schiffen, und zwar ohne Unterschied, ob der Versicherte infolge des Zusammenstoßes unmittelbar oder ob er mittelbar dadurch einen Schaden erleidet, daß er den einem Dritten zugefügten Schaden zu ersetzen hat.
+
+## § 822
+<!-- {"label":"§ 822","id":"NOR12022359","since":"1939-03-01"} -->
+
+§ 822. Die Verpflichtung des Versicherers zum Ersatz eines Schadens tritt auch dann ein, wenn dem Versicherten ein Anspruch auf dessen Vergütung gegen den Schiffer oder eine andere Person zusteht. Der Versicherte kann sich wegen des Ersatzes des Schadens zunächst an den Versicherer halten. Er hat jedoch dem Versicherer die zur wirksamen Verfolgung eines solchen Anspruchs etwa erforderliche Hilfe zu gewähren, auch für die Sicherstellung des Anspruchs durch Einbehaltung der Fracht, Erwirkung des Arrestes in das Schiff oder sonst in geeigneter Weise auf Kosten des Versicherers die nach den Umständen angemessene Sorge zu tragen (§ 819).
+
+## § 823
+<!-- {"label":"§ 823","id":"NOR12022360","since":"1939-03-01"} -->
+
+§ 823. (1) Bei der Versicherung des Schiffes für eine Reise beginnt die Gefahr für den Versicherer mit dem Zeitpunkt, in welchem mit der Einnahme der Ladung oder des Ballastes angefangen wird, oder, wenn weder Ladung noch Ballast einzunehmen ist, mit dem Zeitpunkte der Abfahrt des Schiffes. Sie endet mit dem Zeitpunkt, in welchem die Löschung der Ladung oder des Ballastes im Bestimmungshafen beendigt ist.
+(2) Wird die Löschung von dem Versicherten ungebührlich verzögert, so endet die Gefahr mit dem Zeitpunkt, in welchem die Löschung beendigt sein würde, falls ein solcher Verzug nicht stattgefunden hätte.
+(3) Wird vor der Beendigung der Löschung für eine neue Reise Ladung oder Ballast eingenommen, so endet die Gefahr mit dem Zeitpunkt, in welchem mit der Einnahme der Ladung oder des Ballastes begonnen wird.
+
+## § 825
+<!-- {"label":"§ 825","id":"NOR12022362","since":"1939-03-01"} -->
+
+§ 825. (1) Bei der Versicherung der Fracht beginnt und endet die Gefahr in Ansehung der Unfälle, denen das Schiff und dadurch die Fracht ausgesetzt ist, mit demselben Zeitpunkt, in welchem die Gefahr bei der Versicherung des Schiffes für dieselbe Reise beginnen und enden würde, in Ansehung der Unfälle, denen die Güter und dadurch die Fracht ausgesetzt sind, mit demselben Zeitpunkt, in welchem die Gefahr bei der Versicherung der Güter für dieselbe Reise beginnen und enden würde.
+(2) Bei der Versicherung von Überfahrtsgeldern beginnt und endet die Gefahr mit demselben Zeitpunkt, in welchem die Gefahr bei der Versicherung des Schiffes beginnen und enden würde.
+(3) Der Versicherer von Fracht- und Überfahrtsgeldern haftet für einen Unfall, von dem das Schiff betroffen wird, nur insoweit, als Fracht- oder Überfahrtsverträge bereits abgeschlossen sind, und wenn der Reeder Güter für seine Rechnung verschifft, nur insoweit, als diese zum Zwecke der Einladung in das Schiff oder in die Leichterfahrzeuge bereits vom Lande geschieden sind.
+
+## § 826
+<!-- {"label":"§ 826","id":"NOR12022363","since":"1939-03-01"} -->
+
+§ 826. Bei der Versicherung von Bodmerei- und Havereigeldern beginnt die Gefahr mit dem Zeitpunkt, in welchem die Gelder vorgeschossen sind, oder, wenn der Versicherte selbst die Havereigelder verausgabt hat, mit dem Zeitpunkt, in welchem sie verwendet sind; sie endet mit dem Zeitpunkt, in welchem sie bei einer Versicherung der Gegenstände, welche verbodmet oder auf welche die Havereigelder verwendet sind, enden würde.
+
+## § 827
+<!-- {"label":"§ 827","id":"NOR12022364","since":"1939-03-01"} -->
+
+§ 827. (1) Die begonnene Gefahr läuft für den Versicherer während der bedungenen Zeit oder der versicherten Reise ununterbrochen fort. Der Versicherer trägt insbesondere die Gefahr auch während des Aufenthalts in einem Not- oder Zwischenhafen und im Falle der Versicherung für die Hinreise und Rückreise während des Aufenthalts des Schiffes in dem Bestimmungshafen der Hinreise.
+(2) Müssen die Güter einstweilen gelöscht werden oder wird das Schiff zur Ausbesserung an das Land gebracht, so trägt der Versicherer die Gefahr auch für die Zeit, während welcher sich die Güter oder das Schiff am Lande befinden.
+
+## § 828
+<!-- {"label":"§ 828","id":"NOR12022365","since":"1939-03-01"} -->
+
+§ 828. (1) Wird nach dem Beginne der Gefahr die versicherte Reise freiwillig oder gezwungen aufgegeben, so tritt in Ansehung der Beendigung der Gefahr der Hafen, in welchem die Reise beendigt wird, an die Stelle des Bestimmungshafens.
+(2) Werden die Güter, nachdem die Reise des Schiffes aufgegeben ist, in anderer Art als mit dem zur Beförderung bestimmten Schiffe nach dem Bestimmungshafen weiterbefördert, so läuft in betreff der Güter die begonnene Gefahr fort, auch wenn die Weiterbeförderung ganz oder zu einem Teile zu Lande geschieht. Der Versicherer trägt in solchen Fällen zugleich die Kosten der früheren Löschung, die Kosten der einstweiligen Lagerung und die Mehrkosten der Weiterbeförderung, auch wenn diese zu Lande erfolgt.
+
+## § 829
+<!-- {"label":"§ 829","id":"NOR12022366","since":"1939-03-01"} -->
+
+§ 829. Die Vorschriften der §§ 827, 828 gelten nur unbeschadet der Vorschriften der §§ 814, 816.
+
+## § 831
+<!-- {"label":"§ 831","id":"NOR12022368","since":"1939-03-01"} -->
+
+§ 831. (1) Ist im Falle der Versicherung des Schiffes auf Zeit das Schiff bei dem Ablaufe der im Vertrage festgesetzten Versicherungszeit unterwegs, so gilt die Versicherung in Ermangelung einer entgegenstehenden Vereinbarung als verlängert bis zur Ankunft des Schiffes im nächsten Bestimmungshafen und, falls in diesem gelöscht wird, bis zur Beendigung der Löschung (§ 823). Der Versicherte ist jedoch befugt, die Verlängerung durch eine dem Versicherer, solange das Schiff noch nicht unterwegs ist, kundzugebende Erklärung auszuschließen.
+(2) Im Falle der Verlängerung hat der Versicherte für deren Dauer und, wenn die Verschollenheit des Schiffes eintritt, bis zum Ablaufe der Verschollenheitsfrist die vereinbarte Zeitprämie fortzuentrichten.
+(3) Ist die Verlängerung ausgeschlossen, so kann der Versicherer, wenn die Verschollenheitsfrist über die Versicherungszeit hinausläuft, auf Grund der Verschollenheit nicht in Anspruch genommen werden.
+
+## § 832
+<!-- {"label":"§ 832","id":"NOR12022369","since":"1939-03-01"} -->
+
+§ 832. Bei einer Versicherung nach einem oder dem anderen unter mehreren Häfen ist dem Versicherten gestattet, einen dieser Häfen zu wählen; bei einer Versicherung nach einem und einem anderen oder nach einem und mehreren anderen Häfen ist der Versicherte zum Besuch eines jeden der bezeichneten Häfen befugt.
+
+## § 833
+<!-- {"label":"§ 833","id":"NOR12022370","since":"1939-03-01"} -->
+
+§ 833. (1) Ist die Versicherung nach mehreren Häfen geschlossen oder dem Versicherten das Recht vorbehalten, mehrere Häfen anzulaufen, so ist dem Versicherten nur gestattet, die Häfen nach der vereinbarten oder in Ermangelung einer Vereinbarung nach der den Schiffahrtsverhältnissen entsprechenden Reihenfolge zu besuchen; er ist jedoch zum Besuch aller einzelnen Häfen nicht verpflichtet.
+(2) Die in der Police enthaltene Reihenfolge wird, soweit nicht ein anderes sich ergibt, als die vereinbarte angesehen.
+
+## § 834
+<!-- {"label":"§ 834","id":"NOR12022371","since":"1939-03-01"} -->
+
+§ 834. Dem Versicherer fallen zur Last:
+- 1. die Beiträge zur großen Haverei mit Einschluß derjenigen, welche der Versicherte selbst wegen eines von ihm erlittenen Schadens zu tragen hat; die in Gemäßheit der §§ 635, 732 nach den Grundsätzen der großen Haverei zu beurteilenden Beiträge werden den Beiträgen zur großen Haverei gleichgeachtet;
+- 2. die Aufopferungen, welche zur großen Haverei gehören würden, wenn das Schiff Güter, und zwar andere als Güter des Reeders, an Bord gehabt hätte;
+- 3. die sonstigen zur Rettung sowie zur Abwendung größerer Nachteile notwendig oder zweckmäßig aufgewendeten Kosten (§ 819), selbst wenn die ergriffenen Maßregeln erfolglos geblieben sind;
+- 4. die zur Ermittelung und Feststellung des dem Versicherer zur Last fallenden Schadens erforderlichen Kosten, insbesondere die Kosten der Besichtigung, der Abschätzung, des Verkaufs und der Anfertigung der Dispache.
+
+## § 835
+<!-- {"label":"§ 835","id":"NOR12022372","since":"1939-03-01"} -->
+
+§ 835. (1) In Ansehung der Beiträge zur großen Haverei und der nach den Grundsätzen der großen Haverei zu beurteilenden Beiträge bestimmen sich die Verpflichtungen des Versicherers nach der am gehörigen Orte im Inland oder im Ausland, im Einklange mit dem am Orte der Aufmachung geltenden Rechte aufgemachten Dispache. Insbesondere ist der Versicherte, der einen zur großen Haverei gehörenden Schaden erlitten hat, nicht berechtigt, von dem Versicherer mehr als den Betrag zu fordern, zu welchem der Schaden in der Dispache berechnet ist; andererseits haftet der Versicherer für diesen ganzen Betrag, ohne daß namentlich der Versicherungswert maßgebend ist.
+(2) Auch kann der Versicherte, wenn der Schaden nach dem am Orte der Aufmachung geltenden Rechte als große Haverei nicht anzusehen ist, den Ersatz des Schadens von dem Versicherer nicht aus dem Grunde fordern, weil der Schaden nach einem anderen Rechte, insbesondere nach dem Rechte des Versicherungsorts, große Haverei sei.
+
+## § 836
+<!-- {"label":"§ 836","id":"NOR12022373","since":"1939-03-01"} -->
+
+§ 836. Der Versicherer haftet jedoch für die im § 835 erwähnten Beiträge nicht, soweit sie sich auf einen Unfall gründen, für den der Versicherer nach dem Versicherungsvertrage nicht haftet.
+
+## § 837
+<!-- {"label":"§ 837","id":"NOR12022374","since":"1939-03-01"} -->
+
+§ 837. (1) Ist die Dispache von einer durch Gesetz oder Gebrauch dazu berufenen Person aufgemacht worden, so kann der Versicherer sie wegen Nichtübereinstimmung mit dem am Orte der Aufmachung geltenden Rechte und der dadurch bewirkten Benachteiligung des Versicherten nicht anfechten, es sei denn, daß der Versicherte durch mangelhafte Wahrnehmung seiner Rechte die Benachteiligung verschuldet hat.
+(2) Dem Versicherten liegt jedoch ob, die Ansprüche gegen die zu seinem Nachteile Begünstigten dem Versicherer abzutreten.
+(3) Dagegen ist der Versicherer befugt, in allen Fällen die Dispache dem Versicherten gegenüber insoweit anzufechten, als ein von dem Versicherten selbst erlittener Schaden, für den ihm nach dem am Orte der Aufmachung der Dispache geltenden Rechte eine Vergütung nicht gebührt hätte, gleichwohl als große Haverei behandelt worden ist.
+
+## § 838
+<!-- {"label":"§ 838","id":"NOR12022375","since":"1939-03-01"} -->
+
+§ 838. Wegen eines von dem Versicherten erlittenen, zur großen Haverei gehörenden oder nach den Grundsätzen der letzteren zu beurteilenden Schadens haftet der Versicherer, wenn die Einleitung des die Feststellung und Verteilung des Schadens bezweckenden ordnungsmäßigen Verfahrens stattgefunden hat, in Ansehung der Beiträge, welche dem Versicherten zu entrichten sind, nur insoweit, als der Versicherte die ihm gebührende Vergütung auch im Rechtswege, sofern er diesen füglich betreten konnte, nicht erhalten hat.
+
+## § 839
+<!-- {"label":"§ 839","id":"NOR12022376","since":"1939-03-01"} -->
+
+§ 839. Ist die Einleitung des Verfahrens ohne Verschulden des Versicherten unterblieben, so kann er den Versicherer wegen des ganzen Schadens nach Maßgabe des Versicherungsvertrags unmittelbar in Anspruch nehmen.
+
+## § 840
+<!-- {"label":"§ 840","id":"NOR12022377","since":"1939-03-01"} -->
+
+§ 840. (1) Der Versicherer haftet für den Schaden nur bis zur Höhe der Versicherungssumme.
+(2) Er hat jedoch die im § 834, Nr. 3, 4, erwähnten Kosten vollständig zu erstatten, wenngleich die hiernach im ganzen zu zahlende Vergütung die Versicherungssumme übersteigt.
+(3) Sind infolge eines Unfalls solche Kosten bereits aufgewendet, zum Beispiel Loskaufs- oder Reklamekosten verausgabt, oder sind zur Wiederherstellung oder Ausbesserung der durch den Unfall beschädigten Sache bereits Verwendungen geschehen, zum Beispiel zu einem solchen Zwecke Havereigelder verausgabt, oder sind von dem Versicherten Beiträge zur großen Haverei bereits entrichtet oder ist eine persönliche Verpflichtung des Versicherten zur Entrichtung solcher Beiträge bereits entstanden und ereignet sich später ein neuer Unfall, so haftet der Versicherer für den durch den späteren Unfall entstehenden Schaden bis zur Höhe der ganzen Versicherungssumme ohne Rücksicht auf die ihm zur Last fallenden früheren Aufwendungen und Beiträge.
+
+## § 841
+<!-- {"label":"§ 841","id":"NOR12022378","since":"1939-03-01"} -->
+
+§ 841. (1) Der Versicherer ist nach dem Eintritt eines Unfalls berechtigt, sich durch Zahlung der vollen Versicherungssumme von allen weiteren Verbindlichkeiten aus dem Versicherungsvertrage zu befreien, insbesondere von der Verpflichtung, die Kosten zu erstatten, welche zur Rettung, Erhaltung und Wiederherstellung der versicherten Sachen erforderlich sind.
+(2) War zur Zeit des Eintritt des Unfalls ein Teil der versicherten Sachen der vom Versicherer zu tragenden Gefahr bereits entzogen, so hat der Versicherer, welcher von dem Rechte des Abs. 1 Gebrauch macht, den auf jenen Teil fallenden Teil der Versicherungssumme nicht zu entrichten.
+(3) Der Versicherer erlangt durch Zahlung der Versicherungssumme keinen Anspruch auf die versicherten Sachen.
+(4) Ungeachtet der Zahlung der Versicherungssumme bleibt der Versicherer zum Ersatze derjenigen Kosten verpflichtet, welche auf die Rettung, Erhaltung oder Wiederherstellung der versicherten Sachen verwendet worden sind, bevor seine Erklärung, von dem Rechte Gebrauch zu machen, dem Versicherten zugegangen ist.
+
+## § 842
+<!-- {"label":"§ 842","id":"NOR12022379","since":"1939-03-01"} -->
+
+§ 842. Der Versicherer muß seinen Entschluß, von dem im § 841 bezeichneten Rechte Gebrauch zu machen, bei Verlust dieses Rechtes dem Versicherten spätestens am dritten Tage nach dem Ablaufe desjenigen Tages erklären, an welchem ihm der Versicherte den Unfall unter Bezeichnung seiner Beschaffenheit und seiner unmittelbaren Folgen angezeigt und alle sonstigen auf den Unfall sich beziehenden Umstände mitgeteilt hat, soweit die letzteren dem Versicherten bekannt sind.
+
+## § 843
+<!-- {"label":"§ 843","id":"NOR12022380","since":"1939-03-01"} -->
+
+§ 843. Ist nicht zum vollen Werte versichert, so haftet der Versicherer für die im § 834 erwähnten Beiträge, Aufopferungen und Kosten nur nach dem Verhältnisse der Versicherungssumme zum Versicherungswerte.
+
+## § 844
+<!-- {"label":"§ 844","id":"NOR12022381","since":"1939-03-01"} -->
+
+§ 844. Die Verpflichtung des Versicherers, einen Schaden zu ersetzen, wird dadurch nicht wieder aufgehoben oder geändert, daß später infolge einer Gefahr, die der Versicherer nicht zu tragen hat, ein neuer Schaden und selbst ein Totalverlust eintritt.
+
+## § 845
+<!-- {"label":"§ 845","id":"NOR12022382","since":"1939-03-01"} -->
+
+§ 845. (1) Besondere Havereien hat der Versicherer nicht zu ersetzen, wenn sie ohne die Kosten der Ermittelung und Feststellung des Schadens (§ 834, Nr. 4) drei Prozent des Versicherungswerts nicht übersteigen; betragen sie mehr als drei Prozent, so sind sie ohne Abzug der drei Prozent zu vergüten.
+(2) Ist das Schiff auf Zeit oder auf mehrere Reisen versichert, so sind die drei Prozent für jede einzelne Reise zu berechnen. Der Begriff der Reise bestimmt sich nach § 757.
+
+## § 846
+<!-- {"label":"§ 846","id":"NOR12022383","since":"1939-03-01"} -->
+
+§ 846. Die im § 834 unter Nr. 1 bis 3 erwähnten Beiträge, Aufopferungen und Kosten muß der Versicherer ersetzen, auch wenn sie drei Prozent des Versicherungswerts nicht erreichen. Sie kommen jedoch bei der Ermittelung der im § 845 bezeichneten drei Prozent nicht in Berechnung.
+
+## § 847
+<!-- {"label":"§ 847","id":"NOR12022384","since":"1939-03-01"} -->
+
+§ 847. Ist vereinbart, daß der Versicherer von bestimmten Prozenten frei sein soll, so kommen die Vorschriften der §§ 845, 846 mit der Maßgabe zur Anwendung, daß an die Stelle der dort erwähnten drei Prozent die im Vertrag angegebene Anzahl von Prozenten tritt.
+
+## § 848
+<!-- {"label":"§ 848","id":"NOR12022385","since":"1939-03-01"} -->
+
+§ 848. (1) Ist vereinbart, daß der Versicherer die Kriegsgefahr nicht übernimmt, auch die Versicherung rücksichtlich der übrigen Gefahren nur bis zum Eintritt einer Kriegsbelästigung dauern soll, so endet die Gefahr für den Versicherer mit dem Zeitpunkt, in welchem die Kriegsgefahr auf die Reise Einfluß zu üben beginnt, insbesondere also, wenn der Antritt oder die Fortsetzung der Reise durch Kriegsschiffe, Kaper oder Blockade behindert oder zur Vermeidung der Kriegsgefahr aufgeschoben wird, wenn das Schiff aus einem solchen Grunde von seinem Wege abweicht oder wenn der Schiffer durch Kriegsbelästigung die freie Führung des Schiffes verliert.
+(2) Eine Vereinbarung der im Abs. 1 bezeichneten Art wird namentlich angenommen, wenn der Vertrag mit der Klausel: „frei von Kriegsmolest“ abgeschlossen ist.
+
+## § 849
+<!-- {"label":"§ 849","id":"NOR12022386","since":"1939-03-01"} -->
+
+§ 849. (1) Ist vereinbart, daß der Versicherer zwar nicht die Kriegsgefahr übernimmt, alle übrigen Gefahren aber auch nach dem Eintritt einer Kriegsbelästigung tragen soll, so endet die Gefahr für den Versicherer erst mit der Kondemnation der versicherten Sache oder sobald sie geendet hätte, wenn die Kriegsgefahr nicht ausgenommen worden wäre; der Versicherer haftet aber nicht für die zunächst durch Kriegsgefahr verursachten Schäden, also insbesondere nicht:
+für Konfiskation durch kriegführende Mächte;
+für Nehmung, Beschädigung, Vernichtung und Plünderung durch Kriegsschiffe und Kaper;
+für die Kosten, welche entstehen aus der Anhaltung und Reklamierung, aus der Blockade des Aufenthaltshafens oder der Zurückweisung von einem blockierten Hafen oder aus dem freiwilligen Aufenthalte wegen Kriegsgefahr;
+für die nachstehenden Folgen eines solchen Aufenthalts: Verderb und Verminderung der Güter, Kosten und Gefahr ihrer Entlöschung und Lagerung, Kosten ihrer Weiterbeförderung.
+(2) Im Zweifel wird angenommen, daß ein eingetretener Schaden durch Kriegsgefahr nicht verursacht sei.
+(3) Eine Vereinbarung der im Abs. 1 bezeichneten Art wird namentlich angenommen, wenn der Vertrag mit der Klausel: „nur für Seegefahr“ abgeschlossen worden ist.
+
+## § 850
+<!-- {"label":"§ 850","id":"NOR12022387","since":"1939-03-01"} -->
+
+§ 850. (1) Ist der Vertrag mit der Klausel: „für behaltene Ankunft“ abgeschlossen, so endet die Gefahr für den Versicherer schon mit dem Zeitpunkt, in welchem das Schiff im Bestimmungshafen am gebräuchlichen oder gehörigen Platze den Anker hat fallen lassen oder befestigt ist.
+(2) Auch haftet der Versicherer nur:
+- 1. bei der auf das Schiff sich beziehenden Versicherung, wenn entweder ein Totalverlust eintritt oder wenn das Schiff abandonniert (§ 861) oder infolge eines Unfalls vor der Erreichung des Bestimmungshafens wegen Reparaturunfähigkeit oder wegen Reparaturunwürdigkeit verkauft wird (§ 873);
+- 2. bei der auf Güter sich beziehenden Versicherung, wenn die Güter oder ein Teil der Güter infolge eines Unfalls den Bestimmungshafen nicht erreichen, insbesondere wenn sie vor der Erreichung des Bestimmungshafens infolge eines Unfalls verkauft werden. Erreichen die Güter den Bestimmungshafen, so haftet der Versicherer weder für eine Beschädigung noch für einen Verlust, der die Folge einer Beschädigung ist.
+(3) Überdies hat der Versicherer in keinem Falle die im § 834 erwähnten Beiträge, Aufopferungen und Kosten zu tragen.
+
+## § 851
+<!-- {"label":"§ 851","id":"NOR12022388","since":"1939-03-01"} -->
+
+§ 851. (1) Ist der Vertrag mit der Klausel: „frei von Beschädigung außer im Strandungsfall“ abgeschlossen, so haftet der Versicherer nicht für einen Schaden, der aus einer Beschädigung entsteht, ohne Unterschied, ob der Schaden in einer Wertsverringerung oder in einem gänzlichen oder teilweisen Verlust und insbesondere darin besteht, daß die versicherten Güter gänzlich verdorben und in ihrer ursprünglichen Beschaffenheit zerstört den Bestimmungshafen erreichen oder während der Reise wegen Beschädigung und drohenden Verderbs verkauft worden sind, es sei denn, daß das Schiff oder das Leichterfahrzeug, in welchem sich die versicherten Güter befanden, gestrandet ist. Der Strandung werden folgende Seeunfälle gleichgeachtet: Kentern, Sinken, Zerbrechen des Rumpfes, Scheitern und jeder Seeunfall, durch den das Schiff oder das Leichterfahrzeug reparaturunfähig geworden ist.
+(2) Hat sich eine Strandung oder ein dieser gleichzuachtender anderer Seeunfall ereignet, so haftet der Versicherer für jede drei Prozent (§ 845) übersteigende Beschädigung, die infolge eines solchen Seeunfalls entstanden ist, nicht aber für eine sonstige Beschädigung. Es wird vermutet, daß eine Beschädigung, die möglicherweise Folge des eingetretenen Seeunfalls sein kann, infolge des Unfalls entstanden sei.
+(3) Für jeden Schaden, der nicht aus einer Beschädigung entsteht, haftet der Versicherer, ohne Unterschied, ob sich eine Strandung oder ein anderer der erwähnten Unfälle zugetragen hat oder nicht, in derselben Weise, als wenn der Vertrag ohne die Klausel abgeschlossen wäre. Jedenfalls haftet er für die im § 834 unter Nr. 1, 2, 4 erwähnten Beiträge, Aufopferungen und Kosten, für die im § 834 unter Nr. 3 erwähnten Kosten aber nur dann, wenn sie zur Abwendung eines ihm zur Last fallenden Verlustes verausgabt worden sind.
+(4) Eine Beschädigung, die ohne Selbstentzündung durch Feuer oder durch Löschung eines solchen Feuers oder durch Beschießen entstanden ist, wird als eine solche Beschädigung, von welcher der Versicherer durch die Klausel befreit wird, nicht angesehen.
+
+## § 852
+<!-- {"label":"§ 852","id":"NOR12022389","since":"1939-03-01"} -->
+
+§ 852. Wenn der Vertrag mit der Klausel: „frei von Bruch außer im Strandungsfall“ abgeschlossen ist, so finden die Vorschriften des § 851 mit der Maßgabe Anwendung, daß der Versicherer für Bruch insoweit haftet, als er nach § 851 für Beschädigung aufzukommen hat.
+
+## § 853
+<!-- {"label":"§ 853","id":"NOR12022390","since":"1939-03-01"} -->
+
+§ 853. Eine Strandung im Sinne der §§ 851, 852 ist vorhanden, wenn das Schiff unter nicht gewöhnlichen Verhältnissen der Seeschiffahrt auf den Grund festgerät und nicht wieder flott wird oder zwar wieder flott wird, jedoch entweder
+- 1. nur unter Anwendung ungewöhnlicher Maßregeln, wie Kappen der Masten, Werfen oder Löschung eines Teiles der Ladung und dergleichen, oder durch den Eintritt einer ungewöhnlich hohen Flut, nicht aber ausschließlich durch Anwendung gewöhnlicher Maßregeln, wie Winden auf den Anker, Backstellen der Segel und dergleichen, oder
+- 2. erst nachdem das Schiff durch das Festgeraten einen erheblichen Schaden am Schiffskörper erlitten hat.
+
+## § 854
+<!-- {"label":"§ 854","id":"NOR12022391","since":"1939-03-01"} -->
+
+**Fünfter Titel.**
+**Umfang des Schadens.**
+§ 854. Ein Totalverlust des Schiffes oder der Güter liegt vor, wenn das Schiff oder die Güter zugrunde gegangen oder dem Versicherten ohne Aussicht auf Wiedererlangung entzogen sind, namentlich wenn sie unrettbar gesunken oder in ihrer ursprünglichen Beschaffenheit zerstört oder für gute Prise erklärt sind. Ein Totalverlust des Schiffes wird dadurch nicht ausgeschlossen, daß einzelne Teile des Wrackes oder des Inventars gerettet sind.
+
+## § 855
+<!-- {"label":"§ 855","id":"NOR12022392","since":"1939-03-01"} -->
+
+§ 855. Ein Totalverlust in Ansehung der Fracht liegt vor, wenn die ganze Fracht verlorengegangen ist.
+
+## § 856
+<!-- {"label":"§ 856","id":"NOR12022393","since":"1939-03-01"} -->
+
+§ 856. Ein Totalverlust in Ansehung des imaginären Gewinns oder in Ansehung der Provision, welche von der Ankunft der Güter am Bestimmungsort erwartet werden, liegt vor, wenn die Güter den Bestimmungsort nicht erreicht haben.
+
+## § 857
+<!-- {"label":"§ 857","id":"NOR12022394","since":"1939-03-01"} -->
+
+§ 857. Ein Totalverlust in Ansehung der Bodmerei- und Havereigelder liegt vor, wenn die Gegenstände, welche verbodmet oder für welche die Havereigelder vorgeschossen oder verausgabt sind, entweder von einem Totalverlust oder dergestalt von anderen Unfällen betroffen sind, daß infolge der dadurch herbeigeführten Beschädigungen, Verbodmungen oder sonstigen Belastungen zur Deckung jener Gelder nichts übriggeblieben ist.
+
+## § 858
+<!-- {"label":"§ 858","id":"NOR12022395","since":"1939-03-01"} -->
+
+§ 858. Im Falle des Totalverlustes hat der Versicherer die Versicherungssumme zum vollen Betrage zu zahlen, jedoch unbeschadet der nach § 800 etwa zu machenden Abzüge.
+
+## § 859
+<!-- {"label":"§ 859","id":"NOR12022396","since":"1939-03-01"} -->
+
+§ 859. (1) Ist im Falle des Totalverlustes vor der Zahlung der Versicherungssumme etwas gerettet, so kommt der Erlös des Geretteten von der Versicherungssumme in Abzug. War nicht zum vollen Werte versichert, so wird nur ein verhältnismäßiger Teil des Geretteten von der Versicherungssumme abgezogen.
+(2) Mit der Zahlung der Versicherungssumme gehen die Rechte des Versicherten an der versicherten Sache auf den Versicherer über.
+(3) Erfolgt erst nach der Zahlung der Versicherungssumme eine vollständige oder teilweise Rettung, so hat auf das nachträglich Gerettete nur der Versicherer Anspruch. War nicht zum vollen Werte versichert, so gebührt dem Versicherer nur ein verhältnismäßiger Teil des Geretteten.
+
+## § 861
+<!-- {"label":"§ 861","id":"NOR12022398","since":"1939-03-01"} -->
+
+§ 861. (1) Der Versicherte ist befugt, die Zahlung der Versicherungssumme zum vollen Betrage gegen Abtretung der in Ansehung des versicherten Gegenstandes ihm zustehenden Rechte in folgenden Fällen zu verlangen (Abandon):
+- 1. wenn das Schiff verschollen ist;
+- 2. wenn der Gegenstand der Versicherung dadurch bedroht ist, daß das Schiff oder die Güter unter Embargo gelegt, von einer kriegführenden Macht aufgebracht, auf andere Weise durch Verfügung von hoher Hand angehalten oder durch Seeräuber genommen und während einer Frist von sechs, neun oder zwölf Monaten nicht freigegeben sind, je nachdem die Aufbringung, Anhaltung oder Nehmung geschehen ist:
+  - a) in einem europäischen Hafen oder in einem europäischen Meere einschließlich aller Häfen oder Teile des Mittelländischen, Schwarzen und Asowschen Meeres oder
+  - b) in einem anderen Gewässer, jedoch diesseits des Vorgebirgs der Guten Hoffnung und des Kap Horn, oder
+  - c) in einem Gewässer jenseits des einen jener Vorgebirge.
+(2) Die Fristen werden von dem Tage an berechnet, an welchem dem Versicherer der Unfall durch den Versicherten angezeigt wird (§ 818).
+
+## § 862
+<!-- {"label":"§ 862","id":"NOR12022399","since":"1939-03-01"} -->
+
+§ 862. (1) Ein Schiff, welches eine Reise angetreten hat, ist als verschollen anzusehen, wenn es innerhalb der Verschollenheitsfrist den Bestimmungshafen nicht erreicht hat, auch innerhalb dieser Frist den Beteiligten keine Nachrichten über das Schiff zugegangen sind.
+(2) Die Verschollenheitsfrist beträgt:
+- 1. wenn sowohl der Abgangshafen als der Bestimmungshafen ein europäischer Hafen ist, bei Segelschiffen sechs, bei Dampfschiffen vier Monate;
+- 2. wenn entweder nur der Abgangshafen oder nur der Bestimmungshafen ein außereuropäischer Hafen ist, falls er diesseits des Vorgebirgs der Guten Hoffnung und des Kap Horn belegen ist, bei Segel- und Dampfschiffen neun Monate, falls er jenseits des einen jener Vorgebirge belegen ist, bei Segel- und Dampfschiffen zwölf Monate;
+- 3. wenn sowohl der Abgangs- als der Bestimmungshafen ein außereuropäischer Hafen ist, bei Segel- und Dampfschiffen sechs, neun oder zwölf Monate, je nachdem die Durchschnittsdauer der Reise nicht über zwei oder nicht über drei oder mehr als drei Monate beträgt.
+(3) Im Zweifel ist die längere Frist abzuwarten.
+
+## § 863
+<!-- {"label":"§ 863","id":"NOR12022400","since":"1939-03-01"} -->
+
+§ 863. Die Verschollenheitsfrist wird von dem Tage an berechnet, an welchem das Schiff die Reise angetreten hat. Sind jedoch seit dessen Abgange Nachrichten von ihm angelangt, so wird von dem Tage an, bis zu welchem die letzte Nachricht reicht, diejenige Frist berechnet, welche maßgebend sein würde, wenn das Schiff von dem Punkte, an welchem es sich nach sicherer Nachricht zuletzt befunden hat, abgegangen wäre.
+
+## § 864
+<!-- {"label":"§ 864","id":"NOR12022401","since":"1939-03-01"} -->
+
+§ 864. (1) Die Abandonerklärung muß dem Versicherer innerhalb der Abandonfrist zugegangen sein.
+(2) Die Abandonfrist beträgt sechs Monate, wenn im Falle der Verschollenheit (§ 861, Abs. 1, Nr. 1) der Bestimmungshafen ein europäischer Hafen ist und wenn im Falle der Aufbringung, Anhaltung oder Nehmung (§ 861, Abs. 1, Nr. 2) der Unfall sich in einem europäischen Hafen oder in einem europäischen Meere einschließlich aller Häfen oder Teile des Mittelländischen, Schwarzen und Asowschen Meeres zugetragen hat. In den übrigen Fällen beträgt die Abandonfrist neun Monate. Die Abandonfrist beginnt mit dem Ablaufe der in den §§ 861, 862 bezeichneten Fristen.
+(3) Bei der Rückversicherung beginnt die Abandonfrist mit dem Ablaufe des Tages, an welchem dem Rückversicherten von dem Versicherten der Abandon erklärt worden ist.
+
+## § 865
+<!-- {"label":"§ 865","id":"NOR12022402","since":"1939-03-01"} -->
+
+§ 865. (1) Nach dem Ablaufe der Abandonfrist ist der Abandon unstatthaft, unbeschadet des Rechtes des Versicherten, nach Maßgabe der sonstigen Grundsätze Vergütung eines Schadens in Anspruch zu nehmen.
+(2) Ist im Falle der Verschollenheit des Schiffes die Abandonfrist versäumt, so kann der Versicherte zwar den Ersatz eines Totalschadens fordern; er hat jedoch, wenn die versicherte Sache wieder zum Vorscheine kommt und sich dabei ergibt, daß ein Totalverlust nicht vorliegt, auf Verlangen des Versicherers gegen Verzicht des letzteren auf die infolge der Zahlung der Versicherungssumme nach § 859 ihm zustehenden Rechte die Versicherungssumme zu erstatten und sich mit dem Ersatz eines etwa erlittenen teilweisen Schadens zu begnügen.
+
+## § 866
+<!-- {"label":"§ 866","id":"NOR12022403","since":"1939-03-01"} -->
+
+§ 866. (1) Die Abandonerklärung muß, um gültig zu sein, ohne Vorbehalt oder Bedingung erfolgen und sich auf den ganzen versicherten Gegenstand erstrecken, soweit dieser zur Zeit des Unfalls den Gefahren der See ausgesetzt war.
+(2) Wenn jedoch nicht zum vollen Werte versichert war, so ist der Versicherte nur den verhältnismäßigen Teil des versicherten Gegenstandes zu abandonnieren verpflichtet.
+(3) Die Abandonerklärung ist unwiderruflich.
+
+## § 867
+<!-- {"label":"§ 867","id":"NOR12022404","since":"1939-03-01"} -->
+
+§ 867. Die Abandonerklärung ist ohne rechtliche Wirkung, wenn die Tatsachen, auf welche sie gestützt wird, sich nicht bestätigen oder zur Zeit der Mitteilung der Erklärung nicht mehr bestehen. Dagegen bleibt sie für beide Teile verbindlich, auch wenn sich später Umstände ereignen, deren früherer Eintritt das Recht zum Abandon ausgeschlossen haben würde.
+
+## § 868
+<!-- {"label":"§ 868","id":"NOR12022405","since":"1939-03-01"} -->
+
+§ 868. (1) Durch Abandonerklärung gehen auf den Versicherer alle Rechte über, die dem Versicherten in Ansehung des abandonnierten Gegenstandes zustanden.
+(2) Der Versicherte hat dem Versicherer Gewähr zu leisten wegen der auf dem abandonnierten Gegenstande zur Zeit der Abandonerklärung haftenden dinglichen Rechte, es sei denn, daß sich diese auf Gefahren gründen, für die der Versicherer nach dem Versicherungsvertrag aufzukommen hat.
+(3) Wird das Schiff abandonniert, so gebührt dem Versicherer des Schiffes die Nettofracht der Reise, auf welcher sich der Unfall zugetragen hat, soweit die Fracht erst nach der Abandonerklärung verdient ist. Dieser Teil der Fracht wird nach den für die Ermittelung der Distanzfracht geltenden Vorschriften berechnet.
+(4) Den hiernach für den Versicherten entstehenden Verlust hat, wenn die Fracht selbständig versichert ist, der Versicherer der Fracht zu tragen.
+
+## § 869
+<!-- {"label":"§ 869","id":"NOR12022406","since":"1939-03-01"} -->
+
+§ 869. (1) Die Zahlung der Versicherungssumme kann erst verlangt werden, nachdem die zur Rechtfertigung des Abandons dienenden Urkunden dem Versicherer mitgeteilt sind und eine angemessene Frist zu deren Prüfung abgelaufen ist. Wird wegen Verschollenheit des Schiffes abandonniert, so gehören zu den mitzuteilenden Urkunden glaubhafte Bescheinigungen über die Zeit, in welcher das Schiff den Abgangshafen verlassen hat, und über die Nichtankunft des Schiffes im Bestimmungshafen während der Verschollenheitsfrist.
+(2) Der Versicherte ist verpflichtet, bei der Abandonerklärung, soweit er dazu imstande ist, dem Versicherer anzuzeigen, ob und welche andere den abandonnierten Gegenstand betreffende Versicherungen genommen sind, sowie ob und welche Bodmereischulden oder sonstige Belastungen darauf haften. Ist die Anzeige unterblieben, so kann der Versicherer die Zahlung der Versicherungssumme so lange verweigern, bis die Anzeige nachträglich geschehen ist; wenn eine Zahlungsfrist bedungen ist, so beginnt diese erst mit dem Zeitpunkt, in welchem die Anzeige nachgeholt wird.
+
+## § 870
+<!-- {"label":"§ 870","id":"NOR12022407","since":"1939-03-01"} -->
+
+§ 870. (1) Der Versicherte ist verpflichtet, auch nach der Abandonerklärung für die Rettung der versicherten Sachen und für die Abwendung größerer Nachteile nach § 819 und zwar so lange zu sorgen, bis der Versicherer selbst dazu imstande ist.
+(2) Erfährt der Versicherte, daß ein für verloren erachteter Gegenstand wieder zum Vorscheine gekommen ist, so muß er dies dem Versicherer sofort anzeigen und ihm auf Verlangen die zur Erlangung oder Verwertung des Gegenstandes erforderliche Hilfe leisten.
+(3) Die Kosten hat der Versicherer zu ersetzen; auch hat er den Versicherten auf Verlangen mit einem angemessenen Vorschusse zu versehen.
+
+## § 871
+<!-- {"label":"§ 871","id":"NOR12022408","since":"1939-03-01"} -->
+
+§ 871. Der Versicherte muß dem Versicherer, wenn dieser die Rechtmäßigkeit des Abandons anerkennt, auf dessen Verlangen und auf dessen Kosten über den nach § 868 durch die Abandonerklärung eingetretenen Übergang der Rechte eine öffentlich beglaubigte Anerkennungsurkunde (Abandonrevers) erteilen und die auf die abandonnierten Gegenstände sich beziehenden Urkunden ausliefern.
+
+## § 872
+<!-- {"label":"§ 872","id":"NOR12022409","since":"1939-03-01"} -->
+
+§ 872. Bei einem teilweisen Schaden am Schiffe besteht der Schaden in dem nach den §§ 709, 710 zu ermittelnden Betrage der Ausbesserungskosten, soweit diese die Beschädigungen betreffen, welche dem Versicherer zur Last fallen.
+
+## § 873
+<!-- {"label":"§ 873","id":"NOR12022410","since":"1939-03-01"} -->
+
+§ 873. (1) Ist die Reparaturunfähigkeit oder Reparaturunwürdigkeit des Schiffes (§ 479) auf dem im § 530 vorgeschriebenen Wege festgestellt, so ist der Versicherte dem Versicherer gegenüber befugt, das Schiff oder das Wrack zum öffentlichen Verkauf zu bringen; im Falle des Verkaufs besteht der Schaden in dem Unterschiede zwischen dem Reinerlös und dem Versicherungswerte.
+(2) Die übernommene Gefahr endet für den Versicherer erst mit dem Verkaufe des Schiffes oder des Wrackes; auch haftet der Versicherer für den Eingang des Kaufpreises.
+(3) Bei der zur Ermittlung der Reparaturunwürdigkeit erforderlichen Feststellung des Wertes des Schiffes im unbeschädigten Zustande bleibt dessen Versicherungswert, gleichviel ob er taxiert ist oder nicht, außer Betracht.
+
+## § 874
+<!-- {"label":"§ 874","id":"NOR12022411","since":"1939-03-01"} -->
+
+§ 874. (1) Der Beginn der Ausbesserung schließt die Ausübung des im § 873 dem Versicherten eingeräumten Rechtes nicht aus, wenn erst später erhebliche Schäden entdeckt werden, die dem Versicherten ohne sein Verschulden unbekannt geblieben waren.
+(2) Macht der Versicherte von dem Rechte nachträglich Gebrauch, so muß der Versicherer die bereits aufgewendeten Ausbesserungskosten insoweit besonders vergüten, als durch die Ausbesserung bei dem Verkaufe des Schiffes ein höherer Erlös erzielt worden ist.
+
+## § 876
+<!-- {"label":"§ 876","id":"NOR12022413","since":"1939-03-01"} -->
+
+§ 876. Geht ein Teil der Güter auf der Reise verloren, so besteht der Schaden in ebensovielen Prozenten des Versicherungswerts, als Prozente des Wertes der Güter verloren gegangen sind.
+
+## § 877
+<!-- {"label":"§ 877","id":"NOR12022414","since":"1939-03-01"} -->
+
+§ 877. (1) Sind Güter auf der Reise infolge eines Unfalls verkauft worden, so besteht der Schaden in dem Unterschiede zwischen dem nach Abzug der Fracht, der Zölle und Verkaufskosten sich ergebenden Reinerlöse der Güter und deren Versicherungswerte.
+(2) Die übernommene Gefahr endet für den Versicherer erst mit dem Verkaufe der Güter; auch haftet der Versicherer für den Eingang des Kaufpreises.
+(3) Die Vorschriften der §§ 834 bis 838 bleiben unberührt.
+
+## § 878
+<!-- {"label":"§ 878","id":"NOR12022415","since":"1939-03-01"} -->
+
+§ 878. (1) Bei einem teilweisen Verluste der Fracht besteht der Schaden in demjenigen Teile der bedungenen oder in deren Ermangelung der üblichen Fracht, welcher verlorengegangen ist.
+(2) Ist die Fracht taxiert und die Taxe nach § 793, Abs. 4, in bezug auf einen von dem Versicherer zu ersetzenden Schaden maßgebend, so besteht der Schaden in ebensovielen Prozenten der Taxe, als Prozente der bedungenen oder üblichen Fracht verloren sind.
+
+## § 879
+<!-- {"label":"§ 879","id":"NOR12022416","since":"1939-03-01"} -->
+
+§ 879. (1) Bei einem imaginären Gewinn oder einer Provision, die von der Ankunft der Güter erwartet werden, besteht der Schaden, wenn die Güter in beschädigtem Zustand ankommen, in ebensovielen Prozenten des als Gewinn oder Provision versicherten Betrags, als der nach § 875 zu ermittelnde Schaden an den Gütern Prozente des Versicherungswerts der letzteren beträgt.
+(2) Erreicht ein Teil der Güter den Bestimmungshafen nicht, so besteht der Schaden in ebensovielen Prozenten des als Gewinn oder Provision versicherten Betrags, als der Wert des in dem Bestimmungshafen nicht angelangten Teiles der Güter Prozente des Wertes aller Güter beträgt.
+(3) Sind bei der Versicherung des imaginären Gewinns in Ansehung des nicht angelangten Teiles der Güter die Voraussetzungen des § 860 vorhanden, so kommt von dem Schaden der im § 860 bezeichnete Überschuß in Abzug.
+
+## § 880
+<!-- {"label":"§ 880","id":"NOR12022417","since":"1939-03-01"} -->
+
+§ 880. Bei Bodmerei- oder Havereigeldern besteht im Falle eines teilweisen Verlustes der Schaden in dem Ausfalle, welcher sich darauf gründet, daß der Gegenstand, der verbodmet oder für den die Havereigelder vorgeschossen oder verausgabt sind, zur Deckung der Bodmerei- oder Havereigelder infolge späterer Unfälle nicht mehr genügt.
+
+## § 881
+<!-- {"label":"§ 881","id":"NOR12022418","since":"1939-03-01"} -->
+
+§ 881. Der Versicherer hat den nach den §§ 872 bis 880 zu berechnenden Schaden vollständig zu vergüten, wenn zum vollen Werte versichert war, jedoch unbeschadet der Vorschrift des § 800; war nicht zum vollen Werte versichert, so hat er nach Maßgabe des § 792 nur einen verhältnismäßigen Teil dieses Schadens zu vergüten.
+
+## § 882
+<!-- {"label":"§ 882","id":"NOR12022419","since":"1939-03-01"} -->
+
+**Sechster Titel.**
+**Bezahlung des Schadens.**
+§ 882. (1) Der Versicherte hat, um den Ersatz eines Schadens fordern zu können, eine Schadensberechnung dem Versicherer mitzuteilen.
+(2) Er muß zugleich durch genügende Belege dem Versicherer dartun:
+- 1. sein Interesse;
+- 2. daß der versicherte Gegenstand den Gefahren der See ausgesetzt worden ist;
+- 3. den Unfall, auf den der Anspruch gestützt wird;
+- 4. den Schaden und dessen Umfang.
+
+## § 884
+<!-- {"label":"§ 884","id":"NOR12022421","since":"1939-03-01"} -->
+
+§ 884. Als genügende Belege sind im allgemeinen solche Belege anzusehen, die im Handelsverkehre, namentlich wegen der Schwierigkeit der Beschaffung anderer Beweise, nicht beanstandet zu werden pflegen, insbesondere
+- 1. zum Nachweise des Interesses:
+bei der Versicherung des Schiffes die üblichen Eigentumsurkunden;
+bei der Versicherung von Gütern die Fakturen und Konnossomente, sofern nach deren Inhalt der Versicherte zur Verfügung über die Güter befugt erscheint;
+bei der Versicherung der Fracht die Chartepartien und Konnossomente;
+- 2. zum Nachweise der Verladung der Güter die Konnossemente;
+- 3. zum Nachweise des Unfalls die Verklarung und das Tagebuch, in Kondemnationsfällen das Erkenntnis des Prisengerichts, in Verschollenheitsfällen glaubhafte Bescheinigungen über die Zeit, in welcher das Schiff den Abgangshafen verlassen hat, und über die Nichtankunft des Schiffes im Bestimmungshafen während der Verschollenheitsfrist;
+- 4. zum Nachweise des Schadens und dessen Umfanges die den Gesetzen oder Gebräuchen des Ortes der Schadensermittelung entsprechenden Besichtigungs-, Abschätzungs- und Versteigerungsurkunden sowie die Kostenanschläge der Sachverständigen, ferner die quittierten Rechnungen über die ausgeführten Ausbesserungen und andere Quittungen über geleistete Zahlungen; in Ansehung eines teilweisen Schadens am Schiffe (§§ 872, 873) genügen jedoch die Besichtigungs- und Abschätzungsurkunden sowie die Kostenanschläge nur dann, wenn die etwaigen Schäden, die sich auf Abnutzung, Alter, Fäulnis oder Wurmfraß gründen, gehörig ausgeschieden sind und wenn zugleich, soweit es ausführbar war, solche Sachverständige zugezogen worden sind, die entweder ein für allemal obrigkeitlich bestellt oder von dem Ortsgericht oder dem deutschen Konsul und, in deren Ermangelung oder sofern deren Mitwirkung sich nicht erlangen ließ, von einer anderen Behörde besonders ernannt waren.
+
+## § 885
+<!-- {"label":"§ 885","id":"NOR12022422","since":"1939-03-01"} -->
+
+§ 885. (1) Eine Vereinbarung, durch die der Versicherte von dem Nachweise der im § 882 erwähnten Umstände oder eines Teiles dieser Umstände befreit wird, ist gültig, jedoch unbeschadet des Rechtes des Versicherers, das Gegenteil zu beweisen.
+(2) Die bei der Versicherung von Gütern getroffene Vereinbarung, daß das Konnossement nicht vorzulegen ist, befreit nur von dem Nachweise der Verladung.
+
+## § 888
+<!-- {"label":"§ 888","id":"NOR12022425","since":"1939-03-01"} -->
+
+§888. Der Versicherungsnehmer ist nicht verpflichtet, die Police dem Versicherten oder den Gläubigern oder der Konkursmasse des Versicherten auszuliefern, bevor er wegen der gegen den Versicherten in bezug auf den versicherten Gegenstand ihm zustehenden Ansprüche befriedigt ist. Im Falle eines Schadens kann der Versicherungsnehmer sich wegen dieser Ansprüche aus der Forderung, welche gegen den Versicherer begründet ist, und nach Einziehung der Versicherungsgelder aus den letzteren vorzugsweise vor dem Versicherten und vor dessen Gläubigern befriedigen.
+
+## § 889
+<!-- {"label":"§ 889","id":"NOR12022426","since":"1939-03-01"} -->
+
+§889. (1) Der Versicherer macht sich dem Versicherungsnehmer verantwortlich, wenn er, während sich dieser noch im Besitze der Police befindet, durch Zahlungen, die er dem Versicherten oder den Gläubigern oder der Konkursmasse des Versicherten leistet, oder durch Verträge, die er mit ihnen schließt, das im §888 bezeichnete Recht des Versicherungsnehmers beeinträchtigt.
+(2) Inwiefern sich der Versicherer einem Dritten, welchem Rechte aus der Police eingeräumt sind, dadurch verantwortlich macht, daß er über diese Rechte Verträge schließt oder Versicherungsgelder zahlt, ohne sich die Police zurückgeben zu lassen oder sie mit der erforderlichen Bemerkung zu versehen, bestimmt sich nach den Vorschriften des bürgerlichen Rechtes.
+
+## § 891
+<!-- {"label":"§ 891","id":"NOR12022428","since":"1939-03-01"} -->
+
+§ 891. Der Versicherte ist befugt, nicht nur die aus einem bereits eingetretenen Unfall ihm zustehenden, sondern auch die künftigen Entschädigungsansprüche einem Dritten abzutreten. Ist die Police nach § 363, Abs. 2, an Order gestellt, so ist bei der Versicherung für fremde Rechnung zur Gültigkeit der ersten Übertragung das Indossament des Versicherungsnehmers genügend.
+
+## § 892
+<!-- {"label":"§ 892","id":"NOR12022429","since":"1939-03-01"} -->
+
+§ 892. Wenn nach dem Ablaufe von zwei Monaten seit der Anzeige des Unfalls die Schadensberechnung (§ 882) ohne Verschulden des Versicherten noch nicht vorgelegt, wohl aber durch ungefähre Ermittelung die Summe festgestellt worden ist, welche dem Versicherer mindestens zur Last fällt, so hat der letztere diese Summe in Anrechnung auf seine Schuld vorläufig zu zahlen, jedoch nicht vor dem Ablaufe der etwa für die Zahlung der Versicherungsgelder bedungenen Frist. Soll die Zahlungsfrist mit dem Zeitpunkte beginnen, in welchem dem Versicherer die Schadensberechnung mitgeteilt ist, so wird sie in dem bezeichneten Falle von der Zeit an berechnet, in welcher dem Versicherer die vorläufige Ermittelung mitgeteilt ist.
+
+## § 893
+<!-- {"label":"§ 893","id":"NOR12022430","since":"1939-03-01"} -->
+
+§ 893. Der Versicherer hat:
+- 1. in Havereifällen zu den für die Rettung, Erhaltung oder Wiederherstellung der versicherten Sache nötigen Ausgaben in Anrechnung auf seine später festzustellende Schuld zwei Dritteile des ihm zur Last fallenden Betrags,
+- 2. bei Aufbringung des Schiffes oder der Güter den vollen Betrag der ihm zur Last fallenden Kosten des Reklameprozesses, sowie sie erforderlich werden, vorzuschießen.
+
+## § 894
+<!-- {"label":"§ 894","id":"NOR12022431","since":"1939-03-01"} -->
+
+**Siebenter Titel.**
+**Aufhebung der Versicherung und Rückzahlung der Prämie.**
+§ 894. (1) Wird die Unternehmung, auf welche sich die Versicherung bezieht, ganz oder zu einem Teile von dem Versicherten aufgegeben oder wird ohne sein Zutun die ganze versicherte Sache oder ein Teil dieser Sache der von dem Versicherer übernommenen Gefahr nicht ausgesetzt, so kann die Prämie ganz oder zu dem verhältnismäßigen Teile bis auf eine dem Versicherer gebührende Vergütung zurückgefordert oder einbehalten werden (Ristorno).
+(2) Die Vergütung (Ristornogebühr) besteht, sofern nicht ein anderer Betrag vereinbart oder am Orte der Versicherung üblich ist, in einem halben Prozente der ganzen oder des entsprechenden Teiles der Versicherungssumme, wenn aber die Prämie nicht ein Prozent der Versicherungssumme erreicht, in der Hälfte der ganzen oder des verhältnismäßigen Teiles der Prämie.
+
+## § 896
+<!-- {"label":"§ 896","id":"NOR12022433","since":"1939-03-01"} -->
+
+§ 896. Die Anwendung der Vorschriften der §§ 894, 895 wird dadurch nicht ausgeschlossen, daß der Versicherungsvertrag für den Versicherer wegen Verletzung der Anzeigepflicht oder aus anderen Gründen unverbindlich ist, selbst wenn der Versicherer ungeachtet dieser Unverbindlichkeit auf die volle Prämie Anspruch hätte.
+
+## § 897
+<!-- {"label":"§ 897","id":"NOR12022434","since":"1939-03-01"} -->
+
+§ 897. Ein Ristorno findet nicht statt, wenn die Gefahr für den Versicherer bereits zu laufen begonnen hat.
+
+## § 900
+<!-- {"label":"§ 900","id":"NOR12022437","since":"1939-03-01"} -->
+
+§ 900. (1) Die Vorschriften des § 899 gelten auch im Falle der Versicherung einer Schiffspart.
+(2) Ist das Schiff selbst versichert, so kommen sie nur zur Anwendung, wenn das Schiff während einer Reise veräußert wird. Der Anfang und das Ende der Reise bestimmen sich nach § 823. Ist das Schiff auf Zeit oder für mehrere Reisen (§ 757) versichert, so dauert die Versicherung im Falle der Veräußerung, während einer Reise nur bis zur Entlöschung des Schiffes im nächsten Bestimmungshafen (§ 823).
+
+## § 905
+<!-- {"label":"§ 905","id":"NOR12022442","since":"1939-03-01"} -->
+
+§ 905. (1) Es verjähren in fünf Jahren die Forderungen des Versicherers und des Versicherten aus dem Versicherungsvertrage.
+(2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
