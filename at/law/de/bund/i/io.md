@@ -2396,6 +2396,250 @@ nicht berührt.
 (2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
 (3) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/2001 tritt mit 1.August 2001 in Kraft.
 
+## § 221
+<!-- {"label":"§ 221","id":"NOR40041865","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Zweites Hauptstück**
+**Allgemeine Vorschriften**
+**Erster Abschnitt**
+**Anzuwendendes Recht**
+**Grundsatz**
+§ 221. (1) Für Insolvenzverfahren, die Voraussetzungen für ihre Eröffnung und ihre Wirkungen gilt, soweit in den §§ 222 bis 235 nichts anderes bestimmt ist, das Recht des Staates, in dem das Verfahren eröffnet wird.
+(2) Nach dem Recht des Staates der Verfahrenseröffnung richten sich insbesondere:
+- 1. bei welcher Art von Schuldnern ein Insolvenzverfahren zulässig ist;
+- 2. welche Vermögenswerte zur Masse gehören und wie die nach der Verfahrenseröffnung vom Schuldner erlangten Vermögenswerte zu behandeln sind;
+- 3. die jeweiligen Befugnisse des Schuldners und des Verwalters;
+- 4. die Voraussetzungen für die Zulässigkeit einer Aufrechnung im Insolvenzverfahren;
+- 5. wie sich die Eröffnung eines Insolvenzverfahrens auf laufende Verträge des Schuldners auswirkt;
+- 6. wie sich die Eröffnung eines Insolvenzverfahrens auf Rechtsverfolgungsmaßnahmen einzelner Gläubiger auswirkt;
+ausgenommen sind die Wirkungen auf anhängige Rechtsstreitigkeiten gemäß § 231;
+- 7. welche Forderungen als Insolvenzforderungen anzumelden sind und wie Forderungen im Insolvenzverfahren zu behandeln sind, die nach der Eröffnung des Insolvenzverfahrens entstehen;
+- 8. die Anmeldung, die Prüfung und die Feststellung der Forderungen im Insolvenzverfahren;
+- 9. die Verteilung des Erlöses aus der Verwertung des Vermögens, der Rang der Forderungen und die Rechte der Gläubiger, die nach der Eröffnung des Insolvenzverfahrens auf Grund eines dinglichen Rechts oder infolge einer Aufrechnung teilweise befriedigt wurden;
+- 10. die Voraussetzungen und Wirkungen der Beendigung des Insolvenzverfahrens, insbesondere durch Ausgleich;
+- 11. die Rechte der Gläubiger nach Beendigung des Insolvenzverfahrens;
+- 12. wer die Kosten des Insolvenzverfahrens einschließlich der Auslagen zu tragen hat;
+- 13. welche Rechtshandlungen nichtig, anfechtbar oder relativ unwirksam sind, weil sie die Gesamtheit der Gläubiger benachteiligen.
+
+## § 222
+<!-- {"label":"§ 222","id":"NOR40041866","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Dingliche Rechte Dritter**
+§ 222. (1) Das dingliche Recht eines Gläubigers oder eines Dritten an körperlichen oder unkörperlichen, beweglichen oder unbeweglichen Sachen des Schuldners sowohl an bestimmten Sachen als auch an einer Mehrheit von nicht bestimmten Sachen mit wechselnder Zusammensetzung, die sich zum Zeitpunkt der Eröffnung des Insolvenzverfahrens im Gebiet eines anderen Staates befinden, wird von der Eröffnung des Verfahrens nicht berührt.
+(2) Rechte im Sinne des Abs. 1 sind insbesondere
+- 1. das Recht, die Sache zu verwerten oder verwerten zu lassen und aus dem Erlös oder den Nutzungen dieser Sache befriedigt zu werden, insbesondere auf Grund eines Pfandrechts oder einer Hypothek;
+- 2. das ausschließliche Recht, eine Forderung einzuziehen, insbesondere auf Grund eines Pfandrechts an einer Forderung oder auf Grund einer Sicherungsabtretung dieser Forderung;
+- 3. das Recht, die Herausgabe der Sache von jedermann zu verlangen, der diese gegen den Willen des Berechtigten besitzt oder nutzt;
+- 4. das dingliche Recht, die Früchte einer Sache zu ziehen.
+(3) Das in einem öffentlichen Register eingetragene und gegen jedermann wirksame Recht, ein dingliches Recht im Sinne des Abs. 1 zu erlangen, wird einem dinglichen Recht gleichgestellt.
+
+## § 223
+<!-- {"label":"§ 223","id":"NOR40041867","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Aufrechnung**
+§ 223. Die Befugnis eines Gläubigers, mit seiner Forderung gegen eine Forderung des Schuldners aufzurechnen, wird von der Eröffnung des Insolvenzverfahrens nicht berührt, wenn diese Aufrechnung nach dem für die Forderung des Schuldners maßgebenden Recht zulässig ist.
+
+## § 224
+<!-- {"label":"§ 224","id":"NOR40041868","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Eigentumsvorbehalt**
+§ 224. (1) Die Eröffnung eines Insolvenzverfahrens über das Vermögen des Käufers einer Sache lässt die Rechte des Verkäufers aus einem Eigentumsvorbehalt unberührt, wenn sich diese Sache zum Zeitpunkt der Eröffnung des Verfahrens im Gebiet eines anderen Staates als dem der Verfahrenseröffnung befindet.
+(2) Die Eröffnung eines Insolvenzverfahrens über das Vermögen des Verkäufers einer Sache nach deren Lieferung rechtfertigt nicht die Auflösung oder Beendigung des Kaufvertrags und steht dem Eigentumserwerb des Käufers nicht entgegen, wenn sich diese Sache bei Verfahrenseröffnung im Gebiet eines anderen Staates als dem der Verfahrenseröffnung befindet.
+
+## § 225
+<!-- {"label":"§ 225","id":"NOR40041869","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Vertrag über eine unbewegliche Sache**
+§ 225. Für die Wirkungen eines Insolvenzverfahrens auf einen Vertrag, der zum Erwerb oder zur Nutzung einer unbeweglichen Sache berechtigt, ist ausschließlich das Recht des Staates maßgebend, in dessen Gebiet diese unbewegliche Sache gelegen ist.
+
+## § 226
+<!-- {"label":"§ 226","id":"NOR40041870","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Geregelte Märkte**
+§ 226. (1) Für die Wirkungen der Eröffnung eines Insolvenzverfahrens auf die Rechte und Pflichten der Teilnehmer an einem geregelten Markt und für Transaktionen im Rahmen eines geregelten Marktes im Sinne des Art. 1 Nr. 13 der Richtlinie 93/22/EWG ist das Recht des Staates maßgebend, das für den betreffenden Markt gilt bzw. das auf derartige Transaktionen anzuwenden ist. §§ 222 und 232 werden dadurch nicht berührt.
+(2) Abs. 1 steht einer Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit nach § 221 Abs. 2 Z 13 von Zahlungen oder Transaktionen gemäß dem für den betreffenden Markt geltenden Recht nicht entgegen.
+
+## § 227
+<!-- {"label":"§ 227","id":"NOR40041871","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Arbeitsvertrag**
+§ 227. Für die Wirkungen des Insolvenzverfahrens auf einen Arbeitsvertrag und auf das Arbeitsverhältnis ist das Recht des Staates maßgebend, das auf den Arbeitsvertrag anzuwenden ist.
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR40041872","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Wirkung auf eintragungspflichtige Rechte**
+§ 228. Für die Wirkungen des Insolvenzverfahrens auf Rechte des Schuldners an einer unbeweglichen Sache, einem Schiff oder einem Luftfahrzeug, die der Eintragung in ein öffentliches Register unterliegen, ist das Recht des Staates maßgebend, unter dessen Aufsicht das Register geführt wird.
+
+## § 229
+<!-- {"label":"§ 229","id":"NOR40041873","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Benachteiligende Handlungen**
+§ 229. (1) Wenn die Person, die durch eine die Gesamtheit der Gläubiger benachteiligende Rechtshandlung begünstigt wurde, nachweist, dass
+- 1. für diese Handlung das Recht eines anderen Staates maßgebend ist und
+- 2. in diesem Fall diese Handlung in keiner Weise nach diesem Recht angreifbar ist,
+ist § 221 Abs. 2 Z 13 nicht anzuwenden.
+(2) Hingegen stehen § 222 Abs. 1, §§ 223 und 224 der Geltendmachung der Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit einer Rechtshandlung nach § 221 Abs. 2 Z 13 nicht entgegen.
+
+## § 230
+<!-- {"label":"§ 230","id":"NOR40041874","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Schutz des Dritterwerbers**
+§ 230. Verfügt der Schuldner durch eine nach Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlung gegen Entgelt über
+- 1. eine unbewegliche Sache oder
+- 2. ein Schiff oder ein Luftfahrzeug, das der Eintragung in ein öffentliches Register unterliegt, oder
+- 3. Wertpapiere oder andere in Abschnitt B des Anhangs der Richtlinie 93/22/EWG genannte Instrumente, deren Existenz oder Übertragung die Eintragung in ein gesetzlich vorgeschriebenes Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt,
+so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates, in dem diese unbewegliche Sache gelegen ist oder unter dessen Aufsicht das Register, das Konto oder die Verwahrstelle steht.
+
+## § 231
+<!-- {"label":"§ 231","id":"NOR40041875","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Wirkungen des Insolvenzverfahrens auf anhängige Rechtsstreitigkeiten**
+§ 231. Für die Wirkungen des Insolvenzverfahrens auf einen anhängigen Rechtsstreit über eine Sache oder ein Recht der Masse ist das Recht des Staates maßgebend, in dem der Rechtsstreit anhängig ist.
+
+## § 232
+<!-- {"label":"§ 232","id":"NOR40041876","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Recht der gelegenen Sache**
+§ 232. Für die Ausübung von Eigentumsrechten oder anderen Rechten an den in Abschnitt B des Anhangs der Richtlinie 93/22/EG genannten Instrumenten, deren Existenz oder Übertragung ihre Eintragung in ein Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt, ist das Recht des Staates maßgebend, in dem sich das Register, das Konto bzw. die zentrale Verwahrstelle befindet, in dem bzw. bei der die betreffenden Rechte eingetragen wurden.
+
+## § 233
+<!-- {"label":"§ 233","id":"NOR40041877","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Aufrechnungs- und Schuldumwandlungsvereinbarungen**
+§ 233. Für Aufrechnungs- und Schuldumwandlungsvereinbarungen (“netting agreements”) ist ausschließlich das Recht maßgebend, das auf derartige Vereinbarungen anzuwenden ist.
+
+## § 234
+<!-- {"label":"§ 234","id":"NOR40041878","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Pensionsgeschäfte (“Repurchase agreements”)**
+§ 234. Unbeschadet § 232 ist für Pensionsgeschäfte (“repurchase agreements”) ausschließlich das Recht maßgebend, das auf derartige Vereinbarungen anzuwenden ist.
+
+## § 235
+<!-- {"label":"§ 235","id":"NOR40041879","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Zahlungen nach Eröffnung eines Insolvenzverfahrens**
+§ 235. (1) Wer an eine Person, über deren Vermögen in einem anderen Staat ein Insolvenzverfahren eröffnet worden ist, leistet, obwohl er an den Verwalter des Insolvenzverfahrens hätte leisten müssen, wird befreit, wenn ihm die Eröffnung des Verfahrens nicht bekannt war.
+(2) Erfolgt die Leistung vor der öffentlichen Bekanntmachung im Staat der Leistung, so wird bis zum Beweis des Gegenteils vermutet, dass dem Leistenden die Eröffnung nicht bekannt war. Erfolgt die Leistung nach der Bekanntmachung, so wird bis zum Beweis des Gegenteils vermutet, dass dem Leistenden die Eröffnung bekannt war. Bei Liquidationsverfahren über Kreditinstitute (§ 243) ist die öffentliche Bekanntmachung nach § 247 maßgebend.
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR40041880","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Zweiter Abschnitt**
+**Österreichische Konkursverfahren**
+**Ausübung von Gläubigerrechten**
+§236. Jeder Gläubiger hat das Recht, seine Forderungen im Konkurs geltend zu machen (§102).
+
+## § 237
+<!-- {"label":"§ 237","id":"NOR40041881","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Auslandsvermögen**
+§237. (1) Die Wirkungen eines in Österreich eröffneten Konkurses erstrecken sich auch auf im Ausland gelegenes Vermögen, es sei denn,
+- 1. der Mittelpunkt der hauptsächlichen Interessen des Schuldners liegt in einem anderen Staat,
+- 2. in diesem Staat wurde ein Insolvenzverfahren eröffnet und
+- 3. in dieses Insolvenzverfahren ist das Auslandsvermögen einbezogen.
+(2) Der Schuldner ist verpflichtet, in Abstimmung mit dem Masseverwalter an der Verwertung ausländischen Vermögens, auf das sich die Konkurswirkungen erstrecken, mitzuwirken.
+(3) Erlangt ein Gläubiger nach Konkurseröffnung durch Verwertung von im Ausland gelegenem Vermögen Befriedigung, so hat er vorbehaltlich der §§222 und 224 das Erlangte abzüglich seiner zur zweckentsprechenden Rechtsverfolgung notwendigen Aufwändungen an die Konkursmasse herauszugeben.
+
+## § 238
+<!-- {"label":"§ 238","id":"NOR40041882","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Vertreter des Masseverwalters**
+§238. Der Masseverwalter kann Personen bestellen, die ihn bei der Konkursabwicklung im Ausland vertreten.
+
+## § 239
+<!-- {"label":"§ 239","id":"NOR40041883","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Koordination**
+§239. (1) Das Konkursgericht oder der Masseverwalter hat dem ausländischen Insolvenzverwalter unverzüglich alle Umstände mitzuteilen, die für die Durchführung des ausländischen Verfahrens Bedeutung haben können.
+(2) Das Konkursgericht oder der Masseverwalter hat dem ausländischen Insolvenzverwalter Gelegenheit zu geben, Vorschläge für die Verwertung oder sonstige Verwendung des inländischen Vermögens zu unterbreiten. Ein Zwangsausgleich ist dem ausländischen Insolvenzverwalter zur Stellungnahme zuzuleiten.
+
+## § 240
+<!-- {"label":"§ 240","id":"NOR40041884","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Dritter Abschnitt**
+**Anerkennung ausländischer Verfahren**
+**Grundsatz**
+§240. (1) Die Wirkungen eines in einem anderen Staat eröffneten Insolvenzverfahrens und die in einem solchen Verfahren ergangenen Entscheidungen werden in Österreich anerkannt, wenn
+- 1. der Mittelpunkt der hauptsächlichen Interessen des Schuldners im anderen Staat liegt und
+- 2. das Insolvenzverfahren in den Grundzügen einem österreichischen vergleichbar ist, insbesondere österreichische Gläubiger wie Gläubiger aus dem Staat der Verfahrenseröffnung behandelt werden.
+(2) Die Anerkennung unterbleibt, soweit
+- 1. in Österreich ein Konkurs- oder Ausgleichsverfahren eröffnet wurde oder einstweilige Vorkehrungen angeordnet wurden oder
+- 2. die Anerkennung zu einem Ergebnis führt, das den Grundwertungen der österreichischen Rechtsordnung offensichtlich widerspricht.
+(3) Ein ausländisches Insolvenzverfahren steht der Eröffnung und Durchführung eines österreichischen Konkurs- oder Ausgleichsverfahrens nicht entgegen.
+(4) Die Bewilligung der Exekution auf Grund von Akten und Urkunden, die
+1.zur Durchführung des Insolvenzverfahrens erforderlich,
+- 2. im anderen Staat vollstreckbar und
+- 3. nach Abs.1 und 2 in Österreich anzuerkennen sind,
+setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 86 EO für vollstreckbar erklärt wurden. Für andere Akte und Urkunden richtet sich die Bewilligung der Exekution nach den §§79 ff EO.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR40041885","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Ausländische Insolvenzverwalter**
+§ 241. (1) Die Insolvenzverwalter und deren Vertreter dürfen in Österreich alle Befugnisse ausüben, die ihnen in dem Staat, in dem das Insolvenzverfahren eröffnet wurde, zustehen.
+(2) Bei der Ausübung ihrer Befugnisse haben sie das österreichische Recht zu beachten, insbesondere hinsichtlich der Art und Weise der Verwertung von Vermögenswerten und der Unterrichtung der Arbeitnehmer. Die Befugnisse umfassen nicht die Anwendung von Zwangsmitteln oder das Recht, über Rechtsstreitigkeiten oder andere Auseinandersetzungen zu befinden.
+(3) Der Insolvenzverwalter hat sich durch eine beglaubigte Abschrift der Entscheidung, durch die er bestellt worden ist, oder durch eine andere von der Behörde oder dem Gericht des Bestellungsstaates ausgestellte Bescheinigung auszuweisen, wobei eine Übersetzung in die deutsche Sprache verlangt werden kann.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR40041886","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Bekanntmachungen und Registereintragungen**
+§242. Auf ausländische Insolvenzverfahren, deren Wirkungen nach §240 anzuerkennen sind, sind die §§218 und 219 entsprechend anzuwenden. Der die Bekanntmachung oder Eintragung begehrende Verwalter hat das Vorliegen der Anerkennungsvoraussetzung nach §240 Abs.1 Z1 durch eine öffentliche Urkunde nachzuweisen. Behauptet der Schuldner, dass die Voraussetzungen für eine Anerkennung nicht gegeben sind, so entscheidet das in §63 bezeichnete Gericht.
+
+## § 244
+<!-- {"label":"§ 244","id":"NOR40041888","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Internationale Zuständigkeit**
+§244. (1) Zur Konkurseröffnung über das Vermögen von im EWR zugelassenen Kreditinstituten oder im EWR zugelassenen Versicherungsunternehmen sind die österreichischen Gerichte nur dann zuständig, wenn die Kreditinstitute gemäß §1 Abs.1 BWG bzw. die Versicherungsunternehmen gemäß §1 Abs.1 VAG in Österreich zugelassen sind.
+(2) Zur Konkurseröffnung über das Vermögen von Kreditinstituten und Versicherungsunternehmen mit Sitz außerhalb des EWR sind die österreichischen Gerichte nur dann zuständig, wenn eine Zweigstelle oder eine Zweigniederlassung in Österreich besteht.
+
+## § 245
+<!-- {"label":"§ 245","id":"NOR40041889","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Koordination**
+§245. Wird sowohl in Österreich der Konkurs als auch in einem anderen EWR-Staat ein Liquidationsverfahren über das Vermögen eines Kreditinstitutes oder Versicherungsunternehmens mit Sitz außerhalb des EWR eröffnet, von dem in beiden EWR-Staaten Zweigstellen oder Zweigniederlassungen bestehen, so haben das österreichische Konkursgericht und der Masseverwalter ihr Vorgehen mit den ausländischen Behörden, Gerichten und Liquidatoren abzustimmen.
+
+## § 246
+<!-- {"label":"§ 246","id":"NOR40041890","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Zustellung des Konkursediktes**
+§246. (1) Eine Ausfertigung des Konkursediktes ist unverzüglich auch der Finanzmarktaufsichtsbehörde (FMA) zuzustellen. Die FMA hat bei einem Konkurs über das Vermögen eines Versicherungsunternehmens unverzüglich die Aufsichtsbehörden (Art.2 lit.h der Richtlinie 2001/17/EG) aller anderen EWR-Staaten, bei einem Konkurs über das Vermögen eines Kreditinstitutes unverzüglich die zuständigen Behörden (Art.2 4. Teilstrich der Richtlinie 2001/24/EG) jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat oder eine Dienstleistung erbringt, von der Konkurseröffnung und den Wirkungen des Konkurses zu unterrichten. Bei einem Konkurs über das Vermögen eines Kreditinstituts mit Sitz außerhalb des EWR sind jedoch nur die zuständigen Behörden jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat, zu verständigen.
+(2) Den bekannten Gläubigern, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen EWR-Staat haben, ist - selbst wenn die Voraussetzungen des §174 Abs.3 vorliegen - eine Ausfertigung des Konkursedikts zuzustellen. Dem Konkursedikt ist eine Belehrung anzuschließen, die in sämtlichen Amtssprachen des EWR mit den Worten “Aufforderung zur Anmeldung einer Forderung. Fristen beachten!” überschrieben sein muss und in der anzugeben ist, ob die bevorrechteten oder dinglich gesicherten Gläubiger ihre Forderungen anmelden müssen. Die Belehrung hat weiters einen Hinweis auf die Insolvenzdatei zu enthalten.
+(3) Ist der Gläubiger Inhaber einer Versicherungsforderung, so hat die Belehrung in der Amtssprache des EWR-Staats zu erfolgen, in dem der Gläubiger seinen gewöhnlichen Aufenthalt, seinen Wohnsitz oder seinen Sitz hat, und auch Angaben zu den allgemeinen Wirkungen des Konkursverfahrens auf die Versicherungsverträge zu enthalten. Insbesondere hat sie den Zeitpunkt anzugeben, ab dem Versicherungsverträge oder -geschäfte keine Rechtswirkung mehr entfalten, und die Rechte und Pflichten des Versicherten in Bezug auf den betreffenden Vertrag bzw. das betreffende Geschäft zu nennen.
+
+## § 247
+<!-- {"label":"§ 247","id":"NOR40041891","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Bekanntmachungen im Ausland**
+§247. Der Masseverwalter hat das Konkursedikt im Amtsblatt der Europäischen Gemeinschaften und bei Konkursen über das Vermögen von Kreditinstituten auch in mindestens jeweils zwei überregionalen Zeitungen jener Staaten bekannt zu machen, in denen das Kreditinstitut eine Zweigstelle hat oder Dienstleistungen erbringt. Bei Konkursen über das Vermögen von Kreditinstituten mit Sitz außerhalb des EWR ist das Konkursedikt nur im Amtsblatt der Europäischen Gemeinschaften bekannt zu machen. Bei Konkursen über das Vermögen von Versicherungsunternehmen ist in der Bekanntmachung darauf hinzuweisen, dass österreichisches Recht anwendbar ist.
+
+## § 248
+<!-- {"label":"§ 248","id":"NOR40041892","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Eintragung in öffentliche Register**
+§248. Der Masseverwalter ist berechtigt, die Eintragung der Konkurseröffnung in das Grundbuch, das Handelsregister und alle sonstigen öffentlichen Register in den übrigen EWR-Staaten zu verlangen.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR40041893","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Sprache der Forderungsanmeldungen**
+§249. Jeder Gläubiger, der seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz in einem anderen EWR-Staat hat, kann seine Forderung in der Amtssprache dieses Staates anmelden und erläutern. In diesem Fall muss die Anmeldung die Überschrift “Anmeldung einer Forderung” in deutscher Sprache tragen. Bei Konkursen über das Vermögen von Kreditinstituten kann vom Gläubiger eine Übersetzung der Anmeldung verlangt werden.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR40041894","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Zweiter Abschnitt**
+**Anerkennung ausländischer Verfahren**
+**Grundsatz**
+§ 250. Die Entscheidung eines EWR-Staats zur Eröffnung eines Verfahrens zur Liquidation eines Kreditinstituts oder eines Versicherungsunternehmens wird in Österreich ohne Rücksicht auf die Voraussetzungen des § 240 anerkannt. Sie ist in Österreich wirksam, sobald die Entscheidung in dem Staat der Verfahrenseröffnung wirksam wird.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR40041895","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Bekanntmachungen und Registereintragungen**
+§ 251. Auf Antrag des Verwalters, des Liquidators oder auf Ersuchen jeder Behörde oder jedes Gerichts des Herkunftsmitgliedstaats ist die Eröffnung eines Liquidationsverfahrens in die Insolvenzdatei, das Grundbuch und das Firmenbuch einzutragen. §§ 218 und 219 sind entsprechend anzuwenden.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
 
