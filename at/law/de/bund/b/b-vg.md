@@ -1643,7 +1643,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017376","since":"1996-11-30","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017377","since":"1997-01-11","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1655,8 +1655,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 2. Art.28 Abs.5, Art.52 Abs.2, die Bezeichnung des früheren Art.52 Abs.2 und 3 als Abs.3 und 4 sowie Art.52b treten mit 1.Oktober 1993 in Kraft.
 - 3. Art.142 Abs.2 lit.i tritt mit 1.Jänner 2001 in Kraft.
 (7) Art.11 Abs.7 und 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.508/1993 tritt mit Ablauf des 31.Dezember 2000 außer Kraft. Am 31.Dezember 2000 vor dem unabhängigen Umweltsenat anhängige Verfahren sind nach der bis 31.Dezember 2000 für die Zuständigkeit geltenden Rechtslage zu Ende zu führen.
-(5) Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.532/1993 tritt mit dem 1.Jänner 1994 in Kraft.
-(Anm.: durch ein Redaktionsversehen wurde der Abs.5 ein zweites Mal vergeben)
+(7a) Art.102 Abs.2 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.2/1997 tritt mit 1.Jänner 1994 in Kraft. Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.532/1993 tritt zugleich außer Kraft.
 (8) Artikel54 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.268/1994 tritt mit 1.April 1994 in Kraft.
 (9) Art.6 Abs.2 und 3, Art.26 Abs.2, Art.41 Abs.2, Art.49b Abs.3 und Art.117 Abs.2 erster Satz in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.504/1994 treten mit 1.Jänner 1995 in Kraft. In den Rechtsvorschriften des Bundes und der Länder wird mit Wirkung vom 1.Jänner 1996 der Begriff „ordentlicher Wohnsitz“ in allen seinen grammatikalischen Formen durch den Begriff „Hauptwohnsitz“ in der jeweils entsprechenden grammatikalischen Form ersetzt, sofern der Begriff „ordentlicher Wohnsitz“ nicht bis zum Ablauf des 31.Dezember 1995 durch den Begriff „Wohnsitz“ ersetzt wird; vom 1.Jänner 1996 an darf der Begriff „ordentlicher Wohnsitz“ in den Rechtsvorschriften des Bundes und der Länder nicht mehr verwendet werden; solange die Landesgesetze nicht vorsehen, daß sich das Wahlrecht zum Landtag oder zum Gemeinderat nach dem Hauptwohnsitz oder nach dem Wohnsitz bestimmt, richtet es sich nach dem odentlichen (Anm.: richtig: ordentlichen) Wohnsitz. Bis zum Vorliegen des Ergebnisses der nächsten Volkszählung nach dem genannten Inkrafttretenszeitpunkt ist für die Verteilung der Zahl der Abgeordneten auf die Wahlkreise (Wahlkörper) und auf die Regionalwahlkreise (Art.26 Abs.2) sowie die Vertretung der Länder im Bundesrat (Art.34) der nach dem Ergebnis der letzten Volkszählung festgestellte ordentliche Wohnsitz dem Hauptwohnsitz gleichzuhalten.
 (10) Art.87 Abs.3 und Art.88a in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.506/1994 treten mit 1.Juli 1994 in Kraft.
@@ -1670,6 +1669,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (12) Art.59a, Art.59b und Art.95 Abs.4 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.392/1996 treten mit 1.August 1996 in Kraft. Bis zur Erlassung von landesgesetzlichen Vorschriften in Ausführung des Art.59a und des Art.95 Abs.4 gelten die entsprechenden bundesgesetzlichen Vorschriften in den betreffenden Ländern sinngemäß, sofern die Länder nicht bereits Regelungen im Sinne des Art.59a und des Art.95 Abs.4 erlassen haben.
 (13) Art.23e Abs.6 und Art.28 Abs.5 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.437/1996 treten mit 15.September 1996 in Kraft.
 (12) (Anm.: richtig: (14)) Art.49 und Art.49a Abs.1 und 3 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.659/1996 treten mit 1.Jänner 1997 in Kraft.
+(15) Art.55 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.2/1997 tritt mit 1.Jänner 1997 in Kraft. Zugleich tritt Art.54 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
