@@ -13,9 +13,9 @@ language_status: "official"
 # Verordnung über die Sitzungsgelder der Volksgruppenbeiräte
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12009355","since":"1979-07-25"} -->
+<!-- {"label":"§ 1","id":"NOR40025539","since":"2002-01-01","amended_by":"BGBl. II Nr. 467/2001"} -->
 
-§ 1. Die Mitglieder eines Volksgruppenbeirates haben für jeden Tag der Teilnahme an einer Sitzung des Volksgruppenbeirates Anspruch auf ein Sitzungsgeld in der Höhe von 300 S.
+§ 1. Die Mitglieder eines Volksgruppenbeirates haben für jeden Tag der Teilnahme an einer Sitzung des Volksgruppenbeirates Anspruch auf ein Sitzungsgeld in der Höhe von 21,80 €.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12009356","since":"1979-07-25"} -->
