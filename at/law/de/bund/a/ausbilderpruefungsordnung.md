@@ -175,11 +175,12 @@ Entschädigung der Mitglieder der Prüfungskommission
 (2) Der Leiter der Prüfungsstelle (Meisterprüfungsstelle) oder der Landeshauptmann hat der Lehrlingsstelle sowie der Kammer für Arbeiter und Angestellte den Namen, das Geburtsdatum, die Adresse sowie das den Gegenstand der Befähigungsprüfung bildende Gewerbe jener Personen bekanntzugeben, die den Prüfungsteil Ausbilderprüfung im Rahmen einer Meisterprüfung oder einer Prüfung im Sinne des § 22 Abs. 1 Z 3 GewO 1994 erfolgreich abgelegt haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12087033","since":"1996-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40025168","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Schlußbestimmungen
+**Schlußbestimmungen**
 § 16. (1) Diese Verordnung tritt mit 1. Jänner 1996 in Kraft.
 (2) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über die Durchführung der Ausbilderprüfung, BGBl. Nr. 433/1978, in der Fassung der Verordnung BGBl. Nr. 353/ 1989 tritt mit Ablauf des 31. Dezember 1995 außer Kraft.
+(3) Die §§ 5 Abs. 1 und 6 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 490/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12087034","since":"1996-01-01"} -->

@@ -160,8 +160,9 @@ Entschädigung der Mitglieder der Prüfungskommission
 (4) Die Lehrlingsstelle hat die Auszahlung der Entschädigungen an die Mitglieder der Prüfungskommission ohne unnötigen Aufschub zu veranlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12086859","since":"1996-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40025160","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Schlußbestimmungen
+**Schlußbestimmungen**
 § 14. (1) Diese Verordnung tritt mit 1. Jänner 1996 in Kraft.
 (2) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über die Durchführung von Lehrabschlußprüfungen, BGBl. Nr. 170/1974, in der Fassung der Verordnungen BGBl. Nr. 432/1978 und BGBl. Nr. 35/1980 tritt mit Ablauf des 31. Dezember 1995 außer Kraft.
+(3) § 12 Abs. 1 und § 13 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 490/2001 treten am 1. Jänner 2002 in Kraft.
