@@ -678,10 +678,9 @@ verlangen.
 (6) Die in der Prüfung getroffenen Feststellungen sind schriftlich festzuhalten. Der Pensionskasse ist Gelegenheit zur Stellungnahme zu geben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12076937","since":"1990-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR40053536","since":"2004-08-01","amended_by":"BGBl. I Nr. 70/2004"} -->
 
-**Staatskommissär**
-§ 34. Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes bei jeder Pensionskasse einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 KWG ist mit Ausnahme von Abs. 1 erster Satz anzuwenden.
+§ 34. Der Bundesminister für Finanzen hat bei jeder Pensionskasse einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die Staatskommissäre und deren Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG sind anzuwenden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40043827","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
