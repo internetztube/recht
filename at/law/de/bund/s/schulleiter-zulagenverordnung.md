@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die der Aufsicht des Bundesministers für Unterricht und Kunst unterstehenden Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12099611","since":"1981-09-01","amended_by":"BGBl. Nr. 309/1981"} -->
+<!-- {"label":"§ 2","id":"NOR12101872","since":"1983-09-01","amended_by":"BGBl. Nr. 509/1985"} -->
 
 § 2. (1) Gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 werden zugewiesen:
 ---------------------------------------------------------------------
@@ -52,81 +52,275 @@ der Dienstzulagengruppe
 ------------------------------------------------
 I II III IV V
 ---------------------------------------------------------------------
-4. Pädagogische für mehr als mehr als mehr als mehr als 2000
-Institute, 5000 4000 3000 2000 oder
-Religions- weniger
-pädagogische
+4. Reli- für mehr als mehr als mehr als mehr als 2 000
+gions- 5 000 4 000 3 000 2 000 oder
+pädago- weniger
+gische
 Institute
-Lehrer an allgemeinbildenden Pflichtschulen im
-Betreuungsbereich des betreffenden Pädagogi-
-schen Institutes bzw. Religionslehrer im
-Betreuungsbereich des betreffenden
-Religionspädagogischen Institutes
+Religionslehrer im Betreuungsbereich des
+betreffenden Religionspädagogischen Institutes
+(einschließlich der Absolventen der
+fachtheologischen und selbständigen
+religionspädagogischen Studienrichtungen, die am
+betreffenden Religionspädagogischen Institut in
+einer der Einführung in das praktische Lehramt
+gemäß der Verordnung BGBl. Nr. 271/1937
+entsprechenden Weise vorbereitet werden).
 ---------------------------------------------------------------------
 ---------------------------------------------------------------------
 der Dienstzulagengruppe
 ------------------------------------------------
 I II III IV V
 ---------------------------------------------------------------------
-5. Berufs- für mehr als mehr als mehr als mehr als 1000
-pädagogische 2500 2000 1500 1000 oder
-Institute weniger
-Lehrer an berufsbildenden Schulen im Betreu-
-ungsbereich des betreffenden Berufspädagogischen
-Institutes
----------------------------------------------------------------------
-6. Mittlere mit mehr als 9 bis 12 8 Klassen 4 bis 7 1 bis 3
+5. Mittlere mit mehr als 9 bis 12 8 Klassen 4 bis 7 1 bis 3
 und höhere 12 Klassen Klassen Klassen
 Schulen Klassen
 ---------------------------------------------------------------------
-7. Berufs- mit mehr als 7 bis 10 4 bis 6 - 1 bis 3
+6. Berufs- mit mehr als 7 bis 10 4 bis 6 - 1 bis 3
 schulen 10 Klassen Klassen Klassen
 ---------------------------------------------------------------------
----------------------------------------------------------------------
-der Dienstzulagengruppe
-------------------------------------------------
-I II III IV V
----------------------------------------------------------------------
-8. Als mit mehr als 4 Klassen 3 Klassen 2 -
+7. Als mit mehr als 4 Klassen 3 Klassen 2 -
 selbständige 4 Klassen Klassen
 Schulen ge-
 führte Poly-
 technische
 Lehrgänge
 ---------------------------------------------------------------------
-9. Haupt- mit mehr als 4 Klassen 3 Klassen 2 1
-schulen 4 Klassen Klassen Klasse
----------------------------------------------------------------------
-10. Sonder- mit mehr als 4 Klassen 3 Klassen 2 1
-schulen 4 Klassen Klassen Klasse
-oder 1 unge-
-Klasse teilt
-geteilt
 ---------------------------------------------------------------------
 der Dienstzulagengruppe
 ------------------------------------------------
 I II III IV V
 ---------------------------------------------------------------------
-11. Volks- mit mehr als 4 Klassen 3 Klassen 2 1
+8. Haupt- mit mehr als 4 Klassen 3 Klassen 2 1
+schulen 4 Klassen Klassen Klasse
+---------------------------------------------------------------------
+9. Sonder- mit mehr als 4 Klassen 3 Klassen 2 1
 schulen 4 Klassen Klassen Klasse
 oder 1 unge-
 Klasse teilt
 geteilt
 ---------------------------------------------------------------------
-12. Bundes- mit mehr als 9 bis 12 4 bis 8 1 bis 3 -
+10. Volks- mit mehr als 4 Klassen 3 Klassen 2 1
+schulen 4 Klassen Klassen Klasse
+oder 1 unge-
+Klasse teilt
+geteilt
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+der Dienstzulagengruppe
+------------------------------------------------
+I II III IV V
+---------------------------------------------------------------------
+11. Bundes- mit mehr als 9 bis 12 4 bis 8 1 bis 3 -
 konvikte 12 Er- Er- Er- Er-
 ziehungs- ziehungs- ziehungs-ziehungs-
 gruppen gruppen gruppen gruppen
 ---------------------------------------------------------------------
 (2) An den Berufspädagogischen Akademien erhöhen sich die im Abs. 1 Z 2 genannten Zahlen der Studierenden für jeden zusätzlich zu einem Abteilungsvorstand hinzukommenden Abteilungsvorstand um 50, in der Dienstzulagengruppe I höchstens auf 400, in der Dienstzulagengruppe II höchstens auf 300 und in den Dienstzulagengruppen III und IV höchstens auf 200 Studierende.
-(3) Die Zentrallehranstalten gemäß § 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, werden der Dienstzulagengruppe I zugewiesen.
+(3) Ferner werden gemäß § 57 Abs. 1 und 9 des Gehaltsgesetzes 1956 die Pädagogischen Institute und deren Abteilungen den Dienstzulagengruppen wie folgt zugewiesen:
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für
+Burgenland I IV V 1) V - 1)
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für Kärnten I I V IV III
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für
+Niederösterreich I I IV II I
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für
+Oberösterreich I I IV III I
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für
+Salzburg I II III 1) IV - 1)
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für
+Steiermark I I IV II II
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Landes Tirol I I V IV III
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für
+Vorarlberg IV - 2) - 2) - 3) - 3)
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Landes Vorarlberg III - 3) - 3) - 2) - 2)
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut des
+Bundes für Wien I - 2) IV - 2) I
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Abteilungs- Abteilungs- Abteilungs-Abteilungs-
+leiter für leiter für leiter für leiter für
+die Abtei- die Abtei- die Abtei- die Abtei-
+lung für lung für lung für lung für
+Leiter Lehrer an Lehrer an Lehrer an Lehrer an
+allgemein- Berufs- allgemein- berufs-
+bildenden schulen bildenden bildenden
+Pflicht- höheren Schulen
+schulen Schulen (ausgenom-
+men Berufs-
+schulen)
+---------------------------------------------------------------------
+Pädagogisches
+Institut der
+Stadt Wien I I - 2) I - 2)
+---------------------------------------------------------------------
+- 1) Der Abteilungsleiter ist mit der Leitung der beiden Abteilungen für Lehrer an berufsbildenden Schulen betraut.
+- 2) An den betreffenden Instituten werden diese Abteilungen nicht geführt.
+- 3) Der für diese Abteilungen betraute Abteilungsleiter ist auch Leiter des Pädagogischen Institutes.
 (4) Ferner werden gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 zugewiesen:
 - a) die Bundesanstalt für Leibeserziehung in Wien der Dienstzulagengruppe I,
 - b) die Bundesanstalt für Leibeserziehung in Graz sowie die Bundesanstalt für Leibeserziehung in Innsbruck der Dienstzulagengruppe III,
 - c) die Bundesanstalt für Leibeserziehung in Linz der Dienstzulagengruppe V.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12098107","since":"1976-09-01","amended_by":"BGBl. Nr. 503/1977"} -->
+<!-- {"label":"§ 3","id":"NOR12101873","since":"1983-09-01","amended_by":"BGBl. Nr. 509/1985"} -->
 
 § 3. (1) Die Dienstzulage der Dienstzulagengruppe I wird für die Leiter folgender Schulen gemäß § 57 Abs. 6 des Gehaltsgesetzes 1956 erhöht:
 ---------------------------------------------------------------------
@@ -141,51 +335,43 @@ Akademien
 pädagogische dierenden Studierenden
 Akademien
 ---------------------------------------------------------------------
----------------------------------------------------------------------
 um 7.5 vH um 15 vH
 ---------------------------------------------------------------------
 3. Akademien für mit mehr als 500 Stu- mit mehr als 700
 Sozialarbeit dierenden Studierenden
 ---------------------------------------------------------------------
-4. Pädagogische für mehr als 8750 für mehr als 12 500
-Institute,
-Religions-
-pädagogische
-Institute Lehrer an allgemeinbildenden Pflichtschulen
-im Betreuungsbereich des betreffenden
-Pädagogischen Institutes bzw. Religionslehrer
-im Betreuungsbereich des betreffenden
-Religionspädagogischen Institutes
----------------------------------------------------------------------
+4. Religionspädago- 8 750 12 500
+gische Institute
+Religionslehrer im Betreuungsbereich des
+betreffenden Religionspädagogischen Institutes
+(einschließlich der Absolventen der
+fachtheologischen und selbständigen
+religionspädagogischen Studienrichtungen, die
+am betreffenden Religionspädagogischen
+Institut in einer der Einführung in das
+praktische Lehramt gemäß der Verordnung BGBl.
+Nr. 271/1937 entsprechenden Weise vorbereitet
+werden).
 ---------------------------------------------------------------------
 um 7.5 vH um 15 vH
 ---------------------------------------------------------------------
-5. Berufs- für mehr als 4375 für mehr als 6250
-pädagogische
-Institute Lehrer an berufsbildenden Schulen im Be-
-treuungsbereich des betreffenden Berufs-
-pädagogischen Institutes
----------------------------------------------------------------------
-6. Mittlere und mit mehr als 22 mit mehr als 30
+5. Mittlere und mit mehr als 22 mit mehr als 30
 höhere Schulen Klassen Klassen
 ---------------------------------------------------------------------
-7. Berufsschulen mit mehr als 35 mit mehr als 50
+6. Berufsschulen mit mehr als 35 mit mehr als 50
 Klassen Klassen
 ---------------------------------------------------------------------
----------------------------------------------------------------------
-um 7.5 vH um 15 vH
----------------------------------------------------------------------
-8. Haupt- und Sonder- mit mehr als 16 mit mehr als 20
+7. Haupt- und Sonder- mit mehr als 16 mit mehr als 20
 schulen sowie als Klassen Klassen
 selbständige
 Schulen geführte
 Polytechnische
 Lehrgänge
 ---------------------------------------------------------------------
-9. Volksschulen mit mehr als 16 mit mehr als 20
+8. Volksschulen mit mehr als 16 mit mehr als 20
 Klassen Klassen
 ---------------------------------------------------------------------
-(2) Die Dienstzulage für die Leiter der im § 2 Abs. 3 genannten Schulen wird um 15 vH erhöht.
+(2) Die Dienstzulage der Leiter der Pädagogischen Institute des Bundes für Niederösterreich, für Oberösterreich und für Steiermark sowie des Pädagogischen Institutes der Stadt Wien wird um 15 vH, die Dienstzulage der Leiter der Pädagogischen Institute des Bundes für Kärnten, für Salzburg und für Tirol wird um 7,5 vH, die Dienstzulage des Abteilungsleiters für die Abteilung für Lehrer an allgemeinbildenden Pflichtschulen am Pädagogischen Institut des Bundes für Oberösterreich wird um 15 vH und die Dienstzulage der Abteilungsleiter für die Abteilung für Lehrer an allgemeinbildenden Pflichtschulen an den Pädagogischen Instituten des Bundes für Niederösterreich und für Steiermark sowie am Pädagogischen Institut der Stadt Wien wird um 7,5 vH erhöht.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12099612","since":"1981-09-01","amended_by":"BGBl. Nr. 309/1981"} -->
