@@ -147,7 +147,11 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefaßt, der 8,3 v. H. des ruhegenußfähigen Monatsbezuges, höchstens jedoch 892 S beträgt.
 (4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des dem ruhegenußfähigen Monatsbezug entsprechenden Nebengebührendurchschnittssatzes.
 (5) Die Höhe der Nebengebührenzulage zum Ruhegenuß ergibt sich aus der Multiplikation der Bemessungsgrundlage nach Abs. 4 mit dem der Ruhegenußbemessung zugrunde liegenden Hundertsatz.
-(6) Die Nebengebührenzulage zum Versorgungsgenuß beträgt für die Witwe 60 v. H., für eine Halbwaise 12 v. H. und für eine Vollwaise 30 v. H. der Nebengebührenzulage zum Ruhegenuß.
+(6) Die Nebengebührenzulage zum Versorgungsgenuß beträgt:
+- 1. für den überlebenden Ehegatten den gemäß § 17a dieses Bundesgesetzes in Verbindung mit § 15a Abs. 3 des Pensionsgesetzes 1965 ermittelten Hundertsatz,
+- 2. für jede Halbwaise 24% und
+- 3. für jede Vollwaise 36%
+der Nebengebührenzulage zum Ruhegenuß.
 (7) Der im Abs. 3 angeführte Höchstbetrag ändert sich jeweils um den Hundertsatz, um den sich bei den Beamten des Dienststandes der Allgemeinen Verwaltung der Gehalt der Gehaltsstufe 2 der Dienstklasse V zuzüglich einer allfälligen Teuerungszulage ändert.
 
 ## § 7
@@ -232,6 +236,14 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 
 **Allgemeine Pensionsvorschriften.**
 § 17. Sofern dieses Bundesgesetz nichts anderes bestimmt, sind die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils geltenden bundesgesetzlichen Vorschriften sinngemäß anzuwenden.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12110034","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+
+**Witwen- und Witwerversorgungsgenuß**
+§ 17a. Die §§ 15 bis 15d des Pensionsgesetzes 1965 sind – soweit sie einen Bediensteten oder ehemaligen Bediensteten der Bundestheater betreffen – mit folgenden Abweichungen anzuwenden:
+- 1. Die Bestimmungen über die Ruhegenußzulage, die Versorgungsgenußzulage und die Aktivzulage sind nicht anzuwenden.
+- 2. Bei der Ermittlung jener Teile der Berechnungsgrundlagen, die den für Bundesbeamte festgehaltenen Nebengebührenwerten entsprechen, sind die Bestimmungen über die Nebengebührendurchschnittssätze anzuwenden.
 
 ## § 17b
 <!-- {"label":"§ 17b","id":"NOR12107235","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
