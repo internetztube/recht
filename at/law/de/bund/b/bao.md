@@ -2450,3 +2450,12 @@ Die Bestimmungen des Art. I sind ab 1. Jänner 1977 anzuwenden.
 - 21. § 315 Abs. 2 BAO in der Fassung vor diesem Bundesgesetz ist noch auf alle Fälle weiterhin anzuwenden, in denen der für die Untersuchung Anlaß gebende Antrag (§ 314 Z 5 BAO) vor dem Inkrafttreten des Art. I Z 141 eingebracht wurde.
 - 22. Wird eine Vormerkung zum Erwerb des Eigentums, deren Eintragung vor dem Inkrafttreten des Art. IV beantragt worden ist, in der Folge gerechtfertigt, so ist hiefür die Gebühr nach Tarifpost 11 lit. b
 Z. 1b Gerichts- und Justizverwaltungsgebührengesetz 1962 nicht zu entrichten.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12160646","since":"1991-12-31"} -->
+
+**Artikel XII**
+**Verschiebung der Personenstands- und Betriebsaufnahme**
+**(Anm.: aus BGBl. Nr. 695/1991, zu § 117 Abs. 1, BGBl. Nr. 194/1961)**
+- 1. Die gemäß § 117 Abs. 1 der Bundesabgabenordnung im Kalenderjahr 1992 durchzuführende Personenstands- und Betriebsaufnahme verschiebt sich um ein Jahr.
+(Anm.: Z 2 Vollziehungsklausel)
