@@ -582,16 +582,6 @@ Für Markierungsbestecke sind die Angaben gemäß Z 2 bis 5 für den markierten 
 **Verordnungsermächtigung**
 § 20. Der Bundeskanzler hat unter Bedachtnahme auf die Erfordernisse einer eingehenden und raschen Prüfung des Antrages und der Zulassungsunterlagen durch Verordnung nähere Bestimmungen über die Anträge und Mitteilungen gemäß §§ 11a, 13 und 24 sowie über Inhalt, Umfang, Form, Beschaffenheit und Vorlage der Muster und Unterlagen gemäß §§ 15 bis 18 und 24 zu erlassen.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR12137115","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
-
-**Entscheidung über Anträge**
-§ 21. (1) Unter Bedachtnahme auf die Erfordernisse einer umgehenden und raschen Prüfung eines Antrages auf Zulassung einer Arzneispezialität hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz ohne unnötigen Aufschub, spätestens aber
-- 1. vier Monate nach Einlangen des Antrages die Partei aufzufordern, die Zulassungsunterlagen zu ergänzen, wenn diese formal unvollständig sind, und
-- 2. zwei Jahre nach Einlangen des Antrages den Bescheid zu erlassen.
-(2) Die Mitteilung des Ergebnisses des Ermittlungsverfahrens an den Antragsteller und der Auftrag zur Verbesserung des Antrages oder der Zulassungsunterlagen hemmen die Frist gemäß Abs. 1 Z 2 bis zum Einlangen der Stellungnahme des Antragstellers oder der Verbesserung.
-(3) Die Fristen des Abs. 1 gelten nicht für die Zulassung von Arzneispezialitäten im Sinne der §§ 15b, 17a, 17b, 18b und 18c. Über einen Antrag gemäß § 18b ist innerhalb von 120 Tagen nach Einlangen der Zulassungsunterlagen in der letzten jener Vertragsparteien, in denen die Zulassung der jeweiligen Arzneispezialität beantragt worden ist, zu entscheiden. Über einen Antrag gemäß § 18c ist innerhalb von 30 Tagen nach Einlangen der Stellungnahme der jeweils zu befassenden, in den in Anhang II zum EWR-Abkommen enthaltenen Richtlinien 75/319/EWG und 81/851/EWG vorgesehenen Ausschüsse zu entscheiden.
-
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12137116","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
 
