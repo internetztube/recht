@@ -316,6 +316,14 @@ language_status: "official"
 **Verordnungsermächtigung**
 § 39. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung die Anlage zu § 1 anzupassen, wenn sich der Kreis oder die Bezeichnungen der angeführten Berufe oder der Kreis der Mitgliedstaaten der Europäischen Union oder der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ändern.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40052546","since":"2004-06-22"} -->
+
+**Artikel II**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 59/2004, zu § 26 und Anlage 1, BGBl. I Nr. 27/2000)**
+Durch Artikel I (Änderung des § 26 sowie der Anlage zu § 1 des Bundesgesetzes über den freien Dienstleistungsverkehr und die Niederlassung von europäischen Rechtsanwälten in Österreich) werden die Richtlinien 98/5/EG und 77/249/EWG des Europäischen Parlaments und des Rates in der Fassung des Beitrittsvertrages zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten mit der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik umgesetzt.
+
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021397","since":"2002-01-01"} -->
 
