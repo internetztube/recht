@@ -1,0 +1,48 @@
+---
+title: "Klubfinanzierungsgesetz 1985"
+short: "KlubFG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 156/1985"
+source_id: "10000815"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Klubfinanzierungsgesetz 1985
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12011366","since":"1985-05-01"} -->
+
+§ 1. Zur Erfüllung ihrer parlamentarischen Aufgaben haben die parlamentarischen Klubs der Abgeordneten zum Nationalrat und Mitglieder des Bundesrates Anspruch auf einen Beitrag zur Deckung der ihnen daraus erwachsenden Kosten.
+(BGBl. Nr. 356/1982, Art. II Z 2)
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12011367","since":"1985-05-01"} -->
+
+§ 2. (1) Dieser Beitrag hat dem Jahresbruttobezug von vier Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20, einschließlich der Sonderzahlungen und von vier Vertragsbediensteten des Bundes der Entlohnungsgruppe d, Entlohnungsstufe 21, einschließlich der Sonderzahlungen zu entsprechen.
+(2) Außerdem gebührt jedem Klub im Sinne des § 7 des Geschäftsordnungsgesetzes 1975 für je angefangene zehn Abgeordnete ein Beitrag in der Höhe des Jahresbruttobezuges von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20. (BGBl. Nr. 551/1980, Art. I Z 2)
+(BGBl. Nr. 6/1971, Art. I)
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12011368","since":"1985-05-01"} -->
+
+§ 3. Jedem Klub gebührt weiters für je angefangene zehn Mitglieder des Bundesrates ein Beitrag in der Höhe des Jahresbruttobezuges von einem Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
+(BGBl. Nr. 356/1982, Art. I Z 3)
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12011369","since":"1985-05-01"} -->
+
+§ 4. (1) Für Zwecke der Öffentlichkeitsarbeit gebührt jedem Klub eine Zuwendung in Höhe
+von 90 vH des Beitrages nach § 2. (BGBl. Nr. 551/1980, Art. I Z 3)
+(2) Als Öffentlichkeitsarbeit der Klubs gilt insbesondere:
+- 1. Briefe und Rundschreiben der Abgeordneten an die Wähler ihres Wahlkreises;
+- 2. Druckwerke und Broschüren, mit denen die Abgeordneten oder die parlamentarischen Fraktionen über ihre parlamentarische Tätigkeit berichten;
+- 3. Enqueten und Veranstaltungen, in denen die Öffentlichkeit über die parlamentarische Arbeit unterrichtet wird.
+(BGBl. Nr. 50/1967, Art. I Z 1)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12011370","since":"1985-05-01"} -->
+
+§ 6. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht dem Präsidenten des Nationalrates obliegt, der Bundesminister für Finanzen betraut.
