@@ -186,6 +186,12 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 § 31d. Abweichend von § 31 Abs. 4 leistet der Bund für das Geschäftsjahr 1995 einen Beitrag, der sich aus dem nach § 31 Abs. 4 zu ermittelnden Betrag vermindert um 150 Millionen Schilling ergibt.
 
+## § 31e
+<!-- {"label":"§ 31e","id":"NOR40006046","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger**
+§ 31e. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40006047","since":"1979-01-01"} -->
 
