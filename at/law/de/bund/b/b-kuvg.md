@@ -292,6 +292,14 @@ gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
 **Entstehen der Leistungsansprüche**
 § 31. Die Ansprüche auf die Leistungen nach diesem Bundesgesetz entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12095502","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Anfall der Leistungen**
+§ 32. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 31) an.
+(2) Nach dem Tode des Empfängers einer Versehrtenrente fallen Hinterbliebenenrenten mit dem Tag an, der auf den Tod des Rentenempfängers folgt.
+(3) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt, noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallsanzeige innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallsanzeige bei der Versicherungsanstalt als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12095503","since":"1967-07-01"} -->
 
@@ -361,6 +369,12 @@ gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
 § 40. (1) Sind die Voraussetzungen des Anspruches auf eine laufende Leistung aus der Unfallversicherung nicht mehr vorhanden, so ist die Leistung zu entziehen, sofern nicht der Anspruch gemäß § 41 ohne weiteres Verfahren erlischt.
 (2) Die Leistung kann ferner auf Zeit ganz oder teilweise entzogen werden, wenn sich der Anspruchsberechtigte nach Hinweis auf diese Folgen einer Nachuntersuchung oder Beobachtung entzieht. Bei der Festsetzung des zeitlichen Ausmaßes sowie des Umfanges der Entziehung ist auf die Familien-, Einkommens- und Vermögensverhältnisse des Anspruchsberechtigten und auf den Aufwand, der der Versicherungsanstalt aus der Verweigerung der Nachuntersuchung oder der Beobachtung erwächst, Bedacht zu nehmen.
 (3) Die Entziehung der Leistung wird mit Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12095511","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Erlöschen von Leistungsansprüchen**
+§ 41. Der Anspruch auf eine laufende Leistung aus der Unfallversicherung erlischt ohne weiteres Verfahren mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der (des) rentenberechtigten Witwe (Witwers), mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten und Kinderzuschüssen sowie nach Ablauf der Dauer, für die eine Rente zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente und des Kinderzuschusses, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095512","since":"1967-07-01"} -->
