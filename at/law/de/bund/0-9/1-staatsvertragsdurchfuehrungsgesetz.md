@@ -62,6 +62,11 @@ language_status: "official"
 § 7. (1) Für Verbindlichkeiten, die zu den auf Grund des Staatsvertrages in das Eigentum der Republik Österreich übergegangenen Vermögenswerten gehören und nicht Verbindlichkeiten des Deutschen Reiches oder seiner Einrichtungen sind, haftet die Republik Österreich mit dem Vermögenswert (§ 1 Abs. 1), zu dem die Verbindlichkeit gehört (Sondervermögen). Das gesamte aus dem ehemaligen Eigentum einer deutschen physischen oder juristischen Person in das Eigentum der Republik Österreich übergegangene Vermögen ist als ein Sondervermögen anzusehen.
 (2) Bis zum 31. Dezember 1956 können Ansprüche aus Verbindlichkeiten gemäß Abs. 1 gegen die Republik Österreich weder bei einer inländischen Behörde geltend gemacht noch im Inland vollstreckt werden; die Zeit vom Inkrafttreten dieses Bundesgesetzes bis zum 31. Dezember 1956 wird in die Verjährungs- oder Ausschlußfristen nicht eingerechnet. Soweit aber für die in das Eigentum der Republik Österreich übergegangenen Vermögenswerte ein öffentlicher Verwalter bestellt ist, ist die Geltendmachung und Vollstreckung zulässig.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12005504","since":"1957-02-05","amended_by":"BGBl. Nr. 32/1957"} -->
+
+§ 7a. Ist für in das Eigentum der Republik Österreich übergegangene Vermögenswerte ein öffentlicher Verwalter bestellt, so obliegt diesem die ausschließliche Vertretung nach außen (§ 6 Abs. 1 Verwaltergesetz 1952, BGBl. Nr. 100/1953). Hiedurch werden die Bestimmungen des Abschnittes III nicht berührt.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12005505","since":"1956-07-31"} -->
 
@@ -86,16 +91,17 @@ language_status: "official"
 (2) Der Republik Österreich ist zu Handen der Finanzprokuratur zuzustellen; gleichzeitig ist die nach § 10 Abs. 1 zuständige Dienststelle durch Übermittlung einer Beschlußausfertigung zu verständigen. An das Deutsche Reich, seine Einrichtungen oder an eine der Vier Mächte ist nicht zuzustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40268424","since":"1956-07-31"} -->
+<!-- {"label":"§ 12","id":"NOR12005509","since":"1957-02-05","amended_by":"BGBl. Nr. 32/1957"} -->
 
 **Übereignung an Personen österreichischer Staatsbürgerschaft.**
 § 12. (1) Aus dem ehemaligen Eigentum einer deutschen physischen Person in das Eigentum der Republik Österreich übergegangene Vermögenswerte gelten als am Tage des Inkrafttretens des Staatsvertrages dieser physischen Person übereignet, wenn sie spätestens am 27. Juli 1955 die österreichische Staatsbürgerschaft erworben hat.
 (2) Abs. 1 gilt sinngemäß für den Erbfall nach einer vor dem 27. Juli 1955 verstorbenen deutschen Person, wenn der Erbe spätestens an diesem Stichtag die österreichische Staatsbürgerschaft erworben hat. Diese Bestimmung ist auf den Vermächtnisnehmer sinngemäß anzuwenden.
 (3) Die Haftung für Verbindlichkeiten, die zu einem gemäß Abs. 1 oder 2 übereigneten Vermögenswert gehören, trifft ausschließlich die Person, der diese Vermögenswerte übereignet sind.
 (4) Die Republik Österreich haftet nicht für Verluste und Schäden an Vermögenswerten, die gemäß Abs. 1 oder 2 übereignet sind.
+(5) Die Bestimmungen des § 2 Abs. 1 und des § 9 Abs. 2 des Ersten Verstaatlichungs-Entschädigungsgesetzes, BGBl. Nr. 189/1954, gelten nicht für Personen, die spätestens am 27. Juli 1955 die österreichische Staatsbürgerschaft erworben haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40268425","since":"1956-07-31"} -->
+<!-- {"label":"§ 13","id":"NOR12005510","since":"1957-02-05","amended_by":"BGBl. Nr. 32/1957"} -->
 
 **Feststellungsbeschluß.**
 § 13. (1) Wer behauptet, Eigentümer von Vermögenswerten zu sein, kann, wenn diese Vermögenswerte unter öffentlicher Verwaltung oder Aufsicht stehen, die Feststellung beantragen, daß sie nicht auf Grund des Staatsvertrages in das Eigentum der Republik Österreich übergegangen sind oder daß sie gemäß § 12 übereignet sind.
@@ -103,6 +109,7 @@ language_status: "official"
 (3) Einem Feststellungsantrag gemäß Abs. 1 oder 2 ist vom Gericht nur stattzugeben, wenn der Antragsteller hinsichtlich der im Feststellungsantrag bezeichneten Vermögenswerte nachweist,
 - 1. daß der am 8. Mai 1945 als Eigentümer Berechtigte weder das Deutsche Reich noch eine seiner Einrichtungen noch eine deutsche physische oder juristische Person gewesen ist oder
 - 2. daß eine Übereignung gemäß § 12 vorliegt.
+(4) Zur Antragstellung ist nicht berechtigt, wer seinen Anspruch auf eine infolge einer konfiskatorischen Maßnahme in Österreich nicht anerkannte Rechtsnachfolge gründet.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12005511","since":"1956-07-31"} -->
@@ -282,11 +289,11 @@ language_status: "official"
 § 35. In einem Erkenntnis, in welchem dem Antragsteller Kostenersatz zuerkannt wird, ist die Republik Österreich zu verpflichten, dem Antragsteller jene Kosten zu ersetzen, die ihm ausschließlich durch verfahrensrechtliche Handlungen der Finanzprokuratur entstanden sind.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40268431","since":"1956-07-31"} -->
+<!-- {"label":"§ 36","id":"NOR12005533","since":"1957-02-05","amended_by":"BGBl. Nr. 32/1957"} -->
 
 § 36. (1) Der Exekution von Rückstellungs- und Rückgabeerkenntnissen, die gegen eine deutsche physische oder juristische Person (§ 2) vor dem 27. Juli 1955 rechtskräftig geworden sind, stehen die Bestimmungen des Staatsvertrages nicht entgegen, insoweit sich die Exekution gegen den im Erkenntnis bezeichneten Antragsgegner und auf die zurückzustellenden Vermögenswerte richtet; das gleiche gilt für Rückstellungserkenntnisse, die auf Grund eines zwischen dem 27. Juli 1955 und dem Inkrafttreten dieses Bundesgesetzes ergangenen Erkenntnisses der Obersten Rückstellungs- oder Rückgabekommission rechtskräftig geworden sind oder die nach dem Inkrafttreten dieses Bundesgesetzes ergehen, sowie für Rückstellungs- und Rückgabevergleiche, die im Wege oder von einer zuständigen österreichischen Dienststelle als Maßnahme, betreffend das ehemalige Deutsche Eigentum, genehmigt wurden. Wurde der Antragsgegner zu einer Leistung gemäß § 23 Abs. 3 des Dritten Rückstellungsgesetzes verhalten, dann ist die Exekution auf das entzogene, aber wegen wirtschaftlicher Umgestaltung nicht zurückzustellende Vermögen zulässig.
 (2) Die Finanzprokuratur kann gegen Rückstellungs- und Rückgabeerkentnisse erster oder zweiter Instanz, die gegen eine deutsche physische oder juristische Person (§ 2) zwischen dem 27. Juli 1955 und dem Inkrafttreten dieses Bundesgesetzes ergangen sind, innerhalb eines Monates von dem Tage an gerechnet, an dem ihr nach Inkrafttreten dieses Bundesgesetzes das Erkenntnis vorgelegt wurde, nach den Bestimmungen des Dritten Rückstellungsgesetzes, gegebenenfalls des Ersten Rückgabegesetzes, Beschwerde erheben. Die Beschwerde ist mit einem Antrag gemäß § 33 Abs. 2 zu verbinden. Sie ist erst nach Rechtskraft des Beschlusses nach § 33 Abs. 2 der Beschwerdeinstanz vorzulegen. Falls die Finanzprokuratur der Exekutionsführung urkundlich zustimmt oder die Beschwerde unterlassen hat, findet Abs. 1 Anwendung.
-(3) § 31 Abs. 2 findet Anwendung.
+(3) § 32 Abs. 2 findet Anwendung.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12005534","since":"1956-07-31"} -->
@@ -313,10 +320,10 @@ language_status: "official"
 § 40. Die Finanzprokuratur kann einem Verfahren nach dem Dritten Rückstellungsgesetz gegen eine inländische Offene Handelsgesellschaft, Kommanditgesellschaft, Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaft oder Gewerkschaft im Sinne des Berggesetzes beitreten, wenn die Gesellschaft, Genossenschaft oder Gewerkschaft unter öffentlicher Verwaltung steht. Der für sie bestellte öffentliche Verwalter hat sie im Rückstellungsverfahren zu vertreten; ein für sie bestellter Abwesenheitskurator ist auf Antrag zu entheben. Vergleiche, Anerkenntnisse und Verzichte öffentlicher Verwalter in Rückstellungssachen sind wirksam, wenn sie von der zuständigen Aufsichtsbehörde genehmigt worden sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40268434","since":"1956-07-31"} -->
+<!-- {"label":"§ 41","id":"NOR12005538","since":"1957-02-05","amended_by":"BGBl. Nr. 32/1957"} -->
 
 § 41. (1) Ist in einem Verfahren nach dem Fünften Rückstellungsgesetz ein nicht geschädigter Anteilsberechtigter eine deutsche physische oder juristische Person oder das Deutsche Reich oder eine seiner Einrichtungen, so ist nach § 33 Abs. 1 vorzugehen.
-(2) Wenn die Finanzprokuratur binnen drei Monaten nach einer Verständigung gemäß § 33 Abs. 1 bei der Rückstellungskommission den Antrag stellt, daß das Verfahren unter Teilnahme der Finanzprokuratur als Vertreterin der Republik Österreich weitergeführt werde, so hat die Rückstellungskommission diesem Antrag mit Beschluß stattzugeben. Gegen diesen Beschluß, der allen Parteien und der Finanzprokuratur zuzustellen ist, steht den Parteien das Recht des Widerspruches zu (§ 39).
+(2) Wenn die Finanzprokuratur binnen drei Monaten nach einer Verständigung gemäß § 33 Abs. 1 bei der Rückstellungskommission den Antrag stellt, daß das Verfahren unter Teilnahme der Finanzprokuratur als Vertreterin der Republik Österreich weitergeführt werde, so hat die Rückstellungskommission diesem Antrag mit Beschluß stattzugeben. Gegen diesen Beschluß, der allen Parteien und der Finanzprokuratur zuzustellen ist, steht den Parteien das Recht des Widerspruches zu (§ 39). § 39 Abs. 2 ist sinngemäß anzuwenden.
 (3) Nimmt die Republik Österreich an einem Verfahren gemäß Abs. 2 teil, so kommt ihr die gleiche verfahrensrechtliche Stellung zu wie dem nichtgeschädigten deutschen Anteilsberechtigten. Dessen verfahrensrechtliche Handlungen sind nur insoweit rechtlich wirksam, als sie nicht mit denen der Republik Österreich in Widerspruch stehen.
 (4) Die Republik Österreich ist berechtigt, an Stelle des deutschen Anteilsberechtigten Anmeldungen gemäß § 3 Abs. 1 des Fünften Rückstellungsgesetzes vorzunehmen, sofern der Antrag auf Bestellung eines Sachwalters nach dem 1. Jänner 1955 bei der Rückstellungskommission gestellt wurde.
 (5) In dem weiteren Verfahren nach Rechtskraft des Feststellungsbeschlusses gemäß § 3 Abs. 2 des Fünften Rückstellungsgesetzes, BGBl. Nr. 164/1949, stehen der Republik Österreich alle Rechte zu, welche ohne den Eigentumsübergang auf Grund des Staatsvertrages dem nicht geschädigten deutschen Anteilsberechtigten zugestanden wären.
@@ -327,13 +334,14 @@ language_status: "official"
 § 42. Die im § 18 genannten Unternehmen, Betriebe oder sonstigen Vermögenswerte oder Teile von solchen sind in dem Zustand zurückzustellen, in dem sie sich befinden. Hiebei sind auch jene Erträgnisse auszufolgen, die in der Zwischenzeit aufgelaufen und noch im Inland vorhanden sind. Ansprüche auf einen über die Rückstellung hinausgehenden Ersatz können auch in einem Verfahren nach dem Dritten Rückstellungsgesetz nicht geltend gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40268435","since":"1956-07-31"} -->
+<!-- {"label":"§ 43","id":"NOR12005540","since":"1957-02-05","amended_by":"BGBl. Nr. 32/1957"} -->
 
 § 43. (1) Wurde nach dem 27. Juli 1955 ein Rückstellungsantrag gegen die Republik Österreich eingebracht, obwohl ein das gleiche Vermögen betreffendes Verfahren gegen einen anderen Antragsgegner anhängig war, so sind die beiden Verfahren von Amts wegen oder auf Antrag zu verbinden. Jede der Parteien kann gegen einen solchen Verbindungsbeschluß Widerspruch aus den in § 39 Abs. 3 genannten Gründen erheben. Wird dem Widerspruch rechtskräftig stattgegeben, ist der Verbindungsbeschluß aufzuheben und in jedem der beiden Verfahren gesondert zu verhandeln und zu entscheiden. Im anderen Falle ist nach § 33 Abs. 3 und 4 vorzugehen.
 (2) Insoweit ein Verfahren gegen die Republik Österreich gemäß Abs. 1 durch ein rechtskräftiges Erkenntnis oder einen Vergleich beendet ist, kann ein Verbindungsantrag gemäß Abs. 1 nicht gestellt und das gegen einen anderen Antragsgegner anhängige Verfahren nicht fortgesetzt werden.
 (3) Wurde ein Rückstellungsantrag zwischen dem 27. Juli 1955 und dem Inkrafttreten dieses Bundesgesetzes gegen einen Antragsgegner rechtskräftig aus Gründen abgewiesen, die in dem Eigentumsübergang nach Art. 22 des Staatsvertrages liegen, so ist der Finanzprokuratur der Rückstellungsakt auf Antrag mit der Aufforderung zuzustellen, innerhalb einer Frist von drei Monaten zu erklären, ob das zur Rückstellung beanspruchte Vermögen von der Republik Österreich auf Grund des Staatsvertrages in Anspruch genommen wird. Gibt die Finanzprokuratur eine solche Erklärung ab, so hat sie diese mit einem Antrag gemäß § 33 Abs. 2 zu verbinden. In diesem Falle gilt die in dem Verfahren ausgesprochene Abweisung als nicht erfolgt. Für das weitere Verfahren gilt § 33 Abs. 3 und 4.
 (4) Erklärt die Finanzprokuratur, daß das Vermögen nicht in Anspruch genommen wird oder erstattet sie ihre Äußerung nicht fristgerecht, so ist das durch Abweisung beendete Verfahren gegen den bisherigen Antragsgegner auf Antrag wieder aufzunehmen.
-(5) Wurde nach dem 27. Juli 1955 ein Rückstellungsantrag gegen die Republik Österreich eingebracht, der sich auf ehemalige Vermögen des Deutschen Reiches oder seiner Einrichtungen als letzter Erwerber bezieht, so ist der Akt auf Antrag der Finanzprokuratur an die in § 31 Abs. 1 genannte Finanzlandesdirektion abzutreten, die nach den Bestimmungen dieser Gesetzesstelle vorzugehen hat.
+(5) Wurde nach dem 27. Juli 1955, jedoch vor dem 1. August 1956, ein Rückstellungsantrag oder Rückgabeantrag gegen die Republik Österreich eingebracht, der sich auf ehemalige Vermögen des Deutschen Reiches oder einer seiner Einrichtungen als letzten Erwerber bezieht, so ist der Akt von Amts wegen oder auf Antrag der Finanzprokuratur an die im § 31 Abs. 1 genannte Finanzlandesdirektion oder bei Vorliegen der Voraussetzungen des § 3 Abs. 2 des Zweiten Rückstellungsgesetzes dem Bundesministerium für Finanzen abzutreten, die nach den Bestimmungen dieser Gesetzesstelle vorzugehen haben. In diesem Falle gilt die in dem Verfahren ausgesprochene Abweisung als nicht erfolgt.
+(6) Wurde vor dem 1. August 1956 aus Gründen, die in dem Eigentumsübergang gemäß Artikel 22 des Staatsvertrages liegen, ein Rückstellungs- oder Rückgabeantrag gegen die Republik Österreich eingebracht, ohne daß die Voraussetzungen des Abs. 1 gegeben sind, kann der Antragsteller bis zum 31. März 1957 die Zustellung des Antrages an die im § 33 Abs. 5 genannten Personen beantragen. Der Antrag gilt in diesen Fällen auch mit Wirkung gegen den letzten deutschen Erwerber als rechtzeitig eingebracht. Die in solchen Verfahren ausgesprochenen Abweisungen gelten als nicht erfolgt. Für das weitere Verfahren gilt Abs. 1.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12005541","since":"1956-07-31"} -->
@@ -379,3 +387,10 @@ language_status: "official"
 <!-- {"label":"§ 49","id":"NOR12005546","since":"1956-07-31"} -->
 
 § 49. Mit der Vollziehung dieses Bundesgesetzes sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, nach Maßgabe ihres Wirkungsbereiches das Bundesministerium für Finanzen und das Bundesministerium für Justiz betraut, mit der Vollziehung der §§ 15, 17 und 28 auch die Bundesregierung und das Bundesministerium für Verkehr und Elektrizitätswirtschaft nach Maßgabe des dort festgelegten Wirkungsbereiches.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160000","since":"1957-02-05"} -->
+
+**Artikel II.**
+**(Anm.: aus BGBl. Nr. 32/1957 zu BGBl. Nr. 165/1956)**
+Die Rechtsfolge des § 19 Abs. 2, zweiter Satz, des 1. Staatsvertragsdurchführungsgesetzes tritt nicht für Ansprüche ein, die nach dem 14. August 1955 entstanden sind, und nicht für Ansprüche aus Teilschuldverschreibungen.
