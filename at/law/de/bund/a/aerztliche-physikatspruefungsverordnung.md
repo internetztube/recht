@@ -95,3 +95,49 @@ Eine zweite Wiederholung ist nicht gestattet.
 <!-- {"label":"§ 16","id":"NOR12096438","since":"1873-03-22"} -->
 
 (Anm.: § 16 gegenstandslos)
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12092500","since":"1923-02-01"} -->
+
+§ 17. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12092501","since":"1923-02-01"} -->
+
+§ 18. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12092502","since":"1923-02-01"} -->
+
+§ 19. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12092503","since":"1923-02-01"} -->
+
+§ 20. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12092490","since":"1923-02-01"} -->
+
+§ 21. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12092491","since":"1923-02-01"} -->
+
+§ 22. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12092492","since":"1923-02-01"} -->
+
+§ 23. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12092493","since":"1923-02-01"} -->
+
+§ 24. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12092494","since":"1923-02-01"} -->
+
+Beilage B
+(Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
