@@ -748,28 +748,28 @@ Sprengelrichter
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40120920","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Gehalt des Richters
-§ 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-_________________________________________________
-in der in der Gehaltsgruppe
-Gehalts- ____________________________________
-stufe R 1a R 1b R 2 R 3
-____________________________________
+**Gehalt des Richters**
+§66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+____________________________________________________
+in der Gehaltsgruppe
+in der _______________________________________
+Gehalts- R 1a R 1b R 2 R 3
+stufe _______________________________________
 Euro
-_________________________________________________
-1 2896,5 2896,5 - -
-2 3324,5 3324,5 - -
-3 3713,5 3713,5 - -
-4 4102,6 4102,6 4569,5 -
-5 4491,5 4608,3 5036,3 6125,6
-6 4841,8 4958,5 5503,2 6670,3
-7 5114,1 5230,8 5970,1 7215,1
-8 5347,6 5464,3 6398,0 8091,9
+____________________________________________________
+1 2950,1 2950,1 - -
+2 3386,0 3386,0 - -
+3 3782,2 3782,2 - -
+4 4178,5 4178,5 4654,0 -
+5 4574,6 4693,6 5129,5 6238,9
+6 4931,4 5050,2 5605,0 6793,7
+7 5208,7 5327,6 6080,5 7348,6
+8 5446,5 5565,4 6516,4 8241,6
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 8 943,7 €,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 8 911,5 €,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 9 835,6 €.
-(2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von acht Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 9 109,2€,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 9 076,4€,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 10 017,6€.
+(2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Die Vorrückung des Richters wird aufgeschoben
@@ -780,14 +780,14 @@ Ein festes Gehalt gebührt:
 - 1. wenn der Richter entlassen wird,
 - 2. wenn über den Richter die Disziplinarstrafe der Versetzung in den Ruhestand verhängt wird,
 - 3. wenn der Richter während eines gegen ihn laufenden Disziplinarverfahrens aus dem Dienstverhältnis austritt.
-(8) § 10 Abs. 1 des Gehaltsgesetzes 1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z 1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
-- 1. Disziplinarerkenntnis, das auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1. Jänner oder 1. Juli,
+(8) §10 Abs.1 des Gehaltsgesetzes1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
+- 1. Disziplinarerkenntnis, das auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1.Jänner oder 1.Juli,
 - 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung,
 - 3. eine auf „nicht entsprechend” lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend” lautet.
-§ 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z 1 bis 3 angeführten Fälle anzuwenden.
-(9) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§ 104 Abs. 1 lit. c und 106 verhängten Disziplinarstrafe ein.
-(10) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, wenn sich nicht aus Abs. 11 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(11) Abweichend vom Abs. 10 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe R 2 nach Maßgabe der gemäß Abs. 2 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe R 3 nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 2 ergeben.
+§10 Abs.2 und 3 des Gehaltsgesetzes1956 ist auf die in den Z1 bis 3 angeführten Fälle anzuwenden.
+(9) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§104 Abs.1 lit.c und 106 verhängten Disziplinarstrafe ein.
+(10) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, wenn sich nicht aus Abs.11 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(11) Abweichend vom Abs.10 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe R 2 nach Maßgabe der gemäß Abs.2 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe R 3 nach Maßgabe des §8 Abs.2 des Gehaltsgesetzes1956 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.2 ergeben.
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
@@ -1954,8 +1954,8 @@ Erholungsurlaub
 ## § 168
 <!-- {"label":"§ 168","id":"NOR40120929","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III
-§ 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
+**Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
+§168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
 --------------------------------------------------------------------
 Gehaltsgruppe Planstelle
 --------------------------------------------------------------------
@@ -1981,34 +1981,35 @@ Vizepräsident des Oberlandesgerichtes
 III Hofrat des Obersten Gerichtshofes
 Senatspräsident des Obersten Gerichtshofes
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+__________________________________________________
 in der Gehaltsgruppe
-in der __________________________________
+in der ____________________________________
 Gehalts- I II III
-stufe __________________________________
+stufe ____________________________________
 Euro
 __________________________________________________
-1 1991,1 - -
-2 2199,7 - -
-3 2408,7 - -
-4 2617,4 - -
-5 2826,2 - -
-6 3035,2 - -
-7 3244,3 - -
-8 3381,3 3556,5 -
-9 3579,7 3765,3 3814,1
-10 3778,4 3974,2 4022,9
-11 3977,3 4183,0 4440,9
-12 4175,8 4392,0 5067,5
-13 4374,3 4600,6 5276,3
-14 4583,2 5018,3 5485,3
-15 4792,1 5436,0 5694,0
-16 5001,1 5645,1 5902,9
-(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
+1 2027,9 - -
+2 2240,4 - -
+3 2453,3 - -
+4 2665,8 - -
+5 2878,5 - -
+6 3091,4 - -
+7 3304,3 - -
+8 3443,9 3622,3 -
+9 3645,9 3835,0 3884,7
+10 3848,3 4047,7 4097,3
+11 4050,9 4260,4 4523,1
+12 4253,1 4473,3 5161,2
+13 4455,2 4685,7 5373,9
+14 4668,0 5111,1 5586,8
+15 4880,8 5536,6 5799,3
+16 5093,6 5749,5 6012,1
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
-(5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(6) Abweichend vom Abs. 5 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+(5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(6) Abweichend vom Abs.5 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 des Gehaltsgesetzes1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
 (7) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 13 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
-(8) § 66 Abs. 5 bis 9 ist anzuwenden.
+(8) §66 Abs.5 bis 9 ist anzuwenden.
 
 ## § 168a
 <!-- {"label":"§ 168a","id":"NOR40048474","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
