@@ -355,7 +355,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12117530","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 22","id":"NOR40010808","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -388,6 +388,10 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 - 4. die §§ 5 bis 5b samt Überschriften in der Fassung des Art. XX Z 2, § 6 Abs. 3 in der Fassung des Art. XX Z 4, § 6a Abs. 3, § 6a Abs. 4 in der Fassung des Art. XX Z 7, § 8 Abs. 1 in der Fassung des Art. XX Z 9, § 10 Abs. 1 bis 3 in der Fassung des Art. XX Z 11, 12 und 14 und § 18c Abs. 1 bis 3 mit 1. Jänner 2003.
 (15) Die §§ 18d bis 18f samt Überschrift treten mit 1. Jänner 2003 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Sie sind auf Ruhegenüsse und auf nach im Dienststand verstorbenen Bundestheaterbediensteten gebührende Versorgungsgenüsse, die in diesem Zeitraum erstmalig gebühren, über den Zeitpunkt des Außerkrafttretens hinaus weiter anzuwenden.
 (16) Die Aufhebung des § 1 Abs. 4 durch das Bundesgesetz BGBl. I Nr. 127/1999 tritt mit 1. Juli 1998 in Kraft.
+(17) § 18f Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. Jänner 2003 in Kraft.
+(18) Es treten in Kraft:
+- 1. § 1a samt Überschrift, § 2a Abs. 1 und 2, § 3 Abs. 1, § 4 Abs. 3, § 5 Abs. 2, 3, 7 und 8, § 6 Abs. 1, § 6a Abs. 6 Z 1, § 7 Abs. 1 Z 1 und Abs. 3, § 10 Abs. 2 und 3, § 17a, § 18a Abs. 1 Z 3 und 4, § 18g samt Überschriften und § 18h in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 und die Aufhebung des § 5 Abs. 4 und 5 durch das Bundesgesetz BGBl. I Nr. 95/2000 mit 1. Oktober 2000,
+- 2. § 5b Abs. 2, 3, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 und die Aufhebung des § 5b Abs. 4 und 5 durch das Bundesgesetz BGBl. I Nr. 95/2000 mit 1. Jänner 2003.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
