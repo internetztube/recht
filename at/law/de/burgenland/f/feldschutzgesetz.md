@@ -64,10 +64,13 @@ Der Auftrieb des Viehs zur Weide und der Eintrieb von dieser darf nur bei Tagesz
 Die Nachlese in fremden Gärten, Obstanlagen, Weingärten oder auf Äckern ist nur mit Einwilligung des Grundeigentümers oder sonst Nutzungsberechtigten gestattet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12006711","since":"1989-03-09"} -->
+<!-- {"label":"§ 6","id":"LBG40009472","since":"1998-12-24","amended_by":"LGBl. Nr. 75/1998"} -->
 
 **§ 6**
-Die Eigentümer und Nutzungsberechtigten haben ihre landwirtschaftlichen Grundstücke in einem solchen Pflegezustand zu halten, daß eine wesentliche Beeinträchtigung der benachbarten Grundstücke durch Unkrautsamen hintangehalten wird. Wenn es der Eigentümer oder der Nutzungsberechtigte unterläßt, die erforderlichen Pflegemaßnahmen durchzuführen, hat die Bezirksverwaltungsbehörde diese Pflegemaßnahmen vorzuschreiben.
+(1) Die Eigentümer oder Nutzungsberechtigten haben ihre landwirtschaftlichen Grundstücke (§ 2 Abs. 1 des Burgenländischen Grundverkehrsgesetzes 1995, LGBl. Nr. 42/1996) in einem solchen Pflegezustand zu halten, daß eine wesentliche Beeinträchtigung der benachbarten Grundstücke durch Unkrautsamen hintangehalten wird.
+(2) Die Gemeinde kann durch Verordnung festlegen, daß die Eigentümer oder Nutzungsberechtigten brachliegender landwirtschaftlicher Grundflächen an diesen mindestens einmal jährlich innerhalb eines festzulegenden Zeitraumes Pflegemaßnahmen (z. B. Mähen, Häckseln, Mulchen) durchzuführen haben. Bei Festlegung des Zeitraumes ist darauf Bedacht zu nehmen, daß freilebende Tiere möglichst nicht zu Schaden kommen.
+(3) Kommt der Eigentümer oder Nutzungsberechtigte seiner Verpflichtung nach Abs. 2 nicht nach, hat die Gemeinde nach vorheriger schriftlicher Androhung auf Kosten des Verpflichteten die Pflegemaßnahmen durchzuführen.
+(4) Wird eine Verordnung gemäß Abs. 2 nicht erlassen und kommt ein Eigentümer oder Nutzungsberechtigter seiner Verpflichtung nach Abs. 1 nicht nach, hat die Gemeinde die erforderlichen Pflegemaßnahmen vorzuschreiben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12003367","since":"1989-03-09"} -->
