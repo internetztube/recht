@@ -588,10 +588,10 @@ Verfahrensvereinfachungen
 § 60. In Rechtsstreitigkeiten über den Fortbestand des Arbeitsverhältnisses, in denen auch andere Ansprüche Streitgegenstand sind, kann ein Teilurteil (§ 391 ZPO) über den Fortbestand des Arbeitsverhältnisses nur auf Antrag gefällt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12011321","since":"1987-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR12013250","since":"1990-07-14","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Wirkungen von Entscheidungen
-§ 61. (1) Die rechtzeitige Erhebung der Berufung gegen das erste Urteil des Gerichts erster Instanz hemmt nur den Eintritt der Rechtskraft, nicht jedoch den der Vollstreckbarkeit in Rechtsstreitigkeiten
+§ 61. (1) Die rechtzeitige Erhebung der Berufung gegen das erste Urteil des Gerichts erster Instanz hemmt nur den Eintritt der Rechtskraft, nicht jedoch den Eintritt der Verbindlichkeit der Feststellung, den der Rechtsgestaltungswirkung oder den der Vollstreckbarkeit in Rechtsstreitigkeiten.
 - 1. über den Fortbestand des Arbeitsverhältnisses und daraus abgeleitete Ansprüche auf das rückständige laufende Arbeitsentgelt;
 - 2. über Ansprüche auf das bei Beendigung des Arbeitsverhältnisses rückständige laufende Arbeitsentgelt;
 - 3. über die Herausgabe der dem Arbeitnehmer bei Auflösung des Arbeitsverhältnisses auszufolgenden Arbeitspapiere und herauszugebenden Gegenstände;
@@ -601,9 +601,9 @@ Wirkungen von Entscheidungen
 (3) Die Abs. 1 und 2 gelten nicht in besonderen Feststellungsverfahren nach § 54 Abs. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12011322","since":"1987-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR12013251","since":"1990-07-14","amended_by":"BGBl. Nr. 408/1990"} -->
 
-§ 62. (1) Betreffen Rechtsstreitigkeiten nach § 50 Abs. 2 namentlich bestimmte Arbeitnehmer, die nicht Partei sind, so ist auch diesen die Klage und die Ladung zur ersten Tagsatzung (ersten Tagsatzung zur mündlichen Streitverhandlung) zuzustellen; die Rechtskraft der in diesen Rechtsstreitigkeiten ergehenden Urteile sowie die Wirkung nach § 61 erstrecken sich auch auf diese namentlich bestimmten Arbeitnehmer.
+§ 62. (1) Betreffen Rechtsstreitigkeiten nach § 50 Abs. 2 namentlich bestimmte Arbeitnehmer, die nicht Partei sind, so ist auch diesen die Klage und die Ladung zur ersten Tagsatzung (ersten Tagsatzung zur mündlichen Streitverhandlung) zuzustellen; die Rechtskraft der in diesen Rechtsstreitigkeiten ergehenden Urteile sowie die Wirkungen nach § 61 erstrecken sich auch auf diese namentlich bestimmten Arbeitnehmer.
 (2) In anderen Rechtsstreitigkeiten nach § 50 Abs. 2 ist - außer den Zustellungen an die Parteien - auch die Bekanntmachung des Gegenstandes der Rechtsstreitigkeit sowie des Termins der ersten Tagsatzung (der ersten Tagsatzung zur mündlichen Streitverhandlung) vorzunehmen; die Bekanntmachung ist durch einen Gerichtsbediensteten in dem Betrieb anzuschlagen, auf den sich die Rechtsstreitigkeit bezieht. Der Anschlag ist an einer für Betriebskundmachungen dienenden Stelle oder an einem sonst für alle Betriebsangehörigen zugänglichen Ort anzubringen; der § 26 Abs. 1 und 2 EO ist sinngemäß anzuwenden. Wenn vom Gericht keine längere Frist festgesetzt worden ist, darf die Bekanntmachung frühestens am dreißigsten Tag abgenommen werden; das Beschädigen oder Entfernen der Bekanntmachung läßt die Gültigkeit der Zustellung unberührt.
 (3) Urteile in Rechtsstreitigkeiten nach § 50 Abs. 2 - ausgenommen solche über den Fortbestand des Arbeitsverhältnisses - wirken nicht zurück.
 
