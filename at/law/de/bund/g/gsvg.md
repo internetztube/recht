@@ -2242,6 +2242,12 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (7) Von einer Enthebung ist die Aufsichtsbehörde in Kenntnis zu setzen, die die entsendeberechtigte Stelle zur Entsendung eines neuen Versicherungsvertreters (Stellvertreters) aufzufordern hat.
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters (Stellvertreters) von seinem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters (Stellvertreters) wirkt nicht zurück.
 
+## § 201
+<!-- {"label":"§ 201","id":"NOR12098699","since":"1996-08-01"} -->
+
+**Pflichten und Haftung der Versicherungsvertreter**
+§ 201. Die Mitglieder der Verwaltungskörper des Versicherungsträgers haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger aus der Vernachlässigung ihrer Pflichten erwächst. Der Versicherungsträger kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht der Versicherungsträger trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers geltend machen.
+
 ## § 202
 <!-- {"label":"§ 202","id":"NOR12098700","since":"1994-01-01"} -->
 
@@ -2822,6 +2828,13 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 
 **Befreiung von der Einverleibungsgebühr**
 § 249. Personen, die ihre Gewerbeberechtigung zum Zwecke der Erlangung einer Alters- oder Erwerbsunfähigkeitspension nach diesem Bundesgesetz oder dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz zurückgelegt haben, sind von der Bezahlung einer Einverleibungsgebühr bei der Landeskammer der gewerblichen Wirtschaft befreit, wenn sie ihr Gewerbe neuerlich betreiben wollen.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR12098761","since":"1996-08-01"} -->
+
+**Einziehung und Abfuhr der Beiträge zur Unfallversicherung selbständig Erwerbstätiger**
+§ 250. (1) Der Versicherungsträger hat den Unfallversicherungsbeitrag der gemäß § 8 Abs. 1 Z. 3 lit. a und b des Allgemeinen Sozialversicherungsgesetzes in der Unfallversicherung teilversicherten selbständig Erwerbstätigen einzuziehen und die eingezahlten Beiträge bis zum 20. des der Einziehung zweitfolgenden Kalendermonates an die Allgemeine Unfallversicherungsanstalt abzuführen. Für die Einziehung dieser Beiträge gelten die Vorschriften über die Einziehung der Beiträge nach diesem Bundesgesetz entsprechend.
+(2) Der Versicherungsträger erhält zur Abgeltung der Kosten, die ihm durch die Einziehung und Abfuhr der Beiträge zur Unfallversicherung entstehen, eine Vergütung, deren Höhe der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der beteiligten Stellen festzusetzen hat.
 
 ## § 251
 <!-- {"label":"§ 251","id":"NOR12098762","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
