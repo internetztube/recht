@@ -365,11 +365,11 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (2) Die Bestimmungen über die Ausschließung von der Verteidigung (§ 40 Abs. 1) gelten für den Rechtsanwaltsanwärter sowohl dann, wenn die Ausschließungsgründe in seiner Person, als auch dann, wenn sie in der Person des Rechtsanwaltes bestehen, bei dem er in Verwendung steht.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12036842","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 46","id":"NOR40023155","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **V. Hauptstück**
 **Vom Privatankläger und vom Privatbeteiligten**
-§ 46. (1) Eine zur Privatanklage berechtigte Person muß, bei sonstigem Verlust ihres Anklagerechtes, binnen sechs Wochen von dem Tag, an dem ihr die strafbare Handlung und ein der Tat hinlänglich Verdächtiger bekannt geworden sind, einen Verfolgungsantrag gegen diesen stellen. Dieser Antrag kann auf die Einleitung der Voruntersuchung oder auf die Bestrafung des Täters gerichtet sein und muß beim Strafgericht mündlich oder schriftlich gestellt werden. Der Verletzte oder sonstige Beteiligte ist zum Einschreiten als Privatankläger nicht mehr berechtigt, wenn er die strafbare Handlung ausdrücklich verziehen hat. Die §§ 57, 58 und 194 Abs. 2 StGB bleiben unberührt.
+§ 46. (1) Eine zur Privatanklage berechtigte Person muß, bei sonstigem Verlust ihres Anklagerechtes, binnen sechs Wochen von dem Tag, an dem ihr die strafbare Handlung und ein der Tat hinlänglich Verdächtiger bekannt geworden sind, einen Verfolgungsantrag gegen diesen stellen. Dieser Antrag kann auf die Einleitung der Voruntersuchung oder auf die Bestrafung des Täters gerichtet sein und muß beim Strafgericht mündlich oder schriftlich gestellt werden. Der Verletzte oder sonstige Beteiligte ist zum Einschreiten als Privatankläger nicht mehr berechtigt, wenn er die strafbare Handlung ausdrücklich verziehen hat. Die §§ 57 und 58 StGB bleiben unberührt.
 (2) Der Privatankläger ist berechtigt, während der Vorerhebungen und der Voruntersuchung dem Gericht alles an die Hand zu geben, was seine Anklage unterstützen kann, in die Akten Einsicht zu nehmen und zur Geltendmachung seiner Anklage alle Schritte bei Gericht einzuleiten, zu denen sonst der Staatsanwalt berechtigt ist.
 (3) Hat der Privatankläger unterlassen, innerhalb der gesetzlichen Frist die Anklageschrift oder die sonst zur Aufrechterhaltung der Anklage erforderlichen Anträge einzubringen, ist er bei der Hauptverhandlung nicht erschienen oder hat er in der Hauptverhandlung unterlassen, die Schlußanträge zu stellen, so wird angenommen, daß er von der Verfolgung zurückgetreten sei. In diesen Fällen ist das Verfahren durch Beschluß einzustellen, gegen den die binnen vierzehn Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof zulässig ist.
 (4) Auf den Wunsch des Privatanklägers kann der Staatsanwalt dessen Vertretung übernehmen.
@@ -910,9 +910,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Der Untersuchungsrichter hat ein Tagebuch zu führen, in dem alle Akten der Voruntersuchung genau zu verzeichnen sind.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12030407","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 108","id":"NOR40023157","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 108. (1) Gegen Personen, die sich ungeachtet vorausgegangener Abmahnung bei einer Amtshandlung des Untersuchungsrichters ein ungebührliches oder beleidigendes Betragen zuschulden kommen lassen, kann der Untersuchungsrichter eine Ordnungsstrafe bis zu 10 000 S verhängen. Gegen Rechtsbeistände der Parteien kann eine Geldstrafe nur verhängt werden, wenn sie nicht der Disziplinargewalt einer Standesbehörde unterliegen. (BGBl. Nr. 423/1974, Art. I Z. 33)
+§ 108. (1) Gegen Personen, die sich ungeachtet vorausgegangener Abmahnung bei einer Amtshandlung des Untersuchungsrichters ein ungebührliches oder beleidigendes Betragen zuschulden kommen lassen, kann der Untersuchungsrichter eine Ordnungsstrafe bis zu 726 Euro verhängen. Gegen Rechtsbeistände der Parteien kann eine Geldstrafe nur verhängt werden, wenn sie nicht der Disziplinargewalt einer Standesbehörde unterliegen.
 (2) Jede solche Verfügung ist in den Akten ersichtlich zu machen und der Ratskammer sogleich anzuzeigen; dieser kommt die Befugnis zu, die vom Untersuchungsrichter verhängten Strafen auch von Amts wegen aufzuheben oder zu mildern (§ 113).
 
 ## § 109
@@ -983,10 +983,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Zwei Sachverständige sind nur dann beizuziehen, wenn es wegen der Schwierigkeit der Beobachtung oder Begutachtung erforderlich ist.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12030418","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 119","id":"NOR40023158","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 119. (1) Die Wahl der Sachverständigen steht dem Untersuchungsrichter zu. Sind solche für ein bestimmtes Fach beim Gerichte bleibend angestellt, so soll er andere nur dann zuziehen, wenn Gefahr im Verzug ist oder wenn jene durch besondere Verhältnisse abgehalten sind oder im einzelnen Fall als bedenklich erscheinen.
-(2) Wenn ein Sachverständiger der an ihn ergangenen Vorladung nicht Folge leistet oder seine Mitwirkung bei der Vornahme des Augenscheines verweigert, kann der Untersuchungsrichter eine Geldstrafe bis 10 000 S über ihn verhängen. (BGBl. Nr. 423/1974, Art. I Z. 37)
+(2) Wenn ein Sachverständiger der an ihn ergangenen Vorladung nicht Folge leistet oder seine Mitwirkung bei der Vornahme des Augenscheines verweigert, kann der Untersuchungsrichter eine Geldstrafe bis 726 Euro über ihn verhängen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR12039100","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -1150,11 +1150,11 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Das über die Durchsuchung aufzunehmende Protokoll ist von allen Anwesenden zu unterfertigen. Ist nichts Verdächtiges ermittelt worden, so ist dem Beteiligten auf sein Verlangen eine Bestätigung hierüber zu erteilen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40012084","since":"2000-11-01","amended_by":"BGBl. I Nr. 108/2000"} -->
+<!-- {"label":"§ 143","id":"NOR40023159","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **II. Beschlagnahme**
 § 143. (1) Werden Gegenstände gefunden, die für die Untersuchung von Bedeutung sein können oder dem Verfall oder der Einziehung unterliegen, so sind sie in ein Verzeichnis zu bringen und in gerichtliche Verwahrung oder doch unter gerichtliche Obhut oder in Beschlag zu nehmen (§ 98).
-(2) Jedermann ist verpflichtet, solche Gegenstände, insbesondere auch Urkunden, auf Verlangen herauszugeben. Wird die Herausgabe eines Gegenstandes, dessen Innehabung zugestanden oder sonst erwiesen ist, verweigert und läßt sich die Abnahme nicht durch Hausdurchsuchung bewirken, so kann der Besitzer, falls er nicht selbst der strafbaren Handlung verdächtig erscheint oder von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit ist, durch Verhängung einer Beugestrafe bis zu 10 000 S und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu angehalten werden. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung des Gegenstandes oder zu den persönlichen Umständen des Herausgabepflichtigen außer Verhältnis stehen.
+(2) Jedermann ist verpflichtet, solche Gegenstände, insbesondere auch Urkunden, auf Verlangen herauszugeben. Wird die Herausgabe eines Gegenstandes, dessen Innehabung zugestanden oder sonst erwiesen ist, verweigert und läßt sich die Abnahme nicht durch Hausdurchsuchung bewirken, so kann der Besitzer, falls er nicht selbst der strafbaren Handlung verdächtig erscheint oder von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit ist, durch Verhängung einer Beugestrafe bis zu 726 Euro und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu angehalten werden. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung des Gegenstandes oder zu den persönlichen Umständen des Herausgabepflichtigen außer Verhältnis stehen.
 (3) Der zur Herausgabe verpflichteten Person sind, soweit sie nicht selbst der Tat verdächtig ist, auf ihren Antrag die angemessenen und ortsüblichen Kosten zu ersetzen, die ihr durch die Trennung von Urkunden oder sonstigen beweiserheblichen Gegenständen von anderen oder durch die Ausfolgung von Ablichtungen (Kopien, Wiedergaben) notwendigerweise entstanden sind.
 
 ## § 144
@@ -1260,12 +1260,12 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (7) Auf Antrag des Staatsanwalts oder des Beschuldigten oder von Amts wegen sind Teile der schriftlichen Aufzeichnungen zu vernichten, wenn diese für ein Strafverfahren nicht von Bedeutung sein können oder als Beweismittel nicht verwendet werden dürfen. Dieses Antragsrecht steht auch den am Fernmeldeverkehr beteiligten Personen zu, insoweit die von ihnen geführten Gespräche betroffen sind.
 
 ## § 149d
-<!-- {"label":"§ 149d","id":"NOR12039408","since":"1998-07-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149d","id":"NOR40023161","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **VI. Optische und akustische Überwachung von Personen unter Verwendung technischer Mittel**
 § 149d. (1) Die Überwachung nichtöffentlichen Verhaltens und nichtöffentlicher Äußerungen von Personen unter Verwendung technischer Mittel zur Bild- oder Tonübertragung und zur Bild- oder Tonaufnahme ohne Kenntnis der Betroffenen ist zulässig,
 - 1. wenn und solange der dringende Verdacht besteht, daß eine von der Überwachung betroffene Person eine andere entführt oder sich ihrer sonst bemächtigt hat, und sich die Überwachung auf Vorgänge und Äußerungen zur Zeit und am Ort der Freiheitsentziehung beschränkt,
-- 2. wenn sie sich auf Vorgänge und Äußerungen beschränkt, die zur Kenntnisnahme einer von der Überwachung informierten Person bestimmt sind, und sie zur Aufklärung eines Verbrechens erforderlich erscheint, oder
+- 2. wenn sie sich auf Vorgänge und Äußerungen beschränkt, die zur Kenntnisnahme einer von der Überwachung informierten Person bestimmt sind oder von dieser unmittelbar wahrgenommen werden können, und sie zur Aufklärung eines Verbrechens erforderlich erscheint, oder
 - 3. wenn die Aufklärung eines mit mehr als zehn Jahren Freiheitsstrafe bedrohten Verbrechens oder eines Verbrechens nach § 278a StGB oder die Aufklärung oder Verhinderung von im Rahmen einer kriminellen Organisation nach § 278a StGB begangenen oder geplanten strafbaren Handlungen ansonsten aussichtslos oder wesentlich erschwert wäre und
   - a) eine überwachte Person des mit mehr als zehn Jahren Freiheitsstrafe bedrohten Verbrechens oder des Verbrechens nach § 278a StGB dringend verdächtig ist oder
   - b) Gründe für die Annahme vorliegen, daß eine dringend verdächtige Person (lit. a) mit einer überwachten Person in Kontakt treten werde, es sei denn, daß die überwachte Person gemäß § 152 Abs. 1 Z 4 oder 5 oder gemäß § 31 Abs. 1 des Mediengesetzes von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit ist (§ 152 Abs. 3, § 31 Abs. 2 des Mediengesetzes).
@@ -1275,16 +1275,16 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (3) Eine Überwachung ist nur zulässig, soweit die Verhältnismäßigkeit zum Zweck der Maßnahme gewahrt wird. Dabei ist insbesondere darauf Bedacht zu nehmen, daß der angestrebte Erfolg in einem vertretbaren Verhältnis zu den voraussichtlich bewirkten Eingriffen in die Rechte unbeteiligter Dritter steht, und zu prüfen, ob nicht auch mit weniger eingreifenden Maßnahmen begründete Aussicht auf den angestrebten Erfolg besteht. Eine Überwachung nach Abs. 1 Z 3 zur Verhinderung von im Rahmen einer kriminellen Organisation nach § 278a StGB geplanten strafbaren Handlungen ist überdies nur zulässig, wenn bestimmte Tatsachen auf eine schwere Gefahr für die öffentliche Sicherheit schließen lassen.
 
 ## § 149e
-<!-- {"label":"§ 149e","id":"NOR12039409","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149e","id":"NOR40023163","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 149e. (1) Im Fall des § 149d Abs. 1 Z 1 bedarf die Überwachung keiner gerichtlichen Anordnung. In den Fällen des § 149d Abs. 2 hat der Untersuchungsrichter, in den Fällen des § 149d Abs. 1 Z 2 und 3 die Ratskammer über die Überwachung zu entscheiden. Im Fall des § 149d Abs. 1 Z 3 kann die Ratskammer auch anordnen, daß in eine bestimmte Wohnung oder sonstige zum Hauswesen gehörige Räumlichkeit eingedrungen werden darf, soweit dies für die Durchführung der Überwachung unumgänglich ist.
-(2) Soweit die Überwachung einer gerichtlichen Anordnung bedarf, setzt sie einen Antrag des Staatsanwalts voraus. Soll eine Überwachung nach § 149d Abs. 1 Z 3 in ausschließlich der Berufsausübung gewidmeten Räumlichkeiten einer der in § 152 Abs. 1 Z 4 und 5 oder in § 31 Abs. 1 des Mediengesetzes erwähnten Personen durchgeführt werden, so bedarf der Antrag des Staatsanwalts der Ermächtigung des Rechtsschutzbeauftragten (§ 149o Abs. 2). Diese Ermächtigung muß dem Gericht vor der Beschlußfassung über den Antrag vorliegen.
+(2) Soweit die Überwachung einer gerichtlichen Anordnung bedarf, setzt sie einen Antrag des Staatsanwalts voraus. Soll eine Überwachung nach § 149d Abs. 1 Z 2 oder 3 in ausschließlich der Berufsausübung gewidmeten Räumlichkeiten einer der in § 152 Abs. 1 Z 4 und 5 oder in § 31 Abs. 1 des Mediengesetzes erwähnten Personen durchgeführt werden, so bedarf der Antrag des Staatsanwalts der Ermächtigung des Rechtsschutzbeauftragten (§ 149o Abs. 2). Diese Ermächtigung muß dem Gericht vor der Beschlußfassung über den Antrag vorliegen.
 (3) Bei Gefahr im Verzug kann im Fall des § 149d Abs. 1 Z 2 und, sofern die Überwachung außerhalb einer Wohnung und sonstiger zum Hauswesen gehöriger Räumlichkeiten erfolgt, im Fall des § 149d Abs. 1 Z 3 auch der Untersuchungsrichter eine Überwachung anordnen, doch hat er unverzüglich die Genehmigung der Ratskammer einzuholen. Wird diese nicht erteilt, so hat der Untersuchungsrichter die Anordnung sofort zu widerrufen und die Aufnahmen sowie von diesen hergestellte Bilder und schriftliche Aufzeichnungen vernichten zu lassen.
 (4) Die Überwachung darf nur für jenen Zeitraum angeordnet werden, der zur Erreichung ihres Zweckes voraussichtlich erforderlich ist, längstens jedoch für einen Monat. Eine neuerliche Anordnung ist zulässig, soweit auf Grund bestimmter Tatsachen anzunehmen ist, daß die weitere Überwachung Erfolg haben werde; Abs. 3 gilt in diesem Fall nicht.
 (5) Sobald die Voraussetzungen für die weitere Überwachung wegfallen, ist sie sofort zu beenden. Wurde die Überwachung gerichtlich angeordnet, so hat der Untersuchungsrichter ihre Beendigung zu veranlassen.
 
 ## § 149f
-<!-- {"label":"§ 149f","id":"NOR12039410","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149f","id":"NOR40023164","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 149f. (1) Ein Beschluß, mit dem die Überwachung angeordnet wird, hat zu enthalten:
 - 1. den Namen des Beschuldigten, die Tat, deren er verdächtig ist, und ihre gesetzliche Bezeichnung,
@@ -1296,8 +1296,8 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 - 7. die Tatsachen, aus denen sich ergibt, daß die Überwachung verhältnismäßig ist (§ 149d Abs. 3),
 - 8. im Fall des § 149d Abs. 1 Z 3 die in § 149d Abs. 3 angeführte Gefahr und die sie begründenden bestimmten Tatsachen,
 - 9. die Räumlichkeiten, in die auf Grund einer Anordnung eingedrungen werden darf.
-(2) Nach Beendigung der Überwachung sind Beschlüsse nach Abs. 1 unverzüglich dem Inhaber der Räumlichkeiten und dem Beschuldigten zuzustellen. Die Zustellung kann jedoch aufgeschoben werden, solange durch sie der Zweck der Untersuchung gefährdet wäre. Wenn die Überwachung später begonnen oder früher beendet wurde als zu den in Abs. 1 Z 5 genannten Zeitpunkten, ist dem Inhaber der Räumlichkeiten und dem Beschuldigten auch der Zeitraum der tatsächlichen Überwachung mitzuteilen.
-(3) Gegen einen Beschluß nach Abs. 1 steht dem Staatsanwalt, dem Beschuldigten und dem Inhaber der Räumlichkeiten die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114). Wird einer Beschwerde Folge gegeben, so ist zugleich anzuordnen, daß alle betroffenen Aufnahmen sowie von diesen hergestellten Bilder und schriftlichen Aufzeichnungen zu vernichten sind.
+(2) Nach Beendigung der Überwachung sind Beschlüsse nach Abs. 1 unverzüglich dem Inhaber der Räumlichkeiten, der nach § 149d Abs. 1 Z 3 lit. b überwachten Person und dem Beschuldigten zuzustellen. Die Zustellung kann jedoch aufgeschoben werden, solange durch sie der Zweck der Untersuchung gefährdet wäre. Wenn die Überwachung später begonnen oder früher beendet wurde als zu den in Abs. 1 Z 5 genannten Zeitpunkten, ist dem Inhaber der Räumlichkeiten, der nach § 149d Abs. 1 Z 3 lit. b überwachten Person und dem Beschuldigten auch der Zeitraum der tatsächlichen Überwachung mitzuteilen.
+(3) Gegen einen Beschluß nach Abs. 1 steht dem Staatsanwalt, dem Beschuldigten, der nach § 149d Abs. 1 Z 3 lit. b überwachten Person und dem Inhaber der Räumlichkeiten die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114). Wird einer Beschwerde Folge gegeben, so ist zugleich anzuordnen, daß alle betroffenen Aufnahmen sowie von diesen hergestellten Bilder und schriftlichen Aufzeichnungen zu vernichten sind.
 
 ## § 149g
 <!-- {"label":"§ 149g","id":"NOR12039411","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
@@ -1317,18 +1317,18 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (6) Auf Antrag des Staatsanwalts oder des Beschuldigten oder von Amts wegen sind Bilder und Teile der schriftlichen Aufzeichnungen zu vernichten, wenn diese für ein Strafverfahren nicht von Bedeutung sein können oder als Beweismittel nicht verwendet werden dürfen. Dieses Antragsrecht steht auch den von der Überwachung betroffenen Personen zu, insoweit Bilder, auf denen sie dargestellt sind, oder die von ihnen geführten Gespräche betroffen sind.
 
 ## § 149h
-<!-- {"label":"§ 149h","id":"NOR12039412","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149h","id":"NOR40023166","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 149h. (1) Ergeben sich bei Prüfung der Aufnahme Hinweise auf eine andere strafbare Handlung als diejenige, die Anlaß zur Überwachung gegeben hat, so sind von diesem Teil der Aufnahme Bilder und schriftliche Aufzeichnungen gesondert herzustellen, soweit die Verwendung als Beweismittel zulässig ist (Abs. 2, §§ 151 Abs. 2, 152 Abs. 3, § 31 Abs. 2 des Mediengesetzes).
 (2) Als Beweismittel dürfen Überwachungsergebnisse, insbesondere die Aufnahmen und von diesen hergestellte Bilder und schriftliche Aufzeichnungen, bei sonstiger Nichtigkeit nur verwendet werden,
 - 1. wenn die Voraussetzungen für eine Überwachung nach § 149d vorlagen,
 - 2. wenn die Überwachung rechtmäßig angeordnet wurde (§ 149e) und
-- 3. in den Fällen des § 149d Abs. 1 Z 2 und 3 nur zum Nachweis einer strafbaren Handlung, die mit einer Freiheitsstrafe bedroht ist, deren Obergrenze nicht weniger als fünf Jahre beträgt,
+- 3. in den Fällen des § 149d Abs. 1 Z 2 und 3 nur zum Nachweis eines Verbrechens,
 - 4. im Fall des § 149d Abs. 2 Z 2 nur zum Nachweis einer vorsätzlich begangenen strafbaren Handlung, deretwegen die Überwachung angeordnet wurde oder hätte angeordnet werden können.
 (3) In anderen gerichtlichen und in verwaltungsbehördlichen Verfahren dürfen Überwachungsergebnisse nur insoweit als Beweismittel verwendet werden, als ihre Verwendung in einem Strafverfahren zulässig war oder wäre.
 
 ## § 149i
-<!-- {"label":"§ 149i","id":"NOR12039413","since":"1997-10-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149i","id":"NOR40023170","since":"2002-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 **VII. Automationsunterstützter Datenabgleich**
 § 149i. (1) Der automationsunterstützte Abgleich von Daten (§ 3 Z 1 des Datenschutzgesetzes) einer Datenverarbeitung, die bestimmte, den mutmaßlichen Täter kennzeichnende oder ausschließende Merkmale enthalten, mit Daten einer anderen Datenverarbeitung, die solche Merkmale enthalten, um Personen festzustellen, die auf Grund dieser Merkmale als Verdächtige in Betracht kommen, ist zulässig, wenn die Aufklärung eines Verbrechens ansonsten aussichtslos oder wesentlich erschwert wäre und nur solche Daten einbezogen werden, die Gerichte und Sicherheitsbehörden für Zwecke eines Strafverfahrens oder sonst auf Grund bestehender Bundes- oder Landesgesetze ermittelt oder verarbeitet haben.
@@ -1337,7 +1337,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Ein automationsunterstützter Abgleich von Daten ist nur zulässig, soweit die Verhältnismäßigkeit zum Zweck der Maßnahme gewahrt wird. Dabei ist insbesondere darauf Bedacht zu nehmen, daß der angestrebte Erfolg in einem vertretbaren Verhältnis zu den voraussichtlich bewirkten Eingriffen in die Rechte unbeteiligter Dritter steht, und zu prüfen, ob nicht auch mit weniger eingreifenden Maßnahmen begründete Aussicht auf den angestrebten Erfolg besteht.
 
 ## § 149j
-<!-- {"label":"§ 149j","id":"NOR12039414","since":"1997-10-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 149j","id":"NOR40023173","since":"2002-01-01"} -->
 
 § 149j. (1) Die Entscheidung über den automationsunterstützten Datenabgleich obliegt im Fall des § 149i Abs. 1 dem Untersuchungsrichter, im Fall des § 149i Abs. 2 der Ratskammer; sie setzt einen Antrag des Staatsanwalts voraus. Der Beschluß, mit dem der Datenabgleich angeordnet wird, hat zu enthalten:
 - 1. die Tat, zu deren Aufklärung der Datenabgleich angeordnet wird, und ihre gesetzliche Bezeichnung,
@@ -1350,7 +1350,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (3) Wird einer Beschwerde gegen die Anordnung Folge gegeben oder die Anordnung des automationsunterstützten Datenabgleichs aus anderen Gründen widerrufen, so ist zugleich anzuordnen, daß alle in den Datenabgleich einbezogenen und alle durch ihn gewonnenen Daten zu vernichten und personenbezogene Daten, die auf andere Datenträger übertragen wurden, unverzüglich zu löschen sind (§ 3 Z 11 lit. a des Datenschutzgesetzes). Gleiches gilt, wenn der automationsunterstützte Datenabgleich ergibt, daß die Merkmale auf keine Person zutreffen.
 
 ## § 149k
-<!-- {"label":"§ 149k","id":"NOR12040861","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 149k","id":"NOR40023176","since":"2002-01-01"} -->
 
 § 149k. (1) Jeder Auftraggeber einer Datenverarbeitung, deren Daten in einen Abgleich nach § 149i einbezogen werden sollen, ist verpflichtet, die Datenverarbeitung auf die gesuchten Merkmale hin zu durchsuchen und alle Daten, die diese Merkmale enthalten, in lesbarer Form zu übermitteln. Hiebei hat er sich neben den gesuchten Merkmalen auf die Übermittlung der Namen, der Geburtsdaten und der Anschriften zu beschränken. Danach hat er allfällige Ergebnisse des Suchvorganges zu vernichten und – abweichend von den §§ 7 Abs. 4 und 18 Abs. 5 des Datenschutzgesetzes – lediglich die Daten der Übermittlung und den Beschluß nach Abs. 2 zu protokollieren.
 (2) Die Verpflichtung nach Abs. 1 hat der Untersuchungsrichter dem Auftraggeber mit Beschluß aufzutragen; dieser Beschluß hat die entsprechenden Anordnungen der Ratskammer (§ 149j Abs. 1 Z 2 bis 4) anzuführen. Die §§ 143 Abs. 2 und 145 sowie die Bestimmungen über die Hausdurchsuchung gelten sinngemäß.
@@ -1381,13 +1381,17 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (6) Dem Rechtsschutzbeauftragten gebührt als Entschädigung für die Erfüllung seiner Aufgaben nach diesem Abschnitt für jede, wenn auch nur begonnene Stunde ein Zehntel der Entschädigung eines Ersatzmitgliedes des Verfassungsgerichtshofes für einen Sitzungstag (§ 4 Abs. 3 des Verfassungsgerichtshofgesetzes). Für die Vergütung seiner Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift für Bundesbedienstete sinngemäß mit der Maßgabe, daß sein Wohnsitz als Dienstort gilt und daß ihm die Reisezulage in der Gebührenstufe 3 gebührt. Für die Bemessung der dem Rechtsschutzbeauftragten zustehenden Gebühren ist der Bundesminister für Justiz zuständig.
 
 ## § 149o
-<!-- {"label":"§ 149o","id":"NOR12040862","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 149o","id":"NOR40023178","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 149o. (1) Dem Rechtsschutzbeauftragten obliegt die Prüfung und Kontrolle der Anordnung und Durchführung einer optischen oder akustischen Überwachung nach § 149d Abs. 1 Z 3 und eines automationsunterstützten Datenabgleichs nach § 149i. Zu diesem Zweck haben ihm Gerichte, Staatsanwaltschaften und Sicherheitsbehörden jederzeit Akteneinsicht zu gewähren und sind ihm auf sein Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle Auskünfte zu erteilen. Es ist ihm Gelegenheit zu geben, die Durchführung der erwähnten besonderen Ermittlungsmaßnahmen zu überwachen, und es ist ihm jederzeit Zutritt zu allen Räumen zu gewähren, in denen Aufnahmen oder sonstige Überwachungsergebnisse aufbewahrt werden oder der Datenabgleich durchgeführt wird.
-(2) Beantragt der Staatsanwalt die Anordnung einer Überwachung nach § 149d Abs. 1 Z 3 oder die Anordnung eines Datenabgleichs nach § 149i, so hat er dem Rechtsschutzbeauftragten zugleich eine Ausfertigung dieses Antrags samt einer Abschrift der Anzeige und der maßgebenden Erhebungsergebnisse zu übermitteln sowie im Fall des § 149e Abs. 2 zweiter Satz um Ermächtigung zur Antragstellung zu ersuchen. Eine Ermächtigung zu einem Antrag auf Überwachung nach § 149d Abs. 1 Z 3 in den ausschließlich der Berufsausübung gewidmeten Räumlichkeiten einer der in § 152 Abs. 1 Z 4 und 5 oder in § 31 Abs. 1 des Mediengesetzes erwähnten Personen darf der Rechtsschutzbeauftragte nur erteilen, wenn besonders schwerwiegende Gründe vorliegen, die diesen Eingriff verhältnismäßig erscheinen lassen.
-(3) Einen Beschluß, mit dem die Ratskammer eine Überwachung nach § 149d Abs. 1 Z 3 anordnet oder genehmigt oder einen Datenabgleich nach § 149i anordnet, hat der Untersuchungsrichter samt Abschriften (Ablichtungen) aller Aktenstücke, die für die Beurteilung der Anordnungsgründe von Bedeutung sein können, unverzüglich dem Rechtsschutzbeauftragten zu übermitteln. Dieser hat zu beurteilen, ob wegen Fehlens einer Voraussetzung der Anordnung, wie, Tatverdacht, Anordnungsgrund oder Verhältnismäßigkeit, Beschwerde an den Gerichtshof zweiter Instanz zu erheben ist (§ 114). Dieses Beschwerderecht erlischt mit dem Ablauf der Rechtsmittelfrist des Beschuldigten.
+§ 149o. (1) Dem Rechtsschutzbeauftragten obliegt die Prüfung und Kontrolle der Anordnung und Durchführung
+- 1. einer optischen oder akustischen Überwachung nach § 149d Abs. 1 Z 2, die gegen eine Person gerichtet ist, die nach § 152 Abs. 1 Z 4 oder 5 oder § 31 Abs. 1 des Mediengesetzes von der Verbindlichkeit zur Ablegung eines Zeugnisses befreit ist,
+- 2. einer optischen oder akustischen Überwachung nach § 149d Abs. 1 Z 3 und
+- 3. eines automationsunterstützten Datenabgleichs nach § 149i.
+(1a) Gerichte, Staatsanwaltschaften und Sicherheitsbehörden haben dem Rechtsschutzbeauftragten zum Zweck der Wahrnehmung seiner Befugnisse nach Abs. 1 jederzeit Akteneinsicht zu gewähren und ihm auf sein verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle Auskünfte zu erteilen. Es ist ihm Gelegenheit zu geben, die Durchführung der im Abs. 1 angeführten besonderen Ermittlungsmaßnahmen zu überwachen, und es ist ihm jederzeit Zutritt zu allen Räumen zu gewähren, in denen Aufnahmen oder sonstige Überwachungsergebnisse aufbewahrt werden oder der Datenabgleich durchgeführt wird.
+(2) Beantragt der Staatsanwalt die Anordnung einer im Abs. 1 angeführten besonderen Ermittlungsmaßnahme, so hat er dem Rechtsschutzbeauftragten zugleich eine Ausfertigung dieses Antrags samt einer Abschrift der Anzeige und der maßgebenden Erhebungsergebnisse zu übermitteln sowie im Fall des § 149e Abs. 2 zweiter Satz um Ermächtigung zur Antragstellung zu ersuchen. Eine Ermächtigung zu einem Antrag auf Überwachung nach § 149d Abs. 1 Z 2 oder 3 in den ausschließlich der Berufsausübung gewidmeten Räumlichkeiten einer der in § 152 Abs. 1 Z 4 und 5 oder in § 31 Abs. 1 des Mediengesetzes erwähnten Personen darf der Rechtsschutzbeauftragte nur erteilen, wenn besonders schwerwiegende Gründe vorliegen, die diesen Eingriff verhältnismäßig erscheinen lassen.
+(3) Einen Beschluß, mit dem die Ratskammer eine im Abs. 1 angeführte besondere Ermittlungsmaßnahme anordnet oder genehmigt, hat der Untersuchungsrichter samt Abschriften (Ablichtungen) aller Aktenstücke, die für die Beurteilung der Anordnungsgründe von Bedeutung sein können, unverzüglich dem Rechtsschutzbeauftragten zu übermitteln. Dieser hat zu beurteilen, ob wegen Fehlens einer Voraussetzung der Anordnung, wie, Tatverdacht, Anordnungsgrund oder Verhältnismäßigkeit, Beschwerde an den Gerichtshof zweiter Instanz zu erheben ist (§ 114). Dieses Beschwerderecht erlischt mit dem Ablauf der Rechtsmittelfrist des Beschuldigten.
 (4) Nach Beendigung der Überwachung ist dem Rechtsschutzbeauftragten der Bericht nach § 149g Abs. 2 zu übermitteln und ihm Gelegenheit zu geben, die gesamte Aufnahme anzusehen und anzuhören sowie die hergestellten Bilder und schriftlichen Aufzeichnungen einzusehen, bevor diese zum Akt genommen werden (§ 149m Abs. 2). Er ist ferner berechtigt, die Vernichtung von Bildern und Teilen der schriftlichen Aufzeichnungen (§ 149g Abs. 6) zu beantragen und sich von der ordnungsgemäßen Vernichtung von Aufnahmen und Aufzeichnungen zu überzeugen. Das gleiche gilt für die ordnungsgemäße Löschung von Daten, die in einen Datenabgleich einbezogen oder durch ihn gewonnen wurden. Beabsichtigt der Untersuchungsrichter, einem solchen Antrag des Rechtsschutzbeauftragten nicht nachzukommen, so hat er unverzüglich die Entscheidung der Ratskammer einzuholen.
-(5) Bis zum 31. März eines jeden Jahres hat der Rechtsschutzbeauftragte dem Bundesminister für Justiz einen Bericht über seine Tätigkeit und seine Wahrnehmungen zur Anwendung der Bestimmungen über die optische und akustische Überwachung nach § 149d Abs. 1 Z 3 sowie über den automationsunterstützten Datenabgleich im vorangegangenen Jahr zu übermitteln.
+(5) Bis zum 31. März eines jeden Jahres hat der Rechtsschutzbeauftragte dem Bundesminister für Justiz und dem Bundesminister für Inneres einen Bericht über seine Tätigkeit und seine Wahrnehmungen zur Anwendung der Bestimmungen über die im Abs. 1 angeführten besonderen Ermittlungsmaßnahmen im vorangegangenen Jahr zu übermitteln.
 
 ## § 149p
 <!-- {"label":"§ 149p","id":"NOR12039420","since":"1998-01-01"} -->
@@ -1456,16 +1460,14 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Diese Vorschrift hat auch dann zu gelten, wenn Angestellte von Eisenbahnen und Dampfschiffen, Berg-, Hütten-, Hammer- und Walzwerksarbeiter, im Bundes-, Landes- oder Gemeindedienste stehende Sanitätspersonen, im öffentlichen oder Privatforstdienste stehende Personen vorzuladen sind.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12030461","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 159","id":"NOR40023180","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 159. Wenn ein Zeuge der ihm zugestellten Vorladung nicht Folge leistet, so ist er neuerlich unter Androhung einer Geldstrafe bis zu 10 000 S für den Fall des Nichterscheinens und unter der weiteren Drohung vorzuladen, daß ein Vorführungsbefehl gegen ihn werde erlassen werden. Bleibt der Zeuge ohne gültige Entschuldigungsgründe dennoch aus, so hat der Untersuchungsrichter die Geldstrafe wider ihn zu verhängen und den Vorführungsbefehl auszufertigen. In dringenden Fällen kann der Untersuchungsrichter schon nach dem ersten nicht gerechtfertigten Ausbleiben gegen ihn einen Vorführungsbefehl erlassen. Die Kosten der Vorführung hat der Zeuge zu vergüten.
-(BGBl. Nr. 423/1974, Art. I Z. 46)
+§ 159. Wenn ein Zeuge der ihm zugestellten Vorladung nicht Folge leistet, so ist er neuerlich unter Androhung einer Geldstrafe bis zu 726 Euro für den Fall des Nichterscheinens und unter der weiteren Drohung vorzuladen, daß ein Vorführungsbefehl gegen ihn werde erlassen werden. Bleibt der Zeuge ohne gültige Entschuldigungsgründe dennoch aus, so hat der Untersuchungsrichter die Geldstrafe wider ihn zu verhängen und den Vorführungsbefehl auszufertigen. In dringenden Fällen kann der Untersuchungsrichter schon nach dem ersten nicht gerechtfertigten Ausbleiben gegen ihn einen Vorführungsbefehl erlassen. Die Kosten der Vorführung hat der Zeuge zu vergüten.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12036863","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 160","id":"NOR40023181","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 160. Erscheint der Zeuge, verweigert er aber ohne gesetzlichen Grund, ein Zeugnis abzulegen oder den Zeugeneid zu leisten, so kann ihn der Untersuchungsrichter durch Verhängung einer Beugestrafe bis zu 10 000 S und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu anhalten, ohne daß deshalb die Fortsetzung oder Beendigung der Voruntersuchung aufgehalten werden muß. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung der Aussage des Zeugen oder zu dessen persönlichen Umständen außer Verhältnis stehen.
-(BGBl. Nr. 423/1974, Art. I Z. 47)
+§ 160. Erscheint der Zeuge, verweigert er aber ohne gesetzlichen Grund, ein Zeugnis abzulegen oder den Zeugeneid zu leisten, so kann ihn der Untersuchungsrichter durch Verhängung einer Beugestrafe bis zu 726 Euro und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu anhalten, ohne daß deshalb die Fortsetzung oder Beendigung der Voruntersuchung aufgehalten werden muß. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung der Aussage des Zeugen oder zu dessen persönlichen Umständen außer Verhältnis stehen.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12030463","since":"1975-12-31"} -->
@@ -2011,11 +2013,11 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 (4) Wenn mehrere Anklagepunkte vorliegen, kann er verfügen, daß über jeden oder über einzelne davon abgesondert zu verhandeln sei.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR12036889","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 233","id":"NOR40023182","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 233. (1) Dem Vorsitzenden liegt die Erhaltung der Ruhe und Ordnung und des der Würde des Gerichtes entsprechenden Anstandes im Gerichtssaal ob.
 (2) Vor Gericht ist jedermann ein Sitz zu gestatten.
-(3) Zeichen des Beifalles oder der Mißbilligung sind untersagt. Der Vorsitzende ist berechtigt, Personen, die die Sitzung durch solche Zeichen oder auf eine andere Weise stören, zur Ordnung zu ermahnen und nötigenfalls einzelne oder alle Zuhörer aus dem Sitzungssaal entfernen zu lassen. Widersetzt sich jemand oder werden die Störungen wiederholt, so kann der Vorsitzende über die Widersetzlichen eine Ordnungsstrafe bis zu 10 000 S, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
+(3) Zeichen des Beifalles oder der Mißbilligung sind untersagt. Der Vorsitzende ist berechtigt, Personen, die die Sitzung durch solche Zeichen oder auf eine andere Weise stören, zur Ordnung zu ermahnen und nötigenfalls einzelne oder alle Zuhörer aus dem Sitzungssaal entfernen zu lassen. Widersetzt sich jemand oder werden die Störungen wiederholt, so kann der Vorsitzende über die Widersetzlichen eine Ordnungsstrafe bis zu 726 Euro, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
 
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12030539","since":"1975-12-31"} -->
@@ -2023,18 +2025,16 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 § 234. Wenn der Angeklagte die Ordnung der Verhandlung durch ungeziemendes Benehmen stört und ungeachtet der Ermahnung des Vorsitzenden und der Androhung, daß er aus der Sitzung werde entfernt werden, nicht davon absteht, so kann er durch Beschluß des Gerichtshofes auf einige Zeit oder für die ganze Dauer der Verhandlung aus dieser entfernt, die Sitzung in seiner Abwesenheit fortgesetzt und ihm das Urteil durch ein Mitglied des Gerichtshofes in Gegenwart des Schriftführers verkündet werden.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR12030540","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 235","id":"NOR40023185","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 235. Der Vorsitzende hat darüber zu wachen, daß gegen niemand Beschimpfungen oder offenbar ungegründete oder zur Sache nicht gehörige Beschuldigungen vorgebracht werden. Hat sich der Angeklagte oder Privatankläger, der Privatbeteiligte, ein Zeuge oder ein Sachverständiger solche Äußerungen erlaubt, so kann der Gerichtshof gegen ihn auf Antrag des Beleidigten oder des Staatsanwaltes oder von Amts wegen eine Ordnungsstrafe bis zu 10 000 S, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
-(BGBl. Nr. 423/1974, Art. I Z. 72)
+§ 235. Der Vorsitzende hat darüber zu wachen, daß gegen niemand Beschimpfungen oder offenbar ungegründete oder zur Sache nicht gehörige Beschuldigungen vorgebracht werden. Hat sich der Angeklagte oder Privatankläger, der Privatbeteiligte, ein Zeuge oder ein Sachverständiger solche Äußerungen erlaubt, so kann der Gerichtshof gegen ihn auf Antrag des Beleidigten oder des Staatsanwaltes oder von Amts wegen eine Ordnungsstrafe bis zu 726 Euro, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12030541","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 236","id":"NOR40023187","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 236. (1) Macht sich ein Parteienvertreter (Verteidiger, Vertreter des Privatanklägers oder Privatbeteiligten), der nicht der Disziplinargewalt einer Standesbehörde unterliegt, eines solchen Verhaltens schuldig oder verletzt er die dem Gerichte gebührende Achtung, so kann er vom Gerichtshof mit einem Verweis oder einer Geldstrafe bis zum Betrage von 10 000 S belegt werden. (BGBl. Nr. 423/1974, Art. I Z. 73)
-(2) Setzt ein solcher Parteienvertreter sein ungebührliches Benehmen fort, so kann ihm der Vorsitzende das Wort entziehen und die Partei zur Wahl eines anderen Vertreters auffordern. Kommt der Angeklagte einer solchen Aufforderung nicht nach, so kann ihm auch von Amts wegen ein Verteidiger beigegeben werden. (BGBl. Nr. 569/1973, Art. III Z. 5)
+§ 236. (1) Macht sich ein Parteienvertreter (Verteidiger, Vertreter des Privatanklägers oder Privatbeteiligten), der nicht der Disziplinargewalt einer Standesbehörde unterliegt, eines solchen Verhaltens schuldig oder verletzt er die dem Gerichte gebührende Achtung, so kann er vom Gerichtshof mit einem Verweis oder einer Geldstrafe bis zum Betrage von 726 Euro belegt werden.
+(2) Setzt ein solcher Parteienvertreter sein ungebührliches Benehmen fort, so kann ihm der Vorsitzende das Wort entziehen und die Partei zur Wahl eines anderen Vertreters auffordern. Kommt der Angeklagte einer solchen Aufforderung nicht nach, so kann ihm auch von Amts wegen ein Verteidiger beigegeben werden.
 (3) Bei erschwerenden Umständen kann der Gerichtshof zweiter Instanz auf Antrag des Gerichtes dem schuldigen Parteienvertreter auch die Befugnis, als Vertreter in Strafsachen vor Gericht zu erscheinen, für die Dauer von einem bis zu sechs Monaten entziehen.
-(BGBl. Nr. 273/1971, Art. II Z. 13)
 
 ## § 236a
 <!-- {"label":"§ 236a","id":"NOR12030542","since":"1975-12-31"} -->
@@ -2081,11 +2081,11 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 (2) Bei den Sachverständigen kann der Vorsitzende in allen Fällen, in denen er es für die Erforschung der Wahrheit zweckdienlich findet, verfügen, daß sie sowohl während der Vernehmung des Angeklagten als auch der Zeugen im Sitzungssaale bleiben.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12030549","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 242","id":"NOR40023190","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 242. (1) Wenn Zeugen oder Sachverständige, der an sie ergangenen Vorladung ungeachtet, bei der Hauptverhandlung nicht erscheinen, so kann der Gerichtshof deren ungesäumte Vorführung verfügen.
 (2) Ist diese nicht möglich, so entscheidet der Gerichtshof nach Anhörung des Anklägers und des Angeklagten oder seines Verteidigers, ob die Hauptverhandlung vertagt oder fortgesetzt werden und statt der mündlichen Abhörung jener Zeugen oder Sachverständigen die Verlesung ihrer in der Voruntersuchung abgelegten Aussagen vorgenommen werden soll.
-(3) Der Ausgebliebene ist zu einer Geldstrafe bis 10 000 S zu verurteilen. Ist die Hauptverhandlung vertagt worden, so hat er überdies die Kosten der durch sein Ausbleiben vereitelten Sitzung zu tragen. Auch kann, um sein Erscheinen bei der neu angeordneten Sitzung zu sichern, ein Vorführungsbefehl wider ihn erlassen werden. (BGBl. Nr. 423/1974, Art. I Z. 75)
+(3) Der Ausgebliebene ist zu einer Geldstrafe bis 726 Euro zu verurteilen. Ist die Hauptverhandlung vertagt worden, so hat er überdies die Kosten der durch sein Ausbleiben vereitelten Sitzung zu tragen. Auch kann, um sein Erscheinen bei der neu angeordneten Sitzung zu sichern, ein Vorführungsbefehl wider ihn erlassen werden.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12030550","since":"1975-12-31"} -->
@@ -2218,7 +2218,7 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 - 3. wenn der Gerichtshof erkennt, daß die der Anklage zugrunde liegende Tat vom Gesetze nicht mit Strafe bedroht oder der Tatbestand nicht hergestellt oder nicht erwiesen sei, daß der Angeklagte die ihm zur Last gelegte Tat begangen habe, oder daß Umstände vorliegen, durch die die Strafbarkeit aufgehoben oder die Verfolgung aus anderen als den unter Z. 1 und 2 angegebenen Gründen ausgeschlossen ist.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12030567","since":"1975-12-31"} -->
+<!-- {"label":"§ 260","id":"NOR40023192","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 260. (1) Wird der Angeklagte schuldig befunden, so muß das Strafurteil aussprechen:
 - 1. welcher Tat der Angeklagte schuldig befunden worden ist, und zwar unter ausdrücklicher Bezeichnung der einen bestimmten Strafsatz bedingenden Tatumstände;
@@ -2227,9 +2227,10 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizufügen:
 - 4. welche strafgesetzlichen Bestimmungen auf ihn angewendet wurden;
 - 5. die Entscheidung über die geltend gemachten Entschädigungsansprüche und über die Prozeßkosten.
-(2) Wird der Angeklagte wegen vorsätzlicher und fahrlässiger Taten zu einer mehr als einjährigen Freiheitsstrafe verurteilt, so ist im Anschluß an den Strafausspruch festzustellen, ob auf eine oder mehrere vorsätzlich begangene strafbare Handlungen eine mehr als einjährige Freiheitsstrafe entfällt.
+(2) Wird der Angeklagte wegen vorsätzlicher und fahrlässiger Taten
+- 1. zu einer mehr als einjährigen Freiheitsstrafe verurteilt, so ist im Anschluss an den Strafausspruch festzustellen, ob auf eine oder mehrere vorsätzlich begangene strafbare Handlungen eine mehr als einjährige Freiheitsstrafe entfällt, oder
+- 2. zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mehr als sechs Monaten verurteilt, so ist im Anschluss an den Strafausspruch festzustellen, ob auf eine oder mehrere vorsätzlich begangene strafbare Handlungen eine nicht bedingt nachgesehene Freiheitsstrafe von mehr als sechs Monaten entfällt.
 (3) Ist die im Abs. 2 genannte Feststellung im Strafurteil unterblieben, so ist sie von Amts wegen oder auf Antrag eines zur Ergreifung der Nichtigkeitsbeschwerde Berechtigten mit Beschluß nachzuholen. Gegen diesen Beschluß, der dem Ankläger und dem Angeklagten zuzustellen ist, steht jedem zur Ergreifung der Nichtigkeitsbeschwerde Berechtigten die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu. Ist außer über die Beschwerde noch über eine von wem immer ergriffene Nichtigkeitsbeschwerde zu entscheiden, so entscheidet der Oberste Gerichtshof auch über die Beschwerde.
-(BGBl. Nr. 423/1974, Art. I Z. 80)
 
 ## § 261
 <!-- {"label":"§ 261","id":"NOR12036941","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
@@ -2778,9 +2779,9 @@ Die Geschworenen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflic
 (2) Mehrere Abdrucke dieser Belehrung sowie der Bestimmungen der §§ 326, 329, 330, 331, 332 Abs. 1 bis 3 sowie des § 340 sollen im Beratungszimmer der Geschworenen angeschlagen sein.
 
 ## § 326
-<!-- {"label":"§ 326","id":"NOR12036962","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 326","id":"NOR40023193","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 326. Die Geschworenen dürfen ihr Beratungszimmer nicht verlassen, bevor sie ihren Ausspruch über die an sie gerichteten Fragen gefällt haben. Niemand darf während der Beratung und Abstimmung ohne Bewilligung des Vorsitzenden in ihr Beratungszimmer eintreten; auch ist den Geschworenen jeder Verkehr mit dritten Personen untersagt. Gegen Geschworene und dritte Personen, die diesem Verbot zuwiderhandeln, ist vom Gerichtshof eine Ordnungsstrafe bis zu 10 000 S zu verhängen. Gegen eine solche Entscheidung steht dem Bestraften die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu.
+§ 326. Die Geschworenen dürfen ihr Beratungszimmer nicht verlassen, bevor sie ihren Ausspruch über die an sie gerichteten Fragen gefällt haben. Niemand darf während der Beratung und Abstimmung ohne Bewilligung des Vorsitzenden in ihr Beratungszimmer eintreten; auch ist den Geschworenen jeder Verkehr mit dritten Personen untersagt. Gegen Geschworene und dritte Personen, die diesem Verbot zuwiderhandeln, ist vom Gerichtshof eine Ordnungsstrafe bis zu 726 Euro zu verhängen. Gegen eine solche Entscheidung steht dem Bestraften die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu.
 
 ## § 327
 <!-- {"label":"§ 327","id":"NOR12036963","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
@@ -3176,10 +3177,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 375. Wenn bei einem Beschuldigten ein nach allem Anscheine fremdes Gut gefunden wird, dessen Eigentümer er nicht angeben kann oder will, und wenn sich binnen einer angemessenen Frist niemand mit einem Eigentumsanspruche gemeldet hat, ist vom Untersuchungsrichter die Beschreibung eines solchen Gutes so abzufassen, daß es zwar vom Eigentümer erkannt werden kann, daß jedoch einige wesentliche Unterscheidungszeichen verschwiegen werden, um ihre Bezeichnung dem Eigentümer als Beweis seines Rechtes vorzubehalten.
 
 ## § 376
-<!-- {"label":"§ 376","id":"NOR12030700","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 376","id":"NOR40023194","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 376. (1) Eine solche Beschreibung ist durch Edikt an den Orten öffentlich bekanntzumachen, wo sich der Beschuldigte aufgehalten hat oder wo die ihm zur Last gelegten strafbaren Handlungen begangen wurden. In diesem Edikt ist der Eigentümer aufzufordern, daß er sich binnen Jahresfrist vom Tage der dritten Einschaltung des Ediktes melde und sein Eigentumsrecht nachweise.
-(2) Die Auffindung von Gegenständen, deren Wert 5 000 S nicht erreicht und derentwegen eine unverzügliche abgesonderte Bekanntmachung nicht aus anderen Gründen notwendig erscheint, kann von Zeit zu Zeit in gemeinsamen Edikten bekanntgemacht werden. (BGBl. Nr. 175/1963, Art. II Abs. 1 Z. 3)
+(2) Die Auffindung von Gegenständen, deren Wert 363 Euro nicht erreicht und derentwegen eine unverzügliche abgesonderte Bekanntmachung nicht aus anderen Gründen notwendig erscheint, kann von Zeit zu Zeit in gemeinsamen Edikten bekanntgemacht werden.
 
 ## § 377
 <!-- {"label":"§ 377","id":"NOR12030701","since":"1975-12-31"} -->
@@ -3208,28 +3209,27 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Werden Beschuldigte zu Wagen befördert, so haben die Gemeinden den nötigen Vorspann beizuschaffen und dafür die Vergütung nach den für den Vorspann bestehenden Vorschriften anzusprechen.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR12039120","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 381","id":"NOR40023202","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
 - 1. einen Pauschalbetrag als Anteil an den im folgenden nicht besonders angeführten Kosten der Strafrechtspflege einschließlich der Kosten von Amtshandlungen der Sicherheitsbehörden und ihrer Organe im Dienste der Strafjustiz (Pauschalkostenbeitrag);
-- 2. die Gebühren der Sachverständigen, sofern diese Gebühren insgesamt den Betrag von 1 000 S übersteigen;
+- 2. die Gebühren der Sachverständigen, sofern diese Gebühren insgesamt den Betrag von 73 Euro übersteigen;
 - 3. eine Vergütung für Auskünfte, Befunde und Gutachten von Behörden (Ämtern, Anstalten) in der Höhe, wie sie für solche Auskünfte, Befunde und Gutachten in Privatangelegenheiten zu entrichten wäre;
-- 4. die Kosten der Beförderung und Bewachung des Beschuldigten im Zusammenhang mit seiner Überstellung aus einem anderen Staat sowie die Kosten aus dem Ausland geladener Zeugen, sofern diese Kosten insgesamt den Betrag von 1 000 S übersteigen;
-- 5. die durch die Beschlagnahme von Sachen verursachten Kosten, sofern sie insgesamt den Betrag von 1 000 S übersteigen;
+- 4. die Kosten der Beförderung und Bewachung des Beschuldigten im Zusammenhang mit seiner Überstellung aus einem anderen Staat sowie die Kosten aus dem Ausland geladener Zeugen, sofern diese Kosten insgesamt den Betrag von 73 Euro übersteigen;
+- 5. die durch die Beschlagnahme von Sachen verursachten Kosten, sofern sie insgesamt den Betrag von 73 Euro übersteigen;
 - 6. die Kosten der Vollstreckung des Strafurteiles, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe;
 - 7. die im Strafverfahren zu entrichtenden Gerichtsgebühren;
 - 8. die Kosten der Verteidiger und anderer Parteienvertreter.
-(BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 145/1969, Art. II Z. 2)
-(2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3, 7 und 8 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391. (BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 145/1969, Art. II Z. 2)
+(2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3, 7 und 8 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391.
 (3) Der Pauschalkostenbeitrag (Abs. 1 Z 1) darf folgende Beträge nicht übersteigen:
-- 1. im Verfahren vor den Geschworenengerichten 60 000 S,
-- 2. im Verfahren vor den Schöffengerichten 30 000 S,
-- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 12 000 S,
-- 4. im Verfahren vor den Bezirksgerichten 6 000 S.
-(4) Spricht ein Gerichtshof lediglich eine Verurteilung wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung aus, so darf der Pauschalkostenbeitrag den für das Verfahren vor den Bezirksgerichten vorgesehenen Betrag nicht übersteigen. Im Verfahren vor den Bezirksgerichten auf Grund einer Privatanklage ist ein Pauschalkostenbeitrag nicht zu bestimmen, wenn keine Hauptverhandlung stattgefunden hat und auch keine Zeugen- oder Sachverständigengebühren aufgelaufen sind. (BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 423/1974, Art. I Z. 109)
-(5) Bei Bemessung des Pauschalkostenbeitrages sind die Belastung der im Strafverfahren tätigen Behörden und Dienststellen und das Ausmaß der diesen erwachsenen, nicht besonders zu vergütenden Auslagen sowie das Vermögen, das Einkommen und die anderen für die wirtschaftliche Leistungsfähigkeit des Ersatzpflichtigen maßgebenden Umstände zu berücksichtigen. (BGBl. Nr. 267/1968, Art. I)
-(6) Die Kosten für die Beiziehung eines Dolmetschers sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Angeklagte der Gerichtssprache nicht hinreichend kundig ist. Das gleiche gilt für Kosten, die daraus erwachsen, daß der Angeklagte wegen eines Gebrechens nicht fähig ist, sich mit dem Gericht zu verständigen, und eine Person zugezogen werden muß, die fähig ist, die Verständigung zwischen dem Gericht und dem Angeklagten zu vermitteln. Weitergehende Rechte, die sprachlichen Minderheiten bundesgesetzlich eingeräumt sind, bleiben unberührt. (BGBl. Nr. 267/1968, Art. I)
-(7) Die Kosten der Verwahrungs- und Untersuchungshaft sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen. (BGBl. Nr. 145/1969, Art. II Z. 2; BGBl. Nr. 423/1974, Art. I Z. 109)
+- 1. im Verfahren vor den Geschworenengerichten 4 361 Euro,
+- 2. im Verfahren vor den Schöffengerichten 2 181 Euro,
+- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 872 Euro,
+- 4. im Verfahren vor den Bezirksgerichten 436 Euro.
+(4) Spricht ein Gerichtshof lediglich eine Verurteilung wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung aus, so darf der Pauschalkostenbeitrag den für das Verfahren vor den Bezirksgerichten vorgesehenen Betrag nicht übersteigen. Im Verfahren vor den Bezirksgerichten auf Grund einer Privatanklage ist ein Pauschalkostenbeitrag nicht zu bestimmen, wenn keine Hauptverhandlung stattgefunden hat und auch keine Zeugen- oder Sachverständigengebühren aufgelaufen sind.
+(5) Bei Bemessung des Pauschalkostenbeitrages sind die Belastung der im Strafverfahren tätigen Behörden und Dienststellen und das Ausmaß der diesen erwachsenen, nicht besonders zu vergütenden Auslagen sowie das Vermögen, das Einkommen und die anderen für die wirtschaftliche Leistungsfähigkeit des Ersatzpflichtigen maßgebenden Umstände zu berücksichtigen.
+(6) Die Kosten für die Beiziehung eines Dolmetschers sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Angeklagte der Gerichtssprache nicht hinreichend kundig ist. Das gleiche gilt für Kosten, die daraus erwachsen, daß der Angeklagte wegen eines Gebrechens nicht fähig ist, sich mit dem Gericht zu verständigen, und eine Person zugezogen werden muß, die fähig ist, die Verständigung zwischen dem Gericht und dem Angeklagten zu vermitteln. Weitergehende Rechte, die sprachlichen Minderheiten bundesgesetzlich eingeräumt sind, bleiben unberührt.
+(7) Die Kosten der Verwahrungs- und Untersuchungshaft sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen.
 
 ## § 382
 <!-- {"label":"§ 382","id":"NOR12030706","since":"1975-12-31"} -->
@@ -3262,9 +3262,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 387. (Aufgehoben; BGBl. Nr. 145/1969, Art. II Z. 3)
 
 ## § 388
-<!-- {"label":"§ 388","id":"NOR12040871","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 388","id":"NOR40023203","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 388. Im Fall eines außergerichtlichen Tatausgleichs kann der Staatsanwalt von der Verfolgung erst zurücktreten oder das Gericht das Strafverfahren erst einstellen, nachdem der Verdächtige einen Pauschalkostenbeitrag bis zu 2 000 S bezahlt hat. Die Zahlung eines Pauschalkostenbeitrags ist insoweit nachzusehen, als dadurch der zu einer einfachen Lebensführung notwendige Unterhalt des Verdächtigen und seiner Familie, für deren Unterhalt er zu sorgen hat, oder die Erfüllung des Tatausgleichs gefährdet würde.
+§ 388. Im Fall eines außergerichtlichen Tatausgleichs kann der Staatsanwalt von der Verfolgung erst zurücktreten oder das Gericht das Strafverfahren erst einstellen, nachdem der Verdächtige einen Pauschalkostenbeitrag bis zu 145 Euro bezahlt hat. Die Zahlung eines Pauschalkostenbeitrags ist insoweit nachzusehen, als dadurch der zu einer einfachen Lebensführung notwendige Unterhalt des Verdächtigen und seiner Familie, für deren Unterhalt er zu sorgen hat, oder die Erfüllung des Tatausgleichs gefährdet würde.
 
 ## § 389
 <!-- {"label":"§ 389","id":"NOR12039121","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -3302,23 +3302,23 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Die Beschwerden sind bei dem Gerichte, das in erster Instanz entschieden hat, längstens binnen vierzehn Tagen zu überreichen und von diesem an den Gerichtshof zweiter Instanz einzubegleiten, der darüber endgültig entscheidet.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR12040873","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 393","id":"NOR40023204","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 393. (1) Wer sich im Strafverfahren eines Vertreters bedient, hat in der Regel auch die für diese Vertretung auflaufenden Kosten, und zwar selbst in dem Falle zu zahlen, wenn ihm ein solcher Vertreter von Amts wegen beigegeben wird.
 (1a) Ein Beschuldigter, dem ein Verteidiger nach § 41 Abs. 2 beigegeben wurde, hat einen Pauschalbeitrag zu dessen Kosten zu tragen, wenn ihm der Ersatz der Prozeßkosten überhaupt zur Last fällt und sein und seiner Familie, für deren Unterhalt er zu sorgen hat, zur einfachen Lebensführung notwendiger Unterhalt dadurch nicht beeinträchtigt wird. Für die Bemessung dieses Pauschalbeitrages gelten die im § 393a Abs. 1 angeführten Grundsätze und die dort genannten Höchstbeträge.
 (2) Einem nach § 41 Abs. 2 beigegebenen Verteidiger sind auf sein Verlangen die nötig gewesenen und wirklich bestrittenen baren Auslagen vom Bund zu vergüten. Zu diesen Auslagen gehören auch die Kosten eines Dolmetschers, soweit dessen Beiziehung zu den Besprechungen zwischen dem Verteidiger und dem Beschuldigten notwendig war; solche Kosten sind bis zu dem Ausmaß zu vergüten, das sich in sinngemäßer Anwendung der Bestimmungen des Gebührenanspruchsgesetzes 1975 ergibt.
-(3) Dem Pflichtverteidiger (§ 42 Abs. 2) gebührt für seine Tätigkeit eine von Amts wegen auszuzahlende Entlohnung von 2 500 S, mit der auch die Barauslagen abgegolten sind, zuzüglich der darauf entfallenden Umsatzsteuer. Schreitet bei der Haftverhandlung ein anderer Verteidiger für den Beschuldigten ein, so steht dem Pflichtverteidiger für seine Tätigkeit die Hälfte des angeführten Betrages zu. Wird der Beschuldigte verurteilt und gemäß § 389 zum Kostenersatz verpflichtet, so hat er die Kosten des bei der Haftverhandlung einschreitenden Pflichtverteidigers zu ersetzen, es sei denn, daß die Voraussetzungen des § 41 Abs. 2 vorliegen.
+(3) Dem Pflichtverteidiger (§ 42 Abs. 2) gebührt für seine Tätigkeit eine von Amts wegen auszuzahlende Entlohnung von 182 Euro, mit der auch die Barauslagen abgegolten sind, zuzüglich der darauf entfallenden Umsatzsteuer. Schreitet bei der Haftverhandlung ein anderer Verteidiger für den Beschuldigten ein, so steht dem Pflichtverteidiger für seine Tätigkeit die Hälfte des angeführten Betrages zu. Wird der Beschuldigte verurteilt und gemäß § 389 zum Kostenersatz verpflichtet, so hat er die Kosten des bei der Haftverhandlung einschreitenden Pflichtverteidigers zu ersetzen, es sei denn, daß die Voraussetzungen des § 41 Abs. 2 vorliegen.
 (4) In den Fällen, in denen dem Beschuldigten, dem Privatankläger, dem Privatbeteiligten (§ 48) oder dem, der eine wissentlich falsche Anzeige gemacht hat, der Ersatz der Prozeßkosten überhaupt zur Last fällt, haben diese Personen auch alle Kosten der Verteidigung und der Vertretung zu ersetzen.
 (5) Soweit jedoch der Privatbeteiligte mit seinen privatrechtlichen Ansprüchen auf den Zivilrechtsweg verwiesen worden ist, bilden die zur zweckentsprechenden Geltendmachung seiner Ansprüche im Strafverfahren aufgewendeten Kosten seines Vertreters einen Teil der Kosten des zivilgerichtlichen Verfahrens, in dem über den Anspruch erkannt wird.
 
 ## § 393a
-<!-- {"label":"§ 393a","id":"NOR12040874","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 393a","id":"NOR40023206","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 393a. (1) Wird ein nicht lediglich auf Grund einer Privatanklage oder der Anklage eines Privatbeteiligten (§ 48) Angeklagter freigesprochen oder das Strafverfahren nach Durchführung einer Hauptverhandlung gemäß § 227 oder nach einer gemäß den §§ 353, 362 oder 363a erfolgten Wiederaufnahme oder Erneuerung des Strafverfahrens eingestellt, so hat ihm der Bund auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfaßt die nötig gewesenen und vom Angeklagten wirklich bestrittenen baren Auslagen und außer im Fall des § 41 Abs. 2 auch einen Pauschalbeitrag zu den Kosten des Verteidigers, dessen sich der Angeklagte bedient. Der Pauschalbeitrag ist unter Bedachtnahme auf den Umfang und die Schwierigkeit der Verteidigung und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf folgende Beträge nicht übersteigen:
-- 1. im Verfahren vor den Geschworenengerichten 60 000 S,
-- 2. im Verfahren vor den Schöffengerichten 30 000 S,
-- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 15 000 S,
-- 4. im Verfahren vor den Bezirksgerichten 5 000 S.
+- 1. im Verfahren vor den Geschworenengerichten 4 361 Euro,
+- 2. im Verfahren vor den Schöffengerichten 2 181 Euro,
+- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 1 091 Euro,
+- 4. im Verfahren vor den Bezirksgerichten 364 Euro.
 (2) Wird ein Angeklagter in einem Strafverfahren, in dem die Vertretung durch einen Verteidiger in der Hauptverhandlung zwingend vorgeschrieben war (§ 41 Abs. 1 Z 1 und 2), lediglich einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung für schuldig erkannt, so gebührt ihm ein angemessener Teil des im Fall eines Freispruches oder einer Einstellung nach Abs. 1 Z 1, 2 oder 3 zustehenden Betrages.
 (3) Der Ersatzanspruch ist ausgeschlossen, soweit der Angeklagte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder weil die Ermächtigung zur Strafverfolgung in der Hauptverhandlung zurückgenommen worden ist. Der Ersatzanspruch steht auch dann nicht zu, wenn die Strafbarkeit der Tat aus Gründen entfällt, die erst nach Einbringung der Anklageschrift oder des Antrages auf Bestrafung eingetreten sind.
 (4) Der Antrag ist bei sonstigem Ausschluß innerhalb von drei Jahren nach der Entscheidung oder Verfügung zu stellen.
@@ -3422,10 +3422,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (BGBl. Nr. 423/1974, Art. I Z. 114)
 
 ## § 408
-<!-- {"label":"§ 408","id":"NOR12039124","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 408","id":"NOR40023208","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 § 408. (1) Ist der Verfall oder die Einziehung von Vermögenswerten oder Gegenständen ausgesprochen und befinden sich diese nicht bereits in gerichtlicher Verwahrung, so ist der Verurteilte oder sonst Betroffene (§ 444) vom Strafgericht schriftlich aufzufordern, sie binnen vierzehn Tagen zu erlegen oder dem Gericht die Verfügungsmacht zu übertragen, widrigenfalls zwangsweise vorgegangen werden würde. Kommt der Verfügungsberechtigte dieser Aufforderung nicht nach, so ist die Einbringungsstelle um die Einleitung der Exekution zu ersuchen.
-(2) Ein verfallener oder eingezogener Gegenstand, dessen Wert 30 000 S übersteigt, ist der Finanzlandesdirektion zur Verfügung zu stellen, in deren Sprengel das Gericht seinen Sitz hat. Im übrigen sind verfallene oder eingezogene Gegenstände, die in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse sind, den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen, Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten.
+(2) Ein verfallener oder eingezogener Gegenstand, dessen Wert 2 181 Euro übersteigt, ist der Finanzlandesdirektion zur Verfügung zu stellen, in deren Sprengel das Gericht seinen Sitz hat. Im übrigen sind verfallene oder eingezogene Gegenstände, die in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse sind, den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen, Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten.
 
 ## § 409
 <!-- {"label":"§ 409","id":"NOR12039125","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -3477,9 +3477,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 414. Ist vom Beschuldigten den Umständen nach anzunehmen, daß er die Flucht ergriffen habe, oder wird ein Abwesender eines Verbrechens oder Vergehens unter Umständen beschuldigt, die nach § 175 seine Verhaftung rechtfertigen würden, so haben sich die mit der Erforschung und Verfolgung der Verbrechen und Vergehen beauftragten Behörden zur Habhaftwerdung des Beschuldigten nach Umständen der Hausdurchsuchung, der Ersuchschreiben an andere Behörden, in deren Bereich er anzutreffen sein dürfte, der gerichtlichen Nacheile oder Steckbriefe zu bedienen.
 
 ## § 414a
-<!-- {"label":"§ 414a","id":"NOR12036909","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 414a","id":"NOR40023210","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 414a. Unter den im § 149a angeführten Voraussetzungen kann das Gericht die Überwachung eines Fernmeldeverkehrs einschließlich der Aufnahme und schriftlichen Aufzeichnung seines Inhalts anordnen, wenn zu erwarten ist, daß dadurch der Aufenthaltsort des flüchtigen oder abwesenden Beschuldigten ausgeforscht werden kann. Die §§ 149b und 149c sind sinngemäß anzuwenden.
+§ 414a. Unter den im § 149a angeführten Voraussetzungen kann das Gericht die Überwachung eines Fernmeldeverkehrs, unter den im § 149d angführten Voraussetzungen die optische und akustische Überwachung von Personen unter Verwendung technischer Mittel anordnen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass dadurch der Aufenthaltsort des flüchtigen oder abwesenden Beschuldigten ausgeforscht werden kann. Die Anordnung einer optischen oder akustischen Überwachung nach § 149d Abs. 1 Z 3 ist jedoch – abgesehen von der Wahrung der Verhältnismäßigkeit (§ 149d Abs. 3) – nur zulässig, wenn die Ausforschung des Aufenthaltsortes ansonsten aussichtslos oder wesentlich erschwert wäre. Die §§ 149b und 149c sowie die §§ 149e bis 149h und 149m bis 149p sind jeweils sinngemäß anzuwenden.
 
 ## § 415
 <!-- {"label":"§ 415","id":"NOR12030747","since":"1975-12-31"} -->
@@ -3656,9 +3656,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (4) Das Urteil kann in sinngemäßer Anwendung der §§ 463 bis 468 (§ 489) zugunsten und zum Nachteil des Betroffenen mit Berufung angefochten werden; § 444 Abs. 1 letzter Satz gilt entsprechend.
 
 ## § 445a
-<!-- {"label":"§ 445a","id":"NOR12039133","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 445a","id":"NOR40023211","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 445a. (1) Über einen Antrag auf Einziehung in einem selbständigen Verfahren kann das Bezirksgericht nach Anhörung des Anklägers und der Betroffenen (§ 444) durch Beschluß entscheiden, wenn der Wert des von der Einziehung bedrohten Gegenstandes 10 000 S nicht übersteigt oder es sich um einen Gegenstand handelt, dessen Besitz allgemein verboten ist. Sofern der Aufenthaltsort des Betroffenen im Ausland liegt oder ohne besonderen Verfahrensaufwand nicht feststellbar ist, kann von dessen Anhörung abgesehen werden.
+§ 445a. (1) Über einen Antrag auf Einziehung in einem selbständigen Verfahren kann das Bezirksgericht nach Anhörung des Anklägers und der Betroffenen (§ 444) durch Beschluß entscheiden, wenn der Wert des von der Einziehung bedrohten Gegenstandes 726 Euro nicht übersteigt oder es sich um einen Gegenstand handelt, dessen Besitz allgemein verboten ist. Sofern der Aufenthaltsort des Betroffenen im Ausland liegt oder ohne besonderen Verfahrensaufwand nicht feststellbar ist, kann von dessen Anhörung abgesehen werden.
 (2) Gegen einen Beschluß nach Abs. 1 steht dem Betroffenen und dem Ankläger die binnen vierzehn Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof zu. Die Beschwerde ist dem Gegner mit dem Bedeuten mitzuteilen, daß er binnen vierzehn Tagen eine Gegenausführung überreichen könne.
 
 ## § 446
@@ -4000,19 +4000,19 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Wird dem Rechtsbrecher eine Weisung erteilt, welche die Interessen des Verletzten unmittelbar berührt, so ist dieser hievon zu verständigen.
 
 ## § 494a
-<!-- {"label":"§ 494a","id":"NOR12040881","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 494a","id":"NOR40023212","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **III. Widerruf einer bedingten Nachsicht**
-§ 494a. (1) Wird jemand wegen einer strafbaren Handlung verurteilt, die er vor Ablauf der Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, einer bedingten Strafnachsicht oder bedingten Entlassung begangen hat, so hat das erkennende Gericht nach den folgenden Bestimmungen vorzugehen:
+§ 494a. (1) Wird jemand wegen einer strafbaren Handlung verurteilt, die er vor Ablauf der Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, einer bedingten Nachsicht oder bedingten Entlassung begangen hat, so hat das erkennende Gericht nach den folgenden Bestimmungen vorzugehen:
 - 1. Liegen die Voraussetzungen für ein Unterbleiben des nachträglichen Ausspruches der Strafe (§§ 15, 16 JGG) vor, so ist auszusprechen, daß die neue Verurteilung für einen solchen Ausspruch keinen Anlaß bildet.
-- 2. Liegen die Voraussetzungen für das Absehen vom Widerruf einer bedingten Strafnachsicht oder bedingten Entlassung vor, so ist auszusprechen, daß von einem Widerruf aus Anlaß der neuen Verurteilung abgesehen wird.
+- 2. Liegen die Voraussetzungen für das Absehen vom Widerruf einer bedingten Nachsicht oder bedingten Entlassung vor, so ist auszusprechen, daß von einem Widerruf aus Anlaß der neuen Verurteilung abgesehen wird.
 - 3. Liegen die Voraussetzungen für einen nachträglichen Ausspruch der Strafe (§§ 15, 16 JGG) vor, so ist die Strafe in einem Ausspruch so zu bemessen, wie wenn die Verurteilung wegen beider strafbarer Handlungen gemeinsam erfolgt wäre; im übrigen ist auszusprechen, daß in dem Verfahren, in dem der Schuldspruch unter Vorbehalt der Strafe ergangen ist, ein nachträglicher Strafausspruch nicht mehr in Betracht kommt.
-- 4. Liegen die Voraussetzungen für den Widerruf einer bedingten Strafnachsicht oder bedingten Entlassung vor, so ist der Widerruf auszusprechen.
-(2) Ein Ausspruch nach Abs. 1 Z. 4 steht dem Einzelrichter beim Gerichtshof erster Instanz nur bei Strafen und Strafresten zu, die das Ausmaß von je fünf Jahren nicht übersteigen, und dem Bezirksgericht nur bei Strafen und Strafresten, die das Ausmaß von je einem Jahr nicht übersteigen. Der Widerruf einer bedingten Entlassung aus einer lebenslangen Freiheitsstrafe ist dem Schöffen- oder Geschworenengericht vorbehalten. Soweit das erkennende Gericht sonach eine Entscheidung nach Abs. 1 Z. 4 nicht treffen darf, hat es auszusprechen, daß die Entscheidung über den Widerruf dem Gericht vorbehalten bleibt, dem sonst die Entscheidung zukäme.
+- 4. Liegen die Voraussetzungen für den Widerruf einer bedingten Nachsicht oder bedingten Entlassung vor, so ist der Widerruf auszusprechen.
+(2) Ein Ausspruch nach Abs. 1 Z. 4 steht dem Einzelrichter beim Gerichtshof erster Instanz nur bei Strafen und Strafresten zu, die das Ausmaß von je fünf Jahren nicht übersteigen, und dem Bezirksgericht nur bei Strafen und Strafresten, die das Ausmaß von je einem Jahr nicht übersteigen. Der Widerruf einer bedingten Nachsicht der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB oder der bedingten Entlassung aus einer solchen Unterbringung oder einer lebenslangen Freiheitsstrafe ist dem Schöffen- oder Geschworenengericht vorbehalten; der Widerruf einer bedingten Nachsicht der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB oder der bedingten Entlassung aus einer solchen Unterbringung steht dem Bezirksgericht nicht zu. Soweit das erkennende Gericht sonach eine Entscheidung nach Abs. 1 Z. 4 nicht treffen darf, hat es auszusprechen, daß die Entscheidung über den Widerruf dem Gericht vorbehalten bleibt, dem sonst die Entscheidung zukäme.
 (3) Vor der Entscheidung hat das Gericht den Ankläger, den Angeklagten und den Bewährungshelfer zu hören und Einsicht in die Akten über die frühere Verurteilung zu nehmen. Von der Anhörung des Angeklagten kann abgesehen werden, wenn das Urteil in seiner Abwesenheit gefällt wird und ein Ausspruch nach Abs. 1 Z. 1 oder 2 erfolgt. Von der Anhörung des Bewährungshelfers kann abgesehen werden, wenn das Gericht einen nachträglichen Strafausspruch oder einen Widerruf nicht in Betracht zieht. Anstelle der Einsicht in die Akten kann sich das Gericht mit der Einsicht in eine Abschrift des früheren Urteils begnügen, wenn dieses eine ausreichende Grundlage für die Entscheidung nach Abs. 1 darzustellen vermag.
 (4) Die Entscheidungen nach Abs. 1 mit Ausnahme des Strafausspruches nach Z. 3 erster Satz sowie der Vorbehalt nach Abs. 2 ergehen mit Beschluß. Der Beschluß ist gemeinsam mit dem Urteil zu verkünden und auszufertigen. Der Beschluß und sein Unterbleiben können mit Beschwerde angefochten werden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 55/1999)
-(6) In einem Beschluß, mit dem vom Widerruf einer bedingten Strafnachsicht oder bedingten Entlassung abgesehen wird, kann das erkennende Gericht auch die Probezeit verlängern; zugleich mit einem Ausspruch nach Abs. 1 Z 1 oder 2 können auch Weisungen erteilt, die Bewährungshilfe angeordnet und familien- oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden (§§ 53 Abs. 2 StGB, 15 Abs. 2 JGG).
+(6) In einem Beschluß, mit dem vom Widerruf einer bedingten Nachsicht oder bedingten Entlassung abgesehen wird, kann das erkennende Gericht auch die Probezeit verlängern; zugleich mit einem Ausspruch nach Abs. 1 Z 1 oder 2 können auch Weisungen erteilt, die Bewährungshilfe angeordnet und familien- oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden (§§ 53 Abs. 3, 54 Abs. 2 StGB, 15 Abs. 2 JGG).
 (7) Das erkennende Gericht hat unverzüglich alle Gerichte zu verständigen, deren Vorentscheidungen von einer Entscheidung nach den vorstehenden Bestimmungen betroffen sind.
 
 ## § 494b
@@ -4021,9 +4021,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 494b. Hat das erkennende Gericht bei der Urteilsfällung einen Ausspruch nach § 494a Abs. 1 Z 3 oder 4 zu Unrecht unterlassen oder im Fall eines Ausspruches nach § 494a Abs. 1 Z 2 die Probezeit nicht verlängert und hat der Ankläger das Unterbleiben einer solchen Entscheidung nicht angefochten, so darf ein nachträglicher Ausspruch der Strafe, ein Widerruf der bedingten Nachsicht oder Entlassung oder eine Verlängerung der Probezeit aus Anlaß der neuen Verurteilung nicht mehr erfolgen, sofern die frühere Verurteilung oder die bedingte Entlassung aktenkundig war.
 
 ## § 495
-<!-- {"label":"§ 495","id":"NOR12030832","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 495","id":"NOR40023213","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 495. (1) Außer in den Fällen des § 494a entscheidet über den Widerruf der bedingten Nachsicht einer Strafe oder eines Strafteiles, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge das Gericht in nichtöffentlicher Sitzung mit Beschluß, das in jenem Verfahren, in dem die bedingte Nachsicht ausgesprochen worden ist, in erster Instanz erkannt hat.
+§ 495. (1) Außer in den Fällen des § 494a entscheidet über den Widerruf der bedingten Nachsicht einer Strafe oder eines Strafteiles, der Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge das Gericht in nichtöffentlicher Sitzung mit Beschluß, das in jenem Verfahren, in dem die bedingte Nachsicht ausgesprochen worden ist, in erster Instanz erkannt hat.
 (2) Die Beschlußfassung über einen Widerruf bei nachträglicher Verurteilung (§ 55 StGB) obliegt unter Gerichten gleicher Ordnung jenem, dessen Urteil eine bedingte Nachsicht enthält und zuletzt rechtskräftig wurde; unter Gerichten verschiedener Ordnung entscheidet jenes höherer Ordnung, dessen Urteil eine bedingte Nachsicht enthält und zuletzt rechtskräftig wurde.
 (3) Vor der Entscheidung hat das Gericht den Ankläger, den Verurteilten und den Bewährungshelfer zu hören und eine Strafregisterauskunft einzuholen. Von der Anhörung des Verurteilten kann abgesehen werden, wenn sich erweist, daß sie ohne unverhältnismäßigen Aufwand nicht durchführbar ist.
 
@@ -4033,10 +4033,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 496. Das Gericht und die Sicherheitsbehörden (§ 177 Abs. 2) können den Verurteilten in vorläufige Verwahrung nehmen, wenn dringender Verdacht besteht, daß Grund zum Widerruf der bedingten Nachsicht einer Strafe oder eines Strafteiles vorhanden sei, und die Flucht des Verurteilten zu befürchten ist (§ 180 Abs. 2 Z. 1 und Abs. 3).
 
 ## § 497
-<!-- {"label":"§ 497","id":"NOR12030834","since":"1975-12-31"} -->
+<!-- {"label":"§ 497","id":"NOR40023214","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **IV. Endgültige Nachsicht**
-§ 497. (1) Der Ausspruch, daß die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge endgültig geworden ist, hat durch Beschluß des Vorsitzenden zu erfolgen.
+§ 497. (1) Der Ausspruch, daß die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge endgültig geworden ist, hat durch Beschluß des Vorsitzenden zu erfolgen.
 (2) Vor der Entscheidung ist der Ankläger zu hören und eine Strafregisterauskunft einzuholen.
 
 ## § 498
@@ -4182,16 +4182,24 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (10) (Anm.: Gegenstandslos.)
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161816","since":"2000-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR40023215","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 **Artikel VII**
-**Inkrafttreten und Schlußbestimmungen**
-**(Anm.: aus BGBl. I Nr. 55/1999, zu den §§ 41, 364, 393 und 460 bis 462, BGBl. Nr. 631/1975)**
-(1) Die durch Art. I Z 1b, 4a bis 4d, 13, 13a, 18 und 21, Art. II Z 5, 6 lit. b und 10, Art. IV und Art. V Z 1 bis 5 geänderten Bestimmungen treten mit dem der Kundmachung folgenden Tag, die übrigen Bestimmungen dieses Bundesgesetzes mit 1. Jänner 2000 in Kraft.
-(2) Die Bestimmungen des durch Art. I in die Strafprozeßordnung eingefügten IXa. Hauptstückes und die darauf bezogenen Bestimmungen dieses Bundesgesetzes sind in Strafsachen nicht anzuwenden, in denen vor dem 1. Jänner 2000 die Anklage rechtskräftig oder ein Antrag auf Bestrafung eingebracht wurde.
-(3) Die §§ 364 Abs. 2 Z 2 und 460 bis 462 der Strafprozeßordnung sind auf Strafverfügungen, die vor dem Außerkrafttreten oder der Änderung dieser Bestimmungen durch Art. I dieses Bundesgesetzes erlassen werden, weiterhin anzuwenden. § 393 Abs. 1a der Strafprozeßordnung ist nur dann anzuwenden, wenn ein Verfahrenshilfeverteidiger nach Inkrafttreten des § 41 Abs. 2 in der Fassung des Art. I dieses Bundesgesetzes bestellt wurde.
-(4) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
-(5) Mit der Vollziehung des Art. VI dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+**(Anm.: aus BGBl. I Nr. 105/1997, zu den §§ 139, 149c, 151, 162a, 252, 271, 281, 345, und 468, BGBl. Nr. 631/1975)**
+(1) Der Art. I mit Ausnahme des § 149d Abs. 1 Z 3 und des VII. Abschnittes des XII. Hauptstückes der StPO und der darauf Bezug nehmenden Bestimmungen sowie die Art. II bis IV dieses Bundesgesetzes treten mit 1. Jänner 1998 in Kraft. Der VII. Abschnitt des XII. Hauptstückes der StPO und die darauf Bezug nehmenden Bestimmungen sowie der Art. VI dieses Bundesgesetzes treten mit 1. Oktober 1997, § 149d Abs. 1 Z 3 und die darauf Bezug nehmenden Bestimmungen mit 1. Juli 1998 in Kraft.
+(1a) Der Art. I (Anm.: richtig: Art. VII) in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2001 tritt mit 1. Jänner 2002 in Kraft.
+(2) Im Zusammenhang mit Art. I, V und VI dieses Bundesgesetzes können bereits von dem der Kundmachung folgenden Tag an organisatorische und personelle Maßnahmen getroffen sowie Durchführungsverordnungen erlassen werden; letztere dürfen aber erst mit dem Inkrafttreten dieses Bundesgesetzes in Wirksamkeit gesetzt werden.
+(3) Spätestens sechs Monate vor dem Außerkrafttreten nach Abs. 1 haben der Bundesminister für Inneres und der Bundesminister für Justiz dem Nationalrat einen Bericht über die Erfahrungen mit der Anwendung, Durchführung und Kontrolle der besonderen Ermittlungsmaßnahmen vorzulegen.
+(4) Mit der Vollziehung der Art. I bis IV dieses Bundesgesetzes ist der Bundesminister für Justiz, mit der Vollziehung des Art. VI der Bundesminister für Inneres betraut.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40023828","since":"2002-01-01"} -->
+
+**Artikel XII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 46, 108, 119, 143, 149d, 149e, 149f, 149h, 149i, 149j, 149k, 149o, 159, 160, 233, 235, 236, 242, 260, 326, 376, 381, 388, 393, 393a, 408, 414a, 445a, 494a, 495 und 497, BGBl. Nr. 631/1975)**
+(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) (Anm.: betrifft das Strafgesetzbuch)
 
 ## Art. 20
 <!-- {"label":"Art. 20","id":"NOR12160234","since":"1988-03-01"} -->

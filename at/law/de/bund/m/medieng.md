@@ -169,13 +169,13 @@ Redaktionsstatuten
 (4) Allgemeine Grundsätze von Redaktionsstatuten können von den kollektivvertragsfähigen Körperschaften der im Medienwesen tätigen Arbeitnehmer und Arbeitgeber vereinbart werden.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12014304","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40023219","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Dritter Abschnitt
 Persönlichkeitsschutz
 Üble Nachrede, Beschimpfung, Verspottung und
 Verleumdung
-§ 6. (1) Wird in einem Medium der objektive Tatbestand der üblen Nachrede, der Beschimpfung, der Verspottung oder der Verleumdung hergestellt, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Die Höhe des Entschädigungsbetrages ist nach Maßgabe des Umfangs und der Auswirkungen der Veröffentlichung, insbesondere auch der Art und des Ausmaßes der Verbreitung des Mediums, zu bestimmen; auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens ist Bedacht zu nehmen. Der Entschädigungsbetrag darf 200 000 S, bei einer Verleumdung oder bei besonders schwerwiegenden Auswirkungen einer üblen Nachrede 500 000 S nicht übersteigen.
+§ 6. (1) Wird in einem Medium der objektive Tatbestand der üblen Nachrede, der Beschimpfung, der Verspottung oder der Verleumdung hergestellt, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Die Höhe des Entschädigungsbetrages ist nach Maßgabe des Umfangs und der Auswirkungen der Veröffentlichung, insbesondere auch der Art und des Ausmaßes der Verbreitung des Mediums, zu bestimmen; auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens ist Bedacht zu nehmen. Der Entschädigungsbetrag darf 14 535 Euro, bei einer Verleumdung oder bei besonders schwerwiegenden Auswirkungen einer üblen Nachrede 36 337 Euro nicht übersteigen.
 (2) Der Anspruch nach Abs. 1 besteht nicht, wenn
 - 1. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
 - 2. im Falle einer üblen Nachrede
@@ -186,10 +186,10 @@ Verleumdung
 (3) Bezieht sich die Veröffentlichung auf den höchstpersönlichen Lebensbereich, so ist der Anspruch nach Abs. 1 nur aus dem Grunde des Abs. 2 Z 1, des Abs. 2 Z 2 lit. a oder des Abs. 2 Z 3 ausgeschlossen, im Falle des Abs. 2 Z 2 lit. a aber nur, wenn die veröffentlichten Tatsachen in unmittelbarem Zusammenhang mit dem öffentlichen Leben stehen.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12014305","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40023220","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Verletzung des höchstpersönlichen Lebensbereiches
-§ 7. (1) Wird in einem Medium der höchstpersönliche Lebensbereich eines Menschen in einer Weise erörtert oder dargestellt, die geeignet ist, ihn in der Öffentlichkeit bloßzustellen, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 200 000 S nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+§ 7. (1) Wird in einem Medium der höchstpersönliche Lebensbereich eines Menschen in einer Weise erörtert oder dargestellt, die geeignet ist, ihn in der Öffentlichkeit bloßzustellen, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 14 535 Euro nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
 (2) Der Anspruch nach Abs. 1 besteht nicht, wenn
 - 1. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
 - 2. die Veröffentlichung wahr ist und in unmittelbarem Zusammenhang mit dem öffentlichen Leben steht,
@@ -197,14 +197,14 @@ Verletzung des höchstpersönlichen Lebensbereiches
 - 4. es sich um eine unmittelbare Ausstrahlung im Rundfunk (Live-Sendung) handelt, ohne daß ein Mitarbeiter oder Beauftragter des Rundfunks die gebotene journalistische Sorgfalt außer acht gelassen hat.
 
 ## Art. 1 § 7a
-<!-- {"label":"Art. 1 § 7a","id":"NOR12014306","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 7a","id":"NOR40023222","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Schutz vor Bekanntgabe der Identität in
 besonderen Fällen
 § 7a. (1) Werden in einem Medium der Name, das Bild oder andere Angaben veröffentlicht, die geeignet sind, in einem nicht unmittelbar informierten größeren Personenkreis zum Bekanntwerden der Identität einer Person zu führen, die
 - 1. Opfer einer gerichtlich strafbaren Handlung geworden ist oder
 - 2. einer gerichtlich strafbaren Handlung verdächtig ist oder wegen einer solchen verurteilt wurde,
-und werden hiedurch schutzwürdige Interessen dieser Person verletzt, ohne daß wegen deren Stellung in der Öffentlichkeit, wegen eines sonstigen Zusammenhanges mit dem öffentlichen Leben oder aus anderen Gründen ein überwiegendes Interesse der Öffentlichkeit an der Veröffentlichung dieser Angaben bestanden hat, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 200 000 S nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+und werden hiedurch schutzwürdige Interessen dieser Person verletzt, ohne daß wegen deren Stellung in der Öffentlichkeit, wegen eines sonstigen Zusammenhanges mit dem öffentlichen Leben oder aus anderen Gründen ein überwiegendes Interesse der Öffentlichkeit an der Veröffentlichung dieser Angaben bestanden hat, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 14 535 Euro nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
 (2) Schutzwürdige Interessen des Betroffenen werden jedenfalls verletzt, wenn die Veröffentlichung
 - 1. im Fall des Abs. 1 Z 1 geeignet ist, einen Eingriff in den höchstpersönlichen Lebensbereich oder eine Bloßstellung des Opfers herbeizuführen,
 - 2. im Fall des Abs. 1 Z 2 sich auf einen Jugendlichen oder bloß auf ein Vergehen bezieht oder das Fortkommen des Betroffenen unverhältnismäßig beeinträchtigen kann.
@@ -215,10 +215,10 @@ und werden hiedurch schutzwürdige Interessen dieser Person verletzt, ohne daß 
 - 4. es sich um eine unmittelbare Ausstrahlung im Rundfunk (Live-Sendung) handelt, ohne daß ein Mitarbeiter oder Beauftragter des Rundfunks die gebotene journalistische Sorgfalt außer acht gelassen hat.
 
 ## Art. 1 § 7b
-<!-- {"label":"Art. 1 § 7b","id":"NOR12014307","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 7b","id":"NOR40023223","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Schutz der Unschuldsvermutung
-§ 7b. (1) Wird in einem Medium eine Person, die einer gerichtlich strafbaren Handlung verdächtig, aber nicht rechtskräftig verurteilt ist, als überführt oder schuldig hingestellt oder als Täter dieser strafbaren Handlung und nicht bloß als tatverdächtig bezeichnet, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 200 000 S nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+§ 7b. (1) Wird in einem Medium eine Person, die einer gerichtlich strafbaren Handlung verdächtig, aber nicht rechtskräftig verurteilt ist, als überführt oder schuldig hingestellt oder als Täter dieser strafbaren Handlung und nicht bloß als tatverdächtig bezeichnet, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 14 535 Euro nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
 (2) Der Anspruch nach Abs. 1 besteht nicht, wenn
 - 1. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
 - 2. es sich um einen wahrheitsgetreuen Bericht über ein Strafurteil erster Instanz handelt und dabei zum Ausdruck gebracht wird, daß das Urteil nicht rechtskräftig ist,
@@ -227,10 +227,10 @@ Schutz der Unschuldsvermutung
 - 5. es sich um eine wahrheitsgetreue Wiedergabe der Äußerung eines Dritten handelt und ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis der zitierten Äußerung bestanden hat.
 
 ## Art. 1 § 7c
-<!-- {"label":"Art. 1 § 7c","id":"NOR12016279","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"Art. 1 § 7c","id":"NOR40023224","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-Schutz vor verbotener Veröffentlichung
-§ 7c. (1) Wird in einem Medium eine Mitteilung über den Inhalt von Aufnahmen, Bildern oder schriftlichen Aufzeichnungen aus der Überwachung eines Fernmeldeverkehrs oder aus einer optischen oder akustischen Überwachung von Personen unter Verwendung technischer Mittel veröffentlicht, ohne daß insoweit von den Aufnahmen oder von den Bildern und schriftlichen Aufzeichnungen in öffentlicher Hauptverhandlung Gebrauch gemacht wurde, so hat jeder Betroffene, dessen schutzwürdige Interessen verletzt sind, gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 500 000 S, ist die Veröffentlichung jedoch geeignet, die wirtschaftliche Existenz oder die gesellschaftliche Stellung des Betroffenen zu vernichten, eine Million Schilling nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+**Schutz vor verbotener Veröffentlichung**
+§ 7c. (1) Wird in einem Medium eine Mitteilung über den Inhalt von Aufnahmen, Bildern oder schriftlichen Aufzeichnungen aus der Überwachung eines Fernmeldeverkehrs oder aus einer optischen oder akustischen Überwachung von Personen unter Verwendung technischer Mittel veröffentlicht, ohne daß insoweit von den Aufnahmen oder von den Bildern und schriftlichen Aufzeichnungen in öffentlicher Hauptverhandlung Gebrauch gemacht wurde, so hat jeder Betroffene, dessen schutzwürdige Interessen verletzt sind, gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 36 337 Euro, ist die Veröffentlichung jedoch geeignet, die wirtschaftliche Existenz oder die gesellschaftliche Stellung des Betroffenen zu vernichten, 72 673 Euro nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
 (2) In den im § 7a Abs. 3 erwähnten Fällen besteht kein Anspruch nach Abs. 1.
 
 ## Art. 1 § 8
@@ -320,19 +320,19 @@ Gerichtliches Verfahren
 (5) Das Urteil kann nur insoweit mit Berufung angefochten werden, als es nicht die Entscheidung über die Einwendung der Unwahrheit der Gegendarstellung betrifft. Die Berufung hat, insoweit auf Veröffentlichung der Gegendarstellung oder nachträglichen Mitteilung erkannt worden ist, keine aufschiebende Wirkung.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR12014317","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40023225","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Geldbuße
 § 18. (1) Auf Verlangen des Antragstellers ist dem Antragsgegner die Zahlung einer Geldbuße an den Antragsteller aufzuerlegen, wenn die Gegendarstellung zu Unrecht nicht oder nicht gehörig oder verspätet veröffentlicht worden ist, es sei denn, daß weder den Medieninhaber (Verleger) noch den mit der Veröffentlichung Beauftragten ein Verschulden trifft. Diesen Umstand hat der Antragsgegner zu beweisen.
 (2) Über die Geldbuße ist in der Entscheidung über den Antrag auf Veröffentlichung der Gegendarstellung zu erkennen. Ist aber nach § 15 Abs. 4 zweiter Satz eingewendet worden, die Gegendarstellung sei ihrem Inhalt nach unwahr, so ist die Entscheidung über die begehrte Geldbuße dem Urteil in dem allenfalls fortgesetzten Verfahren vorzubehalten, sofern das Verlangen nicht aus anderen Gründen abzuweisen ist. Über die Geldbuße wegen verspäteter Veröffentlichung hat das Gericht in sinngemäßer Anwendung des § 14 Abs. 4 durch Beschluß zu entscheiden. Wird über die Geldbuße durch Beschluß entschieden, so steht die Beschwerde an den übergeordneten Gerichtshof zu.
-(3) Die Höhe der Geldbuße ist nach Maßgabe des Grades des Verschuldens, des Umfangs und der Auswirkungen der Verbreitung der Tatsachenmitteilung sowie des Ausmaßes der Verzögerung zu bestimmen; auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens ist Bedacht zu nehmen. Die Geldbuße darf bei verspäteter Veröffentlichung und wenn über die Geldbuße im Verfahren nach § 15 Abs. 1 entschieden wird, 10 000 S, sonst 50 000 S nicht übersteigen.
+(3) Die Höhe der Geldbuße ist nach Maßgabe des Grades des Verschuldens, des Umfangs und der Auswirkungen der Verbreitung der Tatsachenmitteilung sowie des Ausmaßes der Verzögerung zu bestimmen; auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens ist Bedacht zu nehmen. Die Geldbuße darf bei verspäteter Veröffentlichung und wenn über die Geldbuße im Verfahren nach § 15 Abs. 1 entschieden wird, 726 Euro, sonst 3 633 Euro nicht übersteigen.
 (4) Für die Zahlung der Geldbuße ist eine Leistungsfrist von vierzehn Tagen zu bestimmen. Die Zuerkennung ist ein Exekutionstitel im Sinn des § 1 EO.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12014319","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40023226","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
 Durchsetzung der Veröffentlichung
-§ 20. (1) Wurde auf Veröffentlichung einer Gegendarstellung oder einer nachträglichen Mitteilung erkannt und dem gerichtlichen Veröffentlichungsauftrag nicht rechtzeitig oder nicht gehörig entsprochen, so hat das Gericht auf Verlangen des Antragstellers nach Anhörung des Antragsgegners durch Beschluß dem Antragsgegner die Zahlung einer Geldbuße an den Antragsteller aufzuerlegen. Eine Geldbuße bis zu 10 000 S gebührt für jede erschienene Nummer oder für jeden Sendetag ab dem im § 13 Abs. 1 (§ 17 Abs. 3) bezeichneten Zeitpunkt, in dem eine gehörige Veröffentlichung der Gegendarstellung oder nachträglichen Mitteilung hätte erfolgen sollen. Für die Bestimmung der Höhe der Geldbuße gilt § 18 Abs. 3 erster Satz.
+§ 20. (1) Wurde auf Veröffentlichung einer Gegendarstellung oder einer nachträglichen Mitteilung erkannt und dem gerichtlichen Veröffentlichungsauftrag nicht rechtzeitig oder nicht gehörig entsprochen, so hat das Gericht auf Verlangen des Antragstellers nach Anhörung des Antragsgegners durch Beschluß dem Antragsgegner die Zahlung einer Geldbuße an den Antragsteller aufzuerlegen. Eine Geldbuße bis zu 726 Euro gebührt für jede erschienene Nummer oder für jeden Sendetag ab dem im § 13 Abs. 1 (§ 17 Abs. 3) bezeichneten Zeitpunkt, in dem eine gehörige Veröffentlichung der Gegendarstellung oder nachträglichen Mitteilung hätte erfolgen sollen. Für die Bestimmung der Höhe der Geldbuße gilt § 18 Abs. 3 erster Satz.
 (2) Das Verlangen muß binnen sechs Wochen gestellt werden. Diese Frist beginnt im Falle nicht rechtzeitiger Veröffentlichung ab dem Zeitpunkt zu laufen, in dem dem Veröffentlichungsantrag spätestens hätte entsprochen werden sollen, im Falle einer nicht gehörigen Veröffentlichung ab dem Veröffentlichungstag, und zwar auch dann, wenn in diesem Zeitpunkt die Veröffentlichungsfrist noch nicht abgelaufen war. Der Antrag, eine Geldbuße wegen nicht gehöriger Veröffentlichung aufzuerlegen, ist abzuweisen, soweit er Mängel betrifft, die vom Antragsteller schon in einem früher gestellten Antrag hätten geltend gemacht werden können.
 (3) Sobald die Gegendarstellung oder nachträgliche Mitteilung gehörig veröffentlicht worden ist, kann das Gericht in berücksichtigungswürdigen Fällen auf Antrag des Antragsgegners von der Auferlegung von Geldbußen absehen und noch nicht gezahlte Geldbußen nachsehen. Soweit das der Fall ist, sind die Kosten des Durchsetzungsverfahrens dennoch dem Antragsgegner aufzuerlegen.
 (4) Gegen Beschlüsse des Gerichtes über die Auferlegung oder Nachsicht von Geldbußen steht die Beschwerde an den übergeordneten Gerichtshof zu. Wurde eine Geldbuße auferlegt, weil die Veröffentlichung nicht gehörig erfolgt sei, und wurde gegen den Beschluß über die Geldbuße Beschwerde erhoben, so sind für die Dauer des Beschwerdeverfahrens keine weiteren Geldbußen aufzuerlegen, wenn die Veröffentlichung, deren Gehörigkeit strittig ist, in einer Weise erfolgte, die einer gehörigen Veröffentlichung nahekommt.
@@ -372,7 +372,7 @@ Offenlegung
 (4) Zu veröffentlichen ist ferner eine Erklärung über die grundlegende Richtung des periodischen Mediums. Im Sinn des § 2 werden Änderungen und Ergänzungen der grundlegenden Richtung erst wirksam, sobald sie veröffentlicht worden sind.
 
 ## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR12014321","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 27","id":"NOR40023228","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Verwaltungsübertretung
 § 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen, wer
@@ -498,7 +498,7 @@ Anbietungs- und Ablieferungspflicht bei Druckwerken
 (4) Bei Bestimmung der Bibliotheken und der Stückzahl ist auf die Aufgaben der Archivierung und Information und die Interessen von Wissenschaft, Forschung, Lehre und Unterricht sowie auf die bundesstaatliche Gliederung der Republik Österreich Bedacht zu nehmen. Unter diesen Gesichtspunkten kann auch die Ablieferung bestimmter Arten von Druckwerken der im § 50 Z 4 bezeichneten Beschaffenheit wegen ihres über den unmittelbaren Tageszweck hinausgehenden Informationsgehalts an die Österreichische Nationalbibliothek angeordnet, und es können Druckwerke aus bestimmten Fachgebieten oder bestimmter Art von der Ablieferung an bestimmte Bibliotheken ausgenommen werden, wenn diese solche Druckwerke zur Erfüllung ihrer Aufgaben nicht benötigen. Die Stückzahl darf insgesamt bei periodischen Druckwerken nicht mehr als zwölf, sonst nicht mehr als sieben betragen.
 
 ## Art. 1 § 44
-<!-- {"label":"Art. 1 § 44","id":"NOR40010124","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
+<!-- {"label":"Art. 1 § 44","id":"NOR40023229","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Ablieferung und Vergütung
 § 44. (1) Der Ablieferungspflicht nach § 43 Abs. 1 Z 1 und § 43a hat der Medieninhaber (Verleger) binnen einem Monat nach Beginn der Verbreitung, der Hersteller in den Fällen des § 43 Abs. 2 binnen einem Monat ab Herstellung nachzukommen. Gleiches gilt für die Anbietungspflichten nach § 43 Abs. 1 Z 2 und § 43a; dem Verlangen der Bibliotheken nach Übermittlung ist binnen einem weiteren Monat ab Einlangen der Aufforderung zu entsprechen.
@@ -507,14 +507,14 @@ Ablieferung und Vergütung
 (4) Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 1 000 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt. Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 1 000 S nicht übersteigt, nicht zurückgestellt, so hat die empfangsberechtigte Stelle dem zur Ablieferung Verpflichteten, wenn für das abgelieferte Medienwerk nachweislich eine Vergütung an Dritte für die Einräumung von Lizenzen zu leisten war, diesen Aufwand zu ersetzen.
 
 ## Art. 1 § 45
-<!-- {"label":"Art. 1 § 45","id":"NOR40010125","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
+<!-- {"label":"Art. 1 § 45","id":"NOR40023230","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Durchsetzung
 § 45. (1) Werden Bibliotheksstücke nicht rechtzeitig abgeliefert oder angeboten oder wird dem Verlangen auf Übermittlung der angebotenen Stücke nicht rechtzeitig entsprochen, so können die empfangsberechtigten Stellen zur Durchsetzung ihres Anspruches die Erlassung eines Bescheides durch die im Abs. 2 bezeichneten Behörden begehren, in dem die Ablieferung dem nach § 43 oder § 43a dazu Verpflichteten aufgetragen wird.
 (2) Wer der ihm nach § 43 oder § 43a obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
 
 ## Art. 1 § 46
-<!-- {"label":"Art. 1 § 46","id":"NOR12014330","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 46","id":"NOR40023232","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Siebenter Abschnitt
 Veröffentlichung von Anordnungen und Entscheidungen
@@ -528,7 +528,7 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 (4) Der Medieninhaber (Verleger), der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
 
 ## Art. 1 § 49
-<!-- {"label":"Art. 1 § 49","id":"NOR12014331","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 49","id":"NOR40023233","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Verwaltungsübertretung
 § 49. Wer einer der Bestimmungen der §§ 47 und 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
@@ -599,18 +599,15 @@ Schlussbestimmungen zu Novellen
 (2) Art. I § 27 Abs. 1, § 44 Abs. 3 und 4, § 45 Abs. 2, § 46 Abs. 4, § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40010127","since":"2000-09-01","amended_by":"BGBl. I Nr. 75/2000"} -->
+<!-- {"label":"Art. 7","id":"NOR40023227","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-Artikel VII
-Vollziehung
-Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des Art. I § 1 Abs. 1 Z 12, §§ 6 bis 23, §§ 28 bis 42 und § 46 Abs. 1 bis 3 sowie des Art. VI Abs. 2 bis 8 der Bundesminister für Justiz;
-- 2. hinsichtlich des Art. I §§ 2 bis 5 und des Art. VI Abs. 1 der Bundesminister für Justiz und der Bundesminister für Wirtschaft und Arbeit;
-- 3. hinsichtlich des Art. I §§ 27, 45, 46 Abs. 4 und 49 der Bundesminister für Inneres;
-- 4. hinsichtlich des Art. I § 43a der Bundeskanzler im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur;
-- 5. hinsichtlich des Art. I §§ 47 und 48 der Bundesminister für Inneres und der Bundeskanzler;
-- 6. hinsichtlich des Art. II der jeweils zuständige Bundesminister und
-- 7. im Übrigen der Bundeskanzler.
+**Artikel VII**
+**(Anm.: aus BGBl. I Nr. 105/1997, zu den §§ 8, 8a und 31, BGBl. Nr. 314/1981)**
+(1) Der Art. I mit Ausnahme des § 149d Abs. 1 Z 3 und des VII. Abschnittes des XII. Hauptstückes der StPO und der darauf Bezug nehmenden Bestimmungen sowie die Art. II bis IV dieses Bundesgesetzes treten mit 1. Jänner 1998 in Kraft. Der VII. Abschnitt des XII. Hauptstückes der StPO und die darauf Bezug nehmenden Bestimmungen sowie der Art. VI dieses Bundesgesetzes treten mit 1. Oktober 1997, § 149d Abs. 1 Z 3 und die darauf Bezug nehmenden Bestimmungen mit 1. Juli 1998 in Kraft.
+(1a) Der Art. I (Anm.: richtig: Art. VII) in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2001 tritt mit 1. Jänner 2002 in Kraft.
+(2) Im Zusammenhang mit Art. I, V und VI dieses Bundesgesetzes können bereits von dem der Kundmachung folgenden Tag an organisatorische und personelle Maßnahmen getroffen sowie Durchführungsverordnungen erlassen werden; letztere dürfen aber erst mit dem Inkrafttreten dieses Bundesgesetzes in Wirksamkeit gesetzt werden.
+(3) Spätestens sechs Monate vor dem Außerkrafttreten nach Abs. 1 haben der Bundesminister für Inneres und der Bundesminister für Justiz dem Nationalrat einen Bericht über die Erfahrungen mit der Anwendung, Durchführung und Kontrolle der besonderen Ermittlungsmaßnahmen vorzulegen.
+(4) Mit der Vollziehung der Art. I bis IV dieses Bundesgesetzes ist der Bundesminister für Justiz, mit der Vollziehung des Art. VI der Bundesminister für Inneres betraut.
 
 ## Art. 8 § 2
 <!-- {"label":"Art. 8 § 2","id":"NOR12160037","since":"1989-01-01"} -->
@@ -647,3 +644,12 @@ zuständig.
 (5) Hingegen geht die Zuständigkeit des Handeslgerichts Wien nach dem Art. X auch für noch am 1. Jänner 1997 anhängige Firmenbuchsachen auf die Landesgerichte Korneuburg, Sankt Pölten und Wiener Neustadt über, soweit diese Rechtsträger betreffen, die ihren Sitz im Sprengel eines der in Art. X § 1 genannten Bezirksgerichte haben. Das Handelsgericht Wien hat solche Firmenbuchsachen dem jeweiligen Landesgericht von Amts wegen zu überweisen und ihm gleichzeitig die bisher beim Handelsgericht Wien aufbewahrten Akten und Urkunden (Urkundensammlung) zu übersenden.
 (6) Abs. 5 ist auf Firmenbuchsachen von Zweigniederlassungen sinngemäß anzuwenden.
 (7) Ungeachtet des Art. X und des Abs. 1 Z 2 sind die bisher zuständigen Gerichtshöfe erster Instanz zur Entscheidung in zweiter Instanz weiter zuständig, wenn das Datum einer angefochtenen Entscheidung erster Instanz vor dem 1. Jänner 1997 liegt.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40023738","since":"2002-01-01"} -->
+
+**Artikel XII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 6, 7 7c, 18 und 20, BGBl. Nr. 314/1981)**
+(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(Anm.: Abs. 2 betrifft das Strafgesetzbuch)
