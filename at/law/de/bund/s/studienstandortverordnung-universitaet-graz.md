@@ -13,10 +13,10 @@ language_status: "official"
 # Studienstandortverordnung Universität Graz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40021781","since":"2001-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40031550","since":"2002-06-15","amended_by":"BGBl. II Nr. 219/2002"} -->
 
 §1. An der Universität Graz werden eingerichtet:
-An der Naturwissenschaftlichen Fakultät:
+(1) An der Naturwissenschaftlichen Fakultät:
 ____________________________________________________________________
 Studien- Studien-
 richtung Art des Studiums dauer in akademischer Grad
@@ -42,6 +42,125 @@ Magisterstudium Zoologie. 4 Biologie” bzw.
 Biologie”,
 abgekürzt jeweils
 “Mag. Biol.”
+____________________________________________________________________
+Erdwissen- Bakkalaureats- 6 “Bakkalaurea der
+schaften studium Naturwissen-
+Erdwissenschaften schaften” bzw.
+“Bakkalaureus der
+Naturwissen-
+schaften”,
+abgekürzt jeweils
+“Bakk. rer. nat.”
+________________________________________________________
+Magisterstudium 4 “Magistra der
+Erdwissenschaften Naturwissen-
+schaften” bzw.
+“Magister der
+Naturwissen-
+schaften”,
+abgekürzt jeweils
+“Mag. rer. nat.”
+____________________________________________________________________
+Umwelt- Diplomstudium 10 “Magistra der
+system- Naturwissen
+wissenschaften schaften” bzw.
+(gemeinsam mit “Magister der
+der Sozial- und Naturwissen-
+Wirtschaftswissen- schaften”,
+schaftlichen lateinisch
+Fakultät) “Magistra rerum
+Diplomstudium naturalium” bzw.
+“Magister rerum
+naturalium”,
+abgekürzt jeweils
+“Mag. rer. nat.”
+____________________________________________________________________
+(2) An der Geisteswissenschaftlichen Fakultät:
+____________________________________________________________________
+Studien-
+Studienrichtung Art des Studiums dauer in akademischer Grad
+Semestern
+____________________________________________________________________
+Deutsche Bakkalaureats- 6 “Bakkalaurea der
+Philologie studium Philosophie” bzw.
+“Germanistik” “Bakkalaureus der
+Philosophie”,
+abgekürzt jeweils
+“Bakk. phil.”
+____________________________________________________________________
+Magisterstudium 4 “Magistra der
+“Germanistik” Philosophie” bzw.
+“Magister der
+Philosophie”,
+abgekürzt jeweils
+“Mag. phil.”
+____________________________________________________________________
+(3) An der Sozial- und Wirtschaftswissenschaftlichen Fakultät:
+___________________________________________________________________
+Studien-
+Studienrichtung Art des Studiums dauer in akademischer Grad
+Semestern
+____________________________________________________________________
+Betriebswirt- Bakkalaureats- 6 “Bakkalaurea der
+schaft studium Sozial- und
+Betriebswirtschaft Wirtschaftswissen-
+schaften” bzw.
+“Bakkalaureus der
+Sozial- und
+Wirtschaftswissen-
+schaften”,
+abgekürzt “Bakk.
+rer. soc. oec.”
+______________________________________________________
+Magisterstudium 3 “Magistra der
+Financial Management Sozial- und
+Magisterstudium 3 Wirtschafts-
+International wissenschaften”
+Business bzw. “Magister
+der Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt “Mag.
+rer. soc. oec.”
+____________________________________________________________________
+Umwelt- Diplomstudium 10 “Magistra der
+systemwissen- Naturwissen-
+schaften schaften” bzw.
+(gemeinsam mit “Magister der
+der Natur- Naturwissen-
+wissenschaft- schaften”,
+lichen Fakultät) lateinisch
+“Magistra rerum
+naturalium” bzw.
+“Magister rerum
+naturalium”,
+abgekürzt jeweils
+“Mag. rer. nat.”
+____________________________________________________________________
+Volkswirtschaft Bakkalaureats- 6 “Bakkalaurea der
+studium Sozial- und
+Volkswirtschaft Wirtschafts-
+wissenschaften”
+bzw.
+“Bakkalaureus der
+Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt jeweils
+“Bakk. rer. soc.
+oec.”
+______________________________________________________
+Magisterstudium 3 “Magistra der
+Volkswirtschaft Sozial- und
+Wirtschafts-
+wissenschaften”
+bzw. “Magister der
+Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt jeweils
+“Mag. rer. soc.
+oec.”
 ____________________________________________________________________
 
 ## § 2
