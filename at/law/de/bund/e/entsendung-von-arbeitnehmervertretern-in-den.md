@@ -240,3 +240,8 @@ dauernde Funktionsunfähigkeit liegt insbesondere dann vor, wenn ein ausgeschied
 **7. ABSCHNITT**
 **Gemeinsame Bestimmungen**
 § 33. Die Tätigkeitsdauer der im Zeitpunkt des Inkrafttretens dieser Verordnung gemäß § 14 Abs. 3 Z 6 des Betriebsrätegesetzes, BGBl. Nr. 97/1947, in den Aufsichtsrat gewählten Betriebsratsmitglieder endet mit der Entsendung der Arbeitnehmervertreter nach den Bestimmungen dieser Verordnung.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12097281","since":"1990-11-17","amended_by":"BGBl. Nr. 690/1990"} -->
+
+§ 34. Diese Verordnung tritt mit 1. Juli 1974 in Kraft. §§ 15, 18, 19 Abs. 3 und 20a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 690/1990 treten mit 1. Dezember 1990 in Kraft.
