@@ -1,0 +1,39 @@
+---
+title: "Festsetzung von pauschalierten Aufwandsentschädigungen für Beamte im Gefangenenaufsichtsdienst an Justizanstalten"
+short: "Festsetzung von pauschalierten Aufwandsentschädigungen für Beamte im Gefangenenaufsichtsdienst an Justizanstalten"
+type: "verordnungen"
+first_published: "BGBl. Nr. 227/1973"
+source_id: "10008301"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Festsetzung von pauschalierten Aufwandsentschädigungen für Beamte im Gefangenenaufsichtsdienst an Justizanstalten
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12096476","since":"1973-05-01"} -->
+
+§ 1. Den Beamten der Justizwache und den Jugenderziehern an Justizanstalten sowie den Beamten des Dienstzweiges “Höherer Dienst an Justizanstalten”, soweit sie im Vollzugsdienst stehen, gebührt eine pauschalierte monatliche Aufwandsentschädigung.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12096477","since":"1973-05-01"} -->
+
+§ 2. (1) Die monatliche Aufwandsentschädigung beträgt
+1. für Beamte des Dienstzweiges “Höherer Dienst
+in Justizanstalten” und für Beamte der Ver-
+wendungsgruppe W 1 ................................. 260 S
+2. für Beamte der Verwendungsgruppe W 2 und
+W 3, soweit sie nicht unter Z 3 fallen, ............ 290 S
+3. für in theoretischer Ausbildung stehende
+provisorische Beamte der Verwendungs-
+gruppe W 3 ......................................... 120 S
+(2) In theoretischer Ausbildung stehen
+- 1. Beamte, die den Einführungslehrgang an der Justizwachschule besuchen oder die unmittelbar zur Dienstleistung in einer Vollzugsanstalt einberufen werden, bis zum Zeitpunkt, zu dem sie voll in den Dienstbetrieb eingegliedert sind und Nachtdienst verrichten können, mindestens aber bis drei Monate nach Dienstantritt;
+- 2. Beamte, die den Lehrgang zur Vorbereitung auf die Dienstprüfung an der Justizwachschule besuchen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12096479","since":"1973-05-01"} -->
+
+§ 5. Diese Verordnung tritt mit 1. Mai 1973 in Kraft.
