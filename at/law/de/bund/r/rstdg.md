@@ -925,7 +925,9 @@ Urlaubsausmaß.
 (4) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. In den ersten sechs Monaten des Dienstverhältnisses darf nur der der Dauer des Dienstverhältnisses entsprechende anteilige Erholungsurlaub verbraucht werden.
 (5) Der Anspruch auf Erholungsurlaub vermindert sich für jenes Kalenderjahr, in das Zeiten
 - 1. eines Karenzurlaubes oder einer Karenz,
-- 2. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
+- 2. einer Außerdienststellung,
+- 3. einer Dienstfreistellung gemäß § 75d Abs. 2 oder
+- 4. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
 fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht worden ist - in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
 (6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 
