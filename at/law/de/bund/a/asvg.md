@@ -700,10 +700,52 @@ In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Be
 (11) Die Versicherungsträger dürfen bei ihren Datenverarbeitungen andere Versicherungsträger oder den Hauptverband als Dienstleister im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in Anspruch nehmen, wenn dies aus Gründen der Zweckmäßigkeit und Wirtschaftlichkeit der Verwaltung geboten ist und schutzwürdige Interessen Betroffener oder öffentliche Interessen nicht entgegenstehen. Unter den gleichen Voraussetzungen darf auch der Hauptverband Versicherungsträger als Dienstleister in Anspruch nehmen. Der Hauptverband ist in jenen Fällen, in denen er auf Grund gesetzlicher Bestimmungen für die Versicherungsträger tätig wird, jedenfalls Dienstleister nach § 3 Z 4 und § 13 des Datenschutzgesetzes. Der Hauptverband und die Versicherungsträger haften nicht für Nachteile, die bei der Erfüllung ihrer Auskunftspflichten im Sinne des Abs. 4 Z 3 lit. b auf Grund von Unvollständigkeiten oder Unrichtigkeiten der in ihren Anlagen enthaltenen Daten entstehen.
 (12) Der Hauptverband ist verpflichtet, eine Datenschutzverordnung gemäß § 9 Abs. 2 des Datenschutzgesetzes für alle Sozialversicherungsträger zu erlassen und in der Fachzeitschrift „Soziale Sicherheit“ zu veröffentlichen.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12117667","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
 
-**4. UNTERABSCHNITT.**
+**4. Unterabschnitt**
+**Elektronisches Verwaltungssystem**
+§ 31a. (1) Der Hauptverband hat für den gesamten Vollzugsbereich der Sozialversicherung ein elektronisches Verwaltungssystem (im folgenden ELSY genannt) flächendeckend einzuführen und dessen Betrieb sicherzustellen. Das ELSY hat die Verwaltungsabläufe zwischen Versicherten, Dienstgebern, Vertragspartnern und diesen gleichgestellten Personen sowie Sozialversicherungsträgern zu unterstützen und ist so zu gestalten, daß die von den Sozialversicherungsträgern zu vollziehenden Gesetze weitgehend ohne papierschriftliche Unterlagen vollzogen werden können; für andere Zwecke darf das ELSY nur mit bundesgesetzlicher Ermächtigung und nur soweit verwendet werden, als diese Zwecke mit dem vorstehenden Zweck im Sinne der Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23. 11. 1995 S. 31, nicht unvereinbar sind. Seine Bestandteile (Chipkarten, autorisierte Lesegeräte, Programme) sind verbindlich im Rahmen der jeweils vorgesehenen Aufgaben zu verwenden.
+(2) Das ELSY hat Datenschutz und Datensicherheit zu gewährleisten. Auf die im ELSY verwendeten Daten sind die Bestimmungen über den öffentlichen Bereich des Datenschutzgesetzes, BGBl. Nr. 565/1978, anzuwenden. Die innerhalb des ELSY zu verwendenden Chipkarten sind bundesweit einheitlich und als Schlüsselkarten zu gestalten, die dem berechtigten Verwender nach Zustimmung des Betroffenen den Zugriff auf persönliche Daten, die bei anderen Stellen gespeichert sind, möglich machen.
+(3) Auf den innerhalb des ELSY zu verwendenden Chipkarten dürfen nur folgende Daten gespeichert werden:
+- 1. Angaben zur Person, für die die Chipkarte ausgestellt wurde:
+  - a) Namen, Geburtsdatum, Geschlecht;
+  - b) Versicherungsnummer (§ 31 Abs. 4 Z 1);
+- 2. Bezeichnung des Chipkartenausstellers, Datum der Ausstellung und Chipkartennummer samt Gültigkeitskennzeichnung;
+- 3. sonstige Daten, deren Speicherung bundesgesetzlich vorgesehen ist.
+(4) Folgende Daten dürfen die innerhalb des ELSY zu verwendenden Chipkarten keinesfalls enthalten:
+- 1. Diagnosen und andere Gesundheitsdaten;
+- 2. Einkommens- und Vermögensdaten;
+- 3. Personenstandsdaten, die über die in Abs. 3 Z 1 genannten Daten hinausgehen.
+(5) Zu Fragen der Unvereinbarkeit neuer Verwendungszwecke im Sinne des Abs. 1 sowie zu Fragen der Speicherung sonstiger Daten auf den innerhalb des ELSY zu verwendenden Chipkarten nach Abs. 3 Z 3 ist der Datenschutzrat unter Setzung einer angemessenen Frist jedenfalls anzuhören.
+
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR12117668","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
+
+**Durchführung des ELSY**
+§ 31b. (1) Der Hauptverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
+- 1. eine Gesellschaft mit beschränkter Haftung zu errichten,
+- 2. die Beteiligung von juristischen Personen an der von ihm errichteten Gesellschaft mit beschränkter Haftung zuzulassen,
+- 3. sich an juristischen Personen des Privatrechts zu beteiligen;
+eine Beteiligung nach Z 2 oder nach Z 3 ist nur dann zulässig, wenn sie an oder von juristischen Personen erfolgt, die der Kontrolle des Rechnungshofes unterliegen (Art. 121 Abs. 1 B-VG), und dem Hauptverband maßgeblicher Einfluß auf die Geschäftsführung jener juristischen Person zukommt, die das ELSY betreibt. Die Verantwortlichkeit des Hauptverbandes und der Versicherungsträger als datenschutzrechtliche Auftraggeber bleibt auch im Fall der Errichtung oder Beteiligung an einer juristischen Person im Sinne der Z 1 bis 3 unberührt.
+(2) Im Gesellschaftsvertrag einer vom Hauptverband nach Abs. 1 errichteten Gesellschaft mit beschränkter Haftung ist vorzusehen, daß sich die Mitglieder der Generalversammlung im selben Verhältnis auf die Gruppe der Dienstnehmer und die Gruppe der Dienstgeber verteilen wie die Mitglieder des geschäftsführenden Organs des Hauptverbandes. Eine solche Gesellschaft mit beschränkter Haftung gilt als durch Gesetz eingerichteter Rechtsträger des öffentlichen Bereiches im Sinne des Datenschutzgesetzes und als Versicherungsträger im Sinne der §§ 109 und 110.
+(3) Die innerhalb des ELSY zu verwendenden Chipkarten sind von dem nach diesem oder einem anderen Bundesgesetz zuständigen Krankenversicherungsträger auszustellen. Ist kein zuständiger Krankenversicherungsträger vorhanden, so sind diese Chipkarten von der Gebietskrankenkasse jenes Landes auszustellen, in dem sie voraussichtlich hauptsächlich verwendet werden.
+(4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren (§ 31 Abs. 9).
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR12117669","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
+
+**Krankenscheinersatz**
+§ 31c. (1) Die innerhalb des ELSY zu verwendenden Chipkarten haben alle Arten des Krankenscheins (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie sind zu diesem Zweck ab dem Zeitpunkt ihrer Einführung bei jeder Inanspruchnahme eines Vertragspartners (§§ 338 ff) vorzulegen. Die Einführung ist bundeseinheitlich zwischen dem Hauptverband und der jeweils in Betracht kommenden Interessenvertretung durch Gesamtvertrag zu vereinbaren. Bei Einzelverträgen ohne Gesamtvertrag ist die Einführung zwischen den Vertragspartnern des Einzelvertrages zu vereinbaren.
+(2) Zum Zweck des Krankenscheinersatzes dürfen auf den Chipkarten unbeschadet des § 31a Abs. 3 folgende Daten gespeichert werden:
+- 1. Angaben betreffend Ansprüche gegenüber dem zuständigen Versicherungsträger;
+- 2. Bezeichnung der in Anspruch genommenen Vertragspartnergruppe;
+- 3. Angaben über Rezeptgebührenbefreiungen auf Dauer.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12117670","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
+
+**5. Unterabschnitt**
 **Rechtliche Stellung der Versicherungsträger und des Hauptverbandes.**
 § 32. (1) Die Versicherungsträger und der Hauptverband sind Körperschaften des öffentlichen Rechtes und haben Rechtspersönlichkeit. Sie sind berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
@@ -7943,7 +7985,7 @@ Diese Beträge sind spätestens bis zum 31. Dezember 2000 zu überweisen, wobei 
 (2) Die §§ 51 Abs. 2 und 53 Abs. 2 zweiter Satz treten mit Ablauf des 30. Juni 1997 außer Kraft.
 
 ## § 572
-<!-- {"label":"§ 572","id":"NOR12115991","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 572","id":"NOR12117680","since":"1999-08-20","amended_by":"BGBl. I Nr. 173/1999"} -->
 
 **Schlußbestimmungen zu Art. 7 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (54. Novelle)**
 § 572. (1) Es treten in Kraft:
