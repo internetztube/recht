@@ -46,7 +46,7 @@ Bezüge
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12105705","since":"1990-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
+<!-- {"label":"§ 4","id":"NOR12106042","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
 Haushaltszulage
 § 4. (1) Die Haushaltszulage besteht aus dem Grundbetrag und den Steigerungsbeträgen.
@@ -65,31 +65,41 @@ Haushaltszulage
 - 4. uneheliche Kinder,
 - 5. sonstige Kinder, wenn sie dem Haushalt des Beamten angehören und der Beamte überwiegend für die Kosten des Unterhaltes aufkommt.
 (6) Der Anspruch auf den Steigerungsbetrag endet, soweit in den folgenden Absätzen nichts anderes bestimmt ist, mit dem Ablauf des Monates, in dem das Kind das 18. Lebensjahr vollendet.
-(7) Für ein Kind, das das 18., aber noch nicht das 25. Lebensjahr vollendet hat, gebührt der Steigerungsbetrag auch dann, wenn es
+(7) Für ein Kind, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, gebührt der Steigerungsbetrag auch dann, wenn es
 - 1. den Präsenzdienst nach dem Wehrgesetz 1990, BGBl. Nr. 305, oder den Zivildienst nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, leistet,
 - 2. in einer Schul- oder Berufsausbildung steht, die seine Arbeitskraft überwiegend beansprucht,
 - 3. nach Ablegung der Reifeprüfung nicht unmittelbar den Präsenz- oder Zivildienst antritt, für einen Zeitraum von höchstens sechs Monaten,
 - 4. nach Ableistung des Präsenz- oder Zivildienstes nicht unmittelbar das Hochschulstudium beginnt, für einen Zeitraum von höchstens sechs Monaten oder
 - 5. nach Abschluß der Schul- oder Berufsausbildung oder nach Ableistung des Präsenz- oder Zivildienstes nicht unmittelbar in das Erwerbsleben eintritt, für einen Zeitraum von höchstens drei Monaten,
 und weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
-(8) Zur Schul- oder Berufsausbildung zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades. Im übrigen sind für die Beurteilung, ob die Schul- oder Berufsausbildung beendet ist, das gewählte Studien- oder Berufsziel und die für das Erreichen des gewählten Zieles geltenden Ausbildungsvorschriften maßgebend. Hat das Kind das 25., aber noch nicht das 27. Lebensjahr vollendet, so gebührt der Steigerungsbetrag, solange es ein ordentliches Studium betreibt und eine Studiendauer im Sinne des § 2 Abs. 3 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, nicht überschreitet, wenn außerdem weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen. Überschreitungen wegen Erfüllung der Wehrpflicht, der Zivildienstpflicht oder wegen sonstiger wichtiger Gründe gemäß § 2 Abs. 3 letzter Satz des Studienförderungsgesetzes 1983 sind hiebei außer Betracht zu lassen.
-(8a) Haben der Beamte oder eine andere Person für ein Kind, das das 25. Lebensjahr, aber noch nicht das 27. Lebensjahr vollendet hat, gemäß § 2 Abs. 1 lit. g des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 8 dritter Satz als erfüllt.
+(7a) Besucht ein Kind eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung, gilt das Erfordernis des Abs. 7 Z 2 nur dann als erfüllt, wenn es im ersten Studienabschnitt nach jedem Studienjahr nachweist:
+- 1. die Ablegung einer Teilprüfung der ersten Diplomprüfung oder des ersten Rigorosums oder
+- 2. die Ablegung von Prüfungen aus Pflicht- oder Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden
+(7b) Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Die Erbringung des Studiennachweises ist Voraussetzung für den Anspruch ab dem zweiten und in den folgenden Studienjahren des ersten Studienabschnittes. Der Nachweis ist erstmals zu Beginn des Studienjahres 1993/94 und unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 genannten Einrichtungen zu erbringen.
+(7c) Der Nachweiszeitraum nach den Abs. 7a und 7b wird verlängert durch
+- 1. eine vollständige Studienbehinderung infolge eines unvorhergesehenen oder unabwendbaren Ereignisses (zB Krankheit) oder
+- 2. ein nachgewiesenes Auslandsstudium.
+Eine Studienbehinderung von jeweils drei Monaten bewirkt dabei eine Verlängerung des Nachweiszeitraumes um ein Semester.
+(7d) Der Ablauf des Nachweiszeitraumes nach den Abs. 7a und 7b wird gehemmt durch
+- 1. Zeiten des Mutterschutzes oder
+- 2. Zeiten der Pflege und Erziehung eines eigenen Kindes bis zur Vollendung des zweiten Lebensjahres.
+(8) Zur Schul- oder Berufsausbildung zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades. Im übrigen sind für die Beurteilung, ob die Schul- oder Berufsausbildung beendet ist, das gewählte Studien- oder Berufsziel und die für das Erreichen des gewählten Zieles geltenden Ausbildungsvorschriften maßgebend.
+(8a) Haben der Beamte oder eine andere Person für ein Kind, das das 27. Lebensjahr noch nicht vollendet hat, gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 7 Z 2 als erfüllt.
 (9) Für ein Kind, das das 18., aber noch nicht das 25. Lebensjahr vollendet hat, kann vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen der Steigerungsbetrag gewährt werden, wenn berücksichtigungswürdige Gründe vorliegen und weder das Kind noch sein Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
 (10) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf den Steigerungsbetrag gemäß den Abs. 6 bis 9 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt der Steigerungsbetrag, wenn weder das Kind noch dessen Ehegatte über eigene Einkünfte verfügt, die die Hälfte des Anfangsgehaltes der Verwendungsgruppe C (zuzüglich allfälliger Teuerungszulagen) erreichen.
 (11) Ein Beamter hat keinen Anspruch auf den Steigerungsbetrag für sein uneheliches Kind, wenn es nicht seinem Haushalt angehört und er - abgesehen von der Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, - für das Kind nicht einen Unterhaltsbeitrag leistet, der mindestens so hoch ist wie der Steigerungsbetrag.
 (12) Für ein und dasselbe Kind gebührt der Steigerungsbetrag nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf einen Steigerungsbetrag oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, so gebührt der Steigerungsbetrag nur dem Beamten, dessen Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch des älteren Beamten vor.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12103436","since":"1989-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 5","id":"NOR12106043","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
 § 5. (1) Dem Haushalt des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung des Beamten dessen Wohnung teilt oder aus Gründen der Erziehung, Ausbildung, Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Ableistung des Präsenzdienstes bzw. des Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
 (2) Einkünfte im Sinne dieses Bundesgesetzes sind die im § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte, soweit sie nicht steuerfrei sind. Als Einkünfte aus nichtselbständiger Arbeit gelten auch
-- 1. wiederkehrende Unterhaltsleistungen,
-- 2. wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, sowie nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften, jedoch mit Ausnahme des Hilflosenzuschusses, der Pflegezulage und der Blindenzulage,
-- 3. die Barbezüge (abzüglich der Fahrtkostenvergütung), die Verpflegung, die Abfindung für die Verpflegung, der Familienunterhalt, die Wohnkostenbeihilfe und die Entschädigung bei Übungen nach dem Heeresgebührengesetz 1985, BGBl. Nr. 87,
-- 4. die Geldleistungen nach § 3 des Bundesgesetzes über die Entsendung von Angehörigen des Bundesheeres zur Hilfeleistung in das Ausland, BGBl. Nr. 233/1965,
-- 5. die Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, und
-- 6. die Barbezüge (abzüglich des Quartiergeldes, des Kleidergeldes, des Ersatzes der Kosten für Wasch- und Putzzeug sowie der Reisekostenvergütung), die Verpflegung, der Familienunterhalt und die Wohnkostenbeihilfe nach dem Zivildienstgesetz 1986.
+- 1. wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, sowie nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften, jedoch mit Ausnahme des Hilflosenzuschusses, der Pflegezulage und der Blindenzulage,
+- 2. die Barbezüge (abzüglich der Fahrtkostenvergütung), die Verpflegung, die Abfindung für die Verpflegung, der Familienunterhalt, die Wohnkostenbeihilfe und die Entschädigung bei Übungen nach dem Heeresgebührengesetz 1985, BGBl. Nr. 87,
+- 3. die Geldleistungen nach § 3 des Bundesgesetzes über die Entsendung von Angehörigen des Bundesheeres zur Hilfeleistung in das Ausland, BGBl. Nr. 233/1965,
+- 4. die Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, und
+- 5. die Barbezüge (abzüglich des Quartiergeldes, des Kleidergeldes, des Ersatzes der Kosten für Wasch- und Putzzeug sowie der Reisekostenvergütung), die Verpflegung, der Familienunterhalt und die Wohnkostenbeihilfe nach dem Zivildienstgesetz 1986.
 Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind, welches sich in Schulausbildung befindet, auf Grund einer ausschließlich während der Schul(Hochschul)ferien ausgeübten Beschäftigung bezieht.
 (3) Bei der Ermittlung der Einkünfte aus nichtselbständiger Arbeit einschließlich der Einkünfte, die Anspruch auf den Pensionistenabsetzbetrag begründen, ist stets der volle Pauschbetrag für Werbungskosten abzusetzen, der im Einkommensteuergesetz 1988 für den Fall der monatlichen Lohnzahlung vorgesehen ist.
 (4) Werden Einkünfte für einen längeren Zeitraum bezogen als für einen Monat, so sind sie verhältnismäßig umzurechnen. Hiebei gelten Einkünfte, die für einen nicht feststellbaren Zeitraum zufließen, als jährliche Einkünfte des betreffenden Kalenderjahres.
@@ -725,7 +735,7 @@ Verwendungszulage, Verwendungsabgeltung
 (5) Leistet der Beamte die im Abs. 1 erwähnten Dienste nicht dauernd, aber mindestens während eines Kalendermonates, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung, für deren Bemessung die Bestimmungen des Abs. 2 maßgebend sind. Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR12106246","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 30b","id":"NOR12107780","since":"1992-09-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Pflegedienstzulage
 § 30b. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes, BGBl. Nr. 102/1961, oder des Hebammengesetzes 1963, BGBl. Nr. 3/1964 (beide in der jeweils geltenden Fassung), berechtigt sind, gebührt für die Dauer der einschlägigen Verwendung eine ruhegenußfähige Pflegedienstzulage.
@@ -787,13 +797,25 @@ Beförderung
 (3) Ist bei einer Überstellung nach § 12a Abs. 6 oder 7 die bisherige Dienstklasse des Beamten in der neuen Verwendungsgruppe nicht mehr durch Zeitvorrückung erreichbar, so gebühren dem Beamten die höchste Gehaltsstufe der Dienstklasse, die in der niedrigeren Verwendungsgruppe noch durch Zeitvorrückung erreichbar ist, und die entsprechende Dienstalterszulage.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12106248","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 38","id":"NOR12106046","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
-Exekutivdienstzulage
+Exekutivdienst
 § 38. (1) Dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und bei den Sicherheitsdirektionen gebührt,
 - 1. solange er im Exekutivdienst oder im wissenschaftlichen Dienst verwendet wird oder mit Aufgaben der Wirtschaftspolizei betraut ist,
 - 2. wenn er infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann, eine Exekutivdienstzulage von 951 S. Die Exekutivdienstzulage gebührt auch den Beamten des Höheren Dienstes an Justizanstalten.
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+(3) Für die mit der dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung gebührt
+- 1. dem Beamten des höheren Dienstes, der ständig im Bereich einer Justizanstalt (mit Ausnahme der Justizwachschule) leitenden Vollzugsdienst versieht,
+- 2. dem Beamten, der ständig als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht,
+- 3. dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und Sicherheitsdirektionen und
+- 4. dem Beamten, der als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht, aber nicht unter Z 2 fällt,
+an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung.
+(4) Die Vergütung beträgt
+- 1. für die unter Abs. 3 Z 1 und 2 angeführten Beamten 9,52%,
+- 2. für die unter Abs. 3 Z 3 angeführten Beamten 6,51%,
+- 3. für die unter Abs. 3 Z 4 angeführten Beamten 6,35%
+des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+(5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Wachebeamte geltenden Bestimmungen des § 74a Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, daß für die im Abs. 3 Z 3 angeführten Beamten die Bestimmungen für die Wachebeamten des Sicherheitswachdienstes gelten.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR12106249","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
@@ -1305,7 +1327,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (11) Verringert sich die Dienstzulage nach Abs. 10, ohne daß bis zur Versetzung oder den Übertritt in den Ruhestand neuerlich ein Anspruch auf eine solche Dienstzulage entsteht, ist bei der Ermittlung des ruhegenußfähigen Monatsbezuges die Dienstzulage in jenem Ausmaß zu berücksichtigen, in dem sie unmittelbar vor der Anwendung des Abs. 10 gebührt hat.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12106258","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 58","id":"NOR12106698","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1352,7 +1374,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) Die Dienstzulagen nach den Abs. 2 bis 7 und die Ergänzungszulage nach Abs. 8 sind für die Bemessung des Ruhegenusses anrechenbar. Im Falle des Abs. 7 ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12106259","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 59","id":"NOR12106700","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter an Kunsthochschulen (Kunsthochschul-Organisationsgesetz) sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von
@@ -1481,7 +1503,7 @@ mehr als 18 Klassen ...................... 130%
 von 1.120 S. Die Dienstzulage gebührt je Hauptschule nur einem Lehrer. Je Hauptschule darf nur ein Lehrer als Schülerberater verwendet werden.
 
 ## § 59c
-<!-- {"label":"§ 59c","id":"NOR12104564","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 59c","id":"NOR12106704","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 § 59c. (1) Einem Lehrer, der zur Unterstützung des Schulleiters bestimmt ist (§ 9 Abs. 2 lit. d BLVG, BGBl. Nr. 244/1965), gebührt an Schulen mit mindestens zwölf Klassen eine Dienstzulage. Sie beträgt, wenn an einer solchen Schule
 - 1. auch ein Fachvorstand vorgesehen ist, 33 vH,
@@ -1513,7 +1535,7 @@ bezogen hat. Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anre
 § 59e. Von den Dienstzulagen nach den §§ 59 bis 59d sowie von dem diesen Dienstzulagen entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12106262","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 60","id":"NOR12106705","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -1600,7 +1622,7 @@ L 3 2 700 2 832 3 088 3 367 3 647
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12106264","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 61","id":"NOR12106708","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Wird durch dauernde Unterrichtserteilung sowie Einrechnung von Nebenleistungen nach § 9 BLVG und Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
@@ -1921,6 +1943,26 @@ W 2 830
 W 1 951
 (2) Für den Wachebeamten, der auf Grund seiner Ausbildung zur Verwendung als Pilot befähigt ist und als solcher im Rahmen des Exekutivdienstes regelmäßig zu Einsatzflügen herangezogen wird, erhöht sich die Wachdienstzulage um das 6,3fache des im § 73b Abs. 1 genannten Betrages.
 (3) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+
+## § 74a
+<!-- {"label":"§ 74a","id":"NOR12106049","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
+
+Vergütung für besondere Gefährdung
+§ 74a. (1) Dem exekutivdienstfähigen Wachebeamten gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 6,35% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
+(2) Die Vergütung nach Abs. 1 erhöht sich für jede der Bemessung zugrundezulegende Stunde einer außerhalb des Dienstplanes erbrachten Dienstleistung um 0,1%, des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V.
+(3) Der zuständige Bundesminister hat durch Verordnung
+- 1. jene Verwendungen zu bestimmen, mit deren Ausübung ein höherer Grad an Gefährdung verbunden ist, und hiefür unter Berücksichtigung des zeitlichen Ausmaßes dieser Gefährdung an Stelle des in Abs. 1 genannten Betrages einen entsprechend höheren Vergütungsbetrag festzusetzen und
+- 2. den nach Abs. 2 der Bemessung zugrundezulegenden Zeitanteil einer außerhalb des Dienstplanes erbrachten Dienstleistung zu bestimmen.
+Die Verordnung bedarf der Zustimmung des Bundeskanzlers.
+(4) Abweichend vom Abs. 2 beträgt die Erhöhung der Vergütung für die Beamten des Sicherheitswachdienstes, des Gendarmeriedienstes und des Kriminaldienstes für jede zu berücksichtigende Stunde, die durch Freizeit ausgeglichen wird, 0,1% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V abzüglich 1/173,2 der sich aus Abs. 1 oder Abs. 3 Z 1 ergebenden Vergütung.
+(5) Ergeben sich bei Berechnung der nach den Abs. 2 und 4 der Bemessung zugrundezulegenden Stunden Bruchteile von Stunden, so gebührt der verhältnismäßige Teil der Vergütung. Abweichend davon sind für Beamte des Zollwachdienstes Bruchteile im Ausmaß von mehr als 30 Minuten als volle Stunde zu berücksichtigen, Bruchteile bis zu 30 Minuten bleiben unberücksichtigt.
+(6) Auf die nach Abs. 1 und Abs. 3 Z 1 gebührende Vergütung sind anzuwenden:
+- 1. § 15 Abs. 1 letzter Satz,
+- 2. § 15 Abs. 4 und 5,
+- 3. § 15a Abs. 2 und
+- 4. die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
+(7) Die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes sind auch auf den Erhöhungsbetrag nach den Abs. 2 und 4 anzuwenden.
+(8) Die Abs. 1 bis 7 sind auf die Teilnehmer an der kursmäßigen Grundausbildung an der Justizwachschule nicht anzuwenden.
 
 ## § 74b
 <!-- {"label":"§ 74b","id":"NOR12106050","since":"1992-07-01","amended_by":"BGBl. Nr. 314/1992"} -->
@@ -2653,6 +2695,15 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 92. (1) Die Bestimmungen der auf Grund des Gehaltsüberleitungsgesetzes erlassenen Verordnungen besoldungsrechtlichen Inhaltes bleiben, soweit sie nicht mit den Bestimmungen dieses Bundesgesetzes im Widerspruch stehen, als Bundesgesetz in Geltung. Sie treten in dem Zeitpunkt außer Kraft, in dem entsprechende, auf Grund dieses Bundesgesetzes im Verordnungsweg erlassene Regelungen Geltung erlangen.
 (2) Soweit dieses Bundesgesetz Begriffe des Gehaltsüberleitungsgesetzes durch neue Begriffe ersetzt, sind bei Anwendung der gemäß Abs. 1 aufrecht bleibenden Bestimmungen die neuen Begriffe zu verwenden.
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+
+## § 92a
+<!-- {"label":"§ 92a","id":"NOR12106053","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
+
+Übergangsbestimmung zu § 12
+§ 92a. (1) Für Lehrer, die sich am 1. September 1992 im Dienststand befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 12 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
+(2) Diese Maßnahme wird wirksam:
+- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
+- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12106054","since":"1992-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
