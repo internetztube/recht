@@ -362,7 +362,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR12036840","since":"1994-01-01"} -->
 
-§ 45a. (1) Inwiefern ein Rechtsanwalt berechtigt ist, sich durch einen Rechtsanwaltsanwärter vertreten zu lassen, regelt die Rechtsanwaltsordnung.
+§ 45a. Wird der Beschuldigte in Haft genommen, so sind dem Staatsanwalt und dem Verteidiger bis zur ersten Haftverhandlung – sofern die Hauptverhandlung früher stattfindet, bis zu dieser – unverzüglich Abschriften (Ablichtungen) aller Aktenstücke, die für die Beurteilung des Tatverdachts oder der Haftgründe von Bedeutung sein können, von Amts wegen unentgeltlich zuzustellen. Der Staatsanwalt und der Verteidiger können beantragen, daß ihnen solche Abschriften auch in weiterer Folge übermittelt werden. § 45 Abs. 2 bleibt unberührt.
+
+## § 45b
+<!-- {"label":"§ 45b","id":"NOR12036841","since":"1994-01-01"} -->
+
+§ 45b. (1) Inwiefern ein Rechtsanwalt berechtigt ist, sich durch einen Rechtsanwaltsanwärter vertreten zu lassen, regelt die Rechtsanwaltsordnung.
 (2) Die Bestimmungen über die Ausschließung von der Verteidigung (§ 40 Abs. 1) gelten für den Rechtsanwaltsanwärter sowohl dann, wenn die Ausschließungsgründe in seiner Person, als auch dann, wenn sie in der Person des Rechtsanwaltes bestehen, bei dem er in Verwendung steht.
 
 ## § 46
@@ -576,7 +581,7 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 ## § 74a
 <!-- {"label":"§ 74a","id":"NOR12036938","since":"1994-01-01"} -->
 
-§ 74a. Ein Geschworner oder Schöffe kann abgelehnt werden, solange die Hauptverhandlung noch nicht bis zur Vernehmung des Angeklagten über den Inhalt der Anklage vorgeschritten ist. Über die Ablehnung entscheidet die Ratskammer, in der Hauptverhandlung der Vorsitzende allein. Gegen seine Entscheidung ist kein selbständiges, die weitere Verhandlung hemmendes Rechtsmittel zulässig.
+§ 74a. Ein Geschworener oder Schöffe kann abgelehnt werden, solange die Hauptverhandlung noch nicht bis zur Vernehmung des Angeklagten über den Inhalt der Anklage vorgeschritten ist. Über die Ablehnung entscheidet die Ratskammer, in der Hauptverhandlung der Vorsitzende allein. Gegen seine Entscheidung ist kein selbständiges, die weitere Verhandlung hemmendes Rechtsmittel zulässig.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12030374","since":"1975-12-31"} -->
@@ -626,6 +631,11 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 <!-- {"label":"§ 82","id":"NOR12030381","since":"1975-12-31"} -->
 
 § 82. Der Beurteilung der Gerichte ist es überlassen, ob es zulässig erscheine, einer Partei oder ihrem ausgewiesenen Vertreter auch außer den in dieser Strafprozeßordnung insbesondere bezeichneten Fällen die Einsicht in strafgerichtliche Akten oder die Ausfolgung von Abschriften aus solchen zu bewilligen, sofern diese Personen glaubwürdig dartun, daß sie ihnen zur Ausführung eines Entschädigungsanspruches oder zum Zwecke des Begehrens um Wiederaufnahme oder aus anderen Gründen notwendig sei.
+
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR12036846","since":"1994-01-01"} -->
+
+§ 82a. Zum Zweck der nicht personenbezogenen Auswertung für wissenschaftliche Arbeiten oder vergleichbare, im öffentlichen Interesse liegende Untersuchungen können das Bundesministerium für Justiz und die Vorsteher der Gerichte auf Ersuchen der Leiter anerkannter wissenschaftlicher Einrichtungen die Einsicht in strafgerichtliche Akten, die Herstellung von Abschriften (Ablichtungen) und die Übermittlung von Daten aus solchen bewilligen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12030382","since":"1975-12-31"} -->
@@ -1212,6 +1222,11 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 166. (1) Sodann ist der Zeuge um Vor- und Familiennamen sowie erforderlichenfalls über sein Verhältnis zum Beschuldigten oder zu anderen Beteiligten zu befragen. Ferner sind Geburtsdatum, Beruf und Wohnort oder eine sonstige zur Ladung geeignete Anschrift des Zeugen festzuhalten. Dies hat bei Vernehmungen in Anwesenheit anderer Personen auf eine Weise zu geschehen, daß diese Umstände möglichst nicht öffentlich bekannt werden.
 (2) Fragen nach allfälligen strafgerichtlichen Verfahren gegen den Zeugen und nach deren Ausgang sowie Fragen nach Umständen aus dem höchstpersönlichen Lebensbereich des Zeugen dürfen nicht gestellt werden, es sei denn, daß dies nach den besonderen Umständen des Falles unumgänglich notwendig erscheint.
 
+## § 166a
+<!-- {"label":"§ 166a","id":"NOR12036867","since":"1994-01-01"} -->
+
+§ 166a. Ist auf Grund bestimmter Tatsachen zu befürchten, daß der Zeuge sich oder einen Dritten durch die Bekanntgabe des Namens und anderer Angaben zur Person (§ 166 Abs. 1) oder durch die Beantwortung von Fragen, die Rückschlüsse darauf zulassen, einer ernsten Gefahr für Leben, Gesundheit, körperliche Unversehrtheit oder Freiheit aussetzen würde, so kann ihm der Untersuchungsrichter gestatten, solche Fragen nicht zu beantworten.
+
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12030469","since":"1975-12-31"} -->
 
@@ -1463,14 +1478,6 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 **V. Vorläufige Bewährungshilfe**
 § 197. (1) Dem Beschuldigten ist vorläufig ein Bewährungshelfer zu bestellen, wenn er dem zustimmt und es geboten scheint, dadurch die Bemühungen des Beschuldigten um eine Lebensführung und Einstellung, die ihn in Zukunft von der Begehung strafbarer Handlungen abhalten werde, zu fördern.
 (2) Hat der Beschuldigte einen gesetzlichen Vertreter, so ist diesem die vorläufige Bestellung eines Bewährungshelfers mitzuteilen.
-(3) Die vorläufige Bewährungshilfe endet spätestens mit der rechtskräftigen Beendigung des Strafverfahrens. Im übrigen gelten die Bestimmungen über die Bewährungshilfe dem Sinne nach.
-
-## § 197a
-<!-- {"label":"§ 197a","id":"NOR40267218","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
-
-**V. Vorläufige Bewährungshilfe**
-§ 197a. (1) Ist es dringend geboten, die Lebensführung eines Beschuldigten zu überwachen, Versuchungen von ihm fernzuhalten und ihm zu einer Lebensführung und zu einer Einstellung zu verhelfen, die Gewähr für sein Wohlverhalten bieten, so kann der Untersuchungsrichter dem Beschuldigten mit dessen Zustimmung einen Bewährungshelfer bestellen.
-(2) Hat der Beschuldigte einen gesetzlichen Vertreter, so ist der Beschluß über die vorläufige Bestellung eines Bewährungshelfers auch diesem zuzustellen (§ 113).
 (3) Die vorläufige Bewährungshilfe endet spätestens mit der rechtskräftigen Beendigung des Strafverfahrens. Im übrigen gelten die Bestimmungen über die Bewährungshilfe dem Sinne nach.
 
 ## § 198
@@ -3194,9 +3201,8 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 ## § 422
 <!-- {"label":"§ 422","id":"NOR12036910","since":"1994-01-01"} -->
 
-**III. Ungehorsamverfahren gegen Abwesende und Flüchtige**
-§ 422. (1) Nach der Versetzung in den Anklagestand hat das Strafverfahren gegen solche, denen die Vorladung zur Hauptverhandlung wegen ihrer Abwesenheit nicht zugestellt werden kann, bis zu ihrer Betretung auf sich zu beruhen.
-(2) Nur wenn der Ankläger die Einleitung des Ungehorsamverfahrens ausdrücklich begehrt, hat der zur Abgabe des Straferkenntnisses zuständige Gerichtshof dieses Verfahren mittels öffentlicher Vorladung einzuleiten.
+**II. Ungehorsamverfahren gegen Abwesende und Flüchtige**
+§ 422. (Anm.: aufgehoben durch BGBl. Nr. 526/1993)
 
 ## § 427
 <!-- {"label":"§ 427","id":"NOR12036911","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
@@ -3377,12 +3383,13 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 
 § 452. Bei allen Vorerhebungen hat der Richter des Bezirksgerichtes im allgemeinen die für die Untersuchungsrichter erteilten Vorschriften zu beobachten, jedoch unter nachstehenden Beschränkungen:
 - 1. Die vorläufige Festnehmung des Beschuldigten zum Zwecke der Vorführung kann außer den im § 175 Abs. 1 Z. 2 und 3 erwähnten Fällen nur dann stattfinden, wenn der ausdrücklich zum persönlichen Erscheinen aufgeforderte Beschuldigte dieser Aufforderung nicht nachkommt. Reisenden ist die Fortsetzung der Reise zu gestatten, insofern nicht zu besorgen ist, daß dadurch die Untersuchung oder die Vollstreckung des Urteiles vereitelt werde.
+- 1a. Im Fall des § 175 Abs. 1 Z 1 darf der Verdächtige festgenommen und für den unbedingt erforderlichen Zeitraum, längstens aber sechs Stunden, angehalten werden, wenn seine Identität sonst nicht festgestellt werden kann.
 - 2. Kann dem Beschuldigten die Vorladung nicht zugestellt werden, so hat das weitere Verfahren bis zu seiner Betretung auf sich zu beruhen. Die Ausfertigung von Steckbriefen ist unzulässig; dagegen kann in wichtigeren Fällen den Behörden eine Beschreibung der Person des Beschuldigten mitgeteilt werden (§ 416).
-- 3. Die Untersuchungshaft darf nur wegen Fluchtgefahr oder Verdunkelungsgefahr verhängt werden. Die Haftprüfung obliegt auch im Verfahren vor Bezirksgerichten der Ratskammer. Gegen ihre Entscheidung ist kein Rechtsmittel zulässig. Die Untersuchungshäftlinge sind in dem Gefangenenhaus des Gerichtshofes erster Instanz anzuhalten. § 185 zweiter Satz gilt dem Sinne nach.
+- 3. Die Untersuchungshaft darf nur wegen Fluchtgefahr oder Verdunkelungsgefahr verhängt werden. Die Untersuchungshäftlinge sind in dem Gefangenenhaus des Gerichtshofes erster Instanz anzuhalten. § 185 zweiter Satz gilt dem Sinne nach.
 - 4. Die Durchsuchung von Papieren dritter Personen und die Beschlagnahme oder Öffnung von Briefen ist nicht gestattet.
 - 5. Gerichtszeugen sind bei keiner Untersuchungshandlung erforderlich.
 - 6. Die Führung eines Protokolls ist nur bei solchen Erhebungen erforderlich, die zum Beweise bei der Hauptverhandlung gebraucht und in dieser nicht wiederholt werden sollen; in anderen Fällen genügt die kurze Aufzeichnung des wesentlichen Inhaltes der von den vernommenen Personen gemachten Aussagen durch den Protokollführer oder auch durch den vernehmenden Richter selbst.
-- 7. § 41 Abs. 2 ist mit der Maßgabe anzuwenden, daß dem Beschuldigten nur dann ein Verteidiger beizugeben ist, wenn das im Verfahren auf Grund öffentlicher Anklage wegen außergewöhnlich schwieriger Sach- oder Rechtslage, aus besonderen, in der Person des Beschuldigten gelegenen Gründen, wegen der Anhaltung des Beschuldigten in Untersuchungshaft oder zur Ausführung angemeldeter Rechtsmittel und für das Rechtsmittelverfahren im Interesse der Rechtspflege erforderlich ist oder wenn die Anordnung der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher in Betracht kommt.
+(Anm.: Z 7 aufgehoben durch BGBl. Nr. 526/1993)
 
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12036916","since":"1993-10-01"} -->
@@ -3429,8 +3436,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 <!-- {"label":"§ 460","id":"NOR12036919","since":"1994-01-01"} -->
 
 **III. Mandatsverfahren**
-§ 460. (1) Wird von einer Behörde oder von einem Sicherheitsorgan ein auf freiem Fuß befindlicher Beschuldigter auf Grund eigener dienstlicher Wahrnehmung oder eines Geständnisses angezeigt, oder reichen die durchgeführten Erhebungen zur Beurteilung aller für die Entscheidung maßgebenden Umstände aus, so kann der Richter die Strafe ohne vorausgehendes Verfahren durch Strafverfügung festsetzen, falls er nur eine Geldstrafe von nicht mehr als 90 Tagessätzen zu verhängen findet. Daneben kann der Verfall oder die Einziehung von Sachen ausgesprochen werden, die sich in behördlicher Verwahrung befinden, es sei denn, daß auf sie eine an der strafbaren Handlung nicht beteiligte Person offenbar Rechtsansprüche hat oder solche geltend macht.
-(2) Die Strafverfügung ist vor der Zustellung an den Beschuldigten dem mit den staatsanwaltschaftlichen Verrichtungen betrauten Beamten zur Einsicht vorzulegen. Dieser kann dagegen binnen vierzehn Tagen Einspruch erheben. In diesem Fall ist das ordentliche Verfahren einzuleiten.
+§ 460. Wird von einer Behörde oder von einem Sicherheitsorgan ein auf freiem Fuß befindlicher Beschuldigter auf Grund eigener dienstlicher Wahrnehmung oder eines Geständnisses angezeigt, oder reichen die durchgeführten Erhebungen zur Beurteilung aller für die Entscheidung maßgebenden Umstände aus, so kann der Richter die Strafe ohne vorausgehendes Verfahren durch Strafverfügung festsetzen, falls er nur eine Geldstrafe von nicht mehr als 90 Tagessätzen zu verhängen findet. Daneben kann der Verfall oder die Einziehung von Sachen ausgesprochen werden, die sich in behördlicher Verwahrung befinden, es sei denn, daß auf sie eine an der strafbaren Handlung nicht beteiligte Person offenbar Rechtsansprüche hat oder solche geltend macht.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12030794","since":"1975-12-31"} -->
@@ -3444,8 +3450,8 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 ## § 462
 <!-- {"label":"§ 462","id":"NOR12036920","since":"1994-01-01"} -->
 
-§ 462. (1) Erhebt der Beschuldigte in der vierzehntägigen Frist Einspruch, so tritt das ordentliche Verfahren ein.
-(2) Gegen die Strafverfügung ist außer dem Einspruche kein Rechtsmittel zulässig; doch kann dem Beschuldigten, wenn die Voraussetzungen des § 364 Abs. 1 Z. 1 und 2 eintreten, die Wiedereinsetzung in den vorigen Stand erteilt werden.
+§ 462. (1) Gegen die Strafverfügung können der Staatsanwalt und der Beschuldigte binnen vierzehn Tagen Einspruch erheben. In diesem Fall ist das ordentliche Verfahren einzuleiten.
+(2) Die Strafverfügung ist zunächst dem öffentlichen Ankläger mitzuteilen. Erhebt dieser keinen Einspruch, so sind Ausfertigungen der Strafverfügung dem Beschuldigten und, falls er einen Verteidiger hat, auch diesem zuzustellen; in diesem Fall richtet sich die Frist für den Einspruch nach der zuletzt bewirkten Zustellung.
 
 ## § 463
 <!-- {"label":"§ 463","id":"NOR12030796","since":"1975-12-31"} -->
@@ -3628,10 +3634,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 <!-- {"label":"§ 486","id":"NOR12036926","since":"1994-01-01"} -->
 
 § 486. (1) Entscheidet die Ratskammer, daß das angerufene Gericht unzuständig sei, so hat sie die Sache dem zuständigen Gericht abzutreten.
-(2) Wird der Antrag wegen eines Formgebrechens vorläufig zurückgewiesen oder die Zuständigkeit des Einzelrichters verneint, so hat der Ankläger binnen vierzehn Tagen die zur Einleitung oder Fortsetzung des Verfahrens erforderlichen Anträge zu stellen (§§ 27 und 46). (BGBl. Nr. 423/1974, Art. I Z. 142)
-(3) Hält die Ratskammer einen der im § 485 Abs. 1 Z. 4 bis 7 angeführten Umstände für gegeben, so stellt sie das Verfahren ein. (BGBl. Nr. 423/1974, Art. I Z. 142)
-(4) Gegen die Entscheidung der Ratskammer über die Haft steht beiden Parteien, gegen eine Entscheidung, womit das Verfahren eingestellt wird, dem Ankläger die Beschwerde an den Gerichtshof zweiter Instanz offen. (BGBl. Nr. 273/1971, Art. II Z. 19; BGBl. Nr. 423/1974, Art. I Z. 142)
-(5) An Beschlüsse der Ratskammer oder des Gerichtshofes zweiter Instanz, mit denen die Zuständigkeit des Gerichtes oder des Einzelrichters oder die Strafbarkeit, Strafwürdigkeit oder Verfolgbarkeit der Tat bejaht wird, ist das erkennende Gericht nicht gebunden. (BGBl. Nr. 423/1974, Art. I Z. 142)
+(2) Wird der Antrag wegen eines Formgebrechens vorläufig zurückgewiesen oder die Zuständigkeit des Einzelrichters verneint, so hat der Ankläger binnen vierzehn Tagen die zur Einleitung oder Fortsetzung des Verfahrens erforderlichen Anträge zu stellen (§§ 27 und 46).
+(3) Hält die Ratskammer einen der im § 485 Abs. 1 Z. 4 bis 7 angeführten Umstände für gegeben, so stellt sie das Verfahren ein.
+(4) Gegen eine Entscheidung der Ratskammer, womit das Verfahren eingestellt wird, steht dem Ankläger die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu.
+(5) An Beschlüsse der Ratskammer oder des Gerichtshofes zweiter Instanz, mit denen die Zuständigkeit des Gerichtes oder des Einzelrichters oder die Strafbarkeit, Strafwürdigkeit oder Verfolgbarkeit der Tat bejaht wird, ist das erkennende Gericht nicht gebunden.
 
 ## § 487
 <!-- {"label":"§ 487","id":"NOR12030820","since":"1975-12-31"} -->
