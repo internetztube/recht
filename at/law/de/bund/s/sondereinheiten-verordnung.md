@@ -13,27 +13,19 @@ language_status: "official"
 # Sondereinheiten-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027984","since":"2002-01-01","amended_by":"BGBl. II Nr. 1/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40037931","since":"2003-01-01","amended_by":"BGBl. II Nr. 485/2002"} -->
 
 § 1. Als Sondereinheiten der Generaldirektion für die öffentliche Sicherheit sind errichtet:
-- 1. (Anm.: aufgehoben durch BGBl. II Nr. 1/2002)
-- 2. die Einsatzgruppe zur Bekämpfung des Terrorismus (EBT);
-- 3. (Anm.: aufgehoben durch BGBl. II Nr. 1/2002)
-- 4. das Gendarmerieeinsatzkommando (GEK);
+(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 1/2002)
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 485/2002)
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 1/2002)
+- 4. das Einsatzkommando Cobra (EKO-Cobra);
 - 5. die Sondereinheit für Observation (SEO).
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40027986","since":"2002-01-01"} -->
-
-§ 3. Der EBT obliegt schwerpunktmäßig die Bekämpfung
-- 1. weltanschaulich motivierter oder politischer Kriminalität;
-- 2. organisierter Kriminalität in den Bereichen des Waffenhandels, der Betriebsspionage und des Technologietransfers sowie
-- 3. bandenmäßiger Gewalttätigkeit.
-
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12066586","since":"1998-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40037932","since":"2003-01-01","amended_by":"BGBl. II Nr. 485/2002"} -->
 
-§ 5. Dem GEK obliegt es, in unmittelbarer Unterstellung unter den Generaldirektor für die öffentliche Sicherheit schwerpunktmäßig
+§ 5. Dem EKO-Cobra obliegt es, in unmittelbarer Unterstellung unter den Generaldirektor für die öffentliche Sicherheit schwerpunktmäßig
 - 1. gefährlichen Angriffen ein Ende zu setzen, wenn wegen der hiefür gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt besonders geübte Organe des öffentlichen Sicherheitsdienstes mit besonderer Ausbildung benötigt werden und solche Organe auf lokaler oder regionaler Ebene nicht oder nicht ausreichend zur Verfügung stehen;
 - 2. den vorbeugenden Schutz gemäß § 22 Abs. 1 Z 2 und 3 SPG bei erhöhter Gefährdungslage sicherzustellen;
 - 3. den Sicherheitsdienst an Bord österreichischer Zivilluftfahrzeuge sowie im Rahmen diplomatischer Missionen auszuüben.
@@ -45,11 +37,6 @@ language_status: "official"
 - 1. die Durchführung einer optischen oder akustischen Überwachung nach §149d Abs.1 Z2 StPO, die gegen eine Person gerichtet ist, die nach §152 Abs.1 Z4 oder 5 StPO oder §31 Abs.1 des Mediengesetzes von der Verbindlichkeit zur Ablegung eines Zeugnisses befreit ist;
 - 2. die Durchführung einer optischen oder akustischen Überwachung nach §149d Abs.1 Z3 StPO;
 - 3. die Abwehr jeglicher Auskundschaftung von Geheimnissen, sofern diese Auskundschaftung einen mittels technischer Maßnahmen im Rahmen organisierter Kriminalität durchgeführten gefährlichen Angriff darstellt und es zu deren Abwehr des Einsatzes hochwertiger Technologie bedarf.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40027990","since":"2002-01-01"} -->
-
-§ 7. Die EBT ist über ihren in § 3 festgelegten Einsatzbereich hinaus ermächtigt, sicherheitspolizeilich und kriminalpolizeilich (§ 1 Abs. 1 Z 2 PolKG) einzuschreiten, sofern sich der Anlaß hiefür in unmittelbarem Zusammenhang mit der Erfüllung ihrer Aufgaben ergibt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40027991","since":"2002-01-01","amended_by":"BGBl. II Nr. 1/2002"} -->
