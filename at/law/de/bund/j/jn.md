@@ -297,11 +297,6 @@ Verlassenschaftsangelegenheiten.
 (1) Die den Gerichtshöfen erster Instanz zugewiesenen Klagen in Fideicommissangelegenheiten gehören vor den Gerichtshof, von welchem die Gerichtsbarkeit in den nicht streitigen Angelegenheiten des Fideicommisses in erster Instanz ausgeübt wird.
 (2) Klagen in Lehenangelegenheiten, für welche nicht der im §. 77 bezeichnete Gerichtsstand eintritt, sind, wenn das Lehen ein landesfürstliches ist und der Lehensherr an dem Streite theilnimmt, bei dem Gerichtshofe erster Instanz, in dessen Sprengel die Lehenstube ihren Sitz hat, außer diesem Falle aber bei demjenigen Gerichtshofe erster Instanz anzubringen, in dessen Sprengel das Lehen gelegen ist.
 
-## § 80
-<!-- {"label":"§ 80","id":"NOR12020862","since":"1949-02-01"} -->
-
-§ 80. (Anm.: Aufgehoben durch Art. III § 15, BGBl. Nr. 20/1949)
-
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12020863","since":"1898-01-01"} -->
 
