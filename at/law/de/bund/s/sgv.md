@@ -51,16 +51,6 @@ language_status: "official"
 - 1. bei Lichtbildern insgesamt 8,20 Euro;
 - 2. bei Fingerabdrücken insgesamt 30,20 Euro.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40035850","since":"2002-10-01"} -->
-
-§ 7. (1) Der Kostenersatz für Ausbildungen von Menschen an der Sicherheitsakademie, die nicht Bundesbedienstete der Sicherheitsexekutive, sonstige Bedienstete des Bundesministeriums für Inneres oder des Bundesasylamtes sind, beträgt je Teilnehmer
-- 1. bei Lehrveranstaltungen mit hauptberuflich Vortragenden oder Vortragenden, die diese Tätigkeit als Nebentätigkeit ausüben, 2,5 Euro je Unterrichtseinheit;
-- 2. bei Lehrveranstaltungen mit anderen nebenberuflich Vortragenden 8 Euro je Unterrichtseinheit.
-Wird eine Unterrichtseinheit sowohl von Vortragenden nach Z 1 als auch nach Z 2 abgehalten, ist der Kostenersatz aliquot der Anzahl dieser Vortragenden zu berechnen.
-(2) Eine Unterrichtseinheit umfasst eine Unterrichtszeit von 45 Minuten.
-(3) Reise-, Unterkunfts- und Verpflegungskosten der Auszubildenden sind im Kostenersatz nicht inkludiert.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40035848","since":"2002-10-01","amended_by":"BGBl. II Nr. 358/2002"} -->
 
