@@ -529,6 +529,13 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 (4) § 97 Abs. 3 findet mit der Maßgabe Anwendung, daß die Bestimmung des § 97 Abs. 1 Z 7 in Betrieben, in denen dauernd nicht mehr als 35 Arbeitnehmer beschäftigt werden, nicht anzuwenden ist.
 (5) Sind die Betriebe eines land- und forstwirtschaftlichen Unternehmens des Bundes auf mehrere Bundesländer verteilt, so findet § 117 Abs. 3 mit der Maßgabe Anwendung, daß für jedes Bundesland, in dem die Zahl der in den Betrieben dieses Unternehmens beschäftigten Arbeitnehmer 400 übersteigt, auf Antrag des Zentralbetriebsrates ein Mitglied desselben oder ein Betriebsratsmitglied aus einem dieser Betriebe unter Fortzahlung des Entgelts von der Arbeitsleistung freizustellen ist.
 
+## § 134b
+<!-- {"label":"§ 134b","id":"NOR12097118","since":"1985-01-01","amended_by":"BGBl. Nr. 55/1985"} -->
+
+**Gemeinsam verwaltete Häuser**
+§ 134b. (1) Werden Häuser eines Hauseigentümers gemeinsam verwaltet, so bilden diese Häuser einen Betrieb im Sinne des § 34 Abs. 1. Die vom Hauseigentümer in diesen Häusern beschäftigten Hausbesorger sowie die für diese Häuser beschäftigten Hausbetreuer sind im Sinne des § 36 Arbeitnehmer dieses Betriebes. Werden in diesem Betrieb dauernd mindestens 20 Hausbesorger und Hausbetreuer beschäftigt, so ist von diesen ein eigener Betriebsrat zu errichten. Hinsichtlich der Hausbetreuer bleibt § 40 unberührt.
+(2) Die sich aus der Bestellung eines Betriebsrates ergebenden Kosten treffen alle Häuser im Sinne des Abs. 1 zu gleichen Teilen. Diese Kosten gelten als Beitrag für die Hausbesorgerarbeiten gemäß § 23 des Mietrechtsgesetzes, BGBl. Nr. 520/1981.
+
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12097144","since":"1974-07-01"} -->
 
