@@ -4564,6 +4564,13 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (5) Abweichend von Abs. 3 und 4 gebührt die Teilzeitbeihilfe auf Antrag ab 1. Jänner 2002 in der Höhe des in § 3 Abs. 1 KBGG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 festgesetzten Kinderbetreuungsgeldes, wenn ein Einkommen erzielt wird, das den Grenzbetrag nach § 2 Abs. 1 Z 3 KBGG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 nicht übersteigt.
 (6) Vom Ausgleichsfonds für Familienbeihilfen wird der Sozialversicherungsanstalt der Bauern ein Beitrag in der Höhe von 100% der Leistungen für die Differenzbeträge nach Abs. 3 bis 5 geleistet.
 
+## § 282
+<!-- {"label":"§ 282","id":"NOR40023506","since":"2001-11-28","amended_by":"BGBl. I Nr. 131/2001"} -->
+
+**Schlussbestimmungen zu Art. 9 des Bundesgesetzes BGBl. I Nr. 131/2001**
+§ 282. (1) Die §§ 44 Abs. 1, 241 Abs. 1 lit. d und 269 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
