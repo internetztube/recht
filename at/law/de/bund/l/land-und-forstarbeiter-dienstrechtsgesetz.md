@@ -241,19 +241,23 @@ von
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12104538","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 28","id":"NOR12105029","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 Abfertigung
 § 28. (1) War der Dienstnehmer ununterbrochen durch eine bestimmte Zeitdauer beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten 25. Dienstjahr. Ab dem vollendeten 40. Dienstjahr erhöht sich die Abfertigung für jedes weitere vollendete Dienstjahr um 3 vH.
 (2) Das Jahresentgelt umfaßt den Barlohn und die Naturalbezüge (§ 5 Abs. 2). Im Falle einer Ablösung der Naturalbezüge in Geld gelten für deren Bewertung die für die Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
 (3) Der Anspruch auf Abfertigung besteht nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt, wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft oder wenn er selbst kündigt.
 (4) Der Anspruch auf Abfertigung bleibt erhalten, wenn
-- 1. Dienstnehmer bei Erreichen oder nach Überschreiten der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
+- 1. Dienstnehmer
+  - a) bei Erreichen oder nach Überschreiten der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
+  - b) wegen Inanspruchnahme einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
 - 2. Dienstnehmer
-  - a) spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989) oder
+  - a) spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989) oder
   - b) bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder den §§ 2 bis 5 und 9 EKUG spätestens sechs Monate nach dessen Beendigung oder
   - c) während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG
 das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG infolge Kündigung durch den Dienstgeber, unverschuldeter Entlassung, begründetem Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts das vorangegangene Beschäftigungsausmaß des Dienstnehmers zugrunde zu legen.
+(4b) In den Fällen des Abs. 4 Z 2 lit. c ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
 (5) Wird das Dienstverhältnis durch den Tod des Dienstnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung der Dienstnehmer im Zeitpunkt seines Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 1 und 2.
 
 ## § 29
