@@ -654,7 +654,7 @@ Strafbestimmungen
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12086606","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 43","id":"NOR12087843","since":"1996-08-21","amended_by":"BGBl. Nr. 420/1996"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
@@ -664,7 +664,9 @@ Strafbestimmungen
 - 4. hinsichtlich §§ 5 Abs. 4, 17 Abs. 4, 18 und 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 664/1994 und der Einfügung der Abschnittsbezeichnungen und der §§ 21a bis 21l mit 1. November 1994 und
 - 5. (Verfassungsbestimmung) hinsichtlich des § 1 in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit 1. Jänner 1995,
 - 6. hinsichtlich des § 11 Abs. 1 Z 3, § 12 Z 12 und 13, § 13, § 15 Abs. 5, § 18, § 19, § 20, § 22 Abs. 3 und des Entfalls von § 22 Abs. 4, § 22a, § 24 Abs. 5 und 7, § 28a, § 31 Abs. 3, § 31a, § 32 Abs. 1, § 39 Abs. 3 und § 39a in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit Ablauf des Tages der Kundmachung,
-- 7. hinsichtlich des § 21b Z 15, § 21e Abs. 1 Z 3, 4, 6, 7 und 9, § 21e Abs. 2, § 21f Abs. 3 und § 21j Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit 1. Jänner 1995
+- 7. hinsichtlich des § 21b Z 15, § 21e Abs. 1 Z 3, 4, 6, 7 und 9, § 21e Abs. 2 und § 21f Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit 1. Jänner 1995,
+- 8. (Verfassungsbestimmung) hinsichtlich des § 1 in der Fassung des Bundesgesetzes BGBl. Nr. 420/1996 mit 1. Juli 1996,
+- 9. hinsichtlich des § 21a Z 4, § 21b Z 3, § 21c Abs. 1 Z 5 und 6, § 21d, § 21e Abs. 1 Z 5 bis 7, § 21e Abs. 1 Z 8 lit. a, § 21e Abs. 2, § 21f Abs. 1 Z 1 und 5, § 21f Abs. 3, § 21h Abs. 1, § 21i Abs. 4, § 21k Abs. 1 Z 3, § 29 Abs. 1a, § 33 und § 42a in der Fassung des Bundesgesetzes BGBl. Nr. 420/1996 mit 1. Juli 1996
 in Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
 (3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
