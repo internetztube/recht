@@ -365,12 +365,6 @@ der Beitragsgrundlage.
 **Abzug des Versichertenbeitrages**
 § 24. Der auf den Versicherten entfallende Beitragsteil ist vom Dienstgeber monatlich von den Bezügen des Versicherten abzuziehen. Soweit die Beiträge des Versicherten auf diesem Wege nicht eingebracht werden können, belasten sie den Dienstgeber. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Bezugszahlung nicht mehr Beiträge abgezogen werden, als auf zwei Kalendermonate entfallen.
 
-## § 24a
-<!-- {"label":"§ 24a","id":"NOR12095489","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
-
-**Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
-§ 24a. Die Versicherungsanstalt hat die in einem Kalendermonat bei ihr eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
-
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40016204","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
@@ -379,6 +373,15 @@ der Beitragsgrundlage.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Versicherungsanstalt öffentlich Bediensteter den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
 (4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach diesem Bundesgesetz bzw. nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Versicherungsanstalt öffentlich Bediensteter hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40016205","since":"2001-01-01"} -->
+
+**Beitrag von Zusatzpensionsleistungen**
+§ 24c. Personen nach § 19 Abs. 1 Z 2 und 4, die Zusatzpensionsleistungen von regelmäßig aus öffentlichen Mitteln finanzierten Rechtsträgern beziehen, haben von diesen Zusatzpensionsleistungen einen Beitrag zu entrichten. Dabei ist
+- 1. der jeweils auf den Versicherten entfallende Beitragssatz nach § 20a Abs. 1 Z 1 und § 22 Abs. 1 anzuwenden und
+- 2. die Zusatzpension nur in dem Ausmaß heranzuziehen, als sie zusammen mit einer oder mehreren der in § 1 Abs. 1 Z 7, 12 und 14 lit. b bezeichneten Pensionsleistung(en) die monatliche Höchstbeitragsgrundlage nach § 19 Abs. 6 nicht übersteigt.
+Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubehalten und am Ende eines jeden Kalenderjahres an die Versicherungsanstalt zu überweisen. Als öffentliche Mittel im Sinne des ersten Satzes gelten insbesondere Steuern, Abgaben, Pflichtbeiträge und Umlagen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12095491","since":"1971-01-01","amended_by":"BGBl. Nr. 388/1970"} -->
