@@ -243,7 +243,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12117576","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 13","id":"NOR40019963","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -265,7 +265,7 @@ Zentralausschüsse
   - a) die Bediensteten der Finanzverwaltung und
   - b) die Bediensteten des Zollwachdienstes,
 - 5. beim Bundesministerium für Wissenschaft und Verkehr vier, und zwar einer für
-  - a) die Universitätslehrer (Bedienstete gemäß § 154 BDG 1979 und §§ 50, 51, 55 und 57 Vertragsbedienstetengesetz 1948),
+  - a) die Universitätslehrer (Bedienstete gemäß § 154 BDG 1979 und Abschnitte IIa und III Vertragsbedienstetengesetz 1948),
   - b) die Bediensteten des Verkehrswesens,
   - c) die Bediensteten der Post- und Fernmeldehoheitsverwaltung und
   - d) die Bediensteten mit Ausnahme der Universitätslehrer, der Bediensteten des Verkehrswesens und der Post- und Fernmeldehoheitsverwaltung,
@@ -533,15 +533,15 @@ Sonderbestimmungen für Bundeslehrer
 (2) § 9 Abs. 1 lit. h findet auf Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR12117582","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 36a","id":"NOR40019965","since":"2001-09-30"} -->
 
-ABSCHNITT IIa
-Sonderbestimmungen für Universitäten und für Universitäten der
-Künste
+**ABSCHNITT IIa**
+**Sonderbestimmungen für Universitäten und für Universitäten der Künste**
 § 36a. (1) An Universitäten (Universitäten der Künste), deren Organe nach den Bestimmungen des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993, (Bundesgesetz über die Organisation der Universitäten der Künste, BGBl. I Nr. 130/1998), eingerichtet sind,
 - 1. sind Anträge und Maßnahmen eines Dekans oder Studiendekans sowie Stellungnahmen des Fakultäts(Universitäts)kollegiums gemäß den §§ 176 und 178 BDG 1979 den Anträgen und Maßnahmen des Dienststellenleiters gleichzuhalten,
 - 2. gilt § 41 für Angelegenheiten im Sinne des § 9, die von den Universitäten (Universitäten der Künste) weisungsfrei (autonom) zu besorgen sind, mit der Maßgabe, daß in Abs. 4 an die Stelle des Leiters der Zentralstelle der Rektor tritt, Abs. 6 nicht anzuwenden ist und in den Abs. 8 und 9 an die Stelle des Zentralausschusses der zuständige Dienststellenausschuß tritt.
-(2) An Universitäten (Universitäten der Künste), deren Organe nach den Bestimmungen des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 258/1975, (Kunsthochschul-Organisationsgesetz, BGBl. Nr. 54/1970, Akademie-Organisationsgesetz 1988, BGBl. Nr. 25), eingerichtet sind, sind Anträge und Maßnahmen des zuständigen Kollegialorgans (der zuständigen akademischen Behörde) den Anträgen und Maßnahmen des Dienststellenleiters gleichzuhalten.
+(2) An Universitäten der Künste, deren Organe nach den Bestimmungen des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970, eingerichtet sind, sind Anträge und Maßnahmen des zuständigen Kollegialorgans (der zuständigen akademischen Behörde) den Anträgen und Maßnahmen des Dienststellenleiters gleichzuhalten.
+(3) Auf Wissenschaftliche (Künstlerische) Mitarbeiter (§ 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste) sind die Bestimmungen dieses Bundesgesetzes sinngemäß anzuwenden. Deren Vertretung ist von den für die Universitätslehrer zuständigen Organen der Personalvertretung wahrzunehmen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12108836","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
