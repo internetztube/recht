@@ -32,12 +32,12 @@ language_status: "official"
 (2) Geldleistungen dürfen nur insoweit zwangsweise eingebracht werden, als dadurch der notdürftige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12063179","since":"1991-02-01"} -->
+<!-- {"label":"§ 3","id":"NOR40024061","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Eintreibung von Geldleistungen**
 § 3. (1) Die Verpflichtung zu einer Geldleistung ist in der Weise zu vollstrecken, daß die Vollstreckungsbehörde durch das zuständige Gericht nach den für das gerichtliche Exekutionsverfahren geltenden Vorschriften die Eintreibung veranlaßt. In diesem Fall schreitet die Vollstreckungsbehörde namens des Berechtigten als betreibenden Gläubigers ein. Die Vollstreckungsbehörde kann die Eintreibung unter sinngemäßer Anwendung der Vorschriften über die Einbringung und Sicherung der öffentlichen Abgaben selbst vornehmen, wenn dies im Interesse der Raschheit und der Kostenersparnis gelegen ist.
 (2) Bescheide und Rückstandsausweise, die von der erkennenden oder verfügenden Stelle oder von der Vollstreckungsbehörde mit der Bestätigung versehen sind, daß sie einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegen, sind Exekutionstitel im Sinne des § 1 EO. Einwendungen gegen den Anspruch im Sinne des § 35 EO sind bei der Stelle anzubringen, von der der Exekutionstitel ausgegangen ist.
-(3) Die Anspruchsberechtigten einschließlich des Bundes, der Länder und der Gemeinden können die Eintreibung einer Geldleistung unmittelbar beim zuständigen Gericht beantragen. Dies gilt auch für andere juristische Personen des öffentlichen Rechts, soweit ihnen zur Eintreibung einer Geldleistung die Einbringung im Verwaltungsweg (politische Exekution) gewährt ist.
+(3) Natürliche Personen, juristische Personen des Privatrechts sowie der Bund, die Länder und die Gemeinden können die Eintreibung einer Geldleistung unmittelbar beim zuständigen Gericht beantragen. Andere juristische Personen des öffentlichen Rechts können dies nur, soweit ihnen zur Eintreibung einer Geldleistung die Einbringung im Verwaltungsweg (politische Exekution) gewährt ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12063180","since":"1991-02-01"} -->
@@ -48,12 +48,12 @@ language_status: "official"
 (2) Die Vollstreckungsbehörde kann in einem solchen Fall dem Verpflichteten die Vorauszahlung der Kosten gegen nachträgliche Verrechnung auftragen. Der Auftrag zur Vorauszahlung ist vollstreckbar.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12066860","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40024062","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 b) Zwangsstrafen
 § 5. (1) Die Verpflichtung zu einer Duldung oder Unterlassung oder zu einer Handlung, die sich wegen ihrer eigentümlichen Beschaffenheit nicht durch einen Dritten bewerkstelligen läßt, wird dadurch vollstreckt, daß der Verpflichtete von der Vollstreckungsbehörde durch Geldstrafen oder durch Haft zur Erfüllung seiner Pflicht angehalten wird.
 (2) Die Vollstreckung hat mit der Androhung des für den Fall des Zuwiderhandelns oder der Säumnis zur Anwendung kommenden Nachteiles zu beginnen. Das angedrohte Zwangsmittel ist beim ersten Zuwiderhandeln oder nach fruchtlosem Ablauf der für die Vornahme der Handlung gesetzten Frist sofort zu vollziehen. Gleichzeitig ist für den Fall der Wiederholung oder des weiteren Verzuges ein stets schärferes Zwangsmittel anzudrohen. Ein angedrohtes Zwangsmittel ist nicht mehr zu vollziehen, sobald der Verpflichtung entsprochen ist.
-(3) Die Zwangsmittel dürfen in jedem einzelnen Fall an Geld den Betrag von 10 000 S, an Haft die Dauer von vier Wochen nicht übersteigen.
+(3) Die Zwangsmittel dürfen in jedem einzelnen Fall an Geld den Betrag von 726 Euro, an Haft die Dauer von vier Wochen nicht übersteigen.
 (4) Die Vollstreckung durch Geldstrafen als Zwangsmittel ist auch gegen juristische Personen, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften mit Ausnahme der Körperschaften des öffentlichen Rechts zulässig.
 
 ## § 6

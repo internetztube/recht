@@ -13,13 +13,13 @@ language_status: "official"
 # Zustellgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12066866","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40023991","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Zustellung der von Gerichten und Verwaltungsbehörden in Vollziehung der Gesetze zu übermittelnden Schriftstücke sowie die durch sie vorzunehmende Zustellung von Schriftstücken ausländischer Behörden.
-(2) Soweit die Verfahrensvorschriften vorsehen, daß Erledigungen auch telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden können, gelten solche Übermittlungen als Zustellung. Außer den §§ 24 und 26a gelten für solche Übermittlungen die §§ 4, 6, 7, 8, 8a, 9 und 13, für die telegraphische Übermittlung auch § 18 sinngemäß.
+(2) Soweit die Verfahrensvorschriften vorsehen, daß Erledigungen auch telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden können, gelten solche Übermittlungen als Zustellung. Außer den §§ 24 und 26a sowie 28 bis 30 gelten für solche Übermittlungen die §§ 4, 6, 7, 8, 8a, 9 und 13, für die telegrafische Übermittlung auch § 18 sinngemäß.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 158/1998)
 
 ## § 2
@@ -29,14 +29,14 @@ language_status: "official"
 § 2. Soweit die für das Verfahren geltenden Vorschriften nicht eine andere Form der Zustellung vorsehen, sind die Schriftstücke durch Organe der Post, durch Organe der Behörden oder, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Raschheit gelegen ist, durch Organe der Gemeinden zuzustellen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12066868","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 2a","id":"NOR40023992","since":"2002-01-01"} -->
 
 Zustellung durch Organe der Post
 § 2a. (1) Im Sinne dieses Bundesgesetzes ist:
-- 1. „Post“ die PTA (§ 2 Z 2 des Postgesetzes 1997, BGBl. I Nr. 18/1998), wenn aber ein anderer Betreiber (§ 2 Z 1 des Postgesetzes 1997) mit dem Erbringen des Universaldienstes (§ 2 Z 6 des Postgesetzes 1997) betraut ist, dieser;
-- 2. „Organ der Post“ das von der Post mit der Durchführung der Zustellung beauftragte Zustellorgan (§ 7 Abs. 3 und 7 des Postgesetzes 1997);
-- 3. „Postamt“ ein für die Abgabe von Postsendungen bestimmter Abholpunkt.
-(2) Auf Zustellungen durch Organe der Post mit Zustellnachweis sind die Bestimmungen dieses Bundesgesetzes, auf Zustellungen ohne Zustellnachweis die §§ 6, 7, 8 Abs. 1, 8a, 9 bis 12 und sinngemäß auch § 26 Abs. 2 anzuwenden.
+- 1. „Post” die PTA (§ 2 Z 2 des Postgesetzes 1997, BGBl. I Nr. 18/1998), wenn aber ein anderer Betreiber (§ 2 Z 1 des Postgesetzes 1997) mit dem Erbringen des Universaldienstes (§ 2 Z 6 des Postgesetzes 1997) betraut ist, dieser;
+- 2. „Organ der Post” das von der Post mit der Durchführung der Zustellung beauftragte Zustellorgan (§ 7 Abs. 3 und 7 des Postgesetzes 1997);
+- 3. „Postamt” ein für die Abgabe von Postsendungen bestimmter Abholpunkt.
+(2) Auf Zustellungen durch Organe der Post mit Zustellnachweis sind die Bestimmungen dieses Bundesgesetzes, auf Zustellungen ohne Zustellnachweis die §§ 6, 7, 8 Abs. 1, 8a, 9 bis 12, 28 bis 30 und sinngemäß auch § 26 Abs. 2 anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12060664","since":"1983-03-01"} -->
@@ -97,20 +97,24 @@ Zustellung durch Organe der Post
 § 10. Einer sich nicht nur vorübergehend im Ausland aufhaltenden Partei oder einem solchen Beteiligten kann von der Behörde aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden mindestens zweiwöchigen Frist für ein bestimmtes oder für alle bei dieser Behörde anhängig werdenden, sie betreffenden Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. Wird diesem Auftrag nicht fristgerecht nachgekommen, so wird die Zustellung ohne Zustellversuch durch Hinterlegung bei der Behörde vorgenommen. Der Auftrag, einen Zustellungsbevollmächtigten namhaft zu machen, muß einen Hinweis auf diese Rechtsfolge enthalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12060672","since":"1983-03-01"} -->
+<!-- {"label":"§ 11","id":"NOR40023993","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Besondere Fälle der Zustellung**
 § 11. (1) Zustellungen im Ausland sind nach den bestehenden internationalen Vereinbarungen oder allenfalls auf dem Weg, den die Gesetze oder sonstigen Rechtsvorschriften des Staates, in dem zugestellt werden soll, oder die internationale Übung zulassen, erforderlichenfalls unter Mitwirkung der österreichischen Vertretungsbehörden, vorzunehmen.
 (2) Zur Vornahme von Zustellungen an Ausländer oder internationale Organisationen, denen völkerrechtliche Privilegien und Immunitäten zustehen, ist unabhängig von ihrem Aufenthaltsort oder Sitz die Vermittlung des Bundesministeriums für Auswärtige Angelegenheiten in Anspruch zu nehmen.
-(3) Zustellungen an Mitglieder von Einheiten, die auf Ersuchen einer internationalen Organisation oder der Liga der Rot-Kreuz-Gesellschaften um Hilfeleistung ins Ausland entsendet wurden, sind im Wege des Vorgesetzten der Einheit vorzunehmen.
+(3) Zustellungen an Personen, die nach den Vorschriften des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet wurden, sind im Wege des zuständigen Bundesministers, sofern aber diese Personen anlässlich ihrer Entsendung zu einer Einheit oder zu mehreren Einheiten zusammengefasst wurden, im Wege des Vorgesetzten der Einheit vorzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12060673","since":"1983-03-01"} -->
+<!-- {"label":"§ 12","id":"NOR40023994","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Zustellung ausländischer Schriftstücke im Inland**
 § 12. (1) Zustellungen von Schriftstücken ausländischer Behörden im Inland sind nach den bestehenden internationalen Vereinbarungen, mangels solcher nach diesem Bundesgesetz vorzunehmen. Einem Ersuchen um Einhaltung einer bestimmten davon abweichenden Vorgangsweise kann jedoch entsprochen werden, wenn eine solche Zustellung mit den Grundwertungen der österreichischen Rechtsordnung vereinbar ist.
 (2) Die Zustellung eines ausländischen, fremdsprachigen Schriftstücks, dem keine, im gerichtlichen Verfahren keine beglaubigte, deutschsprachige Übersetzung angeschlossen ist, ist nur zulässig, wenn der Empfänger zu dessen Annahme bereit ist; dies ist anzunehmen, wenn er nicht binnen drei Tagen gegenüber der Behörde, die das Schriftstück zugestellt hat, erklärt, daß er zur Annahme nicht bereit ist; diese Frist beginnt mit der Zustellung zu laufen und kann nicht verlängert werden.
 (3) Ist die Erklärung gemäß Abs. 2 verspätet oder unzulässig, so ist sie zurückzuweisen; sonst hat die Behörde zu beurkunden, daß die Zustellung des fremdsprachigen Schriftstücks mangels Annahmebereitschaft des Empfängers als nicht bewirkt anzusehen ist.
+(4) Für die Zustellung von Schriftstücken ausländischer Behörden in Verwaltungssachen gelten, falls in Staatsverträgen nicht anderes bestimmt ist, außerdem die folgenden Bestimmungen:
+- 1. Schriftstücke werden nur zugestellt, wenn gewährleistet ist, dass auch der ersuchende Staat einem gleichartigen
+österreichischen Ersuchen entsprechen würde. Das Vorliegen von Gegenseitigkeit kann durch Staatsverträge, die nicht unter Art. 50 B-VG fallen, festgestellt werden.
+- 2. Im Übrigen sind das Europäische Übereinkommen über die Zustellung von Schriftstücken in Verwaltungssachen im Ausland, BGBl. Nr. 67/1983, und die von der Republik Österreich gemäß diesem Abkommen abgegebenen Erklärungen sinngemäß anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12060674","since":"1983-03-01"} -->

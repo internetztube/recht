@@ -66,13 +66,13 @@ language_status: "official"
 (2) Wegen Versuches wird nicht bestraft, wer aus freien Stücken die Ausführung aufgibt oder verhindert oder den Erfolg abwendet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12066835","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40024020","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Besondere Fälle der Verantwortlichkeit**
 § 9. (1) Für die Einhaltung der Verwaltungsvorschriften durch juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften ist, sofern die Verwaltungsvorschriften nicht anderes bestimmen und soweit nicht verantwortliche Beauftragte (Abs. 2) bestellt sind, strafrechtlich verantwortlich, wer zur Vertretung nach außen berufen ist.
 (2) Die zur Vertretung nach außen Berufenen sind berechtigt und, soweit es sich zur Sicherstellung der strafrechtlichen Verantwortlichkeit als erforderlich erweist, auf Verlangen der Behörde verpflichtet, aus ihrem Kreis eine oder mehrere Personen als verantwortliche Beauftragte zu bestellen, denen für das ganze Unternehmen oder für bestimmte räumlich oder sachlich abgegrenzte Bereiche des Unternehmens die Verantwortung für die Einhaltung der Verwaltungsvorschriften obliegt. Für bestimmte räumlich oder sachlich abgegrenzte Bereiche des Unternehmens können aber auch andere Personen zu verantwortlichen Beauftragten bestellt werden.
 (3) Eine natürliche Person, die Inhaber eines räumlich oder sachlich gegliederten Unternehmens ist, kann für bestimmte räumlich oder sachlich abgegrenzte Bereiche ihres Unternehmens einen verantwortlichen Beauftragten bestellen.
-(4) Verantwortlicher Beauftragter kann nur eine Person mit Hauptwohnsitz im Inland sein, die strafrechtlich verfolgt werden kann, ihrer Bestellung nachweislich zugestimmt hat und der für den ihrer Verantwortung unterliegenden klar abzugrenzenden Bereich eine entsprechende Anordnungsbefugnis zugewiesen ist.
+(4) Verantwortlicher Beauftragter kann nur eine Person mit Hauptwohnsitz im Inland sein, die strafrechtlich verfolgt werden kann, ihrer Bestellung nachweislich zugestimmt hat und der für den ihrer Verantwortung unterliegenden klar abzugrenzenden Bereich eine entsprechende Anordnungsbefugnis zugewiesen ist. Das Erfordernis des Hauptwohnsitzes im Inland gilt nicht für Staatsangehörige von EWR-Vertragsstaaten, falls Zustellungen im Verwaltungsstrafverfahren durch Staatsverträge mit dem Vertragsstaat des Wohnsitzes des verantwortlichen Beauftragten oder auf andere Weise sichergestellt sind.
 (5) Verletzt der verantwortliche Beauftragte auf Grund einer besonderen Weisung des Auftraggebers eine Verwaltungsvorschrift, so ist er dann nicht verantwortlich, wenn er glaubhaft zu machen vermag, daß ihm die Einhaltung dieser Verwaltungsvorschrift unzumutbar war.
 (6) Die zur Vertretung nach außen berufenen Personen im Sinne des Abs. 1 sowie Personen im Sinne des Abs. 3 bleiben trotz Bestellung eines verantwortlichen Beauftragten - unbeschadet der Fälle des § 7 - strafrechtlich verantwortlich, wenn sie die Tat vorsätzlich nicht verhindert haben.
 (7) Juristische Personen, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften sowie die in Abs. 3 genannten natürlichen Personen haften für die über die zur Vertretung nach außen Berufenen oder über einen verantwortlichen Beauftragten verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
@@ -90,16 +90,16 @@ language_status: "official"
 § 11. Eine Freiheitsstrafe darf nur verhängt werden, wenn dies notwendig ist, um den Täter von weiteren Verwaltungsübertretungen gleicher Art abzuhalten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12063094","since":"1991-02-01"} -->
+<!-- {"label":"§ 12","id":"NOR40024043","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 § 12. (1) Die Mindestdauer der Freiheitsstrafe beträgt zwölf Stunden. Eine Freiheitsstrafe von mehr als zwei Wochen darf nur verhängt werden, wenn dies wegen besonderer Erschwerungsgründe geboten ist. Eine längere als eine sechswöchige Freiheitsstrafe darf nicht verhängt werden.
-(2) Darf nach § 11 eine Freiheitsstrafe nicht verhängt werden, so ist die für die Tat neben der Freiheitsstrafe angedrohte Geldstrafe zu verhängen. Ist eine solche nicht vorgesehen, so ist eine Geldstrafe bis zu 30 000 S zu verhängen.
+(2) Darf nach § 11 eine Freiheitsstrafe nicht verhängt werden, so ist die für die Tat neben der Freiheitsstrafe angedrohte Geldstrafe zu verhängen. Ist eine solche nicht vorgesehen, so ist eine Geldstrafe bis zu 2 180 Euro zu verhängen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12063095","since":"1991-02-01"} -->
+<!-- {"label":"§ 13","id":"NOR40024044","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Verhängung einer Geldstrafe**
-§ 13. Abgesehen von Organstrafverfügungen ist mindestens eine Geldstrafe von 100 S zu verhängen.
+§ 13. Abgesehen von Organstrafverfügungen ist mindestens eine Geldstrafe von 7 Euro zu verhängen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12063096","since":"1991-02-01"} -->
@@ -284,26 +284,26 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (4) Für Zwecke des Verwaltungsstrafverfahrens Angehaltene dürfen von ihren Angehörigen und Rechtsbeiständen sowie von den diplomatischen oder konsularischen Vertretern ihres Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12063121","since":"1991-02-01"} -->
+<!-- {"label":"§ 37","id":"NOR40024046","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Sicherheitsleistung**
 § 37. (1) Besteht begründeter Verdacht, daß sich der Beschuldigte der Strafverfolgung oder dem Vollzug der Strafe entziehen werde, so kann ihm die Behörde durch Bescheid auftragen, einen angemessenen Betrag als Sicherheit zu erlegen oder durch Pfandbestellung oder taugliche Bürgen, die sich als Zahler verpflichten, sicherzustellen. Ebenso kann die Behörde vorgehen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, daß die Strafverfolgung oder der Vollzug der Strafe aus Gründen, die in der Person des Beschuldigten liegen, unmöglich oder wesentlich erschwert sein werde.
-(2) Die Sicherheit darf 30 000 S nicht übersteigen und keinesfalls höher sein als das Höchstmaß der angedrohten Geldstrafe. Für den Fall, daß die aufgetragene Sicherheitsleistung nicht unverzüglich erfolgt, kann die Behörde als Sicherheit verwertbare Sachen beschlagnahmen, die dem Anschein nach dem Beschuldigten gehören; ihr Wert soll die Höhe des zulässigen Betrages der Sicherheit nicht übersteigen.
+(2) Die Sicherheit darf 2 180 Euro nicht übersteigen und keinesfalls höher sein als das Höchstmaß der angedrohten Geldstrafe. Für den Fall, daß die aufgetragene Sicherheitsleistung nicht unverzüglich erfolgt, kann die Behörde als Sicherheit verwertbare Sachen beschlagnahmen, die dem Anschein nach dem Beschuldigten gehören; ihr Wert soll die Höhe des zulässigen Betrages der Sicherheit nicht übersteigen.
 (3) Berufungen gegen Bescheide nach Abs. 1 und 2 haben keine aufschiebende Wirkung.
 (4) Die Sicherheit wird frei, wenn das Verfahren eingestellt wird oder die gegen den Beschuldigten verhängte Strafe vollzogen ist, oder nicht binnen sechs Monaten der Verfall ausgesprochen wurde. Die als Sicherheit beschlagnahmte Sache wird auch frei, wenn vom Beschuldigten die aufgetragene Sicherheit in Geld erlegt oder sonst sichergestellt wird oder ein Dritter Rechte an der Sache glaubhaft macht.
 (5) Die Sicherheit kann für verfallen erklärt werden, sobald sich die Strafverfolgung des Beschuldigten oder der Vollzug der Strafe als unmöglich erweist. § 17 ist sinngemäß anzuwenden.
-(6) Für die Verwertung verfallener Sachen gilt § 18, wobei aus der verfallenen Sicherheit zunächst die allenfalls verhängte Geldstrafe und sodann die Kosten des Strafverfahrens sowie die Verwahrungs- und Verwertungskosten zu decken sind. Im übrigen gelten für die Widmung der verfallenen Sicherheit dieselben Vorschriften wie für Geldstrafen.
+(6) Für die Verwertung verfallener Sachen gilt § 18, wobei aus der verfallenen Sicherheit zunächst die allenfalls verhängte Geldstrafe und sodann die Kosten des Strafverfahrens sowie die Verwahrungs- und Verwertungskosten zu decken sind. Nach Abzug dieser Posten verbleibende Restbeträge sind dem Beschuldigten auszufolgen. Im Übrigen gelten für die Widmung der verfallenen Sicherheit dieselben Vorschriften wie für Geldstrafen.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR12063122","since":"1991-02-01"} -->
+<!-- {"label":"§ 37a","id":"NOR40024047","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
-§ 37a. (1) Die Behörde kann besonders geschulte Organe des öffentlichen Sicherheitsdienstes ermächtigen, nach Maßgabe der nachfolgenden Bestimmungen eine vorläufige Sicherheit bis zum Betrag von 2 500 S festzusetzen und einzuheben. Besondere Ermächtigungen in anderen Verwaltungsvorschriften bleiben unberührt. § 50 Abs. 1 letzter Satz, Abs. 3, Abs. 5, Abs. 6 erster Satz sowie Abs. 8 sind sinngemäß anzuwenden.
+§ 37a. (1) Die Behörde kann besonders geschulte Organe des öffentlichen Sicherheitsdienstes ermächtigen, nach Maßgabe der nachfolgenden Bestimmungen eine vorläufige Sicherheit bis zum Betrag von 180 Euro festzusetzen und einzuheben. Besondere Ermächtigungen in anderen Verwaltungsvorschriften bleiben unberührt. § 50 Abs. 1 letzter Satz, Abs. 3, Abs. 5, Abs. 6 erster Satz sowie Abs. 8 sind sinngemäß anzuwenden.
 (2) Die Ermächtigung kann sich darauf beziehen, daß das Organ
 - 1. von der in § 35 Z 1 und 2 vorgesehenen Festnahme absieht, wenn der Betretene die vorläufige Sicherheit freiwillig erlegt,
-- 2. von Personen, die auf frischer Tat betreten werden und bei denen eine Strafverfolgung offenbar unmöglich oder wesentlich erschwert sein wird, die vorläufige Sicherheit einhebt.
-(3) Leistet der Betretene im Fall des Abs. 2 Z 2 den festgesetzten Betrag nicht, so kann das Organ verwertbare Sachen, die dem Anschein nach dem Betretenen gehören und deren Wert 2 500 S nicht übersteigen soll, als vorläufige Sicherheit beschlagnahmen. Hiebei ist mit möglichster Schonung der Person vorzugehen.
+- 2. von Personen, die auf frischer Tat betreten werden und bei denen eine Strafverfolgung oder der Strafvollzug offenbar unmöglich oder wesentlich erschwert sein wird, die vorläufige Sicherheit einhebt.
+(3) Leistet der Betretene im Fall des Abs. 2 Z 2 den festgesetzten Betrag nicht, so kann das Organ verwertbare Sachen, die dem Anschein nach dem Betretenen gehören und deren Wert 180 Euro nicht übersteigen soll, als vorläufige Sicherheit beschlagnahmen. Hiebei ist mit möglichster Schonung der Person vorzugehen.
 (4) Über den als vorläufige Sicherheit eingehobenen Betrag oder die Beschlagnahme ist sofort eine Bescheinigung auszustellen. Die vorläufige Sicherheit ist der Behörde mit der Anzeige unverzüglich vorzulegen.
-(5) Die vorläufige Sicherheit wird frei, wenn das Verfahren eingestellt wird oder die gegen den Beschuldigten verhängte Strafe vollzogen ist oder wenn nicht binnen drei Monaten gemäß § 37 Abs. 5 der Verfall ausgesprochen wird. § 37 Abs. 4 letzter Satz gilt sinngemäß.
+(5) Die vorläufige Sicherheit wird frei, wenn das Verfahren eingestellt wird oder die gegen den Beschuldigten verhängte Strafe vollzogen ist oder wenn nicht binnen sechs Monaten gemäß § 37 Abs. 5 der Verfall ausgesprochen wird. § 37 Abs. 4 letzter Satz gilt sinngemäß.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12063123","since":"1991-02-01"} -->
@@ -398,19 +398,19 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Wird über einen Soldaten eine Strafe verhängt, so ist davon dem Disziplinarvorgesetzten Mitteilung zu machen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12063133","since":"1991-02-01"} -->
+<!-- {"label":"§ 47","id":"NOR40024048","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **4. Abschnitt: Abgekürztes Verfahren**
 **Strafverfügungen**
-§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einer Militärwache auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund automatischer Überwachung festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 3 000 S festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 1 000 S nicht übersteigt.
-(2) Die Behörde kann durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie unter Verwendung automationsunterstützter Datenverarbeitung durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 in der Verordnung im vorhinein festgesetzte Geldstrafe bis zu 2 000 S verhängen darf.
+§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einer Militärwache auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund automatischer Überwachung festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 218 Euro festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 72 Euro nicht übersteigt.
+(2) Die Behörde kann durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie unter Verwendung automationsunterstützter Datenverarbeitung durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 in der Verordnung im vorhinein festgesetzte Geldstrafe bis zu 145 Euro verhängen darf.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12065028","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 48","id":"NOR40024049","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 § 48. (1) In der Strafverfügung müssen angegeben sein:
 - 1. die Behörde, die die Strafverfügung erläßt;
-- 2. den Vor- und Familiennamen sowie den Wohnort des Beschuldigten;
+- 2. der Vor- und Familienname sowie der Wohnort des Beschuldigten;
 - 3. die Tat, die als erwiesen angenommen ist, ferner die Zeit und der Ort ihrer Begehung;
 - 4. die Verwaltungsvorschrift, die durch die Tat verletzt worden ist;
 - 5. die verhängte Strafe und die angewendete Gesetzesbestimmung;
@@ -426,10 +426,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Wenn ein Einspruch nicht oder nicht rechtzeitig erhoben wird, dann ist die Strafverfügung zu vollstrecken.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12066841","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 49a","id":"NOR40024050","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Anonymverfügung**
-§ 49a. (1) Die Behörde kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im vorhinein festgesetzte Geldstrafe bis zu 1 000 S vorschreiben darf.
+§ 49a. (1) Die Behörde kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im vorhinein festgesetzte Geldstrafe bis zu 72 Euro vorschreiben darf.
 (2) Hat die Behörde durch Verordnung gemäß Abs. 1 eine Geldstrafe im vorhinein festgesetzt, so kann sie von der Ausforschung des unbekannten Täters (§ 34) vorerst Abstand nehmen und die Geldstrafe ohne Festsetzung einer Ersatzstrafe durch Anonymverfügung vorschreiben, wenn
 - 1. die Anzeige auf der dienstlichen Wahrnehmung eines Organs der öffentlichen Aufsicht oder auf automatischer Überwachung beruht und
 - 2. sowohl das Ausmaß der mit der Tat verbundenen Schädigung oder Gefährdung derjenigen Interessen, deren Schutz die Strafdrohung dient, als auch die nachteiligen Folgen, welche die Tat sonst nach sich gezogen hat, keine Bedachtnahme auf die Person des Täters erfordern.
@@ -447,24 +447,24 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (9) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 4) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12066842","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 50","id":"NOR40024051","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Organstrafverfügung**
-§ 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Sofern in den Verwaltungsvorschriften für bestimmte Verwaltungsübertretungen der durch eine Organstrafverfügung einzuhebende Höchstbetrag nicht bestimmt ist, hat die Behörde einen einheitlich im vorhinein festzusetzenden Betrag bis zu 300 S zu bestimmen. Wenn die ermächtigende Behörde nicht zugleich Dienstbehörde ist, so kann die Ermächtigung nur mit Zustimmung der Dienstbehörde gegeben werden.
+§ 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Sofern in den Verwaltungsvorschriften für bestimmte Verwaltungsübertretungen der durch eine Organstrafverfügung einzuhebende Höchstbetrag nicht bestimmt ist, hat die Behörde einen einheitlich im vorhinein festzusetzenden Betrag bis zu 22 Euro zu bestimmen. Wenn die ermächtigende Behörde nicht zugleich Dienstbehörde ist, so kann die Ermächtigung nur mit Zustimmung der Dienstbehörde gegeben werden.
 (2) Die Behörde kann die Organe (Abs. 1) ferner ermächtigen, dem Beanstandeten einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg zu übergeben, oder, wenn keine bestimmte Person beanstandet wird, am Tatort zu hinterlassen. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann.
 (3) Der Inhalt der Ermächtigung ist in einer dem Organ zu übergebenden Urkunde anzuführen. Das Organ ist verpflichtet, bei der Amtshandlung diese Urkunde auf Verlangen des Beanstandeten vorzuweisen.
 (4) Eine Organstrafverfügung hat die Tat, die Zeit und den Ort ihrer Begehung, den Strafbetrag und die Behörde, in deren Namen eingeschritten wurde, anzugeben. Falls ein Beleg gemäß Abs. 2 verwendet wird, hat das Organ zusätzlich jene Daten festzuhalten, die für eine allfällige Anzeigenerstattung an die Behörde erforderlich sind.
 (5) Die Gestaltung der für die Organstrafverfügung zu verwendenden Drucksorten, die Art ihrer Ausstellung und die Gebarung mit diesen Drucksorten sowie mit den eingehobenen Strafbeträgen sind durch Verordnung der Bundesregierung zu regeln.
-(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme des Beleges (Abs. 2), so ist die Organstrafverfügung gegenstandslos. Die Unterlassung der Einzahlung mittels Beleges (Abs. 2) binnen einer Frist von zwei Wochen gilt als Verweigerung der Zahlung des Strafbetrages; der Lauf der Frist beginnt mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Täter übergeben wurde. Im Fall der Verweigerung der Zahlung des Strafbetrages oder der Entgegennahme des Beleges (Abs. 2) ist die Anzeige an die Behörde zu erstatten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 2) gilt auch die Überweisung des Strafbetrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
+(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme des Beleges (Abs. 2), so ist die Organstrafverfügung gegenstandslos. Die Unterlassung der Einzahlung mittels Beleges (Abs. 2) binnen einer Frist von zwei Wochen gilt als Verweigerung der Zahlung des Strafbetrages; der Lauf der Frist beginnt mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Beanstandeten übergeben wurde. Im Fall der Verweigerung der Zahlung des Strafbetrages oder der Entgegennahme des Beleges (Abs. 2) ist die Anzeige an die Behörde zu erstatten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 2) gilt auch die Überweisung des Strafbetrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
 (7) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 2) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
 (8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen oder mit Scheck oder Kreditkarte zu entrichten. Wird der Strafbetrag mit Kreditkarte entrichtet, so ist der mit dem Kreditkartenunternehmen vereinbarte Abschlag von demjenigen zu tragen, dem die Geldstrafe gewidmet ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12066843","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 51","id":"NOR40024052","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **5. Abschnitt: Rechtsschutz durch unabhängige Verwaltungssenate**
 **Berufung**
-§ 51. (1) Im Verwaltungsstrafverfahren steht den Parteien das Recht der Berufung an den unabhängigen Verwaltungssenat jenes Landes zu, in dem die Behörde, die den Bescheid erlassen hat, ihren Sitz hat. Wenn der einer Behörde zugewiesene Sprengel gänzlich außerhalb des Bundeslandes liegt, in dem die Behörde ihren Sitz hat, dann steht die Berufung an den unabhängigen Verwaltungssenat des Landes zu, in dem der Sprengel liegt.
+§ 51. (1) Im Verwaltungsstrafverfahren steht den Parteien das Recht der Berufung an den unabhängigen Verwaltungssenat jenes Landes zu, in dem die Behörde, die den Bescheid erlassen hat, ihren Sitz hat.
 (2) Ob und inwieweit Verwaltungsbehörden Berufung erheben können, bestimmen die Verwaltungsvorschriften.
 (3) Die Berufung kann auch mündlich eingebracht werden und bedarf in diesem Fall keines begründeten Berufungsantrages. Die Behörde hat jedoch die Gründe des Beschuldigten für die Erhebung der Berufung in einer Niederschrift festzuhalten.
 (4) Der Beschuldigte kann während einer Anhaltung einen Berufungsverzicht (§ 63 Abs. 4 AVG) nicht wirksam abgeben.
@@ -483,10 +483,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (5) In Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht sind die Abs. 1 bis 4 mit der Maßgabe anzuwenden, daß der Antrag auf Beigebung eines Verteidigers auch gestellt werden kann, wenn der Bescheid nicht innerhalb der Entscheidungsfrist erlassen worden ist. Er kann frühestens gleichzeitig mit dem Devolutionsantrag gestellt werden und ist beim unabhängigen Verwaltungssenat einzubringen.
 
 ## § 51c
-<!-- {"label":"§ 51c","id":"NOR12066845","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 51c","id":"NOR40024053","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Besetzung**
-§ 51c. Wenn in dem mit Berufung angefochtenen Bescheid weder eine primäre Freiheitsstrafe noch eine 10 000 S übersteigende Geldstrafe verhängt wurde, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. Ansonsten entscheiden sie, abgesehen von den gesetzlich besonders geregelten Fällen, durch Kammern, die aus drei Mitgliedern bestehen.
+§ 51c. Wenn in dem mit Berufung angefochtenen Bescheid weder eine primäre Freiheitsstrafe noch eine 726 Euro übersteigende Geldstrafe verhängt wurde, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. Ansonsten entscheiden sie, abgesehen von den gesetzlich besonders geregelten Fällen, durch Kammern, die aus drei Mitgliedern bestehen.
 
 ## § 51d
 <!-- {"label":"§ 51d","id":"NOR12066846","since":"1999-01-01"} -->
@@ -495,7 +495,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 51d. Partei des Berufungsverfahrens ist auch die Behörde, die den angefochtenen Bescheid erlassen hat, Partei des Verfahrens über den Devolutionsantrag auch die Unterbehörde.
 
 ## § 51e
-<!-- {"label":"§ 51e","id":"NOR12066847","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 51e","id":"NOR40024054","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Öffentliche mündliche Verhandlung (Verhandlung)**
 § 51e. (1) Der unabhängige Verwaltungssenat hat eine öffentliche mündliche Verhandlung durchzuführen.
@@ -505,7 +505,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Der unabhängige Verwaltungssenat kann von einer Berufungsverhandlung absehen, wenn
 - 1. in der Berufung nur eine unrichtige rechtliche Beurteilung behauptet wird oder
 - 2. sich die Berufung nur gegen die Höhe der Strafe richtet oder
-- 3. im angefochtenen Bescheid eine 3 000 S nicht übersteigende Geldstrafe verhängt wurde oder
+- 3. im angefochtenen Bescheid eine 218 Euro nicht übersteigende Geldstrafe verhängt wurde oder
 - 4. sich die Berufung gegen einen verfahrensrechtlichen Bescheid richtet
 und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufungswerber hat die Durchführung einer Verhandlung in der Berufung zu beantragen. Etwaigen Berufungsgegnern ist Gelegenheit zu geben, einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
 (4) Der unabhängige Verwaltungssenat kann ungeachtet eines Parteiantrages von einer Verhandlung absehen, wenn er einen verfahrensrechtlichen Bescheid zu erlassen hat, die Akten erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Sache nicht erwarten läßt, und dem nicht Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entgegensteht.
@@ -623,14 +623,14 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (3) Auf Verlangen des Standeskörpers ist der Vollzug einer Freiheitsstrafe an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, und im Fall eines Einsatzes des Bundesheeres (§ 2 Abs. 1 des Wehrgesetzes 1990, BGBl. Nr. 305) oder der unmittelbaren Vorbereitung eines solchen Einsatzes auch an anderen Soldaten auszusetzen. Auf Verlangen des Bundesministers für Inneres ist auch der Vollzug einer Freiheitsstrafe an Personen, die Zivildienst leisten, auszusetzen.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12063157","since":"1991-02-01"} -->
+<!-- {"label":"§ 54a","id":"NOR40024055","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Aufschub und Unterbrechung des Strafvollzuges**
 § 54a. (1) Auf Antrag des Bestraften kann aus wichtigem Grund der Strafvollzug aufgeschoben werden, insbesondere wenn
 - 1. durch den sofortigen Vollzug der Freiheitsstrafe die Erwerbsmöglichkeit des Bestraften oder der notwendige Unterhalt der ihm gegenüber gesetzlich unterhaltsberechtigten Personen gefährdet würde oder
 - 2. dringende Familienangelegenheiten zu ordnen sind.
 (2) Auf Antrag des Bestraften kann aus wichtigem Grund (Abs. 1) auch die Unterbrechung des Vollzuges der Freiheitsstrafe bewilligt werden. Die Zeit der Unterbrechung des Strafvollzuges ist nicht in die Strafzeit einzurechnen.
-(3) Ein Aufschub oder eine Unterbrechung des Strafvollzuges ist dem Bestraften auf Antrag für die Dauer von mindestens sechs Monaten zu bewilligen, wenn er während der letzten sechs Monate schon ununterbrochen sechs Wochen wegen einer von einer Verwaltungsbehörde verhängten Strafe in Haft war.
+(3) Ein Aufschub oder eine Unterbrechung des Strafvollzuges ist dem Bestraften auf Antrag für die Dauer von mindestens sechs Monaten zu bewilligen, wenn er während der letzten sechs Monate schon ununterbrochen sechs Wochen wegen einer von einer Verwaltungsbehörde verhängten Strafe in Haft war. Besteht jedoch begründete Sorge, dass sich der Bestrafte dem Strafvollzug durch Flucht entziehen werde, so ist der Antrag auf Aufschub oder Unterbrechung des Strafvollzuges abzuweisen, wenn die Umstände, die Anlass zur begründeten Sorge geben, bereits im Zeitpunkt der Entscheidung über den Antrag vorliegen.
 (4) Der Aufschub oder die Unterbrechung des Vollzuges der Freiheitsstrafe ist zu widerrufen, wenn begründete Sorge besteht, daß sich der Bestrafte dem Strafvollzug durch Flucht entziehen werde.
 
 ## § 54b
@@ -640,11 +640,6 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 54b. (1) Rechtskräftig verhängte Geldstrafen oder sonstige in Geld bemessene Unrechtsfolgen sind zu vollstrecken.
 (2) Soweit eine Geldstrafe uneinbringlich ist oder dies mit Grund anzunehmen ist, ist die dem ausstehenden Betrag entsprechende Ersatzfreiheitsstrafe zu vollziehen. Der Vollzug der Ersatzfreiheitsstrafe hat zu unterbleiben, soweit die ausstehende Geldstrafe erlegt wird. Darauf ist in der Aufforderung zum Strafantritt hinzuweisen.
 (3) Einem Bestraften, dem aus wirtschaftlichen Gründen die unverzügliche Zahlung nicht zuzumuten ist, hat die Behörde auf Antrag einen angemessenen Aufschub oder Teilzahlung zu bewilligen.
-
-## § 54c
-<!-- {"label":"§ 54c","id":"NOR12063159","since":"1991-02-01"} -->
-
-§ 54c. Gegen die Entscheidung über Anträge auf Aufschub oder Unterbrechung des Strafvollzuges (§ 54a) oder auf Zahlungserleichterungen (§ 54b Abs. 3) ist kein Rechtsmittel zulässig.
 
 ## § 54d
 <!-- {"label":"§ 54d","id":"NOR40007764","since":"1997-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
@@ -716,11 +711,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 63. (Entfällt; Art. III Abs. 2 der Kundmachung)
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12063170","since":"1991-02-01"} -->
+<!-- {"label":"§ 64","id":"NOR40024056","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Kosten des Strafverfahrens**
 § 64. (1) In jedem Straferkenntnis und in jeder Entscheidung eines unabhängigen Verwaltungssenates, mit der ein Straferkenntnis bestätigt wird, ist auszusprechen, daß der Bestrafte einen Beitrag zu den Kosten des Strafverfahrens zu leisten hat.
-(2) Dieser Beitrag ist für das Verfahren erster Instanz mit 10% der verhängten Strafe, für das Berufungsverfahren mit weiteren 20% der verhängten Strafe, mindestens jedoch mit je 20 S zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 200 S anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
+(2) Dieser Beitrag ist für das Verfahren erster Instanz mit 10% der verhängten Strafe, für das Berufungsverfahren mit weiteren 20% der verhängten Strafe, mindestens jedoch mit je 1,50 Euro zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 15 Euro anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
 (3) Sind im Zuge des Verwaltungsstrafverfahrens Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, sofern sie nicht durch Verschulden einer anderen Person verursacht sind; der hienach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis (der Strafverfügung), sonst durch besonderen Bescheid ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher zustehen, der dem Beschuldigten beigestellt wurde.
 (4) Von der Eintreibung der Kostenbeiträge (Abs. 1 und § 54d) und der Barauslagen ist abzusehen, wenn mit Grund angenommen werden darf, daß sie erfolglos wäre.
 (5) Die §§ 14 und 54b Abs. 1 sind sinngemäß anzuwenden.

@@ -99,7 +99,7 @@ language_status: "official"
 § 12. Die Vorschriften dieses Bundesgesetzes über die Beteiligten sind auch auf deren gesetzliche Vertreter und Bevollmächtigte zu beziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12066787","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40024008","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **3. Abschnitt: Verkehr zwischen Behörden und Beteiligten**
 **Anbringen**
@@ -107,7 +107,7 @@ language_status: "official"
 (2) Rechtsmittel und Anbringen, die an eine Frist gebunden sind oder durch die der Lauf einer Frist bestimmt wird, sind schriftlich einzubringen.
 (3) Mängel schriftlicher Anbringen ermächtigen die Behörde nicht zur Zurückweisung. Die Behörde hat vielmehr von Amts wegen unverzüglich deren Behebung zu veranlassen und kann dem Einschreiter die Behebung des Mangels mit der Wirkung auftragen, daß das Anbringen nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden, angemessenen Frist zurückgewiesen wird. Wird der Mangel rechtzeitig behoben, so gilt das Anbringen als ursprünglich richtig eingebracht.
 (4) Weist ein schriftliches Anbringen keine eigenhändige und urschriftliche Unterschrift auf, so kann die Behörde, wenn sie Zweifel darüber hat, ob das Anbringen von der darin genannten Person stammt, eine Bestätigung durch ein schriftliches Anbringen mit eigenhändiger und urschriftlicher Unterschrift auftragen, und zwar mit der Wirkung, daß das Anbringen nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden, angemessenen Frist nicht mehr behandelt wird. Mit gleicher Wirkung kann auch die schriftliche Bestätigung eines mündlichen oder telephonischen Anbringens aufgetragen werden.
-(5) Zur Entgegennahme mündlicher oder telephonischer Anbringen ist die Behörde, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit, zur Entgegennahme schriftlicher Anbringen nur während der Amtsstunden verpflichtet. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind bei der Behörde durch Anschlag kundzumachen. Mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebrachte Anbringen, die außerhalb der Amtsstunden bei der Behörde einlangen, gelten erst mit dem Wiederbeginn der Amtsstunden als bei ihr eingelangt.
+(5) Zur Entgegennahme mündlicher oder telefonischer Anbringen ist die Behörde, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit, zur Entgegennahme schriftlicher Anbringen nur während der Amtsstunden verpflichtet. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind bei der Behörde durch Anschlag kundzumachen. Anbringen, die mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise binnen offener Frist eingebracht werden und außerhalb der Amtsstunden bei der Behörde einlangen, gelten als rechtzeitig eingebracht. Behördliche Entscheidungsfristen beginnen jedoch erst mit dem Wiederbeginn der Amtsstunden zu laufen.
 (6) Die Behörde ist nicht verpflichtet, Anbringen, die sich auf keine bestimmte Angelegenheit beziehen, in Verhandlung zu nehmen.
 (7) Anbringen können in jeder Lage des Verfahrens zurückgezogen werden.
 (8) Der verfahrenseinleitende Antrag kann in jeder Lage des Verfahrens geändert werden. Durch die Antragsänderung darf die Sache ihrem Wesen nach nicht geändert und die sachliche und örtliche Zuständigkeit nicht berührt werden.
@@ -139,11 +139,11 @@ language_status: "official"
 § 15. Soweit nicht Einwendungen erhoben wurden, liefert eine gemäß § 14 aufgenommene Niederschrift über den Verlauf und den Gegenstand der betreffenden Amtshandlung vollen Beweis. Der Gegenbeweis der Unrichtigkeit des bezeugten Vorganges bleibt zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12063003","since":"1991-02-01"} -->
+<!-- {"label":"§ 16","id":"NOR40024009","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Aktenvermerke**
 § 16. (1) Amtliche Wahrnehmungen und Mitteilungen, die der Behörde telephonisch zugehen, ferner mündliche Belehrungen, Aufforderungen und Anordnungen, über die keine schriftliche Ausfertigung erlassen wird, schließlich Umstände, die nur für den inneren Dienst der Behörde in Betracht kommen, sind, wenn nicht anderes bestimmt und kein Anlaß zur Aufnahme einer Niederschrift gegeben ist, erforderlichenfalls in einem Aktenvermerk kurz festzuhalten.
-(2) Der Inhalt des Aktenvermerks ist vom Amtsorgan durch Beisetzung von Datum und Unterschrift zu bestätigen.
+(2) Der Inhalt des Aktenvermerks ist vom Amtsorgan durch Beisetzung von Datum und Unterschrift zu bestätigen. Vom Erfordernis der Unterschrift kann jedoch abgesehen werden, wenn sichergestellt ist, dass das Amtsorgan auf andere Weise festgestellt werden kann.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12063004","since":"1991-02-01"} -->
@@ -161,12 +161,12 @@ language_status: "official"
 § 17a. Blinden oder hochgradig sehbehinderten Beteiligten, die eines Vertreters entbehren, hat die Behörde auf Verlangen den Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12066789","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 18","id":"NOR40024010","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Erledigungen**
 § 18. (1) Die Behörde hat Anbringen soviel als möglich, insbesondere im Fall von Belehrungen und vorläufigen informativen Verhandlungen, mündlich oder telephonisch zu erledigen und den wesentlichen Inhalt der Amtshandlung, wenn nötig, in einer Niederschrift oder einem Aktenvermerk festzuhalten.
 (2) Die Genehmigung einer Erledigung erfolgt durch die Unterschrift des Genehmigenden. Davon kann jedoch abgesehen werden, wenn sichergestellt ist, daß derjenige, der die Genehmigung erteilt hat, auf andere Weise festgestellt werden kann.
-(3) Erledigungen haben schriftlich zu ergehen, wenn dies in den Verwaltungsvorschriften ausdrücklich angeordnet ist oder von der Partei verlangt wird. Schriftliche Erledigungen können zugestellt oder telegraphisch, fernschriftlich oder mit Telefax übermittelt werden. Im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise können schriftliche Erledigungen dann übermittelt werden, wenn die Partei Anbringen in derselben Weise eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat.
+(3) Erledigungen haben schriftlich zu ergehen, wenn dies in den Verwaltungsvorschriften ausdrücklich angeordnet ist oder von der Partei verlangt wird. Schriftliche Erledigungen können zugestellt oder telegraphisch, fernschriftlich oder mit Telefax übermittelt werden. Im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise können schriftliche Erledigungen dann übermittelt werden, wenn die Partei dieser Übermittlungsart ausdrücklich zugestimmt hat oder wenn sie Anbringen in derselben Weise eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat.
 (4) Jede schriftliche Erledigung hat die Bezeichnung der Behörde, das Datum und den Namen des Genehmigenden zu enthalten. Soweit im folgenden nicht anderes bestimmt ist, haben schriftliche Erledigungen auch die Unterschrift des Genehmigenden zu enthalten. An die Stelle dieser Unterschrift kann die Beglaubigung der Kanzlei treten, daß die Erledigung mit dem Erledigungstext des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die Genehmigung im Sinne des Abs. 2 aufweist; das Nähere wird durch Verordnung geregelt. Werden schriftliche Erledigungen vervielfältigt, so bedarf nur das Original der Unterschrift oder der Beglaubigung. Schriftliche Erledigungen, die mittels automationsunterstützter Datenverarbeitung erstellt worden sind oder die telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 (5) Für Bescheide gilt der III. Teil, für Ladungsbescheide überdies § 19.
 
@@ -256,21 +256,21 @@ language_status: "official"
 (4) Durch Gesetz oder Verordnung festgesetzte Fristen können, wenn nicht ausdrücklich anderes bestimmt ist, nicht geändert werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12066791","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 34","id":"NOR40024011","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **6. Abschnitt: Ordnungs- und Mutwillensstrafen**
 **Ordnungsstrafen**
 § 34. (1) Das Verwaltungsorgan, das eine Verhandlung, Vernehmung, einen Augenschein oder eine Beweisaufnahme leitet, hat für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes zu sorgen.
-(2) Personen, die die Amtshandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung verfügt und ihnen die Bestellung eines Bevollmächtigten aufgetragen werden oder gegen sie eine Ordnungsstrafe bis 10 000 S verhängt werden.
+(2) Personen, die die Amtshandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung verfügt und ihnen die Bestellung eines Bevollmächtigten aufgetragen werden oder gegen sie eine Ordnungsstrafe bis 726 Euro verhängt werden.
 (3) Die gleichen Ordnungsstrafen können von der Behörde gegen Personen verhängt werden, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen.
 (4) Gegen öffentliche Organe und gegen Bevollmächtigte, die zur berufsmäßigen Parteienvertretung befugt sind, ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern lediglich die Anzeige an die Disziplinarbehörde zu erstatten.
 (5) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12066792","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 35","id":"NOR40024012","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Mutwillensstrafen**
-§ 35. Gegen Personen, die offenbar mutwillig die Tätigkeit der Behörde in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Behörde eine Mutwillensstrafe bis 10 000 S verhängen.
+§ 35. Gegen Personen, die offenbar mutwillig die Tätigkeit der Behörde in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Behörde eine Mutwillensstrafe bis 726 Euro verhängen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12066793","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
@@ -459,11 +459,11 @@ language_status: "official"
 § 51a. Zeugen, die im Verfahren vor den unabhängigen Verwaltungssenaten zu Beweiszwecken vernommen werden oder deren Vernehmung ohne ihr Verschulden unterbleibt, haben Anspruch auf Gebühren nach § 2 Abs. 3 und den §§ 3 bis 18 des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136. Die Gebühr ist gemäß § 19 des Gebührenanspruchsgesetzes 1975 beim unabhängigen Verwaltungssenat geltend zu machen.
 
 ## § 51b
-<!-- {"label":"§ 51b","id":"NOR12066808","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 51b","id":"NOR40024013","since":"2002-01-01"} -->
 
 § 51b. Für die Bestimmung der Gebühr gilt § 20 des Gebührenanspruchsgesetzes 1975 mit folgenden Maßgaben:
-- 1. Die Gebühr ist vom zuständigen Bediensteten der Geschäftsstelle des unabhängigen Verwaltungssenates vorläufig zu berechnen. Vor der Gebührenberechnung kann der Zeuge aufgefordert werden, sich über Umstände, die für die Gebührenberechnung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen. Die Gebührenbeträge sind auf volle Schilling aufzurunden.
-- 2. Die vorläufig berechnete Gebühr ist dem Zeugen schriftlich oder mündlich bekanntzugeben. Dieser kann binnen zwei Wochen nach Bekanntgabe der Gebühr schriftlich oder mündlich die Gebührenbestimmung durch den unabhängigen Verwaltungssenat beantragen, der durch den Vorsitzenden zu entscheiden hat. Wenn der Zeuge keinen Antrag auf Gebührenbestimmung stellt oder diesen zurückzieht, gilt die bekanntgegebene Gebühr als bestimmt. Der unabhängige Verwaltungssenat kann die Gebühr jedoch von Amts wegen anders bestimmen. Nach Ablauf von drei Jahren nach Bekanntgabe der Gebühr ist eine amtswegige Gebührenbestimmung nicht mehr zulässig.
+- 1. Die Gebühr ist vom zuständigen Bediensteten der Geschäftsstelle des unabhängigen Verwaltungssenates vorläufig zu berechnen. Vor der Gebührenberechnung kann der Zeuge aufgefordert werden, sich über Umstände, die für die Gebührenberechnung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen. Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
+- 2. Die vorläufig berechnete Gebühr ist dem Zeugen schriftlich oder mündlich bekanntzugeben. Dieser kann binnen zwei Wochen nach Bekanntgabe der Gebühr schriftlich oder mündlich die Gebührenbestimmung durch den unabhängigen Verwaltungssenat beantragen, der durch das zuständige Mitglied zu entscheiden hat. Wenn der Zeuge keinen Antrag auf Gebührenbestimmung stellt oder diesen zurückzieht, gilt die bekanntgegebene Gebühr als bestimmt. Der unabhängige Verwaltungssenat kann die Gebühr jedoch von Amts wegen anders bestimmen. Nach Ablauf von drei Jahren nach Bekanntgabe der Gebühr ist eine amtswegige Gebührenbestimmung nicht mehr zulässig.
 - 3. Der Zeuge kann die Gebührenbestimmung durch den unabhängigen Verwaltungssenat auch beantragen, wenn ihm innerhalb von acht Wochen nach Geltendmachung keine Gebühr bekanntgegeben wird. Zieht er den Antrag auf Gebührenbestimmung zurück, so erlischt der Gebührenanspruch.
 
 ## § 51c
@@ -492,11 +492,11 @@ language_status: "official"
 (2) Über den Ablehnungsantrag entscheidet die Behörde endgültig.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR12066811","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 53a","id":"NOR40024014","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Gebühren der nichtamtlichen Sachverständigen**
 § 53a. (1) Nichtamtliche Sachverständige haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren nach den §§ 24 bis 37 und 43 bis 51 des Gebührenanspruchsgesetzes 1975. Die Gebühr ist gemäß § 38 des Gebührenanspruchsgesetzes 1975 bei der Behörde geltend zu machen, die den Sachverständigen herangezogen hat.
-(2) Die Gebühr ist von der Behörde, die den Sachverständigen herangezogen hat, zu bestimmen; ein unabhängiger Verwaltungssenat hat durch den Vorsitzenden zu entscheiden. Vor der Gebührenbestimmung kann der Sachverständige aufgefordert werden, sich über Umstände, die für die Gebührenberechnung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen. Die Gebührenbeträge sind auf volle Schilling aufzurunden.
+(2) Die Gebühr ist von der Behörde, die den Sachverständigen herangezogen hat, zu bestimmen; ein unabhängiger Verwaltungssenat hat durch das zuständige Mitglied zu entscheiden. Vor der Gebührenbestimmung kann der Sachverständige aufgefordert werden, sich über Umstände, die für die Gebührenberechnung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen. Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
 (3) Gegen den Bescheid, mit dem eine Sachverständigengebühr bestimmt oder über einen Vorschuß entschieden wird, steht dem Sachverständigen das Recht der Berufung an die im Instanzenzug übergeordnete Behörde, wenn aber in der Sache eine Berufung an den unabhängigen Verwaltungssenat vorgesehen ist, an diesen zu.
 (4) Für die Zahlung der Gebühr gilt § 51c.
 
@@ -655,17 +655,16 @@ Die unabhängigen Verwaltungssenate in den Ländern entscheiden durch Einzelmitg
 (3) Der angefochtene Verwaltungsakt ist für rechtswidrig zu erklären, wenn die Beschwerde nicht zurückzuweisen oder als unbegründet abzuweisen ist. Dauert der für rechtswidrig erklärte Verwaltungsakt noch an, so hat die belangte Behörde unverzüglich den der Entscheidung entsprechenden Rechtszustand herzustellen.
 
 ## § 67d
-<!-- {"label":"§ 67d","id":"NOR12066823","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 67d","id":"NOR40024015","since":"2002-01-01"} -->
 
 **Öffentliche mündliche Verhandlung (Verhandlung)**
-§ 67d. (1) Der unabhängige Verwaltungssenat hat eine öffentliche mündliche Verhandlung durchzuführen.
-(2) Die Verhandlung entfällt, wenn
-- 1. der Antrag der Partei oder die Berufung zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, daß der mit Berufung angefochtene Bescheid aufzuheben ist;
+§ 67d. (1) Der unabhängige Verwaltungssenat hat auf Antrag oder, wenn er dies für erforderlich hält, von Amts wegen eine öffentliche mündliche Verhandlung durchzuführen.
+(2) Die Verhandlung kann entfallen, wenn
+- 1. der verfahrenseinleitende Antrag der Partei oder die Berufung zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, dass der mit Berufung angefochtene Bescheid aufzuheben ist;
 - 2. der Devolutionsantrag zurückzuweisen oder abzuweisen ist;
-- 3. die Beschwerde zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, daß der angefochtene Verwaltungsakt für rechtswidrig zu erklären ist.
-(3) Der unabhängige Verwaltungssenat kann von einer Berufungsverhandlung absehen, wenn sich die Berufung gegen einen verfahrensrechtlichen Bescheid richtet und keine Partei die Durchführung einer Verhandlung beantragt. Der Berufungswerber hat die Durchführung einer Verhandlung in der Berufung zu beantragen. Etwaigen Berufungsgegnern ist Gelegenheit zu geben, einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
-(4) Der unabhängige Verwaltungssenat kann ungeachtet eines Parteiantrages von einer Verhandlung absehen, wenn er einen verfahrensrechtlichen Bescheid zu erlassen hat, die Akten erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Sache nicht erwarten läßt, und dem nicht Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entgegensteht.
-(5) Der unabhängige Verwaltungssenat kann von der Durchführung (Fortsetzung) einer Verhandlung absehen, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der (fortgesetzten) Verhandlung erklärt werden.
+- 3. die Beschwerde zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, dass der angefochtene Verwaltungsakt für rechtswidrig zu erklären ist.
+(3) Der Berufungswerber hat die Durchführung einer Verhandlung in der Berufung zu beantragen. Etwaigen Berufungsgegnern ist Gelegenheit zu geben, binnen angemessener, zwei Wochen nicht übersteigender Frist einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
+(4) Der unabhängige Verwaltungssenat kann ungeachtet eines Parteiantrages von einer Verhandlung absehen, wenn er einen verfahrensrechtlichen Bescheid zu erlassen hat, die Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Sache nicht erwarten lässt, und dem nicht Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entgegensteht.
 
 ## § 67e
 <!-- {"label":"§ 67e","id":"NOR12066824","since":"1999-01-01"} -->
@@ -778,13 +777,13 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (3) Die gesetzlichen Bestimmungen über die Stempel- und Rechtsgebühren des Bundes bleiben unberührt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12067231","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"§ 76","id":"NOR40024016","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 § 76. (1) Erwachsen der Behörde bei einer Amtshandlung Barauslagen, so hat dafür, sofern nach den Verwaltungsvorschriften nicht auch diese Auslagen von Amts wegen zu tragen sind, die Partei aufzukommen, die den verfahrenseinleitenden Antrag gestellt hat. Als Barauslagen gelten auch die Gebühren, die den Sachverständigen und Dolmetschern zustehen. Kosten, die der Behörde aus ihrer Verpflichtung nach § 17a erwachsen, sowie die einem Gehörlosendolmetscher zustehenden Gebühren gelten nicht als Barauslagen. Im Falle des § 52 Abs. 3 hat die Partei für die Gebühren, die den nichtamtlichen Sachverständigen zustehen, nur soweit aufzukommen, als sie den von ihr bestimmten Betrag nicht überschreiten.
 (2) Wurde jedoch die Amtshandlung durch das Verschulden eines anderen Beteiligten verursacht, so sind die Auslagen von diesem zu tragen. Wurde die Amtshandlung von Amts wegen angeordnet, so belasten die Auslagen den Beteiligten dann, wenn sie durch sein Verschulden herbeigeführt worden sind.
 (3) Treffen die Voraussetzungen der vorangehenden Absätze auf mehrere Beteiligte zu, so sind die Auslagen auf die einzelnen Beteiligten angemessen zu verteilen.
-(4) Ist eine Amtshandlung nicht ohne größere Barauslagen durchführbar, so kann die Partei, die um die Amtshandlung ansucht, zum Erlag eines entsprechenden Vorschusses verhalten werden.
-(5) Die Kosten, die der Behörde aus ihrer Verpflichtung nach § 17a erwachsen, sowie die den Sachverständigen und Dolmetschern zustehenden Gebühren sind - falls hiefür nicht die Beteiligten des Verfahrens aufzukommen haben - von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
+(4) Ist eine Amtshandlung nicht ohne größere Barauslagen durchführbar, so kann die Partei, die den verfahrenseinleitenden Antrag gestellt hat, zum Erlag eines entsprechenden Vorschusses verhalten werden.
+(5) Die Kosten, die der Behörde aus ihrer Verpflichtung nach § 17a erwachsen, sowie die den Sachverständigen und Dolmetschern zustehenden Gebühren sind – falls hiefür nicht die Beteiligten des Verfahrens aufzukommen haben – von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR12066831","since":"1999-01-01"} -->
@@ -821,7 +820,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 79. Die in den §§ 76 bis 78 vorgesehenen Leistungen sind nur insoweit einzuheben, als dadurch der notwendige Unterhalt des Beteiligten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR12065014","since":"1996-01-01","amended_by":"BGBl. Nr. 471/1995"} -->
+<!-- {"label":"§ 79a","id":"NOR40024017","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
 
 **Kosten bei Beschwerden wegen Ausübung unmittelbarer**
 **verwaltungsbehördlicher Befehls- und Zwangsgewalt**
@@ -831,7 +830,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (4) Als Aufwendungen gemäß Abs. 1 gelten:
 - 1. die Stempel- und Kommissionsgebühren sowie die Barauslagen, für die der Beschwerdeführer aufzukommen hat,
 - 2. die Fahrtkosten, die mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem unabhängigen Verwaltungssenat verbunden waren, sowie
-- 3. die durch Verordnung des Bundeskanzlers im Einvernehmen mit dem Hauptausschuß des Nationalrates festzusetzenden Pauschbeträge für den Schriftsatz- und für den Verhandlungsaufwand.
+- 3. die durch Verordnung des Bundeskanzlers im Einvernehmen mit dem Hauptausschuss des Nationalrates festzusetzenden Pauschbeträge für den Schriftsatz-, den Verhandlungs- und den Vorlageaufwand.
 (5) Die Höhe des Schriftsatz- und des Verhandlungsaufwandes hat den durchschnittlichen Kosten der Vertretung bzw. der Einbringung des Schriftsatzes durch einen Rechtsanwalt zu entsprechen. Für den Ersatz der den Behörden erwachsenden Kosten ist ein Pauschbetrag festzusetzen, der dem durchschnittlichen Vorlage-, Schriftsatz- und Verhandlungsaufwand der Behörden entspricht.
 (6) Aufwandersatz ist auf Antrag der Partei zu leisten. Der Antrag kann bis zum Schluß der mündlichen Verhandlung gestellt werden.
 (7) Die §§ 52 bis 54 des Verwaltungsgerichtshofgesetzes 1985 gelten auch für den Aufwandersatz nach Abs. 1.
