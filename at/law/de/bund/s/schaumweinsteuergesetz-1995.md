@@ -534,17 +534,17 @@ Steuersätze
 § 47. Das Schaumweinsteuergesetz 1960, BGBl. Nr. 247, zuletzt geändert durch BGBl. Nr. 695/1991, tritt zu dem im § 48 Abs. 1 bezeichneten Zeitpunkt außer Kraft. Es ist jedoch weiterhin auf Schaumwein anzuwenden, für den die Steuerschuld vor diesem Zeitpunkt entstanden ist oder für den in den Fällen der Einfuhr der Zeitpunkt, der für die Anwendung der zolltarifarischen Bestimmungen maßgebend ist, vor diesem Zeitpunkt gelegen ist.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12053327","since":"1995-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40047847","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§ 48. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union *1) in Kraft. Es ist auf Waren anzuwenden, für welche die Steuerschuld nach diesem Zeitpunkt entstanden ist oder für welche in den Fällen der Einfuhr der Zeitpunkt des Entstehens der Zollschuld nach diesem Zeitpunkt gelegen ist.
+§ 48. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union 1) in Kraft. Es ist auf Waren anzuwenden, für welche die Steuerschuld nach diesem Zeitpunkt entstanden ist oder für welche in den Fällen der Einfuhr der Zeitpunkt des Entstehens der Zollschuld nach diesem Zeitpunkt gelegen ist.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) Für Schaumwein, der sich zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Steuerlagern oder im Versand an solche Lager befindet, gilt die Steuer als ausgesetzt.
-(4) Für Schaumwein der in § 2 Abs. 1 Z 1 bezeichneten Art, ausgenommen Schaumwein, der bei +20 Grad C einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von weniger als 3 bar aufweist, beträgt die Schaumweinsteuer abweichend von § 3 Abs. 1 Z 1 bis zum 31. März 1995 3 600 S für einen Hektoliter.
+(4) Für Schaumwein der in § 2 Abs. 1 Z 1 bezeichneten Art, ausgenommen Schaumwein, der bei +20 ºC einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von weniger als 3 bar aufweist, beträgt die Schaumweinsteuer abweichend von § 3 Abs. 1 Z 1 bis zum 31. März 1995 3 600 S für einen Hektoliter.
 (5) Erzeugungsstätten im Sinne des § 7 Abs. 1 des Schaumweinsteuergesetzes 1960 gelten bis zum 31. Dezember 1995 als bewilligte Erzeugungsstätten im Sinne des § 9 Abs. 2 dieses Bundesgesetzes.
-(6) Betriebe, die Zwischenerzeugnisse herstellen, gelten bis zum 31. Dezember 1995 als bewilligte Erzeugungsstätten im Sinne des § 9 Abs. 2 in Verbindung mit § 40 Abs. 3. Der Inhaber des Betriebes hat innerhalb von einem Monat nach Inkrafttreten dieses Bundesgesetzes dem Hauptzollamt, in dessen Bereich sich der Betrieb befindet, den Betrieb anzuzeigen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 124/2003)
 (7) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung zur Erleichterung des Übergangs auf die neuen gesetzlichen Bestimmungen, insbesondere zur Vermeidung von Doppelbesteuerungen, steuerliche Anpassungsmaßnahmen zu treffen.
----------------------------------------------------------------------
-*1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+________________
+1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR12055365","since":"1996-08-21","amended_by":"BGBl. Nr. 427/1996"} -->
