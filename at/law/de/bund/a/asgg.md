@@ -403,14 +403,15 @@ Verfahrensbesonderheiten
 (7) Jeder Entscheidung eines Gerichts erster oder zweiter Instanz, die einer Partei zugestellt wird, ist eine Rechtsmittelbelehrung anzuschließen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12011300","since":"1987-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR12014375","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
 Vertretung
 § 40. (1) Zur Vertretung vor den Gerichten erster und zweiter Instanz qualifizierte Personen sind:
 - 1. Rechtsanwälte;
 - 2. Funktionäre und Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung, die nach ihrem Wirkungsbereich für die Partei in Betracht kommt oder in Betracht käme, wenn diese noch berufstätig wäre oder ihren Aufenthalt im Inland hätte; die Funktionäre oder Arbeitnehmer bedürfen einer Befugnis der Interessenvertretung oder Berufsvereinigung;
 - 3. wenn die Partei Versicherungsträger ist, ihre Arbeitnehmer sowie ihre Prokuristen, auch wenn diese keine Arbeitnehmer sind, die Mitglieder ihrer jeweils geschäftsführenden Organe, die Arbeitnehmer oder ein Mitglied eines geschäftsführenden Organs eines anderen Versicherungsträgers oder des Hauptverbandes der österreichischen Sozialversicherungsträger;
-- 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 6 oder 7 handelt, die Bediensteten von Arbeitsämtern hinsichtlich der beklagten Parteien.
+- 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 6 oder 7 handelt, die Bediensteten von Arbeitsämtern hinsichtlich der beklagten Parteien;
+- 5. wenn es sich um Rechtsstreitigkeiten handelt, die Ansprüche nach dem BPGG zum Inhalt haben, die Bediensteten der sonstigen Entscheidungsträger nach § 22 Abs. 1 Z 3 bis 8 BPGG hinsichtlich der beklagten Parteien.
 (2) Vor den Gerichten erster Instanz dürfen sich die Parteien außer durch qualifizierte Personen noch vertreten lassen:
 - 1. Arbeitgeber durch einen ihrer Arbeitnehmer oder einen ihrer Prokuristen, auch wenn dieser kein Arbeitnehmer ist, oder durch ein Mitglied ihrer geschäftsführenden Organe;
 - 2. Arbeitnehmer durch ein Mitglied des zuständigen Betriebsrats;
@@ -633,28 +634,29 @@ Wirkungen von Entscheidungen
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12011325","since":"1987-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR12014376","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
-- 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungsleistungen, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
-- 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, Z 6 bis 8 sowie §§ 89 und 91);
-- 3. Ersatzansprüche der Träger der Sozialhilfe (§ 354 Z 3 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
+- 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungs- oder Pflegegeldleistungen, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG beziehungsweise §§ 4 Abs. 2, 43 und 44 BPGG);
+- 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung oder eines zu Unrecht empfangenen Pflegegeldes (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG beziehungsweise § 11 Abs. 3 zweiter Halbsatz und Abs. 4 BPGG sowie Z 6 bis 8 und §§ 89 und 91);
+- 3. Ersatzansprüche der Träger der Sozialhilfe (§ 354 Z 3 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, §§ 13 und 14 BPGG);
 - 4. den Bestand von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972), soweit diese Rechtsstreitigkeiten nicht Teil einer Rechtsstreitigkeit nach Z 1 sind (§ 354 Z 4 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
-- 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, Z 6 bis 8);
+- 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 30 BPGG, Z 6 bis 8);
 - 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
 - 7. Ansprüche auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
 - 8. Ansprüche auf Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981.
 (2) Unter den Abs. 1 fallen auch Klagen auf Feststellung. Als Feststellung eines Rechtsverhältnisses oder Rechts gilt auch diejenige, daß eine Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist (§ 367 Abs. 1 ASVG).
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12011326","since":"1987-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR12014377","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
 Einteilung der Parteien
-§ 66. Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsträger beziehen, sind auch auf die Träger der Sozialhilfe und die Arbeitsämter (§ 8 SUG, § 10 IESG) anzuwenden, diejenigen Bestimmungen, die sich auf Versicherte beziehen, auf alle anderen Parteien.
+§ 66. (1) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsträger beziehen, sind auch auf Träger der Sozialhilfe, Arbeitsämter (§ 8 SUG, § 10 IESG) und sonstige Entscheidungsträger (§ 22 Abs. 1 Z 3 bis 8 BPGG) anzuwenden, diejenigen Bestimmungen, die sich auf Versicherte beziehen, auf alle anderen Parteien.
+(2) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsleistungen beziehen, sind auch auf Leistungen nach dem BPGG anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12011327","since":"1987-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR12014378","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
 **Verfahrensvoraussetzungen**
 § 67. (1) In einer Leistungssache nach § 65 Abs. 1 Z 1, 4 und 6 bis 8 sowie über die Kostenersatzpflicht eines Versicherungsträgers nach § 65 Abs. 1 Z 5 darf – vorbehaltlich des § 68 – vom Versicherten eine Klage nur erhoben werden, wenn der Versicherungsträger
@@ -662,12 +664,13 @@ Einteilung der Parteien
 - 2. den Bescheid nicht innerhalb von sechs Monaten – handelt es sich um Leistungen aus der Krankenversicherung nicht innerhalb von drei Monaten – erlassen hat
   - a) nach dem Eingang des Antrags auf Erlassung eines Bescheides, wenn ein solcher nur auf ausdrückliches Verlangen zu erlassen ist (§ 367 Abs. 1 Z 2 ASVG);
   - b) sonst nach dem Eingang des Antrags auf Zuerkennung der Leistung beziehungsweise auf Feststellung von Versicherungszeiten der Pensionsversicherung.
-(2) Die Klage muß in den Fällen des Abs. 1 Z 1 bei sonstigem Verlust der Möglichkeit der gerichtlichen Geltendmachung des Anspruchs innerhalb der unerstreckbaren Frist von vier Wochen – handelt es sich um Leistungen der Pensionsversicherung von drei Monaten – ab Zustellung des Bescheides erhoben werden. Die Tage des Postenlaufs werden in die Frist nicht eingerechnet.
+(2) Die Klage muß in den Fällen des Abs. 1 Z 1 bei sonstigem Verlust der Möglichkeit der gerichtlichen Geltendmachung des Anspruchs innerhalb der unerstreckbaren Frist von vier Wochen – handelt es sich um Leistungen der Pensionsversicherung oder nach dem Bundespflegegeldgesetz von drei Monaten – ab Zustellung des Bescheides erhoben werden. Die Tage des Postenlaufs werden in die Frist nicht eingerechnet.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12011328","since":"1987-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR12014379","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
-§ 68. Hat der Versicherungsträger in den Fällen des § 362 ASVG den Antrag zurückgewiesen und vermag der Versicherte dem Gericht eine wesentliche Änderung des zuletzt festgestellten Gesundheitszustandes glaubhaft zu machen, so hat es das gerichtliche Verfahren ohne Rücksicht auf den § 67 Abs. 1 Z 1 durchzuführen und in der Sache selbst zu entscheiden. Der § 67 Abs. 2 ist sinngemäß anzuwenden.
+§ 68. (1) Hat der Versicherungsträger in den Fällen des § 362 ASVG den Antrag zurückgewiesen und vermag der Versicherte dem Gericht eine wesentliche Änderung des zuletzt festgestellten Gesundheitszustandes glaubhaft zu machen, so hat es das gerichtliche Verfahren ohne Rücksicht auf den § 67 Abs. 1 Z 1 durchzuführen und in der Sache selbst zu entscheiden. Der § 67 Abs. 2 ist sinngemäß anzuwenden.
+(2) Hat ein Versicherungsträger in den Fällen des § 25 Abs. 2 BPGG den Antrag zurückgewiesen und vermag der Versicherte dem Gericht eine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft zu machen, so ist der Abs. 1 sinngemäß anzuwenden.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12011329","since":"1987-01-01"} -->
@@ -727,12 +730,13 @@ Weitere Verfahrensbesonderheiten
 (3) Rechtsstreitigkeiten können im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12011336","since":"1987-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR12014380","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
-Prozeßnachfolge
+**Prozeßnachfolge**
 § 76. (1) In einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 4, 6 oder 8 oder über die Kostenersatzpflicht des Versicherungsträgers nach § 65 Abs. 1 Z 5 wird das Verfahren durch den Tod des Klägers in jeder Lage unterbrochen.
 (2) Zur Aufnahme eines nach Abs. 1 unterbrochenen Verfahrens sind nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern und die Geschwister berechtigt, alle diese Personen jedoch nur, wenn sie mit dem Kläger zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben; steht der Anspruch mehreren Kindern oder Geschwistern des Klägers zu, so sind sie nur bezüglich ihres Teiles zur Aufnahme des unterbrochenen Verfahrens berechtigt. Letztlich sind hiezu die Verlassenschaft nach dem Versicherten beziehungsweise dessen Erben berechtigt.
 (3) Handelt es sich um Ansprüche nach dem BSVG, so gelten die Abs. 1 und 2 mit der Maßgabe, daß nach den Stiefkindern und vor den Eltern des verstorbenen Klägers dessen Schwiegerkinder zur Aufnahme des unterbrochenen Verfahrens berechtigt sind, wenn sie mit ihm zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(4) Handelt es sich um Ansprüche nach dem BPGG, so sind die Abs. 1 und 2 mit der Maßgabe des § 19 Abs. 3 BPGG sinngemäß anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12012959","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -816,13 +820,13 @@ Klagebeantwortung
 § 86. In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 2, 4 und 6 bis 8 sowie über die Kostenersatzpflicht des Versicherungsträgers nach § 65 Abs. 1 Z 5 ist eine Änderung der Klage hinsichtlich des Gesundheitszustandes, des Ausmaßes der vom Versicherten eingeklagten Versicherungsleistung (des Teils der Versicherungsleistung) sowie der Anzahl der festzustellenden Versicherungszeiten der Pensionsversicherung ohne Zustimmung des Beklagten bis zum Schluß der mündlichen Verhandlung zulässig. Die §§ 67 und 69 sind insoweit nicht anzuwenden.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12011347","since":"1987-01-01"} -->
+<!-- {"label":"§ 87","id":"NOR12014381","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
-Beweisverfahren
+**Beweisverfahren**
 § 87. (1) Vorbehaltlich der Abs. 2 bis 4 hat das Gericht sämtliche notwendig erscheinenden Beweise von Amts wegen aufzunehmen; der § 183 Abs. 2 ZPO gilt nicht.
 (2) Der Abs. 1 gilt nicht für Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3.
 (3) Nur gegenüber einer Partei, die Versicherungsträger ist oder als Versicherter von einer qualifizierten Person vertreten wird, sind die Vorschriften über zugestandene Tatsachen (§§ 266, 267 ZPO) anzuwenden.
-(4) In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 2 und über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 darf eine Klage wegen des Bestehens einer Rück- oder Kostenersatzpflicht des Klägers nur abgewiesen werden, wenn der Beklagte das Vorliegen der Voraussetzungen dieser Pflicht beweist.
+(4) In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 2 und über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 darf eine Klage wegen des Bestehens einer Rück- oder Kostenersatzpflicht des Klägers nur abgewiesen werden, wenn der Beklagte das Vorliegen der Voraussetzungen dieser Pflicht beweist. Eine Klage auf Gewährung einer Geldleistung anstelle einer Sachleistung nach dem § 20 BPGG darf nur abgewiesen werden, wenn der Beklagte das Vorliegen der Voraussetzungen für den Ersatz der Geldleistung durch die Sachleistung beweist.
 (5) Zum Sachverständigen darf nicht bestellt werden, wer zum Beklagten in einem Arbeitsverhältnis steht oder von ihm in Leistungssachen häufig als Sachverständiger beschäftigt wird.
 
 ## § 88
