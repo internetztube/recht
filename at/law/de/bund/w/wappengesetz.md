@@ -88,10 +88,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 8 der Bundesminister für Inneres, im übrigen aber die Bundesregierung betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12010869","since":"1984-04-27"} -->
+<!-- {"label":"§ 11","id":"NOR40021219","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Inkrafttreten
-§ 11. Dieses Bundesgesetz tritt mit 27. April 1984 in Kraft.
+**Inkrafttreten**
+§ 11. (1) Dieses Bundesgesetz tritt mit 27. April 1984 in Kraft.
+(2) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40128639","since":"1984-04-27"} -->

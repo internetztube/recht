@@ -133,9 +133,10 @@ Straf- und Schlußbestimmungen
 (2) Bei der Bemessung der Strafe ist insbesondere auf die Schwere des den Täter treffenden Vorwurfes und auf die Höhe der nicht mitgeteilten Versicherungsleistung Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12015838","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 17","id":"NOR40021166","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 17. Dieses Bundesgesetz tritt mit dem 1. Jänner 1989 in Kraft und ist nur auf solche Fälle anzuwenden, in denen die Ausübung der Zwangsbefugnisse nicht vor diesem Tage erfolgte. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
+§ 17. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1989 in Kraft und ist nur auf solche Fälle anzuwenden, in denen die Ausübung der Zwangsbefugnisse nicht vor diesem Tage erfolgte. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
+(2) Die §§ 8 Abs. 2 und 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12012609","since":"1989-01-01"} -->
