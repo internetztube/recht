@@ -522,12 +522,6 @@ an einem Geschäfte;
 
 § 278. Der Tag, an welchem eine Todeserklärung ihre Rechtskraft erlangt hat, wird für den rechtlichen Sterbetag eines Abwesenden gehalten, doch schließt eine Todeserklärung den Beweis nicht aus, daß der Abwesende früher oder später gestorben; oder, daß er noch am Leben sey. Kommt ein solcher Beweis zu Stande, so ist derjenige, welcher auf den Grund der gerichtlichen Todeserklärung ein Vermögen in Besitz genommen hat, wie ein anderer redlicher Besitzer zu behandeln.
 
-## § 279
-<!-- {"label":"§ 279","id":"NOR12018005","since":"1975-01-01"} -->
-
-g) für Straflinge.
-§ 279. (Anm.: Aufgehoben durch Art. I Z 3, BGBl. Nr. 496/1974.)
-
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
 
@@ -6172,11 +6166,6 @@ Insonderheit durch Verzögerung der Zahlung.
 
 **Rechtsmittel der Entschädigung.**
 § 1338. Das Recht zum Schadenersatze muß in der Regel, wie jedes andere Privat-Recht, bey dem ordentlichen Richter angebracht werden. Hat der Beschädiger zugleich ein Strafgesetz übertreten; so trifft ihn auch die verhängte Strafe. Die Verhandlung über den Schadensersatz aber gehöret auch in diesem Falle, in sofern sie nicht durch die Strafgesetze dem Strafgerichte oder der politischen Behörde aufgetragen ist, zu dem Civil-Gerichte.
-
-## § 1339
-<!-- {"label":"§ 1339","id":"NOR12019084","since":"1975-01-01"} -->
-
-§1339. (Anm.: Aufgehoben durch Art.I Z3, BGBl. Nr.496/1974.)
 
 ## § 1340
 <!-- {"label":"§ 1340","id":"NOR12019085","since":"1812-01-01"} -->
