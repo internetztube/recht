@@ -59,3 +59,14 @@ language_status: "official"
 <!-- {"label":"§ 9","id":"NOR12114187","since":"1998-01-01"} -->
 
 § 9. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12115532","since":"1998-03-07","amended_by":"BGBl. II Nr. 66/1998"} -->
+
+§ 10. (1) Als Verwaltungskosten für die Beitragseinhebung gelten
+- 1. für die Einhebung von Arbeitslosenversicherungsbeiträgen und Sonderbeiträgen gemäß § 1 die Verwaltungskosten der Träger der Krankenversicherung für den Melde-, Versicherungs- und Beitragsbereich;
+- 2. für die Einhebung von Zuschlägen gemäß § 2 die entsprechenden Verwaltungskosten der Träger der Krankenversicherung.
+(2) Die am 1. April 1998 zu entrichtenden Teilbeträge gemäß § 6 vermindern sich um die von den Trägern der Krankenversicherung nach dem 31. Dezember 1997
+- 1. von den abgeführten Beiträgen und
+- 2. von den abgeführten Zuschlägen
+einbehaltenen Vergütungen.
