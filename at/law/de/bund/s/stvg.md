@@ -132,10 +132,10 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (2) Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, dürfen nur dann in Strafvollzugsanstalten vollzogen werden, wenn der Verurteilte damit einverstanden ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12028171","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 11","id":"NOR12038317","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Zweiter Unterabschnitt**
-**Vollzugsbehörden**
+**Vollzugsbehörden, Aufsicht und innere Revision**
 **Vollzugsbehörde erster Instanz**
 § 11. Vollzugsbehörde erster Instanz ist der Anstaltsleiter.
 
@@ -147,11 +147,11 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (2) Der Vollzugsoberbehörde stehen nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über die gerichtlichen Gefangenenhäuser und die Entscheidung über Beschwerden gegen die Leiter dieser Gefangenenhäuser und deren Entscheidungen zu.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12028173","since":"1970-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12038318","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Oberste Vollzugsbehörde**
 § 13. (1) Oberste Vollzugsbehörde ist das Bundesministerium für Justiz.
-(2) Das Bundesministerium für Justiz hat für die Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen sowie dafür vorzusorgen, daß die Anstalten entsprechend den Bestimmungen dieses Bundesgesetzes betrieben werden können. Ihm stehen ferner nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und die in den §§ 10, 18, 24, 25, 32, 69, 78, 84, 97, 101, 121, 134 und 135 vorgesehenen Verfügungen und Entscheidungen zu, hinsichtlich der Strafvollzugsanstalten auch die im § 12 Abs. 2 vorgesehenen Verfügungen und Entscheidungen.
+(2) Das Bundesministerium für Justiz hat für die Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen sowie dafür vorzusorgen, daß die Anstalten entsprechend den Bestimmungen dieses Bundesgesetzes betrieben werden können. Ihm stehen ferner nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und die Einrichtung dessen innerer Revision sowie die in den §§ 10, 18, 24, 25, 64, 69, 78, 84, 97, 101, 116, 121, 134 und 135 vorgesehenen Verfügungen und Entscheidungen zu, hinsichtlich der Strafvollzugsanstalten auch die im § 12 Abs. 2 vorgesehenen Verfügungen und Entscheidungen.
 (3) Das Bundesministerium für Justiz hat in Fragen des Strafvollzugswesens, zu deren Beantwortung es besonderer Sachkunde bedarf, einen Sachverständigen zu hören.
 
 ## § 14
@@ -161,6 +161,16 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 § 14. (1) Die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen ist von den Leitern der Anstalten zum Vollzug von Freiheitsstrafen innerhalb des Bereiches der ihnen unterstellten Einrichtungen, im übrigen, unbeschadet der Bestimmungen des Bundes-Verfassungsgesetzes in der Fassung vom Jahre 1929 über die richterliche Unabhängigkeit, innerhalb ihrer Sprengel durch die Vollzugsoberbehörden und im ganzen Bundesgebiet durch das Bundesministerium für Justiz zu überwachen.
 (2) Die Vollzugsbehörden haben sich von dem gesamten Verwaltungs- und Vollzugsbetrieb in den von ihnen zu beaufsichtigenden Einrichtungen durch eigene Wahrnehmung Kenntnis zu verschaffen. Sie haben zu diesem Zweck regelmäßig in den Anstalten Nachschau zu halten und wahrgenommene Mißstände abzustellen; über Mißstände, die im eigenen Wirkungsbereich nicht abgestellt werden können, haben die Leiter der gerichtlichen Gefangenenhäuser der Vollzugsoberbehörde und die Leiter der Strafvollzugsanstalten sowie die Vollzugsoberbehörden dem Bundesministerium für Justiz zu berichten.
 (3) Inwieweit die Vollzugskommissionen an der Aufsicht über den Vollzug mitzuwirken haben, ist im § 18 bestimmt.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12038319","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
+
+**Innere Revision des Strafvollzuges**
+§ 14a. (1) Zur Sicherstellung einer gesetzmäßigen, zweckmäßigen, wirtschaftlichen und sparsamen Vollziehung hat das Bundesministerium für Justiz eine innere Revision einzurichten, die in allen Anstalten und bei den Vollzugsoberbehörden regelmäßig Untersuchungen durchzuführen hat.
+(2) Die innere Revision hat unter besonderer Bedachtnahme auf die Wahrung der Menschenwürde die Realisierung der Vollzugszwecke, die Gestaltung des Vollzuges, die Effizienz und die Funktionstüchtigkeit des Anstaltsbetriebes und der Vollzugsoberbehörden, die aufbau- und ablauforganisatorischen Gegebenheiten, die Gewährleistung der Sicherheit und Ordnung sowie das Erscheinungsbild zu untersuchen, Abweichungen von den Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen festzustellen, ihre Ursachen zu analysieren, auf Grund der Ergebnisse die untersuchte Anstalt oder Vollzugsoberbehörde zu beraten, über die Ergebnisse einen Bericht abzufassen und dabei
+- 1. Empfehlungen, die sich auch auf die Wahrnehmung der Aufsicht selbst zu beziehen haben, an die Aufsichtsorgane zu richten und
+- 2. Vorschläge für eine zweckentsprechendere Aufgabenerfüllung unmittelbar an den Bundesminister für Justiz zu erstatten.
+(3) Der Bundesminister für Justiz ist ermächtigt, durch Verordnung die nähere Organisation der inneren Revision, insbesondere die Zuordnung und Ausgestaltung der Revisionseinrichtung und die Berufung und Stellung der Revisionsorgane, zu regeln.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12028175","since":"1970-01-01"} -->
@@ -862,11 +872,11 @@ geöffnet werden. Gelesen werden dürfen solche Schreiben nur in den Fällen der
 § 95. Die Besuche sind schonend zu überwachen. Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, kann sich die Überwachung auch auf den Inhalt des zwischen dem Strafgefangenen und dem Besucher geführten Gespräches erstrecken, soll sich jedoch auf Stichproben beschränken. Erforderlichenfalls ist ein fremdsprachenkundiger Strafvollzugsbediensteter oder ein Dolmetscher beizuziehen. Von der Beiziehung eines Dolmetschers ist jedoch abzusehen, wenn die damit verbundenen Kosten im Hinblick darauf, daß von dem Gespräch eine Gefährdung der Sicherheit und Ordnung der Anstalt nicht zu befürchten ist, mit dem Grundsatz einer sparsamen Verwaltung nicht in Einklang stünden. Verstoßen die Strafgefangenen oder die Besucher gegen die Bestimmungen des § 94 Abs. 3 und 4, so sind sie in leichten Fällen abzumahnen. Im Wiederholungsfalle oder bei ernsten Verstößen ist der Besuch unbeschadet der Zulässigkeit einer strafrechtlichen oder verwaltungsstrafrechtlichen Verfolgung abzubrechen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12037126","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 96","id":"NOR12038320","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Besuche von Vertretern öffentlicher Stellen und von Betreuungsstellen sowie von Rechtsbeiständen**
 § 96. (1) Besuche von Vertretern öffentlicher Stellen und von Betreuungsstellen sowie Besuche von Rechtsbeiständen (§ 90b Abs. 4 bis 6) sind auch außerhalb der im § 93 Abs. 1 genannten Zeitabstände während der Amtsstunden zu gestatten.
-(2) Der Inhalt der zwischen den Strafgefangenen und den im Abs. 1 genannten Besuchern geführten Gespräche ist nicht zu überwachen.
+(2) Der Inhalt der zwischen den Strafgefangenen und den im Abs. 1 genannten Besuchern geführten Gespräche ist nicht zu überwachen. Eine inhaltliche Überprüfung der von diesen Besuchern mitgeführten Schriftstücke und sonstigen Unterlagen ist nur in den Fällen des § 90b Abs. 3 Z 2 lit. b und c zulässig.
 
 ## § 96a
 <!-- {"label":"§ 96a","id":"NOR12037127","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -922,7 +932,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Abs. 1 gilt auch, wenn ein Strafgefangener wünscht, eine Trauung vor dem Seelsorger einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft zu erwirken.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12028263","since":"1970-01-01"} -->
+<!-- {"label":"§ 101","id":"NOR12038321","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Neunter Unterabschnitt**
 **Aufsicht**
@@ -930,14 +940,15 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 101. (1) Auch außer den in diesem Bundesgesetze besonders vorgesehenen Fällen ist über die Abschließung der Strafgefangenen von der Außenwelt zu wachen.
 (2) Personen, die nicht in der Anstalt beschäftigt sind, dürfen die Anstalt außer in den in diesem Bundesgesetz besonders vorgesehenen Fällen nur mit Genehmigung des Anstaltsleiters, wenn es sich aber um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt, nur mit Genehmigung des Bundesministeriums für Justiz betreten. Die Genehmigung darf nur erteilt werden, wenn der Besuch mit den Zwecken des Strafvollzuges vereinbar ist. Besucher, die nicht bekannt sind, müssen sich über ihre Person ausweisen. Hievon kann jedoch abgesehen werden, wenn es sich um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt und der Besucher von einer bekannten Person oder von einer Person, die sich ausweisen kann, begleitet wird.
 (3) Die Besucher haben Gegenstände, von deren Mitnahme eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges zu befürchten wäre, abzugeben. Dies gilt auch für Waffen, zu deren Tragen der Besucher wegen seines öffentlichen Dienstes verpflichtet ist. Lichtbild- und Tonaufnahmegeräte sind abzugeben, soweit nicht das Bundesministerium für Justiz ausnahmsweise eine schriftliche Erlaubnis zur Verwendung solcher Geräte im Anstaltsbereich erteilt hat. Eine solche Erlaubnis darf nur erteilt werden, wenn die Verwendung der Geräte mit den Zwecken des Strafvollzuges vereinbar und nach der Person des Besuchers sowie nach den mit ihm getroffenen Vereinbarungen Gewähr dafür geboten ist, daß von den Lichtbildern und Tonaufnahmen kein Gebrauch gemacht wird, der geeignet wäre, den Strafvollzug oder rechtliche Interessen der Strafgefangenen zu schädigen.
-(4) Fahrzeuge, Taschen und sonstige Behältnisse, die in den Anstaltsbereich gebracht oder von dort herausgebracht werden, sind stichprobenweise und bei Verdacht zu untersuchen.
+(4) Die Strafvollzugsbediensteten sind ermächtigt, Personen, die nicht in der Anstalt beschäftigt sind, im Anstaltsbereich zu durchsuchen, sofern diese im begründeten Verdacht einer Verwaltungsübertretung nach Art. VII Abs. 1 des Einführungsgesetzes zum Strafvollzugsgesetz stehen oder auf Grund bestimmter Tatsachen anzunehmen ist, daß sie einen Gegenstand bei sich haben, von dem sonst eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges ausgeht. Im übrigen sind Fahrzeuge, Taschen und sonstige Behältnisse, die in den Anstaltsbereich gebracht oder von dort herausgebracht werden, wenigstens stichprobenweise zu durchsuchen.
+(5) Die Anwendung unmittelbaren Zwanges zur Durchsetzung einer Durchsuchung nach Abs. 4 ist nur zulässig, wenn eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges nicht mit anderen Mitteln abgewendet werden kann. Personsdurchsuchungen sind von Bediensteten des Geschlechts der zu durchsuchenden Person und möglichst schonend durchzuführen. Die Strafvollzugsbediensteten haben sich dabei auf eine Durchsuchung der Kleidung und eine Besichtigung des Körpers zu beschränken, es sei denn, es wäre auf Grund bestimmter Tatsachen anzunehmen, die zu durchsuchende Person habe einen Gegenstand in ihrem Körper versteckt; in solchen Fällen ist mit der Durchsuchung ein Arzt zu betrauen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12028264","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 102","id":"NOR12038322","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Sicherung der Ordnung in der Anstalt**
 § 102. (1) Es ist darüber zu wachen, daß sich die Strafgefangenen so verhalten, wie es in diesem Bundesgesetze und den darauf gegründeten Vorschriften und Verfügungen allgemein oder im Einzelfall angeordnet ist. Insbesondere ist angemessene Vorsorge dafür zu treffen, daß sowohl die Begehung strafbarer Handlungen durch Strafgefangene als auch die Begehung strafbarer Handlungen an Strafgefangenen hintangehalten werden.
-(2) Die Strafgefangenen sind auch in der Freizeit und Ruhezeit in den ihnen zum Aufenthalt zugewiesenen Räumen unvermutet zu beobachten oder aufzusuchen. Zu diesem Zweck können diese Räume auch während der Nachtruhe vorübergehend beleuchtet werden. Die Strafgefangenen, ihre Sachen und die von ihnen benützten Räume sind von Zeit zu Zeit zu durchsuchen. Die mit einer Entblößung verbundene körperliche Durchsuchung Strafgefangener ist möglichst schonend, in Anwesenheit zweier Bediensteter des Geschlechtes des Strafgefangenen und in Abwesenheit von Mitgefangenen und Personen des anderen Geschlechtes durchzuführen.
+(2) Die Strafgefangenen sind auch in der Freizeit und Ruhezeit in den ihnen zum Aufenthalt zugewiesenen Räumen unvermutet zu beobachten oder aufzusuchen. Zu diesem Zweck können diese Räume auch während der Nachtruhe vorübergehend beleuchtet werden. Die Strafgefangenen, ihre Sachen und die von ihnen benutzten Räume sind von Zeit zu Zeit zu durchsuchen. Durchsuchungen sind möglichst schonend, Personsdurchsuchungen von Bediensteten des Geschlechts des Strafgefangenen durchzuführen. § 101 Abs. 5 letzter Satz gilt entsprechend. Die mit einer Entblößung verbundene körperliche Durchsuchung ist in Anwesenheit zweier Bediensteter des Geschlechtes des Strafgefangenen und in Abwesenheit von Mitgefangenen und Personen des anderen Geschlechtes durchzuführen.
 (3) Anstaltsschlüssel, Waffen, Munition und andere Sicherungsmittel sowie Dienstbekleidungsstücke, die nicht ausgegeben sind oder gebraucht werden, sind unter sicherem Verschluß zu halten.
 (4) Arbeitsgeräte, Werkstoffe und andere Gegenstände, die die Sicherheit gefährden können, sind sicher zu verwahren und dürfen Strafgefangenen nur unter Aufsicht und nicht länger als nötig überlassen werden.
 (5) Der Verlust eines der in den Abs. 3 und 4 genannten Gegenstände ist unverzüglich zu melden.
@@ -961,7 +972,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (6) Die Anordnung besonderer Sicherheitsmaßnahmen steht dem aufsichtführenden Strafvollzugsbediensteten zu. Dieser hat jede solche Anordnung unverzüglich dem Anstaltsleiter zu melden. Der Anstaltsleiter hat unverzüglich über die Aufrechterhaltung der besonderen Sicherheitsmaßnahme zu entscheiden. Die Aufrechterhaltung einer Maßnahme nach Abs. 2 Z 4 über eine Woche oder einer Maßnahme nach Abs. 2 Z 5 über 48 Stunden hinaus kann nur das Vollzugsgericht anordnen, das hierüber auf Antrag des Anstaltsleiters zu entscheiden hat (§ 16 Abs. 2 Z 4 und 5). Ordnet das Vollzugsgericht die Aufrechterhaltung der Maßnahme an, so hat es zugleich deren zulässige Höchstdauer zu bestimmen; fallen die Gründe, die zur Anordnung einer solchen Maßnahme geführt haben, vor Ablauf dieses Zeitraumes weg, so hat der Anstaltsleiter die Maßnahme unverzüglich aufzuheben (Abs. 5).
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12028266","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 104","id":"NOR12038323","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Unmittelbarer Zwang**
 § 104. (1) Die Strafvollzugsbediensteten dürfen unmittelbare Gewalt nur anwenden:
@@ -969,16 +980,16 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 2. zur Überwindung eines Widerstandes gegen die Staatsgewalt oder eines tätlichen Angriffes auf einen Beamten (§§ 269, 270 des Strafgesetzbuches);
 - 3. zur Verhinderung der Flucht eines Strafgefangenen oder zu seiner Wiederergreifung;
 - 4. gegenüber einer Person, die in die Anstalt eindringt oder einzudringen oder einen Strafgefangenen zu befreien versucht;
-- 5. zur Überwindung einer sonstigen die Ordnung in der Anstalt gefährdenden Nichtbefolgung einer Anordnung.
+- 5. zur Überwindung einer sonstigen die Sicherheit und Ordnung des Strafvollzuges gefährdenden Nichtbefolgung einer Anordnung.
 (2) Die Anwendung von Gewalt hat sich auf das notwendige Maß zu beschränken. Sie darf nur nach vorheriger Androhung erfolgen, es sei denn, daß dadurch der Zweck der Gewaltanwendung gefährdet würde.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12028267","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 105","id":"NOR12038324","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Bewaffnung und Waffengebrauch**
 § 105. (1) Die Strafvollzugsbediensteten, die Strafgefangene auszuführen oder zu überstellen oder über die Sicherung der Abschließung und der Ordnung in der Anstalt zu wachen haben (§§ 98, 101 und 102), müssen, soweit dies zur Aufrechterhaltung der Sicherheit und Ordnung in der Anstalt geboten erscheint, bei Ausübung ihres Dienstes eine Dienstwaffe führen.
-(2) Dienstwaffen sind Gummiknüppel und Faustfeuerwaffen. In Anstalten, in denen dies im Hinblick auf die Zahl der dort angehaltenen Strafgefangenen mit den Grundsätzen einer zweckmäßigen Verwaltung vereinbar ist, können auch andere Waffen von der Art der Dienstwaffen der Bundespolizei vorrätig gehalten werden.
-(3) Die Strafvollzugsbediensteten dürfen von ihren Waffen nur in den Fällen des § 104 Abs. 1 Z. 1 bis 4 Gebrauch machen. Von Dienstwaffen, die nicht Gummiknüppel oder Faustfeuerwaffen sind, darf nur auf Anordnung des Anstaltsleiters Gebrauch gemacht werden. Kann die Entscheidung des Anstaltsleiters nicht rechtzeitig getroffen werden und ist Gefahr im Verzuge, kommt die Entscheidungsbefugnis dem ranghöchsten Strafvollzugsbediensteten zu.
+(2) Dienstwaffen sind Gummiknüppel und Faustfeuerwaffen, für den Postendienst in Anstalten, in denen dies im Hinblick auf die große Zahl oder die besondere Gefährlichkeit dort angehaltener Strafgefangener erforderlich erscheint, auch Langfeuerwaffen. In Anstalten, in denen dies im Hinblick auf die Zahl der dort angehaltenen Strafgefangenen mit den Grundsätzen einer zweckmäßigen Verwaltung vereinbar ist, können auch andere Waffen von der Art der Dienstwaffen der Bundespolizei vorrätig gehalten werden.
+(3) Die Strafvollzugsbediensteten dürfen von ihren Waffen nur in den Fällen des § 104 Abs. 1 Z 1 bis 4 Gebrauch machen. Von Dienstwaffen, die nicht Gummiknüppel, Faustfeuerwaffen oder Langfeuerwaffen sind, darf nur auf Anordnung des Anstaltsleiters Gebrauch gemacht werden. Kann die Entscheidung des Anstaltsleiters nicht rechtzeitig getroffen werden und ist Gefahr im Verzuge, kommt die Entscheidungsbefugnis dem ranghöchsten Strafvollzugsbediensteten zu.
 (4) Der Waffengebrauch ist nur zulässig, wenn ungefährliche oder weniger gefährliche Maßnahmen, wie insbesondere die Aufforderung zur Herstellung des gesetzmäßigen Zustandes, die Androhung des Waffengebrauches, die Verfolgung eines Flüchtenden, die Anwendung von Körperkraft oder verfügbare gelindere Mittel, wie insbesondere Handfesseln oder technische Sperren, ungeeignet scheinen oder sich als wirkungslos erwiesen haben. Stehen verschiedene Waffen zur Verfügung, darf nur von der am wenigsten gefährlichen, nach der jeweiligen Lage noch geeignet scheinenden Waffe Gebrauch gemacht werden. Steht eine geeignet scheinende Dienstwaffe nicht zur Verfügung, dürfen unter sinngemäßer Anwendung der Bestimmungen dieses Bundesgesetzes auch andere Waffen gebraucht oder Mittel angewendet werden, deren Wirkung der einer Waffe gleichkommt.
 (5) Zweck des Waffengebrauches gegen Menschen darf nur sein, angriffs-, widerstands- oder fluchtunfähig zu machen. In den Fällen des § 104 Abs. 1 Z. 2 bis 4 darf der durch den Waffengebrauch zu erwartende Schaden nicht offensichtlich außer Verhältnis zu dem beabsichtigten Erfolg stehen. Jede Waffe ist mit möglichster Schonung von Menschen und Sachen zu gebrauchen. Gegen Menschen dürfen Waffen nur angewendet werden, wenn der Zweck ihrer Anwendung nicht durch Waffenwirkung gegen Sachen erreicht werden kann.
 (6) Der mit Lebensgefährdung verbundene Gebrauch einer Waffe gegen Menschen ist nur zulässig:
@@ -987,12 +998,19 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 3. zur Verhinderung der Flucht oder zur Wiederergreifung eines Strafgefangenen, der wegen eines Verbrechens verurteilt worden ist, das ihn als einen für die Sicherheit des Staates, der Person oder des Eigentums allgemein gefährlichen Menschen kennzeichnet.
 (7) Der lebensgefährdende Waffengebrauch gegen Menschen ist außer dem Fall der Notwehr (§ 3 des Strafgesetzbuches) ausdrücklich, zeitlich unmittelbar vorangehend und deutlich wahrnehmbar anzudrohen; er ist nur dann zulässig, wenn dadurch Unbeteiligte voraussichtlich nicht gefährdet werden.
 
+## § 105a
+<!-- {"label":"§ 105a","id":"NOR12038325","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
+
+**Wegweisung Unbeteiligter**
+§ 105a. Die Strafvollzugsbediensteten, die Strafgefangene auszuführen, zu überstellen oder außerhalb der Anstalt zu bewachen haben, sind ermächtigt, Unbeteiligte aus der unmittelbaren Umgebung eines Strafgefangenen wegzuweisen, soweit dies zum Schutz des Strafgefangenen oder zur Hintanhaltung der Behinderung einer Amtshandlung erforderlich ist.
+
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12028268","since":"1970-01-01"} -->
+<!-- {"label":"§ 106","id":"NOR12038326","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
 
 **Flucht**
-§ 106. (1) Ein Strafgefangener, der flüchtet, ist, soweit dies ohne Vernachlässigung der Aufsicht über andere Strafgefangene geschehen kann, unverzüglich und nachdrücklich zu verfolgen und wieder einzubringen. Kann man seiner nicht sogleich habhaft werden, so hat der Anstaltsleiter überdies im Wege der nächsten Sicherheitsbehörde oder -dienststelle die Fahndung zu erwirken und rechtzeitig die Ausschreibung zur Festnahme zu beantragen.
-(2) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar dem Bundesministerium für Justiz, die Leiter der gerichtlichen Gefangenenhäuser auch der Vollzugsoberbehörde zu berichten.
+§ 106. (1) Ein Strafgefangener, der flüchtet, ist, soweit dies ohne Vernachlässigung der Aufsicht über andere Strafgefangene geschehen kann, unverzüglich und nachdrücklich zu verfolgen und wieder einzubringen. Die Strafvollzugsbediensteten sind ermächtigt, im Zuge der Nacheile Grundstücke und Räume zu betreten, sofern dies zur Wiedereinbringung des flüchtenden Strafgefangenen erforderlich ist, sowie Grundstücke, Räume und Kraftfahrzeuge nach dem flüchtenden Strafgefangenen zu durchsuchen, sofern auf Grund bestimmter Tatsachen anzunehmen ist, daß dieser sich dort aufhält. Für Durchsuchungen gelten die Bestimmungen der §§ 141 Abs. 3 sowie 142 Abs. 1 und 2 StPO sinngemäß. Auch beim Betreten von Grundstücken und Räumen haben die Strafvollzugsbediensteten mit Vermeidung unnötigen Aufsehens, jeder nicht unumgänglich nötigen Belästigung oder Störung betroffener Personen sowie mit möglichster Schonung ihres Rufes vorzugehen.
+(2) Kann man eines geflohenen Strafgefangenen nicht sogleich habhaft werden, so hat der Anstaltsleiter im Wege der nächsten Sicherheitsbehörde oder -dienststelle die Fahndung zu erwirken und rechtzeitig die Ausschreibung zur Festnahme zu beantragen.
+(3) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar dem Bundesministerium für Justiz, die Leiter der gerichtlichen Gefangenenhäuser auch der Vollzugsoberbehörde zu berichten.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12037132","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
