@@ -649,17 +649,14 @@ Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse ei
 (2) Die nähere Regelung hinsichtlich der Einsetzung und des Verfahrens von Untersuchungsausschüssen wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen.
 (3) Die Gerichte und alle anderen Behörden sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen Folge zu leisten; alle öffentlichen Ämter haben auf Verlangen ihre Akten vorzulegen.
 
-## Art. 54
-<!-- {"label":"Art. 54","id":"NOR12002442","since":"1930-01-03"} -->
-
-Artikel 54
-Der Nationalrat wirkt an der Festsetzung von Postgebühren, von Preisen der Monopolgegenstände sowie von Bezügen der in einem Dienstverhältnis zum Bund stehenden Personen, die in Betrieben des Bundes ständig beschäftigt sind, mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
-
 ## Art. 55
 <!-- {"label":"Art. 55","id":"NOR12016438","since":"1997-01-01","amended_by":"BGBl. I Nr. 2/1997"} -->
 
-Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß; durch Bundesgesetz kann festgesetzt werden, daß bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß bedürfen sowie daß dem Hauptausschuß von seiten der Bundesregierung oder eines Bundesministers Berichte zu erstatten sind. Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Artikel 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
-(2) Der Hauptausschuß wählt einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29 Absatz 1 vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
+Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß.
+(2) Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Art. 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
+(3) Der Hauptausschuß wählt einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Art. 29 Abs. 1 vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
+(4) Durch Bundesgesetz kann festgesetzt werden, daß bestimmte allgemeine Akte der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß bedürfen sowie daß dem Hauptausschuß von seiten der Bundesregierung oder eines Bundesministers Berichte zu erstatten sind. Nähere Bestimmungen, insbesondere für den Fall, daß kein Einvernehmen zustande kommt, trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+(5) Für Verordnungen des zuständigen Bundesministers über Lenkungsmaßnahmen zur Sicherung einer ungestörten Produktion oder der Versorgung der Bevölkerung und sonstiger Bedarfsträger mit wichtigen Wirtschafts- und Bedarfsgütern ist die Zustimmung des Hauptausschusses des Nationalrates vorzusehen, wobei für den Fall von Gefahr im Verzug und über die Aufhebung solcher Verordnungen besondere gesetzliche Regelungen getroffen werden können. Beschlüsse des Hauptausschusses, mit denen derartigen Verordnungen die Zustimmung erteilt wird, können nur in Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gefaßt werden.
 
 ## Art. 56
 <!-- {"label":"Art. 56","id":"NOR12015130","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
