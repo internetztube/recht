@@ -87,12 +87,13 @@ Wer im Sinne dieses Bundesgesetzes als Leiter der zusammengefaßten Dienststelle
 § 7. Die näheren Bestimmungen über die Geschäftsführung der Dienststellenversammlung (Geschäftsordnung) sind durch Verordnung zu erlassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12097656","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
+<!-- {"label":"§ 8","id":"NOR12110689","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Dienststellenausschüsse
-§ 8. (1) In jeder Dienststelle, in der mindestens 20 Bedienstete beschäftigt sind, ist ein Dienststellenausschuß zu wählen.
+§ 8. (1) In jeder Dienststelle, der mindestens 20 Bedienstete angehören, ist ein Dienststellenausschuß zu wählen.
 (2) Der Dienststellenausschuß besteht in Dienststellen mit 20 bis 50 Bediensteten aus drei, in Dienststellen mit 51 bis 100 Bediensteten aus vier Mitgliedern. In Dienststellen mit mehr als 100 Bediensteten erhöht sich für je weitere 100 Bedienstete die Zahl der Mitglieder um eins, in Dienststellen mit mehr als 1000 Bediensteten für je weitere 400 Bedienstete um eins. Bruchteile von 100 beziehungsweise 400 werden für voll gerechnet.
-(3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der Bundesbediensteten der Dienststelle am Tage der Ausschreibung der Wahl maßgebend. Hiebei sind jene Bundesbediensteten nicht zu berücksichtigen, die dienstzugeteilt sind. Diese Bundesbediensteten sind der Zahl der Bundesbediensteten jener Dienststelle zuzurechnen, der sie angehören. Eine Änderung der Zahl der Bundesbediensteten der Dienststelle ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
+(3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der der jeweiligen Dienststelle angehörenden Bundesbediensteten am Tage der Ausschreibung der Wahl maßgebend. Eine Änderung der Zahl der Bundesbediensteten der Dienststelle ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
+(4) Ein Bundesbediensteter gehört im Sinne dieses Bundesgesetzes jener Dienststelle an, der er zur dauernden Dienstleistung zugewiesen ist. Der vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleibt Angehöriger dieser Dienststelle.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12110390","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -172,7 +173,7 @@ Akteneinsicht
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12109772","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+<!-- {"label":"§ 11","id":"NOR12110690","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -196,16 +197,14 @@ Fachausschüsse
 - 8. beim Bundesministerium für wirtschaftliche Angelegenheiten zwei, und zwar je einer für
   - a) die Bediensteten der Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland, der Burghauptmannschaft und Schloßverwaltungen samt Tiergarten und
   - b) die Bediensteten der Bundesgebäudeverwaltungen II,
-- 9. bei der Wasserstraßendirektion,
-- 10. beim Bundesamt für Eich- und Vermessungswesen,
-- 11. bei den Korpskommanden des Bundesheeres, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, das im örtlichen Befehlsbereich des jeweiligen Korpskommandos gelegen ist; ausgenommen die Bediensteten im Befehlsbereich des Kommandos der Fliegerdivision, die Bediensteten des Heeres-Materialamtes und seiner nachgeordneten Dienststellen, die Bediensteten der Akademien und Schulen sowie der dem Bundesministerium für Landesverteidigung unmittelbar unterstellten Anstalten,
-- 12. beim Kommando der Fliegerdivision,
-- 13. beim Heeres-Materialamt,
-- 14. beim Militärkommando Wien,
-- 15. (Anm.: Z 15 wurde nicht vergeben)
-- 16. beim Bundesasylamt.
+- 9. beim Bundesamt für Eich- und Vermessungswesen,
+- 10. bei den Korpskommanden des Bundesheeres, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, das im örtlichen Befehlsbereich des jeweiligen Korpskommandos gelegen ist; ausgenommen die Bediensteten im Befehlsbereich des Kommandos der Fliegerdivision, die Bediensteten des Heeres-Materialamtes und seiner nachgeordneten Dienststellen, die Bediensteten der Akademien und Schulen sowie der dem Bundesministerium für Landesverteidigung unmittelbar unterstellten Anstalten,
+- 11. beim Kommando der Fliegerdivision,
+- 12. beim Heeres-Materialamt,
+- 13. beim Militärkommando Wien,
+- 14. beim Bundesasylamt.
 (2) Der Fachausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuß für einzelne Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmergruppen angehören, für die der Fachausschuß errichtet ist.
-(3) Gehören am Tag der Ausschreibung der Wahl des Fachausschusses dem Fachausschußbereich weniger als 500 Bedienstete an, so besteht der Fachausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Fachausschusses erhöht sich für je 500 Bedienstete um je ein Mitglied, höchstens jedoch auf acht Mitglieder. § 8 Abs. 2 letzter Satz und Abs. 3 ist anzuwenden.
+(3) Gehören am Tag der Ausschreibung der Wahl des Fachausschusses dem Fachausschußbereich weniger als 500 Bedienstete an, so besteht der Fachausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Fachausschusses erhöht sich für je 500 Bedienstete um je ein Mitglied, höchstens jedoch auf acht Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
 (4) Auf die Berufung der Mitglieder des Fachausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Fachausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Fachausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 12
@@ -219,7 +218,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12109312","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 13","id":"NOR12110691","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -239,16 +238,13 @@ Zentralausschüsse
 - 4. beim Bundesministerium für Finanzen zwei, und zwar je einer für
   - a) die Bediensteten der Finanzverwaltung und
   - b) die Bediensteten des Zollwachdienstes,
-- 5. beim Bundesministerium für öffentliche Wirtschaft und Verkehr zwei, und zwar je einer für
-  - a) die Bediensteten der Verwaltung (mit Ausnahme der Bediensteten des Bundesamtes für Zivilluftfahrt) und
-  - b) die Bediensteten des Bundesamtes für Zivilluftfahrt,
-- 6. beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar je einer für
+- 5. beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar je einer für
   - a) die Hochschullehrer (Ordentliche Universitäts- und Hochschulprofessoren, Außerordentliche Universitätsprofessoren, Universitäts- und Hochschulassistenten, Bundeslehrer der Verwendungsgruppe L 1 an Universitäten oder Hochschulen, Vertragslehrer der Entlohnungsgruppe l 1 an Universitäten oder Hochschulen und Vertragsassistenten) und
   - b) die Bediensteten mit Ausnahme der Hochschullehrer,
-- 7. bei den übrigen Bundesministerien je einer.
+- 6. bei den übrigen Bundesministerien je einer.
 (2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof und beim Obersten Gerichtshof sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, daß dem Dienststellenausschuß auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuß auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer des Ressorts, für die der Zentralausschuß errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
-(4) Gehören am Tag der Ausschreibung der Wahl des Zentralausschusses dem Zentralausschußbereich weniger als 2 000 Bedienstete an, so besteht der Zentralausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4 000 Bediensteten für je 1 000 Bedienstete und ab 4 000 Bedienstete für je 2 000 Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz und Abs. 3 ist sinngemäß anzuwenden.
+(4) Gehören am Tag der Ausschreibung der Wahl des Zentralausschusses dem Zentralausschußbereich weniger als 2 000 Bedienstete an, so besteht der Zentralausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4 000 Bediensteten für je 1 000 Bedienstete und ab 4 000 Bedienstete für je 2 000 Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
@@ -265,11 +261,11 @@ Zentralausschüsse
 (2) Im Falle des Abs. 1 lit. a und g ist § 10 anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12108835","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12110692","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Berufung der Mitglieder der Dienststellenausschüsse
 § 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von vier Jahren - vom Tage der Wahl an gerechnet - berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
-(2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, die Bediensteten, die am Tage der Wahlausschreibung mindestens einen Monat Bundesbedienstete des Dienststandes sind.
+(2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, die Bediensteten, die am Stichtag mindestens einen Monat Bundesbedienstete des Dienststandes sind. Stichtag ist der 42. Tag vor dem Wahltag.
 (3) Vom Wahlrecht sind Bedienstete ausgeschlossen, die vom Wahlrecht in den Nationalrat ausgeschlossen sind, wobei der Nichtbesitz der österreichischen Staatsbürgerschaft unerheblich ist.
 (4) Zur Wahl des Dienststellenausschusses sind jene Bediensteten berechtigt, die am Tage der Wahlausschreibung der Dienststelle angehören, deren Dienststellenausschuß gewählt wird, sowie am Tage der Ausübung des Wahlrechtes in einem aktiven Bundesdienstverhältnis stehen und einer Dienststelle angehören, die in den Anwendungsbereich dieses Bundesgesetzes fällt. Besitzt ein Bediensteter das Wahlrecht mehrfach, so darf er dieses für dasselbe Personalvertretungsorgan nur einmal ausüben; für den Fach- bzw. Zentralausschuß ist das Wahlrecht bei der Dienststelle, bei der das größte Beschäftigungsausmaß gegeben ist (bei Lehrern an der Stammschule), auszuüben. Bundesbedienstete, die nicht an einer Dienststelle des Bundes verwendet werden, sind nur für die Wahl des nach ihrem Dienstort zuständigen Fachausschusses - soweit ein solcher für die Dienststellen, deren Personalstand diese Bundesbediensteten angehören, besteht - und des Zentralausschusses wahlberechtigt.
 (5) Wählbar sind alle wahlberechtigten Bediensteten, die am Tage der Ausschreibung der Wahl
@@ -283,13 +279,13 @@ Berufung der Mitglieder der Dienststellenausschüsse
 - b) anläßlich der Wahl der Dienststellenausschüsse die Leiter jener Dienststellen, bei denen der Dienststellenausschuß errichtet ist, anläßlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anläßlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreter dieser Dienststellenleiter, weiters Bedienstete, die als Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferenten), alle diese, soweit sie maßgebenden Einfluß auf Personalangelegenheiten haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12103047","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 16","id":"NOR12110693","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Wahlausschüsse
 § 16. (1) Vor jeder Wahl eines Dienststellenausschusses ist bei der Dienststelle ein Dienststellenwahlausschuß zu bilden.
 (2) Der Dienststellenwahlausschuß besteht aus drei, fünf oder sieben Mitgliedern. Die Zahl der Mitglieder ist unter Berücksichtigung der Zahl der vom Dienststellenausschuß vertretenen Bediensteten durch Verordnung zu bestimmen. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, das das Mitglied im Verhinderungsfalle vertritt.
 (3) Die Mitglieder des Dienststellenwahlausschusses sind vom Dienststellenausschuß zu bestellen. Bei der Bestellung der Mitglieder des Dienststellenwahlausschusses ist das Stärkeverhältnis der im Dienststellenausschuß vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Dienststellenausschusses, deren Wählergruppe zu berücksichtigen ist.
-(4) Die Mitglieder des Dienststellenwahlausschusses müssen zum Dienststellenausschuß wählbar sein. Ein Bediensteter darf nur einem Wahlausschuß angehören. Der Dienststellenwahlausschuß hat aus seiner Mitte den Vorsitzenden, dessen Stellvertreter und den (die) Schriftführer zu wählen; die Bestimmung des § 22 Abs. 1 letzter Satz findet sinngemäß Anwendung. Die Tätigkeit des Dienststellenwahlausschusses endet im Zeitpunkte des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Dienststellenwahlausschusses.
+(4) Die Mitglieder des Dienststellenwahlausschusses müssen zum Dienststellenausschuß wählbar sein. Ein Bediensteter darf nur einem Wahlausschuß angehören. Der Dienststellenwahlausschuß hat aus seiner Mitte den Vorsitzenden, dessen Stellvertreter und den (die) Schriftführer zu wählen; die Bestimmung des § 22 Abs. 1 vorletzter und letzter Satz findet sinngemäß Anwendung. Die Tätigkeit des Dienststellenwahlausschusses endet im Zeitpunkte des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Dienststellenwahlausschusses.
 (5) Jede für die Wahl des Dienststellen(Fach-, Zentral)ausschusses kandidierende Wählergruppe hat das Recht auf Entsendung einer Vertrauensperson (Wahlzeuge) in den Dienststellenwahlausschuß. Die Wahlzeugen müssen zum Dienststellen(Fach-, Zentral)ausschuß wählbar sein. Sie sind berechtigt, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
 (6) Die Namen der Mitglieder der Wahlausschüsse sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, von dem Ausschuß kundzumachen, dem die Bestellung des Wahlausschusses obliegt. § 22 Abs. 2 bis 4 findet mit der Maßgabe sinngemäße Anwendung, daß die erste Sitzung des Dienststellenwahlausschusses von seinem an Lebensjahren ältesten Mitglied, im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied, spätestens zwei Wochen nach der Bestellung des Wahlausschusses einzuberufen ist.
 
@@ -311,12 +307,12 @@ Wahlausschüsse
 § 19. § 21 ist auf den Dienststellen(Fach-, Zentral)wahlausschuß sinngemäß mit der Maßgabe anzuwenden, daß im Falle des Ruhens oder Erlöschens der Mitgliedschaft zum Wahlausschuß an die Stelle des ausscheidenden Mitgliedes das Ersatzmitglied und, wenn ein solches nicht vorhanden ist, der von der Wählergruppe, die das ausscheidende Mitglied entsandt hat, namhaft zu machende Bedienstete tritt sowie daß das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)wahlausschuß vom Zentralwahlausschuß auch von Amts wegen festgestellt werden kann. § 26 Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12105640","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 20","id":"NOR12110694","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Durchführung der Wahl der Personalvertreter
-§ 20. (1) Die Wahl der Dienststellen(Fach-, Zentral)ausschüsse ist vom Zentralwahlausschuß unter Bekanntgabe des Wahltages spätestens sechs Wochen vorher auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreter gewählt werden, kundzumachen.
+§ 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens acht Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung'' kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuß spätestens sechs Wochen vor dem Wahltermin - im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuß festzulegenden Tages der Wahl - auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreter gewählt werden, kundzumachen.
 (2) Die Dienststellenleiter sind verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über ihre Bediensteten rechtzeitig zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidungen der Dienststellenwahlausschüsse ist das binnen dreier Arbeitstage einzubringende Rechtsmittel der Berufung an den Zentralwahlausschuß zulässig. Die Entscheidung des Zentralwahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
-(3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreter bewerben (Wahlvorschläge), müssen spätestens drei Wochen vor dem Wahltage schriftlich beim zuständigen Wahlausschuß eingebracht werden und von mindestens 1 vH - in diesem Falle aber von mindestens zwei der Wahlberechtigten - oder von mindestens 100 der Wahlberechtigten der Dienststelle, anläßlich der Wahl eines Fachausschusses der im § 11 Abs. 2 genannten Dienststellen und anläßlich der Wahl des Zentralausschusses des Ressortbereiches, für den der Zentralausschuß errichtet ist, unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerber (Kandidaten) als die dreifache Anzahl der bei der Wahl zu vergebenden Mandate enthalten. Enthält der Wahlvorschlag mehr Kandidaten, so gelten jene, die die dreifache Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen(Fach-, Zentral)wahlausschuß hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen(Fach-, Zentral)ausschusses binnen dreier Arbeitstage zu entscheiden.
+(3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreter bewerben (Wahlvorschläge), müssen spätestens vier Wochen vor dem Wahltage schriftlich beim zuständigen Wahlausschuß eingebracht werden und von mindestens 1% - in diesem Falle aber von mindestens zwei der Wahlberechtigten - oder von mindestens 100 der Wahlberechtigten der Dienststelle, anläßlich der Wahl eines Fachausschusses der im § 11 Abs. 2 genannten Dienststellen und anläßlich der Wahl des Zentralausschusses des Ressortbereiches, für den der Zentralausschuß errichtet ist, unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerber (Kandidaten) als die dreifache Anzahl der bei der Wahl zu vergebenden Mandate enthalten. Enthält der Wahlvorschlag mehr Kandidaten, so gelten jene, die die dreifache Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen(Fach-, Zentral)wahlausschuß hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen(Fach-, Zentral)ausschusses binnen dreier Arbeitstage zu entscheiden. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Dienstnehmerinnen und Dienstnehmer Bedacht genommen werden.
 (4) Die Dienststellenwahlausschüsse haben die zugelassenen Wahlvorschläge spätestens ab dem siebenten Tage vor dem Wahltage öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen. Die Dienststellenwahlausschüsse haben ferner spätestens am siebenten Tage vor dem (ersten) Wahltage Zeit und Ort der Wahl zu bestimmen und kundzumachen sowie die Wahlhandlungen zu leiten.
 (5) Die Bediensteten, deren Wahlvorschlag zugelassen wurde, bilden eine Wählergruppe.
 (6) Jeder Wahlberechtigte hat je eine Stimme für die Wahl des Dienststellen- und des Zentralausschusses. Soweit Fachausschüsse zu wählen sind, hat jeder Wahlberechtigte überdies eine Stimme für den Fachausschuß. Die Wahl hat mittels amtlich aufzulegender Stimmzettel zu erfolgen, wobei für die Wahl des Dienststellen-, Fach- und Zentralausschusses eigene Stimmzettel vorzusehen sind.
@@ -422,7 +418,7 @@ Rechte und Pflichten der Personalvertreter
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12109314","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 27","id":"NOR12110695","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 § 27. (1) Ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
 (2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948 zu.
@@ -431,7 +427,7 @@ Rechte und Pflichten der Personalvertreter
 - 2. bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit
 auf den Vertreter sinngemäß anzuwenden, wenn die Vertretungstätigkeit mindestens zwei Wochen ununterbrochen gedauert hat und der Dienststellenleiter von Beginn und Ende der Vertretung ohne unnötigen Aufschub in Kenntnis gesetzt wurde.
 (4) Spricht sich der Ausschuß gegen die Kündigung oder Entlassung aus (Abs. 2), so geht die Zuständigkeit, das Dienstverhältnis durch Kündigung oder Entlassung zu beenden, auf den Leiter der Zentralstelle über. Dieser hat sich vor dem Ausspruch der Kündigung oder Entlassung mit dem für den Bediensteten zuständigen Zentralausschuß (Zentralwahlausschuß) zu beraten.
-(5) Wird ein Universitäts(Hochschul)assistent im zeitlich befristeten Dienstverhältnis zum Personalvertreter gewählt und würde seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis um die Zeit der Ausübung der Funktion als Personalvertreter, höchstens aber bis zu dem im § 175 Abs. 2 BDG 1979 oder im § 189 Abs. 1 oder Abs. 2 Z 2 BDG 1979 angeführten Höchstausmaß der Gesamtverwendungsdauer.
+(5) Wird ein Universitäts(Hochschul)assistent im zeitlich befristeten Dienstverhältnis zum Personalvertreter gewählt und würde seine Bestellungsdauer während der Funktionsdauer enden, so verlängert sich das Dienstverhältnis um die Zeit der Ausübung der Funktion als Personalvertreter, höchstens aber bis zu dem im § 175 Abs. 2 BDG 1979 oder im § 189 Abs. 1, Abs. 2 Z 2 oder Abs. 3 BDG 1979 angeführten Höchstausmaß der Gesamtverwendungsdauer.
 (6) Abs. 5 gilt für die Vertragsassistenten mit der Maßgabe, daß die Gesamtverwendungsdauer das im § 51 Abs. 3 Z 2 und 3 des Vertragsbedienstetengesetzes 1948 sowie das im § 52 Abs. 2 des Vertragsbedienstetengesetzes 1948 angeführte Höchstausmaß nicht überschreiten darf.
 
 ## § 28
@@ -458,10 +454,10 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (4) Auf die Zuerkennung der gemäß Abs. 2 zu vergütenden Reisekosten sind die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, sinngemäß anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12103055","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 30","id":"NOR12110696","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
-Vertrauenspersonen
-§ 30. (1) In Dienststellen, in denen gemäß § 8 Abs. 1 keine Dienststellenausschüsse gewählt werden, sind, sofern in der Dienststelle mindestens fünf Bundesbedienstete beschäftigt sind, Vertrauenspersonen zu wählen. In Dienststellen mit fünf bis neun Bundesbediensteten ist eine Vertrauensperson, in Dienststellen mit 10 bis 19 Bundesbediensteten sind zwei Vertrauenspersonen zu wählen. Für jede Vertrauensperson ist gleichzeitig eine Vertretung zu wählen. § 8 Abs. 3 gilt sinngemäß.
+**Vertrauenspersonen**
+§ 30. (1) In Dienststellen, in denen gemäß § 8 Abs. 1 keine Dienststellenausschüsse gewählt werden, sind, sofern der Dienststelle mindestens fünf Bundesbedienstete angehören, Vertrauenspersonen zu wählen. In Dienststellen mit fünf bis neun Bundesbediensteten ist eine Vertrauensperson, in Dienststellen mit 10 bis 19 Bundesbediensteten sind zwei Vertrauenspersonen zu wählen. Für jede Vertrauensperson ist gleichzeitig eine Vertretung zu wählen. § 8 Abs. 3 und 4 ist anzuwenden.
 (2) Die Bestimmungen über die Dienststellenversammlung finden auf Dienststellen, in denen Vertrauenspersonen zu bestellen sind, sinngemäße Anwendung.
 
 ## § 31
@@ -631,7 +627,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, das Bundesministerium für Unterricht, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, das Bundesministerium für Land- und Forstwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12110391","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 45","id":"NOR12110697","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -642,6 +638,13 @@ Schlußbestimmungen
 (6) § 11 Abs. 1 Z 1 und 1a in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (7) § 37a Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (8) § 9 Abs. 3 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
+(9) § 8 Abs. 1, 3 und 4, § 11 Abs. 1 und 3, § 13 Abs. 1 und 4, § 15 Abs. 2, § 16 Abs. 4, § 20 Abs. 1 und 3, § 27 Abs. 5, § 30 Abs. 1 und § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/ 1995 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag in Kraft.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12110698","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Übergangsbestimmungen
+§ 46. Der bei der Wasserstraßendirektion eingerichtete Fachausschuß hat seine Tätigkeit bis zum Ablauf seiner gesetzlichen Funktionsdauer weiterhin auszuüben.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161556","since":"1992-01-01"} -->
