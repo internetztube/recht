@@ -213,7 +213,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40013791","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40014664","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -242,9 +242,12 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 14a. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen, die ausschließlich gemeinnützigen, mildtätigen oder kirchlichen Zwecken gewidmet sind, sofern die Verwendung zu dem begünstigten Zweck gesichert ist; dies gilt auch für solche Zuwendungen in das Ausland, soweit Gegenseitigkeit besteht.
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
 - 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen, weiters Pensionen, die Ehegatten und Kinder auf Grund einer vom Erblasser abgeschlossenen Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) beziehen;
-- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden; weiters Erwerbe von Todes wegen von Anteilscheinen an Pensionsinvestmentfonds im Sinne des Abschnittes I.a. des Investmentfondsgesetzes 1993 durch Personen der Steuerklasse I.
+- 17. Erwerbe von Todes wegen
+  - – von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988 in der Fassung des Bundesgesetzes BGBl. Nr. 12/1993, unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden;
+  - – von Anteilscheinen an Pensionsinvestmentfonds im Sinne des Abschnittes I.a. des Investmentfondsgesetzes 1993 durch Personen der Steuerklasse I;
+  - – von Anteilen an in- und ausländischen Kapitalgesellschaften, wenn der Steuerpflichtige nachweist, dass der Erblasser im Zeitpunkt des Entstehens der Steuerschuld unter 1 vH am gesamten Nennkapital der Gesellschaft beteiligt ist.
 - 18. was bei Herausgabe von Vermögen einer Privatstiftung oder deren Aufhebung erworben wird;
-- 19. Schenkungen unter Lebenden und Zweckzuwendungen (§ 4 Z 2) von Geldeinlagen bei inländischen Kreditinstituten und sonstigen Forderungen gegenüber inländischen Kreditinstituten (§ 1 des Bankwesengesetzes), denen ein Bankgeschäft zu Grunde liegt, ausgenommen Schenkungen unter Lebenden und Zweckzuwendungen von derartigen Geldeinlagen und sonstigen Forderungen an Stiftungen. Die Befreiung ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld vor dem 1. Juli 2002 entsteht und gilt auch für Vorgänge, für die die Steuerschuld vor dem Inkrafttreten dieser Bestimmung entstanden ist, es sei denn, der Steuerpflichtige hat bei Inkrafttreten dieser Bestimmung davon Kenntnis, dass der Vorgang Gegenstand abgabenrechtlicher oder finanzstrafrechtlicher Ermittlungen ist oder der Abgabenbehörde bekannt war. Die Befreiung ist auch im Falle der Zusammenrechnung nach § 11 mit Zuwendungen, die nach dem 30. Juni 2002 erfolgen, zu berücksichtigen.
+- 19. Schenkungen unter Lebenden und Zweckzuwendungen (§ 4 Z 2) von Geldeinlagen bei inländischen Kreditinstituten (§ 1 des Bankwesengesetzes), ausgenommen derartige Schenkungen unter Lebenden und Zweckzuwendungen an Stiftungen. Die Befreiung ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld vor dem 1. Juli 2002 entsteht und gilt auch für Vorgänge, für die die Steuerschuld vor dem Inkrafttreten dieser Bestimmung entstanden ist, es sei denn, der Steuerpflichtige hat bei Inkrafttreten dieser Bestimmung davon Kenntnis, dass der Vorgang Gegenstand abgabenrechtlicher oder finanzstrafrechtlicher Ermittlungen ist oder der Abgabenbehörde bekannt war. Die Befreiung ist auch im Falle der Zusammenrechnung nach § 11 mit Zuwendungen, die nach dem 30. Juni 2002 erfolgen, zu berücksichtigen.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
 
@@ -408,7 +411,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40013793","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 34","id":"NOR40014665","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
@@ -418,6 +421,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - 3. § 15 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist auf alle Erwerbe von Todes wegen nach Personen anzuwenden, die nach dem 31. Mai 1996 verstorben sind.
 - 4. §§ 15 Abs. 1 Z 17, 15a, 22 Abs. 1 und 23a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999, sind auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 1999 entsteht.
 - 5. §§ 8 Abs. 3, Abs. 4 lit. b, Abs. 5, 19 Abs. 2 und Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, sind auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2000 entsteht.
+- 6. § 15 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2000 entsteht.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
