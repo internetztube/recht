@@ -13,7 +13,7 @@ language_status: "official"
 # Militärbefugnisgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40010922","since":"2001-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40033162","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -32,7 +32,7 @@ soweit diese Personen mit der Erfüllung von Aufgaben der militärischen Landesv
 - 2. darüber hinaus Leben und Gesundheit von Organwaltern verfassungsmäßiger Einrichtungen sowie von Vertretern ausländischer Staaten oder internationaler Organisationen oder sonstiger zwischenstaatlicher Einrichtungen, sofern deren Schutz jeweils im Rahmen der militärischen Landesverteidigung zu gewährleisten ist, oder
 - 3. militärische Bereiche oder Heeresgut oder militärische Geheimnisse.
 (8) Ein Angriff gegen militärische Rechtsgüter nach diesem Bundesgesetz ist die Bedrohung eines geschützten Rechtsgutes durch die rechtswidrige Verwirklichung des Tatbestandes einer gerichtlich strafbaren Handlung, die nicht bloß auf Begehren eines Beteiligten verfolgt wird. Ein solcher Angriff ist auch ein Verhalten, das darauf abzielt und geeignet ist, eine solche Handlung vorzubereiten, sofern dieses Verhalten in engem zeitlichen Zusammenhang mit der angestrebten Tatbestandsverwirklichung gesetzt wird.
-(9) Einsatz nach diesem Bundesgesetz ist ein Einsatz des Bundesheeres zur militärischen Landesverteidigung nach § 2 Abs. 1 lit. a des Wehrgesetzes 1990 (WG), BGBl. Nr. 305.
+(9) Einsatz nach diesem Bundesgesetz ist ein Einsatz des Bundesheeres zur militärischen Landesverteidigung nach § 2 Abs. 1 lit. a des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146.
 (10) Im Falle eines Einsatzes ist der Einsatzraum entsprechend den jeweiligen militärischen Erfordernissen im erforderlichen Umfang als jener Raum festzulegen, in dem die eingesetzten Truppen Einsatzaufgaben zu erfüllen haben. Diese Festlegung oder Änderung oder Aufhebung eines Einsatzraumes obliegt dem Bundesminister für Landesverteidigung innerhalb der ihm von der Bundesregierung erteilten Ermächtigung. Sie ist nach Maßgabe der jeweiligen militärischen Interessen in geeigneter Weise kundzumachen, insbesondere durch Rundfunk oder andere optische oder akustische Mittel. Der Zeitpunkt des In- oder Außerkrafttretens einer solchen Maßnahme ist in der Kundmachung anzugeben. Im Falle eines Angriffes auf das Bundesgebiet gilt jedenfalls jenes Gebiet als Einsatzraum, das von Kampfhandlungen betroffen ist.
 (11) Militärische Sicherheit nach diesem Bundesgesetz ist der Schutzzustand militärischer Rechtsgüter, der der Art und Schutzwürdigkeit dieser Rechtsgüter sowie der Art und Intensität einer möglichen Gefährdung entspricht.
 (12) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
@@ -156,13 +156,13 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
 (2) Darüber hinaus dürfen militärische Organe im Wachdienst, sofern nicht Abs. 1 anzuwenden ist, Personen, die sich in einem militärischen Bereich oder im unmittelbaren Nahbereich eines Standortes von Heeresgut ohne ausreichende Begründung aufhalten, nach Maßgabe wichtiger militärischer Erfordernisse aus diesem Bereich wegweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40010932","since":"2001-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40033165","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Vorläufige Festnahme**
 § 11. (1) Militärische Organe im Wachdienst dürfen Personen vorläufig festnehmen, wenn hinreichende Gründe für die Annahme vorliegen, dass diese Personen einen Angriff gegen militärische Rechtsgüter ausführen oder unmittelbar vorher ausgeführt haben oder dass nach ihnen wegen eines solchen Angriffes gefahndet wird.
 (2) Militärische Organe im Wachdienst dürfen Personen zum Zweck ihrer Vorführung vor die für das Verwaltungsstrafverfahren in erster Instanz zuständige Behörde vorläufig festnehmen, sofern diese Personen auf frischer Tat betreten werden
 - 1. bei einer als Verwaltungsübertretung erklärten Nichtbefolgung eines Verbotes betreffend ein Platzverbot nach § 9 oder
-- 2. bei einer Verwaltungsübertretung nach § 5 des Sperrgebietsgesetzes 1995 (SperrGG 1995), BGBl. Nr. 260.
+- 2. bei einer Verwaltungsübertretung nach § 5 des Sperrgebietsgesetzes 2002 (SperrGG 2002), BGBl. I Nr. 38.
 (3) Eine Festnahme nach Abs. 2 ist nur zulässig, wenn
 - 1. der Betretene dem militärischen Organ unbekannt ist, sich nicht ausweist und seine Identität auch sonst nicht sofort feststellbar ist oder
 - 2. begründeter Verdacht besteht, dass er sich der Strafverfolgung zu entziehen suchen werde, oder
@@ -205,7 +205,7 @@ Zu diesen Zwecken dürfen militärische Organe auch Behältnisse, die sich in de
 (2) Bei der Ausübung der Befugnisse nach Abs. 1 ist eine Durchsuchung nicht zulässig. Es ist besonders darauf zu achten, dass Eingriffe in die Rechtssphäre der Betroffenen die Verhältnismäßigkeit wahren und Verletzungen gesetzlich geschützter Berufsgeheimnisse möglichst vermieden werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40010935","since":"2001-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40033166","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Sicherstellen von Sachen**
 § 14. (1) Militärische Organe im Wachdienst dürfen Sachen sicherstellen, wenn
@@ -216,7 +216,7 @@ Zu diesen Zwecken dürfen militärische Organe auch Behältnisse, die sich in de
   - b) ihm die Flucht zu ermöglichen oder zu erleichtern oder
   - c) eine Gefahr für die Sicherheit und Ordnung im Haftraum darzustellen,
 oder
-- 4. für diese Sachen nach § 5 Abs. 3 SperrGG 1995 die Strafe des Verfalles droht und Gefahr im Verzug vorliegt oder
+- 4. für diese Sachen nach § 5 Abs. 3 SperrGG 2002 die Strafe des Verfalles droht und Gefahr im Verzug vorliegt oder
 - 5. dies zur Erfüllung von Einsatzaufgaben erforderlich ist.
 Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich eine Bestätigung auszustellen.
 (2) Die sichergestellten Sachen sind auszufolgen, sobald der Grund für ihre weitere Verwahrung entfällt. Sie sind der jeweils zuständigen Behörde zu übergeben, wenn
@@ -334,14 +334,14 @@ Eine solche Ermittlung darf unter den Voraussetzungen des Abs. 4 auch verdeckt e
 Die militärischen Dienststellen nach Abs. 1 haben den Betroffenen vor Ausstattung mit der Legende zu belehren über den Einsatz der Urkunden sowie über die unverzügliche Entziehung im Falle missbräuchlicher Verwendung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40010944","since":"2001-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40033172","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Verlässlichkeitsprüfung**
 § 23. (1) Militärische Dienststellen, die mit Aufgaben der nachrichtendienstlichen Abwehr betraut sind, dürfen in Angelegenheiten der militärischen Landesverteidigung eine Verlässlichkeitsprüfung durchführen. Eine Verlässlichkeitsprüfung ist die Abklärung der Verlässlichkeit einer Person anhand von Daten, die Aufschluss darüber geben, ob Anhaltspunkte dafür bestehen, dass von dieser Person eine Gefahr für die militärische Sicherheit ausgeht.
 (2) Als nicht verlässlich gilt eine Person jedenfalls im Falle einer rechtskräftigen Verurteilung durch ein inländisches Gericht wegen
 - 1. einer Straftat nach dem Militärstrafgesetz (MilStG), BGBl. Nr. 344/1970, oder
 - 2. einer Straftat nach dem Vierzehnten bis Siebzehnten oder Vierundzwanzigsten Abschnitt des Besonderen Teiles des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, betreffend Hochverrat und andere Angriffe gegen den Staat, Angriffe auf oberste Staatsorgane, Landesverrat, strafbare Handlungen gegen das Bundesheer und Störung der Beziehungen zum Ausland oder
-- 3. einer Straftat nach den §§ 57 und 58 WG betreffend Nötigung zur Teilnahme an politischen Vereinigungen und Umgehung der Wehrpflicht oder
+- 3. einer Straftat nach den §§ 47 und 48 WG 2001 betreffend Nötigung zur Teilnahme an politischen Vereinigungen und Umgehung der Wehrpflicht oder
 - 4. darüber hinaus jeglichen Angriffes gegen militärische Rechtsgüter.
 Nach Tilgung einer solchen Verurteilung ist die Verlässlichkeit jedoch nicht mehr von vornherein ausgeschlossen. Weiters gilt eine Person jedenfalls als nicht verlässlich, wenn aus von ihr zu vertretenden Gründen die Feststellung des für die Verlässlichkeit maßgeblichen Sachverhaltes nicht möglich war.
 (3) Eine Verlässlichkeitsprüfung darf erfolgen hinsichtlich Personen, die
@@ -490,7 +490,7 @@ Die Ausübung dieser Berechtigungen ist vom Betroffenen zu dulden.
 (4) Die von der Anforderungsbehörde auf Grund der Abs. 1 bis 3 erlangten Kenntnisse dürfen nur für die Vollziehung für Zwecke der Vorbereitung oder Durchführung einer Inanspruchnahme von Leistungen verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40010954","since":"2001-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40033175","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Verfahren zur Anforderung**
 § 33. (1) Eine Leistung ist mit einem Leistungsbescheid anzufordern. Dieser Bescheid hat im Spruch zu enthalten
@@ -507,16 +507,16 @@ Die Ausübung dieser Berechtigungen ist vom Betroffenen zu dulden.
 (3) Im Falle der Erlassung eines Bereitstellungsbescheides ist der Zeitpunkt der Erbringung der Leistung festzusetzen
 - 1. mit einem Vollzugsbescheid oder,
 - 2. sofern es militärische Rücksichten erfordern, durch eine allgemeine Bekanntmachung des Bundesministers für Landesverteidigung.
-Diese allgemeine Bekanntmachung ist nach Maßgabe der jeweiligen militärischen Interessen in geeigneter Weise kundzumachen, insbesondere durch Rundfunk oder andere akustische Mittel.
-(4) Als Zeitpunkt der Erbringung der Leistung darf frühestens festgesetzt werden der Zeitpunkt 1. der Kundmachung der Verfügung eines Einsatzes oder
-- 2. der Bereitstellung von Truppen oder Heeresgut zum Einsatz oder,
-- 3. sofern die Einberufung von Personen zum Einsatzpräsenzdienst früher erfolgt, der Zeitpunkt, an dem sie diesen Präsenzdienst anzutreten haben.
+Diese allgemeine Bekanntmachung ist nach Maßgabe der jeweiligen militärischen Interessen in geeigneter Weise kundzumachen, insbesondere durch Rundfunk oder andere akustische Mittel. In einem Vollzugsbescheid darf die Leistungsanforderung auch befristet werden. In diesem Fall sind auch die bei einer Aufhebung der Anforderung mittels Aufhebungsbescheides notwendigen Angaben aufzunehmen.
+(4) Als Zeitpunkt der Erbringung der Leistung darf frühestens festgesetzt werden
+- 1. der Zeitpunkt des Beginnes der unmittelbaren Vorbereitung eines Einsatzes oder,
+- 2. sofern die Einberufung von Personen zum Einsatzpräsenzdienst früher erfolgt, der Zeitpunkt, an dem sie diesen Präsenzdienst anzutreten haben.
 (5) Im Falle eines Wechsels in der Person des Leistungspflichtigen nach § 29 Abs. 2 und 3 hat der bisher Leistungspflichtige dem neuen Leistungspflichtigen unverzüglich zu übergeben
 - 1. einen Leistungsbescheid und,
 - 2. sofern im Falle eines Bereitstellungsbescheides der Zeitpunkt der Erbringung der Leistung bereits bestimmt wurde, diesen Bescheid sowie einen allfälligen Vollzugsbescheid.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40010955","since":"2001-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR40033177","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Aufhebung der Anforderung**
 § 34. (1) Sind die Voraussetzungen weggefallen
@@ -528,7 +528,8 @@ Diese allgemeine Bekanntmachung ist nach Maßgabe der jeweiligen militärischen 
 - 3. die genaue Bezeichnung der Leistung und
   - 4. a) Zeitpunkt und Ort der Rückstellung des Leistungsgegenstandes oder
   - b) Zeitpunkt des Erlöschens der Verpflichtung zur Erbringung einer Werkleistung.
-(3) Wurde eine Leistungsanforderung bereits im Leistungsbescheid befristet, so ist ein Aufhebungsbescheid nicht erforderlich.
+(3) Wurde eine Leistungsanforderung bereits im Leistungs- oder Vollzugsbescheid befristet, so ist ein Aufhebungsbescheid nicht erforderlich.
+(4) Ein Bereitstellungsbescheid wird durch jegliche Aufhebung einer Leistungsanforderung nicht berührt.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40010956","since":"2001-07-01"} -->
@@ -670,11 +671,11 @@ Besteht an einem Leistungsgegenstand ein Eigentumsvorbehalt, so ist auch die Per
 (2) Ansprüche des Bundes auf Rückersatz gegenüber Personen, die als seine Organe gehandelt haben, sind nach dem Amtshaftungsgesetz geltend zu machen. Leistungen des Bundes auf Grund eines Anspruches nach § 43 gelten insoweit als Schadenersatz nach dem Amtshaftungsgesetz.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40010966","since":"2001-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40033179","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Anspruch im Falle einer Versicherungsleistung**
 § 45. (1) Steht dem Anspruchsberechtigten für Schäden nach § 43 auch ein Anspruch auf Versicherungsleistung zu, auf den bei der Bemessung der Entschädigung Bedacht zu nehmen ist, so hat der Berechtigte dies bis zur rechtskräftigen Bestimmung der Entschädigung im Vereinbarungsweg dem für den Abschluss der Vereinbarung zuständigen Militärkommando mitzuteilen.
-(2) Wird dem Anspruchsberechtigten ein Anspruch nach Abs. 1 erst nach rechtskräftiger Bestimmung oder Festsetzung der Entschädigung bekannt, so hat der Berechtigte dies binnen einem Monat, nachdem er davon Kenntnis erlangt hat, dem Heeresgebührenamt mitzuteilen.
+(2) Wird dem Anspruchsberechtigten ein Anspruch nach Abs. 1 erst nach rechtskräftiger Bestimmung oder Festsetzung der Entschädigung bekannt, so hat der Berechtigte dies binnen einem Monat, nachdem er davon Kenntnis erlangt hat, dem Heerespersonalamt mitzuteilen.
 (3) Der Bund hat gegen den Entschädigten Anspruch auf Rückersatz, soweit eine Entschädigung für einen solchen Schaden geleistet wurde, der durch eine Versicherungsleistung gedeckt war. Hiebei gebühren für den zu Unrecht geleisteten Betrag auch jene gesetzlichen Zinsen, die seit der Entschädigungszahlung durch den Bund angefallen sind. Sofern jedoch im Falle des Abs. 2 die Entschädigung vor Ablauf der einmonatigen Mitteilungsfrist geleistet wurde, gebühren diese Zinsen erst ab dem Zeitpunkt dieses Ablaufes. Wurde im Falle des Abs. 2 der Anspruch fristgerecht mitgeteilt, so fallen keine Zinsen an.
 
 ## § 46
@@ -700,71 +701,71 @@ Besteht an einem Leistungsgegenstand ein Eigentumsvorbehalt, so ist auch die Per
 - 2. deshalb vorliegt, weil eine Instandsetzung untunlich oder unmöglich ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40010968","since":"2001-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR40033185","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Kostenersatz**
 § 47. (1) Der Leistungspflichtige oder sein Vertreter hat Anspruch auf Ersatz der tatsächlich entstandenen, notwendigen Kosten, die ihm im Zusammenhang mit der Übergabe oder Rückübernahme eines Leistungsgegenstandes unmittelbar erwachsen. Als notwendig gelten dabei jene Kosten, die unter Bedachtnahme auf die militärischen Erfordernisse und auf die dem Betroffenen zumutbaren Umstände den geringsten Aufwand verursachen.
 (2) Als Kosten nach Abs. 1 kommen in Betracht
-- 1. die Fahrtkosten für die Hin- und Rückfahrt auf der Wegstrecke zwischen der Wohnung oder Arbeitsstelle im Inland, sofern aber diese im Ausland gelegen sind, zwischen der Staatsgrenze und dem Ort der Übergabe oder Rückübernahme des Leistungsgegenstandes,
+- 1. die Fahrtkosten für die Hin- und Rückfahrt auf der Wegstrecke zwischen dem Hauptwohnsitz oder der Arbeitsstelle und dem Ort der Übergabe oder Rückübernahme des Leistungsgegenstandes,
 - 2. die Kosten für den Transport des Leistungsgegenstandes auf der Wegstrecke nach Z 1 und
-- 3. die Abgeltung der Zeitversäumnis für die Zeit, die infolge der Verpflichtung zur Übergabe oder Rückübernahme des Leistungsgegenstandes vom Verlassen der Wohnung oder Arbeitsstelle bis zur Rückkehr dorthin aufgewendet werden muss.
-(3) Auf die Fahrtkosten nach Abs. 2 Z 1 ist § 8 des Heeresgebührengesetzes 1992 (HGG 1992), BGBl. Nr. 422, über die Fahrtkostenvergütung für Wehrpflichtige des Miliz- und Reservestandes bei der Übernahme oder Rückgabe von Bekleidungs- und Ausrüstungsgegenständen anzuwenden.
+- 3. die Abgeltung der Zeitversäumnis für die Zeit, die infolge der Verpflichtung zur Übergabe oder Rückübernahme des Leistungsgegenstandes vom Verlassen des Hauptwohnsitzes oder der Arbeitsstelle bis zur Rückkehr dorthin aufgewendet werden muss.
+(3) Auf die Fahrtkosten nach Abs. 2 Z 1 ist § 7 des Heeresgebührengesetzes 2001 (HGG 2001), BGBl. I Nr. 31, über die Fahrtkostenvergütung für Wehrpflichtige des Miliz- und Reservestandes bei der Übernahme oder Rückgabe von Bekleidungs- und Ausrüstungsgegenständen anzuwenden.
 (4) Hinsichtlich der Höhe der Abgeltung nach Abs. 2 Z 3 sind die §§ 18 und 64 des Gebührenanspruchsgesetzes 1975 (GebAG 1975), BGBl. Nr. 136, über die Entschädigung der Zeitversäumnis von Zeugen anzuwenden.
 (5) Die Kosten nach Abs. 2 Z 2 und 3 sind bis zum Ende des Kalendermonates, der dem Entstehen der Kosten folgt, bei der für die Übernahme oder Rückstellung des Leistungsgegenstandes zuständigen militärischen Dienststelle nachzuweisen. Wird dieser Nachweis nicht fristgerecht erbracht, so erlischt der Anspruch auf Kostenersatz.
 (6) Gegen die Versäumung von Nachweisfristen betreffend die Kosten nach Abs. 1 ist eine Wiedereinsetzung in den vorigen Stand im Sinne des § 71 AVG zulässig.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40010969","since":"2001-07-01"} -->
+<!-- {"label":"§ 48","id":"NOR40033186","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **3. Abschnitt**
 **Verfahren**
 **Entschädigung für eine Befugnisausübung**
 § 48. (1) Eine Entschädigung nach § 43 ist dem Grunde und der Höhe nach in einer schriftlichen Vereinbarung mit dem Anspruchsberechtigten zu bestimmen. Sofern eine derartige Vereinbarung nicht zustande kommt, ist die Entschädigung gerichtlich festzusetzen.
 (2) Der Entschädigungswerber hat das nach § 3 AVG örtlich zuständige Militärkommando schriftlich aufzufordern, mit ihm binnen drei Monaten nach Einlangen dieser Aufforderung eine Vereinbarung über die Entschädigung zu schließen. Das Militärkommando hat hievon den Bundesminister für Landesverteidigung und die Finanzprokuratur zu verständigen. Macht der Betroffene bei dieser Aufforderung auch Amtshaftungsansprüche geltend, so gilt diese Verständigung als Aufforderung nach dem Amtshaftungsgesetz. Die Dreimonatsfrist nach § 8 Abs. 1 des Amtshaftungsgesetzes beginnt mit dem Einlangen der Verständigung bei der Finanzprokuratur zu laufen.
-(3) Werden Entschädigungsansprüche nach § 43 im Amtshaftungsweg unmittelbar bei der Finanzprokuratur geltend gemacht, so hat sie hievon den Bundesminister für Landesverteidigung und das Militärkommando nach Abs. 2 zu verständigen. Das Militärkommando hat, sofern ihm nicht bereits eine Aufforderung nach Abs. 1 vorliegt, den Entschädigungswerber auf die Möglichkeit einer solchen Aufforderung hinzuweisen. Wird in einem solchen Fall diese Aufforderung binnen zwei Wochen nach diesem Hinweis geltend gemacht, so gilt sie als am Tag des Einlangens der Verständigung der Finanzprokuratur beim Militärkommando eingebracht.
+(3) Werden Entschädigungsansprüche nach § 43 im Amtshaftungsweg unmittelbar bei der Finanzprokuratur geltend gemacht, so hat sie hievon den Bundesminister für Landesverteidigung und das Militärkommando nach Abs. 2 zu verständigen. Das Militärkommando hat, sofern ihm nicht bereits eine Aufforderung nach Abs. 2 vorliegt, den Entschädigungswerber auf die Möglichkeit einer solchen Aufforderung hinzuweisen. Wird in einem solchen Fall diese Aufforderung binnen zwei Wochen nach diesem Hinweis geltend gemacht, so gilt sie als am Tag des Einlangens der Verständigung der Finanzprokuratur beim Militärkommando eingebracht.
 (4) Auf das gerichtliche Verfahren sind § 9, § 10, § 12 Abs. 1, § 13 und § 14 des Amtshaftungsgesetzes mit der Maßgabe anzuwenden, dass sich die örtliche Zuständigkeit nach dem Ort der Befugnisausübung richtet. Wird während eines anhängigen Gerichtsverfahrens eine Vereinbarung nach Abs. 1 rechtswirksam abgeschlossen, so hat dies die Wirkung eines gerichtlichen Vergleiches über den zugrunde liegenden Entschädigungsanspruch.
 (5) Wurde hinsichtlich einer Entschädigung nach § 43 auch ein Anspruch nach dem Amtshaftungsgesetz geltend gemacht, so steht dies dem Abschluss einer Vereinbarung nach Abs. 1 nicht entgegen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40010970","since":"2001-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR40033188","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Rückersatz wegen Versicherungsleistung**
-§ 49. (1) Der Rückersatz an den Bund nach § 45 Abs. 3 auf Grund einer Versicherungsleistung ist vom Heeresgebührenamt mit Bescheid zu fordern. Dabei ist eine angemessene Leistungsfrist festzusetzen. Auf Antrag des Verpflichteten ist nach Maßgabe berücksichtigungswürdiger Gründe eine Ratenzahlung zu bewilligen.
+§ 49. (1) Der Rückersatz an den Bund nach § 45 Abs. 3 auf Grund einer Versicherungsleistung ist vom Heerespersonalamt mit Bescheid zu fordern. Dabei ist eine angemessene Leistungsfrist festzusetzen. Auf Antrag des Verpflichteten ist nach Maßgabe berücksichtigungswürdiger Gründe eine Ratenzahlung zu bewilligen.
 (2) Eine Berufung gegen Bescheide nach Abs. 1 sowie eine Anfechtung solcher Bescheide beim Verfassungsgerichtshof oder Verwaltungsgerichtshof ist unzulässig.
 (3) Der zum Rückersatz Verpflichtete darf den Bund innerhalb von vier Wochen nach Erlassung des Bescheides auf teilweise oder vollständige Unzulässigkeit der Rückforderung klagen, soweit er darauf nicht nach dieser Erlassung verzichtet hat. Der Bescheid tritt durch eine solche Klage im Umfang des Klagebegehrens außer Kraft.
 (4) Zur Entscheidung über die Klage ist das nach § 48 Abs. 4 zuständige Landesgericht berufen. Die Klage kann nicht zurückgenommen werden, doch kann der Rechtsstreit im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden. Die Beweislast für das Vorliegen der Voraussetzungen für den Rückersatz trifft den Bund.
 (5) Wird die Klage auf Grund des Bestehens einer Rückersatzpflicht abgewiesen, so ist dem Kläger in dieser Entscheidung der Rückersatz an den Bund aufzuerlegen. Dabei ist eine angemessene Leistungsfrist festzusetzen. Eine Anordnung von Ratenzahlungen ist zulässig. Eine Anfechtung der gerichtlichen Entscheidung hinsichtlich der Leistungsfrist oder der Ratenanordnung ist nicht zulässig.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40010971","since":"2001-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR40033190","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Entschädigung für eine Inanspruchnahme von Leistungen**
 § 50. (1) Eine Entschädigung nach § 46 ist dem Grunde und der Höhe nach in einer schriftlichen Vereinbarung mit dem Anspruchsberechtigten zu bestimmen. Sofern eine derartige Vereinbarung nicht zustande kommt, ist die Entschädigung gerichtlich festzustellen.
 (2) Der Entschädigungswerber hat das nach § 3 AVG örtlich zuständige Militärkommando schriftlich aufzufordern, mit ihm binnen drei Monaten nach Einlangen dieser Aufforderung eine Vereinbarung über die Entschädigung zu schließen. Nach Ablauf dieser Frist darf er einen Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbringen.
-(3) Auf das gerichtliche Entschädigungsverfahren sind § 24, § 25 Abs. 1 bis 3 und 5, § 28, § 29 Abs. 1 und 3, § 30, § 31 sowie § 44 des Eisenbahnenteignungsgesetzes, BGBl. Nr. 71/1954, anzuwenden.
+(3) Auf das gerichtliche Entschädigungsverfahren sind § 24, § 25 Abs. 1 bis 3 und 5, § 28, § 29 Abs. 1 und 3, § 30, § 31 sowie § 44 des Eisenbahnenteignungsgesetzes (EisenbEntG 1954), BGBl. Nr. 71/1954„ anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40010972","since":"2001-07-01"} -->
+<!-- {"label":"§ 51","id":"NOR40033192","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Verjährung von Entschädigungsansprüchen**
 § 51. (1) Entschädigungsansprüche nach den §§ 43 und 46 verjähren, sofern die Ansprüche nicht vorher gerichtlich geltend gemacht wurden, drei Jahre nach Ablauf des Tages, an dem der Schaden oder Vermögensnachteil oder Verdienstausfall dem Anspruchsberechtigten bekanntgeworden ist, jedenfalls aber zehn Jahre nach Entstehen des anspruchsbegründenden Umstandes. In den Ablauf dieser Fristen sind nicht einzurechnen
 - 1. die Dreimonatsfrist nach § 48 Abs. 2 und § 50 Abs. 2 für den Abschluss der Vereinbarung und
 - 2. die Zeit einer Handlungsunfähigkeit des Anspruchsberechtigten, solange er keinen gesetzlichen Vertreter hat.
 (2) Rückersatzansprüche des Bundes gegen seine Organe nach § 44 Abs. 2 verjähren sechs Monate nach Ablauf des Tages, an dem die Entschädigung rechtskräftig bestimmt oder festgesetzt worden ist. § 1497 des Allgemeinen bürgerlichen Gesetzbuches über die Unterbrechung der Verjährung ist anzuwenden.
-(3) Rückersatzansprüche des Bundes nach § 45 Abs. 3 auf Grund einer Versicherungsleistung verjähren drei Jahre nach Ablauf des Tages, an dem das Heeresgebührenamt von der Versicherungsleistung Kenntnis erlangt hat, jedenfalls aber zehn Jahre nach Rechtskraft der Vereinbarung oder gerichtlichen Entscheidung betreffend die Entschädigung, sofern nicht vorher Rückersatz gefordert worden ist.
+(3) Rückersatzansprüche des Bundes nach § 45 Abs. 3 auf Grund einer Versicherungsleistung verjähren drei Jahre nach Ablauf des Tages, an dem das Heerespersonalamt von der Versicherungsleistung Kenntnis erlangt hat, jedenfalls aber zehn Jahre nach Rechtskraft der Vereinbarung oder gerichtlichen Entscheidung betreffend die Entschädigung, sofern nicht vorher Rückersatz gefordert worden ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40010973","since":"2001-07-01"} -->
+<!-- {"label":"§ 52","id":"NOR40033194","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Auszahlung der Entschädigungen**
-§ 52. (1) Eine Entschädigung nach den §§ 43 und 46 ist, sofern nicht ausdrücklich anderes bestimmt wurde, vom Heeresgebührenamt innerhalb von zwei Wochen nach Rechtskraft der Vereinbarung oder gerichtlichen Entscheidung auszuzahlen.
+§ 52. (1) Eine Entschädigung nach den §§ 43 und 46 ist, sofern nicht ausdrücklich anderes bestimmt wurde, vom Heerespersonalamt innerhalb von zwei Wochen nach Rechtskraft der Vereinbarung oder gerichtlichen Entscheidung auszuzahlen.
 (2) Eine Entschädigung nach § 46 Abs. 1 Z 2 ist bei wiederkehrenden vermögensrechtlichen Nachteilen in monatlichen Teilbeträgen jeweils im nachhinein zu zahlen. Gebührt diese Entschädigung nur für Teile von Monaten, so ist nur der entsprechende Teil des monatlichen Teilbetrages zu zahlen. Die bis zur Rechtskraft der Vereinbarung oder gerichtlichen Entscheidung gebührenden Teilbeträge sind innerhalb von zwei Wochen nach dem jeweiligen Eintritt der Rechtskraft zu zahlen.
 (3) Wird dem Anspruchsberechtigten die Entschädigung nicht spätestens an dem nach den Abs. 1 und 2 maßgeblichen Tag ausbezahlt, so gebühren ihm ab diesem Tag die gesetzlichen Verzugszinsen.
 (4) Eine Entschädigung nach § 46 Abs. 1 Z 4 ist jedenfalls durch Gerichtserlag zu leisten, sofern
 - 1. aus der Niederschrift bei der Übergabe nach § 38 Abs. 5 ersichtlich ist, dass dritten Personen dingliche Rechte am Leistungsgegenstand zustehen, oder
 - 2. der zuständigen Anforderungsbehörde auf andere Weise das Bestehen solcher Rechte bekannt wird.
 Hinsichtlich dieser dinglichen Rechte tritt die Entschädigung an die Stelle des Leistungsgegenstandes.
-(5) Ein Kostenersatz nach § 47 ist vom Heeresgebührenamt auszuzahlen spätestens acht Wochen
+(5) Ein Kostenersatz nach § 47 ist vom Heerespersonalamt auszuzahlen spätestens acht Wochen
 - 1. nach dem Entstehen der Kosten oder,
 - 2. sofern ein Nachweis erforderlich ist, nach dessen Vorlage.
 
@@ -777,11 +778,11 @@ Hinsichtlich dieser dinglichen Rechte tritt die Entschädigung an die Stelle des
 § 53. Jedermann hat Anspruch darauf, dass ihm gegenüber die in diesem Bundesgesetz vorgesehenen militärischen Maßnahmen nur in den Fällen und der Art gesetzt werden, die gesetzlich vorgesehen sind.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40010975","since":"2001-07-01"} -->
+<!-- {"label":"§ 54","id":"NOR40033195","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 Beschwerden wegen behaupteter Verletzung subjektiver Rechte
 § 54. (1) Die unabhängigen Verwaltungssenate erkennen nach Art. 129a Abs. 1 Z 2 B-VG über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer, nach den Bestimmungen dieses Bundesgesetzes ausgeübter Befehls- und Zwangsgewalt in ihren Rechten verletzt worden zu sein.
-(2) Darüber hinaus erkennen die unabhängigen Verwaltungssenate über Beschwerden von Personen, die behaupten, auf andere Weise durch die Besorgung von Aufgaben der militärischen Landesverteidigung in ihren Rechten verletzt worden zu sein, sofern diese Verletzung nicht in Bescheidform erfolgt ist. Diese Beschwerdemöglichkeit besteht nicht für Personen, die in einer solchen Angelegenheit bei der Bundesheer-Beschwerdekommission eine Beschwerde nach § 6 WG erheben können.
+(2) Darüber hinaus erkennen die unabhängigen Verwaltungssenate über Beschwerden von Personen, die behaupten, auf andere Weise durch die Besorgung von Aufgaben der militärischen Landesverteidigung in ihren Rechten verletzt worden zu sein, sofern diese Verletzung nicht in Bescheidform erfolgt ist. Diese Beschwerdemöglichkeit besteht nicht für Personen, die in einer solchen Angelegenheit bei der Bundesheer-Beschwerdekommission eine Beschwerde nach § 4 WG 2001 erheben können.
 (3) Beschwerden nach Abs. 1, die sich gegen einen auf dieses Bundesgesetz gestützten Entzug der persönlichen Freiheit richten, können während der Dauer der Anhaltung bei der diese Maßnahme durchführenden militärischen Dienststelle eingebracht werden. Diese Dienststelle hat die Beschwerde unverzüglich dem unabhängigen Verwaltungssenat zuzuleiten.
 (4) Über Beschwerden nach den Abs. 1 und 2 entscheidet der unabhängige Verwaltungssenat durch eines seiner Mitglieder. Die §§ 67c bis 67g sowie § 79a AVG über die besonderen Bestimmungen für das Verfahren vor den unabhängigen Verwaltungssenaten sind anzuwenden.
 (5) Ist für die Entscheidung des unabhängigen Verwaltungssenates nach Abs. 2 die Frage der Rechtmäßigkeit einer Datenverwendung maßgeblich, so hat diese Behörde, außer bei Gefahr im Verzug,
@@ -857,7 +858,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 § 60. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt ist, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40033196","since":"2002-07-17","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 61","id":"NOR40033197","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **In- und Außerkrafttreten**
 § 61. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 61 Abs. 4, mit 1. Juli 2001 in Kraft.
