@@ -383,25 +383,84 @@ language_status: "official"
 (5) Rückständige Programmentgelte können zugunsten des Österreichischen Rundfunks von dem mit der Einbringung der Rundfunkgebühren beauftragten Rechtsträger in gleicher Weise wie rückständige Rundfunkgebühren im Verwaltungsweg hereingebracht werden.
 (6) Das Tarifwerk des Werbefunks sowie die Höhe der Programmentgelte sind im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR12010901","since":"1984-09-29"} -->
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40019605","since":"2001-08-01"} -->
 
-§ 21 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+**Stiftungsrat**
+§ 20a. (1) Die Mitglieder des Stiftungsrates werden nach Maßgabe der nachfolgenden Bestimmungen bestellt:
+- 1. Sechs Mitglieder, die von der Bundesregierung unter Berücksichtigung des Stärkeverhältnisses der politischen Parteien im Nationalrat unter Bedachtnahme auf deren Vorschläge bestellt werden, wobei jede im Hauptausschuss des Nationalrates vertretene Partei durch mindestens ein Mitglied im Stiftungsrat vertreten sein muss;
+- 2. neun Mitglieder bestellen die Länder, wobei jedem Land das Recht auf Bestellung eines Mitgliedes zukommt;
+- 3. neun Mitglieder bestellt die Bundesregierung;
+- 4. sechs Mitglieder bestellt der Publikumsrat;
+- 5. fünf Mitglieder werden unter Anwendung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Zentralbetriebsrat bestellt.
+Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass diese
+- 1. die persönliche und fachliche Eignung durch eine entsprechende Vorbildung oder einschlägige Berufserfahrung in den vom Stiftungsrat zu besorgenden Angelegenheiten aufweisen und
+- 2. über Kenntnisse des österreichischen und internationalen Medienmarktes verfügen oder sich auf Grund ihrer bisherigen Tätigkeit im Bereich der Wirtschaft, Wissenschaft, Kunst oder Bildung hohes Ansehen erworben haben.
+(2) Die Mitglieder des Stiftungsrates haben dieselbe Sorgfaltspflicht und Verantwortlichkeit wie Aufsichtsratsmitglieder einer Aktiengesellschaft. Über Ansprüche gegen Mitglieder des Stiftungsrates entscheiden die ordentlichen Gerichte nach den Bestimmungen der Zivilprozessordnung.
+(3) Zum Mitglied des Stiftungsrats dürfen nicht bestellt werden:
+- 1. Personen, die in einem Arbeitsverhältnis zum Österreichischen Rundfunk stehen; dieser Ausschlussgrund gilt nicht für die gemäß Abs. 1 Z 5 bestellten Mitglieder;
+- 2. Personen, die in einem Arbeitsverhältnis zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 HGB verbundenen Unternehmen stehen;
+- 3. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind; dieser Ausschlussgrund gilt nicht für die gemäß Abs. 1 Z 4 bestellten Mitglieder;
+- 4. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
+- 5. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers, ferner Personen die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben;
+- 6. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
+- 7. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
+- 8. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
+- 9. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in § 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
+- 10. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundeskommunikationssenates sowie Angestellte der RTR-GmbH.
+(4) Die Funktionsperiode des Stiftungsrates dauert vier Jahre vom Tag seines ersten Zusammentretens an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neu bestellte Stiftungsrat zusammentritt. Während einer Funktionsperiode können die von der Bundesregierung bestellten Mitglieder nur dann vorzeitig abberufen werden, wenn der Bundespräsident eine neue Bundesregierung bestellt hat, ein von einem Land bestelltes Mitglied nur dann, wenn der Landtag eine neue Landesregierung gewählt hat und die von Publikumsrat und Zentralbetriebsrat bestellten Mitglieder nur dann, wenn diese sich neu konstituiert haben. Im Fall des vorzeitigen Ausscheidens ist unverzüglich ein neues Mitglied für den Rest der Funktionsperiode zu bestellen. Hat ein Mitglied des Stiftungsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied ein Ausschlussgrund gemäß Abs. 3 nachträglich ein, so hat dies nach seiner Anhörung der Stiftungsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist ein neues Mitglied für den Rest der Funktionsperiode zu bestellen.
+(5) Wenn die zur Bestellung von Mitgliedern des Stiftungsrates berechtigten Organe gemäß Abs. 1 von diesem Recht keinen Gebrauch machen und keine Mitglieder bestellen, so bleiben bei einer Feststellung der Beschlussfähigkeit des Stiftungsrates gemäß Abs. 6 die nicht bestellten Mitglieder außer Betracht.
+(6) Der Stiftungsrat gibt sich seine Geschäftsordnung selbst. Er wählt aus seiner Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter. Die Sitzungen des Stiftungsrates werden von seinem Vorsitzenden, im Verhinderungsfall von dessen Stellvertreter einberufen; der Vorsitzende ist zur unverzüglichen Einberufung des Stiftungsrates verpflichtet, wenn dies von einem Drittel seiner Mitglieder oder vom Generaldirektor schriftlich unter Beifügung des Entwurfes einer Tagesordnung verlangt wird. Er ist bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlussfähig. Er fasst seine Beschlüsse in offener Abstimmung und – mit Ausnahme der Beschlüsse gemäß § 22 Abs. 5 und § 41 Abs. 1 – mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende stimmt mit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden, im Verhinderungsfall die Stimme seines Stellvertreters. Bei Beschlüssen gemäß § 31 Abs. 1 und 2 sind die vom Zentralbetriebsrat bestellten Mitglieder des Stiftungsrates nicht stimmberechtigt und bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen.
+(7) Der Stiftungsrat kann aus seiner Mitte zur Vorbereitung der Beschlussfassung für bestimmte Angelegenheiten und zur Überwachung der Geschäftsführung Ausschüsse bilden. Jeder Ausschuss hat aus mindestens fünf Mitgliedern zu bestehen.
+(8) Der Generaldirektor und der Vorsitzende des Publikumsrates oder sein Vertreter haben das Recht, an den Sitzungen des Stiftungsrates mit beratender Stimme teilzunehmen. Den Sitzungen des Stiftungsrates und seiner Ausschüsse, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses befassen, sind jedenfalls die Mitglieder der Prüfungskommission beizuziehen.
+(9) Für die Dauer einer Sitzung kann sich im Falle der Verhinderung ein Mitglied des Stiftungsrates durch ein anderes Mitglied in allen seinen Rechten vertreten lassen. Das verhinderte Mitglied hat eine solche Vertretung dem Vorsitzenden des Stiftungsrates schriftlich mitzuteilen. Ein derart vertretenes Mitglied ist bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
+(10) Wenn der Stiftungsrat drei Monate nach Ausschreibung der Funktion des Generaldirektors (§ 27 Abs. 1) keinen Generaldirektor bestellt, ein Monat nach vorzeitiger Vakanz der Funktion des Generaldirektors keine geeignete Person mit der vorläufigen Führung der Geschäfte des Generaldirektors betraut (§ 22 Abs. 1) oder in einer Angelegenheit des § 21 Abs. 1 Z 3 bis 15 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies vom Bundeskommunikationssenat unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt der Bundeskommunikationssenat die Auflösung des Stiftungsrates fest. In diesem Fall sind die Mitglieder des Stiftungsrates unverzüglich neu zu bestellen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40019607","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+
+**Aufgaben des Stiftungsrates**
+§ 21. (1) Dem Stiftungsrat obliegt, abgesehen von den sonstigen ihm durch dieses Bundesgesetz übertragenen Aufgaben,
+- 1. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 2. die Bestellung und Abberufung des Generaldirektors;
+- 3. die Festlegung der Zahl der Direktoren sowie der Geschäftsverteilung gemäß § 24 Abs. 2;
+- 4. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 5. die Bestellung und Abberufung der Direktoren und Landesdirektoren auf Vorschlag des Generaldirektors;
+- 6. bis 15. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(2) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(4) (Anm.: tritt mit 1. 1. 2002 in Kraft)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12010902","since":"1984-09-29"} -->
+<!-- {"label":"§ 22","id":"NOR40019609","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
-§ 22 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+**Generaldirektor**
+§ 22. (1) Der Generaldirektor wird vom Stiftungsrat für die Dauer von fünf Jahren bestellt.
+(2) Zur Erstattung von Vorschlägen für die Geschäftsverteilung (§ 24 Abs. 2), zur Ausschreibung der Posten der Direktoren und Landesdirektoren (§ 23 Abs. 2 Z 2) sowie zur Erstattung von Vorschlägen für die Bestellung von Direktoren und Landesdirektoren (§ 23 Abs. 2 Z 3) ist der gewählte Generaldirektor bereits vor Beginn seiner Funktionsperiode berufen.
+(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(4) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(5) (Anm.: tritt mit 1. 1. 2002 in Kraft)
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12010903","since":"1984-09-29"} -->
+<!-- {"label":"§ 23","id":"NOR40019611","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
-§ 23 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+Aufgaben des Generaldirektors
+§ 23. (1) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(2) Dem Generaldirektor obliegt insbesondere
+- 1. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 2. die Ausschreibung der Posten von Direktoren und Landesdirektoren;
+- 3. die Erstattung von Vorschlägen für die Bestellung und Abberufung von Direktoren und Landesdirektoren, bei Letzteren nach Einholung einer Stellungnahme des betreffenden Landes;
+- 4. bis 9. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 10. die Erstattung von Vorschlägen zur Geschäftsverteilung gemäß § 24 Abs. 2.
+(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12010904","since":"1984-09-29"} -->
+<!-- {"label":"§ 24","id":"NOR40019613","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
-§ 24 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+**Direktoren und Landesdirektoren**
+§ 24. (1) Die Direktoren und Landesdirektoren werden vom Stiftungsrat auf Vorschlag des Generaldirektors für die Dauer dessen Funktionsperiode bestellt. Wird die Funktion eines Direktors oder Landesdirektors vor Ablauf der Funktionsperiode vakant, so ist eine Nachbestellung nur für den Rest dieser Funktionsperiode vorzunehmen. Bestellt der Stiftungsrat innerhalb von sechs Wochen nach Erstattung von Vorschlägen des Generaldirektors keine Direktoren oder Landesdirektoren, so hat der Generaldirektor nach Ablauf dieser Frist dem Stiftungsrat unverzüglich einen neuen Vorschlag vorzulegen.
+(2) Es sind mindestens vier und höchstens sechs Direktoren zu bestellen, deren Geschäftsbereich vom Stiftungsrat auf Vorschlag des Generaldirektors (§ 23 Abs. 2 Z 3) festgelegt wird.
+(3) Für jedes Landesstudio ist ein Landesdirektor zu bestellen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40017302","since":"2001-04-01","amended_by":"BGBl. I Nr. 32/2001"} -->
@@ -409,6 +468,26 @@ language_status: "official"
 **ABSCHNITT V**
 **Rechtliche und finanzielle Kontrolle**
 § 25. Die Aufsicht des Bundes über den Österreichischen Rundfunk beschränkt sich auf eine Aufsicht nach Maßgabe dieses Bundesgesetzes, unbeschadet der Prüfung durch den Rechnungshof. Die Rechtsaufsicht obliegt dem Bundeskommunikationssenat, der über behauptete Verletzungen von Bestimmungen dieses Bundesgesetzes zu entscheiden hat. Ferner entscheidet der Bundeskommunikationssenat über Einsprüche gemäß § 18 Abs. 6.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40019615","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+
+**Qualifikation**
+§ 26. (1) Personen, die im Österreichischen Rundfunk die Funktion des Generaldirektors, eines Direktors, eines Landesdirektors oder eines leitenden Angestellten ausüben, müssen folgende Voraussetzungen erfüllen:
+- 1. sie müssen voll geschäftsfähige Personen sein;
+- 2. sie müssen eine entsprechende Vorbildung oder eine fünfjährige einschlägige oder verwandte Berufserfahrung nachweisen können.
+(2) Mit den Funktionen des Generaldirektors, eines Direktors oder eines Landesdirektors dürfen Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers, ferner Personen, die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben, nicht betraut werden.
+Mit den Funktionen des Generaldirektors, eines Direktors oder eines Landesdirektors dürfen ferner
+- 1. Personen, die in einem Arbeitsverhältnis zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 HGB verbundenen Unternehmens stehen;
+- 2. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind;
+- 3. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
+- 4. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
+- 5. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
+- 6. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
+- 7. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
+- 8. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundeskommunikationssenates sowie Angestellte der RTR-GmbH
+nicht betraut werden.
+(3) Für die im Abs. 1 genannten Personen gilt § 79 AktG sinngemäß. Ferner dürfen sie ohne Genehmigung des Stiftungsrates keinen Nebenerwerb und kein Aufsichtsratsmandat ausüben.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40017303","since":"2001-04-01","amended_by":"BGBl. I Nr. 32/2001"} -->
@@ -429,6 +508,37 @@ language_status: "official"
 (4) Beschwerden sind innerhalb von sechs Wochen, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen. Offensichtlich unbegründete Beschwerden sind ohne weiteres Verfahren zurückzuweisen.
 (5) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung des Bundeskommunikationssenates hat er diesem die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR40019617","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+
+**Publikumsrat**
+§ 28. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks ein Publikumsrat einzurichten, der aus 35 Mitgliedern besteht.
+(2) Dem Publikumsrat dürfen nicht angehören:
+- 1. Personen, die in einem Arbeitsverhältnis zum Österreichischen Rundfunk oder zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 HGB verbundenen Unternehmens stehen;
+- 2. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind; dieser Ausschlussgrund gilt nicht für die vom Publikumsrat bestellten Mitglieder des Stiftungsrates;
+- 3. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
+- 4. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers, ferner Personen, die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben;
+- 5. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
+- 6. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
+- 7. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
+- 8. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
+- 9. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundeskommunikationssenates sowie Angestellte der RTR-GmbH.
+(3) Der Publikumsrat ist wie folgt zu bestellen:
+- 1. die Wirtschaftskammer Österreich, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs, die Bundesarbeitskammer und der Österreichische Gewerkschaftsbund bestellen je ein Mitglied;
+- 2. die Kammern der freien Berufe bestellen gemeinsam ein Mitglied;
+- 3. die römisch-katholische Kirche bestellt ein Mitglied;
+- 4. die evangelische Kirche bestellt ein Mitglied;
+- 5. die Rechtsträger der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (BGBl. Nr. 369/1984) bestellen je ein Mitglied;
+- 6. die Akademie der Wissenschaften bestellt ein Mitglied.
+(4) Der Bundeskanzler hat für die weiteren Mitglieder Vorschläge von Einrichtungen bzw. Organisationen, die für die nachstehenden Bereiche bzw. Gruppen repräsentativ sind, einzuholen: die Hochschulen, die Bildung, die Kunst, der Sport, die Jugend, die Schüler, die älteren Menschen, die behinderten Menschen, die Eltern bzw. Familien, die Volksgruppen, die Touristik, die Kraftfahrer, die Konsumenten und der Umweltschutz.
+(5) Der Bundeskanzler hat die in Frage kommenden Einrichtungen und Organisationen gemäß Abs. 4 durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ zur Erstattung von Dreier-Vorschlägen einzuladen und die eingelangten Vorschläge öffentlich bekannt zu machen.
+(6) Sechs Mitglieder werden mittels Wahl durch die Rundfunkteilnehmer (§ 2 Rundfunkgebührengesetz, BGBl. I Nr. 159/1999) nach Maßgabe der folgenden Absätze ermittelt. Wahlberechtigt sind nur natürliche Personen.
+(7) Zur Wahl stehen dabei die gemäß Abs. 5 von den jeweiligen Einrichtungen und Organisationen zu den Bereichen Bildung, Jugend, ältere Menschen, Eltern bzw. Familien, Sport und Konsumenten vorgeschlagenen Personen.
+(8) Die Namen und Funktionen der betreffenden Personen sowie die Institution, die den Vorschlag erstattet hat, sind vom Bundeskanzler im „Amtsblatt zur Wiener Zeitung“ bekannt zu machen. Gleichzeitig hat der Österreichische Rundfunk durch geeignete Maßnahmen – allenfalls mittels einer Fernsehsendung in einem der Programme nach § 3 Abs. 1 Z 2 – die Rundfunkteilnehmer über die zur Wahl stehenden Personen und den Wahlmodus zu informieren.
+(9) Der Österreichische Rundfunk hat im Rahmen der technischen Möglichkeiten und der wirtschaftlichen Tragbarkeit dafür Sorge zu tragen, dass jeder Rundfunkteilnehmer durch Stimmabgabe über Telefon, Telefax, Internet oder andere technisch vergleichbare Einrichtungen jeweils sechs Personen (eine für jeden Bereich) aus den zur Wahl stehenden Kandidaten auswählen kann. Dazu hat er eine Frist von einer Woche einzuräumen. Nach dieser Frist eingelangte Stimmen sind nicht zu berücksichtigen. Stichtag für die Feststellung der Wahlberechtigung ist jeweils der dem Beginn der Wahlfrist vorvorangegangene Monatserste. Der Österreichische Rundfunk hat dafür zu sorgen, dass die bei der Stimmabgabe übermittelten Daten zu keinem anderen Zweck als zur Ermittlung und Überprüfung (Feststellung der Identität des Wahlberechtigten) des Wahlergebnisses verwendet werden. Zur Ermittlung und Überprüfung des Wahlergebnisses hat die Gebühreninkasso Service GmbH nur die Daten über die Teilnehmernummern, Vor- und Zunamen und Geburtsdatum der Rundfunkteilnehmer dem Österreichischen Rundfunk zur Verfügung zu stellen. Der Österreichische Rundfunk hat die Rundfunkteilnehmer in geeigneter Weise darauf hinzuweisen, dass und inwieweit die bei der Stimmabgabe übermittelten Daten verwendet werden und insbesondere, dass die Stimmabgabe nicht anonym erfolgt. Es ist darauf zu achten, dass eine Person nicht mehr als einmal von ihrem Stimmrecht Gebrauch macht. Ein Stimmrecht kommt einem Rundfunkteilnehmer ungeachtet der Anzahl der von ihm betriebenen Rundfunkempfangseinrichtungen nur einmal zu. Der Österreichische Rundfunk hat überdies alle Vorkehrungen gegen Missbrauch der betreffenden Daten zu treffen. Die übermittelten Daten sind spätestens mit Ablauf von acht Monaten nach dem Ende der Frist zur Stimmabgabe zu löschen.
+(10) Nach Ablauf der Frist zur Stimmabgabe ist das Ergebnis der Wahl von einem Notar zu beurkunden und durch den Österreichischen Rundfunk dem Bundeskanzler unverzüglich mitzuteilen. Der Bundeskanzler hat sodann zu den jeweiligen Bereichen jene sechs Personen, die die meisten Stimmen erhalten haben, zu Mitgliedern des Publikumsrates zu bestellen und das Wahlergebnis durch Bekanntmachung im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
+(11) Der Bundeskanzler hat nach Bestellung der Mitglieder gemäß Abs. 10 siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40017304","since":"2001-04-01","amended_by":"BGBl. I Nr. 32/2001"} -->
 
@@ -446,6 +556,27 @@ language_status: "official"
 (2) Der Österreichische Rundfunk begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe in der Höhe von 500 000 S bis zu 800 000 S zu bestrafen, wenn er gegen die Bestimmung des § 3a verstößt.
 (3) Eine Verwaltungsübertretung gemäß Abs. 1 oder 2 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 (4) Verwaltungsstrafen gemäß Abs. 1 oder 2 sind durch den Bundeskommunikationssenat zu verhängen. Die Strafgelder fließen dem Bund zu.
+
+## § 29b
+<!-- {"label":"§ 29b","id":"NOR40019618","since":"2001-08-01"} -->
+
+**Funktionsdauer, Vorsitz und Beschlussfassung**
+§ 29b. (1) Die Funktionsperiode des Publikumsrates dauert vier Jahre vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Publikumsrat zusammentritt.
+(2) Der Publikumsrat gibt sich seine Geschäftsordnung selbst. Er wählt aus seiner Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter.
+(3) Der Publikumsrat ist vom Vorsitzenden, im Verhinderungsfall von seinem Stellvertreter wenigstens dreimal jährlich, ansonsten binnen 14 Tagen, wenn dies wenigstens ein Viertel seiner Mitglieder oder ein Viertel der Mitglieder des Stiftungsrates verlangt, zu einer Sitzung einzuberufen.
+(4) Der Publikumsrat fasst seine Beschlüsse bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit der einfachen Mehrheit der abgegebenen Stimmen. Für Beschlüsse gemäß § 41 Abs. 1 ist eine Zweidrittelmehrheit erforderlich. Die für den Stiftungsrat geltenden Bestimmungen zur Feststellung der Beschlussfähigkeit bei Nichtbestellung und über die Vertretung im Fall der Verhinderung bei einer Sitzung gelten sinngemäß.
+(5) Hat ein Mitglied des Publikumsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet, so hat die nach seiner Anhörung der Publikumsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist unverzüglich für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
+(6) Scheidet ein Mitglied des Publikumsrates vor Ablauf seiner Funktionsperiode aus seiner Funktion, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen. Scheidet ein gemäß § 28 Abs. 6 bis 10 oder Abs. 11 bestelltes Mitglied vorzeitig aus, so hat der Bundeskanzler die Einrichtungen bzw. Gruppen des vom ausgeschiedenen Mitglied vertretenen Bereiches zur Erstattung von Vorschlägen aufzufordern. Die Vorschläge sind ohne Verzug zu erstatten. Aus den eingelangten Vorschlägen hat der Bundeskanzler ein Mitglied zu bestellen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40019620","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+
+**Aufgaben des Publikumsrats**
+§ 30. (1) Dem Publikumsrat obliegt
+- 1. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 2. die Bestellung von sechs Mitgliedern des Stiftungsrates, wobei drei Mitglieder aus den auf Grund der Ergebnisse der Direktwahl bestellten sechs Mitgliedern des Publikumsrates stammen müssen und jedenfalls je ein Mitglied aus den Bereichen der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der Hochschulen und der Kunst zu bestellen ist;
+(Anm.: Z 3 bis 8 treten 1.1.2002 in Kraft)
+(Anm.: Abs. 2 bis 5 treten 1.1.2002 in Kraft)
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12010911","since":"1984-09-29"} -->
@@ -491,6 +622,30 @@ language_status: "official"
 § 36. (1) § 2a Abs. 2 bis 4, § 2b Abs. 1, § 2d, § 5, § 5b Abs. 1 und Abs. 5, § 5d Abs. 1 und 2, § 5g Abs. 2 und 3, § 5f (Anm.: von Novelle nicht betroffen), § 5h, § 8, § 12 Abs. 4, § 25 Abs. 4, § 27 Abs. 1, 3, 4 und 5, § 29 Abs. 6 (Anm.: von Novelle nicht betroffen), § 29a, § 30 Abs. 1, § 32 (Anm.: von Novelle nicht betroffen), §§ 33 bis 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/1999 treten mit 1. Jänner 1999 in Kraft.
 (2) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
 (2) Die Bestimmungen der § 2a Abs. 3, § 3a Abs. 3, § 5 Abs. 10, § 7 Abs. 8, § 16 Abs. 1, § 18 Abs. 6, § 19 Abs. 3, § 25, § 27 Abs. 1 und 5, § 29, § 29a Abs. 4, § 33 Abs. 3 und § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2001 treten mit 1. April 2001 in Kraft. Gleichzeitig treten § 26, § 28 und § 30 außer Kraft.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40019636","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+
+**11. Abschnitt**
+**Übergangs- und Schlussbestimmungen**
+**Umwandlung und bestehende Verträge**
+§ 44. (1) Der bisherige Wirtschaftskörper „Österreichischer Rundfunk“ wird in die gleichnamige Stiftung öffentlichen Rechts umgewandelt. Diese formwechselnde Umwandlung gilt mit Ablauf des 31. Dezember 2001 als vollzogen. Von diesem Zeitpunkt an besteht der Österreichische Rundfunk als Stiftung des öffentlichen Rechts weiter; die Identität der Rechtsperson bleibt gewahrt.
+(2) Die formwechselnde Umwandlung des Wirtschaftskörpers „Österreichischer Rundfunk“ in die gleichnamige Stiftung des öffentlichen Rechts ist vom Generalintendanten bis zum 15. Jänner 2002 zur Eintragung in das Firmenbuch anzumelden.
+(3) Der Generalintendant hat auf den Stichtag 31. Dezember 2001 eine Umwandlungsbilanz aufzustellen, die den §§ 189 bis 216 HGB entspricht. § 40 gilt sinngemäß.
+(4) Die Umwandlung des Wirtschaftskörpers „Österreichischer Rundfunk“ in eine Stiftung des öffentlichen Rechts ist von allen bundesgesetzlich geregelten Gebühren und Abgaben befreit. Die Gebühren- und Abgabenbefreiung gilt auch für Änderungen von auf die „Österreichischer Rundfunk GesmbH“ lautenden grundbücherlichen Eintragungen auf die Stiftung „Österreichischer Rundfunk“.
+(5) Vor der Kundmachung dieses Bundesgesetzes abgeschlossene Verträge über die Werbetätigkeit programmgestaltender oder journalistischer Mitarbeiter des Österreichischen Rundfunks, die regelmäßig sonstige Sendungen (§ 13 Abs. 3) in Hörfunk- und Fernsehprogrammen des Österreichischen Rundfunks moderieren, können bis zum 31. Dezember 2002 erfüllt werden und sind bis zu diesem Zeitpunkt aufzulösen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40019637","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+
+**Funktionsperiode der Organe**
+§ 45. (1) Die Funktionsperiode des bisherigen Kuratoriums und der bisherigen Hörer- und Sehervertretung des Österreichischen Rundfunks endet mit 31. Dezember 2001. Diese Organe führen die Geschäfte auch nach diesem Zeitpunkt bis zur Konstituierung des Stiftungsrates und des Publikumsrates gemäß diesem Bundesgesetz provisorisch weiter. Die Funktionsperiode der nach diesem Bundesgesetz einzurichtenden Organe beginnt frühestens mit 1. Jänner 2002, unbeschadet einer Bestellung, Wahl oder Konstituierung vor diesem Zeitpunkt.
+(2) Die Vorbereitung der für die Bestellung der Mitglieder des Stiftungsrates und des Publikumsrates notwendigen organisatorischen und personellen Maßnahmen, wie insbesondere die Aufforderung zur Bestellung von Mitgliedern, kann ab In-Kraft-Treten der Bestimmungen der §§ 20a, 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2 und 3, § 24, § 26, § 28, § 29b sowie § 30 Abs. 1 Z 2 erfolgen. Die vorbereitenden Maßnahmen hat der Bundeskanzler zu treffen. Soweit vorbereitende Maßnahmen zur Wahl der Mitglieder des Publikumsrates gemäß § 28 notwendig sind, sind diese vom Österreichischen Rundfunk zu treffen.
+(3) Die Mitglieder des Publikumsrates und des Stiftungsrates sind unverzüglich zu bestellen. In der konstituierenden Sitzung des Publikumsrates ist der Beschluss über die vom Publikumsrat zu bestellenden Mitglieder des Stiftungsrates zu fassen. Zu den konstituierenden Sitzungen hat für den Stiftungsrat der bisherige Vorsitzende des Kuratoriums, für den Publikumsrat der bisherige Vorsitzende der Hörer- und Sehervertretung und für alle weiteren Fälle der Neu-Konstituierung jeweils der bis dahin im Amt befindliche Vorsitzende des betreffenden Organs einzuberufen und bis zur Wahl eines Vorsitzenden den Vorsitz zu führen.
+(4) Die Ausschreibung des Postens des vom Stiftungsrat neu zu wählenden Generaldirektors im „Amtsblatt zur Wiener Zeitung“ hat durch den Vorsitzenden des Stiftungsrates unverzüglich zu erfolgen. Dabei ist eine Bewerbungsfrist von vier Wochen zu setzen.
+(5) Der Stiftungsrat hat unverzüglich einen Generaldirektor zu wählen und über die von diesem vorgelegten Vorschläge zur Geschäftsverteilung zu beschließen.
+(6) Der neu gewählte Generaldirektor hat mit Zustimmung des Stiftungsrates die Ausschreibung der Funktionen der Direktoren und der Landesdirektoren unverzüglich zu veranlassen. Dafür ist eine Bewerbungsfrist von vier Wochen zu setzen. Die Funktionen der bisherigen Direktoren, Intendanten (einschließlich jener des Intendanten des Auslandsdienstes) und Landesintendanten enden mit der Neubestellung von Direktoren und Landesdirektoren nach diesem Bundesgesetz.
+(7) Der bisherige Generalintendant führt die Geschäfte bis zum Beginn der Funktionsperiode des neu bestellten Generaldirektors.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
