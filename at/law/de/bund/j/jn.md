@@ -231,6 +231,17 @@ Gerichtsbezirk
 (1) Richterliche Amtshandlungen, welche außerhalb einer mündlichen Verhandlung oder außerhalb einer Sitzung vorzunehmen sind, ohne dass die Bedingungen für ein deshalb an ein anderes Gericht zu stellendes Ersuchen vorhanden wären, sind im Verfahren vor Gerichtshöfen einem beauftragten Richter zu übertragen.
 (2) Beschlüsse eines beauftragten Richters können, sofern im Gesetze nichts anderes bestimmt ist, von dem Gerichte, welches den Auftrag ertheilt hat, auf Antrag oder von amtswegen abgeändert werden. Vor der Entscheidung sind die zur Aufklärung des Sachverhaltes erforderlichen Erhebungen zu pflegen.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12020814","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
+
+**Rechtshilfe auf Ersuchen inländischer Gerichte.**
+**§. 37.**
+(1) Die im Geltungsgebiete dieses Gesetzes befindlichen Gerichte haben sich gegenseitig Rechtshilfe zu leisten.
+(2) Das Ersuchen um eine im Geltungsgebiete dieses Gesetzes zu gewährende Rechtshilfe ist, wenn nichts anderes bestimmt ist, an das Bezirksgericht zu stellen, in dessen Sprengel die Amtshandlung vorgenommen werden soll. Das Ersuchen um Vornahme solcher Amtshandlungen, die nur bei einem bestimmten Gerichte vorgenommen werden können, sind an das Gericht zu stellen, welches die Amtshandlung vorzunehmen hat.
+(3) Das Ersuchen ist abzulehnen, wenn der ersuchte Richter zu der betreffenden Handlung örtlich unzuständig ist.
+(4) Wird ein Rechtshilfeersuchen an ein unzuständiges Gericht gerichtet und ist diesem die Bestimmung des zuständigen Gerichtes möglich, so hat es das Ersuchen an dieses weiterzuleiten. Hiebei ist der Abs. 5 sinngemäß anzuwenden.
+(5) Wären in einer Gemeinde für mehrere Amtshandlungen in derselben Rechtssache verschiedene Bezirksgerichte zuständig, so hat alle Amtshandlungen dasjenige Bezirksgericht vorzunehmen, das das ersuchende Gericht auswählt; bei dieser Auswahl hat es nach den Grundsätzen des § 36 Abs. 1 vorzugehen.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12020815","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
