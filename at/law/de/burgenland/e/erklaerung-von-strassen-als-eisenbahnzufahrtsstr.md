@@ -13,9 +13,9 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010391","since":"1979-09-01","amended_by":"LGBl. Nr. 50/1979"} -->
+<!-- {"label":"§ 1","id":"LBG40010392","since":"1981-10-20","amended_by":"LGBl. Nr. 32/1981"} -->
 
-A. Im Bezirk Neusiedl am See
+**A. Im Bezirk Neusiedl am See**
 Bahnhöfe
 - 1. Bruck a.d. Leitha-Bruckneudorf:
 Von der Brucker Bundesstraße bei km. 6,5 bis zum westlichen Ende des Aufnahmegebäudes des Bahnhofes Bruck a.d. Leitha-Bruckneudorf, 135 Meter.
@@ -47,10 +47,9 @@ Von der bei km. 11,925 der Frauenkirchner Landesstraße beginnenden Ortsstraße 
 - 15. Wallern:
 Von der Frauenkirchner Landesstraße bei km. 17,768 bis zum Aufnahmsgebäude des Bahnhofes Wallern, 56 Meter.
 - 16. Pamhagen: Vom Glockenturm in der Gemeinde Pamhagen bis zum Magazinplatz des Bahnhofes Pamhagen, 905 Meter.
-B. Im Bezirk Eisenstadt
+**B. Im Bezirk Eisenstadt**
 Bahnhöfe
-- 1. Eisenstadt:
-Von der Wulkaprodersdorfer Landesstraße bis zum Magazinplatz des Bahnhofes Eisenstadt (Bahn-km. 6,616), 316 Meter
+- 1. (aufgelassen gem. der Verordnung LGBl. Nr. 32/1981)
 - 2. Schützen am Gebirge:
 Von der Eisenstädter Bundesstraße (Bahn-km. 13,663) bis zum Magazinsplatz des Bahnhofes Schützen am Gebirge, 55 Meter.
 - 3. Oggau:
@@ -70,9 +69,9 @@ Von der Neufelder Landesstraße bis zum Bahnhof Neufeld, 300 Meter.
 - 10. Müllendorf:
 Von der Zillingtaler Bezirksstraße km. 0,409 bis zum Bahnhofvorplatz, 6. Meter.
 - 11. Wulkaprodersdorf: Von der Mattersburger Bundesstraße bis zum Bahnhof Wulkaprodersdorf, 430 Meter.)
-C. Im Bezirk Mattersburg
+**C. Im Bezirk Mattersburg**
 (Tritt lt. LGBl. Nr. 50/1979 außer Kraft)
-D. Im Bezirk Oberullendorf
+**D. Im Bezirk Oberullendorf**
 Bahnhöfe
 - 1. Deutschkreutz:
 Von der Deutschkreutzer Bezirksstraße (Bahn-km. 9,440) bis zum Fuße der Güterschuppenrampenauffahrt des Bahnhofes Deutschkreutz (Bahn-km. 9,507), 80 Meter.
@@ -96,7 +95,7 @@ Von der Tatzmannsdorfer Bundesstraße, Günser Ast, bis zum Güterschuppen des B
 - 11. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 12. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 13. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
-E. Im Bezirk Oberwart.
+**E. Im Bezirk Oberwart.**
 Bahnhöfe
 - 1. Rechnitz
 Von der Rechnitzer Landesstraße bei km. 16,3 bis zum Bahnhofvorplatz, 60 Meter, um 75 m vom Bahnhofsvorplatz bis zum Güterschuppen am Bahnhofsgelände Rechnitz verlängert. Die Länge der Eisenbahnzufahrtsstraße Rechnitz beträgt 135 m.
@@ -115,13 +114,13 @@ Von der Neustifter Bezirksstraße II. Ordnung bei km. 50,15 bis zum Aufnahmsgeb�
 Von der Oberschützener Bezirksstraße, bei km. 2,6 bis 14 Meter vor der straßenseitigen Flucht des Aufnahmsgebäudes des Bahnhofes Oberschützen, 547 Meter.
 - 9. Bad Tatzmannsdorf:
 Von der Oberschützener Bezirksstraße bis km. 0,4 bis zum Bahnhofvorplatz, 60 Meter.
-F. Zum Bezirk Güssing.
+**F. Zum Bezirk Güssing.**
 Bahnhöfe
 - 1. Strem:
 Vom Ortsausgang bis zum Bahnhofvorplatz, 247 Meter.
 - 2. Urbersdorf:
 Von der Gemeinde Urbersdorf bis zum Bahnhofvorplatz, 76 Meter.
 - 3. (aufgehoben gem. der Verordnung LGBl. Nr. 7/1969)
-G. Im Bezirk Jennersdorf
+**G. Im Bezirk Jennersdorf**
 Bahnhof
 (aufgelassen gem. der Verordnung LGBl. Nr. 50/1979)
