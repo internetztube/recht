@@ -257,10 +257,10 @@ verwendet werden.
 (3) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Vorlage der dritten Ausfertigung des Begleitdokumentes in Fällen zulassen, in denen der mit einer derartigen Vorlage verbundene Verwaltungsaufwand außer Verhältnis zu den Vorteilen der Vorlage steht und der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12055322","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40014076","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verzicht auf die Sicherheitsleistung**
-§ 21. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 1 000 S nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Biersteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 16 Abs. 1 Z 2.
+§ 21. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 100 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Biersteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 16 Abs. 1 Z 2.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12055323","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
