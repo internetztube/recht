@@ -160,12 +160,6 @@ sonst dem Einzelrichter.
 **VI. Zusammensetzung und Abstimmung der Richterkollegien**
 § 17. Bei Entscheidungen in Strafsachen darf die Zahl der Stimmführer der Richterkollegien mit Einschluß des Vorsitzenden weder größer noch kleiner sein als sie in den §§ 12 bis 16 festgesetzt ist.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR12030312","since":"1975-12-31"} -->
-
-§ 18. Die Abteilungen (Senate) der Gerichtshöfe, die zu den in den §§ 10 Z. 2 und 3, 12, 15 und 16 bezeichneten Verhandlungen und Entscheidungen in Strafsachen, sei es allein oder im Vereine mit Schöffen, bestimmt sind, müssen, soweit sie aus Richtern als Stimmführern bestehen, am Anfang jedes Jahres von den Personalsenaten der Gerichtshöfe für das ganze Jahr bleibend zusammengesetzt werden; zugleich sind für jede dieser Gerichtsabteilungen die Ersatzmänner sowohl für die Vorsitzenden als auch für die Mitglieder und die Reihenfolge ihres Eintrittes bleibend zu bestimmen. Ist durch Veränderungen im Personalstand eines Gerichtshofes der Bestand einer oder mehrerer dieser (ständigen) Gerichtsabteilungen unmöglich geworden, so ist dem Personalsenat gestattet, die unerläßlichen Veränderungen in der Zusammensetzung dieser Abteilungen für den Rest des Jahres vorzunehmen.
-(BGBl. Nr. 423/1974, Art. I Z. 9)
-
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12030313","since":"1975-12-31"} -->
 
