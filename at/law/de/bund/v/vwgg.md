@@ -194,11 +194,13 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (5) Die einem Rechtsanwalt für das Verfahren vor dem Verwaltungsgerichtshof erteilte Vollmacht ermächtigt ihn, wenn die Partei während des Verfahrens stirbt, deren Rechtsnachfolger zu vertreten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12011209","since":"1985-01-05"} -->
+<!-- {"label":"§ 24","id":"NOR12016156","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 **Schriftsätze**
-§ 24. (1) Die Beschwerden und sonstigen Schriftsätze sind unmittelbar beim Verwaltungsgerichtshof einzubringen. Von jedem Schriftsatz samt Beilagen sind so viele gleichlautende Ausfertigungen beizubringen, daß jeder vom Verwaltungsgerichtshof zu verständigenden Partei oder Behörde eine Ausfertigung zugestellt und überdies eine für die Akten des Gerichtshofes zurückbehalten werden kann. Sind die Beilagen sehr umfangreich, so kann die Beigabe von Abschriften unterbleiben.
-(2) Die Beschwerden und die Anträge auf Wiederaufnahme des Verfahrens und Wiedereinsetzung in den vorigen Stand (§§ 45 und 46) müssen mit der Unterschrift eines Rechtsanwaltes versehen sein. Dies gilt nicht, wenn ein Organ des Bundes, eines Landes oder einer Stadt mit eigenem Statut, eine Stiftung, ein Fonds oder eine Anstalt, die von Organen einer dieser Gebietskörperschaften verwaltet werden, oder endlich in eigener Sache ein dem Dienst- oder Ruhestand angehörender rechtskundiger Bediensteter des Bundes, eines Landes, eines Gemeindeverbandes oder einer Gemeinde die Beschwerde oder den Antrag einbringt.
+§ 24. (1) Die Beschwerden und sonstigen Schriftsätze sind unmittelbar beim Verwaltungsgerichtshof einzubringen. Von jedem Schriftsatz samt Beilagen sind so viele gleichlautende Ausfertigungen beizubringen, daß jeder vom Verwaltungsgerichtshof zu verständigenden Partei oder Behörde eine Ausfertigung zugestellt und überdies eine für die Akten des Gerichtshofes zurückbehalten werden kann. Sind die Beilagen sehr umfangreich, so kann die Beigabe von Abschriften unterbleiben. Beilagen gemäß § 28 Abs. 5 sind nur in einfacher Ausfertigung beizubringen.
+(2) Die Beschwerden und die Anträge auf Wiederaufnahme des Verfahrens und Wiedereinsetzung in den vorigen Stand (§§ 45 und 46) müssen mit der Unterschrift eines Rechtsanwaltes versehen sein. Dies gilt nicht, wenn ein Organ des Bundes, eines Landes oder einer Stadt mit eigenem Statut, eine Stiftung, ein Fonds oder eine Anstalt, die von Organen einer dieser Gebietskörperschaften verwaltet werden, oder endlich in eigener Sache ein dem Dienst- oder Ruhestand angehörender rechtskundiger Bediensteter des Bundes, eines Landes, eines Gemeindeverbandes oder einer Gemeinde die Beschwerde oder den Antrag in einer dienst-, besoldungs- oder personalvertretungsrechtlichen Angelegenheit einbringt.
+(3) Für Beschwerden, Anträge auf Wiedereinsetzung in den vorigen Stand sowie Anträge auf Wiederaufnahme des Verfahrens einzelner, mit Ausnahme von Gebietskörperschaften - einschließlich der Beilagen -, ist spätestens im Zeitpunkt ihrer Überreichung eine Gebühr von 2 500 S zu entrichten. Die Gebühr ist durch Aufkleben von Stempelmarken auf einer Ausfertigung der Schriftsätze oder durch Einzahlung mit Erlagschein auf das Konto des Finanzamtes für Gebühren und Verkehrsteuern in Wien unter Angabe des Verwendungszwecks zu entrichten. Die Stempelmarken sind durch amtliche Überstempelung mit einer Amtsstampiglie des Gerichtshofes so zu entwerten, daß der Stempelaufdruck zum Teil auf dem farbigen Feld der Stempelmarke und zum Teil auf dem die Marke tragenden Papier ersichtlich wird. Bei Entrichtung durch Erlagscheineinzahlung ist der postamtlich bestätigte Nachweis der Beschwerdeschrift anzuschließen; eine Rückgabe des Zahlungsnachweises an den Beschwerdeführer ist nur nach Anbringen eines deutlichen Sichtvermerkes durch die Einlaufstelle des Gerichtshofes möglich; auf der beim Gerichtshof verbleibenden Beschwerdeausfertigung ist von einem Organ der Einlaufstelle zu bescheinigen, daß die durch Erlagscheineinzahlung erfolgte Gebührenentrichtung nachgewiesen wurde. Im übrigen gelten - mit Ausnahme des § 14 des Gebührengesetzes 1957, BGBl. Nr. 267 in der jeweils geltenden Fassung - die auch für Eingaben maßgeblichen sonstigen Bestimmungen des Gebührengesetzes sinngemäß. Die Erhebung der Gebühr, die eine in Wertzeichen zu entrichtende Abgabe im Sinne der Bundesabgabenordnung, BGBl. Nr. 194/1961 in der jeweils geltenden Fassung, ist, obliegt in erster Instanz dem Finanzamt für Gebühren und Verkehrsteuern in Wien. Die Gebühr ist eine ausschließliche Bundesabgabe.
+(4) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung diese Gebühr zu erhöhen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1996 oder der an seine Stelle tretende Index gegenüber der für Jänner 1997 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrundegelegten Indexzahl um mehr als 10 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes im Verhältnis der Veränderung der für Jänner 1997 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf volle zehn Schilling abzurunden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12011210","since":"1985-01-05"} -->
@@ -289,12 +291,13 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 33a. Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates in einer Verwaltungsstrafsache durch Beschluß ablehnen, wenn weder eine primäre Freiheitsstrafe noch eine 10 000 S übersteigende Geldstrafe verhängt wurde und die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der unabhängige Verwaltungssenat von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12011219","since":"1985-01-05"} -->
+<!-- {"label":"§ 34","id":"NOR12016158","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 **Zurückweisung**
 § 34. (1) Beschwerden, die sich wegen Versäumung der Einbringungsfrist oder wegen offenbarer Unzuständigkeit des Verwaltungsgerichtshofes nicht zur Verhandlung eignen oder denen offenbar die Einwendung der entschiedenen Sache oder der Mangel der Berechtigung zur Erhebung der Beschwerde entgegensteht, sind ohne weiteres Verfahren in nichtöffentlicher Sitzung mit Beschluß zurückzuweisen.
-(2) Beschwerden, denen keiner der im Abs. 1 bezeichneten Umstände entgegensteht, bei denen jedoch die Vorschriften über die Form und den Inhalt (§§ 23, 24, 28, 29) nicht eingehalten wurden, sind zur Behebung der Mängel unter Anberaumung einer kurzen Frist zurückzustellen; die Versäumung dieser Frist gilt als Zurückziehung.
+(2) Beschwerden, denen keiner der im Abs. 1 bezeichneten Umstände entgegensteht, bei denen jedoch die Vorschriften über die Form und den Inhalt (§§ 23, 24, 28, 29) nicht eingehalten wurden, sind zur Behebung der Mängel unter Anberaumung einer kurzen Frist zurückzustellen; die Versäumung dieser Frist gilt als Zurückziehung. Dem Beschwerdeführer steht es frei, einen neuen, dem Mängelbehebungsauftrag voll Rechnung tragenden Schriftsatz unter Wiedervorlage der zurückgestellten unverbesserten Beschwerde einzubringen.
 (3) Ein Beschluß nach Abs. 1 ist in jeder Lage des Verfahrens zu fassen.
+(4) Gleichschriften bedürfen keiner Unterschrift.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12011220","since":"1985-01-05"} -->
@@ -306,10 +309,10 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (BGBl. Nr. 203/1982, Art. I Z 6)
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12013206","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
+<!-- {"label":"§ 36","id":"NOR12016159","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 § 36. (1) Ausfertigungen der Beschwerde samt Beilagen sind der belangten Behörde und den etwaigen Mitbeteiligten mit der Aufforderung zuzustellen, binnen einer mit längstens acht Wochen festzusetzenden Frist eine Gegenschrift einzubringen. Gleichzeitig ist der belangten Behörde die Vorlage der Akten des Verwaltungsverfahrens aufzutragen.
-(2) Bei Säumnisbeschwerden nach Art. 132 B-VG ist der belangten Behörde aufzutragen, innerhalb einer Frist bis zu drei Monaten den Bescheid zu erlassen und eine Abschrift des Bescheides dem Verwaltungsgerichtshof vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht vorliegt. Die Frist kann einmal verlängert werden, wenn die Verwaltungsbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides unmöglich machen. Wird der Bescheid fristgerecht erlassen, so ist das Verfahren über die Säumnisbeschwerde einzustellen.
+(2) Bei Säumnisbeschwerden nach Art. 132 B-VG ist der belangten Behörde aufzutragen, innerhalb einer Frist bis zu drei Monaten den Bescheid zu erlassen und eine Abschrift des Bescheides dem Verwaltungsgerichtshof vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht vorliegt. Die Frist kann einmal verlängert werden, wenn die Verwaltungsbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides unmöglich machen. Wird der Bescheid erlassen, oder wurde er vor Einleitung des Vorverfahrens erlassen, so ist das Verfahren über die Säumnisbeschwerde einzustellen.
 (3) Ist die belangte Behörde in einer Angelegenheit der Bundesverwaltung nicht ein Bundesminister, in einer Angelegenheit der Landesverwaltung nicht die Landesregierung, so hat der Verwaltungsgerichtshof gleichzeitig mit der Mitteilung an die belangte Behörde eine Ausfertigung der Beschwerde samt Beilagen unter Bekanntgabe der für die Einbringung der Gegenschrift gesetzten Frist auch dem zuständigen Bundesminister oder der zuständigen Landesregierung zu übermitteln.
 (4) Die Gegenschrift ist in doppelter Ausfertigung zu überreichen. Ihr sind auch Abschriften der etwaigen Beilagen anzuschließen, soweit nicht § 24 Abs. 1 dritter Satz anzuwenden ist.
 (5) Eine Ausfertigung der Gegenschrift samt Beilagen hat der Verwaltungsgerichtshof dem Beschwerdeführer unverzüglich, jedenfalls aber spätestens mit der Ladung zur mündlichen Verhandlung, zur Kenntnis zu bringen.
@@ -340,9 +343,9 @@ Gemeinschaften
 (2) Ist die beantragte Vorabentscheidung noch nicht ergangen und ist die Bestimmung nicht mehr anzuwenden, die den Gegenstand des Vorabentscheidungsantrages bildet, so ist dieser Antrag unverzüglich zurückzuziehen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12011224","since":"1985-01-05"} -->
+<!-- {"label":"§ 39","id":"NOR12016160","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
-**Verhandlungen**
+| Verhandlungen |
 § 39. (1) Über die Beschwerde ist nach Abschluß des Vorverfahrens eine Verhandlung vor dem Verwaltungsgerichtshof durchzuführen, wenn
 - 1. der Beschwerdeführer innerhalb der Frist zur Erhebung der Beschwerde oder die belangte Behörde oder eine mitbeteiligte Partei innerhalb der Frist zur Erstattung der Gegenschrift die Durchführung der Verhandlung beantragt hat. Ein solcher Antrag kann nur mit Zustimmung der anderen Parteien zurückgezogen werden;
 - 2. der Berichter oder der Vorsitzende die Durchführung der Verhandlung für zweckmäßig erachtet oder der Senat sie beschließt.
@@ -352,7 +355,7 @@ Gemeinschaften
 - 3. der angefochtene Bescheid wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften aufzuheben ist (§ 42 Abs. 2 Z 3);
 - 4. der angefochtene Bescheid nach der ständigen Rechtsprechung des Verwaltungsgerichtshofes wegen Rechtswidrigkeit seines Inhaltes aufzuheben ist;
 - 5. weder die belangte Behörde noch etwaige Mitbeteiligte eine Gegenschrift eingebracht haben und der angefochtene Bescheid aufzuheben ist;
-- 6. die Schriftsätze der Parteien des verwaltungsgerichtlichen Verfahrens und die dem Verwaltungsgerichtshof vorgelegten Akten des Verwaltungsverfahrens erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten läßt. (BGBl. Nr. 203/1982, Art. I Z 10)
+- 6. die Schriftsätze der Parteien des verwaltungsgerichtlichen Verfahrens und die dem Verwaltungsgerichtshof vorgelegten Akten des Verwaltungsverfahrens erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten läßt und wenn nicht Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, dem entgegensteht.
 (3) Hat eine Verhandlung vor dem Fünfersenat stattgefunden, so ist sie vor dem verstärkten Senat (§ 13) nur dann zu wiederholen, wenn der verstärkte Senat dies beschließt.
 
 ## § 40
@@ -398,7 +401,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (BGBl. Nr. 316/1976, Art. I Z 14)
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12011228","since":"1985-01-05"} -->
+<!-- {"label":"§ 43","id":"NOR12016161","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 § 43. (1) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
 (2) Jedes Erkenntnis ist zu begründen. Soweit die Rechtsfrage durch die bisherige Rechtsprechung klargestellt ist, genügt es, diese anzuführen. (BGBl. Nr. 298/1984, Art. I Z 14)
@@ -407,7 +410,8 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (5) Die Verkündung des Erkenntnisses entfällt, wenn sich die Parteien vorzeitig entfernt haben oder wenn die Beratung vertagt werden muß. In diesen Fällen wird das Erkenntnis den Parteien nur in schriftlicher Ausfertigung zugestellt.
 (6) Eine schriftliche Ausfertigung des Erkenntnisses ist auch den Parteien zuzustellen, denen es verkündet wurde.
 (7) Schreib- oder Rechnungsfehler oder andere offenbar auf einem Versehen beruhende Unrichtigkeiten im Erkenntnis können jederzeit von Amts wegen berichtigt werden.
-(8) Die Abs. 2 bis 7 gelten entsprechend, wenn das Verfahren durch Beschluß beendet wird.
+(8) Zur Herstellung der für die Kenntnis durch jedermann bestimmten Ausdrucke (Speicherungen auf Datenträgern) sind personenbezogene Daten in den Erledigungen nur so weit unkenntlich zu machen, als es die berechtigten Interessen der Parteien an der Geheimhaltung dieser Daten gebieten (wie etwa Umstände des Privat- und Familienlebens, Steuergeheimnis), ohne hiedurch die Verständlichkeit der Erledigung zu beeinträchtigen. Die Anordnungen hiefür hat der erkennende Senat, in Fällen des § 14 Abs. 2 der Berichter zu beschließen.
+(9) Die Abs. 2 bis 7 gelten entsprechend, wenn das Verfahren durch Beschluß beendet wird.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12011229","since":"1985-01-05"} -->
@@ -453,10 +457,10 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (5) Für den Aufwandersatz, der auf Grund dieses Bundesgesetzes von einer Behörde zu leisten ist, hat der Rechtsträger aufzukommen, in dessen Namen die Behörde in der Beschwerdesache gehandelt hat oder handeln hätte sollen. Diesen Rechtsträgern fließt auch der Aufwandersatz zu, der auf Grund dieses Bundesgesetzes an belangte Behörden zu leisten ist.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12011233","since":"1985-01-05"} -->
+<!-- {"label":"§ 48","id":"NOR12016162","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 § 48. (1) Der Beschwerdeführer hat als obsiegende Partei Anspruch auf Ersatz
-- 1. der Stempel- und Kommissionsgebühren, die er im Verfahren vor dem Verwaltungsgerichtshof zu entrichten sowie der Barauslagen des Verwaltungsgerichtshofes, für die er aufzukommen hat;
+- 1. der Stempel- und Kommissionsgebühren sowie der Gebühr nach § 24 Abs. 3, die er im Verfahren vor dem Verwaltungsgerichtshof zu entrichten sowie der Barauslagen des Verwaltungsgerichtshofes, für die er aufzukommen hat;
 - 2. des Aufwandes, der für ihn mit der Einbringung der Beschwerde verbunden war (Schriftsatzaufwand);
 - 3. der Reisekosten (Fahrt- und Aufenthaltskosten), die für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden waren;
 - 4. des sonstigen Aufwandes, der für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden war (Verhandlungsaufwand).
@@ -470,12 +474,12 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 - 2. des Aufwandes, der für ihn mit der Einbringung einer schriftlichen Äußerung zur Beschwerde verbunden war (Schriftsatzaufwand);
 - 3. der Reisekosten (Fahrt- und Aufenthaltskosten), die für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden waren;
 - 4. des sonstigen Aufwandes, der für ihn mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgerichtshof verbunden war (Verhandlungsaufwand).
-(4) Hat es die belangte Behörde nach ausdrücklicher Aufforderung durch den Verwaltungsgerichtshof unterlassen, entscheidungserhebliche Rechtsvorschriften fristgerecht vorzulegen und fallen durch die deshalb an Ort und Stelle vorzunehmende notwendige Einsichtnahme des Verwaltungsgerichtshofes in diese Rechtsvorschriften Barauslagen an, so sind diese - unabhängig vom Ausgang des Verfahrens - der belangten Behörde aufzuerlegen. (BGBl. Nr. 316/1976, Art. I Z 17)
+(4) Hat es die belangte Behörde nach ausdrücklicher Aufforderung durch den Verwaltungsgerichtshof unterlassen, entscheidungserhebliche Rechtsvorschriften fristgerecht vorzulegen und fallen durch die deshalb an Ort und Stelle vorzunehmende notwendige Einsichtnahme des Verwaltungsgerichtshofes in diese Rechtsvorschriften Barauslagen an, so sind diese - unabhängig vom Ausgang des Verfahrens - der belangten Behörde aufzuerlegen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12011234","since":"1985-01-05"} -->
+<!-- {"label":"§ 49","id":"NOR12016163","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
-§ 49. (1) Als Ersatz für den Schriftsatz- und den Verhandlungsaufwand gemäß § 48 Abs. 1 und 3 Z 2 und 4 sind Pauschbeträge zu zahlen, deren Höhe vom Bundeskanzler im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung in einem Ausmaß festzustellen ist, das den durchschnittlichen Kosten der Vertretung beziehungsweise der Einbringung eines der im § 48 Abs. 1 und 3 Z 2 genannten Schriftsätze durch einen Rechtsanwalt entspricht.
+§ 49. (1) Als Ersatz für den Schriftsatz- und den Verhandlungsaufwand gemäß § 48 Abs. 1 und 3 Z 2 und 4 sind Pauschbeträge zu zahlen, deren Höhe vom Bundeskanzler im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung in einem Ausmaß festzustellen ist, das den durchschnittlichen Kosten der Vertretung beziehungsweise der Einbringung eines der im § 48 Abs. 1 und 3 Z 2 genannten Schriftsätze durch einen Rechtsanwalt entspricht. Schriftsatz- und Verhandlungsaufwand gebührt nur dann, wenn der Beschwerdeführer tatsächlich durch einen Rechtsanwalt vertreten war.
 (2) Als Ersatz für den Vorlage-, den Schriftsatz- und den Verhandlungsaufwand gemäß § 48 Abs. 2 Z 1, 2 und 4 sind Pauschbeträge zu zahlen, deren Ausmaß vom Bundeskanzler im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung in einem Ausmaß festzustellen ist, das dem durchschnittlichen Aufwand der Behörden für diese Parteihandlungen entspricht. Die Höhe des Pauschbetrages für den Schriftsatz- und für den Verhandlungsaufwand darf jedoch ein Drittel der Pauschbeträge nicht übersteigen, die auf Grund des Abs. 1 als Ersatz für den Schriftsatzaufwand gemäß § 48 Abs. 1 Z 2 bzw. für den Verhandlungsaufwand festgestellt werden.
 (3) Fahrtkosten im Inland (§ 48) sind in dem bei Inanspruchnahme der öffentlichen Verkehrsmittel notwendigen Ausmaß zu ersetzen. Bei Eisenbahnen ist die 1., ansonsten die 2. Tarifklasse maßgebend. Der Fahrpreis ist nach den für das betreffende öffentliche Verkehrsmittel jeweils geltenden Tarifen zu vergüten, wobei bestehende allgemeine Tarifermäßigungen zu berücksichtigen sind. (BGBl. Nr. 316/1976, Art. I Z 18)
 (4) Aufenthaltskosten im Sinne des § 48 sind die mit dem Aufenthalt am Sitz des Verwaltungsgerichtshofes notwendig verbundenen zusätzlichen Kosten für Verpflegung und Unterkunft. Als Ersatz dieser Kosten sind Pauschbeträge zu zahlen, deren Höhe vom Bundeskanzler im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung für alle Fälle des § 48 einheitlich in einem Ausmaß festzustellen ist, das der durchschnittlichen Höhe der in Betracht kommenden Kosten entspricht.
@@ -518,11 +522,12 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (4) Soweit die Abs. 1 und 2 nicht anderes bestimmen, gelten die allgemeinen Bestimmungen über den Aufwandersatz auch für das wiederaufgenommene Verfahren.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12015248","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
+<!-- {"label":"§ 55","id":"NOR12016164","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 § 55. (1) In den Fällen einer Säumnisbeschwerde, in denen der Verwaltungsgerichtshof gemäß § 42 Abs. 4 vorgeht, ist die Frage des Anspruches auf Aufwandersatz (§ 47) so zu beurteilen, wie wenn der Beschwerdeführer obsiegende Partei im Sinne des § 47 Abs. 1 wäre. Im Fall einer Säumnisbeschwerde, in dem das Verfahren wegen Nachholung des versäumten Bescheides eingestellt wurde, ist der Pauschbetrag für den Ersatz des Schriftsatzaufwandes in der Verordnung gemäß § 49 Abs. 1 um die Hälfte niedriger festzusetzen als der sonst auf Grund dieser Bestimmung für den Ersatz des Schriftsatzaufwandes festzustellende Pauschbetrag.
 (2) Abs. 1 ist nicht anzuwenden, wenn die belangte Behörde Gründe nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides unmöglich gemacht haben, und diese Gründe von ihr dem Beschwerdeführer vor der Einbringung der Säumnisbeschwerde bekanntgegeben worden sind.
 (3) Abs. 1 ist weiters nicht anzuwenden, wenn die Verzögerung der behördlichen Entscheidung ausschließlich auf das Verschulden der Partei zurückzuführen war.
+(4) Abs. 1 letzter Satz ist nicht anzuwenden, wenn die der Säumnisbeschwerde zugrundeliegende Verwaltungssache mutwillig betrieben wird.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12011241","since":"1985-01-05"} -->
@@ -535,9 +540,10 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 § 57. Durch die §§ 47 bis 56 wird der Entlohnungsanspruch der Rechtsanwälte und der Verteidiger in Strafsachen gegenüber den von ihnen vertretenen Parteien nicht berührt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12011243","since":"1985-01-05"} -->
+<!-- {"label":"§ 58","id":"NOR12016165","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
-§ 58. Soweit die §§ 47 bis 56 nicht anderes bestimmen, hat jede Partei den ihr im Verfahren vor dem Verwaltungsgerichtshof erwachsenden Aufwand selbst zu tragen.
+§ 58. (1) Soweit die §§ 47 bis 56 nicht anderes bestimmen, hat jede Partei den ihr im Verfahren vor dem Verwaltungsgerichtshof erwachsenden Aufwand selbst zu tragen.
+(2) Fällt bei einer Beschwerde das Rechtsschutzinteresse nachträglich weg, so ist dies bei der Entscheidung über die Kosten des Beschwerdeverfahrens nicht zu berücksichtigen; würde hiebei die Entscheidung über die Kosten einen unverhältnismäßigen Aufwand erfordern, so ist darüber nach freier Überzeugung zu entscheiden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12011244","since":"1985-01-05"} -->
@@ -639,9 +645,11 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 § 71. Alle zwischen dem 4. März 1933 und dem 27. April 1945 erlassenen Vorschriften, durch die auf einzelnen Rechtsgebieten oder in bestimmten Fällen eine verwaltungsgerichtliche Überprüfung von Bescheiden der Verwaltungsbehörden ausgeschlossen oder ein Sonderverwaltungsgericht (zB Reichsfinanzhof) dazu berufen wurde, sind aufgehoben.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12011257","since":"1985-01-05"} -->
+<!-- {"label":"§ 72","id":"NOR12016166","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
-§ 72. Mit der Vollziehung dieses Bundesgesetzes ist, soweit die §§ 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
+§ 72. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
+§ 24 Abs. 3 der Bundesminister für Finanzen, im übrigen, soweit die
+§§ 24 Abs. 4, 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12016167","since":"1997-08-14","amended_by":"BGBl. I Nr. 88/1997"} -->
