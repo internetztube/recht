@@ -1184,13 +1184,13 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 (8) Anlässlich der Entrichtung des Studienbeitrages sind die Studierenden berechtigt, zwischen den vom Senat gemäß § 25 Abs. 1 Z 13 festgelegten Möglichkeiten der Zweckwidmung der Studienbeiträge zu wählen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40033986","since":"2004-01-01"} -->
+<!-- {"label":"§ 92","id":"NOR40054380","since":"2004-07-31","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages**
 § 92. (1) Der Studienbeitrag ist insbesondere zu erlassen
 - 1. Studierenden für die Semester, in denen sie nachweislich Studien oder Praxiszeiten im Rahmen von transnationalen EU-, staatlichen oder universitären Mobilitätsprogrammen absolvieren werden;
 - 2. Studierenden für die Semester, in denen sie auf Grund verpflichtender Bestimmungen im Curriculum Studien im Ausland absolvieren werden;
-- 3. ausländischen Studierenden, deren Heimatstaat oder deren dort zuletzt besuchte Universität Studierenden österreichischer Staatsbürgerschaft ebenfalls den Erlass des Studienbeitrages gewährt;
+- 3. ordentlichen ausländischen Studierenden gemäß § 91 Abs. 2, deren dort zuletzt besuchte Universität mit der österreichischen Universität bzw. mit österreichischen Universitäten ein universitäres Partnerschaftsabkommen abgeschlossen hat, welches auch den gegenseitigen Erlass des Studienbeitrages vorsieht, sowie ordentlichen ausländischen Studierenden gemäß § 91 Abs. 2 aus den am wenigsten entwickelten Ländern, wobei diese Länder durch Verordnung der Bundesministerin oder des Bundesministers festzulegen sind;
 - 4. Konventionsflüchtlingen.
 (2) Über den Antrag auf Erlass des Studienbeitrages entscheidet das Rektorat.
 (3) Dem Antrag sind die für den Erlass des Studienbeitrages erforderlichen Nachweise beizufügen.
@@ -1811,7 +1811,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40034037","since":"2002-10-01"} -->
+<!-- {"label":"§ 143","id":"NOR40054385","since":"2004-07-31","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -1823,6 +1823,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (7) Das Hochschul-Taxengesetz 1972, BGBl. Nr. 76/1972, tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
 (8) § 112 tritt mit 1. Oktober 2013 außer Kraft.
 (9) Die Bestimmungen des Universitäts-Studiengesetzes (UniStG) mit Ausnahme der Verfassungsbestimmungen treten mit Ablauf des 31. Dezember 2003 außer Kraft.
+(10) Das Inhaltsverzeichnis, § 13 Abs. 1 bis 3 und Abs. 8 bis 10, § 13a, § 31 Abs. 4, § 32 Abs. 1 erster Satz und Abs. 2, § 94 Abs. 1 und 3, § 122 Abs. 2 Z 5, 9, 10 und 11, § 135 Abs. 3 sowie § 141 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2004 treten mit 1. Oktober 2004 in Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
