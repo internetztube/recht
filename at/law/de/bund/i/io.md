@@ -635,10 +635,10 @@ Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer Han
 §68. Nach der Auflösung einer juristischen Person oder einer Handelsgesellschaft ist die Eröffnung eines Konkurses zulässig, solange das Vermögen nicht verteilt ist.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12039483","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 69","id":"NOR40030113","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 Antrag des Schuldners §69.
-(1) Auf Antrag des Schuldners ist der Konkurs sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag.
+(1) Auf Antrag des Schuldners ist der Konkurs sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Konkurses ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
 (2) Liegen die Voraussetzungen für die Konkurseröffnung (§§66 und 67) vor, so ist diese ohne schuldhaftes Zögern, spätestens aber sechzig Tage nach dem Eintritt der Zahlungsunfähigkeit zu beantragen. Schuldhaft verzögert ist der Antrag nicht, wenn die Eröffnung eines Ausgleichsverfahrens sorgfältig betrieben worden ist.
 (3) Die Verpflichtung nach Abs.2 trifft natürliche Personen, die persönlich haftenden Gesellschafter und Liquidatoren einer Handelsgesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits Handelsgesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
 (4) Geht der Antrag nicht von allen natürlichen Personen aus, deren Antragspflicht sich aus Abs.3 ergibt, so sind die übrigen über den Antrag zu vernehmen. Ist ein Einverständnis über den Antrag nicht zu erzielen oder die rechtzeitige Vernehmung nicht möglich, so ist der Konkurs nur dann zu eröffnen, wenn die Zahlungsunfähigkeit glaubhaft gemacht wird. Gleiches gilt, wenn die Eröffnung des Konkurses über eine Verlassenschaft nicht von allen Erben beantragt wird.
@@ -670,11 +670,11 @@ Antrag eines Gläubigers §70.
 (3) Der Antragsteller kann den rechtzeitig als Kostenvorschuß geleisteten Betrag nur als Masseforderung geltend machen.
 
 ## § 71b
-<!-- {"label":"§ 71b","id":"NOR12160332","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 71b","id":"NOR40030115","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Abweisung mangels kostendeckenden Vermögens**
-§71b. (1) Wird der Konkurs mangels kostendeckenden Vermögens nicht eröffnet, so hat der Spruch des Beschlusses einen Hinweis darauf zu enthalten. Der Beschluß ist öffentlich bekanntzumachen (§79 Abs.1) und nach dem Eintritt seiner Rechtskraft dem Bundesamt für Soziales und Behindertenwesen (§75 Abs.3 Z7), den gesetzlichen Interessenvertretungen (§75 Abs.4) sowie jedem bevorrechteten Gläubigerschutzverband zuzustellen.
-(2) Der Schuldner hat auf Antrag eines Gläubigers ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§100, 101). Kommt hiebei Vermögen zum Vorschein, so kann ungeachtet des §70 Abs.3 die Konkurseröffnung neuerlich beantragt werden.
+§71b. (1) Wird der Konkurs mangels kostendeckenden Vermögens nicht eröffnet, so hat der Spruch des Beschlusses einen Hinweis darauf zu enthalten. Der Beschluss und der Eintritt der Rechtskraft dieses Beschlusses sind öffentlich bekannt zu machen. In einem binnen sechs Monaten nach öffentlicher Bekanntmachung der Rechtskraft des Beschlusses eingebrachten Konkursantrag hat der Antragsteller zu bescheinigen, dass nunmehr Vermögen vorhanden ist, oder sich bereit zu erklären, einen Kostenvorschuss nach §71a zu erlegen.
+(2) Der Schuldner hat auf Antrag eines Gläubigers ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§100, 101). Kommt hiebei Vermögen zum Vorschein, so kann ungeachtet des Abs.1 dritter Satz und des §70 Abs.3 die Konkurseröffnung neuerlich beantragt werden.
 (3) Wird auf Grund eines Rekurses der Beschluß, mit dem der Konkurs mangels kostendeckenden Vermögens nicht eröffnet wurde, dahin abgeändert, daß der Konkursantrag abgewiesen wird, so ist die Eintragung in der Insolvenzdatei zu löschen.
 
 ## § 71c
@@ -737,7 +737,7 @@ Antrag eines Gläubigers §70.
 (5) Über Rekurse gegen Beschlüsse, mit denen einstweilige Vorkehrungen angeordnet, geändert oder aufgehoben werden, entscheidet das Gericht zweiter Instanz endgültig.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12039493","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 74","id":"NOR40030116","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 Bekanntmachung der Eröffnung des Konkurses.
 §74.
@@ -745,22 +745,22 @@ Bekanntmachung der Eröffnung des Konkurses.
 (2) Das Edikt hat zu enthalten:
 - 1. Bezeichnung des Gerichtes;
 - 2. Namen (Firma) und Wohnort des Gemeinschuldners sowie Sitz des Unternehmens (der Niederlassung), gegebenenfalls die Firmenbuchnummer und das Geburtsdatum;
-- 3. Namen, Anschrift, Telefonnummer und Telefaxnummer des Masseverwalters;
+- 3. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Masseverwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Masseverwaltung vertritt;
 - 3a. ob dem Schuldner die Eigenverwaltung zusteht;
 - 4. Ort, Zeit und Zweck der ersten Gläubigerversammlung mit der Aufforderung an die Gläubiger, die Belege für die Glaubhaftmachung ihrer Forderungen mitzubringen;
 - 5. die Aufforderung an die Konkursgläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden;
+- 5a. die Aufforderung an die Aussonderungsberechtigten und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, ihre Aussonderungs- oder Absonderungsrechte innerhalb der Anmeldungsfrist geltend zu machen;
 - 6. eine kurze Belehrung über die Folgen einer Versäumung der Anmeldungsfrist oder der Bestellung eines Zustellungsbevollmächtigten (§104);
 - 7. Ort und Zeit der allgemeinen Prüfungstagsatzung.
 (3) Die erste Gläubigerversammlung ist in der Regel nicht über 14 Tage, die allgemeine Prüfungstagsatzung in der Regel auf 60 bis 90 Tage nach der Konkurseröffnung und die Anmeldungsfrist in der Regel auf 14 Tage vor der allgemeinen Prüfungstagsatzung anzuordnen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12041196","since":"2000-01-01","amended_by":"BGBl. I Nr. 123/1999"} -->
+<!-- {"label":"§ 75","id":"NOR40030117","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 §75. (1) Ausfertigungen des Ediktes sind zuzustellen:
 - 1. jedem Konkursgläubiger, dessen Anschrift bekannt ist;
 - 2. jedem im Unternehmen errichteten Organ der Belegschaft.
-- 3. - 8. (Anm.: aufgehoben durch BGBl.I Nr.73/1999)
-- 9. Der Oesterreichischen Nationalbank unter Angabe der Uhrzeit der Eröffnung, wenn der Konkurs vom Gerichtshof erster Instanz eröffnet wurde, und zwar bei nach dem 9.Dezember 1999 eröffneten Konkursen.
+- 3. auf die nach den zur Verfügung stehenden technischen Mitteln schnellste Art der Oesterreichischen Nationalbank, wenn der Konkurs vom Gerichtshof erster Instanz eröffnet wurde.
 (2) Ausfertigungen des Ediktes sind, wenn der Gemeinschuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) bereits vorgelegt, so sind sie anzuschließen.
 
 ## § 76
@@ -799,25 +799,54 @@ Das Konkursgericht hat zu veranlassen, daß die Konkurseröffnung im öffentlich
 (4) Kreditinstitute und Verwahrungsanstalten, bei denen der Gemeinschuldner allein oder gemeinsam mit anderen ein Depot, ein Guthaben, ein Konto oder ein Schrankfach hat, sind von der Konkurseröffnung mit dem Auftrag zu benachrichtigen, Verfügungen hierüber nur mit Zustimmung des Gerichtes zu vollziehen.
 (5) Steht der Gemeinschuldner im öffentlichen Dienst, so ist dessen vorgesetzte Dienstbehörde von der Konkurseröffnung zu benachrichtigen.
 
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR40030118","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+**Verständigung der Arbeitnehmer**
+§78a. Der Masseverwalter hat die Arbeitnehmer des Gemeinschuldners unverzüglich von der Konkurseröffnung zu verständigen, wenn sie nicht bereits vom Konkursgericht verständigt worden sind oder die Konkurseröffnung nicht allgemein bekannt ist.
+
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12039496","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 79","id":"NOR40030119","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Bekanntmachung der Aufhebung des Konkurses**
-§79. (1) Ist der Beschluß, mit dem der Konkurs eröffnet worden ist, auf Grund eines Rekurses rechtskräftig abgeändert worden, so ist die Aufhebung des Konkurses in derselben Weise öffentlich bekanntzumachen, wie die Eröffnung des Konkurses.
-(2) Der Beschluß über die Aufhebung des Konkurses ist den Behörden und Stellen zu übermitteln, die gemäß §§75 und 78 von der Konkurseröffnung benachrichtigt worden sind.
+§79. (1) Ist der Beschluss, mit dem der Konkurs eröffnet worden ist, auf Grund eines Rekurses rechtskräftig abgeändert worden, so ist dies in derselben Weise öffentlich bekannt zu machen, wie die Eröffnung des Konkurses.
+(2) Die Beendigung der Wirkungen der Konkurseröffnung ist den Behörden und Stellen mitzuteilen, die gemäß §§75 und 78 von der Konkurseröffnung benachrichtigt worden sind.
 (3) Gleichzeitig ist zu veranlassen, daß die gemäß §77 vollzogenen Anmerkungen der Konkurseröffnung und die Eintragung in die Insolvenzdatei gelöscht und alle die freie Verfügung des Gemeinschuldners beschränkenden Maßnahmen aufgehoben werden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12039497","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 80","id":"NOR40030121","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Dritter Abschnitt.**
-Organe des Konkursverfahrens.
+**Organe des Konkursverfahrens.**
 **Masseverwalter**
 §80. (1) Das Konkursgericht hat bei der Eröffnung des Verfahrens von Amts wegen einen Masseverwalter zu bestellen. Lehnt der Bestellte die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Gericht von Amts wegen eine andere Person zum Masseverwalter zu bestellen; die Bestellung eines anderen Masseverwalters ist öffentlich bekanntzumachen.
-(2) Zum Masseverwalter ist eine unbescholtene, verläßliche und geschäftskundige Person zu bestellen. Sie muß ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein. Wenn der Konkurs ein Unternehmen betrifft, das im Hinblick auf seine Größe, seinen Standort, seine wirtschaftlichen Verflechtungen oder aus anderen gleich wichtigen Gründen von wirtschaftlicher Bedeutung ist, ist jedenfalls eine im Konkurs- und Ausgleichswesen besonders erfahrene Person heranzuziehen. Erforderliche Anfragen des Gerichtes über diese Eigenschaften sind von den Behörden und den zuständigen gesetzlichen Interessenvertretungen umgehend zu beantworten.
-(3) Der Masseverwalter darf kein naher Angehöriger (§32) des Gemeinschuldners sein. Er muß von diesem und von den Gläubigern unabhängig sein. Er soll kein Konkurrent des Gemeinschuldners sein. Er darf auch nicht in einem vorangegangenen Reorganisationsverfahren Reorganisationsprüfer gewesen sein.
-(4) Der Masseverwalter erhält eine Bestellungsurkunde; er hat dem Gericht die gewissenhafte Erfüllung seiner Pflichten durch Handschlag zu geloben.
-(5) Zum Masseverwalter kann auch eine juristische Person bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Masseverwaltung vertritt. Die Angelobung ist von dem zur Vertretung Berufenen zu leisten.
+(2) Zum Masseverwalter ist eine unbescholtene, verlässliche und geschäftskundige Person zu bestellen, die Kenntnisse im Konkurs- und Ausgleichswesen hat.
+(3) Die in Aussicht genommene Person muss in Konkursverfahren, die Unternehmen betreffen, ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein. Wenn der Konkurs ein Unternehmen betrifft, das im Hinblick auf seine Größe, seinen Standort, seine wirtschaftlichen Verflechtungen oder aus anderen gleich wichtigen Gründen von wirtschaftlicher Bedeutung ist, ist eine im Konkurs- und Ausgleichswesen besonders erfahrene Person heranzuziehen. Erforderliche Anfragen des Gerichts über diese Eigenschaften sind von den Behörden und den zuständigen gesetzlichen Interessenvertretungen umgehend zu beantworten.
+(4) Der Masseverwalter erhält eine Bestellungsurkunde.
+(5) Zum Masseverwalter kann auch eine juristische Person bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Masseverwaltung vertritt.
+
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR40030123","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+**Auswahl des Masseverwalters**
+§80a. (1) Das Konkursgericht hat eine für den jeweiligen Einzelfall geeignete Person auszuwählen, die eine zügige Durchführung des Konkursverfahrens gewährleistet. Dabei hat das Gericht insbesondere das Vorhandensein einer hinreichenden Kanzleiorganisation und einer zeitgemäßen technischen Ausstattung sowie die Belastung mit anhängigen Insolvenzverfahren zu berücksichtigen.
+(2) Bei der Auswahl hat das Gericht weiters zu berücksichtigen:
+- 1. allfällige besondere Kenntnisse, insbesondere der Betriebswirtschaft sowie des Insolvenz-, Steuer- und Arbeitsrechts,
+- 2. die bisherige Tätigkeit der in Aussicht genommenen Person als Masseverwalter und
+- 3. deren Berufserfahrung.
+(3) Erfüllt keine der in die Insolvenzverwalterliste aufgenommenen Personen diese Anforderungen oder ist keine bereit, die Masseverwaltung zu übernehmen, oder ist eine besser geeignete, zur Übernahme bereite Person nicht in die Liste eingetragen, so kann das Konkursgericht eine nicht in die Insolvenzverwalterliste eingetragene Person auswählen.
+
+## § 80b
+<!-- {"label":"§ 80b","id":"NOR40030125","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+**Unabhängigkeit des Masseverwalters**
+§80b. (1) Der Masseverwalter muss vom Gemeinschuldner und von den Gläubigern unabhängig sein. Er darf kein naher Angehöriger (§32) und kein Konkurrent des Gemeinschuldners sein und auch nicht in einem vorangegangenen Reorganisationsverfahren Reorganisationsprüfer gewesen sein.
+(2) Der Masseverwalter hat Umstände, die geeignet sind, seine Unabhängigkeit in Zweifel zu ziehen, unverzüglich dem Gericht anzuzeigen. Er hat dem Konkursgericht jedenfalls bekannt zu geben, dass er
+- 1. den Gemeinschuldner, dessen nahe Angehörige (§32) oder organschaftliche Vertreter vertritt oder berät oder dies innerhalb von fünf Jahren vor Konkurseröffnung getan hat,
+- 2. einen Gläubiger des Gemeinschuldners vertritt oder berät oder einen Gläubiger gegen den Gemeinschuldner innerhalb von drei Jahren vor Konkurseröffnung vertreten oder beraten hat oder
+- 3. einen unmittelbaren Konkurrenten oder vom Verfahren wesentlich Betroffenen vertritt oder berät.
+(3) Ist der Masseverwalter eine juristische Person, so hat diese das Vorliegen einer Vertretung oder Beratung nach Abs.2 Z1 bis 3 auch hinsichtlich der Gesellschafter, der zur Vertretung nach außen berufenen sowie der maßgeblich an dieser juristischen Person beteiligten Personen dem Konkursgericht bekannt zu geben.
+(4) Die vom Masseverwalter bekannt gegebenen Umstände sind in der ersten Gläubigerversammlung zu erörtern; bei späterer Bekanntgabe in einer zu diesem Zweck vom Gericht einberufenen Gläubigerversammlung.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12039498","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -909,11 +938,11 @@ und von dem darüber hinausgehenden Betrag .....................................
 §§82b und 82c gelten sinngemäß.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12023325","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 83","id":"NOR40030127","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Befugnisse des Masseverwalters.
-§83.
-(1) Im Verhältnis zu Dritten ist der Masseverwalter, außer in den Fällen der §§116 und 117, kraft seiner Bestellung befugt, alle Rechtsgeschäfte und Rechtshandlungen vorzunehmen, welche die Erfüllung der Obliegenheiten seines Amtes mit sich bringt, insoweit nicht das Konkursgericht im einzelnen Fall eine Beschränkung der Befugnisse des Masseverwalters verfügt und dem Dritten bekanntgegeben hat.
+**Befugnisse des Masseverwalters.**
+**§83.**
+(1) Im Verhältnis zu Dritten ist der Masseverwalter, außer in den Fällen des §117, kraft seiner Bestellung befugt, alle Rechtsgeschäfte und Rechtshandlungen vorzunehmen, welche die Erfüllung der Obliegenheiten seines Amtes mit sich bringt, insoweit nicht das Konkursgericht im einzelnen Fall eine Beschränkung der Befugnisse des Masseverwalters verfügt und dem Dritten bekannt gegeben hat.
 (2) Bedarf der Masseverwalter eines besonderen Ausweises zur Vornahme eines Geschäftes oder einer Rechtshandlung, so ist ihm vom Konkursgericht von Fall zu Fall eine Ermächtigungsurkunde auszufertigen.
 
 ## § 84
@@ -932,20 +961,25 @@ Befugnisse des Masseverwalters.
 Aus Zweckmäßigkeitsgründen kann ein Stellvertreter des Masseverwalters bestellt werden, der ihn im Falle der Verhinderung zu vertreten hat. Auf den Stellvertreter sind die für den Masseverwalter geltenden Bestimmungen anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12023328","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 86","id":"NOR40030142","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Besondere Verwalter.
-§86.
-(1) Wenn der Umfang des Geschäftes es erfordert, können dem Masseverwalter für bestimmte Zweige der Verwaltung, namentlich für die Verwaltung von unbeweglichem und von Bergwerksvermögen besondere Verwalter beigegeben werden. Ihre Rechte und Pflichten richten sich innerhalb ihres Geschäftskreises nach den für den Masseverwalter geltenden Bestimmungen.
+**Besondere Verwalter.**
+**§86.**
+(1) Das Konkursgericht kann dem Masseverwalter besondere Verwalter beigeben, wenn
+- 1. es der Umfang des Geschäfts erfordert,
+  - a) für bestimmte Zweige der Verwaltung, insbesondere für die Verwaltung von unbeweglichem Vermögen,
+  - b) für einzelne Tätigkeiten, insbesondere für solche, die besonderer Kenntnisse oder Fähigkeiten bedürfen,
+- 2. dem Masseverwalter die Unabhängigkeit gegenüber einem Gläubiger (§80b Abs.2 Z2) fehlt.
+Die Rechte und Pflichten solcher Verwalter richten sich innerhalb ihres Geschäftskreises nach den für den Masseverwalter geltenden Bestimmungen.
 (2) Ist jedoch schon vor der Konkurseröffnung die Zwangsverwaltung erwirkt worden, so ist der Zwangsverwalter, wenn nicht überwiegende Gründe die Bestellung einer anderen Person notwendig machen, zum besonderen Verwalter zu bestellen.
 (3) Haben Absonderungsgläubiger die Zwangsverwaltung erst nach der Konkurseröffnung erwirkt, so ist dem schon bestellten besonderen Verwalter in der Regel auch das Amt des Zwangsverwalters zu übertragen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12023329","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 87","id":"NOR40030157","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Enthebung des Masseverwalters**
 §87. (1) Das Konkursgericht kann den Masseverwalter aus wichtigen Gründen von Amts wegen oder auf Antrag entheben.
-(2) Ein Enthebungsantrag kann jederzeit von jedem Mitglied des Gläubigerausschusses gestellt werden. Die erste und jede spätere zur Verhandlung dieses Gegenstands einberufene Gläubigerversammlung (§91 Abs.1) können die Enthebung beantragen. Der Enthebungsantrag ist zu begründen.
+(2) Ein Enthebungsantrag kann jederzeit vom Gemeinschuldner oder von jedem Mitglied des Gläubigerausschusses gestellt werden. Die erste und jede spätere zur Verhandlung dieses Gegenstands einberufene Gläubigerversammlung (§91 Abs.1) können die Enthebung beantragen. Der Enthebungsantrag ist zu begründen.
 (3) Vor der Entscheidung hat das Gericht die Mitglieder des Gläubigerausschusses, und, wenn tunlich, den Masseverwalter zu vernehmen.
 
 ## § 87a
@@ -961,22 +995,22 @@ Besondere Verwalter.
 (3) Von der Regelbelohnung kann das Gericht unter sinngemäßer Anwendung der §§82b und 82c abweichen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12023330","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 88","id":"NOR40030170","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Gläubigerausschuß**
-§88. (1) Das Gericht hat unverzüglich dem Masseverwalter von Amts wegen oder auf Antrag der ersten oder einer späteren zur Verhandlung dieses Gegenstands einberufenen Gläubigerversammlung (§91 Abs.1) einen Gläubigerausschuß von drei bis sieben Mitgliedern (hievon eines für die Belange der Arbeitnehmer) beizuordnen, wenn die Eigenart oder der besondere Umfang des Unternehmens des Gemeinschuldners dies geboten erscheinen läßt. Hiebei ist, wenn tunlich, auf Vorschläge der Gläubiger, der im Unternehmen errichteten Organe der Belegschaft sowie der gesetzlichen und der freiwilligen Interessenvertretungen der Gläubiger (einschließlich der bevorrechteten Gläubigerschutzverbände) Bedacht zu nehmen. Organe der Belegschaft und gesetzliche Interessenvertretungen sind, wenn es rechtzeitig möglich ist, jedenfalls zu vernehmen; erforderliche Anfragen des Gerichtes sind von den gesetzlichen Interessenvertretungen umgehend zu beantworten.
+§88. (1) Das Gericht hat unverzüglich dem Masseverwalter von Amts wegen oder auf Antrag der ersten oder einer späteren zur Verhandlung dieses Gegenstands einberufenen Gläubigerversammlung (§91 Abs.1) einen Gläubigerausschuß von drei bis sieben Mitgliedern (hievon eines für die Belange der Arbeitnehmer) beizuordnen, wenn die Eigenart oder der besondere Umfang des Unternehmens des Gemeinschuldners dies geboten erscheinen läßt. Im Fall einer beabsichtigten Veräußerung oder Verpachtung nach §117 Abs.1 Z1 oder 2 hat das Gericht dem Masseverwalter stets einen Gläubigerausschuss beizuordnen. Hiebei ist, wenn tunlich, auf Vorschläge der Gläubiger, der im Unternehmen errichteten Organe der Belegschaft sowie der gesetzlichen und der freiwilligen Interessenvertretungen der Gläubiger (einschließlich der bevorrechteten Gläubigerschutzverbände) Bedacht zu nehmen. Organe der Belegschaft und gesetzliche Interessenvertretungen sind, wenn es rechtzeitig möglich ist, jedenfalls zu vernehmen; erforderliche Anfragen des Gerichtes sind von den gesetzlichen Interessenvertretungen umgehend zu beantworten. Die Beiordnung des Gläubigerausschusses und die Namen der Mitglieder sind öffentlich bekannt zu machen.
 (2) Zu Mitgliedern des Gläubigerausschusses können auch physische und juristische Personen, die nicht Gläubiger sind, sowie Dienststellen der Gebietskörperschaften bestellt werden. Jedes Mitglied kann sich bei der Erfüllung seiner Pflichten auf eigene Gefahr und Kosten vertreten lassen.
 (3) Das Gericht hat Mitglieder des Gläubigerausschusses von Amts wegen oder auf Antrag der ersten oder einer späteren zur Verhandlung dieses Gegenstands einberufenen Gläubigerversammlung (§91 Abs.1) aus wichtigen Gründen, insbesondere, wenn sie ihren Obliegenheiten nicht oder nicht rechtzeitig nachkommen, zu entheben.
 (4) Lehnt ein Mitglied des Gläubigerausschusses die Übernahme der Tätigkeit ab, wird es seines Amtes enthoben oder fällt es sonst weg, so hat das Gericht eine andere Person zum Mitglied des Gläubigerausschusses zu bestellen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12023331","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 89","id":"NOR40030172","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Pflichten, Verantwortlichkeit und Belohnung des Gläubigerausschusses.
-§89.
+**Pflichten, Verantwortlichkeit und Belohnung des Gläubigerausschusses.**
+**§89.**
 (1) Der Gläubigerausschuß hat die Pflicht, den Masseverwalter zu überwachen und zu unterstützen. Er hat die Kasse des Masseverwalters durch wenigstens zwei seiner Mitglieder von Zeit zu Zeit und jedesmal, wenn dies das Konkursgericht anordnet, prüfen zu lassen.
 (2) Die Mitglieder des Gläubigerausschusses dürfen zur Konkursmasse gehörige Sachen selbst oder durch Dritte anders als durch Übernahmsantrag oder bei einer öffentlichen Versteigerung nur mit Genehmigung der Gläubigerversammlung an sich bringen. Sie sind allen Beteiligten für Vermögensnachteile, die sie durch Übertretung dieser Vorschrift oder sonst durch pflichtwidriges Verhalten verursachen, verantwortlich und können vom Konkursgericht durch Ordnungsstrafen zur Erfüllung ihrer Pflichten angehalten werden.
-(3) Der Gläubigerausschuß ist vom Konkursgericht oder vom Masseverwalter schriftlich einzuberufen. Die Einberufung kann jedes Mitglied des Gläubigerausschusses unter Darlegung der Gründe beantragen; der Gläubigerausschuß ist insbesondere einzuberufen, wenn es von der Mehrheit des Gläubigerausschusses beantragt wird. Zu einem Beschluß bedarf es so vieler Stimmen, als der Mehrheit aller Mitglieder des Gläubigerausschusses entspricht. Die Abstimmung kann auf schriftlichem Weg stattfinden. In eigener Sache kann niemand mitstimmen.
+(3) Der Gläubigerausschuss ist vom Konkursgericht oder vom Masseverwalter schriftlich einzuberufen, wobei in den Fällen des §117 auch der Gemeinschuldner mit dem Hinweis zu verständigen ist, dass ihm eine Teilnahme an der Sitzung freisteht. Die Einberufung kann jedes Mitglied des Gläubigerausschusses unter Darlegung der Gründe beantragen; der Gläubigerausschuß ist insbesondere einzuberufen, wenn es von der Mehrheit des Gläubigerausschusses beantragt wird. Zu einem Beschluß bedarf es so vieler Stimmen, als der Mehrheit aller Mitglieder des Gläubigerausschusses entspricht. Die Abstimmung kann auf schriftlichem Weg stattfinden. In eigener Sache kann niemand mitstimmen.
 (4) Jedes Mitglied des Gläubigerausschusses, das mit seiner Auffassung nicht durchdringt, kann einen Minderheitsbericht abfassen und dem Gericht vorlegen.
 (5) Den Mitgliedern des Gläubigerausschusses gebührt keine Belohnung, wohl aber der Ersatz ihrer notwendigen Auslagen. Werden ihnen jedoch durch Verfügung des Konkursgerichts oder Beschluß des Gläubigerausschusses besondere Geschäfte übertragen, so kann ihnen mit Genehmigung des Konkursgerichts eine besondere Vergütung gewährt werden.
 
@@ -1027,15 +1061,13 @@ Solange ein Gläubigerausschuß nicht bestellt ist, hat das Konkursgericht die d
 Konkursgläubigern, die erst nach der Konkurseröffnung die Forderung durch Abtretung erworben haben, gebührt kein Stimmrecht, es sei denn, daß sie die Forderung auf Grund eines vor der Konkurseröffnung eingegangenen Verpflichtungsverhältnisses übernommen haben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12039501","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 95","id":"NOR40030174","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Untersagung der Ausführung von Beschlüssen.
-§95.
+**Aufhebung von Beschlüssen**
+**§95.**
 (1) Die Beschlüsse des Gläubigerausschusses sind vom Masseverwalter dem Konkursgericht unverzüglich mitzuteilen.
-(2) Das Konkursgericht kann die Ausführung eines Beschlusses des Gläubigerausschusses untersagen, bis die Gläubigerversammlung über den Gegenstand Beschluß gefaßt hat.
-(3) Das Gericht hat die Ausführung eines Beschlusses des Gläubigerausschusses oder der Gläubigerversammlung von Amts wegen oder auf Antrag des Masseverwalters oder jedes Mitglieds des Gläubigerausschusses zu untersagen, wenn er dem gemeinsamen Interesse der Konkursgläubiger widerspricht oder andere gleich wichtige Gründe vorliegen.
-(4) In dringenden Fällen kann das Gericht zur Unterbindung eines offenbaren Nachteils den Beschluß des Gläubigerausschusses oder der Gläubigerversammlung durch eine andere Verfügung ersetzen.
-(5) Das Gericht hat unverzüglich zu entscheiden, ob es die Ausführung des Beschlusses des Gläubigerausschusses oder der Gläubigerversammlung untersagt.
+(2) Das Konkursgericht hat einen Beschluss des Gläubigerausschusses oder der Gläubigerversammlung von Amts wegen oder auf Antrag des Masseverwalters oder jedes Mitglieds des Gläubigerausschusses binnen acht Tagen aufzuheben, wenn er dem gemeinsamen Interesse der Konkursgläubiger widerspricht oder andere gleich gewichtige Gründe vorliegen.
+(3) In dringenden Fällen kann das Gericht zur Unterbindung eines offenbaren Nachteils den Beschluß des Gläubigerausschusses oder der Gläubigerversammlung durch eine andere Verfügung ersetzen.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12039502","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -1116,14 +1148,14 @@ Vermögensverzeichnis und Bilanz.
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Konkursgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40019662","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 104","id":"NOR40030177","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 Einbringung und Behandlung der Anmeldungen.
 §104.
 (1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Ausfallgeld beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Ausfallgeld-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, mit dem gerichtlichen Eingangsvermerk versehene Stück der Forderungsanmeldung ist anzuschließen.
 (2) Mit der Anmeldung im Konkurs einer Handelsgesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
-(3) Schriftliche Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen. Konkursgläubiger, die im Ausland ihren Wohnsitz oder ihre Niederlassung haben, müssen einen im Inlande wohnenden Zustellungsbevollmächtigten namhaft machen, widrigens ihnen ein solcher auf ihre Gefahr und Kosten vom Konkursgericht zu bestellen ist.
-(4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
+(3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen. Konkursgläubiger, die im Ausland ihren Wohnsitz oder ihre Niederlassung haben, müssen einen im Inlande wohnenden Zustellungsbevollmächtigten namhaft machen, widrigens ihnen ein solcher auf ihre Gefahr und Kosten vom Konkursgericht zu bestellen ist.
+(4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
 (5) Die Beteiligten können in die Anmeldungen und deren Beilagen Einsicht nehmen.
 (6) Der Masseverwalter hat die Forderungen nach der beanspruchten Rangordnung in ein Verzeichnis einzutragen, das dem Konkursgerichte vorzulegen ist.
 
@@ -1207,6 +1239,14 @@ Bestrittene Forderungen.
 **§113.**
 Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entscheidung der gegen den Gemeinschuldner vor der Konkurseröffnung anhängig gewesenen und unterbrochenen Rechtsstreitigkeiten.
 
+## § 113a
+<!-- {"label":"§ 113a","id":"NOR40030179","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+Geltendmachung von Aus- oder Absonderungsrechten an Einkünften aus
+einem Arbeitsverhältnis
+§ 113a. (1) Aussonderungsberechtigte und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion haben ihre Aussonderungs- oder Absonderungsrechte schriftlich oder mündlich zu Protokoll beim Konkursgericht geltend zu machen. Dabei ist der Betrag der dem Ab- oder Aussonderungsrecht zugrunde liegenden Forderung und die Tatsachen, auf die sich diese Forderung sowie das Ab- oder Aussonderungsrecht gründen, anzugeben sowie die Beweismittel zu bezeichnen, die zum Nachweis der behaupteten Forderung sowie des Ab- oder Aussonderungsrechts beigebracht werden können. § 103 Abs. 2 und § 104 Abs. 3 bis 5 gelten sinngemäß.
+(2) Aussonderungs- und Absonderungsrechte an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlöschen, wenn sie nicht bis zur Abstimmung über einen Zahlungsplan geltend gemacht worden sind. Muss die Zahlungsplantagsatzung wegen der Geltendmachung eines solchen Rechts erstreckt werden, so gilt hinsichtlich der Kosten § 107 Abs. 2 sinngemäß.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12039504","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
@@ -1228,11 +1268,11 @@ Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entsch
 (4) Können ein Unternehmen oder einzelne Unternehmensbereiche nicht fortgeführt werden, so hat der Gläubigerausschuß auf Vorschlag des Masseverwalters und mit Genehmigung des Gerichts die für die Beteiligten günstigste Art der Verwertung des Unternehmens oder einzelner Unternehmensbereiche zu bestimmen; hiebei ist stets zu prüfen, ob statt der Abwicklung des Vermögens eine andere Art der Verwertung, insbesondere die Gesamtveräußerung des Unternehmens oder einzelner Unternehmensbereiche, vorteilhafter ist.
 
 ## § 114b
-<!-- {"label":"§ 114b","id":"NOR12040952","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 114b","id":"NOR40030182","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Inhalt der Berichtstagsatzung**
 §114b. (1) Der Masseverwalter hat in der Berichtstagsatzung zu berichten, ob die Voraussetzungen für eine sofortige Schließung des gesamten Unternehmens oder einzelner Unternehmensbereiche, eine auf bestimmte Zeit befristete Fortführung oder eine Fortführung auf einstweilen unbestimmte Zeit gegeben sind sowie ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird. In der Begründung seines Berichts hat der Masseverwalter in einer der Größe und Bedeutung des Falles angemessenen Weise auf die Markt-, Unternehmens- und Finanzlage einzugehen.
-(2) Sind die Voraussetzungen für eine Fortführung auf einstweilen unbestimmte Zeit gegeben und entspricht ein Zwangsausgleich, dessen Erfüllung voraussichtlich möglich ist, dem gemeinsamen Interesse der Konkursgläubiger, so hat das Konkursgericht nach Anhörung der Konkursgläubiger mit Beschluß die Fortführung auszusprechen und dem Gemeinschuldner auf dessen Antrag eine Frist zum Zwangsausgleichsantrag einzuräumen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig. Die Frist darf 14 Tage nicht übersteigen. Währenddessen darf das Unternehmen nicht verwertet werden.
+(2) Sind die Voraussetzungen für eine Fortführung auf einstweilen unbestimmte Zeit gegeben und entspricht ein Zwangsausgleich, dessen Erfüllung voraussichtlich möglich ist, dem gemeinsamen Interesse der Konkursgläubiger, so hat das Konkursgericht nach Anhörung der Konkursgläubiger mit Beschluß die Fortführung auszusprechen und dem Gemeinschuldner auf dessen Antrag eine Frist zum Zwangsausgleichsantrag einzuräumen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig. Die Frist darf 14 Tage nicht übersteigen. Währenddessen darf das Unternehmen nicht verwertet werden. Der Beschluss auf Fortführung ist öffentlich bekannt zu machen.
 
 ## § 114c
 <!-- {"label":"§ 114c","id":"NOR12039507","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -1251,49 +1291,46 @@ Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entsch
 (4) Das Konkursgericht hat die Schließung eines Unternehmens jedenfalls ein Jahr nach Konkurseröffnung anzuordnen oder zu bewilligen, wenn nicht innerhalb dieser Frist ein Zwangsausgleichsvorschlag angenommen wurde. Die Frist ist auf Antrag des Masseverwalters zu erstrecken, wenn die Schließung dem gemeinsamen Interesse der Gläubiger widerspricht oder andere gleich wichtige Gründe vorliegen. Die Frist kann auch mehrmals, jedoch höchstens insgesamt um ein Jahr erstreckt werden.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40021809","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 116","id":"NOR40030183","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-**Der Genehmigung des Gläubigerausschusses**
-vorbehaltene Geschäfte,
-- a) mit Rücksicht auf den Wert des Gegenstandes.
-§116.
-Der Genehmigung des Gläubigerausschusses bedarf, wenn es sich um einen Wert von mehr als 35000Euro handelt, die Entscheidung:
-- 1. über die freiwillige Veräußerung einer unbeweglichen Sache, eines Seeschiffes oder von Gerechtsamen des Gemeinschuldners;
-- 2. über den Abschluß von Vergleichen oder von Schiedsverträgen;
-- 3. über die Verwertung von Ansprüchen auf fortlaufende Bezüge, Renten und wiederkehrende Leistungen von unbestimmter Dauer;
-- 4. über die Erfüllung oder Aufhebung von Rechtsgeschäften des Gemeinschuldners;
-- 5. über die Anerkennung von Aussonderungs-, Absonderungs-, Aufrechnungsansprüchen und Masseforderungen sowie über die Einlösung von Pfändern.
+**Dem Konkursgericht mitzuteilende Geschäfte**
+§116. (1) Der Masseverwalter hat dem Konkursgericht mindestens acht Tage im Vorhinein folgende Geschäfte zusammen mit der Äußerung des Gläubigerausschusses mitzuteilen:
+- 1. den Abschluss von Vergleichen,
+- 2. das Anerkenntnis von strittigen Aussonderungs-, Absonderungs- und Aufrechnungsansprüchen sowie von strittigen Masseforderungen,
+- 3. die Erhebung von Anfechtungsklagen und den Eintritt in Anfechtungsprozesse, die zur Zeit der Konkurseröffnung anhängig sind,
+- 4. die Erfüllung oder Aufhebung von zweiseitigen Verträgen, die vom Gemeinschuldner und dem anderen Teil zur Zeit der Konkurseröffnung noch nicht oder nicht vollständig erfüllt worden sind.
+(2) Der Mitteilung bedarf es nicht, wenn der Wert 100000Euro nicht übersteigt.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12039509","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 117","id":"NOR40030184","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-b) ohne Rücksicht auf den Wert des Gegenstandes.
-§117.
-Der Genehmigung des Gläubigerausschusses und des Konkursgerichts bedarf ohne Rücksicht auf den Wert des Gegenstandes die Veräußerung des Unternehmens des Gemeinschuldners oder seines Anteiles an einem Unternehmen sowie die Veräußerung des ganzen beweglichen Anlage- und Umlaufvermögens oder eines wesentlichen Teils davon. Eine solche Veräußerung soll in der Regel nicht ohne vorhergehende Verlautbarung durch öffentliche Blätter vorgenommen werden.
+**Genehmigungspflichtige Geschäfte**
+§117. (1) Der Genehmigung des Gläubigerausschusses und des Konkursgerichts bedürfen ohne Rücksicht auf den Wert des Gegenstands folgende Geschäfte:
+- 1. die Veräußerung oder Verpachtung des Unternehmens des Gemeinschuldners oder seines Anteils an einem Unternehmen im Sinne des §228 Abs.1 und 2 HGB,
+- 2. die Veräußerung oder Verpachtung des gesamten beweglichen Anlage- und Umlaufvermögens oder eines für den Betrieb notwendigen Teils davon und
+- 3. die freiwillige Veräußerung oder Verpachtung einer unbeweglichen Sache.
+(2) Der Masseverwalter hat die beabsichtigte Veräußerung oder Verpachtung öffentlich bekannt zu machen, insbesondere durch Aufnahme in die Ediktsdatei für 14 Tage.
+(3) Die Genehmigung setzt voraus, dass seit dem Beginn der Bekanntmachung der beabsichtigten Veräußerung oder Verpachtung mindestens 14 Tage, oder wenn bei Aufschub der Genehmigung das Verkaufsobjekt beträchtlich an Wert verlieren würde, acht Tage vergangen sind.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12023360","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 118","id":"NOR40030185","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Einvernehmung des Gemeinschuldners.
-Dringliche Fälle.
-§118.
-(1) Vor Beschlußfassung über die in den §§116 und 117 bezeichneten Angelegenheiten ist, wenn tunlich, der Gemeinschuldner einzuvernehmen.
-(2) In dringenden Fällen kann auf Antrag des Masseverwalters die Vornahme der in den §§116 und 117 bezeichneten Rechtshandlungen und Geschäfte vom Konkursgerichte bewilligt werden.
+**Äußerung des Gemeinschuldners**
+§118. (1) Der Masseverwalter hat dem Gemeinschuldner Gelegenheit zu geben, sich zu den in den §§116 und 117 bezeichneten Angelegenheiten zu äußern und das Ergebnis oder die einer solchen Äußerung entgegenstehenden Hindernisse dem Gläubigerausschuss und dem Konkursgericht mitzuteilen.
+(2) Das Konkursgericht hat dem Gemeinschuldner, soweit dies rechtzeitig möglich und im Hinblick auf Abs.1 noch geboten ist, Gelegenheit zur Äußerung (§175 Abs.3) zu geben.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12040953","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 119","id":"NOR40030186","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Gerichtliche Veräußerung.
-§119.
-(1) Die zur Konkursmasse gehörenden Sachen sind, sofern nicht eine andere Verwertungsart beschlossen wird, auf Antrag des Masseverwalters gerichtlich zu veräußern.
-(2) Auf solche Veräußerungen sind die Vorschriften der Exekutionsordnung mit nachstehenden Abweichungen sinngemäß anzuwenden:
+**Gerichtliche Veräußerung.**
+**§119.**
+(1) Die zur Konkursmasse gehörenden Sachen sind nur dann gerichtlich zu veräußern, wenn dies auf Antrag des Masseverwalters vom Konkursgericht beschlossen wird.
+(2) Auf gerichtliche Veräußerungen sind die Vorschriften der Exekutionsordnung mit nachstehenden Abweichungen sinngemäß anzuwenden:
 - 1. dem Masseverwalter kommt die Stellung eines betreibenden Gläubigers zu;
-- 2. die Rechtsfolgen einer Versäumung der in den §§145, Absatz 1, und 188, Absatz 2, E. O. bezeichneten Fristen im Versteigerungsverfahren treten nicht ein;
-- 3. die Vorschriften der §§151, Absatz 3, 200, Z3, und 282 E. O., wonach vor Ablauf eines halben Jahres beziehungsweise von drei Monaten vom Versteigerungstermine oder seit der Einstellung eine neue Versteigerung nicht beantragt werden kann, finden keine Anwendung;
-- 4. die Einhaltung der in den §§140, Absatz 1, und 169, Absatz 2, E. O. bestimmten Zwischenfristen für die Vornahme der Schätzung und der Versteigerung ist nicht erforderlich;
-- 5. die Vorschriften des §142, Absatz 1, E. O. über das Unterbleiben einer Schätzung finden Anwendung, wenn eine Schätzung im Laufe des Verfahrens vorgenommen wurde;
-- 6. der Kostenersatz des Masseverwalters für die Veräußerung einer Sondermasse richtet sich nach §82d.
-(3) Die Veräußerung und die Verteilung des Erlöses unter die Absonderungsgläubiger ist durch das Exekutionsgericht vorzunehmen.
+- 2. §200 Z3 EO, wonach vor Ablauf eines halben Jahres seit dem Antrag auf Einstellung eine neue Versteigerung nicht beantragt werden kann, sowie die Frist zum Antrag auf Änderung der gesetzlichen Versteigerungsbedingungen nach §146 Abs.2 EO und die Zweijahresfrist des §151 Abs.3 EO sind nicht anzuwenden;
+- 3. die Einhaltung der in §140 Abs.1 und §169 Abs.2 EO bestimmten Zwischenfristen für die Vornahme der Schätzung und der Versteigerung ist nicht erforderlich;
+- 4. der Kostenersatz des Masseverwalters für die Veräußerung einer Sondermasse richtet sich nach §82d.
+(3) Bei einer gerichtlichen Veräußerung hat das Exekutionsgericht die Veräußerung und die Verteilung des Erlöses unter die Absonderungsgläubiger vorzunehmen.
 (4) Der Masseverwalter kann in jedes gegen den Gemeinschuldner im Zuge befindliche Zwangsvollstreckungsverfahren als betreibender Gläubiger eintreten.
 (5) Der Gläubigerausschuß kann mit Genehmigung des Konkursgerichts beschließen, daß von der Veräußerung von Forderungen, deren Eintreibung keinen ausreichenden Erfolg verspricht, und von der Veräußerung von Sachen unbedeutenden Wertes abzusehen sei und daß diese Forderungen und Sachen dem Gemeinschuldner zur freien Verfügung überlassen werden.
 
@@ -1307,6 +1344,13 @@ Gerichtliche Veräußerung.
 (3) Befinden sich solche Sachen in der Gewahrsame von Absonderungsgläubigern, deren Forderungen fällig sind, so kann das Konkursgericht auf Antrag des Masseverwalters nach Einvernehmung der Absonderungsgläubiger eine angemessene Frist bestimmen, innerhalb deren sie die Sache verwerten müssen. Wird die Sache innerhalb dieser Frist nicht verwertet, so kann das Konkursgericht deren Herausgabe zur Verwertung anordnen. Ein Rechtsmittel gegen diesen Beschluß ist unzulässig.
 (4) Die Vorschriften des Absatzes 3 finden auch auf Gläubiger Anwendung, die befugt sind, sich aus dem Pfande ohne gerichtliche Dazwischenkunft zu befriedigen; Anstalten, denen diese Befugnis auf Grund ihrer gesetzlich festgestellten oder staatlich genehmigten Satzungen zusteht, sind jedoch nur zur Erteilung der vom Masseverwalter geforderten Auskünfte verpflichtet.
 
+## § 120a
+<!-- {"label":"§ 120a","id":"NOR40030187","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+**Aufschiebung des Exekutionsverfahrens**
+§120a. (1) Das Exekutionsgericht hat auf Antrag des Masseverwalters oder auf Ersuchen des Konkursgerichts ein Exekutionsverfahren aufzuschieben, wenn eine andere Verwertung in Aussicht genommen ist (§120 Abs.2), es sei denn, die Verfahrensfortsetzung ist für den Absonderungsgläubiger zur Abwendung schwerer wirtschaftlicher Nachteile unerlässlich. Ein solcher Antrag oder ein solches Ersuchen kann hinsichtlich eines eingeleiteten Exekutionsverfahrens nur einmal gestellt werden. Die Frist des §256 Abs.2 EO verlängert sich um die Dauer der Aufschiebung.
+(2) Das Exekutionsgericht hat bei Veräußerung der Sache das Exekutionsverfahren auf Ersuchen des Konkursgerichts einzustellen, sonst nach einem vom Konkursgericht als wirksam erkannten Widerspruch des Absonderungsgläubigers oder nach Ablauf von 90 Tagen ab Einlangen des Aufschiebungsantrags oder des Ersuchens des Konkursgerichts beim Exekutionsgericht auf Antrag des Absonderungsgläubigers fortzusetzen.
+
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12039511","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
@@ -1317,12 +1361,13 @@ Gerichtliche Veräußerung.
 (3) Zur Verhandlung über die Rechnung ist eine Tagsatzung anzuordnen, die öffentlich bekanntzumachen ist und zu der der Masseverwalter, dessen Nachfolger, die Mitglieder des Gläubigerausschusses, der Gemeinschuldner und sämtliche Konkursgläubiger mit dem Bemerken zu laden sind, daß sie in die Rechnung Einsicht nehmen und allfällige Bemängelungen bei der Tagsatzung oder vorher durch Schriftsatz vorbringen können.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12023364","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 122","id":"NOR40030189","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Genehmigung oder Bemänglung.
-§122.
+**Genehmigung oder Bemänglung.**
+**§122.**
 (1) Die Rechnung ist vom Konkursgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung ein Bedenken dagegen nicht obwaltet und Bemänglungen nicht vorgebracht worden sind oder wenn bei der Tagsatzung eine Einigung erzielt worden ist.
 (2) Andernfalls entscheidet das Konkursgericht nach Vornahme der erforderlichen Erhebungen (§173, Abs.5) unter Ausschluß des Rechtsweges.
+(3) Die Entscheidung ist öffentlich bekannt zu machen und dem Masseverwalter sowie dem Gemeinschuldner zuzustellen. Eine Verständigung der Gläubiger findet nur statt, wenn Bemängelungen Folge gegeben worden ist. Sonst sind nur die Gläubiger zu verständigen, deren Bemängelungen verworfen worden sind.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12023365","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1342,14 +1387,23 @@ Ist der Masseverwalter zugleich als Zwangsverwalter bestellt, so hat er über di
 (2) Der Masseverwalter hat dafür zu sorgen, daß die erforderlichen Beträge rechtzeitig verfügbar sind.
 (3) Bei Verweigerung oder Verzögerung der Leistung können die Massegläubiger sich an das Konkursgericht um Abhilfe wenden oder ihre Ansprüche mit Klage gegen den Masseverwalter geltend machen.
 
+## § 124a
+<!-- {"label":"§ 124a","id":"NOR40030191","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+**Masseunzulänglichkeit**
+§124a. (1) Reicht die Konkursmasse nicht aus, um die Masseforderungen zu erfüllen, so hat dies der Masseverwalter unverzüglich dem Konkursgericht anzuzeigen und mit der Befriedigung der Massegläubiger innezuhalten. Er darf jedoch solche Rechtshandlungen vornehmen, die zur Verwaltung und zur Verwertung geboten sind. Daraus herrührende Masseforderungen sind unverzüglich zu befriedigen.
+(2) Das Konkursgericht hat die Masseunzulänglichkeit öffentlich bekannt zu machen. Ab diesem Zeitpunkt kann an den zur Konkursmasse gehörenden Sachen nur mehr wegen Masseforderungen nach Abs.1 dritter Satz ein richterliches Pfand- oder Befriedigungsrecht erworben werden.
+(3) Nach der Verwertung hat der Masseverwalter dem Konkursgericht einen Verteilungsentwurf im Sinne des §47 Abs.2 vorzulegen. Nach Durchführung der Verteilung hat das Konkursgericht den Konkurs aufzuheben (§166).
+(4) Können die Masseforderungen auf Grund geänderter Umstände wieder erfüllt werden, so hat der Masseverwalter dies dem Konkursgericht unverzüglich anzuzeigen. Ab der vom Konkursgericht zu veranlassenden öffentlichen Bekanntmachung der Massezulänglichkeit hat der Masseverwalter wieder nach §124 Abs.1 vorzugehen. Abs.2 zweiter Satz ist nicht mehr anzuwenden.
+
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12040954","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 125","id":"NOR40030192","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 Insbesondere:
 a) Ansprüche des Masseverwalters.
 §125.
 (1) Der Masseverwalter hat bei Beendigung seiner Tätigkeit seine Ansprüche auf Entlohnung sowie auf Ersatz der Barauslagen beim Konkursgericht geltend zu machen. Dabei hat er die für die Bemessung der Entlohnung maßgebenden Umstände, insbesondere die Bemessungsgrundlage für die Entlohnung und die Verdienstlichkeit seiner Tätigkeit, nachvollziehbar darzustellen. Das Konkursgericht kann dem Masseverwalter jederzeit auftragen, seine Ansprüche bekanntzugeben.
-(2) Über die Ansprüche des Masseverwalters hat das Konkursgericht nach Einvernehmung des Gläubigerausschusses und des Gemeinschuldners zu entscheiden. Es hat die Entlohnung entsprechend den Bestimmungen der §§82, 82a, 82b und 82c mit einem Pauschalbetrag festzusetzen. Die Entscheidung ist dem Masseverwalter, dem Gemeinschuldner und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung mit Rekurs anfechten. Das Gericht zweiter Instanz entscheidet endgültig.
+(2) Über die Ansprüche des Masseverwalters hat das Konkursgericht nach Einvernehmung des Gläubigerausschusses und des Gemeinschuldners zu entscheiden. Es hat die Entlohnung entsprechend den Bestimmungen der §§82, 82a, 82b und 82c mit einem Pauschalbetrag festzusetzen. Die Entscheidung ist dem Masseverwalter, dem Gemeinschuldner und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung mit Rekurs anfechten. Die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls ist den anderen Rekursberechtigten zuzustellen. Diese können binnen 14 Tagen ab Zustellung des Rekurses eine Rekursbeantwortung anbringen. Das Gericht zweiter Instanz entscheidet endgültig.
 (3) Auf die Ansprüche des Masseverwalters können vom Konkursgericht nach Einvernehmung des Gläubigerausschusses Vorschüsse bewilligt werden.
 (4) Kosten des Masseverwalters, die er anläßlich der gerichtlichen Veräußerung von Sachen und der Verteilung des Erlöses beim Exekutionsgerichte zu beanspruchen hat, sind von diesem festzusetzen.
 (5) Vereinbarungen des Masseverwalters mit dem Gemeinschuldner oder den Gläubigern über die Höhe der Entlohnung und des Barauslagenersatzes sind ungültig.
@@ -1394,11 +1448,11 @@ Befriedigung der Konkursgläubiger.
 (3) Im Verteilungsentwurfe sind sämtliche Forderungen in ihrer Rangordnung, ferner das zur Verteilung verfügbare Vermögen und die Beträge anzuführen, die auf jede einzelne Forderung entfallen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12039514","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 130","id":"NOR40030195","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Entscheidung über den Verteilungsentwurf.
-§130.
-(1) Das Konkursgericht hat die Vorlage des Verteilungsentwurfs nach dessen Prüfung und allfälliger Berichtigung öffentlich bekanntzumachen und den Gemeinschuldner sowie die Gläubiger davon mit dem Beifügen zu verständigen, daß es ihnen freisteht, Einsicht zu nehmen und binnen 14 Tagen ihre Erinnerungen anzubringen. Zugleich ist ihnen und dem Masseverwalter sowie den Mitgliedern des Gläubigerausschusses die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
+**Entscheidung über den Verteilungsentwurf.**
+**§130.**
+(1) Das Konkursgericht hat die Vorlage des Verteilungsentwurfs nach dessen Prüfung und allfälliger Berichtigung und die darin vorgesehene Verteilungsquote öffentlich bekannt zu machen und den Gemeinschuldner sowie die Gläubiger davon mit dem Beifügen zu verständigen, dass es ihnen freisteht, Einsicht zu nehmen und binnen 14 Tagen ihre Erinnerungen anzubringen. Zugleich ist ihnen und dem Masseverwalter sowie den Mitgliedern des Gläubigerausschusses die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
 (2) Der Verteilungsentwurf ist vom Konkursgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung ein Bedenken dagegen nicht obwaltet und wenn Erinnerungen nicht vorgebracht oder bei der Tagsatzung zurückgezogen worden sind.
 (3) Andernfalls entscheidet das Konkursgericht nach Vornahme der erforderlichen Erhebungen (§173, Abs.5) unter Ausschluß des Rechtsweges.
 (4) Die Entscheidung ist öffentlich bekanntzumachen und dem Masseverwalter sowie dem Gemeinschuldner zuzustellen. Eine Verständigung der Gläubiger findet nur statt, wenn Erinnerungen Folge gegeben worden ist. Sonst sind nur die Gläubiger zu verständigen, deren Erinnerungen verworfen worden sind.
@@ -1555,11 +1609,11 @@ Ausgleichstagsatzung.
 Vor Beginn der Abstimmung hat der Masseverwalter über die wirtschaftliche Lage und die bisherige Geschäftsführung des Gemeinschuldners sowie über die Ursachen seines Vermögensverfalles und über die voraussichtlichen Ergebnisse einer Durchführung des Konkursverfahrens zu berichten.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12039519","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 147","id":"NOR40030197","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Erfordernisse für die Annahme des Antrages.
-§147.
-(1) Zur Annahme des Ausgleichsantrags ist erforderlich, daß die Mehrheit der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger dem Antrag zustimmt und daß die Gesamtsumme der Forderungen der zustimmenden Konkursgläubiger wenigstens drei Viertel der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger beträgt. §92 Abs.1 ist nicht anzuwenden.
+**Erfordernisse für die Annahme des Antrages.**
+**§147.**
+(1) Zur Annahme des Ausgleichsantrags ist erforderlich, daß die Mehrheit der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger dem Antrag zustimmt und daß die Gesamtsumme der Forderungen der zustimmenden Konkursgläubiger wenigstens drei Viertel der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger beträgt. §92 Abs.1 ist nicht anzuwenden. Die Annahme des Ausgleichsantrags ist öffentlich bekannt zu machen.
 (2) Wird nur eine der Mehrheiten erreicht, so kann der Gemeinschuldner bis zum Schlusse der Tagsatzung begehren, daß bei einer neuerlichen Tagsatzung abermals abgestimmt wird.
 (3) Die Gläubiger sind an ihre Erklärungen bei der ersten Tagsatzung nicht gebunden.
 
@@ -1606,12 +1660,13 @@ Rechte der Masse- und Konkursgläubiger.
 Die Rechte der Konkursgläubiger gegen Bürgen oder Mitschuldner des Gemeinschuldners sowie gegen Rückgriffsverpflichtete können ohne ausdrückliche Zustimmung der Berechtigten durch den Ausgleich nicht beschränkt werden.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12040959","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 152","id":"NOR40030199","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Gerichtliche Bestätigung des Ausgleiches.
-§152.
+**Gerichtliche Bestätigung des Ausgleiches.**
+**§152.**
 (1) Der Ausgleich bedarf der Bestätigung durch das Konkursgericht.
-(2) Die Entscheidung des Konkursgerichts über die Bestätigung des Ausgleichs ist allen Konkursgläubigern und den übrigen Beteiligten zuzustellen. Wird der Ausgleich bestätigt, so hat die Entscheidung dessen wesentliche Bestimmungen anzugeben; sie ist öffentlich bekanntzumachen.
+(2) Die Entscheidung des Konkursgerichts über die Bestätigung des Ausgleichs ist allen Konkursgläubigern und den übrigen Beteiligten zuzustellen. Wird der Ausgleich bestätigt, so hat die Entscheidung dessen wesentliche Bestimmungen anzugeben.
+(3) Die Entscheidung über die Bestätigung ist öffentlich bekannt zu machen.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12023396","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1689,24 +1744,22 @@ Gegen die Bestätigung des Ausgleiches kann von jedem Beteiligten, der dem Ausgl
 (3) Der Sachwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Obliegt es dem Sachwalter nicht, Vermögen des Schuldners zu verwerten, so beträgt die Entlohnung in der Regel 10% der dem Masseverwalter zugesprochenen Entlohnung; sonst ist die Entlohnung in sinngemäßer Anwendung des §82 Abs.1 zu bemessen. §§82b, 82c sowie 125 Abs.1, 2, 3 und 5 sind entsprechend anzuwenden, wobei insbesondere auch zu berücksichtigen ist, ob der Ausgleich erfüllt worden ist.
 
 ## § 157c
-<!-- {"label":"§ 157c","id":"NOR12023404","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 157c","id":"NOR40030201","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-Überwachung und Enthebung des Sachwalters
-§157c. (1) Das Konkursgericht hat den Sachwalter zu überwachen;
-§84 ist entsprechend anzuwenden.
-(2) Das Gericht kann den Sachwalter aus wichtigen Gründen entheben;
-§35 Abs.2 und 3 AO ist entsprechend anzuwenden.
-(3) Lehnt der Sachwalter die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Konkursgericht einen anderen Sachwalter zu bestellen. Die Bestellung eines anderen Sachwalters ist öffentlich bekanntzumachen; §80 Abs.2, 3 und 5 ist entsprechend anzuwenden.
+**Überwachung und Enthebung des Sachwalters**
+§157c. (1) Das Konkursgericht hat den Sachwalter zu überwachen; §84 ist entsprechend anzuwenden.
+(2) Das Gericht kann den Sachwalter aus wichtigen Gründen entheben;§35 Abs.2 und 3 AO ist entsprechend anzuwenden.
+(3) Lehnt der Sachwalter die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Konkursgericht einen anderen Sachwalter zu bestellen. Die Bestellung eines anderen Sachwalters ist öffentlich bekanntzumachen; §80 Abs.2, 3 und 5 sowie §80b sind entsprechend anzuwenden.
 
 ## § 157d
-<!-- {"label":"§ 157d","id":"NOR12023405","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 157d","id":"NOR40030203","since":"2002-07-01"} -->
 
 **Mehrere Sachwalter**
 §157d. (1) Ein Vorsitzender der Sachwalter führt diejenigen Geschäfte allein, die eine Überwachung gewöhnlich mit sich bringt, es sei denn, die Sachwalter haben gemeinsam bestimmt, daß bestimmte Arten solcher Geschäfte ihrer Zustimmung bedürfen. Soweit der Vorsitzende nicht zur alleinigen Geschäftsführung berechtigt ist, steht sie den Sachwaltern gemeinsam zu. Gleiches gilt, wenn der Schuldner im Ausgleich keine Person als Vorsitzenden bezeichnet hat.
 (2) Jeder Sachwalter kann einer Handlung des Vorsitzenden mit der Wirkung widersprechen, daß die Handlung der gemeinsamen Zustimmung der Sachwalter bedarf.
 (3) Zu einem Beschluß der Sachwalter bedarf es so vieler Stimmen, als es der Mehrheit der Sachwalter entspricht; bei Stimmengleichheit entscheidet der Vorsitzende.
 (4) In allen gemeinsamen Angelegenheiten werden die Sachwalter durch den Vorsitzenden gerichtlich und außergerichtlich vertreten. Hat der Schuldner jedoch im Ausgleich mehrere Personen als Vertreter der Sachwalter nach außen bezeichnet, ohne die Art der Vertretung anzugeben, so sind sie hiezu nur gemeinsam befugt; ist jedoch ihnen gegenüber eine Willenserklärung abzugeben, so genügt die Abgabe gegenüber einem von ihnen.
-(5) Lehnt der Vorsitzende der Sachwalter die Übernahme der Tätigkeit oder des Vorsitzes ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Konkursgericht einen anderen Vorsitzenden zu bestellen. Die Bestellung eines anderen Vorsitzenden ist öffentlich bekanntzumachen; §80 Abs.2, 3 und 5 ist entsprechend anzuwenden.
+(5) Lehnt der Vorsitzende der Sachwalter die Übernahme der Tätigkeit oder des Vorsitzes ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Konkursgericht einen anderen Vorsitzenden zu bestellen. Die Bestellung eines anderen Vorsitzenden ist öffentlich bekanntzumachen; §80 Abs.2, 3 und 5 sowie §80b sind entsprechend anzuwenden.
 
 ## § 157e
 <!-- {"label":"§ 157e","id":"NOR12023406","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1873,9 +1926,15 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 (4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner freiwilligen kollektivvertragsfähigen Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband vertreten lassen, wenn ein Rechtsstreit über die Forderung eine Arbeitsrechtssache nach §50 ASGG wäre.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12023425","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 173","id":"NOR40030206","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-§173. (1) Die Bestimmungen über die Prozeßkosten, die Sicherheitsleistung, das Ruhen des Verfahrens, die Gerichtsferien und, soweit §172 Abs.3 dritter Satz nichts anderes bestimmt, über die Vertretung durch Rechtsanwälte sind nicht anzuwenden.
+§173. (1) Nicht anzuwenden sind die Bestimmungen über
+- 1. die Prozesskosten,
+- 2. die Sicherheitsleistung,
+- 3. das Ruhen des Verfahrens,
+- 4. die verhandlungsfreie Zeit,
+- 5. die Zustellung zwischen Rechtsanwälten nach §112 ZPO bei schriftlichen Forderungsanmeldungen und Anträgen auf Abschluss eines Zwangsausgleichs und
+- 6. die Vertretung durch Rechtsanwälte, soweit §172 Abs.3 dritter Satz nichts anderes bestimmt.
 (2) Anträge können durch Schriftsatz angebracht oder mündlich zu Protokoll erklärt werden. §§432 und 435 ZPO sind anzuwenden.
 (3) Für mündliche Verhandlungen gilt §59 EO.
 (4) Die gerichtlichen Entscheidungen können, soweit die Konkursordnung nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen.
@@ -1968,24 +2027,23 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 §182. Betreibt der Schuldner kein Unternehmen, so ist Konkursgericht das zum Zeitpunkt der Antragstellung örtlich zuständige Bezirksgericht; in Wien das Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist (Schuldenregulierungsverfahren).
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12039530","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 183","id":"NOR40030208","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Antrag des Schuldners**
 §183. (1) Wenn es an einem zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Konkursantrag aus diesem Grund nicht abzuweisen, wenn der Schuldner
 - 1. ein genaues Vermögensverzeichnis vorlegt, das Vermögensverzeichnis eigenhändig unterschrieben hat und sich zugleich bereit erklärt, vor dem Konkursgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand vollständig sind und daß er von seinem Vermögen nichts verschwiegen hat,
 - 2. einen zulässigen Zahlungsplan vorlegt, dessen Annahme beantragt und bescheinigt, daß er den Zahlungsplan erfüllen wird, und
-- 3. die Einleitung eines Abschöpfungsverfahrens beantragt und bescheinigt, daß die Erteilung einer Restschuldbefreiung zu erwarten ist,
-und kein Einleitungshindernis offenkundig vorliegt.
+- 3. bescheinigt, dass seine Einkünfte die Kosten des Verfahrens voraussichtlich decken werden.
 (2) Betreibt der Schuldner kein Unternehmen, so muß er auch bescheinigen, daß ein außergerichtlicher Ausgleich, insbesondere vor einer bevorrechteten Schuldnerberatungsstelle oder einem bevorrechteten Gläubigerschutzverband, gescheitert ist oder gescheitert wäre.
 (3) Die Bescheinigungen nach Abs.1 und 2 müssen in urkundlicher Form erfolgen.
 (4) Das Gericht kann dem Schuldner eine Frist zur Vorlage des Vermögensverzeichnisses und des Zahlungsplans bewilligen.
 (5) Solange die Voraussetzungen nach Abs.1 vorliegen, ist §166 nicht anzuwenden.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR12037265","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 184","id":"NOR40030209","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Verfahrenskosten**
-§184. (1) Soweit die Kosten eines nach §183 eröffneten Verfahrens, sobald sie feststehen und fällig sind, nicht aus der Masse bezahlt werden können, sind sie vorläufig aus Amtsgeldern zu zahlen.
+§184. (1) Soweit die Kosten eines nach §183 eröffneten Verfahrens, sobald sie feststehen und fällig sind, nicht aus der Masse bezahlt werden können, sind sie vorläufig aus Amtsgeldern zu zahlen. Gleiches gilt für die Kosten eines Verfahrens, bei dem das Vorliegen der Voraussetzungen nach §183 festgestellt wird, und für die Kosten eines nach §195a fortgesetzten Verfahrens.
 (2) Die aus Amtsgeldern gezahlten Beträge sind dem Bund unmittelbar
 - 1. aus der Konkursmasse und
 - 2. im Abschöpfungsverfahren aus den Beträgen, die der Treuhänder durch Abtretung der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlangt, und aus sonstigen Leistungen des Schuldners oder Dritter, die der Treuhänder erhält,
@@ -1993,24 +2051,25 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Der Schuldner ist mit Beschluß zur Nachzahlung der Beträge zu verpflichten, die vorläufig aus Amtsgeldern gezahlt und dem Bund noch nicht ersetzt wurden, soweit und sobald er ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Drei Jahre nach Beendigung oder Einstellung des Abschöpfungsverfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12037266","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 185","id":"NOR40030211","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Vermögensverzeichnis**
-§185. (1) In das Vermögensverzeichnis sind die einzelnen Vermögensstücke und Verbindlichkeiten unter Anführung ihres Betrags oder Werts aufzunehmen:
-- 1. Bei Forderungen sind die Person des Schuldners, der Schuldgrund, der Zeitpunkt der Fälligkeit und etwa bestehende Sicherheiten anzugeben. Unter den Forderungen sind insbesondere die Einkünfte aus einem Arbeitsverhältnis oder sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, deren Höhe in den letzten drei Monaten (samt Sonderzahlungen) sowie die für die Ermittlung des unpfändbaren Freibetrags nach §291 Abs.1 EO abzuziehenden Beträge, die Unterhaltsverpflichtungen sowie die für die Zusammenrechnung, Erhöhung und Herabsetzung des unpfändbaren Freibetrags maßgebenden Umstände anzuführen. Es ist weiters anzugeben, ob und inwieweit die Forderungen vermutlich einbringlich sein werden. Ist eine Forderung streitig, so ist darauf hinzuweisen.
+§ 185. (1) In das Vermögensverzeichnis sind die einzelnen Vermögensstücke und Verbindlichkeiten unter Anführung ihres Betrags oder Werts aufzunehmen:
+- 1. Bei Forderungen sind die Person des Schuldners, der Schuldgrund, der Zeitpunkt der Fälligkeit und etwa bestehende Sicherheiten anzugeben. Unter den Forderungen sind insbesondere die Einkünfte aus einem Arbeitsverhältnis oder sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, deren Höhe in den letzten drei Monaten (samt Sonderzahlungen) sowie die für die Ermittlung des unpfändbaren Freibetrags nach § 291 Abs. 1 EO abzuziehenden Beträge, die Unterhaltsverpflichtungen sowie die für die Zusammenrechnung, Erhöhung und Herabsetzung des unpfändbaren Freibetrags maßgebenden Umstände anzuführen. Es ist weiters anzugeben, ob und inwieweit die Forderungen vermutlich einbringlich sein werden. Ist eine Forderung streitig, so ist darauf hinzuweisen.
 - 2. Bei Verbindlichkeiten sind die Person des Gläubigers, der Schuldgrund, der Zeitpunkt der Fälligkeit und etwa bestehende Sicherheiten anzugeben. Unter den Verbindlichkeiten sind insbesondere die laufenden Verbindlichkeiten, wie zB Wohnungskosten, Unterhaltsverpflichtungen und Versicherungsprämien, anzuführen. Bei Verbindlichkeiten, die dem Gläubiger ein Recht auf abgesonderte Befriedigung gewähren, ist die Höhe des mutmaßlichen Ausfalls anzugeben. Ist die Schuld streitig, so ist darauf hinzuweisen.
-- 3. Bei allen Gläubigern und Schuldnern, ist die Anschrift anzugeben. Ist ein Gläubiger oder ein Schuldner naher Angehöriger (§32 Abs.1) des Schuldners, so ist darauf hinzuweisen.
-(2) Im Vermögensverzeichnis hat der Schuldner auch anzugeben, ob innerhalb der letzten zwei Jahre vor Stellung des Antrags zwischen ihm und seinen nahen Angehörigen eine Vermögensauseinandersetzung stattgefunden hat, ferner ob und welche Verfügungen über Vermögensgegenstände er innerhalb der letzten zwei Jahre vor Stellung des Antrages zugunsten seiner nahen Angehörigen vorgenommen hat. Unentgeltliche Verfügungen bleiben, soweit sie nach §29 Z1 der Anfechtung entzogen sind, außer Betracht.
-(3) Der Schuldner hat die Angaben nach Abs.1, soweit zumutbar, zu belegen.
+- 3. Bei allen Gläubigern und Schuldnern, ist die Anschrift anzugeben. Ist ein Gläubiger oder ein Schuldner naher Angehöriger (§ 32 Abs. 1) des Schuldners, so ist darauf hinzuweisen.
+(2) Im Vermögensverzeichnis hat der Schuldner auch anzugeben, ob innerhalb der letzten zehn Jahre vor Stellung des Antrags zwischen ihm und seinen nahen Angehörigen eine Vermögensauseinandersetzung stattgefunden hat, ferner ob und welche Verfügungen über Vermögensgegenstände er innerhalb der letzten zehn Jahre vor Stellung des Antrages zugunsten seiner nahen Angehörigen vorgenommen hat. Unentgeltliche Verfügungen bleiben, soweit sie nach § 29 Z 1 der Anfechtung entzogen sind, außer Betracht.
+(3) Der Schuldner hat die Angaben nach Abs. 1, soweit zumutbar, zu belegen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR12037267","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 186","id":"NOR40030212","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Eigenverwaltung**
 §186. (1) Im Schuldenregulierungsverfahren steht dem Schuldner, sofern das Gericht nicht anderes bestimmt, die Verwaltung der Konkursmasse zu (Eigenverwaltung).
 (2) Das Gericht hat dem Schuldner die Eigenverwaltung zu entziehen und einen Masseverwalter zu bestellen, wenn
 - 1. die Vermögensverhältnisse des Schuldners nicht überschaubar sind, insbesondere wegen der Zahl der Gläubiger und der Höhe der Verbindlichkeiten, oder
-- 2. Umstände bekannt sind, die erwarten lassen, daß die Eigenverwaltung zu Nachteilen für die Gläubiger führen wird.
+- 2. Umstände bekannt sind, die erwarten lassen, daß die Eigenverwaltung zu Nachteilen für die Gläubiger führen wird, oder
+- 3. der Schuldner nicht ein genaues Vermögensverzeichnis vorgelegt hat.
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR12039531","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -2089,18 +2148,29 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 - 2. die für das Verfahren und die Annahme des Zahlungsplans geltenden Vorschriften nicht beachtet worden sind, es sei denn, daß diese Mängel nachträglich behoben werden können oder nach der Sachlage nicht erheblich sind, oder
 - 3. wenn der Zahlungsplan durch eine gegen §150 Abs.5 verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
 
+## § 195a
+<!-- {"label":"§ 195a","id":"NOR40030214","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+**Verbesserter Zahlungsplan**
+§195a. (1) Der Konkurs ist nach Ablehnung eines Zahlungsplans durch die Gläubiger auf Antrag des Schuldners mit Beschluss fortzusetzen, wenn er bescheinigt, dass
+- 1. seine Einkünfte die Kosten des Verfahrens voraussichtlich decken werden und
+- 2. innerhalb von zwei Jahren eine Verbesserung seiner Einkommenslage zu erwarten ist. Dies ist insbesondere anzunehmen, wenn der Schuldner derzeit auf Karenz ist oder den Präsenzdienst bzw. Zivildienst leistet, wenn der Abschluss einer beruflichen (Zusatz)Ausbildung durch den Schuldner bevorsteht oder ein arbeitsloser Schuldner die Voraussetzungen für einen Pensionsbezug erwirbt.
+(2) Der Schuldner hat einen solchen Antrag spätestens in der Zahlungsplantagsatzung zu stellen. Im Beschluss, mit dem die Fortsetzung des Konkursverfahrens ausgesprochen wird, ist auch eine angemessene, zwei Jahre nicht übersteigende Frist zur Vorlage eines geänderten oder neuen Zahlungsplans zu bestimmen. Der Beschluss ist öffentlich bekannt zu machen.
+
 ## § 196
-<!-- {"label":"§ 196","id":"NOR12037277","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 196","id":"NOR40030215","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Aufhebung des Konkurses - Nichtigkeit des Zahlungsplans**
 §196. (1) Der Konkurs ist nach Eintritt der Rechtskraft der Bestätigung des Zahlungsplans aufzuheben.
-(2) Zahlt der Schuldner die Masseforderungen nicht binnen einer vom Gericht angemessen festzusetzenden Frist, die drei Jahre nicht übersteigen darf, so ist der Zahlungsplan nichtig.
+(2) Zahlt der Schuldner die Masseforderungen nicht binnen einer vom Gericht angemessen festzusetzenden Frist, die drei Jahre nicht übersteigen darf, so ist der Zahlungsplan nichtig. Die Nichtigkeit des Zahlungsplans tritt erst dann ein, wenn der Schuldner die Masseforderungen trotz Aufforderung unter Einräumung einer mindestens vierwöchigen Nachfrist nicht gezahlt hat. Die Aufforderung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR12037278","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 197","id":"NOR40030217","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Berücksichtigung nicht angemeldeter Forderungen**
-§197. Konkursgläubiger, die ihre Forderungen bei Abstimmung über den Zahlungsplan nicht angemeldet haben, haben Anspruch auf die nach dem Zahlungsplan zu zahlende Quote nur insoweit, als diese der Einkommens- und Vermögenslage des Schuldners entspricht. §156 Abs.6 bleibt unberührt.
+§197. (1) Konkursgläubiger, die ihre Forderungen bei Abstimmung über den Zahlungsplan nicht angemeldet haben, haben Anspruch auf die nach dem Zahlungsplan zu zahlende Quote nur insoweit, als diese der Einkommens- und Vermögenslage des Schuldners entspricht. §156 Abs.6 bleibt unberührt.
+(2) Ob die zu zahlende Quote der nachträglich hervorgekommenen Forderung der Einkommens- und Vermögenslage des Schuldners entspricht, hat das Konkursgericht auf Antrag vorläufig zu entscheiden (§66 AO).
+(3) Zu Gunsten eines Konkursgläubigers, der seine Forderung nicht angemeldet hat, kann die Exekution nur so weit stattfinden, als ein Beschluss nach Abs.2 ergangen ist. Der Gläubiger hat dem Exekutionsantrag auch eine Ausfertigung des Beschlusses nach Abs.2 samt Bestätigung der Vollstreckbarkeit anzuschließen oder darzulegen, dass er die Forderung angemeldet hat. Eine entgegen dem ersten Satz bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12037279","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
@@ -2130,10 +2200,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (4) Der Konkurs ist nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, aufzuheben. Für die Aufhebung des Konkurses gilt §79. In der Bekanntmachung über die Aufhebung des Konkurses ist auf den rechtskräftigen Beschluß nach Abs.1 hinzuweisen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR12037282","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 201","id":"NOR40030219","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Einleitungshindernisse**
-§201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist abzuweisen, wenn
+§201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist nur abzuweisen, wenn
 - 1. der Schuldner wegen einer Straftat nach den §§156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder
 - 2. der Schuldner während des Konkursverfahrens Auskunfts- oder Mitwirkungspflichten nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
 - 3. der Schuldner innerhalb von drei Jahren vor dem Antrag auf Konkurseröffnung vorsätzlich oder grob fahrlässig die Befriedigung der Konkursgläubiger dadurch vereitelt oder geschmälert hat, daß er unverhältnismäßig Verbindlichkeiten begründet oder Vermögen verschleudert hat, oder
@@ -2143,24 +2213,24 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Das Gericht hat die Einleitung des Abschöpfungsverfahrens nur auf Antrag eines Konkursgläubigers abzuweisen. Der Konkursgläubiger hat den Abweisungsgrund glaubhaft zu machen.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR12037283","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 202","id":"NOR40030221","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Einleitung des Abschöpfungsverfahrens**
-§202. (1) Liegen keine Einleitungshindernisse vor, so leitet das Gericht das Abschöpfungsverfahren ein.
-(2) Zugleich bestimmt das Gericht für die Dauer des Abschöpfungsverfahrens einen Treuhänder, auf den der pfändbare Teil der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach Maßgabe der Abtretungserklärung (§199 Abs.2) übergeht.
+§ 202. (1) Liegen keine Einleitungshindernisse vor und sind die Kosten des Abschöpfungsverfahrens durch die dem Treuhänder zukommenden Beträge voraussichtlich gedeckt, so leitet das Gericht das Abschöpfungsverfahren ein.
+(2) Zugleich bestimmt das Gericht für die Dauer des Abschöpfungsverfahrens einen Treuhänder, auf den der pfändbare Teil der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach Maßgabe der Abtretungserklärung (§ 199 Abs. 2) übergeht.
 (3) Zum Treuhänder kann auch ein bevorrechteter Gläubigerschutzverband bestellt werden.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR12037284","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 203","id":"NOR40030222","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Rechtsstellung des Treuhänders**
-§203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und am Ende des Kalenderhalbjahres an die Gläubiger zu verteilen. Hiebei sind
+§203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und am Ende des Kalenderjahres binnen acht Wochen an die Gläubiger zu verteilen. Hiebei sind
 - 1. die Masseforderungen,
 - 2. die Kosten des Abschöpfungsverfahrens und hierauf
 - 3. die Forderungen der Konkursgläubiger
 nach den für das Konkursverfahren geltenden Bestimmungen zu befriedigen.
 (2) Das Gericht kann auf Antrag der Gläubigerversammlung dem Treuhänder zusätzlich die Aufgabe übertragen, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Die dadurch entstehenden Kosten müssen voraussichtlich gedeckt sein oder bevorschußt werden. Der Treuhänder hat die Konkursgläubiger unverzüglich zu benachrichtigen, wenn er einen Verstoß gegen diese Obliegenheiten feststellt.
-(3) Der Treuhänder hat dem Gericht
+(3) Der Treuhänder hat dem Gericht und auf Aufforderung des Schuldners auch diesem
 - 1. jährlich,
 - 2. nach Ablauf der Abtretungserklärung und
 - 3. bei Beendigung seiner Tätigkeit
@@ -2168,12 +2238,17 @@ Rechnung zu legen.
 (4) §§84 und 87 gelten entsprechend, §87 jedoch mit der Maßgabe, daß die Enthebung von jedem Konkursgläubiger beantragt werden kann.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40021815","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 204","id":"NOR40030223","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-**Vergütung des Treuhänders**
-§204. (1) Die Vergütung des Treuhänders beträgt für die Tätigkeit nach §203 Abs.1 und 3, soweit er nicht höhere Kosten nachweist, 11Euro monatlich. Der Treuhänder kann diese Vergütung von den nach §203 Abs.1 eingehenden Beträgen einbehalten.
-(2) Beantragt der Treuhänder eine höhere Vergütung als nach Abs.1 oder ist die Vergütung höher als die eingehenden Beträge, so gilt
-§125.
+Vergütung des Treuhänders
+§204. (1) Die Vergütung des Treuhänders beträgt in der Regel von
+den ersten 22000Euro der auf Grund der Abtretung oder von
+sonstigem erfassten Vermögen einlangenden Beträge .............. 4%,
+von dem Mehrbetrag bis zu 100000Euro ......................... 2%
+und von dem darüber hinausgehenden Betrag ...................... 1%,
+mindestens jedoch 10Euro monatlich, jeweils zuzüglich Umsatzsteuer.
+Der Treuhänder kann diese Vergütung von den nach §203 Abs.1 eingehenden Beträgen einbehalten.
+(2) §§82b und 82c sind anzuwenden. Ein Erhöhungsgrund liegt auch dann vor, wenn dem Treuhänder die Aufgabe übertragen wurde, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Bei einem Antrag auf Erhöhung oder Herabsetzung entscheidet über die Vergütung das Konkursgericht. §125 ist anzuwenden.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR12039534","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -2191,10 +2266,11 @@ Rechnung zu legen.
 (3) Gegen die Forderung auf die Bezüge, die von der Abtretungserklärung erfaßt werden, kann der Drittschuldner eine Forderung gegen den Schuldner nur aufrechnen, soweit er bei einer Fortdauer des Konkurses nach §§19 und 20 zur Aufrechnung berechtigt wäre.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12037288","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 207","id":"NOR40030226","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Berücksichtigung nicht angemeldeter Forderungen während des Abschöpfungsverfahrens**
-§207. Konkursgläubiger, die ihre Forderungen nicht angemeldet haben, sind bei den Verteilungen nur dann zu berücksichtigen, wenn ihre Forderungen feststehen und die Konkursgläubiger dies dem Treuhänder angezeigt haben.
+§207. (1) Konkursgläubiger, die ihre Forderungen nicht angemeldet haben, sind bei den Verteilungen nur dann zu berücksichtigen, wenn ihre Forderungen feststehen und die Konkursgläubiger dies dem Treuhänder angezeigt haben.
+(2) Für die Forderungsprüfung nach Abs.1 haben die Konkursgläubiger dem Treuhänder 50Euro zuzüglich Umsatzsteuer zu ersetzen. Der Treuhänder kann diese Vergütung von den an den betreffenden Konkursgläubiger auszuzahlenden Beträgen einbehalten.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12037289","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
@@ -2203,10 +2279,10 @@ Rechnung zu legen.
 §208. Wird während des Abschöpfungsverfahrens ein Konkurs eröffnet, so fällt das Vermögen, das vom Abschöpfungsverfahren erfaßt wird, nicht in die Konkursmasse. Dieses Vermögen ist auch der Exekution insoweit entzogen, als der Schuldner es dem Treuhänder herausgibt. Auf Antrag des Schuldners ist die Exekution einzustellen, wenn er zustimmt, daß die in Exekution gezogene Sache dem Treuhänder ausgefolgt wird.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12037290","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 209","id":"NOR40030228","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Aus- und Absonderungsberechtigte**
-§209. (1) Solange der Ausfall bei einem Aus- oder Absonderungsrecht auf zukünftig fällig werdende Forderungen nicht feststeht, hat der Konkursgläubiger dem Treuhänder 14 Tage vor Ende des Kalenderhalbjahrs eine Aufstellung über die offene Forderung zu übersenden, widrigenfalls er bei dieser Verteilung nicht berücksichtigt wird. §132 Abs.2 ist erst nach Erlöschen des Aus- oder Absonderungsrechts anzuwenden.
+§209. (1) Solange der Ausfall bei einem Aus- oder Absonderungsrecht auf zukünftig fällig werdende Forderungen nicht feststeht, hat der Konkursgläubiger dem Treuhänder 14 Tage vor Ende des Kalenderjahres eine Aufstellung über die offene Forderung zu übersenden, widrigenfalls er bei dieser Verteilung nicht berücksichtigt wird. §132 Abs.2 ist erst nach Erlöschen des Aus- oder Absonderungsrechts anzuwenden.
 (2) Nach dem Erlöschen des Aus- oder Absonderungsrechts hat der Treuhänder die Forderung des Konkursgläubigers so lange nicht zu berücksichtigen, bis er eine Aufstellung über den Ausfall erhält. Der Drittschuldner hat das vorzeitige Erlöschen des Aus- oder Absonderungsrechts nach §12a dem Konkursgläubiger und dem Treuhänder mitzuteilen.
 
 ## § 210
@@ -2225,15 +2301,23 @@ Z 2 erfaßtes Vermögen zu verheimlichen oder dessen Erwerb zu unterlassen;
 - 8. keine neuen Schulden einzugehen, die er bei Fälligkeit nicht bezahlen kann.
 (2) Soweit der Schuldner eine selbständige Tätigkeit ausübt, obliegt es ihm, die Gläubiger jedenfalls so zu stellen, als würde er eine angemessene unselbständige Erwerbstätigkeit ausüben. Es darf ihm jedoch nicht mehr verbleiben, als wenn er Einkünfte aus einem Arbeitsverhältnis in der Höhe des Gewinns aus der selbständigen Tätigkeit hätte.
 
+## § 210a
+<!-- {"label":"§ 210a","id":"NOR40030231","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+
+**Auskunftserteilung über die Erfüllung der Obliegenheiten**
+§ 210a. (1) Der Treuhänder hat den Schuldner bei wesentlicher Verminderung der auf Grund der Abtretung einlangenden Beträge aufzufordern, über seine Arbeitssituation zu berichten.
+(2) Hat der Schuldner nicht nach Abs. 1 oder nach § 210 Abs. 1 Z 3 und 5 dem Treuhänder auf sein Verlangen Auskunft erteilt, so hat das Gericht über Mitteilung des Treuhänders den Schuldner einzuvernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen.
+(3) Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren von Amts wegen unabhängig vom Vorliegen der Voraussetzungen nach § 211 Abs. 1 Z 2 vorzeitig einzustellen. Die Ladung hat einen Hinweis auf diese Rechtsfolge zu enthalten. Hat der Schuldner über die Erfüllung seiner Obliegenheiten Auskunft erteilt, so hat das Gericht dem Treuhänder eine Protokollsabschrift zu übermitteln.
+
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12037292","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 211","id":"NOR40030234","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Vorzeitige Einstellung des Abschöpfungsverfahrens**
 §211. (1) Das Gericht hat auf Antrag eines Konkursgläubigers das Abschöpfungsverfahren vorzeitig einzustellen, wenn der Schuldner
-- 1. wegen einer Straftat nach den §§156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder
+- 1. wegen einer Straftat nach den §§156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder die Obliegenheit nach §210 Abs.1 Z8 verletzt oder
 - 2. eine seiner Obliegenheiten verletzt und dadurch die Befriedigung der Konkursgläubiger beeinträchtigt; dies gilt nicht, wenn den Schuldner kein Verschulden trifft.
 Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in dem die Verurteilung bzw. die Obliegenheitsverletzung dem Konkursgläubiger bekanntgeworden ist. Er ist abzuweisen, wenn die Voraussetzungen der Z2 nicht glaubhaft gemacht werden.
-(2) Vor der Entscheidung über den Antrag nach Abs.1 Z2 sind der Treuhänder und der Schuldner zu vernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen. Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren vorzeitig einzustellen.
+(2) Vor der Entscheidung über den Antrag nach Abs.1 Z2 sind der Treuhänder und der Schuldner zu vernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen. Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren vorzeitig einzustellen. Die Ladung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
 (3) Das Gericht hat das Abschöpfungsverfahren bei Tod des Schuldners von Amts wegen vorzeitig einzustellen.
 (4) Der Beschluß über die vorzeitige Einstellung des Verfahrens ist öffentlich bekanntzumachen.
 (5) Mit Eintritt der Rechtskraft der Entscheidung enden die Wirksamkeit der Abtretungserklärung, das Amt des Treuhänders und die Beschränkung der Rechte der Konkursgläubiger.
@@ -2245,7 +2329,7 @@ Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in d
 §212. Wird das Abschöpfungsverfahren vorzeitig eingestellt und ist hinreichendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuß geleistet, so ist das Konkursverfahren auf Antrag eines Konkursgläubigers wieder aufzunehmen.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12037294","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 213","id":"NOR40030236","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **Beendigung des Abschöpfungsverfahrens - Entscheidung über die Restschuldbefreiung**
 §213. (1) Das Gericht hat das Abschöpfungsverfahren für beendet zu erklären, wenn
@@ -2258,7 +2342,7 @@ Es hat gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht
 - 2. die Zahlungen die Höhe des Kapitals ohne Zinsen und Kosten erreichen,
 - 3. die der Konkursforderung zugrunde liegende Leistung keinen Vermögensvorteil für den Schuldner oder die von ihm als Organ vertretene Gesellschaft brachte,
 - 4. der Konkursgläubiger bei Einräumung des Kredits oder Abschluß des Abzahlungsgeschäfts wußte oder wissen mußte, daß der Schuldner die Forderung bei Fälligkeit nicht zahlen kann.
-Bei Nachweis der fristgerechten Zahlungen hat das Gericht auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist.
+Exekutionen der Konkursgläubiger sind bis zur Entscheidung über die Restschuldbefreiung nur in diesem Umfang zulässig. Bei Nachweis der fristgerechten Zahlungen hat das Gericht auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist.
 (4) Wenn es nicht der Billigkeit entspricht, eine Entscheidung nach Abs.3 zu treffen, kann das Gericht das Abschöpfungsverfahren um höchstens drei Jahre verlängern, wenn der Schuldner die Erklärung nach §199 Abs.2 für die Dauer der Verlängerung abgibt. Nach Ablauf der Frist hat das Gericht bei Vorliegen der Voraussetzungen des Abs.1 das verlängerte Abschöpfungsverfahren für beendet zu erklären und gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist.
 (5) Vor der Entscheidung nach Abs.2 bis 4 sind der Treuhänder und die Konkursgläubiger zu vernehmen.
 (6) Der Beschluß über die Beendigung des Abschöpfungsverfahrens und über das Ausmaß der Restschuldbefreiung ist öffentlich bekanntzumachen.
@@ -2319,6 +2403,26 @@ nicht berührt.
 **(Anm.: aus BGBl. I Nr. 73/1999, zu den §§ 46, 75, 76, 77a, 82 bis 82d, 87a, 114a, 114b, 119, 125, 125a, 127, 139, 149, 152, 157b, 166, 168, 170, 191 und 191a, RGBl. Nr. 337/1914)**
 (1) Art. I und II dieses Bundesgesetzes treten, soweit der folgende Absatz nichts anderes bestimmt, mit 1. Mai 1999 in Kraft. Sie sind auf Verfahren (Konkurs, Anschlußkonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. April 1999 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
 (2) Art. I Z 2 (§ 75 Abs. 1 KO), Z 3 (§ 76 KO), Z 7 (§ 114a Abs. 3 KO), Z 8 lit. b (§ 114b Abs. 2 KO), Z 13 (§ 139 Abs. 2 KO), Z 15 (§ 152 Abs. 2 KO), Z 18 (§ 168 KO), Art. II Z 1 (§ 2 Abs. 2 AO), Z 2 (§ 5 Abs. 1 AO), Z 3 (§ 20c Abs. 3 AO), Z 7 (§ 49 Abs. 2 AO) treten mit 1. Jänner 2000 in Kraft. Soweit die geänderten Bestimmungen Zustellungen an die Finanzprokuratur vorsehen und diese in Schuldenregulierungsverfahren vorzunehmen sind, tritt der Entfall dieser Zustellungen bereits mit 1. Mai 1999 in Kraft.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40030244","since":"2002-07-01"} -->
+
+**Artikel VI**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2002, zu den §§ 71b, 74, 75, 79, 80, 80a, 80b, 83, 113a, 116, 117, 118, 122, 125, 130, 147, 152, 183, 185, 186, 197, 201, 202, 204 und 207, RGBl. Nr. 337/1914)**
+(1) Artikel I bis IV dieses Bundesgesetzes treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Juli 2002 in Kraft.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschrift)
+(3) § 74 Abs. 2 Z 3 und Z 5a, § 75 Abs. 1 Z 3, § 79 Abs. 1 und Abs. 2, § 80 Abs. 2 bis Abs. 5, §§ 80a, 80b, 113a, 183 Abs. 1, § 185 Abs. 2, § 186 Abs. 2 sowie § 207 Abs. 2 KO in der Fassung des Artikels II, § 4 Abs. 2 Z 3, § 5 Abs. 1 Z 3, § 29 Abs. 2 bis Abs. 5, §§ 29a, 29b AO in der Fassung des Artikels III und § 20 Finalitätsgesetz in der Fassung des Artikels IV sind auf Verfahren (Konkurs, Anschlusskonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. Juni 2002 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(4) § 71b Abs. 1 und Abs. 2 zweiter Satz KO in der Fassung des Artikels II ist anzuwenden, wenn der Beschluss über die Abweisung mangels kostendeckenden Vermögens vom Gericht nach dem 30. Juni 2002 gefasst wird.
+(5) § 83 Abs. 1, §§ 116, 117 und 118 KO in der Fassung des Artikels II sind anzuwenden, wenn das Geschäft nach dem 30. Juni 2002 zustande kommt.
+(6) § 122 Abs. 3 KO in der Fassung des Artikels II ist anzuwenden, wenn das Konkursgericht nach dem 30. Juni 2002 über die Rechnung entscheidet.
+(7) § 125 Abs. 2 KO in der Fassung des Artikels II und § 33a Abs. 2 AO in der Fassung des Artikels III sind anzuwenden, wenn der Beschluss erster Instanz nach dem 30. Juni 2002 erlassen wird.
+(8) § 130 Abs. 1 KO in der Fassung des Artikels II ist anzuwenden, wenn der Verteilungsentwurf nach dem 30. Juni 2002 bekannt gemacht wird.
+(9) § 147 Abs. 1 dritter Satz KO und § 42 Abs. 1 zweiter Satz AO sind anzuwenden, wenn der Ausgleichsantrag nach dem 30. Juni 2002 angenommen wurde.
+(10) § 152 Abs. 2 und Abs. 3 KO in der Fassung des Artikels II sowie § 49 Abs. 2 und Abs. 3 AO in der Fassung des Artikels III sind anzuwenden, wenn über die Bestätigung des Ausgleichs nach dem 30. Juni 2002 entschieden wird.
+(11) § 197 Abs. 3 KO in der Fassung des Artikels II ist anzuwenden, wenn der Exekutionsantrag nach dem 30. Juni 2002 bei Gericht eingelangt ist.
+(12) § 201 Abs. 1 und § 202 Abs. 1 KO in der Fassung des Artikels II sind anzuwenden, wenn das Abschöpfungsverfahren nach dem 30. Juni 2002 eingeleitet wird.
+(13) § 204 KO in der Fassung des Artikels II ist auf Tätigkeiten anzuwenden, die nach dem 30. Juni 2002 erbracht werden.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160295","since":"1994-03-05"} -->
