@@ -190,7 +190,7 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (3) Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom Abs. 2 abweichende Vertretungsregelungen treffen. Erforderlichenfalls kann er auch Richter anderer Gerichte desselben Gerichtshofsprengels mit der Vertretung in Justizverwaltungsangelegenheiten betrauen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12017503","since":"1999-04-10","amended_by":"BGBl. I Nr. 56/1999"} -->
+<!-- {"label":"§ 26","id":"NOR12017533","since":"1999-05-12","amended_by":"BGBl. I Nr. 76/1999"} -->
 
 § 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
 (2) Für die systemisierten Richterplanstellen - abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung - sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65a RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 und 8 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
@@ -198,7 +198,7 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (3a) Der Gerichtsabteilung nach Abs. 3 sind auch die Angelegenheiten zum Schutz vor Gewalt in der Familie nach § 382b EO zuzuweisen.
 (4) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für jeden Leiter einer Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind. Sind bei einem Bezirksgericht nicht so viele Richter ernannt, als Vertreter erforderlich sind, sind - vorbehaltlich des § 77 Abs. 2 des Richterdienstgesetzes - aus dem Kreise der nach § 77 Abs. 3 des Richterdienstgesetzes heranzuziehenden Richter Vertreter zu bestimmen.
 (5) Bei Bezirksgerichten, bei denen nur eine Richterplanstelle systemisiert ist, sind für kürzere Vertretungen - abweichend vom Abs. 4 - Richter benachbarter Bezirksgerichte gemäß § 77 Abs. 2 des Richterdienstgesetzes als Vertreter zu bestimmen. Für Bezirksgerichte, bei denen nicht mehr als zwei volle Richterplanstellen systemisiert sind, gilt dies mit der Maßgabe, daß in der Reihenfolge der Vertretung zunächst die Richter desselben Bezirksgerichtes zu bestimmen sind.
-(5) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die Sittlichkeit (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen.
+(6) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die Sittlichkeit (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR12017347","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -809,7 +809,7 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12017505","since":"1999-04-10","amended_by":"BGBl. I Nr. 56/1999"} -->
+<!-- {"label":"§ 98","id":"NOR12017534","since":"1999-05-12","amended_by":"BGBl. I Nr. 76/1999"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -817,7 +817,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) § 74 Abs. 2 letzter Satz und § 75 Abs. 1 dritter Satz treten mit Ablauf des 30. Juni 1994 außer Kraft.
 (4) § 89i in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Mai 1996 in Kraft.
 (5) Die §§ 26 Abs. 2, 26a, 30 und 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 treten mit 1. Jänner 1999 in Kraft.
-(6) Die §§ 26 Abs. 5 und 32 Abs. 5 in der Fassung BGBl. I Nr. 56/1999 sind erstmals auf das mit 1. Februar 2000 beginnende Geschäftsverteilungsjahr anzuwenden.
+(6) Die §§ 26 Abs. 6 und 32 Abs. 5 in der Fassung BGBl. I Nr. 56/1999 sind erstmals auf das mit 1. Februar 2000 beginnende Geschäftsverteilungsjahr anzuwenden.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
