@@ -4387,6 +4387,15 @@ Aufhebung des Schiedsspruches
 **(Anm.: aus BGBl. Nr. 70/1985, zu den §§ 2a, 460, 483a, RGBl. Nr. 113/1895)**
 § 2. Die Art. I, II und IV sind auf Verfahren anzuwenden, die nach dem 31. Dezember 1986 gerichtsanhängig werden.
 
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160317","since":"1996-07-01"} -->
+
+**Artikel VIII**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 519/1995, zu den §§ 236 und 448a, RGBl. Nr. 113/1895)**
+(1) Art. I Z 7, 8, 9, 22 bis 26, 77, 79 und 80 (§§ 31, 39, 42, 79 bis 86a, 370, 379 und 381 EO), Art. IV und VI treten mit 1. Oktober 1995 in Kraft. Sie sind auf Anträge anzuwenden, die nach dem 30. September 1995 bei Gericht angebracht werden.
+(Anm.: die Abs. 2 bis 8 betreffen andere Rechtsvorschriften)
+
 ## Art. 8 § 2
 <!-- {"label":"Art. 8 § 2","id":"NOR12160148","since":"1986-03-01"} -->
 

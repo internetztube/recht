@@ -194,27 +194,26 @@ Wenn die Execution auf ein unbewegliches, in einer Landtafel, in einem Berg- ode
 Befinden sich an einem Orte mehrere Gerichte, so kann durch Verordnung einem oder einzelnen dieser Gerichte die Ausübung der durch das gegenwärtige Gesetz den Exekutionsgerichten zugewiesenen gerichtlichen Geschäfte für den Ort oder für den Sprengel einzelner, der am Orte befindlichen Gerichte ganz oder zum Teil übertragen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12020946","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 24","id":"NOR12038076","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Vollstreckungsorgane.
-§. 24.
-(1) Als Vollstreckungsorgane schreiten die bei einzelnen Gerichten bestellten Vollstreckungsbeamten, Beamte der Gerichtskanzlei und Gerichtsdiener ein.
-(2) Wo besondere Vollstreckungsbeamte nicht bestellt sind, kann der Vollzug einzelner wichtiger oder schwieriger Vollstreckungshandlungen Notaren übertragen werden.
+**Vollstreckungsorgane**
+§ 24. (1) Als Vollstreckungsorgane schreiten die Gerichtsvollzieher ein. In besonderen Fällen können auch andere dafür geeignete Gerichtsbedienstete herangezogen werden.
+(2) Sind bei einem Gericht zumindest zwei Gerichtsvollzieher tätig, so sind die Geschäfte nach Gebieten aufzuteilen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12020947","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 25","id":"NOR12038077","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Thätigkeit der Vollstreckungsorgane.
 §. 25.
-(1) Die Vollstreckungsorgane haben sich bei Ausführung der ertheilten Aufträge innerhalb des ihnen durch das Gesetz zugewiesenen Wirkungskreises zu halten und die im einzelnen Falle vom Gerichte gegebenen besonderen Weisungen genau zu beobachten. In Orten, in denen mehrere Exekutionsgerichte ihren Sitz haben, dürfen die Vollstreckungsorgane bei einer Exekution auf bewegliche körperliche Sachen die Sprengelgrenzen überschreiten und die Amtshandlung im ganzen Ort vornehmen. Das Gericht, in dessen Sprengel eine Amtshandlung vollzogen wurde, ist hievon zu verständigen.
+(1) Die Vollstreckungsorgane haben sich bei Ausübung ihrer Tätigkeit innerhalb des ihnen durch das Gesetz zugewiesenen Wirkungskreises und der erteilten Aufträge zu halten.
 (2) Die Vollstreckungsorgane sind berechtigt, die mittels der Execution zu erzwingenden Zahlungen oder sonstigen Leistungen in Empfang zu nehmen, über das Empfangene wirksam zu quittiren und dem Verpflichteten, wenn er durch die Leistung seine Verbindlichkeit erfüllt hat, auf Verlangen die ihnen zu diesem Zwecke vom Gerichte oder vom betreibenden Gläubiger eingehändigten Schuldurkunden auszuliefern. Das Recht des Verpflichteten, nachträglich noch eine Quittung des Gläubigers zu fordern, wird hiedurch nicht berührt. Der Gläubiger kann während des Executionsverfahrens die ihm als Gegenleistung obliegende Übergabe einer Urkunde, einer Geldsumme oder sonstiger Sachen an den Verpflichteten rechtswirksam durch die Vollstreckungsorgane bewerkstelligen lassen.
-(3) Die Befugnis der Gerichtsdiener zum Geldempfange kann im Verordnungswege in Ansehung höherer Geldbeträge eingeschränkt werden. Jede solche Einschränkung ist auf ortsübliche Weise kundzumachen.
+(3) Die Vollstreckungsorgane sind auch berechtigt, Schecks zahlungshalber entgegenzunehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12020948","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 26","id":"NOR12038078","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 §. 26.
-(1) Die Vollstreckungsorgane sind befugt, soweit es der Zweck der Execution erheischt, die Wohnung des Verpflichteten, dessen Behältnisse, und wenn nöthig, mit entsprechender Schonung der Person, selbst die vom Verpflichteten getragenen Kleider zu durchsuchen. Verschlossene Haus- und Zimmerthüren und verschlossene Behältnisse dürfen sie zum Zwecke der Execution eröffnen lassen. Falls jedoch weder der Verpflichtete noch eine zu seiner Familie gehörige oder eine von ihm zur Obsorge bestellte erwachsene Person anwesend wäre, sind den vorerwähnten Executionshandlungen zwei vertrauenswürdige, großjährige Personen als Zeugen beizuziehen.
+(1) Die Vollstreckungsorgane sind befugt, soweit es der Zweck der Exekution erfordert, die Wohnung des Verpflichteten, dessen Behältnisse, und wenn nötig, mit entsprechender Schonung der Person, selbst die vom Verpflichteten getragene Kleidung zu durchsuchen. Verschlossene Haus-, Wohnungs- und Zimmertüren sowie verschlossene Behältnisse dürfen sie ungeachtet geringfügiger Beschädigungen zum Zweck der Exekution öffnen lassen; Haus- und Wohnungstüren durch Auswechseln des Schlosses jedoch nur dann, wenn der Schlüssel zum neuen Schloß jederzeit behoben werden kann. Wenn jedoch weder der Verpflichtete noch eine zu seiner Familie gehörende oder von ihm zur Obsorge bestellte volljährige Person anwesend ist, sind den vorerwähnten Exekutionshandlungen zwei vertrauenswürdige, volljährige Personen als Zeugen beizuziehen.
 (2) Die Vollstreckungsorgane können behufs Beseitigung eines ihnen entgegengestellten Widerstandes die Unterstützung der Sicherheitsorgane und erforderlichenfalls auch der Gendarmerie unmittelbar nachsuchen. Wegen Erwirkung militärischer Hilfe haben sie sich an den Vorsteher des Executionsgerichtes zu wenden.
 (3) Bei Executionen gegen activ dienende Personen der bewaffneten Macht oder der Gendarmerie ist, wenn nicht Gefahr am Verzuge ist, behufs Beseitigung eines Widerstandes die Unterstützung des militärischen Vorgesetzten des Verpflichteten anzusuchen.
 
@@ -238,10 +237,13 @@ In das Eigenthum einer unter staatlicher Aufsicht stehenden, dem öffentlichen V
 Gegen eine in Ausübung des Dienstes befindliche Person der bewaffneten Macht oder der Gendarmerie darf mit dem Executionsvollzuge erst begonnen werden, nachdem dem vorgesetzten Commando dieser Personen von der Bewilligung der Execution Anzeige gemacht wurde.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12020952","since":"1967-07-01","amended_by":"BGBl. Nr. 193/1967"} -->
+<!-- {"label":"§ 30","id":"NOR12038079","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 §. 30.
-(1) An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit dürfen Exekutionshandlungen nur in dringlichen Fällen, insbesondere wenn der Zweck der Exekution anders nicht erreicht werden kann, auf Anordnung des Richters des Bezirksgerichtes vorgenommen werden, das zum Exekutionsvollzug berufen ist.
+(1) An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit dürfen Exekutionshandlungen nur
+- 1. in dringenden Fällen, insbesondere wenn der Zweck der Exekution nicht anders erreicht werden kann, oder
+- 2. wenn ein Vollzugsversuch an Werktagen zur Tageszeit erfolglos war
+auf Anordnung des Exekutionsgerichts vorgenommen werden.
 (2) Der Beschluss, durch welchen die Erlaubnis ertheilt wird, ist dem Verpflichteten auf Verlangen bei der Executionshandlung in schriftlicher Fassung vorzuweisen.
 (3) Die Ertheilung oder Versagung dieser Erlaubnis kann durch ein Rechtsmittel nicht angefochten werden.
 
@@ -583,10 +585,10 @@ Mutwillensstrafe
 (2) Das Protokoll hat Ort und Zeit der Aufnahme, die Namen der bei der Executionshandlung anwesenden betheiligten Personen, den Gegenstand der Executionshandlung und eine Angabe der wesentlichen Vorgänge zu enthalten. Insbesondere ist jede bei Vornahme einer Executionshandlung vom Verpflichteten oder für denselben geleistete Zahlung im Protokolle zu beurkunden. Das Protokoll ist vom Vollstreckungsorgane zu unterschreiben.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12020984","since":"1898-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR12038092","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 61.
-Wenn eine Executionshandlung vom Vollstreckungsorgane nicht auftraggemäß ausgeführt wurde, hat das Gericht von amtswegen dem Vollstreckungsorgane die Weisungen zu ertheilen, welche zur Behebung der unterlaufenen Fehler oder sonst zum richtigen Vollzug der Executionshandlung nöthig sind.
+**§. 61.**
+Wenn eine Executionshandlung vom Vollstreckungsorgane nicht gesetzgemäß oder auftraggemäß ausgeführt wurde, hat das Gericht von amtswegen dem Vollstreckungsorgane die Weisungen zu ertheilen, welche zur Behebung der unterlaufenen Fehler oder sonst zum richtigen Vollzug der Executionshandlung nöthig sind.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12020985","since":"1898-01-01"} -->
@@ -641,11 +643,10 @@ ist ein abgesondertes Rechtsmittel nicht gestattet.
 (2) Dem Recurse kommt eine die Ausführung des angefochtenen Beschlusses hemmende Wirkung nur in den im Gesetze besonders bezeichneten Fällen zu.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12020991","since":"1898-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR12038094","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Beschwerden über die Art des Executionsvollzuges.
-§. 68.
-Wer sich durch einen Vorgang des Executionsvollzuges, insbesondere durch das vom Vollstreckungsorgane bei einer Amtshandlung beobachtete Verfahren oder durch die Verweigerung oder Verzögerung einer Executionshandlung für beschwert erachtet, kann von dem mit der Aufsicht über die Gerichtskanzlei betrauten richterlichen Beamten, von dem Executionscommissär oder von dem Vorsteher des Executionsgerichtes, wenn aber das Vollstreckungsorgan, dessen Verhalten zur Beschwerdeführung Anlass gibt, von einem anderen Gerichte beauftragt wurde, auch von letzterem dawider Abhilfe verlangen.
+Vollzugsbeschwerde
+§ 68. Wer sich durch einen Vorgang des Exekutionsvollzugs, insbesondere durch eine Amtshandlung des Vollstreckungsorgans oder durch die Verweigerung einer Exekutionshandlung, für beschwert erachtet, kann vom Exekutionsgericht Abhilfe verlangen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12038095","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2179,7 +2180,7 @@ Betrifft der Versteigerungsantrag das Recht zur Gewinnung von Erdharzen oder weg
 Nebst den im §. 133, Z. 1 und 2 geforderten Bescheinigungen ist in diesem Falle ein mit dem Datum seiner Ausfertigung versehener amtlicher Auszug aus dem Naphthabuche beizubringen, aus dem sich der letzte Stand dieses Buches in Ansehung des zu verssteigernden Gewinnungsrechtes ergibt.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR12038113","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 249","id":"NOR12037930","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Zweiter Titel.
 Execution auf das bewegliche Vermögen.
@@ -2190,42 +2191,134 @@ Execution auf körperliche Sachen.
 (2) (Anm.: tritt mit 1. 7. 1996 in Kraft)
 (3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Sonst ist der Beschluß, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
 
-## § 250
-<!-- {"label":"§ 250","id":"NOR12021173","since":"1898-01-01"} -->
+## § 249a
+<!-- {"label":"§ 249a","id":"NOR12038114","since":"1996-07-01"} -->
 
-Unpfändbare Sachen.
-§. 250.
-Auf Gegenstände, welche zur Ausübung des Gottesdienstes einer gesetzlich anerkannten Kirche oder Religionsgenossenschaft verwendet werden, sowie auf Kreuzpartikeln und Reliquien, mit Ausnahme ihrer Fassung, kann Execution nicht geführt werden. Bei einer Execution auf die Fassung von Kreuzpartikeln und Reliquien darf die Authentika nicht verletzt werden.
+Aufforderung zur Zahlung
+§ 249a. Das Vollstreckungsorgan hat am Vollzugsort unmittelbar vor dem Vollzug den Verpflichteten zur Zahlung aufzufordern.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR12038115","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Unpfändbare Sachen
+§ 250. (1) Unpfändbar sind
+- 1. die dem persönlichen Gebrauch oder dem Haushalt dienenden Gegenstände, soweit sie einer bescheidenen Lebensführung des Verpflichteten und der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder entsprechen oder wenn ohne weiteres ersichtlich ist, daß durch deren Verwertung nur ein Erlös erzielt werden würde, der zum Wert außer allem Verhältnis steht;
+- 2. bei Personen, die aus persönlichen Leistungen ihren Erwerb ziehen, sowie bei Kleingewerbe treibenden und Kleinlandwirten die zur Berufsausübung bzw. persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände sowie nach Wahl des Verpflichteten bis zum Wert von 10 000 S die zur Aufarbeitung bestimmten Rohmaterialien;
+- 3. die für den Verpflichteten und die mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder auf vier Wochen erforderlichen Nahrungsmittel und Heizstoffe;
+- 4. nicht zur Veräußerung bestimmte Haustiere, zu denen eine gefühlsmäßige Bindung besteht, bis zum Wert von 10 000 S sowie eine Milchkuh oder nach Wahl des Verpflichteten zwei Schweine, Ziegen oder Schafe, wenn diese Tiere für die Ernährung des Verpflichteten oder der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder erforderlich sind, ferner die Futter- und Streuvorräte auf vier Wochen;
+- 5. bei Personen, deren Geldbezug durch Gesetz unpfändbar oder beschränkt pfändbar ist, der Teil des vorgefundenen Bargelds, der dem unpfändbaren, auf die Zeit von der Vornahme der Pfändung bis zum nächsten Zahlungstermin des Bezugs entfallenden Einkommen entspricht;
+- 6. die zur Vorbereitung eines Berufs erforderlichen Gegenstände sowie die Lernbehelfe, die zum Gebrauch des Verpflichteten und seiner im gemeinsamen Haushalt mit ihm lebenden Familienmitglieder in der Schule bestimmt sind;
+- 7. die zum Betrieb einer Apotheke unentbehrlichen Geräte, Gefäße und Warenvorräte, unbeschadet der Zulässigkeit der Zwangsverwaltung dieses Betriebs;
+- 8. Hilfsmittel zum Ausgleich einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung und Hilfsmittel zur Pflege des Verpflichteten oder der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder sowie Therapeutika und Hilfsgeräte, die im Rahmen einer medizinischen Therapie benötigt werden;
+- 9. Familienbilder mit Ausnahme der Rahmen, Briefe und andere Schriften sowie der Ehering des Verpflichteten.
+(2) Das Vollstreckungsorgan hat Gegenstände geringen Werts auch dann nicht zu pfänden, wenn offenkundig ist, daß die Fortsetzung oder Durchführung der Exekution einen die Kosten dieser Exekution übersteigenden Ertrag nicht ergeben wird.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR12021174","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 251","id":"NOR12038116","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 251.
-Der Execution sind ferner entzogen:
-- 1. die Kleidungsstücke, die Betten, die Wäsche, das Haus- und Küchengeräthe, insbesondere die Heiz- und Kochöfen, soweit diese Gegenstände für den Verpflichteten und für dessen im gemeinsamen Haushalte mit ihm lebende Familienglieder und Dienstleute unentbehrlich sind sowie Gegenstände, die zum gewöhnlichen Hausrat gehören und im Haushalte des Verpflichteten gebraucht werden, wenn ohneweiters ersichtlich ist, daß durch deren Verwertung nur ein Erlös erzielt werden würde, der zum Werte außer allem Verhältnis steht;
-- 2. die für den Verpflichteten und dessen im gemeinsamen Haushalte mit ihm lebende Familienglieder und Dienstleute auf vierzehn Tage erforderlichen Nahrungs- und Feuerungsmittel;
-- 3. eine Milchkuh oder nach der Wahl des Verpflichteten zwei Ziegen oder drei Schafe nebst den zum Unterhalte und zur Streu bis zur Zeit der nächsten Ernte erforderlichen Futter- und Streuvorräthen, sofern die bezeichneten Thiere für die Ernährung des Verpflichteten und seiner im gemeinsamen Haushalte mit ihm lebenden Familienglieder und Dienstleute unentbehrlich sind;
-- 4. die Unterstützungen an Naturalien, welche dem Verpflichteten im Falle eines Notstandes aus öffentlichen oder privaten Mitteln gewährt wurden;
-- 5. bei Beamten, Geistlichen, Lehrern, Rechtsanwälten, Notaren, Ärzten und Künstlern sowie bei anderen Personen, welche einen geistigen Beruf persönlich ausüben oder sich auf einen solchen vorbereiten, die zur Verwaltung des Dienstes oder Vorbereitung und Ausübung des Berufes erforderlichen Gegenstände sowie die anständige Kleidung, desgleichen bei Personen der bewaffneten Macht und der Gendarmerie alle zur Versehung des Dienstes erforderlichen Gegenstände;
-- 6. bei Handwerkern und Kleingewerbetreibenden, weiters bei Hand- und Fabriksarbeitern und anderen Personen, die aus Handleistungen ihren Erwerb ziehen, sowie bei Hebammen die zur persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände, desgleichen die zur Aufarbeitung bestimmten Rohmaterialien nach Wahl des Verpflichteten bis zum Höchstwerte von 8000 S.
-- 7. bei Personen, deren Geldbezüge durch Gesetz oder Privileg der Execution ganz oder theilweise entzogen sind, derjenige Theilbetrag des vorgefundenen Bargeldes, welcher dem der Execution nicht unterworfenen, auf die Zeit von der Vornahme der Pfändung bis zum nächsten Zahlungstermine des Bezuges entfallenden Einkommen entspricht;
-- 8. bares Geld, welches offenbar aus einer dem Verpflichteten anlässlich eines Nothstandes (Z. 4) aus öffentlichen Mitteln verabfolgten Unterstützung oder aus einem unter gleicher Voraussetzung aus öffentlichen Fonden gewährten rückzahlbaren Vorschusse herrührt;
-- 9. die zum Betriebe einer Apotheke unentbehrlichen Geräthe, Gefäße und Warenvorräthe, unbeschadet der Zulässigkeit der Zwangsverwaltung dieses Betriebes;
-- 10. die Bücher, welche zum Gebrauche des Verpflichteten und seiner im gemeinsamen Haushalte mit ihm lebenden Familienglieder in der Kirche oder Schule bestimmt sind;
-- 11. der Ehering des Verpflichteten, Briefe und andere Schriften des Verpflichteten und die Familienbilder mit Ausnahme der Rahmen;
-- 12. Orden und Ehrenzeichen;
-- 13. künstliche Gliedmaßen, Brillen und andere wegen körperlicher Gebrechen notwendige Hilfsmittel, soweit diese Gegenstände zum Gebrauche des Schuldners und seiner Familie bestimmt sind;
-- 14. die zur Bekämpfung einer Krankheit aus öffentlichen oder privaten Mitteln gewährten Arzneien, Apparate, Nahrungsmittel und sonstigen Gegenstände.
+**Weitere unpfändbare Sachen**
+§ 251. (1) Unpfändbar sind weiters
+- 1. Gegenstände, die zur Ausübung des Gottesdienstes einer gesetzlich anerkannten Kirche oder Religionsgesellschaft verwendet werden,
+- 2. Kreuzpartikel und Reliquien mit Ausnahme ihrer Fassung.
+(2) Bei einer Exekution auf die Fassung von Kreuzpartikeln und Reliquien darf die Authentika nicht verletzt werden.
+
+## § 251a
+<!-- {"label":"§ 251a","id":"NOR12038117","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Austauschpfändung**
+§ 251a. (1) Das Vollstreckungsorgan kann eine unpfändbare Sache vorläufig pfänden, wenn der Austausch durch ein Ersatzstück nach Lage der Verhältnisse angemessen ist, insbesondere der Verwertungserlös den Wert eines Ersatzstücks, das dem geschützten Verwendungszweck genügt, erheblich übersteigen wird.
+(2) Der betreibende Gläubiger ist von der vorläufigen Pfändung unverzüglich zu verständigen. Das Vollstreckungsorgan hat ihm auch den Wert eines Ersatzstücks oder den zur Beschaffung eines solchen Ersatzstücks erforderlichen Geldbetrag mitzuteilen.
+(3) Erklärt sich der betreibende Gläubiger nicht binnen 14 Tagen ab Zustellung der Verständigung, wenn er aber bei der Pfändung anwesend ist, nicht bei dieser bereit, dem Verpflichteten ein solches Ersatzstück oder den zur Ersatzbeschaffung erforderlichen Betrag zur Verfügung zu stellen, oder überläßt er zu dem vom Vollstreckungsorgan festgelegten Termin dem Verpflichteten nicht das Ersatzstück oder den zur Ersatzbeschaffung erforderlichen Betrag, so erlischt das Pfandrecht.
+(4) Hat der betreibende Gläubiger innerhalb der Frist des Abs. 3 eine Vollzugsbeschwerde gegen den vom Vollstreckungsorgan mitgeteilten Wert des Ersatzstücks oder den zur Beschaffung eines solchen Ersatzstücks erforderlichen Geldbetrag erhoben, so wird diese Frist bis zum Eintritt der Rechtskraft der Entscheidung über die Vollzugsbeschwerde unterbrochen.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR12021175","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 252","id":"NOR12038118","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 252.
-(1) Das auf einer Liegenschaft befindliche Zubehör derselben (§§. 294 bis 297 a. b. G. B.) darf nur mit dieser Liegenschaft selbst in Execution gezogen werden.
+**Liegenschaftszubehör**
+**§. 252.**
+(1) Das auf einer Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB) darf nur mit dieser Liegenschaft selbst in Execution gezogen werden.
 (2) Auf das Bergwerkszubehör und das Zubehör von Schiffen und Flößen findet eine abgesonderte Execution nicht statt.
 
+## § 252a
+<!-- {"label":"§ 252a","id":"NOR12038119","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Vollzugsort
+§ 252a. (1) Das Vollstreckungsorgan hat den im Antrag auf Exekutionsbewilligung genannten Ort aufzusuchen, außer es ist ihm bekannt, daß sich dort weder der Verpflichtete noch Vermögensteile, die in seiner Gewahrsame stehen und auf die Exekution geführt werden soll, befinden.
+(2) Sind dem Vollstreckungsorgan Orte, wo sich der Verpflichtete oder Vermögensteile, auf die Exekution geführt werden soll, befinden, bekannt oder können solche durch zumutbare Erhebungen von ihm in Erfahrung gebracht werden, so hat es diese von Amts wegen aufzusuchen.
+
+## § 252b
+<!-- {"label":"§ 252b","id":"NOR12038120","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Vollzugszeit
+§ 252b. (1) Das Vollstreckungsorgan hat die Zeit des Vollzugs selbst zu wählen. Hiebei ist unter Berücksichtigung von Abs. 2 darauf Bedacht zu nehmen, wann der Verpflichtete am wahrscheinlichsten anzutreffen ist.
+(2) An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit darf das Vollstreckungsorgan Exekutionshandlungen nur
+- 1. in dringenden Fällen, insbesondere wenn der Zweck der Exekution nicht anders erreicht werden kann, oder
+- 2. wenn ein Vollzugsversuch an Werktagen zur Tageszeit erfolglos war,
+vornehmen.
+
+## § 252c
+<!-- {"label":"§ 252c","id":"NOR12038121","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Vollzugsversuche
+§ 252c. Kann beim Vollzugsversuch der Vollzugsort nicht betreten werden und ist nicht auszuschließen, daß sich dort der Verpflichtete oder Vermögensteile, auf die Exekution geführt werden soll, befinden, so sind zwei weitere Versuche durchzuführen.
+
+## § 252d
+<!-- {"label":"§ 252d","id":"NOR12038122","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Weitere Vollzüge
+§ 252d. Das Vollstreckungsorgan hat Vollzüge durchzuführen, solange sie erfolgversprechend sind, insbesondere Zahlung auch nur eines Teils der betriebenen Forderung zu erwarten ist.
+
+## § 252e
+<!-- {"label":"§ 252e","id":"NOR12038123","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Kontaktaufnahme mit dem Verpflichteten
+§ 252e. Wird der Verpflichtete nicht angetroffen, so kann das Vollstreckungsorgan diesen auffordern, sich bei ihm zu melden, wenn der Zweck der Exekution dadurch nicht vereitelt wird.
+
+## § 252f
+<!-- {"label":"§ 252f","id":"NOR12038124","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Öffnen der verschlossenen Haus- und Wohnungstüren
+§ 252f. (1) Verschlossene Haus- und Wohnungstüren dürfen geöffnet werden, wenn diese
+- 1. bei einem Vollzugsversuch, der bei Unternehmen zur Geschäftszeit, sonst an Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit durchgeführt wurde, versperrt waren oder
+- 2. wahrscheinlich über vier Monate versperrt sein werden oder
+- 3. die am Vollzugsort anwesende Person nicht öffnet und
+der betreibende Gläubiger nicht auf eine Öffnung verzichtet hat.
+(2) Das Vollstreckungsorgan hat den betreibenden Gläubiger zum Erlag eines Kostenvorschusses aufzufordern. Dieser kann auch die zur Öffnung erforderlichen Arbeitskräfte bereitstellen, wenn er dies während der zum Erlag des Kostenvorschusses offenstehenden Frist bekanntgibt.
+(3) Die Kosten des Schlossers sind einstweilen vom betreibenden Gläubiger und bei Vorhandensein mehrerer betreibender Gläubiger von allen nach dem Verhältnis der vollstreckbaren Forderungen zu tragen.
+
+## § 252g
+<!-- {"label":"§ 252g","id":"NOR12038125","since":"1996-07-01"} -->
+
+Bericht des Vollstreckungsorgans
+§ 252g. (1) Das Vollstreckungsorgan hat dem Gericht zu berichten, wenn
+- 1. die hereinzubringende Forderung vom Verpflichteten bezahlt wurde oder
+- 2. kein Vollzugsort erhoben werden konnte oder
+- 3. keine pfändbaren Gegenstände vorgefunden wurden und weitere Vollzugsversuche nicht erfolgversprechend sind oder
+- 4. das Verkaufsverfahren abgeschlossen ist oder
+- 5. das Gericht dies begehrt, etwa weil der Bericht für eine von ihm zu fällende Entscheidung wesentlich ist.
+(2) Das Vollstreckungsorgan hat auch spätestens nach vier Monaten seit Übergabe des Exekutionsakts dem Gericht zu berichten. Das Gericht kann dem Vollstreckungsorgan eine neuerliche Frist von zwei Monaten einräumen, wenn eine solche auf Grund des Berichts des Vollstreckungsorgans erfolgversprechend ist.
+(3) Das Gericht hat dem betreibenden Gläubiger eine Ausfertigung des Berichts nach Abs. 1 Z 1 bis 3 und Abs. 2 zu übersenden, wobei mitzuteilen ist, ob die Frist nach Abs. 2 verlängert wurde.
+
+## § 252h
+<!-- {"label":"§ 252h","id":"NOR12038126","since":"1996-07-01"} -->
+
+Neuerlicher Vollzug nach Bericht
+§ 252h. Ein Antrag auf Vollzug darf vor Ablauf von sechs Monaten nach einem ergebnislosen Vollzugsversuch nur dann gestellt werden, wenn glaubhaft gemacht wird, daß beim Verpflichteten zwischenzeitig pfändbare Gegenstände vorhanden sind, oder der Gläubiger einen neuen Vollzugsort bekanntgibt.
+
+## § 252i
+<!-- {"label":"§ 252i","id":"NOR12038127","since":"1996-07-01"} -->
+
+Allgemeine Sperrfrist
+§ 252i. Ein Antrag auf Exekutionsbewilligung oder neuerlichen Vollzug, der sich gegen einen Verpflichteten richtet, bei dem in einem anderen Verfahren innerhalb der letzten sechs Monate ein Vollzug nicht durchgeführt werden konnte, weil keine pfändbaren Gegenstände vorgefunden wurden, ist zu bewilligen, jedoch erst sechs Monate nach dem letzten ergebnislosen Vollzugsversuch zu vollziehen, wenn nicht ein früherer Vollzugsversuch erfolgversprechend ist. Der betreibende Gläubiger ist davon zu verständigen. Macht der betreibende Gläubiger glaubhaft, daß beim Verpflichteten zwischenzeitig pfändbare Gegenstände vorhanden sind, so ist der Vollzug vor Ablauf dieser Frist durchzuführen.
+
+## § 252j
+<!-- {"label":"§ 252j","id":"NOR12038128","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Aufschiebung
+§ 252j. Die Exekution ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung vor Begründung eines Pfandrechts aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Sie kann erst nach Ablauf von drei Monaten fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von zwei Jahren beantragt, so ist die Exekution einzustellen.
+
 ## § 253
-<!-- {"label":"§ 253","id":"NOR12038129","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 253","id":"NOR12038130","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Pfändung.
 §. 253.
@@ -2235,39 +2328,42 @@ Pfändung.
 (4) Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, daß sie bei der Pfändung anwesend oder vertreten waren oder daß ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird.
 
 ## § 253a
-<!-- {"label":"§ 253a","id":"NOR12021177","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 253a","id":"NOR12038131","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Aufnahme eines Vermögensverzeichnisses
-§ 253a. Der Verpflichtete hat am Vollzugsort dem Vollstreckungsorgan ein Vermögensverzeichnis vorzulegen und es zu unterfertigen, wenn der Vollzug erfolglos geblieben ist, weil beim Verpflichteten keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zu Gunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder welche von dritten Personen in Anspruch genommen werden. Der betreibende Gläubiger kann dem Verpflichteten zur Ermittlung der in Exekution zu ziehenden Sachen Fragen durch das Vollstreckungsorgan stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen.
+§ 253a. (1) Der Verpflichtete hat am Vollzugsort dem Vollstreckungsorgan ein Vermögensverzeichnis vorzulegen und es zu unterfertigen, wenn der Vollzug erfolglos geblieben ist, weil beim Verpflichteten keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zu Gunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder welche von dritten Personen in Anspruch genommen werden. Der betreibende Gläubiger kann dem Verpflichteten zur Ermittlung der in Exekution zu ziehenden Sachen Fragen durch das Vollstreckungsorgan stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen.
+(2) Hat der Verpflichtete zur Begleichung der Forderung einen Scheck zahlungshalber dem Vollstreckungsorgan übergeben, so ist das Vermögensverzeichnis erst aufzunehmen, wenn der rechtzeitig vorgelegte Scheck nicht eingelöst wird.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR12021178","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 254","id":"NOR12038132","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 254.
-(1) Das Pfändungsprotokoll ist dem Executionsgerichte vorzulegen.
-(2) Jede vorgenommene Pfändung ist in einem bei jedem Bezirksgerichte anzulegenden Verzeichnisse (Pfändungsregister) ersichtlich zu machen. Wenn an demselben Orte mehrere Bezirksgerichte bestehen, die als Exekutionsgerichte einschreiten, so ist in der Regel das Pfändungsregister von einem dieser Gerichte zu führen. Durch Verordnung sind die näheren Vorschriften über die Anlegung, Einrichtung und Führung des Pfändungsregisters zu erlassen.
-(3) Im Verordnungswege ist dafür Sorge zu tragen, dass das Pfändungsregister auch betreffs der im Verwaltungswege an den gepfändeten Sachen begründeten Pfandrechte die nöthigen Verweisungen enthält.
+**Pfändungsregister und Pfändungsprotokoll**
+§ 254. (1) Das Vollstreckungsorgan hat jede vorgenommene Pfändung im Pfändungsregister ersichtlich zu machen.
+(2) Das Vollstreckungsorgan hat dem Exekutionsgericht das Pfändungsprotokoll vorzulegen.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR12021179","since":"1898-01-01"} -->
+<!-- {"label":"§ 255","id":"NOR12038133","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 255.
+**Auskunft aus dem Pfändungsregister**
+**§. 255.**
 Auskünfte aus dem Pfändungsregister sind allen Personen zu ertheilen, welche glaubhaft machen, dass sie diese Auskünfte behufs Einleitung eines Rechtsstreites oder einer Execution, zur Geltendmachung von Einwendungen gegen eine bereits eingeleitete Execution oder aus anderen wichtigen Gründen bedürfen.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR12021180","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 256","id":"NOR12038134","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+**Erwerb des Pfandrechts**
 **§. 256.**
 (1) Durch die Pfändung erwirbt der betreibende Gläubiger für seine vollstreckbare Forderung ein Pfandrecht an den im Pfändungsprotokolle verzeichneten und beschriebenen körperlichen Sachen.
-(2) Dieses Pfandrecht erlischt, wenn der Antrag auf Bewilligung des Verkaufes (§. 264) nicht innerhalb eines Jahres seit dem Tage der Pfändungsvornahme gestellt und das Verkaufsverfahren gehörig fortgesetzt wird.
+(2) Das Pfandrecht erlischt nach zwei Jahren, wenn das Verkaufsverfahren nicht gehörig fortgesetzt wurde.
 (3) Erfolgt die Pfändung gleichzeitig zu Gunsten mehrerer Gläubiger, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Jedem dieser Gläubiger kommt die Stellung eines betreibenden Gläubigers zu.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR12021181","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 257","id":"NOR12038135","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+**Nachpfändung**
 **§. 257.**
 (1) Die Pfändung von körperlichen Sachen, welche bereits zu Gunsten einer anderen vollstreckbaren Forderung pfandweise verzeichnet und beschrieben sind, geschieht durch Anmerkung auf dem vorhandenen Pfändungsprotokolle. In der Anmerkung ist der Name des betreibenden Gläubigers, auf dessen Antrag diese weitere Pfändung stattfindet, dessen und seines Vertreters Wohnort und die vollstreckbare Forderung (§. 253 Absatz 2) zu bezeichnen.
-(2) Wird ausschließlich die Pfändung körperlicher Sachen begehrt, die bereits zu Gunsten anderer Gläubiger gepfändet sind, so kann die Anmerkung ohne neuerliche Erhebungen vollzogen werden. Der Beschluss, durch welchen die Pfändung bewilligt wird, ist solchenfalls gleichzeitig mit der im §. 253 letzter Absatz, erwähnten Mittheilung dem Verpflichteten zuzustellen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 519/1995)
 (3) Jedem Gläubiger, zu dessen Gunsten Pfändung stattfindet, kommt die Stellung eines betreibenden Gläubigers zu.
 
 ## § 258
@@ -2279,37 +2375,40 @@ Auskünfte aus dem Pfändungsregister sind allen Personen zu ertheilen, welche g
 (2) Wenn die Sache vor rechtskräftiger Entscheidung über die Klage im Executionszuge verkauft wird und der klägerische Anspruch genügend bescheinigt ist, kann auf Antrag vom Gerichte die einstweilige Hinterlegung des Erlöses angeordnet werden.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12021183","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 259","id":"NOR12038136","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Verwahrung.
 §. 259.
-(1) Die Pfandstücke, mit Ausnahme des beim Verpflichteten vorgefundenen Geldes, sind auf Antrag des betreibenden Gläubigers in Verwahrung zu nehmen. Mangels eines solchen Antrages ist die geschehene Pfändung in einer für jedermann leicht erkennbaren Weise ersichtlich zu machen.
-(2) Der Antrag auf Einleitung einer Verwahrung kann mit dem Antrage auf Bewilligung der Pfändung verbunden werden.
-(3) Die Verwahrung geschieht, sofern sich die gepfändeten Sachen hiezu eignen, durch deren gerichtlichen Erlag, sonst durch Übergabe an eine sich mit derlei Verwahrungen befassende, unter staatlicher Aufsicht stehende Anstalt oder durch Übergabe an einen vom Executionsgerichte auf Gefahr des betreibenden Gläubigers zu bestellenden Verwahrer (§. 968 a. b. G. B.). Im letzteren Falle kann mit Zustimmung des Verpflichteten auch der betreibende Gläubiger, oder bei einer Mehrheit von solchen, einer derselben vom Executionsgerichte als Verwahrer bestellt werden.
+(1) Die Pfandstücke sind auf Antrag des betreibenden Gläubigers in Verwahrung zu nehmen, Gegenstände, die sich zum gerichtlichen Erlag eignen, können auch von Amts wegen verwahrt werden. Ist eine sofortige Verwahrung nicht möglich, so können zur Vorbereitung der Verwahrung auch Maßnahmen gesetzt werden, die eine Verbringung der Pfandsache oder Verfügungen hierüber verhindern.
+(2) Der Antrag auf Einleitung einer Verwahrung kann mit dem Antrage auf Bewilligung der Pfändung verbunden werden. Müssen die Gegenstände durch Transportmittel zum Verwahrer gebracht werden, so wird die Verwahrung nur vollzogen, wenn der betreibende Gläubiger die Transportmittel bereitstellt.
+(3) Die Verwahrung geschieht, sofern sich die gepfändeten Sachen hiezu eignen, durch deren gerichtlichen Erlag, sonst durch Übergabe an eine sich mit derlei Verwahrungen befassende, unter staatlicher Aufsicht stehende Anstalt oder durch Übergabe an einen auf Gefahr des betreibenden Gläubigers zu bestellenden Verwahrer (§. 968 a. b. G. B.). Im letzteren Falle kann mit Zustimmung des Verpflichteten auch der betreibende Gläubiger, oder bei einer Mehrheit von solchen, einer derselben als Verwahrer bestellt werden. Die Sachen können, soweit sie nicht nach § 274 Abs. 3 ausgeschlossen sind, auch in einer Auktionshalle verwahrt werden, wenn die vorhandenen Räume dies erlauben. Ob diese Voraussetzung zutrifft, entscheidet der Leiter der Auktionshalle. Diese Verwahrung gilt als Verwahrung in einer unter staatlicher Aufsicht stehenden Anstalt.
 (4) Die Kosten der Verwahrung sind einstweilen vom betreibenden Gläubiger und beim Vorhandensein mehrerer betreibender Gläubiger von allen nach Verhältnis ihrer vollstreckbaren Forderungen zu tragen.
 (5) Dem bei der Pfändungsvornahme gestellten Antrage auf Einleitung einer Verwahrung durch gerichtlichen Erlag oder durch Übergabe der Sachen an eine sich mit derlei Verwahrungen befassende Anstalt hat das Vollstreckungsorgan zu entsprechen, ohne vorher die Beschlussfassung des Gerichtes darüber einzuholen.
 (6) Die Einleitung der Verwahrung ist unter Angabe des Verwahrers im Pfändungsprotokolle ersichtlich zu machen.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12021184","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 260","id":"NOR12038137","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 260.
-Sofern der Verwahrer ohne Zustimmung des Verpflichteten und der betreibenden Gläubiger bestellt wurde, sind sie unter Bekanntgabe des Namens des Verwahrers von dessen Ernennung zu verständigen. Unter Darlegung geeigneter Gründe kann von ihnen jederzeit die Ernennung eines anderen Verwahrers beim Executionsgerichte beantragt werden.
+**Bestellung des Verwahrers**
+**§. 260.**
+Der Verwahrer wird vom Vollstreckungsorgan bestellt. Sofern der Verwahrer ohne Zustimmung des Verpflichteten und der betreibenden Gläubiger bestellt wurde, sind sie unter Bekanntgabe des Namens des Verwahrers von dessen Ernennung zu verständigen. Unter Darlegung geeigneter Gründe kann von ihnen jederzeit die Ernennung eines anderen Verwahrers beim Executionsgerichte beantragt werden.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR12021185","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 261","id":"NOR12038138","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 261.
-(1) Bei der Pfändung vorgefundenes Geld ist vom Vollstreckungsorgane in Verwahrung zu nehmen, und wenn die Pfändung zu Gunsten eines einzigen Gläubigers stattfindet, nach Maßgabe des zu vollstreckenden Anspruches an diesen Gläubiger gegen Quittung abzuliefern. Die Wegnahme des Geldes durch das Vollstreckungsorgan gilt in diesem Falle als Zahlung des Verpflichteten.
+**Vorgefundenes Bargeld**
+**§. 261.**
+(1) Das Vollstreckungsorgan hat vorgefundenes Geld in Verwahrung zu nehmen, und wenn die Pfändung zu Gunsten eines einzigen Gläubigers stattfindet, nach Maßgabe des zu vollstreckenden Anspruches an diesen Gläubiger gegen Quittung abzuliefern. Die Wegnahme des Geldes durch das Vollstreckungsorgan gilt in diesem Falle als Zahlung des Verpflichteten.
 (2) Ist das Vollstreckungsorgan über die Höhe des dem betreibenden Gläubiger gebürenden Betrages oder in Ansehung der dem Gläubiger bei Ausfolgung des Geldes abzufordernden Schuldurkunden oder der auf letzteren vorzunehmenden Abschreibungen im Zweifel, so hat es vor Ausfolgung des Geldes die Weisung des Executionsgerichtes einzuholen.
 (3) Für die Berechnung des Wertes von Münzen und ausländischen Geldzeichen ist der an der nächstgelegenen Börse amtlich notirte Curs des Pfändungstages maßgebend.
-(4) Erfolgt die Pfändung zu Gunsten mehrerer Gläubiger (§. 256 Absatz 3), so ist das vorgefundene Geld vom Vollstreckungsorgane in der Gerichtskanzlei zu erlegen und vom Executionsgerichte, nach Beschaffenheit des Falles, abgesondert oder zugleich mit dem Erlöse der gepfändeten Sachen zu vertheilen. Eine abgesonderte Vertheilung ist nach den für die Vertheilung des Verkaufserlöses geltenden Bestimmungen vorzunehmen.
+(4) Erfolgt die Pfändung zu Gunsten mehrerer Gläubiger (§. 256 Absatz 3), so ist das vorgefundene Geld vom Vollstreckungsorgane bei Gericht zu erlegen und vom Executionsgerichte, nach Beschaffenheit des Falles, abgesondert oder zugleich mit dem Erlöse der gepfändeten Sachen zu vertheilen. Eine abgesonderte Vertheilung ist nach den für die Vertheilung des Verkaufserlöses geltenden Bestimmungen vorzunehmen.
 (5) Behauptet der Verpflichtete oder sonst eine bei der Pfändung anwesende Person, daß ein Umstand vorliegt, dessen Geltendmachung zur Aufschiebung der Exekution führen kann, so ist das vorgefundene Geld in jedem Falle zunächst gerichtlich zu erlegen und damit nach den vorstehenden Bestimmungen zu verfahren; es darf aber vor Ablauf von acht Tagen nicht ausgefolgt werden. Das Vollstreckungsorgan hat bei Vornahme der Pfändung die Anwesenden auf diese Frist aufmerksam zu machen.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR12021186","since":"1898-01-01"} -->
+<!-- {"label":"§ 262","id":"NOR12038139","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 262.
+**Pfändung bei Dritten**
+**§. 262.**
 Die gleichen Vorschriften gelten für die Pfändung und Verwahrung der beweglichen körperlichen Sachen des Verpflichteten, die sich in der Gewahrsame des betreibenden Gläubigers oder einer zu deren Herausgabe bereiten dritten Person befinden.
 
 ## § 263
@@ -2320,163 +2419,265 @@ Die gleichen Vorschriften gelten für die Pfändung und Verwahrung der beweglich
 Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflichteten in seiner Gewahrsame, an der ihm ein Pfandrecht oder ein Zurückbehaltungsrecht für die zu vollstreckende Forderung zusteht, so kann der Verpflichtete, soweit diese Forderung durch die Sache gedeckt ist, beim Executionsgerichte die Einschränkung der Pfändung auf diese Sache beantragen. Besteht das Pfand- oder Zurückbehaltungsrecht zugleich für eine andere Forderung des betreibenden Gläubigers, so ist dem Antrage nur stattzugeben, wenn auch diese Forderung durch die Sache gedeckt ist.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR12021188","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 264","id":"NOR12038140","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Verkauf.
-§. 264.
+**Verkauf.**
+**§. 264.**
 (1) Die gepfändeten Sachen sind auf Antrag eines der Gläubiger, für deren vollstreckbare Forderungen sie gepfändet wurden, zu verkaufen.
-(2) Der Antrag auf Bewilligung des Verkaufes kann mit dem Antrage auf Bewilligung der Pfändung verbunden oder unmittelbar beim Executionsgerichte gestellt werden. Im ersteren Falle ist über den Antrag in der Exekutionsbewilligung zu entscheiden.
-(3) (Anm.: Aufgehoben durch Art. VIII Z 34, RGBl. Nr. 118/1914)
-(4) (Anm.: Aufgehoben durch Art. VIII Z 34, RGBl. Nr. 118/1914)
+(2) Der Antrag auf Bewilligung des Verkaufs ist mit dem Antrag auf Bewilligung der Pfändung zu verbinden. Über diese Anträge hat das Gericht zugleich zu entscheiden.
+(Anm.: Abs. 3 und 4 aufgehoben durch Art. VIII Z 34, RGBl. Nr. 118/1914)
 
 ## § 264a
-<!-- {"label":"§ 264a","id":"NOR12021189","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 264a","id":"NOR12038141","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+**Aufschiebung des Verkaufs**
 § 264a. Der Verkauf ist, vorbehaltlich der Anwendung der §§ 14, 27 Abs. 1 und 41 Abs. 2, aufzuschieben, wenn zur Hereinbringung derselben Forderung Exekution auf wiederkehrende Geldforderungen geführt wird und deren Erlös voraussichtlich ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen. Das gilt nicht, wenn Gegenstand des Verkaufs eine der im § 296 genannten Forderungen ist (§§ 317 bis 319).
 
-## § 265
-<!-- {"label":"§ 265","id":"NOR12021190","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+## § 264b
+<!-- {"label":"§ 264b","id":"NOR12038142","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+Innehalten mit der Anordnung des Verkaufs
+§ 264b. Im Fall des § 252d kann das Vollstreckungsorgan für den Zeitraum von erfolgversprechenden Vollzügen, längstens aber für vier Monate, mit der Anordnung des Verkaufs der Pfandgegenstände innehalten. Dies ist dem betreibenden Gläubiger mitzuteilen.
+
+## § 265
+<!-- {"label":"§ 265","id":"NOR12038143","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Wertpapiere einer juristischen Person des öffentlichen Rechts**
 **§. 265.**
-(1) Der Verkauf von Wertpapieren, die zu Gunsten des Ärars oder eines Landesfonds als Caution vinculirt oder in Verwahrung erlegt sind, darf erst bewilligt werden, wenn das betreffende Verpflichtungsverhältnis beendet ist und die etwaigen Ersatzansprüche im administrativen Wege festgestellt worden sind.
+(1) Der Verkauf von Wertpapieren, die zu Gunsten einer juristischen Person des öffentlichen Rechts als Caution vinculirt oder in Verwahrung erlegt sind, darf erst bewilligt werden, wenn das betreffende Verpflichtungsverhältnis beendet ist und die etwaigen Ersatzansprüche im administrativen Wege festgestellt worden sind.
 (2) Von dieser Feststellung sind alle Personen zu verständigen, die an dem Wertpapiere ein Pfandrecht erworben haben.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR12021191","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 266","id":"NOR12038144","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+**Verkauf vor Rechtskraft der Pfändungsbewilligung**
 **§. 266.**
 (1) Vor Eintritt der Rechtskraft der Pfändungsbewilligung darf nur dann zum Verkaufe geschritten werden, wenn Sachen gepfändet wurden, die ihrer Beschaffenheit nach bei längerer Aufbewahrung dem Verderben unterliegen, oder wenn die gepfändeten Sachen bei Aufschub des Verkaufes beträchtlich an Wert verlieren würden und der betreibende Gläubiger für alle dem Verpflichteten aus dem früheren Verkaufe entspringenden Nachtheile Sicherheit leistet.
 (2) Vor Leistung der vom Executionsgerichte zu bestimmenden Sicherheit darf der Verkauf nicht stattfinden.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR12021192","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 267","id":"NOR12038145","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 267.
+**Beitritt zum Verkaufsverfahren**
+**§. 267.**
 (1) Nach Bewilligung des Verkaufes kann, solange das Verkaufsverfahren im Gange ist, zu Gunsten weiterer vollstreckbarer Forderungen ein besonderes Verkaufsverfahren in Ansehung derselben Sachen nicht mehr eingeleitet werden.
 (2) Alle Gläubiger, welchen während der Anhängigkeit eines Verkaufsverfahrens der Verkauf derselben, auch zu ihren Gunsten gepfändeten Sachen bewilligt wird, treten damit dem bereits eingeleiteten Verkaufsverfahren bei und müssen dasselbe in der Lage annehmen, in welcher es sich zur Zeit ihres Beitrittes befindet.
 (3) Die beitretenden Gläubiger haben vom Zeitpunkte ihres Beitrittes an dieselben Rechte, als wenn das Verfahren auf ihren Antrag eingeleitet worden wäre.
 
 ## § 268
-<!-- {"label":"§ 268","id":"NOR12021193","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 268","id":"NOR12038146","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-**§. 268.**
-(1) Gepfändete Wertpapiere, welche einen Börsenpreis haben, sind durch Vermittlung eines Handelsmäklers mit möglichster Bedachtnahme auf den jeweiligen Börsenpreis aus freier Hand zu verkaufen.
-(2) Andere Gegenstände, die an dem Orte, wo sie sich befinden, einen Börsen- oder Marktpreis haben, sind mit möglichster Bedachtnahme auf den jeweiligen Börsen- oder Marktpreis durch die Vermittlung eines Handelsmäklers oder in Ermanglung eines solchen durch einen zu Versteigerungen befugten Beamten oder durch das Vollstreckungsorgan aus freier Hand zu verkaufen.
-(3) Besteht für Gegenstände von der Art der gepfändeten Sachen an dem Orte, wo sie sich befinden, kein Börsen- oder Marktpreis, so kann das Executionsgericht auf Antrag nach Einvernehmung des Verpflichteten verfügen, dass die Gegenstände zum Zwecke des Verkaufes aus freier Hand und mit möglichster Bedachtnahme auf den jeweiligen Börsen- oder Marktpreis an einen anderen Ort gesendet werden, an welchem sich eine Börse oder ein Markt für Gegenstände dieser Art befindet, oder dass sie daselbst ohne Übersendung durch Vermittlung eines Handelsmäklers oder eines zu Versteigerungen befugten Beamten mit möglichster Bedachtnahme auf den jeweiligen Börsen- oder Marktpreis aus freier Hand verkauft werden. Die Übersendung geschieht auf Kosten und Gefahr des Verpflichteten.
-(4) Die Übersendung oder die Veräußerung mittels Auftrag an einen Handelsmäkler kann vom Executionsgerichte auf Antrag nach Einvernehmung des Verpflichteten auch dann verfügt werden, wenn sich für Sachen der bezeichneten Art an einem bestimmten anderen Orte bessere Gelegenheit zu einem vortheilhaften Verkaufe aus freier Hand darbietet.
-(5) Bei Bewilligung eines Verkaufes aus freier Hand hat das Executionsgericht auf Antrag den Preis, unter welchem bei der Veräußerung nicht herabgegangen werden darf, und die Zeit zu bestimmen, innerhalb welcher der Verkauf zu bewirken ist. Mangels solcher Preisbestimmung ist in dem Falle, als der Verkauf zum Börsen- oder Marktpreise bewilligt wurde, dem Berichte über den Verkauf ein amtlicher Nachweis über den Börsen- oder Marktpreis des Verkaufstages und über die etwa bezahlte Mäklergebür und sonstigen Auslagen beizuschließen.
-(6) Lautet ein Wertpapier auf Namen, so ist das Vollstreckungsorgan gleichzeitig mit der Verkaufsbewilligung durch das Executionsgericht zu ermächtigen, die Umschreibung auf den Namen des Käufers zu erwirken und alle zum Zwecke der Veräußerung erforderlichen urkundlichen Erklärungen mit Rechtswirksamkeit an Stelle des Verpflichteten abzugeben. Das Executionsgericht kann die Abgabe dieser Erklärungen sich selbst oder dem um die Mitwirkung beim Verkaufe ersuchten Gerichte vorbehalten. Welche besonderen Verfügungen beim Verkaufe von öffentlichen, auf Namen ausgestellten Obligationen zu treffen sind, wird im Verordnungswege bestimmt.
+**Freihandverkauf**
+§ 268. (1) Gegenstände, die einen Börsenpreis haben, sind durch Vermittlung eines Handelsmaklers oder Vollstreckungsorgans zum Börsenpreis aus freier Hand zu verkaufen. Dem Bericht über den Verkauf ist ein amtlicher Nachweis über den Börsenpreis des Verkaufstags und über die etwa bezahlte Maklerprovision und sonstige Auslagen anzuschließen.
+(2) Wertpapiere können auch durch ein Kreditinstitut verkauft werden. Lautet ein Wertpapier auf Namen, so hat das Vollstreckungsorgan die Umschreibung auf die Namen des Käufers zu erwirken und alle zum Zweck der Veräußerung erforderlichen urkundlichen Erklärungen mit Rechtswirksamkeit anstelle des Verpflichteten abzugeben.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR12021194","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 269","id":"NOR12038147","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 269.
-Die Bestimmung des §. 367 a. b. G. B. über den Eigenthumserwerb an Sachen, die in einer öffentlichen Versteigerung zur Veräußerung gebracht wurden, gilt auch in Ansehung des gemäß §. 268 durch einen Handelsmäkler, durch einen zu Versteigerungen befugten Beamten oder durch das Vollstreckungsorgan aus freier Hand vorgenommenen Verkaufes sowie in Ansehung der Übertragung des Eigentums an den betreibenden Gläubiger (§ 280).
+**Gutgläubiger Eigentumserwerb**
+§ 269. Die Bestimmung des § 367 ABGB über den Eigentumserwerb an Sachen, die in einer öffentlichen Versteigerung veräußert werden, gilt auch bei einem Verkauf aus freier Hand durch einen Handelsmakler, ein Kreditinstitut, ein Versteigerungshaus oder ein Vollstreckungsorgan.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12021195","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 270","id":"NOR12038148","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+**Öffentliche Versteigerung**
 **§. 270.**
 (1) Alle übrigen gepfändeten Gegenstände sind, sofern sie dem Verkaufe überhaupt unterliegen, öffentlich zu versteigern.
-(2) Auch Gegenstände, deren Verkauf aus freier Hand gemäß §. 268 angeordnet wurde, sind auf Antrag des betreibenden Gläubigers im Wege öffentlicher Versteigerung zu verkaufen, wenn sie innerhalb drei Wochen nach Ertheilung des gerichtlichen Verkaufsauftrages aus freier Hand nicht verkauft werden.
+(2) Auch Gegenstände, die nach § 268 aus freier Hand zu verkaufen sind, sind auf Antrag des betreibenden Gläubigers zu versteigern, wenn sie innerhalb von vier Wochen aus freier Hand nicht verkauft werden.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12021196","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+<!-- {"label":"§ 271","id":"NOR12038149","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+Übernahmsantrag
 §. 271.
-(1) Wenn sich jemand spätestens acht Tage vor dem Versteigerungstermin unter gleichzeitiger Leistung einer Sicherheit in der Höhe von mindestens einem Viertel des Schätzungswertes bereit erklärt, die gepfändeten Sachen im ganzen oder größere Partien derselben um einen Preis zu übernehmen, welcher ihren Schätzungswert um mindestens ein Viertel übersteigt, und nebst den etwaigen Schätzungskosten auch alle bisher aufgelaufenen, dem Verpflichteten zur Last fallenden Executionskosten ohne Anrechnung auf den Übernahmspreis zu tragen, so kann das Gericht diesem Antrage nach Einvernehmung des Verpflichteten stattgeben, wenn der betreibende Gläubiger und diejenigen Personen zustimmen, die ein Pfandrecht an diesen Gegenständen erworben haben, deren Forderungen aber durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt werden.
+(1) Wenn sich jemand spätestens 14 Tage vor dem Versteigerungstermin unter gleichzeitiger Leistung einer Sicherheit in der Höhe von mindestens einem Viertel des Schätzungswertes bereit erklärt, die gepfändeten Sachen im ganzen oder größere Partien derselben um einen Preis zu übernehmen, welcher ihren Schätzungswert um mindestens ein Viertel übersteigt, und nebst den etwaigen Schätzungskosten auch alle bisher aufgelaufenen, dem Verpflichteten zur Last fallenden Executionskosten ohne Anrechnung auf den Übernahmspreis zu tragen, so kann das Gericht diesem Antrage nach Einvernehmung des Verpflichteten stattgeben, wenn der betreibende Gläubiger und diejenigen Personen zustimmen, die ein Pfandrecht an diesen Gegenständen erworben haben, deren Forderungen aber durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt werden.
 (2) Für das weitere Verfahren, einschließlich der Aufschiebung und Einstellung der Versteigerung, gelten die Vorschriften des §. 204.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR12021197","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 272","id":"NOR12038150","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 272.
-(1) Den Versteigerungstermin bestimmt, sofern nicht das Executionsgericht etwas anderes verfügt, das mit dem Vollzuge des Verkaufes betraute Vollstreckungsorgan. Die Bekanntmachung der Versteigerung hat mittels Edictes zu geschehen. Im Edicte sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können.
-(2) Von der Anberaumung des Versteigerungstermines sind der Verpflichtete und die betreibenden Gläubiger durch Zustellung einer Ausfertigung des Edictes zu verständigen. Die Verständigung kann unterbleiben, soweit dem Verpflichteten und den betreibenden Gläubigern der Versteigerungstermin bereits bei der Vornahme der Pfändung bekanntgegeben wurde; die Kenntnisnahme ist zu bestätigen.
+Versteigerungstermin
+§ 272. (1) Den Versteigerungstermin bestimmt
+- 1. der Leiter der Auktionshalle bei der Versteigerung in einer Auktionshalle,
+- 2. das Versteigerungshaus bei einer Versteigerung in einem Versteigerungshaus und
+- 3. sonst das mit dem Vollzug der Versteigerung betraute Vollstreckungsorgan.
+(2) Die Versteigerung ist mit Edikt bekanntzumachen. Im Edikt sind
+- 1. der Ort der Versteigerung,
+- 2. bei einer Versteigerung am Vollzugsort auch der Name des Verpflichteten,
+- 3. der Zeitpunkt des Beginns der Versteigerung und
+- 4. die zu versteigernden Sachen zu bezeichnen sowie
+- 5. anzugeben, ob, wann und wo diese vor der Versteigerung besichtigt werden können.
+(3) Für die Versteigerung in einer Auktionshalle oder einem Versteigerungshaus kann als Zeitpunkt des Beginns der Versteigerung auch ein solcher festgesetzt werden, von dem ab die Versteigerung von Gegenständen mehrerer Verkaufsverfahren stattfinden wird. Die Auktionshalle und das Versteigerungshaus haben den Zeitpunkt des Beginns der Versteigerung dem Exekutionsgericht mitzuteilen.
+(4) Vom Versteigerungstermin und vom Versteigerungsort sind der Verpflichtete und die betreibenden Gläubiger durch Zustellung einer Ausfertigung des Edikts zu verständigen. Dies kann unterbleiben, soweit dem Verpflichteten und dem betreibenden Gläubiger der Versteigerungstermin und der Versteigerungsort bereits bei der Pfändung bekanntgegeben wurden; die Kenntnisnahme ist zu bestätigen.
+(5) Das Vollstreckungsorgan kann von der Verlautbarung des Edikts durch die Zeitung nach § 71 Abs. 2 Z 2 absehen; diese Verlautbarung kann auch dann unterbleiben, wenn vom Versteigerungshaus Mitteilungsblätter aufgelegt werden, die einen großen Käuferkreis ansprechen.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12021198","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 273","id":"NOR12038151","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-**§. 273.**
+Frist zwischen Pfändung und Versteigerung
+§. 273.
 (1) Zwischen der Pfändung und Versteigerung muss eine Frist von mindestens drei Wochen liegen. Eine Abkürzung dieser Frist ist zulässig, wenn Umstände vorliegen, wegen welcher nach §. 266 der Verkauf des Pfandes vor Rechtskraft der Pfändungsbewilligung gestattet werden kann, oder wenn die längere Aufbewahrung des Pfandstückes unverhältnismäßige Kosten verursachen würde.
-(2) Das zur Vornahme der Versteigerung berufene Vollstreckungsorgan hat sich rechtzeitig vor dem Termine von der Zustellung der Versteigerungsbewilligung an die Betheiligten und von der ordnungsmäßigen Bekanntmachung des Versteigerungstermines zu überzeugen und bei wahrgenommenen Mängeln dem Executionsgerichte Anzeige zu erstatten. Das Executionsgericht hat infolge einer solchen Anzeige im Sinne des §. 175 vorzugehen.
+(2) Das zur Vornahme der Versteigerung oder bei der Versteigerung in einem Versteigerungshaus das zur Überstellung berufene Vollstreckungsorgan hat sich rechtzeitig vor dem Termin von der Zustellung der Versteigerungsbewilligung an die Beteiligten und von der ordnungsgemäßen Bekanntmachung des Versteigerungstermins zu überzeugen und wahrgenommene Mängel dem Exekutionsgericht mitzuteilen. Das Executionsgericht hat infolge einer solchen Anzeige im Sinne des §. 175 vorzugehen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR12021199","since":"1983-01-01","amended_by":"BGBl. Nr. 652/1982"} -->
+<!-- {"label":"§ 274","id":"NOR12038152","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 274.
-(1) Die Versteigerung erfolgt an dem Orte, an welchem sich die gepfändeten Sachen befinden, wenn sich nicht die Beteiligten über einen anderen Ort einigen oder das Exekutionsgericht auf Antrag eines Beteiligten oder von Amts wegen verfügt, daß die Gegenstände zur Erzielung eines höheren Erlöses an einen anderen Ort zur Versteigerung versendet werden. Letzteres ist namentlich bei Gegenständen von großem Werte, bei Gold- und Silbersachen oder anderen Kostbarkeiten, bei Kunstobjekten, Sammlungen und dergleichen zulässig.
-(2) Für die Kosten einer solchen Versendung gelten die §§ 8 Abs. 1 bis 3 und 16 Abs. 1 und 2 des Auktionshallengesetzes, BGBl. Nr. 181/1962, sinngemäß.
-(3) Im Verordnungswege können besondere Einrichtungen behufs Vornahme der Versteigerungen in öffentlichen Versteigerungslocalen getroffen werden.
+Versteigerungsort
+§ 274. (1) Das Vollstreckungsorgan bestimmt den Versteigerungsort. Hiebei ist zu berücksichtigen, wo voraussichtlich der höchste Erlös zu erzielen sein wird und welche Kosten auflaufen werden. Bei Gegenständen von großem Wert, bei Gold- und Silbersachen oder anderen Kostbarkeiten, bei Kunstobjekten, Briefmarken, Münzen, hochwertigen Möbelstücken, Sammlungen und dergleichen kommt insbesondere die Versteigerung in einem Versteigerungshaus in Betracht. Ist offenkundig, daß der Erlös der Gegenstände niedriger sein wird als die Überstellungs- und Versteigerungskosten, so dürfen die Gegenstände nicht in ein Versteigerungshaus oder in eine Auktionshalle überstellt werden.
+(2) Die Versteigerung kann erfolgen
+- 1. im Versteigerungshaus,
+- 2. in der Auktionshalle oder
+- 3. an dem Ort, an dem sich die gepfändeten Gegenstände befinden.
+(3) Ausgeschlossen von der Aufnahme zum Verkauf in Auktionshallen und Versteigerungshäusern sind:
+- 1. feuer- und explosionsgefährliche Sachen sowie Sachen, die gesundheitsschädigende Strahlen aussenden, Gifte,
+- 2. Sachen aus Wohnungen, in denen ansteckende Krankheiten herrschen oder geherrscht haben, solange nicht die vorgeschriebene Desinfektion stattgefunden hat,
+- 3. verunreinigte oder mit Ungeziefer behaftete Sachen vor Durchführung der Reinigung,
+- 4. Sachen, zu deren wenn auch nur teilweisen Unterbringung die Räume des Versteigerungshauses nicht ausreichen,
+- 5. dem raschen Verderben unterliegende Sachen,
+- 6. Tiere und Pflanzen,
+- 7. Schrott, Hadern und sonstiges Altmaterial.
+(4) Das Versteigerungshaus, das sich zur Durchführung von Versteigerungen bereit erklärt hat, und die Auktionshalle dürfen die Übernahme zum Verkauf nur ablehnen, wenn die Gegenstände nach Abs. 3 ausgeschlossen sind.
+
+## § 274a
+<!-- {"label":"§ 274a","id":"NOR12038153","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Vorschuß für Transportkosten
+§ 274a. (1) Das Vollstreckungsorgan hat den betreibenden Gläubiger zum Erlag eines Kostenvorschusses für die Überstellung aufzufordern. Befinden sich die Sachen im Sprengel des Gerichts, bei dem die Auktionshalle oder das Versteigerungshaus eingerichtet ist, oder liegen die Auktionshalle oder das Versteigerungshaus zwar in einem anderen Sprengel, aber im selben Ort wie das Gericht, so kann ein Kostenvorschuß jedoch nur dann verlangt werden, wenn mit der Einbringung der Kosten nicht gerechnet werden kann.
+(2) Der betreibende Gläubiger kann auch die zur Überstellung erforderlichen Transportmittel und Arbeitskräfte bereitstellen. Dies hat er rechtzeitig dem Vollstreckungsorgan bekanntzugeben.
+
+## § 274b
+<!-- {"label":"§ 274b","id":"NOR12038154","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Transportkosten**
+§ 274b. (1) Die Kosten der Überstellung zum Ort der Versteigerung sind einstweilen vom betreibenden Gläubiger zu tragen.
+(2) Diese Kosten sind aus dem vom betreibenden Gläubiger erlegten Kostenvorschuß, mangels eines solchen aus dem Verkaufserlös zu berichtigen.
+
+## § 274c
+<!-- {"label":"§ 274c","id":"NOR12038155","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Zeitpunkt der Überstellung und Besichtigung
+§ 274c. Die zum Verkauf bestimmten Sachen sind von Amts wegen so zeitgerecht zu überstellen, daß sie zur Besichtigung ausgestellt werden können. Der Termin der Überstellung kann in das Versteigerungsedikt aufgenommen werden; er ist den Parteien bekanntzugeben.
+
+## § 274d
+<!-- {"label":"§ 274d","id":"NOR12038156","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Überstellungsverfahren
+§ 274d. (1) Das Vollstreckungsorgan hat die Pfandsachen zu überstellen und der Auktionshalle oder dem Versteigerungshaus zu übergeben. Wird zur Überstellung ein Frachtführer oder das Versteigerungshaus herangezogen, so obliegt dem Vollstreckungsorgan nur die Übergabe an diese.
+(2) Sollen die Sachen in einer Auktionshalle verkauft werden, die sich nicht im Sprengel des Exekutionsgerichts befindet, so hat das Vollstreckungsorgan die Auktionshalle unter Anschluß des Exekutionsakts und des Pfändungsprotokolls oder einer Abschrift davon um den Verkauf zu ersuchen.
+(3) Die Sachen sind unter Anschluß eines Verzeichnisses, in dem die Gegenstände mit den Postnummern des Pfändungsprotokolls sowie die Parteien des Exekutionsverfahrens anzuführen sind, der Auktionshalle oder dem Versteigerungshaus zu übergeben.
+(4) Erfordert die große Zahl von Überstellungen die Heranziehung eines ständigen Frachtführers, so hat der Vorsteher des Gerichts, bei dem die Auktionshalle oder das Versteigerungshaus eingerichtet ist, mit Genehmigung des Präsidenten des Oberlandesgerichts die nötigen Vorkehrungen zu treffen.
+
+## § 274e
+<!-- {"label":"§ 274e","id":"NOR12038157","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Übernahme der Sachen**
+§ 274e. (1) Bei Übernahme der Sachen durch die Auktionshalle oder das Versteigerungshaus ist zu prüfen, ob alle zur Übernahme bestimmten Sachen übergeben wurden und ob sie Fehler, Mängel oder Beschädigungen aufweisen, die in die Augen fallen.
+(2) Fehlen Gegenstände oder zeigen sich Fehler, Mängel oder Beschädigungen, so hat dies die Auktionshalle oder das Versteigerungshaus dem Exekutionsgericht unverzüglich mitzuteilen und die nötigen Schritte zur Erhebung des Schadens und des Schädigers einzuleiten.
+
+## § 274f
+<!-- {"label":"§ 274f","id":"NOR12038158","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Verkaufsverwahrung**
+§ 274f. Die Auktionshalle und das Versteigerungshaus haben für die ordnungsgemäße Aufbewahrung der übernommenen Sachen zu sorgen. Werden Sachen während der Aufbewahrung beschädigt oder vernichtet, so ist § 274e Abs. 2 anzuwenden.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR12021200","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 275","id":"NOR12038159","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-**§. 275.**
-(1) Die Versteigerung wird durch das Vollstreckungsorgan vollzogen. Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkaufe bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
-(2) Kostbarkeiten, Warenlager und andere Gegenstände, deren Schätzung bei der Versteigerung selbst unthunlich ist, hat das Vollstreckungsorgan schon vor der Versteigerung durch einen Sachverständigen abschätzen zu lassen. In allen anderen Fällen findet eine vorgängige Schätzung nur auf Begehren und Kosten eines Gläubigers statt; den Ersatz dieser Kosten kann der Gläubiger nur insoweit beanspruchen, als durch die vorgängige Schätzung die Aufwendung der Kosten für die Beiziehung eines Sachverständigen zur nachträglich erfolgenden Versteigerung entbehrlich wurde.
+Schätzung
+§. 275.
+(1) Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkaufe bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
+(2) Kostbarkeiten, Warenlager und andere Gegenstände, deren Schätzung bei der Versteigerung selbst untunlich ist, sind schon vor der Versteigerung schätzen zu lassen. In allen anderen Fällen findet eine vorgängige Schätzung nur auf Begehren und Kosten eines Gläubigers statt; den Ersatz dieser Kosten kann der Gläubiger nur insoweit beanspruchen, als durch die vorgängige Schätzung die Aufwendung der Kosten für die Beiziehung eines Sachverständigen zur nachträglich erfolgenden Versteigerung entbehrlich wurde.
 (3) Gelangen lediglich Gegenstände zur Versteigerung, welche bereits im Sinne des vorstehenden Absatzes abgeschätzt sind, so ist die Versteigerung ohne Beiziehung eines Sachverständigen abzuhalten.
-(4) Die Person des Sachverständigen wird vom Executionsgerichte bestimmt.
+(4) Die Person des Sachverständigen bestimmt
+- 1. der Leiter der Auktionshalle bei der Versteigerung in einer Auktionshalle,
+- 2. das Versteigerungshaus bei einer Versteigerung in einem Versteigerungshaus und
+- 3. sonst das mit dem Vollzug der Versteigerung betraute Vollstreckungsorgan.
+(5) Zum Sachverständigen darf nur ein allgemein beeideter gerichtlicher Sachverständiger bestimmt werden; bei der Versteigerung von Gegenständen nach § 274 Abs. 1 in einem Versteigerungshaus auch ein anerkannter, ständig vom Versteigerungshaus zugezogener Experte. Wohnungseinrichtungsstücke und sonstige Gegenstände minderen und allgemein bekannten Werts können auch vom Vollstreckungsorgan geschätzt werden.
+(6) Befinden sich auf einem gepfändeten Gegenstand Daten Dritter, die im Sinne des Datenschutzgesetzes zu schützen sind, so sind sie auf Antrag des Verpflichteten im Zuge der Schätzung zu löschen.
+
+## § 275a
+<!-- {"label":"§ 275a","id":"NOR12038160","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Innehalten mit der Versteigerung**
+§ 275a. (1) Ist das Gericht, bei dem eine Auktionshalle eingerichtet ist, nicht zugleich Exekutionsgericht, so kann der Leiter der Auktionshalle auf Antrag des Verpflichteten mit der Versteigerung innehalten, wenn der Verpflichtete
+- 1. die Zahlung der hereinzubringenden Forderung in Aussicht stellt und
+- 2. zugleich eine entsprechende Sicherheitsleistung erlegt.
+(2) Der Leiter der Auktionshalle hat dem Verpflichteten den Zeitraum mitzuteilen, für den mit der Versteigerung innegehalten wird; dieser Zeitraum darf drei Tage nicht übersteigen.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR12021201","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 276","id":"NOR12038161","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-**§. 276.**
-(1) Bei der Versteigerung sind die Pfandstücke einzeln oder, wenn größere Mengen gleichartiger Gegenstände zum Verkaufe gelangen, auch partienweise unter Angabe des Schätzungswertes (Ausrufspreis) auszubieten.
-(2) Die Zuziehung eines Ausrufers kann unterbleiben.
-(3) Ein Vadium haben die Bieter nicht zu erlegen.
+Durchführung der Versteigerung
+§ 276. (1) Die gepfändeten Gegenstände werden durch das Vollstreckungsorgan, bei der Versteigerung im Versteigerungshaus durch einen Bediensteten des Versteigerungshauses versteigert.
+(2) Bei der Versteigerung sind die Pfandstücke einzeln, oder wenn größere Mengen gleichartiger Gegenstände zum Verkauf gelangen, auch partienweise unter Angabe des Schätzwerts, der im Rahmen der Schätzung überprüften Betriebstauglichkeit des Gegenstands und des geringsten Gebots auszubieten.
+(3) Die Zuziehung eines Ausrufers kann unterbleiben.
+(4) Die Bieter brauchen kein Vadium zu erlegen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR12021202","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 277","id":"NOR12038162","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 277.
-(1) Anbote, die nicht wenigstens die Hälfte des Ausrufspreises erreichen, dürfen bei der Versteigerung nicht berücksichtigt werden. Auf Antrag des betreibenden Gläubigers kann mit Zustimmung der übrigen vom Versteigerungstermin zu verständigenden Gläubiger (§ 56) vom Exekutionsgerichte vor dem Versteigerungstermin auch ein die Hälfte des Ausrufspreises übersteigender Betrag als geringstes Gebot festgestellt werden.
-(2) Gold- und Silbersachen dürfen nicht unter ihrem Metallwerte zugeschlagen werden.
-(3) Das Vollstreckungsorgan, das die Versteigerung leitet, hat den Ausrufspreis und bei Gold- und Silbersachen überdies den Metallwert bekanntzugeben.
+**Versteigerungsanbote**
+§ 277. (1) Das geringste Gebot ist bei der Versteigerung der halbe Schätzwert; bei Gold- und Silbersachen zumindest der Metallwert.
+(2) Anbote, die das geringste Gebot nicht erreichen, dürfen bei der Versteigerung nicht berücksichtigt werden.
+(3) Die Bediensteten der Auktionshalle und des Versteigerungshauses sind vom Bieten ausgeschlossen.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12021203","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 278","id":"NOR12038163","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-**§. 278.**
-(1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen haben die Vorschriften der §§. 179, 180 Absatz 1, 3 und 5, und §. 181 Absatz 1 und 3, auch auf die Versteigerung beweglicher Sachen Anwendung zu finden.
-(2) Die zu versteigernden Gegenstände werden nur gegen Barzahlung verkauft und müssen vom Meistbietenden sofort übernommen werden. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
-(3) Hat der Ersteher den Kaufpreis nicht bis zum Schlusse der Versteigerung erlegt, so ist die ihm zugeschlagene Sache im selben Termine neuerlich auszubieten. Der Meistbietende wird bei dieser neuerlichen Versteigerung zu einem Anbote nicht zugelassen; er haftet für einen etwaigen Ausfall, ohne den Mehrerlös beanspruchen zu können. In Bezug auf die Hereinbringung des Ausfalles am Kaufpreise gilt die Bestimmung des §. 155 Absatz 2.
+Erteilung des Zuschlags
+§. 278.
+(1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen sind § 179 Abs. 1, § 180 Abs. 1, 3 und 5 sowie § 181 Abs. 1 und 3 anzuwenden.
+(2) Dem Meistbietenden kann bei Gegenständen nach § 274 Abs. 1, die im Versteigerungshaus oder in der Auktionshalle verkauft werden, eine Zahlungsfrist von acht Tagen eingeräumt werden. Sonstige Gegenstände werden nur gegen Barzahlung verkauft. Dem Ersteher ist auf sein Verlangen eine Bestätigung über den Kauf auszustellen.
+(3) Dem Meistbietenden sind die Gegenstände erst nach Bezahlung zu übergeben. Er hat sie sofort danach oder bei der Versteigerung in der Auktionshalle oder einem Versteigerungshaus spätestens am folgenden Tag zu übernehmen und wegzubringen. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
+(4) Hat der Meistbietende den bar zu zahlenden Kaufpreis nicht bis zum Schluß der Versteigerung erlegt, so ist die ihm zugeschlagene Sache im selben Termin neuerlich auszubieten; sonst bei einem neuen Versteigerungstermin. Der Meistbietende wird bei der neuerlichen Versteigerung zu einem Anbot nicht zugelassen; er haftet für einen etwaigen Ausfall, ohne den Mehrerlös beanspruchen zu können. In bezug auf die Hereinbringung des Ausfalls vom Kaufpreis gilt § 155 Abs. 2.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR12021204","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 279","id":"NOR12038164","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 279.
+**Schluß der Versteigerung**
+**§. 279.**
 (1) Die Versteigerung wird geschlossen, sobald der erzielte Erlös zur Befriedigung der vollstreckbaren Forderungen sämmtlicher mittels Verkaufes Execution führender Gläubiger und zur Deckung aller Nebengebüren dieser Forderungen sowie der Kosten der Execution hinreicht.
-(2) Für das im Versteigerungstermine aufzunehmende Protokoll haben die Bestimmungen des §. 194 Abs. 1 Z. 1 und 2 sinngemäß Anwendung zu finden. Außerdem sind im Protokolle nebst den Ausrufspreisen die erzielten Meistbote und die Käufer anzugeben.
-(3) (Anm.: Aufgehoben durch Art. VIII Z 36, RGBl. Nr. 118/1914)
+(2) Für das im Versteigerungstermine aufzunehmende Protokoll haben die Bestimmungen des §. 194 Abs. 1 Z 1 und 2 sinngemäß Anwendung zu finden. Außerdem sind im Protokolle nebst den Ausrufspreisen die erzielten Meistbote und die Käufer anzugeben.
+(Anm.: Abs. 3 aufgehoben durch Art. VIII Z 36, RGBl. Nr. 118/1914)
 
 ## § 279a
-<!-- {"label":"§ 279a","id":"NOR12021205","since":"1933-08-10","amended_by":"BGBl. Nr. 346/1933"} -->
+<!-- {"label":"§ 279a","id":"NOR12038165","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 279a.
-Werden die gepfändeten Gegenstände bei der Versteigerung nicht vorgefunden, so kann dem betreibenden Gläubiger aufgetragen werden, dem Vollstreckungsorgan binnen einer angemessenen, mindestens vierzehntägigen Frist nach Zustellung der Verständigung bekanntzugeben, wo sich diese Gegenstände befinden. Wenn der betreibende Gläubiger dies unterläßt, ist das Verkaufsverfahren hinsichtlich dieser Gegenstände einzustellen. Die Vorschrift des § 200 Z. 3, findet Anwendung. Der Einstellungsbeschluß kann durch Rekurs nicht angefochten werden, die Zustellung des Beschlusses unterbleibt; dies ist im Auftrage bekanntzugeben.
+Unauffindbarkeit der Pfandsachen
+§ 279a. Werden die gepfändeten Gegenstände bei der Überstellung oder der Versteigerung an Ort und Stelle nicht vorgefunden, so hat der Verpflichtete vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden. § 47 Abs. 1 und § 49 Abs. 2 sind anzuwenden. Kann dadurch nicht festgestellt werden, wo sich die Sachen befinden, so kann dem betreibenden Gläubiger aufgetragen werden, dem Vollstreckungsorgan in einer angemessenen, mindestens vierzehntägigen Frist nach Zustellung der Verständigung bekanntzugeben, wo sich diese Gegenstände befinden. Wenn der betreibende Gläubiger dies unterläßt, ist das Verkaufsverfahren hinsichtlich dieser Gegenstände einzustellen. § 200 Z 3 ist anzuwenden.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR12021206","since":"1933-08-10","amended_by":"BGBl. Nr. 346/1933"} -->
+<!-- {"label":"§ 280","id":"NOR12038166","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+Neuerlicher Verwertungsversuch
 §. 280.
-(1) Das Gericht kann, wenn dies allen Beteiligten offenbar zum Vorteile gereicht, auf Antrag des betreibenden Gläubigers oder des Verpflichteten bewilligen, daß die gepfändeten Sachen, die nicht zu den im § 268 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 271 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muß der Antrag spätestens drei Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, bewilligt werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung sind die Bestimmungen des § 204 sinngemäß anzuwenden.
-(2) Das Gericht kann weiters von Amts wegen anordnen oder auf Antrag bewilligen, daß Sachen, für die bei der Versteigerung das geringste Gebot nicht erreicht wurde, in anderer Weise als durch öffentliche Versteigerung verwertet werden. Jedoch darf bei dieser Verwertung nicht unter die Hälfte des Schätzungswertes und bei Gold- und Silbersachen, falls der Metallwert höher ist, nicht unter diesen herabgegangen werden. Wird der Verkauf aus freier Hand angeordnet, so kann dem betreibenden Gläubiger aufgetragen werden, dem Vollstreckungsorgan binnen einer angemessenen, mindestens vierzehntägigen Frist nach Zustellung des Beschlusses, womit der freihändige Verkauf angeordnet wird, Käufer namhaft zu machen. Wenn der betreibende Gläubiger dies unterläßt und der Verkauf in dieser Frist auch an andere Käufer, die sich beim Vollstreckungsorgan melden, nicht bewirkt wird, ist das Verkaufsverfahren einzustellen. Die Vorschrift des § 200 Z. 3, findet Anwendung. Der Einstellungsbeschluß kann durch Rekurs nicht angefochten werden, die Zustellung des Beschlusses unterbleibt; dies ist bei der Anordnung bekanntzugeben. Die nicht versteigerten Sachen können auch dem betreibenden Gläubiger, dem das alleinige Pfandrecht daran zusteht, auf seinen Antrag zum Schätzungswerte auf Abschlag seiner Forderung ins Eigentum übertragen werden.
-(3) Durch Verordnung können besondere Einrichtungen behufs Verwertung von Pfandstücken getroffen werden, für die bei der Versteigerung ein den Ausrufspreis erreichendes Anbot nicht abgegeben wurde.
+(1) Das Gericht kann, wenn dies allen Beteiligten offenbar zum Vorteile gereicht, auf Antrag des betreibenden Gläubigers oder des Verpflichteten bewilligen, daß die gepfändeten Sachen, die nicht zu den im § 268 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 271 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muß der Antrag spätestens 14 Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, bewilligt werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung sind die Bestimmungen des § 204 sinngemäß anzuwenden.
+(2) Für Gegenstände, für die bei der Versteigerung das geringste Gebot nicht erzielt wurde, ist ein neuer Versteigerungstermin festzulegen. Die Auktionshalle oder das Versteigerungshaus kann statt dessen die Gegenstände auch binnen drei Monaten, bei Gegenständen nach § 274 Abs. 1 innerhalb von sechs Monaten nach dem Versteigerungstermin an Käufer, die sich in der Auktionshalle bzw. im Versteigerungshaus melden, ohne Verständigung der Parteien aus freier Hand verkaufen. Dies ist im Versteigerungsedikt bekanntzugeben. Die Bestimmungen über das geringste Gebot sind anzuwenden.
+(3) Meldet sich im Versteigerungstermin eine Person, die ein Interesse am Erwerb eines Gegenstands, für den bei der Versteigerung das geringste Gebot nicht erzielt wurde, hat, so ist der Gegenstand im selben Termin neuerlich auszubieten.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR12021207","since":"1898-01-01"} -->
+<!-- {"label":"§ 281","id":"NOR12038167","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 281.
-Auf Antrag kann das Executionsgericht gestatten, dass Pfandgegenstände geringeren Wertes, deren Verkauf bewilligt wurde, ohne vorausgegangene besondere Bekanntmachung ihrer Versteigerung bei einer gegen einen anderen Verpflichteten oder zu Gunsten eines anderen Gläubigers anberaumten und bekanntgemachten Versteigerung versteigert werden.
+**Ausfolgung und Verwertung unverkaufter Gegenstände**
+§ 281. (1) Wenn Gegenstände nach § 280 Abs. 2 nicht verkauft werden können, ist der Verpflichtete schriftlich aufzufordern, sie binnen 14 Tagen abzuholen. Die Gegenstände sind ihm auszufolgen, wenn er der Auktionshalle oder dem Versteigerungshaus die entstandenen Kosten zahlt.
+(2) Wenn der Verpflichtete die Sachen nicht innerhalb der Frist des Abs. 1 abholt oder die Kosten nach Abs. 1 nicht zahlt, können die Gegenstände auch unter dem geringsten Gebot verkauft werden. Darauf ist der Verpflichtete in der Aufforderung zur Abholung nach Abs. 1 hinzuweisen.
+(3) Können die Sachen nicht binnen vier Wochen verkauft werden, so kann das Exekutionsgericht anordnen, daß die Sachen auf Gefahr und Kosten des Verpflichteten einem Dritten in Verwahrung gegeben werden.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR12021208","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 282","id":"NOR12038168","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+Einstellung des Verkaufsverfahrens
 §. 282.
-(1) In Ansehung des Abstehens von der Exekution sowie der Einstellung und Aufschiebung eines Verkaufsverfahrens haben die Vorschriften der §§ 200 Z. 3 und 4, 203 Absatz 2, und 206 Absatz 1, sinngemäße Anwendung zu finden.
+(1) In Ansehung des Abstehens von der Exekution sowie der Einstellung des Verkaufsverfahrens sind § 200 Z 3 und 4, § 203 Abs. 2 und § 206 Abs. 1 sinngemäß anzuwenden; § 200 Z 3 mit der Maßgabe, daß die Frist drei Monate beträgt.
 (2) Im Falle der Fortsetzung des Verkaufsverfahrens gemäß § 206 Absatz 1, sind die Gläubiger, wider welche der Einstellungs- oder Aufschiebungsgrund wirkt, nach Maßgabe des ihnen allenfalls zustehenden Pfandrechtes aus dem Verkaufserlöse zu befriedigen (§ 285 Absatz 3).
-(3) Von der Einstellung oder Aufschiebung des Verkaufsverfahrens sind lediglich der Verpflichtete und die betreibenden Gläubiger zu verständigen.
+(3) Von der Einstellung des Verkaufsverfahrens sind nur der Verpflichtete und die betreibenden Gläubiger zu verständigen.
+
+## § 282a
+<!-- {"label":"§ 282a","id":"NOR12038169","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Erlös bei Versteigerung im Versteigerungshaus
+§ 282a. (1) Binnen vier Wochen nach Versteigerung oder Verkauf hat das Versteigerungshaus dem Gericht den Erlös abzüglich seiner Kosten zu überweisen. Für spätere Zahlungen hat das Versteigerungshaus die gesetzlichen Verzugszinsen zu zahlen.
+(2) Ist die Berechnung der dem Versteigerungshaus zustehenden Kosten strittig, so hat hierüber das Exekutionsgericht auf Antrag eines Beteiligten zu entscheiden.
 
 ## § 283
 <!-- {"label":"§ 283","id":"NOR12021209","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
@@ -2489,25 +2690,28 @@ Verwendung des Verkaufserlöses.
 (4) Ein etwa verbleibender Rest ist, sofern nicht ein nachfolgender Pfandgläubiger inzwischen darauf gegriffen hat, dem Verpflichteten auszufolgen.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR12021210","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 284","id":"NOR12038170","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+**Ersatz noch nicht gerichtlich festgestellter Exekutionskosten**
 **§. 284.**
 (1) Begehrt der betreibende Gläubiger den Ersatz von noch nicht gerichtlich festgestellten Executionskosten, so hat er gleichzeitig dem Vollstreckungsorgane das Verzeichnis dieser Kosten vorzulegen. Die bezüglichen Kosten sind in diesem Falle auf Anzeige des Vollstreckungsorganes durch das Executionsgericht zu bestimmen.
-(2) Den nach Angabe des Gläubigers zur Deckung der angesprochenen Kosten erforderlichen Betrag hat das Vollstreckungsorgan zurückzubehalten und in der Gerichtskanzlei zu erlegen. In gleicher Weise ist mit dem Betrage zu verfahren, der vom Vollstreckungsorgan zur Deckung der Versteigerungskosten, einschließlich der für die Abschätzung der versteigerten Gegenstände zu entrichtenden Sachverständigengebüren, zurückbehalten wird.
+(2) Den nach Angabe des Gläubigers zur Deckung der angesprochenen Kosten erforderlichen Betrag hat das Vollstreckungsorgan zurückzubehalten und bei Gericht zu erlegen. In gleicher Weise ist mit dem Betrage zu verfahren, der vom Vollstreckungsorgan zur Deckung der Versteigerungskosten, einschließlich der für die Abschätzung der versteigerten Gegenstände zu entrichtenden Sachverständigengebüren, zurückbehalten wird.
 (3) Werden die erlegten Summen durch die dem betreibenden Gläubiger gerichtlich zuerkannten Kosten oder durch die gerichtlich bestimmten Versteigerungs- und Schätzungskosten nicht erschöpft, so ist der Restbetrag zur ferneren Befriedigung des betreibenden Gläubigers oder nach voller Tilgung seiner Ansprüche im Sinne des §. 283 Abs. 4 zu verwenden.
 (4) Das Begehren um Kostenersatz muss vom betreibenden Gläubiger bei sonstigem Ausschlusse vor Beendigung des Versteigerungstermines gestellt werden.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR12021211","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 285","id":"NOR12038171","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+Verteilungstagsatzung
 §. 285.
-(1) Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsacten nicht das alleinige Pfandrecht zu oder hat die Versteigerung zu Gunsten mehrerer betreibender Gläubiger stattgefunden, so ist der Erlös vom Vollstreckungsorgane in der Gerichtskanzlei zu erlegen und vom Executionsgerichte zu vertheilen.
+(1) Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsacten nicht das alleinige Pfandrecht zu oder hat die Versteigerung zu Gunsten mehrerer betreibender Gläubiger stattgefunden, so ist der Erlös vom Vollstreckungsorgane bei Gericht zu erlegen und vom Executionsgerichte zu vertheilen.
 (2) Wenn der Erlös bis zur Vertheilung fruchtbringend angelegt wurde, sind die Zinsen zur Vertheilungsmasse zu schlagen; desgleichen ist die gemäß §. 271 oder §. 280 verfallene Sicherheit und der vom säumigen Meistbietenden gemäß §. 278 geleistete Ersatz in die Vertheilungsmasse einzubeziehen.
 (3) Die Vertheilungstagsatzung ist vom Executionsgerichte von amtswegen anzuberaumen. Zur Tagsatzung sind der Verpflichtete und alle aus den Pfändungsacten ersichtlichen, noch nicht vollständig befriedigten Gläubiger zu laden, deren Pfandrecht nicht bereits gemäß §. 256 Absatz 2, erloschen ist. Die Gläubiger sind zugleich aufzufordern, ihre Ansprüche an Kapital, Zinsen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder beglaubigter Abschrift vorzulegen, widrigens ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt würden, als zu deren Gunsten die Exekution durch Versteigerung bewilligt und das Verkaufsverfahren nachträglich nicht wieder eingestellt wurde.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR12021212","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 286","id":"NOR12038172","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
+Verteilung
 §. 286.
 (1) Das Executionsgericht hat bei der Vertheilung des Erlöses unter sinngemäßer Anwendung der §§. 212 bis 214, 219 bis 221, 223 Absatz 3, 229, 231 bis 234 und 236 vorzugehen.
 (2) Aus der Vertheilungsmasse sind zunächst die Kosten der Schätzung und der Versteigerung und sodann die rechtzeitig angemeldeten Pfandforderungen sowie die vollstreckbaren Forderungen, zu deren Hereinbringung die Versteigerung bewilligt wurde, zu berichtigen. Der Betrag der Forderungen ist nach der Anmeldung und deren Belegen sowie nach den gerichtlichen Executionsbewilligungen zu berechnen.
@@ -2515,24 +2719,23 @@ Verwendung des Verkaufserlöses.
 (4) In Ansehung der Berichtigung von Zinsen, wiederkehrenden Zahlungen, Process- und Executionskosten sind die in den §§. 216, 217, 218 Absatz 1, und 219 aufgestellten Grundsätze anzuwenden.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR12021213","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 287","id":"NOR12038173","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-**§. 287.**
-(1) Nach Rechtskraft des Vertheilungsbeschlusses hat das Executionsgericht, soweit nicht betreffs einzelner Posten die Erledigung im Rechtswege abgewartet werden muss, von amtswegen dem Depositen- oder Steueramte die Namen der in Ansehung des Erlöses bezugsberechtigten Personen und die denselben auszufolgenden Beträge anzugeben und die bezugsberechtigten Personen unter Bekanntgabe der ihnen zukommenden Beträge zur Behebung derselben anzuweisen.
-(2) Wenn es zur Vereinfachung dienlich scheint und insbesondere, wenn bei der Vertheilungssatzung von keiner Seite ein Widerspruch erhoben wurde, können diese Verfügungen, vorbehaltlich des Eintrittes der Rechtskraft, schon in dem Vertheilungsbeschlusse getroffen werden.
+**Ausfolgung des Erlöses**
+§ 287. Im Verteilungsbeschluß sind die für den Erlös bezugsberechtigten Personen und die diesen auszufolgenden Beträge anzugeben. Diese Beträge sind nach Eintritt der Rechtskraft den bezugsberechtigten Personen auszufolgen. Diese Verfügungen können auch gesondert getroffen werden, insbesondere, wenn hinsichtlich einzelner Posten die Erledigung im Rechtsweg abgewartet werden muß.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR12021214","since":"1898-01-01"} -->
+<!-- {"label":"§ 288","id":"NOR12038174","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 288.
+**Erlös aus Freihandverkauf**
+**§. 288.**
 Die Bestimmungen der §§. 283 bis 287 haben für die Verwendung des Erlöses sinngemäß zu gelten, der bei einem Verkaufe aus freier Hand erzielt wurde. Das Begehren um Kostenersatz muss in diesem Falle vom betreibenden Gläubiger bei sonstigem Ausschlusse innerhalb der im §. 74 Absatz 2, festgesetzten Frist gestellt werden. Vor Ablauf dieser Frist darf dem Verpflichteten von dem erzielten Erlöse nichts ausgefolgt werden.
 
 ## § 289
-<!-- {"label":"§ 289","id":"NOR12021215","since":"1898-01-01"} -->
+<!-- {"label":"§ 289","id":"NOR12038175","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Recurs.
-§. 289.
-Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Beschluss, welcher den Versteigerungstermin bestimmt, findet ein Recurs nicht statt.
+**Rekurs**
+§ 289. Gegen Beschlüsse, durch die die Verwahrung bewilligt wird, ist kein Rekurs zulässig.
 
 ## § 290
 <!-- {"label":"§ 290","id":"NOR12037741","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
