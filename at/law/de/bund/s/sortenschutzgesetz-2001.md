@@ -384,10 +384,10 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Sortenschutzamt aufzufordern, 
 (4) Die Gerichtsbarkeit in Strafsachen nach diesem Bundesgesetz oder der Verordnung (EG) Nr. 2100/1994 steht den die Strafgerichtsbarkeit ausübenden Landesgerichten zu.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40023045","since":"2001-09-01"} -->
+<!-- {"label":"§ 26","id":"NOR40023046","since":"2002-01-01"} -->
 
 **Verwaltungsstrafen**
-§ 26. Wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Bestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 100 000 S, im Wiederholungsfalle bis zu 500 000 S zu bestrafen, wer
+§ 26. Wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Bestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 7 270 €, im Wiederholungsfalle bis zu 36 440 € zu bestrafen, wer
 - 1. Vermehrungsmaterial einer Sorte vertreibt, ohne die im § 17 Abs. 1 oder in Art. 63 Abs. 1 der Verordnung (EG) Nr. 2100/1994 vorgeschriebene Sortenbezeichnung zu verwenden,
 - 2. eine im Sortenschutzregister eingetragene Sortenbezeichnung oder eine ähnliche Bezeichnung für eine andere Sorte derselben oder einer verwandten Art verwendet,
 - 3. beim Vertrieb einen nicht bestehenden Sortenschutz vortäuscht.
