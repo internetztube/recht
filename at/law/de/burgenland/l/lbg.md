@@ -226,3 +226,10 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Juli 1998 in Kraft.
 (2) Personen, die am 1. Juli 1998 die Funktion des Präsidenten des Landtages oder eines Klubobmannes ausüben, haben die Erklärung gemäß § 3 Abs. 3 bis längstens 31. Juli 1998 abzugeben.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40012341","since":"2001-01-01","amended_by":"LGBl. Nr. 14/2002"} -->
+
+**Artikel II**
+**(laut LGBl. Nr. 14/2002)**
+Wird Beziehern eines Ruhe- oder Versorgungsbezuges nach dem Landesbeamtengesetz 1985, LGBl. Nr. 48, ein Wertausgleich nach § 41a Pensionsgesetz 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung gewährt, so gebührt Beziehern eines Ruhe- oder Versorgungsbezuges nach dem Burgenländischen Bezügegesetz, LGBl. Nr. 93/1992, unter denselben Voraussetzungen zu denselben Terminen ein Wertausgleich in derselben Höhe.
