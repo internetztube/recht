@@ -4656,6 +4656,23 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (3) § 218 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
 (4) § 218 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; eine solche Neubestellung darf erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen des (der) leitenden Angestellten und des leitenden Arztes (der leitenden Ärztin) aus ihrer Funktion ausgeschieden sind.
 
+## § 291
+<!-- {"label":"§ 291","id":"NOR40050453","since":"2004-03-24","amended_by":"BGBl. I Nr. 18/2004"} -->
+
+**Einmalzahlung für das Jahr 2004**
+§ 291. (1) Der Versicherungsträger wird im Jahr 2004 ermächtigt, in den Richtlinien nach § 42 Abs. 4 zum Ausgleich der Auswirkungen nach § 26 Abs. 1 erster Satz sowie für BezieherInnen von Waisenpensionen Folgendes vorzusehen: Den im § 26 Abs. 1 erster Satz genannten Personen sowie den Beziehern und Bezieherinnen von Waisenpensionen ist ohne Antragstellung eine Einmalzahlung zuzuerkennen, wenn ihr Gesamtpensionseinkommen im Jänner 2004 nach Anwendung des § 3 der Verordnung BGBl. II Nr. 598/2003 den Betrag von 780 € nicht übersteigt. Die Einmalzahlung ist mit 0,6 % des vierzehnfachen Gesamtpensionseinkommens nach Abs. 4 begrenzt; sie ist ehestmöglich, spätestens jedoch zum 1. Juni 2004 auszuzahlen.
+(2) Ergibt sich trotz Anwendung des Abs. 1 ein Unterschiedsbetrag zwischen der Jahresnettopension 2003 einschließlich des Wertausgleiches und der Jahresnettopension 2004, so erhöht sich die Einmalzahlung um diesen Unterschiedsbetrag.
+(3) Abweichend von § 42 Abs. 2 sind im Jahr 2004 die für Einmalzahlungen notwendigen zusätzlichen Mittel an den Unterstützungsfonds bundesbeitragswirksam zu überweisen.
+(4) Gesamtpensionseinkommen im Sinne des Abs. 1 ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die im Jänner 2004 Anspruch besteht.
+(5) Die Einmalzahlung gilt als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
+## § 292
+<!-- {"label":"§ 292","id":"NOR40050454","since":"2004-03-24","amended_by":"BGBl. I Nr. 18/2004"} -->
+
+**Ersatzanspruch des Landes**
+§ 292. (1) Hat der Versicherungsträger von der Ermächtigung nach § 291 Gebrauch gemacht, so hat er der Dienststelle eines Landes, die eine der Einmalzahlung vergleichbare Leistung erbracht hat, die erbrachte Leistung bis zur Höhe des nach § 291 Abs. 1 vorgesehenen Betrages zu ersetzen, wenn dies die Dienststelle eines Landes beim Versicherungsträger unter Angabe der Höhe der erbrachten Leistung samt Namen und Versicherungsnummer des Leistungsbeziehers (der Leistungsbezieherin) bis längstens 1. April 2004 geltend macht.
+(2) Der Versicherungsträger hat die Beträge, die er zur Befriedigung des Ersatzanspruches nach Abs. 1 aufgewendet hat, von der Einmalzahlung nach § 291 abzuziehen. Die Zustimmung des Leistungsbeziehers (der Leistungsbezieherin) ist hiefür nicht erforderlich.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
