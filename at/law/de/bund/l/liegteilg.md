@@ -12,6 +12,16 @@ language_status: "official"
 
 # Liegenschaftsteilungsgesetz
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12023809","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+II. Abschreibung.
+**A. Allgemeine Bestimmungen**
+§ 3. (1) Zur Abschreibung einzelner Bestandteile eines Grundbuchskörpers ist die Zustimmung der Personen, für die dingliche Rechte an dem Grundbuchskörper bücherlich eingetragen sind (Buchberechtigte), nicht erforderlich, wenn für das Trennstück eine neue Einlage eröffnet wird und die Rechte der Buchberechtigten in diese, und zwar die Pfandrechte als Simultanhypotheken, eingetragen werden.
+(2) Bei Grunddienstbarkeiten, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12, Absatz 2, GBG 1955), entfällt die Eintragung in der neuen Einlage, wenn sich diese Lasten auf das abzuschreibende Trennstück nicht beziehen (§ 847 a. b. G. B.).
+(3) Eine Anmerkung der Rangordnung hindert die Abschreibung, sofern nicht die Ausfertigung des die Anmerkung bewilligenden Bescheides vorgelegt wird; in diesem Fall ist die Abschreibung sowie die Bezeichnung der für das Trennstück eröffneten neuen Einlage auf der vorgelegten Ausfertigung zu vermerken.
+(4) Von der Abschreibung und der Eröffnung der neuen Einlage sind alle Beteiligten zu verständigen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12023810","since":"1930-04-07"} -->
 
@@ -138,6 +148,12 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 <!-- {"label":"§ 31","id":"NOR12023837","since":"1930-04-07"} -->
 
 § 31. Gesuche um Grundteilungen, um Abschreibung und Zuschreibung zu einem demselben Eigentümer gehörigen Grundbuchskörper oder um Bildung eines selbständigen Grundbuchskörpers für denselben Eigentümer sowie um Aufforderung der Buchgläubiger gemäß § 4 bedürfen keiner Beglaubigung der Unterschrift des Antragstellers.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12023838","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+§ 32. Die Anfechtung von Beschlüssen, die sich auf das Ansuchen einer Partei um Bewilligung einer grundbücherlichen Eintragung beziehen, richtet sich nach den Bestimmungen der §§ 122 ff. GBG. 1955
+Für die Anfechtung sonstiger Beschlüsse über die in diesem Gesetze geregelten Angelegenheiten gelten die Grundsätze des Verfahrens außer Steitsachen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12023839","since":"1930-04-07"} -->
