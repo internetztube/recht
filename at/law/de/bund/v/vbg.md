@@ -19,7 +19,7 @@ ABSCHNITT I
 Allgemeine Bestimmungen
 -----------------------
 Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 bis 5, die §§ 2b bis 2d oder Abschnitt V etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
+§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 bis 5, die §§ 2b bis 2d oder Abschnitt VI etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht etwas anderes bestimmt ist.
 (3) Dieses Bundesgesetz findet keine Anwendung
 - a) auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
@@ -305,7 +305,7 @@ Schilling
 Überstellung
 § 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
 (2) Für die Ermittlung des in der neuen Entlohnungsgruppe gebührenden Monatsentgelts werden die Entlohnungsgruppen wie folgt zusammengefaßt:
-- 1. Entlohnungsgruppen b, c, d, e, p 1 bis p 5 , l 2b und l 3;
+- 1. Entlohnungsgruppen b, c, d, e, p 1 bis p 5, l 2b, l 3 und k 1 bis k 6;
 - 2. Entlohnungsgruppen l 2a;
 - 3. Entlohnungsgruppen a, l pa und l 1.
 (3) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich seine Entlohnungsstufe und sein Vorrückungstermin nicht.
@@ -398,11 +398,11 @@ beträgt
 in der Entlohnungsgruppe I Entlohnungsstufe I Schilling
 ---------------------------I----------------------I---------------
 p 1 bis p 5, e, d, c, b I I
----------------------------I----------------------I 1 344
+---------------------------I----------------------I 1 423
 a I 1 bis 8 I
 ---------------------------I----------------------I----------------
-a I ab 9 I 1 707
-(3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage (§ 62) besteht.
+a I ab 9 I 1 808
+(3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage (§ 68) besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 22a
@@ -1188,29 +1188,80 @@ Verschwiegenheitspflicht sonstiger Organe
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12105570","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-ABSCHNITT VI
-Übergangs- und Schlußbestimmungen
----------------------------------
-§ 59. Dieses Bundesgesetz tritt einen Monat nach seiner Kundmachung in Kraft. Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können schon von dem auf die Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden; sie treten jedoch frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
+ABSCHNITT V
+Sonderbestimmungen für Vertragsbedienstete des
+Krankenpflegedienstes
+Anwendungsbereich
+§ 59. (1) Dem Entlohnungsschema der Vertragsbediensteten des Krankenpflegedienstes (Entlohnungsschema K) kann nur angehören, wer
+- 1. die Voraussetzungen
+  - a) des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (im folgenden als ,Krankenpflegegesetz` bezeichnet), oder
+  - b) des Hebammengesetzes 1963, BGBl. Nr. 3/1964, für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
+- 2. die betreffende Tätigkeit tatsächlich ausübt und
+- 3. nicht nach § 11 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
+(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundeskanzler.
+(3) Den im Krankenpflegegesetz geregelten Tätigkeiten der medizinisch-technischen Dienste sind bei der Anwendung des Abs. 1 ferner folgende Tätigkeiten gleichzuhalten:
+- 1. Tätigkeiten der veterinärmedizinisch-technischen Dienste und
+- 2. medizinisch-technische Tätigkeiten an bakteriologischserologischen Bundesanstalten.
+In diesen Fällen gilt das Erfordernis des Abs. 1 Z 1 nur dann als erfüllt, wenn der Vertragsbedienstete die vom Krankenpflegegesetz verlangte Voraussetzung für die Ausübung eines der medizinischtechnischen Dienste erbringt, die seiner Tätigkeit entspricht.
+(4) Die in der Anlage 1 zum BDG 1979 angeführten Diplome (Zeugnisse) über eine Ausbildung nach dem Krankenpflegegesetz werden ersetzt:
+- 1. durch ein außerhalb Österreichs erworbenes Zeugnis, wenn dieses Zeugnis nach § 52 Abs. 1 des Krankenpflegegesetzes zur Ausübung des entsprechenden Berufes berechtigt, oder
+- 2. durch eine Berechtigung nach den §§ 62 bis 65 des Krankenpflegegesetzes zur Ausübung des entsprechenden Berufes.
+(5) Auf das Entlohnungsschema K ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, Abschnitt I anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen des Abschnittes I, die sich ausdrücklich auf die Entlohnungsschemata I oder II beziehen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12105571","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 60. Vom Zeitpunkt des Inkrafttretens dieses Bundesgesetzes an dürfen in seinem Anwendungsbereich (§ 1) Dienstverträge nach anderen Bestimmungen nicht mehr abgeschlossen werden.
+Entlohnungsgruppen des Entlohnungsschemas K
+§ 60. (1) Die in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas K. Hiebei entsprechen
+der Verwendungsgruppe K 1 die Entlohnungsgruppe k 1,
+der Verwendungsgruppe K 2 die Entlohnungsgruppe k 2,
+der Verwendungsgruppe K 3 die Entlohnungsgruppe k 3,
+der Verwendungsgruppe K 4 die Entlohnungsgruppe k 4,
+der Verwendungsgruppe K 5 die Entlohnungsgruppe k 5,
+der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
+(2) § 4 Abs. 4 BDG 1979 ist anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12105572","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 61. (1) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Dienstverhältnisse, die in den Anwendungsbereich des Bundesgesetzes fallen (§ 1), können bis zu einem durch Verordnung der Bundesregierung festzusetzenden Zeitpunkt nach den Bestimmungen dieses Bundesgesetzes erneuert werden. Die Erneuerung erfolgt durch den Abschluß eines schriftlich auszufertigenden Vertrages (§ 4). Gleichzeitig mit dem Abschluß des neuen Vertrages ist die Übernahme auf einen Dienstposten der neugebildeten Personalstände nach den Vorschriften des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945 (§ 7 im Zusammenhalt mit § 12), vorzunehmen. Bis dahin sind auf das Dienstverhältnis die für dasselbe bisher geltenden Bestimmungen weiter anzuwenden.
-(2) Bei der Erneuerung des Vertrages sind, sofern es sich nicht um eine der im § 13 Abs. 1, bezeichneten Beschäftigungsarten handelt, die Entlohnungsgruppen 1, 2 und 3 des Bundesgesetzes vom 26. Oktober 1934, BGBl. II Nr. 312, den Entlohnungsgruppen e, d und b dieses Bundesgesetzes gleichzuhalten. Bei der Erneuerung von Sonderverträgen können deren Bestimmungen als Sondervertrag im Sinne des § 36 dieses Bundesgesetzes übernommen werden; doch sind hiebei Bedienstete mit voller Hochschulbildung und einer dieser Bildung entsprechenden Verwendung auf ihr Verlangen unter Wegfall der Sonderbestimmungen in das allgemeine Vertragsverhältnis mit Einreihung in die Entlohnungsgruppe a zu übernehmen.
-(3) Ist das Dienstverhältnis nach Maßgabe des ersten Absatzes erneuert worden, so gilt es als Fortsetzung des unmittelbar vorangehenden Dienstverhältnisses, soweit dieses in die Zeit nach dem 26. April 1945 fällt. Vordienstzeiten werden nach Maßgabe der hiefür geltenden Vorschriften angerechnet.
-(4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
-(5) und (6) (Anm.: Gegenstandslos)
+Monatsentgelt des Entlohnungsschemas K
+§ 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
+---------------------------------------------------------------------
+in der in der Entlohnungsgruppe
+Ent-
+lohnungs- k 6 k 5 k 4 k 3 k 2 k 1
+stufe Schilling
+---------------------------------------------------------------------
+1 13 783 15 105 15 558 18 215 16 546 18 485
+2 14 057 15 515 15 983 18 714 17 031 19 030
+3 14 328 15 928 16 409 19 214 17 517 19 574
+4 14 603 16 341 16 835 19 713 18 003 20 117
+5 14 876 16 753 17 260 20 212 18 490 20 662
+6 15 150 17 165 17 685 20 712 19 490 21 784
+7 15 423 17 577 18 110 21 212 20 493 22 905
+8 15 771 18 108 18 656 21 854 21 495 24 028
+9 16 121 18 637 19 202 22 497 22 497 25 150
+10 16 470 19 168 19 748 23 138 23 498 26 272
+11 16 819 19 697 20 294 23 781 24 500 27 394
+12 17 168 20 228 20 842 24 422 25 502 28 516
+13 17 517 20 757 21 387 25 063 26 504 29 638
+14 17 866 21 420 22 071 25 866 27 505 30 643
+15 18 215 22 083 22 754 26 670 28 508 31 597
+16 18 564 22 745 23 437 27 472 29 509 32 551
+17 18 915 23 407 24 120 28 275 30 432 33 506
+18 19 263 24 071 24 803 29 078 31 283 34 460
+19 19 612 24 733 25 485 29 879 32 135 35 509
+20 19 962 25 395 26 168 30 577 32 987 36 604
+21 20 312 26 057 26 851 31 275 33 839 37 699
+22 20 837 27 050 27 876 32 322 35 117 39 342
+(2) Das Monatsengelt beginnt mit der Entlohnungsstufe 1.
+(3) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt bis zur Vollendung des 18. Lebensjahres 95% des Monatsentgelts der Entlohnungsstufe 1 der betreffenden Entlohnungsgruppe.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12105573","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 62. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+Pflegedienst-Chargenzulage
+§ 62. Den Vertragsbediensteten des Entlohnungsschemas K gebührt eine Pflegedienst-Chargenzulage im Ausmaß der um 5% erhöhten Pflegedienst-Chargenzulage, auf die die vergleichbaren Beamten des Krankenpflegedienstes nach § 84b des Gehaltsgesetzes 1956 Anspruch haben.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12106076","since":"1991-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
@@ -1226,13 +1277,17 @@ ABSCHNITT VI
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12105575","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 64. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt VI (ausgenommen § 62) enthaltenen Zitierungen.
+ABSCHNITT VI
+Verschwiegenheitspflicht sonstiger Organe
+§ 64. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12105576","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 65. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+ABSCHNITT VII
+Übergangs- und Schlußbestimmungen
+---------------------------------
+§ 65. Dieses Bundesgesetz tritt einen Monat nach seiner Kundmachung in Kraft. Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können schon von dem auf die Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden; sie treten jedoch frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR12104012","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
@@ -1244,7 +1299,97 @@ ABSCHNITT VI
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12105577","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
-§ 66. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
+§ 66. Vom Zeitpunkt des Inkrafttretens dieses Bundesgesetzes an dürfen in seinem Anwendungsbereich (§ 1) Dienstverträge nach anderen Bestimmungen nicht mehr abgeschlossen werden.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12105578","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+§ 67. (1) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Dienstverhältnisse, die in den Anwendungsbereich des Bundesgesetzes fallen (§ 1), können bis zu einem durch Verordnung der Bundesregierung festzusetzenden Zeitpunkt nach den Bestimmungen dieses Bundesgesetzes erneuert werden. Die Erneuerung erfolgt durch den Abschluß eines schriftlich auszufertigenden Vertrages (§ 4). Gleichzeitig mit dem Abschluß des neuen Vertrages ist die Übernahme auf einen Dienstposten der neugebildeten Personalstände nach den Vorschriften des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945 (§ 7 im Zusammenhalt mit § 12), vorzunehmen. Bis dahin sind auf das Dienstverhältnis die für dasselbe bisher geltenden Bestimmungen weiter anzuwenden.
+(2) Bei der Erneuerung des Vertrages sind, sofern es sich nicht um eine der im § 13 Abs. 1, bezeichneten Beschäftigungsarten handelt, die Entlohnungsgruppen 1, 2 und 3 des Bundesgesetzes vom 26. Oktober 1934, BGBl. II Nr. 312, den Entlohnungsgruppen e, d und b dieses Bundesgesetzes gleichzuhalten. Bei der Erneuerung von Sonderverträgen können deren Bestimmungen als Sondervertrag im Sinne des § 36 dieses Bundesgesetzes übernommen werden; doch sind hiebei Bedienstete mit voller Hochschulbildung und einer dieser Bildung entsprechenden Verwendung auf ihr Verlangen unter Wegfall der Sonderbestimmungen in das allgemeine Vertragsverhältnis mit Einreihung in die Entlohnungsgruppe a zu übernehmen.
+(3) Ist das Dienstverhältnis nach Maßgabe des ersten Absatzes erneuert worden, so gilt es als Fortsetzung des unmittelbar vorangehenden Dienstverhältnisses, soweit dieses in die Zeit nach dem 26. April 1945 fällt. Vordienstzeiten werden nach Maßgabe der hiefür geltenden Vorschriften angerechnet.
+(4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
+(5) und (6) (Anm.: Gegenstandslos)
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12105580","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+Vertragsbedienstete in Unteroffiziersfunktion
+in einer Verwendung des Krankenpflegedienstes
+§ 69. (1) Einem Vertragsbediensteten, der
+- 1. nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
+- 2. außerdem die Erfordernisse des § 59 Abs. 1 Z 1 und 2 erfüllt,
+gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
+(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für Gesundheit, Sport und Konsumentenschutz als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen: Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
+(3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
+- 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
+- 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz und bei einer Stellungskommission
+  - a) im Krankenpflegefachdienst,
+  - b) als Pflegehelfer oder
+  - c) als Sanitäts-, Stations- oder Prosekturgehilfe.
+(4) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Vertragsbediensteten niedriger als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen).
+(5) Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
+- 1. beim jeweiligen Monatsentgelt des im Abs. 1 angeführten Vertragsbediensteten: Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Truppendienstzulage und allfällige Teuerungszulagen,
+- 2. beim Monatsentgelt eines Vertragsbediensteten des Entlohnungsschemas K: Pflegedienst-Chargenzulage und allfällige Teuerungszulagen.
+(6) Dem im Abs. 1 angeführten Vertragsbediensteten gebührt ferner die Vergütung nach § 63.
+(7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12105581","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+§ 70. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 1991 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1991 um 5,9% erhöht.
+(2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach den Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Eine Erhöhung nach Abs. 1 ist jedoch nur dann vorzunehmen, wenn
+- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
+(4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
+(5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12105582","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+§ 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+(2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt VII (ausgenommen § 68) enthaltenen Zitierungen.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12105583","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+§ 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12105584","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+Übergangsbestimmung zu § 35
+§ 73. (1) Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
+(2) Hat ein Vertragsbediensteter eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12105585","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+Übergangsbestimmungen für die Vertragsbediensteten des
+Entlohnungsschemas K
+Überleitung
+§ 74. (1) Ein Vertragsbediensteter, der die Erfordernisse des § 59 erfüllt, kann durch schriftliche Erklärung seine Überleitung in das Entlohnungsschema K bewirken. Er ist dabei in jene Entlohnungsgruppe einzureihen, für die er die Einreihungserfordernisse nach § 60 erfüllt.
+(2) Die Überleitung wird mit 1. Jänner 1991 wirksam, wenn der Vertragsbedienstete die Erklärung vor Ablauf des Jahres 1991 abgibt. Wird diese Erklärung später abgegeben, so wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
+(3) Wenn jedoch der Vertragsbedienstete erst nach dem 1.Jänner 1991
+- 1. in das Dienstverhältnis aufgenommen worden ist oder
+- 2. die Erfordernisse des § 59 erfüllt,
+so wird seine Überleitung frühestens mit dem Monatsersten wirksam, an dem er erstmals beide Voraussetzungen erfüllt.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12105586","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+Sonderausbildung
+§ 75. (1) Ein Vertragsbediensteter, der mit Wirksamkeit vom 1. Jänner 1991 in das Entlohnungsschema K eingereiht wird, ist bei Erfüllung aller sonstigen Einreihungserfordernisse auch dann in die Entlohnungsgruppe k 1 oder k 3 einzureihen, wenn er für die betreffende Verwendung das Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes nicht erfüllt. Der Vertragsbedienstete ist danach so zu behandeln, als ob er diese Sonderausbildung absolviert hätte.
+(2) Vom Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes ist abzusehen, wenn
+- 1. ein Vertragsbediensteter bis 31. Dezember 1995 auf Dauer mit einer der folgenden Verwendungen betraut wird: Medizinischtechnische Oberassistentin (medizinisch-technischer Oberassistent), Oberin (Pflegevorsteher), Oberschwester (Oberpfleger), Medizinisch-technische Stationsassistentin (Medizinisch-technischer Stationsassistent) oder Stationsschwester (Stationspfleger) und
+- 2. berücksichtigungswürdige Gründe vorliegen (insbesondere langjährige Erfahrung im Krankenpflegefachdienst oder im gehobenen medizinisch-technischen Dienst, hohes Dienstalter).
+(3) Wird in diesem Fall das Erfordernis des Abs. 2 Z 2 nicht erfüllt, sind eine Betrauung mit der betreffenden Verwendung und eine Überstellung in die entsprechende Entlohnungsgruppe unter der Auflage möglich, daß der Vertragsbedienstete diese Sonderausbildung innerhalb von drei Jahren nach erfolgter Betrauung (Überstellung) erfolgreich beendet.
+(4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12105587","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+
+§ 76. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
