@@ -2458,7 +2458,7 @@ Recurs.
 Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Beschluss, welcher den Versteigerungstermin bestimmt, findet ein Recurs nicht statt.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR12021216","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 290","id":"NOR12037078","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 Zweite Abtheilung.
 Exekution auf Geldforderungen.
@@ -2603,7 +2603,7 @@ zulässig, wenn überdies die Exekution zugleich für bereits fällige Ansprüch
 (3) Auf Antrag des betreibenden Gläubigers hat das Gericht bei einer neuerlichen Bewilligung der Exekution auszusprechen, daß das Pfandrecht den ursprünglich begründeten Pfandrang, dessen Datum das Gericht anzugeben hat, erhält.
 
 ## § 291d
-<!-- {"label":"§ 291d","id":"NOR12021224","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 291d","id":"NOR12037079","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 Beschränkt pfändbare einmalige Leistungen
 § 291d. (1) Von einmaligen Leistungen, die dem Verpflichteten bei Beendigung seines Arbeitsverhältnisses gebühren, insbesondere von einer Abfertigung, hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate, Wochen oder Tage entspricht, für die diese einmalige Leistung nach dem Gesetz zusteht. Wird die einmalige Leistung in Teilzahlungen geleistet, so ist der unpfändbare Freibetrag auf die Teilzahlungen entsprechend deren Höhe aufzuteilen.
@@ -2716,11 +2716,11 @@ zu. Dieser Betrag ist von dem dem Verpflichteten zustehenden Betrag einzubehalte
 (3) In den Fällen des § 75 hat der betreibende Gläubiger dem Verpflichteten auf dessen Verlangen die Beträge zu ersetzen, die dem Drittschuldner nach Abs. 1 zugekommen sind.
 
 ## § 292i
-<!-- {"label":"§ 292i","id":"NOR12021235","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 292i","id":"NOR12036403","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-Kontenschutz
-§ 292i. (1) Werden beschränkt pfändbare Geldforderungen auf das Konto des Verpflichteten bei einer Bank oder der Österreichischen Postsparkasse überwiesen, so ist eine Pfändung des Guthabens auf Antrag des Verpflichteten vom Exekutionsgericht insoweit aufzuheben, als das Guthaben dem der Pfändung nicht unterworfenen Teil der Einkünfte für die Zeit von der Pfändung bis zum nächsten Zahlungstermin entspricht.
-(2) Wird ein bei einer Bank oder der Österreichischen Postsparkasse gepfändetes Guthaben eines Verpflichteten, der eine natürliche Person ist, dem betreibenden Gläubiger überwiesen, so darf erst 14 Tage nach der Zustellung des Überweisungsbeschlusses an den Drittschuldner aus dem Guthaben an den betreibenden Gläubiger geleistet oder der Betrag hinterlegt werden.
+**Kontenschutz**
+§ 292i. (1) Werden beschränkt pfändbare Geldforderungen auf das Konto des Verpflichteten bei einem Kreditinstitut oder der Österreichischen Postsparkasse überwiesen, so ist eine Pfändung des Guthabens auf Antrag des Verpflichteten vom Exekutionsgericht insoweit aufzuheben, als das Guthaben dem der Pfändung nicht unterworfenen Teil der Einkünfte für die Zeit von der Pfändung bis zum nächsten Zahlungstermin entspricht.
+(2) Wird ein bei einem Kreditinstitut oder der Österreichischen Postsparkasse gepfändetes Guthaben eines Verpflichteten, der eine natürliche Person ist, dem betreibenden Gläubiger überwiesen, so darf erst 14 Tage nach der Zustellung des Überweisungsbeschlusses an den Drittschuldner aus dem Guthaben an den betreibenden Gläubiger geleistet oder der Betrag hinterlegt werden.
 (3) Das Exekutionsgericht hat die Pfändung des Guthabens für den Teil vorweg aufzuheben, dessen der Verpflichtete bis zum nächsten Zahlungstermin dringend bedarf, um seinen notwendigen Unterhalt zu bestreiten und seine laufenden gesetzlichen Unterhaltspflichten zu erfüllen. Der vorweg freigegebene Teil des Guthabens darf den Betrag nicht übersteigen, der dem Verpflichteten voraussichtlich nach Abs. 1 zu belassen ist. Der Verpflichtete hat glaubhaft zu machen, daß beschränkt pfändbare Geldforderungen auf das Konto überwiesen worden sind und daß die Voraussetzungen des Satzes 1 vorliegen. Der betreibende Gläubiger ist nicht einzuvernehmen, wenn der damit verbundene Aufschub dem Verpflichteten nicht zuzumuten ist.
 
 ## § 292j

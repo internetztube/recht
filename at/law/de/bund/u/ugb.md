@@ -1259,7 +1259,7 @@ III. Wertpapiere und Anteile:
 - 1. eigene Anteile;
 - 2. Anteile an verbundenen Unternehmen;
 - 3. sonstige Wertpapiere und Anteile;
-IV. Kassenbestand, Schecks, Guthaben bei Banken.
+IV. Kassenbestand, Schecks, Guthaben bei Kreditinstituten.
 C. Rechnungsabgrenzungsposten.
 (3) Passivseite:
 A. Eigenkapital:
@@ -1282,7 +1282,7 @@ C. Rückstellungen:
 - 4. sonstige Rückstellungen.
 D. Verbindlichkeiten:
 - 1. Anleihen;
-- 2. Verbindlichkeiten gegenüber Banken;
+- 2. Verbindlichkeiten gegenüber Kreditinstituten;
 - 3. erhaltene Anzahlungen auf Bestellungen;
 - 4. Verbindlichkeiten aus Lieferungen und Leistungen;
 - 5. Verbindlichkeiten aus der Annahme gezogener Wechsel und der Ausstellung eigener Wechsel;
@@ -1726,6 +1726,16 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 **Anteile anderer Gesellschafter**
 § 259. (1) In der Konzernbilanz ist für die nicht dem Mutterunternehmen oder einem einbezogenen Tochterunternehmen gehörenden Anteile an den in den Konzernabschluß einbezogenen Tochterunternehmen ein Ausgleichsposten für die Anteile der anderen Gesellschafter in Höhe ihres Anteils am Eigenkapital unter entsprechender Bezeichnung innerhalb des Eigenkapitals gesondert auszuweisen. In den Ausgleichsposten sind auch die Beträge einzubeziehen, die bei Anwendung der bei der Zusammenfassung von Eigenkapital und Beteiligungen (Kapitalkonsolidierung) angewandten Methoden gemäß § 254 Abs. 1 Z 2 dem Anteil der anderen Gesellschafter am Eigenkapital entsprechen.
 (2) In der Konzern-Gewinn- und Verlustrechnung ist der im Jahresergebnis enthaltene, anderen Gesellschaftern zustehende Gewinn und der auf sie entfallende Verlust nach dem Posten „Jahresüberschuß/Jahresfehlbetrag“ unter entsprechender Bezeichnung gesondert auszuweisen.
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR12036413","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+**FÜNFTER TITEL**
+**Bewertungsvorschriften**
+**Einheitliche Bewertung**
+§ 260. (1) Die in den Konzernabschluß gemäß § 253 Abs. 2 übernommenen Vermögensgegenstände und Schulden der in den Konzernabschluß einbezogenen Unternehmen sind nach den auf den Jahresabschluß des Mutterunternehmens anwendbaren Bewertungsmethoden einheitlich zu bewerten; zulässige Bewertungswahlrechte können im Konzernabschluß unabhängig von ihrer Ausübung in den Jahresabschlüssen der in den Konzernabschluß einbezogenen Unternehmen ausgeübt werden. Abweichungen von den auf den Jahresabschluß des Mutterunternehmens angewandten Bewertungsmethoden sind im Konzernanhang anzugeben und zu begründen.
+(2) Sind in den Konzernabschluß aufzunehmende Vermögensgegenstände oder Schulden des Mutterunternehmens oder der Tochterunternehmen in den Jahresabschlüssen dieser Unternehmen nach Methoden bewertet worden, die sich von denen unterscheiden, die auf den Konzernabschluß anzuwenden sind oder die von den gesetzlichen Vertretern des Mutterunternehmens in Ausübung von Bewertungswahlrechten auf den Konzernabschluß angewendet werden, so sind die abweichend bewerteten Vermögensgegenstände oder Schulden nach den auf den Konzernabschluß angewandten Bewertungsmethoden neu zu bewerten und mit den neuen Wertansätzen in den Konzernabschluß zu übernehmen. Wertansätze, die auf Sondervorschriften für Kreditinstitute oder Versicherungsunternehmen beruhen, sind beizubehalten; auf die Anwendung dieser Ausnahme ist im Konzernanhang hinzuweisen. Eine einheitliche Bewertung nach dem ersten Satz braucht nicht vorgenommen zu werden, wenn ihre Auswirkungen für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von nur untergeordneter Bedeutung sind. Darüber hinaus ist ein Abweichen bei Vorliegen besonderer Umstände zulässig; der Grund und die Auswirkungen auf die Vermögens-, Finanz- und Ertragslage sind im Konzernanhang darzustellen.
+(3) Wurden in den Konzernabschluß zu übernehmende Vermögensgegenstände oder Schulden im Jahresabschluß eines in den Konzernabschluß einbezogenen Unternehmens mit einem nur nach Steuerrecht zulässigen Wert angesetzt, weil dieser Wertansatz sonst nicht bei der steuerrechtlichen Gewinnermittlung berücksichtigt werden würde, so darf dieser Wertansatz unverändert in den Konzernabschluß übernommen werden. Der Betrag, der sich aus Abweichungen der angewandten Bewertungsmethoden ergibt, ist im Konzernanhang anzugeben und zu erläutern.
 
 ## § 261
 <!-- {"label":"§ 261","id":"NOR12021981","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->

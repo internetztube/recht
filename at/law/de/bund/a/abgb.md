@@ -1058,18 +1058,18 @@ des Geldes (Anlegung von Mündelgeld)
 (2) Ist es wirtschaftlich zweckmäßig, so ist Mündelgeld auf mehrere dieser Arten anzulegen.
 
 ## § 230a
-<!-- {"label":"§ 230a","id":"NOR12017954","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 230a","id":"NOR40127920","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-§230a. Spareinlagen bei einer inländischen Bank, die zur Entgegennahme von Spareinlagen berechtigt ist, sind zur Anlegung von Mündelgeld geeignet, wenn sie auf den Namen des Mündels lauten, ausdrücklich die Bezeichnung “Mündelgeld” tragen und entweder allgemein für die Verbindlichkeiten der Bank der Bund oder eines der Länder oder für die Verzinsung und Rückzahlung der Mündelgeldspareinlagen im besonderen ein von der Bank gebildeter, jederzeit mit der jeweiligen Höhe solcher Einlagen übereinstimmender unbelasteter Deckungsstock haftet. Dieser Deckungsstock hat ausschließlich in mündelsicheren Wertpapieren (§230b), in Hypothekarforderungen mit gesetzgemäßer Sicherheit (§230c), in Forderungen, für die der Bund oder eines der Länder haftet, oder in Bargeld zu bestehen.
+§ 230a. Spareinlagen bei einem inländischen Kreditinstitut, die zur Entgegennahme von Spareinlagen berechtigt ist, sind zur Anlegung von Mündelgeld geeignet, wenn sie auf den Namen des Mündels lauten, ausdrücklich die Bezeichnung “Mündelgeld” tragen und entweder allgemein für die Verbindlichkeiten des Kreditinstitutes der Bund oder eines der Länder oder für die Verzinsung und Rückzahlung der Mündelgeldspareinlagen im besonderen ein von dem Kreditinstitut gebildeter, jederzeit mit der jeweiligen Höhe solcher Einlagen übereinstimmender unbelasteter Deckungsstock haftet. Dieser Deckungsstock hat ausschließlich in mündelsicheren Wertpapieren (§ 230b), in Hypothekarforderungen mit gesetzgemäßer Sicherheit (§ 230c), in Forderungen, für die der Bund oder eines der Länder haftet, oder in Bargeld zu bestehen.
 
 ## § 230b
-<!-- {"label":"§ 230b","id":"NOR12017955","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 230b","id":"NOR40127921","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
-§230b. Der Erwerb folgender Wertpapiere und Forderungen ist zur Anlegung von Mündelgeld geeignet:
+§ 230b. Der Erwerb folgender Wertpapiere und Forderungen ist zur Anlegung von Mündelgeld geeignet:
 1. Teilschuldverschreibungen von Anleihen, für deren Verzinsung und Rückzahlung der Bund oder eines der Länder haftet;
 2. Forderungen, die in das Hauptbuch der Staatsschuld eingetragen sind;
-3. Pfandbriefe und Kommunalschuldverschreibungen der nach den gesetzlichen Vorschriften zur Ausgabe solcher Wertpapiere zugelassenen inländischen Bank;
-4. von einer inländischen Bank ausgegebene Teilschuldverschreibungen, sofern die Bank verpflichtet ist, die Ansprüche aus diesen Teilschuldverschreibungen vorzugsweise zu befriedigen und als Sicherheit für diese Befriedigung Forderungen der Bank, für die der Bund haftet, Wertpapiere oder Forderungen gemäß den Z1 bis 3 und 5 oder Bargeld zu bestellen, und dies auf den Teilschuldverschreibungen ausdrücklich ersichtlich gemacht ist;
+3. Pfandbriefe und Kommunalschuldverschreibungen der nach den gesetzlichen Vorschriften zur Ausgabe solcher Wertpapiere zugelassenem inländischen Kreditinstitut;
+4. von einem inländischen Kreditinstitut ausgegebene Teilschuldverschreibungen, sofern das Kreditinstitut verpflichtet ist, die Ansprüche aus diesen Teilschuldverschreibungen vorzugsweise zu befriedigen und als Sicherheit für diese Befriedigung Forderungen des Kreditinstitutes, für die der Bund haftet, Wertpapiere oder Forderungen gemäß den Z 1 bis 3 und 5 oder Bargeld zu bestellen, und dies auf den Teilschuldverschreibungen ausdrücklich ersichtlich gemacht ist;
 5. sonstige Wertpapiere, sofern sie durch besondere gesetzliche Vorschriften zur Anlegung von Mündelgeld geeignet erklärt worden sind.
 
 ## § 230c

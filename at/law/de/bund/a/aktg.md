@@ -228,10 +228,10 @@ Allgemeines
 (2) Die Anmeldung darf erst erfolgen, wenn auf jede Aktie, soweit nicht Sacheinlagen vereinbart sind, der eingeforderte Betrag ordnungsgemäß eingezahlt worden ist (§ 49 Abs. 3) und, soweit er nicht bereits zur Bezahlung der bei der Gründung angefallenen Abgaben, Gebühren und Kosten verwendet wurde, endgültig zur freien Verfügung des Vorstandes steht. Der eingeforderte Betrag muß mindestens ein Viertel des Nennbetrags und bei Ausgabe der Aktien für einen höheren als den Nennbetrag auch den Mehrbetrag umfassen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12027275","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 29","id":"NOR12036406","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 29. Inhalt der Anmeldung
-(1) In der Anmeldung ist die Erklärung abzugeben, daß die Voraussetzungen des § 28 Abs. 2 erfüllt sind; dabei sind der Betrag, zu dem die Aktien ausgegeben werden, und der darauf eingezahlte Betrag anzugeben. Es ist nachzuweisen, daß der Vorstand in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt ist. Der Nachweis ist im Fall der Einzahlung durch Gutschrift auf ein Bankkonto durch Vorlage einer schriftlichen Bestätigung der Bank zu führen; für die Richtigkeit der Bestätigung ist die Bank der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist diese nach Art und Höhe der Beträge nachzuweisen. In der Anmeldung sind ferner das Geburtsdatum und die Vertretungsbefugnis der Vorstandsmitglieder anzugeben.
+(1) In der Anmeldung ist die Erklärung abzugeben, daß die Voraussetzungen des § 28 Abs. 2 erfüllt sind; dabei sind der Betrag, zu dem die Aktien ausgegeben werden, und der darauf eingezahlte Betrag anzugeben. Es ist nachzuweisen, daß der Vorstand in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt ist. Der Nachweis ist im Fall der Einzahlung durch Gutschrift auf ein Bankkonto durch Vorlage einer schriftlichen Bestätigung des Kreditinstitutes zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist diese nach Art und Höhe der Beträge nachzuweisen. In der Anmeldung sind ferner das Geburtsdatum und die Vertretungsbefugnis der Vorstandsmitglieder anzugeben.
 (2) Der Anmeldung sind beizufügen:
 - 1. die Satzung und die Urkunden gemäß § 16 Abs. 2 und 22;
 - 2. im Fall der §§ 19 und 20 die Verträge, die den Festsetzungen zugrunde liegen oder zu ihrer Ausfüllung geschlossen sind, und eine Berechnung des der Gesellschaft zur Last fallenden Gründungsaufwands; in der Berechnung sind die Vergütungen nach Art und Höhe und die Empfänger einzeln anzuführen;
@@ -385,12 +385,12 @@ Für die Nachgründung gelten die §§ 39, 40, 42 bis 44 über die Ersatzansprü
 Für die Verbindlichkeiten der Aktiengesellschaft haftet den Gläubigern nur das Gesellschaftsvermögen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12027295","since":"1966-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR12036407","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 49. Hauptverpflichtung der Aktionäre
 (1) Die Verpflichtung der Aktionäre zur Leistung der Einlagen wird durch den Nennbetrag oder den höheren Ausgabebetrag der Aktien begrenzt.
 (2) Soweit nicht in der Satzung Sacheinlagen bedungen sind, haben die Aktionäre den Nennbetrag oder den höheren Ausgabebetrag der Aktien einzuzahlen.
-(3) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag (§ 28 Abs. 2) kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift auf ein Bankkonto im Inland oder Postscheckkonto der Gesellschaft oder des Vorstands zu seiner freien Verfügung eingezahlt werden. Forderungen des Vorstands aus diesen Einzahlungen gegen Banken oder das Österreichische Postsparkassenamt gelten als Forderungen der Gesellschaft.
+(3) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag (§ 28 Abs. 2) kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift auf ein Bankkonto im Inland oder Postscheckkonto der Gesellschaft oder des Vorstands zu seiner freien Verfügung eingezahlt werden. Forderungen des Vorstands aus diesen Einzahlungen gegen Kreditinstitute oder das Österreichische Postsparkassenamt gelten als Forderungen der Gesellschaft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12027296","since":"1966-01-01"} -->
@@ -501,10 +501,10 @@ Die Aktionäre und ihre Vormänner können von ihren Leistungspflichten nach den
 (3) Hat die Gesellschaft eine Willenserklärung dem Aktionär gegenüber abzugeben, so genügt, wenn die Berechtigten keinen gemeinschaftlichen Vertreter haben, die Abgabe der Erklärung gegenüber einem Berechtigten. Dies gilt gegenüber mehreren erbserklärten Erben nur dann, wenn ihnen die Besorgung und Verwaltung der Verlassenschaft überlassen wurde.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12027310","since":"1966-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR12036408","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 64. Berechnung der Aktienbesitzzeit
-Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär während eines bestimmten Zeitraums Inhaber der Aktie gewesen ist, so steht dem Eigentum ein Anspruch auf Übereignung gegen eine Bank gleich. Die Eigentumszeit eines Rechtsvorgängers wird dem Aktionär zugerechnet, wenn er die Aktie unentgeltlich von seinem Treuhänder, als Gesamtrechtsnachfolger, bei Auseinandersetzung einer Gemeinschaft oder im Zug einer durch die Versicherungsaufsichtsbehörde genehmigten Vermögensübertragung erworben hat.
+Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär während eines bestimmten Zeitraums Inhaber der Aktie gewesen ist, so steht dem Eigentum ein Anspruch auf Übereignung gegen ein Kreditinstitut gleich. Die Eigentumszeit eines Rechtsvorgängers wird dem Aktionär zugerechnet, wenn er die Aktie unentgeltlich von seinem Treuhänder, als Gesamtrechtsnachfolger, bei Auseinandersetzung einer Gemeinschaft oder im Zug einer durch die Versicherungsaufsichtsbehörde genehmigten Vermögensübertragung erworben hat.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12027311","since":"1966-01-01"} -->
@@ -676,7 +676,7 @@ Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist 
 Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertreter.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12027331","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 86","id":"NOR40269130","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **ZWEITER ABSCHNITT**
 **Aufsichtsrat**
@@ -685,7 +685,7 @@ Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertret
 bis zu 5,000.000 S sieben,
 von mehr als 5,000.000 S zwölf,
 von mehr als 50,000.000 S zwanzig.
-(2) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied ist. Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder einer Bank, die mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat. Sitze, die dieselbe Person in den Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
+(2) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied ist. Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstitutes, die mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat. Sitze, die dieselbe Person in den Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
 (3) Ein Vorstandsmitglied einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten von Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind.
 (4) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
 
@@ -870,11 +870,11 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 (5) In den Fällen der Abs. 2 bis 4 beschließt die Versammlung darüber, ob die Kosten von der Gesellschaft getragen werden sollen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12027352","since":"1991-06-01","amended_by":"BGBl. Nr. 608/1990"} -->
+<!-- {"label":"§ 107","id":"NOR12036410","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 §. 107 Einberufungsfrist
 (1) Zwischen dem Tag der letzten Veröffentlichung der Einberufung und dem Tag der Hauptversammlung muß ein Zeitraum von mindestens vierzehn Tagen liegen.
-(2) Macht die Satzung die Ausübung des Stimmrechts davon abhängig, daß die Aktien bis zu einem bestimmten Zeitpunkt vor der Versammlung hinterlegt werden, so ist die Frist so zu bemessen, daß für die Hinterlegung mindestens vierzehn Tage frei bleiben. In diesem Fall genügt die Hinterlegung bei einem Notar oder bei der Hauptniederlassung einer inländischen Bank. Wenn die Satzung dies zuläßt, können in der Einberufung zur Hauptversammlung auch andere Unternehmen, die Bank- oder Sparkassengeschäfte betreiben (Kreditunternehmungen), als weitere Hinterlegungsstellen bestimmt werden.
+(2) Macht die Satzung die Ausübung des Stimmrechts davon abhängig, daß die Aktien bis zu einem bestimmten Zeitpunkt vor der Versammlung hinterlegt werden, so ist die Frist so zu bemessen, daß für die Hinterlegung mindestens vierzehn Tage frei bleiben. In diesem Fall genügt die Hinterlegung bei einem Notar oder bei der Hauptniederlassung eines inländischen Kreditinstituts. Wenn die Satzung dies zuläßt, können in der Einberufung zur Hauptversammlung auch andere Unternehmen, die Bank- oder Sparkassengeschäfte betreiben (Kreditunternehmungen), als weitere Hinterlegungsstellen bestimmt werden.
 (3) Trifft die Satzung keine Bestimmung gemäß Abs. 2 erster Satz, so müssen die Aktionäre zur Ausübung des Stimmrechts zugelassen werden, wenn sie sich nicht später als am dritten Tag vor der Versammlung anmelden.
 
 ## § 108
@@ -929,13 +929,13 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 (2) Für Wahlen kann die Satzung andere Bestimmungen treffen.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12027359","since":"1966-01-01"} -->
+<!-- {"label":"§ 114","id":"NOR12036409","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 114. Ausübung des Stimmrechts
 (1) Jede Aktie gewährt das Stimmrecht. Das Stimmrecht wird nach dem Verhältnis der Aktiennennbeträge ausgeübt. Für den Fall, daß ein Aktionär mehrere Aktien besitzt, kann die Satzung das Stimmrecht durch Festsetzung eines Höchstbetrages oder von Abstufungen beschränken.
 (2) Das Stimmrecht beginnt mit der vollständigen Leistung der Einlage. Die Satzung kann bestimmen, daß das Stimmrecht beginnt, wenn auf die Aktie die gesetzliche oder höhere satzungsmäßige Mindesteinlage geleistet ist. In diesem Fall gewährt die Leistung der Mindesteinlage eine Stimme, bei höheren Einlagen richtet sich das Stimmenverhältnis nach der Höhe der geleisteten Einlagen. Bestimmt die Satzung nicht, daß das Stimmrecht vor der vollständigen Leistung der Einlage beginnt, und ist noch auf keine Aktie die volle Leistung der Einlage geleistet, so richtet sich das Stimmenverhältnis nach der Höhe der geleisteten Einlagen; dabei gewährt, wenn die Satzung nichts anderes bestimmt, die Leistung der gesetzlichen Mindesteinlage eine Stimme. Bruchteile von Stimmen werden in diesen Fällen nur berücksichtigt, soweit ihre Zusammenzählung für den stimmberechtigten Aktionär volle Stimmen ergibt. Die Satzung kann Bestimmungen nach diesem Absatz nicht für einzelne Aktiengattungen treffen.
 (3) Das Stimmrecht kann durch einen Bevollmächtigten ausgeübt werden. Für die Vollmacht ist die schriftliche Form erforderlich und genügend; die Vollmacht bleibt in der Verwahrung der Gesellschaft.
-(4) Banken dürfen das Stimmrecht für Aktien, die ihnen nicht gehören, nur ausüben, wenn sie zur Ausübung des Stimmrechts schriftlich ermächtigt sind. Die Ermächtigung muß einer bestimmten Bank erteilt werden. Sie muß bei der Ermächtigung vollständig ausgefüllt sein und darf nicht mit anderen Erklärungen verbunden werden. Sie kann nur für einen Zeitraum von längstens fünfzehn Monaten erteilt werden und ist jederzeit widerruflich.
+(4) Kreditinstitute dürfen das Stimmrecht für Aktien, die ihnen nicht gehören, nur ausüben, wenn sie zur Ausübung des Stimmrechts schriftlich ermächtigt sind. Die Ermächtigung muß einem bestimmten Kreditinstitut erteilt werden. Sie muß bei der Ermächtigung vollständig ausgefüllt sein und darf nicht mit anderen Erklärungen verbunden werden. Sie kann nur für einen Zeitraum von längstens fünfzehn Monaten erteilt werden und ist jederzeit widerruflich.
 (5) Ein Aktionär, der durch die Beschlußfassung entlastet oder von einer Verpflichtung befreit werden soll, kann weder für sich noch für einen anderen das Stimmrecht ausüben. Gleiches gilt, wenn darüber Beschluß gefaßt wird, ob die Gesellschaft gegen den Aktionär einen Anspruch geltend machen soll.
 (6) Das Stimmrecht kann nicht ausgeübt werden für Aktien, die der Gesellschaft oder einem abhängigen Unternehmen oder einem anderen für Rechnung der Gesellschaft oder eines abhängigen Unternehmens gehören.
 (7) Im übrigen richten sich die Bedingungen und die Form der Ausübung des Stimmrechts nach der Satzung.
@@ -2186,7 +2186,7 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 (Anm.: Abs. 16 ÜR zum FBG, BGBl. Nr. 10/1991)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40269136","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"Anl. 1","id":"NOR40269137","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **Anlage 1**
 **I. Formblatt für den Jahresabschluß von Aktiengesellschaften, bei denen die Erwerbung oder Ausübung einer eisenbahnrechtlichen Konzession zum Gegenstand des Unternehmens gehört (§ 259 Abs. 1)**
@@ -2232,7 +2232,7 @@ III. Umlaufvermögen:
 - 11. Wechsel;
 - 12. Schecks;
 - 13. Kassenbestand, Postscheckguthaben und Giroguthaben bei der Oesterreichischen Nationalbank;
-- 14. andere Guthaben bei Banken;
+- 14. andere Guthaben bei Kreditinstituten;
 - 15. sonstige Forderungen.
 IV. Posten, die der Rechnungsabgrenzung dienen.
 V. Reinverlust:
@@ -2264,7 +2264,7 @@ VII. Verbindlichkeiten:
 - 7. Verbindlichkeiten aus der Annahme von gezogenen Wechseln und der Ausstellung eigener Wechsel:
   - a) kurzfristige,
   - b) langfristige;
-- 8. Verbindlichkeiten gegenüber Banken;
+- 8. Verbindlichkeiten gegenüber Kreditinstituten;
 - 9. sonstige Verbindlichkeiten.
 VIII. Posten, die der Rechnungsabgrenzung dienen.
 IX. Reingewinn:

@@ -224,7 +224,7 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 § 28. Eine selbständige, nachhaltige Betätigung, die mit Gewinnabsicht unternommen wird und sich als Beteiligung am allgemeinen wirtschaftlichen Verkehr darstellt, ist Gewerbebetrieb im Sinn der Abgabenvorschriften, wenn die Betätigung weder als Ausübung der Land- und Forstwirtschaft noch als Ausübung eines freien Berufes noch als eine andere selbständige Arbeit im Sinn des Einkommensteuerrechtes anzusehen ist. Ein Gewerbebetrieb liegt, wenn seine Voraussetzungen im übrigen gegeben sind, auch dann vor, wenn das Streben nach Gewinn (die Gewinnabsicht) nur ein Nebenzweck ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12052916","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 29","id":"NOR12052917","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §29. (1) Betriebsstätte im Sinn der Abgabenvorschriften ist jede feste örtliche Anlage oder Einrichtung, die der Ausübung eines Gewerbebetriebes dient.
 (2) Als Betriebsstätten gelten insbesondere
@@ -1546,7 +1546,7 @@ Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf Anträge auf Entscheidung über solche Berufungen durch die Abgabenbehörde zweiter Instanz (§276) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR12052926","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 212a","id":"NOR12052927","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
@@ -1667,11 +1667,11 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 (5) Abs.2 ist auf Bescheide über die Festsetzung von Vorauszahlungen nicht anzuwenden, wenn die Abänderung oder Aufhebung eines solchen Bescheides nicht auf Grund von Bestimmungen dieses Bundesgesetzes erfolgt.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR12052930","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 222","id":"NOR40247346","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **B. Sicherheitsleistung und Geltendmachung von Haftungen.**
 **1. Sicherheitsleistung.**
-§ 222. (1) Die Bestellung einer nach den Abgabenvorschriften zu leistenden oder vom Abgabepflichtigen angebotenen Sicherheit erfolgt durch Erlag von Geld oder von inländischen Wertpapieren, die sich nach den hierüber bestehenden Vorschriften zur Anlegung der Gelder von Minderjährigen eignen, und nur in Ermangelung solcher durch Erlag von anderen inländischen, an einer Börse notierten Wertpapieren, die nach Ermessen der Abgabenbehörde genügende Deckung bieten. Die Wertpapiere dürfen nicht außer Kurs gesetzt und müssen mit den laufenden Zins- oder Gewinnanteilscheinen und Erneuerungsscheinen versehen sein. Sie sind nach dem Kurs des Erlagstages zu bewerten und bei der Abgabenbehörde zu hinterlegen. Diese kann auch Einlagebücher einer inländischen Bank als Sicherheitsleistung zulassen.
+§ 222. (1) Die Bestellung einer nach den Abgabenvorschriften zu leistenden oder vom Abgabepflichtigen angebotenen Sicherheit erfolgt durch Erlag von Geld oder von inländischen Wertpapieren, die sich nach den hierüber bestehenden Vorschriften zur Anlegung der Gelder von Minderjährigen eignen, und nur in Ermangelung solcher durch Erlag von anderen inländischen, an einer Börse notierten Wertpapieren, die nach Ermessen der Abgabenbehörde genügende Deckung bieten. Die Wertpapiere dürfen nicht außer Kurs gesetzt und müssen mit den laufenden Zins- oder Gewinnanteilscheinen und Erneuerungsscheinen versehen sein. Sie sind nach dem Kurs des Erlagstages zu bewerten und bei der Abgabenbehörde zu hinterlegen. Diese kann auch Einlagebücher eines inländischen Kreditinstitutes als Sicherheitsleistung zulassen.
 (2) Mit dem Erlag bei der Abgabenbehörde wird an dem Gegenstand des Erlages ein Pfandrecht für den Anspruch begründet, in Ansehung dessen die Sicherheitsleistung erfolgt.
 (3) Die Abgabenbehörde kann, wenn der zur Sicherheitsleistung Verpflichtete eine Sicherheit nach Abs. 1 nicht oder nur schwer beschaffen kann, eine Sicherheitsleistung mittels einer gesetzliche Sicherheit bietenden Hypothek an einem inländischen Grundstück, mittels einer Bankgarantie, durch zahlungsfähige inländische Bürgen (§ 1357 ABGB), durch Verpfändung von Bankdepots oder durch Abtretung von Forderungen gegen zahlungsfähige inländische Schuldner zulassen.
 (4) In Abgabenvorschriften enthaltene besondere Bestimmungen über die Art der Sicherheitsleistung bleiben unberührt.
