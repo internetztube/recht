@@ -43,7 +43,7 @@ language_status: "official"
 § 4. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40010286","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40031409","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 §5. (1) Dieses Bundesgesetz tritt am 1.September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -51,6 +51,7 @@ language_status: "official"
 - 1. §6 Abs.2 erster Satz mit 15.Februar 1997,
 - 2. §1 Abs.2 mit 1.September 1997.
 (4) §6 in der Fassung des Bundesgesetzes BGBl.I Nr.94/2000 tritt mit 1.April 2000 in Kraft.
+(5) §1 Abs.1 lit.a und Abs.2 lit.a in der Fassung des Bundesgesetzes BGBl.I Nr.87/2002 tritt mit 1.Jänner 2002 in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40010287","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
