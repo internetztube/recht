@@ -313,11 +313,11 @@ Amtsverlust und andere Rechtsfolgen der Verurteilung
 - 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12039036","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 34","id":"NOR40017123","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-Besondere Milderungsgründe
+**Besondere Milderungsgründe**
 § 34. (1) Ein Milderungsgrund ist es insbesondere, wenn der Täter
-- 1. die Tat nach Vollendung des neunzehnten, jedoch vor Vollendung des einundzwanzigsten Lebensjahres oder wenn er sie unter dem Einfluß eines abnormen Geisteszustands begangen hat, wenn er schwach an Verstand ist oder wenn seine Erziehung sehr vernachlässigt worden ist;
+- 1. die Tat nach Vollendung des achtzehnten, jedoch vor Vollendung des einundzwanzigsten Lebensjahres oder wenn er sie unter dem Einfluß eines abnormen Geisteszustands begangen hat, wenn er schwach an Verstand ist oder wenn seine Erziehung sehr vernachlässigt worden ist;
 - 2. bisher einen ordentlichen Lebenswandel geführt hat und die Tat mit seinem sonstigen Verhalten in auffallendem Widerspruch steht;
 - 3. die Tat aus achtenswerten Beweggründen begangen hat;
 - 4. die Tat unter der Einwirkung eines Dritten oder aus Furcht oder Gehorsam verübt hat;
@@ -345,10 +345,10 @@ Besondere Milderungsgründe
 § 35. Hat der Täter in einem die Zurechnungsfähigkeit nicht ausschließenden Rauschzustand gehandelt, so ist dies nur insoweit mildernd, als die dadurch bedingte Herabsetzung der Zurechnungsfähigkeit nicht durch den Vorwurf aufgewogen wird, den der Genuß oder Gebrauch des berauschenden Mittels den Umständen nach begründet.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12029578","since":"1975-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40017124","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-Ausschluß der lebenslangen Freiheitsstrafe
-§ 36. Gegen eine Person, die zur Zeit der Tat das zwanzigste Lebensjahr noch nicht vollendet hat, darf nicht auf lebenslange Freiheitsstrafe erkannt werden. Hat eine solche Person eine Tat begangen, die ausschließlich mit lebenslanger Freiheitsstrafe bedroht ist, so tritt an die Stelle dieser Strafdrohung die Androhung einer Freiheitsstrafe von zehn bis zu zwanzig Jahren.
+**Verhängung von Freiheitsstrafen über Personen unter einundzwanzig Jahren**
+§ 36. Gegen eine Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, darf auf keine strengere als eine Freiheitsstrafe von zwanzig Jahren erkannt werden. An die Stelle der Androhung einer lebenslangen Freiheitsstrafe und der Androhung einer Freiheitsstrafe von zehn bis zu zwanzig Jahren oder lebenslanger Freiheitsstrafe tritt die Androhung einer Freiheitsstrafe von fünf bis zu zwanzig Jahren. Ein ein Jahr Freiheitsstrafe übersteigendes Mindestmaß der Strafdrohung wird auf dieses Maß, ein Mindestmaß von einem Jahr auf sechs Monate herabgesetzt. Soweit jedoch keine strengere Strafe als eine fünfjährige Freiheitsstrafe angedroht ist, entfällt das Mindestmaß.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12029579","since":"1975-01-01"} -->
@@ -449,11 +449,12 @@ Bedingte Nachsicht von vorbeugenden Maßnahmen
 (2) Die bedingte Nachsicht anderer vorbeugender Maßnahmen ist unzulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12039039","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 46","id":"NOR40017128","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 Bedingte Entlassung aus einer Freiheitsstrafe
 § 46. (1) Hat ein Rechtsbrecher die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, wenn anzunehmen ist, daß es nicht der Vollstreckung des Strafrestes bedarf, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten.
 (2) Hat ein Rechtsbrecher zwei Drittel der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, es sei denn, daß besondere Gründe befürchten lassen, der Rechtsbrecher werde in Freiheit weitere strafbare Handlungen begehen.
+(2a) Ist die Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden, so beträgt die mindestens zu verbüßende Strafzeit (Abs. 1 und 2) einen Monat.
 (3) Bei jeder Entscheidung über eine bedingte Entlassung sind die Person des Rechtsbrechers, sein Vorleben, seine Aussichten auf ein redliches Fortkommen und seine Aufführung während der Vollstreckung sowie der Umstand zu berücksichtigen, ob es aus besonderen Gründen der Vollstreckung des Strafrestes bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Gegebenenfalls ist die bedingte Entlassung nur in Verbindung mit anderen Maßnahmen auszusprechen.
 (4) Verbüßt ein Rechtsbrecher mehrere Freiheitsstrafen, so ist ihre Gesamtdauer maßgebend, sofern sie unmittelbar nacheinander verbüßt oder lediglich durch Zeiten unterbrochen werden, in denen er sonst auf behördliche Anordnung angehalten wird. Nach § 43a Abs. 3 und 4 nicht bedingt nachgesehene Teile einer Strafe bleiben jedoch außer Betracht. Eine bedingte Entlassung aus einem solchen Strafteil ist ausgeschlossen.
 (5) Ein Rechtsbrecher, der zu einer lebenslangen Freiheitsstrafe verurteilt worden ist, darf nicht bedingt entlassen werden, bevor er fünfzehn Jahre verbüßt hat. Trifft diese Voraussetzung zu, so ist er gleichwohl nur dann bedingt zu entlassen, wenn nach seiner Person, seinem Vorleben, seinen Aussichten auf ein redliches Fortkommen und seiner Aufführung während der Vollstreckung anzunehmen ist, daß er in Freiheit keine weiteren strafbaren Handlungen begehen werde und es trotz der Schwere der Tat nicht der weiteren Vollstreckung bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
@@ -482,10 +483,11 @@ Berechnung der Probezeiten
 § 49. Die Probezeit beginnt mit der Rechtskraft der Entscheidung, mit der die bedingte Nachsicht (§§ 43 bis 45) oder die bedingte Entlassung (§§ 46 und 47) ausgesprochen worden ist. Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, werden in die Probezeit nicht eingerechnet.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12039040","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 50","id":"NOR40017130","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 Erteilung von Weisungen und Anordnung der Bewährungshilfe
-§ 50. (1) Wird einem Rechtsbrecher die Strafe bedingt nachgesehen oder wird er aus einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen, so hat das Gericht ihm Weisungen zu erteilen oder die Bewährungshilfe anzuordnen, soweit das notwendig oder zweckmäßig ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Ordnet das Gericht die Bewährungshilfe an, so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für Bewährungshilfe dem Rechtsbrecher einen Bewährungshelfer zu bestellen und diesen dem Gericht bekanntzugeben.
+§ 50. (1) Wird einem Rechtsbrecher die Strafe bedingt nachgesehen oder wird er aus einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen, so hat das Gericht ihm Weisungen zu erteilen oder die Bewährungshilfe anzuordnen, soweit das notwendig oder zweckmäßig ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Wird ein Rechtsbrecher wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat bedingt entlassen, so ist stets Bewährungshilfe anzuordnen, es sei denn, dass nach der Art der Tat, der Person des Rechtsbrechers und seinem Vorleben anzunehmen ist, dass er auch ohne eine solche Anordnung keine weiteren strafbaren Handlungen begehen werde. Ordnet das Gericht die Bewährungshilfe an, so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für Bewährungshilfe dem Rechtsbrecher einen Bewährungshelfer zu bestellen und diesen dem Gericht bekanntzugeben.
+(1a) Abs. 1 gilt entsprechend, wenn der Ausspruch der Strafe für eine Probezeit vorbehalten wird (§ 13 des Jugendgerichtsgesetzes 1988) oder die Einleitung des Vollzuges einer Freiheitsstrafe, die wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden ist, nach § 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes oder nach § 52 des Jugendgerichtsgesetzes 1988 für die Dauer von mehr als drei Monaten aufgeschoben wird.
 (2) Weisungen sowie die Anordnung der Bewährungshilfe gelten für die Dauer des vom Gericht bestimmten Zeitraumes, höchstens jedoch bis zum Ende der Probezeit, soweit sie nicht vorher aufgehoben oder gegenstandslos werden.
 
 ## § 51
@@ -725,13 +727,13 @@ unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäs
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12040594","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 74","id":"NOR40017132","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 Andere Begriffsbestimmungen
 § 74. Im Sinn dieses Bundesgesetzes ist
 - 1. unmündig: wer das vierzehnte Lebensjahr noch nicht vollendet hat;
-- 2. jugendlich: wer das vierzehnte, aber noch nicht das neunzehnte Lebensjahr vollendet hat;
-- 3. minderjährig: wer das neunzehnte Lebensjahr noch nicht vollendet hat;
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 19/2001)
+- 3. minderjährig: wer das achtzehnte Lebensjahr noch nicht vollendet hat;
 - 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist;
 - 4a. Beamter eines anderen Mitgliedstaates der Europäischen Union: jeder, der nach dem Strafrecht eines anderen Mitgliedstaates der Europäischen Union Beamter oder Amtsträger ist und auch bei sinngemäßer Anwendung der Z 4 Beamter wäre;
 - 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
