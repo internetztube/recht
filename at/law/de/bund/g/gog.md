@@ -119,10 +119,10 @@ Bezirksgerichte.
 (4) Der Ort, an welchem der Gerichtstag abgehalten wird, gilt für die dort zu erledigenden Geschäfte als Amtssitz des betreffenden Bezirksgerichtes.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12012668","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 30","id":"NOR12014401","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 Gerichtshöfe erster Instanz.
-§ 30. (1) Gerichtshöfe erster Instanz sind die Landesgerichte, die Kreisgerichte, das Handelsgericht Wien, der Jugendgerichtshof Wien und das Arbeits- und Sozialgericht Wien.
+§ 30. (1) Gerichtshöfe erster Instanz sind die Landesgerichte, das Handelsgericht Wien, der Jugendgerichtshof Wien und das Arbeits- und Sozialgericht Wien.
 (2) Bei jedem Gerichtshof erster Instanz sind ein Präsident, zumindest ein Vizepräsident und die erforderliche Anzahl von Richtern zu ernennen. Außerdem werden nach Bedarf Rechtspfleger bestellt.
 
 ## § 31
@@ -143,11 +143,11 @@ Gerichtshöfe erster Instanz.
 (5) Für die Bildung der Gerichtshöfe des Geschwornengerichtes bleiben die Vorschriften der Strafprocessordnung in Wirksamkeit.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12012983","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 33","id":"NOR12014402","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 §. 33.
 (1) Bei den Bezirksgerichten sind der selben Gerichtsabteilung sowohl die Rechtssachen nach § 49 Abs. 2 Z 1 bis 2c und Abs. 3 JN als auch die Außerstreitangelegenheiten nach §§ 109 bis 114a JN zuzuweisen; sie sind, wenn sie wegen des Geschäftsumfanges mehreren Abteilungen zuzuweisen sind, so zu verteilen, daß alle die selben Personen (Ehegatten oder Kinder) betreffenden familienrechtlichen Angelegenheiten zu der selben Gerichtsabteilung gehören.
-(2) Bei den Landes- und Kreisgerichten sind die im Abs. 1 genannten familienrechtlichen Angelegenheiten dem selben Rechtsmittelsenat zuzuweisen; der Abs. 1 zweiter Halbsatz ist sinngemäß anzuwenden.
+(2) Bei den Landesgerichten sind die im Abs. 1 genannten familienrechtlichen Angelegenheiten dem selben Rechtsmittelsenat zuzuweisen; der Abs. 1 zweiter Halbsatz ist sinngemäß anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12012984","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -272,10 +272,10 @@ Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocess
 (5) Soweit die Zwecke des Vorbereitungsdienstes dadurch keine Beeinträchtigung erfahren, können Auscultanten und Rechtspraktikanten, die sich im Vorbereitungsdienste befinden, nach Maßgabe der hiefür zu erlassenden besonderen Vorschriften während ihrer Beschäftigung bei Gerichten auch zu Geschäften der Gerichtskanzlei verwendet werden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12012989","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 50","id":"NOR12014403","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-§. 50.
-(1) Zum Beamten der Gerichtskanzlei darf nur ernannt werden, wer den Besitz der für sämmtliche Zweige des Kanzleidienstes erforderlichen Kenntnisse und praktischen Gewandtheit durch eine mit gutem Erfolg abgelegte Prüfung nachgewiesen hat. Der Prüfung muss ein Vorbereitungsdienst vorangehen. Die Prüfung ist bei dem Oberlandesgerichte abzulegen. Den Vorsitz in der Prüfungscommission hat ein Rath des Oberlandesgerichtes zu führen; als Commissionsmitglieder sind Räthe des Gerichtshofes erster Instanz am Sitze des Oberlandesgerichtes und Vorsteher oder leitende Beamte der Gerichtskanzlei beizuziehen. Ist der Vorbereitungsdienst in einem Lande vollstreckt worden, in dem kein Oberlandesgericht besteht, so kann die Prüfung auch bei dem Landesgerichte dieses Landes oder, wenn ein solches nicht besteht, bei dem Kreisgerichte im Lande abgelegt werden. Die Prüfungskommission ist in diesem Falle aus Richtern und Kanzleibeamten des Gerichtshofes zu bilden.
+**§. 50.**
+(1) Zum Beamten der Gerichtskanzlei darf nur ernannt werden, wer den Besitz der für sämmtliche Zweige des Kanzleidienstes erforderlichen Kenntnisse und praktischen Gewandtheit durch eine mit gutem Erfolg abgelegte Prüfung nachgewiesen hat. Der Prüfung muss ein Vorbereitungsdienst vorangehen. Die Prüfung ist bei dem Oberlandesgerichte abzulegen. Den Vorsitz in der Prüfungscommission hat ein Rath des Oberlandesgerichtes zu führen; als Commissionsmitglieder sind Räthe des Gerichtshofes erster Instanz am Sitze des Oberlandesgerichtes und Vorsteher oder leitende Beamte der Gerichtskanzlei beizuziehen. Ist der Vorbereitungsdienst in einem Lande vollstreckt worden, in dem kein Oberlandesgericht besteht, so kann die Prüfung auch bei dem Landesgerichte dieses Landes abgelegt werden. Die Prüfungskommission ist in diesem Falle aus Richtern und Kanzleibeamten des Gerichtshofes zu bilden.
 (2) Wer seit mindestens einem Jahre als Auscultant oder Rechtspraktikant im richterlichen Vorbereitungsdienste steht, ist von der Ablegung der Prüfung befreit.
 (3) Die nähere Bestimmung der Erfordernisse für die Anstellung als Beamter der Gerichtskanzlei, die Festsetzung der Gegenstände und die Einrichtung der in Absatz 1 erwähnten Prüfung, die Regelung des Vorbereitungsdienstes und seiner Dauer bleiben den im Verordnungswege zu erlassenden Dienstvorschriften und den zu deren Durchführung vom Justizminister zu erlassenden Anordnungen vorbehalten.
 (4) Die Erfordernisse für die Ernennung zu Beamten der gerichtlichen Rechnungsdepartments und Depositenämter sind bis zu Erlassung neuer Anordnungen nach den bei Beginn der Wirksamkeit dieses Gesetzes darüber bestehenden Vorschriften zu beurtheilen.

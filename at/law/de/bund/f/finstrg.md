@@ -1695,9 +1695,9 @@ Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie d
 § 191. Der Entschädigungsanspruch verjährt in drei Jahren. Die Verjährungsfrist beginnt nach Ablauf des Jahres, in dem sämtliche den Entschädigungsanspruch begründenden Voraussetzungen (§ 188 Abs. 2) vorlagen.
 
 ## Art. 1 § 192
-<!-- {"label":"Art. 1 § 192","id":"NOR12049684","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
+<!-- {"label":"Art. 1 § 192","id":"NOR12052228","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-§ 192. (1) Zur Entscheidung über Rechtsstreitigkeiten, die einen Entschädigungsanspruch betreffen, ist das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht jenes Bundeslandes ausschließlich zuständig, in dem der einen Entschädigungsanspruch bewirkende Freiheitsentzug oder Verfallsausspruch erfolgt ist. Ist die örtliche Zuständigkeit im Inland nicht begründet, so ist das Landesgericht für Zivilrechtssachen Wien zuständig.
+§ 192. (1) Zur Entscheidung über Rechtsstreitigkeiten, die einen Entschädigungsanspruch betreffen, ist das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht ausschließlich zuständig, in dessen Sprengel der einen Entschädigungsanspruch bewirkende Freiheitsentzug oder Verfallsausspruch erfolgt ist. Ist eine örtliche Zuständigkeit im Inland nicht begründet, so ist das Landesgericht für Zivilrechtssachen Wien zuständig.
 (2) Die Gerichtsbarkeit wird unbeschadet des § 7a der Jurisdiktionsnorm ohne Rücksicht auf den Wert des Streitgegenstandes durch Senate ausgeübt.
 
 ## Art. 1 § 193
