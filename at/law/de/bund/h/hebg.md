@@ -82,10 +82,10 @@ Tätigkeitsbereich
 - 7. bei Tod der Wöchnerin oder des Kindes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12137378","since":"1994-04-29"} -->
+<!-- {"label":"§ 5","id":"NOR12141065","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 Arzneimittel
-§ 5. (1) Hebammen ist bei gegebener Indikation in der Eröffnungsperiode die Anwendung eines nicht dem Suchtgiftgesetz, BGBl. Nr. 234/1951, in der jeweils geltenden Fassung, unterliegenden krampflösenden oder schmerzstillenden Arzneimittels, das für die Geburtshilfe nach Maßgabe der Wissenschaft und Erfahrung angezeigt ist, ohne ärztliche Anordnung erlaubt.
+§ 5. (1) Hebammen ist bei gegebener Indikation in der Eröffnungsperiode die Anwendung eines krampflösenden oder schmerzstillenden Arzneimittels, das für die Geburtshilfe nach Maßgabe der Wissenschaft und Erfahrung angezeigt ist, ohne ärztliche Anordnung erlaubt, sofern es sich nicht um ein Suchtgift im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, handelt.
 (2) Hebammen ist die intramuskuläre und subkutane Anwendung von Wehenmitteln oder wehenhemmenden Mitteln bei Gefahr im Verzug ohne ärztliche Anordnung erlaubt, wenn
 - 1. ärztliche Hilfe nicht rechtzeitig erreichbar ist oder
 - 2. die rechtzeitige Einweisung in eine Krankenanstalt nicht möglich ist.
