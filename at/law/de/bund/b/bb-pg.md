@@ -838,6 +838,40 @@ ____________________________________________________________________
 **Erhöhung des Ruhegenusses**
 § 53b. Anlässlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuss gemäß § 53c zu berechnen. Soweit § 53c nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes anzuwenden.
 
+## § 53c
+<!-- {"label":"§ 53c","id":"NOR40031442","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+§ 53c. (1) Der Vergleichsruhegenuss wird auf der Grundlage des ruhegenussfähigen Monatsbezuges und der ruhegenussfähigen Gesamtdienstzeit ermittelt.
+(2) 83% des ruhegenussfähigen Monatsbezuges bilden die volle Ruhegenussbemessungsgrundlage.
+(3) Der ruhegenussfähige Monatsbezug besteht aus
+- 1. dem Gehalt und
+- 2. den ruhegenussfähigen Zulagen,
+die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt seines Ausscheidens aus dem Dienststand erreicht hat, einschließlich der nach Maßgabe der Abs. 4 bis 6 gebührenden Erhöhungen.
+(4) Ist im Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand der für die nächste Vorrückung ausgenommen für die Vorrückung in die letzten beiden Gehaltsstufen der jeweiligen Gehaltsgruppe des Beamten erforderliche Zeitraum zur Hälfte bzw. der für die Vorrückung in die letzten beiden Gehaltsstufen erforderliche Zeitraum zur Gänze verstrichen, dann ist der Beamte so zu behandeln, als ob die Vorrückung eingetreten wäre.
+(5) Ist im Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand wegen Tod infolge Dienstunfall oder einer wegen Dienstunfähigkeit infolge Dienstunfall von Dienstes wegen verfügten Ruhestandsversetzung der erforderliche Zeitraum zur Hälfte verstrichen, dann ist der Beamte in jedem Fall so zu behandeln, als ob die Vorrückung bereits eingetreten wäre.
+(6) Würden innerhalb eines Zeitraumes von eineinhalb Jahren nach dem Zeitpunkt des Ausscheidens des Beamten aus dem Dienststand die Voraussetzungen für eine Überstellung gemäß Spalten 4 und 5 der Anlage 1 AVB erfüllt werden, wird der Beamte so behandelt, als ob diese eingetreten wäre; von der in den Spalten 4 und 5 der Anlage 1 AVB vorgeschriebenen Dauer der innegehabten Gehaltsgruppe muss der Beamte jedoch bis zum Zeitpunkt des Ausscheidens aus dem Dienststand bei rangbildenden Überstellungen mindestens drei Jahre zurückgelegt haben.
+(7) Der Vergleichsruhegenuss darf
+- 1. die Ruhegenussbemessungsgrundlage nach Abs. 2 nicht übersteigen und
+- 2. 40% des ruhegenussfähigen Monatsbezuges nicht unterschreiten.
+
+## § 53d
+<!-- {"label":"§ 53d","id":"NOR40031443","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+§ 53d. (1) Ist der Ruhegenuss höher als nach den bis zur Einführung der Durchrechnung geltenden Bestimmungen (Vergleichspension), gebührt keine Erhöhung des Ruhegenusses nach den Abs. 3 oder 4.
+(2) Ist die Vergleichspension höher als der Ruhegenuss, ist die in den Abs. 3 oder 4 vorgesehene Vergleichsberechnung durchzuführen. Ergibt diese Vergleichsberechnung einen Erhöhungsbetrag, ist der Ruhegenuss um diesen Erhöhungsbetrag zu erhöhen.
+(3) Übersteigt die Vergleichspension den Betrag von 2 034,8 €, so ist der Erhöhungsbetrag wie folgt zu berechnen:
+- 1. Zunächst ist der Ruhegenuss von der Vergleichspension abzuziehen. Der sich daraus ergebende Betrag ist in einem auf drei Kommastellen gerundeten Prozentsatz der Vergleichspension auszudrücken.
+- 2. Derjenige Teil der Vergleichspension, der über dem Betrag von 2 034,8 € liegt, ist mit dem sich aus Z 1 ergebenden Prozentsatz zu multiplizieren.
+- 3. Zu dem sich aus Z 2 ergebenden Betrag ist ein Betrag zu addieren, der 7% von 2 034,8 € entspricht.
+- 4. Ist der sich aus Z 1 ergebende Betrag höher als der sich aus Z 3 ergebende Betrag, so entspricht der Erhöhungsbetrag der Differenz zwischen den sich aus Z 1 und aus Z 3 ergebenden Beträgen. Andernfalls gebührt kein Erhöhungsbetrag.
+(4) Übersteigt die Vergleichspension den Betrag von 2 034,8 €
+nicht, so ist der Erhöhungsbetrag wie folgt zu berechnen:
+- 1. Von der Vergleichspension ist zunächst der Betrag von 508,7 €
+abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
+- 2. Das Ergebnis dieser Division ist auf drei Kommastellen zu runden und von der Zahl 1 abzuziehen.
+- 3. Ist der Ruhegenuss niedriger als das Produkt der Vergleichspension mit der sich aus Z 2 ergebenden Zahl, so entspricht der Erhöhungsbetrag dieser Differenz. Andernfalls gebührt kein Erhöhungsbetrag.
+(5) Von der Bundesregierung wird zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr ein Anpassungsfaktor ermittelt und kundgemacht, um den die Beträge für die Grenzen gemäß Abs. 3 und 4 und der Divisor in Abs. 4 Z 1 anzupassen sind. Die Höhe des Anpassungsfaktors orientiert sich am Anpassungsfaktor gemäß § 108f ASVG. Eine Verordnung über die Anpassung wird erstmals im Jahr 2003 erlassen.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40020654","since":"2000-10-01"} -->
 
