@@ -276,6 +276,27 @@ language_status: "official"
 **Einsicht in die Krankengeschichte**
 § 39. Der Vertreter des Kranken hat ein Recht auf Einsicht in die Krankengeschichte; dem Kranken steht dieses Recht insoweit zu, als die Einsicht seinem Wohl nicht abträglich ist. Die Verweigerung der Einsicht ist vom behandelnden Arzt in der Krankengeschichte unter Angabe des Grundes zu beurkunden.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR12039335","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
+
+**Vertraulichkeit**
+§ 39a. (1) Die Sicherheitsbehörden, denen die Amtshandlungen nach §§ 8 und 9 dieses Bundesgesetzes sowie nach § 46 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, zuzurechnen sind, und die in § 8 genannten Ärzte dürfen, vorbehaltlich des Abs. 2, die genannten Amtshandlungen sowie die hierüber erstellten Aufzeichnungen und Bescheinigungen weder offenbaren noch verwerten. Die Aufzeichnungen und Bescheinigungen dürfen nicht in einer Weise bearbeitet oder in Evidenzen verzeichnet werden, die eine, wenn auch nur erleichterte, Auffindbarkeit der Aufzeichnungen oder Bescheinigungen nach einem auf die psychische Erkrankung oder die Unterbringung hindeutenden Merkmal ermöglichen würde.
+(2) Die in Abs. 1 genannten Amtshandlungen sowie die Aufzeichnungen und Bescheinigungen dürfen jedoch geoffenbart oder verwertet werden
+- 1. für die Überprüfung der Rechtmäßigkeit und Ordnungsmäßigkeit der Amtshandlung;
+- 2. für gerichtliche Straf-, Unterbringungs- und Sachwalterschaftsverfahren;
+- 3. für die Erfüllung der Pflichten nach § 39b.
+(3) Dem Betroffenen steht im Umfang des § 17 Abs. 1 bis 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, das Recht auf Einsicht in die Aufzeichnungen und Bescheinigungen zu. Über die Verweigerung der Akteneinsicht ist mit Bescheid in einem Verfahren nach dem genannten Bundesgesetz in seiner jeweiligen Fassung zu entscheiden.
+(4) Die Aufzeichnungen und Bescheinigungen sind, soweit sie nicht Bestandteil der Krankengeschichte oder der Gerichtsakten geworden sind, nach drei Jahren, sollte zu diesem Zeitpunkt ein Verfahren zur Überprüfung der Amtshandlung anhängig sein, nach dessen Abschluß, unverzüglich zu vernichten.
+(5) Für Aufzeichnungen der Organe des öffentlichen Sicherheitsdienstes, die ausschließlich ein das Leben oder die Gesundheit eines Dritten gefährdendes Verhalten des Betroffenen enthalten, sind die Bestimmungen des 4. Teiles des Sicherheitspolizeigesetzes maßgeblich; Abs. 3 gilt jedoch auch für sie.
+
+## § 39b
+<!-- {"label":"§ 39b","id":"NOR12039336","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
+
+**Mitteilungspflichten**
+§ 39b. (1) Die Organe des öffentlichen Sicherheitsdienstes haben dem Abteilungsleiter die Bescheinigung nach § 8 sowie den Bericht über die Amtshandlung nach § 9 dieses Bundesgesetzes oder nach § 46 SPG zur Aufnahme in die Krankengeschichte zu übermitteln. Der Bericht hat die Sicherheitsbehörde, der die Amtshandlung zuzurechnen ist (§ 39a Abs. 1 erster Satz), anzuführen. Der Abteilungsleiter hat Ablichtungen dieser Urkunden der Meldung nach § 17 anzuschließen.
+(2) Das Unterbringungsgericht hat von einer Entscheidung nach § 20 Abs. 1 die im Bericht angeführte Sicherheitsbehörde zu verständigen. Diese Behörde hat, sofern sie nicht selbst hiefür zuständig ist, die Mitteilung des Gerichtes an jene Behörden weiterzuleiten, die bezüglich des Betroffenen zur Prüfung der Verläßlichkeit für den Bereich des Waffen-, Schieß-, Munitions- und Sprengmittelwesens zuständig sind. Die Mitteilungen dürfen nur für diese Zwecke verwendet werden.
+(3) Es gelten entsprechend § 39a Abs. 1 bis 4 für die in Abs. 2 erster Satz genannten Behörden und § 39a Abs. 1 zweiter Satz für die in Abs. 2 zweiter Satz genannten Behörden.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12035218","since":"1991-01-01"} -->
 
@@ -304,11 +325,10 @@ language_status: "official"
 (4) Der nach Abs. 2 bestellte Patientenanwalt hat Anspruch auf Ersatz der Reise- und Aufenthaltskosten entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975 sowie der notwendigen Barauslagen. Über seinen Gebührenanspruch hat das Gericht zu entscheiden. Die §§ 39 bis 42 GebAG 1975 sind sinngemäß anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12035222","since":"1991-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR12039338","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
 
-§ 44. Folgende Vorschriften treten außer Kraft:
-- 1. die Entmündigungsordnung vom 28. Juni 1916, RGBl. Nr. 207, soweit sie noch gilt;
-- 2. die Verordnung des Justizministers vom 22. August 1916, RGBl. Nr. 269, über die Anzeige der Aufnahme von Personen in psychiatrische Universitätskliniken und Beobachtungsabteilungen von Krankenanstalten.
+§ 44. (1) Bescheinigungen nach § 8 dieses Bundesgesetzes, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 12/1997 ausgestellt worden sind, und Bescheinigungen nach § 49 Abs. 1 Krankenanstaltengesetz, BGBl. Nr. 27/1958, in der vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 157/1990 geltenden Fassung sowie Aufzeichnungen über damit im Zusammenhang stehende Amtshandlungen sind spätestens drei Jahre nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 12/1997, sollte zu diesem Zeitpunkt ein Verfahren zur Überprüfung der Amtshandlung anhängig sein, nach dessen Abschluß, unverzüglich zu vernichten.
+(2) Evidenzen, die eine, wenn auch nur erleichterte, Auffindbarkeit der Bescheinigungen und Aufzeichnungen nach Abs. 1 nach einem auf die psychische Erkrankung oder die Unterbringung hindeutenden Merkmal ermöglichen würden, sind spätestens sechs Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 12/1997 völlig zu vernichten.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12035224","since":"1991-01-01"} -->
@@ -319,10 +339,12 @@ language_status: "official"
 - 3. die Vorschriften über den Vollzug der Freiheitsstrafe und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12035225","since":"1991-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR12039339","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
 
-§ 47. Mit der Vollziehung sind betraut
-- 1. hinsichtlich der §§ 1 bis 3 und 33 bis 37, soweit sie von den Gerichten anzuwenden sind, der Bundesminister für Justiz im Einvernehmen mit dem Bundeskanzler, soweit sie von den Krankenanstalten anzuwenden sind, der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz,
-- 2. hinsichtlich der §§ 4 bis 7, 10, 11 und 17 sowie der §§ 32, 39 und 41 der Bundeskanzler,
-- 3. hinsichtlich der §§ 8 und 9 der Bundesminister für Inneres, soweit sich diese Bestimmungen auf einen Polizeiarzt beziehen, im Einvernehmen mit dem Bundeskanzler, soweit sich diese Bestimmungen aber auf einen im öffentlichen Sanitätsdienst stehenden Arzt beziehen, der Bundeskanzler im Einvernehmen mit dem Bundesminister für Inneres,
-- 4. hinsichtlich der §§ 12 bis 16 und 18 bis 31 sowie der §§ 38, 40, 43 bis 45 der Bundesminister für Justiz, hinsichtlich des § 23 Abs. 2 im Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich der §§ 40 und 43 im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 47. Mit der Vollziehung sind betraut:
+- 1. hinsichtlich der §§ 1 bis 3 und 33 bis 37, soweit sie von den Gerichten anzuwenden sind, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz, soweit sie von den Krankenanstalten anzuwenden sind, der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz;
+- 2. hinsichtlich der §§ 4 bis 7, 10, 11 und 17 sowie der §§ 32, 39, 39b Abs. 1 dritter Satz und 41 der Bundesminister für Gesundheit und Konsumentenschutz;
+- 3. hinsichtlich der §§ 8, 9, 39a und 44 der Bundesminister für Inneres, soweit sich diese Bestimmungen aber auf einen Polizeiarzt beziehen, im Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz, soweit sich diese Bestimmungen aber auf einen im öffentlichen Sanitätsdienst stehenden Arzt beziehen, der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Inneres;
+- 4. hinsichtlich der §§ 12 bis 16 und 18 bis 31 sowie der §§ 38, 39b Abs. 2 erster Satz, 40, 43 der Bundesminister für Justiz, hinsichtlich der §§ 23 Abs. 2, 39b Abs. 2 erster Satz im Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich der §§ 40 und 43 im Einvernehmen mit dem Bundesminister für Finanzen;
+- 5. hinsichtlich des § 39b Abs. 1 erster Satz der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz;
+- 6. hinsichtlich des § 39b Abs. 1 zweiter Satz, Abs. 2 zweiter und dritter Satz sowie Abs. 3 der Bundesminister für Inneres.
