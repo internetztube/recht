@@ -358,13 +358,13 @@ Dispensationsbefugnis der Ärzte im allgemeinen.
 (3) Der hausapothekenführende Arzt ist berechtigt und verpflichtet, ein Arzneimittel aus der ärztlichen Hausapotheke zu verabfolgen, wenn es von einem anderen Arzt verordnet wurde und aus einer öffentlichen Apotheke nicht mehr rechtzeitig beschafft werden könnte.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12128943","since":"1907-01-10"} -->
+<!-- {"label":"§ 31","id":"NOR12139672","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
 
-§ 31.
-Vorschriften für den Betrieb von ärztlichen Hausapotheken.
+**§ 31.**
+**Vorschriften für den Betrieb von ärztlichen Hausapotheken.**
 Die Hausapotheke muß von dem Arzte selbst geführt und darf daher nicht durch einen Dritten betrieben oder verpachtet werden.
 In der Hausapotheke dürfen Hilfskräfte zum selbständigen Dispensieren von Arzneien nicht verwendet werden.
-Der Arzt darf die zur Einrichtung und Ergänzung seiner Hausapotheke erforderlichen Drogen, chemischen und pharmazeutischen Präparate, sowie sonstige arzneiliche Zubereitungen nur aus einer inländischen öffentlichen Apotheke beziehen.
+(3) Der Arzt darf die zur Einrichtung und Ergänzung seiner Hausapotheke erforderlichen Drogen, chemischen und pharmazeutischen Präparate sowie sonstige arzneiliche Zubereitungen nur aus einer öffentlichen Apotheke im Europäischen Wirtschaftsraum beziehen.
 Die Bestimmungen der §§ 6, erster und dritter Absatz, und 7 finden auf ärztliche Hausapotheken analoge Anwendung.
 
 ## § 34
