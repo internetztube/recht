@@ -207,7 +207,7 @@ Stufe 7 1 531,50 Euro.
 (7) Pflegegelder, die für einen nach dem Zeitpunkt des Todes liegenden Zeitraum ausgezahlt wurden, sind zu ersetzen. Empfang in gutem Glauben kann nicht eingewendet werden. Abs. 5 und 6 gelten sinngemäß.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40019289","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40033659","since":"2002-08-14","amended_by":"BGBl. I Nr. 138/2002"} -->
 
 **Ruhen des Anspruches**
 § 12. (1) Der Anspruch auf Pflegegeld ruht
@@ -222,7 +222,7 @@ Stufe 7 1 531,50 Euro.
 ASVG;
 - 3. während des stationären Aufenthaltes gemäß Abs. 1 Z 1, wenn und solange auch die Pflegeperson als Begleitperson stationär aufgenommen wurde, weil der Aufenthalt ohne diese nicht möglich wäre oder bei Kindern, unmündigen Minderjährigen oder geistig Behinderten in deren Interesse erforderlich ist.
 (4) Wird das Pflegegeld aliquotiert, so ist der Kalendermonat einheitlich mit 30 Tagen anzunehmen. Für die Zeit des Ruhens des Anspruches auf Pflegegeld gemäß Abs. 1 Z 2 gebührt ein Taschengeld in Höhe von 10 vH des Pflegegeldes der Stufe 3.
-(5) Bescheide über das Ruhen des Pflegegeldes gemäß Abs. 1 Z 1 sind nur dann zu erlassen, wenn dies der Pflegegeldbezieher innerhalb einer Frist von drei Monaten nach dem Wegfall des Ruhensgrundes beantragt.
+(5) Bescheide über das Ruhen des Pflegegeldes gemäß Abs. 1 Z 1 und über die Anrechnung gemäß Abs. 6 sind nur dann zu erlassen, wenn dies der Pflegegeldbezieher innerhalb einer Frist von drei Monaten nach dem Wegfall des Ruhensgrundes beantragt.
 (6) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder künftig auszuzahlendes Pflegegeld anzurechnen.
 
 ## § 13
@@ -283,6 +283,20 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 (3) Die Entscheidungsträger haben die Auszahlung in der Weise zu veranlassen, daß das Pflegegeld von einer allfälligen anderen Geldleistung getrennt ausgewiesen wird.
 (4) Die nach diesem Bundesgesetz gebührenden Geldleistungen sind auf Beträge von vollen 10 Cent zu runden; dabei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40033660","since":"2002-08-14","amended_by":"BGBl. I Nr. 138/2002"} -->
+
+**Auszahlung und Vorschüsse bei Familienhospizkarenz**
+§ 18a. (1) Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von im gemeinsamen Haushalt lebenden, schwerst erkrankten Kindern (Wahl- oder Pflegekindern) eine Familienhospizkarenz
+- 1. gemäß §§ 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, gegen gänzlichen Entfall des Arbeitsentgeltes oder
+- 2. gemäß § 32 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, oder
+- 3. nach gleichartigen bundes- oder landesgesetzlichen Regelungen gegen gänzlichen Entfall der Bezüge
+in Anspruch nehmen, ist auf Antrag des Pflegebedürftigen das Pflegegeld auszuzahlen, sofern keine stationäre Pflege in einer der in § 13 Abs. 1 Z 1 bis 5 genannten Einrichtungen vorliegt.
+(2) Die Inanspruchnahme der Familienhospizkarenz ist zu bescheinigen. Die Änderung der Auszahlung ist mit dem auf die Antragstellung auf geänderte Auszahlung folgenden Monat durchzuführen, frühestens jedoch mit dem Monat, in dem die Familienhospizkarenz beginnt. Das Pflegegeld ist ab dem Monat, der auf das Ende der Familienhospizkarenz folgt, wieder nach den Vorschriften des § 18 auszuzahlen.
+(3) In den Fällen der Familienhospizkarenz gemäß Abs. 1 sind vor Abschluss des Verfahrens auf Gewährung oder Erhöhung des Pflegegeldes auf Antrag des Pflegebedürftigen Vorschüsse mindestens in Höhe des Pflegegeldes der Stufe 3 zu gewähren; sollte bereits ein Pflegegeld mindestens in Höhe der Stufe 3 rechtskräftig zuerkannt sein, sind Vorschüsse mindestens in Höhe des Pflegegeldes der Stufe 4 zu gewähren. Ein bereits rechtskräftig zuerkanntes Pflegegeld und die gemäß § 7 anrechenbaren Geldleistungen sind bei der Berechnung des Vorschusses zu berücksichtigen. Diese Vorschüsse sind ab dem Monat zu gewähren, in dem der Antrag gestellt wurde, frühestens jedoch mit dem Monat, in dem die Familienhospizkarenz beginnt. Die Vorschüsse sind auf das gebührende Pflegegeld anzurechnen. Bei der Auszahlung dieser Vorschüsse ist Abs. 1 anzuwenden.
+(4) Bescheide über die Änderung der Auszahlung des Pflegegeldes oder die Vorschüsse sind nur dann zu erlassen, wenn dies vom Pflegebedürftigen binnen vier Wochen verlangt wird.
+(5) § 19 ist mit der Maßgabe anzuwenden, dass die im Abs. 1 genannten Personen zum Bezug des Pflegegeldes und zur Fortsetzung des Verfahrens vorrangig berechtigt sind. § 47 Abs. 4 ist nicht anzuwenden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12107014","since":"1993-07-01"} -->
 
@@ -305,11 +319,11 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (5) Bei Ersatz von Geld- durch Sachleistungen ist das Pflegegeld zur Bedeckung der Sachleistungen zu verwenden und an den Erbringer der Sachleistungen insoweit auszuzahlen, als dieser Leistungen bereitstellt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12107016","since":"1993-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40033661","since":"2002-08-14","amended_by":"BGBl. I Nr. 138/2002"} -->
 
 **Einkommensteuer- und Gebührenfreiheit**
 § 21. (1) Das Pflegegeld unterliegt nicht der Einkommensteuer.
-(2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Stempelgebühren, Verwaltungsabgaben sowie Gerichts- und Justizverwaltungsgebühren befreit.
+(2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Stempelgebühren und Verwaltungsabgaben befreit.
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 22
@@ -547,10 +561,11 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 § 45. Zum Zwecke der Anrechnung gemäß § 7 dürfen die Daten von Anspruchsberechtigten nach den Versorgungsgesetzen von den Bundesämtern für Soziales und Behindertenwesen bzw. Ämtern der Landesregierungen an die Entscheidungsträger nach diesem Bundesgesetz übermittelt werden. Diejenigen Daten, die von den Entscheidungsträgern nicht zur Feststellung der Anrechnung nach § 7 benötigt werden, sind nach Durchführung des Abgleichs zu löschen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40019298","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 46","id":"NOR40033662","since":"2002-08-14","amended_by":"BGBl. I Nr. 138/2002"} -->
 
 § 46. (1) Personen, denen zum 30. Juni 1993 eine bisherige pflegebezogene Leistung rechtskräftig zuerkannt ist und die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind diese Leistungen für die Dauer dieses Aufenthaltes im bisherigen Ausmaß weiterhin zu erbringen; diese Leistungen gelten als rechtskräftig zuerkannt. Die Beträge sind mit Wirkung vom 1. Jänner 2002 und in weiterer Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen und gemäß § 18 Abs. 4 auf Beträge von vollen 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Im übrigen gelten die jeweiligen Bestimmungen der im § 3 genannten Normen in der bis zum 30. Juni 1993 geltenden Fassung.
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren auf bisherige pflegebezogene Leistungen jener Personen, die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen. Wird festgestellt, daß zum 30. Juni 1993 eine bisherige pflegebezogene Leistung gebührt, gilt Abs. 1 sinngemäß.
+(3) Für einen Zeitraum, in dem Ansprüche auf eine Leistung gemäß Abs. 1 und ein Pflegegeld nach diesem Bundesgesetz bestehen, gebührt nur die höhere Leistung.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40019299","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
