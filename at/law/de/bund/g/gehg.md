@@ -815,7 +815,7 @@ Richteramtsanwärter und Richter
 § 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im Richterdienstgesetz geregelt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12103417","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 42","id":"NOR12103418","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 UNTERABSCHNITT B
 Staatsanwälte
@@ -2490,14 +2490,17 @@ Artikel V
 - 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Gehaltsstufe vorgesehene Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161430","since":"1985-09-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161468","since":"1988-05-01"} -->
 
 Artikel VI
-(Anm.: Zu § 59b Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-An Schulen, die mit der besonderen Berücksichtigung der musischen oder sportlichen Ausbildung beginnen, ist § 59b Abs. 3 erster und zweiter Satz des Gehaltsgesetzes 1956
-- 1. im ersten und zweiten Jahr auch dann anzuwenden, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen zwar nicht in den dort vorgesehenen mindestens vier Klassen, sondern lediglich an zwei Klassen zu koordinieren hat,
-- 2. im ersten bis dritten Jahr auch dann anzuwenden, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen zwar nicht in den dort vorgesehenen mindestens vier Klassen, sondern lediglich an drei Klassen zu koordinieren hat.
-Die Dienstzulage beträgt im Fall der Z 1 50 vH und im Fall der Z 2 75 vH der im § 59b Abs. 3 zweiter Satz des Gehaltsgesetzes 1956 für die betreffende Verwendungsgruppe vorgesehenen Dienstzulage. Ergeben sich bei der Anwendung dieser Hundertsätze Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(Anm.: Bis 31. 12. 1998: Zu § 42, BGBl. Nr. 54/1956,
+Ab 1. 1. 1999: Zu § 156b, BGBl. Nr. 54/1956)
+(1) Bei Personen, die vor dem 1. Mai 1988 zum Richter ernannt worden sind, gelten, sofern die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 1 bis 3 des Richterdienstgesetzes weiterhin gegeben sind, die übrigen Ernennungserfordernisse des § 26 des Richterdienstgesetzes als erfüllt.
+(2) Richteramtsanwärter, die am 1. Mai 1988 bereits eine zweijährige Rechtspraxis im Sinn des § 26 Abs. 1 des Richterdienstgesetzes zurückgelegt haben, können auch ohne Ausbildung an den im § 9 Abs. 2 des Richterdienstgesetzes aufgezählten Ausbildungsstationen zur Richteramtsprüfung zugelassen werden.
+(3) Der Ausschuß der Rechtsanwaltskammer und die Notariatskammer haben erstmals innerhalb von zwei Monaten nach Inkrafttreten der §§ 9a und 9b des Richterdienstgesetzes Ausfertigungen der in diesen Bestimmungen vorgesehenen Listen an den Präsidenten des Oberlandesgerichtes zu übermitteln.
+(4) Die Funktionsperiode der auf Grund des § 17 des Richterdienstgesetzes in der Fassung vor diesem Bundesgesetz bestellten Richteramtsprüfungskommissionen endet mit 31. Dezember 1990.
+(5) Für die Vergütungen der Prüfungskommissäre einer Ergänzungsprüfung nach § 4 Z 3 des Berufsprüfungs-Anrechnungsgesetzes, BGBl. Nr. 523/1987, gelten § 28 des Rechtsanwaltsprüfungsgesetzes, BGBl. Nr. 556/1985, und die jeweilige Verordnung zu dieser Bestimmung sinngemäß.
+(6) Die Gehaltsstufe und der Vorrückungstermin von Richtern und Staatsanwälten der Gehaltsgruppe III, die bei der Ernennung auf eine der Gehaltsgruppe III zugeordnete Planstelle auf Grund ihrer gemäß § 66 Abs. 3 des Richterdienstgesetzes bzw. § 42 Abs. 6 des Gehaltsgesetzes 1956 für die Vorrückung ermittelten Dienstzeit noch nicht die Gehaltsstufe 9 erreicht hatten und sich am 1. Mai 1988 noch in der Gehaltsgruppe III im Dienststand befinden, bestimmen sich mit Wirksamkeit vom 1. Mai 1988 so, als hätten § 66 Abs. 12 des Richterdienstgesetzes bzw. § 42 Abs. 3 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, bereits zum Zeitpunkt der betreffenden Ernennung gegolten.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161469","since":"1988-01-01"} -->
