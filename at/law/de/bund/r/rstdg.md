@@ -631,6 +631,22 @@ Urlaubsanspruch.
 (2) Dem Richter kann bei Vorliegen besonders berücksichtigungswürdiger Umstände auf seinen Antrag der Verbrauch des ganzen oder eines Teiles des im nächsten Kalenderjahr gebührenden Urlaubes gewährt werden.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
+## § 72a
+<!-- {"label":"§ 72a","id":"NOR12094631","since":"1984-10-13","amended_by":"BGBl. Nr. 395/1984"} -->
+
+Zusatzurlaub
+§ 72a. (1) Der Richter hat Anspruch auf Erhöhung des ihm gemäß § 72 gebührenden Urlaubsausmaßes, wenn am Stichtag eine der folgenden Voraussetzungen gegeben ist:
+- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, wegen Minderung der Erwerbsfähigkeit;
+- 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
+- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. Nr. 329/1973;
+- 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969, in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
+(2) Der Zusatzurlaub beträgt zwei Werktage und erhöht sich
+bei einer Minderung der Erwerbsfähigkeit von mindestens
+40 vH auf ................ 4 Werktage,
+50 vH auf ................ 5 Werktage,
+60 vH auf ................ 6 Werktage.
+(3) (Anm.: Aufgehoben durch Art. IV Z 3 BG, BGBl. Nr. 395/1984)
+
 ## § 72b
 <!-- {"label":"§ 72b","id":"NOR12094632","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
 
@@ -645,6 +661,15 @@ Erkrankung während des Erholungsurlaubes
 
 Verfall des Erholungsurlaubes
 § 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12094634","since":"1984-10-13","amended_by":"BGBl. Nr. 395/1984"} -->
+
+Sonderurlaub
+§ 74. (1) Dem Richter kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
+(2) Für die Zeit des Sonderurlaubes behält der Richter den Anspruch auf die vollen Bezüge.
+(3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen. Der Sonderurlaub darf die dem Anlaß angemessene Dauer nicht übersteigen. Er ist in den Erholungsurlaub nicht einzurechnen.
+(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12094635","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
