@@ -83,12 +83,11 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
   - b) für Wertpapierfirmen:
     - aa) sofern sie natürliche Personen sind: der Mitgliedstaat, in dem sie ihre Hauptverwaltung haben;
     - bb) sofern sie juristische Personen sind: der Mitgliedstaat, in dem sie ihren satzungsmäßigen Sitz haben, oder, wenn sie gemäß dem für sie geltenden einzelstaatlichen Recht keinen satzungsmäßigen Sitz haben, der Mitgliedstaat, in dem ihr Hauptverwaltungssitz liegt;
-  - c) für Märkte: der Mitgliedstaat, in dem der für den Handel zuständige Rechtsträger seinen satzungsmäßigen Sitz hat, oder, wenn dieser Rechtsträger gemäß dem für ihn geltenden Recht keinen satzungsmäßigen Sitz hat, der Mitgliedstaat,
-in dem sein Hauptverwaltungssitz liegt;
+  - c) für Märkte: der Mitgliedstaat, in dem der für den Handel zuständige Rechtsträger seinen satzungsmäßigen Sitz hat, oder, wenn dieser Rechtsträger gemäß dem für ihn geltenden Recht keinen satzungsmäßigen Sitz hat, der Mitgliedstaat, in dem sein Hauptverwaltungssitz liegt;
 - 7. Aufnahmemitgliedstaat: der Mitgliedstaat, in dem
   - a) ein Kreditinstitut oder
-  - b) ein Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder eine Wertpapierfirma im Sinne von Art. 1 Z 2 der Richtlinie
-93/22/EWG, die in einem anderen Mitgliedstaat zugelassen sind, eine Zweigstelle betreiben oder Dienstleistungen erbringen;
+  - b) ein Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder eine Wertpapierfirma im Sinne von Art. 1 Z 2 der Richtlinie 93/22/EWG, die in einem anderen Mitgliedstaat zugelassen sind,
+eine Zweigstelle betreiben oder Dienstleistungen erbringen;
 - 8. Drittland: jeder Staat, der nicht dem Europäischen Wirtschaftsraum angehört;
 - 9. zuständige Behörden: diejenigen einzelstaatlichen Behörden in den Mitgliedstaaten, die auf Grund von Rechts- oder Verwaltungsvorschriften die Aufsichtsbefugnis über Kreditinstitute oder Wertpapierfirmen haben;
 - 10. Anfangskapital: Kapital im Sinne von § 23 Abs. 1 Z 1 und 2;
@@ -120,7 +119,7 @@ in dem sein Hauptverwaltungssitz liegt;
   - d) in § 23 Abs. 13 für diejenigen Kreditinstitute, an denen eine Beteiligung gehalten wird,
   - e) § 24 Abs. 1, Abs. 3 Z 2 und 3 sowie Abs. 4,
   - f) in § 25 Abs. 4, 8 und 10 Z 5 erster Halbsatz,
-  - g) in § 27 Abs. 6 Z 5,
+  - g) in § 27 Abs. 8 Z 2 und 4,
   - h) in § 30 hinsichtlich der nachgeordneten Kreditinstitute,
   - i) in den §§ 51 bis 54,
   - j) in § 59,
@@ -1925,7 +1924,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 - 3. 2 vH der Unterschreitung der flüssigen Mittel zweiten Grades gemäß § 25 Abs. 12, gerechnet pro Jahr, für 30 Tage;
 - 4. 1 vH der Überschreitung der offenen Positionen gemäß § 26 Abs. 1, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
 - 5. 0,5 vH der Überschreitung der offenen Positionen gemäß § 26 Abs. 2 und 3, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
-- 6. 2 vH der Überschreitung der Großveranlagungsgrenzen gemäß § 27 Abs. 5, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes.
+- 6. 2 vH der Überschreitung der Großveranlagungsgrenzen gemäß § 27 Abs. 7 in Verbindung mit § 103, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes.
 - 7. 2 vH der Überschreitung der Grenzen für Beteiligungen gemäß § 29 Abs. 1 und 2 in Verbindung mit § 103, gerechnet pro Jahr, für 30 Tage, soweit sie nicht gemäß § 29 Abs. 4 durch Eigenmittel abgedeckt werden.
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
@@ -2108,12 +2107,21 @@ Kreditinstitute, die vor dem 1. Jänner 1998 die besondere Bewilligung des Bunde
   - d) ein positives Kurzgutachten der Oesterreichischen Nationalbank liegt vor; diese hat stichprobenweise die Erfüllung einzelner der in § 26b Abs. 3 Z 1 bis 3 sowie in § 26b Abs. 5 Z 1 genannten Anforderungen zu prüfen und auf Grund der Prüfungsergebnisse eine Aussage über die Wahrscheinlichkeit der Tauglichkeit des Modells abzugeben; die Oesterreichische Nationalbank hat auch zu prüfen, ob Zweifel an der Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen bestehen.
 Die Zustimmung des Bundesministers für Finanzen erlischt, wenn über den Antrag auf Erteilung einer besonderen Bewilligung gemäß § 26b Abs. 3 mit rechtskräftigem Bescheid abgesprochen wurde.
 - 21. (zu § 27)
-  - a) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Großveranlagungen, die die geforderten Grenzen überschreiten, dürfen nicht mehr erhöht werden; sie sind mit Ausnahme der in lit. b und c geregelten Fälle bis längstens 31. Dezember 1994 an die Grenzen des § 27 anzupassen.
-  - b) Großveranlagungen bei der Österreichischen Industrieholding Aktiengesellschaft und ihren Konzernunternehmen (§ 15 AktG) sind bis längstens 31. Dezember 1996 an die Grenzen des § 27 anzupassen.
-  - c) Für
+  - a) Für
     - aa) Zweigniederlassungen von ausländischen Kreditinstituten und
     - bb) Kreditinstitute, die sich zu mindestens 74 vH im Besitz eines oder mehrerer Kreditinstitute im Sinne von § 2 Z 20 lit. b und c sowie Z 21 befinden,
-deren Bilanzsumme zu höchstens 25 vH aus gemäß § 93 sicherungspflichtigen Einlagen besteht und die zum 31. Dezember 1993 zum Betrieb von Bankgeschäften gemäß § 4 KWG berechtigt waren, gilt folgende Regelung: Zusätzlich zu der Bemessungsgrundlage gemäß § 22 Abs. 2 für die Errechnung der Grenze der einzelnen und der Gesamtheit aller Großveranlagungen kann bis zum 31. Dezember 1998 höchstens 10,5 vH der Aktivposten gezählt werden, sofern in dieser Höhe Dotationseinlagen bestehen. Dotationseinlagen sind Einlagen, die der Zweigniederlassung oder dem Kreditinstitut von den an ihr beteiligten in sublit. aa genannten Kreditinstituten bzw. aus deren Kreditinstitutsgruppe oder Hauptniederlassungen zur Verfügung gestellt werden. Diese Dotationseinlagen sind nur insoweit zu berücksichtigen, als die Zweigniederlassung oder das Kreditinstitut, die die Großveranlagung vornehmen, die Dotationseinlage mindestens zur Hälfte in Guthaben bei der Oesterreichischen Nationalbank, in Scheckguthaben bei der Österreichischen Postsparkasse oder in Form von mündelsicheren Anlagen (§§ 230 ff. ABGB) halten und im Falle von sublit. bb über eine Patronatserklärung der an ihr beteiligten Kreditinstitute verfügen.
+deren Bilanzsumme zu höchstens 25 vH aus gemäß § 93 Abs. 2 und 5 gesicherten Einlagen besteht und die zum 31. Dezember 1993 zum Betrieb von Bankgeschäften gemäß § 4 KWG berechtigt waren, sowie für deren Kreditinstitutsgruppe gilt folgende Regelung: Zusätzlich zu den anrechenbaren Eigenmitteln für die Errechnung der Grenze der einzelnen und der Gesamtheit aller Großveranlagungen kann bis zum 31. Dezember 1998 höchstens 10,5 vH der Aktivposten gezählt werden, sofern in dieser Höhe Dotationseinlagen bestehen. Dotationseinlagen sind Einlagen, die der Zweigniederlassung oder dem Kreditinstitut von den an ihr beteiligten in sublit. aa genannten Kreditinstituten bzw. aus deren Kreditinstitutsgruppe oder Hauptniederlassungen zur Verfügung gestellt werden. Diese Dotationseinlagen sind nur insoweit zu berücksichtigen, als die Zweigniederlassung oder das Kreditinstitut, die die Großveranlagung vornehmen, die Dotationseinlage mindestens zur Hälfte in Guthaben bei der Oesterreichischen Nationalbank, in Scheckguthaben bei der Österreichischen Postsparkasse oder in Form von mündelsicheren Anlagen (§§ 230 ff. ABGB) halten und über eine Patronatserklärung der an ihr beteiligten Kreditinstitute verfügen.
+  - b) Bis zum 31. Dezember 1998 sind als Großveranlagung jene Aktivposten, außerbilanzmäßigen Geschäfte und besonderen außerbilanzmäßigen Finanzgeschäfte anzusehen, deren gemäß § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 ermittelter Wert 15 vH der anrechenbaren Eigenmittel des Kreditinstitutes bzw. der Kreditinstitutsgruppe erreicht und mindestens 7 Millionen Schilling beträgt.
+  - c) Bis zum 31. Dezember 1998 gelten als Obergrenze für die einzelne Großveranlagung gemäß § 27 Abs. 7 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 an Stelle der dort genannten Hundertsätze von 25 vH und 20 vH die Hundertsätze von 40 vH und 30 vH.
+  - d) Großveranlagungen, die zum 1. Jänner 1995 vertraglich in einer Höhe eingeräumt waren, die den Hundertsatz von 40 vH überschritten haben, können zur Erfüllung der Vertragsbedingungen durch das Kreditinstitut bis zum Ende der vertraglich vereinbarten Laufzeit unter den nachstehenden Voraussetzungen gemäß sublit. aa bis dd weiterlaufen:
+    - aa) Sie dürfen ab dem 1. Jänner 1997 betragsmäßig nicht mehr erhöht werden;
+    - bb) die Höhe der Veranlagung zum 1. Jänner 1997 muß bereits zum 1. Jänner 1995 vereinbart gewesen sein;
+    - cc) die Laufzeit der Veranlagung muß bereits zum 1. Jänner 1995 vereinbart gewesen sein;
+    - dd) ist keine Laufzeit vereinbart oder erfolgt die Veranlagung bis auf weiteres, so hat die Kündigung spätestens zum 31. Dezember 1998 zu erfolgen.
+Großveranlagungen, die zum 1. Jänner 1995 die Höhe von 30 vH überschritten haben und bei denen eine Überschreitung dieser Grenze auch noch zum 31. Dezember 1998 besteht, können unter den in sublit. aa bis dd genannten Voraussetzungen vertraglich weiterlaufen.
+  - e) Großveranlagungen, die zum 31. Dezember 1998 die Hundertsätze von 25 vH bzw. 20 vH überschreiten, sind unbeschadet der lit. d bis zum 31. Dezember 2001 auf diese Hundertsätze rückzuführen. Innerhalb des Zeitraums zwischen dem 1. Jänner 1999 und dem 31. Dezember 2001 ist eine betragsmäßige Erhöhung jedoch unzulässig.
+  - f) Für Kreditinstitute, deren anrechenbare Eigenmittel zum 31. Dezember 1998 den Betrag von 95 Millionen Schilling nicht überschreiten, gilt: Die Fristen gemäß den lit. c und e verlängern sich bis zum 31. Dezember 2003 bzw. 31. Dezember 2006.
+  - g) Vor dem 1. Jänner 2002 eingeräumte Großveranlagungen, die durch Pfandbriefe und Kommunalschuldverschreibungen nach den Bestimmungen des Pfandbriefgesetzes und des Hypothekenbankgesetzes refinanziert sind und zum Zwecke der Wertpapierdeckung dienen, können mit 50 vH gewichtet werden.
 - 22. (zu § 29 Abs. 1 und 2)
 Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Beteiligungen, die die geforderten Grenzen überschreiten, dürfen nicht mehr vergrößert werden, außer die Vergrößerung wird gemäß § 29 Abs. 4 durch Eigenmittel abgedeckt; sie sind bis längstens zum 31. Dezember 2002 an die Grenzen des § 29 Abs. 1 und 2 anzupassen.
 - 22a. (zu § 30 Abs. 1):
@@ -2130,8 +2138,7 @@ Kunden, die bestehende Konten auf fremde Rechnung betreiben, haben diesen Umstan
 § 42 Abs. 7 tritt mit 1. Jänner 1995 in Kraft.
 - 25a. (zu § 44 Abs. 3 bis 6)
 § 44 Abs. 3 bis 6 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1995 beginnen.
-- 26. (zu § 43, Anlage 1)
-Anlage 1 zu § 43 ist letztmals auf Geschäftsjahre anzuwenden, die vor dem 31. Dezember 1995 enden.
+(Anm.: Z 26 aufgehoben durch BGBl. Nr. 753/1996)
 - 27. (zu § 43, Anlage 2)
 Anlage 2 zu § 43 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1994 enden.
 - 28. (zu den §§ 45 bis 56, 58 und 59)
