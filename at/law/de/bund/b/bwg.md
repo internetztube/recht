@@ -385,8 +385,8 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 **Wertpapierfirmen aus Mitgliedstaaten in Österreich**
 § 9a. (1) Wertpapierdienstleistungen gemäß Art. 1 Z 1 der Richtlinie 93/22/EWG und die im Abschnitt C des Anhanges zur Richtlinie 93/22/EWG angeführten Nebendienstleistungen dürfen nach Maßgabe von § 9 Abs. 2 bis 6 von einer in einem Mitgliedstaat zugelassenen Wertpapierfirma, die ihren Sitz in dem betreffenden Mitgliedstaat hat, in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit ihre Zulassung sie dazu berechtigt.
 (2) Soweit Wertpapierfirmen gemäß Abs. 1 tätig werden, ist § 15 anzuwenden.
-(3) Wertpapierfirmen, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 33 bis 41, 74 und 94, die §§ 10 bis 18 WAG sowie die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
-(4) Wertpapierfirmen, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 33 bis 41 und 94 dieses Bundesgesetzes, die §§ 10 bis 18 WAG sowie die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
+(3) Wertpapierfirmen, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 33 bis 41, 44 Abs. 5a und 6, 74, 93 Abs. 8a und 94 sowie die §§ 10 bis 18 WAG und die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
+(4) Wertpapierfirmen, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 33 bis 41, 93 Abs. 8a und 94 dieses Bundesgesetzes, die §§ 10 bis 18 WAG sowie die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40020564","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -1361,18 +1361,18 @@ Nicht in die Berechnungen gemäß Z 1 bis 6 sind jene Devisenpositionen einzubez
 auch nach einem vom Kreditinstitut gewählten Modell, das potenzielle Risikobeträge (“values at risk”) ermittelt, berechnen, sofern stetig so verfahren wird und die Berechnung täglich erfolgt.
 (2) Das Eigenmittelerfordernis gemäß Modell entspricht dem höheren Wert gemäß Z 1 und 2 erhöht um einen Zuschlag für das spezifische Positionsrisiko:
 - 1. potenzieller Risikobetrag des Vortages;
-- 2. arithmetisches Mittel der täglichen potenziellen Risikobeträge der letzten 60 Geschäftstage, multipliziert mit einem Faktor, der den Wert 5 nicht überschreiten kann und vom Bundesminister für Finanzen für jedes Kreditinstitut mit mindestens drei festzulegen ist; bei der Festlegung des Faktors hat der Bundesminister für Finanzen die Ergebnisse der Rückvergleiche des vom Kreditinstitut gewählten Modells sowie den Grad der Erfüllung der Voraussetzungen gemäß Abs. 3 Z 1 bis 4 zu berücksichtigen.
+- 2. arithmetisches Mittel der täglichen potenziellen Risikobeträge der letzten 60 Geschäftstage, multipliziert mit einem Faktor, der den Wert 5 nicht überschreiten kann und von der FMA für jedes Kreditinstitut mit mindestens drei festzulegen ist; bei der Festlegung des Faktors hat die FMA die Ergebnisse der Rückvergleiche des vom Kreditinstitut gewählten Modells sowie den Grad der Erfüllung der Voraussetzungen gemäß Abs. 3 Z 1 bis 4 zu berücksichtigen.
 Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind die jeweils errechneten Eigenmittel zu summieren.
-(3) Die Berechnung des Eigenmittelerfordernisses nach einem vom Kreditinstitut gewählten Modell bedarf der besonderen Bewilligung des Bundesministers für Finanzen. Beabsichtigt ein Kreditinstitut ein solches Modell einzusetzen, so hat es über ein Gutachten eines unabhängigen Sachverständigen zu verfügen, das über die Marktanforderungen, deren Abbildung in der Modellstruktur und die Anforderungen gemäß Abs. 5 Z 2 und 3 befindet. Der Bundesminister für Finanzen hat im Verfahren eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Voraussetzungen gemäß Z 1 bis 4, über die Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen und über die Höhe des Faktors gemäß Abs. 2 Z 2 einzuholen. Die Bewilligung ist zu erteilen, wenn
+(3) Die Berechnung des Eigenmittelerfordernisses nach einem vom Kreditinstitut gewählten Modell bedarf der besonderen Bewilligung der FMA. Beabsichtigt ein Kreditinstitut ein solches Modell einzusetzen, so hat es über ein Gutachten eines unabhängigen Sachverständigen zu verfügen, das über die Marktanforderungen, deren Abbildung in der Modellstruktur und die Anforderungen gemäß Abs. 5 Z 2 und 3 befindet. Die FMA hat im Verfahren eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Voraussetzungen gemäß Z 1 bis 4, über die Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen und über die Höhe des Faktors gemäß Abs. 2 Z 2 einzuholen. Die Bewilligung ist zu erteilen, wenn
 - 1. das Modell ordnungsgemäß in das Risikoerfassungssystem des Kreditinstitutes eingebunden ist,
 - 2. die Anforderungen des Abs. 5 Z 1 bis 3 erfüllt sind,
 - 3. das Kreditinstitut über Personen verfügt, die in den Organisationsbereichen Handel, Risikokontrolle, interne Revision und Back Office ausreichende Kenntnisse über das Modell und dessen Anwendung besitzen, und
 - 4. sich die Prognosegüte des Modells nachweislich durch Rückvergleiche bestätigt hat.
-(4) Ist das Kreditinstitut oder das übergeordnete Kreditinstitut in mehreren Staaten über Zweigstellen oder über gruppenangehörige Institute in maßgeblichem Umfang tätig, so hat der Bundesminister für Finanzen die zuständigen Behörden über die beabsichtigte Anwendung des vom Kreditinstitut gewählten Modells zu unterrichten und bei Bedarf mit diesen Behörden zusammenzuarbeiten. Verwenden Institute der Kreditinstitutsgruppe in Konsolidierung der Positionen des Abs. 1 Modelle, die von einer zuständigen Behörde oder einer Behörde eines Drittlandes, das im Basler Ausschuß für Bankenaufsicht vertreten ist, bewilligt wurden, so kann der Bundesminister für Finanzen die Prüfung dieser Modelle auf die Einbindung in die Kreditinstitutsgruppe beschränken. Er hat hierzu ein Gutachten der Oesterreichische Nationalbank einzuholen. Bestehen Zweifel an der ordnungsgemäßen Risikoerfassung, kommt das Verfahren gemäß Abs. 3 zur Anwendung.
-(5) Der Bundesminister für Finanzen hat durch Verordnung diejenigen Kriterien gemäß Z 1 bis 8 festzulegen, die eine ordnungsgemäße Risikoerfassung durch ein vom Kreditinstitut gewähltes Modell gewährleisten. Die ordnungsgemäße Risikoerfassung ist jedenfalls als gewährleistet anzusehen, wenn diese Kriterien den Verpflichtungen der Republik Österreich aus dem Beitritt zur Europäischen Union entsprechen, und diese Verpflichtungen ausreichend bestimmt sind. Sind diese Verpflichtungen nicht ausreichend bestimmt, so gilt die ordnungsgemäße Risikoerfassung dann als gewährleistet, wenn die Kriterien dem Stand der internationalen Rechtsentwicklung hinsichtlich der Erfassung von Bankgeschäftsrisiken entsprechen. Die Kriterien haben zu umfassen:
+(4) Ist das Kreditinstitut oder das übergeordnete Kreditinstitut in mehreren Staaten über Zweigstellen oder über gruppenangehörige Institute in maßgeblichem Umfang tätig, so hat die FMA die zuständigen Behörden über die beabsichtigte Anwendung des vom Kreditinstitut gewählten Modells zu unterrichten und bei Bedarf mit diesen Behörden zusammenzuarbeiten. Verwenden Institute der Kreditinstitutsgruppe in Konsolidierung der Positionen des Abs. 1 Modelle, die von einer zuständigen Behörde oder einer Behörde eines Drittlandes, das im Basler Ausschuß für Bankenaufsicht vertreten ist, bewilligt wurden, so kann die FMA die Prüfung dieser Modelle auf die Einbindung in die Kreditinstitutsgruppe beschränken. Die FMA hat hierzu ein Gutachten der Oesterreichische Nationalbank einzuholen. Bestehen Zweifel an der ordnungsgemäßen Risikoerfassung, kommt das Verfahren gemäß Abs. 3 zur Anwendung.
+(5) Die FMA hat durch Verordnung diejenigen Kriterien gemäß Z 1 bis 8 festzulegen, die eine ordnungsgemäße Risikoerfassung durch ein vom Kreditinstitut gewähltes Modell gewährleisten. Die ordnungsgemäße Risikoerfassung ist jedenfalls als gewährleistet anzusehen, wenn diese Kriterien den Verpflichtungen der Republik Österreich aus dem Beitritt zur Europäischen Union entsprechen, und diese Verpflichtungen ausreichend bestimmt sind. Sind diese Verpflichtungen nicht ausreichend bestimmt, so gilt die ordnungsgemäße Risikoerfassung dann als gewährleistet, wenn die Kriterien dem Stand der internationalen Rechtsentwicklung hinsichtlich der Erfassung von Bankgeschäftsrisiken entsprechen. Die Kriterien haben zu umfassen:
 - 1. Qualitative Standards, wie insbesondere
   - a) die Organisation und die Festlegung der Aufgabenbereiche einer vom Handel unabhängigen Risikokontrolle,
-  - b) die Durchführung von Krisentests und von Rückvergleichen und die Meldung von deren Ergebnissen an den Bundesminister für Finanzen und an die Oesterreichische Nationalbank,
+  - b) die Durchführung von Krisentests und von Rückvergleichen und die Meldung von deren Ergebnissen an die FMA und an die Oesterreichische Nationalbank,
   - c) die Einbindung der Geschäftsleitung in die Risikokontrolle,
   - d) die Abstimmung der Limits für die im Handel tätigen Personen und Organisationseinheiten,
   - e) die Einbindung des Modells in die Risikosteuerung des Kreditinstitutes,
@@ -1391,15 +1391,15 @@ Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind
 - 6. die Methoden der Kombination von Modellen und den Standardverfahren, sofern das Modell nicht alle Positionen des Abs. 1 abdeckt.
 - 7. die Kriterien zur Zulassung des Modells zur Berechnung des Eigenmittelerfordernisses für das spezifische Positionsrisiko;
 - 8. die Methode zur Festlegung des Zuschlags für das spezifische Positionsrisiko gemäß Abs. 2.
-(6) Kreditinstitute haben dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank
+(6) Kreditinstitute haben der FMA und der Oesterreichischen Nationalbank
 - 1. Änderungen im Modell, in den Modellannahmen und in den Geschäften, die in das Modell einbezogen werden, unverzüglich anzuzeigen und anzugeben, ob die Änderungen wesentlich sind;
 - 2. den Wegfall der Kriterien gemäß Abs. 5 Z 1 bis 3 unverzüglich anzuzeigen;
 - 3. alle drei Jahre eine Systembeschreibung des Modells zu übermitteln.
-(7) Der Bundesminister für Finanzen hat die Anwendung des Modells zu überwachen und dessen Bewilligung zu widerrufen, falls
-- 1. die Ergebnisse der vom Kreditinstitut durchgeführten Krisentests und Rückvergleiche trotz Festlegung des Multiplikators,
-- 2. eigene Überprüfungen oder
-- 3. Überprüfungen der Oesterreichischen Nationalbank
-eine ordnungsgemäße Erfassung der Risikopositionen nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Risikoerfassung kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann der Bundesminister für Finanzen eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
+(7) Die FMA hat die Anwendung des Modells zu überwachen und dessen Bewilligung zu widerrufen, falls
+- 1. die Ergebnisse der vom Kreditinstitut durchgeführten Krisentests und Rückvergleiche trotz Festlegung des Multiplikators oder
+- 2. eigene Ermittlungen oder
+- 3. Ergebnisse von Prüfungen, die die Oesterreichische Nationalbank im Auftrag der FMA durchgeführt hat,
+eine ordnungsgemäße Risikoerfassung nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Risikoerfassung kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann die FMA eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40020614","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -3322,3 +3322,38 @@ VII. JAHRESGEWINN/JAHRESVERLUST
 - 21. Gewinnvortrag/Verlustvortrag
 ---------------------------------------------------------------------
 VIII. BILANZGEWINN/BILANZVERLUST
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40020706","since":"2002-04-01"} -->
+
+Anlage zu § 73 Abs. 6
+Stammdatenblatt über grundlegende Daten von gemäß § 59 und § 59a vollkonsolidierungspflichtigen, ausländischen Kreditinstituten
+- - - -
+- Gesamtmeldung - Neueröffnung - Schließung - sonstige
+bzw. bzw. Änderung
+Kauf Verkauf
+Bankleitzahl übergeordnetes Kreditinstitut
+Wirksamkeitsbeginn
+Bankleitzahl / Firmenbuchnummer
+Banken-/Firmenname
+Rechtsform
+Anschrift: Sitz
+Straße
+Postfach
+Postleitzahl
+Ort
+Land
+Telefonnummer
+Telefax
+E-mail-Adresse
+Internet-Homepage-Adresse
+SWIFT-Adresse
+Ö-NACE-Code
+Mitarbeiterzahl
+____________________________________________________________________
+Familienname, Vorname, Titel, Funktion
+Geburtsdatum
+____________________________________________________________________
+Organe
+____________________________________________________________________
+____________________________________________________________________
