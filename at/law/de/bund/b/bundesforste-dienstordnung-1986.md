@@ -61,8 +61,8 @@ in besonders begründeten Ausnahmefällen abgesehen werden. (BGBl. Nr. 169/1972,
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12107142","since":"1993-07-01"} -->
 
-Übernahme von Betrieben durch die Österreichischen Bundesforste
-§ 5. Wird ein Betrieb in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen, so sind die von diesem Betrieb übernommenen Bediensteten, sofern sie in einem der in der Anlage A angeführten Dienstzweige verwendet werden sollen und nicht § 70 Abs. 2 anzuwenden ist, vom Zeitpunkt der Übernahme an so zu behandeln, als ob sie schon während der Zeit des früheren Dienstverhältnisses Bedienstete der Österreichischen Bundesforste nach diesem Bundesgesetz gewesen wären.
+**Übernahme von Betrieben durch die Österreichischen Bundesforste**
+§ 5. Wird ein Betrieb in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen, so sind die von diesem Betrieb übernommenen Bediensteten, sofern sie in einem der in der Anlage A angeführten Dienstzweige verwendet werden sollen und nicht § 70 Abs. 4 anzuwenden ist, vom Zeitpunkt der Übernahme an so zu behandeln, als ob sie schon während der Zeit des früheren Dienstverhältnisses Bedienstete der Österreichischen Bundesforste nach diesem Bundesgesetz gewesen wären.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12102075","since":"1986-06-12"} -->
@@ -963,10 +963,12 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12107143","since":"1993-07-01"} -->
 
-ABSCHNITT VI
-SONDERVERTRÄGE
+**ABSCHNITT VI**
+**SONDERVERTRÄGE**
 § 70. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
-(2) Wird ein Betrieb in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen, so sind auf Verlangen der Bediensteten, die von diesem Betrieb für eine Verwendung in einem der in der Anlage angeführten Dienstzweige übernommen werden sollen, die im Zeitpunkt der Übernahme bestehenden Dienstverträge weiter anzuwenden.
+(2) Der Bundeskanzler kann im Einvernehmen mit dem Bundesminister für Finanzen bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen eine generelle Genehmigung erteilt werden.
+(3) Bei Bedarf kann in den Richtlinien nach Abs. 2 auch bestimmt werden, daß der Abschluß solcher Sonderverträge nur mit Inhabern bestimmter, in den Richtlinien angeführter Arten von Arbeitsplätzen zulässig ist.
+(4) Wird ein Betrieb in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen, so sind auf Verlangen der Bediensteten, die von diesem Betrieb für eine Verwendung in einem der in der Anlage angeführten Dienstzweige übernommen werden sollen, die im Zeitpunkt der Übernahme bestehenden Dienstverträge weiter anzuwenden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12102141","since":"1986-06-12"} -->
