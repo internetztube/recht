@@ -555,7 +555,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - c) für die bei der Versicherungsanstalt des österreichischen Bergbaues Beschäftigten;
   - d) für die Bezieher einer Rente aus einer Pensionsversicherung, wenn die Rente durch die Versicherungsanstalt des österreichischen Bergbaues ausgezahlt wird;
   - e) für Personen, die unmittelbar vor Antritt des ordentlichen oder außerordentlichen Präsenzdienstes die Voraussetzungen der lit. a, b oder c erfüllt hatten;
-  - f) für Bezieher einer Sonderunterstützung gemäß § 1 Abs. 1 oder Art. V Abs. 7 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996.
+  - f) für Bezieher einer Sonderunterstützung gemäß § 1 Abs. 1 oder Art. V Abs. 7 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996;
+  - g) für Beschäftigte jener Betriebe, für deren Beschäftigte die Betriebskrankenkasse Pengg am 31. Dezember 2001 die Pflichtversicherung in der Krankenversicherung durchgeführt hat.
 (2) Wird ein Dienstnehmer in demselben Beschäftigungsverhältnis vorübergehend, jedoch nicht länger als drei Monate, in einer Art beschäftigt, die die Zugehörigkeit zu einem anderen Versicherungsträger begründen würde, so bleibt die Zuständigkeit des bisherigen Versicherungsträgers auch für die Dauer der vorübergehenden Beschäftigung unberührt.
 (3) Ist eine Betriebskrankenkasse gemäß Abs. 1 Z. 3 lit. b oder Abs. 4 zuständig und verlegt der Pensionsbezieher oder derjenige, dem eine Leistung der beruflichen Ausbildung gewährt wird, in der Folge seinen Wohnsitz, so geht auf seinen Antrag die sachliche Zuständigkeit zur Durchführung der Krankenversicherung auf die örtlich in Betracht kommende Gebietskrankenkasse mit dem der Antragstellung folgenden Monatsersten über.
 (4) Für Personen, denen Leistungen der beruflichen Ausbildung gewährt werden (§ 4 Abs. 1 Z. 8), bleibt für die Dauer dieser Ausbildung jener Träger der Krankenversicherung sachlich zuständig, der die der Ausbildung zuletzt vorangegangene Krankenversicherung durchgeführt hat.
@@ -2061,7 +2062,7 @@ Für jedes Mitglied ist gleichzeitig ein(e) Stellvertreter(in) zu entsenden.
 <!-- {"label":"§ 108g","id":"NOR40034216","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
 
 **Anpassung der Renten aus der Unfallversicherung**
-§ 108g. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind die Renten aus der Unfallversicherung mit dem Anpassungsfaktor zu vervielfachen; soweit Renten nicht nach festen Beträgen bemessen sind, gilt dies jedoch nur dann, wenn der Versicherungsfall vor dem 1. Jänner des vorangegangenen Jahres eingetreten ist, und zwar mit der Maßgabe, daß die erstmalige Anpassung, sofern der Versicherungsfall im zweiten Halbjahr eingetreten ist, mit dem um 0,5 erhöhten halben Anpassungsfaktor vorzunehmen ist.
+§ 108g. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind die Renten aus der Unfallversicherung, soweit der Versicherungsfall vor diesem Zeitpunkt eingetreten ist, mit dem Anpassungsfaktor zu vervielfachen.
 (2) Der Anpassung nach Abs. 1 ist die Rente zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Rentenbestandteile.
 (3) Zu der nach Abs. 1 und 2 gebührenden Rente treten die Kinderzuschüsse nach den hiefür geltenden Vorschriften.
 (4) Die Bestimmungen der Abs. 1 und 2 gelten entsprechend auch für andere Geldleistungen aus der Unfallversicherung, deren Höhe sich nach der Bemessungsgrundlage (nach dem Jahresarbeitsverdienst) bemißt.
@@ -2972,15 +2973,17 @@ An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden 
 
 **Bemessungsgrundlage für die Geldleistungen; Allgemeines.**
 § 178. (1) Bei der Ermittlung der Bemessungsgrundlage nach den §§ 179 bis 182 sind alle Dienstverhältnisse, Erwerbstätigkeiten und sonstigen Tätigkeiten, sofern sie in die Unfallversicherung nach diesem Bundesgesetz oder nach dem Bauern-Sozialversicherungsgesetz einbezogen sind, zu berücksichtigen, auch wenn sie nebeneinander ausgeübt werden.
-(2) Die Bemessungsgrundlage beträgt jährlich höchstens das 360fache der täglichen Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1) zuzüglich allfälliger nach § 179 zu berücksichtigender Sonderzahlungen.
+(2) Die Bemessungsgrundlage beträgt jährlich höchstens das 360fache der im letzten Kalenderjahr vor dem Eintritt des Versicherungsfalles geltenden täglichen Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1) zuzüglich allfälliger nach § 179 zu berücksichtigender Sonderzahlungen bis zum 60fachen dieser täglichen Höchstbeitragsgrundlage (§ 54 Abs. 1).
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR40034247","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
 
 **Bemessungsgrundlage unter Berücksichtigung der Beitragsgrundlagen.**
-§ 179. (1) In der Unfallversicherung ist Bemessungsgrundlage, soweit sie nicht nach § 181 zu ermitteln ist, die Summe der allgemeinen Beitragsgrundlagen im letzten Jahr vor dem Eintritt des Versicherungsfalles. Dieser Summe sind die im letzten Jahr vor dem Eintritt des Versicherungsfalles angefallenen Sonderzahlungen bis zu dem sich aus § 54 Abs. 1 ergebenden Höchstbetrag zuzuschlagen, soweit für sie Sonderbeiträge fällig geworden sind. Diese Bestimmungen sind auf die gemäß § 7 Z. 3 lit. b in der Unfallversicherung Teilversicherten so anzuwenden, als ob für sie Beiträge zur Unfallversicherung wie für Vollversicherte zu entrichten wären.
-(2) Hat die Versicherung noch nicht ein Jahr, aber mindestens sechs Wochen gedauert, so ist Bemessungsgrundlage der Betrag, der sich bei entsprechender Anwendung des Abs. 1 ergeben würde, wenn die Versicherung durch ein volles Jahr bestanden hätte.
-(3) Hat die Versicherung noch nicht sechs Wochen gedauert, so ist die Bemessungsgrundlage auf Grund der Beitragsgrundlagen zu errechnen, die für Versicherte derselben Art mit ähnlicher Ausbildung in derselben Gegend zutreffen.
+§ 179. (1) In der Unfallversicherung ist Bemessungsgrundlage, soweit sie nicht nach § 181 zu ermitteln ist, die Summe der allgemeinen Beitragsgrundlagen im letzten Kalenderjahr vor dem Eintritt des Versicherungsfalles. Dieser Summe sind die im letzten Kalenderjahr vor dem Eintritt des Versicherungsfalles angefallenen Sonderzahlungen hinzuzurechnen, soweit von diesen Sonderbeiträge fällig geworden sind. Diese Bestimmungen sind auf die gemäß § 7 Z. 3 lit. b in der Unfallversicherung Teilversicherten so anzuwenden, als ob für sie Beiträge zur Unfallversicherung wie für Vollversicherte zu entrichten wären.
+(2) Hat die Versicherung im letzten Kalenderjahr vor dem Eintritt des Versicherungsfalles mindestens sechs Wochen gedauert, so ist Bemessungsgrundlage jener Betrag, der sich bei Anwendung des Abs. 1 ergeben würde, wenn die Versicherung während des gesamten letzten Kalenderjahres vor dem Eintritt des Versicherungsfalles bestanden hätte.
+(3) Kann Abs. 2 nicht angewendet werden, aber hat die Versicherung vor dem Eintritt des Versicherungsfalles insgesamt mindestens sechs Wochen gedauert, so ist Bemessungsgrundlage jener Betrag, der sich ergeben würde, wenn die Versicherung während des gesamten Kalenderjahres des Eintrittes des Versicherungsfalles bestanden hätte.
+(4) Hat die Versicherung vor dem Eintritt des Versicherungsfalles insgesamt kürzer als sechs Wochen gedauert, so ist die Bemessungsgrundlage auf Grund jener Beitragsgrundlagen zu errechnen, die für Versicherte derselben Art mit ähnlicher Ausbildung in derselben Gegend zutreffen.
+(5) Die nach den Abs. 1 bis 4 ermittelte Bemessungsgrundlage ist mit dem Anpassungsfaktor des Kalenderjahres des Eintrittes des Versicherungsfalles zu vervielfachen.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12093667","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -6315,17 +6318,11 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 ## § 447b
 <!-- {"label":"§ 447b","id":"NOR40034313","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
 
-**Zuschüsse aus dem Ausgleichsfonds**
-§ 447b. (1) Den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) gebühren nach Maßgabe der Abs. 2 bis 7 für ein Geschäftsjahr Zuschüsse aus dem Ausgleichsfonds, wenn in diesem Geschäftsjahr die durchschnittliche Beitragseinnahme je Pflichtversicherten die Ausgleichsgrenze (Abs. 2) nicht erreicht.
-(2) Ausgleichsgrenze ist der Durchschnitt aller Beitragseinnahmen je Pflichtversicherten, die im Rechnungsabschluß des betreffenden Geschäftsjahres bei allen beitragspflichtigen Krankenversicherungsträgern nachgewiesen sind.
-(3) Bei der Ermittlung der durchschnittlichen Beitragseinnahme je Pflichtversicherten gemäß Abs. 1 und Abs. 2 ist der sich aus der monatlichen Zählung der Pflichtversicherten ergebende Jahresdurchschnitt heranzuziehen.
-(4) In den Fällen des Abs. 1 gebührt der Zuschuß – unbeschadet der Bestimmungen der Abs. 5 und 7 – in der Höhe des Betrages, der sich durch Vervielfachung des Unterschiedsbetrages zwischen der Ausgleichsgrenze und der durchschnittlichen Beitragseinnahme je Pflichtversicherten des in Betracht kommenden Krankenversicherungsträgers mit der Zahl der bei diesem im Jahresdurchschnitt pflichtversicherten Personen ergibt.
-(5) Der Zuschuß gebührt für ein Geschäftsjahr höchstens in dem Ausmaß, das erforderlich ist, um die bei dem Krankenversicherungsträger am Ende des Geschäftsjahres vorhandenen liquiden Mittel auf ein Zwölftel der Jahresaufwendungen dieses Versicherungsträgers zu erhöhen. Er gebührt überdies höchstens im Ausmaß des Betrages, um den bei dem in Betracht kommenden Krankenversicherungsträger 101 v. H. der Aufwendungen des betreffenden Geschäftsjahres die Einnahmen – ausgenommen allfällige Zuschüsse und Zuwendungen aus dem Ausgleichsfonds – übersteigen.
-(6) Als liquide Mittel im Sinne des Abs. 5 gelten die Barbestände zuzüglich der Einlagen bei Geldinstituten und der Bilanzwert der Wertpapiere abzüglich der noch nicht abgeführten, für fremde Rechnung eingehobenen Beiträge sowie der am Ende des Geschäftsjahres buchmäßig fälligen unberichtigten Versicherungsleistungen und sonstigen Verbindlichkeiten.
-(7) Die sich aus der Anwendung der Abs. 4 und 5 für ein Geschäftsjahr ergebenden Zuschüsse dürfen zusammen 20 vH der am Ende dieses Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds der Krankenversicherungsträger nicht überschreiten und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen.
-(8) Darüber hinaus gebührt Gebietskrankenkassen, die gemäß § 23 Abs. 6 zum Betrieb einer Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, verpflichtet sind, ein Zuschuß, um diese erhöhte Belastung ganz oder teilweise zu decken.
-(9) Der Hauptverband hat die gemäß Abs. 1 bzw. Abs. 8 gebührenden Zuschüsse nach Vorliegen der zu ihrer Ermittlung notwendigen Unterlagen den in Betracht kommenden Krankenversicherungsträgern zu überweisen.
-(10) Erreichen die liquiden Mittel nach Abs. 6 bei einem der beitragspflichtigen Krankenversicherungsträger am Ende eines Geschäftsjahres nicht ein Zwölftel der Jahresaufwendungen, so hat dieser Krankenversicherungsträger Anspruch auf einen Zuschuss in der Höhe von 30% der Beiträge nach § 447a Abs. 3.
+**Strukturausgleich**
+§ 447b. (1) Zum Ausgleich von Strukturnachteilen gebühren den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) nach Maßgabe der Abs. 2 bis 5 für ein Geschäftsjahr Strukturausgleichs-Zuschüsse aus dem Ausgleichsfonds.
+(2) Für die Beurteilung, ob Strukturnachteile bestehen, sind insbesondere die Beitragseinnahmen je pflichtversicherter Person, der Aufwand für beitragsfrei anspruchsberechtigte Angehörige, die Beiträge zur Krankenanstaltenfinanzierung je pflichtversicherter Person, der Aufwand für PensionsbezieherInnen, die Belastung durch den Betrieb einer allgemeinen Krankenanstalt und ein Großstadtfaktor sowie die Kassenlage, jeweils im betreffenden Geschäftsjahr, zu berücksichtigen. Das Nähere ist durch Richtlinien des Hauptverbandes festzulegen. Diese Richtlinien bedürfen zu ihrer Wirksamkeit der Zustimmung des Verwaltungsrates und der Genehmigung durch den Bundesminister für soziale Sicherheit und Generationen. Sie sind im Internet zu verlautbaren.
+(3) Die Strukturausgleichs-Zuschüsse sind entsprechend den Strukturnachteilen nach Maßgabe der vorhandenen Mittel verhältnismäßig aufzuteilen.
+(4) Der Hauptverband hat die Strukturausgleichs-Zuschüsse nach Vorliegen der zu ihrer Ermittlung notwendigen Unterlagen den in Betracht kommenden Krankenversicherungsträgern bis zum 1. Oktober des Folgegeschäftsjahres zu überweisen.
 
 ## § 447c
 <!-- {"label":"§ 447c","id":"NOR40034314","since":"2003-01-01"} -->
@@ -6344,30 +6341,6 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (4) Über den Antrag entscheidet die Geschäftsführung mit Zustimmung des Verwaltungsrates (§ 442a Abs. 3). Die Entscheidung der Geschäftsführung für innerhalb eines Kalenderjahres eingelangte Anträge ist bis spätestens 30. Juni des folgenden Kalenderjahres dem Bundesminister für soziale Sicherheit und Generationen zur Genehmigung vorzulegen.
 (5) Auf die Gewährung einer Zuwendung besteht kein Rechtsanspruch.
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 6/1968)
-
-## § 447d
-<!-- {"label":"§ 447d","id":"NOR12094014","since":"1996-05-01"} -->
-
-**Darlehen aus dem Ausgleichsfonds**
-§ 447d. (1) Aus den Mitteln des Ausgleichsfonds können den beitragspflichtigen Krankenversicherungsträgern auch Darlehen gewährt werden. Die Bestimmungen des § 447c Abs. 3 bis 5 gelten entsprechend.
-(2) Darüber hinaus können aus den Mitteln des Augleichsfonds den beitragspflichtigen Krankenversicherungsträgern kurzfristige Darlehen zur (teilweisen) Behebung einer ungünstigen Kassenlage gewährt werden. Auf die Gewährung eines solchen Darlehens besteht kein Rechtsanspruch.
-
-## § 447e
-<!-- {"label":"§ 447e","id":"NOR12094015","since":"1983-01-01"} -->
-
-**Zweckzuschüsse aus dem Ausgleichsfonds**
-§ 447e. (1) Um die Errichtung oder Erweiterung der im § 447c Abs. 1 lit. d genannten Einrichtungen zu erleichtern, sind aus dem Ausgleichsfonds Zweckzuschüsse zu leisten. Die Höhe der Zweckzuschüsse beträgt jeweils 25 v. H. des notwendigen Aufwandes für die Errichtung oder Erweiterung dieser Einrichtungen. Darüber hinausgehende Zweckzuschüsse können unter Bedachtnahme auf die Vermögenslage des in Betracht kommenden Krankenversicherungsträgers gewährt werden. Die Leistung von Zweckzuschüssen schließt die Gewährung von Zuwendungen nach § 447c Abs. 1 lit. d nicht aus.
-(2) Zu den Gesamtkosten (Abs. 1) zählen die Bau- und Baunebenkosten (ausgenommen Liegenschaftskosten) und die Kosten für das medizinische und das nichtmedizinische Mobiliar.
-(3) Die Zweckzuschüsse sind von den beitragspflichtigen Krankenversicherungsträgern beim Hauptverband zu beantragen. Dem Antrag sind alle zur Beurteilung erforderlichen Unterlagen anzuschließen. Insbesondere sind vorzulegen:
-- a) Baubescheide, Baubeschreibungen, Baupläne;
-- b) eine gegliederte Darstellung der Gesamtkosten auf Grund von Kostenvoranschlägen oder Rechnungen;
-- c) Nachweise darüber, daß bei der Ermittlung der Gesamtkosten die „Richtlinien über die Vergebung von Leistungen durch Sozialversicherungsträger und den Hauptverband“ eingehalten wurden;
-- d) Nachweise darüber, daß die in den §§ 23 Abs. 6 und 339 geforderten Voraussetzungen für die Errichtung oder Erweiterung der dort genannten Einrichtungen erfüllt sind.
-(4) Der Zweckzuschuß wird in Teilbeträgen ausgezahlt. Der erste Teilbetrag ist frühestens nach Inangriffnahme der Errichtungs- oder Erweiterungsarbeiten fällig. Die weiteren Beträge sind nach Maßgabe des Fortschrittes der Errichtungs- oder Erweiterungsarbeiten anzuweisen.
-(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 647/1982)
-(6) Die sich aus der Anwendung des Abs. 1 für ein Geschäftsjahr ergebenden Zweckzuschüsse dürfen zusammen höchstens 60 v. H. der am Ende des vorangegangenen Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds betragen. Wird diese Grenze überschritten, so sind die Zweckzuschüsse innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
-(7) Nach Vollendung des Vorhabens ist ohne Verzug, längstens jedoch ein Jahr nach Erteilung der Benützungsbewilligung, eine Endabrechnung über die Gesamtkosten vorzulegen.
-(8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
 
 ## § 447f
 <!-- {"label":"§ 447f","id":"NOR40034319","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
