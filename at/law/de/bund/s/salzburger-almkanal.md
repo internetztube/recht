@@ -1,0 +1,295 @@
+---
+title: "Salzburger Almkanal"
+short: "Salzburger Almkanal"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 420/1937"
+source_id: "10010225"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Salzburger Almkanal
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12129522","since":"1937-12-20"} -->
+
+**Gegenstand.**
+§ 1. Die Erhaltung des Salzburger Almkanals ist nach Maßgabe der folgenden Bestimmungen Pflicht der daran Beteiligten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12129523","since":"1937-12-20"} -->
+
+**Umfang des Salzburger Almkanals.**
+§ 2. Der Salzburger Almkanal umfaßt:
+- a) das Wehr im Hangenden Stein nebst den zugehörigen Einlauf- und sonstigen Vorrichtungen sowie die oberste Kanalstrecke bis zur Paßbrücke (einschließlich) im Zuge der Berchtesgadener Bundesstraße,
+- b) den Almhauptkanal von der Paßbrücke bis zum Teilungswerk (einschließlich) in Sinnhub unterhalb der ehemaligen Kunstwollfabrik Gschnitzer-Gessele,
+- c) den Stiftsarm von seiner Abzweigung vom Almhauptkanal bei der rechtsufrigen Wand des Werkseinlaufes zum Elektrizitätswerk Stieglbrauerei bis zur Salzach und den Nonntalarm bis zum Hellbrunner Bach,
+- d) den Neutorarm von der unteren Grenze des Almhauptkanals bis zur Salzach,
+- e) den Müllnerarm von der unteren Grenze des Almhauptkanals bis zur Salzach und den Kreuzbrücklbach bis zur Glan.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12129524","since":"1937-12-20"} -->
+
+**Träger der Erhaltung.**
+§ 3. Träger der Erhaltung sind:
+  - 1. a) für das Wehr im Hangenden Stein, die zugehörigen Einlauf- und sonstigen Vorrichtungen sowie die oberste Kanalstrecke bis zur Paßbrücke,
+  - b) für den Almhauptkanal,
+  - c) für den Müllnerarm und den Kreuzbrücklbach:
+die Wasserwerksgenossenschaft Almhauptkanal;
+- 2. für den Stiftsarm und den Nonntalarm:
+die Wasserwerksgenossenschaft Stiftsarm;
+- 3. für den Neutorarm:
+die Stadtgemeinde Salzburg.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12129525","since":"1937-12-20"} -->
+
+**Wasserwerksgenossenschaften.**
+§ 4. (1) Auf die im § 3 genannten und die gemäß § 5 in Hinkunft errichteten Wasserwerksgenossenschaften finden die Bestimmungen des Bundesgesetzes, betreffend das Wasserrecht, B. G. Bl. II, Nr. 316/1934, über die Wasserwerksgenossenschaften soweit Anwendung, als nicht das vorliegende Gesetz besondere Bestimmungen über diese Wasserwerksgenossenschaften enthält.
+(2) Den einzelnen Wasserwerksgenossenschaften gehören als Mitglieder die in der betreffenden Teilstrecke (§ 3) jeweils Nutzungsberechtigten, der Wasserwerksgenossenschaft Almhauptkanal überdies noch die Wasserwerksgenossenschaft Stiftsarm und die Stadtgemeinde Salzburg als Mitglieder an.
+(3) Nutzungsberechtigte im Sinne des Absatzes 2 sind die Inhaber von Wasserrechten zur Ausnützung der motorischen Kraft des Wassers oder zu einer Wasserentnahme von wenigsten ½ l/sek. und die Eigentümer von Teichanlagen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12129526","since":"1937-12-20"} -->
+
+**Veränderungen.**
+§ 5. (1) Treten Veränderungen hinsichtlich des Almkanalnetzes, der Träger der Erhaltung oder der Nutzungen in einem Maße ein, welches auch eine Änderung der im § 2 getroffenen Einteilung notwendig macht, so ist der Bundesminister für Land- und Forstwirtschaft ermächtigt, die erforderlichen Verfügungen durch Verordnung zu erlassen.
+(2) In allen anderen Fällen von Veränderungen hat die Wasserrechtsbehörde die hiedurch notwendig werdenden Verfügungen nach zweckmäßigen und billigen Rücksichten durch Bescheid zu treffen. Sie kann hiebei insbesondere eine Wasserwerksgenossenschaft neu bilden oder im Falle zwingender Notwendigkeit an Stelle einer bestehenden Wasserwerksgenossenschaft die einzelnen Nutzungsberechtigten unter Festsetzung des Verteilungsmaßstabes zum Träger der Erhaltung bestimmen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12129527","since":"1937-12-20"} -->
+
+**Pflichten der Träger der Erhaltung.**
+§ 6. (1) Die Träger der Erhaltung haben neben der laufenden Instandhaltung ihrer Teilstücke; unter welcher auch die Räumung und Wegschaffung des Aushubmaterials sowie die Auseisung verstanden wird, überdies die jeweils erforderliche Instandsetzung (Ausgestaltung) der Kanäle zu besorgen. Ziel der Instandsetzung ist insbesondere die Befestigung der Ufer und die Herstellung entsprechender Normalprofile. Die Wasserrechtsbehörde ist berechtigt, diesbezüglich durch Bescheid nähere Anordnungen zu treffen.
+(2) Für die Instandhaltungs- und Instandsetzungsarbeiten haben die Träger der Erhaltung alljährlich im Oktober ein Bauprogramm für das kommende Jahr nebst Kostenvoranschlag und Bedeckung zu verfassen und der Wasserrechtsbehörde unter gleichzeitiger Anführung der im abgelaufenen Jahre tatsächlich geleisteten Herstellungen mitzuteilen.
+(3) Der Wasserwerksgenossenschaft Almhauptkanal obliegt überdies die Betriebsleitung für den gesamten Almkanal, also insbesondere die Regelung der Wasserführung sowie die Aufsicht darüber, daß die sonstigen Verpflichteten (§§ 9 und 10) den ihnen nach diesem Gesetz obliegenden Aufgaben nachkommen.
+(4) Im Falle einer Zerstörung des Wehres im Hangenden Stein oder der unmittelbar anschließenden Kanalstrecke besteht die Verpflichtung zur Wiederherstellung nur insoweit nicht, als hiedurch die wirtschaftliche Leistungsfähigkeit der Genossenschaft überschritten würde.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12129528","since":"1937-12-20"} -->
+
+**Almmeister.**
+§ 7. (1) Zur Erfüllung aller ihr obliegenden Aufgaben hat die Wasserwerksgenossenschaft Almhauptkanal einen Almmeister und wenigstens einen Almmeisterstellvertreter zu bestellen. Diese müssen sachkundig und mit den örtlichen Verhältnissen hinreichend vertraut sein.
+(2) Der Almmeister und sein Stellvertreter sind von der Wasserrechtsbehörde auf die gewissenhafte Erfüllung ihrer Pflichten zu beeiden und dürfen ihr Amt erst zurücklegen, wenn ein Nachfolger bestellt und beeidet ist.
+(3) Die Wasserrechtsbehörde kann die Vornahme der Beeidigung verweigern, wenn gegen die hiefür Beantragten persönliche Bedenken vorliegen oder wenn ein Wechsel in der Person des bisherigen Almmeisters (Stellvertreters) aus öffentlichen Rücksichten untunlich ist.
+(4) Erscheint ein Weiterverbleiben des bisherigen Almmeisters (Stellvertreters) in seinem Amte aus triftigen Gründen nicht mehr möglich und weigert sich die Wasserwerksgenossenschaft Almhauptkanal, ihn zu entheben und einen anderen geeigneten Nachfolger zu bestellen, dann kann die Wasserrechtsbehörde die Enthebung selbst aussprechen und einen neuen Almmeister (Stellvertreter) auf Kosten der Genossenschaft berufen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12129529","since":"1937-12-20"} -->
+
+**Almkanalordnung.**
+§ 8. Die näheren Anordnungen über die Betriebsführung im Salzburger Almkanal, die Durchführung der notwendigen Erhaltungsarbeiten (Instandhaltung und Instandsetzung) sowie die Pflichten des Almmeisters (Stellvertreters) werden in einer Almkanalordnung getroffen, die vom Landeshauptmann im Verordnungswege erlassen wird.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12129536","since":"1937-12-20"} -->
+
+**Wasserverteilung.**
+§ 15. (1) Für die Verteilung der gegenwärtig zulässigen Höchstentnahme von 5,500 m3/sek. aus dem Niederalmfluß beim Wehr im Hangenden Stein wird folgender Maßstab, als derzeit zu Recht bestehend, kundgemacht:
+Es erhalten:
+- a) der Köckablaß 0,300 m3/sek.,
+- b) der Stiftsarm 1,252 m3/sek.,
+- c) der Nonntalarm (aus dem Stiftsarm 0,360 m3/sek.,
+- d) der Neutorarm 1,378 m3/sek.,
+- e) der Müllnerarm den verbleibenden Rest zuzüglich der Wassermenge, die über die Weiher von Leopoldskron, St. Peter und Villa Berta zugeleitet wird,
+- f) der Kreuzbrücklbach (aus dem Müllnerarm) 0,420 m3/sek.,
+- g) der Ganshofbach (aus dem Müllnerarm) 0,101 m3/sek.
+(2) Eine zeichnerische Darstellung der Wasserverteilung unter Berücksichtigung auch kleinerer Wasserabgaben ist als Anhang A angeschlossen.
+(3) In der Zeit zwischen dem 1. Dezember und 1. März erhält der Kreuzbrücklbach nur jene Menge, die über 5,080 m3/sek. dem Almhauptkanal zugebracht wird.
+(4) Sinkt die dem Almhauptkanal zugebrachte Wassermenge unter das erforderliche Maß von 5,500 m3/sek., beziehungsweise zwischen dem 1. Dezember und dem 1. März unter 5,080 m3/sek., so ist die dem Nonntalarme gebührende Wassermenge unverkürzt zu belassen, während im übrigen die Wasserverteilung verhältnismäßig zu verringern ist.
+(5) Jede Änderung des Verteilungsmaßstabes bedarf der wasserrechtlichen Bewilligung, tritt aber frühestens mit einer diesbezüglichen Kundmachung im Landesgesetzblatt in Kraft.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12129537","since":"1937-12-20"} -->
+
+**Verwaltung der Wasserwerksgenossenschaften.**
+§ 16. (1) Die Wasserwerksgenossenschaft Almhauptkanal muß eine Genossenschaftsversammlung, einen Ausschuß und einen Obmann (Stellvertreter) besitzen; bei der Wasserwerksgenossenschaft Stiftsarm kann an die Stelle des Ausschusses und des Obmannes ein Geschäftsführer (§ 65 Wasserrechtsgesetz) treten.
+(2) In den Genossenschaftsversammlungen ist das Stimmrecht entsprechend dem Beitragsverhältnis (§ 12) auszuüben.
+(3) Im Ausschuß der Wasserwerksgenossenschaft Almhauptkanal müssen die Wasserwerksgenossenschaft Stiftsarm und die Stadt Salzburg mindestens je einen Vertreter erhalten.
+(4) Die im § 3 genannten und die gemäß § 5 künftig errichteten Wasserwerksgenossenschaften haben ein genaues Verzeichnis der Genossenschaftsmitglieder mit Angabe der Stimmenzahl und des zu leistenden Beitrages anzulegen. Alle Träger der Erhaltung sind verpflichtet, die an ihren Gerinnen geübten Nebennutzungen (§ 14) mit Angabe der tarifmäßigen Gebühr zusammenzustellen. Diese Übersichten sind fortlaufend zu berichtigen und von drei zu drei Jahren der Wasserrechtsbehörde abschriftlich bekanntzugeben.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12129538","since":"1937-12-20"} -->
+
+**Rücklagen.**
+§ 17. (1) Die Wasserwerksgenossenschaft Almhauptkanal ist grundsätzlich zur allmählichen Bildung einer Erneuerungsrücklage verpflichtet, um damit etwa notwendig werdende größere Instandsetzungsarbeiten bestreiten zu können.
+(2) Unabhängig hievon besteht die Verpflichtung, eine außerordentliche Betriebskostenrücklage in der Mindesthöhe des einjährigen normalen Erfordernisses zu bilden.
+(3) Die näheren Bestimmungen über die Bildung, den Verbrauch und die Wiederbildung der Rücklagen werden vom Landeshauptmann durch Verordnung erlassen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12129539","since":"1937-12-20"} -->
+
+**Satzungen.**
+§ 18. (1) Die Satzungen der Wasserwerksgenossenschaften müssen den Bestimmungen dieses Gesetzes und des § 64 Wasserrechtsgesetz entsprechen.
+(2) Änderungen der Satzungen können von der Genossenschaftsversammlung mit Zweidrittelmehrheit beschlossen werden und bedürfen der Genehmigung der Wasserrechtsbehörde.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12129540","since":"1937-12-20"} -->
+
+**Rückständige Mitgliedsbeiträge.**
+§ 19. (1) Rückständige Mitgliedsbeiträge haften auf jener Anlage oder Liegenschaft, mit der das Wasserbenutzungsrecht, welches die Mitgliedschaft begründet (§ 4, Absatz 3), dinglich verbunden ist. Die Beitragsverpflichtung hat bis zum Betrage dreijähriger Rückstände den Vorrang vor anderen dinglichen Lasten unmittelbar nach den von der Anlage oder Liegenschaft zu entrichtenden Steuern und öffentlichen Abgaben und hört erst mit dem Erlöschen des Wasserrechtes oder mit der Auflösung der Genossenschaft für bis dahin noch nicht fällig gewordene Leistungen zu bestehen auf.
+(2) Bleibt ein Mitglied der Abstattung von Genossenschaftsbeiträgen mehr als sechs Monate im Verzuge, so hat die hievon betroffene Genossenschaft bei der Wasserrechtsbehörde die Eintreibung des Rückstandes zu beantragen.
+(3) Unterläßt die Genossenschaft ein rechtzeitiges Einschreiten, so ist jeder, dem hiedurch ein Nachteil zu erwachsen droht, zur Erstattung einer Anzeige an die Wasserrechtsbehörde berechtigt, welche unverzüglich gemäß § 73 Wasserrechtsgesetz vorzugehen hat.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12129541","since":"1937-12-20"} -->
+
+**Streitigkeiten aus dem Genossenschaftsverhältnisse.**
+§ 20. (1) Streitigkeiten zwischen den Mitgliedern einer Wasserwerksgenossenschaft über die Ausübung ihrer Rechte oder die Erfüllung ihrer Pflichten entscheidet ein Beschluß der Genossenschaftsversammlung. Doch steht es jedem Mitglied, das sich durch eine solche Entscheidung in seinen Rechten verletzt fühlt, frei, binnen zwei Wochen die Wasserrechtsbehörde anzurufen.
+(2) Streitigkeiten zwischen einem Mitglied und der Wasserwerksgenossenschaft entscheidet gemäß § 80 Wasserrechtsgesetz die Wasserrechtsbehörde, soferne nicht etwa private Rechtsverhältnisse Gegenstand des Streites sind; in diesem Falle hat die Austragung vor den ordentlichen Gerichten zu erfolgen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12129542","since":"1937-12-20"} -->
+
+**Auflösung der Wasserwerksgenossenschaften.**
+§ 21. (1) Die Auflösung einer Wasserwerksgenossenschaft erfolgt:
+- a) Durch Beschluß der Genossenschaftsversammlung, wenn in derselben mindestens drei Viertel aller Stimmen vertreten sind, eine Mehrheit von mindestens vier Fünftel der vertretenen Stimmen die Auflösung beschließt und der Auflösungsbeschluß gemäß § 71 Wasserrechtsgesetz genehmigt wird;
+- b) durch Bescheid der Wasserrechtsbehörde, wenn eine Wasserwerksgenossenschaft nur mehr aus zwei Mitgliedern besteht und eines derselben den Antrag auf Auflösung stellt oder wenn der Zweck der Wasserwerksgenossenschaft weggefallen ist.
+(2) Nach Rechtskraft des die Auflösung genehmigenden oder anordnenden Bescheides erfolgt die Liquidation der Wasserwerksgenossenschaft durch den Ausschuß, soferne nicht von der Wasserrechtsbehörde andere Personen hiezu berufen werden. Für die Verwertung der Anlagen hat der Grundsatz zu gelten, daß sie womöglich ungeteilt an den Meistbietenden zu veräußern sind.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12129543","since":"1937-12-20"} -->
+
+**Zuständigkeit.**
+§ 22. (1) Hinsichtlich des gesamten Salzburger Almkanals ist mit der aus Absatz 2 sich ergebenden Ausnahme der Landeshauptmann Wasserrechtsbehörde I. Instanz.
+(2) Soweit es sich jedoch um wasserrechtliche Übertretungen handelt, ist die örtlich zuständige Bezirksverwaltungsbehörde zur Durchführung des Strafverfahren berufen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12129544","since":"1937-12-20"} -->
+
+**Anwendung des Wasserrechtsgesetzes.**
+§ 23. Ergänzend zu der durch dieses Gesetz getroffenen Regelungen sind die Bestimmungen des jeweils geltenden Wasserrechtsgesetzes anzuwenden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12129545","since":"1937-12-20"} -->
+
+**Übertragung der Verwaltung.**
+§ 24. (1) Der österreichische Bundesschatz überträgt mit 1. Mai 1938 die Verwaltung und die Betriebsführung des Stifts- und Nonntalarmes (§ 2, Punkt c) an die Wasserwerksgenossenschaft Stiftsarm.
+(2) Mit dem gleichen Zeitpunkte überträgt der österreichische Bundesschatz die Verwaltung und Betriebsführung des Salzburger Almkanals hinsichtlich der im § 2 unter den Punkten a, b und e genann Teilstücke und seine auf diese Teilstücke sich beziehenden Wasserrech an die Wasserwerksgenossenschaft Almhauptkanal.
+(3) Aus diesem Anlasse erhält die Wasserwerksgenossenschaft Almhauptkanal vom Bunde als Abfindung einen einmaligen außerordentlichen Instandsetzungsbeitrag von 180.000 S, zahlbar im Dezember 1937 zuhanden der Landeshauptmannschaft Salzburg.
+(4) Der im Absatz 3 genannte Betrag ist ausschließlich für größere Instandsetzungsarbeiten bestimmt und für diesen Zweck gebunden. Die Freigabe wird vom Landeshauptmann auf Grund der nach § 6, Absatz 2, vorgelegten Bauprogramme nach Maßgabe des Baufortschrittes gegen späteren Nachweis widmungsgemäßer Verwendung bewilligt und ist an die Voraussetzung geknüpft, daß die Wasserwerksgenossenschaft Almhauptkanal aus eigenen Mitteln zusätzliche Erneuerungsarbeiten in einem Umfange bewerkstelligt, der im Hinblick auf die Erfordernisse eines Durchschnittsjahres angemessen erscheint.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12129546","since":"1937-12-20"} -->
+
+**Eigentumsübertragung.**
+§ 25. (1) Mit 1. Mai 1938 erhält die Wasserwerksgenossenschaft Almhauptkanal das Eigentum an den im Anhang B, die Wasserwerksgenossenschaft Stiftsarm das Eigentum an den im Anhang C verzeichneten Liegenschaften und Wasseranlagen.
+(2) Die Finanzprokuratur hat die erforderlichen Eintragungen in das öffentliche Buch zu veranlassen; der Beibringung einer Urkunde darf es hiebei nicht.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12129547","since":"1937-12-20"} -->
+
+**Bisherige Rechte und Verbindlichkeiten.**
+§ 26. (1) Alle im Almkanalnetze langjährig geübten Wassernutzungen, die über den Gemeingebrauch hinausgehen und noch nicht behördlich bewilligt sind, werden als verliehene Wasserrechte im Sinne des § 125 Wasserrechtsgesetz anerkannt, sofern sie bis 30. Juni 1938 bei der Wasserrechtsbehörde angemeldet werden.
+(2) Die derzeit bestehenden Verbindlichkeiten zur laufenden Entrichtung von Wasserzinsen, Wassergebühren oder Erhaltungsbeiträgen für die im § 2 genannten Gewässerstrecken und Wasseranlagen gehen mit 31. Dezember 1937 unter. Ebenso erlöschen alle bisher geltenden Erhaltungsverpflichtungen.
+(3) An die Stelle der im Absatz 2 genannten Verbindlichkeiten und Verpflichtungen tritt die in diesem Gesetze bezüglich der Erhaltung des Salzburger Almkanals getroffene Regelung. Die demnach zu leistenden Beiträge sind vom 1. Jänner 1938 an zu berechnen und zugunsten der neuen Träger der Erhaltung vorzuschreiben.
+(4) Vom 1. Mai 1938 an können Ansprüche gegen den österreichischen Bundesschatz aus dem Titel seiner bisherigen Verwaltung und Betriebsführung des Salzburger Almkanals und seines bisherigen Eigentumes an den im Anhange B und C verzeichneten Liegenschaften und Wasseranlagen nicht mehr geltend gemacht werden.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12129548","since":"1937-12-20"} -->
+
+**Gebührenbefreiung.**
+§ 27. (1) Die Widmung des im § 24 vorgesehenen einmaligen außerordentlichen Bundesbeitrages erfolgt vollkommen steuer- und gebührenfrei.
+(2) Für den nach § 26 eintretenden Eigentumsübergang sind gleichfalls weder Steuern noch Gebühren irgendwelcher Art zu entrichten.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12129549","since":"1937-12-20"} -->
+
+**Wirksamkeitsbeginn.**
+§ 28. (1) Dieses Gesetz tritt am 20. Dezember 1937 in Kraft. Die in den §§ 9 bis 14 aufgezählten Erhaltungs-, Beitrags- und sonstigen Pflichten gelten vom 1. Jänner 1938 an.
+(2) Die in den §§ 6 und 7 erwähnten Verpflichtungen werden erst mit der Übergabe der Verwaltung und Betriebsführung, das ist mit 1. Mai 1938, wirksam.
+(3) Die im § 3 genannten Wasserwerksgenossenschaften müssen sich bis 1. März 1938 konstituieren und bis 1. Mai 1938 Vorsorge für die klaglose Durchführung der mit diesem Tage auf sie übergehenden Verpflichtungen treffen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12129550","since":"1937-12-20"} -->
+
+**Vollzugsklausel.**
+§ 29. (1) Mit der Vollziehung des § 27 ist der Bundesminister für Finanzen, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit den beteiligten Bundesministern betraut.
+(2) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem auf die Kundmachung folgenden Tage an erlassen werden, treten aber frühestens mit diesem Gesetze in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12129577","since":"1937-12-20"} -->
+
+**Anhang A.**
+**Schematische Darstellung**
+**der Wasserverteilung des Salzburger Almkanals.**
+/Dokumente/Bundesnormen/NOR12129577/image001.png
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12129578","since":"1937-12-20"} -->
+
+**Anhang B.**
+**Verzeichnis der aus dem Eigentum des Bundes in das Eigentum der Wasserwerksgenossenschaft Almhauptkanal übergehenden Liegenschaften und Wasseranlagen.**
+**Katastralgemeinde Grödig:**
+Aus Grundbuch E. Z. 1:
+Das ganze Grundstück Nr. 118 Baufläche mit Haus Nr. 38.
+Das ganze Grundstück Nr. 891/3 Almfluß.
+Das ganze Grundstück Nr. 892/1 Almkanal.
+Das ganze Grundstück Nr. 892/2 Seitenkanal.
+Das ganze Grundstück Nr. 892/3 Seitenkanal.
+Das ganze Grundstück Nr. 892/4 Seitenkanal.
+Das ganze Grundstück Nr. 893/1 Neuhäuslgraben oder Geröllbach.
+Das ganze Grundstück Nr. 893/2 Neuhäuslgraben oder Geröllbach.
+einschließlich aller auf diesen Grundstücken befindlichen dem Bunde gehörenden Wasseranlagen.
+Aus Grundbuch E. Z. 384:
+Das ganze Grundstück Nr. 493 Wiese.
+Das ganze Grundstück Nr. 765/3 Wiese.
+Das ganze Grundstück Nr. 813 Weide.
+Das ganze Grundstück Nr. 816/4 Wald.
+Das ganze Grundstück Nr. 818/1 Wiese.
+Das ganze Grundstück Nr. 891/1 Almfluß.
+Das ganze Grundstück Nr. 891/2 Almfluß.
+Das ganze Grundstück Nr. 891/4 Almfluß.
+**Katastralgemeinde Leopoldskron:**
+Aus Grundbuch E. Z. 1:
+Das ganze Grundstück Nr. 1483 Almkanal.
+Das ganze Grundstück Nr. 1484 Wassergraben.
+Das ganze Grundstück Nr. 1485 Almkanal.
+**Katastralgemeinde Morzg:**
+Aus Grundbuch E. Z. 3:
+Das ganze Grundstück Nr. 909/3 Almkanal.
+Das ganze Grundstück Nr. 909/1 Almbach.
+Das ganze Grundstück Nr. 909/2 Almbach.
+Das ganze Grundstück Nr. 910 Wasserabzugsgraben.
+Das ganze Grundstück Nr. 911 Wasserabzugsgraben.
+Das ganze Grundstück Nr. 912 Wasserabzugsgraben.
+Das ganze Grundstück Nr. 442/3 Teich (Teilstück der Schlainlacke).
+Das ganze Grundstück Nr. 444/1 Wasserabzugsgraben.
+Das ganze Grundstück Nr. 444/3 Wasserabzugsgraben.
+Das ganze Grundstück Nr. 449/1 Wasserabzugsgraben.
+Aus Grundbuch E. Z. 134:
+Das ganze Grundstück Nr. 151/1 Baufläche mit Unterstandshaus Nr. 46 Gneis.
+Das ganze Grundstück Nr. 428/2 Wiese.
+Aus Grundbuch E. Z. 513:
+Das ganze Grundstück Nr. 151/2 Baufläche (Zeugschuppen).
+Das ganze Grundstück Nr. 428/3 Wiese.
+**Katastralgemeinde Salzburg, Abteilung Lehen:**
+Aus Grundbuch E. Z. 37:
+Das ganze Grundstück Nr. 3926/2 Almkanal.
+**Katastralgemeinde Salzburg, Abteilung Nonntal:**
+Aus Grundbuch E. Z. 100:
+Das ganze Grundstück Nr. 3896 Köckablaßgraben.
+**Katastralgemeinde Maxglan:**
+Aus Grundbuch E. Z. 214:
+Das ganze Grundstück Nr. 1482 Almkanal.
+Das ganze Grundstück Nr. 1479 Kreuzbrücklbach.
+Das ganze Grundstück Nr. 1480/2 Kreuzbrücklbach.
+Das ganze Grundstück Nr. 1481 Wasserabzugsgraben.
+Das ganze Grundstück Nr. 1487 Kreuzbrücklbach.
+Das ganze Grundstück Nr. 1493 Ganshofgraben.
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12129579","since":"1937-12-20"} -->
+
+**Anhang C.**
+**Verzeichnis der aus dem Eigentum des Bundes in das Eigentum der Wasserwerksgenossenschaft Stiftsarm übergehenden Liegenschaften und Wasseranlagen.**
+**Katastralgemeinde Salzburg, Abteilung Nonntal:**
+Aus Grundbuch E. Z. 123:
+Das ganze Grundstück Nr. 3912 Almkanal-Stiftsarm.
+Das ganze Grundstück Nr. 3913 Almkanal-Stiftsarm.
+Das ganze Grundstück Nr. 3891 Almkanal-Nonntalarm.
+Das ganze Grundstück Nr. 3892 Almkanal-Nonntalarm.
+Das ganze Grundstück Nr. 3893 Almkanal-Nonntalarm.
+Aus Grundbuch E. Z. 286:
+Das ganze Grundstück Nr. 2304 Baufläche (Schleusenhäuschen).
