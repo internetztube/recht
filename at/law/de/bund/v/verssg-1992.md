@@ -25,7 +25,7 @@ language_status: "official"
 (6) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12078105","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR12087396","since":"1996-12-31","amended_by":"BGBl. Nr. 790/1996"} -->
 
 Artikel II
 Erlassung von Lenkungsmaßnahmen
@@ -37,6 +37,8 @@ und insoweit diese Waren nicht Lenkungsmaßnahmen nach anderen Bundesgesetzen un
 (3) Lenkungsmaßnahmen gemäß § 2 haben zum Ziel,
 - 1. im Falle des Abs. 1 eine ungestörte Erzeugung und Verteilung von Waren aufrechtzuerhalten oder wiederherzustellen, um die gesamte Bevölkerung und sonstige Bedarfsträger, einschließlich jener der militärischen Landesverteidigung, ausreichend zu versorgen. Hiebei ist sowohl auf die gesamtwirtschaftlich zweckmäßigste Nutzung der Waren als auch auf bestehende völkerrechtliche Verpflichtungen Bedacht zu nehmen.
 - 2. im Falle des Abs. 2 die Erfüllung völkerrechtlicher Verpflichtungen zur Inkraftsetzung von Maßnahmen auf Grund von Beschlüssen von Organen internationaler Organisationen unter Berücksichtigung regionaler Versorgungsverhältnisse zu ermöglichen.
+(4) Verordnungen gemäß Abs. 1 und 2 bedürfen, soweit derartige Verordnungen nicht ausschließlich die gänzliche oder teilweise Aufhebung von Lenkungsmaßnahmen zum Gegenstand haben, der Zustimmung des Hauptausschusses des Nationalrates.
+(5) Bei Gefahr im Verzug sind Verordnungen, die der Zustimmung des Hauptausschusses nach Abs. 4 bedürfen, gleichzeitig mit dem Antrag auf Erteilung der Zustimmung des Hauptausschusses des Nationalrates zu erlassen. Verordnungen, deren Erlassung die Zustimmung des Hauptausschusses des Nationalrates nicht vorangegangen ist, sind unverzüglich aufzuheben, wenn der Hauptausschuß des Nationalrates ihrer Erlassung nicht oder nicht innerhalb der dem Einlangen des Antrages folgenden Woche zustimmt.
 
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR12078106","since":"1992-07-01"} -->
@@ -197,12 +199,13 @@ Strafbestimmungen
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12087009","since":"1995-12-22","amended_by":"BGBl. Nr. 836/1995"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12087398","since":"1996-12-31","amended_by":"BGBl. Nr. 790/1996"} -->
 
 Geltungsdauer und Vollziehung
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
-(2) § 4 Abs. 3 letzter Satz, § 14 Abs. 2 Z 1, § 14 Abs. 2 Z 2, § 18 Abs. 1 lit. b und § 22 in der Fassung des BGBl. Nr. 836/1995 treten mit 1. Jänner 1996 in Kraft.
-(3) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
+(2) § 4 Abs. 3 letzter Satz, § 14 Abs. 2 Z 1, § 14 Abs. 2 Z 2, § 18 Abs. 1 lit. b und § 22 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1995 treten mit 1. Jänner 1996 in Kraft.
+(3) § 14 Abs. 2 Z 1 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 790/1996 treten mit 1. Jänner 1997 in Kraft.
+(4) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
 
 ## Art. 2 § 22
 <!-- {"label":"Art. 2 § 22","id":"NOR12087010","since":"1996-01-01","amended_by":"BGBl. Nr. 836/1995"} -->
