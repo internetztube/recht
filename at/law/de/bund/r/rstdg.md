@@ -823,62 +823,51 @@ Dienstalterszulage
 (2) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12104907","since":"1993-01-01","amended_by":"BGBl. Nr. 455/1990"} -->
+<!-- {"label":"§ 68","id":"NOR12111455","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Dienstzulage.
-§ 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
+§ 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 46,09% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12107823","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 68a","id":"NOR12111457","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
+§ 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
 Hundertsatz
-1. Richteramtsanwärter ohne Prüfung ........... 5,70
-2. Richteramtsanwärter mit Prüfung ............ 8,60
-3. Richter, soweit sie nicht unter Z 4 bis 8
-angeführt sind .............................. 28,99
-4. a) Vorsteher des Bezirksgerichtes Innere
-Stadt Wien,
-b) Richter der Gehaltsgruppe II ab der
-Gehaltsstufe 13 .......................... 44,42
-5. a) Präsidenten eines Gerichtshofes erster
-Instanz, soweit sie nicht unter Z 6
-angeführt sind,
-b) Vizepräsidenten eines
-Oberlandesgerichtes,
-c) Richter der Gehaltsgruppe III bis
-einschließlich der Gehaltsstufe 12 ....... 54,61
-6. a) Präsident des Landesgerichtes für
-Zivilrechtssachen Wien,
-b) Präsident des Landesgerichtes für
-Strafsachen Wien,
+1. Richteramtsanwärter ohne Prüfung ..................... 5,29
+2. Richteramtsanwärter mit Prüfung ...................... 7,98
+3. Richter, soweit sie nicht in Z 4 bis 8 angeführt sind 26,89
+4. a) Vorsteher des Bezirksgerichtes Innere Stadt Wien,
+b) Richter der Gehaltsgruppe II ab der Gehaltsstufe 13 41,20
+5. a) Präsidenten eines Gerichtshofes erster Instanz,
+soweit sie nicht unter Z 6 angeführt sind,
+b) Vizepräsidenten eines Oberlandesgerichtes,
+c) Richter der Gehaltsgruppe III bis einschließlich
+der Gehaltsstufe 12 ............................... 50,65
+6. a) Präsident des Landesgerichtes für Zivilrechtssachen
+Wien,
+b) Präsident des Landesgerichtes für Strafsachen Wien,
 c) Richter der Gehaltsgruppe III ab der
-Gehaltsstufe 13 .......................... 64,90
+Gehaltsstufe 13 ................................... 60,19
 7. a) Präsidenten eines Oberlandesgerichtes,
-b) Vizepräsidenten des Obersten Gerichtshofes 75,09
-8. Präsident des Obersten Gerichtshofes ........ 85,38.
-(2) Den Richtern der Gehaltsgruppe III sowie dem Präsidenten und den Vizepräsidenten des Obersten Gerichtshofes gebührt zur Dienstzulage gemäß Abs. 1 ein Zuschlag von 11 vH des Gehaltes eines Richters der Gehaltsgruppe III, Gehaltsstufe 13.
-(3) Richtern, die auf eine Planstelle eines Gerichtshofes erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 9,38 vH des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
-(4) Folgenden Richtern gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 1 in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
+b) Vizepräsidenten des Obersten Gerichtshofes ........ 69,65
+8. Präsident des Obersten Gerichtshofes ................. 79,19
+(2) Den Richtern der Gehaltsgruppe III sowie dem Präsidenten und den Vizepräsidenten des Obersten Gerichtshofes gebührt zur Dienstzulage gemäß Abs. 1 ein Zuschlag von 10,20% des Gehaltes eines Richters der Gehaltsstufe 13 der Gehaltsgruppe III.
+(3) Richtern, die auf eine Planstelle eines Gerichtshofes erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,70% des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
+(4) Folgenden Richtern gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 1 in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
 Hundertsatz
-1. Vorsteher eines Bezirksgerichtes, bei dem
-zumindest drei ganze Richterplanstellen
-systemisiert sind ........................... 9,38
-2. a) Vorsteher eines Bezirksgerichtes, bei dem
-zumindest zehn ganze Richterplanstellen
-systemisiert sind, und Vorsteher des
-Exekutionsgerichtes Wien,
-b) Vizepräsidenten eines Gerichtshofes erster
-Instanz,
-c) Vizepräsidenten eines Oberlandesgerichtes 12,40
-3. a) Vorsteher eines Bezirksgerichtes, bei dem
-zumindest 20 ganze Richterplanstellen
-systemisiert sind, ausgenommen der
-Vorsteher des Bezirksgerichtes Innere
-Stadt Wien,
-b) Präsidenten eines Gerichtshofes erster
-Instanz .................................. 15,43
-4. Präsidenten eines Oberlandesgerichtes ....... 30,86.
+1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
+drei ganze Richterplanstellen systemisiert sind ...... 8,70
+2. a) Vorsteher eines Bezirksgerichtes, bei dem zumindest
+zehn ganze Richterplanstellen systemisiert sind,
+und Vorsteher des Exekutionsgerichtes Wien,
+b) Vizepräsidenten eines Gerichtshofes erster Instanz,
+c) Vizepräsidenten eines Oberlandesgerichtes ......... 11,50
+3. a) Vorsteher eines Bezirksgerichtes, bei dem zumindest
+20 ganze Richterplanstellen systemisiert sind,
+ausgenommen der Vorsteher des Bezirksgerichtes
+Innere Stadt Wien,
+b) Präsidenten eines Gerichtshofes erster Instanz .... 14,31
+4. Präsidenten eines Oberlandesgerichtes ................ 28,62.
 
 ## § 68b
 <!-- {"label":"§ 68b","id":"NOR12104315","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
