@@ -183,7 +183,7 @@ Zu § 38
 (4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde dem Österreichischen Statistischen Zentralamt mitzuteilen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12065201","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"§ 18","id":"NOR12065500","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 § 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen
 - 1. die Anerkennung der Vaterschaft zu einem minderjährigen unehelichen Kind dem Jugendwohlfahrtsträger;
@@ -212,8 +212,7 @@ Zu § 38
   - b) der Wählerevidenz, wenn die Person österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
   - c) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familiennamens nicht bereits bei Mitteilung der Legitimation (Z 3 lit. c) oder der Ehelicherklärung (Z 4 lit. c) bekanntgegeben wurde;
   - d) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist;
-- 8. (Anm.: Z 9 erhielt irrtümlich nicht die Bezeichnung Z 8)
-- 9. die Änderung der Staatsangehörigkeit des Kindes der Personenstandsbehörde, die das Ehebuch des Kindes führt.
+- 8. die Änderung der Staatsangehörigkeit des Kindes der Personenstandsbehörde, die das Ehebuch des Kindes führt.
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat mitzuteilen:
 - 1. die Nichtigerklärung der Ehe und die Feststellung des Nichtbestehens der Ehe
   - a) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
@@ -308,9 +307,9 @@ Zu §§ 42 bis 44
 §23. Bedürfen Verlobte zur Eheschließung der Einwilligung des gesetzlichen Vertreters und der Erziehungsberechtigten, so sind deren Erklärungen persönlich vor dem Standesbeamten abzugeben oder in öffentlicher oder öffentlich beglaubigter Urkunde vorzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12060827","since":"1984-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR12065501","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
-§ 24. (1) Über die mündliche Verhandlung ist eine Niederschrift aufzunehmen, die alle für die Ermittlung der Ehefähigkeit, die Eintragung in das Ehebuch und die Erfüllung der Mitteilungspflichten erforderlichen Angaben enthält; dafür ist ein Vordruck nach der Anlage 6 (Anm.: Die Anlage ist nicht darstellbar.) zu verwenden.
+§24. (1) Über die mündliche Verhandlung ist eine Niederschrift aufzunehmen, die alle für die Ermittlung der Ehefähigkeit, die Eintragung im Ehebuch und die Erfüllung der Mitteilungspflichten erforderlichen Angaben enthält; dafür ist ein Vordruck nach Anlage 6 zu verwenden. Bei Einsatz automationsunterstützter Datenverarbeitung können Ausdrucke verwendet werden, die zwar nach Inhalt und Reihenfolge der Anlage 6 entsprechen, aber nur die von der jeweiligen Amtshandlung her in Betracht kommenden Angaben enthalten.
 (2) Legen Verlobte Erklärungen und Nachweise schriftlich vor, so haben sie gleichfalls den Vordruck nach Anlage 6 zu verwenden. Die Personenstandsbehörde kann, wenn die Ehefähigkeit auf Grund dieser Unterlagen nicht ermittelt werden kann, die Verlobten zur Vorlage ergänzender Erklärungen und Nachweise auffordern.
 
 ## § 25
@@ -339,13 +338,12 @@ Zu § 47
 (2) Die Zeugen müssen mindestens 18 Jahre alt sein, die Sprache, in der die Trauung stattfindet, verstehen und dürfen nicht nach ihrer Körper- oder Geistesbeschaffenheit unvermögend sein, ein Zeugnis abzulegen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12065205","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"§ 29","id":"NOR12065502","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
-Zu § 49
-§ 29. (1) In der Geburtsanzeige und im Geburtenbuch ist jeweils zusätzlich zum Familiennamen des Vaters/der Mutter des Kindes der gemeinsame Familienname anzuführen.
-(2) In der Niederschrift (den Erklärungen) zur Ermittlung der Ehefähigkeit und im Ehebuch ist jeweils zusätzlich zum Familiennamen jedes Verlobten der gemeinsame Familienname anzuführen.
-(3) Gemeinsamer Familienname einer Person ist der Familienname oder der Teil eines Familiennamens, der anläßlich der Eheschließung zum gemeinsamen Familiennamen wurde oder bestimmt wurde.
-(4) Geschlechtsname ist der Familienname, den eine Person zu führen hat, wenn von den namensrechtlichen Wirkungen einer Ehe abgesehen wird.
+**Zu §49**
+§29. (1) In der Geburtsanzeige und im Geburtenbuch ist jeweils zusätzlich zum Familiennamen des Vaters oder der Mutter des Kindes der gemeinsame Familienname anzuführen, soweit eine Verpflichtung zur Führung des Doppelnamens nach §93 Abs.2 ABGB besteht.
+(2) In der Niederschrift (den Erklärungen) zur Ermittlung der Ehefähigkeit und im Ehebuch ist jeweils zusätzlich zum Familiennamen jedes Verlobten der gemeinsame Familienname anzuführen, soweit eine Verpflichtung zur Führung eines Doppelnamens nach §93 Abs.2 ABGB besteht.
+(3) Gemeinsamer Familienname eines Menschen ist der Familienname oder der Teil eines Familiennamens, der anläßlich der Eheschließung zum gemeinsamen Familiennamen wurde oder bestimmt wurde.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12060833","since":"1984-01-01"} -->
@@ -354,11 +352,11 @@ Zu § 49
 § 30. Bei der Beglaubigung einer Urkunde durch die Bezirksverwaltungsbehörde oder der Überbeglaubigung durch den Landeshauptmann ist die Echtheit der Unterschrift und des Amtssiegels der Behörde, die die Urkunde ausgestellt oder beglaubigt hat, sowie die Eigenschaft des Unterzeichners zu bestätigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12062497","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"§ 31","id":"NOR12065503","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Zu § 53
 § 31. (1) Ist eine Erklärung nach § 53 Abs. 1 Z 1 bis 6 des Gesetzes in ein Personenstandsbuch einzutragen, hat der Erklärende, wenn er dazu in der Lage ist, die für die Eintragung benötigten Urkunden und sonstigen Nachweise vorzulegen.
-(2) Der Standesbeamte hat für die Beurkundung und Beglaubigung von Erklärungen nach der in Abs. 1 angeführten Bestimmung Vordrucke nach den Anlagen 13 bis 18 dieser Verordnung zu verwenden.
+(2) Der Standesbeamte hat für die Beurkundung und Beglaubigung der in Abs. 1 genannten Erklärungen Vordrucke nach den Anlagen 13 bis 18 zu verwenden. Bei Einsatz automationsunterstützter Datenverarbeitung können Ausdrucke verwendet werden, die zwar nach Inhalt und Reihenfolge den angeführten Anlagen entsprechen, aber nur die von der jeweiligen Amtshandlung her in Betracht kommenden Angaben enthalten.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12065206","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
@@ -368,12 +366,10 @@ Zu § 54
 (2) Ist die Geburt oder die Ehe nicht in einem inländischen Geburtenbuch oder Ehebuch eingetragen, so hat der Standesbeamte die Entgegennahme der Erklärung gemäß § 54 Abs. 2 Z 6 des Gesetzes zu bestätigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12065207","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"§ 33","id":"NOR12065504","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
-Zu § 55
-§ 33. (1) Die Personenstandsbehörde hat auf Antrag Bestätigungen auszustellen über
-- 1. die Geburt einer Person zur Vorlage bei Finanzbehörden.
-- 2. die Geburt und den Tod einer Person zur Vorlage bei Trägern der Sozialversicherung.
+Zu §55
+§33. (1) Die Personenstandsbehörde hat auf Antrag Bestätigungen zur Vorlage bei Trägern der Sozialversicherung über die Geburt oder den Tod eines Menschen auszustellen.
 (2) Die Bestätigung hat alle für ihren bestimmungsgemäßen Gebrauch notwendigen Angaben, soweit sie sich aus den der Personenstandsbehörde zur Verfügung stehenden Unterlagen ergeben, zu enthalten; weiter einen Hinweis auf den ausschließlichen Verwendungszweck der Bestätigung und über deren allfällige Befreiung von Verwaltungsabgaben und Gebühren.
 
 ## § 34
@@ -432,18 +428,96 @@ Anlage 2a
 (Anm.: Anlage 3 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12060843","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR12065505","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 4
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+------------
+MUSTER
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+GEBURTSURKUNDE
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Zeitpunkt und Ort der Geburt
+---------------------------------------------------------------------
+Geschlecht
+---------------------------------------------------------------------
+VATER
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+Religionszugehörigkeit
+---------------------------------------------------------------------
+MUTTER
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+Religionszugehörigkeit
+---------------------------------------------------------------------
+(Tag der Ausstellung) (Standesbeamter)
+---------------------------------------------------------------------
+----------
+Originalformat DIN A4, verkleinert wiedergegeben im Verhältnis 1:0,8
 
 ## Anl. 4a
-<!-- {"label":"Anl. 4a","id":"NOR12060844","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 4a","id":"NOR12065506","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 4a
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+------------
+MUSTER
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+GEBURTSURKUNDE
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Zeitpunkt und Ort der Geburt
+---------------------------------------------------------------------
+Geschlecht
+---------------------------------------------------------------------
+VATER
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+MUTTER
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+(Tag der Ausstellung) (Standesbeamter)
+---------------------------------------------------------------------
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR12060845","since":"1984-01-01"} -->
@@ -477,27 +551,163 @@ Anlage 6
 daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12065212","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 7","id":"NOR12065507","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 7
------------
-Rückseite
-(Anm.: Anlage 7 (Rückseite) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+------------
+MUSTER
+EHEBUCH
+---------------------------------------------------------------------
+Behörde Nummer der Eintragung
+---------------------------------------------------------------------
+Familienname nach der Eheschließung
+------------------------------------------------------------
+Gemeinsamer Familienname
+------------------------------------------------------------
+Vornamen
+------------------------------------------------------------
+Familienname vor der Eheschließung
+Mann
+------------------------------------------------------------
+Wohnanschrift
+------------------------------------------------------------
+Religionszugehörigkeit
+------------------------------------------------------------
+Tag und Ort der Geburt
+------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+Familienname nach der Eheschließung
+------------------------------------------------------------
+Gemeinsamer Familienname
+------------------------------------------------------------
+Vornamen
+------------------------------------------------------------
+Familienname vor der Eheschließung
+Frau
+------------------------------------------------------------
+Wohnanschrift
+------------------------------------------------------------
+Religionszugehörigkeit
+------------------------------------------------------------
+Tag und Ort der Geburt
+------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+sind zur Eheschließung vor dem unterzeichneten Standesbeamten erschienen. Der Standesbeamte hat die Verlobten einzeln und nacheinander gefragt, ob sie die Ehe miteinander eingehen wollen, und nach Bejahung der Frage ausgesprochen, daß sie nunmehr rechtsmäßig verbundene Eheleute sind.
+------------------------------------------------------------
+Tag der Eheschließung
+------------------------------------------------------------
+Ort der Eheschließung
+---------------------------------------------------------------------
+Als Zeugen waren anwesend (Familienname, Vornamen, Wohnort):
+---------------------------------------------------------------------
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12065213","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 8","id":"NOR12065508","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 8
-----------
-(Anm.: Anlage 8 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+------------
+MUSTER
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+HEIRATSURKUNDE
+Mann
+---------------------------------------------------------------------
+Familienname
+nach der Eheschließung
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Familienname
+vor der Eheschließung
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+Religionszugehörigkeit
+---------------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+FRAU
+---------------------------------------------------------------------
+Familienname
+nach der Eheschließung
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Familienname
+vor der Eheschließung
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+Religionszugehörigkeit
+---------------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+Vermerke
+(Tag der Ausstellung) (Standesbeamter)
+---------------------------------------------------------------------
 
 ## Anl. 8a
-<!-- {"label":"Anl. 8a","id":"NOR12065214","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 8a","id":"NOR12065509","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 8a
------------
-(Anm.: Anlage 8a nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+------------
+MUSTER
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+HEIRATSURKUNDE
+Mann
+---------------------------------------------------------------------
+Familienname
+nach der Eheschließung
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Familienname
+vor der Eheschließung
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+FRAU
+---------------------------------------------------------------------
+Familienname
+nach der Eheschließung
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Familienname
+vor der Eheschließung
+---------------------------------------------------------------------
+Wohnort
+---------------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+Vermerke
+(Tag der Ausstellung) (Standesbeamter)
+---------------------------------------------------------------------
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR12065215","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
@@ -542,18 +752,70 @@ Anlage 10a
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR12060853","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 11","id":"NOR12065510","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 11
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+MUSTER
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+STERBEURKUNDE
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Geschlecht
+---------------------------------------------------------------------
+Letzter Wohnort
+---------------------------------------------------------------------
+Religionszugehörigkeit
+---------------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+Zeitpunkt und Ort des Todes
+---------------------------------------------------------------------
+(Tag der Ausstellung) (Standesbeamter)
+---------------------------------------------------------------------
 
 ## Anl. 11a
-<!-- {"label":"Anl. 11a","id":"NOR12060854","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 11a","id":"NOR12065511","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 11a
-----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+MUSTER
+REPUBLIK ÖSTERREICH
+Land
+Behörde
+Nummer der Eintragung
+STERBEURKUNDE
+---------------------------------------------------------------------
+Familienname
+---------------------------------------------------------------------
+Gemeinsamer Familienname
+---------------------------------------------------------------------
+Vornamen
+---------------------------------------------------------------------
+Geschlecht
+---------------------------------------------------------------------
+Letzter Wohnort
+---------------------------------------------------------------------
+Religionszugehörigkeit
+---------------------------------------------------------------------
+Tag und Ort der Geburt
+---------------------------------------------------------------------
+Eintragung der Geburt
+---------------------------------------------------------------------
+Zeitpunkt und Ort des Todes
+---------------------------------------------------------------------
+(Tag der Ausstellung) (Standesbeamter)
+---------------------------------------------------------------------
 
 ## Anl. 12
 <!-- {"label":"Anl. 12","id":"NOR12065218","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
@@ -590,45 +852,205 @@ Rückseite
 die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 15a
-<!-- {"label":"Anl. 15a","id":"NOR12065220","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 15a","id":"NOR12065512","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
-Anlage 15a
--------------
-Vorderseite
-(Anm.: Anlage 15a (Vorderseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
-Anlage 15a
--------------
-Rückseite
-(Anm.: Anlage 15a (Rückseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+**Anlage 15a**
+(Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR12065221","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 16","id":"NOR12065513","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 16
--------------
-Vorderseite
-(Anm.: Anlage 16 (Vorderseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
-Anlage 16
--------------
-Rückseite
-(Anm.: Anlage 16 (Rückseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+------------
+(Rückseite)
+MUSTER
+---------------------------------------------------------------------
+Nach § 93a ABGB kann eine Person, deren Ehe durch Tod oder Scheidung/Aufhebung aufgelöst ist, einen früheren Familiennamen, so sie einen (bislang verdeckten) Geschlechtsnamen hat, auch diesen, wieder aufnehmen.
+Ein Familienname, der von einem früheren Ehegatten aus geschiedener oder aufgehobener Ehe abgeleitet wird, darf nur wieder angenommen werden, wenn aus dieser früheren Ehe Nachkommenschaft vorhanden ist. Alle Erklärungen sind in öffentlicher oder öffentlich beglaubigter Urkunde gegenüber dem zuständigen Standesbeamten abzugeben. Zuständig zur Entgegennahme ist der Standesbeamte, der das Ehebuch führt; falls die Ehe im Ausland geschlossen wurde, der Standesbeamte des Standesamtes Wien-Innere Stadt (§ 54 Abs. 2 Z 6 PStG). Zur Beurkundung (Beglaubigung) der Erklärungen ist jeder Standesbeamte berechtigt.
+Die angeführten Erklärungen können gemäß § 13 IPR-Gesetz nur dann wirksam abgegeben werden, wenn das Personalstatut (§ 9, gegebenenfalls auch 3 5 Gesetzes) des Namensträgers das österreichische Recht ist.
+Aktenvermerk
+Vorgelegt wurden:
+Staatsbürgerschaftsnachweis des Ehegatten, der den früheren
+Familiennamen wieder annehmen will
+O -------------------------------------------------------------------
+Heiratsurkunde der letzten Eheschließung
+O -------------------------------------------------------------------
+Urteil über die Scheidung oder Aufhebung dieser Ehe, gegebenenfalls
+auch Bescheid des Bundesministers für Justiz üer (Anm.: richtig:
+über) die Anerkennung der ausländischen Eheentscheidung (Original
+oder beglaubigte Abschrift) bzw. Sterbeurkunde des Ehegatten.
+O -------------------------------------------------------------------
+Heiratsurkunde der Ehe, durch deren Eingehung der wiederanzunehmende
+Name erworben wurde
+(nur bei Wiederannahme eines früheren Ehenamens)
+O -------------------------------------------------------------------
+Urteil über die Scheidung oder Aufhebung der Ehe, gegebenenfalls auch
+Bescheid des Bundesministers für Justiz,
+bzw. Sterbeurkunde des Ehegatten
+O -------------------------------------------------------------------
+-------------------------------------------------------------------
+Nachweis, daß lebende Nachkommenschaft aus dieser Ehe vorhanden ist
+(z.B. Abschrift neueren Datums aus dem Geburtenbuch des Nachkommens
+oder Meldebestätigung)
+O -------------------------------------------------------------------
+----------------- -----------------
+(Datum) (Standesbeamter)
+Erledigungsvermerke
+O Vermerk im Ehebuch (P 27.2.1. DA)
+O Eintragung im Namensverzeichnis (P 5.4 DA)
+O Ausstellung einer Bestätigung (§ 32 Abs. 2 PStV)
+O Ablichtung zum Sammelakt (Zweitbuch) (P 3.2.2. und 39 DA)
+O Mitteilung an Staatsbürgerschaftsevidenzstelle (§ 18 Abs (Anm.:
+richtig: Abs.) 2 Z 2
+lit. a PStV
+O Mitteilung an Wählerevidenz (§ 18 Abs. 2 Z 2 lit. c PStV)
+O Mitteilung an Bundespolizeidirektion Wien EKF (§ 28 Abs. 2 Z 2
+lit. b PStV
+O Mitteilung an Militärkommando (§ 18 Abs. 2 Z 2 lit. d PStV)
+----------------- -----------------
+(Datum) (Standesbeamter)
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR12065222","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+<!-- {"label":"Anl. 17","id":"NOR12065514","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 17
--------------
-Vorderseite
-(Anm.: Anlage 17 (Vorderseite) nicht darstellbar, es wird daher auf
-die gedruckte Form des BGBl. verwiesen.)
+------------
+(Rückseite)
+**MUSTER**
+Aktenvermerk
+Eheschließung der Eltern (Behörde und Nr.der Eintragung) -
+Ehelicherklärung (Tag und Geschäftszahl der Entschließung)
+O
+Geburt des Legitimierten - an Kindesstatt Angenommenen - (Behörde und
+Nr.der Eintragung)
+O
+Eheschließung des Legitimierten - an Kindesstatt Angenommenen -
+(Behörde und Nr.der Eintragung)
+O
+Geburt des Kindes des Legitimierten - an Kindesstatt Angenommenen -
+(Behörde und Nr.der Eintragung)
+O
+----------------- -----------------
+(Datum) (Standesbeamter)
+Erledigungsvermerke
+O Vermerk im Geburtenbuch (P 26.3.2 DA/P 26.3.3 DA)
+O Eintragung im Namensverzeichnis (P 5.4 DA)
+O Ausstellung einer Bestätigung (§32 Abs.2 PStV)
+O Ablichtung zum Sammelakt (Zweitbuch) (P 3.2.2. und 39 DA)
+O Mitteilung an Ehebuch des Legitimierten/an Kindesstatt Angenommenen
+(§18 Abs.1 Z3 lit.b PStV/18 Abs.1 Z6 lit.b PStV)
+O Mitteilung an Geburtenbuch des Kindes des Legitimierten/an
+Kindesstatt Angenommenen (§18 Abs.1 Z3 lit.b PStV/§18 Abs.1
+Z6 lit.b PStV
+O Mitteilung an Bundespolizeidirektion Wien EKF (§18 Abs.1 Z7
+lit.a PStV
+O Mitteilung an Wählerevidenz (§18 Abs.1 Z7 lit.b PStV)
+O Mitteilung an Staatsbürgerschaftsevidenzstelle (§18 Abs.1 Z7
+lit.c PStV
+O Mitteilung an Militärkommando (§18 Abs.1 Z7 lit.d PStV)
+----------------- -----------------
+(Datum) (Standesbeamter)
 
 ## Anl. 18
-<!-- {"label":"Anl. 18","id":"NOR12062503","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"Anl. 18","id":"NOR12065515","since":"1997-01-01","amended_by":"BGBl. Nr. 782/1996"} -->
 
 Anlage 18
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+------------
+(Vorderseite)
+MUSTER
+O BEURKUNDUNG O BEGLAUBIGUNG DER ANERKENNUNG DER VATERSCHAFT
+O MITTEILUNG DER ANERKENNUNG DER VATERSCHAFT
+UND HINWEIS AUF DAS WIDERSPRUCHSRECHT (Bitte Rückseite beachten!)
+Zutreffendes bitte ankreuzen x
+---------------------------------------------------------------------
+Aufgenommen vor (Behörde und Tag)
+---------------------------------------------------------------------
+Leiter der Amtshandlung und anwesende Beteiligte
+---------------------------------------------------------------------
+Gegenstand der Verhandlung: Anerkennung der Vaterschaft
+Anerkennender (Familienname, ggf. gemeinsamer Familienname und
+Vornamen; Tag, Ort und Eintragung der Geburt; Staatsangehörigkeit;
+Beruf; Wohnanschrift; Religionszugehörigkeit)
+---------------------------------------------------------------------
+Gesetzliche(r) Vertreter des Anerkennenden (Familienname und
+Vornamen; Beruf; Wohnanschrift - Behörde)
+O kraft Gesetzes
+O auf Grund des Beschlusses des Bezirksgerichtes (Bezeichnung, Tag
+und GZ)
+---------------------------------------------------------------------
+Kind (Familienname, ggf. gemeinsamer Familienname und Vornamen; Tag -
+bei einem ungeborenen Kind voraussichtlicher Tag -, Ort und
+Eintragung der Geburt; Staatsangehörigkeit; Beruf; Wohnanschrift;
+Religionszugehörigkeit)
+---------------------------------------------------------------------
+Mutter (Familienname, ggf. gemeinsamer Familienname und Vornamen;
+Tag, Ort und Eintragung der Geburt; Staatsangehörigkeit; Beruf;
+Wohnanschrift; Religionszugehörigkeit)
+Gesetzliche(r) Vertreter des Kindes
+---------------------------------------------------------------------
+O Mutter
+O Andere(r) gesetzliche(r) Vertreter (Familienname und Vornamen;
+Beruf; Wohnanschrift - Behörde)
+O kraft Gesetzes
+O auf Grund des Beschlusses des Bezirksgerichtes (Bezeichnung, Tag
+und GZ)
+---------------------------------------------------------------------
+Der Anerkennende erklärt:
+1. Ich anerkenne die Vaterschaft zu dem Kind.
+2. Ich habe der Mutter des Kindes (möglichst Angabe des Zeitpunktes)
+beigewohnt.
+-------------------------------
+(Unterschrift des Anerkennenden)
+Der (Die) gesetzliche(n)
+Vertreter des Anerkennenden
+willigt (willigen)
+in dessen Anerkennungserklärung
+ein. Vor mir:
+---------------------------- --------------------------------
+(Unterschrift der (des) (Standesbeamter - nur bei
+gesetzlichen Vertreter(s)) Beurkundung)
+---------------------------------------------------------------------
+Anlage 18
+------------
+(Rückseite)
+MUSTER
+---------------------------------------------------------------------
+BEGLAUBIGUNG
+Die eigenhändige Unterschrift des Anerkennenden, ggf. der (des)
+gesetzlichen Vertreters (Familiennamen und Vornamen)
+wird hiemit beglaubigt
+---------------------- ----------------- -------------------
+(Personenstandsbehörde) (Ort und Tag der (Standesbeamter)
+Beglaubigung)
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Dem (Der)
+ÜBERMITTLUNG
+---------------------------
+(Personenstandsbehörde)
+O wird diese Ausfertigung unter Hinweis auf § 163c Abs. 1 zweiter Satz ABGB sowie § 54 Abs. 2 und 3 PStG unter Anschluß von drei Abschriften übermittelt.
+O Die Angaben des Anerkennenden zu seiner Person stimmen mit der von ihm vorgelegten Geburtsurkunde überein.
+----------------------- ---------------------
+(Datum) (Standesbeamter)
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+Behörde
+--------------------------------- VERSTÄNDIGUNG DER
+An
+----------------------------------------------------
+(Familienname und Vornamen, Wohnanschrift - Behörde) Sie werden als O Mutter O Kind O gesetzliche(r) Vertreter des Kindes vom umseitigen Vaterschaftsanerkenntnis verständigt und darauf hingewiesen, daß Sie innerhalb eines Jahres ab Kenntnis gegen dieses Vaterschaftsanerkenntnis bei Gericht Widerspruch erheben können. Diese Frist beginnt, wenn Sie nicht schon vorher von dem Vaterschaftsanerkenntnis Kenntnis erhalten haben, jedenfalls mit dieser Verständigung.
+Die Mutter muß den Widerspruch in jedem Fall selbst erklären, bedarf jedoch der Einwilligung ihrer (ihres) gesetzlichen Vertreter(s), wenn sie nicht voll geschäftsfähig, vor allem wenn sie minderjährig ist. Das nicht voll geschäftsfähige, vor allem des minderjährige Kind muß den Widerspruch durch seine(n) gesetzlichen Vertreter erklären, der (die) jedoch der Zustimmung des Kindes bedarf (bedürfen), wenn es mündig ist, d. h. das 14. Lebensjahr vollendet hat. Das voll geschäftsfähige Kind muß den Widerspruch selbst erklären.
+----------------------- ---------------------
+(Datum) (Standesbeamter)
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+ERLEDIGUNGSVERMERK der zur Entgegennahme zuständigen Personenstandsbehörde:
+O Vermerk im Geburtenbuch (P 26.1.1 DA)
+O Bestätigung über Entgegennahme des Vaterschaftsanerkenntnisses
+(§ 32 Abs. 2 PStV)
+O Verständigung der Widerspruchsberechtigten (§ 54 Abs. 4 PStG)
+O Mitteilung an Jugendwohlfahrtsträger (§ 18 Abs. 1 Z 1 PStV)
+O Ausfertigung zum Sammelakt (Zweitbuch) (P 3.2.1 und 39 DA)
+----------------------- ---------------------
+(Datum) (Standesbeamter)
+---------------------------------------------------------------------
