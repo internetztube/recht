@@ -156,6 +156,11 @@ sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antra
 
 § 21a. Die §§ 12 Abs. 1 und 14 in der Fassung des Bundesgesetzes BGBl. Nr. 338 treten mit 1. Juli 1993 in Kraft.
 
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR12098461","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 21b. § 20 Abs. 1 Z 1 und Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Juli 1996 in Kraft.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
