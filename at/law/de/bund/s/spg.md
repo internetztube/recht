@@ -57,6 +57,24 @@ Besorgung des Exekutivdienstes
 (3) Der sicherheitspolizeiliche Exekutivdienst besteht aus dem Streifen- und Überwachungsdienst, der Ausübung der ersten allgemeinen Hilfeleistungspflicht und der Gefahrenabwehr mit den Befugnissen nach dem 3. Teil sowie aus dem Ermittlungs- und dem Erkennungsdienst.
 (4) Der Streifendienst ist im Rahmen der Sprengel der Bundespolizeidirektionen und Bezirksverwaltungsbehörden sowie sprengelübergreifend innerhalb des Landes zu besorgen. Für den Funkstreifendienst sind die notwendigen Einsatzzentralen zu unterhalten, die rund um die Uhr über das öffentliche Fernsprechnetz zum Ortstarif für Notrufe erreichbar sind.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12065558","since":"1996-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+Überwachungsgebühren
+§ 5a. (1) Für besondere Überwachungsdienste durch Organe des öffentlichen Sicherheitsdienstes, die auf Grund der Verwaltungsvorschriften für Vorhaben mit Bescheid angeordnet oder bewilligt werden, sind Überwachungsgebühren einzuheben, wenn es sich um die Überwachung von Vorhaben handelt, die - wenn auch nur mittelbar - Erwerbsinteressen dienen, oder um Vorhaben, für die die Zuseher oder Besucher ein Entgelt zu entrichten haben oder die nicht jedermann zur Teilnahme offenstehen.
+(2) Die Bestimmungen des Abs. 1 finden auf Vorhaben der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der politischen Parteien und der ausländischen in Österreich akkreditierten Vertretungsbehörden keine Anwendung. Dies gilt auch für Überwachungen, die dem vorbeugenden Schutz nach § 22 Abs. 1 Z 2 und 3 dienen.
+(3) Die Festsetzung der Gebührensätze erfolgt nach Maßgabe der durchschnittlichen Aufwendungen; hiebei ist auf das öffentliche Interesse an Vorhaben im Hinblick auf die Gesundheitsvorsorge Bedacht zu nehmen. Die Festsetzung erfolgt
+- 1. für den Bund (§ 5 Abs. 2 Z 1 bis 3 und 5) durch Verordnung des Bundesministers für Inneres und
+- 2. für die Länder und Gemeinden (§ 5 Abs. 2 Z 4 und 5) durch Verordnung der Landesregierung.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR12065559","since":"1996-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Entrichtung der Überwachungsgebühren**
+§ 5b. (1) Die Überwachungsgebühren sind, wenn sie nicht ohne weiteres entrichtet werden, von jener Behörde vorzuschreiben, die die Überwachung anordnet oder bewilligt. Sie fließen der Gebietskörperschaft zu, die den Aufwand der mit der Überwachung betrauten Organe zu tragen hat.
+(2) Der mit der Führung der Organe des öffentlichen Sicherheitsdienstes betrauten Behörde kommt im Verfahren gemäß Abs. 1 Parteistellung zu, soferne sie nicht selbst zur Bescheiderlassung zuständig ist.
+(3) Die Verpflichtung zur Entrichtung von Überwachungsgebühren trifft denjenigen, der das Vorhaben, dessen Überwachung bewilligt oder angeordnet wurde, durchführt. Wurde die Überwachung von einer anderen Person beantragt oder durch das Verschulden einer anderen Person verursacht, so sind die Überwachungsgebühren von dieser zu tragen. Treffen die Voraussetzungen auf mehrere Beteiligte zu, so trifft alle die Verpflichtung zur Entrichtung zu ungeteilter Hand.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12063308","since":"1993-05-01"} -->
 
@@ -488,6 +506,12 @@ Durchführung einer Anhaltung
 - 2. in den Fällen des Abs. 4 vom Völkerrechtssubjekt nach Maßgabe der Rechtsvorschriften
 abgelehnt werden.
 
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR12065561","since":"1996-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Anordnung von Überwachungen**
+§ 48a. Soferne eine besondere Überwachung im Rahmen des Streifen- und Überwachungsdienstes nach § 27a erforderlich ist und die Voraussetzungen für die Einhebung der Überwachungsgebühren (§ 5a Abs. 1) vorliegen, hat die Sicherheitsbehörde die Überwachung von Amts wegen oder auf Antrag desjenigen, der das Vorhaben durchführt, mit Bescheid anzuordnen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12063351","since":"1993-05-01"} -->
 
@@ -917,13 +941,14 @@ Beschwerden wegen Verletzung subjektiver Rechte
 (2) Soweit sich eine Beschwerde auf Daten des Beschwerdeführers bezieht, die gemäß § 62 Abs. 2 Z 2 der Geheimhaltung unterliegen, hat die Datenschutzkommission das Geheimnis auch in ihren Erledigungen zu wahren.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12063393","since":"1993-05-01"} -->
+<!-- {"label":"§ 91","id":"NOR12065564","since":"1996-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Amtsbeschwerde
-§ 91. Der Bundesminister für Inneres kann gegen
+§ 91. (1) Der Bundesminister für Inneres kann gegen
 - 1. Entscheidungen der unabhängigen Verwaltungssenate über Beschwerden gemäß den §§ 88 und 89 oder
 - 2. Entscheidungen der Datenschutzkommission über Beschwerden gemäß § 90
 sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die Behörde.
+(2) Das oberste, mit der Führung der Organe des öffentlichen Sicherheitsdienstes betraute Organ kann gegen Bescheide gemäß § 5b, die der Abänderung im Instanzenzug nicht mehr unterliegen, wegen Rechtswidrigkeit Beschwerde an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die Behörde.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12063394","since":"1993-05-01"} -->
