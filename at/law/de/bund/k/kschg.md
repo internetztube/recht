@@ -654,7 +654,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40045317","since":"2003-10-29","amended_by":"BGBl. I Nr. 91/2003"} -->
+<!-- {"label":"§ 41a","id":"NOR40050351","since":"2004-02-28","amended_by":"BGBl. I Nr. 12/2004"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -675,6 +675,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (14) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen werden.
 (15) Die §§ 6, 28, 30b, 31f und 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2003 treten mit 1. Jänner 2004 in Kraft. Sie sind auf Verträge oder Vertragserklärungen, die vor diesem Zeitpunkt geschlossen bzw. abgegeben worden sind, nicht anzuwenden.
 (16) Die §§ 3 und 31e in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2003 treten mit 1. Jänner 2004 in Kraft.
+(17) Die §§ 27b bis 27i, 28a und 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2004 treten mit 1. Juli 2004 in Kraft. Sie sind nur auf Sachverhalte anzuwenden, die nach diesem Zeitpunkt verwirklicht werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40045318","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
