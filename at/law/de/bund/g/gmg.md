@@ -522,11 +522,12 @@ IX. SCHLUSSBESTIMMUNGEN
 § 52a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12040308","since":"1998-12-05","amended_by":"BGBl. I Nr. 175/1998"} -->
+<!-- {"label":"§ 53","id":"NOR40024950","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1994 in Kraft.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem im Abs. 1 genannten Zeitpunkt in Kraft treten.
+(2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) §§ 3, 4 Abs. 3, § 15a samt Überschrift, § 16 Abs. 2, §§ 16a, 16b und 17 Abs. 1, § 28 Abs. 1 Z 2 und 3, § 28 Abs. 3, § 33 Abs. 1 Z 5, § 38 Abs. 6 sowie §§ 52 und 52a in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1998 treten mit Beginn des zweiten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 175/1998 folgenden Monats in Kraft. Zugleich treten § 4 Abs. 3 und 5 sowie § 28 Abs. 1 Z 2 in der bisher geltenden Fassung außer Kraft.
+(4) § 46 Abs. 1 bis 3, § 47 Abs. 2, 4 und 5, § 48 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12037502","since":"1994-04-01"} -->
