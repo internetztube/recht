@@ -1784,6 +1784,20 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 § 180. Die §§ 12a, 27a und 159a in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 treten mit 1. Jänner 1996 in Kraft.
 
+## § 182
+<!-- {"label":"§ 182","id":"NOR12116122","since":"1996-08-21","amended_by":"BGBl. I Nr. 142/1998"} -->
+
+§ 182. (1) Es treten in Kraft:
+- 1. mit 1. August 1996 die §§ 1 Abs. 1 Z 1, 6, 7 und 12, 2 Abs. 1 Z 4, 4, 5 Abs. 3, 7, 17, 19 Abs. 4 bis 7, 21 Abs. 1, 22 Abs. 4, 22a Abs. 1, 26a Abs. 2 Z 1 und Abs. 3, 26c, 43 Abs. 3, 50 Abs. 1, 55 Abs. 3, 56 Abs. 9 und 11, 59 Abs. 3, 64 Abs. 3, 83 Abs. 1 und 2, 96 Abs. 2 und 3, 108 Abs. 4, 112 Abs. 6, 119, 132 Abs. 5 Z 1, 133 Abs. 1, 136, 146 Abs. 3, 151 Abs. 4 sowie 160 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996 und die Aufhebung des § 2 Abs. 1 Z 3;
+- 2. mit 1. Jänner 1997 der § 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996;
+- 3. rückwirkend mit 1. Juli 1996 § 70a Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996;
+- 4. rückwirkend mit 1. Mai 1996 § 181 in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996;
+- 5. rückwirkend mit 1. Mai 1995 § 19 Abs. 1 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996;
+- 6. rückwirkend mit 1. Jänner 1995 § 59 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996.
+(2) § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 414/1996 ist für am 31. Juli 1996 bestehende Fälle des § 7 Abs. 1 Z 1 und 3 mit der Maßgabe anzuwenden, daß die Erhöhung der Beitragsgrundlage ab Beginn des jeweiligen Karenzurlaubes vorzunehmen ist.
+(3) Leidet ein Versicherter am 1. August 1996 an einer Krankheit, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 1. Juli 1997 gestellt wird. Die Leistungen sind frühestens ab 1. August 1996 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
+(4) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 1. Juli 1997 gestellt wird. Die Leistungen sind frühestens ab 1. August 1996 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
