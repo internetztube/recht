@@ -31,3 +31,8 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR12159597","since":"1999-03-31"} -->
 
 § 4. Die Vergütungen sind vierteljährlich anzuweisen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40024842","since":"2001-11-10","amended_by":"BGBl. II Nr. 388/2001"} -->
+
+§ 5. Die Bestimmungen der §§ 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 388/2001 treten mit 1. Jänner 2002 in Kraft.

@@ -56,3 +56,8 @@ Ausbildungsbestätigungen (§ 16 FZG) ................. 1 200 S,
 6. für sonstige Amtshandlungen, die im überwiegenden
 Privatinteresse der Partei liegen, soweit nicht eine
 andere Tarifpost angewendet werden kann ............. 150 S.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40024871","since":"2001-11-10","amended_by":"BGBl. II Nr. 388/2001"} -->
+
+§ 7. Die Bestimmungen des § 6 Z 1 bis 6 in der Fassung der Verordnung BGBl. II Nr. 388/2001 treten mit 1. Jänner 2002 in Kraft.
