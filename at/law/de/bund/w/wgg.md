@@ -160,6 +160,13 @@ language_status: "official"
 **Zwingende Vertragsbestimmungen**
 § 18. In Verträgen im Sinne des § 13 Abs. 1 sind die zu erbringenden Grund- und Baukosten getrennt anzuführen und Berechnungsgrundlagen (Preisbasis) aufzunehmen, die nicht länger als ein Jahr, gerechnet vom Vertragsabschluß, zurückliegen und die, sofern mit der Bauführung nicht innerhalb eines Jahres begonnen wird, mit Baubeginn entsprechend berichtigt werden. Ferner sind in den Miet- und sonstigen Nutzungsverträgen der in § 17 Abs. 4 erster Satz angeführte Zeitpunkt sowie jene Beträge anzuführen, die im Zusammenhang mit dem erstmaligen Bezug des Miet- oder sonstigen Nutzungsgegenstandes als Grund- und Baukostenbeiträge zu leisten waren oder sind.
 
+## Art. 1 § 19
+<!-- {"label":"Art. 1 § 19","id":"NOR12148589","since":"1986-01-01","amended_by":"BGBl. Nr. 340/1987"} -->
+
+**Jährliche Abrechnungen**
+§ 19. (1) Eine die Baulichkeit verwaltende Bauvereinigung hat die Interessen aller Mieter oder sonstigen Nutzungsberechtigten zu wahren sowie spätestens zum 30. Juni eines jeden Jahres jedem Mieter oder sonstigen Nutzungsberechtigten je eine Abrechnung über die Entgeltbestandteile nach § 14 Abs. 1 Z 5 einschließlich der Einnahmen aus der Vermietung oder Überlassung von Dach- oder Fassadenflächen zu Werbezwecken, nach § 14 Abs. 1 Z 7 und über den neben dem Entgelt eingehobenen Erhaltungs- und Verbesserungsbeitrag nach § 14d für das vorausgegangene Kalenderjahr zu legen und in geeigneter Weise Einsicht in die Belege zu gewähren. Ebenso sind die nach § 14 Abs. 8 einfließenden Beträge einzurechnen. Auf Verlangen der Mieter oder sonstigen Nutzungsberechtigten sind von den eingesehenen Belegen auf ihre Kosten Abschriften (Ablichtungen) anfertigen zu lassen. Je ein Exemplar der Abrechnung ist beim Hausbesorger oder an sonst geeigneter Stelle zur Einsicht aufzulegen. Soweit gegen die gelegten Abrechnungen nicht binnen vier Monaten ab Auflage begründete Einwendungen erhoben werden, gelten sie als endgültig geprüft und anerkannt.
+(2) Kommt die Bauvereinigung der im Abs. 1 ausgesprochenen Verpflichtung zur Abrechnung und Einsichtsgewährung nicht nach, so ist sie auf Antrag eines Mieters oder sonstigen Nutzungsberechtigten vom Gericht dazu zu verhalten. § 20 Abs. 4 des Mietrechtsgesetzes gilt sinngemäß.
+
 ## Art. 1 § 21
 <!-- {"label":"Art. 1 § 21","id":"NOR12148591","since":"1980-01-01"} -->
 
