@@ -536,7 +536,7 @@ Datenübermittlung
 (2) Die zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen ist verpflichtet, den Geschäftsstellen des Arbeitsmarktservice alle zur Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben notwendigen Daten, die sie im Rahmen von Kontrollen oder bei der Führung der zentralen Verwaltungsstrafevidenz erhoben hat, in einer für das Arbeitsmarktservice technisch geeigneten Form zur Verfügung zu stellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40029960","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 28","id":"NOR40037107","since":"2002-12-03","amended_by":"BGBl. I Nr. 160/2002"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -568,8 +568,8 @@ mit Geldstrafe bis zu 1 200 Euro.
 (4) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
 (5) Die Bezirksverwaltungsbehörde hat bei Übertretungen nach Abs. 1 Z 1 die unberechtigte Beschäftigung eines Ausländers zu schlechteren Lohn- und Arbeitsbedingungen als sie die jeweils anzuwendenden Normen der kollektiven Rechtsgestaltung vorsehen, bei der Strafbemessung als besonders erschwerend zu berücksichtigen.
 (6) Gemäß Abs. 1 Z 1 ist neben dem Beschäftiger (Auftragnehmer) auch sein Auftraggeber (Generalunternehmer) zu bestrafen, sofern der Auftrag im Rahmen der Tätigkeit des Auftraggebers als Unternehmer erfolgt und der Auftraggeber (Generalunternehmer)
-- 1. im Vertrag mit seinem Auftragnehmer die Einhaltung der Bestimmungen dieses Bundesgesetzes nicht zwingend vereinbart hat oder
-- 2. die ihm zumutbare regelmäßige Beaufsichtigung des Auftragnehmers während der Auftragserfüllung unterlassen hat oder
+- 1. (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 160/2002)
+- 2. (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 160/2002)
 - 3. die Verletzung der Bestimmungen dieses Bundesgesetzes durch den Auftragnehmer bei der Vertragserfüllung wissentlich geduldet hat.
 (7) Wird ein Ausländer in Betriebsräumen, an Arbeitsplätzen oder auf auswärtigen Arbeitsstellen eines Unternehmens angetroffen, die im allgemeinen Betriebsfremden nicht zugänglich sind, ist das Vorliegen einer nach diesem Bundesgesetz unberechtigten Beschäftigung von der Bezirksverwaltungsbehörde ohne weiteres anzunehmen, wenn der Beschäftiger nicht glaubhaft macht, daß eine unberechtigte Beschäftigung nicht vorliegt.
 
