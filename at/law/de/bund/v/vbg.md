@@ -1158,7 +1158,7 @@ aufweisen.
 (5) § 4 Abs. 4 und 5 BDG 1979 ist auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40013529","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40013530","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1430,16 +1430,18 @@ verwendet werden, gebührt keine Erzieherzulage.
 (6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach §8a Abs.2.
 
 ## § 44e
-<!-- {"label":"§ 44e","id":"NOR12116656","since":"1998-09-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+<!-- {"label":"§ 44e","id":"NOR40013532","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Abgeltungen für mehrtägige Schulveranstaltungen und Abgeltung
-für die Vorbereitung auf die mündliche Prüfung im Rahmen einer
-Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und
-Abschlußprüfung
-§ 44e. Den Vertragslehrern des Entlohnungsschemas II L gebühren die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a des Gehaltsgesetzes 1956 und die Abgeltung für die Vorbereitung auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach § 63b des Gehaltsgesetzes 1956.
+**Vergütungen und Abgeltungen**
+§ 44e. Den Vertragslehrern des Entlohnungsschemas II L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
+- 1. die Vergütung für die Führung der Klassenvorstandsgeschäfte nach den §§ 61a, 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1,
+- 2. die Vergütung für Kustodiate und Nebenleistungen nach den §§ 61b, 61d und 61e Abs. 1 Z 2 und 3 und Abs. 2 Z 2 bis 4,
+- 3. die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a,
+- 4. die Abgeltung für die Vorbereitung auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlussprüfung nach § 63b
+des Gehaltsgesetzes 1956.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12112913","since":"1998-09-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 45","id":"NOR40031232","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für Mehrdienstleistung
 § 45. (1) Soweit die folgenden Absätze nicht anderes bestimmen, ist
