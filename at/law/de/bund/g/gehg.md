@@ -1457,40 +1457,6 @@ Abgeltung der Lehrtätigkeit der Universitätsassistenten
 (7) Werden einem Universitätsassistenten von einer anderen Fakultät, Universität oder Universität der Künste Lehraufträge erteilt, sind diese Lehrauftragsstunden in die Berechnung der Abgeltung der Lehrtätigkeit des Universitätsassistenten gemäß Abs. 3, 5 und 6 einzubeziehen. In die Berechnung der Abgeltung gemäß Abs. 1 sind solche Lehrauftragsstunden nur im Falle einer Lehrtätigkeit an einer Universität (Hochschule künstlerischer Richtung) des Dienstortes zu berücksichtigen. Eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen gebührt nicht.
 (8) Die in den Abs. 3 und 4 angeführten Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der folgenden Jahre um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR40001800","since":"2000-01-14"} -->
-
-Amtszulagen
-§ 53. (1) Den in Abs. 4 und 5 aufgezählten akademischen Funktionären gemäß UOG sowie den in Abs. 4 bis 6 aufgezählten akademischen Funktionären gemäß KH-OG und AOG gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
-(2) Die Amtszulagengruppe richtet sich nach der Zahl der ordentlichen inskribierten Hörer des vorangegangenen Studienjahres auf Grund der Österreichischen Hochschulstatistik des Österreichischen Statistischen Zentralamtes.
-(3) Es werden zugewiesen
-------------------------------------------------------------------
-der Amtszu-
-lagengruppe I II III IV
-------------------------------------------------------------------
-Universitäten mehr als mehr als mehr als 2 000 oder
-(Universitäten 10 000 5 000 2 000 weniger
-der Künste) Hörern Hörern Hörern Hörern
-mit
-------------------------------------------------------------------
-Fakultäten mehr als mehr als mehr als 2 000 oder
-mit 10 000 5 000 2 000 weniger
-Hörern Hörern Hörern Hörern
-(4) Die Amtszulage beträgt im Studienjahr
-------------------------------------------------------------------
-in der Amtszu- I II III IV
-lagengruppe -------------------------------------------------
-Schilling
-------------------------------------------------------------------
-für den Rektor 130 000 105 000 85 000 70 000
-------------------------------------------------------------------
-für den Dekan 70 000 60 000 45 000 30 000
-(5) Dem Stellvertreter des Rektors gebührt eine Amtszulage in der Höhe von 50 vH der Amtszulage des Rektors seiner Universität (Hochschule); dem Stellvertreter des Dekans gebührt eine Amtszulage von 50 vH der Amtszulage des Dekans seiner Fakultät.
-(6) Für Abteilungsleiter (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten ordentlichen Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
-(7) Wird die Funktion nur während eines Teiles des Studienjahres ausgeübt, so gebührt für jeden vollen Monat der Ausübung ein Zwölftel der Amtszulage.
-(8) Die Amtszulage erhöht sich jeweils zum 1. Oktober eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangen Jahr ansteigt.
-(9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
-
 ## § 53a
 <!-- {"label":"§ 53a","id":"NOR40010710","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
