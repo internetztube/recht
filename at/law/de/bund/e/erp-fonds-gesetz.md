@@ -122,6 +122,15 @@ Jahresprogramm und Richtlinien.
 (4) Die Geschäftsführung ist mit Zustimmung der Fachkommission berechtigt, Einrichtungen, die eigens zur Ausübung von Treuhandfunktionen für den Wiederaufbau bestimmter Wirtschaftszweige gegründet und bisher auf diesem Gebiete tätig waren, mit Aufgaben der in Abs. 3 genannten Prüfung zu betrauen.
 (5) Die ERP-Kreditkommission hat auf Grund des Antrages der Geschäftsführung, die Fachkommissionen haben auf Grund des Antrages des Bundesministeriums, das den Vorsitz in diesen Kommissionen führt, zu entscheiden, ob eine Zustimmung des Fonds zu der beantragten Kreditgewährung zu erteilen ist.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12068919","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1994"} -->
+
+**§ 18.**
+(1) Das ermächtigte Kreditinstitut hat nach Maßgabe der Zustimmung des Fonds (§ 17 Abs. 1) und gemäß den Bestimmungen des Treuhandvertrages mit dem Kreditwerber einen Kreditvertrag abzuschließen.
+(2) Pfandrechte und Rechte aus sonstigen Sicherheiten für Investitionskredite sind zugunsten des ermächtigten Kreditinstitutes zu bestellen; hiebei sind dem Namen des ermächtigten Kreditinstitutes die Worte beizufügen: „als Treuhänder des ERP-Fonds“. Diese Beifügung ist in den öffentlichen Büchern auf Antrag des Fonds anzumerken und zu löschen oder die Beschränkung ihrer Wirkung auf einen Teilbetrag des Pfandrechtes anzumerken. Die Anmerkung hat die Wirkung, daß der Fonds berechtigt ist, jederzeit durch Antrag an das Grundbuchgericht oder an das für das Schiffsregister zuständige Gericht die Sicherheiten auf sich zu übertragen und in ein anhängiges Exekutionsverfahren einzutreten.
+(3) Das Kreditinstitut hat vom Kreditnehmer eine Kreditverwendungsübersicht des gewährten Investitionskredites, die entsprechend den Bestimmungen des Kreditvertrages alle Positionen des Investitionsvorhabens und die darauf entfallenden Kredit- und Eigenmittelbeträge enthält, zu verlangen. Der Fonds kann im Treuhandvertrag bestimmen, daß die Kreditverwendungsübersicht außer in Fällen eines Kleinkredites von ihm gegenzuzeichnen ist.
+(4) Das Kreditinstitut hat dem Kreditnehmer den Investitionskredit grundsätzlich erst zum Zeitpunkt seiner tatsächlichen Verwendung flüssig zu machen. Zu diesem Zweck hat es einen Verwendungsnachweis zu verlangen und die Übereinstimmung des Verwendungsnachweises mit der Kreditverwendungsübersicht zu prüfen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12068920","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
