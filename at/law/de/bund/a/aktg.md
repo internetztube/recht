@@ -644,10 +644,11 @@ Mitglieder
 (4) Der Aufsichtsrat kann die Bestellung zum Vorstandsmitglied und die Ernennung zum Vorsitzenden des Vorstands widerrufen, wenn ein wichtiger Grund vorliegt. Ein solcher Grund ist namentlich grobe Pflichtverletzung, Unfähigkeit zur ordnungsgemäßen Geschäftsführung oder Entziehung des Vertrauens durch die Hauptversammlung, es sei denn, daß das Vertrauen aus offenbar unsachlichen Gründen entzogen worden ist. Dies gilt auch für den vom ersten Aufsichtsrat bestellten Vorstand. Der Widerruf ist wirksam, solange nicht über seine Unwirksamkeit rechtskräftig entschieden ist. Ansprüche aus dem Anstellungsvertrag werden hiedurch nicht berührt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12027322","since":"1966-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR40061660","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 § 76. Bestellung durch das Gericht
-Soweit die zur Vertretung der Gesellschaft erforderlichen Vorstandsmitglieder fehlen, hat sie in dringenden Fällen das Gericht auf Antrag eines Beteiligten für die Zeit bis zur Behebung des Mangels zu bestellen.
+(1) Soweit die zur Vertretung der Gesellschaft erforderlichen Vorstandsmitglieder fehlen, hat sie in dringenden Fällen das Gericht auf Antrag eines Beteiligten für die Zeit bis zur Behebung des Mangels zu bestellen.
+(2) Der Beschluss über die Bestellung des Vorstandsmitglieds ist mit dessen Zustimmung sowie, sofern im Beschluss nichts anderes angeordnet ist, mit Zustellung an das Vorstandsmitglied wirksam.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12027323","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -2403,6 +2404,14 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 **Umsetzung**
 **(Anm.: aus BGBl. I Nr. 118/2002, zu § 57, BGBl. Nr. 98/1965)**
 Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
+
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061661","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu § 76, BGBl. Nr. 98/1965)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160206","since":"1990-08-01"} -->

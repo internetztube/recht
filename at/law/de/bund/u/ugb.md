@@ -186,10 +186,10 @@ Firmenbuch.
 (2) Die Verjährung beginnt im Falle des § 25 Abs. 1 mit dem Ende des Tages, an welchem der neue Inhaber der Firma in das Firmenbuch des Gerichts der Hauptniederlassung eingetragen worden ist, im Falle des § 25 Abs. 3 mit dem Ende des Tages, an welchem die Kundmachung der Übernahme stattgefunden hat. Konnte der Gläubiger die Leistung erst in einem späteren Zeitpunkte verlangen, so beginnt die Verjährung mit diesem Zeitpunkte.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12021560","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 27","id":"NOR40061598","since":"2004-12-31"} -->
 
 § 27. (1) Wird ein zu einem Nachlasse gehörendes Handelsgeschäft von dem Erben fortgeführt, so finden auf die Haftung des Erben für die früheren Geschäftsverbindlichkeiten die Vorschriften des § 25 entsprechende Anwendung.
-(2) Die unbeschränkte Haftung nach § 25 Abs. 1 tritt nicht ein, wenn die Fortführung des Geschäfts vor dem Ablauf von drei Monaten eingestellt wird. Die dreimonatige Frist läuft von der Einantwortung der Verlassenschaft oder, wenn dem Erben die Besorgung und Benutzung der Verlassenschaft nach § 810 des österreichischen Bürgerlichen Gesetzbuchs überlassen worden ist, von der Erlassung dieser Anordnung. Ist der Erbe nicht eigenberechtigt und ist für ihn kein gesetzlicher Vertreter bestellt, so endet diese Frist nicht vor dem Ablauf von drei Monaten seit der Bestellung eines gesetzlichen Vertreters oder seit dem Eintritt der unbeschränkten Handlungsfähigkeit des Erben.
+(2) Die unbeschränkte Haftung tritt nicht ein, wenn die Fortführung des Unternehmens innerhalb von drei Monaten nach Einantwortung eingestellt oder die Haftung in sinngemäßer Anwendung des § 25 Abs. 2 ausgeschlossen wird. Ist der Erbe nicht eigenberechtigt und ist für ihn kein gesetzlicher Vertreter bestellt, so endet diese Frist nicht vor dem Ablauf von drei Monaten seit der Bestellung eines gesetzlichen Vertreters oder seit dem Eintritt der unbeschränkten Handlungsfähigkeit des Erben.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12021561","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1303,12 +1303,12 @@ E. Rechnungsabgrenzungsposten.
 (2) In der Bilanz oder im Anhang sind die Zuweisung und die Auflösung entsprechend den Posten des Anlagevermögens gesondert anzuführen.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR12038638","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 231","id":"NOR40061601","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **VIERTER TITEL**
 **Gewinn- und Verlustrechnung**
 **Gliederung**
-§ 231. (1) Die Gewinn- und Verlustrechnung ist in Staffelform nach dem Gesamtkostenverfahren oder dem Umsatzkostenverfahren aufzustellen. In ihr sind unbeschadet einer weiteren Gliederung die nachstehend bezeichneten Posten in der angegebenen Reihenfolge gesondert auszuweisen, sofern nicht eine abweichende Gliederung vorgeschrieben ist.
+§231. (1) Die Gewinn- und Verlustrechnung ist in Staffelform nach dem Gesamtkostenverfahren oder dem Umsatzkostenverfahren aufzustellen. In ihr sind unbeschadet einer weiteren Gliederung die nachstehend bezeichneten Posten in der angegebenen Reihenfolge gesondert auszuweisen, sofern nicht eine abweichende Gliederung vorgeschrieben ist.
 (2) Bei Anwendung des Gesamtkostenverfahrens sind auszuweisen:
 - 1. Umsatzerlöse;
 - 2. Veränderung des Bestands an fertigen und unfertigen Erzeugnissen sowie an noch nicht abrechenbaren Leistungen;
@@ -1323,7 +1323,7 @@ E. Rechnungsabgrenzungsposten.
 - 6. Personalaufwand:
   - a) Löhne,
   - b) Gehälter,
-  - c) Aufwendungen für Abfertigungen,
+  - c) Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen,
   - d) Aufwendungen für Altersversorgung,
   - e) Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge,
   - f) sonstige Sozialaufwendungen;
@@ -1331,9 +1331,9 @@ E. Rechnungsabgrenzungsposten.
   - a) auf immaterielle Gegenstände des Anlagevermögens und Sachanlagen sowie auf aktivierte Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes,
   - b) auf Gegenstände des Umlaufvermögens, soweit diese die im Unternehmen üblichen Abschreibungen überschreiten;
 - 8. sonstige betriebliche Aufwendungen:
-  - a) Steuern, soweit sie nicht unter Z 21 fallen,
+  - a) Steuern, soweit sie nicht unter Z21 fallen,
   - b) übrige;
-- 9. Zwischensumme aus Z 1 bis 8;
+- 9. Zwischensumme aus Z1 bis 8;
 - 10. Erträge aus Beteiligungen,
 davon aus verbundenen Unternehmen;
 - 11. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens,
@@ -1346,7 +1346,7 @@ davon sind gesondert auszuweisen:
   - a) Abschreibungen
   - b) Aufwendungen aus verbundenen Unternehmen;
     - 15. Zinsen und ähnliche Aufwendungen, davon betreffend verbundene Unternehmen;
-    - 16. Zwischensumme aus Z 10 bis 15;
+    - 16. Zwischensumme aus Z10 bis 15;
     - 17. Ergebnis der gewöhnlichen Geschäftstätigkeit;
     - 18. außerordentliche Erträge;
     - 19. außerordentliche Aufwendungen;
@@ -1357,7 +1357,7 @@ davon sind gesondert auszuweisen:
     - 24. Auflösung von Kapitalrücklagen;
     - 25. Auflösung von Gewinnrücklagen;
     - 26. Zuweisung zu unversteuerten Rücklagen;
-    - 27. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z 23 bis 27 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
+    - 27. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z23 bis 27 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
     - 28. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
     - 29. Bilanzgewinn/Bilanzverlust.
 (3) Bei Anwendung des Umsatzkostenverfahrens sind auszuweisen:
@@ -1371,7 +1371,7 @@ davon sind gesondert auszuweisen:
 - 5. Vertriebskosten;
 - 6. Verwaltungskosten;
 - 7. sonstige betriebliche Aufwendungen;
-- 8. Zwischensumme aus Z 1 bis 7;
+- 8. Zwischensumme aus Z1 bis 7;
 - 9. Erträge aus Beteiligungen,
 davon aus verbundenen Unternehmen;
 - 10. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens,
@@ -1384,7 +1384,7 @@ davon sind gesondert auszuweisen:
   - a) Abschreibungen
   - b) Aufwendungen aus verbundenen Unternehmen;
 - 14. Zinsen und ähnliche Aufwendungen, davon betreffend verbundene Unternehmen;
-- 15. Zwischensumme aus Z 9 bis 14;
+- 15. Zwischensumme aus Z9 bis 14;
 - 16. Ergebnis der gewöhnlichen Geschäftstätigkeit;
 - 17. außerordentliche Erträge;
 - 18. außerordentliche Aufwendungen;
@@ -1395,7 +1395,7 @@ davon sind gesondert auszuweisen:
 - 23. Auflösung von Kapitalrücklagen;
 - 24. Auflösung von Gewinnrücklagen;
 - 25. Zuweisung zu unversteuerten Rücklagen;
-- 26. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z 22 bis 26 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
+- 26. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z22 bis 26 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
 - 27. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
 - 28. Bilanzgewinn/Bilanzverlust.
 
@@ -1444,7 +1444,7 @@ Insbesondere sind anzugeben:
 - 4. bei Inanspruchnahme von § 206 Abs. 3 der im Geschäftsjahr und der insgesamt über die Herstellungskosten hinaus angesetzte Betrag.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR12040487","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 237","id":"NOR40061602","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Ergänzende Angaben zur Erläuterung der Bilanz**
 **und der Gewinn- und Verlustrechnung**
@@ -1461,8 +1461,8 @@ diese Haftungsverhältnisse sind aufzugliedern und zu erläutern; Haftungen gege
   - a) der Materialaufwand und Aufwendungen für bezogene Leistungen des Geschäftsjahrs gemäß § 231 Abs. 2 Z 5,
   - b) der Personalaufwand des Geschäftsjahrs, gegliedert gemäß § 231 Abs. 2 Z 6;
 - 5. wesentliche Verluste aus dem Abgang von Vermögensgegenständen des Anlagevermögens;
-- 6. zum in der Gewinn- und Verlustrechnung ausgewiesenen Posten „Steuern vom Einkommen und vom Ertrag“
-  - a) die Auswirkung der Veränderung der unversteuerten Rücklagen auf den Posten „Steuern vom Einkommen und vom Ertrag“ des Geschäftsjahrs,
+- 6. zum in der Gewinn- und Verlustrechnung ausgewiesenen Posten „Steuern vom Einkommen und vom Ertrag”
+  - a) die Auswirkung der Veränderung der unversteuerten Rücklagen auf den Posten „Steuern vom Einkommen und vom Ertrag” des Geschäftsjahrs,
   - b) in welchem Umfang die Steuern vom Einkommen und vom Ertrag das Ergebnis der gewöhnlichen Geschäftstätigkeit und das außerordentliche Ergebnis belasten,
   - c) der gemäß § 198 Abs. 10 aktivierbare Betrag, wenn er in der Bilanz nicht gesondert ausgewiesen wird;
 - 7. Rückstellungen, die in der Bilanz nicht gesondert ausgewiesen werden, wenn sie einen erheblichen Umfang haben; diese Rückstellungen sind zu erläutern;
@@ -1472,7 +1472,8 @@ diese Haftungsverhältnisse sind aufzugliedern und zu erläutern; Haftungen gege
 - 9. die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen sowie nach geographisch bestimmten Märkten, soweit sich, unter Berücksichtigung der Organisation des Verkaufs von für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Erzeugnissen und der für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Dienstleistungen, die Tätigkeitsbereiche und geographisch bestimmten Märkte untereinander erheblich unterscheiden; die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nach vernünftiger kaufmännischer Beurteilung geeignet ist, dem Unternehmen oder einem Unternehmen, von dem das Unternehmen mindestens den fünften Teil der Anteile besitzt einen erheblichen Nachteil zuzufügen; die Anwendung dieser Ausnahme ist im Anhang anzugeben;
 - 10. der in der Bilanz nicht gesondert ausgewiesene Betrag der Einlagen von stillen Gesellschaftern;
 - 11. bei der Anwendung einer Bewertungsmethode gemäß § 209 Abs. 2 die Unterschiedsbeträge für die jeweilige Gruppe, wenn die Bewertung im Vergleich zu einer Bewertung auf der Grundlage des letzten vor dem Abschlußstichtag bekannten Börsenkurses oder Marktpreises einen erheblichen Unterschied aufweist;
-- 12. Name und Sitz des Mutterunternehmens der Gesellschaft, das den Konzernabschluß für den größten Kreis von Unternehmen aufstellt, und ihres Mutterunternehmens, das den Konzernabschluß für den kleinsten Kreis von Unternehmen aufstellt, sowie im Fall der Offenlegung der von diesen Mutterunternehmen aufgestellten Konzernabschlüsse der Ort, wo diese erhältlich sind.
+- 12. Name und Sitz des Mutterunternehmens der Gesellschaft, das den Konzernabschluß für den größten Kreis von Unternehmen aufstellt, und ihres Mutterunternehmens, das den Konzernabschluß für den kleinsten Kreis von Unternehmen aufstellt, sowie im Fall der Offenlegung der von diesen Mutterunternehmen aufgestellten Konzernabschlüsse der Ort, wo diese erhältlich sind;
+- 13. die im Posten § 231 Abs. 2 Z 6 lit. c enthaltenen Aufwendungen für Abfertigungen oder ein Hinweis, dass der Posten nur mehr aus Leistungen an betriebliche Mitarbeitervorsorgekassen besteht.
 
 ## § 237a
 <!-- {"label":"§ 237a","id":"NOR40046934","since":"2004-01-01"} -->
@@ -5592,7 +5593,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40050340","since":"2004-01-01","amended_by":"BGBl. I Nr. 14/2004"} -->
+<!-- {"label":"§ 906","id":"NOR40061613","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5605,6 +5606,8 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (8) Rückstellungen im Sinne von § 198 Abs. 8 Z 4 lit. d für Verpflichtungen zur Rücknahme und Verwertungen von Altfahrzeugen gemäß § 5 der auf Grund von § 14 Abs. 1 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, erlassenen Altfahrzeugeverordnung vom 6. November 2002, BGBl. II Nr. 407/2002, sind erstmals im Jahresabschluss für das nach dem 5. November 2002 endende Geschäftsjahr zu bilden. Soweit sich diese Verpflichtungen auf Fahrzeuge beziehen, die vor dem 1. Juli 2002 in Verkehr gebracht wurden, darf der Unterschiedsbetrag zwischen der nach § 198 Abs. 8 Z 4 lit. d anzusetzenden Rückstellung und dem Betrag, der sich bei Ansammlung der Rückstellung in gleichmäßig bemessenen Jahresraten ergibt, als gesonderter Aktivposten, der in der Bilanz unter der Bezeichnung “Abgrenzungsposten gemäß § 906 Abs. 8 HGB” vor dem Anlagevermögen auszuweisen ist, in die Bilanz aufgenommen werden. Dabei ist ein Ansammlungszeitraum zugrundezulegen, der mit dem nach dem 5. November 2002 endenden Geschäftsjahr beginnt und mit dem letzten vor dem 1. Jänner 2007 endenden Geschäftsjahr endet. Durch den Ansatz des Aktivpostens darf der ausschüttbare Gewinn nicht erhöht werden.
 (9) § 454 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Investitionen anzuwenden, zu denen der gebundene Unternehmer zur Durchführung des Vertriebsbindungsvertrags nach In-Kraft-Treten dieser Bestimmung verpflichtet wird. Bereits bestehende Ansprüche bleiben unberührt.
 (10) Die §§ 237a, 242 Abs. 2, 243 Abs. 2 Z 5, 266 Z 9 und 10, 267 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2003 treten am 1. Jänner 2004 in Kraft und sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2003 beginnen.
+(11) Die §§ 221 Abs. 1 bis 3 und 7, 228 Abs. 3, 243, 245 Abs. 5, 245a, 246 Abs. 1 und 3, 247 Abs. 1, 250 Abs. 1, 265 Abs. 2 Z 1, 267 und 274 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 treten mit 1. Jänner 2005 in Kraft. Sie sind für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen. Für den Eintritt der Rechtsfolgen der §§ 221 Abs. 1 und 2, sowie 246 Abs. 1 sind die geänderten Größenmerkmale auch für Beobachtungszeiträume nach §§ 221 Abs. 4 und 246 Abs. 2 anzuwenden, die vor diesem Zeitpunkt liegen. Die §§ 248 und 260 Abs. 3 treten mit 1. Jänner 2005 außer Kraft.
+(12) Art. 4 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, Abl. Nr. L 243 vom 11.9.2002 S.1, muss von Unternehmen, von denen lediglich Schuldtitel zum Handel an einem geregelten Markt im Sinne des § 2 Z 37 BWG zugelassen sind, erst für Geschäftsjahre angewendet werden, die nach dem 31. Dezember 2006 beginnen. Dasselbe gilt für Unternehmen, deren Wertpapiere zum öffentlichen Handel in einem Nichtmitgliedstaat der EU zugelassen sind und die zu diesem Zweck seit einem Geschäftsjahr, das vor dem 11. September 2002 begonnen hat, international anerkannte Rechnungslegungsstandards anwenden. In diesen Fällen ist § 245a HGB in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1999 weiterhin anwendbar.
 
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR40046953","since":"2003-12-17"} -->
@@ -5629,6 +5632,14 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 **Umsetzung**
 **(Anm.: aus BGBl. I Nr. 118/2002, zu den §§ 352 und 353, dRGBl. S 219/1897)**
 Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
+
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061614","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 27, 221, 228, 231, 237, 243, 245 248, 250, 260, 265, 267, 274 und 906, dRGBl. S 219/1897)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160159","since":"1990-08-01"} -->

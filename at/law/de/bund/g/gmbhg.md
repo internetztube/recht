@@ -147,10 +147,11 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (3) Im Gesellschaftsvertrag kann die Bestellung von Geschäftsführern durch den Bund, ein Land oder durch eine andere öffentlichrechtliche Körperschaft vorbehalten werden.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12023002","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 15a","id":"NOR40061658","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 § 15a. (1) Soweit die zur Vertretung der Gesellschaft erforderlichen Geschäftsführer fehlen, hat sie in dringenden Fällen das Gericht auf Antrag eines Beteiligten für die Zeit bis zur Behebung des Mangels zu bestellen.
 (2) Dies gilt auch, wenn kein Geschäftsführer seinen gewöhnlichen Aufenthalt im Inland hat.
+(3) Der Beschluss über die Bestellung des Geschäftsführers ist mit dessen Zustimmung sowie, sofern im Beschluss nichts anderes angeordnet ist, mit Zustellung an den Geschäftsführer wirksam.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12039462","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -1208,6 +1209,14 @@ Soweit in anderen Bundesgesetzen oder in Verordnungen auf Bestimmungen verwiesen
 (5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
 (6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
 (7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061659","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu § 15a, RGBl. Nr. 58/1906)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160175","since":"1990-08-01"} -->
