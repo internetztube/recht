@@ -88,19 +88,19 @@ language_status: "official"
 (8) Ist der Entschädigungswerber nach Einbringung des Entschädigungsantrages verstorben, so ist das Verfahren mit der Verlassenschaft nur dann fortzusetzen, wenn diese durch einen gerichtlich bestellten Vertreter oder einen Erben vertreten ist, dem die Besorgung und Verwaltung des Nachlasses gemäß § 145 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen überlassen wurde. Ist dies nicht der Fall, so ist das Verfahren erst mit dem durch die Einantwortungsurkunde legitimierten Erben oder dem Vermächtnisnehmer, der mit dem Entschädigungsanspruch bedacht wurde, fortzusetzen. Die in den Abs. 1, 4 und 5 festgesetzten Fristen werden durch den Tod des Entschädigungswerbers bis zum Vorliegen einer der vorgenannten Voraussetzungen unterbrochen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12006199","since":"1962-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12014407","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-§ 11. (1) Zur Entscheidung über einen Antrag gemäß § 10 Abs. 4 oder 5 dieses Bundesgesetzes ist das Landes- oder Kreisgericht zuständig, in dessen Sprengel der Antragsteller im Zeitpunkt der Stellung des Antrages seinen Wohnsitz oder gewöhnlichen Aufenthalt, bei juristischen Personen seinen Sitz im Inland hat. In Ermangelung eines solchen ist das Landesgericht für Zivilrechtssachen Wien ausschließlich zuständig.
+§ 11. (1) Zur Entscheidung über einen Antrag gemäß § 10 Abs. 4 oder 5 dieses Bundesgesetzes ist das Landesgericht zuständig, in dessen Sprengel der Antragsteller im Zeitpunkt der Stellung des Antrages seinen Wohnsitz oder gewöhnlichen Aufenthalt, bei juristischen Personen seinen Sitz im Inland hat. In Ermangelung eines solchen ist das Landesgericht für Zivilrechtssachen Wien ausschließlich zuständig.
 (2) Der Antrag ist in zweifacher Ausfertigung einzubringen. In dem Antrag sind die Gründe anzuführen, auf die der Antragsteller seinen Anspruch stützt; er hat die Beweismittel hiefür zu bezeichnen, soweit sie nicht bereits in dem Entschädigungsakt des Bundesministeriums für Finanzen angegeben worden sind.
 (3) Der Gerichtshof hat die zweite Ausfertigung des Antrages der Finanzprokuratur mit dem Auftrag zuzustellen, binnen einer vom Gericht zu bestimmenden Frist im Mindestausmaß von vier Wochen zu dem tatsächlichen und rechtlichen Vorbringen des Antragstellers Stellung zu nehmen und den Entschädigungsakt des Bundesministeriums für Finanzen vorzulegen.
 (4) Der Bund hat in dem Verfahren die Stellung einer Partei.
 (5) Für das Verfahren gelten die allgemeinen Bestimmungen des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen mit folgenden Besonderheiten:
-- 1. Die Verhandlung und Entscheidung in erster Instanz obliegt dem Einzelrichter.
-- 2. Die Verhandlung ist öffentlich. Das Gericht kann jedoch die Öffentlichkeit ausschließen, wenn dies zur Wahrung von Geschäfts- oder Betriebsgeheimnissen notwendig erscheint.
-- 3. Die Vorschriften der Zivilprozeßordnung über den Beweis sind sinngemäß anzuwenden.
-- 4. Die Verweisung auf den Rechtsweg ist unzulässig.
-- 5. Das Rechtsmittel der Vorstellung ist unzulässig.
-- 6. Der Rekurs an den Obersten Gerichtshof ist aus dem Rekursgrund der unrichtigen rechtlichen Beurteilung der Sache auch gegen eine bestätigende Entscheidung des Oberlandesgerichtes zulässig. Auf einen solchen Rekurs ist die Bestimmung des § 10 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen nicht anzuwenden.
+1. Die Verhandlung und Entscheidung in erster Instanz obliegt dem Einzelrichter.
+2. Die Verhandlung ist öffentlich. Das Gericht kann jedoch die Öffentlichkeit ausschließen, wenn dies zur Wahrung von Geschäfts- oder Betriebsgeheimnissen notwendig erscheint.
+3. Die Vorschriften der Zivilprozeßordnung über den Beweis sind sinngemäß anzuwenden.
+4. Die Verweisung auf den Rechtsweg ist unzulässig.
+5. Das Rechtsmittel der Vorstellung ist unzulässig.
+6. Der Rekurs an den Obersten Gerichtshof ist aus dem Rekursgrund der unrichtigen rechtlichen Beurteilung der Sache auch gegen eine bestätigende Entscheidung des Oberlandesgerichtes zulässig. Auf einen solchen Rekurs ist die Bestimmung des § 10 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen nicht anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12006200","since":"1962-09-01"} -->
