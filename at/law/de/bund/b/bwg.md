@@ -297,7 +297,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (7) Die FMA ist berechtigt, im Einzelfall durch Kundmachung im ,Amtsblatt zur Wiener Zeitung` oder in einem anderen bundesweit verbreiteten Bekanntmachungsblatt die Öffentlichkeit zu informieren, dass ein namentlich genanntes Unternehmen zur Vornahme bestimmter Bankgeschäfte nicht berechtigt ist. Die FMA hat auf individuelle Anfrage in angemessener Frist Auskünfte über den Konzessionsumfang von Kreditinstituten zu erteilen. Die FMA hat bis zum 1. Jänner 2004 eine Datenbank aufzubauen, die Informationen über den aktuellen Umfang der bestehenden Konzessionen der Kreditinstitute enthält, und hat über Internet eine Abfrage dieser Daten zu ermöglichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40028725","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40041811","since":"2003-06-12","amended_by":"BGBl. I Nr. 33/2003"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -306,7 +306,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 - 4. durch enge Verbindungen des Kreditinstitutes mit anderen natürlichen oder juristischen Personen die FMA an der Erfüllung ihrer Aufsichtspflicht nicht gehindert wird;
 - 4a. Rechts- und Verwaltungsvorschriften eines Drittlandes, denen eine mit dem Kreditinstitut in enger Verbindung stehende natürliche oder juristische Person unterliegt, oder Schwierigkeiten bei der Anwendung dieser Vorschriften die FMA nicht an der Erfüllung ihrer Überwachungspflicht hindern;
 - 5. das Anfangskapital oder die Anfangsdotation mindestens 5 Millionen Euro beträgt und den Geschäftsleitern unbeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
-- 6. bei keinem der Geschäftsleiter ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 6 GewO 1994 vorliegt;
+- 6. bei keinem der Geschäftsleiter ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 3, 5 und 6 GewO 1994, BGBl. Nr. 194/1994, in der jeweils geltenden Fassung vorliegt und über das Vermögen keines der Geschäftsleiter beziehungsweise keines anderes Rechtsträgers als einer natürlichen Person, auf deren Geschäfte einem Geschäftsleiter maßgebender Einfluss zusteht oder zugestanden ist, der Konkurs eröffnet wurde, es sei denn, im Rahmen des Konkursverfahrens ist es zum Abschluss eines Zwangsausgleiches gekommen, der erfüllt wurde; dies gilt auch, wenn ein damit vergleichbarer Tatbestand im Ausland verwirklicht wurde.
 - 7. gegen keinen Geschäftsleiter wegen einer vorsätzlich begangenen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung Anklage erhoben ist, ab Rechtskraft der Anklage oder Einbringung des Strafantrags bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 8. die Geschäftsleiter auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb des Kreditinstitutes erforderlichen Eigenschaften und Erfahrungen haben, über geordnete wirtschaftliche Verhältnisse verfügen und keine Tatsachen vorliegen, aus denen sich Zweifel an der persönlichen Zuverlässigkeit der Geschäftsleiter ergeben; liegen derartige Tatsachen vor, dann darf die Konzession nur erteilt werden, wenn die Unbegründetheit der Zweifel bescheinigt wurde; Die fachliche Eignung eines Geschäftsleiters setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 1 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung eines Kreditinstitutes ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit bei einem Unternehmen vergleichbarer Größe und Geschäftsart nachgewiesen wird;
 - 9. gegen einen Geschäftsleiter, der nicht österreichischer Staatsbürger ist, in dem Staat, dessen Staatsbürgerschaft er hat, keine Ausschließungsgründe als Geschäftsleiter eines Kreditinstitutes im Sinne der Z 6, 7, 8 oder 13 vorliegen; dies ist durch die Bankenaufsicht des Heimatlandes zu bestätigen; kann jedoch eine solche Bestätigung nicht erlangt werden, so hat der betreffende Geschäftsleiter dies glaubhaft zu machen, das Fehlen der genannten Ausschließungsgründe zu bescheinigen und eine Erklärung abzugeben, ob die genannten Ausschließungsgründe vorliegen;
@@ -3082,6 +3082,13 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 - 4. hinsichtlich des § 2 Z 1 bis 4 sowie Z 11 und 12, § 5 Abs. 2, § 6 Abs. 4 und 5, § 7 Abs. 2, § 20 Abs. 6 Z 3, § 21 Abs. 2 und 3, § 38 Abs. 1 und 2, § 43, § 44 Abs. 1, § 63 Abs. 2 letzter Satz und Abs. 3, § 66 bis § 68, § 92 Abs. 4 und 9, § 94, § 102 sowie § 103 Z 20 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
 - 5. hinsichtlich § 1 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40041813","since":"2003-06-12"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 33/2003, zu Art. I § 5, BGBl. Nr. 532/1993)**
+Durch Art. 2 dieses Bundesgesetzes werden die Richtlinien 2002/13/EG (ABl. Nr. L 077 vom 20. 3. 2002, S 17) und 2002/83/EG (ABl. Nr. L 345 vom 19. 12. 2002, S 1) in österreichisches Recht umgesetzt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
