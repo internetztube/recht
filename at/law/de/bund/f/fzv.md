@@ -24,16 +24,16 @@ language_status: "official"
 - 4. das Bedienen der Sendeanlage nur im Betätigen einfacher Umschaltevorrichtungen besteht, wobei ein anderes Einstellen der die Sendefrequenzen bestimmenden Schaltelemente ausgeschlossen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12159295","since":"1999-03-24"} -->
+<!-- {"label":"§ 2","id":"NOR40028339","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-2. Abschnitt
-Anerkennung ausländischer Zeugnisse
-Anerkennung ausländischer Zeugnisse
-§ 2. (1) Funker-Zeugnisse, die in einem Mitgliedstaat der Europäischen Gemeinschaften ausgestellt sind und zur Ausübung des Sprechfunkdienstes in englischer Sprache berechtigen, werden im vom jeweiligen Mitgliedstaat festgelegten Umfang anerkannt.
+**2. Abschnitt**
+**Anerkennung ausländischer Zeugnisse**
+**Anerkennung ausländischer Zeugnisse**
+§ 2. (1) Funker-Zeugnisse, die von einem Mitgliedstaat der Europäischen Gemeinschaften oder von einer Vertragsverwaltung der „Regionalen Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000“ ausgestellt sind und einen Vermerk enthalten, dass das Zeugnis entsprechend den einschlägigen Bestimmungen der Vollzugsordnung für den Funkdienst ausgestellt wurde, werden im vom jeweiligen Mitgliedstaat festgelegten Umfang anerkannt.
 (2) Nachstehende von der Republik Kroatien ausgestellte Funker-Zeugnisse werden anerkannt:
-- 1. Radiotelephone Operator's General Certificate, welches dem Allgemeinen Sprechfunkzeugnis für den beweglichen Seefunkdienst entspricht,
-- 2. Restricted Operator's Certificate, welches dem UKW - Betriebszeugnis I entspricht und
-- 3. General Operator's Certificate, welches dem Allgemeinen Betriebszeugnis I entspricht.
+- 1. Radiotelephone Operator`s General Certificate, welches dem Allgemeinen Sprechfunkzeugnis für den beweglichen Seefunkdienst entspricht,
+- 2. Restricted Operator`s Certificate, welches dem UKW – Betriebszeugnis I entspricht und
+- 3. General Operator`s Certificate, welches dem Allgemeinen Betriebszeugnis I entspricht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12159296","since":"1999-03-24"} -->
@@ -101,17 +101,17 @@ Anerkennung ausländischer Zeugnisse
 (2) In der Niederschrift sind die Prüfungsaufgaben und -fragen, die Bewertung der Leistungen und Antworten, der Beschluß der Prüfungskommission über das Ergebnis der Püfung und bei nichtbestandener Prüfung die Wiederholungsfrist aufzunehmen. Die Niederschrift ist von den Mitgliedern der Prüfungskommission und vom Schriftführer zu unterfertigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12159303","since":"1999-03-24"} -->
+<!-- {"label":"§ 10","id":"NOR40028340","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-5. Abschnitt
-Ausbildungsbestätigung
-Begriffe
+**5. Abschnitt**
+**Ausbildungsbestätigung**
+**Begriffe**
 § 10. In diesem Abschnitt bedeutet die Abkürzung
-- 1. „DSC'' Digital Selective Calling;
-- 2. „EPIRB'' Emergency Position Indicating Radio Beacon;
-- 3. „NAVTEX'' Narrow Band Direct Printing Telegraphy;
-- 4. „NBDP'' Narrow Band Direct Printing;
-- 5. „SART'' Search and Rescue Transponder.
+- 1. „DSC“ Digital Selective Calling;
+- 2. „EPIRB“ Emergency Position Indicating Radio Beacon;
+- 3. „NAVTEX“ Navigational Warnings by Telex;
+- 4. „NBDP“ Narrow Band Direct Printing;
+- 5. „SART“ Search and Rescue Transponder.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12159304","since":"1999-03-24"} -->
@@ -120,13 +120,13 @@ Begriffe
 § 11. Eine Person ist geeignet, in den zur Teilnahme am weltweiten Seenot- und Sicherheitsfunksystem GMDSS erforderlichen Fähigkeiten zu unterweisen, wenn sie das 25. Lebensjahr vollendet hat und Inhaber des Allgemeinen Betriebszeugnisses I oder eines gleichwertigen und gemäß § 8 FZG anerkannten ausländischen Funker-Zeugnisses ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12159305","since":"1999-03-24"} -->
+<!-- {"label":"§ 12","id":"NOR40028341","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-Zur Unterweisung erforderliche Einrichtungen
+**Zur Unterweisung erforderliche Einrichtungen**
 § 12. (1) Zur Unterweisung in den zur Teilnahme am weltweiten Seenot- und Sicherheitsfunksystem GMDSS erforderlichen Fähigkeiten sind nachstehende Einrichtungen erforderlich:
 - 1. Räumlichkeiten, die einen ordnungsgemäßen und störungsfreien Unterricht gewährleisten und für Schulungszwecke geeignet sind,
-- 2. zumindest eine voll funktionsfähige UKW-Seefunkanlage für DSC mit einem DSC-Wachempfänger für den Kanal 70, die mit einer strahlungsfreien Kunstantenne abgeschlossen ist,
-- 3. zumindest einem weiteren UKW-DSC-Controller, mit dem eine leitungsgebundene Simulation der DSC-Funktionen durchgeführt werden kann,
+- 2. zumindest eine voll funktionsfähige UKW-Seefunkanlage für DSC (Klasse A) mit einem DSC-Wachempfänger für den Kanal 70, die mit einer strahlungsfreien Kunstantenne abgeschlossen ist,
+- 3. zumindest ein weiterer UKW-DSC-Controller (Klasse A), mit dem eine leitungsgebundene Simulation der DSC-Funktionen durchgeführt werden kann,
 - 4. eine Attrappe einer Satelliten-EPIRB für 406 MHz oder 1,6 GHz,
 - 5. ein NAVTEX-Empfänger,
 - 6. eine SART-Attrappe sowie
@@ -138,13 +138,13 @@ Zur Unterweisung erforderliche Einrichtungen
 - 4. zumindest eine Einrichtung (zB Personal-Computer), mit der eine realistische Simulation des Betriebes von Inmarsat-A/-B und Inmarsat-C (Klasse 2)-Einrichtungen sowie von Funkfernschreib-Einrichtungen, wie insbesondere NBDP und Radiotelex, durchgeführt werden kann.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12159306","since":"1999-03-24"} -->
+<!-- {"label":"§ 13","id":"NOR40028342","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-Inhalt, Art und Umfang der Unterweisung
+**Inhalt, Art und Umfang der Unterweisung**
 § 13. (1) Die Unterweisung hat ausschließlich durch im Sinne des § 11 geeignete Personen zu erfolgen. Sie erfolgt
 - a) für das UKW-Betriebszeugnis I und das UKW-Betriebszeugnis II durch theoretische Unterweisung in der Dauer von mindestens sechs Stunden sowie durch praktische Übungen in der Dauer von mindestens acht Stunden,
 - b) für das Allgemeine Betriebszeugnis I und für das Allgemeine Betriebszeugnis II durch theoretische Unterweisung in der Dauer von mindestens zwölf Stunden sowie durch praktische Übungen in der Dauer von mindestens 24 Stunden.
-(2) Es dürfen gleichzeitig nicht mehr als acht Personen unterwiesen werden.
+(2) Es dürfen gleichzeitig nicht mehr als acht Personen von einer zur Unterweisung geeigneten Person unterwiesen werden.
 (3) Durch die Unterweisung sind alle zur Teilnahme am weltweiten Seenot- und Sicherheitsfunksystem GMDSS erforderlichen Kenntnisse und Fertigkeiten in dem durch Anlage 5 vorgegebenen Umfang zu vermitteln.
 
 ## § 14
@@ -172,733 +172,82 @@ Inhalt, Art und Umfang der Unterweisung
 (3) Die Ausbildungsbestätigung ist von der Person, die festgestellt hat, daß der Nachweis der erfolgreichen Unterweisung erbracht ist, sowie vom Verantwortlichen des ermächtigten Ausbildungsunternehmens zu unterfertigen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12159309","since":"1999-03-24"} -->
+<!-- {"label":"Anl. 1","id":"NOR40028343","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-Anlage 1
-121,875 MHz für Bodenfunkstellen in Krankenhäusern und bei
-Rettungseinsätzen zwischen Luftfunkstellen und mobilen Bodenfunkstellen
-122,250 MHz für Ballonfahrten
-122,800 MHz für den Leistungssegelflugbetrieb (Bord/Bord)
-123,375 MHz für Segelflug-Wettbewerbe
-123,400 MHz für den Leistungssegelflugbetrieb (Boden/Bord)
-123,425 MHz für Hängegleiter, Paragleiter und Ultraleichtflugzeuge
-123,500 MHz für den Leistungssegelflugbetrieb (Boden/Bord)
-130,000 MHz für Motor- und Segelflug-Schulung
-130,125 MHz für Fallschirmabsprünge
-130,600 MHz für Motor- und Segelflug-Schulung
-130,750 MHz für Testflüge, Gerätewartung usw.
+**Anlage 1**
+| Frequenz | Verwendungszweck |
+| (MHz) |
+| 121,600 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,625 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,650 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,675 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,700 | Wartung von Luftfahrzeugen (Maintenance) |
+| 121,725 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,750 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,775 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,800 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,825 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,850 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,875 | Bodenfunkstellen in Krankenhäusern und bei ettungseinsätzen zwischen Luftfunkstellen und mobilen Bodenfunkstellen |
+| 121,900 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,925 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,950 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 121,975 | Bodendienste auf Flughäfen und Flugplätzen (aerodrome service) |
+| 122,200 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 122,250 | Ballonfahrten |
+| 122,600 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 122,800 | Leistungssegelflugbetrieb (Bord/Bord) |
+| 122,900 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 123,375 | Segelflug-Wettbewerbe |
+| 123,400 | Leistungssegelflugbetrieb (Bord/Boden) |
+| 123,425 | Hängegleiter, Paragleiter, Ultraleichtflugzeuge |
+| 123,500 | Leistungssegelflugbetrieb (Bord/Boden) |
+| 126,675 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 129,725 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 130,000 | Motor- und Segelflugzeug-Schulung |
+| 130,125 | Fallschirmabsprünge |
+| 130,600 | Motor- und Segelflugzeug-Schulung |
+| 130,750 | Testflüge, Gerätewartung usw. |
+| 130,850 | Wartung von Luftfahrzeugen (Maintenance) |
+| 131,400 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,425 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,450 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,475 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,500 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,525 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,550 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,575 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,600 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,625 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,650 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,675 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,700 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,725 | Erbringung von Kommunikationsdiensten für die Luftfahrt |
+| 131,750 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,775 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,800 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,825 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,850 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,875 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,900 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,925 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,950 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 131,975 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 136,800 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 136,825 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 136,850 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 136,875 | betriebliche Zwecke von Flugunternehmen und Bodendienste auf Flughäfen und Flugplätzen, jedoch nicht für Flugsicherungszwecke (Flugverkehrskontroll- oder Fluginformationsdienste) |
+| 136,900 | Erbringung von Kommunikationsdiensten für die Luftfahrt |
+| 136,925 | Erbringung von Kommunikationsdiensten für die Luftfahrt |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12159310","since":"1999-03-24"} -->
+<!-- {"label":"Anl. 2","id":"NOR40028344","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-Anlage 2
-Translation
-The holder of this certificate REPUBLIK ÖSTERREICH
-has fulfilled the conditions
-for obtaining a Radiotelephone Republic of Austria
-Operator's Restricted Certificate
-for Inland Aeronautical Service, Bundeswappen
-required by the Radio Regulations
-annexed to the International (Anm.: Bundeswappen nicht
-Telecommunication Convention, darstellbar, es wird
-and by the Radio daher auf die
-Operators' Certificates Law. gedruckte Form des
-He has successfully passed the BGBl. verwiesen.)
-examination on the special
-provisions for Aeronautical Mobile Eingeschränktes
-Service and for Aeronautical Sprechfunkzeugnis für den
-Radionavigation. Binnenflugfunkdienst
-The holder of this certificate is
-entitled to carry out the Radiotelephone Operator's
-Radiotelephone Service within the Restricted Certificate
-Federal territory in German for Inland Aeronautical Service
-language (in connection with the
-licence issued by the Civil
-Aviation Authority):
-of any Aircraft Station or
-Aeronautical Station the
-transmitter of which is operating
-on frequencies above 30 Mhz
-allocated to the Aeronautical
-Service or the aeronautical
-mobile-satellite service, provided
-that the operation requires only
-the use of simple switching devices,
-excluding all adjustment of
-frequency determining elements.
-He is required to preserve the
-secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Holder
-...........................
-Familienname: ..................
-Surname Der Inhaber dieses Zeugnisses
-hat die von der Vollzugsordnung
-Vorname: ................... für den Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-zum Erwerb des
-Geburtsort: ................ Eingegschränkten
-Place of birth Sprechfunkzeugnisses für den
-Binnenflugfunkdienst erfüllt.
-Zeugnisnummer: ................. Er hat sich der Prüfung in den
-Number of Certificate Sonderbestimmungen für den
-beweglichen Flugfunkdienst und
-für die Flugfunknavigation mit
-Stempelmarke Lichtbild Erfolg unterzogen.
-Der Inhaber dieses Zeugnisses
-Amtsstempel ist berechtigt, den
-Sprechfunkdienst innerhalb des
-Bundesgebietes in deutscher
-............................... Sprache (in Verbindung mit der
-Unterschrift zivilluftfahrtbehördlichen
-Signature Erlaubnis) auszuüben:
-bei Luftfahrzeugfunkstellen
-oder Bodenfunkstellen, deren
-Sendeanlagen auf Frequenzen
-über 30 MHz betrieben werden,
-die dem Flugfunkdienst oder
-dem beweglichen
-Flugfunkdienst über Satelliten
-zugewiesen sind, wenn das
-Bedienen nur im Betätigen
-einfacher
-Umschaltevorrichtungen
-besteht, wobei ein anderes
-Einstellen der die
-Sendefrequenzen bestimmenden
-Schaltelemente ausgeschlossen
-ist.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-.....,......................
-Für den Leiter:
-Translation
-The holder of this certificate REPUBLIK ÖSTERREICH
-has fulfilled the conditions
-for obtaining a Radiotelephone Republic of Austria
-Operator's Restricted Certificate
-for Aeronautical Service, required Bundeswappen
-by the Radio Regulations annexed
-to the International (Anm.: Bundeswappen nicht
-Telecommunication Convention, darstellbar, es wird
-and by the Radio daher auf die
-Operators' Certificates Law. gedruckte Form des
-He has successfully passed the BGBl. verwiesen.)
-examination on the special
-provisions for Aeronautical Eingeschränktes
-Mobile Service and for Sprechfunkzeugnis für den
-Aeronautical Radionavigation. beweglichen Flugfunkdienst
-The holder of this certificate
-is entitled to carry out the Radiotelephone Operator's
-Radiotelephone Service in Restricted Certificate
-English and German language for Aeronautical Service
-(in connection with the
-licence issued by the Civil
-Aviation Authority):
-of any Aircraft Station or
-Aeronautical Station the
-transmitter of which is
-operating on frequencies
-allocated to the Aeronautical
-Service or the aeronautical
-mobile-satellite service,
-provided that the operation
-requires only the use of simple
-switching devices, excluding
-all adjustment of frequency
-determining elements.
-He is required to preserve the
-secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Holder
-..........................
-Familienname: .................
-Surname Der Inhaber dieses Zeugnisses
-hat die von der Vollzugsordnung
-Vorname: ........................... für den Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und
-Geburtsdatum: .............. dem Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-Geburtsort: ................ zum Erwerb des Eingeschränkten
-Place of birth Sprechfunkzeugnisses für den
-Zeugnisnummer: ................. beweglichen Flugfunkdienst
-Number of Certificate erfüllt. Er hat sich der
-Prüfung in den
-Sonderbestimmungen für den
-Stempelmarke Lichtbild beweglichen Flugfunkdienst
-und für die Flugfunknavigation
-Amtsstempel mit Erfolg unterzogen.
-Der Inhaber dieses
-Zeugnisses ist berechtigt,
-............................... den Sprechfunkdienst in
-Unterschrift englischer und deutscher
-Signature Sprache (in Verbindung mit
-der zivilluftfahrtbehördlichen
-Erlaubnis) auszuüben:
-bei Luftfahrzeugfunkstellen
-oder Bodenfunkstellen, deren
-Sendeanlagen auf Frequenzen
-betrieben werden, die dem
-Flugfunkdienst oder dem
-beweglichen Flugfunkdienst
-über Satelliten zugewiesen
-sind, wenn das Bedienen nur im
-Betätigen einfacher
-Umschaltevorrichtungen besteht,
-wobei ein anderes Einstellen
-der die Sendefrequenzen
-bestimmenden Schaltelemente
-ausgeschlossen ist.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-......,...................
-Für den Leiter:
-Translation
-The holder of this certificate REPUBLIK ÖSTERREICH
-has fulfilled the conditions
-for obtaining a Radiotelephone Republic of Austria
-Operator's General Certificate
-for Aeronautical Service, required Bundeswappen
-by the Radio Regulations annexed
-to the International (Anm.: Bundeswappen nicht
-Telecommunication Convention, darstellbar, es wird
-and by the Radio Operator's daher auf die
-Certificates Law. gedruckte Form des
-He has successfully passed the BGBl. verwiesen.)
-examination on the special
-provisions for Aeronautical Allgemeines
-Mobile Service and for Sprechfunkzeugnis für den
-Aeronautical Radionavigation. beweglichen Flugfunkdienst
-The holder of this certificate
-is entitled to carry out the Radiotelephone Operator's
-Radiotelephone Service in English General Certificate for
-and German language (in connection Aeronautical Service
-with the licence issued by the
-Civil Aviation Authority):
-of any Aircraft Station, of
-any Aeronautical Station and
-any Aircraft Earth Station.
-He is required to preserve
-the secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Holder
-.............................
-Familienname: ................
-Surname Der Inhaber dieses Zeugnisses
-hat die von der Vollzugsordnung
-Vorname: .................... für den Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-zum Erwerb des Allgemeinen
-Geburtsort: .................... Sprechfunkzeugnisses für den
-Place of birth beweglichen Flugfunkdienst
-erfüllt.
-Zeugnisnummer: ................. Er hat sich der Prüfung in den
-Number of Certificate Sonderbestimmungen für den
-beweglichen Flugfunkdienst und
-für die Flugfunknavigation mit
-Stempelmarke Lichtbild Erfolg unterzogen.
-Der Inhaber dieses Zeugnisses
-Amtsstempel ist berechtigt, den
-Sprechfunkdienst in englischer
-............................... und deutscher Sprache (in
-Unterschrift Verbindung mit der
-Signature zivilluftfahrtbehördlichen
-Erlaubnis) auszuüben:
-bei jeder
-Luftfahrzeugfunkstelle, bei
-jeder Bodenfunkstelle und bei
-jeder
-Luftfahrzeugerdfunkstelle.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-.....,.........................
-Für den Leiter:
-Traduction
-Le titulaire de ce certificat REPUBLIK ÖSTERREICH
-a rempli les conditions exigees
-par le Reglement des Republique d'Autriche
-radiocommunications annexe a la
-Convention internationale des Bundeswappen
-telecommunications, et par la
-Loi des Certificats de (Anm.: Bundeswappen nicht
-Radio-Operateurs pour obtenir darstellbar, es
-le certificat restreint de wird daher auf die
-radiotelephoniste pour le gedruckte Form des
-service de la navigation BGBl. verwiesen.)
-interieure sur ondes metriques.
-Il est autorise a assurer le Eingeschränktes
-service radiotelephonique en UKW-Sprechfunkzeugnis für den
-langue allemande: Binnenschiffsfunkdienst
-de toute station de la
-navigation interieure, de Certificat Restreint de
-toute station cotiere interieure Radiotelephoniste pour le
-et de toute station terrienne service de la navigation
-sur navire a condition que interieure sur ondes metriques
-l'emetteur fonctionne aux frequences
-inferieures a 30 MHz et que la
-puissance de l'onde porteuse de
-l'antenne de l'emetteur ne depasse
-pas 50 watts.
-Il est tenu de garder le secret
-des telecommunications.
-Inhaber(in) Fernmeldebüro für
-Titulaire Wien, Niederösterreich und
-Burgenland
-Familienname: ................
-Nom Der Inhaber dieses Zeugnisses
-hat die von der
-Vorname: ................. Vollzugsordnung für den
-Prenom Funkdienst, Anlage zum
-Internationalen
-Geburtsdatum: ............ Fernmeldevertrag, und dem
-Date de naissance Funker-Zeugnisgesetz
-geforderten Voraussetzungen
-Geburtsort: .............. zum Erwerb des
-Lieu de naissance Eingegschränkten
-UKW-Sprechfunkzeugnisses für
-Zeugnisnummer: ............... den Binnenschiffsfunkdienst
-Numero de Certificat erfüllt.
-Der Inhaber dieses Zeugnisses
-ist berechtigt, den
-Sprechfunkdienst in deutscher
-Stempelmarke Lichtbild Sprache auszuüben:
-bei Binnenschiffsfunkstellen,
-Amtsstempel Uferfunkstellen und
-Schiffserdfunkstellen, deren
-Sendeanlagen auf Frequenzen
-.................................. über 30 MHz betrieben werden
-Unterschrift und die der Antenne zugeführte
-Signature Leistung 50 Watt nicht
-übersteigt.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, .......................
-Für den Leiter:
-Traduction
-Le titulaire de ce certificat REPUBLIK ÖSTERREICH
-a rempli les conditions exigees
-par le Reglement des Republique d'Autriche
-radiocommunications annexe a la
-Convention internationale des Bundeswappen
-telecommunications, et par le Loi
-des Certificats de (Anm.: Bundeswappen nicht
-Radio-Operateurs pour obtenir le darstellbar, es wird
-certificat restreint de daher auf die
-radiotelephoniste pour le service gedruckte Form des
-de la navigation interieure. BGBl. verwiesen.)
-Il est autorise a assurer le
-service radiotelephonique en Eingeschränktes
-langue allemande: Sprechfunkzeugnis für den
-de toute station de la navigation Binnenschiffsfunkdienst
-interieure, de toute station
-cotiere interieure et de toute Certificat Restreint de
-station terrienne sur navire a Radiotelephoniste pour
-condition que l'emetteur leservice de la navigation
-fonctionne aux frequences interieure
-inferieures a 30 MHz et que la
-puissance de l'onde porteuse
-de l'antenne de l'emetteur ne
-depasse pas 50 watts ou bien
-que la commande de l'emetteur
-fonctionnant aux frequences
-superieurs a 30 MHz comporte
-seulement la manoevre d'organes
-de commutation simples a
-l'exclusion de tout reglage des
-elements qui determinent la
-frequence, la puissance de l'onde
-porteuse del'antenne ne depassant
-pas 1500 watts.
-Il est tenu de garder le secret
-des telecommunications.
-Inhaber(in) Fernmeldebüro für
-Titulaire Wien, Niederösterreich und
-Burgenland
-Familienname: ................
-Nom Der Inhaber dieses Zeugnisses
-hat die von der
-Vollzugsordnung für den
-Vorname: ................... Funkdienst, Anlage zum
-Prenom Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date de naissance geforderten Voraussetzungen
-zum Erwerb des Eingeschränkten
-Geburtsort: ................ Sprechfunkzeugnisses für den
-Lieu de naissance Binnenschiffsfunkdienst
-erfüllt.
-Zeugnisnummer: ............... Der Inhaber dieses Zeugnisses
-Numero de Certificat ist berechtigt, den
-Sprechfunkdienst in deutscher
-Sprache auszuüben:
-Stempelmarke Lichtbild bei Binnenschiffsfunkstellen,
-Uferfunkstellen und
-Amtsstempel Schiffserdfunkstellen, deren
-Sendeanlage auf Frequenzen
-.................................. über 30 MHz betrieben werden
-Unterschrift und die der Antenne zugeführte
-Signature Leistung 50 Watt nicht
-übersteigt oder wenn das
-Bedienen der Sendeanlage auf
-Frequenzen unter 30 MHz nur im
-Betätigen einfacher
-Umschaltevorrichtungen
-besteht, wobei ein anderes
-Einstellen der die
-Sendefrequenzen bestimmenden
-Schaltelemente ausgeschlossen
-ist, und die der Antenne
-zugeführte Spitzenleistung
-1500 Watt nicht übersteigt.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, ................
-Für den Leiter:
-Translation
-The holder of this certificate REPUBLIK ÖSTERREICH
-has fulfilled the conditions
-for obtaining a Radiotelephone Republic of Austria
-Operator's Restricted
-Certificate for Maritime Bundeswappen
-Service, required by the Radio
-Regulations annexed to the (Anm: Bundeswappen nicht
-International Telecommunication darstellbar, es wird
-Convention, and by the Radio daher auf die
-Operators' Certificates Law. gedruckte Form des
-The holder of this certificate BGBl. verwiesen.)
-is entitled to carry out the
-Radiotelephone Service in Eingeschränktes
-English and German language: Sprechfunkzeugnis für den
-on any Ship Station on inland beweglichen Seefunkdienst
-waterways and maritime areas,
-any Ship Earth Station and any Radiotelephone Operator's
-Coast Station, provided that Restricted Certificate
-the operation requires only for Maritime Service
-the use of simple switching
-devices, excluding all
-adjustment of frequency
-determining elements.
-He is required to preserve
-the secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Titulaire Wien, Niederösterreich und
-Burgenland
-Familienname: ................
-Surname Der Inhaber dieses Zeugnisses
-hat die von der
-Vorname: ................... Vollzugsordnung für den
-Firstname Funkdienst, Anlage zum
-Internationalen
-Geburtsdatum: .............. Fernmeldevertrag, und dem
-Date of birth Funker-Zeugnisgesetz
-geforderten Voraussetzungen
-Geburtsort: ................ zum Erwerb des Eingeschränkten
-Place of birth Sprechfunkzeugnisses für den
-beweglichen Seefunkdienst
-Zeugnisnummer: ............... erfüllt.
-Number of Certificate Der Inhaber dieses Zeugnisses
-ist berechtigt, den
-Stempelmarke Lichtbild Sprechfunkdienst in
-englischer und deutscher
-Amtsstempel Sprache auszuüben:
-bei Binnen- und
-................................ Seefunkstellen, bei
-Unterschrift Schiffserdfunkstellen und bei
-Signature Küsten- und Uferfunkstellen,
-wenn das Bedienen der
-Sendeanlagen nur im Betätigen
-einfacher
-Umschaltevorrichtungen
-besteht, wobei ein anderes
-Einstellen der die
-Sendefrequenzen bestimmenden
-Schaltelemente ausgeschlossen
-ist.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, .....................
-Für den Leiter:
-Translation
-The holder of this certificate has REPUBLIK ÖSTERREICH
-fulfilled the conditions for
-obtaining a Radiotelephone Republik of Austria
-Operator's General Certificate for
-Maritime Service, required by the Bundeswappen
-Radio Regulations annexed to the
-International Telecommunication (Anm.: Bundeswappen nicht
-Convention, and by the Radio darstellbar, es wird
-Operators' Certificates Law. daher auf die
-The holder of this certificate is gedruckte Form des
-entitled to carry out the BGBl. verwiesen.)
-Radiotelephone Service in English
-and German language: Allgemeines Sprechfunkzeugnis
-on any Ship Station on inland für den beweglichen
-waterways and maritime areas, any Seefunkdienst
-Ship Earth Station and any Coast
-Station. Radiotelephone Operator's
-He is required to preserve the General Certificate for
-secrecy of telecommunications. Maritime Service
-Inhaber(in) Fernmeldebüro für
-Holder Wien, Niederösterreich und
-Burgenland
-Familienname: ................ Der Inhaber dieses Zeugnisses
-Surname hat die von der
-Vollzugsordnung für den
-Vorname: ................... Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-zum Erwerb des Allgemeinen
-Geburtsort: ................ Sprechfunkzeugnisses für den
-Place of birth beweglichen Seefunkdienst
-erfüllt.
-Zeugnisnummer: ............. Der Inhaber dieses Zeugnisses
-Number of Certificate ist berechtigt, den
-Sprechfunkdienst in
-Stempelmarke Lichtbild englischer und deutscher
-Sprache auszuüben:
-Amtsstempel bei Binnen- und
-Seefunkstellen, bei
-................................ Schiffserdfunkstellen und
-Unterschrift bei Küsten- und
-Signature Uferfunkstellen.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, .....................
-Für den Leiter:
-Translation
-The holder of this certificate has REPUBLIK ÖSTERREICH
-fulfilled the conditions for
-obtaining a Short Range Certificate, Republic of Austria
-required by the Radio Regulations
-annexed to the International Bundeswappen
-Telecommunication Convention, and by
-the Radio Operators' Certificates (Anm.: Bundeswappen nicht
-Law. darstellbar, es wird
-The holder of this certificate is daher auf die
-entitled to carry out the gedruckte Form des
-Radiotelephone Service in English BGBl. verwiesen.)
-and German language: on any Ship
-Station on inland waterways, any UKW-Betriebszeugnis II
-Ship Station on vessels non subject
-to SOLAS, any Ship Earth Station and Short Range Certificate
-any Coast Station on frequencies (SCR)
-above 30 MHz and to operate the
-Global Maritime Distress and Safety
-System (GMDSS) VHF-Equipment.
-He is required to preserve the
-secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Holder Wien, Niederösterreich und
-Burgenland
-Familienname: ................ Der Inhaber dieses Zeugnisses
-Surname hat die von der
-Vollzugsordnung für den
-Vorname: ................... Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-zum Erwerb des
-Geburtsort: ................ UKW-Bebtriebszeugnisses II
-Place of birth erfüllt.
-Der Inhaber dieses Zeugnisses
-Zeugnisnummer: ............... ist berechtigt, den
-Number of Certificate Sprechfunkdienst in englischer
-und deutscher Sprache
-Stempelmarke Lichtbild auszuüben:
-bei Binnen- und Seefunkstellen
-Amtsstempel auf nicht
-ausrüstungspflichtigen
-................................ Schiffen, bei
-Unterschrift Schiffserdfunkstellen und bei
-Signature Küsten- und Uferfunkstellen
-auf Frequenzen über 30 MHz und
-darüber hinaus zur Teilnahme
-am weltweiten Seenot- und
-Sicherheitsfunksystem GMDSS
-für UKW.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, .....................
-Für den Leiter:
-Translation
-The holder of this certificate has REPUBLIK ÖSTERREICH
-fulfilled the conditions for
-obtaining a Restricted Operator's Republic of Austria
-Certificate, required by the Radio
-Regulations annexed to the Bundeswappen
-International Telecommunication
-Convention, and by the Radio (Anm.: Bundeswappen nicht
-Operators' Certificates Law. darstellbar, es wird
-The holder of this certificate is daher auf die
-entitled to carry out the gedruckte Form des
-Radiotelephone Service in English BGBl. verwiesen.)
-and German language: on any Ship
-Station on inland waterways and UKW-Betriebszeugnis I
-maritime areas, any Ship Earth
-Station and any Coast Station on Restricted Operator's
-frequencies above 30 MHz and to Certificate (ROC)
-operate the Global Maritime
-Distress and Safety System (GMDSS)
-VHF-Equipment.
-He is required to preserve the
-secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Holder Wien, Niederösterreich und
-Burgenland
-Familienname: ................ Der Inhaber dieses Zeugnisses
-Surname hat die von der
-Vollzugsordnung für den
-Vorname: ................... Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-zum Erwerb des
-Geburtsort: ................ UKW-Bebtriebszeugnisses I
-Place of birth erfüllt.
-Der Inhaber dieses Zeugnisses
-Zeugnisnummer: ............... ist berechtigt, den
-Number of Certificate Sprechfunkdienst in englischer
-und deutscher Sprache
-Stempelmarke Lichtbild auszuüben:
-bei Binnen- und
-Amtsstempel Seefunkstellen, bei
-Schiffserdfunkstellen und bei
-................................ Küsten- und Uferfunkstellen
-Unterschrift auf Frequenzen über 30 MHz und
-Signature darüber hinaus zur Teilnahme
-am weltweiten Seenot- und
-Sicherheitsfunksystem GMDSS
-für UKW.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, .....................
-Für den Leiter:
-Translation
-The holder of this certificate has REPUBLIK ÖSTERREICH
-fulfilled the conditions for
-obtaining a General Operator's Republic of Austria
-Certificate, required by the Radio
-Regulations annexed to the Bundeswappen
-International Telecommunication
-Convention, and by the Radio (Anm.: Bundeswappen nicht
-Operators' Certificates Law. darstellbar, es wird
-The holder of this certificate is daher auf die
-entitled to carry out the gedruckte Form des
-Radiotelephone Service in English BGBl. verwiesen.)
-and German language: on any Ship
-Station on inland waterways and Allgemeines Betriebszeugnis I
-maritime areas, any Ship Earth
-Station and any Coast Station and General Operator's
-to operate the Global Maritime Certificate (GOC)
-Distress and Safety System (GMDSS).
-He is required to preserve the
-secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Holder Wien, Niederösterreich und
-Burgenland
-Familienname: ................ Der Inhaber dieses Zeugnisses
-Surname hat die von der
-Vollzugsordnung für den
-Vorname: ................... Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-zum Erwerb des Allgemeinen
-Geburtsort: ................ Bebtriebszeugnisses I erfüllt.
-Place of birth Der Inhaber dieses Zeugnisses
-ist berechtigt, den
-Zeugnisnummer: ............... Sprechfunkdienst in englischer
-Number of Certificate und deutscher Sprache
-auszuüben:
-Stempelmarke Lichtbild bei Binnen- und
-Seefunkstellen, bei
-Amtsstempel Schiffserdfunkstellen und bei
-Küsten- und Uferfunkstellen
-................................ und darüber hinaus zur
-Unterschrift Teilnahme am weltweiten
-Signature Seenot- und
-Sicherheitsfunksystem GMDSS.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, .....................
-Für den Leiter:
-Translation
-The holder of this certificate has REPUBLIK ÖSTERREICH
-fulfilled the conditions for
-obtaining a Long Range Certificate, Republic of Austria
-required by the Radio Regulations
-annexed to the International Bundeswappen
-Telecommunication Convention, and by
-the Radio Operators' Certificates (Anm.: Bundeswappen nicht
-Law. darstellbar, es wird
-The holder of this certificate is daher auf die
-entitled to carry out the gedruckte Form des
-Radiotelephone Service in English BGBl. verwiesen.)
-and German language: on any Ship
-Station on inland waterways, any Allgemeines
-Ship Station on vessels non subject Betriebszeugnis II
-to SOLAS, any Ship Earth Station and
-any Coast Station and to operate the Long Range Certificate (LRC)
-Global Maritime Distress and Safety
-System (GMDSS) Equipment.
-He is required to preserve the
-secrecy of telecommunications.
-Inhaber(in) Fernmeldebüro für
-Holder Wien, Niederösterreich und
-Burgenland
-Familienname: ................ Der Inhaber dieses Zeugnisses
-Surname hat die von der
-Vollzugsordnung für den
-Vorname: ................... Funkdienst, Anlage zum
-Firstname Internationalen
-Fernmeldevertrag, und dem
-Geburtsdatum: .............. Funker-Zeugnisgesetz
-Date of birth geforderten Voraussetzungen
-zum Erwerb des Allgemeinen
-Geburtsort: ................ Bebtriebszeugnisses II
-Place of birth erfüllt.
-Der Inhaber dieses Zeugnisses
-Zeugnisnummer: ............... ist berechtigt, den
-Number of Certificate Sprechfunkdienst in englischer
-und deutscher Sprache
-Stempelmarke Lichtbild auszuüben:
-bei Binnen- und
-Amtsstempel Seefunkstellen, auf nicht
-ausrüstungspflichtigen
-................................ Schiffen, bei
-Unterschrift Schiffserdfunkstellen und bei
-Signature Küsten- und Uferfunkstellen
-und darüber hinaus zur
-Teilnahme am weltweiten
-Seenot- und
-Sicherheitsfunksystem GMDSS.
-Er ist zur Wahrung des
-Fernmeldegeheimnisses
-verpflichtet.
-Wien, .....................
-Für den Leiter:
+**Anlage 2**
+**Eingeschränktes Sprechfunkzeugnis für den Binnenflugfunkdienst**
+(Anm.: Anlage 2 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 68/2002 konnte nicht eingearbeitet werden und lautet: „In Anlage 2 wird in den Mustern für das Allgemeine Betriebszeugnis II (LRC) nach dem Ausdruck „Radio Operator’s Certificates Law“ der Satz „He passed an examination which fulfills the requirements laid down in Annex 2 of the CEPT/ERC/REC 31-05.“ und nach dem Wort „erfüllt“ der Satz „Die von ihm abgelegte Funker-Zeugnisprüfung entspricht den in Annex 2 der CEPT/ERC/REC 31-05 festgelegten Erfordernissen.“ eingfügt.
+In Anlage 2 wird in den Mustern für das UKW-Betriebszeugnis I (ROC) und für das Allgemeine Betriebszeugnis I (GOC) nach dem Ausdruck „Radio Operator’s Certificates Law“ der Satz „He passed an examination which fulfills the requirements laid down in CEPT/ERC/DEC (99)01.“ und nach dem Wort „erfüllt“ der Satz „Die von ihm abgelegte Funker-Zeugnisprüfung entspricht den in CEPT/ERC/DEC (99)01 festgelegten Erfordernissen.“ eingefügt.“)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12159311","since":"1999-03-24"} -->
@@ -908,97 +257,77 @@ Für den Leiter:
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12159312","since":"1999-03-24"} -->
+<!-- {"label":"Anl. 4","id":"NOR40028345","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-Anlage 4
-Umfang der erforderlichen Kenntnisse und Fertigkeiten
-1. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für den Binnenflugfunkdienst
-1.1 Fertigkeiten
+**Anlage 4**
+**Umfang der erforderlichen Kenntnisse und Fertigkeiten**
+**1. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für den Binnenflugfunkdienst**
+**1.1 Fertigkeiten**
 Abwicklung eines Sprechfunkverkehrs für die Flugsicherung in deutscher Sprache unter Annahme eines Fluges nach Sichtflugregeln und unter Verwendung der dafür festgelegten Redewendungen, Ausdrücke und Abkürzungen
-1.2 Rechtliche Bestimmungen
+**1.2 Rechtliche Bestimmungen**
 Kenntnis der Bestimmungen
-des Telekommunikationsgesetzes (Begriff der Funkanlage,
-Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+des Telekommunikationsgesetzes (Begriff der Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
 der Telekommunikationsgebührenverordnung
 des Funker-Zeugnisgesetzes (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
 des Internationalen Fernmeldevertrages (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion)
-1.3 Sonderbestimmungen
+**1.3 Sonderbestimmungen**
 Kenntnis der Bestimmungen über den Flugfernmelde- und Flugfunknavigationsdienst, insbesondere Begriffsbestimmungen, Aufzeichnung des Sprechfunkverkehrs, Funkdisziplin, Funkverkehrssprache für Flugsicherungszwecke, Ausfall der Funkverbindung, Standortmeldungen, Eintragung von Funkfrequenzen und Navigationshilfsmitteln in Flugpläne, Änderung von Sichtflugplänen während des Fluges auf dem Funkweg, Funktest, Arten der Meldungen und ihre Vorrangfolge, Übermittlung von Zahlen, Verfahrenswörter und Redewendungen in deutscher Sprache, Anruf, Empfangsbestätigung, Rufzeichenbildung von Luftfahrzeugen, Berichtigungen und Wiederholungen, Durchführung des Sprechfunkverkehrs bei Sichtflügen, Not- und Dringlichkeitsverkehr, Funkpeilung, Sekundärradar-Transpondercodes
 Kenntnis der Behelfe für den Flugfernmelde- und Flugfunknavigationdienst; Kenntnis der Frequenzen, auf denen der Sprechfunkverkehr für Flugsicherungszwecke unter Verwendung der deutschen Sprache abgewickelt werden darf
-1.4 Technische Kenntnisse
+**1.4 Technische Kenntnisse**
 Kenntnis der
-A Grundsätzlichen Wirkungsweise der im Sprechfunkdienst
-verwendeten Sende- und Empfangsanlagen, deren Inbetriebnahme
-und Bedienung
-B Ausbreitung von elektromagnetischen Schwingungen und der
-Störungsursachen im Sprechfunkverkehr
-C Bestimmungen der Vollzugsordnung für den Funkdienst über
-„Technische Merkmale'' und „Bezeichnung der Aussendung'', soweit sie den Sprechfunk betreffen
-2. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für
-den beweglichen Flugfunkdienst
-2.1 Fertigkeiten
-A Abwicklung eines Sprechfunkverkehrs für die Flugsicherung in
-englischer und deutscher Sprache unter Annahme eines Fluges
-nach Sichtflugregeln und unter Verwendung der dafür
-festgelegten Redewendungen, Ausdrücke und Abkürzungen
-B Schriftliche Übersetzung eines Textes nach aus dem
-Fluginformationsdienst (zB Notam), in die deutsche Sprache
-2.2 Rechtliche Bestimmungen
+- A Grundsätzlichen Wirkungsweise der im Sprechfunkdienst verwendeten Sende- und Empfangsanlagen, deren Inbetriebnahme und Bedienung
+- B Ausbreitung von elektromagnetischen Schwingungen und der Störungsursachen im Sprechfunkverkehr
+- C Bestimmungen der Vollzugsordnung für den Funkdienst über „Technische Merkmale“ und „Bezeichnung der Aussendung“, soweit sie den Sprechfunk betreffen
+**2. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für den beweglichen Flugfunkdienst**
+**2.1 Fertigkeiten**
+- A Abwicklung eines Sprechfunkverkehrs für die Flugsicherung in englischer und deutscher Sprache unter Annahme eines Fluges nach Sichtflugregeln und unter Verwendung der dafür festgelegten Redewendungen, Ausdrücke und Abkürzungen
+- B Schriftliche Übersetzung eines Textes nach aus dem Fluginformationsdienst (zB Notam), in die deutsche Sprache
+**2.2 Rechtliche Bestimmungen**
 Kenntnis der Bestimmungen
-des Telekommunikationsgesetzes (Begriff der Funkanlage,
-Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+des Telekommunikationsgesetzes (Begriff der Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
 der Telekommunikationsgebührenverordnung
 des Funker-Zeugnisgesetzes (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen, ausländische Funker-Zeugnisse) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
 des Internationalen Fernmeldevertrages (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion)
-2.3 Sonderbestimmungen
+**2.3 Sonderbestimmungen**
 Kenntnis der Bestimmungen über den Flugfernmelde- und Flugfunknavigationsdienst, insbesondere Begriffsbestimmungen, Aufzeichnung des Sprechfunkverkehrs, Funkdisziplin, Funkverkehrssprache für Flugsicherungszwecke, Ausfall der Funkverbindung, Standortmeldungen, Eintragung von Funkfrequenzen und Navigationshilfsmitteln in Flugpläne, Änderung von Sichtflugplänen während des Fluges auf dem Funkweg, Funktest, Arten der Meldungen und ihre Vorrangfolge, Übermittlung von Zahlen, Verfahrenswörter und Redewendungen in englischer und deutscher Sprache, Anruf, Empfangsbestätigung, Rufzeichenbildung, Berichtigungen und Wiederholungen, Durchführung des Sprechfunkverkehrs bei Sichtflügen, Not- und Dringlichkeitsverkehr, Funkpeilung, Sekundärradar-Transpondercodes
 Kenntnis der Behelfe für den Flugfernmelde- und Flugfunknavigationdienst
-2.4 Technische Kenntnisse
+**2.4 Technische Kenntnisse**
 Kenntnis der
-A grundsätzlichen Wirkungsweise der im Sprechfunkdienst
-verwendeten Sende- und Empfangsanlagen, deren Inbetriebnahme
-und Bedienung
-B Ausbreitung von elektromagnetischen Schwingungen und der
-Störungsursachen im Sprechfunkverkehr
-C Bestimmungen der Vollzugsordnung für den Funkdienst über
-„Technische Merkmale'' und „Bezeichnung der Aussendung'', soweit sie den Sprechfunk betreffen
-3. Für den Erwerb eines Allgemeinen Sprechfunkzeugnisses für den
-beweglichen Flugfunkdienst
-3.1 Fertigkeiten
-A Abwicklung eines Sprechfunkverkehrs in englischer und deutscher
-Sprache unter Annahme eines Fluges nach Instrumentenflugregeln
-und unter Verwendung der dafür festgelegten Redewendungen,
-Ausdrücke und Abkürzungen
-B Schriftliche Übersetzung eines Textes aus dem
-Flugverkehrskontrolldienst (zB Notam), in die deutsche Sprache
-3.2 Rechtliche Bestimmungen
+- A grundsätzlichen Wirkungsweise der im Sprechfunkdienst verwendeten Sende- und Empfangsanlagen, deren Inbetriebnahme und Bedienung
+- B Ausbreitung von elektromagnetischen Schwingungen und der Störungsursachen im Sprechfunkverkehr
+- C Bestimmungen der Vollzugsordnung für den Funkdienst über „Technische Merkmale“ und „Bezeichnung der Aussendung“, soweit sie den Sprechfunk betreffen
+**3. Für den Erwerb eines Allgemeinen Sprechfunkzeugnisses für den beweglichen Flugfunkdienst**
+**3.1 Fertigkeiten**
+- A Abwicklung eines Sprechfunkverkehrs in englischer und deutscher Sprache unter Annahme eines Fluges nach Instrumentenflugregeln und unter Verwendung der dafür festgelegten Redewendungen, Ausdrücke und Abkürzungen
+- B Schriftliche Übersetzung eines Textes aus dem Flugverkehrskontrolldienst (zB Notam), in die deutsche Sprache
+**3.2 Rechtliche Bestimmungen**
 Kenntnis der Bestimmungen
 des Telekommunikationsgesetzes (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
 der Telekommunikationsgebührenverordnung
 des Funker-Zeugnisgesetzes (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
 des Internationalen Fernmeldevertrages (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Luftfahrzeugfunkstellen, Funker-Zeugnisse)
-3.3 Sonderbestimmungen
+**3.3 Sonderbestimmungen**
 Kenntnis der Bestimmungen über den Flugfernmelde- und Flugfunknavigationsdienst, insbesondere Begriffsbestimmungen, Aufzeichnung des Sprechfunkverkehrs, Funkdisziplin, Funkverkehrssprache für Flugsicherungszwecke, Ausfall der Funkverbindung, Standortmeldungen, Inhalt des Flugplanes, Änderung von Flugplänen während des Fluges auf dem Funkweg, Funktest, Arten der Meldungen und ihre Vorrangfolge, Übermittlung von Zahlen, Verfahrenswörter und Redewendungen in englischer und deutscher Sprache, Anruf, Empfangsbestätigung, Rufzeichenbildung, Berichtigungen und Wiederholungen, Durchführung des Sprechfunkverkehrs bei Sicht- und Instrumentenflügen, Not- und Dringlichkeitsverkehr, Funkpeilung, Sekundärradar-Transpondercodes, Freigaben für Instrumentenflüge
 Kenntnis der Behelfe für den Flugfernmelde- und Flugfunknavigationdienst
-3.4 Technische Kenntnisse
+**3.4 Technische Kenntnisse**
 Kenntnis der
-A Wirkungsweise und des Aufbaues der im Sprechfunkdienst verwendeten Sende- und Empfangsanlagen, deren Inbetriebnahme und Bedienung
-B Ausbreitung von elektromagnetischen Schwingungen und der Störungsursachen im Sprechfunkverkehr
-C Bestimmungen der Vollzugsordnung für den Funkdienst über „Technische Merkmale'' und „Bezeichnung der Aussendung'', soweit sie den Sprechfunk betreffen
-D Wirkungsweise und des Aufbaues der üblichen Funknavigationsanlagen sowie der Bedienung solcher Anlagen an Bord von Luftfahrzeugen
-4. Für den Erwerb eines Eingeschränkten UKW-Sprechfunkzeugnisses für den Binnenschiffsfunkdienst
-4.1 Fertigkeiten
+- A Wirkungsweise und des Aufbaues der im Sprechfunkdienst verwendeten Sende- und Empfangsanlagen, deren Inbetriebnahme und Bedienung
+- B Ausbreitung von elektromagnetischen Schwingungen und der Störungsursachen im Sprechfunkverkehr
+- C Bestimmungen der Vollzugsordnung für den Funkdienst über „Technische Merkmale“ und „Bezeichnung der Aussendung“, soweit sie den Sprechfunk betreffen
+- D Wirkungsweise und des Aufbaues der üblichen Funknavigationsanlagen sowie der Bedienung solcher Anlagen an Bord von Luftfahrzeugen
+**4. Für den Erwerb eines Eingeschränkten UKW-Sprechfunkzeugnisses für den Binnenschiffsfunkdienst**
+**4.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in deutscher Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
 Notverkehr
 Dringlichkeitsverkehr
 Sicherheitsverkehr
 Sonstiger Funkverkehr
-4.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-4.3 Sonderbestimmungen
+**4.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**4.3 Sonderbestimmungen**
 Grundlegende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Binnenschiffsfunkdienst gelten
 Not-, Dringlichkeits- und Sicherheitsverfahren
 Notverkehr
@@ -1010,8 +339,8 @@ Aufzeichnungen über den Funkverkehr
 Betriebsbewilligungen für die Funkanlagen
 Vorgeschriebene Dienstbehelfe und Handbücher
 Funkpersonal und Funker-Zeugnisse
-Kenntnisse der Verfahren im allgemeinen Funkverkehr Auswahl des für verschiedene Situationen geeignetsten
-Verfahrens
+Kenntnisse der Verfahren im allgemeinen Funkverkehr
+Auswahl des für verschiedene Situationen geeignetsten Verfahrens
 Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
 Kenntnis der Bestimmungen die Schiffsicherheit betreffend
 Begriffsbestimmungen
@@ -1022,46 +351,41 @@ Technische Anforderungen an die Funkeinrichtungen
 Funksicherheitszeugnisse
 Besichtigungen und Überprüfungen
 Sicherstellung der Betriebsbereitschaft der Funkausrüstung
-Stromversorgung für die Funkausrüstung einschließlich
-Notstromversorgung,
+Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung,
 Ersatzstromquellen
 Eingehende Kenntnis der nationalen Bestimmungen für die Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen.
-Kenntnisse der Bestimmungen der regionalen Abkommen im Binnenschiffsfunkdienst wie
-- - die Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-- - die Regionale Vereinbarung über den Binnenschifffahrtsfunk der Rheinanliegerstaaten
+Kenntnis der Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
 Verkehrsgeographie
 Kenntnisse über Binnenschifffahrtsstraßen, wichtige Häfen und wichtige Schifffahrtskanäle
-4.4 Technische Kenntnisse
+**4.4 Technische Kenntnisse**
 Grundlegende Kenntnisse über
-Wirkungsweise und Aufbau der im Binnenschiffsfunkdienst verwendeten
-Sende- und Empfangsanlagen
+**Wirkungsweise und Aufbau der im Binnenschiffsfunkdienst verwendeten Sende- und Empfangsanlagen**
 Inbetriebnahme
 Bedienung und Wartung
 ATIS
 Ausbreitung von elektromagnetischen Schwingungen
 Störungsursachen im Sprechfunkverkehr
-Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie
-den Binnenschiffsfunkdienst betreffen
+Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie den Binnenschiffsfunkdienst betreffen
 Technische Merkmale
 Bezeichnung der Aussendung
 Wirkungsweise und des Aufbaues der üblichen Navigations- und Ortungsfunkanlagen
 Radar
 Peilfunkanlagen
 GPS
-Bedienung und Wartung
-5. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für den Binnenschiffsfunkdienst
-5.1 Fertigkeiten
+**Bedienung und Wartung**
+**5. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für den Binnenschiffsfunkdienst**
+**5.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in deutscher Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
 Notverkehr
 Dringlichkeitsverkehr
 Sicherheitsverkehr
 Sonstiger Funkverkehr
-5.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-5.3 Sonderbestimmungen
+**5.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**5.3 Sonderbestimmungen**
 Eingehende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Binnenschiffsfunkdienst gelten
 Not-, Dringlichkeits- und Sicherheitsverfahren
 Notverkehr
@@ -1073,60 +397,57 @@ Aufzeichnungen über den Funkverkehr
 Betriebsbewilligungen für die Funkanlagen
 Vorgeschriebene Dienstbehelfe und Handbücher
 Funkpersonal und Funker-Zeugnisse
-Kenntnisse der Verfahren im allgemeinen Funkverkehr Auswahl des für verschiedene Situationen geeignetsten
-Verfahrens
+Kenntnisse der Verfahren im allgemeinen Funkverkehr
+Auswahl des für verschiedene Situationen geeignetsten Verfahrens
 Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
 Kenntnis der Bestimmungen die Schiffsicherheit betreffend
 Begriffsbestimmungen
-Verkehrskreise im See- und Binnenschifffahrtsfunk Ausrüstung mit Funkanlagen und funktechnischen Rettungsmitteln Ausnahmen
+Verkehrskreise im See- und Binnenschifffahrtsfunk
+Ausrüstung mit Funkanlagen und funktechnischen Rettungsmitteln
+Ausnahmen
 Technische Anforderungen an die Funkeinrichtungen
 Funksicherheitszeugnisse
 Besichtigungen und Überprüfungen
 Sicherstellung der Betriebsbereitschaft der Funkausrüstung
-Stromversorgung für die Funkausrüstung einschließlich
-Notstromversorgung,
+Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung,
 Ersatzstromquellen
 Eingehende Kenntnis der nationalen Bestimmungen für die Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen
-Kenntnisse der Bestimmungen der regionalen Abkommen im Binnenschiffsfunkdienst wie
-- - die Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-- - die Regionale Vereinbarung über den Binnenschifffahrtsfunk der Rheinanliegerstaaten
+Kenntnis der Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
 Verkehrsgeographie
 Kenntnisse über Binnenschifffahrtsstraßen, wichtige Häfen und wichtige Schifffahrtskanäle
-5.4 Technische Kenntnisse
+**5.4 Technische Kenntnisse**
 Eingehende Kenntnisse über
-Wirkungsweise und Aufbau der im Binnenschiffsfunkdienst verwendeten
-Sende- und Empfangsanlagen
+**Wirkungsweise und Aufbau der im Binnenschiffsfunkdienst verwendeten Sende- und Empfangsanlagen**
 Inbetriebnahme
 Bedienung und Wartung
 ATIS
 Ausbreitung von elektromagnetischen Schwingungen
 Störungsursachen im Sprechfunkverkehr
-Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie
-den Binnenschiffsfunkdienst betreffen
+Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie den Binnenschiffsfunkdienst betreffen
 Technische Merkmale
 Bezeichnung der Aussendung
 Wirkungsweise und des Aufbaues der üblichen Navigations- und Ortungsfunkanlagen
 Radar
 Peilfunkanlagen
 GPS
-Bedienung und Wartung
-6. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für den beweglichen Seefunkdienst
-6.1 Fertigkeiten
+**Bedienung und Wartung**
+**6. Für den Erwerb eines Eingeschränkten Sprechfunkzeugnisses für den beweglichen Seefunkdienst**
+**6.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in englischer Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
 Notverkehr
 Dringlichkeitsverkehr
 Sicherheitsverkehr
 Sonstiger Funkverkehr
-Kenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können
+**Kenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können**
 Textaufnahme in Englisch und anschließende schriftliche Übersetzung ins Deutsche
-Kurze praktische Verkehrsabwicklung in deutscher Sprache
-- Abwicklung eines „Sonstigen Verkehrs''
-6.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-6.3 Sonderbestimmungen
+**Kurze praktische Verkehrsabwicklung in deutscher Sprache**
+- – Abwicklung eines „Sonstigen Verkehrs“
+**6.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**6.3 Sonderbestimmungen**
 Eingehende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten
 Not-, Dringlichkeits- und Sicherheitsverfahren
 Notverkehr
@@ -1134,14 +455,14 @@ Dringlichkeitsverkehr
 Sicherheitsverkehr
 Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen
 Wachstunden
-Sprechfunkalarmzeichen und sonstige besondere Zeichen Schutz der Not- und Sicherheitsfrequenzen
+Sprechfunkalarmzeichen und sonstige besondere Zeichen
+Schutz der Not- und Sicherheitsfrequenzen
 Aufzeichnungen über den Funkverkehr
 Betriebsbewilligungen für die Funkanlagen
 Vorgeschriebene Dienstbehelfe und Handbücher
 Funkpersonal und Funker-Zeugnisse
 Kenntnisse der Verfahren im allgemeinen Funkverkehr
-Auswahl des für verschiedene Situationen geeignetsten
-Verfahrens
+Auswahl des für verschiedene Situationen geeignetsten Verfahrens
 Sammelanrufe
 Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
 Verkehrsabrechnung
@@ -1154,23 +475,21 @@ Technische Anforderungen an die Funkeinrichtungen
 Funksicherheitszeugnisse
 Besichtigungen und Überprüfungen
 Sicherstellung der Betriebsbereitschaft der Funkausrüstung
-Stromversorgung für die Funkausrüstung einschließlich
-Notstromversorgung, Ersatzstromquellen
+Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung, Ersatzstromquellen
 Sicherung der Seefahrt
 Kenntnis der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen
-Kenntnis der Bestimmungen in den Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
+Kenntnis der Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
 Verkehrsgeographie
 Kenntnis der allgemeinen Erdkunde
 Kenntnisse über Hauptschifffahrtsrouten, wichtige Binnen- und Seehäfen, wichtige Seeschifffahrtskanäle und Binnenschifffahrtsstraßen
-6.4 Technische Kenntnisse
+**6.4 Technische Kenntnisse**
 Eingehende Kenntnisse über
-Wirkungsweise und Aufbau der im See- und Binnenschiffsfunkdienst verwendeten Sende- und Empfangsanlagen
+**Wirkungsweise und Aufbau der im See- und Binnenschiffsfunkdienst verwendeten Sende- und Empfangsanlagen**
 Inbetriebnahme
 Bedienung und Wartung
 Ausbreitung von elektromagnetischen Schwingungen
 Störungsursachen bei Funkverbindungen
-Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie
-den See- und Binnenschiffsfunkdienst betreffen
+Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie den Seefunkdienst betreffen
 Technische Merkmale
 Bezeichnung der Aussendung
 Wirkungsweise und des Aufbaues der üblichen Navigations- und Ortungsfunkanlagen
@@ -1180,24 +499,24 @@ Loran
 Omega
 GPS
 Radar
-Bedienung und Wartung
-7. Für den Erwerb eines Allgemeinen Sprechfunkzeugnisses für den beweglichen Seefunkdienst
-7.1 Fertigkeiten
+**Bedienung und Wartung**
+**7. Für den Erwerb eines Allgemeinen Sprechfunkzeugnisses für den beweglichen Seefunkdienst**
+**7.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in englischer Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
 Notverkehr
 Dringlichkeitsverkehr
 Sicherheitsverkehr
 Sonstiger Funkverkehr
-Kenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können
+**Kenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können**
 Textaufnahme in Englisch und anschließende schriftliche Übersetzung ins Deutsche
-Kurze praktische Verkehrsabwicklung in deutscher Sprache
-- Abwicklung eines „Sonstigen Verkehrs''
-7.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-7.3 Sonderbestimmungen
+**Kurze praktische Verkehrsabwicklung in deutscher Sprache**
+- – Abwicklung eines „Sonstigen Verkehrs“
+**7.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**7.3 Sonderbestimmungen**
 Eingehende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten
 Not-, Dringlichkeits- und Sicherheitsverfahren
 Notverkehr
@@ -1205,14 +524,14 @@ Dringlichkeitsverkehr
 Sicherheitsverkehr
 Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen
 Wachstunden
-Sprechfunkalarmzeichen und sonstige besondere Zeichen Schutz der Not- und Sicherheitsfrequenzen
+Sprechfunkalarmzeichen und sonstige besondere Zeichen
+Schutz der Not- und Sicherheitsfrequenzen
 Aufzeichnungen über den Funkverkehr
 Betriebsbewilligungen für die Funkanlagen
 Vorgeschriebene Dienstbehelfe und Handbücher
 Funkpersonal und Funker-Zeugnisse
 Kenntnisse der Verfahren im allgemeinen Funkverkehr
-Auswahl des für verschiedene Situationen geeignetsten
-Verfahrens
+Auswahl des für verschiedene Situationen geeignetsten Verfahrens
 Sammelanrufe
 Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
 Verkehrsabrechnung
@@ -1225,23 +544,21 @@ Technische Anforderungen an die Funkeinrichtungen
 Funksicherheitszeugnisse
 Besichtigungen und Überprüfungen
 Sicherstellung der Betriebsbereitschaft der Funkausrüstung
-Stromversorgung für die Funkausrüstung einschließlich
-Notstromversorgung, Ersatzstromquellen
+Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung, Ersatzstromquellen
 Sicherung der Seefahrt
 Kenntnis der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen
-Kenntnis der Bestimmungen in den Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
+Kenntnis der Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
 Verkehrsgeographie
 Kenntnis der allgemeinen Erdkunde
 Kenntnisse über Hauptschifffahrtsrouten, wichtige Binnen- und Seehäfen, wichtige Seeschifffahrtskanäle und Binnenschifffahrtsstraßen
-7.4 Technische Kenntnisse
+**7.4 Technische Kenntnisse**
 Eingehende Kenntnisse über:
-Wirkungsweise und Aufbau der im See- und Binnenschiffsfunkdienst verwendeten Sende- und Empfangsanlagen
+**Wirkungsweise und Aufbau der im See- und Binnenschiffsfunkdienst verwendeten Sende- und Empfangsanlagen**
 Inbetriebnahme
 Bedienung und Wartung
 Ausbreitung von elektromagnetischen Schwingungen
 Störungsursachen bei Funkverbindungen
-Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie
-den Seefunkdienst betreffen
+Bestimmungen der Vollzugsordnung für den Funkdienst, soweit sie den Seefunkdienst betreffen
 Technische Merkmale
 Bezeichnung der Aussendung
 Wirkungsweise und des Aufbaues der üblichen Navigations- und Ortungsfunkanlagen
@@ -1251,64 +568,64 @@ Loran
 Omega
 GPS
 Radar
-Bedienung und Wartung
-8. Für den Erwerb eines UKW-Betriebszeugnisses II
-8.1 Fertigkeiten
+**Bedienung und Wartung**
+**8. Für den Erwerb eines UKW-Betriebszeugnisses II**
+**8.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in englischer Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
-- - Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
-Grundkenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können
-- - Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
-- - Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets und der IMO Standard Marine Communication Phrases
-8.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-8.3 Sonderbestimmungen
-Grundkenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems - GMDSS, soweit sie auch für nichtausrüstungspflichtige Schiffe gelten
-- - Seengebiete
-- - Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen
-- - Funktionen im GMDSS
-- - funktechnische Rettungsmittel
-- - Schutz der Not- und Sicherheitsfrequenzen
-- - Aufzeichnungen über den Funkverkehr
-- - Kenntnisse über Dienstbehelfe
-- - Funker-Zeugnisse
-- - Verbotene Aussendungen
-- - Bewilligungen für die Funkanlagen
-- - Sicherung der Seefahrt
-- - Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst regeln
-Suche und Rettung (SAR)
-- - das COSPAS-SARSAT-System
-- - Aufgaben der Rettungsleitstellen (RCC's)
-- - Rettungsorganisationen für die Seeschifffahrt
-Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS
-- - Notverkehr
-- - Dringlichkeits- und Sicherheitsverkehr
-- - Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
-Kenntnisse der Verfahren im allgemeinen Funkverkehr
-- - Sammelanrufe
-- - Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
-- - Verkehrsabrechnung
-Wesentliche Merkmale des Binnenschifffahrtsfunks
-- - Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-- - Nationale Vorschriften die den Binnenschifffahrtsfunk regeln
-- - Besondere Vorschriften
-8.4 Technische Kenntnisse
-Allgemeine Kenntnisse des UKW-Sprechfunkverkehrs im mobilen Seefunkdienst
-- - Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+- – Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+**Grundkenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können**
+- – Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
+- – Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets und der IMO Standard Marine Communication Phrases
+**8.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**8.3 Sonderbestimmungen**
+Grundkenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
+**Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems – GMDSS, soweit sie auch für nichtausrüstungspflichtige Schiffe gelten**
+- – Seengebiete
+- – Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen
+- – Funktionen im GMDSS
+- – funktechnische Rettungsmittel
+- – Schutz der Not- und Sicherheitsfrequenzen
+- – Aufzeichnungen über den Funkverkehr
+- – Kenntnisse über Dienstbehelfe
+- – Funker-Zeugnisse
+- – Verbotene Aussendungen
+- – Bewilligungen für die Funkanlagen
+- – Sicherung der Seefahrt
+- – Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst regeln
+**Suche und Rettung (SAR)**
+- – das COSPAS-SARSAT-System
+- – Aufgaben der Rettungsleitstellen (RCC`s)
+- – Rettungsorganisationen für die Seeschifffahrt
+**Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS**
+- – Notverkehr
+- – Dringlichkeits- und Sicherheitsverkehr
+- – Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
+**Kenntnisse der Verfahren im allgemeinen Funkverkehr**
+- – Sammelanrufe
+- – Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
+- – Verkehrsabrechnung
+**Wesentliche Merkmale des Binnenschifffahrtsfunks**
+- – Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
+- – Nationale Vorschriften die den Binnenschifffahrtsfunk regeln
+- – Besondere Vorschriften
+**8.4 Technische Kenntnisse**
+**Allgemeine Kenntnisse des UKW-Sprechfunkverkehrs im mobilen Seefunkdienst**
+- – Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
 Verkehrsarten
 Rangfolge des Verkehrs
-Funkstellen im Bereich des mobilen Seefunkdienstes und deren
-Kennzeichnung
+Funkstellen im Bereich des mobilen Seefunkdienstes und deren Kennzeichnung
 das MMSI-Nummern-System
 Grundkenntnisse über Frequenzen und Kanäle der UKW-Seefunkkanäle
 Ausbreitung im UKW-Bereich
-- - Kenntnisse über die Arbeitsweise von Funkeinrichtungen DSC-Wachempfänger
+- – Kenntnisse über die Arbeitsweise von Funkeinrichtungen
+DSC-Wachempfänger
 UKW-Funkanlage
 Funkbake zur Kennzeichnung der Notposition (EPIRB)
 Radartransponder (SART)
@@ -1317,74 +634,75 @@ Einrichtungen für den Digitalen Selektivruf DSC
 NAVTEX-Empfänger
 Sende- und Empfangsantennen
 Stromversorgung und Batterien
-Funkanlagen im Binnenschifffahrtsfunk
-- 9. Für den Erwerb eines UKW-Betriebszeugnisses I
-9.1 Fertigkeiten
+**Funkanlagen im Binnenschifffahrtsfunk**
+**9. Für den Erwerb eines UKW-Betriebszeugnisses I**
+**9.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in englischer Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
-- - Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
-Ausreichende Kenntnisse der englischen Sprache in Wort und Schrift für Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen
-- - Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
-- - Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets, dem International Code of Signals und der IMO Standard Marine Communication Phrases
-9.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-9.3 Sonderbestimmungen
-Grundlegende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der Bestimmungen des internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See (SOLAS), der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+- – Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+**Ausreichende Kenntnisse der englischen Sprache in Wort und Schrift für Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen**
+- – Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
+- – Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets, dem International Code of Signals und der IMO Standard Marine Communication Phrases
+**9.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**9.3 Sonderbestimmungen**
+Grundlegende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der Bestimmungen des internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See (SOLAS), der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
 Verkehrsgeographie
 Kenntnis der allgemeinen Erdkunde
-Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems - GMDSS
-- - Seengebiete und der GMDSS-Master-Plan
-- - Empfangsbereitschaft auf den UKW-Not- und Sicherheitsfrequenzen
-- - Funktionsanforderungen im GMDSS für Schiffe in Seengebieten A1
-- - Grundsätze für die Ausrüstung mit Funkanlagen für Schiffe in Seengebieten A1
-- - Ausrüstung mit funktechnischen Rettungsmitteln
-- - Sicherstellung der Betriebsbereitschaft der Funkausrüstung
-- - Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung,
-- - Ersatzstromquellen und unterbrechungsfreie Stromversorgung
-- - Schutz der Not- und Sicherheitsfrequenzen
-- - Aufzeichnungen über den Funkverkehr
-- - Vorgeschriebene Dienstbehelfe und Handbücher
-- - Funkpersonal und Funker-Zeugnisse
-- - Besichtigungen und Überprüfungen
-- - Funksicherheitszeugnisse
-- - Betriebsbewilligungen für die Funkanlagen
-- - Sicherung der Seefahrt
-- - Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst regeln
-Suche und Rettung (SAR)
-- - Aufgaben der Rettungsleitstellen (RCC's)
-- - Handbuch für Suche und Rettung (MERSAR)
-- - Rettungsorganisationen für die Seeschifffahrt
-- - Schiffsmeldesysteme
-Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS
-- - Notverkehr
-- - Dringlichkeits- und Sicherheitsverkehr
-- - Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
-Not-, Dringlichkeits- und Sicherheitsverkehr mit Schiffen, die nur mit Sprechfunk ausgerüstet sind und nicht am GMDSS teilnehmen können
-Kenntnisse der Verfahren im allgemeinen Funkverkehr
-- - Sammelanrufe
-- - Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
-- - Verkehrsabrechnung
-Erdkunde, Kenntnisse über Hauptschifffahrtsrouten und wichtige Fernmeldelinien für Schiffe in Seegebieten A1
-Wesentliche Merkmale des Binnenschifffahrtsfunks
-- - Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-- - Nationale Vorschriften, die den Binnenschifffahrtsfunk regeln
-- - Besondere Vorschriften
-9.4 Technische Kenntnisse
-Kenntnisse der wesentlichen Merkmale des mobilen Seefunkdienstes
-- - Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
+**Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems – GMDSS**
+- – Seengebiete und der GMDSS-Master-Plan
+- – Empfangsbereitschaft auf den UKW-Not- und Sicherheitsfrequenzen
+- – Funktionsanforderungen im GMDSS für Schiffe in Seengebieten A1
+- – Grundsätze für die Ausrüstung mit Funkanlagen für Schiffe in Seengebieten A1
+- – Ausrüstung mit funktechnischen Rettungsmitteln
+- – Sicherstellung der Betriebsbereitschaft der Funkausrüstung
+- – Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung,
+- – Ersatzstromquellen und unterbrechungsfreie Stromversorgung
+- – Schutz der Not- und Sicherheitsfrequenzen
+- – Aufzeichnungen über den Funkverkehr
+- – Vorgeschriebene Dienstbehelfe und Handbücher
+- – Funkpersonal und Funker-Zeugnisse
+- – Besichtigungen und Überprüfungen
+- – Funksicherheitszeugnisse
+- – Betriebsbewilligungen für die Funkanlagen
+- – Sicherung der Seefahrt
+- – Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst regeln
+**Suche und Rettung (SAR)**
+- – Aufgaben der Rettungsleitstellen (RCC`s)
+- – Handbuch für Suche und Rettung (IAMSAR)
+- – Rettungsorganisationen für die Seeschifffahrt
+- – Schiffsmeldesysteme
+**Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS**
+- – Notverkehr
+- – Dringlichkeits- und Sicherheitsverkehr
+- – Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
+**Not-, Dringlichkeits- und Sicherheitsverkehr mit Schiffen, die nur mit Sprechfunk ausgerüstet sind und nicht am GMDSS teilnehmen können**
+**Kenntnisse der Verfahren im allgemeinen Funkverkehr**
+- – Sammelanrufe
+- – Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
+- – Verkehrsabrechnung
+**Erdkunde, Kenntnisse über Hauptschifffahrtsrouten und wichtige Fernmeldelinien für Schiffe in Seegebieten A1**
+**Wesentliche Merkmale des Binnenschifffahrtsfunks**
+- – Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
+- – Nationale Vorschriften, die den Binnenschifffahrtsfunk regeln
+- – Besondere Vorschriften
+**9.4 Technische Kenntnisse**
+**Kenntnisse der wesentlichen Merkmale des mobilen Seefunkdienstes**
+- – Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
 Verkehrsarten
 Rangfolge des Verkehrs
-Funkstellen im Bereich des mobilen Seefunkdienstes und deren
-Kennzeichnung
+Funkstellen im Bereich des mobilen Seefunkdienstes und deren Kennzeichnung
 Das MMSI-Nummern-System
-Grundkenntnisse über Frequenzen und Frequenzbereiche Ausbreitungskriterien der elektromagnetischen Wellen Zugewiesene Frequenzen und Frequenzbereiche des mobilen Seefunkdienstes
-- - Das COSPAS-SARSAT-System
-- - Kenntnisse über die Grundausrüstung einer Seefunkstelle UKW-DSC-Wachempfänger
+Grundkenntnisse über Frequenzen und Frequenzbereiche
+Ausbreitungskriterien der elektromagnetischen Wellen
+Zugewiesene Frequenzen und Frequenzbereiche des mobilen Seefunkdienstes
+- – Das COSPAS-SARSAT-System
+- – Kenntnisse über die Grundausrüstung einer Seefunkstelle UKW-DSC-Wachempfänger
 UKW-Funkanlage
 Funkbake zur Kennzeichnung der Notposition (EPIRB)
 Radartransponder (SART)
@@ -1394,66 +712,68 @@ NAVTEX-Empfänger
 Sende- und Empfangsantennen
 Stromversorgung und Batterien
 Funkanlagen im Binnenschifffahrtsfunk
-  - 10. Für den Erwerb eines Allgemeinen Betriebszeugnisses II
-10.1 Fertigkeiten
+**10. Für den Erwerb eines Allgemeinen Betriebszeugnisses II**
+**10.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in englischer Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
-- - Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
-Grundkenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können
-- - Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
-- - Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets und der IMO Standard Marine Communication Phrases
-10.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-10.3 Sonderbestimmungen
-Grundlegende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems - GMDSS, soweit sie auch für nichtausrüstungspflichtige Schiffe gelten
-- - Seengebiete und der GMDSS-Master-Plan
-- - Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen Funktionsanforderungen im GMDSS
-- - Ausrüstung mit funktechnischen Rettungsmitteln
-- - Schutz der Not- und Sicherheitsfrequenzen
-- - Aufzeichnungen über den Funkverkehr
-- - Kenntnis über Dienstbehelfe und Handbücher
-- - Funker-Zeugnisse
-- - Verbotene Aussendungen
-- - Betriebsbewilligungen für die Funkanlagen
-- - Sicherung der Seefahrt
-- - Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst und den Seefunkdienst über Satelliten regeln
-Suche und Rettung (SAR)
-- - Aufgaben der Rettungsleitstellen (RCC's)
-- - Rettungsorganisationen für die Seeschifffahrt
-Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS
-- - Notverkehr
-- - Dringlichkeits- und Sicherheitsverkehr
-- - Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
-Not-, Dringlichkeits- und Sicherheitsverkehr mit Schiffen, die nur mit Sprechfunk ausgerüstet sind und nicht am GMDSS teilnehmen können
-Kenntnisse der Verfahren im allgemeinen Funkverkehr
-- - Sammelanrufe
-- - Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
-- - Verkehrsabrechnung
-Wesentliche Merkmale des Binnenschifffahrtsfunks
-- - Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-- - Nationale Vorschriften, die den Binnenschifffahrtsfunk regeln
-- - Besondere Vorschriften
-10.4 Technische Kenntnisse
-Allgemeine Kenntnisse des Funkverkehrs im mobilen Seefunkdienst und im mobilen Seefunkdienst über Satelliten
-- - Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+- – Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+**Grundkenntnisse der englischen Sprache in Wort und Schrift um Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen, austauschen zu können**
+- – Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
+- – Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets und der IMO Standard Marine Communication Phrases
+**10.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**10.3 Sonderbestimmungen**
+Grundlegende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
+**Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems – GMDSS, soweit sie auch für nichtausrüstungspflichtige Schiffe gelten**
+- – Seengebiete und der GMDSS-Master-Plan
+- – Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen Funktionsanforderungen im GMDSS
+- – Ausrüstung mit funktechnischen Rettungsmitteln
+- – Schutz der Not- und Sicherheitsfrequenzen
+- – Aufzeichnungen über den Funkverkehr
+- – Kenntnis über Dienstbehelfe und Handbücher
+- – Funker-Zeugnisse
+- – Verbotene Aussendungen
+- – Betriebsbewilligungen für die Funkanlagen
+- – Sicherung der Seefahrt
+- – Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst und den Seefunkdienst über Satelliten regeln
+**Suche und Rettung (SAR)**
+- – Aufgaben der Rettungsleitstellen (RCC`s)
+- – Rettungsorganisationen für die Seeschifffahrt
+**Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS**
+- – Notverkehr
+- – Dringlichkeits- und Sicherheitsverkehr
+- – Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
+**Not-, Dringlichkeits- und Sicherheitsverkehr mit Schiffen, die nur mit Sprechfunk ausgerüstet sind und nicht am GMDSS teilnehmen können**
+**Kenntnisse der Verfahren im allgemeinen Funkverkehr**
+- – Sammelanrufe
+- – Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
+- – Verkehrsabrechnung
+**Wesentliche Merkmale des Binnenschifffahrtsfunks**
+- – Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
+- – Nationale Vorschriften, die den Binnenschifffahrtsfunk regeln
+- – Besondere Vorschriften
+**10.4 Technische Kenntnisse**
+**Allgemeine Kenntnisse des Funkverkehrs im mobilen Seefunkdienst und im mobilen Seefunkdienst über Satelliten**
+- – Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
 Verkehrsarten
 Rangfolge des Verkehrs
-Funkstellen im Bereich des mobilen Seefunkdienstes und deren
-Kennzeichnung
+Funkstellen im Bereich des mobilen Seefunkdienstes und deren Kennzeichnung
 Das MMSI-Nummern-System
-Grundkenntnisse über Frequenzen und Frequenzbereiche Ausbreitungskriterien der elektromagnetischen Wellen Kenntnisse der verschiedenen Übertragungsarten Grundkenntnisse über verschiedene Modulations- und Sendearten Zugewiesene Frequenzen und Frequenzbereiche des mobilen Seefunkdienstes
-- - Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes über Satelliten
+Grundkenntnisse über Frequenzen und Frequenzbereiche
+Ausbreitungskriterien der elektromagnetischen Wellen
+Kenntnisse der verschiedenen Übertragungsarten
+Grundkenntnisse über verschiedene Modulations- und Sendearten
+Zugewiesene Frequenzen und Frequenzbereiche des mobilen Seefunkdienstes
+- – Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes über Satelliten
 Grundkenntnisse des INMARSAT-Systems, soweit sie für nichtausrüstungspflichtige Schiffe wichtig sind
-Funkstellen im mobilen Seefunkdienst über Satelliten und deren
-Kennzeichnung
+Funkstellen im mobilen Seefunkdienst über Satelliten und deren Kennzeichnung
 Das COSPAS-SARSAT-System
-- - Kenntnisse über die Funkeinrichtungen einer Seefunkstelle DSC-Wachempfänger
+- – Kenntnisse über die Funkeinrichtungen einer Seefunkstelle DSC-Wachempfänger
 UKW-Funkanlage
 Grenz- und Kurzwellenfunkanlage
 Funkbake zur Kennzeichnung der Notposition (EPIRB)
@@ -1466,78 +786,80 @@ INMARSAT-EGC-Empfänger
 NAVTEX-Empfänger
 Sende- und Empfangsantennen
 Stromversorgung, Batterien und deren Wartung
-Funkanlagen im Binnenschifffahrtsfunk
-- 11. Für den Erwerb eines Allgemeinen Betriebszeugnisses I
-11.1 Fertigkeiten
+**Funkanlagen im Binnenschifffahrtsfunk**
+**11. Für den Erwerb eines Allgemeinen Betriebszeugnisses I**
+**11.1 Fertigkeiten**
 Praktische Verkehrsabwicklung in englischer Sprache (Unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen)
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
-- - Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
-Ausreichende Kenntnisse der englischen Sprache in Wort und Schrift für Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen
-- - Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
-- - Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets, dem International Code of Signals und der IMO Standard Marine Communication Phrases
-11.2 Rechtliche Bestimmungen
-- - Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
-- - Telekommunikationsgebührenverordnung
-- - Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
-- - Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
-11.3 Sonderbestimmungen
-Eingehende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der Bestimmungen des internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See (SOLAS), der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+- – Durchführung von Not-, Dringlichlichkeits- und Sicherheitsverkehr
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+**Ausreichende Kenntnisse der englischen Sprache in Wort und Schrift für Nachrichten, die sich auf den Schutz des menschlichen Lebens auf See beziehen**
+- – Textaufnahme in Englisch und anschließende Übersetzung ins Deutsche
+- – Textabgabe in Englisch nach Vorgabe eines Textes in deutscher Sprache unter Anwendung des internationalen Buchstabieralphabets, dem International Code of Signals und der IMO Standard Marine Communication Phrases
+**11.2 Rechtliche Bestimmungen**
+- – Telekommunikationsgesetz (Begriff der Telekommunikations- und Funkanlage, Bewilligungs- und Gebührenpflicht, Antrag, Ablehnungsgründe, Erteilung und Erlöschen einer Bewilligung, Aufsichtsrecht, Einstellung des Betriebes, Fernmeldebehörden und deren Wirkungsbereiche, Verpflichtung zur Geheimhaltung, Strafbestimmungen)
+- – Telekommunikationsgebührenverordnung
+- – Funker-Zeugnisgesetz (Begriffsbestimmungen, Ausübung der Funkdienste, Funker-Zeugnisse, Funkerprüfungen) sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen
+- – Internationaler Fernmeldevertrag (Zweck, Organisation und Sitz der Internationalen Fernmeldeunion, BR, ITU-R, Durchführung des Vertrages und der Vollzugsordnungen, Beginn und Ende der Mitgliedschaft) und der Vollzugsordnung für den Funkdienst (Allgemeine Vorschriften für die Zuteilung und Benützung von Frequenzen und Rufzeichen, Funkgeheimnis, Überprüfung der Schiffsfunkstellen, Funker-Zeugnisse)
+**11.3 Sonderbestimmungen**
+Eingehende Kenntnis derjenigen Bestimmungen der Vollzugsordnungen, die für den Funkverkehr gelten; Kenntnis der Bestimmungen des internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See (SOLAS), der nationalen Bestimmungen für die See- und Binnenschifffahrt, soweit sie relevante Funkangelegenheiten betreffen und die Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
 Verkehrsgeographie
 Kenntnis der allgemeinen Erdkunde
-Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems - GMDSS
-- - Seengebiete und der GMDSS-Master-Plan
-- - Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen entsprechend der Vollzugsordnung für den Funkdienst, dem Internationalen Übereinkommen zum Schutz des menschlichen Lebens auf See (SOLAS) und dem Internationalen Übereinkommen über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten (STCW)
-- - Funktionsanforderungen im GMDSS
-- - Grundsätze für die Ausrüstung mit Funkanlagen
-- - Ausrüstung mit funktechnischen Rettungsmitteln
-- - Sicherstellung der Betriebsbereitschaft der Funkausrüstung
-- - Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung, Ersatzstromquellen und unterbrechungsfreie Stromversorgung
-- - Schutz der Not- und Sicherheitsfrequenzen
-- - Aufzeichnungen über den Funkverkehr
-- - Vorgeschriebene Dienstbehelfe und Handbücher
-- - Funkpersonal und Funker-Zeugnisse
-- - Besichtigungen und Überprüfungen
-- - Funksicherheitszeugnisse
-- - Betriebsbewilligungen für die Funkanlagen
-- - Sicherung der Seefahrt
-- - Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst und den Seefunkdienst über Satelliten regeln
-Suche und Rettung (SAR)
-- - Aufgaben der Rettungsleitstellen (RCC's)
-- - Handbuch für Suche und Rettung (MERSAR)
-- - Rettungsorganisationen für die Seeschifffahrt
-- - Schiffsmeldesysteme
-Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS
-- - Notverkehr
-- - Dringlichkeits- und Sicherheitsverkehr
-- - Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
-Not-, Dringlichkeits- und Sicherheitsverkehr mit Schiffen, die nur mit Sprechfunk ausgerüstet sind und nicht am GMDSS teilnehmen können
-Kenntnisse der Verfahren im allgemeinen Funkverkehr
-- - Auswahl des für verschiedene Situationen geeignetsten Verfahrens
-- - Sammelanrufe
-- - Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
-- - Verkehrsabrechnung
-Erdkunde, insbesondere Kenntnisse über Hauptschifffahrtsrouten und wichtige Fernmeldelinien
-Wesentliche Merkmale des Binnenschifffahrtsfunks
-- - Empfehlungen der Donaukommission über die Benutzung von Funkverbindungen in der Donauschifffahrt
-- - Nationale Vorschriften, die den Binnenschifffahrtsfunk regeln
-- - Besondere Vorschriften
-11.4.Technische Kenntnisse
-Kenntnisse der wesentlichen Merkmale des mobilen Seefunkdienstes und des mobilen Seefunkdienstes über Satelliten
-- - Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
+**Grundsätzliche Merkmale und Vorschriften des weltweiten Seenot- und Sicherheitsfunksystems – GMDSS**
+- – Seengebiete und der GMDSS-Master-Plan
+- – Empfangsbereitschaft auf den Not- und Sicherheitsfrequenzen entsprechend der Vollzugsordnung für den Funkdienst, dem Internationalen Übereinkommen zum Schutz des menschlichen Lebens auf See (SOLAS) und dem Internationalen Übereinkommen über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten (STCW)
+- – Funktionsanforderungen im GMDSS
+- – Grundsätze für die Ausrüstung mit Funkanlagen
+- – Ausrüstung mit funktechnischen Rettungsmitteln
+- – Sicherstellung der Betriebsbereitschaft der Funkausrüstung
+- – Stromversorgung für die Funkausrüstung einschließlich Notstromversorgung, Ersatzstromquellen und unterbrechungsfreie Stromversorgung
+- – Schutz der Not- und Sicherheitsfrequenzen
+- – Aufzeichnungen über den Funkverkehr
+- – Vorgeschriebene Dienstbehelfe und Handbücher
+- – Funkpersonal und Funker-Zeugnisse
+- – Besichtigungen und Überprüfungen
+- – Funksicherheitszeugnisse
+- – Betriebsbewilligungen für die Funkanlagen
+- – Sicherung der Seefahrt
+- – Kenntnisse der Bestimmungen und Abkommen die den Seefunkdienst und den Seefunkdienst über Satelliten regeln
+**Suche und Rettung (SAR)**
+- – Aufgaben der Rettungsleitstellen (RCC`s)
+- – Handbuch für Suche und Rettung (IAMSAR)
+- – Rettungsorganisationen für die Seeschifffahrt
+- – Schiffsmeldesysteme
+**Not-, Dringlichkeits- und Sicherheitsverfahren im GMDSS**
+- – Notverkehr
+- – Dringlichkeits- und Sicherheitsverkehr
+- – Empfang von Nachrichten für die Sicherheit der Seeschifffahrt
+**Not-, Dringlichkeits- und Sicherheitsverkehr mit Schiffen, die nur mit Sprechfunk ausgerüstet sind und nicht am GMDSS teilnehmen können**
+**Kenntnisse der Verfahren im allgemeinen Funkverkehr**
+- – Auswahl des für verschiedene Situationen geeignetsten Verfahrens
+- – Sammelanrufe
+- – Anrufverfahren und Durchführung allgemeinen Sprechfunkverkehrs
+- – Verkehrsabrechnung
+**Erdkunde, insbesondere Kenntnisse über Hauptschifffahrtsrouten und wichtige Fernmeldelinien**
+**Wesentliche Merkmale des Binnenschifffahrtsfunks**
+- – Regionale Vereinbarung über den Binnenschifffahrtsfunk, Basel, den 6. April 2000
+- – Nationale Vorschriften, die den Binnenschifffahrtsfunk regeln
+- – Besondere Vorschriften
+**11.4.Technische Kenntnisse**
+**Kenntnisse der wesentlichen Merkmale des mobilen Seefunkdienstes und des mobilen Seefunkdienstes über Satelliten**
+- – Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes
 Verkehrsarten
 Rangfolge des Verkehrs
-Funkstellen im Bereich des mobilen Seefunkdienstes und deren
-Kennzeichnung
+Funkstellen im Bereich des mobilen Seefunkdienstes und deren Kennzeichnung
 Das MMSI-Nummern-System
-Grundkenntnisse über Frequenzen und Frequenzbereiche Ausbreitungskriterien der elektromagnetischen Wellen Kenntnisse der verschiedenen Übertragungsarten Grundkenntnisse über verschiedene Modulations- und Sendearten Zugewiesene Frequenzen und Frequenzbereiche des mobilen Seefunkdienstes
-- - Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes über Satelliten
+Grundkenntnisse über Frequenzen und Frequenzbereiche
+Ausbreitungskriterien der elektromagnetischen Wellen
+Kenntnisse der verschiedenen Übertragungsarten
+Grundkenntnisse über verschiedene Modulations- und Sendearten
+Zugewiesene Frequenzen und Frequenzbereiche des mobilen Seefunkdienstes
+- – Allgemeine Grundsätze und wesentliche Merkmale des mobilen Seefunkdienstes über Satelliten
 Grundkenntnisse des INMARSAT- Systems
-Funkstellen im mobilen Seefunkdienst über Satelliten und deren
-Kennzeichnung
+Funkstellen im mobilen Seefunkdienst über Satelliten und deren Kennzeichnung
 Das COSPAS-SARSAT-System
-- - Kenntnisse über die Grundausrüstung einer Seefunkstelle DSC-Wachempfänger
+- – Kenntnisse über die Grundausrüstung einer Seefunkstelle DSC-Wachempfänger
 UKW-Funkanlage
 Grenz- und Kurzwellenfunkanlage
 Funkbake zur Kennzeichnung der Notposition (EPIRB)
@@ -1551,24 +873,24 @@ INMARSAT-EGC-Empfänger
 NAVTEX-Empfänger
 Sende- und Empfangsantennen
 Stromversorgung und Batterien
-- - Fehlersuche und deren Behebung
+- – Fehlersuche und deren Behebung
 Fehlersuche mittels eingebauter Meßinstrumente oder Software Einfache Reparaturen
-Funkanlagen im Binnenschifffahrtsfunk
+**Funkanlagen im Binnenschifffahrtsfunk**
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12159313","since":"1999-03-24"} -->
+<!-- {"label":"Anl. 5","id":"NOR40028346","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
-Anlage 5
-Umfang der zur Teilnahme am GMDSS erforderlichen Kenntnisse und
-Fertigkeiten
-I. Zur Erlangung des UKW-Betriebszeugnisses II
-- 1. Gerätekunde
-Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS
-  - - DSC-Wachempfänger
+**Anlage 5**
+**Umfang der zur Teilnahme am GMDSS erforderlichen Kenntnisse und Fertigkeiten**
+**I. Zur Erlangung des UKW-Betriebszeugnisses II**
+**1. Gerätekunde**
+**Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS**
+- – DSC-Wachempfänger
 Grundeinstellung bei
-    - - Wachempfängern für UKW
-Ausschalten eingegangener Alarme (akustisch/optisch) Auslesen von eingehenden und gespeicherten Meldungen
-  - - DSC-Kodierer
+- – Wachempfängern für UKW
+Ausschalten eingegangener Alarme (akustisch/optisch)
+Auslesen von eingehenden und gespeicherten Meldungen
+- – DSC-Kodierer
 Grundeinstellung
 Eingabe Datum, Uhrzeit, Position
 Editieren von Meldungen und Testfunktionen
@@ -1579,7 +901,7 @@ Beenden und Bestätigen von Eingaben
 Löschen und Ändern von Anzeigen und Zeichen
 Auslesen von Alarmen und Meldungen
 Abfragen der Speicherfunktionen
-  - - UKW-Funkanlagen
+- – UKW-Funkanlagen
 Grundeinstellung
 Kanalauswahl
 Zweikanalüberwachung
@@ -1588,41 +910,40 @@ Lautstärkeregler-Rauschsperre
 Dimmer
 Digitaler Selektivruf
 Sofortalarmierung (Instant alert selector Kanal 70)
-  - - UKW-Handsprechfunkgeräte
+- – UKW-Handsprechfunkgeräte
 Einstellungen
 Bedienung
-  - - EPIRB's
+- – EPIRB`s
 UKW-DSC-EPIRB
 406 MHz COSPAS-SARSAT-EPIRB
-    - - sichere Handhabung und Montage
-    - - sichere Bedienung
-    - - Überprüfung
-  - - Radartransponder (SART)
+- – sichere Handhabung und Montage
+- – sichere Bedienung
+- – Überprüfung
+- – Radartransponder (SART)
 Sichere Handhabung und Montage
 Sichere Bedienung
 Überprüfung
-  - - NAVTEX-Empfänger
+- – NAVTEX-Empfänger
 Einstellen des Empfängers
-    - - Auswahl der NAVAREA
-    - - Wahl der aussendenden Küstenfunkstellen
-    - - Auswahl der Nachrichtenart
+- – Auswahl der NAVAREA
+- – Wahl der aussendenden Küstenfunkstellen
+- – Auswahl der Nachrichtenart
 Papier- und Farbbandwechsel
-- 2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache
+**2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache**
 Unter Verwendung realitätsnaher Simulationseinrichtungen des UKW-GMDSS und dessen Einrichtungen und unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
 Notalarmierung in der Kurzform
 Notalarmierung mit Detailangaben
 Eingabe der Art des Notfalls
 Eingabe der Position und Uhrzeit
-Mitteilung des Kanals/der Frequenz für den anschließenden
-Notverkehr
+Mitteilung des Kanals/der Frequenz für den anschließenden Notverkehr
 Weiterleiten eines Notalarms, eines Notanrufs oder einer Notmeldung
 Übermitteln einer Notmeldung für Dritte
 Empfang und Bestätigung eines Notalarms
 Verfahren der Empfangsbestätigung mittels DSC
 Verfahren der Empfangsbestätigung mittels Sprechfunk
-- - Obligatorische Empfangsbestätigung
-- - Erweiterte Empfangsbestätigung
+  - – Obligatorische Empfangsbestätigung
+  - – Erweiterte Empfangsbestätigung
 Funkstille auferlegen
 Eingeschränkter Betrieb während eines Notfalls
 Beenden des Notverkehrs
@@ -1632,36 +953,36 @@ Weitere Veranlassung auf Grund einer MAYDAY RELAY-Meldung einer Küstenfunkstell
 Wiederholung der DSC-Alarmierung
 Stornierung einer DSC-Alarmierung
 Zurücknahme einer Fehlalarmierung
-Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür
-vorgesehenen Kanälen
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür vorgesehenen Kanälen
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
 Auswahl der entsprechenden Priorität
 Mitteilung des entsprechenden Kanals/der Frequenz für die Verbreitung der Meldung und die Abwicklung des Dringlichkeits- oder Sicherheitsverkehrs
 Aussenden der entsprechenden Alarmierung und Meldung
-  - - An alle Funkstellen
-  - - An eine Küstenfunkstelle
-  - - An eine Seefunkstelle
-Stornierung einer mittels DSC angekündigten Dringlichkeits- oder
-Sicherheitsmeldung
+- – An alle Funkstellen
+- – An eine Küstenfunkstelle
+- – An eine Seefunkstelle
+Stornierung einer mittels DSC angekündigten Dringlichkeits- oder Sicherheitsmeldung
 Anforderung funkärztlicher Beratung
 Beenden des Dringlichkeits- oder Sicherheitsverkehrs
-- - Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs Funkverkehr vor Ort
+- – Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs Funkverkehr vor Ort
 Funkverkehr bei Suche und Rettung
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
 Anrufverfahren mittels DSC
 Anfrufverfahren mittels Sprechfunk
 Gesprächsanforderung bei einer Küstenfunkstelle
-  - - Auswahl der Küstenfunkstelle mit Hilfe von Dienstbehelfen
-  - - Auswahl geeigneter Kanäle
-Gesprächsanforderung bei einer Seefunkstelle Gesprächsdurchführung, Gesprächsbeendigung
-II. Zur Erlangung des UKW-Betriebszeugnisses I
-- 1. Gerätekunde
-Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS
-- - DSC-Wachempfänger
+- – Auswahl der Küstenfunkstelle mit Hilfe von Dienstbehelfen
+- – Auswahl geeigneter Kanäle
+Gesprächsanforderung bei einer Seefunkstelle
+Gesprächsdurchführung, Gesprächsbeendigung
+**II. Zur Erlangung des UKW-Betriebszeugnisses I**
+**1. Gerätekunde**
+**Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS**
+- – DSC-Wachempfänger
 Grundeinstellung bei
-  - - Wachempfängern für VHF
-Ausschalten eingegangener Alarme (akustisch/optisch) Auslesen von eingehenden und gespeicherten Meldungen
-- - DSC-Kodierer
+- – Wachempfängern für VHF
+Ausschalten eingegangener Alarme (akustisch/optisch)
+Auslesen von eingehenden und gespeicherten Meldungen
+- – DSC-Kodierer
 Grundeinstellung
 Eingabe Datum, Uhrzeit, Position
 Editieren von Meldungen und Testfunktionen
@@ -1672,7 +993,7 @@ Beenden und Bestätigen von Eingaben
 Löschen und Ändern von Anzeigen und Zeichen
 Auslesen von Alarmen und Meldungen
 Abfragen der Speicherfunktionen
-- - UKW-Funkanlagen
+- – UKW-Funkanlagen
 Grundeinstellung
 Kanalauswahl
 Zweikanalüberwachung
@@ -1681,88 +1002,85 @@ Lautstärkeregler-Rauschsperre
 Dimmer
 Digitaler Selektivruf
 Sofortalarmierung (Instant alert selector Kanal 70)
-- - UKW-Handsprechfunkgeräte
+- – UKW-Handsprechfunkgeräte
 Einstellungen
 Bedienung
-- - EPIRB's
+- – EPIRB`s
 UKW-DSC-EPIRB
 406 MHz COSPAS-SARSAT-EPIRB
-  - - sichere Handhabung und Montage
-  - - sichere Bedienung
-  - - Überprüfung
-- - Radartransponder (SART)
+- – sichere Handhabung und Montage
+- – sichere Bedienung
+- – Überprüfung
+- – Radartransponder (SART)
 Sichere Handhabung und Montage
 Sichere Bedienung
 Überprüfung
-- - NAVTEX-Empfänger
+- – NAVTEX-Empfänger
 Einstellen des Empfängers
-  - - Auswahl der NAVAREA
-  - - Wahl der aussendenden Küstenfunkstellen
-  - - Auswahl der Nachrichtenart
+- – Auswahl der NAVAREA
+- – Wahl der aussendenden Küstenfunkstellen
+- – Auswahl der Nachrichtenart
 Papier- und Farbbandwechsel
-  - 2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache
+**2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache**
 Unter Verwendung realitätsnaher Simulationseinrichtungen des UKW-GMDSS und dessen Einrichtungen unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
 Notalarmierung in der Kurzform
 Notalarmierung mit Detailangaben
 Eingabe der Art des Notfalls
 Eingabe der Position und Uhrzeit
-Mitteilung des Kanals/der Frequenz für den anschließenden
-Notverkehr
+Mitteilung des Kanals/der Frequenz für den anschließenden Notverkehr
 Weiterleiten eines Notalarms, eines Notanrufs oder einer Notmeldung
 Übermitteln einer Notmeldung für Dritte
 Empfang und Bestätigung eines Notalarms
 Verfahren der Empfangsbestätigung mittels DSC
 Verfahren der Empfangsbestätigung mittels Sprechfunk
-- - Obligatorische Empfangsbestätigung
-- - Erweiterte Empfangsbestätigung
+  - – Obligatorische Empfangsbestätigung
+  - – Erweiterte Empfangsbestätigung
 Funkstille auferlegen
 Eingeschränkter Betrieb während eines Notfalls
 Beenden des Notverkehrs
-Weitere Veranlassung auf Grund einer DSC-Empfangsbestätigung
-durch eine Küstenfunkstelle
+Weitere Veranlassung auf Grund einer DSC-Empfangsbestätigung durch eine Küstenfunkstelle
 Weitere Veranlassung auf Grund einer MAYDAY RELAY-Meldung einer Küstenfunkstelle
 Wiederholung der DSC-Alarmierung
 Stornierung einer DSC-Alarmierung
 Zurücknahme einer Fehlalarmierung
-Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür
-vorgesehenen Kanälen
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür vorgesehenen Kanälen
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
 Auswahl der entsprechenden Priorität
 Mitteilung des entsprechenden Kanals/der Frequenz für die Verbreitung der Meldung und die Abwicklung des Dringlichkeits- oder Sicherheitsverkehrs
 Aussenden der entsprechenden Alarmierung und Meldung
-  - - An alle Funkstellen
-  - - An eine Küstenfunkstelle
-  - - An eine Seefunkstelle
-  - - An eine Gruppe von Funkstellen
-  - - An alle Funkstellen in einem bestimmten Gebiet
-Stornierung einer mittels DSC angekündigten Dringlichkeits- oder
-Sicherheitsmeldung
+- – An alle Funkstellen
+- – An eine Küstenfunkstelle
+- – An eine Seefunkstelle
+- – An eine Gruppe von Funkstellen
+- – An alle Funkstellen in einem bestimmten Gebiet
+Stornierung einer mittels DSC angekündigten Dringlichkeits- oder Sicherheitsmeldung
 Anforderung funkärztlicher Beratung
 Anforderung von Sanitätstransporten
 Beenden des Dringlichkeits- oder Sicherheitsverkehrs
-- - Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs Funkverkehr vor Ort
+- – Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs Funkverkehr vor Ort
 Leitung des Funkverkehrs bei Suche und Rettung
-  - - Anwendung des Internationalen Signalbuches
-  - - Anwendung des IMO-Handbuchs für Suche und Rettung für Handelsschiffe (MERSAR)
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+- – Anwendung des Internationalen Signalbuches
+- – Anwendung des IMO-Handbuchs für Suche und Rettung für Handelsschiffe (IAMSAR)
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
 Anrufverfahren mittels DSC
 Anfrufverfahren mittels Sprechfunk
 Gesprächsanforderung bei einer Küstenfunkstelle
-  - - Auswahl der Küstenfunkstelle mit Hilfe internationaler Dienstbehelfe
-  - - Auswahl geeigneter Frequenzen/Kanäle
+- – Auswahl der Küstenfunkstelle mit Hilfe internationaler Dienstbehelfe
+- – Auswahl geeigneter Frequenzen/Kanäle
 Gesprächsanforderung bei einer Seefunkstelle Gesprächsdurchführung, Gesprächsbeendigung
 Telegrammaufgabe und Übermittlung mittels Sprechfunk
-III. Zur Erlangung des Allgemeinen Betriebszeugnisses II
-- 1. Gerätekunde
-Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS
-- - DSC-Wachempfänger
+**III. Zur Erlangung des Allgemeinen Betriebszeugnisses II**
+**1. Gerätekunde**
+**Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS**
+- – DSC-Wachempfänger
 Grundeinstellung bei
-  - - Wachempfängern für VHF
-  - - Wachempfängern für MF
-  - - Wachempfängern für MF/HF
-Ausschalten eingegangener Alarme (akustisch/optisch) Auslesen von eingehenden und gespeicherten Meldungen
-- - DSC-Kodierer
+- – Wachempfängern für VHF
+- – Wachempfängern für MF
+- – Wachempfängern für MF/HF
+Ausschalten eingegangener Alarme (akustisch/optisch)
+Auslesen von eingehenden und gespeicherten Meldungen
+- – DSC-Kodierer
 Grundeinstellung
 Eingabe Datum, Uhrzeit, Position
 Editieren von Meldungen und Testfunktionen
@@ -1773,7 +1091,7 @@ Beenden und Bestätigen von Eingaben
 Löschen und Ändern von Anzeigen und Zeichen
 Auslesen von Alarmen und Meldungen
 Abfragen der Speicherfunktionen
-- - UKW-Funkanlagen
+- – UKW-Funkanlagen
 Grundeinstellung
 Kanalauswahl
 Zweikanalüberwachung
@@ -1782,37 +1100,38 @@ Lautstärkeregler-Rauschsperre
 Dimmer
 Digitaler Selektivruf
 Sofortalarmierung (Instant alert selector Kanal 70)
-- - Grenz- und Kurzwellen-Funkanlagen
+- – Grenz- und Kurzwellen-Funkanlagen
 Grundeinstellung Standby-Betrieb
 Einstellen der Sende/Empfangsfrequenzen, UIT-Kanäle
-  - - Auswahlkriterien
+- – Auswahlkriterien
 Auswahl der Sendeart
 Abstimmen des Senders
 Feinabstimmung des Empfängers
 Regelung der NF- und HF-Verstärkung
 Automatische Verstärkungsregelung
 Sofortalarmierung (2187,5 kHz instant selector)
-- - UKW-Handsprechfunkgeräte
+- – UKW-Handsprechfunkgeräte
 Einstellungen
 Bedienung
-- - EPIRB's
+- – EPIRB`s
 UKW-DSC-EPIRB
 406 MHz COSPAS-SARSAT-EPIRB
-  - - sichere Handhabung und Montage
-  - - sichere Bedienung
-  - - Überprüfung
-- - Radartransponder (SART)
+- – sichere Handhabung und Montage
+- – sichere Bedienung
+- – Überprüfung
+- – Radartransponder (SART)
 Sichere Handhabung und Montage
 Sichere Bedienung
 Überprüfung
-- - NAVTEX-Empfänger
+- – NAVTEX-Empfänger
 Einstellen des Empfängers
-  - - Auswahl der NAVAREA
-  - - Wahl der aussendenden Küstenfunkstellen
-  - - Auswahl der Nachrichtenart
+- – Auswahl der NAVAREA
+- – Wahl der aussendenden Küstenfunkstellen
+- – Auswahl der Nachrichtenart
 Papier- und Farbbandwechsel
-- - Inmarsat-Anlagen
-Die Ausbildung und Prüfung kann an aktiven Geräten oder mittels Simulationsprogrammen an Computern erfolgen Inmarsat-C-Anlagen
+- – Inmarsat-Anlagen
+Die Ausbildung und Prüfung kann an aktiven Geräten oder mittels Simulationsprogrammen an Computern erfolgen
+Inmarsat-C-Anlagen
 Geräteklassen
 Grundeinstellung
 Satellitenauswahl
@@ -1825,80 +1144,81 @@ Zurücknahme einer Fehlalarmierung
 Einstellung des EGC-Empfangs
 Inmarsat-EGC-Empfänger
 Grundeinstellung des EGC-Empfangs bei Inmarsat-C-Anlagen
-- - Auswahl der NAVAREA
-- - Auswahl der Nachrichtenart
+  - – Auswahl der NAVAREA
+  - – Auswahl der Nachrichtenart
 Einstellen eines EGC-Empfängers
-- - Auswahl der NAVAREA
-- - Auswahl der Nachrichtenart
-  - 2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache
+  - – Auswahl der NAVAREA
+  - – Auswahl der Nachrichtenart
+**2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache**
 Unter Verwendung realitätsnaher Simulationseinrichtungen der GMDSS Teilsysteme und Einrichtungen und unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
 Notalarmierung in der Kurzform
 Notalarmierung mit Detailangaben
 Eingabe der Art des Notfalls
 Eingabe der Position und Uhrzeit
-Mitteilung des Kanals/der Frequenz für den anschließenden
-Notverkehr
+Mitteilung des Kanals/der Frequenz für den anschließenden Notverkehr
 Weiterleiten eines Notalarms, eines Notanrufs oder einer Notmeldung
 Übermitteln einer Notmeldung für Dritte
 Empfang und Bestätigung eines Notalarms
 Verfahren der Empfangsbestätigung mittels DSC
 Verfahren der Empfangsbestätigung mittels Sprechfunk
-- - Obligatorische Empfangsbestätigung
-- - Erweiterte Empfangsbestätigung
+  - – Obligatorische Empfangsbestätigung
+  - – Erweiterte Empfangsbestätigung
 Funkstille auferlegen
 Eingeschränkter Betrieb während eines Notfalls
 Beenden des Notverkehrs
-Weitere Veranlassung auf Grund einer DSC-Empfangsbestätigung
-durch eine Küstenfunkstelle
+Weitere Veranlassung auf Grund einer DSC-Empfangsbestätigung durch eine Küstenfunkstelle
 Weitere Veranlassung auf Grund einer MAYDAY RELAY-Meldung einer Küstenfunkstelle
 Wiederholung der DSC-Alarmierung
 Stornierung einer DSC-Alarmierung
 Zurücknahme einer Fehlalarmierung
-Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür
-vorgesehenen Kanälen/Frequenzen
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür vorgesehenen Kanälen/Frequenzen
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
 Auswahl der entsprechenden Priorität
 Mitteilung des entsprechenden Kanals/der Frequenz für die Verbreitung der Meldung und die Abwicklung des Dringlichkeits- oder Sicherheitsverkehrs
 Aussenden der entsprechenden Alarmierung und Meldung
-  - - An alle Funkstellen
-  - - An eine Küstenfunkstelle
-  - - An eine Seefunkstelle
-  - - An eine Gruppe von Funkstellen
-  - - An alle Funkstellen in einem bestimmten Gebiet
-Stornierung einer mittels DSC angekündigten Dringlichkeits- oder
-Sicherheitsmeldung
+- – An alle Funkstellen
+- – An eine Küstenfunkstelle
+- – An eine Seefunkstelle
+- – An eine Gruppe von Funkstellen
+- – An alle Funkstellen in einem bestimmten Gebiet
+Stornierung einer mittels DSC angekündigten Dringlichkeits- oder Sicherheitsmeldung
 Anforderung funkärztlicher Beratung
 Beenden des Dringlichkeits- oder Sicherheitsverkehrs
-- - Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs Funkverkehr vor Ort
+- – Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs
+Funkverkehr vor Ort
 Funkverkehr bei Suche und Rettung
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
 Anrufverfahren mittels DSC
 Anfrufverfahren mittels Sprechfunk
 Gesprächsanforderung bei einer Küstenfunkstelle
-  - - Auswahl der Küstenfunkstelle mit Hilfe nationaler und internationaler Dienstbehelfe
-  - - Auswahl geeigneter Frequenzen/Kanäle
-Gesprächsanforderung bei einer Seefunkstelle Gesprächsdurchführung, Gesprächsbeendigung
-- - Alarmierung und Abgabe von Not-, Dringlichkeits- und Sicherheitsmeldungen über Inmarsat-C
+  - – Auswahl der Küstenfunkstelle mit Hilfe nationaler und internationaler Dienstbehelfe
+  - – Auswahl geeigneter Frequenzen/Kanäle
+Gesprächsanforderung bei einer Seefunkstelle
+Gesprächsdurchführung, Gesprächsbeendigung
+- – Alarmierung und Abgabe von Not-, Dringlichkeits- und Sicherheitsmeldungen über Inmarsat-C
 Sofortige Notalarmierung über Inmarsat-C
-Notalarmierung über Menüpunkt „Distress'' mittels Telex
-Notmeldung über „Distress-Priority''
-  - - Vorbereiten und Übermitteln der Meldung mittels Telex Abgabe einer Dringlichkeitsmeldung
+Notalarmierung über Menüpunkt „Distress“ mittels Telex
+Notmeldung über „Distress-Priority“
+- – Vorbereiten und Übermitteln der Meldung mittels Telex
+Abgabe einer Dringlichkeitsmeldung
 Abgabe einer Sicherheitsmeldung
 Vermeidung von Fehlalarmen
 Zurücknahme einer Fehlalarmierung
-- - Routinefunkverkehr über Inmarsat
-Vorbereiten und Absenden von Fernschreiben über Inmarsat-C Testanrufe und Testschreiben
-IV. Zur Erlangung des Allgemeinen Betriebszeugnisses I
-- 1. Gerätekunde
-Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS
-- - DSC-Wachempfänger
+- – Routinefunkverkehr über Inmarsat
+Vorbereiten und Absenden von Fernschreiben über Inmarsat-C
+Testanrufe und Testschreiben
+**IV. Zur Erlangung des Allgemeinen Betriebszeugnisses I**
+**1. Gerätekunde**
+**Praktische Kenntnisse und Fähigkeiten für das Bedienen der Einrichtungen einer Seefunkstelle im GMDSS**
+- – DSC-Wachempfänger
 Grundeinstellung bei
-  - - Wachempfängern für VHF
-  - - Wachempfängern für MF
-  - - Wachempfängern für MF/HF
-Ausschalten eingegangener Alarme (akustisch/optisch) Auslesen von eingehenden und gespeicherten Meldungen
-- - DSC-Kodierer
+- – Wachempfängern für VHF
+- – Wachempfängern für MF
+- – Wachempfängern für MF/HF
+Ausschalten eingegangener Alarme (akustisch/optisch)
+Auslesen von eingehenden und gespeicherten Meldungen
+- – DSC-Kodierer
 Grundeinstellung
 Eingabe Datum, Uhrzeit, Position
 Editieren von Meldungen und Testfunktionen
@@ -1909,7 +1229,7 @@ Beenden und Bestätigen von Eingaben
 Löschen und Ändern von Anzeigen und Zeichen
 Auslesen von Alarmen und Meldungen
 Abfragen der Speicherfunktionen
-- - UKW-Funkanlagen
+- – UKW-Funkanlagen
 Grundeinstellung
 Kanalauswahl
 Zweikanalüberwachung
@@ -1918,17 +1238,17 @@ Lautstärkeregler-Rauschsperre
 Dimmer
 Digitaler Selektivruf
 Sofortalarmierung (Instant alert selector Kanal 70)
-- - Grenz- und Kurzwellen-Funkanlagen
+- – Grenz- und Kurzwellen-Funkanlagen
 Grundeinstellung Standby-Betrieb
 Einstellen der Sende/Empfangsfrequenzen, UIT-Kanäle
-  - - Auswahlkriterien
+- – Auswahlkriterien
 Auswahl der Sendeart
 Abstimmen des Senders
 Feinabstimmung des Empfängers
 Regelung der NF- und HF-Verstärkung
 Automatische Verstärkungsregelung
 Sofortalarmierung (2187,5 kHz instant selector)
-- - Funkfernschreibeinrichtungen
+- – Funkfernschreibeinrichtungen
 Grundeinstellung Standby
 Erstellen und Korrigieren von Texten
 Speichern von Texten
@@ -1940,32 +1260,32 @@ FEC-Betrieb einleiten und durchführen
 Master/Slave-Betrieb
 Kennungsgeber
 Fertigkeiten beim Umgang mit der Tastatur
-- - UKW-Handsprechfunkgeräte
+- – UKW-Handsprechfunkgeräte
 Einstellungen
 Bedienung
 Überprüfung
-- - EPIRB's
+- – EPIRB`s
 UKW-DSC-EPIRB
 406 MHz COSPAS-SARSAT-EPIRB
 INMARSAT EPIRB (L-Band-EPIRB)
-  - - sichere Handhabung und Montage
-  - - manuelle Inbetriebnahme
-  - - automatischer Betrieb
-  - - Überprüfung
-- - Radartransponder (SART)
+- – sichere Handhabung und Montage
+- – manuelle Inbetriebnahme
+- – automatischer Betrieb
+- – Überprüfung
+- – Radartransponder (SART)
 Sichere Handhabung und Montage
 manuelle Inbetriebnahme
 automatischer Betrieb
 Überprüfung
-- - NAVTEX-Empfänger
+- – NAVTEX-Empfänger
 Einstellen des Empfängers
-  - - Auswahl der NAVAREA
-  - - Wahl der aussendenden Küstenfunkstellen
-  - - Auswahl der Nachrichtenart
+- – Auswahl der NAVAREA
+- – Wahl der aussendenden Küstenfunkstellen
+- – Auswahl der Nachrichtenart
 Papier- und Farbbandwechsel
-- - Inmarsat-Anlagen
+- – Inmarsat-Anlagen
 Die Ausbildung und Prüfung kann an aktiven Geräten oder mittels Simulationsprogrammen an Computern erfolgen
-  - - Inmarsat-A, -B und Inmarsat-M-Anlagen
+- – Inmarsat-A, -B und Inmarsat-M-Anlagen
 Einrichten der Anlage auf einen Satelliten
 Manuelle Nachführung der Antenne
 Einleiten und Durchführen von Telexverkehr
@@ -1974,7 +1294,7 @@ Herstellen von Sprechfunkverbindungen
 Einleiten und Durchführung von Datenübertragung
 Einleiten und Auslösen eines Seenotalarms
 Bedienung der peripheren Geräte einer Inmarsat-Anlage
-  - - Inmarsat-C-Anlagen
+- – Inmarsat-C-Anlagen
 Geräteklassen
 Grundeinstellung
 Satellitenauswahl
@@ -1985,93 +1305,93 @@ Einleiten und Auslösen eines Seenotalarms
 Vermeidung von Fehlalarmen
 Zurücknahme einer Fehlalarmierung
 Einstellung des EGC-Empfangs
-  - - Inmarsat-EGC-Empfänger
+- – Inmarsat-EGC-Empfänger
 Grundeinstellung des EGC-Empfangs bei Inmarsat-C-Anlagen
-  - - Auswahl der NAVAREA
-  - - Auswahl der Nachrichtenart
+  - – Auswahl der NAVAREA
+  - – Auswahl der Nachrichtenart
 Einstellen eines EGC-Empfängers
-  - - Auswahl der NAVAREA
-  - - Auswahl der Nachrichtenart
+  - – Auswahl der NAVAREA
+  - – Auswahl der Nachrichtenart
 Einfache Fehlersuche und Behebung
-  - 2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache
+**2. Praktische Verkehrsabwicklung im GMDSS in englischer Sprache**
 Unter Verwendung realitätsnaher Simulationseinrichtungen der GMDSS Teilsysteme und Einrichtungen und unter Anwendung des internationalen Buchstabieralphabets und allgemein geläufiger Abkürzungen
-- - DSC-Notalarmierung und Abgabe einer Notmeldung
+- – DSC-Notalarmierung und Abgabe einer Notmeldung
 Notalarmierung in der Kurzform
 Notalarmierung mit Detailangaben
 Eingabe der Art des Notfalls
 Eingabe der Position und Uhrzeit
-Mitteilung des Kanals/der Frequenz für den anschließenden
-Notverkehr
+Mitteilung des Kanals/der Frequenz für den anschließenden Notverkehr
 Weiterleiten eines Notalarms, eines Notanrufs oder einer Notmeldung
 Übermitteln einer Notmeldung für Dritte
 Empfang und Bestätigung eines Notalarms
 Verfahren der Empfangsbestätigung mittels DSC
 Verfahren der Empfangsbestätigung mittels Sprechfunk
-- - Obligatorische Empfangsbestätigung
-- - Erweiterte Empfangsbestätigung
+  - – Obligatorische Empfangsbestätigung
+  - – Erweiterte Empfangsbestätigung
 Funkstille auferlegen
 Eingeschränkter Betrieb während eines Notfalls
 Beenden des Notverkehrs
-Weitere Veranlassung auf Grund einer DSC-Empfangsbestätigung
-durch eine Küstenfunkstelle
+Weitere Veranlassung auf Grund einer DSC-Empfangsbestätigung durch eine Küstenfunkstelle
 Weitere Veranlassung auf Grund einer MAYDAY RELAY-Meldung einer Küstenfunkstelle
 Wiederholung der DSC-Alarmierung
 Stornierung einer DSC-Alarmierung
 Zurücknahme einer Fehlalarmierung
-Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür
-vorgesehenen Kanälen/Frequenzen
-Verbreitung der Notmeldung mittels Funkfernschreiben auf den
-hierfür vorgesehenen Frequenzen
-- - Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
+Verbreitung der Notmeldung mittels Sprechfunk auf den hierfür vorgesehenen Kanälen/Frequenzen
+Verbreitung der Notmeldung mittels Funkfernschreiben auf den hierfür vorgesehenen Frequenzen
+- – Ankündigung von Dringlichkeits- und Sicherheitsverkehr mittels DSC und Abgabe der entsprechenden Meldung
 Auswahl der entsprechenden Priorität
 Mitteilung des entsprechenden Kanals/der Frequenz für die Verbreitung der Meldung und die Abwicklung des Dringlichkeits- oder Sicherheitsverkehrs
 Aussenden der entsprechenden Alarmierung und Meldung
-  - - An alle Funkstellen
-  - - An eine Küstenfunkstelle
-  - - An eine Seefunkstelle
-  - - An eine Gruppe von Funkstellen
-  - - An alle Funkstellen in einem bestimmten Gebiet
-Stornierung einer mittels DSC angekündigten Dringlichkeits- oder
-Sicherheitsmeldung
+- – An alle Funkstellen
+- – An eine Küstenfunkstelle
+- – An eine Seefunkstelle
+- – An eine Gruppe von Funkstellen
+- – An alle Funkstellen in einem bestimmten Gebiet
+Stornierung einer mittels DSC angekündigten Dringlichkeits- oder Sicherheitsmeldung
 Anforderung funkärztlicher Beratung
 Anforderung von Sanitätstransporten
 Beenden des Dringlichkeits- oder Sicherheitsverkehrs
-- - Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs Funkverkehr vor Ort
+- – Durchführung des Not-, Dringlichlichkeits- und Sicherheitsverkehrs
+Funkverkehr vor Ort
 Leitung des Funkverkehrs bei Suche und Rettung
-  - - Anwendung des Internationalen Signalbuches
-  - - Anwendung des IMO-Handbuchs für Suche und Rettung für Handelsschiffe (MERSAR)
-- - Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
+- – Anwendung des Internationalen Signalbuches
+- – Anwendung des IMO-Handbuchs für Suche und Rettung für Handelsschiffe (IAMSAR)
+- – Ankündigung von Routinefunkverkehr mittels DSC und Durchführung allgemeinen Funkverkehrs
 Anrufverfahren mittels DSC
 Anfrufverfahren mittels Sprechfunk
 Gesprächsanforderung bei einer Küstenfunkstelle
-  - - Auswahl der Küstenfunkstelle mit Hilfe nationaler und internationaler Dienstbehelfe
-  - - Auswahl geeigneter Frequenzen/Kanäle
+- – Auswahl der Küstenfunkstelle mit Hilfe nationaler und internationaler Dienstbehelfe
+- – Auswahl geeigneter Frequenzen/Kanäle
 Gesprächsanforderung bei einer Seefunkstelle Gesprächsdurchführung, Gesprächsbeendigung
 Anrufverfahren bei Funkfernschreibbetrieb
 Durchführung von Funkfernschreibbetrieb ARQ und FEC Telegrammaufgabe und Übermittlung mittels Sprechfunk und Funkfernschreiben
-- - Alarmierung und Verbreitung von Not-, Dringlichkeits- und Sicherheitsmeldungen über Inmarsat-A/B
+- – Alarmierung und Verbreitung von Not-, Dringlichkeits- und Sicherheitsmeldungen über Inmarsat-A/B
 Notalarmierung und Abgabe einer Notmeldung
-  - - Alarmierung mittels Sprechfunk
-  - - Verbreiten der Notmeldung mittels Sprechfunk
-  - - Alarmierung mittels Telex
-  - - Vorbereiten und Übermitteln der Meldung mittels Telex
+- – Alarmierung mittels Sprechfunk
+- – Verbreiten der Notmeldung mittels Sprechfunk
+- – Alarmierung mittels Telex
+- – Vorbereiten und Übermitteln der Meldung mittels Telex
 Ankündigung und Abgabe einer Dringlichkeitsmeldung
-  - - Verbreiten der Meldung mittels Sprechfunk
-  - - Verbreiten der Meldung mittels Telex
+- – Verbreiten der Meldung mittels Sprechfunk
+- – Verbreiten der Meldung mittels Telex
 Ankündigen und Übermitteln einer Sicherheitsmeldung
-  - - Verbreiten der Meldung mittels Sprechfunk
-  - - Verbreiten der Meldung mittels Telex
-- - Alarmierung und Abgabe von Not-, Dringlichkeits- und Sicherheitsmeldungen über Inmarsat-C
+- – Verbreiten der Meldung mittels Sprechfunk
+- – Verbreiten der Meldung mittels Telex
+- – Alarmierung und Abgabe von Not-, Dringlichkeits- und Sicherheitsmeldungen über Inmarsat-C
 Sofortige Notalarmierung über Inmarsat-C
-Notalarmierung über Menüpunkt „Distress'' mittels Telex
-Notmeldung über „Distress-Priority''
-  - - Vorbereiten und Übermitteln der Meldung mittels Telex Abgabe einer Dringlichkeitsmeldung
+Notalarmierung über Menüpunkt „Distress“ mittels Telex
+Notmeldung über „Distress-Priority“
+- – Vorbereiten und Übermitteln der Meldung mittels Telex
+Abgabe einer Dringlichkeitsmeldung
 Abgabe einer Sicherheitsmeldung
 Vermeidung von Fehlalarmen
 Zurücknahme einer Fehlalarmierung
-- - Routinefunkverkehr über Inmarsat Verbindungsaufnahme und Durchführung von Funkgesprächen über
-Inmarsat-A/B oder -M
-Verbindungsaufnahme und Übemittlung von Meldungen per FAX Anrufverfahren und Durchführung Telexbetrieb Verbindungsaufnahme mit Schiffs-Erdfunkstellen Verbindungsaufnahme mit Küsten-Erdfunkstellen
-Vorbereiten und Absenden von Fernschreiben über Inmarsat-C Vorbereiten und Absenden von Meldungen zur Weitervermittlung als
-FAX
+- – Routinefunkverkehr über Inmarsat
+Verbindungsaufnahme und Durchführung von Funkgesprächen über Inmarsat-A/B oder -M
+Verbindungsaufnahme und Übemittlung von Meldungen per FAX
+Anrufverfahren und Durchführung Telexbetrieb
+Verbindungsaufnahme mit Schiffs-Erdfunkstellen
+Verbindungsaufnahme mit Küsten-Erdfunkstellen
+Vorbereiten und Absenden von Fernschreiben über Inmarsat-C
+Vorbereiten und Absenden von Meldungen zur Weitervermittlung als FAX
 Testanrufe und Testschreiben
