@@ -22,6 +22,27 @@ language_status: "official"
 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12095375","since":"1978-01-01"} -->
+
+§ 11. (1) Begehren für dasselbe Kind beide Elternteile, zu deren gemeinsamen Haushalt das Kind gehört, die Familienbeihilfe, so ist sie dem Elternteil zu gewähren, der das Kind überwiegend pflegt. Eine rückwirkende Gewährung der Familienbeihilfe (§ 10 Abs. 3) ist nur für Zeiträume zulässig, für die die Familienbeihilfe für das Kind noch von keinem Anspruchsberechtigten bezogen worden ist.
+(2) Ein Anspruchsberechtigter kann zugunsten eines anderen Anspruchsberechtigten auf die Familienbeihilfe verzichten, wenn dieser die Familienbeihilfe für dasselbe Kind begehrt; der Verzicht kann widerrufen werden.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12095377","since":"1978-01-01","amended_by":"BGBl. Nr. 646/1977"} -->
+
+§ 12a. Die Familienbeihilfe gilt nicht als eigenes Einkommen des Kindes und mindert nicht dessen Unterhaltsanspruch.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12095379","since":"1978-01-01"} -->
+
+§ 14. Entfallen!
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12095380","since":"1978-01-01"} -->
+
+§ 15. Das gemäß § 13 Abs. 1 zuständige Finanzamt hat die Familienbeihilfenkarte entsprechend zu berichtigen und zu ergänzen, wenn die Eintragungen auf der Familienbeihilfenkarte nicht mehr den Verhältnissen entsprechen. Für eine in Verlust geratene Familienbeihilfenkarte hat das Finanzamt eine Ersatzfamilienbeihilfenkarte auszustellen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095383","since":"1968-01-01"} -->
 
@@ -58,6 +79,11 @@ Die Aufzeichnungen können auf den Lohnkonten der betreffenden Anspruchsberechti
 <!-- {"label":"§ 23","id":"NOR12095388","since":"1968-01-01"} -->
 
 § 23. Wer eine Familienbeihilfenkarte in Gewahrsam hat, hat die Familienbeihilfenkarte über Aufforderung eines Finanzamtes diesem vorzulegen. Sofern einer solchen Aufforderung nicht nachgekommen wird, hat das Finanzamt die Übergabe der Familienbeihilfenkarte mit Bescheid anzuordnen; gegen diesen Bescheid ist ein Rechtsmittel nicht zulässig.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12095390","since":"1978-01-01","amended_by":"BGBl. Nr. 646/1977"} -->
+
+§ 25. Personen, denen Familienbeihilfe gewährt oder an Stelle des Anspruchsberechtigten ausgezahlt (§ 12) wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf Familienbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder der Kinder, für die ihnen Familienbeihilfe gewährt wird, zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tage des Bekanntwerdens der zu meldenden Tatsache, bei dem nach § 13 Abs. 1 zuständigen Finanzamt zu erfolgen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12095393","since":"1968-01-01"} -->
@@ -110,6 +136,14 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 
 § 38. (1) Wer Geburtenbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5000 S zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12095441","since":"1978-01-01"} -->
+
+§ 42. (1) Von der Leistung des Dienstgeberbeitrages sind befreit:
+- a) der Bund, die Länder und die Gemeinden mit Ausnahme der von diesen Gebietskörperschaften verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds; die Gemeinden jedoch nur dann, wenn ihre Einwohnerzahl 2 000 übersteigt;
+- b) die gemeinnützigen Krankenanstalten (§ 16 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957).
+(2) Die nach Abs. 1 maßgebende Einwohnerzahl der Gemeinden bestimmt sich nach dem Ergebnis der jeweilig letzten Volkszählung. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095444","since":"1968-01-01"} -->
