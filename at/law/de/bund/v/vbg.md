@@ -27,11 +27,11 @@ Anwendungsbereich
 - c) auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
 - d) auf Land- und Forstarbeiter;
 - e) auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
-- f) auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 2 des Ärztegesetzes 1984, BGBl. Nr. 373);
+- f) auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 4 und und 5 des Ärztegesetzes 1984, BGBl. Nr. 373);
 - g) auf Schulärzte und Theaterärzte;
 - h) auf das technische Personal der Bundestheater;
 - i) auf Lehrlinge;
-- j) auf Personen, die nicht österreichische Staatsbürger sind und die bei einer im Ausland gelegenen Dienststelle des Bundes verwendet werden;
+- j) auf Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern), und die bei einer im Ausland gelegenen Dienststelle des Bundes verwendet werden;
 - k) auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und ihren Mittelpunkt der Lebensinteressen im Ausland haben, wenn mit ihnen Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abgeschlossen werden;
 - l) auf Personen, die im Bereich der Post- und Telegraphenverwaltung fallweise jeweils bis zu zwölf Wochen, insbesondere zur Erleichterung der Urlaubsabwicklung aufgenommen werden (Urlaubsersatzkräfte). Dies gilt nicht für solche Kräfte, die regelmäßig wiederkehrend als Ersatz für die Dauer der Dienstabwesenheit von Bediensteten aufgenommen werden.
 (4) Für die Vertragsbediensteten der Österreichischen Salinen, der Österreichischen Bundesbahnen, der "Österreichischen Bundesforste" und des Dorotheums, für die besondere Dienstordnungen bestehen, bleiben diese Dienstordnungen in Geltung. Sie können abgeändert oder durch neue Dienstordnungen ersetzt werden. Auf die unter eine solche Dienstordnung fallenden Vertragsbediensteten finden die Bestimmungen dieses Bundesgesetzes keine Anwendung.
@@ -167,11 +167,13 @@ Versetzung
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR12109551","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
-§ 6a. (1) Der Dienstgeber kann den Vertragsbediensteten mit seiner Zustimmung
-- 1. zu Ausbildungszwecken oder
-- 2. als Nationalen Experten
-zu einer Einrichtung entsenden, die im Rahmen der europäischen Integration oder der OECD tätig ist. Auf diese dem Vertragsbediensteten außerhalb seines Pflichtenkreises zugewiesene Tätigkeit ist § 39a Abs. 2 bis 4 BDG 1979 anzuwenden.
-(2) Abs. 1 ist abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+§ 6a. (1) Die Zentralstelle kann den Vertragsbediensteten mit seiner Zustimmung
+- 1. zu Ausbildungszwecken oder als Nationalen Experten zu einer Einrichtung, die im Rahmen der europäischen Integration oder der OECD tätig ist, oder
+- 2. für eine im Bundesinteresse gelegene Tätigkeit zu einer sonstigen zwischenstaatlichen Einrichtung oder
+- 3. zu Aus- oder Fortbildungszwecken für seine dienstliche Verwendung zu einer Einrichtung eines anderen inländischen Rechtsträgers im Inland
+entsenden.
+(2) Auf diese dem Vertragsbediensteten außerhalb seines Pflichtenkreises zugewiesene Tätigkeit ist § 39a BDG 1979 anzuwenden.
+(3) Abs. 1 und 2 sind abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR12108707","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
@@ -1374,7 +1376,7 @@ Anwendungsbereich
 - 1. die Voraussetzungen
   - a) des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (im folgenden als „Krankenpflegegesetz” bezeichnet), oder
   - b) des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, oder
-  - c) des Hebammengesetzes 1963, BGBl. Nr. 3/1964,
+  - c) des Hebammengesetzes, BGBl. Nr. 310/1994,
 für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
 - 2. die betreffende Tätigkeit tatsächlich ausübt und
 - 3. nicht nach § 11 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
