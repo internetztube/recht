@@ -63,6 +63,12 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (8) Ist das Arbeitsverhältnis vom Arbeitgeber wegen des Geschlechtes des Arbeitnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendet worden, so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
 (9) Insoweit sich im Streitfall der Arbeitnehmer oder Stellenwerber auf einen Diskriminierungstatbestand im Sinne des § 2 Abs. 1 beruft, hat er diesen glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist.
 
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR12099256","since":"1994-05-17"} -->
+
+**Förderungsmaßnahmen**
+§ 2b. Die Richtlinien über die Vergabe von Förderungen des Bundes für Unternehmen haben Förderungen nur für Unternehmen vorzusehen, die das Gleichbehandlungsgesetz beachten.
+
 ## § 2c
 <!-- {"label":"§ 2c","id":"NOR12099257","since":"1990-07-14"} -->
 
