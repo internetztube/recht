@@ -528,8 +528,8 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 
 § 39a. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an die Allgemeine Unfallversicherungsanstalt für die gesetzliche Unfallversicherung der Schüler und Studenten (§ 8 Abs. 1 Z 3 lit. h und i des Allgemeinen Sozialversicherungsgesetzes) ab dem Jahr 1991 ein jährlicher Beitrag von 60 Millionen Schilling zu zahlen.
 (2) Der Beitrag ist in dem Jahr zu zahlen, für welches er bestimmt ist.
-(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der gesetzlichen Krankenversicherung 50 vH der Aufwendungen für das Wochengeld (§ 162 des Allgemeinen Sozialversicherungsgesetzes, § 41 des Arbeitslosenversicherungsgesetzes 1977 und § 36 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994) zu ersetzen.
-(4) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern der Aufwand für die Teilzeitbeihilfen zur Gänze sowie 50 vH der Aufwendungen für die übrigen Leistungen nach dem Bundesgesetz über die Gewährung der Leistung der Betriebshilfe (des Wochengeldes) an Mütter, die in der gewerblichen Wirtschaft oder in der Land- und Forstwirtschaft selbständig erwerbstätig sind, zu ersetzen.
+(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der gesetzlichen Krankenversicherung 70 vH der Aufwendungen für das Wochengeld (§ 162 in Verbindung mit § 168 des Allgemeinen Sozialversicherungsgesetzes, § 41 des Arbeitslosenversicherungsgesetzes 1977 und § 36 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994) zu ersetzen.
+(4) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern der Aufwand für die Teilzeitbeihilfen zur Gänze sowie 70 vH der Aufwendungen für die übrigen Leistungen nach dem Bundesgesetz über die Gewährung der Leistung der Betriebshilfe (des Wochengeldes) an Mütter, die in der gewerblichen Wirtschaft oder in der Land- und Forstwirtschaft selbständig erwerbstätig sind, zu ersetzen.
 (5) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die Pensionsbeiträge für die nach § 18a des Allgemeinen Sozialversicherungsgesetzes Selbstversicherten den Trägern der gesetzlichen Pensionsversicherung zu zahlen.
 (6) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die Pensionsbeiträge für Ersatzzeiten, die während des Bezuges von Karenzurlaubsgeld und Teilzeitbeihilfe gemäß § 227 Abs. 1 Z 4 des Allgemeinen Sozialversicherungsgesetzes erworben werden, dem Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) zu zahlen.
 (7) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist der Aufwand für die Wiedereinstellungsbeihilfe nach Art. XXI des Karenzurlaubserweiterungsgesetzes, BGBl. Nr. 408/1990, zu leisten.
@@ -553,6 +553,12 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 <!-- {"label":"§ 39e","id":"NOR12095438","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
 
 § 39e. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind dem Bundesminister für Gesundheit, Sport und Konsumentenschutz die von diesem nach § 35 Abs. 4 und 5 zu tragenden Kosten für Untersuchungen nach dem Mutter-Kind-Paß und die Kosten für die Auflage des Mutter-Kind-Passes zu überweisen. Die Überweisung durch den Bundesminister für Umwelt, Jugend und Familie hat innerhalb von vier Wochen nach Antragstellung durch den Bundesminister für Gesundheit, Sport und Konsumentenschutz zu erfolgen. Der Antrag hat den Nachweis über die Angemessenheit allfällig zu leistender Vorschüsse an den Hauptverband der österreichischen Sozialversicherungsträger bzw. über die Fälligkeit der mit diesem abgerechneten Beträge zu enthalten; die Kosten für die Auflage des Mutter-Kind-Passes sind durch Vorlage der Rechnungskopie nachzuweisen.
+
+## § 39f
+<!-- {"label":"§ 39f","id":"NOR12112143","since":"1996-07-01","amended_by":"BGBl. Nr. 433/1996"} -->
+
+§ 39f. (1) Die für die Schülerfreifahrten und Lehrlingsfreifahrten vorgesehenen Tarife können nur im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Wissenschaft, Verkehr und Kunst festgesetzt werden.
+(2) Der Bundesminister für Umwelt, Jugend und Familie ist ermächtigt, im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zur Durchführung von Schülerfreifahrten und Lehrlingsfreifahrten in Verkehrsverbünden oder Tarifverbünden Grund- und Finanzierungsverträge zu schließen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095439","since":"1985-11-27","amended_by":"BGBl. Nr. 479/1985"} -->
