@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054937","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12055188","since":"1996-08-01","amended_by":"BGBl. Nr. 386/1996"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -37,7 +37,7 @@ language_status: "official"
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
 - 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen mit Auswirkungen auf den Bundeshaushalt auch für sonstige Rechtsträger und Sonderkonten des Bundes, nach Aufforderung des Bundesministers für Finanzen.
 (2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Finanzierungsvorhaben mit Auswirkungen auf den Bundeshaushalt zu äußern.
-(3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Bundesgesetzes über die Strukturbereinigung in der Binnenschiffahrt, BGBl. Nr. 201/1996, zu besorgen.
+(3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Bundesgesetzes über die Strukturbereinigung in der Binnenschiffahrt, BGBl. Nr. 386/1996, zu besorgen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051470","since":"1992-12-05"} -->
