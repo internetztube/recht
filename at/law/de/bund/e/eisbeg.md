@@ -338,10 +338,11 @@ III. Enteignungsverfahren.
 (2) Auf Eisenbahnen, für deren Herstellung und Betrieb die Ausübung des Enteignungsrechtes auf Grund des allgemeinen Berggesetzes zusteht, finden die Bestimmungen dieses Gesetzes keine Anwendung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12025393","since":"1954-04-15"} -->
+<!-- {"label":"§ 48","id":"NOR40047001","since":"2003-12-13","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 48. Dieses Gesetz ist in seinem ursprünglichen Wortlaut am 27. Mai 1878, die durch die Bestimmungen des Verwaltungsentlastungsgesetzes vom 21. Juli 1925, BGBl. Nr. 277, bewirkten Änderungen sind am 1. September 1925 in Kraft getreten.
-(RGBl. Nr. 113/1869, § 6; BGBl. Nr. 277/1925, Art. 65.)
+§ 48. (1) Dieses Gesetz ist in seinem ursprünglichen Wortlaut am 27. Mai 1878, die durch die Bestimmungen des Verwaltungsentlastungsgesetzes vom 21. Juli 1925, BGBl. Nr. 277, bewirkten Änderungen sind am 1. September 1925 in Kraft getreten.
+(2) Die §§ 9, 10, 11 (samt Überschriften), 12 bis 18, 20, 22 (samt Überschrift), 23 bis 27, 30, 31, 33 (samt Überschrift), 35 bis 37 (samt Überschrift), 39 bis 41 sowie die §§ 46, 47 und 49, die Überschriften vor den §§ 11 und 22 und die Aufhebung der §§ 21 und 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2003 treten mit 1. Jänner 2005 in Kraft.
+(3) Die §§ 9 bis 18, 20, 22, 23 bis 27, 30, 31, 33, 35 bis 37, 39, 40 und 41 sowie die §§ 46, 47 und 49 in der im Abs. 2 genannten Fassung sind auf Verfahren anzuwenden, bei denen der Antrag auf Enteignung nach dem 31. Dezember 2004 bei der Behörde eingelangt ist. Verfahren, bei denen der Antrag auf Enteignung vor diesem Zeitpunkt eingelangt ist, sind nach den bisher geltenden Vorschriften zu Ende zu führen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12025394","since":"1954-04-15"} -->
