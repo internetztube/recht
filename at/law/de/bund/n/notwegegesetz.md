@@ -12,6 +12,13 @@ language_status: "official"
 
 # Notwegegesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12021359","since":"1913-01-18","amended_by":"BGBl. Nr. 7/1913"} -->
+
+§. 1.
+Für eine Liegenschaft, welche der für die Zwecke einer ordentlichen Bewirtschaftung oder Benützung nöthigen Wegeverbindung mit dem öffentlichen Wegenetze entbehrt, sei es, dass eine Wegeverbindung gänzlich mangelt oder dass sie unzulänglich erscheint, kann der Eigenthümer in jenen Fällen, in denen für die Befriedigung des Wegebedürfnisses nicht die Voraussetzungen der Enteignung oder unentgeltlichen Gestattung nach §. 365 des allgemeinen bürgerlichen Gesetzbuches oder nach sonstigen hiefür erlassenen Gesetzen eintreten, die gerichtliche Einräumung eines Nothweges über fremde Liegenschaften nach Maßgabe dieses Gesetzes begehren.
+Für die Anwendung dieses Gesetzes wird unter dem Ausdrucke „Wegeverbindung“ eine Weganlage (ein gebahnter Weg), wie auch eine ohne den Bestand einer Weganlage ausgeübte Weggerechtigkeit verstanden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12021360","since":"1896-08-04"} -->
 
