@@ -378,9 +378,9 @@ Abschnitt X
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, soweit § 25 nicht ausdrücklich anderes bestimmt, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12104044","since":"1990-01-01","amended_by":"BGBl. Nr. 665/1989"} -->
+<!-- {"label":"§ 29","id":"NOR12105011","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
 
-§ 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
+§ 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft. Der Entfall des § 3 Z 5 lit. g tritt mit 1. April 1991 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1989 tritt das Ausschreibungsgesetz, BGBl. Nr. 700/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 164/1986, außer Kraft.
 (3) Am Tag des Inkrafttretens dieses Bundesgesetzes anhängige Ausschreibungsverfahren sind nach den bisherigen Vorschriften zu Ende zu führen.
 (4) Verordnungen auf Grund dieses Bundesgesetzes können ab dem Tage seiner Kundmachung erlassen werden. Die Verordnungen treten frühestens mit 1. Jänner 1990 in Kraft.
