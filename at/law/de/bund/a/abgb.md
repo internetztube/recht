@@ -305,6 +305,12 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 
 § 137a. Dritte dürfen in die elterlichen Rechte nur insoweit eingreifen, als ihnen dies durch die Eltern selbst, unmittelbar auf Grund des Gesetzes oder durch eine behördliche Verfügung gestattet ist.
 
+## § 137b
+<!-- {"label":"§ 137b","id":"NOR12019280","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+
+Mutterschaft
+§ 137b. Mutter ist die Frau, die das Kind geboren hat.
+
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12017828","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
 
@@ -445,6 +451,12 @@ Obsorge
 § 154a. (1) In zivilgerichtlichen Verfahren ist nur ein Elternteil allein zur Vertretung des Kindes berechtigt; solange sich die Eltern nicht auf den anderen Elternteil einigen oder das Gericht nach § 176 diesen oder einen Dritten als Vertreter bestimmt, ist Vertreter derjenige Elternteil, der die erste Verfahrenshandlung setzt.
 (2) Die nach § 154 erforderliche Zustimmung des anderen Elternteils und Genehmigung des Gerichtes gelten für das ganze Verfahren.
 
+## § 155
+<!-- {"label":"§ 155","id":"NOR12017851","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+
+Vermutung der Unehelichkeit
+§ 155. Wird ein Kind nach Ablauf des 302. Tages nach Auflösung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, daß es unehelich ist. Diese Vermutung kann nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, daß das Kind vom früheren Ehemann der Mutter abstammt; hiefür ist zu beweisen, daß während der Ehe das Kind vom Ehemann gezeugt oder die Schwangerschaft mit dem Samen des Ehemanns oder, sofern der Ehemann in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, mit dem Samen eines Dritten durch eine medizinisch unterstützte Fortpflanzung herbeigeführt worden ist.
+
 ## § 156
 <!-- {"label":"§ 156","id":"NOR12017852","since":"1978-01-01"} -->
 
@@ -452,6 +464,11 @@ Bestreitung der Ehelichkeit
 § 156. (1) Der Ehemann der Mutter kann die Ehelichkeit des Kindes binnen Jahresfrist bestreiten.
 (2) Die Frist beginnt mit dem Zeitpunkt, in dem der Mann Kenntnis von den Umständen erlangt, die für die Unehelichkeit des Kindes sprechen. Sie beginnt frühestens mit der Geburt des Kindes.
 (3) Der Lauf der Frist ist gehemmt, solange der Mann innerhalb der letzten sechs Monate der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis an der Bestreitung gehindert ist.
+
+## § 156a
+<!-- {"label":"§ 156a","id":"NOR12019281","since":"1992-07-01"} -->
+
+§ 156a. Hat der Ehemann der Mutter einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten in Form eines gerichtlichen Protokolls oder Notariatsakts zugestimmt, so kann die Ehelichkeit des mit dem Samen des Dritten gezeugten Kindes nicht bestritten werden.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12017853","since":"1984-07-01"} -->
@@ -508,6 +525,15 @@ b) durch die nachfolgene Ehe
 
 § 162d. (1) Eine Zustimmung nach den §§ 162a bis 162c ist dem Standesbeamten in öffentlicher oder öffentlich-beglaubigter Urkunde zu erklären; ihre namensrechtlichen Wirkungen treten ein, sobald sie dem Standesbeamten zukommt.
 (2) Eine Zustimmung ist unwirksam, wenn sie dem Standesbeamten später als drei Jahre nach der Verständigung des Zustimmungsberechtigten vom Eintritt der Legitimation durch den Standesbeamten zugekommen ist.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12017865","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+
+**Vaterschaft zu einem unehelichen Kinde**
+§163. (1) Hat ein Mann der Mutter eines unehelichen Kindes innerhalb eines Zeitraums von nicht mehr als 302 und nicht weniger als 180 Tagen vor der Entbindung beigewohnt, so wird vermutet, daß er das Kind gezeugt hat. Ist an der Mutter eine medizinisch unterstützte Fortpflanzung innerhalb dieses Zeitraums durchgeführt worden, so wird vermutet, daß der Mann dessen Samen verwendet worden ist, der Vater des Kindes ist.
+(2) Der Mann, auf den eine Vermutung nach Abs.1 zutrifft, kann sie durch den Beweis einer solchen Unwahrscheinlichkeit der Vaterschaft entkräften, die unter Würdigung aller Umstände gegen die Annahme spricht, daß er das Kind gezeugt hat; weiters durch den Beweis, daß seine Vaterschaft unwahrscheinlicher als die eines anderen Mannes ist, für den eine Vermutung nach Abs.1 gleichfalls gilt.
+(3) Ist an der Mutter eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten durchgeführt worden, so wird vermutet, daß der Mann, der dieser medizinisch unterstützten Fortpflanzung in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, der Vater des Kindes ist, es sei denn, er weist nach, daß das Kind nicht durch diese medizinisch unterstützte Fortpflanzung gezeugt worden ist.
+(4) Ein Dritter, dessen Samen für eine medizinisch unterstützte Fortpflanzung verwendet wird, kann nicht als Vater des mit seinem Samen gezeugten Kindes festgestellt werden.
 
 ## § 163a
 <!-- {"label":"§ 163a","id":"NOR12017866","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -4539,6 +4565,18 @@ Erfordernisse eines gültigen Vertrages:
 
 **3. Möglichkeit und Erlaubtheit**
 § 878. Was geradezu unmöglich ist, kann nicht Gegenstand eines gültigen Vertrages werden. Ist Mögliches und Unmögliches zugleich bedungen, so bleibt der Vertrag in ersterem Teile gültig, wenn anders aus dem Vertrage nicht hervorgeht, daß kein Punkt von dem anderen abgesondert werden könne. Wer bei Abschließung des Vertrages die Unmöglichkeit kannte oder kennen mußte, hat dem anderen Teile, falls von diesem nicht dasselbe gilt, den Schaden zu ersetzen, den er durch das Vertrauen auf die Gültigkeit des Vertrages erlitten hat.
+
+## § 879
+<!-- {"label":"§ 879","id":"NOR12018602","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+
+§ 879. (1) Ein Vertrag, der gegen ein gesetzliches Verbot oder gegen die guten Sitten verstößt, ist nichtig.
+(2) Insbesondere sind folgende Verträge nichtig:
+- 1. wenn etwas für die Unterhandlung eines Ehevertrages bedungen wird;
+- 1a. wenn etwas für die Vermittlung einer medizinisch unterstützten Fortpflanzung bedungen wird;
+- 2. wenn ein Rechtsfreund eine ihm anvertraute Streitsache ganz oder teilweise an sich löst oder sich einen bestimmten Teil des Betrages versprechen läßt, der der Partei zuerkannt wird;
+- 3. wenn eine Erbschaft oder ein Vermächtnis, die man von einer dritten Person erhofft, noch bei Lebzeiten derselben veräußert wird;
+- 4. wenn jemand den Leichtsinn, die Zwangslage, Verstandesschwäche, Unerfahrenheit oder Gemütsaufregung eines anderen dadurch ausbeutet, daß er sich oder einem Dritten für eine Leistung eine Gegenleistung versprechen oder gewähren läßt, deren Vermögenswert zu dem Werte der Leistung in auffallendem Mißverhältnisse steht.
+(3) Eine in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern enthaltene Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt, ist jedenfalls nichtig, wenn sie unter Berücksichtigung aller Umstände des Falles einen Teil gröblich benachteiligt.
 
 ## § 880
 <!-- {"label":"§ 880","id":"NOR12018603","since":"1812-01-01"} -->

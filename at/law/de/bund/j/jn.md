@@ -844,6 +844,13 @@ Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Gru
 **§. 121.**
 Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die gerichtliche Aufnahme letztwilliger Anordnungen können von jedem Bezirksgerichte vorgenommen werden.
 
+## § 121a
+<!-- {"label":"§ 121a","id":"NOR12020751","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+
+Beratung und Zustimmungen nach dem
+Fortpflanzungsmedizingesetz
+§ 121a. Die Beratung und die Protokollierung der Zustimmungs- und Einwilligungserklärungen nach dem Fortpflanzungsmedizingesetz können von jedem zur Gerichtsbarkeit in Vormundschafts- oder Pflegschaftssachen berufenen Bezirksgericht vorgenommen werden.
+
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12020919","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
