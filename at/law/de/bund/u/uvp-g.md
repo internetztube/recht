@@ -125,12 +125,13 @@ sowie Angaben über die zur Abschätzung der Umweltauswirkungen angewandten Meth
 (3) Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung für einzelne Arten von Vorhaben nähere Bestimmungen über die gemäß Abs. 1 vorzulegenden Angaben erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40011083","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40058902","since":"2004-12-31","amended_by":"BGBl. I Nr. 153/2004"} -->
 
 **Zeitplan**
 § 7. (1) Die Behörde hat einen Zeitplan für den Ablauf des Verfahrens zu erstellen, in dem für die einzelnen Verfahrensschritte unter Berücksichtigung der durch Art, Größe und Standort des Vorhabens notwendigen Erhebungen und Untersuchungen Fristen festgelegt werden.
 (2) Bei Vorhaben, die in Spalte 1 des Anhanges 1 angeführt sind, hat die Behörde erster Instanz die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens neun Monate nach Antragstellung zu treffen.
 (3) Bei Vorhaben, die in Spalte 2 oder 3 des Anhanges 1 angeführt sind, hat die Behörde die Entscheidung (§ 73 AVG) über den Antrag gemäß § 5 ohne unnötigen Aufschub, spätestens sechs Monate nach Antragstellung zu treffen.
+(4) Hat die Behörde aus anderen Verfahren wesentliche Kenntnisse über Inhalte eines Vorhabens erlangt, so ist auf solche aktuellen Kenntnisse zurückzugreifen und die Entscheidungsfristen gemäß Abs. 2 und 3 sind um jeweils drei Monate zu verkürzen, sofern der Antrag gemäß § 5 in zeitlich engem Zusammenhang mit diesen steht.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40011084","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
@@ -234,7 +235,7 @@ Der Termin der mündlichen Verhandlung (§ 16) kann in einem mit dem Vorhaben ku
 § 18a. Vorhaben, die sich auf mindestens fünf Standortgemeinden erstrecken, ausgenommen die vom 3. Abschnitt erfassten Vorhaben, kann die Behörde auf Antrag des Projektwerbers/der Projektwerberin nach Durchführung der Umweltverträglichkeitsprüfung für das Gesamtvorhaben in Abschnitten genehmigen, sofern dies wegen der räumlichen Ausdehnung des Vorhabens zweckmäßig ist. Für jede einzelne Abschnittsgenehmigung sind die §§ 16, 17 und 18 sowie 19 bis 23 anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40011127","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40058903","since":"2004-12-31","amended_by":"BGBl. I Nr. 153/2004"} -->
 
 **Partei- und Beteiligtenstellung sowie Rechtsmittelbefugnis**
 § 19. (1) Parteistellung haben
@@ -249,6 +250,8 @@ hinsichtlich Nachbarn/Nachbarinnen im Ausland gilt für Staaten, die nicht Vertr
 (3) Der Umweltanwalt, das wasserwirtschaftliche Planungsorgan sowie die Standortgemeinde und die an diese unmittelbar angrenzenden österreichischen Gemeinden, die von wesentlichen negativen Auswirkungen des Vorhabens auf die Umwelt betroffen sein können, haben im Genehmigungsverfahren und im Verfahren nach § 20 Parteistellung. Sie sind berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihnen wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben. Die Parteistellung und Beschwerdebefugnis des wasserwirtschaftlichen Planungsorgans dient der Wahrnehmung wasserwirtschaftlicher Interessen.
 (4) Eine Stellungnahme gemäß § 9 Abs. 4 kann durch Eintragung in eine Unterschriftenliste unterstützt werden, wobei Name, Anschrift und Geburtsdatum anzugeben und die Unterschrift beizufügen ist. Die Unterschriftenliste ist gleichzeitig mit der Stellungnahme einzubringen. Wurde eine Stellungnahme von mindestens 200 Personen, die zum Zeitpunkt der Unterstützung in der Standortgemeinde oder in einer an diese unmittelbar angrenzenden Gemeinde für Gemeinderatswahlen wahlberechtigt waren, unterstützt, dann nimmt diese Personengruppe (Bürgerinitiative) am Verfahren zur Erteilung der Genehmigung für das Vorhaben und nach § 20 als Partei oder als Beteiligte (Abs. 2) teil. Als Partei ist sie berechtigt, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben.
 (5) Vertreter/in der Bürgerinitiative ist die in der Unterschriftenliste als solche bezeichnete Person, mangels einer solchen Bezeichnung die in der Unterschriftenliste an erster Stelle genannte Person. Der Vertreter/die Vertreterin ist auch Zustellungsbevollmächtigter gemäß § 9 Abs. 1 des Zustellgesetzes, BGBl. Nr. 200/1982. Scheidet der Vertreter/die Vertreterin aus, so gilt als Vertreter/in der Bürgerinitiative die in der Unterschriftenliste jeweils nächstgereihte Person. Der Vertreter/die Vertreterin kann mittels schriftlicher Erklärung an die Behörde durch eine/n andere/n ersetzt werden. Eine solche Erklärung bedarf der Unterschrift der Mehrheit der Bürgerinitiative.
+(Anm.: Abs. 6 bis 10 treten mit 1.1.2005 in Kraft)
+(11) Eine Umweltorganisation aus einem anderen Staat kann die Rechte gemäß Abs. 10 wahrnehmen, wenn eine Benachrichtigung des anderen Staates gemäß § 10 Abs. 1 Z 1 erfolgt ist, sich die Auswirkungen auf jenen Teil der Umwelt des anderen Staates erstrecken, für deren Schutz die Umweltorganisation eintritt und sich die Umweltorganisation im anderen Staat am Verfahren zur Umweltverträglichkeitsprüfung beteiligen könnte, wenn das Vorhaben in diesem Staat verwirklicht würde.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40011156","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
@@ -559,7 +562,7 @@ BESONDERE BESTIMMUNGEN FÜR WASSERWIRTSCHAFTLICH BEDEUTSAME VORHABEN
   - c) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40028935","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
+<!-- {"label":"§ 46","id":"NOR40058762","since":"2004-12-31","amended_by":"BGBl. I Nr. 153/2004"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -579,6 +582,23 @@ BESONDERE BESTIMMUNGEN FÜR WASSERWIRTSCHAFTLICH BEDEUTSAME VORHABEN
 (15) Für Vorhaben, die durch das Bundesgesetz über die Auflassung und Übertragung von Bundesstraßen, BGBl. I Nr. 50/2002 Art. 5, in die Zuständigkeit der Länder übertragen werden und für die bereits vor dem 15. Februar 2002 eine Verordnung gemäß § 4 des Bundesstraßengesetzes 1971 erlassen wurde, ist keine Umweltverträglichkeitsprüfung und kein konzentriertes Genehmigungsverfahren nach diesem Bundesgesetz durchzuführen. Für noch nicht rechtskräftig erteilte Genehmigungen im Sinne des § 2 Abs. 3 gilt § 24h Abs. 5 sinngemäß. Soweit die Ergebnisse einer bereits nach den §§ 24a bis 24f dieses Bundesgesetzes durchgeführten Umweltverträglichkeitsprüfung nicht im Sinne des § 24h Abs. 5 in eine Genehmigung gemäß § 2 Abs. 3 einfließen, sind die sich aus der Verordnung gemäß § 4 des Bundesstraßengesetzes 1971 ergebenden Vorgaben einzuhalten. § 24h Abs. 6 erster und zweiter Satz gelten sinngemäß, die Bestimmungen der §§ 18 bis 20a des Bundesstraßengesetzes 1971 sind anzuwenden. Eine Abnahmeprüfung gemäß § 20 ist nicht durchzuführen; für die Nachkontrolle ist § 24h Abs. 7 sinngemäß anzuwenden.
 (16) Für sonstige Vorhaben, die durch das Bundesgesetz über die Auflassung und Übertragung von Bundesstraßen, BGBl. I Nr. 50/2002 Art. 5, in die Zuständigkeit der Länder übertragen werden und für die eine Umweltverträglichkeitsprüfung nach den §§ 24a bis 24f dieses Bundesgesetzes durchgeführt wurde, ist keine neuerliche Umweltverträglichkeitsprüfung und kein konzentriertes Genehmigungsverfahren nach diesem Bundesgesetz durchzuführen, wenn die Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung in einem straßenbaurechtlichen Genehmigungsbescheid oder einer straßenrechtlichen Trassenverordnung sicher gestellt und gegen diesen Rechtsakt ein dem § 24 Abs. 11 gleichwertiger Rechtsschutz gewährt wird. Für noch nicht rechtskräftig erteilte Genehmigungen im Sinne des § 2 Abs. 3 gilt § 24h Abs. 5 sinngemäß. Soweit die Ergebnisse der Umweltverträglichkeitsprüfung nicht im Sinne des § 24h Abs. 5 in eine Genehmigung gemäß § 2 Abs. 3 einfließen, sind die sich aus einer straßenrechtlichen Trassenverordnung ergebenden Vorgaben einzuhalten. § 24h Abs. 6 erster und zweiter Satz gelten sinngemäß, die Bestimmungen der §§ 18 bis 20a des Bundesstraßengesetzes 1971 sind anzuwenden. Eine Abnahmeprüfung gemäß § 20 ist nicht durchzuführen; für die Nachkontrolle ist § 24h Abs. 7 sinngemäß anzuwenden.
 (17) Für Vorhaben, die durch das Bundesgesetz über die Auflassung und Übertragung von Bundesstraßen, BGBl. I Nr. 50/2002 Art. 5, in die Zuständigkeit der Länder übertragen werden und auf die der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie § 24 Abs. 3 angewendet hat, ist keine neuerliche Einzelfallprüfung durchzuführen. Die Bestimmung des § 3 Abs. 7 über das Feststellungsverfahren ist nicht anzuwenden.
+(18) Für das In-Kraft-Treten durch das Bundesgesetz BGBl. I Nr. 153/2004 neu gefasster oder eingefügter einfachgesetzlicher Bestimmungen, für das Außer-Kraft-Treten durch dasselbe Bundesgesetz aufgehobener einfachgesetzlicher Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. Die § 1 Abs. 2, § 2 Abs. 3, § 3 Abs. 4, 5 und 7, § 3a, § 5 Abs. 1, § 7 Abs. 1, § 9 Abs. 3 bis 5, § 10, § 12 Abs. 4, § 17, § 18, § 18a, § 18b, § 19 Abs. 1, 3, 4, 6 und 8 bis 10, § 20 Abs. 2, § 22, § 23a bis § 24h, § 24i bis § 24l, § 39, § 41, § 45 und § 47 sowie der Vorspann zu Anhang 1 und Z 1, 2, 9 bis 15, 17 bis 19, 21, 24 bis 26, 43, 61, 63, 64, 79, 80, 82 des Anhanges 1 samt Fußnoten 1a, 2, 3, 3a, 4, 4a und 15 und der Anhang 2 treten am 1. Jänner 2005 in Kraft.
+- 2. Zugleich mit dem In-Kraft-Treten der in Z 1 genannten Bestimmungen treten § 24f, Z 38 des Anhanges 1 sowie die Fußnoten 6, 11 und 21 in Anhang 1 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 89/2000, BGBl. I Nr. 151/2001 und BGBl. I Nr. 50/2002 außer Kraft.
+- 2a. § 19 Abs. 10 letzter Satz tritt am 1. Juni 2006 für Vorhaben außer Kraft, für die ein vereinfachtes Verfahren durchzuführen ist. Zu diesem Zeitpunkt anhängige Verfahren sind nach der am 31. Mai 2006 geltenden Rechtslage zu Ende zu führen.
+- 3. § 3a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 ist auf Vorhaben nicht anzuwenden, für die am 31. Mai 2005 ein rechtskräftiger Bescheid gemäß § 3 Abs. 7 vorliegt und ein Verfahren gemäß § 5 oder, wurde festgestellt, dass kein Verfahren nach dem UVP-G 2000 durchzuführen ist, nach einem anzuwendenden Materiengesetz eingeleitet wurde. § 19 Abs. 1 Z 7 und Abs. 10 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 sind auf Vorhaben anzuwenden, für die das Verfahren gemäß § 5 oder § 24a nach dem 31. Mai 2005 eingeleitet wird.
+- 4. Auf Vorhaben des Anhanges 1 Z 9 bis 12, 14, 15, 17 bis 19, 25, 26, 63, 64, 79 und 80, die erstmals unter den Anwendungsbereich dieses Bundesgesetzes fallen und für die ein nach den Verwaltungsvorschriften erforderliches Genehmigungsverfahren bis zum 31. Dezember 2004 eingeleitet wird, ist dieses Bundesgesetz nicht anzuwenden, sofern nicht der Projektwerber/die Projektwerberin bei der Landesregierung die Durchführung der Umweltverträglichkeitsprüfung und des konzentrierten Genehmigungsverfahrens bzw. eine Einzelfallprüfung beantragt.
+- 5. Der dritte Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 ist auf folgende Vorhaben nicht anzuwenden:
+  - a) Bundesstraßen und Hochleistungsstrecken, für die bis zum 31. Dezember 2004 die Kundmachung gemäß § 9 Abs. 3 durchgeführt wird;
+  - b) Bundesstraßen und Hochleistungsstrecken, die erstmals unter den Anwendungsbereich dieses Bundesgesetzes fallen und für die bis zum 31. Dezember 2004 das nach dem Bundesstraßengesetz 1971 oder dem Hochleistungsstreckengesetz vorgesehene Anhörungsverfahren oder ein nach den Verwaltungsvorschriften erforderliches Genehmigungsverfahren eingeleitet wird, sofern nicht der Projektwerber/die Projektwerberin die Durchführung der Umweltverträglichkeitsprüfung bzw. einer Einzelfallprüfung beantragt;
+  - c) Bundesstraßen, für die bis zum 31. Dezember 2004 das Vorverfahren gemäß § 4 eingeleitet und bis zum 31. Mai 2004 die Kundmachung gemäß § 9 Abs. 3 durchgeführt wird, sofern nicht der Projektwerber/die Projektwerberin die Anwendung des dritten Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 beantragt.
+(19) (Verfassungsbestimmung) Für das In-Kraft-Treten durch das Bundesgesetz BGBl. I Nr. 153/2004 neu gefasster oder eingefügter Verfassungsbestimmungen, für das Außer-Kraft-Treten durch dasselbe Bundesgesetz aufgehobener Verfassungsbestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 19 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 tritt am 1. Jänner 2005 in Kraft.
+- 2. § 24 Abs. 11 und § 47 Abs. 3 dieses Bundesgesetzes in der Fassung BGBl. Nr. 773/1996 treten am 1. Jänner 2005 außer Kraft, sind jedoch nach Maßgabe der Z 3 und des Abs. 18 Z 5 in Bezug auf die dort genannten Vorhaben weiter anzuwenden.
+- 3. Der dritte Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 ist auf folgende Vorhaben nicht anzuwenden:
+  - a) Bundesstraßen, für die bis zum 31. Dezember 2004 ein Feststellungsverfahren gemäß § 24 Abs. 5 eingeleitet worden ist; wird für derartige Vorhaben jedoch die Kundmachung gemäß § 9 Abs. 3 erst nach dem 31. Mai 2005 durchgeführt, so gilt für die Partei- oder Beteiligtenstellung in den Verfahren zur Erteilung von Genehmigungen im Sinn des § 2 Abs. 3 die Bestimmung des § 24h Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004;
+  - b) Hochleistungsstrecken, für die bis zum 31. Dezember 2004 das Vorverfahren gemäß § 4 eingeleitet worden ist, sofern der Projektwerber/die Projektwerberin nicht die Anwendung des dritten Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 beantragt; wird für derartige Vorhaben die Kundmachung gemäß § 9 Abs. 3 erst nach dem 31. Mai 2005 durchgeführt, so gilt für die Partei- oder Beteiligtenstellung in den Verfahren zur Erteilung von Genehmigungen im Sinn des § 2 Abs. 3 die Bestimmung des § 24h Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004.
+- 4. In Bezug auf Vorhaben nach Z 3, für die das Anhörungsverfahren durch Kundmachung gemäß § 9 Abs. 3 nach dem 31. Mai 2005 eingeleitet wird, erkennt der Verfassungsgerichtshof über Gesetzwidrigkeit von Trassenverordnungen auf einen innerhalb von sechs Wochen ab Kundmachung der Verordnung gestellten Antrag der im § 19 Abs. 1 Z 3 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 genannten Personen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40011281","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
@@ -590,7 +610,7 @@ BESONDERE BESTIMMUNGEN FÜR WASSERWIRTSCHAFTLICH BEDEUTSAME VORHABEN
 (4) Für die Vollziehung der §§ 21, 22 und 23 sind, soweit sie dem Bund zukommt, die jeweils mit der Vollziehung dieser Verwaltungsvorschriften betrauten Bundesminister/innen zuständig.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40011292","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40058904","since":"2004-12-31","amended_by":"BGBl. I Nr. 153/2004"} -->
 
 **Anhang 1**
 Der Anhang enthält die gemäß § 3 UVP-pflichtigen Vorhaben.
@@ -1493,7 +1513,8 @@ von mindestens
 2 500 ha.
 ____________________________________________________________________
 Z 37 Gewinnung von
-Mineralien durch
+mineralischen
+Rohstoffen durch
 Baggerung in einem
 Fluss in
 schutzwürdigen
