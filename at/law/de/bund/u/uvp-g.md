@@ -513,7 +513,7 @@ eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen.
 (3) Strafbestimmungen nach anderen Verwaltungsvorschriften bleiben unberührt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12136719","since":"1994-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR12139282","since":"1996-12-31","amended_by":"BGBl. Nr. 773/1996"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -522,6 +522,7 @@ eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen.
 (4) Die Bestimmungen des dritten Abschnittes sind auf Vorhaben nicht anzuwenden, für die das nach dem Bundesstraßengesetz oder dem Hochleistungsstreckengesetz vorgesehene Anhörungsverfahren bis zum 30. Juni 1994 eingeleitet wurde, wobei § 24 Abs. 3 letzter Satz als erfüllt gilt und sinngemäß auf die nachfolgenden, nicht konzentrierten Genehmigungsverfahren anzuwenden ist.
 (5) Die Bestimmungen des fünften Abschnittes sind auf Vorhaben nicht anzuwenden, für die das in Anhang 2 angeführte Leitverfahren oder im Fall des § 30 Abs. 2 das Anhörungsverfahren gemäß § 4 des Bundesstraßengesetzes 1971 oder im Fall des § 30 Abs. 3 das Anhörungsverfahren gemäß § 4 des Hochleistungsstreckengesetzes bis zum 30. Juni 1994 eingeleitet wurde.
 (6) Verordnungen auf Grund dieses Bundesgesetzes können ab dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+(7) Die §§ 17 Abs. 2a, 24, 30, 35 Abs. 1 und 47 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 773/1996 treten mit 1. Jänner 1997 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12136720","since":"1994-07-01"} -->
