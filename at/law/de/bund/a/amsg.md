@@ -529,6 +529,44 @@ Zweck und Leistungsumfang
 **Pfändbarkeit**
 § 37. Die pfändbaren Ansprüche auf Beihilfen zur Deckung des Lebensunterhaltes können nur zur Deckung gesetzlicher Unterhaltsansprüche gegen den Anspruchsberechtigten rechtswirksam übertragen und verpfändet werden; § 291b der Exekutionsordnung, RGBl. Nr. 79/1896, ist anzuwenden. Die Exekutionsordnung regelt, inwieweit Ansprüche auf Beihilfen zur Deckung des Lebensunterhaltes pfändbar sind.
 
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40003582","since":"2000-01-01","amended_by":"BGBl. I Nr. 15/2000"} -->
+
+3. Abschnitt
+Besondere Vorschriften für Beihilfen zum Solidaritätsprämienmodell
+§ 37a. (1) Ist Zweck der Beihilfe an den Arbeitgeber, die (Wieder)eingliederung in den Arbeitsmarkt (§ 34 Abs. 2 Z 3) oder die Aufrechterhaltung einer Beschäftigung (§ 34 Abs. 2 Z 4) durch eine Vereinbarung im Sinne des § 13 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, oder gleichartiger bundes- oder landesgesetzlicher Regelungen zu ermöglichen, ist sicherzustellen, daß
+- 1. der Arbeitgeber einen Lohnausgleich im Ausmaß der Hälfte des entfallenden Entgelts gewährt und die Sozialversicherungsbeiträge entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit entrichtet,
+- 2. als Ersatzarbeitskräfte Personen eingestellt werden, die vor der Einstellung Arbeitslosengeld oder Notstandshilfe bezogen haben, und
+- 3. auch bei einer Herabsetzung der Normalarbeitszeit für zwei Jahre oder länger der Berechnung einer zustehenden Abfertigung die frühere Arbeitszeit vor der Herabsetzung der Normalarbeitszeit zugrunde gelegt wird.
+(2) In den Richtlinien gemäß § 34 Abs. 7 ist insbesondere auch festzulegen
+- 1. in welchem Durchrechnungszeitraum und in welchem Ausmaß das Gesamtarbeitszeitvolumen der vom Solidaritätsprämienmodell erfaßten Arbeitnehmer einschließlich der eingestellten Ersatzarbeitskräfte mit dem Gesamtarbeitszeitvolumen der bereits bisher beschäftigten Arbeitnehmer vor Herabsetzung der Normalarbeitszeit übereinstimmen muß,
+- 2. unter welchen besonderen arbeitsmarktpolitischen Voraussetzungen der längstens zweijährige Beihilfenzeitraum bis zu einer Gesamtdauer von längstens drei Jahren verlängert werden kann,
+- 3. in welcher Höhe die Beihilfe gewährt werden kann, wobei auch der zusätzliche Aufwand für Dienstnehmer- und Dienstgeberbeiträge zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung zu berücksichtigen ist, sowie
+- 4. in welcher Form und in welchen Zeiträumen die Erreichung des Beihilfenzwecks überprüft wird.
+(3) Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 37b
+<!-- {"label":"§ 37b","id":"NOR40003583","since":"2000-01-01","amended_by":"BGBl. I Nr. 15/2000"} -->
+
+4. Abschnitt
+Besondere Vorschriften für Altersteilzeitbeihilfen
+§ 37b. (1) Ist Zweck der Beihilfe an den Arbeitgeber, die Aufrechterhaltung der Beschäftigung (§ 34 Abs. 2 Z 4) älterer Arbeitnehmer durch eine Vereinbarung über Teilzeitarbeit zu ermöglichen, ist die Erfüllung der Voraussetzungen des Abs. 2 Z 1 bis 4 sicherzustellen.
+(2) Ältere Arbeitnehmer gemäß Abs. 1 sind Männer ab Vollendung des 57. Lebensjahres und Frauen ab Vollendung des 52. Lebensjahres, die
+- 1. innerhalb der letzten fünf Jahre vor Beginn der Altersteilzeitarbeit (Z 2) mindestens 150 Wochen über der Geringfügigkeitsgrenze versicherungspflichtig beschäftigt waren, wobei Zeiten des Bezuges von Leistungen aus der Arbeitslosenversicherung Beschäftigungszeiten gleich stehen,
+- 2. auf Grund einer vertraglichen Vereinbarung ihre der gesetzlichen oder kollektivvertraglich geregelten Normalarbeitszeit entsprechende oder diese nur geringfügig unterschreitende Normalarbeitszeit bis auf die Hälfte verringert haben,
+- 3. auf Grund eines Kollektivvertrages, einer Betriebsvereinbarung oder einer vertraglichen Vereinbarung Anspruch auf
+  - a) Arbeitsentgelt für die Altersteilzeitarbeit in der Höhe von mindestens 75 vH des vor der Herabsetzung der Normalarbeitszeit gebührenden Bruttoarbeitsentgeltes bis zur Höchstbeitragsgrundlage gemäß § 45 ASVG,
+  - b) Entrichtung der Sozialversicherungsbeiträge entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit durch den Arbeitgeber, und
+  - c) Berechnung einer zustehenden Abfertigung auf der Grundlage der Arbeitszeit vor der Herabsetzung der Normalarbeitszeit
+haben und
+- 4. weder eine Leistung aus der gesetzlichen Pensionsversicherung, ein Sonderruhegeld nach dem Nachtschwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuß aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen noch die Anspruchsvoraussetzungen für eine dieser Leistungen erfüllen oder unkündbar sind.
+(3) Sieht die Vereinbarung über die Altersteilzeitarbeit unterschiedliche wöchentliche Normalarbeitszeiten oder eine unterschiedliche Verteilung der wöchentlichen Normalarbeitszeit vor, so ist die Voraussetzung nach Abs. 2 Z 2 auch dann erfüllt, wenn
+- 1. die wöchentliche Normalarbeitszeit in einem Durchrechnungszeitraum von bis zu drei Jahren im Durchschnitt die Hälfte der kollektivvertraglich geregelten Normalarbeitszeit nicht überschreitet und
+- 2. das Arbeitsentgelt für die Altersteilzeitarbeit fortlaufend gezahlt wird.
+(4) Leistet der Arbeitnehmer über die Altersteilzeitarbeit hinaus Mehrarbeit beim Arbeitgeber gemäß Abs. 1, die üblicherweise zu einem Einkommen führt, welches die Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG überschreitet, kann für diesen Zeitraum keine Beihilfe gewährt werden.
+(5) In den Richtlinien gemäß § 34 Abs. 7 ist insbesondere auch festzulegen, in welcher Form und in welchen Zeiträumen die Erreichung des Beihilfenzwecks überprüft wird.
+(6) Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12116495","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
