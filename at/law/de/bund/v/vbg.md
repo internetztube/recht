@@ -435,19 +435,19 @@ Sachleistungen
 § 23. Für die Gewährung von Sachleistungen gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12110530","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 24","id":"NOR12110779","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
-Ansprüche bei Dienstverhinderung
-§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
-(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt und die Kinderzulage fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs. 1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs. 1 angeführten Zeiträume angerechnet wird.
-(3) Dauert die Dienstverhinderung über die in den Abs. 1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes und der Kinderzulage.
-(4) Die in den Abs. 1 bis 3 vorgesehenen Ansprüche enden, wenn nicht nach Abs. 6 etwas anderes bestimmt wird, jedenfalls mit dem Ende des Dienstverhältnisses.
+**Ansprüche bei Dienstverhinderung**
+§24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
+(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz1957, BGBl. Nr.152, oder dem Opferfürsorgegesetz, BGBl. Nr.183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt und die Kinderzulage fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs.1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs.1 angeführten Zeiträume angerechnet wird.
+(3) Dauert die Dienstverhinderung über die in den Abs.1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes und der Kinderzulage.
+(4) Die in den Abs.1 bis 3 vorgesehenen Ansprüche enden, wenn nicht nach Abs.6 etwas anderes bestimmt wird, jedenfalls mit dem Ende des Dienstverhältnisses.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
-(6) Bei einer Dienstverhinderung infolge eines Unfalles im Dienst, die der Vertragsbedienstete nicht selbst vorsätzlich oder grob fahrlässig herbeigeführt hat, können die Leistungen des Dienstgebers gemäß Abs. 1 und 3 über die in den Abs. 1 bis 3 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
+(6) Bei einer Dienstverhinderung infolge eines Unfalles im Dienst, die der Vertragsbedienstete nicht selbst vorsätzlich oder grob fahrlässig herbeigeführt hat, können die Leistungen des Dienstgebers gemäß Abs.1 und 3 über die in den Abs.1 bis 3 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
 (7) Wird der Vertragsbedienstete nach wenigstens einmonatiger Dienstleistung durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt und die Kinderzulage für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
-(8) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 1.
-(9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, daß vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung.
-(10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
+(8) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach §3 Abs.1 bis 3 und §5 Abs.1 des Mutterschutzgesetzes1979, BGBl. Nr.221, nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs.1.
+(9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs.7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, daß vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat den Vertragsbediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses gemäß Satz 1 zu verständigen. Erfolgt die nachweisliche Verständigung später, so endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern der Vertragsbedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes, BGBl. Nr.200/1982, über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine vom Vertragsbediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
+(10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs.1 und 7 zuzurechnen.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR12109794","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -1253,13 +1253,13 @@ Abfertigung der Vertragslehrer
 (3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage das Monatsentgelt und die Kinderzulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12106643","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 50","id":"NOR12110797","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
 Universitäten (Hochschulen)
 Vertragslehrer
-§ 50. (1) Die §§ 155 bis 160, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten (Hochschulen) verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
+§ 50. (1) Die §§ 155 bis 160a, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten (Hochschulen) verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
 (2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, folgende Bestimmungen anzuwenden:
 - 1. Abschnitt I - ausgenommen § 1 Abs. 3 lit. c und § 30 Abs. 5 und 6 -,
 - 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
@@ -1290,11 +1290,11 @@ nicht einzurechnen.
 (3) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Forschung.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12103203","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 53","id":"NOR12110798","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Anwendung von Bestimmungen des BDG 1979
 § 53. Von den für Universitäts(Hochschul)assistenten geltenden Bestimmungen des 6. Abschnittes des Besonderen Teiles des BDG 1979 sind auf Vertragsassistenten sinngemäß anzuwenden:
-- 1. Die §§ 155 bis 160, 179, 182, 183, 184 Abs. 2, 186 Abs. 1 und 4, 187 Abs. 1 Z 4 und 189 Abs. 3;
+- 1. die §§ 155 bis 160a, 179, 182, 183, 184 Abs. 2, 186 Abs. 1 und 4, 187 Abs. 1 Z 4 und 189 Abs. 4,
 - 2. die §§ 180 und 181 mit der Einschränkung, daß § 180 Abs. 3 Z 1 und § 181 Abs. 1 Z 1 nur insoweit anzuwenden sind, als dies in der vom Vertragsassistenten geforderten Qualifikation begründet ist;
 - 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
@@ -1647,8 +1647,16 @@ Sonderausbildung
 (3) Wird in diesem Fall das Erfordernis des Abs. 2 Z 2 nicht erfüllt, sind eine Betrauung mit der betreffenden Verwendung und eine Überstellung in die entsprechende Entlohnungsgruppe unter der Auflage möglich, daß der Vertragsbedienstete diese Sonderausbildung innerhalb von drei Jahren nach erfolgter Betrauung (Überstellung) erfolgreich beendet.
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR12110801","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Automationsunterstützte Datenverarbeitung
+§ 75a. (1) Im Sinne des § 274a BDG 1979 sind der Bundeskanzler und der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihnen in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundeskanzler oder dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
+(2) Der Bundeskanzler und der Bundesminister für Finanzen sind weiters ermächtigt, Daten aus den von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+(3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110547","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12110802","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1676,6 +1684,11 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 (9) In der Fassung des Bundesgesetzes BGBl. 297/1995 treten in Kraft:
 - 1. § 8a Abs. 1 und 2, § 16 samt Überschrift, § 17 Abs. 5, § 18 Abs. 1 und 4, § 21, § 22 Abs. 1, § 24 Abs. 1, 2, 3 und 7, § 26 Abs. 1 bis 4, 6 und 7, § 28a Abs. 2, § 28b Abs. 2, § 29 Abs. 4, § 29b Abs. 6, § 29e Abs. 6 Z 2 lit. a, § 35 Abs. 3e Z 1 und 2 und Abs. 4 und 6, § 41 Abs. 3, § 46 Abs. 2 und 3, § 49 Abs. 3, § 56 Abs. 2 und 3, § 57 Abs. 1 und die §§ 72a und 72b samt Überschriften mit 1. Mai 1995,
 - 2. § 45 Abs. 2 mit 1. September 1995.
+(10) In der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 treten in Kraft:
+- 1. § 72b Abs. 4 und 8 mit 1. Mai 1995,
+- 2. die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift sowie die Aufhebung des § 38 Abs. 3 mit 1. Jänner 1996,
+- 3. § 24 Abs. 9, § 50 Abs. 1, § 53 Z 1 und § 75a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
+(11) Die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 sowie die Aufhebung des § 38 Abs. 3 treten mit Ablauf des 31. August 1997 außer Kraft. Für die Zeit ab 1. September 1997 treten die entsprechenden Bestimmungen in der bis zum Ablauf des 31. Dezember 1995 geltenden Fassung wieder in Kraft. Von diesen außer Kraft tretenden Bestimmungen sind jedoch § 39 Abs. 2 und 3 und § 47b auf Vertragslehrer, die gemäß § 42g in der ab 1. Jänner 1996 geltenden Fassung in das Entlohnungsschema I L eingereiht worden sind, über den 31. August 1997 hinaus so lange weiterhin anzuwenden, bis die in diesen Bestimmungen angeführte Gesamtverwendungsdauer unter - allfälliger Einrechnung nach § 42f in der ab 1. Jänner 1996 geltenden Fassung - abgelaufen ist.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
