@@ -13,28 +13,36 @@ language_status: "official"
 # Objektivierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40012660","since":"1988-10-13"} -->
+<!-- {"label":"§ 1","id":"LBG12004891","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 1**
-(1) Jeder Erstaufnahme eines vom Geltungsbereich des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung, oder des Landesbeamtengesetzes 1985, LGBl. Nr. 48, in der jeweils geltenden Fassung, erfaßten Bediensteten in den Landesdienst sowie der Bestellung der im § 12 genannten leitenden Funktionsträger hat eine Ausschreibung voranzugehen.
-(2) Die Besetzung solcher Planstellen im Bereich der Landesverwaltung und der Anstalten des Landes ist von der Landesregierung im Landesamtsblatt für das Burgenland auszuschreiben und in sonstiger geeigneter Form kundzumachen, die Ausschreibung kann auch in Form einer Sammelausschreibung erfolgen.
+(1) Jeder Erstaufnahme eines vom Geltungsbereich des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung, oder des Landesbeamtengesetzes 1985, LGBl. Nr. 48, in der jeweils geltenden Fassung, erfaßten oder nach einem Kollektivvertrag entlohnten Bediensteten in den Landesdienst hat eine öffentliche Ausschreibung voranzugehen.
+(2) Eine Ausschreibung ist nicht einzuleiten:
+- 1. für die Begründung eines befristeten Dienstverhältnisses, wenn Gegenstand eine Verwendung im Büro eines Mitgliedes der Landesregierung oder im Büro eines Landtagsklubs ist,
+- 2. bei Besetzung einer Planstelle mit einem oder einer geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes oder
+- 3. wenn nach einer Ausschreibung weniger Bewerber, die die Ausschreibungsbedingungen gemäß § 2 Abs. 1 und 2 erfüllen, vorhanden sind, als Planstellen zu besetzen sind; dies gilt für die Besetzung einer solchen Planstelle und für die Dauer eines Jahres ab dem Zeitpunkt des Ablaufes der Bewerbungsfrist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40012661","since":"1988-10-13"} -->
+<!-- {"label":"§ 2","id":"LBG12004892","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 2**
-(1) Die Ausschreibung hat folgende Angaben zu enthalten:
-- a) die vorgesehene Beschäftigungsart und eine Aufgabenbeschreibung;
-- b) die vom Bewerber zu erbringenden fachlichen und persönlichen Anstellungserfordernisse;
-- c) die vom Bewerber zum Nachweis der Erfüllung der Anstellungserfordernisse beizubringenden Unterlagen;
-- d) die Adresse der Stelle, an die die Bewerbung zu richten ist.
-(2) Für die Überreichung der schriftlich einzubringenden Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als vier Wochen, ab dem Tag der der Herausgabe und Versendung des Landesamtsblattes für das Burgenland folgt, betragen darf.
+(1) Die Ausschreibung ist von der Landesregierung durchzuführen und hat folgende Angaben zu enthalten:
+- 1. die vorgesehene Beschäftigungsart und eine Aufgabenbeschreibung;
+- 2. die vom Bewerber zu erbringenden fachlichen und persönlichen Anstellungserfordernisse;
+- 3. die vom Bewerber zum Nachweis der Erfüllung der Anstellungserfordernisse beizubringenden Unterlagen;
+- 4. die Adresse der STelle, an die die Bewerbung zu richten ist.
+(2) Betrifft eine Planstelle einen Arbeitsplatz mit behindertengerechter Ausstattung oder kann für diesen Arbeitsplatz eine behindertengerechte Ausstattung vorgesehen werden, kann die Ausschreibung auf Bewerber beschränkt werden, die die entsprechenden Behinderungen aufweisen.
+(3) Die Ausschreibung ist im Landesamtsblatt für das Burgenland und allenfalls in sonstiger geeigneter Form kundzumachen. Für die Überreichung der schriftlich einzubringenden Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als vier Wochen ab dem Tag, der der Herausgabe und Versendung des Landesamtsblattes folgt, betragen darf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40012662","since":"1988-10-13"} -->
+<!-- {"label":"§ 3","id":"LBG12004893","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 3**
-Zur Feststellung der Eignung von Bewerbern ist beim Amt der Burgenländischen Landesregierung eine Kommission einzurichten (Objektivierungskommission).
+(1) Dem nachfolgenden Verfahren zur Feststellung der Eignung sind jene Bewerber zu unterziehen, die
+- 1. sich im Rahmen einer Ausschreibung beworben haben, die Tätigkeiten zum Inhalt hat, deren Dauer drei Monate übersteigt, und die die im § 2 Abs. 1 Z 2 und 3 angeführten Erfordernisse für die angestrebte Verwendung erfüllen sowie sich spätestens am letzten Tag der in der Ausschreibung angeführten Bewerbungsfrist beworben haben oder
+- 2. als Bedienstete gemäß § 1 Abs. 2 Z 1 ein unbefristetes Dienstverhältnis oder eine Verwendung, die in der genannten Bestimmung nicht angeführt ist, anstreben, oder
+- 3. sich gemäß § 1 Abs. 2 Z 3 außerhalb einer Ausschreibung bewerben.
+(2) Zur Feststellung der Eignung von Bewerbern ist beim Amt der Burgenländischen Landesregierung eine Kommission einzurichten (Objektivierungskommission).
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40012663","since":"1988-10-13"} -->
@@ -68,12 +76,16 @@ Zur Feststellung der Eignung von Bewerbern ist beim Amt der Burgenländischen La
 Die Objektivierungskommission kann bei Bedarf Sachverständige oder Auskunftspersonen zur mündlichen Anhörung oder zur Abgabe eines schriftlichen Gutachtens einladen; soweit es sich dabei um Landesbedienstete handelt, sind sie verpflichtet, diesem Ersuchen zu entsprechen. Sie haben nach ihrer Anhörung bzw. Erstattung ihres Gutachtens den Sitzungsraum zu verlassen, wenn die Kommission nicht etwas anderes beschließt. Die Bestimmung des § 9 Abs. 6 gilt für Sachverständige und Auskunftspersonen sinngemäß.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40012666","since":"1988-10-13"} -->
+<!-- {"label":"§ 7","id":"LBG12004894","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 7**
 (1) Bei der Aufnahme von Bewerbern für eine Planstelle im höheren Dienst ist eine Stellungnahme eines entsprechend geeigneten Managements- und Personalberatungsunternehmens einzuholen und der Objektivierungskommission vorzulegen.
-(2) Bei der Aufnahme von Bediensteten für eine Planstelle im gehobenen Dienst, im Fachdienst oder im mittleren Dienst ist durch eine beim Amt der Landesregierung einzurichtende Beurteilungskommission, die aus zwei von der Landesregierung aus dem Personalstand der Landesbediensteten zu bestellenden Mitgliedern besteht, ein Aufnahmetest durchzuführen. Das dabei einzuhaltende Testverfahren ist von der Beurteilungskommission unter Mitwirkung eines entsprechend geeigneten Managements- und Personalberatungsunternehmens zu erstellen. Das Ergebnis des Aufnahmetestes und die von den Bewerbern vorgelegten Unterlagen sind der Objektivierungskommission vorzulegen. § 6 gilt sinngemäß.
-(3) Die Objektivierungskommission hat auf Grund der Stellungnahmen gemäß Abs. 1 oder der Testergebnisse gemäß Abs. 2 sowie des Objektivierungskataloges (§ 10) die Aufnahmewerber zu beurteilen. Zur Beurteilung der Eignung der Aufnahmewerber sind der Objektivierungskommission die Bewerbungsunterlagen sowie allfällige weitere Beurteilungsgrundlagen, den einzelnen Kommissionsmitgliedern die Liste der Bewerber, ohne unnötigen Aufschub zu übermitteln. Die Aufnahmewerber können von der Objektivierungskommission auch zu einer persönlichen Aussprache eingeladen werden.
+(2) Bei der Aufnahme von Bediensteten für eine Planstelle im gehobenen Dienst, im Fachdienst oder im mittleren Dienst ist durch eine beim Amt der Landesregierung einzurichtende Beurteilungskommission, die aus zwei von der Landesregierung aus dem Personalstand der Landesbediensteten zu bestellenden Mitgliedern besteht, ein Aufnahmetest durchzuführen.
+(3) Die gemäß Abs. 2 durchzuführenden Tests sind von der Beurteilungskommission erforderlichenfalls unter Mitwirkung eines entsprechend geeigneten Management- und Personalberatungsunternehmens in einer solchen Zahl von Varianten (Testbatterien) zu erstellen, daß eine Vorhersehbarkeit der zu erfüllenden Aufgaben ausgeschlossen ist.
+(4) Der Vorsitzende der Objektivierungskommission hat unmittelbar vor der Durchführung des Aufnahmetests zu bestimmen, welche Testbatterie anzuwenden ist.
+(5) Das Ergebnis des Aufnahmetests und die von den Bewerbern vorgelegten Unterlagen sind der Objektivierungskommission vorzulegen.
+§ 6 gilt sinngemäß.
+(6) Die Objektivierungskommission hat auf Grund der Stellungnahmen gemäß Abs. 1 oder der Testergebnisse gemäß Abs. 2 sowie des Objektivierungskataloges (§ 10) die Aufnahmewerber zu beurteilen. Zur Beurteilung der Eignung der Aufnahmewerber sind der Objektivierungskommission die Bewerbungsunterlagen sowie allfällige weitere Beurteilungsgrundlagen, den einzelnen Kommissionsmitgliedern die Liste der Bewerber, ohne unnötigen Aufschub zu übermitteln. Die Aufnahmewerber können von der Objektivierungskommission auch zu einer persönlichen Aussprache eingeladen werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40012667","since":"1988-10-13"} -->
@@ -100,28 +112,30 @@ Die Kommission hat die Eignung der vorhandenen Bewerber zu prüfen und auf Grund
 (2) Als objektive Kriterien haben insbesondere fachliche Qualifikation und Persönlichkeitsmerkmale wie Verläßlichkeit, Eigenständigkeit und Leistungsfähigkeit in bezug auf die zu erwartende Erfüllung dienstlicher Aufgaben und, soweit dem nicht dienstliche Interessen entgegenstehen, soziale Bedürftigkeit zu gelten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40012670","since":"1988-10-13"} -->
+<!-- {"label":"§ 11","id":"LBG12004895","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 11**
 (1) Dem Bewerber erwächst durch die Einbringung des Bewerbungsgesuches kein Rechtsanspruch auf Betrauung mit der von ihm angestrebten Funktion. Er hat keine Parteistellung.
-(2) Bewerber, die bei der Besetzung der ausgeschriebenen Planstelle nicht berücksichtigt wurden, sind von der Landesregierung unverzüglich schriftlich in Kenntnis zu setzen, wobei die Gründe der Nichtberücksichtigung anzuführen sind.
+(2) Nach der Entscheidung über die Besetzung der Planstelle hat die Landesregierung alle Bewerber, die nicht berücksichtigt worden sind, formlos zu verständigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40012671","since":"1988-10-13"} -->
+<!-- {"label":"§ 12","id":"LBG12004896","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 12**
-Der Bestellung der Abteilungsvorstände des Amtes der Landesregierung, der Bezirkshauptmänner, der mit Leitungsfunktionen in Krankenanstalten (Heil- und Pflegeanstalten) betrauten Bediensteten ärztlicher Leiter, Leiter des Pflegedienstes und Verwaltungsleiter) sowie der Leiter der sonstigen nachgeordneten Dienststellen und Anstalten des Landes sind die Bestimmungen der §§ 1 bis 11 mit Ausnahme der des § 7 Abs. 1 und 2 sinngemäß anzuwenden.
+(1) Der Bestellung des Landesamtsdirektors, des Landesamtsdirektor-Stellvertreters, der Abteilungsvorstände des Amtes der Landesregierung, der Bezirkshauptmänner und der Leiter der dem Amt der Landesregierung sonst nachgeordneten Dienststellen und Anstalten des Landes hat eine öffentliche Ausschreibung voranzugehen.
+§ 2 gilt sinngemäß.
+(2) Ein geeignetes Management- und Personalberatungsunternehmen hat die Eignung der vorhandenen Bewerber zu prüfen und auf Grund dieser Prüfung eine Empfehlung an die Landesregierung abzugeben.
+(3) Die Abs. 1 und 2 sind auch auf die Bestellung von in den Landesdienst neu aufzunehmenden Funktionsträgern anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40012672","since":"1988-10-13"} -->
+<!-- {"label":"§ 13","id":"LBG12004897","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 13**
-(1) Dieses gesetz ist nicht anzuwenden, wenn die Landesregierung im Falle eines dringenden Personalbedarfes zur Vermeidung von Beeinträchtigungen des Dienstbetriebes Aufnahmen befristet für die Höchstdauer von einem Jahr vornimmt.
-(2) Die Bestimmungen dieses Gesetzes finden ferner keine Anwendung für die Aufnahme der in der Art 14 Abs. 2 und 14a Abs. 3 lit.b B-VG genannten Personen.
+Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40012673","since":"1988-10-13"} -->
+<!-- {"label":"§ 14","id":"LBG12004898","since":"1994-05-01","amended_by":"LGBl. Nr. 29/1994"} -->
 
 **§ 14**
-Die Landesregierung hat dem Landtag jährlich über die auf Grund dieses Gesetzes getätigten Erstaufnahmen und Bestellungen (§§ 12 und 13) zu berichten.
+Die Landesregierung hat dem Landtag jährlich über die auf Grund dieses Gesetzes unter Befassung der Objektivierungskommission getätigten Erstaufnahmen, über Erstaufnahmen gemäß § 1 Abs. 2 Z 2 und über Bestellungen gemäß § 12 zu berichten.
 Insbesonders sind in diesem Bericht, im Falle der Abweichung von der durch die Objektivierungskommission vorgenommenen Reihung (§ 8), die hiefür maßgebenden Gründe anzuführen.
