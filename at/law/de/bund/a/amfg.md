@@ -94,6 +94,18 @@ Durchführung der Berufsberatung
 § 8. (1) Zur Durchführung der Berufsberatung sind solche Personen heranzuziehen, welche die persönliche Eignung haben und auf Grund ihrer Vorbildung die erforderlichen fachlichen Voraussetzungen besitzen.
 (2) Das Bundesministerium für soziale Verwaltung hat für die fachliche Ausbildung und Fortbildung der in der Berufsberatung tätigen Personen durch geeignete Schulungsmaßnahmen zu sorgen.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12095844","since":"1990-09-07","amended_by":"BGBl. Nr. 572/1990"} -->
+
+Abschnitt III
+Arbeitsvermittlung
+Begriff
+§ 9. (1) Arbeitsvermittlung im Sinne dieses Bundesgesetzes ist jede Tätigkeit, die darauf gerichtet ist, Arbeitsuchende mit Dienstgebern zur Begründung von Dienstverhältnissen oder mit Auftraggebern (Zwischenmeistern, Mittelspersonen) zur Begründung von Heimarbeitsverhältnissen im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, zusammenzuführen, es sei denn, daß diese Tätigkeit nur gelegentlich und unentgeltlich oder auf Einzelfälle beschränkt ausgeübt wird. Unter den Begriff Arbeitsvermittlung fällt auch die Vermittlung von Arbeitsuchenden von Österreich in das Ausland und vom Ausland nach Österreich.
+(2) Unentgeltlich im Sinne des Abs. 1 ist die Tätigkeit der Arbeitsvermittlung, wenn sie nicht auf Gewinn gerichtet ist und ohne sonstigen wirtschaftlichen Nutzen ausgeübt wird.
+(3) Als Tätigkeit im Sinne des Abs. 1 gilt auch die Herausgabe und der Vertrieb sowie der Aushang von Listen über Stellenangebote und Stellengesuche einschließlich der den Listen gleichzuachtenden Sonderdrucke und Auszüge aus periodischen Druckschriften. Die Aufnahme von Stellenangeboten und Stellengesuchen in Zeitungen, Zeitschriften, Fachblättern und ähnlichen periodisch erscheinenden Druckschriften wird hiedurch nicht eingeschränkt, es sei denn, daß die Veröffentlichung von Stellenangeboten und Stellengesuchen der Hauptzweck des Druckwerkes ist.
+(4) Als Tätigkeit im Sinne des Abs. 1 gilt auch die Überlassung von Arbeitskräften zur Arbeitsleistung an Dritte, sofern der Überlasser nicht die Pflichten des Arbeitgebers trägt.
+(5) Jede auf Arbeitsvermittlung gerichtete Tätigkeit, die durch die Bestimmungen dieses Bundesgesetzes oder andere gesetzliche Vorschriften nicht gedeckt wird, ist untersagt.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12095845","since":"1976-07-01"} -->
 
