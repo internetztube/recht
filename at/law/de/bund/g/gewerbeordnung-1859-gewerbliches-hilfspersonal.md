@@ -1,0 +1,124 @@
+---
+title: "Gewerbeordnung 1859 - Gewerbliches Hilfspersonal"
+short: "Gewerbeordnung 1859 - Gewerbliches Hilfspersonal"
+type: "bundesgesetze"
+first_published: "RGBl. Nr. 227/1859"
+source_id: "20002842"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gewerbeordnung 1859 - Gewerbliches Hilfspersonal
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR40042584","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 73.**
+**Hilfsarbeiter.**
+Unter Hilfsarbeitern werden in diesem Gesetze alle Arbeitspersonen, welche bei Gewerbsunternehmungen in regelmäßiger Beschäftigung stehen, ohne Unterschied des Alters und Geschlechtes verstanden, und zwar:
+- a) Gehilfen (Handlungsgehilfen, Gesellen, Kellner, Kutscher bei Fuhrgewerben und dergl.);
+- b) Fabriksarbeiter;
+- c) Lehrlinge;
+- d) jene Arbeitspersonen, welche zu untergeordneten Hilfsdiensten beim Gewerbe verwendet werden [ohne zu den im Artikel V, lit. d) des Einführungsgesetzes zur Gewerbeordnung bezeichneten Personen gehören].
+Zu den Hilfsarbeitern gehören auch die Arbeitspersonen, welche bei solchen Gewerbsunternehmungen regelmäßig beschäftigt sind, die von den im Artikel V des Einführungsgesetzes zur Gewerbeordnung aufgeführten physischen oder moralischen Personen neben den der Gewerbeordnung nicht unterliegenden Beschäftigungen oder Unternehmungen dieser Personen betrieben werden.
+Die für höhere Dienstleistungen in der Regel mit Jahres- oder Monatsgehalt angestellten Individuen, wie: Werkführer, Mechaniker, Factoren, Buchhalter, Cassiere, Expedienten, Zeichner, Chemiker und dergl. werden unter Hilfsarbeitern nicht begriffen.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR40042585","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 76.**
+**Pflichten der Hilfsarbeiter.**
+Die Hilfsarbeiter sind verpflichtet dem Gewerbsinhaber Treue, Folgsamkeit und Achtung zu erweisen, sich anständig zu betragen, die bedungene oder ortsübliche Arbeitszeit einzuhalten, die ihnen anvertrauten gewerblichen Verrichtungen nach besten Kräften zu besorgen, über die Betriebsverhältnisse Verschwiegenheit zu beobachten, sich gegen die übrigen Hilfsarbeiter und Hausgenossen verträglich zu benehmen und die Lehrlinge, sowie die unter der Aufsicht der Hilfsarbeiter arbeitenden Kinder gut zu behandeln. Zur Leistung von häuslichen Arbeiten, insofern diese nicht zum Gewerbsbetriebe gehören, sind die Hilfsarbeiter vorbehaltlich anderweitiger Vereinbarung nicht verpflichtet.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR40042586","since":"1885-06-08"} -->
+
+**§. 77.**
+**Entlohnung. Kündigung.**
+Wenn über die Zeit der Entlohnung des Hilfsarbeiters, und über die Kündigungsfrist nicht Anderes vereinbart ist, wird die Bedingung wöchentlicher Entlohnung und eine 14tägige Kündigungsfrist vorausgesetzt. Doch sind Hilfsarbeiter, welche nach dem Stücke entlohnt werden oder im Accord arbeiten, erst dann auszutreten berechtigt, wenn sie die übernommene Arbeit ordnungsmäßig beendet haben.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR40042587","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 78.**
+**Lohnzahlungen.**
+Die Gewerbsinhaber sind verpflichtet, die Löhne der Hilfsarbeiter in barem Gelde auszuzahlen.
+Sie können jedoch den Arbeitern Wohnung, Feuerungsmaterial, Benützung von Grundstücken, Arzneien und ärztliche Hilfe, sowie Werkzeuge und Stoffe zu den von ihnen anzufertigenden Erzeugnissen unter Anrechnung bei der Lohnzahlung nach vorausgegangener Vereinbarung zuwenden.
+Die Verabfolgung von Lebensmitteln oder der regelmäßigen Beköstigung auf Rechnung des Lohnes kann zwischen dem Gewerbsinhaber und dem Hilfsarbeiter vereinbart werden, sofern sie zu einem die Beschaffungskosten nicht übersteigenden Preise erfolgt.
+Dagegen darf nicht vereinbart werden, daß die Hilfsarbeiter Gegenstände ihres Bedarfes aus gewissen Verkaufstätten beziehen müssen.
+Gewerbsinhaber dürfen den Arbeitern andere als die obbezeichneten Gegenstände oder Waaren und insbesondere geistige Getränke auf Rechnung des Lohnes nicht creditiren.
+Die Auszahlung der Löhne in den Wirthshäusern und Schanklocalitäten ist untersagt.
+
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR40042588","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 78a.**
+Die Bestimmungen des §. 78 finden auch auf diejenigen Hilfsarbeiter Anwendung, welche außerhalb der Werkstätten für Gewerbsinhaber die zu deren Gewerbsbetriebe nöthigen Ganz- und Halbfabrikate anfertigen oder solche an sie absetzen, ohne aus dem Verkaufe dieser Waaren an Consumenten ein Gewerbe zu machen.
+
+## § 78b
+<!-- {"label":"§ 78b","id":"NOR40042589","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 78b.**
+Die rücksichtlich der Gewerbsinhaber in den §§. 78 und 78a getroffenen Bestimmungen finden auch Anwendung auf Familienglieder, Gehilfen, Beauftragte, Geschäftsführer, Aufseher und Factoren der Gewerbsinhabern, sowie auf andere Gewerbetreibende, bei deren Geschäfte eine der hier erwähnten Personen unmittelbar oder mittelbar betheiligt ist.
+
+## § 78c
+<!-- {"label":"§ 78c","id":"NOR40042590","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 78c.**
+**Richtigkeit von Verträgen.**
+Vertragsbestimmungen und Verabredungen, welche den Anordnungen der §§. 78 78a und 78b zuwiderlaufen, sind nichtig.
+
+## § 78e
+<!-- {"label":"§ 78e","id":"NOR40042592","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 78e.**
+**Nichtklagbarkeit der Forderungen für creditirte Waaren.**
+Forderungen für Gegenstände oder Waaren, welche ungeachtet des in den §§. 78, 78a und 78b enthaltenen Verbotes den Hilfsarbeitern creditirt wurden, können von Gewerbsinhabern und den ihnen gleichgestellten Personen weder eingeklagt, noch durch Anrechnung oder in anderer Weise geltend gemacht werden, ohne Unterschied, ob sie zwischen den Betheiligten unmittelbar entstanden sind oder mittelbar erworben wurden.
+Dagegen fallen dergleichen Forderungen den im §. 78d bezeichneten Anstalten für ihre gesetzlichen Zwecke zu.
+
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR40042594","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 82a.**
+Vor Ablauf der vertragsmäßigen Zeit und ohne Kündigung kann ein Hilfsarbeiter die Arbeit verlassen:
+- a) wenn er ohne erweislichen Schaden für seine Gesundheit die Arbeit nicht fortsetzen kann;
+- b) wenn der Gewerbsinhaber sich einer thätlichen Misshandlung oder einer groben Ehrenbeleidigung gegen ihn oder dessen Angehörige schuldig macht;
+- c) wenn der Gewerbsinhaber oder dessen Angehörige den Hilfsarbeiter oder dessen Angehörige zu unsittlichen oder gesetzwidrigen Handlungen zu verleiten suchen;
+- d) wenn der Gewerbsinhaber ihm die bedungenen Bezüge ungebührlich vorenthält oder andere wesentliche Vertragsbestimmungen verletzt;
+- e) wenn der Gewerbsinhaber außer Stande ist, oder sich weigert, dem Hilfsarbeiter Verdienst zu geben.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40042595","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 83.**
+Durch das Aufhören des Gewerbsbetriebes oder durch den Tod des Hilfsarbeiters erlischt das Arbeitsverhältnis von selbst.
+Doch ist im Falle der vorzeitigen Entlassung des Hilfsarbeiters, sei es in Folge freiwilligen Aufgebens des Gewerbes oder in Folge einer Verschuldens des Gewerbsinhabers oder eines diesen treffenden Zufalls der Hilfsarbeiter berechtigt, für den Entgang der Kündigungsfrist Schadloshaltung zu beanspruchen.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40042596","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 84.**
+Wenn der Gewerbsinhaber ohne einen gesetzlich zulässigen Grund (§§. 82 und 101) einen Hilfsarbeiter vorzeitig entläßt oder durch Verschulden von seiner Seite dem letzteren Grund zur vorzeitigen Auflösung des Arbeitsverhältnisses gibt (§. 82a), so ist er verpflichtet dem Hilfsarbeiter den Lohn und die sonst vereinbarten Genüsse für die ganze Kündigungsfrist, beziehungsweise für den noch übrigen Theil der Kündigungsfrist zu vergüten.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR40042599","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 90.**
+**Conventional-Geldstrafen.**
+Die Conventional-Geldstrafen, welchen die Hilfsarbeiter bei Uebertretungen der Arbeitsordnung unterworfen wurden, sowie deren Verwendung, sind in ein Verzeichnis einzutragen, dessen Einsichtnahme der Behörde und den Hilfsarbeitern offen steht, und dessen Vorlage an die Gewerbsbehörde zu erfolgen hat, wenn sich ein Hilfsarbeiter durch die Einhebung oder Verwendung der Conventional-Geldstrafe für beschwert erachtet.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR40042600","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 91.**
+**Stellvertreter der Gewerbsinhaber.**
+Was in diesem Abschnitte von Gewerbsinhabern als Arbeitgebern oder Lehrherren gesagt ist, gilt auch von deren Stellvertretern, insoweit nicht einzelne Bestimmungen der Natur der Sache nach nur auf die Person des Gewerbsinhabers Anwendung finden.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR40042601","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
+
+**§. 92.**
+**Kaufmännisches Hilfspersonale.**
+Auf die Handlungsgehilfen, Handlungslehrlinge und Handlungsdiener finden die Bestimmungen dieses Hauptstückes nur insoferne Anwendung, als in dem Handelsgesetzbuche nicht etwas Anderes angeordnet ist.
