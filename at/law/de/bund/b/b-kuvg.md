@@ -419,6 +419,16 @@ gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
 (4) Auf Verlangen der Versicherungsanstalt haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
 (5) Die Renten sind in der Regel über das Postsparkassenamt auszuzahlen. Gebühren für die Zustellung sind von der Versicherungsanstalt zu zahlen. Das gleiche gilt in der Krankenversicherung für die Zustellung der Geldleistungen (der an Stelle von Sachleistungen gewährten Erstattungsbeträge), soweit diese im Wege der Postsparkasse vorgenommen wird.
 
+## § 46
+<!-- {"label":"§ 46","id":"NOR12095516","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Rentensonderzahlungen**
+§ 46. (1) Zu Renten aus der Unfallversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
+(2) Wird die Rente einer anderen Person oder Stelle als dem ehemals versicherten Berechtigten (den berechtigten Hinterbliebenen) auf Grund eines Anspruchsüberganges überwiesen, so werden die Sonderzahlungen nur geleistet, wenn sie dem Berechtigten ungeschmälert zukommen.
+(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. September ausgezahlten Rente einschließlich der Zuschüsse.
+(4) Die Sonderzahlungen sind zu im Monat April bzw. September laufenden Renten in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Rentenzahlung flüssigzumachen.
+(5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Rentenberechtigten zu erteilen.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12095518","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
 
@@ -439,6 +449,13 @@ gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
 - 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
 (4) Zur Eintreibung der Forderungen der Versicherungsanstalt auf Grund der Rückforderungsbescheide wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 50 Abs. 1 bezeichneten Leistungen bezogen haben.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12095520","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Bezugsberechtigung im Falle des Todes des Anspruchsberechtigten**
+§ 50. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung (Erstattung von Kosten an Stelle von Sachleistungen) noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
+(2) Der Anspruch auf Kostenersatz gemäß § 59 Abs. 1 und 3 sowie gemäß § 69 Abs. 6 und auf Pflegekostenzuschüsse gemäß § 68a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12095521","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -553,6 +570,24 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 **Leistungen bei mehrfacher Versicherung**
 § 57. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
+## § 58
+<!-- {"label":"§ 58","id":"NOR12095530","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Erkrankung im Ausland**
+§ 58. (1) Hält sich ein Versicherter im dienstlichen Auftrag im Ausland auf, so erhält er für die Dauer des Auslandsaufenthaltes die ihm nach diesem Bundesgesetz zustehenden Sachleistungen vom Dienstgeber. Dies gilt auch für Angehörige (§ 56), wenn und solange sie sich aus einem der in § 56 Abs. 1 Z. 1 und 2 angeführten Gründe im Ausland aufhalten.
+(2) Der Dienstgeber hat binnen einem Monat den Eintritt des Versicherungsfalles der Versicherungsanstalt mitzuteilen; diese kann die Leistungen auch selbst erbringen.
+(3) Die Versicherungsanstalt erstattet dem Dienstgeber höchstens jene Kosten, die ihr bei Inanspruchnahme im Inland erwachsen wären. Für die Unterbringung in einer Krankenanstalt leistet die Versicherungsanstalt einen Pflegekostenzuschuß gemäß § 68a.
+(4) Zwischen der Versicherungsanstalt und dem Dienstgeber kann, wenn dies der Verwaltungsvereinfachung dient, eine Vereinbarung getroffen werden, wonach der Anspruch des Dienstgebers nach Abs. 3 durch einen von der Versicherungsanstalt zu leistenden Pauschbetrag abgegolten wird. Die Vereinbarung hat auch sonstige die Kostenerstattung betreffende Fragen, wie die Fälligkeit der Pauschbeträge, die Geltungsdauer der Vereinbarung und die Auflösungsgründe zu regeln.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12095531","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Erstattung der Kosten der Krankenbehandlung**
+§ 59. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe und Hilfsmittel) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Die Kosten einer Inanspruchnahme der Anstaltspflege außerhalb der allgemeinen Gebührenklasse sind nach Maßgabe der Bestimmungen der Satzung zu ersetzen. Bei der Festsetzung dieses Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bzw. als Rezeptgebühr (§ 64 Abs. 3) bei Inanspruchnahme der ärztlichen Hilfe bzw. von Heilmitteln als Sachleistung zu leisten gewesen wäre.
+(2) Die Erstattung von Kosten der Krankenbehandlung ist ausgeschlossen, wenn der Anspruchsberechtigte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt in Anspruch nimmt.
+(3) Stehen eigene Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt nicht zur Verfügung, kann die nächstgelegene geeignete Einrichtung in Anspruch genommen werden. Das gleiche gilt bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen. Die Versicherungsanstalt hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten; darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Bei der Festsetzung des Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Abs. 1 letzter Satz gilt entsprechend. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
+(4) Für Leistungen eines approbierten Arztes (§ 3c des Ärztegesetzes 1984) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12095532","since":"1967-07-01"} -->
 
@@ -585,6 +620,36 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 
 **Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
 § 61b. Die Versicherungsanstalt hat sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12095537","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Krankenbehandlung**
+§ 62. (1) Die Krankenbehandlung umfaßt:
+- 1. ärztliche Hilfe;
+- 2. Heilmittel;
+- 3. Heilbehelfe und Hilfsmittel
+(2) Die Krankenbehandlung muß ausreichend und zweckmäßig sein, sie darf jedoch das Maß des Notwendigen nicht überschreiten. Durch die Krankenbehandlung sollen die Gesundheit, die Dienstfähigkeit und die Fähigkeit, für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, nach Möglichkeit wiederhergestellt, gefestigt oder gebessert werden. Die Leistungen der Krankenbehandlung werden, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, als Sachleistungen erbracht.
+(3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können gewährt werden, wenn sie der vollen Wiederherstellung der Dienstfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
+(4) Angehörigen, die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, steht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz zu.
+(5) Befindet sich ein Versicherter (Angehöriger) in Anstaltspflege, so besteht für diese Zeit kein Anspruch auf Leistungen der Krankenbehandlung, soweit die entsprechenden Leistungen nach dem Krankenanstaltengesetz, BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind.
+(6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12095538","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Ärztliche Hilfe**
+§ 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte, durch Wahlärzte (§ 59 Abs. 1) oder durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen der Versicherungsanstalt (Vertragseinrichtungen) gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+- 1. eine auf Grund ärztlicher Verschreibung erforderliche
+  - a) physiotherapeutische,
+  - b) logopädisch-phoniatrisch-audiologische oder
+  - c) ergotherapeutische
+Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
+- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
+(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien und bei den freiberuflich tätigen Vertragsärzten gleich hoch sein.
+(3) Bei Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt oder in eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt hat der Erkrankte einen Behandlungsschein vorzulegen.
+(4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 5 gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12095539","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -658,6 +723,26 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 - 4. wenn es sich um eine ansteckende Krankheit handelt.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
 (4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957), und in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 des Krankenanstaltengesetzes).
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12095544","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Aufnahme in eine Krankenanstalt**
+§ 67. Wird der Erkrankte bei der Gewährung der Anstaltspflege gemäß § 66 in einer Krankenanstalt, mit der die Versicherungsanstalt in einem Vertragsverhältnis steht, aufgenommen, so hat die Krankenanstalt die Aufnahme binnen acht Tagen der Versicherungsanstalt anzuzeigen.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12095545","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Beziehungen zu den Krankenanstalten**
+§ 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
+(2) (Grundsatzbestimmung) Die Verträge mit anderen als in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen von der Versicherungsanstalt beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
+(3) Für Verträge gemäß Abs. 2 ist § 149 Abs. 3 und 4 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
+
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR12095546","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Pflegekostenzuschuß der Versicherungsanstalt bei Anstaltspflege**
+§ 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege ist in der Satzung ein Pflegekostenzuschuß in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis des Versicherten festzusetzen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12095547","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
@@ -909,6 +994,20 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 **Leistungen**
 **Verhütung von Dienstunfällen (Berufskrankheiten)**
 § 95a. Die Versicherungsanstalt kann die vorbeugende Betreuung der von Berufskrankheiten bedrohten Versicherten durchführen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12095577","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Unfallheilbehandlung**
+§ 96. (1) Die Unfallheilbehandlung hat mit allen geeigneten Mitteln die durch den Dienstunfall oder die Berufskrankheit hervorgerufene Gesundheitsstörung oder Körperbeschädigung sowie die durch den Dienstunfall oder die Berufskrankheit verursachte Minderung der Erwerbsfähigkeit bzw. der Fähigkeit zur Besorgung der lebenswichtigen persönlichen Angelegenheiten zu beseitigen oder zumindest zu bessern und eine Verschlimmerung der Folgen der Verletzung oder Erkrankung zu verhüten.
+(2) Die Unfallheilbehandlung umfaßt insbesondere:
+- 1. ärztliche Hilfe,
+- 2. Heilmittel,
+- 3. Heilbehelfe,
+- 4. Pflege in Kranken-, Kur- und sonstigen Anstalten.
+In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise-(Fahrt-) und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten übernommen werden.
+(3) Die Unfallheilbehandlung ist in entsprechender Anwendung der §§ 58 bis 60, 63, 64, 65 Abs. 1, 8 und 9 66 und 67 in einer Art und einem Ausmaß zu gewähren, daß der Zweck der Heilbehandlung (Abs. 1) tunlichst erreicht wird. Ein Behandlungsbeitrag bzw. eine Rezeptgebühr darf nicht eingehoben werden.
+(4) Grundsatzbestimmung. Für die Regelung der Beziehungen der Versicherungsanstalt als Träger der Unfallversicherung zu den landesfondsfinanzierten Krankenanstalten gelten gemäß Art. 12 Abs. 1 Z. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 die in § 68 Abs. 1 aufgestellten Grundsätze.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12095578","since":"1967-07-01"} -->
@@ -1202,6 +1301,19 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Für Geldleistungen kann der Anspruch auf Ersatz vom Träger der Sozialhilfe nur erhoben werden, wenn
 - 1. die Leistung der Sozialhilfe innerhalb von zwei Wochen nach der Zuerkennung, sofern jedoch der Träger der Sozialhilfe erst später vom Anspruch des Versicherten auf die Geldleistungen nach diesem Bundesgesetz Kenntnis erhält, innerhalb von zwei Wochen nach diesem Zeitpunkt der Versicherungsanstalt angezeigt wird und
 - 2. der Anspruch auf Ersatz innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung nach diesem Bundesgesetz durch die Versicherungsanstalt benachrichtigt worden ist.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12095612","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT II**
+**Schadenersatz und Haftung**
+**Übergang von Schadenersatzansprüchen auf die Versicherungsanstalt**
+§ 125. (1) Können Personen, denen nach den Bestimmungen dieses Bundesgesetzes Leistungen zustehen, den Ersatz des Schadens, der ihnen durch den Versicherungsfall erwachsen ist, auf Grund anderer Rechtsvorschriften beanspruchen, geht der Anspruch auf die Versicherungsanstalt insoweit über, als diese Leistungen zu erbringen hat oder darüber hinaus als freiwillige Leistung erbringt. Der Anspruch umfaßt auch die Aufwendungen des Landesfonds, die nach § 148 Z 2 des Allgemeinen Sozialversicherungsgesetzes von der Krankenanstalt in Rechnung gestellt werden. Die Versicherungsanstalt hat dem Landesfonds jenen Teil der Regreßeinnahmen, der nicht durch Mittel der Sozialversicherung gemäß § 447f Abs. 1 des Allgemeinen Sozialversicherungsgesetzes gedeckt ist, abzüglich eines anteilsmäßigen Verwaltungskostenersatzes für die Geltendmachung, zu überweisen. Ansprüche auf Schmerzengeld gehen auf die Versicherungsanstalt nicht über.
+(2) Die Versicherungsanstalt kann Ersatzbeträge, die der Ersatzpflichtige dem Versicherten (Angehörigen) oder seinen Hinterbliebenen in Unkenntnis des Überganges des Anspruches gemäß Abs. 1 geleistet hat, auf die nach diesem Bundesgesetz zustehenden Leistungsansprüche ganz oder zum Teil anrechnen. Soweit hienach Ersatzbeträge angerechnet werden, erlischt der nach Abs. 1 auf die Versicherungsanstalt übergegangene Ersatzanspruch gegen den Ersatzpflichtigen.
+(3) Die Versicherungsanstalt kann einen im Sinne des Abs. 1 und 2 auf sie übergegangenen Schadenersatzanspruch gegen einen Dienstnehmer, der im Zeitpunkt des schädigenden Ereignisses in derselben Dienststätte wie der Verletzte oder Getötete beschäftigt war, nur geltend machen, wenn
+- 1. der Dienstnehmer den Versicherungsfall vorsätzlich oder grob fahrlässig verursacht hat oder
+- 2. der Versicherungsfall durch ein Verkehrsmittel verursacht wurde, für dessen Betrieb auf Grund gesetzlicher Vorschrift eine erhöhte Haftpflicht besteht.
+(4) In den Fällen des Abs. 3 Z. 2 kann die Versicherungsanstalt den Schadenersatzanspruch unbeschadet der Bestimmungen des § 126 über das Zusammentreffen von Schadenersatzansprüchen verschiedener Versicherungsträger und den Vorrang eines gerichtlich festgestellten Schmerzengeldanspruches nur bis zur Höhe der aus einer bestehenden Haftpflichtversicherung zur Verfügung stehenden Versicherungssumme geltend machen, es sei denn, daß der Versicherungsfall durch den Dienstnehmer vorsätzlich oder grob fahrlässig verursacht worden ist.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12095613","since":"1967-07-01"} -->
@@ -1816,6 +1928,16 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 <!-- {"label":"§ 180","id":"NOR12095683","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
 
 § 180. Die §§ 12a, 27a und 159a in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 treten mit 1. Jänner 1996 in Kraft.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12095684","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+§ 181. (1) Es treten in Kraft:
+- 1. mit 1. Juli 1996 die §§ 56 Abs. 3 Z 1, 65a Abs. 5 und 70a Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996;
+- 2. mit 1. Jänner 1997 die §§ 32 Abs. 2, 41 und 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996.
+(2) Anstelle des verhältnismäßigen Teiles der Rente gemäß § 41 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 gebührt Personen, die im Dezember 1996 eine Rente beziehen und bei denen der Leistungsanspruch am 31. Dezember 1996 aufrecht ist, für den Kalendermonat, in dem der Grund des Wegfalles der Rente eintritt, eine Vorschußzahlung. Die Vorschußzahlung ist in der Höhe der im Dezember 1996 ausgezahlten Rente einschließlich der Zuschüsse spätestens am 1. Jänner 1997 flüssig zu machen. Alle auf die Rente anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
+(3) Abweichend von § 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 fallen Hinterbliebenenrenten nach dem Tode eines Rentenempfängers, der eine Vorschußzahlung gemäß Abs. 2 bezogen hat, mit Beginn des Kalendermonats, der dem Tod des Rentenempfängers folgt, an. Für den Kalendermonat, in dem der Grund des Wegfalls der Hinterbliebenenrente eintritt, gebührt anstelle des verhältnismäßigen Teiles der Hinterbliebenenrente gemäß § 41 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 eine Vorschußzahlung. Die Vorschußzahlung ist in der Höhe der erstmalig zur Auszahlung gelangenden Hinterbliebenenrente einschließlich der Zuschüsse spätestens am Ersten des Kalendermonats, der dem Tod des Rentenempfängers folgt, flüssig zu machen. Zu Vorschußzahlungen, die spätestens am 1. Mai oder am 1. Oktober flüssig zu machen sind, gebührt eine Sonderzahlung. Alle auf die Rente anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
+(4) Die §§ 65a Abs. 5 und 70a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nur auf Fälle anzuwenden, in denen die Unterbringung nach dem 30. Juni 1996 beginnt.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12116122","since":"1996-08-21","amended_by":"BGBl. I Nr. 142/1998"} -->
