@@ -603,11 +603,6 @@ unehelichen Kindern
 § 168. (1) Der Vater ist verpflichtet, der Mutter die Kosten der Entbindung sowie die Kosten ihres Unterhaltes für die ersten sechs Wochen nach der Entbindung und, falls infolge der Entbindung weitere Auslagen notwendig werden, auch diese zu ersetzen.
 (2) Die Forderung ist mit Ablauf von drei Jahren nach der Entbindung verjährt.
 
-## § 170
-<!-- {"label":"§ 170","id":"NOR12017884","since":"1989-07-01"} -->
-
-§ 170. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 162/1989)
-
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12017887","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
 
@@ -1107,11 +1102,6 @@ Caution.
 Verbindlichkeit zur Rechnungslegung.
 § 238. Auf die Rechnungslegung des Vormundes sind die Bestimmungen über die Rechnungslegung der Eltern eines minderjährigen Kindes anzuwenden.
 
-## § 244
-<!-- {"label":"§ 244","id":"NOR12017971","since":"1989-07-01"} -->
-
-§ 244. (Anm.: Aufgehoben durch Art. I Z 33, BGBl. Nr. 162/1989)
-
 ## § 245
 <!-- {"label":"§ 245","id":"NOR12017972","since":"1978-01-01"} -->
 
@@ -1205,11 +1195,6 @@ a) jährliche
 
 b) oder bey dem Austritte.
 § 267. Wenn das Vermögen des Minderjährigen so geringe ist, daß sich wenig oder nichts in jährliche Ersparung bringen läßt, so kann einem Vormunde, welcher das Vermögen unvermindert erhalten, oder dem Minderjährigen eine anständige Versorgung verschafft hat, wenigstens am Ende der Vormundschaft eine den Umständen angemessene Belohnung ertheilet werden.
-
-## § 268
-<!-- {"label":"§ 268","id":"NOR12017994","since":"1989-07-01"} -->
-
-§ 268. (Anm.: Aufgehoben durch Art. I Z 37, BGBl. Nr. 162/1989)
 
 ## § 269
 <!-- {"label":"§ 269","id":"NOR12017995","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
