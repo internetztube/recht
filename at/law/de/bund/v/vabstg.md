@@ -40,11 +40,11 @@ language_status: "official"
 (BGBl. Nr. 230/1972, Art. I Z 2)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12007716","since":"1973-02-28"} -->
+<!-- {"label":"§ 5","id":"NOR12013122","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
 § 5. (1) Stimmberechtigt sind alle Männer und Frauen, die am Stichtage (§ 2 Abs. 1) das Wahlrecht zum Nationalrat besitzen.
 (2) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten (§ 6) nur einmal eingetragen sein.
-(3) Für die Teilnahme an der Volkabstimmung und die Ausübung des Stimmrechtes mittels Stimmkarte sind im übrigen die Bestimmungen der §§ 39 bis 41, des § 42 Abs. 1, 2 und 4 und des § 43 der Nationalrats-Wahlordnung 1971 sinngemäß mit der Maßgabe anzuwenden, daß die Stimmkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind. (BGBl. Nr. 230/1972, Art. I Z 3)
+(3) Für die Teilnahme an der Volksabstimmung und die Ausübung des Stimmrechtes mittels Stimmkarte sind unbeschadet der Bestimmungen über die Stimmenabgabe im Ausland im übrigen die Bestimmungen der §§ 39 bis 43 der Nationalrats-Wahlordnung 1971 sinngemäß anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12007717","since":"1973-02-28"} -->
@@ -64,10 +64,14 @@ language_status: "official"
 (2) Der Kundmachung ist, wenn es sich um eine Volksabstimmung nach Art. 43 oder 44 des Bundes-Verfassungsgesetzes in der Fassung von 1929 handelt, beizufügen, daß die Einsichtnahme in den Gesetzesbeschluß in einem allgemein zugänglichen Amtsraume jedem Stimmberechtigten durch zehn Tage innerhalb bestimmter Tagesstunden, die nicht unter vier Stunden bemessen sein dürfen, gestattet ist. Bei der Festsetzung der für die Einsichtnahme bestimmten Stunden ist darauf Bedacht zu nehmen, daß den Stimmberechtigten außerhalb ihrer normalen Arbeitszeit die Einsicht ermöglicht wird. In größeren Gemeinden oder Gemeinden mit weit auseinanderliegenden Ortsteilen (Streulage) hat die Auflegung an mehreren Stellen zu erfolgen. Wenn Amtsräume nicht zur Verfügung stehen, kann die Einsichtnahme auch in anderen Räumen stattfinden; es ist jedoch Vorsorge zu treffen, daß den Stimmberechtigten der Zutritt in diese Räume gewahrt wird. In Wien hat die Auflegung wenigstens bei jedem Magistratischen Bezirksamte zu erfolgen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12007719","since":"1973-02-28"} -->
+<!-- {"label":"§ 8","id":"NOR12013123","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 8. Für das Abstimmungsverfahren, das nach den in der Nationalrats-Wahlordnung 1971 vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 55 bis 69, des § 70 Abs. 1 erster und zweiter Satz, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74 der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten) sinngemäß anzuwenden, der § 63 jedoch mit der Maßgabe, daß Abstimmungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können und daß auch Stimmberechtigte, die ihre Stimme auf Grund von Stimmkarten abgeben, vom Wahlleiter neben dem Stimmkuvert einen amtlichen Stimmzettel erhalten.
-(BGBl. Nr. 230/1972, Art. I Z 5)
+§ 8. Für das Abstimmungsverfahren, das nach den in der Nationalrats-Wahlordnung 1971 vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 55 bis 62 und 63 bis 69, des § 70 Abs. 1 erster bis fünfter Satz mit der Ergänzung, daß einem Stimmberechtigten, dem der mit der Stimmkarte ausgehändigte Stimmzettel nicht mehr zur Verfügung steht, neuerlich ein Stimmzettel auszufolgen ist, § 70 Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74a der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten, Ausübung der Wahl durch bettlägerige Wahlkartenwähler) sinngemäß anzuwenden, der § 63 jedoch mit der Maßgabe, daß Abstimmungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12013124","since":"1990-03-15"} -->
+
+§ 8a. (Verfassungsbestimmung) Für das Abstimmungsverfahren gelten die Bestimmungen des § 62a der Nationalrats-Wahlordnung 1971 (Stimmenabgabe durch Wahlberechtigte im Ausland) sinngemäß.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12007720","since":"1973-02-28"} -->
@@ -81,9 +85,9 @@ language_status: "official"
 (7) Der Strafe nach Abs. 6 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Volksabstimmung bestimmt sind, auf irgendeine Weise kennzeichnet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12007721","since":"1973-02-28"} -->
+<!-- {"label":"§ 10","id":"NOR12013125","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 10. (1) Zur Stimmabgabe darf nur der vom Wahlleiter gleichzeitig mit dem Stimmkuvert dem Stimmberechtigten übergebene amtliche Stimmzettel verwendet werden.
+§ 10. (1) Zur Stimmabgabe darf nur der amtliche Stimmzettel verwendet werden.
 (2) Der Stimmzettel ist gültig ausgefüllt, wenn aus ihm der Wille des Abstimmenden eindeutig zu erkennen ist. Dies ist der Fall, wenn der Abstimmende am Stimmzettel in einem der neben den Worten “ja” oder “nein” vorgedruckten Kreise ein liegendes Kreuz oder ein sonstiges Zeichen mit Tinte, Farbstift oder Bleistift anbringt, aus dem unzweideutig hervorgeht, ob er die zur Abstimmung gelangte Frage mit “ja” oder mit “nein” beantwortet. Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Abstimmenden auf andere Weise, zum Beispiel durch Anhaken oder Unterstreichen der Worte “ja” oder “nein”, oder durch sonstige entsprechende Bezeichnung eindeutig zu erkennen ist.
 (3) Enthält ein Stimmkuvert mehrere amtliche Stimmzettel, so zählen sie für einen gültigen, wenn
 - 1. in allen Stimmzetteln die bei der Volksabstimmung gestellte Frage in gleicher Weise mit “ja” oder “nein” beantwortet wurde, oder
@@ -161,10 +165,9 @@ language_status: "official"
 § 19. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12007730","since":"1973-02-28"} -->
+<!-- {"label":"§ 20","id":"NOR12013126","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres im Einvernehmen mit den beteiligten Bundesministern und zwar hinsichtlich des § 16 im Einvernehmen mit dem Bundesminister für Justiz betraut.
-(BGBl. Nr. 230/1972, Art. II)
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres im Einvernehmen mit den beteiligten Bundesministern, und zwar hinsichtlich der §§ 5 und 8a mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung, hinsichtlich des § 16 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 18 und 19 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12007731","since":"1973-02-28"} -->

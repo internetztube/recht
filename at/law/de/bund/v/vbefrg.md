@@ -57,28 +57,32 @@ language_status: "official"
 § 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Kreiswahlbehörden und die Hauptwahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1971, BGBl. Nr. 391/1970, in der jeweils geltenden Fassung jeweils im Amt sind. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der Nationalrats-Wahlordnung 1971 anzuwenden.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12012796","since":"1989-07-01"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12013143","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 5. (1) Stimmberechtigt ist, wer am Stichtag das Wahlrecht zum Nationalrat besitzt.
-(2) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten nur einmal eingetragen sein.
-(3) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechtes mittels Stimmkarte sind im übrigen die Bestimmungen der §§ 39 bis 41, des § 42 Abs. 1, 2 und 4 und des § 43 der Nationalrats-Wahlordnung 1971 sinngemäß mit der Maßgabe anzuwenden, daß die Stimmkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind.
+§ 5. (Verfassungsbestimmung) Stimmberechtigt ist, wer am Stichtag das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes einen ordentlichen Wohnsitz hat.
+
+## Art. 1 § 5a
+<!-- {"label":"Art. 1 § 5a","id":"NOR12013144","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
+
+§ 5a. (1) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten nur einmal eingetragen sein.
+(2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechtes mittels Stimmkarte sind im übrigen die Bestimmungen der §§ 39 bis 41, des § 42 Abs. 1, 2 und 4 und des § 43 der Nationalrats-Wahlordnung 1971 sinngemäß mit den Maßgaben anzuwenden, daß eine Stimmenabgabe im Ausland nicht erfolgen kann und die Stimmkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12012797","since":"1989-07-01"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR12013145","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
 § 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) (Anm.: Anlage nicht darstellbar) herzustellen. Werden die Stimmlisten automationsunterstützt hergestellt, sind die Angaben der Anlage 1 zu berücksichtigen.
 (2) Zunächst ist über allfällige nach den Bestimmungen des Wählerevidenzgesetzes 1973, BGBl. Nr. 601, in der Fassung des Bundesgesetzes BGBl. Nr. 427/1985 am Stichtag (§ 2 Abs. 2) anhängige Einsprüche und Berufungen unter Beobachtung der in den §§ 32 bis 35 der Nationalrats-Wahlordnung 1971 für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag eingelangte Einsprüche sind nicht mehr zu berücksichtigen.
 (3) In die Stimmliste sind sodann die Daten aller Personen aufzunehmen,
-- a) die am Stichtag in der Wählerevidenz der Gemeinde als wahl- und stimmberechtigt eingetragen waren;
+- a) die am Stichtag in der Wählerevidenz der Gemeinde als wahl- und stimmberechtigt eingetragen waren und dort ihren ordentlichen Wohnsitz haben;
 - b) die am Stichtag das 19. Lebensjahr vollendet haben, die österreichische Staatsbürgerschaft besitzen, in der Gemeinde ihren ordentlichen Wohnsitz haben und vom Wahlrecht nicht ausgeschlossen sind. Bei Vorliegen mehrerer ordentlicher Wohnsitze sind diese Personen in die Stimmliste der Gemeinde einzutragen, in der sie am Stichtag tatsächlich gewohnt haben. Kommt ein solcher Wohnsitz nicht in Betracht, so hat die Eintragung in die Stimmliste der Gemeinde zu erfolgen, in der der Stimmberechtigte vor dem Stichtag zuletzt gewohnt hat;
 - c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs- (Berufungs)verfahrens festgestellt wurde.
 (4) Die Stimmlisten müssen spätestens am 21. Tag nach dem Stichtag fertiggestellt sein.
 (5) In Gemeinden mit mehr als 1 000 Einwohnern sind den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen. Die Ausfolgung hat spätestens am Tag vor der Volksbefragung zu erfolgen. Die Weitergabe dieser Daten an Dritte ist untersagt.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12012798","since":"1989-07-01"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR12013146","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 8. Für das Befragungsverfahren, das nach den in der Nationalrats-Wahlordnung 1971 vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 55 bis 69, des § 70 Abs. 1 erster und zweiter Satz, Abs. 2, erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74 a der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten, Ausübung der Wahl durch bettlägerige Wahlkartenwähler) sinngemäß anzuwenden, der § 63 jedoch mit der Maßgabe, daß Befragungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können und daß auch Stimmberechtigte, die ihre Stimme auf Grund von Stimmkarten abgeben, vom Wahlleiter neben dem Stimmkuvert einen amtlichen Stimmzettel erhalten.
+§ 8. Für das Befragungsverfahren, das nach den in der Nationalrats-Wahlordnung 1971 vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 55 bis 62 und 63 bis 69, des § 70 Abs. 1 erster und zweiter Satz, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74a der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten, Ausübung der Wahl durch bettlägerige Wahlkartenwähler) sinngemäß anzuwenden, der § 63 jedoch mit der Maßgabe, daß Befragungszeugen vor jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können und daß auch Stimmberechtigte, die ihre Stimme auf Grund von Stimmkarten abgeben, vom Wahlleiter neben dem Stimmkuvert einen amtlichen Stimmzettel erhalten.
 
 ## Art. 1 § 9
 <!-- {"label":"Art. 1 § 9","id":"NOR12012799","since":"1989-07-01"} -->
@@ -104,9 +108,9 @@ language_status: "official"
 (4) Sonstige, nichtamtliche Stimmzettel, die sich neben einem gültig ausgefüllten amtlichen Stimmzettel im Stimmkuvert befinden, beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12012803","since":"1989-07-01"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR12013147","since":"1990-03-15","amended_by":"BGBl. Nr. 148/1990"} -->
 
-§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit im § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 88, des § 89 Abs. 1, des § 90 Abs. 1, 3 und 4, des § 93 Abs. 1 erster Satz und Abs. 2, des § 95 Abs. 1, des § 96 Abs. 1, des § 98 Abs. 1 bis 4, des § 99 und des § 100 Abs. 2 der Nationalrats-Wahlordnung 1971 sinngemäß mit der Maßgabe anzuwenden, daß von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
+§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 88, des § 89 Abs. 1, des § 90 Abs. 1, 3 und 4, des § 93 Abs. 1 erster Satz und Abs. 2, des § 95 Abs. 1, des § 96 Abs. 1, des § 98 Abs. 1 bis 4, des § 99 und des § 100 Abs. 2 der Nationalrats-Wahlordnung 1971 sinngemäß mit den Maßgaben anzuwenden, daß eine Stimmenabgabe im Ausland nicht erfolgen kann und von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
 (2) Werden an einem Volksbefragungstag zwei oder mehrere Volksbefragungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksbefragung statt. In diesem Falle sind die nach der Nationalrats-Wahlordnung 1971 vorgeschriebenen Niederschriften so zu gestalten, daß die Ergebnisse der einzelnen Volksbefragungen getrennt in der Niederschrift beurkundet werden.
 
 ## Art. 1 § 14
