@@ -566,11 +566,11 @@ Artikel 76. (1) Die Mitglieder der Bundesregierung (Artikel 69 und 71) sind dem 
 (2) Zu einem Beschluß, mit dem eine Anklage gemäß Artikel 142 erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder.
 
 ## Art. 77
-<!-- {"label":"Art. 77","id":"NOR12002751","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 77","id":"NOR12005888","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
 
 Artikel 77. (1) Zur Besorgung der Geschäfte der Bundesverwaltung sind die Bundesministerien und die ihnen unterstellten Ämter berufen.
 (2) Die Zahl der Bundesministerien, ihr Wirkungsbereich und ihre Einrichtung werden durch Bundesgesetz bestimmt.
-(3) Mit der Leitung des Bundeskanzleramtes ist der Bundeskanzler, mit der Leitung der anderen Bundesministerien je ein Bundesminister betraut. Der Bundespräsident kann die sachliche Leitung bestimmter zum Wirkungsbereich des Bundeskanzleramtes gehörender Angelegenheiten unbeschadet des Fortbestandes ihrer Zugehörigkeit zum Bundeskanzleramt eigenen Bundesministern übertragen; solche Bundesminister haben bezüglich der betreffenden Angelegenheiten die Stellung eines zuständigen Bundesministers.
+(3) Mit der Leitung des Bundeskanzleramtes ist der Bundeskanzler, mit der Leitung der anderen Bundesministerien je ein Bundesminister betraut. Der Bundespräsident kann die sachliche Leitung bestimmter, zum Wirkungsbereich des Bundeskanzleramtes gehörender Angelegenheiten, und zwar auch einschließlich der Aufgaben der Personalverwaltung und der Organisation, unbeschadet des Fortbestandes ihrer Zugehörigkeit zum Bundeskanzleramt eigenen Bundesministern übertragen; solche Bundesminister haben bezüglich der betreffenden Angelegenheiten die Stellung eines zuständigen Bundesministers.
 (4) Der Bundeskanzler und die übrigen Bundesminister können ausnahmsweise auch mit der Leitung eines zweiten Bundesministeriums betraut werden.
 
 ## Art. 78
@@ -874,19 +874,19 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 (3) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich aus ihnen eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
 
 ## Art. 122
-<!-- {"label":"Art. 122","id":"NOR12003718","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 122","id":"NOR12005892","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
 
 Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
-(3) Der Rechnungshof besteht aus einem Präsidenten, einem Vizepräsidenten und den sonst erforderlichen Beamten und Hilfskräften.
-(4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat gewählt. Er leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung.
-(5) Der Präsident des Rechnungshofes darf keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
+(3) Der Rechnungshof besteht aus einem Präsidenten, einem Vizepräsidenten und den erforderlichen Beamten und Hilfskräften.
+(4) Der Präsident und der Vizepräsident des Rechnungshofes werden auf Vorschlag des Hauptausschusses vom Nationalrat gewählt. Sie leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
+(5) Der Präsident und der Vizepräsident des Rechnungshofes dürfen keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
-<!-- {"label":"Art. 123","id":"NOR12003719","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 123","id":"NOR12005893","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
 
 Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwortlichkeit den Mitgliedern der Bundesregierung oder den Mitgliedern der in Betracht kommenden Landesregierung gleichgestellt, je nachdem der Rechnungshof als Organ des Nationalrates oder eines Landtages tätig ist.
-(2) Er kann durch Beschluß des Nationalrates abberufen werden.
+(2) Der Präsident und der Vizepräsident des Rechnungshofes können durch Beschluß des Nationalrates abberufen werden.
 
 ## Art. 124
 <!-- {"label":"Art. 124","id":"NOR12003720","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
@@ -895,9 +895,9 @@ Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinde
 (2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Artikels 123, Absatz 1.
 
 ## Art. 125
-<!-- {"label":"Art. 125","id":"NOR12003721","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 125","id":"NOR12005894","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
 
-Artikel 125. (1) Den Vizepräsidenten sowie die übrigen Beamten des Rechnungshofes ernennt auf Vorschlag und unter Gegenzeichnung des Präsidenten des Rechnungshofes der Bundespräsident; das gleiche gilt für die Verleihung der Amtstitel. Doch kann der Bundespräsident den Präsidenten des Rechnungshofes ermächtigen, Beamte bestimmter Kategorien zu ernennen.
+Artikel 125. (1) Die Beamten des Rechnungshofes ernennt auf Vorschlag und unter Gegenzeichnung des Präsidenten des Rechnungshofes der Bundespräsident; das gleiche gilt für die Verleihung der Amtstitel. Doch kann der Bundespräsident den Präsidenten des Rechnungshofes ermächtigen, Beamte bestimmter Kategorien zu ernennen.
 (2) Die Hilfskräfte ernennt der Präsident des Rechnungshofes.
 
 ## Art. 126
