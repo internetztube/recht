@@ -32,6 +32,19 @@ Ersatz zu Unrecht empfangener Leistungen
 (4) Soweit die Ersatzforderung des Bundes durch Abzug hereinzubringen ist, geht sie den Forderungen anderer Personen vor.
 (5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12095817","since":"1969-09-01","amended_by":"BGBl. Nr. 198/1969"} -->
+
+Besoldung der im Ausland verwendeten Beamten
+§ 21. (1) Dem Beamten, der seinen Dienstort in einem Gebiet hat, in dem die österreichische Währung nicht gesetzliches Zahlungsmittel ist, und der dort wohnen muß, gebührt
+- a) zum Monatsbezug und zur Sonderzahlung eine Kaufkraft-Ausgleichszulage, wenn die Kaufkraft des Schillings in diesem Gebiet geringer ist als im Währungsgebiet des Schillings,
+- b) zum Monatsbezug eine Auslandsverwendungszulage, wenn ihm die Verwendung im Ausland besondere Kosten verursacht.
+(2) Die Kaufkraft-Ausgleichszulage bemißt sich nach dem Verhältnis der Kaufkraft des Schillings innerhalb seines Währungsgebietes zur Kaufkraft des Schillings im Gebiet des ausländischen Dienstortes des Beamten.
+(3) Bei der Bemessung der Auslandsverwendungszulage ist auf die dienstrechtliche Stellung und die dienstliche Verwendung des Beamten, auf seine Familienverhältnisse, auf die Kosten der Erziehung und Ausbildung seiner Kinder sowie auf die besonderen Lebensverhältnisse im ausländischen Dienst- und Wohnort billige Rücksicht zu nehmen. Nähere Bestimmungen können durch Verordnung der Bundesregierung getroffen werden.
+(4) Die Bemessung der Kaufkraft-Ausgleichszulage und der Auslandsverwendungszulage obliegt dem zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen.
+(5) Die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage gelten als Aufwandsentschädigung.
+(6) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen ganz oder teilweise in einer ausländischen Währung ausgezahlt werden. Aus denselben Gründen können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen bis zu drei Monaten im voraus ausgezahlt werden.
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12094258","since":"1956-02-01"} -->
 
