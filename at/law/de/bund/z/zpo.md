@@ -421,6 +421,13 @@ Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselb
 (4) Die zur Rechtfertigung des Antrages angeführten Umstände sind dem Gerichte auf Verlangen glaubhaft zu machen. Mangels hinreichender Begründung ist der Antrag zu verwerfen.
 (5) Bei Verlängerung der Frist ist stets zugleich der Tag zu bestimmen, an welchem die verlängerte Frist endet.
 
+## § 129
+<!-- {"label":"§ 129","id":"NOR12020262","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**§. 129.**
+(1) Alle Fristen können durch Vereinbarung der Parteien abgekürzt werden. Die Vereinbarung muss, um für das Gericht wirksam zu sein, urkundlich nachgewiesen werden.
+(2) Das Gericht kann richterliche und gesetzliche Fristen auf Antrag nur einer der Parteien abkürzen, wenn Umstände glaubhaft gemacht werden, welche eine solche Abkürzung zur Abwendung drohender erheblicher Nachtheile geboten erscheinen lassen und wenn zugleich der Partei, für deren Handeln die Frist bestimmt ist, die Vornahme der bezüglichen Processhandlung während der abgekürzten Frist ohne Schwierigkeit möglich ist.
+
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12020263","since":"1898-01-01"} -->
 
@@ -639,6 +646,12 @@ Die Parteien können vereinbaren, dass das Verfahren ruhen solle; eine solche Ve
 
 **§.169.**
 Das Ruhen des Verfahrens dauert so lange, bis von einer der Parteien die Anberaumung einer Tagsatzung zur mündlichen Verhandlung oder, wenn das Verfahren während des Laufes einer Frist zur Vornahme einer Processhandlung eingestellt wurde, die neuerliche Bestimmung einer Frist für diese Processhandlung beantragt wird. Geschieht dies vor Ablauf der dreimonatigen Frist (§. 168) oder der zwischen den Parteien für das Ruhen des Verfahrens vereinbarten Zeit, so hat das Gericht den bezüglichen Antrag von amtswegen oder auf Begehren des Gegners ohne Verhandlung zurückzuweisen oder die Unwirksamkeit der etwa verfolgten Anberaumung einer Tagsatzung oder Fristbestimmung auszusprechen.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR12020303","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**§. 170.**
+Wenn bei einer zur mündlichen Verhandlung anberaumten Tagsatzung keine der Parteien erscheint, hat dies, soweit nicht solches Ausbleiben nach den Bestimmungen dieses Gesetzes ohne Einfluss auf den Fortgang des Processes ist, das Ruhen des Verfahrens zur Folge. Die Wiedereinsetzung in den vorigen Stand ist nicht ausgeschlossen.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR12020304","since":"1898-01-01"} -->
@@ -1708,6 +1721,15 @@ Welchen Einfluss es auf die Herstellung des Beweises habe, wenn die Partei ohne 
 **§. 383.**
 Wenn eine Partei eine Erklärung abgegeben hat, in welcher sie sich erbietet, die zu beweisenden Umstände im Processe eidlich zu bestätigen, die eidliche Abhörung dieser Partei jedoch wegen ihres früheren Todes nicht stattfinden kann, so hat das Gericht die Erklärung nach §. 272 zu würdigen.
 
+## § 386
+<!-- {"label":"§ 386","id":"NOR12020522","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**§. 386.**
+(1) Über den Antrag ist ohne vorhergehende mündliche Verhandlung durch Beschluss zu entscheiden. Vor der Entscheidung ist jedoch, sofern nicht Gefahr am Verzuge ist, der Gegner zu vernehmen, falls derselbe bekannt und seine Zustimmung nicht bereits nachgewiesen ist. Der antragstellenden Partei kann vor der Entscheidung aufgetragen werden, die Umstände glaubhaft zu machen, welche die Sicherung des Beweises nothwendig machen.
+(2) Zur Entscheidung ist bei Gerichtshöfen der Vorsteher des Gerichtshofes oder der Vorsitzende des Senates berufen, welchem die Rechtssache zugewiesen ist. Er fällt die Entscheidung als Einzelrichter.
+(3) In dem dem Antrage stattgebenden Beschlusse hat das Gericht die Thatsachen, über welche die Beweisaufnahme erfolgen soll, sowie die Beweismittel unter Benennung der zu vernehmenden Zeugen und unter Bestellung der Sachverständigen zu bezeichnen. Zugleich sind die zum Vollzuge der Beweisaufnahme nöthigen Anordnungen zu treffen. Für den unbekannten Gegner kann das Gericht zur Wahrnehmung seiner Rechte bei der Beweisaufnahme einen Curator bestellen.
+(4) Der Beschluss, welcher dem Antrage stattgibt, kann durch ein Rechtsmittel nicht angefochten werden.
+
 ## § 387
 <!-- {"label":"§ 387","id":"NOR12020523","since":"1898-01-01"} -->
 
@@ -1742,6 +1764,15 @@ Wenn eine Partei eine Erklärung abgegeben hat, in welcher sie sich erbietet, di
 **§. 390.**
 (1) Wenn der Rechtsstreit nach den Ergebnissen der durchgeführten Verhandlung und der stattgefundenen Beweisaufnahme zur Endentscheidung reif ist, hat das Gericht diese Entscheidung durch Urtheil zu fällen (Endurtheil).
 (2) Dasselbe gilt, wenn von mehreren zum Zwecke gleichzeitiger Verhandlung verbundenen Processen nur einer zur Endentscheidung reif ist.
+
+## § 391
+<!-- {"label":"§ 391","id":"NOR12020527","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**Theilurtheil.**
+**§. 391.**
+(1) Sind einzelne von mehreren in derselben Klage geltend gemachten Ansprüchen oder ist ein Teil eines Anspruches durch ausdrückliche Anerkennung von Seiten des Beklagten außer Streit gestellt oder zur Endentscheidung reif, so kann das Gericht in Ansehung dieses Anspruches oder des Teiles sofort zum Schluß der Verhandlung und zur Urteilsfällung schreiten (Teilurteil).
+(2) Ein Theilurteil kann auch erlassen werden, wenn bei erhobener Widerklage nur die Klage oder Widerklage zur Endentscheidung reif ist.
+(3) Hat der Beklagte mittels Einrede eine Gegenforderung geltend gemacht, welche mit der in der Klage geltend gemachten Forderung nicht im rechtlichen Zusammenhange steht, so kann, wenn nur die Verhandlung über den Klagsanspruch zur Entscheidung reif ist, über denselben durch Theilurtheil erkannt werden. Die Verhandlung über die Gegenforderung ist ohne Unterbrechung fortzusetzen.
 
 ## § 392
 <!-- {"label":"§ 392","id":"NOR12020528","since":"1898-01-01"} -->
@@ -1798,6 +1829,17 @@ Die Bestimmungen der §§. 396 bis 399 sind auch dann anzuwenden, wenn eine der 
 **§. 401.**
 (1) Der Umstand, dass die Tagsatzung von einer Partei versäumt wird, ändert nichts an der Anwendung der Bestimmungen, welche festsetzen, was das Gericht von amtswegen zu berücksichtigen hat, und enthebt auch den Gegner nicht der Verpflichtung, diejenigen Nachweisungen zu liefern, welche in Betreff der von amtswegen zu berücksichtigenden Umstände erforderlich sind.
 (2) Desgleichen steht die Säumnis einer Partei der Aufnahme von Beweisen vor dem erkennenden Gerichte, sowie dem Vortrage der Ergebnisse einer nicht vor dem erkennenden Gerichte erfolgten Beweisaufnahme nicht entgegen.
+
+## § 402
+<!-- {"label":"§ 402","id":"NOR12020539","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+§. 402.
+(1) Der Antrag, wegen Säumnis einer Partei das Urtheil zu fällen (§§. 396, 398, 399), ist zurückzuweisen:
+- 1. wenn der Nachweis fehlt, daß die nicht erschienene Partei zur Tagsatzung ordnungsmäßig geladen wurde. Der Richter kann sich jedoch auf Antrag der erschienenen Partei die Urteilsfällung bis zu einem von ihm zu bestimmenden Tage vorbehalten und die Verhandlung schließen. Ergibt sich aus dem innerhalb der bestimmten Frist einlangenden Zustellungsscheine oder aus den Erhebungen über die Zustellung, daß die Ladung der säumigen Partei so rechtzeitig zugestellt wurde, daß sie zur Verhandlung erscheinen konnte, so ist binnen acht Tagen nach Einlangen des Zustellungsscheines oder nach Abschluß der Erhebungen über die Zustellung das Versäumungsurteil zu fällen.
+- 2. wenn es bei Gericht offenkundig ist, dass die nicht erschienene Partei durch Naturereignisse oder andere unabwendbare Zufälle am Erscheinen gehindert ist;
+- 3. wenn die erschienene Partei die wegen eines von amtswegen zu berücksichtigenden Umstandes vom Gerichte geforderte Nachweisung bei der Tagsatzung nicht zu beschaffen vermag.
+(2) Der Antrag, gegen Streitgenossen wegen Säumnis das Urtheil zu fällen, ist bei dem Vorhandensein einer nach §. 14 zu beurtheilenden Streitgenossenschaft zurückzuweisen, wenn auch nur betreffs eines der Streitgenossen der Nachweis der Ladung fehlt oder eines der in Z. 2 angeführten Hindernisse obwaltet.
+(3) Wenn dem Antrage, wegen Säumnis einer Partei das Urtheil zu fällen, nicht stattgegeben wird, ist die Tagsatzung von amtswegen auf angemessene Zeit zu erstrecken und auch die säumige Partei zur neuen Tagsatzung wieder zu laden.
 
 ## § 403
 <!-- {"label":"§ 403","id":"NOR12020540","since":"1898-01-01"} -->
@@ -1905,6 +1947,13 @@ In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigu
 **§. 431.**
 (1) Auf das Verfahren vor den Bezirksgerichten finden, sofern nichts anderes bestimmt ist, die Vorschriften über das Verfahren vor den Gerichtshöfen erster Instanz Anwendung.
 (2) Die durch die Vorschriften des zweiten Theiles für den Senat oder dessen Vorsitzenden begründeten Befugnisse und Obliegenheiten sind im Verfahren vor Bezirksgerichten durch den Einzelrichter auszuüben.
+
+## § 433
+<!-- {"label":"§ 433","id":"NOR12020571","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**§. 433.**
+(1) Wer eine Klage zu erheben beabsichtigt, ist berechtigt, vor deren Einbringung bei dem Bezirksgerichte des Wohnsitzes des Gegners dessen Ladung zum Zwecke des Vergleichsversuches zu beantragen. An Orten, an welchen mehrere Bezirksgerichte bestehen, kann eine solche Ladung außerdem an alle Personen ergehen, die an diesem Orte, wenngleich außerhalb des Sprengels des zuständigen Bezirksgerichtes, ihren Wohnsitz haben.
+(2) Gegen die Entscheidung über einen solchen Antrag ist ein Rechtsmittel nicht zulässig.
 
 ## § 436
 <!-- {"label":"§ 436","id":"NOR12020574","since":"1898-01-01"} -->
@@ -2220,6 +2269,16 @@ In einer zur Geltendmachung einer Forderung an Geld oder anderen vertretbaren Sa
 
 §. 551.
 Wird in einer schriftlich angebrachten Klage die Erlassung des Zahlungsauftrages gegen mehrere Beklagte beantragt, so kann diesem Antrage nur in Ansehung derjenigen Beklagten Folge gegeben werden, für welche mit Abschriften aller Beilagen versehene Exemplare der Klageschrift vorgelegt werden. Hiebei ist die Reihenfolge maßgebend, in welcher die Beklagten in der Klage genannt sind.
+
+## § 552
+<!-- {"label":"§ 552","id":"NOR12020698","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+§. 552.
+(1) Gegen die Erlassung des Zahlungsauftrages ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsauftrage enthaltene Entscheidung über die Kosten mittels Recurs angefochten werden.
+(2) Die Einwendungen gegen den Zahlungsauftrag sind innerhalb der im Zahlungsauftrage bezeichneten Frist bei dem Gerichte anzubringen, welches den Auftrag erlassen hat. Verspätet angebrachte Einwendungen sind ohne Verhandlung zurückzuweisen.
+(3) Über rechtzeitig überreichte Einwendungen ist ohne neuerlichen Antrag des Klägers auf thunlichst kurze Zeit eine Tagsatzung zur mündlichen Streitverhandlung anzuberaumen.
+(4) Die Klage kann ohne Zustimmung des Beklagten nur bis zur Erhebung der Einwendungen gegen den Zahlungsauftrag, wenn aber der Kläger zugleich auf den Anspruch verzichtet, noch bis zum Schlusse der mündlichen Streitverhandlung zurückgenommen werden (§ 237).
+(5) Auf die Zurücknahme der Einwendungen finden die Vorschriften über die Zurücknahme der Berufung (§ 484) entsprechende Anwendung.
 
 ## § 553
 <!-- {"label":"§ 553","id":"NOR12020699","since":"1898-01-01"} -->

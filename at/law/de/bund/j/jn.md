@@ -69,6 +69,14 @@ Die zur Führung der Protokolle bei Verhandlungen und anderen gerichtlichen Amts
 (1) Zur Vornahme von Executionshandlungen können bei einzelnen Gerichten nach Maßgabe des Bedarfes besondere Vollstreckungsbeamte bestellt werden.
 (2) Bei den Gerichten, für welche solche Vollstreckungsbeamte nicht bestellt sind, erfolgt die Vornahme der den Vollstreckungsorganen zugewiesenen Executionshandlungen durch Gerichtsdiener oder andere durch das Gesetz hiezu berufene Organe.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12020794","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**§. 18.**
+(1) Zu Vorstehern und leitenden Beamten der Gerichtskanzlei, sowie zu Vollstreckungsbeamten können nur solche Personen bestellt werden, welche die Mittelschulstudien zurückgelegt und den Besitz der für ihre amtliche Thätigkeit erforderlichen besonderen Kenntnisse durch eine mit gutem Erfolge abgelegte Prüfung nachgewiesen haben. Die Vorschriften über die Gegenstände und die Einrichtung dieser Prüfung, sowie über die Zusammensetzung der Prüfungscommission sind im Verordnungswege zu erlassen. Diese Prüfung hat sich auch auf die zur Erfüllung des Amtes nothwendigen Rechtskenntnisse zu erstrecken.
+(2) Vollstreckungsbeamte haben eine Caution im Betrage ihres einjährigen Gehaltes nach den für Dienstcautionen bestehenden Vorschriften zu leisten.
+(3) Der Justizminister kann von dem Erordernisse (Anm.: richtig: Erfordernisse) der Zurücklegung der Mittelschulstudien aus wichtigen Gründen im einzelnen Falle Nachsicht erteilen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12020795","since":"1898-01-01"} -->
 
@@ -124,6 +132,14 @@ Jedes Gericht bleibt in Rechtssachen, welche rechtmäßigerweise bei demselben a
 **Delegation.**
 **§. 30.**
 Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung der Gerichtsbarkeit gehindert, so hat dasselbe diese Behinderung dem im Instanzenzuge übergeordneten Gerichte anzuzeigen. Dieses hat sodann ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache zu bestimmen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12020807","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+§. 31.
+(1) Auch kann aus Gründen der Zweckmäßigkeit auf Antrag einer Partei von dem Oberlandesgerichte, in dessen Sprengel das zuständige Gericht gelegen ist, an Stelle desselben ein anderes im Sprengel dieses Oberlandesgerichtes gelegenes Gericht gleicher Gattung zur Verhandlung und Entscheidung bestimmt werden. Die Abhandlung einer Verlassenschaft oder die Besorgung der vormundschafts- oder curatelsbehördlichen Geschäfte kann überdies unter der gleichen Voraussetzung auf Antrag einer Partei oder des bisher zuständigen Gerichtes an ein Gericht gleicher Gattung oder von einem Bezirksgericht an einen Gerichtshof erster Instanz oder von einem Gerichtshof erster Instanz an ein Bezirksgericht übertragen werden.
+(2) Delegirungen aus einem Oberlandesgerichtssprengel in einen anderen sind dem Obersten Gerichtshofe vorbehalten.
+(3) Ein Antrag auf Delegirung hat keine das Verfahren aufschiebende Wirkung. Die Entscheidung über denselben erfolgt ohne vorgängige mündliche Verhandlung. Vor der Entscheidung sind jedoch dem Gerichte, welches zur Verhandlung oder Entscheidung an sich zuständig wäre, sowie den Parteien unter Bestimmung einer Frist die zur Aufklärung nöthigen Äußerungen abzufordern.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12020811","since":"1898-01-01"} -->
@@ -280,6 +296,18 @@ Exterritoriale Personen.
 §. 85.
 Die Vorschriften über den ausschließlichen Gerichtsstand der gelegenen unbeweglichen Sache (§. 81), sowie über die in §§. 82 und 83 bezeichneten Gerichtsstände finden auch auf exterritoriale Personen und auf diejenigen Personen Anwendung, welche ihren Gerichtsstand vor dem Obersthofmarschallamte haben.
 
+## § 87a
+<!-- {"label":"§ 87a","id":"NOR12020874","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+Gerichtsstand für Warenforderungen der Kaufleute.
+§ 87a. Gegen Kaufleute können protokollierte Kaufleute wegen ihrer Forderungen aus einem im Kreise ihres Geschäftes erfolgten Verkaufe innerhalb zweier Jahre von der letzten Bestellung an gerechnet auch vor dem Gerichte des Ortes ihrer Niederlassung klagen, wenn sie die als Grundlage der Forderung dienende Bestellung und die tatsächliche Übernahme (Ablieferung) der Ware urkundlich nachweisen. Bei Geschäften, die auf Grund einer Bevollmächtigung abgeschlossen wurden, muß die Vollmacht des Bestellers urkundlich nachgewiesen werden.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12020875","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+§ 88. (1) Klagen auf Feststellung des Bestehens oder Nichtbestehens eines Vertrages, auf Erfüllung oder Aufhebung desselben sowie auf Entschädigung wegen Nichterfüllung oder wegen nicht gehöriger Erfüllung können bei dem Gerichte des Ortes erhoben werden, an welchem der Vertrag nach Übereinkunft der Parteien vom Beklagten zu erfüllen ist. Die Vereinbarung muß urkundlich nachgewiesen werden.
+(2) Unter Personen, welche ein Handelsgewerbe betreiben, wird der Gerichtsstand des Erfüllungsortes auch durch die Annahme einer zugleich mit der Ware oder schon vor ihrem Einlangen übersendeten Faktura begründet, welche mit dem Vermerke versehen ist, daß die Zahlung an einem bestimmten Orte zu leisten ist und daß an demselben Orte die Klagen aus dem Geschäfte angebracht werden können, es sei denn, daß dieser Vermerk oder die Faktura im allgemeinen als vertragswidrig beanständet oder die Faktura ohne Bemerkung zurückgestellt oder die fakturierte Sendung als nicht bestellt zurückgewiesen wird.
+
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12020876","since":"1898-01-01"} -->
 
@@ -298,6 +326,14 @@ Streitigkeiten aus der Schiffsmiete, aus dem Dienstverhältnisse der Schiffsmann
 **Gerichtsstand für Besitzstörungsstreitigkeiten,**
 **§. 92.**
 Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, sofern sie nicht eine unbewegliche Sache betreffen, bei dem Gerichte angebracht werden, in dessen Sprengel die Störung erfolgte.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12020882","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+
+**Gerichtsstand der Streitgenossenschaft.**
+**§. 93.**
+(1) Mehrere Personen, welche ihren allgemeinen Gerichtsstand vor verschiedenen Gerichten haben, können als Streitgenossen, sofern nicht für den Rechtsstreit ein gemeinschaftlicher besonderer Gerichtsstand begründet ist, vor jedem inländischen Gerichte geklagt werden, bei welchem einer der Streitgenossen oder, wenn sich unter ihnen Haupt- und Nebenverpflichtete befinden, einer der Hauptverpflichteten seinen allgemeinen Gerichtsstand hat, es sei denn, daß das Gericht auch durch Vereinbarung der Parteien nicht zuständig gemacht werden kann.
+(2) Aus einem Wechsel verpflichtete Personen können als Streitgenossen beim Gerichte des Zahlungsortes geklagt werden.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12020883","since":"1898-01-01"} -->
