@@ -88,6 +88,12 @@ language_status: "official"
 **Artikel I.**
 Die beiliegende Notariatsordnung hat mit Ablauf von drei Monaten vom Tage der Kundmachung, der Artikel VI dieses Einführungsgesetzes aber sofort mit der Kundmachung in Wirksamkeit zu treten.
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40015644","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**Artikel V.**
+Diejenigen, welche bei Beginn der Wirksamkeit dieses Gesetzes die Rechtsanwaltschaft bereits angetreten, sowie Notariatsprakticanten, welche in diesem Zeitpuncte bereits die Notariatsprüfung abgelegt haben, können auch nach Eintritt der Wirksamkeit dieses Gesetzes zu Notaren ernannt werden. Ebenso können Notariatsprakticanten, welche in diesem Zeitpuncte bereits zur Ablegung der Notariatsprüfung zugelassen werden dürfen, auch nach Beginn der Wirksamkeit dieser Notariatsordnung zu Notaren ernannt werden, soferne sie innerhalb dreier Jahre, vom Beginne der Wirksamkeit dieses Gesetzes, die Notariatsprüfung ablegen.
+
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40015645","since":"1871-09-14"} -->
 
