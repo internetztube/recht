@@ -95,10 +95,11 @@ language_status: "official"
 (2) Der Rechtspfleger hat gegen seine Entscheidungen erhobene Rechtsmittel, vorbehaltlich des § 11 Abs. 2, dem Richter ohne Aufschub mit allen für die Beurteilung des Rechtsmittels erforderlichen Akten und mit einem Vorlagebericht vorzulegen. Sind für die Entscheidung über das Rechtsmittel Zwischenerhebungen erforderlich, so hat sie der Rechtspfleger durchzuführen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12033904","since":"1986-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40047200","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Anfechtbarkeit der Entscheidungen des Rechtspflegers**
 § 11. (1) Die Entscheidungen des Rechtspflegers können wie die des Richters angefochten werden.
+(1a) Die in Verfahrensbestimmungen einem Richter eingeräumte Befugnis, einem Rechtsmittel gegen seine Entscheidung selbst stattzugeben, steht sinngemäß auch dem Rechtspfleger zu.
 (2) Über Rechtsbehelfe und nicht aufsteigende Rechtsmittel, mit Ausnahme der Vorstellung nach § 12, kann der Rechtspfleger entscheiden.
 (3) Anderen Rechtsmitteln kann der Richter stattgeben; in diesem Fall sind auf den Kostenersatz die für das Rechtsmittelverfahren geltenden Vorschriften anzuwenden.
 (4) Findet der Richter, daß dem Rechtsmittel nicht oder nur teilweise Folge zu geben wäre, so ist das Rechtsmittel dem Rechtsmittelgericht mit dem Vorlagebericht des Rechtspflegers vorzulegen. Soweit es der Richter für erforderlich erachtet, kann er den Vorlagebericht durch die Angabe der Gründe, weshalb er dem Rechtsmittel nicht stattgegeben hat, ergänzen.
@@ -187,45 +188,43 @@ language_status: "official"
 - 3. Entscheidungen, inwieweit für eine Forderung ein Stimmrecht zu gewähren ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40022117","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40047201","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 **Wirkungskreis in Verlassenschaftssachen**
-§ 18. (1) Der Wirkungskreis in Verlassenschaftssachen umfaßt die Geschäfte der Verlassenschaftsabhandlung.
+§ 18. (1) Der Wirkungskreis in Verlassenschaftssachen umfasst alle mit ihrer Führung zusammenhängenden Geschäfte.
 (2) Dem Richter bleiben vorbehalten:
 - 1. die Erledigung von Verlassenschaftssachen, wenn
-  - a) die Aktiven des Nachlasses voraussichtlich den Betrag von 100 000 Euro übersteigen,
-  - b) es sich um den Nachlaß eines protokollierten Einzelkaufmannes oder eines Geschäftsführers einer offenen Handelsgesellschaft oder einer Kommanditgesellschaft handelt,
+  - a) die Aktiven des Nachlasses voraussichtlich den Wert von 150 000 Euro übersteigen,
+  - b) es sich um den Nachlass eines protokollierten Einzelkaufmanns oder eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer eingetragenen Erwerbsgesellschaft handelt,
   - c) bei der Abhandlung besondere Erbteilungsvorschriften hinsichtlich bäuerlicher Liegenschaften anzuwenden sind,
-  - d) der Erblasser nicht österreichischer Staatsbürger war oder seinen gewöhnlichen Aufenthalt im Ausland hatte,
-  - e) eine Substitution angeordnet ist,
-  - f) im Zuge der Abhandlung das Erbrecht bestritten wird,
-  - g) die Absonderung der Verlassenschaft von dem Vermögen des Erben verlangt wird;
-- 2. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen.
+  - d) eine fideikommissarische Substitution angeordnet ist;
+- 2. die Entscheidung über
+  - a) die Absonderung der Verlassenschaft vom Vermögen des Erben,
+  - b) widersprechende Erbantrittserklärungen.
+(3) Die Ermittlung des Wertes nach Abs. 2 Z 1 lit. a hat nach § 167 AußStrG zu erfolgen. Wird eine Bewertung zum Verkehrswert (§ 167 Abs. 1 AußStrG) oder nach dem Liegenschaftsbewertungsgesetz (§ 167 Abs. 2 AußStrG) vorgenommen, ist der so ermittelte Wert zu Grunde zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40022118","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40047202","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-**Wirkungskreis in Pflegschaftssachen**
-§ 19. (1) Der Wirkungskreis in Pflegschaftssachen umfaßt:
-- 1. die Geschäfte in Pflegschaftssachen (einschließlich der Sachwalterschaftssachen);
-- 2. die Entscheidung über Anträge auf Bewilligung einer im § 17 Abs. 2 Z 1 genannten Exekution sowie der Exekution zur Sicherstellung nach § 372 EO durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung, auf Grund eines vom Pflegschaftsgericht
-geschaffenen Exekutionstitels über Unterhaltsbeiträge;
-- 3. die Entscheidung über die Bewilligung, Aufhebung oder Einschränkung einer einstweiligen Verfügung nach § 382a EO.
+**Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten**
+§ 19. (1) Der Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten umfasst:
+- 1. die Geschäfte in Pflegschaftsangelegenheiten;
+- 2. die Entscheidung über Anträge auf Bewilligung einer im § 17 Abs. 2 Z 1 genannten Exekution sowie der Exekution zur Sicherstellung nach § 372 EO durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung, auf Grund eines vom Pflegschaftsgericht geschaffenen Exekutionstitels über Unterhaltsbeiträge;
+- 3. die Entscheidung über die Bewilligung, Aufhebung oder Einschränkung einer einstweiligen Verfügung nach § 382a EO;
+- 4. Verfahren über den gesetzlichen Unterhaltsanspruch volljähriger Kinder.
 (2) Dem Richter bleiben vorbehalten:
-- 1. Verfahren zur Feststellung der Rechtsunwirksamkeit eines Vaterschaftsanerkenntnisses, zur Ehelicherklärung, zur Erklärung der Ehemündigkeit, zur Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, zur Genehmigung eines Pflegevertrages oder einer späteren Namensgebung, zur Bewilligung der Annahme an Kindesstatt sowie zum Widerruf der Bewilligung oder zur Aufhebung der Wahlkindschaft;
-- 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten - ausgenommen die Aufnahme von und die Entscheidung über Vereinbarungen über den persönlichen Verkehr eines Elternteiles (von Großeltern) mit seinem Kind (ihrem Enkelkind) und von Vereinbarungen der Eltern gemäß § 177 Abs. 1 ABGB - sowie die Verfahren zur Ersetzung von Einwilligungen und Zustimmungen;
-- 3. die Genehmigung von Vertretungshandlungen und Einwilligungen von gesetzlichen Vertretern, Sachwaltern und Kuratoren, ausgenommen die Ermächtigung zur Erhebung von Klagen auf Feststellung der Vaterschaft und von Klagen auf Leistung des Unterhalts sowie die Genehmigung von Unterhaltsvereinbarungen;
-- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der Wert des Vermögens 100 000 Euro übersteigt;
-- 5. die Entscheidungen über den Ersatz zu Unrecht geleisteten vorläufigen Unterhalts gemäß § 399b EO sowie über den Ersatz zu Unrecht gewährter Unterhaltsvorschüsse auf Antrag des Präsidenten des Oberlandesgerichtes und über die unmittelbare Rückzahlungspflicht an den Bund;
-- 6. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen;
-- 7. Verfahren zur Bestellung oder Enthebung
+- 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
+- 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten - ausgenommen die Aufnahme von und die Entscheidung über Vereinbarungen über den persönlichen Verkehr eines Elternteils (von Großeltern) mit seinem Kind (ihrem Enkelkind) und von Vereinbarungen der Eltern darüber, bei welchem Elternteil sich das Kind hauptsächlich aufhalten soll, oder über die Betrauung mit der Obsorge - sowie die Verfahren zur Ersetzung von Einwilligungen und Zustimmungen;
+- 3. die Genehmigung von Vertretungshandlungen oder Einwilligungserklärungen gesetzlicher Vertreter, ausgenommen die Genehmigung von Unterhaltsvereinbarungen;
+- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der in sinngemäßer Anwendung des § 18 Abs. 3 ermittelte Wert des Vermögens 100 000 Euro übersteigt;
+- 5. Verfahren zur Bestellung oder Enthebung
   - a) eines Sachwalters für behinderte Personen einschließlich der Beendigung, Einschränkung oder Erweiterung der Sachwalterschaft,
-  - b) eines Sachwalters für Ungeborene nach § 274 ABGB,
+  - b) eines Kurators für Ungeborene nach § 274 ABGB,
   - c) eines Kurators für Abwesende, wenn sie nicht österreichische Staatsbürger sind oder wenn Anhaltspunkte für deren Aufenthalt im Ausland gegeben sind, sowie für unbekannte Teilnehmer an einem Geschäft nach § 276 ABGB;
-- 8. alle nicht rein vermögensrechtlichen Entscheidungen über Personen,
+- 6. alle nicht rein vermögensrechtlichen Entscheidungen über Personen,
   - a) die nicht österreichische Staatsbürger sind oder die ihren gewöhnlichen Aufenthalt im Ausland haben,
-  - b) die im geschlossenen Bereich einer Krankenanstalt angehalten werden sollen oder angehalten werden;
-- 9. die Belehrung von Minderjährigen über das Unrecht strafbarer Handlungen und deren mögliche Folgen auf Grund von der Staatsanwaltschaft zurückgelegter und dem Pflegschaftsgericht übermittelter Anzeigen.
+  - b) die in einer Krankenanstalt untergebracht werden sollen oder untergebracht sind;
+- 7. die Belehrung von Minderjährigen über das Unrecht strafbarer Handlungen und deren mögliche Folgen auf Grund von durch die Staatsanwaltschaft zurückgelegten und dem Pflegschaftsgericht übermittelten Anzeigen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12033913","since":"1986-01-01"} -->
@@ -501,6 +500,14 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (7) Art. IV (RpflG) ist auf Verfahren anzuwenden, die nach dem 30. September 1997 eröffnet werden.
 (Anm.: Abs. 8 bis 13 betreffen andere Rechtsvorschriften)
 
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047203","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 11, 18 und 19, BGBl. Nr. 560/1985)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160362","since":"1998-01-01"} -->
 
@@ -515,6 +522,14 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (Anm.: Z 2 bis 7 betreffen andere Rechtsvorschriften)
 - 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
 (Anm.: Z 9 bis 20 betreffen andere Rechtsvorschriften)
+
+## Art. 32 § 13
+<!-- {"label":"Art. 32 § 13","id":"NOR40047204","since":"2005-01-01"} -->
+
+(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 11, 18 und 19, BGBl. Nr. 560/1985)
+§ 13. (1) § 11 RPflG in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Datum der angefochtenen Entscheidung nach dem 31. Dezember 2004 liegt.
+(2) § 18 RPflG in der Fassung dieses Bundesgesetzes ist auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden oder werden konnten.
+(3) § 19 RPflG in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Antrag, über den entschieden werden soll, nach dem 31. Dezember 2004 gestellt wird.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160266","since":"1992-03-01"} -->
