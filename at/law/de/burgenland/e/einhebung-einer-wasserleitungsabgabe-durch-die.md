@@ -55,25 +55,22 @@ In der Berechnungsfläche sind Nebenräume, die nicht unmittelbar der Erzeugung,
 (3) Miteigentümer von Baulichkeiten haften für die Entrichtung der Abgabe zur ungeteilten Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12000523","since":"1962-03-08"} -->
+<!-- {"label":"§ 6","id":"LBG40009514","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
 
-**VI. Abgabenbescheid**
 **§ 6**
-(1) Die Abgabe ist vom Bürgermeister mit einem Abgabenbescheid vorzuschreiben.
-(2) Der Abgabenbescheid hat unter anderem zu enthalten: Den Namen und die Anschrift des Abgabenpflichtigen, die gesetzlichen Bestimmungen und den Beschluß des Gemeinderates, auf den sich die Vorschreibung stützt, die Höhe der Abgabe, die Berechnungsgrundlagen, aus denen sich das Ausmaß der Agabe ergibt, die gewährten Teilzahlungen, die Zahlungsfrist, die nicht weniger als einen Monat betragen darf und die Rechtsmittelbelehrung.
+(Anm.: aufgehoben mit LGBl. Nr. 2/1963)
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12000524","since":"1962-03-08"} -->
+<!-- {"label":"§ 7","id":"LBG40009516","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
 
-**VII. Rechtsmittel**
 **§ 7**
-Über Berufungen gegen Bescheide des Bürgermeisters entscheidet die Landesregierung.
+(Anm.: aufgehoben mit LGBl. Nr. 2/1963)
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12000525","since":"1962-03-08"} -->
+<!-- {"label":"§ 8","id":"LBG40009518","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
 
 **§ 8**
-Die Eigentümer von Baulichkeiten und deren Bevollmächtigte sind verpflichtet, den mit amtlichen Ausweisen versehenen Beauftragten der Gemeinde alle zur Ermittlung der Abgabe erforderlichen Auskünfte zu erteilen und die etwa notwendigen Arbeiten zu dulden. Die mit der Kontrolle Beauftragten der Gemeinde sind verpflichtet, die ihnen bei ihrer amtlichen Tätigkeit zur Kenntnis gelangenden Betriebs- und Geschäftsverhältnisse geheimzuhalten.
+(Anm.: aufgehoben mit LGBl. Nr. 2/1963)
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40016113","since":"1962-03-08"} -->

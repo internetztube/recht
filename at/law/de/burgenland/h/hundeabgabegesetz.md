@@ -95,19 +95,10 @@ Der Hundeabgabe unterliegen nicht:
 (3) Hunde, die auf der Straße, in nicht abschließbaren Höfen oder anderen öffentlich zugänglichen Orten ohne giltige Hundemarke angetroffen werden, können durch Beauftragte der Gemeinde eingefangen werden. Meldet sich der Halter des Hundes auf öffentliche Bekanntmachung nicht innerhalb einer Woche, oder unterläßt er es, den Hund durch Zahlung einer vom Gemeinderat festzusetzenden Fanggebühr, einer Unkostenvergütung für die Aufbewahrung des Hundes und der etwa rückständigen Hundeabgaben auszulösen, so kann die Gemeinde über den Hund frei verfügen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12000353","since":"1950-06-21"} -->
+<!-- {"label":"§ 10","id":"LBG40010231","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
 
 **§ 10**
-**Abgabenbescheid**
-(1) Ein Abgabenbescheid wird nur erlassen, wenn die Abgabe nicht rechtzeitig oder nicht vollständig entrichtet oder ein Haftung nach § 4 Abs. (4), in Anspruch genommen oder wenn Säumniszuschlag und Mahngebühr vorgeschrieben wird.
-(2) Aus dem Abgabenbescheid muß ersichtlich sein, welche Behörde den Bescheid erlassen hat, er ist als Abgabenbescheid zu bezeichnen und hat zu enthalten: Den Grund der Erlassung und die Bestimmung des Gesetzes, auf die er sich stützt, Art und Höhe der Abgabe, des Säumniszuschlages, der Mahngebühr, den Zeitraum für den zu zahlenden ist, im Falle der Abweisung die Begründung, die Rechtsmittelbelehrung und den Tag der Ausfertigung. Er ist vom Bürgermeister oder seinem Beauftragten unter Beisetzung des Gemeindesiegels zu fertigen und dem Abgabenschuldner zu eigenen Handen zuzustellen.
-
-## § 11
-<!-- {"label":"§ 11","id":"LBG40010233","since":"1950-06-21"} -->
-
-**§ 11**
-**Rechtsmittel**
-Über angebrachte Berufungen und Beschwerden entscheidet die Landesregierung endgiltig.
+(Anm.: aufgehoben durch LGBl. Nr. 2/1963)
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40010235","since":"1950-06-21"} -->
