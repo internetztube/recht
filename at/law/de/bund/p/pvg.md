@@ -703,12 +703,6 @@ Schlußbestimmungen
 - 2. hinsichtlich der nicht von lit. a erfassten Bediensteten der Justizanstalten der nach § 13 Abs. 1 Z 2 lit. c in der bisherigen Fassung eingerichtete Zentralausschuss.
 Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachausschuss hat gegenüber dem Bundesministerium für Justiz ab 1. Jänner 2002 nur mehr die Personalvertretungsaufgaben für die Beamten der Bewährungshilfe wahrzunehmen.
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR40034318","since":"2002-08-14"} -->
-
-Übergangsbestimmung
-§ 46. § 24a ist auf Organisationsänderungen zwischen dem 1. Juli 2002 und dem Ablauf der zum Zeitpunkt des In-Kraft-Tretens dieser Bestimmung laufenden Funktionsperiode der davon betroffenen Personalvertretungsorgane nicht anzuwenden.
-
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161231","since":"1971-08-06"} -->
 
