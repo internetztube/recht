@@ -86,11 +86,46 @@ language_status: "official"
 **Meldungen der freiwillig Versicherten**
 § 17. Die gemäß den §§ 8 und 9 Weiterversicherten sowie die gemäß § 11 Selbstversicherten haben alle für die Versicherung bedeutsamen Änderungen dem Versicherungsträger binnen einem Monat zu melden.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR40006029","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Form der Meldungen; Meldebestätigungen**
+§ 19. (1) Die Meldungen gemäß § 16 sind mit den vom Versicherungsträger aufzulegenden Vordrucken zu erstatten; auch ohne Vordruck schriftlich oder mittels elektronischer Datenträger erstattete Meldungen gelten als ordnungsgemäß erstattet, wenn sie alle wesentlichen Angaben enthalten, die für die Durchführung der Versicherung notwendig sind.
+(2) Der Versicherungsträger hat das Einlangen der Meldung auf Verlangen des Meldepflichtigen zu bestätigen, wenn der Vordruck für die Meldebestätigung vom Meldepflichtigen ordnungsgemäß ausgefüllt und freigemacht vorgelegt wird.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40006032","since":"1979-01-01"} -->
 
 **Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
 § 21. Personen, die der ihnen auf Grund dieses Bundesgesetzes oder einer Bevollmächtigung gemäß § 16 Abs. 3 obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 6000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40006036","since":"1992-01-01"} -->
+
+**Zusatzbeitrag in der Krankenversicherung**
+§ 24a. (1) Die in der Krankenversicherung Pflichtversicherten haben für die Dauer der Beitragspflicht (§ 32) einen Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der Beitragsgrundlage zu leisten. § 24 Abs. 3 gilt entsprechend.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR40006037","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
+§ 24b. Der Versicherungsträger hat die in einem Vorschreibungszeitraum bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des zweiten auf das Ende des Vorschreibungszeitraumes folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40006040","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Beiträge zur Weiterversicherung in der Krankenversicherung**
+§ 27. (1) Beitragsgrundlage für Weiterversicherte in der Krankenversicherung ist die Höchstbeitragsgrundlage (§ 23 Abs. 9).
+(2) Die Weiterversicherung ist
+- 1. auf Antrag des Versicherten,
+- 2. in den Fällen, in denen das auf Scheidung lautende Urteil den Ausspruch im Sinne des § 61 Abs. 3 Ehegesetz enthält, auch auf Antrag des Ehegatten, der die Ehescheidungsklage eingebracht hat,
+soweit dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in den Fällen der Z. 2 nach den wirtschaftlichen Verhältnissen des Ehegatten, der die Ehescheidungsklage eingebracht hat, gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter dem Dreißigfachen des gemäß § 76a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes geltenden Mindestbetrages zuzulassen. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Weiterversicherung oder innerhalb der sechsmonatigen Frist des § 8 Abs. 2 bzw. Abs. 3 bzw. Abs. 5 gestellt wird, ab dem Beginn der Weiterversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der nach Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+(3) Bei Prüfung der wirtschaftlichen Verhältnisse gemäß Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten, auch geschiedenen Ehegatten, gegenüber dem Versicherten zu berücksichtigen. Als monatliche Unterhaltsverpflichtungen gelten, gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, während des Bestandes der Ehe 25 vH, nach Scheidung der Ehe 12,5 vH des nachgewiesenen monatlichen Nettoeinkommens des Unterhaltspflichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
+- a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
+- b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der monatlichen Höchstbeitragsgrundlage gemäß § 23 Abs. 9 lit. a beträgt.
+Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
+(4) Die Weiterversicherten haben einen Beitrag (Zusatzbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatzbeitragssatz) zu bemessen ist. Die §§ 24 und 24a sind entsprechend anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40006042","since":"1988-07-01","amended_by":"BGBl. Nr. 283/1988"} -->
@@ -161,6 +196,25 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 § 37. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von land- und forstwirtschaftlichen Betrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40006057","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Verjährung der Beiträge**
+§ 39. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt bei Beitragsschuldnern und Beitragsmithaftenden binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Pflichtversicherte die Erstattung einer Anmeldung bzw. Änderungsmeldung oder Angaben über die Grundlagen für die Berechnung der Beiträge unterlassen oder unrichtige Angaben über die Grundlagen für die Berechnung der Beiträge gemacht hat, die er bei gehöriger Sorgfalt als unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 113/1986)
+(3) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Konkursordnung und der Ausgleichsordnung.
+(4) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40006058","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Rückforderung ungebührlich entrichteter Beiträge**
+§ 40. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
+(2) Die Rückforderung von Beiträgen, durch welche eine Formalversicherung begründet wurde, sowie von Beiträgen zu einer Versicherung, aus welcher innerhalb des Zeitraumes, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung erbracht wurde, ist für den gesamten Zeitraum ausgeschlossen. Desgleichen ist die Rückforderung ausgeschlossen, wenn nach dem Zeitraum, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung zuerkannt worden ist und die Beiträge auf den Bestand oder das Ausmaß des Leistungsanspruches von Einfluß waren, es sei denn, der zur Leistungserbringung zuständige Versicherungsträger hatte die Möglichkeit, im Wege einer Wiederaufnahme des Verfahrens (§ 69 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172) neuerlich über den Leistungsanspruch zu entscheiden und konnte die zu Unrecht geleisteten Beträge mit Erfolg zur Gänze zurückfordern.
+(3) Wenn statt des Versicherungsträgers, an den die Beiträge zu Ungebühr entrichtet worden sind, ein anderer Versicherungsträger zur Leistungserbringung zuständig war und dem ersteren Versicherungsträger gegenüber dem letzteren ein Ersatzanspruch für zu Unrecht erbrachte Leistungen gemäß § 170 zusteht, hat der unzuständige Versicherungsträger die ungebührlich entrichteten Beiträge ohne Rücksicht auf die Verjährungsfrist (Abs. 1) für den gesamten Zeitraum, für den an den zuständigen Versicherungsträger nachträglich Beiträge zu entrichten sind, an den zuständigen Versicherungsträger zu überweisen. Dem unzuständigen Versicherungsträger hat jedoch jener Betrag zu verbleiben, der zur Deckung seiner Aufwendungen unter Berücksichtigung des Ersatzanspruches nach § 170 erforderlich ist. Der überwiesene Betrag ist auf die dem zuständigen Versicherungsträger geschuldeten Beiträge anzurechnen. Der zuständige Versicherungsträger hat einen hiedurch allenfalls entstehenden Überschuß an Beiträgen dem Beitragsschuldner gutzuschreiben bzw., falls dies nicht möglich ist, zu erstatten.
+(4) Abs. 2 gilt nicht für Beiträge, die zwar nicht zur Gänze ungebührlich, jedoch von einer zu hohen Beitragsgrundlage oder unter Anwendung eines zu hohen Beitragssatzes entrichtet worden sind, sofern innerhalb des in Betracht kommenden Zeitraumes nur solche Leistungen erbracht wurden, die auch dann, wenn die Beiträge in richtiger Höhe entrichtet worden wären, im gleichen Ausmaß gebührt hätten.
+(5) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Beitragsschuldner (§ 33 Abs. 2), in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 der Verlassenschaft zu.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40006059","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
 
@@ -212,6 +266,28 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 - 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
 (4) Zur Eintreibung der Forderung des Versicherungsträgers auf Grund der Rückforderungsbescheide ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 73 Abs. 1 bezeichneten Leistungen bezogen haben.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR40006095","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**ABSCHNITT II**
+**Leistungen der Krankenversicherung**
+**1. Unterabschnitt**
+**Allgemeine Bestimmungen**
+**Aufgaben**
+§ 74. (1) Die Krankenversicherung trifft Vorsorge
+- 1. für die Früherkennung von Krankheiten und die Erhaltung der Volksgesundheit;
+- 2. für die Versicherungsfälle der Krankheit und der Mutterschaft;
+- 3. für Zahnbehandlung und Zahnersatz sowie für die Hilfe bei körperlichen Gebrechen;
+- 4. für medizinische Maßnahmen der Rehabilitation;
+- 5. für die Gesundheitsförderung.
+(2) Überdies können aus Mitteln der Krankenversicherung
+- 1. Maßnahmen zur Festigung der Gesundheit (§ 100) und
+- 2. Maßnahmen zur Krankheitsverhütung (§ 101)
+gewährt werden.
+(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40006098","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
@@ -274,6 +350,38 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 **Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
 § 93a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Träger der Krankenversicherung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR40006123","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Hilfe bei körperlichen Gebrechen**
+§ 96. (1) Bei Verstümmelungen, Verunstaltungen und körperlichen Gebrechen, welche die Gesundheit, die Arbeitsfähigkeit oder die Fähigkeit, für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, wesentlich beeinträchtigen, kann die Satzung Zuschüsse für die Anschaffung der notwendigen Hilfsmittel sowie für deren Instandsetzung vorsehen, soweit nicht ein Anspruch aus der gesetzlichen Unfallversicherung, eine Leistungsverpflichtung im Rahmen der medizinischen Maßnahmen der Rehabilitation oder ein gleichartiger Anspruch nach dem Kriegsopferversorgungsgesetz 1957, nach dem Heeresversorgungsgesetz, nach dem Opferfürsorgegesetz, nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, nach dem Impfschadengesetz oder nach dem Strafvollzugsgesetz besteht. Bei der Festsetzung der Höhe der Zuschüsse ist auf § 87 Abs. 2, 4 und 5 sinngemäß mit der Maßgabe Bedacht zu nehmen, daß der durch die Satzung des Versicherungsträgers für den Kostenzuschuß festzusetzende Höchstbetrag bei Hilfsmitteln, die geeignet sind, die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen, und bei Krankenfahrstühlen höchstens das 25fache des Meßbetrages (§ 48 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes), gerundet auf volle Schilling, betragen darf. Die Krankenordnung kann eine Gebrauchsdauer für Hilfsmittel vorsehen. Als Hilfsmittel sind hiebei solche Gegenstände oder Vorrichtungen anzusehen, die geeignet sind,
+- a) die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen oder
+- b) die mit einer Verstümmelung, Verunstaltung oder einem Gebrechen verbundene körperliche oder psychische Beeinträchtigung zu mildern oder zu beseitigen.
+Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überdies, sofern dies notwendig und zweckmäßig ist, Krankenbehandlung und Anstaltspflege gewähren, soweit auf diese Leistungen nicht schon ein Anspruch aus dem Versicherungsfall der Krankheit besteht.
+(2) Bei der Festsetzung der Höhe der Zuschüsse nach Abs. 1 für ständig benötigte Hilfsmittel, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen, ist auf § 87 Abs. 3 sinngemäß Bedacht zu nehmen.
+(3) § 87 Abs. 8 gilt sinngemäß.
+(4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
+
+## § 96b
+<!-- {"label":"§ 96b","id":"NOR40006125","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Gesundheitsförderung**
+§ 96b. (1) Der Versicherungsträger als Krankenversicherungsträger hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können.
+(2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
+(3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR40006132","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Krankheitsverhütung**
+§ 101. (1) Zur Verhütung des Eintrittes und der Verbreitung von Krankheiten können als freiwillige Leistungen insbesondere gewährt werden:
+- 1. Gesundheitsfürsorge, wie Gesunden- und Schwangerenfürsorge; Säuglings- und Kinderfürsorge, Fürsorge für gesundheitsgefährdete Jugendliche;
+- 2. Maßnahmen zur Bekämpfung der Volkskrankheiten und der Zahnfäule;
+- 3. gesundheitliche Aufklärung der Versicherten und ihrer Angehörigen;
+- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+(2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
+(3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40006142","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
@@ -439,6 +547,12 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 **Jahresvoranschlag**
 § 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 206a
+<!-- {"label":"§ 206a","id":"NOR40006314","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+**Genehmigung der Beteiligung an fremden Einrichtungen**
+§ 206a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 13 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 216
 <!-- {"label":"§ 216","id":"NOR40006325","since":"1979-01-01"} -->
@@ -615,6 +729,11 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 
 **Aufhebung bisheriger Vorschriften**
 § 240. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Bauern-Pensionsversicherung und die Bauern-Krankenversicherung außer Kraft.
+
+## § 240a
+<!-- {"label":"§ 240a","id":"NOR40006355","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+
+§ 240a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR40006357","since":"1991-12-28","amended_by":"BGBl. Nr. 678/1991"} -->
