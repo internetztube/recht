@@ -491,10 +491,11 @@ IX. SCHLUSSBESTIMMUNGEN
 § 52. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12037501","since":"1994-04-01"} -->
+<!-- {"label":"§ 53","id":"NOR12040308","since":"1998-12-05","amended_by":"BGBl. I Nr. 175/1998"} -->
 
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1994 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem im Abs. 1 genannten Zeitpunkt in Kraft treten.
+(3) §§ 3, 4 Abs. 3, § 15a samt Überschrift, § 16 Abs. 2, §§ 16a, 16b und 17 Abs. 1, § 28 Abs. 1 Z 2 und 3, § 28 Abs. 3, § 33 Abs. 1 Z 5, § 38 Abs. 6 sowie §§ 52 und 52a in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1998 treten mit Beginn des zweiten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 175/1998 folgenden Monats in Kraft. Zugleich treten § 4 Abs. 3 und 5 sowie § 28 Abs. 1 Z 2 in der bisher geltenden Fassung außer Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12037502","since":"1994-04-01"} -->
