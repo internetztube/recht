@@ -249,11 +249,12 @@ vorsehen, bleiben unberührt.
 (8) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12076770","since":"1990-07-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12081165","since":"1993-05-27","amended_by":"BGBl. Nr. 335/1993"} -->
 
 **Artikel VI**
 **Inkrafttreten und Vollziehung**
-(1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
+(1) 1. Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
+2. § 16a in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 tritt mit 1. Juli 1993 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
