@@ -225,15 +225,6 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 (1) Dieses Gesetz tritt mit 1. Jänner 1992 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40002760","since":"2002-06-18"} -->
-
-**Artikel II**
-(1) Art. I Z 7 tritt hinsichtlich des § 8b mit 1. Jänner 2002 in Kraft.
-(2) Art. I Z 7 tritt hinsichtlich des § 8a mit 1. September 2002 in Kraft.
-(3) Im Übrigen tritt dieses Gesetz mit dem auf seine Verlautbarung folgenden Tag in Kraft.
-(4) Förderungswerber, die vor dem Inkrafttretenstermin gemäß Abs. 3 einen Familienzuschuss im Sinne des § 8 in der Fassung vor diesem Zeitpunkt bezogen haben, erhalten diesen für den festgelegten Zeitraum weiter.
-
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40002759","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
