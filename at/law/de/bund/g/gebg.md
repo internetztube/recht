@@ -20,13 +20,12 @@ language_status: "official"
 § 1. Den Gebühren im Sinne dieses Bundesgesetzes unterliegen Schriften und Amtshandlungen nach Maßgabe der Bestimmungen im II. Abschnitte sowie Rechtsgeschäfte nach Maßgabe der Bestimmungen im III. Abschnitte.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12042947","since":"1957-12-20"} -->
+<!-- {"label":"§ 2","id":"NOR12160459","since":"1968-02-01"} -->
 
-§ 2. Von der Entrichtung von Gebühren sind befreit:
-- 1. Der Bund, die von ihm betriebenen Unternehmungen sowie öffentlich-rechtliche Fonds, deren Abgänge er zu decken verpflichtet ist;
-- 2. die übrigen Gebietskörperschaften im Rahmen ihres öffentlich-rechtlichen Wirkungskreises;
-- 3. sonstige öffentlich-rechtliche Körperschaften, weiters alle Vereinigungen, die ausschließlich wissenschaftliche, Humanitäts- oder Wohltätigkeitszwecke verfolgen, hinsichtlich ihres Schriftenverkehres mit den öffentlichen Behörden und Ämtern;
-- 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
+**§ 2.**
+**(Anm.: aus BGBl. Nr. 44/1968, zu § 33 TP 1, BGBl. Nr. 267/1957)**
+(1) Die Bestimmungen des § 1 Z 1 (Anm.: Z 1 ist gegenstandslos.) und 2 sind auf alle Vorgänge anzuwenden, bei denen die Gebührenschuld nach dem 31. Jänner 1968 entsteht.
+(Anm.: Abs. 2 und 3 gegenstandslos).
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12042950","since":"1957-12-20"} -->
