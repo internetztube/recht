@@ -36,6 +36,14 @@ language_status: "official"
 § 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage zur Sicherung von Eigentum oder Vermögen verursacht wurden, ohne daß eine Gefahr bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizei- oder Gendarmeriedienststelle ausgestattet sind, sowie bei Telefonwählgeräten 2 500 S, bei sonstigen Anlagen 1 000 S.
 (2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizei- oder Gendarmeriedienststelle ausgestattet sind, sowie bei Telefonwählgeräten 1 500 S, sofern die Alarmanlage der nächsten Polizei- oder Gendarmeriedienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40006874","since":"2000-05-01","amended_by":"BGBl. II Nr. 114/2000"} -->
+
+§ 5. Der Pauschalsatz für die Durchführung einer Sicherheitsüberprüfung auf Ersuchen eines Unternehmens (§ 55a Abs. 2 Z 3 SPG) beträgt
+- 1. bei einer Sicherheitserklärung für den Zugang zu vertraulicher Information (§ 55 Abs. 3 Z 1 SPG) sowie bei einer Sicherheitserklärung einer Bezugsperson 3 400 Schilling;
+- 2. bei einer Sicherheitserklärung für den Zugang zu geheimer Information (§ 55 Abs. 3 Z 2 SPG) 6 800 Schilling;
+- 3. bei einer Sicherheitserklärung für den Zugang zu streng geheimer Information (§ 55 Abs. 3 Z 3 SPG) 10 200 Schilling.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40006873","since":"2000-04-21","amended_by":"BGBl. II Nr. 114/2000"} -->
 
