@@ -85,12 +85,12 @@ Landeswahlkreise, Stimmbezirke
 (3) Die Stimmbezirke der Regionalwahlkreise sind aus der Anlage 1 ersichtlich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12013901","since":"1993-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR12014974","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **Zahl der Mandate in den Wahlkreisen, Berechnung nach der jeweils letzten Volkszählung**
 § 4. (1) In jedem Wahlkreis gelangen so viele Nationalratsmandate zur Vergabe, wie die Berechnung gemäß den Abs. 2 bis 5 ergibt.
-(2) Die Zahl der Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung (Volkszählungsgesetz 1980, BGBl. Nr. 199) im Gebiet der Republik ihren ordentlichen Wohnsitz hatten, vermehrt um die Zahl der im Ausland lebenden Staatsbürger, die am Zähltag in der Wählerevidenz eingetragen waren, ist durch die Zahl 183 zu teilen. Dieser Quotient ist auf drei Dezimalstellen zu berechnen. Er bildet die Verhältniszahl.
-(3) Jedem Landeswahlkreis werden so viele Mandate zugewiesen, wie die Verhältniszahl (Abs. 2) in der Zahl der Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung im Landeswahlkreis ihren ordentlichen Wohnsitz hatten, vermehrt um die Zahl der im Ausland lebenden Staatsbürger, die am Zähltag in der Wählerevidenz im Bereich des Landeswahlkreises eingetragen waren, enthalten ist.
+(2) Die Zahl der Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung (Volkszählungsgesetz 1980, BGBl. Nr. 199) im Gebiet der Republik ihren Hauptwohnsitz hatten, vermehrt um die Zahl der im Ausland lebenden Staatsbürger, die am Zähltag in der Wählerevidenz eingetragen waren, ist durch die Zahl 183 zu teilen. Dieser Quotient ist auf drei Dezimalstellen zu berechnen. Er bildet die Verhältniszahl.
+(3) Jedem Landeswahlkreis werden so viele Mandate zugewiesen, wie die Verhältniszahl (Abs. 2) in der Zahl der Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung im Landeswahlkreis ihren Hauptwohnsitz hatten, vermehrt um die Zahl der im Ausland lebenden Staatsbürger, die am Zähltag in der Wählerevidenz im Bereich des Landeswahlkreises eingetragen waren, enthalten ist.
 (4) Können auf diese Weise noch nicht alle 183 Mandate aufgeteilt werden, so sind die gemäß Abs. 3 zu ermittelnden Quotienten auf je drei Dezimalstellen zu berechnen. Die restlichen Mandate erhalten zusätzlich die Landeswahlkreise, bei denen sich der Reihenfolge nach die größten Dezimalreste ergeben. Sind hierbei die Dezimalreste bei zwei oder mehreren Landeswahlkreisen gleich groß, so erhalten diese Landeswahlkreise je ein restliches Mandat, es sei denn, daß es sich um die Zuweisung des letzten der 183 Mandate handelt. Hätten auf die Zuweisung dieses letzten Mandates infolge gleich hoher Dezimalreste zwei oder mehrere Landeswahlkreise den gleichen Anspruch, so entscheidet über die Frage, welchem Landeswahlkreis dieses letzte restliche Mandat zufällt, das Los.
 (5) Jeder Regionalwahlkreis erhält soviele der dem jeweiligen Landeswahlkreis zugewiesenen Nationalratsmandate zur Vergabe, wie die Berechnung in sinngemäßer Anwendung der Abs. 3 und 4 ergibt.
 
@@ -102,7 +102,7 @@ Verlautbarung der Mandatszahlen
 (2) Die so kundgemachte Verteilung der Mandate ist allen Wahlen des Nationalrates zugrunde zu legen, die vom Wirksamkeitsbeginn der Kundmachung an bis zur Verlautbarung der Kundmachung der Mandatsverteilung auf Grund der jeweils nächsten Ordentlichen oder Außerordentlichen Volkszählung stattfinden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12013903","since":"1993-05-01"} -->
+<!-- {"label":"§ 6","id":"NOR12014977","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **2. Abschnitt**
 **Wahlbehörden**
@@ -110,7 +110,7 @@ Verlautbarung der Mandatszahlen
 § 6. (1) Zur Leitung und Durchführung der Wahl sind Wahlbehörden berufen. Sie werden vor jeder Wahl neu gebildet.
 (2) Die Wahlbehörden bestehen aus einem Vorsitzenden als Wahlleiter oder seinem Stellvertreter sowie einer Anzahl von Beisitzern. Für jeden Beisitzer ist für den Fall seiner Verhinderung auch ein Ersatzbeisitzer zu berufen.
 (3) Mitglieder der Wahlbehörden können nur Personen sein, die das Wahlrecht zum Nationalrat besitzen. Personen, die diesem Erfordernis nicht entsprechen, scheiden aus der Wahlbehörde aus. Die nicht den Vorsitz führenden Stellvertreter sowie die Ersatzbeisitzer, die bei der Beschlußfähigkeit und bei der Abstimmung nicht berücksichtigt werden, sind den Mitgliedern der Wahlbehörden im übrigen gleichzuhalten.
-(4) Das Amt des Mitgliedes einer Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, der in der Gemeinde, in der die betreffende Wahlbehörde ihren Sitz hat, seinen ordentlichen Wohnsitz hat.
+(4) Das Amt des Mitgliedes einer Wahlbehörde ist ein öffentliches Ehrenamt, zu dessen Annahme jeder Wahlberechtigte verpflichtet ist, der in der Gemeinde, in der die betreffende Wahlbehörde ihren Sitz hat, seinen Hauptwohnsitz hat.
 (5) Den Sitzungen der Wahlbehörden können nach Maßgabe des § 15 Abs. 4 auch Vertreter der wahlwerbenden Parteien beiwohnen.
 
 ## § 7
@@ -271,15 +271,13 @@ Wahlrecht
 (4) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12013921","since":"1993-05-01"} -->
+<!-- {"label":"§ 24","id":"NOR12014975","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 Ort der Eintragung
-§ 24. (1) Jeder Wahlberechtigte ist in das Wählerverzeichnis des Ortes (der Gemeinde, des Wahlsprengels) einzutragen, wo er am Stichtag seinen ordentlichen Wohnsitz hat. Für im Ausland lebende Wahlberechtigte bestimmt sich der Ort ihrer Eintragung in das Wählerverzeichnis nach den Angaben in der Wählerevidenz.
-(2) Hat ein Wahlberechtigter am Stichtag in mehreren Gemeinden einen Wohnsitz, so ist er in das Wählerverzeichnis der Gemeinde einzutragen, in der er am Stichtag tatsächlich gewohnt hat. Kommt auch ein solcher Wohnort nicht in Betracht, so hat die Eintragung in das Wählerverzeichnis der Gemeinde zu erfolgen, in der der Wahlberechtigte vor dem Stichtag zuletzt gewohnt hat.
-(3) Abs. 2 gilt sinngemäß, wenn ein Wahlberechtigter am Stichtag in einer Gemeinde in mehr als einem Wahlsprengel einen Wohnsitz hat.
-(4) Jeder Wahlberechtigte darf in den Wählerverzeichnissen nur einmal eingetragen sein.
-(5) Wahlberechtigte, die zum ordentlichen oder außerordentlichen Präsenzdienst einberufen oder zum ordentlichen oder außerordentlichen Zivildienst zugewiesen werden, sind, außer im Fall einer Verlegung ihres ordentlichen Wohnsitzes während der Leistung des Präsenzdienstes oder des Zivildienstes, in das Wählerverzeichnis der Gemeinde einzutragen, in der sie vor dem Zeitpunkt, für den sie einberufen oder zugewiesen wurden, ihren ordentlichen Wohnsitz hatten.
-(6) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
+§ 24. (1) Jeder Wahlberechtigte ist in das Wählerverzeichnis des Ortes (der Gemeinde, des Wahlsprengels) einzutragen, wo er am Stichtag seinen Hauptwohnsitz hat. Für im Ausland lebende Wahlberechtigte bestimmt sich der Ort ihrer Eintragung in das Wählerverzeichnis nach den Angaben in der Wählerevidenz.
+(2) Jeder Wahlberechtigte darf in den Wählerverzeichnissen nur einmal eingetragen sein.
+(3) Wahlberechtigte, die zum ordentlichen oder außerordentlichen Präsenzdienst einberufen oder zum ordentlichen oder außerordentlichen Zivildienst zugewiesen werden, sind, außer im Fall einer Verlegung ihres Hauptwohnsitzes während der Leistung des Präsenzdienstes oder des Zivildienstes, in das Wählerverzeichnis der Gemeinde einzutragen, in der sie vor dem Zeitpunkt, für den sie einberufen oder zugewiesen wurden, ihren Hauptwohnsitz hatten.
+(4) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12013922","since":"1993-05-01"} -->
@@ -1041,14 +1039,14 @@ Bericht an die Bundeswahlbehörde
 (8) Übersteigt die so für eine Partei ermittelte Gesamtmandatszahl die Summe der dieser Partei im ersten und im zweiten Ermittlungsverfahren zugefallenen Mandate, so erhält sie soviele weitere Mandate zugewiesen, wie dieser Differenz entspricht.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12014005","since":"1993-05-01"} -->
+<!-- {"label":"§ 108","id":"NOR12014976","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **Zuweisung an die Bewerber, Niederschrift, Verlautbarung**
 § 108. (1) Die im dritten Ermittlungsverfahren zugeteilten Mandate (§ 107) werden den Bewerbern der Parteien in der Reihenfolge des Bundeswahlvorschlages zugewiesen. Nicht gewählte Bewerber sind für den Fall, daß ein Mandat ihrer Liste auf dem Bundeswahlvorschlag erledigt wird, zu berücksichtigen. Hierbei bestimmt sich die Reihenfolge ihrer Berufung nach der Reihenfolge im Bundeswahlvorschlag.
 (2) Die Bundeswahlbehörde hat das Ergebnis ihrer Feststellungen im dritten Ermittlungsverfahren wie folgt zusammenzufassen:
 - a) die Zahl der auf die einzelnen Parteien entfallenden Parteisummen im Bundesgebiet;
 - b) die Zahl der auf jede Partei entfallenden Mandate;
-- c) die Namen der Bewerber, denen Mandate gemäß § 107 Abs. 7 zugewiesen wurden.
+- c) die Namen der Bewerber, denen Mandate gemäß § 107 Abs. 8 zugewiesen wurden.
 (3) Das Ergebnis der Ermittlungen der Bundeswahlbehörde ist in einer Niederschrift zu verzeichnen. Diese Niederschrift hat mindestens zu enthalten:
 - a) die Namen der an- und abwesenden Mitglieder der Bundeswahlbehörde;
 - b) die Feststellungen gemäß Abs. 2.
