@@ -38,10 +38,12 @@ language_status: "official"
 - 5. in § 21 Abs. 8 und § 30a Abs. 2 geht das Informationsrecht des Betriebsrats auf die Personalvertretung über.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12090196","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40043819","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 2. (1) Die Pensionskasse hat die Pensionskassengeschäfte im Interesse der Anwartschafts- und Leistungsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
-(2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1) einer Veranlagungs- und Risikogemeinschaft im zeit- und volumsgewichteten Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist der Fehlbetrag dem Vermögen dieser Veranlagungs- und Risikogemeinschaft aus den Eigenmitteln der Pensionskasse gutzuschreiben.
+(2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivpostens III. Z 1) einer Veranlagungs- und Risikogemeinschaft im Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist ein Fehlbetrag zu ermitteln. Bei der erstmaligen Feststellung des Fehlbetrages ist die Pension, die sich aus der Verrentung des Fehlbetrages ergibt, dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der Pensionskasse gutzuschreiben.
+(3) Nach der erstmaligen Feststellung eines Fehlbetrages ist in Folgejahren zusätzlich zur Berechnung gemäß Abs. 2 ein Vergleichswert zu ermitteln und jeweils dem Fehlbetrag gegenüber zu stellen, wobei die Berechnung gemäß Abs. 2 zu erfolgen hat. Der Durchrechnungszeitraum für die Ermittlung des Vergleichswertes verlängert sich dabei von 60 Monaten um jeweils zwölf Monate pro Folgejahr. Die Pension, die sich aus der Verrentung des höheren der beiden Werte ergibt, ist dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der Pensionskasse gutzuschreiben. Diese zusätzliche Berechnung ist jährlich solange weiter zu führen, bis aus ihr erstmals kein positiver Vergleichswert mehr entsteht. Ist in weiteren Folgejahren erneut ein Fehlbetrag gemäß Abs. 2 zu ermitteln, so ist der Abs. 3 sinngemäß anzuwenden.
+(4) Bei Ermittlung des Mindestertrages ist das für den Anwartschafts- und Leistungsberechtigten am jeweiligen Bilanzstichtag zugeordnete Vermögen heranzuziehen. Die FMA kann die für die Vollziehung der Abs. 2 und 3 notwendigen Berechnungsmodalitäten, insbesondere auch hinsichtlich des Soll- und Istwertes, der Ermittlung der Differenz gemäß Abs. 2, der Vergleichsrechnung gemäß Abs. 3 sowie der Gutschrift auf die Konten der Leistungsberechtigten durch Verordnung festsetzen, wobei sie dabei die anerkannten Regeln der Versicherungsmathematik, das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten zu beachten hat.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40028424","since":"2002-01-12"} -->
@@ -108,12 +110,30 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 92 Börsegesetz anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40020971","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40043820","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Eigenkapital**
-§ 7. (1) Jede Pensionskasse muß im Interesse der Erhaltung ihrer Funktionsfähigkeit jederzeit über das ihrem Risiko entsprechende Eigenkapital (eingezahltes Grundkapital und offene Rücklagen) verfügen. Dieses hat jederzeit zumindest 1 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag abzüglich der durch Versicherungen gemäß § 20 Abs. 1 gedeckten Teile der Verpflichtungen zu betragen.
+**Eigenmittel**
+§ 7. (1) Jede Pensionskasse muss im Interesse der Erhaltung ihrer Funktionsfähigkeit jederzeit ihrem Risiko entsprechende Eigenmittel halten. Diese haben jederzeit zumindest 1 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag abzüglich der durch Versicherungen gemäß § 20 Abs. 1 gedeckten Teile der Verpflichtung zu betragen.
+(1a) Eigenmittel im Sinne des Abs. 1 sind
+- 1. das eingezahlte Grundkapital,
+- 2. die Kapitalrücklagen,
+- 3. die Gewinnrücklagen,
+- 4. der nicht zur Ausschüttung bestimmte Bilanzgewinn,
+- 5. die unversteuerten Rücklagen und
+- 6. Ergänzungskapital gemäß Abs. 4.
+Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (2) Das eingezahlte Grundkapital einer überbetrieblichen Pensionskasse hat mindestens 5 Millionen Euro zu betragen.
 (3) Abs. 1 ist auf Veranlagungs- und Risikogemeinschaften mit Nachschußpflicht nicht anzuwenden.
+(4) Ergänzungskapital sind jene eingezahlten Eigenmittel,
+- 1. die vereinbarungsgemäß der Pensionskasse auf mindestens acht Jahre zur Verfügung gestellt werden und die seitens des Gläubigers nicht vor Ablauf dieser Frist gekündigt werden können; seitens der Pensionskasse ist eine vorzeitige Kündigung nur nach Maßgabe der Z 5 zulässig;
+- 2. für die Zinsen ausbezahlt werden dürfen, soweit sie im Jahresüberschuss (vor Rücklagenbewegung) gedeckt sind,
+- 3. die vor Liquidation nur unter anteiligem Abzug der während ihrer Laufzeit angefallenen Nettoverluste zurückgezahlt werden dürfen,
+- 4. die nachrangig gemäß § 45 Abs. 4 BWG sind,
+- 5. deren Restlaufzeit noch mindestens drei Jahre beträgt; die Pensionskasse kann mit Wirksamkeit vor Ablauf der Restlaufzeit von drei Jahren ohne Kündigungsfrist kündigen, wenn dies vertraglich zulässig ist und die Pensionskasse zuvor Kapital in gleicher Höhe und zumindest gleicher Eigenmittelqualität beschafft und der Abschlussprüfer dies bestätigt hat,
+- 6. das bis zu 100 vH der Eigenmittel gemäß Abs. 1a Z 1 bis 5 anrechenbar ist.
+(5) Zur Absicherung der Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 hat jede Pensionskasse eine Rücklage (Mindestertragsrücklage) zu bilden, der jährlich mindestens 0,3 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag zuzuführen sind, bis jeweils 3 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag erreicht sind. Die Mindestertragsrücklage darf nur für Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 herangezogen werden. Jene Betragsteile einer Rückstellung, die aus der Mindestertragsrücklage dotiert wurden und nicht für Verpflichtungen aus dem Mindestertrag verwendet werden, sind wieder der Mindestertragsrücklage zuzuführen.
+(6) Wenn die Aufwendungen für Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 höher sind als die nach Zuweisung im Geschäftsjahr bilanzierte Mindestertragsrücklage, so darf bis zu einer Höhe von 2 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag ein gesonderter Aktivposten unter der Bezeichnung “Unterschiedsbetrag nach § 7 Abs. 6 PKG” gebildet werden. Der Aktivposten ist jährlich in Höhe des in Abs. 5 erster Satz angeführten Betrages aufzulösen; erst nach vollständiger Auflösung des Aktivpostens ist die Zuführung zur Mindestertragsrücklage nach Abs. 5 erster Satz vorzunehmen.
+(7) Abs. 5 und 6 sind auf Veranlagungs- und Risikogemeinschaften mit Nachschusspflicht von betrieblichen Pensionskassen nicht anzuwenden, sofern die Nachschusspflicht auch die Verpflichtung gemäß § 2 Abs. 2 und 3 umfasst und die betroffene betriebliche Pensionskasse der FMA das Vorliegen dieser Nachschusspflicht unter Anschluss aussagekräftiger Unterlagen anzeigt. Kommt ein Arbeitgeber seiner Nachschussverpflichtung nicht nach, so trifft die Pensionskasse ab diesem Zeitpunkt wieder die Verpflichtung der Einhaltung der Bestimmungen des Abs. 5 und 6.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40026600","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
@@ -132,18 +152,18 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (3) Der Geschäftsbetrieb darf erst nach Bewilligung des Geschäftsplanes (§ 20 Abs. 4) aufgenommen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12090197","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40043821","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 9. Die Konzession ist zu erteilen, wenn
 - 1. weder die Satzung noch der Geschäftsplan Bestimmungen enthalten, welche die Erfüllung der Verpflichtungen der Pensionskasse oder die ordnungsgemäße Verwaltung der Pensionskasse nicht gewährleisten;
 - 2. die Aktionäre, die wenigstens 10 vH des Grundkapitals der Pensionskasse halten, den im Interesse einer soliden und umsichtigen Führung der Pensionskasse zu stellenden Ansprüchen genügen;
 - 3. die Struktur eines Konzerns, dem Aktionäre, die wenigstens 10 vH des Grundkapitals der Pensionskasse halten, angehören, eine wirksame Aufsicht über die Pensionskasse nicht behindert;
 - 4. die Pensionskasse für einen Kreis von mindestens 1 000 Anwartschafts- und Leistungsberechtigten bestimmt ist;
-- 5. das Eigenkapital gemäß § 7 dem Vorstand uneingeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
+- 5. das Eigenkapital gemäß § 7 Abs. 1a Z 1 bis 4 abzüglich eines Bilanzverlustes dem Vorstand uneingeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
 - 6. der Sitz der Pensionskasse und ihre Hauptverwaltung im Inland liegen;
 - 7. die Pensionskasse in der Rechtsform einer Aktiengesellschaft betrieben wird;
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 126/1998)
-- 9. bei keinem Mitglied des Vorstandes ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 6 GewO 1994 vorliegt;
+- 9. bei keinem Mitglied des Vorstandes ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 3, 5 und 6 GewO 1994 vorliegt und über das Vermögen keines der Mitglieder des Vorstandes beziehungsweise keines anderen Rechtsträgers als einer natürlichen Person, auf deren Geschäfte einem Mitglied des Vorstandes maßgebender Einfluss zusteht oder zugestanden ist, der Konkurs eröffnet wurde, es sei denn, im Rahmen des Konkursverfahrens ist es zum Abschluss eines Zwangsausgleiches gekommen, der erfüllt wurde;
 - 10. gegen kein Mitglied des Vorstandes eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Feiheitsstrafe (Anm.: richtig: Freiheitsstrafe) bedrohten Handlung eingeleitet worden ist, bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 11. die Mitglieder des Vorstandes auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb der Pensionskasse erforderlichen Eigenschaften und Erfahrungen haben; die fachliche Eignung eines Mitgliedes des Vorstandes setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 2 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung einer
   - a) überbetrieblichen Pensionskasse ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit im Pensionskassen-, Bank- oder Versicherungswesen nachgewiesen wird;
@@ -307,7 +327,7 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 § 19a. Die Gebietskrankenkassen sind verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40020980","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40043822","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Geschäftsplan**
 § 20. (1) Die Pensionskasse hat einen Geschäftsplan zu erstellen. Versicherungstechnische Risiken, die die Pensionskasse auf Grund des Geschäftsplanes nicht selbst tragen kann, sind über Versicherungsunternehmen abzudecken.
@@ -318,8 +338,13 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 - 4. die Art und Führung der Schwankungsrückstellung;
 - 5. die Berechnung des durchschnittlichen Vermögens der Veranlagungs- und Risikogemeinschaft sowie die Aufteilung des zugeordneten Vermögens und des zugeordneten durchschnittlichen Vermögens auf die Gruppen von Anwartschafts- und/oder Leistungsberechtigten;
 - 6. die Grundsätze und Formeln für die Berechnung der Pensionskassenbeiträge und der Leistungen; diese sind durch Zahlenbeispiele zu erläutern;
-- 7. die Formeln für die Berechnung des Mindestertrages gemäß § 2 Abs. 2;
-- 8. die Formeln für die Berechnung der zugeordneten Vermögensteile gemäß § 17 Abs. 4.
+- 7. die Formeln für die Berechnung des Mindestertrages gemäß § 2 Abs. 2 und 3 und die Grundlagen zur Bildung und Auflösung des Aktivpostens gemäß § 7 Abs. 6;
+- 8. die Formeln für die Berechnung der zugeordneten Vermögensteile gemäß § 17 Abs. 4;
+- 9. die grundsätzliche Zulässigkeit einer Bewertung gemäß § 23 Abs. 1 Z 3a und jener Modus, der für die Berechnung eines Auszahlungsbetrages erforderlich ist.
+(2a) Der Rechnungszins und der rechnungsmäßige Überschuss sind mit der gebotenen Vorsicht zu wählen. Dabei sind
+- 1. die Renditen von Anlagen, die unter Berücksichtigung der künftigen Anlageerträge mit von der Pensionskasse für das Vermögen der Veranlagungs- und Risikogemeinschaften gehaltenen Anlagen vergleichbar sind, oder
+- 2. die Marktrenditen öffentlicher oder anderer hochwertiger Schuldverschreibungen
+oder ein Mischsatz aus beiden jeweils abzüglich angemessener Sicherheitsabschläge anzusetzen. Die FMA kann mit Verordnung einen oder mehrere höchstzulässige Prozentsätze für Rechnungszins und rechnungsmäßigen Überschuss jeweils für neu abzuschließende Pensionskassenverträge festlegen.
 (3) Die Kostenzuschläge im Sinne des Abs. 2 Z 3 haben angemessen und marktüblich zu sein.
 (4) Der Geschäftsplan sowie jede Änderung des Geschäftsplanes bedürfen der Bestätigung durch den Prüfaktuar und der Bewilligung der FMA. Der Prüfaktuar darf den Geschäftsplan nur bestätigen, wenn dieser den anerkannten Regeln der Versicherungsmathematik entspricht. Die Bewilligung der FMA ist zu versagen, wenn die Belange der Anwartschafts- und Leistungsberechtigten nicht ausreichend gewahrt, insbesondere die Verpflichtungen aus den Pensionskassenverträgen nicht als dauernd erfüllbar anzusehen sind.
 (5) Die FMA kann unter Beachtung der anerkannten Regeln der Versicherungsmathematik Kriterien für die Führung der geschäftsplanmäßigen Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten durch Verordnung festsetzen. Bei Erlassung dieser Verordnung hat sie
@@ -379,13 +404,17 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen der FMA unverzü
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40020989","since":"2001-09-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40043824","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
 - 1. Auf einen festen Geldbetrag lautende Forderungen dürfen, soweit in Z 3 nichts anderes bestimmt ist, höchstens zum Nennwert angesetzt werden;
 - 2. Aktiva in fremder Währung sind mit dem Devisen-Mittelkurs anzusetzen;
 - 3. auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird (Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen), Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG, über Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, über Genußrechte und über Optionsrechte und Genußscheine gemäß § 6 Beteiligungsfondsgesetz sind mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen;
+- 3a. Abweichend von Z 3 sind direkt veranlagte
+  - a) Schuldverschreibungen des Bundes, eines Bundeslandes oder eines anderen Staates, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (Vertragsstaat), eines Gliedstaates eines anderen Vertragsstaates oder eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Vertragsstaat, ein Gliedstaat eines anderen Vertragsstaates oder ein sonstiger Vollmitgliedstaat der OECD haftet,
+  - b) Schuldverschreibungen von Kreditinstituten der Zone A (§ 2 Z 18 und 20 BWG) und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut der Zone A haftet,
+mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind, bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Über ein als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden.
 - 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
 - 5. andere Sachwerte, insbesondere Liegenschaften, sind mit dem Verkehrswert anzusetzen; die Feststellung der Verkehrswerte ist mindestens alle drei Jahre durch geeignete Prüfer vorzunehmen;
 insbesondere Auf- und Abwertungen sind zu begründen;
@@ -651,7 +680,7 @@ verlangen.
 § 34. Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes bei jeder Pensionskasse einen Staatskommissär und dessen Stellvertreter zu bestellen. § 26 KWG ist mit Ausnahme von Abs. 1 erster Satz anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40020997","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40043827","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Kosten**
 § 35. (1) Die Zuordnung der Kosten der Pensionskassenaufsicht zu den konzessionierten Pensionskassen (§ 8) hat innerhalb des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 Finanzmarktaufsichtsbehördengesetz (FMABG) nach folgenden Kriterien zu erfolgen:
@@ -660,7 +689,7 @@ verlangen.
 Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Risikogemeinschaften aller Pensionskassen zu tragen;
 - 3. 25 vH der Gesamtkosten des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 FMABG sind von den konzessionierten Pensionskassen im Verhältnis der Anzahl der Anwartschafts- und Leistungsberechtigten einer Pensionskasse zur Gesamtanzahl der Anwartschafts- und Leistungsberechtigten aller Pensionskassen zu tragen;
 - 4. 25 vH der Gesamtkosten des Rechnungskreises 4 gemäß § 19 Abs. 1 Z 4 FMABG sind von den konzessionierten Pensionskassen im Verhältnis der von einer Pensionskasse ausgewiesenen Deckungsrückstellung zur Gesamtsumme der ausgewiesenen Deckungsrückstellungen aller Pensionskassen zu tragen.
-(2) Die Gesamtkosten des Rechnungskreises 4 dürfen 0,8 vT jenes Betrages nicht übersteigen, der sich aus der Summe der laufenden Beiträge für Anwartschaftsberechtigte und der Auszahlung von Alterspensionen, Hinterbliebenenpensionen und Invaliditätspensionen für das jeweilige Geschäftsjahr ergibt.
+(2) Die Gesamtkosten des Rechnungskreises 4 dürfen 1,5 vT jenes Betrages nicht übersteigen, der sich aus der Summe der laufenden Beiträge für Anwartschaftsberechtigte und der Auszahlung von Alterspensionen, Hinterbliebenenpensionen und Invaliditätspensionen für das jeweilige Geschäftsjahr ergibt.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40028180","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
@@ -760,7 +789,7 @@ Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (3) Die Verjährungsfrist (§ 31 VStG 1950) beträgt bei Verwaltungsübertretungen nach Abs. 1 ein Jahr.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40021005","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 46a","id":"NOR40043828","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 46a. (1) Wer als Verantwortlicher (§ 9 VStG) einer Pensionskasse
 - 1. gegenüber den Anwartschafts- und Leistungsberechtigten der Informationspflicht gemäß § 18 Abs. 1 auch nach Mahnung nicht nachkommt,
@@ -769,9 +798,10 @@ Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 - 4. der Vorlagepflicht gemäß § 30a Abs. 1 nicht fristgerecht nachkommt,
 - 5. die Anzeige der Bestellung des Abschlussprüfers nach § 31 Abs. 2 unterlässt,
 - 6. die unverzügliche Anzeige von in § 36 Abs. 1 Z 11 genannten Sachverhalten an die FMA unterlässt,
+- 6a. die in § 23 Abs. 1 Z 3a festgelegten Grenzen verletzt;
 - 7. den Veranlagungsvorschriften des § 25 zuwiderhandelt oder
 - 8. Pensionskassengeschäfte durchführt, die nicht dem bewilligten Geschäftsplan entsprechen,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 bis 6 mit Geldstrafe bis zu 2 000 Euro, hinsichtlich der Z 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 bis 6 mit Geldstrafe bis zu 2 000 Euro, hinsichtlich der Z 6a und 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer als Prüfaktuar
 - 1. den Prüfbericht nach § 21 Abs. 8 der FMA nicht fristgerecht übermittelt oder
 - 2. die unverzügliche schriftliche Anzeige von in § 21 Abs. 9 genannten Sachverhalten an die FMA unterlässt,
@@ -815,6 +845,16 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 (7) Bei der Übertragung von Anwartschaften und Leistungsverpflichtungen aus einer direkten Leistungszusage ohne Hinterbliebenenversorgung nach Abs. 1, die vor dem 1. Juli 1990 erteilt wurde, ist abweichend von § 1 Abs. 2 die Zusage der Pensionskasse auf Hinterbliebenenversorgung nicht erforderlich. Dies erstreckt sich jedoch nur auf jene Anwartschafts- und Leistungsberechtigten, denen diese Leistung bereits vor dem 1. Juli 1990 zugesagt wurde und auf jene direkten Leistungszusagen, bei denen seit 1. Juli 1990 sowie im Zuge der Übertragung keine wesentlichen Änderungen erfolgt sind. Nach erfolgter Übertragung dürfen solche Zusagen nur dann geändert werden, wenn sie danach § 1 Abs. 2 entsprechen. Für die Überweisung des Deckungserfordernisses sind Abs. 1 bis 5 anzuwenden.
 (8) Die Übertragung der Ansprüche aus einer Lebens- oder Gruppenrentenversicherung ist nach Abs. 1 zulässig, wobei zum Zeitpunkt der Übertragung die Überweisung zur Gänze zu erfolgen hat.
 
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR40043829","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 48a. Anwartschafts- und Leistungsberechtigte, deren direkte Leistungszusage ohne Vereinbarung einer Nachschusspflicht des Arbeitgebers (§ 5 Z 3) gemäß § 48 auf eine Pensionskasse übertragen wurde, können die zum 31. Dezember 2003 ausgewiesene Deckungsrückstellung aus Arbeitgeberbeiträgen unter folgenden Bedingungen als Deckungsrückstellung aus Arbeitnehmerbeiträgen in eine andere Veranlagungs- und Risikogemeinschaft dieser Pensionskasse überleiten:
+- 1. Die Übertragung gemäß § 48 muss vor dem 1. Jänner 2003 erfolgt sein.
+- 2. Die Überleitung muss vom Anwartschafts- oder Leistungsberechtigten bis spätestens 30. November 2003 bei der Pensionskasse schriftlich beantragt werden und die Überleitung ist von der Pensionskasse bis spätestens 30. Juni 2004 mit Wirksamkeit vom 1. Jänner 2004 durchzuführen.
+- 3. Die Rahmenbedingungen für die Überleitung sind in einem Kollektivvertrag oder – sofern in dieser Angelegenheit kein Kollektivvertrag wirksam ist – in einer Betriebsvereinbarung oder einer Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz zu regeln sowie in einer Änderung des Pensionskassenvertrages festzulegen. Leistungsberechtigte, die von keinem Betriebsrat vertreten sind und für die ein solcher Kollektivvertrag nicht gilt, können einen entsprechenden Zusatz zum für sie geltenden Pensionskassenvertrag mit der Pensionskasse einzelvertraglich vereinbaren, wobei von der Pensionskasse für solche Vereinbarungen ein nach einheitlichen Grundsätzen gestaltetes Vertragsmuster zu verwenden ist. Ein solches Vertragsmuster ist der FMA zu übermitteln.
+- 4. Die Pensionskasse hat für diese Überleitung eine eigene Veranlagungs- und Risikogemeinschaft einzurichten, wobei die verwendeten Zinssätze (Rechnungszins und rechnungsmäßiger Überschuss) den Anforderungen des § 20 Abs. 2a entsprechen müssen, die für neu abzuschließende Pensionskassenverträge anzuwenden sind und jedenfalls niedriger sein müssen, als jene Zinssätze, die in jener Veranlagungs- und Risikogemeinschaft verwendet werden, in der die Ansprüche verwaltet wurden. Wird in dieser Veranlagungs- und Risikogemeinschaft im ersten Jahr nach Errichtung die Anzahl von 1 000 Anwartschafts- und Leistungsberechtigten nicht erreicht, so hat der Prüfaktuar zu bestätigen, dass in dieser Veranlagungs- und Risikogemeinschaft die Belange der Leistungsberechtigten ausreichend gewahrt werden und die Verpflichtungen aus den Pensionskassenverträgen als dauernd erfüllbar anzusehen sind. Wird die Bestätigung vom Prüfaktuar versagt, ist diese Veranlagungs- und Risikogemeinschaft zum nächstfolgenden Bilanzstichtag mit einer anderen Veranlagungs- und Risikogemeinschaft zusammenzulegen.
+- 5. Durch die Überleitung werden die bisherigen Arbeitgeberbeiträge in Arbeitnehmerbeiträge (§ 25 Abs. 1 Z 2 lit. a EStG 1988) umgewandelt. Übergeleitete Arbeitgeberbeiträge unterliegen einer pauschalen Einkommensteuer von 25 vH. Die Pensionskasse hat die Steuer im Zuge der Überleitung einzubehalten und spätestens am 15. Tag nach Ablauf des Kalendermonats, in dem die Überleitung durchgeführt wurde, an das Finanzamt der Betriebsstätte abzuführen. Diese Umwandlung von Arbeitgeberbeiträgen in Arbeitnehmerbeiträge gilt als Zufluss eines Ruhe- und Versorgungsbezuges.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40021009","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
@@ -847,7 +887,7 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40026601","since":"2002-01-05","amended_by":"BGBl. I Nr. 9/2002"} -->
+<!-- {"label":"§ 51","id":"NOR40043832","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (1a) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
@@ -864,6 +904,7 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 (1l) § 6a Abs. 1, 2, 3, 5, 6 und 7, § 8 Abs. 1 (Anm.: § 8 von Novelle nicht betroffen), § 10 Abs. 1, 2 und 3, § 11 Abs. 2, § 12 Abs. 5, § 15 Abs. 4, § 20 Abs. 4 und 5, § 20a Abs. 3 und 4, § 21 Abs. 3, 4, 5, 9 und 10, § 30 Abs. 4, § 30a Abs. 1 und 4, § 31 Abs. 2 und 3, § 33 Abs. 1, 2, 3, 4, 4a, 5, 6, 7, 8 und 9, § 35, § 36 Abs. 1 und 2, § 37 Abs. 3, § 40, § 41 Abs. 1 und 4, § 42, § 46 Abs. 1, § 46a, § 47 Abs. 2 und § 49 Z 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
 (1m) § 3 Abs. 4 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
 (1n) § 6a Abs. 2, § 8 Abs. 1 und § 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 treten mit 1. April 2002 in Kraft.
+(1o) § 2 Abs. 2, 3 und 4, die Überschrift vor § 7, § 7 Abs. 1, 1a und 4 bis 7, § 20 Abs. 2 Z 7, § 35 Abs. 2 und die Anlage 1 zu Art. I, § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2002 beginnen.
 (2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
 
 ## Art. 12
@@ -898,24 +939,25 @@ Körperschaften öffentlichen Rechts sind berechtigt, Pensionskassen im Sinne de
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40028425","since":"2002-01-12","amended_by":"BGBl. II Nr. 14/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40043834","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Anlage 1
 --------------------
 zu Artikel I, § 30
 Formblatt A - Bilanz der Pensionskasse
 AKTIVA
-A. Anlagevermögen *1)
+A. Unterschiedsbetrag nach § 7 Abs. 6 PKG
+B. Anlagevermögen *1)
 I. Immaterielle Vermögensgegenstände
 II. Sachanlagen
 III. Finanzanlagen
-B. Umlaufvermögen *1)
+C. Umlaufvermögen *1)
 I. Vorräte
 II. Forderungen
 III. Wertpapiere und Anteile
 IV. Kassenbestand, Schecks, Guthaben bei Banken
-C. Rechnungsabgrenzungsposten
-D. Aktiva der Veranlagungs- und Risikogemeinschaften
+D. Rechnungsabgrenzungsposten
+E. Aktiva der Veranlagungs- und Risikogemeinschaften
 I. Bargeld und Guthaben auf Euro lautend
 II. Bargeld und Guthaben auf ausländische Währungen lautend
 III. Darlehen auf Euro lautend
@@ -934,14 +976,16 @@ A. Eigenkapital
 I. Grundkapital
 II. Kapitalrücklagen *1)
 III. Gewinnrücklagen *1)
-IV. Bilanzgewinn/Bilanzverlust
+IV. Mindestertragsrücklage
+V. Bilanzgewinn/Bilanzverlust
 B. Unversteuerte Rücklagen *1)
-C. Rückstellungen
+C. Ergänzungskapital gemäß § 7 Abs. 4 PKG
+D. Rückstellungen
 I. Geschäftsplanmäßige Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten
 II. Andere Rückstellungen *1)
-D. Verbindlichkeiten *1)
-E. Rechnungsabgrenzungsposten
-F. Passiva der Veranlagungs- und Risikogemeinschaften
+E. Verbindlichkeiten *1)
+F. Rechnungsabgrenzungsposten
+G. Passiva der Veranlagungs- und Risikogemeinschaften
 I. Deckungsrückstellung
 II. Schwankungsrückstellung
 III. Verbindlichkeiten
@@ -1032,18 +1076,20 @@ a) Zuweisungen
 - zu unversteuerten
 Rücklagen + ............
 - zu Gewinnrücklagen + ............
+- zur Mindestertragsrücklage
 b) Auflösungen
 - unversteuerter Rücklagen - ............
 - von Kapitalrücklagen - ............
-- von Gewinnrücklagen - ------------ +- -----------
-12. Gewinn-/Verlustvortrag +- -----------
-13. Bilanzgewinn/-verlust +- -----------
+    - - von Gewinnrücklagen - ------------ +- -----------
+    - - der Mindestertragsrücklage
+- 12. Gewinn-/Verlustvortrag +- -----------
+- 13. Bilanzgewinn/-verlust +- -----------
 --------------
 ---------------------------------------------------------------------
 *1) Die mit Fußnote „1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40028426","since":"2002-01-12","amended_by":"BGBl. II Nr. 14/2002"} -->
+<!-- {"label":"Anl. 2","id":"NOR40043835","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Anlage 2
 ------------------
@@ -1071,11 +1117,13 @@ V. Schuldverschreibungen auf Euro lautend
 - 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
 - 3. Commercial papers
 - 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
+- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
 VI. Schuldverschreibungen auf ausländische Währungen lautend
 - 1. Schuldverschreibungen
 - 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
 - 3. Commercial papers
 - 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
+- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
 VII. Sonstige Wertpapiere auf Euro lautend
 - 1. Aktien
 - 2. Partizipationskapital, Ergänzungskapital
@@ -1084,6 +1132,7 @@ Genußscheine, Genußrechte
 - 4. Wertpapiere über Optionsrechte
 - 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
+- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
 VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
 - 1. Aktien
 - 2. Partizipationskapital, Ergänzungskapital
@@ -1092,6 +1141,7 @@ Genußscheine, Genußrechte
 - 4. Wertpapiere über Optionsrechte
 - 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
+- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
 IX. Grundstücke und Gebäude im Inland
   - 1. Grundstücke und Gebäude
   - 2. Veranlagungen gemäß § 25 Abs. 5
