@@ -1,0 +1,94 @@
+---
+title: "Sozialversicherungs-Ergänzungsgesetz"
+short: "SV-EG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 154/1994"
+source_id: "10008889"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Sozialversicherungs-Ergänzungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12108115","since":"1994-01-01"} -->
+
+**Begriffsbestimmungen**
+§ 1. (1) In diesem Bundesgesetz bedeuten die Ausdrücke
+- 1. „Verordnung“
+die Verordnung (EWG) Nr. 1408/71 des Rates über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, in der für Österreich jeweils geltenden Fassung;
+- 2. „Durchführungsverordnung“
+die Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der sozialen Sicherheit für Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, in der für Österreich jeweils geltenden Fassung;
+- 3. „ASVG“
+das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung;
+- 4. „GSVG“
+das Gewerbliche Sozialversicherungsgesetz, BGBl. Nr. 560/1978, in der jeweils geltenden Fassung;
+- 5. „BSVG“
+das Bauern-Sozialversicherungsgesetz, BGBl. Nr. 559/1978, in der jeweils geltenden Fassung;
+- 6. „NVG 1972“
+das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden Fassung.
+(2) In diesem Bundesgesetz haben andere Ausdrücke die Bedeutung, die ihnen nach der Verordnung und der Durchführungsverordnung zukommt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12108116","since":"1994-01-01"} -->
+
+**Berücksichtigung einer ausländischen selbständigen Erwerbstätigkeit**
+§ 2. Führt die Anwendung des Titels II der Verordnung dazu, daß eine Person, die im Gebiet eines anderen Staates, für den die Verordnung gilt, eine selbständige Tätigkeit ausübt, den österreichischen Rechtsvorschriften unterliegt, so ist für die Ermittlung der Beitragsgrundlage die jeweilige steuerbehördliche Entscheidung über die Einkünfte aus dieser im Ausland ausgeübten selbständigen Tätigkeit maßgebend. Der in dieser Entscheidung ausgewiesene Betrag gilt
+- a) für die Anwendung des GSVG oder BSVG als für die Bemessung der Einkommensteuer nach den österreichischen Vorschriften heranzuziehende Einkünfte;
+- b) für die Anwendung des NVG 1972 als nach den Vorschriften über die Einkommensteuer versteuerbare Einkünfte.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12108117","since":"1994-01-01"} -->
+
+**Schutz bestehender Rechte in der Krankenversicherung der Rentner**
+§ 3. Führt die Anwendung des Art. 28 oder 28a der Verordnung dazu, daß ein Bezieher einer Rente nach den österreichischen Rechtsvorschriften, der im Gebiet eines anderen Staates wohnt, für den die Verordnung gilt, den ihm nach einem von Österreich geschlossenen Abkommen über Soziale Sicherheit eingeräumten Anspruch auf Leistungen bei Krankheit oder Mutterschaft verliert, so ist diese Person für die Anwendung der Verordnung weiterhin so zu behandeln, als bestünde für sie ein Anspruch auf Leistungen nach den österreichischen Rechtsvorschriften, solange sie im Gebiet dieses anderen Staates wohnt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12108118","since":"1994-01-01"} -->
+
+**Berechnung der Rente bei sich zeitlich deckenden Zeiten einer Pflichtversicherung und einer freiwilligen Versicherung**
+§ 4. (1) Bei Anwendung des Art. 46 zweiter Unterabsatz der Durchführungsverordnung in bezug auf Zeiten einer freiwilligen Versicherung oder freiwilligen Weiterversicherung nach den österreichischen Rechtsvorschriften ist der nach Art. 46 Abs. 2 der Verordnung errechnete tatsächlich geschuldete Betrag um jenen Betrag zu erhöhen, der sich aus der Anwendung eines Hundertsatzes auf die Bemessungsgrundlage ergibt, die aus diesen Zeiten einer freiwilligen Versicherung oder freiwilligen Weiterversicherung zu ermitteln ist.
+(2) Der Hundertsatz gemäß Abs. 1 beträgt für je zwölf Monate der freiwilligen Versicherung oder freiwilligen Weiterversicherung 1,9. Ein Rest von weniger als zwölf solcher Versicherungsmonate wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel dieses Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12112326","since":"1994-01-01"} -->
+
+**Berechnung der Rente bei sich zeitlich deckenden Kindererziehungszeiten und ausländischen Versicherungszeiten**
+§ 5. Führt Art. 15 der Durchführungsverordnung dazu, daß Zeiten der Kindererziehung nach §§ 227a oder 228a ASVG, § 116a GSVG oder § 107a BSVG durch in einem anderen Staat, für den die Verordnung gilt, zurückgelegte Zeiten verdrängt werden, so ist der nach Art. 46 Abs. 2 Buchstabe a der Verordnung errechnete theoretische Betrag um jenen Betrag zu erhöhen, der nach den österreichischen Rechtsvorschriften bei Berücksichtigung dieser Kindererziehungszeiten für diese Zeiten gebühren würde.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12108120","since":"1994-01-01"} -->
+
+**Zulage zu Leistungen für unterhaltsberechtigte Kinder von Rentnern und für Waisen**
+§ 6. Ist bei Anwendung des Kapitels 8 des Titels III der Verordnung von den österreichischen Trägern eine Zulage zu den von einem anderen Staat, für den die Verordnung gilt, zu erbringenden Leistungen nach den Art. 77 oder 78 der Verordnung zu gewähren, so gilt folgendes:
+- 1. Bei der Aufteilung der Zulage auf die jeweils für Familienbeihilfen, Kinderzuschüsse oder Waisenrenten zuständigen Träger sind zunächst die einander entsprechenden österreichischen und ausländischen Leistungsbeträge gegenüberzustellen. Als Zulage ist von dem in Betracht kommenden Träger die so errechnete Differenz, höchstens jedoch die Differenz zwischen der Summe der in Betracht kommenden österreichischen und ausländischen Leistungen zu gewähren.
+- 2. Der nach den österreichischen Rechtsvorschriften für die Gewährung des Kinderzuschusses oder der Waisenrente zuständige Träger hat die für die Feststellung der Zulage erforderlichen Verfahrensschritte zu koordinieren.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12108121","since":"1994-01-01"} -->
+
+**Ergänzende Regelungen betreffend Kostenerstattungen**
+§ 7. In jenen Fällen, in denen anstelle der nach den Art. 93 bis 96 der Durchführungsverordnung vorgesehenen Kostenerstattung eine Erstattung auf der Grundlage eines Pauschbetrages oder ein Verzicht auf eine Erstattung vereinbart wird, hat der Bundesminister für Arbeit und Soziales erforderlichenfalls folgendes zu regeln:
+- a) Bezeichnung des Trägers des Wohnortes als zuständiger Träger;
+- b) Maßnahmen zur Vermeidung einer außergewöhnlichen Belastung, die sich für einen österreichischen Träger oder für die österreichische Verbindungsstelle aus der Erstattung auf der Grundlage eines Pauschbetrages oder aus dem Verzicht auf eine Erstattung ergeben würde.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12108122","since":"1994-01-01"} -->
+
+**Währungsumrechnung**
+§ 8. In jenen Fällen, in denen die Verordnung nicht anzuwenden ist, gilt für die Umrechnung der Landeswährung eines Staates, für den die Verordnung gilt, Art. 107 der Durchführungsverordnung entsprechend.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12108123","since":"1994-01-01"} -->
+
+**Schlußbestimmungen**
+§ 9. Dieses Bundesgesetz tritt an dem Tag in Kraft, an dem die Verordnung für Österreich wirksam wird.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
+
+§ 10. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 6 und 8 der Bundesminister für Arbeit und Soziales und der Bundesminister für Umwelt, Jugend und Familie;
+- 2. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Arbeit und Soziales.
