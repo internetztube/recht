@@ -13,14 +13,14 @@ language_status: "official"
 # Sonderunterstützungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111391","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40059378","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Voraussetzungen des Anspruches**
 § 1. (1) Anspruch auf Sonderunterstützung nach diesem Bundesgesetz haben Personen, denen das Arbeitsmarktservice auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen keine zumutbare Beschäftigung vermitteln kann und die
 - a) im Zeitpunkt der Beendigung des Dienstverhältnisses bis zum 31. Dezember 1995 das 51. Lebensjahr und nach dem 31. Dezember 1995 das 52. Lebensjahr vollendet haben und
 - b) vor Eintritt der Arbeitslosigkeit mindestens zehn Jahre in knappschaftlichen Betrieben gemäß § 15 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, welche an ihrem Standort eine produktionstechnische Einheit im Sinne des § 34 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, bilden, beschäftigt waren und durch mindestens 60 Monate die in Anlage 9 oder 10 zum ASVG angeführten Arbeiten verrichteten.
 Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die Personen arbeitsfähig, arbeitswillig und arbeitslos sind und an dem der Beendigung des Dienstverhältnisses folgenden Monatsersten (Stichtag) die Wartezeit für eine Leistung aus einem Versicherungsfall des Alters, ausgenommen den Knappschaftssold, gemäß § 236 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, bzw. gemäß § 120 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, bzw. gemäß § 111 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, erfüllen; hiebei gelten § 251a Abs. 7 Z 1 des Allgemeinen Sozialversicherungsgesetzes, § 129 Abs. 7 Z 1 des Gewerblichen Sozialversicherungsgesetzes und § 120 Abs. 7 Z 1 des Bauern-Sozialversicherungsgesetzes sinngemäß.
-(2) Zumutbar im Sinne dieses Bundesgesetzes ist eine Beschäftigung, die den körperlichen Fähigkeiten des Arbeitslosen angemessen ist, seine Gesundheit und Sittlichkeit nicht gefährdet und angemessen entlohnt ist. Bei der Beurteilung der Zumutbarkeit einer Beschäftigung ist weiters auf das Alter des Arbeitslosen, auf die noch zu erwartende Dauer der Berufstätigkeit, auf die allfällige Notwendigkeit zu übersiedeln oder zu pendeln sowie auf die Dauer einer allfälligen Arbeitsmarktausbildung Bedacht zu nehmen. Im übrigen finden die Bestimmungen des § 9 Abs. 3 und 4 des Arbeitslosenversicherungsgesetzes 1977 sinngemäß Anwendung.
+(2) Bei der Beurteilung der Arbeitswilligkeit und der Zumutbarkeit einer Beschäftigung im Sinne des § 9 AlVG ist auf das Alter der Arbeitslosen, auf die noch zu erwartende Dauer der Berufstätigkeit, auf die allfällige Notwendigkeit zu übersiedeln oder zu pendeln sowie auf die Dauer einer allfälligen Arbeitsmarktausbildung Bedacht zu nehmen.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 153/1996)
 (4) (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
 (5) (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
@@ -38,20 +38,21 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 § 3. Der Bezug der Sonderunterstützung schließt den Bezug einer Leistung aus der Arbeitslosenversicherung aus.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12096594","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+<!-- {"label":"§ 4","id":"NOR40059380","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Beginn und Dauer des Bezuges**
-§ 4. Die Sonderunterstützung gebührt ab dem Tag der Antragstellung bis zum Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit - ausgenommen die Knappschaftspension - oder der dauernden Erwerbsunfähigkeit bzw. bis zur Erfüllung der Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters - ausgenommen den Knappschaftssold - nach den in Betracht kommenden Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes.
+§ 4. (1) Die Sonderunterstützung gebührt ab dem Tag der Antragstellung bis zum Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit - ausgenommen die Knappschaftspension - oder der dauernden Erwerbsunfähigkeit bzw. bis zur Erfüllung der Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters - ausgenommen den Knappschaftssold - nach den in Betracht kommenden Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes.
+(2) Waren jedoch die Voraussetzungen für den Anspruch auf Sonderunterstützung bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages nicht gemäß § 2 geruht, so gebührt die Sonderunterstützung rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Anspruch am darauffolgenden Werktag geltend gemacht worden ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112694","since":"1997-04-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40059383","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Ausmaß der Sonderunterstützung**
 § 5. (1) Die Sonderunterstützung ist je nach der Versicherungszugehörigkeit der in Betracht kommenden Personen in der Höhe der Invaliditätspension, der Berufsunfähigkeitspension, der Knappschaftsvollpension bzw. der Erwerbsunfähigkeitspension nach den bezüglichen Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes zu gewähren, auf die der Arbeitslose an dem der Beendigung des Dienstverhältnisses folgenden Monatsersten (Stichtag) Anspruch gehabt hätte, wenn dauernde Invalidität bzw. Berufsunfähigkeit bzw. Erwerbsunfähigkeit vorgelegen wäre. Hiebei ist anzunehmen, daß der Versicherungsfall der geminderten Arbeitsfähigkeit bzw. der dauernden Erwerbsunfähigkeit mit der Beendigung des Dienstverhältnisses eingetreten ist. Bei Erfüllung der Voraussetzungen des § 262 ASVG gebührt die Sonderunterstützung einschließlich der jeweils zustehenden Kinderzuschüsse.
 (2) Bestünde bei Anspruch auf eine Invaliditätspension, Berufsunfähigkeitspension, Knappschaftsvollpension bzw. Erwerbsunfähigkeitspension Anspruch auf eine Ausgleichszulage, so ist die Sonderunterstützung mit dem Betrag festzusetzen, der sich aus der Anwendung der §§ 292 bis 296 des Allgemeinen Sozialversicherungsgesetzes, der §§ 85 bis 92 des Gewerblichen Sozialversicherungsgesetzes, §§ 140 bis 147 des Bauern-Sozialversicherungsgesetzes ergäbe.
 (3) Jedes Einkommen des Arbeitslosen ist auf die Sonderunterstützung anzurechnen, ausgenommen die im § 292 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes angeführten Einkommen, die Geldleistungen der Unfallversicherung sowie Witwen(witwer)pensionen. Einkommen, die bereits bei der Festsetzung der Sonderunterstützung gemäß Abs. 2 berücksichtigt wurden, sind nicht anzurechnen.
 (4) Zu den Sonderunterstützungen für die Monate April und September gebührt je eine Sonderzahlung in der Höhe der für diese Monate ausgezahlten Sonderunterstützung. § 105 des Allgemeinen Sozialversicherungsgesetzes, § 73 des Gewerblichen Sozialversicherungsgesetzes bzw. § 69 des Bauern-Sozialversicherungsgesetzes sind entsprechend anzuwenden.
-(5) Die Sonderunterstützung ist mit Wirksamkeit ab 1. Jänner eines jeden Jahres nach Maßgabe der Bestimmungen des § 108h des Allgemeinen Sozialversicherungsgesetzes, des § 50 des Gewerblichen Sozialversicherungsgesetzes bzw. des § 46 des Bauern-Sozialversicherungsgesetzes mit dem Anpassungsfaktor zu vervielfachen. Artikel VII (Schlußbestimmungen) der 49. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 294/1990, gilt, soweit er Pensionen aus der Pensionsversicherung betrifft, sinngemäß auch für die Sonderunterstützungen gemäß § 1 Abs. 1 Z 1 des Sonderunterstützungsgesetzes.
+(5) Die Sonderunterstützung ist mit Wirksamkeit ab 1. Jänner eines jeden Jahres nach Maßgabe der Bestimmungen des § 108h des Allgemeinen Sozialversicherungsgesetzes, des § 50 des Gewerblichen Sozialversicherungsgesetzes bzw. des § 46 des Bauern-Sozialversicherungsgesetzes mit dem Anpassungsfaktor zu vervielfachen. Dabei ist § 617 ASVG anzuwenden. Artikel VII (Schlußbestimmungen) der 49. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 294/1990, gilt, soweit er Pensionen aus der Pensionsversicherung betrifft, sinngemäß auch für die Sonderunterstützungen gemäß § 1 Abs. 1 Z 1 des Sonderunterstützungsgesetzes.
 (6) Hinsichtlich des Anspruches auf Familienbeihilfe ist der Bezug der Sonderunterstützung dem Bezug einer Geldleistung aus der Arbeitslosenversicherung gleichzuhalten.
 (7) (Anm.: aufgehoben durch BGBl. Nr. 153/1996)
 (8) (Anm.: aufgehoben durch BGBl. Nr. 153/1996)
@@ -65,7 +66,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 § 6. Arbeitslosen, die Sonderunterstützung bereits bezogen haben, ist auf Antrag der Fortbezug der Sonderunterstützung zu gewähren, sofern nicht die Anspruchsvoraussetzungen für die Gewährung einer im § 4 genannten Pension erfüllt sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40059386","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40059390","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Krankenversicherung**
 § 7. (1) Die Bezieher von Sonderunterstützung sind gemäß Artikel II Abschnitt 5 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe krankenversichert, daß
@@ -77,39 +78,39 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 (3) Der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 ist von der Sonderunterstützung einzubehalten. Dies gilt jedoch nicht für Ansprüche gemäß Art. IV Abs. 3. Das Ausmaß des einbehaltenen Beitrages beträgt bei Bezügen, die vor dem Jahr 2004 angefallen sind, im Jahr 2005 4,25 vH und im Jahr 2006 und im Jahr 2007 4,75 vH. Bei Bezügen, die im Jahr 2004 angefallen sind, beträgt das Ausmaß des Beitrages im Jahr 2005 3,75 vH, im Jahr 2006 4,25 vH und im Jahr 2007 4,75 vH. Bei Bezügen, die im Jahr 2005 oder später anfallen, beträgt der Beitrag in den Jahren 2005 und 2006 4,25 vH und im Jahr 2007 4,75 vH. Ab dem Jahr 2008 ist der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 in einem Ausmaß, das dem jeweils aktuellen Krankenversicherungsbeitrag für Bezieher einer Pension nach dem ASVG (§ 8 Abs. 1 Z 1 ASVG in Verbindung mit § 73 Abs. 1 Z 1 ASVG) entspricht, von der Sonderunterstützung einzubehalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12111609","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40059392","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Verfahren**
-§ 8. Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt des österreichischen Bergbaues. Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
+§ 8. Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt für Eisenbahnen und Bergbau. Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12111610","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 9","id":"NOR40059393","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 9. Die Versicherungsanstalt des österreichischen Bergbaues hat die gemäß § 44 des Arbeitslosenversicherungsgesetzes 1977 zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei Erfüllung der übrigen Anspruchsvoraussetzungen, allenfalls mit Ausnahme der Wartezeit, gemäß § 1 um Mitteilung zu ersuchen, ob das Arbeitsmarktservice dem Antragsteller eine zumutbare Beschäftigung (§ 1 Abs. 2) vermitteln kann. Das Arbeitsmarktservice hat die Anfrage unverzüglich zu beantworten und den Antragsteller, wenn es ihm auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen keine zumutbare Beschäftigung vermitteln kann, zur Arbeitsvermittlung vorzumerken.
+§ 9. Die Versicherungsanstalt für Eisenbahnen und Bergbau hat die gemäß § 44 des Arbeitslosenversicherungsgesetzes 1977 zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei Erfüllung der übrigen Anspruchsvoraussetzungen, allenfalls mit Ausnahme der Wartezeit, gemäß § 1 um Mitteilung zu ersuchen, ob das Arbeitsmarktservice dem Antragsteller eine zumutbare Beschäftigung (§ 1 Abs. 2) vermitteln kann. Das Arbeitsmarktservice hat die Anfrage unverzüglich zu beantworten und den Antragsteller, wenn es ihm auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen keine zumutbare Beschäftigung vermitteln kann, zur Arbeitsvermittlung vorzumerken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12111611","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40059395","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 10. (1) Das Arbeitsmarktservice hat für Bezieher von Sonderunterstützung bei Vorliegen einer im Sinne des § 1 Abs. 2 zumutbaren Beschäftigungsmöglichkeit eine Kontrollmeldung gemäß § 49 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 vorzuschreiben. Das Arbeitsmarktservice hat die Versicherungsanstalt des österreichischen Bergbaues unverzüglich zu verständigen, wenn ein Bezieher von Sonderunterstützung eine Kontrollmeldung versäumt oder sich weigert, eine zumutbare Beschäftigung anzunehmen, oder die Annahme einer derartigen Beschäftigung vereitelt.
+§ 10. (1) Das Arbeitsmarktservice hat für Bezieher von Sonderunterstützung bei Vorliegen einer im Sinne des § 1 Abs. 2 zumutbaren Beschäftigungsmöglichkeit eine Kontrollmeldung gemäß § 49 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 vorzuschreiben. Das Arbeitsmarktservice hat die Versicherungsanstalt für Eisenbahnen und Bergbau unverzüglich zu verständigen, wenn ein Bezieher von Sonderunterstützung eine Kontrollmeldung versäumt oder sich weigert, eine zumutbare Beschäftigung anzunehmen, oder die Annahme einer derartigen Beschäftigung vereitelt.
 (2) Hat ein Bezieher von Sonderunterstützung trotz Belehrung über die Rechtsfolgen eine Kontrollmeldung unterlassen, ohne hiefür einen triftigen Grund glaubhaft zu machen, gebührt ab dem Tag der versäumten Kontrollmeldung bis zur Geltendmachung des Fortbezuges keine Sonderunterstützung.
 (3) Hat ein Bezieher von Sonderunterstützung sich geweigert, eine zumutbare Beschäftigung anzunehmen oder die Annahme einer derartigen Beschäftigung vereitelt, ist § 10 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Sonderunterstützung tritt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12111612","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40059396","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 11. Personen, die Sonderunterstützung beantragt haben und hiefür mit Ausnahme der Wartezeit gemäß § 1 Abs. 1 die Voraussetzungen erfüllen, ist von der Versicherungsanstalt des österreichischen Bergbaues bis zur Leistungsfeststellung ein Vorschuß gemäß § 368 Abs. 2 ASVG zu gewähren. Dieser Vorschuß ist auf die später gewährte Sonderunterstützung anzurechnen.
+§ 11. Personen, die Sonderunterstützung beantragt haben und hiefür mit Ausnahme der Wartezeit gemäß § 1 Abs. 1 die Voraussetzungen erfüllen, ist von der Versicherungsanstalt für Eisenbahnen und Bergbau bis zur Leistungsfeststellung ein Vorschuß gemäß § 368 Abs. 2 ASVG zu gewähren. Dieser Vorschuß ist auf die später gewährte Sonderunterstützung anzurechnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12111613","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40059398","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 12. (1) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nachgewiesenen Aufwendungen für die Sonderunterstützung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat den Pauschalbetrag im Einvernehmen mit dem Bundesminister für Finanzen und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger festzusetzen.
-(2) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
+§ 12. (1) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nachgewiesenen Aufwendungen für die Sonderunterstützung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat den Pauschalbetrag im Einvernehmen mit dem Bundesminister für Finanzen und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger festzusetzen.
+(2) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12115371","since":"2000-01-01","amended_by":"BGBl. I Nr. 7/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40059400","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Anwendung der Vorschriften des Arbeitslosenversicherungsgesetzes 1958**
-§ 13. Die §§ 8, 9 Abs. 1, 11, 12, 17 Abs. 2 und 22 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 sind sinngemäß anzuwenden.
+§ 13. Die §§ 8, 9, 10, 11, 12, 21a und 22 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 sind mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes die Sonderunterstützung tritt. Bei der Anrechnung von Einkommen aus einer vorübergehenden Beschäftigung sind Sonderzahlungen von der Anrechnung ausgenommen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12111615","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -135,7 +136,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 § 17. Für den Anspruch auf die einmalige Leistung des Bergmannstreuegeldes (§ 281 des Allgemeinen Sozialversicherungsgesetzes) ist der Anfall der Sonderunterstützung dem Anfall einer Leistung aus der Pensionsversicherung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters gleichzuhalten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12111617","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40080850","since":"2005-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 § 18. (1) Zeiten des Bezuges von Sonderunterstützung gelten als Ersatzzeiten im Sinne des § 227 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes.
 (2) Zeiten des Bezuges einer Sonderunterstützung sind bei Anwendung des § 2a Abs. 2 Z 1 des Bauern-Sozialversicherungsgesetzes Zeiten des Bezuges einer Leistung aus der Pensionsversicherung gleichzuhalten.
