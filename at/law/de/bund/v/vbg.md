@@ -1621,7 +1621,7 @@ Sonderausbildung
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12107432","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 76","id":"NOR12108386","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1631,7 +1631,10 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 4. § 44a Abs. 5 in der Fassung des Art. III Z 20 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
 - 5. § 40 Abs. 3 bis 5, § 43 Abs. 2, § 50 Abs. 2 und § 71 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Februar 1993.
 (2) § 26 Abs. 3, § 36 samt Überschrift und § 51 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
-(3) § 26 Abs. 2 (Anm.: in dieser Aufzählung fehlt Abs. 6) und § 35 Abs. 3b bis 3e, die Überschrift vor § 72a, § 72b und § 73c in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
+(3) § 26 Abs. 2 und 6, § 35 Abs. 3b bis 3e, die Überschrift vor § 72a, § 72b und § 73c in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
+(4) Es treten in Kraft:
+- 1. § 59 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. September 1992,
+- 2. § 2c Abs. 2 und 10, § 5 Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 26 Abs. 2 Z 8, § 26 Abs. 2a bis 2e, 7 und 8, § 27, § 27e, § 27g Abs. 2, § 28 Abs. 1, § 28a Abs. 5, § 33, § 33a samt Überschrift, § 36 Abs. 4, § 40 Abs. 3 Z 2 lit. a, § 41 Abs. 1 und 5 Z 2 lit. a, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 48 Abs. 2, § 54 Abs. 1, § 61 Abs. 1, § 70 Abs. 1 und die Anlage zu § 26 Abs. 2a Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. Jänner 1994.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
