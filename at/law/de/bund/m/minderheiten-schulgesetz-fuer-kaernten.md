@@ -105,6 +105,12 @@ language_status: "official"
 § 21. (1) Zur Heranbildung von Lehrern für Volksschulen mit slowenischer oder mit deutscher und slowenischer Unterrichtssprache ist an der Bundeslehrer- und -lehrerinnenbildungsanstalt in Klagenfurt ein ergänzender Unterricht in slowenischer Sprache in einem durch den Lehrplan näher zu bestimmenden Ausmaß zu führen.
 (2) Der ergänzende Unterricht in slowenischer Sprache ist für jene Schüler, die hiezu auf Grund freiwilliger Meldung aufgenommen werden, an Stelle der lebenden Fremdsprache Pflichtgegenstand. Bei der Aufnahme haben die Schüler angemessene Kenntnisse in der slowenischen Sprache nachzuweisen.
 
+## Art. 4 § 22
+<!-- {"label":"Art. 4 § 22","id":"NOR12118265","since":"1959-11-28","amended_by":"BGBl. Nr. 246/1959"} -->
+
+§ 22. (1) Die Abgänger der Bundeslehrer- und -lehrerinnenbildungsanstalt in Klagenfurt, die an dem ergänzenden Unterricht in slowenischer Sprache teilgenommen und die normale Reifeprüfung mit Erfolg abgelegt haben, können sich im Anschluß an die Reifeprüfung oder in einem späteren Zeitpunkt einer ergänzenden Reifeprüfung für den Unterricht an Volksschulen mit slowenischer oder mit deutscher und slowenischer Unterrichtssprache unterziehen.
+(2) Desgleichen können sich Lehrpersonen nach der mit Erfolg abgelegten Lehrbefähigungsprüfung für Volksschulen der ergänzenden Lehrbefähigungsprüfung für den Unterricht an Volksschulen mit slowenischer oder mit deutscher und slowenischer Unterrichtssprache und Lehrpersonen nach der mit Erfolg abgelegten Lehrbefähigungsprüfung für Hauptschulen der ergänzenden Lehrbefähigungsprüfung für den Unterricht an Hauptschulen mit slowenischer Unterrichtssprache oder für den Slowenischunterricht an sonstigen Hauptschulen in Kärnten unterziehen.
+
 ## Art. 4 § 23
 <!-- {"label":"Art. 4 § 23","id":"NOR12118266","since":"1959-04-15"} -->
 
