@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitskräfteüberlassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12103806","since":"1988-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR12107373","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -34,6 +34,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 - 6. die Überlassung von Arbeitskräften im Rahmen sozialer Dienste öffentlicher oder öffentlich geförderter Einrichtungen;
 - 7. die Überlassung von Arbeitskräften bei der Entwicklungshilfe nach dem Entwicklungshilfegesetz, BGBl. Nr. 474/1974.
 (3) Der Abschnitt III (§§ 10 bis 14) dieses Bundesgesetzes ist nur auf die konzessionspflichtige Überlassung von Arbeitskräften anzuwenden.
+(4) § 10 Abs. 1, 3 und 4 ist jedoch bei Überlassung von Arbeitskräften zwischen Konzernunternehmungen (Abs. 1 Z 5) anzuwenden, sofern die Überlassung nicht nur vorübergehend erfolgt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12103807","since":"1988-07-01"} -->
