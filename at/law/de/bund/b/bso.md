@@ -864,6 +864,12 @@ Kategorie D 14 Jahre;
 **Heiz-, Koch- und Kühleinrichtungen**
 § 13.16. Heiz-, Koch- und Kühleinrichtungen einschließlich ihres Zubehörs müssen betriebssicher sein.
 
+## § 1317
+<!-- {"label":"§ 1317","id":"NOR40057144","since":"2004-04-22","amended_by":"BGBl. II Nr. 177/2004"} -->
+
+**Motoren in Fahrgastschiffen**
+§ 13.17. In Fahrgastschiffen dürfen Motoren, die mit Kraftstoff mit einem Flammpunkt bis zu 55° Celsius betrieben oder angelassen werden, nicht verwendet werden.
+
 ## § 1318
 <!-- {"label":"§ 1318","id":"NOR40057145","since":"1976-04-01"} -->
 
@@ -887,6 +893,17 @@ Zulässige Maschinenleistung von Vergnügungsfahrzeugen
 (5) Abs. 4 lit. c gilt nicht für Fahrgastschiffe mit einer zulässigen Anzahl von nicht mehr als zwölf Fahrgästen sowie für Güterschiffe.
 (6) Segelfahrzeuge und Vergnügungsfahrzeuge mit Maschinenantrieb, die behelfsmäßig mit Paddel oder Ruder fortbewegt werden können, müssen damit ausgerüstet sein.
 (7) Die vorgeschriebene Ausrüstung muß stets in gebrauchsfähigem Zustand an Bord sein.
+
+## § 1320
+<!-- {"label":"§ 1320","id":"NOR40057147","since":"2004-04-22","amended_by":"BGBl. II Nr. 177/2004"} -->
+
+**Rettungsmittel**
+§ 13.20. (1) Für Fahrgastschiffe legt die Behörde Art und Anzahl der Rettungsmittel fest.
+(2) Auf Fahrgastschiffen, Güterschiffen und schwimmenden Geräten muß mindestens ein Rettungsring an geeigneter Stelle vorhanden sein. Auf Fahrgastschiffen mit einer zulässigen Anzahl von mehr als 100 Fahrgästen muß für je 100 zugelassene Fahrgäste mindestens ein weiterer Rettungsring vorhanden sein.
+(3) Auf Vergnügungsfahrzeugen mit Maschinenantrieb, auf Fahrzeugen der Berufsfischer und auf Segelfahrzeugen muß für jede an Bord befindliche Person ein geeignetes Rettungsmittel mit mindestens 100 N Auftrieb vorhanden sein.
+(4) Für Kinder unter zwölf Jahren dürfen nur geeignete Rettungswesten mit Kragen oder Rettungskragen verwendet werden.
+(5) Auf Segelfahrzeugen sind nur Rettungswesten und -kragen zulässig.
+(6) Auf Vergnügungsfahrzeugen mit mehr als 30 kW Maschinenleistung und auf Segelschiffen mit festem Ballast muß zusätzlich zu den in Abs. 3 genannten Rettungsmitteln ein geeignetes Rettungswurfgerät mit mindestens 100 N Auftrieb und einer schwimmfähigen Wurfleine von mindestens 10 m Länge mitgeführt werden.
 
 ## § 1401
 <!-- {"label":"§ 1401","id":"NOR40057148","since":"1976-04-01"} -->
