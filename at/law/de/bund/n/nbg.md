@@ -487,6 +487,11 @@ Verfahrens- und Strafbestimmungen
 
 § 80. Die Fälschung oder Verfälschung der von der Oesterreichischen Nationalbank ausgestellten Urkunden wird gleich der Fälschung oder Verfälschung öffentlicher Urkunden nach den Bestimmungen des Strafgesetzbuches bestraft.
 
+## Art. 15 § 81
+<!-- {"label":"Art. 15 § 81","id":"NOR40010258","since":"2000-08-09","amended_by":"BGBl. I Nr. 72/2000"} -->
+
+§ 81. Die Ausgabe und Verwendung von banknotenähnlichen, auf Euro lautenden und für den Umlauf bestimmten Urkunden zu Zahlungszwecken stellt, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung dar und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 3 000 Euro zu bestrafen.
+
 ## Art. 15 § 82
 <!-- {"label":"Art. 15 § 82","id":"NOR12057021","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
 
