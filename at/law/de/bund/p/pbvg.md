@@ -13,7 +13,7 @@ language_status: "official"
 # Post-Betriebsverfassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111765","since":"1996-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR12114999","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **I. TEIL**
 **KOLLEKTIVE RECHTSGESTALTUNG**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Die Bestimmungen des I. Teiles des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, gelten auch für Arbeitsverhältnisse aller Art, sofern die Arbeitnehmer
 - 1. bei der Post und Telekombeteiligungsverwaltungsgesellschaft,
 - 2. bei der Post und Telekom Austria Aktiengesellschaft oder
-- 3. bei juristischen Personen, an denen die in Z 1 und 2 genannten Gesellschaften mit mindestens 50% am Stamm-, Grund- oder Eigenkapital beteiligt sind,
+- 3. bei juristischen Personen, an denen die in Z 1 und 2 genannten Gesellschaften mittelbar oder unmittelbar mit mindestens 50% des Stamm-, Grund- oder Eigenkapitals beteiligt sind,
 beschäftigt sind.
 (2) Die Bestimmungen des 5. Hauptstückes des I. Teiles des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, gelten für alle Betriebe und Unternehmen, die den Bestimmungen des II. Teiles dieses Bundesgesetzes unterliegen.
 
@@ -36,13 +36,13 @@ beschäftigt sind.
 § 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12111767","since":"1996-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR12115000","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **Geltungsbereich**
 § 3. Die Bestimmungen des II. Teiles gelten für
 - 1. die Post und Telekombeteiligungsverwaltungsgesellschaft,
 - 2. die Post und Telekom Austria Aktiengesellschaft,
-- 3. für die Unternehmen, an denen die in Z 1 und 2 genannten Gesellschaften mit mindestens 50% des Stamm-, Grund- oder Eigenkapitals beteiligt sind, sowie
+- 3. für die Unternehmen, an denen die in Z 1 und 2 genannten Gesellschaften mittelbar oder unmittelbar mit mindestens 50% des Stamm-, Grund- oder Eigenkapitals beteiligt sind, sowie
 - 4. für jene Dienststellen des Bundes, die gemäß § 1 Abs. 2 des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, von dessen Geltungsbereich ausgenommen sind.
 
 ## § 4
@@ -185,19 +185,20 @@ beschäftigt sind.
 (2) Die Zahl der Mitglieder bestimmt sich nach der Zahl der am Tag der Wahlausschreibung im Betrieb beschäftigten Arbeitnehmer. Eine spätere Änderung der Zahl der Arbeitnehmer ist auf die Zahl der Mitglieder des Vertrauenspersonenausschusses ohne Einfluß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12111783","since":"1996-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR12115002","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **Personalausschuß**
 § 19. (1) Besteht ein Unternehmen aus mehreren Betrieben und sind mehrere von diesen aus fachlichen oder regionalen Gründen unter administrativer Leitung zusammengefaßt, so ist für diese ein Personalausschuß zu bilden. Für die Post und Telekom Austria Aktiengesellschaft ist jeweils für den Bereich der gemäß § 17 Abs. 3 Poststrukturgesetz, BGBl. Nr. 201/1996, errichteten Personalämter ein Personalausschuß zu errichten.
-(2) Der Wirkungsbereich eines Personalausschusses kann insbesondere unter Berücksichtigung der Zahl der Arbeitnehmer, der Personalstruktur, der räumlichen Entfernung einzelner Betriebe oder der Betriebsorganisation in zwei oder mehrere Personalausschüsse getrennt werden, wenn dies der Wahrung der Interessen der Arbeitnehmer besser entspricht.
-(3) Das Gericht hat auf Grund einer Klage den Wirkungsbereich von Personalausschüssen im Sinne des Abs. 2 festzulegen.
+(2) Abweichend von Abs. 1 kann der Wirkungsbereich eines Personalausschusses, insbesondere unter Berücksichtigung der Zahl der Arbeitnehmer, der Personalstruktur, der räumlichen Entfernung einzelner Betriebe oder der Betriebsorganisation, durch eine vom Zentralausschuß mit dem Betriebsinhaber abzuschließende Betriebsvereinbarung in zwei oder mehrere Personalausschüsse getrennt werden, wenn dies der Wahrung der Interessen der Arbeitnehmer besser entspricht. Auf diese Betriebsvereinbarung ist § 97 Abs. 2 ArbVG anzuwenden.
+(3) Sofern keine Betriebsvereinbarung nach Abs. 2 vorliegt, hat das Gericht auf Grund einer Klage den Wirkungsbereich von Personalausschüssen im Sinne des Abs. 2 festzulegen.
 (4) Zur Klage nach Abs. 3 sind bei Vorliegen eines rechtlichen Interesses der Betriebsinhaber, das Personalvertetungsorgan (§ 9 Abs. 1 Z 3 bis 4), die zuständige freiwillige Berufsvereinigung und die gesetzliche Interessenvertretung der Arbeitnehmer berechtigt. Der Wahlausschuß ist im Verfahren parteifähig.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12111784","since":"1996-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR12115004","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **Zahl der Mitglieder**
 § 20. (1) Der Personalausschuß besteht bei einem Wirkungsbereich mit bis zu 5 000 Arbeitnehmern aus drei Mitgliedern. Bei einem Wirkungsbereich mit mehr als 5 000 Arbeitnehmern erhöht sich für je 2 000 Arbeitnehmer die Zahl der Personalausschußmitglieder um zwei Mitglieder. Bruchteile von 2 000 werden für voll gerechnet. Die Anzahl der Mitglieder beträgt jedoch höchstens elf.
+(1a) Erstreckt sich der Wirkungsbereich eines Personalausschusses auf mehr als ein Bundesland, kann die Zahl seiner Mitglieder durch eine vom Zentralausschuß mit dem Betriebsinhaber abzuschließende Betriebsvereinbarung um eines erhöht werden. Auf diese Betriebsvereinbarung ist § 97 Abs. 2 ArbVG anzuwenden.
 (2) § 18 Abs. 2 gilt mit der Maßgabe, daß an die Stelle des Betriebes der Wirkungsbereich des Personalausschusses tritt.
 (3) In einem Personalausschuß können nur jene wahlwerbenden Gruppen vertreten sein, welche in mindestens einem Vertrauenspersonenausschuß des Personalausschußbereiches ein Mandat erreicht haben.
 (4) Zur Behandlung wichtiger Angelegenheiten kann der Personalausschuß durch Mitglieder von Vertrauenspersonenausschüssen mit beratender Stimme verstärkt werden (verstärkter Personalausschuß). Jede im Personalausschuß vertretene wahlwerbende Gruppe kann zum verstärkten Personalausschuß so viele zusätzliche Mitglieder beiziehen, wie sie Mandate besitzt.
@@ -209,11 +210,12 @@ beschäftigt sind.
 § 21. Wenn ein Unternehmen mehrere Betriebe umfaßt, die eine wirtschaftliche Einheit bilden und zentral verwaltet werden, ist ein Zentralausschuß zu bilden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12111786","since":"1996-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR12115006","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **Zahl der Mitglieder**
 § 22. (1) Der Zentralausschuß besteht in Unternehmen mit bis zu 8 000 Arbeitnehmern aus fünf Mitgliedern. In Unternehmen mit mehr als 8 000 Arbeitnehmern erhöht sich für je 8 000 Arbeitnehmer die Zahl der Mitglieder um zwei. In Unternehmen mit mehr als 24 000 Arbeitnehmern erhöht sich die Zahl der Mitglieder für je 8 000 Arbeitnehmer um ein Mitglied. Bruchteile von 8 000 werden für voll gerechnet. Die Zahl der Mitglieder im Zentralausschuß beträgt höchstens 13.
-(2) Im Zentralausschuß können nur jene wahlwerbenden Gruppen vertreten sein, welche in mindestens einem Personalausschuß ein Mandat erreicht haben.
+(1a) Ist kein Personalausschuß zu errichten, besteht der Zentralausschuß in Unternehmen mit bis zu 5 000 Arbeitnehmern aus drei Mitgliedern. In Unternehmen mit mehr als 5 000 Arbeitnehmern erhöht sich die Zahl der Mitglieder für je 2 000 Arbeitnehmer um zwei Mitglieder. Bruchteile von 2 000 werden für voll gerechnet. Die Anzahl der Mitglieder beträgt jedoch höchstens elf. In Unternehmen mit bis zu 400 Arbeitnehmern können Mitglieder des Zentralausschusses zugleich Mitglieder eines Vertrauenspersonenausschusses sein.
+(2) Im Zentralausschuß können nur jene wahlwerbenden Gruppen vertreten sein, welche in mindestens einem Personalausschuß oder, wo kein Personalausschuß errichtet ist, in einem Vertrauenspersonenausschuß mindestens ein Mandat erreicht haben.
 (3) Zur Behandlung wichtiger Angelegenheiten kann der Zentralausschuß durch Mitglieder von Vertrauenspersonen- oder Personalausschüssen mit beratender Stimme verstärkt werden (verstärkter Zentralausschuß). Jede im Zentralausschuß vertretene wahlwerbende Gruppe kann zum verstärkten Zentralausschuß so viele zusätzliche Mitglieder beiziehen, wie sie Mandate besitzt.
 
 ## § 23
@@ -442,10 +444,10 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 § 46. Vertreter des Personalvertretungsorgans gegenüber dem Betriebsinhaber und nach außen ist der Vorsitzende, bei dessen Verhinderung der Stellvertreter. Das Personalvertretungsorgan kann in Einzelfällen auch andere seiner Mitglieder und in Angelegenheiten, zu deren Behandlung ein geschäftsführender Ausschuß (§ 44 Abs. 4) errichtet wurde, den Vorsitzenden dieses Ausschusses mit der Vertretung nach außen beauftragen. Die Reihenfolge der Stellvertretungen und eine besondere Regelung der Vertretungsbefugnisse sind dem Betriebsinhaber (Leitung der dem Wirkungsbereich des Personalausschusses entsprechenden Einheit, Unternehmensleitung) umgehend mitzuteilen und erlangen erst mit der Verständigung Rechtswirksamkeit.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12111811","since":"1996-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR12115008","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **Kosten der Tätigkeit der Organe**
-§ 47. Die zur ordnungsgemäßen Erfüllung der Aufgaben der Personalvertretungsorgane und der Wahlausschüsse erforderlichen Kosten sind vom Betriebsinhaber zu tragen. Insbesondere sind Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse vom Betriebsinhaber unentgeltlich zur Verfügung zu stellen. Desgleichen hat der Betriebsinhaber unentgeltlich für die Instandhaltung der bereitgestellten Räume und Gegenstände zu sorgen. Wenn es der Umfang der Tätigkeit eines Personalvertretungsorgans erforderlich macht, ist jedenfalls auch eine entsprechende Anzahl von Kanzleikräften beizustellen. Reisekosten sind im unbedingt erforderlichen Ausmaß zu tragen. Näheres ist in der Verordnung des Bundesministers für Arbeit und Soziales über die Geschäftsführung der Personalvertretungsorgane zu regeln.
+§ 47. Die zur ordnungsgemäßen Erfüllung der Aufgaben der Personalvertretungsorgane und der Wahlausschüsse erforderlichen Kosten sind vom Betriebsinhaber zu tragen. Insbesondere sind Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse vom Betriebsinhaber unentgeltlich zur Verfügung zu stellen. Desgleichen hat der Betriebsinhaber unentgeltlich für die Instandhaltung der bereitgestellten Räume und Gegenstände zu sorgen. Wenn es der Umfang der Tätigkeit eines Personalvertretungsorgans erforderlich macht, ist jedenfalls auch eine entsprechende Anzahl von Mitarbeitern beizustellen. Reisekosten sind im unbedingt erforderlichen Ausmaß zu tragen. Näheres ist in der Verordnung des Bundesministers für Arbeit und Soziales über die Geschäftsführung der Personalvertretungsorgane zu regeln.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12111812","since":"1996-07-01"} -->
@@ -531,16 +533,16 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (9) Im übrigen gelten für die Konzernvertretung die §§ 35, 40 Abs. 1, 43 und 47 sinngemäß.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12112265","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 53","id":"NOR12115010","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **ABSCHNITT 5**
 **Behindertenvertrauenspersonen**
-§ 53. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3 Behinderteneinstellungsgesetz - BEinstG, BGBl. Nr. 22/1970) beschäftigt, so sind von diesen eine Behindertenvertrauensperson und deren Stellvertreter zu wählen, die die Vertrauensperson im Fall der Verhinderung vertritt. Sind dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für jede Behindertenvertrauensperson zwei Stellvertreter zu wählen.
+§ 53. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3 Behinderteneinstellungsgesetz – BEinstG, BGBl. Nr. 22/1970) beschäftigt, so sind von diesen eine Behindertenvertrauensperson und deren Stellvertreter zu wählen, die die Vertrauensperson im Fall der Verhinderung vertritt. Sind dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für jede Behindertenvertrauensperson zwei Stellvertreter zu wählen.
 (2) Die Wahl der Behindertenvertrauensperson und deren Stellvertreter ist tunlichst gemeinsam mit der Wahl des Vertrauenspersonenausschusses durchzuführen.
 (3) § 22a Abs. 3 bis 10 und 13 BEinstG gilt nach Maßgabe der folgenden Bestimmungen:
 - 1. Auf die Durchführung und Anfechtung der Wahl sind die Bestimmungen der §§ 24 Abs. 1, 26 Abs. 2 und 28 bis 32 sinngemäß anzuwenden.
 - 2. Für die Tätigkeitsdauer gelten die §§ 33 Abs. 1, 34 und 39 Abs. 1 und 3 sinngemäß.
-- 3. Auf die persönlichen Rechte und Pflichten der Behindertenvertrauensperson und ihrer Stellvertreter sind die §§ 65 bis 71 sinngemäß anzuwenden.
+- 3. Auf die persönlichen Rechte und Pflichten der Behindertenvertrauensperson und ihrer Stellvertreter sind die §§ 65, 66 und 68 bis 71 sinngemäß anzuwenden. In einem Betrieb mit mehr als 400 begünstigten Behinderten ist die Behindertenvertrauensperson von der Arbeitsleistung unter Fortzahlung des Entgelts freizustellen. Die Personalbehindertenvertrauensperson bzw. die Zentralbehindertenvertrauensperson ist freizustellen, wenn im Wirkungsbereich des Personalausschusses bzw. im Unternehmen mehr als 400 begünstigte Behinderte beschäftigt sind.
 (4) Unter sinngemäßer Anwendung der Bestimmungen des § 22a Abs. 11 und 12 BEinstG sind jeweils für den Wirkungsbereich eines Personalausschusses eine Personalbehindertenvertrauensperson und ein Stellvertreter sowie für das Unternehmen eine Zentralbehindertenvertrauensperson und ein Stellvertreter zu wählen.
 (5) Unter sinngemäßer Anwendung der Bestimmungen des § 22a Abs. 13 und 14 BEinstG sind eine Konzernbehindertenvertrauensperson und ein Stellvertreter zu wählen, wobei die im Konzern bestehenden Organe der Behindertenvertretung nach diesem Bundesgesetz und die im Konzern bestehenden Organe der Behindertenvertretung nach dem BEinstG zusammenzuwirken haben.
 
@@ -690,7 +692,7 @@ gelegen ist.
 § 66. Den Mitgliedern der Personalvertretungsorgane ist, unbeschadet einer Bildungsfreistellung nach § 68, die zur Erfüllung ihrer Obliegenheiten erforderliche Freizeit unter Fortzahlung der Bezüge zu gewähren.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12111831","since":"1996-07-01"} -->
+<!-- {"label":"§ 67","id":"NOR12115012","since":"1998-08-01","amended_by":"BGBl. I Nr. 114/1998"} -->
 
 **Freistellung**
 § 67. (1) Folgende Mitglieder der Personalvertretungsorgane sind auf Antrag der Organe von der Arbeitsleistung unter Fortzahlung des Entgelts freizustellen:
@@ -698,9 +700,9 @@ gelegen ist.
   - a) die Mitglieder des Zentralausschusses und der Personalausschüsse und
   - b) in Betrieben mit mehr als 700 Arbeitnehmern ein Mitglied, mit mehr als 3 000 Arbeitnehmern zwei Mitglieder des Vertrauenspersonenausschusses oder
   - c) in Betrieben mit mehr als 400 Arbeitnehmern ein Mitglied, mit mehr als 1 000 Arbeitnehmern zwei Mitglieder des Vertrauenspersonenausschusses, wenn sich der Betrieb über das gesamte Bundesland oder über den Wirkungsbereich eines Personalausschusses erstreckt.
-- 2. In Unternehmen, in denen Vertrauenspersonenausschüsse und ein Zentralausschuß errichtet sind,
-  - a) die Mitglieder des Zentralausschusses und
-  - b) in Betrieben mit mehr als 400 Arbeitnehmern ein Mitglied, mit mehr als 1 000 Arbeitnehmern zwei Mitglieder und für je weitere 3 000 Arbeitnehmer ein weiteres Mitglied des Vertrauenspersonenausschusses.
+- 2. In Unternehmen, in denen Vertrauenspersonenausschüsse und ein Zentralausschuß zu errichten sind,
+  - a) in Unternehmen mit mehr als 400 Arbeitnehmern ein, in Unternehmen mit mehr als 700 Arbeitnehmern drei und in Unternehmen mit mehr als 5 000 Arbeitnehmern sämtliche Mitglieder des Zentralausschusses und
+  - b) in Betrieben mit mehr als 400 Arbeitnehmern ein, mit mehr als 1 000 Arbeitnehmern zwei Mitglieder und für je weitere 3 000 Arbeitnehmer ein weiteres Mitglied des Vertrauenspersonenausschusses.
 - 3. Sind nur Vertrauenspersonenausschüsse errichtet, so sind in Betrieben mit mehr als 150 Arbeitnehmern ein Mitglied, in Betrieben mit mehr als 700 Arbeitnehmern zwei und in Betrieben mit mehr als 3 000 Arbeitnehmern drei Mitglieder und für je weitere 3 000 Arbeitnehmer ein weiteres Mitglied des Vertrauenspersonenausschusses freizustellen.
 (2) Sind in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, in dem eine Freistellung von Mitgliedern der Personalvertretungsorgane gemäß Abs. 1 oder von Betriebsratsmitgliedern nach den Bestimmungen des Arbeitsverfassungsgesetzes nicht möglich ist, mehr als 400 Arbeitnehmer beschäftigt, und ist eine Konzernvertretung gemäß § 51 errichtet, so kann die Konzernvertretung beschließen, daß ein in der Konzernvertretung vertretener Zentralausschuß (Vertrauenspersonenausschuß) oder Betriebsrat (Zentralbetriebsrat) für eines seiner Mitglieder die Freistellung von der Arbeitsleistung unter Fortzahlung des Entgelts in Anspruch nehmen kann. Der Beschluß der Konzernvertretung und der Freistellungsantrag des Zentralausschusses (Vertrauenspersonenausschusses) oder des Betriebsrates (Zentralbetriebsrates) sind der Konzernleitung und dem Inhaber des Betriebes oder des Unternehmens, in dem das freizustellende Mitglied beschäftigt ist, zu übermitteln.
 (3) Sinkt im Zuge einer rechtlichen Verselbständigung (§ 36) die Anzahl der Arbeitnehmer unter die für den Freistellungsanspruch gemäß Abs. 1 erforderliche Anzahl, so bleibt die Freistellung bis zum Ablauf der Tätigkeitsdauer des Personalvertretungsorgans, dem der Freigestellte angehört, aufrecht.
