@@ -311,13 +311,13 @@ für Auskünfte zu sperren.
 § 23. Für die Ausstellung von Dienstpässen und Diplomatenpässen werden keine Bundes-Verwaltungsabgaben eingehoben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12065321","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
+<!-- {"label":"§ 24","id":"NOR40021157","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
 § 24. (1) Wer
 - 1. rechtswidrig ein- oder ausreist (§ 2) oder
 - 2. seinen als verloren oder entfremdet gemeldeten Reisepaß zum Grenzübertritt verwendet,
-begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 30 000 S oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Wiederholungsfall sind bei Vorliegen erschwerender Umstände Geldstrafe und Freiheitsstrafe nebeneinander zu verhängen.
+begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Wiederholungsfall sind bei Vorliegen erschwerender Umstände Geldstrafe und Freiheitsstrafe nebeneinander zu verhängen.
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
 
 ## § 25

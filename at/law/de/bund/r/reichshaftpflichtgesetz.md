@@ -57,17 +57,17 @@ Vertragsbestimmungen, welche dieser Vorschrift entgegenstehen, haben keine recht
 (2) Die Geldrente ist für einen Monat im voraus zu zahlen. Statt der Rente kann der Ersatzberechtigte aus wichtigen Gründen eine Abfindung in Kapital verlangen, wenn die einmalige Zahlung dem Ersatzpflichtigen wirtschaftlich zumutbar ist. Der Anspruch auf die Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Verletzten Unterhalt zu gewähren hat. Für die Geldrente gilt § 1418 Satz 3 ABGB sinngemäß.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12039767","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 7a","id":"NOR40022125","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 7a.
-Der im §. 1a bezeichnete Inhaber der Anlage und der im § 2 bezeichnete Unternehmer haften im Falle des § 7 Abs. 1 nur bis zu einer Jahresrente von 240 000 S.
+Der im §. 1a bezeichnete Inhaber der Anlage und der im § 2 bezeichnete Unternehmer haften im Falle des § 7 Abs. 1 nur bis zu einer Jahresrente von 17 520 Euro.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR12039768","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 7b","id":"NOR40022127","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §. 7b.
-(1) Im Falle des § 1a haftet der Inhaber der Anlage für Sachschaden nur bis zum Betrag von 2 000 000 S, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden.
-(2) Sind auf Grund desselben Ereignisses an mehrere Personen Entschädigungen zu leisten, die insgesamt den Höchstbetrag von 2 000 000 S übersteigen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zu dem Höchstbetrag steht.
+(1) Im Falle des § 1a haftet der Inhaber der Anlage für Sachschaden nur bis zum Betrag von 145 000 Euro, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden.
+(2) Sind auf Grund desselben Ereignisses an mehrere Personen Entschädigungen zu leisten, die insgesamt den Höchstbetrag von 145 000 Euro übersteigen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zu dem Höchstbetrag steht.
 (3) Abs. 1 und 2 gelten nicht für die Beschädigung von Grundstücken.
 
 ## § 8
@@ -127,3 +127,14 @@ Für die Alpen- und Donau-Reichsgaue und für den Reichsgau Sudetenland gilt fol
 (Anm.: Z 2 Übergangsrecht zu den sonstigen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989.)
 - 3. Die Art. I Z 4 (§ 970a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
 (Anm.: Z 4 bis 19 Übergangsrecht zu den sonstigen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989.)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40022129","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 7a und 7b, dRGBl. S 207/1871)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 betrifft andere Rechtsvorschrift)
+- 3. Die Art. 35 Z 7 (§ 970a ABGB), 45 (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), 78 (Reichshaftpflichtgesetz) und 80 (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Dezember 2001 ereignet haben.
+(Anm.: Z 4 bis 30 betrifft andere Rechtsvorschriften)
