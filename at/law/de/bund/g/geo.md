@@ -149,6 +149,15 @@ Amtszeit, Amtsstunden, Gerichtsferien und Urlaube.
 (2) Außerhalb der für den Parteienverkehr bestimmten Zeit werden nur in dringenden Fällen Anträge und Erklärungen zu Protokoll genommen, Akteneinsicht, Auskünfte und Beglaubigungen erteilt.
 (3) Wenn Personen, die wegen Entfernung ihres Wohnsitzes oder aus anderen Gründen den Gang zu Gericht nur schwer wiederholen können, bei Gericht erschienen sind, ist ihr Vorbringen als dringlich im Sinne des vorangehenden Abs. 2 und im Sinne des § 54 Abs. 1 anzusehen. Ganz kurze Auskünfte, deren Ablehnung nicht weniger Zeit erfordert als die Erteilung, sollen in der Regel nicht verweigert werden.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12003869","since":"1953-01-01","amended_by":"BGBl. Nr. 156/1957"} -->
+
+§ 25. Sonn- und Feiertagsruhe.
+(1) An Sonn- und Feiertagen ruht der gerichtliche Dienst, soweit die Vorschriften über das Zivilgerichtliche und das Strafverfahren nichts anderes vorschreiben.
+(2) Bei allen mit Strafsachen befaßten Gerichten ist jedoch Vorsorge zu treffen, daß dringliche Geschäfte auch an Sonn- und Feiertagen vorgenommen werden können. Der Gerichtsvorsteher hat die Richter und sonstigen Bediensteten zu bestimmen, die abwechselnd zu diesem Zwecke im Gerichtshause zu erscheinen oder sich hiezu bereit zu halten haben.
+(3) Als Feiertage im Sinne der §§ 100, 126 und 221 ZPO., des § 30 EO. und des § 6 StPO. gelten die im Feiertagsruhegesetz in seiner jeweiligen Fassung genannten Feiertage.
+(4) Bei der Anberaumung von Tagsatzungen und bei sonstigen Ladungen vor Gericht ist, wenn möglich, auf die nach dem Glaubensbekenntnis der Beteiligten in Betracht kommenden Feiertage in der Weise Rücksicht zu nehmen, daß niemand an solchen Tagen zum Erscheinen vor Gericht genötigt wird.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12003870","since":"1953-01-01"} -->
 
