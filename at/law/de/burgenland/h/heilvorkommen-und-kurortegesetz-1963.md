@@ -320,11 +320,11 @@ Für nachstehende Personen können vom Bürgermeister Ermäßigungen der Kurtaxe
 | i) | Kinder und Enkelkinder von Kurgästen vom 6. bis zum 16. Lebensjahr | 50 v.H. |
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010550","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
+<!-- {"label":"§ 25","id":"LBG40010551","since":"1982-10-29","amended_by":"LGBl. Nr. 45/1982"} -->
 
 **§ 25**
 **Ausmaß und Berechnung der Kurtaxen**
-(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens einem, höchstens aber sechs Schilling. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
+(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens einem, höchstens aber 15 Schilling. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
 (2) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigem Aufenthalt der Ankunfts- und Abreisetag als 1 Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu 3 Monaten berechnet werden.
 
 ## § 26
