@@ -1442,15 +1442,27 @@ Lehrverpflichtung überschreitet, mit der Maßgabe anzuwenden, daß
 tritt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12098085","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
+<!-- {"label":"§ 62","id":"NOR12101773","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
 
-Überstellung
-§ 62. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
+Vergütung für Schulpraktika
+§ 62. (1) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten der Wirtschaftspädagogischen Studienrichtung im Schulpraktikum betraut ist, gebührt für die Betreuung einer Gruppe von Studenten im Ausmaß von 12 Semesterwochenstunden eine Vergütung in der vierfachen Höhe des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
+(2) Für die im Zusammenhang mit den Unterrichtsstunden im Schulpraktikum der Wirtschaftspädagogischen Studienrichtung gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 55 vH des Gehaltes der Gehaltsstufe 11 der Verwendungsgruppe L PA. 33 vH dieser Vergütung gelten als Überstundenzuschlag.
+(3) Die Vergütung nach den Abs. 1 und 2 gebührt für die Betreuung einer Studentengruppe von vier Studenten. Umfaßt die Gruppe weniger Studenten, so vermindert sich der Vergütungsbetrag
+- 1. nach Abs. 1 um 10 vH,
+- 2. nach Abs. 2 um 20 vH
+je Studenten, um den die Zahl vier unterschritten wird. Auf die für die Höhe der Vergütung maßgebende Zahl der Studenten sind alle Studenten der Gruppe anzurechnen, die zumindest während des gesamten ersten Monats des Schulpraktikums tatsächlich am Schulpraktikum teilnehmen.
+(4) Die Vergütungen nach den Abs. 1 bis 3 gebühren im Verhältnis des Ausmaßes, in dem der Lehrer in diesem Schulpraktikum verwendet wird, zum Gesamtausmaß von 12 Semesterwochenstunden, wenn
+- 1. das Schulpraktikum nur sechs Semesterwochenstunden umfaßt,
+- 2. der Lehrer nur in einem Teil der 12 Semesterwochenstunden im Schulpraktikum verwendet wird,
+- 3. das Schulpraktikum nur zum Teil im betreffenden Semester liegt bzw.
+- 4. der Lehrer nur zum Teil im Schulpraktikum verwendet wird.
+(5) Die Vergütungen für Schulpraktika sind semesterweise im nachhinein abzurechnen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12098086","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
+<!-- {"label":"§ 63","id":"NOR12101774","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
 
-§ 63. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+Überstellung
+§ 63. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12098087","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
@@ -2463,20 +2475,11 @@ ist ab 1. Juli 1981 bei der Anwendung des § 12a Abs. 9 zweiter und dritter Satz
 (2) Das bisherige Gehalt und die gemäß Abs. 1 zu berücksichtigenden Zulagen sind um jenen Hundertsatz zu erhöhen, um den sich das ab 1. Jänner 1981 geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht. Ist die sich auf diese Weise ergebende Summe von Gehalt und Zulagen nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161396","since":"1984-07-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161412","since":"1985-02-01"} -->
 
 Artikel IX
-(Anm.: Zu § 72 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Dieser Artikel ist auf die nachstehend angeführten Beamten anzuwenden:
-- 1. Beamte, die sich am 1. Juli 1985 im Dienststand befinden und an diesem Tage der Dienststufe 3 der Dienstklasse V der Verwendungsgruppe W 2 angehören,
-- 2. Beamte, die in der Zeit vom 1. Juli 1984 bis zum 30. Juni 1985 als Angehörige der Dienststufe 3 der Dienstklasse V der Verwendungsgruppe W 2 durch Versetzung oder Übertritt in den Ruhestand oder durch Tod aus dem Dienststand ausscheiden.
-(2) Für die im Abs. 1 angeführten Beamten kann zum Ausgleich von Härten, die sich für sie gegenüber Laufbahnen vergleichbarer, ab dem 1. Juli 1984 in die Dienstklasse V der Verwendungsgruppe W 2 beförderter Beamter ergeben haben, der für die dienst- und besoldungsrechtliche Stellung in der Dienstklasse V maßgebende Tag vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler neu festgesetzt werden. Solche Maßnahmen sind ausschließlich aus Anlaß der für Beamte der Dienststufe 3 der Verwendungsgruppe W 2 mit 1. Juli 1984 eingetretenen Änderung der Beförderungspraxis für Beförderungen in die Dienstklasse V zulässig. Das Höchstausmaß der Verbesserung in der Dienstklasse V darf eineinhalb Jahre nicht übersteigen.
-(3) Eine Maßnahme nach Abs. 2 ist nur insoweit zulässig, als der Beamte nicht ohnehin durch eine Ernennung, die im Juli 1984 oder danach wirksam geworden ist, der Begünstigung der im Abs. 2 angeführten Änderung der Beförderungspraxis teilhaftig geworden ist.
-(4) Die Maßnahmen nach Abs. 2 werden für
-- 1. die im Abs. 1 Z 1 angeführten Beamten mit 1. Juli 1985 und
-- 2. die im Abs. 1 Z 2 angeführten Beamten mit dem Ersten jenes Monats, in (mit) dem sie aus dem Dienststand ausscheiden,
-wirksam.
-(5) Bei der Anwendung der Abs. 2 bis 4 ist zu prüfen, ob sich unter der Annahme, die im Abs. 2 angeführte Änderung der Beförderungspraxis wäre bereits entsprechend früher in Kraft getreten, für den Beamten zu dem gemäß Abs. 4 für ihn maßgebenden Tag eine günstigere dienst- beziehungsweise besoldungsrechtliche Stellung ergeben hätte als jene, die ihm an diesem Tage tatsächlich zukommt. Beim angeführten Vergleich ist insbesondere auf die Verwendung (Funktion) und die Leistungsfeststellung (Dienstbeurteilung) des Beamten sowie auf den Tag der Wirksamkeit der Ernennung des Beamten Bedacht zu nehmen. Hiebei sind jene Bewertung des Arbeitsplatzes und jene Leistungsfeststellung beziehungsweise Dienstbeurteilung zugrunde zu legen, die am 1. Juli 1984 maßgebend gewesen sind.
+(Anm.: Zu dem § 62 Abs. 2 GG 1956)
+Auf die Vergütung nach § 62 Abs. 2 des Gehaltsgesetzes 1956 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161385","since":"1985-01-01"} -->
