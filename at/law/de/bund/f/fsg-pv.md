@@ -229,17 +229,17 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (3) (Anm.: aufgehoben durch BGBl. II Nr. 111/1998)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40010450","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40026972","since":"2002-01-12","amended_by":"BGBl. II Nr. 15/2002"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
-| 1. | für theoretische Fahrprüfung je Antritt | 100 S |
-| 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse | 450 S |
-| 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E je Klasse oder Unterklasse | 700 S |
+| 1. | für theoretische Fahrprüfung je Antritt | 7,20 Euro |
+| 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse | 32,70 Euro |
+| 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E je Klasse oder Unterklasse | 50,80 Euro |
 (2) Sagt der Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht spätestens 48 Stunden, wobei Sonn- und Feiertage nicht mitgerechnet werden, vor dem angesetzten Prüfungstermin bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 7 genannten Gründen erfolgt ist.
 (3) Aus den Prüfungsgebühren hat die Behörde oder die vom Landeshauptmann bestellte Stelle zu vergüten:
 - 1. Für die Gutachtertätigkeit:
-  - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 1 Z 2 und 3 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 80.000 S nicht überschreiten darf;
+  - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 1 Z 2 und 3 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 5 813 Euro nicht überschreiten darf;
   - b) einem Fahrprüfer, der nicht dem Personalstand einer Gebietskörperschaft angehört oder zwar diesem angehört, aber die Fahrprüfungen in seiner Freizeit abnimmt, 90 vH der in Abs. 1 Z 2 und 3 genannten Beträge;
 - 2. für den Zeitaufwand einem Fahrprüfer gemäß Z 1 lit. b 25 vH der gemäß Abs. 2 verfallenen Prüfungsgebühr;
 - 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 Z 2 und 3 genannten Beträge;
@@ -254,13 +254,14 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (2) Bis zum 1. Juli 1998 dürfen als Prüfungsfahrzeuge für die Klasse D auch Fahrzeuge der Klasse D verwendet werden, die eine Länge von mindestens 8 m aufweisen. Bis zum 1. Juli 1999 ist für Prüfungsfahrzeuge für die Klasse D § 63a Abs. 1 KDV, BGBl. Nr. 399/1967, in der Fassung BGBl. II Nr. 78/1998 nicht anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12158916","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 18","id":"NOR40026973","since":"2002-01-12","amended_by":"BGBl. II Nr. 15/2002"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
 (2) §§ 1 bis 3 dieser Verordnung treten am 25. Mai 1998 in Kraft.
 (3) Mit dem Inkrafttreten dieser Verordnung treten die §§ 36, 37, 37a, 37b, 38 und 66 Abs. 1 Z 7 und 8 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
 (4) § 16 dieser Verordnung tritt mit Ablauf des 31. Juli 1998 außer Kraft.
+(5) § 15 Abs. 1 und Abs. 3 in der Fassung BGBl. II Nr. 15/2002 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzblattes folgenden Tag, in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40010452","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
