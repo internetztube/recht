@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Diese Verordnung tritt mit 1. Oktober 1973 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12131755","since":"1997-06-05","amended_by":"BGBl. II Nr. 144/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR12142203","since":"1998-10-10","amended_by":"BGBl. II Nr. 363/1998"} -->
 
 Anlage
 Die folgende Liste enthält unter Angabe des Rezeptpflichtstatus
@@ -114,11 +114,11 @@ ACADESIN RP
 ACAMPROSAT RP
 ACARBOSE RP
 ACEBUTOLOL RP
+ACECLOFENAC RP
 ACEDIASULFON RP
 ACEMETACIN RP
 ACENOCOUMAROL RP
 ACEPROMAZIN RP
-Acetanilid NR
 ACETAZOLAMID RP
 ACETYLCHOLIN CHLORID RP
 ACETYLCYSTEIN RP, R65
@@ -157,7 +157,7 @@ ALMASILAT RPF, W9
 ALOXIPRIN RP, R56, W8, W9
 ALPRAZOLAM NR
 ALPROSTADIL NR
-ALTEPLAS NR
+ALTEPLASE NR
 Aluminiumverbindungen, magensaftlösliche
 zur oralen Anwendung RPF, W9
 Aluminium acetylsalicylat RP, R56, W8, W9
@@ -186,8 +186,8 @@ AMINOPHYLLIN RP
 AMINOQUINURID RP
 p-Aminosalicylsäure RP
 AMIODARON NR
-AMIPHENAZOL RP
 AMISULPRID RP
+AMITRAZ RP
 AMITRIPTYLIN NR
 AMLODIPIN RP
 AMOROLFIN RP
@@ -198,9 +198,9 @@ AMPROLIUM RP
 Amylmetacresol RP, R8
 Amylnitrit RP
 ANASTROZOL NR
+ANCROD RP
 ANDROSTANOLON RP
-ANIRACETAM RP
-ANISTREPLAS RP
+ANISTREPLASE RP
 ANTAZOLIN RP, R29
 1,2,10-Anthra-triol RP
 Antimon und seine Verbindungen RP
@@ -212,6 +212,7 @@ APRAMYCIN NR
 APRINDIN NR
 APROTININ RP
 ARBUTAMIN RP
+ARCITUMOMAB NR
 Arecolin RP
 Arsen und seine Verbindungen NR
 ARTICAIN RP
@@ -220,6 +221,7 @@ ASTEMIZOL RP
 ATENOLOL RP
 3-Äthyl-5,5-dimethyl-oxazolidin-2,4-dion RP
 ATIPAMEZOL NR
+ATORVASTATIN RP
 ATOVAQUON NR
 ATRACURIUM BESILAT RP
 Atropin RP
@@ -253,7 +255,6 @@ BENDAZAC RP, R64
 BENDROFLUMETHIAZID RP
 BENETHAMIN PENICILLIN NR
 BENSERAZID RP
-BENSULDAZINSÄURE RP
 Benzaldehydcyanhydrin RP
 BENZATHIN BENZYLPENICILLIN NR
 BENZATROPIN RP
@@ -264,7 +265,7 @@ Benzoylperoxid RP
 BENZYDAMIN RP, R64
 BENZYLPENICILLIN NR
 Benzylphenylglykolat RP
-BETACAROTEN RP, R28, R29
+BETACAROTEN RP, R28, R29, W13
 BETAHISTIN RP
 BETAMETHASON NR
 BETAXOLOL RP
@@ -279,6 +280,7 @@ Bleiverbindungen RP, R29
 BLEOMYCIN NR
 BOPINDOLOL RP
 BORNAPRIN RP
+BRIMONIDIN RP
 BROMAZEPAM NR
 5-Brom-4'-chlorsalicylanilid RP, R29
 BROMHEXIN RP, R54
@@ -313,10 +315,12 @@ CAFEDRIN RP
 CALCIPOTRIOL RP
 CALCITONIN RP
 CALCITRIOL RP
+Calcium 5-methyltetrahydrofolat RP
 CALCIUM DOBESILAT RP
 CALCIUM LEVOFOLINAT RP
 CAMBENDAZOL RP
 CAMYLOFIN RP
+CANDESARTAN CILEXETIL RP
 CANRENOINSÄURE NR
 CAPREOMYCIN NR
 Capsaicin RP, R32
@@ -347,6 +351,7 @@ CEFALORIDIN NR
 CEFALOTIN NR
 CEFAMANDOL NR
 CEFAZOLIN NR
+CEFDINIR NR
 CEFEPIM NR
 CEFETAMET NR
 CEFIXIM NR
@@ -356,11 +361,11 @@ CEFOPERAZON NR
 CEFOTAXIM NR
 CEFOTETAN NR
 CEFOTIAM NR
+CEFOXITIN NR
 CEFPIROM NR
 CEFPODOXIM NR
 CEFPROZIL NR
 CEFQUINOM NR
-CEFRADIN NR
 CEFSULODIN NR
 CEFTAZIDIM NR
 CEFTIBUTEN NR
@@ -369,6 +374,7 @@ CEFTIZOXIM NR
 CEFTRIAXON NR
 CEFUROXIM NR
 CELIPROLOL RP
+CERIVASTATIN RP
 CERTOPARIN RP
 CERULETID RP
 CETIRIZIN RP
@@ -388,7 +394,6 @@ Chlorate RP
 CHLORDIAZEPOXID NR
 CHLORMADINON RP
 CHLORMETHIN NR
-CHLORMEZANON RP
 CHLORMIDAZOL RP
 CHLOROBUTANOL RP, R25, W1
 CHLOROQUIN RP
@@ -410,13 +415,13 @@ Chromverbindungen RP
 Chrysarobin RP
 CICLOPIROX RP
 CICLOSPORIN NR
+CIDOFOVIR NR
 CILASTATIN NR
 CILAZAPRIL RP
 CIMETIDIN RP
 CINCHOCAIN RP
 CINNARIZIN RP, R29
 CINOLAZEPAM NR
-CINOXACIN NR
 CIPROFLOXACIN NR
 CISAPRID RP
 CISATRACURIUM BESILAT RP
@@ -458,7 +463,7 @@ CLOXIQUIN RP, R29
 CLOZAPIN NR
 Cobalt und seine Verbindungen RP, R9
 Colchicin NR
-COLECALCIFEROL RP, R27, R29
+COLECALCIFEROL RP, R27, R29, W16
 COLESTYRAMIN RP
 COLFOSCERIL PALMITAT RP
 COLISTIN NR
@@ -489,6 +494,7 @@ Cytidin-5'-phosphat RP
 DACARBAZIN NR
 DACTINOMYCIN NR
 DALTEPARIN RP
+DANAPAROID RP, R30
 DANAZOL RP
 DANOFLOXACIN NR
 DANTROLEN RP
@@ -505,6 +511,7 @@ DEMECLOCYCLIN NR
 DEQUALINIUM CHLORID RP, R22
 DESFLURAN RP
 DESIPRAMIN NR
+DESIRUDIN NR
 DESLANOSID RP
 DESMENINOL RP
 DESMOPRESSIN RP
@@ -518,12 +525,12 @@ DEXBROMPHENIRAMIN RP, R29
 DEXCHLORPHENIRAMIN RP, R29
 DEXFENFLURAMIN NR
 DEXIBUPROFEN RP
+DEXKETOPROFEN RP
 DEXRAZOXAN NR
 DEXTRANOMER RP
 DEXTROMETHORPHAN RP, R51
 DIACEREIN RP
 2-Diäthylaminoäthanol RP, R35
-DIAVERIDIN RP
 DIAZEPAM NR
 DIBENZEPIN NR
 2,4-Dichlorbenzylalkohol RP, R11
@@ -568,19 +575,21 @@ DIPROPHYLLIN RP
 DIPYRIDAMOL RP
 DIRITHROMYCIN NR
 DISOPYRAMID RP
+Distickstoffmonoxid RP
 DISTIGMIN BROMID RP
 DISULFIRAM NR
 DITHRANOL RP
-DIXYRAZIN RP
+Dixyrazin RP
 DOBUTAMIN RP
 DOCETAXEL NR
+DOLASETRON RP
 DOMPERIDON RP
+DONEPEZIL RP
 DOPAMIN RP
 DORAMECTIN NR
 DORNASE ALFA NR
 DORZOLAMID RP
 DOSULEPIN NR
-DOXACURIUM CHLORID NR
 DOXAPRAM NR
 DOXAZOSIN RP
 DOXEPIN NR
@@ -589,7 +598,6 @@ DOXYCYCLIN NR
 DOXYLAMIN RP
 DROFENIN RP
 DROPERIDOL RP
-DROXICAM RP
 DYDROGESTERON RP
 EBASTIN RP
 ECONAZOL RP
@@ -599,12 +607,10 @@ EDRECOLOMAB NR
 Eisenoxid, paramagnetisch-
 Ammoniumpolystyrolsulfonat-Aggregat RP
 Eisenoxid, superparamagnetisch RP
-Eisen (III)-Phosphorsäure-Zitronensäurekomplex RP
 Eisen (II) - Salze und Chelate RP, R46
 Chinin-Eisen-Citrat RPF
 ELCATONIN RP
 EMBUTRAMID RP
-EMEPRONIUM BROMID RP
 EMEPRONIUM CARRAGENAT RP
 Emetin RP
 ENALAPRIL RP
@@ -619,12 +625,12 @@ EPINEPHRIN RP
 EPIRUBICIN NR
 EPOETIN ALFA RP
 EPOETIN BETA RP
-EPOETIN GAMMA RP
 EPOPROSTENOL NR
-Epoxyproscillaridin-3'-methyläther RP
 EPRAZINON RP
+EPRINOMECTIN NR
+EPROSARTAN RP
 EPTACOG ALFA (Faktor VII) NR
-ERGOCALCIFEROL RP, R27, R29
+ERGOCALCIFEROL RP, R27, R29, W16
 ERGOMETRIN RP
 ERGOTAMIN RP
 ERITRIT TETRANITRAT RP
@@ -652,11 +658,9 @@ ETOFIBRAT RP
 ETOFYLLIN RP
 ETOMIDAT RP
 ETOPOSID NR
-ETOZOLIN RP
 FAMCICLOVIR NR
 FAMOTIDIN RP
 FEBANTEL RP
-FEDOTOZIN RP
 FELBAMAT RP
 FELBINAC RP, R64
 FELODIPIN RP
@@ -677,9 +681,11 @@ FIBRINOGEN RP
 FIBRINOLYSIN RP
 FILGRASTIM NR
 FINASTERID RP
+Fipronil RP
 FLAVOXAT RP
 FLECAINID RP
 FLEROXACIN NR
+FLORFENICOL NR
 FLUBENDAZOL RP
 FLUCLOXACILLIN NR
 FLUCONAZOL RP
@@ -709,7 +715,6 @@ FLUOXETIN NR
 FLUPENTIXOL RP
 FLUPHENAZIN RP
 FLUPREDNIDEN NR
-FLUPREDNISOLON NR
 FLURAZEPAM NR
 FLURBIPROFEN RP
 FLUTAMID NR
@@ -731,6 +736,7 @@ FRAMYCETIN NR
 FURALTADON RP
 FUMAGILLIN RP, RPF vet.
 FURAZOLIDON RP
+FUROMIN RP
 FUROSEMID RP
 FUSAFUNGIN NR
 FUSIDINSÄURE NR
@@ -746,9 +752,7 @@ GANCICLOVIR NR
 GEMCITABIN NR
 GEMFIBROZIL RP
 GENTAMICIN NR
-GEPEFRIN RP
 GESTODEN RP
-GESTONORON RP
 GLIBENCLAMID RP
 GLIBORNURID RP
 GLICLAZID RP
@@ -759,19 +763,17 @@ GLISOXEPID RP
 GLUCAGON RP
 GLUCOSAMIN RP
 GLYCOPYRRONIUM BROMID RP
-Glycosaminoglycuronane, sulfatiert,
-niedermolekular RP, R30
 Glycyrrhetinsäure RP
 GOLD und seine Verbindungen RP
 GONADORELIN NR
 GOSERELIN NR
 GRAMICIDIN NR
 GRANISETRON RP
+GREPAFLOXACIN NR
 GRISEOFULVIN NR
 Guajacol RP
 GUANABENZ RP
 GUANETHIDIN RP
-GUANFACIN RP
 Guanosin RP
 Guanosin-5'-monophosphat RP
 Hämatoporphyrin RP, R48
@@ -782,7 +784,6 @@ HALOPERIDOL RP
 HALOTHAN RP
 HEPARIN und Heparinoide RP, R30
 HEPTAMINOL RP
-Heptenophos RP
 n-Heptyl-2-phenylglycinat RP
 Hexakaliumhexanatriumtrihydrogenpentacitrat RP
 Hexamethylentetramin RP
@@ -813,30 +814,30 @@ Hyoscyamin RP
 IBANDRONSÄURE NR
 IBOPAMIN RP
 IBUPROFEN RP, R61,W10, R64
+IBUTILID RP
 IDARUBICIN NR
-IDROCILAMID RP
+IDEBENON RP
 IFOSFAMID NR
+IGOVOMAB NR
 ILOPROST NR
 IMIPENEM NR
 IMIPRAMIN NR
 INDAPAMID RP
 INDENOLOL RP
+INDINAVIR NR
 INDOBUFEN RP
 INDOMETACIN RP, R64
 INDORAMIN RP
 INOSIN RP
-INOSITOL NICOTINAT RP, R38
 INSULIN RP
 INSULIN LISPRO RP
 INTERFERON ALFA NR
 INTERFERON BETA NR
 INTERFERON GAMMA NR
 Interleukin-2(des-alanyl-1, serin-125) NR
-Intrinsic Factor RP
 IOBITRIDOL RP
 IODAMID RP
 IODIXANOL RP
-IODOXAMINSÄURE RP
 IOGLICINSÄURE RP
 IOHEXOL RP
 IOMEPROL RP
@@ -859,7 +860,6 @@ ISOFLURAN RP
 ISONIAZID RP
 ISOPRENALIN RP, R29
 ISOPROPAMID JODID RP
-1-(4-Isopropylphenyl)-3-phenyl-1,3-propandion RP
 ISOSORBID RP
 ISOSPAGLUMINSÄURE RP
 ISOTRETINOIN NR
@@ -887,12 +887,14 @@ Kupfer und seine Verbindungen RP, R10
 LABETALOL RP
 LACIDIPIN RP
 LACTITOL RP, R71
+LAMIVUDIN NR
 LAMOTRIGIN RP
 LANATOSID C RP
 LANREOTID NR
 LANSOPRAZOL RP
-LATAMOXEF NR
+LATANOPROST RP
 LENOGRASTIM NR
+LEPIRUDIN NR
 LERCANIDIPIN RP
 LETROZOL NR
 LEUPRORELIN NR
@@ -900,9 +902,9 @@ LEVAMISOL RP
 LEVOBUNOLOL RP
 LEVOCABASTIN RP
 LEVODOPA RP
+LEVOFLOXACIN NR
 LEVOMEPROMAZIN RP
 LEVONORGESTREL RP
-LEVOPROTILIN NR
 LEVOTHYROXIN RP
 LIDOCAIN RP
 LINCOMYCIN NR
@@ -925,6 +927,7 @@ LORMETAZEPAM NR
 LORNOXICAM RP
 LOSARTAN RP
 LOVASTATIN RP
+LUFENURON RP
 LUPROSTIOL RP
 LYMECYCLIN NR
 LYNESTRENOL RP
@@ -932,13 +935,13 @@ LYPRESSIN RP
 MAGALDRAT RPF, W9
 Magnesium-L-aspartat RP
 Magnesium pyrrolidoncarboxylat RP
+MANGAFODIPIR NR
 Manganverbindungen RP, R12
 Kaliumpermanganat RPF
 MAPROTILIN RP
 MEBENDAZOL RP
 MEBEVERIN RP
 MEBEZONIUM JODID RP
-MECASERMIN RP
 MECLOFENAMINSÄURE RP
 MECLOFENOXAT NR
 MECLOXAMIN RP
@@ -978,22 +981,17 @@ MESUXIMID RP
 METACYCLIN NR
 METAMIZOL RP
 METENOLON RP
-METERGOLIN RP
 METFORMIN RP
 METHAPYRILEN RP
 METHAZOLAMID RP
 METHENAMIN RP
 METHOHEXITAL NR
 METHOTREXAT NR
-METHOXAMIN RP
-Methoxsalen RP
-METHOXYFLURAN RP
 5-Methoxypsoralen RP
+8-Methoxypsoralen RP
 8-Methyl-8-azabicyclo(3,2,1)oct-3-yl benzilat RP
 METHYLBENACTYZIUM BROMID RP
-3-(4-Methylbenzyliden)-campher RP
 METHYLDOPA RP
-2,2'-Methylen-bis-(6-brom-4-chlorphenol) RP, R17
 N-Methylephedrin RP
 METHYLERGOMETRIN RP
 METHYLPHENOBARBITAL NR
@@ -1011,6 +1009,7 @@ METRONIDAZOL RP
 MEXILETIN RP
 MEZLOCILLIN NR
 MIANSERIN RP
+MIBEFRADIL RP
 MICONAZOL RP
 MIDAZOLAM NR
 MIDODRIN RP
@@ -1035,6 +1034,7 @@ MOLSIDOMIN RP
 Molybdate RP, R47
 MOMETASON NR
 Monochloressigsäure RP
+Monoklonaler Anti-Melanom-Antikörper, Fragment NR
 MORACIZIN RP
 MORANTEL RP
 MOROCTOCOG ALFA (Faktor VIII) RP
@@ -1057,6 +1057,7 @@ NANDROLON RP
 NAPHAZOLIN RP
 2-Naphthol RP
 NAPROXEN RP
+NARATRIPTAN RP
 Natriumdichlorisocyanurat RP
 als Kontaktlinsenpflegemittel RPF
 Natrium Formaldehydsulfoxylat RP
@@ -1099,7 +1100,6 @@ NITROFURANTOIN RP
 Nitroglycerin RP
 NITROSCANAT RP, R35
 NIZATIDIN RP
-NOMEGESTROL RP
 NONIVAMID RP, R32
 NORDAZEPAM NR
 NOREPINEPHRIN RP
@@ -1118,6 +1118,7 @@ OCTODRIN RP
 OCTREOTID RP
 OFLOXACIN NR
 OLAFLUR RP
+OLANZAPIN NR
 OLEANDOMYCIN NR
 OLSALAZIN RP
 OMEPRAZOL RP
@@ -1142,6 +1143,7 @@ OXOMEMAZIN RP
 2-Oxo-3-methylvaleriansäure RP
 2-Oxo-4-methylvaleriansäure RP
 2-Oxo-3-phenylpropionsäure RP
+OXOLINSÄURE RP
 OXYBUPROCAIN RP
 für Anwendung am Auge NR
 OXYBUTYNIN RP
@@ -1181,7 +1183,6 @@ PERINDOPRIL RP
 PERPHENAZIN RP
 PHENAZON RPF, W7
 PHENAZOPYRIDIN RP
-PHENINDION RP
 PHENIRAMIN RP
 PHENOBARBITAL NR
 Phenol RP, R39
@@ -1231,12 +1232,14 @@ POLICRESULEN RP, R39
 POLIDOCANOL RP, R14
 POLIHEXANID RP
 als Kontaktlinsenpflegemittel RPF
+POLYCARBOPHIL RP
 POLYESTRADIOL PHOSPHAT RP
 Polyestriolphosphat RP
 POLYMYXIN B NR
 Polystyrolsulfonsäure RP
 POLYVIDON IOD RP
 PRAJMALIUM BITARTRAT RP
+PRANOPROFEN RP
 PRASTERON RP
 PRAVASTATIN RP
 PRAZEPAM NR
@@ -1248,7 +1251,6 @@ PREDNISON NR
 PRIFINIUM BROMID RP
 PRILOCAIN RP
 PRIMIDON RP
-PROBUCOL RP
 PROCAIN RP, R45
 PROCAINAMID RP
 PROCARBAZIN NR
@@ -1286,7 +1288,6 @@ PYRITHION-ZINK RP
 PYRITINOL RP
 Pyrogallol RP
 PYRVINIUM EMBONAT RP
-QUAZEPAM NR
 Quecksilber und seine Verbindungen RP
 Quecksilberamidochlorid RP, R40, W6
 Rotes Quecksilbersulfid RPF
@@ -1295,27 +1296,33 @@ QUINAPRIL RP
 QUINAPRILAT RP
 QUINUPRAMIN NR
 RACEPHEDRIN RP, R26
+RAFOXANID RP
 RALTITREXED NR
 RAMIFENAZON RPF, W7
 RAMIPRIL RP
 RANITIDIN RP
 Raubasin RP
-REMIFENTANIL NR
+REBOXETIN NR
 REMOXIPRID RP
 REPROTEROL RP
 RESCINNAMIN RP
 RESERPIN RP
 Resorcin RP, R35
+RETEPLASE NR
 RETINOL RP, R29, R63, W11
+REVIPARIN RP
 RIBAVIRIN NR
 RIFABUTIN NR
 RIFAMPICIN NR
 RIFAMYCIN NR
+RIFAXIMIN NR
 RILMENIDIN RP
 RILUZOL NR
+RIMEXOLON NR
 RISPERIDON RP
+RITONAVIR NR
 ROCURONIUM BROMID NR
-ROLITETRACYCLIN NR
+ROPINIROL RP
 ROPIVACAIN RP
 ROXARSON NR
 ROXATIDIN RP
@@ -1328,11 +1335,13 @@ SALMETEROL RP
 Salpetersäure RP
 Salpetrige Säure RP
 SALVERIN RP
+SAQUINAVIR NR
 SARGRAMOSTIM NR
 Scopolamin RP
 SELEGILIN NR
 Selensulfid RP, R37
 SERMORELIN RP
+SERTINDOL RP
 SERTRALIN NR
 Serumcholinesterase RP
 SERUM GONADOTROPHIN (vom Pferd) ad.us.vet. RP
@@ -1377,7 +1386,6 @@ SULFAGUANIDIN RP
 SULFAMERAZIN RP
 SULFAMETHIZOL RP
 SULFAMETHOXAZOL RP
-SULFAMETHOXYPYRIDAZIN RP
 SULFAMETOXYDIAZIN RP
 SULFAMETROL RP
 SULFAMOXOL RP
@@ -1395,18 +1403,17 @@ SULTAMICILLIN NR
 SUMATRIPTAN RP
 Surfactant, pulmonal RP
 SUXAMETHONIUM CHLORID NR
-SUXIBUZON NR
 TACALCITOL RP
 TACRIN RP
 TACROLIMUS NR
 TAMOXIFEN NR
 TAMSULOSIN RP
 TAUROLIDIN RP
+TAZAROTEN RP
 TAZOBACTAM NR
 TEGAFUR NR
 TEICOPLANIN NR
 TEMAZEPAM NR
-TENIDAP RP
 TENIPOSID NR
 TENOXICAM RP
 TERAZOSIN RP
@@ -1438,7 +1445,6 @@ Thrombin RP
 Thrombokinase RP
 THYMIDIN RP
 Thymol RP, R53
-THYMOPENTIN RP
 TIABENDAZOL RP
 TIAGABIN RP
 TIAMULIN NR
@@ -1463,16 +1469,16 @@ TOBRAMYCIN NR
 TOCAINID RP
 TOLAZOLIN RP
 TOLBUTAMID RP
-TOLCICLAT RP
 TOLDIMFOS RP
 TOLFENAMINSÄURE RP
 TOLMETIN RP, R64
 TOLNAFTAT RP
 TOLPERISON RP
 TOLPROPAMIN RP, R29
-TOLRESTAT NR
+TOLTERODIN RP
 TOLTRAZURIL RP
 TOPIRAMAT RP
+TOPOTECAN NR
 TORASEMID RP
 TOREMIFEN NR
 TRAMAZOLIN RP
@@ -1492,6 +1498,7 @@ TRICLABENDAZOL RP
 TRIFLUOPERAZIN RP
 TRIFLUPROMAZIN RP
 TRIFLURIDIN RP
+TRIFOSMIN RP
 TRIHEXYPHENIDYL RP
 TRIMEBUTIN RP
 TRIMECAIN RP
@@ -1503,11 +1510,13 @@ TRIPROLIDIN RP, R29
 TRIPTORELIN NR
 TRITOQUALIN RP
 TROFOSFAMID NR
+TROGLITAZON RP
 TROMANTADIN RP
 TROMETAMOL RP
 TROPICAMID RP
 TROPISETRON RP
 TROSPIUM CHLORID RP
+TUAMINOHEPTAN RP
 TUBOCURARIN CHLORID NR
 TULOBUTEROL RP
 TYLOSIN NR
@@ -1542,7 +1551,6 @@ Wasserstoffperoxid RP, R55
 Wismutverbindungen RP
 XAMOTEROL RP
 XANTINOL NICOTINAT RP
-XENYTROPIUM BROMID RP
 XIPAMID RP
 XYLAZIN RP
 XYLOMETAZOLIN RP, R4
@@ -1554,6 +1562,7 @@ ZIDOVUDIN NR
 Zinkchlorid RP, R34,R59
 Zinksulfat RP, R34,R59
 Collyrium Zinci RPF
+ZOLMITRIPTAN RP
 ZOLPIDEM NR
 ZOPICLON NR
 ZOTEPIN NR
@@ -1564,7 +1573,6 @@ Adhatoda vasica RP
 Adonis vernalis RP
 Aetheroleum Myristicae RP, R58
 Aetheroleum Petroselini RP
-Aetheroleum Sabinae RP
 Aetheroleum Tanaceti RP
 Aloe, alle Arten RP, R15
 Anamirta cocculus RP
@@ -1599,13 +1607,13 @@ Harungana madagascariensis RP
 Hydrastis canadensis RP
 Hyoscyamus niger RP
 Oleum Hyoscyami RPF
-Juniperus sabina RP
 Leonurus cardiaca RP
 Lespedeza capitata RP
 Lobelia inflata RP
 Mandragora officinarum RP
 Nerium oleander RP
-Oleum Jecoris Hippoglossi RP, R29
+Oleum Jecoris Aselli RP, R29, R77, W14
+Oleum Jecoris Hippoglossi RP, R29, R78, W15
 Pilocarpus, alle Arten RP
 Pix Betulina RP
 Pix Fagi RP
@@ -1613,9 +1621,7 @@ Pix Juniperi RP
 Pix Lithanthracis RP
 Pix Pinaceae RP
 Podophyllin NR
-Populus tremula RP
 Ptychopetalum, alle Arten RP
-Punica granatum RP
 Pygeum africanum RP
 Ruscus aculeatus RP
 Sabadilla officinalis RP
@@ -1644,15 +1650,15 @@ R 12 ausgenommen bis 0,0025 g Mangan pro dosi und bis 0,01 g Mangan pro die
 R 14 ausgenommen für innerliche Anwendung bis 0,02 g pro dosi und bis 0,1 g pro die und ausgenommen für äußerliche Anwendung bis 10%
 R 15 ausgenommen bis 0,05 g pro dosi
 R 16 ausgenommen bis 0,65 g pro dosi und bis 2,0 g pro die, sofern mit W 2 versehen
-R 17 ausgenommen bis 0,1%
+R 17 (Anm.: aufgehoben durch BGBl. II Nr. 363/1998)
 R 18 ausgenommen bis 0,15%
 R 20 ausgenommen zur Behandlung der Mund- und Rachenschleimhaut bis 10% und ausgenommen für äußerliche Anwendung
 R 21 ausgenommen bis 0,05 g Base pro dosi und einer Gesamtmenge bis 1,0 g Base, jedoch nur, wenn noch ein oder mehrere Wirkstoffe enthalten sind
 R 22 ausgenommen für innerliche Anwendung bis 0,002 g pro dosi und ausgenommen für äußerliche Anwendung
 R 25 ausgenommen für innerliche Anwendung bis 0,3 g pro dosi und ausgenommen für äußerliche Anwendung
 R 26 ausgenommen für Nasensalben und Nasenöle und ausgenommen für äußerliche Anwendung bis 3%
-R 27 ausgenommen für innerliche Anwendung bis 1 000 I.E. pro die
-R 28 ausgenommen für innerliche Anwendung bis 10 000 I.E. pro die
+R 27 ausgenommen für innerliche Anwendung bis 600 I.E. pro die, sofern mit W 16 versehen
+R 28 ausgenommen für innerliche Anwendung bis 9,0 mg pro die, sofern mit W 13 versehen
 R 29 ausgenommen für äußerliche Anwendung
 R 30 ausgenommen für rektale, vaginale und äußerliche Anwendung
 R 31 ausgenommen für äußerliche Anwendung bis 0,1%
@@ -1694,6 +1700,10 @@ R 72 ausgenommen für Raucherentwöhnung in transdermalen Pflastern
 R 73 ausgenommen für Raucherentwöhnung in Kaugummi
 R 75 ausgenommen für äußerliche Anwendung bis 1%
 R 76 ausgenommen in Nasensalben, Nasenölen, ausgenommen für äußerliche Anwendung bis 3% und ausgenommen bis 60 mg pro dosi, sofern mit W 12 versehen.
+R 77 ausgenommen für innerliche Anwendung bis 2,0g pro die, sofern
+mit W14 versehen
+R 78 ausgenommen für innerliche Anwendung bis 0,17g pro die, sofern
+mit W15 versehen
 Anhang II
 Warnhinweise
 W 1 Darf Kindern unter sechs Jahren nur über ärztliche Anordnung
@@ -1720,10 +1730,31 @@ der Demenz ist eine langdauernde und höherdosierte Anwendung zu
 vermeiden.
 W 10 Darf Kindern unter 14 Jahren nur über ärztliche Verschreibung
 gegeben werden.
-W 11 Bei Schwangeren und Frauen im gebärfähigen Alter wegen der
-Gefahr von kindlichen Mißbildungen sowie während der
-Stillperiode darf eine Tagesdosis von 5 000 I.E. prinzipiell
+W 11 Bei Schwangeren und Frauen im gebärfähigen Alter ohne
+gesicherten Empfängnisschutz wegen der Gefahr von
+kindlichen Mißbildungen sowie während der Stillperiode
+darf eine Tagesdosis von 5 000 I.E. Retinol prinzipiell
 nicht überschritten werden.
 W 12 Ohne ärztliche Anordnung nicht über einen längeren Zeitraum
 oder in höheren als den empfohlenen Konzentrationen bzw. Dosen
 anwenden.
+W 13 Bei Schwangeren und Frauen im gebärfähigen Alter ohne
+gesicherten Empfängnisschutz wegen der Gefahr von
+kindlichen Mißbildungen sowie während der Stillperiode
+darf eine Tagesdosis von 9,0 mg Betacaroten prinzipiell
+nicht überschritten werden.
+W 14 Bei Schwangeren und Frauen im gebärfähigen Alter ohne
+gesicherten Empfängnisschutz wegen der Gefahr von
+kindlichen Mißbildungen sowie während der Stillperiode
+darf eine Tagesdosis von 2,0 g Oleum Jecoris Aselli
+prinzipiell nicht überschritten werden.
+W 15 Bei Schwangeren und Frauen im gebärfähigen Alter ohne
+gesicherten Empfängnisschutz wegen der Gefahr von
+kindlichen Mißbildungen sowie während der Stillperiode
+darf eine Tagesdosis von 0,17 mg Oleum Jecoris Hippoglossi
+prinzipiell nicht überschritten werden.
+W 16 Bei Schwangeren und Frauen im gebärfähigen Alter ohne
+gesicherten Empfängnisschutz wegen der Gefahr von
+kindlichen Mißbildungen sowie während der Stillperiode
+darf eine Tagesdosis von 600 I.E. Colecalciferol bzw.
+Ergocalciferol prinzipiell nicht überschritten werden.
