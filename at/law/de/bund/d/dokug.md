@@ -56,9 +56,9 @@ language_status: "official"
 (3) Die Berichte gemäß Abs. 1 und 2 haben je stationärem Aufenthalt weiters die Ergebnisse der Bepunktung im LKF-Kernbereich auf Grundlage des österreichweit einheitlichen Systems der leistungsorientierten Diagnosenfallgruppen zu beinhalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40015129","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40061509","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 4. Der Bundesminister für soziale Sicherheit und Generationen hat durch Verordnung nähere Bestimmungen über die Art der von den Trägern der Krankenanstalten sowie von den Ländern (Landesfonds) vorzunehmenden Datenübermittlung sowie über die Gliederung der Merkmale der im § 2 Abs. 4 genannten Daten und den konkreten Datensatzaufbau einschließlich Formatierung zu erlassen.
+§ 4. Der Bundesminister für soziale Sicherheit und Generationen hat durch Verordnung nähere Bestimmungen über die Art der von den Trägern der Krankenanstalten sowie von den Ländern (Landesgesundheitsfonds) vorzunehmenden Datenübermittlung sowie über die Gliederung der Merkmale der im § 2 Abs. 4 genannten Daten und den konkreten Datensatzaufbau einschließlich Formatierung zu erlassen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40048307","since":"2004-01-01","amended_by":"BGBl. I Nr. 144/2003"} -->
@@ -122,10 +122,11 @@ gegliedert nach Kostenartengruppen und Kostenarten -, die Kostennachweise der Ko
 (2) Bis zur Erlassung einer Verordnung gemäß § 7 Abs. 3 gilt die Krankenanstaltenkostenrechnungsverordnung (KRV), BGBl. Nr. 328/1977, als Bundesgesetz weiter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40048311","since":"2003-12-31","amended_by":"BGBl. I Nr. 144/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40061514","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
 (2) Die §§ 2 und 3, § 5 Abs. 1, die §§ 7 und 8 sowie der § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2003 treten mit 1. Jänner 2004 in Kraft und sind erstmals auf die für das Jahr 2004 im Jahr 2005 an den Bundesminister für Gesundheit und Frauen zu legenden Berichte anzuwenden. Auf die im Jahr 2004 über das Jahr 2003 und auf die im Jahr 2004 gemäß § 3 Abs. 2 zu legenden Berichte sind die §§ 2 und 3, § 5 Abs. 1, die §§ 7 und 8 sowie der § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 anzuwenden.
+(3) Die §§ 2, 3, 5, 7, 8a und 10 in der Fassung dieses Bundesgesetzes treten mit 1. Jänner 2005 in Kraft. Bis zur Einrichtung von Landesgesundheitsfonds durch die Länder nehmen die Landesfonds die Aufgaben und Funktionen der Landesgesundheitsfonds wahr.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40015137","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
