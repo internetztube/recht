@@ -262,14 +262,14 @@ Vereinfachte Auslieferung
 (4) Hat sich die auszuliefernde Person mit der vereinfachten Auslieferung einverstanden erklärt, so hat der Untersuchungsrichter die Akten unmittelbar dem Bundesministerium für Justiz vorzulegen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12031577","since":"1980-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40039311","since":"2003-02-04","amended_by":"BGBl. I Nr. 6/2003"} -->
 
 Beschlußfassung über die Zulässigkeit
 § 33. (1) Über die Zulässigkeit der Auslieferung entscheidet der Gerichtshof zweiter Instanz in nichtöffentlicher Sitzung, wenn weder der Oberstaatsanwalt noch die auszuliefernde Person eine öffentliche Verhandlung beantragt haben und eine solche Verhandlung zur Beurteilung der Zulässigkeit der Auslieferung auch nicht notwendig erscheint. Ungeachtet eines Antrages auf Anberaumung einer öffentlichen Verhandlung kann der Gerichtshof zweiter Instanz stets die Auslieferung in nichtöffentlicher Sitzung für unzulässig erklären. Vor einer Entscheidung in nichtöffentlicher Sitzung muß dem Oberstaatsanwalt sowie der auszuliefernden Person und ihrem Verteidiger Gelegenheit geboten worden sein, zum Auslieferungsersuchen Stellung zu nehmen.
 (2) In anderen Fällen ist eine öffentliche Verhandlung anzuberaumen, zu der der Oberstaatsanwalt, die auszuliefernde Person und der Verteidiger zu laden sind. Die auszuliefernde Person muß bei der Verhandlung durch einen Verteidiger vertreten sein (§ 41 der Strafprozeßordnung 1975). Ist die auszuliefernde Person verhaftet, so ist ihre Vorführung zu veranlassen. Die Vorladung der auszuliefernden Person und ihres Verteidigers sowie die Verständigung der verhafteten auszuliefernden Person sind so vorzunehmen, daß den Beteiligten eine Vorbereitungsfrist von wenigstens acht Tagen zur Verfügung steht.
 (3) Die Öffentlichkeit der Verhandlung kann außer den in der Strafprozeßordnung 1975 angeführten Fällen ausgeschlossen werden, wenn es die auszuliefernde Person verlangt oder wenn zwischenstaatliche Beziehungen beeinträchtigt werden könnten.
 (4) In der Verhandlung trägt ein Mitglied des Gerichtshofes als Berichterstatter eine Darstellung des bisherigen Ganges des Verfahrens vor, ohne eine Ansicht über die zu fällende Entscheidung zu äußern. Hierauf erhält der Oberstaatsanwalt das Wort. Danach ist der auszuliefernden Person und ihrem Verteidiger Gelegenheit zu geben, zum Auslieferungsersuchen und zu den Ausführungen des Oberstaatsanwaltes Stellung zu nehmen. Der auszuliefernden Person und ihrem Verteidiger gebührt jedenfalls das Recht der letzten Äußerung. Nach diesen Vorträgen zieht sich der Gerichtshof zur Beratung zurück.
-(5) Der Gerichtshof entscheidet durch Beschluß, der vom Vorsitzenden mündlich zu verkünden ist. Gegen den Beschluß, der zu begründen ist, ist kein Rechtsmittel zulässig. Vor der Beschlußfassung kann der Gerichtshof zweiter Instanz ergänzende Erhebungen durch den Untersuchungsrichter veranlassen.
+(5) Der Gerichtshof entscheidet durch Beschluß, der vom Vorsitzenden mündlich zu verkünden ist. Vor der Beschlußfassung kann der Gerichtshof zweiter Instanz ergänzende Erhebungen durch den Untersuchungsrichter veranlassen.
 (6) Der Gerichtshof zweiter Instanz hat seinen Beschluß unter Anschluß der Akten dem Bundesministerium für Justiz zu übermitteln.
 
 ## § 34
