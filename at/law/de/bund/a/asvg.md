@@ -589,10 +589,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - h) Einzelorgane und Mitglieder von Kollektivorganen der Landwirtschaftskammern bzw. der kollektivvertragsfähigen Berufsvereinigungen der land(forst)wirtschaftlichen Dienstgeber,
   - i) die gemäß § 8 Abs. 1 Z. 3 lit. c in der Unfallversicherung teilversicherten Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient, sofern die Sozialversicherungsanstalt der Bauern für sie gemäß lit. a bis c dieses Bundesgesetzes bzw. gemäß § 13 des Bauern-Sozialversicherungsgesetzes zur Durchführung der Kranken-, Unfall- bzw. Pensionsversicherung sachlich zuständig ist,
   - j) die gemäß § 8 Abs. 1 Z 3 lit. j in der Unfallversicherung teilversicherten Personen.
-- 3. die Versicherungsanstalt der österreichischen Eisenbahnen für
-  - a) die Personen, für welche diese Anstalt oder die Betriebskrankenkasse der Wiener Verkehrsbetriebe zur Durchführung der Krankenversicherung sachlich zuständig ist oder nach Art der Beschäftigung zuständig wäre;
-  - b) die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt der österreichischen Eisenbahnen, der Betriebskrankenkasse der Wiener Verkehrsbetriebe und der Träger der zusätzlichen Pensionsversicherung (§ 479);
-  - c) die Mitglieder der Beiräte (§§ 440 ff.) der Versicherungsanstalt der österreichischen Eisenbahnen.
+- 3. die Versicherungsanstalt für Eisenbahnen und Bergbau für
+  - a) die Personen nach § 26 Abs. 1 Z 4 lit. a bis e, für welche die Versicherungsanstalt für Eisenbahnen und Bergbau oder die Betriebskrankenkasse der Wiener Verkehrsbetriebe zur Durchführung der Krankenversicherung sachlich zuständig ist oder nach Art der Beschäftigung zuständig wäre;
+  - b) die Versicherungsvertreter(innen) in den Verwaltungskörpern der Versicherungsanstalt für Eisenbahnen und Bergbau, der Betriebskrankenkasse der Wiener Verkehrsbetriebe und der Träger der zusätzlichen Pensionsversicherung (§ 479);
+  - c) die Mitglieder der Beiräte (§§ 440 ff) der Versicherungsanstalt für Eisenbahnen und Bergbau.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40049365","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
