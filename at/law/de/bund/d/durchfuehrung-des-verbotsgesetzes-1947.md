@@ -28,10 +28,10 @@ language_status: "official"
 (3) Angehörige des SD sind Personen, die beruflich für den SD tätig gewesen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12003581","since":"1947-04-19"} -->
+<!-- {"label":"§ 3","id":"NOR40020341","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
 § 3. (1) Als verbotene Werke (Druckschriften jedweder Art und Filmdrehbücher) im Sinne des § 4, Abs. (1), lit. d, des Verbotsgesetzes 1947 gelten die Werke, die von der Zentralkommission zur Bekämpfung der nationalsozialistischen Literatur in eine Liste der wegen ihres nationalsozialistischen Gehaltes verbotenen Werke aufgenommen wurden (§ 45).
-(2) Anträge im Sinne des § 4, Abs. (1), lit. e, des Verbotsgesetzes 1947 sind von den dort genannten öffentlich-rechtlichen Körperschaften, Gewerkschaften oder Parteiorganisationen mit einer Darstellung des Sachverhaltes und unter Anschluß aller vorhandenen Unterlagen im Wege der nach dem derzeitigen Aufenthaltsort oder dem ordentlichen Wohnsitz, bzw. ständigen Aufenthaltsort der in Betracht kommenden Personen örtlich zuständigen Sicherheitsbehörden I. Instanz einzubringen.
+(2) Anträge im Sinne des § 4, Abs. (1), lit. e, des Verbotsgesetzes 1947 sind von den dort genannten öffentlich-rechtlichen Körperschaften, Gewerkschaften oder Parteiorganisationen mit einer Darstellung des Sachverhaltes und unter Anschluß aller vorhandenen Unterlagen im Wege der nach dem derzeitigen Aufenthaltsort oder dem Hauptwohnsitz, bzw. ständigen Aufenthaltsort der in Betracht kommenden Personen örtlich zuständigen Sicherheitsbehörden I. Instanz einzubringen.
 (3) Diese Anträge sind von der gemäß Abs. (2) zuständigen Sicherheitsbehörde innerhalb einer Frist von sechs Wochen, vom Tage der Antragstellung an, der im § 7 des Verbotsgesetzes 1947 genannten Kommission vorzulegen.
 
 ## § 4
