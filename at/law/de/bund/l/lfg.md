@@ -335,6 +335,18 @@ B. Zivilluftfahrerschulen.
 § 42. Ausbildungsbewilligung.
 Die Ausbildung von Zivilluftfahrern ist nur im Rahmen von Zivilluftfahrerschulen zulässig. Zur Führung von Zivilluftfahrerschulen sowie zu jeder Änderung ihres bescheidmäßig festgelegten Betriebsumfanges ist eine Bewilligung des Bundesamtes für Zivilluftfahrt erforderlich (Ausbildungsbewilligung).
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12145688","since":"1994-01-01","amended_by":"BGBl. Nr. 691/1992"} -->
+
+§ 43. Voraussetzungen der Ausbildungsbewilligung.
+(1) Eine Ausbildungsbewilligung ist durch schriftlichen Bescheid zu erteilen, wenn der Bewilligungswerber
+- a) in Österreich wohnhaft ist und die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum besitzt.
+- b) verläßlich ist, und
+- c) nachweist, daß er oder sein Geschäftsführer (§ 44 Abs. 4) die für die zuverlässige Führung einer Zivilluftfahrerschule erforderlichen Erfahrungen besitzt.
+(2) Ist der Bewilligungswerber keine physische Person, so gelten die Bestimmungen des § 16 Abs. 3 sinngemäß.
+(3) Voraussetzung für die Ausbildungsbewilligung ist außerdem, daß ein Bedarf für die vorgesehene Zivilluftfahrerschule gegeben ist und ein Lehr- und Organisationsplan vorgelegt wird, der den Erfordernissen der Ausbildung und der Sicherheit der Luftfahrt entspricht. Ist der Bewilligungswerber ein Verein im Sinne des Vereinsgesetzes 1951, dessen Zweck die Heranbildung fliegerischen Nachwuchses ist, so entfällt eine Prüfung des Bedarfes, wenn ausschließlich Vereinsmitglieder ausgebildet werden sollen.
+(4) Die Bewilligung ist insoweit bedingt oder mit Auflagen zu erteilen, als dies zur Gewährleistung einer geordneten Ausbildung erforderlich ist.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12145689","since":"1958-01-01"} -->
 
@@ -569,6 +581,19 @@ Zivilflugplatz-Bewilligung.
 (2) Voraussetzung für die Erteilung der Zivilflugplatz-Bewilligung eines öffentlichen Flugfeldes ist außerdem, daß ein Bedarf hiefür gegeben ist. Flughäfen dürfen nur bewilligt werden, wenn ihre Errichtung im öffentlichen Interesse gelegen ist. Ein Flughafen ist insbesondere dann nicht im öffentlichen Interesse gelegen, wenn
 - a) er von einem bereits bewilligten und in Betrieb befindlichen Flughafen weniger als 100 km in der Luftlinie entfernt ist und geeignet wäre, dessen Verkehrsaufgaben zu gefährden, und
 - b) der Unternehmer dieses bereits bestehenden Flughafens in der Lage und gewillt ist, binnen sechs Monaten die für den geplanten Flughafen in Aussicht genommenen Aufgaben selbst zu übernehmen.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12145717","since":"1994-01-01","amended_by":"BGBl. Nr. 691/1992"} -->
+
+§ 72. Bescheid über die Zivilflugplatz-Bewilligung.
+(1) Der Bescheid über die Zivilflugplatz-Bewilligung hat zu bestimmen:
+- a) die Arten der Luftfahrzeuge, die diesen Zivilflugplatz unter Bedachtnahme auf die Verkehrssicherheit und die zweckmäßige Gestaltung des Luftverkehrs benützen dürfen,
+- b) den Inhalt der allenfalls in Aussicht genommenen Sicherheitszonen-Verordnung,
+- c) den Auftrag zum Abschluß einer Haftpflichtversicherung bis zu einem Höchstbetrag von zwei Milliarden Schilling nach Maßgabe des Betriebsumfanges,
+- d) einen angemessenen Zeitraum, innerhalb dessen die Erteilung der Betriebsaufnahmebewilligung beantragt werden muß, und
+- e) Bedingungen und Auflagen, soweit sie mit Rücksicht auf die Bestimmungen des § 71 Abs. 1 und insbesondere unter Bedachtnahme auf die Verkehrsaufgaben des Zivilflugplatzes erforderlich sind.
+(2) Eine Zivilflugplatz-Bewilligung darf nur Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum erteilt werden.
+(3) Der Bescheid über die Zivilflugplatz-Bewilligung ist schriftlich zu erteilen, andernfalls leidet er an einem mit Nichtigkeit bedrohten Fehler.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12145718","since":"1958-01-01"} -->
@@ -910,6 +935,18 @@ B. Luftfahrzeug-Vermietungsunternehmen.
 § 116. Vermietungsbewilligung.
 (1) Zur gewerbsmäßigen Vermietung von Zivilluftfahrzeugen ist eine Bewilligung des Landeshauptmannes erforderlich (Vermietungsbewilligung).
 (2) Zivilluftfahrzeuge dürfen nur an Personen vermietet werden, die den zur Führung des betreffenden Luftfahrzeuges erforderlichen Zivilluftfahrerschein besitzen.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12145765","since":"1994-01-01","amended_by":"BGBl. Nr. 691/1992"} -->
+
+§ 117. Voraussetzungen für die Erteilung der
+Vermietungsbewilligung.
+(1) Die Vermietungsbewilligung ist zu erteilen, wenn,
+- a) der Antragsteller die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum besitzt, verläßlich und fachlich geeignet und Halter der zu vermietenden Luftfahrzeuge ist,
+- b) die Sicherheit des Betriebes gewährleistet und ein Bedarf vorhanden ist,
+- c) die für die Vermietung in Aussicht genommenen Zivilluftfahrzeuge die österreichische Staatszugehörigkeit besitzen.
+(2) Vor Erteilung der Vermietungsbewilligung ist der zuständigen Kammer der gewerblichen Wirtschaft sowie der Gemeinde, in deren örtlichem Wirkungsbereich das Luftfahrzeug-Vermietungsunternehmen betrieben werden soll, Gelegenheit zur Stellungnahme zu geben.
+(3) Die Vermietungsbewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Verkehrssicherheit geboten erscheint.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12145766","since":"1958-01-01"} -->
