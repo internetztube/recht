@@ -974,6 +974,14 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (6) Leidet ein Versicherter am 1. Dezember 1991 an einer Krankheit, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung der 50. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 676/1991, als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 31. Mai 1992 gestellt wird. Die Leistungen sind frühestens ab 1. Dezember 1991 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
 (7) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Anlage 1 zum Allgemeinen Sozialversicherungsgesetz in der Fassung der 50. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 676/1991, als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 30. Juni 1967 eingetreten ist und der Antrag bis 31. Mai 1992 gestellt wird. Die Leistungen sind frühestens ab 1. Dezember 1991 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
 
+## § 174
+<!-- {"label":"§ 174","id":"NOR12095677","since":"1992-08-05","amended_by":"BGBl. Nr. 474/1992"} -->
+
+§ 174. (1) Die §§ 56 Abs. 3 Z 1, 105 Abs. 3 Z 1, 159d und 171 Abs. 4 treten mit 1. September 1992 in Kraft.
+(2) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. August 1992 als Angehörige galten, nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 474/1992 aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 31. August 1992 bestandenen Leistungsanspruch gegeben sind.
+(3) § 105 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
+(4) § 105 Abs. 3 Z 1 erster Halbsatz in der vor dem 1. September 1992 geltenden Fassung, ist in allen Fällen weiter anzuwenden, in denen das Kind das 18. Lebensjahr vor dem 1. September 1992 vollendet hat und eine im § 1 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, genannte Einrichtung besucht hat.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
