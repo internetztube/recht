@@ -658,8 +658,7 @@ Gehalt des Richteramtsanwärters
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12103663","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Gehaltsgruppe II.
-Gehalt des Richters
+Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
 (2) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 ---------------------------------------------------------------------
@@ -710,14 +709,15 @@ Ein festes Gehalt gebührt dem
   - a) durch Beschluß des Disziplinargerichtes, womit der Richter während der Suspendierung in seinen Bezügen beschränkt wird, in dem im Beschluß festgesetzten Ausmaß;
   - b) durch ein auf Minderung der Bezüge lautendes Disziplinarerkenntnis in dem festgesetzten Ausmaß und für die besummte Zeit.
 - 2. Hat das Disziplinarverfahren durch Freispruch oder Verhängung einer Ordnungsstrafe geendet, so ist die Nachzahlung der gemäß Z. 1 lit. a zurückbehaltenen Monatsbezüge zu veranlassen. Das gleiche gilt, wenn das Disziplinarverfahren eingestellt wurde, es sei denn, daß der Richter während des gegen ihn laufenden Disziplinarverfahrens aus dem Dienstverhältnis ausgetreten ist.
-(11) Abweichend vom Abs. 2 gebührt dem Richter des Bezirksgerichtes höchstens die Gehaltsstufe 13. Ausgenommen hievon sind
+(11) Abweichend vom Abs. 2 gebührt
+dem Richter des Bezirksgerichtes höchstens die Gehaltsstufe 13. Ausgenommen hievon sind
   - 1. a) bei einem Bezirksgericht mit zumindest drei systemisierten Planstellen für Richter der erste und
   - b) bei einem Bezirksgericht mit zumindest sieben systemisierten Planstellen für Richter der erste und der zweite
 gemäß § 27 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, zur Vertretung des Vorstehers des Bezirksgerichtes in Justizverwaltungsangelegenheiten berufene Richter sowie
 - 2. der Richter, der bis zur Auflassung eines Bezirksgerichtes dessen Vorsteher war.
-(12) Weiters gebührt abweichend vom Abs. 2 dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe; eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit.
+(12) Abweichend vom Abs. 2 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe III zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit ergeben.
 (13) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 11 oder 12 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht. Wird ein Richter, der gemäß Abs. 11 erster Satz mehr als zwei Jahre in der Gehaltsstufe 13 verbracht hat, auf eine Planstelle ernannt, auf die Abs. 11 erster Satz nicht anzuwenden ist, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit ergeben.
-(14) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der
+(14) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12103664","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
