@@ -4377,6 +4377,14 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (3) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 1999 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse, der Ausgleichszulage und des besonderen Steigerungsbetrages und vor Anwendung von Ruhensbestimmungen.
 (4) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 2 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
+## § 274
+<!-- {"label":"§ 274","id":"NOR40015903","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Schlussbestimmungen zu Art. 3 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
+§ 274. (Anm.: Abs. 1 bis 5 treten mit 25.8.2000 in Kraft)
+(6) Alle Versicherungsvertreter sind nach § 186 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
+(Anm.: Abs. 7 bis 9 treten mit 25.8.2000 in Kraft)
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
