@@ -2801,7 +2801,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 89. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12107487","since":"1993-07-31","amended_by":"BGBl. Nr. 519/1993"} -->
+<!-- {"label":"§ 90","id":"NOR12108280","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 90. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
 (2) Es treten in Kraft:
@@ -2817,6 +2817,15 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 - 3. § 42 Abs. 1 in der Fassung des Art. II Z 8 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 2 in der Fassung des Art. II Z 10 des Bundesgesetzes BGBl. Nr. 518/1993 und § 44 Abs. 5 in der Fassung des Art. II Z 13 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
 (6) Die Aufhebung der §§ 85, 85a und 87, der Überschrift vor § 92a und des § 94a durch das Bundesgesetz BGBl. Nr. 518/1993 wird mit Ablauf des 30. Juni 1993 wirksam.
 (7) § 59a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 519/1993 tritt mit 1. September 1993 in Kraft. § 93 tritt (mit Ausnahme der verbleibenden Überschrift) mit Ablauf des 31. August 1993 außer Kraft.
+(8) Es treten in Kraft:
+- 1. § 30b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. September 1992,
+- 2. § 12 Abs. 2 Z 8, § 12 Abs. 2a bis 2e, 7 und 8, § 24b Abs. 2 und 4, § 28 Abs. 3, § 30 Abs. 1, § 30b Abs. 2, § 30c Abs. 2, § 38 Abs. 1 und 3 bis 5, § 38a Abs. 1, § 39 Abs. 3, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 1, 4 und 6, § 59 Abs. 2, 8 und 9, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 73 Abs. 1, § 73a, § 73b Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 74b Abs. 1, § 76 Abs. 1, § 76a Abs. 1, § 77 Abs. 1, § 78 Abs. 1, § 79a, § 79b, § 82a Abs. 2, 3 und 5, § 82c Abs. 1 und 5, § 84 Abs. 1, § 84b Abs. 2, § 84c Abs. 1, § 85b Abs. 1, § 85d Abs. 1 und 2, § 85f Abs. 2, § 86 Abs. 2 und 3 und die Anlage zu § 12 Abs. 2a Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. Jänner 1994,
+- 3. § 57 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994, soweit er sich nicht auf ganztägige Schulformen bezieht, mit 1. Jänner 1994,
+- 4. § 57 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994, soweit er sich auf ganztägige Schulformen bezieht, und § 61 Abs. 1 und 6a bis 7 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 jeweils
+  - a) hinsichtlich der ersten und fünften Schulstufe sowie des Polytechnischen Lehrganges mit 1. September 1994,
+  - b) hinsichtlich der zweiten und sechsten Schulstufe mit 1. September 1995,
+  - c) hinsichtlich der dritten und siebenten Schulstufe mit 1. September 1996 und
+  - d) hinsichtlich der vierten und achten Schulstufe mit 1. September 1997.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12107467","since":"1993-07-01"} -->
