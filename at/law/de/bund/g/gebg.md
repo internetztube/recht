@@ -82,14 +82,14 @@ language_status: "official"
 § 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12042956","since":"1976-12-17","amended_by":"BGBl. Nr. 668/1976"} -->
+<!-- {"label":"§ 11","id":"NOR12057351","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 11. Die Gebührenschuld entsteht
-- 1. bei Eingaben und Beilagen im Zeitpunkte der Überreichung;
-- 2. bei amtlichen Ausfertigungen mit deren Hinausgabe (Aushändigung, Übersendung);
+- 1. bei Eingaben und Beilagen im Zeitpunkt der Überreichung;
+- 2. bei amtlichen Ausfertigungen und Reisedokumenten mit deren Hinausgabe (Aushändigung, Übersendung);
 - 3. bei Amtshandlungen mit deren Beginn;
-- 4. bei Protokollen im Zeitpunkte der Unterzeichnung;
-- 5. bei Zeugnissen im Zeitpunkte der Unterzeichnung; bei den im Ausland ausgestellten Zeugnissen, sobald von ihnen im Inland ein amtlicher Gebrauch gemacht wird.
+- 4. bei Protokollen im Zeitpunkt der Unterzeichnung;
+- 5. bei Zeugnissen im Zeitpunkt der Unterzeichnung oder der Hinausgabe; bei den im Ausland ausgestellten Zeugnissen, sobald von ihnen im Inland ein amtlicher Gebrauch gemacht wird.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12042957","since":"1957-12-20"} -->
@@ -110,7 +110,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12056057","since":"1998-03-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 14","id":"NOR12057352","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -245,7 +245,7 @@ anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschlie�
 - 5. Patent- und Gebrauchsmusteranmeldungen;
 - 6. Ansuchen um Erlaß (wie Nachsicht, Entlassung aus der Gesamtschuld) von Geldleistungen, die auf einem öffentlich-rechtlichen Verpflichtungsgrund beruhen, wenn die Höhe des begehrten Erlasses insgesamt 20 000 S übersteigt;
 - 7. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
-(3) Der erhöhten Eingabengebühr von 360 S unterliegen Anzeigen an die Grundverkehrskommission (Grundverkehrsbehörde, Grundverkehrs-Ortskommission, Grundverkehrs-Landeskommission) betreffend den Rechtserwerb an Grundstücken sowie Anträge, die Übertragung des Eigentums oder die Einräumung des Fruchtgenußrechtes oder die Verpachtung zuzulassen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
 (4) Werden Eingaben in mehrfacher Ausfertigung
 überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
@@ -261,7 +261,7 @@ oder der sonstigen Eingangs- oder Ausgangsabgaben; dies gilt nicht für Ansuchen
 - 6. Eingaben (Ansuchen, Anträge) in Bewirtschaftungsangelegenheiten (zum Beispiel Ansuchen um Bezugscheine, Dringlichkeitsbescheinigungen, Kontingentscheine usw.);
 - 7. Eingaben im Verwaltungsstrafverfahren, ausgenommen
 Gnadenansuchen, Ansuchen um Nachsicht oder Milderung der Strafe, Ansuchen um Zahlungserleichterung und Eingaben in Privatanklagesachen;
-- 8. Eingaben nach den landesgesetzlichen Vorschriften über den Grundverkehr, ausgenommen Anzeigen an die Grundverkehrskommission (Grundverkehrsbehörde, Grundverkehrs-Ortskommission, Grundverkehrs-Landeskommission) betreffend den Rechtserwerb an Grundstücken, sowie Anträge, die Übertragung des Eigentums oder die Einräumung des Fruchtgenußrechtes oder die Verpachtung zuzulassen;
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
 - 9. Eingaben um Befreiung von der Rundfunk-,
 Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragung der Rundfunk- oder Fernsehrundfunkbewilligung auf eine andere Person am angegebenen Standort beantragt wird, die Übernahme der Bewilligung nach dem Tod des Bewilligungsinhabers oder die Verlegung des Standortes durch den Bewilligungsinhaber angezeigt oder der Verzicht auf die Bewilligung erklärt wird;
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche
@@ -300,11 +300,11 @@ Interessen zu Vorhaben der Errichtung oder Inbetriebnahme von Bauwerken und Anla
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die
 Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils
-geltenden Fassung, eingerichtete Zulassungsstellen.
+geltenden Fassung, eingerichtete Zulassungsstellen;
+- 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften.
 Tarifpost 7
 Protokolle (Niederschriften)
-- 1. Protokolle, die an Stelle einer Eingabe errichtet
-werden, unterliegen der für die Eingabe, die sie
+(1) 1. Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie
 vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist.
 2. Befunde und Vernehmungen anläßlich der Erteilung
 eines amtlichen Zeugnisses oder einer amtlichen
@@ -330,10 +330,10 @@ Gebühr ................................................ 1 350 S;
 6. Protokolle über die Aufnahme eines
 Wechsel(Scheck)protestes, wenn sie vom Notar
 aufgenommen werden .................................... 180 S.
+(2) Protokolle (Niederschriften) nach Abs. 1 Z 4 lit. a und b, die ausschließlich die Anpassung der Satzungen oder der Gesellschaftsverträge an die Bestimmungen des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998, zum Gegenstand haben, sind gebührenfrei.
 Tarifpost
 8 Rechnungen
-(Anm.: Aufgehoben durch Art. II Abs. 1 Z 6 BG, BGBl.
-Nr. 224/1972)
+(Anm.: Aufgehoben durch Art. II Abs. 1 Z 6 BG, BGBl. Nr. 224/1972)
 Tarifpost
 9 Reisedokumente
 (1) 1. Reisepässe sowie die Verlängerung ihrer
@@ -377,9 +377,7 @@ Privatanklägern oder mehreren Beschuldigten
 gemeinschaftlich ausgestellt werden und sich nur auf
 die Vertretung in einem bestimmten gemeinsam
 durchzuführenden Strafverfahren beziehen, sind diesen Gebühren nur im einfachen Betrag unterworfen.
-(3) Gebührenfrei sind
-- 1. Vollmachten, die für die Vertretung im Verfahren bei einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle ausgestellt sind;
-- 2. Vollmachten, die im Anweisungsverkehr des Postsparkassenamtes für das Postsparkassenamt ausgestellt sind.
+(3) Vollmachten, die für die Vertretung im Verfahren bei einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle ausgestellt sind, sind gebührenfrei.
 Tarifpost
 14 Zeugnisse
 (1) Zeugnisse, das sind Schriften, durch die
@@ -457,6 +455,14 @@ b) über die erteilte Bewilligung von
 (2) Die Gebührenschuld entsteht mit der Ausfertigung des Zulassungsscheines (Überstellungsfahrtscheines) durch die Zulassungsstelle. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Zulassungsschein (Überstellungsfahrtschein) ausgestellt wird. Die Gebühr ist bei der Zulassungsstelle einzuzahlen. § 241 Abs. 2 und Abs. 3 BAO gilt sinngemäß. Die Zulassungsstelle darf den Zulassungsschein (Überstellungsfahrtschein) nur nach erfolgter Zahlung der Gebühr aushändigen.
 (3) Der Rechtsträger der Zulassungsstelle haftet für die Gebühr. Er hat gesondert für jede von ihm eingerichtete Zulassungsstelle die Gebühr für die in einem Kalendermonat erteilten Zulassungen und bewilligten Überstellungsfahrten bis zum 15. des nächstfolgenden Monats (Fälligkeitstag) an das Finanzamt für Gebühren und Verkehrsteuern in Wien zu entrichten.
 (4) Die Gebührenpflicht gemäß TP 14 für Zulassungsscheine (Überstellungsfahrtscheine), die von Behörden des Bundes oder der Länder ausgestellt sind, bleibt unberührt.
+(5) Abweichend von Abs. 1 lit. a beträgt die feste Gebühr
+während des Probebetriebs (§ 40a Abs. 9 KFG 1967, in der jeweils
+geltenden Fassung) für
+a) Bescheinigungen, die aus Anlaß der Zulassung zum Verkehr
+über die erfolgte Zulassung ausgestellt werden (§ 40a Abs. 5
+Z 6 KFG 1967, in der jeweils geltenden Fassung) ... 660 S,
+b) Bestätigungen der Abmeldung (§ 40a Abs. 5 Z 12 KFG 1967, in
+der jeweils geltenden Fassung) .................... 360 S.
 Tarifpost
 16 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost
@@ -530,7 +536,7 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 (3) Enthält eine Schrift (Urkunde) mehrere Gegenstände, von denen jeder einer festen Gebühr unterliegt oder die teils festen und teils Hundertsatzgebühren unterliegen, so sind, unbeschadet der Bestimmungen der Abs. 1 und 2, alle Gebühren nebeneinander zu entrichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12052964","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 20","id":"NOR12057353","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 20. Der Gebührenpflicht unterliegen nicht
 - 1. die am Schluß einer Urkunde über ein durch einen Bevollmächtigten eingegangenes Geschäft beigesetzte Genehmigung (Ratifikation) des Machtgebers;
@@ -538,7 +544,8 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 - 3. die Bestätigung des Handzeichens eines Schreibunfähigen durch den Namensfertiger und durch den (die) Zeugen;
 - 4. die von dem abgetretenen Schuldner an Kreditunternehmen abgegebene Bestätigung, daß ihm die Abtretung der Forderung und der neue Gläubiger mitgeteilt wurden, sowie die Anerkennung der Richtigkeit (Liquidität) von seiten des Schuldners gegenüber einem Kreditinstitut;
 - 5. Sicherungs- und Erfüllungsgeschäfte - ausgenommen Wechsel - zu Darlehensverträgen (§ 33 TP 8), Kreditverträgen (§ 33 TP 19) und Haftungs- und Garantiekreditverträgen mit Kreditinstituten, der Oesterreichischen Nationalbank, den Versicherungsunternehmen, den Pensionskassen im Sinne des Pensionskassengesetzes und den Bausparkassen, sofern über die genannten Verträge spätestens gleichzeitig mit der Beurkundung des Nebengeschäftes eine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet worden ist;
-- 6. Rechtsgeschäfte, über die eine Urkunde im Ausland errichtet wurde, solange keine andere Voraussetzung für das Entstehen der Gebührenschuld gegeben ist als die Verwendung der Urkunde (beglaubigten Abschrift) bei einem Gericht (Schiedsgericht), das nur auf Grund einer Vereinbarung eines inländischen Gerichtsstandes zuständig ist.
+- 6. Rechtsgeschäfte, über die eine Urkunde im Ausland errichtet wurde, solange keine andere Voraussetzung für das Entstehen der Gebührenschuld gegeben ist als die Verwendung der Urkunde (beglaubigten Abschrift) bei einem Gericht (Schiedsgericht), das nur auf Grund einer Vereinbarung eines inländischen Gerichtsstandes zuständig ist;
+- 7. durch die Währungsumstellung auf den Euro veranlaßte neuerliche Beurkundungen eines Rechtsgeschäftes, über das schon eine die Gebührenpflicht begründende Urkunde errichtet worden ist, Zusätze und Nachträge sowie schriftliche Mitteilungen zu einer bereits ausgefertigten Urkunde, sofern die in Geld vereinbarten Leistungen durch auf Euro lautende Beträge nach dem vom Rat der Europäischen Union gemäß Artikel 109 l Abs. 4 erster Satz des EG-Vertrages unwiderruflich festgelegten Umrechnungskurs ersetzt werden oder der umgerechnete Betrag auf den nächsten vollen Eurobetrag gerundet wird. Sonstige Änderungen des Rechtsgeschäftes unterliegen nach Maßgabe des § 21 der Gebühr.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12042966","since":"1981-02-10","amended_by":"BGBl. Nr. 48/1981"} -->
@@ -611,11 +618,11 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige oder nicht ordnungsgemäßer Entrichtung der Gebühr in Stempelmarken alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12055699","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 31","id":"NOR12057355","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, innerhalb eines Monats nach dem Entstehen der Gebührenschuld mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen. Gleichschriften, die zur ordnungsgemäßen Gebührenanzeige verwendet werden, sind von den Gebühren befreit.
 (2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Bewilligung zur Selbstberechnung (§ 3 Abs. 4), so entfällt für die übrigen die Anzeigepflicht.
-(3) Sind Gebühren ohne amtliche Bemessung unmittelbar zu entrichten, so sind diese am 20. des dem Entstehen der Gebührenschuld folgenden Kalendermonats fällig. Bis zu diesem Zeitpunkt hat der gemäß § 28 Abs. 3 zur unmittelbaren Gebührenentrichtung Verpflichtete über die abzuführenden Beträge an das Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze, Spieleinsätze oder Gewinste der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
+(3) Sind Gebühren ohne amtliche Bemessung unmittelbar zu entrichten, so sind diese am 20. des dem Entstehen der Gebührenschuld folgenden Kalendermonats fällig. Bis zu diesem Zeitpunkt hat der gemäß § 28 Abs. 3 zur unmittelbaren Gebührenentrichtung Verpflichtete über die abzuführenden Beträge an das Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze, Spieleinsätze oder Gewinste der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Gebührenanzeige.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042977","since":"1976-12-17","amended_by":"BGBl. Nr. 668/1976"} -->
@@ -923,10 +930,11 @@ Wechsel
 (3) Die in der Nationalrats-Wahlordnung 1971, dem Volksabstimmungsgesetz 1972, dem Volksbegehrengesetz 1973, dem Wählerevidenzgesetz 1973 und dem Volksanwaltschaftsgesetz 1982 enthaltenen Gebührenbefreiungen für Schriften sind auch auf jene Schriften anzuwenden, die nach gleichartigen landesgesetzlichen Vorschriften erforderlich sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12056059","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 37","id":"NOR12057359","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
-(2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 15a (Anm.: richtig: § 14 Tarifpost 6 Abs. 5 Z 22) tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
+(2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
+(3) Die §§ 3 Abs. 3, 4, 4a, 4b und 4c; 6 Abs. 2; 25 Abs. 2, 3 und 6; 31 Abs. 1 und 2; 33 Tarifpost 5 Abs. 3 und 5; 35 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999, treten mit 1. Juli 1999 in Kraft und sind auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 30. Juni 1999 entsteht. § 14 Tarifpost 6 Abs. 3 und Abs. 5 Z 8, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 28/1999, sind letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Jänner 1999 entsteht.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
