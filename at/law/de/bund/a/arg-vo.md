@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12114168","since":"1997-06-11","amended_by":"BGBl. II Nr. 152/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR12113231","since":"1997-07-12","amended_by":"BGBl. II Nr. 189/1997"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -480,13 +480,13 @@ Bedienen der Viskose-, Spinn- und Schneideanlagen, erforderliche Nachbehandlung 
 Bedienen der Anlagen zur Erzeugung der Vorprodukte und der monomeren Zwischenprodukte, die selbst oder auf Grund der vor- bzw. nachgeschalteten Anlagen eine Kontinuität im Stofffluß bedingen, Bedienen der Anlagen zur Polymerisation, Polykondensation und Polyaddition, zur Trocknung, Sichtung und Aufarbeitung bis einschließlich Granulieren, zur Aufarbeitung der Nebenprodukte sowie zur Abfüllung, Verpacken und Lagern.
 - 39. Stabilisatoren für die Kunststoffindustrie
 Fällen und Trocknen sowie das Schmelzen der Reaktionsgemische, Kühlen, Mahlen, Mischen und Verpacken.
-- 40. Verarbeitung von Thermoplasten
-Bedienen der plastifizierenden Kunststoffverarbeitungsanlagen
+- 40. Be- und Verarbeitung von Thermoplasten, Duroplasten, Elastomeren und Silikonen sowie deren Materialkombinationen Bedienen der plastifizierenden Kunststoffverarbeitungsanlagen bzw. der Anlagen zur Warmbehandlung von Kunststoffen
   - a) mit einem Stundendurchlaufsatz von mehr als 50 kg oder
-  - b) deren Anheiz- und technische Einstellzeit mehr als vier Stunden in Anspruch nimmt,
-sowie Bedienen der Anlagen zur Nachbehandlung, wenn diese im kontinuierlichen Stofffluß anschließen.
-- 41. Polykarbonate im Spritzgußverfahren
-Verarbeiten von Polycarbonaten im Spritzgußverfahren, wenn wegen der hohen Maßgenauigkeit des Produktes (technische Artikel) ein kontinuierlicher Produktionsablauf von mehr als 152 Stunden notwendig ist, an höchstens zehn Wochenenden bzw. Feiertagen im Jahr.
+  - b) deren Anheiz-, technische Einstellzeit bzw. Dauer bis zur Erreichung der Prozeßfähigkeit mehr als vier Stunden in Anspruch nimmt
+inklusive dem Bedienen der Anlagen zur Vor- und Nachbehandlung auch in komplexen Fertigungsanlagen sowie das unmittelbare Recyclieren von produktionsbedingt ausgeschiedenen Kunststoffen, wenn diese im kontinuierlichen Stofffluß anschließen. Eine komplexe Fertigungsanlage liegt vor, wenn mindestens drei aufeinander abgestimmte bzw. zusammenarbeitende Maschinen, Aggregate bzw. Periphergeräte zum Einsatz gelangen. Ausgenommen sind Montagestraßen, die ohne gleichzeitigen Produktionsprozeß ausschließlich vom Lager beschickt werden.
+- 40a. Die Ausführung von Arbeiten mit Werkstoffen aus Kunststoff im Rahmen der Tätigkeit der kunststoffverarbeitenden Betriebe, die aus technologischen Gründen nur während des Betriebsstillstandes des externen Auftraggebers in der Wochenend- und Feiertagsruhe ausgeführt werden können.
+- 41. Be- und Verarbeitung von Polycarbonat und Polycarbonatcompounds
+Die Be- und Verarbeitung von Polycarbonat und Polycarbonatcompounds, wenn wegen der hohen Maßgenauigkeit des Produktes ein kontinuierlicher Produktionsablauf notwendig ist, an bis zu zwei aufeinanderfolgenden Wochenenden, höchstens jedoch an 14 Wochenenden bzw. Feiertagen pro Kalenderjahr.
 - 42. Imprägnieren mit Kunstharzen
 Bedienen des Imprägnierturms oder vergleichbarer Anlagen zum Imprägnieren von Verstärkungsmaterialien mit Kunstharzen, deren Anheiz- und technische Einstellzeit mehr als vier Stunden in Anspruch nimmt, sowie der im kontinuierlichen Stofffluß anschließenden Anlagen zum Trocknen, Aushärten, Ablängen und Kühllagern.
 - 43. Kunststoffschichtplatten
