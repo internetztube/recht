@@ -70,11 +70,11 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (3) Aufzeichnungen über diese Leistungen sind so oft und so eingehend vorzunehmen, wie dies für die Leistungsbeurteilung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12119632","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 5","id":"NOR12126766","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 Mündliche Prüfungen
 § 5. (1) Mündliche Prüfungen bestehen aus mindestens zwei voneinander möglichst unabhängigen an einen bestimmten Schüler gerichteten Fragen, die dem Schüler die Möglichkeit bieten, seine Kenntnisse auf einem oder mehreren Stoffgebieten darzulegen oder anzuwenden.
-(2) Jeder Schüler hat das Recht, in jedem Pflichtgegenstand, mit Ausnahme der im Abs. 11 genannten Pflichtgegenstände, in jedem Semester, in saisonmäßigen und lehrgangsmäßigen Berufsschulen in jedem Unterrichtsjahr, eine mündliche Prüfung auf Verlangen abzulegen. Der gewünschte Prüfungstermin ist dem prüfenden Lehrer mindestens zwei Wochen vorher, an lehrgangsmäßigen und saisonmäßigen Berufsschulen mindestens eine Woche vorher, bekanntzugeben. Dem Terminwunsch ist nach Möglichkeit zu entsprechen.
+(2) Auf Wunsch des Schülers ist in jedem Pflichtgegenstand (ausgenommen in den im Abs. 11 genannten Pflichtgegenständen) einmal im Semester, in saisonmäßigen und lehrgangsmäßigen Berufsschulen einmal im Unterrichtsjahr, eine mündliche Prüfung durchzuführen. Die Anmeldung zur Prüfung hat so zeitgerecht zu erfolgen, daß die Durchführung der Prüfung möglich ist.
 (3) Mündliche Prüfungen dürfen nur während der Unterrichtszeit vorgenommen werden und sind dem Schüler spätestens zwei Unterrichtstage vorher, in ganzjährigen oder saisonmäßigen Berufsschulen jedoch spätestens am letzten Unterrichtstag der vorhergehenden Woche bekanntzugeben.
 (4) Die mündliche Prüfung eines Schülers darf in den allgemeinbildenden Pflichtschulen, in der Unterstufe der allgemeinbildenden höheren Schulen und in den Berufsschulen höchstens zehn Minuten, ansonsten höchstens fünfzehn Minuten dauern. In den berufsbildenden mittleren und höheren Schulen ist überdies in den technischen Unterrichtsgegenständen eine angemessene Zeit zur Vorbereitung zu gewähren.
 (5) Für die Durchführung von mündlichen Prüfungen ist nach Möglichkeit nicht der überwiegende Teil einer Unterrichtsstunde aufzuwenden.
@@ -89,11 +89,9 @@ Mündliche Prüfungen
   - bb) in der 5. bis 8. Schulstufe in Bildnerischer Erziehung, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
 - b) in der Hauptschule in Bildnerischer Erziehung, Schreiben, Geometrischem Zeichnen, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
 - c) im Polytechnischen Lehrgang in Leibesübungen, Technischem Zeichnen, Werkerziehung, Stenotypie, Maschinschreiben und Kurzschrift,
-- d) in den allgemeinbildenden höheren Schulen in Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der Unterstufe in Bildnerischer Erziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist), Kurzschrift, Maschinschreiben, Bildnerisches Gestalten und Werkerziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend
-ist),
-- e) in den berufsbildenden Schulen in Kurzschrift, Maschinschreiben, Stenotypie, Stenotypie und Phonotypie, Stenotypie und Textverarbeitung, Textverarbeitung sowie
-Leibesübungen und
-- f) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Erzieher in Kindergartenpraxis, Hortpraxis und Heimpraxis.
+- d) in den allgemeinbildenden höheren Schulen in Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der Unterstufe in Bildnerischer Erziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist), Kurzschrift, Maschinschreiben, Bildnerisches Gestalten und Werkerziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist),
+- e) in den berufsbildenden Schulen in Leibesübungen und
+- f) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in Kindergartenpraxis, Hortpraxis und Heimpraxis.
 (12) Für Sonderschulen finden die Bestimmungen des Abs. 11 lit. a und b sinngemäß Anwendung. Soweit mündliche Prüfungen danach zulässig wären, dürfen sie nur unter Bedachtnahme auf die jeweiligen physischen oder psychischen Behinderungen der Schüler durchgeführt werden.
 
 ## § 6
@@ -106,30 +104,28 @@ Leibesübungen und
 (4) Die mündliche Übung eines Schülers soll in den allgemeinbildenden Pflichtschulen sowie in der Unterstufe der allgemeinbildenden höheren Schulen nicht länger als 10 Minuten, ansonsten nicht länger als 15 Minuten dauern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12119634","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 7","id":"NOR12126781","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
-Schularbeiten
+**Schularbeiten**
 § 7. (1) Schularbeiten sind im Lehrplan vorgesehene schriftliche Arbeiten zum Zwecke der Leistungsfeststellung in der Dauer von einer Unterrichtsstunde, sofern im Lehrplan nicht anderes bestimmt ist.
 (2) Die Anzahl der Schularbeiten und gegebenenfalls auch deren Aufteilung im Unterrichtsjahr wird durch den Lehrplan festgelegt.
 (3) Die Arbeitsformen der Schularbeiten haben jeweils die für die Schulstufe im Lehrstoff des betreffenden Lehrplanes vorgesehenen schriftlichen oder graphischen Arbeiten zu erfassen.
 (4) Bei den Schularbeiten sind mindestens zwei Aufgaben mit voneinander unabhängigen Lösungen zu stellen. Dies gilt nicht, sofern wesentliche fachliche Gründe dagegen sprechen, wie insbesondere in der Unterrichtssprache sowie in den Fremdsprachen nach dem Anfangsunterricht.
 (5) Die bei einer Schularbeit zu prüfenden Lehrstoffgebiete sind den Schülern mindestens eine Woche vor der Schularbeit, in lehrgangsmäßigen Berufsschulen mindestens zwei Unterrichtstage vor der Schularbeit, bekanntzugeben. Für Schularbeiten in der Unterrichtssprache und den Lebenden Fremdsprachen gilt dies nur, wenn besondere Arbeitsformen oder besondere Stoffkenntnisse dies erforderlich machen. Andere behandelte Lehrstoffgebiete dürfen nur dann Gegenstand einer Schularbeit sein, wenn sie für die Beherrschung der Bildungs- und Lehraufgaben der in der betreffenden Schularbeit behandelten Lehrstoffgebiete Voraussetzung sind. Der in den letzten beiden Unterrichtsstunden des betreffenden Unterrichtsgegenstandes vor einer Schularbeit, in Berufsschulen am letzten Unterrichtstag vor einer Schularbeit, behandelte neue Lehrstoff darf nicht Gegenstand der Schularbeit sein.
-(6) Die Termine aller Schularbeiten jedes Unterrichtsgegenstandes sind vom betreffenden Lehrer mit Zustimmung des Schulleiters im
-1. Semester bis spätestens vier Wochen, im 2. Semester bis spätestens
-zwei Wochen nach Beginn des jeweiligen Semesters, in lehrgangsmäßigen und saisonmäßigen Berufsschulen jedoch innerhalb der ersten Woche des Unterrichtes im betreffenden Unterrichtsjahr festzulegen und sodann unverzüglich den Schülern nachweislich bekanntzugeben. Die Termine der Schularbeiten sind im Klassenbuch zu vermerken. Eine Änderung des festgelegten Termines darf dann nur mehr mit Zustimmung des Schulleiters erfolgen; eine solche Änderung ist ebenfalls den Schülern nachweislich bekanntzugeben und im Klassenbuch zu vermerken.
+(6) Die Termine aller Schularbeiten jedes Unterrichtsgegenstandes sind vom betreffenden Lehrer mit Zustimmung des Schulleiters im 1. Semester bis spätestens vier Wochen, im 2. Semester bis spätestens zwei Wochen nach Beginn des jeweiligen Semesters, in lehrgangsmäßigen und saisonmäßigen Berufsschulen jedoch innerhalb der ersten Woche des Unterrichtes im betreffenden Unterrichtsjahr festzulegen und sodann unverzüglich den Schülern nachweislich bekanntzugeben. Die Termine der Schularbeiten sind im Klassenbuch zu vermerken. Eine Änderung des festgelegten Termines darf dann nur mehr mit Zustimmung des Schulleiters erfolgen; eine solche Änderung ist ebenfalls den Schülern nachweislich bekanntzugeben und im Klassenbuch zu vermerken.
 (7) Der Schulleiter hat die Zustimmung zu den Terminen der Schularbeiten nach Abs. 6 zu verweigern, wenn
 - a) Schularbeiten an einem unmittelbar auf mindestens drei aufeinanderfolgende schulfreie Tage, eine mehrtägige Schulveranstaltung oder eine mehrtägige schulbezogene Veranstaltung folgenden Tag,
 - b) in den allgemeinbildenden Schulen für einen Schultag für einen Schüler mehr als eine Schularbeit oder in einer Woche mehr als zwei Schularbeiten oder Schularbeiten ab der 5. Unterrichtsstunde,
 - c) in den berufsbildenden Pflichtschulen für einen Schultag für einen Schüler mehr als zwei Schularbeiten, in lehrgangsmäßigen Berufsschulen jedoch mehr als drei Schularbeiten in einer Woche, oder Schularbeiten in der letzten Unterrichtsstunde,
-- d) in den berufsbildenden mittleren und höheren Schulen, in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Erzieher für einen Schultag für einen Schüler mehr als eine Schularbeit oder in einer Woche mehr als drei Schularbeiten
+- d) in den berufsbildenden mittleren und höheren Schulen, in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik für einen Schultag für einen Schüler mehr als eine Schularbeit oder in einer Woche mehr als drei Schularbeiten
 vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders begründeten Fällen den Terminen zustimmen. Lit. a gilt nicht für ganzjährige Berufsschulen.
 (8) Aufgabenstellungen und Texte für die Schularbeit sind jedem Schüler in vervielfältigter Form vorzulegen, ausgenommen kurze und einfache Themenstellungen (zB Aufsatzthemen) und Aufgabenstellungen, bei denen eine schriftliche Vorlage nicht möglich (zB bei Diktaten) ist.
-(9) Ein Schüler, der in einem Unterrichtsgegenstand mehr als die Hälfte der Schularbeiten im Semester versäumt hat, hat eine Schularbeit nachzuholen. In der Oberstufe der allgemeinbildenden höheren Schule, in der Bildungsanstalt für Kindergartenpädagogik und in der Bildungsanstalt für Erzieher sind jedoch, sofern im Semester mehr Schularbeiten als eine vorgesehen sind, so viele versäumte Schularbeiten nachzuholen, daß für das Semester mindestens zwei Schularbeiten vom Schüler erbracht werden. Die Schularbeiten sind nicht nachzuholen, sofern dies im betreffenden Semester nicht möglich ist, an Berufsschulen auch dann nicht, wenn im betreffenden Unterrichtsgegenstand bereits eine Schularbeit vom Schüler erbracht wurde und mit den anderen Leistungsfeststellungen eine sichere Leistungsbeurteilung für die Schulstufe möglich ist.
+(9) Ein Schüler, der in einem Unterrichtsgegenstand mehr als die Hälfte der Schularbeiten im Semester versäumt hat, hat eine Schularbeit nachzuholen. In der Oberstufe der allgemeinbildenden höheren Schule, in der Bildungsanstalt für Kindergartenpädagogik und in der Bildungsanstalt für Sozialpädagogik sind jedoch, sofern im Semester mehr Schularbeiten als eine vorgesehen sind, so viele versäumte Schularbeiten nachzuholen, daß für das Semester mindestens zwei Schularbeiten vom Schüler erbracht werden. Die Schularbeiten sind nicht nachzuholen, sofern dies im betreffenden Semester nicht möglich ist, an Berufsschulen auch dann nicht, wenn im betreffenden Unterrichtsgegenstand bereits eine Schularbeit vom Schüler erbracht wurde und mit den anderen Leistungsfeststellungen eine sichere Leistungsbeurteilung für die Schulstufe möglich ist.
 (10) Die Schularbeiten sind den Schülern innerhalb einer Woche korrigiert und beurteilt zurückzugeben. In begründeten Fällen kann der Schulleiter eine Fristerstreckung um höchstens eine Woche bewilligen. Vor der neuerlichen Abgabe der von den Schülern zu verbessernden Arbeiten an den Lehrer ist den Erziehungsberechtigten Gelegenheit zur Einsichtnahme zu geben, sofern nicht die Wohnorte der Erziehungsberechtigten einerseits und des Schülers andererseits getrennt sind oder es sich nicht bereits um eigenberechtigte Schüler handelt. Nach dem Ende des Schuljahres sind die Schularbeiten ein Jahr an der Schule aufzubewahren.
-(11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer Schularbeit mit „Nicht genügend'' zu beurteilen sind, so ist die Schularbeit mit neuer Aufgabenstellung aus demselben Lehrstoffgebiet einmal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Fall jene Schularbeit heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat. Die Wiederholung der Schularbeit ist innerhalb von zwei Wochen, in lehrgangsmäßigen Berufsschulen innerhalb einer Woche, nach Rückgabe der Schularbeit durch den Lehrer durchzuführen; diese Frist verlängert sich um die in diese Frist fallenden unmittelbar aufeinanderfolgenden schulfreien Tage. Der Termin der neuerlichen Schularbeit ist bei der Rückgabe der zu wiederholenden Schularbeit bekanntzugeben und im Klassenbuch zu vermerken.
+(11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer Schularbeit mit „Nicht genügend“ zu beurteilen sind, so ist die Schularbeit mit neuer Aufgabenstellung aus demselben Lehrstoffgebiet einmal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Fall jene Schularbeit heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat. Die Wiederholung der Schularbeit ist innerhalb von zwei Wochen, in lehrgangsmäßigen Berufsschulen innerhalb einer Woche, nach Rückgabe der Schularbeit durch den Lehrer durchzuführen; diese Frist verlängert sich um die in diese Frist fallenden unmittelbar aufeinanderfolgenden schulfreien Tage. Der Termin der neuerlichen Schularbeit ist bei der Rückgabe der zu wiederholenden Schularbeit bekanntzugeben und im Klassenbuch zu vermerken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12119635","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 8","id":"NOR12126768","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Schriftliche Überprüfungen**
 § 8. (1) Schriftliche Überprüfungen umfassen ein in sich abgeschlossenes kleineres Stoffgebiet. Folgende Formen schriftlicher Überprüfungen sind zulässig:
@@ -142,7 +138,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 - a) in allgemeinbildenden Pflichtschulen 30 Minuten,
 - b) in der Unterstufe der allgemeinbildenden höheren Schule 30 Minuten,
 - c) in der Oberstufe der allgemeinbildenden höheren Schule 50 Minuten,
-- d) in den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Erzieher 50 Minuten,
+- d) in den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik 50 Minuten,
 - e) in den berufsbildenden mittleren und höheren Schulen 80 Minuten und
 - f) in den Berufsschulen 50 Minuten (im gesamten Unterrichtsjahr).
 (6) Schriftliche Überprüfungen dürfen nicht an einem unmittelbar auf mindestens drei aufeinanderfolgende schulfreie Tage oder eine mehrtägige Schulveranstaltung folgenden Tag durchgeführt werden. Diese Bestimmung gilt nicht für ganzjährige Berufsschulen.
@@ -173,10 +169,10 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (6) An Sonderschulen dürfen praktische Leistungsfeststellungen nur unter Bedachtnahme auf die jeweiligen physischen oder psychischen Behinderungen der Schüler durchgeführt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12119637","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 10","id":"NOR12126770","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
-Graphische Leistungsfeststellungen
-§ 10. Graphische Leistungsfeststellungen in mathematischen, naturwissenschaftlichen und technischen Unterrichtsgegenständen (einschließlich Konstruktionsübungen) sind wie schriftliche Leistungsfeststellungen, graphische Leistungsfeststellungen in den übrigen Unterrichtsgegenständen sind wie praktische Leistungsfeststellungen zu behandeln. § 8 Abs. 14 ist sinngemäß anzuwenden.
+**Graphische Leistungsfeststellungen**
+§ 10. Graphische Leistungsfeststellungen in mathematischen, naturwissenschaftlichen und technisch-fachtheoretischen Unterrichtsgegenständen sind wie schriftliche Leistungsfeststellungen, graphische Leistungsfeststellungen in den übrigen Unterrichtsgegenständen sind wie praktische Leistungsfeststellungen zu behandeln. § 8 Abs. 14 ist sinngemäß anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12119638","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
@@ -199,7 +195,7 @@ Graphische Leistungsfeststellungen
 (12) Die Leistungsbeurteilung in den Praktika während des Unterrichtsjahres, aber außerhalb des Unterrichtes obliegt dem praxisbetreuenden Lehrer; dieser hat dazu die Stellungnahme der betreffenden Praxiseinrichtung einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12119639","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 12","id":"NOR12126771","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Äußere Form der Arbeit als Bestandteil der Leistung**
 § 12. (1) Die äußere Form der Arbeit ist als ein wesentlicher Bestandteil der Leistung bei der Leistungsbeurteilung für die nachstehenden Unterrichtsgegenstände mit zu berücksichtigen, soweit Abs. 2 nicht anderes bestimmt, und zwar
@@ -230,16 +226,13 @@ Graphische Leistungsfeststellungen
   - h) Maschinschreiben,
   - i) in den Höheren Internatsschulen Hauswirtschaft,
   - j) den gewerblichen Unterrichtsgegenständen in Werkschulheimen und im Mathematischen Realgymnasium mit zusätzlicher Ausbildung in Metallurgie, bei denen Aufgaben zum Nachweis eines bestimmten Könnens oder bestimmter Fertigkeiten nach Maßgabe des Lehrplanes und der Eigenart der dafür in Frage kommenden Unterrichtsgegenstände und Stoffgebiete zu erbringen sind, ohne daß dieser Nachweis in mündlicher oder schriftlicher Form erbracht werden kann;
-- 4. in den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Erzieher in jenen Unterrichtsgegenständen, bei denen Aufgaben zum Nachweis eines bestimmten Könnens oder bestimmter Fertigkeiten nach Maßgabe des Lehrplanes und der Eigenart der dafür in Frage kommenden Unterrichtsgegenstände und Stoffgebiete zu erbringen sind, ohne daß dieser Nachweis in mündlicher oder schriftlicher Form erbracht werden kann; ferner beim Anfertigen von Schriftstücken in einer durch besondere Vorschriften geregelten Form (z. B. Stenotypie, kaufmännischer Schriftverkehr, Buchhaltung, Datenverarbeitung).
+- 4. in den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik in jenen Unterrichtsgegenständen, bei denen Aufgaben zum Nachweis eines bestimmten Könnens oder bestimmter Fertigkeiten nach Maßgabe des Lehrplanes und der Eigenart der dafür in Frage kommenden Unterrichtsgegenstände und Stoffgebiete zu erbringen sind, ohne daß dieser Nachweis in mündlicher oder schriftlicher Form erbracht werden kann; ferner beim Anfertigen von Schriftstücken in einer durch besondere Vorschriften geregelten Form (z. B. Stenotypie, kaufmännischer Schriftverkehr, Buchhaltung, Datenverarbeitung).
 (2) Für Sonderschulen finden die Bestimmungen des Abs. 1 Z 1 und 2 sinngemäß Anwendung. In Sonderschulen für blinde und körperbehinderte Kinder entfällt die Berücksichtigung der äußeren Form der Arbeit bei der Leistungsbeurteilung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12119640","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 13","id":"NOR12126773","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
-Schularten, für deren Aufgabe Bildnerische Erziehung,
-Werkerziehung (Technisches Werken, Textiles Werken),
-Leibeserziehung, Leibesübungen und Musikerziehung von besonderer
-Bedeutung sind
+**Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Leibeserziehung, Leibesübungen und Musikerziehung von besonderer Bedeutung sind**
 § 13. Bei der Beurteilung der Leistungen in Bildnerischer Erziehung, Leibeserziehung, Leibesübungen, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) ist § 11 Abs. 9 in folgenden Fällen nicht anzuwenden:
 - a) in den Hauptschulen unter besonderer Berücksichtigung der musischen in Musikerziehung,
 - b) in den Hauptschulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Leibesübungen,
@@ -249,7 +242,7 @@ Bedeutung sind
 - f) in Werkschulheimen in Werkerziehung (Technisches Werken, Textiles Werken),
 - g) in den allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Leibesübungen,
 - h) in den allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung in Bildnerischer Erziehung, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken), soweit diese Unterrichtsgegenstände schwerpunktbildend sind,
-- i) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Erzieher in Bildnerischer Erziehung, Leibeserziehung, Musikerziehung sowie Werkerziehung.
+- i) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in Bildnerischer Erziehung, Leibeserziehung, Musikerziehung sowie Werkerziehung.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12119641","since":"1974-09-01"} -->
@@ -359,14 +352,14 @@ Interpretation;
 - e) schriftliche Arbeiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12119645","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 18","id":"NOR12126775","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **4. ABSCHNITT**
 **Beurteilung des Verhaltens in der Schule**
 **Beurteilung des Verhaltens in der Schule**
 § 18. (1) Eine Beurteilung des Verhaltens in der Schule hat in der Schulnachricht und im Jahreszeugnis nur
-- a) in den allgemeinbildenden Pflichtschulen in der 3. bis 7. Schulstufe,
-- b) in den allgemeinbildenden höheren Schulen, in den berufsbildenden mittleren und höheren Schulen, in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Erzieher in allen Schulstufen
+- a) in den allgemeinbildenden Pflichtschulen in der 5. bis 7. Schulstufe,
+- b) in den allgemeinbildenden höheren Schulen, in den berufsbildenden mittleren und höheren Schulen, in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in allen Schulstufen
 zu erfolgen. Eine Beurteilung des Verhaltens in der Schulnachricht und im Jahreszeugnis hat jedoch in der letzten Stufe einer Schulart nicht zu erfolgen; ferner hat sie an allgemeinbildenden Pflichtschulen in der Schulnachricht und im Jahreszeugnis nicht zu erfolgen, wenn der Schüler zufolge der Erfüllung der allgemeinen Schulpflicht die Schule verläßt.
 (2) Für die Beurteilung des Verhaltens in der Schule bestehen folgende Beurteilungsstufen (Noten):
 Sehr zufriedenstellend,
@@ -384,7 +377,7 @@ Nicht zufriedenstellend.
 § 20. Den Beurteilungen der Leistungen eines Schülers in einem Unterrichtsgegenstand für eine ganze Schulstufe hat der Lehrer alle vom Schüler im betreffenden Unterrichtsjahr erbrachten Leistungen zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12119648","since":"1984-06-07","amended_by":"BGBl. Nr. 216/1984"} -->
+<!-- {"label":"§ 21","id":"NOR12126776","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Durchführung von Feststellungs- und Nachtragsprüfungen**
 § 21. (1) Feststellungs- und Nachtragsprüfungen bestehen nach Maßgabe des Lehrplanes
@@ -402,10 +395,10 @@ Nicht zufriedenstellend.
 (8) Auf die Beurteilung einer Feststellungs- oder Nachtragsprüfung findet § 14 Anwendung.
 (9) Einem Schüler, der am Antreten zu einer Feststellungs- oder Nachtragsprüfung gerechtfertigterweise gehindert ist, ist unverzüglich nach Wegfall des Hinderungsgrundes ein neuer Termin zu setzen. Der neue Termin darf nicht nach dem auf das zu beurteilende Unterrichtsjahr folgenden 30. November, in lehrgangsmäßigen und saisonmäßigen Berufsschulen nicht nach der ersten Unterrichtswoche der nächsten Schulstufe liegen.
 (10) Fällt der Prüfungstermin in das folgende Unterrichtsjahr, so ist der Schüler bis zu diesem Termin zur Teilnahme am Unterricht der Schulstufe berechtigt, die er bei positivem Prüfungsergebnis besuchen dürfte. Für das neue Unterrichtsjahr erhaltene Leistungsbeurteilungen haben auf die Leistungsbeurteilung für das vorangegangene Unterrichtsjahr keine Auswirkung.
-(11) Die Wiederholung einer Feststellungs- oder Nachtragsprüfung ist nicht zulässig.
+(11) Die Wiederholung einer Feststellungsprüfung ist nicht zulässig. Auf Antrag des Schülers ist dieser zu einer einmaligen Wiederholung der Nachtragsprüfung innerhalb von zwei Wochen zuzulassen; die Abs. 1 bis 9 finden Anwendung.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12119649","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 22","id":"NOR12126777","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Durchführung von Wiederholungsprüfungen**
 § 22. (1) Wiederholungsprüfungen bestehen nach Maßgabe des Lehrplanes
@@ -423,10 +416,10 @@ Nicht zufriedenstellend.
   - bb) aus einer praktischen Teilprüfung in Bildnerischer Erziehung, Geometrischem Zeichnen, Hauswirtschaft (und Kinderpflege), Leibesübungen, Maschinschreiben, Schreiben sowie Werkerziehung (Technisches Werken, Textiles Werken),
   - cc) aus einer mündlichen und praktischen Teilprüfung in Musikerziehung und Technischem Zeichnen,
   - dd) aus einer mündlichen Teilprüfung in allen übrigen Unterrichtsgegenständen;
-- b) in den allgemeinbildenden höheren Schulen, den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Erzieher
+- b) in den allgemeinbildenden höheren Schulen, den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik
   - aa) aus einer schriftlichen und einer mündlichen Teilprüfung in jenen Unterrichtsgegenständen, in denen Schularbeiten durchzuführen sind,
   - bb) aus einer schriftlichen Teilprüfung in den Unterrichtsgegenständen Kurzschrift, Maschinschreiben, Stenotypie, Stenotypie und Phonotypie sowie Stenotypie und Textverarbeitung,
-  - cc) aus einer mündlichen und praktischen Teilprüfung in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2, sofern die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 nicht zulässig ist, sowie in Musikerziehung in Bildungsanstalten für Kindergartenpädagogik und in Bildungsanstalten für Erzieher,
+  - cc) aus einer mündlichen und praktischen Teilprüfung in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2, sofern die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 nicht zulässig ist, sowie in Musikerziehung in Bildungsanstalten für Kindergartenpädagogik und in Bildungsanstalten für Sozialpädagogik,
   - dd) aus einer praktischen Teilprüfung in jenen Unterrichtsgegenständen, in denen praktische Leistungsfeststellungen gemäß § 9 Abs. 3 durchzuführen sind und die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 unzulässig ist,
   - ee) aus einer mündlichen Teilprüfung in allen übrigen Unterrichtsgegenständen.
 (6) Die Dauer einer schriftlichen Teilprüfung hat 50 Minuten, in Unterrichtsgegenständen, in denen für die betroffene Schulstufe mindestens eine zwei- oder mehrstündige Schularbeit lehrplanmäßig vorgesehen ist, jedoch 100 Minuten zu betragen. Die Dauer einer mündlichen Teilprüfung hat 15 bis 30 Minuten zu betragen. Die Dauer einer praktischen Teilprüfung hat in den allgemeinbildenden Schulen 30 bis 50 Minuten zu betragen. Bei den übrigen Schulen ist für die praktische Teilprüfung die für die Gewinnung der erforderlichen Beurteilungsgrundlage notwendige Zeit zur Verfügung zu stellen.
@@ -445,10 +438,28 @@ Nicht zufriedenstellend.
 **Verbesserung vorangegangener Leistungsbeurteilungen durch den erfolgreichen Besuch des Polytechnischen Lehrganges**
 § 23. Die im Polytechnischen Lehrgang in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erreichte Beurteilungsstufe (Note) der gleichen oder einer höheren Leistungsgruppe gilt auch für die entsprechenden Pflichtgegenstände einer allgemeinbildenden Pflichtschule auf der 8. Schulstufe, wenn sich daraus eine Verbesserung der Leistungsbeurteilung ergibt; dies ist der Fall, wenn entweder eine höhere Leistungsgruppe oder eine bessere Note erreicht wurde. Dies gilt auch für die 4. Klasse der allgemeinbildenden höheren Schule, sofern die bessere Note in der ersten Leistungsgruppe erreicht wurde.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR12119651","since":"1992-08-12","amended_by":"BGBl. Nr. 492/1992"} -->
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR12126779","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
-7. ABSCHNITT
-INKRAFTTRETEN
+**7. ABSCHNITT**
+**SCHLUSSBESTIMMUNGEN**
+**Übergangsbestimmung**
+§ 23a. Bis zum 31. August 1998 ist die Verwendung der neuen Rechtschreibung nicht als Fehler zu korrigieren und zu bewerten.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12126780","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+
+**Inkrafttreten**
 § 24. (1) Diese Verordnung tritt mit 1. September 1974 in Kraft.
 (2) § 3 Abs. 1, 2 und 4, § 4, § 5 Abs. 2, 9 und 11, § 7 Abs. 7 und 9, § 8 Abs. 1 bis 5 und 9 bis 13, § 9, § 10, § 11 Abs. 3a, 4, 9 und 11, § 12 Abs. 1, § 13, § 17, die Überschrift des vierten Abschnittes, § 18 Abs. 1, § 19 und § 22 Abs. 5 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 492/1992 treten mit 1. September 1992 in Kraft.
+(3) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 35/1997 treten wie folgt in Kraft:
+- 1. § 5 Abs. 2 und 11 lit. e und f, § 7 Abs. 7 lit. d und Abs. 9, § 8 Abs. 5 lit. d, § 10, § 12 Abs. 1 Z 4, § 13 lit. i, § 18 Abs. 1 lit. a und b, § 21 Abs. 11, § 22 Abs. 5 lit. b und lit. b sublit. cc, die Überschrift des 7. Abschnittes, § 23a samt Überschrift sowie die Überschrift des § 24 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 2. § 5 Abs. 11 lit. c, § 8 Abs. 11 lit. c, § 12 Abs. 1 Z 1 lit. b und Z 2 sowie Z 2 lit. b und § 22 Abs. 5 lit. a sublit. bb mit 1. September 1997 und
+- 3. § 15 Abs. 1 mit 1. September 1998.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12161667","since":"1997-02-01"} -->
+
+**Außerkrafttreten**
+§ 25. (1) § 23 samt Überschrift tritt mit Ablauf des 31. August 1997 außer Kraft.
+(2) § 23a samt Überschrift tritt mit Ablauf des 31. August 1998 außer Kraft.
