@@ -45,12 +45,22 @@ Wer geschäftsunfähig ist, kann eine Ehe nicht eingehen.
 **Verwandtschaft**
 Eine Ehe darf nicht geschlossen werden zwischen Blutsverwandten gerader Linie und zwischen voll- oder halbbürtigen Geschwistern, gleichgültig ob die Blutsverwandtschaft auf ehelicher oder unehelicher Geburt beruht.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12024707","since":"1984-01-01"} -->
+
+§ 7. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12024709","since":"1938-08-01"} -->
 
 **§ 8**
 **Doppelehe**
 Niemand darf eine Ehe eingehen, bevor seine frühere Ehe für nichtig erklärt oder aufgelöst worden ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12024711","since":"1984-01-01"} -->
+
+§ 9. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12024713","since":"1938-08-01"} -->
@@ -59,6 +69,39 @@ Niemand darf eine Ehe eingehen, bevor seine frühere Ehe für nichtig erklärt o
 **Annahme an Kindes Statt**
 Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und seinen Abkömmlingen einerseits und dem Annehmenden andererseits, solange das durch die Annahme begründete Rechtsverhältnis besteht.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12024715","since":"1984-01-01"} -->
+
+§ 11. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12024717","since":"1984-01-01"} -->
+
+§ 12. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12024719","since":"1984-01-01"} -->
+
+§ 13. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12024721","since":"1984-01-01"} -->
+
+§ 14. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12024723","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+**C. Eheschließung**
+**§ 15**
+(1) Eine Ehe kommt nur zustande, wenn die Eheschließung vor einem Standesbeamten stattgefunden hat.
+(2) Als Standesbeamter im Sinne des Abs. 1 gilt auch, wer, ohne Standesbeamter zu sein, das Amt eines Standesbeamten öffentlich ausgeübt und die Ehe in das Ehebuch eingetragen hat.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12024725","since":"1984-01-01"} -->
+
+§ 16. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024727","since":"1938-08-01"} -->
 
@@ -66,6 +109,23 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 **Form der Eheschließung**
 (1) Die Ehe wird dadurch geschlossen, daß die Verlobten vor dem Standesbeamten persönlich und bei gleichzeitiger Anwesenheit erklären, die Ehe miteinander eingehen zu wollen.
 (2) Die Erklärungen können nicht unter einer Bedingung oder einer Zeitbestimmung abgegeben werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12024729","since":"1984-01-01"} -->
+
+§ 18. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12024731","since":"1984-01-01"} -->
+
+§ 19. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12024733","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+**D. Nichtigkeit der Ehe**
+**I. Nichtigkeitsgründe**
+§ 20. Eine Ehe ist nur in den Fällen nichtig, in denen dies in den §§ 21 bis 25 dieses Gesetzes bestimmt ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12024735","since":"1938-08-01"} -->
@@ -97,6 +157,17 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 **§24**
 Doppelehe
 Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung mit einem Dritten in gültiger Ehe lebte.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12024743","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+**Verwandtschaft**
+§ 25. Eine Ehe ist nichtig, wenn sie dem Verbot des § 6 zuwider zwischen Blutsverwandten geschlossen ist.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12024745","since":"1984-01-01"} -->
+
+§ 26. (Anm.: Aufgehoben durch Art. II Z 1 BGBl. Nr. 566/1983.)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12024747","since":"1938-08-01"} -->
@@ -631,11 +702,45 @@ Ausgleich von Benachteiligungen
 § 97. (1) Auf den Anspruch auf Aufteilung ehelichen Gebrauchsvermögens nach den §§ 81 bis 96 kann im voraus rechtswirksam nicht verzichtet werden. Verträge, die die Aufteilung ehelicher Ersparnisse im voraus regeln, bedürfen zu ihrer Rechtswirksamkeit der Form eines Notariatsaktes.
 (2) Der Abs. 1 gilt nicht für Vereinbarungen, die die Ehegatten im Zusammenhang mit dem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse schließen.
 
+## § 99
+<!-- {"label":"§ 99","id":"NOR12024840","since":"1984-01-01"} -->
+
+Dritter Abschnitt
+Sondervorschriften für Österreich
+§ 99. (Anm.: Aufgehoben durch Art. II Z 5 BGBl. Nr. 566/1983.)
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12024841","since":"1984-01-01"} -->
+
+§ 100. (Anm.: Aufgehoben durch Art. II Z 5 BGBl. Nr. 566/1983.)
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12024842","since":"1984-01-01"} -->
+
+B. Ergänzungsvorschriften
+§ 101. (Anm.: Aufgehoben durch Art. II Z 5 BGBl. Nr. 566/1983.)
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
 
 **§ 104**
 § 43 Abs. 2 Satz 2 gilt für den Fall, daß die Todeserklärung durch gerichtlichen Beschluß aufgehoben oder berichtigt wird.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12024846","since":"1984-01-01"} -->
+
+§ 105. (Anm.: Aufgehoben durch Art. II Z 5 BGBl. Nr. 566/1983.)
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12024848","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+§ 107. Die §§ 45, 76 und 79 sind nicht anzuwenden.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12024849","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+
+**C. Verfahrensvorschriften**
+(Anm.: § 108 aufgehoben durch Art. II Z 7 BGBl. Nr. 566/1983)
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12024850","since":"1938-08-01"} -->
