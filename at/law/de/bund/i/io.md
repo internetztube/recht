@@ -27,6 +27,11 @@ language_status: "official"
 (1) Hat der Gemeinschuldner eine Sache in Bestand gegeben, so tritt der Masseverwalter in den Vertrag ein. Eine aus dem öffentlichen Buche nicht ersichtliche Vorauszahlung des Bestandzinses kann dem Masseverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, nur für die Zeit eingewendet werden, bis zu der das Bestandverhältnis im Falle unverzüglicher Kündigung unter Einhaltung der vereinbarten oder, in Ermangelung einer solchen, der gesetzlichen Kündigungsfrist dauern würde.
 (2) Jede Veräußerung der Bestandsache im Konkurse hat auf das Bestandverhältnis die Wirkung einer notwendigen Veräußerung.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR12160179","since":"1934-09-01","amended_by":"BGBl. Nr. 178/1934"} -->
+
+§25a. Auf Vereinbarungen, wodurch die Anwendung der §§21 bis 25 im voraus ausgeschlossen oder beschränkt wird, können sich die Vertragsteile nicht berufen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12023281","since":"1915-01-01"} -->
 
