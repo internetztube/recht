@@ -84,7 +84,7 @@ Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre A
 (3) Jeder männliche österreichische Staatsbürger ist wehrpflichtig. Wer aus Gewissensgründen die Erfüllung der Wehrpflicht verweigert und hievon befreit wird, hat einen Ersatzdienst zu leisten. Das Nähere bestimmen die Gesetze.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12013666","since":"1993-05-01","amended_by":"BGBl. Nr. 276/1992"} -->
+<!-- {"label":"Art. 10","id":"NOR12014179","since":"1993-07-31","amended_by":"BGBl. Nr. 508/1993"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -95,7 +95,7 @@ Abschiebung, Abschaffung, Ausweisung und Auslieferung sowie Durchlieferung;
 - 4. Bundesfinanzen, insbesondere öffentliche Abgaben, die ausschließlich oder teilweise für den Bund einzuheben sind;
 Monopolwesen;
 - 5. Geld-, Kredit-, Börse- und Bankwesen; Maß- und Gewichts-, Normen- und Punzierungswesen;
-- 6. Zivilrechtswesen einschließlich des wirtschaftlichen Assoziationswesens, jedoch mit Ausschluß von Regelungen, die den Grundstücksverkehr für Ausländer und den Verkehr mit bebauten oder zur Bebauung bestimmten Grundstücken verwaltungsbehördlichen Beschränkungen unterwerfen, einschließlich des Rechtserwerbes von Todes wegen durch Personen, die nicht zum Kreis der gesetzlichen Erben gehören; Strafrechtswesen mit Ausschluß des Verwaltungsstrafrechtes und des Verwaltungsstrafverfahrens in Angelegenheiten, die in den selbständigen Wirkungsbereich der Länder fallen; Justizpflege; Einrichtungen zum Schutz der Gesellschaft gegen verbrecherische oder sonstige gefährliche Personen; Verwaltungsgerichtsbarkeit; Urheberrecht; Pressewesen; Enteignung, soweit sie nicht Angelegenheiten betrifft, die in den selbständigen Wirkungsbereich der Länder fallen; Angelegenheiten der Notare, der Rechtsanwälte und verwandter Berufe;
+- 6. Zivilrechtswesen einschließlich des wirtschaftlichen Assoziationswesens, jedoch mit Ausschluß von Regelungen, die den Grundstücksverkehr für Ausländer und den Verkehr mit bebauten oder zur Bebauung bestimmten Grundstücken verwaltungsbehördlichen Beschränkungen unterwerfen, einschließlich des Rechtserwerbes von Todes wegen durch Personen, die nicht zum Kreis der gesetzlichen Erben gehören; Privatstiftungswesen; Strafrechtswesen mit Ausschluß des Verwaltungsstrafrechtes und des Verwaltungsstrafverfahrens in Angelegenheiten, die in den selbständigen Wirkungsbereich der Länder fallen; Justizpflege; Einrichtungen zum Schutz der Gesellschaft gegen verbrecherische oder sonstige gefährliche Personen; Verwaltungsgerichtsbarkeit; Urheberrecht; Pressewesen; Enteignung, soweit sie nicht Angelegenheiten betrifft, die in den selbständigen Wirkungsbereich der Länder fallen; Angelegenheiten der Notare, der Rechtsanwälte und verwandter Berufe;
 - 7. Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit einschließlich der ersten allgemeinen Hilfeleistung, jedoch mit Ausnahme der örtlichen Sicherheitspolizei; Vereins- und Versammlungsrecht; Personenstandsangelegenheiten einschließlich des Matrikenwesens und der Namensänderung; Fremdenpolizei und Meldewesen;
 Waffen-, Munitions- und Sprengmittelwesen, Schießwesen;
 - 8. Angelegenheiten des Gewerbes und der Industrie; öffentliche Agentien und Privatgeschäftsvermittlungen; Bekämpfung des unlauteren Wettbewerbes; Patentwesen sowie Schutz von Mustern, Marken und anderen Warenbezeichnungen; Angelegenheiten der Patentanwälte;
@@ -117,7 +117,7 @@ Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die n
 - 16. Einrichtung der Bundesbehörden und sonstigen Bundesämter;
 Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 - 17. Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat.
-(2) In Bundesgesetzen über das bäuerliche Anerbenrecht sowie in den nach Absatz 1 Z 10 ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
+(2) In Bundesgesetzen über das bäuerliche Anerbenrecht sowie in den nach Absatz 1 Z. 10 ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
 (3) Bevor der Bund Staatsverträge, die Durchführungsmaßnahmen im Sinne des Artikels 16 erforderlich machen oder die den selbständigen Wirkungsbereich der Länder in anderer Weise berühren, abschließt, hat er den Ländern Gelegenheit zur Stellungnahme zu geben.
 (4) Der Bund hat die Länder unverzüglich über alle Vorhaben im Rahmen der europäischen Integration, die den selbständigen Wirkungsbereich der Länder berühren oder sonst für sie von Interesse sein könnten, zu unterrichten und ihnen binnen einer von ihm zu setzenden, angemessenen Frist Gelegenheit zur Stellungnahme zu geben. Solche Stellungnahmen sind an das Bundeskanzleramt zu richten. Gleiches gilt für die Gemeinden, soweit der eigene Wirkungsbereich oder sonstige wichtige Interessen der Gemeinden berührt werden. Die Vertretung der Gemeinden obliegt in diesen Angelegenheiten dem Österreichischen Städtebund und dem Österreichischen Gemeindebund (Artikel 115 Abs. 3).
 (5) Liegt dem Bund fristgerecht eine einheitliche Stellungnahme der Länder zu einem Vorhaben im Rahmen der europäischen Integration vor, das Angelegenheiten betrifft, in denen die Gesetzgebung Landessache ist, so ist der Bund bei zwischenstaatlichen Verhandlungen und Abstimmungen an diese Stellungnahme gebunden. Er darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen. Der Bund hat diese Gründe binnen acht Wochen nach Kundmachung des betreffenden Rechtsaktes im Rahmen der europäischen Integration mitzuteilen.
@@ -1190,9 +1190,9 @@ Artikel 125. (1) Die Beamten des Rechnungshofes ernennt auf Vorschlag und unter 
 Artikel 126. Kein Mitglied des Rechnungshofes darf an der Leitung und Verwaltung von Unternehmungen beteiligt sein, die der Kontrolle durch den Rechnungshof unterliegen. Ebensowenig darf ein Mitglied des Rechnungshofes an der Leitung und Verwaltung sonstiger auf Gewinn gerichteter Unternehmungen teilnehmen.
 
 ## Art. 126a
-<!-- {"label":"Art. 126a","id":"NOR12005813","since":"1958-02-07","amended_by":"BGBl. Nr. 12/1958"} -->
+<!-- {"label":"Art. 126a","id":"NOR12014186","since":"1993-07-31","amended_by":"BGBl. Nr. 508/1993"} -->
 
-Artikel 126a. Entstehen zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister oder einer Landesregierung Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Anrufung durch die Bundes(Landes)regierung oder den Rechnungshof der Verfassungsgerichtshof in nichtöffentlicher Verhandlung. Das Verfahren wird durch Bundesgesetz geregelt.
+Art. 126a. Entstehen zwischen dem Rechnungshof und einem Rechtsträger (Art. 121 Abs. 1) Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Antrag der Bundesregierung oder einer Landesregierung oder des Rechnungshofes der Verfassungsgerichtshof. Alle Rechtsträger sind verpflichtet, entsprechend der Rechtsanschauung des Verfassungsgerichtshofes eine Überprüfung durch den Rechnungshof zu ermöglichen. Die Exekution dieser Verpflichtung wird von den ordentlichen Gerichten durchgeführt. Das Verfahren wird durch Bundesgesetz geregelt.
 
 ## Art. 126b
 <!-- {"label":"Art. 126b","id":"NOR12008925","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
@@ -1539,7 +1539,7 @@ Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. Septem
 Artikel 150. Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12014146","since":"1992-12-31","amended_by":"BGBl. Nr. 868/1992"} -->
+<!-- {"label":"Art. 151","id":"NOR12014613","since":"1993-07-31","amended_by":"BGBl. Nr. 532/1993"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
