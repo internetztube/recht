@@ -564,9 +564,9 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12078312","since":"1992-01-11","amended_by":"BGBl. Nr. 20/1992"} -->
+<!-- {"label":"§ 51","id":"NOR12078450","since":"1992-04-25","amended_by":"BGBl. Nr. 209/1992"} -->
 
-§ 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990, die §§ 2 Abs. 1 (Anm.: richtig: Abs. 2), 24 Abs. 1, 3, 4, 6 und 7 sowie 48 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992.
+§ 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
 
 ## Art. 12
