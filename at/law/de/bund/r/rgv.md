@@ -44,7 +44,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann das Bundeskanzleramt festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12107997","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12110236","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -132,7 +132,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12108020","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 7","id":"NOR12108000","since":"1995-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 §7. (1) Die Reisekostenvergütung hat für Strecken, die mit der Eisenbahn zurückgelegt werden, sofern in den folgenden Absätzen nicht anderes bestimmt ist, für
 - 1. Beamte, die in die Gebührenstufen 2a bis 3 eingereiht sind, nach der ersten Klasse,
@@ -157,7 +157,7 @@ zu erfolgen.
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12110233","since":"1994-08-01","amended_by":"BGBl. Nr. 20/1995"} -->
+<!-- {"label":"§ 10","id":"NOR12110234","since":"1995-01-01","amended_by":"BGBl. Nr. 20/1995"} -->
 
 §10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des §6 Abs.1 sind, ist zulässig, wenn nur durch die Benützung dieses Beförderungsmittels der Ort der Dienstverrichtung zeitgerecht erreicht und so der Zweck der Dienstverrichtung erfüllt werden kann. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
 (2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus §7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
@@ -278,7 +278,7 @@ der vollen Tagesgebühr zu kürzen.
 In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Reisekostenvergütung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12108005","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 19","id":"NOR12110237","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 §19. Bei Dienstreisen eines Beamten in seinen Wohnort oder eines dienstzugeteilten Beamten in seinen Dienstort oder Wohnort gelten für die Zeit des Aufenthaltes im Dienst(Wohn)ort die Bestimmungen über Dienstverrichtungen im Dienstort; hiebei gilt für Dienstverrichtungen im Wohnort die Wohnung als Dienststelle. Für die Reisebewegung vom Dienstort oder vom Dienstzuteilungsort in den Wohnort besteht kein Anspruch auf Reisekostenvergütung. Allfällige Mehraufwendungen für Fahrtkosten gegenüber der täglichen Heimreise sind gegen Nachweis zu ersetzen.
 
@@ -305,7 +305,7 @@ Dienstverrichtungen im Dienstort
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12100070","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+<!-- {"label":"§ 22","id":"NOR12109189","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 **ABSCHNITT V**
 **Dienstzuteilung**
@@ -401,7 +401,7 @@ in der Gebührenstufe ein Betrag von
 (2) Bei Dienstzuteilungen von einer im Ausland gelegenen Dienststelle an eine andere im Ausland gelegene Dienststelle beträgt die Zuteilungsgebühr für jeden Tag der Dienstzuteilung 50vH der Tagesgebühr und 100vH der Nächtigungsgebühr, die für den Zuteilungsort festgesetzt ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12093288","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 27","id":"NOR12109190","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 ABSCHNITT VII
 Versetzung
@@ -637,22 +637,23 @@ der Verkehrsabteilungen ....................... 1 260S,
 §42. Die Teilnahme an der gendarmeriefachlichen Grundausbildung in Gendarmerieschulen oder bei Landesgendarmeriekommanden begründet bei unverheirateten Beamten nur den Anspruch auf die Reisekostenvergütung und die Reisezulage für die Reise vom tatsächlichen Wohnort in den Schulort und von diesem nach Beendigung der Ausbildung in den zugewiesenen Dienstort.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12093296","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 43","id":"NOR12109191","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Organe der Bundespolizeibehörden
 §43. Dienstverrichtungen im Dienstort begründen bei Wachebeamten und bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Wachebeamten eingesetzt werden, keinen Anspruch auf Reisezulage.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12093297","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 44","id":"NOR12109192","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 §44. Die Bestimmungen der §§41 und 42 finden auf die Wachebeamten der Bundespolizeibehörden sinngemäß Anwendung.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12103190","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 45","id":"NOR12107836","since":"1995-01-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-**Richter**
+**Richter und Staatsanwälte**
 §45. (1) Als Dienstort eines Richters, der auf eine bei zwei Gerichten systemisierte Planstelle ernannt ist, ist vom Bundesminister für Justiz der Sitz desjenigen Gerichtes zu bestimmen, bei dem der Richter überwiegend tätig ist.
 (2) Als Dienstort eines Richteramtsanwärters gilt der Sitz desjenigen Gerichtshofes erster Instanz, in dessen Sprengel der vom Richteramtsanwärter im Sinn des §61 Abs.1 RDG gewählte Wohnsitz liegt. Liegt der Wohnsitz außerhalb des Oberlandesgerichtssprengels, für den der Richteramtsanwärter ernannt ist, gilt als Dienstort der dem Wohnsitz nächstliegende Gerichtshof erster Instanz innerhalb dieses Oberlandesgerichtssprengels.
+(3) Auf Sprengelrichter (§65 Abs.2 RDG) und auf Sprengelstaatsanwälte (§13 Abs.2 StAG) ist Abs.2 sinngemäß mit der Maßgabe anzuwenden, daß bei Sprengelstaatsanwälten anstelle der Verweisung auf §61 Abs.1 RDG die Verweisung auf §55 Abs.1 BDG1979 tritt.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12103191","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -703,7 +704,7 @@ auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber
 § 50. Für die bei der Bodenschätzung verwendeten Beamten gilt § 64 sinngemäß.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12093304","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 51","id":"NOR12110238","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Spielbankaufsicht
 §51. Die Tagesgebühr der mit der Spielbankaufsicht betrauten Beamten der Dienststelle für Staatslotterie kann im Einvernehmen mit dem Bundeskanzleramt abweichend von den Bestimmungen des §13 geregelt werden.
@@ -818,7 +819,7 @@ Straßenbaudienst
 (2) Für die Anwendung der Bestimmungen des §2 Abs.4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12093325","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 69","id":"NOR12109193","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Berufsoffiziere und Beamte der Heeresverwaltung
 §69. Für die Berufsoffiziere und die Beamten der Heeresverwaltung tritt an die Stelle des Dienstortes (§2 Abs.5) der Garnisonsort. Als im Garnisonsort gelegen sind auch die außerhalb des Gemeindegebietes der Garnison befindlichen Anlagen anzusehen, die für Zwecke der Kommandos, Truppen, Behörden und Anstalten der Garnison bestimmt sind. Das Amt für Landesverteidigung bestimmt im einzelnen, welche Anlagen zu einem Garnisonsort gehören.
@@ -834,7 +835,7 @@ Berufsoffiziere und Beamte der Heeresverwaltung
 § 71. Der Anspruch auf Zuteilungsgebühr und Trennungsgebühr entfällt für die Zeit, für die ein Anspruch auf Übungs- oder Einsatzgebühr besteht.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12093328","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 72","id":"NOR12109194","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 §72. (1) Verläßt ein Berufsoffizier oder ein Beamter der Heeresverwaltung in einer geschlossenen Formation den Garnisonsort für länger als 24 Stunden, so erhält für je 24 Stunden der Abwesenheit als Übungsgebühr
 - a) der ledige Offizier (Beamte) die um 25vH gekürzte Tagesgebühr nach Tarif II;
@@ -851,7 +852,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 §73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienstortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist §17 Abs.3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12108021","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 74","id":"NOR12108017","since":"1995-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
