@@ -261,7 +261,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 <!-- {"label":"Art. 4 § 28","id":"NOR12015081","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 28. (1) Den Hinterbliebenen eines Mitgliedes des Nationalrates oder des Bundesrates gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Für die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge gelten im übrigen die Bestimmungen der §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 sinngemäß.
+(2) Auf die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge sind die §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 anzuwenden.
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Nationalrates oder des Bundesrates folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 4 § 29
@@ -285,7 +285,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 ## Art. 4 § 31
 <!-- {"label":"Art. 4 § 31","id":"NOR12015083","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
-§ 31. Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 32 auszuzahlende Ruhebezug zu bilden hat.
+§ 31. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden. § 43 Abs. 2 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß der nach § 32 auszuzahlende Ruhebezug die Bemessungsgrundlage des Todesfallbeitrages bildet.
 
 ## Art. 4 § 32
 <!-- {"label":"Art. 4 § 32","id":"NOR12007580","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -390,7 +390,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 ## Art. 6 § 44
 <!-- {"label":"Art. 6 § 44","id":"NOR12015087","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
-§ 44. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sinngemäß anzuwenden.
+§ 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20 Abs. 2 und 5 bis 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
 
 ## Art. 6 § 44a
