@@ -65,7 +65,7 @@ language_status: "official"
 (4) Wenn die Rücklage erschöpft ist, können für die Finanzierung der Leistungen gemäß den Abs. 2 bis 3 die Mittel aus dem Anteil gemäß § 3 Z 4 lit. a und b mit Ausnahme der Mittel zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden verwendet werden.
 
 ## Art. 66 § 7
-<!-- {"label":"Art. 66 § 7","id":"NOR40019331","since":"2001-07-11","amended_by":"BGBl. I Nr. 71/2001"} -->
+<!-- {"label":"Art. 66 § 7","id":"NOR40028884","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1996 in Kraft.
 (2) Zum Zeitpunkt der Kundmachung dieses Bundesgesetzes beim Bundesministerium für Finanzen nach dem Katastrophenfondsgesetz 1986 anhängige Anträge sind nach dem Katastrophenfondsgesetz 1996 abzuwickeln. Im Jahr 1996 bereits erfolgte Zahlungen sind auf die Mittel nach diesem Bundesgesetz anzurechnen.
@@ -74,6 +74,7 @@ language_status: "official"
 (2c) Die zu Ende des Jahres 1997 bestehende Rücklage ist im Haushaltsjahr 1998 aufzulösen, soweit sie den Betrag von 400 Millionen Schilling übersteigt.
 (2d) § 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1999 tritt mit 1. Jänner 1999 in Kraft.
 (2e) § 3 Z 3 und § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2001 treten mit 1. Jänner 2001, § 3 Z 4 lit. c und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2001 treten mit 1. Jänner 2002 in Kraft.
+(2f) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2002 tritt mit 1. Jänner 2002 in Kraft.
 (3) Dem Nationalrat ist vom Bundesminister für Finanzen bis 31. März 1997 über die Gebarung des Fonds und die Verwendung der Mittel nach dem Katastrophenfondsgesetz 1986 im Jahr 1995 zu berichten.
 (4) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
