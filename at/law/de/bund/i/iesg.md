@@ -344,7 +344,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40047271","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"§ 17a","id":"NOR40053768","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -382,6 +382,8 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (33) § 12 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Beginn des Beitragszeitraumes 2004 in Kraft.
 (34) § 13d in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 tritt rückwirkend mit 1. Jänner 2003 in Kraft.
 (35) § 12 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 tritt mit 1. Jänner 2004 in Kraft.
+(36) § 13 Abs. 4a und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
+(37) § 1 Abs. 1 Z 6 und § 13a Abs. 3 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. Jänner 2005 in Kraft und sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden, sofern sie nicht schon früher eingeleitet hätten werden können. Sonst sind § 1 Abs. 1 Z 6 und § 13a Abs. 3 Z 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 77/2004 weiter anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
