@@ -1,0 +1,116 @@
+---
+title: "Verwaltungsvollstreckungsgesetz 1991"
+short: "VVG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 53/1991"
+source_id: "10005772"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Verwaltungsvollstreckungsgesetz 1991
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12063177","since":"1991-02-01"} -->
+
+**Allgemeine Grundsätze**
+§ 1. (1) Vorbehaltlich des § 3 Abs. 3 obliegt den Bezirksverwaltungsbehörden
+- 1. die Vollstreckung der von ihnen selbst und von den ihnen übergeordneten Behörden erlassenen Bescheide;
+- 2. soweit durch besondere Vorschriften nicht anderes bestimmt ist,
+  - a) die Vollstreckung der von anderen Behörden des Bundes oder der Länder erlassenen Bescheide;
+  - b) die Vollstreckung der von Gemeindebehörden - ausgenommen die Behörden der Städte mit eigenem Statut - erlassenen Bescheide auf Ersuchen dieser Behörden;
+- 3. die Einbringung von Geldleistungen, für die durch besondere Vorschriften die Einbringung im Verwaltungsweg (politische Exekution) gewährt ist.
+(2) Abs. 1 Z 1 und 2 gilt auch für die Bundespolizeibehörden innerhalb ihres Wirkungsbereiches.
+(3) Die öffentlichen Abgaben und Beiträge und die ihnen gesetzlich gleichgehaltenen Geldleistungen werden, soweit durch besondere Vorschriften nicht anderes bestimmt ist, nach den für die Einhebung, Einbringung und Sicherung der öffentlichen Abgaben geltenden Vorschriften von den hiezu berufenen Organen eingebracht.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12063178","since":"1991-02-01"} -->
+
+§ 2. (1) Bei der Handhabung der in diesem Bundesgesetz geregelten Zwangsbefugnisse haben die Vollstreckungsbehörden an dem Grundsatz festzuhalten, daß jeweils das gelindeste noch zum Ziel führende Zwangsmittel anzuwenden ist.
+(2) Geldleistungen dürfen nur insoweit zwangsweise eingebracht werden, als dadurch der notdürftige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12063179","since":"1991-02-01"} -->
+
+**Eintreibung von Geldleistungen**
+§ 3. (1) Die Verpflichtung zu einer Geldleistung ist in der Weise zu vollstrecken, daß die Vollstreckungsbehörde durch das zuständige Gericht nach den für das gerichtliche Exekutionsverfahren geltenden Vorschriften die Eintreibung veranlaßt. In diesem Fall schreitet die Vollstreckungsbehörde namens des Berechtigten als betreibenden Gläubigers ein. Die Vollstreckungsbehörde kann die Eintreibung unter sinngemäßer Anwendung der Vorschriften über die Einbringung und Sicherung der öffentlichen Abgaben selbst vornehmen, wenn dies im Interesse der Raschheit und der Kostenersparnis gelegen ist.
+(2) Bescheide und Rückstandsausweise, die von der erkennenden oder verfügenden Stelle oder von der Vollstreckungsbehörde mit der Bestätigung versehen sind, daß sie einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegen, sind Exekutionstitel im Sinne des § 1 EO. Einwendungen gegen den Anspruch im Sinne des § 35 EO sind bei der Stelle anzubringen, von der der Exekutionstitel ausgegangen ist.
+(3) Die Anspruchsberechtigten einschließlich des Bundes, der Länder und der Gemeinden können die Eintreibung einer Geldleistung unmittelbar beim zuständigen Gericht beantragen. Dies gilt auch für andere juristische Personen des öffentlichen Rechts, soweit ihnen zur Eintreibung einer Geldleistung die Einbringung im Verwaltungsweg (politische Exekution) gewährt ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12063180","since":"1991-02-01"} -->
+
+**Erzwingung anderer Leistungen und Unterlassungen**
+**a) Ersatzvornahme**
+§ 4. (1) Wenn der zu einer Arbeits- oder Naturalleistung Verpflichtete dieser Pflicht gar nicht oder nicht vollständig oder nicht zur gehörigen Zeit nachgekommen ist, so kann die mangelnde Leistung nach vorheriger Androhung auf Gefahr und Kosten des Verpflichteten bewerkstelligt werden.
+(2) Die Vollstreckungsbehörde kann in einem solchen Fall dem Verpflichteten die Vorauszahlung der Kosten gegen nachträgliche Verrechnung auftragen. Der Auftrag zur Vorauszahlung ist vollstreckbar.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12063181","since":"1991-02-01"} -->
+
+b) Zwangsstrafen
+§ 5. (1) Die Verpflichtung zu einer Duldung oder Unterlassung oder zu einer Handlung, die sich wegen ihrer eigentümlichen Beschaffenheit nicht durch einen Dritten bewerkstelligen läßt, wird dadurch vollstreckt, daß der Verpflichtete von der Vollstreckungsbehörde durch Geldstrafen oder durch Haft zur Erfüllung seiner Pflicht angehalten wird.
+(2) Die Vollstreckung hat mit der Androhung des für den Fall des Zuwiderhandelns oder der Säumnis zur Anwendung kommenden Nachteiles zu beginnen. Das angedrohte Zwangsmittel ist beim ersten Zuwiderhandeln oder nach fruchtlosem Ablauf der für die Vornahme der Handlung gesetzten Frist sofort zu vollziehen. Gleichzeitig ist für den Fall der Wiederholung oder des weiteren Verzuges ein stets schärferes Zwangsmittel anzudrohen. Ein angedrohtes Zwangsmittel ist nicht mehr zu vollziehen, sobald der Verpflichtung entsprochen ist.
+(3) Die Zwangsmittel dürfen in jedem einzelnen Fall an Geld den Betrag von 10 000 S, an Haft die Dauer von vier Wochen nicht übersteigen.
+(4) Die Vollstreckung durch Geldstrafen als Zwangsmittel ist auch gegen Körperschaften und andere nicht physische Personen mit Ausnahme der Körperschaften des öffentlichen Rechts zulässig.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12063182","since":"1991-02-01"} -->
+
+§ 6. (1) Die nach § 5 verhängten Geldstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Vollstreckungsbehörde zu tragen hat.
+(2) Bei der Vollziehung der Haft sind die §§ 360 bis 362 und 365 EO sinngemäß anzuwenden. Wird die Haft durch die Gerichte vollzogen, so sind die damit verbundenen Kosten durch die Gerichte nach den für die Einbringung der Kosten des Vollzuges gerichtlicher Strafen bestehenden Vorschriften vom Verpflichteten einzutreiben.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12063183","since":"1991-02-01"} -->
+
+c) Anwendung unmittelbaren Zwanges
+§ 7. Sofern die Gesetze nicht anderes bestimmen, kann der einem Bescheid entsprechende Zustand durch Anwendung unmittelbaren Zwanges hergestellt werden, wenn dies auf andere Weise nicht oder nicht rechtzeitig möglich ist.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12063184","since":"1991-02-01"} -->
+
+**Einstweilige Verfügungen**
+§ 8. (1) Steht die Pflicht zu einer Leistung fest oder ist sie wahrscheinlich, so kann die Vollstreckungsbehörde zur Sicherung der Leistung einstweilige Verfügungen treffen, wenn die Gefahr besteht, daß sich der Verpflichtete durch Verfügungen über Gegenstände seines Vermögens, durch Vereinbarungen mit dritten Personen oder durch andere Maßnahmen der Leistung entziehen und deren Vollstreckung vereiteln oder gefährden werde.
+(2) Einstweilige Verfügungen sind nach diesem Bundesgesetz sofort vollstreckbar.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12063185","since":"1991-02-01"} -->
+
+**Organe der Vollstreckung**
+§ 9. (1) Die Vollstreckungsbehörde ist berechtigt, bei der Durchführung dieses Bundesgesetzes die Organe der öffentlichen Aufsicht heranzuziehen. Ist die Vollstreckungsbehörde nicht selbst Dienstbehörde dieser Organe, so hat sie mit ihr das Einvernehmen zu pflegen.
+(2) Die Gemeinden sind zur Mitwirkung verpflichtet.
+(3) Unter den gesetzlichen Voraussetzungen kann die Vollstreckungsbehörde nötigenfalls auch die Mitwirkung des Bundesheeres in Anspruch nehmen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12063186","since":"1991-02-01"} -->
+
+**Verfahren**
+§ 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. und der IV. Teil und hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61 des AVG sinngemäß anzuwenden.
+(2) Die Berufung gegen eine nach diesem Bundesgesetz erlassene Vollstreckungsverfügung kann nur ergriffen werden, wenn
+- 1. die Vollstreckung unzulässig ist oder
+- 2. die Vollstreckungsverfügung mit dem zu vollstreckenden Bescheid nicht übereinstimmt oder
+- 3. die angeordneten oder angewendeten Zwangsmittel im Gesetz nicht zugelassen sind oder mit § 2 im Widerspruch stehen.
+(3) Die Berufung hat keine aufschiebende Wirkung. Sie geht an den Landeshauptmann, sofern es sich aber um eine Angelegenheit im selbständigen Wirkungsbereich des Landes handelt, an die Landesregierung. Die demnach zuständige Behörde entscheidet endgültig.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12063187","since":"1991-02-01"} -->
+
+**Kosten**
+§ 11. (1) Die Kosten der Vollstreckung fallen dem Verpflichteten zur Last und sind gemäß § 3 einzutreiben.
+(2) Im Fall der Uneinbringlichkeit sind sie von der Partei zu tragen, auf deren Antrag und in deren Interesse die Vollstreckungshandlungen vorgenommen wurden. Hierüber ist von der Vollstreckungsbehörde nach dem AVG zu entscheiden. Die Berufung geht an die nach § 10 Abs. 3 zuständige Behörde, die endgültig entscheidet.
+(3) Wenn die Vollstreckungsbehörde im Fall einer Ersatzvornahme Leistungen erbringt, für die der Verpflichtete, würden sie durch einen von der Behörde beauftragten Dritten erbracht, Barauslagen zu ersetzen hätte, so zählt zu den Kosten auch ein angemessener Beitrag zum Personal- und Sachaufwand der Vollstreckungsbehörde. Dieser darf 10% der bei der Vollstreckung im übrigen anfallenden Barauslagen nicht übersteigen.
+(4) Soweit der Verpflichtete die Kosten der Vollstreckung für Maßnahmen nach § 4 nicht vor der Durchführung der Ersatzvornahme entrichtet hat (§ 4 Abs. 2) und die Durchführung der Ersatzvornahme unaufschiebbar ist, zählen zu den Kosten der Vollstreckung auch angemessene Finanzierungskosten, die ab dem Zeitpunkt entstanden sind, in dem die Behörde in Vorlage getreten ist. Diese Kosten sind jedenfalls angemessen, wenn sie jährlich den jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) um nicht mehr als 2% übersteigen. Maßgebend ist der Zeitpunkt der Erlassung der Vollstreckungsverfügung durch die Behörde erster Instanz.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12063188","since":"1991-02-01"} -->
+
+**Schlußbestimmungen**
+§ 12. Die den Verwaltungsbehörden in den Verwaltungsvorschriften eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12063189","since":"1991-02-01"} -->
+
+§ 13. (1) Gegenstandslos (Art. IV der Kundmachung).
+(2) Mit der Vollziehung ist der Bundeskanzler betraut.
