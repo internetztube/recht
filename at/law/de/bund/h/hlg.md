@@ -153,17 +153,19 @@ Der Verkaufserlös aus Veräußerungen ist mit den Kosten nach § 11 zu verrechn
 § 15. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich § 1 die Bundesregierung, hinsichtlich § 12 der Bundesminister für Finanzen, hinsichtlich § 8, § 8a und § 11 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Wissenschaft und Verkehr betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12092046","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40047909","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Übergangsbestimmung**
-§ 16. § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/1999 ist auf die Errichtung oder Änderung von Anlagen, die Aufnahme der Gewinnung mineralischer Rohstoffe und auf die Einrichtung oder Erweiterung von Deponien, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 81/1999, jedoch nach Wirksamkeit einer Verordnung nach § 3 Abs. 1 in rechtlich zulässiger Weise begonnen wurden, nicht anzuwenden.
+§ 16. (1) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/1999 ist auf die Errichtung oder Änderung von Anlagen, die Aufnahme der Gewinnung mineralischer Rohstoffe und auf die Einrichtung oder Erweiterung von Deponien, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 81/1999, jedoch nach Wirksamkeit einer Verordnung nach § 3 Abs. 1 in rechtlich zulässiger Weise begonnen wurden, nicht anzuwenden.
+(2) Die Hochleistungsstrecken oder die Teile derselben, die der Eisenbahn-Hochleistungsstrecken-AG durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie nach diesem Bundesgesetz zur Planung, Planung und Bau oder zum Bau übertragen worden sind, diese Planung, Planung und Bau oder Bau nicht bis spätestens 31. Dezember 2004 abgeschlossen sein wird, sind spätestens bis Ablauf des 30. Juni 2004 in den für die Jahre 2005 bis 2010 zu erstellenden Rahmenplan gemäß § 43 des Bundesbahngesetzes aufzunehmen. Für deren Aufnahme in den Rahmenplan ist § 43 Abs. 1 vierter Satz Bundesbahngesetz insoweit nicht anzuwenden, als die darin angeführten Unterlagen bereits bei Erlassung der vorangeführten Verordnung als Entscheidungsgrundlage maßgeblich waren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40026752","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40047910","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Inkrafttreten**
 § 17. (1) Der Titel, § 1 Abs. 1, § 3, § 4 Abs. 3, § 5, § 5a, § 7, § 8 Abs. 1 und 2, § 8a, § 8b, § 11, § 13, § 14, § 15, § 16 samt Überschrift und § 17 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 81/1999 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 81/1999 folgenden Monatsersten in Kraft.
 (2) § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 tritt mit 1. Jänner 2005 in Kraft. Abschnitt II (Überschrift, §§ 7 bis 14) und die Verordnungen des Bundesministers für Verkehr, Innovation und Technologie über die Übertragung der Planung und des Baues von Hochleistungsstrecken oder von Teilen derselben an die Eisenbahn-Hochleistungsstrecken-AG treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160906","since":"1994-07-01"} -->
