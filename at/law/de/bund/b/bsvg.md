@@ -92,6 +92,15 @@ language_status: "official"
 **Meldungen der freiwillig Versicherten**
 § 17. Die gemäß den §§ 8 und 9 Weiterversicherten sowie die gemäß § 11 Selbstversicherten haben alle für die Versicherung bedeutsamen Änderungen dem Versicherungsträger binnen einem Monat zu melden.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40006028","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Meldungen der Zahlungsempfänger (Leistungswerber)**
+§ 18. (1) Die Leistungsempfänger bzw. Zahlungsempfänger (§ 71) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Anspruchsberechtigte auf Pensionen aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Waisenpensionen haben während des Pensionsbezuges jede Aufnahme einer Erwerbstätigkeit sowie die Höhe des Erwerbseinkommens und jede Änderung der Höhe des Erwerbseinkommens binnen sieben Tagen zu melden, soweit dies für den Fortbestand und das Ausmaß der Bezugsberechtigung maßgebend ist. Einkommensänderungen, die auf Grund der alljährlichen Rentenanpassung in der Kriegsopfer- und Heeresversorgung bewirkt werden, unterliegen nicht der Anzeigeverpflichtung.
+(2) Abs. 1 gilt auch für Personen,
+- 1. die eine Leistung aus einem Versicherungsfall des Alters, der Erwerbsunfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden;
+- 2. die eine Gleitpension (§ 122b) beziehen, mit der Maßgabe, daß auch das jeweilige Ausmaß der wöchentlichen Arbeitszeit zu melden ist.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40006029","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
 
@@ -341,6 +350,17 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 **Pfändung von Leistungsansprüchen**
 § 62. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
 
+## § 63
+<!-- {"label":"§ 63","id":"NOR40006084","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Entziehung von Leistungsansprüchen**
+§ 63. (1) Sind die Voraussetzungen des Anspruches auf eine laufende Leistung nicht mehr vorhanden, so ist die Leistung zu entziehen, sofern nicht der Anspruch gemäß § 64 ohne weiteres Verfahren erlischt.
+(2) Die Leistung kann ferner auf Zeit ganz oder teilweise entzogen werden, wenn sich der Anspruchsberechtigte nach Hinweis auf diese Folge einer Nachuntersuchung oder Beobachtung entzieht.
+(3) Die Entziehung einer Leistung wird wirksam,
+- 1. wenn der Entziehungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Anspruchsberechtigten gelegen ist, mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt;
+- 2. in allen anderen Fällen mit dem Ende des Kalendermonates, in dem der Entziehungsgrund eingetreten ist.
+(4) Die Entziehung einer Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension (§ 121) nicht mehr zulässig.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40006086","since":"1979-01-01"} -->
 
@@ -481,6 +501,33 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
+## § 100
+<!-- {"label":"§ 100","id":"NOR40006131","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Maßnahmen zur Festigung der Gesundheit**
+§ 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
+(2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Betracht:
+- 1. Landaufenthalt sowie Aufenthalt in Kurorten;
+- 2. Unterbringung in Genesungs- und Erholungsheimen;
+- 3. Unterbringung in Kuranstalten zur Verhinderung
+  - a) einer unmittelbar drohenden Krankheit,
+  - b) der Verschlimmerung einer bestehenden Krankheit;
+- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
+- 5. Übernahme von Kosten für Betriebshelfer und Haushaltshelferinnen.
+(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 70 S (Anm. 1) und höchstens 180 S (Anm. 2) pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten.
+(____________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S
+Anm. 2: gemäß BGBl. Nr. 732/1996 für 1997: 187 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 191 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 194 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 198 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
+(4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
+
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40006132","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
 
@@ -492,6 +539,16 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR40006133","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**ABSCHNITT III**
+**Leistungen der Pensionsversicherung**
+**1. Unterabschnitt**
+**Allgemeine Bestimmungen**
+**Aufgaben**
+§ 102. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40006142","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
@@ -517,11 +574,34 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (6) Monatliche Gesamtbeitragsgrundlagen (Abs. 5) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß § 134 in Geltung stehenden Aufwertungsfaktor (§ 45) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 45) zu vervielfachen.
 (7) Ein Beitragsmonat mit Beitragsgrundlagen nach diesem Bundesgesetz und nach dem Allgemeinen Sozialversicherungsgesetz oder nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz und dem Gewerblichen Sozialversicherungsgesetz gilt nur in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz als erworben. Ein Beitragsmonat mit Beitragsgrundlagen nach diesem Bundesgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gilt nur in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz als erworben.
 
+## § 119
+<!-- {"label":"§ 119","id":"NOR40006161","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Kinder**
+§ 119. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
+- 1. die ehelichen, die legitimierten Kinder und die Wahlkinder der Versicherten;
+- 2. die unehelichen Kinder einer weiblichen Versicherten;
+- 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 4. die Stiefkinder (§ 78 Abs. 3);
+- 5. die Enkel.
+Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z. 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+(2) Die Kindeseigenschaft besteht auch nach der Vollendung des 18. Lebensjahres, wenn und solange das Kind
+- 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40006171","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
 **Feststellung der Erwerbsunfähigkeit**
 § 124a. Der Versicherte ist berechtigt, vor Stellung eines Antrages auf die Pension einen Antrag auf Feststellung der Erwerbsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 182 Z 4) zu entscheiden hat.
+
+## § 124b
+<!-- {"label":"§ 124b","id":"NOR40006172","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Dauer des Anspruchs auf Erwerbsunfähigkeitspension**
+§ 124b. (1) Die Erwerbsunfähigkeitspension nach § 123 Abs. 1 gebührt längstens für die Dauer von 24 Monaten ab dem Stichtag. Besteht nach Ablauf der Befristung Erwerbsunfähigkeit weiter, so ist die Pension jeweils für die Dauer von längstens 24 Monaten weiter zuzuerkennen, sofern die Weitergewährung der Pension spätestens innerhalb von drei Monaten nach deren Wegfall beantragt wurde.
+(2) Abweichend von Abs. 1 ist die Pension ohne zeitliche Befristung zuzuerkennen, wenn auf Grund des körperlichen oder geistigen Zustandes dauernde Erwerbsunfähigkeit anzunehmen ist.
+(3) Gegen den Ausspruch, daß die Pension zeitlich befristet zuerkannt oder weitergewährt wird, darf eine Klage an das Landesgericht als Arbeits- und Sozialgericht bzw. das Arbeits- und Sozialgericht Wien nicht erhoben werden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40006174","since":"1981-06-01","amended_by":"BGBl. Nr. 284/1981"} -->
@@ -556,6 +636,18 @@ vom 66. bis zum 70. Lebensjahr 3 v. H.,
 vom 71. Lebensjahr an 5 v. H.
 der Alterspension gemäß § 121 Abs. 1, die nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften mit Beginn des Pensionsaufschubes gebührt hätte.
 (2) Für die Berechnung der Alterspension gemäß § 130 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR40006184","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Kinderzuschüsse**
+§ 135. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit gebührt für jedes Kind (§ 119) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
+(2) Der Kinderzuschuß beträgt 300 S (Anm. 1) monatlich.
+(_____________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 311 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 315 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 320 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 322 S)
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40006188","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
@@ -624,6 +716,18 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 151. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 78.
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
+## § 155
+<!-- {"label":"§ 155","id":"NOR40006252","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Einleitung von Maßnahmen der Rehabilitation des Versicherungsträgers**
+§ 155. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+
+## § 157
+<!-- {"label":"§ 157","id":"NOR40006254","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Anspruch auf Pension während der Rehabilitation**
+§ 157. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
+
 ## § 158
 <!-- {"label":"§ 158","id":"NOR40006255","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
@@ -631,6 +735,12 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 158. (1) Der Versicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation bei einem Versicherten, der nicht bei ihm in der Krankenversicherung versichert ist, dem Träger der Krankenversicherung übertragen, bei dem der Versicherte in der Krankenversicherung versichert ist. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
 (2) Der Versicherungsträger kann die Durchführung von beruflichen Maßnahmen der Rehabilitation einer geeigneten Einrichtung der gesetzlichen beruflichen Vertretung der nach diesem Bundesgesetz Versicherten bzw. dem Arbeitsmarktservice übertragen. Er hat diesen die ausgewiesenen tatsächlichen Kosten zu ersetzen. Er kann mit ihnen zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
 (3) Die beteiligten Versicherungsträger bzw. die Sozialversicherungsanstalt der Bauern und die im Abs. 2 genannten Einrichtungen können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen bzw. beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR40006256","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Versagung**
+§ 159. Entzieht sich der Behinderte den Maßnahmen der Rehabilitation oder vereitelt oder gefährdet er durch sein Verhalten ihren Zweck, so sind, wenn ihm diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner Ausbildung sowie der von ihm bisher ausgeübten Tätigkeit zumutbar sind, das Übergangsgeld und allfällige Zuschüsse und Zulagen zu versagen.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR40006257","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -670,6 +780,62 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 4 885 S)
 
 **Pension und Maßnahmen der Gesundheitsvorsorge**
 § 163. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 57a durch die Unterbringung des Erkrankten in einer der im § 161 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 162 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 57a ruht) nicht gewährt.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR40006261","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**ABSCHNITT VI**
+**Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis und Ausscheiden aus einem solchen**
+**1. Unterabschnitt**
+**Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis**
+**Überweisungsbetrag und Beitragserstattung**
+§ 164. (1) Wird ein Versicherter in ein pensionsversicherungsfreies Dienstverhältnis (Abs. 2) aufgenommen und rechnet der Dienstgeber nach den für ihn geltenden dienstrechtlichen Vorschriften
+- a) Beitragsmonate nach diesem Bundesgesetz, Ersatzmonate gemäß § 107 Abs. 1 Z. 1 und 2 dieses Bundesgesetzes,
+- b) Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz, Ersatzmonate gemäß § 229, § 228 Abs. 1 Z. 1 und 4 bis 6, § 227 Abs. 1 Z 2, 3 und 7 bis 9 des Allgemeinen Sozialversicherungsgesetzes,
+- c) Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz, Ersatzmonate gemäß § 116 Abs. 1 Z. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes
+für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt oder unbedingt an, so hat der gemäß Abs. 5 zuständige Versicherungsträger auf Antrag dem Dienstgeber einen Überweisungsbetrag in der Höhe von je 7 v. H. der Berechnungsgrundlage gemäß Abs. 6 für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Beitragsmonat und von je 1 v. H. dieser Berechnungsgrundlage für jeden in der Pensionsversorgung bedingt oder unbedingt angerechneten Ersatzmonat zu leisten. Zur Stellung des Antrages ist sowohl der Dienstgeber als auch der Dienstnehmer berechtigt.
+(2) Als pensionsversicherungsfreies Dienstverhältnis ist jedes Dienstverhältnis im Sinne des § 308 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes anzusehen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 201/1996)
+(4) Wurde ein in einem pensionsversicherungsfreien Dienstverhältnis stehender Dienstnehmer gegen Entfall des Entgeltes beurlaubt und wurde mit dem Ende der Beurlaubung nicht gleichzeitig das pensionsversicherungsfreie Dienstverhältnis beendet, so steht hinsichtlich der Leistung eines Überweisungsbetrages gemäß Abs. 1 für die während der Beurlaubung erworbenen Beitragsmonate die Beendigung der Beurlaubung einer Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis im Sinne des Abs. 1 gleich.
+(5) Zuständig für die Feststellung und Leistung des Überweisungsbetrages gemäß Abs. 1 ist der Versicherungsträger nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz, in dessen Versicherung in den letzten 15 Jahren vor dem Stichtag gemäß Abs. 7 ausschließlich mehr oder die meisten Versicherungsmonate erworben wurden. Liegen Versicherungsmonate im gleichen Ausmaß vor, so ist der letzte Versicherungsmonat entscheidend; das gleiche gilt, wenn in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate vorliegen. Wurde überhaupt kein Versicherungsmonat erworben, hat jener Versicherungsträger zu entscheiden, bei dem der Antrag eingebracht wurde. § 232a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes ist sinngemäß anzuwenden.
+(6) Grundlage für die Berechnung des Überweisungsbetrages gemäß Abs. 1 sind 35 vH der am Stichtag (Abs. 7) gemäß § 23 Abs. 9 geltenden Höchstbeitragsgrundlage in der Pensionsversicherung (Berechnungsgrundlage).
+(7) Stichtag für die Feststellung des gemäß Abs. 5 zuständigen Versicherungsträgers, der gemäß Abs. 1 zu berücksichtigenden Versicherungsmonate und der Berechnungsgrundlage gemäß Abs. 6 ist der Tag der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis (§ 11 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes), wenn sie an einem Monatsersten erfolgt, sonst der der Aufnahme folgende Monatserste.
+(8) Bei Anwendung der Abs. 1 und 5 sind Versicherungsmonate nach diesem Bundesgesetz, die auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz als Versicherungsmonate gelten, nur einfach zu zählen und nur einer der in Betracht kommenden Versicherungen, und zwar in folgender Reihenfolge zuzuordnen: Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz, Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR40006262","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Fälligkeit des Überweisungsbetrages**
+§ 165. Der Überweisungsbetrag nach § 164 Abs. 1 ist binnen 18 Monaten nach Einlangen des Anrechnungsbescheides beim zuständigen Versicherungsträger zu leisten. Bei verspäteteter Flüssigmachung ist der Überweisungsbetrag mit dem für das Jahr, in dem der Anrechnungsbescheid beim Versicherungsträger einlangt, geltenden Aufwertungsfaktor gemäß § 45 aufzuwerten.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR40006263","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Wirkung der Leistung des Überweisungsbetrages**
+§ 166. Mit der Leistung des Überweisungsbetrages gemäß § 164 Abs. 1 dieses Bundesgesetzes, gemäß § 308 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes erlöschen unbeschadet § 64 Abs. 1 lit. c dieses Bundesgesetzes alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die der Überweisungsbetrag geleistet wurde.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR40006264","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**2. Unterabschnitt**
+**Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis**
+**Überweisungsbetrag**
+§ 167. (1) Scheidet ein Dienstnehmer, für den ein Überweisungsbetrag gemäß § 164 Abs. 1 geleistet wurde, aus dem pensionsversicherungsfreien Dienstverhältnis aus, ohne daß aus diesem ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und ohne daß ein außerordentlicher Ruhe(Versorgungs)genuß in der Höhe des normalmäßigen Ruhe(Versorgungs)genusses unwiderruflich gewährt wird, so hat der Dienstgeber, soweit in den nachstehenden Abs. 3 und 4 nichts anderes bestimmt wird, dem Versicherungsträger den gemäß § 164 Abs. 1 erhaltenen Überweisungsbetrag zurückzuzahlen; dieser Überweisungsbetrag ist mit dem für das Jahr der Zahlung des Überweisungsbetrages an den Dienstgeber geltenden Aufwertungsfaktor (§ 45) aufzuwerten.
+(2) Tritt der Dienstnehmer im unmittelbaren Anschluß an das Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis in ein anderes pensionsversicherungsfreies Dienstverhältnis über und sind die Voraussetzungen des § 164 Abs. 1 gegeben, so hat der Dienstgeber aus dem früheren Dienstverhältnis den Überweisungsbetrag unmittelbar an den Dienstgeber des neuen Dienstverhältnisses unter Anzeige an den Versicherungsträger zu leisten.
+(3) Die Verpflichtung des Dienstgebers gemäß Abs. 1 entfällt in den Fällen des § 311 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes. In den Fällen des § 311 Abs. 3 lit. b und c des Allgemeinen Sozialversicherungsgesetzes kann der Dienstnehmer oder sein anspruchsberechtigter Hinterbliebener innerhalb der im § 168 angegebenen Frist den Überweisungsbetrag gemäß § 164 Abs. 1 an den Versicherungsträger zurückzahlen. Der Überweisungsbetrag ist mit dem für das Jahr der Zahlung des Überweisungsbetrages geltenden Aufwertungsfaktor (§ 45) aufzuwerten.
+(4) Wurde beim Ausscheiden eines Dienstnehmers aus dem pensionsversicherungsfreien Dienstverhältnis ein widerruflicher oder befristeter außerordentlicher Ruhe(Versorgungs)genuß in der Höhe eines normalmäßigen Ruhe(Versorgungs)genusses gewährt, so besteht die Verpflichtung des Dienstgebers zur Rückzahlung des Überweisungsbetrages gemäß Abs. 1 erst nach Wegfall dieses außerordentlichen Ruhe(Versorgungs)genusses.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR40006265","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Fälligkeit der Rückzahlung des Überweisungsbetrages**
+§ 168. Der Überweisungsbetrag ist binnen 18 Monaten nach dem Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis zurückzuzahlen. § 165 letzter Satz gilt entsprechend.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR40006266","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Wirkung der Rückzahlung des Überweisungsbetrages**
+§ 169. Die in dem zurückgezahlten Überweisungsbetrag gemäß § 167 dieses Bundesgesetzes, gemäß § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. gemäß § 175 des Gewerblichen Sozialversicherungsgesetzes berücksichtigten vollen Monate gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, sofern diese Monate in dem Überweisungsbetrag als Versicherungsmonate im Sinne dieses Bundesgesetzes berücksichtigt worden waren.
 
 ## § 169d
 <!-- {"label":"§ 169d","id":"NOR40006270","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
@@ -1245,6 +1411,14 @@ nachzuentrichten sind, sind in den Fällen der lit. a die jeweils nach den Besti
 § 230. (1) Die Bestimmungen des § 120 gelten nur für Leistungen, bei denen der Stichtag nach dem 31. Dezember 1978 liegt. Sie gelten nicht für Leistungen aus dem Versicherungsfall des Todes, wenn der Stichtag zwar nach dem 31. Dezember 1978 liegt, aber im Zeitpunkt des Todes ein zu einem Stichtag vor dem 1. Jänner 1979 bescheidmäßig zuerkannter Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Bauern-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes und der Knappschaftspension oder dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz besteht oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode zuerkannt wird; wurden in der Leistung aus eigener Pensionsversicherung, für die der Stichtag nach dem 30. Juni 1958 liegt, vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz nicht berücksichtigt, so ist vor Anwendung des § 136 Abs. 1 lit. b oder c die Leistung aus eigener Pensionsversicherung gemäß Abs. 2 neu zu bemessen. Sind bei Eintritt des Versicherungsfalles des Todes Ansprüche auf zwei oder mehrere Leistungen aus eigener Pensionsversicherung gegeben, ist vor Anwendung des § 136 Abs. 1 lit. b oder c Abs. 2 mit der Maßgabe anzuwenden, daß sich die Leistungszuständigkeit nach dem später liegenden Stichtag richtet und die höhere bzw. höchste Bemessungsgrundlage heranzuziehen ist.
 (2) Die Bestimmungen des § 120 Abs. 7 Z. 1, 2 und 5 sind auf Antrag auf jene Leistungen aus der Pensionsversicherung anzuwenden, die am 1. Jänner 1979 gebühren, und für die der Stichtag nach dem 30. Juni 1958, aber vor dem 1. Jänner 1979 liegt, wenn vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz nicht berücksichtigt wurden. Stichtag für die Neubemessung der Leistung ist der Tag der Antragstellung, wenn sie an einem Monatsersten erfolgt, sonst der der Antragstellung folgende Monatserste. Bei der Neubemessung verbleibt es bei der bisherigen Leistungszuständigkeit und den bisherigen Bemessungsgrundlagen nach dem Bauern-Pensionsversicherungsgesetz; in der Pensionsversicherung, in der bereits Versicherungsmonate festgestellt worden sind, erfolgt keine Neufeststellung von Versicherungsmonaten; neu festgestellte Versicherungsmonate sind nur insoweit zu berücksichtigen, als sie sich nicht mit bereits festgestellten Versicherungsmonaten decken; ergibt sich bei der Neubemessung ein niedrigerer Betrag als der vorher gebührende, ist dieser weiter zu gewähren. Eine sich aus der Anwendung der Bestimmungen des § 120 Abs. 7 Z. 1, 2 und 5 ergebende Erhöhung gebührt ab 1. Jänner 1979, wenn der Antrag bis zum 31. Dezember 1979 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
 (3) Handelt es sich bei der gemäß Abs. 2 neu festzustellenden Leistung um eine Leistung aus dem Versicherungsfall des Todes und hatte der Verstorbene im Zeitpunkt des Todes einen bescheidmäßig zuerkannten Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Bauern-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz oder wurde ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode anerkannt, so gelten die Bestimmungen des Abs. 1 für die Neufeststellung der Leistung aus eigener Pensionsversicherung und die Leistungszuständigkeit entsprechend.
+
+## § 230a
+<!-- {"label":"§ 230a","id":"NOR40006343","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Witwenpension**
+§ 230a. (1) Bei der Anwendung des § 136 Abs. 1 lit. c sind Zeiten der freiwilligen Versicherung, die vor dem 1. Jänner 1969 oder nach dem 31. Dezember 1968 auf Grund der Bestimmungen des Art. II Abs. 6 der 23. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 17/1969, des Art. II Abs. 5 oder 6 der 18. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 447/1969, oder des Art. II Abs. 1 der 13. Novelle zum Landwirtschaftlichen Zuschußrentenversicherungsgesetz, BGBl. Nr. 18/1969, erworben worden sind, bei der Ermittlung der auf diese Beitragszeiten entfallenden Steigerungsbeträge den Beitragszeiten der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz, in der Gewerblichen Selbständigen-Pensionsversicherung oder in der Bauern-Pensionsversicherung gleichzuhalten.
+(2) Die Bestimmung des Abs. 1 ist auf Antrag ab 1. Jänner 1979 auch auf jene Versicherungsfälle anzuwenden, bei denen der Stichtag nach dem 31. Dezember 1972 liegt. In den Fällen, in denen der Antrag bis 31. Dezember 1979 gestellt wird, gebührt die Leistung bzw. die Erhöhung der Leistung ab 1. Jänner 1979, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(3) In den Fällen, in denen die Ehe vor dem 1. Jänner 1971 geschlossen wurde, der Ehegatte zum Zeitpunkt der Eheschließung bereits Anspruch auf eine Pension aus dem Versicherungsfall des Alters oder der Erwerbsunfähigkeit nach diesem Bundesgesetz gehabt hätte, in diesem Zeitpunkt aber das 65. Lebensjahr noch nicht überschritten hatte, und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre beträgt, gelten die Vorschriften des § 127 mit der Maßgabe, daß an die Stelle der im Abs. 2 Z. 1 lit. b dieser Bestimmung geforderten Ehedauer von fünf Jahren eine solche von drei Jahren tritt.
 
 ## § 231
 <!-- {"label":"§ 231","id":"NOR40006344","since":"1979-01-01"} -->
