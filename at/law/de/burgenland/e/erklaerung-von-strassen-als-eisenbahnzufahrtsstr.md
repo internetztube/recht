@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010397","since":"1991-10-11","amended_by":"LGBl. Nr. 88/1991"} -->
+<!-- {"label":"§ 1","id":"LBG40010398","since":"1995-07-11","amended_by":"LGBl. Nr. 41/1995"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -25,12 +25,10 @@ Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bah
 Von der Nickelsdorfer Landesstraße bei km. 15,866 bis zu H. u. L.St. Nickelsdorf, 767 Meter.
 - 5. Neudorf:
 Von der Ortsstraße in Neudorf (Bahn-km. 47,224) bis zur Einfahrt zum dem Gütermagazin des Bahnhofes Neudorf (Bahnkm. 46,982), 250 Meter.
-- 6. Gattendorf:
-Von der Gemeindestraße in Gattendorf (Bahngrenzstein 32 und 33) bis zur Einfahrt des Gütermagazins des Bahnhofes Gattendorf Bahnkm. 50,525), 212 Meter.
+- 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
 - 7. Pama:
 Von der Pama - Deutsch Jahrndorf Bezirksstraße (Bahn-km. 56,235), bis zur Einfahrt zu den Güterdienstanlagen des Bahnhofes Pama (Bahn-km. 56,235), 200 Meter.
-- 8. Kittsee:
-Von der Kittseer Bundesstraße (Bahn-km. 61,340) bis zu Einfahrt zu den Güterdienstanlagen des Bahnhofes Kittsee (Bahn-km. 61.058), 291 Meter.
+- 8. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
 - 9. Neusiedl am See:
 Von der Neusiedler Landesstraße km. 36,727 bis zum Aufnahmsgebäude des Bahnhofes Neusiedl am See, 322 Meter.
 - 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
@@ -53,8 +51,7 @@ Von der Abzweigung des Gemeindeweges Donnerskirchen-Bahnhof
 (Bahn-km. 19,490) bis zum Magazinsplatz des Bahnhofes
 Donnerskirchen (Bahn-km. 19,462), 70 Meter.
 - 5. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
-- 6. Breitenbrunn:
-Von der Eisenstädter Bundesstraße in Breitenbrunn bis zum Magazinsplatz des Bahnhofes Breitenbrunn (Bahn-km. 28,423), 1176 Meter.
+- 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
 - 7. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 8. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 9. Neufeld:
