@@ -1154,21 +1154,6 @@ Außerkrafttreten
 (2) Abweichend von § 19 ist ein erstmaliger Fortbezug des Arbeitslosengeldes gemäß Abs. 1 nicht zulässig, wenn der Arbeitslose nach einer Bezugsdauer von bis zu einem Monat wieder beim selben Dienstgeber wie vor der Arbeitslosigkeit in ein Dienstverhältnis eingetreten ist. In solch einem Fall gebührt lediglich der restliche Bezug gemäß § 18 Abs. 2 lit. b.
 (3) Freiwillige Zuwendungen des Dienstgebers an ehemalige Dienstnehmer, die auf Grund eines Sozialplanes, der vor dem 1. Mai 1995 abgeschlossen wurde, gewährt werden, gelten nicht als Einkommen im Sinne des § 36a.
 
-## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12161536","since":"1990-07-01"} -->
-
-Artikel XXI
-Wiedereinstellungsbeihilfe
-(Anm.: zu BGBl. Nr. 609/1977)
-(1) Wird Karenzurlaubsgeld nach dem Arbeitslosenversicherungsgesetz bis zum Ablauf des 18. Lebensmonates des Kindes oder darüber hinaus nur von einem Elternteil in Anspruch genommen, erhält der Arbeitgeber nach Maßgabe der folgenden Bestimmungen eine Wiedereinstellungsbeihilfe.
-(2) Beschäftigt der Arbeitgeber zum Zeitpunkt der Wiedereinstellung
-- a) bis zu zehn Arbeitnehmerinnen (Arbeitnehmer), beträgt die Beihilfe 66 vH,
-- b) elf bis 50 Arbeitnehmerinnen (Arbeitnehmer), beträgt die Beihilfe 40 vH
-des der wiedereingestellten Arbeitnehmerin (des wiedereingestellten Arbeitnehmers) zustehenden Bruttolohnes für die ersten drei Monate nach der Wiedereinstellung.
-(3) Endet das Arbeitsverhältnis, das Anlaß für eine Beihilfe nach Abs. 2 war, nach der Wiedereinstellung durch Verschulden oder durch Kündigung des Arbeitgebers vor Ablauf eines Jahres nach dem Ende des gesetzlichen Kündigungsschutzes (vier Wochen), ist die Beihilfe nach Abs. 2 zur Gänze zurückzuzahlen.
-(4) Anträge auf Beihilfen nach diesem Artikel sind bei dem Arbeitsamt einzubringen, in dessen Sprengel der Standort des Betriebes gelegen ist. Der Antrag ist spätestens innerhalb von drei Monaten nach der erfolgten Wiedereinstellung (Abs. 2) zu stellen.
-(5) Die vorstehenden Bestimmungen gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden sowie einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder eines solchen Fonds, sowie für Körperschaften des öffentlichen Rechts.
-
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
 
