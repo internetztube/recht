@@ -49,18 +49,18 @@ Der Masseverwalter hat nach Durchführung der Prüfungsverhandlung (§ 105 K. O.
 (2) Die Beitragsberechnung ist dem Konkursgerichte zur Genehmigung vorzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40277835","since":"1918-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR12023446","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
 § 6.
-(1) Der Konkurskommissär hat nach Prüfung und allfälliger Berichtigung der Beitragsberechnung durch eine Kundmachung zu verlautbaren, daß die in die Beitragsberechnung aufgenommenen Genossenschafter und die Konkursgläubiger die Beitragsberechnung bei ihm oder beim Masseverwalter einsehen, von ihr Abschrift nehmen und dagegen binnen vierzehn Tagen ihre Erinnerungen anbringen können. Zugleich ist die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
-(2) Die Kundmachung ist in der für die genossenschaftlichen Bekanntmachungen bestimmten Form, nach Ermessen des Konkurskommissärs auch in sonst geeigneter Weise zu veröffentlichen und nach dieser Veröffentlichung durch Anschlag bei Gericht zu verlautbaren. Der Vorstand und der Aufsichtsrat der Genossenschaft, der Masseverwalter, die Mitglieder des Gläubigerausschusses und alle in Anspruch genommenen Genossenschafter sind überdies unmittelbar zu benachrichtigen.
+(1) Das Konkursgericht hat nach Prüfung und allfälliger Berichtigung der Beitragsberechnung durch eine Kundmachung zu verlautbaren, daß die in die Beitragsberechnung aufgenommenen Genossenschafter und die Konkursgläubiger die Beitragsberechnung bei ihm oder beim Masseverwalter einsehen, von ihr Abschrift nehmen und dagegen binnen vierzehn Tagen ihre Erinnerungen anbringen können. Zugleich ist die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
+(2) Die Kundmachung ist in der für die genossenschaftlichen Bekanntmachungen bestimmten Form, nach Ermessen des Konkursgerichts auch in sonst geeigneter Weise zu veröffentlichen und nach dieser Veröffentlichung durch Anschlag bei Gericht zu verlautbaren. Der Vorstand und der Aufsichtsrat der Genossenschaft, der Masseverwalter, die Mitglieder des Gläubigerausschusses und alle in Anspruch genommenen Genossenschafter sind überdies unmittelbar zu benachrichtigen.
 (3) Die rechtliche Folge der Benachrichtigung tritt durch den Anschlag bei Gericht ein.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40277836","since":"1918-04-01"} -->
+<!-- {"label":"§ 7","id":"NOR12023447","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
 § 7.
-(1) Die Beitragsberechnung ist vom Konkurskommissär zu genehmigen, wenn nach dem Ergebnisse der Prüfung kein Bedenken dagegen obwaltet und wenn Erinnerungen nicht vorgebracht oder bei der Tagsatzung zurückgezogen worden sind.
+(1) Die Beitragsberechnung ist vom Konkursgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung kein Bedenken dagegen obwaltet und wenn Erinnerungen nicht vorgebracht oder bei der Tagsatzung zurückgezogen worden sind.
 (2) Andernfalls entscheidet das Konkursgericht, unter Ausschluß des Rechtsweges, erforderlichenfalls nach Vornahme von Erhebungen (§ 173, Absatz 5, K. O.) und nach entsprechender Berichtigung der Beitragsberechnung. Diese Berichtigung kann das Konkursgericht entweder selbst vornehmen oder dem Masseverwalter auftragen.
 (3) Erinnerungen, womit ein Genossenschafter beantragt, ihn in der Beitragsberechnung überhaupt nicht oder mit einem geringeren Betrage zu berücksichtigen, weil er ganz oder zum Teil außerstande sei, den auf ihn entfallenden Betrag zu leisten, sind unzulässig.
 
@@ -112,7 +112,7 @@ Der Pflicht zur Zahlung von Beträgen, die zur Deckung des Abganges eingefordert
 Auf Grund der Zahlung von Beiträgen, die gemäß der Beitragsberechnung geleistet wurden, können Rückgriffsrechte gegen andere Genossenschafter nicht geltend gemacht werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40277837","since":"1918-04-01"} -->
+<!-- {"label":"§ 15","id":"NOR12023455","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
 
 § 15.
 (1) Die Bestimmungen dieser Verordnung finden sinngemäß Anwendung, wenn die Konkurseröffnung mangels einer Mehrheit von Gläubigern oder eines hinreichenden Vermögens unterbleibt oder der Konkurs aus einem dieser Gründe aufgehoben wird. In diesem Falle haben die Liquidatoren oder der Vorstand die sonst dem Masseverwalter obliegenden Aufgaben zu erfüllen. Das Registergericht kann an ihrer Stelle von Amts wegen oder auf Antrag andere Personen mit diesen Obliegenheiten betrauen.
@@ -131,7 +131,7 @@ Während des Konkursverfahrens kann auch der Masseverwalter eine Generalversamml
 Ein Ausgleichsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zulässig. Die Bestimmung des § 16 findet sinngemäß Anwendung. Die Eröffnung des Ausgleichsverfahrens ist im Genossenschaftsregister anzumerken. Im Vermögensverzeichnisse (§ 2 Ausgl. O.) sind auch die Beträge, mit denen die einzelnen Genossenschafter für die Deckung eines Abganges haften, und die voraussichtlich aus der Haftung einbringlichen Beträge anzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40277839","since":"1918-04-01"} -->
+<!-- {"label":"§ 18","id":"NOR12023458","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
 
 § 18.
 (1) Diese Verordnung tritt am ersten Tage des auf ihre Kundmachung folgenden Monates in Wirksamkeit.
