@@ -315,9 +315,9 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40029986","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 53","id":"NOR40034513","since":"2002-08-14","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-**Inkrafttreten und Vollziehung**
+Inkrafttreten und Vollziehung
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das (Anm.: richtig: der) Bundesminister für Wirtschaft und Arbeit betraut.
 (3) Die Vertretung des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt dem Bundesminister für Wirtschaft und Arbeit.
@@ -332,6 +332,7 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (12) Die §§ 27a Abs. 8, 35a Abs. 4 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (13) Die §§ 34 Abs. 1, 39 Abs. 1 und 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (14) Die Abschnitte 1 bis 3 (§§ 1 bis 9) sowie die §§ 47, 48 und 49 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
+(15) § 34 Abs. 1 und § 39 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
