@@ -770,13 +770,13 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (7) § 21a ist mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR12114849","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR12117219","since":"1999-06-25","amended_by":"BGBl. I Nr. 87/1999"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
 (2) Einkommen im Sinne dieses Bundesgesetzes ist das Einkommen gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in der jeweils geltenden Fassung, zuzüglich den Hinzurechnungen gemäß Abs. 3 und dem Pauschalierungsausgleich gemäß Abs. 4. Einkommensteile, die mit dem festen Satz des § 67 des Einkommensteuergesetzes 1988 zu versteuern sind, bleiben außer Betracht. Die Winterfeiertagsvergütung gemäß § 13j Bauarbeiter-Urlaubs- und Abfertigungsgesetz, BGBl. Nr. 414/1972, in der jeweils geltenden Fassung, bleibt außer Betracht.
 (3) Dem Einkommen nach § 2 Abs. 2 EStG 1988 sind die folgenden Beträge hinzuzurechnen:
-- 1. Steuerfreie Bezüge gemäß § 3 Abs. 1 Z 3 lit. b bis e, Z 4 lit. a, lit. c zur Hälfte und lit. e, Z 5 lit. a bis d, Z 8 bis 12, Z 15 lit. a, Z 15 lit. b, Z 22 bis 24 und § 112 Z 1 EStG 1988;
+- 1. Steuerfreie Bezüge gemäß § 3 Abs. 1 Z 3 lit. b bis e, Z 4 lit. a, lit. c zur Hälfte und lit. e, Z 5 lit. a bis d, Z 8 bis 12, Z 15 lit. a, Z 15 lit. b, Z 22 bis 24, sowie § 29 Z 1 zweiter Satz und § 112 Z 1 EStG 1988;
 - 2. die Beträge nach den §§ 10, 10a, 12, 18 Abs. 1 Z 4 sowie Abs. 6 und 7, 24 Abs. 4, 27 Abs. 3, 31 Abs. 3, 36, 41 Abs. 3 sowie 112 Z 5, Z 7 und Z 8 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden;
 - 3. Sonderunterstützungen nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, und die besondere Schulbeihilfe nach dem Schülerbeihilfengesetz 1983, BGBl. Nr. 455.
 (4) Bei der Ermittlung des Einkommens aus einem land(forst)wirtschaftlichen Betrieb gelten 4 vH des Einheitswertes als monatliches Einkommen. Werden bei Einkünften aus einer anderen selbständigen Erwerbstätigkeit Gewinne nicht nach Führung ordnungsgemäßer Bücher oder Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte um 10 vH zu erhöhen.
@@ -1191,7 +1191,7 @@ Außerkrafttreten
 (7) § 12 Abs. 3 lit. g und § 21a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit Ablauf des 31. Dezember 1999 außer Kraft. Damit treten die früheren Bestimmungen wieder in Kraft.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR12115456","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR12117220","since":"1999-06-25","amended_by":"BGBl. I Nr. 87/1999"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1201,6 +1201,7 @@ Außerkrafttreten
 (2) Abweichend von § 19 ist ein erstmaliger Fortbezug des Arbeitslosengeldes gemäß Abs. 1 nicht zulässig, wenn der Arbeitslose nach einer Bezugsdauer von bis zu einem Monat wieder beim selben Dienstgeber wie vor der Arbeitslosigkeit in ein Dienstverhältnis eingetreten ist. In solch einem Fall gebührt lediglich der restliche Bezug gemäß § 18 Abs. 2 lit. b.
 (3) Freiwillige Zuwendungen des Dienstgebers an ehemalige Dienstnehmer, die auf Grund eines Sozialplanes, der vor dem 1. Mai 1995 abgeschlossen wurde, gewährt werden, gelten nicht als Einkommen im Sinne des § 36a.
 (4) § 66 in der am 31. Dezember 1994 geltenden Fassung ist auf die ehemaligen Zollausschlußgebiete Jungholz und Mittelberg bis zur Herstellung der Währungsunion weiter anzuwenden.
+(5) Ansprüche auf Grund des § 36a Abs. 3 in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 87/1999 können geltend gemacht werden, wenn dies vor dem 23. April 1999 beantragt und noch nicht rechtskräftig entschieden worden ist.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
