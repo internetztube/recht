@@ -12,6 +12,18 @@ language_status: "official"
 
 # Liegenschaftsteilungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12023807","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+
+**I. Teilung von Grundstücken.**
+§ 1. (1) Die grundbücherliche Teilung eines Grundstückes kann nur auf Grund eines Planes durchgeführt werden, der
+- 1. von einem Ingenieurkonsulenten für Vermessungswesen,
+- 2. von einer Vermessungsbehörde,
+- 3. innerhalb ihres Wirkungsbereiches von einer Dienststelle des Bundes oder eines Landes, die über einen Bediensteten verfügt, der das Studium für Vermessungswesen an einer wissenschaftlichen Hochschule vollendet hat und eine praktische Betätigung durch mindestens zwei Jahre auf dem Gebiet der Grenzvermessungen für alle Zwecke der grundbücherlichen Teilungen, Ab- und Zuschreibungen nachweist, oder
+- 4. innerhalb ihres Wirkungsbereiches von einer Agrarbehörde verfaßt worden ist.
+(2) Durch Verordnung können nach Einholung eines Gutachtens der beteiligten Ingenieurkammern auch die für Zwecke des eigenen Dienstbereiches verfaßten Pläne anderer Behörden und Ämter, die über mindestens einen Bediensteten verfügen, der das Studium für Vermessungswesen an einer wissenschaftlichen Hochschule vollendet hat, und eine praktische Betätigung durch mindestens zwei Jahre auf dem Gebiet der Grenzvermessungen für alle Zwecke der grundbücherlichen Teilungen, Ab- und Zuschreibungen nachweist, als geeignet erklärt werden, zur Grundlage grundbücherlicher Teilungen zu dienen.
+(3) Die durch eine Verordnung gemäß Abs. 2 verliehene Berechtigung erlischt, wenn kein Bediensteter, der die genannten Voraussetzungen aufweist, dieser Dienststelle mehr angehört.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12023808","since":"1969-01-01","amended_by":"BGBl. Nr. 306/1968"} -->
 
@@ -161,6 +173,11 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 **IV. Übereinstimmung des Grundbuches und der Grundbuchsmappe mit dem Grundkataster.**
 § 26. Soweit die Eintragungen im Gutsbestandsblatte des Grundbuches sich auf Tatsachen beziehen, die aus dem Grundkataster ersichtlich sind, hat das Gericht Veränderungen auf Grund des Anmeldungsbogens ohne Einvernehmung der Parteien von Amts wegen durchzuführen, wenn sich aus dem Grundbuchsstande keine Hindernisse ergeben.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12023833","since":"1975-07-01"} -->
+
+(Anm.: § 27. aufgehoben durch Art. II Z 2, BGBl. Nr. 238/1975.)
+
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12023835","since":"1969-01-01"} -->
 
@@ -175,6 +192,12 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 (2) Die erforderlichen Urkundenabschriften hat die Partei dem Verlassenschaftsgerichte rechtzeitig vorzulegen. Geschieht dies nicht, so sind sie von Amts wegen gegen Einhebung des Doppelten der für gerichtliche Abschriften zu entrichtenden Gebühr anzufertigen.
 (3) Wird das öffentliche Buch, in dem die Eintragungen zu vollziehen sind, nicht bei dem Verlassenschaftsgerichte geführt, so hat dieses das zuständige Buchgericht um den Vollzug der Eintragung zu ersuchen.
 (4) Wird ein Nachlaß vor der Bemessung und Sicherstellung oder Berichtigung der Erbgebühren, Immobiliargebühren und sonstigen Abgaben eingeantwortet, so sind die bücherlichen Eintragungen im Sinne des Absatzes 1 ohne Zustimmung der Finanzbehörde von Amts wegen erst ein Jahr nach dem Tage des Einantwortungsbeschlusses vorzunehmen (§ 27 des Gesetzes vom 6. Februar 1919, St. G. Bl. Nr. 98). Wird jedoch die Berichtigung oder ausreichende Sicherstellung der Erbgebühren, Immobiliargebühren und sonstigen Abgaben dem Gerichte von der Finanzbehörde vor Ablauf der einjährigen Frist mitgeteilt, so ist die Eintragung sofort, aber nicht vor Ablauf von sechs Wochen nach Eintritt der Rechtskraft des Einantwortungsbeschlusses einzuleiten.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12023786","since":"1975-07-01"} -->
+
+**V. Schlußbestimmungn**
+§ 30. Ein Grundstück ist jener Teil einer Katastralgemeinde, der im Grenzkataster oder im Grundsteuerkataster als solcher mit einer eigenen Nummer bezeichnet ist.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12023837","since":"1930-04-07"} -->
