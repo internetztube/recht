@@ -236,7 +236,7 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (3) Vorübergehende Sondermaßnahmen zur beschleunigten Herbeiführung der De-facto-Gleichberechtigung von Frau und Mann im Sinne des Art. 4 der UN-Konvention zur Beseitigung jeder Form von Diskriminierung der Frau, BGBl. Nr. 443/1982, gelten nicht als Diskriminierung im Sinne dieses Gesetzes.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12114384","since":"1998-02-28","amended_by":"BGBl. I Nr. 44/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40022255","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 13. (1) Ist das Arbeitsverhältnis wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 1 nicht begründet worden, so ist der Arbeitgeber gegenüber dem Stellenwerber zum Schadenersatz im Ausmaß von bis zu zwei Monatsentgelten verpflichtet.
@@ -247,7 +247,7 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (5) Ist ein Arbeitnehmer wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 5 nicht beruflich aufgestiegen, so ist der Arbeitgeber gegenüber dem Arbeitnehmer zum Schadenersatz verpflichtet. Der Ersatzanspruch ist der Höhe nach begrenzt mit der Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
 (5a) Machen mehrere Arbeitnehmer Ansprüche nach Abs. 5 klagsweise geltend, so ist der Ersatzanspruch des einzelnen diskriminierten Klägers begrenzt mit der durch die Anzahl der diskriminierten Kläger geteilten Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
 (6) Bei Verletzung des Gleichbehandlungsgebotes des § 12 Abs. 1 Z 6 hat der Arbeitnehmer Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein Arbeitnehmer des anderen Geschlechtes.
-(7) Ein infolge sexueller Belästigung im Zusammenhang mit seinem Arbeitsverhältnis diskriminierte Arbeitnehmer hat gegenüber dem Belästiger und im Falle des § 12 Abs. 1a Z 3 auch gegenüber dem Arbeitgeber Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat der Arbeitnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen, mindestens jedoch auf 5 000 S Schadenersatz.
+(7) Ein infolge sexueller Belästigung im Zusammenhang mit seinem Arbeitsverhältnis diskriminierte Arbeitnehmer hat gegenüber dem Belästiger und im Falle des § 12 Abs. 1a Z 3 auch gegenüber dem Arbeitgeber Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat der Arbeitnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen, mindestens jedoch auf 363,40 Euro Schadenersatz.
 (8) Ist das Arbeitsverhältnis vom Arbeitgeber wegen des Geschlechtes des Arbeitnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendet worden, so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
 (9) Insoweit sich im Streitfall der Arbeitnehmer oder Stellenwerber auf einen Diskriminierungstatbestand im Sinne des § 12 Abs. 1 beruft, hat er diesen glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist.
 
@@ -298,7 +298,7 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 § 18. Die Ausführungsgesetzgebung hat zu bestimmen, daß Stellenausschreibungen entgegen den in Ausführung des § 13a ergangenen landesgesetzlichen Bestimmungen durch private Arbeitsvermittler gemäß den §§ 17ff Arbeitsmarktförderungsgesetz oder durch mit der Arbeitsvermittlung betraute juristische Personen öffentlichen Rechts von der Bezirksverwaltungsbehörde auf Antrag des Stellenwerbers oder der Anwältin für Gleichbehandlungsfragen, sofern eine solche durch die Landesgesetzgebung vorgesehen ist, mit Geldstrafe zu bestrafen sind. Deren Höhe ist von der Ausführungsgesetzgebung festzusetzen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12114385","since":"1998-02-28","amended_by":"BGBl. I Nr. 44/1998"} -->
+<!-- {"label":"§ 21","id":"NOR40022256","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **III. Teil**
 **Schlußbestimmungen**
@@ -307,6 +307,8 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (3) § 12 Abs. 1, 1a, 1b und 2, § 13 Abs. 1, 1a, 2, 5, 5a, 7, 8 und 9 und § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten gegenüber den Ländern mit dem Tage der Kundmachung dieses Bundesgesetzes in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
 (4) § 2 Abs. 1a, § 2a Abs. 7, § 3, § 3a Abs. 1, 2a, 3a und 7 sowie § 7 Abs. 4 und 6 sowie § 10b in der Fassung des Bundesgesetzes BGBl. I Nr. 44/1998 treten mit 1. Mai 1998 in Kraft. Die zu diesem Zeitpunkt bestellten Mitglieder der Gleichbehandlungskommission und deren Ersatzmitglieder gelten gemäß § 3 dieser Fassung bis zum Ablauf des 30. Juni 1999 bestellt.
 (5) § 12 Abs. 1a und § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/1998 treten gegenüber den Ländern mit 1. Mai 1998 in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten nach diesem Tag zu erlassen.
+(6) § 2a Abs. 7 und § 10d in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+(7) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt gegenüber den Ländern mit 1. Juli 2001 in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten nach diesem Tag zu erlassen und haben ein In-Kraft-Treten mit 1. Jänner 2002 vorzusehen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12099286","since":"1979-07-01"} -->
