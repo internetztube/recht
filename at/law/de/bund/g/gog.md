@@ -58,11 +58,14 @@ language_status: "official"
 (2) Die Kontrollorgane sind ermächtigt, im Falle der Nichtbefolgung ihrer Anweisungen nach Abs. 1 die Anwendung unmittelbarer Zwangsgewalt anzudrohen und bei Erfolglosigkeit der Androhung ihre Anweisungen mit angemessener unmittelbarer Zwangsgewalt unter möglichster Schonung des Betroffenen durchzusetzen; der mit einer Lebensgefährdung verbundene Gebrauch einer Waffe ist hiebei nur im Falle der gerechten Notwehr zur Verteidigung eines Menschen zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12016073","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
+<!-- {"label":"§ 6","id":"NOR40030088","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Ausfolgung übergebener Waffen
+**Ausfolgung übergebener Waffen**
 § 6. (1) Die nach § 1 Abs. 2 übergebene Waffe ist dem Besitzer auf sein Verlangen möglichst beim Verlassen des Gerichtsgebäudes auszufolgen. Gleiches gilt für eine in einem Schließfach verwahrte Waffe, wenn für dessen Öffnung die Mitwirkung eines Kontrollorgans beziehungsweise Gerichtsbediensteten (§§ 1 Abs. 2, 3 Abs. 1) erforderlich ist.
 (2) Sofern es sich um eine Waffe handelt, für die der Besitzer eine waffenrechtliche Urkunde benötigt, darf sie nur ausgefolgt werden, wenn er eine solche vorweist. Andernfalls ist die Sicherheitsbehörde zu verständigen, die Waffe bis zu deren Eintreffen zurückzubehalten und deren Verfügung abzuwarten.
+(3) Waffen, deren Ausfolgung nicht binnen sechs Monaten nach Übergabe verlangt wird, gelten als verfallen. Verfallene Waffen sind zu vernichten; sofern ihr Wert aber 1 000 Euro offenkundig übersteigt, durch Freihandverkauf zu verwerten. Stellt der Eigentümer oder rechtmäßige Besitzer noch zeitgerecht vor der Verwertung oder Vernichtung einen Antrag auf Ausfolgung der Sache, so ist ihm die Waffe vorbehaltlich des Abs. 2 auszufolgen.
+(4) Die Verwertung oder Vernichtung ist vom Verwalter des Gerichtsgebäudes (§ 1 Abs. 2) anzuordnen. Sofern der Übergeber bei Übergabe der Waffe seinen Namen und seine Anschrift bekannt gegeben hat, ist er zeitgerecht vor der Verwertung oder Vernichtung unter Hinweis darauf zur Abholung aufzufordern. Ein allenfalls erzielter Erlös der Verwertung ist dem Eigentümer, wenn er dies binnen drei Jahren nach Eintritt des Verfalls verlangt, auszufolgen.
+(5) Über die in dieser Bestimmung angeordneten Rechtsfolgen ist der Besitzer bei Übergabe der Waffe schriftlich zu informieren.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12016074","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
@@ -850,12 +853,23 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40033885","since":"2002-08-14"} -->
+<!-- {"label":"Art. 10","id":"NOR40030097","since":"2003-01-01"} -->
 
 **Artikel X**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 134/2002, zu § 26, RGBl. Nr. 217/1896)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu § 6, RGBl. Nr. 217/1896)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR40030098","since":"2003-01-01"} -->
+
+**Artikel XI**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu § 6, RGBl. Nr. 217/1896)**
+(1) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 2003 in Kraft.
+(Anm.: Abs. 2 bis 8 betreffen andere Rechtsvorschriften)
+(9) Art. IV (§ 6 GOG) ist auf bereits vor dem 31. Dezember 2002 übernommene Waffen mit der Maßgabe anzuwenden, dass die sechsmonatige Ausfolgefrist erst mit 1. Jänner 2003 beginnt.
+(Anm: Abs. 10 betrifft andere Rechtsvorschrift)
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160069","since":"1991-01-01"} -->
