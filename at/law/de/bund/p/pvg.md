@@ -450,10 +450,10 @@ Rechte und Pflichten der Personalvertreter
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12116648","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40010257","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 27. (1) Ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
-(2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 Z 9 des Vertragsbedienstetengesetzes 1948 zu.
+(2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 Z 8 des Vertragsbedienstetengesetzes 1948 zu.
 (3) Die Abs. 1 und 2 sind
 - 1. für die Dauer der Vertretung eines Mitgliedes des Personalvertretungsorganes und
 - 2. bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit
@@ -667,7 +667,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12117584","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 45","id":"NOR40010272","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -696,6 +696,7 @@ Schlußbestimmungen
 (18) Durch das Bundesgesetz BGBl. I Nr. 127/1999 tritt in Kraft:
 - 1. die Aufhebung des Art. XIII Abs. 2 des Bundesgesetzes BGBl. Nr. 148/1988 und des Art. 2 des Bundesgesetzes BGBl. Nr. 179/1992 mit 1. Juli 1999,
 - 2. die Aufhebung des § 46 samt Überschrift und der Entfall des § 11 Abs. 1 Z 1a mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung.
+(19) § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1, 5 und 6, § 41b, § 41c und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161231","since":"1971-08-06"} -->
