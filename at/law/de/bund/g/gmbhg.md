@@ -24,6 +24,26 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 **§ 27.**
 Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stellvertreter der Geschäftsführer.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12023042","since":"1939-03-01"} -->
+
+§ 43.
+(Anm.: Aufgehoben durch Art. 13 Z 6, dRGBl. I S 1999/1938.)
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12023058","since":"1939-03-01"} -->
+
+Vierter Abschnitt.
+Zweigniederlassungen.
+§ 59.
+(Anm.: Aufgehoben durch Art. 13 Z 6, dRGBl. I S 1999/1938.)
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12023059","since":"1939-03-01"} -->
+
+§ 60.
+(Anm.: Aufgehoben durch Art. 13 Z 6, dRGBl. I S 1999/1938.)
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12023070","since":"1906-06-15"} -->
 
@@ -41,6 +61,12 @@ Wenn der Gesellschaftsvertrag bestimmt, daß die Zustimmung der Gesellschaft zur
 
 § 81.
 Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft ist verboten und wirkungslos. Zulässig ist der Erwerb im Exekutionswege zur Hereinbringung eigener Forderungen der Gesellschaft.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12023085","since":"1939-03-01"} -->
+
+§ 87.
+(Anm.: Aufgehoben durch Art. 13 Z 6, dRGBl. I S 1999/1938.)
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12023094","since":"1906-06-15"} -->

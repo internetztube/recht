@@ -41,6 +41,11 @@ Wenn zur Exekutionsbewilligung das Exekutionsgericht berufen ist und im Falle de
 **§. 9.**
 Zu Gunsten einer anderen als der im Executionstitel als berechtigt bezeichneten Person oder wider einen anderen als den im Executionstitel benannten Verpflichteten kann die Execution nur soweit stattfinden, als durch öffentliche oder öffentlich beglaubigte Urkunden bewiesen wird, dass der im Executionstitel anerkannte Anspruch oder die darin festgestellte Verpflichtung von den daselbst benannten Personen auf diejenigen Personen übergegangen ist, von welchen oder wider welche die Execution beantragt wird.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12020933","since":"1939-03-01"} -->
+
+§ 11. (Anm.: Aufgehoben durch Art. 13 Abs. 2 Z 5, dRGBl. I S 1999/1938)
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12020935","since":"1898-01-01"} -->
 
