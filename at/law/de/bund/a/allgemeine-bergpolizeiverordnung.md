@@ -31,11 +31,6 @@ Eröffnung und Einstellung von Bergbaubetrieben.
 **Allgemeine Sicherungsvorschriften.**
 § 4. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40008603","since":"2000-07-01"} -->
-
-§ 5. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40008604","since":"1975-10-01"} -->
 
@@ -428,11 +423,6 @@ Abbau in Kohlengruben.
 **Band-, Ketten- und Rutschenförderung (Stromförderung).**
 § 56. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
-## § 57
-<!-- {"label":"§ 57","id":"NOR40008655","since":"2000-07-01"} -->
-
-§ 57. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40008656","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -450,11 +440,6 @@ Abbau in Kohlengruben.
 § 60. (1) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 (2) Die Spitze eines jeden Lokomotivzuges ist durch eine vom gewöhnlichen Grubengeleuchte deutlich unterscheidbare Lampe, das Zugende durch eine rote Decklampe, eine Blendscheibe oder einen Rückstrahler zu kennzeichnen. Die gleichen Lichtzeichen hat die allein fahrende Lokomotive zu tragen.
 (3) Bei Annäherung an unübersichtliche Krümmungen, Gefällsbrüche, Weichen, Wettertüren, Einmündungen anderer Förder- oder Fahrwege oder an Kreuzungen mit solchen hat der Lokomotivführer dort, wo nicht eigene Signalanlagen oder andere Maßnahmen dies erübrigen, die Geschwindigkeit zu vermindern und nötigenfalls anzuhalten. Er hat an diesen Stellen, vor dem Anfahren, vor dem Einfahren in Anschlagplätze und bei Annäherung an Personen tönende Warnsignale zu geben.
-
-## § 61
-<!-- {"label":"§ 61","id":"NOR40008659","since":"2000-07-01"} -->
-
-§ 61. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40008660","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -626,11 +611,6 @@ Signalgebung und sonstige Verständigung.
 
 **c) Über Tage.**
 § 86. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
-## § 87
-<!-- {"label":"§ 87","id":"NOR40008685","since":"2000-07-01"} -->
-
-§ 87. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40008686","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -2095,26 +2075,6 @@ Fernsprechverbindung.
 § 302. (1) Das Betreten von Betriebsräumen, in denen sich Maschinen befinden, ist Unbefugten verboten. Dieses Verbot ist an den Eingangstüren durch Anschlag ersichtlich zu machen.
 (2) Die Maschinenräume und Werkstätten sollen licht, geräumig und gut lüftbar sein und sauber gehalten werden. Die Türen müssen nach außen aufschlagen.
 
-## § 303
-<!-- {"label":"§ 303","id":"NOR40008901","since":"2000-07-01"} -->
-
-§ 303. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
-## § 304
-<!-- {"label":"§ 304","id":"NOR40008902","since":"2000-07-01"} -->
-
-§ 304. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
-## § 305
-<!-- {"label":"§ 305","id":"NOR40008903","since":"2000-07-01"} -->
-
-§ 305. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
-## § 306
-<!-- {"label":"§ 306","id":"NOR40008904","since":"2000-07-01"} -->
-
-§ 306. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40008905","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -2126,11 +2086,6 @@ Fernsprechverbindung.
 <!-- {"label":"§ 308","id":"NOR40008906","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
 § 308. In allen Dampfkessel- und Maschinenräumen sind die geltenden Dienstvorschriften für Kesselwärter (Heizer) und die Betriebsvorschriften für Kessel und Maschinen an einer in die Augen fallenden Stelle auszuhängen.
-
-## § 313
-<!-- {"label":"§ 313","id":"NOR40008911","since":"2000-07-01"} -->
-
-§ 313. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 314
 <!-- {"label":"§ 314","id":"NOR40008912","since":"1975-10-01"} -->
