@@ -13,21 +13,22 @@ language_status: "official"
 # Grundbuchsumstellungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12032126","since":"1981-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12039921","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
 **1. Abschnitt**
 **ALLGEMEINE BESTIMMUNGEN**
-§ 1. (1) Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für Bauten und Technik die Umstellung des Grundbuchs auf automationsunterstützte Datenverarbeitung (§ 2 Abs. 1) nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit für bestimmte Gerichte mit Verordnung anzuordnen. Für die Landtafel und für das Eisenbahnbuch kann diese Anordnung gesondert getroffen werden.
+§ 1. (1) Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten die Umstellung des Grundbuchs auf automationsunterstützte Datenverarbeitung (§ 2 Abs. 1) nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit für bestimmte Gerichte mit Verordnung anzuordnen. Für die Landtafel und für das Eisenbahnbuch kann diese Anordnung gesondert getroffen werden.
 (2) Auf das umgestellte Grundbuch sind die geltenden gesetzlichen Bestimmungen nur anzuwenden, soweit im zweiten Abschnitt nichts anderes bestimmt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12032127","since":"1981-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12039922","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
 **2. Abschnitt**
 **BESTIMMUNGEN FÜR DAS UMGESTELLTE GRUNDBUCH**
 **Grundstücksdatenbank**
 § 2. (1) Das Hauptbuch ist nur durch Speicherung der Eintragungen in einer Datenbank zu führen und mit dem Grundstücksverzeichnis des Grundsteuer- oder Grenzkatasters zu verknüpfen (Grundstücksdatenbank).
 (2) Die Benützungsarten der Grundstücke sind nicht als Grundbuchseintragung zu führen. Mit den Eintragungen des Hauptbuchs sind jedoch die Eintragungen des Grundsteuer- oder Grenzkatasters über die Benützungsarten, das Flächenausmaß und die Anschrift der Grundstücke wiederzugeben.
+(3) Der Bundesminister für Justiz kann durch Verordnung anordnen, daß weitere Eintragungen des Grundsteuer- oder Grenzkatasters mit den Eintragungen des Hauptbuchs wiedergegeben werden, soweit ein berechtigtes Interesse an einer solchen zusätzlichen Information bei der Grundbuchseinsicht besteht und die Führung der Grundstücksdatenbank dadurch nicht unangemessen erschwert wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12032128","since":"1981-01-01"} -->
@@ -57,33 +58,25 @@ language_status: "official"
 (5) Abschriften (Abs. 1) und Einsicht (Abs. 2) sind auch über Grundbücher zu gewähren, die bei anderen Gerichten geführt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12032131","since":"1981-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12039923","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
-**Grundbuchsabfrage für Notare**
-§ 6. (1) Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen für die Abfrage von Eintragungen des Hauptbuches und der Hilfsverzeichnisse aus der Grundstücksdatenbank mittels automationsunterstützter Datenverarbeitung zu schaffen (Grundbuchsabfrage).
-(2) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Grundbuchs auf automationsunterstützte Datenverarbeitung und die technischen Gegebenheiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen nach Abs. 1 geschaffen sein müssen. Ab diesem Zeitpunkt steht dem Notar die Befugnis zur Grundbuchsabfrage (Abs. 1) in dem durch § 2a des Bundesgesetzes vom 11. November 1970, BGBl. Nr. 343, über die Tätigkeit der Notare als Beauftragte des Gerichtes (Gerichtskommissäre) im Verfahren außer Streitsachen bestimmten Umfang zu.
-(3) Der Bundesminister für Justiz hat unter Bedachtnahme auf die technischen Gegebenheiten Notaren die Befugnis zur Grundbuchsabfrage auf Antrag auch vorher zu erteilen.
+**Grundbuchsabfrage**
+§ 6. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Abfrage von Eintragungen des Grundbuchs und der Hilfsverzeichnisse mit Ausnahme des Personenverzeichnisses aus der Grundstücksdatenbank mittels automationsunterstützter Datenverarbeitung (Grundbuchsabfrage) befugt.
+(2) Auch zur Abfrage des Personenverzeichnisses sind jedoch befugt:
+- 1. Notare, soweit sie als Gerichtskommissäre in Verlassenschaftssachen tätig werden, und nach Maßgabe des § 7;
+- 2. die Dienststellen des Bundes, der Länder und der Gemeinden sowie die Sozialversicherungsträger und der Hauptverband der Sozialversicherungsträger, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben notwendig ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12032132","since":"1981-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12039924","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
-**Grundbuchsabfrage für Rechtsanwälte**
-§ 7. (1) Der Bundesminister für Justiz hat unter Bedachtnahme auf die technischen Gegebenheiten Rechtsanwälten auf Antrag die Befugnis zur Grundbuchsabfrage (§ 6 Abs. 1) mit Bescheid zu erteilen. Diese Befugnis erstreckt sich nicht auf das Personenverzeichnis.
-(2) Im Rahmen dieser Befugnis haben sie jedermann Grundbuchseinsicht zu gewähren. Sie haben hierfür Anspruch auf ein Entgelt, dessen Höhe sich nach den für die Einsicht bei Gericht festgesetzten Gebühren richtet.
+**Grundbuchsabfrage durch Notare**
+§ 7. Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen für die Grundbuchsabfrage zu schaffen und jedermann Grundbuchseinsicht zu gewähren. § 5 Abs. 2, 3, 4 erster Satz und Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12032133","since":"1981-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR12039925","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
-**Grundbuchsabfrage für andere Personen**
-§ 8. (1) Der Bundesminister für Justiz hat unter Bedachtnahme auf die technischen Gegebenheiten die Befugnis zur Grundbuchsabfrage (§ 6 Abs. 1) auch anderen Personen - sofern ihnen diese Befugnis nicht im Weg der Amtshilfe zu gewähren ist - auf Antrag mit Bescheid zu erteilen, wenn der Bedarf, in das Grundbuch Einsicht zu nehmen, nicht durch die bestehenden Einsichtsmöglichkeiten in zumutbarer Weise befriedigt werden kann. Diese Befugnis erstreckt sich nicht auf das Personenverzeichnis.
-(2) Der Bundesminister für Justiz hat die Befugnis nach Abs. 1 zu entziehen, wenn der Bedarf wegfällt.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR12032134","since":"1981-01-01"} -->
-
-**Bedingungen und Auflagen**
-§ 9. (1) Die Befugnis zur Grundbuchsabfrage nach den §§ 6 bis 8 kann gegebenenfalls unter Bedingungen oder mit Auflagen zur Sicherung des ordnungsgemäßen Betriebes der Grundstücksdatenbank erteilt werden.
-(2) Der Bundesminister für Justiz hat die Befugnis zur Grundbuchsabfrage nach den §§ 7 und 8 zu entziehen, wenn die nach Abs. 1 damit verbundenen Auflagen trotz vorangegangener Androhung dieser Rechtsfolge nicht befolgt werden. Die Befugnis ist neuerlich zu erteilen, wenn anzunehmen ist, daß die nach Abs. 1 zu erteilenden Auflagen künftig befolgt werden.
+**Auflagen**
+§ 8. Der Bundesminister für Justiz kann durch Verordnung Auflagen für die Durchführung der Grundbuchsabfrage anordnen, soweit dies zur Sicherung des ordnungsgemäßen Betriebs notwendig ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12032135","since":"1981-01-01"} -->
@@ -96,6 +89,13 @@ language_status: "official"
 
 **Plombe**
 § 11. Die Tagebuchzahl unerledigter Grundbuchsstücke ist unter Beifügung der Jahreszahl in der Aufschrift der Einlage, in der eine Eintragung stattfinden soll, als Plombe ersichtlich zu machen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12039926","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
+
+**Beschlußfassung**
+§ 11a. (1) Wenn eine Grundbuchseintragung bewilligt oder angeordnet wird, die selbst nach § 3 Abs. 4 zweiter Satz in das Verzeichnis der gelöschten Eintragungen zu übertragen ist oder durch die eine andere Eintragung im Sinn des § 3 Abs. 4 gegenstandslos wird, dann ist die Übertragung in das Verzeichnis der gelöschten Eintragungen auf Grund desselben Beschlusses vorzunehmen.
+(2) Sind in mehreren Grundbuchseinlagen von Amts wegen inhaltlich gleiche Eintragungen vorzunehmen, wie etwa die Anmerkung der Einleitung eines agrarischen Verfahrens, so sind diese Eintragungen nach Möglichkeit in einem einzigen Beschluß anzuordnen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12032137","since":"1981-01-01"} -->
@@ -220,11 +220,11 @@ language_status: "official"
 (2) Hinsichtlich der Grundstücksdatenbank ist die Betriebsordnung gemäß § 10 Datenschutzgesetz vom Bundesminister für Justiz im Rahmen seines Wirkungsbereiches im Einvernehmen mit dem Bundesminister für Bauten und Technik zu erlassen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12032154","since":"1988-01-01","amended_by":"BGBl. Nr. 646/1987"} -->
+<!-- {"label":"§ 29","id":"NOR12039927","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
 **Gebühren**
 § 29. (1) Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
-(2) Für die Grundbuchsabfrage nach den §§ 6 bis 8 sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz in sinngemäßer Anwendung des § 47 Abs. 1 Vermessungsgesetz, festzusetzen sind.
+(2) Für die Grundbuchsabfrage nach den §§ 6 und 7 sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz in sinngemäßer Anwendung des § 47 Abs. 1 Vermessungsgesetz festzusetzen sind.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12032155","since":"1981-01-01"} -->
@@ -234,9 +234,19 @@ language_status: "official"
 (2) Vor dem 1. Jänner 1981 datierte Urkunden, auf Grund deren eine bücherliche Eintragung geschehen soll, müssen bloß den zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden gesetzlichen Bestimmungen entsprechen. Wenn aus diesen Urkunden das Geburtsdatum natürlicher Personen, die als Berechtigte in das Grundbuch eingetragen werden sollen, nicht hervorgeht, so ist es im Grundbuchsantrag anzugeben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12038920","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
+<!-- {"label":"§ 31","id":"NOR12039928","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. mit der in der Z 2 bestimmten Ausnahme der Bundesminister für Justiz, und zwar im Einvernehmen mit dem Bundesminister für Bauten und Technik, soweit die Führung der Grundstücksdatenbank berührt wird, und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 1 und 2.
-- 2. nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz hinsichtlich der Einrichtung und Betreibung der für die Grundstücksdatenbank erforderlichen Mittel der automationsunterstützten Datenverarbeitung mit Ausnahme der Datenendstationen im Wirkungsbereich des Bundesministers für Justiz und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 3.
+- 1. mit der in der Z 2 bestimmten Ausnahme der Bundesminister für Justiz, und zwar im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten, soweit die Führung der Grundstücksdatenbank berührt wird, und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 1.
+- 2. nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz hinsichtlich der Einrichtung und Betreibung der für die Grundstücksdatenbank erforderlichen Mittel der automationsunterstützten Datenverarbeitung mit Ausnahme der Datenendstationen im Wirkungsbereich des Bundesministers für Justiz und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 2.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12160321","since":"1997-04-01"} -->
+
+**Artikel VI**
+**Schlußbestimmungen**
+**Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 30/1997 zu den §§ 2, 8 und 29, BGBl. Nr. 550/1980)**
+§ 1. (1) Art. I tritt mit 1. Jänner 1998 in Kraft; im übrigen tritt dieses Bundesgesetz mit 1. April 1997 in Kraft.
+(2) Verordnungen auf Grund des Grundbuchsumstellungsgesetzes und des Vermessungsgesetzes jeweils in der Fassung dieses Bundesgesetzes dürfen bereits vor dem 1. April 1997 erlassen werden; sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
