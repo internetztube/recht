@@ -402,7 +402,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 <!-- {"label":"Art. 4 § 29a","id":"NOR12015869","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 29a. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Als Ruhebezug nach Abs. 1 gilt der Ruhebezug, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht.
+(2) Eine allfällige Kürzung des Ruhebezuges nach § 26 Abs. 1 letzter Satz ist bei der Bemessung des Witwen(Witwer)versorgungsbezuges zu berücksichtigen.
 (3) Zur Ermittlung des Hundertsatzes ist vorerst die Berechnungsgrundlage des überlebenden Ehegatten durch die Berechnungsgrundlage des verstorbenen Mitgliedes des Nationalrates oder des Bundesrates zu teilen. Diese Zahl ist mit dem Faktor 24 zu vervielfachen und das Ergebnis auf drei Dezimalstellen zu runden.
 (4) Der Hundertsatz des Witwen(Witwer)versorgungsbezuges ergibt sich sodann aus der Verminderung der Zahl 76 um die gemäß Abs. 3 ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
 (5) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 3 heranzuziehen.
@@ -414,7 +414,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 § 29b. Der Waisenversorgungsbezug beträgt
 - 1. für jede Halbwaise 24%,
 - 2. für jede Vollwaise 36%
-des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht.
+des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht. Eine allfällige Kürzung des Ruhebezuges nach § 26 Abs. 1 letzter Satz ist bei der Bemessung des Waisenversorgungsbezuges zu berücksichtigen.
 
 ## Art. 4 § 30
 <!-- {"label":"Art. 4 § 30","id":"NOR12007577","since":"1972-07-01"} -->
@@ -476,7 +476,7 @@ Artikel VI
 <!-- {"label":"Art. 6 § 36","id":"NOR12015871","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 36. (1) Wird ein oberstes Organ im Sinne des § 35 Abs. 1 während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 35 Abs. 3 bis 6 noch nicht vier Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von vier Jahren aufzuweisen hätte.
-(2) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde die Bundesregierung, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+(2) Die Bestimmungen des § 9 Abs. 1 und 3 bis 5 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde die Bundesregierung, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
 (3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten und des Vizepräsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
 
 ## Art. 6 § 37
@@ -621,7 +621,7 @@ der Bemessungsgrundlage.
 <!-- {"label":"Art. 6 § 44g","id":"NOR12015872","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 44g. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Europäischen Parlaments am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Als Ruhebezug nach Abs. 1 gilt der Ruhebezug, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Europäischen Parlaments und dem Bezug nach § 44b Abs. 1 entspricht.
+(2) Eine allfällige Kürzung des Ruhebezuges nach § 44c Abs. 1 letzter Satz ist bei der Bemessung des Witwen(Witwer)versorgungsbezuges zu berücksichtigen.
 (3) Zur Ermittlung des Hundertsatzes ist vorerst die Berechnungsgrundlage des überlebenden Ehegatten durch die Berechnungsgrundlage des verstorbenen Mitgliedes des Europäischen Parlaments zu teilen. Diese Zahl ist mit dem Faktor 24 zu vervielfachen und das Ergebnis auf drei Dezimalstellen zu runden.
 (4) Der Hundertsatz des Witwen- und Witwerversorgungsbezuges ergibt sich sodann aus der Verminderung der Zahl 76 um die gemäß Abs. 3 ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
 (5) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 3 heranzuziehen.
@@ -633,7 +633,7 @@ der Bemessungsgrundlage.
 § 44h. Der Waisenversorgungsbezug beträgt
 - 1. für jede Halbwaise 24%,
 - 2. für jede Vollwaise 36%
-des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europäischen Parlaments und dem Bezug nach § 44b Abs. 1 entspricht.
+des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europäischen Parlaments und dem Bezug nach § 44b Abs. 1 entspricht. Eine allfällige Kürzung des Ruhebezuges nach § 44c Abs. 1 letzter Satz ist bei der Bemessung des Waisenversorgungsbezuges zu berücksichtigen.
 
 ## Art. 6 § 44i
 <!-- {"label":"Art. 6 § 44i","id":"NOR12015340","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
