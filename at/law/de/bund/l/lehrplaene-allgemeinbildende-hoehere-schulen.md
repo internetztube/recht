@@ -18,3 +18,12 @@ language_status: "official"
 **Artikel III**
 § 1. (1) Diese Verordnung tritt hinsichtlich der 1. Klasse (bei Freigegenständen auch des 1. Kursjahres) mit 1. September 1985 und für die jeweils nächstfolgende Klasse (bzw. Kursjahr) mit dem 1. September des jeweils nächstfolgenden Kalenderjahres in Kraft.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
+
+## Art. 3 § 3
+<!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
+
+§ 3. Die Änderung der Anlage A/sp dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 146/1993 tritt wie folgt in Kraft:
+- 1. hinsichtlich der 5. Klasse mit 1. September 1993
+- 2. hinsichtlich der 6. Klasse mit 1. September 1994
+- 3. hinsichtlich der 7. Klasse mit 1. September 1995 und
+- 4. hinsichtlich der 8. Klasse mit 1. September 1996.
