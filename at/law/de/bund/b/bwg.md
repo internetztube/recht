@@ -230,7 +230,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 59. Abfertigungsbeiträge: die Beiträge gemäß §§ 6 und 7 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, die der Mitarbeitervorsorgekasse (MV-Kasse) tatsächlich zugeflossen sind, einschließlich allfälliger Verzugszinsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043668","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40043669","since":"2004-02-13","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -261,7 +261,9 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben;
 - 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b, Lokale Firmen, die Geschäfte gemäß Art. 2 Nummer 20 der Richtlinie 93/6/EWG betreiben und Unternehmen mit Sitz in einem Drittland gemäß § 15 Abs. 1 Z 4 BörseG, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfaßten Geschäfte beschränken;
 dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse (§ 15 Abs. 5 BörseG) getätigten Geschäfte sowie für die im Rahmen der Abwicklung von Börsegeschäften zu tätigenden Geschäfte einer anerkannten Clearingstelle. Diese Ausnahmevorschrift erstreckt sich nicht auf die §§ 39 Abs. 3, 40 und 41; die vorgenannten Unternehmen sind im definierten Umfang ihrer Tätigkeiten auch von der Anwendung der Bestimmungen der Gewerbeordnung ausgenommen.
-(4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, daß an Stelle von 5 Millionen Euro Anfangskapital 2,5 Millionen Euro treten.
+(4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass
+- 1. an Stelle von 5 Millionen Euro Anfangskapital 2,5 Millionen Euro treten. Wenn der Wert des Fondsvermögens der Kapitalanlagegesellschaft 250 Millionen Euro überschreitet, muss diese über zusätzliche Eigenmittel (§ 23 Abs. 1 Z 1 und 2) verfügen. Diese zusätzlichen Eigenmittel müssen wenigstens 0,02 vH des Betrags, um den der Wert der Portfolios der Kapitalanlagegesellschaft 250 Millionen Euro übersteigt, betragen. Soweit die auf diese Weise errechneten zusätzlichen Eigenmittel einen Betrag von 2 375 000 Euro nicht übersteigen, muss jedoch kein zusätzliches Kapital zugeführt werden. Maximal müssen 7,5 Millionen Euro an zusätzlichen Eigenmitteln gehalten werden. Für die Zwecke dieser Bestimmung gelten als Portfolios von der Kapitalanlagegesellschaft verwaltete Kapitalanlagefonds einschließlich Kapitalanlagefonds, mit deren Verwaltung sie Dritte beauftragt hat, nicht jedoch Kapitalanlagefonds, die sie selbst im Auftrag Dritter verwaltet; § 103 Z 9 lit. b ist auf Kreditinstitute mit einer Konzession gemäß § 1 Abs. 1 Z 13 nicht anwendbar;
+- 2. unabhängig von der Eigenmittelanforderung gemäß lit. a die Eigenmittel der Kapitalanlagegesellschaft zu keiner Zeit unter den gemäß § 22 Abs. 2 WAG zu ermittelnden Betrag absinken dürfen.
 (5) Wer
 - 1. zur Erbringung des Finanzdienstleistungsgeschäftes (§ 1 Abs. 1 Z 19) berechtigt ist,
 - 2. keine Berechtigung zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 1 bis 18 und 20 bis 23 hat und
