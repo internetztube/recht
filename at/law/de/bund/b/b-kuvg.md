@@ -274,7 +274,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
 - 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde;
-- 6. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit.
+- 6. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit;
+- 7. für die in § 1 Abs. 1 Z 21 und 22 genannten Versicherten das Entgelt im Sinne des § 49 ASVG.
 (2) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten, soweit es sich um Dienstnehmer handelt, die Bestimmungen des Abs. 1 Z. 1 entsprechend. Soweit es sich um Empfänger von Pensionsleistungen handelt, ist für die Bemessung der Beiträge
 - 1. Abs. 1 Z 2 sinngemäß anzuwenden, wobei Bestandteile der Pensionsleistung gemäß Z 2 außer Betracht bleiben;
 - 2. § 73 ASVG auf die Pension nach dem ASVG anzuwenden, die einen Bestandteil des von einer im § 4 zweiter Satz genannten Einrichtung gewährten Ruhe(Versorgungs)bezuges bildet.
@@ -285,8 +286,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen. Abweichend hievon ist die Mindestbeitragsgrundlage nur dann anzuwenden, wenn die Summe der Beitragsgrundlagen nach den Abs. 1 bis 5 die Mindestbeitragsgrundlage nicht übersteigt; in diesen Fällen ist die Mindestbeitragsgrundlage für die Summe der Beitragsgrundlagen nur einmal heranzuziehen; diese sind anteilsmäßig zu berücksichtigen.
 (8) Bei mehrfacher Krankenversicherung nach diesem Bundesgesetz und einem oder mehreren anderen Bundesgesetzen sind bei der Ermittlung der Beitragsgrundlage die Bestimmungen über die Mindestbeitragsgrundlage nicht anzuwenden.
 (___________________
-Anm. 1: Ab 1.1.2002 beträgt die monatliche Höchstbeitragsgrundlage 3 270,00 € und die monatliche Mindestbeitragsgrundlage 490,50 € (Verordnung des Bundesministers für soziale Sicherheit und Generationen, BGBl. II Nr. 474/2001).
-Ab 1.1.2003 beträgt die monatliche Höchstbeitragsgrundlage 3 360,00 € und die monatliche Mindestbeitragsgrundlage 504,00 € (Verordnung des Bundesministers für soziale Sicherheit und Generationen, BGBl. II Nr. 456/2002).)
+Anm. 1: Ab 1.1.2004 beträgt die monatliche Höchstbeitragsgrundlage 3 450,00 € und die monatliche Mindestbeitragsgrundlage 517,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 612/2003).
+Ab 1.1.2005 beträgt die monatliche Höchstbeitragsgrundlage 3 630,00 € und die monatliche Mindestbeitragsgrundlage 544,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 530/2004).)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40043417","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -392,7 +393,7 @@ der Beitragsgrundlage.
   - e) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
 - 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
-- 4. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
+- 4. für die im § 1 Abs. 1 Z 17, 21 und 22 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
 - 5. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Unversität der Künste) im Rahmen der Teilrechtsfähigkeit.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
@@ -451,7 +452,7 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 <!-- {"label":"§ 27a","id":"NOR40050211","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Informations- und Aufklärungspflicht**
-§ 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für Gesundheit und Frauen bzw. des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
+§ 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für Gesundheit und Frauen bzw. des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend. Die Versicherungsanstalt ist verpflichtet, in ihren Informations- und Aufklärungsschriften auch fachbezogene Informationen und Aufklärungen des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz bzw. des Bundesministeriums für Gesundheit und Frauen zu veröffentlichen.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40027196","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -1186,7 +1187,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 188,95 €.
-(3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
+(3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17, 21 und 22 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
 (3b) Die Bemessungsgrundlage für die im § 91 Abs. 2 genannten Personen ist, sofern die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist, nach § 181a Abs. 2 erster Satz ASVG oder nach § 182 ASVG zu ermitteln.
 (3c) Bemessungsgrundlage für die in § 7 Abs. 3 genannten Personen ist die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage.
 (4) Die Bemessungsgrundlage nach Abs. 1 bis 3c ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
@@ -1902,10 +1903,15 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
 § 153. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen – nach Zustimmung des Hauptverbandes nach § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen.
 (2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
 - 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 ASVG nicht übersteigt, oder
 - 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
-(3) Beschlüsse der Verwaltungskörper über Angelegenheiten gemäß Abs. 2 sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
+(2a) Die Genehmigung nach Abs. 3 ist nicht erforderlich, wenn
+- 1. die den beschlussgegenständlichen Bestandvertrag betreffende Gesamtfläche weniger als 500 m2 beträgt und
+- 2. der Jahresbruttobestandzins des beschlussgegenständlichen Bestandvertrages das Tausendfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG nicht übersteigt und
+- 3. der beschlussgegenständliche Bestandvertrag keinen Kündigungsverzicht von mehr als zehn Jahren vorsieht.
+(3) Beschlüsse der Verwaltungskörper über Angelegenheiten nach den Abs. 2 und 2a sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
 
 ## § 153a
 <!-- {"label":"§ 153a","id":"NOR40043428","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
