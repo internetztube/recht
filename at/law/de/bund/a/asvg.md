@@ -398,6 +398,28 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. die Versuchsbetriebe der land- und forstwirtschaftlichen Schulen;
 - 2. die Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgänge der Sozialversicherungsträger sowie der Standes- und Interessenvertretungen, alle diese, soweit sie für die Dienstnehmer und Dienstgeber in der Land- und Forstwirtschaft in Betracht kommen.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12093468","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Sachliche Zuständigkeit der Träger der Unfallversicherung.**
+§ 28. Zur Durchführung der Unfallversicherung sind sachlich zuständig:
+- 1. die Allgemeine Unfallversicherungsanstalt, soweit nicht einer der unter Z. 2 und 3 genannten Versicherungsträger zuständig ist;
+- 2. die Sozialversicherungsanstalt der Bauern (§ 13 des Bauern-Sozialversicherungsgesetzes) für
+  - a) die gemäß § 3 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung pflichtversicherten selbständig Erwerbstätigen und ihre teilversicherten Familienangehörigen, soweit es sich nicht um eine Teilversicherung nach § 8 Abs. 1 Z. 3 lit. h und i handelt, sowie die gemäß § 8 Abs. 1 Z. 3 lit. d teilversicherten Angehörigen von Orden, Kongregationen und Anstalten,
+  - b) die selbständigen Pecher und die selbständigen Winzer (§ 4 Abs. 3 Z. 4 und 9),
+  - c) die öffentlichen Verwalter eines land(forst)wirtschaftlichen Betriebes (§ 7 Z. 3 lit. c),
+  - d) die Versicherungsvertreter in den Verwaltungskörpern der Sozialversicherungsanstalt der Bauern und die Mitglieder der Beiräte gemäß den §§ 201 ff. des Bauern-Sozialversicherungsgesetzes,
+  - e) die in lit. a bis c genannten Personen, die eine der im § 176 Abs. 1 Z. 3 genannten Tätigkeiten ausüben,
+  - f) die Personen, die eine der im § 176 Abs. 1 Z. 2, 4, 5, 7 und 13 genannten Tätigkeiten ausüben, sofern die Sozialversicherungsanstalt der Bauern für sie gemäß lit. a bis c zur Durchführung der Unfallversicherung sachlich zuständig ist, bei den im § 176 Abs. 1 Z. 7 genannten Tätigkeiten jedoch nur, wenn es sich nicht um Tätigkeiten als Mitglied einer der dort genannten Körperschaften (Vereinigungen) handelt und diese Personen in der Zusatzversicherung gemäß § 22a versichert sind,
+  - g) die gemäß § 11 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung selbstversicherten selbständig Erwerbstätigen und ihre selbstversicherten Familienangehörigen, die einen land(forst)wirtschaftlichen Betrieb führen oder in einem solchen tätig sind,
+  - h) Einzelorgane und Mitglieder von Kollektivorganen der Landwirtschaftskammern bzw. der kollektivvertragsfähigen Berufsvereinigungen der land(forst)wirtschaftlichen Dienstgeber,
+  - i) die gemäß § 8 Abs. 1 Z. 3 lit. c in der Unfallversicherung teilversicherten Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient, sofern die Sozialversicherungsanstalt der Bauern für sie gemäß lit. a bis c dieses Bundesgesetzes bzw. gemäß § 13 des Bauern-Sozialversicherungsgesetzes zur Durchführung der Kranken-, Unfall- bzw. Pensionsversicherung sachlich zuständig ist,
+  - j) die gemäß § 8 Abs. 1 Z 3 lit. j in der Unfallversicherung teilversicherten Personen.
+- 3. die Versicherungsanstalt der österreichischen Eisenbahnen für
+  - a) die Personen, für welche diese Anstalt oder die Betriebskrankenkasse der Wiener Verkehrsbetriebe zur Durchführung der Krankenversicherung sachlich zuständig ist oder nach Art der Beschäftigung zuständig wäre;
+  - b) die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt der österreichischen Eisenbahnen, der Betriebskrankenkasse der Wiener Verkehrsbetriebe und der Träger der zusätzlichen Pensionsversicherung (§ 479);
+  - c) die Mitglieder der Beiräte (§§ 440 ff.) der Versicherungsanstalt der österreichischen Eisenbahnen.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12093469","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -1756,6 +1778,17 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Das Ersuchen um Betreuung von Versicherten (Angehörigen) ist an die Gebietskrankenkasse zu richten, in deren Sprengel der Wohnsitz oder gewöhnliche Aufenthalt des Versicherten (seiner Angehörigen) liegt.
 (5) Der Hauptverband kann mit Zustimmung des Bundesministers für soziale Verwaltung bindende Richtlinien über die Form der Inanspruchnahme sowie die Festsetzung und die Verrechnung des Kostenersatzes aufstellen. Diese Richtlinien sind in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
 
+## § 131
+<!-- {"label":"§ 131","id":"NOR12093610","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Erstattung von Kosten der Krankenbehandlung.**
+§ 131. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm der Ersatz der Kosten dieser Krankenbehandlung im Ausmaß von 80 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen bestimmt, hat die Satzung des Versicherungsträgers Pauschbeträge für die Kostenerstattung festzusetzen.
+(2) Durch die Satzung des Versicherungsträgers sind für die Fälle der Inanspruchnahme einer Ersatzleistung nach Abs. 1 nähere Bestimmungen über das Verfahren zur Feststellung des Versicherungsfalles, insbesondere des Beginnes und des Endes der durch die Krankheit verursachten Arbeitsunfähigkeit, zu treffen. Durch die Krankenordnung kann die Erstattung von Kosten der Krankenbehandlung ausgeschlossen werden, wenn der Versicherte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) des Versicherungsträgers in Anspruch nimmt.
+(3) Bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen kann der nächsterreichbare Arzt (Dentist), erforderlichenfalls auch die nächsterreichbare Krankenanstalt in Anspruch genommen werden, falls ein Vertragsarzt (Vertragsdentist) beziehungsweise eine Vertragskrankenanstalt oder eigene Einrichtung des Versicherungsträgers für die ärztliche Hilfe (Anstaltspflege) nicht rechtzeitig die notwendige Hilfe leisten kann. Der Versicherungsträger hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten. Darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner (§ 338) oder eine eigene Einrichtung (Vertragseinrichtung) des Versicherungsträgers heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
+(4) Bergungskosten und die Kosten der Beförderung bis ins Tal werden bei Unfällen in Ausübung von Sport und Touristik nicht ersetzt.
+(5) Für Leistungen eines approbierten Arztes (§ 3c des Ärztegesetzes 1984) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
+(6) Wenn die flächendeckende Versorgung der Versicherten durch Verträge nicht in ausreichendem Maße gesichert ist, so kann in der Satzung des Versicherungsträgers das Ausmaß des Ersatzes der Kosten der Krankenbehandlung gemäß Abs. 1 mit mehr als 80 vH, höchstens jedoch mit 100 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre, festgesetzt werden. Die flächendeckende Versorgung ist im Regelfall dann anzunehmen, wenn Gesamtverträge nach dem Sechsten Teil bestehen.
+
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12093611","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -1838,6 +1871,51 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 134. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
 (2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung oder vor dem Ende des Anspruches auf eine der im § 122 Abs. 2 Z. 1 genannten Leistungen eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung an die im § 122 Abs. 2 Z 2 bis 4 bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12093619","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Ärztliche Hilfe.**
+§ 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte, durch Wahlärzte (§ 131 Abs. 1), durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen (Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+- 1. eine auf Grund ärztlicher Verschreibung erforderliche
+  - a) physiotherapeutische,
+  - b) logopädisch-phoniatrisch-audiologische oder
+  - c) ergotherapeutische
+Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
+- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
+(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten freigestellt sein. Bestehen bei einem Versicherungsträger eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien und bei den freiberuflich tätigen Vertragsärzten gleich hoch sein.
+(3) Bei der Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt oder in eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers hat der Erkrankte einen Krankenschein vorzulegen. Der Hauptverband hat hiefür einen einheitlichen, für alle Versicherungsträger gültigen Vordruck aufzulegen. Für jeden Krankenschein (ausgenommen Überweisungsscheine, Zuweisungsscheine) ist vom Anspruchsberechtigten eine Gebühr von 50 S an den Dienstgeber (§ 361 Abs. 3) bzw. an die sonst zur Ausstellung des Krankenscheines verpflichtete Stelle für Rechnung des Versicherungsträgers zu zahlen. Diese Gebühr darf nicht eingehoben werden
+- 1. für als Angehörige geltende Kinder (§ 123 Abs. 2 Z 2 bis 6),
+- 2. für
+  - a) Bezieher einer Pension nach diesem Bundesgesetz
+  - b) Personen, die gemäß § 8 Abs. 1 Z 1 lit. d in der Krankenversicherung nach diesem Bundesgesetz teilversichert sind,
+  - c) die gemäß § 479a Abs. 1 Z 2 Versicherten
+  - d) Bezieher von Sonderunterstützung gemäß § 1 Abs. 1 des Sonderunterstützungsgesetzes in der Fassung des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201,
+und für deren Angehörige,
+- 3. für in der Krankenversicherung der Kriegshinterbliebenen sowie in der Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz versicherte Personen,
+- 4. für Personen, die eine einkommensabhängige Rentenleistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz beziehen, und für deren Angehörige (§ 123),
+- 5. für Personen, die an einer anzeigepflichtigen übertragbaren Krankheit leiden,
+- 6. für Personen, die gemäß § 31 Abs. 5 Z 16 hievon befreit sind.
+Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 hat der Versicherungsträger den Betrag einzubehalten, der bei der Inanspruchnahme eines Vertragsarztes als Krankenscheingebühr zu entrichten gewesen wäre.
+(4) Im Falle der Notwendigkeit der Inanspruchnahme ärztlicher Hilfe kann der Ersatz der Reise(Fahrt)kosten nach Maßgabe der Bestimmungen der Satzung gewährt werden. Bei der Festsetzung des Ausmaßes des Kostenersatzes bzw. eines allfälligen Kostenanteiles des Versicherten ist auf die örtlichen Verhältnisse und auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benützung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand Bedacht zu nehmen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
+(5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12093620","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Heilmittel.**
+§ 136. (1) Die Heilmittel umfassen
+- a) die notwendigen Arzneien und
+- b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
+(2) Die Kosten der Heilmittel werden vom Träger der Krankenversicherung durch Abrechnung mit den Apotheken übernommen.
+(3) Für den Bezug eines jeden Heilmittels auf Rechnung des Versicherungsträgers ist, soweit im folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 42 S (Anm. 1) zu zahlen. Werden mehrere Heilmittel auf einem Rezept verordnet, so sind so oft 42 S (Anm. 1) zu zahlen, als Heilmittel bezogen werden. An die Stelle des Betrages von 42 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1998, der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
+(5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 431/1997 für 1998: 43 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 44 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12093621","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
