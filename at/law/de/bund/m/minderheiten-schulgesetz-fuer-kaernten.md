@@ -56,6 +56,13 @@ language_status: "official"
 
 § 8. Der Erteilung des Unterrichtes in slowenischer Unterrichtssprache steht nicht entgegen, daß die deutsche Sprache als Staatssprache der Republik Österreich (Artikel 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929) als Pflichtgegenstand vorzusehen ist.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161635","since":"1988-09-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 326/1988, zu § 16a, BGBl. Nr. 101/1959)**
+Die Schulbehörde erster Instanz kann aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder bei Mangel an entsprechenden Lehrern) ein Abweichen von § 16a Z 1 bis 3 des Minderheiten-Schulgesetzes für Kärnten in der Fassung des Art. I Z 3 bewilligen; hiebei darf im Fall des § 16a Z 1 nur die Untergrenze von sieben Schülern unterschritten und im Fall des § 16a Z 2 nur die Teilungszahl von neun Schülern überschritten werden.
+
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12118251","since":"1959-04-15"} -->
 
@@ -91,11 +98,38 @@ language_status: "official"
 
 § 15. An den Volks- und Hauptschulen mit slowenischer Unterrichtssprache ist der Unterricht auf allen Schulstufen in slowenischer Unterrichtssprache zu erteilen, doch ist die deutsche Sprache als Pflichtgegenstand mit sechs Wochenstunden zu führen.
 
+## Art. 3 § 16
+<!-- {"label":"Art. 3 § 16","id":"NOR12118258","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
+
+§ 16. (1) An den zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) ist der gesamte Unterricht auf der Vorschulstufe sowie auf den ersten drei Schulstufen in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen; von der vierten Schulstufe an ist der Unterricht - unbeschadet des Abs. 2 - in deutscher Sprache zu erteilen, doch ist die slowenische Sprache mit vier Wochenstunden als Pflichtgegenstand zu führen. In Volksschulklassen mit deutschsprachigen und zweisprachigen Abteilungen ist der deutschsprachige Unterricht soweit wie möglich für alle Schüler der betreffenden Schulstufen gemeinsam zu erteilen.
+(2) Der Religionsunterricht ist auf allen Schulstufen der zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) für die gemäß § 13 zum zweisprachigen Unterricht angemeldeten Schüler in deutscher und in slowenischer Sprache zu erteilen.
+(3) An den in Hauptschulen mit deutscher Unterrichtssprache eingerichteten Abteilungen für den Unterricht in slowenischer Sprache ist die slowenische Sprache auf allen Schulstufen mit vier Wochenstunden als Pflichtgegenstand zu führen.
+
+## Art. 3 § 16a
+<!-- {"label":"Art. 3 § 16a","id":"NOR12118259","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
+
+§ 16a. Für die zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) gelten im Sinne des § 14 Abs. 1 folgende Sonderbestimmungen:
+- 1. Die Zahl der Schüler in einer Klasse auf der Vorschulstufe und der 1. bis 3. Schulstufe darf sieben Schüler nicht unterschreiten und 20 Schüler nicht übersteigen; Vorschulgruppen mit einem Unterricht an drei Tagen dürfen ab vier Schülern geführt werden;
+- 2. sind auf der 1. bis 3 Schulstufe mindestens je neun Kinder zum zweisprachigen Unterricht angemeldet bzw. nicht angemeldet, so sind auf diesen Schulstufen Parallelklassen zu führen;
+- 3. in Klassen der 1. bis 3. Schulstufe, in welchen zum zweisprachigen Unterricht angemeldete Schüler gemeinsam mit nicht angemeldeten Schülern unterrichtet werden, ist ein weiterer Lehrer zur eigenständigen und verantwortlichen Unterrichts- und Erziehungsarbeit in Pflichtgegenständen (ausgenommen Religion) für 14 Wochenstunden zu bestellen (Zweitlehrer); sofern zur Erreichung des vollen Ausmaßes der Lehrverpflichtung der Einsatz des Zweitlehrers in dieser Verwendung in einer weiteren Klasse erforderlich ist, ist das Ausmaß der Verwendung als Zweitlehrer in den einzelnen Klassen mit Zustimmung der Schulbehörde erster Instanz entsprechend zu vermindern, wobei das Ausmaß die Hälfte des für die Pflichtgegenstände (ausgenommen Religion) in den betreffenden Schulstufen vorgesehenen Wochenstundenausmaßes nicht unterschreiten darf;
+- 4. für gemäß § 13 zum zweisprachigen Unterricht angemeldete Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ist ein zusätzlicher Förderunterricht in Slowenisch anzubieten, der ab drei Schülern (erforderlichenfalls schulstufenübergreifend) zu führen ist.
+
 ## Art. 3 § 18
 <!-- {"label":"Art. 3 § 18","id":"NOR12118261","since":"1959-04-15"} -->
 
 § 18. (1) Beim Übertritt von Schülern einer Volks- oder Hauptschule in eine solche mit anderer Unterrichtssprache ist von der aufnehmenden Schule besonders darauf zu achten, daß der Schulfortgang in der nunmehrigen beziehungsweise in der allfälligen zweiten Unterrichtssprache gewährleistet ist.
 (2) Für das Aufsteigen in die nächsthöhere Schulstufe oder Klasse sowie für den Übertritt von der Volksschule in die Hauptschule sind in allen Fällen überdies die hiefür allgemein geltenden Vorschriften zu beachten.
+
+## Art. 3 § 19
+<!-- {"label":"Art. 3 § 19","id":"NOR12118262","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
+
+§ 19. Die für den Unterricht an den in den §§ 15 und 16 Abs. 1 angeführten Schulen (Klassen, Abteilungen) und für den in den §§ 16 Abs. 3 und 17 angeführten Slowenischunterricht anzuwendenden Lehrpläne sind unter Bedachtnahme auf die für die österreichischen Volks- und Hauptschulen allgemein geltenden Lehrpläne und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen vom Bundesminister für Unterricht, Kunst und Sport nach Anhören des Landesschulrates für Kärnten durch Verordnung zu erlassen. Hiebei ist die Didaktik des zweisprachigen Unterrichtes darzulegen, der Aspekt des interkulturellen Lernens zu verankern, insbesondere das Kulturgut der Slowenen unter besonderer Berücksichtigung von Gemeinsamkeiten zu vermitteln, wobei auch klassenübergreifende und gemeinschaftsfördernde Maßnahmen mit deutschsprachigen Klassen an derselben Schule vorzusehen sind.
+
+## Art. 3 § 20
+<!-- {"label":"Art. 3 § 20","id":"NOR12118263","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
+
+§ 20. (1) Die für den Unterricht an den in den §§ 15 und 16 Abs. 1 angeführten Schulen (Klassen, Abteilungen) und für den in den §§ 16 Abs. 3 und 17 angeführten Slowenischunterricht erforderlichen Lehrbefähigungen richten sich nach den Bestimmungen des Artikels IV dieses Bundesgesetzes.
+(2) Den gemäß § 16a Z 3 zu bestellenden Zweitlehrern ist an der Pädagogischen Akademie bzw. am Pädagogischen Institut des Bundes in Kärnten in speziellen Vorbereitungs- und Fortbildungskursen Theorie und Praxis der Teamarbeit, soziales Lernen als Unterrichtsprinzip und Wissen über das Kulturgut der Slowenen unter besonderer Berücksichtigung von Gemeinsamkeiten zu vermitteln. Weiters sind ihnen auf freiwilliger Basis Sprachkurse in Slowenisch anzubieten.
 
 ## Art. 4 § 21
 <!-- {"label":"Art. 4 § 21","id":"NOR12118264","since":"1959-04-15"} -->
@@ -154,6 +188,15 @@ language_status: "official"
 <!-- {"label":"Art. 5 § 30","id":"NOR12118273","since":"1959-04-15"} -->
 
 § 30. An den Mittelschulen sowie sonstigen mittleren Lehranstalten mit deutscher Unterrichtssprache im Lande Kärnten kann der Slowenischunterricht als unverbindlicher Unterrichtsgegenstand nach den für den Unterricht unverbindlicher Unterrichtsgegenstände allgemein geltenden Vorschriften geführt werden.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161636","since":"1988-09-01"} -->
+
+**Artikel VI**
+**(Anm.: aus BGBl. Nr. 326/1988, zu § 16a, BGBl. Nr. 101/1959)**
+(1) Dieses Bundesgesetz tritt mit 1. September 1988 in Kraft. § 16a Z 1 und 3 ist im Schuljahr 1988/89 jedoch nur für die Vorschulstufe sowie die 1. und 2. Schulstufe, § 16a Z 2 ist im Schuljahr 1988/89 jedoch nur für die Vorschulstufe sowie die 1. Schulstufe und im Schuljahr 1989/90 nur für die Vorschulstufe sowie die 1. und 2. Schulstufe anzuwenden.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit 1. September 1988 in Kraft.
+(3) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf den durch dieses Bundesgesetz geregelten Gebieten ist der Bundesminister für Unterricht, Kunst und Sport betraut.
 
 ## Art. 6 § 32
 <!-- {"label":"Art. 6 § 32","id":"NOR12118275","since":"1959-04-15"} -->
