@@ -1577,6 +1577,20 @@ jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minder
 (3) Bei Wegfall der Befreiung gemäß Abs. 1 gilt § 246 Abs. 2 sinngemäß.
 (4) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung festzustellen, ob die in einem anderen Staat geltenden Vorschriften für die Konzernabschlüsse und Konzernlageberichte gleichwertig sind, welche Voraussetzungen im Ausland aufgestellte Konzernabschlüsse und Konzernlageberichte erfüllen müssen und wie die Befähigung von Abschlußprüfern beschaffen sein muß, damit der Konzernabschluß nach Abs. 1 gleichwertig ist. Erforderlichenfalls sind zusätzliche Angaben und Erläuterungen zum Konzernabschluß vorzuschreiben, um die Gleichwertigkeit dieser Konzernabschlüsse und Konzernlageberichte mit solchen nach diesem Gesetz herzustellen.
 
+## § 245a
+<!-- {"label":"§ 245a","id":"NOR12040670","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
+
+**Konzernabschlüsse nach international anerkannten**
+**Rechnungslegungsgrundsätzen**
+§ 245a. (1) Ein Mutterunternehmen, das einen Konzernabschluß und einen Konzernlagebericht nach international anerkannten Rechnungslegungsgrundsätzen aufstellt, muß die Bestimmungen der §§ 248 bis 267 für diesen Konzernabschluß und Konzernlagebericht nicht anwenden, wenn
+- 1. der Konzernabschluß und der Konzernlagebericht im Einklang mit der Richtlinie 83/349/EWG über den konsolidierten Abschluß, Abl. Nr. L 193 vom 18. Juli 1983, S 1, stehen;
+- 2. der Anhang oder die Erläuterungen zum Konzernabschluß die Bezeichnung der angewandten Rechnungslegungsgrundsätze sowie eine Erläuterung der vom österreichischen Recht abweichenden Bilanzierungs-, Bewertungs- und Konsolidierungsmethoden enthalten;
+- 3. die Aussagekraft des nach international anerkannten Rechnungslegungsgrundsätzen aufgestellten Konzernabschlusses und Konzernlageberichts der Aussagekraft eines nach den Bestimmungen dieses Abschnitts aufgestellten Konzernabschlusses und Konzernlageberichts mindestens gleichwertig ist;
+- 4. der gemäß § 268 Abs. 2 bestellte Abschlußprüfer bestätigt, daß die in Z 1 bis 3 genannten Voraussetzungen erfüllt sind; und wenn
+- 5. der Bestätigungsvermerk des Abschlußprüfers in einer dem § 274 Abs. 1 bis 4 mindestens gleichwertigen Art über das Ergebnis der Prüfung des Konzernabschlusses und des Konzernlageberichts berichtet.
+(2) Bei der Offenlegung ist ausdrücklich darauf hinzuweisen, daß es sich um einen nach international anerkannten Rechnungslegungsgrundsätzen erstellten Konzernabschluß und Konzernlagebericht handelt; die angewandten Rechnungslegungsgrundsätze sind dabei anzugeben.
+(3) Der Bundesminister für Justiz kann durch Verordnung feststellen, welche Voraussetzungen Konzernabschlüsse und Konzernlageberichte im einzelnen erfüllen müssen, um Abs. 1 Z 3 zu entsprechen. Dies kann auch durch die Bezeichnung bestimmter Rechnungslegungsgrundsätze geschehen, bei deren Anwendung Abs. 1 Z 3 entsprochen wird.
+
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12038649","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
@@ -1893,13 +1907,14 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (3) Der Abschlußprüfer hat den Bericht zu unterzeichnen und den gesetzlichen Vertretern sowie den Mitgliedern des Aufsichtsrats vorzulegen. Ist bei einem persönlich haftenden Gesellschafter einer Personengesellschaft des Handelsrechts im Sinne des § 221 Abs. 5 ein Aufsichtsrat eingerichtet, so hat der Abschlußprüfer den Bericht hinsichtlich der Personengesellschaft auch den Mitgliedern dieses Aufsichtsrats vorzulegen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR12021994","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 274","id":"NOR12040671","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
 
 **Bestätigungsvermerk**
 § 274. (1) Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zum Jahresabschluß und zum Konzernabschluß, zu bestätigen: „Die Buchführung und der Jahresabschluß entsprechen/Der Konzernabschluß entspricht nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Jahresabschluß/Konzernabschluß vermittelt unter Beachtung der Grundsätze ordnungsmäßiger Buchführung ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage der Gesellschaft/des Konzerns. Der Lagebericht/Konzernlagebericht steht im Einklang mit dem Jahresabschluß/Konzernabschluß.“
 (2) Der Bestätigungsvermerk ist in geeigneter Weise zu ergänzen, wenn zusätzliche Bemerkungen erforderlich erscheinen, um einen falschen Eindruck über den Inhalt der Prüfung und die Tragweite des Bestätigungsvermerks zu vermeiden. Wenn der Gesellschaftsvertrag oder die Satzung in zulässiger Weise ergänzende Vorschriften über den Jahresabschluß oder den Konzernabschluß enthalten, so Ist auf die Übereinstimmung mit diesen Vorschriften hinzuweisen.
 (3) Sind Einwendungen zu erheben, so hat der Abschlußprüfer den Bestätigungsvermerk einzuschränken oder zu versagen. Die Versagung ist durch einen Vermerk zum Jahresabschluß oder zum Konzernabschluß zu erklären. Die Einschränkung und die Versagung sind zu begründen. Einschränkungen sind so darzustellen, daß deren Tragweite deutlich erkennbar wird. Ergänzungen des Bestätigungsvermerks gemäß Abs. 2 sind nicht als Einschränkungen anzusehen.
 (4) Der Abschlußprüfer hat den Bestätigungsvermerk oder den Vermerk über seine Versagung unter Angabe von Ort und Tag zu unterzeichnen. Der Bestätigungsvermerk oder der Vermerk über seine Versagung ist auch in den Prüfungsbericht aufzunehmen.
+(5) Bei einem nach § 245a aufgestellten Konzernabschluß kann der Bestätigungsvermerk nach international anerkannten Prüfungsgrundsätzen gestaltet werden; seine Aussagekraft muß mindestens den Abs. 1 bis 4 entsprechen.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR12021995","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -5541,6 +5556,14 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 
 **Inkrafttreten**
 § 906. § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
+
+## Art. 6 § 1
+<!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->
+
+**Artikel VI**
+**Übergangsbestimmung und Vollziehungsklausel**
+**(Anm.: aus BGBl. I Nr. 49/1999, zu den §§ 245a und 274, dRGBl. S 219/1897)**
+§ 1. Die Bestimmungen dieses Bundesgesetzes können erstmalig auf Geschäftsjahre angewendet werden, die nach dem 31. Dezember 1997 beginnen.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160297","since":"1994-03-05"} -->
