@@ -27,12 +27,19 @@ Bei nur teilweiser Verpflegung können die entsprechenden Anteile der so ermitte
 - 2. soweit ein Unternehmer im Inland einen seinem Unternehmen dienenden Gegenstand für Zwecke verwendet oder verwenden läßt, die außerhalb des Unternehmens liegen, ist als Bemessungsgrundlage für den Eigenverbrauch jener Wert heranzuziehen, der bei der steuerlichen Gewinnermittlung nach den einkommensteuerrechtlichen Vorschriften als Privatentnahme zu berücksichtigen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12047896","since":"1983-12-24"} -->
+<!-- {"label":"§ 2","id":"NOR12048410","since":"1985-12-07","amended_by":"BGBl. Nr. 499/1985"} -->
 
 § 2. (1) Ist die Bemessungsgrundlage für den Eigenverbrauch nach den Bestimmungen dieser Verordnung zu ermitteln, so entfällt insoweit die Aufzeichnungsverpflichtung gemäß § 18 Abs. 2 Z 2 des Umsatzsteuergesetzes 1972. Die Steuer für den Eigenverbrauch im Sinne des § 1 Z 2 ist erst in der für den letzten Voranmeldungszeitraum eines Veranlagungszeitraumes abzugebenden Voranmeldung zu berechnen; das gleiche gilt für Eigenverbrauchstatbestände gemäß § 1 Abs. 1 Z 2 lit. b des Umsatzsteuergesetzes 1972.
-(2) Die Fälligkeit der auf den Eigenverbrauch im Sinne des § 1 Z 2 dieser Verordnung sowie des § 1 Abs. 1 Z 2 lit. b des Umsatzsteuergesetzes 1972 entfallenden Umsatzsteuer wird abweichend von der gesetzlichen Regelung des § 21 Abs. 1 und 2 des Umsatzsteuergesetzes 1972 mit 10. Feber des auf den Veranlagungszeitraum folgenden Kalenderjahres bestimmt; bei Einstellung der gewerblichen oder beruflichen Tätigkeit (§ 20 Abs. 3 des Umsatzsteuergesetzes 1972) tritt die Fälligkeit binnen einem Monat nach Ablauf des Veranlagungszeitraumes ein.
+(2) Die Fälligkeit der auf den Eigenverbrauch im Sinne des § 1 Z 2 dieser Verordnung sowie des § 1 Abs. 1 Z 2 lit. b des Umsatzsteuergesetzes 1972 entfallenden Umsatzsteuer wird abweichend von der gesetzlichen Regelung des § 21 Abs. 1 und 2 des Umsatzsteuergesetzes 1972 mit dem 10. Tag des zweiten Monates nach Ablauf des Veranlagungszeitraumes (§ 20 Abs. 1 und 3 des Umsatzsteuergesetzes 1972) bestimmt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12047897","since":"1983-12-24"} -->
 
 § 3. (1) Diese Verordnung ist erstmals auf den Veranlagungszeitraum 1984 anzuwenden. Die Verordnung vom 15. Feber 1973, BGBl. Nr. 86, ist letztmals auf den Veranlagungszeitraum 1983 anzuwenden.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161828","since":"1985-12-07"} -->
+
+**Artikel II**
+**(Anm.: Zu § 2 der V BGBl. Nr. 628/1983)**
+Diese Verordnung ist erstmals auf den Veranlagungszeitraum 1986 anzuwenden.
