@@ -142,7 +142,7 @@ oder einvernehmliche Beendigung des Beitrittsvertrages ist nur rechtswirksam, we
 § 13. Die Arbeitgeber sowie die Anwartschaftsberechtigten sind verpflichtet, den MV-Kassen über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft sowie für die Prüfung von Auszahlungsansprüchen maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40033030","since":"2002-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40058984","since":"2005-01-01","amended_by":"BGBl. I Nr. 143/2004"} -->
 
 **4. Abschnitt**
 **Leistungsrecht**
@@ -155,7 +155,8 @@ oder einvernehmliche Beendigung des Beitrittsvertrages ist nur rechtswirksam, we
 - 4. sofern noch keine drei Einzahlungsjahre seit der ersten Beitragszahlung gemäß § 6 oder § 7 nach der erstmaligen Aufnahme der Erwerbstätigkeit im Rahmen eines Arbeitsverhältnisses oder der letztmaligen Auszahlung einer Abfertigung vergangen sind. Beitragszeiten nach § 6 oder § 7 sind zusammenzurechnen, unabhängig davon, ob sie bei einem oder mehreren Arbeitgebern zurückgelegt worden sind. Beitragszeiten nach § 6 oder § 7 aus zum Zeitpunkt der Geltendmachung des Anspruchs weiterhin aufrechten Arbeitsverhältnissen sind nicht einzurechnen.
 (3) Die Auszahlung dieser Abfertigung (Abs. 2) kann vom Anwartschaftsberechtigten erst bei Anspruch auf Auszahlung einer Abfertigung bei Beendigung eines oder mehrerer darauffolgender Arbeitsverhältnisse verlangt werden.
 (4) Die Auszahlung der Abfertigung kann jedenfalls verlangt werden
-- 1. bei Beendigung des Arbeitsverhältnisses nach Vollendung des Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder
+- 1. bei Beendigung des Arbeitsverhältnisses nach Vollendung des Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder nach Vollendung des 62. Lebensjahres (Korridorpension nach § 4 Abs. 2 Allgemeines Pensionsgesetz - APG, BGBl. I Nr. 142/2004), wenn dieses Anfallsalter zum Zeitpunkt der Beendigung des Arbeitsverhältnisses niedriger ist als das Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder
+- 1a. bei Beendigung des Arbeitsverhältnisses und Inanspruchnahme einer Alterspension nach § 4 Abs. 3 APG oder
 - 2. wenn der Arbeitnehmer seit mindestens fünf Jahren in keinem Arbeitsverhältnis mehr steht, auf Grund dessen Beiträge nach diesem Bundesgesetz zu leisten sind.
 (5) Bei Tod des Anwartschaftsberechtigten gebührt die Abfertigung den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind keine solchen Erben vorhanden, fällt die Abfertigung in die Verlassenschaft gemäß § 531 des Allgemeinen Bürgerlichen Gesetzbuches, JGS. Nr. 946/1811.
 (6) Der Anwartschaftsberechtigte hat die von ihm beabsichtigte Verfügung über die Abfertigung der MV-Kasse schriftlich bekannt zu geben. Darin kann der Anwartschaftsberechtigte die MV-Kasse weiters beauftragen, auch die Auszahlung von Abfertigungen oder Verfügungen im Sinne des § 17 Abs. 1 über Abfertigungen aus anderen MV-Kassen zu veranlassen.
