@@ -15,25 +15,26 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40047655","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-ABSCHNITT I
-Allgemeine Bestimmungen
------------------------
-Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 und 5, die §§ 2b bis 2d oder Abschnitt VII anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind, soweit nicht § 2c ausdrücklich anderes anordnet, die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
+**ABSCHNITT I**
+**Allgemeine Bestimmungen**
+**-----------------------**
+**Anwendungsbereich**
+§1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs.3 und 5 oder die Abschnitte Ia und VII anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen.
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht anderes bestimmt ist.
 (3) Dieses Bundesgesetz ist nicht anzuwenden
-- 1. auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 2002, BGBl. I Nr. 154/2001, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
-- 2. auf Personen, die mit Ausnahme der Fälle des § 20 in Verbindung mit § 50b BDG 1979, BGBl. Nr. 333, unverhältnismäßig kurze Zeit, wenn auch regelmäßig oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Der zuständige Bundesminister kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
+- 1. auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz2002, BGBl.I Nr.154/2001, oder das Hausbesorgergesetz, BGBl. Nr.16/1970, geregelt ist;
+- 2. auf Personen, die mit Ausnahme der Fälle des §20 in Verbindung mit §50b BDG1979, BGBl. Nr.333, unverhältnismäßig kurze Zeit, wenn auch regelmäßig oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Der zuständige Bundesminister kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
 - 3. auf Land- und Forstarbeiter mit Ausnahme der bei der Verwaltung der Bundesgärten ständig verwendeten Arbeiter;
-- 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 363/1989;
-- 5. auf die in Berufsausbildung stehenden Ärzte (§§ 7 und 8 des Ärztegesetzes 1998, BGBl. I Nr. 169);
+- 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr.363/1989;
+- 5. auf die in Berufsausbildung stehenden Ärzte (§§7 und 8 des Ärztegesetzes1998, BGBl.I Nr.169);
 - 6. auf Schulärzte und Theaterärzte;
 - 7. auf das Küchenpersonal an den Bundeserziehungsanstalten, Bundeskonvikten und Bundesschullandheimen, wenn für dieses Personal der Kollektivvertrag für das Hotel- und Gastgewerbe in Betracht kommt;
 - 8. auf die Angestellten der betriebsähnlichen Verwaltung der Heeres- Land- und Forstwirtschaftsverwaltung Allentsteig;
 - 9. auf Partieführer in der Wildbach- und Lawinenverbauung;
 - 10. auf Lehrlinge;
-- 11. auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen.
-(4) Partieführer in der Wildbach- und Lawinenverbauung nach Abs. 3 Z 9 sind Angestellte, die die Aufträge des Gebietsbauleiters oder des örtlichen Bauleiters dadurch ausführen, dass sie vor allem
+- 11. auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen;
+- 12. auf Personen, die in einem Dienstverhältnis zur Stiftung Theresianische Akademie stehen.
+(4) Partieführer in der Wildbach- und Lawinenverbauung nach Abs.3 Z9 sind Angestellte, die die Aufträge des Gebietsbauleiters oder des örtlichen Bauleiters dadurch ausführen, dass sie vor allem
 - 1. auf den Baustellen nach den ihnen zur Verfügung gestellten Plänen oder den erteilten Aufgaben und Weisungen die Arbeiten der ihnen unterstellten Arbeiter einteilen und diese bei ihrer Tätigkeit anleiten und überwachen oder
 - 2. auf den Bauhöfen für das ordnungsgemäße Lagern und Verwahren der Baustoffe, der Maschinen und Geräte und für die Versorgung der Baustellen verantwortlich sind.
 Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftlich zu bestellen. Die Anstellungserfordernisse, die Dienstpflichten und die arbeits- und lohnrechtlichen Belange sind kollektivvertraglich zu regeln.
@@ -104,20 +105,20 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40047659","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Dienstvertrag
+**Dienstvertrag**
 § 4. (1) Dem Vertragsbediensteten ist unverzüglich nach dem Beginn des Dienstverhältnisses und spätestens einen Monat nach dem Wirksamkeitsbeginn jeder Änderung des Dienstvertrages eine schriftliche Ausfertigung des Dienstvertrages und allfälliger Nachträge zum Dienstvertrag auszufolgen. Die Ausfertigung ist von beiden Vertragsteilen zu unterschreiben.
 (2) Der Dienstvertrag hat jedenfalls Bestimmungen darüber zu enthalten,
 - 1. mit welchem Tag das Dienstverhältnis beginnt,
 - 2. ob der Vertragsbedienstete für einen bestimmten Dienstort oder für einen örtlichen Verwaltungsbereich aufgenommen wird,
 - 3. ob und für welche Person der Vertragsbedienstetete zur Vertretung aufgenommen wird,
 - 4. ob das Dienstverhältnis auf Probe, auf bestimmte Zeit oder auf unbestimmte Zeit eingegangen wird, und bei Dienstverhältnissen auf bestimmte Zeit, wann das Dienstverhältnis endet,
-- 5. für welche Beschäftigungsart der Vertragsbedienstete aufgenommen wird und welchem Entlohnungsschema, welcher Entlohnungsgruppe und, wenn die Entlohnungsgruppe in Bewertungsgruppen gegliedert ist, welcher Bewertungsgruppe - in den Fällen des § 68 befristet - er demgemäß zugewiesen wird,
+- 5. für welche Beschäftigungsart der Vertragsbedienstete aufgenommen wird und welchem Entlohnungsschema, welcher Entlohnungsgruppe und, wenn die Entlohnungsgruppe in Bewertungsgruppen gegliedert ist, welcher Bewertungsgruppe in den Fällen des § 68 befristet er demgemäß zugewiesen wird,
 - 6. in welchem Ausmaß der Vertragsbedienstete beschäftigt wird (Vollbeschäftigung oder Teilbeschäftigung),
 - 7. ob und welche Grundausbildung nach § 67 bis zum Abschluß der Ausbildungsphase erfolgreich zu absolvieren ist,
 - 8. daß dieses Bundesgesetz und die zu seiner Durchführung erlassenen Verordnungen in der jeweils geltenden Fassung auf das Dienstverhältnis anzuwenden sind.
 (3) Das Dienstverhältnis gilt nur dann als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Arbeit oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monates eingegangen werden.
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
-(5) (Anm.: Tritt mit 1. 1. 2004 in Kraft.)
+(5) Zeiten eines Verwaltungspraktikums gemäß Abschnitt Ia sind bei der Anwendung des Abs. 4 nicht zu berücksichtigen.
 (6) Vertragsbedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis dürfen gegenüber Vertragsbediensteten mit einem auf unbestimmte Zeit eingegangenen Dienstverhältnis nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
 (7) Der Dienstgeber hat Vertragsbedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis über im Bereich der Dienststelle frei werdende Dienstverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für den Vertragsbediensteten leicht zugänglichen Stelle im Bereich der Dienststelle erfolgen.
 
@@ -716,7 +717,7 @@ Heimaturlaub
 - 3. von jeweils 24 Monaten an einem sonstigen Dienstort außerhalb Europas.
 Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzurlaub) unterbrochen.
 (3) Wird ein außerhalb Europas verwendeter Vertragsbediensteter unmittelbar an einen anderen außerhalb Europas gelegenen Dienstort versetzt, ist eine seit dem Dienstantritt oder seit dem letzten Heimaturlaub verbliebene restliche Verwendungsdauer am früheren Dienstort der Verwendungsdauer am neuen Dienstort im Verhältnis der nach Abs. 2 Z 1 bis 3 jeweils in Betracht kommenden Monate hinzuzuzählen.
-(4) Das Ausmaß des Heimaturlaubes beträgt 36 Werktage, jedoch im Fall einer Verwendung in Jakarta, Lagos, Maskat und Riyadh 48 Werktage.
+(4) Das Ausmaß des Heimaturlaubes beträgt 240 Stunden, jedoch im Fall einer Verwendung in Jakarta, Lagos, Maskat und Riyadh 320 Stunden.
 (5) Wird ein Vertragsbediensteter vor Ablauf der jeweils erforderlichen Verwendungsdauer gemäß Abs. 2 von einem außerhalb Europas gelegenen Dienstort an einen Dienstort innerhalb Europas versetzt, so gebührt ihm, sofern seit dem letzten Entstehen des Anspruches auf Heimaturlaub seine ununterbrochene Verwendung an Dienstorten gemäß Abs. 2 Z 1 mindestens acht Monate und an Dienstorten gemäß Abs. 2 Z 2 oder 3 mindestens ein Jahr gedauert hat, ein Heimaturlaub im entsprechenden aliquoten Ausmaß.
 (6) Entsteht der Anspruch auf Heimaturlaub in einem Kalenderjahr, für das der Erholungsurlaub bereits ganz oder teilweise verbraucht wurde, so verringert sich das Ausmaß des Heimaturlaubes um die bereits als Erholungsurlaub verbrauchte Zeit.
 (7) §§ 27b, 27a Abs. 10, 27e Abs. 1, 27g, 27h und 28 gelten auch für den Heimaturlaub.
@@ -3123,8 +3124,8 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 Abschnitt IX
 Schlußbestimmungen
 Sonderverträge und Teuerungszulage
-§ 95. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener Vertragsbediensteten, mit denen vor dem 1. Juli 2003 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Juli 2003 um 1%, maximal jedoch um 18,9 €, erhöht.
-(1a) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Juli 2003 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Juli 2003 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
+§ 95. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2004 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2004 um 1,85% erhöht.
+(1a) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2004 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2004 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
 (2) Endergebnisse, die sich bei der Anwendung der Abs. 1 und 1a ergeben sind gemäß § 18 Abs. 3 zu runden. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers.
 (3) Eine Erhöhung nach den Abs. 1 bis 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
