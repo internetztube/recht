@@ -2638,15 +2638,6 @@ ABSCHNITT XI
 § 85b. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 478 S.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
-## § 85d
-<!-- {"label":"§ 85d","id":"NOR12100159","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
-
-§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 2 291 S.
-(2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sowie der § 77 mit der Maßgabe anzuwenden, daß
-- 1. die Höhe der Truppendienstzulage 513 S beträgt und
-- 2. sich die Truppendienstzulage für Beamte, auf welche die im § 77 Abs. 2 genannten Voraussetzungen zutreffen, um das Fünffache des im § 77 Abs. 1 genannten Betrages erhöht.
-(3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
-
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12108279","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
