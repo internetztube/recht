@@ -13,10 +13,12 @@ language_status: "official"
 # Burgenländisches Heilvorkommen- und Kurortegesetz 1963
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12006787","since":"1963-12-01"} -->
+<!-- {"label":"§ 1","id":"LBG40010527","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-**I. Begriffsbestimmungen**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
 **§ 1**
+**Begriffsbestimmungen**
 (1) Unter natürlichen Heilvorkommen im Sinne dieses Gesetzes - im folgenden kurz Heilvorkommen genannt - sind ortsgebundene, natürliche Vorkommen, die auf Grund besonderer Eigenschaften und ohne jede Veränderung ihrer natürlichen Zusammensetzung eine wissenschaftlich anerkannte Heilwirkung ausüben oder erwarten lassen, ferner natürliche Faktoren ortsbedingter Art, die gleichfalls eine wissenschaftlich anerkannte Heilwirkung ausüben oder erwarten lassen, zu verstehen.
 (2) Als Heilvorkommen gelten insbesondere:
 - a) Heilquellen,
@@ -29,11 +31,10 @@ language_status: "official"
 (7) Unter Kuranstalten und Kureinrichtungen im Sinne dieses Gesetzes sind Einrichtungen zu verstehen, die der stationären oder ambulanten Anwendung jener medizinischen Behandlungsarten dienen, die sich aus dem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben. Eine Kuranstalt in diesem Sinne liegt vor, wenn eine solche Einrichtung nach Art und Umfang, im Interesse der Kurgäste die Regelung des inneren Betriebes durch eine Anstaltsordnung (§ 33) erfordert.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40010529","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
+<!-- {"label":"§ 2","id":"LBG40010530","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-**II. Heilvorkommen**
 **§ 2**
-**Anerkennung, Allgemeines**
+**Anerkennung als Heilvorkommen**
 (1) Heilvorkommen, ausgenommen Heilfaktoren (§ 1 Abs. 2 lit. c), bedürfen einer Anerkennung durch die Landesregierung. Die Anerkennung ist im Landesamtsblatt für das Burgenland kundzumachen.
 (2) Die Landesregierung hat die Anerkennung eines Heilvorkommens (Abs. 1) mit Bescheid auszusprechen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Anerkennungsbescheid sind die zur Sicherstellung der Einhaltung der gesetzlichen Bestimmungen nach den Erkenntnissen der balneologischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
 (3) Die Anerkennung erfolgt auf Antrag, den nur der Eigentümer des Vorkommens zu stellen berechtigt ist. Der Antragsteller hat die in den §§ 3, 4 und 5 geforderten Voraussetzungen durch eine Vollanalyse (im Sinne des Anhanges III, IV oder VI) und ein schriftliches Gutachten eines Sachverständigen nachzuweisen. Die Nachweise dürfen nicht älter als ein Jahr sein. Im Anerkennungsverfahren ist ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkte der sanitären Aufsicht Stellung nimmt.
@@ -142,9 +143,10 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 (3) Die Zurücknahme einer Anerkennung als Heilvorkommen ist in gleicher Weise kundzumachen wie die Anerkennung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40010535","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
+<!-- {"label":"§ 12","id":"LBG40010536","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-**III. Kurorte**
+**2. Abschnitt**
+**Kurorte**
 **§ 12**
 **Anerkennung als Kurort**
 (1) Kurorte bedürfen einer Anerkennung durch die Landesregierung.
@@ -216,17 +218,19 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (2) Der Kurbezirk hat das gesamte Gebiet zu umfassen, auf dem Einrichtungen bestehen, die der Nutzung eines Heilvorkommens dienen. Die Grenzen des Kurbezirkes sind grundsätzlich vom Verlauf der Gemeindegrenzen unabhängig, sollen aber nach Möglichkeit über die Gemeindegrenzen nicht hinausgehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12004906","since":"1963-12-01"} -->
+<!-- {"label":"§ 17","id":"LBG40010538","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 17**
 **Kurfonds**
-(1) Die Anerkennung als Kurort (§ 12) bewirkt die Errichtung eines Fonds mit eigener Rechtspersönlichkeit, der innerhalb der Schranken der Gesetze besonders das Recht besitzt, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
+(1) Die Anerkennung als Kurort (§ 12) bewirkt die Errichtung eines Fonds mit eigener Rechtspersönlichkeit, der insbesondere berechtigt ist, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
 (2) Der Fonds hat seinen Sitz in der Gemeinde, die mit dem größten Gebiet dem Kurbezirk angehört und hat die Bezeichnung „Kurfonds (Name des Kurortes)“ zu führen. Der Kurfonds ist zur Führung des Wappens jener Gemeinde berechtigt, in der er seinen Sitz hat.
 (3) Die Mittel des Kurfonds werden aufgebracht durch
-- a) die Förderungsbeiträge des Landes (Kurtaxenanteile des Landes nach § 21 Abs. 1);
+- a) 70 % der Kurtaxe (§ 21 Abs. 1);
 - b) die Widmung von Geldstrafen sowie des Erlöses verfallener Gegenstände (§ 37 Abs. 4);
-- c) die freiwilligen Beiträge der örtlichen Fremdenverkehrsinteressenten;
-- d) die sonstigen Zuwendungen und Einnahmen.
+- c) die freiwilligen Beiträge der örtlichen Tourismusinteressenten;
+- d) die Tourismusförderungsbeiträge und die Tourismusabgabe von Ferienwohnungen gemäß § 24 Abs. 2 lit. b und c des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36;
+- e) die Förderungsbeiträge des Landes;
+- f) die sonstigen Zuwendungen und Einnahmen.
 (4) Unbeschadet der Zuständigkeit der Gemeinden, die dem Kurbezirk angehören, hat der Kurfonds im Kurort alle Angelegenheiten des Kurwesens zu besorgen. Er hat die öffentlichen Interessen an der Erhaltung, Weiterentwicklung und Ausgestaltung des Kurortes wahrzunehmen. Insbesondere obliegt dem Kurfonds im Rahmen dieses Wirkungsbereiches:
 - a) die öffentlichen Kuranlagen und die dem Wohle, der Bequemlichkeit und dem Vergnügen der Kurgäste dienenden Einrichtungen zu erhalten, zu vermehren und auszugestalten;
 - b) Gutachten und Vorschläge an die Behörden in allen Angelegenheiten des Kurbetriebes zu erstatten;
@@ -235,97 +239,121 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - e) unbeschadet gewerberechtlicher Befugnisse für den Kurort zu werben;
 - f) Jahresberichte über den Betrieb des Kurortes an die Gemeinden, die dem Kurbezirk angehören, und an die Landesregierung zu erstatten;
 - g) die Geschäfte zu besorgen, die dem Kurfonds nach anderen Rechtsvorschriften zugewiesen sind;
-- h) die Entwicklung auf dem Gebiete des Verkehrs, der Rauch-, Staub- und Lärmekämpfung zu verfolgen, sowie Mißstände und Verbesserungsvorschläge den zuständigen Stellen vorzutragen.
+- h) die Entwicklungen und Veränderungen im Bereich der Infrastruktur (Verkehr, Betriebsanlagen) des Kurbezirkes zu verfolgen, etwaige auftretende Mißstände durch Rauch-, Staub-, Lärm- und Geruchsbelästigungen aufzuzeigen und, sofern deren Abhilfe nicht umgehend möglich ist, entsprechende Verbesserungsvorschläge an die zuständigen Stellen zu erstatten.
+(5) Unbeschadet der in den Absätzen 1 bis 4 vorgesehenen Rechte und Aufgaben des Kurfonds übernimmt dieser in anerkannten Kurorten die Rechte und Aufgaben, des örtlichen Tourismusverbandes gemäß den §§ 3 ff. des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36. Die Organe des Kurfonds sind die Kurversammlung und die Kurkommission.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"LBG40010549","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+
+**§ 17a**
+**Kurversammlung**
+(1) Die Aufgaben der Kurversammlung sind:
+- a) Entsendung der Delegierten (Unternehmervertreter) in die Kurkommission (§ 18 Abs. 2 lit. d);
+- b) Beratung der Kurkommission in grundsätzlichen Angelegenheiten auf dem Gebiet der örtlichen Tourismuswirtschaft;
+- c) Entsendung eines Delegierten für jedes begonnene Hundert von Unternehmern in die Tourismuskonferenz des Landesverbandes “Burgenland Tourismus” (§ 19 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36);
+- d) Entsendung eines Delegierten pro 10 Unternehmern in die Vollversammlung des Regionalverbandes (§ 11 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36);
+- e) Empfehlungen an die Kurkommission hinsichtlich der Zuweisung von Tourismusabgaben (§ 24 Abs. 2 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36) an den Regionalverband.
+(2) Der Kurversammlung gehören als Mitglieder sämtliche Unternehmer im Sinne des § 3 Abs. 6 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, an.
+(3) Die Einberufung zur konstituierenden Sitzung der Kurversammlung hat durch den Bürgermeister jener Gemeinde, in der der Kurfonds seinen Sitz hat, zu erfolgen. Der Vorsitzende (Vorsitzende-Stellvertreter) hat die Kurversammlung zu weiten Sitzungen bei Bedarf, mindestens jedoch einmal jährlich einzuberufen. Die Einberufung hat durch schriftliche Einladung, welche den Mitgliedern spätestens am 14. Tage vor der Sitzung zugehen muß, unter Bekanntgabe von Zeit, Ort und Tagesordnung zu erfolgen.
+(4) Die Kurversammlung wählt mit mehr als der Hälfte der Stimmen der Anwesenden aus ihrer Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter. Der Vorsitzende, im Fall seiner Verhinderung sein Stellvertreter, eröffnet und schließt die Sitzung, stellt ihre Beschlußfähigkeit fest und leitet die Verhandlungen.
+(5) Die Kurversammlung ist beschlußfähig, wenn sämtliche Mitglieder ordnungsgemäß eingeladen wurden, der Vorsitzende oder der Vorsitzende-Stellvertreter und mindestens die Hälfte der Mitglieder der Kurversammlung anwesend sind. Ist zu dem für den Beginn der Sitzung festgesetzten Zeitpunkt nicht mindestens die Hälfte aller Mitglieder anwesend, so ist die Kurversammlung nach einer Wartezeit von einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlußfähig, wenn in der Einladung ausdrücklich darauf hingeweisen wurde. Zu einem Beschluß ist mehr als die Hälfte der Stimmen der Anwesenden erforderlich.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40010539","since":"1994-01-01","amended_by":"LGBl. Nr. 14/1993"} -->
+<!-- {"label":"§ 18","id":"LBG40010540","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 18**
 **Kurkommission**
-(1) Das Organ des Kurfonds ist die Kurkommission. Diese setzt sich zusammen aus dem Bürgermeister jener Gemeinde, in der der Kurfonds seinen Sitz hat, als Vorsitzender sowie Vertretern
-- a) jener Gemeinden, die dem Kurbezirk angehören;
-- b) der Eigentümer der Kurmittel;
-- c) der örtlichen Fremdenverkehrsinteressenten, worunter sich wenigstens jedenfalls ein Gast- und Schankgewerbetreibender und ein Privatzimmervermieter zu befinden haben;
-- d) der Dienstnehmer der örtlichen Kuranstalten und Kureinrichtungen;
-- e) aus dem Kreise der im Kurbezirk ansässigen zur Berufsausübung berechtigten und den Beruf ausübenden Ärzte;
-- f) der in Betracht kommenden Sozialversicherungsträger, falls welche im Kurbezirk Kuranstalten (Kurheime) zur Unterbringung ihrer Versicherten und Anstaltsangehörige zu mehr als 50 von Hundert auf Vertragsplätze in andere Kuranstalten (Kurheime) des Kurbezirks einweisen.
-(2) Die Anzahl der im Absatz 1 angeführten Vertreter ist für jeden Kurort unter Bedachtnahme auf seine Bsonderheit (Bedeutung des Kurortes, Anzahl der Gemeinden, die dem Kurzbezik angehören usw.) in der Kurordnung (§ 29) so festzusetzen, daß die Gesamtzahl der Mitglieder der Kurkommission 25 nicht übersteigt.
-(3) Es werden entsenden bzw. zu bestimmen:
-- a) die im Absatz 1 lit. a angeführten Vertreter von dem in Betracht kommenden Gemeinderat;
-- b) die im Absatz 1 lit. b angeführten Vertreter vom betreffenden Eigentümer des Kurmittels, wenn in einem Kurort aber mehrere Eigentümer des Kurmittsls sind, aus ihrer Mitte, kommt jedoch in diesem Falle ein Einvernehmen nicht zustande, von dem für sie zuständigen Gemeinderat über;
-- c) von den im Absatz 1 lit. c angeführten Vertretern die gewerblich Tätigen von der Kammer der gewerblichen Wirtschaft für das Burgenland und die Privatzimmervermieter von dem Gemeinderat jender Gemeinde, in der der Kurfonds seinen Sitz hat;
-- d) die im Absatz 1 lit. d angeführte Vertreter von der Kammer für Arbeiter und Angestellte für das Burgenland;
-- e) die im Absatz 1 lit. e angeführte Vertreter von der Ärztekammer für das Burgenland;
-- f) die im Absatz 1 lit. f angeführten Vertreter vom Hauptverband der österreichischen Sozialversicherungsträger.
-(4) Für jedes der im Absatz 1 lit. a bis f angeführten Mitglieder der Kurkommission ist von der entsendenden bzw. bestimmenden Stelle ein Ersatzmitglied zu bestimmen, das im Verhinderungsfall das Mitglied zu vertreten hat. Der Vorsitzende der Kurkommission ist im Verhinderungsfalle von einem Stellvertreter zu vertreten, der von der Kurkommission aus dem Kreise der in Absatz 1 lit. a angeführten Mitglieder zu wählen ist.
-(5) Die Mitglieder (Ersatzmitglieder) der Kurkommission müssen österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sein, das 21. Lebensjahr vollendet habenund dürfen keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 22 der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, darstellen würden.
+(1) Die Kurkommission ist in den anerkannten Kurorten für alle Angelegenheiten des Kurwesens zuständig, sofern nicht einzelne Angelegenheiten ausdrücklich anderen Organen zugewiesen sind. Insbesondere obliegt ihr die Wahrnehmung der im § 17 vorgesehenen Rechte und Pflichten des Kurfonds.
+(2) Der Kurkommission gehören als Mitglieder an:
+- a) der Bürgermeister jener Gemeinde, in der der Kurfonds seinen Sitz hat, als Vorsitzender der Kommission;
+- b) zwei weitere Vertreter jener Gemeinde, in der der Kurfonds seinen Sitz hat, sowie je ein Vertrter der dem Kurbezirk weiters angehörenden Gemeinden;
+- c) ein Vertreter der Eigentümer der Kurmittel;
+- d) acht Unternehmervertreter; diese Zahl erhöht sich entsprechend, falls gemäß lit. b mehr als zwei oder gemäß lit. g mehr als ein Vertreter zu entsenden sind;
+- e) ein Dienstnehmervertreter der örtlichen Kuranstalten und Kureinrichtungen;
+- f) ein Vertreter der im Kurbezirk niedergelassenen Ärzte;
+- g) je ein Vertreter der in Betracht kommenden Sozialversicherungsträger, sofern diese im Kurbezirk Kuranstalten (Kurheime) zur Unterbringung ihrer Versicherten und Anstaltsangehörigen unterhalten oder Vertragsplätze in anderen Kuranstalten (Kurheimen) des Kurbezirkes mit ihren Versicherten und Anstaltsangehörigen zu mehr als 50 % belegen.
+(3) Es werden entsendet:
+- a) die im Abs. 2 lit. b angeführten Vertreter von dem jeweils in Betracht kommenden Gemeinderat, wobei die Vertreter der Sitzgemeinde nach dem Grundsatz der Verhältniswahl zu wählen sind;
+- b) der im Abs. 2 lit. c angeführte Vertreter vom betreffenden Eigentümer des Kurmittels. Sind in einem Kurort mehrere Eigentümer ansässig, so ist der Vertreter einvernehmlich zu delegieren; kommt ein Einvernehmen nicht zustande, geht die Delegierungsbefugnis an den zuständigen Gemeinderat über;
+- c) die im Abs. 2 lit. d angeführten Vertreter von der Kurversammlung;
+- d) der im Abs. 2 lit. e angeführte Vertreter vom zuständigen Betriebsrat. Sind in einem Kurbezirk mehrere Kuranstalten und Kureinrichtungen ansässig, ist der Vertreter von den betroffenen Betriebsräten zu delegieren;
+- e) der im Abs. 2 lit. f angeführte Vertreter von der Ärztekammer für Burgenland;
+- f) der (die) im Abs. 2 lit. g angeführte(n) Vertreter vom Hauptverband der Österreichischen Sozialversicherungsträger.
+(4) Für jedes der im Abs. 2 lit. b bis g angeführten Mitglieder der Kurkommission ist von der entsendenden Stelle ein Ersatzmitglied zu bestimmen, das im Verhinderungsfall das Mitglied zu vertreten hat. Der Vorsitzende der Kurkommission ist im Verhinderungsfall von einem Stellvertreter zu vertreten, der von der Kurkommission aus dem Kreise der in Abs. 2 lit. b angeführten Mitglieder mit einfacher Stimmenmehrheit zu wählen ist.
+(5) Die Mitglieder (Ersatzmitglieder) der Kurkommission müssen österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sein, das 21. Lebensjahr vollendet haben und dürfen keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 22 der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, darstellen würden.
 (6) Die entsendende (bestimmende) Stelle kann ein Mitglied (Ersatzmitglied) jederzeit abberufen und durch ein anderes ersetzen. Sie hat dies zu veranlassen, wenn das Mitglied (Ersatzmitglied) die Voraussetzungen des Abs. 5 nicht mehr erfüllt.
 (7) Die Funktionsperiode der Kurkommission hat mit der Amtsperiode der Gemeindevertretung jener Gemeinde übereinzustimmen, in der der Kurfonds seinen Sitz hat.
 (8) Das Hilfsorgan des Kurfonds ist die Kurverwaltung. Die Bediensteten des Kurfonds unterstehen dem Vorsitzenden der Kurkommission.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"LBG12004908","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+
+**§ 18a**
+**Vorsitzender der Kurkommission**
+Der Vorsitzende (Vorsitzende-Stellvertreter) der Kurkommission hat bei Bedarf, mindestens jedoch einmal jährlich, oder auf Verlangen von mehr als der Häfte der Mitglieder unter Beachtung des § 17a Abs. 3 Sitzungen einzuberufen. Er führt den Vorsitz und hat die Belange des Kurfonds nach außen zu vertreten und ist dabei an die Beschlüsse der Kurkommission gebunden.
+
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12004935","since":"1963-12-01"} -->
+<!-- {"label":"§ 19","id":"LBG40010542","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 19**
 **Sinngemäße Anwendung von Bestimmungen des Gemeinderechtes**
-(1) Im übrigen finden auf den Kurfonds hinsichtlich seiner Geschäftsführung und der von der Landesreigerung auszuübenden Aufsicht die in Betracht kommenden Bestimmungen der jeweils geltenden Gemeindeordnung (Statut) mit der Maßgabe sinngemäße Anwendung, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
-(2) Die Aufnahme von Krediten für Zwecke der laufenden Kassengebarung (Kassenkredit) bedarf keiner aufsichtsbehördlichen Genehmigung, insoweit der Kassenkredit 10 von Hundert der laufenden Einnahmen nicht übersteigt und bis zum 31. Oktober, der dem Zeitpunkt der Kreditaufnahme folgt, zurückgezahlt wird. Kassenkredite, die bis zum vorgenannten Zeitpunkt nicht zurückgezahlt sind, sind auf das Ausmaß der ohne Genehmigung zulässigen neuerlichen Inanspruchnahme anzurechnen.
+(1) Im übrigen finden auf den Kurfonds hinsichtlich seiner Geschäftsführung und der von der Landesregierung auszuübenden Aufsicht die in Betracht kommenden Bestimmungen der jeweils geltenden Gemeindeordnung (Statut) mit der Maßgabe sinngemäße Anwendung, daß anstelle der Gemeinde der Kurfonds, anstelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und anstelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
+(2) Die Aufnahme von Krediten für Zwecke der laufenden Kassengebarung (Kassenkredit) bedarf keiner aufsichtsbehördlichen Genehmigung, insoweit der Kassenkredit 10 % der laufenden Einnahmen nicht übersteigt und bis zum 31. Oktober, der dem Zeitpunkt der Kreditaufnahme folgt, zurückgezahlt wird. Kassenkredite, die bis zum vorgenannten Zeitpunkt nicht zurückgezahlt sind, sind auf das Ausmaß der ohne Genehmigung zulässigen neuerlichen Inanspruchnahme anzurechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12004909","since":"1963-12-01"} -->
+<!-- {"label":"§ 20","id":"LBG40010543","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 20**
-**Schutz der Bezeichnung “Kurfonds” und “Kurkommission”**
-Wem die Bezeichnung “Kurfonds” oder “Kurkommission” im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, daß es sich um einen Kurfonds oder eine Kurkommission im Sinne dieses Gesetzes handelt.
+**Verwendung von Bezeichnungen**
+Wem die Bezeichnung “Kurfonds”, “Kurversammlung” oder Kurkommission im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, daß es sich um einen Kurfonds, eine Kurversammlung oder eine Kurkommission im Sinne dieses Gesetzes handelt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12004910","since":"1963-12-01"} -->
+<!-- {"label":"§ 21","id":"LBG40010544","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 21**
 **Kurtaxe**
-(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden zu Gunsten des Landes und der zum Kurbezirk gehörenden Gemeinden von den Kurgästen Kurtaxen eingehoben. Von deren Ertrag fließen 75 von Hundert dem Land und 25 von Hundert den die Kurtaxen einhebenden Gemeinden zu.
+(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen Kurtaxen eingehoben. Von deren Ertrag fließen 70 % dem Kurfonds, 20 % den die Kurtaxen einhebenden Gemeinden und 10 % dem Landesverband “Burgenland Tourismus” (§ 17 des Burgenländischen Tourismusgesetzs 1992, LGBl. Nr. 36) zu.
 (2) Die vereinnahmten Kurtaxen dürfen nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Kurgäste bestimmten Einrichtungen verwendet werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12004911","since":"1963-12-01"} -->
+<!-- {"label":"§ 22","id":"LBG40010545","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 22**
 **Kurgäste: Begriffsbestimmungen**
 (1) Als Kurgäste sind ohne Rücksicht auf ihre Staatsangehörigkeit alle Besucher des Kurbezirkes zu betrachten, die im Kurbezirk verweilen, gleichgültig, ob sie die Kurmittel gebrauchen oder nicht. Diese Besucher sind für sich und ihre Begleitung zur Zahlung der Kurtaxe verpflichtet, doch ist die Kurtaxe nur bis einschließlich der dritten Person desselben Familienverbandes einzuheben. Als demselben Familienverband angehörig gelten: die Ehegattin, die Eltern, Kinder (auch Wahl- und Pflegekinder) und Enkelkinder, die ständig sich im Familienhaushalt befinden.
-(2) Eigentümer (Beisitzer) und Bestandnehmer von im Kurbezirk befindlichen Wohngebäuden sind, sofern sie nicht mehr als 6 Monate ständig im Kurbezirk wohnen, als Kurgäste zu betrachten, haben jedoch für sich und ihre Familienangehörigen (Abs. 1) und eine Hausgehilfin nur die halbe Kurtaxe zu entrichten.
+(2) Eigentümer (Beisitzer) und Mieter von im Kurbezirk befindlichen Wohngebäuden sin, sofern sie nicht mehr als sechs Monate ständig im Kurbezirk wohnen, als Kurgäste zu betrachten, haben jedoch für sich und ihre Familienangehörigen (Abs. 1) nur die halbe Kurtaxe zu entrichten.
 (3) Von ortsfremden Personen, die zwar nicht im Kurbezirk nächtigen, aber zur Benützung der Kurmittel vorübergehend den Kurbezirk aufsuchen, ist die Kurtaxe gleichfalls einzuheben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12004912","since":"1963-12-01"} -->
+<!-- {"label":"§ 23","id":"LBG40010546","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 23**
 **Befreiung von der Entrichtung der Kurtaxe**
 (1) Von der Entrichtung der Kurtaxe sind alle jene Personen befreit, die nachweislich aus beruflichen Gründen im Kurbezirk verweilen und Kurmittel nicht gebrauchen. Familienangehörige der im Kurbezirk dauernd wohnhaften Personen sind, wenn sie im gleichen Haushalt leben, keine Kurmittel gebrauchen und nur zu Besuch weilen, von der Entrichtung der Kurtaxe befreit.
-(2) Kinder unter 6. Jahren sind von der Entrichtung der Kurtaxe frei.
-(3) Der Bürgermeister kann Sozialrentner, wenn sie außer ihrer Sozialrente kein weiteres Einkommen oder Vermögen besitzen, nach Anhörung der Kurkommission von der Entrichtung der Kurtaxe ausnahmsweise ganz oder teilweise befreien.
+(2) Von der Entrichtung der Kurtaxe sind ferner befreit:
+- a) Kinder bis zur Vollendung des 10. Lebensjahres,
+- b) schwertbehinderte Personen mit einem Grad der Behinderung von mindestens 90 %, wenn sie außer ihrer Rente kein weiteres Einkommen beziehen oder Vermögen besitzen und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten;
+- c) Begleitpersonen von Personen gemäß lit. b, wenn vom Arzt die Begleitung aufgrund der Behinderung verordnet wurde und sie selbst keine Kurmittel gebrauchen;
+- d) Blinde, wenn sie außer ihrer Rente kein weiteres Einkommen beziehen oder Vermögen besitzen und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten;
+- e) Begleitpersonen von Blinden, wenn sie selbst keine Kurmittel gebrauchen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12006791","since":"1963-12-01"} -->
+<!-- {"label":"§ 24","id":"LBG40010547","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 24**
 **Ermäßigung der Kurtaxe**
-Für nachstehende Personen können vom Bürgermeister Ermäßigungen der Kurtaxe gewährt werden:
-| a) | Schwerkriegsbeschädigte mit einer Invalidität von über 50 v.H., wenn sie außer der Invalidenrente kein Einkommen haben und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten | 75 v.H. |
-| b) | Begleitpersonen von körperbehinderten Kriegsbeschädigten, wenn vom Arzt die Begleitung verordnet und sie selbst keine Kurmittel gebrauchen | 50 v.H. |
-| c) | Blinde, wenn sie außer ihrer Rente kein weiteres Einkommen oder Vermögen besitzen und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten | 100 v.H. |
-| d) | Begleitpersonen von Blinden, wenn sie selber keine Kurmittel gebrauchen | 100 v.H. |
-| e) | Aerzte, im Kurwesen tätige Aufsichtsorgane der Landesregierung un Schriftleiter in- und ausländischer Tages- und Wochenblätter und einschlägiger Fachzeitschriften | 100 v.H. |
-| f) | Ehegatten von den unter lit. e genannten Personen | 50 v.H. |
-| g) | Dienstnehmer für persönliche Dienstleistungen von Kurgästen (wie Diener, Kraftwagenlenker, Kammerzofen, Sekretäre und Sekretärinnen) bei Nachweis des aufrechten Bestandes eines Dienstverhältnisses | 50 v.H. |
-| h) | Kurgäste, die von der Sozialversicherung eingewiesen werden | 50 v.H. |
-| i) | Kinder und Enkelkinder von Kurgästen vom 6. bis zum 16. Lebensjahr | 50 v.H. |
+Für folgende Personen wird eine Ermäßigung der Kurtaxe im nachstehenden Ausmaß gewährt:
+| a) | Personen, die nach dem Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970, in der Fassung des Gesetzes BGBl. Nr. 111/1993, als begünstigte Behinderte gelten und der Grad der Behinderung 90 % nicht übersteigt, sofern sie außer der Rente kein Einkommen beziehen und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten |
+| 70 % |
+| b) | Personen vom vollendeten 10. bis zum vollendeten 16. Lebensjahr | 50 % |
+| c) | Personen, die von einem Sozialversicherungsträger eingewiesen werden | 25 % |
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010551","since":"1982-10-29","amended_by":"LGBl. Nr. 45/1982"} -->
+<!-- {"label":"§ 25","id":"LBG40010552","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 25**
 **Ausmaß und Berechnung der Kurtaxen**
-(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens einem, höchstens aber 15 Schilling. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
+(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens 15 und höchstens 30 Schilling. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
 (2) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigem Aufenthalt der Ankunfts- und Abreisetag als 1 Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu 3 Monaten berechnet werden.
 
 ## § 26
@@ -340,26 +368,26 @@ Für nachstehende Personen können vom Bürgermeister Ermäßigungen der Kurtaxe
 (4) Die in den Absätzen 1 bis 3 festgesetzten Pflichten der Unterkunftsgeber bestehen nur dann, wenn die Unterkunft entgeltlich gewährt wird.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12004914","since":"1963-12-01"} -->
+<!-- {"label":"§ 27","id":"LBG40010553","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 27**
 **Abführung der Kurtaxe durch die Gemeinden**
-Die Gemeinden haben 75 von Hundert der bei ihnen eingezahlten Kurtaxen jeweils am Monatsende an das Land abzuführen.
+Die Gemeinden haben jeweils am Monatsende 70 % der bei ihnen eingezahlten Kurtaxen an den Kurfonds und 10 % an den Landesverband “Burgenland Tourismus” (§ 17 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36) abzuführen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12004915","since":"1963-12-01"} -->
+<!-- {"label":"§ 28","id":"LBG40010554","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 28**
-**Überwachung der Tätigkeit der Gemeinden und der Kurkommission bei der Einhebung und Verwendung der Kurtaxen**
-(1) Die Überwachung der gesamten Tätigkeit der Gemeinden und der Kurkommission bezüglich der Einhebung und Verwendung der vereinnahmten Kurtaxen obliegt der Landesregierung.
+**Überwachung der Einhebung und Verwendung der Kurtaxen**
+(1) Die Überwachung der gesamten Tätigkeit der Gemeinden und des Kurfonds bezüglich der Einhebung und Verwendung der vereinnahmten Kurtaxen obliegt der Landesregierung.
 (2) Die Landesregierung ist jederzeit berechtigt, in alle Akten, Bücher, Rechnungen und sonstige Zahlungs- bzw. Buchungsbelege Einblick zu nehmen und wahrgenommene Mängel abzustellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG12004916","since":"1963-12-01"} -->
+<!-- {"label":"§ 29","id":"LBG40010555","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 29**
 **Kurordnung**
-Die Landesregierung hat nach Anhörung der Gemeinden, die dem Kurbezirk angehören, und der gesetzlichen Berufsvertretungen für jeden Kurort durch Verordnung eine Kurordnung zu erlassen, in der der Umfang des Kurbezirkesund die Anzahl der Mitglieder der Kurkommission festzusetzen sind sowie die nöheren Bestimmungen über den Aufgabenbereich, die Geschäftsführung und die Vertretung der Kurkommission und über den Kurbetrieb einschließlich der Feststellung der Kursaison, das ist jener Zeitraum des Jahres, in dem vorwiegend Kurgebrauch stattfindet, zu treffen sind.
+Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden und der gesetzlichen Interessensvertretungen für jeden Kurort durch Verordnung eine Kurordnung zu erlassen. Hiebei hat sie insbesondere nähere Regelungen über den Umfang des Kurbezirkes, über den Aufgabenbereich und die Organisation der Organe des Kurfonds, über die Geschäfts-, Wirtschafts- und Haushaltsführung des Kurfonds, über den Kurbetrieb einschließlich der Feststellung der Kursaison sowie über die Einhebung der Kurtaxe und die Verabreichung der Kurmittel zu treffen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG12000539","since":"1963-12-01"} -->
@@ -370,33 +398,40 @@ Die Landesregierung hat nach Anhörung der Gemeinden, die dem Kurbezirk angehör
 (2) Die Zurücknahme der Anerkennung als Kurort bewirkt die Auflösung des Kurfonds, dessen Vermögen in diesem Fall unter Ausschluß der Liquidation auf die Gemeinden, die dem Kurbezirk angehören, im Verhältnis zu übergehen hat, in dem sie mit ihrem Gebiete dem Kurbezirk angehören. Die das Vermögen des Kurfonds übernehmenden Gemeinden haften für die bei der Vermögensübernahme bestehenden Verbindlichkeiten anteilmäßig und beschränkt auf das übernommene Vermögen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG12006792","since":"1963-12-01"} -->
+<!-- {"label":"§ 31","id":"LBG40010557","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-**IV. Kuranstalten und Kureinrichtungen**
+**3. Abschnitt**
+**Kuranstalten und Kureinrichtungen**
 **§ 31**
-**Betriebsbewilligung; Sperre**
-(1) Kuranstalten und Kureinrichtungen, die der Nutzung eines Heilvorkommens dienen, bedürfen für ihre Inbetriebnahme, abgesehen von einer nach anderen Vorschriften erforderlichen behördlichen Genehmigung, der Bewilligung der Landesregierung.
+**Betriebsbewilligung**
+(1) Kuranstalten und Kureinrichtungen, die der Nutzung eines Heilvorkommens dienen, bedürfen für ihre Inbetriebnahme, abgesehen von einer nach anderen Vorschriften erforderlichen behördlichen Genehmigung, der Bewilligung der Landesregierung. Im Bewilligungsverfahren ist eine mündliche Verhandlung an Ort und Stelle durchzuführen und ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkt der sanitären Aufsicht Stellung nimmt. Außerdem ist die zuständige gesetzliche Interessensvertretung der Heilbade- und Kuranstalten und Heilquellenbetriebe zu hören.
 (2) Die Landesregierung hat die Betriebsbewilligung mit Bescheid zu erteilen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Bewilligungsbescheid sind die zur Sicherstellung eines einwandfreien Kurbetriebes nach den Erkenntnissen der medizinischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
-(3) Der Antragsteller hat dem Antrag maßstabgerechte Pläne eines Bausachverständigen sowie Bau- und Betriebsbeschreibungen in zweifacher Ausfertigung anzuschließen, aus denen der beabsichtigte Verwendungszweck der Betriebsräume und bei den für die Behandlung sowie für die Unterbringung oder den Aufenthalt der Kurgäste und des Personals bestimmten Räumen auch die Größe der Bodenfläche und des Lufraumes sowie die Bettenanzahl zu ersehen sind. Im Bewilligungsverfahren ist ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkt der sanitären Aufsicht Stellung nimmt. Außerdem ist die zuständige gesetzliche Interessenvertretung der Heilbad- und Kuranstalten und Heilquellenbetriebe zu hören.
+(3) Der Antragsteller hat dem Antrag maßstabgerechte Pläne eines Bausachverständigen sowie Bau- und Betriebsbeschreibungen in dreifacher Ausfertigung anzuschließen, aus denen der beabsichtigte Verwendungszweck der Betriebsräume und bei den für die Behandlung sowie für die Unterbringung oder den Aufenthalt der Kurgäste und des Personals bestimmten Räumen auch die Größe der Bodenfläche und des Lufraumes sowie die Bettenanzahl und die Austellung der medizinischen Apparate und der technischen Einrichtungen (Abs. 4 lit. d) zu ersehen sind.
 (4) Eine Bewilligung zum Betrieb einer Kuranstalt oder von Kureinrichtungen darf nur erteilt werden, wenn
 - a) ein Heilvorkommen gemäß § 1 Absatz 1 vorhanden ist, für das bereits die Nutzungsbewilligung nach § 6 erteilt oder für das der nach § 13 Absatz 1 erforderliche Nachweis erbracht wurde;
 - b) das Eigentumsrecht oder sonstige Nutzungsrechte des Bewerbers an der für eine Kuranstalt in Aussicht genommenen Betriebsanlage nachgewiesen sind;
 - c) hinsichtlich der für die Unterbringung einer Kuranstalt oder von Kureinrichtungen in Betracht kommenden Gebäude die nach den sonstigen Vorschriften erforderlichen Genehmigungen bereits vorliegen;
 - d) die für den unmittelbaren Betrieb der Kuranstalt oder von Kureinrichtungen erforderlichen medizinischen Apparate und technischen Einrichtungen in zweckdienlicher, den wissenschaftlichen Erkenntnissen entsprechender Art vorhanden sind und die Betriebsanlagen sowie alle medizinischen Apparate und technischen Einrichtungen den Sicherheitsvorschriften entsprechen;
-- e) die Aufsicht über jene Teile des Betriebes, die der Bereitstellung und Verabreichung der Heilvorkommen dienen, durch einen vom Bewilligungswerber selbst zu bestimmenden geeigneten Arzt, der nach den Vorschriften des Ärztegesetzes, BGBl. Nr. 92/1949, zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und die erforderlichen Kenntnisse in der Balneotherapie besitzt, gewährleistet wird;
-- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen der §§ 5 und 6 der Gewerbeordnung vorliegen und er die nötige Verläßlichkeit besitzt;
-- g) eine einwandfreie und ausreichende Trinkwasserversorgung sowie die Beseitigung fester und flüssiger Abfallstoffe gesichert ist;
+- e) die Aufsicht über jene Teile des Betriebes, die der Bereitstellung und Verabreichung der Heilvorkommen dienen, durch einen vom Bewilligungswerber selbst zu bestimmenden geeigneten Arzt, der nach den Vorschriften des Ärztegesetzes, BGBl. Nr. 373/1984, in der Fassung der Kundmachung BGBl. Nr. 851/1992, zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und die erforderlichen Kenntnisse in der Balneotherapie besitzt, gewährleistet wird;
+- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen des § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der Fassung des Bundesgesetzes BGBl. Nr. 29/1993, vorliegen und er die nötige Verläßlichkeit besitzt;
+- g) eine einwandfreie und ausreichende Trinkwasserversorgung und Abwasserentsorgung sowie die Beseitigung und Entsorgung fester und flüssiger Abfallstoffe nach den Grundsätzen des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993, gesichert ist;
 - h) das Vorhandensein eines fachlich geeigneten Bade- bzw. Pflegepersonals nachgewiesen wird.
-(5) Die Landesregierung hat die Sperre von Kuranstalten oder Kureinrichtungen zu verfügen, wenn die Kuranstalt oder Kureinrichtun ohne die in den Absätzen 2 oder 7 vorgeschriebene Bewilligung betrieben wird; sie kann die Sperre von Kuranstalten oder Kureinrichtungen verfügen, wenn die Betriebsbedingungen oder Auflagen des Bewilligungsbescheides nicht erfüllt sind, dieser Mißstand nicht in einer für den Kurbetrieb angemessenen Frist behoben werden kann und dadurch der gesicherte Betrieb der Kuranstalt oder Kureinrichtung nicht mehr gewährleistet ist. Vor einer solchen Maßnahme ist die zuständige gesetzliche Interessenvertretung zu hören.
-(6) Die Sperre ist auf Antrag aufzuheben, sofern der Mangel behoben wurde.
-(7) Wesentliche räumliche Änderungen von Kuranstalten oder Kureinrichtungen sind der Landesregierung anzuzeigen; sofern sie die Heilbehandlung maßgeblich beeinflussen, bedürfen sie der Bewilligung der Landesregierung. Für die Erteilung der Bewilligung der Landesregierung gelten die gleichen Voraussetzungen, die für die Erteilung einer Betriebsbewilligung gelten.
+(5) Wesentliche räumliche Änderungen von Kuranstalten oder Kureinrichtungen sind der Landesregierung anzuzeigen; sofern sie die Heilbehandlung maßgeblich beeinflussen, bedürfen sie der Bewilligung der Landesregierung. Für die Erteilung der Bewilligung der Landesregierung gelten die gleichen Voraussetzungen, die für die Erteilung einer Betriebsbewilligung gelten.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"LBG12004917","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+
+**§ 31a**
+**Sperre**
+(1) Die Landesregierung hat die Sperre von Kuranstalten oder Kureinrichtungen zu verfügen, wenn diese ohne die im § 31 Abs. 1 oder 5 vorgeschriebene Bewilligung oder entgegen den Bestimmungen des § 32 betrieben werden; sie kann die Sperre von Kuranstalten oder Kureinrichtungen verfügen, wenn die Betreibsbedingungen oder Auflagen des Bewilligungsbescheides nicht erfüllt sind oder die Bestimmungen der Anstaltsordnung (§ 33) nicht eingehalten werden. In letzteren Fällen ist dem Rechtsträger vor Verhängung der Sperre eine für den Kurbetrieb angemessene Frist zur Behebung der Mängel unter Androhung der Sperre einzuräumen. Vor einer solchen Maßnahme ist die zuständige gesetzliche Interessensvertretung zu hören.
+(2) Die Sperre ist auf Antrag aufzuheben, soferne der Mangel behoben wurde.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG12004918","since":"1963-12-01"} -->
+<!-- {"label":"§ 32","id":"LBG40010558","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 32**
 **Verpachtung und sonstiger Rechtsübergang**
-(1) Die Verpachtung oder der Übergang einer Kuranstalt oder Kureinrichtung auf einen anderen Rechtsträger ist der Landesregierung anzuzeigen. Die Landesregierung hat zu prüfen, ob die Voraussetzungen nach § 31 Absatz 4 lit. f gegeben sind, wobei die zuständige gesetzliche Interessentenvertretung zu hören ist.
+(1) Die Verpachtung oder der Übergang einer Kuranstalt oder Kureinrichtung auf einen anderen Rechtsträger ist der Landesregierung anzuzeigen. Die Landesregierung hat zu prüfen, ob die Voraussetzungen nach § 31 Absatz 4 lit. f gegeben sind, wobei die zuständige gesetzliche Interessensvertretung zu hören ist.
 (2) Falls die Kuranstalt oder Kureinrichtung nach dem Tode des Berechtigten für Rechnung der Witwe auf die Dauer des Witwenstandes weitergeführt wird und die Witwe nicht den Voraussetzungen des § 31 Absatz 4 lit. f entspricht, so hat sie oder, falls sie nicht eigenberechtigt ist, ihr gesetzlicher Vertreter, für die Zeit, während der sie diese Voraussetzungen nicht erfüllt, einen im Sinne des § 31 Absatz 4 lit. f geeigneten Stellvertreter zu bestellen. Falls die Kuranstalt oder Kureinrichtung nach dem Tode des Berechtigten für Rechnung eines minderjährigen erbberechtigten Deszendenten weitergeführt wird, hat der gesetzliche Vertreter bis zur Erreichung der Großjährigkeit des Deszendenten einen im Sinne des § 31 Absatz 4 lit. f geeigneten Stellvertreter zu bestellen. Wenn der Berechtigte sowohl eine Witwe als auch erbberechtigte minderjährige Deszendenten hinterläßt, so haben die Witwe und die gesetzlichen Vertreter der minderjährigen Deszendenten den Stellvertreter gemeinschaftlich zu bestellen.
 (3) Sind bezüglich eines Pächters oder eines anderen Rechtsträgers (Absatz 1) die Voraussetzungen gemäß § 31 Absatz 4 lit. f nicht gegeben, oder wird in den Fällen des Absatzes 2 ein geeigneter Stellvertreter binnen einer Frist von 3 Monaten, gerechnet vom Tode des Berechtigten, nicht bestellt, so hat die Landesregierung den Betrieb zu untersagen oder, falls dies im öffentlichen Interesse nicht angängig ist, auf Kosten und Gefahr des Rechtsträgers einen geeigneten Stellvertreter zu bestellen.
 
@@ -415,12 +450,12 @@ Die Landesregierung hat nach Anhörung der Gemeinden, die dem Kurbezirk angehör
 (3) Die Anstaltsordnung und ihre Änderung bedürfen der Genehmigung der Landesregierung. Die Genehmigung ist zu versagen, wenn die Anstaltsordnung den Bestimmungen dieses Gesetzes oder des Betriebsbewilligungsbescheides (§ 31 Abs. 2) widerspricht oder einen ordnungsgemäßen Kurbetrieb nicht gewährleistet. Andernfalls ist die Genehmigung zu erteilen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG12004919","since":"1963-12-01"} -->
+<!-- {"label":"§ 34","id":"LBG40010560","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 34**
 **Verschwiegenheitspflicht**
 (1) Alle in einer Kuranstalt oder Kureinrichtung beschäftigten Personen sind zur Verschwiegenheit über alle Umstände, die ihnen in Ausübung ihrer Tätigkeit oder mit Beziehung auf ihre Tätigkeit über die Krankheit von Kurgästen und über deren persönliche, wirtschaftliche und sonstige Verhältnisse bekannt geworden sind, verpflichtet. Die Verschwiegenheitspflicht ist zeitlich unbeschränkt und endet auch nicht mit dem Ende der Beschäftigung oder der Tätigkeit in der Kuranstalt oder Kureinrichtung.
-(2) Die Verschwiegenheitspflicht besteht nicht, soweit die Offenbarung des Geheimnisses durch Gesetz geboten ist oder soweit die öffentlichen Interessen an der Offenbarung des Geheimnisses, insbesondere die Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege die privaten Interessen an der Geheimhaltung überwiegen. Über das Nichtbestehen der Verschwiegenheitspflich entscheidet die Bezirksverwaltungsbehörde.
+(2) Die Verschwiegenheitspflicht besteht nicht, soweit die Offenbarung des Geheimnisses durch Gesetz geboten ist oder soweit die öffentlichen Interessen an der Offenbarung des Geheimnisses, insbesondere die Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege die privaten Interessen an der Geheimhaltung überwiegen.
 (3) Für Personen, für die nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine weitergehende Verschwiegenheitspflicht besteht, bleiben die diesbezüglichen Vorschriften unberührt.
 
 ## § 35
@@ -431,29 +466,35 @@ Die Landesregierung hat nach Anhörung der Gemeinden, die dem Kurbezirk angehör
 Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinrichtung ist die Bestimmung des § 11 sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG12006794","since":"1963-12-01"} -->
+<!-- {"label":"§ 36","id":"LBG40010562","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-**V. Enteignung**
+**4. Abschnitt**
+**Besondere Bestimmungen**
 **§ 36**
-(1) Die Landesregierung kann Grundstücke, auf denen eine Heilquelle oder ein Heilpeloid vorhanden ist, samt denm zu ihrer Erschließung und Verwertung notwendigen Grundstücke auf Antrag zu Gunsten des Landes, einer Gemeinde oder einer sonstigen öffentlich-rechtlichen Körperschaft enteignen, wenn die Heilquelle oder das Heilpeloid nicht oder offensichtlich unzureichend ausgenützt und auch nicht binnen zwei Jahren nach entsprechender Aufforderung durch die Landesregierung mit einer zureichenden Ausnützung begonnen wird, ihre Ausnützung aber wirtschaftlich möglich und mit Rücksicht auf die Förderung der Volksgesundheit oder die zu gewärtigende Entwicklung eines Landesteiles im öffentlichen Interesse gelegen ist. Ebenso ist eine Enteignung zu Gunsten anderer juristischer oder physischer Personen zulässig, wenn diese bereits mit der Pflege und Verwertung eines Heilvorkommens erfolgreich befaßt waren.
+**Enteignung**
+(1) Die Landesregierung kann Grundstücke, auf denen eine Heilquelle oder ein Heilpeloid vorhanden ist, samt den zu ihrer Erschließung und Verwertung notwendigen Grundstücken auf Antrag zu Gunsten des Landes, einer Gemeinde oder einer sonstigen öffentlich-rechtlichen Körperschaft enteignen, wenn die Heilquelle oder das Heilpeloid nicht oder offensichtlich unzureichend ausgenützt und auch nicht binnen zwei Jahren nach entsprechender Aufforderung durch die Landesregierung mit einer zureichenden Ausnützung begonnen wird, ihre Ausnützung aber wirtschaftlich möglich und mit Rücksicht auf die Förderung der Volksgesundheit oder die zu gewärtigende Entwicklung eines Landesteiles im öffentlichen Interesse gelegen ist. Ebenso ist eine Enteignung zu Gunsten anderer juristischer oder physischer Personen zulässig, wenn diese bereits mit der Pflege und Verwertung eines Heilvorkommens erfolgreich befaßt waren.
 (2) Grundstücke, die Zwecken dienen, für die auch nach bundesgesetzlicher Regelung ein Enteignungsrecht besteht, können nur enteignet werden, wenn das zur Vollziehung jenes Bundesgesetzes zuständige Bundesministerium mitgeteilt hat, daß von jenem Enteignungsrecht kein Gebrauch gemacht wird.
 (3) Eine Enteignung ist nur zulässig, wenn und insoweit das im Absatz 1 bezeichnete Ziel auf eine andere Art in angemessener Frist nicht erreicht werden kann.
-(4) Auf die Durchführung der Enteignung hat das Eisenbahnenteignungsgesetz 1954, BGBl. Nr. 71, mit nachstehenden Abweichungen sinngemäß Anwendung zu finden:
+(4) Auf die Durchführung der Enteignung hat das Eisenbahnenteignungsgesetz, BGBl. Nr. 71/1954, in der Fassung der Bundesgesetze BGBl. Nr. 20/1970 und 137/1975, mit nachstehenden Abweichungen sinngemäß Anwendung zu finden:
 - a) zur Entscheidung über die Enteignung ist die Landesregierung zuständig;
-- b) im Enteignungsbescheid hat gleichzeitig die Bestimmung über die Höhe der Entschädigung zu enthalten, die auf Grund der Schätzung beeideter Sachverständiger zu ermitteln ist;
+- b) im Enteignungsbescheid ist auch die Höhe der Entschädigung festzusetzen, die aufgrund der Schätzung beeideter Sachverständiger zu ermitteln ist;
 - c) jedem der beiden Teile steht es frei, wenn er sich durch die Entscheidung über die Bemessung der Entschädigungssumme benachteiligt erachtet, innerhalb eines Jahres nach der Entscheidung der Landesregierung die Feststellung des Entschädigungsbetrages bei jenem Bezirksgericht zu verlangen, in dessen Sprengel sich der zu enteignende Gegenstand befindet. Mit der Geltendmachung des Anspruches bei Gericht tritt die Entscheidung der Landesregierung hinsichtlich des Anspruches über die Höhe der Enteignungsentschädigung außer Kraft. Ein bei Gericht eingebrachter Antrag kann nur mehr mit Zustimmung des Antragsgegners zurückgezogen werden. In diesem Falle haben, soferne keine andere Vereinbarung getroffen wurde, die im Bescheid der Landesregierung enthaltenen Entschädigungsbeträge als vereinbart zu gelten;
 - d) wenn sich die Enteignung auf Anlagen bezieht, deren Betrieb die Durchführung eines bundesgesetzlich geregelten Verfahrens voraussetzt, ist die für die Durchführung dieses Verfahrens zuständige Behörde zu hören;
 - e) die Entschädigung für enteignete Grundstücke hat in erster Linie durch ein entsprechendes Ersatzgrundstück zu erfolgen. Auf Verlangen des Eigentümers ist das ganze Grundstück abzulösen, wenn der nach einer Enteignung verbleibende Rest nicht mehr zweckentsprechend zu nutzen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG12004920","since":"1963-12-01"} -->
+<!-- {"label":"§ 37","id":"LBG40010563","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-**VI. Schlußbestimmungen**
 **§ 37**
 **Strafbestimmungen**
-(1) Zuwiderhandlung gegen die im § 6 Abs. 5, § 7 Abs. 2 und 3, § 10 Abs. 7, § 14 Abs. 2 und § 20 aufgestellten Verbote oder die im § 8 Abs. 1, 2 und 4, § 9 Abs. 4, § 10 Abs. 5, § 14 Abs. 1, § 15, § 31 Abs. 7 und § 32 Abs. 1 und 2 aufgestellten Gebote, der Vertrieb der Produkte von Heilvorkommen (§ 10) oder der Betrieb einer Kuranstalt oder Kureinrichtung (§ 31) ohne Bewilligung sowie Verletzungen der Verschwiegenheitspflicht (§ 34) sind als Verwaltungsübertretungen mit Geld bis zu § 30.000,- oder Arrest bis zu vier Wochen zu bestrafen.
-(2) Produkte, die entgegen den Bestimmungen dieses Gesetzes vertrieben oder versendet werden, und Werbematerial, das den Bestimmungen dieses Gesetzes nicht entspricht, sind für verfallen zu erklären.
-(3) Geldstrafen und der Erlös verfallener Gegenstände aus in einem Kurort begangenen Verwaltungsübertretungen (Abs. 1) haben dem in Betracht kommenden Kurfonds zuzufließen.
+(1) Eine Verwaltungsübertretung begeht, wer
+- a) den Bestimmungen der §§ 6 Abs. 5 und 6, 7 Abs. 2 und 3, 8 Abs. 1, 2 und 4, 9 Abs. 4, 14, 15, 20 und 32 Abs. 1 und 2 zuwiderhandelt, oder
+- b) Produkte von Heilvorkommen entgegen den Bestimmungen des § 10 vertreibt bzw. versendet oder
+- c) eine Kuranstalt oder Kureinrichtung ohne Bewilligung entgegen den Bestimmungen des § 31 betreibt, oder
+- d) die Bestimmungen der Verschwiegenheitspflicht gemäß § 34 verletzt.
+(2) Übertretungen nach Abs. 1 sind mit Geldstrafe bis zu S 30.000,-, im Falle der Uneinbringlichkeit der Geldstrafe mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
+(3) Produkte, die entgegen den Bestimmungen dieses Gesetzes vertriebenoder versendet werden, und Werbematerial, das den Bestimmungen dieses Gesetzes nicht entspricht, sind für verfallen zu erklären.
+(4) Geldstrafen und der Erlös verfallener Gegenstände aus in einem Kurort begangenen Verwaltungsübertretungen (Abs. 1) haben dem in Betracht kommenden Kurfonds zuzufließen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG12000541","since":"1963-12-01"} -->
@@ -486,25 +527,41 @@ durchführen zu lassen.
 Durch die Bestimmungen dieses Gesetzes werden die Vorschriften des Allgemeinen Sozialversicherungsgesetzes (ASVG), soweit sie in diesen Bestimmungen enthalten sind, die sich auf die Kuranstalten im Sinne dieses Gesetzes beziehen, nicht berührt.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"LBG12004921","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
+<!-- {"label":"§ 40a","id":"LBG40010565","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **§ 40a**
 **Eigener Wirkungsbereich der Gemeinde**
 Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches:
 - a) Stellung eines Antrages auf Anerkennung als Kurort (§ 12 Abs. 3);
 - b) Abgabe von Stellungnahmen der Gemeinde im Zuge der Festsetzung des Kurbezirkes (§ 16 Abs. 1) und der Erlassung der Kurordnung (§ 29);
-- c) Entsendung von Mitgliedern und Ersatzmitgliedern in die Kurkommission durch den Gemeinderat sowie Abberufung dieser Mitglieder und Ersatzmitglieder (§ 18 Abs. 1 lit. a in Verbindung mit Abs. 3 lit. a, § 18 Abs. 1 lit. b in Verbindung mit Abs. 3 lit. b, letzter Halbsatz, § 18 Abs. 6);
+- c) Entsendung von Mitgliedern und Ersatzmitgliedern in die Kurkommission durch den Gemeinderat sowie Abberufung dieser Mitglieder und Ersatzmitglieder (§ 18 Abs. 2 lit. b in Verbindung mit Abs. 3 lit. a, § 18 Abs. 2 lit. c in Verbindung mit Abs. 3 lit. b, letzter Halbsatz, § 18 Abs. 6);
 - d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1) und damit im Zusammenhang die Einbringung eines Antrages auf Feststellung des Entschädigungsbetrages durch das zuständige Bezirksgericht (§ 36 Abs. 4 lit. c).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG12004922","since":"1963-12-01"} -->
+<!-- {"label":"§ 41","id":"LBG40010566","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-**§ 41**
+**5. Abschnitt**
 **Schlußbestimmungen**
+**§ 41**
+**Inkrafttreten**
 (1) Dieses Gesetz tritt mit Beginn des dritten auf seine Kundmachung folgenden Kalendermonates in Kraft.
 (2) Gleichzeitig werden die bisher im Burgenlande geltenden gesetzlichen Bestimmungen über natürliche Heilvorkommen und Kurorte aufgehoben.
 (3) Wo in geltenden landesgesetzlichen Vorschriften auf die Bestimmungen der im Absatz 2 angeführten Gesetze Bezug genommen ist, hat diese Bezugnahme als auf die entsprechenden Bestimmungen des vorliegenden Gesetzes abgeändert zu gelten.
 (4) Mit der Vollziehung dieses Gesetzes ist die Landesregierung betraut. Durchführungsverordnungen zu dem vorliegenden Gesetz können bereits vom Tage seiner Kundmachung an erlassen werden; sie treten frühestens mit dem Geltungsbeginn des Gesetzes in Kraft. Die Kurordnungen für die bestehenden Kurorte sind längstens binnen drei Monaten nach dem Inkrafttreten dieses Gesetzes zu erlassen.
+
+## § 42
+<!-- {"label":"§ 42","id":"LBG12004923","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+
+**§ 42**
+**Verweis auf landesgesetzliche Rechtsvorschriften**
+Soweit in diesem Gesetz auf andere landesgesetzliche Vorschriften verwiesen wird, sind diese inihrer jeweils geltenden Fassung anzuwenden.
+
+## § 43
+<!-- {"label":"§ 43","id":"LBG12004924","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+
+**§ 43**
+**Personenbezogene Ausdrücke**
+Wenn Funktionen nach diesem Gesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40010579","since":"1994-01-01","amended_by":"LGBl. Nr. 14/1993"} -->
@@ -512,98 +569,107 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 **Artikel II**
 Dieses Gesetz tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40010568","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
+## Art. 3
+<!-- {"label":"Art. 3","id":"LBG12004926","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-Anhang I
-(Zu § 3 Z. 2)
-Als Voraussetzung zur Anerkennung als Heilquelle muß das Quellwasser im Sinne des § 3 Z. 2 folgende spezifische Beschaffenheit bzw. Inhaltsstoffe in folgenden Mindestmengen aufweisen:
-- a) einen Mindestgehalt von 1 Gramm gelöster Stoffe im Kilogramm des Wassers oder
-- b) eine gleichbleibende Temperatur von mindestens 20 Grad C am Quellenaustritt oder
+**Artikel III**
+**Schluß- und Übergangsbestimmungen**
+(1) Dieses Gesetz tritt mit dem auf seine Verlautbarung folgenden Monatsersten in Kraft.
+(2) Die Landesregierung hat innerhalb eines Monats nach Inkrafttreten dieses Gesetzes die Verordnung über die Errichtung von örtlichen Tourismusverbänden, LGBl. Nr. 70/1992, dem Art. I Z 1 dieses Gesetzes anzupassen.
+(3) In den in Art. I Z 1 genannten Gemeinden hat der örtliche Tourismusverband mit seinen Organen die ihm durch das Burgenländische Tourismusgesetz 1992, LGBl. Nr. 36, übertragenen Aufgaben bis zur Kostituierung der in Art. II Z 7 genannten neuen Organe weiterzuführen.
+(4) Die Einberufung zur konstituierenden Sitzung der Kurversammlung gemäß § 17a Abs. 3 erster Satz des Burgenländischen Heivorkommen- und Kurortegesetzes 1963 in der Fassung dieses Gesetzes hat binnen vier Wochen nach Inkrafttreten dieses Gesetzes zu erfolgen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40010567","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+
+**Anhang I**
+**(Zu § 3 Z 2)**
+Als Voraussetzung zur Anerkennung als Heilquelle muß das Quellwasser im Sinne des § 3 Z 2 folgende spezifische Beschaffenheit bzw. Inhaltsstoffe in folgenden Mindestmengen aufweisen:
+- a) einen Mindestgehalt von 1 Gramm gelöster fester Stoffe im Kilogramm des Wassers oder
+- b) eine gleichbleibende Temperatur von mindestens 20 ºC am Quellenaustritt oder
 - c) einen Mindestgehalt an natürlichem, freiem Kohlendioxyd am Quellenaustritt von 250 mg für Trinkkuren bzw. 1000 mg für Badekuren im Kilogramm des Quellwassers oder
 - d) unabhängig von der Gesamtmineralisierung einen Mindestgehalt an einem der folgend angeführten pharmakologisch wirksamen Inhaltsstoffe:
 Eisenquellen Eisen 10 mg/kg
 Jodquellen Jod 1 mg/kg
 Schwefelquellen titrierbaren Schwefel 1 mg/kg
 Radonwässer:
-für Trinkkuren 100.10 - 9 Curie-Radiumemanation/kg
-für Badekuren 10.10 - 9 Curie-Radiumemanation/kg
+für Trinkkuren: Radon (Rn) entsprechend 3700 Bequerel (Bq)/kg
+für Badekuren: Radon (Rn) entsprechend 370 Bequerel (Bq)/kg.
 Falls weitere Inhaltsstoffe auf Grund wissenschaftlicher Erkenntnisse als pharmakologisch wirksam anzusehen sind, ist erforderlich, daß sie in der für die beabsichtigte Heilwirkung notwendigen Mindestmenge im Quellwasser enthalten sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG12004936","since":"1963-12-01"} -->
+<!-- {"label":"Anl. 2","id":"LBG40010569","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **Anhang II**
 **(Zu § 7)**
 Die für die Heilwirkung maßgebenden Merkmale eines Heilvorkommens sind im Sinne des § 7 Absatz 1 wie folgt zu bezeichnen:
 - a) Quellen mit mindestens 1 Gramm gelöster fester Stoffe je kg des Wassers sind durch die Ionen, die mit mindestens 20 Millivalprozent vertreten sind, zu bezeichnen. Hiebei sind zuerst die Kationen und dann die Anionen in der Reihenfolge fallenden Gehaltes anzuführen.
-- b) Quellen mit einer konstanten Mindestaustrittstemperatur von 20ºC sind als Thermen zu bezeichnen.
+- b) Quellen mit einer konstanten Mindestaustrittstemperatur von 20 ºC sind als Thermen zu bezeichnen.
 - c) Quellen mit pharmakologisch wirkungsvollen Stoffen (Anhang I lit. d) sind unabhängig von der Gesamtkonzentration mit dem Namen des betreffenden Inhaltsstoffes zu bezeichnen. Radonwässer mit den Voraussetzungen nach Anhang I lit. d können auch als radioaktive Wässer bezeichnet werden.
 - d) Quellen mit dem Mindestgehalt an freiem Kohlendioxyd gemäß Anhang I lit. c sind als Trinksäuerlinge bzw. Säuerlinge zu bezeichnen.
-- e) Kochsalzwässer, die mindestens je 240 Millival/kg Natrium- und Chlorionen enthalten, sind als Solequellen oder Solen zu bezeichnen.
+- e) Kochsalzwässer, die mindestens je 240 Millival Natrium- bzw. Chlorid-Ionen (mindestens 5,5 g Natrium- und 8,5 g Chlorid-Ionen) je Kilogramm des Wassers enthalten, können als Solquellen oder Solen bezeichnet werden.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG12004937","since":"1963-12-01"} -->
+<!-- {"label":"Anl. 3","id":"LBG40010570","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **Anhang III**
 **(Zu § 8)**
 Eine Große Heilwasseranalyse muß folgende Angaben umfassen:
 - a) Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum,
 - b) physikalische und physikalisch-chemische Untersuchung:
-Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, pH-Wert, elektrometrisch an der Quelle bestimmt, elektrolytische Leitfähigkeit bei Quelltemperatur sowie bei 20 ºC, Dichte bei 20ºC, Trockenrückstand bei 105 ºC und 180 Grad, radioaktive Spurenstoffe Uran, Radium und Radon, Menge der gelösten sowie der frei aufsteigenden Quellgase, spektral-analytische Untersuchung auf Spurenelemente;
+Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, pH-Wert, elektrometrisch an der Quelle bestimmt, elektrolytische Leitfähigkeit bei Quelltemperatur sowie bei 20 ºC, Dichte bei 20 ºC, Trockenrückstand bei 105 ºC und 180 ºC, radioaktive Spurenstoffe Uran, Radium und Radon, Menge der gelösten sowie der frei aufsteigenden Quellgase, spektral-analytische Untersuchung auf Spurenelemente;
 - c) chemische Untersuchung: Ionen in mg/kg, mval/kg und mval%;
-nichtdissoziierte Bestandteile in mg/kg und mm01/kg; gelöste Gase in mg/kg und cm3/kg bezogen auf 0 ºC und 760 mmHg;
-Summenbildung in den genannten Stoffgruppen; frei aufsteigende Quellgase in % der Gesamtmenge; Kaliumpermanganatverbrauch;
-Charakteristik des Quellwassers; Menge und Zusammensetzung der frei aufsteigenden Quellgase;
+nichtdissoziierte Bestandteile in mg/kg und mmol/kg; gelöste Gase in mg/kg und cm3/kg bezogen auf 0 ºC und 101,33 kPa (760 mmHg); Summenbildung in den genannten Stoffgruppen; frei aufsteigende Quellgase in % der Gesamtmenge;
+Kaliumpermanganatverbrauch; Charakteristik des Quellwassers;
+Menge und Zusammensetzung der frei aufsteigenden Quellgase;
 - d) Gehalt der wertbestimmenden balneotherapeutisch maßgebenden Inhaltsstoffe am Orte des Gebrauches (badefertig gefüllte Wanne, Trinkauslaß, Inhalationsnebel) auch bei flüchtigen oder leicht veränderlichen Stoffen;
 - e) biologische Untersuchung (die am Heilwasserursprung in natürlicher Biozönose lebenden Mikroorganismen);
 - f) hygienisch-bakteriologische Untersuchung;
 - g) Bewertung des Analysenbefundes und Diskussion etwaiger, seit der vorausgegangenen Analyse eingetretener Veränderungen des Quellwassers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40010573","since":"1989-09-07","amended_by":"LGBl. Nr. 48/1989"} -->
+<!-- {"label":"Anl. 4","id":"LBG40010571","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-Anhang IV
-(Zu § 8)
+**Anhang IV**
+**(Zu § 8)**
 Eine Kleine Heilwasseranalyse muß folgende Angaben umfassen:
 - a) Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum;
 - b) physikalische und physikalisch-chemische Untersuchung:
-Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, Dichte bei 20 Grad C, elektrolytische Leitfähigkeit bei 20 Grad C, Trockenrückstand bei 180 Grad C, pH-Wert elektrometrisch an der Quelle bestimmt, radioaktive Spurenstoffe Radium und Radon, Menge der frei aufsteigenden Quellgase, Untersuchung auf Spurenstoffen (insbesondere schädliche);
-- c) chemische Untersuchung; mindestens die Ionen: Kalium, Natrium, Ammonium, Calcium, Magnesium, Eisen, Mangan, Nitrit, Nitrat, Chlorid, Sulfat und Hydrogencarbonat, gegebenenfalls sonstige, die Quelle charakterisierende Bestandteile wie Jod, Hydrogensulfid in mg/kg, mval/kg und mval%; von nichtdissoziierten Bestandteilen meta-Kiesel-säure in mg/kg und mmol/kg; von Quellgasen freies Kohlen-dioxyd und, falls charakterisierend, Schwefelwasserstoff in mg/kg, mmol/kg und ml/kg bezogen auf 0 Grad C und 760 mmHg;
-Summenbildung in den genannten Stoffgruppen, Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z.B. Nutzung zu Kohlensäure-Gasbädern);
-Kaliumpermanganatverbrauch; Charakteristik des Quellwassers;
+Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, Dichte bei 20 ºC, elektrolytische Leitfähigkeit bei 20 ºC, Trockenrückstand bei 180 ºC, pH-Wert elektrometrisch an der Quelle bestimmt, radioaktive Spurenstoffe Radium und Radon, Menge der frei aufsteigenden Quellgase, Untersuchung auf Spurenstoffe (insbesondere schädliche);
+- c) chemische Untersuchung; mindestens die Ionen: Kalium, Natrium, Ammonium, Calcium, Magnesium, Eisen, Mangan, Nitrit, Nitrat, Chlorid, Sulfat und Hydrogencarbonat, gegebenenfalls sonstige, die Quelle charakterisierende Bestandteile wie Jod, Hydrogensulfid in mg/kg, mval/kg und mval%; von nichtdissoziierten Bestandteilen meta-Kiesel-säure in mg/kg und mmol/kg; von Quellgasen freies Kohlen-dioxyd und, falls charakterisierend, Schwefelwasserstoff in mg/kg, mmol/kg und ml/kg bezogen auf 0 ºC und 101,33 kPa (760 mmHg); Summenbildung in den genannten Stoffgruppen, Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z. B. Nutzung zu Kohlensäure-Gasbädern); Ammoniak, Nitrate und Nitrite qualitativ; Kaliumpermanganatverbrauch;
+Charakteristik des Quellwassers;
 - d) Gehalt an wertbestimmenden, balneotherapeutisch maßgebenden Inhaltsstoffen am Ort des Gebrauches (badefertig gefüllte Wanne, Trinkauslaß, Inhalationsnebel) auch bei flüchtigen oder leicht veränderlichen Stoffen;
 - e) hygienisch-bakteriologische Untersuchung;
 - f) Bewertung des Analysenbefundes und Diskussion etwaiger seit der letzten vorausgegangenen Analyse eingetretener Veränderungen des Quellwassers.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"LBG40010577","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
+<!-- {"label":"Anl. 5","id":"LBG40010576","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
-Anhang V
-(Zu § 8)
+**Anhang V**
+**(Zu § 8)**
 Eine Kontrollanalyse muß folgende Angaben umfassen:
 - a) Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum;
 - b) physikalische und physikalisch-chemische Untersuchung:
-Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, elektrolytische Leitfähigkeit bei 20° C, Trockenrückstand bei 180°C, pH-Wert eletrometrisch an der Quelle bestimmt, Radon falls für die Quelle charakterisierend, Menge der frei aufsteigenden Quellgase, falls therapeutisch genutzt;
-- c) Chemische Untersuchung: Quantitative Bestimmung der Ionen Calcium, Magnesium, Eisen, Chlorid, Sulfat und Hydrogencarbonat, Berechnung von Natrium + Kalium als Natrium aus der Anionen- und Kationendifferenz, ferner charakterisierender Bestandteil wie Jod in mg/kg, Mval/kg und Mval% sowie des titrierbaren Schwefels in mg/kg; freies Kohlendioxyd in mg/kg, mmol/kg und ml/kg bezogen auf 0°C und 760 mm Hg; Mengenmessung und Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z.B. Nutzung zu Kohlensäuregas-Bädern);
+Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, elektrolytische Leitfähigkeit bei 20° C, Trockenrückstand bei 180°C, pH-Wert elektrometrisch an der Quelle bestimmt, Radon falls für die Quelle charakterisierend, Menge der frei aufsteigenden Quellgase, falls therapeutisch genutzt;
+- c) Chemische Untersuchung: Quantitative Bestimmung der Ionen Calcium, Magnesium, Eisen, Chlorid, Sulfat und Hydrogencarbonat, Berechnung von Natrium + Kalium als Natrium aus der Anionen- und Kationendifferenz, ferner charakterisierender Bestandteil wie Jod in mg/kg, Mval/kg und Mval% sowie des titrierbaren Schwefels in mg/kg; freies Kohlendioxyd in mg/kg, mmol/kg und ml/kg bezogen auf 0°C und 101,33 kPa (760 mm Hg); Mengenmessung und Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z. B. Nutzung zu Kohlensäuregas-Bädern);
 Ammoniak, Nitrate und Nitrite qualitativ, Kaliumpermanganatverbrauch; Charakteristik des Quellwassers;
 - d) Gehalt an wertbestimmenden, belneotherapeutsich maßgebenden Inhaltsstoffen am Ort des Gebrauches (badefertig gefüllte Wanne, Trinkauslaß, Inhalationsnebel) auch bei flüchtigen oder leicht veränderlichen Stofen;
 - e) Hygienisch-bakteriologische Untersuchung;
 - f) Bewergung der Analysenbefunde und Diskussion etwaiger, seit der letzten vorausgegangenen Analyse eingetretener Veränderungen des Quellwassers.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"LBG12004939","since":"1963-12-01"} -->
+<!-- {"label":"Anl. 6","id":"LBG40010574","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
 
 **Anhang VI**
 **(Zu § 8)**
 Eine Peloid-Vollanalyse hat folgende Angaben zu umfassen:
 - a) kurze Anführung der bisher von dem betreffenden Lager durchgeführten Untersuchungen;
-- b) Beschreibung der Mächtigkeit des Lagers sowie makroskopische Beschreibung des Peloids: Farbe, Konsistenz, Homogenität, Geruch, gröbere Bestandteile, Zersetzungsgrad;
+- b) Beschreibung der Mächtigkeit des Lagers sowie akroskopische Beschreibung des Peloids: Farbe, Konsistenz, Homogenität, Geruch, gröbere Bestandteile, Zersetzungsgrad;”
 - c) mikroskopische Untersuchung: Zersetzungsgrad, charakteristische Pflanzenbestandteile, mineralische Substanz;
 - d) physikalische Untersuchung: pH-Wert im Lager elektrometrisch gemessen, Wassergehalt des naturfeuchten Peloids, Wasserkapazität, Wassergehalt bei Normal- und Packungskonsistenz; Sedimentvolumen, bei Badetorfen auch Quellungsgrad, Dichte, spezifische Wärme, Wärmekapazität, Wärmeleitzahl, Wärmehaltung nach der Kugelmethode;
 - e) chemische Untersuchung: allgemeine Zusammensetzung und Glühverlust, abgekürzte quantitative organische Gruppenanalyse auf Bitumina, lösliche Kohlehydrate und Pektine, Cellulosen und Hemicellulosen, Huminsäuren sowie Lignine und Humine; Gehalt an anorganischen und organischen Stoffen im Wasserauszug 1:50 mit quantitativen Bestimmungen der Einzelbestandteile;
 - f) hygienisch-bakteriologische Untersuchung;
-- g) bei Badetorfen auch Untersuchung des Moorwassers, Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum, pH-Wert elektrometrisch womöglich im Lager bestimmt, elektrolytische Leitfähigkeit bei der Temperatur des Lagers und bei 20 ºC, Trockenrückstand bei 105 Grad und 180 ºC, Glühverlust, Glührückstand, Kaliumpermanganatverbrauch, anorganische Bestandteile qualitativ, fallweise Calcium- und Magnesium-Ionen quantitativ;
+- g) bei Badetorfen auch Untersuchung des Moorwassers: Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum, pH-Wert elektrometrisch womöglich im Lager bestimmt, elektrolytische Leitfähigkeit bei der Temperatur des Lagers und bei 20 ºC, Trockenrückstand bei 105 ºC und 180 ºC, Glühverlust, Glührückstand, Kaliumpermanganatverbrauch, anorganische Bestandteile qualitativ, fallweise Calcium- und Magnesium-Ionen quantitativ;
 - h) Charakterisierung des Peloids und dessen Beurteilung, Hinweise für die Aufbereitung eines normalkonsistenten Peloidbades bzw. für die Aufbereitung von Packungen.
 
 ## Anl. 7
