@@ -33,6 +33,17 @@ language_status: "official"
 (3) Der Fonds kann auch Projekte unterstützen, die Opfern des Nationalsozialismus zugute kommen, der wissenschaftlichen Erforschung des Nationalsozialismus und des Schicksals seiner Opfer dienen, an das nationalsozialistische Unrecht erinnern oder das Andenken an die Opfer wahren.
 (4) Der Fonds erbringt einmalige oder wiederkehrende Geldleistungen. Nähere Vorschriften über die Leistungen können in Richtlinien des Fonds erlassen werden.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12057113","since":"1998-12-05","amended_by":"BGBl. I Nr. 183/1998"} -->
+
+§ 2a. (1) Der Fonds hat weiters folgende Aufgaben:
+- 1. Die Verwertung der gemäß § 2 Abs. 1 Z 2 des Bundesgesetzes über die Rückgabe von Kunstgegenständen aus den österreichischen Bundesmuseen und Sammlungen, BGBl. I Nr. 181/1998, übereigneten Kunstgegenstände;
+- 2. die Erbringung von Leistungen aus dem Verwertungserlös gem. Z 1 an natürliche Personen, die als Folge von direkt gegen sie gerichteter nationalsozialistischer Verfolgung Schaden an Gesundheit oder Verlust von Freiheit, Vermögen oder Einkommen erlitten haben, sofern sie aus Österreich stammen oder vertrieben wurden oder einen vergleichbaren Bezug zu Österreich haben;
+- 3. die Erbringung von Leistungen aus Geldmitteln gemäß dem Bundesgesetz betreffend Zuwendungen an den Internationalen Fonds für Opfer des Nationalsozialismus, BGBl. I Nr. 182/1998, an Personen im Sinne der Z 2.
+(2) Die Mittel gemäß Abs. 1 können auch für Projekte verwendet werden, die mit Hilfeleistungen und Unterstützungen an Opfer der nationalsozialistischen Verfolgung zusammenhängen, insbesondere solche Projekte, die der Hilfe an durch nationalsozialistische Verfolgung schwer betroffene Gemeinschaften dienen.
+(3) Der Fonds kann von Rechtsträgern, die Beiträge an den Internationalen Fonds für Opfer des Nationalsozialismus (§ 1 Abs. 2 des Bundesgesetzes betreffend Zuwendungen an den Internationalen Fonds für Opfer des Nationalsozialismus, BGBl. I Nr. 182/1998) leisten, Zuwendungen zur Unterstützung von Projekten gemäß Abs. 2 und zur Gewährung von Leistungen an Opfer der nationalsozialistischen Verfolgung entgegennehmen und zu diesem Zweck einen Vertrag abschließen, in dem insbesondere die Art der Leistungen und Projekte zu regeln sind.
+(4) Die Mittel gemäß Abs. 1 sind nicht für Leistungen zu verwenden, die bereits gemäß § 2 erbracht werden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12054520","since":"1995-04-27"} -->
 
