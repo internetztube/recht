@@ -180,12 +180,12 @@ Beendigung des Dienst- und Ausbildungsverhältnisses
 § 17. Ist das Dienst- oder Ausbildungsverhältnis wegen des Geschlechtes der Dienstnehmerin oder des Dienstnehmers gekündigt oder vorzeitig beendet worden (§ 3 Z 7), so ist die Kündigung oder Entlassung auf Grund eines Antrages oder einer Klage der betroffenen Dienstnehmerin oder des betroffenen Dienstnehmers nach den für das betreffende Dienst- oder Ausbildungsverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12116404","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 18","id":"NOR40014019","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Sexuelle Belästigung
 § 18. (1) Eine Dienstnehmerin oder ein Dienstnehmer hat gegenüber der Belästigerin oder dem Belästiger Anspruch auf Ersatz des erlittenen Schadens, wenn sie oder er infolge sexueller Belästigung im Zusammenhang mit ihrem oder seinem Dienst- oder Ausbildungsverhältnis diskriminiert worden ist.
 (2) Im Fall einer sexuellen Belästigung nach § 7 Abs. 1 Z 3 besteht der Anspruch einer Dienstnehmerin oder eines Dienstnehmers auf Ersatz des erlittenen Schadens auch gegenüber dem Bund.
-(3) Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat die Dienstnehmerin oder der Dienstnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf einen Schadenersatz von 5 000 S.
+(3) Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat die Dienstnehmerin oder der Dienstnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf einen Schadenersatz von 363,4 Euro.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12108300","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
