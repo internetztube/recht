@@ -292,8 +292,9 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 23. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft und Verkehr betraut.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12159510","since":"1999-02-01"} -->
+<!-- {"label":"§ 24","id":"NOR40026710","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Februar 1999 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 1. März 1999 in Kraft gesetzt werden.
+(3) Die Bestimmungen des § 20 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
