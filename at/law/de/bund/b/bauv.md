@@ -177,10 +177,10 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40034934","since":"2002-08-10"} -->
 
-Allgemeine Bestimmungen über elektrische Anlagen und Betriebsmittel
+**Allgemeine Bestimmungen über elektrische Anlagen und Betriebsmittel**
 § 13. (1) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
 (2) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
-(3) Elektrische Anlagen für den Betrieb der Baustelle dürfen nur von fachkundigen Personen im Sinne der SNT-Vorschriften oder unter fachkundiger Aufsicht errichtet, instandgesetzt oder geändert werden. Sie sind vor ihrer Inbetriebnahme sowie nach einer größeren Instandsetzung oder wesentlichen Änderung vor der neuerlichen Inbetriebnahme einer Abnahmeprüfung (§ 151 Abs. 4) und darüber hinaus in regelmäßigen Zeitabständen einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen.
+(3) Elektrische Anlagen für den Betrieb der Baustelle dürfen nur von fachkundigen Personen im Sinne der SNT-Vorschriften oder unter fachkundiger Aufsicht errichtet, instandgesetzt oder geändert werden. Sie sind vor ihrer Inbetriebnahme sowie nach einer größeren Instandsetzung oder wesentlichen Änderung vor der neuerlichen Inbetriebnahme einer Abnahmeprüfung und darüber hinaus in regelmäßigen Zeitabständen einer wiederkehrenden Prüfung zu unterziehen.
 (4) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
 (5) Darüber hinaus sind die elektrischen Anlagen für den Betrieb der Baustelle und die Betriebsmittel durch eine fachkundige Person oder einen besonders unterwiesenen Arbeitnehmer in regelmäßigen Zeitabständen, mindestens einmal wöchentlich, auf offenkundige Mängel zu prüfen.
 
@@ -323,13 +323,13 @@ Schutz des Gehörs
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40034936","since":"2002-08-10"} -->
 
-Schutz der Atmungsorgane
+**Schutz der Atmungsorgane**
 § 25. (1) Jedem Arbeitnehmer, der Einwirkungen von gesundheitsschädigenden Gasen, Dämpfen oder Schwebstoffen in einer gesundheitsgefährdenden Konzentration (§ 21 Abs. 3) ausgesetzt ist, muß ein geeignetes Atemschutzgerät, wie Filter-, Schlauch-, Regenerations- oder Behältergerät, zur Verfügung gestellt werden. Bei zu geringem Sauerstoffgehalt der Luft ist ein von der Umgebungsluft unabhängiges Atemschutzgerät zur Verfügung zu stellen.
 (2) Atemschutzgeräte müssen in ausreichender Zahl vorhanden, leicht erreichbar sowie vor Beschädigung, Verschmutzung und vor schädlichen Einwirkungen, wie Hitze, Feuchtigkeit oder chemischen Einwirkungen, geschützt aufbewahrt sein, erforderlichenfalls sind geeignete Behältnisse beizustellen. Atemschutzgeräte, ausgenommen Atemschutzgeräte zur Selbstrettung, müssen außerhalb gefährdeter Bereiche aufbewahrt sein.
 (3) Aufbewahrungsbehältnisse für Atemschutzgeräte müssen entsprechend gekennzeichnet sein. Für eine regelmäßige Wartung und entsprechende Pflege der Atemschutzgeräte muß gesorgt sein.
 (4) Bartträger dürfen zu Tätigkeiten, die das Tragen von Voll- oder Halbmasken erfordern, nur herangezogen werden, wenn ein dichter Sitz des Gerätes gegeben ist oder wenn Geräte mit Überdruck verwendet werden. Wenn die Träger eines Atemschutzgerätes von vornherein nicht feststehen, sind Atemschutzgeräte zur Verfügung zu stellen, die auf Grund ihrer Bauart ein persönliches Anpassen nicht erfordern.
 (5) Arbeitnehmer müssen in der Benützung der Atemschutzgeräte, bei Atemschutzgeräten zur Selbstrettung in deren Handhabung, entsprechend § 154 unterwiesen sein. Arbeitnehmer, die Atemschutzgeräte nur fallweise benützen, müssen mindestens vierteljährlich Übungen mit angelegtem Gerät durchführen. Über die Übungen sind Vormerke zu führen.
-(6) Atemschutzgeräte sind mindestens vierteljährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
+(6) Atemschutzgeräte sind mindestens vierteljährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
 (7) Abs. 5 zweiter und dritter Satz sowie Abs. 6 gelten nicht für einfache Filtermasken.
 (8) Bereiche, in denen Atemschutzgeräte zu tragen sind, müssen entsprechend gekennzeichnet sein. Die Kennzeichnung hat deutlich und dauerhaft zu erfolgen.
 
