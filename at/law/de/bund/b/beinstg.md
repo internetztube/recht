@@ -165,7 +165,7 @@ anzuhören.
 (9) Für die dem Bund aus der Verwaltung des Ausgleichstaxfonds entstehenden Kosten hat der Ausgleichstaxfonds dem Bund jährlich einen Pauschalbetrag von 0,75 vH der jeweils im Vorjahr eingegangenen Ausgleichstaxen zu ersetzen.
 
 ## Art. 2 § 10a
-<!-- {"label":"Art. 2 § 10a","id":"NOR40018853","since":"2002-01-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"Art. 2 § 10a","id":"NOR40036068","since":"2002-10-01","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 **Verwendung der Mittel des Ausgleichstaxfonds**
 § 10a. (1) Die Mittel des Ausgleichstaxfonds sind insbesondere zu verwenden für
@@ -177,7 +177,8 @@ anzuhören.
 - f) Prämien für Dienstgeber (§ 9a);
 - g) den Ersatz von Reise- und Aufenthaltskosten sowie die Entschädigung für Zeitversäumnis (§§ 10 Abs. 4, 12 Abs. 8, 13d, 14 Abs. 8 und 19 Abs. 4) und die Entschädigung für die in der Berufungskommission tätigen Richter (§ 13d) sowie den Ersatz von Barauslagen der Behindertenvertrauenspersonen (§ 22a);
 - h) Sonderprogramme zur Verbesserung der beruflichen Eingliederung Behinderter;
-- i) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von sonstigen zur Vorbereitung von Behinderten auf eine berufliche Eingliederung in den offenen Arbeitsmarkt geeigneten Einrichtungen sowie die Gewährung von Zuschüssen für in solchen Einrichtungen tätige Behinderte.
+- i) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von sonstigen zur Vorbereitung von Behinderten auf eine berufliche Eingliederung in den offenen Arbeitsmarkt geeigneten Einrichtungen sowie die Gewährung von Zuschüssen für in solchen Einrichtungen tätige Behinderte;
+- j) die Gewährung von Zuschüssen und Darlehen für bis 31. Dezember 2003 durchgeführte investive Maßnahmen in Betrieben, die der Verbesserung der Zugänglichkeit für zu beschäftigende Menschen mit Behinderungen oder die der Betreuung/Gesundheitsvorsorge für Menschen mit Behinderung dienen.
 (1a) Anstelle von Zuschüssen oder Darlehen können auch Sachleistungen gewährt werden.
 (2) Die im Abs. 1 lit. a, c, d, h und i aufgezählten Hilfen können auch Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, gewährt werden, deren Grad der Behinderung mindestens 30 vH beträgt, wenn diese ohne solche Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
 (2a) Die im Abs. 1 lit. a, d, h und i aufgezählten Hilfen können österreichischen Staatsbürgern, Staatsbürgern von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlingen (§ 2 Abs. 1) gewährt werden, wenn ihnen ohne diese Hilfsmaßnahmen auf Grund der bisher ausgeübten beruflichen Tätigkeit eine Behinderung im Sinne des § 3 unmittelbar droht.
