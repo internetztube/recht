@@ -219,7 +219,7 @@ Anstaltsordnung.
 (4) Der Technische Sicherheitsbeauftragte hat ferner den ärztlichen Leiter und den Verwalter in allen Fragen der Betriebssicherheit und des einwandfreien Funktionierens der medizinisch-technischen Geräte und der technischen Einrichtungen zu beraten. Er ist auch bei allen Planungen für Neu-, Zu- und Umbauten der Krankenanstalt sowie bei der Anschaffung von medizinisch-technischen Geräten und technischen Einrichtungen zuzuziehen.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40010394","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 8c","id":"NOR40031575","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
 
 § 8c. (1) Die Träger von Krankenanstalten haben zur Beurteilung klinischer Prüfungen von Arzneimitteln und Medizinprodukten sowie der Anwendung neuer medizinischer Methoden in der Krankenanstalt Ethikkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, daß eine Ethikkommission auch für mehrere Krankenanstalten eingerichtet wird.
 (2) Die Beurteilung hat sich insbesondere zu beziehen auf
@@ -234,8 +234,9 @@ Anstaltsordnung.
 - 3. einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 4. einem Juristen,
 - 5. einem Pharmazeuten,
-- 6. einem Patientenvertreter (§ 11 e) und
-- 7. einer weiteren, nicht unter die Z 1 bis 6 fallenden Person, die mit der Wahrnehmung seelsorgerischer Angelegenheiten in der Krankenanstalt betraut ist oder sonst über die entsprechende ethische Kompetenz verfügt.
+- 6. einem Patientenvertreter (§ 11e),
+- 7. einem Vertreter der organisierten Behinderten und
+- 8. einer weiteren, nicht unter Z 1 bis 7 fallenden Person, die mit der Wahrnehmung seelsorgerischer Angelegenheiten in der Krankenanstalt betraut ist oder sonst über die entsprechende ethische Kompetenz verfügt.
 Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestellen.
 (5) Bei der Beurteilung eines Medizinproduktes ist jedenfalls ein Technischer Sicherheitsbeauftragter beizuziehen. Erforderlichenfalls sind weitere Experten beizuziehen.
 (6) Die Ethikkommission hat sich eine Geschäftsordnung zu geben, die von der Landesregierung zu genehmigen ist. Weiters hat die Landesgesetzgebung sicherzustellen, daß die Mitglieder der Ethikkommissionen keinen Weisungen unterliegen.
@@ -407,6 +408,28 @@ Angliederungsverträge.
 (2) Für jene Fälle, in denen die beteiligten Krankenanstalten in verschiedenen Bundesländern liegen, ist in den Ausführungsgesetzen zu bestimmen, daß ein Angliederungsvertrag nur dann rechtsgültig ist, wenn jede der örtlich zuständigen Landesregierungen nach den für sie geltenden Rechtsvorschriften den Vertrag genehmigt hat.
 (3) Im Falle eines Angliederungsvertrages gelten die von der Hauptanstalt in der angegliederten Anstalt untergebrachten Pfleglinge als Pfleglinge der Hauptanstalt.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40031576","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
+
+Arzneimittelkommission
+§ 19a. (1) Die Träger von Krankenanstalten haben hinsichtlich der Auswahl und des Einsatzes von Arzneimitteln Arzneimittelkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, dass eine Arzneimittelkommission auch für mehrere Krankenanstalten eingerichtet wird.
+(2) Die Arzneimittelkommission hat insbesondere folgende Aufgaben:
+- 1. Erstellen einer Liste der Arzneimittel, die in der Krankenanstalt Anwendung finden (Arzneimittelliste);
+- 2. Adaptierung der Arzneimittelliste;
+- 3. Erarbeitung von Richtlinien über die Beschaffung von und den Umgang mit Arzneimitteln.
+(3) Bei der Erfüllung ihrer Aufgaben hat die Arzneimittelkommission insbesondere nachstehende Grundsätze zu berücksichtigen:
+- 1. Für die Anwendung der Arzneimittel ist ausschließlich der Gesundheitszustand der Pfleglinge maßgeblich.
+- 2. Die Auswahl und Anwendung der Arzneimittel darf nur nach den Grundsätzen und anerkannten Methoden der medizinischen und pharmazeutischen Wissenschaft erfolgen.
+- 3. Die Erstellung der Arzneimittelliste hat unter Bedachtnahme auf den Anstaltszweck und das Leistungsangebot so zu erfolgen, dass die gebotene Versorgung der Pfleglinge mit Arzneimitteln sicher gestellt ist.
+- 4. Bei Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, ist darüber hinaus zu gewährleisten, dass diese ihre Aufgaben auf dem Gebiet der universitären Forschung und Lehre uneingeschränkt erfüllen können.
+(4) Bei der Erarbeitung von Richtlinien über die Beschaffung und den Umgang mit Arzneimitteln ist neben den Grundsätzen gemäß Abs. 3 auch auf die Zweckmäßigkeit und Wirtschaftlichkeit Bedacht zu nehmen, insbesondere, dass
+- 1. von mehreren therapeutisch gleichwertigen Arzneimitteln das ökonomisch günstigste gewählt wird;
+- 2. gegebenenfalls statt der Verordnung von Arzneimitteln überhaupt andere, zB therapeutisch gleichwertige Maßnahmen, die zweckmäßiger und wirtschaftlicher wären, ergriffen werden;
+- 3. bei der Verordnung von Arzneimitteln für die Versorgung nach der Entlassung von mehreren therapeutisch gleichwertigen Arzneimitteln das im Falle einer entgeltlichen Beschaffung ökonomisch günstigste gewählt und, wenn medizinisch vertretbar, das vom Hauptverband der österreichischen Sozialversicherungsträger herausgegebene Heilmittelverzeichnis und die darin enthaltenen Richtlinien für die ökonomische Verschreibweise berücksichtigt werden.
+(5) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, dafür Sorge zu tragen, dass die in der Arzneimittelliste enthaltenen Arzneimittel in der Krankenanstalt Anwendung finden und dass bei Abweichung von der Arzneimittelliste im Einzelfall die medizinische Notwendigkeit dieser Abweichung der Arzneimittelkommission nachträglich zur Kenntnis zu bringen und zu begründen ist.
+(6) Die Landesgesetzgebung kann nähere Vorschriften über die Arzneimittelkommission, insbesondere deren Zusammensetzung, über die Geschäftsordnung, die Einberufung der Kommission, die Verhandlungsführung sowie die von der Kommission allenfalls wahrzunehmenden Kontrollaufgaben erlassen.
+(7) Die Arzneimittelkommission hat sich eine Geschäftsordnung zu geben. Weiters hat die Landesgesetzgebung sicherzustellen, dass die Mitglieder der Arzneimittelkommissionen in Ausübung ihrer Tätigkeit keinen Weisungen unterliegen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40010401","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
@@ -492,14 +515,14 @@ LKF-Gebühr; Pflege- und Sondergebühr
 (6) In den Fällen des § 23 Abs. 2 erster Satz werden die LKF-Gebühren oder die Pflegegebühren nur für eine Person in Rechnung gestellt. Im Übrigen dürfen in der allgemeinen Gebührenklasse Begleitpersonen zur Entrichtung eines Entgelts bis zur Höhe der durch ihre Unterbringung in der Krankenanstalt entstehenden Kosten verpflichtet werden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40023549","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 27a","id":"NOR40031577","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
 
 § 27a. (1) Von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, ist durch den Träger der Krankenanstalt ein Kostenbeitrag in der Höhe von 3,63 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Kostenbeitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
 (2) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, durch den Träger der Krankenanstalt ein Beitrag in der Höhe von 1,45 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
 (3) Der Beitrag gemäß Abs. 2 wird von den Trägern der Krankenanstalten im Namen der Sozialversicherungsträger für die Länder (Landesfonds) eingehoben.
 (4) Der im Abs. 1 genannte Kostenbeitrag vermindert oder erhöht sich jährlich in dem Maß, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber dem Zeitpunkt des Inkrafttretens des Bundesgesetzes, BGBl. Nr. 282/1988, ergibt.
-(5) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 und zum Beitrag gemäß Abs. 2 ist für jeden Verpflegstag, für den ein Kostenbeitrag gemäß Abs. 1 eingehoben wird, ein Betrag von 0,73 Euro einzuheben.
-(6) Der Betrag gemäß Abs. 5 wird von den Trägern der Krankenanstalten eingehoben und zur Entschädigung nach Schäden, die durch die Behandlung in Fondskrankenanstalten entstanden sind und bei denen eine Haftung des Rechtsträgers nicht eindeutig gegeben ist, zur Verfügung gestellt.
+(5) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 und zum Betrag gemäß Abs. 2 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse und von Pfleglingen der Sonderklasse ein Beitrag von 0,73 € einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die - abgesehen von der Sonderklassegebühr gemäß § 27 Abs. 4 Z 1 - bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
+(6) Der Betrag gemäß Abs. 5 wird von den Trägern der Krankenanstalten eingehoben und zur Entschädigung nach Schäden, die durch die Behandlung in diesen Krankenanstalten entstanden sind und bei denen eine Haftung des Rechtsträgers nicht eindeutig gegeben ist, zur Verfügung gestellt.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40015080","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -531,7 +554,7 @@ Landesfonds
 (5) In den Fällen der Befundung oder Begutachung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40015082","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40031579","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
 
 § 29. (1) Durch die Landesgesetzgebung kann die Aufnahme von Personen, die über keinen Wohnsitz im Bundesgebiet verfügen und die die voraussichtlichen LKF-Gebühren oder Pflege-(Sonder)Gebühren sowie Kostenbeiträge bzw. die voraussichtlichen tatsächlichen Behandlungskosten im Sinne des Abs. 2 nicht erlegen oder sicherstellen, auf die Fälle der Unabweisbarkeit (§ 22 Abs. 4) beschränkt werden.
 (2) Weiters kann die Landesgesetzgebung bestimmen, dass die Landesregierung bei der Aufnahme fremder Staatsangehöriger statt der LKF-Gebühren oder Pflege-(Sonder)Gebühren sowie Kostenbeiträge die Bezahlung der tatsächlich erwachsenden Behandlungskosten vorsehen kann. Dies gilt nicht für
@@ -539,7 +562,7 @@ Landesfonds
 - 2. Flüchtlinge, denen im Sinne des Asylgesetzes 1997, BGBl. I Nr. 76/1997, zuletzt geändert durch die Kundmachung BGBl. I Nr. 41/1999, Asyl gewährt wurde, und Asylwerbern, denen im Sinne des Asylgesetzes 1997 eine vorläufige Aufenthaltsberechtigung bescheinigt wurde,
 - 3. Personen, die in Österreich in einer gesetzlichen Krankenversicherung pflichtversichert sind oder Beiträge zu einer solchen Krankenversicherung entrichten, sowie Personen, die nach den sozialversicherungsrechtlichen Bestimmungen in der Krankenversicherung als Angehörige gelten,
 - 4. Personen, die einem Träger der Sozialversicherung auf Grund von zwischenstaatlichem oder überstaatlichem Recht über soziale Sicherheit zur Gewährung von Sachleistungen nach den für ihn geltenden Rechtsvorschriften zugeordnet sind und
-- 5. Personen, die Staatsangehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind und die in Österreich einen Wohnsitz haben.
+- 5. Personen, die Staatsangehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40015083","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -656,13 +679,13 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 (2) Die Rechte und Pflichten, die sich aus der Aufnahme in eine private Krankenanstalt ergeben, sind nach den Bestimmungen des bürgerlichen Rechtes zu beurteilen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40010406","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 40","id":"NOR40031581","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
 
 § 40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
 - a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des § 22 Abs. 2, 3 und 4 in Krankenanstaltspflege zu nehmen.
 - b) Leichenöffnungen (§ 25) dürfen nur mit Zustimmung der nächsten Angehörigen des Verstorbenen und nur dann, wenn ein geeigneter Raum vorhanden ist, vorgenommen werden. Über jede Leichenöffnung ist eine Niederschrift aufzunehmen.
-- c) Die §§ 16, 23 Abs. 1, 24 Abs. 1 zweiter und dritter Satz, 24 Abs. 2 und 4, 26, 27, 32 und 35 Abs. 3.
-- d) Die §§ 27a und 28 Abs. 3 finden nur für gemeinnützige Krankenanstalten (§ 16) Anwendung.
+- c) Die §§ 16, 19a, ausgenommen Abs. 4, 23 Abs. 1, 24 Abs. 1 zweiter und dritter Satz, 24 Abs. 2 und 4, 26, 27, 32 und 35 Abs. 3.
+- d) Für gemeinnützige Krankenanstalten (§ 16) finden darüber hinaus auch die §§ 19a Abs. 4, 27a und 28 Abs. 3 Anwendung.
 - e) Der § 20 mit der Maßgabe, dass Krankenanstalten, deren Betrieb die Erzielung eines Gewinns bezweckt, die Arzneimittel aus einer Apotheke im Europäischen Wirtschaftsraum zu beziehen haben.
 (2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
 
@@ -1066,11 +1089,13 @@ betraut.
 (8) Mit der Vollziehung des 2. und 4. Titels ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40011629","since":"1995-11-04"} -->
+<!-- {"label":"Art. 2","id":"NOR40031582","since":"2002-06-26"} -->
 
-**Artikel II**
-**(Anm. aus BGBl. Nr. 732/1995, zu § 2, BGBl. Nr. 1/1957)**
-Die Länder haben die Ausführungsbestimmungen zu Art. I des Bundesgesetzes BGBl. Nr. 732/1995 innerhalb eines Jahres zu erlassen.
+**Artikel 2**
+**(Anm.: aus BGBl. I Nr. 90/2002, zu den §§ 8c, 19a, 27a, 29 und 40, BGBl. Nr. 1/1957)**
+(1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zum Artikel 1 innerhalb von sechs Monaten zu erlassen.
+(2) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich des Artikels 1 steht dem Bundesminister für soziale Sicherheit und Generationen zu.
+(3) Die Landesgesetzgebung hat vorzusehen, dass Beurteilungen der Ethikkommissionen, die zum Zeitpunkt des In-Kraft-Tretens der Ausführungsbestimmungen zu diesem Gesetz anhängig sind, von den Ethikkommissionen in ihrer bisherigen Zusammensetzung zu Ende zu führen sind.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40010415","since":"2000-08-09"} -->
