@@ -115,50 +115,6 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12095369","since":"1990-01-01"} -->
-
-§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter den folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Familienzuschlag von monatlich 200 S für jedes sich ständig im Inland aufhaltende Kind, für das ihnen Familienbeihilfe gewährt wird.
-
-## § 9a
-<!-- {"label":"§ 9a","id":"NOR12095370","since":"1991-01-01"} -->
-
-§ 9a. Der Anspruch auf den Familienzuschlag steht zu, wenn das Einkommen des auf die Familienbeihilfe Anspruchsberechtigten und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten folgende Grenze nicht überschreitet: bei Familien mit einem Kind jährlich 113 000 S; für jedes weitere Kind erhöht sich diese Grenze um jährlich 23 000 S. Die vorstehende Grenze gilt auch für Alleinerzieher, Vollwaisen (§ 6 Abs. 1 und 2) oder Kinder nach § 6 Abs. 5.
-
-## § 9b
-<!-- {"label":"§ 9b","id":"NOR12095371","since":"1991-01-01"} -->
-
-§ 9b. (1) Als Einkommen gilt der Gesamtbetrag der steuerpflichtigen Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, die die im § 9a genannten Personen in dem Kalenderjahr bezogen haben, das vor dem Kalenderjahr liegt, für das der Antrag auf Gewährung des Familienzuschlages gestellt wird, zuzüglich folgender Bezüge:
-- 1. Versorgungsleistungen an Kriegsbeschädigte und Hinterbliebene oder diesen gleichgestellte Personen auf Grund der versorgungsrechtlichen Bestimmungen sowie auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964,
-- 2. das Wochengeld und vergleichbare Bezüge aus der gesetzlichen Sozialversicherung sowie dem Grunde und der Höhe nach gleichartige Zuwendungen aus Versorgungs- und Unterstützungseinrichtungen der Kammern der selbständig Erwerbstätigen,
-- 3. das versicherungsmäßige Arbeitslosengeld und die Notstandshilfe oder an deren Stelle tretende Ersatzleistungen,
-- 4. das Karenzurlaubsgeld, an dessen Stelle tretende Ersatzleistungen und die Karenzurlaubshilfe auf Grund der besonderen gesetzlichen Regelungen,
-- 5. die Überbrückungshilfe für Bundesbedienstete nach den besonderen gesetzlichen Regelungen sowie gleichartige Bezüge, die auf Grund besonderer landesgesetzlicher Regelungen gewährt werden,
-- 6. Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, soweit es sich um eine Beihilfe zur Deckung des Lebensunterhaltes handelt,
-- 7. jene Einkünfte von Auslandsbeamten, die in dem Staat der Besteuerung unterliegen, in dessen Gebiet sie ihren Dienstort haben,
-- 8. Einkünfte, die Arbeitnehmer inländischer Betriebe für eine begünstigte Auslandstätigkeit von ihren Arbeitgebern beziehen, wenn die Auslandstätigkeit jeweils ununterbrochen über den Zeitraum von einem Monat hinausgeht,
-- 9. Einkünfte, die Fachkräfte der Entwicklungshilfe (Entwicklungshelfer oder Experten) als Arbeitnehmer von Entwicklungshilfeorganisationen im Sinne des § 1 Abs. 2 des Entwicklungshilfegesetzes, BGBl. Nr. 474/1974, für ihre Tätigkeit in Entwicklungsländern im Rahmen von Vorhaben beziehen, die dem Entwicklungshilfeprogramm (§ 8 des Entwicklungshilfegesetzes) entsprechen,
-- 10. Bezüge der Wehrpflichtigen nach den Abschnitten II, III und V des Heeresgebührengesetzes 1985, BGBl. Nr. 87,
-- 11. Geldleistungen gemäß § 3 Abs. 2 des Bundesgesetzes über die Entsendung von Angehörigen des Bundesheeres zur Hilfeleistung in das Ausland, BGBl. Nr. 233/1965,
-- 12. Bezüge der Zivildiener nach dem Zivildienstgesetz 1986,
-- 13. die Auslandseinsatzzulage im Sinne des § 1 Abs. 1 des Bundesgesetzes über die Gewährung von Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen entsendet werden, BGBl. Nr. 375/1972.
-(2) Der Ermittlung der Einkünfte aus nichtselbständiger Arbeit ist § 41 Abs. 4 des Einkommensteuergesetzes 1988 zugrunde zu legen.
-(3) Bei Personen, die zur Einkommensteuer veranlagt werden, ist zur Feststellung des Einkommens der Einkommensteuerbescheid oder die Einkommensteuererklärung des Jahres heranzuziehen, das vor dem Jahr liegt, für das der Antrag auf Familienzuschlag gestellt wird. Wenn diese Unterlagen noch nicht vorliegen, hat der Antragsteller die Höhe des Einkommens glaubhaft zu machen.
-(4) Ein Verlustausgleich zwischen den Einkünften der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig. Unterhaltsleistungen zwischen geschiedenen Ehegatten gelten beim Leistungsempfänger insoweit als Einkommen nach Abs. 1, als sie mehr als 40 000 S jährlich betragen.
-
-## § 9c
-<!-- {"label":"§ 9c","id":"NOR12095372","since":"1991-07-11"} -->
-
-§ 9c. (1) Der Familienzuschlag wird auf Antrag gewährt. Für den Antrag sind amtliche Vordrucke aufzulegen und zu verwenden. Der Antrag ist in zweifacher Ausfertigung im Wege des Dienstgebers oder der auszahlenden Stelle (§ 17 Abs. 2) beim Wohnsitzfinanzamt einzubringen. In dem Antrag hat der Antragsteller zu erklären, daß im abgelaufenen Kalenderjahr die Einkommensgrenzen gemäß § 9a nicht überschritten wurden. Eine Ausfertigung hat der Dienstgeber oder die auszahlende Stelle dem Wohnsitzfinanzamt, versehen mit der Angabe über die Höhe des laufenden Bruttomonatsbezuges des Antragstellers, zu übermitteln. Auf der zweiten Ausfertigung hat der Dienstgeber oder die auszahlende Stelle die Weiterleitung des Antrages an das Wohnsitzfinanzamt zu vermerken; diese Ausfertigung verbleibt bei der Familienbeihilfenkarte In den Fällen des § 24 und in den Fällen, in denen der Familienzuschlag für abgelaufene Kalenderjahre beantragt wird, sind die Anträge unmittelbar beim Wohnsitzfinanzamt einzubringen.
-(2) Auf Grund des Antrages und der Erklärung des Antragstellers (Abs. 1) haben die Dienstgeber und auszahlenden Stellen den Familienzuschlag gemeinsam mit der Familienbeihilfe auszuzahlen. Gleiches gilt für die Abgabenbehörden) die die Familienbeihilfe gemäß § 24 auszahlen. Die Dienstgeber haben den Eingang und die Weiterleitung des Antrages an das Wohnsitzfinanzamt auf dem Lohnkonto zu vermerken.
-(3) Der Familienzuschlag ist für jedes Kalenderjahr gesondert zu beantragen; er wird höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt.
-(4) Personen, denen auf Grund ihres Antrages der Familienzuschlag ausgezahlt wird, haben über Aufforderung des Finanzamtes das Vorliegen der Voraussetzungen für den Anspruch nachzuweisen.
-
-## § 9d
-<!-- {"label":"§ 9d","id":"NOR12095373","since":"1990-01-01"} -->
-
-§ 9d. Auf den Familienzuschlag sind die Bestimmungen der Abschnitte I und III dieses Bundesgesetzes betreffend die Familienbeihilfe sinngemäß anzuwenden, soweit in den §§ 9 bis 9c nicht anderes bestimmt ist.
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12095374","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
 
