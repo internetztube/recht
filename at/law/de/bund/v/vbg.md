@@ -2622,6 +2622,12 @@ Automationsunterstützte Datenverarbeitung
 (2) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 (3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
+## § 96a
+<!-- {"label":"§ 96a","id":"NOR40019883","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
+§ 96a. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundesminister für öffentliche Leistung und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12116851","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
