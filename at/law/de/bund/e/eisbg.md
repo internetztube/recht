@@ -26,6 +26,18 @@ II. Nicht-öffentliche Eisenbahnen, und zwar:
 - 1. Anschlußbahnen,
 - 2. Materialbahnen und Materialseilbahnen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12146234","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 1a. (1) Eisenbahnunternehmen werden im Bereich des Schienenverkehrs auf Haupt- und Nebenbahnen unterschieden in:
+- 1. Eisenbahninfrastrukturunternehmen,
+die dem Bau und Betrieb von Schieneninfrastruktur dienen, darüber verfügungsberechtigt sind und sie zur Benützung zwecks Eisenbahnverkehrs bereithalten;
+- 2. Eisenbahnverkehrsunternehmen,
+die dem Eisenbahnverkehr auf Eisenbahnanlagen von Eisenbahninfrastrukturunternehmen dienen und die selbst die Traktion sicherstellen.
+Eisenbahnunternehmen können sowohl Eisenbahninfrastrukturunternehmen als auch Eisenbahnverkehrsunternehmen sein.
+(2) Eine internationale Gruppierung ist die Verbindung von mindestens zwei Eisenbahnverkehrsunternehmen, deren Tätigkeit nicht auf den Regionalverkehr beschränkt ist und deren Sitz in verschiedenen Mitgliedstaaten der Europäischen Union oder von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum liegt, zum Zweck der Erbringung grenzüberschreitender Verkehrsleistungen zwischen Mitgliedstaaten.
+(3) Regionalverkehr sind jene Verkehrsleistungen, die den Verkehrsbedarf einer Region decken.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12146246","since":"1957-03-08"} -->
 
@@ -35,6 +47,14 @@ II. Nicht-öffentliche Eisenbahnen, und zwar:
 <!-- {"label":"§ 3","id":"NOR12146247","since":"1957-03-08"} -->
 
 § 3. Nicht-öffentliche Eisenbahnen sind Eisenbahnen, die ein Unternehmen vornehmlich für eigene Zwecke betreibt (nicht-öffentlicher Verkehr).
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12146248","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 4. (1) Hauptbahnen sind für den öffentlichen Verkehr bestimmte Schienenbahnen von größerer Verkehrsbedeutung. Dazu zählen diejenigen Schienenbahnen
+- 1. die gemäß § 1 des Hochleistungsstreckengesetzes, BGBl. Nr. 135/1989 in der geltenden Fassung, zu Hochleistungsstrecken erklärt sind;
+- 2. die der Bundesminister für Wissenschaft und Verkehr durch Verordnung zu Hauptbahnen erklärt, weil ihnen eine besondere Bedeutung für einen leistungsfähigen Verkehr – insbesondere mit internationalen Verbindungen oder im Regionalverkehr – zukommt oder sie hiefür ausgebaut werden sollen.
+(2) Nebenbahnen sind für den öffentlichen Verkehr bestimmte Schienenbahnen, sofern sie nicht Hauptbahnen oder Straßenbahnen sind.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12146249","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -98,11 +118,61 @@ II. Nicht-öffentliche Eisenbahnen, und zwar:
 - e) ob eine erhebliche Beeinträchtigung der bestimmungsgemäßen Benützung eines Grundes oder Gebäudes im Sinne des § 18 Abs. 4 erfolgen würde,
 so ist vorher die Entscheidung des Bundesministeriums für Verkehr und Elektrizitätswirtschaft einzuholen.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12146256","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+**Behördenzuständigkeit**
+§ 12. (1) Soweit sich aus diesem Gesetz keine andere Zuständigkeit ergibt, ist die Bezirksverwaltungsbehörde als Behörde zuständig für Materialbahnen und Materialseilbahnen ohne beschränkt-öffentlichen Verkehr (§ 51 Abs. 4) und ohne Werksverkehr (§ 51 Abs. 3).
+(2) Soweit sich aus diesem Gesetz keine andere Zuständigkeit ergibt, ist der Landeshauptmann als Behörde zuständig für
+- 1. Straßenbahnen gemäß § 5 Abs. 1 Z 1;
+- 2. Seilbahnen gemäß § 6 Abs. 3;
+- 3. Anschlußbahnen gemäß § 7 Z 2 und 3;
+- 4. Materialbahnen und Materialseilbahnen gemäß § 8 mit beschränkt-öffentlichem oder mit Werksverkehr.
+(3) Der Bundesminister für öffentliche Wirtschaft und Verkehr ist als Behörde zuständig für Haupt- und Nebenbahnen gemäß § 4, für Straßenbahnen gemäß § 5 Abs. 1 Z 2, für Anschlußbahnen gemäß § 7 Z 1 und für Seilbahnen gemäß § 6 Abs. 2. Er ist überdies für Eisenbahnverkehrsunternehmen und die Verleihung von Europakonzessionen zuständig.
+(4) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr den örtlich zuständigen Landeshauptmann im Einzelfall zur Wahrnehmung seiner Aufgaben und Befugnisse ermächtigen, insbesondere
+- 1. zur Durchführung des Baugenehmigungsverfahrens;
+- 2. zur Durchführung des Betriebsbewilligungsverfahrens;
+- 3. zur Durchführung der Verfahren gemäß den §§ 38 und 39;
+- 4. zur Überwachung der Einhaltung der Rechtsvorschriften und der Unternehmenspflichten.
+Wird der Landeshauptmann ermächtigt, so ist er als erste und letzte Instanz zuständig.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12146257","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 13. (1) Die Behörde erteilt die zum Bau und Betrieb einer Eisenbahn erforderlichen Genehmigungen (§§ 14 und 51). Sie überwacht die Einhaltung der Rechtsvorschriften und der sich aus den Genehmigungen und aus dem Gesellschaftsvertrag (Satzung) ergebenden Verpflichtungen.
+(2) Die Behörde kann aus Gründen der Sicherheit zur Überwachung der Bauausführung und ordnungsgemäßen Erhaltung von Eisenbahnanlagen, eisenbahntechnischen Einrichtungen und Fahrbetriebsmitteln technische Organe entsenden und periodische Prüfungen durch solche Organe durchführen. Dies gilt auch für eisenbahntechnische Einrichtungen und Fahrbetriebsmittel der Schlaf- und Speisewagenunternehmen und der Waggonleihanstalten, deren Fahrzeuge in den Wagenpark eines öffentlichen Eisenbahnunternehmens eingestellt werden.
+(3) Der Bundesminister für Wissenschaft und Verkehr kann zu den Sitzungen der Organe eines Eisenbahnunternehmens, wenn in diesen Sitzungen nicht nur laufende Geschäftsfälle des Eisenbahnunternehmens behandelt werden, einen Staatskommissär entsenden, der über die von ihm gemachten Wahrnehmungen zu berichten hat. Das gleiche gilt für Sitzungen der Organe der Schlaf- und Speisewagenunternehmen und der Waggonleihanstalten, deren Fahrzeuge in den Wagenpark eines öffentlichen Eisenbahnunternehmens eingestellt sind.
+(4) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Finanzen für die auf Grund der Behördenzuständigkeit gemäß § 12 durchzuführenden Verwaltungsverfahren durch Verordnung kostenträgerpflichtige Tatbestände und die Höhe der Kostenbeiträge festzulegen. Bei der Ermittlung der Höhe der Kostenbeiträge ist das Kostendeckungsprinzip sowie die Höhe bestehender Abgaben und Gebühren zu beachten.
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12146258","since":"1969-12-31","amended_by":"BGBl. Nr. 20/1970"} -->
 
 Eigener Wirkungsbereich der Gemeinde
 § 13a. Das den Gemeinden gemäß § 17 Abs. 3 und § 34 Abs. 3 zustehende Recht auf Stellungnahme wird von den Gemeinden im eigenen Wirkungsbereich wahrgenommen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12146259","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+**ABSCHNITT III.**
+**Für öffentliche Eisenbahnen geltende Bestimmungen.**
+**Genehmigungen.**
+§ 14. (1) Zum Bau und zum Betrieb einer öffentlichen Eisenbahn ist, soweit in den Abs. 2 und 3 nichts anderes bestimmt wird, die Konzession, die eisenbahnrechtliche Baugenehmigung und die Betriebsbewilligung erforderlich.
+(2) Zum Bau, einschließlich Ausbau und Erhaltung, und zum Betrieb bundeseigener Eisenbahnstrecken oder -streckenteile bedarf es keiner Konzession als Eisenbahninfrastrukturunternehmen; auf solche Eisenbahnen sind die Bestimmungen der §§ 17, 30 und 31 nicht anzuwenden.
+(3) Bei Erweiterungs-, Erneuerungs- und Umbauten geringen Umfanges, bei Veränderungen eisenbahntechnischer Einrichtungen und Fahrbetriebsmittel in geringem Umfang sowie bei Abtragungen bedarf es keiner eisenbahnrechtlichen Baugenehmigung und keiner Betriebsbewilligung. Voraussetzung ist, daß das Eisenbahnunternehmen diese Maßnahmen unter der Leitung einer gemäß § 15 verzeichneten Person ausführt und Rechte und Interessen Dritter, deren Zustimmung nicht bereits vorliegt, durch das Bauvorhaben nicht berührt werden.
+(4) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann allgemein oder für einzelne Eisenbahnen durch Verordnung bestimmen, welche Bauvorhaben oder Maßnahmen jedenfalls die Voraussetzungen des § 14 Abs. 3 erfüllen und auf welche daher die Bestimmungen der §§ 32 ff. nicht anzuwenden sind.
+(5) Für die Erbringung von Eisenbahnverkehrsleistungen in Österreich bedarf ein Eisenbahnverkehrsunternehmen mit Sitz in Österreich einer Konzession nach § 17 Abs. 2a. Für die Inanspruchnahme von Zugangsrechten in anderen Mitgliedstaaten der Europäischen Union oder Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum bedarf ein Eisenbahnunternehmen mit Sitz in Österreich einer Europakonzession nach § 17a.
+(6) Eisenbahnverkehrsunternehmen mit Sitz in anderen Mitgliedstaaten der Europäischen Union oder Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum erteilte Konzessionen, Genehmigungen oder Bewilligungen, die für die Ausübung der Zugangsrechte (§§ 24a bis 24g) erforderlich sind und inhaltlich den nach diesem Bundesgesetz erforderlichen Konzessionen, Genehmigungen oder Bewilligungen entsprechen, werden letzteren gleichgehalten. Darüber hinaus können ausländische Konzessionen, Genehmigungen oder Bewilligungen – soweit hiefür nicht staatsvertragliche Regelungen bestehen – auf Antrag des Eisenbahnunternehmens mit Bescheid der Behörde anerkannt werden, wenn der Antragsteller einen zugrundeliegenden gleichwertigen Sicherheitsstandard belegt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12146260","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 15. (1) Das Bundesministerium für Verkehr und Elektrizitätswirtschaft hat Personen, wenn sie die im Abs. 2 bezeichneten Erfordernisse erfüllen und hinsichtlich ihrer Verläßlichkeit und Eignung keine Bedenken bestehen, auf Antrag in einem nach eisenbahntechnischen Fachgebieten unterteilten Verzeichnis zu führen.
+(2) Die im Verzeichnis gemäß Abs. 1 zu führenden Personen haben folgende Erfordernisse zu erfüllen:
+- a) die Vollendung des für das in Betracht kommende Fachgebiet vorgesehenen Studiums an einer technischen Hochschule,
+- b) die praktische Betätigung im Eisenbahndienst bei einem öffentlichen inländischen Eisenbahnunternehmen in der Dauer von mindestens sieben Jahren, davon drei Jahre in dem Fachgebiet, in dem die Person verwendet werden soll,
+wobei einem inländischen Eisenbahnunternehmen solche mit Sitz in anderen Mitgliedstaaten der Europäischen Union oder Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum und mit gleichwertigem Sicherheitsstandard gleichgehalten werden,
+- c) die Kenntnis der für das Fachgebiet in Betracht kommenden Rechtsvorschriften.
+(3) Von den Erfordernissen gemäß lit. a und b kann Abstand genommen werden, wenn der Nachweis der Befähigung auf andere Weise erbracht wird. Das Erfordernis gemäß lit. c kann durch eine Bestätigung des Eisenbahnunternehmens, dem die Person angehört oder angehört hat, nachgewiesen werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12146261","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -114,6 +184,26 @@ Vorarbeiten.
 (4) Durch die Bewilligung erhält der Antragsteller das Recht, auf fremden Liegenschaften die zur Vorbereitung des Bauvorhabens erforderlichen Arbeiten unter möglichster Schonung fremder Rechte und Interessen vorzunehmen. Er hat den hiedurch verursachten Schaden zu ersetzen.
 (5) Wird dem Antragsteller das Betreten von Liegenschaften, einschließlich der Gebäude und eingefriedeten Grundstücke, oder die Beseitigung von Hindernissen verwehrt, so entscheidet auf Antrag eines Beteiligten die Bezirksverwaltungsbehörde über die Zulässigkeit der beabsichtigten Handlung.
 (6) Durch die Bewilligung erhält der Antragsteller weder einen Anspruch auf die Verleihung der Konzession noch ein sonstiges ausschließliches Recht.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12146262","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+**Konzession.**
+§ 17. (1) Die Verleihung der Konzession ist bei der Behörde unter Hinweis auf eine allfällige Bewilligung der Vorarbeiten zu beantragen. In dem Antrag ist glaubhaft zu machen, daß die geplante Eisenbahn den öffentlichen Interessen dient, und anzugeben, wie die erforderlichen Geldmittel beschafft werden sollen.
+(2) Dem Antrag ist eine Darstellung des Bauvorhabens, ein Kostenvoranschlag, eine Wirtschaftlichkeitsberechnung mit Verkehrsschätzung, ein Bauentwurf und ein Bau- und Betriebsprogramm beizugeben. Für eine Konzession als Eisenbahninfrastrukturunternehmen sind zum Antrag auch die Modalitäten für die Benützung (§§ 24a ff.) darzustellen.
+(2a) Für eine Konzession als Eisenbahnverkehrsunternehmen ist im Antrag der Bereich der angestrebten Verkehrsleistungen darzustellen; beizugeben sind Unterlagen über die finanzielle Leistungsfähigkeit und die fachliche Eignung, insbesondere hinsichtlich Organisation, Fahrbetriebsmittel und des Personals zur Gewährleistung der Sicherheit.
+(3) Die Konzession darf nur verliehen werden, wenn öffentliche Interessen nicht entgegenstehen oder wenn das öffentliche Interesse an der Erbauung und dem Betrieb der geplanten Eisenbahn die entgegenstehenden Interessen überwiegt (Gemeinnützigkeit der Eisenbahn). Vor Verleihung der Konzession ist dem Landeshauptmann, sofern dieser nicht selbst zuständig ist, und den Gemeinden, deren örtlicher Wirkungsbereich durch die geplante Eisenbahn berührt wird, Gelegenheit zur Stellungnahme innerhalb von 30 Tagen zu geben.
+(4) Die Konzession wird für eine bestimmte, unter Bedachtnahme auf das öffentliche Interesse an der geplanten Eisenbahn zu bemessende Zeit verliehen. Diese Zeit läuft ab dem Tage der Betriebseröffnung der ersten Teilstrecke. In der Konzession ist eine angemessene Betriebseröffnungsfrist festzusetzen.
+(5) Dem Erwerber einer Eisenbahn ist auf Antrag eine neue Konzession für die restliche Dauer der ursprünglichen zu verleihen, wenn die Voraussetzungen für die Verleihung der Konzession gegeben sind.
+(6) Stellt der Konzessionsinhaber spätestens sechs Monate vor Ablauf der Konzessionsdauer den Antrag auf deren Verlängerung, so ist diesem Antrag insoweit stattzugeben, als nicht öffentliche Verkehrsinteressen (wie insbesondere das Interesse an der Vereinheitlichung oder Rationalisierung des Eisenbahnverkehrs, das Verkehrsvolumen, die Streckenlänge, die sonstige verkehrswirtschaftliche Bedeutung der Eisenbahn oder eine dem Verkehrsbedürfnis besser entsprechende Umstellung auf den Straßenverkehr) entgegenstehen und die Weiterführung des Eisenbahnbetriebes und Eisenbahnverkehrs ohne erhebliche finanzielle Belastung des Bundes möglich ist. Bei Prüfung der Frage einer möglichen finanziellen Belastung des Bundes ist darauf Bedacht zu nehmen, welche finanzielle Belastung des Bundes bei Verlängerung der Konzessionsdauer und welche bei allfälliger Übernahme der Eisenbahn durch den Bund zu erwarten ist. Wird über einen rechtzeitig eingebrachten Antrag nicht spätestens drei Monate vor Ablauf der Konzessionsdauer entschieden, so gilt diese als auf ein Jahr verlängert. Die Entscheidung über den Verlängerungsantrag hat das Bundesministerium für Verkehr und Elektrizitätswirtschaft bei heimfallspflichtigen Bahnen im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12146235","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+Europakonzession
+§ 17a. (1) Die Verleihung einer Europakonzession ist bei der Behörde zu beantragen. Die Europakonzession ist zu verleihen, wenn der Antragsteller die Erfüllung der gemäß § 17 Abs. 2a zu belegenden Voraussetzungen sowie die Deckung der Haftpflicht durch Versicherung oder gleichwertige Vorkehrungen für die Ausübung der Zugangsrechte nachweisen kann, und wenn keine Bedenken gegen die Zuverlässigkeit vorliegen.
+(2) In der Konzession sind eine angemessene Betriebseröffnungsfrist sowie Zeiträume von jeweils höchstens fünf Jahren festzusetzen, vor deren Ablauf der Behörde das Fortbestehen der Voraussetzungen nach Abs. 1 nachzuweisen ist. Bei Wegfall der Änderung der Voraussetzungen für die Konzessionsverleihung hat die Behörde die Konzession zu entziehen oder entsprechend einzuschränken.
+(3) Der Bundesminister für Wissenschaft und Verkehr hat, insoweit dies zur Wahrung von Zugangsmodalitäten nach dem Grundsatz der Gleichbehandlung und zur Umsetzung der Richtlinie 95/18 des Rates vom 19. Juni 1995 über die Erteilung von Genehmigungen an Eisenbahnunternehmen (ABl. Nr. L 143 vom 27. Juni 1995, S 70) notwendig ist, durch Verordnung die näheren Bestimmungen über die mit dem Antrag vorzulegenden Unterlagen und die zu erfüllenden Voraussetzungen sowie deren Überprüfungen zu treffen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12146263","since":"1957-03-08"} -->
@@ -142,6 +232,122 @@ Rechte des Eisenbahnunternehmens.
 (2) Wiederhergestellte Verkehrsanlagen, Wasserläufe und Leitungsanlagen sind den zur künftigen Erhaltung und Erneuerung gemäß Abs. 1 Verpflichteten förmlich zu übergeben. Wird die Übernahme verweigert, so entscheidet die Behörde nach Maßgabe des Abs. 1, in welchem Umfang die Übernahme sowie die künftige Erhaltung und Erneuerung zu erfolgen hat.
 (3) Zwischen der Eisenbahn und ihrer Umgebung sind vom Eisenbahnunternehmen auf seine Kosten Einfriedungen oder Schutzbauten herzustellen, zu erhalten und zu erneuern, soweit dies aus Sicherheitsgründen erforderlich ist. Ob dieses Erfordernis vorliegt, wird im eisenbahnrechtlichen Baugenehmigungsverfahren festgestellt. Erweist sich später eine Abweichung vom bestehenden Zustand als erforderlich, so hat die Kosten der Herstellung, Erhaltung und Erneuerung der zu tragen, der sie verursacht hat. Diese Bestimmungen finden keine Anwendung, soweit eine andere Vereinbarung besteht oder getroffen wird.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12146266","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 21. (1) Das Eisenbahnunternehmen hat einen Betriebsleiter zu bestellen, der für die Sicherheit und Ordnung des Eisenbahnbetriebes und Eisenbahnverkehrs verantwortlich ist (verantwortlicher Betriebsleiter). Für den verantwortlichen Betriebsleiter ist ein Stellvertreter zu bestellen. Die Bestellung des verantwortlichen Betriebsleiters und seines Stellvertreters bedarf der Genehmigung der Behörde. Die Genehmigung ist zu erteilen, wenn weder hinsichtlich der Verläßlichkeit noch der Eignung Bedenken bestehen. Wenn sich solche in der Folgezeit ergeben, so ist die Genehmigung zu widerrufen.
+(2) Bei großen Eisenbahnunternehmen können neben dem verantwortlichen Betriebsleiter noch für einzelne Betriebszweige Betriebsleiter bestellt werden (fachlich zuständige Betriebsleiter). Diese und deren Stellvertreter sind der Behörde namhaft zu machen.
+(3) Das Eisenbahnunternehmen hat jeweils im Rahmen bestehender Rechtsvorschriften das Verhalten einschließlich der Ausbildung des Personals, das Tätigkeiten zur Gewährleistung der Sicherheit des Eisenbahnbetriebes und Eisenbahnverkehrs ausführt, durch allgemeine Anordnungen im Interesse der Sicherheit und Ordnung des Eisenbahnbetriebes und des Eisenbahnverkehrs zu regeln. Diese Anordnungen bedürfen der Genehmigung der Behörde, welche zu erteilen ist, wenn nicht öffentliche Verkehrsinteressen entgegenstehen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12146267","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 22. (1) Das Eisenbahnunternehmen bzw. das Eisenbahnverkehrsunternehmen hat einen bedarfsgerechten und wirtschaftlich zumutbaren öffentlichen Verkehr auf Grund von Tarifen, und im Personenverkehr auch von Fahrplänen, anzubieten. Das Eisenbahninfrastrukturunternehmen hat die Schieneninfrastruktur Eisenbahnverkehrsunternehmen zwecks Eisenbahnverkehrs anzubieten und zur Verfügung zu stellen. Für die Benützung nach § 24a ist auf Grundlage der allgemeinen Kriterien (§ 24e) zu regeln, wie das konkrete Benützungsentgelt festgesetzt wird.
+(2) Das Eisenbahnunternehmen hat die Veröffentlichung der Tarife und Fahrpläne, unter Einbeziehung der durchgehenden Verbindungen gemäß § 23, sowie der Regelungen für die Festsetzung des Benützungsentgeltes rechtzeitig vor ihrem Inkrafttreten auf seine Kosten zu veranlassen.
+(3) Die Behörde kann unter Anwendung der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 Änderungen der Tarife anordnen. Außerhalb des Anwendungsbereiches dieser Verordnung kann die Behörde Änderungen der Fahrpläne anordnen, wenn dies im öffentlichen Interesse erforderlich ist und die Wirtschaftlichkeit des Eisenbahnunternehmens hiedurch nicht wesentlich beeinträchtigt wird.
+(4) Für die Tarife der Eisenbahnverkehrsunternehmen gelten auch die Bestimmungen des Eisenbahnbeförderungsrechtes.
+(5) Die Tarife der Straßenbahnen und Seilbahnen haben die Beförderungsbedingungen und alle zur Berechnung der Beförderungspreise notwendigen Angaben zu enthalten. Sie sind jedermann gegenüber in gleicher Weise anzuwenden. Die Beförderungsbedingungen bedürfen zu ihrer Gültigkeit der Genehmigung der Behörde. Diese ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen. Die zur Berechnung der Beförderungspreise notwendigen Angaben sowie die wesentlichen Bestimmungen der Beförderungsbedingungen sind durch Aushang an geeigneter Stelle bekanntzumachen
+(6) Im Falle des Einsatzes des Bundesheeres gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, kann die Behörde jederzeit die zur Erfüllung des Einsatzzweckes unbedingt notwendigen Änderungen der Tarife und Fahrpläne anordnen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12146268","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 23. Für die Beförderung von Personen, Reisegepäck und Gütern haben die beteiligten Eisenbahnverkehrsunternehmen eine direkte Abfertigung und einen durchgehenden Tarif im Vereinbarungsweg einzurichten.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12146269","since":"1998-01-10"} -->
+
+§ 24. (1) Das Eisenbahnunternehmen hat für die Verknüpfung seiner Eisenbahn mit einer anderen den Anschluß oder die Mitbenützung seiner Schieneninfrastruktur sowie seiner für den Betrieb notwendigen Anlagen durch andere Eisenbahnunternehmen gegen angemessenen Kostenersatz und branchenübliches Entgelt zu gestatten.
+(2) Ein im Bereich des Schienenverkehrs auf Haupt- und Nebenbahnen tätiges Eisenbahnunternehmen hat außerdem die Mitbenützung seiner Ausbildungseinrichtungen für Personal, das für die Sicherheit des Eisenbahnbetriebes und Eisenbahnverkehrs verantwortlich ist und dessen Ausbildung für einen Zugang nach § 24a erforderlich ist, durch andere Eisenbahnunternehmen gegen angemessenen Kostenersatz und branchenübliches Entgelt sowie nach dem Grundsatz der Gleichbehandlung zu gestatten.
+(3) Ein Eisenbahninfrastrukturunternehmen hat außerdem Unternehmen, die Fahrbetriebsmittel erzeugen, die Mitbenützung der Schieneninfrastruktur für eine behördlich genehmigte Erprobung von Fahrbetriebsmitteln gegen Kostenersatz zu gestatten; diese Unternehmen haben hiebei die Pflichten auf Grund des § 19 sinngemäß einzuhalten.
+(4) Das Eisenbahnunternehmen hat hiezu mit den anderen Eisenbahnunternehmen bzw. Unternehmen über die Ordnung aller durch den Anschluß oder die Mitbenützung geschaffenen oder berührten Rechts-, Betriebs- und Verkehrsverhältnisse eine Vereinbarung zu treffen.
+(5) Kommt eine Vereinbarung gemäß Abs. 4 in Verbindung mit Abs. 1 oder 3 binnen angemessener Frist nicht zustande, so hat auf Antrag des Unternehmens, das den Anschluß oder die Mitbenützung begehrt, die unabhängige Schiedsstelle unter Berücksichtigung angemessener Kosten und branchenüblichen Entgelt, nach dem Grundsatz der Gleichbehandlung sowie unter Berücksichtigung der öffentlichen Interessen zu entscheiden, auf welche Weise der Anschluß oder die Mitbenützung zu gestatten ist.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12146236","since":"1998-01-10"} -->
+
+§ 24a. (1) Eisenbahninfrastrukturunternehmen haben die Benützung von Schieneninfrastruktur der Haupt- oder Nebenbahnen gegen Benützungsentgelt diskriminierungsfrei zu gestatten.
+(2) Schieneninfrastruktur umfaßt den in Anlage 1 Teil A der Verordnung (EWG) Nr. 2598/70 der Kommission vom 18. Dezember 1970 zur Festlegung des Inhaltes der verschiedenen Positionen der Verbuchungsschemata des Anhanges I der Verordnung (EWG) Nr. 1108/70 definierten Umfang.
+(3) Der Zugang zur Schieneninfrastruktur nach Abs. 1 ist zu gestatten:
+- 1. Eisenbahnverkehrsunternehmen mit Sitz in Österreich, die für die Erbringung von Eisenbahnverkehrsleistungen auf Haupt- bzw. Nebenbahnen berechtigt sind;
+- 2. internationalen Gruppierungen
+  - a) wenn eines der ihnen angeschlossenen Eisenbahnunternehmen seinen Sitz in Österreich hat, für grenzüberschreitende Verkehrsleistungen von oder nach Österreich oder
+  - b) für grenzüberschreitende Verkehrsleistungen im Transit zwischen den Mitgliedstaaten, in denen die der Gruppierung angeschlossenen Eisenbahnunternehmen ihren Sitz haben;
+- 3. Eisenbahnverkehrsunternehmen, deren Tätigkeit nicht auf den Regionalverkehr beschränkt ist, mit Sitz in einem Mitgliedstaat der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, für Verkehrsleistungen im grenzüberschreitenden kombinierten Güterverkehr;
+- 4. Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, für sonstige grenzüberschreitende Verkehrsleistungen im Güterverkehr, soweit die Gegenseitigkeit gewährleistet ist und in dem Ausmaß, in dem jeweils der Zugang für Eisenbahnverkehrsunternehmen mit Sitz in Österreich zu Anlagen in dem anderen Staat gestattet wird;
+- 5. Eisenbahnunternehmen mit Sitz in anderen Staaten, soweit für den Zugang staatsvertragliche Regelungen bestehen;
+- 6. Eisenbahnunternehmen mit Sitz in anderen Staaten, wenn der Zugang im öffentlichen Verkehrsinteresse gelegen ist und wenn die Gegenseitigkeit gewährleistet ist, wobei Durchführungsbestimmungen in zwischenstaatlichen Vereinbarungen zu treffen sind.
+(4) Für die Ausübung von Zugangsrechten erforderlich sind
+- 1. der Nachweis einer aufrechten Berechtigung als Eisenbahnverkehrsunternehmen für die betreffenden Verkehrsleistungen nach den für den Sitzstaat maßgeblichen Rechtsvorschriften,
+- 2. die Sicherheitsbescheinigung (§ 24b) sowie der Nachweis der aufrechten Deckung der Haftpflicht durch Versicherung oder gleichwertige Vorkehrungen und
+- 3. die Zuweisung von Fahrwegkapazität durch Zuteilung von Zugtrassen auf Grund eines Begehrens von Unternehmen nach Abs. 3 als Zugangswerber.
+(5) Eisenbahnunternehmen haben Zugangsberechtigten im Güterverkehr auch die Benützung der für den allgemeinen Verkehr bestimmten Umschlaganlagen für den kombinierten Verkehr (Terminals) gegen angemessenen Kostenersatz und branchenübliches Entgelt zu gestatten; für Zugangsberechtigte mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum nur, soweit die Gegenseitigkeit gewährleistet ist und in dem Ausmaß, in dem jeweils die Benützung von diesen Umschlaganlagen für Eisenbahnunternehmen mit Sitz in Österreich in dem anderen Staat gestattet wird.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR12146237","since":"1998-01-10"} -->
+
+§ 24b. (1) Das Eisenbahninfrastrukturunternehmen hat auf Begehren des bzw. der Eisenbahnverkehrsunternehmen als Zugangswerber eine Sicherheitsbescheinigung auszustellen, wenn die Einhaltung der mit dem Gemeinschaftsrecht zu vereinbarenden und für die vom Antrag betroffenen Verkehrsdienste und Strecken maßgeblichen Bestimmungen über die Sicherheit und Ordnung des Eisenbahnverkehrs sowie die Sicherheit des Eisenbahnbetriebes insbesondere bezüglich Organisation, Fahrbetriebsmittel und des Personals zur Gewährleistung der Sicherheit nachgewiesen wurde. Dabei muß insbesondere der Nachweis erbracht werden, daß das Fahr- und Begleitpersonal der betroffenen Züge die erforderliche Ausbildung besitzt, um die für die Strecken maßgeblichen Verkehrsregeln einzuhalten und die im Interesse des Eisenbahnbetriebes auferlegten Sicherheitsvorschriften zu beachten. Weiters ist nachzuweisen, daß die zum Einsatz vorgesehenen Fahrbetriebsmittel hinsichtlich der für die betroffenen Strecken geltenden technischen und betrieblichen Vorschriften geprüft und geeignet sind; wenn es zur Überprüfung dessen notwendig ist, kann das Eisenbahninfrastrukturunternehmen die Durchführung einer Probefahrt auf Kosten des Zugangswerbers verlangen.
+(2) Auf Antrag des Eisenbahnverkehrsunternehmens oder des Eisenbahninfrastrukturunternehmens hat die Behörde eine angemessene Frist für die Ausstellung einer Sicherheitsbescheinigung festzusetzen. Stellt das Eisenbahninfrastrukturunternehmen eine Sicherheitsbescheinigung nicht antragsgemäß oder nicht in der von der Behörde gesetzten Frist aus, hat über Antrag die Behörde über die Ausstellung einer Sicherheitsbescheinigung zu entscheiden.
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR12146238","since":"1998-01-10"} -->
+
+§ 24c. (1) Die Wahrnehmung der Aufgaben der Zuweisungsstelle, welche die Zuweisung von Fahrwegkapazität vornimmt, obliegt dem Eisenbahninfrastrukturunternehmen für seine Schieneninfrastruktur. Das Eisenbahninfrastrukturunternehmen kann aber auch eine Vereinbarung mit einer anderen Zuweisungsstelle treffen, welche die Aufgaben in seinem Namen wahrnimmt; dies bedarf der Zustimmung der Behörde. Eisenbahnunternehmen, die sowohl Eisenbahninfrastrukturunternehmen als auch Eisenbahnverkehrsunternehmen sind, haben die Funktion als Eisenbahninfrastrukturunternehmen einschließlich der Zuweisungsstelle getrennt von anderen Unternehmensbereichen zu organisieren und im Rechnungswesen auszuweisen; ein Transfer von Mitteln vom Bereich Schieneninfrastruktur zu anderen Unternehmensbereichen ist unzulässig.
+(2) Begehren auf Zuweisung von Fahrwegkapazität sind nach den Grundsätzen der Gleichbehandlung und einer effizienten Nutzung der Schieneninfrastruktur zu erledigen; dabei sind gemeinwirtschaftliche Verkehrsdienste nach Artikel 4 der Richtlinie 95/19 des Rates vom 19. Juni 1995 über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Berechnung von Wegeentgelten (ABl. Nr. L 143, S 75) vorrangig zu berücksichtigen und ist auf sonstige im öffentlichen Interesse gebotene Systemverkehre angemessen Bedacht zu nehmen.
+(3) Das Eisenbahninfrastrukturunternehmen als Zuweisungsstelle ist berechtigt, vom Zugangswerber die Hinterlegung einer angemessenen Kaution oder eine vergleichbare Sicherstellung zu verlangen. Macht der Zugangswerber von einer ihm zugeteilten Zugtrasse keinen Gebrauch, so kann von der Kaution bzw. Sicherstellung ein angemessener Betrag für die Kosten der Bearbeitung und für die Mindereinnahmen auf Grund der unterbliebenen Nutzung der betreffenden Fahrwegkapazität abgezogen werden. Ansonsten wird die Kaution/Sicherstellung vollständig rückerstattet.
+
+## § 24d
+<!-- {"label":"§ 24d","id":"NOR12146239","since":"1998-01-10"} -->
+
+§ 24d. Das Benützungsentgelt ist insbesondere nach Art und Zeit der Verkehrsleistungen, Art einschließlich Nutzung und Abnützung der Schieneninfrastruktur sowie Marktlage festzusetzen, wobei für gleichartige Verkehrsleistungen auf demselben Markt keine Ungleichbehandlung erfolgen darf. Für Leistungen nach Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 kann eine globale Vereinbarung über die zu zahlenden Benützungsentgelte getroffen werden.
+
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR12146240","since":"1998-01-10"} -->
+
+§ 24e. Nähere Bestimmungen über die weitere Ausgestaltung der allgemeinen Kriterien für die Festsetzung des Benützungsentgeltes nach § 24d können - nach Anhörung der Eisenbahninfrastrukturunternehmen und der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH - durch Verordnung des Bundesministers für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen getroffen werden, soweit dies jeweils insbesondere zur Umsetzung der Richtlinie 95/19 des Rates vom 19. Juni 1995 über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Berechnung von Wegeentgelten (ABl. Nr. L 143, S 75) sowie zur Berücksichtigung der öffentlichen Interessen notwendig ist.
+
+## § 24f
+<!-- {"label":"§ 24f","id":"NOR12146241","since":"1998-01-10"} -->
+
+§ 24f. (1) Zugangswerber haben konkrete Begehren auf Zuweisung von Zugtrassen samt erforderlichen Angaben schriftlich an das Eisenbahninfrastrukturunternehmen als Zuweisungsstelle zu richten. Das Eisenbahninfrastrukturunternehmen hat diese Begehren nach den auf Grund dieses Bundesgesetzes vorgegebenen Kriterien zu behandeln und dem Zugangswerber binnen zwei Monaten ein verbindliches Anbot zu legen oder das Begehren begründet abzulehnen. Die Zuweisung ist im Wege einer Vereinbarung zu regeln. Zu vereinbaren sind auch die mit der Zuweisung verbundenen konkreten administrativen, technischen und finanziellen Modalitäten des Zugangs.
+(2) Richtet sich ein Begehren auf die Zuweisung einer Zugtrasse mehrerer Eisenbahninfrastrukturunternehmen, ist es jedenfalls beim Eisenbahninfrastrukturunternehmen einzubringen, auf dessen Schieneninfrastruktur sich der Anfangspunkt der Zugtrasse bezieht. Die betroffenen anderen Zuweisungsstellen sind unverzüglich zu unterrichten und ihre Stellungnahme einzuholen, die binnen eines Monats nach Erhalt der erforderlichen Angaben abzugeben ist; jede Zuweisungsstelle kann ein Begehren ablehnen. Die Entscheidung über die Zuweisung ist in Abstimmung mit den anderen Zuweisungsstellen zu treffen.
+(3) Wenn das Eisenbahninfrastrukturunternehmen binnen zwei Monaten nach Erhalt aller erforderlichen Angaben kein Anbot legt oder das Begehren nicht abgelehnt hat, kann der Zugangswerber Beschwerde an die Schiedsstelle (§ 24g) erheben. Die Schiedsstelle hat dem Eisenbahninfrastrukturunternehmen aufzutragen, dem Zugangswerber binnen vier Wochen gemäß Abs. 1 ein Anbot zu legen oder das Begehren abzulehnen. Kommt das Eisenbahninfrastrukturunternehmen dem nicht fristgerecht nach, hat die Schiedsstelle dem Zugangswerber aufzutragen, seinerseits binnen zwei Monaten ein Anbot über die Modalitäten des begehrten Zugangs vorzulegen. Wird dem nicht nachgekommen, ist die Beschwerde zurückzuweisen. Ansonsten entscheidet die Schiedsstelle ausgehend vom Anbot des Zuweisungswerbers.
+(4) Wird dem Zugangswerber ein Anbot gelegt, das aus seiner Sicht nicht den auf Grund dieses Bundesgesetzes vorgegebenen Kriterien entspricht, oder das Begehren abgelehnt, kann er dagegen Beschwerde an die Schiedsstelle erheben. Die Beschwerde hat ein begründetes Begehren zu enthalten.
+(5) Entscheidungen der Schiedsstelle sind binnen zwei Monaten nach Vorliegen aller erforderlichen Angaben zu treffen.
+(6) Ist die begehrte Zuweisung von Zugtrassen mangels aktuell verfügbarer Fahrwegkapazität nicht möglich, ist dieses Begehren bei entsprechenden Fahrplan- oder sonstigen Änderungen neuerlich zu behandeln, wenn dies der Zugangswerber ausdrücklich verlangt. Die Termine dieser Änderungen sind dem Zugangswerber bekanntzugeben.
+(7) Das Eisenbahninfrastrukturunternehmen hat allgemeine Geschäftsbedingungen über die Modalitäten des Zugangs aufzustellen.
+
+## § 24g
+<!-- {"label":"§ 24g","id":"NOR12146242","since":"1998-01-10"} -->
+
+§ 24g. (1) Beim Bundesminister für Wissenschaft und Verkehr ist eine unabhängige Schiedsstelle einzurichten; diesem obliegen die Geschäftsführungsaufgaben, und dieser hat hiefür das notwendige Personal zur Verfügung zu stellen. Der Personal- und Sachaufwand der Schiedsstelle ist vom Bund zu tragen. Bedienstete, die Geschäftsführungsaufgaben ausüben, sind im Rahmen ihrer Tätigkeit für die Schiedsstelle nur an die Anordnungen des Vorsitzenden der Schiedsstelle gebunden.
+(2) Die Schiedsstelle besteht aus einem Vorsitzenden und fünf weiteren Mitgliedern. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Das Ersatzmitglied tritt bei Verhinderung eines Mitgliedes an dessen Stelle. Der Vorsitzende und dessen Ersatzmitglied, die dem Richterstand anzugehören haben, werden vom Bundesminister für Justiz bestellt. Die übrigen Mitglieder und deren Ersatzmitglieder, die Fachleute für die einschlägigen Bereiche des Verkehrswesens sein müssen, werden vom Bundesminister für Wissenschaft und Verkehr bestellt.
+(3) Die Mitglieder der Schiedsstelle und ihre Ersatzmitglieder werden für eine Amtsdauer von fünf Jahren berufen. Sie haben bei Ablauf dieser Amtsdauer ihr Amt bis zu dessen Wiederbesetzung auszuüben. Wiederbestellungen sind zulässig. Scheidet ein Mitglied bzw. ein Ersatzmitglied vor Ablauf der Bestellungsdauer aus, so ist unter Anwendung des Abs. 2 für die restliche Bestellungsdauer ein neues Mitglied bzw. Ersatzmitglied zu bestellen.
+(4) Die Mitgliedschaft bzw. Ersatzmitgliedschaft erlischt:
+- 1. wegen Todes;
+- 2. wegen Ablaufes der Bestellungsdauer;
+- 3. wegen Verzichts;
+- 4. mit der Feststellung aller übrigen Mitglieder, daß das Mitglied bzw. Ersatzmitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist;
+- 5. mit der Feststellung aller übrigen Mitglieder, daß das Mitglied bzw. Ersatzmitglied Einladungen zu drei aufeinanderfolgenden Sitzungen ohne genügende Entschuldigung keine Folge geleistet hat;
+- 6. für den Vorsitzenden bzw. dessen Ersatzmitglied wegen Ausscheidens aus dem Richterstand.
+(5) Entscheidungen der Schiedsstelle werden mit Stimmenmehrheit gefaßt; Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Die Schiedsstelle hat sich eine Geschäftsordnung zu geben, in der einzelne ihrer Mitglieder mit der Führung der laufenden Geschäfte, unter Einschluß verfahrensrechtlicher Bescheide, betraut werden können. Die Mitglieder sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
+(6) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, hat die Schiedsstelle das AVG anzuwenden. Entscheidungen der Schiedsstelle unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Die Erhebung einer Beschwerde an den Verwaltungsgerichtshof ist gegen Entscheidungen nach § 24f zulässig.
+(7) Die Mitglieder haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld. Der Bundesminister für Wissenschaft und Verkehr kann im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Umfang der von der Schiedsstelle zu besorgenden Aufgaben durch Verordnung pauschalierte Beträge für das Sitzungsgeld der Mitglieder festlegen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12146270","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 25. Die Zuständigkeit zur Bestellung oder Auferlegung von Leistungen nach der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 richtet sich auf Bundesseite nach den Aufgaben gemäß den besonderen bundesgesetzlichen Bestimmungen. Diese gesondert geregelten Bestellzuständigkeiten des Bundes beziehen sich nicht auf die Schülerfreifahrten und Lehrlingsfreifahrten nach dem Familienlastenausgleichsgesetz 1967.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12146271","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 26. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 15/1998)
+(2) Ein Eisenbahnunternehmen, dessen Vermögen dem Heimfall (§ 31) unterliegt, bedarf zur Aufnahme von Darlehen der Genehmigung des Bundesministeriums für Verkehr und Elektrizitätswirtschaft im Einvernehmen mit dem Bundesministerium für Finanzen; sie darf nur erteilt werden, wenn öffentliche Interessen nicht entgegenstehen.
+(3) Die Veräußerung oder Verpachtung einer Eisenbahn oder Eisenbahnstrecke sowie die sonstige Überlassung des ganzen oder eines Teiles des Betriebes bedarf der Genehmigung der Behörde; sie ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen.
+(4) Die Veräußerung oder Belastung von Liegenschaften, die Eisenbahnanlagen sind, bedarf der Genehmigung der Behörde; das gleiche gilt für die Vermietung und die Verpachtung mit einer mehr als einjährigen Kündigungsfrist. Die Genehmigung darf nur erteilt werden, wenn öffentliche Interessen nicht entgegenstehen.
+(5) Wurden die in Abs. 2 bis 4 bezeichneten Rechtsakte ohne Genehmigung gesetzt, so sind sie, unbeschadet der Bestimmungen des § 54 Abs. 2, nichtig.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12146272","since":"1957-03-08"} -->
 
@@ -151,6 +357,24 @@ Rechte des Eisenbahnunternehmens.
 <!-- {"label":"§ 28","id":"NOR12146273","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
 
 § 28. Die Behörde hat Nebenbahnen, Straßenbahnen und Seilbahnen Erleichterungen von den ihnen nach den §§ 19 bis 27 und 45 obliegenden Verpflichtungen zu gewähren, soweit hiedurch die Sicherheit der Betriebsführung nicht gefährdet ist und private Rechte oder öffentliche Interessen nicht entgegenstehen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12146274","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+Betriebseinstellung.
+§ 29. (1) Auf Antrag des Eisenbahnunternehmens hat die Behörde, abgesehen von einer betriebsbedingten Einstellung (§ 19), die vorübergehende oder dauernde Einstellung einer Eisenbahnstrecke bzw. eines -streckenteiles zu bewilligen, wenn seine Weiterführung dem Eisenbahnunternehmen wirtschaftlich nicht mehr zugemutet werden kann. Die Bewilligung zur dauernden Einstellung darf nur erteilt werden, wenn Bemühungen des antragstellenden Unternehmens um eine Übernahme der Eisenbahnstrecke bzw. des -streckenteiles zu kaufmännisch gerechtfertigten Bedingungen erfolglos blieben; zur Überprüfung dessen kann die Behörde erforderlichenfalls eine öffentliche Interessentensuche veranlassen. Vor der Erteilung von Bewilligungen ist der Landeshauptmann, sofern er nicht selbst zuständig ist, anzuhören.
+(1a) Die Anwendung der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 bleibt unberührt.
+(2) Wird die gänzliche und dauernde Einstellung einer Eisenbahnstrecke bzw. eines -streckenteiles bewilligt, so hat die Behörde gleichzeitig die Konzession insoweit für erloschen zu erklären.
+(3) Bei den Bahnen gemäß § 12 Abs. 2 und 3 hat der Landeshauptmann, dessen örtlicher Wirkungsbereich betroffen ist, zu entscheiden, welche Eisenbahnanlagen zu beseitigen und welche baulichen Maßnahmen zur Herstellung des Zustandes zu treffen sind, der dem vor dem Bau der Eisenbahn bestandenen entspricht, wobei auf öffentliche Interessen, insbesondere auf die Belange der öffentlichen Sicherheit, Bedacht zu nehmen ist. Wenn es sich um die Beseitigung von Eisenbahnanlagen auf Straßen handelt, ist die zuständige Straßenverwaltung anzuhören.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12146275","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+Erlöschen der Konzession.
+§ 30. Die Konzession erlischt:
+- a) mit Zeitablauf;
+- b) bei Nichteinhaltung der in der Konzession festgesetzten Betriebseröffnungsfrist (§ 17 Abs. 4 und § 17a Abs. 2), durch Erklärung der Behörde bei gänzlicher und dauernder Einstellung (§ 29 Abs. 2) oder bei Konzessionsentzug (§ 17a Abs. 2 und § 56);
+- c) mit dem Tod oder dem sonstigen Erlöschen der Rechtspersönlichkeit des Konzessionsinhabers.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12146276","since":"1957-03-08"} -->
@@ -188,6 +412,15 @@ Baugenehmigung.
 (2) In der eisenbahnrechtlichen Baugenehmigung ist über alle gegen das Bauvorhaben erhobenen Einwendungen sowie über alle sonst vom Bauvorhaben berührten Interessen zu entscheiden, soweit es sich nicht um zivilrechtliche Ansprüche handelt; diese sind auf den Zivilrechtsweg zu verweisen.
 (3) Einwendungen, die eine Verletzung subjektiver öffentlicher Rechte zum Inhalt haben, sind als unbegründet abzuweisen, wenn der durch die eisenbahnrechtliche Baugenehmigung entstehende Vorteil für die Öffentlichkeit größer ist als der Nachteil, der der Partei durch die Genehmigung des Bauvorhabens erwächst.
 (4) In der eisenbahnrechtlichen Baugenehmigung ist eine angemessene Frist vorzuschreiben, innerhalb der der Bau auszuführen und der Betrieb zu eröffnen ist. Die Behörde kann auf rechtzeitig gestellten Antrag diese Frist verlängern. Wird die Frist ohne zwingende Gründe nicht eingehalten, so hat die Behörde die eisenbahnrechtliche Baugenehmigung für erloschen zu erklären.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12146281","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+§ 36. (1) Die Lage der Hoch- und Kunstbauten und der ortsfesten eisenbahntechnischen Einrichtungen unterliegt der eisenbahnrechtlichen Baugenehmigung.
+(2) Die Hoch- und Kunstbauten selbst sind von der Behörde zusätzlich zu genehmigen. Vor dieser Genehmigung ist bei Hochbauten der Landeshauptmann, sofern dieser zur Erteilung der Genehmigung nicht selbst zuständig ist, anzuhören.
+(3) Eisenbahntechnische Einrichtungen und Fahrbetriebsmittel sind durch den Bundesminister für öffentliche Wirtschaft und Verkehr auf Grund von Typenplänen oder von der Behörde im Einzelfall zu genehmigen.
+(4) Die in den Abs. 1 bis 3 vorgesehenen Genehmigungen sind nach Maßgabe der Erfordernisse der Sicherheit und Ordnung des Betriebes und Verkehrs sowie des Standes der technischen Entwicklung zu erteilen.
+(5) Im Rahmen eines Genehmigungsverfahrens kann die Behörde insbesondere auch anordnen, daß eine zeitlich befristete Erprobung von Fahrbetriebsmitteln außerhalb von Beförderungen im allgemeinen Personen-, Reisegepäck- oder Güterverkehr zu erfolgen hat, sofern dies für eine ausreichende Beurteilung der Erfordernisse der Sicherheit und Ordnung des Betriebes und Verkehrs notwendig erscheint. Dabei kann die Behörde die näheren Kriterien für die Erprobung festlegen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12146282","since":"1957-03-08"} -->
@@ -340,6 +573,11 @@ Strafen, Verwalterbestellung.
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 45 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
 - 3. die Ahndung von Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 500 S (§ 50 VStG).
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR12146243","since":"1998-01-10"} -->
+
+§ 54a. Wer eine öffentliche Eisenbahn ohne die erforderliche Konzession oder eine nicht-öffentliche Eisenbahn ohne die erforderliche Genehmigung baut oder betreibt, begeht eine Verwaltungsübertretung und ist hiefür von der Behörde (§ 12) mit einer Geldstrafe bis zu 100 000 S zu bestrafen.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12146300","since":"1957-03-08"} -->
 
@@ -415,6 +653,15 @@ VII.
 - 33. das Gesetz über Kreuzungen von Eisenbahnen und Straßen vom 4. Juli 1939, Deutsches RGBl. I S. 1211,
 - 34. die Verordnung über die Einführung des Gesetzes über Kreuzungen von Eisenbahnen und Straßen in den Reichsgauen der Ostmark und im Reichsgau Sudetenland vom 13. Juli 1940, Deutsches RGBl. I S. 988,
 - 35. die Verordnung zur Durchführung des Gesetzes über Kreuzungen von Eisenbahnen und Straßen vom 5. Juli 1939, Deutsches RGBl. I S. 1215 und 36. die zweite Verordnung zur Durchführung des Gesetzes über Kreuzungen von Eisenbahnen und Straßen vom 30. August 1941, Deutsches RGBl. I S. 546.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12146304","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+
+ABSCHNITT VIII.
+Übergangsbestimmungen.
+§ 59. (1) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits bestehenden Eisenbahnen bleiben im Genuß der ihnen in diesem Zeitpunkt zustehenden Begünstigungen.
+(2) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen finden unter der Voraussetzung, daß die Sicherheit und Ordnung des Eisenbahnbetriebes und Eisenbahnverkehrs gewahrt ist, auf bereits bestehende Eisenbahnen nur insofern Anwendung, als die hiedurch bedingten Änderungen keine unverhältnismäßig hohen Kosten verursachen.
+(3) Bundeseigene Eisenbahnen im Sinn des § 14 Abs. 2 bzw. Abs. 5 bedürfen für die Erbringung von Verkehrsleistungen in dem zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 15/1998 bestehenden Umfang keiner Konzession nach § 17 Abs. 2a.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12146305","since":"1957-03-08"} -->
