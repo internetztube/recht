@@ -689,6 +689,32 @@ Dienstverhältnisses.
 Dienstleistung bei Bundesministerien.
 § 78. Die Zuteilung des Richters zu einem Bundesministerium oder zu einem unmittelbar einem Bundesministerium angegliederten Amt ist nur zulässig, wenn er während der letzten fünf Jahre mindestens sehr gut qualifiziert war.
 
+## § 79
+<!-- {"label":"§ 79","id":"NOR12094640","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+Außerdienststellung
+§ 79. (1) § 17 Abs. 1 bis 3 und 5 und die §§ 18 und 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßnahme anzuwenden, daß anstelle einer Verfügung im Sinne des § 17 Abs. 2 oder 3 BDG 1979 § 82 anzuwenden ist.
+(2) Dem § 17 Abs. 1 BDG 1979 ist bei der Geschäftsverteilung Rechnung zu tragen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12094643","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+**Unfreiwillige Versetzung auf eine andere Planstelle**
+§ 82. (1) Der Richter ist auf Grund eines Beschlusses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
+- 1. vom Richter nicht verschuldete, außerhalb seiner Amtsausübung gelegene Umstände sein Ansehen und seine Tätigkeit auf seiner Planstelle dauernd so schwer beeinträchtigen, daß das Verbleiben des Richters auf seiner Planstelle der Rechtspflege zum Abbruch gereichen würde;
+- 2. der Richter ein Angehörigenverhältnis im Sinne des § 34 zu einem anderen, bei demselben Gericht ernannten Richter begründet hat oder sich von einem solchen Richter an Kindesstatt hat annehmen lassen;
+- 3. der Richter die Voraussetzungen eines der im § 17 Abs. 2 BDG 1979 angeführten Tatbestände erfüllt.
+(2) Ist die Versetzung des Richters auf eine andere Planstelle aus den im Abs. 1 Z 3 genannten Gründen nicht möglich, hat das Dienstgericht dies mit Beschluß auszusprechen. Der Richter ist sodann für die Dauer der Mandatsausübung außer Dienst zu stellen.
+(3) Für eine Entscheidung gemäß Abs. 1 Z 3 oder Abs. 2 ist der Oberste Gerichtshof als Dienstgericht zuständig. Der Oberste Gerichtshof hat vor einer solchen Entscheidung dem gemäß § 17 Abs. 4 oder Abs. 5 BDG 1979 in Betracht kommenden Organ Gelegenheit zur Stellungnahme zu geben.
+(4) Die vorstehenden Bestimmungen finden auf Richter des Verwaltungsgerichtshofes mit der Maßgabe Anwendung, daß das Dienstgericht die Vollversammlung des Verwaltungsgerichtshofes ist.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12094644","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+Anspruch auf Versetzung in den zeitlichen Ruhestand.
+§ 83. (1) Der Richter hat Anspruch auf Versetzung in den zeitlichen Ruhestand, wenn er dienstunfähig ist.
+(2) Der Anspruch besteht auch ohne Nachweis der Dienstunfähigkeit, wenn der Richter eine der in § 17 oder § 19 BDG 1979 angeführten Funktionen innehat.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12094645","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
 
