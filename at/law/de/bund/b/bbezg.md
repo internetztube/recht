@@ -157,10 +157,10 @@ sind nach den für Bundesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 (2) Abs. 1 und die §§ 13 und 14 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40010917","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40060210","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Anrechnungsbetrag**
-§ 13. (1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Bundesgesetz, so hat der Bund an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
+§ 13. (1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Bundesgesetz, so hat der Bund an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten. Als Pensionsversicherungsträger gelten auch die Versorgungseinrichtungen der gesetzlichen beruflichen Vertretungen der nach § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, von der Pensionsversicherung ausgenommenen Personen.
 (2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
 (3) Der Anrechnungsbetrag beträgt 23,6% der Beitragsgrundlage gemäß § 12 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
 (4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
@@ -226,3 +226,9 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 (2) Die §§ 12 Abs. 1 und 13 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2000 treten mit 1. Oktober 2000 in Kraft.
 (3) Der Titel in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001 tritt mit 1. August 1997 in Kraft. § 2 Abs. 1 und § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001 treten mit 1. Jänner 2002 in Kraft.
 (4) § 3 Abs. 3 und § 6 Abs. 1, 1a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2003 treten mit 1. Juli 2003 in Kraft.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 142/2004**
+§ 22. § 13 Abs. 1 letzter Satz gilt auch für jene Fälle, in denen ab dem 1. August 1997 ein Anrechnungsbetrag an die Pensionsversicherungsanstalt (die Pensionsversicherungsanstalt der Angestellten) überwiesen wurde. Der Anwendung des § 13 Abs. 1 letzter Satz steht die Rechtskraft bereits ergangener Entscheidungen nicht entgegen. In diesen Fällen sind die Anrechnungsbeträge auf Antrag von der Pensionsversicherungsanstalt mit dem Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG aufzuwerten und bis zum 31. März 2005 an die im § 13 Abs. 1 letzter Satz angeführten Versorgungseinrichtungen zu überweisen.
