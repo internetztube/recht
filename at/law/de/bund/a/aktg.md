@@ -1932,12 +1932,12 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (6) Der gemeinsame Vertreter hat das Verfahren nach Rücknahme sämtlicher Anträge von Aktionären weiterzuführen, soweit nach seiner pflichtgemäßen Beurteilung ein Erfolg seines Antrags zu erwarten ist.
 
 ## § 225g
-<!-- {"label":"§ 225g","id":"NOR12038738","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 225g","id":"NOR12040417","since":"1998-04-03","amended_by":"BGBl. I Nr. 11/1998"} -->
 
 **Gremium zur Überprüfung des Umtauschverhältnisses**
 § 225g. (1) Das Gericht kann ein Gutachten des Gremiums zur Überprüfung des Umtauschverhältnisses einholen; auf Antrag einer Partei ist ein solches Gutachten einzuholen. Das Gutachten ist unverzüglich zu erstatten.
 (2) Das Gremium hat sich aus einem Vorsitzenden und zwei Beisitzern gemäß § 225m Abs. 2 Z 2 zusammenzusetzen; wenn an der Verschmelzung eine börsennotierte Gesellschaft beteiligt ist, so haben dem Gremium je ein weiterer Beisitzer gemäß § 225m Abs. 2 Z 3 lit. a und b anzugehören.
-(3) Die Geschäftsführung für das Gremium und dessen Kanzleigeschäfte obliegen der Wiener Börsekammer.
+(3) Die Geschäftsführung für das Gremium und dessen Kanzleigeschäfte obliegen der BWA.
 (4) Der Vorsitzende leitet die Sitzungen des Gremiums und hat dieses unverzüglich einzuberufen, wenn ein Gericht einen Auftrag zur Erstattung eines Gutachtens erteilt hat.
 (5) Das Gremium ist beschlußfähig, wenn alle gemäß Abs. 2 erforderlichen Mitglieder anwesend sind; bei vorhersehbarer Verhinderung eines Mitglieds hat der Vorsitzende oder dessen Stellvertreter für die Ladung eines Ersatzmitglieds zu sorgen. Die Beschlußfassung des Gremiums erfordert mehr als die Hälfte sämtlicher Stimmen; eine Stimmenthaltung ist unzulässig.
 (6) Das Gremium kann vor Erstattung seines Gutachtens ihm nicht angehörige Sachverständige beauftragen, Befunde aufzunehmen bzw. Gutachten zu erstatten; die Kosten dieser Sachverständigen sind Kosten des Verfahrens (§ 225l Abs. 1).
