@@ -12,6 +12,18 @@ language_status: "official"
 
 # Exekutionsfähigkeit von Vergleichen von Vertrauensmännern der Gemeinde
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12019824","since":"1907-06-06","amended_by":"RGBl. Nr. 59/1907"} -->
+
+**§ 1.**
+Vor dem aus Vertrauensmännern der Gemeinde gebildeten Vermittlungsamte können zwischen streitenden Parteien im Sinne dieses Gesetzes wirksame Vergleiche abgeschlossen werden:
+a) über Geldforderungen und Ansprüche auf bewegliche Sachen;
+b) in Streitigkeiten über Bestimmung oder Berichtigung von Grenzen unbeweglicher Güter oder über Grunddienstbarkeiten;
+c) in Streitigkeiten über die Dienstbarkeit der Wohnung;
+d) in Besitzstreitigkeiten.
+Zum Abschlusse eines solchen Vergleiches ist die gleichzeitige Anwesenheit von wenigstens zwei Vertrauensmännern erforderlich.
+Von Vergleichen, durch welche das Eigentum an einer grundbücherlich eingetragenen Liegenschaft oder an Teilen derselben übertragen wird oder ein Grundbuchskörper eine Änderung erfährt, hat das Vermittlungsamt von Amts wegen dem Vermessungsbeamten Mitteilung zu machen. Der Vergleichsverhandlung kann in derartigen Fällen zum Zwecke der Darstellung der Liegenschaftsgrenzen auf Antrag der Parteien ein zur Verfassung und Beglaubigung geometrischer Pläne (Situationspläne) ermächtigter Sachverständiger beigezogen werden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12019826","since":"1869-11-15"} -->
 
@@ -51,7 +63,31 @@ Das Amtsbuch ist durch sorgfältige Aufbewahrung gegen jeden Mißbrauch zu schü
 § 7. Den betheiligten Parteien ist auf mündliches oder schriftliches Ansuchen über den abgeschlossenen Vergleich eine Amtsurkunde auszufertigen.
 Diese Amtsurkunde hat unter Beziehung der Zahl des Bandes des Amtsbuches eine wortgetreue Abschrift des in dasselbe Eingetragenen (§. 5) zu enthalten; sie ist von dem Gemeindevorsteher und einem Mitgliede des Vermittlungsamtes zu unterschreiben und mit dem Gemeindesiegel zu versehen.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12019831","since":"1907-06-06","amended_by":"RGBl. Nr. 59/1907"} -->
+
+**§ 8.**
+Die vor dem Vermittlungsamte der Gemeinde in Gemäßheit der vorstehenden Bestimmungen abgeschlossenen Vergleiche haben die Kraft gerichtlicher Vergleiche und es sind die den Bestimmungen des § 7 entsprechenden Amtsurkunden über solche Vergleiche den amtlichen Ausfertigungen gerichtlicher Vergleiche gleichzuachten.
+Auf Grund von Vergleichen, durch welche eine Katastralparzelle geteilt wird (§ 1, lit. b), kann diese Teilung im Grundbuche nur dann durchgeführt werden, wenn die Beschreibung oder geometrische Darstellung der Teilung in der Amtsurkunde oder in einem ihr beigefügten Situationsplane den bestehenden Vorschriften entspricht.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12019832","since":"1907-06-06","amended_by":"RGBl. Nr. 59/1907"} -->
+
+**§ 9.**
+Wenn sich die Parteien auf Zahlung einer Geldsumme bis einschließlich zweihundert Kronen an den Berechtigten verglichen haben, ist bei Eintragung des Vergleiches in das Amtsbuch derjenige Stempel zu verwenden, der nach Skala II samt außerordentlichem Zuschlage auf den Vergleichsbetrag entfällt.
+Bei Eintragung von Vergleichen:
+a) in Streitigkeiten über die Bestimmung oder Berichtigung der Grenzen unbeweglicher Güter, wenn dadurch eine Vermögensübertragung von einer der beteiligten Personen an die andere oder an einen Dritten nicht erfolgt,
+b) in Besitzstreitigkeiten, wenn der Vergleich sich auf die Wiederherstellung des gestörten Besitzes beschränkt,
+ist der Stempel von einer Krone zu verwenden.
+In allen anderen Fällen ist für die Eintragung von Vergleichen in das Amtsbuch die Gebühr wie von gerichtlichen Vergleichen zu entrichten und hat das Vermittlungsamt innerhalb acht Tagen nach Abschluß des Vergleiches zum Zwecke der Gebührenbemessung einen stempelfreien Auszug aus dem Amtsbuche dem zur Bemessung zuständigen Amte zu übergeben.
+Alle vor dem Vermittlungsamte aufgenommenen Protokolle, die bei demselben überreichten Ansuchen und Eingaben und die erste Ausfertigung einer Amtsurkunde sind stempelfrei. Die weiteren Ausfertigungen einer Amtsurkunde unterliegen demselben Stempel wie Ausfertigungen gerichtlicher Vergleiche.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12019834","since":"1869-11-15"} -->
 
 § 11. Die Minister der Justiz, des Innern und der Finanzen sind mit dem Vollzuge dieses Gesetzes beauftragt.
+
+## Art. 1 § 10
+<!-- {"label":"Art. 1 § 10","id":"NOR12019833","since":"1907-06-06"} -->
+
+§. 10. (Anm.: Aufgehoben durch Art. III Abs. 4 RGBl. Nr. 59/1907.)
