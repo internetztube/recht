@@ -67,8 +67,8 @@ Allgemeine Bestimmungen.
 **Versetzung in den zeitlichen Ruhestand**
 § 2. (1) Der Bundestheaterbedienstete hat Anspruch auf Versetzung in den zeitlichen Ruhestand, wenn er
 - a) dienstunfähig ist, sich jedoch die Wiedererlangung seiner Dienstfähigkeit voraussehen läßt, oder
-- b) dauernd unfähig geworden ist, einen seiner Ausbildung, seinen Fähigkeiten und seinen Kenntnissen entsprechenden Dienst in den Bundestheatern zu versehen, er aber das 60. Lebensjahr noch nicht vollendet hat.
-(2) Der Bundestheaterbedienstete kann vom Dienstgeber – ungeachtet eines noch nicht abgelaufenen Dienstvertrages – in den zeitlichen Ruhestand versetzt werden, wenn er dauernd unfähig ist, seinen Dienstposten ordnungsgemäß zu versehen, das 60. Lebensjahr aber noch nicht vollendet hat.
+- b) dauernd unfähig geworden ist, einen seiner Ausbildung, seinen Fähigkeiten und seinen Kenntnissen entsprechenden Dienst in den Bundestheatern zu versehen, er aber seinen 738. Lebensmonat noch nicht vollendet hat.
+(2) Der Bundestheaterbedienstete kann vom Dienstgeber – ungeachtet eines noch nicht abgelaufenen Dienstvertrages – in den zeitlichen Ruhestand versetzt werden, wenn er dauernd unfähig ist, seinen Dienstposten ordnungsgemäß zu versehen, seinen 738. Lebensmonat aber noch nicht vollendet hat.
 (3) Der Bundestheaterbedienstete ist von Amts wegen in den zeitlichen Ruhestand zu versetzen, wenn er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist, sofern nicht die Voraussetzungen für die Versetzung in den dauernden Ruhestand vorliegen.
 (4) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst ist eine dazwischenliegende, im Urlaubsverhältnis zugebrachte Zeit überhaupt nicht als Unterbrechung anzusehen. Bei Berechnung der einjährigen krankheitsbedingten Abwesenheit vom Dienst ist eine dazwischenliegende Dienstleistung nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer des unmittelbar vorherliegenden Krankenstandes erreicht. In diesem Fall ist das Jahr erst vom Ende der zwischen den beiden Krankheitsperioden gelegenen Dienstleistung an zu rechnen. Bei einer dazwischenliegenden Dienstleistung von kürzerer Dauer sind bei Berechnung des einjährigen Krankenstandes die einzelnen Abschnitte der krankheitsbedingten Abwesenheit vom Dienst zusammenzurechnen.
 (5) Der infolge Dienstunfähigkeit in den zeitlichen Ruhestand versetzte Bundestheaterbedienstete ist verpflichtet, sich auf Anordnung des Dienstgebers einer Untersuchung zur Prüfung des Fortbestandes seiner Dienstunfähigkeit zu unterwerfen. Außerdem hat er jede erwerbsmäßige Tätigkeit vor ihrer Aufnahme vom Dienstgeber genehmigen zu lassen.
@@ -328,9 +328,10 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 138/1997**
 § 18c. (Anm.: Abs. 1 bis 3 treten mit 1.1.2003 in Kraft)
-(4) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 8 in Verbindung mit § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder, Bläser und Solosänger, die zur Erlangung eines Ruhegenusses im Ausmaß der vollen Ruhegenußbemessungsgrundlage 32 Jahre und 11 Monate anrechenbare Gesamtdienstzeit benötigen, um 1,87 Prozentpunkte.
+(4) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 8 in Verbindung mit § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder und Solosänger, die zur Erlangung eines Ruhegenusses im Ausmaß der vollen Ruhegenußbemessungsgrundlage 32 Jahre und 11 Monate anrechenbare Gesamtdienstzeit benötigen, um 1,87 Prozentpunkte.
 (5) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 8 in Verbindung mit § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für die sonstigen Bundestheaterbediensteten, die zur Erlangung eines Ruhegenusses im Ausmaß der vollen Ruhegenußbemessungsgrundlage 40 Jahre anrechenbare Gesamtdienstzeit benötigen, um 1,5 Prozentpunkte.
-(6) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder, Bläser und Solosänger, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,87 Prozentpunkte.
+(6) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder und Solosänger, die ihr
+60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,87 Prozentpunkte.
 (7) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Bundestheaterbedienstete, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,5 Prozentpunkte.
 
 ## § 18g
@@ -354,6 +355,28 @@ Versetzung in den Ruhestand
 (5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 10 Abs. 2 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
 (6) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Bundestheaterbediensteten des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
+
+## § 18h
+<!-- {"label":"§ 18h","id":"NOR40021091","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+§ 18h. (1) Für Bundestheaterbedienstete, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 2 Abs. 1 und 2, § 2a Abs. 1 und Abs. 2 Z 1 und 3 bis 5 und in § 4 Abs. 3 angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich 1. Oktober 1940 ............... 720.
+2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
+2. Jänner 1941 bis 1. April 1941 ................. 724.
+2. April 1941 bis 1. Juli 1941 ................... 726.
+2. Juli 1941 bis 1. Oktober 1941 ................. 728.
+2. Oktober 1941 bis 1. Jänner 1942 ............... 730.
+2. Jänner 1942 bis 1. April 1942 ................. 732.
+2. April 1942 bis 1. Juli 1942 ................... 734.
+2. Juli 1942 bis 1. Oktober 1942 ................. 736.
+(2) Der Kürzungsprozentsatz beträgt abweichend von § 5 Abs. 2 (ab 1. Jänner 2003: § 5b Abs. 2) für Ruhegenüsse,
+- 1. die erstmals im Jahr 2000 gebühren, 0,1667 Prozentpunkte,
+- 2. die erstmals im Jahr 2001 gebühren, 0,1834 Prozentpunkte,
+- 3. die erstmals im Jahr 2002 gebühren, 0,2 Prozentpunkte,
+- 4. die erstmals im Jahr 2003 gebühren, 0,2167 Prozentpunkte,
+- 5. die erstmals im Jahr 2004 gebühren, 0,2333 Prozentpunkte.
+(3) Bläsern bleibt die Höhe ihrer bis zum 30. September 2000 erworbenen Anwartschaften auf Pensionsversorgung gewahrt.
+(4) Auf Bundestheaterbedienstete, die bis spätestens 30. Juni 2000 einen Antrag nach § 2a Abs. 1 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 2a Abs. 1 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12094453","since":"1958-09-01"} -->
