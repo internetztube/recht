@@ -18,10 +18,10 @@ language_status: "official"
 § 1. Die Rechtsanwaltsprüfung soll die für die Ausübung des Rechtsanwaltsberufs notwendigen Fähigkeiten und Kenntnisse des Prüfungswerbers, im besonderen seine Gewandtheit bei der Einleitung und Besorgung der einem Rechtsanwalt übertragenen öffentlichen und privaten Angelegenheiten sowie seine Eignung zur Abfassung von Rechtsurkunden und Rechtsgutachten sowie zum geordneten schriftlichen und mündlichen Vortrag einer Rechts- und Sachlage nachweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12036016","since":"1992-04-01","amended_by":"BGBl. Nr. 176/1992"} -->
+<!-- {"label":"§ 2","id":"NOR12036528","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 2. (1) Die Rechtsanwaltsprüfung besteht aus zwei Teilprüfungen. Die erste Teilprüfung kann nach Erlangung des Doktorates der Rechte oder, für Absolventen des Diplomstudiums nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften, des Magisteriums der Rechtswissenschaften und einer praktischen Verwendung im Ausmaß von zwei Jahren, hievon mindestens neun Monate bei Gericht und mindestens ein Jahr bei einem Rechtsanwalt, abgelegt werden. Die zweite Teilprüfung kann nach bestandener erster Teilprüfung und einer weiteren praktischen Verwendung im Ausmaß von einem Jahr und sechs Monaten, hievon mindestens ein Jahr bei einem Rechtsanwalt, abgelegt werden.
-(2) Voraussetzung für die Ablegung der Teilprüfungen ist überdies die Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
+§ 2. (1) Die Rechtsanwaltsprüfung kann nach Erlangung des Doktorates der Rechte oder, für Absolventen des Diplomstudiums nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften, des Magisteriums der Rechtswissenschaften und einer praktischen Verwendung im Ausmaß von drei Jahren, hievon mindestens neun Monate bei Gericht und mindestens zwei Jahre bei einem Rechtsanwalt, abgelegt werden.
+(2) Voraussetzung für die Ablegung der Rechtsanwaltsprüfung ist überdies die Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12033857","since":"1986-07-01"} -->
@@ -39,19 +39,19 @@ language_status: "official"
 § 5. Die Kanzleigeschäfte der Rechtsanwaltsprüfungskommissionen werden von den Oberlandesgerichten geführt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12033859","since":"1986-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR12036529","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 6. Über die Zulassung zu den Teilprüfungen der Rechtsanwaltsprüfung entscheidet auf Antrag des Prüfungswerbers der Präses der Kommission im Einvernehmen mit der Rechtsanwaltskammer, in deren Liste der Prüfungswerber eingetragen ist oder zuletzt war. Auf begründeten Antrag ist die Ablegung der Prüfung vor der Rechtsanwaltsprüfungskommission am Sitz eines anderen Oberlandesgerichts zu bewilligen.
+§ 6. Über die Zulassung zur Rechtsanwaltsprüfung entscheidet auf Antrag des Prüfungswerbers der Präses der Kommission im Einvernehmen mit der Rechtsanwaltskammer, in deren Liste der Prüfungswerber eingetragen ist oder zuletzt war. Auf begründeten Antrag ist die Ablegung der Prüfung vor der Rechtsanwaltsprüfungskommission am Sitz eines anderen Oberlandesgerichts zu bewilligen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12033860","since":"1986-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR12036530","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 7. Dem Antrag auf Zulassung zu den Teilprüfungen der Rechtsanwaltsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, Promotionsurkunde beziehungsweise Magisterdiplom, die Zeugnisse über die praktische Verwendung des Prüfungswerbers, der Beleg über die Einzahlung der Prüfungsgebühr und der Nachweis der Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen, dem Antrag auf Zulassung zur zweiten Teilprüfung auch das Zeugnis über die erste Teilprüfung.
+§ 7. Dem Antrag auf Zulassung zur Rechtsanwaltsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, Promotionsurkunde beziehungsweise Magisterdiplom, die Zeugnisse über die praktische Verwendung des Prüfungswerbers, der Beleg über die Einzahlung der Prüfungsgebühr und der Nachweis der Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12033861","since":"1986-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR12036531","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 8. Gegen die Nichtzulassung zu den Teilprüfungen der Rechtsanwaltsprüfung steht dem Prüfungswerber das Recht auf Berufung an die Oberste Berufungs- und Disziplinarkommission zu. § 5a der Rechtsanwaltsordnung ist sinngemäß anzuwenden.
+§ 8. Gegen die Nichtzulassung zur Rechtsanwaltsprüfung steht dem Prüfungswerber das Recht auf Berufung an die Oberste Berufungs- und Disziplinarkommission zu. § 5a der Rechtsanwaltsordnung ist sinngemäß anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12033862","since":"1986-07-01"} -->
@@ -69,19 +69,19 @@ language_status: "official"
 § 11. Der Prüfungssenat besteht aus vier Mitgliedern, davon zwei aus dem Kreis der Richter und zwei aus dem Kreis der Rechtsanwälte; den Vorsitz führt der Präses oder sein Stellvertreter, bei deren Verhinderung der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12033865","since":"1986-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR12036532","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgaben für die schriftliche Prüfung der ersten Teilprüfung sind von den Mitgliedern des Prüfungssenats aus dem Kreis der Richter auszuwählen, die für die schriftliche Prüfung der zweiten Teilprüfung von den Prüfungskommissären aus dem Kreis der Rechtsanwälte.
-(2) Die Rechtsgebiete gemäß § 20 Abs. 2 Z 2 bis 6 sind jedenfalls von den Rechtsanwälten zu prüfen.
+§ 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgaben für die schriftliche Prüfung gemäß § 13 Z 1 und 2 sind jedenfalls von den Prüfungskommissären aus dem Kreis der Rechtsanwälte auszuwählen.
+(2) Die Rechtsgebiete gemäß § 20 Z 4 bis 8 sind jedenfalls von den Rechtsanwälten zu prüfen.
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12033866","since":"1986-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12036533","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 13. (1) Bei der schriftlichen Prüfung der ersten Teilprüfung hat der Prüfungswerber an Hand von Gerichtsakten aus dem Zivil- und aus dem Strafrecht je eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz auszuarbeiten.
-(2) Bei der schriftlichen Prüfung der zweiten Teilprüfung hat der Prüfungswerber auszuarbeiten:
-- 1. im Zivilrecht auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung oder Antrag, allfällige Gegenäußerung und Entscheidung im außerstreitigen Verfahren,
-- 2. im Verwaltungsrecht (mit Einschluß des Abgabenrechts) auf Grund eines Bescheides eine Rechtsmittelschrift oder eine Beschwerde an den Verfassungs- oder an den Verwaltungsgerichtshof.
+§ 13. Bei der schriftlichen Prüfung hat der Prüfungswerber auszuarbeiten:
+- 1. im Zivilrecht auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung oder Antrag, allfällige Gegenäußerung und Entscheidung im außerstreitigen Verfahren oder an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz,
+- 2. im Verwaltungsrecht (mit Einschluß des Abgabenrechts) auf Grund eines Bescheides eine Rechtsmittelschrift oder eine Beschwerde an den Verfassungs- oder an den Verwaltungsgerichtshof,
+- 3. im Strafrecht an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12033867","since":"1986-07-01"} -->
@@ -89,10 +89,9 @@ language_status: "official"
 § 14. Der Prüfungswerber hat in den schriftlichen Arbeiten anzuführen, welche Hilfsmittel (§ 16 zweiter Satz) er bei deren Ausarbeitung benützt hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12033868","since":"1986-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12036534","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 15. (1) Die schriftlichen Aufgaben sind derart auszuwählen, daß sie bei durchschnittlicher Fähigkeit jeweils innerhalb von acht Stunden gelöst werden können. Bezüglich der Aufgabe gemäß § 13 Abs. 2 Z 2 ist dem Prüfungswerber zugleich mit der Verständigung über den Zeitpunkt (§ 9) das besondere Rechtsgebiet, dem die Aufgabe entnommen ist, bekanntzugeben.
-(2) Bei der Auswahl und der Beurteilung der zivilrechtlichen Arbeit der ersten Teilprüfung ist vor allem auf das Verfahrensrecht Bedacht zu nehmen.
+§ 15. Die schriftlichen Aufgaben sind derart auszuwählen, daß sie bei durchschnittlicher Fähigkeit jeweils innerhalb von acht Stunden gelöst werden können. Bezüglich der Aufgabe gemäß § 13 Z 2 ist dem Prüfungswerber zugleich mit der Verständigung über den Zeitpunkt (§ 9) das besondere Rechtsgebiet, dem die Aufgabe entnommen ist, bekanntzugeben.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12033869","since":"1986-07-01"} -->
@@ -115,20 +114,18 @@ language_status: "official"
 § 19. Der Zeitpunkt der mündlichen Prüfungen ist mindestens zwei Wochen vorher auch durch Anschlag in den beteiligten Rechtsanwaltskammern bekanntzugeben. Die mündlichen Prüfungen sind öffentlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12033873","since":"1986-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR12036535","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 20. (1) Gegenstand der mündlichen Prüfung der ersten Teilprüfung sind:
-- 1. Strafrecht, Strafprozeßrecht, Grundzüge der Kriminologie und des Strafvollzugsrechts;
-- 2. zivilgerichtliches Verfahrensrecht, soweit es nicht Gegenstand der zweiten Teilprüfung ist;
-- 3. Verwaltungsverfahrensrecht und Verwaltungsstrafrecht, soweit sie nicht Gegenstand der zweiten Teilprüfung sind;
-- 4. Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht.
-(2) Gegenstand der mündlichen Prüfung der zweiten Teilprüfung sind:
+§ 20. Gegenstand der mündlichen Prüfung sind:
 - 1. Bürgerliches Recht einschließlich des Internationalen Privatrechts sowie Grundzüge des Arbeitsrechts und des Sozialrechts;
-- 2. Handels- und Wertpapierrecht, Immaterialgüterrecht, gewerblicher Rechtsschutz sowie Wirtschaftsrecht samt Verfahrensrechten, Konkurs-, Ausgleichs- und Anfechtungsrecht;
-- 3. Verfassungsrecht, Verfassungs- und Verwaltungsgerichtsbarkeit und Grundzüge des Verwaltungsrechts;
-- 4. Abgabenrecht einschließlich Finanzstrafrecht und Verfahrensrecht;
-- 5. Vertragsgestaltung und Urkundenverfassung;
-- 6. Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung.
+- 2. zivilgerichtliches Verfahrensrecht;
+- 3. Strafrecht, Strafprozeßrecht` Grundzüge der Kriminologie und des Strafvollzugsrechts;
+- 4. Handels- und Wertpapierrecht, Immaterialgüterrecht, gewerblicher Rechtsschutz sowie Wirtschaftsrecht samt Verfahrensrechten, Konkurs-, Ausgleichs- und Anfechtungsrecht;
+- 5. Verfassungsrecht, Verfassungs- und Verwaltungsgerichtsbarkeit;
+Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
+- 6. Abgabenrecht einschließlich Finanzstrafrecht und Verfahrensrecht;
+- 7. Vertragsgestaltung und Urkundenverfassung;
+- 8. Berufs- und Standesrecht der Rechtsanwälte, Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung, sowie Kostenrecht.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12033874","since":"1986-07-01"} -->
@@ -136,9 +133,9 @@ language_status: "official"
 § 21. Hat der Prüfungswerber das Doktorat der Rechtswissenschaften nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Rechtsanwaltsprüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12033875","since":"1986-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR12036536","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 22. Unmittelbar nach Abschluß der jeweiligen mündlichen Prüfung geben die Mitglieder des Prüfungssenats in geheimer Beratung ihre Beurteilung über das Ergebnis der Teilprüfung ab. Die Abstimmung erfolgt zuerst über die Frage, ob die Prüfung bestanden ist, und bejahendenfalls sodann über die Bewertung.
+§ 22. Unmittelbar nach Abschluß der jeweiligen mündlichen Prüfung geben die Mitglieder des Prüfungssenats in geheimer Beratung ihre Beurteilung über das Ergebnis der Prüfung ab. Die Abstimmung erfolgt zuerst über die Frage, ob die Prüfung bestanden ist, und bejahendenfalls sodann über die Bewertung.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12033876","since":"1986-07-01"} -->
@@ -151,10 +148,10 @@ language_status: "official"
 § 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den Richtern; der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag; gegen die Stimmen beider Rechtsanwälte kann jedoch der Beschluß über das Gesamtergebnis der Prüfung nicht auf „bestanden“ lauten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12033878","since":"1986-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR12036537","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
-§ 25. (1) Hat der Prüfungswerber die Prüfung nicht bestanden, so hat der Prüfungssenat einen Zeitraum von wenigstens drei und höchstens zwölf Monaten zu bestimmen, vor dessen Ablauf der Prüfungswerber nicht erneut die Zulassung zu dieser Teilprüfung beantragen kann.
-(2) Die erste Teilprüfung darf einmal, die zweite Teilprüfung zweimal wiederholt werden.
+§ 25. (1) Hat der Prüfungswerber die Prüfung nicht bestanden, so hat der Prüfungssenat einen Zeitraum von wenigstens drei und höchstens zwölf Monaten zu bestimmen, vor dessen Ablauf der Prüfungswerber nicht erneut die Zulassung zur Prüfung beantragen kann.
+(2) Die Rechtsanwaltsprüfung darf zweimal wiederholt werden.
 (3) Der gemäß Abs. 1 bestimmte Zeitraum ist auf die praktische Verwendung gemäß § 2 Abs. 2 der Rechtsanwaltsordnung nicht anzurechnen.
 
 ## § 26
