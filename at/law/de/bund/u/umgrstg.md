@@ -111,13 +111,13 @@ Voraussetzung ist, daß die Möglichkeit der Besteuerung der stillen Reserven be
 (3) Auf Umwandlungen sind die §§ 8 bis 11 anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12052860","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 8","id":"NOR12054252","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Übertragende Körperschaft**
 § 8. (1) Bei der Ermittlung des Gewinnes ist für das mit dem Umwandlungsstichtag endende Wirtschaftsjahr das Betriebsvermögen mit dem Wert anzusetzen, der sich nach den steuerrechtlichen Vorschriften über die Gewinnermittlung ergibt.
 (2) Abweichend von Abs. 1 kann
 - 1. bei Umwandlungen im Sinne des § 7 Abs. 1 Z 1 das ausländische Vermögen und
-- 2. bei Umwandlungen im Sinne des § 7 Abs. 1 Z 2 das Betriebsvermögen mit dem sich aus § 20 des Körperschaftsteuergesetzes 1988 ergebenden Wert angesetzt werden, wenn die Umwandlung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
+- 2. bei Umwandlungen im Sinne des § 7 Abs. 1 Z 3 das Betriebsvermögen mit dem sich aus § 20 des Körperschaftsteuergesetzes 1988 ergebenden Wert angesetzt werden, wenn die Umwandlung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
 (3) Das Einkommen ist so zu ermitteln, als ob der Vermögensübergang mit Ablauf des Umwandlungsstichtages erfolgt wäre.
 (4) Abs. 3 gilt nicht für Gewinnausschüttungen der übertragenden Körperschaft auf Grund von Beschlüssen nach dem Umwandlungsstichtag.
 (5) Umwandlungsstichtag ist der Tag, zu dem die Bilanz aufgestellt ist, die der Umwandlung zugrunde gelegt wird.
@@ -202,7 +202,7 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 § 15. Bei der Einbringung von Betrieben, Teilbetrieben oder Mitunternehmeranteilen ist zum Einbringungsstichtag eine Einbringungsbilanz nach Maßgabe des § 16 aufzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12054048","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 16","id":"NOR12054253","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Bewertung von Betriebsvermögen**
 § 16. (1) Der Einbringende hat das in § 15 genannte Vermögen in der Einbringungsbilanz und einzubringende Kapitalanteile im Einbringungsvertrag mit den in § 14 Abs. 1 genannten Werten anzusetzen (Buchwerteinbringung).
@@ -212,7 +212,7 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 (3) Abweichend von Abs. 1 gilt bei der Einbringung von inländischem und ausländischem Vermögen folgendes:
 - 1. Alle unter Abs. 2 Z 1 fallende Personen können vorbehaltlich des Abs. 4 das inländische und das ausländische Vermögen mit dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ansetzen, wenn die Einbringung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
 - 2. Alle nicht unter Abs. 2 fallenden Personen können vorbehaltlich des Abs. 4 das ausländische Vermögen mit dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ansetzen, wenn die Einbringung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
-- 3. Zum ausländischen Vermögen zählen ausländische Betriebe, Teilbetriebe, Anteile an ausländischen Mitunternehmerschaften und mindestens ein Viertel des gesamten Nennkapitals umfassende Kapitalanteile an ausländischen Körperschaften, die mit einer inländischen Kapitalgesellschaft oder Erwerbs- und Wirtschaftsgenossenschaft vergleichbar sind. Inländisches Vermögen ist das übrige Vermögen im Sinne des § 12 Abs. 2.
+- 3. Zum ausländischen Vermögen zählen ausländische Betriebe, Teilbetriebe, Anteile an ausländischen Mitunternehmerschaften und Kapitalanteile im Sinne des § 12 Abs. 2 Z 3 an ausländischen Körperschaften, die mit einer inländischen Kapitalgesellschaft oder Erwerbs- und Wirtschaftsgenossenschaft vergleichbar sind. Inländisches Vermögen ist das übrige Vermögen im Sinne des § 12 Abs. 2.
 (4) Bringt eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, Vermögen ein, gilt folgendes:
 - 1. Der jeweils nach Abs. 1 bis 3 in Betracht kommende Wertansatz ist für alle Mitunternehmer maßgebend.
 - 2. Fallen nicht sämtliche Mitunternehmer unter Abs. 1 oder unter Abs. 2 Z 2, ist abweichend von Z 1 für sämtliche Mitunternehmer Abs. 1 maßgebend. Unabhängig vom Wertansatz in der Einbringungsbilanz ist für die unter Abs. 2 Z 2 fallenden Mitunternehmer und für die im Falle der gemeinsamen Ausübung des Wahlrechtes unter Abs. 3 fallenden Mitunternehmer § 6 Z 14 des Einkommensteuergesetzes 1988 anzuwenden. Die übernehmende Körperschaft hat den Betrag, der sich als Unterschied zwischen dem Buchwertanteil und dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ergibt, wie einen Firmenwert im Sinne des § 8 Abs. 3 des Einkommensteuergesetzes 1988 zu behandeln und ab dem dem Einbringungsstichtag folgenden Wirtschaftsjahr außerbilanzmäßig abzusetzen.
@@ -231,10 +231,10 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 § 17. Kapitalanteile, die nicht zu einem Betriebsvermögen gehören, sind mit den nach § 31 des Einkommensteuergesetzes 1988 maßgebenden Anschaffungskosten anzusetzen. Die Bewertungsregeln des § 16 Abs. 2 und 3 sind anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12052868","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 18","id":"NOR12054254","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Die übernehmende Körperschaft**
-§ 18. (1) Die übernehmende Körperschaft hat das eingebrachte Vermögen mit den für den Einbringenden nach § 16 maßgebenden Werten anzusetzen. Die Körperschaft ist im Rahmen einer Buchwerteinbringung für Zwecke der Gewinnermittlung so zu behandeln, als ob sie Gesamtrechtsnachfolger wäre.
+§ 18. (1) Die übernehmende Körperschaft hat das eingebrachte Vermögen mit den für den Einbringenden nach § 16 maßgebenden Werten anzusetzen. Kapitalanteile, die nicht aus einem Betriebsvermögen eingebracht wurden, sind mit den nach § 17 maßgebenden Werten, höchstens jedoch mit den gemeinen Werten anzusetzen. Die Körperschaft ist im Rahmen einer Buchwerteinbringung für Zwecke der Gewinnermittlung so zu behandeln, als ob sie Gesamtrechtsnachfolger wäre.
 (2) § 14 Abs. 2 gilt für die übernehmende Körperschaft mit Beginn des dem Einbringungsstichtag folgenden Tages, soweit in Abs. 3 und in § 16 Abs. 5 keine Ausnahmen vorgesehen sind. Eine nach § 16 Abs. 5 Z 2 gebildete Passivpost ist, soweit nicht eine rückwirkende Entnahme vorliegt, als versteuerte Rücklage zu behandeln.
 (3) Abweichend von Abs. 2 sind Rechtsbeziehungen des Einbringenden zur übernehmenden Körperschaft im Zusammenhang mit der Beschäftigung, der Kreditgewährung und der Nutzungsüberlassung, soweit sie sich auf das eingebrachte Vermögen beziehen, ab Vertragsabschluß, frühestens jedoch für Zeiträume steuerwirksam, die nach dem Abschluß des Einbringungsvertrages beginnen. Dies gilt im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, auch für die Mitunternehmer.
 (4) Entsteht durch die Einbringung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, gilt hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten folgendes:
@@ -338,10 +338,10 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 (4) Auf Realteilungen sind die §§ 28 bis 31 anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12051002","since":"1991-12-31"} -->
+<!-- {"label":"§ 28","id":"NOR12054255","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Teilungsvorgang**
-§ 28. Hinsichtlich des Teilungsstichtages, der Behandlung der zu teilenden Personengesellschaft und der zum Zweck der Darstellung des Vermögens erstellten Teilungsbilanz sind die §§ 13 bis 15 anzuwenden. Die in § 13 Abs. 1 vorgesehene Meldung ist bei dem gemäß den §§ 54, 55 oder 58 der Bundesabgabenordnung für die Nachfolgeunternehmer zuständigen Finanzamt zu erstatten.
+§ 28. Hinsichtlich des Teilungsstichtages, der Behandlung der zu teilenden Personengesellschaft und der zum Zweck der Darstellung des Vermögens erstellten Teilungsbilanz sind die §§ 13 bis 15 anzuwenden. Die in § 13 Abs. 1 vorgesehene Meldung ist bei dem gemäß den §§ 54, 55, 56 oder § 58 der Bundesabgabenordnung für die Nachfolgeunternehmer zuständigen Finanzamt zu erstatten.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12052875","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
@@ -397,12 +397,12 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 (3) Der Spaltungsvertrag ist dem gemäß § 58 der Bundesabgabenordnung für die spaltende Körperschaft zuständigen Finanzamt innerhalb eines Monats vorzulegen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12052880","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 34","id":"NOR12054256","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Behandlung der spaltenden Körperschaft**
 § 34. (1) Bei einer Spaltung im Sinne des § 32 Abs. 1 Z 1 gilt folgendes:
 - 1. Bei der Ermittlung des Gewinnes für das mit dem Spaltungsstichtag endende Wirtschaftsjahr ist das Betriebsvermögen mit dem Wert anzusetzen, der sich nach den steuerrechtlichen Vorschriften über die Gewinnermittlung ergibt.
-- 2. Abweichend von Z 1 kann ausländisches Vermögen (§ 16 Abs. 3 Z 2) mit dem sich aus § 20 des Körperschaftsteuergesetzes 1988 ergebenden Wert angesetzt werden, wenn die Spaltung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
+- 2. Abweichend von Z 1 kann ausländisches Vermögen (§ 16 Abs. 3 Z 3) mit dem sich aus § 20 des Körperschaftsteuergesetzes 1988 ergebenden Wert angesetzt werden, wenn die Spaltung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
 - 3. Das Einkommen der übertragenden Körperschaft ist so zu ermitteln, als ob der Vermögensübergang mit Ablauf des Spaltungsstichtages erfolgt wäre.
 - 4. Z 3 gilt nicht für Gewinnausschüttungen der spaltenden Körperschaft auf Grund von Beschlüssen nach dem Spaltungsstichtag und für Einlagen im Sinne des § 8 Abs. 1 des Körperschaftsteuergesetzes 1988 in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 - 5. Spaltungsstichtag ist der Tag, zu dem die Bilanz aufgestellt ist, die der Spaltung zugrunde gelegt ist.
@@ -536,7 +536,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12054050","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Anl. 3","id":"NOR12054257","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 Anlage
 -------------------------------
@@ -567,9 +567,7 @@ societa per azioni, societa in accomandita per azioni, societa a responsabilita 
   - m) die Gesellschaften österreichischen Rechts mit der Bezeichnung: Aktiengesellschaft, Gesellschaft mit beschränkter Haftung;
   - n) die Gesellschaften finnischen Rechts mit der Bezeichnung:
 osakeyhtiö/aktiebolag, osuuskunta/andelslag, säästöpankki/sparbank und vakuutusyhtiö/försäkringsbolag;
-  - o) die Gesellschaften norwegischen Rechts mit der Bezeichnung:
-aksjeselskap;
-  - p) die Gesellschaften schwedischen Rechts mit der Bezeichnung:
+  - o) die Gesellschaften schwedischen Rechts mit der Bezeichnung:
 aktiebolag, bankaktiebolag, försäkringsaktiebolag.
 - 2. nach dem Steuerrecht eines Mitgliedstaats der Europäischen Gemeinschaften als in diesem Staat ansässig und nicht auf Grund eines Doppelbesteuerungsabkommens mit einem dritten Staat als außerhalb der Gemeinschaft ansässig anzusehen ist und
 - 3. ohne Wahlmöglichkeit einer der nachstehenden Steuern vennootschapsbelasting/impot des societes in Belgien, selskabsskat in Dänemark,
