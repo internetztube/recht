@@ -79,10 +79,10 @@ Steuerbefreiungen
 - 2. Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie mildtätigen Zwecken und/oder gemeinnützigen Zwecken auf dem Gebiet der Gesundheitspflege, Kinder-, Jugend-, Familien-, Kranken-, Behinderten-, Blinden- und Altenfürsorge dienen (§§ 34 bis 37, §§ 39 bis 47 der Bundesabgabenordnung). § 5 Abs. 3 letzter Satz ist sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12052705","since":"1993-12-01"} -->
+<!-- {"label":"§ 9","id":"NOR40018897","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Steuersatz
-§ 9. Die Steuer beträgt 3% der Bemessungsgrundlage. Übersteigt bei einem Unternehmen, das nur eine einzige Betriebsstätte unterhält, die Bemessungsgrundlage im Kalendermonat nicht 20 000 S, wird von ihr 15 000 S abgezogen.
+§ 9. Die Steuer beträgt 3% der Bemessungsgrundlage. Übersteigt bei einem Unternehmen, das nur eine einzige Betriebsstätte unterhält, die Bemessungsgrundlage im Kalendermonat nicht 1 460 Euro, wird von ihr 1 095 Euro abgezogen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12052706","since":"1993-12-01"} -->
@@ -126,21 +126,22 @@ Beistandsleistung
 (2) Die in einer Gemeinde zum 31. Dezember eines jeden Jahres erfaßten Dienstgeber sowie die Summe der ihnen für dieses Jahr gebarungsmäßig vorgeschriebenen Dienstgeberbeiträge sind der jeweiligen Gemeinde von der Bundesfinanzverwaltung bis 15. Februar des Folgejahres bekanntzugeben. Eine Bekanntgabe dieser Daten hat erstmalig für das Kalenderjahr 1993 bis 15. Februar 1994 zu erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12052711","since":"1993-12-01"} -->
+<!-- {"label":"§ 15","id":"NOR40018898","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Strafbestimmungen
-§ 15. (1) Handlungen oder Unterlassungen, durch welche die Kommunalsteuer verkürzt wird, sind als Verwaltungsübertretungen mit Geldstrafe bis zum Zweifachen des verkürzten Betrages, höchstens aber mit 800 000 S, zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
-(2) Wer die Kommunalsteuer nicht bis zum Zeitpunkt der Fälligkeit entrichtet oder die Steuererklärung nicht termingemäß einreicht, begeht eine Verwaltungsübertretung und ist, soweit die Tat nicht nach Abs. 1 zu bestrafen ist, mit Geldstrafen bis zu 6 000 S zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu zwei Wochen festzusetzen.
+§ 15. (1) Handlungen oder Unterlassungen, durch welche die Kommunalsteuer verkürzt wird, sind als Verwaltungsübertretungen mit Geldstrafe bis zum Zweifachen des verkürzten Betrages, höchstens aber mit 58 500 Euro, zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+(2) Wer die Kommunalsteuer nicht bis zum Zeitpunkt der Fälligkeit entrichtet oder die Steuererklärung nicht termingemäß einreicht, begeht eine Verwaltungsübertretung und ist, soweit die Tat nicht nach Abs. 1 zu bestrafen ist, mit Geldstrafen bis zu 440 Euro zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu zwei Wochen festzusetzen.
 (3) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40013807","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40018900","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Inkrafttreten
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
 (2) In anderen Bundesgesetzen vorgesehene Befreiungen von bundesgesetzlich geregelten Abgaben gelten nicht für die Kommunalsteuer mit der Maßgabe, daß die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten Begünstigungen unberührt bleiben.
 (3) § 7 Abs. 2 und § 8 Z 1, jeweils in der Fassung BGBl. I Nr. 10/1998, sind erstmals für den Monat Jänner 1998 anzuwenden.
 (4) § 2, § 5 Abs. 1 letzter Satz, § 6 erster Satz und § 11 Abs. 1 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, sind erstmals für den Monat Jänner 2001 anzuwenden.
+(4) § 9 sowie § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, sind erstmals für den Monat Jänner 2002 anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
