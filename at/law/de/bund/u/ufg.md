@@ -519,7 +519,7 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 <!-- {"label":"§ 43","id":"NOR40058515","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Richtlinien**
-§ 43. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat Richtlinien zu erlassen über die Anerkennung von Projekten als JI oder CDM-Projekte und über den Ankauf von Emissionsreduktionseinheiten aus solchen Projekten. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über
+§ 43. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat Richtlinien zu erlassen über die Anerkennung von Projekten als JI oder CDM-Projekte und über den Ankauf von Emissionsreduktionseinheiten aus Projekten gemäß § 37 Abs. 1. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über
 - 1. ökologische, ökonomische, soziale und entwicklungspolitische Kriterien für die Auswahl der Projekte;
 - 2. Bedingungen für den Ankauf von Emissionsreduktionseinheiten aus Projekten;
 - 3. Unterstützungsmaßnahmen für die Projektvorbereitung;
