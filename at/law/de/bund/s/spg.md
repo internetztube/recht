@@ -781,11 +781,11 @@ Zentrale erkennungsdienstliche Evidenz
 (2) Aus der Zentralen Erkennungsdienstlichen Evidenz ist auf Verlangen den Sicherheitsbehörden, staatsanwaltschaftlichen Behörden, Finanzbehörden und Gerichten im Rahmen ihrer Tätigkeit im Dienste der Strafrechtspflege sowie den Sicherheitsbehörden in Angelegenheiten der Sicherheitspolizei, jedoch nicht für Zwecke eines Verwaltungsstrafverfahrens oder der ersten allgemeinen Hilfeleistung, Auskunft zu erteilen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12063378","since":"1993-05-01"} -->
+<!-- {"label":"§ 76","id":"NOR12064711","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **Besondere Behördenzuständigkeit**
 § 76. (1) Erkennungsdienstliche Maßnahmen über Antrag (§ 68 Abs. 1) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Bundespolizeibehörde vorzunehmen, an die sich der Einschreiter wendet.
-(2) Erkennungsdienstliche Maßnahmen mit Zustimmung des Betroffenen (§ 68 Abs. 3 und 4) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Bundespolizeibehörde vorzunehmen, in deren Sprengel die Person ihren ordentlichen Wohnsitz hat oder der für ihre Gefährdung maßgeblichen Tätigkeit nachgeht.
+(2) Erkennungsdienstliche Maßnahmen mit Zustimmung des Betroffenen (§ 68 Abs. 3 und 4) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Bundespolizeibehörde vorzunehmen, in deren Sprengel die Person ihren Hauptwohnsitz hat oder der für ihre Gefährdung maßgeblichen Tätigkeit nachgeht.
 (3) Die Übermittlung erkennungsdienstlicher Daten obliegt in den Fällen der §§ 71 Abs. 3 und 72 dem Bundesminister für Inneres, in den Fällen des § 71 Abs. 4 und 5 jener Sicherheitsbehörde, von der die maßgebliche Amtshandlung geführt wird.
 (4) Die Verständigung gemäß § 73 Abs. 3 obliegt jener Sicherheitsbehörde, bei der die erkennungsdienstlichen Daten gemäß § 70 verarbeitet werden. Die Verständigung von der Löschung der Daten aus der Zentralen Erkennungsdienstlichen Evidenz obliegt jener Behörde, die sie dieser übermittelt hat.
 (5) Eine Auskunft gemäß § 73 Abs. 4 ist von jener Sicherheitsdirektion zu erteilen, in deren Wirkungsbereich die erkennungsdienstlichen Daten gemäß § 70 Abs. 1 verarbeitet werden; dieser Behörde obliegt auch die Erlassung eines Feststellungsbescheides über das Nichtvorliegen der Voraussetzungen für die Löschung.
