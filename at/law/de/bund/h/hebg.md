@@ -213,6 +213,15 @@ Nostrifikation
 (7) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 absehen, wenn innerhalb angemessener Frist glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen. Für die Überprüfung der Gleichwertigkeit der absolvierten Ausbildung ist in diesem Fall jedenfalls ein Sachverständigengutachten einzuholen.
 (8) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40031685","since":"2002-06-01"} -->
+
+§ 14a. (1) Bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die
+- 1. außerhalb des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft eine Urkunde über eine Ausbildung zur Hebamme erworben haben und
+- 2. in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft zur Ausübung des Hebammenberufes berechtigt sind,
+sind im Rahmen der Nostrifikation gemäß § 14 die im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und Ausbildung als Hebamme zu berücksichtigen.
+(2) Über eine Nostrifikation gemäß Abs. 1 entscheidet der Bundesminister für soziale Sicherheit und Generationen innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12137388","since":"1994-04-29"} -->
 
