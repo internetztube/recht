@@ -29,6 +29,19 @@ Bemessungsgrundlage für die Abgabe ist
 - a) hinsichtlich der im § 1 Z. 1 angeführten Betriebe der für Zwecke der Grundsteuer festgesetzte Meßbetrag und
 - b) hinsichtlich der im § 1 Z. 2 angeführten Grundstücke ein besonderer Meßbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergeben würde, wenn das Grundstück als land- und forstwirtschaftliches Vermögen im Sinne des Bewertungsgesetzes 1955, BGBl. Nr. 148, bewertet worden wäre.
 
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12043571","since":"1985-01-01","amended_by":"BGBl. Nr. 486/1984"} -->
+
+§ 3. Festsetzung des Jahresbetrages.
+Die Abgabe beträgt 150 vH,
+ab 1. Jänner 1962 175 vH,
+ab 1. Jänner 1963 200 vH,
+ab 1. Jänner 1965 225 vH,
+ab 1. Jänner 1967 245 vH,
+ab 1. Jänner 1968 345 vH und
+ab 1. Jänner 1985 400 vH
+der Bemessungsgrundlage nach § 2. Der Jahresbetrag der Abgabe ist mit Bescheid festzusetzen. Diese Festsetzung gilt innerhalb des Hauptveranlagungszeitraumes der Grundsteuermeßbeträge auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Bescheid zu erlassen ist.
+
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12043572","since":"1960-01-01"} -->
 
