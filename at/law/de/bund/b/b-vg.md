@@ -745,6 +745,12 @@ Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzei
 (2) Den Bundesministern können zur Unterstützung in der Geschäftsführung und zur parlamentarischen Vertretung Staatssekretäre beigegeben werden, die in gleicher Weise wie die Bundesminister bestellt werden und aus dem Amt scheiden.
 (3) Der Bundesminister kann den Staatssekretär mit dessen Zustimmung auch mit der Besorgung bestimmter Aufgaben betrauen. Der Staatssekretär ist dem Bundesminister auch bei Erfüllung dieser Aufgaben unterstellt und an seine Weisungen gebunden.
 
+## Art. 78d
+<!-- {"label":"Art. 78d","id":"NOR12013619","since":"1992-01-01","amended_by":"BGBl. Nr. 565/1991"} -->
+
+Artikel 78d. (1) Wachkörper sind bewaffnete oder uniformierte oder sonst nach militärischem Muster eingerichtete Formationen, denen Aufgaben polizeilichen Charakters übertragen sind. Zu den Wachkörpern sind insbesondere nicht zu zählen: Das zum Schutz einzelner Zweige der Landeskultur, wie der Land- und Forstwirtschaft (Feld-, Flur- und Forstschutz), des Bergbaues, der Jagd, der Fischerei oder anderer Wasserberechtigungen aufgestellte Wachpersonal, die Organe der Marktaufsicht, der Feuerwehr.
+(2) Eine Neuerrichtung eines Gemeindewachkörpers oder eine Änderung seiner Organisation obliegt der Gemeinde; sie sind der Bundesregierung anzuzeigen.
+
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR12012616","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
 
@@ -1046,7 +1052,7 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 (7) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
-<!-- {"label":"Art. 118","id":"NOR12010789","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 118","id":"NOR12013623","since":"1992-01-01","amended_by":"BGBl. Nr. 565/1991"} -->
 
 Artikel 118.
 (1) Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
@@ -1068,6 +1074,7 @@ Artikel 118.
 (5) Der Bürgermeister, die Mitglieder des Gemeindevorstandes (Stadtrates, Stadtsenates) und allenfalls bestellte andere Organe der Gemeinde sind für die Erfüllung ihrer dem eigenen Wirkungsbereich der Gemeinde zugehörigen Aufgaben dem Gemeinderat verantwortlich.
 (6) In den Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde das Recht, ortspolizeiliche Verordnungen nach freier Selbstbestimmung zur Abwehr unmittelbar zu erwartender oder zur Beseitigung bestehender, das örtliche Gemeinschaftsleben störender Mißstände zu erlassen, sowie deren Nichtbefolgung als Verwaltungsübertretung zu erklären. Solche Verordnungen dürfen nicht gegen bestehende Gesetze und Verordnungen des Bundes und des Landes verstoßen.
 (7) Auf Antrag einer Gemeinde kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereiches nach Maßgabe des Artikels 119a Absatz 3 durch Verordnung der Landesregierung beziehungsweise durch Verordnung des Landeshauptmannes auf eine staatliche Behörde übertragen werden. Soweit durch eine solche Verordnung eine Zuständigkeit auf eine Bundesbehörde übertragen werden soll, bedarf sie der Zustimmung der Bundesregierung. Soweit durch eine solche Verordnung des Landeshauptmannes eine Zuständigkeit auf eine Landesbehörde übertragen werden soll, bedarf sie der Zustimmung der Landesregierung. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach Absatz 6.
+(8) Mitglieder eines Gemeindewachkörpers können mit Zustimmung der Gemeinde von der zuständigen Behörde der allgemeinen staatlichen Verwaltung in den Ländern zur Handhabung des Verwaltungsstrafgesetzes in jenem Umfang ermächtigt werden, in dem dies den Organen des öffentlichen Sicherheitsdienstes zukommt. Diese Ermächtigung kann sich auf alle Angelegenheiten beziehen, die entweder den Organen des öffentlichen Sicherheitsdienstes zur Überwachung zugewiesen sind oder die gesetzlich in den Wirkungsbereich der Gemeinde fallen.
 
 ## Art. 119
 <!-- {"label":"Art. 119","id":"NOR12006288","since":"1963-11-22","amended_by":"BGBl. Nr. 267/1963"} -->
