@@ -165,6 +165,12 @@ einer höheren Schule
 (5) Einem Zeugnis im Sinne der vorstehenden Absätze ist die erfolgreiche Ablegung einer Prüfung über den zureichenden Erfolg der Teilnahme an einem gleichwertigen Unterricht im Sinne des Schulpflichtgesetzes 1985 gleichzuhalten.
 (BGBl. Nr. 367/1982, Art. I Z 26)
 
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR12121773","since":"1989-06-03"} -->
+
+**Übertritt von Schülern allgemeinbildender höherer Schulen in eine andere Form**
+§ 30a. Für den Übertritt von Schülern allgemeinbildender höherer Schulen in die nächsthöhere Stufe einer anderen Form gilt § 29 mit der Maßgabe, daß bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind und eine Aufnahmsprüfung in Werkerziehung (einschließlich Technisches Werken und Textiles Werken) dann entfällt, wenn keiner dieser Pflichtgegenstände in einer höheren Stufe der angestrebten Form als Pflichtgegenstand zu besuchen ist.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12121774","since":"1988-09-01","amended_by":"BGBl. Nr. 229/1988"} -->
 
@@ -461,3 +467,10 @@ Entscheidungspflicht
 - e) die Allgemeine Schulordnung für Mittelschulen, BGBl. Nr. 294/1937, in der geltenden Fassung.
 (3) Das Religionsunterrichtsgesetz und das Minderheiten-Schulgesetz für Kärnten bleiben unberührt.
 (BGBl. Nr. 231/1977, Art. I Z 33)
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161664","since":"1989-06-03"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 255/1989, zu § 30a, BGBl. Nr. 472/1986)**
+Für Schüler, die von der 4. Klasse des Gymnasiums zu Beginn der Schuljahre 1989/90 und 1990/91 in die 5. Klasse des Realgymnasiums übertreten und das in der gymnasialen Unterstufe begonnene Latein in der Oberstufe fortsetzen, ist § 30a des Schulunterrichtsgesetzes in der Fassung des Artikels I dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß keine Aufnahmsprüfung in Geometrischem Zeichnen abzulegen ist.
