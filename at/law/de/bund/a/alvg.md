@@ -153,12 +153,12 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 (2) Der Ausschluß vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB Aufnahme einer anderen Beschäftigung, ganz oder teilweise nachzusehen. Vor dieser Nachsicht sowie vor Erlassung einer Entscheidung gemäß Abs. 1 ist der Regionalbeirat anzuhören.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR12098173","since":"1977-12-22"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40013491","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig ohne triftigen Grund gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40013492","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40013493","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -196,7 +196,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40011480","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40013494","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Anwartschaft**
 § 14. (1) Bei der erstmaligen Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft erfüllt, wenn
@@ -223,7 +223,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (9) Hat ein Elternteil aus Anlaß der Geburt eines Kindes Karenzgeld auf Grund einer Anwartschaft im Ausmaß von weniger als 308 Tagen bezogen, dann vermindert sich für ihn die neuerlich erforderliche Anwartschaft auf Arbeitslosengeld für jeden von ihm weniger bezogenen Tag um einen halben Tag. Das Ergebnis ist auf volle Tage aufzurunden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40011481","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40013495","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -249,7 +249,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (7) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40011482","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40013497","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -279,7 +279,7 @@ Beginn des Bezuges
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40011484","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40018149","since":"2001-01-01","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 Dauer des Bezuges
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -312,7 +312,7 @@ Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehm
 (10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs. 5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs. 6 lit. b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR12114843","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40013498","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Fortbezug**
 § 19. (1) Arbeitslosen, die das zuerkannte Arbeitslosengeld nicht bis zur zulässigen Höchstdauer in Anspruch nehmen, ist der Fortbezug des Arbeitslosengeldes für die restliche zulässige Bezugsdauer zu gewähren,
@@ -323,7 +323,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR12113418","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40013499","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen.
@@ -336,7 +336,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (5) Wenn der Ehegatte (Lebensgefährte) als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 Schilling oder als selbständig Erwerbstätiger ein Einkommen gemäß § 36a von mehr als 168 000 Schilling im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 Schilling im Monat erzielt, ist der Teil des Einkommens, der diesen Betrag übersteigt, auf die für Kinder und Enkel, Stiefkinder, Wahl- und Pflegekinder gebührenden Familienzuschläge im Folgemonat anzurechnen. Bei schwankendem Einkommen ist § 6 Abs. 8 der Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der jeweils geltenden Fassung, anzuwenden. Familienzuschläge für Ehegatten (Lebensgefährten) gebühren jedenfalls nur dann, wenn auch Familienzuschläge für minderjährige Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren. Der Familienzuschlag für Ehegatten (Lebensgefährten) gebührt jedoch, wenn für das volljährige Kind, den Enkel, das Stiefkind, Wahl- oder Pflegekind eine Familienbeihilfe wegen Behinderung gebührt.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40011485","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40013500","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, in denen der Bezug von Karenz(urlaubs)geld bei Teilzeitbeschäftigung enthalten ist, bleiben außer Betracht. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung der Lohnklasse das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
@@ -669,7 +669,7 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 (2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld bzw. Notstandshilfe umzuwandeln.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40011486","since":"2000-07-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40011487","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -694,7 +694,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12117819","since":"1999-07-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40011826","since":"2001-01-01","amended_by":"BGBl. I Nr. 103/2000"} -->
 
 § 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund eines nachträglich vorgelegten Einkommensteuer- oder Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in diesem Umfang gebührte; in diesem Fall darf jedoch der Rückforderungsbetrag das erzielte Einkommen nicht übersteigen. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß der Empfänger nicht arbeitslos im Sinne des § 12 Abs. 3 lit. g war. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen Zuerkennung der aufschiebenden Wirkung eines Rechtsmittels weiter gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, daß die Leistungen nicht oder nicht in diesem Umfang gebührten.
 (2) Wird ein Empfänger von Arbeitslosengeld (Notstandshilfe) bei einer Tätigkeit gemäß § 12 Abs. 3 lit. a, b, d oder g betreten, die er nicht unverzüglich der zuständigen regionalen Geschäftsstelle angezeigt hat (§ 50), so gilt die unwiderlegliche Rechtsvermutung, daß diese Tätigkeit über der Geringfügigkeitsgrenze entlohnt ist. Das Arbeitslosengeld (die Notstandshilfe) für zumindest zwei Wochen ist rückzufordern. Darüber hinaus verliert der Arbeitslose für die Dauer von acht auf die Beendigung der verschwiegenen Tätigkeit folgenden Wochen den Anspruch auf Arbeitslosengeld (Notstandshilfe). Erfolgte in einem solchen Fall keine zeitgerechte Meldung durch den Dienstgeber an den zuständigen Träger der Krankenversicherung, so ist dem Dienstgeber von der regionalen Geschäftsstelle des Arbeitsmarktservice ein Sonderbeitrag in der doppelten Höhe des Dienstgeber- und des Dienstnehmeranteiles zur Arbeitslosenversicherung (§ 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) für die Dauer von sechs Wochen vorzuschreiben. Als Bemessungsgrundlage dient der jeweilige Kollektivvertragslohn bzw., falls kein Kollektivvertrag gilt, der Anspruchslohn. Die Vorschreibung gilt als vollstreckbarer Titel und ist im Wege der gerichtlichen Exekution eintreibbar.
@@ -706,7 +706,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (8) Rückforderungen von Karenzgeld oder Teilzeitbeihilfe gemäß § 39 des Karenzgeldgesetzes (KGG), BGBl. I Nr. 47/1997, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12117820","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40013501","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Abschnitt 2
 Leistungen zur Beschäftigungsförderung
@@ -784,7 +784,7 @@ Sicherung der Ersatzzeiten in der Pensionsversicherung
 (2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR40011491","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR40013502","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 36. (1) Der Bundesminister für soziale Verwaltung erläßt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 v. H. des Arbeitslosengeldes sinken. Wurde die Notstandshilfe vor mehr als zwei Jahren zuerkannt, so ist sie mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit Ausnahme der Jahre 1998 und 1999 mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die erste Vervielfachung ist mit Wirkung vom 1. Jänner 1979 vorzunehmen. Die Bestimmung, wonach die Notstandshilfe mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden darf sowie § 21 Abs. 5 finden auf diese Fälle keine Anwendung.
 (2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
@@ -803,7 +803,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (7) § 21a ist mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR12117219","since":"1999-06-25","amended_by":"BGBl. I Nr. 87/1999"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR40018154","since":"2001-01-01","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
@@ -895,9 +895,9 @@ Krankenversicherung der Leistungsbezieher
 Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antragsberechtigt ist der Arbeitslose oder der Krankenversicherungsträger. Die Zahlung erfolgt an die Stelle, welche den Kostenersatz begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR12112133","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40009814","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-§ 42. (1) Für die Höhe des Krankenversicherungsbeitrages gelten die §§ 51 Abs. 1 Z 1 lit. e und 51b des Allgemeinen Sozialversicherungsgesetzes.
+§ 42. (1) Für die Höhe des Krankenversicherungsbeitrages gelten die §§ 51 Abs. 1 Z 1 lit. f und 51b des Allgemeinen Sozialversicherungsgesetzes.
 (2) Als Beitragsgrundlage gilt der doppelte Betrag der bezogenen Leistung nach diesem Bundesgesetz.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für soziale Verwaltung kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
@@ -908,12 +908,12 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 § 43. Die Bestimmungen über die Krankenversicherung beim Ausscheiden aus einer durch eine Beschäftigung begründeten Pflichtversicherung und anschließender Erwerbslosigkeit sind auf Leistungsbezieher, die aus dem Bezug von Leistungen nach diesem Bundesgesetz ausscheiden, anzuwenden.
 
 ## Art. 2 § 43a
-<!-- {"label":"Art. 2 § 43a","id":"NOR12115452","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 2 § 43a","id":"NOR40009815","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 § 43a. (1) Zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 2 lit. b des Allgemeinen Sozialversicherungsgesetzes ist aus Mitteln der Arbeitslosenversicherung für jeweils ein Kalenderjahr bis spätestens Ende Feber des darauffolgenden Jahres an den jeweils zuständigen Träger der Krankenversicherung ein Betrag zu entrichten, der vom Bundesministerium für Arbeit und Soziales unter Heranziehung folgender Kriterien zu berechnen ist:
 - 1. Zahl der Tage gemäß § 122 Abs. 2 Z 2 lit. b ASVG auf der Grundlage der Bescheide nach §§ 10, 11 und 25 Abs. 2,
 - 2. tägliche Beitragsgrundlage gemäß § 44 Abs. 6 lit. b des Allgemeinen Sozialversicherungsgesetzes und
-- 3. davon der Beitrag gemäß § 51 Abs. 1 Z 1 lit. e des Allgemeinen Sozialversicherungsgesetzes.
+- 3. davon der Beitrag gemäß § 51 Abs. 1 Z 1 lit. f des Allgemeinen Sozialversicherungsgesetzes.
 (2) Abs. 1 gilt sinngemäß zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 3 des Allgemeinen Sozialversicherungsgesetzes.
 
 ## Art. 3
@@ -971,7 +971,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Die Entscheidung nach Abs. 1 ist von der regionalen Geschäftsstelle ihrer Entscheidung über den Leistungsanspruch zugrunde zu legen.
 
 ## Art. 3 § 49
-<!-- {"label":"Art. 3 § 49","id":"NOR12112135","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 3 § 49","id":"NOR40013503","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Kontrollmeldungen
 § 49. (1) Zur Sicherung des Anspruches auf den Bezug von Arbeitslosengeld bzw. Notstandshilfe hat sich der Arbeitslose monatlich mindestens einmal bei der nach seinem Wohnort zuständigen regionalen Geschäftsstelle unter Vorweisung der Meldekarte persönlich zu melden. Je nach der Situation auf dem Arbeitsmarkt kann die regionale Geschäftsstelle die Einhaltung von Kontrollmeldungen gänzlich nachsehen, die Zahl der einzuhaltenden Kontrollmeldungen herabsetzen oder öftere Kontrollmeldungen vorschreiben. Die regionale Geschäftsstelle kann auch öftere Kontrollmeldungen vorschreiben, wenn der begründete Verdacht besteht, daß das Arbeitslosengeld bzw. die Notstandshilfe nicht gebührt. Die näheren Bestimmungen über die Kontrollmeldungen trifft die Landesgeschäftsstelle. Die Landesgeschäftsstelle kann auch andere Stellen als Meldestellen bezeichnen.
@@ -1093,20 +1093,20 @@ Kontrollmeldungen
 (BGBl. Nr. 92/1959, Art. 6 lit. d)
 
 ## Art. 6 § 71
-<!-- {"label":"Art. 6 § 71","id":"NOR12111399","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"Art. 6 § 71","id":"NOR40013504","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Strafbestimmungen
 § 71. (1) Dienstgeber oder deren Beauftragte, die die Ausstellung der im § 46 Abs. 4 vorgesehenen Bestätigungen grundlos verweigern, in den Bestätigungen wissentlich unwahre Angaben machen oder der ihnen nach § 69 Abs. 2 obliegenden Auskunftspflicht nicht nachkommen, werden, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 500 S bis 15 000 S oder mit Freiheitsstrafe von sieben Tagen bis zu drei Monaten bestraft.
 (2) Wer vorsätzlich Leistungen der Arbeitslosenversicherung in Anspruch nimmt oder genießt, ohne dazu berechtigt zu sein, oder zu solchen Mißbräuchen anstiftet oder Hilfe leistet, wird, sofern die Tat nicht nach einem anderen Gesetz einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 500 S bis 15 000 S oder mit Freiheitsstrafe von sieben Tagen bis zu drei Monaten bestraft.
 
 ## Art. 6 § 72
-<!-- {"label":"Art. 6 § 72","id":"NOR12111400","since":"1996-04-01","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"Art. 6 § 72","id":"NOR40013505","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 72. (1) Gegen Bezieher von Leistungen der Arbeitslosenversicherung, die eine ihnen nach diesem Bundesgesetz obliegende Anzeige unterlassen oder unwahre Angaben machen, kann die regionale Geschäftsstelle, unbeschadet der Bestimmungen des § 71 Abs. 2, eine Geldstrafe bis zu 2 000 S verhängen.
 (2) Gemäß Abs. 1 verhängte Geldstrafen können auch durch Abzüge vom Arbeitslosengeld und von der Notstandshilfe eingebracht werden.
 
 ## Art. 6 § 73
-<!-- {"label":"Art. 6 § 73","id":"NOR12109102","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 6 § 73","id":"NOR40013506","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 73. Die Eingänge aus den gemäß den §§ 71 und 72 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
