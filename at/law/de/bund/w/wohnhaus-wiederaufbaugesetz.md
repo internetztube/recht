@@ -194,6 +194,16 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 (2) Wer zum Zwecke der Umgehung oder Vereitelung der Bestimmungen dieses Bundesgesetzes unwahre oder unvollständige Angaben macht, sonst diese Bestimmungen zu umgehen sucht, insbesondere zu diesem Zwecke Leistungen verspricht oder sich versprechen läßt, zu solchem Verhalten anstiftet oder hiebei mitwirkt, ist in gleicher Weise strafbar.
 (3) Die verhängten Geldstrafen fließen dem Fonds zu.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12145145","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 25. Wer Geldbeträge, die ihm auf Grund dieses Bundesgesetzes gewährt worden sind, ihrer Bestimmung entzieht und dadurch die Erreichung des in diesem Bundesgesetz vorgesehenen Zweckes vereitelt oder gefährdet, wird mit Freiheitsstrafe bis zu einem Jahr, wenn aber der zweckwidrig verwendete Barbetrag 25.000 S übersteigt, mit Freiheitsstrafe von ein bis fünf Jahren bestraft. Neben der Freiheitsstrafe kann eine Geldstrafe bis zu 360 Tagessätzen verhängt werden.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12145146","since":"1975-01-01"} -->
+
+§ 26. Die Mitglieder der Kommission (§ 5), die während der Dauer ihrer Bestellung oder nach Erlöschen ihrer Funktion ein ihnen bei Ausübung ihrer Tätigkeit bekannt gewordenes und als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis durch Mitteilung oder Veröffentlichung verletzen oder es zu ihrem oder eines anderen Vorteil verwerten, werden, wenn die Handlung nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren bestraft.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40214066","since":"1956-12-08"} -->
 
