@@ -240,16 +240,17 @@ Freizeit zur Postensuche.
 (2) Das Bundesgesetz vom 26. Februar 1920, StGBl. Nr. 101, über den Dienstvertrag der Hausgehilfen (Hausgehilfengesetz) in der geltenden Fassung wird außer Kraft gesetzt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40262718","since":"1993-07-10","amended_by":"BGBl. Nr. 459/1993"} -->
+<!-- {"label":"§ 27","id":"NOR12094881","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
 
 **Inkraftsetzung und Vollziehung.**
 § 27. (1) Dieses Bundesgesetz tritt am 1. September 1962 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 (3) § 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft. Zugleich tritt Abschnitt III außer Kraft.
-(4) Die §§ 9 Abs. 2 a und 17 Abs. 1 erster Satz und Abs. 1 a in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
-(5) Die Anlage zu § 2 Abs. 1, in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993, tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft. Bei Dienstverhältnissen, die vor diesem Zeitpunkt abgeschlossen wurden, ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstschein im Sinne dieses Gesetzes auszustellen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel alle nach diesem Bundesgesetz erforderlichen Angaben enthält.“
-_______________________
-*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(4) Die §§ 9 Abs. 2a und 17 Abs. 1 erster Satz und Abs. 1a in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
+(5) Die Anlage zu § 2 Abs. 1, in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993, tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft. Bei Dienstverhältnissen, die vor diesem Zeitpunkt abgeschlossen wurden, ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstschein im Sinne dieses Gesetzes auszustellen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
+(6) § 16 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40260937","since":"1962-09-01"} -->
