@@ -13,9 +13,47 @@ language_status: "official"
 # Studienstandortverordnung Universität Linz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40013224","since":"2001-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40018661","since":"2001-07-01","amended_by":"BGBl. II Nr. 214/2001"} -->
 
-§1. An der Sozial- und Wirtschaftswissenschaftlichen Fakultät der Universität Linz wird eingerichtet: Das Diplomstudium Wirtschaftswissenschaften.
+§1. An der Universität Linz werden eingerichtet:
+An der Sozial- und Wirtschaftswissenschaftlichen Fakultät:
+___________________________________________________________________
+Studienrichtung Art des Studiendauer akademischer
+Studiums in Semestern Grad
+____________________________________________________________________
+Statistik Bakkalaureats- 6 “Bakkalaurea der
+studium Sozial- und
+Wirtschafts-
+wissenschaften”
+bzw. “Bakkalaureus
+der Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt “Bakk.
+rer. soc. oec.”
+__________________________________________________
+Magisterstudium 2 “Magistra der
+Statistik Sozial- und
+Wirtschafts-
+wissenschaften”
+bzw. “Magister der
+Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt “Mag.
+rer. soc. oec.”
+____________________________________________________________________
+Wirtschafts- Diplomstudium “Magistra der
+wissenschaften Sozial- und
+Wirtschafts-
+wissenschaften”
+bzw. “Magister der
+Sozial- und
+Wirtschafts-
+wissenschaften”,
+abgekürzt “Mag.
+rer. soc. oec.”
+____________________________________________________________________
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40013225","since":"2001-01-01"} -->
@@ -30,6 +68,7 @@ language_status: "official"
 (3) Wird ein Studienabschnitt der Diplomstudien Betriebswirtschaft, Volkswirtschaft und Handelswissenschaft nicht fristgerecht abgeschlossen, so sind die Studierenden dem Studienplan für das Diplomstudium Wirtschaftswissenschaften unterstellt. Im Übrigen sind diese Studierenden berechtigt, sich jederzeit freiwillig dem Studienplan für das Diplomstudium Wirtschaftswissenschaften zu unterstellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40013227","since":"2001-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40018662","since":"2001-07-01","amended_by":"BGBl. II Nr. 214/2001"} -->
 
-§4. Diese Verordnung tritt mit 1.Jänner 2001 in Kraft.
+§4. (1) Diese Verordnung tritt mit 1.Jänner 2001 in Kraft.
+(2) Der Titel, §1 und §4 in der Fassung der Verordnung BGBl.II Nr.214/2001 treten mit 1.Juli 2001 in Kraft.
