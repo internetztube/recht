@@ -975,7 +975,7 @@ Sicherheitsbericht
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und die Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, statistische Angaben über die in diesem Jahre gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12065566","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 94","id":"NOR12065722","since":"1996-12-31","amended_by":"BGBl. Nr. 759/1996"} -->
 
 **8. Teil**
 **Schlußbestimmungen**
@@ -983,6 +983,7 @@ Sicherheitsbericht
 § 94. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft, § 62 tritt mit 1. Jänner 1994 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Die §§ 27a, 88 Abs. 4, 89 Abs. 5 und 92a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996, die §§ 5a, 5b, 48a und 91 Abs. 2 mit 1. August 1996 in Kraft.
+(4) Die §§ 38a, 56 Abs. 1 Z 8 und 84 Abs. 1 in der Fassung des BGBl. Nr. 759/1996 treten mit dem 1. Mai 1997 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
@@ -1010,8 +1011,8 @@ Sicherheitsbericht
 (2) Mit dem Inkrafttreten der §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt das Überwachungsgebührengesetz, BGBl. Nr. 214/1964, außer Kraft.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12065568","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 98","id":"NOR12065723","since":"1996-12-31","amended_by":"BGBl. Nr. 759/1996"} -->
 
 Vollziehung
 § 98. (1) Mit der Vollziehung der §§ 5a ausgenommen Abs. 3 Z 1, 5b, 91 Abs. 2 und 93 ist die Bundesregierung betraut.
-(2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich des § 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.
+(2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich der §§ 38a Abs. 5 und 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.
