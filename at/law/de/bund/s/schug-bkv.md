@@ -348,7 +348,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Auf Privatschulen finden die vorstehenden Absätze mit der Maßgabe Anwendung, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12126959","since":"1997-03-01"} -->
+<!-- {"label":"§ 33","id":"NOR12128698","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **8. ABSCHNITT**
 **Abschließende Prüfungen; Externistenprüfungen**
@@ -360,6 +360,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (3) Hauptprüfungen bestehen aus
 - 1. einer Klausurprüfung, die schriftliche, graphische und/oder praktische Arbeiten umfaßt, und
 - 2. einer mündlichen Prüfung.
+Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom Prüfungskandidaten oder von mehreren Prüfungskandidaten gemeinsam als eigenständige Arbeit zu erstellenden Diplom- bzw. Abschlussarbeit durchgeführt werden.
 (4) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat nach den Aufgaben und dem Lehrplan der betreffenden Schularten (Schulformen, Fachrichtungen) durch Verordnung die Prüfungsform der abschließenden Prüfung gemäß Abs. 1 bis 3 festzulegen.
 (5) Wurde eine Vorprüfung in Form einer Fachbereichsarbeit mit „Nicht genügend“ beurteilt, ist zur Gewährleistung der Gleichwertigkeit der Prüfungsformen eine entsprechende Änderung der gewählten Prüfungsform vorzusehen; der Prüfungskandidat ist zur Ablegung der gesamten Hauptprüfung zum Haupttermin berechtigt.
 
@@ -396,7 +397,7 @@ Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung ha
 (3) Die Zulassung zum erstmaligen Antritt zur abschließenden Prüfung zum Haupttermin sowie die Zulassung zu einer vorgezogenen Teilprüfung erfolgt auf Antrag des Prüfungskandidaten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12126963","since":"1997-03-01"} -->
+<!-- {"label":"§ 37","id":"NOR12128703","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) die Prüfungsgebiete und die Dauer von Klausurarbeiten festzulegen.
@@ -408,19 +409,21 @@ Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung ha
 (3) Die Prüfung ist so zu gestalten, daß der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann.
 (4) Die Vorprüfung in Form einer Fachbereichsarbeit ist als Hausarbeit durchzuführen, während deren Erstellung der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen ist. Auf die Wahrung der Selbständigkeit der Leistungen des Prüfungskandidaten ist zu achten.
 (5) Der Prüfungskandidat ist berechtigt, zur mündlichen Prüfung anzutreten, wenn die Klausurprüfung in nicht mehr als zwei Klausurarbeiten mit „Nicht genügend” beurteilt wurde. In jenen Prüfungsgebieten, hinsichtlich derer die Klausurarbeit mit „Nicht genügend“ beurteilt wurde, hat der Prüfungskandidat bei der mündlichen Prüfung jeweils eine zusätzliche mündliche Teilprüfung abzulegen, wenn sie nicht ohnehin Prüfungsteile der mündlichen Prüfung sind.
-(6) Die mündliche Prüfung ist öffentlich und vor der Prüfungskommission abzuhalten, wobei der Vorsitzende, der Schulleiter bzw. der Abteilungsvorstand und diejenigen Mitglieder der jeweiligen Prüfungskommission anwesend zu sein haben, die Prüfer eines Prüfungsgebietes der mündlichen Prüfung bzw. der vorgezogenen mündlichen Teilprüfung sind. Dem Vorsitzenden obliegt die Leitung der Prüfung; er hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolles zu betrauen.
+(6) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung sowie von vorgezogenen Teilprüfungen von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12126964","since":"1997-03-01"} -->
+<!-- {"label":"§ 38","id":"NOR12128705","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Beurteilung der Leistungen bei der Prüfung**
-§ 38. (1) Die Leistungen des Prüfungskandidaten in den einzelnen Prüfungsgebieten der Vorprüfung und der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§ 34) unter Anwendung des § 20 Abs. 3 bis 6 zu beurteilen (Teilbeurteilungen).
-(2) Auf Grund der gemäß Abs. 1 festgesetzten Teilbeurteilungen hat die Prüfungskommission die Beurteilung der Leistungen des Prüfungskandidaten in den einzelnen Prüfungsgebieten festzusetzen.
-(3) Auf Grund der gemäß Abs. 2 festgesetzten Beurteilung der Leistungen in den Prüfungsgebieten hat die Prüfungskommission der Hauptprüfung die Gesamtbeurteilung der abschließenden Prüfung festzusetzen. Diese Gesamtbeurteilung der abschließenden Prüfung hat zu lauten:
-- 1. „Mit ausgezeichnetem Erfolg bestanden“, wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut“ und die übrigen Prüfungsgebiete mit „Gut“ beurteilt werden; Beurteilungen mit „Befriedigend“ hindern diese Feststellung nicht, wenn dafür gleich viele Beurteilungen mit „Sehr gut“ über die Hälfte der Prüfungsgebiete hinaus vorliegen;
-- 2. „Mit gutem Erfolg bestanden“, wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend“ beurteilt wird und im übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut“ wie mit „Befriedigend“ beurteilt werden;
-- 3. „Bestanden“, wenn kein Prüfungsgebiet mit „Nicht genügend“ beurteilt wird und die Voraussetzungen nach Z 1 und 2 nicht gegeben sind;
-- 4. „Nicht bestanden“, wenn die Leistungen in einem oder mehreren Prüfungsgebieten mit „Nicht genügend“ beurteilt werden.
+§ 38. (1) Die Leistungen des Prüfungskandidaten bei den einzelnen Klausurarbeiten der Vorprüfung, der vorgezogenen Teilprüfung und der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§ 34) unter Anwendung des § 20 Abs. 3 bis 6 zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie der Klausurprüfung). Die Leistungen des Prüfungskandidaten bei den einzelnen mündlichen Teilprüfungen der Vorprüfung, der vorgezogenen Teilprüfung und der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§ 34) unter Anwendung des § 20 Abs. 3 bis 6 am Ende jedes Prüfungstages (Prüfungshalbtages), an dem der Prüfungskandidat die Prüfung beendet hat, zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie der mündlichen Prüfung), wobei abweichend von § 34 Prüfer ausschließlich von Klausurarbeiten von der Anwesenheitsverpflichtung ausgenommen sind und kein Stimmrecht haben.
+(2) Sofern Prüfungsgebiete im Rahmen einer Vorprüfung und im Rahmen der Hauptprüfung bzw. im Rahmen der Klausurprüfung und im Rahmen der mündlichen Prüfung abgelegt wurden, hat die Prüfungskommission der Hauptprüfung auf Grund der gemäß Abs. 1 festgesetzten Teilbeurteilungen die Beurteilung der Leistungen des Prüfungskandidaten in den einzelnen Prüfungsgebieten festzusetzen. Im Übrigen gelten die gemäß Abs. 1 festgesetzten Teilbeurteilungen als Beurteilungen im betreffenden Prüfungsgebiet. Die Beurteilung erfolgt unter Anwendung des § 20 Abs. 3 bis 6 am Ende jedes Prüfungstages (Prüfungshalbtages), an dem der Prüfungskandidat die abschließende Prüfung beendet hat, wobei abweichend von § 34 Prüfer ausschließlich von Teilprüfungen der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind und kein Stimmrecht haben.
+(3) Auf Grund der gemäß Abs. 1 und Abs. 2 festgesetzten Beurteilung der Leistungen in den Prüfungsgebieten hat der Vorsitzende über die Gesamtbeurteilung der abschließenden Prüfung zu entscheiden. Die abschließende Prüfung ist
+- 1. „mit ausgezeichnetem Erfolg bestanden“, wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut“ und die übrigen Prüfungsgebiete mit „Gut“ beurteilt werden; Beurteilungen mit „Befriedigend“ hindern diese Feststellung nicht, wenn dafür mindestens gleich viele Beurteilungen mit „Sehr gut“ über die Hälfte der Prüfungsgebiete hinaus vorliegen;
+- 2. „mit gutem Erfolg bestanden“, wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend“ beurteilt wird und im Übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut“ wie mit „Befriedigend“ beurteilt werden;
+- 3. „bestanden“, wenn kein Prüfungsgebiet mit „Nicht genügend“ beurteilt wird und die Voraussetzungen nach Z 1 und 2 nicht gegeben sind;
+- 4. „nicht bestanden“, wenn die Leistungen in einem oder mehreren Prüfungsgebieten oder in der Semesterprüfung mit „Nicht genügend“ beurteilt werden.
+(4) Die Beurteilung der Leistungen bei der Semesterprüfung erfolgt unter sinngemäßer Anwendung des Abs. 1 und 2, wobei abweichend von § 34 der Lehrer des betreffenden Pflichtgegenstandes in der betreffenden Klasse (Prüfer der Semesterprüfung) stimmberechtigt ist. Die Beurteilung der Leistungen des Studierenden bei der Semesterprüfung bzw. im Falle des § 36 Abs. 1 letzter Satz in dem der Semesterprüfung entsprechenden Prüfungsgebiet (Teil des Prüfungsgebietes) ist als Leistungsbeurteilung für das ganze Semester festzulegen.
+(5) Die Beurteilung der Leistungen gemäß Abs. 1 bis 4 erfolgt unter Ausschluss der Öffentlichkeit.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12126965","since":"1997-03-01"} -->
@@ -719,6 +722,15 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können schon vom Tag seiner Kundmachung an erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+
+## § 69a
+<!-- {"label":"§ 69a","id":"NOR12128711","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+
+§ 69a. (1) (Anm.: Tritt mit 1. 4. 2000 in Kraft)
+(2) Bis zum Ablauf des 31. März 2000 wird dem § 33 Abs. 3 folgender Satz angefügt:
+„Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom Prüfungskandidaten oder von mehreren Prüfungskandidaten gemeinsam als eigenständige Arbeit zu erstellenden Diplom- bzw. Abschlussarbeit durchgeführt werden.“
+(3) Bis zum Ablauf des 31. März 2000 lautet § 37 Abs. 6:
+„(6) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung sowie von vorgezogenen Teilprüfungen von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.“
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12126996","since":"1997-03-01"} -->
