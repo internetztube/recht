@@ -47,10 +47,10 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40031204","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 2a","id":"NOR40047657","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Besetzung von Planstellen
-§ 2a. (1) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundesministers für öffentliche Leistung und Sport an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
+**Besetzung von Planstellen**
+§ 2a. (1) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundeskanzlers an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
@@ -1045,7 +1045,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40212481","since":"2003-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40212480","since":"2003-05-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Anwendung des BMVG**
 § 35. (1) Das Betriebliche Mitarbeitervorsorgegesetz (BMVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
@@ -1061,11 +1061,11 @@ nach Anhörung der Gewerkschaft Öffentlicher Dienst.
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40010515","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 36","id":"NOR40047678","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Sonderverträge
-§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundesministers für öffentliche Leistung und Sport.
-(2) Der Bundesminister für öffentliche Leistung und Sport kann bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundesminister für öffentliche Leistung und Sport eine generelle Genehmigung erteilt werden.
+**Sonderverträge**
+§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzlers.
+(2) Der Bundeskanzler kann bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundeskanzler eine generelle Genehmigung erteilt werden.
 (3) Bei Bedarf kann in den Richtlinien nach Abs. 2 auch bestimmt werden, daß der Abschluß solcher Sonderverträge nur mit Inhabern bestimmter, in den Richtlinien angeführter Arten von Arbeitsplätzen zulässig ist.
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
@@ -2203,12 +2203,11 @@ Abfertigung
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40031280","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 59","id":"NOR40047751","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-ABSCHNITT V
-Sonderbestimmungen für Vertragsbedienstete des
-Krankenpflegedienstes
-Anwendungsbereich
+**ABSCHNITT V**
+**Sonderbestimmungen für Vertragsbedienstete des Krankenpflegedienstes**
+**Anwendungsbereich**
 § 59. (1) Dem Entlohnungsschema der Vertragsbediensteten des Krankenpflegedienstes (Entlohnungsschema K) kann nur angehören, wer
 - 1. die Voraussetzungen
   - a) des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, oder
@@ -2218,7 +2217,7 @@ Anwendungsbereich
 für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
 - 2. die betreffende Tätigkeit tatsächlich ausübt und
 - 3. nicht nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
-(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundesminister für öffentliche Leistung und Sport.
+(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundeskanzler.
 (3) Den im MTD-Gesetz geregelten Tätigkeiten der medizinisch-technischen Dienste sind bei der Anwendung des Abs. 1 ferner folgende Tätigkeiten gleichzuhalten:
 - 1. Tätigkeiten der veterinärmedizinisch-technischen Dienste und
 - 2. medizinisch-technische Tätigkeiten an bakteriologischserologischen Bundesanstalten.
@@ -2682,7 +2681,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40047762","since":"2001-10-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 78a","id":"NOR40047763","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Pensionskassenvorsorge
 § 78a. (1) Der Bund hat allen
@@ -3026,14 +3025,14 @@ Abfertigung der Vertragslehrer
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40038834","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 95","id":"NOR40049195","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Abschnitt IX
 Schlußbestimmungen
 Sonderverträge und Teuerungszulage
 § 95. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2003 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2003 um 2,1%, mindestens aber um 30 €, erhöht.
 (1a) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2003 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2003 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
-(2) Ergeben sich bei der Anwendung der Abs. 1 und 1a im Endergebnis Restbeträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden ("kaufmännische Rundung"). Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundesministers für öffentliche Leistung und Sport.
+(2) Ergeben sich bei der Anwendung der Abs. 1 und 1a im Endergebnis Restbeträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden ("kaufmännische Rundung"). Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers.
 (3) Eine Erhöhung nach den Abs. 1 bis 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlassfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
@@ -3041,7 +3040,7 @@ Sonderverträge und Teuerungszulage
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40019882","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 96","id":"NOR40047778","since":"2003-05-01"} -->
 
 Automationsunterstützte Datenverarbeitung
 § 96. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für öffentliche Leistung und Sport ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für öffentliche Leistung und Sport ein Mitwirkungsrecht zukommt.
@@ -3056,10 +3055,10 @@ Automationsunterstützte Datenverarbeitung
 § 96a. Zum Zweck der eindeutigen Identifikation in dienstlichen Belangen darf eine aus der ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992) durch bereichsspezifische Verschlüsselung abgeleitete Personenkennzeichnung abweichend vom § 1 Abs. 1 bei allen Bundesbediensteten, die nicht Beamte sind, verwendet werden.
 
 ## § 96b
-<!-- {"label":"§ 96b","id":"NOR40031303","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 96b","id":"NOR40047779","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
-§ 96b. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundesminister für öffentliche Leistung und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+**Ausgleichstaxe nach dem Behinderteneinstellungsgesetz**
+§ 96b. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundeskanzler nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12116851","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
