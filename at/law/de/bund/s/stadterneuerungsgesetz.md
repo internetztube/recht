@@ -319,6 +319,29 @@ Enteignungsverfahren
 (11) Soweit dies der Finanzierungsplan zur Erfüllung der Aufgaben der Erneuerungsgemeinschaft vorsieht, sind von den Mitgliedern nach ihrem Anteil Beiträge zu leisten. Das gleiche gilt auch für nicht im Finanzierungsplan enthaltene Kosten, sofern nicht die Generalversammlung mit Stimmenmehrheit eine andere Bedeckung beschließt. Die Pflicht zur Leistung von Beiträgen muß in dem zwischen den Eigentümern abgeschlossenen Vertrag (Statut) auf einen bestimmten Betrag beschränkt werden; ohne diese Beschränkung ist eine die Beitragspflicht festsetzende Bestimmung des Vertrages (Statutes) wirkungslos. Eine Abänderung des Vertrages (Statutes), durch die der Betrag, auf den die Beitragsleistung beschränkt ist, erhöht werden soll, bedarf zu ihrer Wirksamkeit eines einhelligen Beschlusses aller Mitglieder. Nach Bildung der Erneuerungsgemeinschaft eintretende Mitglieder haben einen ihrem Anteil entsprechenden Beitrag zu den bisher von den Mitgliedern geleisteten Beiträgen zu zahlen. Mitglieder, die nach § 12 Abs. 5, erster Satz oder Abs. 11 aus der Erneuerungsgemeinschaft ausscheiden, sind, vorbehaltlich anderer Vereinbarungen, von dieser Beitragspflicht befreit.
 (12) Im übrigen finden auf die Erneuerungsgemeinschaft (§ 12) die für Genossenschaften mit Geschäftsanteilshaftung geltenden Bestimmungen des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873, in der jeweils geltenden Fassung, sinngemäß Anwendung.
 
+## Art. 1 § 33
+<!-- {"label":"Art. 1 § 33","id":"NOR12148245","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
+
+**ABSCHNITT IV**
+**Förderung**
+**Mittel und Maßnahmen**
+§ 33. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. Nr. 640/1987)
+(3) (Verfassungsbestimmung) Darlehen, die auf Grund des Wohnhaus-Wiederaufbaugesetzes, BGBl. Nr. 130/1948, gewährt wurden, sind, sofern nicht gemäß § 36 Abs. 2 Wohnbauförderungsgesetz 1968 oder gemäß § 60 Abs. 5 Wohnbauförderungsgesetz 1984, BGBl. Nr. 482, eine höhere Tilgungsrate zu leisten ist, ab 1. Jänner 1988 an den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds in gleichbleibenden jährlichen Raten von 3,5 vH der Darlehenssumme in zwei gleichen Teilbeträgen abzustatten, die am 1. Jänner und am 1. Juli jedes Jahres fällig sind. Ab 1. Juli 1987 sind die auf Grund des zu diesem Zeitpunkt geltenden Rechts zu leistenden Zinsen als Tilgungsrate zu leisten und mit der nächsten Vorschreibung ab 1. Jänner 1988 auf die Höhe der Tilgungsrate zu ergänzen. Setzt sich der Hauptmietzins nach den in § 15 Wohnhaus-Wiederaufbaugesetz genannten Bestandteilen zusammen, so beträgt der Prozentsatz der Hauptmietzinsbestandteile ab 1. Jänner 1988 3,5 vH für noch nicht zurückgezahlte Darlehen.
+(4) Ist der nach § 15 Wohnhaus-Wiederaufbaugesetz in der jeweils geltenden Fassung errechnete jährliche Hauptmietzins eines Mietobjektes niedriger als der auf das Jahr umgerechnete zulässige Hauptmietzins nach § 16 Abs. 1 Z 1 bzw. Abs. 2 bis 4 Mietrechtsgesetz, BGBl. Nr. 520/1981, in der geltenden Fassung, kann bei Wiedervermietungen dieser verlangt werden. War bei bestehenden Hauptmietverträgen der gegenüber dem nach § 15 Wohnhaus-Wiederaufbaugesetz errechneten höhere zulässige Hauptmietzins nach § 2 Abs. 1 lit. a Mietengesetz in der am 31. Dezember 1981 in Geltung gestandenen Fassung verlangt worden, können den Hauptmietern die sich aus Abs. 3 nach Erhöhung der Tilgungsrate ergebenden Beträge angerechnet werden, wobei die Aufteilung in demselben Verhältnis zu erfolgen hat, wie die Tilgungsraten in den letzten zwei Jahren überwälzt wurden.
+(5) Die Tilgungsraten sind bei der Hauptmietzinsabrechnung als Ausgaben auszuweisen.
+
+## Art. 1 § 34
+<!-- {"label":"Art. 1 § 34","id":"NOR12148246","since":"1988-01-01"} -->
+
+Abgabenrechtliche Vorschriften
+§ 34. (1) (Anm.: aufgehoben durch BGBl. Nr. 640/1987)
+
+## Art. 1 § 35
+<!-- {"label":"Art. 1 § 35","id":"NOR12148247","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
+
+§ 35. (Anm.: aufgehoben durch BGBl. Nr. 640/1987)
+(2) Bei widmungswidriger Verwendung hat der Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds das Darlehen zu kündigen oder den Beitrag zurückzufordern, wobei empfangene Beträge ab dem Zeitpunkt der widmungswidrigen Verwendung mit 3 vH über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu verzinsen sind, und im Falle eines Darlehens das Land davon zu verständigen.
+
 ## Art. 1 § 36
 <!-- {"label":"Art. 1 § 36","id":"NOR12148344","since":"1987-07-25","amended_by":"BGBl. Nr. 340/1987"} -->
 
