@@ -61,13 +61,18 @@ language_status: "official"
 § 5. (1) Für die im § 50 Abs. 2 genannten Rechtsstreitigkeiten, die sich auf den Zentralbetriebsrat oder den Zentralbetriebsratsfonds beziehen, ist nur das Gericht örtlich zuständig, in dessen Sprengel das Unternehmen seinen Sitz hat.
 (2) Sonst ist für die im § 50 Abs. 2 genannten Rechtsstreitigkeiten nur das Gericht örtlich zuständig, in dessen Sprengel sich der Betrieb befindet, auf den sich die Rechtsstreitigkeit bezieht.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12015021","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+
+§ 5a. Für Rechtsstreitigkeiten, die sich auf die Konzernvertretung (§§ 88a, 88b ArbVG) beziehen, sind nur die Gerichte örtlich zuständig, in deren Sprengel ein Unternehmen des Konzerns seinen Sitz hat.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011266","since":"1987-01-01"} -->
 
 § 6. Ist im Inland keiner der in den §§ 4 und 5 genannten Gerichtsstände gegeben, so ist auch das Gericht örtlich zuständig, in dessen Sprengel sich eine Zweigniederlassung des Unternehmens befindet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12011267","since":"1987-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12015381","since":"1995-01-01","amended_by":"BGBl. Nr. 133/1995"} -->
 
 2. Unterabschnitt - Sozialrechtssachen
 § 7. (1) Für die im § 65 Abs. 1 Z 1, 2, 4 bis 6 und 8 genannten Rechtsstreitigkeiten ist nur das Gericht örtlich zuständig, in dessen Sprengel der Wohnsitz oder gewöhnliche Aufenthalt des Versicherten liegt.
@@ -98,13 +103,53 @@ language_status: "official"
 (2) Die Senate sind aus Richtern und fachkundigen Laienrichtern zusammenzusetzen; ein Richter hat den Vorsitz zu führen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12011271","since":"1987-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR12015023","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Zusammensetzung der Senate und die allgemeinen Aufgaben des
-Vorsitzenden
-§ 11. (1) Die Senate der Landes(Kreis)gerichte haben sich aus einem Richter und zwei fachkundigen Laienrichtern, die Senate der Oberlandesgerichte und die einfachen Senate des Obersten Gerichtshofs (§ 6 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) aus drei Richtern und zwei fachkundigen Laienrichtern zusammenzusetzen.
+**Zusammensetzung der Senate und die allgemeinen Aufgaben des Vorsitzenden**
+§ 11. (1) Die Senate der Landesgerichte haben sich aus einem Richter und zwei fachkundigen Laienrichtern, die Senate der Oberlandesgerichte und die einfachen Senate des Obersten Gerichtshofs (§ 6 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) aus drei Richtern und zwei fachkundigen Laienrichtern zusammenzusetzen.
 (2) Der Dreiersenat des Obersten Gerichtshofs hat sich ausschließlich aus drei Richtern, der verstärkte Senat aus sieben Richtern und vier fachkundigen Laienrichtern (§§ 7 und 8 des Bundesgesetzes über den Obersten Gerichtshof) zusammenzusetzen.
 (3) Der § 7a Abs. 1 und 2 JN, RGBl. Nr. 111/1895, ist nicht anzuwenden; die sonstigen Bestimmungen über die Aufgaben des Vorsitzenden bleiben unberührt.
+(4) Über die Ablehnung eines Richters oder fachkundigen Laienrichters haben die Landesgerichte, die Oberlandesgerichte und der Oberste Gerichtshof durch Senate zu entscheiden, die sich aus drei Richtern zusammensetzen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12015024","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+
+Weitere Befugnisse des Vorsitzenden des Gerichts erster Instanz;
+Aufgaben der Dreiersenate der Oberlandesgerichte und des Obersten
+Gerichtshofs
+§ 11a. (1) In Verfahren erster Instanz ist der Vorsitzende auch befugt,
+- 1. über die Bewilligung gerichtlicher Aufkündigungen sowie über Anträge auf Erlassung von Übergabs- und Übernahmsaufträgen (§§ 560 bis 570 ZPO) zu entscheiden;
+- 2. eine gütliche Beilegung eines Rechtsstreits oder die Herbeiführung eines gerichtlichen Vergleichs über einzelne Streitpunkte zu versuchen; kommt ein Vergleich zustande, so kann er dessen Inhalt auf Antrag in ein gerichtliches Protokoll aufnehmen; dies auch wenn es an der nach § 11b erforderlichen qualifizierten Vertretung mangelt;
+- 3. Klagen, Rechtsmittel und Rechtsbehelfe sowie sonstige Anträge und Schriftsätze zurückzuweisen, soweit hiezu das Gericht erster Instanz außerhalb der mündlichen Streitverhandlung berufen ist;
+- 4. außerhalb einer Tagsatzung zur mündlichen Streitverhandlung zu entscheiden über
+  - a) die Verfahrenshilfe;
+  - b) die Verbindung von Rechtssachen zur gemeinsamen Verhandlung und Entscheidung;
+  - c) die Trennung der Verhandlung über Ansprüche, die in der selben Klage geltend gemacht worden sind;
+  - d) die Unterbrechung des Verfahrens;
+  - e) die örtliche oder sachliche Unzuständigkeit sowie über die Überweisung einer Rechtssache an das nicht offenbar unzuständige Gericht;
+  - f) Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand;
+  - g) die einstweilige Zulassung als Bevollmächtigter (§ 38 ZPO);
+  - h) die Sicherheitsleistung für Prozeßkosten (§§ 56 ff ZPO);
+  - i) die Verhängung von Mutwillens- und Ordnungsstrafen;
+  - j) die Berichtigung von Urteilen und Beschlüssen (§§ 419, 430 ZPO);
+  - k) die Ergänzung von Beschlüssen (§ 430 ZPO), die der Vorsitzende nach den lit. a bis j oder nach den Z 1 oder 3 gefaßt hat.
+(2) Die Oberlandesgerichte haben durch Senate, die sich nur aus drei Richtern zusammensetzen (Dreiersenate der Oberlandesgerichte), zu entscheiden über
+- 1. Angelegenheiten nach dem Abs. 1 Z 2 bis 4 sowie
+- 2. Rekurse, die gegen Beschlüsse erhoben werden
+  - a) die nur der Vorsitzende des Gerichts erster Instanz gefaßt hat;
+  - b) über den Kostenpunkt.
+(3) Der Oberste Gerichtshof hat durch einen Dreiersenat (§ 7 des Bundesgesetzes über den Obersten Gerichtshof) zu entscheiden über
+- 1. Angelegenheiten nach dem Abs. 1 Z 3 und 4 sowie
+- 2. Rechtsmittel gegen die nach Abs. 2 gefaßten Beschlüsse.
+(4) Eine Nichtigkeit (§ 477 Abs. 1 Z 2 ZPO) liegt auch dann nicht vor, wenn an Stelle der Dreiersenate (Abs. 2 und 3) Senate nach § 11 Abs. 1 entschieden haben.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR12015025","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+
+Durchführung einzelner Tagsatzungen ohne fachkundige Laienrichter
+§ 11b. (1) Ist auch nur einer der geladenen fachkundigen Laienrichter zu einer Tagsatzung zur mündlichen Streitverhandlung nicht erschienen und ist innerhalb kurzer Zeit auch kein anderer zur Stelle, so kann der Vorsitzende diese Tagsatzung zur mündlichen Streitverhandlung allein durchführen, wenn beide Parteien in dieser Tagsatzung qualifiziert vertreten sind (§ 40 Abs. 1) und dem ausdrücklich zustimmen. Vorbehaltlich des Abs. 2 hat der Vorsitzende in diesem Fall alle Befugnisse des Senats.
+(2) Der Vorsitzende kann auch die Verhandlung für geschlossen erklären; er darf jedoch kein Urteil und keinen Endbeschluß fällen; seine Beweisaufnahmen sind solchen eines beauftragten Richters gleichzuhalten.
+(3) Die Abs. 1 und 2 sind im Verfahren vor dem Berufungsgericht mit der Maßgabe sinngemäß anzuwenden, daß die drei Richter die Tagsatzung durchführen können.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12011272","since":"1987-01-01"} -->
@@ -118,11 +163,12 @@ Vorsitzenden
 (6) Bei der Bestimmung der fachkundigen Laienrichter soll sich die Senatszusammensetzung (§412 ZPO) nicht ändern; soweit dies nicht vermieden werden kann, sind die Gründe hiefür im Akt festzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12011273","since":"1987-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12015026","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Abstimmung
+**Abstimmung**
 § 13. (1) Im Verfahren erster Instanz haben zuerst die fachkundigen Laienrichter ihre Stimme abzugeben, und zwar der an Lebensjahren ältere vor dem an Lebensjahren jüngeren.
 (2) Im Rechtsmittelverfahren gilt der Abs. 1 mit der Maßgabe, daß vor den fachkundigen Laienrichtern der Berichterstatter seine Stimme abzugeben hat.
+(3) Die fachkundigen Laienrichter haben jedenfalls jenen Teil des Protokolls über die Beratung und Abstimmung zu unterfertigen, der die Grundzüge der Entscheidung enthält.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12011274","since":"1987-01-01"} -->
@@ -138,19 +184,21 @@ Abstimmung
 § 15. Das Amt des fachkundigen Laienrichters ist ein Ehrenamt; gerichtlichen Ladungen hat er nachzukommen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12011276","since":"1987-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR12015027","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Stellung des fachkundigen Laienrichters
-§ 16. Die fachkundigen Laienrichter sind in Ausübung ihres Amtes unabhängig; sie haben hiebei die mit dem Richteramt verbundenen Befugnisse in vollem Umfang.
+**Stellung des fachkundigen Laienrichters**
+§ 16. (1) Die fachkundigen Laienrichter sind in Ausübung ihres Amtes unabhängig; sie haben hiebei die mit dem Richteramt verbundenen Befugnisse in vollem Umfang.
+(2) Einem fachkundigen Laienrichter ist auf sein Verlangen eine Ausfertigung der Entscheidung zuzustellen, an deren Fällung er beteiligt war.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12011277","since":"1987-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12015028","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Amtsdauer der fachkundigen Laienrichter
+**Amtsdauer der fachkundigen Laienrichter**
 § 17. (1) Die fachkundigen Laienrichter werden für eine einheitliche Amtsdauer von fünf Jahren gewählt (entsandt); ihre Wiederwahl (Wiederentsendung) ist zulässig.
 (2) Die erste einheitliche Amtszeit beginnt mit dem 1. Jänner 1987.
 (3) Das Amt von fachkundigen Laienrichtern, die innerhalb der einheitlichen fünfjährigen Amtszeit gewählt (entsandt) worden sind, endet mit deren Ablauf.
 (4) Nach Ablauf ihrer Amtszeit haben die fachkundigen Laienrichter ihr Amt jedoch so lange weiter auszuüben, bis die für die nächste Amtszeit Gewählten (Entsandten) ihr Gelöbnis geleistet haben.
+(5) Hat ein fachkundiger Laienrichter an einer Tagsatzung zur mündlichen Streitverhandlung teilgenommen, in der auch Beweise aufgenommen worden sind, so verlängert sich seine Amtszeit für dieses Verfahren bis zu dessen Erledigung in dieser Instanz.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011278","since":"1987-01-01"} -->
@@ -175,9 +223,9 @@ Amtsdauer der fachkundigen Laienrichter
 (5) Die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sind - mit Ausnahme der Zentralausschüsse der Landeslehrer - zur Wahl der fachkundigen Laienrichter für sämtliche Gerichtshöfe berufen, die Zentralausschüsse der Landeslehrer nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, für den Obersten Gerichtshof und diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12011280","since":"1987-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12015029","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Wahlkörper der Arbeitgeber
+**Wahlkörper der Arbeitgeber**
 § 20. (1) Wahlkörper der Arbeitgeber auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen sind:
 - 1. für die Berufsgruppe 1 der Kammertag der Bundeskammer der gewerblichen Wirtschaft,
 - 2. für die Berufsgruppe 2
@@ -188,30 +236,30 @@ Wahlkörper der Arbeitgeber
   - e) der Delegiertentag der Österreichischen Notariatskammer,
   - f) die Hauptversammlung der Patentanwaltskammer,
   - g) der Kammertag der Kammer der Wirtschaftstreuhänder,
-  - h) der Kammertag der Bundesingenieurkammer,
+  - h) der Kammertag der Bundes-, Architekten- und Ingenieurkonsulentenkammer,
   - i) die Hauptversammlung der Bundeskammer der Tierärzte Österreichs.
 (2) Wahlkörper der Arbeitgeber auf Landesebene sind:
-- 1. für die Berufsgruppe 1 die Vollversammlung der jeweiligen Landeskammer der gewerblichen Wirtschaft,
+- 1. für die Berufsgruppe 1 die Vollversammlung der jeweiligen Wirtschaftskammer,
 - 2. für die Berufsgruppe 2
   - a) die Vollversammlung der jeweiligen Ärztekammer,
   - b) die Plenarversammlung der jeweiligen Rechtsanwaltskammer,
   - c) die jeweilige Versammlung der Gruppe der Notare des Notariatskollegiums,
-  - d) die Kammervollversammlung der jeweiligen Ingenieurkammer,
+  - d) die Kammervollversammlung der jeweiligen Architekten- und Ingenieurkonsulentenkammer,
   - e) die Hauptversammlung der jeweiligen Landeskammer der Tierärzte Österreichs.
 (3) Wahlkörper der Arbeitgeber für die Berufsgruppe 3 sind für die im § 19 Abs. 4 genannten Bereiche:
-- 1. in Tirol die Sektionsversammlung der Sektion Dienstgeber in der Landwirtschaftskammer,
+- 1. in Tirol die Kammerversammlung der Bauernkammer,
 - 2. in Vorarlberg die Sektionsversammlung der Landwirte in der Landwirtschaftskammer,
 - 3. in den übrigen Ländern die Vollversammlung der jeweiligen Landwirtschaftskammer.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12014411","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 21","id":"NOR12015030","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Wahlkörper der Arbeitnehmer
-§ 21. (1) Wahlkörper der Arbeitnehmer auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen 5 bis 7 ist die Hauptversammlung des Österreichischen Arbeiterkammertags.
+**Wahlkörper der Arbeitnehmer**
+§ 21. (1) Wahlkörper der Arbeitnehmer auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen 5 bis 7 ist die Hauptversammlung der Bundeskammer für Arbeiter und Angestellte.
 (2) Wahlkörper der Arbeitnehmer auf Landesebene für die Berufsgruppen 5 bis 7 sind die Vollversammlungen der jeweiligen Kammer für Arbeiter und Angestellte.
 (3) Wahlkörper für die Arbeitnehmer der Berufsgruppe 8 sind für die im § 19 Abs. 4 genannten Bereiche:
 - 1. im Burgenland und in Wien die Vollversammlung der jeweiligen Kammer für Arbeiter und Angestellte,
-- 2. in Tirol die Sektionsversammlung der Sektion Dienstnehmer in der Landwirtschaftskammer,
+- 2. in Tirol die Kammerversammlung der Landarbeiterkammer,
 - 3. in Vorarlberg die Sektionsversammlung der land- und forstwirtschaftlichen Dienstnehmer in der Landwirtschaftskammer,
 - 4. in den übrigen Ländern die Vollversammlung der jeweiligen Landarbeiterkammer.
 (4) Wahlkörper für die Arbeitnehmer der Berufsgruppe 9 sind für die im § 19 Abs. 5 genannten Bereiche die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält.
@@ -231,13 +279,13 @@ Wahlkörper der Arbeitnehmer
 § 23. Die Wahl der fachkundigen Laienrichter ist von den Wahlkörpern durchzuführen, und zwar nach den Grundsätzen des Verhältniswahlrechts. Wird nur ein Wahlvorschlag vorgelegt, so sind die fachkundigen Laienrichter mit einfacher Mehrheit der abgegebenen Stimmen gewählt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12011284","since":"1987-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR12015031","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Passives Wahlrecht
 § 24. Zu fachkundigen Laienrichtern dürfen nur Personen gewählt werden, die
-- 1. das 24. Lebensjahr vollendet und das 65. Lebensjahr noch nicht vollendet haben;
+- 1. das 24. Lebensjahr vollendet und - vorbehaltlich der Z 3 zweiter Fall - das 65. Lebensjahr noch nicht vollendet haben;
 - 2. zur Übernahme des Amtes bereit sind;
-- 3. der Berufsgruppe angehören, für die die fachkundigen Laienrichter zu wählen sind; Funktionäre und Arbeitnehmer gesetzlicher Interessenvertretungen und kollektivvertragsfähiger freiwilliger Berufsvereinigungen gelten hiebei als Angehörige der von ihnen vertretenen Berufsgruppe (Berufsgruppen); und im übrigen
+- 3. der Berufsgruppe, für die die fachkundigen Laienrichter zu wählen sind, angehören oder während der zuletzt abgelaufenen einheitlichen Amtszeit angehört haben und durch Eintritt in den Ruhestand aus dieser ausgeschieden sind; Funktionäre und Arbeitnehmer gesetzlicher Interessenvertretungen und kollektivvertragsfähiger freiwilliger Berufsvereinigungen gelten hiebei als Angehörige der von ihnen vertretenen Berufsgruppe (Berufsgruppen); und im übrigen
 - 4. die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
 
 ## § 25
@@ -248,9 +296,9 @@ Passives Wahlrecht
 (2) Der § 24 Z 1, 2 und 4 gilt sinngemäß; außerdem darf nur eine solche Person als fachkundiger Laienrichter entsandt werden, die in einem aufrechten Dienstverhältnis zur entsendenden Gebietskörperschaft steht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12011286","since":"1987-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR12015032","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Anzahl der zu wählenden (zu entsendenden) fachkundigen Laienrichter
+**Anzahl und Zuordnung der fachkundigen Laienrichter**
 § 26. (1) Je Vorsitzenden eines mit Arbeits- und Sozialrechtssachen betrauten Senates des jeweiligen Gerichtshofs ist mindestens die folgende Anzahl von fachkundigen Laienrichtern zu wählen (zu entsenden):
 - 1. für die Berufsgruppe 1: 35 fachkundige Laienrichter;
 - 2. für die Berufsgruppe 2: insgesamt 10 fachkundige Laienrichter;
@@ -259,6 +307,7 @@ Anzahl der zu wählenden (zu entsendenden) fachkundigen Laienrichter
 - 5. für die Berufsgruppen 5 bis 7: je 15 fachkundige Laienrichter.
 (2) Für die in der Berufsgruppe 8 genannten Untergruppen A und B können gesondert fachkundige Laienrichter gewählt werden.
 (3) Sind für eine Berufsgruppe mehrere Wahlkörper (Entsendungsberechtigte) zur Wahl (Entsendung) von fachkundigen Laienrichtern berufen, so sollen sie sich über die Anzahl der von ihnen jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter verständigen, um die Erreichung der vorgesehenen Gesamtzahl sicherzustellen. Hiebei sollen sie auf den auf ihre Mitglieder (ihren wahrzunehmenden Interessenbereichen) voraussichtlich entfallenden Jahresanfall an Arbeits- und Sozialrechtssachen Bedacht nehmen.
+(4) Jedem Vorsitzenden eines mit Arbeits- und Sozialrechtssachen betrauten Senates ist durch Beschluß des Personalsenats eine entsprechende Anzahl bestimmter, je Berufsgruppe gewählter (entsandter) fachkundiger Laienrichter zuzuordnen; wenn ihm dies tunlich erscheint, so kann der Vorsitzende auch einen fachkundigen Laienrichter laden (§ 12 Abs. 1), der einem anderen Vorsitzenden zugeordnet ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12011287","since":"1987-01-01"} -->
@@ -324,10 +373,12 @@ oder
 - 5. den Verlust ihres passiven Wahlrechts nach § 24 Z 2 bis 4 beziehungsweise der diesbezüglichen Entsendungsvoraussetzungen (§ 25 Abs. 2).
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12012953","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 32","id":"NOR12015033","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Entschädigung
-§ 32. Fachkundige Laienrichter haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975, BGBl. Nr. 136, wobei sich der in dessen § 18 Abs. 1 Z 1 jeweils genannte Betrag um die Hälfte erhöht.
+**Entschädigung**
+§ 32. Fachkundige Laienrichter haben Anspruch auf
+- 1. Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975, BGBl. Nr. 136;
+- 2. die Hälfte des im § 18 Abs. 1 Z 1 GebAG 1975 jeweils genannten Betrags als Entschädigung für Zeitversäumnis unabhängig vom Vorliegen eines Vermögensnachteils.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12011293","since":"1987-01-01"} -->
@@ -344,7 +395,7 @@ Listen der fachkundigen Laienrichter - Einsichtsrecht
 § 34. Fachkundige Laienrichter können auch deshalb abgelehnt werden, weil sie im Zeitpunkt ihrer Wahl (Entsendung) oder danach vom passiven Wahlrecht nach § 24 Abs. 1 Z 2 bis 4 ausgeschlossen waren (die diesbezüglichen Entsendungsvoraussetzungen nach § 25 Abs. 2 nicht erfüllt haben) oder weil Umstände vorliegen, mit denen das Amt eines fachkundigen Laienrichters unvereinbar ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12014758","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 35","id":"NOR12015035","since":"1995-01-01"} -->
 
 IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen
 § 35. (1) Der Bundesminister für Justiz hat die Abhaltung regelmäßiger Gerichtstage in Arbeits- und Sozialrechtssachen am Sitz eines Bezirksgerichts durch Verordnung anzuordnen, wenn
@@ -370,11 +421,11 @@ IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen
 § 36. In Ausübung der Gerichtsbarkeit in Arbeits- und Sozialrechtssachen haben die Landesgerichte ihrer Bezeichnung den Zusatz „als Arbeits- und Sozialgericht“, die Oberlandesgerichte und der Oberste Gerichtshof den Zusatz „in Arbeits- und Sozialrechtssachen“ beizufügen. Das gilt nicht für das Arbeits- und Sozialgericht Wien.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12011297","since":"1987-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR12015036","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Unrichtige Gerichtsbesetzung
-§ 37. (1) Auch wenn in einer Arbeits- und Sozialrechtssache gegen die §§ 11 oder 12 Abs. 1 oder 3 zweiter Halbsatz verstoßen worden ist oder über eine Rechtssache, die keine Arbeits- und Sozialrechtssache ist, ein Senat entschieden hat, der nach den §§ 11 und 12 zusammengesetzt war, ist der § 260 Abs. 4 ZPO sinngemäß anzuwenden, sofern die Parteien zur Zeit des Verstoßes durch qualifizierte Personen (§ 40 Abs. 1) vertreten waren.
-(2) Ein Verstoß gegen den § 12 Abs. 2, 3 erster Halbsatz oder 4 bis 6 kann nicht geltend gemacht werden.
+**Unrichtige Gerichtsbesetzung**
+§ 37. (1) Auch wenn in einer Arbeits- und Sozialrechtssache gegen die §§ 11, 11b oder 12 Abs. 1 oder 3 zweiter Halbsatz verstoßen worden ist oder über eine Rechtssache, die keine Arbeits- und Sozialrechtssache ist, ein Senat entschieden hat, der nach den §§ 11 und 12 zusammengesetzt war, ist der § 260 Abs. 4 ZPO sinngemäß anzuwenden, sofern die Parteien zur Zeit des Verstoßes durch qualifizierte Personen (§ 40 Abs. 1) vertreten waren.
+(2) Ein Verstoß gegen den § 12 Abs. 2, Abs. 3 erster Halbsatz oder Abs. 4 bis 6 oder gegen den § 26 Abs. 4 kann nicht geltend gemacht werden.
 (3) Wird die Richtigkeit der Gerichtsbesetzung bezweifelt, so hat das Gericht, sofern nicht nach Abs. 1 eine Heilung eingetreten ist, mit Beschluß auszusprechen, in welcher Gerichtsbesetzung das Verfahren fortzuführen ist. Gleichzeitig mit der Verkündung dieses Beschlusses kann der Senat anordnen, daß sogleich in der Hauptsache verhandelt wird; der § 261 Abs. 2 zweiter und dritter Satz sowie Abs. 3 ZPO ist sinngemäß anzuwenden. Ändert sich nach dem Beschluß die Gerichtsbesetzung, so ist § 412 Abs. 2 ZPO anzuwenden.
 
 ## § 38
@@ -388,7 +439,7 @@ Wahrnehmung von Unzuständigkeiten
 (5) Erklären sich in einer Sozialrechtssache (§ 65) mehrere Landesgerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12014760","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 39","id":"NOR12015037","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Verfahrensbesonderheiten
 § 39. (1) Das Verfahren ist besonders rasch durchzuführen; Ladungen und Entscheidungen sind unverzüglich auszufertigen. Der § 439 ZPO ist anzuwenden.
@@ -398,12 +449,12 @@ Verfahrensbesonderheiten
 - 3. die Bestimmungen über die Ladung des Klägers beziehungsweise des Beklagten (§§ 437, 438 ZPO).
 (3) Vor den Gerichten erster Instanz müssen sich die Parteien nicht vertreten lassen.
 (4) Die Bestimmungen über die Gerichtsferien (§§ 222 bis 225 ZPO) sind nicht anzuwenden.
-(5) Der Erlag eines Kostenvorschusses zur Deckung der mit der Aufnahme eines Beweises verbundenen Kosten ist nicht anzuordnen.
+(5) Über einen Antrag auf Bewilligung einer Verfahrenshilfe ist ohne Rücksicht darauf zu entscheiden, ob der Antragsteller eine nach dem § 40 Abs. 1 Z 2 qualifizierte Person bevollmächtigen könnte oder bevollmächtigt hat.
 (6) Von einem schriftlichen Befund oder Gutachten ist den Parteien ehestens je eine Ausfertigung zuzustellen.
 (7) Jeder Entscheidung eines Gerichts erster oder zweiter Instanz, die einer Partei zugestellt wird, ist eine Rechtsmittelbelehrung anzuschließen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12014950","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 40","id":"NOR12015038","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Vertretung
 § 40. (1) Zur Vertretung vor den Gerichten erster und zweiter Instanz qualifizierte Personen sind:
@@ -416,10 +467,18 @@ Vertretung
 - 1. Arbeitgeber durch einen ihrer Arbeitnehmer oder einen ihrer Prokuristen, auch wenn dieser kein Arbeitnehmer ist, oder durch ein Mitglied ihrer geschäftsführenden Organe;
 - 2. Arbeitnehmer durch ein Mitglied des zuständigen Betriebsrats;
 - 3. parteifähige Organe der Arbeitnehmerschaft (§ 53 Abs. 1) durch eines ihrer Mitglieder;
+- 3a. Mitglieder der im Bundesbehindertenbeirat gemäß § 9 Abs. 1 Z 7 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, unmittelbar oder mittelbar vertretenen Verbände durch die jeweiligen Funktionäre oder Arbeitnehmer der Verbände, denen die Mitglieder angehören; die Funktionäre und Arbeitnehmer bedürfen hiefür einer Befugnis des jeweiligen Verbandes;
 - 4. durch jede andere geeignete Person; über die Eignung hat der Vorsitzende durch unanfechtbaren Beschluß zu entscheiden.
 (3) Die mit der Vertretung durch einen Rechtsanwalt verbundenen Rechtsfolgen treten auch ein, wenn eine Partei durch eine andere qualifizierte Person vertreten wird. Dies gilt nicht
 - 1. für den Kostenersatzanspruch;
 - 2. soweit sonst anderes bestimmt ist.
+(4) Sind beide Parteien durch die im Abs. 1 genannten qualifizierten Personen vertreten, so sind die Bestimmungen über die direkte Zustellung (§ 112 ZPO) sinngemäß anzuwenden.
+(5) Schreitet eine im Abs. 1 Z 2 bis 4 genannte qualifizierte Person als Bevollmächtigter ein, so ersetzt ihre Berufung auf die ihr schriftlich erteilte Bevollmächtigung deren urkundlichen Nachweis. Hegt jedoch der Vorsitzende auf Grund besonderer Umstände Zweifel an der Erteilung der Bevollmächtigung, so kann er mit unanfechtbarem Beschluß deren urkundlichen Nachweis anordnen; in diesem Fall ist im übrigen der § 38 Abs. 2 und 3 ZPO sinngemäß anzuwenden.
+(6) Hat sich die Person ohne berechtigten Anlaß auf ihre Bevollmächtigung berufen (Abs. 5), so hat das Gericht, vor dem die Bevollmächtigung behauptet worden ist,
+- 1. über diese Person eine Mutwillensstrafe (Ersatzfreiheitsstrafe) bis zum Zweifachen des im § 220 Abs. 1 ZPO genannten Ausmaßes zu verhängen,
+- 2. auszusprechen, daß diese Person in dem anhängigen Verfahren von der Vertretung ausgeschlossen ist, und
+- 3. darüber zu befinden, ob die Person mit Rücksicht auf ihr Verhalten weiters von der Vertretung in anderen, auch noch nicht anhängigen arbeits- und sozialgerichtlichen Verfahren als qualifizierte Person ausgeschlossen ist, bejahendenfalls für welche Zeit; diese darf zwei Jahre nicht übersteigen (allgemeines Vertretungsverbot).
+(7) Wird ein allgemeines Vertretungsverbot (Abs. 6 Z 3) verfügt, so ist dieser Beschluß nach dem Eintritt seiner Rechtskraft im Amtsblatt der österreichischen Justizverwaltung kundzumachen; mit dem Zeitpunkt seiner Kundmachung hat er bindende Wirkung für alle Gerichte; die von der Person bis dahin als Bevollmächtigter vorgenommenen Vertretungshandlungen (Abs. 6 Z 3) bleiben hievon jedoch unberührt.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12011301","since":"1987-01-01"} -->
@@ -446,36 +505,35 @@ Sachverständigengebühren
 (3) Der Inhalt kollektivrechtlicher Normen ist von Amts wegen zu ermitteln, wenn sich eine Partei auf sie beruft; dies gilt auch für das Rechtsmittelverfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12011304","since":"1987-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR12015039","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Berufung und Rekurs
-§ 44. Die §§ 500 Abs. 2, 501 und 517 ZPO sind nicht anzuwenden.
+§ 44. (1) Die §§ 500 Abs. 2 bis 4, 501 und 517 ZPO sind nicht anzuwenden.
+(2) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 15 000 S nicht übersteigt, so ist eine mündliche Verhandlung über die Berufung nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12013360","since":"1990-09-01","amended_by":"BGBl. Nr. 558/1990"} -->
+<!-- {"label":"§ 45","id":"NOR12015040","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-§ 45. (1) Das Berufungsgericht hat in seinem Urteil auszusprechen,
-- 1. wenn der Entscheidungsgegenstand nicht ausschließlich in einem Geldbetrag besteht, ob der Wert des Entscheidungsgegenstandes insgesamt 50 000 S übersteigt;
-- 2. wenn der Wert des Entscheidungsgegenstandes insgesamt 50 000 S nicht übersteigt, ob die Revision nach § 46 Abs. 1 Z 1 zulässig ist.
-(2) Der § 500 Abs. 3 erster Satz und Abs. 4 zweiter Satz ZPO ist sinngemäß anzuwenden. Ein Ausspruch nach Abs. 1 Z 2 ist kurz zu begründen. Die im § 49 Abs. 2 Z 5 JN genannten Streitigkeiten sind jedenfalls mit einem 50 000 S übersteigenden Betrag zu bewerten.
-(3) Das Rekursgericht hat die Abs. 1 und 2 sinngemäß anzuwenden; es darf die Zulässigkeit eines Rekurses nach § 527 Abs. 2 erster Satz ZPO nur aussprechen, wenn der Rekurs nicht schon nach § 528 Abs. 2 Z 3 bis 6 ZPO unzulässig ist und es die Voraussetzungen des § 46 Abs. 1 für gegeben erachtet.
-(4) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse hat ein Ausspruch nach Abs. 1, 2 oder 3 zu unterbleiben; ein Ausspruch über die Zulässigkeit des Rekurses nach § 519 Abs. 1 Z 2 ZPO oder nach § 527 Abs. 2 erster Satz ZPO ist auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
+§ 45. (1) Das Berufungsgericht hat in seinem Urteil auszusprechen, ob die Revision nach § 46 Abs. 1 zulässig ist; der Ausspruch ist kurz zu begründen; die Unrichtigkeit des Ausspruchs kann nur in einer außerordentlichen Revision (§ 505 Abs. 3 ZPO) beziehungsweise in der Beantwortung einer ordentlichen Revision (§ 507 Abs. 2 ZPO) geltend gemacht werden.
+(2) Das Rekursgericht hat den Abs. 1 sinngemäß anzuwenden; es darf die Zulässigkeit des Rekurses nach § 527 Abs. 2 erster Satz ZPO nur aussprechen, wenn der Rekurs nicht schon nach § 528 Abs. 2 Z 3 bis 6 ZPO unzulässig ist und es die Voraussetzungen des § 46 Abs. 1 für gegeben erachtet.
+(3) In Verfahren nach § 46 Abs. 3 hat ein Ausspruch nach Abs. 1 oder 2 zu unterbleiben; ein Ausspruch über die Zulässigkeit des Rekurses nach § 519 Abs. 1 Z 2 ZPO oder nach § 527 Abs. 2 erster Satz ZPO ist auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12012956","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 46","id":"NOR12015041","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Revision und Rekurs an den Obersten Gerichtshof
-§ 46. (1) Anstelle des § 502 ZPO gilt, daß die Revision nur zulässig ist, wenn
-- 1. die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist, oder
-- 2. der Streitgegenstand, über den das Berufungsgericht entschieden hat, an Geld oder Geldeswert insgesamt 50 000 S übersteigt.
+§ 46. (1) Anstelle des § 502 ZPO gilt, daß die Revision nur zulässig ist, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshof abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Abs. 1 tritt, soweit in gesetzlichen Bestimmungen auf den § 502 ZPO hingewiesen wird, an dessen Stelle.
-(3) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist die Revision auch bei Fehlen der Voraussetzungen des Abs. 1 zulässig.
+(3) Die Revision ist auch bei Fehlen der Voraussetzungen des Abs. 1 in Verfahren zulässig
+- 1. über die Beendigung des Arbeitsverhältnisses, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, insgesamt 50 000 S übersteigt oder wenn der Fortbestand des Arbeitsverhältnisses strittig ist;
+- 2. nach § 50 Abs. 2 sowie in besonderen Feststellungsverfahren nach § 54 Abs. 1;
+- 3. über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12012957","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 47","id":"NOR12015042","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 § 47. (1) Die Rekursbeschränkungen des § 528 Abs. 1 und 2 Z 1 und 2 ZPO sind nicht anzuwenden; an deren Stelle gelten die Voraussetzungen des § 46 Abs. 1 sinngemäß.
-(2) In besonderen Feststellungsverfahren nach § 54 Abs. 1 sowie in Verfahren über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse ist ein Rekurs an den Obersten Gerichtshof auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
+(2) In Verfahren nach § 46 Abs. 3 ist ein Rekurs an den Obersten Gerichtshof auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12011308","since":"1987-01-01"} -->
@@ -490,8 +548,14 @@ Revision und Rekurs an den Obersten Gerichtshof
 **Grundsatz**
 § 49. Für Arbeitsrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR12015043","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+
+Zinsen
+§ 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen zwei von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Diskontsatz der Oesterreichischen Nationalbank (§ 48 Abs. 2 Nationalbankgesetz 1984, BGBl. Nr. 50, in der jeweils geltenden Fassung). Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
+
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12011310","since":"1987-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR12015044","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Gegenstand der Arbeitsrechtssachen
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
@@ -501,7 +565,7 @@ Gegenstand der Arbeitsrechtssachen
 - 4. zwischen juristischen Personen, die zur Gewährung von Ruhegenüssen, Versorgungsgenüssen oder ähnlichen einem früheren Arbeitsverhältnis entspringenden Leistungen errichtet und keine Sozialversicherungsträger sind, und Personen, die solche Leistungen beanspruchen;
 - 5. über Ansprüche nach dem Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414, zwischen der Urlaubskasse und Arbeitgebern oder Arbeitnehmern mit Ausnahme des im § 25 des Bauarbeiter-Urlaubsgesetzes 1972 geregelten Verfahrens;
 - 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge.
-(2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
+(2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12011311","since":"1987-01-01"} -->
@@ -533,10 +597,10 @@ Gegenstand der Arbeitsrechtssachen
 (2) Wenn nach dem streitigen Recht oder Rechtsverhältnis keine Person (kein parteifähiges Gebilde) in Betracht kommt, gegen die (das) eine Klage auf Feststellung oder Rechtsgestaltung nach § 50 Abs. 2 gerichtet werden könnte, kann sie – je nach dem, ob der Kläger Arbeitnehmer oder Arbeitgeber ist – gegen die zuständige kollektivvertragsfähige Körperschaft (§§ 4 bis 7 ArbVG) der Arbeitgeber beziehungsweise der Arbeitnehmer gerichtet werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12011314","since":"1987-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR12015045","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Besondere Feststellungsverfahren
-§ 54. (1) In Arbeitsrechtssachen nach § 50 Abs. 1 können die parteifähigen Organe der Arbeitnehmerschaft im Rahmen ihres Wirkungsbereiches sowie der jeweilige Arbeitgeber auf Feststellung des Bestehens oder Nichtbestehens von Rechten oder Rechtsverhältnissen, die mindestens drei Arbeitnehmer ihres Betriebes oder Unternehmens betreffen, klagen oder geklagt werden.
+**Besondere Feststellungsverfahren**
+§ 54. (1) In Arbeitsrechtssachen nach § 50 Abs. 1 können die parteifähigen Organe der Arbeitnehmerschaft im Rahmen ihres Wirkungsbereiches sowie der jeweilige Arbeitgeber auf Feststellung des Bestehens oder Nichtbestehens von Rechten oder Rechtsverhältnissen, die mindestens drei Arbeitnehmer ihres Betriebes oder Unternehmens betreffen, klagen oder geklagt werden. Es ist jedoch ohne Belang, wenn sich nach der Streitanhängigkeit die Zahl der betroffenen Arbeitnehmer des Betriebs oder Unternehmens auf einen Arbeitnehmer verringert oder die Strittigkeit des Rechts oder Rechtsverhältnisses zwar nicht mehr einen Arbeitnehmer des Betriebs oder Unternehmens, wohl aber zumindest noch einen zwischenweilig aus dem Betrieb oder Unternehmen ausgeschiedenen Arbeitnehmer betrifft.
 (2) Kollektivvertragsfähige Körperschaften der Arbeitgeber und der Arbeitnehmer (§§ 4 bis 7 ArbVG) können im Rahmen ihres Wirkungsbereichs gegen eine kollektivvertragsfähige Körperschaft der Arbeitnehmer beziehungsweise der Arbeitgeber beim Obersten Gerichtshof einen Antrag auf Feststellung des Bestehens oder Nichtbestehens von Rechten oder Rechtsverhältnissen anbringen, die einen von namentlich bestimmten Personen unabhängigen Sachverhalt betreffen. Der Antrag muß eine Rechtsfrage des materiellen Rechts auf dem Gebiet der Arbeitsrechtssachen nach § 50 zum Gegenstand haben, die für mindestens drei Arbeitgeber oder Arbeitnehmer von Bedeutung ist.
 (3) Der Antrag ist dem vom Antragsteller zu bezeichnenden Antragsgegner mit dem Auftrag zuzustellen, hiezu binnen vier Wochen Stellung zu nehmen. Innerhalb dieser Frist können auch andere kollektivvertragsfähige Körperschaften der Arbeitgeber oder der Arbeitnehmer im Rahmen ihres Wirkungsbereichs zu dem Antrag Stellung nehmen.
 (4) Der Oberste Gerichtshof hat über den Feststellungsantrag auf der Grundlage des darin angegebenen Sachverhalts durch den einfachen Senat (§ 11 Abs. 1) zu entscheiden. Die Entscheidung ist allen kollektivvertragsfähigen Körperschaften zuzustellen, die sich am Verfahren beteiligt haben.
@@ -597,22 +661,29 @@ Verfahrensvereinfachungen
 § 60. In Rechtsstreitigkeiten über den Fortbestand des Arbeitsverhältnisses, in denen auch andere Ansprüche Streitgegenstand sind, kann ein Teilurteil (§ 391 ZPO) über den Fortbestand des Arbeitsverhältnisses nur auf Antrag gefällt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12013465","since":"1992-03-01","amended_by":"BGBl. Nr. 210/1991"} -->
+<!-- {"label":"§ 61","id":"NOR12015046","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Wirkungen von Entscheidungen
+**Wirkungen von Entscheidungen**
 § 61. (1) Die rechtzeitige Erhebung der Berufung gegen das erste Urteil des Gerichts erster Instanz hemmt nur den Eintritt der Rechtskraft, nicht jedoch den Eintritt der Verbindlichkeit der Feststellung, den der Rechtsgestaltungswirkung oder den der Vollstreckbarkeit in Rechtsstreitigkeiten.
 - 1. über den Fortbestand des Arbeitsverhältnisses und daraus abgeleitete Ansprüche auf das rückständige laufende Arbeitsentgelt;
-- 2. (Anm.: aufgehoben durch VfGH, BGBl. Nr. 210/1991)
+- 2. über Ansprüche auf das bei Beendigung des Arbeitsverhältnisses rückständige laufende Arbeitsentgelt, soweit nicht nach Abs. 4 anderes angeordnet ist;
 - 3. über die Herausgabe der dem Arbeitnehmer bei Auflösung des Arbeitsverhältnisses auszufolgenden Arbeitspapiere und herauszugebenden Gegenstände;
 - 4. über die Zurückstellung der dem Arbeitnehmer vom Arbeitgeber zur Ausübung der Arbeit zur Verfügung gestellten Gegenstände;
 - 5. nach § 50 Abs. 2.
-(2) Das im Abs. 1 genannte Urteil wirkt, auch wenn es inzwischen aufgehoben oder durch ein anderes Urteil ersetzt worden ist, bis zur Beendigung des Verfahrens weiter, soweit die Parteien nichts anderes vereinbaren. Urteile nach Abs. 1 Z 1 oder 2 wirken unbeschadet eines allfälligen Rückzahlungsanspruchs.
+(2) Das im Abs. 1 genannte Urteil wirkt, auch wenn es inzwischen aufgehoben oder durch ein anderes Urteil ersetzt worden ist, bis zur Beendigung des Verfahrens weiter, soweit die Parteien nichts anderes vereinbaren oder nicht nach Abs. 4 anderes angeordnet ist. Urteile nach Abs. 1 Z 1 oder 2 wirken unbeschadet eines allfälligen Rückzahlungsanspruchs.
 (3) Die Abs. 1 und 2 gelten nicht in besonderen Feststellungsverfahren nach § 54 Abs. 1.
+(4) In Rechtsstreitigkeiten nach Abs. 1 Z 2 ist die Hemmung der Vollstreckbarkeit zur Gänze oder teilweise zu verfügen, wenn
+- 1. dies beantragt wird und es die soziale Lage des Arbeitnehmers zuläßt; hiebei ist insbesondere zu berücksichtigen, inwieweit sein laufendes Einkommen dem bisherigen laufenden Arbeitsentgelt im wesentlichen gleich ist und er zum Ausgleich für das fehlende rückständige Arbeitsentgelt Verpflichtungen eingehen mußte, die seine Lebensführung erheblich beeinträchtigen, oder
+- 2. der Arbeitnehmer schriftlich oder zu Protokoll erklärt hat, auf diese Vollstreckbarkeit zu verzichten.
+(5) Für die Entscheidung über einen Antrag nach Abs. 4 Z 1 genügt es, daß das Bestehen oder Nichtbestehen der erforderlichen Voraussetzungen glaubhaft gemacht wird; notwendig erscheinende ergänzende Bescheinigungsmittel hat das Gericht von Amts wegen aufzunehmen; dies erforderlichenfalls auch nach Schluß der Verhandlung, wobei sie in diesem Fall vom Vorsitzenden aufzunehmen sind; der § 183 Abs. 1 und 3 ZPO ist sinngemäß anzuwenden; die §§ 134 Z 3 und 183 Abs. 2 ZPO gelten nicht.
+(6) Der Antrag nach Abs. 4 Z 1 ist vor Schluß der Verhandlung zu stellen; die Entscheidung über die Hemmung der Vollstreckbarkeit auf Grund eines solchen Antrags oder eines Verzichts des Arbeitnehmers nach Abs. 4 Z 2 ist in das Urteil aufzunehmen; wird es mündlich verkündet, so kann sie der Ausfertigung des Urteils vorbehalten werden; gegen die Entscheidung über die Hemmung der Vollstreckbarkeit ist kein Rechtsmittel zulässig.
+(7) Die Abs. 1 bis 6 gelten auch für Rechtsverhältnisse, in denen auch nur eine Partei eine den Arbeitgebern oder Arbeitnehmern gleichgestellte Person (§ 51 Abs. 2 und 3) ist.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12013251","since":"1990-07-14","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 62","id":"NOR12015047","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 § 62. (1) Betreffen Rechtsstreitigkeiten nach § 50 Abs. 2 namentlich bestimmte Arbeitnehmer, die nicht Partei sind, so ist auch diesen die Klage und die Ladung zur ersten Tagsatzung (ersten Tagsatzung zur mündlichen Streitverhandlung) zuzustellen; die Rechtskraft der in diesen Rechtsstreitigkeiten ergehenden Urteile sowie die Wirkungen nach § 61 erstrecken sich auch auf diese namentlich bestimmten Arbeitnehmer.
+(1a) Im Verfahren vor dem Prozeßgericht erster Instanz kann ein namentlich bestimmter Arbeitnehmer (Abs. 1) dem Rechtsstreit als Nebenintervenient auch durch Erklärung in der Tagsatzung zur mündlichen Streitverhandlung beitreten.
 (2) In anderen Rechtsstreitigkeiten nach § 50 Abs. 2 ist - außer den Zustellungen an die Parteien - auch die Bekanntmachung des Gegenstandes der Rechtsstreitigkeit sowie des Termins der ersten Tagsatzung (der ersten Tagsatzung zur mündlichen Streitverhandlung) vorzunehmen; die Bekanntmachung ist durch einen Gerichtsbediensteten in dem Betrieb anzuschlagen, auf den sich die Rechtsstreitigkeit bezieht. Der Anschlag ist an einer für Betriebskundmachungen dienenden Stelle oder an einem sonst für alle Betriebsangehörigen zugänglichen Ort anzubringen; der § 26 Abs. 1 und 2 EO ist sinngemäß anzuwenden. Wenn vom Gericht keine längere Frist festgesetzt worden ist, darf die Bekanntmachung frühestens am dreißigsten Tag abgenommen werden; das Beschädigen oder Entfernen der Bekanntmachung läßt die Gültigkeit der Zustellung unberührt.
 (3) Urteile in Rechtsstreitigkeiten nach § 50 Abs. 2 - ausgenommen solche über den Fortbestand des Arbeitsverhältnisses - wirken nicht zurück.
 
@@ -634,15 +705,15 @@ Wirkungen von Entscheidungen
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12014376","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 65","id":"NOR12015048","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
-- 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungs- oder Pflegegeldleistungen, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG beziehungsweise §§ 4 Abs. 2, 43 und 44 BPGG);
-- 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung oder eines zu Unrecht empfangenen Pflegegeldes (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG beziehungsweise § 11 Abs. 3 zweiter Halbsatz und Abs. 4 BPGG sowie Z 6 bis 8 und §§ 89 und 91);
+- 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungs- oder Pflegegeldleistungen, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG beziehungsweise §§ 4 Abs. 2, 43 und 44 BPGG);
+- 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung oder eines zu Unrecht empfangenen Pflegegeldes (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, beziehungsweise § 11 Abs. 3 zweiter Halbsatz und Abs. 4 BPGG sowie Z 6 bis 8 und §§ 89 und 91);
 - 3. Ersatzansprüche der Träger der Sozialhilfe (§ 354 Z 3 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, §§ 13 und 14 BPGG);
 - 4. den Bestand von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972), soweit diese Rechtsstreitigkeiten nicht Teil einer Rechtsstreitigkeit nach Z 1 sind (§ 354 Z 4 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
-- 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 30 BPGG, Z 6 bis 8);
+- 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, § 30 BPGG, Z 6 bis 8);
 - 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
 - 7. Ansprüche auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
 - 8. Ansprüche auf Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981.
@@ -686,26 +757,26 @@ Einteilung der Parteien
 (2) Die Klage muß in den Fällen des Abs. 1 Z 1 bei sonstigem Verlust der Möglichkeit der gerichtlichen Geltendmachung des Anspruchs innerhalb der unerstreckbaren Frist von vier Wochen nach Zustellung der Ablehnung erhoben werden. Die Tage des Postenlaufs werden in die Frist nicht eingerechnet.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12011331","since":"1987-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR12015049","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Wirkungen der Klage
+**Wirkungen der Klage**
 § 71. (1) Wird in einer Leistungssache nach § 65 Abs. 1 Z 1, 2 oder 4 bis 8 die Klage rechtzeitig erhoben, so tritt der Bescheid des Versicherungsträgers im Umfang des Klagebegehrens außer Kraft; Bescheide, die durch den außer Kraft getretenen Bescheid abgeändert worden sind, werden insoweit aber nicht wieder wirksam.
-(2) Nach der Einbringung der Klage in einer Sozialrechtssache nach § 65 Abs. 1 Z 1, 6 oder 8 hat der Versicherungsträger dem Kläger diejenige Leistung, die Gegenstand der Klage ist, bis zur rechtskräftigen Beendigung des Verfahrens vorläufig insoweit zu gewähren, als dies dem außer Kraft getretenen Bescheid entspricht.
-(3) Erläßt der Versicherungsträger wegen einer Änderung der Verhältnisse während des Verfahrens einen neuen Bescheid, so gilt der Abs. 2 nicht.
-(4) Der Abs. 2 gilt auch nicht in Rechtsstreitigkeiten über die Wiederaufnahme der Heilbehandlung Unfallverletzter.
+(2) Nach der Einbringung der Klage in einer Sozialrechtssache nach § 65 Abs. 1 Z 1, 6 oder 8 ist die Leistungsverpflichtung, die dem außer Kraft getretenen Bescheid entspricht, als vom Versicherungsträger unwiderruflich anerkannt anzusehen; der Versicherungsträger hat gegenüber dem Kläger – trotz des Außerkrafttretens des Bescheides – seine als unwiderruflich anerkannt anzusehende Leistungsverpflichtung bis zur rechtskräftigen Beendigung des Verfahrens vorläufig weiter zu erfüllen. Als unwiderruflich anerkannt sind auch das Vorliegen eines Arbeits(Dienst)unfalls oder einer Berufskrankheit anzusehen, soweit dies dem durch die Klage außer Kraft getretenen Bescheid entspricht.
+(3) Erläßt der Versicherungsträger wegen einer Änderung der Verhältnisse während des Verfahrens einen neuen Bescheid, so gilt insoweit der Abs. 2 erster Satz nicht.
+(4) In Rechtsstreitigkeiten über die Wiederaufnahme der Heilbehandlung Unfallverletzter hat der Versicherungsträger die dem außer Kraft getretenen Bescheid entsprechende Heilbehandlung vorläufig nicht zu erbringen.
 (5) Tritt durch die Klage ein Bescheid, mit dem der Versicherungsträger wegen einer wesentlichen Änderung der Verhältnisse die Leistung neu festgestellt hat, außer Kraft, so ist in dem über die Klage eingeleiteten Verfahren die Rechtskraft einer den selben Anspruch betreffenden früher gefällten gerichtlichen Entscheidung nicht zu berücksichtigen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12011332","since":"1987-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR12015050","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Zurücknahme der Klage
+**Zurücknahme der Klage**
 § 72. Für die Zurücknahme der Klage gelten folgende Besonderheiten:
 - 1. Der durch die Klage außer Kraft getretene Bescheid tritt durch die Zurücknahme der Klage nicht wieder in Kraft;
 - 2. nimmt ein Versicherter seine Klage zurück, so
   - a) bedarf er hiezu in keinem Fall der Zustimmung des Versicherungsträgers;
   - b) gilt sein Antrag soweit als zurückgezogen, als der darüber ergangene Bescheid durch die Klage außer Kraft getreten ist;
-  - c) hat der Versicherungsträger binnen vier Wochen ab Kenntnis von der Klagsrücknahme mit Bescheid jene Leistung festzustellen, die er dem Versicherten auch nach dem Zeitpunkt der Zurücknahme der Klage nach dem § 71 Abs. 2 zu gewähren hätte, wenn die Klage nicht zurückgenommen worden wäre;
-  - d) darf er in einer Leistungssache nach § 65 Abs. 1 Z 1, 6 oder 8 eine Klage auf Leistung erheben, wenn der Versicherungsträger seiner Verpflichtung nach lit. c nicht nachkommt;
+  - c) hat der Versicherungsträger binnen vier Wochen ab Kenntnis von der Klagsrücknahme mit Bescheid jene Leistung festzustellen, die er dem Versicherten auch nach dem Zeitpunkt der Zurücknahme der Klage nach dem § 71 Abs. 2 zu gewähren hätte, wenn die Klage nicht zurückgenommen worden wäre; auch sonst hat der Versicherungsträger in Rechtsstreitigkeiten, in denen das Vorliegen eines Arbeits(Dienst)unfalls strittig ist, einen Bescheid zu erlassen, der dem durch die Klage außer Kraft getretenen Bescheid entspricht;
+  - d) darf er in einer Leistungssache nach § 65 Abs. 1 Z 1, 6 oder 8 eine Klage auf Leistung beziehungsweise Feststellung erheben, wenn der Versicherungsträger seiner Verpflichtung nach lit. c nicht nachkommt;
 - 3. in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 oder über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 kann die Klage nicht zurückgenommen werden.
 
 ## § 73
@@ -715,17 +786,18 @@ Zurücknahme der Klage
 § 73. Wird eine Klage erhoben, obwohl die in den §§ 67 bis 70 und § 72 Z 2 lit. d genannten Voraussetzungen nicht vorliegen, so ist die Klage in jeder Lage des Verfahrens zurückzuweisen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12011334","since":"1987-01-01"} -->
+<!-- {"label":"§ 74","id":"NOR12015051","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Vorfrage
-§ 74. (1) Ist in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1 oder 6 bis 8 die Versicherungspflicht, die Versicherungsberechtigung, der Beginn oder das Ende der Versicherung (§ 355 Z 1 ASVG), die maßgebende Beitragsgrundlage oder die Angehörigeneigenschaft (§ 410 Abs. 1 Z 7 ASVG) als Vorfrage strittig, so ist das Verfahren zu unterbrechen, bis über diese Vorfrage als Hauptfrage im Verfahren in Verwaltungssachen rechtskräftig entschieden worden ist, dies einschließlich eines allenfalls anhängig gewordenen Verwaltungsgerichtshofsverfahrens. Ist im Zeitpunkt der Unterbrechung des Verfahrens noch kein Verfahren in Verwaltungssachen anhängig, so hat das Gericht die Einleitung des Verfahrens beim Versicherungsträger anzuregen. Einem Rekurs gegen den Unterbrechungsbeschluß kann aufschiebende Wirkung nicht zuerkannt werden.
+**Vorfrage**
+§ 74. (1) Ist in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 4 oder 6 bis 8 die Versicherungspflicht, die Versicherungsberechtigung, der Beginn oder das Ende der Versicherung (§ 355 Z 1 ASVG), die maßgebende Beitragsgrundlage oder die Angehörigeneigenschaft (§ 410 Abs. 1 Z 7 ASVG) als Vorfrage strittig, so ist das Verfahren zu unterbrechen, bis über diese Vorfrage als Hauptfrage im Verfahren in Verwaltungssachen rechtskräftig entschieden worden ist, dies einschließlich eines allenfalls anhängig gewordenen Verwaltungsgerichtshofsverfahrens. Ist im Zeitpunkt der Unterbrechung des Verfahrens noch kein Verfahren in Verwaltungssachen anhängig, so hat das Gericht die Einleitung des Verfahrens beim Versicherungsträger anzuregen. Einem Rekurs gegen den Unterbrechungsbeschluß kann aufschiebende Wirkung nicht zuerkannt werden. Der Versicherungsträger hat dem Gericht die über die Vorfrage in der Verwaltungssache als Hauptfrage ergangene, in Rechtskraft erwachsene Entscheidung unverzüglich zu übermitteln.
 (2) Im Fall einer Unterbrechung nach Abs. 1 hat das Gericht auf Antrag des Klägers dem Beklagten eine vorläufige Leistung bis zur rechtskräftigen Beendigung des gerichtlichen Verfahrens durch Beschluß aufzuerlegen, soweit der Kläger seinen Anspruch dem Grunde und der Höhe nach glaubhaft macht. Dem Rekurs gegen den dem Antrag des Klägers zur Gänze oder teilweise stattgebenden Beschluß kann aufschiebende Wirkung nicht zuerkannt werden. Im übrigen sind die für einstweilige Verfügungen geltenden Bestimmungen sinngemäß anzuwenden, ausgenommen jene über die Gefährdungsbescheinigung und die Sicherheitsleistung. Wird in der Folge die Klage rechtskräftig abgewiesen oder die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, so gilt für seine Rückzahlungspflicht der § 91 Abs. 2 bis 5 sinngemäß.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12012958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 75","id":"NOR12015052","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Weitere Verfahrensbesonderheiten
-§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO), über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sowie über die gekürzte Urteilsausfertigung, den Protokollsvermerk und die Notwendigkeit der Anmeldung einer Berufung (§§ 417 a, 459 letzter Satz, 461 Abs. 2 und § 518 Abs. 1 letzter Satz ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3, nicht anzuwenden.
+§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO), über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sowie über die gekürzte Urteilsausfertigung, den Protokollsvermerk und die Notwendigkeit der Anmeldung einer Berufung (§§ 417 a, 459 letzter Satz, 461 Abs. 2 und § 518 Abs. 1 letzter Satz ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3 und 7, nicht anzuwenden.
+(1a) Der Erlag eines Kostenvorschusses zur Deckung der mit der Aufnahme eines Beweises verbundenen Kosten ist nicht anzuordnen.
 (2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§ 357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
 (3) Rechtsstreitigkeiten können im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
 
@@ -751,18 +823,19 @@ Kostenersatzansprüche
 (3) Hat der Versicherte dem Versicherungsträger durch Mutwillen, Verschleppung oder Irreführung Verfahrenskosten verursacht, so hat er diese Kosten dem Versicherungsträger nach Billigkeit zu ersetzen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12011338","since":"1987-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR12015053","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Anrechnung
-§ 78. Zahlungen, die der Versicherungsträger nach § 71 Abs. 2 oder 3, § 89 Abs. 2 oder § 91 Abs. 1 erbracht hat, werden auf die von ihm in diesem Zusammenhang zu erbringenden Versicherungsleistungen angerechnet, sobald diese der Höhe nach endgültig festgesetzt sind; dies gilt vorbehaltlich des § 89 Abs. 2 letzter Satz und des § 91 Abs. 2 bis 5.
+**Anrechnung**
+§ 78. Zahlungen, die der Versicherungsträger nach § 71 Abs. 2 oder 3, § 74 Abs. 2, § 89 Abs. 2 oder § 91 Abs. 1 erbracht hat, werden auf die von ihm in diesem Zusammenhang zu erbringenden Versicherungsleistungen angerechnet, sobald diese der Höhe nach endgültig festgesetzt sind; dies gilt vorbehaltlich des § 89 Abs. 2 letzter Satz und des § 91 Abs. 2 bis 5.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12011339","since":"1987-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR12015054","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Gebührenansprüche von Versicherten
+**Gebührenansprüche von Versicherten**
 § 79. (1) Ein Versicherter hat in sinngemäßer Anwendung der für Zeugen geltenden Bestimmungen des GebAG 1975 Anspruch auf Ersatz seiner notwendigen Kosten und Entschädigung für Zeitversäumnis sowie auf den Entgang an Krankengeld und an Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, wenn er
-- 1. auf Anordnung des Gerichts bei diesem oder anderenorts erschienen ist oder
-- 2. zwar ohne Anordnung des Gerichts zur mündlichen Verhandlung erschienen ist, aber sein Erscheinen erforderlich war.
+- 1. zur mündlichen Verhandlung erschienen ist, ohne vorher vom Gericht ausdrücklich die Mitteilung erhalten zu haben, daß sein Erscheinen nach dem Verfahrensstand nicht erforderlich ist,
+- 2. trotz der Mitteilung nach der Z 1 zur mündlichen Verhandlung erschienen ist, aber sein Erscheinen doch erforderlich war oder
+- 3. auf Anordnung des Gerichts anderenorts erschienen ist.
 (2) Über das Vorliegen der Anspruchsvoraussetzung nach Abs. 1 Z 2 hat der Vorsitzende zu entscheiden.
 
 ## § 80
@@ -836,30 +909,31 @@ Klagebeantwortung
 § 88. Beweisaufnahmen, die während der mündlichen Streitverhandlung nicht durchgeführt werden könnten, diese erheblich erschweren oder unverhältnismäßig verzögern würden, sind möglichst schon vorher vom Vorsitzenden anzuordnen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12011349","since":"1987-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR12015055","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Urteile
+**Urteile**
 § 89. (1) Urteile in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1 und 6 bis 8 können auch Leistungen auferlegen, die erst nach Erlassung des Urteils fällig werden.
-(2) Ergibt sich in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 6 oder 8, in der das Klagebegehren auf eine Geldleistung gerichtet und dem Grunde und der Höhe nach bestritten ist, daß das Klagebegehren in einer zahlenmäßig noch nicht bestimmten Höhe gerechtfertigt ist, so kann das Gericht die Rechtsstreitigkeit dadurch erledigen, daß es das Klagebegehren als dem Grunde nach zu Recht bestehend erkennt und dem Versicherungsträger aufträgt, dem Kläger bis zur Erlassung des die Höhe der Leistung festsetzenden Bescheides eine vorläufige Zahlung zu erbringen; deren Ausmaß hat das Gericht unter sinngemäßer Anwendung des § 273 Abs. 1 ZPO festzusetzen. Wird danach die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, als die vorläufig festgesetzte, so gilt für seine Pflicht zur Rückzahlung des Mehrbetrages der § 91 Abs. 2 bis 5 sinngemäß.
+(2) Ergibt sich in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 6 oder 8, in der das Klagebegehren auf eine Geldleistung gerichtet und dem Grunde und der Höhe nach bestritten ist, daß das Klagebegehren in einer zahlenmäßig noch nicht bestimmten Höhe gerechtfertigt ist, so kann das Gericht die Rechtsstreitigkeit dadurch erledigen, daß es das Klagebegehren als dem Grunde nach zu Recht bestehend erkennt und dem Versicherungsträger aufträgt, dem Kläger bis zur Erlassung des die Höhe der Leistung festsetzenden Bescheides eine vorläufige Zahlung zu erbringen; deren Ausmaß hat das Gericht unter sinngemäßer Anwendung des § 273 Abs. 1 ZPO festzusetzen; bei Fehlen eines solchen Auftrags ist insoweit das Urteil jederzeit auf Antrag oder von Amts wegen zu ergänzen. Wird danach die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, als die vorläufig festgesetzte, so gilt für seine Pflicht zur Rückzahlung des Mehrbetrages der § 91 Abs. 2 bis 5 sinngemäß.
 (3) Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1 der Klage stattgegeben, so hat das Gericht für die vom Beklagten zu erbringenden Leistungen aus der Krankenversicherung eine kürzere als die im § 409 ZPO angeordnete Leistungsfrist nach Billigkeit zu bestimmen.
 (4) Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 oder über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 die Klage abgewiesen, weil eine Rückersatz- oder Kostenersatzpflicht des Klägers besteht, so ist ihm unter einem der Rück(Kosten)ersatz an den Beklagten aufzuerlegen. Hiebei ist die Leistungsfrist unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Klägers nach Billigkeit zu bestimmen; insoweit kann das Gericht die Zahlung auch in Raten anordnen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12011350","since":"1987-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR12015056","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-3. Unterabschnitt - Rechtsmittelverfahren
-§ 90. Für das Rechtsmittelverfahren gelten folgende Besonderheiten:
-- 1. die ausschließliche Anfechtung des Ausspruchs über die Leistungsfrist sowie die Ratenanordnung (§ 89 Abs. 3 und 4) ist nicht zulässig;
-- 2. in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 4, 6 und 8 hemmt die Revision des Versicherungsträgers die Vollstreckbarkeit nicht.
+**3. Unterabschnitt - Rechtsmittelverfahren**
+§90. Für das Rechtsmittelverfahren gelten folgende Besonderheiten:
+- 1. die ausschließliche Anfechtung des Ausspruchs über die Leistungsfrist sowie die Ratenanordnung (§89 Abs.3 und 4) ist nicht zulässig;
+- 2. in Rechtsstreitigkeiten nach §65 Abs.1 Z1, 4, 6 und 8 hemmt die Revision des Versicherungsträgers die Vollstreckbarkeit nicht;
+- 3. in Rechtsstreitigkeiten nach §65 Abs.1 Z1, 6 oder 8 ist der Auftrag nach §89 Abs.2 in das Urteil des Rechtsmittelgerichts von Amts wegen aufzunehmen, auch wenn dieser Auftrag im angefochtenen Urteil fehlt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12011351","since":"1987-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR12015057","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Leistungsanspruch des Versicherten auf Grund eines Berufungsurteils
-§ 91. (1) Soweit ein Urteil des Berufungsgerichts in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 4, 6 oder 8 dem Leistungsbegehren eines Versicherten stattgibt, hat ihm der Versicherungsträger diese Leistung bis zur rechtskräftigen Beendigung der Rechtsstreitigkeit zu gewähren; ergeht im Verfahren ein neuerliches Berufungsurteil, so richtet sich die vom Versicherungsträger an den Versicherten weiter zu gewährende Leistung nach diesem Berufungsurteil. Diese Leistungspflicht ist dem Versicherungsträger mit dem jeweiligen Berufungsurteil aufzuerlegen; der § 89 Abs. 2 ist hiebei anzuwenden.
+**Leistungsanspruch des Versicherten auf Grund eines Berufungsurteils**
+§ 91. (1) Soweit ein Urteil des Berufungsgerichts in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 6 oder 8 dem Leistungsbegehren eines Versicherten stattgibt, hat ihm der Versicherungsträger diese Leistung bis zur rechtskräftigen Beendigung der Rechtsstreitigkeit zu gewähren; ergeht im Verfahren ein neuerliches Berufungsurteil, so richtet sich die vom Versicherungsträger an den Versicherten weiter zu gewährende Leistung nach diesem Berufungsurteil. Diese Leistungspflicht ist dem Versicherungsträger mit dem jeweiligen Berufungsurteil aufzuerlegen; der § 89 Abs. 2 ist hiebei anzuwenden.
 (2) Hat der Versicherte die vom Berufungsgericht zugesprochene Leistung erschlichen, so hat er sie rückzuerstatten.
 (3) Gesetzliche Bestimmungen über den Verzicht, die Stundung oder die Rückzahlung in Teilbeträgen von zu Unrecht empfangenen Leistungen bleiben unberührt.
-(4) Das Recht auf Rückforderung nach Abs. 2 verjährt binnen zwei Jahren ab dem Zeitpunkt, in dem die zugesprochene Leistung dem Versicherten rechtskräftig aberkannt worden ist.
+(4) Das Recht auf Rückforderung nach Abs. 2 verjährt binnen drei Jahren ab dem Zeitpunkt, in dem die zugesprochene Leistung dem Versicherten rechtskräftig aberkannt worden ist.
 (5) Über den Rückforderungsanspruch des Versicherungsträgers ist nach den für Leistungssachen nach § 354 Z 2 ASVG geltenden Verfahrensvorschriften zu entscheiden.
 (6) Auf Zeiten des Bezuges einer vom Berufungsgericht zugesprochenen Leistung (Abs. 1 und 2) ist § 234 Abs. 1 Z 2 lit. a oder b oder Z 5 ASVG (§ 121 Z 6 lit. a oder b GSVG, § 112 Z 4 lit. a oder b BSVG) sinngemäß anzuwenden.
 
@@ -987,6 +1061,40 @@ Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
 
 **(Anm.: aus BGBl. Nr. 28/1993, zu § 58a, BGBl. Nr. 104/1985)**
 § 2. Dieses Bundesgesetz ist auf Streitsachen anzuwenden, in denen die zugrundeliegenden Klagen nach dem 31. Dezember 1992 bei Gericht eingelangt sind.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR12160088","since":"1995-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 624/1994, zu den §§ 5a, 7, 11, 11a, 11b, 13, 32, 37, 39, 40, 44, 45, 46, 47, 49a, 54, 61, 62, 71, 72, 75, 79, 89, 90, 91, BGBl. Nr. 104/1985)**
+§ 2. Es sind anzuwenden
+- 1. die Art. I Z 1 (§ 5a ASGG), 2 (§ 7 ASGG), 16 lit. a (§ 39 Abs. 5 ASGG), 17 lit. a (§ 40 Abs. 2 ASGG), 18 (hinsichtlich des § 44 Abs. 2 ASGG), 26 (§ 72 ASGG) und 28 lit. a (§ 75 Abs. 1 ASGG), 111 Z 3 (§ 35 EO) und 4 (§ 36 EO), IV Z 1 (§ 111 KO), 3 (§ 178 KO) und 4 (§ 179 KO) und IX (GGG) auf Verfahren, in denen die Klage nach dem 31. Dezember 1994 bei Gericht eingelangt ist;
+- 2. der Art. I Z 3 (§ 11 Abs. 4 ASGG), wenn das Datum der Entscheidung nach dem 31. Dezember 1994 liegt;
+- 3. der Art. I Z 4 hinsichtlich des § 11a ASGG und die Z 14 (§ 35 ASGG), wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 1994 liegt;
+- 4. der Art. I Z 4 (§ 11b ASGG) und 15 (§ 37 Abs. 1 ASGG), beide hinsichtlich der Anwendbarkeit des § 11b ASGG, wenn die Tagsatzung zur mündlichen Streitverhandlung nach dem 31. Dezember 1994 stattfindet;
+- 5. der Art. I Z 5 (§ 13 ASGG), wenn die Beratung und Abstimmung nach dem 31. Dezember 1994 stattfindet;
+- 6. der Art. I Z 12 (§ 32 ASGG), wenn die Tagsatzung zur mündlichen Streitverhandlung oder die nicht öffentliche Sitzung des Gerichts nach dem 31. Dezember 1994 stattfindet;
+- 7. der Art. I Z 18 (hinsichtlich der §§ 44 Abs. 1 und 45 bis 47 ASGG), wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1994 liegt;
+- 8. die Art. I Z 19 (§ 49a ASGG), wenn die Forderung nach dem 31. Dezember 1994 entstanden ist;
+- 9. die Art. I Z 21 (§ 54 ASGG) und 22 (§ 61 ASGG) sowie VII Z 2 (§ 61 ArbVG), wenn die vor dem ersten Urteil des Gerichts erster Instanz durchgeführte Verhandlung (§ 193 Abs. 2 ZPO) nach dem 31. Dezember 1994 geschlossen worden ist;
+- 10. der Art. I Z 23 (§ 62 ASGG), wenn die Beitrittserklärung nach dem 31. Dezember 1994 abgegeben wird;
+- 11. der Art. I Z 25 (§ 71 ASGG), wenn das Datum der Gerichtsentscheidung nach dem 31. Dezember 1994 liegt;
+- 12. der Art. I Z 26 (§ 72 ASGG), wenn die Klage nach dem 31. Dezember 1994 zurückgenommen wird;
+- 13. der Art. I Z 30 (§ 79 ASGG), wenn die Ladung nach dem 31. Dezember 1994 verfügt worden ist;
+- 14. der Art. I Z 31 (§ 89 ASGG) auch wenn das Datum des Urteils vor dem 1. Jänner 1995 liegt;
+- 15. der Art. I Z 32 (§ 90 ASGG), wenn das Datum des Urteils des Rechtsmittelgerichts nach dem 31. Dezember 1994 liegt;
+- 16. der Art. I Z 33 lit. b (§ 91 Abs. 4 ASGG), wenn die Verjährungsfrist nach dem 31. Dezember 1994 zu laufen begonnen hat;
+- 17. der Art. II (§ 321 ZPO), wenn die Vernehmung nach dem 31. Dezember 1994 stattfindet;
+- 18. der Art. III Z 1 (§ 1 Z 11 EO) auch auf Bescheide der Versicherungsträger, die vor dem 1. Jänner 1995 erlassen worden sind;
+- 19. der Art. III Z 7 (§ 299 EO), wenn der Unterbrechungsgrund nach dem 30. September 1994 eingetreten ist;
+- 20. der Art. V (§ 50 SchauspielerG), wenn die Schiedsgerichtsvereinbarung nach dem 31. Dezember 1994 geschlossen worden ist;
+- 21. der Art. VIII (§ 10 Z 6a RATG), wenn die Leistungen eines Rechtsanwalts nach dem 31. Dezember 1994 bewirkt worden sind;
+im Verhältnis zur Partei bleibt eine andere Vereinbarung über die Höhe der Entlohnung unberührt.
+
+## Art. 10 § 4
+<!-- {"label":"Art. 10 § 4","id":"NOR12160089","since":"1995-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 624/1994, zu § 93, BGBl. Nr. 104/1985)**
+§ 4. Auf Grund des bisherigen § 93 Abs. 2 ASGG hat der Hauptverband der österreichischen Sozialversicherungsträger am 1. April 1994 70 Millionen Schilling an den Bundesminister für Justiz überwiesen; am 1. Oktober 1994 hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz einen weiteren Betrag von 90 Millionen Schilling zu entrichten; ein darüber hinausgehender Betrag ist für das Jahr 1994 nicht zu leisten.
 
 ## Art. 40
 <!-- {"label":"Art. 40","id":"NOR12160053","since":"1989-08-01"} -->
