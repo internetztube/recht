@@ -913,7 +913,7 @@ des Wasserrechtes sowie Wechsel
 der Wasserberechtigung ......................... frei
 
 ## Anl. 2/10
-<!-- {"label":"Anl. 2/10","id":"NOR12062883","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
+<!-- {"label":"Anl. 2/10","id":"NOR12064671","since":"1994-04-15","amended_by":"BGBl. Nr. 284/1994"} -->
 
 X. Angelegenheiten des Gewerbes und der Industrie
 132. Feststellungsbescheid über das Vorliegen der
@@ -1005,6 +1005,13 @@ GewO 1973) ........................................ 400
 geschäftlichen Verkehr das Wappen der
 Republik Österreich (Bundeswappen) führen
 zu dürfen (§ 68 GewO 1973) ........................... 4500
+142a. Erteilung der Auszeichnung, im geschäftlichen
+Verkehr das Bundeswappen der Republik Österreich
+mit dem Hinweis „Staatlich ausgezeichneter
+Ausbildungsbetrieb” führen zu dürfen (§ 30a
+Berufsausbildungsgesetz, BGBl. Nr. 142/1969,
+zuletzt geändert durch das Bundesgesetz
+BGBl. Nr. 23/1993) .................................. 4 500
 143. Zulassung von Maßnahmen im Sinne des § 69
 Abs. 1 GewO 1973, die von den Bestimmungen
 einer Verordnung gemäß § 69 Abs. 1 GewO 1973
@@ -1757,7 +1764,7 @@ d) über 500 bis einschließlich 5 000 BRT ............. 3 000
 e) über 5 000 BRT .................................... 4 500
 
 ## Anl. 2/16
-<!-- {"label":"Anl. 2/16","id":"NOR12060884","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/16","id":"NOR12064672","since":"1994-04-15","amended_by":"BGBl. Nr. 284/1994"} -->
 
 XVI. Kraftfahrlinienwesen
 278. Erteilung einer Konzession zum Betrieb
@@ -1766,6 +1773,8 @@ fahrliniengesetz 1952, BGBl. Nr. 84) ................. 3 000
 279. Erteilung einer Konzession an den bis-
 herigen Konzessionsinhaber (§ 4 Abs. 4
 Kraftfahrliniengesetz 1952) .......................... 600
+279a. Verlängerung der Konzessionsdauer
+(§ 6a Abs. 1 Kraftfahrliniengesetz 1952) ............ 600
 280. Abänderung einer bestehenden Konzession
 (§ 1 Abs. 1 Kraftfahrliniengesetz 1952),
 sofern die Abänderung wesentlich im
@@ -3163,7 +3172,7 @@ oder von auf Grund des Berggesetzes 1975
 erlassenen Verordnungen .............................. 1 000
 
 ## Anl. 2/20
-<!-- {"label":"Anl. 2/20","id":"NOR12062886","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
+<!-- {"label":"Anl. 2/20","id":"NOR12064673","since":"1994-04-15","amended_by":"BGBl. Nr. 284/1994"} -->
 
 XX. Verschiedenes
 435. Entscheidung im Verfahren nach § 30 Abs. 2
@@ -3238,3 +3247,27 @@ Erdölprodukten, die aus technischen
 Gründen auch im ernstesten Notfall nicht
 verfügbar sind (§ 8 Abs. 2 des Erdöl-
 Bevorratungs- und Meldegesetzes 1982)................. 300
+446. Erteilung einer Erlaubnis für Abfallsammler
+und -behandler (§ 15 des
+Abfallwirtschaftsgesetzes - AWG,
+BGBl. Nr. 325/1990, in der Fassung des
+Bundesgesetzes BGBl. Nr. 715/1992) ................... 1 000
+447. Genehmigung der Errichtung sowie der
+Inbetriebnahme von Abfall- und
+Altölbehandlungsanlagen (§ 28 AWG) ................... 500
+448. Wesentliche Änderung von Abfall- und
+Altölbehandlungsanlagen (§ 28 AWG) ................... 250
+449. Genehmigung der Errichtung sowie der
+Inbetriebnahme von besonderen Abfall- und
+Altölbehandlungsanlagen (§ 29 AWG) ................... 1 000
+450. Wesentliche Änderung von besonderen Abfall-
+und Altölbehandlungsanlagen (§ 29 AWG) ............... 500
+451. Abfallrechtliche Bewilligung für die Ein- und
+Ausfuhr von Abfällen (§§ 34 und 35 AWG) bei einer
+bewilligten Menge
+a) bis 500 Tonnen ................................ 400
+b) bis 3 000 Tonnen ................................ 700
+c) bis 10 000 Tonnen ................................ 2 500
+d) über 10 000 Tonnen ................................ 4 500
+452. Erteilung einer Zulassung nach §§ 17 ff
+Regionalradiogesetz - RRG, BGBl. Nr. 506/1993 ........ 4 500
