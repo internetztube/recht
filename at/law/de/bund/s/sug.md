@@ -164,7 +164,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (5) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik den Aufwand für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes in der Höhe von 1 764 764 Schilling abzüglich der Beträge gemäß dem zweiten Satz mit Fälligkeit am 30. April 1996 zu ersetzen. Von vorgenannter Summe sind die Pensionsversicherungsbeiträge (§ 18 Abs. 4), die von den Arbeitgebern für den Monat April 1996 geleistet wurden, abzuziehen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12111333","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"Art. 5","id":"NOR12112695","since":"1997-08-20","amended_by":"BGBl. I Nr. 107/1997"} -->
 
 Artikel V
 Wirksamkeitsbeginn
@@ -188,6 +188,7 @@ Wirksamkeitsbeginn
 - 1. mit 1. April 1996 § 2 und Art. IV Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996;
 - 2. mit 1. August 1996 § 7 Abs. 1 Z 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996.
 (13) Abs. 11 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Jänner 1997 in Kraft.
+(14) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 tritt mit 1. April 1997 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12096613","since":"1974-01-01"} -->
