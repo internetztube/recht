@@ -77,14 +77,14 @@ soweit die Bereicherung des Erwerbers durch die Anordnung gemindert wird;
 (4) Nachvermächtnisse und beim Tode des Beschwerten fällige Vermächtnisse stehen den Nacherbschaften gleich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12042597","since":"1955-07-15"} -->
+<!-- {"label":"§ 6","id":"NOR40062371","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **2. Persönliche Steuerpflicht.**
 § 6. (1) Die Steuerpflicht ist gegeben
 - 1. für den gesamten Erbanfall, wenn der Erblasser zur Zeit seines Todes oder der Erwerber zur Zeit des Eintrittes der Steuerpflicht ein Inländer ist;
 - 2. für den Erbanfall, soweit er in inländischem landwirtschaftlichen und forstwirtschaftlichen Vermögen, inländischem Betriebsvermögen oder inländischem Grundvermögen, in einem Nutzungsrecht an einem solchen Vermögen oder in solchen Rechten besteht, deren Übertragung an eine Eintragung in inländische Bücher geknüpft ist, in allen anderen Fällen.
 (2) Als Inländer im Sinne dieses Bundesgesetzes gelten
-- 1. österreichische Staatsbürger, es sei denn, daß sie sich länger als zwei Jahre dauernd im Ausland aufgehalten haben, ohne einen Wohnsitz im Inland zu haben. Diese Ausnahme findet keine Anwendung auf öffentlich Bedienstete, die im Ausland ihren dienstlichen Wohnsitz haben. Honorarkonsuln gelten nicht als öffentlich Bedienstete im Sinne dieser Vorschrift;
+- 1. österreichische Staatsbürger, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben;
 - 2. Ausländer, die im Inland einen Wohnsitz oder in Ermangelung eines solchen einen gewöhnlichen Aufenthalt haben;
 - 3. juristische Personen und Personenvereinigungen sowie Anstalten, Stiftungen und andere Zweckvermögen, die ihren Sitz oder ihre Geschäftsleitung im Inland haben.
 (3) Soweit die Steuerpflicht im Ausland befindliche Grundstücke, Sachen, Forderungen gegen ausländische Schuldner oder Rechte, deren Übertragung an eine Eintragung in ausländische Bücher geknüpft ist, betrifft, ist auf Antrag die von dem ausländischen Staate aus Anlaß des Erbfalles erhobene Steuer bei Berechnung der Erbschaftssteuer als Nachlaßverbindlichkeit abzuziehen. Inwieweit statt dessen bei Gewährung der Gegenseitigkeit eine Anrechnung der ausländischen Steuer auf die inländische Steuer erfolgt, bestimmt das Bundesministerium für Finanzen.
@@ -213,7 +213,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 7 300 Euro steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40043831","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40062372","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -227,7 +227,7 @@ Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats 
 - 3. die Befreiung eines Steuerpflichtigen der Steuerklassen I, II von einer Schuld gegenüber dem Erblasser, soweit durch den Anfall lediglich die Beseitigung einer Überschuldung erreicht wird;
 - 4. die Befreiung von einer Schuld gegenüber dem Erblasser, sofern die Schuld durch Gewährung von Mitteln zum Zwecke des angemessenen Unterhaltes oder zur Ausbildung des Bedachten begründet worden ist oder der Erblasser die Befreiung mit Rücksicht auf die Notlage des Schuldners angeordnet hat und diese auch durch die Zuwendung nicht beseitigt wird. Die Steuerbefreiung entfällt, soweit die Steuer aus der Hälfte einer neben der erlassenen Schuld dem Bedachten anfallenden Zuwendung gedeckt werden kann;
 - 5. ein Erwerb, der Eltern, Stiefeltern oder Großeltern des Erblassers anfällt, sofern der Erwerb zusammen mit dem sonstigen Vermögen des Erwerbers 2 920 Euro nicht übersteigt und der Erwerber infolge körperlicher oder geistiger Gebrechen und unter Berücksichtigung seiner bisherigen Lebensstellung als erwerbsunfähig anzusehen ist oder durch die Führung eines gemeinsamen Hausstandes mit erwerbsunfähigen oder in der Ausbildung zu einem Lebensberufe begriffenen Abkömmlingen an der Ausübung einer Erwerbstätigkeit gehindert ist. Übersteigt der Wert des Erwerbes zusammen mit dem sonstigen Vermögen des Erwerbers den Betrag von 2 920 Euro, so wird die Steuer nur insoweit erhoben, als sie aus der Hälfte des die Wertgrenze übersteigenden Betrages gedeckt werden kann;
-- 6. (Anm. : entfällt)
+- 6. Gewinne aus unentgeltlichen Ausspielungen (wie Preisausschreiben und andere Gewinnspiele), die an die Öffentlichkeit gerichtet sind;
 - 7. Vermögen, soweit es von Eltern, Großeltern oder weiteren Voreltern ihren Abkömmlingen unentgeltlich zugewendet wurde und an diese Personen zurückfällt;
 - 8. der Verzicht auf den Pflichtteilsanspruch;
 - 9. Zuwendungen unter Lebenden zum Zwecke des angemessenen Unterhaltes oder zur Ausbildung des Bedachten;
@@ -299,11 +299,11 @@ Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichti
 § 18. Für die Wertermittlung ist, soweit in diesem Gesetze nichts anderes bestimmt ist, der Zeitpunkt des Entstehens der Steuerschuld maßgebend.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40013792","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40062373","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 19. (1) Die Bewertung richtet sich, soweit nicht im Abs. 2 etwas Besonderes vorgeschrieben ist, nach den Vorschriften des Ersten Teiles des Bewertungsgesetzes (Allgemeine Bewertungsvorschriften).
 (2) Für inländisches land- und forstwirtschaftliches Vermögen, für inländisches Grundvermögen und für inländische Betriebsgrundstücke ist das Dreifache des Einheitswertes maßgebend, der nach den Vorschriften des Zweiten Teiles des Bewertungsgesetzes (Besondere Bewertungsvorschriften) auf den dem Entstehen der Steuerschuld unmittelbar vorausgegangenen Feststellungszeitpunkt festgestellt ist oder festgestellt wird. Wird von einem Steuerschuldner nachgewiesen, dass der gemeine Wert dieser Vermögenswerte im Zeitpunkt des Entstehens der Steuerschuld geringer ist als das Dreifache des Einheitswertes, ist der nachgewiesene gemeine Wert maßgebend.
-(3) Haben sich in den Fällen des Abs. 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Entstehens der Steuerschuld dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Entstehens der Steuerschuld ein besonderer Einheitswert festzustellen. In diesem Fall ist das Dreifache des besonderen Einheitswertes maßgebend.
+(3) Haben sich in den Fällen des Abs. 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Entstehens der Steuerschuld dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Entstehens der Steuerschuld ein besonderer Einheitswert zu ermitteln. In diesem Fall ist das Dreifache des besonderen Einheitswertes maßgebend.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12044900","since":"1968-01-13","amended_by":"BGBl. Nr. 15/1968"} -->
@@ -418,7 +418,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40034573","since":"2002-08-14","amended_by":"BGBl. I Nr. 133/2002"} -->
+<!-- {"label":"§ 34","id":"NOR40062374","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
@@ -432,6 +432,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - 7. § 8 Abs. 1, § 8 Abs. 6, § 13 Abs. 5, § 14 Abs. 1 Z 1, § 14 Abs. 1 Z 2, § 14 Abs. 1 Z 3, § 14 Abs. 2, § 14 Abs. 3, § 15 Abs. 1 Z 1 lit. a, § 15 Abs. 1 Z 1 lit. b, § 15 Abs. 1 Z 5, § 15a Abs. 1 und § 28, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht.
 - 8. §§ 8 Abs. 3 lit. b, 15 Abs. 1 Z 1 lit. c, 23a Abs. 1 bis 4 und 24 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001, sind auf Vorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht. §§ 8 Abs. 3 lit. b, 15 Abs. 1 Z 1 lit. c, 23a Abs. 1 bis 4 und 24, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 144/2001, sind auf Vorgänge anzuwenden, für die die Steuerschuld vor dem 1. Jänner 2002 entsteht.
 - 9. § 15 Abs. 1 Z 19 in der Fassung des BGBl. I Nr. 133/2002 tritt mit 1. Juli 2002 in Kraft.
+- 10. § 15 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem 31.Dezember 2002 entsteht.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
