@@ -27,11 +27,11 @@ Aufnahme in das Dienstverhältnis.
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12107788","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Aufnahmeerfordernisse.
+Aufnahmeerfordernisse
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
 - 1. die österreichische Staatsbürgerschaft;
 - 2. die volle Handlungsfähigkeit;
-- 3. die persönliche, körperliche und fachliche Eignung für den Richterberuf;
+- 3. die uneingeschränkte persönliche, geistige und fachliche Eignung sowie die körperliche Eignung für den Richterberuf;
   - 4. a) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - b) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
 und
@@ -268,7 +268,7 @@ Ernennungserfordernisse.
 - 1. die für den richterlichen Vorbereitungsdienst vorgesehenen Aufnahmeerfordernisse erfüllt,
 - 2. die Richteramtsprüfung bestanden hat und
 - 3. eine insgesamt vierjährige Rechtspraxis, davon zumindest ein Jahr im richterlichen Vorbereitungsdienst zurückgelegt hat.
-Die restliche Zeit der Rechtspraxis kann in jeder der im § 15 genannten Verwendung zurückgelegt worden sein. Bei der Berechnung der Dauer der außerhalb des Ausbildungsdienstes zurückgelegten Rechtspraxis ist § 13 anzuwenden.
+Die restliche Zeit der Rechtspraxis kann in jeder der im § 15 genannten Verwendungen zurückgelegt worden sein. Bei der Berechnung der Dauer der außerhalb des Ausbildungsdienstes zurückgelegten Rechtspraxis ist § 13 anzuwenden.
 (2) Die ordentlichen Professoren der rechtswissenschaftlichen Fakultät einer inländischen Universität, die für die im § 16 Abs. 4 Z. 1 bis 4 angeführten Fächer ernannt sind, können auch ohne die Erfordernisse nach Abs. 1 zu Richtern ernannt werden.
 (3) Vom Erfordernis der einjährigen Rechtspraxis im richterlichen Vorbereitungsdienst nach Abs. 1 Z 3 kann der Bundesminister für Justiz Nachsicht erteilen, wenn kein gleichwertiger Mitbewerber aufgetreten ist, der die Ernennungserfordernisse erfüllt.
 
@@ -302,13 +302,13 @@ Ich schwöre, daß ich die Verfassung und die Gesetze der Republik Österreich u
 Ausschreibung der Planstellen.
 § 30. (1) Jede zu besetzende Planstelle ist auszuschreiben, mehrere gleichartige Planstellen können gemeinsam ausgeschrieben werden. Mit der Ausschreibung einer Planstelle kann die Ausschreibung der durch die Besetzung dieser Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
 (2) Die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes und der Präsidenten der Oberlandesgerichte sind vom Bundesministerium für Justiz auszuschreiben. Mit seiner Ermächtigung sind die anderen Planstellen des Obersten Gerichtshofes vom Präsidenten dieses Gerichtshofes, alle übrigen Planstellen vom Präsidenten des Oberlandesgerichtes, in dessen Sprengel die Planstelle zu besetzen ist, auszuschreiben.
-(3) Die Ausschreibung ist mindestens einmal im "Amtsblatt zur Wiener Zeitung" zu veröffentlichen.
+(3) Die Ausschreibung ist im „Amtsblatt zur Wiener Zeitung'' zu veröffentlichen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12107792","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Bewerbungsgesuche.
-§ 31. (1) Zur Überreichung der Bewerbungsgesuche ist ein Termin zu setzen, der vier Wochen nach der letzten Veröffentlichung der Ausschreibung liegen soll.
+§ 31. (1) Zur Einbringung der Bewerbungsgesuche ist eine Frist zu setzen, deren Ende mit dem Ablauf eines Kalendertages festzulegen ist, der vier Wochen nach der Veröffentlichung der Ausschreibung liegen soll. Die Ausschreibungsfrist darf zwei Wochen nicht unterschreiten. Wird innerhalb der Bewerbungsfrist kein Bewerbungsgesuch eingebracht, verlängert sich die Bewerbungsfrist um zwei Wochen (Nachfrist).
 (2) Richter, Staatsanwälte und Richteramtsanwärter haben ihrem Bewerbungsgesuch einen Standesbogen anzuschließen. Andere Bewerber haben die Aufnahmeerfordernisse für die Ernennung zum Richter nachzuweisen.
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
@@ -316,27 +316,45 @@ Bewerbungsgesuche.
 <!-- {"label":"§ 32","id":"NOR12107793","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Besetzungsvorschläge.
-§ 32. (1) Für die Planstellen bei den Bezirksgerichten und Gerichtshöfen erster Instanz, mit Ausnahme der Planstellen der Vizepräsidenten und der Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz, in dessen Sprengel oder bei dem die Planstelle besetzt werden soll, einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist an das übergeordnete Oberlandesgericht weiterzuleiten, dessen Personalsenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
-(2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen bei den Oberlandesgerichten mit Ausnahme der Planstellen der Vizepräsidenten und der Präsidenten hat der Personalsenat des Oberlandesgerichtes, in dessen Sprengel oder bei dem die Planstelle zu besetzen ist, einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist an den Obersten Gerichtshof weiterzuleiten, dessen Personalsenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
+§ 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
+(2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen beim Oberlandesgericht, mit Ausnahme der Planstellen des Vizepräsidenten und des Präsidenten, hat der Personalsenat des Oberlandesgerichtes einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Obersten Gerichtshof vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
 (3) (Anm.: Aufgehoben durch Art. I Z 1 BG, BGBl. Nr. 90/1980)
 (4) Für die Planstellen der Vizepräsidenten und der Präsidenten der Oberlandesgerichte und für die Planstellen beim Obersten Gerichtshof, ausgenommen die der Vizepräsidenten und des Präsidenten, ist ein Besetzungsvorschlag vom Personalsenat des Obersten Gerichtshofes zu erstatten und an das Bundesministerium für Justiz weiterzuleiten.
 (5) Jeder Besetzungsvorschlag ist ohne Verzug zu erstatten und weiterzuleiten.
-(6) Verspätet überreichte Bewerbungsgesuche sind bei der Erstattung von Besetzungsvorschlägen so lange zu berücksichtigen, als der erstberufene Personalsenat den Besetzungsvorschlag nicht beschlossen hat.
+(6) Bewerbungsgesuche, die nach Ablauf der Bewerbungsfrist oder im Fall des § 31 Abs. 1 nach Ablauf der Nachfrist eingebracht werden, dürfen nicht berücksichtigt werden.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR12107795","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**Anhörung der Bewerber**
+§ 32a. (1) Falls es der Personalsenat für erforderlich hält, kann er einen Bewerber vorladen und anhören. Wird ein Bewerber vorgeladen, sind die nicht vorgeladenen Bewerber vom Termin dieser Personalsenatssitzung mit dem Beifügen zu verständigen, daß es ihnen freisteht, zu dieser Personalsenatssitzung zu erscheinen und ihre Anhörung zu beantragen. Einem derartigen Antrag ist zu entsprechen.
+(2) Über den Inhalt von Anhörungen ist ein Protokoll aufzunehmen und dem Besetzungsvorschlag anzuschließen.
+
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR12107796","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**Rechte der Gleichbehandlungsbeauftragten im Ernennungsverfahren**
+§ 32b. (1) Falls Personen verschiedenen Geschlechts als Bewerber auftreten, hat die Gleichbehandlungsbeauftragte (§ 26 des Bundes-Gleichbehandlungsgesetzes), in deren Vertretungsbereich die ausgeschriebene Planstelle systemisiert ist, das Recht, in die eingelangten Bewerbungsgesuche samt Standesbögen und in die Bewerberübersicht Einsicht zu nehmen.
+(2) Unter der Voraussetzung des Abs. 1 ist die Gleichbehandlungsbeauftragte auf ihren Antrag vom Personalsenat anzuhören und kann diesem eine Äußerung vorlegen. Wird ein Bewerber nach § 32a Abs. 1 angehört, hat sie das Recht, bei der Anhörung anwesend zu sein und an den Bewerber Fragen zu stellen.
+(3) Anstatt ihrer Anhörung kann die Gleichbehandlungsbeauftragte dem Personalsenat bis zu dessen Beschlußfassung eine schriftliche Äußerung darüber vorlegen, welche Kriterien bei der Reihung der Bewerber besonders berücksichtigt werden sollten.
+(4) Das Protokoll über die Anhörung der Gleichbehandlungsbeauftragten oder ihre Äußerung ist dem Besetzungsvorschlag anzuschließen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12107797","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Grundsätze für die Erstattung der Besetzungsvorschläge.
-§ 33. (1) Bei der Beratung des Personalsenates über die Erstattung der Besetzungsvorschläge hat jeder Stimmführer sachlich, gerecht und nach eigener Überzeugung vorzugehen. In den Besetzungsvorschlag sind die fähigsten und vertrauenswürdigsten Bewerber aufzunehmen. Der Personalsenat hat hiebei auf die Eignung, die bewiesenen Fähigkeiten und Kenntnisse, den Fleiß und Eifer, die besonderen Verdienste sowie das dienstliche und außerdienstliche Verhalten der Bewerber genau zu achten. Bei gleichwertigen Bewerbern entscheidet, soweit es sich um eine Planstelle bei einem Gericht handelt, bei dem der Richter tätig ist, die bei diesem Gericht zurückgelegte Dienstzeit. Ist keiner der Bewerber bei diesem Gericht tätig, entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag.
-(2) Von der Aufnahme in den Besetzungsvorschlag sind Bewerber auszuschließen, von denen nach ihren Fähigkeiten und ihrem Verwendungserfolg oder nach ihrem Dienstalter eine dem dienstlichen Interesse entsprechende Versehung der Planstelle nicht zu erwarten ist.
-(3) Bei der Erstattung von Besetzungsvorschlägen für die Planstellen beim Obersten Gerichtshof ist unter Berücksichtigung der Vorschriften der Abs. 1 und 2 auch auf eine Zusammensetzung des Personalstandes dieses Gerichtshofes mit Richtern aus allen Bundesländern Bedacht zu nehmen.
-(4) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen.
+Grundsätze für die Erstattung der Besetzungsvorschläge
+§ 33. (1) Jeder Besetzungsvorschlag hat, wenn genügend geeignete Bewerber auftreten, mindestens drei Personen, wenn aber mehr als eine Planstelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind. Für jeden in den Besetzungsvorschlag aufgenommenen Bewerber, dessen letzte Ernennung noch nicht 18 Monate zurückliegt, erhöht sich die Mindestzahl der vorzuschlagenden Bewerber um eine Person.
+(2) Die Aufnahme in den Besetzungsvorschlag und die Reihung im Besetzungsvorschlag hat ausgehend von den Kriterien des § 54 Abs. 1 nach Maßgabe der Eignung der einzelnen Bewerber für die ausgeschriebene Planstelle zu erfolgen. Bei gleicher Eignung entscheidet, sofern nichts anderes bestimmt ist, die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
+(3) Bei der Erstattung von Besetzungsvorschlägen für Planstellen beim Obersten Gerichtshof ist bei gleicher Eignung, sofern nichts anderes bestimmt ist, Bewerbern aus unterrepräsentierten Oberlandesgerichtssprengeln der Vorzug zu geben.
+(4) § 4 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit'' auch die „Herabsetzung der Auslastung'' und von der „Teilbeschäftigung'' auch die „Teilauslastung'' erfaßt sind.
+(5) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen und sich in der Begründung über das Maß der Eignung jedes einzelnen Bewerbers zu äußern.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12107798","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Hindernis des Angehörigenverhältnisses
-§ 34. Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis besteht, nicht ernannt oder verwendet werden.
+§ 34. (1) Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis oder ein anderes im § 75b Abs. 2 aufgezähltes Angehörigenverhältnis besteht, nicht ernannt oder verwendet werden.
+(2) Bei den Gerichtshöfen dürfen Richter, zwischen denen ein Angehörigenverhältnis nach Abs. 1 besteht, nicht im selben Senat verwendet werden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12107799","since":"1994-07-01"} -->
@@ -440,15 +458,23 @@ Anfechtung der Wahl.
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12107813","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Einberufung des Personalsenates.
-§ 47. (1) Die Sitzungen des Personalsenates sind vom Präsidenten des Gerichtshofes, bei Verhinderung des Präsidenten von seinem Stellvertreter einzuberufen.
-(2) Der Personalsenat ist auch auf Verlangen von mindestens zwei gewählten Mitgliedern binnen zwei Wochen einzuberufen.
+**Einberufung des Personalsenates**
+§ 47. (1) Die Sitzungen des Personalsenates sind vom Präsidenten des Gerichtshofes, bei dessen Verhinderung von seinem Stellvertreter unter Anschluß der vorgesehenen Tagesordnung einzuberufen. Jedes Mitglied hat das schriftlich auszuübende Recht, Tagesordnungspunkte auf die Tagesordnung setzen zu lassen. Die Einberufung der Sitzung und die Tagesordnung sowie allfällige Ergänzungen dazu sollen den Mitgliedern des Personalsenates mehr als fünf Arbeitstage vor dem Sitzungstag zugestellt werden.
+(2) Der Personalsenat ist auch einzuberufen, wenn zwei Mitglieder es unter Anführung eines Tagesordnungspunktes beim Präsidenten des Gerichtshofes schriftlich beantragen. Dieser hat die Personalsenatssitzung für einen Termin innerhalb der nächsten 15 Arbeitstage ab Einlangen des Antrages anzuberaumen.
+(3) Soweit nicht Wahlmitglieder aus dem Personalsenat ausgeschieden sind oder ihre Mitgliedschaft (Ersatzmitgliedschaft) ruht (§ 37 Abs. 3), ist die Einberufung von Ersatzmitgliedern nur soweit zulässig, als Mitglieder zum vorgesehenen Sitzungstermin vom Dienst befreit sind, aus dienstlichen Gründen vom Dienstort abwesend sein werden oder schriftlich mitteilen, daß sie zum vorgesehenen Sitzungstermin aus dienstlichen oder privaten Gründen nicht erscheinen können.
+(4) Eine auf Grund einer Absage eines Wahlmitgliedes (Ersatzmitgliedes) allenfalls erforderliche Einberufung eines Ersatzmitgliedes soll samt der vorgesehenen Tagesordnung mehr als 48 Stunden vor dem Sitzungsbeginn zugestellt werden.
+(5) Der Sitzungstermin und die Tagesordnung sowie allfällige Ergänzungen dazu sind jeweils unter einem auch der zuständigen Gleichbehandlungsbeauftragten (§ 26 des Bundes-Gleichbehandlungsgesetzes) mitzuteilen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12107814","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Beschlußfähigkeit des Personalsenates.
-§ 48. Der Personalsenat hat seine Beschlüsse in Vollsitzungen zu fassen.
+**Beschlußfähigkeit des Personalsenates**
+§ 48. (1) Der Personalsenat hat seine Beschlüsse in Vollsitzungen zu fassen.
+(2) Beschlüsse dürfen nur zu Tagesordnungspunkten gefaßt werden, die auf der rechtzeitig (§ 47 Abs. 1 und 4) zugestellten Tagesordnung enthalten waren, sofern nicht der Personalsenat die Tagesordnung stimmeneinhellig annimmt oder ergänzt.
+(3) Ausnahmsweise kann ohne Einberufung einer Sitzung eine Beschlußfassung auf schriftlichem Weg erfolgen, wenn
+- 1. alle Mitglieder des Personalsenates ohne Heranziehung von Ersatzmitgliedern gemäß § 47 Abs. 3 einer solchen Beschlußfassung zustimmen,
+- 2. die Voraussetzung des § 32b Abs. 1 nicht gegeben ist und
+- 3. der Erledigungsvorschlag stimmeneinhellig angenommen wird und nicht einer der Stimmführer die Behandlung des Vorschlages in einer Vollsitzung verlangt.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12107815","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -457,9 +483,11 @@ Geschäftsführung und Beschlußfassung des Personalsenates.
 § 49. (1) Den Vorsitz im Personalsenat hat der Präsident des Gerichtshofes, bei Verhinderung des Präsidenten sein Stellvertreter zu führen.
 (2) Der Personalsenat hat einen oder mehrere Berichterstatter zu bestellen.
 (3) Die Beschlüsse des Personalsenates sind mit absoluter Mehrheit zu fassen. Eine Stimmenthaltung ist unzulässig.
-(4) Von der Beratung und Abstimmung ist ein Mitglied des Personalsenates ausgeschlossen, wenn ein zureichender Grund vorliegt, seine Unbefangenheit in Zweifel zu ziehen. Über das Vorliegen dieses Grundes hat der Personalsenat zu entscheiden.
-(5) Mitteilungen über Beratung, Abstimmung und Begründung des Besetzungsvorschlages des Personalsenates sind untersagt; nicht untersagt ist jedoch die Bekanntgabe der Namen und der Reihung der in den Besetzungsvorschlag aufgenommenen Personen.
-(6) Der Berichterstatter hat seine Stimme zuerst, der Vorsitzende die seine zuletzt abzugeben. Außerdem haben die rangälteren Richter vor den rangjüngeren abzustimmen.
+(4) Von der Beratung und Abstimmung ist ein Mitglied des Personalsenates ausgeschlossen, wenn ein Grund vorliegt, seine Unbefangenheit in Zweifel zu ziehen. Jeder Richter, der von einem Tagesordnungspunkt betroffen ist, kann das Vorliegen eines Ausschlußgrundes schriftlich geltend machen. Über den Ausschluß entscheidet der Vorsitzende des Personalsenates.
+(5) Ist der Vorsitzende des Personalsenates selbst, allein oder mit anderen Mitgliedern des Personalsenates von dem geltend gemachten Ausschlußgrund betroffen, entscheidet der Vorsitzende des Personalsenates des übergeordneten Gerichtshofes.
+(6) Der Berichterstatter hat seine Stimme zuerst, der Vorsitzende seine Stimme zuletzt abzugeben. Die anderen Mitglieder haben nach dem Lebensalter abzustimmen und zwar die älteren vor den jüngeren.
+(7) Die Urschrift jedes Beschlusses des Personalsenates ist vom Vorsitzenden und vom Berichterstatter zu unterschreiben, die damit das ordnungsgemäße Zustandekommen des Beschlusses beurkunden.
+(8) Mitteilungen über Beratung, Abstimmung und Begründung des Besetzungsvorschlages sind untersagt. Die Reihung der in den Besetzungsvorschlag aufgenommenen Personen ist jedem Bewerber und der Gleichbehandlungsbeauftragten, in deren Vertretungsbereich die ausgeschriebene Planstelle systemisiert ist, auf Anfrage formlos mitzuteilen; anderen Personen kann die Reihung mitgeteilt werden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12094602","since":"1962-05-01"} -->
@@ -475,25 +503,24 @@ Standesausweis.
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12107816","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Dienstbeschreibung.
-§ 51. (1) Der Richteramtsanwärter ist im ersten Viertel jedes Kalenderjahres für das abgelaufene Kalenderjahr zu beschreiben.
-(2) Die Richter der Gehaltsgruppe I sind im ersten Viertel des auf eine Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben. Außerdem sind sie für das Kalenderjahr zu beschreiben, in dem sie die Gehaltsstufe 7 erreicht haben. Die Richter des Oberlandesgerichtes sind ebenfalls im ersten Viertel des auf ihre Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben.
-(3) Der Präsident des Gerichtshofes (der Vorsteher des Bezirksgerichtes) kann jederzeit die Dienstbeschreibung eines unterstellten Richters beantragen, wenn er der Meinung ist, daß sie zu einer von der letzten Gesamtbeurteilung abweichenden Gesamtbeurteilung führt. Sie ist zu beantragen, wenn es fraglich erscheint, ob die Gesamtbeurteilung noch als "gut" bezeichnet werden kann.
-(4) Der Richter ist auf seinen Antrag zu beschreiben, wenn er geltend macht, daß ihm eine bessere als die letzte Gesamtbeurteilung gebühre, und wenn seit dem letzten Kalenderjahr, auf das sich die Beurteilung erstreckt, mindestens ein Kalenderjahr abgelaufen ist.
-(5) Solange die Gesamtbeurteilung nicht mindestens auf "gut" lautet, ist der Richter für jedes Kalenderjahr zu beschreiben.
-(6) Die Dienstbeschreibung hat zu entfallen, wenn der Richter in einem der Dienstbeschreibung unterliegenden Kalenderjahr länger als sechs Monate keinen Dienst versehen hat. In diesem Fall ist der Richter für jenes nächstfolgende Kalenderjahr zu beschreiben, in dem die Voraussetzungen für den Entfall der Dienstbeschreibung nicht gegeben sind, falls er für jenes Kalenderjahr nicht bereits nach Abs. 2 bis 5 zu beschreiben ist.
-(7) Von einer Dienstbeschreibung kann Abstand genommen werden, wenn sich die Dienstleistung des Richters ausschließlich aus nicht in seinem Verschulden gelegenen Gründen vorübergehend verschlechtert hat. In diesem Fall ist der Richter für jenes nächstfolgende Kalenderjahr zu beschreiben, in dem die Voraussetzungen für den Entfall der Dienstbeschreibung nicht gegeben sind, falls er für jenes Kalenderjahr nicht bereits nach Abs. 2 bis 5 zu beschreiben ist.
+**Dienstbeschreibung**
+§ 51. (1) Wenn ein Richter zu beschreiben ist, so hat dies im ersten Viertel des Kalenderjahres für das abgelaufene Kalenderjahr zu geschehen.
+(2) Die Richter der Gehaltsgruppen I und II, mit Ausnahme der Vizepräsidenten und Senatspräsidenten der Oberlandesgerichte sowie der Präsidenten der Gerichtshöfe erster Instanz, sind für das zweite ihrer Ernennung folgende Kalenderjahr zu beschreiben.
+(3) Der Präsident des Gerichtshofes (der Vorsteher des Bezirksgerichtes) hat die Neubeschreibung eines Richters zu beantragen, wenn Gründe dafür sprechen, daß die letzte Gesamtbeurteilung dieses Richters nicht mehr zutreffend ist.
+(4) Der Richter kann seine Neubeschreibung beantragen, wenn er der Meinung ist, daß seine Gesamtbeurteilung nicht mehr zutrifft, und seit dem letzten Jahr, für das die Dienstbeschreibung festgesetzt worden ist, zumindest ein Kalenderjahr vergangen ist.
+(5) Falls die Gesamtbeurteilung eines Richters nicht zumindest mit „sehr gut“ festgesetzt wurde, ist der Richter auch für das nächstfolgende Kalenderjahr zu beschreiben.
+(6) Eine Dienstbeschreibung nach Abs. 2 oder 3 ist auf das nächste Kalenderjahr aufzuschieben, wenn der Richter in dem betreffenden Kalenderjahr weniger als sechs Monate Dienst versehen hat oder wenn sich seine Dienstleistung ausschließlich aus ihm nicht vorwerfbaren Gründen vorübergehend verschlechtert hat.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12107817","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Zuständigkeit für die Dienstbeschreibung.
+Zuständigkeit für die Dienstbeschreibung
 § 52. (1) Für die Dienstbeschreibung der Richter ist zuständig:
 - 1. der Personalsenat des Gerichtshofes erster Instanz hinsichtlich der bei den unterstellten Bezirksgerichten und der beim Gerichtshof verwendeten Richter mit Ausnahme des Präsidenten und des (der) Vizepräsidenten;
 - 2. der Personalsenat des Oberlandesgerichtes hinsichtlich der Präsidenten und der Vizepräsidenten der Gerichtshöfe erster Instanz und der beim Oberlandesgericht verwendeten Richter mit Ausnahme des Präsidenten und des Vizepräsidenten;
 - 3. der Personalsenat des Obersten Gerichtshofes hinsichtlich der Präsidenten und der Vizepräsidenten der Oberlandesgerichte und der beim Obersten Gerichtshof verwendeten Richter mit Ausnahme des Präsidenten und der Vizepräsidenten.
 (2) Für diejenigen Richter, die bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte ausschließlich oder weit überwiegend in Strafsachen verwendet werden, ist abweichend vom Abs. 1 Z 1 der Personalsenat des jeweiligen Landesgerichtes für Strafsachen zuständig.
-(3) Für die Dienstbeschreibung der Richteramtsanwärter ist der Personalsenat desjenigen Gerichtshofes erster Instanz zuständig, in dessen Sprengel der Richteramtsanwärter im vorangegangenen Kalenderjahr am längsten verwendet worden ist.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 507/1994)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12094605","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
@@ -531,15 +558,15 @@ Gesamtbeurteilung.
 Mitteilung der Gesamtbeurteilung.
 Rechtsmittel.
 § 55. (1) Die Gesamtbeurteilung ist dem Beschriebenen in vertraulicher Form schriftlich mitzuteilen.
-(2) Er hat das Recht, bei der Dienststelle seine Dienstbeschreibung einzusehen und diese abzuschreiben.
-(3) Gegen die Gesamtbeurteilung kann der Beschriebene binnen zwei Wochen nach ihrer Mitteilung Beschwerde an den Personalsenat des übergeordneten Gerichtshofes erheben.
-(4) Je eine vom Vorsitzenden des Personalsenates eigenhändig unterschriebene Ausfertigung der Dienstbeschreibung ist der Stelle, die zur Aufbewahrung eines Standesausweises berufen ist, zum Anschluß an den Standesausweis zu übermitteln.
+(2) Er hat das Recht, in seine Dienstbeschreibung Einsicht zu nehmen. Auf sein Verlangen ist ihm eine Ablichtung der Dienstbeschreibung auszufolgen.
+(3) Gegen die Gesamtbeurteilung kann der Richter binnen zwei Wochen nach Zustellung der Mitteilung Beschwerde an den Personalsenat des übergeordneten Gerichtshofes erheben.
+(4) Eine vom Präsidenten des Gerichtshofes eigenhändig unterschriebene Ausfertigung der Dienstbeschreibung ist zum Standesausweis zu nehmen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12107819","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Dienstbeschreibung durch eine andere Behörde.
-§ 56. Die Dienstbeschreibung der Richter und Richteramtsanwärter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
+§ 56. Die Dienstbeschreibung der Richter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12094609","since":"1962-05-01"} -->
@@ -637,6 +664,17 @@ Anzeige der Verehelichung.
 Bekanntgabe des Besitzes eines Bescheides nach
 dem Behinderteneinstellungsgesetz
 § 64a. Besitzt der Richter einen Bescheid nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, so hat er dies seiner Dienstbehörde bekanntzugeben.
+
+## § 64b
+<!-- {"label":"§ 64b","id":"NOR12107820","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**Dienstweg**
+§ 64b. (1) Der Richter hat Anbringen, die sich auf sein Dienstverhältnis oder auf Rechte und Pflichten aus dem Dienstverhältnis beziehen, beim Präsidenten (Vorsteher) des Gerichtes, bei dem er tätig ist, einzubringen. Dieser hat das Anbringen unverzüglich weiterzuleiten.
+(2) Im Dienstrechtsverfahren können ohne Einhaltung des Dienstweges eingebracht werden:
+- 1. Rechtsmittel,
+- 2. Devolutionsanträge,
+- 3. Anträge auf Wiederaufnahme des Verfahrens und auf Wiedereinsetzung in den vorigen Stand.
+(3) Im Disziplinar- und im Dienstgerichtsverfahren ist der Dienstweg nicht einzuhalten; ebenso nicht bei Beschwerden an den Verfassungs- und Verwaltungsgerichtshof.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12107127","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
@@ -837,9 +875,17 @@ Hundertsatz
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12107824","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Personalstandesverzeichnis.
-§ 69. (1) Die Richter eines Personalstandes sind in einem Personalstandesverzeichnis nach Gehaltsgruppen und Planstellen getrennt anzuführen. Das Personalstandesverzeichnis ist jährlich mit 1. Jänner anzulegen.
-(2) Der Richter ist berechtigt, das Personalstandesverzeichnis einzusehen und abzuschreiben. Auf sein Verlangen ist ihm eine Ausfertigung gegen Ersatz der Kosten auszufolgen.
+Personalverzeichnis
+§ 69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1. Jänner ein Personalverzeichnis anzulegen.
+(2) Die Richter sind nach Planstellen (§ 65 Abs. 1) getrennt anzuführen. Folgende Personaldaten sind anzugeben:
+- 1. Name und Geburtsdatum,
+- 2. Vorrückungsstichtag,
+- 3. Gehaltsstufe und Tag der Vorrückung in die nächsthöhere Gehaltsstufe oder der Erlangung der Dienstalterszulage,
+- 4. Dienststelle und Wirksamkeitstermin der Ernennung zu dieser Dienststelle,
+- 5. Wirksamkeitstermin der Ernennung auf die Planstelle (§ 65 Abs. 1),
+- 6. Dauer der Gerichtspraxis und Vordienstzeiten im Bundesdienst, für die ein abgeschlossenes Hochschulstudium Voraussetzung war,
+- 7. Ehrenzeichen und Berufstitel, die vom Bundespräsidenten verliehen worden sind.
+(3) Jeder Richter ist berechtigt, das für den Bereich seiner Dienstbehörde angelegte Verzeichnis einzusehen. Auf sein Verlangen ist ihm eine Ausfertigung des Personalverzeichnisses gegen Kostenersatz zu überlassen. Den Mitgliedern der Personalsenate und den ständig mit Personalangelegenheiten der Richter befaßten Bediensteten ist das Personalverzeichnis unentgeltlich beizustellen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12094628","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
@@ -884,14 +930,14 @@ Urlaubsanspruch.
 <!-- {"label":"§ 72","id":"NOR12107825","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Urlaubsausmaß.
-§ 72. (1) Hat das Dienstverhältnis ununterbrochen sechs Monate gedauert, so beträgt der Erholungsurlaub in jedem Kalenderjahr
-- 1. 30 Werktage für Richteramtsanwärter,
+§ 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
+- 1. 30 Werktage bei Richteramtsanwärtern,
 - 2. 30 Werktage bei einer Dienstzeit von weniger als 14 Jahren,
 - 3. 32 Werktage bei einer Dienstzeit von 14 oder mehr Jahren und
 - 4. 36 Werktage bei einer Dienstzeit von 21 oder mehr Jahren und für die Richter der Gehaltsgruppe III sowie für die Richter mit festem Gehalt.
 (2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli.
 (3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1. Juli erreicht, wenn sie vor Ablauf des dem 1. Juli folgenden 30. September vollendet wird.
-(4) In dem Kalenderjahr, in dem das öffentlichrechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. Der erstmalige Anspruch auf Erholungsurlaub entsteht, wenn das Dienstverhältnis ununterbrochen sechs Monate gedauert hat.
+(4) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. In den ersten sechs Monaten des Dienstverhältnisses darf nur der der Dauer des Dienstverhältnisses entsprechende anteilige Erholungsurlaub verbraucht werden.
 (5) Der Anspruch auf Erholungsurlaub vermindert sich für jenes Kalenderjahr, in das Zeiten
 - 1. eines Karenzurlaubes oder
 - 2. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
@@ -1045,26 +1091,28 @@ VIII. ABSCHNITT.
 Änderung der Verwendung, des Dienstverhältnisses und Auflösung des
 Dienstverhältnisses.
 Änderung der Verwendung
-§ 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 7 nicht anderes bestimmt ist.
-(2) Für die Bezirksgerichte, die nur mit einem Richter besetzt sind, hat der Personalsenat des übergeordneten Gerichtshofes erster Instanz einen oder mehrere Richter mit der Vertretung zu betrauen, die bei Bezirksgerichten im Sprengel dieses Gerichtshofes ernannt sind. Der zur Vertretung berufene Richter darf hiefür nicht mehr als ununterbrochen 42 Tage, jährlich jedoch insgesamt nicht mehr als 84 Tage verwendet werden.
-(3) Der Personalsenat des Gerichtshofes erster Instanz hat in der Geschäftsverteilung unter den Richtern des Gerichtshofes mit den jeweils niedersten Gehaltsstufen jene Richter zu bestimmen, die im Interesse der Aufrechterhaltung der Rechtspflege im Falle der vorübergehenden Verhinderung eines Richters oder der kurzfristigen Vakanz einer Richterplanstelle auch bei anderen Gerichten dieses Sprengels zu verwenden sind. Die Zahl dieser Richter hat höchstens den zehnten Teil der beim Gerichtshof erster Instanz und den ihm unterstellten Bezirksgerichten systemisierten Richterplanstellen zu betragen. Aus dem Kreise dieser Richter hat der Personalsenat des Gerichtshofes erster Instanz für den Bedarfsfall unbeschadet der Vorschrift des Abs. 5 den Richter und das Gericht oder die Gerichte zu bestimmen, bei denen dieser Richter zu verwenden ist. Für die Dauer der Verwendung bei einem anderen Gericht ist dieser Richter durch den Personalsenat des Gerichtshofes erster Instanz von den Geschäften des Gerichtes, bei dem er ernannt ist, ganz oder zum Teil zu entlasten.
-(4) Stellt der Personalsenat des Gerichtshofes erster Instanz fest, daß er in einem Bedarfsfall für die erforderliche Vertretung keine Vorsorge treffen kann, weil die zulässige Höchstzahl der nach Abs. 3 bestimmten Richter erschöpft ist, kann der Personalsenat des Oberlandesgerichtes aus dem Kreise der nach Abs. 3 bestimmten Richter eines anderen Gerichtshofes erster Instanz des Oberlandesgerichtssprengels unbeschadet der Vorschrift des Abs. 5 den Richter und das oder die Gerichte bestimmen, bei denen dieser Richter zu verwenden ist. Die Vertretung darf in diesem Fall die Dauer von sechs Monaten nicht überschreiten.
-(5) Der Richter kann mit seinem Einverständnis dem Bundesministerium für Justiz, einer Staatsanwaltschaft oder anderen Verwaltungsbehörden sowie dem Präsidenten eines Gerichtshofes zur Besorgung von Verwaltungsaufgaben zugeteilt werden.
-(6) Der Personalsenat des Oberlandesgerichtes kann bestimmen, daß ein Richter, der bei einem Gerichtshof erster Instanz auf eine für Vertretungen gebundene Planstelle ernannt worden ist, nach Beendigung des Vertretungsfalles so lange bei anderen Gerichten des Oberlandesgerichtssprengels als Vertretungsrichter zu verwenden ist, bis die nächste gleichwertige Planstelle beim Gerichtshof des Vertretungsrichters frei wird.
-(7) Betrifft bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte ein Bedarfsfall gemäß Abs. 3 eine Gerichtsabteilung, in der ausschließlich oder weit überwiegend Strafsachen zu bearbeiten sind, obliegt die Vertretung einem vom Personalsenat des jeweiligen Landesgerichtes für Strafsachen bestimmten Richter.
+§ 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 6 sowie in § 65 Abs. 2 und § 78 nichts anderes bestimmt ist. Die Tätigkeit als Mitglied eines Personalsenates bei einem übergeordneten Gerichtshof bleibt hievon unberührt.
+(2) Für die Bezirksgerichte, bei denen nicht mehr als zwei volle Planstellen systemisiert sind, hat der Personalsenat des Gerichtshofes erster Instanz Richter benachbarter Bezirksgerichte mit der Vertretung zu betrauen. Zur Vertretung bei benachbarten Bezirksgerichten darf ein Richter ohne seine Zustimmung nicht mehr als 44 Arbeitstage je Kalenderjahr eingesetzt werden.
+(3) Für jene Fälle, in denen
+- 1. bei einem Bezirksgericht der Leiter einer Gerichtsabteilung aus anderen Gründen als wegen Erholungsurlaubes voraussichtlich oder tatsächlich länger als 44 Arbeitstage ohne Unterbrechung vom Dienst abwesend ist und die anderen Richter dieses Bezirksgerichtes durch die Vertretung erheblich stärker ausgelastet wären als es die Richter des übergeordneten Gerichtshofes sind und
+- 2. weder eine richterliche Ersatzplanstelle nach dem Allgemeinen Teil des jährlichen Stellenplans besetzt noch ein Sprengelrichter zugeteilt werden kann,
+hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter auszuweisen und festzulegen, für welche Bezirksgerichte die einzelnen Vertretungsrichter in welcher Reihenfolge vorgesehen sind. Vertretungsrichter sind die zuletzt beim Gerichtshof ernannten Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten). Die Zahl dieser Richter hat 10 vH der bei den unterstellten Bezirksgerichten systemisierten Richterplanstellen, mindestens jedoch vier zu betragen; die Zahl und die Mindestzahl erhöhen sich um die Zahl der beim Gerichtshof besetzten richterlichen Ersatzplanstellen. Für die Dauer der Verwendung bei einem Bezirksgericht ist der Vertretungsrichter von dem (Anm.: richtig: den) ihm beim Gerichtshof obliegenden Geschäften so zu entlasten, daß insgesamt eine möglichst gleichmäßige Auslastung der Richter des Gerichtshofes erreicht wird (§ 32 Abs. 1 des Gerichtsorganisationsgesetzes).
+(4) Soweit die nach Abs. 3 umschriebenen Vertretungsfälle Gerichtsabteilungen bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte betreffen, in denen ausschließlich oder weit überwiegend Strafsachen zu bearbeiten sind, hat die Geschäftsverteilung des jeweiligen Landesgerichtes für Strafsachen die im Abs. 3 angeordneten Festlegungen zu treffen.
+(5) Falls wegen eines Ersatzfalles bei einem Bezirksgericht eine richterliche Ersatzplanstelle nach dem Allgemeinen Teil des jährlichen Stellenplans beim übergeordneten Gerichtshof erster Instanz besetzt wird, ist der auf diese Planstelle ernannte Richter tunlichst so lange bei dem betreffenden Bezirksgericht zu verwenden, wie der Ersatzfall andauert, es sei denn, der betreffende Richter scheidet aus dem Kreis der Vertretungsrichter nach Abs. 3 aus. Falls mehrere Richter wegen desselben Ernennungstages für das Ausscheiden in Betracht kommen, entscheidet die längere für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
+(6) Soweit bei einem Gerichtshof erster Instanz auf Grund des Allgemeinen Teils des jährlichen Stellenplans mehr Richter ernannt sind als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, ist (sind) der (die) jeweils zuletzt so ernannte(n) Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten) Inhaber der auf Grund des Allgemeinen Teils des jährlichen Stellenplans zur Verfügung stehenden richterlichen Ersatzplanstelle(n). Inhaber derartiger Planstellen können für die Dauer des Zeitraums, währenddessen - nach Auslaufen eines Ersatzfalles nach dem Allgemeinen Teil des jährlichen Stellenplans - bei diesem Gerichtshof mehr Richter tätig sind (oder wären) als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, für einen anderen Ersatzfall nach dem Allgemeinen Teil des Stellenplans auch außerhalb des Sprengels des Gerichtshofes erster Instanz verwendet werden. Die Inhaber der richterlichen Ersatzplanstellen sind in der Geschäftsverteilung auszuweisen.
+(7) Sobald eine Richterin die beabsichtigte Inanspruchnahme eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 meldet, kann die Ausschreibung (§ 30) der nach dem Allgemeinen Teil des jährlichen Stellenplans hiefür vorgesehenen Ersatzplanstellen erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Richterin besetzt werden.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107827","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Dienstleistung bei Bundesministerien.
-§ 78. Die Zuteilung des Richters zu einem Bundesministerium oder zu einem unmittelbar einem Bundesministerium angegliederten Amt ist nur zulässig, wenn er während der letzten fünf Jahre mindestens sehr gut qualifiziert war.
+**Dienstzuteilung**
+§ 78. Der Richter kann mit seinem Einverständnis dem Bundesministerium für Justiz, einer Staatsanwaltschaft oder einer anderen Dienststelle sowie dem Präsidenten eines anderen Gerichtshofes zur Besorgung von Verwaltungsaufgaben zugeteilt werden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12107828","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Außerdienststellung
-§ 79. (1) § 17 Abs. 1 bis 3 und 5 und die §§ 18 und 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßnahme anzuwenden, daß anstelle einer Verfügung im Sinne des § 17 Abs. 2 oder 3 BDG 1979 § 82 anzuwenden ist.
-(2) Dem § 17 Abs. 1 BDG 1979 ist bei der Geschäftsverteilung Rechnung zu tragen.
+§ 79. § 17 Abs. 1 bis 3 und 5 und die §§ 18 und 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßnahme (Anm.: richtig: Maßgabe) anzuwenden, daß anstelle einer Verfügung im Sinne des § 17 Abs. 2 oder 3 BDG 1979 § 82 anzuwenden ist.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12107829","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1072,7 +1120,7 @@ Außerdienststellung
 **Unfreiwillige Versetzung auf eine andere Planstelle**
 § 82. (1) Der Richter ist auf Grund eines Erkenntnisses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
 - 1. vom Richter nicht verschuldete, außerhalb seiner Amtsausübung gelegene Umstände sein Ansehen und seine Tätigkeit auf seiner Planstelle dauernd so schwer beeinträchtigen, daß das Verbleiben des Richters auf seiner Planstelle der Rechtspflege zum Abbruch gereichen würde;
-- 2. der Richter ein Angehörigenverhältnis im Sinne des § 34 zu einem anderen, bei demselben Gericht ernannten Richter begründet hat oder sich von einem solchen Richter an Kindesstatt hat annehmen lassen;
+- 2. der Richter ein Angehörigenverhältnis im Sinne des § 34 zu einem anderen, bei demselben Bezirksgericht ernannten Richter begründet hat oder sich von einem solchen Richter an Kindesstatt hat annehmen lassen;
 - 3. der Richter die Voraussetzungen eines der im § 17 Abs. 2 BDG 1979 angeführten Tatbestände erfüllt.
 (2) Ist die Versetzung des Richters auf eine andere Planstelle aus den im Abs. 1 Z 3 genannten Gründen nicht möglich, hat das Dienstgericht dies mit Beschluß auszusprechen. Der Richter ist sodann für die Dauer der Mandatsausübung außer Dienst zu stellen.
 (3) Für eine Entscheidung gemäß Abs. 1 Z 3 oder Abs. 2 ist der Oberste Gerichtshof als Dienstgericht zuständig. Der Oberste Gerichtshof hat vor einer solchen Entscheidung dem gemäß § 17 Abs. 4 oder Abs. 5 BDG 1979 in Betracht kommenden Organ Gelegenheit zur Stellungnahme zu geben.
@@ -1091,7 +1139,7 @@ Anspruch auf Versetzung in den zeitlichen Ruhestand.
 Versetzung in den zeitlichen Ruhestand von Amts wegen.
 § 84. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn
 - 1. er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
-- 2. er wegen körperlicher oder geistiger Eigenschaften oder Gebrechen dienstunfähig ist oder
+- 2. er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
 - 3. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird,
 sofern nicht die Voraussetzungen für die Versetzung in den dauernden Ruhestand vorliegen.
 (2) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst ist eine dazwischenliegende, im Urlaubsverhältnis zugebrachte Zeit nicht als Unterbrechung anzusehen. Eine dazwischenliegende aktive Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen durch Krankheit verursachten Abwesenheit vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer dazwischenliegenden Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Krankheitsdauer die einzelnen Krankheitszeiten zusammenzurechnen.
@@ -1154,15 +1202,15 @@ Aufforderung an den Richter
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12107831","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Nichtbefolgung der Aufforderung
-§ 92. Kommt der Richter einer Aufforderung nach § 91 Abs. 1 oder 2 nicht nach, so hat die Stelle, die die Aufforderung erlassen hat, die Beschlußfassung des Dienstgerichtes zu veranlassen.
+**Nichtbefolgung der Aufforderung**
+§ 92. Kommt der Richter einer Aufforderung nach § 91 Abs. 1 oder 2 nicht nach, so hat die Stelle, die die Aufforderung erlassen hat, das Dienstgericht zu befassen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12107832","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Besetzung des Dienstgerichtes und Verfahren
+**Besetzung des Dienstgerichtes und Verfahren**
 § 93. (1) Auf die Besetzung des Dienstgerichtes und das Verfahren vor dem Dienstgericht sind die §§ 112 bis 120, 123 bis 136, 137 Abs. 3, 138 bis 140, 142, 143, 146 Abs. 2, 157 und 161 bis 165 sinngemäß anzuwenden.
-(2) Gegen den Beschluß des Oberlandesgerichtes als Dienstgericht (§ 82 Abs. 1 Z 1 und 2 und § 92) können der betroffene Richter und die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
+(2) Gegen das Erkenntnis des Oberlandesgerichtes als Dienstgericht (§ 82 Abs. 1 Z 1 und 2 und § 92) können der betroffene Richter und die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12094655","since":"1962-05-01"} -->
@@ -1389,7 +1437,8 @@ Verteidigung.
 III. ABSCHNITT.
 Disziplinarverfahren.
 Verhängung einer Ordnungsstrafe durch Beschluß.
-§ 121. Erachtet der Disziplinarsenat, daß nur eine als Ordnungswidrigkeit zu ahndende Pflichtverletzung vorliegt, so hat er von der Einleitung des Disziplinarverfahrens abzusehen und ohne mündliche Verhandlung eine Ordnungsstrafe durch Beschluß zu verhängen. Der Beschluß ist zu begründen.
+§ 121. (1) Erachtet der Disziplinarsenat, daß nur eine als Ordnungswidrigkeit zu ahndende Pflichtverletzung vorliegt, so hat er von der Einleitung des Disziplinarverfahrens abzusehen und ohne mündliche Verhandlung eine Ordnungsstrafe durch Beschluß zu verhängen. Der Beschluß ist zu begründen.
+(2) Gegen einen nach Abs. 1 ergangenen Beschluß des Oberlandesgerichtes können der Disziplinaranwalt und der Beschuldigte Beschwerde erheben.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12094683","since":"1962-05-01"} -->
@@ -1730,7 +1779,9 @@ Fristen.
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12107834","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-§ 167. Der Bundesminister für Justiz kann verfügen, daß von der Ausschreibung der erstmalig zu besetzenden Richterposten eines Bezirksgerichtes am Sitz eines Gerichtshofes erster Instanz abgesehen und die Bewerbungsaufforderung in anderer Weise bekanntgemacht wird.
+§ 167. (1) Die nach diesem Bundesgesetz dem Außensenat des Oberlandesgerichtes und dem Außensenat des Obersten Gerichtshofes übertragenen Aufgaben haben bis einschließlich 31. Dezember 1995 der Personalsenat des Oberlandesgerichtes bzw. der Personalsenat des Obersten Gerichtshofes wahrzunehmen.
+(2) Die Personalsenate sind mit 1. Jänner 1996 auch bei jenen Gerichtshöfen neu zu bilden, bei denen die Funktionsperiode des Personalsenates mit Ablauf des 31. Dezember 1995 noch nicht ablaufen würde.
+(3) Sprengelrichter dürfen frühestens mit Wirksamkeit vom 1. Juli 1996 ernannt werden.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12094729","since":"1962-05-01"} -->
@@ -1816,52 +1867,24 @@ Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 ARTIKEL III.
 Richteramtsanwärter.
 (1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 60, 70, 76b, 77 und 82 bis 99.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 51 bis 56, 60, 70, 76b, 77 und 82 bis 99.
 (3) Ein Richteramtsanwärter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12107786","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-**Artikel IV**
-**(Anm.: aus BGBl. Nr. 574/1985, zu BGBl. Nr. 305/1961)**
-(1) Solange beim Arbeits- und Sozialgericht Wien (§ 2 Abs. 2 des Arbeits- und Sozialgerichtsgesetzes, BGBl. Nr. 104/1985) kein Personalsenat gebildet ist, hat die Aufgaben dieses Personalsenates der Personalsenat des Oberlandesgerichtes Wien wahrzunehmen; abweichend vom § 32 Abs. 1 des Richterdienstgesetzes ist nur ein Besetzungsvorschlag zu erstatten.
-(2) Der Präsident des Arbeits- und Sozialgerichtes Wien hat spätestens am 8. Jänner 1987 Tag und Stunde des Beginnes und des Endes der Wahl des Personalsenates zu bestimmen und den wahlberechtigten Richtern so rechtzeitig bekanntzugeben, daß ihnen die Verständigung spätestens eine Woche vor der Wahl zukommt. Die im § 38 Abs. 2 des Richterdienstgesetzes vorgesehene Einspruchsfrist sowie die im § 46 Abs. 1 des Richterdienstgesetzes vorgesehene Anfechtungsfrist werden bei der erstmaligen Wahl des Personalsenates des Arbeits- und Sozialgerichtes Wien auf jeweils eine Woche verkürzt; die Wahlkommission besteht aus dem Präsidenten des Arbeits- und Sozialgerichtes Wien als Vorsitzendem und den zwei an Lebensjahren ältesten Richtern dieses Gerichtshofes.
-(3) Mit der Bekanntgabe des Wahlergebnisses ist der Personalsenat zu seiner ersten Sitzung einzuberufen; diese Sitzung soll tunlichst innerhalb einer Woche stattfinden. Eine allfällige Wahlanfechtung hat keine aufschiebende Wirkung. Die Funktionsdauer auf Grund der erstmaligen Wahl endet mit Ablauf des 31. Dezember 1989.
-(4) Soweit die Amtsdauer von Beisitzern der Arbeitsgerichte, der arbeitsgerichtlichen Berufungssenate und des besonderen Senates des Obersten Gerichtshofes während des Jahres 1986 enden würde, wird die Amtsdauer bis zum Ablauf des 31. Dezember 1986 verlängert.
+Artikel IV
+Gleichbehandlung
+(1) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
+(2) Im Anwendungsbereich dieses Bundesgesetzes ist - unbeschadet von Sonderregelungen zur Gleichbehandlung in diesem Bundesgesetz - das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, auch bei der Erstattung von Besetzungsvorschlägen anzuwenden.
+(3) Soweit das Bundes-Gleichbehandlungsgesetz auf Verwendungsgruppen abstellt, bilden Richter und Richteramtsanwärter je eine Verwendungsgruppe. Funktionen im Sinne des Bundes-Gleichbehandlungsgesetzes sind die Planstellen der Präsidenten und Vizepräsidenten der Gerichtshöfe, der Richter der Gehaltsgruppen II und III sowie der Vorsteher der Bezirksgerichte.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12107787","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 **Artikel V**
-(1) Mit Wirkung vom 1. Juli 1979 gilt
-| der bisherige | als |
-| Richter des Bezirksgerichtes | Richter des Bezirksgerichtes |
-| Vorsteher des Bezirksgerichtes | Vorsteher des Bezirksgerichtes |
-| Rat des Landes-, Handels-, oder Kreisgerichtes oder des Jugend- gerichtshofes | Richter des Landes-, Handels-, oder Kreisgerichtes oder des Jugendgerichtshofes |
-| Senatsvorsitzende des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes | Richter des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes |
-| Vizepräsident des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes | Vizepräsident des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes |
-| Präsident des Landes-, Handels-, oder Kreisgerichtes oder des Jugendgerichtshofes | Präsident des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes |
-| Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes in der ersten Standesgruppe | Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes |
-| Rat des Oberlandesgerichtes | Richter des Oberlandesgerichtes |
-| Senatsvorsitzender des Oberlandesgerichtes | Senatspräsident des Oberlandesgerichtes |
-| Vizepräsident des Oberlandesgerichtes | Vizepräsident des Oberlandesgerichtes |
-| Präsident des Oberlandesgerichtes | Präsident des Oberlandesgerichtes |
-| Rat des Obersten Gerichtshofes | Hofrat des Obersten Gerichtshofes |
-| Senatsvorsitzender des Obersten Gerichtshofes | Senatspräsident des Obersten Gerichtshofes |
-| Vizepräsident des Obersten Gerichtshofes | Vizepräsident des Obersten Gerichtshofes |
-| Präsident des Obersten Gerichtshofes | Präsident des Obersten Gerichtshofes |
-(2) Den im Abs. 1 angeführten Richtern gebührt der Gehalt
-- 1. der Gehaltsgruppe, die sich für sie aus § 65 Abs. 1 des Richterdienstgesetzes in der Fassung des Art. III ergibt, und
-- 2. der Gehaltsstufe und mit dem Vorrückungstermin, die ihnen nach den für sie bis zum 30. Juni 1979 geltenden Vorschriften zukämen.
-(3) Abweichend vom Abs. 2 Z 2 gebührt
-- 1. dem Richter des Bezirksgerichtes,
-- 2. dem Vorsteher eines Bezirksgerichtes, das weniger als drei systemisierte Planstellen für Richter und keine familienrechtliche Abteilung hat, jedoch mit Ausnahme des Vorstehers des Exekutionsgerichtes Wien,
-höchstens die Gehaltsstufe 13. Weiters gebührt abweichend vom Abs. 2 Z 2 dem Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes höchstens die Gehaltsstufe 3.
-(4) Präsidialsekretären des Oberlandesgerichtes gebührt der Gehalt der Gehaltsgruppe I der Gehaltsstufe und mit dem Vorrückungstermin, die ihnen nach den für sie bis zum 30. Juni 1979 geltenden Vorschriften zukämen, höchstens jedoch der Gehalt der Gehaltsstufe 10.
-(5) Richtern im Evidenzbüro des Obersten Gerichtshofes gebührt der Gehalt der Gehaltsgruppe I der Gehaltsstufe und mit dem Vorrückungstermin, die ihnen nach den für sie bis zum 30. Juni 1979 geltenden Vorschriften zukämen, höchstens jedoch der Gehalt der Gehaltsstufe 13.
-(6) Ist der nach den Abs. 1 bis 5 gebührende Gehalt (einschließlich einer allfälligen Dienstzulage und Dienstalterszulage) niedriger als der Gehalt (einschließlich der Dienstzulage und einer allfälligen Dienstalterszulage), der dem Richter für den Monat Juni 1979 gebührt hat (Vergleichsbezug), so hat der Richter Anspruch auf eine nach Maßgabe des Erreichens eines höheren Gehaltes (einschließlich einer allfälligen Dienstzulage und einer allfälligen Dienstalterszulage) einzuziehende ruhegenußfähige Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen Beträgen.
-(7) Im Fall einer allgemeinen Gehaltserhöhung für Bundesbeamte ist der gemäß Abs. 6 zu berücksichtigende Vergleichsbezug für den Monat Juni 1979 mit Wirksamkeit vom Tage dieser allgemeinen Gehaltserhöhung um jenen Hundertsatz zu erhöhen, um den vergleichbare Bezüge auf Grund dieser allgemeinen Gehaltserhöhung angehoben werden. Dabei sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.
-(8) Die Richter im Evidenzbüro des Obersten Gerichtshofes sind beim Landesgericht für Zivilrechtssachen Wien für die Wahl des Personalsenates wahlberechtigt.
+**Verweisungen auf andere Bundesgesetze**
+Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161490","since":"1988-05-01"} -->
