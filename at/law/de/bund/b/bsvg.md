@@ -156,6 +156,14 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 **Verwendung der Mittel**
 § 41. Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR40006061","since":"1990-07-01"} -->
+
+**ABSCHNITT VI**
+**Befreiung von Abgaben**
+**Persönliche Abgabenfreiheit**
+§ 43. Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401 bestimmt.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40006071","since":"1979-01-01"} -->
 
@@ -267,6 +275,14 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 113a
+<!-- {"label":"§ 113a","id":"NOR40006152","since":"1990-07-01"} -->
+
+§ 113a. (1) Kommen für den Versicherten gemäß § 120 Abs. 1 die Leistungen aus der Pensionsversicherung nach diesem Bundesgesetz in Betracht, so tritt für männliche Versicherte, die nach Vollendung des 50. Lebensjahres und für weibliche Versicherte, die nach Vollendung des 45. Lebensjahres aus einem Dienstverhältnis ausscheiden und ein anderes Dienstverhältnis erstmalig mit einer geringeren Entlohnung aufnehmen (Abs. 3), wenn es für sie günstiger ist, die nach Abs. 4 ermittelte Bemessungsgrundlage an die Stelle der Bemessungsgrundlage nach § 113.
+(2) Abs. 1 gilt entsprechend, wenn nach dem Ausscheiden aus einem Dienstverhältnis eine selbständige Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz bzw. nach dem Allgemeinen Sozialversicherungsgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz begründet, mit geringeren Einkünften aufgenommen worden ist, sofern diese selbständige Erwerbstätigkeit nicht schon während des Bestandes des Dienstverhältnisses ausgeübt worden ist.
+(3) Die Aufnahme eines Dienstverhältnisses mit geringerer Entlohnung bzw. die Aufnahme einer selbständigen Erwerbstätigkeit mit geringeren Einkünften ist dann anzunehmen, wenn die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das auf das Jahr der Aufnahme des neuen Dienstverhältnisses bzw. der selbständigen Erwerbstätigkeit folgt, kleiner sind als die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das vor dem Jahr des Ausscheidens aus dem Dienstverhältnis liegt. Die Bestimmungen der §§ 118 Abs. 5 und 118a dieses Bundesgesetzes, 242 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes und 127 Abs. 4 des Gewerblichen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
+(4) Die Bemessungsgrundlage ist unter entsprechender Anwendung des § 113 mit der Maßgabe zu ermitteln, daß als Bemessungszeitpunkt der 1. Jänner des Jahres herangezogen wird, in dem der Versicherte aus dem Dienstverhältnis im Sinne des Abs. 1 ausgeschieden ist.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40006154","since":"1985-01-01"} -->
