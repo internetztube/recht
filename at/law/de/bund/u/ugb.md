@@ -2303,6 +2303,26 @@ die von dem Versicherer übernommene Gefahr (Rückversicherung).
 (2) Die Versicherungssumme kann den Versicherungswert nicht übersteigen.
 (3) Soweit die Versicherungssumme den Versicherungswert übersteigt (Überversicherung), hat die Versicherung keine rechtliche Geltung.
 
+## § 787
+<!-- {"label":"§ 787","id":"NOR12022324","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 787. (1) Ist ein Gegenstand gegen dieselbe Gefahr bei mehreren Versicherern versichert und übersteigen die Versicherungssummen zusammen den Versicherungswert (Doppelversicherung), so sind die Versicherer in der Weise als Gesamtschuldner verpflichtet, daß dem Versicherten jeder Versicherer für den Betrag haftet, dessen Zahlung ihm nach seinem Vertrag obliegt, der Versicherte aber im ganzen nicht mehr als den Betrag des Schadens verlangen kann.
+(2) Die Versicherer sind im Verhältnisse zueinander zu Anteilen nach Maßgabe der Beträge verpflichtet, deren Zahlung ihnen dem Versicherten gegenüber vertragsmäßig obliegt. Findet auf eine der Versicherungen ausländisches Recht Anwendung, so kann der Versicherer, für den das ausländische Recht gilt, gegen den anderen Versicherer einen Anspruch auf Ausgleichung nur geltend machen, wenn er selbst nach dem für ihn maßgebenden Rechte zur Ausgleichung verpflichtet ist.
+(3) Hat der Versicherte eine Doppelversicherung in der Absicht genommen, sich dadurch einen rechtswidrigen Vermögensvorteil zu verschaffen, so ist jeder in dieser Absicht geschlossene Vertrag nichtig; der Versicherer kann die ganze Prämie verlangen, sofern er nicht bei der Schließung des Vertrags von der Nichtigkeit Kenntnis hatte.
+
+## § 788
+<!-- {"label":"§ 788","id":"NOR12022325","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 788. (1) Hat der Versicherungsnehmer den Vertrag, durch den die Doppelversicherung entstanden ist, ohne Kenntnis von der anderen Versicherung geschlossen, so kann er von jedem Versicherer verlangen, daß die Versicherungssumme, unter verhältnismäßiger Minderung der Prämie, auf den Betrag des Anteils herabgesetzt wird, den der Versicherer im Verhältnisse zu dem anderen Versicherer zu tragen hat.
+(2) Die Herabsetzung der Versicherungssumme und der Prämie wirkt von dem Beginne der Versicherung an. Hatte die Gefahr für den einen Versicherer schon zu laufen begonnen, bevor der Vertrag mit dem anderen Versicherer geschlossen wurde, so wird dem ersten Versicherer gegenüber die Herabsetzung erst mit dem Zeitpunkte wirksam, in welchem sie verlangt wird.
+(3) Dem Versicherer steht eine angemessene Ristornogebühr zu.
+(4) Das Recht, die Herabsetzung zu verlangen, erlischt, wenn der Versicherungsnehmer es nicht unverzüglich geltend macht, nachdem er von der Doppelversicherung Kenntnis erlangt hat.
+
+## § 789
+<!-- {"label":"§ 789","id":"NOR12022326","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 789. Wer für ein Interesse gegen dieselbe Gefahr bei mehreren Versicherern Versicherung nimmt, hat jedem Versicherer von der anderen Versicherung unverzüglich Mitteilung zu machen.
+
 ## § 792
 <!-- {"label":"§ 792","id":"NOR12022329","since":"1939-03-01"} -->
 
@@ -2326,6 +2346,17 @@ die von dem Versicherer übernommene Gefahr (Rückversicherung).
 
 § 795. (1) Als Versicherungswert des Schiffes gilt, wenn die Parteien nicht eine andere Grundlage für die Schätzung vereinbaren, der Wert, welchen das Schiff in dem Zeitpunkte hat, in welchem die Gefahr für den Versicherer zu laufen beginnt.
 (2) Diese Vorschrift kommt auch zur Anwendung, wenn der Versicherungswert des Schiffes taxiert ist.
+
+## § 796
+<!-- {"label":"§ 796","id":"NOR12022333","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 796. Die Ausrüstungskosten, die Heuer und die Versicherungskosten können zugleich mit dem Schiffe oder durch Versicherung der Bruttofracht oder besonders versichert werden. Sie gelten nur dann als mit dem Schiffe versichert, wenn es besonders vereinbart ist.
+
+## § 797
+<!-- {"label":"§ 797","id":"NOR12022334","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 797. (1) Die Fracht kann bis zu ihrem Bruttobetrage versichert werden.
+(2) Als Versicherungswert der Fracht gilt der Betrag der in den Frachtverträgen bedungenen Fracht und, wenn eine bestimmte Fracht nicht bedungen ist oder soweit Güter für Rechnung des Reeders verschifft sind, der Betrag der üblichen Fracht (§ 619).
 
 ## § 798
 <!-- {"label":"§ 798","id":"NOR12022335","since":"1939-03-01"} -->
@@ -2385,6 +2416,56 @@ die von dem Versicherer übernommene Gefahr (Rückversicherung).
 § 806. (1) Der Versicherungsnehmer ist sowohl im Falle der Versicherung für eigene Rechnung als im Falle der Versicherung für fremde Rechnung verpflichtet, bei dem Abschlusse des Vertrags dem Versicherer alle ihm bekannten Umstände anzuzeigen, die wegen ihrer Erheblichkeit für die Beurteilung der von dem Versicherer zu tragenden Gefahr geeignet sind, auf den Entschluß des letzteren, sich auf den Vertrag überhaupt oder unter denselben Bestimmungen einzulassen, Einfluß zu üben.
 (2) Wenn der Vertrag für den Versicherungsnehmer durch einen Vertreter abgeschlossen wird, so sind auch die dem Vertreter bekannten Umstände anzuzeigen.
 
+## § 807
+<!-- {"label":"§ 807","id":"NOR12022344","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 807. (1) Im Falle der Versicherung für fremde Rechnung müssen dem Versicherer bei dem Abschlusse des Vertrags auch diejenigen Umstände angezeigt werden, welche dem Versicherten selbst oder einem Zwischenbeauftragten bekannt sind.
+(2) Die Kenntnis des Versicherten oder eines Zwischenbeauftragten kommt jedoch nicht in Betracht, wenn ihnen der Umstand so spät bekannt wird, daß sie den Versicherungsnehmer ohne Anwendung außergewöhnlicher Maßregeln vor dem Abschlusse des Vertrags nicht mehr davon benachrichtigen können.
+(3) Die Kenntnis des Versicherten kommt auch dann nicht in Betracht, wenn die Versicherung ohne seinen Auftrag und ohne sein Wissen genommen und der Mangel des Auftrags bei dem Abschlusse des Vertrags dem Versicherer angezeigt worden ist.
+
+## § 808
+<!-- {"label":"§ 808","id":"NOR12022345","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 808. (1) Der Versicherer kann von dem Vertrage zurücktreten, wenn den Vorschriften der §§ 806, 807 zuwider die Anzeige eines erheblichen Umstandes unterblieben ist. Das gleiche gilt, wenn die Anzeige eines erheblichen Umstandes deshalb unterblieben ist, weil sich der Versicherungsnehmer oder ein Beteiligter, dessen Kenntnis nach § 806, Abs. 2, oder nach § 807 erheblich ist, der Kenntnis des Umstandes arglistig entzogen hat.
+(2) Der Rücktritt ist ausgeschlossen, wenn der Versicherer den nicht angezeigten Umstand kannte oder wenn die Anzeige ohne Verschulden unterblieben ist.
+
+## § 809
+<!-- {"label":"§ 809","id":"NOR12022346","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 809. (1) Der Versicherer kann von dem Vertrag auch dann zurücktreten, wenn über einen erheblichen Umstand eine unrichtige Anzeige gemacht worden ist.
+(2) Der Rücktritt ist ausgeschlossen, wenn die Unrichtigkeit dem Versicherer bekannt war oder die Anzeige ohne Verschulden unrichtig gemacht worden ist.
+
+## § 810
+<!-- {"label":"§ 810","id":"NOR12022347","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 810. Liegen die Voraussetzungen, unter denen der Versicherer zum Rücktritte berechtigt ist, in Ansehung eines Teiles der Gegenstände vor, auf welche sich die Versicherung bezieht, so steht dem Versicherer das Recht des Rücktritts für den übrigen Teil nur zu, wenn anzunehmen ist, daß für diesen allein der Versicherer den Vertrag unter den gleichen Bestimmungen nicht geschlossen haben würde.
+
+## § 811
+<!-- {"label":"§ 811","id":"NOR12022348","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 811. (1) Der Rücktritt kann nur innerhalb einer Woche erfolgen. Die Frist beginnt mit dem Zeitpunkt, in welchem der Versicherer von der Verletzung der Anzeigepflicht Kenntnis erlangt.
+(2) Der Rücktritt erfolgt durch Erklärung gegenüber dem Versicherungsnehmer. Tritt der Versicherer zurück, so gebührt ihm gleichwohl die ganze Prämie; die empfangene Entschädigungssumme ist zurückzugewähren und von der Zeit des Empfanges an zu verzinsen.
+(3) Tritt der Versicherer zurück, nachdem ein Unfall, für den der Versicherer haftet, eingetreten ist, so bleibt die Verpflichtung des Versicherers zur Zahlung der Entschädigung bestehen, wenn der Umstand, in Ansehung dessen die Anzeigepflicht verletzt ist, keinen Einfluß auf den Eintritt des Versicherungsfalls und auf den Umfang der Leistung des Versicherers gehabt hat.
+
+## § 811a
+<!-- {"label":"§ 811a","id":"NOR12021421","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 811a. (1) Ist die Anzeigepflicht versetzt (Anm.: richtig: verletzt) worden, das Rücktrittsrecht des Versicherers aber ausgeschlossen, weil dem anderen Teile ein Verschulden nicht zur Last fällt, so kann der Versicherer, falls mit Rücksicht auf die höhere Gefahr eine höhere Prämie angemessen ist, die höhere Prämie verlangen. Das gleiche gilt, wenn bei der Schließung des Vertrags ein für die Übernahme der Gefahr erheblicher Umstand dem Versicherer nicht angezeigt worden ist, weil er dem anderen Teile nicht bekannt war.
+(2) Der Anspruch auf die höhere Prämie erlischt, wenn er nicht innerhalb einer Woche von dem Zeitpunkt an geltend gemacht wird, in welchem der Versicherer von der Verletzung der Anzeigepflicht oder von dem nicht angezeigten Umstande Kenntnis erlangt.
+
+## § 811b
+<!-- {"label":"§ 811b","id":"NOR12021422","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 811b. Das Recht des Versicherers, den Vertrag wegen arglistiger Täuschung anzufechten, bleibt unberührt.
+
+## § 812
+<!-- {"label":"§ 812","id":"NOR12022349","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+**Dritter Titel.**
+**Verpflichtungen des Versicherten aus dem Versicherungsvertrage.**
+§ 812. (1) Die Prämie ist, sofern nicht ein anderes vereinbart ist, sofort nach dem Abschlusse des Vertrags und, wenn eine Police verlangt wird, gegen Auslieferung der Police zu zahlen.
+(2) Zur Zahlung der Prämie ist der Versicherungsnehmer verpflichtet.
+
 ## § 813
 <!-- {"label":"§ 813","id":"NOR12022350","since":"1939-03-01"} -->
 
@@ -2443,6 +2524,21 @@ die von dem Versicherer übernommene Gefahr (Rückversicherung).
 - 6. die Gefahr der Unredlichkeit oder des Verschuldens einer Person der Schiffsbesatzung, sofern daraus für den versicherten Gegenstand ein Schaden entsteht;
 - 7. die Gefahr des Zusammenstoßes von Schiffen, und zwar ohne Unterschied, ob der Versicherte infolge des Zusammenstoßes unmittelbar oder ob er mittelbar dadurch einen Schaden erleidet, daß er den einem Dritten zugefügten Schaden zu ersetzen hat.
 
+## § 821
+<!-- {"label":"§ 821","id":"NOR12022358","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 821. Dem Versicherer fallen die nachstehend bezeichneten Schäden nicht zur Last:
+- 1. bei der Versicherung von Schiff oder Fracht:
+der Schaden, welcher daraus entsteht, daß das Schiff in einem nicht seetüchtigen Zustand oder nicht gehörig ausgerüstet oder bemannt oder ohne die erforderlichen Papiere (§ 513) in See gesandt ist;
+der Schaden, welcher außer dem Falle des Zusammenstoßes von Schiffen daraus entsteht, daß der Reeder für den durch eine Person der Schiffsbesatzung einem Dritten zugefügten Schaden haften muß (§§ 485, 486);
+- 2. bei einer auf das Schiff sich beziehenden Versicherung:
+der Schaden an Schiff und Zubehör, welcher nur eine Folge der Abnutzung des Schiffes im gewöhnlichen Gebrauch ist;
+der Schaden an Schiff und Zubehör, welcher nur durch Alter,
+Fäulnis oder Wurmfraß verursacht wird;
+- 3. bei einer auf Güter oder Fracht sich beziehenden Versicherung der Schaden, welcher durch die natürliche Beschaffenheit der Güter, namentlich durch inneren Verderb, Schwinden, gewöhnliche Leckage und dergleichen, oder durch mangelhafte Verpackung der Güter entsteht oder an diesen durch Ratten oder Mäuse verursacht wird; wenn jedoch die Reise durch einen Unfall, für den der Versicherer haftet, ungewöhnlich verzögert wird, so hat der Versicherer den unter dieser Nummer bezeichneten Schaden in dem Maße zu ersetzen, in welchem die Verzögerung dessen Ursache ist;
+- 4. der Schaden, welcher von dem Versicherten vorsätzlich oder fahrlässig verursacht wird; der Versicherer hat jedoch den von dem Versicherten durch die fehlerhafte Führung des Schiffes verursachten Schaden zu ersetzen, es sei denn, daß dem Versicherten eine bösliche Handlungsweise zur Last fällt;
+- 5. bei der Versicherung von Gütern oder imaginärem Gewinn der Schaden, welcher von dem Ablader, Empfänger oder Kargadeur in dieser Eigenschaft vorsätzlich oder fahrlässig verursacht wird.
+
 ## § 822
 <!-- {"label":"§ 822","id":"NOR12022359","since":"1939-03-01"} -->
 
@@ -2454,6 +2550,13 @@ die von dem Versicherer übernommene Gefahr (Rückversicherung).
 § 823. (1) Bei der Versicherung des Schiffes für eine Reise beginnt die Gefahr für den Versicherer mit dem Zeitpunkt, in welchem mit der Einnahme der Ladung oder des Ballastes angefangen wird, oder, wenn weder Ladung noch Ballast einzunehmen ist, mit dem Zeitpunkte der Abfahrt des Schiffes. Sie endet mit dem Zeitpunkt, in welchem die Löschung der Ladung oder des Ballastes im Bestimmungshafen beendigt ist.
 (2) Wird die Löschung von dem Versicherten ungebührlich verzögert, so endet die Gefahr mit dem Zeitpunkt, in welchem die Löschung beendigt sein würde, falls ein solcher Verzug nicht stattgefunden hätte.
 (3) Wird vor der Beendigung der Löschung für eine neue Reise Ladung oder Ballast eingenommen, so endet die Gefahr mit dem Zeitpunkt, in welchem mit der Einnahme der Ladung oder des Ballastes begonnen wird.
+
+## § 824
+<!-- {"label":"§ 824","id":"NOR12022361","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 824. (1) Sind Güter, imaginärer Gewinn oder die von verschifften Gütern zu verdienende Provision versichert, so beginnt die Gefahr mit dem Zeitpunkt, in welchem die Güter zum Zwecke der Einladung in das Schiff oder in die Leichterfahrzeuge vom Lande scheiden; sie endet mit dem Zeitpunkt, in welchem die Güter im Bestimmungshafen wieder an das Land gelangen.
+(2) Wird die Löschung von dem Versicherten oder bei der Versicherung von Gütern oder imaginärem Gewinne von dem Versicherten oder von einer der im § 821, Nr. 5, bezeichneten Personen ungebührlich verzögert, so endet die Gefahr mit dem Zeitpunkte, in welchem die Löschung beendigt sein würde, falls ein solcher Verzug nicht stattgefunden hätte.
+(3) Bei der Einladung und Ausladung trägt der Versicherer die Gefahr der ortsgebräuchlichen Benutzung von Leichterfahrzeugen.
 
 ## § 825
 <!-- {"label":"§ 825","id":"NOR12022362","since":"1939-03-01"} -->
@@ -2483,6 +2586,12 @@ die von dem Versicherer übernommene Gefahr (Rückversicherung).
 <!-- {"label":"§ 829","id":"NOR12022366","since":"1939-03-01"} -->
 
 § 829. Die Vorschriften der §§ 827, 828 gelten nur unbeschadet der Vorschriften der §§ 814, 816.
+
+## § 830
+<!-- {"label":"§ 830","id":"NOR12022367","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 830. (1) Ist die Dauer der Versicherung nach Tagen, Wochen, Monaten oder nach einem mehrere Monate umfassenden Zeitraum bestimmt, so beginnt die Versicherung am Mittage des Tages, an welchem der Vertrag geschlossen wird. Sie endigt am Mittage des letzten Tages der Frist.
+(2) Bei der Berechnung der Zeit ist der Ort, wo sich das Schiff befindet, maßgebend.
 
 ## § 831
 <!-- {"label":"§ 831","id":"NOR12022368","since":"1939-03-01"} -->
@@ -2807,6 +2916,11 @@ für die nachstehenden Folgen eines solchen Aufenthalts: Verderb und Verminderun
 - 3. den Unfall, auf den der Anspruch gestützt wird;
 - 4. den Schaden und dessen Umfang.
 
+## § 883
+<!-- {"label":"§ 883","id":"NOR12022420","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 883. Bei der Versicherung für fremde Rechnung hat sich außerdem der Versicherte darüber auszuweisen, daß er dem Versicherungsnehmer zum Abschlusse des Vertrags Auftrag erteilt hat. Ist die Versicherung ohne Auftrag geschlossen, so muß der Versicherte die Umstände dartun, aus welchen hervorgeht, daß die Versicherung in seinem Interesse genommen ist.
+
 ## § 884
 <!-- {"label":"§ 884","id":"NOR12022421","since":"1939-03-01"} -->
 
@@ -2825,6 +2939,19 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 § 885. (1) Eine Vereinbarung, durch die der Versicherte von dem Nachweise der im § 882 erwähnten Umstände oder eines Teiles dieser Umstände befreit wird, ist gültig, jedoch unbeschadet des Rechtes des Versicherers, das Gegenteil zu beweisen.
 (2) Die bei der Versicherung von Gütern getroffene Vereinbarung, daß das Konnossement nicht vorzulegen ist, befreit nur von dem Nachweise der Verladung.
 
+## § 886
+<!-- {"label":"§ 886","id":"NOR12022423","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 886. (1) Bei der Versicherung für fremde Rechnung stehen die Rechte aus dem Versicherungsvertrage dem Versicherten zu. Die Aushändigung einer Police kann jedoch nur der Versicherungsnehmer verlangen.
+(2) Der Versicherte kann ohne Zustimmung des Versicherungsnehmers über seine Rechte nur verfügen und diese Rechte nur gerichtlich geltend machen, wenn er im Besitze einer Police ist.
+
+## § 887
+<!-- {"label":"§ 887","id":"NOR12022424","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 887. (1) Der Versicherungsnehmer kann über die Rechte, welche dem Versicherten aus dem Versicherungsvertrage zustehen, im eigenen Namen verfügen.
+(2) Ist eine Police ausgestellt, so ist der Versicherungsnehmer ohne Zustimmung des Versicherten zur Annahme der Zahlung sowie zur Übertragung der Rechte des Versicherten nur befugt, wenn er im Besitze der Police ist.
+(3) Der Versicherer ist zur Zahlung an den Versicherungsnehmer nur verpflichtet, wenn dieser ihm gegenüber nachweist, daß der Versicherte seine Zustimmung zu der Versicherung erteilt hat.
+
 ## § 888
 <!-- {"label":"§ 888","id":"NOR12022425","since":"1939-03-01"} -->
 
@@ -2835,6 +2962,11 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 
 §889. (1) Der Versicherer macht sich dem Versicherungsnehmer verantwortlich, wenn er, während sich dieser noch im Besitze der Police befindet, durch Zahlungen, die er dem Versicherten oder den Gläubigern oder der Konkursmasse des Versicherten leistet, oder durch Verträge, die er mit ihnen schließt, das im §888 bezeichnete Recht des Versicherungsnehmers beeinträchtigt.
 (2) Inwiefern sich der Versicherer einem Dritten, welchem Rechte aus der Police eingeräumt sind, dadurch verantwortlich macht, daß er über diese Rechte Verträge schließt oder Versicherungsgelder zahlt, ohne sich die Police zurückgeben zu lassen oder sie mit der erforderlichen Bemerkung zu versehen, bestimmt sich nach den Vorschriften des bürgerlichen Rechtes.
+
+## § 890
+<!-- {"label":"§ 890","id":"NOR12022427","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 890. Der Versicherer kann gegen die Entschädigungsforderung eine Forderung, die ihm gegen den Versicherungsnehmer zusteht, insoweit aufrechnen, als sie auf der für den Versicherten genommenen Versicherung beruht.
 
 ## § 891
 <!-- {"label":"§ 891","id":"NOR12022428","since":"1939-03-01"} -->
@@ -2861,6 +2993,11 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 § 894. (1) Wird die Unternehmung, auf welche sich die Versicherung bezieht, ganz oder zu einem Teile von dem Versicherten aufgegeben oder wird ohne sein Zutun die ganze versicherte Sache oder ein Teil dieser Sache der von dem Versicherer übernommenen Gefahr nicht ausgesetzt, so kann die Prämie ganz oder zu dem verhältnismäßigen Teile bis auf eine dem Versicherer gebührende Vergütung zurückgefordert oder einbehalten werden (Ristorno).
 (2) Die Vergütung (Ristornogebühr) besteht, sofern nicht ein anderer Betrag vereinbart oder am Orte der Versicherung üblich ist, in einem halben Prozente der ganzen oder des entsprechenden Teiles der Versicherungssumme, wenn aber die Prämie nicht ein Prozent der Versicherungssumme erreicht, in der Hälfte der ganzen oder des verhältnismäßigen Teiles der Prämie.
 
+## § 895
+<!-- {"label":"§ 895","id":"NOR12022432","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 895. Ist die Versicherung wegen Mangels des versicherten Interesses (§ 778) oder wegen Überversicherung (§ 786) unwirksam und hat sich der Versicherungsnehmer bei dem Abschlusse des Vertrags und im Falle der Versicherung für fremde Rechnung auch der Versicherte bei der Erteilung des Auftrags in gutem Glauben befunden, so kann die Prämie gleichfalls bis auf die im § 894 bezeichnete Ristornogebühr zurückgefordert oder einbehalten werden.
+
 ## § 896
 <!-- {"label":"§ 896","id":"NOR12022433","since":"1939-03-01"} -->
 
@@ -2870,6 +3007,20 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 <!-- {"label":"§ 897","id":"NOR12022434","since":"1939-03-01"} -->
 
 § 897. Ein Ristorno findet nicht statt, wenn die Gefahr für den Versicherer bereits zu laufen begonnen hat.
+
+## § 898
+<!-- {"label":"§ 898","id":"NOR12022435","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 898. Wenn der Versicherer zahlungsunfähig geworden ist, so ist der Versicherte befugt, nach seiner Wahl entweder von dem Vertrage zurückzutreten und die ganze Prämie zurückzufordern oder einzubehalten oder auf Kosten des Versicherers eine neue Versicherung zu nehmen. Dieses Recht steht ihm jedoch nicht zu, wenn ihm wegen der Erfüllung der Verpflichtungen des Versicherers genügende Sicherheit bestellt wird, bevor er von dem Vertrage zurückgetreten ist oder die neue Versicherung genommen hat.
+
+## § 899
+<!-- {"label":"§ 899","id":"NOR12022436","since":"1939-03-01","amended_by":"dRGBl. I S 307/1908"} -->
+
+§ 899. (1) Wird die versicherte Sache von dem Versicherten veräußert, so tritt an Stelle des Veräußerers der Erwerber in die sich während der Dauer seines Eigentums aus dem Versicherungsverhältnis ergebenden Rechte und Pflichten des Versicherten ein. Für die Prämie haften der Veräußerer und der Erwerber als Gesamtschuldner.
+(2) Der Versicherer hat in Ansehung der durch das Versicherungsverhältnis gegen ihn begründeten Forderungen die Veräußerung erst dann gegen sich gelten zu lassen, wenn er von ihr Kenntnis erlangt; die Vorschriften der §§ 406 bis 408 des Bürgerlichen Gesetzbuchs finden entsprechende Anwendung.
+(3) Der Versicherer haftet nicht für die Gefahren, welche nicht eingetreten sein würden, wenn die Veräußerung unterblieben wäre.
+(4) Der Erwerber ist berechtigt, das Versicherungsverhältnis ohne Einhaltung einer Kündigungsfrist zu kündigen. Das Kündigungsrecht erlischt, wenn es nicht innerhalb eines Monats nach dem Erwerb ausgeübt wird; hatte der Erwerber von der Versicherung keine Kenntnis, so bleibt das Kündigungsrecht bis zum Ablauf eines Monats von dem Zeitpunkt an bestehen, in welchem der Erwerber von der Versicherung Kenntnis erlangt. Kündigt der Erwerber, so haftet er für die Prämie nicht.
+(5) Bei einer Zwangsversteigerung der versicherten Sache finden die Vorschriften der Abs. 1 bis 4 entsprechende Anwendung.
 
 ## § 900
 <!-- {"label":"§ 900","id":"NOR12022437","since":"1939-03-01"} -->
