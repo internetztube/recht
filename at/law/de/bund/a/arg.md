@@ -381,10 +381,10 @@ bestimmten Dienstleistungsbetrieben
 (4) Anzeigen gemäß §10 Abs.2, §11 Abs.2 und 4 und §12 Abs.3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40042432","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40051230","since":"2004-04-28","amended_by":"BGBl. I Nr. 30/2004"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22d ,24 und 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
+§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22d, 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
 (1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
 (2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
@@ -455,7 +455,7 @@ Strafbestimmungen
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40042434","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
+<!-- {"label":"§ 33","id":"NOR40051232","since":"2004-04-28","amended_by":"BGBl. I Nr. 30/2004"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -467,6 +467,7 @@ Inkrafttreten
 (1f) § 21 Abs. 1, 3 und 4 und § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (1g) § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (1h) Die §§ 13, 13a, 18 Abs. 1, 19 Abs. 1 lit. f, 22 Abs. 1, 22d, 23, 24, 27 Abs. 1 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2003 treten gleichzeitig mit dem Öffnungszeitengesetz 2003 in Kraft.
+(1i) § 1 Abs. 2 Z 2, 3 und 6 lit. e, § 19 Abs. 1, § 25a sowie § 32b in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2004 treten mit 1. Mai 2004 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
