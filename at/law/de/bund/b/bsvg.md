@@ -4380,7 +4380,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40050100","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 284","id":"NOR40061350","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 142/2002 (26. Novelle)**
 § 284. (1) Es treten in Kraft:
@@ -4699,6 +4699,14 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
   - – 1. Jänner 1957 bis 31. Dezember 1957 57. Lebensjahr;
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
   - – 1. Jänner 1959 bis 31. Dezember 1959 59. Lebensjahr.
+
+## § 297
+<!-- {"label":"§ 297","id":"NOR40061342","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+
+**Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 156/2004**
+§ 297. (1) § 87 Abs. 2a, 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 24 Abs. 1 sowie 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
+(3) § 86 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
