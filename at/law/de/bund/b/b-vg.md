@@ -1670,11 +1670,11 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017383","since":"1998-07-22","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017368","since":"1999-01-09","amended_by":"BGBl. I Nr. 8/1999"} -->
 
-Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
+Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
-(3) Art.102 Abs.5 zweiter Satz sowie die Abs.6 und 7 treten mit Ablauf des 30.April 1993 außer Kraft.
+(3) Art.102 Abs.5 zweiter Satz sowie die Abs.6 und 7 treten mit Ablauf des 30.April 1993 außer Kraft. Die Wortfolge „ , ausgenommen die örtliche Sicherheitspolizei,“ im Art.102 Abs.2 tritt mit Ablauf des 30.April 1993 außer Kraft.
 (4) Die Art.26, Art.41 Abs.2, Art.49b Abs.3, Art.56 Abs.2 bis 4, Art.95 Abs.1 bis 3, Art.96 Abs.3, ferner die Neubezeichnung des Abs.1 im Art.56 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.470/1992 treten mit 1.Mai 1993 in Kraft.
 (5) Art.54 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.868/1992 tritt mit 1.Jänner 1993 in Kraft.
 (6) Die nachstehend angeführten Bestimmungen treten in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.508/1993 wie folgt in Kraft:
@@ -1693,6 +1693,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 4. Art.122 Abs.1 und Art.127b treten mit 1.Jänner 1997 in Kraft. Sie gelten für dem 31.Dezember 1994 nachfolgende Gebarungsvorgänge.
 - 5. Solange die Vertreter Österreichs im Europäischen Parlament nicht auf Grund einer allgemeinen Wahl gewählt sind, werden sie vom Nationalrat aus dem Kreis der Mitglieder der Bundesversammlung entsendet. Diese Entsendung erfolgt auf Grund von Vorschlägen der im Nationalrat vertretenen Parteien nach Maßgabe ihrer Stärke gemäß dem Grundsatz der Verhältniswahl. Für die Dauer der Entsendung können Mitglieder des Nationalrates und des Bundesrates gleichzeitig Mitglieder des Europäischen Parlamentes sein. Im übrigen gilt Art.23b Abs.1 und 2 sinngemäß. Wenn ein in das Europäische Parlament entsendetes Mitglied des Nationalrates auf sein Mandat als Mitglied des Nationalrates verzichtet, dann gilt Art.56 Abs.2 und 3.
 - 6. Z 5 tritt mit 22.Dezember 1994 in Kraft.
+(11a) Art.112 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.1013/1994 und Art.103 Abs.3 und Art.151 Abs.6 Z3 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.8/1999 treten mit 1.Jänner 1995 in Kraft.
 (12) Art.59a, Art.59b und Art.95 Abs.4 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.392/1996 treten mit 1.August 1996 in Kraft. Bis zur Erlassung von landesgesetzlichen Vorschriften in Ausführung des Art.59a und des Art.95 Abs.4 gelten die entsprechenden bundesgesetzlichen Vorschriften in den betreffenden Ländern sinngemäß, sofern die Länder nicht bereits Regelungen im Sinne des Art.59a und des Art.95 Abs.4 erlassen haben.
 (13) Art.23e Abs.6 und Art.28 Abs.5 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.437/1996 treten mit 15.September 1996 in Kraft.
 (14) Art.49 und Art.49a Abs.1 und 3 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.659/1996 treten mit 1.Jänner 1997 in Kraft.
@@ -1701,6 +1702,11 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (17) Art.69 Abs.2 und 3, Art.73 Abs.1, Art.73 Abs.3 sowie Art.148d in der Fassung des Bundesverfassungsgesetzes BGBl.I 87/1997 treten mit 1.September 1997, Art.129, Abschnitt B des sechsten Hauptstückes, Art.131 Abs.3 und die neuen Abschnittsbezeichnungen im sechsten Hauptstück treten mit 1.Jänner 1998 in Kraft.
 (18) Art.9a Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.30/1998 tritt mit 1.Jänner 1998 in Kraft.
 (19) Art.23f tritt gleichzeitig mit dem Vertrag von Amsterdam in Kraft. Der Bundeskanzler hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
+(20) Im Art.149 Abs.1 treten außer Kraft:
+- 1. die Anfügung des Verfassungsgesetzes vom 30.November 1945, BGBl. Nr.6/1946, betreffend die Anwendung des Gesetzes zum Schutze der persönlichen Freiheit vom 27.Oktober 1862, R. G. Bl. Nr.87, in dem Verfahren vor dem Volksgericht mit Ablauf des 30.Dezember 1955;
+- 2. die Wortfolge „Gesetz vom 8.Mai 1919, St. G. Bl. Nr.257, über das Staatswappen und das Staatssiegel der Republik Deutschösterreich mit den durch die Artikel2, 5 und 6 des Gesetzes vom 21.Oktober 1919, St. G. Bl. Nr.484, bewirkten Änderungen;“ mit Ablauf des 31.Juli 1981.
+(21) Die Wortfolge „oder durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt“ im Art.144 Abs.3 tritt mit Ablauf des 31.Dezember 1990 außer Kraft.
+(22) Die Art.10 Abs.1 Z14, Art.15 Abs.3 und 4, 18 Abs.5, 21, 37 Abs.2, 51b Abs.6, 52b Abs.1, 60 Abs.2, 78d Abs.2, Art.102 Abs.1, die neue Absatzbezeichnung des Art.102 Abs.6 und die Art.118 Abs.8, 118a und 125 Abs.3 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.8/1999 treten mit 1.Jänner 1999 in Kraft. Art.102 Abs.5 tritt mit Ablauf des 31.Dezember 1998 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
