@@ -155,17 +155,11 @@ language_status: "official"
 (2) Kann nach diesem Recht die Ehe auf Grund der geltend gemachten Tatsachen nicht geschieden werden oder liegt keiner der Anknüpfungspunkte des § 18 vor, so ist die Scheidung nach dem Personalstatut des klagenden Ehegatten im Zeitpunkt der Ehescheidung zu beurteilen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12031307","since":"1979-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40013315","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-B. KINDSCHAFTSRECHT
-Eheliche Abstammung
-§ 21. Die Voraussetzungen der Ehelichkeit eines Kindes und deren Bestreitung sind nach dem Personalstatut zu beurteilen, das die Ehegatten im Zeitpunkt der Geburt des Kindes oder, wenn die Ehe vorher aufgelöst worden ist, im Zeitpunkt der Auflösung gehabt haben. Bei verschiedenem Personalstatut der Ehegatten ist dasjenige Personalstatut maßgebend, das für die Ehelichkeit des Kindes günstiger ist.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR12031308","since":"1979-01-01"} -->
-
-Legitimation
-§ 22. Die Voraussetzungen der Legitimation eines unehelichen Kindes durch nachfolgende Ehe sind nach dem Personalstatut der Eltern zu beurteilen. Bei verschiedenem Personalstatut der Eltern ist dasjenige Personalstatut maßgebend, das für die Legitimation des Kindes günstiger ist.
+**B. KINDSCHAFTSRECHT**
+**Eheliche Abstammung**
+§ 21. Die Voraussetzungen der Ehelichkeit eines Kindes und deren Bestreitung sind nach dem Personalstatut zu beurteilen, das die Ehegatten im Zeitpunkt der Geburt des Kindes oder, wenn die Ehe vorher aufgelöst worden ist, im Zeitpunkt der Auflösung gehabt haben. Bei verschiedenem Personalstatut der Ehegatten ist das Personalstatut des Kindes zum Zeitpunkt der Geburt maßgebend.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12031309","since":"1979-01-01"} -->
