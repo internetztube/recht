@@ -53,11 +53,89 @@ Die Behandlung als Abfall im öffentlichen Interesse kann auch dann geboten sein
 (13) Sicherung im Sinne dieses Bundesgesetzes ist die Überwachung möglicher Emissionen einer Altlast und das Verhindern der Ausbreitung von gesundheits- und umweltgefährdenden Schadstoffen.
 (14) Sanierung im Sinne dieses Bundesgesetzes ist die Beseitigung der Ursache der Gefährdung.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12134708","since":"1990-01-01"} -->
+
+**II. ABSCHNITT**
+**Altlastenbeitrag**
+**Gegenstand des Beitrags**
+§ 3. Dem Altlastenbeitrag unterliegen:
+- 1. das Deponieren (§ 2 Abs. 8) von Abfällen;
+- 2. das Zwischenlagern von Abfällen nach Ablauf eines Jahres;
+- 3. die Ausfuhr (§ 2 Abs. 12) von Abfällen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12134709","since":"1990-01-01"} -->
+
+**Beitragschuldner**
+§ 4. Beitragschuldner ist
+- 1. der Betreiber einer Deponie oder eines Zwischenlagers,
+- 2. derjenige, der Abfälle ausführt.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40261532","since":"1989-07-01"} -->
 
 **Bemessungsgrundlage**
 § 5. Bemessungsgrundlage ist – unbeschadet des § 23 – die Masse des Abfalls entsprechend dem Rohgewicht im Sinne des Taragesetzes, BGBl. Nr. 191/1963, in der jeweils geltenden Fassung.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12134713","since":"1990-01-01"} -->
+
+**Höhe des Beitrags**
+§ 6. Der Beitrag beträgt für
+- 1. gefährliche Abfälle (§ 2 Abs. 6) 200 S und
+- 2. alle übrigen Abfälle 40 S
+je angefangene Tonne.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12134715","since":"1990-01-01"} -->
+
+**Beitragsschuld**
+§ 7. (1) Die Beitragsschuld entsteht im Falle
+- 1. des Deponierens nach Ablauf des Kalendervierteljahres, in dem deponiert (§ 2 Abs. 8) wird,
+- 2. des beitragspflichtigen Zwischenlagerns mit Ablauf des Kalendervierteljahres, das auf die einjährige, nicht beitragspflichtige Frist für die Zwischenlagerung folgt,
+- 3. der Ausfuhr im Zeitpunkt des Beginns der Beförderung oder Versendung in das Ausland oder im Zeitpunkt des Abholens durch einen ausländischen Abnehmer.
+(2) Ein Antrag auf Feststellungsbescheid gemäß § 10 zieht für das Entstehen der Beitragsschuld keine aufschiebende Wirkung nach sich.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12134717","since":"1990-01-01"} -->
+
+**Aufzeichnungspflichten**
+§ 8. Der Beitragschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage getrennt nach § 6 Z 1 und 2 sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Die Aufzeichnungen und die Belege, die für die Beitragserhebung von Bedeutung sind, müssen sieben Jahre aufbewahrt werden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12134719","since":"1990-01-01"} -->
+
+**Erhebung des Beitrags**
+§ 9. (1) Die Erhebung des Beitrags obliegt dem Finanzamt, das für die Einhebung der Umsatzsteuer des Beitragschuldners zuständig ist oder im Fall der Umsatzsteuerpflicht des Beitragschuldners in Betracht käme.
+(2) Der Beitragschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonats eine Anmeldung beim Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
+(3) Ein gemäß § 201 BAO, in der jeweils geltenden Fassung, festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12134720","since":"1990-01-01"} -->
+
+**Feststellungsbescheid**
+§ 10. Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragschuldners oder der Abgabenbehörden des Bundes durch Bescheid festzustellen, ob eine bewegliche Sache Abfall ist oder ob Abfall im Sinne des § 6 Z 1 oder Z 2 vorliegt.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12134721","since":"1990-01-01"} -->
+
+**Zweckbindung**
+§ 11. (1) Der Beitrag ist eine ausschließliche Bundesabgabe.
+(2) Das Beitragsaufkommen ist zu verwenden
+- 1. zur Erfassung, Abschätzung und Bewertung von Altlasten,
+- 2. zur Erstellung eines Verdachtsflächenkatasters, eines Altlastenatlasses und der Prioritätenklassifizierung,
+- 3. zur teilweisen oder gänzlichen Finanzierung der Maßnahmen zur Altlastensicherung und sanierung, einschließlich der erforderlichen Vorleistungen,
+- 4. zur Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind,
+- 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12134722","since":"1990-01-01"} -->
+
+**Überweisung der Altlastenbeiträge**
+§ 12. (1) 90 vH des Aufkommens von Altlastenbeiträgen ist jeweils vierteljährlich in dem auf das Quartalsende folgendem Monat an den Umwelt- und Wasserwirtschaftsfonds zu überweisen.
+(2) Zehn vH des Aufkommens von Altlastenbeiträgen ist an den Bundesminister für Umwelt, Jugend und Familie zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, zu überweisen. Die zur Erfüllung dieser Aufgaben nicht verwendeten Beiträge hat der Bundesminister für Umwelt, Jugend und Familie an den Umwelt- und Wasserwirtschaftsfonds zu überweisen.
+(3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Ländern den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu ersetzen; für Personal- und Amtssachaufwand ist kein Ersatz zu leisten. Dieser Kostenersatz ist jährlich mit fünf vH des Aufkommens an Altlastenbeiträgen begrenzt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12134723","since":"1989-07-01"} -->
@@ -122,6 +200,19 @@ Die Behandlung als Abfall im öffentlichen Interesse kann auch dann geboten sein
 § 19. (1) Soweit durch Maßnahmen zum Aufsuchen, Untersuchen, Sichern und Sanieren von Altlasten Personen, die an der Entstehung einer Altlast nicht mitgewirkt oder der Entstehung nicht zugestimmt oder diese nicht geduldet haben, ein Schaden entsteht, sind diese angemessen zu entschädigen.
 (2) Für die Entschädigung und das Verfahren gelten nach Maßgabe des Abs. 3 die §§ 18 bis 20a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung, sinngemäß.
 (3) Eine Berufung bezüglich der Höhe der im Verwaltungsweg zuerkannten Entschädigung ist unzulässig. Doch steht es dem Entschädigung Beanspruchenden frei, binnen drei Monaten nach Rechtskraft des Bescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich die Liegenschaft befindet.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12134730","since":"1990-01-01"} -->
+
+**V. ABSCHNITT**
+**Schluß- und Übergangsbestimmungen**
+**Meßeinrichtungen**
+§ 20. (1) Wer Abfälle deponiert oder ausführt, hat – unbeschadet des § 23 – sich geeigneter Meßeinrichtungen zur Feststellung der Masse der zu deponierenden oder auszuführenden Abfälle zu bedienen. Über jede durchgeführte Messung ist ein Beleg herzustellen.
+(2) Wer eine Deponie oder ein beitragspflichtiges Zwischenlager betreibt, hat diese oder dieses
+- 1. zu umzäunen und außerhalb der Betriebszeiten gegen unbefugtes Betreten abzusichern,
+- 2. während der Betriebszeiten für die Übernahme des Abfalls durch geschultes Personal zu sorgen,
+- 3. dem für die Erhebung des Beitrages gemäß § 6 zuständigen Finanzamt innerhalb von drei Monaten Name und Anschrift der Deponie sowie die Einstellung oder den Neubeginn des Deponierens (§ 2 Abs. 8) zu melden,
+- 4. dem für die Erhebung des Beitrages gemäß § 6 zuständigen Finanzamt im Falle des beitragspflichtigen Zwischenlagers innerhalb von drei Monaten Name und Anschrift des Zwischenlagers sowie die Einstellung oder den Neubeginn des beitragspflichtigen Zwischenlagerns zu melden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12134731","since":"1989-07-01"} -->
