@@ -72,12 +72,13 @@ Beginn und Enden des Anspruches
 § 7. Soweit in den §§ 1 bis 6 auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12065186","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 9","id":"NOR12067417","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Inkrafttreten
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Juli 1992 in Kraft.
 (2) § 1 Abs. 1 und 2 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 und die Aufhebung des § 8 durch das Bundesgesetz BGBl. Nr. 550/1994 treten mit 1. Jänner 1995 in Kraft.
 (3) § 2 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
+(4) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12063840","since":"1992-07-01"} -->
