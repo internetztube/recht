@@ -567,6 +567,13 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 **Registerstelle**
 § 47. Mit der Führung des nationalen Registers ist eine geeignete Stelle (Registerstelle) zu betrauen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, die Registerstelle und deren Aufgaben per Verordnung festzulegen und einen Vertrag für die inhaltliche Ausgestaltung der Tätigkeit der Registerstelle abzuschließen. Dabei gelten die Bestimmungen gemäß § 11 Abs. 2 bis 6 sinngemäß.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR40043879","since":"2003-08-21"} -->
+
+**Berichte**
+§ 48. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat alle drei Jahre, erstmals 2005, der Bundesregierung über die laufenden und abgeschlossenen Projekte, insbesondere über die erwartete oder erzielte Treibhausgasemissionsreduktion und die vertraglich zugesagten oder erworbenen Emissionsreduktionseinheiten und deren Kosten sowie über allfällige soziale und Umweltauswirkungen der Projekte zu berichten.
+(2) Die Berichte gemäß Abs. 1 sind der Öffentlichkeit via Internet zugänglich zu machen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40043880","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
