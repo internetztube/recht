@@ -1673,7 +1673,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40010110","since":"2000-08-09","amended_by":"BGBl. I Nr. 68/2000"} -->
+<!-- {"label":"Art. 151","id":"NOR40012550","since":"2000-11-25","amended_by":"BGBl. I Nr. 114/2000"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1683,8 +1683,8 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (6) Die nachstehend angeführten Bestimmungen treten in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.508/1993 wie folgt in Kraft:
 - 1. Art.10 Abs.1 Z9, Art.11 Abs.1 Z7 sowie Art.11 Abs.6, 7, 8 und 9 treten mit 1.Juli 1994 in Kraft.
 - 2. Art.28 Abs.5, Art.52 Abs.2, die Bezeichnung des früheren Art.52 Abs.2 und 3 als Abs.3 und 4 sowie Art.52b treten mit 1.Oktober 1993 in Kraft.
-- 3. Art.142 Abs.2 lit.i tritt mit 1.Jänner 2001 in Kraft.
-(7) Art.11 Abs.7 und 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.508/1993 tritt mit Ablauf des 31.Dezember 2000 außer Kraft. Am 31.Dezember 2000 vor dem unabhängigen Umweltsenat anhängige Verfahren sind nach der bis 31.Dezember 2000 für die Zuständigkeit geltenden Rechtslage zu Ende zu führen.
+- 3. (Anm.: aufgehoben durch BGBl.I Nr.114/2000)
+(7) Art.142 Abs.2 lit.i tritt mit 1.Jänner 2005 in Kraft. Art.11 Abs.7 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.508/1993 und Art.11 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.114/2000 treten mit Ablauf des 31.Dezember 2004 außer Kraft. Der unabhängige Umweltsenat bleibt für die zu diesem Zeitpunkt anhängigen Verfahren bis zu deren Beendigung zuständig.
 (7a) Art.102 Abs.2 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.2/1997 tritt mit 1.Jänner 1994 in Kraft. Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.532/1993 tritt zugleich außer Kraft.
 (8) Artikel54 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.268/1994 tritt mit 1.April 1994 in Kraft.
 (9) Art.6 Abs.2 und 3, Art.26 Abs.2, Art.41 Abs.2, Art.49b Abs.3 und Art.117 Abs.2 erster Satz in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.504/1994 treten mit 1.Jänner 1995 in Kraft. In den Rechtsvorschriften des Bundes und der Länder wird mit Wirkung vom 1.Jänner 1996 der Begriff „ordentlicher Wohnsitz“ in allen seinen grammatikalischen Formen durch den Begriff „Hauptwohnsitz“ in der jeweils entsprechenden grammatikalischen Form ersetzt, sofern der Begriff „ordentlicher Wohnsitz“ nicht bis zum Ablauf des 31.Dezember 1995 durch den Begriff „Wohnsitz“ ersetzt wird; vom 1.Jänner 1996 an darf der Begriff „ordentlicher Wohnsitz“ in den Rechtsvorschriften des Bundes und der Länder nicht mehr verwendet werden; solange die Landesgesetze nicht vorsehen, daß sich das Wahlrecht zum Landtag oder zum Gemeinderat nach dem Hauptwohnsitz oder nach dem Wohnsitz bestimmt, richtet es sich nach dem ordentlichen Wohnsitz. Bis zum Vorliegen des Ergebnisses der nächsten Volkszählung nach dem genannten Inkrafttretenszeitpunkt ist für die Verteilung der Zahl der Abgeordneten auf die Wahlkreise (Wahlkörper) und auf die Regionalwahlkreise (Art.26 Abs.2) sowie die Vertretung der Länder im Bundesrat (Art.34) der nach dem Ergebnis der letzten Volkszählung festgestellte ordentliche Wohnsitz dem Hauptwohnsitz gleichzuhalten.
@@ -1712,6 +1712,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (22) Die Art.10 Abs.1 Z14, Art.15 Abs.3 und 4, 18 Abs.5, 21, 37 Abs.2, 51b Abs.6, 52b Abs.1, 60 Abs.2, 78d Abs.2, Art.102 Abs.1, die neue Absatzbezeichnung des Art.102 Abs.6 und die Art.118 Abs.8, 118a und 125 Abs.3 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.8/1999 treten mit 1.Jänner 1999 in Kraft. Art.102 Abs.5 tritt mit Ablauf des 31.Dezember 1998 außer Kraft.
 (23) Die Art.30 Abs.3 erster Satz, 127c, 129c Abs.4, 147 Abs.2 vierter und fünfter Satz und Art.147 Abs.6 erster Satz in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.148/1999 treten mit 1.August 1999 in Kraft.
 (24) Art.8 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.68/2000 tritt mit 1.August 2000 in Kraft.
+(25) Art.11 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.114/2000 tritt mit 1.Dezember 2000 in Kraft. Art.151 Abs.6 Z3 tritt mit Ablauf des 31.November 2000 außer Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
