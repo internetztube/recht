@@ -291,10 +291,17 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 31 mit der Maßgabe anzuwenden, daß bei der im § 31 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 28 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG12006562","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+<!-- {"label":"§ 37","id":"LBG40003985","since":"2004-02-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
-§ 37. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 13a, 15d, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
-(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
+**§ 37**
+(1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 13, 14, 15, 21, 22, 23 Abs. 1, 27, 28, 29, 34, 39 bis 47 und 49 bis 52 LBPG 2002 in der jeweils geltenden Fassung anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Gesetz“ tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach diesem Artikel“.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
+  - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
+  - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8 %.
+- 3. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
+  - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
+  - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"LBG40012502","since":"1988-07-01"} -->
