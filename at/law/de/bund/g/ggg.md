@@ -107,6 +107,13 @@ Bemessungsgrundlage
 Elektronischer Rechtsverkehr
 § 6a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht (§§ 89a bis 89e GOG), so verringern sich die Gerichtsgebühren, die hiefür zu entrichten sind, um 50 S.
 
+## Art. 1 § 6b
+<!-- {"label":"Art. 1 § 6b","id":"NOR12038468","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 6b. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung bei einer Einsicht in die Register, Vormerkungen und Verzeichnisse ist - sofern in den besonderen Bestimmungen sowie in den dem vorliegenden Bundesgesetz angeschlossenen Tarif (samt Anmerkungen) nichts anderes vorgesehen ist - eine Gerichtsgebühr von 0,5 Groschen je dem Einsichtnehmenden übermittelten Zeichen zu entrichten. Wird zu dieser Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist der Bundesminister für Justiz ermächtigt, unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand Art und Zeitpunkt der Entrichtung der Gerichtsgebühr durch Verordnung zu bestimmen; in diesem Fall sind die Gerichtsgebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
+(2) Der Bundesminister für Justiz hat durch Verordnung den im Abs. 1 genannten Betrag neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Mai 1996 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Der neue Betrag ist aus dem im Abs. 1 genannten Betrag im Verhältnis der Veränderung der für Mai 1996 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf den nächsthöheren Zehntelgroschen aufzurunden; der neue Betrag gilt ab dem der Verlautbarung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
+(3) § 31a ist auf die im Abs. 1 angeführten Vorgänge nicht anzuwenden.
+
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12035849","since":"1992-01-01","amended_by":"BGBl. Nr. 694/1991"} -->
 
@@ -244,13 +251,13 @@ b) Im Exekutionsverfahren
 § 20. In den Fällen des § 70 ZPO sowie bei persönlicher Gebührenfreiheit aus anderen Gründen (§ 10) ist der Gegner zur Zahlung der Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Gebühr einzuheben.
 
 ## Art. 1 § 21
-<!-- {"label":"Art. 1 § 21","id":"NOR12033557","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 21","id":"NOR12038470","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 b) Im Exekutionsverfahren
 § 21. (1) Im Exekutionsverfahren ist der Verpflichtete zur Zahlung der Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, auf jeden Fall verpflichtet, soweit nicht der Antrag des betreibenden Gläubigers abgewiesen wird oder soweit nicht nach § 75 EO die Gebühren dem Gläubiger zur Last fallen.
-(2) Ist der betreibende Gläubiger von der Entrichtung der Gerichtsgebühren befreit, so ist in dem Beschluß, mit dem die Exekution auf bewegliche körperliche Sachen bewilligt wird, dem Verpflichteten gleichzeitig auch die Zahlung der in Tarifpost 4 lit. a angeführten Pauschalgebühr aufzutragen; dieser Beschluß ist sofort vollstreckbar. Teilzahlungen des Verpflichteten an den Gerichtsvollzieher sind aber - soweit nicht eine anderslautende Widmung entgegensteht - zunächst auf die Forderung des betreibenden Gläubigers anzurechnen.
+(2) Ist in einem dem Anwendungsbereich der Tarifpost 4 lit. a unterliegenden Exekutionsverfahren der betreibende Gläubiger von der Entrichtung der Gerichtsgebühren befreit, so ist in dem Beschluß, mit dem die Exekution bewilligt wird, dem Verpflichteten gleichzeitig auch die Zahlung der in Tarifpost 4 lit. a angeführten Pauschalgebühr aufzutragen; dieser Beschluß ist sofort vollstreckbar. Die Exekution ist auch zur Hereinbringung der Pauschalgebühr zu führen; die Pauschalgebührenforderung steht im Rang vor der betriebenen Forderung.
 (3) In den Fällen, in denen das Exekutionsverfahren nach § 39 Abs. 1 Z 1 oder 9 EO eingestellt wird, ist der Verpflichtete von den Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, auch dann befreit, wenn keine Entscheidung des Exekutionsgerichtes nach § 75 EO ergangen ist. Bereits entrichtete Gerichtsgebühren sind dem Verpflichteten zurückzuzahlen.
-(4) Die Gerichtsgebühren, die durch das von der Einbringungsstelle beim Oberlandesgericht zur Eintreibung von Gebühren und Kosten geführte Exekutionsverfahren entstehen, gehören zu den Kosten des Exekutionsverfahrens.
+(4) Die Gerichtsgebühren, die durch das von der Einbringungsstelle beim Oberlandesgericht beantragte Exekutionsverfahren entstehen, erhöhen sich um den im § 6 Abs. 1 GEG 1962 angeführten Betrag; sie gehören zu den Kosten des Exekutionsverfahrens.
 
 ## Art. 1 § 22
 <!-- {"label":"Art. 1 § 22","id":"NOR12033558","since":"1985-01-01"} -->
@@ -337,6 +344,12 @@ Ermittlung der Entschädigung in Enteignungsfällen und der
 freiwilligen gerichtlichen Feilbietung
 § 29. Die Gebühr für die freiwillige gerichtliche Schätzung und die Ermittlung der Entschädigung in Enteignungsfällen ist vom ermittelten Schätzwert (Entschädigungsbetrag) ohne Abzug der mit der Schätzung oder Ermittlung der Entschädigung verbundenen Kosten zu bemessen; als freiwillige gerichtliche Schätzungen sind solche Schätzungen nicht anzusehen, die im Verfahren außer Streitsachen angeordnet werden, um dem Gericht die zur Durchführung des Verfahrens erforderlichen Wertgrundlagen zu verschaffen, ebenso nicht Schätzungen, die zum Zwecke der Gebührenbemessung vorgenommen wurden. Die Gebühr für freiwillige gerichtliche Feilbietungen ist von dem Feilbietungserlös ohne Abzug der Feilbietungskosten zu bemessen und sofort vom Erlös abzuziehen.
 
+## Art. 1 § 29a
+<!-- {"label":"Art. 1 § 29a","id":"NOR12038471","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+VIII. Abschriftgebühr im Strafverfahren
+§ 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 45 Abs. 2 und § 45a StPO bleiben unberührt.
+
 ## Art. 1 § 30
 <!-- {"label":"Art. 1 § 30","id":"NOR12037800","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
 
@@ -369,7 +382,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12038194","since":"1995-10-01","amended_by":"BGBl. Nr. 600/1995"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12038472","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -532,7 +545,7 @@ I a) für das Konkursverfahren I
 I 1. im Falle der Beendigung des I
 I Konkurses durch Verteilung I
 I (§ 139 KO) oder durch Zwangs- I
-I ausgleich (§ 157 KO), I 1 vH der Belohnung des
+I ausgleich (§ 157 KO), I 5 vH der Belohnung des
 I I Masseverwalters,
 I I mindestens jedoch
 I I 3 310 S
@@ -541,13 +554,13 @@ I Konkurses wegen mangelnder I
 I Mehrheit von Konkursgläubi- I
 I gern oder mit Einverständnis I
 I der Gläubiger (§§ 166 Abs. 1 I
-I und 167 KO); I 1 vH der Belohnung des
+I und 167 KO); I 5 vH der Belohnung des
 I I Masseverwalters,
 I I mindestens jedoch
 I I 3 310 S
 I b) für das Ausgleichsverfahren im I
 I Falle der gerichtlichen Bestäti- I
-I gung des Ausgleiches (§ 49 AO) I 1 vH der Belohnung des
+I gung des Ausgleiches (§ 49 AO) I 5 vH der Belohnung des
 I I Ausgleichsverwalters,
 I I mindestens jedoch
 I I 3 310 S
@@ -681,7 +694,7 @@ Forderung
   - a) Eintragungen von anderen als in Tarifpost 9 lit. b angeführten Rechten;
   - b) Eintragungen der Anmerkung der Rangordnung der beabsichtigten Verpfändung nach § 53 Abs. 1 letzter Satz GBG 1955;
   - c) Abschreibungen oder Zuschreibungen ohne Änderung des Eigentumsrechtes;
-  - d) Eintragungen von Pfandrechten, die der im Grundbuch eingetragene Eigentümer bei der gänzlichen oder teilweisen Übertragung seines Rechtes sich vorbehält oder ausbedingt, sofern dieser Antrag gleichzeitig mit dem Antrag auf Bewilligung der Eintragung des Eigentumsrechtes oder des Baurechtes gestellt wird. Dies gilt auch, wenn bei einer Verlassenschaftsabhandlung Nachlaßgrundstücke auf einzelne Miterben übertragen und zur Sicherstellung der anderen Miterben Pfandrechte auf den übertragenen Nachlaßgrundstücken eingetragen werden; die Eintragungsgebühr ist jedoch zu entrichten, soweit die Pfandrechte auch auf andere dem Übernehmer gehörige Grundstücke eingetragen werden;
+  - d) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
   - e) die Eintragung einer Ersatzhypothek nach § 222 EO.
 Zu c und d:
 - 13. (Anm.: aufgehoben durch BGBl. Nr. 694/1991)
@@ -768,7 +781,11 @@ I der Firma oder des Namens I I
 I sowie jeder I I
 I Personenwechsel bei den I I
 I Vertretungsberechtigten I I
-I oder Inhabern: I I
+I oder Inhabern oder I I
+I sonstige I I
+I gebührenrechtlich I I
+I nicht besonders geregelte I I
+I Eintragungen: I I
 I 1. bei Einzelkaufleuten, I I 370 S
 I 2. bei offenen I I 640 S
 I Handelsgesellschaften, I I
@@ -813,7 +830,11 @@ I Genossenschaftsvertrages I I
 I (Statuts), der Firma oder I I
 I jeder Personenwechsel bei I I
 I den I I
-I Vertretungsberechtigten, I I
+I Vertretungsberechtigten I I
+I oder sonstige I I
+I gebührenrechtlich I I
+I nicht besonders geregelte I I
+I Eintragungen, I I
 I h) Verschmelzungen von Ge- I I 2 760 S
 I nossenschaften. I I
 I I I
@@ -831,18 +852,19 @@ I die einer Partei auf ihr I I
 I Verlangen erteilt werden. I I
 I I I
 Anmerkungen
-  - 1. Neben den Pauschalgebühren nach Tarifpost 10 sind in Firmenbuch- und Schiffsregistersachen keine weiteren Gerichtsgebühren zu entrichten; fallen Einschaltungskosten für Veröffentlichungen im Inland an, so ist hiefür jedoch eine zusätzliche Pauschalgebühr von 2 500 S zu entrichten. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
-  - 2. Wird in einer Eingabe gleichzeitig die Eintragung im Firmenbuch
+  - 1. Neben den Pauschalgebühren nach Tarifpost 10 sind in Firmenbuch- und Schiffsregistersachen keine weiteren Gerichtsgebühren zu entrichten; fallen Einschaltungskosten für Veröffentlichungen im Inland an, so ist hiefür jedoch eine zusätzliche Pauschalgebühr von 3 000 S zu entrichten. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
+- 1a. Wird ein Antrag auf Eintragung in das Firmenbuch oder das Schiffsregister rechtskräftig abgewiesen, so ist hiefür eine Pauschalgebühr in der Höhe von einem Viertel der Pauschalgebühr zu entrichten, die im Fall der Bewilligung des Antrags zu bezahlen gewesen wäre.
+- 2. Wird in einer Eingabe gleichzeitig die Eintragung im Firmenbuch
 oder im Schiffsregister verschiedener Gerichte begehrt, so ist die Pauschalgebühr nur einmal zu entrichten.
-  - 3. Der Gebührenpflicht nach Tarifpost 10 I lit. b unterliegt die Eintragung von Zweigniederlassungen, deren Hauptniederlassung sich im In- oder Ausland befindet.
+- 3. Der Gebührenpflicht nach Tarifpost 10 I lit. b unterliegt die Eintragung von Zweigniederlassungen, deren Hauptniederlassung sich im In- oder Ausland befindet.
 - 3a. Die Eintragung der Erhöhung des Stamm(Grund)kapitals einer Zweigniederlassung einer ausländischen Kapitalgesellschaft unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. d Z 3.
 - 3b. Bei Eintragungen, die sich auf Anmeldungen über Änderungen
-beziehen, die nicht der beglaubigten Form bedürfen (§ 11 FBG), ermäßigt sich die Gebühr (einschließlich der zusätzlichen Pauschalgebühr nach Anmerkung 1) auf die Hälfte.
+beziehen, die nicht der beglaubigten Form bedürfen (§ 11 FBG), ermäßigt sich die in der Tarifpost 10 I lit. d angeführte Gebühr auf die Hälfte.
 - 4. In der Pauschalgebühr für die Eintragung einer Gesellschaft,
 einer Privatstiftung, einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV) oder einer Genossenschaft ist auch die Gebühr für die gleichzeitige Eintragung aller vertretungsberechtigten Personen enthalten. Spätere Eintragungen unterliegen dagegen der Pauschalgebühr nach Tarifpost 10 I lit. d oder g.
 - 5. Bei gleichzeitiger Eintragung oder Löschung von mehreren
 Mitgliedern des Vorstandes oder von Geschäftsführern oder von persönlich haftenden Gesellschaftern oder von Liquidatoren (Abwicklern) oder von Geschäftsleitern oder von Prokuristen oder von mehreren Mitgliedern des Stiftungsvorstands ist die Gebühr nach Tarifpost 10 I lit. d oder g nur einmal zu entrichten.
-- 6. Formwechselnde Umwandlungen bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung (§§ 239 bis 244, 245 bis 253 AktG 1965), Umwandlungen nach dem Umwandlungsgesetz 1954, BGBl. Nr. 187/1954, und Umwandlungen nach Art. III § 10 der GmbHNov. 1980, BGBl. Nr. 320/1980, unterliegen der Pauschalgebühr nach Tarifpost 10 I lit. e.
+- 6. Formwechselnde Umwandlungen bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung, sonstige Umwandlungen von Handelsgesellschaften sowie Spaltungen von Kapitalgesellschaften unterliegen der Pauschalgebühr nach Tarifpost 10 I lit. e. Wird zugleich mit einer der vorgenannten Eintragungen oder mit der Eintragung einer Verschmelzung auch eine Kapitalerhöhung oder eine neue Kapitalgesellschaft eingetragen, so ist neben der Gebühr nach Tarifpost 10 I lit. c bzw. lit. a keine Gebühr nach Tarifpost 10 I lit. e zu entrichten.
 - 7. Anmerkung 7 zur Tarifpost 9 gilt sinngemäß, wenn Pfandrechte für
 dieselbe Forderung an mehreren Schiffen erworben werden.
 - 8. Für Ausdrucke aus dem Firmenbuch (Firmenbuchauszüge), die im Wege der automationsunterstützten Datenverarbeitung hergestellt werden, betragen die Gerichtsgebühren 110 S für je zwölf angefangene Seiten im Format A4. Für die Gebührenbemessung ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich. Die Gebühren für Abfragen nach den §§ 33 ff. FBG bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
@@ -1092,10 +1114,9 @@ anzusehen.
   - 4. Für gerichtlich beglaubigte oder nicht beglaubigte Abschriften,
 die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
   - 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die hiezu erforderlichen Gerichtskostenmarken beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
-  - 6. Abschriften (Duplikate, Abschriften aus der Urkundensammlung
+  - 6. Für unbeglaubigte Aktenabschriften oder -ablichtungen ist eine Gebühr in der Höhe von einem Viertel des in der Tarifpost 15 lit. a angeführten Betrages zu entrichten. Die Gebühr ist durch Verwendung von Gerichtskostenmarken oder - abweichend von der Regelung des § 4 Abs. 6 - unmittelbar bei Gericht zu entrichten.
+  - 7. Abschriften (Duplikate, Abschriften aus der Urkundensammlung
 und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten) und Amtsbestätigungen (Zeugnisse) werden erst ausgefertigt, wenn die Gebühr hiefür beigebracht wird.
-  - 7. Unbeglaubigte Aktenablichtungen sind gebührenfrei; § 89i GOG
-ist anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160273","since":"1992-01-01"} -->
@@ -1123,7 +1144,7 @@ Dieses Bundesgesetz tritt mit dem 1. Jänner 1992 in Kraft. Es ist auf alle Schr
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12033572","since":"1985-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12038473","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 ARTIKEL VI
 Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
@@ -1142,6 +1163,9 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 - 13. Dieses Bundesgesetz ist auch auf Verfahren über Nichtigkeits- und Wiederaufnahmsklagen anzuwenden, in denen diese Klage nach dem 31. Dezember 1984 bei Gericht eingelangt ist; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchzuführende Verfahren in der Hauptsache sind in diesen Fällen keine weiteren Gebühren zu entrichten.
 - 14. Auf Anträge auf Eintragung in die öffentlichen Register ist dieses Bundesgesetz anzuwenden, wenn der Antrag nach dem 31. Dezember 1984 bei Gericht eingelangt ist.
 - 15. Für Abschriften (Duplikate, Abschriften aus der Urkundensammlung oder aus den Registerakten) und Amtsbestätigungen (Zeugnisse), Grundbuchs- und Registerauszüge, die einer Partei ausgestellt werden, sind die Vorschriften dieses Bundesgesetzes nur dann anzuwenden, wenn der Antragsteller die Ausstellung der Urkunde nach dem Inkrafttreten dieses Bundesgesetzes verlangt hat.
+- 15a. § 31a ist für den in der Anmerkung 1 zur Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 genannten Betrag mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühr die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 ist.
+- 15b. Die im § 6b Abs. 1 vorgesehene Durchführungsverordnung kann bereits vor dem Inkrafttreten dieser Gesetzesbestimmung erlassen werden; sie darf jedoch nicht vor dem 1. Mai 1996 in Kraft treten.
+- 15c. § 6b, § 21 Abs. 2 und 4, § 29a, die Tarifpost 6 lit. a und b, die Aufhebung der Anmerkung 12 lit. d zur Tarifpost 9, die Tarifpost 10 Z I lit. d und g, die Anmerkungen 1, 1a, 3b und 6 zur Tarifpost 10 sowie die Anmerkungen 6 und 7 zur Tarifpost 15 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996, § 19a tritt mit 1. Jänner 1997 in Kraft.
 - 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 7
