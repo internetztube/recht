@@ -501,7 +501,7 @@ Arbeitnehmer in Eisenbahn-, Straßenbahn- und Seilbahnunternehmen
 (3) Von Abs. 2 Z 2 kann abgewichen werden, wenn dies in unvorhersehbaren Fällen zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils erforderlich ist und andere Maßnahmen nicht zumutbar sind. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse von Abs. 2 Z 2 abweichende Regelungen getroffen werden.
 
 ## § 19d
-<!-- {"label":"§ 19d","id":"NOR40034225","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 19d","id":"NOR40052747","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 Teilzeitarbeit
 § 19d. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Durchschnitt unterschreitet.
@@ -514,7 +514,7 @@ Teilzeitarbeit
 (5) Arbeitnehmern, deren Arbeitszeit bei demselben Arbeitgeber wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß vermindert wird, gebühren im Kalenderjahr der Umstellung sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeitbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
 (6) Teilzeitbeschäftigte Arbeitnehmer dürfen wegen der Teilzeitarbeit gegenüber vollzeitbeschäftigten Arbeitnehmern nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung. Freiwillige Sozialleistungen sind zumindest in jenem Verhältnis zu gewähren, das dem Verhältnis der regelmäßig geleisteten Arbeitszeit zur gesetzlichen oder kollektivvertraglichen Normalarbeitszeit entspricht. Im Streitfall hat der Arbeitgeber zu beweisen, daß eine Benachteiligung nicht wegen der Teilzeitarbeit erfolgt.
 (7) Durch Kollektivvertrag kann festgelegt werden, welcher Zeitraum für die Berechnung der regelmäßig geleisteten Mehrarbeit (Abs. 4) und für die Berechnung der Sozialleistungen (Abs. 6) heranzuziehen ist.
-(8) Die Abs. 2 bis 4 gelten nicht für Teilzeitbeschäftigungen gemäß den §§ 15h oder 15i des Mutterschutzgesetzes 1979, BGBl. Nr. 221, §§ 8 oder 8a des Väter-Karenzgesetzes, BGBl. Nr. 651/1989, oder vergleichbarer österreichischer Rechtsvorschriften.
+(8) Die Abs. 2 bis 4 gelten nicht für Teilzeitbeschäftigungen gemäß Mutterschutzgesetz 1979, BGBl. Nr. 221, Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder vergleichbarer österreichischer Rechtsvorschriften.
 
 ## § 19e
 <!-- {"label":"§ 19e","id":"NOR12113711","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
