@@ -728,12 +728,14 @@ Zulassung zur Eichung
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12153152","since":"1993-01-01","amended_by":"BGBl. Nr. 468/1992"} -->
 
-**Dritter Teil.**
-**Prüfungswesen.**
-§ 58. Das Bundesamt für Eich- und Vermessungswesen ist befugt, im Rahmen des physikalisch-technischen Prüfungsdienstes
-- 1. Meßgeräte unter Anschluß an die nationalen Etalons zu prüfen beziehungsweise, wenn sie hinsichtlich ihrer Beschaffenheit und ihrer Abweichungen vom Soll- oder Nennwert den Beglaubigungsvorschriften genügen, zu beglaubigen,
-- 2. physikalisch-technische Untersuchungen durchzuführen,
-- 3. die Meßtechnik durch wissenschaftliche Arbeiten zu fördern.
+Dritter Teil
+Prüfwesen
+Abschnitt A
+Kalibrierdienst
+§ 58. (1) Jede juristische und physische Person oder Personengesellschaft des Handelsrechtes, die sich regelmäßig mit dem Messen physikalischer Größen und mit dem meßtechnischen Beurteilen nicht eichpflichtiger Meßgeräte, Maßverkörperungen oder Meßeinrichtungen befaßt und über das Meßergebnis Zeugnisse ausstellt, kann vom Bundesminister für wirtschaftliche Angelegenheiten als staatlich akkreditierte Kalibrierstelle zugelassen werden.
+(2) Die von den staatlich akkreditierten Kalibrierstellen ausgestellten Zeugnisse sind öffentliche Urkunden.
+(3) Im Ausland durchgeführte Kalibrierungen von Meßgeräten sind den inländischen gleichzuhalten, wenn die Gegenseitigkeit und Gleichwertigkeit gesichert ist. Der Bundesminister für wirtschaftliche Angelegenheiten hat das Vorliegen von Gegenseitigkeit und Gleichwertigkeit durch Verordnung festzustellen.
+(4) Soweit dieses Bundesgesetz nicht besondere Regelungen enthält, sind die Bestimmungen der Abschnitte II bis VI des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, zusätzlich zur Anwendung zu bringen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12153068","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
