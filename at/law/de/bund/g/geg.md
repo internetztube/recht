@@ -135,10 +135,10 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Die Bestimmung des Abs. 1 findet auf die im § 1 Z. 3 genannten Kosten keine Anwendung. Wann von deren Einbringung abzusehen ist, bestimmt die Strafprozeßordnung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12027051","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 14","id":"NOR12027052","since":"1994-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 § 14. (1) Der Kostenbeamte hat vor Erlassung des Zahlungsauftrages (§ 6 Abs. 1) den Zahlungspflichtigen aufzufordern, fällig gewordene Gerichtsgebühren oder Kosten binnen vierzehn Tagen zu entrichten (Zahlungsaufforderung). Von einer Zahlungsaufforderung kann insbesondere dann abgesehen werden, wenn mit der Entrichtung des Betrages nicht gerechnet werden kann.
-(2) Machen Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, oder öffentlich-rechtliche Körperschaften von der Gebührenentrichtung durch Abbuchung und Einziehung nach § 4 Abs. 2 GGG Gebrauch und ist die Einziehung erfolglos geblieben, so ist von der vorherigen Erlassung einer Zahlungsaufforderung abzusehen.
+(2) Machen die im § 89a Abs. 1 GOG genannten Personen von der Gebührenentrichtung durch Abbuchung und Einziehung nach § 4 Abs. 2 GGG Gebrauch und ist die Einziehung erfolglos geblieben, so ist von der vorherigen Erlassung einer Zahlungsaufforderung abzusehen.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12026995","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
