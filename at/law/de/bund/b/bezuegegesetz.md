@@ -823,18 +823,18 @@ Der Beitrag des Bundes gemäß § 4 Abs. 1 Pensionskassenvorsorgegesetz, BGBl. I
 (10) Wird Abs. 9 auf § 15 Abs. 2 des Bundesbezügegesetzes angewendet, so verringern sich die nach den §§ 3 und 4 des Bundesbezügegesetzes gebührenden Bezüge abweichend vom § 15 Abs. 2 Z 1 des Bundesbezügegesetzes auf das Ausmaß, das sich aus der Teilung der Zahl 100 durch den um 100 erhöhten Prozentsatz gemäß Abs. 9 Z 1 ergibt.
 
 ## Art. 8 § 49h
-<!-- {"label":"Art. 8 § 49h","id":"NOR12016242","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"Art. 8 § 49h","id":"NOR40058646","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-Vollständiger Übergang auf das Bundesbezügegesetz
+**Vollständiger Übergang auf das Bundesbezügegesetz**
 § 49h. (1) Auf Personen,
 - 1. die unter § 49f fallen, aber innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f nicht abgeben, oder
 - 2. die erst nach dem 31. Juli 1997 erstmals mit einer im Bundesbezügegesetz angeführten Funktion betraut werden,
-ist - soweit nicht § 49i ausdrücklich anderes anordnet - anstelle dieses Bundesgesetzes das Bundesbezügegesetz anzuwenden.
+ist soweit nicht § 49i ausdrücklich anderes anordnet anstelle dieses Bundesgesetzes das Bundesbezügegesetz anzuwenden.
 (2) Die Pensionsbeiträge, die von den im Abs. 1 Z 1 angeführten Personen nach den §§ 12, 19a und 23g geleistet worden sind, sind mit den monatlich von der Oesterreichischen Nationalbank veröffentlichten Sekundärmarktrenditen der Bundesanleihen bis zum Stichtag 31. Juli 1997 entsprechend aufzuzinsen und für die Überweisungsbeträge gemäß Abs. 3 und 4 zu verwenden.
 (3) Der Bund hat
 - 1. für Personen nach § 49f Abs. 1, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f nicht abgeben, bis zum 31. März 1998 und
 - 2. für Personen nach § 49f Abs. 2, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f nicht abgeben, innerhalb von drei Monaten nach dem Ende der Frist für die in § 49f Abs. 2 vorgesehene Erklärung
-einen Überweisungsbetrag an jenen Pensionsversicherungsträger zu leisten, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war. War das Organ bis zum 31. Juli 1997 nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten. Dies gilt nicht für Organe, die in einem pensionsversicherungsfreien Dienstverhältnis standen. Für die Höhe des Überweisungsbetrages gilt § 311 ASVG mit der Maßgabe, daß der Berechnung des Überweisungsbetrages Entgelte nur soweit zugrundezulegen sind, als das Organ insgesamt die Höchstbeitragsgrundlage nicht erreicht hat. Die Monate, für die ein Überweisungsbetrag geleistet wird, gelten als Beitragsmonate der Pflichtversicherung nach den vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften. § 70 ASVG, § 127b GSVG und § 118b BSVG sind nicht anzuwenden.
+einen Überweisungsbetrag an jenen Pensionsversicherungsträger zu leisten, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war. Als Pensionsversicherungsträger gelten auch die Versorgungseinrichtungen der gesetzlichen beruflichen Vertretungen der nach § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, von der Pensionsversicherung ausgenommenen Personen. War das Organ bis zum 31. Juli 1997 nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten. Dies gilt nicht für Organe, die in einem pensionsversicherungsfreien Dienstverhältnis standen. Für die Höhe des Überweisungsbetrages gilt § 311 ASVG mit der Maßgabe, daß der Berechnung des Überweisungsbetrages Entgelte nur soweit zugrundezulegen sind, als das Organ insgesamt die Höchstbeitragsgrundlage nicht erreicht hat. Die Monate, für die ein Überweisungsbetrag geleistet wird, gelten als Beitragsmonate der Pflichtversicherung nach den vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften. § 70 ASVG, § 127b GSVG und § 118b BSVG sind nicht anzuwenden.
 (4) Der nach der Überweisung gemäß Abs. 3 verbleibende restliche Betrag nach Abs. 2 ist als Deckungserfordernis im Sinne des § 48 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, an die in einer Erklärung gemäß dem § 3 Abs. 2 des Pensionskassenvorsorgegesetzes (PKVG), BGBl. I Nr. 64/1997, festgelegte Pensionskasse zu übertragen, mit der der Bund einen Pensionskassenvertrag gemäß § 3 Abs. 1 PKVG abgeschlossen hat. Wird keine Erklärung gemäß § 3 Abs. 2 PKVG abgegeben, ist der nach der Überweisung gemäß Abs. 3 verbleibende restliche Betrag nach Abs. 2 einem Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufsrecht zu überweisen, sofern das Organ einen solchen Versicherungsvertrag abgeschlossen hat.
 
 ## Art. 8 § 49i
@@ -1080,6 +1080,14 @@ im Oktober oder November oder Dezember 2012 .......... 778.
 im Jänner oder Februar oder März 2013 ................ 779.
 im April oder Mai oder Juni 2013 ..................... 780.
 (7) Bei Inanspruchnahme eines Ruhebezuges nach den Abs. 1 bis 6 vor dem vollendeten 65. Lebensjahr ist der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt der Inanspruchnahme und dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten liegt, um 0,35%, höchstens jedoch insgesamt um 10%, zu kürzen.
+
+## Art. 8b § 49q
+<!-- {"label":"Art. 8b § 49q","id":"NOR40058652","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Artikel VIIIb**
+**Übergangsbestimmungen**
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 142/2004**
+§ 49q. § 49h Abs. 3 zweiter Satz gilt auch für jene Fälle, in denen ab dem 1. August 1997 ein Überweisungsbetrag an die Pensionsversicherungsanstalt (die Pensionsversicherungsanstalt der Angestellten) überwiesen wurde. Der Anwendung des § 49h Abs. 3 zweiter Satz steht die Rechtskraft bereits ergangener Entscheidungen nicht entgegen. In diesen Fällen sind die Überweisungsbeträge auf Antrag von der Pensionsversicherungsanstalt mit dem Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG aufzuwerten und bis zum 31. März 2005 an die im § 49h Abs. 3 zweiter Satz angeführten Versorgungseinrichtungen zu überweisen.
 
 ## Art. 9 § 50
 <!-- {"label":"Art. 9 § 50","id":"NOR12016246","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
