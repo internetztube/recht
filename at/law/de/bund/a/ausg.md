@@ -25,19 +25,19 @@ Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplät
 beinhalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12104154","since":"1990-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12109173","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Abschnitt II
 Auszuschreibende Funktionen und Arbeitsplätze
-§ 2. (1) Vor der Betrauung einer Person mit der Leitung einer der folgenden Organisationseinheiten in einer Zentralstelle ist die betreffende Funktion auszuschreiben:
+§ 2. (1) Vor der Betrauung einer Person mit der Leitung einer der folgenden Organisationseinheiten in einer Zentralstelle ist die betreffende Funktion, soweit sie nicht einer niedrigeren Funktionsgruppe als der Funktionsgruppe 5 der Verwendungsgruppe A 1 zugeordnet ist, auszuschreiben:
 - 1. Sektionen,
 - 2. Gruppen,
 - 3. Abteilungen,
 - 4. sonstige organisatorische Einheiten, die den in Z 1 bis 3 angeführten gleichzuhalten sind.
-(2) Abweichend von Abs. 1 und § 4 Abs. 6 sind im Bereich der Parlamentsdirektion nur folgende Funktionen auszuschreiben:
+(2) Abweichend von Abs. 1 sind im Bereich der Parlamentsdirektion nur folgende Funktionen auszuschreiben:
 - 1. Leiter der Parlamentsdirektion und dessen Stellvertreter,
 - 2. Leiter der Parlamentsdienste.
-(3) Abweichend von Abs. 1 und § 4 Abs. 6 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
+(3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108765","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -117,75 +117,26 @@ Generalsekretariat des Österreichischen Bundestheaterverbandes;
 Leitung einer in den Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12108766","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12109174","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-§ 4. (1) Vor der Betrauung einer Person mit einem im Abs. 2 oder 3 als Richtverwendung angeführten oder gemäß Abs. 4 gleichzuhaltenden Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter § 3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz für Beamte
-- 1. der Verwendungsgruppen A, H 1 oder PT 1 oder
-- 2. der Verwendungsgruppen B, W 1, H 2 oder PT 2 (in dieser Verwendungsgruppe für Beamte ohne Hochschulbildung)
-vorgesehen ist.
-(2) Richtverwendungen im Sinne des Abs. 1 Z 1 sind:
-- 1. im Bereich des Bundeskanzleramtes:
-  - a) Leiter der Präsidialabteilung des Österreichischen Statistischen Zentralamtes,
-  - b) Leiter der bundesstaatlichen bakteriologisch-serologischen Untersuchungsanstalt Wien,
-  - c) Leiter der Bundesanstalt für Tierseuchenbekämpfung Mödling;
-- 2. im Bereich des Bundesministeriums für wirtschaftliche Angelegenheiten:
-  - a) Leiter der Berghauptmannschaft Wien, Leoben oder Salzburg,
-  - b) Leiter einer Abteilung des Österreichischen Patentamtes,
-  - c) Leiter der Abteilungen K 1 oder P 1 des Bundesamtes für Eich- und Vermessungswesen;
-- 3. im Bereich des Bundesministeriums für Finanzen:
-  - a) Leiter der Geschäftsabteilung 1 einer Finanzlandesdirektion,
-  - b) Leiter einer Abteilung in der Finanzprokuratur,
-  - c) Leiter der Rechtsabteilung des Österreichischen Postsparkassenamtes;
-- 4. im Bereich des Bundesministeriums für Inneres:
-Vorstand des Sicherheitsbüros;
-- 5. im Bereich des Bundesministeriums für Landesverteidigung:
-  - a) Divisionskommandant,
-  - b) Leiter des Amtes für Wehrtechnik.
-(3) Richtverwendungen im Sinne des Abs. 1 Z 2 sind:
-- 1. im Bereich des Bundeskanzleramtes:
-Referatsleiter Lohnsteuer im Österreichischen Statistischen Zentralamt;
-- 2. im Bereich des Bundesministeriums für wirtschaftliche Angelegenheiten:
-  - a) Leiter der Bundesmobilienverwaltung,
-  - b) Leiter des Beschußamtes Wien,
-  - c) Leiter des Eichamtes Wien, Linz oder Graz,
-  - d) Leiter der Abteilungen L 4 oder L 6 des Bundesamtes für Eich- und Vermessungswesen;
-- 3. (Anm.: aufgehoben durch BGBl. Nr. 314/1994)
-- 4. im Bereich des Bundesministeriums für Finanzen:
-  - a) Stellvertreter des Amtsvorstandes des Finanzamtes Radkersburg, Tamsweg oder Waidhofen an der Thaya,
-  - b) Gruppenleiter einer Betriebsprüfungsgruppe im Finanzamt Klagenfurt, Graz-Stadt oder Wien-1. Bezirk,
-  - c) Inspizierende der Zollämter;
-- 5. im Bereich des Bundesministeriums für Inneres:
-Leiter des Zentralmeldeamtes der Bundespolizeidirektion Wien;
-- 6. im Bereich des Bundesministeriums für Justiz:
-Vorsteher der Geschäftsstelle bei einem Oberlandesgericht oder bei einem großen Gerichtshof I. Instanz, zB beim Landesgericht für Zivilrechtssachen Wien oder Graz oder beim Landesgericht Linz;
-- 7. im Bereich des Bundesministeriums für Landesverteidigung:
-  - a) Kommandanten von Fach- und Waffenschulen, zB Heeresunteroffiziersschule, Panzertruppenschule, Pioniertruppenschule,
-  - b) Kommandanten der Fliegerregimenter,
-  - c) Kommandanten der größten Truppenübungsplätze, zB Allentsteig oder Bruckneudorf,
-  - d) Kommandant der Heeresbekleidungsanstalt,
-  - e) Kommandant der Heereszeugsanstalt Wien;
-- 8. im Bereich des Bundesministeriums für öffentliche Wirtschaft und Verkehr:
-Leiter des Fernsprechgebührenamtes Wien;
-- 9. im Bereich des Bundesministeriums für Wissenschaft und Forschung:
-Leiter der Studienbeihilfenbehörde;
-- 10. im Bereich sämtlicher Ressorts:
-Leiter einer Buchhaltung in nachgeordneten Dienststellen mit mehr als 20 Bediensteten.
-(4) Den in den Abs. 2 und 3 angeführten Richtverwendungen sind jene Arbeitsplätze gleichzuhalten,
-- 1. die für Beamte einer entsprechenden, im Abs. 1 angeführten Verwendungsgruppe vorgesehen sind,
-- 2. denen zumindest gleiche dienstliche Bedeutung zukommt und
-- 3. bei denen die mit der Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung einer für die entsprechende Verwendungsgruppe im Abs. 2 oder 3 angeführten Richtverwendung erforderlich ist.
-(5) Vor der Betrauung einer Person mit einem Arbeitsplatz der Verwendungsstufen A 1 oder B 1 im Bereich der Österreichischen Bundesforste ist dieser auszuschreiben.
-(6) Vor der Betrauung einer Person mit der Leitung eines Referates in einer Zentralstelle ist diese Funktion auszuschreiben.
+§4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter §3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
+- 1. der Funktionsgruppe 5 der Verwendungsgruppen A 1, M BO 1 oder M ZO 1 oder
+- 2. der Funktionsgruppe 8 der Verwendungsgruppen A 2, E 1, M BO 2 oder M ZO 2
+oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordnet ist.
+(2) Arbeitsplätze der Verwendungsgruppen A, H 1 oder PT 1 sind den in Abs.1 Z1 angeführten Arbeitsplätzen und Arbeitsplätze der Verwendungsgruppen B, W 1, H 2 oder PT 2 (in dieser Verwendungsgruppe für Beamte ohne Hochschulbildung) sind den in Abs.1 Z2 angeführten Arbeitsplätzen gleichzuhalten, wenn:
+- 1. ihnen zumindest gleiche dienstliche Bedeutung zukommt und
+- 2. die mit ihrer Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung eines entsprechenden Arbeitsplatzes nach Abs.1 erforderlich ist.
+(3) Vor der Betrauung einer Person mit einem Arbeitsplatz der Verwendungsstufen A 1 oder B 1 im Bereich der Österreichischen Bundesforste ist dieser auszuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12108832","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12109175","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
-§ 5. (1) Die Ausschreibung nach den §§ 2, 3 und 4 Abs. 6 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den übrigen Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll. Im Bereich der Österreichischen Bundesforste kommt diese Aufgabe der Generaldirektion der Österreichischen Bundesforste zu.
+§ 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll. Im Bereich der Österreichischen Bundesforste kommt diese Aufgabe der Generaldirektion der Österreichischen Bundesforste zu.
 (2) Die Ausschreibung hat neben den Aufnahme- oder Ernennungserfordernissen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
-(4) Die in den §§ 2 und 3 umschriebenen Funktionen sind im „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Die Ausschreibung dieser Funktionen kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden. Für Funktionen nach § 3 gilt ferner, daß eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung'' aus Kostengründen entfallen kann, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird. Die im § 4 genannten Referate und Arbeitsplätze sind behördenintern auf geeignete Weise auszuschreiben.
+(4) Die in den §§ 2 und 3 umschriebenen Funktionen sind im „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Die Ausschreibung dieser Funktionen kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden. Für Funktionen nach § 3 gilt ferner, daß eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung'' aus Kostengründen entfallen kann, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird. Die im § 4 genannten Arbeitsplätze sind behördenintern auf geeignete Weise auszuschreiben.
 (5) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
 
 ## § 6
@@ -273,35 +224,39 @@ Tätigkeit der Begutachtungskommission
 (3) Nach der Vergabe der Funktion (des Arbeitsplatzes) hat die ausschreibende Stelle alle Bewerber, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12104180","since":"1990-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR12109176","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-Abschnitt VI
-Sonderbestimmungen für Funktionen nach § 9 des
-Bundesministeriengesetzes 1986
-§ 16. Wird ein Beamter gemäß § 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, befristet mit einer Funktion betraut, so gilt er für die Dauer der Betrauung als gemäß § 75 BDG 1979, BGBl. Nr. 333, beurlaubt. Die Zeit der Beurlaubung ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
+ABSCHNITT VI
+WEITERBESTELLUNG
+Anwendungsbereich
+§ 16. (1) Ist eine Person nach dem Beamten-Dienstrechtsgesetz 1979 (BDG 1979), BGBl. Nr. 333, oder nach § 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, befristet mit einer Funktion betraut worden, hat der Leiter der zuständigen Zentralstelle spätestens drei Monate vor Ablauf der Bestellungsdauer dem Inhaber der Funktion schriftlich mitzuteilen, ob er neuerlich mit dieser Funktion betraut (weiterbestellt) wird.
+(2) Abs. 1 und die §§ 17 bis 19 sind auf Funktionen in Dienstbereichen nicht anzuwenden, bei denen es nach der Natur des Dienstes notwendig ist, die Bediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12104181","since":"1990-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12109177","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-§ 17. (1) Ist eine Person gemäß § 9 des Bundesministeriengesetzes 1986 befristet mit einer Funktion betraut worden, hat der Leiter der zuständigen Zentralstelle spätestens drei Monate vor Ablauf der Bestellungsdauer dem Inhaber der Funktion schriftlich mitzuteilen, ob er neuerlich mit dieser Funktion betraut (weiterbestellt) wird.
-(2) Im Falle einer solchen Weiterbestellung bedarf es keines neuerlichen Ausschreibungsverfahrens nach diesem Bundesgesetz.
-(3) Wird dem Inhaber der Funktion jedoch mitgeteilt, daß eine Weiterbestellung nicht erfolgt, so hat dieser das Recht, binnen zwei Wochen ab Zustellung dieser Mitteilung die Erstellung eines Gutachtens über seine Bewährung in der Funktion, insbesondere hinsichtlich der fachlichen Qualifikation, der Fähigkeit zur Menschenführung und der organisatorischen Fähigkeiten und die Eignung zur weiteren Ausübung der Funktion, durch eine Weiterbestellungskommission zu beantragen. Das gleiche gilt, wenn die im Abs. 1 angeführte Mitteilung nicht fristgerecht erfolgt. In diesem Fall beginnt die zweiwöchige Antragsfrist mit dem Beginn der im Abs. 1 angeführten dreimonatigen Frist zu laufen.
-(4) Stellt der Beamte einen Antrag nach Abs. 3, hat der Leiter der zuständigen Zentralstelle dafür zu sorgen, daß für den Anlaßfall innerhalb von vier Wochen bei der Zentralstelle eine Weiterbestellungskommission eingerichtet wird.
+Antrag an die Weiterbestellungskommission
+§ 17. (1) Wird dem Inhaber der Funktion gemäß § 16 Abs. 1 mitgeteilt, daß eine Weiterbestellung nicht erfolgt, so kann dieser binnen zwei Wochen ab Zustellung dieser Mitteilung die Erstellung eines Gutachtens über seine Bewährung in der Funktion, insbesondere hinsichtlich der fachlichen Qualifikation, der Fähigkeit zur Menschenführung und der organisatorischen Fähigkeiten und die Eignung zur weiteren Ausübung der Funktion, durch eine Weiterbestellungskommission beantragen.
+(2) Das gleiche gilt, wenn die im § 16 Abs. 1 angeführte Mitteilung nicht fristgerecht erfolgt. In diesem Fall beginnt die zweiwöchige Antragsfrist mit dem Beginn der im § 16 Abs. 1 angeführten dreimonatigen Frist zu laufen.
+(3) Stellt der Bedienstete einen Antrag nach Abs. 1 oder 2, hat der Leiter der zuständigen Zentralstelle dafür zu sorgen, daß für den Anlaßfall innerhalb von vier Wochen bei der Zentralstelle eine Weiterbestellungskommission eingerichtet wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12105041","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 18","id":"NOR12109178","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-§ 18. (1) Auf die Zusammensetzung der Weiterbestellungskommission ist § 7 Abs. 2 bis 5 sinngemäß anzuwenden.
+**Weiterbestellungskommission**
+§ 18. (1) Auf die Zusammensetzung der Weiterbestellungskommission ist § 7 Abs. 2 bis 5 anzuwenden.
 (2) Die Mitglieder der Weiterbestellungskommission sind unter Bedachtnahme auf ihre Fähigkeit zur Beurteilung der Bewährung des Antragstellers in der Funktion sowie seiner Eignung zu deren weiteren Ausübung und insbesondere hinsichtlich der fachlichen Qualifikation, der Fähigkeit zur Menschenführung und der organisatorischen Fähigkeiten auszuwählen. Sie müssen nicht dem Personalstand des Ressorts des zu beurteilenden Funktionsträgers angehören.
 (3) (Verfassungsbestimmung) Die Mitglieder der Weiterbestellungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-(4) Auf die Tätigkeit der Weiterbestellungskommission und die Rechtsstellung des Antragstellers sind die §§ 9 bis 15 sinngemäß mit folgenden Abweichungen anzuwenden:
+(4) Auf die Tätigkeit der Weiterbestellungskommission und die Rechtsstellung des Antragstellers sind die §§ 9 bis 15 mit folgenden Abweichungen anzuwenden:
 - 1. Gegenstand des Verfahrens ist der vom Inhaber der Funktion gestellte Antrag.
 - 2. Die Weiterbestellungskommission hat ihr Gutachten innerhalb von zehn Wochen ab der Antragstellung zu erstatten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12104183","since":"1990-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12109179","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-§ 19. Macht der Inhaber der Funktion von seinem Antragsrecht nach § 17 Abs. 3 innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
+Folgen der Weiterbestellung und der Nichtweiterbestellung
+§ 19. (1) Im Falle einer Weiterbestellung bedarf es keines neuerlichen Ausschreibungsverfahrens nach diesem Bundesgesetz.
+(2) Macht der Inhaber der Funktion in den Fällen des § 17 Abs. 1 oder 2 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12105042","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -324,7 +279,7 @@ Ausschreibungspflicht
 - 3. sowohl die Ausschreibung als auch das Aufnahmeverfahren einer anderen sachlich geeigneten Dienststelle des Ressorts übertragen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12108833","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12109180","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Inhalt der Ausschreibung
 § 22. (1) In der Ausschreibung sind alle Erfordernisse anzuführen, die die Rechtsvorschriften für die mit der ausgeschriebenen Planstelle verbundene Verwendung (Einstufung) vorsehen.
@@ -337,6 +292,7 @@ Inhalt der Ausschreibung
 - 3. - sofern es sich um einen Inländern vorbehaltenen Arbeitsplatz handelt - der Hinweis auf diesen Umstand.
 (4) Liegt in einer bestimmten Verwendung der Anteil der Frauen im Ressort unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für Planstellen einer solchen Verwendung besonders erwünscht sind. Dies gilt nicht für Planstellen für Verwendungen, für die ausschließlich Männer aufgenommen werden können (zB bestimmte Verwendungen bei den Wachebeamten und im Bundesheer).
 (5) Betrifft eine Planstelle einen Arbeitsplatz mit behindertengerechter Ausstattung oder kann für diesen Arbeitsplatz eine behindertengerechte Ausstattung vorgesehen werden, kann die Ausschreibung auf Bewerber und Bewerberinnen beschränkt werden, die entsprechende Behinderungen aufweisen.
+(6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12108767","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -394,7 +350,7 @@ Bestimmungen für die Fälle der §§ 24 und 25
 (3) Die Bewerbung von Personen, die sich bereits in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem Gemeindeverband befinden, ist zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12105050","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 28","id":"NOR12110053","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Aufnahmeverfahren
 § 28. (1) Dem nachfolgenden Aufnahmeverfahren sind nur jene Bewerber und Bewerberinnen zu unterziehen, die
@@ -628,7 +584,7 @@ Diese Person ist von der Aufnahmekommission vor Ausarbeitung ihres Gutachtens an
 (5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundeskanzleramt anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12105072","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 50","id":"NOR12109181","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Gutachten der Aufnahmekommission
 § 50. (1) Die Aufnahmekommission hat der das Aufnahmeverfahren durchführenden Dienststelle ein begründetes Gutachten zu übermitteln. Das Gutachten hat zu enthalten, welcher oder welche der eingeladenen Bewerber oder Bewerberinnen für die angestrebte Verwendung am besten geeignet ist.
@@ -636,7 +592,7 @@ Gutachten der Aufnahmekommission
 - 1. zunächst das Ausmaß einer allfälligen sozialen Bedürftigkeit,
 - 2. danach eine allfällige Anwendbarkeit der begünstigenden Bestimmungen
   - a) des § 6 Z 3 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947,
-  - b) der §§ 148 Abs. 6 und 7 und 186 Abs. 2 BDG 1979,
+  - b) des § 148 Abs. 6 und 7 BDG 1979 in der bis zum Ablauf des 31. Dezember 1994 geltenden Fassung, und der §§ 151 Abs. 7 und 8 und 186 Abs. 2 BDG 1979,
   - c) des § 53 Z 3 des Vertragsbedienstetengesetzes 1948,
   - d) des § 33 Abs. 8 und 9 des Wehrgesetzes 1990,
   - e) des § 12 Abs. 6 und 7 des Wehrgesetzes 1978 in der Fassung der Kundmachung BGBl. Nr. 150/1978 in Verbindung mit Art. VII Abs. 1 des Wehrrechtsänderungsgesetzes 1983, BGBl. Nr. 577, und
@@ -669,14 +625,13 @@ Nicht berücksichtigte Bewerber und Bewerberinnen
 - 2. die Bewerbung aber in keinem Fall länger als ein Jahr gültig sein kann.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12105076","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 54","id":"NOR12109182","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-Unterabschnitt C
-Aufnahmeverfahren mit Aufnahmegespräch anstelle einer Eignungsprüfung
-Anwendungsbereich
+**Unterabschnitt C**
+**Aufnahmeverfahren mit Aufnahmegespräch anstelle einer Eignungsprüfung**
+**Anwendungsbereich**
 § 54. Dieser Unterabschnitt ist auf die Besetzung von Planstellen für Verwendungen anzuwenden, die
-- 1. ein besonderes Maß an speziellen Kenntnissen und Fähigkeiten erfordern (zB ADV-Fachleute, Techniker und Technikerinnen, Spezialarbeiter und Spezialarbeiterinnen der Verwendungsgruppen
-P 1 und P 2) oder
+- 1. ein besonderes Maß an speziellen Kenntnissen und Fähigkeiten erfordern (zB ADV-Fachleute, Techniker und Technikerinnen, Spezialarbeiter und Spezialarbeiterinnen der Verwendungsgruppen A 3, A 4, P 1 und P 2) oder
 - 2. auf Grund der bestehenden Arbeitsmarktlage wegen geringen Angebotes von Arbeitnehmern als Mangelberufe anzusehen sind.
 
 ## § 55
@@ -728,7 +683,7 @@ ab dem Tag der Befassung zu übermitteln.
 (7) Im Fall des Abs. 6 kann der Leiter oder die Leiterin der für die Aufnahme zuständigen Dienststelle die Planstelle unter Bedachtnahme auf das Ergebnis des Aufnahmeverfahrens ohne weiteres Zuwarten besetzen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12105080","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 58","id":"NOR12110055","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Maßnahme nach der Aufnahme
 § 58. Die §§ 52 und 53 sind anzuwenden.
@@ -772,15 +727,15 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 § 63. Widerspricht die nach § 62 Abs. 1 getroffene Entscheidung dem Gutachten der Aufnahmekommission, so sind der Aufnahmekommission die Gründe mitzuteilen, die für diese Entscheidung maßgebend waren.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12106618","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 64","id":"NOR12109183","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Unterabschnitt E
 Aufnahmeverfahren mit Überprüfung im Dienstverhältnis
 Anwendungsbereich
 § 64. Dieser Unterabschnitt ist auf folgende Verwendungen anzuwenden:
-- 1. Hilfsdienst (Verwendungen der Verwendungsgruppen E, PT 9 oder diesen gleichwertige Verwendungen),
-- 2. Reinigungskräfte, ungelernte oder angelernte Arbeiter oder ungelernte oder angelernte Arbeiterinnen (Verwendungen der Verwendungsgruppen P 5 und P 4 oder diesen gleichwertige Verwendungen),
-- 3. Facharbeiter oder Facharbeiterinnen (Verwendungen der Verwendungsgruppe P 3 oder diesen gleichwertige Verwendungen),
+- 1. Hilfsdienst (Verwendungen der Verwendungsgruppen A 7, E, PT 9 oder diesen gleichwertige Verwendungen),
+- 2. Reinigungskräfte, ungelernte oder angelernte Arbeiter oder ungelernte oder angelernte Arbeiterinnen (Verwendungen der Verwendungsgruppen A 7, A 6, P 5 und P 4 oder diesen gleichwertige Verwendungen),
+- 3. Facharbeiter oder Facharbeiterinnen (Verwendungen der Verwendungsgruppe A 4, A 5, P 3 oder diesen gleichwertige Verwendungen),
 - 4. Zustelldienst und sonstige fachliche Hilfsdienste der Verwendungsgruppe PT 8 im Postbetriebsdienst der Post- und Telegraphenverwaltung,
 - 5. Bautrupparbeiter oder Bautrupparbeiterinnen der Post- und Telegraphenverwaltung und
 - 6. Lehrlinge.
@@ -951,7 +906,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12105685","since":"1991-09-27","amended_by":"BGBl. Nr. 517/1991"} -->
+<!-- {"label":"§ 83","id":"NOR12109184","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -966,23 +921,19 @@ Ausnahmen von der Anwendung des Abschnittes VII
 - 9. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
 (2) Abschnitt VII ist ferner auf die Besetzung von Planstellen nicht anzuwenden, die ausschließlich für begünstigte Behinderte im Sinne des § 2 Abs. 1 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, vorgesehen sind.
 (3) Unter den nachstehend angeführten Voraussetzungen ist außerdem die Besetzung von Planstellen für folgende Verwendungen von der Anwendung des Abschnittes VII ausgenommen:
-- 1. Berufsoffiziere der Verwendungsgruppe H 2, soweit auf sie das Auswahlverfahren nach der Verordnung betreffend die Feststellung der Eignung zum Berufsoffizier der Verwendungsgruppe H 2, BGBl. Nr. 240/1981, anzuwenden ist,
-- 2. Musikoffiziere, die die Grundausbildung für Musikoffiziere erfolgreich abgeschlossen haben,
-- 3. Verwendung in Unteroffiziers-Funktion als Zugs-, Gruppen- oder Truppkommandant
-  - a) bei einem Regiment,
-  - b) bei einem Bataillon oder Geschwader,
-  - c) bei einer Kompanie oder Staffel und
-  - d) in einer Lehrkompanie einer Waffen- oder Fachschule oder einer Akademie des Bundesheeres,
-soweit für diese Verwendungen militärische Ausbildungs- und Auswahlverfahren vorgesehen sind,
-- 4. Verwendung als Zivilbediensteter in einer handwerklichen Tätigkeit oder in einer technischen Tätigkeit des mittleren Dienstes oder des Fachdienstes
+- 1. Militärpersonen (mit Ausnahme der Verwendungsgruppen M BO 1 und M ZO 1),
+  - a) deren letzte Verwendung im Bundesdienst oder
+  - b) deren Präsenzdienst in der Mindestdauer von 12 Monaten nicht länger als drei Jahre zurückliegt,
+- 2. Verwendung als Zivilbediensteter in einer handwerklichen Tätigkeit oder in einer technischen Tätigkeit des mittleren Dienstes oder des Fachdienstes
   - a) in einer Anstalt oder einem Lager des Heeres-Materialamtes oder
   - b) bei einer Fliegerwerft,
-wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs. 4 zutreffen, und
-- 5. Lehrlinge, wenn für sie spezifische Aufnahmetests vorgesehen sind.
-(4) Für die Anwendung des Abs. 3 Z 4 kommen nur Personen in Betracht, die
+wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs. 5 zutreffen, und
+- 3. Lehrlinge, wenn für sie spezifische Aufnahmetests vorgesehen sind.
+(4) Streben die im Abs. 3 Z 1 angeführten Bediensteten, die ohne Ausschreibung in den Bundesdienst aufgenommen wurden, innerhalb ihres Ressorts eine Verwendung der Verwendungsgruppe A 1 oder eine Verwendung in einem anderen Ressort an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
+(5) Für die Anwendung des Abs. 3 Z 2 kommen nur Personen in Betracht, die
 - 1. einen mindestens vierjährigen Wehrdienst als Zeitsoldat geleistet haben, wenn dieser Wehrdienst noch aufrecht ist oder - ausgehend vom Tag der Aufnahme - vor nicht mehr als drei Monaten geendet hat, und
 - 2. die für die vorgesehene Tätigkeit erforderliche Ausbildung aufweisen.
-(5) Soll eine Planstelle oder sollen Planstellen besetzt werden, die für im Abs. 3 Z 5 angeführte Lehrlinge vorgesehen sind, ist dies zuvor öffentlich bekanntzumachen. Die §§ 21 und 23 sind auf diese Bekanntmachungen anzuwenden.
+(6) Soll eine Planstelle oder sollen Planstellen besetzt werden, die für im Abs. 3 Z 3 angeführte Lehrlinge vorgesehen sind, ist dies zuvor öffentlich bekanntzumachen. Die §§ 21 und 23 sind auf diese Bekanntmachungen anzuwenden.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12105106","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
