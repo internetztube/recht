@@ -240,6 +240,19 @@ von
 **Kündigungsbeschränkungen für den Dienstnehmer**
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12099441","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+
+Abfertigung
+§ 28. (1) War der Dienstnehmer ununterbrochen durch eine bestimmte Zeitdauer beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten 25. Dienstjahr. Ab dem vollendeten 40. Dienstjahr erhöht sich die Abfertigung für jedes weitere vollendete Dienstjahr um 3 vH.
+(2) Das Jahresentgelt umfaßt den Barlohn und die Naturalbezüge (§ 5 Abs. 2). Im Falle einer Ablösung der Naturalbezüge in Geld gelten für deren Bewertung die für die Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
+(3) Der Anspruch auf Abfertigung besteht nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt, wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft oder wenn er selbst kündigt.
+(4) Der Anspruch auf Abfertigung bleibt erhalten, wenn
+- 1. Dienstnehmer bei Erreichen oder nach Überschreiten der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
+- 2. weibliche Dienstnehmer spätestens drei Monate nach der Geburt eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15 Abs. 5 Z 1 des Mutterschutzgesetzes 1979) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 5 Z 2 des Mutterschutzgesetzes 1979), bei Inanspruchnahme eines Karenzurlaubes gemäß § 15 des Mutterschutzgesetzes 1979 spätestens sechs Wochen nach dessen Beendigung,
+das Dienstverhältnis auflösen.
+(5) Wird das Dienstverhältnis durch den Tod des Dienstnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung der Dienstnehmer im Zeitpunkt seines Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 1 und 2.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12099442","since":"1980-07-01"} -->
 
@@ -385,6 +398,19 @@ Entlohnung der Überstunden und der Sonn- und Feiertagsarbeit
 **Freizeit für Dienstnehmer mit eigener Wirtschaft**
 § 47. Dienstnehmern mit eigener Wirtschaft ist die zur Verrichtung von unaufschiebbaren Arbeiten notwendige Zeit in gegenseitigem Einvernehmen ohne Entlohnung freizugeben. Diese Freizeit bedeutet keine Unterbrechung des Dienstverhältnisses.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12099461","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+
+Urlaub
+§ 48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 30 Werktage und erhöht sich nach Vollendung des 25. Jahres auf 36 Werktage.
+(2) Der Anspruch auf Urlaub entsteht im ersten Dienstjahr nach Zurücklegung einer ununterbrochenen Dienstzeit von sechs Monaten (Wartezeit), sonst mit Beginn des Dienstjahres.
+(3) Alle Zeiten, die der Dienstnehmer in unmittelbar vorangegangenen Dienst(Lehr)verhältnissen zum Bund zurückgelegt hat, gelten für die Erfüllung der Wartezeit, die Bemessung des Urlaubsausmaßes und die Berechnung des Urlaubsjahres als Dienstzeiten.
+(4) Anstelle des Dienstjahres kann durch Kollektivvertrag oder Betriebsvereinbarung das Kalenderjahr als Urlaubsjahr festgelegt werden. Solche Vereinbarungen können unbeschadet der Bestimmung des § 89 vorsehen, daß
+- 1. Dienstnehmer, deren Dienstvertrag im laufenden Urlaubsjahr begründet wurde und welche die Wartezeit zu Beginn des neuen Urlaubsjahres noch nicht erfüllt haben, für jeden begonnenen Monat 1/12 des Jahresurlaubes erhalten; ist die Wartezeit erfüllt, gebührt der volle Urlaub;
+- 2. ein höheres Urlaubsausmaß erstmals in jenem Kalenderjahr (Jahreszeitraum) gebührt, in das (in den) der überwiegende Teil des Dienstjahres fällt;
+- 3. die Ansprüche der Dienstnehmer, deren Dienstverhältnis zu Beginn des neuen Urlaubsjahres mindestens ein Jahr gedauert hat, für den Umstellungszeitraum gesondert berechnet werden. Umstellungszeitraum ist der Zeitraum vom Beginn des Dienstjahres bis zum Ende des folgenden Kalenderjahres oder des sonstigen vereinbarten Jahreszeitraumes. Jedenfalls muß dem Dienstnehmer für den Umstellungszeitraum ein voller Urlaubsanspruch und ein zusätzlicher aliquoter Anspruch für den Zeitraum vom Beginn des Dienstjahres bis zum Beginn des neuen Urlaubsjahres zustehen. Auf den Urlaubsanspruch im Umstellungszeitraum ist ein für das Dienstjahr vor der Umstellung gebührender und bereits verbrauchter Urlaub anzurechnen.
+(5) Invalide im Sinne des Invalideneinstellungsgesetzes 1969 haben in jedem Dienstjahr Anspruch auf einen Zusatzurlaub im Ausmaß von drei Werktagen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12099462","since":"1980-07-01"} -->
 
@@ -478,6 +504,18 @@ Schutz der Frauen
 <!-- {"label":"§ 59","id":"NOR12099472","since":"1980-07-01"} -->
 
 § 59. Weibliche Dienstnehmer, die einen eigenen Haushalt führen, sind ohne Schmälerung des Entgeltes von der Pflicht zur Leistung von Arbeiten an Sonn- und Feiertagen sowie an den Vortagen vor Weihnachten, Ostern und Pfingsten befreit. Allein die bei der Viehpflege und beim Melken notwendigen Arbeiten müssen von ihnen auch an diesen Tagen verrichtet werden.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12099473","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+
+Schutz der Jugendlichen
+§ 60. (1) Unter Jugendlichen im Sinne dieses Bundesgesetzes sind Minderjährige zu verstehen, die nicht als Kinder im Sinne des § 61 Abs. 6 gelten und das 18. Lebensjahr noch nicht vollendet haben, jedenfalls aber solange sie in einem Lehr- oder sonstigen, mindestens einjährigen Ausbildungsverhältnis stehen.
+(2) Bei der Beschäftigung von Jugendlichen ist auf deren Gesundheit und körperliche Entwicklung besonders Rücksicht zu nehmen. Es ist ihnen die zum Besuch der Berufsschule (Kurse) notwendige freie Zeit ohne Schmälerung des Entgeltes zu gewähren.
+(3) Jugendliche (Abs. 1) dürfen zur Nachtarbeit (§ 43) und zu Überstundenarbeit (§ 42) nicht herangezogen werden. Arbeiten an Sonn- und Feiertagen sind nur in besonders dringlichen Fällen (§ 45 Abs. 5) zulässig.
+(4) Jugendliche, die das 16. Lebensjahr noch nicht vollendet haben, dürfen nicht zu Akkordarbeiten, akkordähnlichen Arbeiten, leistungsbezogenen Prämienarbeiten und sonstigen Arbeiten, bei denen durch ein gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte des Jugendlichen übersteigt, sowie zu Fließarbeiten mit vorgeschriebenem Arbeitstempo herangezogen werden.
+(5) Die regelmäßige Wochenarbeitszeit darf für Jugendliche die im § 37 Abs. 1 festgelegte Stundenzahl nicht überschreiten. § 38 gilt sinngemäß.
+(6) Den Dienstnehmern ist die für die Durchführung der Jugendlichenuntersuchungen gemäß § 132a ASVG erforderliche Freizeit unter Fortzahlung des Entgeltes zu gewähren.
+(7) Die Jugendlichenuntersuchungen gemäß § 132a ASVG sind bei Jugendlichen, die erstmalig eine Beschäftigung angetreten haben, tunlichst binnen zwei Monaten durchzuführen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12099474","since":"1980-07-01"} -->
