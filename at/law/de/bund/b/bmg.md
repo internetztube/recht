@@ -477,7 +477,7 @@ Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswä
 Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
 
 ## Anl. 2c
-<!-- {"label":"Anl. 2c","id":"NOR12016111","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
+<!-- {"label":"Anl. 2c","id":"NOR12016174","since":"1997-09-12","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 **Anlage zu § 2**
 **C. BUNDESMINISTERIUM FÜR WIRTSCHAFTLICHE ANGELEGENHEITEN**
@@ -541,7 +541,7 @@ Angelegenheiten aller anderen technischen Prüf- und Sicherheitszeichen mit Ausn
 - 29. Angelegenheiten des Ingenieur- und Ziviltechnikerwesens einschließlich der Angelegenheiten ihrer beruflichen Vertretungen.
 - 30. Angelegenheiten der Unternehmungen, die durch Bundesgesetz mit dem Bau und der Erhaltung von Bundesstraßen betraut sind.
 Dazu gehören insbesondere auch:
-Die Verwaltung der Anteilsrechte des Bundes an der Brenner Autobahn AG, der Tauernautobahn AG, der Pyhrn Autobahn AG, der Arlberg Straßentunnel AG und der Autobahnen- und Schnellstraßen AG.
+Die Verwaltung der Anteilsrechte des Bundes an der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft, sowie an der Alpen Straßen Aktiengesellschaft und der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft, solange der Bund Aktionär dieser Gesellschaften ist.
 
 ## Anl. 2d
 <!-- {"label":"Anl. 2d","id":"NOR12016112","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
