@@ -2064,12 +2064,6 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 §191. (1) Die Entlohnung des Masseverwalters beträgt mindestens 10 500S.
 (2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt §87a Abs.1 Satz 1.
 
-## § 191a
-<!-- {"label":"§ 191a","id":"NOR12040964","since":"1999-05-01"} -->
-
-**Öffentliche Bekanntmachungen durch Zeitungen**
-§191a. Die öffentlichen Bekanntmachungen durch Zeitungen sind im Schuldenregulierungsverfahren ausschließlich im „Amtsblatt zur Wiener Zeitung” vorzunehmen.
-
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12037273","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
