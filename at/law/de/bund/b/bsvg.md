@@ -370,6 +370,17 @@ soweit dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in de
 Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
 (4) Die Weiterversicherten haben einen Beitrag (Zusatzbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatzbeitragssatz) zu bemessen ist. Die §§ 24 und 24a sind entsprechend anzuwenden.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR40006041","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Beiträge zur Weiterversicherung in der Pensionsversicherung**
+§ 28. (1) Beitragsgrundlage für die Weiterversicherten in der Pensionsversicherung ist die sich gemäß § 118 Abs. 6 ergebende Gesamtbeitragsgrundlage des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Kalenderjahres; in den Fällen des § 9 Abs. 2 letzter Satz ist das Kalenderjahr vor dem Ausscheiden aus der Pflichtversicherung heranzuziehen, für das eine Gesamtbeitragsgrundlage bereits ermittelt werden konnte. Die Beitragsgrundlage ist mit dem sich gemäß § 33 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen.
+(2) Die Weiterversicherung ist auf Antrag des Versicherten, soweit dies nach den wirtschaftlichen Verhältnissen des Antragstellers gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter dem Dreißigfachen des gemäß § 76a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes geltenden Mindestbetrages zuzulassen. Eine solche Änderung der Beitragsgrundlage gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten, auf dessen Antrag eine Erhöhung der Beitragsgrundlage bis auf das gemäß Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Eine solche Erhöhung hat der Versicherungsträger auch von Amts wegen vorzunehmen, wenn ihm eine entsprechende Änderung in den wirtschaftlichen Verhältnissen des Versicherten bekannt wird. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+(3) § 27 Abs. 3 gilt entsprechend.
+(4) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem sich gemäß § 33 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen. Der vervielfachte Betrag ist auf volle Schilling zu runden.
+(5) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit in Abs. 6 nicht anderes bestimmt wird.
+(6) Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40006042","since":"1988-07-01","amended_by":"BGBl. Nr. 283/1988"} -->
 
@@ -468,6 +479,15 @@ außer Betracht zu lassen.
 **Fälligkeit und Einzahlung der Beiträge zur Krankenversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
 § 33b. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Krankenversicherung Pflichtversicherter auch eine oder mehrere Erwerbstätigkeiten aus, die die Pflichtversicherung in der Krankenversicherung nach einem anderen Bundesgesetz begründen, und macht der Versicherte glaubhaft, daß die Summe aus den monatlichen Beitragsgrundlagen in der Krankenversicherung in den Pflichtversicherungen in der Krankenversicherung nach diesem und den anderen Bundesgesetzen die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung, wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Krankenversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz und anderen Bundesgesetzen vorläufig in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt. Können die vorgenannten Voraussetzungen erst nach Ablauf des Beitragsjahres festgestellt werden, so ist eine vorläufige Festsetzung der Beitragsgrundlage so lange zulässig, als die Summe der monatlichen Beitragsgrundlagen für dieses Kalenderjahr noch nicht endgültig festgestellt werden kann. § 33c Abs. 2 ist anzuwenden.
 (2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
+
+## § 33c
+<!-- {"label":"§ 33c","id":"NOR40006051","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Erstattung von Beiträgen in der Krankenversicherung**
+§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4% zu erstatten.
+(2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
+(3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Sozialversicherungsanstalt der Bauern den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
+(4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung nach diesem Bundesgesetz bzw. aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Sozialversicherungsanstalt der Bauern hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40006052","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
@@ -827,6 +847,31 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. September ausgezahlten Pension (Rente) einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensionsanspruch für den Monat April bzw. September ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 57a zu berechnen.
 (4) Die Sonderzahlungen sind zu im Monat April bzw. September laufenden Pensionen (Renten) in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensions(Renten)zahlung, flüssig zu machen.
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensions(Renten)berechtigten zu erteilen.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR40006092","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Zahlungsempfänger**
+§ 71. (1) Die Leistungen werden, soweit im folgenden nichts anderes bestimmt wird, an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des gemäß § 182 entsprechend anzuwendenden § 361 Abs. 2 dritter Satz des Allgemeinen Sozialversicherungsgesetzes ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
+(2) Wird wahrgenommen, daß Waisenrenten(Pensionen), Kinderzuschüsse zu Pensionen oder Versehrtengeld gemäß § 149g Abs. 1 Z 2 vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen. Bei Auszahlung des Versehrtengeldes gemäß § 149g Abs. 1 Z 2 an eine andere Person als den Versehrten selbst hat der Versicherungsträger die widmungsgemäße Verwendung des Versehrtengeldes zu beobachten.
+(3) Kostenzuschüsse (§ 80), die einem gemäß § 2 Abs. 1 Z 2 Versicherten gebühren, sowie Kosten(Teil)ersätze für Ersatzarbeitskräfte gemäß §§ 148u und 148y Abs. 1 Z 2 nach Arbeitsunfällen oder Berufskrankheiten von Versicherten gemäß § 3 Abs. 1 Z 2 können auch an die Person ausgezahlt werden, die gemäß § 30 Abs. 2 die Beiträge für diesen Versicherten schuldet.
+(4) Von der dem Anspruchsberechtigten gebührenden Pension (Pensionssonderzahlung) ist die Hälfte dem Ehegatten des Pensionsberechtigten auszuzahlen, sofern dieser den land(forst)wirtschaftlichen Betrieb mit dem Pensionsberechtigten auf gemeinsame Rechnung und Gefahr in der Mindestdauer von 120 Kalendermonaten geführt bzw. mindestens in diesem Ausmaß im Betrieb des Pensionsberechtigten hauptberuflich mitgearbeitet hat.
+(5) Ist bei der Feststellung des Pensionsanspruches die Wartezeit
+- 1. überhaupt entfallen (§ 111 Abs. 2) oder
+- 2. für eine Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit erfüllt worden,
+so tritt an die Stelle der Voraussetzung nach Abs. 4 das Erfordernis einer gemeinsamen Betriebsführung bzw. hauptberuflichen Mitarbeit in den Fällen der Z 1 in der Mindestdauer von 24 Kalendermonaten, in den Fällen der Z 2 in der Mindestdauer von 60 Kalendermonaten.
+(6) Als Pension im Sinne des Abs. 4 gilt jede aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit gebührende Leistung nach diesem Bundesgesetz, bestehend aus Steigerungsbetrag (§ 130), Kinderzuschüssen (§ 135) sowie einer Erhöhung nach § 134a Abs. 1, einschließlich Ausgleichszulage, jedoch vermindert um die auf gesetzlichen Vorschriften beruhenden Abzüge.
+(7) Ein Auszahlungsanspruch nach Abs. 4 besteht nicht, wenn und solange der Ehegatte des Pensionsberechtigten
+- 1. auf Grund dieses oder eines anderen Bundesgesetzes in einer Pensionsversicherung pflichtversichert ist oder auf Grund einer solchen Pflichtversicherung eine Leistung aus einem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit bzw. Erwerbsunfähigkeit bezieht;
+- 2. auf Grund einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft oder zu von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds steht, wenn ihm aus diesem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenuß zusteht, oder wenn er auf Grund eines solchen Dienstverhältnisses einen Ruhegenuß bezieht;
+- 3. als Bezieher einer Geldleistung nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, oder nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, bzw. als Bezieher einer Überbrückungshilfe nach dem Überbrückungshilfegesetz, BGBl. Nr. 174/1963, in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz versichert ist oder Anspruch auf Kranken- oder Wochengeld aus der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz hat, auch wenn dieser Anspruch ruht;
+- 4. im Anschluß an eine Pflichtversicherung oder im Anschluß an den Anspruch auf Kranken- oder Wochengeld oder im Anschluß an die Anstaltspflege ordentlichen oder außerordentlichen Präsenzdienst bzw. Zivildienst leistet;
+- 5. gemäß § 221 dieses Bundesgesetzes von der Pflichtversicherung in der Pensionsversicherung befreit ist;
+- 6. nicht der Pflichtversicherung unterliegt, weil dessen Berufsgruppe auf Grund eines Antrages nach § 5 des Gewerblichen Sozialversicherungsgesetzes von der Pflichtversicherung in der Pensionsversicherung ausgenommen ist.
+(8) Der Auszahlungsanspruch entsteht mit dem Ersten des dem Einlangen des Antrages auf getrennte Auszahlung der Pension beim Versicherungsträger zweitfolgenden Kalendermonates, frühestens jedoch mit dem Ersten des Kalendermonates, der dem Anfall der Pension des Ehegatten folgt. Er endet
+- 1. mit dem Letzten des Kalendermonates, der dem Zutreffen der Voraussetzungen des Abs. 7 oder dem Tod des Ehegatten des Pensionsberechtigten oder der Rechtskraft des Urteils über die Nichtigerklärung, Aufhebung oder Scheidung der Ehe folgt,
+- 2. im Falle des Todes des Pensionsberechtigten mit dem Erlöschen des Pensionsanspruches.
+(9) Der Ehegatte des Pensionsberechtigten kann auf eine bereits erwirkte Auszahlung nach Abs. 4 verzichten und einen ausgesprochenen Verzicht widerrufen. Verzicht und Widerruf bedürfen zu ihrer Rechtswirksamkeit der schriftlichen Form und werden mit dem Letzten des dem Einlangen der Verzichtserklärung bzw. mit dem Ersten des dem Einlangen der Widerrufserklärung beim Versicherungsträger zweitfolgenden Kalendermonates wirksam.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40006093","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
@@ -1190,6 +1235,19 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
+## § 97
+<!-- {"label":"§ 97","id":"NOR40006126","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Leistungen aus dem Versicherungsfall der Mutterschaft**
+§ 97. (1) Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
+(2) Die Leistungen aus dem Versicherungsfall der Mutterschaft gemäß Abs. 4 bis 7 gebühren auch für die im § 78 Abs. 2 genannten Angehörigen und für die gemäß § 78 Abs. 7 in der Satzung den Angehörigen gleichgestellten Personen.
+(3) Die Leistungen im Falle der Mutterschaft für die Ehegattin eines Versicherten werden auch nach der Auflösung der Ehe durch Tod des Versicherten, Aufhebung oder Scheidung gewährt, wenn die Entbindung vor dem Ablauf des 302. Tages nach der Auflösung der Ehe stattfindet.
+(4) Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern werden in entsprechender Anwendung der §§ 84, 85 und 88 gewährt.
+(5) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 86 bis 88 gewährt.
+(6) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
+(7) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) längstens für zehn Tage zu gewähren; die Bestimmungen der §§ 90 bis 93 sind hiebei entsprechend anzuwenden. Wenn es der Zustand der Wöchnerin oder die Entfernung ihres Wohnsitzes erfordert, sind auch die Beförderungskosten in die oder aus der Anstalt zu übernehmen.
+(8) Betriebshilfe oder Wochengeld (§ 98) oder Teilzeitbeihilfe (§ 99) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
+
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40006127","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -1472,6 +1530,18 @@ Beitragszeit der freiwilligen Versicherung.
 - 4. Sind für ein und denselben Kalendermonat
   - a) die Z 1 und 3 anzuwenden, so ist dieser Monat als Versicherungsmonat sowohl gemäß Z 1 als auch gemäß Z 3 zu zählen;
 
+## § 110a
+<!-- {"label":"§ 110a","id":"NOR40006147","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Berücksichtigung von Versicherungsmonaten**
+§ 110a. (1) Für die Feststellung der Erfüllung der Wartezeit (§ 111), die Bildung der Bemessungsgrundlagen (§§ 113 und 114), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 116), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 118), für die Erfüllung der Anspruchsvoraussetzungen gemäß § 122 Abs. 1 Z 2 und für die Bemessung des Steigerungsbetrages (§ 130) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+Beitragsmonat der Pflichtversicherung,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten gemäß den § 107a oder § 107b,
+Beitragsmonat der freiwilligen Versicherung,
+Ersatzmonat gemäß § 107a oder § 107b,
+leistungsunwirksamer Ersatzmonat
+(2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
+
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40006148","since":"1998-08-01","amended_by":"BGBl. I Nr. 140/1998"} -->
 
@@ -1520,6 +1590,22 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 - 6. die Zeit zwischen dem Eintritt des Versicherungsfalles und dem Stichtag, wenn jedoch der Antrag auf eine Leistung gemäß § 104 Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungsfalles gestellt wird, zwischen dem Zeitpunkt der Antragstellung und dem Stichtag (§ 104 Abs. 2);
 - 7. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruch geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruch geendet hat.
 
+## § 113
+<!-- {"label":"§ 113","id":"NOR40006150","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Bemessungsgrundlage**
+§ 113. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 118) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 134 liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf volle Schilling aufzurunden.
+(2) Bei der Anwendung des Abs. 1 bleiben außer Betracht:
+  - 1. a) Beitragsmonate nach diesem Bundesgesetz, die vor dem 1. Jänner 1972 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+  - b) Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz, die vor dem 1. Jänner 1956 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+  - c) Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz, die vor dem 1. Jänner 1958 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+- 2. Beitragsmonate der freiwilligen Versicherung, die auch Zeiten enthalten, während welcher Krankengeld, Arbeitslosengeld, Notstandshilfe oder Karenzgeld aus gesetzlicher Versicherung bezogen wurde, wenn es für den Versicherten günstiger ist; dies gilt entsprechend auch für Beitragsmonate der Pflichtversicherung, welche Zeiten enthalten, während welcher berufliche Maßnahmen der Rehabilitation (§ 153 dieses Bundesgesetzes sowie §§ 198 bzw. 303 des Allgemeinen Sozialversicherungsgesetzes und § 161 des Gewerblichen Sozialversicherungsgesetzes) gewährt wurden bzw. Zeiten einer Beschäftigung enthalten, zu deren Ausübung ihn diese Maßnahmen befähigt haben;
+- 3. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, während welcher der Versicherte eine Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice bezogen hat;
+- 4. Beitragsmonate der Pflichtversicherung, die Zeiten nach den §§ 225 Abs. 1 Z 5 zweiter Halbsatz bzw. 226 Abs. 2 lit. c zweiter Halbsatz des Allgemeinen Sozialversicherungsgesetzes enthalten;
+- 5. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, für die aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer an den Dienstgeber ein besonderer Pensionsbeitrag geleistet worden ist, sofern für diese Zeiten ein Überweisungsbetrag nach § 167 dieses Bundesgesetzes bzw. § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. § 175 des Gewerblichen Sozialversicherungsgesetzes geleistet worden ist;
+- 6. Beitragsmonate der Pflichtversicherung, die Zeiten des Bezuges einer Lehrlingsentschädigung gemäß § 17 des Berufsausbildungsgesetzes enthalten.
+(3) Die Bemessungsgrundlage nach Abs. 1 ist für alle Versicherungsmonate anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt wird.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40006153","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -1541,17 +1627,22 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 **Bemessungsgrundlage in besonderen Fällen**
 § 117. Läßt sich eine Bemessungsgrundlage gemäß § 113 Abs. 1 nicht ermitteln, so ist die Bemessungsgrundlage gleich einem Vierzehntel der Bemessungsgrundlage, die für die Leistungen der Unfallversicherung gilt bzw. die bei einem Arbeitsunfall zum Stichtag gegolten hätte.
 
-## § 118a
-<!-- {"label":"§ 118a","id":"NOR40006158","since":"1993-07-01"} -->
+## § 118
+<!-- {"label":"§ 118","id":"NOR40006157","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
 
-**Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage bei gleichzeitiger Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten (Beschäftigungen)**
-§ 118a. (1) Übt ein nach diesem Bundesgesetz in der Pensionsversicherung Pflichtversicherter in einem Kalenderjahr auch eine oder mehrere Erwerbstätigkeit(en) bzw. Beschäftigung(en) aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz begründet (begründen), so sind allen monatlichen Beitragsgrundlagen gemäß § 242 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes im Kalenderjahr sechs Siebentel der Beitragsgrundlagen im Kalenderjahr nach diesem Bundesgesetz und (oder) sechs Siebentel der Beitragsgrundlagen im Kalenderjahr nach dem Gewerblichen Sozialversicherungsgesetz zuzuschlagen.
-(2) Der nach Abs. 1 ermittelte Betrag ist durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung zu teilen, wobei sich deckende Beitragsmonate nur einmal zu zählen sind.
-(3) Die nach Abs. 2 ermittelte monatliche Beitragsgrundlage darf sechs Siebentel der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung (§ 23 Abs. 9) nicht übersteigen.
-(4) Den monatlichen Beitragsgrundlagen gemäß Abs. 2 und 3 in einem Kalenderjahr sind die gemäß § 242 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes zu berücksichtigenden Sonderzahlungen und ein Siebentel der Beitragsgrundlagen aller in der Pensionsversicherung nach diesem Bundesgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz im Kalenderjahr erworbenen Versicherungsmonate zuzuschlagen. Alle zugeschlagenen Beträge dürfen zusammen den für Sonderzahlungen vorgesehenen Höchstbetrag gemäß § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht überschreiten.
-(5) Aus der gemäß Abs. 4 ermittelten Summe ist für jedes Kalenderjahr eine monatliche Gesamtbeitragsgrundlage zu ermitteln, indem diese Summe durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird, wobei sich deckende Beitragsmonate nur einmal zu zählen sind. Die monatliche Gesamtbeitragsgrundlage darf die im jeweiligen Beitragsjahr geltende bzw. in Geltung gestandene Höchstbeitragsgrundlage (§ 23 Abs. 9) in der Pensionsversicherung nicht überschreiten.
-(6) Monatliche Gesamtbeitragsgrundlagen (Abs. 5) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß § 134 in Geltung stehenden Aufwertungsfaktor (§ 45) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 45) zu vervielfachen.
-(7) Ein Beitragsmonat mit Beitragsgrundlagen nach diesem Bundesgesetz und nach dem Allgemeinen Sozialversicherungsgesetz oder nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz und dem Gewerblichen Sozialversicherungsgesetz gilt nur in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz als erworben. Ein Beitragsmonat mit Beitragsgrundlagen nach diesem Bundesgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gilt nur in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz als erworben.
+**Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage**
+§ 118. (1) Die für die Bildung der Bemessungsgrundlage gemäß § 113 heranzuziehenden monatlichen Gesamtbeitragsgrundlagen sind unter Bedachtnahme auf die Absätze 2 bis 6 und 8 zu berechnen.
+(2) Die Beitragsgrundlagen der Pflichtversicherung gemäß § 118c in einem Kalenderjahr sind zusammenzuzählen. Hiebei sind die Beitragsgrundlagen gemäß § 118c für Zeiten vor dem 1. Jänner 1971 mit dem Faktor zu vervielfachen, der sich aus der Teilung des für das Jahr 1970 geltenden Aufwertungsfaktors (§ 45) durch den der zeitlichen Lagerung der Beitragsgrundlagen entsprechenden Aufwertungsfaktor ergibt. Der Faktor ist auf drei Dezimalstellen zu runden. Liegen in einem Kalenderjahr auch Beitragsgrundlagen der Pflichtversicherung nach den §§ 243, 244 und 251 Abs. 4 ASVG und (oder) gemäß § 127c GSVG vor, sind der Summe der Beitragsgrundlagen der Pflichtversicherung gemäß § 118c die Jahresbeitragsgrundlagen nach dem Allgemeinen Sozialversicherungsgesetz gemäß Abs. 3 und 4 und Sonderzahlungen nach den jeweils in Geltung gestandenen Vorschriften und bis zu dem sich aus § 54 Abs. 1 ASVG ergebenden Höchstbetrag und (oder) die Beitragsgrundlagen der Pflichtversicherung gemäß § 127c GSVG zuzuschlagen.
+(3) Jahresbeitragsgrundlage für Beitragszeiten der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz in Beitragsmonaten der Pflichtversicherung:
+Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der innerhalb des entsprechenden Kalenderjahres in Beitragsmonaten der Pflichtversicherung (§ 110 in Verbindung mit § 110a Abs. 1 und § 120 Abs. 7) liegenden Beitragstagen der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz zu vervielfachen. Im Falle einer durchlaufenden Versicherung ist ein voller Kalendermonat jedenfalls mit 30 Tagen zu zählen ohne Bedachtnahme darauf, nach welchen Beitragszeiträumen die Beiträge bemessen bzw. abgerechnet wurden.
+(4) Jahresbeitragsgrundlage für Versicherungszeiten mit Ausnahme von Beitragszeiten der Pflichtversicherung in Beitragsmonaten der Pflichtversicherung:
+Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der innerhalb des entsprechenden Kalenderjahres in Beitragsmonaten der Pflichtversicherung liegenden Tagen erworbener Versicherungszeiten (Versicherungstage) nach dem Allgemeinen Sozialversicherungsgesetz, soweit sie nicht auch Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz und dem Gewerblichen Sozialversicherungsgesetz sind, unter Bedachtnahme auf Abs. 3 letzter Satz zu vervielfachen. Die Tagesbeitragsgrundlage ist dabei mit der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1 ASVG) zu begrenzen. Für einen Beitragsmonat der Pflichtversicherung, der auch neutrale Zeiten der im § 234 Abs. 1 Z 5, 6 und 10 ASVG genannten Art oder Zeiten enthält, in denen nach § 138 Abs. 1 ASVG kein Anspruch auf Krankengeld bestanden hat, gelten die Tage dieser Zeiten als Versicherungstage.
+(5) Bei der Ermittlung der Jahresbeitragsgrundlagen gemäß Abs. 3 und 4 bleibt bei der Vervielfachung der Tagesbeitragsgrundlage der unmittelbar vor dem Stichtag liegende Beitragsmonat der Pflichtversicherung außer Betracht. In diesem Fall ist die Jahresbeitragsgrundlage im Verhältnis der Gesamtzahl der Beitragsmonate der Pflichtversicherung im Kalenderjahr zur Zahl der bei der Vervielfachung der Tagesbeitragsgrundlage berücksichtigten Beitragsmonate der Pflichtversicherung zu erhöhen. Ist in einem Kalenderjahr an Beitragsmonaten der Pflichtversicherung nur der unmittelbar vor dem Stichtag liegende vorhanden, ist bei der Ermittlung der Jahresbeitragsgrundlage gemäß Abs. 3 die Tagesbeitragsgrundlage mit 30 zu vervielfachen.
+(6) Aus der Summe der Beitragsgrundlagen gemäß Abs. 2 ist für jedes Kalenderjahr eine monatliche Gesamtbeitragsgrundlage zu ermitteln, indem diese Summe durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird. Die monatliche Gesamtbeitragsgrundlage darf den Betrag der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage (§ 23 Abs. 9 lit. a) in der Pensionsversicherung nicht übersteigen.
+(7) Soweit Beitragsgrundlagen der freiwilligen Versicherung zu berücksichtigen sind, ist unter entsprechender Anwendung der Abs. 2 bis 6 für jedes der in Betracht kommenden Beitrags- bzw. Kalenderjahre eine monatliche Gesamtbeitragsgrundlage der freiwilligen Versicherung zu ermitteln.
+(8) Monatliche Gesamtbeitragsgrundlagen (Abs. 6 bzw. Abs. 7) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß § 134 in Geltung stehenden Aufwertungsfaktor (§ 45) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 45) zu vervielfachen.
+(9) Das Beitragsjahr umfaßt den Beitragszeitraum (§ 44 Abs. 2 ASVG), in den der 1. Jänner eines Jahres fällt, und die folgenden vollen Beitragszeiträume dieses Jahres.
+(10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 118b
 <!-- {"label":"§ 118b","id":"NOR40006159","since":"1998-08-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -1561,6 +1652,19 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 (2) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei einem der beteiligten Versicherungsträger den Antrag stellen, ihm (ihr) den auf den Überschreitungsbetrag (Abs. 1) entfallenden Beitrag oder den gemäß § 29 zur Höherversicherung nicht anrechenbaren Beitrag zu erstatten, wobei der halbe Beitragssatz nach Abs. 1 anzuwenden ist.
 (3) Der nach Abs. 1 oder Abs. 2 zu erstattende Betrag ist dem auszahlenden Versicherungsträger aus dem Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) zu ersetzen.
 (4) Die Abs. 1 bis 3 sind auf die Fälle eines Anrechnungsbetrages gemäß § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, mit der Maßgabe anzuwenden, daß der Antrag gemäß Abs. 2 binnen sechs Monaten nach dem Ende des Anspruches auf Bezüge oder auf Bezugsfortzahlung nach dem Bundesbezügegesetz für den gesamten Zeitraum der Funktionsausübung gemäß § 12 des Bundesbezügegesetzes gestellt werden kann.
+
+## § 118c
+<!-- {"label":"§ 118c","id":"NOR40006160","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Beitragsgrundlage**
+§ 118c. Beitragsgrundlage ist für Beitragszeiten
+- 1. nach dem 31. Dezember 1977 die Beitragsgrundlage gemäß § 12 des Bauern-Pensionsversicherungsgesetzes bzw. gemäß § 23 dieses Bundesgesetzes;
+- 2. der Pflichtversicherung in den Kalenderjahren 1971 bis einschließlich 1977, die sich aus der Anlage 1 zu diesem Bundesgesetz ergebende Beitragsgrundlage; hiebei gilt ein Versicherungsmonat in der Versicherungsklasse erworben, in die der Versicherte für Zwecke der Bemessung der Beiträge eingereiht war;
+- 3. der Pflichtversicherung vor dem 1. Jänner 1971 die sich aus der Anlage 1 zu diesem Bundesgesetz für das Kalenderjahr 1970 ergebende Beitragsgrundlage; hiebei gilt ein Versicherungsmonat in der Versicherungsklasse erworben, in die der Versicherte für Zwecke der Bemessung der Beiträge einzureihen gewesen wäre;
+- 4. der Weiter- oder Selbstversicherung nach dem 31. Dezember 1977 die Beitragsgrundlage gemäß § 17 des Bauern-Pensionsversicherungsgesetzes bzw. gemäß § 28 dieses Bundesgesetzes;
+- 5. der Weiter- oder Selbstversicherung in den Kalenderjahren 1971 bis einschließlich 1977 die sich aus der Anlage 1 zu diesem Bundesgesetz ergebende Beitragsgrundlage; lit. b ist hiebei entsprechend anzuwenden;
+- 6. der Weiter- oder Selbstversicherung vor dem 1. Jänner 1971 die sich aus der Anlage 1 zu diesem Bundesgesetz für das Kalenderjahr 1970 in der Versicherungsklasse I ergebende Beitragsgrundlage;
+- 7. nach § 106 Abs. 1 Z 6 die Beitragsgrundlage gemäß § 12 Abs. 1 des Bundesbezügegesetzes bzw. die der Bemessung der Pensionsbeiträge gemäß den §§ 12, 19a und 23g des Bezügegesetzes zugrundeliegenden Bezüge, soweit hiefür gemäß § 49h Abs. 3 des Bezügegesetzes ein Überweisungsbetrag geleistet worden ist.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR40006161","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -1576,6 +1680,36 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (2) Die Kindeseigenschaft besteht auch nach der Vollendung des 18. Lebensjahres, wenn und solange das Kind
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR40006162","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
+§ 120. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Bauern-Pensionsversicherung als auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Gewerblichen Selbständigen-Pensionsversicherung erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der Erwerbsunfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
+(2) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 104 Abs. 2) Versicherungsmonate nur in einer der im Abs. 1 genannten Pensionsversicherungen vor, so ist der Versicherte dieser Pensionsversicherung zugehörig.
+(3) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 104 Abs. 2) Versicherungsmonate in mehreren der im Abs. 1 genannten Pensionsversicherungen vor, so ist der Versicherte der Pensionsversicherung, in der die größere oder größte Zahl von Versicherungsmonaten vorliegt, wenn aber die gleiche Zahl von Versicherungsmonaten vorliegt, der Pensionsversicherung zugehörig, in der der letzte Versicherungsmonat vorliegt. Liegen in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate, so ist der Versicherte der Pensionsversicherung zugehörig, in der der letzte Versicherungsmonat vorliegt. Die Bestimmungen des § 245 Abs. 7 des Allgemeinen Sozialversicherungsgesetzes sind anzuwenden.
+(4) Für die Anwendung der Abs. 1 bis 3
+- a) zählen Kalendermonate, während derer ein Anspruch auf eine laufende Leistung aus einer der im Abs. 1 genannten Pensionsversicherungen gegeben war, als Ersatzmonate jener Pensionsversicherung, in der der Anspruch auf die Leistung (Gesamtleistung) bescheidmäßig festgestellt worden war; war der Leistungsanspruch aus der knappschaftlichen Pensionsversicherung gegeben, gelten die vollen Kalendermonate dieses Leistungsanspruches wie Beitragsmonate der Pflichtversicherung in der knappschaftlichen Pensionsversicherung;
+- b) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+Beitragsmonat der Pflichtversicherung und Beitragsmonat nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten gemäß § 107a oder § 107b,
+Beitragsmonat der freiwilligen Versicherung,
+Ersatzmonat gemäß § 107a oder § 107b,
+leistungsunwirksamer Ersatzmonat;
+bei Versicherungsmonaten gleicher Art gilt nachstehende Reihenfolge:
+Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz,
+Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz,
+Pensionsversicherung nach diesem Bundesgesetz.
+(Anm.: lit. c aufgehoben durch BGBl. Nr. 337/1993)
+(5) Ein Versicherter, der von der Pensionsversicherung nach diesem Bundesgesetz in die Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in die Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz oder aus der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz in die Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz übergetreten war, ist für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit (der geminderten Arbeitsfähigkeit) oder des Todes, wenn der Versicherungsfall durch einen Arbeitsunfall (§§ 175 und 176 des Allgemeinen Sozialversicherungsgesetzes) oder eine Berufskrankheit (§ 177 des Allgemeinen Sozialversicherungsgesetzes) herbeigeführt worden ist, der (die) nach dem Übertritt eingetreten ist, jedenfalls der Pensionsversicherung zugehörig, in der er bei Eintritt des Versicherungsfalles für die Unfallversicherung versichert war.
+(6) Für Maßnahmen der Rehabilitation und der Gesundheitsvorsorge (Abschnitt V) sind
+- a) Versicherte jener Pensionsversicherung zugehörig, in der sie zuletzt versichert waren; war ein Versicherter zuletzt in mehreren Pensionsversicherungen versichert, dann gilt für die Feststellung der Zugehörigkeit die Reihenfolge des Abs. 4 lit. b;
+- b) Pensionisten jener Pensionsversicherung zugehörig, aus der ihnen der Pensionsanspruch zusteht.
+Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung der Zugehörigkeit in der Rehabilitation und der Gesundheitsvorsorge als Versicherter.
+(7) Ist ein Versicherter gemäß den Abs. 2 bis 5 der Pensionsversicherung nach diesem Bundesgesetz zugehörig, so hat der Versicherungsträger die Bestimmungen dieses Bundesgesetzes mit folgender Maßgabe anzuwenden:
+- 1. Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gelten als Beitragsmonate nach diesem Bundesgesetz. Ersatzmonate nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gelten als Ersatzmonate nach diesem Bundesgesetz. Neutrale Zeiten nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gelten als neutrale Zeiten nach diesem Bundesgesetz.
+- 2. Beiträge zur Höherversicherung gemäß § 248 ASVG und gemäß § 141 Abs. 1 GSVG gelten als Beiträge zur Höherversicherung im Sinne des § 132 Abs. 1.
+- 3. Bei Anwendung der Bestimmungen des § 134 sind die Alterspension gemäß § 253 Abs. 2 ASVG bzw. § 130 Abs. 2 GSVG der Alterspension gemäß § 121 Abs. 2 gleichzuhalten.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR40006163","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -2439,6 +2573,17 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 
 **Einleitung von Maßnahmen der Rehabilitation des Versicherungsträgers**
 § 155. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR40006253","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Übergangsgeld**
+§ 156. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 153 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der neunten Woche ab Gewährung dieser Maßnahmen. Werden in den Fällen des § 182 Z 2 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
+(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 78) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Die Berechnungsgrundlage darf die Bemessungsgrundlage (§ 113 Abs. 1 bzw. 117) nicht übersteigen. Das Übergangsgeld ist unter Bedachtnahme auf § 45 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
+(3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
+(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Arbeitslosengeld nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
+(5) Während der Dauer einer Ausbildung gemäß § 153 Abs. 2 Z. 1 kann der Versicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 151) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
+(6) Der Versicherungsträger kann für die Dauer der Gewährung der im § 150a Abs. 2 bezeichneten medizinischen Maßnahmen der Rehabilitation an Angehörige (§ 151) dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen gewähren, wenn der Versicherte im Zusammenhang mit der Inanspruchnahme der Rehabilitation durch den Angehörigen in dieser Zeit eine erhebliche finanzielle Mehrbelastung zu tragen hat.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR40006254","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
