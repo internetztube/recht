@@ -1,0 +1,113 @@
+---
+title: "Schülerbeihilfengesetz 1983"
+short: "Schülerbeihilfengesetz 1983"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 455/1983"
+source_id: "10009531"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Schülerbeihilfengesetz 1983
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12121082","since":"1983-09-09"} -->
+
+**ARTIKEL I**
+**(Verfassungsbestimmung)**
+Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer Art. 14a des Bundes-Verfassungsgesetzes in der Fassung von 1929 etwas anderes vorsieht.
+
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR12121090","since":"1983-09-09"} -->
+
+**Vermögen**
+§7. (1) Vermögen im Sinne dieses Bundesgesetzes ist bei unbeschränkt Vermögensteuerpflichtigen (§1 Abs.1 Z1 Vermögensteuergesetz1954) das steuerpflichtige Vermögen im Sinne des §7 Z1 lit.a des Vermögensteuergesetzes1954. Bei beschränkt Vermögensteuerpflichtigen sowie bei Personen, die im Inland nicht vermögensteuerpflichtig sind, ist vom Inlandsvermögen zuzüglich des Wertes des erklärten ausländischen Vermögens auszugehen.
+(2) Wird das Vermögen im Sinne des Abs.1 für den in §9 Abs.4 Z1 und §11 Abs.5 Z1 umschriebenen Personenkreis nicht nachgewiesen beziehungsweise nicht glaubhaft gemacht, ist das Vermögen unter sinngemäßer Anwendung des §184 der Bundesabgabenordnung zu schätzen.
+(BGBl. Nr.115/1982, Art.I Z5)
+
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR12121091","since":"1983-09-09"} -->
+
+**Günstiger Schulerfolg**
+§8. (1) Der günstige Schulerfolg ist gegeben:
+- 1. für die Schulbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 2,8 hat,
+- 2. für die Heimbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 3,1 hat.
+(BGBl. Nr.183/1974, Art.I Z4 lit.a)
+(2) Beim Besuch eines Gymnasiums oder Realgymnasiums für Berufstätige ist der günstige Schulerfolg für das erste Sommerhalbjahr und das allenfalls diesem vorangehende Winterhalbjahr gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs.1 entspricht. In der Folge sind für die Beurteilung des günstigen Schulerfolges jeweils das Winter- und Sommerhalbjahr zusammenzufassen, wobei der günstige Schulerfolg durch die Ablegung der in den genannten Zeitraum fallenden Abschlußprüfungen mit einem Notendurchschnitt von höchstens 3,1 und der uneingeschränkten Eignung zum Aufsteigen in das nächstfolgende Winterhalbjahr erbracht wird; liegt für die Feststellung des Schulerfolges nur eine Abschlußprüfung vor, so genügt deren positive Ablegung und die uneingeschränkte Eignung zum Aufsteigen in das nächstfolgende Winterhalbjahr. (BGBl. Nr.183/1974, Art.I Z4 lit.b)
+(3) Der günstige Schulerfolg für den Bezug einer Beihilfe im ersten Jahr des Besuches einer berufsbildenden Schule für Berufstätige ist gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs.1 entspricht.
+(4) An den Schulen für den medizinisch-technischen Fachdienst sowie an Bundeshebammenlehranstalten ist der Nachweis des günstigen Schulerfolges zu erbringen:
+- 1. im ersten Jahr der Ausbildung durch Vorlage eines Jahreszeugnisses über die neunte Schulstufe, das den Bestimmungen des Abs.1 entspricht;
+- 2. im zweiten bzw. dritten Jahr der Ausbildung durch Vorlage einer Bestätigung der Schulleitung über die jeweils im vorangegangenen Jahr der Ausbildung abgelegten Einzelprüfungen, deren Notendurchschnitt
+  - a) für die Schulbeihilfe nicht schlechter als 2,8,
+  - b) für die Heimbeihilfe nicht schlechter als 3,1 sein darf;
+welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedachtnahme auf die Ausbildungs- und Prüfungsvorschriften durch Verordnung festzulegen.
+(BGBl. Nr.183/1974, Art.I Z4 lit.c)
+
+## Art. 2 § 14
+<!-- {"label":"Art. 2 § 14","id":"NOR12121097","since":"1983-09-09"} -->
+
+**Anträge**
+§14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden.
+(2) Sofern der Schüler minderjährig ist, sind die Anträge von den Erziehungsberechtigten einzubringen.
+(3) Die Anträge sind zusammen mit den vorgeschriebenen Nachweisen der Bedürftigkeit bei der in erster Instanz zuständigen Behörde einzubringen.
+(4) Unvollständige Anträge sind zur Ergänzung zurückzustellen; bis zum Ablauf des Unterrichtsjahres nicht ergänzte Anträge gelten als zurückgezogen. (BGBl. Nr.115/1982, Art.I Z11)
+(5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen. Die Angaben über Vermögensverhältnisse im Sinne dieses Bundesgesetzes sind von den Personen, deren Vermögen zur Beurteilung der Bedürftigkeit heranzuziehen ist, zu unterfertigen. (BGBl. Nr.115/1982, Art.I Z11)
+(6) Die Erfüllung der Voraussetzungen des §2 Abs.1 Z3 und Abs.2 sowie der §§8 und 12 Abs.4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen. (BGBl. Nr.115/1982, Art.I Z11)
+
+## Art. 2 § 16
+<!-- {"label":"Art. 2 § 16","id":"NOR12121099","since":"1983-09-09"} -->
+
+**Besondere Verfahrensvorschriften**
+§16. (1) Die Beihilfen gemäß §§9 und 11 sind jeweils für ein Schuljahr zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst und den Bundeshebammenlehranstalten gilt jeweils ein Jahr der Ausbildung als Schuljahr. (BGBl. Nr.285/1972, Art.I Z5; BGBl. Nr.183/1974, Art.I Z10)
+(2) Die Anwendung des §57 des Allgemeinen Verwaltungsverfahrensgesetzes1950 ist auch ohne Vorliegen der dort angeführten Voraussetzungen auf Verfahren auf Grund dieses Bundesgesetzes zulässig.
+(3) Ausfertigungen, die in Lochkartentechnik oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+(4) Berufungen gegen Bescheide, in denen das Erlöschen und das Sinken des Anspruches auf Beihilfe bei geänderter Bedürftigkeit festgestellt wird, haben keine aufschiebende Wirkung.
+(5) Wird der Bezug einer Beihilfe erschlichen, so ist der Bescheid, mit dem sie zuerkannt wird, nichtig.
+(6) über Anträge in Schülerbeihilfenangelegenheiten ist ohne unnötigen Aufschub, spätestens aber binnen drei Monaten, zu entscheiden. (BGBl. Nr.285/1972, Art.I Z6)
+
+## Art. 2 § 18
+<!-- {"label":"Art. 2 § 18","id":"NOR12121101","since":"1983-09-09"} -->
+
+**Auszahlung und Ausmaß der Beihilfen**
+§18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe unverzüglich nach ihrer Zuerkennung zu überweisen. (BGBl. Nr.285/1972, Art.I Z1)
+(2) Die Beihilfen gemäß §§9 und 11 gebühren nur im halben Ausmaße, sofern der Schüler während der ersten Hälfte der im betreffenden Schuljahr vorgesehenen Unterrichtszeit stirbt, die österreichische Staatsbürgerschaft verliert oder einen den Beihilfenanspruch begründenden Schulbesuch abbricht. Bricht der Schüler den Schulbesuch innerhalb des ersten Unterrichtsmonates in einem Schuljahr ab, besteht kein Anspruch auf Beihilfen. Ferner gebührt die Heimbehilfe nur im halben Ausmaß, sofern die Voraussetzungen des §11 Abs.1 in der ersten Hälfte der im betreffenden Schuljahr vorgesehenen Unterrichtszeit wegfallen; fallen die Voraussetzungen des §11 Abs.1 innerhalb des ersten Unterrichtsmonates weg, besteht kein Anspruch auf Heimbeihilfe. (BGBl. Nr.285/1972, Art.I Z7)
+(3) Die Beihilfen gemäß §§9 und 11 gebühren im vollen Ausmaß bzw. gemäß Abs.2 im halben Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate. (BGBl. Nr.115/1982, Art.I Z15)
+(4) Die besondere Schulbeihilfe gemäß §10 ist möglichst in dem Monat auszuzahlen, für den sie gebührt. (BGBl. Nr.285/1972, Art.I Z8)
+(5) Die einem minderjährigen Schüler gebührenden Beihilfen sind dem Erziehungsberechtigten auszuzahlen, zu dessen Haushalt der Schüler gehört; mit der schriftlichen Zustimmung dieses Erziehungsberechtigten sind sie dem Schüler selbst oder der natürlichen oder juristischen Person auszuzahlen, bei der der Schüler wohnt. (BGBl. Nr.285/1972, Art.I Z8)
+(6) (Entfällt; BGBl. Nr.285/1972, Art.I Z8; BGBl. Nr.230/1977, Art.I Z11)
+
+## Art. 2 § 19
+<!-- {"label":"Art. 2 § 19","id":"NOR12121102","since":"1983-09-09"} -->
+
+**Meldungen**
+§ 19. Sofern ein Ansuchen um Beihilfen gemäß §§ 9 und 11 gestellt worden ist, sind Sachverhalte, die eine Minderung der Beihilfe oder einen Entfall des Anspruches auf Grund des § 18 Abs. 2, eine Minderung der Beihilfe auf Grund des § 20 oder eine Rückzahlung gemäß § 21 Abs. 1 Z 3 begründen, unverzüglich zu melden.
+(BGBl. Nr. 230/1977, Art. I Z 20)
+
+## Art. 2 § 20
+<!-- {"label":"Art. 2 § 20","id":"NOR12121103","since":"1983-09-09"} -->
+
+**Minderung von Beihilfen**
+§ 20. Wurde die Beihilfe auf Grund einer Schätzung gemäß § 3 Abs. 3 bis 5 oder gemäß § 17 wegen Aufgabe oder Einschränkung der Berufstätigkeit bewilligt und wurde wieder eine Berufstätigkeit aufgenommen oder die eingeschränkte Berufstätigkeit wieder ausgeweitet, ist die Beihilfe entsprechend zu mindern. § 17 Abs. 2 ist sinngemäß anzuwenden.
+(BGBl. Nr. 183/1974, Art. I Z 12)
+
+## Art. 2 § 22
+<!-- {"label":"Art. 2 § 22","id":"NOR12121106","since":"1983-09-09"} -->
+
+**Freiheit von Stempel- und Rechtsgebühren sowie von Bundesverwaltungsabgaben**
+§ 22. Die durch dieses Bundesgesetz veranlaßten Schriften sind von Stempel- und Rechtsgebühren sowie von Bundesverwaltungsabgaben befreit.
+(BGBl. Nr. 285/1972, Art. I Z 10; BGBl. Nr. 183/1974, Art. I Z 14)
+
+## Art. 2 § 23
+<!-- {"label":"Art. 2 § 23","id":"NOR12121107","since":"1983-09-09"} -->
+
+**Strafbestimmungen**
+§23. Wer wissentlich unwahre oder unvollständige Angaben macht und dadurch eine Beihilfe erlangt oder zu erlangen sucht und wer hiebei wissentlich Hilfe leistet, macht sich einer Verwaltungsübertretung schuldig und wird mit einer Geldstrafe bis zu 30000S oder mit Arrest bis zu sechs Wochen bestraft, falls die Tat nicht nach anderen Bestimmungen mit strengeren Strafen bedroht ist.
+(BGBl. Nr.285/1972, Art.I Z10; BGBl. Nr.183/1974, Art.I Z15)
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12121110","since":"1983-09-09"} -->
+
+**ARTIKEL III**
+Mit der Vollziehung des Art. I ist die Bundesregierung betraut.
