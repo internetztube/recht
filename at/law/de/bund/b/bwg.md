@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055597","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12055878","since":"1997-07-01","amended_by":"BGBl. I Nr. 63/1997"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -63,7 +63,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055598","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12055599","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -836,7 +836,7 @@ Geschäftstages zu halten. Der Bundesminister für Finanzen kann diesen Hunderts
 (9) Der Bundesminister für Finanzen kann durch Verordnung die Aktiv- und Passivposten gemäß Abs. 6 ergänzen sowie die in den Abs. 1 bis 3 genannten Hundertsätze um jeweils höchstens 10 vH herabsetzen, wenn durch die Entwicklung der Devisenmärkte Risiken bestehen, die in diesen Bestimmungen noch nicht berücksichtigt sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12052395","since":"1994-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR12055629","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Großveranlagungen**
 § 27. (1) Kreditinstitute und Kreditinstitutsgruppen haben das besondere bankgeschäftliche Risiko einer Großveranlagung jederzeit angemessen zu begrenzen.
@@ -1545,20 +1545,20 @@ verlangen.
 (3) Das übergeordnete Kreditinstitut hat dem Bundesminister für Finanzen Name, Rechtsform, Sitz und Sitzstaat einer übergeordneten Finanz-Holdinggesellschaft sowie etwaige Änderungen unverzüglich schriftlich anzuzeigen. Der Bundesminister für Finanzen hat der Europäischen Kommission und den zuständigen Behörden der Mitgliedstaaten eine Liste dieser Finanz-Holdinggesellschaften zu übermitteln.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12052442","since":"1994-01-01"} -->
+<!-- {"label":"§ 74","id":"NOR12055477","since":"1997-07-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 **Meldungen**
 § 74. (1) Die Kreditinstitute haben unverzüglich nach Ablauf eines jeden Kalendermonates dem Bundesminister für Finanzen Monatsausweise entsprechend der in der Verordnung gemäß Abs. 5 vorgesehenen Gliederung zu übermitteln.
 (2) Die Kreditinstitute haben binnen vier Wochen nach Ablauf jeden Kalendervierteljahres dem Bundesminister für Finanzen Quartalsberichte zu übermitteln, die die Posten der Gewinn- und Verlustrechnung zu diesem Stichtag entsprechend der in der Verordnung gemäß Abs. 5 vorgesehenen Gliederung ausweisen.
 (3) Die Oesterreichische Nationalbank hat auf Grund der Monatsausweise und Quartalsberichte zur Einhaltung der Bestimmungen der §§ 22 bis 27 und 29 und der hiezu erlassenen Verordnungen dem Bundesminister für Finanzen gutachtliche Äußerungen zu erstatten.
 (4) Die Kreditinstitute haben in den Monatsausweisen (Abs. 1) auch auszuweisen:
-- 1. Die Höhe der einzelnen aushaftenden Großveranlagungen und die Verpflichteten gesondert; dies gilt nicht für Großveranlagungen gemäß § 27 Abs. 6 Z 3 und 4;
+- 1. Die Höhe der einzelnen Großveranlagungen, sowohl gemäß § 27 Abs. 2 berechnet, als auch nach Anwendung der in § 27 Abs. 3 genannten Gewichtungen, sowie die Verpflichteten gesondert;
 - 2. die Höhe der offenen Positionen gemäß § 26 in der entsprechenden Aufgliederung;
 - 3. die Berechnung der Einhaltung der Liquiditätsbestimmungen auf Grund von Restlaufzeiten ab dem 1. Jänner 1996.
 (5) Der Bundesminister für Finanzen hat die Gliederung der Monatsausweise und Quartalsberichte durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat er auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen. Er ist ermächtigt, durch Verordnung auf die Übermittlung nach Abs. 1 und 2 zu verzichten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12055478","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 75","id":"NOR12055641","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Großkreditmeldung**
 § 75. (1) Jedes Kredit- und Finanzinstitut sowie jedes Unternehmen der Vertragsversicherung hat der Oesterreichischen Nationalbank zu melden:
@@ -1600,7 +1600,7 @@ Der Bundesminister für Finanzen kann die Oesterreichische Nationalbank mit der 
 (9) Dem Staatskommissär und dessen Stellvertreter ist von der Aufsichtsbehörde eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht. Jedem Kreditinstitut, bei dem ein Staatskommissär und dessen Stellvertreter bestellt sind, ist ein von der Aufsichtsbehörde zu bestimmender und an sie zu entrichtender jährlicher Pauschalbetrag (Aufsichtsgebühr) vorzuschreiben. Die Aufsichtsgebühr hat in einem angemessenen Verhältnis zu den mit der Aufsicht verbundenen Aufwendungen zu stehen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12055480","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 77","id":"NOR12055642","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Internationale Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch den Bundesminister für Finanzen an ausländische Bankaufsichtsbehörden ist zulässig, wenn
@@ -1889,7 +1889,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 § 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 300 000 S. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12056904","since":"1994-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 97","id":"NOR12056905","since":"1997-07-01","amended_by":"BGBl. I Nr. 11/1998"} -->
 
 § 97. (1) Der Bundesminister für Finanzen hat den Kreditinstituten für folgende Beträge Zinsen vorzuschreiben:
 - 1. 2 vH der Unterschreitung der erforderlichen Eigenmittel gemäß § 22 Abs. 1 in Verbindung mit § 103, gerechnet pro Jahr für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
@@ -1995,7 +1995,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Hinsichtlich der Prospektpflicht für die Umtauschaktien sind § 3 Abs. 1 Z 7 und 8 und Abs. 2 KMG sowie § 75 Abs. 2 Z 2 BörseG anzuwenden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12055658","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 103","id":"NOR12055648","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
