@@ -3096,16 +3096,6 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 410b. (1) Mit dem Tod des Verurteilten erlischt die Verbindlichkeit zur Zahlung von Geldstrafen, soweit sie noch nicht vollzogen worden sind.
 (2) Abs. 1 gilt dem Sinne nach für den Verfalls- und Wertersatz und für die Abschöpfung der Bereicherung.
 
-## § 411
-<!-- {"label":"§ 411","id":"NOR12030742","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
-
-§ 411. (1) Eine im Gesetze nicht vorgesehene Nachsicht oder Milderung der Strafe steht nur dem Bundespräsidenten zu.
-(2) Gnadengesuche haben keine aufschiebende Wirkung. Der Bundesminister für Justiz kann jedoch in Übereinstimmung mit dem Bundespräsidenten aus Anlaß eines Gnadengesuches oder erwogenen Gnadenerweises eine vorläufige Hemmung des Strafvollzuges zur Durchführung der erforderlichen Erhebungen und zur Einholung von Stellungnahmen der Gerichte und staatsanwaltschaftlichen Behörden anordnen. Die vorläufige Hemmung darf nicht für mehr als sechs Monate angeordnet werden. Zeiten eines aus anderen Gründen erfolgten Strafaufschubes und die im § 3 StVG bestimmte Monatsfrist sind in die Frist von sechs Monaten nicht einzurechnen. Während der vorläufigen Hemmung ist die Wirksamkeit einer schon erlassenen Strafvollzugsanordnung aufgeschoben. Im übrigen sind Gnadengesuche, sofern nicht in einzelnen Fällen etwas anderes angeordnet wird, nach den folgenden Bestimmungen zu behandeln.
-(3) Bringt ein Verurteilter nach Antritt der Strafe beim Leiter der Anstalt zum Vollzug von Freiheitsstrafen oder bei dem mit einer Nachschau beauftragten Beamten ein Gnadengesuch an, so ist es mit der Äußerung des Anstaltsleiters über das Betragen und den Gesundheitszustand des Strafgefangenen dem Gerichte zu übermitteln, das in erster Instanz erkannt hat.
-(4) Dieses Gericht, an das auch alle anderen Gnadengesuche zu leiten sind, hat das Gesuch zu prüfen und zurückzuweisen, wenn es nicht findet, daß wichtige Gründe für die Milderung oder Nachsicht der Strafe sprechen. Im entgegengesetzten Falle legt es das Gesuch mit seinem Antrage dem Gerichtshof zweiter Instanz vor, der darüber nach Anhörung des Oberstaatsanwaltes Beschluß faßt und das Gesuch entweder zurückweist oder mit seinem Antrage dem Bundesministerium für Justiz vorlegt. Hat über das Urteil der Oberste Gerichtshof auf Grund des § 288 Abs. 2 Z. 3 oder des § 351 entschieden, so ist der das Gnadengesuch befürwortende Antrag des Gerichtshofes zweiter Instanz an den Obersten Gerichtshof zu richten; der Oberste Gerichtshof entscheidet nach Anhörung des Generalprokurators, ob das Gesuch zurückzuweisen oder beim Bundesministerium für Justiz zu befürworten sei.
-(5) Gegen die Zurückweisung eines Gnadengesuches durch eines der genannten Gerichte ist keine Beschwerde zulässig.
-(6) Die vorstehenden Bestimmungen gelten auch für Gesuche um gnadenweise Tilgung einer Verurteilung. Betrifft das Gesuch mehrere Verurteilungen, so kommt die Prüfung des Gesuches jenem Gericht zu, das zuletzt entschieden hat, unter Gerichten verschiedener Ordnung aber dem Gerichtshof erster Instanz, der zuletzt entschieden hat. Betrifft das Gesuch nur ausländische Verurteilungen, so kommt die Prüfung dem Gerichtshof erster Instanz zu, in dessen Sprengel der Verurteilte seinen Wohnsitz oder Aufenthalt hat, sonst dem Landesgericht für Strafsachen Wien. (BGBl. Nr. 423/1974, Art. I Z. 119)
-
 ## § 412
 <!-- {"label":"§ 412","id":"NOR12030743","since":"1975-12-31"} -->
 
@@ -3816,6 +3806,52 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 
 § 506. (1) Soldaten sind bei ihrer Vernehmung als Beschuldigte, Zeugen oder Sachverständige um ihren Standeskörper und Dienstgrad und, wenn sie als Beschuldigte vernommen werden, auch um den Tag zu befragen, an dem ihr Präsenzdienst begonnen hat (§§ 166, 199 und 240).
 (2) Der Dienstgrad und der Standeskörper des Beschuldigten sind in der Anklageschrift (§ 207 Abs. 2 Z. 1), im Strafantrag (§ 484), in der Urteilsausfertigung (§ 270 Abs. 2 Z. 2), in der öffentlichen Vorladung (§ 423 Z. 1), in Steckbriefen und Personsbeschreibungen (§ 416) und in allen Benachrichtigungen militärischer Stellen (§ 503) anzugeben.
+
+## § 507
+<!-- {"label":"§ 507","id":"NOR12036501","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+
+**XXX. Hauptstück**
+**Vom Gnadenverfahren**
+§ 507. Eine Begnadigung steht nur dem Bundespräsidenten auf Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers für Justiz zu (Art. 65 Abs. 2 lit. c, Art. 67 Abs. 1 B-VG). Eine Begnadigung kann von Amts wegen oder aus Anlaß eines Gesuches vorgeschlagen werden; ein Recht darauf besteht nicht.
+
+## § 508
+<!-- {"label":"§ 508","id":"NOR12036502","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+
+§ 508. Gnadengesuche sind beim Bundesminister für Justiz einzubringen; bei Gerichten oder anderen Justizbehörden einlangende Gesuche sind unverzüglich und unmittelbar an den Bundesminister für Justiz weiterzuleiten.
+
+## § 509
+<!-- {"label":"§ 509","id":"NOR12036503","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+
+§ 509. Der Bundesminister für Justiz kann zur Klärung der Voraussetzungen für die Erstattung von Gnadenvorschlägen
+- 1. Erhebungen durchführen, die Sicherheitsbehörden und andere geeignete Stellen um Erhebungen ersuchen oder die Staatsanwaltschaften mit deren Veranlassung beauftragen;
+- 2. Gerichten, insbesondere jenen, die in erster Instanz erkannt oder die Strafe mit der Entscheidung über ein Rechtsmittel festgesetzt haben, Gelegenheit zur Stellungnahme geben sowie Stellungnahmen staatsanwaltschaftlicher und anderer Behörden einholen.
+
+## § 510
+<!-- {"label":"§ 510","id":"NOR12036504","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+
+§ 510. (1) Gnadengesuche haben keine aufschiebende Wirkung.
+(2) Der Bundespräsident kann auf Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers für Justiz (§ 507) zunächst eine Hemmung des Vollzuges der Strafe anordnen.
+(3) Eine Hemmung des Vollzuges der Strafe hat der Bundesminister für Justiz dem Verurteilten, dem Gesuchsteller und dem Gericht, das in erster Instanz erkannt hat, mitzuteilen.
+(4) Die Hemmung endet, sobald die Verständigung von der Begnadigung oder die Mitteilung, daß das Gnadengesuch erfolglos geblieben ist, bei dem Gericht einlangt, das in erster Instanz erkannt hat. Sie endet jedoch spätestens sechs Monate nach dem Einlangen der Mitteilung nach Abs. 3 bei Gericht, sofern der Bundespräsident nicht neuerlich eine Hemmung anordnet (Abs. 2).
+(5) Nach Beendigung der Hemmung ist der Verurteilte, sofern eine Strafe zu vollziehen ist, aufzufordern, die Freiheitsstrafe anzutreten (§ 3 Abs. 2 Strafvollzugsgesetz) oder die Geldstrafe zu zahlen (§ 409 Abs. 1).
+(6) Der Verurteilte kann auch vor Beendigung der Hemmung die Freiheitsstrafe antreten oder die Geldstrafe zahlen.
+
+## § 511
+<!-- {"label":"§ 511","id":"NOR12036505","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+
+§ 511. (1) Eine vom Bundespräsidenten ausgesprochene Begnadigung ist dem Verurteilten durch den Bundesminister für Justiz mitzuteilen. Dieser hat überdies den Gesuchsteller, das Gericht, das in erster Instanz erkannt hat, die Bundespolizeidirektion Wien (§ 1 Abs. 2 Strafregistergesetz) und, wenn der Verurteilte in einer Justizanstalt angehalten wird, den Leiter dieser Anstalt zu verständigen.
+(2) Bleibt ein Gnadengesuch erfolglos, so hat der Bundesminister für Justiz davon den Verurteilten, den Gesuchsteller und das Gericht, das in erster Instanz erkannt hat, zu verständigen.
+
+## § 512
+<!-- {"label":"§ 512","id":"NOR12036506","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+
+§ 512. (1) Gnadenweise gemilderte oder umgewandelte Strafen stehen den von den Gerichten ausgesprochenen Strafen gleich.
+(2) Die Anordnung des Vollzuges solcher Strafen und die sonst auf Grund einer Begnadigung oder einer Hemmung des Vollzuges von Strafen zu treffenden Verfügungen kommen dem Vorsitzenden (Einzelrichter) des Gerichtes zu, das in erster Instanz erkannt hat.
+
+## § 513
+<!-- {"label":"§ 513","id":"NOR12036507","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+
+§ 513. Bei den Erhebungen im Gnadenverfahren sind die für Amtshandlungen der Verwaltungsbehörden im Dienste der Strafrechtspflege geltenden Vorschriften sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12160233","since":"1986-01-01"} -->
