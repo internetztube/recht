@@ -907,6 +907,14 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 (3) Die Befreiung nach Abs. 1 besteht für Rechtsurkunden und sonstige Schriften nur so lange, als diese zur Begründung und Abwicklung der dort bezeichneten Rechtsverhältnisse verwendet werden. Wird davon ein anderer Gebrauch gemacht, so sind die in Betracht kommenden Abgaben nachträglich zu entrichten.
 (4) Das Disziplinarverfahren gegen Bedienstete der Versicherungsträger und des Hauptverbandes ist von den Stempel- und Rechtsgebühren befreit.
 
+## § 111
+<!-- {"label":"§ 111","id":"NOR12093589","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
+
+**ABSCHNITT VIII.**
+**Strafbestimmungen.**
+**Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
+§ 111. Dienstgeber und sonstige nach § 36 meldepflichtige Personen (Stellen), im Falle einer Bevollmächtigung nach § 35 Abs. 3 oder § 36 Abs. 2 die Bevollmächtigten, die der ihnen aufgrund dieses Bundesgesetzes obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen bzw. zur Übermittlung von Meldungsabschriften an den Dienstnehmer nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht verweigern, den gehörig ausgewiesenen Bediensteten der Versicherungsträger während der Betriebszeit keine Einsicht in alle Geschäftsbücher und Belege sowie sonstigen Aufzeichnungen, die für das Versicherungsverhältnis von Bedeutung sind, gewähren oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geldstrafe von 10 000 S bis 30 000 S, im Wiederholungsfall mit Geldstrafe von 30 000 S bis 50 000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
+
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12093590","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 

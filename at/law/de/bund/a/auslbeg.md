@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12097729","since":"1994-01-01","amended_by":"BGBl. Nr. 501/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12111066","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
 
 Abschnitt I
 Allgemeine Bestimmungen
@@ -24,14 +24,14 @@ Geltungsbereich
 - b) Ausländer hinsichtlich ihrer wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten an Unterrichtsanstalten oder an Instituten wissenschaftlichen, kulturellen oder sozialen Charakters, die auf Grund eines zwischenstaatlichen Kulturabkommens errichtet wurden;
 - c) Ausländer hinsichtlich ihrer Tätigkeiten in diplomatischen oder berufskonsularischen Vertretungen oder in mit diplomatischen Vorrechten ausgestatteten zwischenstaatlichen Organisationen oder in ständigen Vertretungen bei solchen Organisationen oder hinsichtlich ihrer Tätigkeiten als Bedienstete solcher Ausländer;
 - d) Ausländer hinsichtlich ihrer seelsorgerischen Tätigkeiten im Rahmen von gesetzlich anerkannten Kirchen und Religionsgesellschaften;
-- e) Ausländer hinsichtlich ihrer Tätigkeiten als Besatzungsmitglieder von See- und Binnenschiffen;
+- e) Ausländer hinsichtlich ihrer Tätigkeiten als Besatzungsmitglieder von See- und Binnenschiffen, es sei denn, sie üben eine Tätigkeit bei einem Unternehmen mit Sitz im Bundesgebiet aus;
 - f) Ausländer hinsichtlich ihrer Tätigkeiten als Ferialpraktikanten;
 - g) Ausländer hinsichtlich ihrer Tätigkeiten als Berichterstatter für ausländische Medien in Wort, Ton und Bild für die Dauer ihrer Akkreditierung als Auslandskorrespondenten beim Bundeskanzleramt sowie Ausländer hinsichtlich ihrer für die Erfüllung der Aufgaben dieser Berichterstatter unbedingt erforderlichen Tätigkeiten für die Dauer ihrer Notifikation beim Bundeskanzleramt;
 - h) Ausländer, für die das Bundesgesetz über die Gleichstellung von Südtirolern mit österreichischen Staatsbürgern auf bestimmten Verwaltungsgebieten, BGBl. Nr. 57/1979, gilt, hinsichtlich ihrer Tätigkeit als Außerordentliche Universitätsprofessoren, Universitäts- oder Hochschulassistenten;
 - i) Ausländer hinsichtlich ihrer Tätigkeit als Honorarprofessoren, Gastprofessoren, Lektoren, Instruktoren, Lehrbeauftragte oder Vertragsassistenten an österreichischen Universitäten, an der Akademie der bildenden Künste oder an Kunsthochschulen;
 - j) Ausländer hinsichtlich ihrer Tätigkeit im Rahmen von Aus- und Weiterbildungs- oder Forschungsabkommen mit den Europäischen Gemeinschaften;
 - k) Ausländer italienischer Staatsangehörigkeit, die in der Region Trentino-Südtirol das aktive Wahlrecht zu sämtlichen politischen Vertretungskörpern besitzen oder bei Erreichung des gesetzlichen Mindestalters besitzen würden, bei Aufnahme einer Beschäftigung in den Bundesländern Tirol und Vorarlberg unter der Voraussetzung, daß Gegenseitigkeit besteht;
-- l) Ausländer, die Ehegatten österreichischer Staatsbürger sind, sowie Kinder (einschließlich Adoptiv- und Stiefkinder) österreichischer Staatsbürger, die noch nicht 21 Jahre alt sind oder denen der österreichische Staatsbürger Unterhalt gewährt;
+- l) Ausländer, die Ehegatten österreichischer Staatsbürger sind, sowie Kinder (einschließlich Adoptiv- und Stiefkinder) österreichischer Staatsbürger, die noch nicht 21 Jahre alt sind oder denen der österreichische Staatsbürger Unterhalt gewährt, sofern sie über eine Aufenthaltsbewilligung nach dem Aufenthaltsgesetz, BGBl. Nr. 466/1992, in der Fassung BGBl. Nr. 351/1995, verfügen;
 - m) Staatsangehörige eines EWR-Mitgliedstaates sowie Ehegatten eines Staatsangehörigen eines EWR-Mitgliedstaates, der eine selbständige oder unselbständige Beschäftigung ausübt, sowie die Kinder dieses Staatsangehörigen, die noch nicht 21 Jahre alt sind oder denen er Unterhalt gewährt, selbst wenn sie nicht die Staatsangehörigkeit eines EWR-Mitgliedstaates besitzen.
 (3) Zwischenstaatliche Vereinbarungen über die Beschäftigung von Ausländern werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 (4) Der Bundesminister für soziale Verwaltung kann nach Anhörung des Ausländerausschusses (§ 22) durch Verordnung weitere Ausnahmen vom Geltungsbereich dieses Bundesgesetzes festlegen, sofern es sich um ähnliche wie die in Abs. 2 aufgezählten Personengruppen handelt und es die allgemeine Lage und Entwicklung des Arbeitsmarktes unter besonderer Berücksichtigung der Schutzinteressen der betroffenen inländischen Arbeitnehmer zuläßt.
@@ -275,14 +275,14 @@ durch Verordnung festlegen, daß die Erteilung von Beschäftigungsbewilligungen 
 - c) gleichgültig ob Kontingente festgesetzt sind, in den Fällen des Abs. 1 lit. a oder e für bestimmte fachliche Bereiche.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12097748","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+<!-- {"label":"§ 14a","id":"NOR12111072","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
 
 Abschnitt IIa
 Arbeitserlaubnis
 Voraussetzungen und Geltungsbereich
 § 14a. (1) Einem Ausländer ist auf Antrag eine Arbeitserlaubnis auszustellen, wenn der Ausländer in den letzten 14 Monaten insgesamt 52 Wochen im Bundesgebiet im Sinne des § 2 Abs. 2 mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war.
-(2) Die Arbeitserlaubnis berechtigt den Ausländer zur Aufnahme einer Beschäftigung im Sinne des § 2 Abs. 2 in jenem Bundesland, für welches die Arbeitserlaubnis ausgestellt wurde, es sei denn, der Geltungsbereich ist durch eine Verordnung gemäß § 14b eingeschränkt.
-(3) Die Arbeitserlaubnis ist für den Bereich jenes Bundeslandes auszustellen, in welchem die letzte Beschäftigungsbewilligung erteilt oder die erlaubte Beschäftigung zuletzt ausgeübt wurde. Der örtliche Geltungsbereich kann bei wechselnden Beschäftigungsorten bei einem Arbeitgeber oder bei saisonell bedingten unterschiedlichen Beschäftigungsorten auf den Bereich mehrerer Bundesländer ausgedehnt werden.
+(2) Die Arbeitserlaubnis berechtigt den Ausländer zur Aufnahme einer Beschäftigung im Sinne des § 2 Abs. 2 in jenem Bundesland, für welches die Arbeitserlaubnis ausgestellt wurde, es sei denn, der Geltungsbereich ist durch eine Verordnung gemäß § 14b eingeschränkt. Der örtliche Geltungsbereich der Arbeitserlaubnis erfaßt bei wechselnden Beschäftigungsorten bei einem Arbeitgeber alle betroffenen Bundesländer.
+(3) Die Arbeitserlaubnis ist für den Bereich jenes Bundeslandes auszustellen, in welchem die letzte Beschäftigungsbewilligung erteilt oder die erlaubte Beschäftigung zuletzt ausgeübt wurde. Der örtliche Geltungsbereich kann bei saisonal bedingten unterschiedlichen Beschäftigungsorten auf den Bereich mehrerer Bundesländer ausgedehnt werden.
 (4) Die Arbeitserlaubnis darf für höchstens zwei Jahre ausgestellt werden. Der Ablauf der Arbeitserlaubnis wird während der Dauer eines Lehrverhältnisses und der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung gehemmt. § 7 Abs. 5 gilt entsprechend.
 
 ## § 14b
@@ -503,16 +503,24 @@ Verhältnis zur Aufenthaltsberechtigung
 innerhalb von drei Tagen der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zu melden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12109380","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 27","id":"NOR12111077","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
 
 Rechtshilfe
 § 27. (1) Alle Behörden und Ämter, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Träger der Sozialversicherung und der Hauptverband der Sozialversicherungsträger haben im Rahmen ihres Wirkungsbereiches die Arbeitsinspektorate, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, gespeicherte Daten (§ 31 Abs. 3 Z 15 des Allgemeinen Sozialversicherungsgesetzes) über die Versicherungszeiten auf automationsunterstütztem Weg den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
-(2) Die Arbeitsinspektorate, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice sind verpflichtet, die Träger der Krankenversicherung zu verständigen, wenn der begründete Verdacht besteht, daß ein Verstoß gegen eine sozialversicherungsrechtliche Meldepflicht vorliegt.
+(2) Die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice und die Arbeitsinspektorate haben die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeteten (Anm.: richtig: begründeten) Verdacht gelangen, daß bei der Beschäftigung von Ausländern eine Übertretung sozialversicherungsrechtlicher, finanzrechtlicher oder gewerberechtlicher Vorschriften vorliegt.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (4) Die Arbeitsinspektorate, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice sind berechtigt, der nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Ausländers zuständigen Fremdenpolizeibehörde oder der nach § 6 Abs. 4 des Aufenthaltsgesetzes zuständigen Behörde die Erledigung der Anträge auf Ausstellung einer Sicherungsbescheinigung und auf Erteilung einer Beschäftigungsbewilligung zur Kenntnis zu bringen.
+(5) Gelangt eine Behörde oder öffentlich-rechtliche Körperschaft im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht, daß eine Übertretung nach diesem Bundesgesetz vorliegt, so ist sie verpflichtet, die zuständigen Geschäftsstellen des Arbeitsmarktservice oder das zuständige Arbeitsinspektorat zu verständigen.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12111078","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
+
+Datenübermittlung
+§ 27a. (1) Die Geschäftsstellen des Arbeitsmarktservice sind verpflichtet, der Arbeitsinspektion alle zur Wahrnehmung der in den §§ 26, 27 und 28a AuslBG übertragenen Aufgaben notwendigen persönlichen, auf das Arbeits- und Beschäftigungsverhältnis bezogenen Daten von ausländischen Arbeitnehmern und deren Arbeitgebern automationsunterstützt in einer für die Arbeitsinspektion technisch geeigneten Form kostenlos zu übermitteln.
+(2) Die Übermittlung von Daten durch die Arbeitsinspektorate an die Geschäftsstellen des Arbeitsmarktservice zur Wahrnehmung der diesen in diesem Bundesgesetz übertragenen Aufgaben ist zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12109381","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 28","id":"NOR12111079","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
@@ -520,15 +528,15 @@ Rechtshilfe
   - a) entgegen dem § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§ 4) erteilt noch eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§ 15) ausgestellt wurde, oder
   - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne daß für den Ausländer eine Beschäftigungsbewilligung (§ 18 Abs. 1, 4 und 7) erteilt wurde, oder
   - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt,
-bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafen von 5 000 S bis zu 60 000 S, im Falle der erstmaligen und weiteren Wiederholung von 10 000 S bis zu 120 000 S, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 10 000 S bis zu 120 000 S, im Falle der erstmaligen und weiteren Wiederholung von 20 000 S bis zu 240 000 S;
+bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafen von 10 000 S bis zu 60 000 S, im Falle der erstmaligen und weiteren Wiederholung von 20 000 S bis zu 120 000 S, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 20 000 S bis zu 120 000 S, im Falle der erstmaligen und weiteren Wiederholung von 40 000 S bis zu 240 000 S;
 - 2. wer
   - a) entgegen dem § 3 Abs. 3, 4 und 5 einen Ausländer beschäftigt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
   - b) entgegen dem § 18 Abs. 3, 5 und 6 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
   - c) entgegen dem § 26 Abs. 1 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer nicht bekanntgibt (Anm.: richtig: bekannt gibt), die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte nicht erteilt oder in die erforderlichen Unterlagen nicht Einsicht gewährt,
-  - d) entgegen dem § 26 Abs. 2 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
+  - d) entgegen dem § 26 Abs. 2 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
   - e) entgegen dem § 26 Abs. 3 die Durchführung der Amtshandlung beeinträchtigt, oder
-  - f) entgegen dem § 26 Abs. 4 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung die Nachweisung oder die Überprüfung der Identität einer Person, die sich an einem im § 26 Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufgehalten hat, verweigert,
-mit Geldstrafe von 2 000 S bis zu 30 000 S;
+  - f) entgegen dem § 26 Abs. 4 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern die Nachweisung oder die Überprüfung der Identität einer Person, die sich an einem im § 26 Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufgehalten hat, verweigert,
+mit Geldstrafe von 2 000 S bis 30 000 S, im Fall der lit. c bis f von 30 000 S bis 50 000 S;
 - 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit einer Geldstrafe von 5 000 S bis 30 000 S;
 - 4. wer
   - a) entgegen dem § 3 Abs. 6 einen Ausländer beschäftigt, ohne den Bescheid über die für seine Beschäftigung erteilte Beschäftigungsbewilligung am Arbeitsplatz zur Einsichtnahme bereitzuhalten, oder
@@ -538,22 +546,31 @@ mit Geldstrafe bis zu 10 000 S.
 (2) Die Verjährungsfrist (§ 31 Abs. 2 des Verwaltungsstrafgesetzes - VStG 1950, BGBl. Nr. 172) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
+(5) Die Bezirksverwaltungsbehörde hat bei Übertretungen nach Abs. 1 Z 1 die unberechtigte Beschäftigung eines Ausländers zu schlechteren Lohn- und Arbeitsbedingungen als sie die jeweils anzuwendenden Normen der kollektiven Rechtsgestaltung vorsehen, bei der Strafbemessung als besonders erschwerend zu berücksichtigen.
+(6) Gemäß Abs. 1 Z 1 ist neben dem Beschäftiger auch sein Auftraggeber (Generalunternehmer) zu bestrafen, sofern der Auftrag im Rahmen der Tätigkeit des Auftraggebers als Unternehmer erfolgt.
+(7) Wird ein Ausländer in Betriebsräumen, an Arbeitsplätzen oder auf auswärtigen Arbeitsstellen eines Unternehmens angetroffen, die im allgemeinen Betriebsfremden nicht zugänglich sind, ist das Vorliegen einer nach diesem Bundesgesetz unberechtigten Beschäftigung von der Bezirksverwaltungsbehörde ohne weiteres anzunehmen, wenn der Beschäftiger nicht glaubhaft macht, daß eine unberechtigte Beschäftigung nicht vorliegt.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12109382","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 28a","id":"NOR12111081","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
 
-**Beteiligung am Verwaltungsstrafverfahren**
-§ 28a. Das Arbeitsinspektorat hat im Verwaltungsstrafverfahren Parteistellung und ist berechtigt, Berufung gegen Bescheide sowie Einspruch gegen Strafverfügungen zu erheben. Der Bundesminister für Arbeit und Soziales ist berechtigt, gegen Entscheidungen der unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben.
+**Beteiligung am Verwaltungsstrafverfahren und Bestellung von verantwortlichen Beauftragten**
+§ 28a. (1) Das Arbeitsinspektorat hat in Verwaltungsstrafverfahren nach § 28 Abs. 1 Z 1, nach § 28 Abs. 1 Z 2 lit. c bis f dann, wenn die Übertretung die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes durch das Arbeitsinspektorat betrifft, Parteistellung und ist berechtigt, Berufung gegen Bescheide sowie Einspruch gegen Strafverfügungen zu erheben.
+(2) Stellt das Arbeitsinspektorat eine Übertretung fest, die nach
+- 1. § 28 Abs. 1 Z 1,
+- 2. § 28 Abs. 1 Z 2 lit. c bis f
+zu bestrafen ist, hat das Arbeitsinspektorat Strafanzeige an die zuständige Verwaltungsstrafbehörde zu erstatten, im Fall der Z 2 nur dann, wenn die Übertretung die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes durch das Arbeitsinspektorat betrifft. Mit der Anzeige ist ein bestimmtes Strafausmaß zu beantragen.
+(3) Die Bestellung von verantwortlichen Beauftragten gemäß § 9 Abs. 2 und 3 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52, in der jeweils geltenden Fassung, für die Einhaltung dieses Bundesgesetzes wird erst rechtswirksam, nachdem beim zuständigen Arbeitsinspektorat eine schriftliche Mitteilung über die Bestellung samt einem Nachweis der Zustimmung des Bestellten eingelangt ist. Dies gilt nicht für die Bestellung von verantwortlichen Beauftragten auf Verlangen der Behörde gemäß § 9 Abs. 2 VStG.
+(4) Der Arbeitgeber hat den Widerruf der Bestellung und das Ausscheiden von verantwortlichen Beauftragten nach Abs. 3 dem zuständigen Arbeitsinspektorat unverzüglich schriftlich mitzuteilen.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR12097773","since":"1993-07-01","amended_by":"BGBl. Nr. 463/1993"} -->
+<!-- {"label":"§ 28b","id":"NOR12111082","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
 
 **Zentrale Verwaltungsstrafevidenz**
-§ 28b. (1) Für Zwecke der Ausstellung von Bescheinigungen an Bieter, Bewerber und Subunternehmer bei der Vergabe öffentlicher Aufträge hat der Bundesminister für Arbeit und Soziales eine zentrale Evidenz über Verwaltungsstrafen gemäß § 28 Abs. 1 Z 1 zu führen.
-(2) Der Bundesminister für Arbeit und Soziales hat einem Bieter, Bewerber oder Subunternehmer auf dessen Antrag eine Bescheinigung darüber auszustellen, daß eine wesentliche Verletzung des Ausländerbeschäftigungsgesetzes durch ihn nicht festgestellt wurde, wenn weder der Antragsteller selbst gemäß § 28 Abs. 1 Z 1 nach dem 31. Oktober 1993 rechtskräftig bestraft wurde noch eine nach dem 31. Oktober 1993 erfolgte rechtskräftige Bestrafung wegen der Verletzung der genannten Bestimmung vorliegt, für die der Antragsteller gemäß § 9 Abs. 7 VStG in der jeweils geltenden Fassung zu haften hat.
-(3) Die Ausstellung einer Bescheinigung nach Abs. 2 darf wegen der ersten nach dem 31. Oktober 1993 erfolgten rechtskräftigen Bestrafung gemäß § 28 Abs. 1 Z 1 nicht verweigert werden. Ein wegen einer Übertretung des § 28 Abs. 1 Z 1 verhängtes Straferkenntnis ist bei der Ausstellung einer Bescheinigung nach Abs. 2 im Fall der zweiten Bestrafung nach Ablauf von einem Jahr, im Fall der dritten und jeder weiteren Bestrafung nach Ablauf von zwei Jahren nach Rechtskraft nicht mehr zu berücksichtigen.
-(4) Eine Bescheinigung gemäß Abs. 2 ist trotz Vorliegens einer nach Abs. 3 zu berücksichtigenden rechtskräftigen Bestrafung gemäß § 28 Abs. 1 Z 1 auszustellen, wenn der Antragsteller nachweist, daß die sozialversicherungsrechtlichen Vorschriften hinsichtlich der Beschäftigung aller Ausländer eingehalten wurden, für deren Beschäftigung die Strafe ausgesprochen wurde, sofern die Meldung zur Sozialversicherung längstens drei Tage nach Beginn der Beschäftigung, jedoch vor Beginn der behördlichen Verfolgungshandlung erfolgte. Wird ein Arbeitgeber am ersten Tag des Dienstverhältnisses behördlich betreten, so ist eine Bestrafung gemäß § 28 Abs. 1 Z 1 dann nicht zu berücksichtigen, wenn die Meldung zur Sozialversicherung bis längstens 10.00 Uhr des betreffenden Tages erfolgt ist.
-(5) Die Verwaltungsstrafbehörden sind verpflichtet, je eine Abschrift von rechtskräftigen Strafbescheiden gemäß § 28 Abs. 1 Z 1 dem Bundesminister für Arbeit und Soziales sowie den allenfalls gemäß § 9 Abs. 7 VStG Haftenden unverzüglich zu übermitteln.
+§ 28b. (1) Der Bundesminister für Arbeit und Soziales hat Unternehmern als Bietern, Bewerbern oder Subunternehmern bei der Vergabe öffentlicher Aufträge auf deren Antrag eine Bescheinigung darüber auszustellen, daß sie nicht wegen einer wesentlichen Verletzung dieses Bundesgesetzes bestraft wurden.
+(2) Eine wesentliche Verletzung dieses Bundesgesetzes liegt vor, wenn in einer Betriebsstätte oder auf einer auswärtigen Arbeitsstelle eines Unternehmens des Antragstellers Ausländer entgegen den Bestimmungen dieses Bundesgesetzes beschäftigt wurden und entweder der Antragsteller in seiner Eigenschaft als Inhaber des Unternehmens, im Fall des § 9 Abs. 1 VStG ein zur Vertretung eines Unternehmens des Antragstellers nach außen berufenes Organ oder ein gemäß § 28a Abs. 3 für ein Unternehmen des Antragstellers von diesem bestellter verantwortlicher Beauftragter nach dem 31. Oktober 1993 gemäß § 28 Abs. 1 Z 1 rechtskräftig bestraft wurde.
+(3) Für Zwecke der Ausstellung von Bescheinigungen nach Abs. 1 hat der Bundesminister für Arbeit und Soziales eine zentrale Evidenz der wegen wesentlicher Verletzungen dieses Bundesgesetzes (Abs. 2) rechtskräftig verhängten Verwaltungsstrafen zu führen.
+(4) Die Ausstellung einer Bescheinigung nach Abs. 1 darf wegen der ersten nach dem 31. Oktober 1993 erfolgten rechtskräftigen Bestrafung nicht verweigert werden. Im Fall der zweiten rechtskräftigen Bestrafung sind Strafbescheide nach Ablauf eines Jahres, im Fall jeder weiteren Bestrafung nach Ablauf von zwei Jahren nach Eintritt der Rechtskraft nicht mehr zu berücksichtigen.
+(5) Die Verwaltungsstrafbehörden und die unabhängigen Verwaltungssenate sind verpflichtet, nach Eintritt der Rechtskraft dem Bundesminister für Arbeit und Soziales unverzüglich eine Ablichtung von Strafbescheiden, die sich auf illegale Ausländerbeschäftigung in Unternehmen (Abs. 2) beziehen, zu übermitteln.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12097774","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
@@ -572,10 +589,10 @@ Untersagung der Beschäftigung
 (3) Den Bezirksverwaltungsbehörden sind die über den Arbeitgeber in der zentralen Verwaltungsstrafevidenz (§ 28b) gespeicherten und für die Untersagung relevanten Daten über rechtskräftige Bestrafungen gemäß § 28 Abs. 1 Z 1 zur Verfügung zu stellen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12109384","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 30a","id":"NOR12111083","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
 
 Einleitung des Verfahrens zur Entziehung der Gewerbeberechtigung
-§ 30a. Das Arbeitsinspektorat kann die Entziehung der Gewerbeberechtigung wegen wiederholter unerlaubter Beschäftigung von Ausländern beantragen.
+§ 30a. Das Arbeitsinspektorat kann die Entziehung der Gewerbeberechtigung wegen wiederholter unerlaubter Beschäftigung von Ausländern beantragen. Das Arbeitsinspektorat hat im Verfahren Parteistellung und ist berechtigt, Berufung gegen Bescheide zu erheben. Der Bundesminister für Arbeit und Soziales ist berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, Beschwerde an den Verwaltungsgerichtshof zu erheben.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12097777","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
