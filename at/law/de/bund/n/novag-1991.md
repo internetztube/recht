@@ -135,11 +135,12 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 § 12a. Wird ein Fahrzeug, das gemäß § 1 Z 2 der gewerblichen Vermietung dient, nach Ablauf der Vermietung im Inland nachweisbar in das Ausland verbracht, dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland an den Vermieter vergütet. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40043815","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40047783","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Mitwirkung anderer Behörden**
 § 13. (1) Im Falle einer erstmaligen Zulassung zum Verkehr im Inland hat die Zulassungsbehörde zu überprüfen, ob eine Bescheinigung im Sinne des § 10 vorliegt. Liegt keine Bescheinigung vor, so hat die Zulassungsbehörde auf Grund der zur Zulassung vorgelegten Unterlagen zu prüfen, ob das Kraftfahrzeug von einem inländischen Unternehmer im Inland erworben wurde oder von einem inländischen Unternehmer angemietet worden ist.
 (2) Liegen die Voraussetzungen des Abs. 1 nicht vor und ist der Vorgang nicht gemäß § 3 Z 2 bis 4 befreit, dann darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß hinsichtlich der Normverbrauchsabgabe gegen eine Zulassung keine steuerlichen Bedenken bestehen. Die Bescheinigung ist auszustellen, wenn der Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe entrichtet worden ist. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, dann ist die entrichtete Normverbrauchsabgabe vom Finanzamt zu erstatten.
+Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Bundesministeriums für auswärtige Angelegenheiten vorliegt, dass das Fahrzeug von der Normverbrauchsabgabe befreit ist.
 (3) Die Zollbehörden sind berechtigt zu überprüfen, ob für im Inland nicht zugelassene Fahrzeuge die Steuerpflicht gemäß § 1 Z 3 entstanden ist. Dabei ist ihr Handeln dem zuständigen Finanzamt zuzurechnen.
 
 ## § 14
