@@ -354,6 +354,28 @@ Beendigung des Schulbesuches
 (7) Wenn ein Schüler, der der allgemeinen Schulpflicht unterliegt, gemäß Abs. 2 aufhört, Schüler einer Schule zu sein, hat der Schulleiter unverzüglich den nach dem Wohnsitz des Schülers zuständigen Bezirksschulrat davon in Kenntnis zu setzen, der für die Erfüllung der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes 1985 zu sorgen hat.
 (8) Für Privatschulen gelten die vorstehenden Bestimmungen mit der Maßgabe, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12121778","since":"1992-09-01","amended_by":"BGBl. Nr. 233/1990"} -->
+
+Beurteilung der Leistungen bei der Prüfung
+§ 38. (1) Die Leistungen des Prüfungskandidaten in den einzelnen Prüfungsteilen der Vorprüfung und den einzelnen Prüfungsteilen der Klausurprüfung und der mündlichen Prüfung im Rahmen der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§ 35 Abs. 2) unter Anwendung des § 18 Abs. 2 bis 4 zu beurteilen (Teilbeurteilungen).
+(2) Auf Grund der gemäß Abs. 1 festgesetzten Teilbeurteilungen hat sowohl die Prüfungskommission der Vorprüfung als auch die der Hauptprüfung die Beurteilung der Leistungen in den einzelnen Prüfungsgebieten unter Anwendung des § 18 Abs. 2 bis 4 festzusetzen, wobei eine bessere Note als „Nicht genügend'' auch bei einer auf „Nicht genügend'' lautenden Teilbeurteilung festzusetzen ist, wenn dies dem Gesamtbild der Leistungen in dem betreffenden Prüfungsgebiet entspricht. Werden Teilbeurteilungen der Vorprüfung und der Hauptprüfung in demselben Prüfungsgebiet festgesetzt, hat die Prüfungskommission für die Hauptprüfung auf Grund dieser Teilbeurteilungen eine gemeinsame Beurteilung für das Prüfungsgebiet festzusetzen; hiebei hat eine mit „Nicht genügend'' beurteilte Fachbereichsarbeit außer Betracht zu bleiben.
+(3) Auf Grund der gemäß Abs. 2 festgesetzten Beurteilungen der Leistungen in den Prüfungsgebieten hat die Prüfungskommission für die Hauptprüfung sodann die Gesamtbeurteilung der Leistungen des Prüfungskandidaten festzusetzen.
+(4) Die Gesamtbeurteilung der Reifeprüfung hat zu lauten:
+- 1. „mit ausgezeichnetem Erfolg bestanden'', wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut'' und die übrigen Prüfungsgebiete mit „Gut'' beurteilt werden; Beurteilungen mit „Befriedigend'' hindern diese Feststellung nicht, wenn dafür gleich viele Beurteilungen mit „Sehr gut'' über die Hälfte der Prüfungsgebiete hinaus vorliegen;
+- 2. „mit gutem Erfolg bestanden'', wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend'' beurteilt wird und im übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut'' wie mit „Befriedigend'' beurteilt werden;
+- 3. „bestanden'', wenn kein Prüfungsgebiet mit „Nicht genügend'' beurteilt wird und die Voraussetzungen nach Z 1 und Z 2 nicht gegeben sind;
+- 4. „nicht bestanden'', wenn die Leistungen in einem oder in mehreren Prüfungsgebieten mit „Nicht genügend'' beurteilt werden.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12121779","since":"1992-09-01","amended_by":"BGBl. Nr. 233/1990"} -->
+
+Zusatzprüfungen zur Reifeprüfung und zur Reife- und
+Befähigungsprüfung
+§ 41. (1) Der Prüfungskandidat der Reifeprüfung oder der Reife- und Befähigungsprüfung kann im Rahmen dieser Prüfungen Zusatzprüfungen zur Reifeprüfung (§ 41 Abs. 2 und § 69 Abs. 2 des Schulorganisationsgesetzes und § 13 Abs. 2 des Land- und forstwirtschaftlichen Bundesschulgesetzes) oder Zusatzprüfungen zur Reife- und Befähigungsprüfung (§ 98 Abs. 3 und § 106 Abs. 4 des Schulorganisationsgesetzes) ablegen, wenn der Gegenstand der Zusatzprüfung an der betreffenden Schule als Unterrichtsgegenstand geführt wird. Er hat sich hiezu spätestens vier Wochen vor der Klausurprüfung beim Schulleiter anzumelden. Der Prüfungskommission (§ 35 Abs. 2) gehört in diesem Fall auch der Lehrer des Prüfungsgegenstandes der Zusatzprüfung an; er hat jedoch nur hinsichtlich dieses Prüfungsgegenstandes Stimmrecht, sofern er nicht ohnehin Mitglied der Prüfungskommission ist. Die Beurteilung der Leistungen des Prüfungskandidaten bei der Zusatzprüfung hat keinen Einfluß auf die Gesamtbeurteilung der Reifeprüfung oder der Reife- und Befähigungsprüfung; sie ist jedoch, sofern die Zusatzprüfung bestanden wird, im Reifezeugnis oder im Reifeprüfungs- oder im Reife- und Befähigungsprüfungszeugnis oder in einem gesonderten Zeugnis zu beurkunden.
+(2) Personen, die eine Reifeprüfung oder eine Reife- und Befähigungsprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen von der Schulbehörde erster Instanz zur Ablegung von Zusatzprüfungen zur Reifeprüfung oder zur Reife- und Befähigungsprüfung einer in Betracht kommenden höheren Schule zuzuweisen. Eine solche Zusatzprüfung kann auch außerhalb der Reifeprüfungstermine der betreffenden Schule stattfinden.
+(3) Die §§ 35 bis 40 sind auf die Zusatzprüfungen zur Reifeprüfung sowie zur Reife- und Befähigungsprüfung sinngemäß anzuwenden.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12121780","since":"1986-09-06"} -->
 
