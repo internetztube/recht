@@ -26,7 +26,7 @@ language_status: "official"
 § 2. Erhalter von Fachhochschul-Studiengängen können der Bund sowie andere juristische Personen des öffentlichen Rechts und juristische Personen des privaten Rechts sein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12124843","since":"1993-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR12127839","since":"1998-05-16","amended_by":"BGBl. I Nr. 72/1998"} -->
 
 Ziele und leitende Grundsätze von Fachhochschul-Studiengängen
 § 3. (1) Fachhochschul-Studiengänge sind Studiengänge auf Hochschulniveau, die einer wissenschaftlich fundierten Berufsausbildung dienen. Die wesentlichen Ziele sind:
@@ -35,7 +35,7 @@ Ziele und leitende Grundsätze von Fachhochschul-Studiengängen
 - 3. die Förderung der Durchlässigkeit des Bildungssystems und der beruflichen Flexibilität der Absolventen.
 (2) Grundsätze für die Gestaltung von Fachhochschul-Studiengängen sind:
 - 1. Fachhochschul-Studiengänge haben die Vielfalt wissenschaftlicher Lehrmeinungen und wissenschaftlicher Methoden zu beachten; das Prinzip der Freiheit der Lehre bezieht sich auf die Durchführung von Lehrveranstaltungen im Rahmen der zu erfüllenden Lehraufgaben und deren inhaltliche und methodische Gestaltung unter Berücksichtigung der Absätze 1 und 2.
-- 2. Ein Fachhochschulstudium erfordert, einschließlich der für die Diplomarbeit vorgesehenen Zeit, mindestens drei Jahre; in den Fällen, in denen ein Berufspraktikum im Rahmen des Studiums vorgesehen ist, verlängert sich die Studienzeit um die Zeit des Berufspraktikums.
+- 2. Ein Fachhochschulstudium erfordert, einschließlich der für die Diplomarbeit vorgesehenen Zeit, mindestens drei Jahre; in den Fällen, in denen ein Berufspraktikum im Rahmen des Studiums vorgesehen ist, verlängert sich die Studienzeit um die Zeit des Berufspraktikums. Wird der Zugang zu einem Fachhochschul-Studiengang gemäß § 4 Abs. 2 zweiter Satz beschränkt, so beträgt die Studiendauer sechs Semester; diese Fachhochschul-Studiengänge sind als Fernstudien einzurichten.
 - 3. Ein Fachhochschulstudium ist so zu gestalten, daß es in der vorgeschriebenen Studienzeit abgeschlossen werden kann.
 - 4. Die Stundenzahl der Pflicht- und Wahlfächer hat mindestens 1 950 Lehrveranstaltungsstunden zu betragen; eine angemessene Reduktion bei Einsatz von Fernstudienelementen ist zulässig.
 - 5. Die Art und der Umfang der einzelnen Lehrveranstaltungen und Prüfungen sind im Studienplan und in der Prüfungsordnung festzulegen.
@@ -45,19 +45,21 @@ Ziele und leitende Grundsätze von Fachhochschul-Studiengängen
 - 9. Die Lehrveranstaltungen sind einer Bewertung durch die Studierenden zu unterziehen; die Bewertungsergebnisse dienen der Qualitätssicherung und sind für die pädagogisch-didaktische Weiterbildung der Lehrenden heranzuziehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12124844","since":"1993-10-01"} -->
+<!-- {"label":"§ 4","id":"NOR12127840","since":"1998-05-16","amended_by":"BGBl. I Nr. 72/1998"} -->
 
 **Studierende**
 § 4. (1) Fachhochschul-Studiengänge sind bei Erfüllung der fachlichen Voraussetzungen, ohne Unterschied der Geburt, des Geschlechts, der Rasse, des Standes, der Klasse und des Bekenntnisses allgemein zugänglich.
-(2) Fachliche Zugangsvoraussetzung zu einem Fachhochschul-Studiengang ist die allgemeine Hochschulreife oder eine einschlägige berufliche Qualifikation.
-(3) Die allgemeine Hochschulreife ist in einer der drei folgenden Formen nachzuweisen:
-- 1. durch den Besitz eines österreichischen Reifezeugnisses;
-- 2. durch den Besitz eines anderen österreichischen Zeugnisses über die Zuerkennung der Hochschulreife;
-- 3. durch den Besitz eines ausländischen Zeugnisses, das einem österreichischen Zeugnis gemäß Z 1 oder 2 entweder auf Grund einer internationalen Vereinbarung oder auf Grund einer Nostrifizierung gleichwertig ist.
-(4) Wenn es das Ausbildungsziel des betreffenden Studienganges erfordert, haben Studienanfänger mit einer einschlägigen beruflichen Qualifikation Zusatzprüfungen nachzuweisen. Die Benennung der einschlägigen beruflichen Qualifikationen und die Zusatzprüfungen werden vom Fachhochschulrat auf Antrag des Erhalters für den beantragten Studiengang festgelegt oder im Einzelfall, für nicht im Anerkennungsbescheid geregelte Qualifikationen, vom Leiter des Lehrkörpers oder vom Fachhochschulkollegium festgelegt. Diese Entscheidung ist innerhalb von zwei Monaten dem Fachhochschulrat zur Kenntnis zu bringen.
-(5) Studienanfänger mit einschlägiger beruflicher Qualifikation haben die vorgeschriebenen Zusatzprüfungen entweder vor Aufnahme des Studiums abzulegen oder bis zu einem bestimmten Zeitpunkt des Studiums, jedenfalls vor Eintritt in das zweite Studienjahr, nachzuweisen. Im Falle eines Teilzeitstudiums kann eine angemessene Verlängerung dieser Frist vorgesehen werden. Die Zusatzprüfungen und die dafür erforderlichen Qualifikationen können an Einrichtungen der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt sind, an staatlich organisierten Lehrgängen, an privaten Werkmeisterschulen mit Öffentlichkeitsrecht, oder an Einrichtungen, die Fachhochschul-Studiengänge durchführen, abgelegt bzw. erworben werden.
-(6) Ist im Anerkennungsbescheid für einen Studiengang die Beherrschung der deutschen Sprache gefordert, so hat der Studierende den entsprechenden Nachweis zu erbringen.
-(7) Anläßlich der Aufnahme der Studierenden und der Verleihung eines akademischen Grades sind, unbeschadet der Bestimmungen des Bundesstatistikgesetzes 1965, BGBl. Nr. 91, statistische, auch automationsunterstützte, Erhebungen unter Angabe allfälliger Personenkennzeichen zulässig über:
+(2) Fachliche Zugangsvoraussetzung zu einem Fachhochschul-Studiengang ist die allgemeine Universitätsreife oder eine einschlägige berufliche Qualifikation. Baut das wissenschaftliche und didaktische Konzept eines Fachhochschul-Studienganges auf Berufserfahrung auf, darf der Zugang zu diesem Fachhochschul-Studiengang auf eine entsprechende Zielgruppe beschränkt werden.
+(3) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
+- 1. österreichisches Reifezeugnis,
+- 2. anderes österreichisches Zeugnis über die Zuerkennung der Studienberechtigung für den betreffenden Fachhochschul-Studiengang,
+- 3. ausländisches Zeugnis, das einem dieser österreichischen Zeugnisse auf Grund einer völkerrechtlichen Vereinbarung oder auf Grund einer Nostrifizierung oder auf Grund der Entscheidung der Leiterin oder des Leiters des inländischen Fachhochschul-Studienganges im Einzelfall gleichwertig ist,
+- 4. Urkunde über den Abschluß eines mindestens dreijährigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung.
+(4) Der Fachhochschulrat ist berechtigt, die Gleichwertigkeit ausländischer Zeugnisse, die weder durch völkerrechtliche Vereinbarung noch durch Nostrifizierung einem österreichischen Reifezeugnis gleichwertig sind, zu überprüfen.
+(5) Wenn es das Ausbildungsziel des betreffenden Studienganges erfordert, haben Studienanfänger mit einer einschlägigen beruflichen Qualifikation Zusatzprüfungen nachzuweisen. Die Benennung der einschlägigen beruflichen Qualifikationen und die Zusatzprüfungen werden vom Fachhochschulrat auf Antrag des Erhalters für den beantragten Studiengang festgelegt oder im Einzelfall, für nicht im Anerkennungsbescheid geregelte Qualifikationen, vom Leiter des Lehrkörpers oder vom Fachhochschulkollegium festgelegt. Diese Entscheidung ist innerhalb von zwei Monaten dem Fachhochschulrat zur Kenntnis zu bringen.
+(6) Studienanfänger mit einschlägiger beruflicher Qualifikation haben die vorgeschriebenen Zusatzprüfungen entweder vor Aufnahme des Studiums abzulegen oder bis zu einem bestimmten Zeitpunkt des Studiums, jedenfalls vor Eintritt in das zweite Studienjahr, nachzuweisen. Im Falle eines Teilzeitstudiums kann eine angemessene Verlängerung dieser Frist vorgesehen werden. Die Zusatzprüfungen und die dafür erforderlichen Qualifikationen können an Einrichtungen der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt sind, an staatlich organisierten Lehrgängen, an privaten Werkmeisterschulen mit Öffentlichkeitsrecht, oder an Einrichtungen, die Fachhochschul-Studiengänge durchführen, abgelegt bzw. erworben werden.
+(7) Ist im Anerkennungsbescheid für einen Studiengang die Beherrschung der deutschen Sprache gefordert, so hat der Studierende den entsprechenden Nachweis zu erbringen.
+(8) Anläßlich der Aufnahme der Studierenden und der Verleihung eines akademischen Grades sind, unbeschadet der Bestimmungen des Bundesstatistikgesetzes 1965, BGBl. Nr. 91, statistische, auch automationsunterstützte, Erhebungen unter Angabe allfälliger Personenkennzeichen zulässig über:
 - 1. Geschlecht, Geburtsdatum und Staatsbürgerschaft des Studierenden;
 - 2. letzter gewöhnlicher Aufenthaltsort des Studierenden vor Beginn des Studiums und Wohnsitz im Zeitpunkt der Erhebung;
 - 3. Beruf der Eltern und deren Stellung im Beruf, Schulbildung der Eltern;
@@ -70,13 +72,14 @@ Ziele und leitende Grundsätze von Fachhochschul-Studiengängen
 Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachten Angaben der Studierenden beziehungsweise Absolventen sind geheimzuhalten. Wer der Auskunftspflicht durch Verweigerung der Auskunft nicht nachkommt oder wissentlich unvollständige oder wahrheitswidrige Angaben macht, begeht eine Verwaltungsübertretung, die gemäß § 11 des Bundesstatistikgesetzes geahndet wird. Der Erhalter eines Fachhochschul-Studienganges hat die ausgefüllten Statistikblätter zu sammeln und dem Österreichischen Statistischen Zentralamt zuzuleiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12124845","since":"1993-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR12127841","since":"1998-05-16","amended_by":"BGBl. I Nr. 72/1998"} -->
 
 **Akademische Grade**
 § 5. (1) Nach Abschluß der für den Fachhochschul-Studiengang vorgeschriebenen Studien und Prüfungen wird ein akademischer Grad verliehen. Die Verleihung erfolgt durch das Fachhochschulkollegium oder durch den Fachhochschulrat, falls der Studiengang an einer Einrichtung durchgeführt wird, die keine Fachhochschule ist.
-(2) Die akademischen Grade haben „Magister/Magistra ...“ oder „Diplom ...“ mit einem die Berufsfelder kennzeichnenden Zusatz und der Beisetzung „(FH)“ zu lauten; die Führung dieses Titels ohne den Zusatz „FH“ ist unzulässig. Die zulässigen akademischen Grade, die Zusatzbezeichnungen sowie die Abkürzung der akademischen Grade werden vom Fachhochschulrat festgesetzt; dieser Beschluß bedarf der Genehmigung des Bundesministers für Wissenschaft und Forschung. Für den einzelnen Studiengang ist der jeweilige akademische Grad samt Zusatzbezeichnung vom Fachhochschulrat im Anerkennungsbescheid festzusetzen.
+(2) Die akademischen Grade haben „Magister/Magistra ...” oder „Diplom ...” mit einem die Berufsfelder kennzeichnenden Zusatz und der Beisetzung „(FH)” zu lauten; die Führung dieses Titels ohne den Zusatz „FH” ist unzulässig. Die zulässigen akademischen Grade, die Zusatzbezeichnungen sowie die Abkürzung der akademischen Grade werden vom Fachhochschulrat festgesetzt; dieser Beschluß bedarf der Genehmigung des Bundesministers für Wissenschaft und Forschung. Für den einzelnen Studiengang ist der jeweilige akademische Grad samt Zusatzbezeichnung vom Fachhochschulrat im Anerkennungsbescheid festzusetzen.
 (3) Der erfolgreiche Abschluß eines Fachhochschul-Studienganges berechtigt zu einem um zwei Semester verlängerten Doktoratsstudium an einer Universität. Die jeweils in Betracht kommenden Doktoratsstudien und die erforderlichen ergänzenden Lehrveranstaltungen und Prüfungen werden vom Fachhochschulrat im Einvernehmen mit der (den) Gesamtstudienkommission(en) der betreffenden Studienrichtung(en) durch Verordnung festgelegt. Wird eine solche Verordnung nicht innerhalb eines Jahres nach dem Einlangen des Antrages auf Anerkennung des betreffenden Studienganges erlassen, hat der Bundesminister für Wissenschaft und Forschung eine entsprechende Verordnung zu erlassen. Die ergänzenden Lehrveranstaltungen und Prüfungen haben sich an den fachspezifischen Anforderungen der Dissertation zu orientieren.
-(4) Über einen Antrag auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen Grades entscheidet der Fachhochschulrat. Wird der Antrag aber an eine Einrichtung gestellt, der die Bezeichnung „Fachhochschule“ verliehen ist und die den entsprechenden Studiengang durchführt, so entscheidet das Fachhochschulkollegium. Das Fachhochschulkollegium oder der Fachhochschulrat haben zu prüfen, ob das ausländische Studium des Antragstellers hinsichtlich der Anforderungen, des Gesamtumfanges sowie der Studieninhalte so aufgebaut ist, daß es mit dem im Antrag genannten inländischen Fachhochschul-Studiengang als gleichwertig anzusehen ist. Sofern die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, hat der Antragsteller das Recht, diese vom Fachhochschulkollegium oder vom Fachhochschulrat bekanntgegebenen Lehrveranstaltungen und Prüfungen zu absolvieren.
+(4) Über einen Antrag auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen Grades entscheidet der Fachhochschulrat. Wird der Antrag aber an eine Einrichtung gestellt, der die Bezeichnung „Fachhochschule” verliehen ist und die den entsprechenden Studiengang durchführt, so entscheidet das Fachhochschulkollegium. Das Fachhochschulkollegium oder der Fachhochschulrat haben zu prüfen, ob das ausländische Studium des Antragstellers hinsichtlich der Anforderungen, des Gesamtumfanges sowie der Studieninhalte so aufgebaut ist, daß es mit dem im Antrag genannten inländischen Fachhochschul-Studiengang als gleichwertig anzusehen ist. Sofern die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, hat der Antragsteller das Recht, diese vom Fachhochschulkollegium oder vom Fachhochschulrat bekanntgegebenen Lehrveranstaltungen und Prüfungen zu absolvieren.
+(5) Ein Antrag auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen Grades setzt den Nachweis voraus, daß die Nostrifizierung zwingend und konkret für die Berufsausübung der Antragstellerin oder des Antragstellers in Österreich erforderlich ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12124846","since":"1993-05-29"} -->
@@ -164,14 +167,15 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 - 4. Vorlage einer Aufnahmeordnung, in der die Zahl der Studienplätze und die Kriterien für die Auswahl von Studienwerbern für den Fall angegeben ist, daß die Zahl der Studienwerber die Zahl der Studienplätze übersteigt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12124853","since":"1993-10-01"} -->
+<!-- {"label":"§ 13","id":"NOR12127842","since":"1998-05-16","amended_by":"BGBl. I Nr. 72/1998"} -->
 
 **Anerkennung und Verlängerung der Anerkennung**
 § 13. (1) Bei Vorliegen der Voraussetzungen hat der Fachhochschulrat den beantragten Fachhochschul-Studiengang befristet, für einen fünf Jahre nicht überschreitenden Zeitraum, mit Bescheid anzuerkennen.
 (2) Jede Verlängerung der Anerkennung setzt einen neuerlichen Antrag gemäß § 12 Abs. 4 und die Vorlage eines Evaluationsberichtes voraus. § 12 Abs. 3 vierter Satz ist nicht anzuwenden, jedoch müssen weiterhin mindestens zwei der im Studiengang Lehrenden den Bedingungen des § 12 Abs. 3 vorletzter Satz entsprechen. Eine Verlängerung ist spätestens sechs Monate vor Ablauf des Genehmigungszeitraumes zu beantragen.
+(3) Fachhochschul-Studiengänge und Fachhochschulen haben das Recht zur Führung des Bundeswappens.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12124854","since":"1993-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR12127843","since":"1998-05-16","amended_by":"BGBl. I Nr. 72/1998"} -->
 
 **Erlöschen und Widerruf der Anerkennung**
 § 14. (1) Die Anerkennung eines Fachhochschul-Studienganges erlischt
@@ -179,7 +183,7 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 - 2. im Falle der Auflösung der juristischen Person, die als Erhalter fungierte, mit dem Zeitpunkt ihrer Auflösung. Im Falle einer Rechtsnachfolge erlischt die Anerkennung mit Ablauf zweier Monate nach Auflösung des früheren Erhalters, sofern nicht innerhalb dieses Zeitraumes ein Antrag auf Anerkennung gemäß § 12 Abs. 3 gestellt wird. Im Falle der Versagung der Anerkennung an den Rechtsnachfolger erlischt die Anerkennung mit Rechtskraft des Versagungsbescheides.
 (2) Die Anerkennung eines Fachhochschul-Studienganges ist zu widerrufen
 - 1. bei Wegfall der Erfüllung einer der gesetzlichen Voraussetzungen gemäß § 12;
-- 2. bei Verweigerung der Mitwirkung an den statistischen Erhebungen gemäß § 4 Abs. 7 und § 6 Abs. 3.
+- 2. bei Verweigerung der Mitwirkung an den statistischen Erhebungen gemäß § 4 Abs. 8 und § 6 Abs. 3.
 (3) Im Falle des Erlöschens oder des Widerrufes eines Fachhochschul-Studienganges hat der Fachhochschulrat dem Bundesminister für Wissenschaft und Forschung einen Vorschlag zu erstatten, der den Studierenden des betreffenden Fachhochschul-Studienganges einen Studienabschluß innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. In diesem Fall hat der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Unterricht und Kunst geeignete Maßnahmen zu ergreifen.
 
 ## § 15
@@ -198,11 +202,11 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 (5) Eine Verleihung gemäß Abs. 1 ist zu widerrufen, wenn eine der im Abs. 2 genannten Voraussetzungen nicht mehr vorliegt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12124856","since":"1993-10-01"} -->
+<!-- {"label":"§ 16","id":"NOR12127844","since":"1998-05-16","amended_by":"BGBl. I Nr. 72/1998"} -->
 
 **Fachhochschulkollegium**
 § 16. (1) Zur Durchführung und Organisation des Lehr- und Prüfungsbetriebes ist an jeder Fachhochschule ein Fachhochschulkollegium einzurichten. Dieses hat mindestens zweimal jährlich zusammenzutreten.
-(2) Dem Fachhochschulkollegium gehören mindestens acht Vertreter des Lehrkörpers sowie Vertreter der Studierenden der Fachhochschul-Studiengänge an. Mindestens vier der mit der Entwicklung jedes Fachhochschul-Studienganges beauftragten Personen haben dem Fachhochschulkollegium für mindestens drei Jahre anzugehören. Die übrigen Vertreter des Lehrkörpers werden von diesem gewählt. Die Zahl der Vertreter der Studierenden hat mindestens ein Viertel der Zahl der Mitglieder des Fachhochschulkollegiums zu betragen; sie werden von den Studierenden der an der Fachhochschule eingerichteten Fachhochschul-Studiengänge gewählt.
+(2) Dem Fachhochschulkollegium gehören die Leiter der an der Fachhochschule eingerichteten Fachhochschul-Studiengänge, mindestens acht Vertreter des Lehrkörpers sowie Vertreter der Studierenden der Fachhochschul-Studiengänge an. Die Vertreter des Lehrkörpers werden von diesem gewählt. Die Zahl der Vertreter der Studierenden hat mindestens ein Viertel der Zahl der Mitglieder des Fachhochschulkollegiums zu betragen; sie werden von den Studierenden der an der Fachhochschule eingerichteten Fachhochschul-Studiengänge gewählt.
 (3) Die Aufgaben des Fachhochschulkollegiums sind:
 - 1. Wahl des Leiters und seines Stellvertreters auf Grund eines Dreiervorschlages des Erhalters;
 - 2. Antrag an den Erhalter auf Abberufung des Leiters oder dessen Stellvertreters bzw. Stellungnahme zu einer diesbezüglichen Absicht des Erhalters für den Fall, daß der Leiter (Stellvertreter) seine Amtspflichten gröblich verletzt oder vernachlässigt hat oder daß er nicht mehr in der Lage ist, seine Amtspflichten zu erfüllen;
@@ -224,11 +228,11 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 (6) Der Erhalter einer Fachhochschule hat dafür zu sorgen, daß der Lehrkörper an anwendungsbezogenen Forschungs- und Entwicklungsarbeiten teilnimmt. Dies kann in der eigenen Einrichtung oder durch Kooperation mit anderen Forschungs- und Entwicklungseinrichtungen geschehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12124857","since":"1993-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR12127845","since":"1998-05-16","amended_by":"BGBl. I Nr. 72/1998"} -->
 
 **5. ABSCHNITT**
 **Verfahrensvorschriften**
-§ 17. (1) Auf das Verfahren zur Anerkennung von und zum Entzug der Berechtigung zur Führung von Fachhochschul-Studiengängen durch den Fachhochschulrat sind das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, und das Zustellgesetz, BGBl. Nr. 200/1982, beide in der jeweils geltenden Fassung, anzuwenden.
+§ 17. (1) Auf das Verfahren zur Anerkennung von und zum Entzug der Berechtigung zur Führung von Fachhochschul-Studiengängen durch den Fachhochschulrat sind das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, und das Zustellgesetz, BGBl. Nr. 200/1982, beide in der jeweils geltenden Fassung, anzuwenden. Für das Verfahren zur Anerkennung von Fachhochschul-Studiengängen beträgt die Entscheidungsfrist abweichend von § 73 Abs. 1 AVG neun Monate.
 (2) Gegen Bescheide des Fachhochschulrates ist kein ordentliches Rechtsmittel zulässig.
 (3) Die in § 6 Abs. 4 angeführten Personen sind zur gewissenhaften und unparteiischen Ausübung ihrer Tätigkeit verpflichtet. Sie haben sich bei Vorliegen eines Befangenheitsgrundes nach § 7 des Allgemeinen Verwaltungsverfahrensgesetzes jeglicher Tätigkeit zu enthalten. Sie sind verpflichtet, die ihnen bei Ausübung ihrer Tätigkeit bekannt gewordenen Tatsachen außer im Falle der Anzeige strafbarer Handlungen, geheim zu halten, sie haben sich der Verwertung der ihnen zur Kenntnis gelangten Betriebs- und Geschäftsgeheimnisse zu enthalten. Diese Pflichten gelten auch nach Beendigung ihrer Tätigkeit.
 (4) Für Amtshandlungen des Fachhochschulrates sowie für Amtshandlungen des Bundesministers für Wissenschaft und Forschung in Fachhochschulangelegenheiten sind keine Verwaltungsabgaben gemäß § 78 des Allgemeinen Verwaltungsverfahrensgesetzes zu entrichten.
