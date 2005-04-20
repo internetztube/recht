@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010408","since":"2005-02-05","amended_by":"LGBl. Nr. 8/2005"} -->
+<!-- {"label":"§ 1","id":"LBG40010409","since":"2005-04-20","amended_by":"LGBl. Nr. 27/2005"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -27,8 +27,7 @@ Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bah
 - 7. Pama:
 Von der Pama - Deutsch Jahrndorf Bezirksstraße (Bahn-km. 56,235), bis zur Einfahrt zu den Güterdienstanlagen des Bahnhofes Pama (Bahn-km. 56,235), 200 Meter.
 - 8. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
-- 9. Neusiedl am See:
-Von der Neusiedler Landesstraße km. 36,727 bis zum Aufnahmsgebäude des Bahnhofes Neusiedl am See, 322 Meter.
+- 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 27/2005)
 - 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
 - 11. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 12. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
