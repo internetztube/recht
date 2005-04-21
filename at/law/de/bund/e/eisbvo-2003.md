@@ -43,7 +43,7 @@ tätig sind. Soweit in dieser Verordnung personenbezogene Bezeichnungen wie zB B
 § 3. Betriebsanlagen und Fahrbetriebsmittel müssen so beschaffen sein, dass sie den Anforderungen der Sicherheit und Ordnung genügen. Diese Anforderungen gelten als erfüllt, wenn Betriebsanlagen und Fahrbetriebsmittel gemäß den Bestimmungen dieser Verordnung und den von der Behörde erteilten Genehmigungen gebaut sind und betrieben werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40040542","since":"2003-03-15"} -->
+<!-- {"label":"§ 4","id":"NOR40063663","since":"2005-04-21"} -->
 
 **Allgemeine Anforderungen an den Bau**
 § 4. (1) Betriebsanlagen und Fahrbetriebsmittel müssen so gebaut sein, dass ihr verkehrsüblicher Betrieb niemanden schädigt oder vermeidbar gefährdet. Sie müssen insbesondere so gebaut sein, dass
@@ -58,7 +58,7 @@ tätig sind. Soweit in dieser Verordnung personenbezogene Bezeichnungen wie zB B
 (3) Bei Betriebsanlagen und Fahrbetriebsmitteln müssen Maßnahmen getroffen sein, die eine vermeidbare Betriebsgefährdung als Folge unbefugten Betätigens verhindern.
 (4) Ausfälle und Störungen von selbsttätig wirkenden Einrichtungen in Betriebsanlagen und Fahrbetriebsmitteln müssen besetzten Stellen in betriebsnotwendigem Umfang angezeigt werden.
 (5) Zu den baulichen Anforderungen gehören auch Maßnahmen, die behinderten, älteren oder gebrechlichen Personen, werdenden Müttern, Kindern und Fahrgästen mit kleinen Kindern die Benützung der Betriebsanlagen und Fahrbetriebsmittel barrierefrei ermöglichen oder erleichtern. Einrichtungen für diese Personen sind durch Hinweise zu kennzeichnen.
-(6) Im Bauentwurf sind die dem Bau und Betrieb zugrunde liegenden technischen Richtlinien, Regelwerke, Standards oder Normen festzulegen. Diese Festlegung ist zu begründen, wenn von den bisher herangezogenen Grundlagen abgewichen wird.
+(Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 104/2005)
 (7) Die Teilsysteme des österreichischen Hochgeschwindigkeitsbahnsystems müssen den grundlegenden Anforderungen anhand nachstehender technischer Spezifikationen für die Interoperabilität entsprechen:
 - 1. Entscheidung 2002/730/EG über die technische Spezifikation für die Interoperabilität des Teilsystems “Instandhaltung” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 1 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 1,
 - 2. Entscheidung 2002/731/EG über die technischen Spezifikationen für die Interoperabilität des Teilsystems “Zugsteuerung, Zugsicherung und Signalgebung” des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG, ABl. Nr. L 245 vom 12. September 2002 S 37 in der Fassung der Berichtigung ABl. Nr. 275 vom 11. Oktober 2002 S 3,
