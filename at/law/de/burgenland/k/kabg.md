@@ -136,17 +136,17 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (2) Dem Gemeinderat steht es frei, innerhalb der bundesgesetzlichen Ermächtigung hinsichtlich des Abgabengegenstandes, der Entstehung der Abgabenschuld, des Abgabenschuldners und der Fälligkeit von diesem Gesetz abweichende Bestimmungen zu treffen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40009589","since":"1990-03-31","amended_by":"LGBl. Nr. 37/1990"} -->
+<!-- {"label":"§ 11","id":"LBG40005344","since":"2005-04-23","amended_by":"LGBl. Nr. 28/2005"} -->
 
 **§ 11**
 **Höhe der Gebühr**
-(1) Die Kanalbenützungsgebühren dürfen das jährliche Erfordernis für
+[(1) Die Kanalbenützungsgebühren dürfen das jährliche Erfordernis für
 - a) den Betrieb und die Instandhaltung der Kanalisationsanlage,
 - b) die Zinsen für Darlehen, die für die Errichtung oder Änderung
 der Kanalisationsanlage aufgenommen worden sind,
 - c) die Tilgung der Errichtungskosten unter Berücksichtigung einer der Art der Kanalisationsanlage entsprechenden Lebensdauer und
 - d) die Bildung einer Erneuerungsrücklage von höchstens drei v.H. der Errichtungskosten (§ 2 Abs. 1 und 2)
-nicht übersteigen.
+nicht übersteigen.]
 (2) Zu den Errichtungskosten im Sinne des Abs. 1 lit. c zählen nicht
 - a) die der Gemeinde für die Errichtung oder Änderung der Kanalisationsanlage gewährten Zuschüsse, die nicht zurückzuzahlen sind, und
 - b) der durch Kanalisationsbeiträge (§ 2 Abs. 1) gedeckte Teil der Errichtungskosten.
