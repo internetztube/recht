@@ -142,8 +142,11 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit und Soziales betraut. Hinsichtlich der Vollziehung der dem Bundespensionsamt zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40042233","since":"2003-07-12","amended_by":"BGBl. I Nr. 40/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40063573","since":"2005-04-28","amended_by":"BGBl. I Nr. 22/2005"} -->
 
-**Inkrafttreten**
-§ 15. Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft. § 9a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. April 1997 in Kraft. § 3 Abs. 3a in der Fassung des BGBl. I Nr. 64/1997 und der Entfall des § 9a treten mit 1. August 1997 in Kraft.
+Inkrafttreten
+§ 15. (1) Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft.
+§ 9a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit
+1. April 1997 in Kraft. § 3 Abs. 3a in der Fassung des BGBl. I Nr. 64/1997 und der Entfall des § 9a treten mit 1. August 1997 in Kraft.
 § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft. § 3 Abs. 3b tritt mit 1. Juli 2003 in Kraft.
+(2) § 3 Abs. 1 in der Fassung BGBl. I Nr. 22/2005 tritt mit 1. Jänner 2005 in Kraft. Der sich aus der Neufassung des § 3 Abs. 1 ergebende Differenzbetrag gegenüber dem bisherigen Vergütungsanspruch kann von Mitgliedern des Nationalrates, deren jährlicher Vergütungsanspruch in der Zeit vom 1. Jänner 2005 bis 1. Mai 2005 endet, bis zum 1. Juli 2005 geltend gemacht werden.
