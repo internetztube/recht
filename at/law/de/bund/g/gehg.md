@@ -5587,7 +5587,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40060435","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 175","id":"NOR40063586","since":"2005-04-28","amended_by":"BGBl. I Nr. 23/2005"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5861,6 +5861,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 - 2. § 12 Abs. 2f Z 1, § 113, § 113a samt Überschrift und § 113b samt Überschrift mit 1. Mai 2004,
 - 3. § 57 Abs. 3, § 57 Abs. 4 dritter Satz, § 60 Abs. 4, § 61b Abs. 3 erster Satz, § 64a Abs. 1 bis 3, § 115a samt Überschrift und § 175 Abs. 42 (Anm.: von Novelle nicht betroffen) mit 1. September 2004; § 61b Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit Ablauf des 31. August 2006 außer Kraft. Mit 1. September 2006 tritt § 61b Abs. 3 erster Satz in der bis zum Ablauf des 31. August 2002 geltenden Fassung wieder in Kraft;
 - 4. § 13c Abs. 4, die §§ 21 bis 21h samt Überschriften, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 36b Abs. 1a und 3, § 40a Abs. 1, § 40b, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 1, Abs. 3 und Abs. 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1 Z 1 und Z 2, § 61c Abs. 1 Z 3 in der Fassung des Art. 2 Z 20a lit. b des in der Einleitung angeführten Bundesgesetzes, § 61d Abs. 1, § 61e Abs. 1 und Abs. 2, § 62a, § 63b Abs. 1 und Abs. 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 77a Abs. 1a und 3, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 90 Abs. 3, § 91 Abs. 1, § 94a Abs. 1a und 3, § 98 Abs. 2, § 101 Abs. 2, § 101a, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 112e Abs. 1, 7 und 8, § 114 Abs. 2 und Abs. 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und Abs. 3, § 118 Abs. 3, Abs. 4 und Abs. 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131, § 140, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 1, Abs. 3 und Abs. 4 mit 1. Jänner 2005.
+(47) § 61c Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2005 tritt mit 1. September 2006 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
