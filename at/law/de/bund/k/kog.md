@@ -334,7 +334,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 16a. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40054440","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40063569","since":"2005-04-28","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -342,6 +342,16 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (3) Personen und Unternehmen, die zum Zeitpunkt des In-Kraft-Tretens des TKG 2003, BGBl. I Nr. 70/2003, eine Konzession nach dem TKG innehaben, haben bis zum 31. Dezember 2003 Finanzierungsbeiträge nach § 10 KOG idF BGBl. I Nr. 32/2001 zu leisten.
 (4) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 tritt mit 1. Jänner 2004 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Presseförderungsgesetzes 2004 und des Publizistikförderungsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden.
 (5) Die Bestimmungen der §§ 2 Abs. 1, 4 Abs. 1 und 8, 5 Abs. 3, 8 Abs. 7, 9b, 9c Abs. 2, 11 Abs. 2, 11a, 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft.
+(6) §§ 2, 3, 5, 5a, 8, 9, 9a, 10a, 11a, 15, 16a, 17a und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 treten mit 1. Jänner 2005 in Kraft.
+(7) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 tritt mit 1. Jänner 2005 in Kraft. Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 gilt § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 mit der Maßgabe,
+- 1. dass im zweiten Satz des Abs. 1 die Wortfolge „und von in Österreich niedergelassenen Rundfunkveranstaltern“ durch die Wortfolge „soweit es sich nicht um die Bereitsteller von Kommunikationsnetzen und -diensten zur Verbreitung von Rundfunk und Rundfunkzusatzdiensten handelt“ ersetzt wird sowie
+- 2. dass
+  - a) in Abs. 2 die Wortfolge „oder aus der Veranstaltung von Rundfunk (Branchen), mit Ausnahme des Programmentgelts (§ 31 ORF-G),“,
+  - b) in Abs. 5 der letzte Satz,
+  - c) in Abs. 12 die Wortfolge „soweit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, die KommAustria,“,
+  - d) in Abs. 13 die Wortfolge „der KommAustria,“,
+  - e) Abs. 14 zur Gänze
+entfallen.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40063570","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
