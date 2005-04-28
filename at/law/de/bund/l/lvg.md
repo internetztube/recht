@@ -71,7 +71,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe von einem Dreiß
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40061829","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40063587","since":"2005-04-28","amended_by":"BGBl. I Nr. 23/2005"} -->
 
 §6. (1) Dieses Bundesgesetz tritt am 1.September 1966 in Kraft.
 (2) Der Titel sowie §1, §2 Abs.2 lit.d bis i und §4 in der Fassung des Bundesgesetzes BGBl. Nr.644/1994 treten mit 1.September 1994 in Kraft.
@@ -79,7 +79,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe von einem Dreiß
 - 1. §7 Abs.2 erster Satz mit 15.Februar 1997,
 - 2. §2 Abs.2 mit 1.September 1997.
 (4) §7 in der Fassung des Bundesgesetzes BGBl.I Nr.94/2000 tritt mit 1.April 2000 in Kraft.
-(5) §2 Abs.2 lit.k und §2a in der Fassung des Bundesgesetzes BGBl.I Nr.47/2001 treten mit 1.September 2001 in Kraft und mit Ablauf des 31.August 2005 außer Kraft. Mit 1.September 2005 treten die durch die vorliegenden Bestimmungen mit Wirkung vom 1.September 2001 abgeänderten Rechtsvorschriften in der bis zum 31.August 2001 geltenden, zuletzt durch das Budgetbegleitgesetz2001, BGBl.I Nr.142/2000, geänderten Fassung wieder in Kraft.
+(5) §2 Abs.2 lit.k und §2a in der Fassung des Bundesgesetzes BGBl.I Nr.47/2001 treten mit 1.September 2001 in Kraft.
 (6) §2 Abs.1 lit.a und Abs.2 lit.a und f in der Fassung des Bundesgesetzes BGBl.I Nr.87/2002 tritt mit 1.September 2002 in Kraft.
 (7) §2 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2002 tritt mit 1.Juli 2002 in Kraft.
 (8) §2 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.69/2004 tritt mit 1.September 2004 in Kraft.
