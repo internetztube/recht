@@ -417,11 +417,11 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 § 32. Sind bei der Erteilung des Steuerbescheides abzugsfähige Verbindlichkeiten nicht berücksichtigt worden, weil sie dem Steuerpflichtigen unbekannt waren, so kann er bis zum Ablauf von fünf Jahren seit der Veranlagung die Berichtigung des Steuerbescheides beantragen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12047277","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 33","id":"NOR40063709","since":"2005-04-30","amended_by":"BGBl. I Nr. 26/2005"} -->
 
 **4. Erstattung.**
 § 33. Die Steuer ist zu erstatten,
-- a) wenn und insoweit eine Schenkung widerrufen wurde und deshalb das Geschenk herausgegeben werden mußte;
+- a) wenn und insoweit das Geschenk herausgegeben werden mußte;
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
