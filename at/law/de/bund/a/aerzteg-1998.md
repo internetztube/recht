@@ -1387,7 +1387,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (4) Das Ausmaß der Kinderunterstützung ist unter Bedachtnahme auf § 92 Abs. 1 in der Satzung festzusetzen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40022929","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 102","id":"NOR40063588","since":"2005-04-30","amended_by":"BGBl. I Nr. 24/2005"} -->
 
 § 102. (1) Nach dem Tod eines (einer) Kammerangehörigen oder Empfängers (Empfängerin) einer Alters- oder Invaliditätsversorgung ist seiner Witwe (ihrem Witwer), die (der) mit ihm (ihr) im Zeitpunkt des Todes in aufrechter Ehe gelebt hat, die Witwen(Witwer)versorgung zu gewähren.
 (2) Die Witwen(Witwer)versorgung wird nicht gewährt, wenn die Ehe erst nach Vollendung des 65. Lebensjahres des Kammerangehörigen oder Empfängers einer Alters- oder Invaliditätsversorgung geschlossen und zum Zeitpunkt des Todes des Kammerangehörigen oder Empfängers einer Alters- oder Invaliditätsversorgung weniger als drei Jahre lang bestanden hat. Dies gilt nicht, wenn der Tod des Ehegatten durch Unfall oder eine Berufskrankheit eingetreten ist, aus der Ehe ein Kind hervorgegangen ist oder hervorgeht, durch die Eheschließung ein Kind legitimiert worden ist, oder im Zeitpunkt des Todes des Ehegatten dem Haushalt der Witwe ein Kind des Verstorbenen angehört hat, das Anspruch auf Waisenversorgung hat.
@@ -1401,7 +1401,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (5) Die Witwen(Witwer)versorgung und die Versorgung des früheren Ehegatten dürfen zusammen jenen Betrag nicht übersteigen, auf den der verstorbene Kammerangehörige Anspruch gehabt hat. Die Versorgung des früheren Ehegatten ist erforderlichenfalls entsprechend zu kürzen. Die Witwen(Witwer-)versorgung mehrerer früherer Ehegatten ist im gleichen Verhältnis zu kürzen. Ist kein(e) anspruchsberechtigte(r) Witwe(r) vorhanden, dann ist die Versorgung des früheren Ehegatten so zu bemessen, als ob der Kammerangehörige eine(n) anspruchsberechtigte(n) Witwe(r) hinterlassen hätte. Die Satzung kann davon abweichend den nach Abs. 7 für die Witwen(Witwer)versorgung vorgesehenen Betrag als Höchstgrenze bestimmen. Die Satzung kann trotzdem die Überschreitung der Höchstgrenze nach Abs. 7 vorsehen, wenn Kammerangehörige, die sich nach einer Scheidung wieder verehelichen, einen in der Satzung vorgesehenen Zusatzbeitrag tatsächlich geleistet haben. Das Ausmaß der Anteile und der allenfalls erforderlichen Kürzung des Anspruchs der Witwe (des Witwers) und des (der) früheren Ehegatten ist in der Satzung festzulegen.
 (6) Im Falle der Wiederverehelichung erlischt der Anspruch auf Witwen(Witwer)versorgung.
 (7) Die Witwen(Witwer)versorgung beträgt 60 vH der Alters- oder Invaliditätsversorgung, die dem Verstorbenen im Zeitpunkt seines Ablebens gebührt hat oder gebührt hätte. Je nach der gemäß § 92 festzustellenden finanziellen Sicherstellung der Leistungen kann diese bis 75 vH erhöht werden.
-(8) Beträgt der Altersunterschied der Ehepartner mehr als 15 Jahre, kann die Satzung eine Minderung der Witwen(Witwer)versorgung vorsehen.
+(Anm.: Abs. 8 aufgehoben durch VfGH, BGBl. I Nr. 24/2005)
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR40022930","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
