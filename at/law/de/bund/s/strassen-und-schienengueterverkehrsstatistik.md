@@ -137,11 +137,11 @@ language_status: "official"
 § 16. Es sind Sammelmeldungen abzugeben. Auskunftspflichtig sind alle Unternehmen, die Eisenbahnverkehr auf der Schiene betreiben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12065285","since":"1995-06-17"} -->
+<!-- {"label":"§ 17","id":"NOR40063855","since":"2005-04-30","amended_by":"BGBl. II Nr. 119/2005"} -->
 
-4. ABSCHNITT
-Straf- und Schlußbestimmungen
-§ 17. Eine Verwaltungsübertretung im Sinne des § 16 Abs. 1 Z 6 Güterbeförderungsgesetz begeht, wer seiner Auskunftspflicht gemäß §§ 8 und 16 nicht, unvollständig oder nicht zeitgerecht nachkommt.
+**4. ABSCHNITT**
+**Straf- und Schlußbestimmungen**
+§ 17. Eine Verwaltungsübertretung gemäß der §§ 66 und 67 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, zuletzt geändert durch Bundesgesetz BGBl. I Nr. 71/2003 begeht, wer seiner Auskunftspflicht gemäß §§ 8 und 16 nicht, unvollständig oder nicht zeitgerecht nachkommt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12065286","since":"1995-06-17"} -->
