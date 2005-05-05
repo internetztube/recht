@@ -334,13 +334,14 @@ sind die §§ 2 bis 5 und 19 nicht anzuwenden, soweit diese auf die Dauer der w�
 (3) Zwischen zwei wöchentlichen Ruhezeiten dürfen höchstens sechs Tage liegen. Durch Kollektivvertrag kann zugelassen werden, daß im grenzüberschreitenden Personenverkehr mit Ausnahme des Linienverkehrs zwischen zwei wöchentlichen Ruhezeiten höchstens zwölf Tage liegen dürfen und die wöchentlichen Ruhezeiten in einem Durchrechnungszeitraum von zwei Wochen spätestens am Ende der zweiten Woche zusammen gewährt werden.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR12108826","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 22c","id":"NOR40060441","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
 
 Abweichungen
 § 22c. Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von diesem Abschnitt abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
-- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 8, ausgerüstet ist,
-- 2. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
-- 3. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
+- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10.03.2004 S. 3, ausgerüstet ist,
+- 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85, in der Fassung der Verordnung (EG) Nr. 432/2004, ausgerüstet ist,
+- 3. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
+- 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
 ## § 22d
 <!-- {"label":"§ 22d","id":"NOR40042429","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->

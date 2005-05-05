@@ -269,12 +269,16 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12095928","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 13","id":"NOR40060413","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
-§ 13. (1) Für die Beschäftigung von Lenkern von Kraftfahrzeugen gelten die Bestimmungen der Abschnitte 2 und 3 mit den in den §§ 14 bis 17 genannten Abweichungen.
-(2) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 des Rates über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 1, oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung im Geltungsbereich der Verordnung (EWG) Nr. 3820/85 nicht anzuwenden.
+**Allgemeine Regelungen**
+§ 13. (1) Für die Beschäftigung von Lenkern von Kraftfahrzeugen gelten die Bestimmungen der Abschnitte 2 bis 3a mit den in den §§ 14 bis 17b genannten Abweichungen.
+(2) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3820/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3820/85 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 1.
+(3) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3821/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10.03.2004 S. 3.
+(4) Ein analoges Kontrollgerät im Sinne dieses Bundesgesetzes ist ein Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85, ein digitales Kontrollgerät im Sinne dieses Bundesgesetzes ist ein Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85.
+(5) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung dieses Abschnittes im Geltungsbereich dieser Verordnung nicht anzuwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40034223","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
@@ -339,13 +343,14 @@ Verbot bestimmter Arten des Entgelts
 (2) Bei Schadenersatz- und Regreßansprüchen zwischen Arbeitgebern und Lenkern ist das Vorliegen einer Entgeltvereinbarung im Sinne des Abs. 1 ein Grund für die Minderung oder den gänzlichen Ausschluß von Ersatz- oder Regreßansprüchen im Sinne des § 2 Abs. 2 Z 4 und 5 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, es sei denn, daß die Entgeltvereinbarung auf den Eintritt des Schadens oder die Schadenshöhe keinen Einfluß haben konnte.
 
 ## § 15d
-<!-- {"label":"§ 15d","id":"NOR12095961","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 15d","id":"NOR40060414","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
 
 Abweichungen
 § 15d. Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von den §§ 14 bis 15b sowie einer Verordnung gemäß § 15e abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
-- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 8, ausgerüstet ist,
-- 2. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
-- 3. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
+- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Kontrollgerät ausgerüstet ist,
+- 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet ist,
+- 3. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
+- 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
 ## § 15e
 <!-- {"label":"§ 15e","id":"NOR12095962","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
@@ -370,15 +375,44 @@ kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam
 (5) Abs. 2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12113706","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 17","id":"NOR40060416","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
 
 Fahrtenbuch und Kontrollgerät
 § 17. (1) Lenker, die nicht im Kraftlinienverkehr eingesetzt sind, haben während des Dienstes ein persönliches Fahrtenbuch mit sich zu führen, in welches laufend die Angaben über die Dauer der Lenkzeit, sonstiger Arbeitsleistungen, der Arbeitsbereitschaft, der Ruhepausen und der Ruhezeiten, nach Arbeitstagen getrennt, einzutragen sind. Das Fahrtenbuch ist den zur Kontrolle Berechtigten über deren Verlangen vorzuweisen.
-(2) Dem Arbeitgeber obliegt die Ausgabe der persönlichen Fahrtenbücher sowie die Führung des Verzeichnisses über die verwendeten persönlichen Fahrtenbücher. Das Verzeichnis muß den Namen und die Empfangsbestätigung des Lenkers, dem das Buch zugeteilt ist, sowie die Buchnummer, das Ausgabedatum und das Datum des letzten vom Lenker vor der endgültigen Rückgabe des Fahrtenbuches an den Arbeitgeber nach Gebrauch ausgefüllten Tageskontrollblattes enthalten. Der Arbeitgeber hat mindestens einmal monatlich zu überprüfen, ob die Angaben gemäß Abs. 1 eingetragen wurden. Die persönlichen Fahrtenbücher sind nach deren Abschluß vom Arbeitgeber mindestens ein Jahr lang aufzubewahren; diese sowie das Verzeichnis sind den Kontrollorganen auf Verlangen auszuhändigen. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluß der persönlichen Fahrtenbücher mindestens ein Jahr lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
+(2) Dem Arbeitgeber obliegt die Ausgabe der persönlichen Fahrtenbücher sowie die Führung des Verzeichnisses über die verwendeten persönlichen Fahrtenbücher. Das Verzeichnis muß den Namen und die Empfangsbestätigung des Lenkers, dem das Buch zugeteilt ist, sowie die Buchnummer, das Ausgabedatum und das Datum des letzten vom Lenker vor der endgültigen Rückgabe des Fahrtenbuches an den Arbeitgeber nach Gebrauch ausgefüllten Tageskontrollblattes enthalten. Der Arbeitgeber hat mindestens einmal monatlich zu überprüfen, ob die Angaben gemäß Abs. 1 eingetragen wurden. Die persönlichen Fahrtenbücher sind nach deren Abschluß vom Arbeitgeber mindestens 24 Monate lang aufzubewahren; diese sowie das Verzeichnis sind den Kontrollorganen auf Verlangen auszuhändigen. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluß der persönlichen Fahrtenbücher mindestens 24 Monate lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
 (3) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches sowie deren Überprüfung durch den Arbeitgeber gemäß Abs. 2 sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
 (4) Im Nahverkehr ist das Fahrtenbuch oder ein anderer geeigneter Nachweis zu führen. Nahverkehr ist die Beförderung von Gütern oder Personen bis zu Entfernungen von 65 km, gerechnet in der Luftlinie vom Standort der Betriebsstätte. Ein geeigneter Nachweis liegt vor, wenn er Angaben über Beginn und Ende der Arbeitszeit, der Lenkzeit sowie der Lenkpausen und Ruhepausen enthält. Im Nachweis sind die Eintragungen laufend vorzunehmen. Der Arbeitgeber hat die vorgesehenen Nachweise dem für die Betriebsstätte zuständigen Arbeitsinspektorat zu übermitteln. Die Verwendung der Nachweise ist zulässig, wenn das Arbeitsinspektorat nicht innerhalb von vier Wochen schriftlich Einwendung erhebt. Der Arbeitgeber kann bei Einwendungen des Arbeitsinspektorates einen Feststellungsbescheid beantragen.
-(5) Abs. 1 bis 4 sind nicht anzuwenden, wenn das Kraftfahrzeug mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet ist.
-(6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr. 3821/85 ausgenommen ist, mit einem derartigen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes und der Schaublätter Vorschriften nach Maßgabe der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85.
+(5) Die Abs. 1 bis 4 sind nicht anzuwenden, wenn das Kraftfahrzeug mit einem analogen oder digitalen Kontrollgerät ausgerüstet ist.
+(6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr. 3821/85 ausgenommen ist, mit einem analogen oder digitalen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes, der Schaublätter oder der Fahrerkarte Vorschriften nach Maßgabe der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85 sowie § 17a.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40060418","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+
+Digitales Kontrollgerät
+§ 17a. (1) Zur Gewährleistung der ordnungsgemäßen Verwendung des digitalen Kontrollgerätes und der Fahrerkarte hat der Arbeitgeber in der Arbeitszeit den Lenker ausreichend und nachweislich in der Handhabung zu unterweisen oder die ausreichende Unterweisung nachweislich sicher zu stellen sowie alle sonst dafür notwendigen Maßnahmen zu treffen, insbesondere eine Bedienungsanleitung sowie genügend geeignetes Papier für den Drucker zur Verfügung zu stellen. Der Arbeitgeber hat weiters dafür Sorge zu tragen, dass der Lenker all seinen Verpflichtungen bezüglich des digitalen Kontrollgerätes nach
+- 1. dem Kraftfahrgesetz 1967, BGBl. Nr. 267, insbesondere hinsichtlich der manuellen Eingabe gemäß § 102a KFG,
+- 2. der Verordnung (EWG) Nr. 3821/85, insbesondere hinsichtlich der Mitführverpflichtungen gemäß Art. 15 Abs. 7,
+nachkommt.
+(2) Ist ein Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet, so hat der Arbeitgeber dafür Sorge zu tragen, dass alle relevanten Daten aus dem digitalen Kontrollgerät und von der Fahrerkarte eines Lenkers lückenlos elektronisch herunter geladen und auf einen externen Datenträger übertragen werden und von allen übertragenen Daten unverzüglich Sicherungskopien erstellt werden, die auf einem gesonderten Datenträger aufzubewahren sind. Die herunter geladenen Daten müssen mit einer elektronischen Signatur gemäß Anhang I B der Verordnung (EG) Nr. 3821/85 versehen sein. Sind die Fahrerkarte oder das digitale Kontrollgerät beschädigt oder weisen sie Fehlfunktionen auf, hat der Arbeitgeber alle zumutbaren Maßnahmen zu treffen, um die Daten in elektronischer Form zu erhalten. Ist dies nicht möglich, hat er zumindest einen Ausdruck vom Kontrollgerät vorzunehmen.
+(3) Das Herunterladen, Übertragen und Sichern der Daten hat zu erfolgen:
+- 1. bei den Daten aus dem digitalen Kontrollgerät:
+  - a) spätestens drei Monate nach dem letzten Herunterladen,
+  - b) im Falle eines Wechsels des Zulassungsbesitzers unmittelbar vor der Abmeldung des Fahrzeuges gemäß § 43 KFG,
+  - c) im Falle einer Aufhebung der Zulassung des Fahrzeugs gemäß § 44 KFG unmittelbar nachdem davon Kenntnis erlangt wird,
+  - d) unmittelbar vor einer Überlassung des Fahrzeuges,
+  - e) unmittelbar vor einem Austausch des Kontrollgeräts,
+  - f) im Falle eines Defekts einer Fahrerkarte, sobald davon Kenntnis erlangt wird;
+- 2. bei den Daten von der Fahrerkarte eines Lenkers:
+  - a) spätestens alle 28 Tage,
+  - b) unmittelbar vor Beginn und Ende eines Beschäftigungsverhältnisses,
+  - c) unmittelbar vor Ablauf der Gültigkeit der Fahrerkarte.
+(4) Der Arbeitgeber hat dafür zu sorgen, dass die vollständige, geordnete, inhaltsgleiche und authentische Wiedergabe der Daten gemäß Abs. 2 jederzeit gewährleistet ist. Er hat dem Arbeitsinspektorat diese Daten auf seine Kosten in elektronischer Form und einschließlich jener Hilfsmittel zur Verfügung zu stellen, die notwendig sind, um die Daten lesbar zu machen. Auf Verlangen ist auch ein Ausdruck dieser Daten vorzunehmen.
+
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR40060420","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+
+**Aufzeichnungs- und Aufbewahrungspflicht**
+§ 17b. Der Arbeitgeber hat Aufzeichnungen über sämtliche geleisteten Arbeitsstunden von Lenkern zu führen und alle Lenkeraufzeichnungen mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt. Diese Aufzeichnungen sind dem Arbeitsinspektorat lückenlos und geordnet nach Lenker und Datum zur Verfügung zu stellen. Als Lenkeraufzeichnungen gelten neben sämtlichen herunter geladenen, übertragenen und gesicherten Daten im Sinne des § 17a Abs. 2 auch die Ausdrucke vom Kontrollgerät, Schaublätter, Arbeitszeitpläne, Fahrtenbücher sowie alle sonstigen Arbeitszeitaufzeichnungen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40051215","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
@@ -649,7 +683,7 @@ Aufzeichnungs- und Auskunftspflicht
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40060424","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40060426","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
@@ -676,16 +710,18 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 10. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten. (Anm.: richtig: Beistrich)
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro zu bestrafen.
 (1b) Arbeitgeber und deren Bevollmächtigte, die
-- 1. die Pflichten gemäß § 15d Satz 2 oder gemäß Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 verletzen oder
-- 2. die Pflichten betreffend das Kontrollgerät und das Schaublatt gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 Abs. 1 bis 3, 5 oder 7 oder Art. 16 der Verordnung (EWG)
-Nr. 3821/85 verletzen,
+- 1. die Pflichten gemäß § 15d Satz 2 dieses Bundesgesetzes oder gemäß Art. 12 Satz 2 oder Art. 15 der Verordnung (EWG) Nr. 3820/85 verletzen;
+- 2. die Pflichten betreffend das analoge Kontrollgerät und das Schaublatt gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 Abs. 1 bis 3, 5, 5a, 7 oder 8 oder Art. 16 der Verordnung (EWG) Nr. 3821/85 verletzen;
+- 3. die Pflichten betreffend das digitale Kontrollgerät und dessen Ausdruck gemäß Anhang I B sowie die Pflichten betreffend die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 Abs. 1 bis 3, 5, 5a, 7 oder 8 oder Art. 16 der Verordnung (EWG) Nr. 3821/85 verletzen;
+- 4. die Pflichten betreffend das digitale Kontrollgerät gemäß § 17a verletzen;
+- 5. die Aufzeichnungs- und Aufbewahrungspflichten gemäß § 17b verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
 (1c) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die durch einen Bescheid gemäß § 18e festgelegten Arbeitszeiten hinaus beschäftigen, oder
 - 2. diesen Arbeitnehmern die durch einen Bescheid gemäß § 18e festgelegten täglichen Ruhezeiten nicht gewähren,
 sind, sofern die Tat nicht bereits gemäß § 169 des Luftfahrtgesetzes 1957 geahndet wurde, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
 (2) Abs. 1 bis 1c ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
-(3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
+(3) Kommt im Straßenverkehr als verletzte Verwaltungsvorschrift entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
 (4) Für Verstöße gegen die im Abs. 1a und 1b angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
 
 ## § 29
