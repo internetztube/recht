@@ -13,12 +13,13 @@ language_status: "official"
 # Burgenländisches Gemeindevolksrechtegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12003188","since":"1988-10-12"} -->
+<!-- {"label":"§ 1","id":"LBG40005236","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
 
-I. Hauptstück
-Allgemeine Bestimmungen
-Anwendungsbereich
-§ 1. (1) Dieses Gesetz regelt die Ausübung folgender Rechte der Gemeindemitglieder (§ 12 Burgenländische Gemeindeordnung) zur Mitwirkung an der Vollziehung in Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde:
+**I. Hauptstück**
+**Allgemeine Bestimmungen**
+**§ 1**
+**Anwendungsbereich**
+(1) Dieses Gesetz regelt die Ausübung folgender Rechte der Gemeindemitglieder (§ 12 Burgenländische Gemeindeordnung 2003) zur Mitwirkung an der Vollziehung in Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde:
 - a) Gemeindeversammlung,
 - b) Volksbefragung,
 - c) Bürgerinitiative,
@@ -27,11 +28,12 @@ Anwendungsbereich
 (2) Wahlen der Gemeindeorgane, konkrete Personalfragen, Gemeindeabgaben, Tarife und Angelegenheiten, die Bescheide erfordern, können nicht Gegenstand einer Volksbefragung, einer Bürgerinitiative sowie einer Volksabstimmung sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12003189","since":"1988-10-12"} -->
+<!-- {"label":"§ 2","id":"LBG40005237","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
 
-Ortsverwaltungsteile, Stadtbezirke
-§ 2. (1) Ortsverwaltungsteile nach diesem Gesetz sind die gemäß § 1 Abs. 3 Burgenländische Gemeindeordnung gebildeten Teile des Gemeindegebietes.
-(2) Stadtbezirke nach diesem Gesetz sind die gemäß § 2 Abs. 2 Eisenstädter Stadtrecht bzw. Ruster Stadtrecht gebildeten Teile des Stadtgebietes.
+**§ 2**
+**Ortsverwaltungsteile, Stadtbezirke**
+(1) Ortsverwaltungsteile nach diesem Gesetz sind die gemäß § 1 Abs. 3 Burgenländische Gemeindeordnung 2003 gebildeten Teile des Gemeindegebietes.
+(2) Stadtbezirke nach diesem Gesetz sind die gemäß § 2 Abs. 2 Eisenstädter Stadtrecht 2003 bzw. Ruster Stadtrecht 2003 gebildeten Teile des Stadtgebietes.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12003190","since":"1988-10-12"} -->
@@ -114,7 +116,7 @@ Bevollmächtigten, der die Unterzeichner des Antrages vertritt, und eines weiter
 (3) Der Antrag auf Durchführung einer Volksbefragung kann bis zur Entscheidung durch den Gemeinderat (§ 11 Abs. 1) vom Bevollmächtigten zurückgezogen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12006109","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 10","id":"LBG40005238","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
 
 **§ 10**
 **Antragslisten**
@@ -125,7 +127,7 @@ Bevollmächtigten, der die Unterzeichner des Antrages vertritt, und eines weiter
 - c) eine Begründung.
 Auf den weiteren angeschlossenen Blättern genügt der Hinweis auf den Gegenstand der Volksbefragung.
 (3) Jeder Antragsteller darf sich nur einmal in die Antragslisten eintragen. Mehrfacheintragungen gelten als eine Eintragung.
-(4) Die Antragsteller müssen am Tag der Einbringung des Antrages (§ 9 Abs. 1) das 18. Lebensjahr vollendet haben und dürfen nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sein.
+(4) Die Antragsteller müssen spätestens mit Ablauf des Tages der Einbringung des Antrages (§ 9 Abs. 1) in der Gemeinde das Wahlrecht zum Gemeinderat besitzen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12003195","since":"1988-10-12"} -->
@@ -176,12 +178,13 @@ Auf den weiteren angeschlossenen Blättern genügt der Hinweis auf den Gegenstan
 Die Verordnung über die Anordnung der Volksbefragung und eine Information über den Zweck und die Wirkung der Volksbefragung sind in den letzten vier Wochen vor dem Tag der Abstimmung im Gemeindeamt (Magistrat) während der Amtsstunden zur öffentlichen Einsichtnahme aufzulegen. Überdies müssen die Verordnung und die Informationen am Tag der Abstimmung in jedem Abstimmungslokal aufliegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12006111","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 14","id":"LBG40005239","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
 
 **§ 14**
 **Stimmberechtigung**
-(1) Stimmberechtigt sind alle Gemeindemitglieder, die am Stichtag (§ 12 Abs. 2 lit. d) das Wahlrecht zum Gemeinderat besitzen. Bei einer Volksbefragung für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muß der Stimmberechtigte im betreffenden Teil der Gemeinde seinen Wohnsitz im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, haben.
-(2) Jeder Stimmberechtigte hat eine Stimme.
+(1) Stimmberechtigt sind alle Gemeindemitglieder, die spätestens mit Ablauf des Tages der Abstimmung das 16. Lebensjahr vollendet haben und das Wahlrecht zum Gemeinderat besitzen. Bei einer Volksbefragung für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muss der Stimmberechtigte im betreffenden Teil der Gemeinde seinen Wohnsitz im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, haben.
+(2) Ob die Voraussetzungen nach Abs. 1 zutreffen, ist, abgesehen vom Abstimmungsalter, nach dem Stichtag (§ 12 Abs. 2 lit. d) zu beurteilen.
+(3) Jeder Stimmberechtigte hat eine Stimme.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG12006112","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
@@ -550,12 +553,11 @@ bevollmächtigten Stellvertreters, unter Angabe des Familien- und Vornamens, des
 (4) Die Bürgerinitiative kann vom Antragsteller bis zur Vorlage an das zuständige Gemeindeorgan (§ 48 Abs. 4) zurückgezogen werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG12006116","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 46","id":"LBG40005240","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
 
 **§ 46**
-**Unterstützungsberechtigung, Stichtag**
-(1) Zur Unterstützung einer Bürgerinitiative sind alle Gemeindemitglieder berechtigt, die am Stichtag das 18. Lebensjahr vollendet haben und nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sind. Bei einer Bürgerinitiative für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muß das die Bürgerinitiative unterstützende Gemeindemitglied im betreffenden Teil der Gemeinde seinen Wohnsitz im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, haben.
-(2) Als Stichtag gilt der Tag der Einbringung der Bürgerinitiative beim Gemeindeamt (Magistrat).
+**Unterstützungsberechtigung**
+Zur Unterstützung einer Bürgerinitiative sind alle Gemeindemitglieder berechtigt, die spätestens mit Ablauf des Tages der Einbringung der Bürgerinitiative beim Gemeindeamt das Wahlrecht zum Gemeinderat besitzen. Bei einer Bürgerinitiative für einen Teil der Gemeinde (Ortsverwaltungsteil, Stadtbezirk) muss das die Bürgerinitiative unterstützende Gemeindemitglied im betreffenden Teil der Gemeinde seinen Wohnsitz im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, haben.
 
 ## § 47
 <!-- {"label":"§ 47","id":"LBG12006117","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
@@ -640,7 +642,7 @@ verlangt wird.
 (3) Der Antrag auf Durchführung einer Volksabstimmung kann bis zur Entscheidung durch den Gemeinderat (§ 54 Abs. 1) vom Bevollmächtigten zurückgezogen werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG12006121","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 53","id":"LBG40005241","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
 
 **§ 53**
 **Antragslisten**
@@ -649,7 +651,7 @@ verlangt wird.
 - a) die Bezeichnung und das Datum des Gemeinderatsbeschlusses,
 - b) die Erklärung, daß über den Gemeinderatsbeschluß die Durchführung einer Volksabstimmung verlangt wird.
 (3) Jeder Antragsteller darf sich nur einmal in die Antragslisten eintragen. Mehrfacheintragungen gelten als eine Eintragung.
-(4) Die Antragsteller müssen am Tag der Einbringung der Anzeige über die Einbringung eines Antrages auf Durchführung einer Volksabstimmung (§ 51 Abs. 1) das 18. Lebensjahr vollendet haben und dürfen nicht vom Wahlrecht zum Gemeinderat ausgeschlossen sein.
+(4) Die Antragsteller müssen spätestens mit Ablauf des Tages der Einbringung der Anzeige über die Einbringung eines Antrages auf Durchführung einer Volksabstimmung (§ 51 Abs. 1) das Wahlrecht zum Gemeinderat besitzen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG12006122","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
@@ -704,11 +706,13 @@ verlangt wird.
 Die Verordnung über die Anordnung der Volksabstimmung und eine Information über den Zweck und die Wirkung der Volksabstimmung sind in den letzten vier Wochen vor dem Tag der Abstimmung im Gemeindeamt (Magistrat) während der Amtsstunden zur öffentlichen Einsichtnahme aufzulegen. Überdies müssen die Verordnung und die Information am Tag der Abstimmung in jedem Abstimmungslokal aufliegen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG12003226","since":"1988-10-12"} -->
+<!-- {"label":"§ 57","id":"LBG40005242","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
 
-Stimmberechtigung
-§ 57. (1) Stimmberechtigt sind alle Gemeindemitglieder, die am Stichtag (§ 55 Abs. 2 lit. d) das Wahlrecht zum Gemeinderat besitzen.
-(2) Jeder Stimmberechtigte hat eine Stimme.
+**§ 57**
+**Stimmberechtigung**
+(1) Stimmberechtigt sind alle Gemeindemitglieder, die spätestens mit Ablauf des Tages der Abstimmung das 16. Lebensjahr vollendet haben und das Wahlrecht zum Gemeinderat besitzen.
+(2) Ob die Voraussetzungen nach Abs. 1 zutreffen, ist, abgesehen vom Abstimmungsalter, nach dem Stichtag (§ 55 Abs. 2 lit. d) zu beurteilen.
+(3) Jeder Stimmberechtigte hat eine Stimme.
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG12006124","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
