@@ -389,7 +389,7 @@ Wenn durch Bescheid eine Einstufung von explosionsgefährdeten Bereichen in „Z
 (5) Werden in bestehenden Arbeitsstätten, Baustellen oder auswärtigen Arbeitsstellen mit explosionsgefährdeten Bereichen Änderungen, Erweiterungen oder Umgestaltungen vorgenommen, sind diese entsprechend den Bestimmungen dieser Verordnung vorzunehmen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40054136","since":"2004-08-01"} -->
+<!-- {"label":"§ 22","id":"NOR40064897","since":"2005-05-25","amended_by":"BGBl. II Nr. 140/2005"} -->
 
 **Schlussbestimmungen**
 § 22. (1) Gemäß § 110 Abs. 6 ASchG wird festgestellt, dass § 46 Abs. 2, 3, 5 und 8 ASchG gleichzeitig mit dieser Verordnung in Kraft treten.
@@ -422,17 +422,15 @@ Bestimmungen der AAV: § 59 Abs. 8 letzter Satz, in § 59 Abs. 13 die Wortfolge 
 - 14. In § 130 Abs. 4 wird die Wortfolge “explosible Gas-Luftgemische im Sinne des § 20 Abs. 8” ersetzt durch “eine Konzentration explosionsfähiger Gas-Luftgemische von 50% oder mehr der unteren Explosionsgrenze”.
 - 15. In § 130 Abs. 5 wird der Satzteil “die Bildung eines explosiblen Gas-Luftgemisches (§ 20 Abs. 8) rechtzeitig anzeigen.” ersetzt durch die Wortfolge “rechtzeitig anzeigen, dass die Konzentration eines explosionsfähigen Gas-Luftgemisches 50% der unteren Explosionsgrenze erreicht.”
 (6) In § 51 der Arbeitsmittel-Verordnung - AM-VO, BGBl. II Nr. 164/2000, zuletzt geändert durch BGBl. II Nr. 313/2002, entfällt der Abs. 7 und wird in Abs. 8 der Verweis “Abs. 1 bis 7” ersetzt durch “Abs. 1 bis 6”.
-(7) Gemäß § 195 Abs. 2 des Mineralrohstoffgesetzes - MinroG, BGBl. I Nr. 38/1999, zuletzt geändert durch BGBl. I Nr. 112/2003, wird festgestellt, dass gleichzeitig mit In-Kraft-Treten dieser Verordnung folgende gemäß § 195 Abs. 1 Z 1 MinroG als Bundesgesetz geltenden Bestimmungen der Erdöl-Bergpolizeiverordnung, BGBl. Nr. 278/1937, zuletzt geändert mit BGBl. I Nr. 21/2002, außer Kraft treten: §§ 32, 36, 38, 41, 47A, weiters § 47B Abs. 1 lit. b, c, e, f und g jeweils hinsichtlich explosionsgefährdeter Bereiche, § 47B Abs. 2, in § 47D die Wortfolge “sowie sinngemäß die Bestimmungen des § 47B Abs. 2” sowie die Anlage “Bestimmungen über die Durchführung von Feuerarbeiten in explosions- und feuergefährdeten Betriebsbereichen”.
-(8) Gemäß § 195 Abs. 2 des Mineralrohstoffgesetzes - MinroG, BGBl. I Nr. 38/1999, zuletzt geändert durch BGBl. I Nr. 112/2003, wird festgestellt, dass gleichzeitig mit In-Kraft-Treten dieser Verordnung §§ 18 und 126 Abs. 6 der gemäß § 195 Abs. 1 Z 4 MinroG als Bundesgesetz geltenden Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, zuletzt geändert mit BGBl. I Nr. 21/2002, außer Kraft treten.
-(9) Gemäß § 195 Abs. 2 des Mineralrohstoffgesetzes - MinroG, BGBl. I Nr. 38/1999, zuletzt geändert durch BGBl. I Nr. 112/2003, wird festgestellt, dass gleichzeitig mit In-Kraft-Treten dieser Verordnung
+(7) Gemäß § 195 Abs. 2 des Mineralrohstoffgesetzes - MinroG, BGBl. I Nr. 38/1999, zuletzt geändert durch BGBl. I Nr. 112/2003, wird festgestellt, dass gleichzeitig mit In-Kraft-Treten dieser Verordnung
 - 1. folgende gemäß § 195 Abs. 1 Z 1 MinroG als Bundesgesetz geltenden Bestimmungen der Erdöl-Bergpolizeiverordnung, BGBl. Nr. 278/1937, zuletzt geändert mit BGBl. I Nr. 21/2002, außer Kraft treten: §§ 32, 36, 38, 41, 47A, weiters § 47B Abs. 1 lit. b bis g jeweils hinsichtlich explosionsgefährdeter Bereiche, § 47B Abs. 2, in § 47D die Wortfolge “sowie sinngemäß die Bestimmungen des § 47B Abs. 2” sowie die Anlage “Bestimmungen über die Durchführung von Feuerarbeiten in explosions- und feuergefährdeten Betriebsbereichen”;
 - 2. §§ 18 und 126 Abs. 6 der gemäß § 195 Abs. 1 Z 4 MinroG als Bundesgesetz geltenden Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, zuletzt geändert mit BGBl. I Nr. 21/2002, außer Kraft treten;
 - 3. in § 3 Abs. 1 der gemäß § 196 Abs. 1 Z 7 MinroG als Bundesgesetz geltenden Bergpolizeiverordnung für Elektrotechnik, BGBl. Nr. 737/1996, zuletzt geändert mit BGBl. I Nr. 21/2002, im ersten Satz der Satzteil “wenn sie sich jedoch in explosionsgefährdeten Bereichen in geschlossenen Räumen befinden, mindestens vierteljährlich” und im zweiten Satz die Wortfolge “in explosionsgefährdeten oder” außer Kraft treten.
-(10) Durch diese Verordnung werden folgende Rechtsakte der Europäischen Gemeinschaft umgesetzt:
+(8) Durch diese Verordnung werden folgende Rechtsakte der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 1999/92/EG vom 16.12.1999, ABl. Nr. L 23 vom 28.1.2000, berichtigt durch ABl. Nr. L 134 vom 7.6.2000, über Mindestvorschriften zur Verbesserung des Gesundheitsschutzes und der Sicherheit der Arbeitnehmer, die durch explosionsfähige Atmosphären gefährdet werden können;
 - 2. Richtlinie 92/91/EWG vom 3.11.1992, ABl. Nr. L 348 vom 28.11.1992, über Mindestvorschriften zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer in den Betrieben, in denen durch Bohrungen Mineralien gewonnen werden, hinsichtlich ihrer Bestimmungen über den Explosionsschutz;
 - 3. Richtlinie 92/104/EWG vom 3.12.1992, ABl. Nr. L 404 vom 31.12.1992, über Mindestvorschriften zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer in übertägigen oder untertägigen mineralgewinnenden Betrieben, hinsichtlich ihrer Bestimmungen über den Explosionsschutz im Geltungsbereich dieser Verordnung.
-(11) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
+(9) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40054137","since":"2004-08-01"} -->
