@@ -184,10 +184,10 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 (5) Für die Mitglieder der Volksanwaltschaft gelten Abs. 4 sowie bei den Verhandlungen über die Berichte der Volksanwaltschaft und die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes Abs. 1 bis 3 sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12015907","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40063938","since":"2005-05-26","amended_by":"BGBl. I Nr. 29/2005"} -->
 
 **V. Gegenstände der Verhandlung**
-**§ 21**
+§ 21
 (1) Gegenstände der Verhandlung des Nationalrates sowie der Vorberatung seiner Ausschüsse sind folgende schriftliche Vorlagen:
 Selbständige Anträge von Abgeordneten;
 Vorlagen der Bundesregierung;
@@ -214,6 +214,7 @@ Berichte von Enquete-Kommissionen;
 Anfragen und Anfragebeantwortungen;
 Erklärungen von Mitgliedern der Bundesregierung;
 Mitteilungen über die Ernennung von Mitgliedern der Bundesregierung (Art. 70 B-VG) und von Staatssekretären (Art. 78 Abs. 2 B-VG);
+die Erörterung von EU-Themen gemäß § 74b Abs. 1;
 Wahlen.
 (4) Gegenstände der Verhandlung der Ausschüsse sind:
 Berichte der Bundesregierung und ihrer Mitglieder im Sinne des § 28b Abs. 1 bis 3.
@@ -337,9 +338,9 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (4) Berichte des zuständigen Bundesministers gem. Art. 23e Abs. 4 B-VG sind an alle Mitglieder des Nationalrates zu verteilen.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR12015915","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 31c","id":"NOR40063939","since":"2005-05-26","amended_by":"BGBl. I Nr. 29/2005"} -->
 
-§ 31c. (1) Vorhaben der Europäischen Union gem. Art. 23e und 23f B-VG (§ 29 Abs. 2 lit. b), über die die zuständigen Mitglieder der Bundesregierung den Nationalrat zu unterrichten haben, und Berichte des zuständigen Mitgliedes der Bundesregierung gem. Art. 23e Abs. 4, wenn eine Stellungnahme nach Art. 23e Abs. 2 abgegeben wurde, sind Gegenstand der Verhandlung des Hauptausschusses.
+§ 31c. (1) Vorhaben der Europäischen Union gemäß Art. 23e und 23f B-VG (§ 29 Abs. 2 lit. b), über die die zuständigen Mitglieder der Bundesregierung den Nationalrat zu unterrichten haben, Berichte des zuständigen Mitgliedes der Bundesregierung gemäß Art. 23e Abs. 4, wenn eine Stellungnahme nach Art. 23e Abs. 2 abgegeben wurde, sowie alle von Organen der Europäischen Union den nationalen Parlamenten der Mitgliedstaaten der Europäischen Union direkt zugeleiteten Dokumente zu Vorhaben im Rahmen der Europäischen Union sind Gegenstand der Verhandlung des Hauptausschusses.
 (2) Abgesehen von § 34 Abs. 4 ist ein Vorhaben der Europäischen Union gem. Art. 23e und 23f B-VG bzw. ein Bericht gem. Art. 23e Abs. 4 B-VG auf die Tagesordnung eines Hauptausschusses zu setzen, wenn dies
 - 1. das zuständige Mitglied der Bundesregierung verlangt oder
 - 2. ein Viertel der Mitglieder des Nationalrates verlangt oder
@@ -889,6 +890,22 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (5) Dem Begründer steht eine Redezeit von 20 Minuten zu. Jedem Redner kommt in der darauffolgenden Debatte eine Redezeit von zehn Minuten und jedem Klub eine Gesamtredezeit von insgesamt 25 Minuten zu.
 (6) In dieser Debatte dürfen nur Entschließungsanträge gestellt werden.
 (7) Nach Beendigung der Debatte sind die Anträge abzustimmen. Der Präsident kann die Abstimmungen an den Beginn der nächsten Sitzung verlegen.
+
+## § 74b
+<!-- {"label":"§ 74b","id":"NOR40063940","since":"2005-05-26","amended_by":"BGBl. I Nr. 29/2005"} -->
+
+**Xb. Besondere Bestimmungen für Sitzungen des Nationalrates zur ausschließlichen Erörterung von EU-Themen**
+§ 74b. (1) Der Erörterung von EU-Themen werden eigene Sitzungen des Nationalrates gewidmet:
+- a) Das Arbeitsprogramm der jeweiligen Präsidentschaft wird zu Beginn einer Präsidentschaft behandelt;
+- b) jeweils insgesamt ein Themenbereich pro Klub zu Themen aus den aktuellen Arbeitsprogrammen des Rates der Europäischen Union, der Europäischen Kommission und des Europäischen Parlaments kann in einer eigenen Sitzung zum Aufruf gelangen;
+- c) Berichte und Anträge des Hauptausschusses gemäß § 31d Abs. 5 können auch in Sitzungen nach lit. a und b verhandelt werden; die Verhandlung erfolgt nach Behandlung der EU-Themen nach lit. a und b.
+(2) Für Sitzungen nach Abs. 1 lit. b kann jeder Klub acht Wochen vorher zu Themen aus den aktuellen Arbeitsprogrammen des Rates der Europäischen Union, der Europäischen Kommission und des Europäischen Parlaments einen Themenbereich je Sitzung vorschlagen. Spätestens eine Woche vor der Sitzung kann jeder Klub eine Änderung des von ihm bekannt gegebenen Themenbereiches vorschlagen, worüber in der Präsidialkonferenz im Sinne des § 8 Abs. 3 zu beraten ist. Die vorgeschlagenen Themenbereiche gelangen in folgender Reihenfolge zum Aufruf:
+- a) für die erste Sitzung nach Abs. 1 lit. b entscheidet die Klubstärke;
+- b) in der zweiten Sitzung nach Abs. 1 lit. b findet folgende Reihenfolge Anwendung: Themenbereich des zweitstärksten Klubs, danach Themenbereich des drittstärksten Klubs usw. und schließlich Themenbereich des stärksten Klubs;
+- c) in allfälligen weiteren Sitzungen nach Abs. 1 lit. b gelangt zuerst der Themenbereich des nächststärksten Klubs zum Aufruf, usw.
+(3) Zu jedem Themenbereich gelangt als erster Redner ein Abgeordneter jenes Klubs, dessen Themenbereich aufgerufen wird, mit einer Redezeit von 10 Minuten zu Wort. Das zuständige Mitglied der Bundesregierung oder der im Sinne des § 19 Abs. 1 zum Wort gemeldete Staatssekretär ist verpflichtet, eine einleitende Stellungnahme zum Thema abzugeben, die gleichfalls 10 Minuten nicht überschreiten soll. Jedem Redner kommt in weiterer Folge eine Redezeit von 10 Minuten und jedem Klub eine Gesamtredezeit von insgesamt 25 Minuten zu.
+(4) In der Debatte über EU-Themen nach Abs. 1 lit. a und b dürfen nur Entschließungsanträge gestellt werden. Für die Einbringung und Unterstützung gelten § 55 Abs. 2 und 3 sinngemäß.
+(5) In Sitzungen zur ausschließlichen Erörterung von EU-Themen findet weder eine Aktuelle Stunde noch eine Fragestunde statt. Ferner ist die Einbringung von Dringlichen Anfragen, Dringlichen Anträgen und Verlangen auf kurze Debatte nach § 57a unzulässig.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12008358","since":"1975-10-01"} -->
