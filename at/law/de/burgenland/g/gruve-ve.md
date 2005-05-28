@@ -68,13 +68,13 @@ ist auf Antrag der Behörde im Grundbuch anzumerken.
 (3) Wird die Einverleibung eines Erwerbers nach Art. 4 Abs. 3 gelöscht und erklärt der Veräußerer, die Rückabwicklung zu verweigern, so ist die Liegenschaft auf Antrag des Veräußerers oder des Erwerbers vom Gericht in sinngemäßer Anwendung des § 352 EO zu versteigern. War die Weigerung des Veräußerers nach Abs. 2 berechtigt, so erfolgt die Versteigerung auf Rechnung des Erwerbers.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"LBG12004817","since":"1993-04-17"} -->
+<!-- {"label":"Art. 6","id":"LBG40009339","since":"2005-05-28","amended_by":"LGBl. Nr. 45/2005"} -->
 
 **Abschnitt IV**
 **Zwangsversteigerung**
 **Artikel 6**
 **Verständigung der Behörde**
-Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bewilligt, die Schätzung anberaumt, die Exekution aufgeschoben oder eingestellt wird, sowie das Versteigerungsedikt der Behörde zuzustellen; diese ist auch vom Ergebnis der Schätzung und der Erteilung des Zuschlags nach Art. 7 Abs. 1 zu verständigen.
+Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bewilligt oder mit denen die Exekution aufgehoben oder eingestellt wird, der Behörde zuzustellen; die Behörde ist zur Befundaufnahme und Beschreibung der Liegenschaft gemäß § 141 Abs. 3 EO zu laden. Die Behörde ist auch vom Ergebnis der Schätzung und der Erteilung des Zuschlags nach Art. 7 Abs. 1 zu verständigen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"LBG12004818","since":"1993-04-17"} -->
@@ -86,7 +86,7 @@ Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bew
 (3) Wird ein Antrag oder eine Anzeige nach Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder kommt dem Exekutionsgericht binnen der im Abs. 2 genannten Frist ein Bescheid der Behörde zu, mit dem die Genehmigung versagt oder der Erwerb durch den Meistbietenden untersagt wird, und wird die Versagung beziehungsweise die Untersagung rechtskräftig, so hat das Exekutionsgericht auf Antrag eine erneute Versteigerung anzuordnen.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"LBG12004819","since":"1993-04-17"} -->
+<!-- {"label":"Art. 8","id":"LBG40009340","since":"2005-05-28","amended_by":"LGBl. Nr. 45/2005"} -->
 
 **Artikel 8**
 **Erneute Versteigerung**
@@ -94,19 +94,19 @@ Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bew
 - 1. einen Bescheid oder eine Bestätigung im Sinn des Art. 3 Abs. 1 Z 1 bis 3 vorweisen oder
 - 2. dem Exekutionsgericht eine Erklärung im Sinn des Art. 3 Abs. 1 Z 4 vorlegen.
 (2) Zwischen Bekanntmachung des neuen Versteigerungstermins und der Versteigerung muß ein Zeitraum von mindestens sechs Monaten liegen. In Bundesländern, in denen vorgesehen ist, daß ein Bescheid oder eine Bestätigung im Sinn des Abs. 1 Z 1 binnen kürzerer Frist zu erlassen ist, muß bei der Anberaumung des neuen Versteigerungstermins nur diese Frist zuzüglich einer Frist von zwei Wochen eingehalten werden.
-(3) Bei der erneuten Versteigerung richtet sich das geringste Gebot stets nach § 151 Abs. 1 erster Halbsatz EO, soweit nicht Abs. 6 anzuwenden ist.
+(3) Bei der erneuten Versteigerung richtet sich das geringste Gebot stets nach § 151 Abs. 1 EO, soweit nicht Abs. 6 anzuwenden ist.
 (4) Ist nach den landesgesetzlichen Regelungen ein Bescheid oder eine Bestätigung im Sinn des Art. 3 Z 1 bis 3 erforderlich (Abs. 1 Z 1) und wird binnen der landesgesetzlich vorgesehenen Frist kein Antrag auf Genehmigung gestellt beziehungsweise keine Anzeige erstattet, so hat die Behörde dies dem Exekutionsgericht unverzüglich mitzuteilen. Das Gericht hat sodann den neuen Versteigerungstermin abzuberaumen.
 (5) Im Fall des Abs. 4 oder wenn im erneuten Versteigerungstermin keine Bieter auftreten oder keine gültigen Anbot abgegeben werden, hat das Exekutionsgericht den Beschluß über die Erteilung des Zuschlags an den Meistbietenden des ersten Versteigerungstermins für wirksam zu erklären, auszufertigen und zu verlautbaren und die Behörde hievon zu verständigen.
 (6) Wird die erneute Versteigerung erforderlich, weil der Meistbietende der ersten Versteigerung den Antrag oder die Anzeige nach Art. 7 Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder eine Erklärung nicht fristgerecht vorgelegt hat, so sind die Bestimmungen der Exekutionsordnung über die Wiederversteigerung anzuwenden.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"LBG12004820","since":"1993-04-17"} -->
+<!-- {"label":"Art. 9","id":"LBG40009341","since":"2005-05-28","amended_by":"LGBl. Nr. 45/2005"} -->
 
 **Artikel 9**
-**Verfahren bei Überboten und Übernahmsanträgen**
-(1) Vor der Verständigung des Erstehers von einem Überbot und vor der Entscheidung über einen Übernahmsantrag hat das Exekutionsgericht den Überbieter beziehungsweise Übernehmer aufzufordern, binnen einer angemessen festzusetzenden Frist die Entscheidung der Behörde über die Genehmigungs-, Anzeige- oder Erklärungsbedürftigkeit oder die Genehmigung seines Rechtserwerbs zu beantragen, das Überbot beziehungsweise den Übernahmsantrag anzuzeigen oder aber eine Erklärung im Sinn des Art. 3 Abs. 1 Z 4 vorzulegen.
-(2) Entscheidet die Behörde, daß die Übertragung des Eigentums an den Überbieter beziehungsweise Übernehmer keiner Genehmigung, Anzeige oder Erklärung bedarf, erteilt sie die Genehmigung oder bestätigt sie die Nichtuntersagung oder kommt dem Exekutionsgericht innerhalb vier Monaten nach dem Einlangen des Antrags beziehungsweise der Anzeige (Abs. 1) bei der zuständigen Behörde ein Bescheid oder eine Bestätigung nicht zu, so hat das Exekutionsgericht das überbot beziehungsweise den Übernahmsantrag dem weiteren Verfahren zugrunde zu legen. Ebenso ist vorzugehen, wenn der Überbieter beziehungsweise Übernehmer innerhalb der gemäß Abs. 1 festgesetzten Frist eine Erklärung im Sinn des § 3 Abs. 1 Z 4 vorlegt.
-(3) Wird ein Antrag oder eine Anzeige nach Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder kommt dem Exekutionsgericht binnen der im Abs. 2 genannten Frist ein Bescheid der Behörde zu, mit dem die Genehmigung versagt oder der Erwerb durch den Überbieter beziehungsweise Übernehmer untersagt wird, und wird die Versagung beziehungsweise die Untersagung rechtskräftig, so hat das Exekutionsgericht das Überbot zurückzuweisen beziehungsweise den Übernahmsantrag abzuweisen.
+**Verfahren bei Überboten**
+(1) Vor der Verständigung des Erstehers von einem Überbot hat das Exekutionsgericht den Überbieter aufzufordern, binnen einer angemessen festzusetzenden Frist die Entscheidung der Behörde über die Genehmigungs-, Anzeige- oder Erklärungsbedürftigkeit oder die Genehmigung seines Rechtserwerbs zu beantragen, das Überbot anzuzeigen oder aber eine Erklärung im Sinn des Art. 3 Abs. 1 Z 4 vorzulegen.
+(2) Entscheidet die Behörde, dass die Übertragung des Eigentums an den Überbieter keiner Genehmigung, Anzeige oder Erklärung bedarf, erteilt sie die Genehmigung oder bestätigt sie die Nichtuntersagung oder kommt dem Exekutionsgericht innerhalb vier Monaten nach dem Einlangen des Antrags beziehungsweise der Anzeige (Abs. 1) bei der zuständigen Behörde ein Bescheid oder eine Bestätigung nicht zu, so hat das Exekutionsgericht das Überbot dem weiteren Verfahren zugrunde zu legen. Ebenso ist vorzugehen, wenn der Überbieter innerhalbder gemäß Abs. 1 festgesetzten Frist eine Erklärung im Sinn des § 3 Abs. 1 Z 4 vorlegt.
+(3) Wird ein Antrag oder eine Anzeige nach Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder kommt dem Exekutionsgericht binnen der im Abs. 2 genannten Frist ein Bescheid der Behörde zu, mit dem die Genehmigung versagt oder der Erwerb durch den Überbieter untersagt wird, und wird die Versagung beziehungsweise die Untersagung rechtskräftig, so hat das Exekutionsgericht das Überbot zurückzuweisen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"LBG12004821","since":"1993-04-17"} -->
