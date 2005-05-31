@@ -2170,12 +2170,6 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 (3a) Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, haben die geprüften Angaben gemäß § 44 Abs. 4 sowie den Jahresabschluß und den konsolidierten Abschluß des Kreditinstitutes (Finanzinstitutes) im „Amtsblatt zur Wiener Zeitung” oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen sowie diese Unterlagen in der Zweigstelle für jedermann zur Einsichtnahme bereitzuhalten.
 (4) Der Bundesminister für Finanzen ist ermächtigt, nach Anhörung der FMA mit Ländern außerhalb des Europäischen Wirtschaftsraumes auf Grundlage der Gegenseitigkeit Abkommen zu schließen, die Zweigniederlassungen ausländischer Kreditinstitute von der Verpflichtung entbinden, einen auf ihre eigene Tätigkeit bezogenen Jahresabschluß offenzulegen.
 
-## § 66
-<!-- {"label":"§ 66","id":"NOR12052434","since":"1994-01-01"} -->
-
-**XIII. Bestimmungen über den Deckungsstock gemäß § 230a ABGB**
-§ 66. Ein Kreditinstitut, das einen Deckungsstock im Sinne des § 230a ABGB bildet, hat die zum Deckungsstock gehörenden Werte in ein besonderes, laufend zu führendes Verzeichnis (Deckungsregister) einzutragen; Bargeld ist abgesondert zu verwahren.
-
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12052435","since":"1994-01-01"} -->
 
