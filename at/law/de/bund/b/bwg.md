@@ -69,7 +69,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40053540","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40064467","since":"2005-06-01","amended_by":"BGBl. I Nr. 32/2005"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -228,7 +228,8 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 56. Szenario-Matrix-Methode: die Ermittlung der Optionsrisiken mit Hilfe einer Neubewertung von Optionsrisiken anhand unterschiedlicher Szenarien;
 - 57. Kreditrisiko: das Risiko, das in der Gefahr eines teilweisen oder vollständigen Ausfalls vertraglich vereinbarter Zahlungen besteht; § 51 Abs. 14 bleibt unberührt;
 - 58. Elektronisches Geld (E-Geld): gegen Eintausch von “kleinen” Geldbeträgen auf elektronischem Datenträger gespeicherter Geldwert, der von anderen Unternehmen als der ausgebenden Stelle als Zahlungsmittel akzeptiert wird. Der auf elektronischen Datenträgern gespeicherte E-Geldwert darf pro Kunde und E-Geld-Institut (§ 1 E-Geldgesetz) den Betrag von 2 000 Euro nicht überschreiten. Der Eintauschpreis darf nicht geringer sein als der Wert des ausgegebenen E-Geldbetrages. Die Entgegennahme des Geldbetrages stellt dann keine Entgegennahme von Einlagen oder anderen rückzahlbaren Geldern im Sinne von Artikel 3 der Richtlinie 2000/12/EG oder das Einlagengeschäft gemäß § 1 Abs. 1 Z 1 dar, wenn der entgegengenommene Betrag unmittelbar gegen E-Geld eingetauscht wird. E-Geld fällt nicht unter § 1 Abs. 1 Z 6; E-Geld ist keine Einlage und fällt nicht unter § 93 Abs. 2 und 2a.
-- 59. Abfertigungsbeiträge: die Beiträge gemäß §§ 6 und 7 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, die der Mitarbeitervorsorgekasse (MV-Kasse) tatsächlich zugeflossen sind, einschließlich allfälliger Verzugszinsen.
+- 59. Abfertigungsbeiträge: die Beiträge gemäß §§ 6 und 7 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, die der Mitarbeitervorsorgekasse (MV-Kasse) tatsächlich zugeflossen sind, einschließlich allfälliger Verzugszinsen;
+- 60. Verbriefungsspezialgesellschaft: eine juristische Person, deren ausschließliche Geschäftstätigkeit in der Ausgabe von Schuldverschreibungen, in der Aufnahme von Krediten, im Abschluss von Sicherungsgeschäften sowie im Abschluss auf diese Geschäftstätigkeit bezogener Hilfsgeschäfte besteht, um Vermögensgegenstände, insbesondere Forderungen, aus dem Geschäftsbetrieb anderer Unternehmen zu erwerben oder mit Vermögensgegenständen verbundene Risiken zu übernehmen; diese Geschäftstätigkeit stellt kein Bankgeschäft dar, jedoch hat die Verbriefungsspezialgesellschaft hinsichtlich Forderungen, die von Kreditinstituten übertragen wurden oder deren Risiken von Kreditinstituten übernommen wurden, die Bestimmungen des § 38 in gleicher Weise einzuhalten wie jenes Kreditinstitut, von dem die Forderung stammt und jenes Kreditinstitut, dem die Verwaltung der Forderungen übertragen ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40053541","since":"2004-09-01","amended_by":"BGBl. I Nr. 70/2004"} -->
@@ -2170,6 +2171,15 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 (3a) Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, haben die geprüften Angaben gemäß § 44 Abs. 4 sowie den Jahresabschluß und den konsolidierten Abschluß des Kreditinstitutes (Finanzinstitutes) im „Amtsblatt zur Wiener Zeitung” oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen sowie diese Unterlagen in der Zweigstelle für jedermann zur Einsichtnahme bereitzuhalten.
 (4) Der Bundesminister für Finanzen ist ermächtigt, nach Anhörung der FMA mit Ländern außerhalb des Europäischen Wirtschaftsraumes auf Grundlage der Gegenseitigkeit Abkommen zu schließen, die Zweigniederlassungen ausländischer Kreditinstitute von der Verpflichtung entbinden, einen auf ihre eigene Tätigkeit bezogenen Jahresabschluß offenzulegen.
 
+## § 66
+<!-- {"label":"§ 66","id":"NOR40064492","since":"2005-06-01","amended_by":"BGBl. I Nr. 32/2005"} -->
+
+**XIII. Bestimmungen über den Deckungsstock gemäß § 230a ABGB**
+§ 66. (1) Ein Kreditinstitut, das einen Deckungsstock im Sinne des § 230a ABGB bildet, hat:
+- 1. den unbelasteten Deckungsstock in der Höhe der Mündelgeldspareinlagen zu halten und
+- 2. die zum Deckungsstock gehörenden Werte in ein besonderes, laufend zu führendes Verzeichnis (Deckungsregister) einzutragen.
+(2) Das Bargeld ist abgesondert zu verwahren.
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12052435","since":"1994-01-01"} -->
 
@@ -2192,10 +2202,10 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40053550","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 69","id":"NOR40064496","since":"2005-06-01","amended_by":"BGBl. I Nr. 32/2005"} -->
 
 **XIV. Aufsicht**
-§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, des Immobilien-Investmentfondgesetzes und des Finanzkonglomerategesetzes durch
+§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, des Immobilien-Investmentfondgesetzes und des Finanzkonglomerategesetzes durch
 - 1. Kreditinstitute gemäß § 1 Abs. 1,
 - 2. Kreditinstitute gemäß § 1 Abs. 1, die im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in anderen Mitgliedstaaten tätig werden, nach Maßgabe des § 16 Abs. 1,
 - 3. in einem Mitgliedstaat zugelassene Kreditinstitute im Sinne von Art. 1 Nr. 1 erster Gedankenstrich der Richtlinie 2000/12/EG, die ihren Sitz in dem betreffenden Mitgliedstaat haben und im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in Österreich tätig werden, nach Maßgabe des § 15,
@@ -2223,7 +2233,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 2. und dass im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40053551","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 70","id":"NOR40064509","since":"2005-06-01","amended_by":"BGBl. I Nr. 32/2005"} -->
 
 § 70. (1) Zur Erfüllung ihrer Aufgaben nach § 69 Z 1 und 2 kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen und durch die Bankprüfer und andere Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die zuständigen Prüfungs- und Revisionsverbände und durch sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die im § 62 genannten Ausschließungsgründe sind anzuwenden; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2243,7 +2253,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 1. einen Rechtsanwalt oder
 - 2. einen Wirtschaftstreuhänder
 vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftsprüfers nach dem ersten Satz außer Kraft.
-(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 14 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbanken- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, des Immobilien-Investmentfondsgesetzes, des Finanzkonglomerategesetzes, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
+(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 14 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, des Immobilien-Investmentfondsgesetzes, des Finanzkonglomerategesetzes, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
 - 1. dem Kreditinstitut unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist;
 - 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen, es sei denn, daß dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit des Kreditinstitutes nicht sicherstellen können.
