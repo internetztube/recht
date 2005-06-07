@@ -97,13 +97,32 @@ sind.
 - 3. Brennstoffe, die in geschlossenen Systemen, insbesondere in Flüssiggasflaschen, in Verkehr gesetzt werden, und für
 - 4. Künstlerfarben.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40045983","since":"2004-08-15"} -->
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40065076","since":"2005-06-07","amended_by":"BGBl. II Nr. 158/2005"} -->
 
-Pentabromdiphenylether, Oktabromdiphenylether
-§ 7. (1) Das Inverkehrsetzen und die Verwendung von Diphenylether-Pentabromderivat (C tief 12 H tief 5 Br tief 5 O CAS-Nr. 32534-81-9) und von Diphenylether-Oktabromderivat
-(C tief 12 H tief 2 Br tief 8 O CAS-Nr. 32536-52-0) als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer jeweiligen Konzentration von = 0,1 Masseprozent sind verboten.
-(2) Fertigwaren dürfen dann nicht in Verkehr gesetzt werden, wenn sie oder ihre mit Flammschutzmittel behandelten Teile Diphenylether-Pentabromderivat (C tief 12 H tief 5 Br tief 5 O CAS-Nr. 32534-81-9) oder Diphenylether-Oktabromderivat (C tief 12 H tief 2 Br tief 8 O CAS-Nr. 32536-52-0) in einer Konzentration von mehr als 0,1 Masseprozent enthalten.
+Nonylphenol und Nonylphenolethoxylate
+§ 6a. (1) Das Inverkehrsetzen und die Verwendung von Nonylphenol (C tief 6 H tief 4(OH)C tief 9 H tief 19) und von Nonylphenolethoxylaten ((C tief 2 H tief 4 O) tief n C tief 15 H tief 24 O) als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer jeweiligen Konzentration von 0,1 Masseprozent oder mehr sind für die folgenden Verwendungsbereiche verboten:
+- 1. die gewerbliche Reinigung; ausgenommen hievon sind überwachte geschlossene Systeme für die chemische Reinigung und Spezialreinigungssysteme, in denen die Reinigungsflüssigkeit recycelt oder verbrannt wird;
+- 2. die Haushaltsreinigung;
+- 3. die Textil- und Lederverarbeitung; ausgenommen hievon sind
+  - a) Behandlungen, bei denen keine Nonylphenolethoxylate ((C tief 2 H tief 4 O) tief n C tief 15 H tief 24 O) in das Abwasser gelangen und
+  - b) die Verwendung in Anlagen für spezielle Behandlungen, bei denen die organische Fraktion vor der biologischen Abwasserbehandlung vollständig aus dem Prozesswasser entfernt wird (Entfetten von Schafshäuten);
+- 4. als Emulgator in Melkfett;
+- 5. die Metallverarbeitung; ausgenommen hievon ist die Verwendung in überwachten geschlossenen Systemen, bei denen die Reinigungsflüssigkeit recycelt oder verbrannt wird;
+- 6. die Herstellung von Zellstoff und Papier;
+- 7. kosmetische Mittel;
+- 8. sonstige Körperpflegemittel, ausgenommen Spermizide und
+- 9. als Formulierungshilfsstoffe in Pflanzenschutzmitteln und Biozid-Produkten.
+(2) Das Verbot des Abs. 1 Z 9 gilt nicht für vor dem 17. Juli 2003 in Österreich zugelassene Pflanzenschutzmittel im Sinne des Pflanzenschutzmittelgesetzes 1997 und für zu diesem Zeitpunkt in Österreich zugelassene Biozid-Produkte im Sinne des BiozidG, denen Nonylphenolethoxylate ((C tief 2 H tief 4 O) tief n C tief 15 H tief 24 O) als Formulierungshilfsstoffe beigemischt sind, bis zum Auslaufen der jeweiligen Zulassung; in diesem Zusammenhang gilt die Zulassung eines Biozid-Produktes oder Pflanzenschutzmittels als ausgelaufen, wenn sie erloschen oder erneuert worden ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40065077","since":"2005-06-07"} -->
+
+**Pentabromdiphenylether, Oktabromdiphenylether**
+§ 7. (1) Das Inverkehrsetzen und die Verwendung von Diphenylether-Pentabromderivat (C12 H5 Br5 O CAS-Nr. 32534-81-9) und von Diphenylether-Oktabromderivat
+(C12 H2 Br8 O CAS-Nr. 32536-52-0) als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer jeweiligen Konzentration von ≥ 0,1 Masseprozent sind verboten.
+(2) Fertigwaren dürfen dann nicht in Verkehr gesetzt werden, wenn sie oder ihre mit Flammschutzmittel behandelten Teile Diphenylether-Pentabromderivat (C12 H5 Br5 O CAS-Nr. 32534-81-9) oder Diphenylether-Oktabromderivat (C12 H2 Br8 O CAS-Nr. 32536-52-0) in einer Konzentration von mehr als 0,1 Masseprozent enthalten.
+(3) Abweichend von Abs. 1 darf Diphenylether-Pentabromderivat (C12 H5 Br5 O CAS-Nr. 32534-81-9) als Stoff sowie als Bestandteil in Zubereitungen für Notevakuierungssysteme von Flugzeugen bis zum 31. März 2006 in Verkehr gesetzt und verwendet werden. Die Beschränkung des Abs. 2 gilt bis zum 31. März 2006 nicht für Notevakuierungssysteme für Flugzeuge, die mit Diphenylether-Pentabromderivat (C12 H5 Br5 O CAS-Nr. 32534-81-9) behandelt wurden; solche bis zum 31. März 2006 zulässig mit Diphenylether-Pentabromderivat (C12 H5 Br5 O CAS-Nr. 32534-81-9) behandelte und installierte Notevakuierungssysteme dürfen – soweit dem andere Rechtsvorschriften nicht entgegenstehen – über den 31. März 2006 hinaus weiterhin in Flugzeugen in Gebrauch bleiben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40045984","since":"2003-08-01"} -->
@@ -156,7 +175,7 @@ Arsenverbindungen
 - 5. in Anwendungen, bei denen das behandelte Holz mit Zwischen- oder Endprodukten in Kontakt kommen kann, die für den menschlichen und tierischen Verzehr bestimmt sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40046002","since":"2004-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40065078","since":"2005-06-07","amended_by":"BGBl. II Nr. 158/2005"} -->
 
 Azofarbstoffe
 § 11. (1) Die Bestimmungen der Abs. 2 bis 4 finden insoweit Anwendung, als die in Abs. 2 angeführten Stoffe und die diese Stoffe enthaltenden Erzeugnisse (Abs. 2) durch den Regelungsbereich (Verbraucher-Gesundheitsschutz) der Azofarbstoffverordnung, BGBl. II Nr. 241/1998, in ihrer jeweils geltenden Fassung, nicht abgedeckt werden.
@@ -166,8 +185,14 @@ Azofarbstoffe
 - 3. Textil- und Lederspielwaren und Spielwaren mit Textil- oder Lederbekleidung oder
 - 4. für den Verbraucher bestimmte Garne und Gewebe,
 nicht verwendet werden.
-(3) Das Inverkehrsetzen von Textil- und Ledererzeugnissen, die Abs. 2 nicht entsprechen, ist verboten.
-(4) Für die Prüfung der Einhaltung der im Abs. 2 festgelegten Masseanteile sind die durch eine Richtlinie der Europäischen Kommission zur Richtlinie 2002/61/EG auf Basis des Art. 2a der Richtlinie 76/769/EWG festgelegten Testmethoden ab jenem Zeitpunkt heranzuziehen, ab dem solche als gemeinschaftsrechtlich verbindlich anzuwenden sind. Werden entsprechende Testmethoden in einer solchen Richtlinie als nähere Ausführung zur Richtlinie 2002/61/EG festgelegt, dann gelten diese Ergänzungen (Testmethoden) mit dem gemeinschaftsrechtlichen In-Kraft-Treten der entsprechend im Amtsblatt der Europäischen Gemeinschaft veröffentlichten Richtlinie als Verordnung gemäß ChemG 1996 erlassen und kundgemacht. Diese Ergänzungen (Testmethoden) sind innerstaatlich ab jenem Zeitpunkt verbindlich, ab dem die Richtlinie für die Mitgliedstaaten ihre gemeinschaftliche Anwendung festlegt. Über die Veröffentlichung der Richtlinie im Amtsblatt der Europäischen Gemeinschaft, mit der diese Ergänzungen (Testmethoden) vorgenommen werden, einschließlich des gemeinschaftsrechtlichen In-Kraft-Tretens dieser Richtlinie und dem sich daraus ergebenden innerstaatlichen Zeitpunkt des In-Kraft-Tretens der Ergänzungen (Testmethoden) ergeht eine gesonderte Bekanntmachung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Bundesgesetzblatt.
+(3) Das Inverkehrsetzen von Textil- und Ledererzeugnissen, die Abs. 2 nicht entsprechen, ist verboten. Ausgenommen davon sind bis 1. Jänner 2005 Textilerzeugnisse aus Altfasern, wenn die Amine aus Rückständen freigesetzt werden, die aus dem vorherigen Färben derselben Fasern stammen, und wenn die aufgeführten Amine in einer Konzentration von weniger als 70 ppm freigesetzt werden.
+(4) Für die Prüfung der Einhaltung der im Abs. 2 festgelegten Masseanteile sind die folgenden im Anhang C wiedergegebenen ÖNORMEN verbindlich:
+- 1. ÖNORM EN ISO 17234/2003 ("Leder - Chemische Prüfung - Bestimmung bestimmter Azofarbstoffe in gefärbten Ledern") ausgegeben am 1. Dezember 2003.
+- 2. ÖNORM EN ISO 14362-1/2003 ("Textilien - Verfahren für die Bestimmung bestimmter Amine aus Azofarbstoffen - Teil 1:
+Verwendungsnachweis bestimmter Azofarbstoffe ohne vorherige Extraktion") ausgegeben am 1. Dezember 2003.
+- 3. ÖNORM EN ISO 14362-2/2003 ("Textilien - Verfahren für die Bestimmung bestimmter Amine aus Azofarbstoffen - Teil 2:
+Verwendungsnachweis bestimmter Azofarbstoffe durch Extraktion der Fasern") ausgegeben am 1. Dezember 2003.
+Sofern nationale Normen anderer EWR-Staaten als den obgenannten ÖNORMEN als inhaltlich gleichwertig anzusehen sind, sind auch Prüfungen nach diesen Normen als den Anforderungen dieser Verordnung entsprechend zu bewerten.
 (5) Die im Anhang B (Tabelle 2) angeführten Azofarbstoffe dürfen nicht als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer Konzentration von = 0,1 Masseprozent zum Färben von Textil- oder Ledererzeugnissen in Verkehr gesetzt und verwendet werden.
 
 ## § 12
@@ -291,6 +316,18 @@ bestimmt sind, sind verboten.
 
 **Vinylchlorid als Treibgas**
 § 19. Das Inverkehrsetzen und die Verwendung von Vinylchlorid (Chlorethen), CAS-Nr. 75-01-4, als Treibgas in Aerosolen – unabhängig von deren Verwendungszweck – sind verboten.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40065079","since":"2005-06-07","amended_by":"BGBl. II Nr. 158/2005"} -->
+
+Zement
+§ 19a. (1) Das Inverkehrsetzen und die Verwendung von Zement und zementhaltigen Zubereitungen sind verboten, sofern ihr Gehalt an löslichem Chrom VI nach Hydratisierung mehr als 0,0002 % der Trockenmasse des Zements beträgt.
+(2) Werden Reduktionsmittel verwendet, so müssen auf der Verpackung von Zement oder zementhaltiger Zubereitungen folgende Angaben deutlich lesbar und dauerhaft angebracht werden:
+- 1. das Abpackungsdatum,
+- 2. Angaben über die Lagerbedingungen und
+- 3. der Zeitraum der Lagerung, bis zu dessen Ablauf die Wirkung des Reduktionsmittels aufrecht bleibt und der Gehalt an löslichem Chrom VI den im Abs. 1 festgelegten Grenzwert nicht überschreitet.
+Einstufungs-, Verpackungs- und Kennzeichnungsbestimmungen nach anderen Rechtsvorschriften, insbesondere im Sinne der §§ 13 ff der Chemikalienverordnung 1999 (ChemV 1999), BGBl. II Nr. 81/2000 in der Fassung BGBl. II Nr. 186/2002, bleiben unberührt.
+(3) Ausgenommen von den Beschränkungen des Abs. 1 und den besonderen Kennzeichnungspflichten des Abs. 2 sind Zement und zementhaltige Zubereitungen dann, wenn diese in überwachten, geschlossenen und vollautomatischen Prozessen eingesetzt werden, bei denen sichergestellt ist, dass Zement und zementhaltige Zubereitungen ausschließlich mit Maschinen verarbeitet werden, und bei denen die Gefahr eines Hautkontaktes auszuschließen ist.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40045996","since":"2003-08-01"} -->
@@ -681,6 +718,14 @@ ____________________________________________________________________
 - 10. Die Richtlinie 2003/11/EG des Europäischen Parlaments und des Rates vom 6. Februar 2003 zur 24. Änderung der Richtlinie 76/769/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des In-Verkehr-Bringens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen („Pentabromdiphenylether“, „Oktabromdiphenylether“), ABl. EG Nr. L 42/45 vom 15. Februar 2003.
 - 11. Die Richtlinie 2003/34/EG des Europäischen Parlaments und des Rates vom 26. Mai 2003 zur 23. Änderung der Richtlinie 76/769/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des In-Verkehr-Bringens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen hinsichtlich der als krebserzeugend, erbgutverändernd bzw. fortpflanzungsgefährdend eingestuften Stoffe („CMR“), ABl. EG Nr. L 156 vom 25. Juni 2003.
 - 12. Die Richtlinie 2003/36/EG des Europäischen Parlaments und des Rates vom 26. Mai 2003 zur 25. Änderung der Richtlinie 76/769/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des In-Verkehr-Bringens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen hinsichtlich der als krebserzeugend, erbgutverändernd bzw. fortpflanzungsgefährdend eingestuften Stoffe („CMR“), ABl. EG Nr. L 156 vom 25. Juni 2003.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40065080","since":"2005-06-07"} -->
+
+§ 23. Mit der Verordnung BGBl. II Nr. 158/2005 sind folgende Richtlinien umgesetzt:
+- 1. Die Richtlinie 2003/53/EG zur 26. Änderung der Richtlinie 76/769/EWG des Rates für Beschränkungen des Inverkehrbringens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen („Nonylphenol, Nonylphenolethoxylat und Zement“), ABl. Nr. L 178 vom 17.07.2003, S. 24.
+- 2. Die Richtlinie 2004/21/EG zur 13. Anpassung der Richtlinie 76/769/EWG des Rates betreffend Beschränkungen des Inverkehrbringens und der Verwendung von „Azofarbstoffen“, ABl. Nr. L 57 vom 25.02.2004, S. 4.
+- 3. Die Richtlinie 2004/98/EG zur Änderung der Richtlinie 76/769/EWG des Rates hinsichtlich der Beschränkungen des Inverkehrbringens und der Verwendung von Pentabromdiphenylether in Notevakuierungssystemen von Flugzeugen zwecks Anpassung ihres Anhangs I an den technischen Fortschritt, ABl. Nr. L 305 vom 01.10.2004, S. 63.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40045999","since":"2003-08-01"} -->
@@ -16791,3 +16836,13 @@ Tabelle1:
 Tabelle 2:
 | Stoffe | Indexnummer | EG-Nummer | CAS-Nummer |
 | 1 | Gemisch aus: Dinatrium-(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-oxido-phenylazo)-1-naphtholato)(1-(5-chlor-2-oxido-phenylazo)-2-naphtholato)chromat(1-); Trinatrium bis(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-oxidopheny-lazo)-1-naphtholato)chromat(1-) | 611-070-00-2 | 405-665-4 | Nicht zugeordnet Bestandteil 1: CAS-Nr.: 118685-33-9 C39H23ClCrN7O12S.2Na Bestandteil 2: C46H30CrN10O20S2.3Na |
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40065081","since":"2005-06-07","amended_by":"BGBl. II Nr. 158/2005"} -->
+
+Anhang C
+- 1. ÖNORM EN ISO 17234/2003 ("Leder - Chemische Prüfung -Bestimmung bestimmter Azofarbstoffe in gefärbten Ledern") ausgegeben am 1. Dezember 2003.
+- 2. ÖNORM EN ISO 14362-1/2003 ("Textilien - Verfahren für die Bestimmung bestimmter Amine aus Azofarbstoffen - Teil 1:
+Verwendungsnachweis bestimmter Azofarbstoffe ohne vorherige Extraktion") ausgegeben am 1. Dezember 2003.
+- 3. ÖNORM EN ISO 14362-2/2003 ("Textilien - Verfahren für die Bestimmung bestimmter Amine aus Azofarbstoffen - Teil 2:
+Verwendungsnachweis bestimmter Azofarbstoffe durch Extraktion der Fasern") ausgegeben am 1. Dezember 2003.
