@@ -415,10 +415,11 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40043719","since":"2003-09-01"} -->
+<!-- {"label":"§ 44","id":"NOR40064747","since":"2005-06-10","amended_by":"BGBl. I Nr. 37/2005"} -->
 
 **In-Kraft-Treten**
-§ 44. Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
+§ 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
+(2) § 1 Abs. 3, § 13 Abs. 3 und § 29 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 treten mit 1. Juli 2005 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40043720","since":"2003-09-01"} -->
