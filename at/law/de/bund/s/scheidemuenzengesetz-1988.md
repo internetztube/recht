@@ -140,7 +140,7 @@ angenommen werden.
 (2) Scheidemünzen, die auf andere Weise als durch gewöhnlichen Umlauf an Gewicht verloren haben oder sonst auffallend verändert wurden, deren Nennwert aber noch erkennbar ist, sind keine gesetzlichen Zahlungsmittel. Solche Scheidemünzen dürfen im Zahlungsverkehr nicht mehr verwendet werden; die Münze Österreich Aktiengesellschaft ist gegen Einhebung eines Kostenersatzes zum Umtausch dieser Scheidemünzen gegen gesetzliche Zahlungsmittel verpflichtet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12050029","since":"1989-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40064423","since":"2005-06-10","amended_by":"BGBl. I Nr. 38/2005"} -->
 
 **Handelsmünzen**
 § 15. (1) Die Münze Österreich Aktiengesellschaft ist berechtigt, folgende Sorten von Handelsmünzen auszuprägen:
@@ -149,7 +149,7 @@ angenommen werden.
 - 3. die in Artikel IV des Gesetzes womit die Kronenwährung festgestellt wird, RGBl. Nr. 126/1892, genannten Landesgoldmünzen zu 20 und zu 10 Kronen;
 - 4. die im Gesetz betreffend die Ausprägung von Hundertkronenstücken und die weitere Ausprägung von Fünfkronenstücken, RGBl. Nr. 201/1907, genannten Landesgoldmünzen zu 100 Kronen;
 - 5. den im Artikel XXII des Gesetzes womit die Kronenwährung festgestellt wird, RGBl. Nr. 126/1892, bezeichneten sogenannten Levantiner-Thaler mit dem Bildnisse der Kaiserin Maria Theresia.
-(2) Die Handelsmünzen nach Abs. 1 sind keine gesetzlichen Zahlungsmittel. Im Sinne des Devisengesetzes, BGBl. Nr. 162/1946, in der jeweils geltenden Fassung gelten die in Abs. 1 Z 1 genannten Goldmünzen als Handelsgoldmünzen, die in Abs. 1 Z 2 bis 4 genannten Goldmünzen unbeschadet des Zeitpunktes ihrer Prägung als außer Kurs gesetzte Goldmünzen.
+(2) Die Handelsmünzen nach Abs. 1 sind keine gesetzlichen Zahlungsmittel. Die Goldmünzen gemäß Abs. 1 Z 1 bis 4 gelten als Goldmünzen im Sinne des § 1 Abs. 1 Z 5 Devisengesetz 2004, BGBl. I Nr. 123/2003, in der jeweils geltenden Fassung.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12050031","since":"1989-01-01"} -->
@@ -176,7 +176,7 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 § 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 und 4 besteht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40010255","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40064426","since":"2005-06-10","amended_by":"BGBl. I Nr. 38/2005"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft.
@@ -189,6 +189,7 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 (5) § 10 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2000 findet auf Scheidemünzen, deren Umwechslungsfrist (§ 10 Abs. 2 Z 4 in der Fassung BGBl. Nr. 425/1996) am 1. Jänner 1999 bereits abgelaufen ist, keine Anwendung.
 (6) § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 tritt mit der Teilnahme Österreichs an der dritten Stufe der Wirtschafts- und Währungsunion (WWU) ohne Ausnahmeregelung im Sinne des Artikels 109k des Vertrages zur Gründung der Europäischen Gemeinschaft (EG-Vertrag) in Kraft.
 (7) § 2, § 3, §§ 8 bis 12, § 17 Abs. 2 und 3, § 19 Abs. 5, § 21 sowie der Entfall von § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2000 treten am 1. Jänner 2002 in Kraft.
+(8) § 17 Abs. 1 Z 3, § 17 Abs. 2 sowie § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2005 treten mit 1. Juli 2005 in Kraft; § 17 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2005 tritt gleichzeitig außer Kraft. § 17 Abs. 2 Z 2 in der Fassung des Bundesgesetzes 38/2005 ist auf Medaillen und Münzstücke, die vor dem 21. Dezember 2004 hergestellt, eingeführt oder verbreitet wurden, erst ab dem 1. Jänner 2010 anzuwenden. Bis zu diesem Zeitpunkt gilt für solche Erzeugnisse § 17 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2000.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12050039","since":"1989-01-01"} -->
