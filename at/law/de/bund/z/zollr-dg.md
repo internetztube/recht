@@ -35,11 +35,12 @@ language_status: "official"
 (4) Soweit die Anwendung von Bestimmungen des Zollrechts von Wertgrenzen abhängig ist, ist als Wert der Rechnungspreis unter Abzug von Rabatten und Skonti, in Ermangelung eines solchen Preises der Zollwert maßgebend. Das gilt nicht, wenn in der betreffenden Regelung ausdrücklich anderes bestimmt ist.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40018967","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 2a","id":"NOR40064714","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 § 2a. (1) Für sonstige Eingangsabgaben gelten diejenigen zollrechtlichen Vorschriften nicht, denen zufolge eine Zollschuld
 - a) im Anwendungsgebiet entsteht oder erhoben wird, obwohl sich die Ware bei Entstehen der Zollschuld in einem anderen Mitgliedstaat befindet, oder
 - b) in einem anderen Mitgliedstaat entsteht oder erhoben wird, obwohl sich die Ware bei Entstehen der Zollschuld im Anwendungsgebiet befindet.
+Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 (2) In Fällen des Abs. 1 Buchstabe b sind die übrigen zollrechtlichen Vorschriften für die sonstigen Eingangsabgaben mit der Maßgabe anzuwenden, daß eine in einem anderen Mitgliedstaat entstandene Zollschuld im selben Zeitpunkt als im Anwendungsgebiet entstanden gilt.
 (3) Bestimmungen über die Amtshilfe werden durch die vorstehenden Absätze nicht berührt.
 (4) In den Fällen des Abs. 1 kann der nach Artikel 2 Abs. 3 des Beschlusses des Rates vom 29. September 2000 über das System der Eigenmittel der Europäischen Gemeinschaften, ABl. EG Nr. L 253 vom 7. Oktober 2000, S 42, an Erhebungskosten von den Mitgliedstaaten einzubehaltende Betrag von 25% der Eigenmittel auf die am Zollverfahren beteiligten Mitgliedstaaten aufgeteilt werden. Bei den dazu mit anderen Mitgliedstaaten zu treffenden Verwaltungsabsprachen ist für das Ausmaß der Aufteilung auf den im Anwendungsgebiet entstehenden Verwaltungsaufwand Bedacht zu nehmen.
@@ -164,7 +165,7 @@ wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 (4) Die Gestellung und Anmeldung von Waren durch andere Form der Willensäußerung (Artikel 233 ZK-DVO) ist auch außerhalb der Öffnungszeiten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12053815","since":"1995-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40064722","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 Amtsplatz
 § 11. (1) Für jede Zollstelle sind nach Maßgabe der Bedürfnisse des Warenverkehrs Räume, Verkehrsflächen, Umschlageinrichtungen und sonstige Anlagen als Amtsplatz für die Prüfung gestellter Waren zu bestimmen. Bahnhöfe, öffentliche Häfen und Länden, Flugplätze, Freizonen und Freilager bilden in ihrer gesamten Ausdehnung den Amtsplatz einer dort eingerichteten Zollstelle; in ausgedehnten Anlagen hat die Zollstelle unter Berücksichtigung der Bedürfnisse des Betreibers jene Teile des Amtsplatzes zu bestimmen, in die Waren zur Vornahme einer Beschau verbracht werden müssen (Beschauplätze).
@@ -173,6 +174,8 @@ Amtsplatz
 (4) Als Amtsplatz gelten auch öffentliche Verkehrsmittel, in denen die Abfertigung während der Fahrt stattfindet. Eine solche Abfertigung ist nur zulässig, wenn hiefür ein verkehrstechnischer Bedarf gegeben ist und diese Art der Abfertigung unter Berücksichtigung des Personalstandes und des Dienstbetriebes der Zollstelle möglich ist. Die Zollstelle hat die Verkehrsmittel, bei denen die Voraussetzungen für eine Abfertigung während der Fahrt vorliegen, durch Anschlag an ihrer Amtstafel kundzumachen. Betrifft die kundgemachte Regelung einen längeren Zeitraum, so ist die Zollstelle trotz der Kundmachung berechtigt, die Abfertigung nicht während der Fahrt vorzunehmen, wenn der Personalstand oder der Dienstbetrieb diese Abweichung erfordert.
 (5) Personen, die den Amtsplatz für nicht der Zollbehandlung dienende Zwecke benutzen, haben diesen über Verlangen der Zollstelle zu verlassen sowie behindernde Sachen zu entfernen, wenn durch die zweckwidrige Benutzung die Aufdeckung von Zollzuwiderhandlungen erschwert oder der Verkehrsfluß behindert oder schutzwürdige Interessen von Parteien des Zollverfahrens beeinträchtigt werden. Im Falle der Weigerung gilt § 50 des Sicherheitspolizeigesetzes mit der Maßgabe, daß die dort den Organen des öffentlichen Sicherheitsdienstes eingeräumten Befugnisse und Verpflichtungen von den Zollorganen wahrzunehmen sind.
 (6) Alle zollamtlichen Amtshandlungen sind, sofern sie nicht ihrer Natur nach nur außerhalb des Amtsplatzes stattfinden können, auf dem Amtsplatz durchzuführen. Die Zollstellen können jedoch über Ansuchen fallweise oder für eine längere Dauer Abfertigungen außerhalb des Amtsplatzes (Hausbeschauen) bewilligen, wenn dies nach dem Personalstand und dem Dienstbetrieb des Zollamtes ohne Beeinträchtigung des laufenden Abfertigungsdienstes möglich ist. Die Bewilligung kann zwecks Sicherung der Einbringung der Abgaben und der Kosten von der Leistung einer Sicherheit abhängig gemacht werden.
+(7) Die Zollstellen bewilligen Wirtschaftsbeteiligten die Gestellung und Abfertigung von Waren an zugelassenen Warenorten, wenn Anmeldungen oder Mitteilungen im Informatikverfahren abgegeben werden, die notwendigen Einrichtungen zur Durchführung von Informatikverfahren und von Zollkontrollen vorhanden sind und der über die Örtlichkeit Verfügungsberechtigte Gewähr für die Einhaltung der Zollvorschriften bietet.
+(8) Ist aus rechtlichen Gründen die Abgabe einer Anmeldung oder Mitteilung im Informatikverfahren nicht möglich, können die Zollstellen fallweise über Ansuchen Abfertigungen außerhalb des Amtsplatzes bewilligen, wenn dies nach dem Personalstand und Dienstbetrieb der Zollstelle ohne Beeinträchtigung des laufenden Abfertigungsdienstes möglich ist. Für die Dauer der Amtshandlungen gilt der Ort der bewilligten Abfertigung auch ohne die Voraussetzungen des Abs. 7 als zugelassener Warenort.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12055234","since":"1996-09-01","amended_by":"BGBl. Nr. 422/1996"} -->
@@ -218,14 +221,14 @@ Amtsplatz
 § 15a. Während der Dauer von Übergangsfristen im Bereich der Tabaksteuer, die den zum 1. Mai 2004 der Europäischen Union beitretenden neuen Mitgliedstaaten eingeräumt wurden, sind die Organe des öffentlichen Sicherheitsdienstes befugt, bei der Überwachung der Bundesgrenze gegenüber diesen Staaten Anmeldungen gemäß § 29a Abs. 3 des Tabaksteuergesetzes 1995 in der Fassung des BGBl. I Nr. 124/2003 entgegen zu nehmen. Bei Verdacht von Zuwiderhandlungen gegen diese Bestimmung sind die Sicherheitsorgane bei Gefahr im Verzug befugt, Beschlagnahmen vorzunehmen, wobei unverzüglich die nächstgelegene Zollstelle zu verständigen ist; sie gelten dabei als Organe des zuständigen Zollamtes.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40051428","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40064725","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Abschnitt C
-Zollaufsicht
-Grundsätzliche Bestimmung
+**Abschnitt C**
+**Zollaufsicht**
+**Grundsätzliche Bestimmung**
 § 16. (1) Die Zollaufsicht umfaßt die Maßnahmen der zollamtlichen Überwachung, der zollamtlichen Prüfungen, der amtlichen Aufsicht, die Zollaufsicht über das Gebiet in unmittelbarer Nähe der Zollgrenze und die sonstigen in diesem Abschnitt vorgesehenen Maßnahmen. Die Maßnahmen dieses Abschnittes finden weiters Anwendung bei der Vollziehung der Verbrauchsteuer- und Monopolvorschriften, soweit das nicht bereits durch § 2 Abs. 1 sichergestellt ist.
 (2) In Ausübung der Zollaufsicht ist § 143 der Bundesabgabenordnung sinngemäß anzuwenden, auch wenn sich die Auskunft nicht auf die für die Abgabenerhebung maßgeblichen Tatsachen bezieht.
-(3) Zur Ausübung der Zollaufsicht und der amtlichen Aufsicht im Sinne der Verbrauchsteuergesetze sind von den Organen der Zollämter auch Kontrollen außerhalb des Amtsplatzes von Zollämtern durchzuführen.
+(3) Zur Ausübung der Zollaufsicht und der amtlichen Aufsicht im Sinne der Verbrauchsteuergesetze sind von den Organen der Zollämter auch Kontrollen außerhalb des Amtsplatzes von Zollämtern durchzuführen. Die von Organen der Zollämter im Rahmen dieser Kontrollen gesetzten Amtshandlungen sind dem Zollamt zuzurechnen, in dessen Bereich sie vorgenommen wurden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12053821","since":"1995-01-01"} -->
@@ -309,7 +312,7 @@ Nebenwegverkehr
 (4) Ist die Ausübung der Befugnis nach Abs. 2 oder 3 an Ort und Stelle nicht tunlich, so hat sie bei der nächstgelegenen der Zollverwaltung zur Verfügung stehenden Einrichtung zu erfolgen, welche die dafür erforderlichen Voraussetzungen bietet. Dies gilt für körperliche Durchsuchungen auch dann, wenn es die angehaltene Person verlangt. Bei der Durchsuchung von Personen sind § 31 Abs. 2 Z 6 und § 40 Abs. 4 des Sicherheitspolizeigesetzes sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40061872","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40064727","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 Führung von Aufzeichnungen
 § 23. (1) Personen,
@@ -320,7 +323,7 @@ treffen besondere Aufzeichnungspflichten.
 (2) Die in Abs. 1 genannten Personen haben alle Belege über die Durchführung des Zollverfahrens, die von der Zollbehörde mit Mitteln der Datenverarbeitung übermittelten Daten und ihre die zollrechtlich bedeutsamen Vorgänge betreffenden kaufmännischen und sonstigen Belege (wie Handelsrechnungen, Frachtrechnungen, Präferenznachweise, Lieferantenerklärungen) sowie die diesbezüglichen Bücher und Aufzeichnungen nach einer zeitlichen und sachlichen Ordnung so zu bezeichnen und durch drei Jahre aufzubewahren, daß deren Vollständigkeit und Zusammengehörigkeit ohne besonderen Aufwand und ohne wesentliche zeitliche Verzögerung festgestellt werden kann. Werden Belege einem anderen weitergegeben, so ist dies in den Aufzeichnungen festzuhalten; von Belegen, die in das Ausland weitergegeben werden, sind Kopien aufzubewahren.
 (3) Der Anmelder hat den inländischen Versendern oder Empfängern von Waren, denen er keine Belege über die Durchführung des Zollverfahrens weitergeben kann, die Daten der zollrechtlichen Behandlung der Waren schriftlich oder elektronisch bekanntzugeben.
 (4) Sofern die Anmeldung mit Mitteln der Datenverarbeitung abgegeben wird, haben die in Abs. 1 genannten Personen auf Anforderung der Zollbehörden die in Abs. 2 genannten Belege papiermäßig oder elektronisch zu übermitteln. Die Abs. 2 und 3 gelten im Falle einer Anmeldung, die mittels Datenverarbeitung abgegeben wird, sinngemäß.
-(5) Das Führen von Aufzeichnungen mit Mitteln der Datenverarbeitung ist zulässig, sofern sich aus den anwendbaren Rechtsvorschriften nicht gegenteiliges ergibt.
+(5) Das Führen von Aufzeichnungen mit Mitteln der Datenverarbeitung ist zulässig, sofern sich aus den anwendbaren Rechtsvorschriften nicht gegenteiliges ergibt. Die Aufbewahrung von Belegen auf Datenträgern ist zulässig, sofern die Anmeldung im Informatikverfahren abgegeben wird und die im Einzelfall anwendbaren Rechtsvorschriften keine Aufbewahrung der Originale erforderlich machen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40051432","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
@@ -694,15 +697,15 @@ Zu Art. 76 ZK
 § 69. Einer Barsicherheit sind im Sinn des Artikels 194 Abs. 1 zweiter Unterabsatz ZK solche Zahlungsmittel gleichgestellt, die auch zur Entrichtung von Abgaben nach Artikel 223 ZK (§ 76 Abs. 1) verwendet werden können.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40061879","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 70","id":"NOR40064731","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Zu Art. 195
-§ 70. (1) Als Steuerbürge zugelassen im Sinn des Artikels 195 zweiter Unterabsatz ZK sind:
+**Zu Art.195**
+§70. (1) Als Steuerbürge zugelassen im Sinn des Artikels 195 zweiter Unterabsatz ZK sind:
 – in der Gemeinschaft ansässige Kreditinstitute mit Niederlassung
 im Anwendungsgebiet,
 – Personen, die den Nachweis erbringen, dass sie in anderen
 Mitgliedstaaten als Steuerbürge zugelassen sind.
-(2) Andere Personen mit Wohnsitz, Sitz oder Niederlassung in der Gemeinschaft können zur Vereinfachung des Verfahrens angenommen werden, wenn die jederzeitige Einbringung der verbürgten Beträge gewährleistet ist.
+(2) Andere Personen mit Wohnsitz, Sitz oder Niederlassung in der Gemeinschaft können zur Vereinfachung des Verfahrens zugelassen werden, wenn die jederzeitige Einbringung der verbürgten Beträge gewährleistet ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12053875","since":"1995-01-01"} -->
@@ -801,11 +804,11 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 § 81. Der Rückzahlung im Sinne von Artikel 235 Buchstabe a ZK steht die Gutschrift, Umbuchung oder Überrechnung des Betrages gleich.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40061881","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 82","id":"NOR40064734","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Zu Art. 236 bis 241 ZK
+**Zu Art. 236 bis 241 ZK**
 § 82. (1) Zuständig für die Erstattung oder den Erlass im Sinn der Artikel 236 bis 239 ZK ist die Zollbehörde, in deren Bereich die buchmäßige Erfassung des zu erstattenden oder zu erlassenden Betrages erfolgt ist. Sollen die Erstattung oder der Erlass im Zusammenhang mit nachträglichen buchmäßigen Erfassungen erfolgen, ist hiefür auch die Zollbehörde zuständig, die die nachträglichen buchmäßigen Erfassungen durchführt.
-(2) Abweichend von Absatz 1 ist in den Fällen einer Ungültigkeitserklärung nach Artikel 251 Absatz 1c ZK-DVO infolge einer rückwirkenden Bewilligungserteilung nach den Artikeln 294 oder 508 ZK-DVO das für die Erteilung der Bewilligung zuständige Zollamt auch für die Erstattung oder den Erlass nach Artikel 237 ZK zuständig.
+(2) Abweichend von Absatz 1 ist in den Fällen einer Ungültigkeitserklärung nach Artikel 251 Absatz 1c ZK-DVO infolge einer rückwirkenden Bewilligungserteilung nach den Artikeln 294 oder 508 ZK-DVO das für die Erteilung der Bewilligung zuständige Zollamt auch für die Erstattung oder den Erlass nach Artikel 237 ZK zuständig. Sollen die Erstattung oder der Erlass gemäß Artikel 236 ZK im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 Buchstabe b) erfolgen, ist abweichend von Absatz 1 das für die Feststellung der Einfuhrabgabenfreiheit zuständige Zollamt auch zuständig für die Erstattung oder den Erlass.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40047822","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -1029,11 +1032,11 @@ Kostenschuldner
 § 100. Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40018999","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 101","id":"NOR40064739","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Höhe der Kommissionsgebühren
+**Höhe der Kommissionsgebühren**
 § 101. (1) Die Kommissionsgebühren umfassen die Personalkosten und die Reisekosten.
-(2) Die Höhe der Personalkosten bemisst sich nach den Werten, die der Bundesminister für Finanzen mit den auf Grund des § 14 Abs. 5 des Bundeshaushaltsgesetzes erlassenen Richtlinien als durchschnittliche Personalkosten einschließlich des Zuschlages für Beamte für das zweitletzte Jahr vor der kostenpflichtigen Amtshandlung festlegt. Für Bedienstete der Verwendungsgruppen A 1 und A 2 oder gleichwertiger Verwendungsgruppen ist der in den Richtlinien enthaltene Wert für die Verwendungsgruppe A 2 heranzuziehen, für sonstige Bedienstete ist der Wert für die Verwendungsgruppe A 3 heranzuziehen. Für Amtshandlungen außerhalb der Nachtzeit ist der einfache Satz dieser Personalkosten, für Amtshandlungen in der Nachtzeit oder an Sonn- und Feiertagen ist der doppelte Satz dieser Personalkosten vorzuschreiben. Als Nachtzeit gilt die Zeit von 22 Uhr bis 6 Uhr. Für die Vorschreibung der Personalkosten ist jede angefangene halbe Stunde als halbe Stunde zu rechnen. Für Amtshandlungen außerhalb des Amtsplatzes ist die für die Zurücklegung des Weges von der Zollstelle bis zum Ort der Amtshandlung und zurück erforderliche Zeit in die Bemessungsgrundlage einzubeziehen.
+(2) Die Höhe der Personalkosten bemisst sich nach den Werten, die der Bundesminister für Finanzen in der auf Grund des § 14 Abs. 5 des Bundeshaushaltsgesetzes erlassenen Verordnung betreffend Richtlinien für die Ermittlung und Darstellung der finanziellen Auswirkungen neuer rechtssetzender Maßnahmen im zweiten Jahr vor der kostenpflichtigen Amtshandlung als durchschnittliche Personalausgaben einschließlich der Pensionstangente für Beamte bekannt gibt. Für Bedienstete der Verwendungsgruppe A 1 und A 2 oder gleichwertiger Verwendungsgruppen ist der Wert für die Verwendungsgruppe A 2/5 und für sonstige Bedienstete der Wert für die Verwendungsgruppe A 3 heranzuziehen. Für Amtshandlungen außerhalb der Nachtzeit ist der einfache Satz dieser Personalkosten, für Amtshandlungen in der Nachtzeit oder an Sonn- und Feiertagen ist der doppelte Satz dieser Personalkosten vorzuschreiben. Als Nachtzeit gilt die Zeit von 22 Uhr bis 6 Uhr. Für die Vorschreibung der Personalkosten ist jede angefangene halbe Stunde als halbe Stunde zu rechnen. Für Amtshandlungen außerhalb des Amtsplatzes ist die für die Zurücklegung des Weges von der Zollstelle bis zum Ort der Amtshandlung und zurück erforderliche Zeit in die Bemessungsgrundlage einzubeziehen.
 (3) Die Reisekosten sind vom Kostenpflichtigen in der in den entsprechenden Bestimmungen festgelegten, nicht pauschalierten Höhe zu entrichten, auch wenn für die kostenpflichtigen Amtshandlungen Zollorgane herangezogen werden, die pauschalmäßig entschädigt werden. Wenn der Kostenpflichtige die Beförderung der Zollorgane in angemessener Weise unentgeltlich besorgt, vermindern sich die Reisekosten um die sonst notwendigen Fahrtkosten.
 (4) Zur Vereinfachung der Bemessung der Personalkosten kann der Bundesminister für Finanzen für die gesamte Amtshandlung oder für Teile derselben (Zurücklegung des Weges, Prüfung der Unterlagen und Beschau der Waren, Bemessung der Abgaben) Durchschnittszeiten in Teilen einer Stunde bestimmen. Diese Durchschnittszeiten treten für die Bemessung der Personalkosten oder Kommissionsgebühren an die Stelle der tatsächlichen Dauer der Amtshandlung oder des entsprechenden Teiles derselben.
 
@@ -1069,9 +1072,9 @@ Höhe der Kommissionsgebühren
 (3) Barauslagen sind zu ersetzen, welche der Behörde entstehen, jedoch nach Art. 69 Abs. 1 ZK oder Art. 241 Abs. 2 ZK-DVO vom Anmelder oder nach Art. 53 ZK, Art. 56 ZK oder Art. 187 ZK-DVO von den dort genannten Personen zu tragen sind. Die Kosten sind mit der Mitteilung nach Art. 221 ZK der für die betreffenden Waren entstandenen Zollschuld, sonst mit gesondertem Bescheid festzusetzen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40019002","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 107","id":"NOR40064740","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-§ 107. Der aus der Erteilung von Auskünften nach § 7 Abs. 3 erwachsende Personal- und Sachaufwand entsprechend den aufgewendeten Stunden oder Teilen von Stunden ist zu ersetzen. Zur Berechnung des Personalaufwandes sind die nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostensätze heranzuziehen. Zur Berechnung des Sachaufwandes hat der Bundesminister für Finanzen nach den durchschnittlichen auf eine Stunde bezogenen Kosten des Einsatzes der automationsunterstützten Datenverarbeitung Pauschalsätze mit Verordnung zu bestimmen.
+§ 107. Der aus der Erteilung von Auskünften nach § 8 Abs. 3 erwachsende Personal- und Sachaufwand entsprechend den aufgewendeten Stunden oder Teilen von Stunden ist zu ersetzen. Zur Berechnung des Personalaufwandes sind die nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostensätze heranzuziehen. Zur Berechnung des Sachaufwandes hat der Bundesminister für Finanzen nach den durchschnittlichen auf eine Stunde bezogenen Kosten des Einsatzes der automationsunterstützten Datenverarbeitung Pauschalsätze mit Verordnung zu bestimmen.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40061884","since":"2005-03-01","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -1222,7 +1225,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (2) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40061887","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 120","id":"NOR40064741","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1239,6 +1242,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (1j) § 4 Abs. 2 Z 13, § 10 Abs. 1, § 15a Abs. 1 und 6, § 19 Abs. 1 und 2, § 20 Abs. 2, 4 und 5, § 21 Abs. 1 und 2, § 24 Abs. 2, § 26 Abs. 2, § 27 Abs. 4 und 5, § 27a Abs. 1, § 50 Abs. 4, § 54 Abs. 1 und 2, § 54a Abs. 2, 3 und 4, § 55 Abs. 2 und 6, § 59 Abs. 2, § 62 Abs. 3 Z 2, § 63 Abs. 1, § 72 Abs. 5, § 77 Abs. 1, § 79 Abs. 1, § 85a Abs. 2, § 87 Abs. 3, § 88 Abs. 2, § 106 Abs. 2 und § 109 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. Mai 2004 in Kraft.
 (1k) § 6 Abs. 1, § 8, § 14 Abs. 1 und 2 (Anm.: von Novelle nicht betroffen), § 15a und § 120 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2004 treten mit 1. Mai 2004 in Kraft, § 115 Abs. 2 und 3 tritt in dem Zeitpunkt in Kraft, in dem das Neapel II-Übereinkommen in Kraft tritt. Die Aufhebung der §§ 14 Abs. 4, 15, 72 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 tritt mit Ablauf des 30. April 2004 in Kraft.
 (1l) § 97 Abs. 1, § 105 und § 108 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 treten mit 1. März 2005 in Kraft.
+(1m) § 4 Abs. 2 Z 1 und Z 18, § 10 Abs. 3 und 4, § 11 Abs. 6, § 99 Abs. 1 und § 100 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2005 treten mit 1. Juli 2005 in Kraft. Abfertigungen außerhalb des Amtsplatzes nach Maßgabe des § 11 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 659/1994 können bis zum Ablauf des 31.12.2005 auf Antrag bewilligt und durchgeführt werden mit der Maßgabe, dass die Kostenpflicht im Sinne des § 99 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/1998 gegeben ist. § 59 und § 77 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2005 treten mit jenem Zeitpunkt in Kraft, zu dem die Vorschriften gemäß Art. 3 Abs. 4 der Verordnung (EG) Nr. 2286/2003 der Kommission verbindlich anzuwenden sind.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
