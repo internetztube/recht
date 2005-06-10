@@ -902,13 +902,6 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 **Meldungen zur Durchführung eines Jahresausgleiches**
 § 34a. Zur Durchführung des im § 58a geregelten Jahresausgleiches haben die Dienstgeber (§ 35) der dort bezeichneten Gruppen von Versicherten dem zuständigen Versicherungsträger Meldungen über die Höhe des in den Beitragszeiträumen des abgelaufenen Kalenderjahres von diesen Personen tatsächlich erzielten Arbeitsverdienstes einschließlich der fällig gewordenen Sonderzahlungen bis längstens 31. Jänner des folgenden Kalenderjahres zu erstatten. In den nach § 41 Abs. 3 vom Hauptverband zu erlassenden verbindlichen Richtlinien über Form und Inhalt der Meldungen (Anzeigen, Listen) sind auch Bestimmungen über die vorstehenden Meldungen aufzunehmen.
 
-## § 34b
-<!-- {"label":"§ 34b","id":"NOR40033212","since":"2002-07-01"} -->
-
-**Meldungen zum Aufbau einer Evidenz für die Zugehörigkeit zu einer MV-Kasse**
-§ 34b. (1) Der Dienstgeber hat dem Krankenversicherungsträger bei erstmaliger Anmeldung eines Dienstnehmers, für den das BMVG oder vergleichbare österreichische Rechtsvorschriften gelten, die zur jeweiligen Dienstgeberkontonummer gehörende MVK-Nummer (§ 18 Abs. 3 BMVG) zu melden.
-(2) Der Dienstgeber hat dem Krankenversicherungsträger jede Änderung der MVK-Nummer, bezogen auf die jeweilige Dienstgeberkontonummer, unverzüglich zu melden.
-
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12113444","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -9220,7 +9213,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 148, 189 Abs. 3 und 302 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2005 in Kraft zu setzen.
 
 ## § 622
-<!-- {"label":"§ 622","id":"NOR40059876","since":"2004-12-31","amended_by":"BGBl. I Nr. 152/2004"} -->
+<!-- {"label":"§ 622","id":"NOR40064800","since":"2005-06-10","amended_by":"BGBl. I Nr. 45/2005"} -->
 
 **Schlussbestimmungen zu Art. II des Bundesgesetzes BGBl. I Nr. 152/2004**
 § 622. (1) Die §§ 33 Abs. 1 und 1a sowie 41 Abs. 4 Z 2 und 3 sowie Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2004 und die Aufhebung des § 41 Abs. 2 treten zu dem Zeitpunkt in Kraft, in dem der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz mit Verordnung feststellt, dass die zur Erfüllung der Anmeldeverpflichtung nach § 33 Abs. 1a Z 1 erforderlichen technischen Mittel zur Verfügung stehen.
