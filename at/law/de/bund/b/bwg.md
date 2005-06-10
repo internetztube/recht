@@ -3196,7 +3196,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40061620","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 107","id":"NOR40064528","since":"2005-06-10","amended_by":"BGBl. I Nr. 33/2005"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3248,6 +3248,8 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (43) § 2 Z 25 lit. c bis e, § 2 Z 26, § 4 Abs. 5, § 20 Abs. 2a, § 23 Abs. 13, § 23 Abs. 14, § 24 Abs. 1, § 30 Abs. 7a, § 30 Abs. 9a, § 63 Abs. 4 Z 2b, § 69, § 70 Abs. 1 Z 3, § 70 Abs. 4, § 70a Abs. 5, § 73 Abs. 3, § 74 Abs. 3 und § 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 treten mit 1. Jänner 2005 in Kraft.
 (44) Die §§ 43 Abs. 1, 44 Abs. 1, 59a und 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 treten mit 1. Jänner 2005 in Kraft.
 (45) § 1 Abs. 3, § 21 Abs. 1 Z 8 und Abs. 4 bis 6 in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
+(46) § 2 Z 59 und 60, § 66, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2005 treten mit 1. Juni 2005 in Kraft.
+(47) § 22 Abs. 6c, § 22c Abs. 4, § 23 Abs. 1 Z 2, Abs. 7 Z 5, Abs. 8 Z 1 und Abs. 8a Z 1, § 30 Abs. 7, Abs. 8, Abs. 9 und Abs. 10, § 39 Abs. 2a, § 42 Abs. 2 Z 2 und Abs. 6, der Entfall von § 43 Abs. 3, § 44 Abs. 1, 4 und 5a, der Entfall von § 63 Abs. 1a und Abs. 1b, § 63 Abs. 1c, Abs. 2, Abs. 3, Abs. 4 Z 2 bis 4, Abs. 5, Abs. 6, Abs. 6a und Abs. 7, § 65 Abs. 1 und Abs. 3a, § 68 Abs. 1, § 70 Abs. 1, § 73 Abs. 1 Z 15, § 75 Abs. 3 und Abs. 5a, § 93a Abs. 4 und 5, § 98 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2005 treten mit 1. Juli 2005 in Kraft. § 102a Abs. 8 tritt mit 1. Juli 2005 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
