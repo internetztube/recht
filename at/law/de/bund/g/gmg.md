@@ -27,13 +27,13 @@ language_status: "official"
 (4) Abs.3 steht dem Schutz der dort genannten Gegenstände oder Tätigkeiten als Gebrauchsmuster nur insoweit entgegen, als für sie als solche Schutz begehrt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12037450","since":"1994-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40064763","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
-Ausnahmen
+**Ausnahmen**
 § 2. Als Gebrauchsmuster werden nicht geschützt:
 - 1. Erfindungen, deren Veröffentlichung oder Verwertung gegen die öffentliche Ordnung oder die guten Sitten verstoßen würde; ein solcher Verstoß kann nicht allein daraus hergeleitet werden, daß die Verwertung der Erfindung durch Rechtsvorschriften verboten ist;
 - 2. Verfahren zur chirurgischen oder therapeutischen Behandlung von Menschen und Diagnostizierverfahren an Menschen; dies gilt nicht für Erzeugnisse, insbesondere Stoffe und Stoffgemische, zur Anwendung in einem dieser Verfahren;
-- 3. Pflanzensorten und Tierarten (Tierrassen) einschließlich Mikroorganismen sowie im wesentlichen biologische Verfahren zu deren Züchtung.
+- 3. Pflanzen, Tiere und biologisches Material sowie Verfahren zu deren Züchtung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12040296","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
@@ -527,7 +527,7 @@ IX. SCHLUSSBESTIMMUNGEN
 § 52a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40059647","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 53","id":"NOR40064764","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1994 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -535,6 +535,7 @@ IX. SCHLUSSBESTIMMUNGEN
 (4) § 46 Abs. 1 bis 3, § 47 Abs. 2, 4 und 5, § 48 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
 (5) § 4 Abs. 1, §§ 4a, 8 Abs. 4, § 14 Abs. 4, § 15a Abs. 1, § 17 Abs. 2, § 18 Abs. 2 und 4, § 19 Abs. 3 und 5, §§ 20, 21, 27 Abs. 1, § 28 Abs. 1 Z 1 und Abs. 3, § 29 Abs. 1 und 6, § 33 Abs. 2, § 34a, die Überschrift des § 35, § 35 Abs. 2 bis 9, § 36 Abs. 2, § 37 Abs. 2 und 3, §§ 37a, 39 Abs. 1 und 2, §§ 41, 42, die Überschrift des IX. Abschnittes, die Überschrift des § 51a, § 51a, die Überschrift des § 52 und § 54 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 16 Abs. 3, § 35 Abs. 6 und 7, der VII. und VIII. Abschnitt in der bisher geltenden Fassung außer Kraft.
 (6) § 39 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(7) § 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12037502","since":"1994-04-01"} -->
