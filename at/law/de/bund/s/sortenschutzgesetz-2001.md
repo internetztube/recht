@@ -94,7 +94,7 @@ language_status: "official"
 - 4. mit der Rechtskraft der Nichtigerklärung, wenn keine behördliche Übertragung erfolgte.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40023025","since":"2001-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40064761","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
 **Zwangslizenzen**
 § 6. (1) Soweit
@@ -106,6 +106,9 @@ ist auf Antrag von der Nichtigkeitsabteilung des Patentamtes die Bewilligung zu 
 (3) Der Sortenschutzinhaber ist verpflichtet, dem aus der Zwangslizenz Berechtigten Vermehrungsmaterial wenigstens in dem Ausmaß zur Verfügung zu stellen, das für eine dem Umfang der Zwangslizenz entsprechende Erhaltungszüchtung erforderlich ist.
 (4) Der Sortenschutzinhaber hat gegen den aus der Zwangslizenz Berechtigten Anspruch auf angemessenes Entgelt. Dieses Entgelt sowie die gegebenenfalls erforderliche Sicherstellung sind auf Antrag von der Nichtigkeitsabteilung des Patentamtes festzusetzen.
 (5) Der Sortenschutzinhaber ist berechtigt, die Benützung der geschützten Sorte anderen Personen zu gestatten.
+(6) Kann der Inhaber eines Patentes für eine biotechnologische Erfindung diese nicht verwerten, ohne ein mit besserem Zeitrang erteiltes Sortenschutzrecht (älteres Sortenschutzrecht) zu verletzen, hat er Anspruch auf eine nicht ausschließliche Lizenz an der durch dieses Sortenschutzrecht geschützten Pflanzensorte, soweit die Erfindung einen bedeutenden technischen Fortschritt von erheblichem wirtschaftlichen Interesse gegenüber der geschützten Pflanzensorte darstellt und soweit diese Lizenz zur Verwertung des Patentes erforderlich ist.
+(7) Wird einem Pflanzenzüchter eine nicht ausschließliche Lizenz für ein durch ein mit besserem Zeitrang erteiltes Patent (älteres Patent) erteilt, weil er ein Sortenschutzrecht nicht erhalten oder verwerten kann, ohne ein älteres Patent zu verletzen, dann hat der Inhaber des älteren Patents Anspruch auf eine nicht ausschließliche Lizenz an dem jüngeren Sortenschutzrecht zur Verwertung der geschützten Erfindung.
+(8) Verweigert der zur Einräumung einer Lizenz gemäß den Abs. 6 und 7 Berechtigte deren Einräumung, obwohl sich der Lizenzwerber bemüht hat, die Zustimmung innerhalb einer angemessenen Frist zu angemessenen geschäftsüblichen Bedingungen zu erhalten, so entscheidet darüber auf Antrag des Lizenzwerbers die Nichtigkeitsabteilung des Patentamtes. Umfang und Dauer dieser Lizenzen werden vorwiegend für die Versorgung des inländischen Marktes gestattet und sind auf den Zweck zu begrenzen, der sie erforderlich gemacht hat. Für Lizenzen gemäß den Abs. 6 und 7 sind die Abs. 2 bis 5 sinngemäß anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40033396","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
@@ -401,12 +404,13 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 (4) In § 26 tritt bis zum 31. Dezember 2001 an die Stelle des Betrages von 7 270 € der Betrag von 100 000 S und an die Stelle des Betrages von 36 440 € der Betrag von 500 000 S.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40023048","since":"2001-09-01"} -->
+<!-- {"label":"§ 28","id":"NOR40064762","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
 **In-Kraft-Tretens-Bestimmung**
 § 28. (1) Dieses Bundesgesetz tritt mit 1. September 2001 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. September 2001 in Wirksamkeit gesetzt werden.
 (3) Mit dem In-Kraft-Treten dieses Bundesgesetzes treten das Bundesgesetz über den Schutz von Pflanzensorten (Sortenschutzgesetz), BGBl. Nr. 108/1993, und Art. 11 des Euro-Umstellungsgesetzes Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft - EUG-LFUW, BGBl. I Nr. 108/2001, außer Kraft.
+(4) § 6 Abs. 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40023049","since":"2001-09-01"} -->
