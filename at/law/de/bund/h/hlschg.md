@@ -115,13 +115,13 @@ Halbleiterschutzregister
 § 11. Die Eintragungen in das Halbleiterschutzregister (§ 10 Abs. 2) sind im Patentblatt zu veröffentlichen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12034559","since":"1988-10-01"} -->
+<!-- {"label":"§ 12","id":"NOR40064765","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
-Übertragung; Lizenzen
+**Übertragung; Lizenzen**
 § 12. (1) Das Halbleiterschutzrecht kann zur Gänze oder nach ideellen Anteilen übertragen werden. Es geht auf die Erben über; ein Heimfallsrecht findet nicht statt.
 (2) Die Übertragung ist in das Halbleiterschutzregister einzutragen und wird mit der Eintragung wirksam.
 (3) Am Halbleiterschutzrecht können Lizenzrechte erworben werden. Die Lizenzrechte sind auf Antrag in das Halbleiterschutzregister einzutragen; mit der Eintragung werden sie auch Dritten gegenüber wirksam.
-(4) Im übrigen gelten die Bestimmungen der §§ 27 und 37 des Patentgesetzes 1970 sinngemäß.
+(4) Im Übrigen gelten die Bestimmungen der §§ 27 und 38 des Patentgesetzes 1970 sinngemäß.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12034560","since":"1988-10-01"} -->
@@ -232,13 +232,14 @@ Verhältnis zum Urheberrechtsgesetz
 § 26. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40059602","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40064766","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
 Inkrafttreten
 § 27. (1) Dieses Bundesgesetz tritt mit dem Beginn des dritten auf seine Kundmachung folgenden Monates in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 9 Abs. 3, § 10 Abs. 1, § 14 Abs. 3 und 4, § 16 Abs. 4 bis 7, §§ 17, 21 Abs. 1, §§ 22, 26a, die Überschrift des § 26b, §§ 26b und 28 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 9 Abs. 3, die Überschrift des § 25, §§ 25 und 28 Z 1 in der bisher geltenden Fassung außer Kraft.
+(5) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12034575","since":"1988-10-01"} -->
