@@ -42,11 +42,11 @@ Unterrichtung der Öffentlichkeit
 (3) Über veröffentlichte europäische Patentanmeldungen und europäische Patente sind Verzeichnisse zu führen, die eine rasche und zuverlässige Unterrichtung der Öffentlichkeit über diese Schutzrechte ermöglichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12031406","since":"1979-02-15"} -->
+<!-- {"label":"§ 4","id":"NOR40064757","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
 Rechte aus der europäischen Patentanmeldung nach ihrer
 Veröffentlichung; Übersetzung
-§ 4. (1) Die europäische Patentanmeldung gibt dem Anmelder vom Tag ihrer Veröffentlichung gemäß Art. 93 EPÜ an einstweilen gegen denjenigen einen Anspruch auf eine den Umständen angemessene Entschädigung, der den Gegenstand der Anmeldung unbefugt benützt hat (§ 22 Abs. 1 PatG). Der europäischen Anmeldung wird der Schutz nach Art. 64 EPÜ nicht gewährt.
+§ 4. (1) Die europäische Patentanmeldung gibt dem Anmelder vom Tag ihrer Veröffentlichung gemäß Art. 93 EPÜ an einstweilen gegen denjenigen einen Anspruch auf ein angemessenes Entgelt, der den Gegenstand der Anmeldung unbefugt benützt hat. Ab diesem Zeitpunkt besteht für die im § 22c Abs. 2 und 3 des PatG vorgesehene Befugnis ein Anspruch auf angemessene Entschädigung. Diese Ansprüche verjähren nicht vor dem Ablauf eines Jahres nach der Erteilung des Patentes. Der europäischen Anmeldung wird der Schutz nach Art. 64 EPÜ nicht gewährt.
 (2) Ist die europäische Patentanmeldung nicht in deutscher Sprache veröffentlicht worden, so besteht der Anspruch gemäß Abs. 1 erst von dem Tag an, an dem eine vom Anmelder eingereichte Übersetzung der Patentansprüche ins Deutsche vom Österreichischen Patentamt nach Entrichtung der Veröffentlichungsgebühr (§ 22) in sinngemäßer Anwendung des § 3 Abs. 1 veröffentlicht oder dem Benützer des Gegenstandes der Anmeldung übermittelt worden ist.
 
 ## § 5
@@ -238,7 +238,7 @@ Zuständigkeit für Erledigungen; Formalprüfer
 § 24b. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40059591","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 25","id":"NOR40064760","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
 
 Inkrafttreten
 § 25. (1) Dieses Bundesgesetz tritt hinsichtlich europäischer Patentanmeldungen und Patente mit dem Inkrafttreten des EPÜ für die Republik Österreich (Art. 169 EPÜ), hinsichtlich internationaler Anmeldungen mit dem Inkrafttreten des PCT für die Republik Österreich (Art. 63 PCT) in Kraft.
@@ -248,6 +248,7 @@ Inkrafttreten
 (5) § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1998 tritt mit 1. Juli 1998 in Kraft.
 (6) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 tritt mit 1. Jänner 2002 in Kraft.
 (7) § 1 Z 7, die Überschrift des § 3, §§ 3, 4, 5 Abs. 1 und 3, § 6 Abs. 2 bis 4, § 9 Abs. 2 Z 1, die Überschrift des § 9a, §§ 9a, 10 Abs. 1, § 14a Abs. 2, §§ 15, 16, 17 Abs. 1, 3 und 4, die Überschrift des § 20, §§ 20, 23 Abs. 3 und 4 und § 26 Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 6 Abs. 3 und 4, die Überschrift des § 8, § 8, § 13 Abs. 3, die Überschrift des § 19, § 19, die Überschrift des § 22, §§ 22 und 26 Abs. 4 in der bisher geltenden Fassung außer Kraft.
+(8) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft. Zugleich tritt § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 (Patentrechts- und Gebührennovelle 2004) außer Kraft.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40025011","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
