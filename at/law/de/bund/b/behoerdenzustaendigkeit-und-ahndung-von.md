@@ -19,10 +19,10 @@ language_status: "official"
 Für die Vollziehung des Übereinkommens über die Schiffahrt auf dem Bodensee samt Anlage und Zusatzprotokoll, BGBl. Nr. 632/1975, des Vertrages über die Schiffahrt auf dem Alten Rhein, BGBl. Nr. 633/1975, und der auf Grund dieser Staatsverträge erlassenen Verordnungen ist in erster Instanz die für den Bodensee zuständige Bezirksverwaltungsbehörde zuständig.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12148434","since":"1976-03-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40064462","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
 
 **Artikel II**
-Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 30.000 S zu bestrafen, wer gegen die auf Grund des Abschnittes II des Übereinkommens über die Schiffahrt auf dem Bodensee sowie des Abschnittes II des Vertrages über die Schiffahrt auf dem Alten Rhein erlassenen Verordnungen verstößt.
+Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen, wer gegen die auf Grund des Abschnittes II des Übereinkommens über die Schiffahrt auf dem Bodensee sowie des Abschnittes II des Vertrages über die Schiffahrt auf dem Alten Rhein erlassenen Verordnungen verstößt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12148435","since":"1976-03-01"} -->
