@@ -455,7 +455,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40043959","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 38","id":"NOR40064427","since":"2005-06-10","amended_by":"BGBl. I Nr. 39/2005"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -476,6 +476,7 @@ des Nettopreises.
 des Nettopreises.
 (5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als jene Spanne, die sich bei der niedrigsten Preisklasse mit einem Marktanteil von mehr als 10% ergibt. Hinsichtlich der Kriterien zur Ermittlung dieser Preisklasse finden die Bestimmungen der Preisklassenfeststellungsverordnung, BGBl. II Nr. 225/2003, sinngemäß Anwendung.
 (6) Der Bundesminister für Finanzen hat jährlich nach Vorliegen der Meldungen für ein Kalenderjahr gemäß § 11 Abs. 1 im Amtsblatt zur Wiener Zeitung jene Preisklasse kundzumachen, die der Berechnung der Mindesthandelsspanne gemäß Abs. 5 zugrunde zu legen ist. Die neue Mindesthandelsspanne gilt jeweils ab dem der Kundmachung zweitfolgenden Monatsersten.
+(7) Abweichend von Abs. 5 darf die Handelsspanne bei Zigaretten ab dem 1. September 2005 nicht niedriger sein als jene Spanne, die sich bei einem Preis von 0,1650 Euro je Stück ergibt.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12054719","since":"1996-01-01"} -->
