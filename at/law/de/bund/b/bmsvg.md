@@ -507,7 +507,7 @@ Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (3) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40062849","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 46","id":"NOR40064756","since":"2005-06-10","amended_by":"BGBl. I Nr. 37/2005"} -->
 
 **3. Teil**
 **In-Kraft-Treten, Übergangsrecht**
@@ -523,6 +523,8 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (5) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
 (6) § 14 Abs. 4 Z 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
 (7) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 tritt mit 23. September 2005 in Kraft.
+(8) Die §§ 6 Abs. 2 und 2a, 9 samt Überschrift, 10, 12 Abs. 4, 27a samt Überschrift, 42 erster Satz und 49 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2005 treten mit 1. Juli 2005 in Kraft. Eine Änderung der Zahlungsweise nach § 6 Abs. 2a kann erst für Beitragszeiträume nach dem 31. Dezember 2005 wirksam werden. Die §§ 10 und 27a sind auch auf Beitragszeiträume nach den §§ 6 und 7 anzuwenden, die vor dem In-Kraft-Treten dieses Bundesgesetzes begonnen haben. An jene Arbeitgeber, für die der Beginn des Arbeitsverhältnisses des Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hatte, vor dem 1. Jänner 2005 liegt, sind die Aufforderungsschreiben nach § 27a Abs. 1 bis spätestens 31. August 2005 zu versenden. Die Zuweisungen dieser Arbeitgeber zu einer MV-Kasse haben nach Verstreichen der Frist von drei Monaten nach § 27a Abs. 1, spätestens aber beginnend mit 1. Dezember 2005 zu erfolgen. Für das Jahr 2005 ist eine Meldung der Wirtschaftskammer Österreich im Sinne des § 27a Abs. 4 bis spätestens 31. Juli 2005, ein Antrag der MV-Kasse im Sinne des § 27a Abs. 4 bis spätestens 15. Juli 2005, zu übermitteln.
+(9) § 20 Abs. 4 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 tritt mit 1. Juli 2005 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40033063","since":"2002-07-01"} -->
