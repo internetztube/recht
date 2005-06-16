@@ -13,11 +13,11 @@ language_status: "official"
 # Fitnessbetreuung-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40044584","since":"2003-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40065253","since":"2005-06-16","amended_by":"BGBl. II Nr. 176/2005"} -->
 
 Lehrberuf Fitnessbetreuung
 § 1. (1) Der Lehrberuf Fitnessbetreuung ist mit einer Lehrzeit von drei Jahren eingerichtet.
-(2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrberufs entsprechenden Form (Fitnessbetreuer oder Fitnessbetreuerin) zu bezeichnen.
+(2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Fitnessbetreuer/Fitnessbetreuerin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40044585","since":"2003-07-01"} -->
