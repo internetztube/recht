@@ -87,14 +87,14 @@ Landeshauptstadt und Sitz der obersten Organe
 Der Landtag übt die Gesetzgebung des Landes aus.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"LBG12005899","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 10","id":"LBG40005284","since":"2005-06-22","amended_by":"LGBl. Nr. 42/2005"} -->
 
 Artikel 10
 Zusammensetzung und Wahl des Landtages
 (1) Der Landtag besteht aus 36 Mitgliedern (Landtagsabgeordneten). Bei Abstimmungen und Anträgen im Landtag ist von dieser Zahl auszugehen.
 (2) Die Mitglieder des Landtages werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes gewählt.
-(3) Wahlberechtigt sind alle Landesbürger, die am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind. Der Stichtag ist von der Landesregierung mit Verordnung festzusetzen.
-(4) Wählbar sind alle Wahlberechtigten, die am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben.
+(3) Wahlberechtigt sind alle Landesbürgerinnen und Landesbürger, die spätestens mit Ablauf des Tages der Wahl das 16. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
+(4) Wählbar sind alle Wahlberechtigten, die spätestens mit Ablauf des Tages der Wahl das 18. Lebensjahr vollendet haben.
 (5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung oder Verfügung sein.
 (6) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
 
