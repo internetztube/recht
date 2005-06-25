@@ -483,10 +483,10 @@ Artikel 35. (1) Die Mitglieder des Bundesrates und ihre Ersatzmitglieder werden 
 (4) Die Bestimmungen der Art. 34 und 35 können nur abgeändert werden, wenn im Bundesrat abgesehen von der für seine Beschlussfassung überhaupt erforderlichen Stimmenmehrheit die Mehrheit der Vertreter von wenigstens vier Ländern die Änderung angenommen hat.
 
 ## Art. 36
-<!-- {"label":"Art. 36","id":"NOR40045760","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 36","id":"NOR40065228","since":"2005-06-25","amended_by":"BGBl. I Nr. 54/2005"} -->
 
 Artikel 36. (1) Im Vorsitz des Bundesrates wechseln die Länder halbjährlich in alphabetischer Reihenfolge.
-(2) Als Vorsitzender fungiert der an erster Stelle entsendete Vertreter des zum Vorsitz berufenen Landes; die Bestellung der Stellvertreter regelt die Geschäftsordnung des Bundesrates. Der Vorsitzende führt den Titel "Präsident des Bundesrates" seine Stellvertreter den Titel "Vizepräsident des Bundesrates".
+(2) Als Vorsitzender fungiert der an erster Stelle entsendete Vertreter des zum Vorsitz berufenen Landes, dessen Mandat auf jene Partei zu entfallen hat, die die höchste Anzahl von Sitzen im Landtag oder, wenn mehrere Parteien die gleiche Anzahl von Sitzen haben, die höchste Zahl von Wählerstimmen bei der letzten Landtagswahl aufweist; bei gleichen Ansprüchen mehrerer Parteien entscheidet das Los. Der Landtag kann jedoch beschließen, dass der Vorsitz von einem anderen Vertreter des Landes geführt werden soll, dessen Mandat im Bundesrat auf diese Partei entfällt; ein solcher Beschluss bedarf jedenfalls der Zustimmung der Mehrheit jener Mitglieder des Landtages, deren Mandate im Landtag auf diese Partei entfallen. Die Bestellung der Stellvertreter des Vorsitzenden wird durch die Geschäftsordnung des Bundesrates geregelt. Der Vorsitzende führt den Titel „Präsident des Bundesrates“, seine Stellvertreter führen den Titel „Vizepräsident des Bundesrates“.
 (3) Der Bundesrat wird von seinem Vorsitzenden an den Sitz des Nationalrates einberufen. Der Vorsitzende ist verpflichtet, den Bundesrat sofort einzuberufen, wenn wenigstens ein Viertel seiner Mitglieder oder die Bundesregierung es verlangt.
 (4) Die Landeshauptmänner sind berechtigt, an allen Verhandlungen des Bundesrates teilzunehmen. Sie haben nach den näheren Bestimmungen der Geschäftsordnung des Bundesrates das Recht, auf ihr Verlangen jedes Mal zu Angelegenheiten ihres Landes gehört zu werden.
 
