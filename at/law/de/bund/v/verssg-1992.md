@@ -183,9 +183,9 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (4) Bei vorsätzlich begangenen Verwaltungsübertretungen gemäß Abs. 1 können die den Gegenstand der strafbaren Handlung bildenden Waren und Einrichtungen (§ 2 Z 1 und 2), die dem Täter oder einem Beteiligten gehören, für verfallen erklärt werden. Der Wert der für verfallen erklärten Sachen darf jedoch nicht in einem Mißverhältnis zur Schwere der strafbaren Handlung stehen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR12078124","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40060666","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-§ 19. Die Bundesgendarmerie, in Orten, in denen Bundespolizeidirektionen bestehen, die Organe des öffentlichen Sicherheitsdienstes dieser Behörden, haben an der Vollziehung des § 18 als Organe der Bezirksverwaltungsbehörden mitzuwirken durch
+§ 19. Die Bundespolizei, in Orten, in denen Bundespolizeidirektionen bestehen, die Organe des öffentlichen Sicherheitsdienstes dieser Behörden, haben an der Vollziehung des § 18 als Organe der Bezirksverwaltungsbehörden mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen und
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
 

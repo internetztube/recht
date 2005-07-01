@@ -160,13 +160,13 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
 § 14. Soweit dies völkerrechtlich vorgesehen ist, dürfen nach Maßgabe der folgenden Bestimmungen Organe des öffentlichen Sicherheitsdienstes auf fremdem Hoheitsgebiet und Organe ausländischer Sicherheitsbehörden im Bundesgebiet einschreiten, wenn dies der Erfüllung von Aufgaben nach § 1 Abs. 1 dient. Der Regelungsbereich des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, bleibt unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12066133","since":"1997-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40060608","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Einschreiten auf fremdem Hoheitsgebiet**
 § 15. (1) Das Handeln von Organen des öffentlichen Sicherheitsdienstes im Ausland ist der Sicherheitsbehörde zuzurechnen, der sie beigegeben, zugeteilt oder unterstellt sind. Das Handeln von Zollorganen ist der Sicherheitsdirektion jenes Landes zuzurechnen, von dem aus die Zollorgane die Grenze überschritten haben.
 (2) Eingriffe in Rechte Betroffener dürfen von Organen des öffentlichen Sicherheitsdienstes im Ausland nur gesetzt werden, wenn sie sowohl nach österreichischem Recht als auch nach dem Recht des Staates, in dem die Organe des öffentlichen Sicherheitsdienstes einschreiten, zulässig sind.
 (3) Die Organe des öffentlichen Sicherheitsdienstes dürfen im Ausland keine Handlungen setzen, die Anordnungen einer zuständigen ausländischen Behörde widersprechen.
-(4) Die Organe des öffentlichen Sicherheitsdienstes haben auch beim Einschreiten im Ausland jene Vorschriften zu beachten, die zur Organisation und Führung der Bundespolizei und der Bundesgendarmerie erlassen sind.
+(4) Die Organe des öffentlichen Sicherheitsdienstes haben auch beim Einschreiten im Ausland jene Vorschriften zu beachten, die zur Organisation und Führung der Bundespolizei erlassen sind.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12066134","since":"1997-10-01"} -->
