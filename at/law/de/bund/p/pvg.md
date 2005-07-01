@@ -53,14 +53,14 @@ Geltungsbereich
 (6) Personalvertreter im Sinne dieses Bundesgesetzes sind die Mitglieder der Dienststellenausschüsse, der Fachausschüsse und der Zentralausschüsse sowie die Vertrauenspersonen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12100059","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+<!-- {"label":"§ 4","id":"NOR40066880","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-Personalvertretung bei den Dienststellen
+**Personalvertretung bei den Dienststellen**
 § 4. (1) Bei jeder Dienststelle ist eine Personalvertretung zu bilden. Für zwei oder mehrere Dienststellen kann eine gemeinsame Personalvertretung, für besonders große und organisatorisch trennbare und für örtlich getrennt untergebrachte Dienststellen sowie für Dienststellen, in denen Bedienstete verschiedener Besoldungsgruppen oder Verwendungen tätig sind, können mehrere Personalvertretungen gebildet werden, wenn dies unter Berücksichtigung der personalmäßigen Struktur der Dienststellen der Wahrung der Interessen der Bediensteten am besten entspricht; hiebei ist dafür zu sorgen, daß für Dienststellen mit weniger als fünf Bediensteten gemeinsam mit anderen Dienststellen eine Personalvertretung geschaffen wird. Unter der gleichen Voraussetzung kann auch für Teile mehrerer Dienststellen, denen Bedienstete gleicher Besoldungsgruppen angehören, eine gemeinsame Personalvertretung gebildet werden. Sind in einem Ressort mehrere Zentralausschüsse eingerichtet (§ 13 Abs. 1), so sind in den Dienststellen für jene Bediensteten, für die die Zentralausschüsse errichtet sind, eigene Dienststellenausschüsse zu bilden.
-(2) Für welche Dienststellen oder Dienststellenteile eine gemeinsame und für welche Dienststellen mehrere Personalvertretungen gebildet werden, hat der zuständige Zentralausschuß nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit dem für den Zentralausschuß zuständigen Leiter der Zentralstelle zu bestimmen. Hiebei ist der Sitz der gemeinsamen Personalvertretung zu bestimmen.
+(2) Für welche Dienststellen oder Dienststellenteile eine gemeinsame und für welche Dienststellen mehrere Personalvertretungen gebildet werden, hat der zuständige Zentralausschuß nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit dem für den Zentralausschuß zuständigen Leiter der Zentralstelle zu bestimmen. Hiebei ist der Sitz der gemeinsamen Personalvertretung zu bestimmen. Nach Maßgabe der im Abs. 1 festgelegten Grundsätze über die Interessenwahrung der Bediensteten können abweichend von Abs. 1 letzter Satz auch in einem Ressort, in dem mehrere Zentralausschüsse eingerichtet sind, gemeinsame Dienststellenausschüsse gebildet werden, wenn dies von den betroffenen Zentralausschüssen einvernehmlich mit dem Leiter der Zentralstelle nach Anhörung der betroffenen Dienststellenausschüsse bestimmt wird. Dabei ist auch festzulegen, welchem Fachausschuss bzw. Zentralausschuss die Zuständigkeit im Falle der Anwendung des § 10 Abs. 5 zukommt.
 (3) Wird für zwei oder mehrere Dienststellen (Dienststellenteile) eine gemeinsame Personalvertretung oder werden für eine Dienststelle mehrere Personalvertretungen gebildet, so gelten die zusammengefaßten beziehungsweise jede der getrennten Dienststellen im Sinne dieses Bundesgesetzes als eine Dienststelle.
 Wer im Sinne dieses Bundesgesetzes als Leiter der zusammengefaßten Dienststelle (Dienststellenteile) gilt, hat der zuständige Zentralausschuß nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit dem für den Zentralausschuß zuständigen Leiter der Zentralstelle zu bestimmen.
-(4) Die Zusammenfassung oder Trennung von Dienststellen ist im "Amtsblatt zur Wiener Zeitung" und an den Amtstafeln der betroffenen Dienststellen, im Wirkungsbereich des Bundesministeriums für Landesverteidigung jedoch nur an der Amtstafel dieses Bundesministeriums, kundzumachen.
+(4) Die Zusammenfassung oder Trennung von Dienststellen ist im “Amtsblatt zur Wiener Zeitung” und an den Amtstafeln der betroffenen Dienststellen, im Wirkungsbereich des Bundesministeriums für Landesverteidigung jedoch nur an der Amtstafel dieses Bundesministeriums, kundzumachen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12106100","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
@@ -195,7 +195,7 @@ hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40053719","since":"2004-11-26","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40072879","since":"2005-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -245,15 +245,13 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40061595","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40066888","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
-- 1. beim Bundesministerium für Inneres vier, und zwar je einer für
-  - a) die Bediensteten, die bei einer Dienststelle der Bundesgendarmerie verwendet werden (Bedienstete der Bundesgendarmerie),
-  - b) die Bediensteten der Sicherheitswache,
-  - c) die Bediensteten des Kriminaldienstes und
-  - d) die Bediensteten der Sicherheitsverwaltung,
+- 1. beim Bundesministerium für Inneres zwei, und zwar je einer für
+  - a) die Bediensteten der Landespolizeikommanden sowie der ihnen nachgeordneten Dienststellen, des Bundeskriminalamtes, des Einsatzkommandos Cobra, des Bundesamtes für Verfassungsschutz und Terrorismusbekämpfung sowie der ihm nachgeordneten Landesämter, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren, sowie alle Bediensteten der Besoldungsgruppen Exekutivdienst und Wachebeamte bzw. die in vertraglicher Verwendung stehenden Exekutivbediensteten, unbeschadet der Zugehörigkeit zu einer bestimmten Dienststelle (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
+  - b) die sonstigen Bediensteten beim Bundesministerium für Inneres, der Sicherheitsdirektionen, Bundespolizeidirektionen sowie des Bundesasylamtes, soweit diese nicht unter lit. a fallen (Zentralausschuss für die Bediensteten der Sicherheitsverwaltung),
 - 2. beim Bundesministerium für Justiz vier, und zwar je einer für
   - a) die Staatsanwälte,
   - b) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
@@ -643,6 +641,33 @@ Vergütung
 - f) die Leiter von Schulen in die Zentralausschüsse, die Leiter von allgemeinbildenden Pflichtschulen auch in die Dienststellenausschüsse wählbar sind;
 - g) Landeslehrer, die nicht an öffentlichen Schulen verwendet werden, nur für den nach ihrer dienstrechtlichen Stellung zuständigen Zentralausschuß, die Lehrer für allgemeinbildende Pflichtschulen auch für den nach ihrem Dienstort zuständigen Dienststellenausschuß wahlberechtigt sind;
 - h) die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40066890","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+
+**Abschnitt Va**
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 80/2005**
+**Weiterführung der Geschäfte**
+§ 42a. (1) Bis zur Neuwahl der beim Bundesministerium für Inneres in der Fassung dieses Bundesgesetzes eingerichteten Personalvertretungsorgane
+- 1. bleiben die gemäß § 13 Abs. 1 Z 1 lit. a bis c in der bis zum 30. Juni 2005 geltenden Fassung beim Bundesministerium für Inneres eingerichteten Zentralausschüsse für die Bediensteten der Bundesgendarmerie, der Sicherheitswache und des Kriminaldienstes in ihrem bisherigen Wirkungsbereich aufrecht,
+- 2. gilt der gemäß § 13 Abs. 1 Z 1 lit. d in der bis zum 30. Juni 2005 geltenden Fassung beim Bundesministerium für Inneres eingerichtete Zentralausschuss für die Bediensteten der Sicherheitsverwaltung als Zentralausschuss für die Bediensteten der Sicherheitsverwaltung,
+- 3. bleiben die gemäß § 11 Abs. 1 Z 2 und 3 lit. a und b in der bis zum 30. Juni 2005 geltenden Fassung bei den Landesgendarmeriekommanden und bei der Bundespolizeidirektion Wien eingerichteten Fachausschüsse in ihrem Wirkungsbereich beim jeweiligen Landespolizeikommando bzw. der Bundespolizeidirektion Wien aufrecht,
+- 4. gelten die gemäß § 11 Abs. 1 Z 1 und 3 lit. c in der bis zum 30. Juni 2005 geltenden Fassung eingerichteten Fachausschüsse für die Bediensteten des Bundesasylamtes und für die Bediensteten der Sicherheitsverwaltung bei der Bundespolizeidirektion Wien als Fachausschüsse für die Bediensteten des Bundesasylamtes und für die Bediensteten des Verwaltungsdienstes bei der Bundespolizeidirektion Wien gemäß § 11 Abs. 1 Z 2 lit. a und Z 3 in der ab 1. Juli 2005 geltenden Fassung.
+(2) Die im Bereich des Bundesministeriums für Inneres am 30. Juni 2005 eingerichteten Dienststellenausschüsse bleiben bis zu ihrer Neuwahl mit der Maßgabe aufrecht, dass
+- 1. die bei den Landesgendarmeriekommanden eingerichteten Dienststellenausschüsse ab 1. Juli 2005 die Funktion der Dienstellenausschüsse bei den Landespolizeikommanden wahrnehmen,
+- 2. die bei den Bezirksgendarmeriekommanden eingerichteten Dienststellenausschüsse ab 1. Juli 2005 die Funktion der Dienstellenausschüsse bei den Bezirkspolizeikommanden wahrnehmen,
+- 3. die bei den Bundespolizeidirektionen eingerichteten Dienststellenausschüsse für den Kriminaldienst und die Sicherheitswache ab 1. Juli 2005 die Funktion für den jeweiligen Wirkungsbereich beim Stadtpolizeikommando wahrnehmen,
+- 4. sich der Wirkungsbereich der beim Bundesministerium für Inneres eingerichteten Dienststellenausschüsse für die Bediensteten der Bundesgendarmerie, des Kriminaldienstes und der Sicherheitswache auch nach dem 30. Juni 2005 auf den jeweiligen Wirkungsbereich erstreckt und
+- 5. die eingerichteten Dienststellenausschüsse für die Bediensteten der Sicherheitsverwaltung auch nach dem 30. Juni 2005 aufrecht bleiben.
+(3) Für die Dienststellenausschüsse nach Abs. 2 Z 1 bis 4 bestimmt sich die Zuständigkeit der Zentralausschüsse nach Abs. 1 Z 1, für die Dienststellenausschüsse für die Bediensteten der Sicherheitsverwaltung nach Abs. 2 Z 5 bestimmt sich die Zuständigkeit des Zentralausschusses nach Abs. 1 Z 2.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40066893","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+
+**Durchführung von Neuwahlen**
+§ 42b. (1) Für alle beim Bundesministerium für Inneres bereits eingerichteten oder ab 1. Juli 2005 einzurichtenden Personalvertretungsorgane sind für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane Neuwahlen durchzuführen. § 20 ist anzuwenden.
+(2) Die Personalvertretungen bei Polizeiinspektionen auf Bezirks- und Stadtebene gelten für die Durchführung der Neuwahl nach Abs. 1 mit der Personalvertretung bei dem betreffenden Bezirks- oder Stadtpolizeikommando als zusammengefasst im Sinne des § 4 Abs. 1. Darüber hinausgehende Verordnungen gemäß § 4 Abs. 3 sind längstens bis 31. August 2005 zu erlassen. Die Erlassung der Verordnungen sowie die Vorbereitung und die Durchführung der Wahlen für den Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens erfolgt von den Zentralausschüssen gemäß § 42a Abs. 1 Z 1 im Einvernehmen.
+(3) Die §§ 24 und 24a sind mit der Maßgabe anzuwenden, dass sämtliche Wahlausschüsse vom jeweils zuständigen Zentralausschuss gemäß § 42a Abs. 1 Z 1 und 2 in sinngemäßer Anwendung der §§ 16ff zu bestellen sind. Bei der Zusammensetzung der Wahlausschüsse ist auf das Verhältnis der Mandatsstärken der in den jeweiligen bisherigen Personalvertretungsorganen vertretenen Wählergruppen Bedacht zu nehmen. § 34 Abs. 2 zweiter Satz gilt sinngemäß.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40031487","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
