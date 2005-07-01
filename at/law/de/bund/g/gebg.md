@@ -849,12 +849,19 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (3) (Anm.: Aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12057358","since":"1999-07-01","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40069487","since":"2005-07-01","amended_by":"BGBl. I Nr. 112/2005"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
 (3) Die in der Nationalrats-Wahlordnung 1971, dem Volksabstimmungsgesetz 1972, dem Volksbegehrengesetz 1973, dem Wählerevidenzgesetz 1973 und dem Volksanwaltschaftsgesetz 1982 enthaltenen Gebührenbefreiungen für Schriften sind auch auf jene Schriften anzuwenden, die nach gleichartigen landesgesetzlichen Vorschriften erforderlich sind.
 (4) Bescheide, mit denen die Bewilligung zur Selbstberechnung der Hundertsatzgebühren gemäß § 3 Abs. 4 erteilt worden sind und die dem § 33 Tarifpost 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung.
+(5)
+- 1. Die durch die Folgen eines durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) ausgelösten Notstandes veranlassten Schriften, die der Ersatzausstellung von gebührenpflichtigen Schriften oder der Schadensfeststellung, Schadensabwicklung oder der Schadensbereinigung dienen, sind von den Gebühren befreit.
+- 2. Die im Zusammenhang mit einer Katastrophe im Sinne der Z 1 zur Finanzierung der Beseitigung des eingetretenen Schadens durch den Geschädigten selbst oder seinen den Schaden wirtschaftlich tragenden Rechtsnachfolger abgeschlossenen Darlehens- und Kreditverträge (einschließlich Prolongationen, Aufstockungen und Vertragsübernahmen) sowie die damit verbundenen Sicherungs- und Erfüllungsgeschäfte sind gebührenbefreit. Dies gilt auch für Bestandverträge, mit denen eine Ersatzbeschaffung vorgenommen wird.
+- 3. Die Gebührenbefreiungen der Z 1 und 2 stehen nur zu, wenn
+  - a) im Falle der Z 1 der Antrag auf Ausstellung der Schrift innerhalb eines Jahres ab Schadenseintritt bei der die Schrift ausstellenden Stelle einlangt und dieser ein entsprechender Nachweis des Schadens vorgelegt wird,
+  - b) im Falle der Z 2 die Rechtsgeschäfte innerhalb von zwei Jahren ab Schadenseintritt abgeschlossen werden und der Eintritt sowie die Höhe des Schadens bei Selbstberechnung dem gemäß § 3 Abs. 4 und 4a zur Selbstberechnung Befugten, bei Selbstberechnung gemäß § 33 TP 5 Abs. 5 Z 1 und 5 dem zur Selbstberechnung Verpflichteten und im Übrigen den für die Erhebung der Gebühren zuständigen Finanzämtern nachgewiesen wird.
+- 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk “Gebührenfrei gemäß § 35 Abs. 5 GebG 1957” anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40062067","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
