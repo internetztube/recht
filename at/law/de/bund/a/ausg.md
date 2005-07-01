@@ -42,7 +42,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40061691","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40067126","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -62,7 +62,7 @@ Leitung von nachgeordneten Dienststellen
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Sicherheitsdirektionen,
   - b) Bundespolizeidirektionen,
-  - c) Landesgendarmeriekommanden,
+  - c) Landespolizeikommanden,
   - d) Bildungszentrum Traiskirchen,
   - e) das Bundesasylamt,
 - 7. im Bereich des Bundesministeriums für Justiz:
@@ -73,20 +73,20 @@ Leitung von nachgeordneten Dienststellen
   - b) Kommando Luftstreitkräfte,
   - c) Kommando Internationale Einsätze,
   - d) Kommando Einsatzunterstützung,
-  - e) Heeresbauverwaltungen,
-  - f) Landesverteidigungsakademie,
-  - g) Theresianische Militärakademie,
-  - h) Militärkommanden,
-  - i) Heeresgeschichtliches Museum,
+  - e) Brigadekommanden,
+  - f) Heeresbauverwaltungen,
+  - g) Landesverteidigungsakademie,
+  - h) Theresianische Militärakademie,
+  - i) Militärkommanden,
+  - j) Heeresgeschichtliches Museum,
 - 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unmittelbar unterstellten Dienststellen,
 - 10. im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur:
   - a) Bundesdenkmalamt,
   - b) Zentralanstalt für Meteorologie und Geodynamik,
   - c) Geologische Bundesanstalt,
 - 11. im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie:
-  - a) Wasserstraßendirektion,
-  - b) Österreichisches Patentamt,
-  - c) Bundesprüfanstalt für Kraftfahrzeuge,
+  - a) Österreichisches Patentamt,
+  - b) Bundesanstalt für Verkehr,
 - 12. im Bereich sämtlicher Ressorts:
 Leitung einer in den Z 1 bis 11 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
