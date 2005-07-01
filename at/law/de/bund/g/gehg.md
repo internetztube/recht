@@ -1164,59 +1164,55 @@ abzüglich einer allfälligen Ergänzungszulage nach § 36,
 <!-- {"label":"§ 37","id":"NOR40115001","since":"2005-07-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Funktionsabgeltung**
-§37. (1) Einem Beamten des Allgemeinen Verwaltungsdienstes, der vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber seiner Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird, gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
-(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs.1 zu laufen.
+§ 37. (1) Einem Beamten des Allgemeinen Verwaltungsdienstes, der vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber seiner Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird, gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
+(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
 (3) Es gebühren bei einem Unterschied von
 - 1. zwei Funktionsgruppen ein halber Vorrückungsbetrag und
 - 2. je einer weiteren Funktionsgruppe je ein weiterer halber Vorrückungsbetrag.
-(4) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die der Beamte eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs.3 so zu ermitteln, als ob der Beamte jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder die Grundlaufbahn seiner Einstufung angeführt ist:
----------------------------------------------------------------------
-Funktionsgruppe oder Grundlaufbahn (GL)
-in der Verwendungsgruppe
----------------------------------------------------------------------
-A 7 A 6 A 5 A 4 A 3 A 2 A 1
----------------------------------------------------------------------
-GL GL GL GL GL GL GL
-1,2 1 1 1 GL
-2 2 2 1
-3 - 6 3 2
-7 4 2
-8 5 2
-6 2
-7 3
-8 5
-(5) Bei einem Beamten der Funktionsgruppe 7 der Verwendungsgruppe A 1 ist die Funktionsabgeltung so zu ermitteln, als ob er gemäß §28 Anspruch auf ein Gehalt der Verwendungsgruppe A 1 hätte.
+(4) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die der Beamte eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs. 3 so zu ermitteln, als ob der Beamte jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder die Grundlaufbahn seiner Einstufung angeführt ist:
+| Funktionsgruppe oder Grundlaufbahn (GL) in der Verwendungsgruppe |
+| A 7 | A 6 | A 5 | A 4 | A 3 | A 2 | A 1 |
+| GL | GL | GL | GL | GL | GL | GL |
+| 1,2 | 1 | 1 | 1 | GL |
+| 2 | 2 | 2 | 1 |
+| 3 – 6 | 3 | 2 |
+| 7 | 4 | 2 |
+| 8 | 5 | 2 |
+| 6 | 2 |
+| 7 | 3 |
+| 8 | 5 |
+(5) Bei einem Beamten der Funktionsgruppe 7 der Verwendungsgruppe A 1 ist die Funktionsabgeltung so zu ermitteln, als ob er gemäß § 28 Anspruch auf ein Gehalt der Verwendungsgruppe A 1 hätte.
 (6) Wird der Beamte ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Einstufung des Beamten, sondern von der Einstufung des ständig zu besorgenden Arbeitsplatzes auszugehen.
-(6a) Ein Anspruch auf Ergänzungszulage nach §36b schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird der Beamte während der Zeit, in der er Anspruch auf Ergänzungszulage nach §36b oder auf eine Verwendungszulage nach §34 Abs.7 hat, gemäß Abs.1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs.1 bis 6 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch dem Beamten eine Verwendungszulage nach §34 Abs.2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die dem Beamten tatsächlich gebührt.
+(6a) Ein Anspruch auf Ergänzungszulage nach § 36b schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird der Beamte während der Zeit, in der er Anspruch auf Ergänzungszulage nach § 36b oder auf eine Verwendungszulage nach § 34 Abs. 7 hat, gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs. 1 bis 6 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch dem Beamten eine Verwendungszulage nach § 34 Abs. 2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die dem Beamten tatsächlich gebührt.
 (7) Würde die Funktionsabgeltung gemeinsam mit
 - 1. einer allfälligen Funktionszulage für den ständigen Arbeitsplatz des Beamten und
-- 2. einer allfälligen Ergänzungszulage nach §36
-die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betraglich übersteigen, ist sie um diesen Unterschiedsbetrag zu kürzen. Bei den im §36a angeführten Beamten sind die Summen der zu vergleichenden Bezugsbestandteile jeweils um die Ergänzungszulage nach §36a zu erhöhen, die dem Beamten gebührt oder - im Falle des Vergleichsbezuges - gebühren würde.
-(7a) Ist der Arbeitsplatz, für den dem Beamten eine Funktionsabgeltung gebührt, einer niedrigeren Funktionsgruppe zugeordnet als der frühere Arbeitsplatz, für den dem Beamten eine Ergänzungszulage nach §36 gebührt, so ist zum Vergleich nach Abs.7 Z2 an Stelle der tatsächlich gebührenden Ergänzungszulage jene Ergänzungszulage nach §36 heranzuziehen, die dem Beamten gebührte, wenn sein früherer Arbeitsplatz dieser niedrigeren Funktionsgruppe zugeordnet wäre.
-(7b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 5 oder 6 der Verwendungsgruppe A 1 oder der Funktionsgruppe 8 der Verwendungsgruppe A 2 und bezieht der Beamte keine Funktionszulage nach §30 Abs.4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs.7 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
+- 2. einer allfälligen Ergänzungszulage nach § 36
+die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betraglich übersteigen, ist sie um diesen Unterschiedsbetrag zu kürzen. Bei den im § 36a angeführten Beamten sind die Summen der zu vergleichenden Bezugsbestandteile jeweils um die Ergänzungszulage nach § 36a zu erhöhen, die dem Beamten gebührt oder im Falle des Vergleichsbezuges gebühren würde.
+(7a) Ist der Arbeitsplatz, für den dem Beamten eine Funktionsabgeltung gebührt, einer niedrigeren Funktionsgruppe zugeordnet als der frühere Arbeitsplatz, für den dem Beamten eine Ergänzungszulage nach § 36 gebührt, so ist zum Vergleich nach Abs. 7 Z 2 an Stelle der tatsächlich gebührenden Ergänzungszulage jene Ergänzungszulage nach § 36 heranzuziehen, die dem Beamten gebührte, wenn sein früherer Arbeitsplatz dieser niedrigeren Funktionsgruppe zugeordnet wäre.
+(7b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 5 oder 6 der Verwendungsgruppe A 1 oder der Funktionsgruppe 8 der Verwendungsgruppe A 2 und bezieht der Beamte keine Funktionszulage nach § 30 Abs. 4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs. 7 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
 (8) Gebührt die Funktionsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Funktionsabgeltung, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Funktionsabgeltung.
-(9) Für Beamte, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs.1 bis 8 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
-(10) Die Abs.1 bis 9 sind nicht anzuwenden
+(9) Für Beamte, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 8 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(10) Die Abs. 1 bis 9 sind nicht anzuwenden
 - 1. auf Zeiten, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört,
-- 2. auf Stellvertreter, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist,
+- 2. auf Stellvertreterinnen oder Stellvertreter, bei denen diese Stellvertretung im Zuge der Bewertung und Zuordnung des Arbeitsplatzes gemäß § 137 BDG 1979 berücksichtigt worden ist,
 - 3. auf probeweisen Verwendungen auf wechseln den Arbeitsplätzen der Verwendungsgruppe, der der Beamte angehört, solange er sich in der Ausbildungsphase befindet.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40115002","since":"2005-07-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verwendungsabgeltung**
-§38. (1) Wird ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend, aber durch mindestens 29 aufeinanderfolgende Kalendertage auf einem Arbeitsplatz einer höheren Verwendungsgruppe verwendet, ohne in die betreffende Verwendungsgruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
-(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs.1 zu laufen.
+§ 38. (1) Wird ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend, aber durch mindestens 29 aufeinanderfolgende Kalendertage auf einem Arbeitsplatz einer höheren Verwendungsgruppe verwendet, ohne in die betreffende Verwendungsgruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
+(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
 (3) Die Verwendungsabgeltung ist in ganzen oder halben Vorrückungsbeträgen des Gehaltes des Beamten zu bemessen. Sie beträgt für den Unterschied
 - 1. von den Verwendungsgruppen A 2 und A 3 auf die jeweils nächsthöhere Verwendungsgruppe einen Vorrückungsbetrag,
 - 2. von den Verwendungsgruppen A 4 bis A 7 auf die jeweils nächsthöhere Verwendungsgruppe einen halben Vorrückungsbetrag.
-(4) Beträgt der Unterschied zwischen der Einstufung des Beamten und der Zuordnung des Arbeitsplatzes, auf dem der Beamte vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs.3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
+(4) Beträgt der Unterschied zwischen der Einstufung des Beamten und der Zuordnung des Arbeitsplatzes, auf dem der Beamte vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs. 3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
 (5) Wird der Beamte ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Verwendungsgruppe des Beamten, sondern von der Verwendungsgruppe des ständig zu besorgenden Arbeitsplatzes auszugehen.
-(5a) Ein Anspruch auf Verwendungszulage nach §34 Abs.7 schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Verwendungsabgeltung aus. Hat der Beamte Anspruch auf eine Verwendungszulage nach §34 Abs.7 und wird er gemäß Abs.1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf dem anderen Arbeitsplatz abweichend von den Abs.1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage gebührt.
-(6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach §34 nicht übersteigen, die dem Beamten im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
-(7) Für Beamte, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs.1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(5a) Ein Anspruch auf Verwendungszulage nach § 34 Abs. 7 schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Verwendungsabgeltung aus. Hat der Beamte Anspruch auf eine Verwendungszulage nach § 34 Abs. 7 und wird er gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf dem anderen Arbeitsplatz abweichend von den Abs. 1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage gebührt.
+(6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach § 34 nicht übersteigen, die dem Beamten im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
+(7) Für Beamte, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (8) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Verwendungsabgeltung.
-(9) Die Abs.1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
+(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreterinnen oder Stellvertreter anzuwenden, bei denen diese Stellvertretung im Zuge der Bewertung und Zuordnung des Arbeitsplatzes gemäß § 137 BDG 1979 berücksichtigt worden ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40010705","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2698,55 +2694,51 @@ abzüglich einer allfälligen Ergänzungszulage nach § 77,
 <!-- {"label":"§ 78","id":"NOR40115357","since":"2005-07-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Funktionsabgeltung**
-§78. (1) Einem Beamten des Exekutivdienstes, der vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber seiner Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird, gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
-(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs.1 zu laufen.
+§ 78. (1) Einem Beamten des Exekutivdienstes, der vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber seiner Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird, gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
+(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
 (3) Es gebühren bei einem Unterschied von
 - 1. zwei Funktionsgruppen ein halber Vorrückungsbetrag und
 - 2. je einer weiteren Funktionsgruppe je ein weiterer halber Vorrückungsbetrag.
-(4) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die der Beamte des Exekutivdienstes eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs.3 so zu ermitteln, als ob der Beamte jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder der Grundlaufbahn seiner Einstufung angeführt ist:
----------------------------------------------------------------------
-Funktionsgruppe oder Grundlaufbahn (GL)
-in der Verwendungsgruppe
----------------------------------------------------------------------
-E2b E2a E1
----------------------------------------------------------------------
-GL GL GL
-1 1
-2 2
-3 - 5 3
-6 4
-7 5
-(4a) Bei einem Beamten der Funktionsgruppe 12 der Verwendungsgruppe E 1 ist die Funktionsabgeltung so zu ermitteln, als ob er gemäß §72 Anspruch auf ein Gehalt der Verwendungsgruppe E 1 hätte.
+(4) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die der Beamte des Exekutivdienstes eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs. 3 so zu ermitteln, als ob der Beamte jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder der Grundlaufbahn seiner Einstufung angeführt ist:
+| Funktionsgruppe oder Grundlaufbahn (GL) in der Verwendungsgruppe |
+| E2b | E2a | E1 |
+| GL | GL | GL |
+| 1 | 1 |
+| 2 | 2 |
+| 3 – 5 | 3 |
+| 6 | 4 |
+| 7 | 5 |
+(4a) Bei einem Beamten der Funktionsgruppe 12 der Verwendungsgruppe E 1 ist die Funktionsabgeltung so zu ermitteln, als ob er gemäß § 72 Anspruch auf ein Gehalt der Verwendungsgruppe E 1 hätte.
 (5) Wird der Beamte des Exekutivdienstes ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Einstufung des Beamten, sondern von der Einstufung des ständig zu besorgenden Arbeitsplatzes auszugehen.
-(5a) Ein Anspruch auf Ergänzungszulage nach §77a schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird der Beamte des Exekutivdienstes während der Zeit, in der er Anspruch auf Ergänzungszulage nach §77a oder auf eine Verwendungszulage nach §75 Abs.4 hat, gemäß Abs.1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs.1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch dem Beamten eine Verwendungszulage nach §75 Abs.2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die dem Beamten tatsächlich gebührt.
+(5a) Ein Anspruch auf Ergänzungszulage nach § 77a schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird der Beamte des Exekutivdienstes während der Zeit, in der er Anspruch auf Ergänzungszulage nach § 77a oder auf eine Verwendungszulage nach § 75 Abs. 4 hat, gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs. 1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch dem Beamten eine Verwendungszulage nach § 75 Abs. 2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die dem Beamten tatsächlich gebührt.
 (6) Würde die Funktionsabgeltung gemeinsam mit
 - 1. einer allfälligen Funktionszulage für den ständigen Arbeitsplatz des Beamten des Exekutivdienstes und
-- 2. einer allfälligen Ergänzungszulage nach §77
+- 2. einer allfälligen Ergänzungszulage nach § 77
 die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betraglich übersteigen, ist sie um diesen Unterschiedsbetrag zu kürzen.
-(6a) Ist der Arbeitsplatz, für den dem Beamten des Exekutivdienstes eine Funktionsabgeltung gebührt, einer niedrigeren Funktionsgruppe zugeordnet als der frühere Arbeitsplatz, für den dem Beamten eine Ergänzungszulage nach §77 gebührt, so ist zum Vergleich nach Abs.6 Z2 an Stelle der tatsächlich gebührenden Ergänzungszulage jene Ergänzungszulage nach §77 heranzuziehen, die dem Beamten gebührte, wenn sein früherer Arbeitsplatz dieser niedrigeren Funktionsgruppe zugeordnet wäre.
-(6b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 8 bis 11 der Verwendungsgruppe E 1 und bezieht der Beamte des Exekutivdienstes keine Funktionszulage nach §74 Abs.4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs.6 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
+(6a) Ist der Arbeitsplatz, für den dem Beamten des Exekutivdienstes eine Funktionsabgeltung gebührt, einer niedrigeren Funktionsgruppe zugeordnet als der frühere Arbeitsplatz, für den dem Beamten eine Ergänzungszulage nach § 77 gebührt, so ist zum Vergleich nach Abs. 6 Z 2 an Stelle der tatsächlich gebührenden Ergänzungszulage jene Ergänzungszulage nach § 77 heranzuziehen, die dem Beamten gebührte, wenn sein früherer Arbeitsplatz dieser niedrigeren Funktionsgruppe zugeordnet wäre.
+(6b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 8 bis 11 der Verwendungsgruppe E 1 und bezieht der Beamte des Exekutivdienstes keine Funktionszulage nach § 74 Abs. 4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs. 6 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
 (7) Gebührt die Funktionsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Funktionsabgeltung, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Funktionsabgeltung.
-(8) Für Beamte des Exekutivdienstes, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs.1 bis 7 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
-(9) Die Abs.1 bis 8 sind nicht anzuwenden
+(8) Für Beamte des Exekutivdienstes, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 7 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(9) Die Abs. 1 bis 8 sind nicht anzuwenden
 - 1. auf Zeiten, in denen die vom Beamten des Exekutivdienstes ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört,
-- 2. auf Stellvertreter, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter Funktion” ausgewiesen ist.
+- 2. auf Stellvertreterinnen oder Stellvertreter, bei denen diese Stellvertretung im Zuge der Bewertung und Zuordnung des Arbeitsplatzes gemäß § 143 BDG 1979 berücksichtigt worden ist,
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40115358","since":"2005-07-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verwendungsabgeltung**
-§79. (1) Wird ein Beamter des Exekutivdienstes vorübergehend, aber durch mindestens 29 aufeinanderfolgende Kalendertage auf einem Arbeitsplatz einer höheren Verwendungsgruppe verwendet, ohne in die betreffende Verwendungsgruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
-(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs.1 zu laufen.
+§ 79. (1) Wird ein Beamter des Exekutivdienstes vorübergehend, aber durch mindestens 29 aufeinanderfolgende Kalendertage auf einem Arbeitsplatz einer höheren Verwendungsgruppe verwendet, ohne in die betreffende Verwendungsgruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
+(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
 (3) Die Verwendungsabgeltung ist in ganzen oder halben Vorrückungsbeträgen des Gehaltes des Beamten des Exekutivdienstes zu bemessen. Sie beträgt für den Unterschied
 - 1. von der Verwendungsgruppe E 2a auf die Verwendungsgruppe E 1 einen Vorrückungsbetrag,
 - 2. von der Verwendungsgruppe E 2b auf die Verwendungsgruppe E 2a einen halben Vorrückungsbetrag.
-(4) Beträgt der Unterschied zwischen der Einstufung des Beamten des Exekutivdienstes und der Zuordnung des Arbeitsplatzes, auf dem der Beamte vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs.3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
+(4) Beträgt der Unterschied zwischen der Einstufung des Beamten des Exekutivdienstes und der Zuordnung des Arbeitsplatzes, auf dem der Beamte vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs. 3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
 (5) Wird der Beamte des Exekutivdienstes ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Verwendungsgruppe des Beamten, sondern von der Verwendungsgruppe des ständig zu besorgenden Arbeitsplatzes auszugehen.
-(5a) Ein Anspruch auf Verwendungszulage nach §75 Abs.4 schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Verwendungsabgeltung aus. Hat der Beamte des Exekutivdienstes Anspruch auf eine Verwendungszulage nach §75 Abs.4 und wird er gemäß Abs.1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf dem anderen Arbeitsplatz abweichend von den Abs.1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage gebührt.
-(6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach §75 nicht übersteigen, die dem Beamten des Exekutivdienstes im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
-(7) Für Beamte des Exekutivdienstes, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs.1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(5a) Ein Anspruch auf Verwendungszulage nach § 75 Abs. 4 schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Verwendungsabgeltung aus. Hat der Beamte des Exekutivdienstes Anspruch auf eine Verwendungszulage nach § 75 Abs. 4 und wird er gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf dem anderen Arbeitsplatz abweichend von den Abs. 1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage gebührt.
+(6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach § 75 nicht übersteigen, die dem Beamten des Exekutivdienstes im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
+(7) Für Beamte des Exekutivdienstes, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (8) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Verwendungsabgeltung.
-(9) Die Abs.1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
+(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreterinnen oder Stellvertreter anzuwenden, bei denen diese Stellvertretung im Zuge der Bewertung und Zuordnung des Arbeitsplatzes gemäß § 143 BDG 1979 berücksichtigt worden ist.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40010726","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -3163,41 +3155,37 @@ abzüglich einer allfälligen Ergänzungszulage nach § 94,
 <!-- {"label":"§ 95","id":"NOR40115378","since":"2005-07-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Funktionsabgeltung**
-§95. (1) Einer Militärperson, die vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber ihrer Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
-(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs.1 zu laufen.
+§ 95. (1) Einer Militärperson, die vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber ihrer Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
+(2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
 (3) Es gebühren bei einem Unterschied von
 - 1. zwei Funktionsgruppen ein halber Vorrückungsbetrag und
 - 2. je einer weiteren Funktionsgruppe je ein weiterer halber Vorrückungsbetrag.
-(4) (Anm.: aufgehoben durch BGBl.I Nr.94/2000)
-(5) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die die Militärperson eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs.3 so zu ermitteln, als ob die Militärperson jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder die Grundlaufbahn ihrer Einstufung angeführt ist:
-____________________________________________________________________
-Funktionsgruppe oder Grundlaufbahn (GL) in der Verwendungsgruppe
-____________________________________________________________________
-M ZCh M BUO 2 und M BUO 1 und M BO 2 und M BO 1 und M ZO 1
-M ZUO 2 M ZUO 1 M ZO 2
-____________________________________________________________________
-GL GL GL GL GL
-1 1 1 GL
-2 2 2 1
-3 - 6 3 2
-7 4 2
-5, 6 2
-7 3
-8, 9 5
-(6) Bei einer Militärperson der Funktionsgruppe 7 der Verwendungsgruppe M BO 1 ist die Funktionszulage so zu ermitteln, als ob sie gemäß §85 Anspruch auf ein Gehalt der Verwendungsgruppe M BO 1 hätte.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 94/2000)
+(5) Ist der Arbeitsplatz der vorübergehenden Verwendung einer höheren Verwendungsgruppe zugeordnet als jener, in die die Militärperson eingestuft ist, ist die Anzahl der Vorrückungsbeträge der Funktionsabgeltung nach Abs. 3 so zu ermitteln, als ob die Militärperson jener Funktionsgruppe oder jener Grundlaufbahn der betreffenden höheren Verwendungsgruppe angehörte, die in der nachstehenden Tabelle in derselben Zeile wie die Funktionsgruppe oder die Grundlaufbahn ihrer Einstufung angeführt ist:
+| Funktionsgruppe oder Grundlaufbahn (GL) in der Verwendungsgruppe |
+| M Z Ch | M BUO 2 und M ZUO 2 | M BUO 1 und M ZUO 1 | M BO 2 und M ZO 2 | M BO 1 und M ZO 1 |
+| GL | GL | GL | GL | GL |
+| 1 | 1 | 1 | GL |
+| 2 | 2 | 2 | 1 |
+| 3 – 6 | 3 | 2 |
+| 7 | 4 | 2 |
+| 5, 6 | 2 |
+| 7 | 3 |
+| 8, 9 | 5 |
+(6) Bei einer Militärperson der Funktionsgruppe 7 der Verwendungsgruppe M BO 1 ist die Funktionszulage so zu ermitteln, als ob sie gemäß § 85 Anspruch auf ein Gehalt der Verwendungsgruppe M BO 1 hätte.
 (7) Wird die Militärperson ständig auf einem gegenüber ihrer Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Einstufung der Militärperson, sondern von der Einstufung des ständig zu besorgenden Arbeitsplatzes auszugehen.
-(7a) Ein Anspruch auf Ergänzungszulage nach §94a schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird die Militärperson während der Zeit, in der sie Anspruch auf Ergänzungszulage nach §94a oder auf eine Verwendungszulage nach §92 Abs.6 hat, gemäß Abs.1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs.1 bis 7 nicht von der Einstufung der Militärperson, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch der Militärperson eine Verwendungszulage nach §92 Abs.2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die der Militärperson tatsächlich gebührt.
+(7a) Ein Anspruch auf Ergänzungszulage nach § 94a schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird die Militärperson während der Zeit, in der sie Anspruch auf Ergänzungszulage nach § 94a oder auf eine Verwendungszulage nach § 92 Abs. 6 hat, gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs. 1 bis 7 nicht von der Einstufung der Militärperson, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch der Militärperson eine Verwendungszulage nach § 92 Abs. 2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die der Militärperson tatsächlich gebührt.
 (8) Würde die Funktionsabgeltung gemeinsam mit
 - 1. einer allfälligen Funktionszulage für den ständigen Arbeitsplatz der Militärperson und
-- 2. einer allfälligen Ergänzungszulage nach §94
+- 2. einer allfälligen Ergänzungszulage nach § 94
 die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betraglich übersteigen, ist sie um diesen Unterschiedsbetrag zu kürzen.
-(8a) Ist der Arbeitsplatz, für den der Militärperson eine Funktionsabgeltung gebührt, einer niedrigeren Funktionsgruppe zugeordnet als der frühere Arbeitsplatz, für den der Militärperson eine Ergänzungszulage nach §94 gebührt, so ist zum Vergleich nach Abs.8 Z2 an Stelle der tatsächlich gebührenden Ergänzungszulage jene Ergänzungszulage nach §94 heranzuziehen, die der Militärperson gebührte, wenn ihr früherer Arbeitsplatz dieser niedrigeren Funktionsgruppe zugeordnet wäre.
-(8b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 5 oder 6 der Verwendungsgruppen MBO1 oder MZO1 oder der Funktionsgruppen 8 oder 9 der Verwendungsgruppen MBO2 oder MZO2 und bezieht die Militärperson keine Funktionszulage nach §91 Abs.4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs.8 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
+(8a) Ist der Arbeitsplatz, für den der Militärperson eine Funktionsabgeltung gebührt, einer niedrigeren Funktionsgruppe zugeordnet als der frühere Arbeitsplatz, für den der Militärperson eine Ergänzungszulage nach § 94 gebührt, so ist zum Vergleich nach Abs. 8 Z 2 an Stelle der tatsächlich gebührenden Ergänzungszulage jene Ergänzungszulage nach § 94 heranzuziehen, die der Militärperson gebührte, wenn ihr früherer Arbeitsplatz dieser niedrigeren Funktionsgruppe zugeordnet wäre.
+(8b) Gebührt die Funktionsabgeltung für einen Arbeitsplatz der Funktionsgruppen 5 oder 6 der Verwendungsgruppen MBO1 oder MZO1 oder der Funktionsgruppen 8 oder 9 der Verwendungsgruppen MBO2 oder MZO2 und bezieht die Militärperson keine Funktionszulage nach § 91 Abs. 4, ist die für die Funktionsgruppe des vorübergehend zu besorgenden Arbeitsplatzes vorgesehene Funktionszulage beim Vergleich nach Abs. 8 ohne den Anteil zu berücksichtigen, der auf die Abgeltung für Mehrleistungen entfällt.
 (9) Gebührt die Funktionsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Funktionsabgeltung, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Funktionsabgeltung.
-(10) Für Militärpersonen, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs.1 bis 9 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen die Militärperson verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
-(11) Die Abs.1 bis 10 sind nicht anzuwenden
+(10) Für Militärpersonen, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 9 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen die Militärperson verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(11) Die Abs. 1 bis 10 sind nicht anzuwenden
 - 1. auf Zeiten, in denen die von der Militärperson ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der die Militärperson angehört,
-- 2. auf Stellvertreter, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als “Stellvertreter-Funktion” ausgewiesen ist,
+- 2. auf Stellvertreterinnen oder Stellvertreter, bei denen diese Stellvertretung im Zuge der Bewertung und Zuordnung des Arbeitsplatzes gemäß § 147 BDG 1979 berücksichtigt worden ist,
 - 3. auf probeweisen Verwendungen auf wechseln den Arbeitsplätzen der Verwendungsgruppe, der die Militärperson angehört, solange sie sich in der Ausbildungsphase befindet.
 
 ## § 96
@@ -3215,7 +3203,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach § 92, nicht übersteigen, die der Militärperson im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
 (7) Für Militärpersonen, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen die Militärperson verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (8) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Verwendungsabgeltung.
-(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
+(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreterinnen oder Stellvertreter anzuwenden, bei denen diese Stellvertretung im Zuge der Bewertung und Zuordnung des Arbeitsplatzes gemäß § 147 BDG 1979 berücksichtigt worden ist.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40010738","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
