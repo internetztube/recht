@@ -218,10 +218,10 @@ Mitglieder
 (3) Bei vorsätzlich begangenen Verwaltungsübertretungen gemäß Abs. 1 können die den Gegenstand der strafbaren Handlung bildenden Waren, die dem Täter oder einem Beteiligten gehören, für verfallen erklärt werden. Der Wert der für verfallen erklärten Sachen darf jedoch nicht in einem Mißverhältnis zur Schwere der strafbaren Handlung stehen und nicht höher sein als die verhängte Geldstrafe.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR12087340","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40060604","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Mitwirkung von Organen des öffentlichen Sicherheitsdienstes
-§ 23. (1) Die Bundesgendarmerie hat als Hilfsorgan der Bezirksverwaltungsbehörden an der Vollziehung des § 22 durch
+§ 23. (1) Die Bundespolizei hat als Hilfsorgan der Bezirksverwaltungsbehörden an der Vollziehung des § 22 durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 mitzuwirken.
