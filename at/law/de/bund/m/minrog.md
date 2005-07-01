@@ -1647,15 +1647,18 @@ betreffen.
 (2) Durch die Verordnungen nach Abs. 1 können sowohl allgemeine Regelungen als auch Regelungen für einzelne Bergbauzweige, einzelne Bergbauarten, einzelne Tätigkeiten der im § 2 Abs. 1 genannten Art oder einzelne Arten von Bergbauanlagen, insbesondere auch zur Sanierung bestehender Bergbauanlagen nach dem besten Stand der Technik (§ 109 Abs. 3), beim Bergbau verwendeten Betriebsfahrzeugen oder Tagbaugeräten, Betriebseinrichtungen u. dgl. oder beim Bergbau angewendeten Arbeitsverfahren oder zur Vermeidung von Einwirkungen auf die Umwelt (§ 109 Abs. 3), insbesondere über das nach dem besten Stand der Technik zulässige Ausmaß der Emissionen, getroffen werden; es können auch allgemein anerkannte Regeln der Technik verbindlich erklärt werden.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40026451","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 182","id":"NOR40067114","since":"2005-07-01","amended_by":"BGBl. I Nr. 85/2005"} -->
 
 **Erlassung von Vorschriften über Sicherheitsmaßnahmen bei der Aufbereitung**
 § 182. (1) Die Regelungen des Abs. 2 und 3 haben zum Ziel, schwere Unfälle mit gefährlichen Stoffen zu verhüten und ihre Folgen zu begrenzen.
-(2) Wenn bei der Aufbereitung mineralischer Rohstoffe die in der Anlage 5 der Gewerbeordnung 1994 genannten gefährlichen Stoffe mindestens in einer
-- 1. in der Anlage 5 Teil 1 Spalte 2 und Teil 2 Spalte 2 der Gewerbeordnung 1994 oder
-- 2. in der Anlage 5 Teil 1 Spalte 3 und Teil 2 Spalte 3 der Gewerbeordnung 1994
-angegebenen Menge vorhanden sind, sind mit Ausnahme des § 84d Abs. 7 der Gewerbeordnung 1994 die §§ 84a bis 84g der Gewerbeordnung 1994 sinngemäß anzuwenden. Zuständige Behörden sind die Behörden nach §§ 170 und 171.
-(3) Zur Umsetzung der Richtlinie 96/82/EG und der “Helsinki-Konvention” sowie in Umsetzung von Änderungen dieser Richtlinie oder dieser Konvention hat der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung entsprechend dem Stand der Technik (§ 109 Abs. 3) nähere Bestimmungen über
+(2) Die §§ 84a bis 84f (ausgenommen § 84d Abs. 7) der Gewerbeordnung 1994 sind mit der Maßgabe, dass zuständige Behörden die Behörden nach §§ 170 und 171 sind, sinngemäß anzuwenden, wenn in einem der folgenden Fälle die in der Anlage 5 der Gewerbeordnung 1994 genannten gefährlichen Stoffe mindestens in einer
+- – in der Anlage 5 Teil 1 Spalte 2 und Teil 2 Spalte 2 der Gewerbeordnung 1994 oder
+- – in der Anlage 5 Teil 1 Spalte 3 und Teil 2 Spalte 3 der Gewerbeordnung 1994
+angegebenen Menge vorhanden sind:
+  - 1. Bei einer chemischen oder thermischen Aufbereitung mineralischer Rohstoffe, soweit eine solche Tätigkeit diesem Bundesgesetz unterliegt, oder
+  - 2. bei einer mit in Z 1 genannten Tätigkeit in Verbindung stehenden Lagerung oder
+  - 3. in in Betrieb befindlichen Bergebeseitigungseinrichtungen, einschließlich Bergeteichen oder Absetzbecken.
+(3) Zur Umsetzung der Richtlinie 96/82/EG und der „Helsinki-Konvention“ sowie in Umsetzung von Änderungen dieser Richtlinie oder dieser Konvention hat der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung entsprechend dem Stand der Technik (§ 109 Abs. 3) nähere Bestimmungen über
 - 1. die Pflichten des Betriebsinhabers nach einem schweren Unfall (§ 84c Abs. 3 der Gewerbeordnung 1994),
 - 2. das Sicherheitskonzept (§ 84c Abs. 4 der Gewerbeordnung 1994),
 - 3. den Sicherheitsbericht (§ 84c Abs. 5 der Gewerbeordnung 1994),
