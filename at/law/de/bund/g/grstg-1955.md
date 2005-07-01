@@ -73,11 +73,11 @@ Botschaften, Gesandtschaften oder Konsulaten dieses Staates benutzt wird, unter 
 - 2. bei Vorliegen von Wohnungseigentum nach dem Wohnungseigentumsgesetz BGBl. Nr. 417/1975 i.g.F., hinsichtlich jenes Teiles des Steuergegenstandes, für den das Recht auf ausschließliche Nutzung und alleinige Verfügung eingeräumt wurde und sämtliche Befreiungsvoraussetzungen erfüllt sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12048892","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
+<!-- {"label":"§ 3","id":"NOR40060601","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-§3. Steuerpflicht bei Benutzung zu Wohnzwecken.
+**§3. Steuerpflicht bei Benutzung zu Wohnzwecken.**
 (1) Grundbesitz, der Wohnzwecken dient, ist nicht als für einen der nach §2 begünstigten Zwecke benutzt anzusehen; dies gilt auch für die zugehörigen Hofräume und Hausgärten. Den begünstigten Zwecken dient jedoch der unter Z1 bis 6 nachstehend bezeichnete Grundbesitz. Demnach ist unter den weiteren Voraussetzungen des §2 keine Grundsteuer zu entrichten für:
-- 1. Die Kasernen und Lagerunterkünfte des Bundesheeres, der Polizei, der Gendarmerie, der Zollwache und der Justizwache einschließlich der Wohnungen, die den kasernenbenutzungspflichtigen Personen zugewiesen sind (Kasernenwohnungen);
+- 1. Die Kasernen und Lagerunterkünfte des Bundesheeres, der Bundespolizei, der Zollwache und der Justizwache einschließlich der Wohnungen, die den kasernenbenutzungspflichtigen Personen zugewiesen sind (Kasernenwohnungen);
 - 2. die Wohnräume in den Heimen der Österreichischen Gesellschaft vom Roten Kreuz und der ihr angeschlossenen Verbände, die für die Aufnahme erholungsbedürftiger oder hilfsbedürftiger Personen bestimmt sind;
   - 3. a) die Wohnräume der hilfsbedürftigen Personen in den Gebäuden, für die wegen Benutzung für mildtätige Zwecke keine Grundsteuer zu entrichten ist,
   - b) die Wohnräume jenes Grundbesitzes, der gemäß §2 Z5 lit.d benutzt wird;

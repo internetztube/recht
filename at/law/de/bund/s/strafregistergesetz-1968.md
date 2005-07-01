@@ -109,11 +109,11 @@ Sonstige Mitteilungen
 (3) Wird einem Antrag gemäß Abs. 1 ganz oder teilweise Folge gegeben, so ist das Strafregister zu berichtigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12027821","since":"1968-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40060662","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Strafregisterauskünfte
 § 9. (1) Von den in anderen Bundesgesetzen und in zwischenstaatlichen Vereinbarungen vorgesehenen Fällen abgesehen, hat die Bundespolizeidirektion Wien über Verlangen kostenfrei aus dem Strafregister Auskunft zu erteilen:
-- 1. allen inländischen Behörden, den Dienststellen der Bundesgendarmerie sowie hinsichtlich der Angehörigen des Bundesheeres auch den militärischen Kommanden,
+- 1. allen inländischen Behörden, den Dienststellen der Bundespolizei sowie hinsichtlich der Angehörigen des Bundesheeres auch den militärischen Kommanden,
 - 2. allen ausländischen Behörden, sofern Gegenseitigkeit besteht.
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
 
