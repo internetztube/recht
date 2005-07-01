@@ -90,9 +90,9 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 6a. Wer ein Arzneimittel, das nicht Suchtmittel im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, ist, entgegen § 2a verschreibt, damit das Arzneimittel zum Zweck des Dopings verwendet wird, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40027758","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 6b","id":"NOR40060610","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-§ 6b. Die Bundesgendarmerie, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitsorgane dieser Behörden, haben bei der Vollziehung des § 6 Abs. 1 Z 2 als Organe der Bezirksverwaltungsbehörde durch
+§ 6b. Die Bundespolizei, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitsorgane dieser Behörden, haben bei der Vollziehung des § 6 Abs. 1 Z 2 als Organe der Bezirksverwaltungsbehörde durch
 - 1. Überwachung der Einhaltung dieser Bestimmung und
 - 2. Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 mitzuwirken.
