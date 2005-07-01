@@ -300,15 +300,16 @@ III. Abschnitt:
 - 2. die Umsetzung von nationalen, gemeinschaftsrechtlichen oder internationalen Klimaschutzzielen durch Maßnahmen im Ausland gemäß § 24 Z 6 lit. b.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40043862","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40065350","since":"2005-07-01","amended_by":"BGBl. I Nr. 57/2005"} -->
 
 **Förderungsgegenstand**
 § 24. Es können gefördert werden
 - 1. Investitionen sowie betriebliche Mobilitäts- und Verkehrsmaßnahmen zur Vermeidung oder Verringerung der Umweltbelastungen durch klimarelevante Schadstoffe, insbesondere durch Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase;
 - 2. unbeschadet Z 1 Investitionen
-  - a) zur Vermeidung oder Verringerung der Umweltbelastungen durch Luftverunreinigungen, soweit Anlagen verbessert oder ersetzt werden;
-  - b) zur Vermeidung oder Verringerung der Umweltbelastungen durch Lärm, soweit Anlagen verbessert oder ersetzt werden;
-  - c) zur Verringerung der Umweltbelastungen durch Behandlung oder Lagerung von gefährlichen Abfällen;
+  - a) zur Vermeidung oder Verringerung der Luftbelastungen durch Staubemissionen, soweit Anlagen, Arbeits- und Zugmaschinen im Sinne des Kraftfahrgesetzes 1967 (KFG 1967), BGBl. Nr. 267/1967, in der jeweils geltenden Fassung, sowie Baumaschinen und Baustellengeräte mit Selbstzündungsmotoren im Sinne der Verordnung über Maßnahmen zur Bekämpfung der Emissionen von gasförmigen Schadstoffen und luftverunreinigenden Partikeln aus Verbrennungsmotoren für mobile Maschinen und Geräte (MOT-V), BGBl. II Nr. 136/2005 in der jeweils geltenden Fassung, verbessert oder ersetzt werden;
+  - b) zur Vermeidung oder Verringerung der Umweltbelastungen durch sonstige Luftverunreinigungen, soweit Anlagen verbessert oder ersetzt werden;
+  - c) zur Vermeidung oder Verringerung der Umweltbelastungen durch Lärm, soweit Anlagen verbessert oder ersetzt werden;
+  - d) zur Verringerung der Umweltbelastungen durch Behandlung oder Lagerung von gefährlichen Abfällen.
 - 3. Investitionen bei Anlagen, die durch den Einsatz fortschrittlichster Technologien (Stand der Wissenschaft) besonders geeignet erscheinen, die Umweltbelastungen in Form von Luftverunreinigungen, Lärm, ausgenommen Verkehrslärm, oder Abfällen zu verringern (Pilotanlagen);
 - 4. Investitionen für Sofortmaßnahmen, die dringend erforderlich sind, um durch Luftverunreinigungen oder gefährliche Abfälle verursachte Gefahren für das Leben oder die Gesundheit von Menschen abzuwehren, soweit diese Maßnahmen nicht zeitgerecht dem diese Gefahren Verursachenden aufgetragen oder von diesem unter anderem aus wirtschaftlichen Gründen nicht zeitgerecht durchgeführt werden können;
 - 5. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Studien, Gutachten, generelle Projekte und Detailprojekte, die im Zusammenhang mit den in Z 1 bis 3 genannten Maßnahmen notwendig sind, einschließlich der hiefür erforderlichen Vorleistungen und Versuche;
