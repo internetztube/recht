@@ -99,9 +99,9 @@ Dauer und Ablauf des Ausbildungsdienstes
 (5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40048347","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 9a","id":"NOR40066788","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-Ausbildung beim Rechtsanwalt
+**Ausbildung beim Rechtsanwalt**
 § 9a. (1) Der Ausschuß der Rechtsanwaltskammer hat eine Liste der Rechtsanwälte zu führen, die bereit sind, einen Richteramtsanwärter in ihre Kanzlei aufzunehmen, und Gewähr für eine ordnungsgemäße Ausbildung des Richteramtsanwärters bieten. Der Ausschuß der Rechtsanwaltskammer hat dem örtlich zuständigen Präsidenten des Oberlandesgerichtes im Jänner jedes Jahres eine Ausfertigung dieser Liste zu übermitteln. Änderungen in dieser Liste sind vom Ausschuß der Rechtsanwaltskammer unverzüglich dem Präsidenten des Oberlandesgerichtes mitzuteilen.
 (2) Die Zuteilung zum Rechtsanwalt obliegt dem Präsidenten des Oberlandesgerichtes; sie ist nur innerhalb des Oberlandesgerichtssprengels zulässig, für den der Richteramtsanwärter ernannt ist. Zwischen Rechtsanwalt und Richteramtsanwärter darf kein Angehörigkeitsverhältnis im Sinne des § 34 bestehen.
 (3) Die Ausbildung beim Rechtsanwalt darf frühestens nach dem zweiten Jahr des Ausbildungsdienstes beginnen. Die Zuteilung ist so vorzunehmen, daß in diesen Ausbildungsabschnitt nicht die Zeit des Prüfungsurlaubes und der Ablegung der Richteramtsprüfung fällt.
@@ -109,7 +109,7 @@ Ausbildung beim Rechtsanwalt
 (5) Während der Zuteilung bleibt das öffentlich-rechtliche Dienstverhältnis des Richteramtsanwärters zum Bund aufrecht; zwischen Richteramtsanwärter und Rechtsanwalt wird kein Dienstverhältnis begründet. Der Rechtsanwalt haftet für den Richteramtsanwärter als seinen Erfüllungsgehilfen nach den Bestimmungen des bürgerlichen Rechts. Das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965, findet sinngemäß Anwendung. Das Amtshaftungsgesetz, BGBl. Nr. 20/1949, und das Organhaftpflichtgesetz, BGBl. Nr. 181/1967, sind nicht anzuwenden.
 (6) Während der Zuteilung hat der Richteramtsanwärter die Vertretungsbefugnis eines substitutionsberechtigten Rechtsanwaltsanwärters (§ 15 Abs. 2 der Rechtsanwaltsordnung, RGBl. Nr. 96/1868). Der Ausschuß der Rechtsanwaltskammer hat dem Richteramtsanwärter eine Urkunde auszustellen, wonach dieser für die Dauer der Zuteilung gemäß § 15 Abs. 2 der Rechtsanwaltsordnung vertretungsbefugt ist (große Legitimationsurkunde).
 (7) Der Rechtsanwalt ist verpflichtet, den Richteramtsanwärter im Rahmen seiner Haftpflichtversicherung (§ 21a der Rechtsanwaltsordnung) mitzuversichern.
-(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 67) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Bei Richteramtsanwärtern mit Herabsetzung der Auslastung nach § 76a oder mit Teilauslastung nach den §§ 15h und 15i des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221, oder den §§ 8 oder 8a des Väter-Karenzgesetzes - VKG, BGBl. Nr. 651/1989, ist von den gemäß § 76d Abs. 1 halbierten Ansätzen auszugehen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
+(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 67) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Bei Richteramtsanwärtern mit Herabsetzung der Auslastung nach § 76a oder mit Teilauslastung nach dem Mutterschutzgesetz (MSchG), BGBl. Nr. 221/1979, oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, ist von den gemäß § 76d Abs. 1 halbierten Ansätzen auszugehen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
 (9) Der Richteramtsanwärter hat die Anordnungen des Rechtsanwaltes, die ihm im Rahmen der Ausbildung erteilt werden, zu befolgen, es sei denn, die Befolgung würde gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen. Ein pflichtwidriges Verhalten des Richteramtsanwärters ist vom Rechtsanwalt dem Präsidenten des Oberlandesgerichtes anzuzeigen. Der 2. Teil dieses Bundesgesetzes ist auf den Richteramtsanwärter auch für die Zeit seiner Ausbildung beim Rechtsanwalt anzuwenden.
 (10) Für die Zuteilung zum Rechtsanwalt sind die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, über die Dienstzuteilung anzuwenden, wobei die Kanzlei des Rechtsanwaltes als Dienststelle des Bundes gilt. Reisen, die der Richteramtsanwärter während der Zuteilung zum Rechtsanwalt zum Zweck der Teilnahme an Kursen, Übungen, Seminaren, Exkursionen und anderen derartigen im Rahmen des Ausbildungsdienstes festgesetzten Veranstaltungen unternimmt, gelten nach Maßgabe der Reisegebührenvorschrift 1955 als Dienstreisen. Für Reisen, die der Richteramtsanwärter im Rahmen seiner Verwendung beim Rechtsanwalt unternimmt, hat er ausschließlich gegenüber dem Rechtsanwalt einen zivilrechtlichen Anspruch auf Ersatz des Mehraufwandes, wobei sich Umfang und Höhe dieses Anspruches nach der Reisegebührenvorschrift 1955 richten. Soweit Fahrausweise vom Rechtsanwalt zur Verfügung gestellt werden, entfällt der Anspruch auf Reisekostenvergütung. Der Richteramtsanwärter hat Fahrpreisermäßigungen für öffentliche Verkehrsmittel in Anspruch zu nehmen, sofern für allfällige Kosten von Berechtigungsausweisen oder für allfällige, von der einzelnen Reise unabhängige Vorauszahlungen der Rechtsanwalt aufkommt.
 (11) Auf Ersuchen des Rechtsanwaltes oder des Richteramtsanwärters ist die Ausbildung des Richteramtsanwärters beim Rechtsanwalt vorzeitig zu beenden. Der Präsident des Oberlandesgerichtes hat in diesem Fall die Zuteilung unverzüglich aufzuheben und hievon den Ausschuß der Rechtsanwaltskammer zu verständigen.
@@ -899,7 +899,7 @@ Wien ............................................ 948,5 Euro,
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40048390","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 72","id":"NOR40066789","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Urlaubsausmaß
 § 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -917,7 +917,7 @@ Urlaubsausmaß
 - 4. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
 fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht worden ist - in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
 (6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
-(7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden.
+(7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 4 oder 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
 
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40048391","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1086,20 +1086,20 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (4) § 76a Abs. 4 ist anzuwenden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40031351","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 76c","id":"NOR40066790","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 § 76c. (1) Der Richter hat den Wegfall einer der Voraussetzungen für die Herabsetzung der Auslastung nach den §§ 76a oder 76b innerhalb von zwei Wochen zu melden.
 (2) Ist der Dienstbehörde der Wegfall einer der für die Herabsetzung der Auslastung maßgebenden Voraussetzungen zur Kenntnis gelangt, hat sie die Beendigung der Herabsetzung der Auslastung mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
-(3) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung der Herabsetzung der Auslastung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen. Die Dienstbehörde hat die vorzeitige Beendigung der Herabsetzung der Auslastung zu verfügen, wenn der Richter eine Teilauslastung nach den §§ 15h und 15i MSchG oder den §§ 8 oder 8a VKG in Anspruch nimmt.
+(3) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung der Herabsetzung der Auslastung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen. Die Dienstbehörde hat die vorzeitige Beendigung der Herabsetzung der Auslastung zu verfügen, wenn der Richter eine Teilauslastung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 (4) Zeiten, um die sich dadurch ein ursprünglich vorgesehener Zeitraum der Herabsetzung der Auslastung nach § 76b verkürzt, bleiben für eine neuerliche Herabsetzung der Auslastung gewahrt.
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40048395","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 76d","id":"NOR40066791","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 75e, 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
-- 2. er eine Teilauslastung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG in Anspruch nimmt.
+- 2. er eine Teilauslastung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
 (2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 halbierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 ist kein Pensionsbeitrag zu leisten.
 (3) § 15a des Gehaltsgesetzes 1956 und § 59 Abs. 2 des Pensionsgesetzes 1965 sind mit der Maßgabe anzuwenden, daß
