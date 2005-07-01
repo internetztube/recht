@@ -105,21 +105,21 @@ Bundesminister/in für Gesundheit und Frauen hat Bedienstete des Bundes mit dies
 (5) Wenn sich die Entscheidung des Senates in einem von der Anwältin oder Regionalanwältin vorgelegten Fall nicht mit deren Auffassung deckt, so findet § 12 Abs. 5 Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40052970","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40066901","since":"2005-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung,**
 **des Alters oder der sexuellen Orientierung in der Arbeitswelt**
-§ 5. (1) Der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne von Teil I, 2. Abschnitt GlBG diskriminiert fühlen. Er/sie ist in Ausübung dieser Tätigkeit selbständig und unabhängig.
+§ 5. (1) Der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne von Teil II GlBG diskriminiert fühlen. Er/sie ist in Ausübung dieser Tätigkeit selbständig und unabhängig.
 (2) Der/die Anwalt/Anwältin kann, falls erforderlich, auf Grund einer behaupteten Verletzung des Gleichbehandlungsgebotes den/die Arbeitgeber/in oder die betroffene Organisation zur Abgabe einer schriftlichen Stellungnahme auffordern. Er/sie kann auch weitere Auskünfte vom/von der Arbeitgeber/in oder der Organisation, vom Betriebsrat oder von den Beschäftigten des betroffenen Betriebes einholen. Diese sind verpflichtet, dem/der Anwalt/Anwältin die für die Durchführung seiner/ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 (3) Wenn der/die Anwalt/Anwältin die Nichteinhaltung des Gleichbehandlungsgebotes vermutet und dem Senat die behaupteten Umstände glaubhaft macht, hat der Senat von Amts wegen ein Verfahren gemäß § 11 oder § 12 einzuleiten. Der Senat hat sich mit einem vom/von der Anwalt/Anwältin vorgelegten Fall in seiner nächsten Sitzung, jedoch bis spätestens innerhalb eines Monats, zu befassen.
 (4) Der Senat kann den/die Anwalt/Anwältin/n mit der Durchführung der Ermittlungstätigkeit beauftragen. Der/die Anwalt/Anwältin kann im Auftrag des Senates die betrieblichen Räume betreten und in die Unterlagen der Betriebe Einsicht nehmen. Auf Verlangen sind ihm/ihr Abschriften oder Ablichtungen dieser Unterlagen oder Auszüge davon zur Verfügung zu stellen. Der/die Anwalt/Anwältin hat bei seiner/ihrer Ermittlungstätigkeit den Betriebsrat zur Mitwirkung heranzuziehen. Vor Besichtigung eines Betriebes ist der/die Arbeitgeber/in so rechtzeitig zu verständigen, dass diese/r oder eine von ihm/ihr namhaft genannte Person an der Besichtigung teilnehmen kann.
 (5) Wenn sich die Entscheidung des Senates in einem vom/von der Anwalt/Anwältin oder Regionalvertreter/in vorgelegten Fall nicht mit deren Auffassung deckt, so findet § 12 Abs. 5 Anwendung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40052971","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40066902","since":"2005-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen**
-§ 6. (1) Der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne von Teil II, 1. Abschnitt GlBG diskriminiert fühlen. Er/sie ist in Ausübung dieser Tätigkeit selbständig und unabhängig.
+§ 6. (1) Der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne von Teil III, 1. Abschnitt GlBG diskriminiert fühlen. Er/sie ist in Ausübung dieser Tätigkeit selbständig und unabhängig.
 (2) Der/die Anwalt/Anwältin kann, falls erforderlich, auf Grund einer behaupteten Verletzung des Gleichbehandlungsgebotes Auskünfte einholen. Die Auskunftspersonen sind verpflichtet, dem/der Anwalt/Anwältin die für die Durchführung seiner/ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 (3) Wenn der/die Anwalt/Anwältin die Nichteinhaltung des Gleichbehandlungsgebotes vermutet und dem Senat die behaupteten Umstände glaubhaft macht, hat der Senat von Amts wegen ein Verfahren gemäß § 11 oder 12 einzuleiten. Der Senat hat sich mit einem vom/von der Anwalt/Anwältin vorgelegten Fall in seiner nächsten Sitzung, jedoch bis spätestens innerhalb eines Monats, zu befassen.
 (4) Der Senat kann den/die Anwalt/Anwältin mit der Durchführung der Ermittlungstätigkeit beauftragen.
@@ -150,10 +150,10 @@ Bundesminister/in für Gesundheit und Frauen hat Bedienstete des Bundes mit dies
 § 9. Die Geschäftsordnung der Senate und ihrer Ausschüsse ist durch Verordnung des/der Bundesministers/Bundesministerin für Gesundheit und Frauen näher zu regeln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40052975","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40066904","since":"2005-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Rechtsstellung der Mitglieder (Ersatzmitglieder) der Kommission**
-§ 10. (1) Die Mitglieder (Ersatzmitglieder) der Kommission mit Ausnahme der/des mit dem Vorsitz betrauten Bediensteten des Bundes und seiner/seines Stellvertreterin/Stellvertreters haben ihre Tätigkeit ehrenamtlich auszuüben. Sie haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten; gleiches gilt für die Vertreter/innen der Kollektivvertragsparteien und für die sonstigen Fachleute (§§ 11 Abs. 2 und 14 Abs. 4) mit Ausnahme jener Fachleute, die schriftliche Fachgutachten im Auftrag der Kommission erstellen.
+§ 10. (1) Die Mitglieder (Ersatzmitglieder) der Kommission mit Ausnahme der/des mit dem Vorsitz betrauten Bediensteten des Bundes und seiner/seines Stellvertreterin/Stellvertreters haben ihre Tätigkeit ehrenamtlich auszuüben. Sie haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten; gleiches gilt für die Vertreter/innen der Kollektivvertragsparteien und für die sonstigen Fachleute (§§ 11 Abs. 2 und 14 Abs. 4) mit Ausnahme jener Fachleute, die schriftliche Fachgutachten im Auftrag der Kommission erstellen. Die Höhe des Kostenersatzes bestimmt sich nach den für Zeugen/Zeuginnen geltenden Bestimmungen des Gebührenanspruchgesetzes 1975. Die Geltendmachung des Kostenersatzes ist von Gebühren und Bundesverwaltungsabgaben befreit.
 (1a) (Verfassungsbestimmung) Die/der Vorsitzende und seine/sein Stellvertreter/in sind in Ausübung ihrer Tätigkeit selbstständig und unabhängig. Der/dem Vorsitzenden und deren/dessen Stellvertreter/in stehen unter Fortzahlung ihrer/seiner Dienstbezüge die zur Erfüllung ihrer/seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der/dem Dienstvorgesetzten mitzuteilen.
 (1b) (Verfassungsbestimmung) Die Leiter/innen der Dienststellen dürfen der/den Vorsitzenden und ihre/seinen Stellvertreter/in in der Ausübung ihrer/seiner Tätigkeit nicht beschränken und sie/ihn aus diesem Grund auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in der dienstlichen Laufbahn kein Nachteil erwachsen. Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleitung der/dem Vorsitzenden und ihrer/seinem Stellvertreter/in die Teilnahme an Fortbildungsveranstaltungen auf den Gebieten des Gleichbehandlungsrechts zu ermöglichen.
 (2) Die Arbeitgeber/innen und alle Beschäftigten der betroffenen Betriebe sind verpflichtet, der Kommission und den Ausschüssen (§ 15) die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
@@ -210,10 +210,10 @@ der Kommission auf Verlangen einen schriftlichen Bericht zu erstatten. Wird ein 
 (3) Für die Geschäftsführung dieser Ausschüsse gilt § 14 Abs. 1 bis 5 sinngemäß.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40052981","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40066905","since":"2005-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Anwendung des AVG**
-§ 16. Auf das Verfahren vor den Senaten der Gleichbehandlungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32 und 33 sowie - nach Maßgabe der §§ 20 Abs. 12 und 30 Abs. 3 des Gleichbehandlungsgesetzes - §§ 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 3 und 4 sowie 53 AVG, wobei die Kosten von Amts wegen zu tragen sind.
+§ 16. Auf das Verfahren vor den Senaten der Gleichbehandlungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32 und 33 sowie – nach Maßgabe der §§ 12 Abs. 12, 26 Abs. 12 und 35 Abs. 3 des Gleichbehandlungsgesetzes – §§ 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 2 bis 4, 53 sowie 53b AVG, wobei die Kosten von Amts wegen zu tragen sind.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40052982","since":"2004-06-24","amended_by":"BGBl. I Nr. 66/2004"} -->
