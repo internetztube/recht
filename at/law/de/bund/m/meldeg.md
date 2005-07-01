@@ -28,9 +28,9 @@ language_status: "official"
 (9) Obdachlos ist, wer nirgends Unterkunft genommen hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40046251","since":"2004-01-01","amended_by":"BGBl. I Nr. 101/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40060605","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Meldepflicht und Ausnahmen von der Meldepflicht
+**Meldepflicht und Ausnahmen von der Meldepflicht**
 § 2. (1) Wer in einer Wohnung oder in einem Beherbergungsbetrieb Unterkunft nimmt oder eine solche Unterkunft aufgibt, ist zu melden.
 (2) Nicht zu melden sind
 - 1. Menschen, denen in einer Wohnung nicht länger als drei Tage Unterkunft gewährt wird;
@@ -42,7 +42,7 @@ Meldepflicht und Ausnahmen von der Meldepflicht
 - 1. denen in einer Wohnung nicht länger als zwei Monate unentgeltlich Unterkunft gewährt wird;
 - 2. die als Pfleglinge in einer Krankenanstalt aufgenommen sind;
 - 3. die als Minderjährige in Kinder-, Schüler-, Studenten-, Jugend- oder Sportheimen untergebracht sind;
-- 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Bundesgendarmerie, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
+- 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40050274","since":"2005-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
