@@ -35,7 +35,7 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
 (3) Nach Maßgabe dieses Bundesgesetzes ist Entschädigung jedenfalls für Schäden zu leisten, die durch im jeweils ausgestellten Mutter-Kind-Paß genannte Impfungen verursacht worden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40020000","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40065042","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
 
 § 2. (1) Als Entschädigung sind zu leisten:
 - a) Übernahme der Kosten für die Behandlung zur Besserung oder Heilung des Impfschadens:
@@ -46,7 +46,7 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
   - 5. die mit der Behandlung verbundenen unvermeidlichen Reise- und Transportkosten, erforderlichenfalls auch für eine Begleitperson;
 - b) Übernahme der Kosten für Maßnahmen zur Rehabilitation unter sinngemäßer Anwendung der lit. a Z 1 bis 5;
 - c) wiederkehrende Geldleistungen im gleichen Ausmaß wie die entsprechenden Geldleistungen nach dem Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964 in der geltenden Fassung:
-  - 1. Beschädigtenrente gemäß §§ 21 und 23 bis 25 HVG;
+  - 1. Beschädigtenrente gemäß §§ 21 und 23 bis 25 HVG. Kann auf Grund des Alters, in dem die Schädigung erlitten wurde, keine Ausbildung gemäß § 24 Abs. 8 HVG festgestellt werden, ist die Bemessungsgrundlage entsprechend der Einstufung in den gehobenen Dienst (Entlohnungsschema I, Entlohnungsgruppe b samt Verwaltungsdienstzulage) und für Zeiträume nach dem 1. Jänner 1999 nach dem Entlohnungsschema v (Entlohnungsgruppe v2, Bewertungsgruppe v2/1) nach dem Vertragsbedienstetengesetz 1948-VBG zu errechnen;
   - 2. Pflegezulage gemäß § 27 HVG;
 - d) im Falle des Todes des Impfgeschädigten infolge des Impfschadens Hinterbliebenenversorgung im gleichen Ausmaß wie die entsprechenden Leistungen nach dem Heeresversorgungsgesetz:
   - 1. Sterbegeld gemäß § 30 HVG;
@@ -67,23 +67,13 @@ zu leisten.
 (4) Eine Entschädigung nach Abs. 2 oder 3 steht einer Entschädigung für später hervorkommende Dauerfolgen nicht entgegen und ist auf eine solche nicht anzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40035662","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40065043","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
 
 § 3. (1) (Verfassungsbestimmung) Die Angelegenheiten dieses Bundesgesetzes sind unmittelbar von Bundesbehörden zu versehen.
 (2) Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet in erster Instanz das Bundesamt für Soziales und Behindertenwesen, in zweiter und letzter Instanz die Bundesberufungskommission.
-(3) Soweit dieses Bundesgesetz nichts anderes bestimmt, sind die §§ 54 bis 60, 65 bis 67, 69 bis 72, 82 Abs. 1, 2, 4 und 5, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 87a Abs. 1 bis 3, 88 Abs. 3, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden.
+(3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69 bis 72, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 87a Abs. 1 bis 3, 88 Abs. 3, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden.
 (4) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes durch Verordnung für verbindlich zu erklären. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden. § 46b HVG ist sinngemäß anzuwenden. Die jährliche Anpassung ist auch hinsichtlich des im § 2a Abs. 2 genannten Betrages vorzunehmen.
-(5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung oder eine Ausgleichszulage nach den sozialversicherungsrechtlichen Bestimmungen ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12131780","since":"1973-08-01"} -->
-
-§ 4. Der Anspruch auf Entschädigung für einen Impfschaden ist binnen drei Jahren von dem Zeitpunkt an, in welchem der Schaden dem Geschädigten bekannt wurde, geltend zu machen. Ist dem Geschädigten der Schaden nicht bekanntgeworden, so erlischt der Anspruch auf Entschädigung 30 Jahre nach der Vornahme der die Schädigung verursachenden Impfung.
-
-## § 4a
-<!-- {"label":"§ 4a","id":"NOR12131781","since":"1980-01-01"} -->
-
-§ 4a. Auf einen Impfschaden gemäß § 1a ist § 4 nicht anzuwenden. Der Anspruch auf Entschädigung für einen solchen Impfschaden ist spätestens bis 31. Dezember 1982 geltend zu machen; die Entschädigungsleistungen (§ 2) fallen mit dem Monat an, in dem die Voraussetzungen für die Zuerkennung erfüllt sind, frühestens jedoch mit 1. Jänner 1980.
+(5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12131782","since":"1973-08-01"} -->
@@ -128,6 +118,17 @@ zu leisten.
 <!-- {"label":"§ 8d","id":"NOR40020005","since":"2001-12-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 § 8d. Versorgungsberechtigten, die im Dezember 2001 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Dezember 2001 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 2001 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 500 S (36,34 Euro) und für die übrigen Versorgungsberechtigten 350 S (25,44 Euro). Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten bei der Bemessung einkommensabhängiger Leistungen nach diesem Bundesgesetz und den übrigen Versorgungsgesetzen nicht als Einkommen.
+
+## § 8e
+<!-- {"label":"§ 8e","id":"NOR40065044","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+
+§ 8e. Gemäß §§ 4 oder 4a abgelehnte Entschädigungsanträge sowie Verfahren, in denen in Hinblick auf diese Bestimmungen eine Antragszurückziehung erfolgte, sind von Amts wegen für den Zeitraum ab dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 wieder aufzunehmen. Bringen die durch den Entfall der §§ 4 und 4a begünstigten Personen bis zum 30. Juni 2006 einen Antrag auf Zuerkennung von Leistungen nach diesem Bundesgesetz ein, sind diese bei Vorliegen der Voraussetzungen frühestens ab dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 zu erbringen.
+
+## § 8f
+<!-- {"label":"§ 8f","id":"NOR40065045","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+
+§ 8f. (1) § 2 Abs. 1 lit. c Z 1 zweiter Satz ist auch auf jene Impfgeschädigte anzuwenden, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 48/2005 das 30. Lebensjahr schon vollendet haben.
+(2) Wenn auf Grund der Bestimmung des § 2 Abs. 1 lit. c Z 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 die für die Zeit vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 zuerkannte und unter Berücksichtigung der jährlichen fiktiven Anpassungen erhöhte Leistung ab dem In-Kraft-Treten dieses Bundesgesetzes zu mindern wäre, ist der Unterschiedsbetrag als Ausgleich zu belassen. Dieser Ausgleich ist bei künftigen Erhöhungen der Leistung gemäß § 2 Abs. 1 lit. c Z 1 zweiter Satz entsprechend zu mindern. Tritt eine Änderung in der Sach- oder Rechtslage ein, die die Minderung oder Einstellung jener Leistung, an deren Stelle der Ausgleich gewährt wurde, zur Folge hätte, ist der Ausgleich entsprechend zu mindern oder einzustellen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40065046","since":"2005-06-10","amended_by":"BGBl. I Nr. 48/2005"} -->
