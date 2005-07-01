@@ -65,7 +65,7 @@ Artikel XVII
 Die Bestimmungen der Artikel I bis XVI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 291/1979 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40065259","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12072840","since":"1981-02-07","amended_by":"BGBl. Nr. 37/1981"} -->
 
 Anlage 1
 ------------
@@ -252,7 +252,7 @@ Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40065261","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR12072841","since":"1981-02-07","amended_by":"BGBl. Nr. 37/1981"} -->
 
 Anlage 4
 ------------
@@ -366,7 +366,7 @@ Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40065262","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR12072842","since":"1981-02-07","amended_by":"BGBl. Nr. 37/1981"} -->
 
 Anlage 5
 ------------
@@ -456,7 +456,7 @@ Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40065263","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR12072409","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
 
 Anlage 6
 ------------
@@ -555,7 +555,7 @@ Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40065264","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR12072410","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
 
 Anlage 8
 ------------
@@ -862,109 +862,6 @@ Klebens ! ! Schweißens
 Kenntnis der Pflege ! - ! -
 von Leder und ! !
 Werkstoffen ! !
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
-Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
-Verhältniszahlen
-(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
-
-## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40065266","since":"2005-04-01"} -->
-
-Anlage 12
--------------
-Ausbildungsvorschriften
-für den Lehrberuf Streich- und Saiteninstrumentenerzeuger
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instand-! Handhaben und Instandhalten der zu
-halten der zu verwen- ! verwendenden Werkzeuge, Maschinen, Geräte,
-denden Werkzeuge, Ge- ! Vorrichtungen, Einrichtungen und
-räte, Vorrichtungen, ! Arbeitsbehelfe
-Einrichtungen und !
-Arbeitsbehelfe !
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Be- und Verarbeitungsmöglichkeiten
---------------------------------------------------------------------
-Grundkenntnisse der ! Grundkenntnisse der ! -
-Lagerung der Werk- ! Lagerung der Werk- !
-und Hilfsstoffe ! und Hilfsstoffe !
---------------------------------------------------------------------
-Kenntnis der Auswahl ! Kenntnis der Auswahl ! -
-der Werk- und ! der Werk- und !
-Hilfsstoffe ! Hilfsstoffe !
-----------------------!----------------------!----------------------
-- ! - ! Auswählen der Werk-
-! ! und Hilfsstoffe
-----------------------!----------------------!----------------------
-Messen ! Messen ! Messen
-----------------------!----------------------!----------------------
-Anreißen ! Anreißen ! Anreißen
-----------------------!----------------------!----------------------
-Sägen ! Sägen ! Sägen
-----------------------!----------------------!----------------------
-Schneiden ! Schneiden ! -
-----------------------!----------------------!----------------------
-Fügen ! Fügen ! -
-----------------------!----------------------!----------------------
-Hobeln ! Hobeln ! -
-----------------------!----------------------!----------------------
-Raspeln ! - ! -
-----------------------!----------------------!----------------------
-Feilen ! - ! -
-----------------------!----------------------!----------------------
-Bohren ! - ! -
-----------------------!----------------------!----------------------
-Furnieren ! Furnieren ! -
-----------------------!----------------------!----------------------
-Leimen ! - ! -
-----------------------!----------------------!----------------------
-- ! - ! Biegen
-----------------------!----------------------!----------------------
-Aufschneiden von ! Aufschneiden von ! Aufschneiden von
-Stegen ! Stegen ! Stegen
-----------------------!----------------------!----------------------
-- ! Bearbeiten der ! Bearbeiten der
-! Einlagen und Ränder ! Einlagen und Ränder
-----------------------!----------------------!----------------------
-- ! Einsetzen der Bünde ! Einsetzen der Bünde
-! nach gegebener Mensur! nach gegebener Mensur
-----------------------!----------------------!----------------------
-- ! Einsetzen der ! Einsetzen der
-! Mechanik ! Mechanik
-----------------------!----------------------!----------------------
-Abziehen ! - ! -
-----------------------!----------------------!----------------------
-Putzen ! - ! -
-----------------------!----------------------!----------------------
-Schleifen ! - ! -
-----------------------!----------------------!----------------------
-- ! Grundieren ! Grundieren
-----------------------!----------------------!----------------------
-- ! Beizen ! Beizen
-----------------------!----------------------!----------------------
-- ! Politieren ! Politieren
-----------------------!----------------------!----------------------
-- ! Lackieren ! Lackieren
-----------------------!----------------------!----------------------
-Saiten aufziehen ! - ! -
-----------------------!----------------------!----------------------
-Stimmen ! - ! -
-----------------------!----------------------!----------------------
-- ! Lesen von ! Lesen von
-! Werkzeichnungen ! Werkzeichnungen
 --------------------------------------------------------------------
 Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
 Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
