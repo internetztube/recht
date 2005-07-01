@@ -154,7 +154,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 (4) Die Pflichtversicherung in der Unfallversicherung beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40060098","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40066238","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ende der Pflichtversicherung**
 § 7. (1) Die Pflichtversicherung in der Krankenversicherung endet:
@@ -162,7 +162,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 - 2. bei den gemäß § 2 Abs. 6 Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
 - 3. bei den gemäß § 4 Z. 1 Pflichtversicherten mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld ausgezahlt wird bzw. in dem die Voraussetzung gemäß § 4 Z. 1 letzter Halbsatz weggefallen ist;
 - 4. bei Eintritt eines Ausnahmegrundes gemäß § 5 mit dem Tag des Eintrittes des Ausnahmegrundes;
-- 5. bei den im § 4 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
+- 5. bei den im § 4 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
 (2) Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
 (3) Die Pflichtversicherung in der Pensionsversicherung endet mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich 15. dieses Monates wegfallen, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Eintritt eines Ausnahmegrundes gemäß § 5.
 (3a) Abweichend von Abs. 3 endet die Pensionsversicherung der im § 6 Abs. 3a genannten Personen mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 4a Z 2 jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 4a Z 4 nach den Bestimmungen des § 107a Abs. 3 richtet.
@@ -676,7 +676,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 (3) Die Beiträge sind entsprechend ihrer zeitlichen Lagerung mit den Aufwertungsfaktoren (§ 108 Abs. 4 ASVG) zum Stichtag der zuerkannten Leistung aufzuwerten. Mit der Erstattung erlöschen alle Ansprüche und Berechtigungen, die auf der Beitragsentrichtung beruhen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40022588","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40066239","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Beitragszuschlag**
 § 34. (1) Wird die Anmeldung zur Pflichtversicherung nicht oder verspätet erstattet, kann der Versicherungsträger den gemäß § 16 meldepflichtigen Personen folgenden Beitragszuschlag vorschreiben:
@@ -685,7 +685,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbesondere die wirtschaftlichen Verhältnisse des Beitragsschuldners und die Art des Meldeverstoßes zu berücksichtigen. Der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen gemäß § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht unterschreiten.
 (2) Werden die Beiträge zur Pflichtversicherung nicht innerhalb von zwei Wochen nach der Fälligkeit eingezahlt, ist der rückständige Betrag einzumahnen. Die Mahnung wird durch Zustellung eines Mahnschreibens (Postauftrages) vollzogen, in dem der Beitragsschuldner unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, den Beitragsrückstand binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen. Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
 (3) Nach erfolgloser Mahnung gemäß Abs. 2 hat der Versicherungsträger einen Beitragszuschlag im Ausmaß von 5 v. H. des eingemahnten Beitrages vorzuschreiben. Der Beitragszuschlag kann bis zum Ausmaß des eingemahnten Beitrages erhöht werden.
-(4) Erfolgt die Bekanntgabe der Einnahmen nach § 20 Abs. 2 Z 2 nicht bis zu der in dieser Bestimmung genannten Frist, kann der Versicherungsträger einen Beitragszuschlag im Ausmaß von 10% des nachzuzahlenden Betrages vorschreiben.
+(4) Erfolgt die Bekanntgabe der Einnahmen nach § 20 Abs. 2 Z 2 nicht bis zu dem in dieser Bestimmung genannten Zeitpunkt, kann der Versicherungsträger einen Beitragszuschlag im Ausmaß von 5% des nachzuzahlenden Betrages vorschreiben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40006053","since":"1979-01-01"} -->
@@ -710,7 +710,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von land- und forstwirtschaftlichen Betrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40006056","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+<!-- {"label":"§ 38","id":"NOR40066240","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Sicherung der Beiträge; Haftung für Beitragsschuldigkeiten**
 § 38. (1) Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
@@ -729,7 +729,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 - 5. der Lebensgefährte;
 - 6. unbeschadet der Z 2 die im § 32 Abs. 2 der Konkursordnung genannten Personen.
 (6) Eine Person ist an einem Betrieb wesentlich beteiligt, wenn sie zu mehr als einem Viertel Anteil am Betriebskapital hat. Bei der Beurteilung des Anteiles am Betriebskapital ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Die §§ 22 bis 24 der Bundesabgabenordnung sind sinngemäß anzuwenden.
-(Anm.: Abs. 7 aufgehoben durch VfGH, BGBl. Nr. 247/1992)
+(7) Stehen Wirtschaftsgüter, die einem Betrieb dienen, nicht im Eigentum des/der Betriebsinhabers/ Betriebsinhaberin, sondern im Eigentum einer der in Abs. 4 Z 2 oder 3 genannten Personen, so haftet der/die Eigentümer/in der Wirtschaftsgüter mit diesen Gütern für die Beiträge, solange er/sie nicht nachweist, dass er/sie die Beitragsschulden nicht kannte bzw. trotz seiner/ihrer Stellung im Betrieb nicht kennen konnte.
 (8) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Handelsgesellschaft, offene Erwerbsgesellschaft, Kommanditgesellschaft, Kommandit-Erwerbsgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 39
@@ -1952,10 +1952,10 @@ Anm. 3: für 2005: 1 869,85 €)
 (4) Als erwerbsunfähig gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Erwerbstätigkeit infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen (Abs. 1), dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz erworben hat.
 
 ## § 124a
-<!-- {"label":"§ 124a","id":"NOR40006171","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+<!-- {"label":"§ 124a","id":"NOR40066241","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Feststellung der Erwerbsunfähigkeit**
-§ 124a. Der Versicherte ist berechtigt, vor Stellung eines Antrages auf die Pension einen Antrag auf Feststellung der Erwerbsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 182 Z 4) zu entscheiden hat.
+§ 124a. Der Versicherte ist berechtigt, vor Stellung eines Antrages auf die Pension einen Antrag auf Feststellung der Erwerbsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 182 Z 5) zu entscheiden hat.
 
 ## § 124b
 <!-- {"label":"§ 124b","id":"NOR40006172","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -2143,7 +2143,7 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40060119","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 140","id":"NOR40066242","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2163,7 +2163,7 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 - i) nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, gewährte Grund- und Elternrenten, ein Drittel der nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, gewährten Beschädigten- und Witwenrenten sowie die Elternrenten einschließlich einer allfälligen Zusatzrente (§§ 23 Abs. 3, 33 Abs. 1 bzw. 44 Abs. 1 und 45 Heeresversorgungsgesetz), ferner eine nach ausländischen Rechtsvorschriften gewährte Rentenleistung, die aus dem Anlaß des Kampfes oder des Einsatzes gegen den Nationalsozialismus gebührt;
 - k) Leistungen auf Grund der Bestimmungen des Teiles I des österreichisch-deutschen Finanz- und Ausgleichsvertrages, BGBl. Nr. 283/1962;
 - l) Leistungen auf Grund der Aufgabe, Übergabe, Verpachtung oder anderweitigen Überlassung eines land(forst)wirtschaftlichen Betriebes, wenn Abs. 7 bzw. Abs. 8 zur Anwendung gelangt;
-(Anm.: lit. m aufgehoben durch BGBl. Nr. 592/1983)
+- m) Versehrtengeld nach § 149g Abs. 3;
 - n) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
 - o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
@@ -2178,8 +2178,14 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (11) Als Einheitswert im Sinne der Abs. 7, 9 und 10 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
 (12) In den Fällen des § 64 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 225,80 €
-Anm. 2: für 2005: 163,25 €)
+Anm.1: gemäß BGBl. II Nr. 531/2004 für 2005: 225,80 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 231,45 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 235,15 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 239,15 €
+Anm. 2: für 2005: 163,25 €
+für 2006:168,15 €
+für 2007: 172,19 €
+für 2008: 176,15 €)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40061213","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
@@ -2343,15 +2349,14 @@ sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdr�
 (2) Eine Krankheit, die ihrer Art nach nicht in der Anlage 1 zum ASVG enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn der Versicherungsträger auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Tätigkeit entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales.
 
 ## § 148f
-<!-- {"label":"§ 148f","id":"NOR40034979","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 148f","id":"NOR40066243","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Bemessungsgrundlage für die Geldleistungen**
 § 148f. (1) Für die gemäß § 3 Abs. 1 Versicherten gilt als Bemessungsgrundlage ein jährlicher Betrag von 15 033,54 € (Anm. 1); dies gilt auch, wenn mehrere gemäß § 3 Abs. 1 versicherte Tätigkeiten vorliegen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag.
-(2) Abweichend von Abs. 1 ist auch die Bemessungsgrundlage nach § 178 Abs. 1 ASVG in Verbindung mit § 181 Abs. 2 Z 2 ASVG zu bilden und mit der Bemessungsgrundlage nach Abs. 1 zu vergleichen. Als Bemessungsgrundlage für die Geldleistungen ist die höhere Bemessungsgrundlage heranzuziehen.
+(2) Abweichend von Abs. 1 ist auch die Bemessungsgrundlage nach § 179 Abs. 1 ASVG zu bilden und mit der Bemessungsgrundlage nach Abs. 1 zu vergleichen. Als Bemessungsgrundlage für die Geldleistungen ist die höhere Bemessungsgrundlage heranzuziehen.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 479/2002 für 2003: 15 274,90 €
-gemäß BGBl. II Nr. 611/2003 für 2004: 15 427,65 €
-gemäß BGBl. II Nr. 531/2004 für 2005: 15 659,06 €)
+Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 15 659,06 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 16 050,54 €)
 
 ## § 148g
 <!-- {"label":"§ 148g","id":"NOR40006206","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2367,7 +2372,7 @@ gemäß BGBl. II Nr. 531/2004 für 2005: 15 659,06 €)
 (2) Sind zwei Jahre nach Eintritt des Versicherungsfalles abgelaufen oder ist innerhalb dieser Frist die Dauerrente (§ 149k) festgestellt worden, so kann die Rente immer nur in Zeiträumen von mindestens einem Jahr nach der letzten Feststellung neu festgestellt werden. Diese Frist gilt nicht, wenn in der Zwischenzeit eine Heilbehandlung abgeschlossen oder eine vorübergehende Verschlimmerung der Folgen des Arbeitsunfalles oder der Berufskrankheit wieder behoben wurde.
 
 ## § 148i
-<!-- {"label":"§ 148i","id":"NOR40066244","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 148i","id":"NOR40066245","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Wegfall von Renten bei Pensionsanfall oder Betriebsaufgabe**
 § 148i. (1) Betriebsrenten, die als Dauerrenten (§ 149e) festgestellt wurden, fallen mit dem Tag des Anfalls einer Pension aus dem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit bzw. Erwerbsunfähigkeit oder mit dem Tag der Aufgabe des Betriebes weg. Im Falle der befristeten Zuerkennung einer Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit bzw. der Erwerbsunfähigkeit, ist der Wegfall der Betriebsrente mit der Dauer des befristeten Pensionsbezuges begrenzt. Fällt der befristete Pensionsbezug wieder weg, lebt die Betriebsrente mit dem auf den Wegfall der Pension folgenden Monatsersten – für die ersten drei Kalendermonate der Bezugsdauer jedenfalls im ursprünglichen Ausmaß – wieder auf. Die Auszahlung ist jedoch frühestens zu dem Zeitpunkt wiederaufzunehmen, in dem die dreimonatige Antragsfrist auf Weitergewährung des befristeten Pensionsbezuges ungenutzt verstrichen ist bzw. kein Anspruch auf Weitergewährung besteht.
@@ -2376,12 +2381,12 @@ gemäß BGBl. II Nr. 531/2004 für 2005: 15 659,06 €)
 (4) Abweichend von Abs. 1 wird unter der Voraussetzung, dass der Pensionsanspruch oder die Betriebsaufgabe kausal durch den Arbeitsunfall oder die Berufskrankheit verursacht worden ist, eine Betriebsrente weiter gewährt, wenn das im Kalendermonat nach dem Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe verbleibende Einkommen mit Ausnahme von Unterhaltsansprüchen den eineinhalbfachen Richtsatz (§ 141 Abs. 1 lit. a) nicht übersteigt. Bei der Einkommensermittlung ist § 140 mit der Maßgabe anzuwenden, dass die über den Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe hinaus gebührende Betriebsrente außer Ansatz zu bleiben hat. Die Betriebsrente fällt auf Antrag mit dem Ende des Kalendermonates weg, in dem der Antrag gestellt wurde, wenn das Einkommen im Kalendermonat vor der Antragstellung den eineinhalbfachen Richtsatz (§ 141 Abs. 1 lit. a) übersteigt, spätestens jedoch mit dem Monatsersten nach Erreichen des Regelpensionsalters.
 
 ## § 148j
-<!-- {"label":"§ 148j","id":"NOR40006209","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 148j","id":"NOR40066246","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Abfindung von Renten**
-§ 148j. (1) Betriebsrenten können mit Zustimmung des Versehrten durch Gewährung eines dem Werte der Rente entsprechenden Kapitals ganz oder teilweise abgefunden werden. Bei einem Ausmaß der Betriebsrente von mehr als 25% der Vollrente (§ 149e Abs. 2 Z 1) ist vor Entscheidung über die Abfindung der zuständige Träger der Sozialhilfe anzuhören.
-(2) Anstelle der gemäß § 148i Abs. 1 oder 2 weggefallenen Betriebsrente gebührt eine Abfindung mit dem der Hälfte des Wertes der Betriebsrente entsprechenden Kapital. In den Fällen des § 148i Abs. 1 zweiter Satz ist die Betriebsrente zum Zeitpunkt des auf die unbefristete Zuerkennung der Pension nächstfolgenden Monatsersten abzufinden, wobei der Ermittlung des Abfindungskapitals das Rentenausmaß zum Zeitpunkt des erstmaligen, sei es auch befristeten Wegfalls bzw. im Falle einer späteren Gesamtrente zum Zeitpunkt der Bildung derselben zugrunde zu legen ist.
-(3) Für die Ermittlung des Abfindungskapitals gilt § 184 Abs. 5 ASVG.
+§ 148j. (1) Betriebsrenten können mit Zustimmung des/der Versehrten durch Gewährung eines der Hälfte des Wertes der Rente entsprechenden Kapitals ganz oder teilweise abgefunden werden. Nach erfolgter Abfindung wird die Betriebsrente im halben Ausmaß bis zum Wegfall nach § 148i Abs. 1 erster Satz weitergewährt. Bei der Beurteilung einer Schwerversehrtheit (§ 149e Abs. 3) ist das Ausmaß der Betriebsrente zum Zeitpunkt der Abfindung zu berücksichtigen. Bei einem Ausmaß der Betriebsrente von mehr als 25% der Vollrente (§ 149e Abs. 2 Z 1) ist vor Entscheidung über die Abfindung der zuständige Träger der Sozialhilfe anzuhören.
+(2) Anstelle der nach § 148i Abs. 1 erster Satz und Abs. 2 weggefallenen Betriebsrenten gebührt – außer bei einer nach einer Abfindung nach Abs. 1 weitergewährten Betriebsrente – eine Abfindung mit dem der Hälfte des Wertes der Betriebsrente entsprechenden Kapital. In den Fällen der unbefristeten Zuerkennung einer vormals befristeten Pension ist die Betriebsrente zum Zeitpunkt des auf die unbefristete Zuerkennung der Pension nächstfolgenden Monatsersten abzufinden, wobei der Ermittlung des Abfindungskapitals das Rentenausmaß zum Zeitpunkt des erstmaligen, sei es auch befristeten Wegfalls bzw. im Falle einer späteren Gesamtrente zum Zeitpunkt der Bildung derselben zu Grunde zu legen ist.
+(3) Das Abfindungskapital ist nach versicherungsmathematischen Grundsätzen zu berechnen. Das Nähere wird durch Verordnung der Bundesministerin für Gesundheit und Frauen geregelt. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates. Wird die laufende Rente über den Stichtag der Rentenabfindung hinaus ausbezahlt, ist der zu viel ausbezahlte Betrag auf das Abfindungskapital anzurechnen.
 (4) Der Anspruch auf Rente besteht trotz der Abfindung gemäß Abs. 1, solange die Folgen des Arbeitsunfalles oder der Berufskrankheit nachträglich eine wesentliche Verschlimmerung (§ 148h Abs. 1 zweiter Satz) erfahren. Die neuzubemessende Rente wird um den Betrag gekürzt, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
 (5) Durch die Abfindung werden Ansprüche auf Heilbehandlung und berufliche Rehabilitation, Ansprüche auf Versorgung mit Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln und die Ansprüche der Hinterbliebenen nicht berührt.
 
@@ -2469,11 +2474,11 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 § 148t. Der Versicherungsträger kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit Versehrten, für die kein Anspruch auf Leistungen aus einer gesetzlichen Krankenversicherung besteht und die die Unfallheilbehandlung nicht in Anspruch genommen haben, an deren Stelle Geldleistungen zu gewähren sind.
 
 ## § 148u
-<!-- {"label":"§ 148u","id":"NOR40006220","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 148u","id":"NOR40066247","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Teilersatz für Ersatzarbeitskräfte**
 § 148u. (1) Für die Dauer einer Arbeitsunfähigkeit infolge eines Arbeitsunfalles oder einer Berufskrankheit hat der Versicherungsträger für einen Teil der für den Einsatz von Ersatzarbeitskräften angefallenen Kosten soweit vorzusorgen, daß damit eine Entlastung des Versehrten und eine damit einhergehende Absicherung des Heilerfolgs bewirkt und eine durch den Arbeitsausfall des Versehrten wirtschaftlich nachteilige Folge für den land(forst)wirtschaftlichen Betrieb verhindert wird. Näheres zum Ausmaß des Teilersatzes hat der Versicherungsträger in der Satzung unter Berücksichtigung der wirtschaftlichen Gegebenheiten für einen Einsatz von Ersatzarbeitskräften zu bestimmen.
-(2) Zur Schaffung der Voraussetzungen für einen Einsatz von Ersatzarbeitskräften kann der Versicherungsträger nach Maßgabe seiner finanziellen Leistungsfähigkeit Einrichtungen, mit denen er eine Vereinbarung über die Bereitstellung entsprechender Ersatzarbeitskräfte geschlossen hat, mit dem Zweck der Aus- und Weiterbildung der Ersatzarbeitskräfte durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
+(2) Zur Schaffung der Voraussetzungen für einen Einsatz von Ersatzarbeitskräften kann der Versicherungsträger nach Maßgabe seiner finanziellen Leistungsfähigkeit Einrichtungen, mit denen er eine Vereinbarung über die Bereitstellung entsprechender Ersatzarbeitskräfte geschlossen hat, mit dem Zweck der Aus- und Weiterbildung der Ersatzarbeitskräfte durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern. Der Versicherungsträger ist darüber hinaus ermächtigt, dem Vertragspartner Personaldaten der Versicherten (Versicherungsnummer, Name und Anschrift) ausschließlich zum Zwecke der Unterstützung der für die Abwicklung der Betriebshilfeeinsätze erforderlichen Administration auf elektronischem Wege zur Verfügung zu stellen.
 
 ## § 148v
 <!-- {"label":"§ 148v","id":"NOR40006221","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2583,20 +2588,20 @@ ihrer Betriebsrente.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Betriebsrente entsprechend anzuwenden.
 
 ## § 149g
-<!-- {"label":"§ 149g","id":"NOR40022092","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 149g","id":"NOR40066248","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Versehrtengeld aus der Unfallversicherung**
-§ 149g. (1) Unter der Voraussetzung, daß nach Ablauf eines Jahres nach Eintritt des Versicherungsfalles noch eine Minderung der Erwerbsfähigkeit von zumindest 30% zu erwarten ist, hat der Versicherungsträger auf Antrag in dem Jahr zwischen Eintritt des Versicherungsfalles und Anfall der Betriebsrente, soweit und solange dieses nötig ist, ein Versehrtengeld in nachstehenden Fällen zu gewähren:
-- 1. An Personen, die einen land(forst)wirtschaftlichen Betrieb auf eigene Rechnung und Gefahr führen, sofern der Eintritt des Versicherungsfalles einen nicht durch die Leistungen der Unfallversicherung (§§ 148u, 148v, 148y) kompensierbaren kausalen Einkommensentfall zur Folge hat, der geeignet ist, die wirtschaftliche Existenz des Versicherten ernsthaft zu gefährden. Als derartige Gefährdung gilt insbesondere der drohende Verlust eines Betriebszweiges, einer(s) betriebswesentlichen Vermarktungsform bzw. Zuerwerbs oder das Vorhandensein notwendiger und unaufschiebbarer, aber nicht kompensierbarer Arbeitsleistungen.
+§ 149g. (1) Unter der Voraussetzung, dass nach Ablauf eines Jahres nach Eintritt des Versicherungsfalles ausschließlich aus diesem Versicherungsfall noch eine Minderung der Erwerbsfähigkeit von zumindest 30% zu erwarten ist, hat der Versicherungsträger im Jahr zwischen Eintritt des Versicherungsfalles und Anfall der Betriebsrente, soweit und solange dieses nötig ist, ein Versehrtengeld in nachstehenden Fällen zu gewähren:
+- 1. An Personen, die einen land(forst)wirtschaftlichen Betrieb auf eigene Rechnung und Gefahr führen, sofern der Eintritt des Versicherungsfalles einen nicht durch die Leistungen der Unfallversicherung (§§ 148u, 148v, 148y) kompensierbaren kausalen Einkommensentfall in einem erheblichen Ausmaß zur Folge hat.
 - 2. An andere Versehrte, wenn und solange dieselben keinen Anspruch auf Arbeitsverdienst oder auf Krankengeld aus der gesetzlichen Krankenversicherung haben oder keine Einkünfte aus der die Versicherung begründenden Tätigkeit.
 (2) In den Fällen des Abs. 1 beträgt das Versehrtengeld 8,87 € (Anm. 1) täglich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag. § 149i ist anzuwenden.
-(3) Anstelle eines Versehrtengeldes nach Abs. 1 wird, unter der alleinigen Voraussetzung einer nach einem Jahr nach Eintritt des Versicherungsfalles zu erwartenden Schwerversehrtheit, ein Versehrtengeld in Form einer Einmalzahlung gewährt. Dieses Versehrtengeld beträgt 40% der Bemessungsgrundlage.
-(4) Auf das Versehrtengeld gemäß Abs. 1 und 3 ist ein noch zur Verfügung stehendes Einkommen im Sinne der §§ 140 Abs. 3 bzw. 142 mit Ausnahme eines Einkommens aus der Land- bzw. Forstwirtschaft anzurechnen. Die Anrechnung erfolgt in den Fällen des Abs. 1 monatlich bzw. aliquot, in den Fällen des Abs. 3 umgelegt auf die Monate der Bezugsdauer. In besonders berücksichtigungswürdigen Fällen kann der Versicherungsträger von einer Anrechnung zur Gänze oder teilweise absehen.
+(3) Anstelle eines Versehrtengeldes nach Abs. 1 wird unter der alleinigen Voraussetzung einer nach einem Jahr nach Eintritt des Versicherungsfalles ausschließlich aus diesem Versicherungsfall zu erwartenden Schwerversehrtheit ein Versehrtengeld in Form einer Einmalzahlung gewährt. Dieses Versehrtengeld beträgt 60% der Bemessungsgrundlage nach § 148f Abs. 1.
+(4) Auf das Versehrtengeld nach Abs. 1 ist ein noch zur Verfügung stehendes Einkommen im Sinne des § 140 Abs. 3 mit Ausnahme von Unterhaltsansprüchen und eines Einkommens aus der Land- bzw. Forstwirtschaft anzurechnen. Die Anrechnung erfolgt aliquot. In besonders berücksichtigungswürdigen Fällen kann der Versicherungsträger unter Heranziehung der Familien- und Einkommensverhältnisse von einer Anrechnung zur Gänze oder teilweise absehen.
+(5) Das Versehrtengeld fällt mit dem Tag an, ab dem die Minderung der Erwerbsfähigkeit nach Abs. 1 oder 3 vorliegt.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 8,97 €
-gemäß BGBl. II Nr. 479/2002 für 2003: 9,01 €
-gemäß BGBl. II Nr. 611/2003 für 2004: 9,10 €
-gemäß BGBl. II Nr. 531/2004 für 2005: 9,24 €)
+Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 9,24 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 9,47 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 9,62 €)
 
 ## § 149h
 <!-- {"label":"§ 149h","id":"NOR40006234","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2618,17 +2623,16 @@ gemäß BGBl. II Nr. 531/2004 für 2005: 9,24 €)
 § 149j. Werden einem Versehrten wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit Maßnahmen der beruflichen Rehabilitation gemäß § 148y Abs. 2 Z 2 gewährt, so ist jener Betrag, den der Versicherungsträger für diese Maßnahme aufwendet, der während dieser Zeit auf Grund dieses Versicherungsfalles gebührenden Betriebsrente anzurechnen.
 
 ## § 149k
-<!-- {"label":"§ 149k","id":"NOR40006237","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 149k","id":"NOR40066249","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
-**Vorläufige Betriebsrente, Gesamtvergütung**
-§ 149k. (1) Kann die Betriebsrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Versicherungsträger die Betriebsrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Betriebsrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 148h Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
-(2) Ist zu erwarten, daß nur eine vorläufige Betriebsrente zu gewähren ist, so kann der Versicherungsträger den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 149d die entsprechende Betriebsrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
+**Vorläufige Betriebsrente**
+§ 149k. Kann die Betriebsrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Versicherungsträger die Betriebsrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Betriebsrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 148h Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
 
 ## § 149l
-<!-- {"label":"§ 149l","id":"NOR40022612","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 149l","id":"NOR40066250","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen**
-§ 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei einer Berufskrankheit im Sinne des § 148e Abs. 2 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an die Gesamtrente festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zu Recht erbracht anzusehen. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Betriebsrente über der Leistungshöhe der Gesamtrente, so gebührt die Gesamtrente in der Höhe dieser Betriebsrente. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zu Grunde gelegten Minderung der Erwerbsfähigkeit entspricht.
+§ 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei einer Berufskrankheit im Sinne des § 148e Abs. 2 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an die Gesamtrente festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zu Recht erbracht anzusehen. Der Gesamtrente ist die Bemessungsgrundlage nach § 148f Abs. 1 zu Grunde zu legen. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Betriebsrente über der Leistungshöhe der Gesamtrente, so gebührt die Gesamtrente in der Höhe dieser Betriebsrente. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zu Grunde gelegten Minderung der Erwerbsfähigkeit entspricht.
 (2) Eine Gesamtrente gemäß Abs. 1 ist auch zu bilden, wenn neben einer Betriebsrente ein Anspruch auf eine Versehrtenrente besteht, für die gemäß § 28 ASVG die Sozialversicherungsanstalt der Bauern leistungszuständig ist. Abs. 1 vorletzter Satz ist entsprechend anzuwenden.
 (3) Wird das rentenbegründende Gesamtausmaß der Minderung der Erwerbsfähigkeit für die erstmalige Feststellung einer Dauerrente oder einer Gesamtrente zwar nicht aus Versicherungsfällen nach diesem Bundesgesetz, aber unter Berücksichtigung
 - a) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 175 bis 177 ASVG oder
@@ -2651,7 +2655,7 @@ erreicht, sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 und 2, insbesondere über das Ausmaß der Leistung, sind in vom Vorstand im Einvernehmen mit der Kontrollversammlung des Versicherungsträgers zu erlassenden Richtlinien zu regeln, die der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales bedürfen. Die Richtlinien haben auf das wirtschaftliche Bedürfnis der Versicherten sowie auf den Grad der Beeinträchtigung von Körperfunktionen, den Grad der Verunstaltung des äußerlichen Erscheinungsbildes des Versicherten sowie den Grad einer unfall- oder berufskrankheitsbedingten seelischen Störung Bedacht zu nehmen. Die Richtlinien sind im Internet zu verlautbaren.
 
 ## § 149n
-<!-- {"label":"§ 149n","id":"NOR40006240","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 149n","id":"NOR40066251","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **4. Unterabschnitt**
 **Leistungen im Falle des Todes des Versicherten**
@@ -2660,6 +2664,7 @@ erreicht, sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab
 (2) Der Teilersatz gebührt im Ausmaß des fünfzehnten Teiles der Bemessungsgrundlage. Der Teilersatz wird an den bezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 3 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, verbleibt der Überschuß dem Versicherungsträger.
 (3) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtungen von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern, den Stiefkindern, den Eltern, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
 (4) In den Fällen des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen weiters einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
+(5) Bei Betriebsfortführung durch die Witwe (den Witwer) oder durch Waisen gilt § 148u mit der Maßgabe, dass ein Teilersatz bis zu zwei Jahre nach dem Todesfall gebührt.
 
 ## § 149o
 <!-- {"label":"§ 149o","id":"NOR40006241","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2787,10 +2792,10 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 155. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40060120","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 156","id":"NOR40066252","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Übergangsgeld**
-§ 156. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 153 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der neunten Woche ab Gewährung dieser Maßnahmen. Werden in den Fällen des § 182 Z 2 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
+§ 156. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 153 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der neunten Woche ab Gewährung dieser Maßnahmen. Werden in den Fällen des § 182 Z 3 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
 (2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 78) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 45 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
 (4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Arbeitslosengeld nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
@@ -3081,18 +3086,19 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln durch nicht in einem Vertragsverhältnis mit dem Versicherungsträger stehende Ärzte anzuwenden sind.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40006284","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 182","id":"NOR40066253","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **ABSCHNITT V**
 **Verfahren**
 § 182. Hinsichtlich des Verfahrens zur Durchführung dieses Bundesgesetzes gelten die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
-- 1. die Gemeinden und die Behörden der Finanzverwaltung dem Versicherungsträger und den mit der Feststellung der Versicherungs- und Beitragspflicht befaßten Verwaltungsbehörden auf Anfrage alle Tatsachen aus ihrem Geschäftsbereich bekanntzugeben haben, die für die Feststellung der Versicherungs- und der Beitragspflicht und für die Ansprüche aus der Kranken- und Pensionsversicherung nach diesem Bundesgesetz sowie aus der Unfallversicherung von Bedeutung sind;
-  - 2. a) an Stelle eines Antrages auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit ein Antrag auf eine Pension aus den Versicherungsfällen der Erwerbsunfähigkeit auch als Antrag auf Leistungen der Rehabilitation gilt;
+- 1. die Verwaltungsbehörden und die Gerichte verpflichtet sind, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen des Versicherungsträgers im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. In gleicher Weise hat der Versicherungsträger den Verwaltungsbehörden und den Gerichten Verwaltungshilfe zu leisten.
+- 2. die Gemeinden und die Behörden der Finanzverwaltung dem Versicherungsträger und den mit der Feststellung der Versicherungs- und Beitragspflicht befaßten Verwaltungsbehörden auf Anfrage alle Tatsachen aus ihrem Geschäftsbereich bekanntzugeben haben, die für die Feststellung der Versicherungs- und der Beitragspflicht und für die Ansprüche aus der Kranken- und Pensionsversicherung nach diesem Bundesgesetz sowie aus der Unfallversicherung von Bedeutung sind;
+  - 3. a) an Stelle eines Antrages auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit ein Antrag auf eine Pension aus den Versicherungsfällen der Erwerbsunfähigkeit auch als Antrag auf Leistungen der Rehabilitation gilt;
   - b) an Stelle der im § 361 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes angeführten Kostenersätze und Pflegekostenzuschüsse die Kostenerstattungen (Kostenzuschüsse) gemäß § 80 Abs. 2 und Pflegekostenzuschüsse gemäß § 93 zu treten haben und daß diese Kostenerstattungen (Kostenzuschüsse) und Pflegekostenzuschüsse von den gemäß § 73 bezugsberechtigten Personen beantragt werden können;
-- 3. zur Fortsetzung des Verfahrens nach den Stiefkindern auch die Schwiegerkinder des Verstorbenen berechtigt sind, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben;
-- 4. als Leistungssache im Sinne des § 354 des Allgemeinen Sozialversicherungsgesetzes (Sozialrechtssache im Sinne des § 65 Z 4 des Arbeits- und Sozialgerichtsgesetzes) auch die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 108a), die Feststellung der Erwerbsunfähigkeit (§ 124a) außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten und die Feststellung des Auszahlungsanspruches (§ 71 Abs. 4) auf Antrag des Ehegatten des Pensionsberechtigten gilt;
-- 5. die Erlassung eines Bescheides gemäß § 367 Abs. 2 ASVG dann unterbleiben kann, wenn der Versicherungsträger auf eine auszuzahlende Pension jene Ansprüche auf Kostenbeteiligung des Pensionisten aufrechnet, die in den letzten vier Monaten für ärztliche Hilfe oder für chirurgische oder konservierende Zahnbehandlung fällig geworden sind, und der Versicherte die Erlassung eines Bescheides nicht binnen einem Jahr ab seiner Verständigung von der Aufrechnung beantragt.
-(Anm.: Z 6 und 7 aufgehoben durch BGBl. Nr. 104/1985)
+- 4. zur Fortsetzung des Verfahrens nach den Stiefkindern auch die Schwiegerkinder des Verstorbenen berechtigt sind, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben;
+- 5. als Leistungssache im Sinne des § 354 des Allgemeinen Sozialversicherungsgesetzes (Sozialrechtssache im Sinne des § 65 Z 4 des Arbeits- und Sozialgerichtsgesetzes) auch die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 108a), die Feststellung der Erwerbsunfähigkeit (§ 124a) außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten und die Feststellung des Auszahlungsanspruches (§ 71 Abs. 4) auf Antrag des Ehegatten des Pensionsberechtigten gilt;
+- 6. die Erlassung eines Bescheides gemäß § 367 Abs. 2 ASVG dann unterbleiben kann, wenn der Versicherungsträger auf eine auszuzahlende Pension jene Ansprüche auf Kostenbeteiligung des Pensionisten aufrechnet, die in den letzten vier Monaten für ärztliche Hilfe oder für chirurgische oder konservierende Zahnbehandlung fällig geworden sind, und der Versicherte die Erlassung eines Bescheides nicht binnen einem Jahr ab seiner Verständigung von der Aufrechnung beantragt.
+(Anm.: Z 7 aufgehoben durch BGBl. Nr. 104/1985)
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR40027156","since":"2001-01-01"} -->
