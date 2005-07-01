@@ -3782,6 +3782,22 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 (6) Der Anspruch auf Ergänzungszulage und Differenzausgleich nach Abs. 1 erlischt, wenn die Höhe des jeweiligen Monatsbezuges (mit Ausnahme der Kinderzulage) samt Nebengebühren gemäß den §§ 18, 19a, 19b und Art. XII der 47. GehG-Novelle, Vergütungen und Abgeltungen, die dem Beamten in der neuen Verwendung gebühren, die Höhe des Betrages erreicht, der dem Monatsbezug (mit Ausnahme der Kinderzulage) samt Vergütungen und Nebengebühren gemäß Abs. 2 Z 1 und Abs. 3 Z 1, auf die der Beamte vor seiner Überstellung Anspruch gehabt hat, entspricht.
 (7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
 
+## § 113h
+<!-- {"label":"§ 113h","id":"NOR40072677","since":"2005-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+
+Maßnahmen betreffend die Zusammenlegung der Wachkörper im Bereich
+des Bundesministeriums für Inneres
+§ 113h. (1) Wird in Folge der Zusammenführung der Wachkörper im Bereich des Bundesministeriums für Inneres ein Beamter des Exekutivdienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm ein Differenzausgleich und nach Ablauf der Frist des § 113e Abs. 2 an Stelle der Zulagen nach § 36 und § 77 eine ruhegenussfähige Ergänzungszulage.
+(2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage des Beamten und der für seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
+(3) Die Höhe des Differenzausgleiches nach Abs. 1 ergibt sich aus dem Unterschied zwischen
+- 1. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, auf die der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
+- 2. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, die dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
+solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
+(4) Auf den nach Abs. 3 gebührenden Differenzausgleich sind anzuwenden:
+- 1. § 15 Abs. 4 und 5 und
+- 2. § 15a Abs. 2.
+(5) Die Abs. 1 bis 4 sind nur auf jene Beamten anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31. März 2006 erfolgt ist und die zum 31. Dezember 2009 weiterhin auf einem Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe verwendet werden.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40060398","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
