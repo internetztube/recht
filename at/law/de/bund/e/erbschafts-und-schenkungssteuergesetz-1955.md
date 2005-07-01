@@ -213,7 +213,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 7 300 Euro steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40062692","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40069489","since":"2005-07-01","amended_by":"BGBl. I Nr. 112/2005"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -261,6 +261,7 @@ beziehen;
     - – wenn die Steuerschuld vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 10/2003 entsteht, ohne Rücksicht auf die Höhe der Zuwendungen,
     - – wenn die Steuerschuld nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 10/2003 und vor dem 1. Jänner 2004 entsteht, bis zu einer Höhe von 100 000 Euro (Freibetrag).
 Die Befreiung (lit. a und lit. b erster Teilstrich) gilt auch für Vorgänge, für die die Steuerschuld vor dem 8. Juli 2000 entstanden ist, es sei denn, der Steuerpflichtige hatte zu diesem Zeitpunkt davon Kenntnis, dass der Vorgang Gegenstand abgabenrechtlicher oder finanzstrafrechtlicher Ermittlungen war oder der Abgabenbehörde bekannt war. Die Befreiung (lit. a und lit. b) ist auch im Falle der Zusammenrechnung nach § 11 mit Zuwendungen, die nach dem 31. Dezember 2003 erfolgen, zu berücksichtigen.
+- 20. Zuwendungen, die dazu dienen, den durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) entstandenen Schaden zu beseitigen, der nicht durch Ersatzleistungen (zB Versicherungsleistungen) oder durch nach anderen Bestimmungen des § 15 steuerbefreite Zuwendungen abgedeckt ist. Darüber hinausgehende Zuwendungen sind steuerpflichtig.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
 
