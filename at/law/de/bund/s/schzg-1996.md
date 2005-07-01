@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Schutzzertifikate, die in Österreich geltende Patente ergänzen, werden vom Österreichischen Patentamt nach Maßgabe von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate erteilt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40024955","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40059676","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 Anmeldung
-§ 2. (1) Die Anmeldung eines ergänzenden Schutzzertifikats hat beim Österreichischen Patentamt schriftlich zu erfolgen. Für jede Anmeldung ist eine Anmeldegebühr von 218 € zu zahlen.
+§ 2. (1) Die Anmeldung eines ergänzenden Schutzzertifikats hat beim Patentamt schriftlich zu erfolgen.
 (2) Entspricht die Anmeldung nicht den vorgeschriebenen Erfordernissen, so ist der Anmelder aufzufordern, die Mängel innerhalb einer angemessenen Frist zu beheben. Werden die Mängel nicht innerhalb der gesetzten Frist behoben, so ist die Anmeldung zurückzuweisen.
 
 ## § 3
@@ -32,41 +32,26 @@ Anmeldung
 § 3. (1) Die Erteilung eines ergänzenden Schutzzertifikats erfolgt ohne Prüfung darüber, ob für das Erzeugnis vom Österreichischen Patentamt bereits ein Zertifikat erteilt wurde und ob die vorgelegte Genehmigung die erste Genehmigung für das Inverkehrbringen des Erzeugnisses in Österreich ist.
 (2) Lizenzen, Vorbenützerrechte sowie Zwischenbenützerrechte am Grundpatent gelten, soweit keine entgegenstehenden Vereinbarungen getroffen wurden oder Entscheidungen ergangen sind, auch für das ergänzende Schutzzertifikat.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR40024959","since":"2002-01-01"} -->
-
-Jahresgebühren
-§ 4. (1) Für jedes ergänzende Schutzzertifikat sind nach Maßgabe der in Anspruch genommenen Dauer Jahresgebühren zu zahlen. Die Jahresgebühr beträgt
-für das erste Jahr ....................................... 2 034 €,
-für das zweite Jahr ....................................... 2 325 €,
-für das dritte Jahr ....................................... 2 616 €,
-für das vierte Jahr ....................................... 2 906 €,
-für das fünfte Jahr ....................................... 3 197 €.
-(2) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Tag des Wirksamwerdens fällt. Sie können drei Monate vor ihrem Fälligkeitstag gezahlt werden und sind spätestens innerhalb von sechs Monaten nach dem Fälligkeitstag zu zahlen. Bei jeder Zahlung nach dem Fälligkeitstag ist neben der Jahresgebühr ein Zuschlag von 20 vH zu zahlen.
-(3) Wird das Schutzzertifikat erst nach dem Tag des Wirksamwerdens rechtskräftig erteilt, so sind die inzwischen fällig gewordenen Jahresgebühren innerhalb von sechs Monaten ab Zustellung des Erteilungsbeschlusses ohne Zuschlag zu zahlen.
-(4) Die Jahresgebühren können von jeder an dem Schutzzertifikat interessierten Person gezahlt werden.
-(5) Alle gezahlten, noch nicht fällig gewordenen Jahresgebühren werden zurückerstattet, wenn das Schutzzertifikat erlischt oder nichtig erklärt wird.
-
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12039251","since":"1997-01-11"} -->
+<!-- {"label":"§ 5","id":"NOR40059677","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 Zuständigkeit für Erledigungen
 § 5. (1) Zur Beschlußfassung und zu den sonstigen Erledigungen in Angelegenheiten von ergänzenden Schutzzertifikaten ist, soweit nichts anderes bestimmt ist, das Österreichische Patentamt zuständig. Im Patentamt richtet sich die Zuständigkeit nach der Geschäftsverteilung in Patentangelegenheiten, wobei die Zuständigkeit für das Verfahren zur Erteilung von ergänzenden Schutzzertifikaten jener für das Verfahren zur Erteilung von Patenten entspricht.
-(2) Über die Nichtigerklärung eines Schutzzertifikats auf Grund des Erlöschens des Grundpatents vor Ende der gesetzlichen Höchstdauer oder der vollständigen Nichtigerklärung des Grundpatents entscheidet die Nichtigkeitsabteilung auf Antrag oder von Amts wegen durch ein rechtskundiges Mitglied ohne Durchführung einer mündlichen Verhandlung.
+(2) Über die Nichtigerklärung eines Schutzzertifikats auf Grund des Erlöschens des Grundpatentes vor Ende der gesetzlichen Höchstdauer oder des vollständigen Widerrufs oder der vollständigen Nichtigerklärung des Grundpatentes entscheidet die Nichtigkeitsabteilung auf Antrag oder von Amts wegen durch ein rechtskundiges Mitglied ohne Durchführung einer mündlichen Verhandlung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12039252","since":"1997-01-11"} -->
+<!-- {"label":"§ 6","id":"NOR40059678","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Schutzzertifikatsregister
+**Schutzzertifikatsregister**
 § 6. (1) Beim Patentamt ist ein Schutzzertifikatsregister zu führen; es hat die Registernummer, den Namen und die Anschrift des Inhabers des Schutzzertifikats und gegebenenfalls seines Vertreters, die Bezeichnung des Erzeugnisses, die Nummer und den Zeitpunkt der ersten Genehmigung für das Inverkehrbringen des Erzeugnisses in Österreich und gegebenenfalls die Nummer und den Zeitpunkt der ersten Genehmigung für das Inverkehrbringen des Erzeugnisses im Europäischen Wirtschaftsraum, den Beginn und das Ende der Laufzeit des Schutzzertifikats sowie die Nummer und den Titel des Grundpatents zu enthalten.
-(2) Das Erlöschen, die Rücknahme, die Nichtigerklärung, die Aberkennung, Abhängigerklärungen und Übertragungen des Schutzzertifikats, Nennungen als Erfinder, Lizenzeinräumungen, Pfandrechte und sonstige dingliche Rechte am Schutzzertifikat, Vorbenützerrechte, Zwischenbenützerrechte, Wiedereinsetzungen in den vorigen Stand, Feststellungsentscheidungen, Streitanmerkungen sowie Hinweise auf nach § 7 in sinngemäßer Anwendung des § 156 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, übermittelte Urteile sowie das Erlöschen, die Rücknahme, die Nichtigerklärung und die Aberkennung des Grundpatents sind ebenfalls in das Register einzutragen.
+(2) Das Erlöschen, die Rücknahme, die Nichtigerklärung, die Aberkennung, Abhängigerklärungen und Übertragungen des Schutzzertifikats, Nennungen als Erfinder, Lizenzeinräumungen, Pfandrechte und sonstige dingliche Rechte am Schutzzertifikat, Vorbenützerrechte, Zwischenbenützerrechte, Wiedereinsetzungen in den vorigen Stand, Feststellungsentscheidungen, Streitanmerkungen sowie Hinweise auf nach § 7 in sinngemäßer Anwendung des § 156 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, übermittelte Urteile sowie das Erlöschen, der Widerruf, die Rücknahme, die Nichtigerklärung und die Aberkennung des Grundpatents sind ebenfalls in das Register einzutragen.
 (3) Das Schutzzertifikatsregister steht jedermann zur Einsicht offen. Auf Verlangen ist ein beglaubigter Registerauszug auszustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12039253","since":"1997-01-11"} -->
+<!-- {"label":"§ 7","id":"NOR40059679","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Ergänzende Anwendung des PatG
-§ 7. Auf angemeldete und erteilte ergänzende Schutzzertifikate und Verfahren, die diese Schutzzertifikate betreffen, sind ergänzend zu den Bestimmungen von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate und dieses Bundesgesetzes die §§ 8 bis 11, 14 bis 27, 30 bis 45, 46 Abs. 2 und 3, §§ 47, 48 Abs. 2 und 3, §§ 49 bis 57, 57b bis 61, 62 Abs. 1, 2 und 7, §§ 63, 64, 66 bis 79, 80 Abs. 2, §§ 81 bis 86, 90, 92, 112 bis 165, 168, 169 und 172a bis 173a des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden; die im § 132 Abs. 1 lit. b des Patentgesetzes 1970 vorgesehene Verfahrensgebühr entspricht der Anmeldegebühr gemäß § 2 Abs. 1.
+**Ergänzende Anwendung des PatG**
+§ 7. Auf angemeldete und erteilte ergänzende Schutzzertifikate und Verfahren, die diese Schutzzertifikate betreffen, sind ergänzend zu den Bestimmungen von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate und dieses Bundesgesetzes die §§ 8 bis 11, 14 bis 27, 30 bis 45, 46 Abs. 2 und 3, §§ 47, 48 Abs. 2 und 3, §§ 49 bis 57, 57b bis 61, 62 Abs. 1, 2 und 7, §§ 62a, 63, 64, 66 bis 79, 80 Abs. 2, §§ 81 bis 86, 92, 112 bis 165, 173, 175, 178 und 179 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12039254","since":"1997-01-11"} -->
@@ -81,9 +66,16 @@ Ergänzende Anwendung des PatG
 § 9. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12039256","since":"1997-01-11"} -->
+<!-- {"label":"§ 10","id":"NOR40059680","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 10. Mit der Vollziehung dieses Bundesgesetzes ist, soweit im § 7 in Verbindung mit § 173 des Patentgesetzes 1970, BGBl. Nr. 259, nichts anderes bestimmt ist, der Bundesminister für wirtschaftliche Angelegenheiten betraut.
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist, soweit im § 7 in Verbindung mit § 179 des Patentgesetzes 1970 nichts anderes bestimmt ist, der Bundesminister für Verkehr, Innovation und Technologie betraut.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40059681","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+§ 10a. (1) Für Anmeldungen, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, ist § 2 Abs. 1 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(2) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, sind § 132 Abs. 1 und 3 und § 168 Abs. 1, 2 und 3 erster Satz des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden. Für Wiedereinsetzungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist § 7 letzter Halbsatz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(3) Für Jahresgebühren, deren Fälligkeitstag vor dem In-Kraft-Treten des genannten Bundesgesetzes liegt, sind § 4 und § 11 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Jahresgebühren, deren Fälligkeitstag nach dem In-Kraft-Treten des genannten Bundesgesetzes liegt, die aber vor dem In-Kraft-Treten des genannten Bundesgesetzes bereits ordnungsgemäß gezahlt werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40059682","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
