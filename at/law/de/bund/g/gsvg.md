@@ -153,7 +153,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 (5) Bei den in § 3 Abs. 1 Z 2 genannten Personen beginnt die Pflichtversicherung in der Krankenversicherung mit dem Einlangen der Meldung beim Versicherungsträger.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40060129","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40066212","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ende der Pflichtversicherung**
 § 7. (1) Die Pflichtversicherung in der Krankenversicherung endet
@@ -161,7 +161,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 - 2. bei den im § 2 Abs. 1 Z 2 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist, beim Ausscheiden des Gesellschafters aus der Gesellschaft mit dem Letzten des Kalendermonates, in dem die Löschung der Eintragung des Gesellschafters im Firmenbuch beantragt worden ist;
 - 3. bei den in § 2 Abs. 1 Z 3 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist bzw. in dem die Eintragung des Widerrufes der Bestellung zum Geschäftsführer im Firmenbuch beantragt worden ist bzw. in dem der Geschäftsführer als Gesellschafter aus der Gesellschaft ausgeschieden ist;
 - 4. bei den im § 3 Abs. 2 genannten Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
-- 5. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird;
+- 5. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt;
 - 6. bei den im § 3 Abs. 1 Z 1 genannten Personen mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld ausgezahlt wird bzw. in dem die Voraussetzung gemäß § 3 Abs. 1 Z 1 letzter Halbsatz weggefallen ist. Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
 - 7. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt.
 (2) Die Pflichtversicherung in der Pensionsversicherung endet
@@ -2263,7 +2263,7 @@ Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 1 526,05 €)
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40060152","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 149","id":"NOR40066213","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2283,7 +2283,7 @@ Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 1 526,05 €)
 - i) nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, gewährte Grund- und Elternrenten, ein Drittel der nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, gewährten Beschädigten- und Witwenrenten sowie die Elternrenten einschließlich einer allfälligen Zusatzrente (§§ 23 Abs. 3, 33 Abs. 1 bzw. 44 Abs. 1 und 45 Heeresversorgungsgesetz), ferner eine nach ausländischen Rechtsvorschriften gewährte Rentenleistung, die aus dem Anlaß des Kampfes oder des Einsatzes gegen den Nationalsozialismus gebührt;
 - k) Leistungen auf Grund der Bestimmungen des Teiles I des österreichisch-deutschen Finanz- und Ausgleichsvertrages, BGBl. Nr. 283/1962;
 - l) Leistungen auf Grund der Aufgabe, Übergabe, Verpachtung oder anderweitige Überlassung eines land(forst)wirtschaftlichen Betriebes, wenn Abs. 7 bzw. Abs. 8 zur Anwendung gelangt;
-(Anm.: lit. m aufgehoben durch Art. I Z 20 lit. b, BGBl. Nr. 591/1983)
+- m) Versehrtengeld nach § 149g Abs. 3 BSVG.
 - n) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
 - o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
@@ -2299,7 +2299,13 @@ Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € 
 (12) In den Fällen des § 68 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (_______________
 Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 225,80 €
-Anm. 2: für 2005: 163,25 €)
+gemäß BGBl. II Nr. 446/2005 für 2006: 231,45 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 235,15 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 239,15 €
+Anm. 2: für 2005: 163,25 €
+für 2006: 168,15 €
+für 2007: 172,19 €
+für 2008: 176,15 €)
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40043334","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
