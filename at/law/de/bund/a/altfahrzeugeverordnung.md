@@ -61,25 +61,25 @@ von Fahrzeugen, die nach dem 1. Juli 2003 in Verkehr gesetzt werden, dürfen kei
 (3) Diejenigen Werkstoffe und Bauteile, die gemäß Anlage 2 zu kennzeichnen oder auf andere geeignete Weise kenntlich zu machen sind, sind vor einer weiteren Behandlung des Altfahrzeuges zu entfernen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40037118","since":"2003-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40065168","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
 
 **Rücknahme durch Hersteller oder Importeure**
-§ 5. (1) Hersteller oder Importeure haben Altfahrzeuge derjenigen Marke zurückzunehmen, die sie in Verkehr gesetzt haben, sofern eine Zulassung dieser Fahrzeuge in Österreich erfolgte. Hersteller oder Importeure haben folgende Anforderungen zu erfüllen:
+§ 5. (1) Hersteller oder Importeure haben Altfahrzeuge derjenigen Marke zurückzunehmen, die sie in Verkehr gesetzt haben. Für den Fall, dass ein Altfahrzeug einer Marke, von der keine Fahrzeuge in Österreich in Verkehr gesetzt wurden, anfällt, ist jener Hersteller oder Importeur zur Rücknahme verpflichtet, dessen Rücknahmestelle zum Anfallsort am nächsten gelegen ist. Hersteller oder Importeure haben folgende Anforderungen zu erfüllen:
 - 1. Es ist eine ausreichende Anzahl von Rücknahmestellen einzurichten. Die Entfernung zu diesen Rücknahmestellen darf nicht größer sein als die jeweils regionale mittlere Entfernung zu Verkaufsstellen der jeweiligen Fahrzeuge. Die Rücknahmestellen sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft binnen vier Wochen nach In-Kraft-Treten dieser Verordnung unter Angabe des jeweiligen Namens, der Adresse, der Telefonnummer und, sofern zugeteilt, einer Identifizierung nachzuweisen und in geeigneter Form zu veröffentlichen.
 - 2. Die Rücknahme eines Altfahrzeuges bei einer registrierten Rücknahmestelle oder einer genehmigten Verwertungsanlage von einem Halter oder Eigentümer hat für diese zumindest unentgeltlich zu erfolgen. Wenn wesentliche Bauteile eines Fahrzeuges, insbesondere Motor, Katalysator oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Rücknahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
 - 3. Dem Halter oder Eigentümer ist bei Ablieferung eines Altfahrzeuges bei einer Rücknahmestelle oder einer genehmigten Verwertungsanlage ein Verwertungsnachweis gemäß Anlage 3 zur Vorlage bei der Abmeldung des Fahrzeuges auszustellen. Eine Kopie des Verwertungsnachweises ist bei der ausstellenden Stelle zumindest sieben Jahre aufzubewahren.
-- 4. Dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen oder angefallenen Altfahrzeug zusammengefasst pro Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden. Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 gemeldet wird.
+- 4. Dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen oder angefallenen Altfahrzeug zusammengefasst pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden. Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 gemeldet wird.
 - 5. Altfahrzeuge sind gemäß den allgemeinen Anforderungen der §§ 15 ff AWG 2002, BGBl. I Nr. 102/2002, und entsprechend der Anlage 1 zu lagern und zu behandeln.
 - 6. Für den Fall der Liquidation des Herstellers oder Importeurs sind entsprechende Vorkehrungen zu treffen, die eine ausreichende Sammlung und Verwertung der anfallenden Altfahrzeuge sicherstellen, und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nachzuweisen.
 (2) Hersteller oder Importeure können die Verpflichtungen gemäß Abs. 1 Z 1 bis 5 und der §§ 7 und 9 Abs. 1 Z 5 und Abs. 3 Z 1 und 2 je Marke gesamthaft an ein Sammel- und Verwertungssystem für Altfahrzeuge vertraglich überbinden, wodurch diese Verpflichtungen auf den Betreiber dieses Systems übergehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40037119","since":"2002-11-06"} -->
+<!-- {"label":"§ 6","id":"NOR40065169","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
 
 **Sammel- und Verwertungssysteme**
 § 6. (1) Ein Sammel- und Verwertungssystem für Altfahrzeuge hat die Sammlung und Verwertung derjenigen Altfahrzeuge sicherzustellen, für die Verträge mit den gemäß § 5 Abs. 1 Verpflichteten abgeschlossen wurden.
 (2) Die Tarife eines Sammel- und Verwertungssystems sind auf Grund einer nachvollziehbaren Kostenkalkulation so zu gestalten, dass die Kosten der Sammlung und Verwertung derjenigen Altfahrzeuge, die innerhalb eines Kalenderjahres zurückgenommen und verwertet werden, auf diejenigen neuen Fahrzeuge, die im jeweiligen Vergleichszeitraum in Verkehr gesetzt werden, umgelegt werden (Umlageverfahren).
-(3) Der Betreiber eines Sammel- und Verwertungssystems hat unbeschadet der vertraglich übernommenen Nachweispflichten zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 31. März des darauf folgenden Jahres zu übermitteln:
+(3) Der Betreiber eines Sammel- und Verwertungssystems hat unbeschadet der vertraglich übernommenen Nachweispflichten zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 21. April des darauf folgenden Jahres zu übermitteln:
 - 1. eine Aufstellung der Vertragsnehmer, einschließlich Name, Anschrift, Anzahl der jeweils in Verkehr gesetzten Fahrzeuge,
 sowie der Marken, hinsichtlich der eine Teilnahme an diesem System erfolgt ist, und
 - 2. einen Tätigkeitsbericht.
@@ -108,7 +108,7 @@ anzugeben.
 (3) Hersteller oder Importeure von Fahrzeugen und Fahrzeugbauteilen haben, unbeschadet der Wahrung bestehender Geschäfts- und Betriebsgeheimnisse, den genehmigten Verwertungsanlagen auf Anforderung angemessene Informationen zur Demontage, Lagerung und Prüfung von wieder verwendbaren Teilen in Form von Handbüchern oder elektronischen Medien, wie beispielsweise CD-Rom oder über das Internet, zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40037123","since":"2003-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40065170","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
 
 Berichts- und Informationspflichten der Hersteller oder Importeure
 § 9. (1) Hersteller oder Importeure haben zumindest folgende Informationen den potentiellen Fahrzeugkäufern in geeigneter Weise, wie beispielsweise in Printmedien oder über das Internet, zugänglich zu machen:
@@ -118,32 +118,32 @@ Berichts- und Informationspflichten der Hersteller oder Importeure
 - 4. die bei der Verwertung erzielten Fortschritte zur Verringerung der zu beseitigenden Abfälle und zur Erhöhung der Verwertungsquote und
 - 5. die jeweiligen Rücknahmestellen, bei denen Altfahrzeuge zurückgegeben werden können.
 (2) Die Informationen gemäß Abs. 1 Z 1 bis 4 sind in allgemeiner Form in die Werbeschriften für die Fahrzeuge aufzunehmen.
-(3) Hersteller oder Importeure haben dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2002 jährlich bis spätestens 31. März des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln. Dieser Bericht hat insbesondere zu enthalten:
+(3) Hersteller oder Importeure haben dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2002 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln. Dieser Bericht hat insbesondere zu enthalten:
 - 1. eine Meldung gemäß Anlage 4, in der die Masse der wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten gemäß Anlage 5 (Teil 1) und Übernehmern, anzugeben ist;
 - 2. den Nachweis über die Einhaltung der Verwertungsquote gemäß § 7 Abs. 2 der wieder verwendeten und verwerteten Masse bezogen auf die zurückgenommenen Altfahrzeuge und
 - 3. sachdienliche Informationen über etwaige Veränderungen der Betriebsstrukturen im Bereich des Vertriebs von Fahrzeugen und in der Rücknahme-, Demontage-, Shredder- oder Verwertungswirtschaft, die zu Wettbewerbsverzerrungen zwischen oder in den Mitgliedstaaten führen können.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40037125","since":"2003-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40065171","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
 
 **Pflichten der Altfahrzeugverwerter**
 § 10. (1) Jeder Fahrzeughändler, jeder Inhaber einer Reparaturwerkstätte, jeder Sekundärrohstoffhändler und jede sonstige Person, die Altfahrzeuge gewerbsmäßig zur Entnahme oder Wiederverwendung von Bauteilen übernimmt, und die Genannten weder Hersteller noch Importeur sind, hat
-- 1. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug, gesammelt pro Kalenderjahr, binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden,
-- 2. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Gesamtmasse der sowohl einer Wiederverwendung als auch einer Verwertung zugeführten Abfallfraktionen, gegliedert nach den Abfallarten gemäß Anlage 5 (Teil 1) und Übernehmern, pro Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4, zu melden,
-- 3. sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemeldet wird,
+- 1. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug, gesammelt pro Kalenderjahr, binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden,
+- 2. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Gesamtmasse der sowohl einer Wiederverwendung als auch einer Verwertung zugeführten Abfallfraktionen, gegliedert nach den Abfallarten gemäß Anlage 5 (Teil 1) und Übernehmern, pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4, zu melden,
+- 3. sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird,
 - 4. sämtliche Altfahrzeuge entsprechend der Anlage 1 zu lagern und zu behandeln.
 (2) Die in Abs. 1 genannten Verpflichteten haben wieder verwendbare Bauteile von Altfahrzeugen weitestgehend wieder zu verwenden und nicht wieder verwendbare und nicht wieder verwendete Bauteile einer stofflichen Verwertung zuzuführen, soweit dies ökologisch vorteilhaft und technisch möglich ist und die Mehrkosten im Vergleich zu anderen Verfahren der Behandlung nicht unverhältnismäßig sind.
 (3) Inhaber von Shredderanlagen haben zusätzlich zu den Verpflichtungen gemäß Abs. 1 und 2
 - 1. die Gesamtmasse der übernommenen Altfahrzeuge und
 - 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug, gegliedert nach den einzelnen Abfallarten, aus dem Shredderprozess gemäß Anlage 5 (Teil 1 und Teil 2), die auf Grund einer zumindest jährlich durchgeführten statistisch repräsentativen Bilanzierung, die durch eine externe befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
-zu ermitteln. Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden.
-(4) Weiters haben Inhaber von Shredderanlagen über jede Abfallart die jeweiligen Mengen und Übernehmer der Abfälle dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr bis zum 31. März des jeweiligen Folgejahres zu melden.
+zu ermitteln. Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden.
+(4) Weiters haben Inhaber von Shredderanlagen über jede Abfallart die jeweiligen Mengen und Übernehmer der Abfälle dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr bis zum 21. April des jeweiligen Folgejahres zu melden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40037127","since":"2003-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40065172","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
 
 **Pflichten der Erstübernehmer und sonstiger Fahrzeughändler**
-§ 11. (1) Jeder Erstübernehmer, soweit er nicht Hersteller oder Importeur ist, und jeder sonstige Fahrzeughändler hat für jene Altfahrzeuge, die er nicht im Auftrag eines Herstellers, Importeurs oder Systems gemäß § 6 übernimmt, zusätzlich zu den Pflichten des § 10 folgende Wiederverwendungs- und Verwertungsziele bezogen auf die Gesamtanzahl der im Kalenderjahr zurückgenommenen Altfahrzeuge zu erreichen und dies bis spätestens 31. März des darauf folgenden Kalenderjahres dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß Anlage 4 zu melden:
+§ 11. (1) Jeder Erstübernehmer, soweit er nicht Hersteller oder Importeur ist, und jeder sonstige Fahrzeughändler hat für jene Altfahrzeuge, die er nicht im Auftrag eines Herstellers, Importeurs oder Systems gemäß § 6 übernimmt, zusätzlich zu den Pflichten des § 10 folgende Wiederverwendungs- und Verwertungsziele bezogen auf die Gesamtanzahl der im Kalenderjahr zurückgenommenen Altfahrzeuge zu erreichen und dies bis spätestens 21. April des darauf folgenden Kalenderjahres dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß Anlage 4 zu melden:
 - 1. Bis spätestens 1. Jänner 2006 sind mindestens 85% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge pro Kalenderjahr wieder zu verwenden oder zu verwerten. Der Anteil der Wiederverwendung und der stofflichen Verwertung muss pro Kalenderjahr mindestens 80% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge betragen.
 - 2. Bis spätestens 1. Jänner 2015 sind mindestens 95% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge pro Kalenderjahr wieder zu verwenden oder zu verwerten. Der Anteil der Wiederverwendung und der stofflichen Verwertung muss pro Kalenderjahr mindestens 85% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge betragen.
 (2) Die Übernahme eines Altfahrzeuges gemäß Abs. 1 von einem Halter oder Eigentümer hat zumindest unentgeltlich zu erfolgen. Wenn wesentliche Bauteile eines Fahrzeuges, insbesondere Motor, Katalysator oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Übernahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
@@ -151,12 +151,12 @@ zu ermitteln. Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft
 (4) Sämtliche Altfahrzeuge sind spätestens bis zum Ende des auf die Übernahme oder den Zeitpunkt des Anfalls folgenden Kalenderjahres vollständig zu verwerten oder zu beseitigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40037129","since":"2003-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40065173","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
 
 Pflichten anderer Anfallstellen von Altfahrzeugen und Altbauteilen
 § 12. (1) Wer Fahrzeuge gewerblich übernimmt und bei dem entweder Altfahrzeuge oder Altbauteile aus Reparaturen anfallen, hat
-- 1. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der Altfahrzeuge, gesammelt pro Kalenderjahr, binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden,
-- 2. sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemeldet wird, und
+- 1. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der Altfahrzeuge, gesammelt pro Kalenderjahr, binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden,
+- 2. sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird, und
 - 3. sämtliche Altfahrzeuge und Altbauteile aus Reparaturen entsprechend der Anlage 1 zu lagern und zu behandeln.
 (2) Sämtliche angefallene Altfahrzeuge oder Altbauteile sind spätestens bis zum Ende des auf den Zeitpunkt des Anfalls folgenden Kalenderjahres zu verwerten oder zu beseitigen.
 
@@ -370,7 +370,7 @@ Ein Verwertungsnachweis gemäß § 5 Abs. 1 Z 3 hat mindestens folgende Angaben 
 - 9. Unterschriften des Übernehmers und des Halters oder Eigentümers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40037135","since":"2002-11-06"} -->
+<!-- {"label":"Anl. 4","id":"NOR40065175","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
 
 **Anlage 4**
 **Meldungen von Herstellern, Importeuren, Altfahrzeugeverwertern,**
@@ -403,8 +403,8 @@ ______________________________________
 PLZ Ort Staat
 ____________________________________________________________________
 - 2. Meldung gemäß § 5 Abs. 1 Z 4
-Hersteller oder Importeure haben gemäß § 5 Abs. 1 Z 4 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen oder angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres zu melden.
-Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemäß Z 4 dieser Anlage gemeldet wird.
+Hersteller oder Importeure haben gemäß § 5 Abs. 1 Z 4 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen oder angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
+Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Z 4 dieser Anlage gemeldet wird.
 Eine Meldung hat für jedes einzelne übernommene Altfahrzeug zu erfolgen.
 ____________________________________________________________________
 Herstellerübernahmemeldung gemäß § 5 Abs. 1 Z 4
@@ -463,7 +463,7 @@ ____________________________________________________________________
 Übernahmedatum Tag Monat Jahr
 ____________________________________________________________________
 - 3. Meldung gemäß § 9 Abs. 3 Z 1
-Hersteller oder Importeure haben gemäß § 9 Abs. 3 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2002 jährlich bis spätestens 31. März des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln. Diese Pflicht kann an ein Sammel- und Verwertungssystem übertragen werden.
+Hersteller oder Importeure haben gemäß § 9 Abs. 3 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2002 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln. Diese Pflicht kann an ein Sammel- und Verwertungssystem übertragen werden.
 Dieser Bericht hat ua. Angaben über die Anzahl der im Berichtszeitraum zurückgenommenen Altfahrzeuge unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern und die Masse der (entweder selbst oder auf nachgelagerten Verwertungsstufen) wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten und nach Übernehmer zu enthalten.
 ____________________________________________________________________
 Meldung gemäß § 9 Abs. 3 Z 1
@@ -517,7 +517,7 @@ ______________________________________
 PLZ Ort Staat
 ____________________________________________________________________
 - 4. Meldung gemäß § 10 Abs. 1 Z 1
-Jeder Altfahrzeugverwerter hat gemäß § 10 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres zu melden.
+Jeder Altfahrzeugverwerter hat gemäß § 10 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 Diese Meldung hat jedes einzelne übernommene Altfahrzeug zu umfassen und hat gegliedert nach Übergeber zu erfolgen.
 ____________________________________________________________________
 Meldung gemäß § 10 Abs. 1 Z 1
@@ -585,13 +585,13 @@ Straße Nr.
 ______________________________________
 PLZ Ort Staat
 ____________________________________________________________________
-Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
+Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
 - 6. Meldung gemäß § 10 Abs. 3
 Inhaber von Shredderanlagen haben gemäß § 10 Abs. 3 zusätzlich zu den Verpflichtungen gemäß § 10 Abs. 1
   - 1. die Gesamtmasse der übernommenen Altfahrzeuge und
   - 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug gegliedert nach den einzelnen Abfallarten aus dem Shredderprozess auf Basis einer einmal jährlich durchzuführenden statistisch repräsentativen Bilanzierung, die durch eine befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
 zu ermitteln.
-Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres zu melden.
+Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 ____________________________________________________________________
 Shreddermeldung gemäß § 10 Abs. 3
 ____________________________________________________________________
@@ -636,7 +636,7 @@ ______________________________________
 PLZ Ort Staat
 ____________________________________________________________________
 - 7. Meldung gemäß § 11 Abs. 1
-Erstübernehmer haben gemäß § 11 Abs. 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2003 jährlich bis spätestens 31. März des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln.
+Erstübernehmer haben gemäß § 11 Abs. 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2003 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln.
 Diese Meldung hat ua. Angaben über die Anzahl der im Berichtszeitraum zurückgenommenen Altfahrzeuge unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern und die Masse der (entweder selbst oder auf nachgelagerten Verwertungsstufen) wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten und nach Übernehmer, zu enthalten.
 ____________________________________________________________________
 Meldung gemäß § 11 Abs. 1
@@ -689,7 +689,7 @@ ______________________________________
 PLZ Ort Staat
 ____________________________________________________________________
 - 8. Meldung gemäß § 12 Abs. 1 Z 1
-Inhaber von Anfallstellen haben gemäß § 12 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der angefallenen Altfahrzeuge gesammelt pro Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres zu melden. Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Wochen nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
+Inhaber von Anfallstellen haben gemäß § 12 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der angefallenen Altfahrzeuge gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden. Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
 ____________________________________________________________________
 Anfallstellenmeldung gemäß § 12 Abs. 1 Z 1
 ____________________________________________________________________
