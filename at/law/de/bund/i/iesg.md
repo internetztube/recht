@@ -74,6 +74,15 @@ Der jeweilige Grenzbetrag ist um die, vom Arbeitgeber bzw. der Masse auf den Ein
 - 3. die Antragsfrist gemäß § 6 Abs. 1 mit der Zustellung des dem Anspruchsberechtigten gegenüber rechtskräftig gewordenen Urteiles zu laufen beginnt und
 - 4. ein Übergang des Anspruches (§ 11) nicht stattfindet.
 
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40065245","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+
+Insolvenz-Ausfallgeld für Übertragungsbeträge
+§ 1b. (1) Insolvenz-Ausfallgeld gebührt auch für Übertragungsbeträge nach § 47 Abs. 3 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, bei Vorliegen eines Insolvenztatbestandes nach § 1 Abs. 1.
+(2) Der Anspruch auf Insolvenz-Ausfallgeld umfasst die zum Stichtag (§ 3 Abs. 1) noch aushaftenden Übertragungsbeträge, soweit diese die zum Stichtag fiktiv bei Anwendung der im § 47 Abs. 1 BMVG angeführten Rechtsvorschriften oder Vertragsbedingungen gebührenden Monatsentgelte an Abfertigung unter Beachtung der Grenzbeträge gemäß § 1 Abs. 4a nicht übersteigen.
+(3) Die MV-Kasse hat dem Arbeitnehmer auf sein Verlangen eine schriftliche Bestätigung über die vom Arbeitgeber bis zum Stichtag (§ 3 Abs. 1) einbezahlten Übertragungsbeträge auszufolgen. Wird die MV-Kasse innerhalb von sechs Monaten nach dem Stichtag um die Ausfolgung einer solchen schriftlichen Bestätigung ersucht, beginnt die Frist zur Beantragung von Insolvenz-Ausfallgeld für aushaftende Übertragungsbeträge mit der Zustellung dieser Bestätigung zu laufen. Der Arbeitnehmer hat diese Bestätigung und die Vereinbarung gemäß § 47 Abs. 1 BMVG der zuständigen Geschäftsstelle vorzulegen.
+(4) Das für Übertragungsbeträge zuerkannte Insolvenz-Ausfallgeld ist an die MV-Kasse zu zahlen; der MV-Kasse ist auch eine Abschrift des Zuerkennungsbescheides zu übermitteln.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12112720","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
 
@@ -302,12 +311,11 @@ Vertretung von Anspruchsberechtigten
 (2) Der im Abs. 1 genannte Pauschalbetrag ist mit Wirkung ab 1. Jänner des Jahres 2003 und jedes darauffolgenden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen und kaufmännisch auf einen vollen Eurobetrag zu runden. Der neue Pauschalbetrag gilt hinsichtlich der in diesem Kalenderjahr vertretenen Anspruchsberechtigten.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR40047270","since":"2003-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"§ 13d","id":"NOR40065246","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
 
 Beiträge nach dem Betrieblichen Mitarbeitervorsorgegesetz
 § 13d. (1) Für die vom Arbeitgeber zu leistenden Beiträge gemäß § 6 Abs. 1 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, oder nach gleichartigen österreichischen Rechtsvorschriften gilt § 13a mit der Maßgabe, dass an die Stelle der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung die MV-Kassenbeiträge treten.
-(2) Für die vom Arbeitgeber zu leistenden Übertragungsbeträge gemäß § 47 Abs. 3 BMVG oder nach gleichartigen österreichischen Rechtsvorschriften schuldet der Fonds der MV-Kasse die vom Arbeitgeber nicht bezahlten Beträge bis zu dem im § 1 Abs. 4a angeführten Ausmaß. § 13a Abs. 3 und 4 ist anzuwenden, wobei an die Stelle der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung die Übertragungsbeträge treten und an die Stelle des Sozialversicherungsträgers die MV-Kasse tritt.
-(3) Abs. 1 gilt für die dem Sachbereich der Abfertigungsregelung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz unterliegenden Arbeitnehmer (Lehrlinge) und die diese beschäftigenden Betriebe (Unternehmungen) mit der Maßgabe, dass an die Stelle des Sozialversicherungsträgers die Bauarbeiter-Urlaubs- und Abfertigungskasse tritt.
+(2) Abs. 1 gilt für die dem Sachbereich der Abfertigungsregelung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz unterliegenden Arbeitnehmer (Lehrlinge) und die diese beschäftigenden Betriebe (Unternehmungen) mit der Maßgabe, dass an die Stelle des Sozialversicherungsträgers die Bauarbeiter-Urlaubs- und Abfertigungskasse tritt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40053767","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
