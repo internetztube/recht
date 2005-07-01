@@ -2902,7 +2902,7 @@ Die Anwendbarkeit von Bestimmungen der Abs. 1a bis 8 schließt eine Anwendung de
   - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
   - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
 - 3. spätestens drei Monate vor Ablauf einer Karenz nach dem MSchG oder dem VKG oder
-- 4. während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG
+- 4. während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
 das Dienstverhältnis kündigt.
 (3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 (3b) Abweichend von Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
@@ -2926,7 +2926,7 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
-(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
 (4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
 - 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
