@@ -156,7 +156,7 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
 (2) Darüber hinaus dürfen militärische Organe im Wachdienst, sofern nicht Abs. 1 anzuwenden ist, Personen, die sich in einem militärischen Bereich oder im unmittelbaren Nahbereich eines Standortes von Heeresgut ohne ausreichende Begründung aufhalten, nach Maßgabe wichtiger militärischer Erfordernisse aus diesem Bereich wegweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40058764","since":"2005-01-01","amended_by":"BGBl. I Nr. 133/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40065384","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
 **Vorläufige Festnahme**
 § 11. (1) Militärische Organe im Wachdienst dürfen Personen vorläufig festnehmen, wenn hinreichende Gründe für die Annahme vorliegen, dass diese Personen einen Angriff gegen militärische Rechtsgüter ausführen oder unmittelbar vorher ausgeführt haben, der den Verdacht einer mit gerichtlicher Strafe bedrohten Handlung begründet, für deren Verfolgung der Gerichtshof erster Instanz zuständig ist.
@@ -177,7 +177,7 @@ Im Falle des Abs. 1 ist vor einer solchen Überstellung unverzüglich der Staats
 - 1. ein Angehöriger oder eine sonstige Person seines Vertrauens und
 - 2. ein Rechtsbeistand.
 Über dieses Recht ist der Festgenommene zu belehren.
-(7) Der Festgenommene ist unmittelbar vor einer allfälligen Abschließung in einem Haftraum zu durchsuchen. Er hat für die Dauer der Festhaltung Anspruch auf unentgeltliche Verpflegung. Zusätzlich zu dieser Verpflegung dürfen Nahrungs- oder Genussmittel nicht mitgenommen werden.
+(7) Der Festgenommene darf durchsucht werden, um zu gewährleisten, dass er während der Festhaltung weder seine eigene noch die körperliche Sicherheit anderer Personen gefährdet und nicht flüchtet. Er hat für die Dauer der Festhaltung Anspruch auf unentgeltliche Verpflegung. Zusätzlich zu dieser Verpflegung dürfen Nahrungs- oder Genussmittel nicht mitgenommen werden.
 (8) Ein Festgenommener ist in einem einfach und zweckmäßig eingerichteten Haftraum mit ausreichendem Luftraum und genügender Helligkeit unterzubringen. Dem Festgenommenen ist die erforderliche Gelegenheit zur Körperpflege und zum Aufsuchen der Toilettenanlagen zu geben.
 
 ## § 12
@@ -364,7 +364,7 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
 (3) Im Falle einer Verlässlichkeitsprüfung nach § 23 Abs. 3 Z 1 haben sich die Ermittlungen auf die Überprüfung der Verlässlichkeitserklärung zu beschränken. Widersprechen die Ergebnisse solcher Ermittlungen der Verlässlichkeitserklärung, so ist dem Betroffenen Gelegenheit zu einer Äußerung zu geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40047416","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40065385","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
 **Übermittlung**
 § 25. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen Daten übermitteln
@@ -373,9 +373,10 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
 - 3. ausländischen öffentlichen Dienststellen oder internationalen Organisationen oder sonstigen zwischenstaatlichen Einrichtungen, soweit dies
   - a) auf einer völkerrechtlichen Verpflichtung beruht oder
   - b) eine wesentliche Voraussetzung für die Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr darstellt.
-(1a) Eine Datenübermittlung an andere als militärische Dienststellen ist jedenfalls unzulässig, sofern
+(1a) Eine Datenübermittlung ist jedenfalls unzulässig, sofern
 - 1. für die übermittelnde Stelle Hinweise bestehen, dass hiedurch der Schutz des Redaktionsgeheimnisses nach § 31 Abs. 1 des Mediengesetzes, BGBl. Nr. 314/1981, umgangen würde, oder
 - 2. durch ein Bekanntwerden der Daten die nationale Sicherheit oder die Sicherheit von Personen gefährdet würde.
+Die Unzulässigkeit einer Datenübermittlung nach Z 2 gilt nicht hinsichtlich anderer militärischer Dienststellen.
 (2) Eine Übermittlung nach Abs. 1 Z 3 darf, soweit dies zur Gewährleistung der Beachtung von Grundsätzen des Datenschutzes erforderlich ist, unter Auflagen geschehen. Eine solche Übermittlung ist jedenfalls unzulässig, sofern Grund zur Annahme besteht, dass
 - 1. hiedurch wesentliche Interessen der Republik Österreich verletzt werden oder
 - 2. überwiegende schutzwürdige Interessen des Betroffenen oder Dritter verletzt werden oder
@@ -740,12 +741,12 @@ Besteht an einem Leistungsgegenstand ein Eigentumsvorbehalt, so ist auch die Per
 (5) Wird die Klage auf Grund des Bestehens einer Rückersatzpflicht abgewiesen, so ist dem Kläger in dieser Entscheidung der Rückersatz an den Bund aufzuerlegen. Dabei ist eine angemessene Leistungsfrist festzusetzen. Eine Anordnung von Ratenzahlungen ist zulässig. Eine Anfechtung der gerichtlichen Entscheidung hinsichtlich der Leistungsfrist oder der Ratenanordnung ist nicht zulässig.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40056557","since":"2004-10-07","amended_by":"BGBl. I Nr. 119/2004"} -->
+<!-- {"label":"§ 50","id":"NOR40065386","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
 **Entschädigung für eine Inanspruchnahme von Leistungen**
 § 50. (1) Eine Entschädigung nach § 46 ist dem Grunde und der Höhe nach in einer schriftlichen Vereinbarung mit dem Anspruchsberechtigten zu bestimmen. Sofern eine derartige Vereinbarung nicht zustande kommt, ist die Entschädigung gerichtlich festzustellen.
 (2) Der Entschädigungswerber hat das nach § 3 AVG örtlich zuständige Militärkommando schriftlich aufzufordern, mit ihm binnen drei Monaten nach Einlangen dieser Aufforderung eine Vereinbarung über die Entschädigung zu schließen. Nach Ablauf dieser Frist darf er einen Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbringen.
-(3) Auf das gerichtliche Entschädigungsverfahren sind § 24, § 25 Abs. 1 bis 3 und 5, § 28, § 29 Abs. 1 und 3, § 30, § 31 sowie § 44 des Eisenbahnenteignungsgesetzes (EisenbEntG 1954), BGBl. Nr. 71/1954, anzuwenden.
+(3) Auf das gerichtliche Entschädigungsverfahren sind § 18 Abs. 2, § 24, § 25 Abs. 1, § 29 Abs. 1 und 3, § 30, § 31 sowie § 44 des Eisenbahn-Enteignungsentschädigungsgesetzes (EisbEG), BGBl. Nr. 71/1954, anzuwenden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40033192","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
