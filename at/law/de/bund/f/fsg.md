@@ -648,7 +648,11 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 - 1. die Lenkberechtigung zu entziehen oder
 - 2. die Gültigkeit der Lenkberechtigung durch Auflagen, Befristungen oder zeitliche, örtliche oder sachliche Beschränkungen einzuschränken. Diese Einschränkungen sind gemäß § 13 Abs. 2 in den Führerschein einzutragen.
 (2) Die Entziehung oder Einschränkung der Lenkberechtigung kann auch nur hinsichtlich bestimmter Klassen ausgesprochen werden, wenn der Grund für die Entziehung oder Einschränkung nur mit der Eigenart des Lenkens dieser bestimmten Klasse zusammenhängt. Die Entziehung bestimmter Klassen ist, wenn zumindest noch eine weitere Lenkberechtigung aufrecht bleibt, in den Führerschein einzutragen. Eine Entziehung der Lenkberechtigung für die Klasse B zieht jedenfalls eine Entziehung für die Klassen C (C1) und D nach sich, eine Entziehung einer der Klassen C (C1) oder D zieht die Entziehung der jeweils anderen Klasse nach sich.
-(3) Bei der Entziehung oder Einschränkung der Lenkberechtigung kann die Behörde begleitende Maßnahmen (Nachschulung und dgl.) oder die Beibringung eines amtsärztlichen Gutachtens über die gesundheitliche Eignung anordnen. Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a eine Nachschulung anzuordnen, wenn die Entziehung in der Probezeit (§ 4) oder wegen einer Übertretung gemäß § 99 Abs. 1 oder 1a StVO 1960 erfolgt. Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde die Anordnung der Absolvierung der fehlenden Stufe(n) gemäß § 4c Abs. 2 nicht befolgt oder wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder wurde bei diesen Maßnahmen die Mitarbeit unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen.
+(3) Bei der Entziehung oder Einschränkung der Lenkberechtigung kann die Behörde begleitende Maßnahmen (Nachschulung und dgl.) oder die Beibringung eines amtsärztlichen Gutachtens über die gesundheitliche Eignung anordnen. Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a eine Nachschulung anzuordnen:
+- 1. wenn die Entziehung in der Probezeit (§ 4) erfolgt,
+- 2. wegen einer zweiten in § 7 Abs. 3 Z 4 genannten Übertretung innerhalb von zwei Jahren oder
+- 3. wegen einer Übertretung gemäß § 99 Abs. 1 oder 1a StVO 1960.
+Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde die Anordnung der Absolvierung der fehlenden Stufe(n) gemäß § 4c Abs. 2 nicht befolgt oder wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder wurde bei diesen Maßnahmen die Mitarbeit unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen.
 (3a) Stellt sich im Laufe des gemäß Abs. 3 zweiter und vierter Satz durchgeführten Entziehungsverfahrens heraus, dass der Betreffende von Alkohol abhängig ist, ist von einer Anordnung oder Absolvierung der noch nicht durchgeführten Untersuchungen oder Maßnahmen abzusehen.
 (4) Bestehen Bedenken, ob die Voraussetzungen der gesundheitlichen Eignung noch gegeben sind, ist ein von einem Amtsarzt erstelltes Gutachten gemäß § 8 einzuholen und gegebenenfalls die Lenkberechtigung einzuschränken oder zu entziehen. Bei Bedenken hinsichtlich der fachlichen Befähigung ist ein Gutachten gemäß § 10 einzuholen und gegebenenfalls die Lenkberechtigung zu entziehen. Leistet der Besitzer der Lenkberechtigung innerhalb der festgesetzten Frist einem rechtskräftigen Bescheid, mit der Aufforderung, sich ärztlich untersuchen zu lassen, die zur Erstattung des ärztlichen Gutachtens erforderlichen Befunde zu erbringen oder die Fahrprüfung neuerlich abzulegen, keine Folge, ist ihm die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
 (5) Die Nachschulungen dürfen nur von gemäß § 36 hiezu ermächtigten Einrichtungen durchgeführt werden. Der Bundesminister für Verkehr, Innovation und Technologie hat, dem Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
@@ -666,24 +670,21 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 **Dauer der Entziehung**
 § 25. (1) Bei der Entziehung ist auch auszusprechen, für welchen Zeitraum die Lenkberechtigung entzogen wird. Dieser ist auf Grund der Ergebnisse des Ermittlungsverfahrens festzusetzen. Endet die Gültigkeit der Lenkberechtigung vor dem Ende der von der Behörde prognostizierten Entziehungsdauer, so hat die Behörde auch auszusprechen, für welche Zeit nach Ablauf der Gültigkeit der Lenkberechtigung keine neue Lenkberechtigung erteilt werden darf.
 (2) Bei einer Entziehung wegen mangelnder gesundheitlicher Eignung ist die Dauer der Entziehung auf Grund des gemäß § 24 Abs. 4 eingeholten Gutachtens für die Dauer der Nichteignung festzusetzen.
-(3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens drei Monaten festzusetzen.
+(3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens 3 Monaten festzusetzen. Sind für die Person, der die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit zu entziehen ist, zum Zeitpunkt der Entziehung im Vormerksystem (§ 30a) Delikte vorgemerkt, so ist für jede dieser im Zeitpunkt der Entziehung bereits eingetragenen Vormerkungen die Entziehungsdauer um zwei Wochen zu verlängern; davon ausgenommen sind Entziehungen auf Grund des § 7 Abs. 3 Z 14 und 15.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40063415","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **Sonderfälle der Entziehung**
-§ 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen. Wenn jedoch
-- 1. auch eine der in § 7 Abs. 3 Z 3 bis 7 genannten Übertretungen vorliegt, oder
-- 2. der Lenker bei Begehung dieser Übertretung einen Verkehrsunfall verschuldet hat, oder
-- 3. der Alkoholgehalt des Blutes 1,2 g/l (1,2 Promille) oder mehr, aber weniger als 1,6 g/l (1,6 Promille), oder der Alkoholgehalt der Atemluft 0,6 mg/l oder mehr, aber weniger als 0,8 mg/l, beträgt,
-so hat die Entziehungsdauer mindestens drei Monate zu betragen.
-(2) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1 StVO 1960 begangen, so ist die Lenkberechtigung für die Dauer von mindestens vier Monaten zu entziehen.
-(3) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung - sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder nicht mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder auch eine Übertretung gemäß Abs. 1, 2 oder 4 vorliegt - hat die Entziehungsdauer zwei Wochen, bei der zweiten Begehung einer derartigen Übertretung innerhalb von zwei Jahren ab der ersten Begehung sechs Wochen zu betragen.
-(4) Beträgt bei einem Lenker eines Kraftfahrzeuges der Alkoholgehalt des Blutes 0,5 g/l (0,5 Promille) oder mehr aber weniger als 0,8 g/l (0,8 Promille) oder der Alkoholgehalt der Atemluft 0,25 mg/l oder mehr, aber weniger als 0,4 mg/l, und ist dies der zweite Verstoß gegen § 14 Abs. 8 innerhalb eines Zeitraumes von zwölf Monaten ab dem ersten Verstoß, und liegt bei keinem der Verstöße auch eine Übertretung gemäß § 99 Abs. 1 bis 1b StVO 1960 vor, so ist ihm die Lenkberechtigung für mindestens drei Wochen zu entziehen; bei einem dritten derartigen Verstoß innerhalb desselben Zeitraumes für die Dauer von mindestens vier Wochen.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 81/2002)
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 81/2002)
-(7) Eine Entziehung gemäß Abs. 3 und 4 darf erst ausgesprochen werden, wenn das Strafverfahren in erster Instanz durch Strafbescheid abgeschlossen ist. Bei erstmaligen Entziehungen gemäß Abs. 3 und 4 darf die Behörde keine begleitenden Maßnahmen anordnen, es sei denn, die Übertretung erfolgte durch einen Probeführerscheinbesitzer.
-(8) Eine Übertretung gemäß Abs. 1 und 2 gilt als erstmalig, wenn eine vorher begangene Übertretung der gleichen Art zum Zeitpunkt der Begehung der neuerlichen Übertretung getilgt ist.
+§ 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gem. § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen.
+Wenn jedoch
+- 1. auch eine der in § 7 Abs. 3 Z 3 bis 6 genannten Übertretungen vorliegt, oder
+- 2. der Lenker bei Begehung dieser Übertretung einen Verkehrsunfall verschuldet hat,
+so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zweiter Satz ist in allen Fällen sinngemäß anzuwenden.
+(2) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges eine Übertretung gem. § 99 Abs. 1 StVO 1960 begangen, so ist die Lenkberechtigung für die Dauer von mindestens vier Monaten zu entziehen; § 25 Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
+(3) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung - sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder nicht mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder auch eine Übertretung gemäß Abs. 1 oder 2 vorliegt - hat die Entziehungsdauer zwei Wochen, bei der zweiten Begehung einer derartigen Übertretung innerhalb von zwei Jahren ab der ersten Begehung sechs Wochen zu betragen.
+(4) Eine Entziehung gemäß Abs. 3 darf erst ausgesprochen werden, wenn das Strafverfahren in erster Instanz durch Strafbescheid abgeschlossen ist. Bei erstmaligen Entziehungen gemäß Abs. 3 darf die Behörde keine begleitenden Maßnahmen anordnen, es sei denn, die Übertretung erfolgte durch einen Probeführerscheinbesitzer.
+(5) Eine Übertretung gemäß Abs. 1 gilt als erstmalig, wenn eine vorher begangene Übertretung der gleichen Art zum Zeitpunkt der Begehung der neuerlichen Übertretung getilgt ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40030476","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
@@ -725,6 +726,57 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen.
 § 30. (1) Besitzern von ausländischen Lenkberechtigungen kann das Recht, von ihrem Führerschein in Österreich Gebrauch zu machen, aberkannt werden, wenn Gründe für eine Entziehung der Lenkberechtigung vorliegen. Die Aberkennung des Rechts, vom Führerschein Gebrauch zu machen, ist durch ein Lenkverbot entsprechend § 32 auszusprechen. Für die Aberkennung ist die Behörde zuständig, in deren örtlichem Wirkungsbereich der Führerscheinbesitzer seinen Aufenthalt hat; sie hat den Führerschein abzunehmen und bis zum Ablauf der festgesetzten Frist oder bis zur Ausreise des Besitzers zurückzubehalten, falls nicht gemäß Abs. 2 vorzugehen ist. Hat der betroffene Lenker keinen Wohnsitz in Österreich, ist seiner Wohnsitzbehörde auf Anfrage von der Behörde, die das Verfahren durchgeführt hat, Auskunft über die Maßnahme der Aberkennung zu erteilen.
 (2) Betrifft das Verfahren gemäß Abs. 1 den Besitzer eines Führerscheines, der in einem Staat ausgestellt wurde, der Vertragspartei eines Übereinkommens über die gegenseitige Anerkennung einer Maßnahme bei Verkehrsdelikten ist, so ist dessen Führerschein zusammen mit einer Sachverhaltsdarstellung an den Herkunftstaat zu übermitteln, wenn die Aberkennung auf Grund eines in diesem Übereinkommen genannten Deliktes erfolgt ist.
 (3) Betrifft das Verfahren gemäß Abs. 1 den Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung, der seinen Hauptwohnsitz nach Österreich verlegt hat, so hat die Behörde eine Entziehung auszusprechen und den Führerschein des Betroffenen einzuziehen und der Ausstellungsbehörde zurückzustellen. Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung und Ausfolgung eines österreichischen Führerscheines gemäß § 15 Abs. 3 zu stellen, oder, falls die Entziehungsdauer mehr als 18 Monate war, auf Erteilung einer österreichischen Lenkberechtigung.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40063416","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+
+**6. Abschnitt**
+**Vormerksystem - Maßnahmen gegen Risikolenker**
+**Vormerksystem**
+§ 30a. (1) Hat ein Kraftfahrzeuglenker eines der in Abs. 2 angeführten Delikte begangen, so ist unabhängig von einer verhängten Verwaltungsstrafe, einer etwaigen Entziehung der Lenkberechtigung oder sonstiger angeordneter Maßnahmen eine Vormerkung im Örtlichen Führerscheinregister einzutragen. Die Vormerkung ist auch dann einzutragen, wenn das in Abs. 2 genannte Delikt den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung verwirklicht. Für die Vornahme der Eintragung ist die Rechtskraft des gerichtlichen oder des Verwaltungsstrafverfahrens abzuwarten. Die Eintragung der Vormerkung ist von der das Verwaltungsstrafverfahren führenden Behörde, im Fall einer gerichtlichen Verurteilung von der Behörde des Hauptwohnsitzes vorzunehmen und gilt ab dem Zeitpunkt der Deliktsetzung. Der Lenker ist über die Eintragung und den sich daraus möglicherweise ergebenden Folgen durch einen Hinweis im erstinstanzlichen Strafbescheid zu informieren.
+(2) Folgende Delikte sind gemäß Abs. 1 vorzumerken:
+- 1. Übertretungen des § 14 Abs. 8;
+- 2. Übertretungen des § 20 Abs. 5;
+- 3. Übertretungen des § 21 Abs. 3;
+- 4. Übertretungen des § 9 Abs. 2 oder § 38 Abs. 4 dritter Satz StVO, wenn Fußgänger, die Schutzwege vorschriftsmäßig benützen, gefährdet werden;
+- 5. Übertretungen des § 18 Abs. 1 StVO, sofern die Übertretung mit technischen Messgeräten festgestellt wurde und der zeitliche Sicherheitsabstand 0,2 Sekunden oder mehr aber weniger als 0,4 Sekunden betragen hat;
+- 6. Übertretungen des § 19 Abs. 7 i.V.m. Abs. 4 StVO, wenn der Vorrangverletzung die Nichtbeachtung eines Vorschriftszeichens gem. § 52 lit. c Z 24 StVO zu Grunde liegt und dadurch die Lenker anderer Fahrzeuge zu unvermitteltem Bremsen oder zum Ablenken ihrer Fahrzeuge genötigt werden;
+- 7. Übertretungen des § 38 Abs. 5 StVO, wenn dadurch Lenker von Fahrzeugen, für die gem. § 38 Abs. 4 StVO auf Grund grünen Lichts “freie Fahrt” gilt, zu unvermitteltem Bremsen oder zum Ablenken ihrer Fahrzeuge genötigt werden;
+- 8. Übertretungen des § 46 Abs. 4 lit. d StVO unter Verwendung mehrspuriger Kraftfahrzeuge, wenn damit eine Behinderung von Einsatzfahrzeugen, Fahrzeugen des Straßendienstes, der Straßenaufsicht oder des Pannendienstes verbunden ist;
+- 9. Übertretungen des § 52 lit. a Z 7e StVO in Tunnelanlagen;
+- 10. Übertretungen der Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln, BGBl. II Nr. 395/2001;
+- 11. Übertretungen des § 16 Abs. 2 lit. e und f und § 19 Abs. 1 erster Satz der Eisenbahn-Kreuzungsverordnung 1961, BGBl. Nr. 2/1961 idF BGBl. Nr. 123/1988;
+- 12. Übertretungen des § 102 Abs. 1 KFG 1967, wenn ein Fahrzeug gelenkt wird, dessen technischer Zustand oder dessen nicht entsprechend gesicherte Beladung eine Gefährdung der Verkehrssicherheit darstellt, sofern die technischen Mängel oder die nicht entsprechend gesicherte Beladung dem Lenker vor Fahrtantritt auffallen hätten müssen;
+- 13. Übertretungen des § 106 Abs. 1a und 1b KFG 1967.
+(3) Werden zwei oder mehrere der in Abs. 2 angeführten Delikte in Tateinheit begangen, so zählt die Eintragung in das Örtliche Führerscheinregister als eine Vormerkung.
+(4) Die in den § 7 Abs. 3 Z 14 oder 15, § 25 Abs. 3 zweiter Satz oder § 30b genannten Rechtsfolgen treten nur dann ein, wenn die die jeweiligen Rechtsfolgen auslösenden Delikte innerhalb von zwei Jahren begangen wurden. Wurde eine Entziehung gemäß § 7 Abs. 3 Z 14 oder 15 ausgesprochen, so sind die dieser Entziehung zugrunde liegenden Vormerkungen künftig nicht mehr zu berücksichtigen. Wurde die Entziehung der Lenkberechtigung wegen einer der in § 7 Abs. 3 genannten bestimmten Tatsache ausgesprochen, so sind später eingetragene Vormerkungen aufgrund von Delikten, die vor dem Zeitpunkt der Entziehung der Lenkberechtigung begangen wurden, hinsichtlich der Rechtsfolgen des § 25 Abs. 3 zweiter Satz, des § 30b oder hinsichtlich der sonstigen Entziehungsdauer nicht mehr zu berücksichtigen.
+(5) Wenn sich ergibt, dass eine Vormerkung gemäß Abs. 1 zu Unrecht erfolgte, so ist diese Eintragung unverzüglich zu löschen.
+
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR40063417","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+
+**Besondere Maßnahmen**
+§ 30b. (1) Unbeschadet einer etwaigen Entziehung der Lenkberechtigung ist eine besondere Maßnahme gemäß Abs. 3 anzuordnen:
+- 1. wenn zwei oder mehrere der im § 30a Abs. 2 genannten Delikte in Tateinheit (§ 30a Abs. 3) begangen werden oder
+- 2. anlässlich einer zweiten zu berücksichtigenden Vormerkung (§ 30a Abs. 4) wegen eines der in § 30a Abs. 2 genannten Delikte, sofern wegen des ersten Deliktes nicht bereits eine Maßnahme gemäß Z 1 angeordnet wurde.
+(2) Von der Anordnung einer besonderen Maßnahme ist jedoch Abstand zu nehmen, wenn
+- 1. die Voraussetzungen des § 7 Abs. 3 Z 14 oder 15 vorliegen oder
+- 2. eine Nachschulung gemäß § 4 Abs. 3 angeordnet wird oder
+- 3. eine begleitende Maßnahme gemäß § 24 Abs. 3 angeordnet wird.
+(3) Als besondere Maßnahmen kommen die Teilnahme an
+- 1. Nachschulungen gemäß der Verordnung des Bundesministers für Verkehr, Innovation und Technologie über verkehrspsychologische Nachschulungen (Nachschulungsverordnung - FSG-NV), BGBl. II Nr. 357/2002,
+- 2. Perfektionsfahrten gemäß § 13a der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung - FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004,
+- 3. das Fahrsicherheitstraining gemäß § 13b der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung - FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004,
+- 4. Vorträgen oder Seminaren über geeignete Ladungssicherungsmaßnahmen oder
+- 5. Unterweisungen in lebensrettenden Sofortmaßnahmen gemäß § 6 der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung - FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004
+in Betracht. Die zu absolvierende Maßnahme ist von der Behörde festzusetzen, wobei darauf Bedacht zu nehmen ist, dass die Maßnahme geeignet ist, im Wesentlichen den Unrechtsgehalt der gesetzten Delikte aufzuarbeiten. Es ist jene Maßnahme zu wählen, die für den Betroffenen am besten geeignet ist, sich mit seinem Fehlverhalten auseinanderzusetzen, sich die Gefahren im Straßenverkehr bewusst zu machen und durch entsprechende Bewusstseinsbildung, auch im Hinblick auf die Notwendigkeit einer unfallvermeidenden defensiven Fahrweise und die fahrphysikalischen Grenzen beim Betrieb eines Kraftfahrzeuges, einen Rückfall in weitere Verkehrsverstöße zu vermeiden.
+(4) Der von der Anordnung der besonderen Maßnahme Betroffene hat der Behörde eine Bestätigung jener Einrichtung, bei der die besondere Maßnahme absolviert wurde, über die Teilnahme und seine Mitarbeit vorzulegen.
+(5) Wurde die Anordnung der Teilnahme an besonderen Maßnahmen gemäß Abs. 1 innerhalb der von der Behörde festgesetzten Frist nicht befolgt oder bei diesen Maßnahmen die Mitarbeit unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
+(6) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die näheren Bestimmungen festzusetzen über
+- 1. den Inhalt und zeitlichen Umfang der in Abs. 3 genannten Maßnahmen,
+- 2. die zur Durchführung dieser Maßnahmen berechtigten Personen und Stellen,
+- 3. die Zuordnung der in § 30a Abs. 2 genannten Delikte zur jeweils geeigneten Maßnahme und
+- 4. die Kosten der Maßnahme.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40063568","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
@@ -799,7 +851,7 @@ Das Lenken eines Motorfahrrades, vierrädrigen Leichtkraftfahrzeuges oder Invali
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40063552","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
-**7. Abschnitt**
+**8. Abschnitt**
 **Sachverständige und Behörden**
 **Sachverständige**
 § 34. (1) Der Landeshauptmann hat zur Begutachtung
@@ -907,7 +959,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40063553","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
-**9. Abschnitt**
+**10. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
 **Bisher erworbene Rechte und Umtausch von Führerscheinen in**
 **Führerscheine nach diesem Bundesgesetz**
