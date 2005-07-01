@@ -101,13 +101,13 @@ festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werde
 (3) Den Sicherheitsdirektionen obliegt darüber hinaus die unverzügliche Information des zuständigen Militärkommandos im Falle militärischer Grenzverletzungen, die Koordinierung der Grenzkontrollbehörden im Lande sowie die Anordnung von Maßnahmen verstärkter Überwachung der Bundesgrenze, wie etwa von Schwerpunktaktionen. Soweit sich staatsvertraglich nichts anderes ergibt, obliegt den Sicherheitsdirektionen außerdem die Herstellung der Kontakte mit den Behörden von Nachbarstaaten in Grenzkontrollangelegenheiten und die Untersuchung von Grenzzwischenfällen im Zusammenwirken mit den Behörden des Nachbarstaates sowie die Veranlassung der notwendigen Maßnahmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40051388","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40060722","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Organe des öffentlichen Sicherheitsdienstes
+**Organe des öffentlichen Sicherheitsdienstes**
 § 9. (1) Die für die Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes zuständigen Behörden können hiefür die ihnen beigegebenen und zugeteilten, die Bezirksverwaltungsbehörden auch die ihnen unmittelbar unterstellten Organe des öffentlichen Sicherheitsdienstes einsetzen.
 (2) Die Sicherheitsdirektion darf für die Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes
-- 1. unter besonderen Verhältnissen auch die ihr unmittelbar unterstellten Organe der Bundesgendarmerie heranziehen;
-- 2. in den Fällen des § 8 Abs. 2 alle für die nachgeordneten Behörden Exekutivdienst versehenden Organe des öffentlichen Sicherheitsdienstes, die ihr selbst beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes sowie die ihr unmittelbar unterstellten Organe der Bundesgendarmerie heranziehen.
+- 1. unter besonderen Verhältnissen auch die ihr unmittelbar unterstellten Organe der Bundespolizei heranziehen;
+- 2. in den Fällen des § 8 Abs. 2 alle für die nachgeordneten Behörden Exekutivdienst versehenden Organe des öffentlichen Sicherheitsdienstes, die ihr selbst beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes sowie die ihr unmittelbar unterstellten Organe der Bundespolizei heranziehen.
 (3) Wenn ein Grenzkontrollbereich im örtlichen Wirkungsbereich mehrerer Behörden liegt, kann der Bundesminister für Inneres unter Bedachtnahme auf die möglichst zweckmäßige, einfache und kostensparende Gestaltung des Exekutivdienstes durch Verordnung die Organe des öffentlichen Sicherheitsdienstes einer der beteiligten Behörden zur Handhabung des Exekutivdienstes auch im örtlichen Wirkungsbereich anderer Behörden ermächtigen; sie werden dann als Organe der jeweils örtlich zuständigen Behörde tätig. Solche Verordnungen sind durch Anschlag an den Amtstafeln der beteiligten Behörden und der zugehörigen Grenzübergangsstelle kundzumachen, sofern diese im Inland gelegen ist. Der Anschlag ist vier Wochen auszuhängen.
 (4) Die Organe des öffentlichen Sicherheitsdienstes dürfen in Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz zur Vornahme unaufschiebbarer Amtshandlungen die Grenze des örtlichen Wirkungsbereiches der zuständigen Behörde aus eigener Macht überschreiten. Sie werden hiebei als Organe der örtlich zuständigen Behörde tätig.
 
