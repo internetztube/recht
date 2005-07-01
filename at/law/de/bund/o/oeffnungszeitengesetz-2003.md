@@ -21,13 +21,13 @@ language_status: "official"
 (3) Die Bestimmungen dieses Bundesgesetzes gelten auch für die Kleinverkaufsstellen der land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften, deren Tätigkeit lediglich gemäß § 2 Abs. 1 Z 4 GewO 1994 von deren Bestimmungen ausgenommen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40042359","since":"2003-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40060669","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 § 2. Von den Bestimmungen dieses Bundesgesetzes sind ausgenommen
 - 1. die Warenabgabe aus Automaten;
 - 2. der Warenverkauf im Rahmen eines Gastgewerbes in dem im § 111 Abs. 4 Z 4 GewO 1994 bezeichneten Umfang;
 - 3. Tankstellen für den Verkauf von Betriebsstoffen für Kraftfahrzeuge sowie für den Kleinverkauf von im § 157 Abs. 1 Z 2 GewO 1994 angeführten Waren;
-- 4. Verkaufsstellen im Kasernenbereich, die Waren nur an Angehörige des Bundesheeres, der Gendarmerie oder der Bundespolizei und an die in der Kaserne tätigen Bediensteten abgeben (“Marketendereien”), und
+- 4. Verkaufsstellen im Kasernenbereich, die Waren nur an Angehörige des Bundesheeres oder der Bundespolizei und an die in der Kaserne tätigen Bediensteten abgeben (“Marketendereien”), und
 - 5. der Marktverkehr.
 
 ## § 3
