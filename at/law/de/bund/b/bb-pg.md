@@ -982,7 +982,7 @@ der Vollpension nicht überschreiten.
 - 3. § 37 Abs. 2 und 3 in der Fassung des Art. 17 Z 3 und 4 des Bundesgesetzes BGBl. I Nr. 142/2004.
 (7) Die Aufhebung des § 38 Abs. 1 Z 3 durch Art. 9 Z 5 des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für Todesfälle ab 1. Jänner 2004.
 (8) Die Aufhebung des § 37a gilt auch für Personen, die am 31. Dezember 2004 Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz hatten.
-(9) Die Aufhebung der §§ 38 bis 41 gilt für Todesfälle ab 1. Juli 2005.
+(9) § 38 und die Aufhebung der §§ 39 bis 41 gelten für Todesfälle ab 1. Juli 2005.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
