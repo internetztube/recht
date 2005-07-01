@@ -34,14 +34,14 @@ language_status: "official"
 (5) In der Abgabe ist der Betrag für die Hundemarke nicht enthalten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009912","since":"2004-05-01","amended_by":"LGBl. Nr. 7/2010"} -->
+<!-- {"label":"§ 3","id":"LBG40009913","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
 
 **§ 3**
 **Befreiungen**
 Der Hundeabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 nicht:
 - 1. Hunde unter 6 Wochen,
 - 2. Hunde, die nachweislich zur Führung Blinder und zum Schutz hilfloser Personen (Invalider) verwendet werden,
-- 3. Diensthunde der Polizei, Gendarmerie, Zollorgane und des Bundesheeres,
+- 3. Diensthunde der Bundespolizei, Zollorgane und des Bundesheeres,
 - 4. Nutzhunde, die zur tiergestützten Therapie von Menschen verwendet werden und hiefür ausgebildet sind.
 
 ## § 4
