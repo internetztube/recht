@@ -445,10 +445,10 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (5) Bei allen Tätigkeiten hat das Arbeitsmarktservice auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit unter dem Gesichtspunkt der bestmöglichen Erreichung des in § 29 genannten Zieles Bedacht zu nehmen. Zur Bewertung der Effizienz der Tätigkeit des Arbeitsmarktservice ist ein internes Controlling einzurichten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12108631","since":"1994-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40066208","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
-2. HAUPTSTÜCK
-Dienstleistungen
+**2. HAUPTSTÜCK**
+**Dienstleistungen**
 § 32. (1) Das Arbeitsmarktservice hat seine Leistungen in Form von Dienstleistungen zu erbringen, deren Zweck die Vermittlung von Arbeitsuchenden auf offene Stellen, die Beschäftigungssicherung und die Existenzsicherung im Sinne des § 29 ist.
 (2) Dienstleistungen zur Vorbereitung, Ermöglichung oder Erleichterung einer solchen Vermittlung oder Beschäftigungssicherung sind im besonderen
 - 1. Information über den Arbeitsmarkt und die Berufswelt,
@@ -460,7 +460,7 @@ Dienstleistungen
 - 7. Unterstützung von Unternehmen und Arbeitskräften bei der Schaffung und Erhaltung von Arbeitsplätzen.
 (3) Soweit das Arbeitsmarktservice Dienstleistungen im Sinne des Abs. 2 nicht selbst bereitstellen kann oder deren Bereitstellung unzweckmäßig oder unwirtschaftlich wäre, hat es dafür Vorsorge zu treffen, daß solche Leistungen auf Grund vertraglicher Vereinbarungen, zB durch Übertragung an geeignete Einrichtungen, auf andere Weise zur Verfügung gestellt werden. Dabei dürfen schutzwürdige Interessen Dritter im Sinne des § 1 Abs. 1 des Datenschutzgesetzes nicht verletzt werden.
 (4) Dienstleistungen sind grundsätzlich kostenlos. Für besondere Dienstleistungen, wie Testung und Vorauswahl von Bewerbern oder spezielle Werbemaßnahmen und Maßnahmen der Personalberatung für Betriebe, kann der Verwaltungsrat ein angemessenes Entgelt festsetzen, das dem Arbeitsmarktservice zufließt. Dienstleistungen für Arbeitnehmer, Arbeitslose und Arbeitsuchende sind jedenfalls kostenlos zu erbringen.
-(5) Sofern Dienstleistungen des Arbeitsmarktservice unter die Bestimmungen des § 9 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, fallen, gelten für sie die Bestimmungen der §§ 10, 11, 13 und 14 des Arbeitsmarktförderungsgesetzes.
+(5) Sofern Dienstleistungen des Arbeitsmarktservice unter die Bestimmungen des § 2 des Arbeitsmarktförderungsgesetzes (AMFG), BGBl. Nr. 31/1969, fallen, gelten für sie die Bestimmungen der §§ 3 bis 7 AMFG.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12108632","since":"1994-07-01"} -->
@@ -499,16 +499,15 @@ Besondere Eingliederungsbeihilfe
 (2) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen sowie der Art, Höhe und Dauer der Besonderen Eingliederungsbeihilfen festzulegen. Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40059434","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40066209","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
-2. ABSCHNITT
-Besondere Vorschriften für Beihilfen zur Deckung
-des Lebensunterhaltes
-Zweck und Leistungsumfang
+**2. ABSCHNITT**
+**Besondere Vorschriften für Beihilfen zur Deckung des Lebensunterhaltes**
+**Zweck und Leistungsumfang**
 § 35. (1) Ist Zweck der Beihilfe die Sicherung des Lebensunterhaltes während einer beruflichen Aus- oder Weiterbildung oder der Vorbereitung auf eine Arbeitsaufnahme (§ 34 Abs. 2 Z 2), kann eine Beihilfe in Form wiederkehrender Zahlungen zuerkannt werden (Beihilfe zur Deckung des Lebensunterhaltes).
 (2) Die Höhe der Beihilfe zur Deckung des Lebensunterhaltes vermindert sich um Leistungen aus der Arbeitslosenversicherung, die für den gleichen Zeitraum zustehen.
-(3) Für die Kranken- und Unfallversicherung der Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes gelten die §§ 40 bis 43 AlVG mit der Maßgabe, dass an die Stelle der Bezieher von Leistungen nach dem AlVG die Bezieher von Beihilfen zur Deckung des Lebensunterhaltes und an die Stelle der bezogenen Leistungen die bezogenen Beihilfen treten.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 136/2004)
+(3) Für die Kranken- und Unfallversicherung der Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes gelten die §§ 40 bis 43 und 51 Abs. 4 AlVG mit der Maßgabe, dass an die Stelle der Bezieher von Leistungen nach dem AlVG die Bezieher von Beihilfen zur Deckung des Lebensunterhaltes und an die Stelle der bezogenen Leistungen die bezogenen Beihilfen treten.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 136/2004)
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12108635","since":"1994-07-01"} -->
