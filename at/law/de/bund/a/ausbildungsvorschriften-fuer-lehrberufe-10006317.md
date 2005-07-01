@@ -69,111 +69,6 @@ Die Bestimmungen der Artikel I bis XIV (Anm.: jeder Artikel der Sammelnovelle BG
 **(Anm.: aus BGBl. Nr. 291/1979, zu BGBl. Nr. 171/1974)**
 Die Bestimmungen der Artikel I bis XVI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 291/1979 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40064616","since":"2005-04-01"} -->
-
-Anlage 1
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Binder
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge,
-Maschinen, Geräte, Vorrichtungen, Einrichtungen und Arbeitsbehelfe
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Bearbeitungs-, Verarbeitungs- und Verwendungsmöglichkeiten
---------------------------------------------------------------------
-Grundkenntnisse der Lagerung und Auswahl der ! -
-Werk- und Hilfsstoffe !
----------------------------------------------!----------------------
-Kenntnis der Gebinde- ! Kenntnis der Gebinde-! Kenntnis der Gebinde-
-formen ! formen ! formen
-----------------------!----------------------!----------------------
-Herstellen einer ! Herstellen einer ! -
-Lehre (Model) ! Lehre (Model) !
-----------------------!----------------------!----------------------
-- ! Zurichten von Dauben ! Zurichten von Dauben
-! und Böden ! und Böden
-----------------------!----------------------!----------------------
-Messen ! Messen ! Messen
-----------------------!----------------------!----------------------
-Anreißen ! - ! -
-----------------------!----------------------!----------------------
-Aufreißen ! Aufreißen ! Aufreißen
-----------------------!----------------------!----------------------
-Sägen ! Sägen ! -
-----------------------!----------------------!----------------------
-Hobeln ! Hobeln ! -
-----------------------!----------------------!----------------------
-Fügen ! Fügen ! Fügen
-----------------------!----------------------!----------------------
-Aufsetzen ! - ! -
-----------------------!----------------------!----------------------
-- ! - ! Feuern
-----------------------!----------------------!----------------------
-Gargeln ! Gargeln ! Gargeln
-----------------------!----------------------!----------------------
-Dübeln ! Dübeln ! -
-----------------------!----------------------!----------------------
-Leimen ! - ! -
-----------------------!----------------------!----------------------
-- ! - ! Fräsen
-----------------------!----------------------!----------------------
-Raspeln ! - ! -
-----------------------!----------------------!----------------------
-Feilen ! - ! -
-----------------------!----------------------!----------------------
-Bohren ! - ! -
-----------------------!----------------------!----------------------
-Nieten ! - ! -
-----------------------!----------------------!----------------------
-Hämmern ! - ! -
-----------------------!----------------------!----------------------
-Abbinden ! Abbinden ! -
-----------------------!----------------------!----------------------
-Abziehen ! Abziehen ! -
-----------------------!----------------------!----------------------
-Putzen ! Putzen ! -
-----------------------!----------------------!----------------------
-Schleifen ! Schleifen ! -
-----------------------!----------------------!----------------------
-- ! Behandeln der inneren! Behandeln der inneren
-! und äußeren ! und äußeren
-! Gebindeflächen ! Gebindeflächen
-----------------------!----------------------!----------------------
-- ! Gebinde einrichten ! Gebinde einrichten
-! und aufstellen ! und aufstellen
-----------------------!----------------------!----------------------
-- ! - ! Biegen der Faßdauben
-----------------------!----------------------!----------------------
-- ! - ! Abdichten von Fässern
-----------------------!----------------------!----------------------
-- ! - ! Herstellen, Einpassen
-! ! und Beschlagen eines
-! ! Faßtürls
-----------------------!----------------------!----------------------
-Skizzieren ! - ! -
-----------------------!----------------------!----------------------
-- ! Lesen von ! Lesen von
-! Werkzeichnungen ! Werkzeichnungen
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
-Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
-Verhältniszahlen
-(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
-
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40064617","since":"2005-04-01"} -->
 
@@ -235,7 +130,7 @@ Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40064618","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR12072414","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
 
 Anlage 4
 ------------
