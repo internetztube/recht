@@ -155,27 +155,17 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (5) Die Marke ist nach ihrer Registrierung zu veröffentlichen.
 (6) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR40024987","since":"2002-01-01"} -->
-
-§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 69 €, darin enthalten ein Entgelt für die Recherche (§ 21) in Höhe von 29 €, und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 15 €, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 21 €.
-(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 145 € und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 5) zu zahlen (§ 72 Abs. 1).
-(3) Bereits gezahlte Gebühren gemäß Abs. 2 sind zurückzuerstatten, wenn die Anmeldung nicht zur Registrierung führt. Das gleiche gilt für den Druckkostenbeitrag (Abs. 2).
-(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, beide in der jeweils geltenden Fassung, ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 87 € zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
-
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40024988","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40059552","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 19. (1) Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer endet zehn Jahre nach dem Ende des Monates, in dem die Marke registriert worden ist. Sie kann durch rechtzeitige Erneuerung der Registrierung (Abs. 2 und 3) immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
-(2) Die Registrierung wird durch Einzahlung einer Erneuerungsgebühr im Ausmaß von 363 € erneuert.
-(3) Die Erneuerungsgebühr (Abs. 2) kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 v. H. dieser Gebühr zu entrichten.
+§ 19. Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer endet zehn Jahre nach dem Ende des Monates, in dem die Marke registriert worden ist. Sie kann durch rechtzeitige Zahlung einer Erneuerungsgebühr immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12041069","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40059553","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 20. (1) Jede Markenanmeldung ist auf Gesetzmäßigkeit zu prüfen.
-(2) Ergibt diese Prüfung, daß gegen die Zulässigkeit der Registrierung der Marke Bedenken bestehen, so ist der Anmelder aufzufordern, sich binnen einer bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Registrierung festgestellt, so ist die Markenanmeldung mit Beschluß abzuweisen. Besteht kein Registrierungshindernis, so ist die Marke nach der Prüfung auf Ähnlichkeit (§ 21) und nach der Einzahlung der im § 18 Abs. 2 vorgeschriebenen Gebühren sowie des Druckkostenbeitrages zu registrieren.
-(3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß § 4 Abs. 1 Z 3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluß festzustellen, daß das angemeldete Zeichen nur unter den Voraussetzungen des § 4 Abs. 2 registrierbar ist; ein solcher Beschluß kann mit Beschwerde (§ 36) angefochten werden.
+§20. (1) Jede Markenanmeldung ist auf Gesetzmäßigkeit zu prüfen.
+(2) Ergibt diese Prüfung, dass gegen die Zulässigkeit der Registrierung der Marke Bedenken bestehen, so ist der Anmelder aufzufordern, sich binnen einer bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Registrierung festgestellt, so ist die Markenanmeldung mit Beschluss abzuweisen. Besteht kein Registrierungshindernis, so ist die Marke nach der Prüfung auf Ähnlichkeit (§21) und nach der Einzahlung der vorgeschriebenen Gebühren zu registrieren.
+(3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß §4 Abs.1 Z3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluß festzustellen, daß das angemeldete Zeichen nur unter den Voraussetzungen des §4 Abs.2 registrierbar ist; ein solcher Beschluß kann mit Beschwerde (§36) angefochten werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12041070","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -189,12 +179,12 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 § 21a. International registrierte Marken (§ 2 Abs. 2), für die Schutz in Österreich beansprucht wird, sind, sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, innerhalb der für die Mitteilung der Schutzverweigerung offenstehenden Frist auf Ähnlichkeit zu prüfen. § 21 ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12041072","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 22","id":"NOR40059554","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 22. (1) Auf Antrag hat das Patentamt im Rahmen seiner Teilrechtsfähigkeit (§ 58a Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259) jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Für solche Auskünfte gilt § 21 Abs. 2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfaßt diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Gemeinschaftsmarken und angemeldete Gemeinschaftsmarken.
-(2) Auf Antrag können Auskünfte gemäß Abs. 1 einmalig oder laufend, und zwar für jedes halbe Jahr, für jedes Jahr oder für alle zwei Jahre beantragt werden. Laufende Mitteilungen werden jeweils im Jänner, halbjährlich auch im Juli versendet.
-(3) Die Anträge unterliegen der Zahlung eines Entgelts, dessen Höhe im Patentblatt zu veröffentlichen ist (§ 79 des Patentgesetzes 1970, BGBl. Nr. 259).
-(4) Bei einem Verzicht auf weitere Auskünfte ist der darauf entfallende Betrag zurückzuzahlen.
+§22. (1) Auf Antrag hat das Patentamt im Rahmen seiner Teilrechtsfähigkeit (§58a Abs.1 des Patentgesetzes1970, BGBl. Nr.259) jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Für solche Auskünfte gilt §21 Abs.2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfaßt diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Gemeinschaftsmarken und angemeldete Gemeinschaftsmarken.
+(2) Auf Antrag können Auskünfte gemäß Abs.1 einmalig oder laufend, und zwar für jedes halbe Jahr, für jedes Jahr oder für alle zwei Jahre beantragt werden. Laufende Mitteilungen werden jeweils im Jänner, halbjährlich auch im Juli versendet.
+(3) (Anm.: aufgehoben durch BGBl.I Nr.149/2004)
+(4) (Anm.: aufgehoben durch BGBl.I Nr.149/2004)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12028543","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
@@ -203,11 +193,11 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (2) Das Waren- und Dienstleistungsverzeichnis einer angemeldeten oder eingetragenen Marke kann nachträglich erweitert werden. Für eine solche Erweiterung gelten die Vorschriften über die Anmeldung von Marken sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12041074","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 24","id":"NOR40059555","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 24. (1) Die auf Grund zwischenstaatlicher Vereinbarungen eingeräumten Prioritätsrechte sowie Prioritätsrechte gemäß Abs. 2 sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
 (2) Dem Anmelder steht innerhalb einer Frist von sechs Monaten nach dem Anmeldetag einer früheren Markenanmeldung, die bei einer Anmeldestelle eingereicht wurde, die nicht vom Geltungsbereich einer zwischenstaatlichen Vereinbarung über die Anerkennung der Priorität erfaßt ist, für eine dieselbe Marke betreffende spätere Anmeldung im Inland das Recht der Priorität der früheren Markenanmeldung zu, wenn eine entsprechende Gegenseitigkeit mit dieser Anmeldestelle durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt ist. Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
-(3) Die Prioritätserklärung ist binnen zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die Berichtigung der Prioritätserklärung beantragt werden. Der Antrag unterliegt einer Gebühr im Ausmaß der Hälfte der bei der Anmeldung zu entrichtenden Gebühren.
+(3) Die Prioritätserklärung ist binnen zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die Berichtigung der Prioritätserklärung beantragt werden.
 (4) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege für diesen Nachweis (Prioritätsbelege) erforderlich und wann sie vorzulegen sind.
 (5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, nach amtlicher Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
@@ -227,24 +217,23 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (4) Die Zuerkennung der Begünstigung des Prioritätsschutzes ist auf Kosten der Ausstellungsleitung im „Amtsblatt zur Wiener Zeitung“ und im „Österreichischen Patentblatt“ zu verlautbaren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12041077","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40059556","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 27. (1) Der Schutz hat die Wirkung, daß die Marke vom Tag der Einbringung der mit der Marke gekennzeichneten Waren in den Ausstellungsraum an ein Prioritätsrecht genießt, wenn sie innerhalb von drei Monaten nach dem Tag der Schließung der Ausstellung beim Patentamt angemeldet wird. Die Anmeldung darf nur die zur Schau gestellten Waren, zu deren Kennzeichnung die Marke auf der Ausstellung gebraucht worden ist, umfassen.
 (2) Werden gleiche oder ähnliche Waren, die mit gleichen oder ähnlichen Marken gekennzeichnet sind, gleichzeitig in den Ausstellungsraum eingebracht, so genießt jene Marke den Vorrang, deren Anmeldung zuerst erfolgt.
-(3) Das Prioritätsrecht ist ausdrücklich in Anspruch zu nehmen. Dabei sind die Ausstellung und der Tag der Einbringung der mit der Marke gekennzeichneten Waren in den Ausstellungsraum zu bezeichnen (Prioritätserklärung). Die Bestimmungen des § 24 Abs. 2 gelten sinngemäß.
+(3) Das Prioritätsrecht ist ausdrücklich in Anspruch zu nehmen. Dabei sind die Ausstellung und der Tag der Einbringung der mit der Marke gekennzeichneten Waren in den Ausstellungsraum zu bezeichnen (Prioritätserklärung). Die Bestimmungen des § 24 Abs. 3 gelten sinngemäß.
 (4) Das Prioritätsrecht ist durch eine Darstellung der Marke und eine Bestätigung der Ausstellungsleitung, welche Waren mit dieser Marke zur Schau gestellt und wann diese in den Ausstellungsraum eingebracht wurden, nachzuweisen (Prioritätsbelege).
 (5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben oder werden die Prioritätsbelege nach amtlicher Aufforderung nicht fristgerecht vorgelegt, so bestimmt sich die Priorität nach dem Tag der Anmeldung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40024989","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40059557","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-2. Änderungen des Registerstandes
+**2. Änderungen des Registerstandes**
 § 28. (1) Die Umschreibung der Marke, die Eintragung und Löschung von Lizenz- und Pfandrechten erfolgen auf schriftlichen Antrag eines Beteiligten und Vorlage einer Urkunde. Wenn die Urkunde keine öffentliche ist, muß sie mit der ordnungsgemäß beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein. Die Eintragung und Löschung von Pfandrechten erfolgt auch auf gerichtliches Ersuchen.
 (2) Rechtsstreitigkeiten über Rechte an Marken sowie die Verfahren auf Löschung (§§ 30 bis 34 und § 66), auf Übertragung (§ 30a) sowie auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) sind auf Antrag im Markenregister anzumerken (Streitanmerkung).
 (3) Im übrigen gelten § 43 Abs. 3, 4 und 7 und § 45 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß.
-(4) Für jeden der im Abs. 1 erwähnten Anträge ist eine Gebühr im Ausmaß der Anmeldegebühr, für einen Antrag nach Abs. 2 eine Gebühr in Höhe von 23 € zu zahlen.
-(5) Die im Abs. 1 erwähnten Eintragungen sind auf Antrag in der amtlichen Bestätigung über die Registereintragung (§ 17 Abs. 4) zu vermerken.
-(6) Die Umschreibung der Marke ist zu veröffentlichen.
+(4) Die im Abs. 1 erwähnten Eintragungen sind auf Antrag in der amtlichen Bestätigung über die Registereintragung (§ 17 Abs. 4) zu vermerken.
+(5) Die Umschreibung der Marke ist zu veröffentlichen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12028549","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
@@ -327,13 +316,13 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (2) Das Löschungserkenntnis wirkt auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12041085","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40059558","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 **4. Behörden und Verfahren**
 § 35. (1) Im Patentamt ist zur Beschlußfassung und zu den sonstigen Erledigungen in allen Angelegenheiten des Markenschutzes sowie des Schutzes der geographischen Angaben und Ursprungsbezeichnungen nach dem VII. Abschnitt, soweit sie nicht dem Präsidenten, der Beschwerdeabteilung oder der Nichtigkeitsabteilung vorbehalten sind, das nach der Geschäftsverteilung zuständige Mitglied der mit diesen Angelegenheiten betrauten Rechtsabteilung berufen.
 (2) Die §§ 58 bis 61 des Patentgesetzes 1970, BGBl. Nr. 259, sind sinngemäß anzuwenden.
 (3) Durch Verordnung des Präsidenten können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten der Rechtsabteilung ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten Gewähr für ordnungsgemäße Erledigungen bietet. Zur Fassung von Beschlüssen über die Schutzfähigkeit von Marken und die Zulässigkeit von Waren- und Dienstleistungsverzeichnissen können diese Bediensteten nicht ermächtigt werden. Sie sind an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes der Rechtsabteilung gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
-(4) Gegen die Beschlüsse des nach Abs. 3 ermächtigten Bediensteten kann binnen einem Monat eine begründete Vorstellung an das zuständige Mitglied der Rechtsabteilung erhoben werden. Durch die rechtzeitige Vorstellung tritt der Beschluß außer Kraft.
+(4) Die Beschlüsse der nach Abs. 3 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12028558","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
@@ -346,39 +335,33 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 § 37. Über Anträge auf Löschung einer registrierten Marke (§§ 30 bis 34 und § 66), über Anträge auf Übertragung (§ 30a) sowie über Anträge auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) entscheidet die Nichtigkeitsabteilung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12028560","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 38","id":"NOR40059559","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 38. (1) Die Beschwerdeabteilung und die Nichtigkeitsabteilung entscheiden durch drei Mitglieder, von denen eines den Vorsitz führt. Der Vorsitzende und ein weiters Mitglied müssen rechtskundig sein.
-(2) Vorbereitende Verfügungen des Referenten und Zwischenentscheidungen können nicht durch ein abgesondertes Rechtsmittel angefochten werden, doch kann ihre Abänderung bei der betreffenden Abteilung beantragt werden.
+(2) Vorbereitende Verfügungen des Referenten und Zwischenentscheidungen - Unterbrechungsbeschlüsse der Nichtigkeitsabteilung ausgenommen - können nicht durch ein abgesondertes Rechtsmittel angefochten werden, doch kann ihre Abänderung bei der betreffenden Abteilung beantragt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40059560","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 39","id":"NOR40059561","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 39. (1) Gegen die Endentscheidungen der Nichtigkeitsabteilung steht die Berufung an den Obersten Patent- und Markensenat als oberste Instanz offen. § 74 des Patentgesetzes 1970 findet Anwendung.
 (2) Der Oberste Patent- und Markensenat verhandelt und entscheidet unter dem Vorsitz des Präsidenten oder, im Fall seiner Verhinderung, des Vizepräsidenten in aus fünf Mitgliedern bestehenden Senaten, die aus dem Vorsitzenden, drei rechtskundigen Mitgliedern (§ 74 Abs. 3 des Patentgesetzes 1970) und einem fachtechnischen Mitglied (§ 74 Abs. 4 des Patentgesetzes 1970) bestehen. Die Senate sind vom Vorsitzenden derart zusammenzusetzen, dass ihnen ein rechtskundiger Bundesbediensteter und mindestens ein Richter angehören. Der Vorsitzende hat ein Senatsmitglied zum Referenten zu bestellen. Der Vorsitzende kann nötigenfalls weitere Senatsmitglieder zu Mitreferenten bestellen.
 (3) Die Bestimmung des § 75 Abs. 2 des Patentgesetzes 1970 findet Anwendung.
 
-## § 40
-<!-- {"label":"§ 40","id":"NOR40024990","since":"2002-01-01"} -->
-
-§ 40. (1) Für die Beschwerde ist eine Gebühr von 65 € für jede angemeldete oder registrierte Marke, deretwegen Beschwerde erhoben wird, zu zahlen. Für jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag (§ 37) ist eine Gebühr von 210 €, für die Berufung (§ 39) eine Gebühr von 319 € für jede Marke, auf die sich der Antrag (die Berufung) bezieht, zu zahlen.
-(2) Die Beschwerdegebühr (Abs. 1) ist zurückzuerstatten, wenn die Beschwerde im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Die Gebühr für die vor der Nichtigkeitsabteilung zu verhandelnden Anträge oder für die Berufung ist zur Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabeitlung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zur mündlichen Verhandlung gekommen ist.
-
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12041087","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 41","id":"NOR40059562","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 41. (1) Mitglieder des Patentamtes und des Obersten Patent- und Markensenates sind unter den Voraussetzungen des § 76 Abs. 1 des Patentgesetzes 1970 von der Mitwirkung ausgeschlossen.
-(2) Mitglieder des Patentamtes sind von der Mitwirkung in der Beschwerdeabteilung ausgeschlossen, wenn die Beschwerde eine Marke betrifft, an deren Prüfung auf Gesetzmäßigkeit (§ 20) oder Ähnlichkeit (§§ 21 und 22) sie mitgewirkt haben.
+§41. (1) Mitglieder des Patentamtes und des Obersten Patent- und Markensenates sind unter den Voraussetzungen des §76 Abs.1 des Patentgesetzes1970 von der Mitwirkung ausgeschlossen.
+(2) Mitglieder des Patentamtes sind von der Mitwirkung in der Beschwerdeabteilung ausgeschlossen, wenn die Beschwerde eine Marke betrifft, an deren Prüfung auf Gesetzmäßigkeit (§20) oder Ähnlichkeit (§§21 und 22) sie mitgewirkt haben.
 (3) Mitglieder des Patentamtes sind von der Mitwirkung in der Nichtigkeitsabteilung und Mitglieder des Obersten Patent- und Markensenates von der Mitwirkung bei diesem ausgeschlossen
-- 1. im Verfahren über Anträge auf Löschung einer Marke gemäß § 30 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 30, an deren Prüfung auf Ähnlichkeit (§§ 21 und 22) sie mitgewirkt haben;
-- 2. im Verfahren über Anträge auf Löschung einer Marke gemäß § 33 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 33, bei der sie an der Beschlußfassung über die Zulässigkeit der Registrierung mitgewirkt haben.
-(4) Die Bestimmungen des § 76 Abs. 4 und 5 des Patentgesetzes 1970 gelten sinngemäß.
+- 1. im Verfahren über Anträge auf Löschung einer Marke gemäß §30 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß §69a in Verbindung mit §30, an deren Prüfung auf Ähnlichkeit (§§21 und 22) sie mitgewirkt haben;
+- 2. im Verfahren über Anträge auf Löschung einer Marke gemäß §33 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß §69a in Verbindung mit §33, bei der sie an der Beschlußfassung über die Zulässigkeit der Registrierung mitgewirkt haben.
+(4) Die Bestimmungen des §76 Abs.3 und 4 des Patentgesetzes1970 gelten sinngemäß.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12041088","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 42","id":"NOR40059563","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 42. (1) Im übrigen sind, soweit im folgenden nichts anderes bestimmt ist, auf das Verfahren die §§ 52 bis 56, 57b, 58a, 58b, 64, 66 bis 73, 79, 82 bis 86, 112 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 129 bis 133 Abs. 2, §§ 134, 135, 137 bis 145, 165, 169 sowie 172a Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden; die im § 132 Abs. 1 lit. b des Patentgesetzes 1970 vorgesehene Verfahrensgebühr entspricht der Anmeldegebühr (§ 18 Abs. 1).
-(2) Die im § 17 Abs. 5, im § 28 Abs. 6 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
+§42. (1) Im Übrigen sind, soweit im folgenden nichts anderes bestimmt ist, auf das Verfahren die §§52 bis 56, 57b, 64, 66 bis 69, 70 Abs.4, §§71 bis 73, 79, 82 bis 86, 112 bis 126, 127 Abs.1, 2, 4 und 5, §128 erster Satz, §§128a bis 133 Abs.2, §§134, 135, 137 bis 145 und 165 des Patentgesetzes1970 sinngemäß anzuwenden.
+(2) Die im §17 Abs.5, im §28 Abs.5 und im §29 Abs.2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
 (3) Bringt der belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Löschung oder Übertragung der Marke zu verfügen oder die gänzliche oder teilweise Ungültigkeit der Marke nachträglich festzustellen. Wenn in einem Verfahren sowohl die Löschung als auch die Übertragung einer Marke beantragt wird, so hat die Nichtigkeitsabteilung, sofern sich aus dem Antrag nichts Gegenteiliges ergibt, die Übertragung zu verfügen.
 
 ## § 50
@@ -420,16 +403,22 @@ verlangen.
 (5) Soweit derselbe Anspruch in Geld gegen mehrere Personen besteht, haften sie zur ungeteilten Hand.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12041093","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 54","id":"NOR40059564","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 54. (1) Der Inhaber eines Unternehmens kann auf Unterlassung (§ 51) geklagt werden, wenn eine Markenverletzung im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen wird oder droht. Er ist zur Beseitigung (§ 52) verpflichtet, wenn er Eigentümer der Eingriffsgegenstände oder Eingriffsmittel ist.
-(2) Wird die einen Anspruch auf angemessenes Entgelt begründende Markenverletzung im Betrieb eines Unternehmens von einem Bediensteten oder Beauftragten begangen, so trifft die Pflicht zur Zahlung des Entgelts (§ 53 Abs. 1) und zur Rechnungslegung (§ 55) nur den Inhaber des Unternehmens, es sei denn, daß dieser von der Markenverletzung weder wußte noch daraus einen Vorteil erlangt hat.
-(3) Wird eine Markenverletzung im Betrieb eines Unternehmens von einem Bediensteten oder Beauftragten schuldhaft begangen, so haftet, unbeschadet der Haftung dieser Personen, der Inhaber des Unternehmens nach § 53 Abs. 2 bis 4, wenn ihm die Markenverletzung bekannt war oder bekannt sein mußte.
+(2) Wird die einen Anspruch auf angemessenes Entgelt begründende Markenverletzung im Betrieb eines Unternehmens von einem Bediensteten oder Beauftragten begangen, so trifft die Pflicht zur Zahlung des Entgelts (§ 53 Abs. 1), zur Rechnungslegung (§ 55) und zur Auskunft (§ 55a) nur den Inhaber des Unternehmens, es sei denn, dass dieser von der Markenverletzung weder wusste noch daraus einen Vorteil erlangt hat.
+(3) Wird eine Markenverletzung im Betrieb eines Unternehmens von einem Bediensteten oder Beauftragten begangen, so haftet, unbeschadet der Haftung dieser Personen, der Inhaber des Unternehmens nach § 53 Abs. 2 bis 4, wenn ihm die Markenverletzung bekannt war oder bekannt sein musste.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12041094","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 § 55. Im übrigen gilt § 119 Abs. 2 (Ausschluß der Öffentlichkeit), § 149 (Urteilsveröffentlichung), § 151 (Rechnungslegung) und § 154 (Verjährung) des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß.
+
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR40059565","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+§ 55a. (1) Wer die dem Inhaber einer Marke zustehenden Befugnisse verletzt, hat dem Verletzten auf Verlangen unverzügliche Auskunft über die Herkunft und den Vertriebsweg von widerrechtlich gekennzeichneten Gegenständen zu geben, es sei denn, dass dies im Einzelfall unverhältnismäßig ist.
+(2) Der nach Abs. 1 zur Auskunft Verpflichtete hat Angaben zu machen über Namen und Anschrift des Herstellers, des Lieferanten und anderer Vorbesitzer des Erzeugnisses, des gewerblichen Abnehmers oder Auftraggebers sowie über die Menge der hergestellten, ausgelieferten, erhaltenen oder bestellten Gegenstände.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12041095","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -515,10 +504,9 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 (4) Abweichend von Abs. 1 und § 4 Abs. 1 Z 4 können Verbandsmarken ausschließlich aus Zeichen oder Angaben bestehen, die im Verkehr zur Bezeichnung der geographischen Herkunft der Waren oder Dienstleistungen dienen können. Eine solche Marke berechtigt ihren Inhaber oder ein gemäß der Satzung allenfalls selbständig klagslegitimiertes Mitglied des Verbandes nicht dazu, einem Dritten die Benutzung dieser Zeichen oder Angaben im geschäftlichen Verkehr zu untersagen, sofern diese Benutzung den anständigen Gepflogenheiten in Gewerbe oder Handel entspricht; insbesondere kann eine solche Marke einem Dritten, der zur Benutzung einer geographischen Bezeichnung berechtigt ist, nicht entgegengehalten werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12041105","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 63","id":"NOR40059566","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 63. (1) Der Anmeldung der Verbandsmarke muß eine Satzung beigefügt sein, die über Namen, Sitz, Zweck und Vertretung des Verbandes, über den Kreis der zur Benutzung der Verbandsmarke Berechtigten, die Bedingungen der Benutzung, die Entziehung des Benutzungsrechts bei Mißbrauch der Verbandsmarke und über die Rechte und Pflichten der Beteiligten im Falle der Verletzung der Verbandsmarke Auskunft gibt. Bei Verbandsmarken nach § 62 Abs. 4 muß die Satzung darüber hinaus vorsehen, daß jede Person, deren Waren oder Dienstleistungen aus dem betreffenden geographischen Gebiet stammen und den in der Markensatzung enthaltenen Bedingungen für die Benutzung der Verbandsmarke entsprechen, Mitglied des Verbandes werden kann. Spätere Änderungen der Satzung sind dem Patentamt mitzuteilen. Sie werden anderen gegenüber erst mit dem auf diese Mitteilung folgenden Tag wirksam. Die Satzung und ihre Änderungen sind in zwei Stücken vorzulegen. Die Einsicht in die Satzung steht jedermann frei.
-(2) Die Anmeldegebühr beträgt für Verbandsmarken das Vierfache der im § 18 Abs. 1 festgesetzten Anmeldegebühr, die Schutzdauergebühr und die Erneuerungsgebühr das Zehnfache der im § 18 Abs. 2 festgesetzten Schutzdauergebühr.
+§ 63. Der Anmeldung der Verbandsmarke muß eine Satzung beigefügt sein, die über Namen, Sitz, Zweck und Vertretung des Verbandes, über den Kreis der zur Benutzung der Verbandsmarke Berechtigten, die Bedingungen der Benutzung, die Entziehung des Benutzungsrechts bei Mißbrauch der Verbandsmarke und über die Rechte und Pflichten der Beteiligten im Falle der Verletzung der Verbandsmarke Auskunft gibt. Bei Verbandsmarken nach § 62 Abs. 4 muß die Satzung darüber hinaus vorsehen, daß jede Person, deren Waren oder Dienstleistungen aus dem betreffenden geographischen Gebiet stammen und den in der Markensatzung enthaltenen Bedingungen für die Benutzung der Verbandsmarke entsprechen, Mitglied des Verbandes werden kann. Spätere Änderungen der Satzung sind dem Patentamt mitzuteilen. Sie werden anderen gegenüber erst mit dem auf diese Mitteilung folgenden Tag wirksam. Die Satzung und ihre Änderungen sind in zwei Stücken vorzulegen. Die Einsicht in die Satzung steht jedermann frei.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12028586","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
@@ -528,10 +516,9 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 - 2. einen Hinweis auf die Satzung und ihr Datum.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12041106","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 65","id":"NOR40059567","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 65. (1) Verbandsmarken können nur auf Verbände im Sinne des § 62 Abs. 1 oder 2 übertragen werden. Dem Umschreibungsantrag muß die Satzung des neuen Inhabers beigefügt sein. § 63 Abs. 1 ist sinngemäß anzuwenden.
-(2) Die Umschreibungsgebühr für Verbandsmarken beträgt das Vierfache der in § 18 Abs. 1 festgesetzten Anmeldegebühr.
+§ 65. Verbandsmarken können nur auf Verbände im Sinne des § 62 Abs. 1 oder 2 übertragen werden. Dem Umschreibungsantrag muss die Satzung des neuen Inhabers beigefügt sein. § 63 ist sinngemäß anzuwenden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12041107","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -546,18 +533,19 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 § 67. Der nach den geltenden Bestimmungen bestehende Anspruch des Verbandes auf Entschädigung wegen unbefugter Benutzung der Verbandsmarke umfaßt auch den einem Mitglied erwachsenen Schaden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40024993","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 68","id":"NOR40059568","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 VII. Abschnitt
 Geographische Angaben und Ursprungsbezeichnungen gemäß der
-Verordnung (EWG) Nr. 2081/92 zum Schutz von geographischen Angaben
-und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 208 vom 24. Juli 1992, S 1, zuletzt geändert durch die Verordnung (EG) Nr. 1068/97, ABl. Nr. L 156 vom 13. Juni 1997, S 10
-§ 68. (1) Anträge auf Eintragung einer geographischen Angabe oder Ursprungsbezeichnung in das von der Kommission der Europäischen Gemeinschaften geführte Verzeichnis der geschützten Ursprungsbezeichnungen und der geschützten geographischen Angaben sowie Beilagen hierzu sind beim Patentamt in dreifacher Ausfertigung einzureichen.
-(2) Für den Antrag ist eine Gebühr in Höhe von 581 € zu zahlen.
-(3) Durch Verordnung des Präsidenten des Patentamtes können Form und Inhalt des Antrages näher geregelt werden. Bei der Erlassung dieser Verordnung ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der Veröffentlichung des Antrages Bedacht zu nehmen.
-(4) Entspricht der Antrag nicht den vorgeschriebenen Anforderungen, so ist der Antragsteller aufzufordern, die Mängel innerhalb einer bestimmten, auf Antrag verlängerbaren Frist zu beheben. Nicht verbesserte Anträge sind mit Beschluß zurückzuweisen.
-(5) Von der im Abs. 2 festgesetzten Gebühr ist die Hälfte zurückzuerstatten, wenn der Antrag gemäß Abs. 4 zurückgewiesen oder vor der Weiterleitung an die Kommission der Europäischen Gemeinschaften zurückgezogen worden ist.
-(6) Sofern in diesem Abschnitt nichts anderes bestimmt ist, finden die übrigen Vorschriften dieses Bundesgesetzes auf die Verfahren gemäß diesem Abschnitt sinngemäß Anwendung.
+Verordnung (EWG) Nr. 2081/92 zum Schutz von geographischen
+Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und
+Lebensmittel, ABl. Nr. L 208 vom 24. Juli 1992 S. 1,
+zuletzt geändert durch die Verordnung (EG) Nr. 692/2003, ABl.
+Nr. L 99 vom 17. April 2003 S. 1
+§ 68. (1) Anträge auf Eintragung und Löschung einer geographischen Angabe oder Ursprungsbezeichnung in das von der Kommission der Europäischen Gemeinschaften geführte Verzeichnis der geschützten Ursprungsbezeichnungen und der geschützten geographischen Angaben sowie Beilagen hierzu sind beim Patentamt in dreifacher Ausfertigung einzureichen.
+(2) Durch Verordnung des Präsidenten des Patentamtes können Form und Inhalt des Antrages näher geregelt werden. Bei der Erlassung dieser Verordnung ist auf möglichste Zweckmäßigkeit und Einfachheit sowie, ausgenommen bei Anträgen auf Löschung einer geographischen Angabe oder Ursprungsbezeichnung, auf die Erfordernisse der Veröffentlichung des Antrages Bedacht zu nehmen.
+(3) Entspricht der Antrag nicht den vorgeschriebenen Anforderungen, so ist der Antragsteller aufzufordern, die Mängel innerhalb einer bestimmten, auf Antrag verlängerbaren Frist zu beheben. Nicht verbesserte Anträge sind mit Beschluss zurückzuweisen.
+(4) Sofern in diesem Abschnitt nichts anderes bestimmt ist, finden die übrigen Vorschriften dieses Bundesgesetzes auf die Verfahren gemäß diesem Abschnitt sinngemäß Anwendung.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12041108","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -576,9 +564,9 @@ und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 20
 (5) Zuständige Behörde für Verfahren nach Art. 7 Abs. 5 der Verordnung (EWG) Nr. 2081/92 ist das Patentamt.
 
 ## § 68c
-<!-- {"label":"§ 68c","id":"NOR12041110","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68c","id":"NOR40059569","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 68c. Anträge auf Änderung der Spezifikation sind beim Patentamt einzureichen. Der § 68 Abs. 3, 4 und 6 sowie die §§ 68a und 68b sind sinngemäß anzuwenden.
+§ 68c. Anträge auf Änderung der Spezifikation sind beim Patentamt einzureichen. Der § 68 Abs. 2, 3 und 4 sowie die §§ 68a und 68b sind sinngemäß anzuwenden.
 
 ## § 68d
 <!-- {"label":"§ 68d","id":"NOR12041135","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -591,18 +579,18 @@ und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 20
 § 68e. Wenn ein berechtigtes Interesse glaubhaft gemacht wird, so hat das Patentamt in Verfahren nach den §§ 68 bis 68c Akteneinsicht zu gewähren sowie die Anfertigung von Abschriften zu gestatten. § 50 Abs. 2 bis 5 ist sinngemäß anzuwenden.
 
 ## § 68f
-<!-- {"label":"§ 68f","id":"NOR12041112","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68f","id":"NOR40059570","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 68f. (1) Wer im geschäftlichen Verkehr Handlungen vornimmt, die gegen Art. 8 oder 13 der Verordnung (EWG) Nr. 2081/92 verstoßen, kann von zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden, von der Bundesarbeitskammer, der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund auf Unterlassung und, soweit ihm die Verfügung darüber zusteht, auch auf Beseitigung des den genannten Bestimmungen widerstreitenden Zustandes in Anspruch genommen werden. § 52 Abs. 2 bis 6 ist sinngemäß anzuwenden.
 (2) Wird eine der im Abs. 1 genannten Handlungen schuldhaft vorgenommen, so stehen dem zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten Ansprüche in Geld in sinngemäßer Anwendung des § 53 Abs. 2, 4 und 5 zu.
 (3) Der Inhaber eines Unternehmens kann gemäß Abs. 1 auf Unterlassung geklagt werden, wenn eine der im Abs. 1 genannten Handlungen im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen wird oder droht. Er ist zur Beseitigung nach Abs. 1 verpflichtet, wenn er Eigentümer der Eingriffsgegenstände oder Eingriffsmittel ist.
-(4) Hat ein Bediensteter oder Beauftragter im Betrieb eines Unternehmens eine der im Abs. 1 genannten Handlungen schuldhaft vorgenommen, so kann der Inhaber des Unternehmens, unbeschadet einer allfälligen Haftung dieser Personen, auf Schadenersatz unter sinngemäßer Anwendung des § 53 Abs. 2 und 4 und auf Rechnungslegung in Anspruch genommen werden, wenn ihm die Rechtsverletzung bekannt war oder bekannt sein mußte.
+(4) Hat ein Bediensteter oder Beauftragter im Betrieb eines Unternehmens eine der im Abs. 1 genannten Handlungen vorgenommen, so kann der Inhaber des Unternehmens, unbeschadet einer allfälligen Haftung dieser Personen, auf Schadenersatz unter sinngemäßer Anwendung des § 53 Abs. 2 und 4 und auf Rechnungslegung in Anspruch genommen werden, wenn ihm die Rechtsverletzung bekannt war oder bekannt sein musste.
 
 ## § 68g
-<!-- {"label":"§ 68g","id":"NOR12041113","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68g","id":"NOR40059571","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 68g. (1) Zur Sicherung der in diesem Abschnitt normierten Ansprüche auf Unterlassung und Beseitigung können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen.
-(2) Im übrigen sind § 119 Abs. 2 (Ausschluß der Öffentlichkeit), § 149 (Urteilsveröffentlichung), § 151 (Rechnungslegung) und § 154 (Verjährung) des Patentgesetzes 1970, BGBl. Nr. 259, auf die zivilgerichtlichen Verletzungsverfahren nach diesem Abschnitt sinngemäß anzuwenden.
+(2) Im Übrigen sind § 55a sowie § 119 Abs. 2 (Ausschluss der Öffentlichkeit), § 149 (Urteilsveröffentlichung), § 151 (Rechnungslegung) und § 154 (Verjährung) des Patentgesetzes 1970 auf die zivilgerichtlichen Verletzungsverfahren nach diesem Abschnitt sinngemäß anzuwenden.
 
 ## § 68h
 <!-- {"label":"§ 68h","id":"NOR12041114","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -646,11 +634,11 @@ ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat
 (3) Wird die nachträgliche Feststellung der Ungültigkeit einer Marke nach Abs. 1 im Zusammenhang mit § 33a beantragt, so ist statt auf den im § 33a Abs. 1 und 6 genannten Tag der Antragstellung auf den Wirksamkeitszeitpunkt der Löschung der den Zeitrang begründenden Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung abzustellen.
 
 ## § 69b
-<!-- {"label":"§ 69b","id":"NOR12041119","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 69b","id":"NOR40059572","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 69b. (1) Das Patentamt entscheidet über die Zulässigkeit (Art. 108 Abs. 2 der Verordnung (EG) Nr. 40/94) eines gemäß Art. 109 Abs. 3 der Verordnung (EG) Nr. 40/94 übermittelten Antrages auf Umwandlung einer angemeldeten oder eingetragenen Gemeinschaftsmarke.
 (2) Der Antragsteller hat nach Aufforderung durch das Patentamt innerhalb einer auf Antrag verlängerbaren Frist von zwei Monaten
-- 1. eine Gebühr in Höhe der Anmelde- und Klassengebühren (§ 18 Abs. 1, § 63 Abs. 2) zu zahlen,
+- 1. die für eine nationale Anmeldung zu zahlenden Gebühren zu zahlen,
 - 2. die geforderten Darstellungen der Marke, bei Klangmarken überdies eine klangliche Wiedergabe der Marke auf einem Datenträger, gemäß § 16 Abs. 2 vorzulegen,
 - 3. eine deutschsprachige Übersetzung des Umwandlungsantrages und der ihm beigefügten Unterlagen vorzulegen, wenn der Umwandlungsantrag oder die ihm beigefügten Unterlagen nicht bereits in deutscher Sprache übermittelt wurden, und
 - 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist oder einen Zustellungsbevollmächtigten namhaft gemacht hat, eine Anschrift gemäß Art. 110 Abs. 3c der Verordnung (EG) Nr. 40/94 bekanntzugeben.
@@ -694,14 +682,6 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (2) Die Vertretung einer juristischen Person durch Angestellte einer anderen, mit ihr wirtschaftlich verbundenen juristischen Person gilt nicht als Winkelschreiberei. Den juristischen Personen sind andere Rechtsträger mit Ausnahme natürlicher Personen gleichgestellt.
 (3) Die besonderen Vorschriften über die Behandlung der Winkelschreiber bei den ordentlichen Gerichten bleiben unberührt.
 
-## § 72
-<!-- {"label":"§ 72","id":"NOR40024996","since":"2002-01-01"} -->
-
-XI. ABSCHNITT
-Besondere Gebühren
-§ 72. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen sowie für Registerauszüge festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 87 € nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung sinngemäß anzuwenden.
-(2) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund einer das Markenrecht regelnden Vorschrift zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht gezahlt werden.
-
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12041125","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
@@ -731,6 +711,14 @@ Besondere Gebühren
 § 77. (1) Auf vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/1999 eingebrachte Klagen sind die Bestimmungen des III. Abschnittes in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/1999 geltenden Fassung weiter anzuwenden.
 (2) Der Lauf der im § 58 genannten Fünfjahresfrist beginnt hinsichtlich der im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 111/1999 bestehenden Ansprüche gegen den Inhaber einer vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/1999 registrierten Marke oder den Benutzer eines Kennzeichens, dessen Benutzung vor diesem Zeitpunkt aufgenommen wurde, mit dem Inkrafttreten dieses Bundesgesetzes. Eine allfällig bereits eingetretene Verjährung bleibt von dieser Regelung unberührt.
 
+## § 77a
+<!-- {"label":"§ 77a","id":"NOR40059573","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+§ 77a. (1) Auf Beschlüsse der ermächtigten Bediensteten, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 gefasst werden, ist § 35 Abs. 4 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(2) Für Anmeldungen, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, und für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden und als Anmeldungen zu behandeln sind, sind § 18 Abs. 1 und § 63 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Schutzdauergebühren und Druckkostenbeiträge, zu deren Zahlung vor dem In-Kraft-Treten des genannten Bundesgesetzes aufgefordert wurde, sind § 18 Abs. 2 und 3 und § 63 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung anzuwenden.
+(3) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, sind § 18 Abs. 4, § 22 Abs. 3 und 4, § 24 Abs. 3, § 28 Abs. 4, § 40 Abs. 1 und 2 erster Satz, § 68 Abs. 2 und 5 und § 69b Abs. 2 Z 1 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Wiedereinsetzungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, sind § 132 Abs. 1 und 3 des Patentgesetzes 1970 und § 42 Abs. 1 letzter Halbsatz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(4) Für Marken, deren Schutzdauer vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 endet, sind § 19 Abs. 2 und 3 und § 63 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Marken, deren Schutzdauer nach dem In-Kraft-Treten des genannten Bundesgesetzes endet, für die aber bereits vor dem In-Kraft-Treten des genannten Bundesgesetzes die Erneuerungsgebühr ordnungsgemäß gezahlt wird.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12041131","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
@@ -744,14 +732,13 @@ Besondere Gebühren
 § 79. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12041130","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 80","id":"NOR40059574","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 80. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 10, 10a, 10b, 12, 14, 23 und 57 der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Justiz,
 - 2. hinsichtlich des § 6 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
 - 3. hinsichtlich der §§ 13, 51 bis 56, 58 bis 60b, des § 67 und der §§ 68f bis 68j der Bundesminister für Justiz,
-- 4. hinsichtlich des § 72 Abs. 1 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
-- 5. hinsichtlich aller übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten.
+- 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40059575","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
