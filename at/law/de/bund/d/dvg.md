@@ -99,10 +99,10 @@ Zu § 62 AVG
 (2) Soweit es die Gesetze und Verordnungen vorsehen, können Ernennungen mit Ausnahme der Anstellungen auch durch Verlautbarung in den dafür bestimmten Verkündungsblättern mit der Wirkung bekanntgegeben werden, daß die Zustellung des Bescheides nach Ablauf des Tages der Bekanntmachung als vollzogen gilt. Als Tag der Bekanntmachung gilt der Tag, an dem das Verkündungsblatt herausgegeben ist und versendet wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12105325","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 12","id":"NOR40067124","since":"2005-07-01"} -->
 
-Zu den §§ 63 und 64 AVG
-§ 12. (1) Im Dienstrechtsverfahren steht der Partei das Recht der Berufung zu, soweit dieses Recht nicht durch Gesetz ausdrücklich ausgeschlossen ist. Die Berufung ist immer bei der Behörde einzubringen, die den Bescheid in erster Instanz erlassen hat.
+**Zu den §§ 63 und 64 AVG**
+§ 12. (1) Im Dienstrechtsverfahren steht der Partei das Recht der Berufung zu, soweit dieses Recht nicht durch Gesetz ausdrücklich ausgeschlossen ist.
 (2) Berufungen haben im Dienstrechtsverfahren keine aufschiebende Wirkung, sofern nicht in den Gesetzen und Verordnungen die aufschiebende Wirkung ausdrücklich zuerkannt ist oder durch Bescheid die aufschiebende Wirkung ausgesprochen wird. Die aufschiebende Wirkung ist auszusprechen, wenn mit dem Bescheid Rechte des Bediensteten aberkannt oder gemindert werden, es sei denn, daß die vorzeitige Vollstreckung im Interesse des öffentlichen Wohles wegen Gefahr im Verzuge dringend geboten ist.
 (3) Wird der angefochtene Bescheid zugunsten des Berufungswerbers abgeändert, so kann in der Berufungsentscheidung ausgesprochen werden, daß die Entscheidung auf den Zeitpunkt der Erlassung des angefochtenen Bescheides zurückwirkt. Die Rückwirkung ist auszusprechen, wenn sich dies zugunsten der Partei auswirkt.
 
