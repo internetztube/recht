@@ -199,7 +199,7 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (3) Die Zurücklegung der Konzession gemäß Abs. 1 Z 1 ist nur wirksam, wenn sie schriftlich erfolgt und zuvor sämtliche Pensionskassengeschäfte abgewickelt worden sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020977","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40064715","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
 
 **Veranlagungs- und Risikogemeinschaft**
 § 12. (1) Die Anwartschafts- und Leistungsberechtigten einer Pensionskasse bilden hinsichtlich der versicherungstechnischen Risiken und der Veranlagungsrisiken grundsätzlich eine Gemeinschaft (Veranlagungs- und Risikogemeinschaft).
@@ -208,12 +208,12 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (4) Die Weiterführung einer Veranlagungs- und Risikogemeinschaft, die die in Abs. 2 festgelegte Mindestanzahl an Anwartschafts- und Leistungsberechtigten unterschritten hat, ist entgegen Abs. 3 auch zulässig, wenn
 - 1. die Veranlagungs- und Risikogemeinschaft nur mehr ausschließlich für Anwartschafts- und Leistungsberechtigte eines Arbeitgebers geführt wird,
 - 2. keine neuen Anwartschaftsberechtigten oder Leistungsberechtigten im Sinne von § 5 Z 2 lit. a hinzukommen und
-- 3. der Prüfaktuar bestätigt, daß in dieser Veranlagungs- und Risikogemeinschaft die Belange der Leistungsberechtigten ausreichend gewahrt werden und die Verpflichtungen aus den Pensionskassenverträgen als dauernd erfüllbar anzusehen sind.
+- 3. der FMA nachgewiesen wird, dass in dieser Veranlagungs- und Risikogemeinschaft die Belange der Leistungsberechtigten ausreichend gewahrt werden und die Verpflichtungen aus den Pensionskassenverträgen als dauernd erfüllbar anzusehen sind.
 Abs. 3 letzter Satz ist auf die Fälle des Abs. 4 nicht anzuwenden. Die Beschränkung der Z 2 gilt solange nicht für betriebliche Pensionskassen mit unbeschränkter Nachschußpflicht des Arbeitgebers, als die in Abs. 2 festgelegte Mindestanzahl nicht um mehr als 30 vH unterschritten wird.
 (5) Sowohl die Trennung als auch die Zusammenlegung von Veranlagungs- und Risikogemeinschaften darf nur mit Wirksamkeit zum Bilanzstichtag und nur dann erfolgen, wenn
 - 1. bei Trennung einer Veranlagungs- und Risikogemeinschaft mindestens eine der betroffenen Veranlagungs- und Risikogemeinschaften weiterhin für mindestens 1 000 Anwartschafts- und Leistungsberechtigte geführt wird und
-- 2. der Prüfaktuar bestätigt, daß dadurch die Belange der Anwartschafts- und Leistungsberechtigten nicht beeinträchtigt werden und die Verpflichtungen aus den Pensionskassenverträgen weiterhin als dauernd erfüllbar anzusehen sind.
-Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist der FMA unter Anschluß der Bestätigung des Prüfaktuars gemäß Z 2 unverzüglich anzuzeigen.
+- 2. der FMA nachgewiesen wird, dass dadurch die Belange der Anwartschafts- und Leistungsberechtigten nicht beeinträchtigt werden und die Verpflichtungen aus den Pensionskassenverträgen weiterhin als dauernd erfüllbar anzusehen sind.
+Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist der FMA unter Anschluss geeigneter Nachweise gemäß Z 2 unverzüglich anzuzeigen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12076912","since":"1990-07-01"} -->
@@ -355,7 +355,7 @@ oder ein Mischsatz aus beiden jeweils abzüglich angemessener Sicherheitsabschl�
 Bedacht zu nehmen.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40020982","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 20a","id":"NOR40064719","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
 
 **Aktuar**
 § 20a. (1) Die Pensionskasse hat mindestens einen versicherungsmathematischen Sachverständigen (Aktuar) zu bestellen, der die Erstellung des Geschäftsplanes vorzunehmen oder zu leiten und dessen Einhaltung zu überwachen hat. Soll zum versicherungsmathematischen Sachverständigen ein Mitglied des Vorstandes der Pensionskasse bestellt werden, so obliegt die Bestellung dem Aufsichtsrat.
@@ -364,11 +364,11 @@ Bedacht zu nehmen.
 - 2. gegen den Aktuar eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung eingeleitet worden ist, bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 3. der Aktuar die zur Erfüllung seiner Aufgaben erforderlichen theoretischen und praktischen versicherungsmathematischen Kenntnisse nicht besitzt oder keine ausreichende Berufserfahrung nachweisen kann.
 (3) Hat nicht mindestens ein Aktuar seinen ordentlichen Wohnsitz im Inland, so hat die Pensionskasse der FMA einen inländischen Zustellungsbevollmächtigten namhaft zu machen. Zumindest ein Aktuar muß die deutsche Sprache beherrschen.
-(4) Die Pensionskasse hat jede Bestellung eines Aktuars der FMA unverzüglich schriftlich anzuzeigen, die dies binnen eines Monats untersagen kann.
+(4) Die Pensionskasse hat jede Bestellung eines Aktuars der FMA unverzüglich schriftlich anzuzeigen. Mit der Anzeige ist unter Anschluss aller Unterlagen zu bescheinigen, dass keine Ausschließungsgründe vorliegen. Die Pensionskasse und der Aktuar haben der FMA auf deren Verlangen alle erforderlichen Auskünfte zu erteilen und weiteren Unterlagen zu übermitteln. Besteht Grund zur Annahme, dass Ausschließungsgründe vorliegen oder werden der FMA die erforderlichen Auskünfte und Unterlagen nicht erteilt oder übermittelt, so ist gemäß § 33 Abs. 6 vorzugehen. Kommt der Aktuar seinen Verpflichtungen nicht nach oder kommen nachträglich Ausschließungsgründe hervor, so hat die FMA der Pensionskasse unter Androhung einer Zwangstrafe aufzutragen, binnen zweier Monate einen neuen Aktuar zu bestellen. Kommt die Pensionskasse diesem Auftrag nicht nach, so ist § 33 Abs. 6 Z 3 anzuwenden.
 (5) Der Aktuar hat seine Tätigkeit unter Beachtung der für seine Tätigkeit maßgeblichen gesetzlichen Vorschriften und aller Fachgrundsätze nach den anerkannten Regeln der Versicherungsmathematik auszuüben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40020987","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40064721","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
 
 **Prüfaktuar**
 § 21. (1) Die Pensionskasse hat zur versicherungsmathematischen Überprüfung einen unabhängigen versicherungsmathematischen Sachverständigen (Prüfaktuar) zu bestellen. Die Bestellung obliegt dem Aufsichtsrat.
@@ -376,25 +376,24 @@ Bedacht zu nehmen.
 - 1. der Prüfaktuar die zur Erfüllung der Aufgaben eines versicherungsmathematischen Sachverständigen erforderlichen Kenntnisse nicht besitzt;
 - 2. der Prüfaktuar von der zu prüfenden Pensionskasse ein regelmäßig zu leistendes Jahreshonorar bezieht, das 30 vH seiner Gesamtjahreseinnahmen aus gleichartigen beruflichen Tätigkeiten überschreitet;
 - 3. die personelle Unabhängigkeit des Prüfaktuars von der zu prüfenden Pensionskasse insbesondere deshalb nicht gewährleistet ist, weil er für die zu prüfende Pensionskasse eine andere Tätigkeit als die Prüfung ausübt oder bei der Erstellung von Geschäftsplänen oder in sonstigen Belangen mitwirkt, die er selbst prüfen soll.
-(3) Jede beabsichtigte Bestellung des Prüfaktuars ist der FMA unverzüglich schriftlich anzuzeigen, die dies binnen eines Monats untersagen kann.
+(3) Die Pensionskasse hat jede Bestellung eines Prüfaktuars der FMA unverzüglich schriftlich anzuzeigen. Mit der Anzeige ist unter Anschluss aller Unterlagen zu bescheinigen, dass keine Ausschließungsgründe vorliegen. Die Pensionskasse und der Prüfaktuar haben der FMA auf deren Verlangen alle erforderlichen Auskünfte zu erteilen und weiteren Unterlagen zu übermitteln. Besteht Grund zur Annahme, dass Ausschließungsgründe vorliegen oder werden der FMA die erforderlichen Auskünfte und Unterlagen nicht erteilt oder übermittelt, so ist gemäß § 33 Abs. 6 vorzugehen.
 (4) Hat der Prüfaktuar seinen ordentlichen Wohnsitz im Ausland, so hat er im Wege der Pensionskasse der FMA einen inländischen Zustellungsbevollmächtigten namhaft zu machen.
-(5) Der Prüfaktuar hat seine Tätigkeit in eigener Verantwortung sorgfältig unter Beachtung der gesetzlichen Vorschriften und aller Fachgrundsätze nach den anerkannten Regeln der Versicherungsmathematik auszuüben. Kommt der Prüfaktuar seinen Verpflichtungen nicht nach, so hat die FMA der Pensionskasse unter Androhung einer Zwangsstrafe aufzutragen, binnen zweier Monate einen neuen Prüfaktuar zu bestellen. Kommt die Pensionskasse diesem Auftrag nicht nach, so ist § 33 Abs. 6 Z 3 anzuwenden.
+(5) Der Prüfaktuar hat seine Tätigkeit in eigener Verantwortung sorgfältig unter Beachtung der gesetzlichen Vorschriften und aller Fachgrundsätze nach den anerkannten Regeln der Versicherungsmathematik auszuüben. Kommt der Prüfaktuar seinen Verpflichtungen nicht nach oder kommen nachträglich Ausschließungsgründe hervor, so hat die FMA der Pensionskasse unter Androhung einer Zwangsstrafe aufzutragen, binnen zweier Monate einen neuen Prüfaktuar zu bestellen. Kommt die Pensionskasse diesem Auftrag nicht nach, so ist § 33 Abs. 6 Z 3 anzuwenden.
 (6) Der Prüfaktuar hat insbesondere zu überprüfen:
 - 1. ob der Geschäftsplan eingehalten wird,
 - 2. ob Änderungen der bestehenden Beitrags- und Leistungsordnung erforderlich sind,
 - 3. ob und in welchem Ausmaß und in welcher Frist der Arbeitgeber aufgetretene Deckungslücken zu schließen hat und
 - 4. ob den Versicherungserfordernissen (§ 20 Abs. 1) in angemessenem Ausmaß Rechnung getragen wurde.
 (7) Der Vorstand hat dem Prüfaktuar die zur Erfüllung seiner gesetzlichen Aufgaben notwendigen Bücher, Schriftstücke und Datenträger vorzulegen. Der Prüfaktuar kann vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung seiner Prüfungspflicht erfordert.
-(8) Die Prüfungsergebnisse sind einmal jährlich in einem Prüfbericht festzuhalten und dem Vorstand und dem Aufsichtsrat der Pensionskasse sowie dem Abschlussprüfer spätestens fünf Monate nach Abschluss des Geschäftsjahres, der FMA spätestens sechs Monate nach Abschluss des Geschäftsjahres zuzustellen. Die FMA hat Mindestgliederung und -inhalt des Prüfberichtes durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und auf das Interesse der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Der Vorstand der Pensionskasse hat den Prüfbericht oder einen vom Prüfaktuar erstellten, mit den notwendigen Informationen und Schlussfolgerungen versehenen Kurzbericht auf Verlangen unverzüglich den beitragleistenden Arbeitgebern oder den zuständigen Betriebsräten zu übermitteln.
-(9) Werden vom Prüfaktuar bei Wahrnehmung seiner Aufgaben Tatsachen festgestellt, auf Grund derer er
-- 1. die Funktionsfähigkeit der Pensionskasse oder die Erfüllbarkeit ihrer Verpflichtungen für nicht mehr gewährleistet oder
+(8) Die Prüfungsergebnisse sind einmal jährlich in einem Prüfungsbericht festzuhalten und dem Vorstand und dem Aufsichtsrat der Pensionskasse sowie dem Abschlussprüfer spätestens fünf Monate nach Abschluss des Geschäftsjahres zu übermitteln; die Pensionskasse hat den Prüfungsbericht spätestens sechs Monate nach Abschluss des Geschäftsjahres der FMA zu übermitteln. Die FMA hat Mindestgliederung und inhalt des Prüfberichtes durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und auf das Interesse der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Der Vorstand der Pensionskasse hat den Prüfbericht oder einen vom Prüfaktuar erstellten, mit den notwendigen Informationen und Schlussfolgerungen versehenen Kurzbericht auf Verlangen unverzüglich den beitragleistenden Arbeitgebern oder den zuständigen Betriebsräten zu übermitteln.
+(9) Werden vom Prüfaktuar bei Wahrnehmung seiner Aufgaben Tatsachen festgestellt, die
+- 1. den Bestand der Pensionskasse oder die Erfüllbarkeit ihrer Verpflichtungen für gefährdet oder
 - 2. Bestimmungen
   - a) dieses Bundesgesetzes oder
   - b) einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines auf Grund dieses Bundesgesetzes erlassenen Bescheides oder
   - c) des § 5 BPG
-für verletzt erachtet,
-so hat er diese Tatsachen mit den erforderlichen Erläuterungen der FMA unverzüglich schriftlich anzuzeigen. Handelt sich es jedoch um kurzfristig behebbare, geringfügige Mängel, so ist die Anzeige erst dann zu erstatten, wenn die Pensionskasse nicht binnen einer vom Prüfaktuar gesetzten angemessenen Frist von längstens drei Monaten die festgestellten Mängel behoben hat. Eine Anzeige ist auch dann zu erstatten, wenn die Vorstandsmitglieder eine vom Prüfaktuar geforderte Auskunft innerhalb einer von diesem gesetzten angemessenen Frist nicht ordnungsgemäß erteilen.
-(10) Die FMA kann Mindestinhalt und Mindestgliederung des über die Prüfung des Geschäftsplanes und der Änderungen des Geschäftsplanes zu erstellenden Berichtes durch Verordnung festlegen, wenn dies im Sinne der Vergleichbarkeit, im Interesse der Funktionsfähigkeit der Pensionskassen oder im Interesse der Anwartschafts- und Leistungsberechtigten erforderlich ist.
+für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen Erläuterungen dem Vorstand und dem Aufsichtsrat der Pensionskasse und der FMA unverzüglich schriftlich zu berichten. Handelt sich es jedoch um kurzfristig behebbare, geringfügige Mängel, so ist erst dann zu berichten, wenn die Pensionskasse nicht binnen einer Frist von längstens drei Monaten die festgestellten Mängel behoben hat. Ein Bericht an den Aufsichtsrat und die FMA ist auch dann zu erstatten, wenn die Vorstandsmitglieder eine vom Prüfaktuar geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen.
+(10) (Anm.: aufgehoben durch BGBl. I Nr. 37/2005)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40020988","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -614,17 +613,17 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (4) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von den Pensionskassen Auskünfte einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen. Sie hat der FMA den jederzeitigen automationsunterstützten Zugriff auf die von ihr erhobenen und verarbeiteten Daten über Pensionskassen zu ermöglichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40020995","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40064728","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
 
 **Abschlußprüfer**
 § 31. (1) Zu Abschlussprüfern von Pensionskassen dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden. Ausschließunggründe liegen neben den in § 271 HGB normierten Ausschließungsgründen insbesondere dann vor, wenn der Abschlussprüfer schon in den dem zu prüfenden Geschäftsjahr vorhergehenden sechs Geschäftsjahren die Pensionskasse als Abschlussprüfer geprüft hat; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person durchgeführt wird, auch für den Prüfungsleiter und diejenige Person, die den Bestätigungsvermerk unterfertigt hat.
 (2) Die Bestellung des Abschlußprüfers ist der FMA unverzüglich schriftlich anzuzeigen. Diese kann binnen eines Monats Widerspruch im Sinne des § 270 Abs. 3 HGB gegen die Bestellung des Abschlußprüfers erheben, wenn gesetzlich normierte Ausschließungsgründe vorliegen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
-(3) Werden vom Abschlußprüfer bei Wahrnehmung seiner Aufgaben Tatsachen festgestellt, auf Grund derer er die Funktionsfähigkeit der Pensionskasse oder die Erfüllbarkeit von deren Verpflichtungen für nicht mehr gewährleistet oder maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide der FMA für verletzt erachtet, so hat er diese Tatsachen mit Erläuterungen der FMA unverzüglich schriftlich anzuzeigen. Handelt sich es jedoch um kurzfristig behebbare, geringfügige Mängel, so ist die Anzeige erst dann zu erstatten, wenn die Pensionskasse nicht binnen einer vom Abschlußprüfer bestimmten angemessenen Frist von längstens drei Monaten die festgestellten Mängel behoben hat. Eine Anzeige ist auch dann zu erstatten, wenn die Vorstandsmitglieder eine vom Abschlußprüfer geforderte Auskunft innerhalb einer von diesem gesetzten angemessenen Frist nicht ordnungsgemäß erteilen.
+(3) Werden vom Abschlussprüfer bei seiner Prüfungstätigkeit Tatsachen festgestellt, die den Bestand der geprüften Pensionskasse oder die Erfüllbarkeit von deren Verpflichtungen für gefährdet oder die für die Pensionskassenaufsicht maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen oder der FMA für verletzt erkennen lassen, so hat er diese Tatsachen unbeschadet § 273 Abs. 2 HGB mit Erläuterungen auch der FMA unverzüglich schriftlich zu berichten. Handelt es sich jedoch um kurzfristig behebbare, geringfügige Mängel, so ist erst dann zu berichten, wenn die Pensionskasse nicht binnen längstens drei Monaten die festgestellten Mängel behoben hat. Zu berichten ist auch dann, wenn die Vorstandsmitglieder eine vom Abschlussprüfer geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen.
 (4) Der Abschlußprüfer hat die Gesetzmäßigkeit des Jahresabschlusses und der Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften zu prüfen. Die Prüfung hat auch zu umfassen:
 - 1. Die Richtigkeit der Bewertung des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens;
-- 2. die rechtzeitige und vollständige Erfüllung der §§ 7, 12 und 18;
-- 3. die Einhaltung des § 25;
-- 4. die Einhaltung der sonstigen Vorschriften dieses Bundesgesetzes.
+- 2. die Beachtung der §§ 7, 12 und 18;
+- 3. die Beachtung des § 25;
+- 4. die Beachtung der sonstigen Vorschriften dieses Bundesgesetzes.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12088355","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -637,17 +636,17 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (3) Die interne Revision betreffende Verfügungen müssen von mindestens zwei Mitgliedern des Vorstandes gemeinsam getroffen werden. Die interne Revision hat allen Mitgliedern des Vorstandes zu berichten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40062626","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 33","id":"NOR40064730","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
 
 **Aufsicht**
 § 33. (1) Die Pensionskassen unterliegen der Aufsicht der FMA.
 (2) Die FMA hat die Einhaltung der Bestimmungen dieses Bundesgesetzes zu überwachen. Dabei hat sie auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen.
-(3) Zur Erfüllung der ihr gemäß Abs. 1 und 2 obliegenden Aufgaben kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse
-- 1. von den Pensionskassen die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Pensionskassen und ihren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger der Pensionskassen Einsicht nehmen und durch Abschlussprüfer, Prüfaktuare sowie sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen;
-- 2. von den Abschlussprüfern und von den Prüfaktuaren Prüfungsberichte und Auskünfte einholen und diesen die erforderlichen Auskünfte erteilen; weiters kann sie von dem gemäß Abs. 4 Z 2 bestellten Regierungskommissär alle erforderlichen Auskünfte einholen und diesem erteilen;
+(3) In ihrem Zuständigkeitsbereich als Pensionskassenaufsichtsbehörde (Abs. 1 und 2) kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse
+- 1. von den Pensionskassen die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Pensionskassen und ihren Organen Auskünfte über alle Geschäftsangelegenheiten fordern und in die Bücher, Schriftstücke und Datenträger der Pensionskassen Einsicht nehmen;
+- 2. von den Abschlussprüfern und von den Prüfaktuaren Auskünfte einholen; weiters kann sie von dem gemäß Abs. 4 Z 2 bestellten Regierungskommissär alle erforderlichen Auskünfte einholen und diesem erteilen;
+- 2a. durch Abschlussprüfer, Prüfaktuare sowie sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die Ausschließungsgründe gemäß § 21 Abs. 2 und § 31 Abs. 1 sind anzuwenden; die Erteilung von Auskünften durch die FMA an die von ihr beauftragten Prüfer ist zulässig, soweit dies zur Erfüllung des Prüfungsauftrags zweckdienlich ist;
 - 3. eigene Prüfer beauftragen;
-- 3a. zur Prüfung von Zweigstellen in Mitgliedstaaten auch die zuständigen Behörden des Tätigkeitsmitgliedstaates um die Vornahme der Prüfung ersuchen, wenn dies gegenüber einer Prüfung gemäß Z 3 das Verfahren vereinfacht oder beschleunigt oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist;
-- 4. einen Prüfaktuar bestellen, wenn die Pensionskasse ihrer Verpflichtung zur Bestellung eines Prüfaktuars nicht nachkommt.
+- 3a. zur Prüfung von Zweigstellen in Mitgliedstaaten auch die zuständigen Behörden des Tätigkeitsmitgliedstaates um die Vornahme der Prüfung ersuchen, wenn dies gegenüber einer Prüfung gemäß Z 3 das Verfahren vereinfacht oder beschleunigt oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
 (4) Bei Gefahr für die Erfüllung der Verpflichtungen der Pensionskasse kann die FMA zur Abwendung dieser Gefahr befristete Maßnahmen durch Bescheid anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten. Sie kann durch Bescheid insbesondere
 - 1. den Mitgliedern des Vorstands der Pensionskasse unter gleichzeitiger Verständigung des zur Bestellung des Vorstands zuständigen Organs die Geschäftsführung ganz oder teilweise untersagen; das zuständige Organ hat binnen eines Monats die entsprechende Anzahl von Vorstandsmitgliedern neu zu bestellen; die Bestellung bedarf zu ihrer Rechtswirksamkeit der Zustimmung der FMA, die zu versagen ist, wenn die neu bestellten Vorstände nicht geeignet scheinen, eine Abwendung der obigen Gefahr herbeiführen zu können;
 - 2. eine fachkundige Aufsichtsperson (Regierungskommissär) bestellen, die dem Berufsstand der Rechtsanwälte oder der Wirtschaftstreuhänder angehört, und der alle Rechte des Abs. 3 Z 1 und 2 zustehen; die Aufsichtsperson hat
