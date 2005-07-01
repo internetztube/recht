@@ -235,10 +235,10 @@ der Nebengebührenzulage zum Ruhegenuß.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 130/2003)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12110449","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 9","id":"NOR40066964","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-**Todesfallbeitrag, Bestattungskostenbeitrag, Pflegekostenbeitrag**
-§ 9. Die für Bundesbeamte jeweils geltenden bundesgesetzlichen Vorschriften über den Todesfallbeitrag, den Bestattungskostenbeitrag und den Pflegekostenbeitrag sind sinngemäß anzuwenden.
+**Besonderer Sterbekostenbeitrag**
+§ 9. Die für Bundesbeamte jeweils geltenden bundesgesetzlichen Vorschriften über den besonderen Sterbekostenbeitrag sind sinngemäß anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40058660","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
