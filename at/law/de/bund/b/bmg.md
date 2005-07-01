@@ -604,7 +604,7 @@ Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelege
 - 8. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission und der Anwältin für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
 
 ## Anl. 2F
-<!-- {"label":"Anl. 2F","id":"NOR40040417","since":"2004-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"Anl. 2F","id":"NOR40060587","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Anlage zu § 2
 -------------
@@ -630,9 +630,10 @@ Hilfeleistung bei Elementarereignissen und Unglücksfällen einschließlich der 
 Koordination in Angelegenheiten des staatlichen Krisenmanagements und des staatlichen Katastrophenschutzmanagements;
 Mitwirkung bei anlassbezogener Krisenbewältigung. Internationale Katastrophenhilfe.
 Angelegenheiten des Zivilschutzes, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fallen.
-Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
+Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei in Angelegenheiten der Straßenpolizei.
 - 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
-- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei, der Bundesgendarmerie, der Zollwache und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei, der Zollwache und
+sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 - 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
 - 5. Personenstandsangelegenheiten, soweit sie nicht von Justizbehörden zu vollziehen sind.
 Dazu gehören insbesondere auch:
