@@ -13,7 +13,7 @@ language_status: "official"
 # Opferfürsorgegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40016481","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40067003","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
 
 **Personenkreis.**
 § 1. (1) Als Opfer des Kampfes um ein freies, demokratisches Österreich im Sinne dieses Bundesgesetzes sind Personen anzusehen, die um ein unabhängiges, demokratisches und seiner geschichtlichen Aufgabe bewußtes Österreich, insbesondere gegen Ideen und Ziele des Nationalsozialismus, mit der Waffe in der Hand gekämpft oder sich rückhaltlos in Wort oder Tat eingesetzt haben und hiefür in der Zeit vom 6. März 1933 bis zum 9. Mai 1945
@@ -22,7 +22,7 @@ language_status: "official"
 - c) an den Folgen einer im Kampfe erlittenen Verwundung oder erworbenen Krankheit oder an den Folgen einer Haft oder erlittenen Mißhandlung verstorben sind,
 - d) an Gesundheitsschädigungen infolge einer der in lit. c angeführten Ursachen leiden oder gelitten haben, wenn durch die Gesundheitsschädigung die Erwerbsfähigkeit nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, auf die Dauer von wenigstens sechs Monaten um mindestens 50 vH gemindert ist oder gemindert war, oder
 - e) nachweisbar aus politischen Gründen mindestens ein Jahr, sofern die Haft mit besonders schweren körperlichen oder seelischen Leiden verbunden war, mindestens sechs Monate, in Haft waren oder eine Freiheitsbeschränkung im Sinne des § 1 Abs. 2 lit. i von mindestens einem Jahr erlitten haben.
-(2) Als Opfer der politischen Verfolgung im Sinne dieses Bundesgesetzes sind Personen anzusehen, die in der Zeit vom 6. März 1933 bis zum 9. Mai 1945 aus politischen Gründen, aus Gründen der Abstammung, Religion, Nationalität oder auf Grund einer Behinderung durch Maßnahmen eines Gerichtes, einer Verwaltungs-(im besonderen einer Staatspolizei)Behörde oder durch Eingriffe der NSDAP einschließlich ihrer Gliederungen in erheblichem Ausmaß zu Schaden gekommen sind. Als solche Schädigungen in erheblichem Ausmaße sind anzusehen:
+(2) Als Opfer der politischen Verfolgung im Sinne dieses Bundesgesetzes sind Personen anzusehen, die in der Zeit vom 6. März 1933 bis zum 9. Mai 1945 aus politischen Gründen, als Opfer der NS-Militärjustiz, aus Gründen der Abstammung, Religion, Nationalität oder im Rahmen typisch nationalsozialistischer Verfolgung, auf Grund einer körperlichen oder geistigen Behinderung, der sexuellen Orientierung, des Vorwurfes der so genannten Asozialität oder medizinischer Versuche durch Maßnahmen eines Gerichtes, einer Verwaltungs- (im besonderen einer Staatspolizei- ) Behörde oder durch Eingriffe der NSDAP einschließlich ihrer Gliederungen in erheblichem Ausmaß zu Schaden gekommen sind. Als solche Schädigungen in erheblichem Ausmaße sind anzusehen:
 - a) der Verlust des Lebens,
 - b) der Verlust der Freiheit durch mindestens drei Monate,
 - c) eine Gesundheitsschädigung, durch die die Erwerbsfähigkeit nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 um mindestens 50 v. H. gemindert ist,
@@ -31,7 +31,8 @@ language_status: "official"
 - f) eine erzwungene Emigration, sofern diese mindestens dreieinhalb Jahre gedauert hat,
 - g) ein Leben im Verborgenen, sofern dieses mindestens sechs Monate gedauert hat,
 - h) das Tragen des Judensternes durch mindestens sechs Monate,
-- i) eine Freiheitsbeschränkung von mindestens sechsmonatiger Dauer in Deutschland oder den von Deutschland besetzten Gebieten.
+- i) eine Freiheitsbeschränkung von mindestens sechsmonatiger Dauer in Deutschland oder den von Deutschland besetzten Gebieten,
+- j) eine Zwangssterilisation.
 (3) Als Hinterbliebene im Sinne dieses Bundesgesetzes gelten:
 - a) die Witwe (der Witwer) nach einem der im Abs. 1 lit. a bis c und im Abs. 2 lit. a genannten Opfer,
 - b) die Lebensgefährtin (der Lebensgefährte), Eltern, Großeltern, Stiefeltern und Pflegeeltern nach den im Abs. 1 lit. a bis c und im Abs. 2 lit. a genannten Opfern, ferner eheliche und uneheliche Kinder, Stiefkinder, Enkel und elternlose Geschwister nach den im Abs. 1 lit. a bis c und im Abs. 2 lit. a genannten Opfern bis zum Ablauf des Jahres, in dem sie das 24. Lebensjahr vollendet haben, unter der Voraussetzung, daß das Opfer den Lebensunterhalt der genannten Personen zur Gänze oder zum überwiegenden Teil bestritten hat, oder wenn das Opfer, falls es noch am Leben wäre, auf Grund gesetzlicher Verpflichtung den Lebensunterhalt dieser Personen bestreiten müßte; das gleiche gilt, wenn zur Leistung des Lebensunterhaltes der vorstehend genannten Personen gesetzlich Verpflichtete nicht vorhanden oder zwar vorhanden, aber zu diesen Leistungen nicht fähig sind und das Opfer, wenn es noch am Leben wäre, auf Grund sittlicher Verpflichtung deren Lebensunterhalt bestreiten müßte,
@@ -139,11 +140,11 @@ gemäß BGBl. II Nr. 364/2024 ab 1.1.2025: 1 192 677,50 €
 gemäß BGBl. II Nr. 247/2025 ab 1.1.2026: 1 224 879,80 €)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12111031","since":"1996-01-01","amended_by":"BGBl. Nr. 830/1995"} -->
+<!-- {"label":"§ 7","id":"NOR40067004","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
 
 **Begünstigungen bei der Vergabe von Geschäftsstellen der Klassenlotterie, Lottokollekturen und Tabakverschleißgeschäften**
 § 7. (1) Von den jeweils zu vergebenden Geschäftsstellen der Klassenlotterie und Lottokollekturen ist ein Viertel an Bewerber mit einer Amtsbescheinigung zu vergeben, soweit zu berücksichtigende Anbote von geeigneten Bewerbern aus diesem Personenkreis vorliegen.
-(2) Inhaber einer Amtsbescheinigung oder eines Opferausweises sowie Empfänger einer Witwen(Witwer)rente oder Witwen(Witwer)beihilfe nach diesem Bundesgesetz sind gemäß § 29 des Tabakmonopolgesetzes 1996, BGBl. Nr. 830/1995, bei der Vergabe von Tabaktrafiken bevorzugt zu berücksichtigen.
+(2) Inhaber einer Amtsbescheinigung oder eines Opferausweises sowie Empfänger einer Witwen(Witwer)rente nach diesem Bundesgesetz sind gemäß § 29 des Tabakmonopolgesetzes 1996, BGBl. Nr. 830/1995, bei der Vergabe von Tabaktrafiken bevorzugt zu berücksichtigen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12092773","since":"1981-01-01","amended_by":"BGBl. Nr. 582/1980"} -->
@@ -167,16 +168,23 @@ gemäß BGBl. II Nr. 247/2025 ab 1.1.2026: 1 224 879,80 €)
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40065056","since":"2002-03-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40067005","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
 
 **Rentenfürsorge.**
-§ 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente, die Unterhaltsrente und die Beihilfe.
+§ 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente und die Unterhaltsrente.
 (2) Opferrente gebührt Opfern, die Inhaber einer Amtsbescheinigung sind; sie ist in der Höhe der für Beschädigte nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 in Betracht kommenden Grundrenten zu bemessen. Hat der Inhaber einer Amtsbescheinigung das 75. Lebensjahr vollendet, so wird zu seinen Gunsten vermutet, daß die verfolgungsbedingte Minderung der Erwerbsfähigkeit 30 vH beträgt. Zur Opferrente erhalten Opfer, die aus den Gründen des § 1 in Haft waren, vom Ersten des Monats an, in dem sie das 65. Lebensjahr vollenden, eine Zulage von 38,59 € (Anm. 1) monatlich. An die Stelle dieses Betrages tritt mit Wirkung vom 1. Jänner 2002 und in der Folge vom 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 11a vervielfachte Betrag.
-__________________________
-(Anm. 1: gemäß BGBl. II Nr. 34/2002 ab 1.1.2002: 39,00 €
-gemäß BGBl. II Nr. 455/2002 idF BGBl. II Nr. 198/2003 ab 1.1.2003: 39,20 €
-gemäß BGBl. II Nr. 52/2004 ab 1.1.2004: 39,60 €
-gemäß BGBl. II Nr. 504/2004 ab 1.1.2005: 40,20 €)
+_______________________
+(Anm. 1: gemäß BGBl. II Nr. 504/2004 ab 1.1.2005: 40,20 €
+gemäß BGBl. II Nr. 3/2006 ab 1.1.2006: 41,20 €
+gemäß BGBl. II Nr. 25/2007 ab 1.1.2007: 41,90 €
+gemäß BGBl. II Nr. 28/2008 ab 1.1.2008: 42,60 €
+gemäß BGBl. II Nr. 442/2008 ab 1.1.2009: 44,00 €
+gemäß BGBl. II Nr. 436/2009 ab 1.1.2010: 44,70 €
+gemäß BGBl. II Nr. 456/2010 ab 1.1.2011: 45,20 €
+gemäß BGBl. II Nr. 420/2011 ab 1.1.2012: 46,40 €
+gemäß BGBl. II Nr. 468/2012 ab 1.1.2013: 47,70 €
+gemäß BGBl. II Nr. 462/2013 ab 1.1.2014: 48,80 €
+gemäß BGBl. II Nr. 330/2014 ab 1.1.2015: 49,60 €)
 (3) Hinterbliebenenrente gebührt den Inhabern einer Amtsbescheinigung nach § 1 Abs. 3 lit. a oder b; sie ist in der Höhe der Grundrente zu leisten, die Witwen nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 gebührt. Elternpaare erhalten die Hinterbliebenenrente in der Höhe der Elternpaarrente nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957.
 (4) Opfer- und Hinterbliebenenrente (Abs. 2 und 3) sind im übrigen nach den jeweils für die Entschädigung der Kriegsopfer geltenden Grundsätzen und Bestimmungen und im Ausmaß der für die Kriegsopfer vorgesehenen Vergütungen zu leisten.
 (5) Inhaber einer Amtsbescheinigung haben zur Sicherung des Lebensunterhaltes Anspruch auf Unterhaltsrente, auf die das Einkommen gemäß Abs. 13 anzurechnen ist. Die Unterhaltsrente beträgt monatlich für
@@ -184,29 +192,48 @@ gemäß BGBl. II Nr. 504/2004 ab 1.1.2005: 40,20 €)
 | b) anspruchsberechtigte Hinterbliebene | 753,25 € (Anm. 3), |
 | c) anspruchsberechtigte Opfer, die verheiratet sind oder in Lebensgemeinschaft leben | 1 076,79 € (Anm. 4). |
 Die Einkommensgrenze ist grundsätzlich mit der Höhe der Unterhaltsrente identisch. Besitzt jedoch ein alleinstehendes Opfer nach lit. a keinen Anspruch auf Opferrente, ist die Unterhaltsrente insoweit zu leisten, als das Einkommen des Opfers die sich aus Abs. 7 zweiter Satz ergebende Einkommensgrenze nicht erreicht. Abs. 7 letzter Satz ist in diesem Fall anzuwenden. Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt Unterhaltsrente nach lit. c nur einem Ehegatten (Lebensgefährten). An die Stelle der angeführten Beträge treten mit Wirkung vom 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf die Bestimmungen des § 11a vervielfachten bzw. erhöhten Beträge.
-__________________________
-(Anm. 2: ab 1.1.2002: 850,30 €
-ab 1.1.2003: 862,90 €
-ab 1.1.2004: 872,60 €
-ab 1.1.2005: 885,70 €
-Anm. 3: ab 1.1.2002: 771,00 €
-ab 1.1.2003: 783,60 €
-ab 1.1.2004: 793,30 €
-ab 1.1.2005: 805,20 €
-Anm. 4: ab 1.1.2002: 1 102,20 €
-ab 1.1.2003: 1 167,0 €
-ab 1.1.2004: 1 217,10 €
-ab 1.1.2005: 1 235,40 €)
-(6) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Inhabern einer Amtsbescheinigung, die unmittelbar vor dem Tod im Bezug einer Opferrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 60 vH, eines Pflegegeldes oder einer sonstigen pflegebezogenen Leistung gestanden sind, erhalten, ohne dass ein Anspruch auf Zuerkennung einer Amtsbescheinigung gegeben ist, Hinterbliebenenrente gemäß Abs. 3 und Unterhaltsrente gemäß Abs. 5.
-(7) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Opfern, die Inhaber einer Amtsbescheinigung waren oder nach Opfern, die, wenn sie noch am Leben wären, einen Anspruch auf Ausstellung einer Amtsbescheinigung hätten, erhalten bei Bedürftigkeit eine Beihilfe im Höchstausmaß des sich gemäß § 36 Abs. 2 zweiter Satz des Kriegsopferversorgungsgesetzes 1957 ergebenden Betrages. Die Beihilfe ist insoweit zu leisten, als das Einkommen der Witwe (des Witwers) oder der Lebensgefährtin (des Lebensgefährten) beziehungweise der Waise das Ausmaß der Unterhaltsrente zuzüglich eines Betrages von zwei Dritteln der Hinterbliebenenrente nicht erreicht. Sie gebührt mindestens im Betrag von 5,09 € monatlich.
-(8) Für die Leistung der Unterhaltsrente, der Beihilfen und der Zulagen gelten im übrigen die Vorschriften des Abs. 4 sinngemäß.
-(9) Für im gemeinsamen Haushalt lebende Hinterbliebene nach demselben Opfer gebührt nur eine Unterhaltsrente (Beihilfe). Diese ist an jenen Haushaltsangehörigen flüssigzumachen, bei dem die volle Gewähr für eine widmungsgemäße Verwendung der Unterhaltsrente (Beihilfe) gegeben ist. Dieser Empfangsberechtigte ist nach Feststellung der maßgebenden Umstände im Bescheide über die Zuerkennung der Unterhaltsrente (Beihilfe) zu bestimmen. Sind eheliche oder uneheliche Kinder, Stiefkinder oder Enkel wegen einer Schul- oder Berufsausbildung gezwungen, während des überwiegenden Teiles des Jahres außerhalb des gemeinsamen Haushaltes zu leben, so kann ihnen für die Dauer einer solchen Schul- oder Berufsausbildung eine eigene Unterhaltsrente (Beihilfe) zuerkannt werden, sofern ihr Lebensunterhalt nicht anderweitig gesichert ist.
-(10) Inhabern einer Amtsbescheinigung, die eine Unterhaltsrente nach Abs. 5 lit. a oder c beziehen, ist auf Antrag für jedes in ihrer Versorgung stehende Kind (eheliches oder uneheliches Kind, Stiefkind) bis zu dessen vollendetem 18. Lebensjahr ein monatlicher Erziehungsbeitrag nach den Bestimmungen und im Ausmaß der in den §§ 16, 17 und 63 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, vorgesehenen Familienzulage zu gewähren. Für die Gewährung des Erziehungsbeitrages über das vollendete 18. Lebensjahr hinaus gilt § 41 des Kriegsopferversorgungsgesetzes 1957 sinngemäß.
-(11) Empfänger von Blinden- oder Pflegezulage haben Anspruch auf eine weitere Zulage in Höhe der gemäß § 12 Abs. 2 des Kriegsopferversorgungsgesetzes 1957 jeweils festgesetzten Zusatzrente.
-(12) Alle Empfänger von Renten und Beihilfen haben Anspruch auf je eine alljährlich am 1. Mai und am 1. Oktober fällig werdende Sonderzahlung in Höhe der für diese Monate jeweils gebührenden Rentenfürsorgeleistungen einschließlich allfällig gebührender Erziehungsbeiträge.
-(13) Auf die Unterhaltsrente ist jedes Einkommen im Sinne des § 13 des Kriegsopferversorgungsgesetzes 1957 anzurechnen; zum Einkommen zählen auch 30 v. H. des Einkommens des Lebensgefährten. Soweit das Einkommen aus laufenden Monatsbezügen besteht, sind in einzelnen Monaten anfallende Sonderzahlungen nicht als Einkommen zu werten. Gemäß Abs. 2 und 3 zuerkannte Renten sowie Beschädigten- und Hinterbliebenen(Grund)renten nach dem Kriegsopferversorgungsgesetz 1957 sind auf die Unterhaltsrente nicht anzurechnen.
-(14) Der Anspruch auf Rentenfürsorge besteht auch dann, wenn ein Anspruch auf Ausstellung einer Amtsbescheinigung ausschließlich wegen Fehlens der österreichischen Staatsbürgerschaft nach dem 27. April 1945 nicht gegeben ist oder war.
-(Anm.: Abs. 15 aufgehoben durch BGBl. Nr. 352/1970)
+_______________________
+(Anm. 2: ab 1.1.2005: 885,70 €
+ab 1.1.2006: 912,70 €
+ab 1.1.2007: 948,70 €
+ab 1.1.2008: 969,70 €
+ab 1.11.2008: 1 002,70 €
+ab 1.1.2010: 1 017,70 €
+ab 1.1.2011: 1 029,90 €
+ab 1.1.2012: 1 057,70 €
+ab 1.1.2013: 1 087,30 €
+ab 1.1.2014: 1 113,40 €
+ab 1.1.2015: 1 132,30 €
+Anm. 3: ab 1.1.2005: 805,20 €
+ab 1.1.2006: 832,20 €
+ab 1.1.2007: 868,20 €
+ab 1.1.2008: 889,20 €
+ab 1.11.2008: 919,40 €
+ab 1.1.2010: 933,20 €
+ab 1.1.2011: 944,40 €
+ab 1.1.2012: 969,90 €
+ab 1.1.2013: 997,10 €
+ab 1.1.2014: 1 021,00 €
+ab 1.1.2015: 1 038,40 €
+Anm. 4: ab 1.1.2005: 1 235,40 €
+ab 1.1.2006: 1 266,30 €
+ab 1.1.2007: 1 301,50 €
+ab 1.1.2008: 1 330,40 €
+ab 1.11.2008: 1 375,60 €
+ab 1.1.2010: 1 396,20 €
+ab 1.1.2011: 1 413,00 €
+ab 1.1.2012: 1 451,20 €
+ab 1.1.2013: 1 491,80 €
+ab 1.1.2014: 1 527,60 €
+ab 1.1.2015: 1 553,60 €)
+(6) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Opfern, die Inhaber einer Amtsbescheinigung waren oder nach Opfern, die, wenn sie noch am Leben wären, einen Anspruch auf Ausstellung einer Amtsbescheinigung hätten, erhalten, ohne dass ein Anspruch auf Zuerkennung einer Amtsbescheinigung gegeben ist, Hinterbliebenenrente gemäß Abs. 3 und Unterhaltsrente gemäß Abs. 5.
+(7) Für die Leistung der Unterhaltsrente und der Zulagen gelten im übrigen die Vorschriften des Abs. 4 sinngemäß.
+(8) Für im gemeinsamen Haushalt lebende Hinterbliebene nach demselben Opfer gebührt nur eine Unterhaltsrente. Diese ist an jenen Haushaltsangehörigen flüssigzumachen, bei dem die volle Gewähr für eine widmungsgemäße Verwendung der Unterhaltsrente gegeben ist. Dieser Empfangsberechtigte ist nach Feststellung der maßgebenden Umstände im Bescheide über die Zuerkennung der Unterhaltsrente zu bestimmen. Sind eheliche oder uneheliche Kinder, Stiefkinder oder Enkel wegen einer Schul- oder Berufsausbildung gezwungen, während des überwiegenden Teiles des Jahres außerhalb des gemeinsamen Haushaltes zu leben, so kann ihnen für die Dauer einer solchen Schul- oder Berufsausbildung eine eigene Unterhaltsrente zuerkannt werden, sofern ihr Lebensunterhalt nicht anderweitig gesichert ist.
+(9) Inhabern einer Amtsbescheinigung, die eine Unterhaltsrente nach Abs. 5 lit. a oder c beziehen, ist auf Antrag für jedes in ihrer Versorgung stehende Kind (eheliches oder uneheliches Kind, Stiefkind) bis zu dessen vollendetem 18. Lebensjahr ein monatlicher Erziehungsbeitrag nach den Bestimmungen und im Ausmaß der in den §§ 16, 17 und 63 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, vorgesehenen Familienzulage zu gewähren. Für die Gewährung des Erziehungsbeitrages über das vollendete 18. Lebensjahr hinaus gilt § 41 des Kriegsopferversorgungsgesetzes 1957 sinngemäß.
+(10) Empfänger von Blinden- oder Pflegezulage haben Anspruch auf eine weitere Zulage in Höhe der gemäß § 12 Abs. 2 des Kriegsopferversorgungsgesetzes 1957 jeweils festgesetzten Zusatzrente.
+(11) Alle Empfänger von Renten haben Anspruch auf je eine alljährlich am 1. Mai und am 1. Oktober fällig werdende Sonderzahlung in Höhe der für diese Monate jeweils gebührenden Rentenfürsorgeleistungen einschließlich allfällig gebührender Erziehungsbeiträge.
+(12) Auf die Unterhaltsrente ist jedes Einkommen im Sinne des § 13 des Kriegsopferversorgungsgesetzes 1957 anzurechnen; zum Einkommen zählen auch 30 v. H. des Einkommens des Lebensgefährten. Soweit das Einkommen aus laufenden Monatsbezügen besteht, sind in einzelnen Monaten anfallende Sonderzahlungen nicht als Einkommen zu werten. Gemäß Abs. 2 und 3 zuerkannte Renten sowie Beschädigten- und Hinterbliebenen(Grund)renten nach dem Kriegsopferversorgungsgesetz 1957 sind auf die Unterhaltsrente nicht anzurechnen.
+(13) Der Anspruch auf Rentenfürsorge besteht auch dann, wenn ein Anspruch auf Ausstellung einer Amtsbescheinigung ausschließlich wegen Fehlens der österreichischen Staatsbürgerschaft nach dem 27. April 1945 nicht gegeben ist oder war.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40065060","since":"2005-01-01","amended_by":"BGBl. I Nr. 48/2005"} -->
@@ -235,11 +262,11 @@ ab 1.1.2005: 1 235,40 €)
 (4) Den Vorsitzenden der Rentenkommission und seinen Stellvertreter bestimmt der Landeshauptmann aus den auf seinen Vorschlag bestellten Mitgliedern. Die Geschäftsordnung der Rentenkommission erläßt der Bundesminister für soziale Verwaltung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12110616","since":"1995-01-01","amended_by":"BGBl. Nr. 433/1995"} -->
+<!-- {"label":"§ 12","id":"NOR40067006","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
 
 **Heilfürsorge.**
-§ 12. (1) Sofern Inhaber einer Amtsbescheinigung, eines Opferausweises oder Empfänger einer Rentenfürsorgeleistung gemäß § 11 Abs. 6 oder 7 weder einer gesetzlichen Krankenversicherung unterliegen noch freiwillig krankenversichert sind oder sofern für sie nicht als Familienangehörige ein Anspruch auf Leistungen der gesetzlichen Krankenversicherung besteht haben ihnen die Gebietskrankenkassen für ihre Person alle gesetzlichen und satzungsmäßigen Leistungen für Pflichtversicherte zu gewähren.
-(2) Alle Träger der Krankenversicherung haben den Inhabern einer Amtsbescheinigung, eines Opferausweises und Empfängern einer Rentenfürsorgeleistung gemäß § 11 Abs. 6 oder 7 die Leistungen in dem Umfang zu gewähren, in dem sie einem bei der örtlich zuständigen Gebietskrankenkasse Pflichtversicherten auf Grund des Gesetzes und der Satzung zustehen, sofern sie die Leistungen übersteigen, die der zuständige Träger der Krankenversicherung nach den für ihn geltenden Vorschriften zu erbringen hätte. Bei der Festsetzung der Bemessungsgrundlage für das Krankengeld ist bei Inhabern einer Amtsbescheinigung von der in der Krankenversicherung geltenden Höchstbeitragsgrundlage (§ 45 Abs. 1 ASVG) auszugehen; sie erhöht sich jeweils um den gemäß § 125 Abs. 3 ASVG festzusetzenden Hundertsatz. Hiebei ist von dem Höchstbetrag an Sonderzahlung auszugehen, der gemäß § 54 Abs. 1 ASVG für die Berechnung der Sonderbeiträge in der Krankenversicherung heranzuziehen ist. Hinterbliebene (§ 1 Abs. 3), die Inhaber einer Amtsbescheinigung sind, Inhaber eines Opferausweises und Personen, die eine Rentenfürsorgeleistung gemäß § 11 Abs. 5 bis 7 beziehen, haben keinen Anspruch auf Krankengeld.
+§ 12. (1) Sofern Inhaber einer Amtsbescheinigung, eines Opferausweises oder Empfänger einer Rentenfürsorgeleistung gemäß § 11 Abs. 6 weder einer gesetzlichen Krankenversicherung unterliegen noch freiwillig krankenversichert sind oder sofern für sie nicht als Familienangehörige ein Anspruch auf Leistungen der gesetzlichen Krankenversicherung besteht haben ihnen die Gebietskrankenkassen für ihre Person alle gesetzlichen und satzungsmäßigen Leistungen für Pflichtversicherte zu gewähren.
+(2) Alle Träger der Krankenversicherung haben den Inhabern einer Amtsbescheinigung, eines Opferausweises und Empfängern einer Rentenfürsorgeleistung gemäß § 11 Abs. 6 die Leistungen in dem Umfang zu gewähren, in dem sie einem bei der örtlich zuständigen Gebietskrankenkasse Pflichtversicherten auf Grund des Gesetzes und der Satzung zustehen, sofern sie die Leistungen übersteigen, die der zuständige Träger der Krankenversicherung nach den für ihn geltenden Vorschriften zu erbringen hätte. Bei der Festsetzung der Bemessungsgrundlage für das Krankengeld ist bei Inhabern einer Amtsbescheinigung von der in der Krankenversicherung geltenden Höchstbeitragsgrundlage (§ 45 Abs. 1 ASVG) auszugehen; sie erhöht sich jeweils um den gemäß § 125 Abs. 3 ASVG festzusetzenden Hundertsatz. Hiebei ist von dem Höchstbetrag an Sonderzahlung auszugehen, der gemäß § 54 Abs. 1 ASVG für die Berechnung der Sonderbeiträge in der Krankenversicherung heranzuziehen ist. Hinterbliebene (§ 1 Abs. 3), die Inhaber einer Amtsbescheinigung sind, Inhaber eines Opferausweises und Personen, die eine Rentenfürsorgeleistung gemäß § 11 Abs. 5 und 6 beziehen, haben keinen Anspruch auf Krankengeld.
 (3) In berücksichtigungswürdigen Fällen kann der Bundesminister für Arbeit und Soziales für Familienangehörige des Opfers die im Zweiten Teil des Allgemeinen Sozialversicherungsgesetzes vorgesehenen Leistungen für Familienangehörige (§ 123 ASVG) und freiwillig krankenversicherten Opfern das Krankengeld gewähren.
 (4) Der Bundesminister für Arbeit und Soziales kann nach Anhören der Opferfürsorgekommission (§ 17) auf Ansuchen den Umfang und die Dauer der Heilfürsorge über die satzungsmäßigen Leistungen der Träger der Krankenversicherung hinaus bewilligen, wenn nach ärztlichen Befunden und Gutachten anzunehmen ist, daß durch diese Maßnahmen das erstrebte Ziel der Heilfürsorge erreicht werden kann.
 (5) Der Bund ersetzt in den Fällen des Abs. 1 dem Träger der Krankenversicherung die entstandenen Kosten, in den Fällen des Abs. 2 die entstandenen Kosten insoweit, als sie über den Kosten liegen, die dem Träger der Krankenversicherung erwachsen wären, wenn er die Leistung auf Grund eines anderen Bundesgesetzes und der Satzung zu erbringen gehabt hätte. Ferner ersetzt der Bund den Trägern der Krankenversicherung einen entsprechenden Teil an den Verwaltungskosten.
@@ -401,7 +428,7 @@ ab 1.1.2026: 732,30 €)
 (3) Auf Verfahren, betreffend Ansprüche nach den §§ 14, 14a bis c sind die Bestimmungen des § 13d sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12092792","since":"1988-01-01","amended_by":"BGBl. Nr. 614/1987"} -->
+<!-- {"label":"§ 15","id":"NOR40067007","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
 
 **Erlöschen und Verwirkung der Anspruchsberechtigung.**
 § 15. (1) Eine zuerkannte Anspruchsberechtigung erlischt
@@ -417,7 +444,7 @@ ab 1.1.2026: 732,30 €)
 (8) Eine wegen des Erlöschens der Anspruchsberechtigung im Sinne des Abs. 1 lit. b eingestellte Hinterbliebenenrente wird frühestens nach Ablauf von zweieinhalb Jahren auf Antrag wiedergewährt, wenn die Witwe (der Witwer) oder die Lebensgefährtin (der Lebensgefährte) die österreichische Staatsbürgerschaft besitzt und
 - 1. die neue Ehe durch den Tod des Ehegatten oder durch Scheidung oder Aufhebung aufgelöst oder für nichtig erklärt wurde und die Auflösung der Ehe nicht aus dem alleinigen oder überwiegenden Verschulden der Ehefrau (des Ehemannes) erfolgte oder bei Nichtigerklärung der Ehe die Ehefrau (der Ehemann) als schuldlos anzusehen ist, wenn und insolange aus dieser Ehe kein den notwendigen Lebensunterhalt deckender Anspruch auf Versorgung (Unterhalt) erwachsen ist;
 - 2. die neue Lebensgemeinschaft durch den Tod des Lebensgefährten (der Lebensgefährtin) aufgelöst wurde und aus dieser Lebensgemeinschaft keine den notwendigen Lebensunterhalt deckenden Einkünfte zufließen.
-Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bestimmungen des § 11 Abs. 5, 8 und 14 gewährt.
+Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bestimmung des § 11 Abs. 5 gewährt.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR12092793","since":"1984-06-01","amended_by":"BGBl. Nr. 212/1984"} -->
@@ -471,7 +498,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 § 17d. Versorgungsberechtigten, die im Dezember 2001 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Dezember 2001 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 2001 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 500 S (36,34 €) und für die übrigen Versorgungsberechtigten 350 S (25,44 €). Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten bei der Bemessung einkommensabhängiger Leistungen nach diesem Bundesgesetz und den übrigen Versorgungsgesetzen nicht als Einkommen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40016485","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40067008","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
 
 § 18. (1) Das Opferfürsorgegesetz vom 17. Juli 1945, St. G. Bl. Nr. 90, und seine Durchführungsverordnung vom 31. Oktober 1945, B. G. Bl. Nr. 34/46, treten mit dem Tage des Wirksamkeitsbeginnes dieses Bundesgesetzes insoweit außer Kraft, als sie Angelegenheiten regeln, die in die Zuständigkeit des Bundes fallen.
 (2) Auf Verwaltungsgebieten, die in die Zuständigkeit der Länder fallen, obliegt der Landesgesetzgebung die Erlassung von Bestimmungen über die Behandlung der Opfer des Kampfes um ein freies, demokratisches Österreich und die Opfer der politischen Verfolgung.
@@ -483,7 +510,10 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (8) Opferausweise, die im Wege der Nachsicht zuerkannt wurden, weil das Opfer im Zeitpunkt der erzwungenen Emigration das 6. Lebensjahr noch nicht vollendet hatte, gelten ab In-Kraft-Treten dieses Bundesgesetzes als im Wege des Rechtsanspruches gemäß § 1 Abs. 2 lit. f zuerkannt.
 (9) Amtsbescheinigungen gemäß § 4 Abs. 6 gelten ab In-Kraft-Treten dieses Bundesgesetzes als Amtsbescheinigungen gemäß § 1 Abs. 1 lit. e oder § 4 Abs. 5.
 (10) Werden Anträge auf Zuerkennung von Leistungen gemäß § 5a Abs. 2 und § 11 Abs. 14 innerhalb eines Jahres nach In-Kraft-Treten dieses Bundesgesetzes eingebracht, ist die Leistung vom Zeitpunkt des Zutreffens der Voraussetzungen, frühestens jedoch vom Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes zuzuerkennen. Für den Zeitraum vor In-Kraft-Treten dieses Bundesgesetzes gemäß § 5a Abs. 2 zuerkannte Leistungen bleiben gewahrt.
-(11) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Soziales und die beteiligten Bundesminister betraut.
+(11) Ansprüche, die durch das BGBl. I Nr. 86/2005 begünstigten Personen bereits vor dem In-Kraft-Treten des BGBl. I Nr. 86/2005 im Wege der Nachsicht zuerkannt wurden, gelten ab dem In-Kraft-Treten des BGBl. I Nr. 86/2005 als im Wege des Rechtsanspruches zuerkannt.
+(12) Bringen die durch das BGBl. I Nr. 86/2005 begünstigten Personen innerhalb eines Jahres nach dem In-Kraft-Treten des BGBl. I Nr. 86/2005 Anträge nach diesem Bundesgesetz ein, sind die Rechtsansprüche bei Vorliegen der Voraussetzungen, frühestens ab dem In-Kraft-Treten des BGBl. I Nr. 86/2005 zuzuerkennen, soferne nicht bereits die Voraussetzungen gemäß Abs. 11 gegeben sind.
+(13) Beziehern von rechtskräftig zuerkannten Beihilfen gemäß § 11 Abs. 7 des Opferfürsorgegesetzes in der bis zum In-Kraft-Treten des BGBl. I Nr. 86/2005 geltenden Fassung ist amtswegig Hinterbliebenenrente im Sinne des § 11 Abs. 6 zu gewähren. Anträge auf Beihilfe, über die bis zum In-Kraft-Treten des BGBl. I Nr. 86/2005 nicht rechtskräftig entschieden wurde, gelten ab diesem Zeitpunkt als Anträge auf Hinterbliebenenrente gemäß § 11 Abs. 6. Werden Anträge auf Zuerkennung von Rentenleistungen auf Grund der Änderung des § 11 Abs. 6 mit BGBl. I Nr. 86/2005 innerhalb eines Jahres ab In-Kraft-Treten des BGBl. I Nr. 86/2005 eingebracht, sind die Leistungen vom Zeitpunkt des Zutreffens der Voraussetzungen, frühestens jedoch ab diesem Zeitpunkt des In-Kraft-Tretens zuzuerkennen.
+(14) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Soziales und die beteiligten Bundesminister betraut.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40065062","since":"2005-06-10","amended_by":"BGBl. I Nr. 48/2005"} -->
