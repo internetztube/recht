@@ -288,7 +288,7 @@ Die Abgabe von Salben, Pasten, weichen Seifen, Gallerten, gepressten Zäpfchen u
 Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Versicherungsträger verrechnet, so ist die Zeit der Inanspruchnahme der Apotheke auf dem Rezept zu vermerken und vom Expedienten die Unterschrift beizusetzen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40059062","since":"2005-01-01","amended_by":"BGBl. II Nr. 477/2004"} -->
+<!-- {"label":"Anl. 2","id":"NOR40065475","since":"2005-07-01","amended_by":"BGBl. II Nr. 185/2005"} -->
 
 Anlage B
 Gramm Cent
@@ -339,7 +339,7 @@ Ameisensäure 26% 10 9
 Ameisensäurelösung/Alkoholische 10 10
 Aminobenzoesäure/(para-Amino...) 10 277
 Ammoniak 100 85
-Ammoniakemulsion 100 540
+Ammoniakemulsion 100 596
 Ammoniak-Kampferemulsion 100 648
 Ammoniak-Lösung/Konzentrierte 10 10
 Ammoniumacetat krist.gereinigt *) 10 89
@@ -352,7 +352,7 @@ Ammoniumphosphat *) 10
 Ammoniumsulfat *) 10 58
 Amygdalae oleum raffinatum 10 25
 Amygdalae oleum virginum 10
-Amygdalarum aetheroleum *) 1 4
+Amygdalarum aetheroleum *) 1 6
 Amylacetat (iso-Amyl...) *) 10
 Amylnitrit (iso-Amyl...) 1
 Angelicae aetheroleum *) 1
@@ -370,7 +370,7 @@ Anthrarobin *) 1 466
 Apomorphinhydrochlorid 0,01
 Aqua carminativa 10 25
 Aqua carminativa regia 10 30
-Arachidis oleum raffinatum 10 23
+Arachidis oleum raffinatum 10 25
 Arachidis oleum hydrogenatum 10 34
 Arnicae flos 10 144
 Arnicae radix 10 753
@@ -391,14 +391,12 @@ Aurantii amari pericarpii aetheroleum *) 1 9
 Aurantii amari pericarpium 10 24
 Aurantii amari sirupus 10 25
 Aurantii amari tinctura 10 28
-Avocado oleum *) 10 63
+Avocado oleum *) 10 70
 Balsamum Copaivae *) 10 224
 Balsamum peruvianum 1 10
 Bardanae radix *) 10 36
 Bariumsulfat 100 100
 Basilici herba *) 10 31
-Basiscreme (Glaxo) 10 29
-Basissalbe (Glaxo) 10 29
 Basunguent 10 20
 Belladonnae folii extractum siccum normatum 1 95
 Belladonnae folium 10 60
@@ -414,7 +412,7 @@ Benzocain 1 13
 Benzoe 1 16
 Benzoes tinctura 10 55
 Benzoesäure 10 20
-Benzylalkohol 1 13
+Benzylalkohol 1 17
 Benzylbenzoat 10 132
 Benzylnicotinat *) 1
 Benzylpenicillin-Benzathin 1
@@ -447,11 +445,11 @@ Borsäure 10 15
 Borsäure-Lösung *) 10 8
 Brillantgrün *) 1
 Bromhexinhydrochlorid 0,1
-Bucco folium *) 10 173
+Bucco folium *) 10 197
 Bufexamac 1 244
 Bursae pastoris herba *) 10 20
 Cacao oleum 10 61
-Cajeputi aetheroleum rectificatum *) 1 23
+Cajeputi aetheroleum rectificatum *) 1 27
 Calami aetheroleum *) 1 51
 Calami radix 10 24
 Calami radix (decorticata) *) 10 42
@@ -476,9 +474,9 @@ Calciumhydroxid 10 8
 Calciumhydroxydlösung 100 115
 Calciumlactat-Pentahydrat 10 32
 Calciumlävulinat-Dihydrat 10
-Calciumpantothenat 1 11
+Calciumpantothenat 1 14
 Calciumphosphinat *) 1
-Calendulae extractum fluidum *) 10 181
+Calendulae extractum fluidum *) 10 201
 Calendulae flos 10 32
 Campher (D-Campher) 10 122
 Campher/Racemischer 10 30
@@ -525,14 +523,14 @@ Cetrimid 1
 Cetylalkohol 10 22
 Cetylpalmitat 10 29
 Cetylpyridiniumchlorid 0,1
-Cetylstearylalkohol (Typ A)/Emulgierender 10 31
+Cetylstearylalkohol (Typ A) / Emulgierender 10 35
 Chamaenerii herba angustifolii *) 10 32
 Chamomillae romanae flos 10 108
 Chelidonii herba 10 32
 Chenopodii ambrosioidis herba *) 10 14
 Chinawein 100 281
 Chinidinhydrochlorid *) 1 135
-Chinidinsulfat 1 200
+Chinidinsulfat 1 493
 Chinindihydrochlorid 1
 Chininhydrochlorid 1 100
 Chininsulfat 1 139
@@ -653,6 +651,7 @@ Diprosicc (R) 10 29
 Disulfiram 1
 Dithranol 0,1 50
 Doritin (R) 10 20
+Dronabinol 0,1 7240
 Droserae herba *) 10 101
 Dulcamarae stipes *) 10 41
 Ebuli radix *) 10 21
@@ -716,7 +715,7 @@ Eucerinum (R) cum Aqua 10 26
 Eucerinum anhydricum (R) 10 28
 Eucerinum O/W-Grundlage (R) 10 28
 Eucerinum W/O-Grundlage (R) 10 28
-Eugenol 1 55
+Eugenol 1 63
 Euphrasiae herba *) 10 37
 Excipial Hydrocreme (R) 10 29
 Excipial Lipocreme (R) 10 29
@@ -833,13 +832,13 @@ Inosit 1 27
 Iod 1 21
 Iod-Iodatlösung 10 19
 Iodlösung/Alkoholische 10 16
-Iodlösung/Wässerige 10 8
+Iodlösung / Wässerige 10 9
 Iodoform 1 57
 Ipecacuanhae extractum fluidum *) 1
 Ipecacuanhae pulvis normatus 1
 Ipecacuanhae radix 1 31
-Ipecacuanhae sirupus *) 10 35
-Ipecacuanhae tinctura normata 10 237
+Ipecacuanhae sirupus *) 10 40
+Ipecacuanhae tinctura normata 10 277
 Iridis radix (pulv.) *) 10 76
 Iridis radix *) 10 65
 Isoniazid 1 155
@@ -896,7 +895,7 @@ Kupferacetat *) 1
 Kupferoxid *) 1
 Lacca 10 83
 Lactose-Monohydrat 10 5
-Lamii albi flos *) 10 414
+Lamii albi flos *) 10 343
 Lauri folium *) 10 40
 Lauri fructus (pulv.) *) 10 51
 Lauri fructus *) 10 39
@@ -943,6 +942,7 @@ Lupuli flos 10 39
 Lupuli glandula *) 1 32
 Lycopodium 10 89
 Macrogol 400 10 46
+Macrogol 1500 10 27
 Macrogol 4000 10 23
 Macrogolsalbe 10 51
 Macrogolstearat 400 10 65
@@ -1043,16 +1043,16 @@ Natriumcitrat 10 22
 Natriumcromoglicat 0,1
 Natriumdihydrogenphosphat-Dihydrat 10 22
 Natriumdodecylsulfat 1 5
-Natriumedetat 1 55
+Natriumedetat 1 71
 Natriumfluorid 1 34
 Natriumglycerophosphat 1 9
 Natriumglycerophosphat-Lösung 50% *) 1 5
 Natriumglycocholat *) 1
-Natriumhydrogencarbonat 100 21
+Natriumhydrogencarbonat 100 24
 Natriumhydrogensulfit/Getrocknetes 10 7
 Natriumhydroxid 10 10
 Natriumhydroxydlösung 30% 10 7
-Natriumhydroxydlösung 7% 100 47
+Natriumhydroxydlösung 7 % 100 53
 Natriumiodid 1 22
 Natriummetabisulfit 10
 Natriummonohydrogenphosphat/Wasserfreies 10
@@ -1071,7 +1071,7 @@ Natronseife 10
 Neomycinsulfat 1
 Neostigminbromid 0,1
 Neostigminmetilsulfat 0,1
-Nicethamid 1 101
+Nicethamid 1 150
 Nicotinamid 1 10
 Nicotinsäure 1 22
 Nitrazepam 0,1
@@ -1082,7 +1082,7 @@ Noscapinhydrochlorid-Monohydrat 0,1
 Nystatin 1 316
 Olibanum *) 10 23
 Olivae oleum raffinatum 10
-Olivae oleum virginum 10 28
+Olivae oleum virginum 10 33
 Ölsäure 10 132
 Ononidis radix 10 21
 Opii tinctura 10 352
@@ -1124,7 +1124,7 @@ Pheniraminhydrogenmaleat 1
 Phenobarbital 1 103
 Phenobarbital-Natrium 1 100
 Phenol 10 212
-Phenol/Verflüssigtes 10 147
+Phenol / Verflüssigtes 10 260
 Phenolphthalein 1 32
 Phenonip (R) 0,1 12
 Phenoxyethanol 1
@@ -1148,7 +1148,7 @@ Pimpinellae radix *) 10 68
 Pimpinellae tinctura *) 10 39
 Pinaceae pix 10
 Pini abietis aetheroleum *) 1 46
-Pini aetheroleum *) 1 14
+Pini aetheroleum *) 1 19
 Pini pumilionis aetheroleum 1 38
 Pini resina *) 10 102
 Pini turiones *) 10 33
@@ -1183,7 +1183,7 @@ Primulae sirupus 10 32
 Primulae tinctura 10 126
 Procainhydrochlorid 1 19
 Progesteron 0,1 47
-Propanol/(2-Propanol) 10 10
+Propanol / (2-Propanol) 10 11
 Propyl-4-hydroxybenzoat 1 9
 Propylenglycol 10 16
 Propylgallat 0,1
@@ -1197,7 +1197,7 @@ Pulegii herba *) 10 35
 Pulmonariae herba *) 10 32
 Pyrethri radix *) 10 85
 Pyridoxinhydrochlorid 1 45
-Pyrogallol *) 1
+Pyrogallol *) 1 155
 Quassiae lignum *) 10 37
 Quebracho cortex *) 10 69
 Quebracho tinctura *) 10 40
@@ -1220,7 +1220,7 @@ Rhamni catharticae fructus *) 10
 Rhamni purshianae cortex 10 47
 Rhamni purshianae extractum *) 1
 Rhamni purshianae extractum fluidum *) 10
-Rhei extractum 1 65
+Rhei extractum 1 74
 Rhei radix 10 26
 Rhei radix (pulv.) 10 54
 Rhei tinctura aquosa *) 10 25
@@ -1338,7 +1338,7 @@ Spiraeae ulmariae herba *) 10 21
 Stearinsäure 10 19
 Stearylalkohol 1 4
 Steinkohlenteer 10 99
-Steinkohlenteerlösung 10 64
+Steinkohlenteerlösung 10 98
 Steinsalz *) 100 91
 Stoechados flos *) 10 46
 Streptomycinsulfat 1
@@ -1352,7 +1352,7 @@ Sulfadimidin-Natrium 1 13
 Sulfaguanidin 1
 Sulfanilacetamid 1
 Sulfanilamid 1 23
-Sulfathiazol 1 28
+Sulfathiazol 1 32
 Sulfiram *) 1
 Sulfoguajacol 10 103
 Sulfoguajacolsirup 10 29
@@ -1371,7 +1371,7 @@ Tannin-Eiweiß 10
 Taraxaci extractum *) 1 9
 Taraxaci folium *) 10 22
 Taraxaci radix 10 25
-Terebinthina *) 10 71
+Terebinthina *) 10 106
 Terebinthina laricina *) 10 209
 Terebinthinae rectificatum aetheroleum 10 22
 Testosteron 0,1
@@ -1419,8 +1419,8 @@ Tritici aestivi oleum virginale 10
 Tritici amylum 10 20
 Tritici furfur *) 100 69
 Trolamin 10 25
+Trometamol 1 120
 Tubocurarinchlorid 0,001
-Tumenol (R) Ammonium 1
 Ultrabas (R) 10 29
 Ultralip (R) 10 29
 Ultraphil (R) 10 29
@@ -1463,9 +1463,9 @@ Visci herba *) 10 16
 Vitamin A 0,1
 Vitis-idaeae folium 10 57
 Wachs/Flüssiges 10 35
-Wachs/Gebleichtes 10 30
+Wachs /Gebleichtes 10 34
 Wachs/Gelbes 10 27
-Wasser/Gereinigtes 100 8
+Wasser /Gereinigtes 100 10
 Wasser/Gereinigtes, kohlensäurefreies *) 100 51
 Wasser für Injektionszwecke 10 14
 Wasserstoffperoxid-Lösung 3% 100 35
@@ -1501,52 +1501,52 @@ Zuckercouleur *) 10 21
 Taxe der Gefäße
 Cent
 1. a) Gläser, rund, braun (mit enger Öffnung)
-10 g Inhalt, das Stück 44
+10 g Inhalt, das Stück 49
 20 g Inhalt, das Stück 48
-30 g Inhalt, das Stück 48
+30 g Inhalt, das Stück 55
 50 g Inhalt, das Stück 55
 100 g Inhalt, das Stück 67
 150 g Inhalt, das Stück 71
-200 g Inhalt, das Stück 83
-250 g Inhalt, das Stück 88
+200 g Inhalt, das Stück 93
+250 g Inhalt, das Stück 98
 300 g Inhalt, das Stück 104
 500 g Inhalt, das Stück 155
 1 000 g Inhalt, das Stück 202
 1. b) Gläser, rund, braun (mit weiter Öffnung)
 50 g Inhalt, das Stück 123
-100 g Inhalt, das Stück 129
+100 g Inhalt, das Stück 142
 150 g Inhalt, das Stück 140
 200 g Inhalt, das Stück 148
-250 g Inhalt, das Stück 302
-500 g Inhalt, das Stück 444
+250 g Inhalt, das Stück 339
+500 g Inhalt, das Stück 497
 2. Weithalsgefäße aus Kunststoff
-50 g Inhalt, das Stück 52
-100 g Inhalt, das Stück 62
+50 g Inhalt, das Stück 60
+100 g Inhalt, das Stück 71
 150 g Inhalt, das Stück 140
 200 g Inhalt, das Stück 94
-250 g Inhalt, das Stück 84
+250 g Inhalt, das Stück 106
 300 g Inhalt, das Stück 117
 3. Gläser, braun mit Tropfeinsatz
 10 g Inhalt, das Stück 52
-20 g Inhalt, das Stück 49
-30 g Inhalt, das Stück 53
+20 g Inhalt, das Stück 56
+30 g Inhalt, das Stück 68
 50 g Inhalt, das Stück 56
 100 g Inhalt, das Stück 67
 4. Augentropfenflaschen
 10 g Inhalt, das Stück 117
 20 g Inhalt, das Stück
 5. Pipettenflaschen
-10 g Inhalt, das Stück 86
-20 g Inhalt, das Stück 91
+10 g Inhalt, das Stück 95
+20 g Inhalt, das Stück 100
 30 g Inhalt, das Stück 111
 50 g Inhalt, das Stück 131
 6. a) Flaschen aus Neutralglas für entkeimte Lösungen (mit engem
 Hals)
 10 g Inhalt, das Stück 67
 20 g Inhalt, das Stück 72
-30 g Inhalt, das Stück 111
+30 g Inhalt, das Stück 126
 50 g Inhalt, das Stück 126
-100 g Inhalt, das Stück 148
+100 g Inhalt, das Stück 167
 6. b) Flaschen aus Neutralglas für entkeimte Lösungen (mit weitem
 Hals)
 300 g Inhalt, das Stück 467
@@ -1559,22 +1559,22 @@ Hals)
 10 ml Inhalt, das Stück 5
 20 ml Inhalt, das Stück 7
 8. Salbentiegel
-10 g Inhalt, das Stück 21
+10 g Inhalt, das Stück 25
 20 g Inhalt, das Stück 26
 30 g Inhalt, das Stück 27
 50 g Inhalt, das Stück 28
-75 g Inhalt, das Stück 28
+75 g Inhalt, das Stück 32
 100 g Inhalt, das Stück 34
 150 g Inhalt, das Stück 49
 200 g Inhalt, das Stück 52
 250 g Inhalt, das Stück 64
-300 g Inhalt, das Stück 86
+300 g Inhalt, das Stück 98
 9. Salbentuben, weiß lackiert
-10 g Inhalt, das Stück 46
+10 g Inhalt, das Stück 51
 20 g Inhalt, das Stück 59
-30 g Inhalt, das Stück 48
+30 g Inhalt, das Stück 54
 50 g Inhalt, das Stück 55
-100 g Inhalt, das Stück 62
+100 g Inhalt, das Stück 69
 10. Augensalbentuben, steril
 2,5 g Inhalt, das Stück 112
 5 g Inhalt, das Stück
@@ -1583,14 +1583,14 @@ Hals)
 Aufnahme von
 10 Pulvern, das Stück 19
 20 Pulvern, das Stück 21
-30 Pulvern, das Stück 21
+30 Pulvern, das Stück 25
 12. Suppositorienkästchen
-6 Suppositorien Inhalt, das Stück 24
-12 Suppositorien Inhalt, das Stück 26
+6 Suppositorien Inhalt, das Stück 28
+12 Suppositorien Inhalt, das Stück 32
 13. Gießformen, Kunststoff (Suppositorien,
 Globuli)
-1 g Inhalt, das Stück 4
-2 g Inhalt, das Stück 4
+1 g Inhalt, das Stück 5
+2 g Inhalt, das Stück 5
 3 g Inhalt, das Stück 6
 14. Teekartons mit Firmenaufdruck
 50 g Inhalt, das Stück 46
@@ -1599,4 +1599,4 @@ Globuli)
 15. Puderstreudosen
 180 g Inhalt, das Stück 132
 16. Nasensprayflaschen, Kunststoff
-10 ml Inhalt, das Stück 141
+10 ml Inhalt, das Stück 160
