@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40062241","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40066218","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -49,7 +49,7 @@ language_status: "official"
   - b) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
     - aa) deren Dienstverhältnis auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruht und nach Ablauf des 31. Dezember 2000 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
-    - cc) deren Dienstverhältnis auf dem Landesvertragslehrergesetz 1966, BGBl. Nr. 172, beruht und nach Ablauf des 31. Dezember 2000 begründet wird;
+    - cc) deren Dienstverhältnis auf dem Landesvertragslehrergesetz 1966, BGBl. Nr. 172, oder Land- und forstwirtschaftlichen Landesvertragslehrergesetz, BGBl. Nr. 244/1969, beruht und nach Ablauf des 31. Dezember 2000 begründet wird;
 - 18. Personen, die auf Grund eines Dienstverhältnisses nach Z 17 oder Z 22, einer Tätigkeit nach Z 19 oder einem Arbeitsverhältnis nach Z 21
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
@@ -67,7 +67,7 @@ solange sie ihren Wohnsitz im Inland haben;
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40062243","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40066219","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
@@ -97,7 +97,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
-(2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt. Dies gilt ebenso für die Lehrer/innen des Bundeslandes Wien nach dem Landesvertragslehrergesetz 1966 einschließlich der Bezieher/innen einer aus dieser Tätigkeit herrührenden Pension oder eines aus dieser Tätigkeit herrührenden Übergangsgeldes.
+(2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt. Ebenso werden durch § 1 Abs. 1 Z 17 lit. b sublit. cc nicht berührt die Lehrer/innen des Bundeslandes Wien nach dem Landesvertragslehrergesetz 1966 einschließlich der Bezieher/innen einer aus dieser Tätigkeit herrührenden Pension oder eines aus dieser Tätigkeit herrührenden Übergangsgeldes.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40027189","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -131,7 +131,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40050204","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40066222","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -139,7 +139,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 2. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld ausgezahlt wird;
 - 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
 - 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird;
-- 5. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
+- 5. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
 (2) Die Unfallversicherung endet bei den in § 1 Abs. 1 Z. 1 und 2 genannten Versicherten überdies mit dem Tag des Wirksamwerdens der Versetzung oder des Übertrittes in den Ruhestand.
 (3) Bei den in § 1 Abs. 1 Z. 8 bis 11 genannten Versicherten bleibt die Versicherung auch nach Beendigung der die Versicherung begründenden Tätigkeit für die Zeit weiterbestehen, für die auf Grund dieser Tätigkeit eine Entschädigung weiter gewährt wird. Bei den in § 1 Abs. 1 Z 8 und 9 genannten Versicherten bleibt die Versicherung auch nach der Beendigung der die Versicherung begründenden Tätigkeit bis zum Ende des betreffenden Monats dann weiterbestehen, wenn ihnen oder ihren Hinterbliebenen ab Beginn des folgenden Monats auf Grund dieser Tätigkeit Ruhe- oder Versorgungsbezüge gebühren.
 (4) Abweichend von Abs. 1 Z 1 endet die Versicherung bei den in § 1 Abs. 1 Z 17 genannten Versicherten erst mit dem Ende des Entgeltanspruches, wenn der Zeitpunkt, in dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Dienstverhältnisses zusammenfällt.
