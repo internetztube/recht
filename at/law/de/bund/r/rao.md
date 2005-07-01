@@ -13,7 +13,7 @@ language_status: "official"
 # Rechtsanwaltsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40022102","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40058241","since":"2005-07-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Rechtsanwaltsordnung.
 I. Abschnitt.
@@ -25,7 +25,7 @@ Erfordernisse zur Ausübung der Rechtsanwaltschaft.
 - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien sowie der nach Ablegung der vorgeschriebenen strengen Prüfungen an einer in der Republik Österreich befindlichen Universität erlangte akademische Grad eines Doktors der Rechte oder die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften;
 - d) die praktische Verwendung in der gesetzlichen Art und Dauer;
 - e) die mit Erfolg zurückgelegte Rechtsanwaltsprüfung;
-- f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von höchstens 36 Halbtagen;
+- f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von höchstens 42 Halbtagen, davon zwingend 6 Halbtage Mediationsausbildung;
 - g) der Abschluß einer Haftpflichtversicherung nach § 21a.
 (3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten.
 
