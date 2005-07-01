@@ -157,7 +157,7 @@ An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitr
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40121089","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40121088","since":"2005-07-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -298,14 +298,14 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (6) Treten bei Fortbestand des Beschäftigungsverhältnisses, das die Vollversicherung begründet, die Voraussetzungen für die Teilversicherung nach § 7 ein, so gelten bezüglich des Endes der Vollversicherung die Bestimmungen des Abs. 4 entsprechend.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40060001","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 12","id":"NOR40066274","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 § 12. (1) Die Pflichtversicherung der in § 10 Abs. 2 bezeichneten Personen erlischt mit dem Letzten des Kalendermonats, in dem die die Pflichtversicherung begründende Tätigkeit aufgegeben wird.
 (2) Die Pflichtversicherung der im § 10 Abs. 3 bezeichneten Personen endet mit der Entziehung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit, mit der Enthebung als öffentlicher Verwalter bzw. mit dem Ausscheiden des Vorstandsmitgliedes (Geschäftsleiters), Kommissions- oder Beiratsmitgliedes bzw. mit dem Ende der Funktionsausübung eines Versicherungsvertreters.
 (3) Die Pflichtversicherung der im § 10 Abs. 4 bezeichneten Personen erlischt mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
 (4) Die Pflichtversicherung der im § 10 Abs. 5 bezeichneten Personen endet mit dem Wegfall des für die Versicherung maßgebenden Tatbestandes. § 10 Abs. 5 letzter Satz gilt entsprechend.
 (5) Die Krankenversicherung der Pensionisten und der Übergangsgeldbezieher (§ 10 Abs. 6) endet mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld im Inland ausgezahlt wird. Die vorläufige Krankenversicherung (§ 10 Abs. 7) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
-(5a) Die Krankenversicherung der im § 10 Abs. 6a bezeichneten Personen endet mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
+(5a) Die Krankenversicherung der im § 10 Abs. 6a bezeichneten Personen endet mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
 (5b) Die Pensionsversicherung der im § 10 Abs. 6b bezeichneten Personen endet mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. e jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g nach den Bestimmungen des § 227a Abs. 3 richtet.
 (6) Mit dem Antritt des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 endet die Pflichtversicherung in der Unfall- und Pensionsversicherung mit Ausnahme der Unfallversicherung der im § 8 Abs. 1 Z 3 lit. a und b bezeichneten Personen und mit Ausnahme der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. d.
 
@@ -657,7 +657,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40147434","since":"2005-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146926","since":"2005-07-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -799,16 +799,34 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 31 Abs. 9).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40061144","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 31c","id":"NOR40066280","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Krankenscheinersatz**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die ecard) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
-(2) Für die ecard ist von der anspruchsberechtigten Person ein Service-Entgelt von 10 Euro pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. Für die im § 135 Abs. 3 Z 1 bis 6 genannten Personen ist das Service-Entgelt nicht zu entrichten.
-(3) Das Service-Entgelt ist jeweils zum 15. November für das folgende Kalenderjahr, erstmals zum 15. November 2005 für das Jahr 2006, vom Versicherten/von der Versicherten für sich und seine/ihre Angehörigen einzuheben durch
-- 1. den Dienstgeber/die Dienstgeberin oder
-- 2. die sonst zur Ausstellung von Krankenscheinen (Abs. 1) verpflichtete Stelle bzw. nach Ablösung des Krankenscheines durch die ecard zuletzt verpflichtet gewesene Stelle
-und in entsprechender Anwendung der Vorschriften über die allgemeinen Beiträge an den Krankenversicherungsträger abzuführen. Der Hauptverband kann davon abweichende Bestimmungen über die Abführung der Service-Entgelte an die Krankenversicherungsträger in der Verordnung nach Abs. 4 vorsehen.
-(4) Wurde das Service-Entgelt für ein Kalenderjahr von einer anspruchsberechtigten Person mehrfach eingehoben, so sind die über Abs. 2 hinausgehenden Beträge auf Antrag rückzuerstatten. Das Nähere ist durch eine Verordnung des Hauptverbandes zu regeln.
+(2) Für die ecard ist von der anspruchsberechtigten Person ein Service-Entgelt von 10 Euro pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. Das Service-Entgelt ist nicht zu zahlen von
+- 1. Bezieherinnen und Beziehern einer Pension nach diesem Bundesgesetz oder dem GSVG,
+- 2. Versicherten nach § 479a Abs. 1 Z 2,
+- 3. Bezieherinnen und Beziehern von Sonderunterstützung nach § 1 Abs. 1 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973,
+- 4. Personen, die eine einkommensabhängige Rentenleistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz beziehen,
+- 5. in der Krankenversicherung der Kriegshinterbliebenen sowie in der Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz versicherten Personen,
+- 6. Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 hievon befreit sind und
+- 7. als Angehörige geltenden Kindern (§ 123 Abs. 2 Z 2 bis 6) und von Angehörigen der Personen nach Z 1 bis 4.
+(3) Das Service-Entgelt für ein Kalenderjahr ist jeweils am 15. November des vorangegangenen Jahres, erstmals am 15. November 2005, fällig und vom Versicherten/von der Versicherten für sich und seine/ihre Angehörigen einzuheben durch
+- 1. den Dienstgeber/die Dienstgeberin von in einem Beschäftigungsverhältnis (Dienst-, Lehr- oder Ausbildungsverhältnis) stehenden Personen,
+- 2. das Arbeitsmarktservice von krankenversicherten Leistungsbezieherinnen und Leistungsbeziehern nach dem AlVG,
+- 3. den Krankenversicherungsträger von
+  - a) selbstversicherten Personen nach §§ 16 und 19a,
+  - b) (mehrfach) geringfügig beschäftigten Personen,
+  - c) Bezieherinnen und Beziehern von Kinderbetreuungsgeld (§ 8 Abs. 1 Z 1 lit. f),
+  - d) Bezieherinnen und Beziehern von Krankengeld, wenn der Anspruch nicht zur Gänze oder zur Hälfte nach § 143 Abs. 1 Z 3 ruht,
+  - e) Bezieherinnen von Wochengeld,
+- 4. die sonst zur Ausstellung von Krankenscheinen (Abs. 1) verpflichtete Stelle bzw. nach Ablösung des Krankenscheines durch die ecard zuletzt verpflichtet gewesene Stelle.
+(4) Auf das Service-Entgelt sind die Vorschriften über die allgemeinen Beiträge entsprechend anzuwenden. Der Hauptverband kann für die Einhebung und Abfuhr der Service-Entgelte abweichende Bestimmungen in den Richtlinien nach § 31 Abs. 5 Z 34 vorsehen.
+(5) Das Service-Entgelt ist auf Antrag der/des Betroffenen vom Krankenversicherungsträger rückzuerstatten,
+- 1. wenn es für eine Person nach Abs. 2 Z 1 bis 7 eingehoben wurde;
+- 2. wenn es für eine am 15. November eines Jahres nach diesem Bundesgesetz krankenversicherte Person eingehoben wurde, deren Pensionsstichtag (§ 223 Abs. 2 ASVG oder § 113 Abs. 2 GSVG) vor dem 1. April des folgenden Kalenderjahres liegt;
+- 3. wenn es in sonstigen Fällen für eine Person eingehoben wurde, die nicht zur Zahlung des Service-Entgelts verpflichtet ist;
+- 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12117670","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
@@ -1555,15 +1573,16 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (4) Der Beitrag gemäß Abs. 1 und 2 tritt an die Stelle der in den §§ 51 bis 54 vorgesehenen Beiträge zur Unfallversicherung. Im übrigen sind die Bestimmungen der §§ 49, 50, 59, 64 bis 68 entsprechend anzuwenden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40061063","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 73","id":"NOR40066282","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 73. (1) Von jeder auszuzahlenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen sowie von jedem auszuzahlenden Übergangsgeld ist, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält, ein Betrag einzubehalten, und zwar
 - 1. bei Personen nach den §§ 8 Abs. 1 Z 1 lit. a, 572 Abs. 4 oder 600 Abs. 5 in der Höhe von 4,85%,
-- 2. bei Personen nach § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 4,85%
+- 2. bei Personen nach § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 4,85%, handelt es sich dabei jedoch um eine Person, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen ist, in der nach der jeweiligen landesrechtlichen Bestimmung vorgesehenen Höhe für die Krankenfürsorge
 der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 51e) im Ausmaß von 0,1 % einzubehalten.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, haben die Pensionsversicherungsanstalt und die Sozialversicherungsanstalt der gewerblichen Wirtschaft hinsichtlich der gemäß § 8 Abs. 1 Z 1 lit. d krankenversicherten Personen 180% der gemäß Abs. 1 einbehaltenen Beträge an den Hauptverband der österreichischen Sozialversicherungsträger zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen hat die Pensionsversicherungsanstalt 173% der gemäß Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter zu überweisen. Die Versicherungsanstalt für Eisenbahnen und Bergbau hat 318% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, haben die Pensionsversicherungsanstalt und die Sozialversicherungsanstalt der gewerblichen Wirtschaft hinsichtlich der gemäß § 8 Abs. 1 Z 1 lit. d krankenversicherten Personen 180% der gemäß Abs. 1 einbehaltenen Beträge an den Hauptverband der österreichischen Sozialversicherungsträger zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, mit Ausnahme jener in Abs. 2a genannten Personen hat die Pensionsversicherungsanstalt 173% der gemäß Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter zu überweisen. Die Versicherungsanstalt für Eisenbahnen und Bergbau hat 318% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
+(2a) Als Beitrag für Personen nach § 1 Abs. 1 Z 18 B-KUVG, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen sind, hat die Pensionsversicherungsanstalt die nach Abs. 1 Z 2 einbehaltenen Beträge vervielfacht mit dem im Abs. 2 zweiter Satz genannten Hundertsatz an die jeweilige Krankenfürsorgeeinrichtung zu überweisen. Dabei darf die Differenz zwischen dem so ermittelten Überweisungsbetrag und dem Einbehalt jene Differenz nicht übersteigen, die sich bei Anwendung des Beitragssatzes nach Abs. 1 Z 2 ergeben würde.
 (3) Die Träger der zusätzlichen Pensionsversicherung nach § 479 haben von jeder von ihnen zur Auszahlung gelangenden laufenden Geldleistung und Sonderzahlung, durch die eine Teilversicherung nach § 8 Abs. 1 Z 1 lit. b begründet wird, einen Betrag in der gleichen Höhe einzubehalten, wie er bei den im Abs. 1 genannten Pensionen einzubehalten ist. Abs. 1a ist anzuwenden.
 (4) In der Krankenversicherung der nach § 8 Abs. 1 Z 1 lit. b teilversicherten Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung nach § 479 haben die Träger der zusätzlichen Pensionsversicherung 180% der nach Abs. 3 einbehaltenen Beträge an die Versicherungsanstalt für Eisenbahnen und Bergbau zu überweisen.
 (5) Die Beiträge gemäß Abs. 2 erster Satz sind vorschußweise in monatlichen Raten auf Grund der im vorangegangenen Kalendermonat gemäß Abs. 1 einbehaltenen Beträge dem Hauptverband zu überweisen. Der Ausgleich zu den gemäß Abs. 2 erster Satz in einem Kalenderjahr zu überweisenden Beiträgen ist innerhalb der ersten sechs Monate des folgenden Kalenderjahres vorzunehmen. Der Hauptverband teilt die einlangenden Beiträge auf die zuständigen Träger der Krankenversicherung nach einem Schlüssel auf, der vom Bundesminister für Arbeit und Soziales bis 31. Oktober des folgenden Kalenderjahres mit Verordnung festzusetzen ist. Der Schlüssel ist für jedes Geschäftsjahr wie folgt zu berechnen:
@@ -1720,7 +1739,7 @@ An die Stelle der Beträge von 9 948,06 € und 14 995,51 € treten ab 1. Jänn
 (2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40007897","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 80a","id":"NOR40066290","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 § 80a. (1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) 1,5 Milliarden Schilling am 20. November 1992 zu überweisen.
 (2) Abweichend von § 80 Abs. 1 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich gegenüber dem nach § 80 Abs. 1 zu ermittelnden Betrag vermindert:
@@ -1736,6 +1755,7 @@ An die Stelle der Beträge von 9 948,06 € und 14 995,51 € treten ab 1. Jänn
 - 3. 400 Millionen Schilling am 15. Oktober 1997
 zu überweisen.
 (6) Die Allgemeine Unfallversicherungsanstalt hat am 16. Oktober 2000 an den beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g) 1 000 Millionen Schilling zu überweisen.
+(7) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Krankenversicherungsträger (§ 447a) 100 Millionen Euro am 15. September 2005 zu überweisen.
 
 ## § 80b
 <!-- {"label":"§ 80b","id":"NOR12093541","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -2889,12 +2909,12 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40060925","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 162","id":"NOR40066292","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG, KGG oder KBGG sowie Versicherte gemäß § 43 Abs. 2 KGG auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
 (2) Die Achtwochenfrist vor der voraussichtlichen Entbindung gemäß Abs. 1 wird auf Grund eines ärztlichen Zeugnisses berechnet. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die im Abs. 1 vorgesehene Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Falle bis zu dem Zeitpunkt, in dem das Beschäftigungsverbot nach den Vorschriften des Mutterschutzrechtes endet.
-(3) Das Wochengeld gebührt in der Höhe des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten 13 Wochen (bei Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, in den letzten drei Kalendermonaten) vor dem Eintritt des Versicherungsfalles der Mutterschaft gebührenden Arbeitsverdienstes, vermindert um die gesetzlichen Abzüge; die auf diesen Zeitraum entfallenden Sonderzahlungen sind nach Maßgabe des Abs. 4 zu berücksichtigen. Wurde von Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, lediglich im Kalendermonat des Eintrittes des Versicherungsfalles der Mutterschaft ein Arbeitsverdienst erzielt, so gilt dieser für die Ermittlung des durchschnittlichen in den letzten drei Kalendermonaten gebührenden Arbeitsverdienstes als im letzten vollen Kalendermonat vor dem Eintritt des Versicherungsfalles erzielt. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum auch Zeiten des Bezuges einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz, so gilt für diese Zeiten als Arbeitsverdienst jenes Wochengeld, das auf Grund des Arbeitslosenversicherungsgesetzes 1977 oder des Karenzgeldgesetzes beim Eintritt des Versicherungsfalles der Mutterschaft während des Leistungsbezuges gebührt hätte. Bei Versicherten, deren Lehrverhältnis während des genannten Zeitraumes geendet hat, ist, wenn es für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes der Arbeitsverdienst im letzten Beitragszeitraum, vermindert um die gesetzlichen Abzüge, heranzuziehen. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum
+(3) Das Wochengeld gebührt in der Höhe des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten 13 Wochen (bei Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, in den letzten drei Kalendermonaten) vor dem Eintritt des Versicherungsfalles der Mutterschaft gebührenden Arbeitsverdienstes, vermindert um die gesetzlichen Abzüge; die auf diesen Zeitraum entfallenden Sonderzahlungen sind nach Maßgabe des Abs. 4 zu berücksichtigen. Wurde von Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, lediglich im Kalendermonat des Eintrittes des Versicherungsfalles der Mutterschaft ein Arbeitsverdienst erzielt, so gilt dieser für die Ermittlung des durchschnittlichen in den letzten drei Kalendermonaten gebührenden Arbeitsverdienstes als im letzten vollen Kalendermonat vor dem Eintritt des Versicherungsfalles erzielt. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum auch Zeiten des Bezuges einer Leistung nach dem KBGG, nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz, so gilt für diese Zeiten als Arbeitsverdienst jenes Wochengeld, das auf Grund des Abs. 3a Z 2 in Verbindung mit Abs. 5 Z 3, des Arbeitslosenversicherungsgesetzes 1977 oder des Karenzgeldgesetzes beim Eintritt des Versicherungsfalles der Mutterschaft während des Leistungsbezuges gebührt hätte. Bei Versicherten, deren Lehrverhältnis während des genannten Zeitraumes geendet hat, ist, wenn es für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes der Arbeitsverdienst im letzten Beitragszeitraum, vermindert um die gesetzlichen Abzüge, heranzuziehen. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum
 - a) Zeiten der im § 11 Abs. 3 bezeichneten Art,
 - b) Zeiten, während derer die Versicherte infolge Krankheit, eines mutterschutzrechtlichen Beschäftigungsverbotes oder Kurzarbeit nicht das volle Entgelt bezogen hat oder
 - c) Zeiten, während deren die Versicherte nach den §§ 14a oder 14b AVRAG oder einer gleichartigen Regelung zum Zwecke der Sterbebegleitung eines (einer) nahen Verwandten oder der Begleitung eines schwersterkrankten Kindes nicht das volle oder kein Arbeitsentgelt bezogen hat,
@@ -2979,7 +2999,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 120 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 203).
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40061160","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 175","id":"NOR40066293","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Arbeitsunfall.**
 § 175. (1) Arbeitsunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Beschäftigung ereignen.
@@ -3002,7 +3022,14 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 (4) In der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i sind Arbeitsunfälle Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Schul(Universitäts)ausbildung ereignen. Abs. 2 Z 1, 2, 5, 6, 7 und 9 sowie Abs. 6 sind entsprechend anzuwenden.
 (5) In der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i gelten als Arbeitsunfälle auch Unfälle, die sich ereignen:
 - 1. bei der Teilnahme an Schulveranstaltungen, schulbezogenen Veranstaltungen sowie individuellen Berufs(bildungs)orientierungen nach den §§ 13, 13a und 13b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
-- 2. bei der Ausübung einer im Rahmen des Lehrplanes bzw. der Studienordnung vorgeschriebenen oder üblichen praktischen Tätigkeit.
+- 2. bei der Ausübung einer im Rahmen des Lehrplanes bzw. der Studienordnung vorgeschriebenen oder üblichen praktischen Tätigkeit;
+- 3. bei der Absolvierung einer individuellen Berufsorientierung ohne Eingliederung in den Arbeitsprozess im Ausmaß von höchstens 15 Tagen pro Betrieb und Kalenderjahr außerhalb der Unterrichtszeiten und der im § 13b SchUG geregelten Veranstaltungen, sofern es sich um Schüler/Schülerinnen
+  - a) der 8. Klasse der Volksschule,
+  - b) der 4. Klasse der Hauptschule,
+  - c) der 8. und 9. Klasse der Sonderschule,
+  - d) der Polytechnischen Schule oder
+  - e) der 4. Klasse der allgemein bildenden höheren Schule handelt
+und von der/dem Erziehungsberechtigten eine Zustimmung sowie die Bestätigung über die Aufklärung nach § 13b Abs. 3 SchUG vorliegen.
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
@@ -4553,7 +4580,7 @@ zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erf
 § 291j. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40060933","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 292","id":"NOR40066294","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -4574,7 +4601,8 @@ zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erf
 - k) Leistungen auf Grund der Bestimmungen des Teiles I des österreichisch-deutschen Finanz- und Ausgleichsvertrages, BGBl. Nr. 283/1962;
 - l) Leistungen auf Grund der Aufgabe, Übergabe, Verpachtung oder anderweitigen Überlassung eines land(forst)wirtschaftlichen Betriebes, wenn Abs. 8 bzw. Abs. 9 zur Anwendung gelangt;
 - m) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
-- n) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz.
+- n) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz;
+- o) Versehrtengeld nach § 149g Abs. 3 BSVG.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (Anm.: Abs. 6 aufgehoben durch Art. IV Z 28 lit. d, BGBl. Nr. 704/1976)
 (7) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
@@ -6186,7 +6214,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 - – der Verbandsvorstand.
 
 ## § 441a
-<!-- {"label":"§ 441a","id":"NOR40061109","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 441a","id":"NOR40066295","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Trägerkonferenz**
 § 441a. (1) Die Trägerkonferenz besteht
@@ -6203,10 +6231,10 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 - 2. aus drei Seniorenvertretern/Seniorenvertreterinnen, die von den drei mitgliederstärksten im Bundesseniorenbeirat vertretenen Seniorenorganisationen (§ 3 des Bundes-Seniorengesetzes, BGBl. I Nr. 84/1998) zu entsenden sind.
 Für jeden Obmann/jede Obfrau und für jeden ersten Stellvertreter/jede erste Stellvertreterin ist vom Vorstand des jeweiligen Versicherungsträgers ein Stellvertreter/eine Stellvertreterin zu entsenden, der/die von jener Gruppe der VersicherungsvertreterInnen im Vorstand zu wählen ist, der der/die zu Vertretende angehört. Für jeden Seniorenvertreter/jede Seniorenvertreterin ist von den in Betracht kommenden Seniorenorganisationen je ein Stellvertreter/eine Stellvertreterin zu entsenden.
 (2) Die Trägerkonferenz ist beschlussfähig, wenn zumindest die Hälfte ihrer Mitglieder anwesend ist. Ein gültiger Beschluss bedarf der Zustimmung der Mehrheit der gültig abgegebenen Stimmen.
-(3) Die Trägerkonferenz wählt aus ihrer Mitte für eine Funktionsdauer von vier Jahren einen Vorsitzenden/eine Vorsitzende und zwei StellvertreterInnen, denen die Vertretung der Trägerkonferenz gegenüber dem Verbandsvorstand und gegenüber den Versicherungsträgern obliegt. Wiederwahlen sind zulässig. Der/die Vorsitzende hat insbesondere für die rechtzeitige Einberufung der Trägerkonferenz Sorge zu tragen, die Trägerkonferenz zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer von der Trägerkonferenz zu beschließenden „Geschäftsordnung der Trägerkonferenz“ (§ 456a) zu treffen.
+(3) Die Trägerkonferenz wählt aus ihrer Mitte für eine Funktionsdauer von vier Jahren einen Vorsitzenden/eine Vorsitzende und drei StellvertreterInnen, denen die Vertretung der Trägerkonferenz gegenüber dem Verbandsvorstand und gegenüber den Versicherungsträgern obliegt. Wiederwahlen sind zulässig. Der/die Vorsitzende hat insbesondere für die rechtzeitige Einberufung der Trägerkonferenz Sorge zu tragen, die Trägerkonferenz zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer von der Trägerkonferenz zu beschließenden „Geschäftsordnung der Trägerkonferenz“ (§ 456a) zu treffen.
 
 ## § 441b
-<!-- {"label":"§ 441b","id":"NOR40061110","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 441b","id":"NOR40066296","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Verbandsvorstand**
 § 441b. (1) Der Verbandsvorstand besteht aus zwölf Mitgliedern, die von der Trägerkonferenz auf der Grundlage der nach Abs. 2 vorgelegten Vorschläge für vier Jahre entsendet werden; hiebei hat eine Hälfte der Verbandsvorstandsmitglieder der Gruppe der DienstgeberInnen, die andere Hälfte der Gruppe der DienstnehmerInnen anzugehören; die VersicherungsvertreterInnen der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern und der Versicherungsanstalt des österreichischen Notariates sind der Gruppe der DienstgeberInnen, das von der Gewerkschaft Öffentlicher Dienst vorzuschlagende Mitglied ist der Gruppe der DienstnehmerInnen zuzurechnen. Wiederholte Entsendungen sind zulässig. Für jedes Mitglied ist ein Ersatzmitglied zu entsenden, das derselben Gruppe wie der/die zu Vertretende anzugehören hat. Wird in den Vorschlägen nach Abs. 2 eine wahlwerbende Fraktion nach Abs. 3 nicht berücksichtigt, die in mehr als einem Drittel aller Generalversammlungen der Versicherungsträger nach § 441a Abs. 1 Z 1 lit. a bis d und i – jeweils in der Gruppe der DienstnehmerInnen oder in der Gruppe der DienstgeberInnen – vertreten ist, so hat die betreffende Fraktion jeweils ein weiteres Mitglied in den Verbandsvorstand zu entsenden; diesem Mitglied kommt kein Stimmrecht zu.
@@ -6220,7 +6248,7 @@ Für jeden Obmann/jede Obfrau und für jeden ersten Stellvertreter/jede erste St
 (4) Der/die Vorsitzende der Trägerkonferenz hat die im Abs. 2 genannten Interessenvertretungen aufzufordern, ihre Vorschläge innerhalb einer angemessenen Frist, die zumindest einen Monat zu betragen hat, zu erstatten. Verstreicht diese Frist ungenützt, so hat der/die Vorsitzende der Trägerkonferenz und seine/ihre StellvertreterInnen das Vorschlagsrecht nach den Abs. 1 bis 3 auszuüben.
 (5) Folgt die Trägerkonferenz dem Vorschlag einer der im Abs. 2 genannten Interessenvertretungen ganz oder teilweise nicht, so hat der/die Vorsitzende der Trägerkonferenz die in Betracht kommende Interessenvertretung aufzufordern, innerhalb einer angemessenen Frist, die zumindest 14 Tage zu betragen hat, einen neuen Vorschlag zu erstatten; Abs. 4 zweiter Satz ist anzuwenden. Gleichzeitig ist eine neuerliche Sitzung der Trägerkonferenz zum Zweck der Entsendung anzuberaumen. Folgt die Trägerkonferenz ganz oder teilweise nicht dem Vorschlag des/der Vorsitzenden der Trägerkonferenz und seiner/ihrer StellvertreterInnen (Abs. 4), so haben diese innerhalb von 14 Tagen einen neuen Vorschlag unter Anberaumung einer neuerlichen Sitzung der Trägerkonferenz zu erstatten.
 (6) Der Verbandsvorstand ist beschlussfähig, wenn zumindest die Hälfte seiner Mitglieder anwesend ist. Ein gültiger Beschluss bedarf – sofern gesetzlich nichts anderes bestimmt ist – der Zustimmung der Mehrheit der gültig abgegebenen Stimmen.
-(7) Der Verbandsvorstand wählt aus seiner Mitte für die Dauer seiner Funktionsperiode mit der Mehrheit der gültig abgegebenen Stimmen einen Verbandsvorsitzenden/eine Verbandsvorsitzende und einen/eine Verbandsvorsitzenden-StellvertreterIn, wobei sowohl die DienstnehmerInnen- als auch die DienstgeberInnengruppe vertreten sein muss.
+(7) Der Verbandsvorstand wählt aus seiner Mitte für die Dauer seiner Funktionsperiode mit der Mehrheit der gültig abgegebenen Stimmen einen Verbandsvorsitzenden/eine Verbandsvorsitzende und zwei Verbandsvorsitzenden-Stellvertreter/Stellvertreterinnen, wobei sowohl die DienstnehmerInnen- als auch die DienstgeberInnengruppe vertreten sein muss.
 (8) Dem/der Verbandsvorsitzenden obliegt die Vertretung des Verbandsvorstandes gegenüber der Trägerkonferenz und gegenüber den Versicherungsträgern. Er/sie hat insbesondere für die rechtzeitige Einberufung des Verbandsvorstandes Sorge zu tragen, die Sitzungen des Verbandsvorstandes zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer vom Verbandsvorstand zu beschließenden „Geschäftsordnung des Verbandsvorstandes“ (§ 456a) zu treffen. In dieser Geschäftsordnung sind auch die näheren Bestimmungen über die Wahl des/der Verbandsvorsitzenden und des/der Verbandsvorsitzenden-StellvertreterIn festzulegen.
 
 ## § 441c
@@ -7691,6 +7719,50 @@ unter Zuhilfenahme der vorzulegenden Finanzcontrolling-, Kosten- und Leistungsbe
 - 1. den Zielvereinbarungen nach § 32a und
 - 2. den in diesem Bundesgesetz festgelegten Zielen betreffend die Vollziehung der Sozialversicherung unter Zuhilfenahme der vorliegenden Finanzcontrolling-, Kosten- und Leistungsberichte und der Informationstechnologie-Berichte. Der (die) Vorsitzende des Überleitungsausschusses hat die Ergebnisse der Controllinggruppe der Bundesministerin für Gesundheit und Frauen zu übermitteln.
 (2) Die Controllinggruppe ist berechtigt, an den Sitzungen des Überleitungsausschusses und des Überleitungskontrollausschusses sowie ab 1. Jänner 2004 an den Sitzungen des Vorstandes und der Kontrollversammlung der Versicherungsanstalt für Eisenbahnen und Bergbau durch einen Vertreter mit beratender Stimme teilzunehmen. Sie ist deshalb von jeder Sitzung des Überleitungsausschusses und des Überleitungskontrollausschusses in gleicher Weise in Kenntnis zu setzen wie dessen Mitglieder; ebenso sind ihr die diesen zur Verfügung gestellten Behelfe (Sitzungsprotokolle, Ausweise, Tagesordnungen, Berichte und andere Unterlagen) zu übermitteln.
+
+## § 538o
+<!-- {"label":"§ 538o","id":"NOR40066303","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**7. UNTERABSCHNITT**
+**Zusammenführung der Betriebskrankenkasse Alpine Donawitz und der Betriebskrankenkasse Kindberg**
+**Betriebskrankenkasse voestalpine Bahnsysteme – Errichtung**
+§ 538o. (1) Die Betriebskrankenkasse Alpine Donawitz und die Betriebskrankenkasse Kindberg werden ab 1. Juli 2005 mit Wirksamkeit ab 1. Jänner 2006 zur Betriebskrankenkasse voestalpine Bahnsysteme zusammengeführt. Die Betriebskrankenkasse voestalpine Bahnsysteme ist Versicherungsträger im Sinne des § 32.
+(2) Alle Rechte und Verbindlichkeiten der Betriebskrankenkasse Alpine Donawitz und der Betriebskrankenkasse Kindberg gehen mit 1. Jänner 2006 auf die Betriebskrankenkasse voestalpine Bahnsysteme über. Sie ist ab 1. Jänner 2006 zur Durchführung der Verwaltungs- und Leistungssachen zuständig, die nach den am 31. Dezember 2005 geltenden Vorschriften von der Betriebskrankenkasse Alpine Donawitz und der Betriebskrankenkasse Kindberg zu besorgen sind. Der Betriebskrankenkasse voestalpine Bahnsysteme obliegt die Erstellung der Rechnungsabschlüsse, der Geschäftsberichte (§ 444 Abs. 1) und der statistischen Nachweisungen (§ 444 Abs. 2) für das Jahr 2005 für die Betriebskrankenkasse Alpine Donawitz und die Betriebskrankenkasse Kindberg.
+
+## § 538p
+<!-- {"label":"§ 538p","id":"NOR40066304","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Betriebskrankenkasse voestalpine Bahnsysteme – Versicherungsvertreter/innen und Konstituierung der Verwaltungskörper**
+§ 538p. (1) Die Versicherungsvertreter/innen (Stellvertreter/innen) der Betriebskrankenkasse voestalpine Bahnsysteme sind erstmals bis 31. Oktober 2005 in den Vorstand, die Kontrollversammlung und die Generalversammlung zu entsenden. Dabei ist § 421 Abs. 1b anzuwenden.
+(2) Die Mitglieder des Vorstandes (§ 419 Abs. 1 Z 1) und der Kontrollversammlung (§ 419 Abs. 1 Z 3) der Betriebskrankenkasse voestalpine Bahnsysteme werden erstmals von der Bundesministerin für Gesundheit und Frauen zu den konstituierenden Sitzungen in der Weise eingeladen, dass die genannten Verwaltungskörper ab 1. Jänner 2006 ihre Aufgaben und Obliegenheiten nach § 434 bzw. § 436 wahrnehmen können. Mit ihrem ersten Zusammentreten sind die genannten Verwaltungskörper konstituiert. Ab der Konstituierung übernehmen die genannten Verwaltungskörper alle ihnen nach diesem Bundesgesetz zugeordneten Aufgaben und Obliegenheiten. Die Generalversammlung (§ 419 Abs. 1 Z 2) ist vom Vorstand erstmals nach dessen Konstituierung einzuberufen. Hinsichtlich der Angelobung der Versicherungsvertreter/innen gilt § 432 sinngemäß.
+
+## § 538q
+<!-- {"label":"§ 538q","id":"NOR40066305","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Erweiterte Verwaltungskörper**
+§ 538q. (1) Bei der Betriebskrankenkasse Alpine Donawitz und der Betriebskrankenkasse Kindberg sind zur Vorbereitung der Zusammenführung für den Zeitraum vom 1. Juli 2005 bis zum 31. Dezember 2005 erweiterte Verwaltungskörper zu bilden. Dabei sind
+- 1. in die Generalversammlung zwei Mitglieder aus der Gruppe der Dienstnehmer und ein Mitglied aus der Gruppe der Dienstgeber,
+- 2. in den Vorstand zwei Mitglieder aus der Gruppe der Dienstnehmer und ein Mitglied aus der Gruppe der Dienstgeber,
+- 3. in die Kontrollversammlung ein Mitglied aus der Gruppe der Dienstnehmer und ein Mitglied aus der Gruppe der Dienstgeber
+zusätzlich zu entsenden.
+(2) Die zusätzlichen Mitglieder sind berechtigt, an den Sitzungen der Verwaltungskörper mit beratender Stimme teilzunehmen.
+
+## § 538r
+<!-- {"label":"§ 538r","id":"NOR40066306","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Abgestimmte Beschlussfassung**
+§ 538r. (1) Beschlüsse der Verwaltungskörper der Betriebskrankenkasse Alpine Donawitz und der Betriebskrankenkasse Kindberg sind im Zeitraum vom 1. Juli 2005 bis zum 31. Dezember 2005 auf einander abzustimmen. Dies gilt insbesondere für
+- 1. sämtliche Beschlüsse, für deren Wirksamkeit die Zustimmung der Kontrollversammlung erforderlich ist,
+- 2. Beschlüsse betreffend EDV und Informatik, mit welchen Verfügungen über einen 100 000 Euro übersteigenden Betrag getroffen werden sowie für
+- 3. sämtliche Beschlüsse betreffend Bedienstete im leitenden und höheren Dienst.
+(2) Der/die leitende Angestellte ist in der konstituierenden Sitzung der Betriebskrankenkasse voestalpine Bahnsysteme zu bestellen. Bis dahin nimmt der leitende Angestellte der Betriebskrankenkasse Alpine Donawitz die Aufgaben des/der leitenden Angestellten der Betriebskrankenkasse voestalpine Bahnsysteme wahr.
+
+## § 538s
+<!-- {"label":"§ 538s","id":"NOR40066307","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Mitwirkung der Controllinggruppe**
+§ 538s. (1) Der beim Hauptverband nach § 32b eingerichteten Controllinggruppe obliegt die Prüfung der Maßnahmen zur Zusammenführung der Betriebskrankenkasse Alpine Donawitz und der Betriebskrankenkasse Kindberg im Zusammenhang mit den in diesem Bundesgesetz festgelegten Zielen betreffend die Vollziehung der Sozialversicherung unter Zuhilfenahme der vorliegenden Finanzcontrolling-, Kosten- und Leistungsberichte und der Informationstechnologie-Berichte. Die Obmänner der Betriebskrankenkasse Alpine Donawitz und der Betriebskrankenkasse Kindberg haben die Ergebnisse der Controllinggruppe der Bundesministerin für Gesundheit und Frauen zu übermitteln.
+(2) Die Controllinggruppe ist während des Zeitraumes vom 1. Juli 2005 bis zum 31. Dezember 2005 berechtigt, an den Sitzungen der erweiterten Verwaltungskörper durch eine/n Vertreter/in mit beratender Stimme teilzunehmen. Sie ist deshalb von jeder Sitzung der erweiterten Verwaltungskörper nach § 538q in gleicher Weise in Kenntnis zu setzen wie deren Mitglieder; ebenso sind ihr die diesen zur Verfügung gestellten Behelfe (Sitzungsprotokolle, Ausweise, Tagesordnungen, Berichte und andere Unterlagen) zu übermitteln.
 
 ## § 539
 <!-- {"label":"§ 539","id":"NOR12094156","since":"1956-01-01"} -->
