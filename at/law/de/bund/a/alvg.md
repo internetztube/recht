@@ -740,13 +740,13 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Die regionale Geschäftsstelle ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
-<!-- {"label":"Art. 3 § 51","id":"NOR40044066","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 3 § 51","id":"NOR40066216","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Auszahlung der Leistungen**
 § 51. (1) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Leistungen nach diesem Bundesgesetz (§ 6 Abs. 1) obliegen nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesrechenzentrum GmbH. Generelle Änderungen in der Höhe dieser Leistungen sind auf Mitteilung des Arbeitsmarktservice von der Bundesrechenzentrum GmbH vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
 (2) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein über die Österreichische Postsparkasse auf ein Scheckkonto des Leistungsbeziehers bei der Österreichischen Postsparkasse oder auf ein Girokonto des Leistungsbeziehers bei einer anderen inländischen Kreditunternehmung. Ist die Überweisung auf ein Konto nicht möglich, so erfolgt die Auszahlung der Leistungen jeweils an einem bestimmten Tag im Monat für einen Monat bar im Nachhinein über die Österreichische Postsparkasse. In besonders berücksichtigungswürdigen Fällen kann die regionale Geschäftsstelle jeweils eine Sonder- oder Zwischenauszahlung veranlassen.
 (3) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann die regionale Geschäftsstelle eine Barauszahlung unter Bedachtnahme auf die vorliegenden Anspruchstage vornehmen. Diese kann auch vor der Zuerkennung des Anspruches erfolgen, sofern mit der Zuerkennung gerechnet werden kann. Eine wiederholte Barauszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 2 festgelegte monatliche Auszahlung zu umgehen.
-(4) Die von den Leistungsbeziehern zu entrichtende Gebühr für Krankenscheine (§ 135 Abs. 3 ASVG) und Zahnbehandlungsscheine (§ 153 Abs. 4 ASVG) ist vom auszuzahlenden Betrag einzubehalten.
+(4) Die von den Leistungsbeziehern zu entrichtende Gebühr für Krankenscheine (§ 135 Abs. 3 ASVG) und Zahnbehandlungsscheine (§ 153 Abs. 4 ASVG) sowie das Service-Entgelt (§ 31c Abs. 2 ASVG) sind vom auszuzahlenden Betrag einzubehalten. Das Service-Entgelt ist höchstens bis zur Höhe der für den Monat November gebührenden Leistung Anfang Dezember an die Krankenkassen abzuführen. Der Hauptverband hat dem Arbeitsmarktservice alle zur Einhebung des Service-Entgelts notwendigen Daten jeweils bis 20. November eines Jahres elektronisch zur Verfügung zu stellen.
 
 ## Art. 3 § 52
 <!-- {"label":"Art. 3 § 52","id":"NOR40030005","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2002"} -->
