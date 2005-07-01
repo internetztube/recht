@@ -457,7 +457,7 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 (2) Abweichend vom Abs. 1 entfällt bei einem nicht vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v jener Teil der Funktionszulage oder des fixen Monatsentgelts, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Vertragsbedienstete in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40060250","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40072717","since":"2005-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Nebengebühren, Zulagen und Vergütungen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. § 15a, § 16 Abs. 8 und § 17 Abs. 6 des Gehaltsgesetzes 1956 sind auf alle Fälle von Teilbeschäftigungen anzuwenden.
@@ -635,7 +635,7 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 § 27. Der Vertragsbedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40047668","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 27a","id":"NOR40066759","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Ausmaß des Erholungsurlaubes
 § 27a. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
@@ -648,7 +648,7 @@ Ausmaß des Erholungsurlaubes
 (6) Unter Dienstalter im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zum Bund zurückgelegte Zeit. Zeiten, die dem Vertragsbediensteten wegen der Überstellung in eine höhere Entlohnungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Entlohnungsgruppe anrechenbar wären. Dem Vertragsbediensteten, der ein abgeschlossenes Hochschulstudium aufweist und einer Entlohnungsgruppe angehört, für die die volle Hochschulbildung vorgeschrieben ist, ist die Zeit dieses Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als dem Vertragsbediensteten die Zeit des Studiums bei der Feststellung des Dienstalters bereits berücksichtigt wurde.
 (7) Ist dem Dienstverhältnis ein Verwaltungspraktikum gemäß Abschnitt Ia unmittelbar vorangegangen, so ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des Verwaltungspraktikums begonnen hätte. Die Zahl der Stunden, die der Vertragsbedienstete während des Verwaltungspraktikums vom Urlaubsanspruch im Sinne des § 36b Abs. 6 verbraucht hat, ist in diesem Fall vom gesamten Urlaubsanspruch abzuziehen.
 (8) Das in den Abs. 1 bis 5 und § 27b ausgedrückte Urlaubsausmaß erhöht sich entsprechend, wenn der Vertragsbedienstete einem verlängerten Dienstplan im Sinne des § 48 Abs. 6 BDG 1979 unterliegt.
-(9) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Dem Vertragsbediensteten sind für die Zeit seines Erholungsurlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte.
+(9) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Dem Vertragsbediensteten sind für die Zeit seines Erholungsurlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 2 oder 3 oder gemäß § 27c ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
 (10) Fällt während der Zeit des Erholungsurlaubes eines Vertragsbediensteten, für den die Fünftagewoche gilt, ein gesetzlicher Feiertag auf einen Samstag, so hat er Anspruch auf einen zusätzlichen Urlaub von acht Stunden. Der Anspruch auf einen zusätzlichen Urlaub von acht Stunden besteht auch dann, wenn ein Samstagfeiertag an das Ende eines mindestens fünf Arbeitstage dauernden Erholungsurlaubes anschließt.
 
 ## § 27b
@@ -847,9 +847,9 @@ Pflegefreistellung
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR40034671","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 29g","id":"NOR40066760","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-Dienstfreistellung für Gemeindemandatare
+**Dienstfreistellung für Gemeindemandatare**
 § 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
 - 1. Bürgermeister oder
 - 2. Bezirksvorsteher oder
@@ -860,7 +860,7 @@ ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfr
 - 1. mit Dienstplanerleichterungen (zB Einarbeitung, Diensttausch) oder
 - 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von 90 Stunden je Kalenderjahr, bei Bürgermeistern bis zum Höchstausmaß von 180 Stunden je Kalenderjahr,
 nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
-(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG in Anspruch nimmt.
+(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 (4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit des Vertragsbediensteten gewährt werden. Dieses Ausmaß verkürzt sich um jene Stunden freier Zeit, die dem Vertragsbediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
 (5) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen und sind unter Berücksichtigung der dienstlichen Interessen und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume möglichst gleichmäßig und bleibend im vorhinein datums- und uhrzeitmäßig festzulegen.
 (5a) Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Kalenderhalbjahres acht Stunden, bei Bürgermeistern 16 Stunden nicht überschreiten. Die Dienstfreistellung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
@@ -1311,11 +1311,11 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (4) § 4 Abs. 4 ist auf Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 42c
-<!-- {"label":"§ 42c","id":"NOR40031230","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 42c","id":"NOR40066761","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-Vertretung
+**Vertretung**
 § 42c. (1) Eine Vertretung gemäß § 42b Abs. 2 Z 1 liegt vor, wenn die vertretene Person
-- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG ausübt oder
+- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG ausübt oder
 - 2. einen Teil oder alle der ursprünglich für sie in Betracht gekommenen Stunden nicht unterrichtet, weil sie ihrerseits eine Vertretung nach Z 1 oder eine Vertretung übernommen hat, die durch einen solchen Vertretungsfall oder mehrere solcher Vertretungsfälle erforderlich geworden ist.
 (2) Abs. 1 Z 2 gilt auch für den Fall, daß eine Vertretung über mehrere Zwischenvertreter erfolgt, setzt aber in allen Fällen voraus, daß die Vertretung letztlich auf einen Vertretungsfall nach Abs. 1 Z 1 an derselben Schule zurückzuführen ist.
 (3) Im Fall des § 42b Abs. 2 Z 1 hat der Dienstvertrag den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
@@ -2876,7 +2876,7 @@ Sonderurlaub
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40074831","since":"2005-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 84","id":"NOR40072805","since":"2005-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Abfertigung
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
