@@ -721,52 +721,48 @@ zwischen seinem ausländischen Dienst- und Wohnort und Österreich. Bei geteilte
 § 38. Die anweisende Dienststelle hat die Reiserechnung zu überprüfen und die Auszahlung des dem Rechnungsleger gebührenden Betrages zu veranlassen. Wird von den Angaben des Beamten abgewichen, ist ihm dies mitzuteilen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40048885","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 39","id":"NOR40067160","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-**Gendarmeriedienst**
-§39. (1) Gendarmeriebeamten der Bezirksgendarmeriekommanden, Gendarmerieposten und deren Außenstellen, Grenzkontrollstellen und Grenzüberwachungsposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden Dienstzuteilungen bis zu 24 Stunden und Dienstreisen im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon, anstelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
+**Organe des Wachkörpers Bundespolizei sowie**
+**rechtskundige Organe bei den Bundespolizeidirektionen**
+§39. (1) Angehörigen des Wachkörpers Bundespolizei der Bezirkspolizeikommanden, Polizeiinspektionen und deren Außenstellen, Fachinspektionen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden Dienstzuteilungen bis zu 24 Stunden und Dienstreisen im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon, an Stelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
 (2) Die Pauschalvergütung nach Abs.1 beträgt
-- 1. für die Bezirksgendarmeriekommandanten und die Referatsleiter der Bezirksgendarmeriekommanden, Beamten der Außenstellen der Verkehrsabteilungen und Beamte der Grenzdienststellen, die eine die Bundesgrenze überschreitende Grenzkontrolle in Zügen durchführen .............................. 91,6 Euro,
-- 2. für alle übrigen Beamten ....................... 45,8 Euro.
-(3) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Gendarmeriebeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 anzuwenden.
-
-## § 39a
-<!-- {"label":"§ 39a","id":"NOR40048886","since":"2003-05-01"} -->
-
-§39a. Für Gendarmeriebeamte, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht §39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler aus Zweckmäßigkeitsgründen anstelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
+1. für die Bezirkspolizeikommandanten und deren
+Referatsleiter, Beamten der Außenstellen der
+Verkehrsabteilungen und Beamte der
+Grenzdienststellen, die eine die Bundesgrenze
+überschreitende Grenzkontrolle in Zügen
+durchführen ................................. 91,6 Euro,
+2. für alle übrigen Beamten .................... 45,8 Euro.
+(3) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Exekutivbeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im Übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12093294","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 40","id":"NOR40067162","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-§40. Die im §4 festgesetzten Gebühren kommen dem Gendarmeriebeamten nach Maßgabe der besonderen, hinsichtlich der Benützung des Vorspannes und der vorübergehenden Einquartierung jeweils geltenden Verfügungen zu.
+§ 40. Für Beamte des Wachkörpers Bundespolizei, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht § 39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler aus Zweckmäßigkeitsgründen an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, dass sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12103447","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 41","id":"NOR40067165","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-§41. Gendarmeriebeamte, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
+§41. Beamte des Wachkörpers Bundespolizei, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12114044","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 42","id":"NOR40067166","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-§42. Bei Teilnahme an einem Grundausbildungslehrgang der Verwendungsgruppe E 2c für den Gendarmeriedienst an einer Gendarmerieschule oder bei einem Landesgendarmeriekommando gebührt einem nicht verheirateten Gendarmeriebeamten nur die Reisekostenvergütung und die Reisezulage für die Reise vom Wohnort in den Schulort und für die Reise nach Abschluß des Grundausbildungslehrganges vom Schulort in einen neuen Dienstort. Dies gilt nicht, wenn der Gendarmeriebeamte Anspruch auf mindestens eine Kinderzulage hat.
+§42. Bei Teilnahme an einem Grundausbildungslehrgang der Verwendungsgruppe E 2c für den Exekutivdienst an einem Bildungszentrum oder bei einem Landespolizeikommando gebührt einem nicht verheirateten Beamten nur die Reisekostenvergütung und die Reisezulage für die Reise vom Wohnort in den Schulort und für die Reise nach Abschluss des Grundausbildungslehrganges vom Schulort in einen neuen Dienstort. Dies gilt nicht, wenn der Beamte Anspruch auf mindestens eine Kinderzulage hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12109191","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 43","id":"NOR40067167","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-Organe der Bundespolizeibehörden
 §43. Dienstverrichtungen im Dienstort begründen
-- 1. bei Beamten des Exekutivdienstes,
-- 2. bei Wachebeamten und
-- 3. bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Beamten des Exekutivdienstes oder Wachebeamten eingesetzt werden,
+- 1. bei Beamten des Wachkörpers Bundespolizei, sowie
+- 2. bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Beamten gemäß Z1 eingesetzt werden,
 keinen Anspruch auf Reisezulage.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12109192","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 44","id":"NOR40067169","since":"2005-07-01"} -->
 
-§44. Die §§41 und 42 sind
-- 1. auf die Beamten des Exekutivdienstes und
-- 2. auf die Wachebeamten
-der Bundespolizeibehörden anzuwenden.
+§44. §39 ist auch auf Angehörige des Wachkörpers Bundespolizei in Polizeiinspektionen von Stadtpolizeikommanden, deren örtlicher Wirkungsbereich sich auf angrenzende politische Bezirke erstreckt und die in diesen Bezirken gelegen sind, anzuwenden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12116633","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
