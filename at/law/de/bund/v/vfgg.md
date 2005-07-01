@@ -80,14 +80,14 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 22,79% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
 
 ## § 5f
-<!-- {"label":"§ 5f","id":"NOR40059921","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 5f","id":"NOR40067173","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, erhalten seine Hinterbliebenen eine Versorgung. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit, gebührt seinen Hinterbliebenen ein Todesfallbeitrag. Auf den Todesfallbeitrag und die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen.
+§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, erhalten seine Hinterbliebenen eine Versorgung. Auf die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen. Den Hinterbliebenen eines verstorbenen Empfängers eines Ruhebezuges nach § 5b kann ein Sterbekostenbeitrag unter Anwendung der für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen gewährt werden.
 
 ## § 5g
-<!-- {"label":"§ 5g","id":"NOR40014186","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5g","id":"NOR40067175","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-§ 5g. Die §§ 5b bis 5e und § 5f erster und letzter Satz sind auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene anzuwenden.
+§ 5g. Die §§ 5b bis 5f sind auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene anzuwenden.
 
 ## § 5h
 <!-- {"label":"§ 5h","id":"NOR40043219","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
