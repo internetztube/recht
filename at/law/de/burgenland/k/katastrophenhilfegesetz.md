@@ -85,7 +85,7 @@ language_status: "official"
 Juristische Personen, deren Zielsetzung einer der Aufgaben der Katastrophenhilfe entspricht, können durch Bescheid der Landesregierung verpflichtet werden, an bestimmten Aufgaben im Rahmen des Katastrophenhilfsdienstes mitzuwirken.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12003007","since":"1986-04-01"} -->
+<!-- {"label":"§ 9","id":"LBG40005601","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
 
 **2. Teil**
 **Katastrophenschutzpläne**
@@ -93,7 +93,7 @@ Juristische Personen, deren Zielsetzung einer der Aufgaben der Katastrophenhilfe
 **Bezirks-Katastrophenschutzplan**
 (1) Die Bezirksverwaltungsbehörden haben unter Bedachtnahme auf die in ihrem Bereich möglichen und absehbaren Katastrophenfälle und deren mögliche Auswirkungen die für die Vorbereitung und Durchführung einer wirksamen Katastrophenvorsorge sowie Abwehr und Bekämpfung von Katastrophen erforderlichen Maßnahmen in einem Katastrophenschutzplan vorzusehen. Für den Bereich der Bezirkshauptmannschaft Eisenstadt-Umgebung und der Freistädte Eisenstadt und Rust ist ein gemeinsamer Katastrophenschutzplan zu erstellen.
 (2) Vor der Erstellung des Katastrophenschutzplanes hat die Bezirksverwaltungsbehörde die Gemeinden und den Landesverband Burgenland des Österreichischen Zivilschutzverbandes zu hören. Die Gemeinden haben die Bezirksverwaltungsbehörde insbesondere über die in ihrem Gemeindegebiet bestehenden Möglichkeiten der Alarmierung und Nachrichtenübermittlung, über die verfügbaren Hilfspersonen und vorhandenen Geräte (Werkzeuge, Arbeitsmaschinen, Kraftfahrzeuge), über Unterbringungsmöglichkeiten für Obdachlose und Verletzte, über eine Notversorgung (Nahrungsmittel und Decken) und über die mögliche ärztliche Hilfe in Kenntnis zu setzen.
-(3) Inhaber von Betrieben und Anlagen, die im Katastrophenfall eines besonderen Katastropheneinsatzes bedürfen oder bei denen die Gefahr der Auslösung einer Katastrophe durch technische Vorgänge besteht, sowie die im Lande bestehenden Einrichtungen für die Katastrophenhilfe sind zur Auskunftserteilung und Mitwirkung an der Erstellung des Katastrophenschutzplanes verpflichtet.
+(3) Unbeschadet der §§ 11a und 11b sind Inhaberinnen und Inhaber von Betrieben und Anlagen, die im Katastrophenfall eines besonderen Katastropheneinsatzes bedürfen oder bei denen die Gefahr der Auslösung einer Katastrophe durch technische Vorgänge besteht, sowie die im Land bestehenden Einrichtungen für die Katastrophenhilfe zur Auskunftserteilung und Mitwirkung an der Erstellung des Katastrophenschutzplanes verpflichtet.
 (4) Der Katastrophenschutzplan hat sich zu gliedern in:
 - a) die Bezirksbeschreibung (Topographie, Besiedlung, wichtige Anlagen usw.);
 - b) die Gefahrenlage;
@@ -120,6 +120,41 @@ stehenden Mitteln;
 **Sonder-Katastrophenschutzplan**
 (1) Die Rechtsträger von Krankenanstalten sowie Personen, welche für Heime oder ein Gebäude, in dem ständig mindestens 20 Dienstnehmer beschäftigt sind oder das für die Beherbergung von mindestens 50 Personen eingerichtet ist, verantwortlich sind, können von der Bezirksverwaltungsbehörde zur Erstellung eines Katastrophenschutzplanes für die Vorbereitung und Durchführung der Abwehr und Bekämpfung von möglichen Katastrophen, die das Gebäude betreffen können, durch Bescheid verpflichtet werden. Dies gilt nicht für Gebäude, die zur Erfüllung militärischer Aufgaben dienen.
 (2) § 10 Abs. 2 gilt sinngemäß.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"LBG40005602","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
+
+**§ 11a**
+**Interner Notfallplan**
+(1) Die Bezirksverwaltungsbehörde hat den Betreiberinnen und Betreibern von Betrieben oder Anlagen, die unter Artikel 9 der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG fallen und hinsichtlich derer keine Genehmigung nach bundesrechtlichen Vorschriften erforderlich ist, nach Maßgabe des Artikel 11 der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG die Erstellung interner Notfallpläne aufzutragen. Bei Betrieben oder Anlagen, die sich über mehrere Verwaltungsbezirke erstrecken, bestimmt die Landesregierung, welche Bezirksverwaltungsbehörde einvernehmlich mit den anderen betroffenen Behörden den Auftrag zur Erstellung eines internen Notfallplanes zu erteilen hat. Die Bezirksverwaltungsbehörde hat die Frist für die Erstellung der internen Notfallpläne gemäß Artikel 11 Abs. 1 lit. a der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG zu bemessen.
+(2) Die Notfallpläne haben jedenfalls die im Anhang IV, Punkt 1 der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG geforderten Informationen zu enthalten. Bei der Erstellung der Notfallpläne hat die Betreiberin oder der Betreiber die Beschäftigten des Betriebes oder der Anlage, einschließlich des relevanten langfristig beschäftigten Personals von Subunternehmen, zu beteiligen.
+(3) Die Betreiberinnen und Betreiber haben interne Notfallpläne mindestens alle drei Jahre sowie bei wesentlichen Änderungen des Betriebes zu überprüfen und erforderlichenfalls zu ändern. Das Ergebnis der Überprüfung ist der zuständigen Bezirksverwaltungsbehörde unaufgefordert schriftlich bekanntzugeben.
+(4) Die Betreiberinnen und Betreiber von Betrieben oder Anlagen haben erstellte oder geänderte interne Notfallpläne der zuständigen Bezirksverwaltungsbehörde unaufgefordert zu übermitteln.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"LBG40005603","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
+
+**§ 11b**
+**Externer Notfallplan**
+(1) Für Betriebe oder Anlagen, die in den Anwendungsbereich des Artikel 11 der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG fallen, hat die Bezirksverwaltungsbehörde, in deren Sprengel der Betrieb angesiedelt ist, externe Notfallpläne zu erstellen. Bei Betrieben oder Anlagen, die sich über mehrere Verwaltungsbezirke erstrecken, bestimmt die Landesregierung, welche Bezirksverwaltungsbehörde einvernehmlich mit den anderen betroffenen Behörden den externen Notfallplan zu erstellen hat.
+(2) An der Erstellung eines externen Notfallplanes ist die Betreiberin oder der Betreiber des betroffenen Betriebes oder der betroffenen Anlage zu beteiligen und der interne Notfallplan zu berücksichtigen. Die Behörde, welcher die Betreiberin oder der Betreiber den Sicherheitsbericht gemäß Artikel 9 der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG zu übermitteln hat, ist vor Erstellung des externen Notfallplanes anzuhören.
+(3) Die Betreiberin oder der Betreiber des betroffenen Betriebes oder der betroffenen Anlage ist verpflichtet, der Bezirksverwaltungsbehörde innerhalb der von dieser gesetzten Frist die für die Erstellung der externen Notfallpläne erforderlichen Informationen zur Verfügung zu stellen. Die Bezirksverwaltungsbehörde hat die Frist gemäß Artikel 11 Abs. 1 lit. b der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG zu bemessen.
+(4) Die externen Notfallpläne dienen dem Ziel,
+- 1. Schadensfälle einzudämmen und unter Kontrolle zu bringen, um die Folgen möglichst gering zu halten und Schäden für Mensch, Umwelt und Sachen zu begrenzen,
+- 2. Maßnahmen zum Schutz von Mensch und Umwelt vor den Folgen schwerer Unfälle durchzuführen,
+- 3. notwendige Informationen an die Öffentlichkeit sowie an Behörden oder Dienststellen in dem betreffenden Gebiet weiterzugeben und
+- 4. Aufräumarbeiten und Maßnahmen zur Wiederherstellung der Umwelt nach einem schweren Unfall mit gefährlichen Stoffen einzuleiten.
+(5) Die externen Notfallpläne haben die im Anhang IV, Punkt 2 der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG geforderten Informationen zu enthalten.
+(6) Der Entwurf eines externen Notfallplanes ist von der Behörde sechs Wochen lang während der Amtsstunden zur öffentlichen Einsichtnahme aufzulegen. Jede Person hat das Recht, während der Auflagefrist zum Entwurf Stellung zu nehmen. Auf die Auflage und die Möglichkeit zur Stellungnahme während der Auflagefrist ist durch Veröffentlichung im Landesamtsblatt und im Internet hinzuweisen.
+(7) Externe Notfallpläne sind mindestens alle drei Jahre sowie bei wesentlichen Änderungen des Betriebes oder der Anlage zu überprüfen, zu erproben und erforderlichenfalls zu überarbeiten und auf den neuesten Stand zu bringen. Hält die Bezirksverwaltungsbehörde wesentliche Änderungen des externen Notfallplanes für erforderlich, ist nach Abs. 6 vorzugehen.
+(8) Die Bezirksverwaltungsbehörde kann auf Grund der in dem Sicherheitsbericht gemäß Artikel 9 der Richtlinie 96/82/EG in der Fassung der Richtlinie 2003/105/EG enthaltenen Informationen entscheiden, daß die Erstellung eines externen Notfallplanes nicht erforderlich ist. Diese Entscheidung ist zu begründen.
+
+## § 11c
+<!-- {"label":"§ 11c","id":"LBG40005604","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
+
+**§ 11c**
+**Anwendung der Notfallpläne**
+Die Betreiberinnen und Betreiber von Betrieben oder Anlagen und, falls erforderlich, die Behörde haben die Notfallpläne unverzüglich anzuwenden, sobald es zu einem schweren Unfall oder zu einem unkontrollierten Ereignis kommt, bei dem auf Grund seiner Art vernünftigerweise zu erwarten ist, daß dieses zu einem schweren Unfall führt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12003010","since":"1986-04-01"} -->
@@ -319,15 +354,15 @@ Behördliche Befugnisse in den Angelegenheiten des III. Abschnittes können bei 
 (2) Die in den gemeindeorganisationsrechtlichen Vorschriften enthaltenen Befugnisse von Gemeindeorganen werden durch dieses Gesetz nicht berührt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG12003031","since":"1986-04-01"} -->
+<!-- {"label":"§ 33","id":"LBG40005605","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
 
 **§ 33**
 **Mitwirkung von Bundesorganen**
-(1) Die Organe der Bundesgendarmerie haben bei der Vollziehung dieses Gesetzes durch
+(1) Die Organe der Bundespolizei haben bei der Vollziehung dieses Gesetzes durch
 - a) Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen und
 - b) Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind,
 mitzuwirken.
-(2) Organe der Bundesgendarmerie und der Bundespolizeibehörden und deren Einrichtungen dürfen zur Vollziehung der Bestimmungen der §§ 8, 11 und 25 bis 28 dieses Gesetzes nicht herangezogen werden.
+(2) Organe der Bundespolizei und deren Einrichtungen dürfen zur Vollziehung der Bestimmungen der §§ 8, 11, 11a bis 11c und 25 bis 28 dieses Gesetzes nicht herangezogen werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12003032","since":"1986-04-01"} -->
@@ -337,13 +372,14 @@ mitzuwirken.
 Alle nach diesem Gesetz zur Rettung Verpflichteten haben diese in jenem Umfang zu leisten als sie ohne Gefährdung der eigenen und der persönlichen Sicherheit der ihnen hiebei unterstellten Personen in der Lage sind.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40002056","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 35","id":"LBG40005606","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
 
 **§ 35**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht, soferne die Tat nicht den Tatbestand einer in die Zuständigkeit des Gerichtes fallenden strafbaren Handlung bildet, wer
 - 1. der Verpflichtung zur Auskunftserteilung und Mitwirkung an der Erstellung des Katastrophenschutzplanes gemäß § 9 Abs. 3 nicht nachkommt;
 - 2. auf Grund dieses Gesetzes im Einsatz ergangenen Anordnungen nicht unverzüglich nachkommt;
+- 2a. als Betreiberin oder Betreiber von Betrieben oder Anlagen ihre oder seine Verpflichtungen gemäß den §§ 11a, 11b oder 11c nicht erfüllt;
 - 3. eine Maßnahme im Rahmen der Katastrophenhilfe behindert oder vereitelt;
 - 4. für den Einsatzfall bestimmte Geräte und Einrichtungen des Katastrophenhilfsdienstes mißbräuchlich verwendet, beschädigt oder außer Betrieb setzt;
 - 5. die Meldepflicht gemäß § 22 Abs. 1 verletzt;
@@ -362,3 +398,10 @@ dieses Gesetzes betrauten Organen die zur Katastrophenbekämpfung erforderlichen
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 1. April 1986 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen aber frühestens mit dem im Abs. 1 genannten Zeitpunkt in Kraft gesetzt werden.
+
+## § 37
+<!-- {"label":"§ 37","id":"LBG40005607","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
+
+**§ 37**
+**Bezugnahme auf Gemeinschaftsrecht**
+Durch dieses Gesetz wird die Richtlinie 96/82/EG zur Beherrschung der Gefahren bei Unfällen mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14.01.1997, S. 13, in der Fassung der Richtlinie 2003/105/EG zur Änderung der Richtlinie 96/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 345 vom 31.12.2003, S. 97, umgesetzt.
