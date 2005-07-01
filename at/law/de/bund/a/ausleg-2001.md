@@ -13,25 +13,23 @@ language_status: "official"
 # Auslandseinsatzgesetz 2001
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40018663","since":"2001-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40065396","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
-Anwendungsbereich
+**Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz ist, sofern nicht ausdrücklich anderes bestimmt wird, auf Soldaten anzuwenden, die in das Ausland entsendet werden nach § 1 Z 1 lit. a bis c des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997. Ein solcher Auslandseinsatz ist nur zulässig im Rahmen eines
 - 1. Dienstverhältnisses oder
 - 2. Auslandseinsatzpräsenzdienstes.
+Eine Entsendung von Soldaten, die das 18. Lebensjahr noch nicht vollendet haben, zum Auslandseinsatz ist nicht zulässig.
 (2) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40047434","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40065397","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
 Auslandseinsatzpräsenzdienst
 § 2. (1) Auf den Auslandseinsatzpräsenzdienst sind, sofern nicht ausdrücklich anderes bestimmt ist, die Bestimmungen des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, betreffend den Präsenzdienst anzuwenden.
 (2) Zum Auslandseinsatzpräsenzdienst dürfen auf Grund schriftlicher freiwilliger Meldung und nach Maßgabe militärischer Interessen herangezogen werden
 - 1. Wehrpflichtige und
-- 2. Frauen, die Ausbildungsdienst leisten oder geleistet haben,
-  - a) bis zur Vollendung des 50. Lebensjahres oder
-  - b) bis zum Ablauf des Jahres, in dem sie das 65. Lebensjahr vollenden, sofern sie Offiziere oder Unteroffiziere oder Spezialkräfte auf den Gebieten der Technik, des Sanitätswesens, des Seelsorgedienstes und der Fremdsprachen sind.
-Eine freiwillige Meldung darf erst nach Vollendung des 18. Lebensjahres eingebracht werden.
+- 2. Frauen, die zum Ausbildungsdienst heranziehbar sind. Eine freiwillige Meldung darf erst nach Vollendung des 18. Lebensjahres eingebracht werden.
 (3) Die freiwillige Meldung kann ohne Angabe von Gründen schriftlich zurückgezogen werden. Diese Zurückziehung ist beim Heerespersonalamt einzubringen und wird wirksam, wenn sie spätestens bis zum Ablauf des dem Einberufungstermin vorangehenden Tages eingelangt ist. Mit ihrem rechtzeitigen Einlangen tritt eine bereits rechtswirksam verfügte Einberufung außer Kraft.
 (4) Die Eignung von Personen nach Abs. 2 zum Auslandseinsatzpräsenzdienst darf auch außerhalb eines solchen Wehrdienstes auf Grund einer entsprechenden Untersuchung festgestellt werden.
 
@@ -51,15 +49,16 @@ als nach Abs. 2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsen
 (6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach § 45 Abs. 1 und 2 WG 2001.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40047436","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40065398","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
-Besoldung
+**Besoldung**
 § 4. (1) Auf Soldaten, die Auslandseinsatzpräsenzdienst leisten, sind ausschließlich folgende Bestimmungen des Heeresgebührengesetzes 2001 (HGG 2001), BGBl. I Nr. 31/2001, anzuwenden:
 - 1. § 2 Abs. 1 und 2 über die Dauer der Ansprüche,
 - 2. § 7 betreffend die Fahrtkostenvergütung bei Antritt und Beendigung des Präsenzdienstes,
 - 3. das 3. Hauptstück betreffend Sachleistungen und Aufwandsersatz, mit Ausnahme des § 15 betreffend das Verlassen des Garnisonsortes,
-- 4. das 4. Hauptstück betreffend Leistungen bei Erkrankung oder Verletzung sowie im Falle des Todes und
-- 5. § 55 betreffend den Übergenuss.
+- 4. das 4. Hauptstück betreffend Leistungen bei Erkrankung oder Verletzung sowie im Falle des Todes,
+- 5. § 55 betreffend den Übergenuss und
+- 6. § 56 betreffend den Härteausgleich.
 (2) Soldaten, die Auslandseinsatzpräsenzdienst leisten, gebührt für die Dauer dieses Präsenzdienstes eine Geldleistung, die gebildet wird aus
 - 1. dem Grundbetrag und
 - 2. der Auslandseinsatzzulage.
@@ -67,13 +66,14 @@ Besoldung
 (4) Die Auslandseinsatzzulage gebührt unter Anwendung des Auslandszulagen- und -hilfeleistungsesetzes (AZHG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut in die Zulagengruppe 1 nach § 3 Abs. 2 AZHG einzureihen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40047438","since":"2005-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40065399","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
 Gemeinsame Bestimmungen über die Besoldung
 § 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
 (2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag der verhältnismäßige Teil dieser Geldleistung.
 (3) Beträge nach diesem Bundesgesetz sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (4) Die Geldleistung ist monatlich im Nachhinein auf ein vom Anspruchsberechtigten angegebenes Konto im Inland zu überweisen. Der Anspruchsberechtigte hat die hiefür erforderlichen Angaben spätestens bei Antritt des Auslandseinsatzpräsenzdienstes seiner militärischen Dienststelle bekannt zu geben. Auf Verlangen ist ein Vorschuss auf die monatlich gebührende Auslandseinsatzzulage bis zu ihrer halben Höhe auszuzahlen. Der jeweilige Vorschuss ist bei der nächsten Auszahlung dieser Zulage entsprechend abzuziehen.
+(4a) Eine vorzeitige Auszahlung der Geldleistung ist zulässig, wenn sie aus organisatorischen Gründen, die mit der Durchführung der Auszahlung in Zusammenhang stehen, notwendig ist.
 (5) Die Pfändbarkeit des Grundbetrages richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896, jene der Auslandseinsatzzulage nach dem Auslandszulagen- und -hilfeleistungsgesetz.
 
 ## § 6
@@ -135,9 +135,9 @@ In- und Außerkrafttreten
 (5) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40033013","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40065401","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 12. (1) Wird ein Wehrdienst als Zeitsoldat durch einen Auslandseinsatzpräsenzdienst unterbrochen, so hat die Zeit des Auslandseinsatzpräsenzdienstes außer Betracht zu bleiben bei der Bemessung des maßgeblichen Zeitraumes für den Anspruch auf
 - 1. berufliche Bildung und
 - 2. Treueprämie.
@@ -145,8 +145,8 @@ Der Auslandseinsatzpräsenzdienst gilt jedoch hinsichtlich des Anspruches auf be
 (2) Wurden Soldaten auf Grund der besonderen Dringlichkeit der Lage unverzüglich in das Ausland entsendet, so ist jenen Soldaten, die nach § 3 Abs. 2 aus dem Wehrdienst als Zeitsoldat als vorzeitig entlassen gelten, die Zeit des Auslandseinsatzpräsenzdienstes auf Bemessungszeiträume nach Abs. 1 anzurechnen. Weiters kann eine solche Anrechnung verfügt werden, wenn für einen Auslandseinsatz die Heranziehung von Spezialkräften erforderlich ist und dieser Bedarf rechtzeitig und vollständig nur durch die Entsendung von Zeitsoldaten gedeckt werden kann.
 (3) Gilt ein Soldat aus dem Wehrdienst als Zeitsoldat als nach § 3 Abs. 2 vorzeitig entlassen, so entfällt die Verpflichtung zur Leistung eines Erstattungsbetrages nach § 45 Abs. 5 HGG 2001. Außerdem gebührt ihm zum Zeitpunkt dieser Entlassung keine Treueprämie. Läuft ein Verpflichtungszeitraum zum Wehrdienst als Zeitsoldat während des Auslandseinsatzpräsenzdienstes ab, so gebührt dem Soldaten zu diesem Zeitpunkt eine allfällige Treueprämie nach § 46 HGG 2001. Zur Ermittlung der Höhe der Treueprämie sind die zu diesem Zeitpunkt für Zeitsoldaten normierten Geldleistungen heranzuziehen.
 (4) (Anm.: Tritt mit Ablauf des 31. 12. 2001 außer Kraft)
-(5) Auf Soldaten, die einen vor dem 1. Juli 2001 angetretenen Auslandseinsatzpräsenzdienst über diesen Zeitpunkt hinaus leisten, ist an Stelle des § 4 auch nach Ablauf des 30. Juni 2001 bis zur Entlassung aus diesem Präsenzdienst § 3 Abs. 3 AuslEG betreffend den Grundbetrag anzuwenden.
-(6) Auf Pflichtverletzungen, die vor dem 1. Juli 2001 begangen worden sind, ist an Stelle des § 6 auch nach Ablauf des 30. Juni 2001 § 4 AuslEG betreffend disziplinarrechtliche Sonderbestimmungen anzuwenden.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 58/2005)
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 58/2005)
 (7) Auf Verfahren nach diesem Bundesgesetz sowie nach dem Wehrgesetz 2001 und dem Heeresgebührengesetz 2001, jeweils im Zusammenhang mit dem Auslandseinsatzpräsenzdienst, die vor Ablauf des 30. November 2002 noch nicht rechtskräftig abgeschlossen wurden, ist § 7 Abs. 1 in der bis zum Ablauf des 30. November 2002 geltenden Fassung anzuwenden.
 
 ## § 13
