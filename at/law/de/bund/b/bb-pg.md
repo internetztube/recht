@@ -353,19 +353,27 @@ der sich gemäß § 4 ergebenden Ruhegenussberechnungsgrundlage des Beamten. § 
 (4) Auf den Waisenversorgungsbezug eines Wahl- oder Stiefkindes sind wiederkehrende Unterhaltsleistungen anzurechnen, die das Kind von oder nach seinen leiblichen Eltern erhält. Erhält das Kind statt wiederkehrender Unterhalts- oder Versorgungsleistungen eine Kapitalabfindung, so ist auf den monatlichen Waisenversorgungsbezug ein Zwölftel des Betrages anzurechnen, der sich bei Annahme eines jährlichen Ertrages von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Waise unter, so entfällt die Anrechnung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40020588","since":"2000-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR40067074","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Versorgungsbezug des früheren Ehegatten**
 § 18. (1) Die Bestimmungen über den Versorgungsanspruch des überlebenden Ehegatten und über das Ausmaß der Versorgung des überlebenden Ehegatten - ausgenommen die Bestimmungen der §§ 20 Abs. 3 bis 6 und 22 - gelten, soweit im Folgenden nichts anderes bestimmt ist, sinngemäß für den früheren Ehegatten des verstorbenen Beamten, wenn dieser zur Zeit seines Todes auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor der Auflösung oder Nichtigerklärung der Ehe schriftlich eingegangenen Verpflichtung für den Lebensunterhalt seines früheren Ehegatten aufzukommen oder dazu beizutragen hatte.
-(2) Der Versorgungsgenuss gebührt dem früheren Ehegatten nur auf Antrag. Er fällt, wenn der Antrag binnen drei Monaten nach dem Tod des Beamten gestellt wird, mit dem auf den Sterbetag folgenden Monatsersten an. In allen übrigen Fällen gebührt der Versorgungsgenuss von dem der Einbringung des Antrages folgenden Monatsersten an; wird der Antrag an einem Monatsersten gestellt, so gebührt der Versorgungsgenuss von diesem Tag an.
+(1a) Abs. 1 ist auch dann anzuwenden, wenn die Ehe mindestens zehn Jahre gedauert und der verstorbene Beamte auf Grund einer gesetzlichen Unterhaltsverpflichtung seinem früheren Ehegatten
+- 1. zumindest für die Dauer des letzten Jahres vor seinem Tod oder,
+- 2. falls der Tod des Beamten früher als vor Ablauf eines Jahres nach Rechtskraft der Nichtigerklärung, Aufhebung oder Scheidung der Ehe eingetreten ist, durchgehend vom Zeitpunkt des Eintrittes der Rechtskraft bis zu seinem Tod
+nachweislich regelmäßig Unterhaltszahlungen geleistet hat.
+(2) Der Versorgungsgenuss gebührt dem früheren Ehegatten nur auf Antrag. Er fällt, wenn der Antrag binnen sechs Monaten nach dem Tod des Beamten gestellt wird, mit dem auf den Sterbetag folgenden Monatsersten an. In allen übrigen Fällen gebührt der Versorgungsgenuss von dem der Einbringung des Antrages folgenden Monatsersten an; wird der Antrag an einem Monatsersten gestellt, so gebührt der Versorgungsgenuss von diesem Tag an.
 (3) Hat der frühere Ehegatte gegen den verstorbenen Beamten nur einen befristeten Anspruch auf Unterhaltsleistungen gehabt, so besteht der Versorgungsanspruch längstens bis zum Ablauf der Frist.
-(4) Der Versorgungsbezug - ausgenommen die Ergänzungszulage - darf die Unterhaltsleistung nicht übersteigen, auf die der frühere Ehegatte gegen den verstorbenen Beamten an dessen Sterbetag Anspruch gehabt hat. Dies gilt jedoch nicht, wenn
+(4) Der Versorgungsbezug - ausgenommen die Ergänzungszulage - darf
+- 1. die Unterhaltsleistung, auf die der frühere Ehegatte im Fall des Abs. 1 gegen den verstorbenen Beamten an dessen Sterbetag Anspruch gehabt hat, oder
+- 2. die durchschnittlichen monatlichen Unterhaltszahlungen, die der verstorbene Beamte im Fall des Abs. 1a regelmäßig längstens in den letzten drei Jahren vor seinem Tod geleistet hat,
+nicht übersteigen.
+(4a) Abs. 4 gilt jedoch nicht, wenn
 - 1. das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 des Ehegesetzes enthält,
 - 2. die Ehe mindestens 15 Jahre gedauert und
-- 3. der frühere Ehegatte im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteils das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
+- 3. der frühere Ehegatte im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteils das 40. Lebensjahr vollendet hat. Diese Voraussetzung entfällt, wenn
   - a) der frühere Ehegatte seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteils erwerbsunfähig ist oder
   - b) aus der geschiedenen Ehe ein Kind hervorgegangen oder durch diese Ehe ein Kind legitimiert worden ist oder die Ehegatten gemeinsam ein Wahlkind angenommen haben und das Kind am Sterbetag des Beamten dem Haushalt des früheren Ehegatten angehört und Anspruch auf Waisenversorgungsgenuss hat; das Erfordernis der Haushaltszugehörigkeit entfällt bei nachgeborenen Kindern.
-(5) Der Versorgungsgenuss des überlebenden Ehegatten und der Versorgungsgenuss des früheren Ehegatten dürfen zusammen 120 vH des Ruhegenusses nicht übersteigen, auf den der verstorbene Beamte Anspruch gehabt hätte. Der Versorgungsgenuss des früheren Ehegatten ist erforderlichenfalls entsprechend zu kürzen. Versorgungsgenüsse mehrerer früherer Ehegatten sind im gleichen Verhältnis zu kürzen. Ist kein anspruchsberechtigter überlebender Ehegatte vorhanden, dann ist der Versorgungsgenuss des früheren Ehegatten so zu bemessen, als ob es nach dem Beamten einen anspruchsberechtigten überlebenden Ehegatten gäbe.
+(5) Versorgungsgenüsse mehrerer früherer Ehegatten dürfen zusammen 60% des Ruhegenusses, auf den der verstorbene Beamte Anspruch gehabt hätte, nicht übersteigen. Die Versorgungsgenüsse sind gegebenenfalls im gleichen Verhältnis zu kürzen.
 (6) Eine Erhöhung der Unterhaltsleistungen im letzten Jahr vor dem Sterbetag des Beamten ist nur beachtlich, wenn sie entweder in einem rechtskräftigen Urteil ausgesprochen oder schriftlich vereinbart worden ist und wenn sie ihren Grund in einer Steigerung der Leistungsfähigkeit des Beamten oder in einer Steigerung der Bedürfnisse des früheren Ehegatten gehabt hat.
 (7) Unterhaltsleistungen, die die Erben des verstorbenen Beamten auf Grund gesetzlicher Verpflichtungen dem früheren Ehegatten erbringen, sind auf den Versorgungsbezug des früheren Ehegatten anzurechnen.
 (8) Erlischt der Anspruch des überlebenden Ehegatten oder eines früheren Ehegatten auf Versorgungsgenuss, so ändert sich dadurch der Versorgungsbezug eines allenfalls noch verbleibenden früheren Ehegatten nicht.
@@ -547,39 +555,15 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 (3) Die in § 617 Abs. 9 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2004 im Dienststand befinden, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40048631","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 38","id":"NOR40067081","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Abschnitt V**
-**Todesfallbeitrag, Bestattungskostenbeitrag, Pflegekostenbeitrag**
-**Anspruch auf Todesfallbeitrag**
-§ 38. (1) Stirbt ein Beamter des Dienststandes, so haben nacheinander Anspruch auf Todesfallbeitrag:
-- a) der überlebende Ehegatte, der am Sterbetag des Beamten mit diesem in häuslicher Gemeinschaft gelebt hat, es sei denn, dass die Gatten nur wegen der Erziehung der Kinder, aus Gesundheitsrücksichten, aus wirtschaftlichen oder ähnlichen nicht in ihren persönlichen Beziehungen gelegenen Gründen abgesondert gelebt haben,
-- b) das Kind, das am Sterbetag des Beamten dessen Haushalt angehört hat. Ist kein anspruchsberechtigtes Kind vorhanden, so ist das Enkelkind anspruchsberechtigt, das am Sterbetag des Beamten dessen Haushalt angehört hat.
-- c) (Anm.: aufgehoben durch BGBl. I Nr. 130/2003)
-Der Tod im Monat des Wirksamwerdens der Ruhestandsversetzung ist dem Tod im Dienststand gleichzuhalten.
-(2) Mehreren nebeneinander anspruchsberechtigten Kindern (Enkelkindern) gebührt der Todesfallbeitrag zur ungeteilten Hand.
-(3) Nach einem mehr als drei Jahre abgängigen Beamten besteht unabhängig vom Zeitpunkt des Todes des Beamten kein Anspruch auf Todesfallbeitrag. Es gebührt jedoch statt des Todesfallbeitrages ein Beitrag zur Deckung der Kosten, die durch den Tod des Beamten entstanden sind. Dieser Beitrag darf das Ausmaß des Todesfallbeitrages nicht übersteigen.
-(4) Die Bestimmungen des § 13 Abs. 5 sind sinngemäß anzuwenden.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR40020633","since":"2001-01-01"} -->
-
-**Ausmaß des Todesfallbeitrages**
-§ 39. Der Todesfallbeitrag beträgt 150% des jeweiligen Gehaltes der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung nach § 118 Abs. 5 des Gehaltsgesetzes 1956, BGBl. Nr. 54.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR40020635","since":"2001-01-01"} -->
-
-**Bestattungskostenbeitrag**
-§ 40. (1) Besteht kein Anspruch auf Todesfallbeitrag, so gebührt der Person, die die Kosten der Bestattung des verstorbenen Beamten des Dienststandes ganz oder teilweise aus eigenen Mitteln getragen hat, auf ihren Antrag ein Ersatz dieser Kosten.
-(2) Der Bestattungskostenbeitrag oder mehrere Bestattungskostenbeiträge zusammen dürfen die Höhe des in Betracht kommenden Todesfallbeitrages nicht übersteigen.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40020636","since":"2001-01-01"} -->
-
-**Pflegekostenbeitrag**
-§ 41. (1) Ist ein Anspruch auf Todesfallbeitrag nicht gegeben und erreicht ein allfällig gebührender Bestattungskostenbeitrag nicht die Höhe des Todesfallbeitrages, so kann aus berücksichtigungswürdigen Gründen der Person, die den verstorbenen Beamten des Dienststandes vor seinem Tod unentgeltlich gepflegt oder die Kosten der Pflege ganz oder teilweise aus eigenen Mitteln getragen hat, auf Antrag ein Pflegekostenbeitrag gewährt werden.
-(2) Die Bestattungskostenbeiträge und die Pflegekostenbeiträge zusammen dürfen die Höhe des in Betracht kommenden Todesfallbeitrages nicht übersteigen.
+**Besonderer Sterbekostenbeitrag**
+§ 38. (1) Die Österreichischen Bundesbahnen können auf Antrag den Hinterbliebenen eines verstorbenen Beamten einen besonderen Sterbekostenbeitrag gewähren, wenn
+- 1. die von den Hinterbliebenen getragenen Bestattungskosten im Nachlass des Beamten keine volle Deckung finden oder
+- 2. Hinterbliebene aufgrund des Todes des Beamten in eine wirtschaftliche Notlage geraten sind.
+Mehreren Hinterbliebenen gebührt der besondere Sterbekostenbeitrag zur ungeteilten Hand.
+(2) Der besondere Sterbekostenbeitrag darf 150% des Gehaltes der Dienstklasse V, Gehaltsstufe 2, eines Beamten der Allgemeinen Verwaltung (§ 118 Abs. 5 des Gehaltsgesetzes 1956, BGBl. Nr. 54) nicht übersteigen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40020638","since":"2000-10-01"} -->
@@ -979,7 +963,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40067092","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 60","id":"NOR40080722","since":"2005-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
