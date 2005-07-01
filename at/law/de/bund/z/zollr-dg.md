@@ -56,26 +56,27 @@ Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40064716","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Begriffsbestimmungen
-§ 4. (1) Die im Artikel 4 ZK enthaltenen Begriffsbestimmungen gelten auch in den nicht unmittelbar den Zollkodex betreffenden Bestimmungen des Zollrechts.
+**Begriffsbestimmungen**
+§4. (1) Die im Artikel4 ZK enthaltenen Begriffsbestimmungen gelten auch in den nicht unmittelbar den Zollkodex betreffenden Bestimmungen des Zollrechts.
 (2) Im übrigen bedeutet im Zollrecht
-- 1. "Abfertigung" die Gesamtheit der Amtshandlungen bei der Überführung von Waren in ein Zollverfahren oder bei der Erfüllung der Förmlichkeiten für die Wiederausfuhr von Waren im normalen Verfahren nach den Artikeln 62 bis 75 ZK oder in einem nach Artikel 76 Abs. 1 Buchstabe a oder b ZK vereinfachten Verfahren;
-- 2. "Bemessungsgrundlage" alle für die Ermittlung eines Einfuhr- oder Ausfuhrabgabenbetrages erforderlichen Grundlagen, wie Menge, Beschaffenheit, Zollsatz, Ursprung oder Zollwert;
-- 3. "Besitz" jegliche Form der Innehabung einer Ware;
-- 4. "Binnengrenze" die Bundesgrenze gegen über Mitgliedstaaten, im Fall der im § 3 Abs. 1 genannten Ortsgemeinden jedoch die Grenze des Gebietes dieser Ortsgemeinden gegenüber dem Anwendungsgebiet;
-- 5. "Bürgschaft" eine Garantie im Sinn des § 880a ABGB;
-- 6. "Drittstaat" einen Staat, der nicht Mitgliedstaat ist;
-- 7. "Mitgliedstaat" einen Staat, der der Europäischen Union angehört;
-- 8. "normaler Wohnsitz" oder "gewöhnlicher Wohnsitz" jenen Wohnsitz (§ 26 der Bundesabgabenordnung) einer natürlichen Person, an dem diese wegen persönlicher und beruflicher Bindungen oder - im Falle einer Person ohne berufliche Bindungen - wegen persönlicher Bindungen, die enge Beziehungen zwischen der Person und dem Wohnort erkennen lassen, gewöhnlich, das heißt während mindestens 185 Tagen im Kalenderjahr, wohnt. Jedoch gilt als gewöhnlicher Wohnsitz einer Person, deren berufliche Bindungen an einem anderen Ort als dem ihrer persönlichen Bindungen liegen und die daher veranlaßt ist, sich abwechselnd an verschiedenen Orten innerhalb und außerhalb des Zollgebiets der Gemeinschaft aufzuhalten, der Ort ihrer persönlichen Bindungen, sofern sie regelmäßig dorthin zurückkehrt. Die letztere Voraussetzung entfällt, wenn sich die Person im Zollgebiet der Gemeinschaft zur Ausführung eines Auftrags von bestimmter Dauer aufhält. Der Universitäts- und Schulbesuch hat keine Verlegung des gewöhnlichen Wohnsitzes zur Folge;
-- 9. "Voraussetzungen" je nach dem Zusammenhang auch eine Bedingung oder eine Auflage;
-- 10. "Ware" jede bewegliche körperliche Sache, einschließlich des elektrischen Stroms;
-- 11. "Zollgrenze" die Bundesgrenze gegenüber Drittstaaten;
-- 12. "Zollorgane" die Organe der Zollverwaltung, soweit sie in Vollziehung des Zollrechts oder in Ausübung der Dienstaufsicht oder Fachaufsicht bei der Vollziehung des Zollrechts tätig werden;
-- 13. "Zollstelle" ein Zollamt sowie die ihm zugeordneten Organisationseinheiten;
-- 14. „Zollzuwiderhandlung“ jedes Handeln entgegen dem von der Zollverwaltung nach § 2 zu vollziehenden Zollrecht, den Verbrauchsteuervorschriften und dem Ausfuhrerstattungsrecht sowie jedes Unterlassen eines zollrechtlich oder verbrauchsteuerrechtlich gebotenen Handelns und der Versuch einer solchen Handlung oder Unterlassung.
-- 15. „Betrugsbekämpfung“ alle Maßnahmen zur Verhinderung, Aufdeckung und Verfolgung von Zollzuwiderhandlungen. Zur Betrugsbekämpfung der Zollverwaltung gehören auch Maßnahmen zur Verhinderung und Aufdeckung von Verstößen gegen die sonst von den Zollbehörden zu vollziehenden Rechtsvorschriften. Zuständigkeiten anderer Behörden zur Strafverfolgung bleiben unberührt.
-- 16. „Vorbereitung“ die Beförderung von richtig erklärten, nicht verbotenen Waren in einem Zoll- oder Verbrauchsteuerverfahren unter Zoll- oder Steueraussetzung oder unter zollamtlicher Überwachung nach Artikel 82 ZK, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass ein Verhalten gesetzt wird, das darauf abzielt und geeignet ist, die betroffenen Waren dem Verfahren zu entziehen.
-- 17. „Neapel II-Übereinkommen“ den Rechtsakt des Rates vom 18. Dezember 1997 über die Ausarbeitung eines Übereinkommens aufgrund von Artikel K.3 des Vertrags über die Europäische Union über gegenseitige Amtshilfe und Zusammenarbeit der Zollverwaltungen, Abl. EG Nr. C 24 vom 23. 1. 1998, S. 01.
+- 1. “Abfertigung” die Gesamtheit der Amtshandlungen, die erforderlich sind, um Waren am Amtsplatz oder an einem zugelassenen Warenort (Z 18) einem Zollverfahren oder einer sonstigen zollrechtlichen Bestimmung zuzuführen, einschließlich der Prüfung summarischer Anmeldungen und der in vorübergehender Verwahrung befindlichen Waren;
+- 2. “Bemessungsgrundlage” alle für die Ermittlung eines Einfuhr- oder Ausfuhrabgabenbetrages erforderlichen Grundlagen, wie Menge, Beschaffenheit, Zollsatz, Ursprung oder Zollwert;
+- 3. “Besitz” jegliche Form der Innehabung einer Ware;
+- 4. “Binnengrenze” die Bundesgrenze gegen über Mitgliedstaaten, im Fall der im §3 Abs.1 genannten Ortsgemeinden jedoch die Grenze des Gebietes dieser Ortsgemeinden gegenüber dem Anwendungsgebiet;
+- 5. “Bürgschaft” eine Garantie im Sinn des §880a ABGB;
+- 6. “Drittstaat” einen Staat, der nicht Mitgliedstaat ist;
+- 7. “Mitgliedstaat” einen Staat, der der Europäischen Union angehört;
+- 8. “normaler Wohnsitz” oder “gewöhnlicher Wohnsitz” jenen Wohnsitz (§26 der Bundesabgabenordnung) einer natürlichen Person, an dem diese wegen persönlicher und beruflicher Bindungen oder - im Falle einer Person ohne berufliche Bindungen - wegen persönlicher Bindungen, die enge Beziehungen zwischen der Person und dem Wohnort erkennen lassen, gewöhnlich, das heißt während mindestens 185 Tagen im Kalenderjahr, wohnt. Jedoch gilt als gewöhnlicher Wohnsitz einer Person, deren berufliche Bindungen an einem anderen Ort als dem ihrer persönlichen Bindungen liegen und die daher veranlaßt ist, sich abwechselnd an verschiedenen Orten innerhalb und außerhalb des Zollgebiets der Gemeinschaft aufzuhalten, der Ort ihrer persönlichen Bindungen, sofern sie regelmäßig dorthin zurückkehrt. Die letztere Voraussetzung entfällt, wenn sich die Person im Zollgebiet der Gemeinschaft zur Ausführung eines Auftrags von bestimmter Dauer aufhält. Der Universitäts- und Schulbesuch hat keine Verlegung des gewöhnlichen Wohnsitzes zur Folge;
+- 9. “Voraussetzungen” je nach dem Zusammenhang auch eine Bedingung oder eine Auflage;
+- 10. “Ware” jede bewegliche körperliche Sache, einschließlich des elektrischen Stroms;
+- 11. “Zollgrenze” die Bundesgrenze gegenüber Drittstaaten;
+- 12. “Zollorgane” die Organe der Zollverwaltung, soweit sie in Vollziehung des Zollrechts oder in Ausübung der Dienstaufsicht oder Fachaufsicht bei der Vollziehung des Zollrechts tätig werden;
+- 13. “Zollstelle” ein Zollamt sowie die ihm zugeordneten Organisationseinheiten;
+- 14. “Zollzuwiderhandlung” jedes Handeln entgegen dem von der Zollverwaltung nach §2 zu vollziehenden Zollrecht, den Verbrauchsteuervorschriften und dem Ausfuhrerstattungsrecht sowie jedes Unterlassen eines zollrechtlich oder verbrauchsteuerrechtlich gebotenen Handelns und der Versuch einer solchen Handlung oder Unterlassung.
+- 15. “Betrugsbekämpfung” alle Maßnahmen zur Verhinderung, Aufdeckung und Verfolgung von Zollzuwiderhandlungen. Zur Betrugsbekämpfung der Zollverwaltung gehören auch Maßnahmen zur Verhinderung und Aufdeckung von Verstößen gegen die sonst von den Zollbehörden zu vollziehenden Rechtsvorschriften. Zuständigkeiten anderer Behörden zur Strafverfolgung bleiben unberührt.
+- 16. “Vorbereitung” die Beförderung von richtig erklärten, nicht verbotenen Waren in einem Zoll- oder Verbrauchsteuerverfahren unter Zoll- oder Steueraussetzung oder unter zollamtlicher Überwachung nach Artikel82 ZK, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass ein Verhalten gesetzt wird, das darauf abzielt und geeignet ist, die betroffenen Waren dem Verfahren zu entziehen.
+- 17. “Neapel II-Übereinkommen” den Rechtsakt des Rates vom 18.Dezember 1997 über die Ausarbeitung eines Übereinkommens aufgrund von Artikel K.3 des Vertrags über die Europäische Union über gegenseitige Amtshilfe und Zusammenarbeit der Zollverwaltungen, Abl. EG Nr.C 24 vom 23. 1. 1998,S. 01.
+- 18. “Zugelassener Warenort” jede nicht zum Amtsplatz einer Zollstelle gehörige, von den Zollbehörden zugelassene Örtlichkeit, an der Waren gestellt, einem Zollverfahren oder einer sonstigen zollrechtlichen Bestimmung zugeführt werden können.
 (3) Den Zollorganen sind Organe ausländischer Zollverwaltungen gleichgestellt, wenn sie im Rahmen gemeinschaftlicher Austausch- oder Ausbildungsprogramme Dienststellen der österreichischen Zollverwaltung zugeteilt sind. Eine solche Zuteilung ist nur zulässig, wenn gewährleistet ist, daß das ausländische Zollorgan in der Lage ist, alle Rechte und Pflichten eines österreichischen Zollorganes wahrzunehmen.
 
 ## § 5
@@ -156,13 +157,13 @@ wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40064720","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Öffnungszeiten
+**Öffnungszeiten**
 § 10. (1) Waren können vorbehaltlich der Abs. 2 bis 4 auf den Amtsplätzen der Zollstellen nur während der Öffnungszeiten der Zollstellen gestellt und abgefertigt werden. Die Öffnungszeiten sind von den Zollämtern zu bestimmen und durch Anschlag am Amtsplatz kundzumachen. Dabei sind bei an der Zollgrenze gelegenen Zollstellen die Öffnungszeiten der gegenüberliegenden Zollstellen des Drittstaates, bei Zollstellen für den Eisenbahn-, Post-, Schiffs- oder Luftverkehr die Bedürfnisse dieser Verkehre zu berücksichtigen; außerdem können unterschiedliche Öffnungszeiten für verschiedene Arten des Verfahrens vorgesehen werden.
 (2) Außerhalb der Öffnungszeiten ist auf den Amtsplätzen nur die Abfertigung von Waren zulässig, die
 - 1. im Reiseverkehr mitgeführt werden und zu nichtkommerziellen Zwecken bestimmt sind oder
 - 2. von öffentlichen Verkehrsunternehmen befördert werden und in ein Versandverfahren übergeführt werden sollen.
-(3) In anderen Fällen können die Zollstellen auf Antrag, der während der Öffnungszeiten nach Abs. 1 einzubringen ist, außerhalb der Öffnungszeiten Waren einer vorgesehenen zollrechtlichen Bestimmung zuführen, wenn dies vom dafür erforderlichen Personalaufwand her vertretbar ist.
-(4) Die Gestellung und Anmeldung von Waren durch andere Form der Willensäußerung (Artikel 233 ZK-DVO) ist auch außerhalb der Öffnungszeiten zulässig.
+(3) Die Gestellung und Anmeldung von Waren durch andere Form der Willensäußerung (Artikel 233 ZK-DVO) ist auch außerhalb der Öffnungszeiten zulässig.
+(4) Der Bundesminister für Finanzen kann zur Erleichterung des Warenverkehrs weitere Fälle durch Verordnung festlegen, in denen die Gestellung und Abfertigung von Waren außerhalb der Öffnungszeiten der Zollstellen erfolgen kann.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40064724","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
@@ -1018,9 +1019,9 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 
 Kommissionsgebühren
 § 99. (1) Den Kommissionsgebühren (§ 98 Abs. 1 Z 1 Buchstabe a) unterliegt
-- 1. die zollamtliche Prüfung (Art. 4 Nr. 14 ZK) von Anmeldungen oder Waren, wenn sie auf Antrag außerhalb der Öffnungszeiten der Zollstelle (§ 10) oder außerhalb des Amtsplatzes (§ 11) vorgenommen wird;
+- 1. die Abfertigung von Waren am Amtsplatz, wenn sie auf Antrag außerhalb der Öffnungszeiten der Zollstelle (§ 10) vorgenommen wird;
 - 2. die ständige Überwachung einer Betriebsstätte nach § 28 Z 3;
-- 3. die Überwachung einer Vernichtung oder Zerstörung im Sinn des Art. 182 ZK.
+- 3. die Abfertigung von Waren an einem zugelassenen Warenort, wenn diese über gesonderten Antrag, und nicht im Rahmen eines zugelassenen Informatikverfahrens durchgeführt wird.
 (2) Von den Kommissionsgebühren sind Amtshandlungen im Sinn des § 10 Abs. 2 und Amtshandlungen im Rahmen eines zugelassenen Nebenweges ausgenommen.
 (3) Der Bundesminister für Finanzen kann zur Erleichterung des Warenverkehrs noch weitere außerhalb der Öffnungszeiten durchzuführende Amtshandlungen von der Kostenpflicht ausnehmen.
 (4) Schuldner der Kommissionsgebühren ist, wer die Amtshandlung beantragt hat. Liegt kein solcher Antrag vor, so ist Kostenpflichtiger, wer die Waren im Zeitpunkt des Beginnes der kostenpflichtigen Amtshandlung in Gewahrsam hatte, in den Fällen der ständigen Überwachung nach § 28 Nr. 3 der Begünstigte.
@@ -1028,8 +1029,8 @@ Kommissionsgebühren
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40064737","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Kostenschuldner
-§ 100. Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
+**Kostenschuldner**
+§ 100. Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40064739","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
