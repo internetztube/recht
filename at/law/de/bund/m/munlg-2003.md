@@ -182,15 +182,15 @@ hat Anspruch auf angemessene Entschädigung.
 (3) Die Entschädigung ist in Geld zu leisten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40039957","since":"2003-03-12"} -->
+<!-- {"label":"§ 12","id":"NOR40065382","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
 
-Verfahren
+**Verfahren**
 § 12. (1) Die Entschädigung ist dem Grunde und der Höhe nach gerichtlich festzustellen, sofern sie nicht in einer Vereinbarung zwischen dem Anspruchswerber und dem Bund bestimmt wird.
 (2) Der Anspruchswerber und der Bund dürfen innerhalb eines Jahres nach
 - 1. dem In-Kraft-Treten einer Verordnung nach § 6 über den Gefährdungsbereich oder
 - 2. der Rechtskraft eines Bescheides nach § 8 betreffend Anordnungen zur Gefahrenabwehr
-den Antrag auf Feststellung der Entschädigung beim zuständigen Bezirksgericht einbringen. Sofern sich jedoch die Höhe des vermögensrechtlichen Nachteiles ohne Verschulden des Anspruchswerbers von vornherein nicht oder nicht vollständig bestimmen lässt, darf ein Antrag auf Feststellung der Entschädigung in Zeitabständen von jeweils mindestens einem halben Jahr nach einer Sachentscheidung eines Gerichtes erster Instanz in dieser Angelegenheit für den erst innerhalb dieses Zeitraumes bestimmbar gewordenen Nachteil beim zuständigen Bezirksgericht eingebracht werden.
-(3) Auf das gerichtliche Entschädigungsverfahren sind § 24, § 25 Abs. 1 bis 3 und 5, § 28, § 29 Abs. 1 und 3, § 30, § 31 und § 44 des Eisenbahnenteignungsgesetzes (EisenbEntG 1954), BGBl. Nr. 71/1954, anzuwenden.
+den Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbringen. Sofern sich jedoch die Höhe des vermögensrechtlichen Nachteiles ohne Verschulden des Anspruchswerbers von vornherein nicht oder nicht vollständig bestimmen lässt, darf ein Antrag auf Feststellung der Entschädigung in Zeitabständen von jeweils mindestens einem halben Jahr nach einer Sachentscheidung eines Gerichtes erster Instanz in dieser Angelegenheit für den erst innerhalb dieses Zeitraumes bestimmbar gewordenen Nachteil beim zuständigen Gericht eingebracht werden.
+(3) Auf das gerichtliche Entschädigungsverfahren sind § 18 Abs. 2, § 24, § 25 Abs. 1, § 29 Abs. 1 und 3, § 30, § 31 sowie § 44 des Eisenbahn-Enteignungsentschädigungsgesetzes (EisbEG), BGBl. Nr. 71/1954, anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40039958","since":"2003-03-12"} -->
