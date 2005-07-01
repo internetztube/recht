@@ -2363,11 +2363,11 @@ Alle Umstände, welche auf die Unbefangenheit des Zeugen und die Glaubwürdigkei
 (2) Die Ladung hat nebst der Benennung der Parteien und einer kurzen Bezeichnung des Gegenstandes der Vernehmung die Aufforderung zu enthalten, zur Ablegung eines Zeugnisses bei der gleichzeitig nach Ort und Zeit bestimmten Tagsatzung zu erscheinen. In der Ladungsurkunde sind die gesetzlichen Bestimmungen über die Zeugengebüren sowie die gesetzlichen Folgen des Ausbleibens bekannt zu geben.
 
 ## § 330
-<!-- {"label":"§ 330","id":"NOR12020466","since":"1898-01-01"} -->
+<!-- {"label":"§ 330","id":"NOR40060668","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-§. 330.
+**§. 330.**
 (1) Die Ladung einer in activer Dienstleistung stehenden Person der bewaffneten Macht erfolgt mittels eines an das vorgesetzte Commando des Zeugen oder an das nächste Militärstationscommando gerichteten Ersuchens.
-(2) Ladungen an selbständige Commandanten der Gendarmerie, der Militärpolizeiwache und der Sicherheitswache sind den Commandanten unmittelbar zuzustellen. Wegen der Zustellung der Ladung an andere Mitglieder dieser Körper ist sich an deren Vorgesetzte zu wenden.
+(2) Ladungen an selbständige Commandanten der Militärpolizeiwache und der Bundespolizei sind den Commandanten unmittelbar zuzustellen. Wegen der Zustellung der Ladung an andere Mitglieder dieser Körper ist sich an deren Vorgesetzte zu wenden.
 
 ## § 331
 <!-- {"label":"§ 331","id":"NOR12039805","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->

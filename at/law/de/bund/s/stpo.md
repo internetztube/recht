@@ -620,11 +620,11 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (4) Soweit eine Partei durch einen Verteidiger oder eine andere Person vertreten wird, ist diesem Verteidiger oder Vertreter zuzustellen. Die Vorladung und das Abwesenheitsurteil sind in jedem Fall auch an den Beschuldigten selbst zu richten.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12039098","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 80","id":"NOR40060446","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 § 80. (1) Auf das Verfahren bei Zustellungen sind das Zustellgesetz, BGBl. Nr. 200/1982, sowie dem Sinne nach die §§ 87, 89, 91 und 100 der Zivilprozeßordnung anzuwenden.
 (2) § 8, § 9 Abs. 2 erster Satz und Abs. 3 und § 10 des Zustellgesetzes sind außer dem Fall des § 191 nur auf Privatankläger und Privatbeteiligte, ihre Vertreter und auf die im § 444 Abs. 1 genannten Personen anzuwenden.
-(3) Organe der Bundespolizeibehörden und der Bundesgendarmerie dürfen für Zwecke der Zustellung nur in besonders gelagerten Fällen in Anspruch genommen werden, in denen ein solches Vorgehen im Interesse der Strafrechtspflege dringend geboten ist.
+(3) Organe der Bundespolizeibehörden und der Bundespolizei dürfen für Zwecke der Zustellung nur in besonders gelagerten Fällen in Anspruch genommen werden, in denen ein solches Vorgehen im Interesse der Strafrechtspflege dringend geboten ist.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12030380","since":"1975-12-31"} -->
@@ -1503,9 +1503,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 § 160. Erscheint der Zeuge, verweigert er aber ohne gesetzlichen Grund, ein Zeugnis abzulegen oder den Zeugeneid zu leisten, so kann ihn der Untersuchungsrichter durch Verhängung einer Beugestrafe bis zu 1 000 Euro und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu anhalten, ohne daß deshalb die Fortsetzung oder Beendigung der Voruntersuchung aufgehalten werden muß. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung der Aussage des Zeugen oder zu dessen persönlichen Umständen außer Verhältnis stehen.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12030463","since":"1975-12-31"} -->
+<!-- {"label":"§ 161","id":"NOR40060447","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-§ 161. Die Mitglieder der Gendarmerie und Sicherheitswache sind, wenn sie als Zeugen zu vernehmen sind, immer wie Personen aus dem Zivilstande zu behandeln. Die Vorladungen an sie sind jedoch nur den selbständigen Kommandanten unmittelbar, den übrigen Mitgliedern dieser Körper aber immer durch ihre Vorgesetzten zuzustellen; diesen obliegt es, das Erscheinen des Vorgeladenen vor dem Gericht anzuordnen.
+§ 161. Die Mitglieder der Bundespolizei sind, wenn sie als Zeugen zu vernehmen sind, immer wie Personen aus dem Zivilstande zu behandeln. Die Vorladungen an sie sind jedoch nur den selbständigen Kommandanten unmittelbar, den übrigen Mitgliedern dieser Körper aber immer durch ihre Vorgesetzten zuzustellen; diesen obliegt es, das Erscheinen des Vorgeladenen vor dem Gericht anzuordnen.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12036864","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->

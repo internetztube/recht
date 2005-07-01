@@ -1499,7 +1499,7 @@ Veröffentlichung der Register
 § 123. Die Infrastrukturregister und Fahrbetriebsmittelregister sind von den Eisenbahninfrastrukturunternehmen und Eisenbahnverkehrsunternehmen im Internet zu veröffentlichen und im Jahresabstand zu aktualisieren. Dem Bundesminister für Verkehr, Innovation und Technologie sind unentgeltlich zwei Ausfertigungen dieser Register sowie deren jährliche Aktualisierung vorzulegen. Eine Ausfertigung dieser Register sowie der jährlichen Aktualisierung hat der Bundesminister für Verkehr, Innovation und Technologie dem im § 111 genannten Gremium zu übermitteln.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40051788","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 124","id":"NOR40061679","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 9. Teil
 Schlussbestimmungen
@@ -1512,7 +1512,7 @@ Strafen, Verwalterbestellung
 (5) Eine Verwaltungsübertretung liegt nicht vor:
 - 1. wenn durch die Tat Sachschaden an Sicherungseinrichtungen oder Verkehrszeichen an schienengleichen Bahnübergängen entstanden ist, sofern die nächste Bahndienststelle oder die nächste Polizei- oder Gendarmeriedienststelle hievon ohne unnötigen Aufschub und unter Bekanntgabe der Identität der Beteiligten verständigt wurde;
 - 2. wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-(6) Die Bundespolizeidirektion und die Organe der Bundesgendarmerie haben an der Vollziehung der §§ 39 Abs. 1, 42, 43 Abs. 1 und 7, 44 sowie der auf Grund des § 49 durch Verordnung erlassenen Vorschriften und des Art. IX Abs. 1 Z 5 EGVG mitzuwirken durch
+(6) Die Bundespolizeidirektion und die Organe der Bundespolizei haben an der Vollziehung der §§ 39 Abs. 1, 42, 43 Abs. 1 und 7, 44 sowie der auf Grund des § 49 durch Verordnung erlassenen Vorschriften und des Art. IX Abs. 1 Z 5 EGVG mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen;
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 45 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
 - 3. die Ahndung von Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 36 Euro (§ 50 VStG).

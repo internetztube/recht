@@ -787,10 +787,10 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (6) Die Landeshauptmänner haben unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jeweils für das folgende Kalenderjahr Richtlinien für die Überwachung der Einhaltung der nach den Bestimmungen dieses Bundesgesetzes und seiner Verordnungen verhängten Beschränkungen und Verbote für bestimmte Stoffe, Zubereitungen und Fertigwaren zu erlassen (Revisions- und Probenplan) und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mitzuteilen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40055418","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
+<!-- {"label":"§ 62","id":"NOR40060588","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 § 62. (1) Die Geschäfts- oder Betriebsinhaber sowie ihre hiezu Bevollmächtigten sind verpflichtet, den gemäß §§ 58 und 60 zur Überwachung befugten Organen und Sachverständigen auf schriftliche oder mündliche Anfrage Auskünfte zu erteilen und Einsicht in alle Aufzeichnungen und Unterlagen zu gewähren, aus denen sich Anhaltspunkte für die Einhaltung oder Nichteinhaltung der Vorschriften dieses Bundesgesetzes, der darauf beruhenden Verordnungen sowie der Verordnungen der Europäischen Union, die in § 71 angeführt sind, ergeben können. Sie haben die Überwachungsmaßnahmen gemäß §§ 58 bis 61 zu dulden, die erforderliche Unterstützung zu leisten und alle zur Überwachung erforderlichen Auskünfte zu erteilen.
-(2) Weigert sich der Geschäfts- oder Betriebsinhaber oder sein Bevollmächtigter, die nach diesem Bundesgesetz vorgesehenen Überwachungsmaßnahmen zu dulden, so können diese erzwungen werden. Dabei haben die Bundesgendarmerie und die Bundespolizeibehörden den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+(2) Weigert sich der Geschäfts- oder Betriebsinhaber oder sein Bevollmächtigter, die nach diesem Bundesgesetz vorgesehenen Überwachungsmaßnahmen zu dulden, so können diese erzwungen werden. Dabei haben die Bundespolizei und die Bundespolizeibehörden den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12141730","since":"1997-03-01"} -->

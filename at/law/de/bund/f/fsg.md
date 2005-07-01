@@ -242,7 +242,7 @@ S 1 ff.
 - 3. die theoretische Fahrprüfung darf frühestens mit Vollendung des 17. Lebensjahres, die praktische Fahrprüfung frühestens vier Monate vor Vollendung des 18. Lebensjahres abgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40063550","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40063409","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **Verkehrszuverlässigkeit**
 § 7. (1) Als verkehrszuverlässig gilt eine Person, wenn nicht auf Grund erwiesener bestimmter Tatsachen (Abs. 3) und ihrer Wertung (Abs. 4) angenommen werden muss, dass sie wegen ihrer Sinnesart beim Lenken von Kraftfahrzeugen
@@ -418,7 +418,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (5) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung für die Ausstellung eines Führerscheines gemäß Abs. 3 festzusetzen, in welchem Berechtigungsumfang jene ausländischen Führerscheine umzuschreiben sind, die nicht der Richtlinie des Rates Nr. 91/439/EWG entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40063551","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 16","id":"NOR40071530","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Datenschutz und Örtliches Führerscheinregister**
 § 16. (1) Die Behörde ist ermächtigt, bei Verfahren und Amtshandlungen, die sie nach diesem Bundesgesetz zu führen hat, sowie zur Administration des Sachverständigenwesens, der zu leistenden Vergütungen für die Fahrprüfung und zur Erfassung der im Behördenbereich errichteten Fahrschulen (Betriebsbezeichnung, Standort) sachverständigen Ärzte und verkehrspsychologischen Untersuchungsstellen automationsunterstützte Datenverarbeitung einzusetzen. Hiebei darf sie die personenbezogenen Daten der Parteien, Sachverständigen, Fahrschulen, sachverständigen Ärzte und verkehrspsychologischen Untersuchungsstellen ermitteln und verarbeiten. Die Bundesrechenzentrum GmbH kann mit der Führung des automationsunterstützten Örtlichen Führerscheinregisters betraut werden. Personenbezogene Daten Dritter dürfen nur ermittelt und verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtheit der gespeicherten Daten nicht vorgesehen ist.
@@ -639,7 +639,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (6) Als Nachweis für die Lenkberechtigung muss der entsprechende nationale Führerschein vorliegen. Wenn dieser nicht auch in deutscher Sprache abgefasst ist und auch nicht dem Muster des Anhangs 9 zum Genfer Abkommen oder den Inhalten des Anhangs 1 oder 1a der Richtlinie 91/439/EWG, ABl. Nr. 237 vom 24. August 1991 in der Fassung 97/26/EWG, entspricht und auch nicht die Anforderungen des Anhangs 6 zum Wiener Übereinkommen erfüllt, muss der Führerschein zugleich mit einem internationalen Führerschein nach einer der in Abs. 5 angeführten Vereinbarungen oder mit einer von einem gemäß § 36 Abs. 2 Z 3 ermächtigten Verein oder einer ausländischen Vertretungsbehörde des Ausstellungsstaates verfassten Übersetzung vorgewiesen werden können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40033615","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40063413","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **5. Abschnitt**
 **Entziehung, Einschränkung und Erlöschen der Lenkberechtigung**
@@ -661,7 +661,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 - 7. die Kosten der Nachschulung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40030474","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40063414","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **Dauer der Entziehung**
 § 25. (1) Bei der Entziehung ist auch auszusprechen, für welchen Zeitraum die Lenkberechtigung entzogen wird. Dieser ist auf Grund der Ergebnisse des Ermittlungsverfahrens festzusetzen. Endet die Gültigkeit der Lenkberechtigung vor dem Ende der von der Behörde prognostizierten Entziehungsdauer, so hat die Behörde auch auszusprechen, für welche Zeit nach Ablauf der Gültigkeit der Lenkberechtigung keine neue Lenkberechtigung erteilt werden darf.
@@ -669,7 +669,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens drei Monaten festzusetzen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40030475","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40063415","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **Sonderfälle der Entziehung**
 § 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen. Wenn jedoch
@@ -727,7 +727,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen.
 (3) Betrifft das Verfahren gemäß Abs. 1 den Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung, der seinen Hauptwohnsitz nach Österreich verlegt hat, so hat die Behörde eine Entziehung auszusprechen und den Führerschein des Betroffenen einzuziehen und der Ausstellungsbehörde zurückzustellen. Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung und Ausfolgung eines österreichischen Führerscheines gemäß § 15 Abs. 3 zu stellen, oder, falls die Entziehungsdauer mehr als 18 Monate war, auf Erteilung einer österreichischen Lenkberechtigung.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40063418","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40063568","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **6. Abschnitt**
 **Andere Dokumente**
@@ -797,7 +797,7 @@ Das Lenken eines Motorfahrrades, vierrädrigen Leichtkraftfahrzeuges oder Invali
 (3) Einer Person ohne Hauptwohnsitz im Bundesgebiet, die keinen nationalen Führerschein (§ 23 Abs. 6) vorweisen kann und für das Abhandenkommen des Dokumentes einen zureichenden Grund, wie etwa Verlust oder Diebstahl, glaubhaft macht, ist auf Antrag, wenn keine Bedenken bestehen, ein internationaler Führerschein gemäß Abs. 1 auszustellen. Dieser berechtigt zum Lenken eines Kraftfahrzeuges in Verbindung mit der Bestätigung der Anzeige gemäß § 14 Abs. 3 auf die Dauer von sechs Wochen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40030485","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 34","id":"NOR40063552","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **7. Abschnitt**
 **Sachverständige und Behörden**
@@ -818,13 +818,13 @@ zu bestellen. Die Sachverständigen sind auf die Dauer von höchstens fünf Jahr
 - 7. die Kosten einer verkehrspsychologischen Untersuchung gemäß § 8 oder § 28.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40029625","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 35","id":"NOR40060597","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Behörden und Organe**
 § 35. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern darin nichts anderes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese zuständig. Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder Bundespolizeibehörde entscheiden die unabhängigen Verwaltungssenate in den Ländern.
 (2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörden, die Bundespolizeibehörden und den Landeshauptmann haben mitzuwirken:
-- 1. die Organe der Bundesgendarmerie,
-- 2. die Organe der Bundessicherheitswachekorps,
+- 1. die Organe der Bundespolizei,
+- 2. die Organe der Bundessicherheitswachekorps (Anm.: richtig: Bundespolizei),
 - 3. die Organe der Gemeindewachen und,
 - 4. sonstige Straßenaufsichtsorgane.
 (3) Die in Abs. 2 genannten Organe haben
@@ -856,7 +856,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (4) Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder die Aufgaben nicht vorschriftsmäßig durchgeführt werden oder es zur Wahrung öffentlicher Interessen notwendig ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40063420","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 37","id":"NOR40063554","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **8. Abschnitt**
 **Strafbestimmungen**
@@ -905,7 +905,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (5) Das Lenken von Kraftfahrzeugen, für die der Besitz einer Lenkberechtigung vorgeschrieben ist, vor der Wiederausfolgung des vorläufig abgenommenen Führerscheines oder das Lenken von Motorfahrrädern, Invalidenkraftfahrzeugen oder vierrädrigen Leichtkraftfahrzeugen vor der Wiederausfolgung des vorläufig abgenommenen Mopedausweises ist unzulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40033837","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40063553","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
 
 **9. Abschnitt**
 **Übergangs- und Schlußbestimmungen**

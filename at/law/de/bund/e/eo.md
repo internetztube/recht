@@ -263,12 +263,12 @@ Vollzugsort
 § 25d. Das Vollstreckungsorgan hat über die Durchführung des Vollzugs oder die entgegenstehenden Hindernisse und spätestens vier Monate nach Erhalt des Vollzugsauftrags dem Gericht und dem betreibenden Gläubiger über den Stand des Verfahrens zu berichten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12038991","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 26","id":"NOR40060593","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-§. 26.
+**§. 26.**
 (1) Die Vollstreckungsorgane sind befugt, soweit es der Zweck der Exekution erfordert, die Wohnung des Verpflichteten, dessen Behältnisse, und wenn nötig, mit entsprechender Schonung der Person, selbst die vom Verpflichteten getragene Kleidung zu durchsuchen. Verschlossene Haus-, Wohnungs- und Zimmertüren sowie verschlossene Behältnisse dürfen sie ungeachtet geringfügiger Beschädigungen zum Zweck der Exekution öffnen lassen; Haus- und Wohnungstüren durch Auswechseln des Schlosses jedoch nur dann, wenn der Schlüssel zum neuen Schloß jederzeit behoben werden kann. Wenn jedoch weder der Verpflichtete noch eine zu seiner Familie gehörende oder von ihm zur Obsorge bestellte volljährige Person anwesend ist, sind den vorerwähnten Exekutionshandlungen zwei vertrauenswürdige, volljährige Personen als Zeugen beizuziehen.
 (2) Die Vollstreckungsorgane können zur Beseitigung eines ihnen entgegengestellten Widerstands die den Sicherheitsbehörden zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes unmittelbar um Unterstützung ersuchen. Wegen Erwirkung militärischer Hilfe haben sie sich an den Vorsteher des Executionsgerichtes zu wenden.
-(3) Bei Executionen gegen activ dienende Personen der bewaffneten Macht oder der Gendarmerie ist, wenn nicht Gefahr am Verzuge ist, behufs Beseitigung eines Widerstandes die Unterstützung des militärischen Vorgesetzten des Verpflichteten anzusuchen.
+(3) Bei Executionen gegen activ dienende Personen der bewaffneten Macht oder der Bundespolizei ist, wenn nicht Gefahr am Verzuge ist, behufs Beseitigung eines Widerstandes die Unterstützung des militärischen Vorgesetzten des Verpflichteten anzusuchen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40041556","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -296,10 +296,10 @@ Vollzugsort
 In das Eigenthum einer unter staatlicher Aufsicht stehenden, dem öffentlichen Verkehre dienenden Anstalt dürfen Executionsacte, welche geeignet wären, die Aufrechterhaltung des öffentlichen Verkehres zu stören, nur im Einvernehmen mit der Aufsichtsbehörde und unter den von dieser Behörde im Interesse des öffentlichen Verkehrs für nothwendig befundenen Einschränkungen vorgenommen werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12020951","since":"1898-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40060594","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-§. 29.
-Gegen eine in Ausübung des Dienstes befindliche Person der bewaffneten Macht oder der Gendarmerie darf mit dem Executionsvollzuge erst begonnen werden, nachdem dem vorgesetzten Commando dieser Personen von der Bewilligung der Execution Anzeige gemacht wurde.
+**§. 29.**
+Gegen eine in Ausübung des Dienstes befindliche Person der bewaffneten Macht oder der Bundespolizei darf mit dem Executionsvollzuge erst begonnen werden, nachdem dem vorgesetzten Commando dieser Personen von der Bewilligung der Execution Anzeige gemacht wurde.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40041557","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -4013,12 +4013,12 @@ Sicherung des dringenden Wohnbedürfnisses eines Ehegatten
 (3) Diese Bestimmungen gelten in gleicher Weise für den Drittschuldner oder den Inhaber der Sachen, wenn das gerichtliche Verbot gemäß §. 379 Abs. 3 Z 3 erlassen wurde.
 
 ## § 386
-<!-- {"label":"§ 386","id":"NOR12021339","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 386","id":"NOR40060595","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **§. 386.**
 (1) Zum Zwecke der Sicherung der Person des Gegners der gefährdeten Partei darf nur die Verhaftung und Anhaltung stattfinden. Die Verhaftung darf nur angeordnet werden, wenn der Gegner der gefährdeten Partei flüchtig oder der Flucht verdächtig und zugleich die Besorgnis begründet ist, dass durch seine Flucht die Verwirklichung des Rechtes der gefährdeten Partei vereitelt würde.
 (2) In Bezug auf die Zulässigkeit der Anhaltung in Haft und die Vollziehung dieser Haft gelten die Vorschriften der §§. 360 bis 366 mit der Abweichung:
-- 1. dass gegen eine in activer Dienstleistung begriffene Person der bewaffneten Macht oder der Gendarmerie als einstweilige Vorkehrung weder Haft angeordnet, noch vollzogen werden darf,
+- 1. dass gegen eine in activer Dienstleistung begriffene Person der bewaffneten Macht oder der Bundespolizei als einstweilige Vorkehrung weder Haft angeordnet, noch vollzogen werden darf,
 - 2. dass die Haft wegen Fluchtverdachts auf Ansuchen des Verhafteten, sofern der Zweck der einstweiligen Verfügung hiedurch nicht vereitelt oder gefährdet wird, durch Anhaltung des Verhafteten in seiner Wohnung oder an einem anderen nicht öffentlichen Orte vollzogen werden kann.
 (3) Die Kosten einer solchen, nicht im öffentlichen Haftlocale zu vollziehenden Haft und insbesondere die mit der entsprechenden Überwachung des Verhafteten verbundenen Kosten hat dieser selbst zu tragen. Die Bestimmungen des §. 366 finden auf diese Kosten in der Art Anwendung, dass bei nicht rechtzeitigem Vorauserlag der Kosten der Verhaftete in das öffentliche Haftlocal zu bringen ist.
 

@@ -591,10 +591,10 @@ Alle Klagen, für welche nicht ein besonderer Gerichtsstand bei einem anderen Ge
 Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewöhnlichen Aufenthalt haben, wird der allgemeine Gerichtsstand durch den Ort ihres jeweiligen Aufenthalts im Inland begründet. Mangels eines solchen oder bei Unbekanntheit des inländischen Aufenthaltsortes können diese Personen wegen aller während ihres Aufenthaltes im Inlande begründeten oder hier zu erfüllenden Verbindlichkeiten bei dem Gerichte des letzten Wohnsitzes oder Aufenthaltes belangt werden, den sie im Inlande gehabt haben.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12020847","since":"1898-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40060602","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 §. 68.
-(1) Für die in activer Dienstleistung stehenden Personen des Heeres, der Kriegsmarine und der Landwehr, einschließlich aller bei der Militärverwaltung in activer Dienstleistung stehenden Militärpersonen, sowie endlich für die in activer Dienstleistung stehenden Personen der Gendarmerie gilt in Ansehung des Gerichtsstandes der Ort der Garnison als Wohnsitz.
+(1) Für die in activer Dienstleistung stehenden Personen des Heeres, der Kriegsmarine und der Landwehr, einschließlich aller bei der Militärverwaltung in activer Dienstleistung stehenden Militärpersonen, sowie endlich für die in activer Dienstleistung stehenden Personen der Bundespolizei gilt in Ansehung des Gerichtsstandes der Ort der Garnison als Wohnsitz.
 (2) Der hiedurch begründete Gerichtsstand dauert im Falle eines Wechsels der Garnison bis zum Eintreffen in eine neue Garnison fort.
 (3) Als Wohnsitz der Militärpersonen, welche sich nicht im Inlande befinden, gilt bei Ausmittlung des Gerichtsstandes der letzte inländische Garnisonsort des Militärkörpers, dem sie angehören, oder der letzte inländische Garnisonsort dieser Militärpersonen.
 

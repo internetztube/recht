@@ -562,13 +562,13 @@ bis 7 267 € zu bestrafen.
 (4) Als vorläufige Sicherheit gemäß § 37a VStG kann bei Verdacht einer Übertretung nach Abs. 3 ein Betrag bis zu 7 267 € festgesetzt werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40030092","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
+<!-- {"label":"§ 48","id":"NOR40060603","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Mitwirkung
-§ 48. (1) An der Vollziehung der §§ 46 Z 1 lit. c und 47 Abs. 2 und 3 dieses Bundesgesetzes, hiezu ergangener Verordnungen und unmittelbar anwendbarer Rechtsakte der Europäischen Union haben die Organe der Bundessicherheitswache und der Bundesgendarmerie sowie die Grenzorgane und die Zollorgane bei der Wahrnehmung der ihnen sonst obliegenden Aufgaben mitzuwirken durch
+§ 48. (1) An der Vollziehung der §§ 46 Z 1 lit. c und 47 Abs. 2 und 3 dieses Bundesgesetzes, hiezu ergangener Verordnungen und unmittelbar anwendbarer Rechtsakte der Europäischen Union haben die Organe der Bundespolizei sowie die Grenzorgane und die Zollorgane bei der Wahrnehmung der ihnen sonst obliegenden Aufgaben mitzuwirken durch
 - a) Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen und
 - b) Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
-(2) Die Organe der Bundessicherheitswache und der Bundesgendarmerie haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+(2) Die Organe der Bundespolizei haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40000946","since":"2000-01-01"} -->

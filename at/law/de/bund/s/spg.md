@@ -44,29 +44,27 @@ language_status: "official"
 (3) Der Bürgermeister ist Fundbehörde nach den Bestimmungen dieses Bundesgesetzes. Inwieweit Organe der Gemeinde sonst als Sicherheitsbehörden einzuschreiten haben, bestimmen andere Bundesgesetze.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40032739","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40060680","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Besorgung des Exekutivdienstes
+**Besorgung des Exekutivdienstes**
 § 5. (1) Die Organe des öffentlichen Sicherheitsdienstes versehen für die Sicherheitsbehörden den Exekutivdienst.
 (2) Organe des öffentlichen Sicherheitsdienstes sind Angehörige
-- 1. der Bundesgendarmerie,
-- 2. der Bundessicherheitswachekorps,
-- 3. der Kriminalbeamtenkorps,
-- 4. der Gemeindewachkörper sowie
-- 5. des rechtskundigen Dienstes bei Sicherheitsbehörden, wenn diese Organe zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind.
+- 1. des Wachkörpers Bundespolizei,
+- 2. der Gemeindewachkörper und
+- 3. des rechtskundigen Dienstes bei Sicherheitsbehörden, wenn diese Organe zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind.
 (3) Der sicherheitspolizeiliche Exekutivdienst besteht aus dem Streifen- und Überwachungsdienst, der Ausübung der ersten allgemeinen Hilfeleistungspflicht und der Gefahrenabwehr mit den Befugnissen nach dem 3. Teil sowie aus dem Ermittlungs- und dem Erkennungsdienst.
 (4) Der Streifendienst ist im Rahmen der Sprengel der Bundespolizeidirektionen und Bezirksverwaltungsbehörden sowie sprengelübergreifend innerhalb des Landes zu besorgen. Für den Funkstreifendienst sind die notwendigen Einsatzzentralen zu unterhalten, die rund um die Uhr über das öffentliche Fernsprechnetz zum Ortstarif für Notrufe erreichbar sind.
 (5) Die Sicherheitsexekutive besteht aus den Sicherheitsbehörden und den diesen beigegebenen oder unterstellten Wachkörpern.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12065558","since":"1996-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5a","id":"NOR40060681","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Überwachungsgebühren
-§ 5a. (1) Für besondere Überwachungsdienste durch Organe des öffentlichen Sicherheitsdienstes, die auf Grund der Verwaltungsvorschriften für Vorhaben mit Bescheid angeordnet oder bewilligt werden, sind Überwachungsgebühren einzuheben, wenn es sich um die Überwachung von Vorhaben handelt, die - wenn auch nur mittelbar - Erwerbsinteressen dienen, oder um Vorhaben, für die die Zuseher oder Besucher ein Entgelt zu entrichten haben oder die nicht jedermann zur Teilnahme offenstehen.
+**Überwachungsgebühren**
+§ 5a. (1) Für besondere Überwachungsdienste durch Organe des öffentlichen Sicherheitsdienstes, die auf Grund der Verwaltungsvorschriften für Vorhaben mit Bescheid angeordnet oder bewilligt werden, sind Überwachungsgebühren einzuheben, wenn es sich um die Überwachung von Vorhaben handelt, die wenn auch nur mittelbar Erwerbsinteressen dienen, oder um Vorhaben, für die die Zuseher oder Besucher ein Entgelt zu entrichten haben oder die nicht jedermann zur Teilnahme offenstehen.
 (2) Die Bestimmungen des Abs. 1 finden auf Vorhaben der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der politischen Parteien und der ausländischen in Österreich akkreditierten Vertretungsbehörden keine Anwendung. Dies gilt auch für Überwachungen, die dem vorbeugenden Schutz nach § 22 Abs. 1 Z 2 und 3 dienen.
 (3) Die Festsetzung der Gebührensätze erfolgt nach Maßgabe der durchschnittlichen Aufwendungen; hiebei ist auf das öffentliche Interesse an Vorhaben im Hinblick auf die Gesundheitsvorsorge Bedacht zu nehmen. Die Festsetzung erfolgt
-- 1. für den Bund (§ 5 Abs. 2 Z 1 bis 3 und 5) durch Verordnung des Bundesministers für Inneres und
-- 2. für die Länder und Gemeinden (§ 5 Abs. 2 Z 4 und 5) durch Verordnung der Landesregierung.
+- 1. für den Bund (§ 5 Abs. 2 Z 1 und 3) durch Verordnung des Bundesministers für Inneres und
+- 2. für die Länder und Gemeinden (§ 5 Abs. 2 Z 2 und 3) durch Verordnung der Landesregierung.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR12065559","since":"1996-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -85,77 +83,72 @@ Besorgung des Exekutivdienstes
 (3) Der Bundesminister für Inneres kann im Einvernehmen mit dem Hauptausschuß des Nationalrates mit Verordnung für Zwecke einer wirksameren Bekämpfung krimineller Verbindungen oder, wenn wegen der hiezu gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt eine besondere Ausbildung erforderlich ist, zur Beendigung gefährlicher Angriffe aus Organen gemäß Abs. 2 Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Dies gilt nicht für Sondereinheiten, die am 1. Juli 1997 bereits bestanden haben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12063309","since":"1993-05-01"} -->
+<!-- {"label":"§ 7","id":"NOR40060682","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Sicherheitsdirektionen
+**Sicherheitsdirektionen**
 § 7. (1) Für jedes Bundesland besteht eine Sicherheitsdirektion mit dem Sitz in der Landeshauptstadt.
-(2) An der Spitze einer Sicherheitsdirektion steht der Sicherheitsdirektor. Bei Besorgung der Sicherheitsverwaltung sind ihm das Landesgendarmeriekommando und dessen hiefür bestimmten inneren Gliederungen unmittelbar unterstellt.
+(2) An der Spitze einer Sicherheitsdirektion steht der Sicherheitsdirektor. Bei Besorgung der Sicherheitsverwaltung sind ihm das Landespolizeikommando und dessen hiefür bestimmten inneren Gliederungen unmittelbar unterstellt.
 (3) Den Sicherheitsdirektor hat der Bundesminister für Inneres im Einvernehmen mit dem Landeshauptmann zu bestellen.
 (4) Dem Sicherheitsdirektor ist zur Besorgung der ihm übertragenen Aufgaben das erforderliche Personal beigegeben. Den Exekutivdienst versehen der Sicherheitsdirektor sowie die ihm beigegebenen, zugeteilten oder unmittelbar unterstellten Organe des öffentlichen Sicherheitsdienstes.
+(4a) Die Angelegenheiten des inneren Dienstes der Sicherheitsdirektionen werden von diesen selbst besorgt. Darüber hinaus obliegt ihnen die Besorgung der personellen und dienstrechtlichen Angelegenheiten der in ihrem örtlichen Zuständigkeitsbereich eingerichteten Bundespolizeidirektionen. Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für Inneres derartige Angelegenheiten den Bundespolizeidirektionen mit Verordnung zur selbständigen Besorgung übertragen.
 (5) In Wien ist die Bundespolizeidirektion zugleich Sicherheitsdirektion, der Polizeipräsident auch Sicherheitsdirektor.
 (6) Der Bundesminister für Inneres hat jede staatspolitisch wichtige oder für die öffentliche Sicherheit im gesamten Lande maßgebliche Weisung, die er einem Sicherheitsdirektor erteilt, dem Landeshauptmann mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12063310","since":"1993-05-01"} -->
+<!-- {"label":"§ 8","id":"NOR40060683","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Bundespolizeidirektionen
-§ 8. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidirektor, an der Spitze der Bundespolizeidirektion Wien der Polizeipräsident. Den Exekutivdienst versehen der Polizeidirektor (Polizeipräsident) und die ihm beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes.
-(2) In Angelegenheiten des Sachaufwandes, in Personalangelegenheiten sowie in den übrigen die Organisation und Führung einer Bundespolizeidirektion betreffenden Angelegenheiten untersteht der Polizeidirektor (Polizeipräsident) unmittelbar dem Bundesminister für Inneres.
+**Bundespolizeidirektionen**
+§ 8. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidirektor, an der Spitze der Bundespolizeidirektion Wien der Polizeipräsident. Die Bezirks- oder Stadtpolizeikommanden und deren Polizeiinspektionen sind den Bundespolizeidirektionen außer Wien bei der Besorgung der Sicherheitsverwaltung unterstellt. Den Exekutivdienst versehen der Polizeidirektor (Polizeipräsident) und die ihm beigegebenen, zugeteilten oder unmittelbar unterstellten Organe des öffentlichen Sicherheitsdienstes.
+(2) Die Angelegenheiten des inneren Dienstes der Bundespolizeidirektionen werden mit Ausnahme der in § 7 Abs. 4a geregelten Angelegenheiten von diesen selbst besorgt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12067192","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40060684","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Bezirksverwaltungsbehörden
-§ 9. (1) Außerhalb des örtlichen Wirkungsbereiches der Bundespolizeidirektionen obliegt die Sicherheitsverwaltung den Bezirksverwaltungsbehörden. Die Bezirksgendarmeriekommanden und ihre nachgeordneten Dienststellen sind diesen bei Besorgung der Sicherheitsverwaltung unterstellt.
+**Bezirksverwaltungsbehörden**
+§ 9. (1) Außerhalb des örtlichen Wirkungsbereiches der Bundespolizeidirektionen obliegt die Sicherheitsverwaltung den Bezirksverwaltungsbehörden. Die Bezirks- oder Stadtpolizeikommanden und deren Polizeiinspektionen sind diesen bei der Besorgung der Sicherheitsverwaltung unterstellt.
 (2) Für die Bezirksverwaltungsbehörde versehen die ihnen unterstellten oder beigegebenen Organe des öffentlichen Sicherheitsdienstes den Exekutivdienst.
 (3) Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers der Bezirksverwaltungsbehörde mit deren Zustimmung unterstellt werden, um sicherheitspolizeilichen Exekutivdienst (§ 5 Abs. 3) zu versehen. Die Unterstellung erfolgt mit Verordnung des Sicherheitsdirektors und hat unter Bedachtnahme auf die Leistungsfähigkeit des Wachkörpers den Umfang der übertragenen Aufgaben (§§ 19 bis 27a) im einzelnen festzulegen. Die Unterstellung ist vom Sicherheitsdirektor auf Antrag der Bezirksverwaltungsbehörde einzuschränken oder aufzuheben, soweit der Gemeindewachkörper die ihm übertragenen Aufgaben nicht erfüllt.
-(4) Die Angehörigen des Gemeindewachkörpers versehen hiebei den Exekutivdienst, soweit er darin besteht, die erste allgemeine Hilfeleistungspflicht (§ 19) zu erfüllen, gefährlichen Angriffen durch Maßnahmen, die keinen Aufschub dulden, ein Ende zu setzen (§ 21 Abs. 2), hilflose Menschen und gewahrsamsfreie Sachen vorbeugend zu schützen (§ 22 Abs. 1 Z 1 und 4), wahrscheinlichen gefährlichen Angriffen bei Gewalt in Wohnungen vorzubeugen oder Streitfälle zu schlichten (§ 26) unmittelbar für die Bezirksverwaltungsbehörde. Dies gilt nicht, soweit bei der Erfüllung solcher Aufgaben das Gebiet der Gemeinde zu überschreiten oder aus anderem Grunde ein Zusammenwirken mit Angehörigen der Bundesgendarmerie geboten ist; in solchen Amtshandlungen oder im Rahmen der Erfüllung anderer mit Verordnung gemäß Abs. 3 zugewiesener Aufgaben unterstehen die Angehörigen der Gemeindewachkörper dem Bezirksgendarmeriekommando und haben es unverzüglich von der Amtshandlung in Kenntnis zu setzen.
+(4) Die Angehörigen des Gemeindewachkörpers versehen hiebei den Exekutivdienst, soweit er darin besteht, die erste allgemeine Hilfeleistungspflicht (§ 19) zu erfüllen, gefährlichen Angriffen durch Maßnahmen, die keinen Aufschub dulden, ein Ende zu setzen (§ 21 Abs. 2), hilflose Menschen und gewahrsamsfreie Sachen vorbeugend zu schützen (§ 22 Abs. 1 Z 1 und 4), wahrscheinlichen gefährlichen Angriffen bei Gewalt in Wohnungen vorzubeugen oder Streitfälle zu schlichten (§ 26) unmittelbar für die Bezirksverwaltungsbehörde. Dies gilt nicht, soweit bei der Erfüllung solcher Aufgaben das Gebiet der Gemeinde zu überschreiten oder aus anderem Grunde ein Zusammenwirken mit Angehörigen der Bundespolizei geboten ist; in solchen Amtshandlungen oder im Rahmen der Erfüllung anderer mit Verordnung gemäß Abs. 3 zugewiesener Aufgaben unterstehen die Angehörigen der Gemeindewachkörper dem Bezirks- oder Stadtpolizeikommando und haben es unverzüglich von der Amtshandlung in Kenntnis zu setzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12063312","since":"1993-05-01"} -->
+<!-- {"label":"§ 10","id":"NOR40060685","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-**Landesgendarmeriekommanden, Bezirksgendarmeriekommanden**
-§ 10. (1) In Angelegenheiten des Sachaufwandes, in Personalangelegenheiten sowie in den übrigen die Organisation und Führung betreffenden Angelegenheiten unterstehen die Landesgendarmeriekommanden unmittelbar dem Bundesminister für Inneres (Gendarmeriezentralkommando).
-(2) Die Angelegenheiten des inneren Dienstes der Landes- und Bezirksgendarmeriekommanden werden von diesen selbst besorgt. Ihnen obliegt die Organisation des Streifendienstes innerhalb des Landes oder des Bezirkes. Soweit sie für den inneren Dienst automationsunterstützt Daten verarbeiten, sind sie Auftraggeber (§ 3 Z 3 des Datenschutzgesetzes).
-
-## § 10a
-<!-- {"label":"§ 10a","id":"NOR40032740","since":"2002-10-01"} -->
-
-Sicherheitsakademie
-§ 10a. (1) Die Sicherheitsakademie ist die Ausbildungs- und Forschungseinrichtung für die Bundesbediensteten der Sicherheitsexekutive sowie für die sonstigen Bediensteten des Bundesministeriums für Inneres und des Bundesasylamtes. Sie wird als unselbständige Anstalt des Bundes errichtet und untersteht unmittelbar dem Bundesminister für Inneres.
-(2) Der Sicherheitsakademie obliegt die Durchführung der Grundausbildung und der Ausbildung von Lehr- und Führungskräften für die in Abs. 1 genannten Bediensteten. Die Durchführung sonstiger Fortbildungsmaßnahmen für diese Bediensteten ist der Sicherheitsakademie nur vorbehalten, wenn dies der Bundesminister für Inneres durch Verordnung festlegt. Nach Maßgabe der vorhandenen Mittel ist die Sicherheitsakademie auch berechtigt, Ausbildungsangebote für andere Menschen zu erstellen und anzubieten, sofern das Angebot im Zusammenhang mit der Erfüllung der Ausbildungsaufgaben der Sicherheitsakademie steht, sowie solche Ausbildungen gegen Kostenersatz durchzuführen.
-(3) Abgesehen von den in Abs. 2 angeführten Aufgaben obliegen der Sicherheitsakademie folgende Aufgaben:
-- 1. die Steuerung und Koordinierung anderer Ausbildungen der Sicherheitsexekutive, der sonstigen Bediensteten des Bundesministeriums für Inneres und des Bundesasylamtes;
-- 2. die Steuerung der Tätigkeit der Bildungszentren (Abs. 7);
-- 3. die Vorbereitung der Erlassung von Verordnungen nach Abs. 2 und 4;
-- 4. das Controlling der Ausbildungsmaßnahmen für die Bundesbediensteten der Sicherheitsexekutive sowie für die sonstigen Bediensteten des Bundesministeriums für Inneres und des Bundesasylamtes.
-(4) Nähere Bestimmungen über den Zugang zur Ausbildung, einschließlich der Objektivierung der Auswahl der Teilnehmer, und die Festsetzung des Kostenersatzes hat der Bundesminister für Inneres durch Verordnung zu regeln.
-(5) Als Forschungseinrichtung obliegt der Sicherheitsakademie die Erfüllung von Forschungsaufgaben, deren Fragestellung für die Aufgabenerfüllung der Sicherheitsexekutive Bedeutung zukommt, sowie die Erstellung von Gutachten in den der Sicherheitsakademie anvertrauten Lehr- und Forschungsgebieten.
-(6) Der Sicherheitsakademie obliegt in ihren Aufgabenbereichen die Wahrnehmung und Förderung der internationalen Zusammenarbeit, insbesondere der Kontakt und Informationsaustausch im Rahmen der Europäischen Polizeiakademie und der Mitteleuropäischen Polizeiakademie einschließlich der Wahrnehmung der Aufgaben des Zentralen Koordinationsbüros dieser Einrichtung, sowie die Zusammenarbeit mit Bildungseinrichtungen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechtes und der von diesen betriebenen Anstalten.
-(7) Der Bundesminister für Inneres kann für die Erfüllung der der Sicherheitsakademie übertragenen Aufgaben entsprechend dem Ausbildungsbedarf Bildungszentren in den Bundesländern einrichten und die zur Aufgabenerfüllung erforderlichen personellen und Sachmittel zur Verfügung stellen. Die Bildungszentren unterstehen in fachlicher Hinsicht dem Direktor der Sicherheitsakademie.
-
-## § 10b
-<!-- {"label":"§ 10b","id":"NOR40032741","since":"2002-10-01"} -->
-
-Organisation und Führung
-§ 10b. (1) Die Leitung der Sicherheitsakademie obliegt dem Direktor, der von einem Beirat beraten wird.
-(2) Der Direktor wird vom Bundesminister für Inneres nach Anhörung des Beirats für die Dauer von fünf Jahren bestellt. Die Bestimmungen des Ausschreibungsgesetzes 1989, BGBl. Nr. 85, sind anzuwenden.
-(3) Der Beirat besteht aus zehn Mitgliedern, die vom Bundesminister für Inneres nach den Grundsätzen einer Vertretung der maßgeblichen Zuständigkeiten und Interessen zu bestellen sind. Er hat die Aufgabe der Beratung des Bundesministers für Inneres und des Direktors in allen Angelegenheiten der Sicherheitsakademie und kann Vorschläge hinsichtlich der methodischen und inhaltlichen Gestaltung von Lehrgängen, der Einführung neuer Lehrgänge, der Abstimmung von Lehrgängen auf einen längeren Zeitraum sowie über Maßnahmen zur Sicherstellung einer einheitlichen Beurteilung bei Prüfungen erstatten. Nähere Bestimmungen über Zusammensetzung, Aufgaben und Geschäftsführung des Beirates hat der Bundesminister für Inneres durch Verordnung zu erlassen. Insbesondere ist der Beirat zu hören bei der:
-- 1. Bestellung, Wiederbestellung und Abberufung des Direktors;
-- 2. Gestaltung des Lehrangebots;
-- 3. Einführung neuer Lehrgänge;
-- 4. Bestimmung von Forschungsschwerpunkten;
-- 5. Erlassung von Verordnungen nach § 10a Abs. 3.
-(4) Der Bundesminister für Inneres hat der Sicherheitsakademie die zur Aufgabenerfüllung erforderlichen personellen und Sachmittel zur Verfügung zu stellen.
+**Polizeikommanden**
+§ 10. (1) Für jedes Bundesland ist ein Landespolizeikommando, dem Bezirks- und Stadtpolizeikommanden sowie deren Polizeiinspektionen untergeordnet sind, eingerichtet.
+(2) Die Angelegenheiten des inneren Dienstes, insbesondere
+- 1. die Festlegung und Errichtung von Dienststellen und Organisationseinheiten, ihre Systemisierung einschließlich die leistungsorientierte Steuerung des Exekutivdienstes,
+- 2. die Organisation und Führung des allgemeinen Streifen- und Überwachungsdienstes,
+- 3. auf der Grundlage behördlicher Aufträge oder sonstiger übertragener Aufgaben die Durchführung von Schwerpunkt- und Sondereinsätzen sowie sonstiger Überwachungsmaßnahmen,
+- 4. die Festlegung der Dienstzeit,
+- 5. die Mitwirkung an der Aus- und Fortbildung,
+- 6. die personellen und dienstrechtlichen Angelegenheiten und
+- 7. die Angelegenheiten des Budgets, der Logistik und Infrastruktur
+werden von den Landespolizeikommanden in unmittelbarer Unterstellung unter den Bundesminister für Inneres besorgt.“
+(3) In Wien obliegt die Besorgung der in Abs. 2 Z 6 und 7 angeführten Angelegenheiten dem Polizeipräsidenten (§ 7 Abs. 5).
+(4) Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für Inneres Angelegenheiten des inneren Dienstes mit Ausnahme der in Abs. 2 Z 1 genannten den Bezirks- und Stadtpolizeikommanden mit Verordnung zur selbständigen Besorgung oder zur gemeinsamen Besorgung mit dem jeweiligen Landespolizeikommando übertragen; darüber hinaus kann er dem Landespolizeikommando Wien Angelegenheiten des Abs. 2 Z 6 und 7 zur selbständigen Besorgung übertragen.
+(5) Die Besorgung der Angelegenheiten des inneren Dienstes hat nach Maßgabe der den Sicherheitsbehörden obliegenden Anordnungsbefugnis im Rahmen der Besorgung der Sicherheitsverwaltung zu erfolgen und darf dieser nicht entgegenstehen.
+(6) Soweit für den inneren Dienst automationsunterstützt Daten verwendet werden, ist das jeweilige Polizeikommando Auftraggeber (§ 4 Z 4 DSG 2000).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12063313","since":"1993-05-01"} -->
+<!-- {"label":"§ 11","id":"NOR40060686","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-**Delegieren von Angelegenheiten des Sachaufwandes oder von Personalangelegenheiten**
-§ 11. Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für Inneres Angelegenheiten des Sachaufwandes oder Personalangelegenheiten
-- 1. der Bundespolizei den Sicherheits- oder Bundespolizeidirektionen,
-- 2. der Bundesgendarmerie den Landes- oder Bezirksgendarmeriekommanden
-mit Verordnung zur selbständigen Besorgung übertragen.
+Sicherheitsakademie
+§ 11. (1) Die Sicherheitsakademie ist die Bildungs- und Forschungseinrichtung für die Bediensteten des Bundesministeriums für Inneres.
+(2) Der Sicherheitsakademie obliegt die Durchführung der Grundausbildung und der Ausbildung von Lehr- und Führungskräften für die in Abs. 1 genannten Bediensteten. Die Durchführung sonstiger Bildungsmaßnahmen für diese Bediensteten ist der Sicherheitsakademie nur vorbehalten, wenn dies der Bundesminister für Inneres durch Verordnung festlegt. Nach Maßgabe der vorhandenen Mittel ist die Sicherheitsakademie auch berechtigt, Bildungsangebote für Dritte zu erstellen und anzubieten, sofern das Angebot im Zusammenhang mit der Erfüllung der Aufgaben der Sicherheitsakademie steht, sowie solche Bildungsangebote gegen Kostenersatz durchzuführen.
+(3) Abgesehen von den in Abs. 2 angeführten Aufgaben obliegen der Sicherheitsakademie folgende Aufgaben:
+- 1. die Steuerung und Koordinierung anderer Bildungsangebote für die in Abs. 1 genannten Bediensteten,
+- 2. die Steuerung der Tätigkeit der Bildungszentren,
+- 3. die Vorbereitung der Erlassung von Verordnungen nach Abs. 2 und 4 sowie
+- 4. das Controlling der Bildungsmaßnahmen.
+(4) Nähere Bestimmungen über den Zugang zur Bildung einschließlich der Objektivierung der Auswahl der Teilnehmer und die Festsetzung des Kostenersatzes hat der Bundesminister für Inneres durch Verordnung zu regeln.
+(5) Der Sicherheitsakademie obliegt die Wahrnehmung, Koordination und Betreuung von Forschungsaufgaben, die für das Bundesministerium für Inneres bedeutsam sind. Weiters obliegt der Sicherheitsakademie in ihren Aufgabenbereichen die Wahrnehmung und Förderung der internationalen Zusammenarbeit, insbesondere der Kontakt und Informationsaustausch im Rahmen der Europäischen Polizeiakademie und der Mitteleuropäischen Polizeiakademie einschließlich der Wahrnehmung der Aufgaben des Zentralen Koordinationsbüros dieser Einrichtung, sowie die Zusammenarbeit mit Bildungseinrichtungen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechtes und der von diesen betriebenen Anstalten.
+(6) Die Leitung der Sicherheitsakademie obliegt dem Direktor, der von einem Beirat beraten wird. Der Direktor wird vom Bundesminister für Inneres nach Anhörung des Beirats bestellt. Die Bestimmungen des Ausschreibungsgesetzes 1989, BGBl. Nr. 85, sind anzuwenden.
+(7) Der Beirat besteht aus zehn Mitgliedern, die vom Bundesminister für Inneres nach den Grundsätzen einer Vertretung der maßgeblichen Zuständigkeiten und Interessen zu bestellen sind. Er hat die Aufgabe der Beratung des Bundesministers für Inneres und des Direktors in allen Angelegenheiten der Sicherheitsakademie und kann Vorschläge hinsichtlich der methodischen und inhaltlichen Gestaltung von Lehrgängen, der Einführung neuer Lehrgänge, der Abstimmung von Lehrgängen auf einen längeren Zeitraum sowie über Maßnahmen zur Sicherstellung einer einheitlichen Beurteilung bei Prüfungen erstatten. Nähere Bestimmungen über Zusammensetzung, Aufgaben und Geschäftsführung des Beirates hat der Bundesminister für Inneres durch Verordnung zu erlassen. Insbesondere ist der Beirat zu hören bei der:
+- 1. Bestellung des Direktors,
+- 2. Gestaltung des Lehrangebots,
+- 3. Einführung neuer Lehrgänge,
+- 4. Bestimmung von Forschungsschwerpunkten und
+- 5. Erlassung von Verordnungen nach Abs. 2 und 4.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12063314","since":"1993-05-01"} -->
@@ -166,19 +159,20 @@ mit Verordnung zur selbständigen Besorgung übertragen.
 (3) Die Geschäftseinteilung und die Geschäftsordnung der Sicherheits- und Bundespolizeidirektionen sind dem Bundesminister für Inneres mitzuteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12063315","since":"1993-05-01"} -->
+<!-- {"label":"§ 13","id":"NOR40060687","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-**Kanzleiordnung der Sicherheitsdirektionen, der Bundespolizeidirektionen und der Bundesgendarmerie**
-§ 13. Die formale Behandlung der von den Sicherheitsdirektionen, den Bundespolizeidirektionen und der Bundesgendarmerie zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen; hiebei ist auch zu bestimmen, in welchem Umfang diese formale Behandlung automationsunterstützt erfolgen darf. Für die Bundespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Bundespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
+**Kanzleiordnung**
+§ 13. (1) Die formale Behandlung der von den Sicherheitsdirektionen, den Bundespolizeidirektionen und den Polizeikommanden (§ 10) zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen. Für die Bundespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Bundespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
+(2) Der Bundesminister für Inneres, die Sicherheitsdirektionen, Bundespolizeidirektionen und Polizeikommanden sind ermächtigt, sich bei der Wahrnehmung gesetzlich übertragener Aufgaben für die Dokumentation von Amtshandlungen und die Verwaltung von Dienststücken der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen sie Daten über natürliche und juristische Personen sowie Sachen verwenden, auf die sich der zu protokollierende Vorgang bezieht, wie insbesondere Datum, Zeit und Ort, Fahrzeugdaten, Betreff und Aktenzeichen samt Bearbeitungs- und Ablagevermerken sowie Namen, Rolle des Betroffenen, Geschlecht, frühere Namen, Aliasdaten, Staatsangehörigkeit, Geburtsdatum, Geburtsort, Wohnanschrift und andere zur Erreichbarkeit des Menschen dienende Daten. Soweit es erforderlich ist, dürfen auch sensible Daten (§ 4 Z 2 DSG 2000) sowie Daten im Sinne des § 8 Abs. 4 DSG 2000 verwendet werden. Die Auswählbarkeit von Daten aus der Gesamtmenge der gespeicherten Daten nur nach dem Namen und nach sensiblen Daten darf nicht vorgesehen sein, vielmehr ist für die Auswahl ein auf den protokollierten Sachverhalt bezogenes weiteres Datum anzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40032742","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40060688","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Örtlicher Wirkungsbereich der Sicherheitsbehörden in Angelegenheiten der Sicherheitspolizei**
 § 14. (1) Den Sicherheitsbehörden obliegt die Ausübung der Sicherheitspolizei (§ 3) innerhalb ihres örtlichen Wirkungsbereiches. Behält sich der Bundesminister für Inneres oder der Sicherheitsdirektor eine von einer nachgeordneten Sicherheitsbehörde geführte Amtshandlung durch Weisung vor, so hat der Angewiesene dies aktenkundig zu machen und dem übergeordneten Organ unverzüglich eine Gleichschrift zu übermitteln. Die nachgeordnete Behörde darf in dieser Angelegenheit nur mehr auf Grund neuerlicher Weisung des Bundesministers für Inneres oder des Sicherheitsdirektors tätig werden.
 (2) Der Bundesminister für Inneres kann sich oder der Sicherheitsdirektion für das Gebiet eines Bundeslandes bestimmte Angelegenheiten, insbesondere im Bereich der Vorbeugung, vorbehalten. Vor Festlegung eines Aufgabenvorbehaltes für eine Sicherheitsdirektion ist der Landesregierung Gelegenheit zur Äußerung zu geben.
 (3) In Fällen, in denen keine örtlich zuständige Behörde die notwendigen Maßnahmen rechtzeitig setzen kann, dürfen die zu sicherheitspolizeilichem Exekutivdienst ermächtigten Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Bundespolizeidirektion oder Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
-(4) Die Angehörigen eines Gemeindewachkörpers, die der Bezirksverwaltungsbehörde unterstellt sind, um sicherheitspolizeilichen Exekutivdienst zu versehen, dürfen für diese im Rahmen der Übertragungsverordnung außerhalb des Gebietes der Gemeinde sicherheitspolizeiliche Amtshandlungen führen, sofern sonst die notwendigen Maßnahmen nicht rechtzeitig gesetzt werden können. Von solchen Amtshandlungen ist das Bezirksgendarmeriekommando unverzüglich in Kenntnis zu setzen.
+(4) Die Angehörigen eines Gemeindewachkörpers, die der Bezirksverwaltungsbehörde unterstellt sind, um sicherheitspolizeilichen Exekutivdienst zu versehen, dürfen für diese im Rahmen der Übertragungsverordnung außerhalb des Gebietes der Gemeinde sicherheitspolizeiliche Amtshandlungen führen, sofern sonst die notwendigen Maßnahmen nicht rechtzeitig gesetzt werden können. Von solchen Amtshandlungen ist das Bezirkspolizeikommando unverzüglich in Kenntnis zu setzen.
 (5) Der Bürgermeister ist Fundbehörde für alle verlorenen oder vergessenen Sachen, die in seinem örtlichen Wirkungsbereich aufgefunden werden.
 
 ## § 14a
@@ -1102,7 +1096,7 @@ Störung der öffentlichen Ordnung
 (2) Bei Vorliegen erschwerender Umstände kann anstelle einer Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die im Rauschzustand begangene Tat (begangenen Taten) androht.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40060703","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 83a","id":"NOR40060704","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Unbefugtes Tragen von Uniformen
 § 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 bis 3 und 5) an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
@@ -1248,7 +1242,7 @@ Sicherheitsbericht
 § 95. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40032783","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 96","id":"NOR40060710","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Übergangsbestimmungen
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.
@@ -1258,9 +1252,10 @@ Sicherheitsbericht
 - 2. eine Strafverfolgung oder Verurteilung des Betroffenen wegen eines Verbrechens infolge mangelnder Zurechnungsfähigkeit des Betroffenen unterblieben ist.
 (4) Die Durchführung der Grundausbildung von Bundesbediensteten der Sicherheitsexekutive sowie der sonstigen Bediensteten des Bundesministeriums für Inneres und des Bundesasylamtes darf auch nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 104/2002 nach Maßgabe des § 19 des Verwaltungsakademiegesetzes, BGBl. Nr. 122/1975, erfolgen.
 (5) § 42a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 gilt nicht, wenn der Finder die verlorene oder vergessene Sache vor In-Kraft-Treten dieses Bundesgesetzes entdeckt und an sich genommen hat.
+(6) Die bis 30. Juni 2005 in Verwendung stehenden Uniformsorten können noch bis längstens 31. Dezember 2007 verwendet werden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12065567","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 97","id":"NOR40060711","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Außerkrafttreten**
 § 97. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten – soweit sie noch in Kraft stehen – folgende Rechtsvorschriften außer Kraft:
@@ -1270,6 +1265,10 @@ Sicherheitsbericht
 - 4. der § 1 Abs. 2 und der § 3 des Gesetzes vom 27. November 1918, betreffend die Bundesgendarmerie, StGBl. Nr. 75, in der Fassung des Bundesgesetzes BGBl. Nr. 2/1936;
 - 5. die §§ 14, 16, 19 und 20 Abs. 3 des Behörden-Überleitungsgesetzes, StGBl Nr. 94/1945.
 (2) Mit dem Inkrafttreten der §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt das Überwachungsgebührengesetz, BGBl. Nr. 214/1964, außer Kraft.
+(3) Mit Ablauf des 30. Juni 2005 werden folgende Bestimmungen aufgehoben:
+- 1. das Gesetz vom 25. December 1894, betreffend die Gendarmerie der im Reichsrathe vertretenen Königreiche und Länder, RGBl. Nr. 1/1895, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 191/1999;
+- 2. das Gesetz vom 27. November 1918, betreffend die Gendarmerie des Deutschösterreichischen Staates, StGBl. Nr. 75/1918, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 191/1999;
+- 3. § 20 Behörden-Überleitungsgesetz, StGBl Nr. 94/1945, zuletzt geändert durch Bundesgesetz BGBl. I Nr. 64/2002.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12067224","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->

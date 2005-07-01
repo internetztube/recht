@@ -54,10 +54,10 @@ soweit wie möglich sicherstellt.
 (3) Der Zutritt zu militärischen Liegenschaften und Anlagen bedarf der vorherigen Herstellung des Einvernehmens mit der zuständigen militärischen Dienststelle.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40034579","since":"2002-08-14"} -->
+<!-- {"label":"§ 6","id":"NOR40060586","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
-§ 6. (1) Die Bundesgendarmerie und die Bundespolizeibehörden haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse (§ 5) im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+§ 6. (1) Die Bundespolizei und die Bundespolizeibehörden haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse (§ 5) im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (2) Ein Organ des öffentlichen Sicherheitsdienstes, dem der Verdacht eines Verstoßes nach § 3 Abs. 1 zur Kenntnis gelangt, hat unverzüglich die zuständige Behörde davon in Kenntnis zu setzen.
 
 ## § 7

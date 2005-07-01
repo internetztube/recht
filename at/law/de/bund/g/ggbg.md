@@ -517,13 +517,13 @@ Anerkennung ...................................... 72 Euro.
 Anerkennung ....................................... 72 Euro.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40030713","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40060598","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 **9. Abschnitt**
 **Behörden und Sachverständige, Strafbestimmungen, Schluß- und Übergangsbestimmungen**
 **Zuständige Behörden**
 § 25. (1) Für die auf Grund dieses Bundesgesetzes durchzuführenden Amtshandlungen und für die Durchführung der Verwaltungsstrafverfahren wegen Übertretungen im Sinne des § 27 sind, wenn in diesem Bundesgesetz nicht anderes bestimmt ist, die in den verkehrsträgerspezifischen generellen Vorschriften (§ 3 Z 9) bestimmten Behörden zuständig.
-(2) Bei Beförderungen gemäß § 1 Abs. 1 Z 1 hat an der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde und den Landeshauptmann die Bundesgendarmerie mitzuwirken. Die Bundesgendarmerie hat
+(2) Bei Beförderungen gemäß § 1 Abs. 1 Z 1 hat an der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde und den Landeshauptmann die Bundespolizei mitzuwirken. Die Bundespolizei hat
 - 1. die Einhaltung der Vorschriften dieses Bundesgesetzes, der auf Grund dieses Bundesgesetzes erlassenen Verordnungen und der anderen gemäß § 2 in Betracht kommenden Vorschriften zu überwachen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu treffen und
 - 3. in den in diesem Bundesgesetz ausdrücklich vorgesehenen Fällen einzuschreiten.
