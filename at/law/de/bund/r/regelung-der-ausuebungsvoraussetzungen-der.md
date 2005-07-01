@@ -25,45 +25,6 @@ language_status: "official"
 **Bilanzgruppenkoordinator**
 § 2. Wer eine Verrechnungsstelle für Transaktionen und Preisbildung für die Ausgleichsenergie betreibt, ist ein Bilanzgruppenkoordinator. Insoweit ein Bilanzgruppenkoordinator nach diesem Bundesgesetz als beliehenes Unternehmen handelt, hat es die ihm übertragenen Aufgaben unter Bedachtnahme auf das volkswirtschaftliche Interesse an einem funktionsfähigen Clearing und Settlement (§ 3 Abs. 1) zu besorgen.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40013079","since":"2000-12-02"} -->
-
-**Ausübungsvoraussetzungen**
-§ 3. (1) Der Betrieb einer Verrechnungsstelle für Transaktionen und Preisbildung für die Ausgleichsenergie bedarf einer Konzession des Bundesministers für Wirtschaft und Arbeit. Eine Konzession wird in der Regel nur für eine Regelzone erteilt. Aus Gründen der Zweckmäßigkeit und Kostenersparnis ist jedoch die Erteilung der Konzession für zwei Regelbereiche möglich.
-(2) Die Konzession ist schriftlich zu erteilen und kann mit den zur Sicherstellung der Aufgaben erforderlichen Bedingungen und Auflagen versehen werden.
-(3) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession folgende Unterlagen anzuschließen:
-- 1. Angaben über den Sitz und die Rechtsform;
-- 2. die Satzung oder den Gesellschaftsvertrag;
-- 3. den Geschäftsplan, aus dem der organisatorische Aufbau des Unternehmens und die internen Kontrollverfahren hervorgehen;
-weiters hat der Geschäftsplan eine Budgetvorschau für die ersten drei Geschäftsjahre zu enthalten;
-- 4. eine Beschreibung des zur Verfügung stehenden Verrechnungs- und Preisbildungssystems für die Ausgleichsenergie in technischer und organisatorischer Hinsicht;
-- 5. die Höhe des den Geschäftsführern im Inland unbeschränkt und ohne Belastung zur freien Verfügung stehenden Anfangskapitals;
-- 6. die Identität und die Höhe des Beteiligungsbetrages der Eigentümer, die eine qualifizierte Beteiligung am Unternehmen halten, sowie die Angabe der Konzernstruktur, sofern diese Eigentümer einem Konzern angehören;
-- 7. die Namen der vorgesehenen Geschäftsführer und deren Qualifikation zum Betrieb des Unternehmens.
-(4) Liegen für einen Regelbereich mehrere Anträge auf Konzessionserteilung vor, ist die Konzession dem Konzessionswerber zu erteilen, der den Konzessionsvoraussetzungen und dem volkswirtschaftlichen Interesse an einem funktionierenden Strommarkt bestmöglich entspricht.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40013080","since":"2000-12-02"} -->
-
-**Konzessionsvoraussetzungen**
-§ 4. (1) Eine Konzession gemäß § 3 darf nur erteilt werden, wenn
-- 1. der Konzessionswerber die im § 9 angeführten Aufgaben kostengünstig und sicher zu erfüllen vermag;
-- 2. für den Regelbereich, für den die Konzession beantragt wird, keine Konzession für eine Verrechnungsstelle vergeben wurde;
-- 3. die Personen, die eine qualifizierte Beteiligung am Unternehmen halten, den im Interesse einer soliden und umsichtigen Führung des Unternehmens zu stellenden Ansprüche genügen;
-- 4. durch enge Verbindungen des Unternehmens mit anderen natürlichen oder juristischen Personen die Aufsichtsbehörden an der ordnungsgemäßen Erfüllung ihrer Aufsichtspflicht nicht gehindert werden;
-- 5. Rechts- und Verwaltungsvorschriften eines Drittlandes, denen eine mit dem Unternehmen in enger Verbindung stehende natürliche oder juristische Person unterliegt, oder Schwierigkeiten bei der Anwendung dieser Vorschriften die Aufsichtsbehörden nicht an der ordnungsgemäßen Erfüllung ihrer Überwachungspflicht hindern;
-- 6. das Anfangskapital mindestens 30 Millionen Schilling beträgt und den Geschäftsführern unbeschränkt und ohne Belastung zur freien Verfügung steht und die materielle und personelle Ausstattung des Unternehmens die Leitung und Verwaltung der Verrechnungsstelle bestmöglich gewährleistet ist;
-- 7. bei keinem der Geschäftsführer ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 6 GewO 1994 vorliegt;
-- 8. gegen keinen Geschäftsführer eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung eingeleitet worden ist, bis zu der Rechtskraft der Entscheidung, die das Strafverfahren beendet;
-- 9. die Geschäftsführer auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb des Unternehmens erforderlichen Eigenschaften und Erfahrungen haben. Die fachliche Eignung eines Geschäftsführers setzt voraus, dass dieser in ausreichendem Maße theoretische und praktische Kenntnisse in der Abrechnung von Ausgleichsenergie sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung einer Verrechnungsstelle ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit auf dem Gebiet der Tarifierung oder des Rechnungswesens nachgewiesen wird;
-- 10. mindestens ein Geschäftsführer den Mittelpunkt seiner Lebensinteressen in Österreich hat;
-- 11. das Unternehmen mindestens zwei Geschäftsführer hat und in der Satzung die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb ausgeschlossen ist;
-- 12. kein Geschäftsführer einen anderen Hauptberuf außerhalb des Unternehmens ausübt, der geeignet ist, Interessenskonflikte hervorzurufen;
-- 13. der Sitz und die Hauptverwaltung im Inland liegen;
-- 14. wenn das zur Verfügung stehende Abwicklungssystem den Anforderungen eines zeitgemäßen Abrechnungssystems genügt;
-- 15. die Neutralität, Unabhängigkeit und die Datenvertraulichkeit gegenüber Marktteilnehmern gewährleistet ist.
-(2) Ein Bilanzgruppenkoordinator darf als Firma nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch dem Bundesminister für Wirtschaft und Arbeit als oberster Elektrizitätsbehörde und der Elektrizitäts-Control GmbH als Aufsichtsbehörde zuzustellen.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40013081","since":"2000-12-02"} -->
 
@@ -118,37 +79,6 @@ weiters hat der Geschäftsplan eine Budgetvorschau für die ersten drei Geschäf
 - 3. für die Errichtung von Zweigstellen in einem Drittland.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten § 3 bis § 5 sinngemäß.
 (3) Bewilligungen gemäß Abs. 1 Z 1 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch dem Bundesminister für Wirtschaft und Arbeit zuzustellen.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40013085","since":"2000-12-02"} -->
-
-**Aufgaben**
-§ 9. (1) Aufgaben der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie sind:
-- 1. Die Verwaltung der Bilanzgruppen in organisatorischer und abrechnungstechnischer Hinsicht;
-- 2. die Berechnung und Zuordnung der Ausgleichsenergie;
-- 3. der Abschluss von Verträgen
-  - a) mit Bilanzgruppenverantwortlichen, Regelzonenführern, Netzbetreibern und Stromlieferanten (Erzeugern und Händlern);
-  - b) mit Einrichtungen zum Zwecke des Datenaustausches zur Erstellung eines Indexes;
-  - c) mit Strombörsen über die Weitergabe von Daten;
-  - d) mit Lieferanten (Erzeugern und Stromhändlern) über die Weitergabe von Daten.
-(2) Die Verwaltung der Bilanzgruppe in organisatorischer und abrechnungstechnischer Hinsicht umfasst insbesondere
-- 1. die Vergabe von Identifikationsnummern der Bilanzgruppen;
-- 2. die Bereitstellung von Schnittstellen im Bereich Informationstechnologie;
-- 3. die Verwaltung der Fahrpläne zwischen Bilanzgruppen;
-- 4. die Übernahme der von den Netzbetreibern in vorgegebener Form übermittelten Messdaten, deren Auswertung und Weitergabe an die betroffenen Marktteilnehmer und anderen Bilanzgruppenverantwortlichen entsprechend den in den Verträgen enthaltenen Vorgaben;
-- 5. die Übernahme von Fahrplänen der Bilanzgruppenverantwortlichen und die Weitergabe an die betroffenen Marktteilnehmer (andere Bilanzgruppenverantwortliche) entsprechend den in den Verträgen enthaltenen Vorgaben;
-- 6. die Bonitätsprüfung der Bilanzgruppenverantwortlichen;
-- 7. die Mitarbeit bei der Ausarbeitung und Adaptierung von Regelungen im Bereich Kundenwechsel, Abwicklung und Abrechnung;
-- 8. die Abrechnung und organisatorische Maßnahmen bei Auflösung von Bilanzgruppen;
-- 9. die Aufteilung und Zuweisung der sich auf Grund der Verwendung von standardisierten Lastprofilen ergebenden Differenz auf die am Netz eines Netzbetreibers angeschlossenen Marktteilnehmer nach Vorliegen der Messwerte nach transparenten Kriterien;
-- 10. die Verrechnung der Gebühren gemäß § 12 an die Bilanzgruppenverantwortlichen.
-(3) Im Rahmen der Berechnung und Zuweisung der Ausgleichsenergie sind - sofern nicht besondere Regelungen im Rahmen von Verträgen gemäß § 70 Abs. 2 ElWOG bestehen - jedenfalls
-- 1. Angebote für Ausgleichsenergie einzuholen, zu übernehmen und eine Abrufreihenfolge als Vorgabe für Regelzonenführer zu erstellen;
-- 2. die Differenz von Fahrplänen zu Messdaten zu übernehmen und daraus Ausgleichsenergie zu errechnen;
-- 3. die Preise für Ausgleichsenergie entsprechend dem im § 10 beschriebenen Verfahren zu ermitteln und in geeigneter Form ständig zu veröffentlichen;
-- 4. die Entgelte für Ausgleichsenergie zu berechnen und den Bilanzgruppenverantwortlichen und Regelzonenführer mitzuteilen;
-- 5. besondere Maßnahmen zu ergreifen, wenn keine Angebote für Ausgleichsenergie vorliegen;
-- 6. die verwendeten standardisierten Lastprofile zu verzeichnen, zu archivieren und in geeigneter Form zu veröffentlichen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40013086","since":"2000-12-02"} -->
