@@ -1098,8 +1098,8 @@ Störung der öffentlichen Ordnung
 ## § 83a
 <!-- {"label":"§ 83a","id":"NOR40060704","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Unbefugtes Tragen von Uniformen
-§ 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 bis 3 und 5) an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+**Unbefugtes Tragen von Uniformen**
+§ 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 und 3) an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die Uniformen oder Uniformteile im Sinne des Abs. 1.
 
 ## § 84
