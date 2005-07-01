@@ -197,10 +197,10 @@ language_status: "official"
 § 19. Mit dem Tag der ordnungsgemäßen Anmeldung eines Musters erlangt der Anmelder das Prioritätsrecht.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40044456","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40059604","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 20. (1) Die auf Grund von zwischenstaatlichen Vereinbarungen oder des § 20a eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen der Anmeldung anzuführen.
-(2) Die Prioritätserklärung ist innerhalb von zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die beanspruchte Priorität berichtigt werden. Für die Berichtigung ist eine Gebühr im Ausmaß der Hälfte der Anmeldegebühr (§ 40 Abs. 1 Z 1) zu zahlen.
+(2) Die Prioritätserklärung ist innerhalb von zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die beanspruchte Priorität berichtigt werden.
 (3) Hängt die Aufrechterhaltung des Musterrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, auf amtliche Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
@@ -242,38 +242,40 @@ language_status: "official"
 (7) Ein Recht an einem Muster kann auch noch nach seinem Erlöschen oder nach dem Verzicht darauf für nichtig erklärt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40044462","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40059605","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Aberkennung und Übertragung von Mustern
+**Aberkennung und Übertragung von Mustern**
 § 25. (1) Wer behauptet, Anspruch auf das Recht an dem Muster zu haben, kann anstelle der Nichtigerklärung gemäß § 23 Abs. 1 Z 4 begehren, dass das Musterrecht dem Musterinhaber aberkannt und dem Antragsteller übertragen wird. Der Musterinhaber kann bis zur Rechtskraft der Entscheidung nur mit Zustimmung des Antragstellers auf das Muster verzichten.
 (2) Trifft der Aberkennungsgrund (Abs. 1) nur auf einen Teil des Warenverzeichnisses zu, so wird das Musterrecht nur teilweise aberkannt bzw. übertragen.
-(3) Der Anspruch verjährt gegenüber dem gutgläubigen Musterinhaber innerhalb dreier Jahre vom Tag seiner Eintragung in das Musterregister an. § 49 Abs. 4 und 7 des Patentgesetzes 1970 ist sinngemäß anzuwenden.
+(3) Der Anspruch verjährt gegenüber dem gutgläubigen Musterinhaber innerhalb dreier Jahre vom Tag seiner Eintragung in das Musterregister an. § 49 Abs. 4, 6 und 7 des Patentgesetzes 1970 ist sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40044463","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
+<!-- {"label":"§ 26","id":"NOR40059606","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-IV. ZUSTÄNDIGKEIT UND VERFAHREN
-Allgemeines
+**IV. ZUSTÄNDIGKEIT UND VERFAHREN**
+**Allgemeines**
 § 26. (1) Zur Beschlußfassung und zu den sonstigen Erledigungen in Angelegenheiten des Musterschutzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Patentamt zuständig. Im Patentamt ist hiezu das nach der Geschäftsverteilung zuständige Mitglied der mit diesen Angelegenheiten betrauten Rechtsabteilung berufen, soweit sie nicht dem Präsidenten, der Beschwerdeabteilung oder der Nichtigkeitsabteilung vorbehalten sind.
-(2) Die §§ 52 bis 56, 57 Abs. 2, §§ 57b, 58, 58a, 58b, 60, 61, 64, 66 bis 69, 76 Abs. 1, 4 und 5, §§ 79, 82 bis 86, 126 bis 137 und 172a Abs. 1 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
+(2) Die §§ 52 bis 56, 57 Abs. 2, §§ 57b, 58, 58a, 58b, 60, 61, 64, 66 bis 69, 76 Abs. 1, 3 und 4, §§ 79, 82 bis 86 und 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12035473","since":"1991-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40059607","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Sachbearbeiter
-§ 27. (1) Durch Verordnung des Präsidenten können auch Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten der Rechtsabteilung ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten (Sachbearbeiter) Gewähr für ordnungsgemäße Erledigungen bietet. Die Sachbearbeiter sind an die Weisungen des zuständigen Mitgliedes der Rechtsabteilung gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
-(2) § 76 Abs. 1, 4 und 5 des Patentgesetzes 1970 ist auf die Sachbearbeiter sinngemäß anzuwenden.
-(3) Die Beschlüsse der Sachbearbeiter können wie die des zuständigen Mitgliedes der Rechtsabteilung angefochten werden. Das zuständige Mitglied kann dem Rechtsmittel selbst stattgeben; ist es der Ansicht, daß dem Rechtsmittel nicht oder nur teilweise Folge zu geben wäre, so hat es das Rechtsmittel der Beschwerdeabteilung vorzulegen.
+**Ermächtigte Bedienstete**
+§ 27. (1) Durch Verordnung des Präsidenten können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten der Rechtsabteilung ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten Gewähr für ordnungsgemäße Erledigungen bietet. Sie sind an die Weisungen des zuständigen Mitgliedes der Rechtsabteilung gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
+(2) § 76 Abs. 1, 3 und 4 des Patentgesetzes 1970 ist auf die ermächtigten Bediensteten sinngemäß anzuwenden.
+(3) Die Beschlüsse der nach Abs. 1 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12035474","since":"1991-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40059609","since":"2005-07-01"} -->
 
-Beschwerde
-§ 28. (1) Die Beschlüsse der Rechtsabteilung können mit Beschwerde angefochten werden. Die Beschwerde hat einen Beschwerdeantrag zu enthalten; sie ist binnen zwei Monaten nach der Zustellung des Beschlusses beim Patentamt einzubringen und spätestens innerhalb eines Monats nach Ablauf dieser Frist zu begründen.
-(2) Rechtzeitig eingebrachte Beschwerden haben aufschiebende Wirkung. Verspätete Beschwerden sind von der Rechtsabteilung zurückzuweisen. Unzulässige Beschwerden sowie Beschwerden, die den gesetzlichen Anforderungen nicht entsprechen, sind von der Beschwerdeabteilung ohne weiteres Verfahren zurückzuweisen; doch darf eine Beschwerde wegen Formgebrechen erst zurückgewiesen werden, nachdem der Beschwerdeführer ergebnislos zur Behebung der Mängel aufgefordert worden ist.
-(3) Die Beschwerdeabteilung verhandelt und entscheidet in aus drei Mitgliedern bestehenden Senaten, die aus einem rechtskundigen Vorsitzenden sowie einem rechtskundigen und einem fachtechnischen Mitglied bestehen.
-(4) Gegen die Entscheidung der Beschwerdeabteilung ist kein ordentliches Rechtsmittel zulässig. Die Abänderung von vorbereitenden Verfügungen des Referenten und von Zwischenentscheidungen kann allerdings bei der Beschwerdeabteilung selbst beantragt werden.
-(5) Im übrigen sind die §§ 71 Abs. 2 und 4, 72 und 73 des Patentgesetzes 1970 sinngemäß anzuwenden.
+**Beschwerde**
+§ 28. (1) Die Beschlüsse der Rechtsabteilung können mit Beschwerde angefochten werden. Die Beschwerde hat einen begründeten Beschwerdeantrag zu enthalten und ist binnen zwei Monaten nach der Zustellung des Beschlusses beim Patentamt einzubringen.
+(2) Rechtzeitig eingebrachte Beschwerden haben aufschiebende Wirkung. Verspätete Beschwerden sind vom zuständigen Mitglied zurückzuweisen. Unzulässige Beschwerden sowie Beschwerden, die den gesetzlichen Anforderungen nicht entsprechen, sind von der Beschwerdeabteilung ohne weiteres Verfahren zurückzuweisen; doch darf eine Beschwerde bei Vorliegen von Mängeln erst zurückgewiesen werden, nachdem der Beschwerdeführer ergebnislos zur Behebung der Mängel aufgefordert worden ist.
+(3) Das zuständige Mitglied kann die Beschwerde binnen zwei Monaten nach ihrem rechtzeitigen Einlangen durch Beschwerdevorentscheidung erledigen. Es kann die Beschwerde als unzulässig zurückweisen, den erlassenen Beschluss aufheben oder nach jeder Richtung abändern.
+(4) Jede Partei kann binnen zwei Wochen nach Zustellung der Beschwerdevorentscheidung beim zuständigen Mitglied den Antrag stellen, dass die Beschwerde der Beschwerdeabteilung zur Entscheidung vorgelegt wird (Vorlageantrag). In der Beschwerdevorentscheidung ist auf die Möglichkeit eines solchen Vorlageantrages hinzuweisen. Mit dem Einlangen des Vorlageantrages tritt die Beschwerdevorentscheidung außer Kraft. Das zuständige Mitglied hat die Parteien vom Außer-Kraft-Treten der Beschwerdevorentscheidung zu verständigen. Verspätete oder unzulässige Vorlageanträge sind zurückzuweisen.
+(5) Die Beschwerdeabteilung verhandelt und entscheidet in aus drei Mitgliedern bestehenden Senaten, die aus einem rechtskundigen Vorsitzenden sowie einem rechtskundigen und einem fachtechnischen Mitglied bestehen.
+(6) Gegen die Entscheidung der Beschwerdeabteilung ist kein ordentliches Rechtsmittel zulässig. Die Abänderung von vorbereitenden Verfügungen des Referenten und von Zwischenentscheidungen kann allerdings bei der Beschwerdeabteilung selbst beantragt werden.
+(7) Im Übrigen sind § 71 Abs. 6 sowie die §§ 72 und 73 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40044464","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
@@ -284,13 +286,13 @@ Beschwerde
 (3) Bringt der Musterinhaber bei einem Antrag auf vollständige Nichtigerklärung des Musters (§ 23) innerhalb der ihm gemäß Abs. 2 in Verbindung mit § 115 Abs. 2 des Patentgesetzes 1970 eingeräumten Frist keine Gegenschrift ein, hat die Nichtigkeitsabteilung das Muster nichtig zu erklären.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12035476","since":"1991-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40059610","since":"2005-07-01"} -->
 
 § 30. (1) Gegen Endentscheidungen der Nichtigkeitsabteilung steht die Berufung an den Obersten Patent- und Markensenat offen. Die Berufung ist binnen zwei Monaten nach Zustellung der Entscheidung beim Patentamt schriftlich einzubringen. Sie hat einen begründeten Berufungsantrag zu enthalten.
-(2) Rechtzeitig eingebrachte Berufungen haben aufschiebende Wirkung. Verspätete Berufungen oder Berufungen, die keinen begründeten Berufungsantrag enthalten oder innerhalb der von der Nichtigkeitsabteilung gesetzten Frist nicht verbessert werden, sind von der Nichtigkeitsabteilung zurückzuweisen.
+(2) Rechtzeitig eingebrachte Berufungen haben aufschiebende Wirkung. Verspätete Berufungen oder Berufungen, die innerhalb der von der Nichtigkeitsabteilung gesetzten Frist nicht verbessert werden, sind von der Nichtigkeitsabteilung zurückzuweisen.
 (3) Der Oberste Patent- und Markensenat verhandelt und entscheidet unter dem Vorsitz des Präsidenten oder, im Fall seiner Verhinderung, des Vizepräsidenten in aus drei Mitgliedern bestehenden Senaten, die aus dem Vorsitzenden sowie einem rechtskundigen und einem fachtechnischen Mitglied bestehen. Die Senate sind vom Vorsitzenden derart zusammenzusetzen, daß ihnen mindestens ein Richter angehört. Das rechtskundige Mitglied ist Referent, der Vorsitzende kann nötigenfalls das fachtechnische Mitglied zum Mitreferenten bestellen.
-(4) Vorbereitende Verfügungen und Zwischenentscheidungen der Nichtigkeitsabteilung können nicht durch ein abgesondertes Rechtsmittel angefochten werden, doch kann ihre Abänderung bei der Abteilung selbst beantragt werden. Mit Berufung an den Obersten Patent- und Markensenat können sie nur angefochten werden, wenn sie die Endentscheidung beeinflußt haben.
-(5) Im übrigen sind die §§ 74, 75 Abs. 2, 138 Abs. 4, 139 Abs. 1, 2, 4 und 5 sowie 140 bis 145 des Patentgesetzes 1970 sinngemäß anzuwenden.
+(4) Vorbereitende Verfügungen und Zwischenentscheidungen der Nichtigkeitsabteilung - Unterbrechungsbeschlüsse ausgenommen - können nicht durch ein abgesondertes Rechtsmittel angefochten werden, doch kann ihre Abänderung bei der Abteilung selbst beantragt werden. Mit Berufung an den Obersten Patent- und Markensenat können sie nur angefochten werden, wenn sie die Endentscheidung beeinflusst haben.
+(5) Im Übrigen sind § 74, sofern er sich auf den Obersten Patent- und Markensenat als Berufungsinstanz bezieht, und § 75 Abs. 2, § 138 Abs. 4, § 139 Abs. 1, 2, 4 und 5 sowie §§ 140 bis 145 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40044465","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
@@ -304,11 +306,11 @@ Beschwerde
 (6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40044466","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40059611","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Vertreter
+**Vertreter**
 § 32. (1) Wer in Angelegenheiten des Musterschutzes vor dem Patentamt oder vor dem Obersten Patent- und Markensenat als Vertreter einschreitet, muss seinen Wohnsitz im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder Einzelne allein zur Vertretung befugt.
-(2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis. Eine Bevollmächtigung zur Übertragung eines Musters ist jedoch in jedem Fall durch eine schriftliche Vollmacht darzutun, die ordnungsgemäß beglaubigt sein muß.
+(2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
 (4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Beschwerdeabteilung und vor der Nichtigkeitsabteilung des Patentamtes sowie vor dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im Europäischen Wirtschaftsraum befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten.
 (5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Muster anzumelden, Anmeldungen zurückzuziehen, auf registrierte Muster zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
@@ -322,19 +324,21 @@ Vertreter
 § 33. Das Patentamt hat einen periodisch erscheinenden amtlichen Musteranzeiger herauszugeben, in den insbesondere Veröffentlichungen gemäß § 17, Veröffentlichungen über das Ende des Musterschutzes, über Teilverzichte, über Änderungen des Firmenwortlautes und der Person des Musterinhabers sowie jene Veröffentlichungen aufzunehmen sind, die nach § 26 Abs. 2 in sinngemäßer Anwendung der §§ 128 und 133 Abs. 3 des Patentgesetzes 1970 zu erfolgen haben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12035480","since":"1991-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40059612","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-V. MUSTERRECHTSVERLETZUNGEN UND FESTSTELLUNGSANTRÄGE
-Musterrechtsverletzungen
-§ 34. Wer in seinem Musterrecht verletzt worden ist, hat Anspruch auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe des Gewinnes und Rechnungslegung; auch wer eine solche Verletzung zu besorgen hat, hat Anspruch auf Unterlassung. Die §§ 147 bis 154 des Patentgesetzes 1970 gelten sinngemäß.
+**V. MUSTERRECHTSVERLETZUNGEN UND FESTSTELLUNGSANTRÄGE**
+**Musterrechtsverletzungen**
+§ 34. Wer in seinem Musterrecht verletzt worden ist, hat Anspruch auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe des Gewinnes, Rechnungslegung und Anspruch auf Auskunft über die Herkunft und den Vertriebsweg. Auch wer eine solche Verletzung zu besorgen hat, hat Anspruch auf Unterlassung. Die §§ 147 bis 154 des Patentgesetzes 1970 gelten sinngemäß.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12035481","since":"1991-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40059613","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 35. (1) Wer ein Musterrecht verletzt, ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Ebenso ist der Inhaber oder Leiter eines Unternehmens zu bestrafen, der eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Musterrechtsverletzung nicht verhindert. Ist der Inhaber des Unternehmens eine juristische Person, so ist die Bestimmung auf die Organe des Unternehmens anzuwenden, die sich einer solchen Unterlassung schuldig gemacht haben. Für die über die Organe verhängten Geldstrafen haftet das Unternehmen zur ungeteilten Hand mit dem Verurteilten.
-(3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
-(4) Für das Strafverfahren gelten die §§ 148, 149 und 160 des Patentgesetzes 1970 sinngemäß.
+§ 35. (1) Wer ein Musterrecht verletzt, ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat gewerbsmäßig begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist der Inhaber oder Leiter eines Unternehmens zu bestrafen, der eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Musterrechtsverletzung nicht verhindert.
+(3) Ist der Inhaber des Unternehmens nach Abs. 2 eine Gesellschaft, eine Genossenschaft, ein Verein oder ein anderes, nicht zu den physischen Personen gehöriges Rechtssubjekt, so ist Abs. 2 auf die Organe anzuwenden, wenn sie sich einer solchen Unterlassung schuldig gemacht haben. Für die über die Organe verhängten Geldstrafen haftet der Inhaber des Unternehmens zur ungeteilten Hand mit dem Verurteilten.
+(4) Abs. 1 ist auf Bedienstete oder Beauftragte nicht anzuwenden, die die Handlung im Auftrag ihres Dienstgebers oder Auftraggebers vorgenommen haben, sofern ihnen wegen ihrer wirtschaftlichen Abhängigkeit nicht zugemutet werden konnte, die Vornahme dieser Handlungen abzulehnen.
+(5) Die Verfolgung erfolgt nur auf Verlangen des Verletzten.
+(6) Für das Strafverfahren gelten die §§ 148, 149 und 160 des Patentgesetzes 1970 sinngemäß.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12035482","since":"1991-01-01"} -->
@@ -362,68 +366,6 @@ Musterrechtsverletzungen
 (4) Der Antrag kann sich nur auf ein einzelnes Musterrecht beziehen. Mit dem Antrag ist eine Abbildung des Erzeugnisses in vier Stücken zu überreichen; eine Ausfertigung ist der Endentscheidung anzuheften.
 (5) Die Verfahrenskosten sind vom Antragsteller zu tragen, wenn der Antragsgegner durch sein Verhalten zur Antragstellung nicht Anlaß gegeben und den Anspruch innerhalb der ihm für die Gegenschrift gesetzten Frist anerkannt hat.
 
-## § 40
-<!-- {"label":"§ 40","id":"NOR40024971","since":"2002-01-01"} -->
-
-VI. GEBÜHREN
-Bei der Anmeldung zu zahlende Gebühren
-§ 40. (1) Bei der Anmeldung sind folgende Gebühren zu zahlen:
-1. Anmeldegebühr
-a) für eine Einzelanmeldung.......................... 43 €,
-b) für eine Sammelanmeldung (§ 13)................... 54 €,
-zuzüglich 5 € für das 11. und für jedes
-weitere der darin zusammengefaßten Muster;
-2. Zuschlag für eine Geheimmusteranmeldung ( § 14)........50vH
-der zu zahlenden Anmeldegebühr;
-3. Klassengebühr für eine Einzelanmeldung pro Klasse.... 10 €;
-4. Lagergebühr für dreidimensionale Muster pro
-Musterexemplar....................................... 36 €;
-- 5. Druckkostenbeitrag, dessen Höhe mit Verordnung festzusetzen ist (§ 43 Abs. 1).
-(2) Der Druckkostenbeitrag gemäß Abs. 1 Z 5 ist zurückzuerstatten, wenn die Anmeldung nicht zur Veröffentlichung (§ 17) führt.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40044467","since":"2003-08-27"} -->
-
-Erneuerungsgebühr
-§ 41. (1) Die Erneuerungsgebühr beträgt für Einzelmuster für die erste Verlängerung der Schutzdauer 65 € und für jede weitere Verlängerung 87 €, für Muster einer Sammelanmeldung für die erste Verlängerung der Schutzdauer 21 € und für jede weitere Verlängerung 29 € pro Muster. Sie kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu zahlen.
-(2) Die Erneuerungsgebühren können von jede an dem Muster interessierten Person eingezahlt werden.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR40024976","since":"2002-01-01"} -->
-
-Verfahrensgebühren
-§ 42. (1) Die Gebühren betragen für:
-1. die Beschwerde (§ 28).............................. 58 €;
-2. jeden vor der Nichtigkeitsabteilung
-zu verhandelnden Antrag (§ 29).................... 188 €;
-3. die Berufung (§ 30)............................... 290 €;
-4. a) den Antrag auf Eintragung eines
-Vorbenützerrechtes (§ 5 Abs. 4),
-auf Übertragung unter Lebenden (§ 10),
-auf Eintragung einer Lizenz (§ 22 Abs. 4)
-oder einer Lizenzübertragung oder auf eine
-der sonst im § 22 Abs. 1 vorgesehenen
-Eintragungen in das Musterregister.............. 50 €;
-b) den Antrag auf Eintragung einer
-Streitanmerkung (§ 22 Abs. 3)................... 21 €.
-(2) Die Gebühren gemäß Abs. 1 sind für jedes angemeldete oder geschützte Muster zu zahlen, das Gegenstand des Antrages, der Beschwerde oder der Berufung ist.
-(3) Die Gebühren gemäß Abs. 1 Z 1 und 3 sind zurückzuerstatten, wenn die Beschwerde oder die Berufung im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Von den im Abs. 1 Z 2 und 3 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabteilung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zu einer mündlichen Verhandlung gekommen ist. Von den im Abs. 1 Z 4 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der Antrag vor der Beschlußfassung zurückgezogen wird.
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR40024977","since":"2002-01-01"} -->
-
-Besondere Gebühren
-§ 43. (1) Mit Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Veröffentlichungen, Beglaubigungen, Registerauszüge, Musterzertifikate, Prioritätsbelege und Amtszeugnisse festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 79 € nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970 sinngemäß anzuwenden.
-(2) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund dieses Bundesgesetzes zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht rechtzeitig gezahlt werden.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR40044468","since":"2003-08-27"} -->
-
-Gebührenzahlung
-§ 44. (1) Gebühren nach diesem Bundesgesetz sind an das Patentamt zu zahlen.
-(2) Die Art der Einzahlung dieser Gebühren sowie des Zahlungsnachweises ist mit Verordnung festzulegen, in der insbesondere zu bestimmen ist, wann eine Zahlung als rechtzeitig gilt. Bei der Erlassung dieser Verordnung ist einerseits auf die den Einzahlern an Stelle der Barzahlung zur Verfügung stehenden Zahlungsformen und andererseits auf eine einfache und kostensparende Kontrollmöglichkeit durch das Patentamt Bedacht zu nehmen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 81/2003)
-
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40044470","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
 
@@ -436,11 +378,33 @@ Gebührenzahlung
 § 44b. (1) Gemeinschaftsgeschmacksmustergericht erster Instanz im Sinne des Art. 80 Abs. 1 der Verordnung (EG) Nr. 6/2002 ist das Handelsgericht Wien. In Rechtssachen, in denen das Gemeinschaftsgeschmacksmustergericht für Klagen zuständig ist, kommt diesem auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
 (2) Die Gerichtsbarkeit in Strafsachen betreffend Gemeinschaftsgeschmacksmuster steht dem Landesgericht für Strafsachen Wien zu.
 
-## § 45
-<!-- {"label":"§ 45","id":"NOR40044469","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
+## § 44c
+<!-- {"label":"§ 44c","id":"NOR40059618","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-VIII. SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
+**VIII. ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
+**Übergangsbestimmungen**
+§ 44c. (1) Auf Musteranmeldungen und registrierte Muster, deren Anmeldetag vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2003 liegt, sind die §§ 1, 2, 3, 12 Abs. 1, §§ 24, 25, 29 und 44 Abs. 3 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Die §§ 2a und 23 in der Fassung des genannten Bundesgesetzes sind auf diese Musteranmeldungen und registrierten Muster nicht anzuwenden.
+(2) Für Verfahren zur amtswegigen Nichtigerklärung, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2003 eingeleitet wurden, ist § 23 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(3) Sofern Handlungen vor dem Tag des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 81/2003 auf Grund der §§ 4 und 5 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung nicht verhindert werden konnten, können Rechte aus dem Muster gemäß den §§ 4 bis 5 in der Fassung des genannten Bundesgesetzes nicht geltend gemacht werden, um eine Fortsetzung solcher Handlungen durch eine Person, die mit diesen Handlungen vor dem Tag des In-Kraft-Tretens des genannten Bundesgesetzes begonnen hat, zu verhindern.
+
+## § 44d
+<!-- {"label":"§ 44d","id":"NOR40059615","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+§ 44d. (1) Auf vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingebrachte Klagen ist § 150 Abs. 3 des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
+(2) Für Anmeldungen, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, ist § 40 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(3) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, ist § 42 Abs. 1, 2 und 3 erster Satz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Wiedereinsetzungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist § 132 Abs. 1 und 3 des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
+(4) Für Muster, deren Schutzdauer vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 endet, ist § 41 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Muster, deren Schutzdauer nach dem In-Kraft-Treten des genannten Bundesgesetzes endet, für die aber bereits vor dem In-Kraft-Treten des genannten Bundesgesetzes die Erneuerungsgebühr ordnungsgemäß gezahlt wird.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40059614","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+**Schlussbestimmungen**
 § 45. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40059616","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+§ 45a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40059617","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -457,21 +421,13 @@ VIII. SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
 (7) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über die Errichtung von Musteranmeldestellen (Musteranmeldestellenverordnung - MAStV), BGBl. Nr. 715/1990, tritt mit dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2003 außer Kraft. Die Rechtsvorschriften sind jedoch auf Muster, die vor dem In-Kraft-Treten des genannten Bundesgesetzes angemeldet worden sind, weiter anzuwenden.
 (8) § 20 Abs. 2, § 25 Abs. 3, § 26 Abs. 2, die Überschrift des § 27, §§ 27, 28 Abs. 1 bis 7, § 30 Abs. 2, 4 und 5, § 32 Abs. 2, §§ 34, 35, die Überschrift des VIII. Abschnittes, die Überschrift des § 44c, §§ 44c, 44d, die Überschrift des § 45, §§ 45a und 47 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 28 Abs. 5, der VI. Abschnitt und § 47 Z 3 in der bisher geltenden Fassung außer Kraft.
 
-## § 46a
-<!-- {"label":"§ 46a","id":"NOR40044473","since":"2003-08-27"} -->
-
-§ 46a. (1) Auf Musteranmeldungen und registrierte Muster, deren Anmeldetag vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2003 liegt, sind die §§ 1, 2, 3, 12 Abs. 1, §§ 24, 25, 29 und 44 Abs. 3 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Die §§ 2a und 23 in der Fassung des genannten Bundesgesetzes sind auf diese Musteranmeldungen und registrierten Muster nicht anzuwenden.
-(2) Für Verfahren zur amtswegigen Nichtigerklärung, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2003 eingeleitet wurden, ist § 23 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
-(3) Sofern Handlungen vor dem Tag des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 81/2003 auf Grund der §§ 4 und 5 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung nicht verhindert werden konnten, können Rechte aus dem Muster gemäß den §§ 4 bis 5 in der Fassung des genannten Bundesgesetzes nicht geltend gemacht werden, um eine Fortsetzung solcher Handlungen durch eine Person, die mit diesen Handlungen vor dem Tag des In-Kraft-Tretens des genannten Bundesgesetzes begonnen hat, zu verhindern.
-
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12035493","since":"1991-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40059619","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 47. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich § 25 Abs. 2 in Verbindung mit § 49 Abs. 4 des Patentgesetzes 1970 sowie hinsichtlich der §§ 34 bis 38 in Verbindung mit den §§ 148 bis 154 und 160 des Patentgesetzes 1970 der Bundesminister für Justiz,
 - 2. hinsichtlich § 26 Abs. 2 in Verbindung mit § 126 des Patentgesetzes 1970 sowie hinsichtlich § 30 Abs. 5 in Verbindung mit § 74 Abs. 2 und 3 des Patentgesetzes 1970, soweit er die Bestellung der Richter betrifft, der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Justiz,
-- 3. hinsichtlich § 43 Abs. 1 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
-- 4. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für wirtschaftliche Angelegenheiten.
+- 3. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für wirtschaftliche Angelegenheiten.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40044474","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
