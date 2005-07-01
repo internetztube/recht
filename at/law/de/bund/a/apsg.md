@@ -34,12 +34,12 @@ language_status: "official"
 - 2. für Arbeiter im Sinne des Landarbeitsgesetzes 1984 mit den im Abschnitt IV vorgesehenen Abweichungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40047442","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40065150","since":"2005-07-01","amended_by":"BGBl. I Nr. 56/2005"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 3. (1) Präsenzdienst im Sinne dieses Bundesgesetzes ist der Präsenzdienst gemäß § 19 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146.
-(2) Ausbildungsdienst im Sinne dieses Bundesgesetzes ist der Ausbildungsdienst für Frauen gemäß §§ 37 und 38 WG 2001.
-(3) Zivildienst im Sinne dieses Bundesgesetzes ist der ordentliche und der außerordentliche Zivildienst gemäß § 6a des Zivildienstgesetzes, BGBl. Nr. 679/1986.
+(2) Ausbildungsdienst im Sinne dieses Bundesgesetzes ist der Ausbildungsdienst gemäß den §§ 37 bis 38b WG 2001.
+(3) Zivildienst im Sinne dieses Bundesgesetzes ist der ordentliche und der außerordentliche Zivildienst von Zivildienstpflichtigen gemäß § 6a des Zivildienstgesetzes, BGBl. Nr. 679/1986.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12115412","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -120,13 +120,14 @@ während derer das Arbeitsverhältnis bestanden hat, auf die Dauer der Dienstzei
 (7) Für Arbeitnehmer, die unter den Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz fallen, gelten die §§ 105 bis 107 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, nicht. Für Arbeitnehmer, auf die die §§ 120 bis 122 des Arbeitsverfassungsgesetzes anzuwenden sind, gilt der Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz nicht. Weiters gilt für Arbeitnehmer, auf die die §§ 10 und 12 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, oder § 7 des Väter-Karenzgesetzes, BGBl. Nr. 651/1989, anzuwenden sind, der Kündigungs- und Entlassungsschutz nach diesem Bundesgesetz nicht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40047449","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40065151","since":"2005-07-01","amended_by":"BGBl. I Nr. 56/2005"} -->
 
-Ende des Kündigungs- und Entlassungsschutzes
+**Ende des Kündigungs- und Entlassungsschutzes**
 § 13. (1) Der Kündigungs- und Entlassungsschutz endet:
 - 1. bei einem Präsenz- oder Ausbildungs- oder Zivildienst, der kürzer als zwei Monate dauert, nach einem Zeitraum im Ausmaß der halben Dauer dieses Präsenz- oder Ausbildungs- oder Zivildienstes nach dessen Beendigung;
 - 2. bei einem Präsenzdienst als Zeitsoldat gemäß § 23 WG 2001, der ununterbrochen länger als vier Jahre dauert, nach vier Jahren ab dessen Antritt;
-- 3. in allen übrigen Fällen einen Monat nach Beendigung des Präsenz- oder Ausbildungs- oder Zivildienstes.
+- 3. bei einem Ausbildungsdienst, der erst nach vollständiger Leistung des Grundwehrdienstes angetreten wird, einen Monat nach Beendigung des Ausbildungsdienstes, spätestens jedoch einen Monat nach Ablauf des zwölften Monats des Ausbildungsdienstes;
+- 4. in allen übrigen Fällen einen Monat nach Beendigung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (2) Ergeben sich bei Berechnung der Frist gemäß Abs. 1 Z 1 Teile von Tagen, so sind diese auf ganze Tage aufzurunden.
 
 ## § 14
@@ -273,12 +274,13 @@ stehen.
 § 28b. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40047451","since":"2003-12-31","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40065152","since":"2005-07-01","amended_by":"BGBl. I Nr. 56/2005"} -->
 
-Wirksamkeit und Vollziehung
+**Wirksamkeit und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt am 1. Jänner 1992 in Kraft.
 (1a) Die Änderung des Titels, § 3, § 4, § 5 Abs. 1, § 6 Abs. 1 und 3, § 7 Abs. 1 und 3, § 8, § 9, § 10, § 11 Abs. 1, § 12 Abs. 1, 2 und 7, § 13 Abs. 1, § 18 Abs. 1 und 3, § 20 Abs. 2 sowie § 28a und § 28b, jeweils samt Überschrift, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 (1b) Die §§ 3 Abs. 1 und 2, 5 Abs. 1, 6 Abs. 1 und 3, 8, 9 Abs. 2, 11 Abs. 1, 12 Abs. 1, 2 und 7, 13 Abs. 1 und 24 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003, treten mit 1. Jänner 2004 in Kraft.
+(1c) § 3 Abs. 2 und 3 sowie § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2005, treten mit 1. Juli 2005 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind - hinsichtlich des § 28 Z 2 im Einvernehmen mit dem Bundesminister für Inneres - betraut
 - 1. für Dienstverhältnisse zum Bund der Bundeskanzler; in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister;
 - 2. für Dienstverhältnisse der Lehrer gemäß Art. 14a Abs. 2 lit. a bis d B-VG der Bundesminister für Land- und Forstwirtschaft
