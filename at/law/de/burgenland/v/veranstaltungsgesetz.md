@@ -298,11 +298,11 @@ Soweit es im Hinblick auf die Art der Veranstaltung erforderlich erscheint, kann
 (3) Ist der Eigentümer des Spielapparate der Behörde bekannt oder meldet er sich innerhalb der Frist des Abs. 2 zweiter Satz, hat die Behörde die Beschlagnahme der Spielapparate samt ihrem Inhalt anzuordnen, wenn dies erforderlich ist, um den Verfall zu sichern (§ 39 Abs. 1 VStG) oder um sicherzustellen, daß die Verwaltungsübertretungen nicht fortgesetzt begangen oder wiederholt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12007312","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+<!-- {"label":"§ 22","id":"LBG40009909","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
 
 **§ 22**
-**Mitwirkung der Bundesgendarmerie**
-Die Organe der Bundesgendarmerie haben - ausgenommen Fälle des § 25 Abs. 1 Z 17 und des § 25 a - zur Unterstützung der Bezirksverwaltungsbehörde einzuschreiten durch:
+**Mitwirkung der Bundespolizei**
+Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 17 und des § 25 a - zur Unterstützung der Bezirksverwaltungsbehörde einzuschreiten durch:
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 - 3. Überwachungsdienste gemäß § 17,

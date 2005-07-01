@@ -127,10 +127,10 @@ Eine Windschutzanlage kann aufgelassen werden, wenn der volle Ertrag landwirtsch
 Unter Waldbrand im Sinne dieses Gesetzes ist ein Feuer auf einer Grundfläche zu verstehen, die als Wald im Sinne des Forstgesetzes 1975, als Windschutzanlage (§ 2 Abs. 3 Forstgesetz), als Neubewaldungsfläche (§ 4 Forstgesetz) oder als Gefährdungsbereich im Sinne des § 40 Abs. 1 Forstgesetz 1975 anzusehen ist, wenn das Feuer seinen Herd verlassen hat und geeignet ist, Schäden an forstlichem Bewuchs oder Forstproduktion zu verursachen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12003105","since":"1987-09-17"} -->
+<!-- {"label":"§ 13","id":"LBG40009906","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
 
 **§ 13**
-(1) Wer einen Waldbrand wahrnimmt ist verpflichtet, ihn nach Kräften zu löschen. Ist das Löschen des Waldbrandes nicht möglich, so ist der Brand sofort der nächsten Brandmeldestelle, an Orten, wo eine solche Brandmeldestelle nicht besteht, dem Waldeigentümer oder dessen Forstpersonal, der nächsten Gendarmerie- oder Polizeidienststelle oder dem nächsten Gemeindeamt zu melden.
+(1) Wer einen Waldbrand wahrnimmt ist verpflichtet, ihn nach Kräften zu löschen. Ist das Löschen des Waldbrandes nicht möglich, so ist der Brand sofort der nächsten Brandmeldestelle, an Orten, wo eine solche Brandmeldestelle nicht besteht, dem Waldeigentümer oder dessen Forstpersonal, der nächsten Polizeiinspektion oder dem nächsten Gemeindeamt zu melden.
 (2) Ortskundige haben ortsvertraute Personen in der näheren Umgebung zu verständigen, die ihrerseits verpflichtet sind, die Meldung an die im Abs. 1 genannten Stellen weiterzuleiten.
 (3) Die gem. Abs. 1 verständigte Stelle hat den unverzüglichen Einsatz der zuständigen Feuerwehr zu veranlassen und, soweit dies nicht bereits geschehen ist, die vom Waldbrand betroffene Gemeinde zu benachrichtigen.
 
@@ -144,7 +144,7 @@ Unter Waldbrand im Sinne dieses Gesetzes ist ein Feuer auf einer Grundfläche zu
 (4) Zur Waldbrandbekämpfung dienen zunächst die Hilfeeinrichtungen, Geräte und Betriebsmittel der öffentlichen Feuerwehr und der Eigentümer jener Grundflächen, auf denen der Waldbrand sich ereignet oder die hievon unmittelbar bedroht sind, sowie jene Hilfsmittel der Gemeinden, auf deren Gebiet der Waldbrand sich ereignet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40009907","since":"2004-05-01","amended_by":"LGBl. Nr. 7/2010"} -->
+<!-- {"label":"§ 15","id":"LBG40009908","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
 
 **§ 15**
 (1) Alle in der Gemeinde anwesenden arbeitsfähigen männlichen Personen zwischen 18 und 60 Jahren, die in der Gemeinde ständig wohnhaft oder ständig beschäftigt sind, haben dem Aufgebot der Gemeinde zur Bekämpfung eines Waldbrandes im Gemeindegebiet oder im Gebiete der Nachbargemeinde Folge zu leisten, soweit ihr Eigentum nicht selbst in Gefahr ist. Sie sind auch zur Beistellung von Geräten, Transportmitteln und ähnlichem verpflichtet, über die sie verfügen und die zur Herbeischaffung von Wasser, zur Löscharbeit (wie Krampen, Hauen, Schaufeln) oder zur Nachrichtenübermittlung benötigt werden.

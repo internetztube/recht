@@ -396,11 +396,11 @@ Ergibt sich nach bewilligungsgemäßer Fertigstellung eines Bauvorhabens, daß d
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben mit Ausnahme des § 8 Abs. 7 und 8 und des § 12 Abs. 4 im eigenen Wirkungsbereich zu besorgen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG12006758","since":"1998-02-01"} -->
+<!-- {"label":"§ 32","id":"LBG40009914","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
 
 **§ 32**
-**Mitwirkung der Bundesgendarmerie und der Bundespolizei**
-Die Organe der Bundesgendarmerie und der Bundespolizei haben der Baubehörde über ihr Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse nach § 25 Abs. 2 und zur Durchsetzung von Sicherungsmaßnahmen nach § 28 Abs. 5 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten.
+**Mitwirkung der Bundespolizei**
+Die Organe der Bundespolizei haben der Baubehörde über ihr Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse nach § 25 Abs. 2 und zur Durchsetzung von Sicherungsmaßnahmen nach § 28 Abs. 5 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40005003","since":"2005-02-19","amended_by":"LGBl. Nr. 18/2005"} -->

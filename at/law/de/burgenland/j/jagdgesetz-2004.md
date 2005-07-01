@@ -1310,12 +1310,12 @@ Unbefugtes Durchstreifen von Jagdgebieten
 (3) Für die Dauer von Treib-, Drück- und Lappjagden dürfen jagdfremde Personen das bejagte Gebiet abseits von Wegen gemäß Abs. 1 nicht betreten. Personen, die in bejagten Gebieten angetroffen werden, haben diese über Aufforderung unverzüglich zu verlassen. Der Aufenthalt in diesen Gebieten zur Verrichtung land- und forstwirtschaftlicher Arbeit ist gestattet.
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40004833","since":"2005-02-01"} -->
+<!-- {"label":"§ 107","id":"LBG40009905","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
 
-Töten, Fangen und Beunruhigen des Wildes
-durch jagdfremde Personen
-§ 107. (1) Jagdfremden Personen, das sind solche Personen, die von der oder dem Jagdausübungsberechtigten zur Ausübung der Jagd weder zugelassen sind noch verwendet werden, ist jede Verfolgung oder Beunruhigung des Wildes - unbeschadet des § 110 Abs. 4 - verboten. Insbesondere ist es untersagt, Hunde und Katzen (§ 73 Abs. 2 Z 2) im Jagdgebiet herumstreifen zu lassen. Auch ist es untersagt, Jungwild zu berühren oder aufzunehmen oder Wild durch Aufstöbern, Fotografieren, Filmen oder ähnliche Handlungen zu stören.
-(2) Kommt lebendes oder verendetes Wild in den Besitz jagdfremder Personen, so haben diese der Jagdausübungsberechtigten oder dem Jagdausübungsberechtigten, ihrer oder seiner Jagdaufsicht oder der nächsten Polizei- oder Gendarmeriedienststelle unverzüglich davon Mitteilung zu machen. Dieses Wild ist der oder dem Jagdausübungsberechtigten oder der Aufseherin oder dem Aufseher zur Verfügung zu stellen.
+**§ 107**
+**Töten, Fangen und Beunruhigen des Wildes durch jagdfremde Personen**
+(1) Jagdfremden Personen, das sind solche Personen, die von der oder dem Jagdausübungsberechtigten zur Ausübung der Jagd weder zugelassen sind noch verwendet werden, ist jede Verfolgung oder Beunruhigung des Wildes - unbeschadet des § 110 Abs. 4 - verboten. Insbesondere ist es untersagt, Hunde und Katzen (§ 73 Abs. 2 Z 2) im Jagdgebiet herumstreifen zu lassen. Auch ist es untersagt, Jungwild zu berühren oder aufzunehmen oder Wild durch Aufstöbern, Fotografieren, Filmen oder ähnliche Handlungen zu stören.
+(2) Kommt lebendes oder verendetes Wild in den Besitz jagdfremder Personen, so haben diese der Jagdausübungsberechtigten oder dem Jagdausübungsberechtigten, ihrer oder seiner Jagdaufsicht oder der nächsten Polizeiinspektion unverzüglich davon Mitteilung zu machen. Dieses Wild ist der oder dem Jagdausübungsberechtigten oder der Aufseherin oder dem Aufseher zur Verfügung zu stellen.
 (3) Künstliche Aufzuchtstationen für Federwild (Fasanerien) jagdfremder Personen bedürfen einer Bewilligung der Bezirksverwaltungsbehörde. Diese ist nach Anhörung der Burgenländischen Landwirtschaftskammer und des Burgenländischen Landesjagdverbandes zu erteilen, wenn dadurch Interessen der Landwirtschaft oder der Jagdwirtschaft nicht beeinträchtigt werden.
 (4) Sind Hasen oder wilde Kaninchen in eine Baumschule oder Intensivobstanlage trotz eines hasendichten Zaunes (§ 115 Abs. 2) eingedrungen, so hat die Besitzerin oder der Besitzer der Baumschule oder der Obstanlage die oder den Jagdausübungsberechtigten unverzüglich davon mit der Aufforderung zu verständigen, die eingedrungenen Wildstücke zu erlegen. Kommt die oder der Jagdausübungsberechtigte dieser Aufforderung innerhalb von 48 Stunden nicht nach, ist die Besitzerin oder der Besitzer der Baumschule oder Obstanlage berechtigt, diese Wildstücke selbst auch während der Schonzeit zu erlegen. Einer Jagdkarte bedarf es hiezu nicht; die erlegten Wildstücke sind jedoch der oder dem Jagdausübungsberechtigten unverzüglich abzuliefern.
 (5) Zum Schutze des Eigentums ist den Besitzerinnen und Besitzern von Häusern, Gehöften und dazugehörenden Höfen und Hausgärten gestattet, dort Füchse, Steinmarder, Iltisse oder Wiesel zu fangen, zu töten und sich anzueignen. Unter den Voraussetzungen des § 82 Abs. 4 und 5 ist es ihnen gestattet, dort Habichte, Bussarde, Sperber, Elstern und Aaskrähen zu fangen, zu töten und sich anzueignen.
@@ -2109,10 +2109,11 @@ Die Ausübung des Eigenjagdrechtes (§ 62) und die Pachtung von Jagdeinschlüsse
 (2) Die gleiche Verpflichtung obliegt insbesondere auch den Organen der Marktpolizei hinsichtlich des im § 85 Abs. 2 angeführten Verbotes.
 
 ## § 183
-<!-- {"label":"§ 183","id":"LBG40004908","since":"2005-02-01"} -->
+<!-- {"label":"§ 183","id":"LBG40009904","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
 
-Mitwirkung der Organe des öffentlichen Sicherheitsdienstes
-§ 183. (1) Die Organe des öffentlichen Sicherheitsdienstes haben bei der Vollziehung der §§ 63 Abs. 1 und 3, 69 Abs. 1, 70 Abs. 1, 99 Abs. 1 und 6, 101 Abs. 1 Z 1 bis 6, 8, 12 bis 14, 103, 106 Abs. 1 und 2 und 107 Abs. 1 und 2 mitzuwirken durch
+**§ 183**
+**Mitwirkung der Organe des öffentlichen Sicherheitsdienstes**
+(1) Die Organe des öffentlichen Sicherheitsdienstes haben bei der Vollziehung der §§ 63 Abs. 1 und 3, 69 Abs. 1, 70 Abs. 1, 99 Abs. 1 und 6, 101 Abs. 1 Z 1 bis 6, 8, 12 bis 14, 103, 106 Abs. 1 und 2 und 107 Abs. 1 und 2 mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind, und
 - 3. Anwendung körperlichen Zwanges, soweit er gesetzlich vorgesehen ist.
