@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung einer Journaldienstzulage
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12097621","since":"1975-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40065655","since":"2005-07-01","amended_by":"BGBl. II Nr. 198/2005"} -->
 
-§ 1. Den Beamten, die bei der Zentralleitung oder den besonderen Einrichtungen des Bundesministeriums für Inneres, bei den Sicherheitsdirektionen und Bundespolizeibehörden sowie bei den Gendarmeriedienststellen zu einem Journaldienst herangezogen werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 bis 5.
+§ 1. Den Beamten, die bei der Zentralleitung oder den besonderen Einrichtungen des Bundesministeriums für Inneres, bei den Sicherheitsdirektionen und Bundespolizeibehörden sowie bei den Dienststellen des Wachkörpers Bundespolizei zu einem Journaldienst herangezogen werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 bis 5.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12112417","since":"1997-02-05","amended_by":"BGBl. II Nr. 37/1997"} -->
@@ -72,12 +72,13 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (2) Für Bruchteile von Stunden gebührt dem Beamten der verhältnismäßige Teil der Journaldienstzulage.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12100084","since":"1984-01-01","amended_by":"BGBl. Nr. 616/1983"} -->
+<!-- {"label":"§ 5","id":"NOR40065656","since":"2005-07-01","amended_by":"BGBl. II Nr. 198/2005"} -->
 
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 1975 in Kraft.
 (2) Die Verordnung des Bundesministers für Inneres vom 17. April 1973, BGBl. Nr. 254, tritt mit Ablauf des 31. Dezember 1974 außer Kraft.
+(3) § 1 in der Fassung der Verordnung BGBl. II Nr. 198/2005 tritt mit 1. Juli 2005 in Kraft.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12100085","since":"1984-01-01","amended_by":"BGBl. Nr. 616/1983"} -->
+<!-- {"label":"§ 6","id":"NOR40065657","since":"2005-07-01","amended_by":"BGBl. II Nr. 198/2005"} -->
 
-§ 6. (Anm.: Aufgehoben infolge Umnumerierung durch die Verordnung BGBl. Nr. 616/1983)
+§ 6. Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen gelten für weibliche und männliche Bedienstete gleichermaßen.
