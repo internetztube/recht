@@ -157,23 +157,30 @@ angenommen werden.
 § 16. Neu geprägte Handelsmünzen nach § 15 Abs. 1 müssen in der Zusammensetzung ihrer Legierung, ihren Ausmaßen und ihrem Aussehen den gesetzlichen Vorschriften entsprechen, die für ihre seinerzeitige Ausprägung gegolten haben; sie haben ein Prägejahr zu tragen, das in die Zeit ihrer seinerzeitigen Ausprägung in der für die Neuprägung gewählten Ausstattung fällt. Die Prägung darf nicht in Ausstattungen erfolgen, in denen sie für besondere Anlässe als Gedenkmünzen geprägt wurden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40010253","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40064424","since":"2005-07-01","amended_by":"BGBl. I Nr. 38/2005"} -->
 
 **Verbote und Strafbestimmungen**
 § 17. (1) Verboten ist
 - 1. die unbefugte Nachprägung von Handelsmünzen der in § 15 Abs. 1 bezeichneten Sorten sowie die Einfuhr und Verbreitung solcher unbefugt nachgeprägten Handelsmünzen;
-- 2. die Verwendung der Worte „Goldmünzen” oder „Silbermünzen” oder von Bezeichnungen inländischer oder ausländischer Münzen für sich allein oder in einer Wortverbindung für Gold- oder Silberstücke, die nicht auf Grund einer inländischen oder ausländischen Rechtsvorschrift mit einem bestimmten Feingehalt ausgeprägt wurden, bei der Verkaufswerbung oder beim Verkauf;
+- 2. die Verwendung der Worte „Goldmünzen“ oder „Silbermünzen“ oder von Bezeichnungen inländischer oder ausländischer Münzen für sich allein oder in einer Wortverbindung für Gold- oder Silberstücke, die nicht auf Grund einer inländischen oder ausländischen Rechtsvorschrift mit einem bestimmten Feingehalt ausgeprägt wurden, bei der Verkaufswerbung oder beim Verkauf;
 die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen auf solche Goldstücke wird jedoch hiedurch nicht berührt;
-- 3. die Herstellung, die Einfuhr und die Verbreitung von Erzeugnissen, die wegen ihrer Ähnlichkeit mit Scheidemünzen oder Handelsmünzen zur Verwechslung mit diesen geeignet sind;
-- 4. die Herstellung, die Einfuhr und die Verbreitung von Medaillen, die wegen ihrer Ähnlichkeit mit den bereits festgelegten Münzbildern von Euro- oder Cent-Münzen zur Verwechslung mit diesen geeignet sind. Auf Medaillen darf die Bezeichnung Euro oder Cent(s) nicht enthalten sein.
-(2) Wer den Verboten des Abs. 1 Z 1, 3 und 4 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 000 Euro zu bestrafen.
+- 3. die Herstellung, die Einfuhr und die Verbreitung von Erzeugnissen, die wegen ihrer Ähnlichkeit mit
+  - a) Sammlermünzen gemäß § 12 Abs. 1 Z 1 oder Z 3,
+  - b) Schilling- und Groschenmünzen oder
+  - c) Handelsmünzen
+zur Verwechslung mit diesen geeignet sind.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 38/2005)
+(2) Wer den Verboten
+- 1. des Abs. 1 Z 1 und 3 sowie
+- 2. der Artikel 2 bis 4 der Verordnung (EG) Nr. 2182/2004 des Rates vom 6. Dezember 2004 über Medaillen und Münzstücke mit ähnlichen Merkmalen wie Euro-Münzen, ABl. Nr. L 373 vom 21. 12. 2004,
+zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 000 Euro zu bestrafen.
 (3) Wer dem Verbot des Abs. 1 Z 2 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 500 Euro zu bestrafen.
 (4) Gegenstände, auf die sich eine nach Abs. 2 strafbare Handlung bezieht, sind zu Gunsten des Bundes für verfallen zu erklären.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12057041","since":"1998-04-25","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"§ 18","id":"NOR40064425","since":"2005-07-01","amended_by":"BGBl. I Nr. 38/2005"} -->
 
-§ 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 und 4 besteht.
+§ 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 besteht.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40064426","since":"2005-06-10","amended_by":"BGBl. I Nr. 38/2005"} -->
