@@ -85,23 +85,22 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 (3) Der Schutz kann erst geltend gemacht werden, wenn das Halbleiterschutzrecht in das Halbleiterschutzregister eingetragen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40024999","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40059593","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Anmeldungserfordernisse
+**Anmeldungserfordernisse**
 § 9. (1) Die Topographie ist beim Patentamt schriftlich anzumelden. Für jede Topographie ist eine gesonderte Anmeldung erforderlich.
 (2) Die Anmeldung muß enthalten:
 - 1. einen Antrag auf Eintragung des Schutzes der Topographie in das Halbleiterschutzregister und eine kurze und genaue Bezeichnung derselben (Titel),
 - 2. Unterlagen zur Identifizierung oder Veranschaulichung der Topographie oder eine Kombination davon und gegebenenfalls zusätzlich das Halbleitererzeugnis selbst,
 - 3. den Tag der ersten nicht nur vertraulichen geschäftlichen Verwertung der Topographie, wenn dieser Tag vor der Anmeldung liegt und
 - 4. Angaben, aus denen sich im Falle des § 3 Abs. 3 der Anspruch auf Halbleiterschutz ergibt und Angaben über die Berechtigung zur Geltendmachung des Anspruches (§ 5).
-(3) Der Antrag unterliegt einer Gebühr von 218 €.
-(4) Die näheren Erfordernisse der Anmeldung sowie der vorzulegenden Unterlagen sind mit Verordnung des Bundesministers für wirtschaftliche Angelegenheiten zu bestimmen, wobei auf eine möglichst zweckmäßige, rasche, einfache und kostensparende Regelung sowie auf die Bedürfnisse der Halbleiterindustrie und den Stand der technischen Entwicklung Bedacht zu nehmen ist.
+(3) Die näheren Erfordernisse der Anmeldung sowie der vorzulegenden Unterlagen sind mit Verordnung des Bundesministers für wirtschaftliche Angelegenheiten zu bestimmen, wobei auf eine möglichst zweckmäßige, rasche, einfache und kostensparende Regelung sowie auf die Bedürfnisse der Halbleiterindustrie und den Stand der technischen Entwicklung Bedacht zu nehmen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12034557","since":"1988-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40059594","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Halbleiterschutzregister
-§ 10. (1) Entspricht die Anmeldung den Anforderungen des § 9 und der darauf gestützten Verordnung, so ist das Halbleiterschutzrecht ohne weitere Prüfung in das vom Patentamt geführte Halbleiterschutzregister einzutragen.
+**Halbleiterschutzregister**
+§ 10. (1) Entspricht die Anmeldung den Anforderungen des § 9 und der darauf gestützten Verordnung und wurde die Antragsgebühr gezahlt, so ist das Halbleiterschutzrecht ohne weitere Prüfung in das vom Patentamt geführte Halbleiterschutzregister einzutragen.
 (2) Das Halbleiterschutzregister hat die Nummer, den Titel, den Anmeldetag und gegebenenfalls den Tag der ersten nicht nur vertraulichen geschäftlichen Verwertung der Topographie (§ 9 Abs. 2 Z 3) sowie den Namen und den Wohnort der Schutzrechtsinhaber und ihrer Vertreter zu enthalten. Der Anfang, das Erlöschen, die Nichtigerklärung, die Aberkennung und Übertragungen des Schutzrechtes, Lizenzeinräumungen, Pfandrechte und sonstige dingliche Rechte am Schutzrecht, Wiedereinsetzungen in den vorigen Stand, Feststellungsentscheidungen und Streitanmerkungen sind ebenfalls in das Register einzutragen.
 (3) Die Einsicht in das Halbleiterschutzregister steht jedermann frei.
 (4) Die näheren Bestimmungen über das Halbleiterschutzregister werden mit Verordnung des Bundesministers für wirtschaftliche Angelegenheiten getroffen, wobei sowohl auf die Wahrung von Betriebs- oder Geschäftsgeheimnissen als auch auf das Informationsbedürfnis der Öffentlichkeit Bedacht zu nehmen ist.
@@ -135,13 +134,13 @@ Halbleiterschutzregister
 (2) Die rechtskräftige Nichtigerklärung wirkt auf den Beginn des Schutzes (§ 8 Abs. 1) zurück; ist der Nichtigkeitsantrag darauf gestützt, daß die Berechtigung zur Geltendmachung des Anspruches nachträglich weggefallen ist (Abs. 1 Z 3), so wirkt die rechtskräftige Nichtigerklärung auf den Zeitpunkt zurück, in dem das Halbleiterschutzrecht anfechtbar geworden ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12034561","since":"1988-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40059595","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Aberkennung
+**Aberkennung**
 § 14. (1) Das Halbleiterschutzrecht ist dem Inhaber abzuerkennen, wenn der Nachweis erbracht wird, daß ihm der Anspruch auf dessen Erteilung nicht zustand (§ 3).
 (2) Der Anspruch auf Aberkennung des Halbleiterschutzrechtes steht nur dem zu, der den Anspruch auf das Schutzrecht hat, und verjährt gegen den gutgläubigen Schutzrechtsinhaber innerhalb dreier Jahre vom Zeitpunkt seiner Eintragung in das Halbleiterschutzregister.
-(3) Wenn der Antragsteller obsiegt, steht es ihm frei, binnen einem Monat nach dem Eintritt der Rechtskraft der Entscheidung die Übertragung des Halbleiterschutzrechtes auf seine Person zu begehren, sofern er den Anspruch auf Halbleiterschutz geltend machen kann (§ 5).
-(4) Die Unterlassung eines rechtzeitigen Übertragungsbegehrens ist dem Verzicht auf das Halbleiterschutzrecht gleichzuhalten.
+(3) Anstelle der Aberkennung kann der Antragsteller, sofern er den Anspruch auf Halbleiterschutz geltend machen kann (§ 5), die Übertragung des Halbleiterschutzrechtes auf seine Person begehren. Besteht der Anspruch auf Übertragung nur hinsichtlich eines Anteils, dann ist das Halbleiterschutzrecht anteilsmäßig zu übertragen. Wird keine Übertragung begehrt und das Halbleiterschutzrecht zur Gänze aberkannt, endet das Halbleiterschutzrecht mit Rechtskraft der die Aberkennung aussprechenden Entscheidung. Wird die Übertragung des Halbleiterschutzrechtes begehrt, kann der Inhaber des Halbleiterschutzrechtes bis zur Rechtskraft der Entscheidung nur mit Zustimmung des Antragstellers auf das Halbleiterschutzrecht verzichten.
+(4) § 49 Abs. 7 des Patentgesetzes 1970 ist sinngemäß anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12034562","since":"1988-10-01"} -->
@@ -155,20 +154,22 @@ Aberkennung
 (6) Die Verfahrenskosten sind vom Antragsteller zu tragen, wenn der Antragsgegner durch sein Verhalten zur Antragstellung nicht Anlaß gegeben und den Anspruch innerhalb der ihm für die Gegenschrift gesetzten Frist anerkannt hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12034563","since":"1988-10-01"} -->
+<!-- {"label":"§ 16","id":"NOR40059596","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Zuständigkeit
+**Zuständigkeit**
 § 16. (1) Das Halbleiterschutzregister wird vom Patentamt geführt.
 (2) Zur Beschlußfassung über die Eintragung in das Halbleiterschutzregister (§ 10) ist das nach der Geschäftsverteilung zuständige fachtechnische Mitglied berufen.
 (3) Zur Beschlußfassung in Angelegenheiten, die sich auf erteilte Halbleiterschutzrechte beziehen, ist, soweit nicht die Gerichte, der Oberste Patent- und Markensenat oder die Beschwerde- oder die Nichtigkeitsabteilung des Patentamtes zuständig sind, das nach der Geschäftsverteilung zuständige rechtskundige Mitglied der Rechtsabteilung berufen.
-(4) Die Beschwerdeabteilung und die Nichtigkeitsabteilung entscheiden durch drei Mitglieder, von denen eines den Vorsitz führt. Der Vorsitzende und ein weiteres Mitglied müssen rechtskundig sein.
-(5) Die §§ 58 bis 61 und 74, 75, sowie 76 Abs. 1, 4 und 5 des Patentgesetzes 1970 sind anzuwenden.
+(4) Durch Verordnung des Präsidenten können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten betreffend Anmeldungen und erteilte Halbleiterschutzrechte ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten Gewähr für ordnungsgemäße Erledigungen bietet. Sie sind an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
+(5) Die Beschlüsse der nach Abs. 4 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
+(6) Die Beschwerdeabteilung und die Nichtigkeitsabteilung entscheiden durch drei Mitglieder, von denen eines den Vorsitz führt. Mindestens ein Mitglied muss rechtskundig sein.
+(7) Die §§ 58 bis 61 und 74 bis 76 des Patentgesetzes 1970 sind anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12034564","since":"1988-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40059597","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Verfahren
-§ 17. Soweit nichts anderes bestimmt ist, finden auf das Verfahren die §§ 52 bis 56, 64, 66 bis 73, 77 bis 79, 82 bis 86, 112 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 129 bis 145, 168 und 169 des Patentgesetzes 1970 sinngemäß Anwendung; die im § 132 Abs. 1 lit b des Patentgesetzes 1970 vorgesehene Verfahrensgebühr entspricht der Anmeldegebühr in Patentsachen.
+**Verfahren**
+§ 17. Soweit nichts anderes bestimmt ist, sind auf das Verfahren die §§ 52 bis 56, 64, 66 bis 73, 77 bis 79, 82 bis 86, 112 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 128a bis 145b des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12038773","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
@@ -191,19 +192,21 @@ Verfahren
 § 20. Wer Gegenstände in einer Weise bezeichnet, die geeignet ist, den Eindruck zu erwecken, daß sie Halbleiterschutz genießen, hat auf Verlangen Auskunft darüber zu geben, auf welches Schutzrecht sich die Bezeichnung stützt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12038774","since":"1996-08-21","amended_by":"BGBl. Nr. 428/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40059598","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 Verletzung von Halbleiterschutzrechten
-§ 21. (1) Wer in seinem Halbleiterschutzrecht verletzt worden ist (§ 6), kann in sinngemäßer Anwendung der §§ 147 bis 154 des Patentgesetzes 1970 auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe der Bereicherung, angemessene Entschädigung sowie auf Rechnungslegung klagen. Auf Unterlassung und Urteilsveröffentlichung kann auch derjenige klagen, der eine solche Verletzung zu besorgen hat.
+§ 21. (1) Wer in seinem Halbleiterschutzrecht verletzt worden ist (§ 6), kann in sinngemäßer Anwendung der §§ 147 bis 154 des Patentgesetzes 1970 auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe des Gewinns, angemessene Entschädigung, auf Rechnungslegung sowie auf Auskunft über die Herkunft und den Vertriebsweg klagen. Auf Unterlassung und Urteilsveröffentlichung kann auch derjenige klagen, der eine solche Verletzung zu besorgen hat.
 (2) Einstweilige Verfügungen können erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen. Das Gericht kann bei Vorliegen rücksichtswürdiger Gründe eine von ihm erlassene einstweilige Verfügung aufheben, wenn der Gegner angemessene Sicherheit leistet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12034569","since":"1988-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40059599","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-§ 22. (1) Wer ein Halbleiterschutzrecht verletzt (§ 6), ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Ebenso ist der Inhaber oder Leiter eines Unternehmens zu bestrafen, der eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Verletzung eines Halbleiterschutzrechtes nicht verhindert. Ist der Inhaber des Unternehmens eine juristische Person, so ist die Bestimmung auf die Organe des Unternehmens anzuwenden, die eine solche Unterlassung begangen haben. Für die über die Organe verhängten Geldstrafen haftet das Unternehmen zur ungeteilten Hand mit dem Verurteilten.
-(3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
-(4) Für das Strafverfahren gelten die §§ 160 und 161 des Patentgesetzes 1970 sinngemäß.
+§ 22. (1) Wer ein Halbleiterschutzrecht verletzt (§ 6), ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat gewerbsmäßig begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist der Inhaber oder Leiter eines Unternehmens zu bestrafen, der eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Verletzung eines Halbleiterschutzrechtes nicht verhindert.
+(3) Ist der Inhaber des Unternehmens nach Abs. 2 eine Gesellschaft, eine Genossenschaft, ein Verein oder ein anderes, nicht zu den physischen Personen gehöriges Rechtssubjekt, so ist Abs. 2 auf die Organe anzuwenden, wenn sie sich einer solchen Unterlassung schuldig gemacht haben. Für die über die Organe verhängten Geldstrafen haftet der Inhaber des Unternehmens zur ungeteilten Hand mit dem Verurteilten.
+(4) Abs. 1 ist auf Bedienstete oder Beauftragte nicht anzuwenden, die die Handlung im Auftrag ihres Dienstgebers oder Auftraggebers vorgenommen haben, sofern ihnen wegen ihrer wirtschaftlichen Abhängigkeit nicht zugemutet werden konnte, die Vornahme dieser Handlungen abzulehnen.
+(5) Die Verfolgung erfolgt nur auf Verlangen des Verletzten.
+(6) Für das Strafverfahren gelten die §§ 160 und 161 des Patentgesetzes 1970 sinngemäß.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12034570","since":"1988-10-01"} -->
@@ -219,17 +222,25 @@ Verletzung von Halbleiterschutzrechten
 § 24. (1) Für die Beurteilung der Gültigkeit oder Wirksamkeit eines Halbleiterschutzrechtes, hinsichtlich dessen die Verletzungsklage erhoben wird, gelten vorbehaltlich des Abs. 2 die §§ 156 und 157 des Patentgesetzes 1970 sinngemäß.
 (2) § 156 Abs. 3 des Patentgesetzes 1970 gilt mit der Einschränkung, daß das Verfahren nur zu unterbrechen ist, wenn Nichtigkeit im Grunde des § 13 Abs. 1 Z 1 oder 4 geltend gemacht wird.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR12034572","since":"1988-10-01"} -->
-
-Verhältnis zum Urheberrechtsgesetz
-§ 25. Der geschäftlichen Verwertung von Topographien stehen Urheberrechte an Werken der Literatur nach § 2 Z 3 des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, und verwandte Schutzrechte für Lichtbilder nach § 73 des Urheberrechtsgesetzes nicht entgegen.
-
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12034573","since":"1988-10-01"} -->
 
 **Zitierungen**
 § 26. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40059600","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+§ 26a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40059601","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+
+**Übergangsbestimmungen**
+§ 26b. (1) Auf vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereichte Aberkennungsanträge ist § 14 Abs. 3 und 4 in der vor In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(2) §§ 145a und 145b des Patentgesetzes 1970 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 sind sinngemäß anzuwenden, wenn die Entscheidung der Beschwerdeabteilung nach dem vor dem In-Kraft-Treten des genannten Bundesgesetzes liegenden Tag gefasst wird.
+(3) Auf vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingebrachte Klagen sind § 150 Abs. 3, § 156 und § 161 des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
+(4) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, ist § 9 Abs. 3 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, sind § 132 Abs. 1 und 3 und § 168 Abs. 1, 2 und 3 erster Satz des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden. Für Wiedereinsetzungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist § 17 letzter Halbsatz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40064766","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
@@ -242,10 +253,9 @@ Inkrafttreten
 (5) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12034575","since":"1988-10-01"} -->
+<!-- {"label":"§ 28","id":"NOR40059603","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
-Vollziehung
+**Vollziehung**
 § 28. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 17, soweit dieser die sinngemäße Anwendung des § 168 Abs. 6 des Patentgesetzes 1970 vorsieht, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
-- 2. hinsichtlich der §§ 21 bis 24 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
-- 3. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für wirtschaftliche Angelegenheiten.
+- 1. hinsichtlich der §§ 21 bis 24 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
+- 2. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für wirtschaftliche Angelegenheiten.
