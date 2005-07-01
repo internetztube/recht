@@ -54,7 +54,7 @@ Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 (3) Im Gebiet der im Abs. 1 genannten Ortsgemeinden bleiben die bisherigen staatsvertraglichen Regelungen über den Zollausschluß und die Anwendung des in der Bundesrepublik Deutschland geltenden Zollrechts insoweit unberührt, als sie nicht durch den Beitritt überholt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40051420","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40064716","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 Begriffsbestimmungen
 § 4. (1) Die im Artikel 4 ZK enthaltenen Begriffsbestimmungen gelten auch in den nicht unmittelbar den Zollkodex betreffenden Bestimmungen des Zollrechts.
@@ -154,7 +154,7 @@ wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 (4) Auf das Verfahren der Zollstellen in den Fällen der Abs. 1 bis 3 findet das Zollrecht sinngemäß Anwendung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40047799","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40064720","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 Öffnungszeiten
 § 10. (1) Waren können vorbehaltlich der Abs. 2 bis 4 auf den Amtsplätzen der Zollstellen nur während der Öffnungszeiten der Zollstellen gestellt und abgefertigt werden. Die Öffnungszeiten sind von den Zollämtern zu bestimmen und durch Anschlag am Amtsplatz kundzumachen. Dabei sind bei an der Zollgrenze gelegenen Zollstellen die Öffnungszeiten der gegenüberliegenden Zollstellen des Drittstaates, bei Zollstellen für den Eisenbahn-, Post-, Schiffs- oder Luftverkehr die Bedürfnisse dieser Verkehre zu berücksichtigen; außerdem können unterschiedliche Öffnungszeiten für verschiedene Arten des Verfahrens vorgesehen werden.
@@ -165,7 +165,7 @@ wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 (4) Die Gestellung und Anmeldung von Waren durch andere Form der Willensäußerung (Artikel 233 ZK-DVO) ist auch außerhalb der Öffnungszeiten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40064722","since":"2005-06-10","amended_by":"BGBl. I Nr. 34/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40064724","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 Amtsplatz
 § 11. (1) Für jede Zollstelle sind nach Maßgabe der Bedürfnisse des Warenverkehrs Räume, Verkehrsflächen, Umschlageinrichtungen und sonstige Anlagen als Amtsplatz für die Prüfung gestellter Waren zu bestimmen. Bahnhöfe, öffentliche Häfen und Länden, Flugplätze, Freizonen und Freilager bilden in ihrer gesamten Ausdehnung den Amtsplatz einer dort eingerichteten Zollstelle; in ausgedehnten Anlagen hat die Zollstelle unter Berücksichtigung der Bedürfnisse des Betreibers jene Teile des Amtsplatzes zu bestimmen, in die Waren zur Vornahme einer Beschau verbracht werden müssen (Beschauplätze).
@@ -399,23 +399,23 @@ Nachschauen
 (2) Die der gewerbsmäßigen Beförderung von Personen oder Waren über die Zollgrenze dienenden Unternehmen sind verpflichtet, den Zollstellen und Zollorganen über Aufforderung für Zwecke der Ausübung der Zollaufsicht Auskünfte über ihnen vorliegende Daten wie Name, Herkunft und Bestimmung der beförderten Personen sowie über Herkunft, Bestimmung, Versender und Empfänger der beförderten Waren zu geben und den Zollorganen Einblick in die diesbezüglich vorhandenen Aufzeichnungen zu gestatten, selbst wenn diese automationsunterstützt geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40043948","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 31","id":"NOR40061873","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
 Überwachung im Luftverkehr
 § 31. (1) Aus Drittstaaten eingeflogene oder zum Abflug nach Drittstaaten bestimmte Luftfahrzeuge dürfen im Anwendungsgebiet nur landen oder abfliegen
 - 1. auf einem Flugplatz, auf dem eine Zollstelle eingerichtet ist (Zollflugplatz), oder
 - 2. außerhalb eines solchen Flugplatzes nach Maßgabe des § 21 Abs. 1 und 2, zur und nach Hilfeleistung bei Elementarereignissen oder Unglücksfällen sowie im Falle akuter Krankheits- oder anderer medizinisch begründeter Fälle.
 (2) Vor der Landung und nach dem Abflug im Sinn des Abs. 1 dürfen aus dem Luftfahrzeug im Anwendungsgebiet Waren nur mit Zustimmung der Zollstelle abgeworfen werden. Die Zustimmung ist zu erteilen, wenn sichergestellt ist, daß der zollamtlichen Überwachung unterliegende Waren dem vorgesehenen Zollverfahren zugeführt werden.
-(3) Von Notlandungen, Notabwürfen und Notabsprüngen ist die nächstgelegene Zollstelle, allenfalls im Weg der nächstgelegenen Dienststelle der Zollverwaltung, der Sicherheitsbehörden, der Bundespolizei oder der Bundesgendarmerie, zu verständigen. Zur Wahrung der zollamtlichen Überwachung sind einschreitende Zoll- oder Sicherheitsorgane befugt, in die die Waren betreffenden Aufzeichnungen Einsicht zu nehmen und das Luftfahrzeug und die Waren unter Aufsicht zu nehmen.
+(3) Von Notlandungen, Notabwürfen und Notabsprüngen ist die nächstgelegene Zollstelle, allenfalls im Weg der nächstgelegenen Dienststelle der Zollverwaltung, der Sicherheitsbehörden, der Bundespolizei, zu verständigen. Zur Wahrung der zollamtlichen Überwachung sind einschreitende Zoll- oder Sicherheitsorgane befugt, in die die Waren betreffenden Aufzeichnungen Einsicht zu nehmen und das Luftfahrzeug und die Waren unter Aufsicht zu nehmen.
 (4) Der Halter eines Zollflugplatzes hat auf diesem unter Beachtung diesbezüglichen Gemeinschaftsrechts Sorge zu tragen, daß ein Bereich eingerichtet ist, in dem sich Personen vor der Anmeldung von Waren anläßlich der Ankunft aus Drittstaaten oder nach der Anmeldung von Waren anläßlich des Abflugs nach Drittstaaten oder zwischen der Ankunft und dem Abflug aufhalten und Waren während dieser Zeiten aufbewahrt werden können. Der Verkehr zwischen diesem Bereich und dem übrigen Anwendungsgebiet ist nur über die von der Zollstelle zugelassenen Zu- und Abgänge gestattet. Diese sind vom Flugplatzhalter unter Sperre oder Aufsicht zu halten, soweit sie nicht durch Behördenorgane überwacht werden. Personen dürfen sich in diesem Bereich nur aufhalten, wenn ihnen der Zutritt nach den für die Benützung des Zivilflugplatzes geltenden Rechtsvorschriften gestattet ist und sie sich als berechtigt ausweisen können.
 (5) Wer in dem im Abs. 4 bezeichneten Bereich Waren oder Dienstleistungen anbietet, hat dies der Zollstelle anzuzeigen. Die Abgabe von Waren, die der zollamtlichen Überwachung unterliegen, bedarf der Bewilligung der Zollstelle. Diese ist nur zu erteilen, wenn der Anbieter Gewähr für die Einhaltung der Zollvorschriften bietet und gewährleistet ist, daß die Abgabe solcher Waren nur an Personen erfolgt, die unmittelbar danach im Luftverkehr nach Drittstaaten reisen und keine Gelegenheit haben, die Waren im Zollgebiet der Gemeinschaft zu belassen. Bei der Abgabe von Waren sind gesetzliche Ausfuhrverbote zu beachten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12053836","since":"1995-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40061874","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
 
-Überwachung im Schiffsverkehr
+**Überwachung im Schiffsverkehr**
 § 32. (1) Außerhalb von Zollstraßen im Sinn des § 20 Abs. 2 Nr. 2 und 3 ist das Anhalten, Festmachen und Auslaufen von Wasserfahrzeugen im grenzüberschreitenden Verkehr nur nach Maßgabe des § 21 Abs. 1 und 2 gestattet. Die gesetzlichen Vorschriften über den Grenzübertritt von Personen bleiben unberührt. Dies gilt nicht, wenn ein Wasserfahrzeug aus zwingenden nautischen oder betrieblichen Gründen oder zur Hilfeleistung bei Elementarereignissen oder Unglücksfällen anhalten muß.
-(2) Der Schiffsführer hat die nächstgelegene Dienststelle der Zollverwaltung, der Sicherheitsbehörden, der Bundespolizei oder der Bundesgendarmerie von Vorgängen im Sinn des Abs. 1 unverzüglich zu verständigen.
+(2) Der Schiffsführer hat die nächstgelegene Dienststelle der Zollverwaltung, der Sicherheitsbehörden, der Bundespolizei von Vorgängen im Sinn des Abs. 1 unverzüglich zu verständigen.
 (3) Für Zwecke von Aufsichtsmaßnahmen nach § 22 Abs. 1 Nr. 2 bis 4 hat der Schiffsführer
 - 1. den Zollorganen, wenn sie ihn mit den im Schiffsverkehr üblichen Zeichen dazu auffordern, das Betreten und Verlassen des Wasserfahrzeuges zu ermöglichen;
 - 2. die Zollorgane unentgeltlich vom Land zum Wasserfahrzeug und zurück zu befördern;
@@ -1014,7 +1014,7 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 (5) Zinsen auf Ausgleichszinsen, Aussetzungszinsen, Kreditzinsen oder Säumniszinsen sind nicht zu erheben.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40018994","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 99","id":"NOR40064736","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 Kommissionsgebühren
 § 99. (1) Den Kommissionsgebühren (§ 98 Abs. 1 Z 1 Buchstabe a) unterliegt
@@ -1026,7 +1026,7 @@ Kommissionsgebühren
 (4) Schuldner der Kommissionsgebühren ist, wer die Amtshandlung beantragt hat. Liegt kein solcher Antrag vor, so ist Kostenpflichtiger, wer die Waren im Zeitpunkt des Beginnes der kostenpflichtigen Amtshandlung in Gewahrsam hatte, in den Fällen der ständigen Überwachung nach § 28 Nr. 3 der Begünstigte.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40043950","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 100","id":"NOR40064737","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
 Kostenschuldner
 § 100. Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
