@@ -24,6 +24,14 @@ d) in Besitzstreitigkeiten.
 Zum Abschlusse eines solchen Vergleiches ist die gleichzeitige Anwesenheit von wenigstens zwei Vertrauensmännern erforderlich.
 Von Vergleichen, durch welche das Eigentum an einer grundbücherlich eingetragenen Liegenschaft oder an Teilen derselben übertragen wird oder ein Grundbuchskörper eine Änderung erfährt, hat das Vermittlungsamt von Amts wegen dem Vermessungsbeamten Mitteilung zu machen. Der Vergleichsverhandlung kann in derartigen Fällen zum Zwecke der Darstellung der Liegenschaftsgrenzen auf Antrag der Parteien ein zur Verfassung und Beglaubigung geometrischer Pläne (Situationspläne) ermächtigter Sachverständiger beigezogen werden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40060591","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+
+**§ 2.**
+Die Partei, die einer Ladung vor das Vermittlungsamt nicht Folge leisten will oder aus einem ihr bis dahin bekannt gewordenen Grunde nicht Folge leisten kann, muß dies spätestens am Tage vor der anberaumten Vergleichsverhandlung bei dem Vermittlungsamte anzeigen, widrigens gegen sie vom Vermittlungsamte im Falle des Nichterscheinens eine Geldstrafe von einer halben bis fünf Kronen verhängt werden kann. Solche Geldstrafen werden wie die Geldleistungen eingetrieben, die nach einem gültigen Gemeindebeschlusse für Gemeindezwecke stattzufinden haben, und verfallen zu Gunsten des Armenfonds der Gemeinde, in der die Vergleichsverhandlung angeordnet war.
+Die Anwendung von Zwangsmitteln gegen Parteien, die der Ladung keine Folge leisten, ist unzulässig. Daß die Parteien vor dem Vermittlungsamte zu erscheinen nicht verpflichtet sind, gegen sie aber wegen versäumter oder verspäteter Anzeige des Nichterscheinens Geldstrafen verhängt werden können sowie der Betrag dieser Geldstrafen ist den Parteien bei der Ladung bekanntzugeben.
+Aktive Heeresangehörige und Mitglieder der Bundespolizei sind durch das unmittelbar vorgesetzte Kommando zu laden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12019826","since":"1869-11-15"} -->
 
@@ -86,11 +94,3 @@ Alle vor dem Vermittlungsamte aufgenommenen Protokolle, die bei demselben überr
 <!-- {"label":"§ 11","id":"NOR12019834","since":"1869-11-15"} -->
 
 § 11. Die Minister der Justiz, des Innern und der Finanzen sind mit dem Vollzuge dieses Gesetzes beauftragt.
-
-## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12019825","since":"1920-07-28","amended_by":"StGBl. Nr. 321/1920"} -->
-
-§ 2.
-Die Partei, die einer Ladung vor das Vermittlungsamt nicht Folge leisten will oder aus einem ihr bis dahin bekannt gewordenen Grunde nicht Folge leisten kann, muß dies spätestens am Tage vor der anberaumten Vergleichsverhandlung bei dem Vermittlungsamte anzeigen, widrigens gegen sie vom Vermittlungsamte im Falle des Nichterscheinens eine Geldstrafe von einer halben bis fünf Kronen verhängt werden kann. Solche Geldstrafen werden wie die Geldleistungen eingetrieben, die nach einem gültigen Gemeindebeschlusse für Gemeindezwecke stattzufinden haben, und verfallen zu Gunsten des Armenfonds der Gemeinde, in der die Vergleichsverhandlung angeordnet war.
-Die Anwendung von Zwangsmitteln gegen Parteien, die der Ladung keine Folge leisten, ist unzulässig. Daß die Parteien vor dem Vermittlungsamte zu erscheinen nicht verpflichtet sind, gegen sie aber wegen versäumter oder verspäteter Anzeige des Nichterscheinens Geldstrafen verhängt werden können sowie der Betrag dieser Geldstrafen ist den Parteien bei der Ladung bekanntzugeben.
-Aktive Heeresangehörige und Mitglieder der Gendarmerie und Sicherheitswache sind durch das unmittelbar vorgesetzte Kommando zu laden.
