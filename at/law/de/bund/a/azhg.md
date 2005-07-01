@@ -345,7 +345,7 @@ zu Tode kommt.
 (4) (Anm.: Tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40048833","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40067156","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Rückerstattung und Ersatz zu Unrecht empfangener Leistungen**
 § 29. (1) Personen, deren Auslandseinsatzbereitschaft aus Gründen des § 25 Abs. 4 Z 1 und 2 vorzeitig endet, haben, sofern während ihrer Auslandseinsatzbereitschaft
@@ -354,6 +354,7 @@ zu Tode kommt.
 bezogenen Bereitstellungsprämien rückzuerstatten.
 (2) Zu Unrecht empfangene Beträge nach diesem Teil (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen wurden, dem Bund zu ersetzen.
 (3) Bei der Hereinbringung der rückzuerstattenden Bereitstellungsprämien sowie von Übergenüssen ist § 55 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, anzuwenden.
+(4) Abs. 1 ist nicht anzuwenden, wenn die mangelnde Eignung gemäß § 25 Abs. 4 Z 2 auf Grund eines Dienstunfalls festgestellt wurde.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40048834","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
