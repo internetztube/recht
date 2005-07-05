@@ -293,17 +293,22 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40032809","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40065527","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
+**In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
 (2) § 10 Abs. 1 und 2 in der Fassung des BGBl. I Nr. 108/2002 ist auf die Revision von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2001 beginnen.
+(3) § 10 Abs. 2, § 13, § 17 Abs. 1, § 18 und § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. Auf vor diesem Tag gestellte Anträge auf Zulassung als Revisor oder auf Anerkennung der Berechtigung von Revisionsverbänden, für die ihnen angehörigen Genossenschaften Revisoren zu bestellen, ist § 13 bzw. § 23 in der am 31. Dezember 2005 geltenden Fassung weiter anzuwenden. § 10 Abs. 2 in der Fassung des BGBl. I Nr. 59/2005 ist auf die Revision von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2005 beginnen.
+(4) Der Bundesminister für Jusitz hat der Vereinigung österreichischer Revisionsverbände (§ 23 Abs. 2) alle zur Weiterführung der Revisorenliste (§ 13 Abs. 2 und 3) notwendigen Informationen zur Verfügung zu stellen.
 
 ## Art. 5 § 1
-<!-- {"label":"Art. 5 § 1","id":"NOR12039208","since":"1998-01-01"} -->
+<!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
+**Artikel V**
 **Schluß- und Übergangsbestimmungen**
 **Inkrafttreten**
-§ 1. Dieses Bundesgesetz tritt mit 1. Jänner 1998 in Kraft.
+§ 1. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1998 in Kraft.
+(2) Artikel V § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## Art. 5 § 2
 <!-- {"label":"Art. 5 § 2","id":"NOR12039209","since":"1998-01-01"} -->
