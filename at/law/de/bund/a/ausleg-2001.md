@@ -114,7 +114,7 @@ Gemeinsame Bestimmungen über die Besoldung
 § 10. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40047441","since":"2003-12-31","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40065400","since":"2005-07-05","amended_by":"BGBl. I Nr. 58/2005"} -->
 
 In- und Außerkrafttreten
 § 11. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 5 Abs. 3 und § 11 Abs. 5, mit 1. Juli 2001 in Kraft.
@@ -122,6 +122,7 @@ In- und Außerkrafttreten
 (2a) § 2 Abs. 1, § 3 Abs. 5 und 6, § 6, § 7 Abs. 1 sowie § 12 Abs. 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2002 treten mit 1. Dezember 2002 in Kraft.
 (2b) § 2 Abs. 3, § 3 Abs. 5, § 4 Abs. 3 und 4, § 5 Abs. 5, § 6 sowie § 7 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003, treten mit 1. Jänner 2004 in Kraft.
 (2c) § 5 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003 tritt mit 1. Jänner 2005 in Kraft.
+(2d) § 1 Abs. 1, § 2 Abs. 2, § 4 Abs. 1 und § 5 Abs. 4a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2005, treten mit 1. Juli 2005 in Kraft.
 (3) Mit Ablauf des 30. Juni 2001 treten außer Kraft
 - 1. das Auslandseinsatzgesetz (AuslEG), BGBl. Nr. 233/1965,
 - 2. Art. XII des Bundesgesetzes vom 15. Juli 1971, mit dem wehrrechtliche Bestimmungen neuerlich geändert werden, BGBl. Nr. 272, soweit er sich auf das Auslandseinsatzgesetz bezieht,
@@ -132,6 +133,7 @@ In- und Außerkrafttreten
 - 7. Art. II des Bundesgesetzes vom 7. Juni 1990, mit dem das Bundesgesetz über die Entsendung von Angehörigen des Bundesheeres zur Hilfeleistung in das Ausland geändert wird, BGBl. Nr. 328, und
 - 8. Art. XXXIV der Exekutionsordnungs-Novelle 1991, BGBl. Nr. 628, soweit er sich auf das Auslandseinsatzgesetz bezieht.
 (4) § 12 Abs. 4 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+(4a) § 12 Abs. 5 und 6 tritt mit Ablauf des 30. Juni 2005 außer Kraft.
 (5) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 12
