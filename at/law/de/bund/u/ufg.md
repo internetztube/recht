@@ -53,7 +53,7 @@ language_status: "official"
 - 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40058502","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40065349","since":"2005-07-05","amended_by":"BGBl. I Nr. 57/2005"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
@@ -74,7 +74,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2008 neuerlich zugesagt oder vergeben werden.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
-(2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung.
+(2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
 - 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
 - 2. Aufträge nach § 24 Z 4 und 5 sowie § 27a;
@@ -637,7 +637,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40058519","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 53","id":"NOR40065351","since":"2005-07-05","amended_by":"BGBl. I Nr. 57/2005"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -653,3 +653,4 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 - 1. § 6 Abs. 2, § 6 Abs. 2a letzter Satz, § 17 Abs. 1 Z 2a, § 35, § 39 Abs. 1, 3 bis 5, § 42 Abs. 1, § 43 Abs. 1 und 3, § 46 Abs. 3, § 51 Abs. 5f sowie § 52 treten mit 1. Jänner 2005 in Kraft.
 - 2. § 11 Abs. 3 Z 5 tritt mit 27. März 2002 in Kraft. Zugleich tritt § 11 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2002 außer Kraft.
 - 3. § 13 Abs. 4 bis 6, § 43 Abs. 3 und § 46 Abs. 3 treten mit 21. August 2003 in Kraft.
+(11) § 24 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2005 tritt mit 1. Juli 2005 in Kraft.
