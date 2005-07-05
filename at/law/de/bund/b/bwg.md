@@ -371,10 +371,10 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (6) Die Abwickler haben die Gläubiger jährlich durch Veröffentlichung in den Bekanntmachungsblättern gemäß Abs. 3 über den Stand der Abwicklung zu unterrichten. Bekannte Gläubiger, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen Mitgliedstaat als Österreich haben, sind einzeln zu unterrichten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40020543","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40065498","since":"2005-07-05"} -->
 
 **Beziehungen zu Drittländern**
-§ 8. (1) Die FMA hat der Europäischen Kommission mitzuteilen:
+§ 8. (1) Die FMA hat der Europäischen Kommission und den zuständigen Behörden der anderen Mitgliedstaaten mitzuteilen:
 - 1. Jede Konzessionserteilung gemäß § 4; wird einem direkten oder indirekten Tochterunternehmen eines oder mehrerer Unternehmen, die ausländische Kreditinstitute sind, die Konzession erteilt, so ist der Aufbau der Gruppe zusätzlich anzugeben;
 - 2. jeden Erwerb einer Beteiligung an einem in Österreich zugelassenen Kreditinstitut, durch den das Kreditinstitut zu einem Tochterunternehmen eines ausländischen Kreditinstitutes wird;
 - 3. Schwierigkeiten, auf die ein österreichisches Kreditinstitut bei der Niederlassung oder bei der Ausübung von Bankgeschäften in einem Drittland stößt;
@@ -1566,7 +1566,7 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 (4) Werden die in den Abs. 1 und 2 festgelegten Grenzen überschritten, so sind in Höhe der über diese Grenzen hinausgehenden qualifizierten Beteiligungen anrechenbare Eigenmittel zu halten. Werden sowohl die Grenze des Abs. 1 als auch des Abs. 2 überschritten, so ist nur die höhere der beiden Überschreitungen maßgeblich.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40064477","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 30","id":"NOR40065499","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **VI. Kreditinstitutsgruppe**
 § 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein übergeordnetes Institut (Kreditinstitut oder eine Finanz-Holdinggesellschaft) mit Sitz im Inland bei einem oder mehreren Kreditinstituten, Finanzinstituten, Wertpapierfirmen oder Unternehmen mit bankbezogenen Hilfsdiensten (nachgeordnete Institute) mit Sitz im Inland oder Ausland
@@ -1603,7 +1603,7 @@ Die Errichtung des Früherkennungssystems und die Unterstützung bei wirtschaftl
 (9a) Unterliegt ein Kreditinstitut, dessen Mutterunternehmen ein Kreditinstitut im Sinne von Art. 1 Nummer 1 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2000/28/EG oder eine Finanz-Holdinggesellschaft mit Sitz außerhalb der Gemeinschaft ist, keiner Aufsicht auf konsolidierter Basis gemäß § 24 Abs. 1 oder 4, so
 - 1. hat die FMA zu prüfen, ob dieses Kreditinstitut einer Aufsicht auf konsolidierter Basis durch die zuständige Behörde des Drittlandes unterliegt und diese Aufsicht den Grundsätzen des § 24 BWG entspricht;
 - 2. hat die FMA, falls keine gleichwertige Beaufsichtigung stattfindet, die Bestimmungen des § 24 BWG auf das Kreditinstitut anzuwenden. In diesem Fall hat die FMA nach Konsultation der zuständigen Behörden eines Drittlandes diese Überprüfung auf Wunsch des Mutterunternehmens, eines in der Gemeinschaft zugelassenen Unternehmens oder auf eigene Initiative vorzunehmen;
-- 3. kann die FMA, falls die Anwendung dieser Aufsichtstechnik angemessen ist und die zuständige Behörden des Drittlandes zustimmen, zur Erreichung der Ziele der Aufsicht auf konsolidierter Basis, verlangen, dass eine Finanz Holdinggesellschaft mit Sitz in der Europäischen Gemeinschaft gegründet wird und die Bestimmungen über die Aufsicht auf konsolidierter Basis auf den konsolidierten Abschluss dieser Holding anwenden. Die Anwendung dieser Aufsichtstechnik ist den zuständigen Behörden des Drittlandes und der Europäischen Kommission mitzuteilen.
+- 3. kann die FMA, falls die Anwendung dieser Aufsichtstechnik angemessen ist und die zuständige Behörden des Drittlandes zustimmen, zur Erreichung der Ziele der Aufsicht auf konsolidierter Basis, verlangen, dass eine Finanz Holdinggesellschaft mit Sitz in der Europäischen Gemeinschaft gegründet wird und die Bestimmungen über die Aufsicht auf konsolidierter Basis auf den konsolidierten Abschluss dieser Holding anwenden. Die Anwendung dieser Aufsichtstechnik ist von der FMA den zuständigen Behörden des Drittlandes, der Europäischen Kommission und den zuständigen Behörden der anderen Mitgliedstaaten mitzuteilen.
 (10) Unterlagen und Auskünfte gemäß Abs. 7 und 9 umfassen folgende Bereiche der Konsolidierung und der bankbetrieblich notwendigen Erfassung, Ermittlung und Auswertung von Kreditrisiken, sowohl konsolidiert als auch bei den einzelnen Instituten:
 - 1. Aktiv- und Passivposten sowie Positionen der Ertragsrechnung,
 - 2. außerbilanzmäßige Geschäfte,
@@ -2971,7 +2971,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 33/2005)
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40061619","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 103","id":"NOR40065504","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -3104,6 +3104,12 @@ Bis zum 31. Dezember 1999 hat das übergeordnete Kreditinstitut auch für Mutter
 Revisoren, die gemäß den bis zum Inkrafttreten dieser Bestimmung geltenden Vorschriften zur Bankprüfung befugt waren und diese Pflichtprüfungstätigkeit tatsächlich ausgeübt haben, gelten als zugelassene Revisoren im Sinne des § 13 GenRevG 1997. Diese Zulassung als Bankprüfer ist von den Revisoren bis zum 30. September 1999 unter Nachweis der bisherigen Tätigkeit dem Bundesministerium für Justiz zu melden und von diesem in der Liste der zugelassenen Revisoren (§ 13 Abs. 2 GenRevG 1997) ersichtlich zu machen. Die zur Bankprüfung berechtigten Revisoren sind bei der Eintragung in die Liste der zugelassenen Revisoren mit einem Zusatz zu kennzeichnen, der auf die Berechtigung zur Bankprüfung gemäß § 61 BWG hinweist.
 - 28c. Die §§ 43 Abs. 1, 44 Abs. 1, 59a und 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 sind erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen.
 - 28d. § 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 muss von übergeordneten Kreditinstuten, von denen lediglich Schuldtitel zum Handel an einem geregelten Markt im Sinne des § 2 Z 37 BWG zugelassen sind oder deren Wertpapiere zum öffentlichen Handel in einem Nichtmitgliedstaat zugelassen sind und die zu diesem Zweck seit einem Geschäftsjahr, das vor dem 11. September 2002 begonnen hat, international anerkannte Standards anwenden, erst für Geschäftsjahre angewandt werden, die nach dem 31. Dezember 2006 beginnen. In diesem Fall ist § 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 weiterhin anwendbar.
+- 28e. (zu § 61 Abs. 2, § 62 Z 4 und 6a)
+§ 61 Abs. 2 und § 62 Z 4 und 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2005 beginnen, auch wenn der Bankprüfer bereits vor diesem Zeitpunkt unter Anwendung der früher geltenden Rechtslage bestellt wurde.
+- 28f. (zum Entfall von § 62 Z 2)
+§ 62 Z 2 ist auf die Prüfung von Geschäftsjahren nicht mehr anzuwenden, die nach dem 31. Dezember 2005 beginnen, auch wenn der Bankprüfer bereits vor diesem Zeitpunkt unter Anwendung der früher geltenden Rechtslage bestellt wurde.
+- 28g. (zu § 62a und Entfall von § 63 Abs. 8):
+§ 62a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 ist auf die Prüfung von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2005 beginnen, auch wenn der Bankprüfer bereits vor diesem Zeitpunkt unter Anwendung der früher geltenden Rechtslage bestellt wurde. § 63 Abs. 8 ist auf die Prüfung von Geschäftsjahren nicht mehr anzuwenden, die nach dem 31. Dezember 2005 beginnen, auch wenn der Bankprüfer bereits vor diesem Zeitpunkt unter Anwendung der früher geltenden Rechtslage bestellt wurde.
 - 29. (zu § 63 Abs. 1)
 § 63 Abs. 1 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1994 beginnen.
 - 29a. § 23 Abs. 13 , § 23 Abs. 14 Z 8, § 24 Abs. 1, § 30 Abs. 7a, § 30 Abs. 9a, § 63 Abs. 4 Z 2b, § 69, § 70 Abs. 4, § 70a Abs. 5 und § 73 Abs. 3 sind erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen.
@@ -3141,7 +3147,7 @@ Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, d
 Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 gelten für neu abgeschlossene Spareinlagenverträge ab dem 1. November 2000. Bei zu diesem Zeitpunkt bestehenden Sparbüchern, die nicht auf Namen des Kunden lauten, insbesondere Überbringersparbücher, dürfen unbeschadet § 40 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 Ein- und Auszahlungen nach dem 30. Juni 2002 nur erfolgen, wenn zuvor die in § 31 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 genannten Voraussetzungen erfüllt wurden.
 
 ## § 103c
-<!-- {"label":"§ 103c","id":"NOR40050310","since":"2004-01-01","amended_by":"BGBl. I Nr. 13/2004"} -->
+<!-- {"label":"§ 103c","id":"NOR40065505","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 103c. Nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2001 gelten folgende Übergangsbestimmungen:
 - 1. Die Strafbarkeit von Verwaltungsübertretungen gemäß §§ 98 und 99 in der bis 31. März 2002 geltenden Fassung wird durch das In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2001 nicht berührt; derartige Übertretungen bleiben nach §§ 98 und 99 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 97/2001 strafbar.
@@ -3156,7 +3162,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 - 10. Die Meldung gemäß § 73 Abs. 6 samt Anlage hat erstmals für den Bilanzstichtag des letzten Geschäftsjahres zu erfolgen, das vor dem 1. Jänner 2001 endet; hierbei ist die in § 73 Abs. 6 genannte Frist nicht anzuwenden.
 - 11. Die Meldungen gemäß § 74 Abs. 7 und 8 haben erstmals für das erste Kalendervierteljahr des Jahres 2002 zu erfolgen.
 - 12. Die Bestimmungen des § 75 Abs. 1 Z 4 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2002 enden.
-- 13. Der Ausschließungsgrund gemäß § 62 Z 6a ist auf jene Bankprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2005 beginnt.
+- 13. Der Ausschließungsgrund gemäß § 62 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2004 ist auf jene Bankprüfer nicht anzuwenden, die bis zum 31. Dezember 2005 für das erste nach dem 31. Dezember 2005 beginnende Geschäftsjahr bestellt wurden.
 - 14. Soweit in den in § 107 Abs. 25 genannten Bestimmungen auf die FMA Bezug genommen wird, tritt bis zum 31. März 2002 an die Stelle der FMA der Bundesminister für Finanzen.
 
 ## § 103d
@@ -3209,7 +3215,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40064528","since":"2005-06-10","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 107","id":"NOR40065506","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3263,6 +3269,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (45) § 1 Abs. 3, § 21 Abs. 1 Z 8 und Abs. 4 bis 6 in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
 (46) § 2 Z 59 und 60, § 66, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2005 treten mit 1. Juni 2005 in Kraft.
 (47) § 22 Abs. 6c, § 22c Abs. 4, § 23 Abs. 1 Z 2, Abs. 7 Z 5, Abs. 8 Z 1 und Abs. 8a Z 1, § 30 Abs. 7, Abs. 8, Abs. 9 und Abs. 10, § 39 Abs. 2a, § 42 Abs. 2 Z 2 und Abs. 6, der Entfall von § 43 Abs. 3, § 44 Abs. 1, 4 und 5a, der Entfall von § 63 Abs. 1a und Abs. 1b, § 63 Abs. 1c, Abs. 2, Abs. 3, Abs. 4 Z 2 bis 4, Abs. 5, Abs. 6, Abs. 6a und Abs. 7, § 65 Abs. 1 und Abs. 3a, § 68 Abs. 1, § 70 Abs. 1, § 73 Abs. 1 Z 15, § 75 Abs. 3 und Abs. 5a, § 93a Abs. 4 und 5, § 98 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2005 treten mit 1. Juli 2005 in Kraft. § 102a Abs. 8 tritt mit 1. Juli 2005 außer Kraft.
+(48) § 61 Abs. 2, § 62 Z 4 und 6a und § 62a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. § 62 Z 2 und § 63 Abs. 8 treten mit 1. Jänner 2006 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
