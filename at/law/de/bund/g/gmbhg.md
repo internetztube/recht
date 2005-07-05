@@ -1085,12 +1085,13 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40021079","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 127","id":"NOR40065370","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 127.
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
 (2) § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 und der durch dieses Bundesgesetz angeordnete Entfall des § 93 Abs. 2 treten mit 1. Jänner 2002 in Kraft.
 (3) § 122 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 tritt mit 1. Jänner 2002 in Kraft.
+(4) § 30a, § 30b Abs. 1a, § 30e Abs. 1, § 30g Abs. 3, 4, 4a und 5, § 30h Abs. 1, § 30j Abs. 5 Z 10 und § 30k Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. § 30a ist nur auf nach diesem Zeitpunkt gewählte oder entsandte Aufsichtsräte anzuwenden. § 30k Abs. 1 gilt für den Konzernabschluss und den Konzernlagebericht von Geschäftsjahren, die nach dem 31. Dezember 2005 beginnen.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->

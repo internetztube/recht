@@ -2298,7 +2298,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 HGB sinngemäß, die §§ 268 bis 273 und 276 HGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40052999","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 262","id":"NOR40065362","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2313,6 +2313,7 @@ ERSTER ABSCHNITT
 (7) § 42 und § 255 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft; § 42 ist auf Gründungsprüfungen anzuwenden, über die der Bericht nach dem 31. Dezember 2002 erstattet wird.
 (8) § 57 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. August 2002 in Kraft.
 (9) § 2 Abs. 2, § 18, § 25 Abs. 2, § 29 Abs. 1, § 35, § 56 Abs. 1 und 3, § 88 Abs. 1, § 92 Abs. 3 und 5, § 102 Abs. 3, § 105 Abs. 2, § 108 Abs. 1, § 225g Abs. 3 und § 225m Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2004 treten am 8. Oktober 2004 in Kraft.
+(10) § 79 Abs. 1, § 86, § 87 Abs. 1a und 5, § 90 Abs. 1, § 92 Abs. 4 und 4a, § 93 Abs. 1, § 95 Abs. 5 Z 12, § 96 Abs. 3, § 125 Abs. 1 und § 127 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. § 86 ist nur auf nach diesem Zeitpunkt gewählte oder entsandte Aufsichtsratsmitglieder anzuwenden. § 92 Abs. 4a ist anzuwenden, sobald nach dem 1. Jänner 2006 ein Aufsichtsratsmitglied gewählt wird. Für die Zeit bis zu dieser Wahl ist § 92 Abs. 4 in der bis zum 31. Dezember 2005 geltenden Fassung anzuwenden. § 93 Abs. 1, § 96 Abs. 3, § 125 Abs. 1 und § 127 Abs. 3 gelten für den Konzernabschluss und den Konzernlagebericht von Geschäftsjahren, die nach dem 31. Dezember 2005 beginnen.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12027510","since":"1966-01-01"} -->
