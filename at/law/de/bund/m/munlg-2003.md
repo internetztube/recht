@@ -237,11 +237,12 @@ zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbes
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt ist, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40047399","since":"2003-12-31","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40065383","since":"2005-07-05","amended_by":"BGBl. I Nr. 58/2005"} -->
 
-In- und Außer-Kraft-Treten
+**In- und Außer-Kraft-Treten**
 § 18. (1) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 (2) Die §§ 6 und 19, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003, treten mit 1. Jänner 2004 in Kraft.
+(3) § 12 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2005 tritt mit 1. Juli 2005 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40047411","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
