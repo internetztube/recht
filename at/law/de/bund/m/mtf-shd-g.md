@@ -157,19 +157,19 @@ language_status: "official"
 § 50. Nähere Vorschriften über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über die Lehrpläne der Kurse, die Durchführung der Kursabschlußprüfungen, die Wiederholung dieser Prüfungen, ferner über die Zusammensetzung der Prüfungskommission und schließlich über Form und Inhalt der Kursabschlußzeugnisse sind nach Maßgabe der Erfordernisse des jeweiligen Sanitätshilfsdienstes vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40037539","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 51","id":"NOR40066070","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 § 51. Im Sinne der Bestimmungen des § 49 sind als Berufsbezeichnungen zu führen:
 - a) (Anm.: aufgehoben durch BGBl. I Nr. 30/2002)
-- b) "Stationsgehilfe" - "Stationsgehilfin" (§ 44 lit. b);
-- c) "Operationsgehilfe" - "Operationsgehilfin" (§ 44 lit. c);
-- d) "Laborgehilfe" - "Laborgehilfin" (§ 44 lit. d);
-- e) "Prosekturgehilfe" - "Prosekturgehilfin" (§ 44 lit. e);
-- f) "Ordinationsgehilfe" - "Ordinationsgehilfin" (§ 44 lit. f);
-- g) "Heilbadgehilfe" - Heilbadgehilfin" (§ 44 lit. g);
+- b) (Anm.: aufgehoben durch BGBl. I Nr. 69/2005)
+- c) “Operationsgehilfe” - “Operationsgehilfin” (§ 44 lit. c);
+- d) “Laborgehilfe” - “Laborgehilfin” (§ 44 lit. d);
+- e) “Prosekturgehilfe” - “Prosekturgehilfin” (§ 44 lit. e);
+- f) “Ordinationsgehilfe” - “Ordinationsgehilfin” (§ 44 lit. f);
+- g) “Heilbadgehilfe” - Heilbadgehilfin” (§ 44 lit. g);
 - h) (Anm.: aufgehoben durch BGBl. I Nr. 169/2002)
-- i) "Ergotherapiegehilfe" - "Ergotherapiegehilfin" (§ 44 lit. i),
-- k) "Desinfektionsgehilfe" - "Desinfektionsgehilfin" (§ 44 lit. k).
+- i) “Ergotherapiegehilfe” - “Ergotherapiegehilfin” (§ 44 lit. i),
+- k) “Desinfektionsgehilfe” - “Desinfektionsgehilfin” (§ 44 lit. k).
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40037540","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
