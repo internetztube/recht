@@ -2483,6 +2483,15 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (3) Mit Ablauf des 31. Dezember 2008 treten § 118a und die in § 184 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme der lit. c des § 68 Z 3 und des § 118a – wieder in Kraft.
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu § 96 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2004 in Kraft zu setzen.
 
+## § 213
+<!-- {"label":"§ 213","id":"NOR40066237","since":"2005-07-06","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 71/2005 (33. Novelle)**
+§ 213. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2005 der § 1 Abs. 1 Z 17 lit. b sublit. cc sowie die §§ 2 Abs. 2 zweiter Satz und 6 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005;
+- 2. mit 1. Jänner 2006 die § 2 Abs. 1 Z 5, § 5 Abs. 3, § 6 Abs. 5 sowie die §§ 7a samt Überschrift, 8 Abs. 4 und 5, 17 Abs. 3, 19 Abs. 6 bis 8, 19a samt Überschrift, 20 Abs. 3, 20d samt Überschrift, 23 Abs. 1 und 2, 30a, die Überschrift des 3. Unterabschnittes zu Abschnitt II des zweiten Teiles sowie § 84 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005.
+(2) § 22 Abs. 5 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
