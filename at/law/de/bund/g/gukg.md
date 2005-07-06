@@ -29,7 +29,7 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40049953","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40066071","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 § 3. (1) Die Gesundheits- und Krankenpflegeberufe dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
 (2) Auf die Ausübung dieser Berufe findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
@@ -46,6 +46,10 @@ language_status: "official"
 - 10. Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 11. Sanitätergesetz - SanG, BGBl. I Nr. 30/2002,
 nicht berührt.
+(5) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
+- 1. nicht zur Ausübung der Pflegehilfe berechtigt sind und
+- 2. das Ausbildungsmodul gemäß Anlage 2 Punkt 2 der Vereinbarung über Sozialbetreuungsberufe absolviert haben,
+sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gemäß Anlage 2 Punkt 3 der Vereinbarung über Sozialbetreuungsberufe berechtigt. Der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Bestimmungen über die Durchführung des Ausbildungsmoduls gemäß Z 2, insbesondere über Lehrkräfte, Prüfungen und Zeugnisse, festzulegen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12140575","since":"1997-09-01"} -->
@@ -67,14 +71,14 @@ nicht berührt.
 (4) Bei freiberuflicher Berufsausübung (§ 36) sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12140577","since":"1997-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40066072","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Verschwiegenheitspflicht**
 § 6. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
 (2) Die Verschwiegenheitspflicht besteht nicht, wenn
 - 1. die durch die Offenbarung des Geheimnisses betroffene Person den Angehörigen eines Gesundheits- und Krankenpflegeberufes von der Geheimhaltung entbunden hat oder
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist oder
-- 3. Mitteilungen des Angehörigen eines Gesundheits- und Krankenpflegeberufes über den Versicherten an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
+- 3. Mitteilungen des Angehörigen eines Gesundheits- und Krankenpflegeberufes über den Versicherten an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12143565","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
@@ -108,19 +112,21 @@ alle Auskünfte über die von ihnen gesetzten gesundheits- und krankenpflegerisc
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten, Klienten oder pflegebedürftigen Menschen behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40049954","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40066073","since":"2005-07-06"} -->
 
 **Berufsausweis**
-§ 10. (1) Angehörigen der Gesundheits- und Krankenpflegeberufe, die
-- 1. gemäß § 36 zur freiberuflichen Berufsausübung berechtigt sind oder
-- 2. im Rahmen eines Dienstverhältnisses zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten, tätig sind,
-ist auf Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis auszustellen.
-(2) Der Ausweis hat insbesondere zu enthalten:
-- 1. die Berufsbezeichnung,
-- 2. den Vor- und Familiennamen sowie den Geburtsnamen,
-- 3. Datum und Ort der Geburt,
-- 4. die Staatsangehörigkeit und
-- 5. den Vermerk über eine allfällige Berechtigung zur freiberuflichen Berufsausübung.
+§ 10. (1) Angehörigen der Gesundheits- und Krankenpflegeberufe, die in Österreich zur Berufsausübung berechtigt sind, ist auf Antrag von der auf Grund
+- 1. des Hauptwohnsitzes,
+- 2. dann des Berufssitzes,
+- 3. dann des Dienstortes und
+- 4. schließlich des in Aussicht genommenen Ortes der beruflichen Tätigkeit
+zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis auszustellen.
+(2) Der Berufsausweis hat insbesondere zu enthalten:
+- 1. Vor- und Zunamen,
+- 2. Geburtsdatum,
+- 3. Staatsangehörigkeit,
+- 4. Berufsbezeichnung,
+- 5. Ausweisnummer.
 (3) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 11
@@ -475,7 +481,7 @@ zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40049962","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40066076","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Qualifikationsnachweis - außerhalb des EWR**
 § 31. (1) Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Krankenpflege, gilt als Qualifikationsnachweis, wenn
@@ -484,6 +490,9 @@ zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im
 (2) Abweichend von Abs. 1 gelten die §§ 29 und 30 für
 - 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem EWR-Vertragsstaat ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellt wurde, und
 - 2. EWR-Staatsangehörige, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellt wurde.
+(3) Abs. 1 ist auch auf eine Urkunde über eine erfolgreich absolvierte Ausbildung in der allgemeinen Krankenpflege anzuwenden, die
+- 1. von einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erworben wurde und
+- 2. nicht als Qualifikationsnachweis gemäß § 29 gilt.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40049963","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
@@ -555,7 +564,7 @@ zu beschränken.
 (7) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 6 ist eine Berufung nicht zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12142397","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+<!-- {"label":"§ 35","id":"NOR40066077","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Berufsausübung**
 § 35. (1) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege kann
@@ -566,13 +575,12 @@ zu beschränken.
 - 5. im Dienstverhältnis zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten und
 - 6. im Dienstverhältnis zu einer physischen Person
 erfolgen.
-(2) Eine Berufsausübung
-- 1. gemäß Abs. 1 Z 1 und 6 und
-- 2. in Einrichtungen gemäß Abs. 1 Z 5, die nicht unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehen,
-darf nur erfolgen, sofern der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege zur freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege gemäß § 36 berechtigt ist.
+(2) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege ist auch im Wege der Arbeitskräfteüberlassung nach den Bestimmungen des Arbeitskräfteüberlassungsgesetzes – AÜG, BGBl. Nr. 196/1988, unter der Voraussetzung zulässig, dass Beschäftiger im Sinne des § 3 Abs. 3 AÜG
+- 1. nicht mehr als 15 v.H. des Pflegepersonals durch Arbeitskräfteüberlassung einsetzen sowie
+- 2. die Pflegequalität und Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40029495","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40066078","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege
 § 36. (1) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
@@ -581,6 +589,7 @@ Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpfl
 - 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
 (2) Anlässlich der Meldung gemäß Abs. 1 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 40 einzuleiten.
 (3) Gegen eine Untersagung gemäß Abs. 2 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(3a) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 1 bei der Bezirksverwaltungsbehörde eingelangt ist.
 (4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege hat persönlich und unmittelbar zu erfolgen, allenfalls in Zusammenarbeit mit anderen Angehörigen von Gesundheitsberufen. Zur Unterstützung bei der Ausübung dieser beruflichen Tätigkeiten können Pflegehelfer herangezogen werden.
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 65/2002)
 
@@ -630,7 +639,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 (4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12140612","since":"1997-09-01"} -->
+<!-- {"label":"§ 41","id":"NOR40066079","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **4. Abschnitt**
 **Ausbildung**
@@ -639,6 +648,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 (2) Die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege hat mindestens 4 600 Stunden in Theorie und Praxis zu enthalten, wobei mindestens die Hälfte auf die praktische Ausbildung und mindestens ein Drittel auf die theoretische Ausbildung zu entfallen hat.
 (3) Die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege erfolgt an Schulen für allgemeine Gesundheits- und Krankenpflege.
 (4) An oder in Verbindung mit einer Krankenanstalt kann für Personen, die die neunte Schulstufe erfolgreich abgeschlossen haben, eine Vorbereitungsausbildung abgehalten werden, die der Vertiefung der Allgemeinbildung und der Vorbereitung auf die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege dient und nach den schulrechtlichen Vorschriften zu führen ist.
+(5) Die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege kann auch in Form einer Teilzeitausbildung absolviert werden, sofern die Qualität und Kontinuität der Ausbildung gewährleistet ist.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12140613","since":"1997-09-01"} -->
@@ -751,7 +761,7 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 (5) Die Schüler haben Anspruch auf ein monatliches Taschengeld, dessen Höhe nach Anhören der gesetzlichen Vertretung der Dienstnehmer vom Rechtsträger der Schule festzusetzen und zu leisten ist. Das Taschengeld ist im Krankheitsfalle für die Dauer von drei Monaten, längstens jedoch bis zum Ausscheiden aus der Schule weiterzuzahlen. Dieser Anspruch besteht nicht bei Absolvierung einer verkürzten Ausbildung gemäß §§ 44 bis 48.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12140621","since":"1997-09-01"} -->
+<!-- {"label":"§ 50","id":"NOR40066080","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 § 50. (1) Eine Schule für Gesundheits- und Krankenpflege darf nur auf Grund einer Bewilligung des Landeshauptmannes geführt werden.
 (2) Eine Bewilligung gemäß Abs. 1 ist zu erteilen, wenn nachgewiesen wird, daß
@@ -760,7 +770,7 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 - 3. die Schule an einer Krankenanstalt gemäß § 49 Abs. 2 errichtet oder die Verbindung zu einer Krankenanstalt gemäß § 49 Abs. 2 gegeben ist und
 - 4. die in § 43 genannten Voraussetzungen für die praktische Ausbildung erfüllt sind.
 (3) Der Landeshauptmann hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 1 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist zurückzunehmen.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 bis 3 ist eine Berufung nicht zulässig.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12140622","since":"1997-09-01"} -->
@@ -856,14 +866,14 @@ nachzuweisen sind.
 (4) Ein Nichterreichen des Ausbildungszieles nach Ausschöpfen der Wiederholungsmöglichkeiten von Prüfungen, Praktika und Ausbildungsjahren bewirkt ein automatisches Ausscheiden aus der Schule und bedarf keiner Entscheidung der Aufnahmekommission gemäß Abs. 2.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12140628","since":"1997-09-01"} -->
+<!-- {"label":"§ 57","id":"NOR40066081","since":"2005-07-06"} -->
 
 **Ausbildungsverordnung**
 § 57. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung nähere Bestimmungen über die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege, insbesondere über
 - 1. die Ausbildungsbedingungen,
 - 2. den Lehrbetrieb,
 - 3. den Lehrplan sowie den Mindestumfang des theoretischen und praktischen Unterrichts,
-- 4. die verkürzten Ausbildungen,
+- 4. die verkürzten Ausbildungen sowie Teilzeitausbildungen,
 - 5. die fachlichen Voraussetzungen und Aufgaben der Schulleitung und der Lehr- und Fachkräfte und
 - 6. den Ausschluß von der Ausbildung
 festzulegen.
@@ -951,7 +961,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 2.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40049975","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 65","id":"NOR40066082","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Sonderausbildungen**
 § 65. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, eine Sonderausbildung zu absolvieren, sofern sie in einem erweiterten Tätigkeitsbereich gemäß § 17 Abs. 1 tätig werden. Sonderausbildungen haben die zur Ausübung von
@@ -960,7 +970,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 - 3. Führungsaufgaben
 erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu vermitteln.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 6/2004)
-(3) Sonderausbildungen können im Rahmen eines Dienstverhältnisses absolviert werden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 69/2005)
 (4) Sonderausbildungen haben unter der Leitung eines diplomierten Gesundheits- und Krankenpflegers zu stehen, der zur Ausübung von Lehraufgaben berechtigt ist. Bei Sonderausbildungen gemäß Abs. 1 Z 1 und 3 ist zusätzlich die Berechtigung zur Ausübung von Führungsaufgaben oder der entsprechenden Spezialaufgaben erforderlich.
 (5) Die Abhaltung von Sonderausbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für Spezial-, Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind. Gegen diese Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
 (6) Prüfungen und Praktika, die im Rahmen
@@ -973,15 +983,16 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40049976","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 65a","id":"NOR40066083","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Gleichhaltungsverordnung**
 § 65a. (1) Der Bundesminister für Gesundheit und Frauen hat durch
 Verordnung
 - 1. Universitätslehrgänge gemäß Universitäts-Studiengesetz - UniStG, BGBl. I Nr. 48/1997, und gemäß Universitätsgesetz 2002, BGBl. I Nr. 120,
+- 1a. Universitätslehrgänge gemäß dem Bundesgesetz über die Errichtung des Universitätszentrums für Weiterbildung mit der Bezeichnung Donau-Universität Krems – DUK-Gesetz, BGBl. Nr. 269/1994, und gemäß dem Bundesgesetz über die Universität für Weiterbildung Krems – DUK-Gesetz 2004, BGBl. I Nr. 22,
 - 2. Lehrgänge universitären Charakters gemäß UniStG,
 - 3. ordentliche Studien gemäß UniStG und Universitätsgesetz 2002,
-- 4. Fachhochschul-Studiengänge gemäß Fachhochschul-Studiengesetz - FHStG, BGBl. Nr. 340/ 1993, und
+- 4. Fachhochschul-Studiengänge oder Lehrgänge zur Weiterbildung gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, und
 - 5. Studien gemäß Universitäts-Akkreditierungsgesetz - UniAkkG, BGBl. I Nr. 168/1999,
 der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichzuhalten, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten. Zur Beurteilung der Gleichwertigkeit kann ein Gutachten des Akkreditierungsbeirates gemäß § 65c eingeholt werden.
 (2) Dem Bundesminister für Gesundheit und Frauen sind
@@ -990,12 +1001,12 @@ der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65
 innerhalb von vier Wochen nach deren In-Kraft-Treten zur Kenntnis zu bringen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40049977","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 65b","id":"NOR40066084","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Individuelle Gleichhaltung**
 § 65b. (1) Personen, die
 - 1. zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind und
-- 2. eine oder mehrere Ausbildungen gemäß UniStG, Universitätsgesetz 2002, FHStG oder UniAkkG, die nicht gemäß § 65a gleichgehalten sind, erfolgreich abgeschlossen haben,
+- 2. eine oder mehrere Ausbildungen gemäß UniStG, Universitätsgesetz 2002, DUK-Gesetz, DUK-Gesetz 2004, FHStG oder UniAkkG, die nicht gemäß § 65a gleichgehalten sind, erfolgreich abgeschlossen haben,
 sind berechtigt, die Gleichhaltung der von ihnen absolvierten Ausbildung mit einer Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 beim Bundesminister für Gesundheit und Frauen zu beantragen.
 (2) Der Antragsteller hat folgende Unterlagen im Original oder in beglaubigter Abschrift vorzulegen:
 - 1. Qualifikationsnachweis im gehobenen Dienst für Gesundheits- und Krankenpflege,
@@ -1004,6 +1015,7 @@ sind berechtigt, die Gleichhaltung der von ihnen absolvierten Ausbildung mit ein
 (3) Der Bundesminister für Gesundheit und Frauen hat zur Beurteilung der Gleichwertigkeit der absolvierten Ausbildung ein Gutachten des Akkreditierungsbeirates einzuholen. Im Rahmen des Gutachtens ist festzustellen,
 - 1. ob die absolvierte Ausbildung mit der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichwertig ist oder
 - 2. ob und welche wesentlichen Unterschiede zur Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 vorliegen.
+Im Rahmen der Berufserfahrung erworbene Kenntnisse und Fertigkeiten sind zu berücksichtigen, sofern durch diese die für die Ausübung der Lehraufgaben oder Führungsaufgaben erforderlichen Kompetenzen erlangt wurden und diese der praktischen Ausbildung im Rahmen der entsprechenden Sonderausbildung gleichwertig sind.
 (4) Sofern die Gleichwertigkeit festgestellt wurde, hat der Bundesminister für Gesundheit und Frauen die absolvierte Ausbildung der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 bescheidmäßig gleichzuhalten.
 (5) Sofern keine Gleichwertigkeit festgestellt wurde, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Auf Antrag ist das Verfahren fortzusetzen und nach neuerlicher Anhörung des Akkreditierungsbeirates abzuschließen.
 
@@ -1091,6 +1103,20 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 (5) Die spezielle Zusatzausbildung in der Pflege bei Nierenersatztherapie dauert mindestens drei Monate und umfaßt mindestens 400 Stunden theoretische und praktische Ausbildung. Sie beinhaltet neben einer Spezialisierung in den in Abs. 2 angeführten Sachgebieten insbesondere folgende Sachgebiete:
 - 1. Spezielle Pflege bei Nierenersatztherapie
 - 2. Eliminationsverfahren.
+
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR40066085","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+
+**Spezielle Sonderausbildung in der Kinderintensivpflege**
+§ 68a. (1) Für die besonderen Bedürfnisse der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen kann für Angehörige der Kinder- und Jugendlichenpflege eine spezielle Sonderausbildung in der Kinderintensivpflege durchgeführt werden.
+(2) Die spezielle Sonderausbildung gemäß Abs. 1 umfasst
+- 1. die gemeinsame Basisausbildung gemäß § 68 Abs. 2 und
+- 2. eine darauf aufbauende spezielle Zusatzausbildung in der Kinderintensivpflege.
+(3) Die spezielle Zusatzausbildung in der Kinderintensivpflege dauert mindestens drei Monate und umfasst mindestens 400 Stunden theoretische und praktische Ausbildung. Sie beinhaltet neben einer Spezialisierung in den in § 68 Abs. 2 angeführten Sachgebieten insbesondere folgende Sachgebiete:
+- 1. Spezielle Pflege von Früh- und Neugeborenen, Kindern und Jugendlichen im Intensivbereich
+- 2. Grundlagen der Intensivtherapie bei Früh- und Neugeborenen, Kindern und Jugendlichen.
+(4) Die Absolvierung der speziellen Sonderausbildung in der Kinderintensivpflege berechtigt nur zur Ausübung der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen.
+(5) Die §§ 30 und 32 sind anzuwenden.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12140640","since":"1997-09-01"} -->
@@ -1342,16 +1368,19 @@ gelten die Regelungen über die Ausbildung in der Pflegehilfe.
 (5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12142402","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+<!-- {"label":"§ 90","id":"NOR40066088","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Berufsausübung**
-§ 90. Eine Berufsausübung in der Pflegehilfe kann im Dienstverhältnis
+§ 90. (1) Eine Berufsausübung in der Pflegehilfe kann im Dienstverhältnis
 - 1. zu einer Krankenanstalt,
-- 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
+- 2. zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 3. zu freiberuflich tätigen Ärzten,
 - 4. zu freiberuflich tätigen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege und
 - 5. zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten,
 erfolgen.
+(2) Eine Berufsausübung in der Pflegehilfe ist auch im Wege der Arbeitskräfteüberlassung nach den Bestimmungen des AÜG unter der Voraussetzung zulässig, dass Beschäftiger im Sinne des § 3 Abs. 3 AÜG
+- 1. nicht mehr als 15 v.H. des Pflegepersonals durch Arbeitskräfteüberlassung einsetzen sowie
+- 2. die Pflegequalität und die Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40049985","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
@@ -1406,17 +1435,11 @@ durchzuführen.
 (2) Im Rahmen der Ausbildung sind insbesondere die geriatrischen, gerontologischen und gerontopsychiatrischen Aspekte zu berücksichtigen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12140665","since":"1997-09-01"} -->
+<!-- {"label":"§ 94","id":"NOR40066089","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
-**Verkürzte Ausbildungen**
-§ 94. (1) Personen, die
-- 1. ein Studium der Medizin oder
-- 2. eine Ausbildung als Stationsgehilfe gemäß dem Krankenpflegegesetz
-erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung in der Pflegehilfe zu absolvieren.
-(2) Eine verkürzte Ausbildung gemäß Abs. 1 beinhaltet insbesondere die in § 93 Abs. 1 angeführten Sachgebiete unter Berücksichtigung der in der vorangegangenen Ausbildung erworbenen theoretischen und praktischen Kenntnisse.
-(3) Die verkürzte Ausbildung dauert für
-- 1. Personen gemäß Abs. 1 Z 1 80 Stunden theoretische Ausbildung und 600 Stunden praktische Ausbildung und
-- 2. Personen gemäß Abs. 1 Z 2 160 Stunden theoretische Ausbildung.
+**Verkürzte Ausbildung für Mediziner**
+§ 94. (1) Personen, die ein Studium der Human- oder Zahnmedizin erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung in der Pflegehilfe zu absolvieren.
+(2) Diese Ausbildung umfasst 80 Stunden theoretische und 600 Stunden praktische Ausbildung und beinhaltet die für die Ausübung der Pflegehilfe erforderlichen Sachgebiete unter Berücksichtigung der im Rahmen des Studiums erworbenen Kenntnisse.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12142403","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
@@ -1562,7 +1585,7 @@ festzulegen.
 zu erlassen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40050006","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 105","id":"NOR40066090","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **4. Hauptstück**
 **Strafbestimmungen**
@@ -1570,8 +1593,7 @@ zu erlassen.
 - 1. eine Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
 - 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe heranzieht oder
 - 3. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 12 und 83) ausübt, ohne hiezu berechtigt zu sein, oder
-- 4. einer oder mehreren in § 4 Abs. 3, § 6, § 12 Abs. 6, § 36 Abs. 1 und 4, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 1 Z 1, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3 oder § 96 Abs. 1
-enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
+- 4. einer oder mehreren in § 4 Abs. 3, § 6, § 12 Abs. 6, § 35, § 36 Abs. 1 und 4, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 1 Z 1, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3, § 90, § 96 Abs. 1 oder § 104a Abs. 3 enthaltenen Anordnungen oder Verboten zuwiderhandelt oder
 - 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
 
@@ -1599,7 +1621,7 @@ sind zur Ausübung der allgemeinen Gesundheits- und Krankenpflege im Rahmen von 
 festzulegen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12143571","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 108","id":"NOR40066091","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 § 108. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Spezialaufgaben erfolgreich absolviert haben, sind berechtigt, die entsprechenden Spezialaufgaben auszuüben.
 (2) Der Landeshauptmann hat Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten acht Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens fünf Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, auf Antrag eine Bestätigung über die absolvierte Berufspraxis auszustellen. Diese Bestätigung berechtigt zur Ausübung der entsprechenden Spezialaufgaben.
@@ -1607,13 +1629,22 @@ festzulegen.
 (4) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne die Voraussetzungen der Abs. 1 bis 3 zu erfüllen, sind berechtigt, diese Aufgaben bis 31. Dezember 2005 auszuüben. Ab 1. Jänner 2006 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden Sonderausbildung ausüben.
 (5) Zeiten
 - 1. der Beschäftigungsverbote nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221,
-- 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989,
+- 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Väter-Karenzgesetz, BGBl. Nr. 651/1989,
 - 3. des Präsenzdienstes gemäß dem Wehrgesetz 1990 oder
 - 4. des Zivildienstes gemäß dem Zivildienstgesetz 1986, BGBl. Nr. 679,
 die in die achtjährige beziehungsweise fünfjährige Frist der Abs. 2 und 3 fallen, verlängern diese entsprechend.
 
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR40066092","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+
+§ 108a. Angehörige der Kinder- und Jugendlichenpflege, die
+- 1. auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung in der Kinderintensivpflege,
+- 2. eine vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 69/2005 begonnene Weiterbildung in der Kinderintensivpflege gemäß § 64 oder 3. eine vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 69/2005
+begonnene Sonderausbildung in der Intensivpflege mit Schwerpunktsetzung Kinderintensivpflege gemäß § 68
+absolviert haben, sind zur Ausübung der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen berechtigt.
+
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12143572","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 109","id":"NOR40066093","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 § 109. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die
 - 1. auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Lehr- oder Führungsaufgaben erfolgreich absolviert haben oder
@@ -1626,7 +1657,7 @@ sind berechtigt, Lehr- oder Führungsaufgaben auszuüben.
 - 3. zur Ausübung der entsprechenden Spezialaufgaben berechtigt sind.
 (4) Die Berechtigung gemäß Abs. 1 erstreckt sich auch auf Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in seiner Stammfassung auf Grund
 - 1. der Beschäftigungsverbote nach dem Mutterschutzgesetz 1979,
-- 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Eltern-Karenzurlaubsgesetz,
+- 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Väter-Karenzgesetz,
 - 3. des Präsenzdienstes nach dem Wehrgesetz 1990 oder
 - 4. des Zivildienstes nach dem Zivildienstgesetz 1986
 ihren Beruf nicht tatsächlich ausübten, Lehr- und Führungsaufgaben aber vor diesem Zeitpunkt tatsächlich ausgeübt haben.
@@ -1699,7 +1730,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 § 116a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40049993","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 117","id":"NOR40066094","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1707,7 +1738,11 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (3) § 105 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (4) § 105a in der Fassung des Bundesgesetzes BGBl. I Nr. 116/1999 tritt mit 1. Jänner 2002 in Kraft.
 (5) § 36 Abs. 1 bis 3, § 37 Abs. 3, § 40, § 91 und § 105a Abs. 1 Z 4 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, sowie der Entfall des § 36 Abs. 5 treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
-(6) § 31, § 39 Abs. 1 und 4, § 47 Abs. 1 Z 1, § 48 Abs. 1 Z 1 und § 88 in der Fassung des Bundesgesetzes, BGBl. I Nr. 6/2004, treten mit 1. Juni 2002 in Kraft.
+(6) Mit 1. Juni 2002 treten
+- 1. § 31, § 39 Abs. 1 und 4, § 47 Abs. 1 Z 1, § 48 Abs. 1 Z 1 und § 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2004 und
+- 2. § 12 Abs. 5 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2005
+in Kraft.
+(7) Mit 1. Mai 2004 tritt § 29 Abs. 4 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2005 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
