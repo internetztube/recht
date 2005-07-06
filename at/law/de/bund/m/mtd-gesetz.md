@@ -39,7 +39,7 @@ language_status: "official"
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40049884","since":"2002-06-01","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40066111","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -54,6 +54,14 @@ Berufsberechtigung
 - 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz), oder
 - 2. eine außerhalb Österreichs erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der entsprechenden Fachrichtung des gehobenen medizinisch-technischen Dienstes, die gemäß § 6 oder nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als einem österreichischen Diplom gleichwertig anerkannt wurde, nach Erfüllung der im Anerkennungsbescheid vorgeschriebenen Bedingungen, oder
 - 3. eine von einem Staatsangehörigen eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in einem gehobenen medizinisch-technischen Dienst, wenn die Zulassung zur Berufsausübung gemäß § 6b erteilt wurde und die allenfalls vorgeschriebenen Bedingungen erfüllt wurden.
+(4) Einem Diplom gemäß Abs. 1 Z 3 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bakkalaureatsstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für den entsprechenden gehobenen medizinisch-technischen Dienst gleichgehalten, sofern dieser
+- 1. unter der Leitung eines (einer) Angehörigen des entsprechenden gehobenen medizinisch-technischen Dienstes steht und
+- 2. der Verordnung gemäß Abs. 5 entspricht.
+(5) Der (Die) Bundesminister (Bundesministerin) für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 4 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bakkalaureatsstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen.
+(6) Der Fachhochschulrat hat
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bakkalaureatsstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bakkalaureatsstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 5 beizuziehen,
+- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bakkalaureatsstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit und Frauen zu übermitteln und
+- 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in den gehobenen medizinisch-technischen Diensten im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem (der) Bundesminister (Bundesministerin) für Gesundheit und Frauen zu erstatten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12135885","since":"1992-09-01"} -->
@@ -118,7 +126,7 @@ zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im
 (7) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung festzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40049912","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40066112","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Berufsausübung
 § 7. (1) Eine Berufsausübung darf freiberuflich oder
@@ -126,7 +134,7 @@ Berufsausübung
 - 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
 - 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten (Ärztinnen)
 erfolgen.
-(2) Der Diätdienst und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem (einer) Gastgewerbetreibenden ausgeübt werden.
+(2) Der Diätdienst und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem (einer) Gastgewerbetreibenden und zu Einrichtungen der Forschung, Wissenschaft und Industrie ausgeübt werden.
 (3) Der physiotherapeutische Dienst, der Diätdienst und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiologische Dienst dürfen auch
 - 1. im Dienstverhältnis zu nicht unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen oder
 - 2. im Dienstverhältnis zu Privatpersonen ausgeübt werden,
@@ -134,7 +142,7 @@ sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40049918","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 7a","id":"NOR40066113","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Freiberufliche Berufsausübung
 § 7a. (1) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
@@ -144,6 +152,7 @@ Freiberufliche Berufsausübung
 - 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
 (3) Anlässlich der Meldung gemäß Abs. 2 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 12 einzuleiten.
 (4) Gegen eine Untersagung gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(5) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 2 bei der Bezirksverwaltungsbehörde eingelangt ist.
 
 ## § 7b
 <!-- {"label":"§ 7b","id":"NOR12139598","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
@@ -163,28 +172,29 @@ Berufssitz
 (6) Kommt bei der Überprüfung gemäß Abs. 6 zu Tage, dass Missstände vorliegen, die für das Leben oder die Gesundheit von Patienten eine Gefahr mit sich bringen, ist die Sperre des Berufssitzes bis zur Behebung dieser Missstände durch die Bezirksverwaltungsbehörde zu verfügen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12135890","since":"1992-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40066114","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
-Fortbildung bei Ausbildung im Ausland
+**Fortbildung bei Ausbildung im Ausland**
 § 9. (1) Personen, die eine außerhalb Österreichs erworbene Urkunde über eine abgeschlossene Ausbildung in einem gehobenen medizinischtechnischen Dienst besitzen, die nicht gemäß § 3 zur Berufsausübung berechtigt, dürfen zur Fortbildung eine unselbständige Tätigkeit in dem entsprechenden gehobenen medizinisch-technischen Dienst mit Bewilligung des Landeshauptmannes bis zur Höchstdauer von zwei Jahren ausüben.
 (2) Die Bewilligung hat unter Bedachtnahme auf die Kenntnisse, Fähigkeiten und Fertigkeiten, die im Ausland vermittelt worden sind, sowie auf die Deutschkenntnisse zu erfolgen. Sie ist auf die Ausübung der Tätigkeit
 - 1. in einer bestimmten Krankenanstalt oder
 - 2. in einer bestimmten sonstigen, unter ärztlicher Leitung oder Aufsicht stehenden Einrichtung, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dient, oder
 - 3. bei einem(r) freiberuflich tätigen Arzt(Ärztin)
 zu beschränken.
+(3) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 ist eine Berufung nicht zulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40066115","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40066116","since":"2005-07-06"} -->
 
-Berufsbezeichnung
-§ 10. (1) Wer zur berufsmäßigen Ausübung der Fachrichtung des gehobenen jeweiligen medizinisch-technischen Dienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung
-- 1. „Diplomierte Physiotherapeutin” - „Diplomierter Physiotherapeut” (§ 1 Abs. 1);
-- 2. „Diplomierte medizinisch-technische Analytikerin” - „Diplomierter medizinisch-technischer Analytiker” (§ 1 Abs. 2);
-- 3. „Diplomierte radiologisch-technische Assistentin” - „Diplomierter radiologisch-technischer Assistent” (§ 1 Abs. 3);
-- 4. „Diplomierte Diätassistentin und ernährungsmedizinische Beraterin” - „Diplomierter Diätassistent und ernährungsmedizinischer Berater” (§ 1 Abs. 4);
-- 5. „Diplomierte Ergotherapeutin” - „Diplomierter Ergotherapeut” (§ 1 Abs. 5);
-- 6. „Diplomierte Logopädin” - „Diplomierter Logopäde” (§ 1 Abs. 6);
-- 7. „Diplomierte Orthoptistin” - „Diplomierter Orthoptist” (§ 1 Abs. 7)
+**Berufsbezeichnung**
+§ 10. (1) Wer zur berufsmäßigen Ausübung der jeweiligen Fachrichtung des gehobenen medizinisch-technischen Dienstes berechtigt ist, hat in Ausübung seines Berufes die Berufsbezeichnung
+- 1. „Physiotherapeutin“ – „Physiotherapeut“ (§ 1 Z 1)
+- 2. „Biomedizinische Analytikerin“ – „Biomedizinischer Analytiker“ (§ 1 Z 2)
+- 3. „Radiologietechnologin“ – „Radiologietechnologe“ (§ 1 Z 3)
+- 4. „Diätologin“ – „Diätologe“ (§ 1 Z 4)
+- 5. „Ergotherapeutin“ – „Ergotherapeut“ (§ 1 Z 5)
+- 6. „Logopädin“ – „Logopäde“ (§ 1 Z 6)
+- 7. „Orthoptistin“ – „Orthoptist“ (§ 1 Z 7)
 zu führen.
 (2) Staatsangehörige eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die gemäß § 6b zur Berufsausübung zugelassen sind, sind berechtigt, ihre im Heimat- oder Herkunftsmitgliedstaat gültige rechtmäßige Ausbildungsbezeichnung und deren Abkürzung in der Sprache dieses Staates zu führen, sofern diese
 - 1. nicht mit einer Berufsbezeichnung gemäß § 2 ident sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt, und
@@ -216,14 +226,14 @@ zu führen.
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten oder Klienten behandeln oder pflegen, die für die Behandlung oder Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR12139605","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 11c","id":"NOR40066117","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
-Verschwiegenheitspflicht
+**Verschwiegenheitspflicht**
 § 11c. (1) Angehörige der gehobenen medizinisch-technischen Dienste sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
 (2) Die Verschwiegenheitspflicht besteht nicht, wenn
 - 1. die durch die Offenbarung des Geheimnisses betroffene Person den (die) Angehörige(n) eines gehobenen medizinisch-technischen Dienstes von der Geheimhaltung entbunden hat, oder
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist, oder
-- 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
+- 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40049925","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
@@ -631,9 +641,9 @@ Strafbestimmungen
 - 2. der Rechtsträger der Schule dies bis längstens 1. März 1993 dem Landeshauptmann unter Vorlage des Bewilligungsbescheides eines diesem Bundesgesetz entsprechenden Lehrplanes und Angabe des(der) Direktors(Direktorin) und des(der) medizinischwissenschaftlichen Leiters(Leiterin) anzeigt.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR40049926","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 34a","id":"NOR40066118","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
-§ 34a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2003 (Anm.: richtig: BGBl. I Nr. 7/2004) anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+§ 34a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2004 anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12135916","since":"1992-09-01"} -->
@@ -641,7 +651,7 @@ Strafbestimmungen
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich der §§ 6, 25 und 29 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40049927","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 36","id":"NOR40066119","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Inkrafttreten
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -651,4 +661,7 @@ Inkrafttreten
 (5) § 17 Abs. 4 tritt mit 1. Juli 1996 außer Kraft.
 (6) § 7a Abs. 2, 3 und 5, § 8 Abs. 3 und § 12 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
 (7) § 7a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
-(8) § 3 Abs. 3 Z 3 und § 6b Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 7/2003 (Anm.: richtig: BGBl. I Nr. 7/2004), tritt mit 1. Juni 2002 in Kraft.
+(8) Mit 1. Juni 2002 treten
+- 1. § 3 Abs. 3 Z 3 und § 6b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2004 und
+- 2. § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2005
+in Kraft.
