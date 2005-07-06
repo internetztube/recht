@@ -1909,6 +1909,15 @@ Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs
 (1) An dem Bestande und der Bestimmung des Amtssitzes jener Notariatskammern, zu welchen bei Beginn der Wirksamkeit dieses Gesetzes eine nach demselben zur Bildung einer Kammer genügende Anzahl von Notarstellen gehört, wird durch den Eintritt der Wirksamkeit dieses Gesetzes vorläufig nichts geändert. Die in diesen Sprengeln bestehenden Notariatskammern haben die Geschäfte fortzuführen und sofort die nöthigen Einleitungen zur gesetzmäßigen Neubesetzung der Kammer zu treffen.
 (2) Notariatskammern, in Ansehung welcher diese Voraussetzungen nicht vorliegen, haben in dem angegebenen Zeitpuncte ihre Wirksamkeit einzustellen und die Führung der Geschäfte an den Gerichtshof erster Instanz abzugeben. (§. 125 Notariatsordnung.)
 
+## Art. 7 § 1
+<!-- {"label":"Art. 7 § 1","id":"NOR40066099","since":"2005-07-06"} -->
+
+**Artikel VII**
+**In-Kraft-Treten**
+**(Anm.: aus BGBl. I Nr. 68/2005, zu § 3b, RGBl. Nr. 75/1871)**
+§ 1. (Anm.: Abs. 1 In-Kraft-Treten)
+(2) § 3b NO in der Fassung des Art. IV dieses Bundesgesetzes ist anzuwenden, wenn der Notariatsakt nach dem 20. Jänner 2005 aufgenommen wurde.
+
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40015647","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
