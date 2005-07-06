@@ -44,10 +44,12 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 18. (Anm.: Aufgehoben durch Art. V, Z 1, lit. c, BGBl. Nr. 135/1983)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12020923","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 2","id":"NOR40066123","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-§. 2.
-Den im § 1 Z. 1 bis 10 und 12 bis 15 bezeichneten, im Geltungsgebiete dieses Gesetzes errichteten Acten und Urkunden stehen in Ansehung der Execution die gleichartigen Acte und Urkunden jener Behörden oder öffentlichen Organe gleich, welche sich zwar außerhalb des Geltungsgebietes dieses Gesetzes befinden, aber einer Behörde unterstehen, welche in diesem Geltungsgebiete ihren Sitz hat.
+**Ausländische Exekutionstitel**
+**§. 2.**
+(1) Den im § 1 Z 1 bis 10 und 12 bis 15 bezeichneten, im Geltungsgebiete dieses Gesetzes errichteten Acten und Urkunden stehen in Ansehung der Execution die gleichartigen Acte und Urkunden jener Behörden oder öffentlichen Organe gleich, welche sich zwar außerhalb des Geltungsgebietes dieses Gesetzes befinden, aber einer Behörde unterstehen, welche in diesem Geltungsgebiete ihren Sitz hat.
+(2) Den in § 1 genannten Akten und Urkunden stehen auch solche Akte und Urkunden gleich, die zwar außerhalb des Geltungsbereichs dieses Gesetzes errichtet wurden, aber aufgrund einer völkerrechtlichen Vereinbarung oder eines Rechtsakts der Europäischen Union ohne gesonderte Vollstreckbarerklärung zu vollstrecken sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12020924","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -2475,10 +2477,10 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 § 264a. Der Verkauf ist, vorbehaltlich der Anwendung der §§ 14, 27 Abs. 1 und 41 Abs. 2, aufzuschieben, wenn zur Hereinbringung derselben Forderung Exekution auf wiederkehrende Geldforderungen geführt wird und deren Erlös voraussichtlich ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen. Das gilt nicht, wenn Gegenstand des Verkaufs eine der im § 296 genannten Forderungen ist (§§ 317 bis 319).
 
 ## § 264b
-<!-- {"label":"§ 264b","id":"NOR12038142","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 264b","id":"NOR40066145","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Innehalten mit der Anordnung des Verkaufs
-§ 264b. Im Fall des § 252d kann das Vollstreckungsorgan für den Zeitraum von erfolgversprechenden Vollzügen, längstens aber für vier Monate, mit der Anordnung des Verkaufs der Pfandgegenstände innehalten. Dies ist dem betreibenden Gläubiger mitzuteilen.
+**Innehalten mit der Anordnung des Verkaufs**
+§ 264b. Im Fall des § 252c kann das Vollstreckungsorgan für den Zeitraum von erfolgversprechenden Vollzügen, längstens aber für vier Monate, mit der Anordnung des Verkaufs der Pfandgegenstände innehalten. Dies ist dem betreibenden Gläubiger mitzuteilen.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12038143","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2735,11 +2737,11 @@ Erlös bei Versteigerung im Versteigerungshaus
 (2) Ist die Berechnung der dem Versteigerungshaus zustehenden Kosten strittig, so hat hierüber das Exekutionsgericht auf Antrag eines Beteiligten zu entscheiden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12021209","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 283","id":"NOR40066147","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Verwendung des Verkaufserlöses.
-§. 283.
-(1) Aus dem bei der Versteigerung erzielten Erlöse, einschließlich der gemäß §. 271 oder §. 280 verfallenen Sicherheit und des vom säumigen Meistbietenden gemäß §. 278 geleisteten Ersatzes, hat das Vollstreckungsorgan, wenn die Execution nur zu Gunsten desjenigen Gläubigers geführt wird, dem nach Inhalt der Pfändungsacten das alleinige Pfandrecht an den verkauften Gegenständen zusteht, diesem Gläubiger den nach Abzug der Versteigerungs- und Schätzungskosten erübrigenden, zur Befriedigung der vollstreckbaren Forderung sammt Nebengebüren erforderlichen Betrag zu übergeben.
+**Verwendung des Verkaufserlöses.**
+**§. 283.**
+(1) Aus dem bei der Versteigerung erzielten Erlöse, einschließlich der gemäß §. 271 oder §. 271a verfallenen Sicherheit und des vom säumigen Meistbietenden gemäß §. 278 geleisteten Ersatzes, hat das Vollstreckungsorgan, wenn die Execution nur zu Gunsten desjenigen Gläubigers geführt wird, dem nach Inhalt der Pfändungsacten das alleinige Pfandrecht an den verkauften Gegenständen zusteht, diesem Gläubiger den nach Abzug der Versteigerungs- und Schätzungskosten erübrigenden, zur Befriedigung der vollstreckbaren Forderung sammt Nebengebüren erforderlichen Betrag zu übergeben.
 (2) Bei verzinslichen Forderungen sind die Zinsen, soweit sie nicht verjährt sind, bis zum Versteigerungstermine zu berechnen.
 (3) Die Ausfolgung dieser Beträge an den betreibenden Gläubiger gilt als Zahlung des Verpflichteten.
 (4) Ein etwa verbleibender Rest ist, sofern nicht ein nachfolgender Pfandgläubiger inzwischen darauf gegriffen hat, dem Verpflichteten auszufolgen.
@@ -2755,12 +2757,12 @@ Verwendung des Verkaufserlöses.
 (4) Das Begehren um Kostenersatz muss vom betreibenden Gläubiger bei sonstigem Ausschlusse vor Beendigung des Versteigerungstermines gestellt werden.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR40009613","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 285","id":"NOR40066148","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
 
 Verteilungstagsatzung
 §. 285.
 (1) Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsacten nicht das alleinige Pfandrecht zu oder hat die Versteigerung zu Gunsten mehrerer betreibender Gläubiger stattgefunden, so ist der Erlös vom Vollstreckungsorgane bei Gericht zu erlegen und vom Executionsgerichte zu vertheilen.
-(2) Wenn der Erlös bis zur Vertheilung fruchtbringend angelegt wurde, sind die Zinsen zur Vertheilungsmasse zu schlagen; desgleichen ist die gemäß §. 271 oder §. 280 verfallene Sicherheit und der vom säumigen Meistbietenden gemäß §. 278 geleistete Ersatz in die Vertheilungsmasse einzubeziehen.
+(2) Wenn der Erlös bis zur Vertheilung fruchtbringend angelegt wurde, sind die Zinsen zur Vertheilungsmasse zu schlagen; desgleichen ist die gemäß §. 271 oder §. 271a verfallene Sicherheit und der vom säumigen Meistbietenden gemäß §. 278 geleistete Ersatz in die Vertheilungsmasse einzubeziehen.
 (3) Die Vertheilungstagsatzung ist vom Executionsgerichte von amtswegen anzuberaumen. Zur Tagsatzung sind der Verpflichtete und alle aus den Pfändungsacten ersichtlichen, noch nicht vollständig befriedigten Gläubiger zu laden, deren Pfandrecht nicht bereits gemäß §. 256 Absatz 2, erloschen ist. Die Gläubiger sind zugleich aufzufordern, ihre Ansprüche an Kapital, Zinsen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder Abschrift vorzulegen, widrigens ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt würden, als zu deren Gunsten die Exekution durch Versteigerung bewilligt und das Verkaufsverfahren nachträglich nicht wieder eingestellt wurde.
 
 ## § 286
@@ -2920,9 +2922,9 @@ zulässig, wenn überdies die Exekution zugleich für bereits fällige Ansprüch
 (3) Auf Antrag des betreibenden Gläubigers hat das Gericht bei einer neuerlichen Bewilligung der Exekution auszusprechen, daß das Pfandrecht den ursprünglich begründeten Pfandrang, dessen Datum das Gericht anzugeben hat, erhält.
 
 ## § 291d
-<!-- {"label":"§ 291d","id":"NOR40041595","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 291d","id":"NOR40066149","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Beschränkt pfändbare einmalige Leistungen
+**Beschränkt pfändbare einmalige Leistungen**
 § 291d. (1) Von allen einmaligen Leistungen zusammen, die dem Verpflichteten bei Beendigung seines Arbeitsverhältnisses vom Arbeitgeber gebühren, insbesondere von der Abfertigung, aber mit Ausnahme der Kündigungsentschädigung, hat dem Verpflichteten ein unpfändbarer Freibetrag nach § 291a zu verbleiben, wobei der erhöhte allgemeine Grundbetrag nach § 291a Abs. 2 Z 1 maßgebend ist. Die Höchstberechnungsgrundlage nach § 291a Abs. 3 vervielfacht sich mit der Anzahl der Monate, für die die Leistung zusteht. Bei einer Abfertigung nach dem Betrieblichen Mitarbeitervorsorgegesetz erhöht sich die Höchstberechnungsgrundlage ab dem vierten Jahr pro Jahr um ein Drittel. Auf Antrag des Verpflichteten hat ihm jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate entspricht, für die diese Leistungen nach dem Gesetz zustehen, wenn die Voraussetzungen für eine Zusammenrechnung nicht vorliegen. Der pfändbare Betrag ist dem betreibenden Gläubiger erst nach vier Wochen auszuzahlen.
 (2) Von einmaligen Leistungen, die gewährt werden, wenn kein Anspruch auf eine wiederkehrende Leistung besteht, oder die kraft Gesetzes an die Stelle von wiederkehrenden Leistungen treten, wie insbesondere von
 - 1. der Abfindung für eine Hinterbliebenenpension,
@@ -2933,7 +2935,7 @@ Beschränkt pfändbare einmalige Leistungen
 - 6. dem Übergangsbetrag,
 hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleiben, das der Anzahl der Monate, für die diese einmalige Leistung gewährt wird, entspricht, mindestens jedoch der unpfändbare Freibetrag für einen Monat.
 (3) Abs. 1 Satz 1 ist auch auf sonstige einmalige Leistungen anzuwenden, wenn diese beschränkt pfändbare Forderungen im Sinn des § 290a sind, die nicht von § 290a Abs. 2 erfaßt werden.
-(4) Vom Anspruch auf Auszahlung des Entlassungsgeldes (§ 54 Abs. 5, § 150 Abs. 3 und § 156 Abs. 3 StVG) hat dem Verpflichteten das Sechsfache des unpfändbaren Freibetrags nach § 291a Abs. 3 Z 1 und Abs. 4 Z 1 zu verbleiben.
+(4) Vom Anspruch auf Auszahlung des Entlassungsgeldes (§ 54 Abs. 5, § 150 Abs. 3 und § 156 Abs. 3 StVG) hat dem Verpflichteten das Sechsfache des unpfändbaren Freibetrags nach § 291a Abs. 2 zu verbleiben.
 
 ## § 291e
 <!-- {"label":"§ 291e","id":"NOR12021225","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -4212,6 +4214,22 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 
 **In-Kraft-Treten und Übergangsbestimmung zur ZVN 2004**
 § 407. § 403 tritt am 1. Jänner 2005 in Kraft; er ist auf Verstöße anzuwenden, die nach dem 31. Dezember 2004 vorgenommen wurden.
+
+## § 408
+<!-- {"label":"§ 408","id":"NOR40066157","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
+
+**In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2005**
+§ 408. (1) Der Titel, §§ 7a, 23, 39 Abs. 4, § 42 Abs. 3, § 47 Abs. 1 bis 3, §§ 48, 49 Abs. 1 und 2, § 54 Abs. 2, § 54b Abs. 1 Z 2 und 4, § 54e Abs. 1 Z 2, §§ 54f, 141 Abs. 4, § 170 Z 7 und 10, § 170b Abs. 3, § 182 Abs. 1, § 253a Abs. 1, §§ 253b, § 279a, § 292 Abs. 4, § 294 Abs. 3, §§ 299, 303a, 346 Abs. 1, §§ 346a und 399 Abs. 2 in der Fassung der EO-Novelle 2005, BGBl. I Nr. 68/2005, treten mit 1. September 2005 in Kraft.
+(2) § 2 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Exekutionsantrag nach dem 20. Oktober 2005 bei Gericht einlangt.
+(3) § 7a in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Exekutionstitel nach dem 20. Jänner 2005 erlassen, beurkundet bzw. aufgenommen wurde.
+(4) § 47 Abs. 1 bis 3, §§ 48, 49 Abs. 1 und 2, § 253a Abs. 1, § 279a und § 346a in der Fassung der EO-Novelle 2005 sind anzuwenden, wenn das Vermögensverzeichnis nach dem 31. August 2005 aufgenommen wird.
+(5) §§ 54, 54b Abs. 1 Z 2 und 4, § 54e Abs. 1 Z 2 und § 54f in der Fassung der EO-Novelle 2005 sind anzuwenden, wenn der Exekutionsantrag nach dem 31. August 2005 bei Gericht einlangt.
+(6) § 141 Abs. 4 zweiter Satz, § 170 Z 7 und § 170b Abs. 3 in der Fassung der EO-Novelle 2005 sind anzuwenden, wenn die Schätzung nach dem 31. August 2005 angeordnet wird.
+(7) § 253b in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Exekutionsvollzug nach dem 31. August 2005 stattfindet.
+(8) § 294 Abs. 3, § 299 Abs. 3 und § 303a in der Fassung der EO-Novelle 2005 sind anzuwenden, wenn das Zahlungsverbot nach dem 31. August 2005 zugestellt wird.
+(9) § 299 Abs. 1 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn das Arbeitsverhältnis oder sonstige Rechtsverhältnis, das einer in fortlaufenden Bezügen bestehenden Forderung zugrunde liegt, nach dem 31. August 2005 beendet wird oder nach dem 31. August 2005 die Karenz beginnt.
+(10) § 299 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn das Arbeitseinkommen nach dem 31. August 2005 absinkt.
+(11) § 399 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Antrag auf Einstellung oder Aufhebung der einstweiligen Verfügung nach dem 31. August 2005 bei Gericht einlangt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
