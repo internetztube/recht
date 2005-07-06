@@ -108,14 +108,14 @@ Tätigkeitsbereich
 (6) Die Nottaufe eines Neugeborenen ist nur mit Einwilligung der Eltern erlaubt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12137380","since":"1994-04-29"} -->
+<!-- {"label":"§ 7","id":"NOR40066121","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
-Verschwiegenheitspflicht
+**Verschwiegenheitspflicht**
 § 7. (1) Hebammen sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekanntgewordenen Tatsachen und Geheimnisse verpflichtet.
 (2) Die Verschwiegenheitspflicht besteht nicht, wenn
 - 1. die durch die Offenbarung des Geheimnisses bedrohte Person die Hebamme von der Geheimhaltung entbunden hat oder
 - 2. die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege, gerechtfertigt ist oder
-- 3. Mitteilungen der Hebamme über die Versicherte an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorar- bzw. Arzneimittelabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
+- 3. Mitteilungen der Hebamme über die Versicherte an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorar- bzw. Arzneimittelabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 (3) Außer im Falle einer behördlichen Anfrage nach Abs. 2 Z 2 kann die Hebamme eine Erklärung darüber, ob ein Interesse der öffentlichen Gesundheitspflege an der Offenbarung des Geheimnisses vorliegt, von der Bezirksverwaltungsbehörde verlangen.
 
 ## § 8
@@ -155,16 +155,24 @@ Berufsberechtigung
 - 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12137384","since":"1994-04-29"} -->
+<!-- {"label":"§ 11","id":"NOR40066122","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Qualifikationsnachweis - Inland
-§ 11. Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
+§ 11. (1) Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
 - 1. einer Hebammenakademie nach den Bestimmungen dieses Bundesgesetzes oder
 - 2. einer Bundeshebammenlehranstalt nach dem Hebammengesetz 1963, BGBl. Nr. 3/1964, oder
 - 3. einer Bundeshebammenlehranstalt nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925.
+(2) Einem Diplom im Sinne des Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bakkalaureatsstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für die Ausbildung zur Hebamme gleichgehalten, sofern dieser
+- 1. unter der Leitung einer Hebamme steht und
+- 2. der Verordnung gemäß Abs. 3 entspricht.
+(3) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 2 unter Zugrundelegung der europarechtlichen Regelungen nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bakkalaureatsstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildung durch Verordnung festzulegen.
+(4) Der Fachhochschulrat hat
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bakkalaureatsstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bakkalaureatsstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
+- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bakkalaureatsstudienganges für die Ausbildung zur Hebamme der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu übermitteln und
+- 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu erstatten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40066159","since":"2004-05-01","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40066160","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 **Qualifikationsnachweis – EWR**
 § 12. (1) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) nach dessen Inkrafttreten ausgestellt wurden, gelten als Qualifikationsnachweise, wenn diese im Anhang der Richtlinie 80/154/EWG vom 21. Jänner 1980 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für Hebammen und über die Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (CELEX-Nr.: 380L0154) angeführt sind.
@@ -200,7 +208,7 @@ gelten dann als Qualifikationsnachweise, wenn sie mit einer Bescheinigung des He
 (9) Bescheide des Österreichischen Hebammengremiums gemäß Abs. 6 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Hauptwohnsitz oder der in Aussicht genommene Wohnsitz, Berufssitz oder Dienstort gelegen ist, angefochten werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40031684","since":"2002-06-01","amended_by":"BGBl. I Nr. 92/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40066128","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Qualifikationsnachweise - außerhalb des EWR
 § 13. (1) Eine Urkunde über eine Ausbildung in einem ausländischen Staat, der nicht Vertragspartei des EWR-Abkommens ist, gilt als Qualifikationsnachweis, wenn
@@ -209,6 +217,9 @@ Qualifikationsnachweise - außerhalb des EWR
 (2) Abweichend von Abs. 1 gilt § 12 für
 - 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Hebammenausbildung ausgestellt wurde, und
 - 2. Staatsangehörige einer Vertragspartei des EWR-Abkommens, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Hebammenausbildung ausgestellt wurde.
+(3) Abs. 1 ist auch auf eine Urkunde über eine erfolgreich absolvierte Ausbildung zur Hebamme anzuwenden, die
+- 1. von einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erworben wurde und
+- 2. nicht als Qualifikationsnachweis gemäß § 12 gilt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12137629","since":"1995-01-01"} -->
@@ -306,13 +317,13 @@ Vorübergehende freiberufliche Berufsausübung - EWR
 (4) Das Österreichische Hebammengremium hat österreichischen Hebammen sowie Staatsangehörigen der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft, die den Hebammenberuf in Österreich rechtmäßig ausüben, auf Antrag für Zwecke der Dienstleistungserbringung in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes eine Bescheinigung darüber auszustellen, daß die/der Betreffende den Hebammenberuf in Österreich rechtmäßig ausübt und über den erforderlichen Qualifikationsnachweis verfügt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12137395","since":"1994-04-29"} -->
+<!-- {"label":"§ 22","id":"NOR40066132","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Zurücknahme der Berufsberechtigung
 § 22. (1) Der Landeshauptmann hat die Berechtigung zur Berufsausübung zurückzunehmen, wenn
 - 1. die Voraussetzungen gemäß § 10 bereits anfänglich nicht gegeben waren oder weggefallen sind oder
 - 2. wenn der Verpflichtung zur Fortbildung (§ 37) trotz Aufforderung und Setzung einer Nachfrist von einem Jahr durch das Österreichische Hebammengremium nicht nachgekommen wird.
-(2) Aus Anlaß der Zurücknahme der Berufsberechtigung gemäß Abs. 1 sind der Hebammenausweis (§ 16) und der Berechtigungsbescheid zur freiberuflichen Berufsausübung (§ 19) einzuziehen.
+(2) Aus Anlaß der Zurücknahme der Berufsberechtigung gemäß Abs. 1 ist der Hebammenausweis (§ 16) einzuziehen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berufsberechtigung durch den Landeshauptmann wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen.
 (4) Vor der Zurücknahme der Berufsberechtigung ist das Österreichische Hebammengremium zu hören. Jede Zurücknahme und jede Wiedererteilung der Berufsberechtigung ist diesem mitzuteilen. Gegen die Zurücknahme der Berufsberechtigung hat das Österreichische Hebammengremium das Recht der Berufung.
 
@@ -763,12 +774,13 @@ enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40031689","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
+<!-- {"label":"§ 62a","id":"NOR40066134","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
 
-§ 62a. Mit In-Kraft-Treten des Abkommens zwischen der Europäischen Gemeinschaft einerseits und der Schweizerischen Eidgenossenschaft andererseits treten
-- 1. § 13 und
-- 2. § 14a in Bezug auf Staatsangehörige der Schweizerischen Eidgenossenschaft, von der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise sowie in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und Ausbildung als Hebamme
-in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 in Kraft.
+§ 62a. (1) Mit 1. Juni 2002 treten
+- 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
+- 2. § 1 Abs. 2 und § 21 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2005
+in Kraft.
+(2) Mit 1. Mai 2004 tritt § 12 Abs. 5b, 5c, 5d, 5e und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2005 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12137437","since":"1994-04-29"} -->
