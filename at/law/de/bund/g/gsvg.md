@@ -4551,6 +4551,12 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (3) Mit Ablauf des 31. Dezember 2008 treten § 182a und die in § 269 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 182a – wieder in Kraft.
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 97 und 160 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2005 in Kraft zu setzen.
 
+## § 310
+<!-- {"label":"§ 310","id":"NOR40066214","since":"2005-07-06","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 71/2005**
+§ 310. Die §§ 7 Abs. 1 Z 5 und 149 Abs. 4 lit. m in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 treten mit 1. Juli 2005 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
