@@ -923,7 +923,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40059668","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40066217","since":"2005-07-06","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1007,6 +1007,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (81) Die §§ 6, 16 Abs. 1, 22 Abs. 1, 23 Abs. 1 Z 2, 27 Abs. 2, 29 Abs. 2 und 5, 32 Abs. 1 und 4, 36 Abs. 2 und 8, 82 Abs. 4 und 5 sowie 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
 (82) § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2005 in Kraft und gilt für Geltendmachungen nach dem 31. Dezember 2004. § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2005 in Kraft und gilt für Geltendmachungen von Personen, auf die § 8 Abs. 1 Z 2 lit. b ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 anzuwenden ist, nach dem 31. Dezember 2004. Für die übrigen Fälle gelten diese Bestimmungen weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004.
 (83) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft.
+(84) § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 tritt mit 1. Juli 2005 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40059670","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
