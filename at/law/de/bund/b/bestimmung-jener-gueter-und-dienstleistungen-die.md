@@ -13,7 +13,7 @@ language_status: "official"
 # Bestimmung jener Güter und Dienstleistungen, die nach dem BG über die Errichtung einer BB-GmbH zu beschaffen sind
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40034141","since":"2001-08-07","amended_by":"BGBl. II Nr. 312/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40066391","since":"2005-07-14","amended_by":"BGBl. II Nr. 213/2005"} -->
 
 § 1. Die nachstehend angeführten Güter und Dienstleistungen sind nach den Bestimmungen des Bundesgesetzes über die Errichtung einer Bundesbeschaffung Gesellschaft mit beschränkter Haftung zu beschaffen:
 - 1. Strom
@@ -46,7 +46,7 @@ language_status: "official"
 - 13. Telefonanlagen, Sicherheits- und Überwachungsanlagen sowie deren Instandhaltung,
 - 14. Laborverbrauchsmaterial, Laborausstattung,
 - 15. Pharma, medizintechnische Standardausrüstung und -geräte, medizinische Behelfe,
-- 16. (Fach)zeitschriften, (Fach)bücher, Zeitungen,
+- 16. (Fach)zeitschriften, Zeitungen,
 - 17. Drucksachen,
 - 18. Gebäudebewachung,
 - 19. Lebensmittel für Großabnehmer,
@@ -60,7 +60,8 @@ language_status: "official"
 - 27. Elektrogeräte und -komponenten, Elektronikgeräte und -komponenten sowie deren Instandhaltung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40034142","since":"2002-08-07","amended_by":"BGBl. II Nr. 312/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40066392","since":"2005-07-14","amended_by":"BGBl. II Nr. 213/2005"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Juni 2001 in Kraft.
 (2) § 1 Z 9 bis 27 in der Fassung der Verordnung BGBl. II Nr. 312/2002 tritt am Tag nach der Kundmachung in Kraft.
+(3) § 1 Z 16 in der Fassung der Verordnung BGBl. II Nr. 213/2005 tritt am Tag nach der Kundmachung in Kraft.
