@@ -78,19 +78,17 @@ Stanvaesia (Stanvaesie).
 Bis zur Feststellung der Befallsfreiheit gemäß § 5 Abs. 2 ist in der Befallszone das Auspflanzen von Feuerbrand-Wirtspflanzen durch die Bezirksverwaltungsbehörde zu untersagen, wenn dadurch die weitere Verbreitung des Feuerbrandes verhindert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40003469","since":"2003-04-26"} -->
+<!-- {"label":"§ 8","id":"LBG40005364","since":"2005-07-14","amended_by":"LGBl. Nr. 48/2005"} -->
 
-§ 8
-Maßnahmen betreffend Bienen
-(1) Das Verbringen von Bienenvölkern ist
-- 1. innerhalb von Befallszonen
-- 2. aus Befallszonen in feuerbrandfreie Gebiete in der Zeit vom 15. März bis 15. Juli jeden Jahres verboten.
+**§ 8**
+**Maßnahmen betreffend Bienen**
+(1) Das Verbringen von Bienenvölkern aus Befallszonen in feuerbrandfreie Gebiete oder in andere Befallszonen ist in der Zeit vom 15. März bis 30. Juni jeden Jahres verboten.
 (2) Das Verbot des Abs. 1 gilt nicht
 - 1. für Bienenvölker, die von Gebieten oder in Gebiete oberhalb einer Seehöhe von 1400 m verbracht werden;
 - 2. für Bienenvölker, die zuvor 48 Stunden in Quarantäne (abgeschlossener Kühlraum, Keller oder Dunkelraum) gehalten
 wurden;
 - 3. für Bienenköniginnen, wenn beim Empfänger die Begleitbienen abgetötet werden.
-(3) Das Verbringen von Bienenvölkern gemäß Abs. 1 lit. a und b sowie das Zurückverbringen in die Gemeinde des Heimatbienenstandes ist spätestens 8 Tage im Voraus der Bezirksverwaltungsbehörde zu melden. Die Meldung hat den derzeitigen Standort der Bienenvölker, den Ort, an den die Bienenvölker verbracht werden sollen sowie gegebenenfalls den Ort der Quarantänemaßnahmen gemäß Abs. 2 zu umfassen.
+(3) Das Verbringen von Bienenvölkern gemäß Abs. 1 sowie das Zurückverbringen in die Gemeinde des Heimatbienenstandes ist spätestens 8 Tage im Voraus der Bezirksverwaltungsbehörde zu melden. Die Meldung hat den derzeitigen Standort der Bienenvölker, den Ort, an den die Bienenvölker verbracht werden sollen sowie gegebenenfalls den Ort der Quarantänemaßnahmen gemäß Abs. 2 zu umfassen.
 (4) Die Bezirksverwaltungsbehörde kann, soweit es zur Bekämpfung des Feuerbrandes erforderlich ist, anordnen, dass Bienen in einer Befallszone nicht gehalten werden dürfen.
 
 ## § 9
