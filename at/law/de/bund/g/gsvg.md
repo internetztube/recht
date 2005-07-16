@@ -902,14 +902,14 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (2) Die Höchstbeitragsgrundlage (§ 48) beträgt für das Kalenderjahr 1992 37 100 S.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12113558","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 54","id":"NOR40066215","since":"2005-07-16","amended_by":"BGBl. I Nr. 74/2005"} -->
 
 **ZWEITER TEIL**
 **Leistungen**
 **ABSCHNITT I**
 **Allgemeine Bestimmungen über Leistungsansprüche**
 **Entstehen der Leistungsansprüche**
-§ 54. Die Ansprüche auf die Leistungen aus der Kranken- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden. Ansprüche auf Leistungen aus der Krankenversicherung auf Grund einer Pflichtversicherung gemäß § 2 Abs. 1 Z 4 entstehen frühestens mit der Erstattung der Meldung.
+§ 54. Die Ansprüche auf die Leistungen aus der Kranken- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40027107","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
