@@ -503,6 +503,30 @@ Die Psychologen haben die Kommission gemäß § 4a Abs. 6 FSG von der Absolvieru
 | 1. | von der jeweiligen durchführenden Stelle für die Überprüfung Des Vorliegens der sachlichen Voraussetzungen gemäß § 13b Abs. 5 ………..……………………..… | 200 €, |
 | 2. | von der jeweiligen durchführenden Stelle für den jeweiligen Instruktor für die Überprüfung des Vorliegens der persönlichen Voraussetzungen bei einem Instruktor gemäß § 13b Abs. 4 ... | 80 €. |
 
+## § 13e
+<!-- {"label":"§ 13e","id":"NOR40066479","since":"2005-07-21","amended_by":"BGBl. II Nr. 274/2009"} -->
+
+**6. Abschnitt**
+**Besondere Maßnahmen des Vormerksystems**
+**Arten von Maßnahmen**
+§ 13e. (1) Für die besondere Maßnahme der Nachschulung sind die Bestimmungen des § 4a der FSG-NV, für die Perfektionsfahrten die Bestimmungen des § 13a und für das Fahrsicherheitstraining die Bestimmungen des § 13b anzuwenden, wobei jeweils besonders auf die Delikte, die zur Anordnung der Maßnahme geführt haben, einzugehen ist.
+(2) Der Vortrag oder das Seminar über geeignete Ladungssicherung hat aus einem theoretischen und praktischen Teil in der Dauer von insgesamt acht Unterrichtsseinheiten zu bestehen, welche an einem Tag zu absolvieren sind. Der theoretische Teil hat mindestens vier Unterrichtseinheiten zu umfassen und die Vermittlung folgender Kenntnisse zu enthalten:
+- 1. bei der Fahrt auf das Fahrzeug und auf das Ladegut wirkende Kräfte,
+- 2. physikalische Zusammenhänge, insbesondere der Reibung und der Gewichtskraft,
+- 3. Berechnung der Nutzlast eines Fahrzeuges oder einer Fahrzeugkombination,
+- 4. Verteilung der Ladung,
+- 5. Auswirkungen der Überladung auf die Achse,
+- 6. Fahrzeugstabilität und
+- 7. Schwerpunkt des Fahrzeuges.
+Der praktische Teil hat mindestens zwei Unterrichtseinheiten zu umfassen und hat praktische Übungen am Fahrzeug selbst zu enthalten. Insbesondere ist der Unterschied zwischen kraftschlüssiger und formschlüssiger Ladungssicherung sowie die ordnungsgemäße Sicherung unterschiedlicher Ladegüter mit den am besten geeigneten Ladungssicherungsmitteln zu vermitteln. Eine Unterrichtseinheit beträgt 50 Minuten. Vorträge oder Seminare über geeignete Ladungssicherung sind in Gruppen von zumindest drei und höchstens fünfzehn Teilnehmern durchzuführen.
+(3) Zur Durchführung der Vorträge oder Seminare über geeignete Ladungssicherung sind berechtigt:
+- 1. Fahrschulen,
+- 2. der Fachverband der Fahrschulen,
+- 3. Vereine von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind,
+- 4. Institutionen, die für Verkehrssicherheitsfragen zuständig sind sowie
+- 5. sonstige Einrichtungen für berufliche Aus- und Weiterbildung, die für Kammern und Interessenvertretungen tätig werden, oder Unfallversicherungsträger.
+Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entsprechendes Lehrmaterial zu verfügen.
+
 ## § 13f
 <!-- {"label":"§ 13f","id":"NOR40066480","since":"2005-07-21","amended_by":"BGBl. II Nr. 221/2005"} -->
 
