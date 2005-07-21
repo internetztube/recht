@@ -411,7 +411,7 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
 (5) Eine Unterrichtseinheit im Sinne der §§ 13a bis 13c hat 50 Minuten zu betragen.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40052149","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
+<!-- {"label":"§ 13b","id":"NOR40066478","since":"2005-07-21","amended_by":"BGBl. II Nr. 221/2005"} -->
 
 **Fahrsicherheitstraining**
 § 13b. (1) Im Rahmen des Fahrsicherheitstrainings ist den Teilnehmern die Bedeutung fahrphysikalischer Grenzen im Hinblick auf die daraus resultierenden Unfallgefahren zu demonstrieren. Dabei ist der Zusammenhang zwischen Geschwindigkeit und Bremsweg je nach Fahrzeugzustand und Fahrbahnbeschaffenheit praktisch vor Augen zu führen. Weiters hat eine individuelle Unterweisung in den wichtigsten Notreaktionen (insbesondere Notbremsung) zu erfolgen. Der Instruktor hat auf individuelle fahrsicherheitsrelevante Defizite einzelner Teilnehmer einzugehen. Im Rahmen des Fahrsicherheitstrainings sind Übungen, die zur Selbstüberschätzung des Teilnehmers führen können, zu vermeiden. Das Fahrsicherheitstraining ist in Gruppen von mindestens sechs und höchstens zwölf Teilnehmern durchzuführen und hat sechs Unterrichtseinheiten zu umfassen.
@@ -421,14 +421,16 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
   - b) Bremstechnik,
   - c) mögliche Fahrzeugreaktionen und deren Ursachen beim Durchfahren einer Kurve,
   - d) Ursachen, die zum Über- und Untersteuern eines Kraftfahrzeuges führen,
-  - e) passive und aktive Sicherheitseinrichtungen im und am Kraftfahrzeug.
+  - e) passive und aktive Sicherheitseinrichtungen im und am Kraftfahrzeug;
+  - f) Personenbeförderung, insbesondere richtige Kindersicherung.
 - 2. Praktischer Teil:
   - a) Überprüfen der richtigen Sitzposition und Durchführen von Lenkübungen,
   - b) Bremsübungen (Gefahrenbremsung, Notbremsung und Bremswegvergleich),
   - c) Bremsausweichübung,
   - d) Bremsen auf einseitig glatter Fahrbahn,
   - e) richtiges Kurvenfahren und Bremsen in Kurven und
-  - f) Korrigieren eines über- und untersteuernden Kraftfahrzeuges.
+  - f) Korrigieren eines über- und untersteuernden Kraftfahrzeuges;
+  - g) richtige Kindersicherung.
 (3) Das Fahrsicherheitstraining für die Klasse A besteht aus einem theoretischen Teil in der Dauer von höchstens einer Unterrichtseinheit und einem praktischen Teil in der Dauer von fünf Unterrichtseinheiten und hat folgende Inhalte zu umfassen:
 - 1. Theoretischer Teil:
   - a) fahrphysikalische Grundlagen,
@@ -501,10 +503,21 @@ Die Psychologen haben die Kommission gemäß § 4a Abs. 6 FSG von der Absolvieru
 | 1. | von der jeweiligen durchführenden Stelle für die Überprüfung Des Vorliegens der sachlichen Voraussetzungen gemäß § 13b Abs. 5 ………..……………………..… | 200 €, |
 | 2. | von der jeweiligen durchführenden Stelle für den jeweiligen Instruktor für die Überprüfung des Vorliegens der persönlichen Voraussetzungen bei einem Instruktor gemäß § 13b Abs. 4 ... | 80 €. |
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40052151","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
+## § 13f
+<!-- {"label":"§ 13f","id":"NOR40066480","since":"2005-07-21","amended_by":"BGBl. II Nr. 221/2005"} -->
 
-**6. Abschnitt**
+**Anordnung besonderer Maßnahmen**
+§ 13f. (1) Für die in § 30a Abs. 2 FSG genannten Delikte sind von der Behörde besondere Maßnahmen wie folgt anzuordnen:
+- 1. bei Delikten gemäß § 30a Abs. 2 Z 1, 2, 3 und 5 FSG eine Nachschulung gemäß § 4a FSG-NV;
+- 2. bei Delikten gemäß § 30a Abs. 2 Z 4, 6, 7 und 11 FSG eine Perfektionsfahrt gemäß § 13a, bei Delikten gemäß § 30a Abs. 2 Z 13 FSG ein Fahrsicherheitstraining gemäß § 13b, bei Delikten gemäß § 30a Abs. 2 Z 4, 6 und 7 FSG kann anstelle der Perfektionsfahrt ein Fahrsicherheitstraining angeordnet werden, wenn die Deliktsbegehung auf mangelnde Fahrzeugbeherrschung zurückzuführen ist;
+- 3. bei Delikten gemäß § 30a Abs. 2 Z 9, 10 und 12 FSG, bei letzterem sofern ein Kraftfahrzeug mit nicht entsprechend gesicherter Beladung gelenkt wurde, einen Vortrag oder ein Seminar über geeignete Ladungssicherung gemäß § 13e Abs. 2, bei Delikten gemäß § 30a Abs. 2 Z 12 FSG, sofern ein Kraftfahrzeug gelenkt wurde, dessen technischer Zustand eine Gefährdung der Verkehrssicherheit darstellt, ein Fahrsicherheitstraining gemäß § 13b oder, wenn vor Fahrtantritt keine Fahrzeugkontrolle durchgeführt worden ist, eine Perfektionsfahrt gemäß § 13a;
+- 4. bei Delikten gemäß § 30a Abs. 2 Z 8 FSG eine Nachschulung gemäß § 4a FSG-NV.
+(2) Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in unterschiedlichen Ziffern gemäß Abs. 1 enthalten sind, so hat die Behörde die besondere Maßnahme nach dem Delikt anzuordnen, welches in Abs. 1 unter der niedrigeren Ziffer genannt ist. Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in derselben Ziffer gemäß Abs. 1 enthalten sind und jeweils unterschiedliche Maßnahmen nach sich ziehen würden, so richtet sich die Maßnahme nach dem später begangenen Delikt.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40066481","since":"2005-07-21","amended_by":"BGBl. II Nr. 221/2005"} -->
+
+**7. Abschnitt**
 **Inkrafttreten**
 § 14. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung treten die §§ 28b, 29 und 35a einschließlich der Anlagen 6 und 6a der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
