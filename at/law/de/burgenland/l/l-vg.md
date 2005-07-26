@@ -212,7 +212,7 @@ Artikel 20
 (2) In der Geschäftsordnung ist auch zu bestimmen, daß der Landtag zur Vorberatung seiner Verhandlungsgegenstände Ausschüsse zu bilden hat. Die Zusammensetzung der Ausschüsse hat den Grundsätzen der Verhältniswahl (d`Hondtsches Verfahren) zu entsprechen.
 
 ## Art. 22
-<!-- {"label":"Art. 22","id":"LBG12005904","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 22","id":"LBG40005492","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
 **B. STELLUNG DER MITGLIEDER DES LANDTAGES**
 **Artikel 22**
@@ -220,26 +220,26 @@ Artikel 20
 (1) Die Mitglieder des Landtages sind bei Ausübung dieses Berufes an keinen Auftrag gebunden.
 (2) Hat ein Mitglied des Landtages aus Anlaß seiner Wahl zum Mitglied der Landesregierung auf sein Mandat verzichtet, so ist ihm nach dem Ausscheiden aus diesem Amt, im Falle des Artikels 58 nach dem Ende der Betrauung mit der Fortführung der Verwaltung, von der zuständigen Wahlbehörde das Mandat erneut zuzuweisen, wenn dieses Mitglied nicht binnen acht Tagen auf die Wiederausübung des Mandates verzichtet hat.
 (3) Durch die erneute Zuweisung endet das Mandat jenes Mitgliedes des Landtages, welches das Mandat des vorübergehend ausgeschiedenen Mitgliedes innegehabt hat.
-(4) Die Absätze 2 und 3 gelten auch, wenn ein Bewerber die auf ihn gefallene Wahl zum Mitglied des Landtages aus Anlaß seiner Wahl zum Mitglied der Landesregierung nicht angenommen hat.
+(4) Die Absätze 2 und 3 gelten auch, wenn eine Bewerberin oder ein Bewerber die auf sie oder auf ihn gefallene Wahl zum Mitglied des Landtages aus Anlass ihrer oder seiner Wahl zum Mitglied der Landesregierung nicht angenommen hat.
 
 ## Art. 23
-<!-- {"label":"Art. 23","id":"LBG12002746","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
+<!-- {"label":"Art. 23","id":"LBG40005493","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 23
-Angelobung
-(1) Die Mitglieder des Landtages haben bei ihrem Eintritt in den Landtag über Aufforderung des Präsidenten des alten Landtages durch die Worte "Ich gelobe" unverbrüchliche Treue der Republik Österreich und dem Burgenland, stete und volle Beachtung der Gesetze und gewissenhafte Erfüllung ihrer Pflichten zu geloben.
-(2) Später eintretende Landtagsabgeordnete leisten über Aufforderung des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
+**Artikel 23**
+**Angelobung**
+(1) Die Mitglieder des Landtages haben bei ihrem Eintritt in den Landtag über Aufforderung der Präsidentin oder des Präsidenten des alten Landtages durch die Worte “Ich gelobe” unverbrüchliche Treue der Republik Österreich und dem Burgenland, stete und volle Beachtung der Gesetze und gewissenhafte Erfüllung ihrer Pflichten zu geloben.
+(2) Später eintretende Landtagsabgeordnete leisten über Aufforderung der Präsidentin oder des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"LBG12002366","since":"1982-10-04"} -->
+<!-- {"label":"Art. 24","id":"LBG40005494","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 24
-Persönliche Immunität
+**Artikel 24**
+**Persönliche Immunität**
 (1) Die Mitglieder des Landtages dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen nur vom Landtag verantwortlich gemacht werden.
 (2) Die Mitglieder des Landtages dürfen wegen einer strafbaren Handlung - den Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens ausgenommen - nur mit Zustimmung des Landtages verhaftet werden. Desgleichen bedürfen Hausdurchsuchungen bei Mitgliedern des Landtages der Zustimmung des Landtages.
-(3) Ansonsten dürfen Mitglieder des Landtages ohne Zustimmung des Landtages wegen einer strafbaren Handlung nur dann behördlich verfolgt werden, wenn diese offensichtlich in keinem Zusammenhang mit der politischen Tätigkeit des betreffenden Landtagsabgeordneten steht. Die Behörde hat jedoch eine Entscheidung des Landtages über das Vorliegen eines solchen Zusammenhanges einzuholen, wenn dies der betreffende Landtagsabgeordnete oder mindestens ein Drittel der Mitglieder des mit diesen Angelegenheiten betrauten ständigen Ausschusses verlangt. Im Falle eines solchen Verlangens hat jede behördliche Verfolgungshandlung sofort zu unterbleiben oder ist eine solche abzubrechen.
-(4) Die Zustimmung des Landtages gilt in allen diesen Fällen als erteilt, wenn der Landtag über ein entsprechendes Ersuchen der zur Verfolgung berufenen Behörde nicht innerhalb von acht Wochen entschieden hat; zum Zwecke der rechtzeitigen Beschlußfassung des Landtages hat der Präsident des Landtages ein solches Ersuchen spätestens am vorletzten Tag dieser Frist zur Abstimmung zu stellen. Die tagungsfreie Zeit wird in diese Frist nicht eingerechnet.
-(5) Im Falle der Ergreifung auf frischer Tat bei Verübung eines Verbrechens hat die Behörde dem Präsidenten des Landtages sogleich die geschehene Verhaftung bekanntzugeben. Wenn es der Landtag oder in der tagungsfreien Zeit der mit diesen Angelegenheiten betraute ständige Ausschuß verlangt, muß die Haft aufgehoben oder die Verfolgung überhaupt unterlassen werden.
+(3) Ansonsten dürfen Mitglieder des Landtages ohne Zustimmung des Landtages wegen einer strafbaren Handlung nur dann behördlich verfolgt werden, wenn diese offensichtlich in keinem Zusammenhang mit der politischen Tätigkeit der oder des betreffenden Landtagsabgeordneten steht. Die Behörde hat jedoch eine Entscheidung des Landtages über das Vorliegen eines solchen Zusammenhanges einzuholen, wenn dies die oder der betreffende Landtagsabgeordnete oder mindestens ein Drittel der Mitglieder des mit diesen Angelegenheiten betrauten ständigen Ausschusses verlangt. Im Falle eines solchen Verlangens hat jede behördliche Verfolgungshandlung sofort zu unterbleiben oder ist eine solche abzubrechen.
+(4) Die Zustimmung des Landtages gilt in allen diesen Fällen als erteilt, wenn der Landtag über ein entsprechendes Ersuchen der zur Verfolgung berufenen Behörde nicht innerhalb von acht Wochen entschieden hat; zum Zwecke der rechtzeitigen Beschlußfassung des Landtages hat die Präsidentin oder der Präsident des Landtages ein solches Ersuchen spätestens am vorletzten Tag dieser Frist zur Abstimmung zu stellen. Die tagungsfreie Zeit wird in diese Frist nicht eingerechnet.
+(5) Im Falle der Ergreifung auf frischer Tat bei Verübung eines Verbrechens hat die Behörde der Präsidentin oder dem Präsidenten des Landtages sogleich die geschehene Verhaftung bekanntzugeben. Wenn es der Landtag oder in der tagungsfreien Zeit der mit diesen Angelegenheiten betraute ständige Ausschuß verlangt, muß die Haft aufgehoben oder die Verfolgung überhaupt unterlassen werden.
 (6) Die Immunität der Mitglieder des Landtages endet mit dem Tag des Zusammentrittes des neuen Landtages, bei Organen des Landtages, deren Funktion über diesen Zeitpunkt hinausgeht, mit dem Erlöschen dieser Funktion.
 
 ## Art. 25
@@ -252,14 +252,13 @@ Persönliche Immunität
 (3) Für die Mitglieder des Landtages gelten weiters die in bundesgesetzlichen Vorschriften geregelten Unvereinbarkeiten.
 
 ## Art. 26
-<!-- {"label":"Art. 26","id":"LBG12002770","since":"1984-04-01","amended_by":"LGBl. Nr. 21/1984"} -->
+<!-- {"label":"Art. 26","id":"LBG40005495","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 26
-Öffentliche Bedienstete - Bewerbung um ein Mandat, Mandatsausübung
-(1) Öffentlich Bediensteten ist, wenn sie sich um ein Mandat im Landtag bewerben oder wenn sie zu Mitgliedern des Landtages gewählt wurden, die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Die Dienstbezüge dieser öffentlich Bediensteten sind für die Dauer der Mandatsausübung um 25 von Hundert zu kürzen.
-(2) Für den Fall, daß solche Bedienstete an ihrem bisherigen Arbeitsplatz nicht eingesetzt werden können, haben die Dienstvorschriften anzuordnen, daß ihnen eine zumutbare gleichwertige Tätigkeit zuzuweisen ist.
-(3) Ist die Fortsetzung der Berufstätigkeit von öffentlich Bediensteten, die Mitglieder des Landtages sind, aus besonderen Gründen nicht möglich, so sind sie außer Dienst zu stellen; die Dienstvorschriften haben diese Gründe zu bezeichnen. Die Bezüge dieser öffentlich Bediensteten dürfen keinesfalls höher sein, als sie im Fall des Abs. 1 wären.
-(4) Für den Fall von Meinungsverschiedenheiten zwischen dem Dienstgeber und den betroffenen öffentlich Bediensteten über die Zumutbarkeit oder Gleichwertigkeit einer zugewiesenen Tätigkeit oder über die Voraussetzung für die Außerdienststellung zur Ausübung des Mandates haben die Dienstvorschriften vorzusehen, daß der Präsident des Landtages zu hören ist.
+**Artikel 26**
+**Öffentlich Bedienstete - Bewerbung um ein Mandat, Mandatsausübung**
+(1) Bewerben sich öffentlich Bedienstete um ein Mandat im Landtag, ist ihnen die dafür erforderliche freie Zeit zu gewähren.
+(2) Öffentlich Bedienstete, die Mitglieder des Landtages sind, sind auf ihren Antrag in dem zur Ausübung ihres Mandates erforderlichen Ausmaß dienstfrei oder außer Dienst zu stellen. Während der Dienstfreistellung gebühren die Dienstbezüge in dem Ausmaß, das der im Dienstverhältnis tatsächlich erbrachten Arbeitsleistung entspricht, höchstens aber 75 vH der Dienstbezüge; diese Grenze gilt auch, wenn weder die Dienstfreistellung noch die Außerdienststellung in Anspruch genommen wird. Die Außerdienststellung bewirkt den Entfall der Dienstbezüge.
+(3) Öffentlich Bedienstete, die wegen der Ausübung ihres Mandates am bisherigen Arbeitsplatz nicht eingesetzt werden können, haben Anspruch darauf, dass ihnen eine zumutbare gleichwertige - mit ihrer Zustimmung auch eine nicht gleichwertige - Tätigkeit zugewiesen wird. Die Dienstbezüge richten sich nach der tatsächlich ausgeübten Tätigkeit.
 
 ## Art. 27
 <!-- {"label":"Art. 27","id":"LBG12002368","since":"1982-10-04"} -->
@@ -269,13 +268,13 @@ Artikel 26
 Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer Tätigkeit Bezüge. Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"LBG12002370","since":"1982-10-04"} -->
+<!-- {"label":"Art. 28","id":"LBG40005496","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 28
-Mandatsverlust
+**Artikel 28**
+**Mandatsverlust**
 (1) Ein Mitglied des Landtages wird seines Mandates verlustig:
 - a) wenn es die Angelobung nicht in der im Artikel 23 vorgeschriebenen Weise oder überhaupt nicht leistet oder sie unter Bedingungen oder Vorbehalten leisten will;
-- b) wenn es durch 30 Tage den Eintritt in den Landtag verzögert hat oder durch 30 Tage ohne einen vom Landtag anerkannten triftigen Grund den Sitzungen des Landtages ferngeblieben ist und der nach Ablauf der 30 Tage an ihn öffentlich und im Landtag gerichteten Aufforderung des Präsidenten des Landtages, binnen weiterer 30 Tage zu erscheinen oder seine Abwesenheit zu rechtfertigen, nicht Folge geleistet hat;
+- b) wenn es durch 30 Tage den Eintritt in den Landtag verzögert hat oder durch 30 Tage ohne einen vom Landtag anerkannten triftigen Grund den Sitzungen des Landtages ferngeblieben ist und der nach Ablauf der 30 Tage an ihn öffentlich und im Landtag gerichteten Aufforderung der Präsidentin oder des Präsidenten des Landtages, binnen weiterer 30 Tage zu erscheinen oder seine Abwesenheit zu rechtfertigen, nicht Folge geleistet hat;
 - c) wenn seine Wahl durch den Verfassungsgerichtshof für ungültig erklärt wird;
 - d) wenn es nach erfolgter Wahl die Wählbarkeit verliert;
 - e) wegen Unvereinbarkeit.
@@ -292,13 +291,13 @@ Mandatsverlust
 (3) Die Beschlußfassung eines Landesgesetzes im Sinne des Absatz 2 im Landtag darf erst nach Vorliegen der in den maßgeblichen europäischen Vorschriften vorgesehenen Voraussetzungen erfolgen. Die näheren Bestimmungen sind durch die jeweils in Betracht kommenden landesrechtlichen Vorschriften zu treffen.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"LBG12002372","since":"1982-10-04"} -->
+<!-- {"label":"Art. 30","id":"LBG40005497","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 30
-Volksbegehren
-(1) Die Landesregierung hat ein von mindestens 10.000 zum Landtag wahlberechtigten Bürgern oder von mindestens zehn Gemeinden auf Grund einstimmiger Gemeinderatsbeschlüsse gestelltes Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volksbegehren) unverzüglich dem Landtag zur geschäftsordnungsmäßigen Behandlung zu übermitteln.
-(2) Die Einleitung des Verfahrens für ein Volksbegehren ist bei der Landesregierung zu beantragen. Der Antrag muß von mindestens 3000 zum Landtag wahlberechtigten Bürgern unterzeichnet sein. Das Volksbegehren muß in Form eines Gesetzesentwurfes gestellt werden.
-(3) Bei einem Volksbegehren sind alle zum Landtag wahlberechtigten Bürger stimmberechtigt.
+**Artikel 30**
+**Volksbegehren**
+(1) Die Landesregierung hat ein von mindestens 6 000 zum Landtag wahlberechtigten Bürgerinnen und Bürgern oder von mindestens zehn Gemeinden auf Grund einstimmiger Gemeinderatsbeschlüsse gestelltes Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volksbegehren) unverzüglich dem Landtag zur geschäftsordnungsmäßigen Behandlung zu übermitteln.
+(2) Die Einleitung des Verfahrens für ein Volksbegehren ist bei der Landesregierung zu beantragen. Der Antrag muß von mindestens 2 000 zum Landtag wahlberechtigten Bürgerinnen und Bürgern unterzeichnet sein. Das Volksbegehren muß in Form eines Gesetzesentwurfes gestellt werden.
+(3) Bei einem Volksbegehren sind alle zum Landtag wahlberechtigten Bürgerinnen und Bürger stimmberechtigt.
 (4) Gesetzesbeschlüsse, die auf einem Volksbegehren beruhen, sind mit Berufung auf dieses Volksbegehren kundzumachen.
 (5) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
@@ -311,54 +310,54 @@ Volksbegehren
 (2) Landesverfassungsgesetze oder in einfachen Landesgesetzen enthaltene Verfassungsbestimmungen können nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen beschlossen oder geändert werden; sie sind als solche („Landesverfassungsgesetz“, „Verfassungsbestimmung“) ausdrücklich zu bezeichnen.
 
 ## Art. 32
-<!-- {"label":"Art. 32","id":"LBG12002369","since":"1982-10-04"} -->
+<!-- {"label":"Art. 32","id":"LBG40005498","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 32
-Mitwirkung der Bundesregierung; Beharrungsbeschluß
-(1) Alle Gesetzesbeschlüsse des Landtages sind unmittelbar nach Beschlußfassung vor ihrer Kundmachung vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
-(2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muß zu dieser Mitwirkung die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen vom Tage, an dem der Gesetzesbeschluß beim zuständigen Bundesministerium eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
+**Artikel 32**
+**Mitwirkung der Bundesregierung; Beharrungsbeschluß**
+(1) Alle Gesetzesbeschlüsse des Landtages sind unmittelbar nach Beschlußfassung vor ihrer Kundmachung von der Landeshauptfrau oder vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
+(2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muß zu dieser Mitwirkung die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen vom Tage, an dem der Gesetzesbeschluß beim zuständigen Bundesministerium eingelangt ist, der Landeshauptfrau oder dem Landeshauptmann mitgeteilt hat, daß die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
 (3) Erhebt die Bundesregierung gegen einen Gesetzesbeschluß des Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, Einspruch, darf der Gesetzesbeschluß nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages wiederholt. Vor Ablauf der Einspruchsfrist ist die Kundmachung zulässig, wenn die Bundesregierung ausdrücklich zustimmt.
 
 ## Art. 33
-<!-- {"label":"Art. 33","id":"LBG12002371","since":"1982-10-04"} -->
+<!-- {"label":"Art. 33","id":"LBG40005499","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 33
-Volksabstimmung
-(1) Ein Gesetzesbeschluß des Landtages ist nach Beendigung des Verfahrens gemäß Artikel 32 jedoch vor seiner Beurkundung und Gegenzeichnung einer Volksabstimmung zu unterziehen, wenn es der Landtag beschließt oder von mindestens 15.000 zum Landtag wahlberechtigten Bürgern schriftlich verlangt wird. In diesen Fällen darf der Gesetzesbeschluß erst dann beurkundet, gegengezeichnet und verlautbart werden, wenn die Mehrheit der abgegebenen Stimmen ergeben hat, daß der Gesetzesbeschluß des Landtages Gesetzeskraft erhalten soll.
+**Artikel 33**
+**Volksabstimmung**
+(1) Ein Gesetzesbeschluß des Landtages ist nach Beendigung des Verfahrens gemäß Artikel 32 jedoch vor seiner Beurkundung und Gegenzeichnung einer Volksabstimmung zu unterziehen, wenn es der Landtag beschließt oder von mindestens 12 000 zum Landtag wahlberechtigten Bürgerinnen und Bürgern schriftlich verlangt wird. In diesen Fällen darf der Gesetzesbeschluß erst dann beurkundet, gegengezeichnet und verlautbart werden, wenn die Mehrheit der abgegebenen Stimmen ergeben hat, daß der Gesetzesbeschluß des Landtages Gesetzeskraft erhalten soll.
 (2) Eine Volksabstimmung findet nicht statt, wenn der Gesetzesbeschluß
 - 1. zur Abwehr von Schäden in Katastrophenfällen und bei Seuchen oder zur Beseitigung von Notlagen sowie zur Abwehr schwerwiegender volkswirtschaftlicher Schäden gefaßt wurde oder
 - 2. in Ausführung bundesgesetzlicher Vorschriften innerhalb einer bestimmten Frist zu fassen war oder
 - 3. überwiegend abgabenrechtliche Vorschriften enthält.
-(3) Bei einer Volksabstimmung sind alle zum Landtag wahlberechtigten Bürger stimmberechtigt.
+(3) Bei einer Volksabstimmung sind alle zum Landtag wahlberechtigten Bürgerinnen und Bürger stimmberechtigt.
 (4) Gesetzesbeschlüsse, die auf einer Volksabstimmung beruhen, sind mit Berufung auf das Ergebnis dieser Volksabstimmung kundzumachen.
 (5) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 34
-<!-- {"label":"Art. 34","id":"LBG12002374","since":"1982-10-04"} -->
+<!-- {"label":"Art. 34","id":"LBG40005500","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 34
-Beurkundung, Gegenzeichnung
-(1) Das verfassungsmäßige Zustandekommen eines Gesetzesbeschlusses ist vom Präsidenten des Landtages zu beurkunden und vom Landeshauptmann gegenzuzeichnen. Hierauf hat der Landeshauptmann den Gesetzesbeschluß unter Berufung auf den Beschluß des Landtages unverzüglich im Landesgesetzblatt kundzumachen.
-(2) Auf gemeinsamen Beschluß der Präsidenten des Landtages können Änderungen im Text des Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vorgenommen werden.
+**Artikel 34**
+**Beurkundung, Gegenzeichnung**
+(1) Das verfassungsmäßige Zustandekommen eines Gesetzesbeschlusses ist von der Präsidentin oder vom Präsidenten des Landtages zu beurkunden und von der Landeshauptfrau oder vom Landeshauptmann gegenzuzeichnen. Hierauf hat die Landeshauptfrau oder der Landeshauptmann den Gesetzesbeschluß unter Berufung auf den Beschluß des Landtages unverzüglich im Landesgesetzblatt kundzumachen.
+(2) Auf gemeinsamen Beschluß der Präsidentinnen und der Präsidenten des Landtages können Änderungen im Text des Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vorgenommen werden.
 
 ## Art. 35
-<!-- {"label":"Art. 35","id":"LBG40002479","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 35","id":"LBG40005501","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
 **Artikel 35**
 **Kundmachung und Inkrafttreten**
-(1) Gesetzesbeschlüsse, Staatsverträge und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Bei Anlagen zu Verordnungen kann, wenn auf Grund ihres Umfanges oder ihrer technischen Gestaltung ein nicht vertretbarer Aufwand entstünde, gesetzlich eine andere Art der Verlautbarung bestimmt werden.
-(2) Die verbindliche Kraft von Landesgesetzen, Staatsverträgen und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und des Landeshauptmannes beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet. Im Fall außerordentlicher Verhältnisse, in denen eine Verlautbarung von Verordnungen der Landesregierung oder des Landeshauptmannes im Landesgesetzblatt nicht rasch genug möglich ist, kann gesetzlich neben der Verlautbarung im Landesgesetzblatt auch eine andere Art der Verlautbarung bestimmt werden, wobei deren verbindliche Kraft mit dieser Verlautbarung beginnt.
+(1) Gesetzesbeschlüsse, Staatsverträge und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und der Landeshauptfrau oder des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Bei Anlagen zu Verordnungen kann, wenn auf Grund ihres Umfanges oder ihrer technischen Gestaltung ein nicht vertretbarer Aufwand entstünde, gesetzlich eine andere Art der Verlautbarung bestimmt werden.
+(2) Die verbindliche Kraft von Landesgesetzen, Staatsverträgen und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und der Landeshauptfrau oder des Landeshauptmannes beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet. Im Fall außerordentlicher Verhältnisse, in denen eine Verlautbarung von Verordnungen der Landesregierung oder der Landeshauptfrau oder des Landeshauptmannes im Landesgesetzblatt nicht rasch genug möglich ist, kann gesetzlich neben der Verlautbarung im Landesgesetzblatt auch eine andere Art der Verlautbarung bestimmt werden, wobei deren verbindliche Kraft mit dieser Verlautbarung beginnt.
 (3) Die Landesregierung wird ermächtigt, Rechtsvorschriften, die als Landesverfassungsgesetze oder Landesgesetze in Geltung stehen, in ihrer durch spätere Vorschriften ergänzten oder abgeänderten Fassung durch Kundmachung im Landesgesetzblatt mit rechtsverbindlicher Wirkung neu zu verlautbaren.
-(4) Die Berichtigung von Druckfehlern in den Verlautbarungen des Landesgesetzblattes obliegt dem Landeshauptmann.
+(4) Die Berichtigung von Druckfehlern in den Verlautbarungen des Landesgesetzblattes obliegt der Landeshauptfrau oder dem Landeshauptmann.
 (5) Die näheren Bestimmungen über Verlautbarungen sind durch Landesgesetz zu treffen.
 
 ## Art. 36
-<!-- {"label":"Art. 36","id":"LBG12002375","since":"1982-10-04"} -->
+<!-- {"label":"Art. 36","id":"LBG40005502","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 36
-Anfechtung von Landesgesetzen
+**Artikel 36**
+**Anfechtung von Landesgesetzen**
 (1) Mindestens ein Drittel der Mitglieder des Landtages kann beantragen, daß ein Landesgesetz zur Gänze oder daß bestimmte Stellen eines Landesgesetzes vom Verfassungsgerichtshof als verfassungswidrig aufgehoben werden. Der Antrag hat die gegen die Verfassungsmäßigkeit des Landesgesetzes sprechenden Bedenken im einzelnen darzulegen.
-(2) Die Mitglieder des Landtages, die einen Antrag im Sinne des Absatz 1 gestellt haben, haben außerdem einen Bevollmächtigten oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
+(2) Die Mitglieder des Landtages, die einen Antrag im Sinne des Absatz 1 gestellt haben, haben außerdem eine Bevollmächtigte oder einen Bevollmächtigten oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
 
 ## Art. 37
 <!-- {"label":"Art. 37","id":"LBG12002376","since":"1982-10-04"} -->
@@ -371,6 +370,13 @@ Anfechtung von Landesgesetzen
 (3) Der vom Landtag beschlossene Landesvoranschlag ist die Grundlage für die Gebarung des Landes.
 (4) Die Landesregierung ist bei der Vollziehung des Landesvoranschlages an die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit gebunden.
 (5) Die Landesregierung kann dem Landtag im Laufe eines Finanzjahres Nachträge zum Landesvoranschlag vorlegen.
+
+## Art. 37a
+<!-- {"label":"Art. 37a","id":"LBG40005516","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+
+**Artikel 37a**
+**Landesvermögen**
+Für Bürgschaften zu Lasten des Landes, Leasingfinanzierungen, zur Veräußerung oder Belastung von Landesvermögen sowie für Kreditoperationen des Landes ist die Zustimmung oder die Ermächtigung des Landtages erforderlich.
 
 ## Art. 38
 <!-- {"label":"Art. 38","id":"LBG12002377","since":"1982-10-04"} -->
@@ -407,35 +413,35 @@ Jedem Entwurf eines Landesgesetzes, einer Verordnung oder einer sonstigen Maßna
 Die Landesregierung hat dem Landtag ehestens, jedenfalls aber vor der Vorlage des Landesvoranschlages für das folgende Finanzjahr, den Rechnungsabschluß über das vergangene Finanzjahr vorzulegen.
 
 ## Art. 42
-<!-- {"label":"Art. 42","id":"LBG12002381","since":"1982-10-04"} -->
+<!-- {"label":"Art. 42","id":"LBG40005503","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 42
-Landesausschüsse
+**Artikel 42**
+**Landesausschüsse**
 (1) Der Landtag kann zur Beratung allgemein bedeutsamer Angelegenheiten der Regierungspolitik Landesausschüsse einsetzen.
-(2) Einem Landesausschuß gehören an: die sachlich zuständigen Mitglieder der Landesregierung, Mitglieder des Landtages und die Vorstände der sachlich zuständigen Abteilungen des Amtes der Landesregierung.
+(2) Einem Landesausschuß gehören an: die sachlich zuständigen Mitglieder der Landesregierung, Mitglieder des Landtages und die Vorständinnen oder Vorstände der sachlich zuständigen Abteilungen des Amtes der Landesregierung.
 (3) Die Mitglieder des Landtages werden vom Landtag in den Landesausschuß nach dem Grundsatz der Verhältniswahl entsendet.
 (4) Ein Landesausschuß kann nach Bedarf Sachverständige beiziehen.
-(5) Die erstmalige Einberufung eines Landesausschusses obliegt dem Präsidenten des Landtages. Ein Landesausschuß ist einzusetzen, wenn dies ein Mitglied der Landesregierung oder mindestens ein Drittel der Mitglieder des Landtages beantragen. Der Antrag ist zu begründen.
+(5) Die erstmalige Einberufung eines Landesausschusses obliegt der Präsidentin oder dem Präsidenten des Landtages. Ein Landesausschuß ist einzusetzen, wenn dies ein Mitglied der Landesregierung oder mindestens ein Drittel der Mitglieder des Landtages beantragen. Der Antrag ist zu begründen.
 (6) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 42a
-<!-- {"label":"Art. 42a","id":"LBG12005907","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 42a","id":"LBG40005504","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
 **Artikel 42a**
 **Hauptausschuß**
 (1) Dem Hauptausschuß obliegt die Mitwirkung an der Erlassung von Notverordnungen durch die Landesregierung (Artikel 50).
-(2) Der Hauptausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern, die jedoch sieben nicht übersteigen darf. Alle Mitglieder des Hauptausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Hauptausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
-(3) Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Hauptausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
+(2) Der Hauptausschuß besteht aus der Obfrau oder dem Obmann, deren oder dessen Stellvertreterin oder Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern, die jedoch sieben nicht übersteigen darf. Alle Mitglieder des Hauptausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Hauptausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
+(3) Für die Obfrau oder den Obmann, deren oder dessen Stellvertreterin oder Stellvertreter sowie für jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Hauptausschuss wählt aus seiner Mitte eine Erste Schriftführerin bzw. einen Ersten Schriftführer und eine Zweite Schriftführerin bzw. einen Zweiten Schriftführer.
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen. Darin ist insbesondere vorzusorgen, daß der Hauptausschuß jederzeit einberufen werden und zusammentreten kann.
 
 ## Art. 42b
-<!-- {"label":"Art. 42b","id":"LBG40002480","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 42b","id":"LBG40005505","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 42b
-Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit
+**Artikel 42b**
+**Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit**
 (1) Dem Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit obliegt insbesondere die Besorgung von Aufgaben, die der Landtag gemäß Artikel 83 in Angelegenheiten der europäischen Integration wahrzunehmen hat.
-(2) Der Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern. Alle Mitglieder des Ausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Ausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
-(3) Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Ausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
+(2) Der Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit besteht aus der Obfrau oder dem Obmann, deren oder dessen Stellvertreterin oder Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern. Alle Mitglieder des Ausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Ausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
+(3) Für die Obfrau oder den Obmann, deren oder dessen Stellvertreterin oder Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Ausschuss wählt aus seiner Mitte eine Erste Schriftführerin bzw. einen Ersten Schriftführer und eine Zweite Schriftführerin bzw. einen Zweiten Schriftführer.
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 43
@@ -673,34 +679,33 @@ Die Mitglieder der Landesregierung - mit Ausnahme des Landeshauptmannes - erhalt
 Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
 
 ## Art. 67
-<!-- {"label":"Art. 67","id":"LBG12002401","since":"1982-10-04"} -->
+<!-- {"label":"Art. 67","id":"LBG40005506","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-**C. MITWIRKUNG DER LANDESBÜRGER**
-**AN DER VOLLZIEHUNG**
+**D. MITWIRKUNG DER LANDESBÜRGERINNEN UND LANDESBÜRGER AN DER VOLLZIEHUNG**
 **Artikel 67**
 **Volksbefragung**
-(1) Die Landesregierung kann zur Erforschung des Willens der Landesbürger über grundsätzliche Fragen der Landesvollziehung sowie über Planungen und Projektierungen aus dem selbständigen Wirkungsbereich des Landes eine Volksbefragung anordnen.
-(2) Eine Volksbefragung ist anzuordnen, wenn dies mindestens 10.000 zum Landtag wahlberechtigte Bürger verlangen.
+(1) Die Landesregierung kann zur Erforschung des Willens der Landesbürgerinnen und Landesbürger über grundsätzliche Fragen der Landesvollziehung sowie über Planungen und Projektierungen aus dem selbständigen Wirkungsbereich des Landes eine Volksbefragung anordnen.
+(2) Eine Volksbefragung ist anzuordnen, wenn dies mindestens 6 000 zum Landtag wahlberechtigte Bürgerinnen und Bürger verlangen.
 (3) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 68
-<!-- {"label":"Art. 68","id":"LBG40002482","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 68","id":"LBG40005507","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
 **Artikel 68**
-**Bürgerinitiative und Bürgerbegutachtung**
-(1) Jeder Landesbürger hat das Recht, in allen Angelegenheiten, die von Organen des Landes wahrzunehmen sind, die Vornahme einer bestimmten, den Aufgabenbereich einer Gemeinde übersteigenden Maßnahme durch die Landesregierung zu beantragen.
-(2) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie von mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren Wohnsitz haben, unterstützt wird. Der Beschluß der Landesregierung ist kundzumachen.
-(3) In dem die Organisation der Gemeindeverwaltung regelnden Gesetz (Artikel 87) ist vorzusehen, daß das Recht der Bürgerinitiative auch insofern gewährleistet ist, als es Maßnahmen betrifft, die den Aufgabenbereich einer Gemeinde berühren.
-(4) Gesetzesvorschläge der Landesregierung von grundsätzlicher Bedeutung sollen der Öffentlichkeit in geeigneter Weise bekanntgegeben werden. Jeder Landesbürger hat das Recht, innerhalb von sechs Wochen nach Bekanntgabe eine Stellungnahme zu dem Gesetzesvorschlag abzugeben.
+**Bürgerinnen- und Bürgerinitiative sowie Bürgerinnen- und Bürgerbegutachtung**
+(1) Jede Landesbürgerin und jeder Landesbürger hat das Recht, in allen Angelegenheiten, die von Organen des Landes wahrzunehmen sind, die Vornahme einer bestimmten, den Aufgabenbereich einer Gemeinde übersteigenden Maßnahme durch die Landesregierung zu beantragen.
+(2) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie von mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgerinnen bzw. Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren Wohnsitz haben, unterstützt wird. Der Beschluß der Landesregierung ist kundzumachen.
+(3) In dem die Organisation der Gemeindeverwaltung regelnden Gesetz (Artikel 87) ist vorzusehen, daß das Recht der Bürgerinnen- und Bürgerinitiative auch insofern gewährleistet ist, als es Maßnahmen betrifft, die den Aufgabenbereich einer Gemeinde berühren.
+(4) Gesetzesvorschläge der Landesregierung von grundsätzlicher Bedeutung sollen der Öffentlichkeit in geeigneter Weise bekanntgegeben werden. Ebenso sind selbständige Anträge von Landtagsabgeordneten und der Ausschüsse des Landtages auf Erlassung eines Gesetzes von grundsätzlicher Bedeutung aufgrund eines Beschlusses des zuständigen Ausschusses des Landtages der Öffentlichkeit in geeigneter Weise bekannt zu geben. Jede Landesbürgerin und jeder Landesbürger hat das Recht, innerhalb von sechs Wochen nach Bekanntgabe eine Stellungnahme zu dem Gesetzesvorschlag abzugeben.
 (5) Verwaltungsrechtliche Vorschriften werden nicht berührt.
 (6) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 69
-<!-- {"label":"Art. 69","id":"LBG12002402","since":"1982-10-04"} -->
+<!-- {"label":"Art. 69","id":"LBG40005508","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 69
-Auskunfts- und Beschwerderecht der Bürger
-Die Landesregierung hat im Amt der Landesregierung und in jeder Bezirkshauptmannschaft einen rechtskundigen Beamten zu beauftragen, Bürgern in Rechtsangelegenheiten Auskünfte zu erteilen und Beschwerden entgegenzunehmen.
+**Artikel 69**
+**Auskunfts- und Beschwerderecht der Bürgerinnen und Bürger**
+Die Landesregierung hat im Amt der Landesregierung und in jeder Bezirkshauptmannschaft eine rechtskundige Beamtin oder einen rechtskundigen Beamten zu beauftragen, Bürgerinnen und Bürgern in Rechtsangelegenheiten Auskünfte zu erteilen und Beschwerden entgegenzunehmen.
 
 ## Art. 70
 <!-- {"label":"Art. 70","id":"LBG12002403","since":"1982-10-04"} -->
@@ -737,7 +742,7 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (4) Der Landesamtsdirektor hat für einen gesetzmäßigen, einheitlichen und geregelten Geschäftsgang in sämtlichen Geschäften des Amtes der Landesregierung zu sorgen. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 74
-<!-- {"label":"Art. 74","id":"LBG40002483","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 74","id":"LBG40005509","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
 **E. GEBARUNGSKONTROLLE**
 **Artikel 74**
@@ -756,16 +761,16 @@ Förderungen, einschließlich der vom Land übernommenen Haftungen für den Bere
 - 6. die Erstellung von - für die Aufsichtsbehörde nicht verbindlichen - Gutachten über die Gebarung der Gemeinden und Gemeindeverbände über Auftrag der Landesregierung nach Maßgabe des Absatz 3;
 - 7. die Mitwirkung an der Beurteilung der finanziellen Auswirkungen von Gesetzesvorhaben des Landes auf Ersuchen des Landtages oder eines seiner Ausschüsse;
 - 8. die Mitwirkung an der gemeinschaftsrechtlichen Finanzkontrolle.
-(3) Bei der Erfüllung von Aufträgen gemäß Absatz 2 Z 6 gilt der Landes-Rechnungshof als eine dem Amt der Landesregierung einbezogene Einrichtung zur Erstellung von Gutachten über die Gebarung der genannten Rechtsträger für die Ausübung der Aufsicht nach den gemeinderechtlichen Vorschriften und ist nicht Organ des Landtages gemäß Absatz 1. Die Landesregierung hat den Präsidenten des Landtages von solchen Prüfungsaufträgen in Kenntnis zu setzen. Der Landes-Rechnungshof ist bei Erstellung von Gutachten gemäß Absatz 2 Z 6 unabhängig und an keine Weisungen gebunden.
+(3) Bei der Erfüllung von Aufträgen gemäß Absatz 2 Z 6 gilt der Landes-Rechnungshof als eine dem Amt der Landesregierung einbezogene Einrichtung zur Erstellung von Gutachten über die Gebarung der genannten Rechtsträger für die Ausübung der Aufsicht nach den gemeinderechtlichen Vorschriften und ist nicht Organ des Landtages gemäß Absatz 1. Die Landesregierung hat die Präsidentin oder den Präsidenten des Landtages von solchen Prüfungsaufträgen in Kenntnis zu setzen. Der Landes-Rechnungshof ist bei Erstellung von Gutachten gemäß Absatz 2 Z 6 unabhängig und an keine Weisungen gebunden.
 (4) Weitere Aufgaben können dem Landes-Rechnungshof nur mit Landesgesetz übertragen werden.
 (5) Der Landes-Rechnungshof hat - unbeschadet einer allfälligen Einschränkung des Umfangs der Prüfung aufgrund eines Verlangens gemäß Artikel 74a Absatz 1 Z 1 bis 7 - die ihm obliegenden Prüfungs- und Begutachtungsaufgaben dahingehend auszuüben, ob und allenfalls inwieweit die betreffende Gebarung ziffernmäßig richtig ist, mit den bestehenden Rechtsvorschriften übereinstimmt sowie den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit entspricht.
 (6) Entstehen zwischen dem Landes-Rechnungshof und einem seiner Prüfungsbefugnis unterliegenden Rechtsträger Meinungsverschiedenheiten über die Auslegung der Bestimmungen, die die Zuständigkeit des Landes-Rechnungshofes regeln, so entscheidet darüber auf Antrag der Landesregierung oder des Landes-Rechnungshofes der Verfassungsgerichtshof.
 
 ## Art. 74a
-<!-- {"label":"Art. 74a","id":"LBG40002485","since":"2002-02-07"} -->
+<!-- {"label":"Art. 74a","id":"LBG40005510","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 74a
-Verfahren des Landes-Rechnungshofes
+**Artikel 74a**
+**Verfahren des Landes-Rechnungshofes**
 (1) Der Landes-Rechnungshof hat Prüfungen im Sinne des Artikels 74 Absatz 2 Z 1 bis 5 von Amts wegen oder auf Verlangen
 - 1. des Landtages;
 - 2. eines Drittels der Mitglieder des Landtages;
@@ -781,19 +786,19 @@ durchzuführen.
 - 2. dem Landtag und
 - 3. im Fall einer Prüfung gemäß Absatz 1 Z 1 bis 5 und 7 der Landesregierung
 zur Kenntnis zu bringen. Danach hat der Landes-Rechnungshof derartige Berichte in geeigneter Weise zu veröffentlichen.
-(4) Der Landes-Rechnungshof hat Gutachten gemäß Artikel 74 Absatz 2 Z 6 der Landesregierung sowie Stellungnahmen gemäß Artikel 74 Absatz 2 Z 7 dem Präsidenten des Landtages unverzüglich nach Abschluss der Prüfung schriftlich zu übermitteln.
+(4) Der Landes-Rechnungshof hat Gutachten gemäß Artikel 74 Absatz 2 Z 6 der Landesregierung sowie Stellungnahmen gemäß Artikel 74 Absatz 2 Z 7 der Präsidentin oder dem Präsidenten des Landtages unverzüglich nach Abschluss der Prüfung schriftlich zu übermitteln.
 (5) Der Landes-Rechnungshof hat dem Landtag jeweils bis spätestens 31. März einen zusammenfassenden schriftlichen Bericht über seine Tätigkeit im vorangegangenen Kalenderjahr (Tätigkeitsbericht) zu übermitteln.
 
 ## Art. 74b
-<!-- {"label":"Art. 74b","id":"LBG40002486","since":"2002-02-07"} -->
+<!-- {"label":"Art. 74b","id":"LBG40005511","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 74b
-Organisation des Landes-Rechnungshofes
-(1) Der Landes-Rechnungshof besteht aus dem Direktor des Landes-Rechnungshofes und den sonstigen Bediensteten.
-(2) Der Direktor des Landes-Rechnungshofes wird - nach öffentlicher Ausschreibung und Durchführung einer Anhörung vor dem Landeskontrollausschuss - vom Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bestellt.
-(3) Der Direktor des Landes-Rechnungshofes - und im Vertretungsfall sein Vertreter - sind hinsichtlich ihrer rechtlichen Verantwortlichkeit den Mitgliedern der Landesregierung gleichgestellt (Artikel 57).
-(4) Die Amtsperiode des Direktors des Landes-Rechnungshofes beträgt zehn Jahre; eine Wiederbestellung ist unzulässig. Die Amtsperiode des Direktors endet vor ihrem Ablauf im Sinne des ersten Satzes durch
-- 1. einen gegenüber dem Präsidenten des Landtages erklärten schriftlichen, unwiderruflichen Verzicht auf die weitere Amtsausübung;
+**Artikel 74b**
+**Organisation des Landes-Rechnungshofes**
+(1) Der Landes-Rechnungshof besteht aus der Direktorin oder dem Direktor des Landes-Rechnungshofes und den sonstigen Bediensteten.
+(2) Die Direktorin oder der Direktor des Landes-Rechnungshofes wird - nach öffentlicher Ausschreibung und Durchführung einer Anhörung vor dem Landeskontrollausschuss - vom Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bestellt.
+(3) Die Direktorin oder der Direktor des Landesrechnungshofes - und im Vertretungsfall die Vertreterin oder der Vertreter - sind hinsichtlich ihrer rechtlichen Verantwortlichkeit den Mitgliedern der Landesregierung gleichgestellt (Artikel 57).
+(4) Die Amtsperiode der Direktorin oder des Direktors des Landes-Rechnungshofes beträgt zehn Jahre; eine Wiederbestellung ist unzulässig. Die Amtsperiode der Direktorin oder des Direktors endet vor ihrem Ablauf im Sinne des ersten Satzes durch
+- 1. einen gegenüber der Präsidentin oder dem Präsidenten des Landtages erklärten schriftlichen, unwiderruflichen Verzicht auf die weitere Amtsausübung;
 - 2. den Wegfall einer Bestellungsvoraussetzung;
 - 3. ein auf Verlust des Amts lautendes Erkenntnis des Verfassungsgerichtshofes gemäß Artikel 142 B-VG oder
 - 4. die Abberufung durch Beschluss des Landtages, für den die gleichen Anwesenheits- und Zustimmungserfordernisse wie bei der Bestellung (Absatz 2) gelten.
@@ -806,41 +811,44 @@ Organisation des Landes-Rechnungshofes
 Die näheren Bestimmungen über die Aufgaben, das Verfahren und die Organisation des Landes-Rechnungshofes sind mit Landesgesetz zu treffen.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"LBG12005915","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 75","id":"LBG40005512","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 75
-Landeskontrollausschuß
-(1) Der Kontrollausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und sieben weiteren Mitgliedern. Diese werden vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl unter Bedachtnahme darauf, daß dem Kontrollausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß, wie folgt gewählt:
-- 1. Ist der Landeshauptmann auf Vorschlag der stärksten im Landtag vertretenen Partei gewählt bzw. gehört er dieser an, so wird der Obmann des Kontrollausschusses auf Vorschlag der zweitstärksten Partei, der Obmann-Stellvertreter auf Vorschlag der stärksten Partei gewählt. Gehört der Landeshauptmann nicht der stärksten im Landtag vertretenen Partei an bzw. ist er nicht auf Vorschlag dieser Partei gewählt, so ist der Obmann auf Vorschlag dieser Partei und der Obmann-Stellvertreter auf Vorschlag der zweitstärksten Partei zu wählen.
-- 2. Für die Wahl des Obmannes und des Obmann-Stellvertreters und der sieben weiteren Mitglieder gelten im übrigen die Bestimmungen des Artikels 53 sinngemäß.
-- 3. Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Kontrollausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
-(2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landeskontrollausschuß zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landeskontrollausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt. Dabei werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
-(3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Kontrollausschusses unvereinbar.
-(4) Der Kontrollausschuß ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit verpflichtet, insoferne sie davon nicht vom Ausschuß selbst entbunden sind.
-(5) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
+**Artikel 75**
+**Landeskontrollausschuss**
+(1) Der Landeskontrollausschuss besteht aus der Obfrau oder dem Obmann, der Stellvertreterin oder dem Stellvertreter der Obfrau oder des Obmannes und sieben weiteren Mitgliedern. Diese werden vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl unter Bedachtnahme darauf, dass dem Landeskontrollausschuss mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muss, wie folgt gewählt:
+  - 1. a) Die Obfrau oder der Obmann wird auf Vorschlag jener an Stimmen stärksten im Landtag vertretenen Partei gewählt, der gemäß Artikel 53 kein Mitglied in der Landesregierung zukommt.
+  - b) Die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes wird auf Vorschlag der an Stimmen zweitstärksten im Landtag vertretenen Partei gewählt, der gemäß Artikel 53 kein Mitglied in der Landesregierung zukommt.
+  - c) Ist nur eine Partei nicht in der Landesregierung vertreten, so wird die Obfrau oder der Obmann auf Vorschlag dieser und die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes auf Vorschlag der im Landtag an Stimmen schwächsten in der Landesregierung vertretenen Partei gewählt.
+  - d) Sind alle im Landtag vertretenen Parteien auch in der Landesregierung vertreten, dann wird die Obfrau oder der Obmann auf Vorschlag der im Landtag an Stimmen schwächsten Partei und die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes auf Vorschlag der im Landtag an Stimmen zweitschwächsten Partei gewählt.
+- 2. Für die Wahl der Obfrau oder des Obmannes und der Stellvertreterin oder des Stellvertreters der Obfrau oder des Obmannes und der sieben weiteren Mitglieder sind die näheren Bestimmungen durch die Geschäftsord-nung des Landtages zu treffen.
+- 3. Für die Obfrau oder den Obmann, die Stellvertreterin oder den Stellvertreter der Obfrau oder des Obmannes sowie jedes Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Landeskontrollausschuss wählt aus seiner Mitte eine Erste oder einen Ersten und eine Zweite oder einen Zweiten Schriftführer.
+(2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landeskontrollausschuss zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landeskontrollausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Stimmenstärke mit einfacher Stimmenmehrheit gewählt. Für den Fall, dass es keine stimmenschwächere Partei gibt, oder erstattet auch diese keinen oder nur einen ungültigen Wahlvorschlag, so geht das Wahlvorschlagsrecht auf die Parteien in aufsteigender Stimmenstärke über. In beiden Fällen werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
+(3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Landeskontrollausschusses unvereinbar.
+(4) Der Landeskontrollausschuss ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit verpflichtet, insofern sie davon nicht vom Landeskontrollausschuss selbst entbunden sind, wobei die näheren Bestimmungen durch die Geschäftsordnung des Landtages zu treffen sind.
+(5) Die Mitglieder des Landeskontrollausschusses behalten ihre Funktion, bis ein neu gewählter Landtag den Landeskontrollausschuss gewählt hat. Der Landeskontrollausschuss ist in der ersten Sitzung des Landtages zu wählen.
 
 ## Art. 76
-<!-- {"label":"Art. 76","id":"LBG40002488","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 76","id":"LBG40005513","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 76
-Einberufung und Beschlußfähigkeit
-(1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Direktor des Landes-Rechnungshofes beantragt wird.
-(2) Der Kontrollausschuß beschließt mit einfacher Stimmenmehrheit. Er ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt der Obmann; im Fall seiner Verhinderung wird er vom Obmann-Stellvertreter vertreten.
-(3) Die Tagesordnung wird vom Obmann festgelegt.
+**Artikel 76**
+**Einberufung und Beschlussfähigkeit**
+(1) Der Landeskontrollausschuss ist nach Bedarf von der Obfrau oder vom Obmann einzuberufen. Sie oder er ist verpflichtet, den Ausschuss zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Landeskontrollausschusses verlangt oder von der Direktorin oder vom Direktor des Landes-Rechnungshofes beantragt wird.
+(2) Der Landeskontrollausschuss beschließt mit einfacher Stimmenmehrheit. Er ist beschlussfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt die Obfrau oder der Obmann; im Fall ihrer oder seiner Verhinderung wird er von der Stellvertreterin oder dem Stellvertreter der Obfrau oder des Obmannes vertreten.
+(3) Die Tagesordnung wird von der Obfrau oder dem Obmann festgelegt.
 
 ## Art. 77
-<!-- {"label":"Art. 77","id":"LBG40002489","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 77","id":"LBG40005514","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 77
-Auskunfts- und Befragungsrechte
-Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Direktor des Landes-Rechnungshofes hat an den Beratungen des Kontrollausschusses über die dem Landtag übermittelten Berichte des Landes-Rechnungshofes teilzunehmen; er hat das Recht, in den Beratungen des Ausschusses bei Behandlung dieser Berichte gehört zu werden und deren Inhalt kurz darzustellen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
+**Artikel 77**
+**Auskunfts- und Befragungsrechte**
+Die Mitglieder der Landesregierung und die Präsidentinnen oder Präsidenten des Landtages sind verpflichtet, über Einladung der Obfrau oder des Obmannes (der Stellvertreterin oder des Stellvertreters der Obfrau oder des Obmannes) des Landeskontrollausschusses an den Sitzungen des Landeskontrollausschusses zur Erteilung von Auskünften und Aufklärung teilzunehmen. Die Direktorin oder der Direktor des Landes-Rechnungshofes hat an den Beratungen des Landeskontrollausschusses über die dem Landtag übermittelten Berichte des Landes-Rechnungshofes teilzunehmen; sie oder er hat das Recht, in den Beratungen des Ausschusses bei Behandlungen dieser Berichte gehört zu werden und deren Inhalt kurz darzustellen. Der Landeskontrollausschuss hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Landeskontrollausschusses beizuziehen.
 
 ## Art. 78
-<!-- {"label":"Art. 78","id":"LBG40002490","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 78","id":"LBG40005515","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
 
-Artikel 78
-Geschäftsordnung
-Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Kontrollausschuß kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
+**Artikel 78**
+**Geschäftsordnung**
+Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Landeskontrollausschuss kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"LBG40002491","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
