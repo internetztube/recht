@@ -13,69 +13,74 @@ language_status: "official"
 # Burgenländisches Volksbegehrensgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12002538","since":"1982-10-04"} -->
+<!-- {"label":"§ 1","id":"LBG40005574","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **I. Allgemeine Bestimmungen**
 **§ 1**
 **Volksbegehren**
-(1) Mindestens 10.000 zum Landtag wahlberechtigte Bürger haben das Recht, ein Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volksbegehren) zu stellen.
+(1) Mindestens 6 000 zum Landtag wahlberechtigte Bürgerinnen und Bürger haben das Recht, ein Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volksbegehren) zu stellen.
 (2) Volksbegehren nach Absatz 1 unterliegen dem in diesem Gesetz geregelten Verfahren.
 (3) Ein Volksbegehren kann auch von zehn Gemeinden auf Grund einstimmiger Gemeinderatsbeschlüsse gestellt werden. Die Gemeinderatsbeschlüsse haben das Volksbegehren in der Form eines Gesetzentwurfes zu enthalten.
 (4) Ein Volksbegehren gemäß Absatz 3 kommt dann zustande, wenn die übereinstimmenden Gemeinderatsbeschlüsse innerhalb von sechs Monaten beim Präsidenten des Landtages einlangen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12002539","since":"1982-10-04"} -->
+<!-- {"label":"§ 2","id":"LBG40005575","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 2**
 **Wahlbehörden**
-Bei der Durchführung von Volksbegehren haben nach Maßgabe der Bestimmungen dieses Gesetzes die Landeswahlbehörde, die Kreiswahlbehörden, die Bezirkswahlbehörden und die Gemeindewahlbehörden (Sprengelwahlbehörden) mitzuwirken, die nach den Bestimmungen der Landtagswahlordnung jeweils im Amt sind. Die die Wahlbehörden betreffenden Bestimmungen der Landtagswahlordnung 1978 sind auf diese Wahlbehörden sinngemäß anzuwenden.
+Bei der Durchführung von Volksbegehren haben nach Maßgabe der Bestimmungen dieses Gesetzes die Landeswahlbehörde, die Kreiswahlbehörden, die Bezirkswahlbehörden und die Gemeindewahlbehörden (Sprengelwahlbehörden) mitzuwirken, die nach den Bestimmungen der Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, jeweils im Amt sind. Die die Wahlbehörden betreffenden Bestimmungen der LTWO 1995 sind auf diese Wahlbehörden sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12002540","since":"1982-10-04"} -->
+<!-- {"label":"§ 3","id":"LBG40005576","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **II. Einleitungsverfahren**
 **§ 3**
 **Antrag**
 (1) Die Einleitung des Verfahrens für ein Volksbegehren ist bei der Landesregierung zu beantragen. Ein Antrag darf nur ein einziges Volksbegehren enthalten.
-(2) Der Antrag muß von mindestens 3.000 zum Landtag wahlberechtigten Bürgern unterzeichnet sein (Antragsteller). Jede dieser Personen muß in der Wählerevidenz (Wählerevidenzgesetz 1973, BGBl. Nr. 601) einer Gemeinde des Landes Burgenland eingetragen sein.
+(2) Der Antrag muß von mindestens 2 000 Personen, die in der Landes-Wählerevidenz (§ 2 des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996) eingetragen und zum Landtag wahlberechtigt sind, unterzeichnet sein (Antragstellerinnen oder Antragsteller).
 (3) Der Antrag hat zu enthalten:
 - a) das Volksbegehren in der Form eines Gesetzentwurfes
-- b) die Bezeichnung eines zur Vertretung der Antragsteller
-Bevollmächtigten (Familien- und Vorname, Geburtsdatum, Wohnadresse).
-(4) Bevollmächtigter kann jede Person sein, die in der Wählerevidenz einer Gemeinde des Landes eingetragen ist, auch wenn sie den Antrag nicht unterzeichnet hat. Hat der Bevollmächtigte den Antrag nicht unterzeichnet, so ist dem Antrag eine Bestätigung der zur Führung der Wählerevidenz berufenen Gemeinde anzuschließen, daß er in der Wählerevidenz eingetragen ist. Ist der Bevollmächtigte an der Ausübung seiner Funktion verhindert, so geht diese für die Dauer der Verhinderung auf einen Stellvertreter über. Die Reihenfolge der Stellvertretung entspricht der Reihenfolge der Eintragung in den Antragslisten.
+- b) die Bezeichnung einer zur Vertretung der Antragstellerinnen
+und Antragsteller bevollmächtigten Person unter Angabe des Familien- und Vornamens, Geburtsdatums und der Wohnadresse.
+(4) Die bevollmächtigte Person muß in der Landes-Wählerevidenz einer Gemeinde des Landes eingetragen und zum Landtag wahlberechtigt sein. Hat die bevollmächtigte Person den Antrag nicht unterzeichnet, so ist diesem eine Bestätigung der zur Führung der Landes-Wählerevidenz berufenen Gemeinde anzuschließen, daß sie in der Landes-Wählerevidenz eingetragen und zum Landtag wahlberechtigt ist. Bei Verhinderung wird die bevollmächtigte Person durch ihre Stellvertreterin oder ihren Stellvertreter vertreten. Die Reihenfolge der Stellvertretung entspricht der Reihenfolge der Eintragung in den Antragslisten.
 (5) Die Begründung des Volksbegehrens samt etwaigen Unterlagen ist dem Antrag anzuschließen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12002541","since":"1982-10-04"} -->
+<!-- {"label":"§ 4","id":"LBG40005577","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 4**
 **Antragslisten**
-(1) Die Unterzeichner des Antrages (§ 3 Absatz 2) haben sich eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind fortlaufend zu numerieren.
-(2) Den Antragslisten ist für jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, daß der Antragsteller in der Wählerevidenz als wahlberechtigt eingetragen ist (Muster Anlage 2). Die Gemeinden haben solche Bestätigungen auf Verlangen unverzüglich auszustellen.
-(3) Jeder Antragsteller darf sich nur einmal in den Antragslisten eintragen.
+(1) Die Bürgerinnen und Bürger haben sich bei Unterzeichnung des Antrages (§ 3 Abs. 2) eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind laufend zu nummerieren.
+(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, daß die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zum Landtag wahlberechtigt ist (Muster Anlage 2). Die Gemeinden haben solche Bestätigungen auf Verlangen unverzüglich auszustellen. Die Bestätigung ist nur gültig, wenn sie nicht vor dem 1. Jänner des der Antragstellung vorangegangenen Jahres erteilt worden ist.
+(3) Jede Antragstellerin oder jeder Antragsteller darf sich nur einmal in den Antragslisten eintragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12002542","since":"1982-10-04"} -->
+<!-- {"label":"§ 5","id":"LBG40005578","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 5**
 **Zulässigkeit**
 (1) Die Landesregierung hat über den Antrag auf Einleitung des Verfahrens für ein Volksbegehren innerhalb von vier Wochen zu entscheiden.
 (2) Dem Antrag ist stattzugeben, wenn die nach §§ 3 und 4 geforderten Voraussetzungen erfüllt sind.
-(3) Die Entscheidung ist von der Landesregierung dem Bevollmächtigten zuzustellen und im Landesamtsblatt kundzumachen.
+(3) Die Entscheidung ist von der Landesregierung der bevollmächtigten Person zuzustellen und im Landesamtsblatt kundzumachen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12002543","since":"1982-10-04"} -->
+<!-- {"label":"§ 6","id":"LBG40005579","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 6**
-**Eintragungsfrist**
-Wird einem Antrag auf Einleitung des Verfahrens für ein Volksbegehren stattgegeben, so hat die Landesregierung in der Entscheidung (§ 5) eine Frist von einer Woche (Eintragungsfrist) festzusetzen, innerhalb der die Stimmberechtigten ihre Zustimmung zu dem beantragten Volksbegehren durch Eintragung ihrer Unterschrift in die bei den Eintragungsbehörden aufliegenden Eintragungslisten (Muster Anlage 3) erklären können. Zwischen dem Tag der Kundmachung der Entscheidung gemäß § 5 Absatz 3 und dem ersten Tag der Eintragungsfrist muß ein Zeitraum von mindestens acht Wochen liegen.
+**Verordnung über die Durchführung des Eintragungsverfahrens**
+(1) Hat die Landesregierung entschieden, daß der Antrag zulässig ist, hat sie unverzüglich mit Verordnung die Durchführung des Eintragungsverfahrens anzuordnen.
+(2) Die Verordnung hat zu enthalten:
+- 1. den Gegenstand des Volksbegehrens,
+- 2. die Frist, innerhalb der die Stimmberechtigten ihre Zustimmung zu dem beantragten Volksbegehren in die bei den Eintragungsbehörden aufliegenden Eintragungslisten (Muster Anlage 3) erklären können (Eintragungsfrist),
+- 3. den Stichtag.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12002544","since":"1982-10-04"} -->
+<!-- {"label":"§ 7","id":"LBG40005580","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 7**
-**Stichtag**
-In der Entscheidung nach § 5 ist auch der Tag zu bezeichnen, der als Stichtag gilt.
+**Eintragungsfrist und Stichtag**
+(1) Die Eintragungsfrist beträgt eine Woche. Sie darf frühestens acht Wochen nach Kundmachung der Verordnung beginnen und muß spätestens sechs Monate nach Kundmachung der Verordnung enden.
+(2) Der Stichtag darf nicht vor Kundmachung der Verordnung nach § 6 und muß mindestens sechs Wochen vor Beginn der Eintragungsfrist liegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12002545","since":"1982-10-04"} -->
@@ -86,18 +91,19 @@ In der Entscheidung nach § 5 ist auch der Tag zu bezeichnen, der als Stichtag g
 Das Eintragungsverfahren ist von den Eintragungsbehörden durchzuführen. Die Aufgaben der Eintragungsbehörden obliegen den Gemeinden im übertragenen Wirkungsbereich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12002546","since":"1982-10-04"} -->
+<!-- {"label":"§ 9","id":"LBG40005581","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 9**
-**Stimmrecht**
-Stimmberechtigt sind alle Bürger, die am Stichtag (§ 7) das Wahlrecht zum Landtag besitzen.
+**Stimmberechtigte Personen**
+(1) Stimmberechtigt sind alle Bürgerinnen und Bürger, die spätestens mit Ablauf des letzten Tages der Eintragungsfrist (§ 6) das Wahlrecht zum Landtag besitzen.
+(2) Die Gemeinden haben die Stimmberechtigten auf Grund der Landes-Wählerevidenz in Stimmlisten einzutragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12002547","since":"1982-10-04"} -->
+<!-- {"label":"§ 10","id":"LBG40005582","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 10**
 **Eintragungsorte, Eintragungszeit**
-(1) Die Eintragungsbehörden haben spätestens sechs Wochen vor Beginn der gemäß § 6 festgesetzten Eintragungsfrist, unter Bedachtnahme auf die Anlegung der Wählerevidenz nach Wahlsprengeln, die Eintragungsorte, in denen sich die Stimmberechtigten in die Eintragungslisten eintragen können, sowie die Eintragungsstunden (Eintragungszeit), während welcher die Eintragungen vorgenommen werden können, auf ortsübliche Weise, jedenfalls aber durch Anschlag an der Amtstafel der Gemeinde und an den Gebäuden der Eintragungsräume, kundzumachen und der Landeswahlbehörde zur Kenntnis zu bringen.
+(1) Die Eintragungsbehörden haben spätestens sechs Wochen vor Beginn der gemäß § 6 festgesetzten Eintragungsfrist, unter Bedachtnahme auf die Anlegung der Landes-Wählerevidenz nach Wahlsprengeln, die Eintragungsorte, in denen sich die Stimmberechtigten in die Eintragungslisten eintragen können, sowie die Eintragungsstunden (Eintragungszeit), während welcher die Eintragungen vorgenommen werden können, auf ortsübliche Weise, jedenfalls aber durch Anschlag an der Amtstafel der Gemeinde und an den Gebäuden der Eintragungsräume, kundzumachen und der Landeswahlbehörde zur Kenntnis zu bringen.
 (2) Die Eintragungsbehörde ist verpflichtet, die öffentliche Auflegung der ihr übermittelten Eintragungslisten zum Zwecke der Eintragung örtlich und zeitlich so einzurichten, daß alle Stimmberechtigten im Bereich der Eintragungsbehörde die Möglichkeit haben, sich innerhalb der Eintragungszeit in die Eintragungslisten einzutragen. Hiebei ist auf die beruflichen Verhältnisse der Stimmberechtigten Rücksicht zu nehmen. An Samstagen, Sonn- oder Feiertagen hat die Eintragungszeit mindestens zwei Stunden zu betragen.
 
 ## § 11
@@ -121,52 +127,56 @@ Stimmberechtigt sind alle Bürger, die am Stichtag (§ 7) das Wahlrecht zum Land
 (2) Während der Eintragungszeit muß in allen Eintragungsräumen der Text des Volksbegehrens zur Einsichtnahme durch die Stimmberechtigten aufliegen. Die hiefür erforderlichen Textausfertigungen hat die Landeswahlbehörde den Gemeinden zur Verfügung zu stellen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12002550","since":"1982-10-04"} -->
+<!-- {"label":"§ 13","id":"LBG40005583","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 13**
 **Eintragung**
-(1) Jeder Stimmberechtigte hat sein Stimmrecht grundsätzlich in der Gemeinde auszuüben, in deren Wählerevidenz er eingetragen ist.
-(2) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht auch in einer anderen Gemeinde ausüben. Für die Ausstellung von Stimmkarten gelten die Bestimmungen der §§ 31 f der Landtagswahlordnung 1978 sinngemäß.
+(1) Jede stimmberechtigte Person hat ihr Stimmrecht grundsätzlich in der Gemeinde auszuüben, in deren Landes-Wählerevidenz sie eingetragen ist.
+(2) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht auch in einer anderen Gemeinde ausüben. Für die Ausstellung von Stimmkarten gelten die Bestimmungen der §§ 33, 34 und 53 LTWO 1995 sinngemäß.
 (3) Gültige Eintragungen für ein Volksbegehren können nur auf vorschriftsmäßigen Eintragungslisten (§ 11) gemacht werden.
-(4) Jeder Stimmberechtigte darf sich nur einmal in den Eintragungslisten eintragen.
+(4) Jeder stimmberechtigte Person darf sich nur einmal in die Eintragungslisten eintragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12002551","since":"1982-10-04"} -->
+<!-- {"label":"§ 14","id":"LBG40005584","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 14**
 **Durchführung der Eintragung**
-(1) Zur Eintragung in die Eintragungslisten darf nur zugelassen werden, wer am Stichtag in der Wählerevidenz der Gemeinde aufgenommen ist.
-(2) Der Stimmberechtigte, der während der Eintragungszeit am Eintragungsort erscheint, um sich in die Eintragungsliste einzutragen, hat seinen Familien- und Vornamen zu nennen, seine Wohnadresse zu bezeichnen und seine Identität glaubhaft zu machen. Für die Feststellung der Identität des Stimmberechtigten gelten die Bestimmungen des § 50 der Landtagswahlordnung 1978 sinngemäß.
-(3) Die Eintragungsbehörde hat vor der Zulassung zur Eintragung festzustellen, ob die Person, die eine Eintragung vornehmen will, in der Stimmliste eingetragen ist oder eine Stimmkarte besitzt (§ 13 Absatz 2). Ist weder das eine noch das andere der Fall, so ist die Person zur Eintragung nicht zuzulassen.
-(4) Gegen die Entscheidung über die Nichtzulassung zur Eintragung ist ein ordentliches Rechtsmittel nicht zulässig.
-(5) Die Eintragung gemäß Absatz 2 hat in den vorgesehenen Spalten der Eintragungslisten die eigenhändige Unterschrift (Familien- und Vorname), das Geburtsdatum und die Wohnadresse des Stimmberechtigten zu enthalten.
-(6) Die Eintragungsbehörde hat die vollzogenen Eintragungen auf der Eintragungsliste mit fortlaufenden Zahlen, dem Eintragungsdatum und den erforderlichen allfälligen Anmerkungen zu versehen sowie jede Eintragung unter Anführung der fortlaufenden Zahl und der Nummer der Eintragungsliste in der Stimmliste anzumerken. Außerdem ist auf den Eintragungslisten die Überprüfung des Stimmrechtes zu bescheinigen.
+(1) Jede stimmberechtigte Person, die während der Eintragungszeit am Eintragungsort erscheint, um sich in die Eintragungsliste einzutragen, hat ihren Familien- und Vornamen zu nennen, ihre Wohnadresse zu bezeichnen und ihre Identität glaubhaft zu machen. Für die Feststellung der Identität der stimmberechtigten Person gelten die Bestimmungen des § 51 LTWO 1995 sinngemäß.
+(2) Die Eintragungsbehörde hat vor der Zulassung zur Eintragung festzustellen, ob die Person, die eine Eintragung vornehmen will, in der Stimmliste eingetragen ist oder eine Stimmkarte besitzt (§ 13 Abs. 2). Ist weder das eine noch das andere der Fall, so ist die Person zur Eintragung nicht zuzulassen. Dies gilt auch für den Fall, daß Zweifel über die Identität der Person nicht behoben werden können.
+(3) Gegen die Entscheidung über die Nichtzulassung zur Eintragung ist ein ordentliches Rechtsmittel nicht zulässig.
+(4) Die Eintragung gemäß Abs. 1 hat zu enthalten:
+- 1. den Familien- und Vornamen der stimmberechtigten Person,
+- 2. ihr Geburtsdatum,
+- 3. ihre Wohnadresse sowie
+- 4. ihre eigenhändige Unterschrift.
+(5) Die Eintragungsbehörde hat sich im Beisein der stimmberechtigten Person von der Vollständigkeit und der Richtigkeit ihrer Angaben gemäß Abs. 4 und deren Verzeichnung in der Eintragungsliste zu überzeugen und allfällige Mängel, welche die Gültigkeit der Eintragung berühren könnten, zu verbessern.
+(6) Die Eintragungsbehörde hat die vollzogenen Eintragungen auf der Eintragungsliste mit fortlaufenden Zahlen zu versehen und jede Eintragung unter Anführung der fortlaufenden Zahl und Nummer der Eintragungsliste in der Stimmliste anzumerken.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12002552","since":"1982-10-04"} -->
+<!-- {"label":"§ 15","id":"LBG40005585","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 15**
 **Ungültige Eintragungen**
 Ungültig sind Eintragungen, die
-- a) von nicht stimmberechtigten Bürgern herrühren,
-- b) nicht die im § 14 Absatz 2 angeführten Angaben sowie die Unterschrift des Stimmberechtigten enthalten,
-- c) von Bürgern herrühren, die ihr Stimmrecht bei demselben Volksbegehren bereits einmal ausgeübt haben.
+- 1. von nicht stimmberechtigten Personen stammen,
+- 2. nicht die im § 14 Abs. 4 angeführten Daten sowie die Unterschrift der stimmberechtigten Person enthalten, oder
+- 3. von Bürgerinnen oder Bürgern herrühren, die ihr Stimmrecht bei demselben Volksbegehren bereits einmal ausgeübt haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12002553","since":"1982-10-04"} -->
+<!-- {"label":"§ 16","id":"LBG40005586","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 16**
 **Eintragungsverfahren**
-Für das Eintragungsverfahren gelten im übrigen sinngemäß die Bestimmungen der §§ 44, 47, 49 und 53 der Landtagswahlordnung 1978.
+Für das Eintragungsverfahren gelten im übrigen sinngemäß die Bestimmungen der §§ 45, 48, 50 und 54 LTWO 1995.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12002554","since":"1982-10-04"} -->
+<!-- {"label":"§ 17","id":"LBG40005587","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **IV. Ermittlungsverfahren**
 **§ 17**
 **Abschluß der Eintragung**
 (1) Nach Ablauf der Eintragungsfrist hat die Eintragungsbehörde unverzüglich die Eintragungslisten abzuschließen und die Summe der gültigen Eintragungen festzustellen.
-(2) Über diese Feststellung ist ein schriftlicher Bericht zu verfassen und auf schnellstem Weg der Bezirkswahlbehörde zu übermitteln. In diesem Bericht sind auch die Fälle der Nichtzulassung zur Eintragung (§ 14 Absatz 4) festzuhalten.
+(2) Über diese Feststellung ist ein schriftlicher Bericht zu verfassen und auf schnellstem Weg der Bezirkswahlbehörde zu übermitteln. In diesem Bericht sind auch die Fälle der Nichtzulassung zur Eintragung (§ 14 Abs. 3) festzuhalten.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12002555","since":"1982-10-04"} -->
@@ -186,20 +196,20 @@ Für das Eintragungsverfahren gelten im übrigen sinngemäß die Bestimmungen de
 (3) Das Zustandekommen eines Volksbegehrens gemäß § 1 Absatz 4 ist vom Präsidenten des Landtages unverzüglich im Landesamtsblatt kundzumachen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12002557","since":"1982-10-04"} -->
+<!-- {"label":"§ 20","id":"LBG40005588","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 20**
 **Vertrauenspersonen**
-(1) Dem Bevollmächtigten des Einleitungsantrages steht das Recht zu, zum Ermittlungsverfahren der Wahlbehörden (§§ 17 bis 19) je eine Vertrauensperson zu entsenden. Für jede Vertrauensperson kann ein Stellvertreter nominiert werden.
-(2) Vertrauenspersonen und ihre Stellvertreter haben sich mit einer vom Bevollmächtigten des Einleitungsantrages ausgestellten Bescheinigung auszuweisen. Die Vertrauenspersonen sind berechtigt, das Ermittlungsverfahren der Wahlbehörden zu beobachten; ein Einfluß auf die Entscheidung der Wahlbehörden steht ihnen jedoch nicht zu.
+(1) Der bevollmächtigten Person des Einleitungsantrages steht das Recht zu, zum Ermittlungsverfahren der Wahlbehörden (§§ 17 bis 19) je eine Vertrauensperson zu entsenden. Für jede Vertrauensperson kann eine Stellvertreterin oder ein Stellvertreter nominiert werden.
+(2) Vertrauenspersonen und ihre Stellvertreterinnen oder Stellvertreter haben sich mit einer von der bevollmächtigten Person des Einleitungsantrages ausgestellten Bescheinigung auszuweisen. Die Vertrauenspersonen sind berechtigt, das Ermittlungsverfahren der Wahlbehörden zu beobachten; ein Einfluß auf die Entscheidung der Wahlbehörden steht ihnen jedoch nicht zu.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12002558","since":"1982-10-04"} -->
+<!-- {"label":"§ 21","id":"LBG40005589","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **V. Schlussbestimmungen**
 **§ 21**
 **Anfechtung des Ergebnisses**
-Innerhalb einer Woche vom Tag der Verlautbarung (§ 19 Absatz 2) an kann das von der Landeswahlbehörde festgestellte Ergebnis des Volksbegehrens wegen Rechtswidrigkeit des Verfahrens vom Bevollmächtigten des Einleitungsantrages beim Verfassungsgerichtshof angefochten werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung der Feststellung der Landeswahlbehörde zu enthalten. Der Verfassungsgerichtshof hat in seinem Erkenntnis gegebenenfalls auch die ziffernmäßige Ermittlung der Landeswahlbehörde richtigzustellen.
+Innerhalb einer Woche vom Tag der Verlautbarung (§ 19 Absatz 2) an kann das von der Landeswahlbehörde festgestellte Ergebnis des Volksbegehrens wegen Rechtswidrigkeit des Verfahrens von der bevollmächtigten Person des Einleitungsantrages beim Verfassungsgerichtshof angefochten werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung der Feststellung der Landeswahlbehörde zu enthalten. Der Verfassungsgerichtshof hat in seinem Erkenntnis gegebenenfalls auch die ziffernmäßige Ermittlung der Landeswahlbehörde richtigzustellen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12002559","since":"1982-10-04"} -->
@@ -217,11 +227,18 @@ Innerhalb einer Woche vom Tag der Verlautbarung (§ 19 Absatz 2) an kann das von
 Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12002561","since":"1982-10-04"} -->
+<!-- {"label":"§ 24","id":"LBG40005590","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **§ 24**
 **Fristen und Kostenersatz**
-Die Bestimmungen der §§ 81 und 83 der Landtagswahlordnung 1978 über die Fristen und die Wahlkosten gelten sinngemäß für die Durchführung von Volksbegehren nach diesem Gesetz.
+Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkosten gelten sinngemäß für die Durchführung von Volksbegehren nach diesem Gesetz.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"LBG40005591","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+
+**§ 24a**
+**Verweisungen auf Landesgesetze**
+Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12002562","since":"1982-10-04"} -->
@@ -231,16 +248,15 @@ Die Bestimmungen der §§ 81 und 83 der Landtagswahlordnung 1978 über die Frist
 Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40005592","since":"1982-10-04"} -->
+<!-- {"label":"Anl. 1","id":"LBG40011974","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **Anlage 1**
-/Dokumente/Landesnormen/LBG40005592/image001.jpg
+/Dokumente/Landesnormen/LBG40011974/image001.jpg
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40011972","since":"1982-10-04"} -->
+<!-- {"label":"Anl. 2","id":"LBG40011975","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
 
 **Anlage 2**
-/Dokumente/Landesnormen/LBG40011972/image001.jpg
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"LBG40011973","since":"1982-10-04"} -->
