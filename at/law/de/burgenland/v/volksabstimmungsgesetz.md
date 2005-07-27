@@ -239,6 +239,13 @@ Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschri
 **Fristen und Kostenersatz**
 Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkosten gelten sinngemäß für die Durchführung von Volksabstimmungen nach diesem Gesetz.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"LBG40005554","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2007"} -->
+
+**§ 24a**
+**Verweisungen auf Landesgesetze**
+Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12002587","since":"1982-10-04"} -->
 
