@@ -43,6 +43,6 @@ language_status: "official"
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Centbeträge, so sind Beträge auf volle 10-Cent-Beträge auf- oder abzurunden. Hierbei werden Beträge bis 4 Cent abgerundet, Beträge ab 5 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40054853","since":"2004-08-03","amended_by":"BGBl. II Nr. 316/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40066551","since":"2005-07-28","amended_by":"BGBl. II Nr. 232/2005"} -->
 
-§ 6. § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 316/2004 tritt mit 1. September 2004 in Kraft.
+§ 6. § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 232/2005 tritt mit 1. September 2005 in Kraft.
