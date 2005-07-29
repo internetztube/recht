@@ -1658,6 +1658,12 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (8) Auf ordentliche Studierende, die an den Universitäten vor dem 1. Jänner 2004 zu einem individuellen Diplomstudium zugelassen wurden, ist § 17 UniStG weiterhin anzuwenden.
 (9) § 64 Abs. 1 Z 6 und § 78 Abs. 1 sind nur für jene Lehrgänge universitären Charakters anzuwenden, denen die Berechtigung zur Bezeichnung nach dem 1. September 2001 verliehen wurde.
 
+## § 124a
+<!-- {"label":"§ 124a","id":"NOR40066268","since":"2005-07-29"} -->
+
+**Anwendung der UBVO 1998**
+§ 124a. Die Universitätsberechtigungsverordnung – UBVO 1998, BGBl. II Nr. 44, ist sinngemäß auch für Reifezeugnisse anzuwenden, die nicht in Österreich ausgestellt wurden.
+
 ## § 124b
 <!-- {"label":"§ 124b","id":"NOR40066269","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
 
