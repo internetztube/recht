@@ -902,7 +902,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 (4) Über die Meldung der Fortsetzung des Studiums hat die Universität den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40033957","since":"2004-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40066266","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 63. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
@@ -910,7 +910,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 - 2. die besondere Universitätsreife für das gewählte Studium;
 - 3. die Kenntnis der deutschen Sprache;
 - 4. die künstlerische Eignung für die Studien an den Universitäten gemäß § 6 Z 16 bis 21 und
-- 5. die körperlich-motorische Eignung für das Lehramtsstudium im Unterrichtsfach Leibeserziehung und das Studium der Sportwissenschaften.
+- 5. die körperlich-motorische Eignung für das Lehramtsstudium im Unterrichtsfach Bewegung und Sport und das Studium der Sportwissenschaften.
 (2) Personen, die zu dem Studium, für das die Zulassung beantragt wird, bereits an einer anderen inländischen Universität zugelassen waren, haben mit dem Antrag auf Zulassung die Abgangsbescheinigung dieser Universität vorzulegen.
 (3) Bei Nachweis der allgemeinen und der besonderen Universitätsreife sind unbefristet zuzulassen:
 - 1. österreichische Staatsangehörige;
@@ -1061,11 +1061,11 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (6) Die Universität hat einer oder einem ausländischen Studierenden ab dem zweiten Studienjahr auf Antrag der oder des Studierenden einen Studienerfolgsnachweis auszustellen, sofern sie oder er im vorausgegangenen Studienjahr positiv beurteilte Prüfungen im Umfang von mindestens 16 ECTS-Anrechnungspunkten (8 Semesterstunden) abgelegt hat.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40033970","since":"2004-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR40066267","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
 
 **Zulassungs- und Ergänzungsprüfungen**
 § 76. (1) Das für die studienrechtlichen Angelegenheiten zuständige Organ hat fachlich geeignete Prüferinnen oder Prüfer für die Zulassungs- und Ergänzungsprüfungen heranzuziehen, die Prüfungsmethode zu bestimmen und festzulegen, ob die Prüfung als Einzelprüfung oder als kommissionelle Prüfung abzulegen ist.
-(2) Im Curriculum für das Lehramtsstudium aus dem Unterrichtsfach Leibeserziehung und für das Studium Sportwissenschaften ist festzulegen, in welcher Weise die Ergänzungsprüfung für den Nachweis der körperlich-motorischen Eignung abzulegen ist.
+(2) Im Curriculum für das Lehramtsstudium aus dem Unterrichtsfach Bewegung und Sport und für das Studium Sportwissenschaften ist festzulegen, in welcher Weise die Ergänzungsprüfung für den Nachweis der körperlich-motorischen Eignung abzulegen ist.
 (3) Wird zur Vorbereitung auf eine Ergänzungsprüfung ein Universitätslehrgang eingerichtet, gilt dessen positiver Abschluss als Ergänzungsprüfung.
 (4) In den Curricula für künstlerische Studien ist festzulegen, in welcher Weise die Zulassungsprüfung für den Nachweis der künstlerischen Eignung abzulegen ist.
 
@@ -1658,6 +1658,17 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (8) Auf ordentliche Studierende, die an den Universitäten vor dem 1. Jänner 2004 zu einem individuellen Diplomstudium zugelassen wurden, ist § 17 UniStG weiterhin anzuwenden.
 (9) § 64 Abs. 1 Z 6 und § 78 Abs. 1 sind nur für jene Lehrgänge universitären Charakters anzuwenden, denen die Berechtigung zur Bezeichnung nach dem 1. September 2001 verliehen wurde.
 
+## § 124b
+<!-- {"label":"§ 124b","id":"NOR40066269","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
+
+**Ergänzende Bestimmungen für die Zulassung zu den vom deutschen**
+**Numerus Clausus betroffenen Studien**
+§ 124b. (1) Im Zeitraum Wintersemester 2005/2006 bis einschließlich Wintersemester 2007/2008 kann das Rektorat in den Bakkalaureats-, Magister-, Diplom- und Doktoratsstudien, die von den deutschen bundesweiten Numerus-Clausus-Studien Biologie, Medizin, Pharmazie, Psychologie, Tiermedizin, Zahnmedizin und dem bisherigen deutschen NC-Studium Betriebswirtschaft sowie Kommunikationswissenschaften und Publizistik betroffen sind, den Zugang entweder durch ein Aufnahmeverfahren vor der Zulassung oder durch die Auswahl der Studierenden bis längstens zwei Semester nach der Zulassung beschränken. Vor dieser Festlegung ist dem Senat Gelegenheit zu einer Stellungnahme zu geben, die innerhalb einer Frist von zwei Wochen erstattet werden muss. Die Festlegung samt allfälliger Stellungnahme des Senats hat das Rektorat dem Universitätsrat zur Genehmigung vorzulegen. Entscheidet der Universitätsrat nicht innerhalb von zwei Wochen ab Vorlage, gilt die Festlegung als genehmigt.
+(2) Bei der Festsetzung der Zahl der Studierenden ist sicher zu stellen, dass in den jeweiligen Studien mindestens gleich vielen Studierenden wie bisher das Studium möglich ist.
+(3) Sofern in den Auswahlverfahren Prüfungen vorgesehen sind, gelten für die Wiederholungen die Bestimmungen dieses Bundesgesetzes. Die Wiederholung positiv beurteilter Prüfungen ist zulässig. Prüfungstermine sind grundsätzlich einmal im Semester anzubieten. § 54 Abs. 8 ist nicht anzuwenden.
+(4) § 124b gilt für alle Studierenden unabhängig von der Staatsangehörigkeit, die ab dem 7. Juli 2005 zum Studium zugelassen werden. Studierende, die vor dem 7. Juli 2005 zu dem betreffenden Studium zugelassen wurden, bleiben von § 124b unberührt, sofern ein Aufnahmeverfahren vor der Zulassung zum Studium vorgesehen ist.
+(5) Die Bundesministerin oder der Bundesminister hat die Auswirkungen des § 124b in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Jänner 2007 über das Ergebnis der Evaluierung einen Bericht vorzulegen. Die Auswirkungen des § 124b im Falle der Aufnahmeverfahren vor der Zulassung sind überdies gesondert zu dokumentieren.
+
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40034019","since":"2002-10-01"} -->
 
@@ -1846,7 +1857,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40054385","since":"2004-07-31","amended_by":"BGBl. I Nr. 96/2004"} -->
+<!-- {"label":"§ 143","id":"NOR40066270","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -1859,6 +1870,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (8) § 112 tritt mit 1. Oktober 2013 außer Kraft.
 (9) Die Bestimmungen des Universitäts-Studiengesetzes (UniStG) mit Ausnahme der Verfassungsbestimmungen treten mit Ablauf des 31. Dezember 2003 außer Kraft.
 (10) Das Inhaltsverzeichnis, § 13 Abs. 1 bis 3 und Abs. 8 bis 10, § 13a, § 31 Abs. 4, § 32 Abs. 1 erster Satz und Abs. 2, § 94 Abs. 1 und 3, § 122 Abs. 2 Z 5, 9, 10 und 11, § 135 Abs. 3 sowie § 141 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2004 treten mit 1. Oktober 2004 in Kraft.
+(11) § 124b in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2005 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
