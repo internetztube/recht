@@ -110,7 +110,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40051210","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40068073","since":"2005-08-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 Abschnitt 1
 Arbeitslosengeld
@@ -122,11 +122,11 @@ Voraussetzungen des Anspruches
 (2) Der Arbeitsvermittlung steht zur Verfügung, wer eine Beschäftigung aufnehmen kann und darf (Abs. 3) und arbeitsfähig (§ 8), arbeitswillig (§ 9) und arbeitslos (§ 12) ist.
 (3) Eine Beschäftigung aufnehmen kann und darf eine Person,
 - 1. die sich zur Aufnahme und Ausübung einer auf dem Arbeitsmarkt üblicherweise angebotenen, den gesetzlichen und kollektivvertraglichen Vorschriften entsprechenden zumutbaren versicherungspflichtigen Beschäftigung bereithält,
-- 2. die aufenthaltsrechtlich berechtigt ist, eine unselbständige Beschäftigung aufzunehmen und auszuüben, und
+- 2. die sich berechtigt im Bundesgebiet aufhält, um eine unselbständige Beschäftigung aufzunehmen und auszuüben, und
 - 3. die nicht den Tatbestand des § 34 Abs. 3 Z 2 des Fremdengesetzes 1997 (FrG), BGBl. I Nr. 75, unter Berücksichtigung des § 34 Abs. 4 FrG erfüllt.
 (4) Von der Voraussetzung der Arbeitsfähigkeit ist bei Arbeitslosen abzusehen, denen Maßnahmen der beruflichen Rehabilitation gewährt wurden, die das Ziel dieser Maßnahmen (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes) erreicht und die erforderliche Anwartschaft nach dieser Maßnahme zurückgelegt haben.
 (5) Während des Bezuges von Kinderbetreuungsgeld liegt die Voraussetzung des Abs. 3 Z 1 nur dann vor, wenn das Kind von einer anderen geeigneten Person oder in einer geeigneten Einrichtung betreut wird.
-(6) Personen, die im Rahmen von Kontingenten gemäß § 5 AuslBG befristet beschäftigt sind, stehen dem Arbeitsmarkt nach Beendigung ihrer Beschäftigung nicht zur Verfügung und erfüllen daher nicht die Voraussetzungen des Abs. 3 Z 2.
+(6) Personen, die im Rahmen von Kontingenten gemäß § 5 AuslBG befristet beschäftigt sind, halten sich nach Beendigung ihrer Beschäftigung nicht berechtigt im Bundesgebiet auf, um eine unselbständige Beschäftigung aufzunehmen und auszuüben.
 
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR12109064","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -359,12 +359,17 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (3) Bei der Anwendung des Abs. 1 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, dass das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 90 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40059653","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40068074","since":"2005-08-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
-Ausschluss bei Anspruch auf Alterspension
-§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz (BSVG) oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz (NSchG), BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld. Für Personen, die das letzte Dienstverhältnis nicht selbst oder einvernehmlich gelöst haben, steht jedoch die Erfüllung der Anspruchsvoraussetzungen für den Bezug einer Korridorpension gemäß § 4 Abs. 2 APG dem Anspruch auf Leistungen nach diesem Bundesgesetz für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen.
-(2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld oder Notstandshilfe umzuwandeln.
-(3) Der Ausschluss des Anspruches gemäß Abs. 1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
+**Ausschluss bei Anspruch auf Alterspension**
+§22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz (APG), BGBl.I Nr.142/2004, dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr.560/1978, dem Bauern-Sozialversicherungsgesetz (BSVG) oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr.624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz (NSchG), BGBl. Nr.354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld. Die Erfüllung der Anspruchsvoraussetzungen für den Bezug einer Korridorpension gemäß §4 Abs.2 APG steht dem Anspruch auf Leistungen nach diesem Bundesgesetz für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen, wenn das letzte Dienstverhältnis
+- 1. durch Kündigung des Dienstgebers,
+- 2. durch berechtigten vorzeitigen Austritt,
+- 3. durch Lösung während der Probezeit oder
+- 4. unter der Voraussetzung, dass vor dem befristeten Dienstverhältnis kein unbefristetes Dienstverhältnis mit demselben Dienstgeber bestand, durch Fristablauf
+beendet wurde.
+(2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs.1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß §23 Abs.1 gewährte Leistung in Arbeitslosengeld oder Notstandshilfe umzuwandeln.
+(3) Der Ausschluss des Anspruches gemäß Abs.1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß §293 Abs.1 lit.a ASVG erreichen.
 
 ## Art. 2 § 23
 <!-- {"label":"Art. 2 § 23","id":"NOR40095443","since":"2005-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
