@@ -20,7 +20,7 @@ language_status: "official"
 - 1. die Eröffnung des Ausgleichsverfahrens,
 - 2. die Anordnung der Geschäftsaufsicht,
 - 3. die Ablehnung eines Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens,
-- 4. die Ablehnung der Eröffnung des Konkurses gemäß § 68 der Konkursordnung (KO), RGBl. Nr. 337/1914,
+- 4. die Ablehnung der Eröffnung des Konkurses gemäß § 68 der Konkursordnung (KO), RGBl. Nr. 337/1914, oder die Löschung gemäß § 40 oder § 42 des Firmenbuchgesetzes (FBG), BGBl. Nr. 10/1991, wegen Vermögenslosigkeit,
 - 5. die Zurückweisung des Antrages auf Eröffnung des Konkurses gemäß § 63 KO,
 - 6. der Beschluss gemäß § 153 Abs. 1 oder § 154 Abs. 1 des Außerstreitgesetzes (AußStrG), BGBl. I Nr. 111/2003.
 Hat ein ausländisches Gericht eine derartige Entscheidung getroffen, die auf Grund von völkerrechtlichen Verträgen im Inland anerkannt wird, besteht nach Maßgabe dieses Bundesgesetzes gleichfalls Anspruch auf Insolvenz-Ausfallgeld.
