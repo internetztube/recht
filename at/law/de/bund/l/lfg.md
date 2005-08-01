@@ -244,10 +244,10 @@ Der Bundesminister für Verkehr, Innovation und Technologie hat nach Maßgabe de
 Militärisches Luftfahrtgerät darf nur verwendet werden, wenn und solange seine Betriebssicherheit gewährleistet ist.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40059797","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 24a","id":"NOR40067376","since":"2005-08-01","amended_by":"BGBl. I Nr. 98/2005"} -->
 
 C. Gemeinschaftsrechtliche Bestimmungen
-§ 24a. (1) Soweit Bestimmungen über die Lufttüchtigkeit und Lärmzulässigkeit von Zivilluftfahrzeugen und die Betriebstüchtigkeit von zivilem Luftfahrtgerät sowie die Genehmigung oder den Widerruf von Betrieben gemäß § 21 Abs. 1 Z 9 in der Verordnung (EG) Nr. 1592/2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, ABl. Nr. L 240 vom 7.09.2002 S. 1, und in den auf Grund dieser Verordnung erlassenen Verordnungen (EG) Nr. 1702/2003, ABl. Nr. L 243 vom 27.9.2003 S. 6, und (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH. Die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, bleiben diesfalls unberührt.
+§ 24a. (1) Soweit Bestimmungen über die Lufttüchtigkeit und Lärmzulässigkeit von Zivilluftfahrzeugen und die Betriebstüchtigkeit von zivilem Luftfahrtgerät sowie die Genehmigung oder den Widerruf von Betrieben gemäß § 21 Abs. 1 Z 9 in der Verordnung (EG) Nr. 1592/2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, ABl. Nr. L 240 vom 7.09.2002 S. 1, und in den auf Grund dieser Verordnung erlassenen Verordnungen (EG) Nr. 1702/2003, ABl. Nr. L 243 vom 27.9.2003 S. 6, und (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
 (2) Soweit für die Anwendung der gemeinschaftsrechtlichen Bestimmungen gemäß Abs. 1 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
 
 ## § 25
@@ -503,10 +503,10 @@ Der Bundesminister für Landesverteidigung hat durch Verordnung
 - b) nach Maßgabe der Erfordernisse der Verkehrssicherheit und der Landesverteidigung zu bestimmen, unter welchen Voraussetzungen Militärluftfahrt-Personalausweise ausgestellt werden dürfen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40059811","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 57a","id":"NOR40067377","since":"2005-08-01","amended_by":"BGBl. I Nr. 98/2005"} -->
 
 D. Gemeinschaftsrechtliche Bestimmungen
-§ 57a. (1) Soweit Bestimmungen über die Erteilung und den Widerruf einer Erlaubnis für sonstiges ziviles Luftfahrtpersonal oder einer Ausbildungsbewilligung für sonstiges ziviles Luftfahrtpersonal in der Verordnung (EG) Nr. 1592/2002 und in der auf Grund dieser Verordnung erlassenen Verordnung (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH. § 42 Abs. 2 vierter Satz und die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, bleiben diesfalls unberührt.
+§ 57a. (1) Soweit Bestimmungen über die Erteilung und den Widerruf einer Erlaubnis für sonstiges ziviles Luftfahrtpersonal oder einer Ausbildungsbewilligung für sonstiges ziviles Luftfahrtpersonal in der Verordnung (EG) Nr. 1592/2002 und in der auf Grund dieser Verordnung erlassenen Verordnung (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
 (2) Soweit für die Anwendung der gemeinschaftsrechtlichen Bestimmungen gemäß Abs. 1 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
 
 ## § 58
@@ -1363,13 +1363,13 @@ Ausweise für Aufsichtsorgane
 § 141a. Alle Organe, die in Vollziehung dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen Aufsichtstätigkeiten durchzuführen haben, haben eine Dienstkarte mit sich zu führen und diese den Aufsichtspflichtigen vorzuweisen. Die näheren Bestimmungen über die Beschaffenheit der Dienstkarte sind durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzulegen.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40044254","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 142","id":"NOR40067379","since":"2005-08-01","amended_by":"BGBl. I Nr. 98/2005"} -->
 
-Flugplankoordinator
-§ 142. (1) Die Flugplankoordinierung dient der vorausplanenden Verteilung nachgefragter Start- und Landezeiten auf die vorhandene Flugplatz- und Flugsicherungskapazität.
-(2) Flugplankoordinierung ist zulässig für Flughäfen im Sinne des § 64 des Luftfahrtgesetzes.
-(3) Die Erklärung eines Flughafens zu einem koordinierten Flughafen hat durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie gemäß den Grundsätzen der Verordnung (EWG) Nr. 95/93 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft, ABl. Nr. L 014, S 1, in der Fassung der Verordnung (EG) Nr. 894/2002, ABl. Nr. L 142, S 3, zu erfolgen. Weiters ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie ein Koordinierungsausschuss gemäß Art. 5 der Verordnung (EWG) Nr. 95/93 einzusetzen. Die Schlichtung im Sinne des Art. 8 Abs. 8 der Verordnung (EWG) Nr. 95/93 hat durch den Bundesminister für Verkehr, Innovation und Technologie zu erfolgen.
-(4) Zum Flugplankoordinator gemäß Art. 4 der Verordnung (EWG) Nr. 95/93 wird die SCA Schedule Coordination Austria GmbH (SCA GmbH) ernannt. Der Flugplankoordinator kann für die Zuweisung von Zeitnischen objektive, transparente, nichtdiskriminierende und kostendeckende Gebühren einheben. Diese Gebühren müssen dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorgelegt werden. Die näheren Voraussetzungen zur Festsetzung der Gebühren sind mit Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzulegen. Die Gebühren sind mittels Rechnung vorzuschreiben und auf dem Zivilrechtsweg einzubringen.
+**Flugplanvermittler und Flugplankoordinator**
+§ 142. (1) Die Tätigkeit eines Flugplanvermittlers oder Flugplankoordinators dient der vorausplanenden Verteilung nachgefragter Start- und Landezeiten auf die vorhandene Flugplatz- und Flugsicherungskapazität nach den Bestimmungen der Verordnung (EWG) Nr. 95/93 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft, ABl. Nr. L 014 S. 1, in der Fassung der Verordnung (EG) Nr. 793/2004, ABl. Nr. L 138 S. 50.
+(2) Flugplanvermittlung und Flugplankoordinierung ist zulässig für Flughäfen im Sinne von § 64.
+(3) Die Erklärung eines Flughafens zu einem flugplanvermittelten oder koordinierten Flughafen hat durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie gemäß den Bestimmungen der Verordnung (EWG) Nr. 95/93 zu erfolgen. Weiters ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie ein Koordinierungsausschuss gemäß Artikel 5 der Verordnung (EWG) Nr. 95/93 einzusetzen. Die Schlichtung im Sinne von Artikel 11 Abs. 1 der Verordnung (EWG) Nr. 95/93 hat durch den Bundesminister für Verkehr, Innovation und Technologie zu erfolgen.
+(4) Als Flugplanvermittler und Flugplankoordinator im Sinne des Artikels 4 der Verordnung (EWG) Nr. 95/93 wird die SCA Schedule Coordination Austria GmbH (SCA GmbH) bestellt. Die SCA GmbH kann für ihre Tätigkeit objektive, transparente, nichtdiskriminierende und kostendeckende Gebühren einheben. Diese Gebühren müssen dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorgelegt werden. Die näheren Voraussetzungen zur Festsetzung der Gebühren sind mit Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzulegen. Die Gebühren sind mittels Rechnung vorzuschreiben und auf dem Zivilrechtsweg einzubringen.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR40059852","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
@@ -1610,7 +1610,7 @@ Versicherungsnachweis
 (2) Der Versicherungsnachweis über die aufrechte Versicherung gemäß den §§ 163 bis 165 ist in den Luftfahrzeugen mitzuführen und jederzeit auf Verlangen den Organen der Aufsichtsbehörde, den Organen der Austro Control GmbH und sonstigen, mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120) vorzulegen.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40059858","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 169","id":"NOR40067380","since":"2005-08-01","amended_by":"BGBl. I Nr. 98/2005"} -->
 
 XI. Teil
 Strafbestimmungen und einstweilige Zwangs- und Sicherheitsmaßnahmen
@@ -1618,7 +1618,7 @@ Strafbestimmungen
 § 169. (1) Wer
 - 1. diesem Bundesgesetz,
 - 2. den auf Grund dieses Bundesgesetzes erlassenen Verordnungen,
-- 3. der Verordnung (EWG) Nr. 2407/92 des Rates vom 23. Juli 1992 über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen, CELEX Nr. 392R2407, der Verordnung (EG) Nr. 2027/97 über die Haftung von Luftfahrtunternehmen bei Unfällen, der Verordnung (EWG) Nr. 95/93 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft, in der Fassung der Verordnung (EG) Nr. 894/2002, der Verordnung (EG) Nr. 1702/2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben, der Verordnung (EG) Nr. 2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen, oder
+- 3. der Verordnung (EWG) Nr. 2407/92 des Rates vom 23. Juli 1992 über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen, CELEX Nr. 392R2407, der Verordnung (EG) Nr. 2027/97 über die Haftung von Luftfahrtunternehmen bei Unfällen, der Verordnung (EWG) Nr. 95/93 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft, in der Fassung der Verordnung (EG) Nr. 793/2004, der Verordnung (EG) Nr. 1702/2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben, der Verordnung (EG) Nr. 2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen, oder
 - 3a. den auf Grund der in Z 1 bis 3 genannten Normen erlassenen Bescheide und den darin enthaltenen Auflagen, oder
 - 4. den Anordnungen der Flugsicherungsorgane
 zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 22 000 Euro zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. In Fällen der gewerbsmäßigen Beförderung von Personen ohne die nach § 102 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 3 630 Euro zu verhängen. Die Organe des öffentlichen Sicherheitsdienstes haben die Bezirksverwaltungsbehörde durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu unterstützen.
