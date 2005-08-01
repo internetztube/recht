@@ -107,14 +107,14 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 § 9. Die Überlassung von Arbeitskräften in Betriebe, die von Streik oder Aussperrung betroffen sind, ist verboten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12103815","since":"1988-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40068659","since":"2005-08-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
 **Abschnitt III**
 **Besondere Bestimmungen**
 **Ansprüche der Arbeitskraft**
-§ 10. (1) Die Arbeitskraft hat Anspruch auf ein angemessenes, ortsübliches Entgelt, das mindestens einmal monatlich auszuzahlen und schriftlich abzurechnen ist. Normen der kollektiven Rechtsgestaltung, denen der Überlasser unterworfen ist, bleiben unberührt. Bei der Beurteilung der Angemessenheit ist für die Dauer der Überlassung auf das im Beschäftigerbetrieb vergleichbaren Arbeitnehmern für vergleichbare Tätigkeiten zu zahlende kollektivvertragliche Entgelt Bedacht zu nehmen.
+§ 10. (1) Die Arbeitskraft hat Anspruch auf ein angemessenes, ortsübliches Entgelt, das mindestens einmal monatlich auszuzahlen und schriftlich abzurechnen ist. Normen der kollektiven Rechtsgestaltung, denen der Überlasser unterworfen ist, bleiben unberührt. Bei der Beurteilung der Angemessenheit ist für die Dauer der Überlassung auf das im Beschäftigerbetrieb vergleichbaren Arbeitnehmern für vergleichbare Tätigkeiten zu zahlende kollektivvertragliche oder gesetzlich festgelegte Entgelt Bedacht zu nehmen.
 (2) Ist die Arbeitskraft nachweislich zur Leistung bereit und kann sie nicht oder nur unter dem vereinbarten Ausmaß beschäftigt werden, gebührt das Entgelt auf Basis der vereinbarten Arbeitszeit. War das tatsächliche Beschäftigungsausmaß der Arbeitskraft während der letzten 13 Wochen überwiegend höher als die vereinbarte Arbeitszeit, so gebührt durch 14 Tage Entgelt nach dem Durchschnitt der letzten 13 Wochen. Dies gilt nicht, wenn für die Dauer eines von vornherein mit einem bestimmten Kalendertag befristeten Beschäftigungsverhältnisses mit dem Arbeitnehmer eine längere als die ursprünglich vorgesehene Arbeitszeit vereinbart wird.
-(3) Während der Überlassung gelten die arbeitszeitrechtlichen Vorschriften des im Beschäftigerbetrieb auf vergleichbare Arbeitnehmer anzuwendenden Kollektivvertrags auch für die überlassene Arbeitskraft.
+(3) Während der Überlassung gelten die arbeitszeitrechtlichen Vorschriften des im Beschäftigerbetrieb auf vergleichbare Arbeitnehmer anzuwendenden Kollektivvertrags und einer auf vergleichbare Arbeitnehmer anzuwendenden gesetzlich festgelegten Regelung auch für die überlassene Arbeitskraft.
 (4) Die Vergleichbarkeit ist nach der Art der Tätigkeit und der Dauer der Beschäftigung im Betrieb des Beschäftigers sowie der Qualifikation der Arbeitskraft für diese Tätigkeit zu beurteilen.
 (5) Bei Kündigung des Vertrages zwischen Arbeitskraft und Überlasser ist eine Kündigungsfrist von 14 Tagen einzuhalten, sofern nicht durch Gesetz, Normen der kollektiven Rechtsgestaltung oder Arbeitsvertrag eine längere Frist festgesetzt ist.
 
