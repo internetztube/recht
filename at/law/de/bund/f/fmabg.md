@@ -21,12 +21,11 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40064532","since":"2005-06-01","amended_by":"BGBl. I Nr. 32/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40066376","since":"2005-08-10","amended_by":"BGBl. I Nr. 78/2005"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz, BGBl. Nr. 532/1993 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, im E-Geldgesetz, BGBl. I Nr. 45/2002, im Betrieblichen Mitarbeitervorsorgegesetz, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz - VAG, BGBl. Nr. 569/1978, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz vom 2. Juni 1977 über den erweiterten Schutz der Verkehrsopfer, BGBl. Nr. 322/1977,im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
-(3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz - WAG, BGBl. Nr. 753/1996, im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, und im Finanzkonglomerategesetz, BGBl. I
-Nr. 70/2004, geregelt und der FMA zugewiesen sind.
+(3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz - WAG, BGBl. Nr. 753/1996, im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Kapitalmarktgesetz, BGBl. Nr. 625/1991, geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz - PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
 
 ## § 3
