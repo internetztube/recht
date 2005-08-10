@@ -807,7 +807,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40059922","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 94","id":"NOR40067176","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -835,6 +835,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 (18) § 15 Abs. 1, § 17a und § 24 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2004 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 (19) Soweit das Bundesgesetz, mit dem das Verfassungsgerichtshofgesetz geändert wird, BGBl. Nr. 329/1990, noch in Geltung steht, tritt es mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 89/2004 außer Kraft. Durch dieses Bundesgesetz geänderte gesetzliche Bestimmungen bleiben unberührt; durch dieses aufgehobene gesetzliche Bestimmungen treten nicht wieder in Kraft.
 (20) § 5b Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt am 1. Jänner 2005 in Kraft.
+(21) Die §§ 5f und 5g in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten mit 1. Juli 2005 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40045967","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
