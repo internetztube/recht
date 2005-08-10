@@ -3048,11 +3048,11 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 (2) Zeiten einer Gesamtverwendungsdauer im Lehrberuf gemäß §39 Abs.3, §42e Abs.1 und §47e können auch vor dem 1.Jänner 1996 zurückgelegt worden sein.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12116858","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 92","id":"NOR40066764","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
-§ 92. Eine befristete Fortsetzung des Dienstverhältnisses mit einem Vertragslehrer, dem der Bund die Möglichkeit einräumt, im Rahmen eines Dienstverhältnisses zu einem ausländischen Rechtsträger
+§ 92. Eine befristete Fortsetzung des Dienstverhältnisses mit einem Vertragslehrer, dem der Bund die Möglichkeit einräumt, im Rahmen eines Abkommens mit einem ausländischen Rechtsträger
 - 1. an einer zweisprachigen Schule im Ausland zu unterrichten oder
-- 2. in der Betreuung und Unterstützung von Deutschlehrern im Unterricht an Schulen im Ausland oder in der Aus- und Fortbildung solcher Lehrer tätig zu sein,
+- 2. in der Betreuung und Unterstützung von Deutschlehrern im Unterricht an Schulen im Ausland oder in der Aus- und Fortbildung solcher Lehrer oder in der Betreuung von Bildungsprojekten tätig zu sein,
 gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 
 ## § 92a
@@ -3227,7 +3227,7 @@ Sonderverträge und Teuerungszulage
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40060304","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 100","id":"NOR40066765","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3389,6 +3389,10 @@ mit 30. September 2001,
 - 3. § 29 Abs. 2 Z 1 und 2 mit 1. Juli 2004,
 - 4. § 40 Abs. 5, § 42e Abs. 1 und § 44a Abs. 5 mit 1. September 2004,
 - 5. § 5c samt Überschrift, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 22a, § 27c Abs. 2, § 29c Abs. 4 Z 2, § 29f Abs. 2, § 29k Abs. 1, § 41 Abs. 1, § 42g Abs. 1a, § 44, § 44a, § 44b, § 44c Abs. 1, § 49q Abs. 1, Abs. 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und Abs. 2, § 73 Abs. 2, § 74 Abs. 2, § 75 Abs. 3, § 83b samt Überschrift und § 95 Abs. 1 und Abs. 1a mit 1. Jänner 2005.
+(40) In der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten in Kraft:
+- 1. § 22a mit 1. Jänner 2005,
+- 2. § 27a Abs. 9, § 29g Abs. 3, § 42c Abs. 1 Z 1, § 84 Abs. 3 Z 4 und § 84 Abs. 4a mit 1. Juli 2005,
+- 3. § 78a Abs. 1 Z 8 und Abs. 5 mit 1. Jänner 2006. Der Wirksamkeitsbeginn der Einbeziehung der Vertragsbediensteten nach § 78a Abs. 1 Z 8 in die Pensionskassenvorsorge ist im Kollektivvertrag nach § 78a Abs. 2 zu vereinbaren.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
