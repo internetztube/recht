@@ -995,7 +995,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40061797","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 62","id":"NOR40067095","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1017,10 +1017,15 @@ der Vollpension nicht überschreiten.
 - 2. § 2 Abs. 1, § 14 Abs. 3 bis 6 und 8, § 53d Abs. 4a, § 64 Abs. 2, die Überschrift zu § 65 und § 65 Abs. 2 sowie die Aufhebung des § 38 Abs. 1 lit. c mit 1. Jänner 2004,
 - 3. § 16 Abs. 3 und 4 und § 65 Abs. 1 mit 1. Oktober 2005.
 (10) Die §§ 14 bis 14d samt Überschriften und § 66 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2004 treten mit 1. Juli 2004 in Kraft.
-(10) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten in Kraft:
-- 1. § 64 Abs. 4 (Anm.: von Novelle nicht betroffen) mit 1. Jänner 2004,
-- 2. § 2b samt Überschrift, § 5 Abs. 1 bis 5, § 37 Abs. 2 und 3, § 47 Abs. 2, § 60 Abs. 5, § 64 Abs. 3, Abschnitt XII samt Überschrift und den §§ 66 bis 71 mit 1. Jänner 2005,
+(11) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten in Kraft:
+- 1. § 64 Abs. 3 mit 1. Jänner 2004,
+- 2. § 2b samt Überschrift, § 5 Abs. 1 bis 5, § 37 Abs. 2 und 3, § 47 Abs. 2, § 60 Abs. 5, § 64 Abs. 3 (Anm.: siehe Z 1), Abschnitt XII samt Überschrift und den §§ 66 bis 71 mit 1. Jänner 2005,
 - 3. § 2a samt Überschrift mit 1. Jänner 2007.
+(12) In der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten in Kraft:
+- 1. § 37 Abs. 1 am 21. August 2003,
+- 2. § 60 Abs. 6 bis 9 mit 1. Jänner 2004,
+- 3. § 4, § 37 Abs. 3 und § 47 Abs. 2 lit. a sowie die Aufhebung des § 37a samt Überschrift mit 1. Jänner 2005,
+- 4. § 18 Abs. 1a, 2 und 4 bis 5 und Abschnitt V mit § 38 samt Überschrift sowie die Aufhebung der §§ 39 bis 41 samt Überschriften mit 1. Juli 2005.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
