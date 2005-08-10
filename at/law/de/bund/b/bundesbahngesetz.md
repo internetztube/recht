@@ -570,7 +570,7 @@ Vollziehung
 § 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 2, § 43 und § 47 Abs. 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50 Abs. 1 und 2, § 50a, § 52 Abs. 1 zweiter bis vierter Satz und § 54 Abs. 10 der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40060208","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 56","id":"NOR40067122","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
@@ -587,3 +587,4 @@ Vollziehung
 - 2. § 21 Abs. 3c und 4 und Abs. 5 Z 1 und 4 mit 1. Jänner 2004.
 (10) § 42 bis § 45 samt Überschriften und § 47 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit 1. Jänner 2005 in Kraft. Die Verordnungen des Bundesministers für Verkehr, Innovation und Technologie, mit denen den Österreichischen Bundesbahnen Schieneninfrastrukturvorhaben zur Planung, zur Planung und Durchführung oder zur Durchführung übertragen worden sind, treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 (11) § 52 Abs. 5 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2005 in Kraft.
+(12) § 52 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. Jänner 2005 in Kraft.
