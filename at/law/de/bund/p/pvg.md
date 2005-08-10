@@ -686,7 +686,7 @@ Schlußbestimmungen
 § 44a. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40061597","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 45","id":"NOR40066895","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -729,6 +729,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 (24) § 11 Abs. 1 Z 7 und die Aufhebung des § 13 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2004 treten mit 1. Mai 2004 in Kraft. Die in diesem Zeitpunkt bestehenden Organe der Personalvertretung für die Bediensteten der Finanzverwaltung haben ihre Tätigkeit bis zum Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nach diesem Bundesgesetz weiterhin auszuüben. Ihre Rechte und Pflichten bestimmen sich nach diesem Bundesgesetz. § 1 Abs. 2 Z 4, § 11 Abs. 1, § 13 Abs. 1 Z 3 lit. d und f, § 16 Abs. 7, § 20 Abs. 3 zweiter und dritter Satz und § 44a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2004 ist erstmals auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode anzuwenden.
 (25) § 29 Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 tritt mit 1. Mai 2004 in Kraft.
 (26) § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. Jänner 2005 in Kraft.
+(27) § 4 Abs. 2, § 11 Abs. 1 Z 1 bis 4, § 13 Abs. 1 Z 1 und Abschnitt Va samt Überschriften und den §§ 42a und 42b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten mit 1. Juli 2005 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
