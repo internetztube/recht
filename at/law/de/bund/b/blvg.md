@@ -319,7 +319,7 @@ Mitverwendung an einer Schule im Ausland
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40061822","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40067137","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -353,7 +353,7 @@ Mitverwendung an einer Schule im Ausland
 - 2. die Aufhebung des § 7 Abs. 3
 mit 1. September 1996.
 (12) § 14a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 und die Aufhebung des § 8 Abs. 8 und 9 durch das Bundesgesetz BGBl. I Nr. 61/1997 treten mit 1. Juli 1997 in Kraft.
-(13) § 4 und § 9 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. September 1998 in Kraft. § 4 Abs. 2 und die Absatzbezeichnung des § 4 Abs. 1 treten mit Ablauf des 31. August 2005 außer Kraft.
+(13) § 4 und § 9 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. September 1998 in Kraft. § 4 Abs. 2 und die Absatzbezeichnung des § 4 Abs. 1 treten mit Ablauf des 31. August 2006 außer Kraft.
 (14) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
 - 1. § 11 Abs. 5 Z 1 mit 15. Februar 1997,
 - 2. § 8 Abs. 3 Z 2 und § 14a Abs. 3 mit 1. Juli 1998,
@@ -373,6 +373,7 @@ mit 1. September 1996.
 § 6, § 9 Abs. 3 und § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten mit Ablauf des 31. August 2004 außer Kraft. Mit 1. September 2004 treten § 6, § 9 Abs. 3 und § 10 Abs. 10 in der bis zum Ablauf des 31. August 2002 geltenden Fassung wieder in Kraft.
 (20) § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. September 2003 in Kraft.
 (21) § 6, § 9 Abs. 3, § 10 Abs. 10 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. September 2004 in Kraft. § 6, § 9 Abs. 3 und § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit Ablauf des 31. August 2006 außer Kraft. Mit 1. September 2006 treten § 6, § 9 Abs. 3 und § 10 Abs. 10 in der bis zum Ablauf des 31. August 2002 geltenden Fassung wieder in Kraft.
+(22) § 9 Abs. 2d in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. September 2005 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
