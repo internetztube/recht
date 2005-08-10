@@ -2124,7 +2124,7 @@ in der Gehaltsstufe 16 ........................ 48,7 Euro.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40060479","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 173","id":"NOR40066793","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2209,15 +2209,18 @@ mit 1. Jänner 2002.
 (34) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
 - 1. § 66 Abs. 1, § 67 und § 168 Abs. 2 mit 1. Juli 2003,
 - 2. § 83 Abs. 1, § 88, § 100 Abs. 1 Z 6, § 166d Abs. 1, 2, 7 und 8 sowie § 166e Abs. 1 mit 1. Jänner 2004,
-- 3. § 99 mit 1. Jänner 2017.
+- 3. § 99 mit 31. Dezember 2016.
 § 87 samt Überschrift tritt mit Ablauf des 1. September 2017 außer Kraft.
 (35) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
 - 1. Art. VI Abs. 2 bis 4 mit 1. Mai 2003,
 - 2. § 66 Abs. 1, § 67, § 68, § 72 Abs. 1, 5, 6 und 7, § 72a Abs. 2, § 72b Abs. 1, § 75a Abs. 2 Z 2, § 100 Abs. 4 Z 2, § 166d Abs. 9, § 166e Abs. 1, § 166f, § 168 Abs. 2, § 168a Abs. 2, § 169 und § 170 Abs. 1 mit 1. Jänner 2004.
 (36) § 75b, § 87a samt Überschrift und § 166d Abs. 1 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
-(36) In der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten in Kraft:
+(37) In der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten in Kraft:
 - 1. § 2 Abs. 1 Z 4 und § 69 Abs. 2 Z 6 mit 1. Jänner 2004,
 - 2. § 66 Abs. 1, § 67, § 68, § 75a Abs. 2 Z 2, § 166f, § 166g samt Überschrift, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 mit 1. Jänner 2005.
+(38) In der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten in Kraft:
+- 1. § 166d Abs. 5 und 7 mit 1. Jänner 2005,
+- 2. § 9a Abs. 8, § 72 Abs. 7, § 76c Abs. 3 und § 76d Abs. 1 Z 2 mit 1. Juli 2005.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
