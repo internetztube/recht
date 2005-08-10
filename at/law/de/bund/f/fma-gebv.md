@@ -50,7 +50,7 @@ language_status: "official"
 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40052527","since":"2004-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40066552","since":"2005-08-10","amended_by":"BGBl. II Nr. 234/2005"} -->
 
 2. Teil
 Gebühren
@@ -104,7 +104,9 @@ einem Drittland ...................................... 1 250
 9. Bewilligung für das Erreichen, Überschreiten oder
 Unterschreiten der Grenzen der Stimmrechte oder des
 Kapitals; Bewilligung für die Aufnahme eines
-persönlich haftenden Gesellschafters
+persönlich haftenden Gesellschafters; Bewilligung für die
+Erweiterung des Geschäftsgegenstandes um Tätigkeiten der
+Versicherungsvermittlung gemäß § 137 GewO
 (§ 21 Abs. 1 BWG) .................................... 500
 10. Bewilligung der Berechnung des
 Eigenmittelerfordernisses nach einem vom
@@ -266,8 +268,15 @@ Gefahrentragung (§ 64 VAG) ........................... 50
 50. Zustimmung zur Kreditgewährung (§ 68 Abs. 4 VAG) ..... 50
 51. Genehmigung der Hinzurechnung stiller Reserven zu
 den Eigenmitteln (§ 73b Abs. 5 VAG) .................. 500
+51a. Genehmigung der Hinzurechnung von Teilen des nicht
+eingezahlten Grundkapitals zu den Eigenmitteln
+(§ 73b Abs. 8 VAG) ................................... 500
 52. Genehmigung der vorzeitigen Rückzahlung von
-Ergänzungskapital (§ 73c Abs. 5 VAG) ................. 280
+Ergänzungskapital mit fester Laufzeit (§ 73c
+Abs. 5 VAG) .......................................... 280
+52a. Genehmigung der vorzeitigen Rückzahlung von
+Ergänzungskapital ohne feste Laufzeit (§ 73c
+Abs. 6 VAG)........................................... 280
 53. Genehmigung der Zuordnungsverfahren der
 Eigenmittel (§ 73e Abs. 1 VAG) ....................... 280
 54. Gestattung einer Eigenmittel verändernden
@@ -338,3 +347,15 @@ Abs. 4 PKG) .......................................... 500
 gewidmetes Wertpapier (§ 23 Abs. 1 Z 3a PKG) ......... 300
 72. Bewilligung zur Auflösung, Verschmelzung oder
 Umwandlung einer Pensionskasse (§ 40 PKG) ............ 1 250
+Billigung von Prospekten gemäß Kapitalmarktgesetz
+und Börsegesetz
+73. Zulassung als qualifizierter Anleger (§ 1 Abs. 1
+Z 5a lit. d und e des Kapitalmarktgesetzes – KMG,
+BGBl. Nr. 625/1991 Art. I, zuletzt geändert durch
+das Bundesgesetz BGBl. I Nr. 78/2005) ................ 200
+74. Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1
+KMG, § 74 BörseG) .................................... 250
+75. Bewilligung der Nichtaufnahme bestimmter Angaben in
+einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) ......... 75
+76. Billigung von Prospekten (§ 8a Abs. 1 KMG, § 74
+BörseG) .............................................. 800
