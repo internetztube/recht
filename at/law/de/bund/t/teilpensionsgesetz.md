@@ -132,7 +132,7 @@ der Vollpension nicht überschreiten.
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich einer Bundesministerin oder eines Bundesministers betreffen, diese Bundesministerin oder dieser Bundesminister betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40060218","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40067149","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -143,3 +143,4 @@ der Vollpension nicht überschreiten.
 (6) § 2 Abs. 2 Z 3 und die Aufhebung des § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 31. Dezember 2003 in Kraft.
 (7) § 1 Z 1 und § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten mit 1. Jänner 2004 in Kraft.
 (8) § 2 Abs. 2 Z 3 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt mit 1. Jänner 2005 in Kraft.
+(9) § 1 Z 4 und § 3 Abs. 2 und 3 treten mit 1. Jänner 2006 in Kraft.
