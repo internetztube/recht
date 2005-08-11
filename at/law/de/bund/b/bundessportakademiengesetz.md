@@ -109,7 +109,7 @@ language_status: "official"
 (7) Andere als durch Schulraumüberlassung (Abs. 1 bis 6) vereinnahmte Drittmittel sind durch die Leiter von Bundesanstalten für Leibeserziehung im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule zu verausgaben.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR12119566","since":"1998-01-01","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 10b","id":"NOR40067447","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Teilrechtsfähigkeit**
 § 10b. (1) An den Schulen zur Ausbildung von Leibeserziehern und Sportlehrern können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Bundesanstalt für Leibeserziehung zu enthalten hat, an der sie eingerichtet ist.
@@ -126,7 +126,7 @@ kundzumachen, wenn hinsichtlich der Person des Geschäftsführers (insbesondere 
 - 3. Durchführung von sonstigen nicht unter Z 2 fallenden Veranstaltungen, die mit der Aufgabe der betreffenden Schule vereinbar sind, bzw. auch deren Organisation und Abwicklung für Dritte,
 - 4. Abschluß von Verträgen über die Durchführung von Arbeiten, die mit der Aufgabe der betreffenden Schule vereinbar sind, und
 - 5. Verwendung des durch Rechtsgeschäfte gemäß Z 1 und 4 oder aus Veranstaltungen gemäß Z 2 und 3 erworbenen Vermögens und erworbener Rechte für die Erfüllung der Aufgaben der betreffenden Bundesanstalt für Leibeserziehung oder für Zwecke gemäß Z 2 bis 4.
-Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der Schulen zur Ausbildung von Leibeserziehern und Sportlehrern (§ 1) sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörde, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages fünf Millionen Schilling übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörde, gilt die Genehmigung als erteilt.
+Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der Schulen zur Ausbildung von Leibeserziehern und Sportlehrern (§ 1) sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörde, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörde, gilt die Genehmigung als erteilt.
 (6) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
 (7) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
 (8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren; die Bestimmungen des Handelsgesetzbuches, RGBl. S 219/1897, in der geltenden Fassung, betreffend die für Vollkaufleute geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Der Schulbehörde erster Instanz ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
@@ -142,7 +142,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (2) Lehrgänge an Bundesanstalten für Leibeserziehung, die vor dem Inkrafttreten dieses Bundesgesetzes begonnen wurden, sind nach den bisherigen Vorschriften zum Abschluß zu führen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12119568","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40067448","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -151,6 +151,9 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (4) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 24/1998 treten wie folgt in Kraft:
 - 1. § 2 Abs. 1, § 3 Abs. 1, § 5 Abs. 2, § 6 Abs. 2, § 7 Abs. 2 und 3, § 10 Abs. 2 und 3 sowie § 13 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 10a Abs. 1 sowie § 10b samt Überschrift treten mit 1. Jänner 1998 in Kraft.
+(5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in Kraft:
+- 1. § 10b Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 3 Abs. 3 lit. a und b tritt mit 1. September 2006 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12119569","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
