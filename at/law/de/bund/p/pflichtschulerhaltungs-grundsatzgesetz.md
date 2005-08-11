@@ -114,10 +114,10 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (8) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12118185","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+<!-- {"label":"§ 14","id":"NOR40067224","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 § 14. (1) Der Besuch der öffentlichen Pflichtschulen ist für alle Schüler unentgeltlich.
-(2) Von der Schulgeldfreiheit gemäß Abs. 1 sind Beiträge für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen sowie im Freizeitbereich öffentlicher ganztägiger Schulformen (§ 8 lit. i sublit. cc des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. Nr. 512/1993) ausgenommen. Die Beiträge dürfen höchstens kostendeckend sein und haben auf die finanzielle Leistungsfähigkeit der Schüler (Unterhaltspflichtigen) Bedacht zu nehmen.
+(2) Von der Schulgeldfreiheit gemäß Abs. 1 sind Beiträge für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen sowie im Freizeitbereich öffentlicher ganztägiger Schulformen (§ 8 lit. j sublit. cc des Schulorganisationsgesetzes in der geltenden Fassung) ausgenommen. Die Beiträge dürfen höchstens kostendeckend sein und haben auf die finanzielle Leistungsfähigkeit der Schüler (Unterhaltspflichtigen) Bedacht zu nehmen.
 (3) An Berufsschulen sowie im Betreuungsteil sonstiger Pflichtschulen können Lern- und Arbeitsmittelbeiträge eingehoben werden.
 (4) Die in den Absätzen 2 und 3 angeführten Beiträge haben jene Personen zu leisten, die für den Unterhalt des Schülers aufzukommen haben.
 
@@ -147,10 +147,10 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12127951","since":"1998-08-19","amended_by":"BGBl. I Nr. 135/1998"} -->
+<!-- {"label":"§ 19","id":"NOR40067225","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Abschnitt IV.
-Gemeinsame Bestimmungen.
+**Abschnitt IV.**
+**Gemeinsame Bestimmungen.**
 § 19. (1) Dieses Bundesgesetz tritt gegenüber den Ländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer sind binnen eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
 (3) § 4, § 8 Abs. 2 und § 13 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. Nr. 515/1993 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung dieser Novelle im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind hinsichtlich des § 4 und des § 8 Abs. 2 mit 1. September 1993 in Kraft zu setzen.
@@ -161,6 +161,7 @@ Gemeinsame Bestimmungen.
 - 2. § 21
 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgesetze sind mit 1. September 1997 in Kraft zu setzen.
 (7) § 12 Abs. 1 und 2, § 13 Abs. 1 bis 3 sowie § 13 Abs. 3c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 135/1998 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze zu § 13 sind mit 1. September 1999 in Kraft zu setzen.
+(8) § 14 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
@@ -179,9 +180,9 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 - j) § 22 Abs. 3 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12126167","since":"1996-12-31","amended_by":"BGBl. Nr. 771/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40067226","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-§ 21. (1) Mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
+§ 21. (1) Mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
 (2) Mit der Vollziehung des § 17 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten, mit der Vollziehung des § 17 Abs. 2 dieses Bundesgesetzes der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 4
