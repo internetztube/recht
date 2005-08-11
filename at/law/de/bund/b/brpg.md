@@ -31,7 +31,7 @@ language_status: "official"
 § 2. Personenbezogene Bezeichnungen in diesem Bundesgesetz gelten jeweils auch in ihrer weiblichen Form.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40009434","since":"2000-09-01","amended_by":"BGBl. I Nr. 52/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40067459","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 Inhalt und Umfang der Berufsreifeprüfung
 § 3. (1) Die Berufsreifeprüfung umfaßt folgende Teilprüfungen:
@@ -39,7 +39,7 @@ Inhalt und Umfang der Berufsreifeprüfung
 - 2. Mathematik (bzw. Mathematik und angewandte Mathematik): eine vierstündige schriftliche Klausurarbeit mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 3. Lebende Fremdsprache: nach Wahl des Prüfungskandidaten eine fünfstündige schriftliche Klausurarbeit oder eine mündliche Prüfung mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 4. Fachbereich: eine fünfstündige schriftliche Klausurarbeit über ein Thema aus dem Berufsfeld des Prüfungskandidaten (einschließlich des fachlichen Umfeldes) und eine diesbezügliche mündliche Prüfung mit dem Ziel einer Auseinandersetzung auf höherem Niveau.
-(2) Die Prüfung gemäß Abs. 1 Z 3 bzw. Z 4 entfällt für Personen, die eine nach Inhalt, Prüfungsform, Prüfungsdauer und Niveau gleichwertige Prüfung erfolgreich abgelegt haben. Der zuständige Bundesminister hat durch Verordnung jene Prüfungen festzulegen, die diesen Anforderungen entsprechen.
+(2) Die Prüfung gemäß Abs. 1 Z 3 bzw. Z 4 entfällt für Personen, die eine nach Inhalt, Prüfungsform, Prüfungsdauer und Niveau gleichwertige Prüfung erfolgreich abgelegt haben. Der zuständige Bundesminister hat durch Verordnung jene Meister-, Befähigungs- und sonstigen Prüfungen festzulegen, die diesen Anforderungen entsprechen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40009435","since":"2000-09-01","amended_by":"BGBl. I Nr. 52/2000"} -->
@@ -125,12 +125,13 @@ Inhalt und Umfang der Berufsreifeprüfung
 § 11a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40009441","since":"2000-07-12","amended_by":"BGBl. I Nr. 52/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40067470","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
 (2) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/1998 tritt mit 1. Jänner 1998 in Kraft.
 (3) § 1 Abs. 1, § 3 Abs. 1 Z 4, § 3 Abs. 2, § 4 Abs. 1 erster Satz und Abs. 5, § 6 Abs. 1a, § 8 Abs. 1 und 2, § 9a samt Überschrift, § 10, § 11a, § 13 sowie die Anlagen 1 und 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2000 treten mit 1. September 2000 in Kraft; § 4 Abs. 2 Z 2 tritt mit Ablauf des 31. August 2000 außer Kraft.
+(4) § 1 Abs. 1 Z 5, 6, 7 und 8, § 3 Abs. 3, § 4 Abs. 2 Z 5 und Abs. 3, § 6 Abs. 4, § 7 Abs. 1, § 8 samt Überschrift, § 8a samt Überschrift, § 8b samt Überschrift, § 9, § 9a Abs. 1 sowie § 11 samt Überschrift und die Änderung der Anlage 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten mit 1. März 2006 in Kraft. Gemäß § 8 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 91/2005 anerkannte Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung gelten für die Dauer der Anerkennung als Lehrgänge im Sinne des neuen § 8.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40009442","since":"2000-09-01","amended_by":"BGBl. I Nr. 52/2000"} -->
