@@ -286,7 +286,7 @@ kann eine den Kosten dieser Maßnahmen angemessene Sicherheitsleistung vorgeschr
 - 2. die Bestimmungen des IV. Abschnittes und der §§ 172 und 174 für alle Rodungen bis zur Entfernung des Bewuchses.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40029316","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40067055","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
 
 **Rodungsverfahren**
 § 19. (1) Zur Einbringung eines Antrags auf Rodungsbewilligung sind berechtigt:
@@ -295,7 +295,7 @@ kann eine den Kosten dieser Maßnahmen angemessene Sicherheitsleistung vorgeschr
 - 3. die zur Wahrnehmung der öffentlichen Interessen im Sinne des § 17 Abs. 3 Zuständigen,
 - 4. in den Fällen des § 20 Abs. 2 auch die Agrarbehörde,
 - 5. in den Fällen von Rodungen für Anlagen zur Erzeugung, Fortleitung, Verteilung und Speicherung von Energieträgern die Unternehmen, die solche Anlagen betreiben, soweit zu ihren Gunsten enteignet werden kann oder Leitungsrechte begründet werden können, vorbehaltlich der Zustimmung des gemäß Z 3 Zuständigen,
-- 6. in den Fällen von Rodungen für Eisenbahnzwecke die Inhaber von Konzessionen gemäß § 17 des Eisenbahngesetzes, BGBl. Nr. 60/1957.
+- 6. in den Fällen von Rodungen für Eisenbahnzwecke die Inhaber von Konzessionen gemäß § 17 des Eisenbahngesetzes 1957, BGBl. Nr. 60, oder gemäß § 25 des Seilbahngesetzes 2003, BGBl. I Nr. 103.
 (2) Der Antrag hat zu enthalten:
 - 1. das Ausmaß der beantragten Rodungsfläche,
 - 2. den Rodungszweck,
@@ -833,13 +833,13 @@ haftet der Inhaber der Anlage, die diese Luftverunreinigungen verursacht hat, na
 (3) Im Zusammenhang mit der Errichtung oder Erhaltung von Bringungsanlagen sind Eingriffe der im Abs. 2 umschriebenen Art zulässig, sofern sie unvermeidbar sind, möglichst gering und kurzfristig gehalten werden und durch sie verursachte Gefährdungen jederzeit behoben werden können. Die Eingriffe müssen jedoch raschestmöglich wieder beseitigt oder abgesichert werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40054058","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
+<!-- {"label":"§ 61","id":"NOR40067056","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
 
 **Planung und Bauaufsicht**
 § 61. (1) Bringungsanlagen dürfen nur auf Grund einer Planung und unter der Bauaufsicht befugter Fachkräfte errichtet werden.
-(2) Befugte Fachkräfte im Sinne des Abs. 1 sind
-- 1. für die Planung Absolventen der in § 105 Abs. 1 Z 1 genannten Ausbildung und
-- 2. für die Bauaufsicht die in Z 1 genannten Absolventen und Absolventen einer Höheren Lehranstalt für Forstwirtschaft (Försterschule) im Sinne des § 11 Abs. 1 lit. g des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966.
+(2) Befugte Fachkräfte im Sinn des Abs. 1 sind
+- 1. für die Planung Absolventen der Ausbildung nach § 105 Abs. 1 Z 1 und
+- 2. für die Bauaufsicht die in Z 1 genannten Absolventen und Absolventen der Ausbildung nach § 105 Abs. 1 Z 2.
 (3) Ein Ausbau von in Benützung befindlichen Bringungsanlagen gilt dann nicht als Errichtung, wenn durch den Ausbau Waldboden nur in unerheblichem Ausmaß beansprucht wird.
 (4) Der Bauwerber, die für die Planung und Bauaufsicht befugten Fachkräfte und die mit der Durchführung des Baues Beauftragten haben die Bestimmungen über forstliche Bringungsanlagen einzuhalten. Der Bauwerber, die befugte Fachkraft für die Bauaufsicht und die mit der Durchführung des Baues Beauftragten haben sich vor Beginn der Arbeiten zu unterrichten, ob und zutreffendenfalls unter welchen Bedingungen und Auflagen die Errichtung der Bringungsanlage zulässig ist.
 
@@ -1154,12 +1154,12 @@ rechtskräftig bestraft wurde und das Straferkenntnis nicht länger als fünf Ja
 (5) Die Bestimmungen des § 104 Abs. 1 bis 3 und der §§ 113 bis 116 bleiben unberührt, soweit sich aus Abs. 4 nicht anderes ergibt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12132228","since":"1976-01-01"} -->
+<!-- {"label":"§ 97","id":"NOR40067057","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
 
 **Sonderbestimmungen für Salzburg**
 § 97. Die Landesgesetzgebung des Landes Salzburg wird gemäß Art. 10 Abs. 2 B-VG ermächtigt,
 - a) das Ausmaß der freien Fällungen, ausgenommen jene, die durch § 86 Abs. 1 lit. c erfaßt sind, herabzusetzen,
-- b) unbeschadet der Bestimmungen des § 94 alle Fällungen in einem den gewöhnlichen Haus- und Gutsbedarf übersteigenden Umfang für bewilligungspflichtig zu erklären und
+- b) alle Fällungen in einem den gewöhnlichen Haus- und Gutsbedarf übersteigenden Umfang für bewilligungspflichtig zu erklären und
 - c) die forstlichen Nebennutzungen (wie Streugewinnung, Waldweide) näher zu regeln.
 
 ## § 98
@@ -1260,15 +1260,21 @@ zuständig.
 (5) Der Landeshauptmann kann vom Nachweis der österreichischen Staatsbürgerschaft befreien, wenn im Staate, dem der Antragsteller angehört, österreichische Staatsbürger für die Anstellung im Forstdienst den Angehörigen dieses Staates gleichgestellt sind, der Antragsteller seine forstliche Ausbildung im Inland erworben hat oder seine Ausbildung im Ausland als eine dem entsprechenden inländischen Ausbildungsgang im Sinne des § 109 gleichgestellte Ausbildung anerkannt wurde.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40054059","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
+<!-- {"label":"§ 105","id":"NOR40067058","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
 
 **Ausbildungsgang für Forstorgane**
 § 105. (1) Es haben nachzuweisen:
-- 1. der Forstassistent die erfolgreiche Vollendung der Diplomstudien der Studienzweige Forstwirtschaft oder Wildbach- und Lawinenverbauung oder des Magisterstudiums Forstwissenschaft der Studienrichtung Forst- und Holzwirtschaft an der Universität für Bodenkultur Wien,
-- 2. der Forstadjunkt den erfolgreichen Besuch einer Höheren Lehranstalt für Forstwirtschaft (Försterschule) im Sinne des § 11 Abs. 1 Z 7 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, zuletzt geändert durch BGBl. I Nr. 79/2001,
+- 1. der Forstassistent die erfolgreiche Absolvierung
+  - a) der Diplomstudien der Studienzweige „Forstwirtschaft“ oder „Wildbach- und Lawinenverbauung“ der Studienrichtung „Forst- und Holzwirtschaft“ und der in der Verordnung nach Abs. 1a hinsichtlich des Studienzweiges „Forstwirtschaft“ bezeichneten Lehrveranstaltungen an der Universität für Bodenkultur Wien oder
+  - b) des Bakkalaureatsstudiums „Forstwirtschaft“ und einer in der Verordnung nach Abs. 1a bezeichneten Ausbildung an der Universität für Bodenkultur Wien oder
+  - c) einer Höheren Lehranstalt für Forstwirtschaft (Försterschule) gemäß § 11 Abs. 1 Z 7 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, und einer in der Verordnung nach Abs. 1a bezeichneten Ausbildung an der Universität für Bodenkultur Wien,
+- 2. der Forstadjunkt die erfolgreiche Absolvierung
+  - a) einer Höheren Lehranstalt für Forstwirtschaft (Försterschule) gemäß § 11 Abs. 1 Z 7 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, oder
+  - b) des Bakkalaureatsstudiums „Forstwirtschaft“ an der Universität für Bodenkultur Wien,
 - 3. der Forstwirt die Ausbildung nach Z 1 und die erfolgreiche Ablegung der Staatsprüfung für den leitenden Forstdienst (Staatsprüfung für den höheren Forstdienst),
 - 4. der Förster die Ausbildung nach Z 2 und die erfolgreiche Ablegung der Staatsprüfung für den leitenden Forstdienst (Staatsprüfung für den Försterdienst),
 - 5. der Forstwart den erfolgreichen Besuch der Forstfachschule.
+(1a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung jene Magisterstudien und erforderlichenfalls die zur Ergänzung dieser Magisterstudien oder des Diplomstudiums des Studienzweiges „Forstwirtschaft“ notwendigen Lehrveranstaltungen zu bezeichnen, die nach ihren Inhalten in Verbindung mit den weiteren in Abs. 1 Z 1 genannten Ausbildungen zur Tätigkeit als Forstassistent befähigen.
 (2) Wer einen Ausbildungsgang nach Abs. 1 nachweisen kann, ist berechtigt, die nach Abs. 1 Z 1 bis 5 in Betracht kommende Berufsbezeichnung während seiner forstlichen Tätigkeit zu führen.
 
 ## § 106
@@ -1880,7 +1886,7 @@ Personen, die am 31. Dezember 1975, unbeschadet ihrer Funktionsbezeichnung (wie 
 - 17. Für am 31. Dezember 1987 in Verwendung stehende Wildwintergatter gelten bis 30. Juni 1988 die Benützungsbeschränkungen des § 34 in der bisherigen Fassung.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40054062","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
+<!-- {"label":"§ 185","id":"NOR40067059","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
 
 **Vollziehung**
 § 185. (1) Mit der Vollziehung dieses Bundesgesetzes und der zu einzelnen Bestimmungen erlassenen Ausführungsgesetze der Länder ist, sofern die Abs. 2 bis 6 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar im Einvernehmen mit dem
@@ -1894,7 +1900,7 @@ Personen, die am 31. Dezember 1975, unbeschadet ihrer Funktionsbezeichnung (wie 
 - a) gewerbe-, berg-, dampfkessel- oder energierechtlichen Vorschriften zum Gegenstand haben, der Bundesminister für Wirtschaft und Arbeit,
 - b) eisenbahnrechtlichen Vorschriften zum Gegenstand haben, der Bundesminister für Verkehr, Innovation und Technologie,
 betraut.
-(3) Mit der Vollziehung der §§ 18 Abs. 3 dritter Satz und 168 Abs. 3 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+(3) Mit der Vollziehung des § 18 Abs. 3 dritter Satz ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (4) Mit der Vollziehung der §§ 14 Abs. 1 vierter bis sechster Satz, 31 Abs. 8 bis 10, 33 Abs. 4 dritter und vierter Satz sowie Abs. 5, 37 Abs. 6 zweiter Satz, 49 Abs. 7 vierter Satz, soweit sich diese Bestimmungen auf gerichtliche Verfahren beziehen, sowie der §§ 53 bis 57 ist der Bundesminister für Justiz betraut, hinsichtlich der §§ 67 Abs. 5 und 6, 176 und 177 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 (5) Mit der Vollziehung des § 117 Abs. 3 und 4, der §§ 118 bis 121, des § 122 Abs. 1, soweit er sich nicht auf die Schulerhaltung sowie die Dienstrechtsangelegenheiten der Lehrer bezieht, des § 122 Abs. 2 und 3 ist der Bundesminister für Bildung, Wissenschaft und Kultur, hinsichtlich des § 119 Abs. 2 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, betraut.
 (6) Mit der Vollziehung der §§ 18 bis 20, 81 Abs. 1 lit. b, 82 Abs. 3 lit. d, 85 bis 88 und 90 bis 92 ist, soweit es sich um Wald handelt, der für Eisenbahnanlagen in Anspruch genommen werden soll, der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut. Dieser hat dabei auf die gesamten Auswirkungen der geplanten Anlage Bedacht zu nehmen.
