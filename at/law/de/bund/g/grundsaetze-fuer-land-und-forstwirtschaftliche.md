@@ -51,11 +51,11 @@ Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und fo
 - 2. Erfüllung der allgemeinen Schulpflicht, in den Fällen des § 3 Abs. 1 und 3 Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12119823","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40067456","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Pflichtgegenstände**
 § 5. (1) Im Lehrplan der land- und forstwirtschaftlichen Fachschule sind als Pflichtgegenstände zumindest vorzusehen:
-- 1. Religion, Deutsch, Lebende Fremdsprache, Mathematik, Politische Bildung, Rechtskunde und Leibesübungen;
+- 1. Religion, Deutsch, Lebende Fremdsprache, Mathematik, Politische Bildung, Rechtskunde sowie Bewegung und Sport;
 - 2. die im Hinblick auf die jeweilige Fachrichtung der Schule und die künftige Berufstätigkeit der Absolventen erforderlichen naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtsgegenstände.
 (2) An Fachschulen, die auf eine vorgelagerte Berufs- bzw. Schulausbildung aufbauen (§ 3 Abs. 4), können unter Bedachtnahme auf die bisherige Ausbildung im Abs. 1 vorgesehene Pflichtgegenstände entfallen.
 
@@ -84,10 +84,11 @@ Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und fo
 - d) auf die Privatschule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nicht anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12119827","since":"1994-08-20","amended_by":"BGBl. Nr. 649/1994"} -->
+<!-- {"label":"Art. 1 § 9","id":"NOR40067457","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Frist für die Erlassung der Ausführungsgesetze**
-§ 9. Die Ausführungsgesetze der Länder zu diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 649/1994 sind innerhalb eines Jahres nach Kundmachung des Bundesgesetzes BGBl. Nr. 649/1994 zu erlassen.
+§ 9. (1) Die Ausführungsgesetze der Länder zu diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. Nr. 649/1994 sind innerhalb eines Jahres nach Kundmachung des Bundesgesetzes BGBl. Nr. 649/1994 zu erlassen.
+(2) Die Ausführungsgesetze der Länder zu § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 sind innerhalb eines Jahres nach der Kundmachung dieses Bundesgesetzes zu erlassen.
 
 ## Art. 2 § 10
 <!-- {"label":"Art. 2 § 10","id":"NOR12119828","since":"1975-06-13"} -->
