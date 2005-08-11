@@ -37,10 +37,10 @@ Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und fo
 (4) Für Personen, die im Rahmen einer integrativen Berufsausbildung gemäß § 11b Abs. 1 bis 3 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2005, ausgebildet werden, besteht nach Maßgabe des § 11d des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes die Pflicht bzw. das Recht zum Besuch der land- und forstwirtschaftlichen Berufsschule. Abs. 3 findet nicht Anwendung.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12119959","since":"1975-06-13"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40067454","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Pflichtgegenstände
-§ 3. Als Pflichtgegenstände sind jedenfalls Religion, Rechnen, Deutsch (einschließlich Schriftverkehr), Politische Bildung, Lebenskunde und Leibesübungen sowie die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtgsgegenstände vorzusehen.
+**Pflichtgegenstände**
+§ 3. Als Pflichtgegenstände sind jedenfalls Religion, Rechnen, Deutsch (einschließlich Schriftverkehr), Politische Bildung, Lebenskunde sowie Bewegung und Sport sowie die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtgsgegenstände vorzusehen.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12119960","since":"1975-06-13"} -->
@@ -66,11 +66,12 @@ Pflichtgegenstände
 - d) auf die Privatschule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nichts anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40064935","since":"2005-06-10","amended_by":"BGBl. I Nr. 47/2005"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40067455","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Frist für die Erlassung der Ausführungsgesetze
+**Frist für die Erlassung der Ausführungsgesetze**
 § 7. (1) Die Ausführungsgesetze zu § 2 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 648/1994 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
 (2) Die Ausführungsgesetze der Länder zu § 2 Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2005 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen und mit Ablauf des 31. Dezember 2010 außer Kraft zu setzen.
+(3) Die Ausführungsgesetze der Länder zu § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 sind innerhalb eines Jahres nach der Kundmachung dieses Bundesgesetzes zu erlassen.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12119964","since":"1975-06-13"} -->
