@@ -94,7 +94,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 60/2001)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40035665","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40068028","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
@@ -103,7 +103,8 @@ language_status: "official"
 - 4. zwei Vertreter der Bundesländer,
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
-- 7. sieben Vertreter der organisierten Behinderten und der organisierten Kriegsopfer.
+- 7. sieben Vertreter der organisierten Behinderten und der organisierten Kriegsopfer,
+- 8. der Behindertenanwalt (§ 13b).
 (2) Den Vorsitz führt der Bundesminister für Arbeit und Soziales oder ein von ihm aus dem Stande der Bediensteten des Bundesministeriums für Arbeit und Soziales bestellter Vertreter.
 (3) Der Vorsitzende ist berechtigt, Fachleute mit beratender Stimme beizuziehen. Sind Fragen zu behandeln, durch welche die Zuständigkeit eines Bundesministeriums berührt wird, das nicht im Abs. 1 Z 3 angeführt ist, so hat der Vorsitzende auch einen Vertreter dieses Bundesministeriums als stimmberechtigtes Mitglied beizuziehen.
 (4) Die Funktionsperiode des Beirates beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat der alte Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Beirat zählt auf die vierjährige Funktionsperiode des neuen Beirates.
@@ -471,7 +472,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40059752","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 54","id":"NOR40066887","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -485,6 +486,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (8) 1. § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 2. § 35 tritt mit 1. Jänner 2004 in Kraft.
 - 3. § 1a, § 27, Abschnitt V samt Überschrift, § 41 Abs. 1 Z 2 und Z 3, § 41 Abs. 3, § 46, § 56 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 49 treten mit 1. Jänner 2005 in Kraft.
+(9) § 9 Abs. 1 Z 3, § 13a Abs. 2, Abschnitt IIb samt Überschrift sowie § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40059753","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
