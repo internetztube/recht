@@ -85,12 +85,13 @@ language_status: "official"
 § 9. Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40059701","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40066945","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **In-Kraft-Treten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
 (2) Das Bundesgesetz über die Bundesämter für Soziales und Behindertenwesen (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) wird mit In-Kraft-Treten dieses Bundesgesetzes aufgehoben. Die Bundesämter für Soziales und Behindertenwesen Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien Niederösterreich Burgenland werden mit diesem Zeitpunkt aufgelöst.
 (3) § 3 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 3 Abs. 2 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 2, § 5 Abs. 2 und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40035698","since":"2003-01-01"} -->
