@@ -373,9 +373,9 @@ Schulraumüberlassung
 § 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40019467","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 31c","id":"NOR40067452","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Teilrechtsfähigkeit
+**Teilrechtsfähigkeit**
 § 31c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
 (2) Die Einrichtung mit Rechtspersönlichkeit wird durch den Schulleiter oder im Einvernehmen mit diesem durch eine andere geeignete Person als Geschäftsführer nach außen vertreten.
 (3) Der Schulleiter hat nach Beratung mit dem Schulgemeinschaftsausschuß bei der Schulbehörde erster Instanz die Kundmachung der beabsichtigten Gründung bzw. Auflassung einer Einrichtung mit Rechtspersönlichkeit im Verordnungsblatt zu beantragen.
@@ -390,7 +390,7 @@ kundzumachen, wenn hinsichtlich der Person des Geschäftsführers (insbesondere 
 - 3. Durchführung von sonstigen nicht unter Z 2 fallenden Veranstaltungen, die mit der Aufgabe der betreffenden Schule vereinbar sind, bzw. auch deren Organisation und Abwicklung für Dritte,
 - 4. Abschluß von Verträgen über die Durchführung von Arbeiten, die mit der Aufgabe der betreffenden Schule vereinbar sind, und
 - 5. Verwendung des durch Rechtsgeschäfte gemäß Z 1 und 4 oder aus Veranstaltungen gemäß Z 2 und 3 erworbenen Vermögens und erworbener Rechte für die Erfüllung der Aufgaben der betreffenden Schule oder für Zwecke gemäß Z 2 bis 4.
-Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der land- und forstwirtschaftlichen Lehranstalten des Bundes (§ 2) sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörden (§ 32 Abs. 1 und 2), wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages fünf Millionen Schilling übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörden (§ 32 Abs. 1 und 2), gilt die Genehmigung als erteilt.
+Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der land- und forstwirtschaftlichen Lehranstalten des Bundes (§ 2) sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörden (§ 32 Abs. 1 und 2), wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörden (§ 32 Abs. 1 und 2), gilt die Genehmigung als erteilt.
 (6) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
 (7) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
 (8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren; die Bestimmungen des Handelsgesetzbuches, RGBl. S 219/1897, in der geltenden Fassung, betreffend die für Vollkaufleute geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Den Schulbehörden (§ 32 Abs. 1 und 2) ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
@@ -419,7 +419,7 @@ Bundeslehranstalten
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40055311","since":"2004-08-11","amended_by":"BGBl. I Nr. 112/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40067453","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 Inkrafttreten
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -443,6 +443,9 @@ Inkrafttreten
 - 2. § 11 Abs. 1 Z 2 tritt hinsichtlich des I. Jahrganges mit Ablauf des 31. August 2004 und hinsichtlich der weiteren Jahrgänge jeweils mit Ablauf des 31. August der Folgejahre außer Kraft;
 - 3. § 19 samt Überschrift tritt mit 1. Jänner 2005 in Kraft;
 - 4. § 37 samt Überschrift tritt mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. August 2008 außer Kraft.
+(3e) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in Kraft:
+- 1. § 31c Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 8b samt Überschrift und § 17 Abs. 1 lit. a treten mit 1. September 2006 in Kraft.
 (4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 36
