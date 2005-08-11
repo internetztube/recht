@@ -278,11 +278,6 @@ Befreiung vom Besuch der Berufsschule
 **Übergangsbestimmungen**
 § 28. Zwischenstaatliche Vereinbarungen sowie Verordnungen gemäß § 12 Abs. 1 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. Nr. 768/1996 behalten ihre Gültigkeit.
 
-## § 28a
-<!-- {"label":"§ 28a","id":"NOR12124403","since":"1993-08-01"} -->
-
-§ 28a. Entscheidungen auf Aufnahme in die Vorschulstufe oder die erste Stufe einer Sonderschule für das Schuljahr 1993/94 gelten als Feststellungen des sonderpädagogischen Förderbedarfes gemäß § 8 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 513/1993.
-
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12121431","since":"1985-02-22"} -->
 
@@ -303,7 +298,7 @@ Befreiung vom Besuch der Berufsschule
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40042640","since":"2003-08-13","amended_by":"BGBl. I Nr. 57/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40067425","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -327,6 +322,9 @@ Befreiung vom Besuch der Berufsschule
 (8) § 20 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2003 tritt wie folgt in Kraft bzw. außer Kraft.
 - 1. § 20 tritt mit 1. September 2003 in Kraft,
 - 2. § 20 Abs. 2 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
+(9) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in bzw. außer Kraft:
+- 1. § 13 samt Überschrift sowie § 23 Abs. 3 treten mit 1. September 2005 in Kraft;
+- 2. § 28a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40019340","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
