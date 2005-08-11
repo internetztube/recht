@@ -488,7 +488,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40043972","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40066804","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -503,6 +503,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 2. Artikel 7 Z 1, § 6 Abs. 3 und 5, § 9a, § 10 Abs. 2, § 10 Abs. 3, § 10a Abs. 1 lit. c, § 10a Abs. 1 lit. g, § 10a Abs. 1 lit. i, § 11 Abs. 7, § 12 Abs. 1, § 12 Abs. 2 lit. a, § 12 Abs. 6, § 13 Abs. 4, § 13b Abs. 1, § 13f Abs. 2, § 14 Abs. 1 lit. a, § 14 Abs. 8, § 16 Abs. 2, § 17a Abs. 1, § 19 Abs. 4 und 5, § 19a Abs. 2, § 22a, § 23, § 26 lit. a, § 27 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002, sowie die Aufhebung des § 19 Abs. 4 und 5 treten mit 1. Jänner 2003 in Kraft.
 (8) § 10a Abs. 1 lit. j in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2002 tritt mit 1. Oktober 2002 in Kraft.
 (9) § 10a Abs. 1 lit. j, § 13f Abs. 2 und § 17a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(10) § 2 samt Überschrift, § 3, § 4 Abs. 1, § 6 samt Überschrift, §§ 7a bis 7r, § 8 Abs. 4a, § 19, § 22 Abs. 4, §§ 24 bis 24f, § 25a und § 26 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft. Die Ausführungsgesetze der Bundesländer zu den in §§ 24a bis 24f geregelten Grundsätzen sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR40035653","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
