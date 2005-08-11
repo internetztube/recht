@@ -21,7 +21,7 @@ Geltungsbereich
 (BGBl. Nr. 142/1978, Art. I Z 1; BGBl. Nr. 369/1982, Art. I Z 1)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12127355","since":"1998-02-28","amended_by":"BGBl. I Nr. 45/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40067227","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 Schuljahr
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -44,7 +44,7 @@ Schuljahr
 (6) Wenn die für die Durchführung von kommissionellen Prüfungen notwendige Anzahl von aufeinanderfolgenden Schultagen in der in Betracht kommenden Zeit des Unterrichtsjahres nicht zur Verfügung steht oder die Durchführung solcher Prüfungen den Unterrichtsbetrieb wesentlich erschwert, können diese Prüfungen auch an sonst schulfreien Tagen - ausgenommen die in Abs. 4 Z 1 genannten Tage, der
 24. und der 31. Dezember und die letzten drei Tage der Karwoche -
 abgehalten werden.
-(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die Schulbehörde erster Instanz höchstens drei Tage, der Bundesminister für Unterricht und kulturelle Angelegenheiten darüber hinaus die unumgänglich notwendige Zeit durch Verordnung schulfrei erklären. Hiebei ist zu verordnen, daß die über sechs hinausgehenden schulfreien Tage durch Verringerung der in den Abs. 2, 4, 5, 8 und 9 vorgesehenen schulfreien Tage - ausgenommen die im Abs. 4 Z 1 genannten Tage, der 24. und 31. Dezember und die letzten drei Tage der Karwoche - einzubringen sind, wobei die ersten sechs Tage in die Einbringung einbezogen werden können; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, so kann die nach dem ersten Satz dieses Absatzes zuständige Behörde eine derartige Verfügung treffen.
+(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die Schulbehörde erster Instanz höchstens drei Tage, der Bundesminister für Unterricht und kulturelle Angelegenheiten darüber hinaus die unumgänglich notwendige Zeit durch Verordnung schulfrei erklären. Hiebei ist zu verordnen, daß die über sechs hinausgehenden schulfreien Tage durch Verringerung der in den Abs. 2, 4, 5 und 8 vorgesehenen schulfreien Tage - ausgenommen die im Abs. 4 Z 1 genannten Tage, der 24. und 31. Dezember und die letzten drei Tage der Karwoche - einzubringen sind, wobei die ersten sechs Tage in die Einbringung einbezogen werden können; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, so kann die nach dem ersten Satz dieses Absatzes zuständige Behörde eine derartige Verfügung treffen.
 (8) Das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß kann auf Grund regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen schulfrei erklären.
 (9) (Anm.: aufgehoben durch BGBl. Nr. 467/1995)
 (10) (Anm.: aufgehoben durch BGBl. Nr. 467/1995)
@@ -90,17 +90,17 @@ Sonderbestimmungen für einzelne Schularten
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12125980","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 8","id":"NOR40067230","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 ABSCHNITT II
 (Grundsatzbestimmungen)
 Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) gelten folgende Grundsätze:
 Unterabschnitt A
 Grundsätze für Volks-, Haupt-, Sonderschulen und Polytechnische
-Lehrgänge
+Schulen
 § 8. (1) Das Schuljahr hat zwischen dem 16. August und dem 30. September zu beginnen und bis zum Beginn des nächsten Schuljahres zu dauern. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Es besteht aus zwei Semestern.
 (2) Die Hauptferien dauern mindestens sieben, und, sofern nicht Abs. 6 anzuwenden ist, höchstens neun zusammenhängende Wochen am Ende des Schuljahres. Wird die Dauer der Hauptferien mit weniger als neun Wochen bestimmt, so sind die auf neun Wochen fehlenden Tage in einem anderen Teil des Schuljahres zusammenhängend als schulfreie Zeit vorzusehen (Sonderferien).
-(3) Schulfrei sind außer den Hauptferien die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird, für Schüler von Vorschulgruppen überdies jene Tage, an denen auf Grund schulorganisationsgesetzlicher Bestimmungen kein Unterricht stattfindet.
+(3) Schulfrei sind außer den Hauptferien die Samstage, die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird, für Schüler von Vorschulgruppen überdies jene Tage, an denen auf Grund schulorganisationsgesetzlicher Bestimmungen kein Unterricht stattfindet.
 (4) Über die Abs. 2 und 3 hinaus können in der Zeit vom 23. Dezember bis einschließlich 7. Jänner, in der Zeit vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern und in der Zeit vom Samstag vor bis einschließlich Dienstag nach Pfingsten alle oder einzelne Tage sowie bis zu einer Woche aus Anlaß des Abschlusses des ersten Semesters schulfrei erklärt werden. Ferner kann der einem gemäß Abs. 3 schulfreien Freitag unmittelbar folgende Samstag schulfrei erklärt werden; dies gilt auch für Samstag, den 8. Jänner, wenn der vorangehende Freitag schulfrei erklärt ist.
 (5) Außerdem können in jedem Unterrichtsjahr bis zu vier Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens und in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden.
 (6) Das Ausmaß einer Verringerung der schulfreien Tage unter das sich aus den Abs. 4 und 5 ergebende Höchstausmaß kann der Höchstdauer der Hauptferien oder der Dauer von Sonderferien (Abs. 2) zugeschlagen werden.
@@ -108,13 +108,13 @@ Lehrgänge
 - 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginnes und des Endes der Ferien, die Übereinstimmung mit Abschnitt I anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
 - 2. Wenn örtliche Gegebenheiten es zwingend erfordern, kann die Landesgesetzgebung auch für einzelne Teile eines Bundeslandes unterschiedliche Regelungen treffen.
 (8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4, 5, 9 und 10 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
-(9) Der Samstag kann schulfrei erklärt werden. Die Schulfreierklärung kann für den Bereich des Landes, für einzelne Schularten, einzelne Schulen, einzelne Schulstufen oder einzelne Klassen erfolgen. Dabei sind zumindest die Erziehungsberechtigten und Lehrer zu hören.
+(9) Der Samstag kann auf Grund besonderer regionaler Erfordernisse zum Schultag erklärt werden. Dabei sind zumindest die Erziehungsberechtigten und Lehrer zu hören.
 (10) Sofern die Entscheidung gemäß Abs. 5 und 9 an die Schule übertragen wird, ist die Zuständigkeit des Klassen- oder Schulforums bzw. des Schulgemeinschaftsausschusses festzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12124440","since":"1993-07-31","amended_by":"BGBl. Nr. 516/1993"} -->
+<!-- {"label":"§ 9","id":"NOR40067231","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-§ 9. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Wenn es jedoch aus zwingenden Gründen - insbesondere wegen der Notwendigkeit von Wechselunterricht (§ 3 Abs. 4) - erforderlich ist, kann die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen mit 45 Minuten festgesetzt werden. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen.
+§ 9. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Wenn es jedoch aus zwingenden Gründen erforderlich ist, kann die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen mit 45 Minuten festgesetzt werden. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen.
 (2) Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Wochenstundenzahl, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen.
 (3) Der Unterricht darf nicht vor 7 Uhr beginnen.
 (4) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörenden Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteiles darf 50 Minuten nicht unterschreiten, wobei eine Teilung der Stunde zulässig ist.
@@ -186,7 +186,7 @@ ABSCHNITT IV
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12127356","since":"1998-02-28","amended_by":"BGBl. I Nr. 45/1998"} -->
+<!-- {"label":"§ 16a","id":"NOR40067232","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -198,6 +198,10 @@ ABSCHNITT IV
 - 3. § 2 Abs. 7 und 9, § 5 Abs. 1 bis 3, § 6, § 13 Abs. 3, § 15 Abs. 2, der Entfall des § 16a Abs. 3, § 16b und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
 - 4. § 8 Abs. 5, 9 und 10 gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt.
 (3) § 2 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/1998 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(4) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in Kraft:
+- 1. § 2 Abs. 7 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 2 Abs. 4 Z 1 bis 7 und Abs. 8 sowie § 4 Abs. 4 treten mit 1. September 2006 in Kraft und
+- 3. (Grundsatzbestimmung) die Überschrift des Unterabschnittes A des Abschnittes II, § 8 Abs. 3 und 9 sowie § 9 Abs. 1 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR12125985","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
