@@ -161,14 +161,14 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR12118414","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 8b","id":"NOR40067204","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung**
 § 8b. (1) Der Unterricht in Leibesübungen und Leibeserziehung ist ab der 5. Schulstufe getrennt nach Geschlechtern zu erteilen. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schüler mehrerer Klassen zusammengefaßt werden, soweit hiedurch die festgelegte Klassenschülerhöchstzahl nicht überschritten wird.
 (2) Im Freigegenstand und in der unverbindlichen Übung Leibesübungen bzw. Leibeserziehung sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung der Schulbehörde erster Instanz der Unterricht in den Pflichtgegenständen Leibesübungen und Leibeserziehung ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht im Pflichtgegenstand Leibesübungen (Leibeserziehung) erteilt werden könnte. Ferner kann der Unterricht in Leibesübungen (Leibeserziehung) ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
 (3) (Grundsatzbestimmung) Anstelle des Abs. 1 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Übungsschulen sind, zu bestimmen,
-- a) ab welcher Schulstufe der öffentlichen Volksschulen und der öffentlichen Sonderschulen in Leibesübungen der Unterricht getrennt nach Geschlechtern zu erteilen ist, wobei im Freigegenstand und in der unverbindlichen Übung Leibesübungen der Unterricht auch ohne Trennung nach Geschlechtern für zulässig erklärt werden kann,
-- b) daß an den übrigen öffentlichen Pflichtschulen der Unterricht in Leibesübungen getrennt nach Geschlechtern zu erteilen ist, wobei dem Abs. 2 entsprechende Regelungen getroffen werden können.
+- 1. ab welcher Schulstufe der öffentlichen Volksschulen und der öffentlichen Sonderschulen in Bewegung und Sport der Unterricht getrennt nach Geschlechtern zu erteilen ist, wobei im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport der Unterricht auch ohne Trennung nach Geschlechtern für zulässig erklärt werden kann, und
+- 2. dass an den übrigen öffentlichen Pflichtschulen der Unterricht in Bewegung und Sport getrennt nach Geschlechtern zu erteilen ist, wobei dem Abs. 2 entsprechende Regelungen getroffen werden können.
 
 ## § 8c
 <!-- {"label":"§ 8c","id":"NOR40019370","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
@@ -193,12 +193,12 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (8) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985 in der jeweils geltenden Fassung, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40019371","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 8d","id":"NOR40067206","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 Führung ganztägiger Schulformen
 § 8d. (1) Ganztägige Schulformen sind in einen Unterrichtsteil und einen Betreuungsteil gegliedert. Diese können in getrennter oder verschränkter Abfolge geführt werden. Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichts- und des Betreuungsteiles ist erforderlich, daß alle Schüler einer Klasse am Betreuungsteil während der ganzen Woche angemeldet sind sowie daß die Erziehungsberechtigten von mindestens zwei Dritteln der betroffenen Schüler und mindestens zwei Drittel der betroffenen Lehrer zustimmen; in allen übrigen Fällen sind der Unterrichts- und Betreuungsteil getrennt zu führen. Bei getrennter Abfolge dürfen die Schüler für den Betreuungsteil in klassenübergreifenden Gruppen zusammengefaßt werden; der Betreuungsteil darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden.
 (2) Die Festlegung der Standorte öffentlicher ganztägiger Schulformen erfolgt unter Bedachtnahme auf den Bedarf durch die Schulbehörde erster Instanz (durch das Kollegium des Landesschulrates, bei Zentrallehranstalten und Übungsschulen an Pädagogischen Akademien durch den zuständigen Bundesminister), wenn die personellen und räumlichen Voraussetzungen gegeben sind. Vor dieser Festlegung ist das Schulforum bzw. der Schulgemeinschaftsausschuß der betreffenden Schule, an Pädagogischen Akademien das Kuratorium zu hören.
-(3) (Grundsatzbestimmung) Für die öffentlichen allgemeinbildenden Pflichtschulen, die keine Übungsschulen sind, gilt Abs. 1 als Grundsatzbestimmung. Die Festlegung der Standorte ganztägiger Schulformen an öffentlichen allgemeinbildenden Pflichtschulen (mit Ausnahme der Übungsschulen) erfolgt auf Grund der Vorschriften über die Schulerhaltung.
+(3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Übungsschulen sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12127394","since":"1999-09-01","amended_by":"BGBl. I Nr. 132/1998"} -->
@@ -1373,9 +1373,9 @@ Schulraumüberlassung
 § 128b. Andere als durch Schulraumüberlassung (§ 128a) oder für die Unterbringung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil öffentlicher ganztägiger Schulformen (§ 5 Abs. 2 Z 2) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 128c
-<!-- {"label":"§ 128c","id":"NOR12127782","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 128c","id":"NOR40067217","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Teilrechtsfähigkeit
+**Teilrechtsfähigkeit**
 § 128c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
 (2) Die Einrichtung mit Rechtspersönlichkeit wird durch den Schulleiter oder im Einvernehmen mit diesem durch eine andere geeignete Person als Geschäftsführer nach außen vertreten.
 (3) Der Schulleiter hat nach Beratung mit dem Schulgemeinschaftsausschuß bei der Schulbehörde erster Instanz die Kundmachung der beabsichtigten Gründung bzw. Auflassung einer Einrichtung mit Rechtspersönlichkeit im Verordnungsblatt zu beantragen.
@@ -1390,7 +1390,7 @@ kundzumachen, wenn hinsichtlich der Person des Geschäftsführers (insbesondere 
 - 3. Durchführung von sonstigen nicht unter Z 2 fallenden Veranstaltungen, die mit der Aufgabe der betreffenden Schule vereinbar sind, bzw. auch deren Organisation und Abwicklung für Dritte,
 - 4. Abschluß von Verträgen über die Durchführung von Arbeiten, die mit der Aufgabe der betreffenden Schule vereinbar sind, und
 - 5. Verwendung des durch Rechtsgeschäfte gemäß Z 1 und 4 oder aus Veranstaltungen gemäß Z 2 und 3 erworbenen Vermögens und erworbener Rechte für die Erfüllung der Aufgaben der betreffenden Schule oder für Zwecke gemäß Z 2 bis 4.
-Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der österreichischen Schule gemäß § 2 sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörde, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages fünf Millionen Schilling übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörde, gilt die Genehmigung als erteilt.
+Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der österreichischen Schule gemäß § 2 sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörde, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörde, gilt die Genehmigung als erteilt.
 (6) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
 (7) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
 (8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren; die Bestimmungen des Handelsgesetzbuches, RGBl. S 219/1897 in der geltenden Fassung, betreffend die für Vollkaufleute geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Der Schulbehörde erster Instanz ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
@@ -1406,13 +1406,15 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 129. Sofern organisatorische Schwierigkeiten einer Unterrichtserteilung in der verbindlichen Übung Lebende Fremdsprache in der 1. und 2. Schulstufe an einzelnen Volksschulen entgegenstehen, hat der Landesschulrat durch Verordnung festzulegen, daß § 10 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1998 abweichend von § 131 Abs. 14 Z 1 statt mit 1. September 1998 zu einem späteren Zeitpunkt, spätestens jedoch mit 1. September 2003 in Kraft tritt.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12118542","since":"1962-08-09"} -->
+<!-- {"label":"§ 130","id":"NOR40067218","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-**§ 130.**
+§ 130.
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
+(2) (Anm.: Tritt mit 1.9.2006 in Kraft.)
+(3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Übungsschulen, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40019390","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 131","id":"NOR40067220","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1486,6 +1488,12 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 (16) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2001 treten wie folgt in bzw. außer Kraft:
 - 1. § 6 Abs. 1 und 3, § 7 Abs. 1 und 4, § 8a Abs. 1, 2, 3 und 3a, § 8c Abs. 1 Z 1, Abs. 4 und 7, § 8d Abs. 2, § 34 Abs. 1, § 39 Abs. 1 Z 1, § 40 Abs. 3, § 41 Abs. 2, § 59 Abs. 1 Z 2 lit. b, § 63 Abs. 3, § 65, § 68 Abs. 1 Z 2a, § 69 Abs. 2, § 94 Abs. 1, § 98 Abs. 4, § 102, § 106 Abs. 4, § 117 Abs. 6, § 124 Abs. 7, § 131e Abs. 1 sowie § 133 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 83 Abs. 2, § 114 Abs. 2, § 122 Abs. 2 sowie § 131d Abs. 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(17) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 128c Abs. 5 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt in Kraft,
+- 2. § 6 Abs. 4a und § 8 lit. j treten mit 1. September 2005 in Kraft,
+- 3. § 6 Abs. 1, 3 und 4, § 8b Abs. 1 und 2 samt Überschrift, § 8d Abs. 2, § 10 Abs. 1, Abs. 2 lit. a und Abs. 3 Z 1, § 16 Abs. 1 Z 1, § 23 Abs. 1, § 29 Abs. 1 lit. a, § 39 Abs. 1 Z 1 und Z 3 lit. b, § 47 Abs. 4, § 55a Abs. 1, § 68a Abs. 1, § 119 Abs. 6, § 130 Abs. 1 und 2 sowie § 132a treten mit 1. September 2006 in Kraft,
+- 4. (Grundsatzbestimmung) § 8b Abs. 3, § 8d Abs. 3 und § 130 Abs. 3 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen,
+- 5. § 3 Abs. 5 Z 1 sowie Abschnitt IV des Teiles B des II. Hauptstückes treten mit Ablauf des 31. August 2006 außer Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12126545","since":"1997-09-01"} -->
@@ -1589,10 +1597,15 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
 - c) der Ausbildungsgang um eine Schulstufe gegenüber der Normalform verlängert ist.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161642","since":"1983-09-01"} -->
+<!-- {"label":"Art. 7","id":"NOR40212098","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Artikel VII**
-**(Anm.: aus BGBl. Nr. 365/1982, zu BGBl. Nr. 242/1962)**
-(1) Im Zeitpunkt des Inkrafttretens des Art. I Z 66 dieses Bundesgesetzes ernannte Direktoren von öffentlichen Pädagogischen Instituten oder öffentlichen Berufspädagogischen Instituten sowie im Hinblick auf den zweiten Halbsatz des ersten Satzes des § 127 Abs. 1 des Schulorganisationsgesetzes in der vor dem Inkrafttreten des Art. I Z 66 geltenden Fassung ernannte Abteilungsvorstände an öffentlichen Instituten sind mit Wirkung vom 1. September 1983 zu Leitern einer Abteilung des öffentlichen Pädagogischen Institutes des betreffenden Bundeslandes gemäß § 126 Abs. 1 des Schulorganisationsgesetzes in der Fassung des Art. I Z 66 zu bestellen. Hiebei ist auf ihre bisherige Verwendung und auf ihre Ausbildung Bedacht zu nehmen.
-(2) Den gem. Abs. 1 bestellten Abteilungsvorständen gebührt eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage, solange das Gehalt einschließlich aller Dienstzulagen unter Ausschluß der Haushaltszulage niedriger ist als das bis zum 31. August 1983 gebührende Gehalt einschließlich aller Dienstzulagen unter Ausschluß der Haushaltszulage in der Höhe des entsprechenden Unterschiedsbetrages; sie ist nach Maßgabe des Erreichens der Höhe des bisherigen Gehalts einschließlich aller Dienstzulagen unter Ausschluß der Haushaltszulage einzuziehen. Bei der Ermittlung des Unterschiedsbetrages ist beim bisherigen Gehalt und den zu berücksichtigenden Zulagen die Erhöhung um jenen Hundertsatz zu berücksichtigen, um den sich das geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht.
-(3) Das Pädagogische Institut der Stadt Wien und das Pädagogische Institut des Landes Tirol gelten als mit dem Öffentlichkeitsrecht ausgestattete Schulen im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962.
+**(Anm.: aus BGBl. Nr. 323/1975 zu BGBl. Nr. 242/1962)**
+(1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
+  - a) Gegenüber den Ländern tritt dieses Bundesgesetz für die Ausführungsgesetzgebung mit dem Tage der Kundmachung in Kraft; die Ausführungsgesetze sind innerhalb von einem Jahr, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen und mit 1. September 1976 in Kraft zu setzen;
+  - b) für die Erlassung von Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes mit dem Tage der Kundmachung, wobei diese Verordnungen frühestens gleichzeitig mit dem Inkrafttreten der entsprechenden Bestimmungen dieses Bundesgesetzes in Kraft gesetzt werden dürfen;
+  - c) Artikel I Z. 71, soweit sie die Regelung der Studiengänge für das Lehramt an Hauptschulen, für das Lehramt an Sonderschulen und für das Lehramt an Polytechnischen Lehrgängen zum Gegenstand hat, hinsichtlich des dritten und vierten Semesters mit 1. September 1977, hinsichtlich des fünften und sechsten Semesters mit 1. September 1978;
+  - d) im übrigen mit 1. September 1976.
+(1a) Artikel V Z 1 lit. f dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt mit 1. September 2006 in Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Unterricht und Kunst betraut, soweit Abs. 3 nicht anderes bestimmt.
+(3) Mit der Vollziehung des Art. I Z. 23 und 41, soweit diese die Vorbereitung und Erlassung von Verordnungen auf Grund der §§ 41 Abs. 2 und 69 Abs. 2 betreffen, ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung betraut.
