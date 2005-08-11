@@ -216,7 +216,7 @@ der Kommission auf Verlangen einen schriftlichen Bericht zu erstatten. Wird ein 
 § 16. Auf das Verfahren vor den Senaten der Gleichbehandlungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32 und 33 sowie – nach Maßgabe der §§ 12 Abs. 12, 26 Abs. 12 und 35 Abs. 3 des Gleichbehandlungsgesetzes – §§ 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 2 bis 4, 53 sowie 53b AVG, wobei die Kosten von Amts wegen zu tragen sind.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40052982","since":"2004-06-24","amended_by":"BGBl. I Nr. 66/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40066907","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 § 21. (1) Dieses Bundesgesetz tritt mit 1. Juli 1979 in Kraft. § 2 Abs. 1, 1a, 1b und 2, § 2a Abs. 1, 1a, 2, 5, 5a, 7, 8 und 9, § 3 Abs. 5, § 5 Abs. 3, § 6 Abs. 4, § 6a Abs. 4, § 10 Abs. 1, §§ 10b, 10c und 10d in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) Verordnungen auf Grund des I. Teiles können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Juli 1979 in Kraft gesetzt werden.
@@ -226,6 +226,7 @@ der Kommission auf Verlangen einen schriftlichen Bericht zu erstatten. Wird ein 
 (6) § 2a Abs. 7 und § 10d in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (7) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt gegenüber den Ländern mit 1. Juli 2001 in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten nach diesem Tag zu erlassen und haben ein In-Kraft-Treten mit 1. Jänner 2002 vorzusehen.
 (8) §§ 1 bis 16 sowie 22 bis 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2004 sowie der Entfall der Überschriften „I. Teil“, „III. Teil“ und „Schlussbestimmungen“ treten mit 1. Juli 2004 in Kraft. §§ 10a bis 10d sowie der bisherige II. Teil treten mit 30. Juni 2004 außer Kraft.
+(9) §§ 5 Abs. 1, 6 Abs. 1, 10 Abs. 1 und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Juli 2004 in Kraft, § 1 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40052983","since":"2004-07-01","amended_by":"BGBl. I Nr. 66/2004"} -->
