@@ -307,6 +307,12 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 - 2. das Bundesgesetz über die Organisationsprivatisierung der Wasserstraßendirektion und die Gründung einer „Österreichische DONAU-Betriebs-Aktiengesellschaft“, BGBl. Nr. 11/1992;
 - 3. die Verordnung betreffend Einrichtung und Wirkungsbereich der Bereichsleitungen der Wasserstraßendirektion, BGBl. Nr. 810/1992.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR40067375","since":"2005-08-12","amended_by":"BGBl. I Nr. 97/2005"} -->
+
+**In-Kraft-Treten**
+§ 34. § 22 Abs. 3 in der Fassung dieses Bundesgesetzes tritt rückwirkend mit 1. Jänner 2005 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40061866","since":"2004-12-31"} -->
 
