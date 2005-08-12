@@ -1660,7 +1660,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40059859","since":"2004-12-31","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 173","id":"NOR40067382","since":"2005-08-12","amended_by":"BGBl. I Nr. 98/2005"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1681,6 +1681,8 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (15) Die §§ 3 Abs. 2, 5 Abs. 1, Abs. 3 und 4, 7 Abs. 3 und 4, 8 Abs. 1 und 2, 12 Abs. 1 und 3, 15 Abs. 4, 16 Abs. 3, 21, 22 Abs. 1, 23, die Überschrift des Abschnittes C des II. Teiles, 24a, 28, 29 Abs. 2, 31 Abs. 1, 34 Abs. 2, 35, 36 Abs. 1 und 2, 37 Abs. 1, 38 Abs. 1 und 2, 42 Abs. 1 und 2, 43 Abs. 2 und 3, 44 Abs. 5, 46, 49, die Überschrift des Abschnittes D des III. Teiles, 57a, 59, 61 Abs. 2, 62 Abs. 3 bis 5, 66, 67 Abs. 2, 68 Abs. 2, 70 Abs. 2, 74 Abs. 1, 75 Abs. 3, 78 Abs. 3, 82 Abs. 1, 84 Abs. 1, 85 Abs. 4, 94 Abs. 2, 96 Abs. 2, 99 Abs. 6, 102 Abs. 2, 103 Abs. 2, 116 Abs. 1, 120 Abs. 2, 121, 122 Abs. 1, 123 Abs. 1, 124 Abs. 2 und 3, 126 Abs. 4, 127, 129 Abs. 2, 130, 132 Abs. 2, 134 Abs. 2, 135 Abs. 2, 137 Abs. 5, 139, 140 Abs. 1, 3 und 4, 140a, 140b Abs. 1 bis 5, 140c, 141 Abs. 1, 1a und 2, 143 Abs. 1, 6 und 9, 144 Abs. 2, 145 Abs. 1 und 2, 149 Abs. 3, 164 Abs. 6a, 167 Abs. 1 und 2, 169 Abs. 1 und 175 Abs. 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2004, treten mit 1. Jänner 2005 in Kraft.
 (16) Die §§ 134a Abs. 4 und Abs. 5, 140d samt Überschrift und 175 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2004, treten mit 1. März 2005 in Kraft. Personen, die zum Zeitpunkt des In-Kraft-Tretens dieser Bestimmungen bereits Inhaber einer Zugangsberechtigung zu den Sicherheitsbereichen eines Flughafens sind, haben sich bis längstens 1. September 2005 einer Zuverlässigkeitsüberprüfung zu unterziehen.
 (17) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2004 dürfen bereits vor dem 1. Jänner 2005 bzw. 1. März 2005 erlassen werden, sie dürfen jedoch frühestens mit diesen Tagen in Kraft gesetzt werden.
+(18) § 24a Abs. 1, § 57a Abs. 1, § 142 samt Überschrift und § 169 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005, treten mit 1. August 2005 in Kraft.
+(19) § 136 samt Überschrift, § 169 Abs. 4 und § 174a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005, treten mit 1. Jänner 2006 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005 dürfen bereits vor dem 1. Jänner 2006 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
