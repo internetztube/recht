@@ -30,6 +30,11 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 
 § 2. (Verfassungsbestimmung) Der Bundesminister für Finanzen ist ferner ermächtigt, die Finanzierung von Rechtsgeschäften gemäß § 1 Abs. 1 dadurch zu erleichtern, daß er für den Aussteller oder für den Akzeptanten namens des Bundes die Bürgschaft auf Wechseln übernimmt.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40067417","since":"2005-08-12","amended_by":"BGBl. I Nr. 95/2005"} -->
+
+§ 2a. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Rechtsgeschäfte abzuschließen, durch die das Risiko des Gesamtportfolios aus Haftungen gemäß §§ 1 und 2 verbessert wird.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40009655","since":"2000-07-28","amended_by":"BGBl. I Nr. 63/2000"} -->
 
@@ -47,27 +52,23 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 (2) Die Richtlinien haben auf den Förderungszweck der Haftungsübernahmen entsprechend Bedacht zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40043619","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40067418","since":"2005-08-12","amended_by":"BGBl. I Nr. 95/2005"} -->
 
-§ 5. (1) Der Bundesminister für Finanzen wird ermächtigt, die banktechnische Behandlung (bankkaufmännische Beurteilung durch Bonitätsprüfung und Bearbeitung) der Ansuchen um Haftungsübernahme, die Ausfertigung der Haftungsverträge sowie die Wahrnehmung der Rechte des Bundes aus Haftungsverträgen, ausgenommen deren gerichtliche Geltendmachung, einem Bevollmächtigten des Bundes nach § 1002ff ABGB zu übertragen. Der Bevollmächtigte muss über die entsprechende Berechtigung zum Betrieb von Bankgeschäften gemäß § 1 Abs. 1 Z 1, 3, 4, 7, 8, 10 und 18 BWG oder gemäß § 9 BWG in Österreich verfügen. Ferner muss er eine solide, zuverlässige und kostengünstige Führung des Ausfuhrförderungsverfahrens gewährleisten. Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im einzelnen vertraglich zu regeln. Bei Ansuchen um Haftungsübernahme durch den Bevollmächtigten selbst wird die banktechnische Behandlung, bei Ansuchen von inländischen Exportkreditversicherern wird die Bearbeitung der Oesterreichischen Nationalbank übertragen.
-(2) Zur Begutachtung unter gesamtwirtschaftlichen Aspekten und der Bedingungen der Haftungsverträge von Ansuchen um Haftungsübernahme im Sinne der §§ 1 und 2, die im Einzelfall einhunderttausend Euro, nicht jedoch eine Million Euro übersteigen, wird ein Beirat beim Bundesministerium für Finanzen errichtet. Mitglieder des Beirates sind:
-- 1. ein Vertreter des Bundesministeriums für Finanzen als Vorsitzender und ein Vertreter des Bundesministeriums für Wirtschaft und Arbeit;
-- 2. ein Vertreter der Wirtschaftskammer Österreich;
-- 3. ein Vertreter der Bundesarbeitskammer;
-- 4. ein Vertreter des Bevollmächtigten ohne Stimmrecht.
-(3) Zur Begutachtung unter gesamtwirtschaftlichen Aspekten und der Bedingungen der Haftungsverträge von Ansuchen um Haftungsübernahmen im Sinne der §§ 1 und 2, die im Einzelfall eine Million Euro übersteigen, wird ein erweiterter Beirat beim Bundesministerium für Finanzen errichtet. Mitglieder des erweiterten Beirates sind:
+§ 5. (1) Der Bundesminister für Finanzen wird ermächtigt, die banktechnische Behandlung (bankkaufmännische Beurteilung durch Bonitätsprüfung und Bearbeitung) der Ansuchen um Haftungsübernahme, die Ausfertigung der Haftungsverträge, den Abschluss von Rechtsgeschäften gemäß § 2a sowie die Wahrnehmung der Rechte des Bundes aus Haftungsverträgen, ausgenommen deren gerichtliche Geltendmachung, einem Bevollmächtigten des Bundes nach § 1002 ff ABGB zu übertragen. Der Bevollmächtigte muss über die entsprechende Berechtigung zum Betrieb von Bankgeschäften gemäß § 1 Abs. 1 Z 1, 3, 4, 7, 8, 10 und 18 BWG oder gemäß § 9 BWG in Österreich verfügen. Ferner muss er eine solide, zuverlässige und kostengünstige Führung des Ausfuhrförderungsverfahrens gewährleisten. Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im einzelnen vertraglich zu regeln. Bei Ansuchen um Haftungsübernahme durch den Bevollmächtigten selbst wird die banktechnische Behandlung, bei Ansuchen von inländischen Exportkreditversicherern wird die Bearbeitung der Oesterreichischen Nationalbank übertragen.
+(2) Zur Begutachtung von Ansuchen um Haftungsübernahme im Sinne der §§ 1 und 2, die im Einzelfall zweihunderttausend Euro übersteigen, wird ein Beirat beim Bundesministerium für Finanzen errichtet. Mitglieder des Beirates, der diese Begutachtung unter gesamtwirtschaftlichen einschließlich ökologischen und beschäftigungspolitischen Aspekten vornimmt, sind:
 - 1. ein Vertreter des Bundesministeriums für Finanzen als Vorsitzender, je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Wirtschaft und Arbeit, des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie des Bundesministeriums für auswärtige Angelegenheiten;
 - 2. je ein Vertreter der Wirtschaftskammer Österreich, der Bundesarbeitskammer, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes;
 - 3. ein Vertreter der Oesterreichischen Nationalbank;
 - 4. ein Vertreter des Bevollmächtigten ohne Stimmrecht.
-(4) Die Mitglieder der Beiräte und deren Ersatzmänner üben ihre Funktion ehrenamtlich aus.
-(5) Die Geschäfte der Beiräte werden vom Bundesministerium für Finanzen geführt.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 95/2005)
+(4) Die Mitglieder des Beirates und seine Ersatzmitglieder üben ihre Funktion ehrenamtlich aus.
+(5) Die Geschäfte des Beirates werden vom Bundesministerium für Finanzen geführt.
 (6) Alle Personen, die mit der Behandlung und Begutachtung von Ansuchen um Haftungsübernahmen befaßt sind, sind verpflichtet, über alle ihnen in Ausübung dieser Tätigkeit bekanntgewordenen Amts-, Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12073208","since":"1981-06-01"} -->
+<!-- {"label":"§ 6","id":"NOR40067419","since":"2005-08-12","amended_by":"BGBl. I Nr. 95/2005"} -->
 
-§ 6. Über das Ausmaß der auf Grund dieses Bundesgesetzes übernommenen Haftungen sowie über die Abwicklung der infolge Inanspruchnahme von Haftungen geleisteten Zahlungen und Rückflüsse hat der Bundesminister für Finanzen dem Hauptausschuß des Nationalrates vierteljährlich zu berichten.
+§ 6. Über das Ausmaß der auf Grund dieses Bundesgesetzes übernommenen Haftungen, über die Abwicklung der infolge Inanspruchnahme von Haftungen geleisteten Zahlungen und Rückflüsse sowie über übernommene Garantien für Großprojekte mit erheblichen ökologischen Auswirkungen hat der Bundesminister für Finanzen dem Hauptausschuss vierteljährlich schriftlich zu berichten. Über die Tätigkeit des Beirates gemäß § 5 Abs. 2 hat der Bundesminister für Finanzen dem Hauptausschuss jährlich einen Bericht vorzulegen, der nach Kenntnisnahme vom Bundesministerium für Finanzen veröffentlicht wird.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40043622","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -96,11 +97,11 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 § 9. (Verfassungsbestimmung) Das Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200/1964, in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 267/1980 tritt am 31. Mai 1981 außer Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40009658","since":"2000-07-28","amended_by":"BGBl. I Nr. 63/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40067420","since":"2005-08-12","amended_by":"BGBl. I Nr. 95/2005"} -->
 
 § 10. (Verfassungsbestimmung) (1) Diese Bundesgesetz tritt am 1. Juni 1981 in Kraft.
 (2) Die zu seiner Durchführung zu erlassenden Verordnungen können schon an dem auf die Kundmachung folgenden Tag erlassen werden, sie treten jedoch frühestens gleichfalls am 1. Juni 1981 in Kraft.
-(3) Das Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, in der Fassung BGBl. I Nr. 63/2000 tritt mit Ablauf des 31. Dezember 2005 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
+(3) Das Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215 in der Fassung BGBl. I Nr. 95/2005 tritt mit Ablauf des 31. Dezember 2010 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12073213","since":"1981-06-01"} -->
