@@ -13,15 +13,17 @@ language_status: "official"
 # Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038167","since":"2003-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40067422","since":"2005-08-13","amended_by":"BGBl. II Nr. 254/2005"} -->
 
-Allgemeine Bestimmungen
-Anwendungsbereich
+**Allgemeine Bestimmungen**
+**Anwendungsbereich**
 § 1. (1) Diese Verordnung hat die Festsetzung
 - 1. von Preisen für die Abnahme elektrischer Energie aus als Ökostromanlagen anerkannten Kleinwasserkraftwerksanlagen (§ 5 Abs. 1 Z 19 Ökostromgesetz);
 - 2. von Preisen für die Abnahme elektrischer Energie aus sonstigen Ökostromanlagen (§ 5 Abs. 1 Z 12 Ökostromgesetz), denen nach dem 31. Dezember 2002 die für die Errichtung notwendigen Genehmigungen erteilt worden sind,
 zum Gegenstand.
-(2) Diese Verordnung gilt hinsichtlich Neuanlagen nur für jene, für die bis 31. Dezember 2004 alle für die Errichtung notwendigen Genehmigungen vorliegen und die bis 30. Juni 2006 in Betrieb gehen.
+(2) Diese Verordnung gilt hinsichtlich Neuanlagen gemäß den §§ 4 bis 10 nur für jene, für die bis 31. Dezember 2004 alle für die Errichtung notwendigen Genehmigungen in erster Instanz vorliegen, und die,
+- 1. wenn sie auf Basis von Photovoltaik (§ 4), Windkraft (§ 5), Geothermie (§ 6) oder Klärgas (§ 10) betrieben werden, bis 30. Juni 2006 in Betrieb gehen,
+- 2. wenn sie auf Basis von fester Biomasse und Abfällen mit hohem biogenen Anteil (§ 7), von flüssiger Biomasse (§ 8) oder Biogas (§ 9) betrieben werden, bis 31. Dezember 2007 in Betrieb gehen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40038168","since":"2003-01-01"} -->
@@ -30,7 +32,7 @@ zum Gegenstand.
 § 2. Die in dieser Verordnung enthaltenen Preise (Tarife) für Neuanlagen (§ 5 Abs. 1 Z 13 Ökostromgesetz), gelten für die Abnahme elektrischer Energie durch Ökobilanzgruppenverantwortliche für einen Zeitraum von 13 Jahren ab Inbetriebnahme der Anlage.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40038169","since":"2003-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40067424","since":"2005-08-13","amended_by":"BGBl. II Nr. 254/2005"} -->
 
 Festsetzung der Preise für Ökostrom aus Kleinwasserkraftwerksanlagen
 § 3. (1) Die Preise für die Abnahme elektrischer Energie aus Kleinwasserkraftwerksanlagen, denen vor dem 1. Jänner 2003 die für die Errichtung erforderlichen Genehmigungen erteilt worden sind, werden wie folgt festgesetzt, sofern sich aus Abs. 2 und 3 nichts anderes ergibt:
@@ -50,7 +52,7 @@ Strommengen 3,28 Cent/kWh;
 übersteigenden Strommengen, die in das
 öffentliche Netz eingespeist werden 3,15 Cent/kWh.
 Die in diesem Absatz bestimmten Preise decken auch jene Mehrkosten ab, die den Betreibern von Kleinwasserkraftwerksanlagen durch die Marktöffnung entstehen.
-(2) Alle Preise für die Abnahme elektrischer Energie aus Kleinwasserkraftwerksanlagen, die zwischen dem 1. Jänner 2003 und dem 31. Dezember 2005 in einem Ausmaß revitalisiert werden, dass eine Erhöhung des Regelarbeitsvermögens von mehr als 15% nach Durchführung der Revitalisierung, bezogen auf ein Regeljahr, erreicht wird, werden für einen Zeitraum von 13 Jahren ab Inbetriebnahme der revitalisierten Anlage folgende Beträge festgesetzt:
+(2) Alle Preise für die Abnahme elektrischer Energie aus Kleinwasserkraftwerksanlagen, die zwischen dem 1. Jänner 2003 und dem 31. Dezember 2007 in einem Ausmaß revitalisiert werden, dass eine Erhöhung des Regelarbeitsvermögens von mehr als 15% nach Durchführung der Revitalisierung, bezogen auf ein Regeljahr, erreicht wird, werden für einen Zeitraum von 13 Jahren ab Inbetriebnahme der revitalisierten Anlage folgende Beträge festgesetzt:
 1. Für die ersten 1 000 000 kWh
 der in das öffentliche Netz eingespeisten
 Strommengen 5,96 Cent/kWh;
@@ -66,7 +68,7 @@ Strommengen 3,44 Cent/kWh;
 5. für die das Ausmaß von 25 000 000 kWh
 übersteigenden Strommengen, die in das
 öffentliche Netz eingespeist werden 3,31 Cent/kWh.
-(3) Als Preise für die Abnahme elektrischer Energie aus Kleinwasserkraftwerksanlagen, die zwischen dem 1. Jänner 2003 und dem 31. Dezember 2005 neu errichtet werden oder in einem Ausmaß revitalisiert wurden, dass eine Erhöhung des Regelarbeitsvermögens von mehr als 50% nach Durchführung der Revitalisierung, ermittelt über ein Jahr, erreicht wird, werden für einen Zeitraum von 15 Jahren ab Inbetriebnahme oder Wiederinbetriebnahme nach Revitalisierung folgende Beträge festgesetzt:
+(3) Als Preise für die Abnahme elektrischer Energie aus Kleinwasserkraftwerksanlagen, die zwischen dem 1. Jänner 2003 und dem 31. Dezember 2007 neu errichtet werden oder in einem Ausmaß revitalisiert wurden, dass eine Erhöhung des Regelarbeitsvermögens von mehr als 50% nach Durchführung der Revitalisierung, ermittelt über ein Jahr, erreicht wird, werden für einen Zeitraum von 15 Jahren ab Inbetriebnahme oder Wiederinbetriebnahme nach Revitalisierung folgende Beträge festgesetzt:
 1. Für die ersten 1 000 000 kWh
 der in das öffentliche Netz eingespeisten
 Strommengen 6,25 Cent/kWh;
@@ -165,8 +167,8 @@ festgesetzt.
 (2) Die Preise für die Abnahme elektrischer Energie aus Hybrid- und Mischfeuerungsanlagen (Neuanlagen), die Deponie- und Klärgas als Energieträger verwenden, werden nach der eingesetzten Gasmenge anteilig entsprechend Abs. 1, bezogen auf die Brennstoffwärmeleistung, festgesetzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40038178","since":"2003-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40067427","since":"2005-08-13","amended_by":"BGBl. II Nr. 254/2005"} -->
 
-In-Kraft-Treten und Außer-Kraft-Treten
+**In-Kraft-Treten und Außer-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2003 in Kraft.
-(2) § 3 Abs. 1 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
+(2) § 3 Abs. 1 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
