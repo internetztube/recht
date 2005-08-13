@@ -35,36 +35,40 @@ language_status: "official"
   - c) Fahrzeuge, die ausschließlich in Hafengebieten eingesetzt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40007884","since":"2000-05-31"} -->
+<!-- {"label":"§ 2","id":"NOR40067412","since":"2005-08-13","amended_by":"BGBl. II Nr. 252/2005"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gelten als
-- 1. "SOLAS-Übereinkommen": Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See und Protokoll von 1978 zu dem Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See samt Anlage, BGBl. Nr. 435/1988 in der jeweils geltenden Fassung;
-- 2. "Freibord-Übereinkommen": Internationales Freibord-Übereinkommen von 1966, BGBl. Nr. 381/1972 in der jeweils geltenden Fassung;
-- 3. "Code für die Stabilität des unbeschädigten Schiffes": der einen integrierenden Bestandteil des SOLAS-Übereinkommens bildende Code für die Stabilität unbeschädigter Schiffe;
-- 4. "Code für Hochgeschwindigkeitsfahrzeuge": der einen integrierenden Bestandteil des SOLAS-Übereinkommens bildende Internationale Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen;
-- 5. "Code für die Sicherheit von Fahrzeugen mit dynamischem Auftrieb": der einen integrierenden Bestandteil des SOLAS-Übereinkommens bildende Code für die Sicherheit von Fahrzeugen mit dynamischem Auftrieb.
-- 6. "GMDSS": Weltweites Seenot- und Sicherheitsfunksystem gemäß Kapitel IV des SOLAS-Übereinkommens;
-- 7. "Fahrgastschiff": Fahrzeug, das mehr als zwölf Fahrgäste befördert;
-- 8. "Fahrgast-Hochgeschwindigkeitsfahrzeug": Fahrzeug gemäß Kapitel X Regel 1 des SOLAS-Übereinkommens, das mehr als zwölf Fahrgäste befördert; nicht als Hochgeschwindigkeitsfahrzeuge gelten auf Inlandfahrten in Seegebieten eingesetzte Fahrgastschiffe der Klasse B, C oder D, wenn ihre Verdrängung entsprechend der Konstruktionswasserlinie weniger als 500 m3 und ihre Höchstgeschwindigkeit weniger als 20 Knoten beträgt;
-- 9. "neues Fahrzeug": Fahrzeug, dessen Kiel nach dem 1. Juli 1998 gelegt wurde oder das sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befand; der Ausdruck "entsprechender Bauzustand" bezeichnet den Zustand, der den Baubeginn eines bestimmten Fahrzeuges erkennen lässt und in dem die Montage des Fahrzeuges unter Verwendung von mindestens 50 Tonnen oder von 1 vH des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist;
-- 10. "vorhandenes Fahrzeug": Fahrzeug, das kein neues Fahrzeug ist;
-- 11. "Fahrgast": Jede Person mit Ausnahme
+- 1. “SOLAS-Übereinkommen”: Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See und Protokoll von 1978 zu dem Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See samt Anlage, BGBl. Nr. 435/1988 in der jeweils geltenden Fassung;
+- 2. “Freibord-Übereinkommen”: Internationales Freibord-Übereinkommen von 1966, BGBl. Nr. 381/1972 in der jeweils geltenden Fassung;
+- 3. “Code für die Stabilität des unbeschädigten Schiffes”: der einen integrierenden Bestandteil des SOLAS-Übereinkommens bildende Code für die Stabilität unbeschädigter Schiffe;
+- 4. “Code für Hochgeschwindigkeitsfahrzeuge”: der einen integrierenden Bestandteil des SOLAS-Übereinkommens bildende Internationale Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen;
+- 5. “Code für die Sicherheit von Fahrzeugen mit dynamischem Auftrieb”: der einen integrierenden Bestandteil des SOLAS-Übereinkommens bildende Code für die Sicherheit von Fahrzeugen mit dynamischem Auftrieb.
+- 5a. „Fahrgastschiff-Richtlinie“: Richtlinie 98/18/EG über Sicherheitsvorschriften und -normen für Fahrgastschiffe, ABl. Nr. L 144 vom 15.5.1998, S. 1, in der Fassung der Richtlinien 2002/25/EG, ABl. Nr. L 98 vom 15.4.2002, S. 1, 2003/24/EG, ABl. Nr. L 123 vom 17.5.2003, S. 18, und 2003/75/EG, ABl. Nr. L 190 vom 30.7.2003, S. 6.
+- 6. “GMDSS”: Weltweites Seenot- und Sicherheitsfunksystem gemäß Kapitel IV des SOLAS-Übereinkommens;
+- 7. “Fahrgastschiff”: Fahrzeug, das mehr als zwölf Fahrgäste befördert;
+- 8. “Fahrgast-Hochgeschwindigkeitsfahrzeug”: Fahrzeug gemäß Kapitel X Regel 1 des SOLAS-Übereinkommens, das mehr als zwölf Fahrgäste befördert; nicht als Hochgeschwindigkeitsfahrzeuge gelten auf Inlandfahrten in Seegebieten eingesetzte Fahrgastschiffe der Klasse B, C oder D, wenn ihre Verdrängung entsprechend der Konstruktionswasserlinie weniger als 500 m3 und ihre Höchstgeschwindigkeit weniger als 20 Knoten beträgt;
+- 8a. „Ro-Ro-Fahrgastschiff“: Fahrgastschiff, das über Ro-Ro-Laderäume oder Sonderräume gemäß Regel II-2/3 des SOLAS-Übereinkommens verfügt;
+- 9. “neues Fahrzeug”: Fahrzeug, dessen Kiel nach dem 1. Juli 1998 gelegt wurde oder das sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befand; der Ausdruck “entsprechender Bauzustand” bezeichnet den Zustand, der den Baubeginn eines bestimmten Fahrzeuges erkennen lässt und in dem die Montage des Fahrzeuges unter Verwendung von mindestens 50 Tonnen oder von 1 vH des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist;
+- 10. “vorhandenes Fahrzeug”: Fahrzeug, das kein neues Fahrzeug ist;
+- 11. “Fahrgast”: Jede Person mit Ausnahme
   - a) des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord eines Fahrzeuges für dessen Belange angestellt oder beschäftigt sind, und
   - b) von Kindern unter einem Jahr;
-- 12. "Länge des Fahrzeuges": Sofern nicht ausdrücklich etwas anderes bestimmt ist, 96 vH der Gesamtlänge, gemessen in einer Wasserlinie in Höhe von 85 vH der geringsten Seitenhöhe über der Oberkante des Kiels, oder, wenn der folgende Wert größer ist, die Länge von der Vorkante des Vorstevens bis zur Drehachse des Ruderschafts in dieser Wasserlinie; bei Fahrzeugen mit Kielfall verläuft die Wasserlinie, in der diese Länge gemessen wird, parallel zu der Konstruktionswasserlinie;
-- 13. "Bughöhe": Höhe, die gemäß Regel 39 des Freibord-Übereinkommens als der senkrechte Abstand am vorderen Lot zwischen der dem erteilten Sommerfreibord und dem Konstruktionstrimm entsprechenden Wasserlinie und der Oberkante des freiliegenden Decks an der Schiffsseite definiert ist;
-- 14. "Fahrzeug mit Volldeck": Fahrzeug, das mit einem durchlaufenden, dem Wetter und der See ausgesetzten Deck ausgestattet ist, das für alle Öffnungen in seinem freiliegenden Teil feste Verschlussvorrichtungen aufweist und unterhalb dessen alle Öffnungen in den Schiffsseiten mit festen, mindestens wetterdichten Verschlussvorrichtungen versehen sind. Bei dem durchlaufenden Deck kann es sich um ein wasserdichtes Deck handeln oder um eine gleichwertige Konstruktion, die aus einem nicht wasserdichten Deck besteht, das mit einer wetterdichten Konstruktion angemessener Stärke zur Gewährleistung der Wetterdichtigkeit vollständig überdeckt und mit wetterdichten Verschlussvorrichtungen versehen ist;
-- 15. "Auslandfahrt": Fahrt auf See von einem Hafen eines Mitgliedstaates der Europäischen Union zu einem Hafen außerhalb dieses Staates oder umgekehrt;
-- 16. "Inlandfahrt": Fahrt in Seegebieten von einem Hafen eines Mitgliedstaates der Europäischen Union zu demselben oder einem anderen Hafen innerhalb desselben Mitgliedstaates;
-- 17. "Seegebiet": Gebiet, das gemäß § 3 festgelegt ist. Für die Anwendung der Funkverkehrsvorschriften gelten jedoch die Begriffsbestimmungen für Seegebiete des Kapitels IV Regel 2 des SOLAS-Übereinkommens;
-- 18. "Hafengebiet": Von einem Mitgliedstaat der Europäischen Union festgelegtes Gebiet, das kein Seegebiet ist und das sich bis zu den äußeren festen Hafenanlagen erstreckt, die Teil des Hafens sind, oder bis zu den Grenzen, die durch die natürlichen landschaftlichen Gegebenheiten gebildet werden, durch die ein Mündungsgebiet oder ein ähnlich geschützter Bereich abgeschirmt wird;
-- 19. "Zufluchtsort": Natürlich oder künstlich geschütztes Gebiet, in dem ein Fahrzeug Schutz suchen kann, wenn seine Sicherheit gefährdet ist;
-- 20. "Verwaltung des Flaggenstaates": Zuständige Behörden eines Mitgliedstaates der Europäischen Union, dessen Flagge das Fahrzeug zu führen berechtigt ist;
-- 21. "Aufnahmestaat": Mitgliedstaat der Europäischen Union, zu oder von dessen Hafen (Häfen) ein Fahrzeug, das die Flagge eines anderen als dieses Mitgliedstaates führt, eine Inlandfahrt durchführt;
-- 22. "anerkannte Organisation": Organisation, die gemäß Art. 4 der Richtlinie 94/57/EG des Rates vom 22. November 1994 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (CELEX-Nr. 394L0057, ABl. Nr. L 319 vom 12. 12. 1994, S 28 ff.) anerkannt ist;
-- 23. "eine Seemeile": 1 852 Meter;
-- 24. "signifikante Wellenhöhe": Durchschnittliche Höhe des obersten Drittels der während eines bestimmten Zeitraums beobachteten Wellenhöhen.
+- 11a. „Personen mit eingeschränkter Mobilität“: Personen, die bei der Benützung öffentlicher Verkehrsmittel besondere Schwierigkeiten haben, wie zB ältere Menschen, kleine Menschen, Behinderte, Personen mit Behinderungen der Sinnesorgane, Rollstuhlfahrer, Schwangere oder Personen in Begleitung kleiner Kinder;
+- 12. “Länge des Fahrzeuges”: Sofern nicht ausdrücklich etwas anderes bestimmt ist, 96 vH der Gesamtlänge, gemessen in einer Wasserlinie in Höhe von 85 vH der geringsten Seitenhöhe über der Oberkante des Kiels, oder, wenn der folgende Wert größer ist, die Länge von der Vorkante des Vorstevens bis zur Drehachse des Ruderschafts in dieser Wasserlinie; bei Fahrzeugen mit Kielfall verläuft die Wasserlinie, in der diese Länge gemessen wird, parallel zu der Konstruktionswasserlinie;
+- 13. “Bughöhe”: Höhe, die gemäß Regel 39 des Freibord-Übereinkommens als der senkrechte Abstand am vorderen Lot zwischen der dem erteilten Sommerfreibord und dem Konstruktionstrimm entsprechenden Wasserlinie und der Oberkante des freiliegenden Decks an der Schiffsseite definiert ist;
+- 14. “Fahrzeug mit Volldeck”: Fahrzeug, das mit einem durchlaufenden, dem Wetter und der See ausgesetzten Deck ausgestattet ist, das für alle Öffnungen in seinem freiliegenden Teil feste Verschlussvorrichtungen aufweist und unterhalb dessen alle Öffnungen in den Schiffsseiten mit festen, mindestens wetterdichten Verschlussvorrichtungen versehen sind. Bei dem durchlaufenden Deck kann es sich um ein wasserdichtes Deck handeln oder um eine gleichwertige Konstruktion, die aus einem nicht wasserdichten Deck besteht, das mit einer wetterdichten Konstruktion angemessener Stärke zur Gewährleistung der Wetterdichtigkeit vollständig überdeckt und mit wetterdichten Verschlussvorrichtungen versehen ist;
+- 15. “Auslandfahrt”: Fahrt auf See von einem Hafen eines Mitgliedstaates der Europäischen Union zu einem Hafen außerhalb dieses Staates oder umgekehrt;
+- 15a. „Linienverkehr“: Abfolge von Fahrten, durch die dieselben zwei oder mehr Häfen miteinander verbunden werden, und zwar entweder nach einem veröffentlichten Fahrplan oder so regelmäßig oder häufig, dass eine systematische Abfolge erkennbar ist;
+- 16. “Inlandfahrt”: Fahrt in Seegebieten von einem Hafen eines Mitgliedstaates der Europäischen Union zu demselben oder einem anderen Hafen innerhalb desselben Mitgliedstaates;
+- 17. “Seegebiet”: Gebiet, das gemäß § 3 festgelegt ist. Für die Anwendung der Funkverkehrsvorschriften gelten jedoch die Begriffsbestimmungen für Seegebiete des Kapitels IV Regel 2 des SOLAS-Übereinkommens;
+- 18. “Hafengebiet”: Von einem Mitgliedstaat der Europäischen Union festgelegtes Gebiet, das kein Seegebiet ist und das sich bis zu den äußeren festen Hafenanlagen erstreckt, die Teil des Hafens sind, oder bis zu den Grenzen, die durch die natürlichen landschaftlichen Gegebenheiten gebildet werden, durch die ein Mündungsgebiet oder ein ähnlich geschützter Bereich abgeschirmt wird;
+- 19. “Zufluchtsort”: Natürlich oder künstlich geschütztes Gebiet, in dem ein Fahrzeug Schutz suchen kann, wenn seine Sicherheit gefährdet ist;
+- 20. “Verwaltung des Flaggenstaates”: Zuständige Behörden eines Mitgliedstaates der Europäischen Union, dessen Flagge das Fahrzeug zu führen berechtigt ist;
+- 21. “Aufnahmestaat”: Mitgliedstaat der Europäischen Union, zu oder von dessen Hafen (Häfen) ein Fahrzeug, das die Flagge eines anderen als dieses Mitgliedstaates führt, eine Inlandfahrt durchführt;
+- 22. „anerkannte Organisation“: Organisation, die gemäß der Klassen-Richtlinie (§ 1 Z 1 Klassen-Verordnung, BGBl. II Nr. 34/2004 in der jeweils geltenden Fassung) anerkannt ist;
+- 23. “eine Seemeile”: 1 852 Meter;
+- 24. “signifikante Wellenhöhe”: Durchschnittliche Höhe des obersten Drittels der während eines bestimmten Zeitraums beobachteten Wellenhöhen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40007885","since":"2000-05-31"} -->
@@ -82,19 +86,19 @@ Fahrgastschiffe, die nur in der Inlandfahrt eingesetzt werden, in der sie sich z
 (2) Für Fahrgast-Hochgeschwindigkeitsfahrzeuge gelten die in Kapitel 1 Abschnitte 1.4.10 und 1.4.11 des Codes für Hochgeschwindigkeitsfahrzeuge festgelegten Kategorien.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40045204","since":"2003-10-01","amended_by":"BGBl. II Nr. 458/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40067413","since":"2005-08-13","amended_by":"BGBl. II Nr. 252/2005"} -->
 
-Grundsätzliche Sicherheitsanforderungen
-§ 4. (1) Neue und vorhandene Fahrgastschiffe und Fahrgast-Hochgeschwindigkeitsfahrzeuge, die in der Inlandfahrt eingesetzt sind, müssen den Vorschriften dieser Verordnung sowie den Vorschriften des Anhangs I der Richtlinie 98/18/EG des Rates vom 17. März 1998 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (CELEX-Nr.: 31998L0018, ABl. Nr. L 144 vom 15. Mai 1998, S 1 ff, in der Fassung der Richtlinie 2003/75/EG der Kommission vom 29. Juli 2003 zur Änderung des Anhanges I der Richtlinie 98/18/EG des Rates über Sicherheitsvorschriften und - normen für Fahrgastschiffe (CELEX-Nr.: 32003L0075, ABl. Nr. L 190, S 6 ff.); im Folgenden: "Anhang I der Fahrgastschiff-Richtlinie") entsprechen.
+**Grundsätzliche Sicherheitsanforderungen**
+§ 4. (1) Neue und vorhandene Fahrgastschiffe und Fahrgast-Hochgeschwindigkeitsfahrzeuge, die in der Inlandfahrt eingesetzt sind, müssen den Vorschriften dieser Verordnung sowie den Vorschriften des Anhanges I der Fahrgastschiff-Richtlinie entsprechen.
 (2) Alle an Bord eines Fahrzeuges befindlichen Schiffsausrüstungen gemäß Schiffsausrüstungsverordnung, BGBl. II Nr. 139/1999 in der jeweils geltenden Fassung, gelten als mit dieser Verordnung konform.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40007887","since":"2000-05-31"} -->
+<!-- {"label":"§ 5","id":"NOR40067414","since":"2005-08-13","amended_by":"BGBl. II Nr. 252/2005"} -->
 
-Spezielle Sicherheitsanforderungen
+**Spezielle Sicherheitsanforderungen**
 § 5. (1) Für neue und vorhandene Fahrgastschiffe der Klassen A, B,
 C und D gilt Folgendes:
-- 1. Der Bau und die Instandhaltung des Schiffskörpers, der Haupt- und Hilfsmaschinen sowie der elektrischen und automatischen Anlagen müssen dem Standard entsprechen, den die Klassifikationsregeln einer von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 94/57/EG des Rates vom 22. November 1994 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (CELEX-Nr. 394L0057, ABl. Nr. L 319 vom 12. 12. 1994, S 20 ff.) anerkannten Organisation oder die von der zuständigen Behörde eines Mitgliedstaates der Europäischen Union gemäß Art. 14 Abs. 2 der vorgenannten Richtlinie angewandten gleichwertigen Regeln vorschreiben.
+- 1. Der Bau und die Instandhaltung des Schiffskörpers, der Haupt- und Hilfsmaschinen sowie der elektrischen und automatischen Anlagen müssen dem Standard entsprechen, den die Klassifikationsregeln einer von einem Mitgliedstaat der Europäischen Union anerkannten Organisation oder die von der zuständigen Behörde eines Mitgliedstaates der Europäischen Union gemäß Klassen-Richtlinie angewandten gleichwertigen Regeln vorschreiben.
 - 2. Es gelten die Bestimmungen der Kapitel IV, V und VI des SOLAS-Übereinkommens.
 - 3. Für die Navigationsausrüstung an Bord gilt Kapitel V Regel 12 des SOLAS-Übereinkommens. An Bord befindliche Navigationsausrüstungen, die in Anhang A.1 der Schiffsausrüstungsverordnung aufgeführt sind und deren Vorschriften erfüllen, werden als konform mit der Typzulassungsvorschrift nach Kapitel V Regel 12 lit. r des SOLAS-Übereinkommens betrachtet.
 (2) Für neue Fahrgastschiffe gilt Folgendes:
@@ -118,12 +122,7 @@ C und D gilt Folgendes:
   - c) Zeitraum vom 1. Jänner 1963 bis zum 31. Dezember 1974: bis 1. Juli 2008;
   - d) Zeitraum vom 1. Jänner 1975 bis zum 31. Dezember 1984: bis 1. Juli 2009;
   - e) Zeitraum vom 1. Jänner 1985 bis zum 1. Juli 1998: bis 1. Juli 2010.
-- 7. Ausnahmsweise können vorhandene Fahrgastschiffe der Klassen A und B, die vor dem 1. Jänner 1996 ausschließlich für Inlandfahrten zwischen Häfen in Griechenland in Betrieb waren,
-davon befreit werden, die Anforderungen der Regeln II-1/B/8-1
-und II-1/B/8-2 des SOLAS-Übereinkommens oder des Anhanges I und der Regel II-2/B/16 des Anhanges I der Fahrgastschiff Richtlinie zu erfüllen, sofern sie folgenden Anforderungen genügen:
-  - a) Am 1. Oktober 2000 überschreitet ihr Baualter, gerechnet von dem Zeitpunkt an, zu dem die Kiellegung erfolgte oder ein entsprechender Bauzustand gemäß § 2 Z 7 gegeben war, 27 Jahre;
-  - b) ihr Betrieb bleibt auf Inlandfahrten zwischen Häfen in Griechenland beschränkt;
-  - c) ihr Betrieb auf Inlandfahrten wird spätestens mit Erreichen eines Baualters von 35 Jahren eingestellt.
+- 7. (Anm.: aufgehoben durch BGBl. II Nr. 252/2005)
 (4) Für Fahrgast-Hochgeschwindigkeitsfahrzeuge gilt Folgendes:
 - 1. Fahrgast-Hochgeschwindigkeitsfahrzeuge, die ab dem 1. Jänner 1996 gebaut oder Reparaturen, Umbauten oder Änderungen größerer Art unterzogen wurden oder werden, müssen den Anforderungen des Kapitels X Regel 3 des SOLAS-Übereinkommens entsprechen, es sei denn,
   - a) spätestens zum Zeitpunkt des Inkrafttretens dieser Verordnung erfolgte ihre Kiellegung oder befanden sie sich in einem entsprechenden Bauzustand;
@@ -132,6 +131,13 @@ und II-1/B/8-2 des SOLAS-Übereinkommens oder des Anhanges I und der Regel II-2/
 - 2. Fahrgast-Hochgeschwindigkeitsfahrzeuge, die vor dem 1. Jänner 1996 gebaut wurden und den Anforderungen des Codes für Hochgeschwindigkeitsfahrzeuge entsprechen, können gemäß diesem Code weiterbetrieben werden.
 Fahrgast-Hochgeschwindigkeitsfahrzeuge, die vor dem 1. Jänner 1996 gebaut wurden und den Anforderungen des Codes für Hochgeschwindigkeitsfahrzeuge nicht entsprechen, dürfen nicht auf Inlandfahrten eingesetzt werden, es sei denn, sie wurden bereits zum Zeitpunkt des Inkrafttretens dieser Verordnung in einem Mitgliedstaat der Europäischen Union auf Inlandfahrten eingesetzt. Solche Fahrzeuge müssen den Anforderungen des Codes für die Sicherheit von Fahrzeugen mit dynamischem Auftrieb entsprechen.
 - 3. Der Bau und die Instandhaltung von Fahrgast-Hochgeschwindigkeitsfahrzeugen und ihrer Ausrüstung müssen den Vorschriften gemäß Abs. 1 Z 1 entsprechen.
+(5) Für Ro-Ro-Fahrgastschiffe gilt Folgendes:
+- 1. Ro-Ro-Fahrgastschiffe der Klassen A, B und C, deren Kiel am
+oder nach dem 1. Oktober 2004 gelegt wurde oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand (§ 2 Z 9) befunden haben, müssen den besonderen Stabilitätsanforderungen gemäß Ro-Ro-Fahrgastschiffverordnung, BGBl. II Nr. 251/2005 in der jeweils geltenden Fassung, entsprechen.
+- 2. Ro-Ro-Fahrgastschiffe der Klassen A und B, deren Kiel vor dem 1. Oktober 2004 gelegt wurde oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand (§ 2 Z 9) befunden haben, müssen bis 1. Oktober 2010 den besonderen Stabilitätsanforderungen gemäß Ro-Ro-Fahrgastschiffverordnung entsprechen, es sei denn, sie werden zu diesem Zeitpunkt oder einem späteren Zeitpunkt, an dem sie das Alter von 30 Jahren, gerechnet ab Lieferung, erreichen, spätestens jedoch am 1. Oktober 2015, außer Dienst gestellt.
+(6) Für Fahrgastschiffe gelten hinsichtlich Personen mit eingeschränkter Mobilität folgende Sicherheitsanforderungen:
+- 1. Auf Fahrgastschiffen der Klassen A, B, C und D sowie Fahrgast-Hochgeschwindigkeitsfahrzeugen, deren Kiel am oder nach dem 1. Oktober 2004 gelegt wurde oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand (§ 2 Z 9) befanden, ist durch geeignete, auf Grundlage der Leitlinien des Anhanges III der Fahrgastschiff-Richtlinie vorgeschriebene Maßnahmen sicherzustellen, dass Personen mit eingeschränkter Mobilität sicheren Zugang haben, soweit diese Maßnahmen durchführbar sind.
+- 2. Beim Umbau von Fahrgastschiffen der Klassen A, B, C und D sowie Fahrgast-Hochgeschwindigkeitsfahrzeugen, deren Kiel vor dem 1. Oktober 2004 gelegt wurde oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand (§ 2 Z 9) befanden, sind die Leitlinien des Anhanges III der Fahrgastschiff-Richtlinie anzuwenden, soweit dies wirtschaftlich vertretbar und durchführbar ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40007888","since":"2000-05-31"} -->
