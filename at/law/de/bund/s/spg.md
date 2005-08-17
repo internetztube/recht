@@ -1206,7 +1206,7 @@ Sicherheitsbericht
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40060708","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 94","id":"NOR40068107","since":"2005-08-17","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 **10. Teil**
 **Schlußbestimmungen**
@@ -1228,6 +1228,7 @@ Sicherheitsbericht
 (15) Die §§ 5 Abs. 5, 10a und 10b, 22 Abs. 1 Z 5, 39 Abs. 4, 51, 53 Abs. 1 bis 3 sowie Abs. 3b und 4, 54a, 54b, 56 Abs. 1, 3 und 4, 57 Abs. 1 und Abs. 3, 58 Abs. 1 Z 6, 59, 62, 62a, 63 Abs. 2, 64 Abs. 1, 65 Abs. 1 und 6, 65a, 67 Abs. 1 und 1a, 70 Abs. 4, 71 Abs. 1, 3 bis 5, 73 Abs. 1 Z 5 und 6, 73 Abs. 4, 75, 79 Abs. 1, 80, 80a, 90 und 96 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Oktober 2002 in Kraft. Die §§ 4 Abs. 3, 14 Abs. 5, 14a, 22 Abs. 1a, 42 Abs. 2 und 3, 42a, 53 Abs. 5 und 96 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Februar 2003 in Kraft. § 62 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2000 sowie die §§ 63 Abs. 3, 71 Abs. 2, 76 Abs. 5 und 88 Abs. 5 treten mit 1. Oktober 2002 außer Kraft.
 (16) Die §§ 16 Abs. 2 Z 1, 35 Abs. 1 Z 7 und 8, 36a, 38a Abs. 4, 53 Abs. 1 Z 2a, 54 Abs. 4b und 6, 56 Abs. 1 Z 3 und Abs. 2, 57 Abs. 3, 59 Abs. 2, 62, 62a Abs. 1, 3 und 7, 80b, 83a, 84 Abs. 1 Z 3 und 4 und 94a in der Fassung BGBl. I Nr. 151/2004 treten mit 1. Jänner 2005 in Kraft. Die §§ 5 Abs. 2, 5a Abs. 3, 7 Abs. 2 und 4a, 8 Abs. 1 und 2, 9 Abs. 1 und 4, 10, 11, 13, 14 Abs. 4, 96 Abs. 6 sowie 97 Abs. 3 in der Fassung des BGBl. I Nr. 151/2004 sowie das Inhaltsverzeichnis treten mit 1. Juli 2005 in Kraft. Die §§ 10a und 10b treten mit Ablauf des 30. Juni 2005 außer Kraft.
 (17) § 83a in der Fassung des Artikels 2 des Bundesgesetzes BGBl. I Nr. 151/2004 tritt mit 1. Juli 2005 in Kraft.
+(18) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 tritt am 1. Jänner 2006 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
