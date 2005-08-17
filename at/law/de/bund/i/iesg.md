@@ -353,7 +353,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40065247","since":"2005-06-10","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 17a","id":"NOR40067804","since":"2005-08-17","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -395,6 +395,12 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (37) § 1 Abs. 1 Z 6 und § 13a Abs. 3 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. Jänner 2005 in Kraft und sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden, sofern sie nicht schon früher eingeleitet hätten werden können. Sonst sind § 1 Abs. 1 Z 6 und § 13a Abs. 3 Z 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 77/2004 weiter anzuwenden.
 (38) Die §§ 1 Abs. 3 Z 6 und 7 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
 (39) § 1b und § 13d in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2005 treten mit 1. Juli 2005 in Kraft und sind auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 anzuwenden, die nach dem 30. Juni 2005 gefasst wurden. Die Geltendmachung der ausstehenden Übertragungsbeträge gemäß § 13d Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 36/2005 gegenüber dem Insolvenz-Ausfallgeld-Fonds endet in den im § 13a Abs. 2 und 3 angeführten Insolvenzfällen mit Ablauf des 31. Dezember 2005.
+(40) Der Entfall des § 1 Abs. 6 Z 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 102/2005 tritt rückwirkend mit 1. Mai 1995 in Kraft und ist auf Anträge auf Insolvenz-Ausfallgeld anzuwenden, die mit Ablauf des 30. September 2005 noch nicht rechtskräftig entschieden sind.
+(41) § 1 Abs. 1 Z 4 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 treten mit 1. August 2005 in Kraft.
+(42) § 1 Abs. 1, 5 und 6, § 5 Abs. 3, § 6 Abs. 1, § 9 Abs. 1 dritter Satz und § 13a Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 treten mit 1. Oktober 2005 in Kraft und sind auf inländische Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 und auf ausländische Entscheidungen nach § 1 Abs. 1 letzter Satz anzuwenden, die nach dem 30. September 2005 gefasst wurden.
+(43) Für Personen, die gemäß § 1 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 nicht mehr vom Anspruch auf Insolvenz-Ausfallgeld ausgeschlossen sind, haben deren Arbeitgeber den Zuschlag nach Maßgabe des § 12 Abs. 1 Z 4 ab dem Beginn der Beitragsperiode 2006 zu entrichten.
+(44) § 14a in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 tritt mit 1. Oktober 2005 in Kraft.
+(45) § 1 Abs. 3 Z 1a, § 9 Abs. 1 zweiter Satz und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 treten mit 1. Oktober 2005 in Kraft und sind auf Tatbestände anzuwenden, die nach dem 30. September 2005 verwirklicht wurden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
