@@ -1076,6 +1076,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR40068115","since":"2005-08-17","amended_by":"BGBl. I Nr. 100/2005"} -->
+
+§ 55. Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
 
