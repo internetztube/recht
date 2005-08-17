@@ -104,12 +104,13 @@ Ausländische Verurteilungen
 (3) Auf Verurteilungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den durch § 9 Abs. 2 Z 1 aufgehobenen bundesgesetzlichen Bestimmungen tilgbar sind, sind die dort genannten Bestimmungen weiterhin anzuwenden, falls im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits ein Tilgungsantrag gestellt war oder ein solcher Antrag binnen einem Jahr nach diesem Zeitpunkt gestellt wird und die Verurteilung nach diesem Bundesgesetz noch nicht getilgt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40017728","since":"2001-04-28","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40068124","since":"2005-08-17","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 Inkrafttreten und Aufhebung von Rechtsvorschriften
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1974 in Kraft.
 (1a) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. September 1999 in Kraft.
 (1b) § 6 Abs. 1 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2001 tritt mit 1. Juli 2001, § 6 Abs. 2 Z 2 und Abs. 6 in der Fassung dieses Bundesgesetzes tritt mit 1. Juli 2002 in Kraft.
+(1c) § 6 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 tritt mit 1. Jänner 2006 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1973 verlieren die folgenden bundesgesetzlichen Bestimmungen ihre Wirksamkeit:
 - 1. nach Maßgabe der Bestimmungen des § 8 das Tilgungsgesetz 1951, BGBl. Nr. 155, sowie alle Bestimmungen über die Tilgung von Verurteilungen durch Richterspruch in anderen Bundesgesetzen,
 - 2. der letzte Satz im § 45 Abs. 6 und § 48 des Jugendgerichtsgesetzes 1961, BGBl. Nr. 278.
