@@ -1687,7 +1687,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40066732","since":"2005-08-10","amended_by":"BGBl. I Nr. 81/2005"} -->
+<!-- {"label":"Art. 151","id":"NOR40068041","since":"2005-08-17","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1742,6 +1742,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (33) In der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.81/2005 treten in Kraft:
 - 1. Art.151 Abs.31 mit Ablauf des 30.Dezember 2004;
 - 2. Art.8 Abs.3 mit Ablauf des Monats der Kundmachung dieses Bundesverfassungsgesetzes.
+(33) Art.129a, Art.129b und Art.129c Abs.1, 3, 5 und 7 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2005 treten mit 1.Jänner 2006 Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
