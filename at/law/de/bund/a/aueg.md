@@ -13,14 +13,14 @@ language_status: "official"
 # Arbeitskräfteüberlassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40032725","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40068658","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Arbeitskräften, die zur Arbeitsleistung an Dritte überlassen werden.
 (2) Ausgenommen vom Geltungsbereich der Abschnitte II bis IV dieses Gesetzes ist
-- 1. die Überlassung von Arbeitskräften durch oder an den Bund, ein Land, eine Gemeinde oder einen Gemeindeverband;
+- 1. die Überlassung von Arbeitskräften durch den Bund, ein Land, eine Gemeinde oder einen Gemeindeverband;
 - 2. die Überlassung von land- und forstwirtschaftlichen Arbeitskräften;
 - 3. die Überlassung von Arbeitskräften durch Erzeuger, Verkäufer oder Vermieter von technischen Anlagen oder Maschinen, wenn
   - a) zur Inbetriebnahme, Wartung oder Reparatur von technischen Anlagen oder Maschinen oder
@@ -300,7 +300,7 @@ des Betriebes zulässig ist;
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40032729","since":"2002-07-24","amended_by":"BGBl. I Nr. 111/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40068661","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
 
 **Abschnitt V**
 **Schlussbestimmungen**
@@ -313,6 +313,8 @@ des Betriebes zulässig ist;
 (6) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (7) Die §§ 6, 13, 15, 17, 19, 20 und 21 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
 (8) Die §§ 1 Abs. 3, 13 Abs. 2 Z 2, 17 Abs. 1, 18 Abs. 1 sowie die §§ 24 bis 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002, treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Monatsersten in Kraft.
+(9) § 10 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 treten mit 1. August 2005 in Kraft.
+(10) § 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 tritt mit 1. September 2005 in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40032730","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
