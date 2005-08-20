@@ -2235,7 +2235,7 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40062369","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40068104","since":"2005-08-20","amended_by":"BGBl. I Nr. 103/2005"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2244,6 +2244,7 @@ ARTIKEL III.
 (1d) § 58 Abs. 1 lit. e und § 65 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. Jänner 2004 in Kraft. § 5 Abs. 2, § 58 Abs. 1 lit. a und Abs. 3, § 68 Abs. 5, § 70, § 71, § 85 Abs. 2, § 89 Abs. 2, § 95, § 97, § 181 Abs. 3, § 197 Abs. 1, 3 und 5 und § 227 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. Mai 2004 in Kraft. Die von den Präsidenten der Finanzlandesdirektionen gemäß § 85 Abs. 2 vorgenommenen Bestellungen von Organen der Finanzämter bleiben von der Änderung dieser Bestimmung unberührt.
 (1e) § 48b und § 146 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2004 treten mit 1. Mai 2004 in Kraft.
 (1f) § 65 Abs. 1 lit. a und § 194a in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 treten mit 1. Jänner 2005 in Kraft.
+(1g) § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2005 tritt mit 1. Jänner 2006 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (4) (Verfassungsbestimmung). Soweit die Regelung der Abs. 1 und 3 den § 429 Abs. 1 der Abgabenordnung vom 22. Mai 1931, Deutsches RGBl. I S. 161 (in Österreich eingeführt durch die Verordnung vom 14. April 1938, Deutsches RGBl. I S. 389), in der Fassung des Bundesgesetzes vom 17. Dezember 1956, BGBl. Nr. 248, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geändert wird, betrifft, gilt sie als Verfassungsbestimmung.
