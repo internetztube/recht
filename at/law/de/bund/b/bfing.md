@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043751","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40068126","since":"2005-08-20","amended_by":"BGBl. I Nr. 103/2005"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -42,6 +42,7 @@ language_status: "official"
 - 1. Kreditoperationen für Länder durchzuführen und abzuschließen und ihnen sodann aus diesen Mitteln Darlehen zu gewähren,
 - 2. Währungstauschverträge abzuschließen, um sodann Verträge mit Ländern einzugehen, um Verpflichtungen aus Kreditoperationen dieser Länder durch inhaltliche Überbindung der Forderungen und Verpflichtungen aus diesen Währungstauschverträgen nachträglich zu ändern.
 (5) Die ÖBFA kann auch im Namen und auf Rechnung sonstiger Rechtsträger, an denen der Bund mehrheitlich beteiligt ist, oder für deren Kreditoperationen der Bund auf Grund einer Ermächtigung im Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG die Haftung als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien übernehmen darf, die Durchführung von Kreditoperationen besorgen.
+(6) Die ÖBFA hat im Namen und auf Rechnung des Bundes die Finanzierung der Sonderdotation für die Forschungsmilliarde durchzuführen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051470","since":"1992-12-05"} -->
