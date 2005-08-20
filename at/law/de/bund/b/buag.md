@@ -583,6 +583,12 @@ Errichtung einer Mitarbeitervorsorgekasse
 (2) Für Arbeitnehmer in Betrieben (Unternehmungen), auf die vor dem Inkrafttreten dieses Bundesgesetzes das Bauarbeiter-Urlaubsgesetz 1957 keine Anwendung fand, zählen als Beschäftigungszeiten im Sinne des § 4 alle Beschäftigungszeiten, die sie in gleichartigen Betrieben (Unternehmungen) seit dem 26. Mai 1946 verbracht hatten. Die gleiche Regelung gilt auch für Arbeitnehmer in Betrieben (Unternehmungen), die auf Grund einer Verordnung gemäß § 2 Abs. 3 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
 (3) Für Arbeitnehmer, auf die dieses Bundesgesetz nur infolge ihrer Tätigkeit in Mischbetrieben gemäß § 3 Anwendung findet, zählen als Beschäftigungszeiten im Sinne des § 4 jene Zeiten, die sie ununterbrochen in diesem Betrieb verbracht hatten. Unterbrechungen des Arbeitsverhältnisses, die kürzer als 60 Tage sind, bleiben hiebei außer Betracht. Die gleiche Regelung findet auch Anwendung auf Arbeitnehmer, die auf Grund einer Verordnung gemäß § 3 Abs. 5 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR40068676","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+**Übergangsbestimmung zur Umstellung des Zuschlagszeitraums**
+§ 35. Die Arbeitnehmerinformation gemäß § 24 hat erstmals zum 30. Juni 2006 zu erfolgen.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40040307","since":"1973-01-01"} -->
 
@@ -615,7 +621,7 @@ Errichtung einer Mitarbeitervorsorgekasse
 (5) Für die Betriebe der Wildbach- und Lawinenverbauung erfolgt die Vorschreibung und Einhebung der mit Verordnung BGBl. II Nr. 120/1998 festgesetzten Zuschläge für den Sachbereich der Winterfeiertagsregelung ab einschließlich dem Zuschlagszeitraum 98/7. Hinsichtlich der Anwendung des § 6 Abs. 4 und 5 für die Winterfeiertage 1998/1999 gilt für Arbeitnehmer in diesen Betrieben, daß als Kalenderjahr im Sinne des § 6 Abs. 4 und als erstes Kalenderjahr im Sinne des § 6 Abs. 5 jeweils das Jahr 1998 heranzuziehen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40058983","since":"2004-12-16","amended_by":"BGBl. I Nr. 143/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40068677","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
 
 Wirksamkeitsbeginn
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -637,6 +643,7 @@ Wirksamkeitsbeginn
 (4) Die Urlaubs- und Abfertigungskasse hat nach dem 31. Dezember 2005 jedem Arbeitnehmer mitzuteilen, ob er den Bestimmungen des Abschnittes III unterliegt. Arbeitnehmer, die bis 31. Dezember 2006 keine solche Mitteilung erhalten oder ihre Zuordnung zum Abschnitt III nicht bis 31. Dezember 2006 geltend machen, unterliegen den Bestimmungen des BMVG.
 (5) Die Anrechnung der Beschäftigungszeiten nach § 33a Abs. 3 hat unter sinngemäßer Anwendung der Bestimmung des § 21 Abs. 3 Z 1 lit. a zu erfolgen, wobei kollektivvertragliche Lohnerhöhungen zu berücksichtigen sind. Die Beiträge für diese Beschäftigungszeiten sind vom Sachbereich der Abfertigungsregelung spätestens bis 31. März 2003 zu leisten.
 (6) § 13a Abs. 2 Z 2, Abs. 3 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 tritt mit 1. Juli 2004 in Kraft.
+(7) §§ 18a sowie 33c bis 33i in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 treten mit 1. September 2005 in Kraft. Mit Ablauf des 31. August 2005 treten die §§ 37 und 39a außer Kraft. §§ 6 Abs. 1 bis 3, 13k Abs. 3, 21a Abs. 2, 4 und 7 (Anm.: richtig 8), 22 Abs. 4 und 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 treten mit 1. Mai 2006 in Kraft. § 22 Abs. 6 tritt mit 30. April 2006 außer Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
