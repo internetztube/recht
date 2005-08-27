@@ -1687,7 +1687,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40068041","since":"2005-08-17","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"Art. 151","id":"NOR40068042","since":"2005-08-27","amended_by":"BGBl. I Nr. 106/2005"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1708,7 +1708,8 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 2. Die Überschrift des Ersten Hauptstückes, die Überschrift des Abschnitts A im Ersten Hauptstück, Art.10 Abs.1 Z18, Art.16 Abs.4, Abschnitt B des Ersten Hauptstückes, Art.30 Abs.3, Art.59, Art.73 Abs.2, Art.117 Abs.2, Art.141 Abs.1 und 2, Art.142 Abs.2 lit.c und Bezeichnungen der nunmehrigen lit.d bis i sowie Art.142 Abs.3 bis 5 treten zugleich mit dem Staatsvertrag über den Beitritt der Republik Österreich zur Europäischen Union *1) in Kraft.
 - 3. Zugleich mit dem Inkrafttreten der in Z2 genannten Bestimmungen treten Art.10 Abs.4 bis 6 und Art.16 Abs.6 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.276/1992 außer Kraft.
 - 4. Art.122 Abs.1 und Art.127b treten mit 1.Jänner 1997 in Kraft. Sie gelten für dem 31.Dezember 1994 nachfolgende Gebarungsvorgänge.
-- 5. Solange die Vertreter Österreichs im Europäischen Parlament nicht auf Grund einer allgemeinen Wahl gewählt sind, werden sie vom Nationalrat aus dem Kreis der Mitglieder der Bundesversammlung entsendet. Diese Entsendung erfolgt auf Grund von Vorschlägen der im Nationalrat vertretenen Parteien nach Maßgabe ihrer Stärke gemäß dem Grundsatz der Verhältniswahl. Für die Dauer der Entsendung können Mitglieder des Nationalrates und des Bundesrates gleichzeitig Mitglieder des Europäischen Parlamentes sein. Im Übrigen gilt Art.23b Abs.1 und 2 sinngemäß. Wenn ein in das Europäische Parlament entsendetes Mitglied des Nationalrates auf sein Mandat als Mitglied des Nationalrates verzichtet, dann gilt Art.56 Abs.2 und 3.
+- 5. Solange die Vertreter Österreichs im Europäischen Parlament nicht auf Grund einer allgemeinen Wahl gewählt sind, werden sie vom Nationalrat aus dem Kreis der Mitglieder der Bundesversammlung entsendet. Diese Entsendung erfolgt auf Grund von Vorschlägen der im Nationalrat vertretenen Parteien nach Maßgabe ihrer Stärke gemäß dem Grundsatz der Verhältniswahl. Für die Dauer der Entsendung können Mitglieder des Nationalrates und des Bundesrates gleichzeitig Mitglieder des Europäischen Parlamentes sein. Im Übrigen gilt Art.23b Abs.1 und 2 sinngemäß. Wenn ein in das Europäische Parlament entsendetes Mitglied des Nationalrates auf sein Mandat als Mitglied des Nationalrates verzichtet, dann gilt Art.56 Abs.2 und
+- 3.
 - 6. Z 5 tritt mit 22.Dezember 1994 in Kraft.
 (11a) Art.112 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.1013/1994 und Art.103 Abs.3 und Art.151 Abs.6 Z3 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.8/1999 treten mit 1.Jänner 1995 in Kraft.
 (12) Art.59a, Art.59b und Art.95 Abs.4 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.392/1996 treten mit 1.August 1996 in Kraft. Bis zur Erlassung von landesgesetzlichen Vorschriften in Ausführung des Art.59a und des Art.95 Abs.4 gelten die entsprechenden bundesgesetzlichen Vorschriften in den betreffenden Ländern sinngemäß, sofern die Länder nicht bereits Regelungen im Sinne des Art.59a und des Art.95 Abs.4 erlassen haben.
@@ -1743,6 +1744,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 1. Art.151 Abs.31 mit Ablauf des 30.Dezember 2004;
 - 2. Art.8 Abs.3 mit Ablauf des Monats der Kundmachung dieses Bundesverfassungsgesetzes.
 (33) Art.129a, Art.129b und Art.129c Abs.1, 3, 5 und 7 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2005 treten mit 1.Jänner 2006 Kraft.
+(34) Art.9a Abs.3 und 4, Art.10 Abs.1 Z15 und Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.106/2005 treten mit 1.Jänner 2006 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
