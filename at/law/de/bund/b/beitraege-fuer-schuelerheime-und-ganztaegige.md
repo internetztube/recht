@@ -87,17 +87,15 @@ von 17 261 bis 17 728,00 10
 (4) Tritt nach Stellung des Antrages auf Ermäßigung des Betreuungsbeitrages durch den Tod, eine schwere Erkrankung, die Pensionierung oder Arbeitslosigkeit eines leiblichen Elternteiles oder ein gleich schweres, von außen kommend es Ereignis oder durch die Änderung von gemäß § 12 Abs. 9 und 10 des Schülerbeihilfengesetzes 1983 zu berücksichtigenden Sachverhalten eine Minderung des zu berücksichtigenden Einkommens ein, ist ein neuerlicher Antrag auf Ermäßigung zulässig. Im Falle eines Anspruches auf eine weitergehende Ermäßigung des Betreuungsbeitrages ist der geringere Beitrag für die auf den Eintritt des maßgeblichen Ereignisses folgenden Monate festzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12125442","since":"1994-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40069255","since":"2005-09-01","amended_by":"BGBl. II Nr. 283/2005"} -->
 
 **Betreuungsbeitrag bei tageweisem Besuch**
-§ 7. Sofern sich die Anmeldung zum Besuch des Betreuungsteiles ganztägiger Schulformen gemäß § 12a Abs. 1 Z 1 lit. b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993, oder zur Nachmittagsbetreuung in Schülerheimen nur auf einzelne Tage einer Woche bezieht, ist der Betreuungsbeitrag gemäß § 5 in folgender Höhe zu entrichten:
----------------------------------------------------------------------
-Ausmaß des
-Bei einer Anmeldung für Betreuungsbeitrages gemäß § 5
----------------------------------------------------------------------
-1 oder 2 Tage 40 vH
-3 Tage 60 vH
-4 Tage 80 vH
+§ 7. Sofern sich die Anmeldung zum Besuch des Betreuungsteiles ganztägiger Schulformen gemäß § 12a Abs. 1 Z 1 lit. b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der derzeit geltenden Fassung, oder zur Nachmittagsbetreuung in Schülerheimen nur auf einzelne Tage einer Woche bezieht, ist der Betreuungsbeitrag gemäß § 5 in folgender Höhe zu entrichten:
+| Bei einer Anmeldung für | Ausmaß des Betreuungsbeitrages gemäß § 5 |
+| 1 Tag | 30vH |
+| 2 Tage | 40vH |
+| 3 Tage | 60vH |
+| 4 Tage | 80vH“ |
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40021599","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
