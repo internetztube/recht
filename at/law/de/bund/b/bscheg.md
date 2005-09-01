@@ -13,18 +13,16 @@ language_status: "official"
 # Bauarbeiter-Schlechtwetterentschädigungsgesetz 1957
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40053758","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40068662","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
-Geltungsbereich.
+**Geltungsbereich.**
 § 1. (1) Unter den Geltungsbereich dieses Bundesgestzes fallen Betriebe folgender Art:
-Hoch- und Tiefbaubetriebe einschließlich der Schachtbaubetriebe sowie Eisenbiegerbetriebe,
-Straßenbaubetriebe einschließlich des Güterwegebaues, Brückenbaubetriebe mit Ausnahme der Stahlbrückenbaubetriebe, Bahnoberbaubetriebe,
+Hoch- und Tiefbaubetriebe einschließlich der Schachtbaubetriebe sowie Eisenbiegerbetriebe, Straßenbaubetriebe einschließlich des Güterwegebaues, Brückenbaubetriebe mit Ausnahme der Stahlbrückenbaubetriebe, Bahnoberbaubetriebe,
 Erdbaubetriebe,
 Gewässerbau-, Wildbachverbauungs- und Lawinenschutzbaubetriebe,
 Feuerungstechnische Baubetriebe,
 Demolierungsbetriebe,
 Zimmereibetriebe,
-Stukkateurbetriebe,
 Gipserbetriebe,
 Dachdeckerbetriebe,
 Pflastererbetriebe,
