@@ -18,11 +18,12 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40061823","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40067153","since":"2005-09-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
-- b) die Reisegebührenvorschrift 1955, BGBl. Nr.133.
+- b) die Reisegebührenvorschrift 1955, BGBl. Nr.133,
+- c) die §§109 und 110 sowie §121 Abs.1 Z2 und 3 des Landeslehrer-Dienstrechtsgesetzes – LDG1984, BGBl. Nr.302.
 (2) Die im Sinne des Abs.1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrer gelten, mit der Maßgabe Anwendung, daß
 - a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des §42e Abs.1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
@@ -35,7 +36,8 @@ language_status: "official"
 - i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist,
 - j) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern im Sinne des §1 Abs.1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz1984, BGBl. Nr.302, vorgesehenen Regelungen bestimmt,
 - k) für Vertragslehrer an allgemein bildenden Pflichtschulen an die Stelle der Bestimmungen des Vertragsbedienstetengesetzes1948 über die Lehrverpflichtung und die Abgeltung von Mehrdienstleistungen die Bestimmungen über die Jahresnorm und die Abgeltung von Mehrdienstleistungen des Landeslehrer-Dienstrechtsgesetzes1984 treten. Für teilbeschäftigte Lehrer gelten die Jahresnorm sowie die in §43 Abs.1 Z1 bis 3 vorgesehenen Jahresstunden in dem Prozentausmaß, das der Teilbeschäftigung entspricht, wobei §50 Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 sinngemäß anzuwenden ist,
-- l) abweichend von §35 Abs.1 Z2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach §3 richtet.
+- l) abweichend von §35 Abs.1 Z2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach §3 richtet,
+- m) an die Stelle des Ausdrucks “Landeslehrer des Aktiv- und Ruhestandes” in den §§109 und 110 LDG1984 der Ausdruck “Landesvertragslehrer sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Landesvertragslehrergesetz1966 eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr.189/1955, oder nach dem Allgemeinen Pensionsgesetz, BGBl.I Nr.142/2004, oder, wenn eine Pension gemäß §86 Abs.3 Z2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß §4 Abs.1 Z8 ASVG versichert sind, Übergangsgeld gemäß §306 ASVG beziehen” tritt.
 (3) Bei der Besetzung von Leiterstellen ist das in den §§26 und 26a des Landeslehrer-Dienstrechtsgesetzes1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrer mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrern, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums “Leistungsfeststellung” tritt für Landesvertragslehrer die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
 (4) Auf den Schutz der Sicherheit, des Lebens und der Gesundheit der Landesvertragslehrer ist der 10. Abschnitt des Landeslehrer-Dienstrechtsgesetzes1984 mit Ausnahme von §113d Abs.5 und §113e Abs.6 anzuwenden.
 (5) (Verfassungsbestimmung) Hinsichtlich der Weisungsfreiheit der Sicherheitsvertrauenspersonen bei der Ausübung ihrer Aufgaben ist §113d Abs.5 und hinsichtlich der Weisungsfreiheit der Sicherheitsfachkräfte bei der Anwendung ihrer Fachkunde ist §113e Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden.
