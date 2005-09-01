@@ -137,7 +137,7 @@ language_status: "official"
 (2) Der Gerichtsbeamte hat die Urkunde, mit der ihm die Befugnis zur Besorgung von Geschäften der Gerichtsbarkeit übertragen wurde, binnen drei Tagen nach Zustellung des Bescheides im Dienstweg dem Bundesministerium für Justiz zurückzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40022115","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40066100","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
 **II. ABSCHNITT**
 **Wirkungskreis des Rechtspflegers**
@@ -150,7 +150,8 @@ language_status: "official"
 - 3. die Aufhebung einer von einem Rechtspfleger erteilten Bestätigung der Rechtskraft und der Vollstreckbarkeit;
 - 4. die Entscheidung über Anträge auf Bewilligung der Verfahrenshilfe, wenn sie für ein Verfahren vor dem Rechtspfleger begehrt wird;
 - 5. die Vornahme von Amtshandlungen auf Grund eines Rechtshilfeersuchens eines inländischen Gerichtes oder einer inländischen Behörde;
-- 6. die Verhängung von Ordnungsstrafen bis zum Betrag von 200 Euro.
+- 6. die Verhängung von Ordnungsstrafen bis zum Betrag von 200 Euro;
+- 7. die Ausstellung der Bestätigung als Europäischer Vollstreckungstitel im jeweiligen Wirkungskreis sowie die Berichtigung und der Widerruf der von einem Rechtspfleger erteilten solchen Bestätigung.
 (2) Dem Richter bleiben stets vorbehalten:
 - 1. die Berichte an vorgesetzte Behörden;
 - 2. die Schreiben an österreichische Vertretungsbehörden im Ausland, an ausländische Vertretungsbehörden im Inland, an andere ausländische Behörden und an zwischenstaatliche Organisationen;
@@ -160,7 +161,7 @@ language_status: "official"
 - 6. Entscheidungen, bei denen ausländisches Recht anzuwenden ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12038056","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 17","id":"NOR40066101","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
 **Wirkungskreis in Zivilprozeß- und Exekutionssachen**
 § 17. (1) Der Wirkungskreis in Zivilprozeßsachen umfaßt ausschließlich die Geschäfte nach § 16 Abs. 1.
@@ -169,7 +170,7 @@ language_status: "official"
   - a) durch zwangsweise Pfandrechtsbegründung nach den §§ 87 bis 96 EO,
   - b) auf das bewegliche Vermögen nach den §§ 249 bis 345 EO;
 - 2. die Exekution zur Sicherstellung nach den §§ 371, 372 EO sowie auf Grund von Sicherstellungsaufträgen nach den §§ 232, 233 BAO oder diesen vergleichbaren Bestimmungen durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung;
-- 3. das Verfahren zur Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht;
+- 3. die Aufnahme eines Vermögensverzeichnisses;
 - 4. im Zusammenhang mit den in Z 1 und 2 angeführten Geschäften die Entscheidung über Aufschiebungsanträge nach § 42 Abs. 1 Z 2 a, 3, 4 und 6 EO, nach den §§ 7 Abs. 2 dritter Satz und 9 Abs. 3 GEG 1962 oder über Aufschiebungsanträge anläßlich eines Antrages auf Aufhebung einer gesetzwidrig oder irrtümlich erteilten Bestätigung der Vollstreckbarkeit;
 - 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse (§ 6a Abs. 2 zweiter Satz GEG 1962);
 - 6. die Entscheidung über Vollzugsbeschwerden im Zusammenhang mit der Exekution auf bewegliche körperliche Sachen.
