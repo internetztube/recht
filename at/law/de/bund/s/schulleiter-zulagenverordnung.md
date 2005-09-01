@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die der Aufsicht des Bundesministers für Unterricht und Kunst unterstehenden Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115074","since":"1998-09-01","amended_by":"BGBl. II Nr. 339/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40072023","since":"2005-09-01","amended_by":"BGBl. II Nr. 415/2005"} -->
 
 § 2. (1) Gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 werden zugewiesen:
 ---------------------------------------------------------------------
@@ -136,29 +136,32 @@ Berufsschulen mit 5 bis 3 bis 1 und
 sofern diese Schulen von Leitern der Verwendungsgruppen L 2a 2, L 2b 3 oder L 2b 2 geleitet werden.
 (2) An den Berufspädagogischen Akademien erhöhen sich die im Abs. 1 Z 2 genannten Zahlen der Studierenden für jeden zusätzlich zu einem Abteilungsvorstand hinzukommenden Abteilungsvorstand um 50, in der Dienstzulagengruppe I höchstens auf 400, in der Dienstzulagengruppe II höchstens auf 300 und in den Dienstzulagengruppen III und IV höchstens auf 200 Studierende.
 (3) Ferner werden gemäß § 57 Abs. 1 und 9 des Gehaltsgesetzes 1956 die Pädagogischen Institute und deren Abteilungen den Dienstzulagengruppen wie folgt zugewiesen:
----------------------------------------------------------------------
-Abteilungs- Abteilungs- Ab-
-leiter leiter Abteilungs- teilungs-
-für die für die leiter leiter
-Abtei- Abtei- für die für die
-Leiter lung für lung für Abtei- Abtei-
-Lehrer Lehrer lung für lung für
-an an Lehrer die
-allgemein- Berufs- an Lehrer an
-bildenden schulen allgemein- berufs-
-Pflicht- bildenden bildenden
-schulen höheren Schulen
-Schulen (ausgenommen
-Berufsschulen)
----------------------------------------------------------------------
+____________________________________________________________________
+Abtei-
+lungs-
+Abtei- Abtei- Abtei- leiter
+lungs- lungs- lungs- für die
+leiter leiter leiter Abtei-
+für die für die für die lung
+Abtei- Abtei- Abtei- für die
+lung lung lung Lehrer
+für für für an
+Leiter Lehrer Lehrer Lehrer berufs-
+an all- an an all- bilden-
+gemein- Berufs- gemein- den
+bilden- schulen bilden- Schulen
+den den (ausge-
+Pflicht- höheren nommen
+schulen Schulen an
+Berufs-
+schulen)
 Pädagogisches ! ! ! ! !
 Institut des Bundes ! ! ! ! !
 für Burgenland ! I ! IV ! V 1) ! V ! - 1)
----------------------------------------------------------------------
-Pädagogisches ! ! ! ! !
-Institut des Bundes ! ! ! ! !
-Bundes für Kärnten ! I ! I ! - 1) ! IV ! II 1)
----------------------------------------------------------------------
+____________________________________________________________________
+Pädagogisches Institut
+des Bundes für Kärnten I I V IV IV
+____________________________________________________________________
 Pädagogisches ! ! ! ! !
 Institut des Bundes ! ! ! ! !
 für ! ! ! ! !
