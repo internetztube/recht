@@ -2098,6 +2098,11 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 **Verwendung der geschlechtsspezifischen Form**
 § 221. Soweit in diesem Bundesgesetz personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der geschlechtsspezifischen Form zu verwenden.
 
+## § 221a
+<!-- {"label":"§ 221a","id":"NOR40067115","since":"2005-09-01","amended_by":"BGBl. I Nr. 85/2005"} -->
+
+§ 221a. Soweit in diesem Bundesgesetz auf Bestimmungen der Exekutionsordnung, RGBl. Nr. 79/1896, der Gewerbeordnung 1994, BGBl. Nr. 194, des Umweltverträglichkeitsprüfungsgesetzes 2000 (UVP-G), BGBl. Nr. 697/1993, des Eisenbahn-Enteignungsentschädigungsgesetzes, BGBl. 71/1954, des Bundesstraßengesetzes 1971, BGBl Nr. 286, des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994, des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, der Bundesabgabenordnung, BGBl. Nr. 194/1961, der Abgabenexekutionsordnung, BGBl. Nr. 104/1949 und des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40026505","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
