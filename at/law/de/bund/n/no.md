@@ -43,6 +43,11 @@ language_status: "official"
 
 § 3a. Wenn auf Grund eines nach § 3 vollstreckbaren Notariatsaktes ein Pfandrecht oder eine Reallast bücherlich einverleibt und hiebei oder später angemerkt wird, daß der Notariatsakt im Sinne des § 3 NotO. vollstreckbar ist, kann wegen der fälligen Forderung auf die Liegenschaft oder das verpfändete bücherliche Recht unmittelbar gegen jeden späteren Erwerber Exekution geführt werden. Wurde eine bücherlich sichergestellte Forderung in dieser Weise verpfändet, so kann unmittelbar um die Überweisung zur Einziehung oder an Zahlungs Statt bei dem zur Bewilligung der Überweisung zuständigen Gericht angesucht werden.
 
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40066098","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+
+§ 3b. Auf Antrag der Partei hat der Notar die für die Vollstreckung im Ausland erforderlichen Bestätigungen über die Vollstreckbarkeit oder den Inhalt eines exekutionsfähigen Notariatsakts zu erteilen. Diese Bestätigungen sind öffentliche Urkunden. Weichen die vom Notar erteilten Bestätigungen vom Notariatsakt aufgrund eines Fehlers ab, so sind diese vom Notar zu berichtigen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40015653","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
