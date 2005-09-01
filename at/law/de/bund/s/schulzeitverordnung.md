@@ -99,12 +99,12 @@ für wirtschaftliche Berufe
 § 9. Für die Schüler des III. Jahrganges beginnen die Hauptferien am 1. Juni. Für die Schüler des IV. Jahrganges beginnt das Schuljahr am 1. Montag im Oktober.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40061151","since":"2004-12-28","amended_by":"BGBl. II Nr. 519/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40061154","since":"2005-09-01","amended_by":"BGBl. II Nr. 519/2004"} -->
 
 Sonderbestimmungen für die höheren land- und
 forstwirtschaftlichen Lehranstalten
 § 10. (1) Für die höheren land- und forstwirtschaftlichen Lehranstalten gelten hinsichtlich des Schuljahres folgende Sonderbestimmungen:
-- 1. Für die Schüler der III. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Allgemeine Landwirtschaft”, „Alpenländische Landwirtschaft”, „Landtechnik” und „Milchwirtschaft und Lebensmitteltechnologie” 4 Wochen, in den Fachrichtungen „Wein- und Obstbau” und „Land- und Hauswirtschaft” 5 Wochen, in den Fachrichtungen „Gartenbau-, Garten- und Landschaftsgestaltung”, „Gartenbau-Erwerbsgartenbau” und „Forstwirtschaft” zehn Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
+- 1. Für die Schüler der II. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Garten- und Landschaftsgestaltung“ und „Gartenbau“ zwei Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 2. Für die Schüler der II. Jahrgänge der vierjährigen Sonderformen endet das Unterrichtsjahr vier Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 3. Für die Schüler der IV. Jahrgänge endet das Unterrichtsjahr in der Fachrichtung „Milchwirtschaft und Lebensmitteltechnologie” 4 Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 4. Für die Schüler der II. Jahrgänge in den 4jährigen Sonderformen endet das Unterrichtsjahr 4 Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
