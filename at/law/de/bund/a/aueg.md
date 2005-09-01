@@ -225,7 +225,7 @@ des Betriebes zulässig ist;
 § 16a. Auf Überlassungen innerhalb des Europäischen Wirtschaftsraumes (EWR) ist § 16 nicht anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40032727","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40068660","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
 **Anzeigepflicht**
 § 17. (1) Der Überlasser, der gemäß § 135 Abs. 2 Z 1 der Gewerbeordnung 1994 (GewO) kein reglementiertes Gewerbe gemäß § 94 Z 72 GewO ausübt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates der zuständigen Gewerbebehörde anzuzeigen.
@@ -237,6 +237,7 @@ des Betriebes zulässig ist;
 - 4. Höhe des den einzelnen Arbeitskräften gebührenden Entgelts,
 - 5. Orte der Beschäftigung und
 - 6. Art der Tätigkeit und Verwendung der einzelnen Arbeitskräfte.
+Die zuständige Gewerbebehörde hat, sofern es sich um Bautätigkeiten handelt, eine Abschrift der Meldung der Bauarbeiter- Urlaubs- und Abfertigungskasse zu übermitteln.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40032728","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
