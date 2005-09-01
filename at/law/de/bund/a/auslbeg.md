@@ -518,7 +518,7 @@ Erstellung von Gutachten für selbständige Schlüsselkräfte
 innerhalb von drei Tagen der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zu melden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40029958","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40069326","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
 Rechtshilfe und Verständigungspflicht
 § 27. (1) Alle Behörden und Ämter, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Träger der Sozialversicherung und der Hauptverband der Sozialversicherungsträger haben im Rahmen ihres Wirkungsbereiches die Zollbehörden, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, gespeicherte Daten über die Versicherungszeiten auf automationsunterstütztem Weg der zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
@@ -526,6 +526,7 @@ Rechtshilfe und Verständigungspflicht
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (4) Die Zollbehörde, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice sind berechtigt, der nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Ausländers zuständigen Fremdenpolizeibehörde oder der nach dem Fremdengesetz 1997 zuständigen Behörde die Erledigung der Anträge auf Ausstellung einer Sicherungsbescheinigung und auf Erteilung einer Beschäftigungsbewilligung zur Kenntnis zu bringen.
 (5) Gelangen Behörden, Träger der Sozialversicherung, der Hauptverband der Sozialversicherungsträger oder Geschäftsstellen des Arbeitsmarktservice im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht, daß eine Übertretung nach diesem Bundesgesetz vorliegt, so sind sie verpflichtet, die zuständigen Geschäftsstellen des Arbeitsmarktservice und die zuständige Zollbehörde zu verständigen.
+(6) Die regionalen Geschäftsstellen des Arbeitsmarktservice haben die Bauarbeiter- Urlaubs- und Abfertigungskasse über Beschäftigungsbewilligungen und EU-Entsendebestätigungen gemäß § 18, welche für die Beschäftigung von Ausländern im Bauwesen erteilt wurden, in Kenntnis zu setzen.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40033783","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
