@@ -13,10 +13,10 @@ language_status: "official"
 # Bausparkassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12052569","since":"1994-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40068127","since":"2005-09-01","amended_by":"BGBl. I Nr. 103/2005"} -->
 
 **Begriffsbestimmungen**
-§ 1. (1) Bausparkassen sind Kreditinstitute, die auf Grund einer Konzession nach dem Bankwesengesetz (BWG) berechtigt sind, Einlagen von Bausparern (Bauspareinlagen) entgegenzunehmen und aus den angesammelten Beträgen den Bausparern für wohnungswirtschaftliche Maßnahmen Gelddarlehen (Bauspardarlehen) zu gewähren (Bauspargeschäft). Das Bauspargeschäft darf nur von Bausparkassen betrieben werden.
+§ 1. (1) Bausparkassen sind Kreditinstitute, die auf Grund einer Konzession nach dem Bankwesengesetz (BWG) berechtigt sind, Einlagen von Bausparern (Bauspareinlagen) entgegenzunehmen und aus den angesammelten Beträgen den Bausparern für wohnungswirtschaftliche Maßnahmen und für Maßnahmen der Bildung und Pflege Gelddarlehen (Bauspardarlehen) zu gewähren (Bauspargeschäft). Das Bauspargeschäft darf nur von Bausparkassen betrieben werden.
 (2) Bausparer ist, wer mit einer Bausparkasse einen Vertrag schließt, durch den er nach Leistung von Bauspareinlagen einen Rechtsanspruch auf Gewährung eines Bauspardarlehens erwirbt (Bausparvertrag). Zuteilung ist die Bereitstellung der Vertragssumme (Bausparguthaben und Bauspardarlehen) durch die Bausparkasse.
 (3) Wohnungswirtschaftliche Maßnahmen im Sinne dieses Gesetzes sind:
 - 1. die Errichtung, Beschaffung, Erhaltung und Verbesserung von überwiegend zu Wohnzwecken bestimmten Gebäuden und Wohnungen.
@@ -26,22 +26,25 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 - 4. die Ablöse von Verpflichtungen, die für unter Z 1 bis 3 genannte Zwecke eingegangen worden sind,
 - 5. die Auszahlung weichender Erben, insoweit damit Erbansprüche auf Wohnhäuser, Eigenheime, Eigentumswohnungen oder auf einen für solche Bauten bestimmten Baugrund abgelöst werden,
 - 6. Maßnahmen zur Erschließung und zur Förderung von Wohngebieten, soweit sie im Zusammenhang mit Maßnahmen nach Z 1 bis 3 stehen.
+(4) Maßnahmen der Bildung sind Ausgaben für die Berufsausbildung und die berufliche Weiterbildung sowie die damit in unmittelbarem Zusammenhang stehenden Nebenkosten.
+(5) Maßnahmen der Pflege sind Ausgaben für die Betreuung und Hilfe sowie die medizinische Behandlung des pflegebedürftigen Bausparers oder eines pflegebedürftigen nahen Angehörigen des Bausparers, der Ersatz des durch die Pflege eines pflegebedürftigen nahen Angehörigen bedingten Verdienstentganges des Bausparers sowie die damit in unmittelbarem Zusammenhang stehenden Nebenkosten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12056100","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40068128","since":"2005-09-01","amended_by":"BGBl. I Nr. 103/2005"} -->
 
 **Geschäftsgegenstand**
 § 2. (1) Bausparkassen dürfen keine anderen als die nachstehend angeführten Bankgeschäfte betreiben:
 - 1. das Bauspargeschäft gemäß § 1 Abs. 1,
 - 2. das Kreditgeschäft nach § 1 Abs. 1 Z 3 BWG, eingeschränkt auf die Gewährung von
   - a) Gelddarlehen zur Vorfinanzierung bei der Bausparkasse abgeschlossener Bausparverträge (Zwischendarlehen),
-  - b) sonstigen Gelddarlehen für wohnungswirtschaftliche Maßnahmen an Bausparer; der Gesamtbetrag dieser Forderungen darf das Dreifache der anrechenbaren Eigenmittel (§ 23 BWG) nicht übersteigen,
+  - b) sonstigen Gelddarlehen für wohnungswirtschaftliche Maßnahmen sowie für Maßnahmen der Bildung oder Pflege gemäß § 1 Abs. 4 und 5 an Bausparer; der Gesamtbetrag dieser Forderungen darf, sofern sie aus der Zuteilungsmasse refinanziert werden, das Fünffache der anrechenbaren Eigenmittel (§ 23 Bankwesengesetz) nicht übersteigen,
   - c) Gelddarlehen im eigenen oder fremden Namen und für Rechnung Dritter, wenn diese der Finanzierung wohnungswirtschaftlicher Maßnahmen dienen,
   - d) Gelddarlehen an Unternehmen, an denen die Bausparkasse beteiligt ist,
 - 3. das Einlagengeschäft nach § 1 Abs. 1 Z 1 BWG,
 - 4. das sonstige Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 10
 BWG;
-- 5. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere nach § 1 Abs. 1 Z 8 BWG, sofern die übernommene Verpflichtung auf Geldleistungen lautet und im Zusammenhang mit der Gewährung von Darlehen einer Bausparkasse für wohnungswirtschaftliche Maßnahmen gemäß § 1 Abs. 3 steht.
+- 5. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere nach § 1 Abs. 1 Z 8 BWG, sofern die übernommene Verpflichtung auf Geldleistungen lautet und im Zusammenhang mit der Gewährung von Darlehen einer Bausparkasse für wohnungswirtschaftliche Maßnahmen gemäß § 1 Abs. 3 sowie für Maßnahmen der Bildung oder Pflege gemäß § 1 Abs. 4 und 5 steht;
+- 6. den Vertrieb prämienbegünstigter Zukunftsvorsorge (§ 108g Einkommensteuergesetz 1988) für Einrichtungen der Zukunftsvorsorge (§ 108h Einkommensteuergesetz 1988).
 (2) Bausparkassen dürfen eine Beteiligung an einem Unternehmen nur erwerben, wenn dadurch der Betrieb des Bauspargeschäftes gefördert wird und die Haftung der Bausparkasse aus der Beteiligung durch die Rechtsform des Unternehmens beschränkt ist.
 (3) Bausparkassen dürfen sich vor Verständigung von der Zuteilung einer Vertragssumme nicht verpflichten, diese zu einem bestimmten Zeitpunkt auszuzahlen.
 
@@ -128,7 +131,7 @@ BWG;
 (2) Die FMA kann auf Antrag einer Bausparkasse im Einzelfall von der Pflicht zur Bildung einer getrennten Zuteilungsmasse absehen, wenn dadurch die Interessen der Bausparer nicht beeinträchtigt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12056908","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40068129","since":"2005-09-01","amended_by":"BGBl. I Nr. 103/2005"} -->
 
 **Sicherstellung der Darlehen**
 § 10. (1) Bauspardarlehen, Garantien gemäß § 2 Abs. 1 Z 5 und Zwischendarlehen, soweit diese nicht durch Abtretung von Rechten aus Bausparverträgen besichert werden, sowie Forderungen aus sonstigen Gelddarlehen gemäß § 2 Abs. 1 Z 2 lit. b sind durch Einverleibung eines Pfandrechtes auf einer Liegenschaft zu sichern. Die Beleihung darf höchstens 80 vH des Verkehrswertes betragen.
@@ -146,7 +149,7 @@ BWG;
 (4) Von einer Besicherung durch Pfandrechte oder Ersatzsicherheiten kann abgesehen werden,
 - 1. bei Gewährung von Darlehen an den Bund, ein Land, eine Gemeinde oder an einen Mitgliedstaat oder
 - 2. wenn wegen der geringen Höhe des Darlehens oder der Garantie gemäß § 2 Abs. 1 Z 5 eine Besicherung gemäß § 11 Abs. 2 Z 5 nicht erforderlich erscheint.
-(5) Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, für die Ersatzsicherheiten nach Abs. 3 Z 1 bis 3, 5, 7 bis 9 gestellt werden oder bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf insgesamt 20 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 nicht übersteigen. Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf jedenfalls nicht mehr als 10 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 betragen.
+(5) Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, für die Ersatzsicherheiten nach Abs. 3 Z 2, 3, 5, 7 bis 9 gestellt werden oder bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf insgesamt 40 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 nicht übersteigen. Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf jedenfalls nicht mehr als 20 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 betragen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40020806","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
