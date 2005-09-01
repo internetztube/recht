@@ -13,14 +13,14 @@ language_status: "official"
 # Festlegung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40033385","since":"2001-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40071581","since":"2005-09-01","amended_by":"BGBl. II Nr. 403/2005"} -->
 
 § 1. Für die nachstehenden Nebenleistungen an der Agrarpädagogischen Akademie gebührt eine monatliche Vergütung gemäß § 61b Abs. 1 Z 1 Gehaltsgesetz 1956, BGBl. Nr. 54/1956, in der jeweils geltenden Fassung für:
 - 1. die Studienberatung,
 - 2. die Verwaltung der Lehrmittelsammlung für
   - a) Fachdidaktik und schulpraktische Studien,
   - b) Humanwissenschaftliche Lehrveranstaltungen und
-  - c) Fachwissenschaften - Ökonomie und Marketing.
+  - c) Öffentlichkeitsarbeit.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40033386","since":"2001-09-01"} -->
