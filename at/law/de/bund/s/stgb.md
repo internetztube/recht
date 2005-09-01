@@ -2815,10 +2815,10 @@ Herbeiführung einer unrichtigen Beweisaussage
 (2) Wer auf die im Abs. 1 bezeichnete Weise bewirkt, daß jemand gutgläubig eine unrichtige Beweisaussage vor einer Verwaltungsbehörde ablegt (§ 289), ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 292a
-<!-- {"label":"§ 292a","id":"NOR12030038","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 292a","id":"NOR40066110","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Falsches Vermögensverzeichnis
-§ 292a. Wer vor Gericht oder vor einem Vollstreckungsorgan ein falsches oder unvollständiges Vermögensverzeichnis (§ 47 der Exekutionsordnung, § 100 der Konkursordnung oder § 38 der Ausgleichsordnung) unterfertigt und dadurch die Befriedigung eines Gläubigers gefährdet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+**Falsches Vermögensverzeichnis**
+§ 292a. Wer im Zuge eines Exekutions- oder Insolvenzverfahrens vor Gericht oder vor einem Vollstreckungsorgan ein falsches oder unvollständiges Vermögensverzeichnis abgibt und dadurch die Befriedigung eines Gläubigers gefährdet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 292b
 <!-- {"label":"§ 292b","id":"NOR12030039","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->

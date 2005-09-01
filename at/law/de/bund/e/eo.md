@@ -88,6 +88,14 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 (5) Mit dem Antrage auf Aufhebung der Bestätigung kann der Antrag auf Einstellung (§ 39 Z 9) oder auf Aufschiebung (§ 42 Absatz 2) verbunden werden; diese Anträge sind, wenn sie nicht beim Exekutionsgericht gestellt werden, an dieses zur Erledigung zu leiten.
 (6) Das Recht, die Exekutionsbewilligung auf Grund eines ausländischen Exekutionstitels oder auf Grund von Schiedssprüchen durch Rekurs oder durch die Klage nach § 36 anzufechten, bleibt unberührt.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40066124","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+
+**Europäischer Vollstreckungstitel**
+§ 7a. (1) Eine für die Vollstreckung im Ausland erforderliche Bestätigung über die Vollstreckbarkeit oder den Inhalt eines in § 1 Z 1 bis 9 genannten Exekutionstitels wird auf Antrag von jenem Gericht erteilt, das in erster Instanz zuständig war. Auf die Aufhebung oder Berichtigung einer solchen Bestätigung ist § 7 Abs. 3 entsprechend anzuwenden.
+(2) Bei den in § 1 Z 10 bis 15 genannten Exekutionstiteln obliegt die Erteilung, Aufhebung oder Berichtigung der in Abs. 1 genannten Bestätigung jener Stelle, die den Exekutionstitel erlassen oder beurkundet hat.
+(3) Bei den in § 1 Z 17 genannten Exekutionstiteln obliegt die Erteilung der in Abs. 1 genannten Bestätigung und deren Berichtigung jenem Notar, der den Notariatsakt aufgenommen hat, im Verhinderungsfall dem nach §§ 119, 146, 149 NO berufenen Amtsträger. Für die Aufhebung der vom Notar erteilten Bestätigung ist das nach den Prozessgesetzen zur Entscheidung über die Bestreitung der Exekutionskraft eines Notariatsakts berufene Gericht zuständig (§ 4 NO).
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12020929","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
@@ -196,18 +204,10 @@ Wenn die Execution auf ein unbewegliches, in einer Landtafel, in einem Berg- ode
 (3) Zur Antragstellung ist sowohl der betreibende Gläubiger wie der Verpflichtete befugt. Durch die Antragstellung wird der Fortgang des Executionsverfahrens nicht aufgehalten. Gegen die Anordnung des Oberlandesgerichtes findet ein Recurs nicht statt. Das Oberlandesgericht kann vor seiner Entscheidung den in Frage kommenden Executionsgerichten oder einzelnen derselben eine Äußerung abfordern.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40041549","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40066125","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Auktionshallen
-§ 23. (1) Bei folgenden Bezirksgerichten sind Auktionshallen zu führen:
-- 1. Bezirksgericht Donaustadt,
-- 2. Bezirksgericht für Zivilrechtssachen Graz,
-- 3. Bezirksgericht Innsbruck,
-- 4. Bezirksgericht Klagenfurt,
-- 5. Bezirksgericht Leoben,
-- 6. Bezirksgericht Mödling und
-- 7. Bezirksgericht Salzburg.
-(2) Der Bundesminister für Justiz kann durch Verordnung weitere Auktionshallen errichten, wenn eine unter Berücksichtigung des jeweiligen Einzugsgebiets und Geschäftsanfalls vorzunehmende Bedarfsprüfung ergibt, dass die Vorteile, vor allem die Vereinfachung des Verwertungsverfahrens und die Steigerung der Verkaufserlöse, den mit der Errichtung und dem Betrieb der Auktionshalle verbundenen Aufwand voraussichtlich überwiegen. Sind diese Voraussetzungen nicht mehr gegeben, so kann der Bundesminister für Justiz durch Verordnung Auktionshallen nach Abs. 1 und solche, die mit Verordnung errichtet wurden, schließen.
+**Auktionshallen**
+§ 23. In der Ediktsdatei ist bekannt zu machen, bei welchen Gerichten Auktionshallen betrieben werden.
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40041550","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -383,11 +383,10 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (3) Der Abs. 2 ist insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12038081","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 39","id":"NOR40066126","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Einstellung, Einschränkung und Aufschiebung
-der Execution.
-§. 39.
+**Einstellung, Einschränkung und Aufschiebung der Execution.**
+**§. 39.**
 (1) Außer den in den §§. 35, 36 und 37 angeführten Fällen ist die Execution unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Executionsacte einzustellen:
 - 1. wenn der ihr zugrunde liegende Executionstitel durch rechtskräftige Entscheidung für ungiltig erkannt, aufgehoben oder sonst für unwirksam erklärt wurde;
 - 2. wenn die Execution auf Sachen, Rechte oder Forderungen geführt wird, die nach den geltenden Vorschriften der Execution überhaupt oder einer abgesonderten Executionsführung entzogen sind;
@@ -400,8 +399,9 @@ der Execution.
 - 9. wenn die erteilte Bestätigung der Vollstreckbarkeit rechtskräftig aufgehoben wurde;
 - 10. wenn die Exekution nicht durch einen Exekutionstitel gedeckt ist oder diesem die Bestätigung der Vollstreckbarkeit fehlt;
 - 11. wenn die Vollstreckbarerklärung eines ausländischen Exekutionstitels rechtskräftig aufgehoben wurde.
-(2) In den unter Z. 1, 6 und 7 angegebenen Fällen erfolgt die Einstellung nur auf Antrag, sonst kann sie auch von amtswegen erfolgen; der Einstellung von amtswegen hat jedoch in den unter Z. 2 und 3 angegebenen Fällen, sofern nicht schon eine rechtskräftige Entscheidung über die Unzulässigkeit der Executionsführung vorliegt, eine Einvernehmung der Parteien vorauszugehen. Wenn auf Geldforderungen Exekution geführt wird, gilt die dem Exekutionsgericht erstattete Anzeige des Drittschuldners über die Unzulässigkeit der Exekutionsführung (§ 294 Abs. 4) als Antrag auf Einstellung der Exekution. Im Falle der Einstellung nach Abs. 1 Z. 6 kann die Zustellung des Einstellungsbeschlusses an den Antragsteller unterbleiben.
+(2) In den unter Z 1, 6 und 7 angegebenen Fällen erfolgt die Einstellung nur auf Antrag, sonst kann sie auch von amtswegen erfolgen; der Einstellung von amtswegen hat jedoch in den unter Z 2 und 3 angegebenen Fällen, sofern nicht schon eine rechtskräftige Entscheidung über die Unzulässigkeit der Executionsführung vorliegt, eine Einvernehmung der Parteien vorauszugehen. Wenn auf Geldforderungen Exekution geführt wird, gilt die dem Exekutionsgericht erstattete Anzeige des Drittschuldners über die Unzulässigkeit der Exekutionsführung (§ 294 Abs. 4) als Antrag auf Einstellung der Exekution. Im Falle der Einstellung nach Abs. 1 Z 6 kann die Zustellung des Einstellungsbeschlusses an den Antragsteller unterbleiben.
 (3) Wird auf Ungültig- oder Unwirksamerklärung oder auf Aufhebung des Exekutionstitels geklagt, so kann der Antrag auf Einstellung der Exekution mit der Klage verbunden werden.
+(4) Mit dem Antrag auf Aufhebung der Bestätigung der Vollstreckbarkeit kann der Antrag auf Einstellung der Exekution nach Abs. 1 Z 9 verbunden werden. Dieser Antrag ist, wenn er nicht bei dem Gericht eingebracht wird, das die Bestätigung der Vollstreckbarkeit erteilt hat, an dieses zur Erledigung zu leiten.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12020962","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -418,9 +418,9 @@ der Execution.
 (2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40058038","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 42","id":"NOR40066127","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-§. 42.
+**§. 42.**
 (1) Die Aufschiebung (Hemmung) der Execution kann auf Antrag angeordnet werden:
 - 1. wenn eine Klage auf Ungiltig- oder Unwirksamerklärung oder auf Aufhebung eines der im §. 1 angeführten, einer bewilligten Execution zugrunde liegenden Executionstitels erhoben wird;
 - 2. wenn in Bezug auf einen der im §. 1 angeführten Executionstitel die Wiederaufnahme des Verfahrens oder die Wiedereinsetzung in den vorigen Stand begehrt oder wenn die Aufhebung eines Schiedsspruches (§. 1 Z 16) im Klagewege beantragt wird;
@@ -433,6 +433,7 @@ der Execution.
 - 8. wenn gegen einen Vorgang des Executionsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderliche Einvernehmung der Parteien oder sonstigen Betheiligten nicht unverzüglich stattfinden kann (§. 68);
 - 9. wenn die Aufhebung oder Abänderung der rechtskräftigen Vollstreckbarerklärung beantragt wird.
 (2) Die Aufschiebung der Exekution kann ferner in den Fällen des § 7 Absatz 3 und 4, auf Begehren der Stelle, der die Aufhebung obliegt, oder auf Antrag eines Beteiligten angeordnet werden.
+(3) Mit dem Antrag auf Aufhebung der Bestätigung der Vollstreckbarkeit kann der Antrag auf Aufschiebung der Exekution verbunden werden. Dieser Antrag ist, wenn er nicht bei dem Gericht eingebracht wird, das die Bestätigung der Vollstreckbarkeit erteilt hat, an dieses zur Erledigung zu leiten.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12020965","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -476,34 +477,34 @@ der Execution.
 § 46. Das Vollstreckungsorgan darf mit der Vollziehung der ihm aufgetragenen Exekutionshandlung nur dann innehalten, wenn ihm nachgewiesen wird, dass der betreibende Gläubiger nach Erlassung des Exekutionstitels befriedigt worden ist, Stundung bewilligt hat oder von der Fortsetzung des Exekutionsverfahrens abgestanden ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12038084","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 47","id":"NOR40066129","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Vermögensverzeichnis
-§ 47. (1) Wenn die Sachen, wegen deren Herausgabe oder Leistung Exekution geführt wird, beim Verpflichteten nicht vorgefunden werden, hat er vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden, oder daß er sie nicht besitze und auch nicht wisse, wo sie sich befinden.
-(2) Wenn der betreibende Gläubiger nichts anderes beantragt, hat der Verpflichtete unter Angabe seines Geburtsdatums dem Gericht ein Verzeichnis seines Vermögens vorzulegen, hiebei den Ort, an dem sich die einzelnen Vermögensstücke befinden, anzugeben und bei Forderungen deren Grund und die Beweismittel zu bezeichnen. Für das Vermögensverzeichnis ist ein vom Bundesminister für Justiz aufzulegendes und im Amtsblatt der österreichischen Justizverwaltung kundzumachendes Formblatt zu verwenden. Der Verpflichtete hat vor Gericht oder vor dem Vollstreckungsorgan das Vermögensverzeichnis zu unterfertigen und dadurch zu bestätigen, daß seine Angaben richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe, wenn
-- 1. der Vollzug einer Exekution wegen Geldforderungen erfolglos geblieben ist, weil beim Verpflichteten keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zu Gunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder die von dritten Personen in Anspruch genommen werden, oder wenn
-- 2. eine Exekution nach § 294a erfolglos geblieben ist, weil der Hauptverband der österreichischen Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder wenn der Erlös dieser Exekution voraussichtlich nicht ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen.
-(3) Die Finanzprokuratur, das Finanzamt, soweit es nach den geltenden Vorschriften an Stelle der Finanzprokuratur einzuschreiten berufen ist, und jede Verwaltungsbehörde können die Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht beantragen, wenn die verwaltungs- oder finanzbehördliche Exekution zur Hereinbringung der Steuern, Zuschläge und der den Steuern hinsichtlich der Einbringung gleichgehaltenen Leistungen erfolglos geblieben ist. Der Antrag ist bei dem Bezirksgericht zu stellen, in dessen Sprengel die Exekution erfolglos versucht wurde.
+**Vermögensverzeichnis**
+§ 47. (1) Wenn der betreibende Gläubiger nichts anderes beantragt, hat der Verpflichtete unter Angabe seines Geburtsdatums gegenüber dem Gericht sein gesamtes Vermögen anzugeben (Vermögensverzeichnis), wenn
+- 1. der Vollzug einer Exekution auf bewegliche körperliche Sachen erfolglos geblieben ist, weil beim Verpflichteten keine pfändbaren Sachen oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zugunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt oder die von dritten Personen in Anspruch genommen werden, oder wenn
+- 2. eine Forderungsexekution nach § 294a erfolglos geblieben ist, weil der Hauptverband der österreichischen Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder wenn der Erlös dieser Exekution voraussichtlich nicht ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen.
+(2) Im Vermögensverzeichnis hat der Verpflichtete insbesondere
+- 1. bei Vermögensstücken anzugeben, wo sie sich befinden; bei Sachen, die zugleich gepfändet werden, genügt ein Hinweis auf das Pfändungsprotokoll;
+- 2. bei Forderungen die Person des Schuldners und den Schuldgrund anzugeben. Ist eine Forderung streitig oder vermutlich nicht zur Gänze einbringlich, so ist darauf hinzuweisen. Die Beweismittel sind zu bezeichnen.
+Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose Sachen betreffen, vom Gericht oder Vollstreckungsorgan zu Protokoll zu nehmen. Hiebei ist das auf der Internet Website des Bundesministeriums für Justiz kundgemachte Formular zu verwenden. Der Verpflichtete ist über die Straffolgen zu belehren; es ist ihm Einsicht in das aufgenommene Protokoll zu gewähren. Dies sowie die Richtigkeit und Vollständigkeit seiner Angaben hat er mit seiner Unterschrift zu bestätigen.
+(3) Die Finanzprokuratur, das Finanzamt, soweit es nach den geltenden Vorschriften anstelle der Finanzprokuratur einzuschreiten berufen ist, und jede Verwaltungsbehörde können verlangen, dass der Verpflichtete gegenüber dem Gericht ein Vermögensverzeichnis abgibt, wenn die verwaltungs- oder finanzbehördliche Exekution zur Hereinbringung der Steuern, der Zuschläge und der den Steuern hinsichtlich der Einbringung gleichgehaltenen Leistungen erfolglos geblieben ist. Der Antrag ist bei dem Bezirksgericht zu stellen, in dessen Sprengel die Exekution erfolglos versucht wurde.
 (4) Das Exekutionsgericht kann auf Anregung des betreibenden Gläubigers oder von Amts wegen noch andere nach den gegebenen Verhältnissen zur Ermittlung der herauszugebenden oder in Exekution zu ziehenden Sachen dienliche Fragen in das Vermögensverzeichnis aufnehmen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40041561","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 48","id":"NOR40066131","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Erzwingung der Vorlage und Unterfertigung
-des Vermögensverzeichnisses
-§ 48. (1) Erscheint der ordnungsgemäß geladene Verpflichtete ohne genügende Entschuldigung nicht bei Gericht, um das Vermögensverzeichnis vorzulegen und zu unterfertigen, so hat das Gericht die zwangsweise Vorführung des Verpflichteten anzuordnen. Der Auftrag an das Vollstreckungsorgan zur zwangsweisen Vorführung erfasst auch die Aufnahme des Vermögensverzeichnisses. Wurde dem Vollstreckungsorgan der Auftrag erteilt, ein Vermögensverzeichnis aufzunehmen, und verweigert der Verpflichtete ungerechtfertigter Weise die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor dem Vollstreckungsorgan, so hat das Vollstreckungsorgan den Verpflichteten zwangsweise vorzuführen.
-(2) Wenn der Verpflichtete die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor Gericht ungerechtfertigterweise verweigert, hat das Exekutionsgericht zu deren Erzwingung die Haft zu verhängen. Die Haft ist nach den §§ 360 bis 366 zu vollziehen. Sie darf in ihrer Gesamtdauer sechs Monate nicht überschreiten und endet, sobald der Verpflichtete das Vermögensverzeichnis vorlegt und vor Gericht unterfertigt.
-(3) Der verhaftete Verpflichtete kann zu jeder Zeit beim Bezirksgericht des Haftorts ein Vermögensverzeichnis vorlegen und beantragen, zu dessen Unterfertigung vor diesem Gericht zugelassen zu werden. Dem Antrag ist ohne weiteres Verfahren stattzugeben.
-(4) Die Verhängung der Haft verliert ihre Wirksamkeit, wenn sie nicht innerhalb eines Jahres vollzogen worden ist. Der Verpflichtete kann jedoch neuerlich zur Vorlage eines Vermögensverzeichnisses und zu dessen Unterfertigung vor Gericht verhalten werden. Auch die Haft kann unter den in Abs. 2 bezeichneten Voraussetzungen neuerlich verhängt werden.
+**Erzwingung der Abgabe des Vermögensverzeichnisses**
+§ 48. (1) Erscheint der ordnungsgemäß geladene Verpflichtete ohne genügende Entschuldigung nicht bei Gericht, um das Vermögensverzeichnis abzugeben, so hat das Gericht die zwangsweise Vorführung des Verpflichteten anzuordnen. Der Auftrag an das Vollstreckungsorgan zur zwangsweisen Vorführung erfasst auch die Aufnahme des Vermögensverzeichnisses. Wurde dem Vollstreckungsorgan der Auftrag erteilt, ein Vermögensverzeichnis aufzunehmen, und verweigert der Verpflichtete ungerechtfertigter Weise die Abgabe des Vermögensverzeichnisses, so hat das Vollstreckungsorgan den Verpflichteten zwangsweise vorzuführen.
+(2) Wenn der Verpflichtete die Abgabe des Vermögensverzeichnisses vor Gericht ungerechtfertigter Weise verweigert, hat das Exekutionsgericht zu deren Erzwingung die Haft zu verhängen. Die Haft ist nach den §§ 360 bis 366 zu vollziehen. Sie darf in ihrer Gesamtdauer sechs Monate nicht überschreiten und endet, sobald der Verpflichtete das Vermögensverzeichnis abgibt.
+(3) Auf Antrag des verhafteten Verpflichteten ist diesem unverzüglich vom Vollstreckungsorgan des Exekutionsgerichts oder des Bezirksgerichts des Haftorts die Abgabe des Vermögensverzeichnisses zu ermöglichen.
+(4) Die Verhängung der Haft verliert ihre Wirksamkeit, wenn sie nicht innerhalb eines Jahres vollzogen worden ist. Der Verpflichtete kann jedoch neuerlich zur Abgabe eines Vermögensverzeichnisses verhalten werden. Auch die Haft kann unter den in Abs. 2 bezeichneten Voraussetzungen neuerlich verhängt werden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12020971","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 49","id":"NOR40066133","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Neuerliche Vorlage und Unterfertigung eines
-Vermögensverzeichnisses
-§ 49. (1) Wer ein Vermögensverzeichnis nach § 47 Abs. 2 vorgelegt und vor Gericht unterfertigt hat, ist zur neuerlichen Vorlage und Unterfertigung auch dritten Gläubigern gegenüber nur dann verpflichtet, wenn glaubhaft gemacht wird, daß er später Vermögen erworben habe. Gleicher Glaubhaftmachung bedarf es, wenn nach Vollstreckung der sechsmonatigen Haft nach § 48 gegen den Verpflichteten neuerlich zur Erzwingung der Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht die Haft verhängt werden soll. Der Glaubhaftmachung bedarf es jedoch in beiden Fällen nicht, wenn seit Vollstreckung der Haft oder Vorlage des Vermögensverzeichnisses und dessen Unterfertigung vor Gericht oder dem Vollstreckungsorgan mehr als ein Jahr vergangen sind.
-(2) Der Verpflichtete kann nach einer Vermögensangabe nach § 47 Abs. 1 auf Antrag desselben betreibenden Gläubigers und wegen desselben Anspruchs zur nochmaligen Vermögensangabe vor Gericht nur dann verhalten werden, wenn der betreibende Gläubiger glaubhaft macht, daß sich seither die Sachlage in bezug auf die Innehabung der Sachen oder das Wissen des Verpflichteten geändert hat.
-(3) Sind die Voraussetzungen des § 47 Abs. 2 gegeben und ist ein Auftrag zu einer neuerlichen Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung nach Abs. 1 unzulässig, so ist dem betreibenden Gläubiger eine Abschrift des zuletzt vorgelegten und unterfertigten Vermögensverzeichnisses zu übersenden.
+**Neuerliche Abgabe eines Vermögensverzeichnisses**
+(1) Wer ein Vermögensverzeichnis abgegeben hat, ist zur neuerlichen Abgabe auch dritten Gläubigern gegenüber nur dann verpflichtet, wenn glaubhaft gemacht wird, dass er später Vermögen erworben habe. Gleicher Glaubhaftmachung bedarf es, wenn nach Vollziehung der sechsmonatigen Haft nach § 48 gegen den Verpflichteten neuerlich zur Erzwingung der Abgabe eines Vermögensverzeichnisses die Haft verhängt werden soll. Der Glaubhaftmachung bedarf es jedoch in beiden Fällen nicht, wenn seit Vollziehung der Haft oder Abgabe des Vermögensverzeichnisses mehr als ein Jahr vergangen sind.
+(2) Sind die Voraussetzungen zur Abgabe eines Vermögensverzeichnisses nach § 47 Abs. 1 gegeben und ist ein Auftrag zu einer neuerlichen Abgabe eines Vermögensverzeichnisses nach Abs. 1 unzulässig, so ist dem betreibenden Gläubiger eine Ausfertigung des zuletzt abgegebenen Vermögensverzeichnisses zu übersenden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12020972","since":"1898-01-01"} -->
@@ -533,20 +534,18 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 (3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurtheilung der Gesetzmäßigkeit des gefaßten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40041562","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 54","id":"NOR40066135","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-§. 54.
+**§. 54.**
 (1) Der Antrag auf Executionsbewilligung muss neben den sonst vorgeschriebenen besonderen Angaben und Belegen enthalten:
 - 1. die genaue Bezeichnung des Antragstellers und desjenigen, wider welchen die Execution geführt werden soll, sowie die Angabe aller für die Ermittlung des Executionsgerichtes wesentlichen Umstände;
 - 2. die bestimmte Angabe des Anspruches, wegen dessen die Execution stattfinden soll, und des dafür vorhandenen Executionstitels. Bei Geldforderungen sind auch
   - a) der Betrag, der im Exekutionsweg hereingebracht werden soll,
   - b) die beanspruchten Nebengebühren,
   - c) bei variablen Zinsen ein prozentmäßiger Zinssatz, soweit er feststeht, und
-  - d) der Anspruch, der sich auf Grund einer Wertsicherungsklausel ergibt,
-anzugeben;
-- 3. die Bezeichnung der anzuwendenden Executionsmittel und bei
-Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Execution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Executionsgerichte im Interesse der Executionsführung zu erlassenden Verfügungen von Wichtigkeit sind.
-(2) Dem Exekutionsantrag ist eine Ausfertigung des Exekutionstitels samt Bestätigung der Vollstreckbarkeit anzuschließen, bei einem rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel auch die Vollstreckbarerklärung samt Bestätigung der Rechtskraft dieser Entscheidung. Eine Bestätigung der Vollstreckbarkeit ist bei Beschlüssen, mit denen die Exekutionskosten bestimmt werden, bei Vergleichen und bei vollstreckbaren Notariatsakten nicht erforderlich.
+  - d) der Anspruch, der sich auf Grund einer Wertsicherungsklausel ergibt, anzugeben;
+- 3. die Bezeichnung der anzuwendenden Executionsmittel und bei Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Execution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Executionsgerichte im Interesse der Executionsführung zu erlassenden Verfügungen von Wichtigkeit sind.
+(2) Dem Exekutionsantrag ist eine Ausfertigung des Exekutionstitels samt Bestätigung der Vollstreckbarkeit anzuschließen, bei einem rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel auch die Vollstreckbarerklärung samt Bestätigung der Rechtskraft dieser Entscheidung. Eine Bestätigung der Vollstreckbarkeit ist bei Beschlüssen, mit denen die Exekutionskosten bestimmt werden, bei Vergleichen und bei vollstreckbaren Notariatsakten nicht erforderlich. Hat der betreibende Gläubiger den Exekutionstitel selbst ausgestellt, so genügt es, den Inhalt des Exekutionstitels in den Exekutionsantrag aufzunehmen.
 (3) Fehlt im Exekutionsantrag das gesetzlich vorgeschriebene Vorbringen oder sind ihm nicht alle vorgeschriebenen Urkunden angeschlossen, so ist der Schriftsatz zur Verbesserung zurückzustellen.
 (4) Ist die hereinzubringende Forderung eine Unterhaltsforderung oder eine Forderung auf sonstige wiederkehrende Leistungen, die auf demselben Rechtsgrund beruht, und liegen ihr mehrere Exekutionstitel zu Grunde, so genügt es, die hereinzubringende Forderung mit dem Gesamtbetrag anzuführen.
 
@@ -562,14 +561,14 @@ Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Ex
 - 4. § 453a Z 6 ZPO und § 89e Abs. 1 GOG sind sinngemäß anzuwenden.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR40041563","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 54b","id":"NOR40066136","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
 Vereinfachtes Bewilligungsverfahren
 § 54b. (1) Das Gericht hat über einen Exekutionsantrag im vereinfachten Bewilligungsverfahren zu entscheiden, wenn
 - 1. der betreibende Gläubiger Exekution wegen Geldforderungen, nicht jedoch auf das unbewegliche Vermögen beantragt,
-- 2. die hereinzubringende Forderung an Kapital 10 000 Euro nicht übersteigt; Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind; bei einer Exekution wegen Forderungen auf wiederkehrende Leistungen sind nur die bereits fälligen Ansprüche maßgebend,
+- 2. die hereinzubringende Forderung an Kapital 30.000 Euro nicht übersteigt; Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind; bei einer Exekution wegen Forderungen auf wiederkehrende Leistungen sind nur die bereits fälligen Ansprüche maßgebend,
 - 3. die Vorlage anderer Urkunden als des Exekutionstitels nicht vorgeschrieben ist,
-- 4. sich der betreibende Gläubiger auf einen inländischen oder rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel stützt und
+- 4. sich der betreibende Gläubiger auf einen inländischen, einen diesem gleichgestellten (§ 2) oder einen rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel stützt und
 - 5. der betreibende Gläubiger nicht bescheinigt hat, daß ein vorhandenes Exekutionsobjekt durch Zustellung der Exekutionsbewilligung vor Vornahme der Pfändung der Exekution entzogen würde.
 (2) Im vereinfachten Bewilligungsverfahren gilt folgendes:
 - 1. Der Exekutionsantrag hat die Angaben nach § 7 Abs. 1 zu enthalten; es ist auch der Tag zu nennen, an dem die Bestätigung der Vollstreckbarkeit erteilt wurde.
@@ -592,20 +591,21 @@ Vereinfachtes Bewilligungsverfahren
 (2) Das Exekutionsgericht kann auch auf andere Art prüfen, ob der im Exekutionsantrag genannte Exekutionstitel samt Bestätigung der Vollstreckbarkeit vorliegt.
 
 ## § 54e
-<!-- {"label":"§ 54e","id":"NOR12038089","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 54e","id":"NOR40066137","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Einstellung der Exekution
+**Einstellung der Exekution**
 § 54e. (1) Das Exekutionsverfahren ist unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Exekutionsakte auch dann einzustellen, wenn
 - 1. der betreibende Gläubiger dem Vorlageauftrag nach § 54d Abs. 1 nicht rechtzeitig nachkommt oder
-- 2. der Exekutionstitel nicht mit den im Exekutionsantrag enthaltenen Angaben darüber übereinstimmt.
+- 2. der Exekutionstitel nicht mit sämtlichen im Exekutionsantrag enthaltenen Angaben darüber, insbesondere auch mit jenen über Zinsen, beanspruchte Nebengebühren oder Kosten, übereinstimmt.
 (2) Tritt der Einstellungsgrund nur hinsichtlich eines Teils der Exekution ein, so ist diese verhältnismäßig einzuschränken.
 
 ## § 54f
-<!-- {"label":"§ 54f","id":"NOR12038090","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 54f","id":"NOR40066138","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Schadenersatz
+**Schadenersatz und Kostenersatz**
 § 54f. (1) Wird die Exekution bewilligt, ohne daß der betreibende Gläubiger über den im Exekutionsantrag genannten Exekutionstitel samt Bestätigung der Vollstreckbarkeit verfügt, so hat er dem Verpflichteten alle verursachten Vermögensnachteile zu ersetzen.
-(2) Das Exekutionsgericht hat auf Antrag des Verpflichteten die Höhe des Ersatzes nach freier Überzeugung (§ 273 ZPO) festzusetzen. Nach Eintritt der Rechtskraft findet auf Grund dieses Beschlusses Exekution auf das Vermögen des betreibenden Gläubigers statt.
+(2) Das Exekutionsgericht hat auf Antrag des Verpflichteten die Höhe des Ersatzes nach freier Überzeugung (§ 273 ZPO) festzusetzen. Die Kosten des Einspruchs sind, wenn der Verpflichtete nicht höhere Kosten nachweist, mit 20 Euro festzusetzen. Nach Eintritt der Rechtskraft findet auf Grund dieses Beschlusses Exekution auf das Vermögen des betreibenden Gläubigers statt.
+(3) Hat der betreibende Gläubiger im Exekutionsantrag oder einem sonstigen Antrag eine neue Anschrift oder einen neuen Namen des Schuldners angegeben und steht fest, dass dadurch ein Dritter als Verpflichteter in das Exekutionsverfahren einbezogen wurde, insbesondere durch Einstellung der Exekution nach § 39 Abs. 1 Z 10, so hat der betreibende Gläubiger dem Verpflichteten die notwendigen Kosten zu ersetzen. Diese Kosten sind, wenn nicht höhere Kosten nachgewiesen werden, mit 50 Euro festzusetzen.
 
 ## § 54g
 <!-- {"label":"§ 54g","id":"NOR40021408","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -1370,13 +1370,13 @@ Anordnung und Vorbereitung der Schätzung; Zubehör
 (3) Zugleich mit der Schätzung ist das auf der Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers zu beschreiben und zu schätzen. Für die Beschreibung des Liegenschaftszubehörs haben das Gericht § 257 und der Sachverständige §§ 253 und 254 Abs. 2 sinngemäß anzuwenden.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40009511","since":"2001-09-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 141","id":"NOR40066139","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
 Vornahme der Schätzung
 § 141. (1) Die Schätzung ist nach dem Liegenschaftsbewertungsgesetz vorzunehmen, soweit im folgenden nicht anderes bestimmt wird. Der für die Schätzung maßgebliche Stichtag ist der Tag der Befundaufnahme.
 (2) Sind Grundstücke verschiedener Kulturgattung, Flächenwidmung oder Nutzung zu schätzen, so sind für die einzelnen Arten von Grundstücken besondere Sachverständige beizuziehen, wenn dies zur richtigen Ermittlung des Wertes unerlässlich erscheint.
 (3) Zur Befundaufnahme und Beschreibung der Liegenschaft sind der Verpflichtete, der betreibende Gläubiger sowie unter gleichzeitiger Verständigung von der Bewilligung der Versteigerung alle Personen zu laden, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft dingliche Rechte und Lasten begründet sind.
-(4) Der Sachverständige hat in das Gutachten auch einen Lageplan und bei Gebäuden auch einen Grundriss sowie zumindest ein Bild aufzunehmen. Er hat dem Gericht eine Kurzfassung des Gutachtens, die auch einen Lageplan und bei Gebäuden einen Grundriss sowie zumindest ein Bild enthalten muss, in elektronischer Form zur Verfügung zu stellen.
+(4) Der Sachverständige hat in das Gutachten auch einen Lageplan und bei Gebäuden auch einen Grundriss sowie zumindest ein Bild aufzunehmen. Er hat dem Gericht das Gutachten sowie eine Kurzfassung hievon auch in elektronischer Form zur Verfügung zu stellen.
 (5) Der Sachverständige haftet nach § 1299 ABGB dem Ersteher und allen Beteiligten für Vermögensnachteile, die er ihnen durch pflichtwidrige Führung seines Amtes verursacht.
 
 ## § 142
@@ -1575,7 +1575,7 @@ Auf diese einstweilige Verwaltung sind die Vorschriften über die Zwangsverwaltu
 (4) Ist zur Zeit der Anberaumung des Versteigerungstermins die Frist zur Anfechtung des die Versteigerungsbedingungen ändernden Beschlusses noch nicht verstrichen oder ein gegen diesen Beschluss angebrachter Rekurs noch anhängig, so hat das Exekutionsgericht bei der Terminsanberaumung darauf entsprechend Rücksicht zu nehmen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40009536","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 170","id":"NOR40066140","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
 Inhalt des Versteigerungsedikts
 § 170. Das Versteigerungsedikt muss enthalten:
@@ -1585,9 +1585,10 @@ Inhalt des Versteigerungsedikts
 - 4. die Grundstücksgröße und bei der Versteigerung von Liegenschaftsanteilen auch die Angabe der Größe des Anteils und, wenn damit Wohnungseigentum verbunden ist, einen Hinweis darauf und auf die Größe der Wohnung und der sonstigen Räumlichkeiten, die ausschließlich genutzt werden können (§ 1 Abs. 1 WEG),
 - 5. zusätzlich können die Benutzungsart und sonstige nach Auffassung des Verkehrs wesentliche Umstände aufgenommen werden,
 - 6. Zeit und Ort der Versteigerung, die Höhe des Vadiums und des geringsten Gebots,
-- 7. die Mitteilung, dass die auf die Liegenschaft sich beziehenden Urkunden, Schätzungsprotokolle usw. bei dem zu benennenden Exekutionsgericht eingesehen werden können und Ablichtungen des gesamten Schätzungsgutachtens gegen Kostenersatz erhältlich sind und eine Kurzfassung aus der Ediktsdatei zu ersehen ist,
+- 7. die Mitteilung, dass die sich auf die Liegenschaft beziehenden Urkunden, Schätzungsprotokolle usw. bei dem zu benennenden Exekutionsgericht eingesehen werden können, dass Ablichtungen des gesamten Schätzungsgutachtens gegen Kostenersatz erhältlich sind und ob dieses oder ausnahmsweise nur seine Kurzfassung aus der Ediktsdatei zu ersehen ist,
 - 8. die Bezeichnung der Dienstbarkeiten, Ausgedinge und anderen nicht zu den Hypotheken gehörenden Lasten, welche der Ersteher ohne Anrechnung auf das Meistbot übernehmen muss,
-- 9. Festlegungen nach § 146 Abs. 1.
+- 9. Festlegungen nach § 146 Abs. 1,
+- 10. eine Aussage darüber, ob der Verpflichtete bis spätestens vierzehn Tage nach Bekanntgabe des Schätzwertes (§ 144) dem Exekutionsgericht mitgeteilt hat, dass er auf die Steuerbefreiung gemäß § 6 Abs. 1 Z 9 lit. a UStG 1994 verzichtet.
 
 ## § 170a
 <!-- {"label":"§ 170a","id":"NOR40009537","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -1600,12 +1601,12 @@ Inhalt des Versteigerungsedikts
 - 4. bei Superädifikaten, die Aufforderung an alle Personen, die dingliche Rechte an dem zu versteigernden Superädifikat in Anspruch nehmen, ihre Rechte und Ansprüche innerhalb einer bestimmten Frist bei Gericht anzumelden, widrigens auf dieselben im Versteigerungsverfahren nur insoweit Rücksicht genommen würde, als sie sich aus den Exekutionsakten ergeben.
 
 ## § 170b
-<!-- {"label":"§ 170b","id":"NOR40009541","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 170b","id":"NOR40066141","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Bekanntmachung des Versteigerungstermins
+**Bekanntmachung des Versteigerungstermins**
 § 170b. (1) Das Versteigerungsedikt ist öffentlich bekannt zu machen.
 (2) Nach öffentlicher Bekanntmachung des Versteigerungstermins ist dessen Abberaumung oder Verlegung wie dieser öffentlich bekannt zu machen.
-(3) Bei der Bekanntmachung in der Ediktsdatei ist dem Versteigerungsedikt die vom Sachverständigen übermittelte Kurzfassung des Schätzungsgutachtens samt Lageplan und bei Gebäuden auch ein Grundriss sowie zumindest ein Bild anzuschließen.
+(3) Bei der Bekanntmachung in der Ediktsdatei ist dem Versteigerungsedikt das vom Sachverständigen übermittelte Schätzungsgutachten, wenn es nicht von außergewöhnlichem Umfang ist, sowie dessen Kurzfassung samt Lageplan und bei Gebäuden auch ein Grundriss sowie zumindest ein Bild anzuschließen.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40009539","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -1699,11 +1700,11 @@ Besichtigung der Liegenschaft
 (3) Vor dem Schlusse der Versteigerung hat der den Termin leitende Richter das letzte Anbot noch einmal vernehmlich bekannt zu machen. Der Schluss der Versteigerung ist zu verkünden.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40009553","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 182","id":"NOR40066142","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Widerspruchserhebung
-§. 182.
-(1) Nach Schluss der Versteigerung sind die Personen, die mitgeboten haben, sowie alle Anwesenden, die gemäß §§. 171 bis 173 vom Versteigerungstermine zu verständigen waren, vom Richter über die Gründe, aus welchen gegen die Ertheilung des Zuschlages Widerspruch erhoben werden kann, zu belehren und sodann zu befragen, ob und aus welchen Gründen sie Widerspruch erheben. Ein Widerspruch gegen die Ertheilung des Zuschlages wird nur berücksichtigt, wenn er im Versteigerungstermine selbst erhoben wird. Dasselbe gilt für das Vorbringen von Thatsachen, durch welche ein erhobener Widerspruch entkräftet werden soll.
+**Widerspruchserhebung**
+**§. 182.**
+(1) Nach Schluss der Versteigerung sind die Personen, die mitgeboten haben, die öffentlichen Organe, welche zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge und sonstigen öffentlichen Abgaben berufen sind, sowie alle Anwesenden, die gemäß §§ 171 bis 173 vom Versteigerungstermin zu verständigen waren, vom Richter über die Gründe, aus welchen gegen die Erteilung des Zuschlags Widerspruch erhoben werden kann, zu belehren und sodann zu befragen, ob und aus welchen Gründen sie Widerspruch erheben. Ein Widerspruch gegen die Ertheilung des Zuschlages wird nur berücksichtigt, wenn er im Versteigerungstermine selbst erhoben wird. Dasselbe gilt für das Vorbringen von Thatsachen, durch welche ein erhobener Widerspruch entkräftet werden soll.
 (2) Auf Erklärungen, welche nach Schluss des Versteigerungsprotokolles erfolgen, auf Vorbehalte und unbestimmte Erklärungen, sowie auf einen Widerspruch, der sich auf Umstände stützt, durch welche das Recht des Widersprechenden nicht berührt wird, ist bei der Entscheidung über die Ertheilung des Zuschlages kein Bedacht zu nehmen.
 
 ## § 183
@@ -2371,11 +2372,17 @@ Pfändung.
 (4) Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, daß sie bei der Pfändung anwesend oder vertreten waren oder daß ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird. Eine Ablichtung des Pfändungsprotokolls ist dem betreibenden Gläubiger auf Antrag und gegen Kostenersatz zu übersenden.
 
 ## § 253a
-<!-- {"label":"§ 253a","id":"NOR12038131","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 253a","id":"NOR40066143","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Aufnahme eines Vermögensverzeichnisses
-§ 253a. (1) Der Verpflichtete hat am Vollzugsort dem Vollstreckungsorgan ein Vermögensverzeichnis vorzulegen und es zu unterfertigen, wenn der Vollzug erfolglos geblieben ist, weil beim Verpflichteten keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zu Gunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder welche von dritten Personen in Anspruch genommen werden. Der betreibende Gläubiger kann dem Verpflichteten zur Ermittlung der in Exekution zu ziehenden Sachen Fragen durch das Vollstreckungsorgan stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen.
+**Aufnahme eines Vermögensverzeichnisses**
+§ 253a. (1) Liegen die Voraussetzungen des § 47 Abs. 1 Z 1 vor, so hat das Vollstreckungsorgan am Vollzugsort mit dem Verpflichteten ein Vermögensverzeichnis aufzunehmen. Der betreibende Gläubiger kann dem Verpflichteten zur Ermittlung der in Exekution zu ziehenden Sachen Fragen durch das Vollstreckungsorgan stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen.
 (2) Hat der Verpflichtete zur Begleichung der Forderung einen Scheck zahlungshalber dem Vollstreckungsorgan übergeben, so ist das Vermögensverzeichnis erst aufzunehmen, wenn der rechtzeitig vorgelegte Scheck nicht eingelöst wird.
+
+## § 253b
+<!-- {"label":"§ 253b","id":"NOR40066144","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+
+Kostenersatz für die Beteiligung
+§ 253b. Der betreibende Gläubiger hat keinen Anspruch auf Ersatz der Kosten für die Beteiligung am Exekutionsvollzug, wenn die hereinzubringende Forderung an Kapital 2.000 Euro nicht übersteigt. Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind.
 
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12038132","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2691,10 +2698,10 @@ Erteilung des Zuschlags
 (Anm.: Abs. 3 aufgehoben durch Art. VIII Z 36, RGBl. Nr. 118/1914)
 
 ## § 279a
-<!-- {"label":"§ 279a","id":"NOR40058040","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 279a","id":"NOR40066146","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Unauffindbarkeit der Pfandsachen
-§ 279a. Werden die gepfändeten Gegenstände bei der Überstellung oder der Versteigerung an Ort und Stelle nicht vorgefunden, so hat der Verpflichtete vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden. Das Vollstreckungsorgan hat den Verpflichteten hiezu aufzufordern. §§ 47 und 48 sowie § 49 Abs. 2 sind anzuwenden. Kann dadurch nicht festgestellt werden, wo sich die Sachen befinden, oder ist der Verpflichtete unter Mitnahme der Sachen verzogen und kann das Vollstreckungsorgan durch zumutbare Erhebungen nicht in Erfahrung bringen, wo sich der Verpflichtete aufhält, so wird die Exekution hinsichtlich der nicht vorgefundenen Sachen erst fortgesetzt, sobald der Gläubiger bekannt gibt, wo sich diese Gegenstände befinden. Dies hat das Vollstreckungsorgan dem betreibenden Gläubiger mitzuteilen.
+**Unauffindbarkeit der Pfandsachen**
+§ 279a. Werden die gepfändeten Gegenstände bei der Überstellung oder der Versteigerung an Ort und Stelle nicht vorgefunden, so hat der Verpflichtete vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden. Das Vollstreckungsorgan hat den Verpflichteten hiezu aufzufordern. § 47 Abs. 2 über die Belehrung, die Protokolleinsicht und die Bestätigung durch den Verpflichteten sowie § 48 und § 346a Abs. 2 sind anzuwenden. Kann dadurch nicht festgestellt werden, wo sich die Sachen befinden, oder ist der Verpflichtete unter Mitnahme der Sachen verzogen und kann das Vollstreckungsorgan durch zumutbare Erhebungen nicht in Erfahrung bringen, wo sich der Verpflichtete aufhält, so wird die Exekution hinsichtlich der nicht vorgefundenen Sachen erst fortgesetzt, sobald der Gläubiger bekannt gibt, wo sich diese Gegenstände befinden. Dies hat das Vollstreckungsorgan dem betreibenden Gläubiger mitzuteilen.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR40041584","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -2945,13 +2952,13 @@ hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleib
 (2) Abs. 1 gilt entsprechend für gepfändete Vergütungen, die dem Verpflichteten für die Gewährung einer Wohngelegenheit oder für die sonstige Benützung einer Sache geschuldet werden, aber zu einem nicht unwesentlichen Teil auch als Entgelt für Arbeitsleistungen, die vom Verpflichteten erbracht wurden, anzusehen sind.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40041596","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 292","id":"NOR40066150","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Zusammenrechnung - Sachleistungen
+**Zusammenrechnung – Sachleistungen**
 § 292. (1) Hat der Verpflichtete gegen einen Drittschuldner mehrere beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat sie der Drittschuldner zusammenzurechnen.
 (2) Hat der Verpflichtete gegen verschiedene Drittschuldner beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat das Gericht auf Antrag die Zusammenrechnung anzuordnen.
 (3) Bei der Zusammenrechnung mehrerer beschränkt pfändbarer Geldforderungen gegen verschiedene Drittschuldner sind die unpfändbaren Grundbeträge in erster Linie für die Forderung zu gewähren, die die wesentliche Grundlage der Lebenshaltung des Verpflichteten bildet. Das Gericht hat den Drittschuldner zu bezeichnen, der die unpfändbaren Grundbeträge zu gewähren hat.
-(4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten hat jedoch von den Geldforderungen mindestens der halbe Grundbetrag nach § 291a Abs. 1 oder § 291b Abs. 2 zu verbleiben.
+(4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten hat jedoch von den Geldforderungen mindestens der halbe allgemeine Grundbetrag nach § 291a Abs. 1 oder § 291b Abs. 2 in Verbindung mit § 291a Abs. 1 zu verbleiben.
 (5) Das Exekutionsgericht hat den Wert der Sachleistungen bei einer Zusammenrechnung
 - 1. nach Abs. 1 auf Antrag,
 - 2. nach Abs. 2 von Amts wegen zugleich mit der Anordnung der Zusammenrechnung
@@ -3083,13 +3090,13 @@ In diesen Fällen hat jede Partei ihre Kosten selbst zu tragen.
 (4) Ein Übereinkommen, wodurch eine Forderung bei ihrer Begründung oder später die Eigenschaft einer Forderung anderer Art beigelegt wird, um sie ganz oder teilweise der Exekution oder der Veranschlagung bei Berechnung des der Exekution unterliegenden Teiles von Gesamtbezügen zu entziehen, ist ohne rechtliche Wirkung.
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR12021240","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 294","id":"NOR40066151","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Pfändung.
-§. 294.
+**Pfändung.**
+**§. 294.**
 (1) Die Exekution auf Geldforderungen des Verpflichteten erfolgt durch Pfändung und Überweisung. Sofern nicht die Bestimmung des § 296 zur Anwendung kommt, geschieht die Pfändung dadurch, dass das Gericht, welches die Execution bewilligt, dem Drittschuldner verbietet, an den Verpflichteten zu bezahlen. Zugleich ist dem Verpflichteten selbst jede Verfügung über seine Forderung sowie über das für dieselbe etwa bestellte Pfand und insbesondere die Einziehung der Forderung zu untersagen. Ihm ist aufzutragen, bei beschränkt pfändbaren Geldforderungen unverzüglich dem Drittschuldner allfällige Unterhaltspflichten und das Einkommen der Unterhaltsberechtigten bekanntzugeben.
 (2) Sowohl dem Drittschuldner wie dem Verpflichteten ist hiebei mitzutheilen, dass der betreibende Gläubiger an der betreffenden Forderung ein Pfandrecht erworben hat. Die Zustellung des Zahlungsverbotes ist nach den Vorschriften über die Zustellung von Klagen vorzunehmen.
-(3) Die Pfändung ist mit Zustellung des Zahlungsverbotes an den Drittschuldner als bewirkt anzusehen.
+(3) Die Pfändung ist mit Zustellung des Zahlungsverbotes an den Drittschuldner als bewirkt anzusehen. Wird das Zahlungsverbot einem Konzernunternehmen zugestellt, das nicht Schuldner der im Exekutionsantrag genannten Forderung ist und ist Schuldner dieser Forderung ein anderes Unternehmen im selben Konzern, so ist der Empfänger des Zahlungsverbots berechtigt, dieses und den Auftrag zur Drittschuldnererklärung auf Gefahr des betreibenden Gläubigers an das andere Konzernunternehmen weiterzuleiten. Er hat den betreibenden Gläubiger von der Weiterleitung zu verständigen.
 (4) Der Drittschuldner kann das Zahlungsverbot mit Rekurs anfechten oder dem Exekutionsgericht anzeigen, daß die Exekutionsführung nach den darüber bestehenden Vorschriften unzulässig sei.
 
 ## § 294a
@@ -3139,13 +3146,13 @@ Pfändung.
 Ein für die gepfändete Forderung bestelltes Handpfand ist auf Antrag des betreibenden Gläubigers in Verwahrung zu nehmen (§. 259). Der Antrag auf Einleitung der Verwahrung kann mit dem Antrage auf Bewilligung der Forderungspfändung verbunden oder abgesondert nach Bewilligung der Pfändung beim Executionsgerichte gestellt werden.
 
 ## § 299
-<!-- {"label":"§ 299","id":"NOR12037742","since":"1994-10-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 299","id":"NOR40066152","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Umfang des Pfandrechts
-§. 299.
-(1) Das Pfandrecht, welches durch die Pfändung einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erworben wird, erstreckt sich auch auf die nach der Pfändung fällig werdenden Bezüge, das an einer verzinslichen Forderung erwirkte Pfandrecht auf die nach der Pfändung fällig werdenden Zinsen. Wird ein Arbeitsverhältnis oder ein anderes Rechtsverhältnis, das einer in fortlaufenden Bezügen bestehenden Forderung zugrunde liegt, nicht mehr als sechs Monate unterbrochen, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die gegen denselben Drittschuldner nach der Unterbrechung entstehenden und fällig werdenden Forderungen. Es gilt auch als Unterbrechung, wenn der Anspruch neuerlich geltend zu machen ist.
-(2) Durch Pfändung eines Diensteinkommens wird insbesondere auch dasjenige Einkommen getroffen, welches der Verpflichtete infolge einer Erhöhung seiner Bezüge, infolge Übertragung eines neuen Amtes, Versetzung in ein anderes Amt oder infolge Versetzung in den Ruhestand erhält. Diese Bestimmung findet jedoch auf den Fall der Änderung des Dienstherrn keine Anwendung. Sinkt das Diensteinkommen unter den unpfändbaren Betrag, erreicht es aber innerhalb von drei Jahren wieder diesen Betrag, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die erhöhten Bezüge. Diese Bestimmungen gelten hinsichtlich der Erhöhung der Bezüge und des Satzes 3 auch für andere Forderungen, die in fortlaufenden Bezügen bestehen.
-(3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbots, aber innerhalb von drei Jahren danach den unpfändbaren Betrag übersteigt.
+**Umfang des Pfandrechts**
+**§. 299.**
+(1) Das Pfandrecht, welches durch die Pfändung einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erworben wird, erstreckt sich auch auf die nach der Pfändung fällig werdenden Bezüge, das an einer verzinslichen Forderung erwirkte Pfandrecht auf die nach der Pfändung fällig werdenden Zinsen. Wird ein Arbeitsverhältnis oder ein anderes Rechtsverhältnis, das einer in fortlaufenden Bezügen bestehenden Forderung zugrunde liegt, nicht mehr als ein Jahr unterbrochen, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die gegen denselben Drittschuldner nach der Unterbrechung entstehenden und fällig werdenden Forderungen. Es gilt auch als Unterbrechung, wenn der Anspruch neuerlich geltend zu machen ist. Eine Karenzierung ist jedoch keine Unterbrechung.
+(2) Durch Pfändung eines Diensteinkommens wird insbesondere auch dasjenige Einkommen getroffen, welches der Verpflichtete infolge einer Erhöhung seiner Bezüge, infolge Übertragung eines neuen Amtes, Versetzung in ein anderes Amt oder infolge Versetzung in den Ruhestand erhält. Diese Bestimmung findet jedoch auf den Fall der Änderung des Dienstherrn keine Anwendung. Sinkt das Arbeitseinkommen unter den unpfändbaren Betrag, übersteigt es aber wieder diesen Betrag, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die erhöhten Bezüge. Diese Bestimmungen gelten hinsichtlich der Erhöhung der Bezüge und des Satzes 3 auch für andere Forderungen, die in fortlaufenden Bezügen bestehen.
+(3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbots, aber später den unpfändbaren Betrag übersteigt.
 
 ## § 299a
 <!-- {"label":"§ 299a","id":"NOR12021247","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3207,10 +3214,10 @@ In diesen Beträgen ist die Umsatzsteuer enthalten.
 (2) Der Antrag auf Überweisung ist mit dem Antrag auf Bewilligung der Pfändung zu verbinden. Über diese Anträge hat das Gericht zugleich zu entscheiden.
 
 ## § 303a
-<!-- {"label":"§ 303a","id":"NOR12038177","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 303a","id":"NOR40066153","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Besonderheiten im vereinfachten Bewilligungsverfahren
-§ 303a. Wurde die Forderungsexekution im vereinfachten Bewilligungsverfahren bewilligt, so darf an den betreibenden Gläubiger erst vier Wochen nach Zustellung des Zahlungsverbots an den Drittschuldner geleistet oder der Betrag hinterlegt werden. Dies ist dem Drittschuldner bekanntzugeben.
+**Besonderheiten im vereinfachten Bewilligungsverfahren**
+§ 303a. Wurde die Forderungsexekution im vereinfachten Bewilligungsverfahren bewilligt, so darf an den betreibenden Gläubiger erst vier Wochen nach Zustellung des Zahlungsverbots an den Drittschuldner geleistet oder der Betrag hinterlegt werden. Dies ist dem Drittschuldner bekanntzugeben. Der Drittschuldner kann mit der Leistung oder Hinterlegung bis zum nächsten Auszahlungstermin zuwarten, nicht jedoch länger als 8 Wochen.
 
 ## § 304
 <!-- {"label":"§ 304","id":"NOR12021253","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3588,15 +3595,22 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 (2) In Betreff der Beschlüsse, durch welche die Verwahrung von Gegenständen angeordnet oder ein Verwahrer ernannt wird, gelten die Bestimmungen des §. 289.
 
 ## § 346
-<!-- {"label":"§ 346","id":"NOR40041598","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 346","id":"NOR40066154","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
-Dritter Abschnitt.
-Execution zur Erwirkung von Handlungen
-oder Unterlassungen.
-Herausgabe oder Leistung von beweglichen Sachen.
-§. 346.
-(1) Hat der Verpflichtete bestimmte bewegliche Sachen oder bewegliche Sachen bestimmter Gattung zu übergeben und befinden sich diese in seiner Gewahrsame, so sind sie infolge Auftrages des Executionsgerichtes vom Vollstreckungsorgane dem Verpflichteten wegzunehmen und dem betreibenden Gläubiger gegen Empfangsbestätigung einzuhändigen. Der Vollzugsauftrag erfasst auch die Aufnahme eines Vermögensverzeichnisses nach § 47 Abs. 1.
+**Dritter Abschnitt.**
+**Execution zur Erwirkung von Handlungen oder Unterlassungen.**
+**Herausgabe oder Leistung von beweglichen Sachen.**
+**§. 346.**
+(1) Hat der Verpflichtete bestimmte bewegliche Sachen oder bewegliche Sachen bestimmter Gattung zu übergeben und befinden sich diese in seiner Gewahrsame, so sind sie infolge Auftrages des Executionsgerichtes vom Vollstreckungsorgane dem Verpflichteten wegzunehmen und dem betreibenden Gläubiger gegen Empfangsbestätigung einzuhändigen. Der Vollzugsauftrag erfasst auch die Aufnahme eines Vermögensverzeichnisses nach § 346a.
 (2) Diese Vorschrift findet auch Anwendung, wenn der Verpflichtete Wertpapiere oder eine bestimmte Quantität von vertretbaren Sachen zu leisten hat.
+
+## § 346a
+<!-- {"label":"§ 346a","id":"NOR40066155","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+
+**Angaben über die herauszugebenden Sachen**
+§ 346a. (1) Wenn die Sachen, wegen deren Herausgabe oder Leistung Exekution geführt wird, beim Verpflichteten nicht vorgefunden werden, hat er vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden, oder dass er sie nicht besitze und auch nicht wisse, wo sie sich befinden.
+(2) Der Verpflichtete kann nach einer Vermögensangabe nach Abs. 1 auf Antrag desselben betreibenden Gläubigers und wegen desselben Anspruchs zur nochmaligen Vermögensangabe vor Gericht nur dann verhalten werden, wenn der betreibende Gläubiger glaubhaft macht, dass sich seither die Sachlage in Bezug auf die Innehabung der Sachen oder das Wissen des Verpflichteten geändert hat.
+(3) Auf die Vermögensangabe sind § 47 Abs. 2 über die Belehrung, die Protokolleinsicht und die Bestätigung durch den Verpflichteten sowie § 48 anzuwenden.
 
 ## § 347
 <!-- {"label":"§ 347","id":"NOR12021297","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4118,7 +4132,7 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 (2) Das Gericht kann die Bestätigung, Abänderung oder Aufhebung der getroffenen Verfügung von der Leistung einer von ihm nach freiem Ermessen zu bestimmenden Sicherheit abhängig machen.
 
 ## § 399
-<!-- {"label":"§ 399","id":"NOR12021352","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 399","id":"NOR40066156","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
 
 **Aufhebung oder Einschränkung der getroffenen Verfügung.**
 **§. 399.**
@@ -4127,7 +4141,7 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 - 2. wenn sich inzwischen die Verhältnisse, in Anbetracht deren die einstweilige Verfügung bewilligt wurde, derart geändert haben, dass es des Fortbestandes dieser Verfügung zur Sicherung der Partei, auf deren Antrag sie bewilligt wurde, nicht mehr bedarf;
 - 3. wenn der Gegner der gefährdeten Partei die ihm vorbehaltene oder eine anderweitige, dem Gerichte genügend erscheinende Sicherheit geleistet hat und sich darüber ausweist;
 - 4. wenn der Anspruch der gefährdeten Partei, für welchen die einstweilige Verfügung bewilligt wurde, berichtigt oder rechtskräftig aberkannt oder dessen Erlöschen rechtskräftig festgestellt wurde.
-(2) Über solche Anträge hat, wenn sie zu einer Zeit gestellt werden, da der Process in der Hauptsache noch anhängig ist, das Processgericht erster Instanz, in allen anderen Fällen das Gericht, bei welchem der Antrag auf Bewilligung der einstweiligen Verfügung angebracht wurde, durch Beschluss zu entscheiden. Der Entscheidung hat eine mündliche Verhandlung vorauszugehen.
+(2) Über solche Anträge hat, wenn sie zu einer Zeit gestellt werden, da der Process in der Hauptsache noch anhängig ist, das Processgericht erster Instanz, in allen anderen Fällen das Gericht, bei welchem der Antrag auf Bewilligung der einstweiligen Verfügung angebracht wurde, durch Beschluss zu entscheiden. Vor der Entscheidung ist die gefährdete Partei einzuvernehmen.
 
 ## § 399a
 <!-- {"label":"§ 399a","id":"NOR12021353","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
