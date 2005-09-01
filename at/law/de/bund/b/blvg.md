@@ -199,7 +199,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40061813","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40067135","since":"2005-09-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist, wird als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule in die Lehrverpflichtung eingerechnet.
@@ -212,7 +212,7 @@ Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 3. als neun Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
 (2b) Die Betreuung einer nach dem Modell "Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik/Bildungsanstalten für Sozialpädagogik unter Mitarbeit von Schülern" eingerichteten Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik oder Bildungsanstalten für Sozialpädagogik oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine Bildungsanstalt und eine berufsbildende mittlere oder höhere Schule angehört, wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule (die Schulen gemeinsam) mehr als 300 Schüler aufweist (aufweisen), nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet.
 (2c) Die Betreuung einer nach dem Modell „Schulbibliothek an berufsbildenden mittleren und höheren Schulen” eingerichteten Schulbibliothek an einer berufsbildenden mittleren oder höheren Schule oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen nur berufsbildende mittlere oder höhere Schulen angehören, wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule (das Schulzentrum) mehr als 300 Schüler aufweist, nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet.
-(2d) Das in den Abs. 2b und 2c für die jeweilige Größenklasse festgelegte Einrechnungsausmaß erhöht sich für die Betreuung von Bibliotheken, zu deren Betreuungsbereich neben anderen Schülern zusätzlich Abendschüler (Schüler an mittleren und höheren Schulen für Berufstätige, § 5 des Schulzeitgesetzes 1985) gehören, sodaß neben den Öffnungszeiten der Schulbibliothek tagsüber auch Öffnungszeiten an bestimmten Abenden erforderlich sind, in folgendem Ausmaß:
+(2d) Das in den Abs. 2a, 2b und 2c für die jeweilige Größenklasse festgelegte Einrechnungsausmaß erhöht sich für die Betreuung von Bibliotheken, zu deren Betreuungsbereich neben anderen Schülern zusätzlich Abendschüler (Schüler an mittleren und höheren Schulen für Berufstätige, § 5 des Schulzeitgesetzes 1985) gehören, sodaß neben den Öffnungszeiten der Schulbibliothek tagsüber auch Öffnungszeiten an bestimmten Abenden erforderlich sind, in folgendem Ausmaß:
 - 1. bei bis zu 100 Abendschülern um eine halbe Wochenstunde der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: eine Stunde),
 - 2. bei 101 bis 200 Abendschülern um eine Wochenstunde der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: zwei Stunden),
 - 3. bei 201 bis 300 Abendschülern um eineinhalb Wochenstunden der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: drei Stunden),
