@@ -631,10 +631,10 @@ Berufung gegen die Senatsentscheidung
 (3) Die Anweisung von Studienbeihilfen hat im bargeldlosen Zahlungsverkehr zu erfolgen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12126260","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 48","id":"NOR40062811","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
 
 Nachweise
-§ 48. (1) Studierende, die in den ersten beiden insgesamt inskribierten Semestern (im ersten Ausbildungsjahr) oder in den ersten beiden Semestern eines an ein Diplomstudium anschließenden Doktoratsstudiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der auf das zweite Semester folgenden Antragsfrist (§ 39 Abs. 2) Nachweise über ihren Studienerfolg vorzulegen. Dies gilt auch für Studierende, die erstmals im zweiten insgesamt inskribierten Semester Studienbeihilfe bezogen haben.
+§ 48. (1) Studierende, die in den ersten beiden insgesamt inskribierten Semestern (im ersten Ausbildungsjahr), in den ersten beiden Semestern eines Magisterstudiums oder in den ersten beiden Semestern eines Doktoratsstudiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der auf das zweite Semester folgenden Antragsfrist (§ 39 Abs. 2) Nachweise über ihren Studienerfolg vorzulegen. Dies gilt auch für Studierende, die erstmals im zweiten inskribierten Semester Studienbeihilfe bezogen haben.
 (2) Die Nachweise gemäß Abs. 1 müssen zum Ausschluß der Rückzahlungsverpflichtung wenigstens das halbe Stundenausmaß jener Nachweise umfassen, die für den weiteren Bezug von Studienbeihilfe gefordert werden. Studierende an medizinisch-technischen Akademien und an Hebammenakademien haben stattdessen eine Bestätigung der Direktion über die erfolgreiche Ablegung wenigstens der Hälfte der vorgeschriebenen Einzelprüfungen vorzulegen.
 (3) Studierende, die im ersten Semester Studienbeihilfe bezogen haben und danach nicht weiter inskribieren oder das Studium nicht unmittelbar fortsetzen, haben zum Ausschluß der Rückzahlungsverpflichtung in der auf das erste Semester folgenden Antragsfrist (§ 39 Abs. 2) Studiennachweise über Prüfungen und Lehrveranstaltungen aus Pflicht- und Wahlfächern ihres Studiums im Umfang von vier Semesterwochenstunden vorzulegen.
 (4) Bezieher von Studienbeihilfe haben der Studienbeihilfenbehörde binnen zwei Wochen nach Kenntnis jeden Sachverhalt zu melden, der ein Ruhen, eine Verminderung oder ein Erlöschen ihres Anspruches auf Studienbeihilfe zur Folge hat.
@@ -667,15 +667,15 @@ Erlöschen des Anspruches
 (5) Bei Studierenden an Fachhochschul-Studiengängen erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem ein vorgeschriebenes Berufspraktikum negativ beurteilt wurde oder in dem der Studierende vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40010160","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 51","id":"NOR40062812","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
 
-Rückzahlung
+**Rückzahlung**
 § 51. (1) Studierende haben zurückzuzahlen:
 - 1. Studienbeihilfenbeträge, deren Zuerkennung erschlichen wurde;
 - 2. Studienbeihilfenbeträge, deren Zuerkennung durch unvollständige oder unwahre Angaben bewirkt wurde;
 - 3. Studienbeihilfenbeträge, die nach dem Eintritt eines gesetzlichen Erlöschensgrundes oder während des Ruhens des Anspruches ausbezahlt wurden;
 - 4. Studienbeihilfenbeträge, für deren Auszahlung die Voraussetzungen durch eine nachträgliche Abänderung des Bewilligungsbescheides weggefallen ist;
-- 5. den gesamten Betrag der erhaltenen Studienbeihilfe, der in den ersten beiden Semestern oder in den ersten beiden Semestern eines an ein Diplomstudium anschließenden Doktoratsstudiums bezogen wurde, wenn nicht wenigstens Studiennachweise in dem in § 48 Abs. 2 festgelegten Ausmaß vorgelegt werden;
+- 5. den gesamten Betrag der erhaltenen Studienbeihilfe, der in den ersten beiden Semestern insgesamt, in den ersten beiden Semestern eines Magisterstudiums oder in den ersten beiden Semestern eines Doktoratsstudiums bezogen wurde, wenn nicht wenigstens Studiennachweise in dem in § 48 Abs. 2 festgelegten Ausmaß vorgelegt werden;
 - 6. den gesamten Betrag der im ersten Semester bezogenen Studienbeihilfe, wenn nach einem Studienabbruch oder einer Studienunterbrechung nicht wenigstens Studiennachweise in dem in § 48 Abs. 3 festgelegten Ausmaß vorgelegt werden.
 (2) Im Falle eines neuen Studienbeihilfenanspruches ist die Rückzahlungsforderung gegen diesen aufzurechnen. Der monatlich durch Aufrechnung einbehaltene Betrag darf 50% der monatlich zustehenden Studienbeihilfe nicht übersteigen. Eine Aufrechnung ist auch vor Rechtskraft des Bescheides über die Rückzahlungsverpflichtung zulässig. Ist eine Aufrechnung nicht möglich, so kann die Schuld bis zu zwei Jahren gestundet und auch die Rückzahlung in Teilbeträgen von nicht mehr als 36 Monatsraten mindestens in der Höhe von 70 Euro monatlich gestattet werden.
 (3) Im Fall des Abs. 1 Z 5 und 6 ist die Rückforderung auf 180 Euro zu verringern, wenn der Studierende
@@ -745,14 +745,12 @@ Studienbeihilfe während Auslandsstudien
 (2) Studierende an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, Land- und forstwirtschaftlichen berufspädagogischen Akademien sowie an medizinisch-technischen Akademien und an Hebammenakademien haben während eines Auslandsstudiums in der Dauer von höchstens zwei Semestern weiterhin Anspruch auf Studienbeihilfe.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40044396","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 54","id":"NOR40062814","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
 
-Beihilfe für ein Auslandsstudium an Universitäten, Universitäten
-der Künste, Fachhochschul-Studiengängen (Fachhochschulen) und
-Theologischen Lehranstalten
+**Beihilfe für ein Auslandsstudium an Universitäten, Universitäten der Künste, Fachhochschul-Studiengängen (Fachhochschulen) und Theologischen Lehranstalten**
 § 54. (1) Zur Unterstützung von Studien an ausländischen Universitäten, Universitäten der Künste, Fachhochschulen und Forschungseinrichtungen haben Studierende, die an Universitäten, Universitäten der Künste, Fachhochschul-Studiengängen (Fachhochschulen) studieren, Anspruch auf Beihilfe für ein Auslandsstudium.
 (2) Voraussetzung ist
-- 1. die Ablegung einer Diplomprüfung oder eines Rigorosums oder, wenn das Studium nur aus einem Studienabschnitt besteht, die Inskription des mindestens fünften Semesters der jeweiligen Studienrichtung und
+- 1. die Ablegung einer Diplomprüfung oder eines Rigorosums oder, wenn das Studium nur aus einem Studienabschnitt besteht, die Inskription des mindestens dritten Semesters der jeweiligen Studienrichtung und
 - 2. eine Dauer des Auslandsstudiums von mindestens drei Monaten.
 
 ## § 55
@@ -767,12 +765,12 @@ Studierende haben
 - 4. dem Antrag die erforderlichen Nachweise beizuschließen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40010165","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40062815","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
 
 **Zuerkennung**
 § 56. (1) Die Höhe der Beihilfe für ein Auslandsstudium beträgt bis zu 582 Euro monatlich. Die Höhe der Beihilfe ist für die einzelnen Staaten vom Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung festzusetzen. Dabei ist auf die durchschnittlichen Mehrkosten Bedacht zu nehmen, die sich aus der Lebensführung und dem Studium im Ausland ergeben.
 (2) Beihilfe für ein Auslandsstudium ist für höchstens insgesamt 20 Monate zu gewähren.
-(3) Die Beihilfe für ein Auslandsstudium wird monatlich ausbezahlt, sobald die Inskriptionsbestätigung für das Auslandsstudium vorgelegt wurde. Dient das Auslandsstudium zur Anfertigung einer Diplomarbeit oder Dissertation, kann an die Stelle der Inskriptionsbestätigung auch eine Bestätigung der ausländischen Forschungseinrichtung treten.
+(3) Die Beihilfe für ein Auslandsstudium wird monatlich ausbezahlt.
 (4) Innerhalb der nächsten nach Abschluss des Auslandsstudiums beginnenden Antragsfrist ist der Studienbeihilfenbehörde ein Studienerfolgsnachweis über die im Ausland betriebenen Studien vorzulegen. Dieser Nachweis wird erbracht durch Bestätigungen der zuständigen akademischen Behörde über erfolgreich absolvierte Prüfungen und Lehrveranstaltungen oder über erfolgreich durchgeführte Arbeiten im Zusammenhang mit der Anfertigung einer Diplomarbeit oder Dissertation. Das Ausmaß der über Lehrveranstaltungen abgelegten Prüfungen hat bei Auslandsstudien von höchstens fünf Monaten mindestens sechs Semesterstunden zu betragen, für Auslandsstudien von mehr als fünf, aber nicht mehr als zehn Monaten mindestens zwölf Semesterstunden, für Auslandsstudien von mehr als zehn, aber nicht mehr als fünfzehn Monaten 18 Semesterstunden, ansonsten 24 Semesterstunden. Wird dieser Studiennachweis nicht erbracht, ist die Beihilfe für ein Auslandsstudium zurückzuzahlen. Sofern im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 87/327/EWG, Amtsblatt Nr. L 166 vom 5. Juni 1987, CELEX-Nr. 387D0327) den im Ausland absolvierten Studien ECTS-Anrechnungspunkte zugeteilt sind, kann der Studienerfolgsnachweis auch dadurch erbracht werden, dass für jeden Monat des Auslandsstudiums mindestens drei ECTS-Anrechnungspunkte nachgewiesen werden.
 (5) Der Anspruch auf Beihilfe für ein Auslandsstudium erlischt mit Ende des Monats, mit dem das Auslandsstudium abgebrochen wurde. Im übrigen sind die Bestimmungen der §§ 50 und 51 anzuwenden.
 (6) Semester eines Auslandsstudiums, für die Studienbeihilfe oder eine Beihilfe für ein Auslandsstudium gewährt wurde, sind in die Anspruchsdauer auf Studienbeihilfe einzurechnen.
@@ -975,7 +973,7 @@ Studienunterstützungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40044412","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 75","id":"NOR40062818","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -1002,6 +1000,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (19) Für Studierende, die nach einem Diplomstudium ein Doktoratsstudium spätestens im Sommersemester 1999 aufgenommen haben, ist § 15 Abs. 3 in der bis 28. Februar 1998 geltenden Fassung anzuwenden.
 (20) § 49 Abs. 1 in der ab 1. September 2003 geltenden Fassung ist auch auf Ansprüche auf Studienbeihilfe in den Studienjahren 2001/02 und 2002/03 anzuwenden.
 (21) Die Funktionsperiode der für das Studienjahr 2000/01 bestellten Senate der Studienbeihilfenbehörde endet mit 31. August 2001.
+(22) Der Nachweis des günstigen Studienerfolges gemäß § 48 Abs. 1 und 2 ist von Studierenden eines Magisterstudiums zu erbringen, die ihr Magisterstudium ab dem Studienjahr 2005/06 aufgenommen haben.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40044655","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
@@ -1021,7 +1020,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40044418","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 78","id":"NOR40062819","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1047,3 +1046,4 @@ Vollziehung
 (21) § 19 Abs. 4, § 30 Abs. 2 Z 4 und 5, § 32 Abs. 1 Z 4, § 33 Abs. 2, § 40 Abs. 5 Z 12, § 49 Abs. 1, § 50 Abs. 3, 4 und 5, § 52b Abs. 1, 2, 3 und 6, § 53, § 54, § 56a, § 64 Abs. 2, § 75 Abs. 20, § 76 Abs. 1 Z 1 und § 78 Abs. 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2003 treten mit 1. September 2003 in Kraft. § 75 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 tritt mit 13. Jänner 1999 außer Kraft.
 (22) § 57, § 59 Abs. 1, § 61 Abs. 3 und 5, § 65 Abs. 1, § 67 Abs. 2 und 5 sowie § 78 Abs. 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2003 treten mit 1. Jänner 2004 in Kraft.
 (23) § 9, § 15 Abs. 6, § 26 Abs. 1 und Abs. 2 Z 4, § 28, § 32 Abs. 2, § 39 Abs. 1, 5 und 7, § 41 Abs. 5 und 6 sowie § 78 Abs. 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2003 treten mit 1. September 2004 in Kraft.
+(24) § 48 Abs. 1, § 51 Abs. 1 Z 5, § 54 Abs. 2, § 56 Abs. 3, § 75 Abs. 22 und § 78 Abs. 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2005, treten am 1. September 2005 in Kraft.
