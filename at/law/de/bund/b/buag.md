@@ -376,6 +376,12 @@ Aufgaben der Verwaltungsorgane
 **Geschäftsordnung**
 § 18. Die näheren Bestimmungen über die Einrichtung und Geschäftsführung der Urlaubs- und Abfertigungskasse und der Verwaltungsorgane der einzelnen Sachbereiche werden durch Geschäftsordnungen geregelt, die von den jeweiligen Ausschüssen zu beschließen und vom Bundesminister für Arbeit und Soziales zu genehmigen sind.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40068666","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+**Ermächtigung**
+§ 18a. Die Urlaubs- und Abfertigungskasse ist ermächtigt, Gesellschaften mit beschränkter Haftung für die Erbringung von Dienstleistungen, die in Zusammenhang mit der Erfüllung ihrer gesetzlichen Aufgaben stehen und diese im Interesse der in den Geltungsbereich dieses Bundesgesetzes fallenden Arbeitnehmer und Arbeitgeber bzw. der jeweiligen Interessenvertretungen verbessern, unterstützen oder ergänzen, zu errichten.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40040285","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
 
@@ -573,6 +579,86 @@ Errichtung einer Mitarbeitervorsorgekasse
 § 33c. (1) Arbeitgeber, die Betriebe (Unternehmungen) gemäß § 2 Abs. 2 betreiben und Arbeitnehmer gemäß § 1 beschäftigen, für die hinsichtlich des Abfertigungsanspruchs gemäß § 33a das BMVG anzuwenden ist, sind verpflichtet, für diese Arbeitnehmer jedenfalls der Mitarbeitervorsorgekasse nach § 33b beizutreten; §§ 9, 10 und 12 BMVG kommen nicht zur Anwendung; § 11 BMVG ist mit der Maßgabe anzuwenden, dass an die Stelle des Beitrittsvertrages eine Information der Mitarbeitervorsorgekasse für diese Arbeitgeber tritt, die die in § 11 Abs. 2 Z 2 sowie 4 bis 6 festgelegten Punkte beinhaltet.
 (2) Der Mitarbeitervorsorgekasse nach § 33b können auch andere Arbeitgeber bzw. die in Abs. 1 genannten Arbeitgeber bezüglich anderer Arbeitnehmergruppen beitreten, wobei die entsprechenden Bestimmungen des BMVG anzuwenden sind.
 
+## § 33d
+<!-- {"label":"§ 33d","id":"NOR40068670","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+**Abschnitt VIb**
+**Sonderbestimmungen für den Urlaub bei Entsendung**
+**Geltungsbereich**
+§ 33d. (1) Die Bestimmungen dieses Abschnittes gelten für die Beschäftigung von Arbeitnehmern im Sinne des Abschnittes I, die von einem Arbeitgeber ohne Sitz in Österreich
+- 1. zur fortgesetzten Arbeitsleistung oder
+- 2. im Rahmen einer Arbeitskräfteüberlassung
+nach Österreich entsandt werden.
+(2) Als Entsendung im Sinne dieses Gesetzes gilt auch die Beschäftigung von Arbeitnehmern im Sinne des Abschnittes I mit gewöhnlichem Arbeitsort in Österreich, die von einem Arbeitgeber ohne Sitz in Österreich zur Arbeitsleistung in Österreich aufgenommen werden.
+
+## § 33e
+<!-- {"label":"§ 33e","id":"NOR40068671","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+**Urlaubsanspruch**
+§ 33e. Ein Arbeitnehmer gemäß § 33d hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Entsendung nach Österreich zwingend Anspruch auf bezahlten Urlaub nach Abschnitt II.
+
+## § 33f
+<!-- {"label":"§ 33f","id":"NOR40068672","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+**Urlaubsentgelt**
+§ 33f. (1) Der Arbeitnehmer hat während des Urlaubs Anspruch auf das Urlaubsentgelt (Urlaubsgeld zuzüglich Urlaubszuschuss). Die Bestimmungen des Abschnittes II sind anzuwenden, soweit im Folgenden nichts anderes bestimmt ist.
+(2) Der Anspruch entsteht im Ausmaß jener Anwartschaften, für die der Arbeitgeber die gemäß § 21 festgesetzten Zuschläge entrichtet. Dieser Anspruch richtet sich gegen die Urlaubs- und Abfertigungskasse.
+(3) Im Falle des Urlaubsverbrauchs während der Entsendung hat der Arbeitnehmer unter Nachweis der Urlaubsvereinbarung den Anspruch nach Abs. 2 bei der Urlaubs- und Abfertigungskasse geltend zu machen. Der Arbeitgeber kann unter Nachweis der Urlaubsvereinbarung den Anspruch nach Abs. 2 für den Arbeitnehmer bei der Urlaubs- und Abfertigungskasse geltend machen. Das Urlaubsentgelt ist dem Arbeitnehmer direkt auszuzahlen. Dies gilt auch für den Fall des Urlaubsverbrauches durch den Arbeitnehmer innerhalb von sechs Monaten nach Beendigung der Entsendung, sofern das Arbeitsverhältnis mit dem entsendenden Arbeitgeber noch aufrecht ist.
+(4) Wird kein Urlaub nach Abs. 3 in Anspruch genommen, so hat der Arbeitnehmer Anspruch auf Abfindung im Ausmaß der bereits erworbenen Anwartschaften, wenn er seit mindestens sechs Monaten in keinem Arbeitsverhältnis mehr steht, auf das dieses Bundesgesetz Anwendung findet. Der Anspruch richtet sich gegen die Urlaubs- und Abfertigungskasse und ist vom Arbeitnehmer geltend zu machen. Wird der Arbeitnehmer vor Fälligkeit des Anspruchs auf Abfindung neuerlich nach Österreich entsendet oder geht er sonst ein Arbeitsverhältnis nach diesem Bundesgesetz ein, so werden die Ansprüche auf Urlaubsentgelt gegenüber der Urlaubs- und Abfertigungskasse zusammengerechnet.
+(5) Für die Geltendmachung eines Anspruchs auf Urlaubsentgelt sind die Ansprüche begründenden Umstände (Vorliegen eines diesem Bundesgesetz unterliegenden Arbeitsverhältnisses, Dauer der Beschäftigung in Österreich) nachzuweisen. Wird das Urlaubsentgelt für einen sechswöchigen Urlaub geltend gemacht, so sind auch die diesen Höheranspruch begründenden Beschäftigungszeiten, auch wenn sie im Ausland erbracht worden sind, nachzuweisen.
+(6) Die Urlaubs- und Abfertigungskasse hat bei Geltendmachung eines Anspruchs auf Urlaubsentgelt sowohl den Arbeitnehmer als auch dessen Arbeitgeber zu informieren über:
+- 1. Höhe des Urlaubsentgelts,
+- 2. Auszahlung des Urlaubsentgelts,
+- 3. Anzahl der damit finanzierten Urlaubstage.
+
+## § 33g
+<!-- {"label":"§ 33g","id":"NOR40068673","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+Meldepflicht
+§ 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33c beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 hat zu umfassen:
+- 1. Name und Anschrift des Arbeitgebers,
+- 2. bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung Name und Anschrift des Beschäftigers,
+- 3. Name des mit der Ausübung des Weisungsrechts des Arbeitgebers gegenüber den entsandten Arbeitnehmern Beauftragten,
+- 4. Name und Anschrift des inländischen Auftraggebers (Generalunternehmers),
+- 5. Namen, Anschriften, Geburtsdaten und Sozialversicherungsnummern der nach Österreich entsandten Arbeitnehmer,
+- 6. Beginn und voraussichtliche Dauer der Beschäftigung in Österreich,
+- 7. tatsächliche Beendigung der Beschäftigung in Österreich,
+- 8. die Höhe des dem einzelnen Arbeitnehmer gebührenden Entgelts,
+- 9. Ort der Beschäftigung in Österreich (auch andere Einsatzorte in Österreich),
+- 10. die Art der Tätigkeit und Verwendung des Arbeitnehmers.
+(2) Für die Pflicht zur Erstmeldung gemäß § 22 Abs. 1 eines Arbeitgebers mit Sitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes gilt bei einer Entsendung zur Erbringung einer fortgesetzten Arbeitsleistung § 7b Abs. 3 und 4 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, in der jeweils geltenden Fassung. Bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung gilt § 17 Abs. 2 und 3 Arbeitskräfteüberlassungsgesetz (AÜG), BGBl. Nr. 196/1988, in der jeweils geltenden Fassung. Die Erstattung der Meldung gemäß § 7b Abs. 3 und 4 AVRAG oder § 17 Abs. 2 und 3 AÜG gilt als Erstmeldung gemäß § 22 Abs. 1. In der Folge hat der Arbeitgeber Meldungen gemäß § 22 Abs. 2 und 3 zu erstatten.
+(3) Erstattet ein Arbeitgeber ohne Sitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes eine Erstmeldung gemäß Abs. 1, so hat die Urlaubs- und Abfertigungskasse eine Abschrift dieser Meldung
+- 1. an die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen,
+- 2. an die regionale Geschäftsstelle des Arbeitsmarktservice, in dessen Sprengel der Beschäftigungsort liegt,
+- 3. bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung an die zuständige Gewerbebehörde
+zu übermitteln.
+(4) Der Beauftragte nach Abs. 1 Z 3 gilt als Zustellungsbevollmächtigter im Sinne des § 8a des Zustellgesetzes, BGBl. Nr. 200/1982, in der jeweils geltenden Fassung, unabhängig davon, ob dieser einen Hauptwohnsitz im Inland hat, soweit eine Zustellung von Schriftstücken im Sinne des § 1 Abs. 1 des Zustellgesetzes an den Arbeitgeber im Inland oder mangels entsprechender Übereinkommen im Ausland nicht vorgenommen werden kann.
+
+## § 33h
+<!-- {"label":"§ 33h","id":"NOR40068674","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+**Entrichtung der Zuschläge**
+§ 33h. (1) Für die Entrichtung der Zuschläge gelten § 21a, § 22 Abs. 4 bis 5 sowie § 25 Abs. 1 und 2.
+(2) Kommt der Arbeitgeber der Verpflichtung zur Zuschlagsentrichtung nicht nach, so hat die Urlaubs- und Abfertigungskasse die offenen Zuschläge im Gerichtsweg einzuklagen. Die Urlaubs- und Abfertigungskasse ist berufen, alle zur Einbringung der Zuschlagsleistungen erforderlichen und zweckmäßigen Maßnahmen zu treffen.
+(3) Zuständiges Gericht ist das Arbeits- und Sozialgericht Wien.
+
+## § 33i
+<!-- {"label":"§ 33i","id":"NOR40068675","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+
+**Andere Sozial- oder Urlaubskassen**
+§ 33i. (1) Die Urlaubs- und Abfertigungskasse ist ermächtigt, mit vergleichbaren, auf Gesetz oder Kollektivvertrag beruhenden Einrichtungen in einem anderen Land, die den Urlaubsanspruch bzw. dessen Abwicklung betreffen (Urlaubs- oder Sozialkassen), eine Vereinbarung abzuschließen, die folgende Grundsätze zu berücksichtigen hat:
+- 1. das Ausmaß des bezahlten Jahresurlaubs in diesem Land muss im Wesentlichen dem Jahresurlaubsausmaß nach § 4 Abs. 1 entsprechen;
+- 2. die Einbeziehung des Arbeitgebers und des nach Österreich entsandten Arbeitnehmers in das jeweilige Sozial- oder Urlaubskassensystem muss auch während der Beschäftigung in Österreich in vollem Umfang aufrecht bleiben; es darf insbesonders wegen der Beschäftigung in Österreich nicht zu einer Kürzung des Urlaubsanspruchs des Arbeitnehmers, des Anspruchs auf Entgelt während des Urlaubs oder der Zuschlagsverpflichtung des Arbeitgebers kommen;
+- 3. die Einbeziehung des Arbeitgebers und des nach Österreich entsandten Arbeitnehmers in das jeweilige Sozial- oder Urlaubskassensystem befreit den Arbeitgeber von der Verpflichtung zur Leistung von Zuschlägen an die Urlaubs- und Abfertigungskasse;
+- 4. der entsandte Arbeitnehmer erwirbt keine Ansprüche gegen die Urlaubs- und Abfertigungskasse;
+- 5. Arbeitgeber und Arbeitnehmer, die in den Geltungsbereich der Urlaubsregelungen dieses Bundesgesetzes fallen und gemäß § 1 Abs. 4 auch bei Entsendung in das Ausland im System der Urlaubs- und Abfertigungskasse verbleiben, dürfen hinsichtlich des Urlaubsanspruches nicht in das Sozial- oder Urlaubskassensystem einbezogen werden (Gegenseitigkeit).
+(2) Für den Geltungsbereich und die Geltungsdauer einer Vereinbarung nach Abs. 1 unterliegen die davon betroffenen Arbeitgeber und deren nach Österreich entsandten Arbeitnehmern nicht den Bestimmungen der §§ 33f Abs. 2 bis 6 und 33h.
+(3) Die Urlaubs- und Abfertigungskasse ist ermächtigt, zum Zwecke der Vollziehung und der Überprüfung der Einhaltung einer Vereinbarung mit einer ausländischen Sozial- oder Urlaubskasse die dafür notwendigen Daten auszutauschen. Das sind Daten
+- 1. zur Identität des Arbeitgebers einschließlich der Betriebsart,
+- 2. zur Identität des Arbeitnehmers einschließlich dessen Tätigkeit,
+- 3. über die Einbeziehung in das Urlaubskassenverfahren einschließlich An- und Abmeldung.
+(4) Liegt keine Vereinbarung gemäß Abs. 1 vor, so unterliegen ein Arbeitgeber und dessen nach Österreich entsandter Arbeitnehmer nicht den Bestimmungen der §§ 33f Abs. 2 bis 6 und 33h, wenn der Arbeitgeber und dessen nach Österreich entsandter Arbeitnehmer im Staat des Sitzes des Arbeitgebers einem vergleichbaren Sozial- oder Urlaubskassensystem unterliegen, das einen im Wesentlichen gleichwertigen Jahresurlaubsanspruch gewährleistet. Abs. 1 Z 1 bis 4 gelten sinngemäß.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40040305","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
 
@@ -609,16 +695,6 @@ Errichtung einer Mitarbeitervorsorgekasse
 (2) Gemäß Abs. 1 treten insbesondere außer Kraft:
 - 1. Das Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, in der Fassung der Bundesgesetze BGBl. Nr. 108/1958, 270/1961, 311/1964, 68/1966, 408/1968 und 317/1971.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
-
-## § 39a
-<!-- {"label":"§ 39a","id":"NOR40040311","since":"1998-07-01"} -->
-
-Übergangsbestimmungen
-§ 39a. (1) Für die Winterfeiertage im Zeitraum zwischen 24. Dezember 1996 und 6. Jänner 1997 gelten die Bestimmungen des Abschnitts IIIa sinngemäß mit der Maßgabe, daß der Anspruch auf Winterfeiertagsvergütung nach §§ 13i und 13j nur in einem um 50% reduzierten Ausmaß besteht.
-(2) Im Kalenderjahr 1996 erfolgt die Vorschreibung und Einhebung von Zuschlägen für die Vergütung der Winterfeiertage 1996/1997 beginnend mit dem Zuschlagszeitraum 96/07. Die Vorschreibung kann nach Maßgabe der technischen und administrativen Möglichkeiten der Urlaubs- und Abfertigungskasse auch für mehrere Zuschlagszeiträume gemeinsam erfolgen.
-(3) Für die Festsetzung des Zuschlags für das Geschäftsjahr 1996, das bis 31. März 1997 reicht, gilt § 13k Abs. 4 mit der Maßgabe, daß der für die Winterfeiertage 1996/1997 zu erwartende Aufwand auf Grund der durchschnittlichen Zahl der Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a und unter Berücksichtigung des Abs. 1 zu schätzen ist.
-(4) Im Kalenderjahr 1996 gilt hinsichtlich der Anwendung des § 6 Abs. 4, daß die darin als nicht anwartschaftsbegründend bezeichneten Beschäftigungswochen unter den Voraussetzungen des § 6 Abs. 1 bis 3 als Anwartschaftswochen gelten und für sie die Hälfte des Zuschlags für den Sachbereich der Urlaubsregelung zu entrichten ist.
-(5) Für die Betriebe der Wildbach- und Lawinenverbauung erfolgt die Vorschreibung und Einhebung der mit Verordnung BGBl. II Nr. 120/1998 festgesetzten Zuschläge für den Sachbereich der Winterfeiertagsregelung ab einschließlich dem Zuschlagszeitraum 98/7. Hinsichtlich der Anwendung des § 6 Abs. 4 und 5 für die Winterfeiertage 1998/1999 gilt für Arbeitnehmer in diesen Betrieben, daß als Kalenderjahr im Sinne des § 6 Abs. 4 und als erstes Kalenderjahr im Sinne des § 6 Abs. 5 jeweils das Jahr 1998 heranzuziehen ist.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40068677","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
