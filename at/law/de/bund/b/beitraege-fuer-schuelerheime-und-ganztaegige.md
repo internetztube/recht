@@ -132,7 +132,7 @@ Höhe des Betreuungs- und Nächtigungsbeitrages
 (2) Sofern die Beiträge gemäß § 7a Abs. 1 Z 1 bis 3 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter und für das Schuljahr 2002/2003 ein gegenüber dem Schuljahr 2001/2002 um 10 vH erhöhter Beitrag zu entrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40023268","since":"2001-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40069256","since":"2005-09-02","amended_by":"BGBl. II Nr. 283/2005"} -->
 
 4. ABSCHNITT
 Schlussbestimmungen
@@ -142,3 +142,4 @@ Schlussbestimmungen
 - 3. hinsichtlich der 3., 7. und 11. Schulstufe mit 1. September 1996,
 - 4. hinsichtlich der 4., 8. und 12. Schulstufe mit 1. September 1997 und 5. hinsichtlich der 13. Schulstufe mit 1. September 1998 in Kraft.
 (2) § 1 Abs. 1 Z 1, § 2, § 4 Abs. 5, § 5, § 6 Abs. 2, die Abschnitte 2a und 3 (§ 7a, § 7b, § 8 samt Überschriften), die Überschrift des Abschnitts 4 sowie § 8a samt Überschrift dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 301/2001 treten mit 1. September 2001 in Kraft.
+(3) § 7 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2005 tritt mit 1. September 2005 in Kraft.
