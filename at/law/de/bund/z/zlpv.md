@@ -829,11 +829,10 @@ Motorflugzeugpiloten.
 § 62. Bei der praktischen Prüfung (§ 19) zur Erlangung einer Instrumentenflugberechtigung hat der Bewerber die in Anhang IV-4 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40056054","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"§ 63","id":"NOR40069342","since":"2005-09-08","amended_by":"BGBl. II Nr. 290/2005"} -->
 
-§ 63. Verlängerung und Erneuerung der
-Instrumentenflugberechtigung.
-(1) Für die Verlängerung der in § 59 bezeichneten Berechtigung hat der Bewerber nachzuweisen, dass er innerhalb der letzten Gültigkeitsperiode (§ 10 Abs. 2) einen einwandfreien Überprüfungsflug in Entsprechung mit Anhang IV-4 unter Aufsicht eines Motorflugzeuglehrers mit der Instrumentenflugberechtigung ausgeführt hat.
+**§ 63. Verlängerung und Erneuerung der Instrumentenflugberechtigung.**
+(1) Für die Verlängerung der in § 59 bezeichneten Berechtigung hat der Bewerber nachzuweisen, dass er innerhalb der letzten Gültigkeitsperiode (§ 10 Abs. 2) einen einwandfreien Überprüfungsflug in Entsprechung mit Anhang IV-4 unter Aufsicht eines Motorflugzeuglehrers mit der Instrumentenfluglehrberechtigung ausgeführt hat.
 (2) Für die Erneuerung einer ruhenden Berechtigung gemäß § 59 hat der Bewerber seine fachliche Befähigung hiefür bei einer theoretischen Prüfung nach den Bestimmungen der §§ 18 und 61 und bei einer praktischen Prüfung nach den Bestimmungen der §§ 19 und 62 nachzuweisen.
 
 ## § 64
@@ -2026,11 +2025,13 @@ beziehungsweise Paragleiter
 (4) Für die Berechtigungen gemäß den §§ 111g, 111h sowie 111i ist ein gesonderter Zivilluftfahrer-Ausweis, welcher in seiner äußeren Form dem Hänge- beziehungsweise Paragleiterschein gemäß Anhang II entspricht, zu verwenden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40056085","since":"2004-09-11","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"§ 167","id":"NOR40069345","since":"2005-09-08"} -->
 
 In- und Außer-Kraft-Treten
 § 167. (1) § 1, § 15 Abs. 1, § 16 Abs. 3, § 27 Abs. 1 und 4, § 40 Abs. 4, § 52 Abs. 2, § 140, § 146 Abs. 1, § 147, § 153 Abs. 1, die Gliederungsüberschrift vor § 154a, die §§ 154a bis 154d jeweils samt Überschrift und die Anlage II in der Fassung der Verordnung BGBl. II Nr. 442/2003 treten mit 15. September 2003 in Kraft.
 (2) § 1 Abs. 1, 3, 5, 6 und 7, § 2 Abs. 1 und 3, § 5 Abs. 1, § 6 Abs. 1 und 2, § 8 Abs. 1 und 4, § 9, § 10 Abs. 1, 3, 6 und 8, § 11, § 13, § 14 Abs. 3 und 4, § 15 Abs. 1 und 2, § 16 Abs. 3, § 17 Abs. 1, 5 und 7, § 19 Abs. 3, 4, 5 und 6, § 22 Abs. 1 und 2, § 23 samt Überschrift, § 27 Abs. 4, § 29 Abs. 1 und 4, § 30 samt Überschrift, § 31 samt Überschrift, § 32 samt Überschrift, § 33, § 34 Abs. 1, 2 und 3, § 36 Abs. 1 und 2, § 37 Abs. 1 und 2, die §§ 38 bis 40 jeweils samt Überschrift, § 49 Abs. 1 und 3, § 50 Abs. 1 und 3, § 51 samt Überschrift, § 52 Abs. 2, § 53 Abs. 1, § 60 Abs. 1 und 2, § 61 samt Überschrift, § 62 samt Überschrift, § 63 Abs. 1, § 67 samt Überschrift, § 74 samt Überschrift, die §§ 79a bis 79f jeweils samt Überschrift, die Gliederungsüberschrift vor § 111a, die §§ 111a bis 111k jeweils samt Überschrift, § 112 Abs. 2 und 3, § 154b Abs. 1, die Gliederungsüberschrift vor § 159a, § 159a samt Überschrift, § 166a samt Überschrift, Anhang II und Anhang IV in der Fassung der Verordnung BGBl. II Nr. 354/2004 treten mit 15. September 2004 mit der Maßgabe in Kraft, dass für vor dem 15. September 2004 begonnene Ausbildungen die Bestimmungen dieser Verordnung in der Fassung BGBl. II Nr. 442/2003 verbindlich sind.
+(3) § 1 Abs. 3, § 15 Abs. 1, § 27 Abs. 1 und 4, die Abschnittsüberschrift vor § 154a, die Überschrift des § 154a, § 154d und der Anhang II, jeweils in der Fassung der Verordnung BGBl. II Nr. 290/2005, treten mit 1. Oktober 2005 in Kraft.
+(4) § 63 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 290/2005 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12146517","since":"1979-01-01","amended_by":"BGBl. Nr. 549/1978"} -->
