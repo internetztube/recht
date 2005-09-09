@@ -38,11 +38,12 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 - 8. die Verordnung, mit der ÖNORMEN über Bolzensetzgeräte für verbindlich erklärt werden, BGBl. Nr. 290/1989.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40036724","since":"2002-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40069386","since":"2005-09-09","amended_by":"BGBl. II Nr. 293/2005"} -->
 
-In-Kraft-Treten
+**In-Kraft-Treten**
 § 3. (1) Diese Verordnung tritt mit 1. November 2002 in Kraft.
 (2) Folgende Anforderungen gelten erst ab 1. Jänner 2003:
 - 1. Ausrüstung von selbst fahrenden Arbeitsmitteln mit Brandbekämpfungseinrichtungen gemäß § 23 Abs. 8 AM-VO,
 - 2. Einrichtungen zum Schutz der Bediensteten bei mobilen Arbeitsmitteln gemäß § 53 Abs. 1, 3, 6, 11, 12 und 13 AM-VO.
 (3) Gemäß § 98 Abs. 1 und 6 B-BSG wird festgestellt, dass mit 1. November 2002 § 36 und § 37 Abs. 1 bis 5 B-BSG in Kraft treten.
+(4) § 1 in der Fassung BGBl. II Nr. 293/2005 tritt mit 1. Oktober 2005 in Kraft.
