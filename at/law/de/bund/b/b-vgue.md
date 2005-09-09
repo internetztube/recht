@@ -29,8 +29,9 @@ language_status: "official"
 § 2. Gemäß § 87 Abs. 2 B-BSG wird folgende Ausnahme von § 50 Abs. 2, § 55 Abs. 1 und § 56 Abs. 1 B-BSG festgelegt: Bedienstete dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 B-BSG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40003211","since":"2000-02-01"} -->
+<!-- {"label":"§ 3","id":"NOR40069388","since":"2005-09-09","amended_by":"BGBl. II Nr. 294/2005"} -->
 
-Inkrafttreten und Übergangsbestimmungen
+**Inkrafttreten und Übergangsbestimmungen**
 § 3. (1) Diese Verordnung tritt mit 1. Februar 2000 in Kraft.
 (2) Gemäß § 104 Abs. 4 B-BSG wird festgestellt, dass mit Inkrafttreten dieser Verordnung folgende Bestimmungen der Verordnung über die gesundheitliche Eignung von Bediensteten für bestimmte Tätigkeiten, BGBl. Nr. 2/1985, die gemäß § 100 Abs. 3 B-BSG als Bundesgesetz gelten, außer Kraft treten: § 2 Abs. 2 und 3, § 3 Abs. 1 bis 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 sowie die Anlage.
+(3) § 1 in der Fassung BGBl. II Nr. 294/2005 tritt mit 1. Oktober 2005 in Kraft.
