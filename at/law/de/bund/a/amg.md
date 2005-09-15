@@ -541,12 +541,13 @@ anzuschließen. Für homöopathische Arzneispezialitäten, die durch Verdünnung
 (2) Einem Antrag auf Zulassung einer Arzneispezialität im Sinne des § 18 müssen Substanzproben gemäß § 15 Abs. 1 Z 12 nicht beigefügt werden, sofern diese Radionuklide enthalten.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12139692","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 19a","id":"NOR40068748","since":"2005-09-15","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 § 19a. (1) Der Zulassungsinhaber hat dem Bundesminister für Gesundheit und Konsumentenschutz drei bis sechs Monate vor Ablauf von fünf Jahren nach Rechtskraft des Zulassungsbescheides und in der Folge vor Ablauf von jeweils weiteren fünf Jahren nachzuweisen, daß die Zulassungsvoraussetzungen nach dem letzten Stand der Wissenschaften gegeben sind. Darüber hinaus sind vorzulegen
 - 1. ein Bericht darüber, ob und in welchem Umfang sich die Beurteilungsmerkmale für die Arzneispezialität geändert haben, sowie
 - 2. eine Übersicht über den Stand der Angaben zur Arzneimittelüberwachung (Pharmakovigilanz) und alle für die Arzneimittelüberwachung maßgebenden Informationen.
 (2) Die erstmalige Vorlage gemäß Abs. 1 kann auch vor dem in Abs. 1 genannten Zeitpunkt durchgeführt werden. In diesem Fall hat die zweite Vorlage drei bis sechs Monate vor Ablauf von fünf Jahren nach dem für die erste Vorlage gewählten Zeitpunkt, jede weitere vor Ablauf von jeweils weiteren fünf Jahren stattzufinden.
+(3) Der Zulassungsinhaber hat vorzusorgen, dass in seinem Unternehmen eine vollständige Dokumentation aller Zulassungsunterlagen, deren Änderungen, sowie sämtliche Bescheide und amtliche Mitteilungen in Zusammenhang mit dieser Arzneispezialität jederzeit zur Verfügung steht. Dies gilt sinngemäß für den Inhaber einer Genehmigung für den Vertrieb im Parallelimport gemäß § 20a.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12133190","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
@@ -1863,7 +1864,7 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (15) Homöopathische Arzneispezialitäten, die vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 153/2005 registriert wurden, dürfen, sofern § 3 dem nicht entgegen steht, weiterhin in Verkehr gebracht werden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40051412","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 95","id":"NOR40068873","since":"2005-09-15","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -1876,6 +1877,9 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (6b) Der § 41b tritt mit der Maßgabe in Kraft, dass die Meldung gemäß § 41b Abs. 2 bereits unmittelbar nach Kundmachung, die Aufnahme der Tätigkeit dieser Ethikkommissionen gemäß § 41b erst mit 1. Mai 2004 erfolgen darf.
 (7) § 1 Abs. 3 Z 7 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen.
 (8) § 12 Abs. 1 Z 3 und 4 sowie § 57 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2003 treten mit 1. Dezember 2002 in Kraft.
+(8a) § 11 Abs. 1, 2a und 9, § 11a, § 11c Abs. 1 und 3, § 16a Abs. 2, § 19a Abs. 1, § 20a Abs. 1 und 4, § 21 Abs. 1, § 22 Abs. 1, 3 und 4, § 23 Abs. 2, § 24 Abs. 1, 2 Z 6, 3, 5, und 9, § 24a, § 26 Abs. 1, 3, 4 und 5, § 27, § 49 Abs. 1 und 11, § 58 Abs. 3, § 59 Abs. 5, 6 und 7a, § 60 Abs. 2 Z 9, § 63 Abs. 1, § 64 Abs. 2 und 4, § 66, § 67 Abs. 1 und Abs. 1a, § 68 Abs. 1, § 69 Abs. 1, § 70, § 76 Abs. 1 und 4, § 77, § 78 Abs. 1 und 2, § 80 Abs. 3 bis 5, § 85 und § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 treten mit 1. Jänner 2006 in Kraft.
+(8b) § 2a Abs. 7, § 32 Abs. 1 Z 5, § 35 Abs. 2, § 37a Abs. 1, 3 und 4, § 40, § 41a Abs. 6, § 41c Abs. 1, 3 und 4, § 41e Abs. 1, § 46 Abs. 5, § 47 Abs. 8, § 75 Abs. 1, 2 und 3 und § 75a Abs, 1, 2, 3, 4 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 treten mit 1. Jänner 2007 in Kraft.
+(8c) Bereits anhängige Verfahren nach den in Abs. 8a und 8b angeführten Bestimmungen sind nach der bis zum Ablauf des 31. Dezember 2005 bzw. Ablauf des 31. Dezember 2006 in Geltung gestandenen Rechtslage fortzuführen.
 (9) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (10) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
 
