@@ -13,13 +13,14 @@ language_status: "official"
 # Gesundheits- und Ernährungssicherheitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40029374","since":"2002-04-20"} -->
+<!-- {"label":"§ 1","id":"NOR40068986","since":"2005-09-15","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-Erstes Hauptstück
-Allgemeine Bestimmungen
-Ziel des Gesetzes
-§ 1. (1) Zur Wahrung des Schutzes der Gesundheit von Menschen, Tieren und Pflanzen, zur wirksamen und effizienten Evaluierung und Bewertung der Ernährungssicherheit und zur epidemiologischen Überwachung und Abklärung übertragbarer und nicht übertragbarer Infektionskrankheiten beim Menschen werden mit 1. Juni 2002 die "Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH" (im Folgenden als Agentur bezeichnet) errichtet und das Bundesamt für Ernährungssicherheit eingerichtet.
-(2) Zur Wahrung der Sicherheit und der Qualität der Ernährung ist ein hohes Niveau des Gesundheitsschutzes und des Schutzes der Verbraucherinteressen unter Berücksichtigung des Vorsorgeprinzips anzustreben.
+**Erstes Hauptstück**
+**Allgemeine Bestimmungen**
+**Ziel des Gesetzes**
+§ 1. (1) Zur Wahrung des Schutzes der Gesundheit von Menschen, Tieren und Pflanzen, zur wirksamen und effizienten Evaluierung und Bewertung der Ernährungssicherheit und zur epidemiologischen Überwachung übertragbarer und nicht übertragbarer Krankheiten beim Menschen werden mit 1. Juni 2002 die „Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH“ (im Folgenden als Agentur bezeichnet) errichtet und mit 1. Juni 2002 das Bundesamt für Ernährungssicherheit sowie mit 1. Jänner 2006 das Bundesamt für Sicherheit im Gesundheitswesen eingerichtet.
+(2) Zur Wahrung der Sicherheit und der Qualität der Ernährung ist ein hohes Niveau des Gesundheitsschutzes und des Schutzes der Verbraucherinteressen unter Berücksichtigung des Vorsorgeprinzips und unter Beachtung des Standes der Wissenschaften anzustreben.
+(3) Zur Wahrung der Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie zur Bekämpfung übertragbarer und nicht übertragbarer Krankheiten ist ein hohes Niveau des Gesundheitsschutzes unter Beachtung des Standes der Wissenschaften anzustreben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40029375","since":"2002-04-20"} -->
@@ -98,7 +99,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40044427","since":"2003-08-27","amended_by":"BGBl. I Nr. 78/2003"} -->
+<!-- {"label":"§ 8","id":"NOR40068994","since":"2005-09-15","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 Aufgaben der Agentur
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -132,6 +133,7 @@ Aufgaben der Agentur
 - 3. fachliche Stellungnahmen zu innerstaatlichen Gesetzes- und Verordnungsentwürfen;
 - 4. Vertretung der fachlichen Stellungnahmen auf innerstaatlicher Ebene.
 (7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß § 6 oder gemäß Abs. 1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen.
+(8) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in Abs. 1 bis 6 genannten Aufgaben erforderlich und im Sinne einer sparsamen und zweckmäßigen Verwaltungsführung gelegen ist, kann der Bundesminister für Gesundheit und Frauen der Agentur durch Verordnung weitere Aufgaben übertragen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40029382","since":"2002-04-20"} -->
