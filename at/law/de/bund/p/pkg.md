@@ -13,13 +13,13 @@ language_status: "official"
 # Pensionskassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40020965","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40062569","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Eine Pensionskasse ist ein Unternehmen, das nach diesem Bundesgesetz berechtigt ist, Pensionskassengeschäfte zu betreiben.
 (2) Pensionskassengeschäfte bestehen in der rechtsverbindlichen Zusage von Pensionen an Anwartschaftsberechtigte und in der Erbringung von Pensionen an Leistungsberechtigte und Hinterbliebene sowie in der damit verbundenen Hereinnahme und Veranlagung von Pensionskassenbeiträgen (§ 16). Jede Pensionskasse hat Zusagen auf Alters- und Hinterbliebenenversorgung zu gewähren; zusätzlich können Zusagen auf Invaliditätsversorgung gewährt werden. Alterspensionen sind lebenslang, Invaliditätspensionen auf die Dauer der Invalidität und Hinterbliebenenpensionen entsprechend dem Pensionskassenvertrag zu leisten. Die von einer Pensionskasse auszuzahlenden Pensionen dürfen nur dann abgefunden werden, wenn
-- 1. bei Eintritt des Leistungsfalles der Barwert des Leistungsanspruches 9 300 Euro nicht übersteigt oder
-- 2. sich eine Person, die einen Anspruch im Sinne dieses Bundesgesetzes auf eine Witwen- oder Witwerpension hat, wiederverehelicht hat. Die Betragsgrenze der Z 1 gilt in diesem Falle nicht.
+- 1. bei Eintritt des Leistungsfalles der Barwert des Auszahlungsbetrages 9 300 Euro nicht übersteigt oder
+- 2. sich eine Person, die einen Anspruch im Sinne dieses Bundesgesetzes auf eine Hinterbliebenenpension hat, wiederverehelicht hat. Die Betragsgrenze der Z 1 gilt in diesem Falle nicht.
 (2a) Der in Abs. 2 genannte Abfindungsgrenzbetrag von 9 300 Euro vermindert oder erhöht sich jeweils dann in Schritten zu 300 Euro, wenn seine Veränderung auf Grund Valorisierung mit dem entsprechend dem von der Bundesanstalt „Statistik Österreich“ für den Monat Juli eines Kalenderjahres verlautbarten Verbraucherpreisindex 1996 oder des an seine Stelle tretenden Indexes gegenüber dem für den Monat Jänner 2002 verlautbarten Verbraucherpreisindex 1996 den Betrag von 300 Euro übersteigt oder unterschreitet. Der neue Abfindungsgrenzbetrag gilt ab 1. Jänner des auf die Anpassung folgenden Kalenderjahres. Die Finanzmarktaufsichtsbehörde (FMA) hat den neuen Abfindungsgrenzbetrag sowie den Zeitpunkt, ab dem dieser wirksam wird, im Amtsblatt der Österreichischen Finanzverwaltung kundzumachen.
 (3) Pensionskassen dürfen keine Geschäfte betreiben, die nicht mit der Verwaltung von Pensionskassen zusammenhängen.
 (4) Die Bestimmungen dieses Bundesgesetzes finden für Unternehmen der Vertragsversicherung mit Ausnahme des § 43 insoweit keine Anwendung, als sie den Pensionskassengeschäften ähnliche Geschäfte betreiben, die zu den ihnen eigentümlichen Geschäften gehören.
@@ -59,7 +59,7 @@ language_status: "official"
 § 4. Überbetriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte mehrerer Arbeitgeber durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40062571","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40062572","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Begriffsbestimmungen**
 § 5. Im Sinne dieses Bundesgesetzes sind:
@@ -111,7 +111,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 92 Börsegesetz anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40062573","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40062574","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Eigenmittel**
 § 7. (1) Jede Pensionskasse muss im Interesse der Erhaltung ihrer Funktionsfähigkeit jederzeit ihrem Risiko entsprechende Eigenmittel halten. Diese haben jederzeit zumindest 1 vH des Gesamtwertes der Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 1 und 2) abzüglich der durch Versicherungen gemäß § 20 Abs. 1 gedeckten Teile der Verpflichtung zu betragen.
@@ -153,14 +153,16 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (3) Der Geschäftsbetrieb darf erst nach Bewilligung des Geschäftsplanes (§ 20 Abs. 4) aufgenommen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40043821","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40062575","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 § 9. Die Konzession ist zu erteilen, wenn
 - 1. weder die Satzung noch der Geschäftsplan Bestimmungen enthalten, welche die Erfüllung der Verpflichtungen der Pensionskasse oder die ordnungsgemäße Verwaltung der Pensionskasse nicht gewährleisten;
 - 2. die Aktionäre, die wenigstens 10 vH des Grundkapitals der Pensionskasse halten, den im Interesse einer soliden und umsichtigen Führung der Pensionskasse zu stellenden Ansprüchen genügen;
 - 3. die Struktur eines Konzerns, dem Aktionäre, die wenigstens 10 vH des Grundkapitals der Pensionskasse halten, angehören, eine wirksame Aufsicht über die Pensionskasse nicht behindert;
 - 4. die Pensionskasse für einen Kreis von mindestens 1 000 Anwartschafts- und Leistungsberechtigten bestimmt ist;
-- 5. das Eigenkapital gemäß § 7 Abs. 1a Z 1 bis 4 abzüglich eines Bilanzverlustes dem Vorstand uneingeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
+- 5. das Grundkapital
+  - a) für betriebliche Pensionskassen gemäß § 7 AktG und
+  - b) für überbetriebliche Pensionskassen gemäß § 7 Abs. 4 PKG dem Vorstand uneingeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
 - 6. der Sitz der Pensionskasse und ihre Hauptverwaltung im Inland liegen;
 - 7. die Pensionskasse in der Rechtsform einer Aktiengesellschaft betrieben wird;
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 126/1998)
@@ -198,6 +200,42 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (2) Das Erlöschen der Konzession ist von der FMA durch Bescheid festzustellen. § 10 Abs. 2 und 3 gelten sinngemäß.
 (3) Die Zurücklegung der Konzession gemäß Abs. 1 Z 1 ist nur wirksam, wenn sie schriftlich erfolgt und zuvor sämtliche Pensionskassengeschäfte abgewickelt worden sind.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40062576","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Österreichische Pensionskassen in Mitgliedstaaten**
+§ 11a. (1) Eine Pensionskasse darf ihre Tätigkeiten in den Mitgliedstaaten im Wege des freien Dienstleistungsverkehrs oder über eine Zweigstelle ausüben.
+(2) Beabsichtigt eine Pensionskasse mit einem Arbeitgeber im Hoheitsgebiet eines anderen Mitgliedstaates einen Pensionskassenvertrag abzuschließen, hat sie der FMA vor Vertragsabschluss Folgendes anzuzeigen:
+- 1. Den Mitgliedstaat, in dessen Hoheitsgebiet die Tätigkeit ausgeübt werden soll;
+- 2. den Namen des Arbeitgebers;
+- 3. die Hauptmerkmale des für diesen Arbeitgeber zu betreibenden Altersversorgungssystems.
+(3) Beabsichtigt eine Pensionskasse eine Zweigstelle im Hoheitsgebiet eines anderen Mitgliedstaates zu errichten, hat sie dies der FMA unter Anschluss folgender Angaben anzuzeigen:
+- 1. Den Mitgliedstaat, in dessen Hoheitsgebiet die Zweigstelle errichtet werden soll;
+- 2. die Anschrift, unter der die Unterlagen der Pensionskasse im Tätigkeitsmitgliedstaat angefordert werden können und an die die für die verantwortlichen Leiter bestimmten Mitteilungen gerichtet werden können;
+- 3. die Namen der verantwortlichen Leiter der Zweigstelle, die mit einer ausreichenden Vollmacht versehen sein müssen, um die Pensionskasse gegenüber Dritten zu verpflichten und sie bei den Behörden und vor den Gerichten des Tätigkeitsmitgliedstaates zu vertreten.
+(4) Sofern die FMA in Anbetracht des Vorhabens keinen Grund hat, die Angemessenheit der Verwaltungsstruktur und der Finanzlage der Pensionskasse sowie die erforderliche Zuverlässigkeit und fachliche Eignung der Führungskräfte im Verhältnis zu dem in dem Tätigkeitsmitgliedstaat geplanten Vorhaben anzuzweifeln, hat sie die Angaben gemäß Abs. 2 und 3 längstens binnen drei Monaten nach Einlangen aller Angaben der zuständigen Behörde des Tätigkeitsmitgliedstaates zu übermitteln; die Pensionskasse ist von der Übermittlung der Angaben unverzüglich zu verständigen. Liegen die Voraussetzungen für die Übermittlung nicht vor, so hat die FMA gegenüber der Pensionskasse darüber binnen der obigen Frist bescheidmäßig abzusprechen.
+(5) Die Pensionskasse hat der FMA jede Änderung der Bedingungen der Angaben nach Abs. 2 und 3 mindestens einen Monat vor der Durchführung dieser Änderung schriftlich anzuzeigen. Die FMA hat diese Angaben binnen drei Monaten der zuständigen Behörde des Tätigkeitsmitgliedstaates zu übermitteln.
+(6) Die FMA hat der Pensionskasse jene einschlägigen arbeits- und sozialrechtlichen Bestimmungen im Bereich der betrieblichen Altersversorgung, die von der Pensionskasse einzuhalten sind sowie jene Vorschriften mitzuteilen, die gemäß Art. 18 Abs. 7 und Art. 20 Abs. 7 der Richtlinie 2003/41/EG anzuwenden sind, sobald sie diese Informationen von der zuständigen Behörde des Tätigkeitsmitgliedstaates erhalten hat.
+(7) Die Pensionskasse darf die Tätigkeit im betroffenen Mitgliedstaat im Wege des freien Dienstleistungsverkehrs oder über eine Zweigstelle nach Erhalt der Mitteilung gemäß Abs. 6 ausüben. Im Falle der Nichtäußerung der zuständige Behörde des Tätigkeitsmitgliedstaates darf die Pensionskasse die Tätigkeit längstens nach zwei Monaten nach Übermittlung der Angaben durch die FMA gemäß Abs. 3 oder 4 unter Beachtung der einschlägigen arbeits- und sozialrechtlichen Bestimmungen im Bereich der betrieblichen Altersversorgung und aller gemäß Art. 18 Abs. 7 und Art. 20 Abs. 7 der Richtlinie 2003/41/EG anzuwendenden Vorschriften aufnehmen.
+(8) Die FMA hat ein Register zu führen, in dem alle Pensionskassen, die ihre Tätigkeiten in den Mitgliedstaaten im Wege des freien Dienstleistungsverkehrs oder über eine Zweigstelle ausüben, jeweils unter Angabe jener Mitgliedstaaten, in denen sie tätig sind, eingetragen sind.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40062577","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Einrichtungen aus Mitgliedstaaten in Österreich**
+§ 11b. (1) Pensionskassengeschäfte dürfen nach Maßgabe der Abs. 2 bis 9 von einer Einrichtung gemäß § 5 Z 4 in Österreich im Wege des freien Dienstleistungsverkehrs oder über eine Zweigstelle erbracht werden.
+(2) Beabsichtigt eine Einrichtung die Pensionskassenzusage eines Arbeitgebers in Österreich zu verwalten, so erfordert dies eine Mitteilung der zuständigen Behörde des Herkunftsmitgliedstaates über die Angaben gemäß § 11a Abs. 2 Z 2 und 3 an die FMA.
+(3) Bei Errichtung einer Zweigstelle in Österreich kann die FMA die zuständige Behörde des Herkunftsmitgliedstaates um Übermittlung aller Angaben über die Einrichtung gemäß § 11a Abs. 3 Z 2 und 3 ersuchen.
+(4) Nach Übermittlung der Angaben gemäß Abs. 2 hat die FMA binnen zwei Monaten der zuständigen Behörde des Herkunftsmitgliedstaates mitzuteilen, dass von der Einrichtung die einschlägigen arbeits- und sozialrechtlichen Vorschriften, insbesondere
+- 1. § 1, § 2 Z 1, § 3, § 4, § 5, § 6, § 16, § 16a, § 17, § 18 und § 19 BPG und
+- 2. § 1 Abs. 2 und 2a, § 15, § 15a, § 16, § 17, § 18, § 28, § 43 und § 48 einzuhalten sind sowie
+- 3. § 11b, § 19, § 25a Abs. 4, § 30a Abs. 2 und § 25 Abs. 4, 6 und 7 anzuwenden sind.
+(5) Nach der Mitteilung gemäß Abs. 4, spätestens aber nach Ablauf einer zweimonatigen Frist nach der Mitteilung gemäß Abs. 2, darf die Einrichtung gemäß Abs. 1 die Tätigkeit in Österreich in Bezug auf das angezeigte Pensionskassengeschäft erbringen. Für Streitigkeiten zwischen Anwartschafts- und Leistungsberechtigten sowie zwischen beitragleistenden Arbeitgebern und der Einrichtung gemäß § 5 Z 4 aus solchen grenzüberschreitenden Pensionskassengeschäften ist jenes Gericht örtlich zuständig, in dessen Sprengel sich der Sitz des Gerichtes 1. Instanz befindet, das für Streitigkeiten aus dem der Pensionskassenzusage zugrunde liegenden Arbeitsverhältnis zuständig wäre. Die Vereinbarung eines davon abweichenden inländischen Gerichtsstandes ist vorbehaltlich anders lautender Regelungen zulässig. Der Pensionskassenvertrag und alle wesentlichen Unterlagen sind von der Einrichtung gemäß § 5 Z 4, sofern nicht im Kollektivvertrag, in der Betriebsvereinbarung oder in der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz sowie in der Erklärung gemäß § 3 Abs. 2 PKVG oder einer gleichartigen landesgesetzlichen Vorschrift etwas anderes ausdrücklich vereinbart wurde, in deutscher Sprache zur Verfügung zu stellen.
+(6) Die Einrichtung gemäß Abs. 1 hat der FMA jede Änderung der Angaben nach § 11a Abs. 2 mindestens einen Monat vor der Durchführung dieser Änderung schriftlich anzuzeigen. Die FMA kann sich hierzu gemäß Abs. 4 äußern.
+(7) Einrichtungen gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs oder über eine Zweigstelle erbringen, haben die in Abs. 4 genannten Vorschriften und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(8) Die FMA hat die zuständigen Behörden des Herkunftsmitgliedstaates über wesentliche Änderungen der Bestimmungen gemäß Abs. 4 zu informieren, sofern sich diese auf die Tätigkeit einer Einrichtung in Österreich auswirken.
+(9) Die FMA kann die zuständigen Behörden des Herkunftsmitgliedstaates ersuchen, die Bildung eines separaten Abrechnungsverbandes für jene aus der Tätigkeit in Österreich stammenden Verbindlichkeiten und entsprechenden Vermögenswerte zu verlangen, die von einer Einrichtung gemäß Abs. 1 verwaltet werden.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40064715","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
 
@@ -232,11 +270,14 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
 (4) Bei Eintragungen des Eigentums in das Grundbuch ist auf Ansuchen der Pensionskasse ersichtlich zu machen, welcher Veranlagungs- und Risikogemeinschaft der Vermögenswert gewidmet ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40020978","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40062578","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Pensionskassenvertrag**
-§ 15. (1) Der Pensionskassenvertrag ist zwischen der Pensionskasse und dem beitretenden Arbeitgeber abzuschließen. Darin sind entsprechend dem Kollektivvertrag, der Betriebsvereinbarung oder der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz die Ansprüche der Anwartschafts- und Leistungsberechtigten auf Leistungen der Pensionskasse zu regeln.
-(2) Die Festlegung der Pensionskassenbeiträge und der Leistungen hat nach den anerkannten Regeln der Versicherungsmathematik im Geschäftsplan zu erfolgen.
+§ 15. (1) Der Pensionskassenvertrag ist zwischen der Pensionskasse und dem beitretenden Arbeitgeber abzuschließen. Darin sind
+- 1. für Pensionskassenzusagen, die dem Betriebspensionsgesetz unterliegen, entsprechend dem Kollektivvertrag, der Betriebsvereinbarung oder der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz oder
+- 2. für Zusagen aus einem anderen Mitgliedstaat entsprechend den in diesem Mitgliedstaat geltenden einschlägigen arbeits- und sozialrechtlichen Vorschriften
+die Ansprüche der Anwartschafts- und Leistungsberechtigten auf Leistungen der Pensionskasse zu regeln.
+(2) Die Festlegung der Pensionskassenbeiträge und der Leistungen hat zumindest am Bilanzstichtag nach einem hinreichend vorsichtigen versicherungsmathematischen Verfahren entsprechend den anerkannten Regeln der Versicherungsmathematik zu erfolgen und dabei alle Verpflichtungen hinsichtlich der Beiträge und der Leistungen gemäß der Pensionskassenzusage zu berücksichtigen, sodass eine gleichmäßige Finanzierung des Deckungserfordernisses gewährleistet ist.
 (3) Der Pensionskassenvertrag hat - entsprechend der Art der Leistungszusage - insbesondere zu enthalten:
 - 1. Die Höhe der Beitragszahlungen, die der Arbeitgeber zu leisten hat;
 - 2. die Höhe vereinbarter Beitragszahlungen der Arbeitnehmer;
@@ -244,14 +285,17 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
 - 4. die Höhe der Verzugszinsen gemäß § 16 Abs. 3;
 - 5. die Art der Beitrags- oder Leistungsanpassung bei Auftreten von zusätzlichen Deckungserfordernissen;
 - 6. Bestimmungen über die Verpflichtung des Arbeitgebers, der Anwartschafts- und der Leistungsberechtigten, der Pensionskasse sämtliche für die Beiträge, die Anwartschaften und die Pensionsleistungen und deren Änderung maßgebliche Umstände mitzuteilen;
-- 7. die zulässigen Veranlagungsformen;
-- 8. die Grundsätze der Veranlagungspolitik;
-- 9. die Voraussetzungen für Veranlagungen gemäß § 25 Abs. 2 Z 10;
+- 7. der allfällige Ausschluss der Leistung des Mindestertrages durch die Pensionskasse;
+- 8. die zum Zeitpunkt des Abschlusses des Pensionskassenvertrages geltenden Grundsätze der Veranlagungspolitik; dies kann auch durch Beifügung der Erklärung über die Grundsätze der Veranlagungspolitik (§ 25a) als Anhang zum Pensionskassenvertrag erfolgen;
+- 9. die Art der mit der Pensionskassenzusage verbundenen Risiken aus der Veranlagung sowie der versicherungstechnischen Risiken sowie die Aufteilung dieser Risiken auf Pensionskasse, Arbeitgeber, Anwartschaftsberechtigte und Leistungsberechtigte;
 - 10. die Voraussetzungen weiterer Beitragsleistungen des Arbeitnehmers nach Beendigung seines Arbeitsverhältnisses;
 - 11. die Berechnung der unverfallbar gewordenen Anwartschaften bei Ausscheiden eines Anwartschaftsberechtigten während des Jahres;
 - 12. die Voraussetzungen, bei deren Vorliegen ein Arbeitnehmer auch den Arbeitgeberbeitrag leisten kann (§ 6 Betriebspensionsgesetz);
 - 13. die Voraussetzungen für den beitragsfreien Verbleib eines Arbeitnehmers nach Beendigung seines Arbeitsverhältnisses, insbesondere die Art der Kostenberechnung und die Höhe der Kostenanlastung (Verwaltungskostenbeitrag) gegenüber dem Arbeitnehmer;
-- 14. die Art der Kostenberechnung und Höhe der Kostenanlastung (Verwaltungskostenbeitrag) gegenüber dem Arbeitgeber sowie gegenüber dem beitragleistenden Arbeitnehmer für den Fall, daß der Arbeitgeber die Beitragszahlung vorübergehend aus zwingenden wirtschaftlichen Gründen aussetzt oder einschränkt oder die Leistungszusage widerruft;
+- 14. die Art der Kostenberechnung und Höhe der Kostenanlastung (Verwaltungskosten) gegenüber
+  - a) dem Arbeitgeber,
+  - b) den Anwartschafts- und Leistungsberechtigten in der Veranlagungs- und Risikogemeinschaft sowie
+  - c) gegenüber dem beitragleistenden Arbeitnehmer für den Fall, dass der Arbeitgeber die Beitragszahlung vorübergehend aus zwingenden wirtschaftlichen Gründen aussetzt oder einschränkt oder die Leistungszusage widerruft;
 - 15. die näheren Voraussetzungen für die Kündigung;
 - 16. die Art der Übertragung der dem Arbeitgeber und den Anwartschafts- und Leistungsberechtigten zugeordneten Vermögensanteile für den Fall der Kündigung;
 - 17. die Höhe der gemäß § 17 Abs. 4 zu übertragenden Vermögensanteile und des Unverfallbarkeitsbetrages gemäß § 17 Abs. 5;
@@ -299,28 +343,44 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 (2) Der Arbeitgeber hat seine Beiträge und die vereinbarten Arbeitnehmerbeiträge, die vom Lohn oder Gehalt abzuziehen sind, zu den jeweiligen Lohn- oder Gehaltsauszahlungsfälligkeiten an die Pensionskasse rechtzeitig zu überweisen. Abweichende Vereinbarungen im Pensionskassenvertrag sind zulässig.
 (3) Im Pensionskassenvertrag sind Verzugszinsen in marktgerechter Höhe vorzusehen.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40062579","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Verwaltungskosten**
+§ 16a. (1) Die Pensionskasse ist berechtigt, von den Pensionskassenbeiträgen und vom Deckungserfordernis gemäß § 48 eine Vergütung einzubehalten, die angemessen und marktüblich sein muss.
+(2) Die Pensionskasse ist berechtigt, bei Berechnung oder Übertragung eines Unverfallbarkeitsbetrages (§ 5 Abs. 1 und 1a BPG) jeweils einen einmaligen Kostenbeitrag in Höhe von höchstens 1,0 vH des Unverfallbarkeitsbetrages einzubehalten, wobei der Kostenbeitrag den Betrag von 300 Euro je Unverfallbarkeitsbetrag nicht übersteigen darf.
+(3) Die Pensionskasse ist berechtigt, für die Verwaltung beitragsfreier Anwartschaften jährlich einen Kostenbeitrag in Höhe von höchstens 0,5 vH der jeweiligen Deckungsrückstellung zu verrechnen, wobei der Kostenbeitrag den Betrag von 100 Euro je beitragsfreier Anwartschaft nicht übersteigen darf.
+(4) Für die Veranlagung des Vermögens der Veranlagungs- und Risikogemeinschaft ist die Pensionskasse berechtigt, vom Veranlagungsergebnis eine Vergütung einzubehalten, die angemessen und marktüblich sein muss.
+(5) Die Absolutbeträge gemäß Abs. 2 und 3 werden entsprechend dem von der Statistik Österreich verlautbarten Verbraucherpreisindex 1996 - Sondergliederung “Dienstleistungen” mit dem Wert valorisiert, der sich aus der Veränderung des Wertes für den Monat Juli eines Kalenderjahres gegenüber dem für Jänner 2006 verlautbarten Wert ergibt. Der neue Betrag ist von der FMA kundzumachen und gilt ab 1. Jänner des Folgejahres.
+(6) Sämtliche Verwaltungskosten gemäß Abs. 1 bis 4 sind im Pensionskassenvertrag zu vereinbaren (§ 15 Abs. 3 Z 14). Das Vermögen der Veranlagungs- und Risikogemeinschaft darf mit Kosten, die nicht in den Abs. 2 bis 4 angeführt sind, nicht belastet werden.
+
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12088339","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 17","id":"NOR40062580","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Kündigung und Ausscheiden**
-§ 17. (1) Eine Kündigung des Pensionskassenvertrages durch den Arbeitgeber und/oder durch die Pensionskasse ist nur zulässig und rechtswirksam, wenn eine Übertragung der gemäß Abs. 4 zu übertragenden Vermögensteile auf eine andere Pensionskasse sichergestellt ist. Die Kündigung des Pensionskassenvertrages kann rechtswirksam nur für alle von diesem Pensionskassenvertrag erfaßten Anwartschafts- und Leistungsberechtigten gemeinsam erfolgen, sofern nicht in Kollektivvertrag, Betriebsvereinbarung oder Vereinbarung laut Vertragsmuster festgelegt ist, daß bei Kündigung des Pensionskassenvertrages alle Leistungsberechtigten bei der Pensionskasse verbleiben.
-(2) Die Kündigungsfrist für den Pensionskassenvertrag durch den Arbeitgeber und/oder die Pensionskasse beträgt ein Jahr; die Kündigung darf nur mit Wirksamkeit zum Bilanzstichtag der Pensionskasse ausgesprochen werden.
-(3) Nach Ausscheiden eines Arbeitgebers aus einem Konzern gemäß § 3 Abs. 3 sind, soweit Übertragungsbedarf besteht, die gemäß Abs. 4 zu übertragenden Vermögensteile mit Wirksamkeit zum nächstfolgenden Bilanzstichtag der betroffenen betrieblichen Pensionskasse auf eine andere Pensionskasse zu übertragen.
+§ 17. (1) Eine Kündigung des Pensionskassenvertrages durch den Arbeitgeber oder durch die Pensionskasse oder eine einvernehmliche Beendigung des Pensionskassenvertrages ist nur zulässig und rechtswirksam, wenn eine Übertragung der gemäß Abs. 4 zu übertragenden Vermögensteile auf eine andere Pensionskasse, eine Einrichtung (§ 5 Z 4) oder eine betriebliche Kollektivversicherung (§ 18f Versicherungsaufsichtsgesetz - VAG) eines zum Betrieb der Lebensversicherung im Inland berechtigten Versicherungsunternehmen sichergestellt ist. Die Kündigung oder einvernehmliche Beendigung des Pensionskassenvertrages kann rechtswirksam nur für alle von diesem Pensionskassenvertrag erfassten Anwartschafts- und Leistungsberechtigten gemeinsam erfolgen, sofern nicht in Kollektivvertrag, Betriebsvereinbarung oder Vereinbarung laut Vertragsmuster festgelegt ist, dass bei Kündigung des Pensionskassenvertrages alle Leistungsberechtigten bei der Pensionskasse verbleiben.
+(2) Die Kündigungsfrist für den Pensionskassenvertrag durch den Arbeitgeber oder die Pensionskasse beträgt ein Jahr; die Kündigung darf nur mit Wirksamkeit zum Bilanzstichtag der Pensionskasse ausgesprochen werden. Die einvernehmliche Beendigung des Pensionskassenvertrages wird frühestens zu dem Bilanzstichtag der Pensionskasse wirksam, der zumindest sechs Monate nach der Vereinbarung der einvernehmlichen Beendigung des Pensionskassenvertrages liegt.
+(3) Nach Ausscheiden eines Arbeitgebers aus einem Konzern gemäß § 3 Abs. 3 sind, soweit Übertragungsbedarf besteht, die gemäß Abs. 4 zu übertragenden Vermögensteile mit Wirksamkeit zum nächstfolgenden Bilanzstichtag der betroffenen betrieblichen Pensionskasse auf eine andere Pensionskasse, eine Einrichtung (§ 5 Z 4) oder eine betriebliche Kollektivversicherung (§ 18f VAG) eines zum Betrieb der Lebensversicherung im Inland berechtigten Versicherungsunternehmen zu übertragen.
 (4) Der Wert der im Falle der Kündigung zu übertragenden Vermögensteile ist im Pensionskassenvertrag festzulegen. Das Mindestausmaß beträgt 98 vH der geschäftsplanmäßig zu bildenden Deckungsrückstellung zuzüglich 98 vH der Schwankungsrückstellung der betroffenen Anwartschafts- und Leistungsberechtigten, bei Zusagen mit unbeschränkter Nachschußpflicht des Arbeitgebers kann der Pensionskassenvertrag jedoch anstelle dessen auch 100 vH der geschäftsplanmäßig zu bildenden Deckungsrückstellung vorsehen.
 (5) Die Übertragung des Unverfallbarkeitsbetrages (§ 5 Abs. 1 und 1a BPG) eines Anwartschaftsberechtigten nach Beendigung seines Arbeitsverhältnisses oder nach Widerruf durch den Arbeitgeber hat zuzüglich angemessener Verzinsung binnen sechs Monaten nach Verlangen des Anwartschaftsberechtigten zu erfolgen. Die Höhe des Unverfallbarkeitsbetrages ist im Pensionskassenvertrag festzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12088340","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40062581","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Pensionskonten**
-§ 18. (1) Die Pensionskasse hat für jeden Anwartschafts- und Leistungsberechtigten ein Konto, aufgeteilt nach Arbeitgeber- und Arbeitnehmerbeiträgen, zu führen. Dieses Konto muß alle wesentlichen Daten für jeden Anwartschafts- und Leistungsberechtigten enthalten und dient der Berechnung der Deckungsrückstellung und der Pensions- und Unverfallbarkeitsbeträge. Die Anwartschaftsberechtigten sind jährlich zum Abschlußstichtag schriftlich über die erworbenen Ansprüche auf Alters-, Hinterbliebenen- und Invaliditätsleistungen und im Falle des Beitragsprimates zusätzlich über die geleisteten Beiträge zu informieren, sofern Änderungen gegenüber dem Vorjahresstichtag eingetreten sind; die Leistungsberechtigten sind bei jeder Änderung der Pensionsleistungen zu informieren.
-(2) Der Arbeitgeber hat die Anwartschafts- und Leistungsberechtigten über den Abschluß eines Pensionskassenvertrages und über jede spätere Änderung des Pensionskassenvertrages zu informieren. Die Pensionskassen und der Arbeitgeber haben den Anwartschafts- und Leistungsberechtigten auf deren Verlangen über den Inhalt des Pensionskassenvertrages Auskunft zu erteilen.
+§ 18. Die Pensionskasse hat für jeden Anwartschafts- und Leistungsberechtigten ein Konto, aufgeteilt nach Arbeitgeber- und Arbeitnehmerbeiträgen, zu führen. Dieses Konto muss alle wesentlichen Daten für jeden Anwartschafts- und Leistungsberechtigten enthalten und dient der Berechnung der Deckungsrückstellung und der Pensions- und Unverfallbarkeitsbeträge.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12076921","since":"1990-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40062582","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Informationspflichten**
-§ 19. Der Arbeitgeber, die Anwartschafts- und die Leistungsberechtigten haben der Pensionskasse sämtliche für die Beiträge, Anwartschaften und Pensionsleistungen und deren Änderung maßgeblichen Umstände in dem im Pensionskassenvertrag festgelegten Ausmaß unverzüglich schriftlich mitzuteilen. Erfolgt diese Mitteilung nicht oder nicht zeitgerecht, so haben sie allfällige Nachteile daraus selbst zu tragen. Einzelheiten sind im Pensionskassenvertrag festzulegen.
+§ 19. (1) Der Arbeitgeber, die Anwartschafts- und die Leistungsberechtigten haben der Pensionskasse sämtliche für die Beiträge, Anwartschaften und Pensionsleistungen und deren Änderung maßgeblichen Umstände in dem im Pensionskassenvertrag festgelegten Ausmaß unverzüglich schriftlich mitzuteilen. Erfolgt diese Mitteilung nicht oder nicht zeitgerecht, so haben sie allfällige Nachteile daraus selbst zu tragen. Einzelheiten sind im Pensionskassenvertrag festzulegen.
+(2) Der Arbeitgeber hat die Anwartschafts- und Leistungsberechtigten bei Einbeziehung in die Pensionskassenvorsorge über den Abschluss eines Pensionskassenvertrages, insbesondere über die Bestimmungen des Pensionskassenvertrages gemäß § 15 Abs. 3 Z 1, 2, 3, 6, 7, 8 bis 14 und 17 zu informieren. Sofern sie davon betroffen sind, haben der Arbeitgeber die Anwartschaftsberechtigten und die Pensionskasse die Leistungsberechtigten über jede spätere Änderung des Pensionskassenvertrages zu informieren. Die Pensionskassen und der Arbeitgeber haben den Anwartschafts- und Leistungsberechtigten auf deren Verlangen über den Inhalt des Pensionskassenvertrages Auskunft zu erteilen.
+(3) Die Pensionskasse hat die Anwartschaftsberechtigten jährlich zum Stand 31. Dezember des vorangegangenen Geschäftsjahres schriftlich in angemessener Form über die Beitrags- und Kapitalentwicklung, die einbehaltenen Verwaltungskosten sowie über die erworbenen Ansprüche ihrer Pensionskassenzusage zu informieren. Diese Information hat auch eine Prognose über die voraussichtliche Höhe der Versorgungsleistungen zu enthalten. Weiters hat die Pensionskasse die Anwartschaftsberechtigten über die Veranlagung und Performance der Veranlagungs- und Risikogemeinschaft sowie über alle weiteren für die Erfüllbarkeit der Pensionszusage relevanten Daten zu informieren, sofern es sich bei der zugrunde liegenden Pensionskassenzusage nicht um eine leistungsorientierte Zusage mit unbeschränkter Nachschusspflicht des Arbeitgebers handelt.
+(4) Die Pensionskasse hat die Leistungsberechtigten jährlich zum Stand 31. Dezember des vorangegangenen Geschäftsjahres schriftlich in angemessener Form über die Kapitalentwicklung und die einbehaltenen Verwaltungskosten zu informieren. Weiters hat die Pensionskasse die Leistungsberechtigten über die Veranlagung und Performance der Veranlagungs- und Risikogemeinschaft sowie über alle weiteren für die Erfüllbarkeit der Pensionszusage relevanten Daten zu informieren. Zusätzlich sind die Leistungsberechtigten bei jeder Änderung der Pensionsleistungen zu informieren, sofern es sich bei der zugrunde liegenden Pensionskassenzusage nicht um eine leistungsorientierte Zusage mit unbeschränkter Nachschusspflicht des Arbeitgebers handelt.
+(5) Die Pensionskasse hat jeden Leistungsberechtigten bei Eintritt des Leistungsfalles über den erworbenen Anspruch auf Alters-, Hinterbliebenen- oder Invaliditätsleistung sowie über die Zahlungsmodalitäten der Pension schriftlich zu informieren.
+(6) Die FMA kann den Mindestinhalt und die Gliederung der Information gemäß Abs. 3 bis 5 durch Verordnung festlegen, wenn dies im Interesse der Anwartschafts- und Leistungsberechtigten, einer besseren Vergleichbarkeit und Transparenz sowie unter Bedachtnahme auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen erforderlich ist.
+(7) Nach Maßgabe der vorhandenen technischen Möglichkeiten kann nach Zustimmung des Anwartschafts- oder Leistungsberechtigten anstelle der schriftlichen Information gemäß Abs. 2 bis 5 auch eine gesicherte elektronische Zugriffsmöglichkeit auf diese Information bei der Pensionskasse ermöglicht werden.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40010117","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
@@ -328,26 +388,28 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 § 19a. Die Gebietskrankenkassen sind verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40043822","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40062585","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Geschäftsplan**
 § 20. (1) Die Pensionskasse hat einen Geschäftsplan zu erstellen. Versicherungstechnische Risiken, die die Pensionskasse auf Grund des Geschäftsplanes nicht selbst tragen kann, sind über Versicherungsunternehmen abzudecken.
 (2) Der Geschäftsplan hat sämtliche zum Betrieb des Pensionskassengeschäftes erforderlichen Angaben und Parameter zu enthalten, insbesondere:
 - 1. Die Arten der angebotenen Leistungen;
 - 2. die Darlegung der Verhältnisse, die für die Wahrung der Belange der Anwartschafts- und Leistungsberechtigten und für die Beurteilung der dauernden Erfüllbarkeit der Verpflichtungen der Pensionskasse erheblich sind;
-- 3. die Rechnungsgrundlagen (Wahrscheinlichkeitstafeln, Rechnungszins, Kostenzuschläge, vorgesehener rechnungsmäßiger Überschuß);
+- 3. die Rechnungsgrundlagen (Wahrscheinlichkeitstafeln, Rechnungszins, vorgesehener rechnungsmäßiger Überschuß);
 - 4. die Art und Führung der Schwankungsrückstellung;
 - 5. die Berechnung des durchschnittlichen Vermögens der Veranlagungs- und Risikogemeinschaft sowie die Aufteilung des zugeordneten Vermögens und des zugeordneten durchschnittlichen Vermögens auf die Gruppen von Anwartschafts- und/oder Leistungsberechtigten;
 - 6. die Grundsätze und Formeln für die Berechnung der Pensionskassenbeiträge und der Leistungen; diese sind durch Zahlenbeispiele zu erläutern;
-- 7. die Formeln für die Berechnung des Mindestertrages gemäß § 2 Abs. 2 und 3 und die Grundlagen zur Bildung und Auflösung des Aktivpostens gemäß § 7 Abs. 6;
+- 7. die Formeln für die Berechnung des Mindestertrages gemäß § 2 Abs. 2 und 3 oder gegebenenfalls einen Verweis auf die Verordnung der FMA gemäß § 2 Abs. 4;
 - 8. die Formeln für die Berechnung der zugeordneten Vermögensteile gemäß § 17 Abs. 4;
 - 9. die grundsätzliche Zulässigkeit einer Bewertung gemäß § 23 Abs. 1 Z 3a und jener Modus, der für die Berechnung eines Auszahlungsbetrages erforderlich ist.
 (2a) Der Rechnungszins und der rechnungsmäßige Überschuss sind mit der gebotenen Vorsicht zu wählen. Dabei sind
 - 1. die Renditen von Anlagen, die unter Berücksichtigung der künftigen Anlageerträge mit von der Pensionskasse für das Vermögen der Veranlagungs- und Risikogemeinschaften gehaltenen Anlagen vergleichbar sind, oder
 - 2. die Marktrenditen öffentlicher oder anderer hochwertiger Schuldverschreibungen
 oder ein Mischsatz aus beiden jeweils abzüglich angemessener Sicherheitsabschläge anzusetzen. Die FMA kann mit Verordnung einen oder mehrere höchstzulässige Prozentsätze für Rechnungszins und rechnungsmäßigen Überschuss jeweils für neu abzuschließende Pensionskassenverträge festlegen.
-(3) Die Kostenzuschläge im Sinne des Abs. 2 Z 3 haben angemessen und marktüblich zu sein.
-(4) Der Geschäftsplan sowie jede Änderung des Geschäftsplanes bedürfen der Bestätigung durch den Prüfaktuar und der Bewilligung der FMA. Der Prüfaktuar darf den Geschäftsplan nur bestätigen, wenn dieser den anerkannten Regeln der Versicherungsmathematik entspricht. Die Bewilligung der FMA ist zu versagen, wenn die Belange der Anwartschafts- und Leistungsberechtigten nicht ausreichend gewahrt, insbesondere die Verpflichtungen aus den Pensionskassenverträgen nicht als dauernd erfüllbar anzusehen sind.
+(3) Den zur Berechnung der versicherungstechnischen Rückstellungen verwendeten Wahrscheinlichkeitstafeln ist das Vorsichtsprinzip zugrunde zu legen, wobei die wichtigsten Merkmale der Anwartschaftsberechtigten und der Pensionskassenzusagen und insbesondere die zu erwartenden Änderungen der relevanten Risiken zu beachten sind.
+(3a) Die Methode zur Berechnung der versicherungstechnischen Rückstellungen und die Bemessungsgrundlage dürfen sich nicht von Geschäftsjahr zu Geschäftsjahr ändern. Abweichungen können allerdings bei einer Änderung der den Annahmen zugrunde liegenden rechtlichen, demographischen oder wirtschaftlichen Rahmenbedingungen zulässig sein.
+(3b) Eine Deckungslücke, die sich durch Umstellung der Rechnungsgrundlagen ergibt, ist binnen längstens zehn Jahren und jährlich mindestens zu einem Zehntel zu schließen. Sofern die Deckungslücke in einem Geschäftsjahr zu mehr als einem Zehntel geschlossen wurde, kann in einem späteren Geschäftsjahr höchstens in diesem Ausmaß die Schließung der Deckungslücke unterbleiben. Im Falle der Kündigung oder einvernehmlichen Beendigung eines Pensionskassenvertrages ist bei Berechnung der zu übertragenden Vermögensteile gemäß § 17 Abs. 4 die noch nicht geschlossene Deckungslücke in Abzug zu bringen.
+(4) Der Geschäftsplan sowie jede Änderung des Geschäftsplanes bedürfen der Bestätigung durch den Prüfaktuar und der Bewilligung der FMA; diese kann mit entsprechenden Auflagen und Fristen versehen werden. Der Prüfaktuar darf den Geschäftsplan nur bestätigen, wenn dieser den anerkannten Regeln der Versicherungsmathematik entspricht. Die Bewilligung der FMA ist zu versagen, wenn die Belange der Anwartschafts- und Leistungsberechtigten nicht ausreichend gewahrt, insbesondere die Verpflichtungen aus den Pensionskassenverträgen nicht als dauernd erfüllbar anzusehen sind.
 (5) Die FMA kann unter Beachtung der anerkannten Regeln der Versicherungsmathematik Kriterien für die Führung der geschäftsplanmäßigen Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten durch Verordnung festsetzen. Bei Erlassung dieser Verordnung hat sie
 - 1. auf das Erfordernis einer ausreichenden Dotierung dieser Rückstellung, durch die eine kostenfreie Auszahlung der Leistungen gewährleistet sein wird,
 - 2. auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und
@@ -404,7 +466,7 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40062586","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40062587","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -423,7 +485,7 @@ insbesondere Auf- und Abwertungen sind zu begründen;
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte zum Abschlußstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlußstichtag und dem Tag der Aufstellung des Jahresabschlusses bekanntgeworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40062588","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40062589","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Schwankungsrückstellung - allgemeine Bestimmungen**
 § 24. (1) Zum Ausgleich von Gewinnen und Verlusten aus der Veranlagung des Vermögens und aus dem versicherungstechnischen Ergebnis ist in jeder Veranlagungs- und Risikogemeinschaft eine Schwankungsrückstellung zu bilden. Die Dotierung oder Auflösung der Schwankungsrückstellung hat auf dem Wert der Schwankungsrückstellung zum Bilanzstichtag des letzten Geschäftsjahres aufzusetzen und hat in der durch § 24a vorgeschriebenen Reihenfolge zu erfolgen.
@@ -467,87 +529,82 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 nicht zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40048235","since":"2004-02-13","amended_by":"BGBl. I Nr. 135/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40062591","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Veranlagungsvorschriften**
-§ 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
-- 1. Forderungsrechte:
-  - a) Auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird, dazu gehören insbesondere Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen, fundierte Bankschuldverschreibungen, Wandelschuldverschreibungen, Kassenobligationen und commercial papers;
-  - b) Kredite und Ausleihungen
-    - aa) an den Bund, ein Bundesland, einen anderen EWR-Mitgliedstaat oder einen Gliedstaat eines anderen EWR-Mitgliedstaates;
-    - bb) mit Haftung des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates für die Verzinsung und Rückzahlung;
-    - cc) mit Haftung eines Kreditinstitutes im Sinne von § 2 Z 20 lit. a und b BWG für Verzinsung und Rückzahlung;
-    - dd) Hypothekardarlehen;
-    - ee) an beitragleistende Arbeitgeber im Rahmen eines Konzernclearings;
-  - c) Guthaben bei Zentralbanken eines OECD-Mitgliedstaates und Postgiroämtern, Forderungen an Kreditinstitute im Sinne von § 2 Z 20 lit. a. und b BWG und Barreserve;
-- 2. Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG und Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, Genussscheine gemäß § 6 Beteiligungsfondsgesetz, Wertpapiere über sonstige Genussrechte, Wertpapiere über Optionsrechte, Schuldverschreibungen, in denen anstelle oder zusätzlich zu einem bestimmten Geldbetrag eine vom jeweiligen Wert eines bestimmten Aktienindex abhängige Geldleistung versprochen wird (Indexzertifikate) und
-- 3. in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude.
-(2) Die Veranlagungen des Abs. 1 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
-- 1. Wertpapiere gemäß Abs. 1 Z 1 und 2, ausgenommen Kassenobligationen, commercial papers und Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates,
-  - a) müssen an einer Wertpapierbörse im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD amtlich notiert oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt in einem dieser Staaten gehandelt werden und
-  - b) dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn die Ausgabebedingungen die Verpflichtung enthalten, daß die Zulassung zur amtlichen Notierung oder zum Handel an einem der unter lit. a angeführten Märkte beantragt wird;
-- 2. Veranlagungen in auf Euro lautenden Vermögenswerten gemäß Abs. 1 Z 1 müssen mindestens 35 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen;
-- 3. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2 sind mit höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 4. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 3 sind mit höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 5. Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 1 und 2 sowie in Vermögenswerten gemäß Abs. 1 Z 3, die sich im Ausland befinden, sind mit insgesamt höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; unbeschadet dieser Grenze sowie der Grenzen gemäß Z 3 und 4 sind Veranlagungen in
-  - a) auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 2 mit höchstens 30 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens und
-  - b) Vermögenswerten gemäß Abs. 1 Z 3, die sich im Ausland befinden, mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 6. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 desselben Ausstellers mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes, eines Bundeslandes, eines anderen Mitgliedstaates oder eines Gliedstaates eines anderen Mitgliedstaates sind mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; Veranlagungen in Vermögenswerten von zwei Ausstellern, von denen der eine am Grundkapital (Stammkapital) des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Veranlagungen in Vermögenswerten desselben Ausstellers; Wertpapiere über Optionsrechte sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann; bei indirekten Veranlagungen in Indices oder Indexzertifikate muss nicht durchgerechnet werden;
-Indexzertifikate sind dem Aussteller des Indexzertifikates zuzurechnen;
-- 6a. bei Veranlagungen gemäß Abs. 1 Z 1 lit. c ist eine Überschreitung der in Z 6 normierten Grenze bis zu einem Monat zulässig, wenn die veranlagten Gelder aus substanziellen Zuflüssen in eine Veranlagungs- und Risikogemeinschaft oder aus Zuflüssen im Rahmen einer Neugründung einer Veranlagungs- und Risikogemeinschaft stammen;
-- 7. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2, die einem Aussteller im Sinne der Z 6 zuzuordnen sind, sind mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 8. Veranlagungen in Wertpapieren über Optionsrechte sind mit insgesamt 3 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 9. Veranlagungen in Aktien einer Aktiengesellschaft sind mit höchstens 5 vH des Grundkapitals dieser Aktiengesellschaft begrenzt;
-- 10. mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes und der Länder ist die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungs- und Risikogemeinschaft leisten, mit insgesamt höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt und darf nur
-  - a) in Wertpapieren gemäß Abs. 1 Z 1 lit. a und Z 2, die die Bedingungen von Abs. 2 Z 1 lit. a oder b erfüllen,
-  - b) in Darlehen gemäß Abs. 1 Z 1 lit. b sublit. aa bis dd,
-  - c) in Guthaben gemäß Abs. 1 Z 1 lit. c und
-  - d) zu höchstens 20 vH der 10 vH Grenze in Darlehen gemäß Abs. 1 Z 1 lit. b sublit. ee
-erfolgen;
-- 11. Veranlagungen in commercial papers sind mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt und dürfen nur erfolgen, wenn sie
-  - a) von erstklassigen Schuldnern ausgestellt wurden,
-  - b) auf inländische Währung lauten,
-  - c) eine Laufzeit von maximal einem Jahr haben und
-  - d) ihr Handel im Interbankenmarkt vorgesehen ist;
-- 12. abweichend von Z 1 dürfen von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begebene Veranlagungen
-  - a) in Vermögenswerten, die in Abs. 1 Z 1 oder 2 nicht angeführt sind, bis höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden,
-  - b) in Vermögenswerten gemäß Abs. 1 Z 1 oder 2 zusammen mit Veranlagungen gemäß lit. a bis höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden,
-wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann; auf Euro lautende Veranlagungen gemäß lit. a sind der Grenze des Abs. 2 Z 3 und auf ausländische Währung lautende Veranlagungen gemäß lit. a sind der Grenze des Abs. 2 Z 5 lit. a zuzurechnen;
-- 13. Veranlagungen in Indexzertifikate dürfen nur erfolgen, wenn sie von einem Kreditinstitut, Finanzinstitut oder einer Wertpapierfirma mit Sitz oder Hauptverwaltung in einem Zone-A-Staat (§ 2 Abs. 18 BWG) ausgestellt werden.
-(3) Veranlagungen in Anteilscheinen von Kapitalanlagefonds sind insoweit zulässig, als
-- 1. das der Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen insgesamt bei Hinzurechnung der im Kapitalanlagefonds enthaltenen, durchgerechneten anteiligen Vermögenswerte den Bestimmungen der Abs. 1 und 2 entspricht,
-- 2. die Anteilscheine von einer Kapitalanlagegesellschaft begeben werden, die ihren Sitz in einem OECD-Mitgliedstaat hat und
-- 3. für die Anwartschafts- und Leistungsberechtigten keine Kostennachteile gegenüber entsprechender Direktveranlagung entstehen.
-(4) Abweichend von Abs. 3 Z 1 können folgende Vereinfachungen angewendet werden:
-- 1. Veranlagt ein Kapitalanlagefonds mindestens zur Hälfte in Vermögensgegenständen gemäß Abs. 1 Z 1 und ist dies in den Fondsbestimmungen verpflichtend vorgeschrieben, so gelten Veranlagungen in Anteilscheinen dieses Kapitalanlagefonds als Veranlagungen gemäß Abs. 1 Z 1;
-- 2. veranlagt ein Kapitalanlagefonds mindestens zur Hälfte in auf Euro lautenden Vermögensgegenständen gemäß Abs. 1 Z 1 und/oder Z 2 und ist dies in den Fondsbestimmungen verpflichtend vorgeschrieben, so gelten Veranlagungen in Anteilscheinen dieses Kapitalanlagefonds als auf Euro lautende Veranlagungen;
-- 3. für Kapitalanlagefonds, die der Richtlinie 85/611/EWG unterliegen und Spezialfonds gemäß § 1 Abs. 2 InvFG 1993 ist eine Durchrechnung in bezug auf Abs. 2 Z 6 bis 10 nicht erforderlich.
-(5) Kapitalanlagefonds dürfen abweichend von
-- 1. Abs. 3 Z 1
-  - a) derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, bis zu 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens enthalten und
-  - b) Anteile an anderen Kapitalanlagefonds oder Investmentgesellschaften des offenen Typs entsprechend den Bestimmungen des § 20 Abs. 3 Z 8b und 8c InvFG 1993 enthalten; die Anwendung der Vereinfachungen des Abs. 4 ist bei anteilig erworbenen Kapitalanlagefonds ausgeschlossen;
-- 2. Abs. 2 Z 1 lit. a Wertpapiere, die an einem in Abs. 2 Z 1 lit. a angeführten Markt außerhalb der OECD-Mitgliedstaaten zum Handel zugelassen sind oder gehandelt werden, enthalten;
-der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen und zusammen mit Veranlagungen gemäß Abs. 2 Z 12 die dort genannte Grenze nicht übersteigen.
-(5a) Veranlagungen in Anteilscheinen von anderen Sondervermögen im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als Veranlagungen gemäß § 20a Abs. 1 Z 3 InvFG 1993 innerhalb der Grenze des Abs. 5 Z 1 lit. a mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt sind und Anteile an Organismen für gemeinsame Anlagen (OGA) gemäß § 20 Abs. 3 Z 8c InvFG 1993 insgesamt nur bis zu 30 vH des Fondsvermögens erworben werden dürfen. Die Anwendung der Vereinfachungen des Abs. 4 ist bei anderen Sondervermögen ausgeschlossen. Veranlagungsgegenstände des anderen Sondervermögens, die in Abs. 1 nicht angeführt sind, sind den Veranlagungen gemäß Abs. 1 Z 2 zuzuordnen.
-(6) Veranlagungen in
-- 1. Aktien oder Geschäftsanteilen (§§ 75ff des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt und
-- 2. Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 ImmoInvFG sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen,
-gelten als Veranlagungen nach Abs. 1 Z 3.
-(7) Wird bei Veranlagungen gemäß Abs. 1 Z 1 und 2, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
+§ 25. (1) Der Vorstand der Pensionskasse hat dafür Sorge zu tragen, dass die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens durch Personen erfolgt, die dafür fachlich geeignet sind und die insbesondere in den Bereichen Portfoliomanagement, Risikomanagement sowie Asset-Liability-Management eine entsprechende Berufserfahrung nachweisen können und dass angemessene technische Ressourcen für das Risikomanagement zur Verfügung stehen. Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens hat nach dem allgemeinen Vorsichtsprinzip und unter Berücksichtigung der sonstigen Bestimmungen dieses Bundesgesetzes zu erfolgen und es ist dabei insbesondere Folgendes zu beachten:
+- 1. Die Vermögenswerte sind zum größtmöglichen Nutzen der Anwartschafts- und Leistungsberechtigten zu veranlagen;
+- 2. im Falle eines möglichen Interessenkonfliktes haben die Veranlagungsentscheidungen einzig und allein im Interesse der Anwartschafts- und Leistungsberechtigten zu erfolgen;
+- 3. die Vermögenswerte sind so zu veranlagen, dass die Sicherheit, Qualität, Liquidität und Rentabilität des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens insgesamt gewährleistet ist;
+- 4. die Vermögenswerte sind nach Art und Dauer in einer den erwarteten künftigen Altersversorgungsleistungen entsprechenden Weise zu veranlagen;
+- 5. Wertpapiere und/oder Geldmarktinstrumente müssen vorrangig
+  - a) an einem geregelten Markt gemäß § 2 Z 37 BWG notiert oder gehandelt werden oder
+  - b) an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt eines EWR-Mitgliedstaates gehandelt werden oder
+  - c) an einer Wertpapierbörse eines Drittlandes (§ 2 Z 8 BWG) amtlich notiert oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt eines Drittlandes gehandelt werden;
+Veranlagungen in Vermögenswerte, die nicht zum Handel an geregelten Märkten zugelassen sind, müssen in der Erklärung über die Grundsätze der Veranlagungspolitik vorgesehen sein und auf jeden Fall auf einem vorsichtigen Niveau gehalten werden;
+- 6. derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, dürfen nur dann erworben werden, wenn sie zur Verringerung von Veranlagungsrisiken oder zur Erleichterung einer effizienten Verwaltung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens beitragen; die Risikokonzentration in Bezug auf eine einzige Gegenpartei oder auf andere Veranlagungen in derivative Produkte ist zu vermeiden;
+- 7. die Vermögenswerte sind in angemessener Weise zu streuen und eine Risikokonzentration ist zu vermeiden;
+- 8. der Erwerb von Vermögenswerten ein und desselben Ausstellers oder von Ausstellern, die derselben Unternehmensgruppe angehören, darf nicht zu einer übermäßigen Risikokonzentration führen.
+(2) Die zugunsten einer Veranlagungs- und Risikogemeinschaft erworbenen Vermögenswerte sind folgenden Veranlagungskategorien zuzuordnen:
+- 1. Guthaben bei Kreditinstituten und Kassenbestände;
+- 2. Darlehen und Kredite;
+- 3. Forderungswertpapiere;
+- 4. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige Beteiligungswertpapiere;
+- 5. Immobilien;
+- 6. sonstige Vermögenswerte.
+(3) Veranlagungen in Vermögenswerte gemäß Abs. 2 Z 4 und 6 sind gemeinsam mit höchstens 70 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt. Abweichend davon sind solche Veranlagungen in einer Veranlagungs- und Risikogemeinschaft, in der Pensionskassenzusagen mit Mindestertragsgarantie und ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber verwaltet werden, mit höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+(4) Veranlagungen in Vermögenswerten, die auf eine andere Währung als die der Verbindlichkeiten lauten, sind mit höchstens 30 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt. Wird das Währungsrisiko durch Kurssicherungsgeschäfte beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
+(5) Die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungs- und Risikogemeinschaft leisten, ist mit Ausnahme von Veranlagungen in Schuldverschreibungen des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+(6) Veranlagungen in Schuldverschreibungen, Aktien und aktienähnlichen Wertpapieren, die nicht zum Handel an einem geregelten Markt zugelassen sind, sind mit höchstens 30 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+(7) Veranlagungen in Vermögenswerten desselben Ausstellers, mit Ausnahme von Veranlagungen in Schuldverschreibungen des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates, sind mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; Veranlagungen in Vermögenswerten von Ausstellern, die einer einzigen Unternehmensgruppe im Sinne des § 20 Abs. 3a InvFG angehören, sind mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+(8) Veranlagungen in Anteilscheine von Kapitalanlagefonds und Immobilienfonds sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungskategorien gemäß Abs. 2 Z 1 bis 6 aufzuteilen.
+(9) Die FMA hat durch Verordnung Mindeststandards für das Risikomanagement festzulegen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen sowie auf die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Mindeststandards sind insbesondere hinsichtlich
+- 1. Risikosteuerung,
+- 2. Risikostreuung,
+- 3. Risikoreduzierung,
+- 4. Asset-Liability-Management,
+- 5. Art und Inhalt des Nachweises der Pensionskasse, dass ihr Risikomanagement diesen Mindeststandards entspricht und
+- 6. der Frist, binnen der dieser Nachweis zu erbringen ist,
+festzulegen. Die FMA kann anordnen, dass dieser Nachweis in regelmäßigen Abständen erbracht werden muss.
+(10) Die FMA hat mit Verordnung besondere Veranlagungsvorschriften zu erlassen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen sowie auf die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. In den besonderen Veranlagungsvorschriften können
+- 1. im Hinblick auf Risikostreuung und Risikoreduzierung für
+  - a) Veranlagungen gemäß Abs. 1 Z 6 und Abs. 2 Z 6 jeweils eine Obergrenze in einer Bandbreite von 5 vH bis 20 vH,
+  - b) Veranlagungen gemäß Abs. 2 Z 5 eine Obergrenze in einer Bandbreite von 10 vH bis 30 vH
+des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens festgesetzt werden und
+- 2. im Hinblick auf Risikostreuung und Risikoreduzierung für Veranlagungen gemäß Abs. 6 detaillierte Bedingungen für den Erwerb festgesetzt werden.
+Solange Pensionskassen den Nachweis über die Erfüllung der Mindeststandards gemäß Abs. 9 nicht erbringen, haben sie die besonderen Veranlagungsvorschriften zwingend anzuwenden.
+(11) Die FMA kann im Einzelfall mit Bescheid für die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens Veranlagungsvorschriften festsetzen, die strenger als die besonderen Veranlagungsvorschriften sind, soweit dies aufgrund der Besonderheit der in der betreffenden Veranlagungs- und Risikogemeinschaft verwalteten Pensionskassenzusagen und für die Wahrung der Interessen der Anwartschafts- und Leistungsberechtigten erforderlich ist.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40062592","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Erklärung über die Grundsätze der Veranlagungspolitik**
+§ 25a. (1) Die Pensionskasse hat für jede Veranlagungs- und Risikogemeinschaft eine schriftliche Erklärung über die Grundsätze der Veranlagungspolitik aufzustellen. Diese Erklärung hat jedenfalls
+- 1. die Verfahren zur Bewertung des Veranlagungsrisikos,
+- 2. das Risikomanagement,
+- 3. die Strategien hinsichtlich der Auswahl der Vermögenswerte sowie in Bezug auf die Mischung und Streuung der Vermögenswerte je nach Art und Dauer der eingegangenen Verbindlichkeiten,
+- 4. die Zulässigkeit und die Strategien von Veranlagungen in derivative Produkte,
+- 5. die Zulässigkeit und die Strategien von Veranlagungen in Vermögenswerte, die nicht zum Handel an geregelten Märkten zugelassen sind und/oder an Risikokapitalmärkten gehandelt werden sowie
+- 6. die allfällige Auswahl der Vermögenswerte nach ethnischen, ökologischen und/oder sozialen Kriterien
+zu umfassen.
+(2) Die Erklärung über die Grundsätze der Veranlagungspolitik ist unverzüglich nach einer wesentlichen Änderung der Veranlagungspolitik zu aktualisieren, mindestens aber alle drei Jahre zu überprüfen.
+(3) Die Erklärung über die Grundsätze der Veranlagungspolitik sowie jede Änderung ist der FMA unverzüglich zur Kenntnis zu bringen.
+(4) Die Erklärung über die Grundsätze der Veranlagungspolitik ist für die jeweilige Veranlagungs- und Risikogemeinschaft auf Verlangen den beitragleistenden Arbeitgebern, den Anwartschafts- und Leistungsberechtigten und den zuständigen Betriebsräten unverzüglich zu übermitteln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12088348","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 26","id":"NOR40062593","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Depotbank**
-§ 26. (1) Mit der Verwahrung der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Wertpapiere und Anteilscheine von Kapitalanlagefonds hat die Pensionskasse eine oder mehrere Depotbanken zu beauftragen. Als Depotbank kann nur ein Kreditinstitut, das zum Betrieb des Depotgeschäftes nach § 1 Abs. 1 Z 5 BWG berechtigt ist oder eine gemäß § 9 Abs. 4 BWG errichtete inländische Zweigstelle eines EWR-Kreditinstitutes mit entsprechender Berechtigung bestellt werden.
+§ 26. (1) Mit der Verwahrung der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Wertpapiere und Anteilscheine von Kapitalanlagefonds hat die Pensionskasse eine oder mehrere Depotbanken zu beauftragen. Als Depotbank kann nur ein Kreditinstitut, das gemäß der Richtlinie 93/22/EWG oder 2000/12/EG zur Ausübung dieser Tätigkeit ordnungsgemäß zugelassen oder als Verwahrstelle im Sinne der Richtlinie 85/611/EWG anerkannt ist, beauftragt werden. Die Pensionskasse hat der FMA zusammen mit der Anzeige der Beauftragung eine Erklärung des Kreditinstituts oder der Verwahrstelle vorzulegen, in der die Rechte und Pflichten des Abs. 2 zur Kenntnis genommen werden.
 (2) Die Depotbank ist berechtigt und verpflichtet, im eigenen Namen gemäß § 37 der Exekutionsordnung durch Klage Widerspruch zu erheben, wenn auf einen zu einer Veranlagungs- und Risikogemeinschaft gehörigen Vermögenswert Exekution geführt wird, sofern es sich nicht um eine gemäß § 13 begründete Forderung gegen eine Veranlagungs- und Risikogemeinschaft handelt. Die die betreffende Veranlagungs- und Risikogemeinschaft verwaltende Pensionskasse ist von der Depotbank über alle notwendigen Schritte unverzüglich zu informieren.
+(3) Untersagt die zuständige Behörde des Herkunftsmitgliedstaates einer Einrichtung die freie Verfügung über die Vermögenswerte, so hat die FMA auf Antrag dieser Behörde der mit der Verwahrung der Vermögenswerte dieser Einrichtung beauftragten inländischen Depotbank gemäß Abs. 1 die freie Verfügung über diese Vermögenswerte zu untersagen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12088349","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 27","id":"NOR40062594","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Aufsichtsrat**
 § 27. (1) Der Aufsichtsrat in überbetrieblichen Pensionskassen besteht aus mindestens sechs und höchstens zwölf von der Hauptversammlung gewählten Vertretern des Grundkapitals und aus einer gegenüber diesen um zwei verminderten Zahl von Vertretern der Anwartschafts- und Leistungsberechtigten. Die Anzahl der Mitglieder des Aufsichtsrates ist in der Satzung festzulegen. Die Satzung kann eine höhere Beteiligung der Vertreter der Anwartschafts- und Leistungsberechtigten vorsehen.
-(2) Im Aufsichtsrat von betrieblichen Pensionskassen stellen die Vertreter der Anwartschafts- und Leistungsberechtigten einen Vertreter weniger als die Vertreter des Grundkapitals. Bei Stimmengleichheit gibt – sofern die Betriebsvereinbarung und allfällige Vereinbarungen gemäß Vertragsmuster nach dem Betriebspensionsgesetz nichts anderes bestimmen – die Stimme des Vorsitzenden des Aufsichtsrates, dessen Wahl sowohl der Mehrheit aller Aufsichtsratsmitglieder als auch der Mehrheit der Vertreter des Grundkapitals bedarf, den Ausschlag. Abweichend vom ersten Satz können die Betriebsvereinbarung und allfällige Vereinbarungen gemäß Vertragsmuster nach dem Betriebspensionsgesetz vorsehen, daß Abs. 1 gilt.
+(2) Im Aufsichtsrat von betrieblichen Pensionskassen stellen die Vertreter der Anwartschafts- und Leistungsberechtigten einen Vertreter weniger als die Vertreter des Grundkapitals. Bei Stimmengleichheit gibt – sofern die Betriebsvereinbarung und allfällige Vereinbarungen gemäß Vertragsmuster nach dem Betriebspensionsgesetz nichts anderes bestimmen – die Stimme des Vorsitzenden des Aufsichtsrates, dessen Wahl sowohl der Mehrheit aller Aufsichtsratsmitglieder als auch der Mehrheit der Vertreter des Grundkapitals bedarf, den Ausschlag. Die Betriebsvereinbarung und allfällige Vereinbarungen gemäß Vertragsmuster nach dem Betriebspensionsgesetz können eine höhere Beteiligung der Vertreter der Anwartschafts- und Leistungsberechtigten vorsehen. Die Anzahl der Mitglieder des Aufsichtsrates ist in der Satzung festzulegen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 755/1996)
 (4) § 110 Arbeitsverfassungsgesetz (ArbVG) gilt mit der Maßgabe, daß der Betriebsrat (Betriebsausschuß, Zentralbetriebsrat) der Pensionskasse berechtigt ist, zusätzlich zu den in Abs. 1 und 2 festgelegten Aufsichtsratssitzen einen Vertreter in den Aufsichtsrat zu entsenden.
 (5) Wahlberechtigt für die Vertreter der Anwartschafts- und Leistungsberechtigten im Aufsichtsrat sind die Anwartschaftsberechtigten gemäß § 5 Z 1 und die Leistungsberechtigten gemäß § 5 Z 2 lit. a nach folgenden Grundsätzen:
@@ -562,9 +619,10 @@ gelten als Veranlagungen nach Abs. 1 Z 3.
 - 9. die Wahl erfolgt durch offene Abstimmung, sofern die Satzung nichts anderes vorsieht;
 - 10. kommt es bei der Hauptversammlung nicht zu einer satzungsgemäßen Wahl, so geht das Entsendungsrecht bis zur nächsten Wahl bei überbetrieblichen Pensionskassen auf die nach dem Sitz der Pensionskasse zuständige Arbeiterkammer über, bei betrieblichen Pensionskassen auf den Betriebsrat (Betriebsausschuß, Zentralbetriebsrat, Konzernvertretung).
 (6) Neben den in § 95 Abs. 5 AktG geregelten Geschäften bedürfen folgende weitere Geschäfte der Zustimmung des Aufsichtsrates:
-- 1. Die Rückveranlagung von Pensionskassenbeiträgen gemäß § 25 Abs. 1 Z 1 lit. b sublit. ee;
-- 2. Veranlagungen gemäß § 25 Abs. 1 Z 3;
-- 3. die Bildung von Veranlagungs- und Risikogemeinschaften in der Pensionskasse.
+- 1. Die Errichtung einer Zweigstelle in einem anderen Mitgliedstaat;
+- 2. die Bildung von Veranlagungs- und Risikogemeinschaften in der Pensionskasse;
+- 3. Veranlagungen in Immobilien;
+- 4. der Sanierungsplan gemäß § 33b Abs. 2.
 Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichtsrates vorbehalten.
 (7) Den Aufsichtsratsmitgliedern in Pensionskassen darf neben dem Ersatz der Barauslagen nur ein angemessenes Entgelt für ihre Tätigkeit gewährt werden. Die Höhe dieses allfälligen Entgelts ist in der Hauptversammlung festzulegen.
 
@@ -603,10 +661,10 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (7) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungs- und Risikogemeinschaft keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zu bestätigen: „Die Buchführung und der Abschluß entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungs- und Risikogemeinschaft.``
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40020993","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 30a","id":"NOR40062595","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
-§ 30a. (1) Der geprüfte Jahresabschluß der Pensionskasse, die geprüften Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften und der Prüfungsbericht über den Jahresabschluß und die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank vorzulegen.
-(2) Die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind den Mitgliedern des Aufsichtsrates der Pensionskasse sowie für die jeweilige Veranlagungs- und Risikogemeinschaft auf Verlangen den beitragleistenden Arbeitgebern oder den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung der Rechenschaftsberichte.
+§ 30a. (1) Der geprüfte Jahresabschluß der Pensionskasse, die geprüften Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften und der Prüfungsbericht über den Jahresabschluß und die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank vorzulegen. Weiters haben die Pensionskassen der FMA längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres die Daten des Jahresabschlusses sowie der Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften auf elektronischen Datenträgen in standardisierter Form zu übermitteln. Die FMA kann für die elektronische Meldung mit Verordnung eine von der in den Anlagen 1 und 2 zu § 30 Abs. 4 vorgesehenen Gliederung abweichende Gliederung vorschreiben, wenn dies aus aufsichtsrechtlichen Gründen geboten ist; sie hat dabei auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen Bedacht zu nehmen.
+(2) Die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sowie der Prüfungsbericht über die Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften sind den Mitgliedern des Aufsichtsrates der Pensionskasse unverzüglich zu übermitteln. Der Jahresabschluss sowie der Rechenschaftsbericht für die jeweilige Veranlagungs- und Risikogemeinschaft ist auf Verlangen den beitragleistenden Arbeitgebern, den Anwartschafts- und Leistungsberechtigten oder den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung der Rechenschaftsberichte.
 (3) Für die Offenlegung für Pensionskassen gilt folgendes:
 - 1. Die offenzulegende Bilanz braucht nur die mit Buchstaben und römischen Zahlen bezeichneten Posten zu enthalten und
 - 2. der offenzulegende Anhang braucht nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1, 2 und 5, § 226 Abs. 1, § 236 Z 1 und 3 und § 239 Abs. 1 Z 1 und Abs. 2 HGB zu enthalten.
@@ -626,14 +684,14 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 - 4. die Beachtung der sonstigen Vorschriften dieses Bundesgesetzes.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12088355","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40062625","since":"2005-09-23"} -->
 
 **Interne Revision**
 § 32. (1) Jede Pensionskasse hat eine interne Revision zu bestellen, die unmittelbar dem Vorstand untersteht und ausschließlich der laufenden und umfassenden Prüfung der Gesetzmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit des Geschäftes und Betriebes der Pensionskasse dient. Sie muß unter Bedachtnahme auf den Geschäftsumfang so eingerichtet sein, daß sie ihre Aufgaben zweckentsprechend erfüllen kann. Mit Aufgaben der internen Revision dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht betraut werden.
 (2) Als Ausschließungsgründe sind Umstände anzusehen, die die ordnungsgemäße Wahrnehmung der Aufgaben der internen Revision nicht wahrscheinlich erscheinen lassen. Ausschließungsgründe liegen insbesondere vor, wenn
 - 1. den betroffenen Personen die erforderliche Sachkenntnis fehlt oder
 - 2. sie gleichzeitig zum Abschlußprüfer bei derselben Pensionskasse bestellt sind.
-(3) Die interne Revision betreffende Verfügungen müssen von mindestens zwei Mitgliedern des Vorstandes gemeinsam getroffen werden. Die interne Revision hat allen Mitgliedern des Vorstandes zu berichten.
+(3) Die interne Revision betreffende Verfügungen müssen von mindestens zwei Mitgliedern des Vorstandes gemeinsam getroffen werden. Die interne Revision hat allen Mitgliedern des Vorstandes zu berichten. Sie hat über wesentliche Prüfungsfeststellungen auf Grund durchgeführter Prüfungen quartalsweise auch dem Vorsitzenden des Aufsichtsrates Bericht zu erstatten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40064730","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
@@ -681,6 +739,68 @@ verlangen.
 (5) Die Prüfungsorgane haben bei Prüfungen gemäß § 33 Abs. 3 Z 3 darauf Bedacht zu nehmen, daß jede nicht unbedingt notwendige Störung oder Behinderung des Betriebes vermieden wird.
 (6) Die in der Prüfung getroffenen Feststellungen sind schriftlich festzuhalten. Der Pensionskasse ist Gelegenheit zur Stellungnahme zu geben.
 
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR40062627","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Solvabilitäts- und Sanierungsplan**
+§ 33b. (1) Verfügt eine Pensionskasse nicht über Eigenmittel in dem gemäß § 7 erforderlichen Ausmaß, so hat sie der FMA einen Plan zur Wiederherstellung gesunder Finanzverhältnisse („Solvabilitätsplan“) vorzulegen. Hat die FMA berechtigten Grund zur Annahme, dass eine Pensionskasse in absehbarer Zeit nicht mehr über Eigenmittel in dem gemäß § 7 erforderlichen Ausmaß verfügen wird, so hat sie von der Pensionskasse die Vorlage eines Solvabilitätsplans zu verlangen. Im Solvabilitätsplan ist darzulegen, auf welche Weise gewährleistet wird, dass die Eigenmittel das erforderliche Ausmaß erreichen oder nicht unter dieses sinken. Der Solvabilitätsplan bedarf der Bewilligung durch die FMA. Die Bewilligung ist zu erteilen, wenn die Durchführung des Plans die Wiederherstellung gesunder Finanzverhältnisse erwarten lässt.
+(2) Hat die FMA auf Grund einer Verschlechterung der finanziellen Lage der Pensionskasse berechtigten Grund zur Annahme, dass die ausreichende Eigenmittelausstattung der Pensionskasse voraussichtlich nicht mehr dauerhaft gewährleistet ist, so kann die FMA die Vorlage eines Sanierungsplanes verlangen. Ergibt sich aus dem Sanierungsplan, dass eine unzureichende Eigenmittelausstattung droht, so kann die FMA die Bereitstellung zusätzlicher Eigenmittel verlangen. Ein Sanierungsplan kann auch zusätzlich zu einem Solvabilitätsplan verlangt werden.
+(3) Im Sanierungsplan gemäß Abs. 2 sind für die nächsten drei Geschäftsjahre insbesondere auch anzugeben:
+- 1. die voraussichtlichen Erträge und Aufwendungen der Pensionskasse,
+- 2. die voraussichtliche Entwicklung der geschäftsplanmäßigen Verwaltungskostenrückstellung,
+- 3. die voraussichtliche Entwicklung der Mindestertragsrücklage,
+- 4. die voraussichtlichen Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3,
+- 5. die finanziellen Mittel, die voraussichtlich zur Deckung der Verpflichtungen und des Eigenmittelerfordernisses zur Verfügung stehen.
+(4) Die FMA hat zur Sicherung der jederzeitigen Erfüllbarkeit der Verpflichtungen aus dem Mindestertrag die freie Verfügung über die Vermögenswerte der Pensionskasse einzuschränken oder zu untersagen, wenn
+- 1. keine ausreichende Vorsorge für Verpflichtungen aus dem Mindestertrag gebildet wurde oder
+- 2. die Voraussetzungen nach Abs. 1 erster Satz vorliegen und infolge der außergewöhnlichen Umstände zu erwarten ist, dass sich die finanzielle Lage der Pensionskasse weiter verschlechtern wird.
+(5) Soweit die freie Verfügung über Vermögenswerte gemäß Abs. 4 eingeschränkt oder untersagt wurde, kann die Pensionskasse über die Vermögenswerte rechtswirksam nur mit Zustimmung der FMA verfügen. Die Zustimmung ist zu erteilen, wenn die Verfügung die Erfüllbarkeit der Verpflichtungen aus dem Mindestertrag nicht gefährdet.
+(6) Die FMA hat zur Sicherung der jederzeitigen Erfüllbarkeit der Pensionskassenleistungen die freie Verfügung der Pensionskasse über die Vermögenswerte einer Veranlagungs- und Risikogemeinschaft einzuschränken oder zu untersagen, wenn
+- 1. keine ausreichende Deckungsrückstellung für die Gesamtheit der in dieser Veranlagungs- und Risikogemeinschaft verwalteten Pensionskassenzusagen gebildet wurde oder
+- 2. keine ausreichenden Vermögenswerte zur Bedeckung der Deckungsrückstellung dieser Veranlagungs- und Risikogemeinschaft geschaffen wurden.
+(7) Soweit die freie Verfügung über Vermögenswerte einer Veranlagungs- und Risikogemeinschaft gemäß Abs. 6 eingeschränkt oder untersagt wurde, kann die Pensionskasse über die Vermögenswerte dieser Veranlagungs- und Risikogemeinschaft rechtswirksam nur mit Zustimmung der FMA verfügen. Die Zustimmung ist zu erteilen, wenn die Verfügung die Erfüllbarkeit der Verpflichtungen aus der Gesamtheit der in dieser Veranlagungs- und Risikogemeinschaft verwalteten Pensionskassenzusagen nicht gefährdet.
+(8) Die FMA hat Entscheidungen über die Einschränkung oder Untersagung der freien Verfügung über Vermögenswerte im „Amtsblatt zur Wiener Zeitung“ und über Internet kundzumachen.
+
+## § 33c
+<!-- {"label":"§ 33c","id":"NOR40062628","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Aufsicht im Rahmen der Dienstleistungs- und Niederlassungsfreiheit**
+§ 33c. (1) Verletzt eine Einrichtung, die ihre Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs oder über eine Zweigstelle erbringt, die in § 11b Abs. 4 genannten Bestimmungen oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, so hat die FMA die zuständigen Behörden des Herkunftsmitgliedstaates davon in Kenntnis zu setzen und zu ersuchen, in Abstimmung mit der FMA die geeigneten Maßnahmen zur Unterbindung der festgestellten Verletzungen zu ergreifen.
+(2) Verletzt die Einrichtung trotz der von den zuständigen Behörden des Herkunftsmitgliedstaates gesetzten oder zu setzenden Maßnahmen oder weil diese keine geeigneten Maßnahmen ergriffen haben, weiter die im Abs. 1 genannten Bestimmungen, so hat die FMA unter gleichzeitiger Verständigung der zuständigen Behörden des Herkunftsmitgliedstaates
+- 1. der Einrichtung die Wiederherstellung des rechtmäßigen Zustandes binnen jener Frist anzuordnen, die im Hinblick auf die Erfüllung ihrer Aufgaben und im Interesse der Leistungsberechtigten angemessen ist;
+- 2. den verantwortlichen Leitern der Zweigstelle der Einrichtung die Geschäftsführung ganz oder teilweise zu untersagen und/oder
+- 3. bei weiteren Verstößen die Geschäftstätigkeiten in Österreich zu untersagen.
+(3) Bei dringender Gefahr für die Erfüllung der Verpflichtungen der Einrichtung gemäß Abs. 1 gegenüber den Anwartschafts- und Leistungsberechtigten, insbesondere für die Sicherheit der ihr anvertrauten Vermögenswerte, kann die FMA zur Abwendung dieser Gefahr befristete Maßnahmen nach Abs. 2 Z 1 und 2 durch Bescheid unter gleichzeitiger Information der zuständigen Behörden des Herkunftsmitgliedstaates anordnen, die spätestens 18 Monate nach Wirksamkeitsbeginn außer Kraft treten.
+(4) Wird der Einrichtung die Zulassung entzogen, so hat ihr die FMA unverzüglich die Aufnahme neuer Geschäftstätigkeiten zu untersagen. § 10 Abs. 2 und 3 sind anzuwenden.
+(5) Die zuständigen Behörden des Herkunftsmitgliedstaates können nach vorheriger Unterrichtung der FMA selbst oder durch ihre Beauftragten die für die aufsichtsrechtliche Überwachung der Zweigstelle erforderlichen Prüfungen im Sinne des Art. 13 lit. d und Art. 14 der Richtlinie 2003/41/EG bei der Zweigstelle vornehmen. Auf Ersuchen der zuständigen Behörden des Herkunftsmitgliedstaates kann die FMA solche Prüfungen auch selbst nach einem der in § 33 Abs. 3 Z 1 bis 3 genannten Verfahren vornehmen.
+
+## § 33d
+<!-- {"label":"§ 33d","id":"NOR40062629","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+§ 33d. Verletzt eine Pensionskasse, die ihre Tätigkeiten in einem Mitgliedstaat durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, trotz Aufforderung durch die zuständigen Behörden des Tätigkeitsmitgliedstaates, den rechtmäßigen Zustand herzustellen, weiter die nationalen Vorschriften des Tätigkeitsmitgliedstaates, so hat die FMA nach Verständigung durch die zuständigen Behörden des Tätigkeitsmitgliedstaates geeignete Maßnahmen nach § 33 Abs. 6 zu setzen, um den gesetzeskonformen Zustand im Tätigkeitsmitgliedstaat herzustellen. Die zuständigen Behörden des Tätigkeitsmitgliedstaates sind von den getroffenen Maßnahmen unverzüglich schriftlich in Kenntnis zu setzen.
+
+## § 33e
+<!-- {"label":"§ 33e","id":"NOR40062630","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Zustellungen**
+§ 33e. Bei der Zustellung von Schriftstücken der zuständigen Behörden eines Tätigkeitsmitgliedstaates, die Aufforderungen im Sinne des § 33d enthalten, kann der Empfänger die Annahme gemäß § 12 Abs. 2 ZustellG nur dann verweigern, wenn diese Schriftstücke nicht in der Amtssprache eines Mitgliedstaates abgefasst sind.
+
+## § 33f
+<!-- {"label":"§ 33f","id":"NOR40062631","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Zusammenarbeit mit Aufsichtsbehörden in den Mitgliedstaaten**
+§ 33f. (1) Die FMA ist berechtigt, über die ihrer Überwachung unterliegenden Pensionskassen den für die Beaufsichtigung der Pensionskassen oder Einrichtungen zuständigen Behörden der anderen Mitgliedstaaten auf deren Verlangen diejenigen Auskünfte zu erteilen und diejenigen Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen und die folgende Gegenstände betreffen:
+- 1. Konzessionen, Zweigstellen und Ausübung des freien Dienstleistungsverkehrs;
+- 2. Aktionäre, Mitglieder des Vorstandes und des Aufsichtsrates der Pensionskasse;
+- 3. den von der FMA bewilligten Geschäftsplan in Bezug auf jene Veranlagungs- und Risikogemeinschaften, in denen Pensionskassenzusagen aus dem jeweiligen Mitgliedstaat verwaltet werden;
+- 4. Eigenmittelerfordernis und Eigenmittel der Pensionskasse;
+- 5. den Jahresabschluss der Pensionskasse sowie die Rechenschaftsberichte jener Veranlagungs- und Risikogemeinschaften, in denen Pensionskassenzusagen aus dem jeweiligen Mitgliedstaat verwaltet werden;
+- 6. Wahrnehmungen und Maßnahmen auf Grund der Überwachung des Geschäftsbetriebes gemäß §§ 33 und 33a;
+- 7. Strafverfahren gemäß § 46a Abs. 1.
+(2) Die FMA kann jederzeit Auskünfte über die Tätigkeit von Pensionskassen in Mitgliedstaaten und die Lage von Einrichtungen, die in Österreich tätig sind, einholen, wenn dies im volkswirtschaftlichen Interesse an der Funktionsfähigkeit der Pensionskassen oder im Interesse der Anwartschafts- und Leistungsberechtigten erforderlich ist.
+(3) Wird einer Pensionskasse die Konzession entzogen, so hat die FMA dies den zuständigen Behörden der Mitgliedstaaten, in denen sie ihre Tätigkeiten ausübt, unverzüglich schriftlich zur Kenntnis zu bringen.
+(4) Der Bundesminister für Finanzen kann, sofern er gemäß Art. 66 Abs. 2 B-VG dazu ermächtigt ist, auf Vorschlag der FMA im Rahmen des Abs. 1 sowie der §§ 11a, 11b, 33c und 33d Abkommen mit zuständigen Aufsichtsbehörden in anderen Mitgliedstaaten über die Vorgangsweise bei der Zusammenarbeit mit der FMA zur Überwachung und Beaufsichtigung der Einrichtungen und Pensionskassen schließen.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40053536","since":"2004-08-01","amended_by":"BGBl. I Nr. 70/2004"} -->
 
@@ -699,7 +819,7 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 (2) Die Gesamtkosten des Rechnungskreises 4 dürfen 1,5 vT jenes Betrages nicht übersteigen, der sich aus der Summe der laufenden Beiträge für Anwartschaftsberechtigte und der Auszahlung von Alterspensionen, Hinterbliebenenpensionen und Invaliditätspensionen für das jeweilige Geschäftsjahr ergibt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40028180","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40062632","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Anzeigepflichten**
 § 36. (1) Die Pensionskasse hat der FMA unverzüglich schriftlich anzuzeigen:
@@ -710,12 +830,13 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 - 5. jeden Erwerb und jede Aufgabe von Anteilen an der Pensionskasse sowie jede Über- und Unterschreitung der Beteiligungsgrenzen gemäß § 6a Abs. 1, 2 und 4, sobald sie davon Kenntnis erlangen;
 - 6. jede Änderung des Zustellungsbevollmächtigten gemäß den §§ 20a Abs. 3 und 21 Abs. 4;
 - 7. jede Unterschreitung der Grenzen gemäß den §§ 7, 9 Z 4 und 12;
-- 8. jede Bildung einer gesonderten Veranlagungs- und Risikogemeinschaft nach § 12 Abs. 2;
-- 9. jede Kündigung eines Pensionskassenvertrages gemäß § 17 Abs. 1 sowie jeden Wechsel der Pensionskasse gemäß § 17 Abs. 3;
+- 8. jede Bildung einer gesonderten Veranlagungs- und Risikogemeinschaft nach § 12 Abs. 2 und jede Schließung einer Veranlagungs- und Risikogemeinschaft;
+- 9. jede Kündigung oder einvernehmliche Beendigung eines Pensionskassenvertrages gemäß § 17 Abs. 1 sowie jeden Wechsel der Pensionskasse gemäß § 17 Abs. 3;
 - 10. jede Beauftragung oder jeden Entzug der Beauftragung einer Depotbank;
 - 11. Umstände, die eine Gefährdung der Erfüllung der auf Grund der Pensionskassenverträge zu erbringenden Leistungen bewirken können, insbesondere nachhaltige Wertminderungen der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte.
-(2) Die Pensionskassen haben binnen drei Wochen nach den Stichtagen 31. März, 30. Juni und 30. September der FMA das tatsächliche Vorhandensein von mindestens 90 vH der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Vermögenswerte (Anlage 2 zu § 30, Formblatt A, Aktiva, Pos. I. - X.) jeweils zu diesen Stichtagen nachzuweisen.
+(2) Die Pensionskassen haben binnen drei Wochen nach den Stichtagen 31. März, 30. Juni, 30. September und 31. Dezember der FMA Quartalsausweise, mit denen die Einhaltung der §§ 25 und 25a sowie das tatsächliche Vorhandensein von mindestens 90 vH der zu einer Veranlagungs- und Risikogemeinschaft gehörigen Vermögenswerte jeweils zu diesen Stichtagen nachgewiesen wird, entsprechend der in der Verordnung gemäß Abs. 4 vorgesehenen Gliederung auf elektronischen Datenträgern in standardisierter Form zu übermitteln.
 (3) Abweichend von Abs. 2 muß bei Veranlagungen gemäß § 25 Abs. 1 Z 1 lit. b sublit. aa und Z 3 in bezug auf im Inland gelegene Grundstücke und Gebäude der Nachweis nur jeweils zum Stichtag 30. Juni erbracht werden.
+(4) Die FMA hat die Gliederung der Quartalsausweise durch Verordnung festzusetzen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen Bedacht zu nehmen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40020999","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -768,11 +889,11 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 § 42. Eine Pensionskasse und jede nach den §§ 40 und 41 bewilligungspflichtige Veränderung dürfen in das Firmenbuch nur dann eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder in beglaubigter Abschrift (Kopie) vorliegen. Verfügungen und Beschlüsse über solche Firmenbucheintragungen sind der FMA zuzustellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12076946","since":"1990-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40062633","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Schutz von Bezeichnungen**
-§ 43. (1) Die Bezeichnung „Pensionskasse“ oder Wortverbindungen, die diese Bezeichnung enthalten, dürfen im Firmenwortlaut, im Geschäftsverkehr und in der Werbung nur von Pensionskassen verwendet werden.
-(2) Die Werbung, die in irreführender Weise den Anschein erweckt, daß eine Pensionskasse betrieben wird, ist verboten.
+§ 43. (1) Die Bezeichnung „Pensionskasse“ oder Wortverbindungen, die diese Bezeichnung enthalten, dürfen im Firmenwortlaut, im Geschäftsverkehr und in der Werbung nur von Pensionskassen verwendet werden. Die Bezeichnung „Einrichtung“ oder „Einrichtung der betrieblichen Altersversorgung“ oder Wortverbindungen, die diese Bezeichnung enthalten, dürfen im Firmenwortlaut, im Geschäftsverkehr und in der Werbung nur von Einrichtungen oder Pensionskassen verwendet werden.
+(2) Die Werbung, die in irreführender Weise den Anschein erweckt, daß eine Pensionskasse oder Einrichtung betrieben wird, ist verboten.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12076947","since":"1990-07-01"} -->
@@ -787,41 +908,52 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 § 45. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1950 vorgesehenen Betrages von 10 000 S der Betrag von 20 000 Euro.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40021004","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 46","id":"NOR40062634","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 § 46. (1) Wer den Bestimmungen der §§ 43 und 44 zuwider handelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher
 Begehung mit einer Geldstrafe bis zu 20 000 Euro, bei fahrlässiger
 Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
-(3) Die Verjährungsfrist (§ 31 VStG 1950) beträgt bei Verwaltungsübertretungen nach Abs. 1 ein Jahr.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 8/2005)
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40043828","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 46a","id":"NOR40062635","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 § 46a. (1) Wer als Verantwortlicher (§ 9 VStG) einer Pensionskasse
-- 1. gegenüber den Anwartschafts- und Leistungsberechtigten der Informationspflicht gemäß § 18 Abs. 1 auch nach Mahnung nicht nachkommt,
-- 2. dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 18 Abs. 2 auch nach Mahnung nicht nachkommt,
-- 3. die Anzeige der beabsichtigten Bestellung des Prüfaktuars nach § 21 Abs. 3 unterlässt,
-- 4. der Vorlagepflicht gemäß § 30a Abs. 1 nicht fristgerecht nachkommt,
-- 5. die Anzeige der Bestellung des Abschlussprüfers nach § 31 Abs. 2 unterlässt,
-- 6. die unverzügliche Anzeige von in § 36 Abs. 1 Z 11 genannten Sachverhalten an die FMA unterlässt,
-- 6a. die in § 23 Abs. 1 Z 3a festgelegten Grenzen verletzt;
-- 7. den Veranlagungsvorschriften des § 25 zuwiderhandelt oder
-- 8. Pensionskassengeschäfte durchführt, die nicht dem bewilligten Geschäftsplan entsprechen,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 bis 6 mit Geldstrafe bis zu 2 000 Euro, hinsichtlich der Z 6a und 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+- 1. die Anzeige der beabsichtigten Tätigkeit im Hoheitsgebiet eines anderen Mitgliedstaates nach § 11a Abs. 2 und 3 unterlässt;
+- 2. die Anzeige nach § 11a Abs. 5 über Änderung der Bedingungen der Angaben nach § 11a Abs. 2 und 3 unterlässt;
+- 3. dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 19 Abs. 2 auch nach Mahnung nicht nachkommt;
+- 4. gegenüber den Anwartschafts- und Leistungsberechtigten der Informationspflicht gemäß § 19 Abs. 3, 4 und 5 nicht nachkommt;
+- 5. die Anzeige der beabsichtigten Bestellung des Prüfaktuars nach § 21 Abs. 3 unterlässt;
+- 6. den Nachweis gemäß § 25 Abs. 9, dass das Risikomanagement den Mindeststandards entspricht, der FMA nicht fristgerecht vorlegt;
+- 7. der Vorlagepflicht gemäß § 25a Abs. 3 nicht unverzüglich nachkommt;
+- 8. dem Auskunftsbegehren eines beitragleistenden Arbeitgebers, eines Anwartschafts- oder Leistungsberechtigten oder eines zuständigen Betriebsrates gemäß § 25a Abs. 4 auch nach Mahnung nicht nachkommt;
+- 9. der Vorlagepflicht gemäß § 30a Abs. 1 nicht fristgerecht nachkommt;
+- 10. dem Auskunftsbegehren eines beitragleistenden Arbeitgebers, eines Anwartschafts- oder Leistungsberechtigten oder eines zuständigen Betriebsrates gemäß § 30a Abs. 2 auch nach Mahnung nicht nachkommt;
+- 11. die Anzeige der Bestellung des Abschlussprüfers nach § 31 Abs. 2 unterlässt;
+- 12. die unverzügliche Anzeige von in § 36 Abs. 1 Z 11 genannten Sachverhalten an die FMA unterlässt;
+- 13. der Vorlagepflicht gemäß § 36 Abs. 2 nicht fristgerecht nachkommt;
+- 14. die in § 23 Abs. 1 Z 3a festgelegten Grenzen verletzt;
+- 15. den Veranlagungsvorschriften des § 25 zuwiderhandelt oder
+- 16. Pensionskassengeschäfte durchführt, die nicht dem bewilligten Geschäftsplan entsprechen,
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 bis 13 mit Geldstrafe bis zu 2 000 Euro, hinsichtlich der Z 14 und 15 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 16 mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer als Prüfaktuar
 - 1. den Prüfbericht nach § 21 Abs. 8 der FMA nicht fristgerecht übermittelt oder
 - 2. die unverzügliche schriftliche Anzeige von in § 21 Abs. 9 genannten Sachverhalten an die FMA unterlässt,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 mit Geldstrafe bis zu 2 000 Euro, hinsichtlich der Z 2 mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (3) Wer als Abschlussprüfer die unverzügliche schriftliche Anzeige von in § 31 Abs. 3 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (4) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank erforderliche Maßnahmen nach § 26 Abs. 2 unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
-(5) Wer als Arbeitgeber oder als Verantwortlicher (§ 9 VStG) des Arbeitgebers dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 18 Abs. 2 auch nach dessen Mahnung nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
+(5) Wer als Arbeitgeber oder als Verantwortlicher (§ 9 VStG) des Arbeitgebers dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 19 Abs. 2 auch nach dessen Mahnung nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40021006","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 47","id":"NOR40062637","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
-§ 47. (1) Wer eine Pensionskasse ohne die hiefür erforderliche Berechtigung errichtet oder betreibt, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. Neben der Freiheitsstrafe kann auf eine Geldstrafe bis zu 360 Tagessätzen erkannt werden.
-(2) Der Täter ist nur auf Antrag der FMA zu verfolgen.
+§ 47. Wer eine Pensionskasse ohne die hiefür erforderliche Berechtigung errichtet oder betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 35 000 Euro zu bestrafen.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40062638","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+§ 47a. Bei Verwaltungsübertretungen gemäß den §§ 46, 46a und 47 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12089068","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -863,7 +995,7 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 5. Durch die Überleitung werden die bisherigen Arbeitgeberbeiträge in Arbeitnehmerbeiträge (§ 25 Abs. 1 Z 2 lit. a EStG 1988) umgewandelt. Übergeleitete Arbeitgeberbeiträge unterliegen einer pauschalen Einkommensteuer von 25 vH. Die Pensionskasse hat die Steuer im Zuge der Überleitung einzubehalten und spätestens am 15. Tag nach Ablauf des Kalendermonats, in dem die Überleitung durchgeführt wurde, an das Finanzamt der Betriebsstätte abzuführen. Diese Umwandlung von Arbeitgeberbeiträgen in Arbeitnehmerbeiträge gilt als Zufluss eines Ruhe- und Versorgungsbezuges.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40062639","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 49","id":"NOR40062640","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
@@ -896,14 +1028,27 @@ Die FMA kann durch Verordnung festlegen, dass die Auflösung der negativen Schwa
 - 18. (Anm.: Tritt mit 23.9.2005 in Kraft.)
 - 19. (Anm.: Tritt mit 23.9.2005 in Kraft.)
 
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR40062641","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 49a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 49b
+<!-- {"label":"§ 49b","id":"NOR40062642","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+
+**Verweise und Verordnungen**
+§ 49b. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
+
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12088364","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 50","id":"NOR40062643","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Vollzugsklausel**
 § 50. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 13, 27 Abs. 1, 2 und 5 bis 7, 37 Abs. 1 und 2, 38, 39 und 47 der Bundesminister für Justiz;
 - 2. hinsichtlich der §§ 10 Abs. 2 und 3, 11 Abs. 2, 30 Abs. 2, 4 und 6, 30a Abs. 3, 42, 46 und 46a der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
-- 3. hinsichtlich § 27 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
+- 3. hinsichtlich § 11b Abs. 4 und § 27 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit;
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
@@ -985,163 +1130,121 @@ Körperschaften öffentlichen Rechts sind berechtigt, Pensionskassen im Sinne de
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40062645","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"Anl. 1","id":"NOR40062646","since":"2005-09-23"} -->
 
-Anlage 1
---------------------
-zu Artikel I, § 30
-Formblatt A - Bilanz der Pensionskasse
-AKTIVA
-A. Unterschiedsbetrag nach § 7 Abs. 6 PKG
-B. Anlagevermögen *1)
+**Anlage 1**
+**zu Artikel I, § 30**
+Formblatt A – Bilanz der Pensionskasse
+**AKTIVA**
+**A. Unterschiedsbetrag nach § 7 Abs. 6 PKG**
+**B. Anlagevermögen 1)**
 I. Immaterielle Vermögensgegenstände
 II. Sachanlagen
 III. Finanzanlagen
-C. Umlaufvermögen *1)
+**C. Umlaufvermögen 1)**
 I. Vorräte
 II. Forderungen
 III. Wertpapiere und Anteile
 IV. Kassenbestand, Schecks, Guthaben bei Banken
-D. Rechnungsabgrenzungsposten
-E. Aktiva der Veranlagungs- und Risikogemeinschaften
-I. Bargeld und Guthaben auf Euro lautend
-II. Bargeld und Guthaben auf ausländische Währungen lautend
-III. Darlehen auf Euro lautend
-IV. Darlehen auf ausländische Währungen lautend
-V. Schuldverschreibungen auf Euro lautend
-VI. Schuldverschreibungen auf ausländische Währungen lautend
-VII. Sonstige Wertpapiere auf Euro lautend
-VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
-IX. Grundstücke und Gebäude im Inland
-X. Grundstücke und Gebäude im Ausland
-XI. Forderungen
-XII. Aktive Rechnungsabgrenzungsposten
-XIII. Sonstige Aktiva
-PASSIVA
-A. Eigenkapital
+**D. Rechnungsabgrenzungsposten**
+**E. Aktiva der Veranlagungs- und Risikogemeinschaften**
+I. Guthaben und Kassenbestände auf Euro lautend
+II. Guthaben und Kassenbestände auf ausländische Währung lautend
+III. Darlehen und Kredite auf Euro lautend
+IV. Darlehen und Kredite auf ausländische Währung lautend
+V. Forderungswertpapiere auf Euro lautend
+VI. Forderungswertpapiere auf ausländische Währungen lautend
+VII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige
+Beteiligungswertpapiere auf Euro lautend
+VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige
+Beteiligungswertpapiere auf ausländische Währungen lautend
+IX. Immobilien im Inland
+X. Immobilien im Ausland
+XI. sonstige Vermögenswerte auf Euro lautend
+XII. sonstige Vermögenswerte auf ausländische Währungen lautend
+XIII. Forderungen
+XIV. Aktive Rechnungsabgrenzungsposten
+XV. Sonstige Aktiva
+**PASSIVA**
+**A. Eigenkapital**
 I. Grundkapital
-II. Kapitalrücklagen *1)
-III. Gewinnrücklagen *1)
+II. Kapitalrücklagen 1)
+III. Gewinnrücklagen 1)
 IV. Mindestertragsrücklage
 V. Bilanzgewinn/Bilanzverlust
-B. Unversteuerte Rücklagen *1)
-C. Ergänzungskapital gemäß § 7 Abs. 4 PKG
-D. Rückstellungen
+**B. Unversteuerte Rücklagen 1)**
+**C. Ergänzungskapital gemäß § 7 Abs. 4 PKG**
+**D. Rückstellungen**
 I. Geschäftsplanmäßige Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten
-II. Andere Rückstellungen *1)
-E. Verbindlichkeiten *1)
-F. Rechnungsabgrenzungsposten
-G. Passiva der Veranlagungs- und Risikogemeinschaften
+II. Andere Rückstellungen 1)
+**E. Verbindlichkeiten 1)**
+**F. Rechnungsabgrenzungsposten**
+**G. Passiva der Veranlagungs- und Risikogemeinschaften**
 I. Deckungsrückstellung
 - 1. Deckungsrückstellung mit Mindestertragsgarantie
-  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gem. § 2 Abs. 2 und 3
+  - – Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gem. § 2 Abs. 2 und 3
 - 2. Deckungsrückstellung ohne Mindestertragsgarantie
-  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers
+  - – Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers
 II. Schwankungsrückstellung
 III. Verbindlichkeiten
 IV. Passive Rechnungsabgrenzungsposten
 V. Sonstige Passiva
-Formblatt B - Gewinn- und Verlustrechnung der Pensionskasse
-I. Ergebnis der Veranlagungs- und Risikogemeinschaft
-- 1. Veranlagungsergebnis +-............
-- 2. Beiträge + ............
-3. Leistungen - ............
-4. Veränderung der
-Deckungsrückstellung +-............
-5. Veränderung der
-Schwankungsrückstellung +-............
-6. Sonstige Aufwendungen
-und Erträge +- -----------
-7. Verbleibendes Ergebnis 0
---------------
-II. Erträge und Aufwendungen
-der Pensionskasse
-1. Vergütung zur Deckung der
-Betriebsaufwendungen + ............
-2. Betriebsaufwendungen
-a) Personalaufwand
-- Löhne - ............
-- Gehälter - ............
-- Aufwendungen für
-Abfertigungen und
-Leistungen an betriebliche
-Mitarbeitervorsorgekassen - ............
-- Aufwendungen für
-Altersversorgung - ............
-- Aufwendungen für
-gesetzlich
-vorgeschriebene
-Sozialabgaben sowie
-vom Entgelt abhängige
-Abgaben und
-Pflichtbeiträge - ............
-- sonstige
-Sozialaufwendungen - ------------
-- ............
-b) Abschreibungen auf das
-Anlagevermögen - ............
-c) sonstige Betriebs-
-Verwaltungs- und
-Vertriebsaufwendungen - ------------ - ............
-3. Veränderung der
-geschäftsplanmäßigen
-Verwaltungskostenrückstellung +- ...........
-4. Finanzerträge
-a) Erträge aus Beteiligungen + ............
-b) Zinsenerträge und sonstige
-laufende Erträge aus der
-Veranlagung der Eigenmittel
-und der nicht zu
-Veranlagungs- und
-Risikogemeinschaften
-zugeordneten Fremdmittel + ............
-c) Erträge aus dem Abgang von
-und der Zuschreibung zu
-Finanzanlagen, die nicht
-den Veranlagungs- und
-Risikogemeinschaften
-zugeordnet sind + ------------ + ............
-5. Finanzaufwendungen
-a) Aufwendungen aus
-Beteiligungen - ............
-b) Abschreibungen auf
-sonstige Finanzanlagen,
-die nicht den Veranlagungs-
-und Risikogemeinschaften
-zugeordnet sind - ............
-c) Zinsen und ähnliche
-Aufwendungen - ------------
-- 6. Sonstige Erträge und Aufwendungen
-  - a) Erträge + ............
-  - b) Aufwendungen - ------------ +- -----------
-- 7. Ergebnis der gewöhnlichen Geschäftstätigkeit +- ...........
-- 8. Außerordentliches Ergebnis
-  - a) außerordentliche Erträge + ............
-  - b) außerordentliche
-Aufwendungen - ------------ +- ...........
-9. Steuern von Einkommen und vom
-Ertrag - ------------
-10. Jahresüberschuß/
-Jahresfehlbetrag +- ...........
-11. Veränderung von Rücklagen
-a) Zuweisungen
-- zu unversteuerten
-Rücklagen + ............
-- zu Gewinnrücklagen + ............
-- zur Mindestertragsrücklage
-b) Auflösungen
-- unversteuerter Rücklagen - ............
-- von Kapitalrücklagen - ............
-    - - von Gewinnrücklagen - ------------ +- -----------
-    - - der Mindestertragsrücklage
-- 12. Gewinn-/Verlustvortrag +- -----------
-- 13. Bilanzgewinn/-verlust +- -----------
---------------
----------------------------------------------------------------------
-*1) Die mit Fußnote “1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+Formblatt B – Gewinn- und Verlustrechnung der Pensionskasse
+**I. Ergebnis der Veranlagungs- und Risikogemeinschaft**
+| 1. Veranlagungsergebnis | ± |
+| 2. Beiträge | + |
+| 3. Leistungen | – |
+| 4. Veränderung der Deckungsrückstellung | ± |
+| 5. Veränderung der Schwankungsrückstellung | ± |
+| 6. Sonstige Aufwendungen und Erträge | ± |
+| 7. Verbleibendes Ergebnis | 0 |
+**II. Erträge und Aufwendungen der Pensionskasse**
+| 1. Vergütung zur Deckung der Betriebsaufwendungen | + ……………… |
+| 2. Betriebsaufwendungen |
+| a) | Personalaufwand |
+| – | Löhne | – ……………….. |
+| – | Gehälter | – ………………. |
+| – | Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen | – ………………. |
+| – | Aufwendungen für Altersversorgung | – ………………. |
+| – | Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge | – ………………. |
+| – | sonstige Sozialaufwendungen | – _____________ |
+| b) | Abschreibungen auf das Anlagevermögen | – ……………….. |
+| c) | sonstige Betriebs- Verwaltungs- und Vertriebsaufwendungen | – _____________ | – ……………… |
+| 3. Veränderung der geschäftsplanmäßigen Verwaltungskostenrückstellung | ± …………….. |
+| 4. Finanzerträge | + ………………… |
+| a) | Erträge aus Beteiligungen | + …………………. |
+| b) | Zinsenerträge und sonstige laufende Erträge aus der Veranlagung der Eigenmittel und der nicht zu Veranlagungs- und Risikogemeinschaften zugeordneten Fremdmittel | + …………………. |
+| c) | Erträge aus dem Abgang von und der Zuschreibung zu Finanzanlagen, die nicht den Veranlagungs- und Risikogemeinschaften zugeordnet sind | + ______________ | + ……………….. |
+| 5. Finanzaufwendungen |
+| a) | Aufwendungen aus Beteiligungen | – ………………… |
+| b) | Abschreibungen auf sonstige Finanzanlagen, die nicht den Veranlagungs- und Risikogemeinschaften zugeordnet sind | – ………………… |
+| c) | Zinsen und ähnliche Aufwendungen | – _______________ | – ………………. |
+| 6. Sonstige Erträge und Aufwendungen |
+| a) | Erträge | + ………………… |
+| b) | Aufwendungen | – _______________ | ± …………….. |
+| 7. Ergebnis der gewöhnlichen Geschäftstätigkeit | ± …………….. |
+| 8. Außerordentliches Ergebnis |
+| a) | außerordentliche Erträge | + …………………. |
+| b) | außerordentliche Aufwendungen | – _______________ | ± …………….. |
+| 9. Steuern von Einkommen und vom Ertrag | – ____________ |
+| 10. Jahresüberschuß/Jahresfehlbetrag | ± …………….. |
+| 11. Veränderung von Rücklagen |
+| a) | Zuweisungen |
+| – zu unversteuerten Rücklagen | + ………………… |
+| – zu Gewinnrücklagen | + …………………. |
+| – zur Mindestertragsrücklage |
+| b) | Auflösungen |
+| – unversteuerter Rücklagen | – ……………….. |
+| – von Kapitalrücklagen | – ………………… |
+| – von Gewinnrücklagen | – _______________ | ± …………….. |
+| – der Mindestertragsrücklage |
+| 12. Gewinn-/Verlustvortrag | ± …………….. |
+| 13. Bilanzgewinn/-verlust | ± …………….. |
+__________________________________
+1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40062647","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"Anl. 2","id":"NOR40062648","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 Anlage 2
 ------------------
