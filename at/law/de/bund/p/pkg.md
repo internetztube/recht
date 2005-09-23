@@ -81,6 +81,9 @@ in Folge von Beiträgen des Arbeitgebers und allenfalls auch eigener Beiträge e
   - a) unvorhergesehene Deckungslücken, die auf Grund unzutreffender Annahmen in den Rechnungsgrundlagen (§ 20 Abs. 2 Z 3) entstanden sind, binnen längstens zehn Jahren zu schließen; die Überweisung der Beiträge hat jährlich mit mindestens je einem Zehntel der ursprünglichen Deckungslücke zu erfolgen,
   - b) andere Deckungslücken unverzüglich durch Leistung von Einmalbeiträgen zu schließen;
 Eine unbeschränkte Nachschusspflicht liegt vor, wenn jede Deckungslücke gemäß lit. a und b geschlossen wird;
+- 4. Einrichtung: die Einrichtung der betrieblichen Altersversorgung, die ungeachtet der jeweiligen Rechtsform nach dem Kapitaldeckungsverfahren arbeitet und rechtlich unabhängig vom Arbeitgeber zu dem Zweck eingerichtet ist, unter Einhaltung der einschlägigen arbeits- und sozialrechtlichen Vorschriften Pensionskassengeschäfte zu erbringen und damit im unmittelbaren Zusammenhang stehende Tätigkeiten auszuüben und die nach den Bestimmungen der Richtlinie 2003/41/EG von der zuständigen Aufsichtsbehörde des Herkunftsmitgliedstaats zugelassen ist und deren Voraussetzungen für den Betrieb von der zuständigen Aufsichtsbehörde des Herkunftsmitgliedstaats genehmigt sind;
+- 5. Herkunftsmitgliedstaat: der Mitgliedstaat, in dem die Einrichtung ihren Sitz und ihre Hauptverwaltung hat oder, falls sie keinen Sitz hat, ihre Hauptverwaltung hat;
+- 6. Tätigkeitsmitgliedstaat: der Mitgliedstaat, dessen sozial- und arbeitsrechtlichen Vorschriften für die Beziehung zwischen dem Arbeitgeber und den Arbeitnehmern für die betriebliche Altersversorgung maßgebend sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12088329","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -135,6 +138,7 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (6) Abs. 1 ist auf jene Teile der Deckungsrückstellung ohne Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 2 erster Anstrich) nicht anzuwenden, die für Pensionskassenzusagen mit unbeschränkter Nachschusspflicht des Arbeitgebers gebildet wurden. Kommt ein Arbeitgeber seiner Nachschussverpflichtung nicht nach, so trifft die Pensionskasse ab diesem Zeitpunkt wieder die Verpflichtung der Einhaltung der Bestimmungen des Abs. 1.
 (7) Abs. 1, 3 und 9 sind auf jene Teile der Deckungsrückstellung mit Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag (Anlage 1 zu § 30, Formblatt A - Bilanz der Pensionskasse, Passiva Pos. G. I. Z 1 erster Anstrich) nicht anzuwenden, die für Pensionskassenzusagen mit unbeschränkter Nachschusspflicht des Arbeitgebers gebildet wurden, sofern die Nachschusspflicht auch die Verpflichtung gemäß § 2 Abs. 2 und 3 umfasst und die betroffene Pensionskasse der FMA das Vorliegen dieser Nachschusspflicht unter Anschluss aussagekräftiger Unterlagen anzeigt. Kommt ein Arbeitgeber seiner Nachschussverpflichtung nicht nach, so trifft die Pensionskasse ab diesem Zeitpunkt wieder die Verpflichtung der Einhaltung der Bestimmungen der Abs. 1, 3 und 9.
 (8) Übersteigen die Eigenmittel gemäß Abs. 2 das Erfordernis gemäß Abs. 1, so kann der das Erfordernis übersteigende Teil der Eigenmittel auf die gemäß Abs. 3 und 9 erforderliche Mindestertragsrücklage angerechnet werden.
+(9) Abweichend von § 7 Abs. 3 hat jede Pensionskasse für Pensionskassenzusagen mit Mindestgarantie, die aus einer Tätigkeit gemäß § 11a Abs. 1 verwaltet werden, zur Absicherung der Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 zusätzlich zu den in Abs. 1 angeführten Eigenmitteln sofort eine Rücklage (Mindestertragsrücklage) in der Höhe von 3 vH des Gesamtwertes der Deckungsrückstellung mit Mindestertragsgarantie aller Pensionskassenzusagen, die aus einer Tätigkeit gemäß § 11a Abs. 1 verwaltet werden, zu halten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40026600","since":"2002-04-01","amended_by":"BGBl. I Nr. 9/2002"} -->
@@ -472,7 +476,9 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
 - 1. Auf einen festen Geldbetrag lautende Forderungen dürfen, soweit in Z 3 nichts anderes bestimmt ist, höchstens zum Nennwert angesetzt werden;
 - 2. Aktiva in fremder Währung sind mit dem Devisen-Mittelkurs anzusetzen;
-- 3. auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird (Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen), Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG, über Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, über Genußrechte und über Optionsrechte und Genußscheine gemäß § 6 Beteiligungsfondsgesetz sind mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen;
+- 3. Wertpapiere sind
+  - a) mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen oder
+  - b) mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt;
 - 3a. Abweichend von Z 3 sind direkt oder über Spezialfonds gemäß § 1 Abs. 2 InvFG oder vergleichbare ausländische Spezialfonds, bei denen die Pensionskasse einziger Anteilinhaber ist, veranlagte
   - a) Schuldverschreibungen des Bundes, eines Bundeslandes oder eines anderen Staates, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (Vertragsstaat), eines Gliedstaates eines anderen Vertragsstaates oder eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Vertragsstaat, ein Gliedstaat eines anderen Vertragsstaates oder ein sonstiger Vollmitgliedstaat der OECD haftet,
   - b) Schuldverschreibungen von Kreditinstituten der Zone A (§ 2 Z 18 und 20 BWG) und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut der Zone A haftet,
@@ -481,7 +487,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 - 4a. Anteilscheine von Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie von Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sind mit dem Rückgabepreis im Sinne des § 11 Abs. 1 ImmoInvFG anzusetzen;
 - 5. andere Sachwerte, insbesondere Liegenschaften, sind mit dem Verkehrswert anzusetzen; die Feststellung der Verkehrswerte ist mindestens alle drei Jahre durch geeignete Prüfer vorzunehmen;
 insbesondere Auf- und Abwertungen sind zu begründen;
-- 6. commercial papers und in den Z 1 bis 5 nicht angeführte Vermögenswerte sind mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt.
+- 6. der Wert von Veranlagungen in derivative Produkte gemäß § 21 InvFG 1993 ist mit der gebotenen Vorsicht unter Berücksichtigung des Basiswertes anzusetzen und hat in die Bewertung der der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögenswerte einzufließen.
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte zum Abschlußstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlußstichtag und dem Tag der Aufstellung des Jahresabschlusses bekanntgeworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 24
@@ -501,7 +507,7 @@ insbesondere Auf- und Abwertungen sind zu begründen;
   - c) für Anwartschafts- und Leistungsberechtigte eines Arbeitgebers global für diese Anwartschaftsberechtigte und global für diese Leistungsberechtigte, sofern es sich um eine Veranlagungs- und Risikogemeinschaft gemäß Z 1 lit. b oder c handelt.
 Sofern Pensionskassenzusagen mit Mindestertragsgarantie und Pensionskassenzusagen ohne Mindestertragsgarantie in einer Veranlagungs- und Risikogemeinschaft gemeinsam verwaltet werden, ist bei Führung der Schwankungsrückstellung gemäß Z 1 lit. b oder c unbeschadet der Z 2 die Schwankungsrückstellung jedenfalls getrennt nach Pensionskassenzusagen mit Mindestertragsgarantie und Pensionskassenzusagen ohne Mindestertragsgarantie zu führen.
 (3) Das für die Führung der Schwankungsrückstellung maßgebliche Vermögen entspricht der Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1 gemäß Anlage 2 zu § 30, Formblatt A, bewertet gemäß § 23 zum jeweiligen Stichtag.
-(4) Der Sollwert der Schwankungsrückstellung ist vom Vorstand festzulegen, wobei er nicht weniger als 10 vH und nicht mehr als 15 vH des Vermögens gemäß Abs. 3 zum jeweiligen Bilanzstichtag betragen darf.
+(4) Der Sollwert der Schwankungsrückstellung ist vom Vorstand festzulegen und im Geschäftsplan anzugeben, wobei er nicht weniger als 10 vH und nicht mehr als 20 vH des Vermögens gemäß Abs. 3 zum jeweiligen Bilanzstichtag betragen darf.
 (5) Sofern in einer Veranlagungs- und Risikogemeinschaft der Unverfallbarkeitsbetrag sowohl gemäß § 5 Abs. 1a Z 1 BPG als auch gemäß § 5 Abs. 1a Z 2 BPG berechnet wird, ist das durch die Beendigung des Arbeitsverhältnisses vor Eintritt des Leistungsfalles entstehende versicherungstechnische Ergebnis (§ 24a Abs. 4) für die zwei Gruppen der Anwartschaftsberechtigten getrennt zu berechnen und entsprechend zuzuordnen.
 (6) Ist bei Beendigung eines Arbeitsverhältnisses die Unverfallbarkeit der Arbeitgeberbeiträge noch nicht eingetreten (§ 5 Abs. 1 BPG), so können diese Arbeitgeberbeiträge bei Zusagen mit unbeschränkter Nachschußpflicht des Arbeitgebers mit künftigen Arbeitgeberbeiträgen gegenverrechnet werden, ansonsten sind sie dem versicherungstechnischen Ergebnis hinzuzurechnen.
 
@@ -1019,14 +1025,22 @@ Der Ausschluss des Mindestertrages für Fünfjahreszeiträume (§ 2 Abs. 2), die
 - 15. Zu § 7:
 Der Bezugswert für die Mindestertragsrücklage zum Bilanzstichtag 31. Dezember 2005 ist der Gesamtwert der Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum Bilanzstichtag 31. Dezember 2004 abzüglich jener Teile der Deckungsrückstellung, für die mit Wirksamkeit vom 1. Jänner 2005 auf die Garantie des Mindestertrages durch die Pensionskasse verzichtet wurde. Wird im Pensionskassenvertrag die Garantie des Mindestertrages durch die Pensionskasse mit Wirksamkeit ab dem 1. Jänner 2005 ausgeschlossen (§ 2 Abs. 1) und diese Vertragsanpassung bis spätestens 30. November 2005 vereinbart, ist eine in der Bilanz der Pensionskasse zum 31. Dezember 2004 gebildete und nicht für Verpflichtungen aus dem Mindestertrag verwendete Mindestertragsrücklage in jenem Ausmaß aufzulösen, in dem die Mindestertragsrücklage in Bezug auf diesen Pensionskassenvertrag gebildet wurde. Die aufgelöste Mindestertragsrücklage ist den Anwartschafts- und Leistungsberechtigten und den Arbeitgebern insoweit gutzuschreiben, als diese zu ihrer Bildung beigetragen haben. Erfolgt der Verzicht bis zur Feststellung der Bilanz für das Geschäftsjahr 2004 und wird die Dotierung der Mindestertragsrücklage für das Geschäftsjahr 2004 nicht für die Erfüllung von Mindestertragsverpflichtungen für die vom Verzicht betroffenen Anwartschafts- und Leistungsberechtigten für den nicht vom Verzicht erfassten Zeitraum bis 31. Dezember 2004 benötigt, so kann die Dotierung der Mindestertragsrücklage in diesen Fällen für das Geschäftsjahr 2004 unterbleiben.
 § 7 Abs. 6 in Verbindung mit § 20 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2003 kann letztmalig in der Bilanz zum Stichtag 31. Dezember 2005 angewendet werden. Wird zum 31. Dezember 2005 in der Bilanz der Pensionskasse ein “Unterschiedsbetrag nach § 7 Abs. 6 PKG” ausgewiesen, so ist dieser bis längstens 31. Dezember 2009 aufzulösen.
-- 16. (Anm.: Tritt mit 23.9.2005 in Kraft.)
+- 16. Zum Entfall einer Wortfolge in § 20 Abs. 2 Z 3:
+Für Pensionskassenverträge, die vor dem 23. September 2005 abgeschlossen wurden und die nicht § 16a entsprechen, sind, sofern sie nicht an § 16a angepasst werden, hinsichtlich der Verwaltungskosten die Bestimmungen des Geschäftsplanes in der vor dem 23. September 2005 zuletzt von der FMA bewilligten Fassung weiter anzuwenden.
 - 17. Zu § 24a Abs. 7:
 Wird zum 31. Dezember 2004 im Rechenschaftsbericht einer Veranlagungs- und Risikogemeinschaft eine negative Schwankungsrückstellung ausgewiesen, so ist diese binnen längstens zehn Jahren und jährlich mindestens mit je einem Zehntel aufzulösen; vorzeitige Auflösungen sind zulässig. Wird in einer Veranlagungs- und Risikogemeinschaft Pensionskassengeschäft aus grenzüberschreitender Mitgliedschaft verwaltet, so ist die in Bezug auf diese Veranlagungs- und Risikogemeinschaft gebildete negative Schwankungsrückstellung sofort aufzulösen.
 Die FMA kann durch Verordnung festlegen, dass die Auflösung der negativen Schwankungsrückstellung in einem Geschäftsjahr unterbleiben kann, wenn
   - a) die Ertragslage auf den Kapitalmärkten erheblich vom Durchschnitt der Vorjahre abweicht und
   - b) zumindest ein Teil der Leistungsberechtigten in diesem Geschäftsjahr durch geringe oder negative Erträge vor Auflösung der negativen Schwankungsrückstellung von Leistungskürzungen betroffen ist.
-- 18. (Anm.: Tritt mit 23.9.2005 in Kraft.)
-- 19. (Anm.: Tritt mit 23.9.2005 in Kraft.)
+- 18. Zu § 25 Abs. 9 und 10:
+Bis zur Erlassung von Verordnungen gemäß § 25 Abs. 9 und 10 durch die FMA, längstens aber bis 30. September 2006 haben die Pensionskassen bei der Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens folgende zusätzliche Veranlagungsvorschriften einzuhalten:
+  - a) Veranlagungen gemäß § 25 Abs. 1 Z 6 sind mit insgesamt höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
+  - b) Veranlagungen gemäß § 25 Abs. 2 Z 5 sind mit insgesamt höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
+  - c) Veranlagungen gemäß § 25 Abs. 2 Z 6 sind mit insgesamt höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
+  - d) Veranlagungen in Wertpapiere über Optionsrechte sind mit insgesamt höchstens 3 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
+  - e) für Veranlagungs- und Risikogemeinschaften, in denen Pensionskassenzusagen mit Mindestertragsgarantie verwaltet werden, sind Veranlagungen gemäß § 25 Abs. 3 mit insgesamt höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+- 19. Zu § 36 Abs. 2 und 4:
+Die Quartalsausweise haben erstmals zum 31. Dezember 2005 der durch Verordnung der FMA festgesetzten Gliederung zu entsprechen.
 
 ## § 49a
 <!-- {"label":"§ 49a","id":"NOR40062641","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
@@ -1251,70 +1265,88 @@ Anlage 2
 zu Artikel I, § 30
 Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft
 AKTIVA
-I. Bargeld und Guthaben auf Euro lautend
+I. Guthaben und Kassenbestände auf Euro lautend
 - 1. Bargeld
 - 2. Guthaben bei Kreditinstituten
-II. Bargeld und Guthaben auf ausländische Währungen lautend
+- 3. Anteilscheine von Investmentfonds oder Immobilienfonds
+II. Guthaben und Kassenbestände auf ausländische Währung lautend
 - 1. Bargeld
 - 2. Guthaben bei Kreditinstituten
-III. Ausleihungen auf Euro lautend
-- 1. Ausleihungen an den Bund oder an die Länder, Ausleihungen mit Bundes- oder Landeshaftung
-- 2. Ausleihungen mit Haftung eines Kreditinstitutes
-- 3. Hypothekardarlehen
-- 4. Guthaben beim Arbeitgeber
-IV. Ausleihungen auf ausländische Währungen lautend
-- 1. Ausleihungen an den Bund oder an die Länder, Ausleihungen mit Bundes- oder Landeshaftung
-- 2. Ausleihungen mit Haftung eines Kreditinstitutes
-- 3. Hypothekardarlehen
-- 4. Guthaben beim Arbeitgeber
-V. Schuldverschreibungen auf Euro lautend
-- 1. Schuldverschreibungen
-- 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
-- 3. Commercial papers
-- 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
-- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
-VI. Schuldverschreibungen auf ausländische Währungen lautend
-- 1. Schuldverschreibungen
-- 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
-- 3. Commercial papers
-- 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
-- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
-VII. Sonstige Wertpapiere auf Euro lautend
+- 3. Anteilscheine von Investmentfonds oder Immobilienfonds
+III. Darlehen und Kredite auf Euro lautend
+- 1. Darlehen und Kredite mit Haftung eines Mitgliedstaates
+- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
+- 3. sonstige Darlehen und Kredite
+IV. Darlehen und Kredite auf ausländische Währung lautend
+- 1. Darlehen und Kredite mit Haftung eines Mitgliedstaates
+- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
+- 3. sonstige Darlehen und Kredite
+V. Forderungswertpapiere auf Euro lautend
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Forderungswertpapiere
+- 2. an nicht geregelten Märkten gehandelte Forderungswertpapiere
+- 3. bis zur Endfälligkeit gehaltene Forderungswertpapiere
+- 4. Anteilscheine von Kapitalanlagefonds
+VI. Forderungswertpapiere auf ausländische Währungen lautend
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Forderungswertpapiere
+- 2. an nicht geregelten Märkten gehandelte Forderungswertpapiere
+- 3. bis zur Endfälligkeit gehaltene Forderungswertpapiere
+- 4. Anteilscheine von Kapitalanlagefonds
+VII. Aktien, aktienähnliche begebbare Wertpapiere, coporate bonds und sonstige Beteiligungswertpapiere auf Euro lautend
 - 1. Aktien
-- 2. Partizipationskapital, Ergänzungskapital
-Genußscheine, Genußrechte
-- 3. Wandelschuldverschreibungen
-- 4. Wertpapiere über Optionsrechte
-- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
-- 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
-- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
-VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 2. aktienähnliche begebbare Wertpapiere
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 3. corporate bonds
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 4. sonstige Beteiligungswertpapiere
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 5. Anteilscheine von Kapitalanlagefonds
+VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige Beteiligungswertpapiere auf ausländische Währungen lautend
 - 1. Aktien
-- 2. Partizipationskapital, Ergänzungskapital
-Genußscheine, Genußrechte
-- 3. Wandelschuldverschreibungen
-- 4. Wertpapiere über Optionsrechte
-- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
-- 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
-- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
-IX. Grundstücke und Gebäude im Inland
-  - 1. Grundstücke und Gebäude
-  - 2. Veranlagungen gemäß § 25 Abs. 5
-X. Grundstücke und Gebäude im Ausland
-  - 1. Grundstücke und Gebäude
-  - 2. Veranlagungen gemäß § 25 Abs. 5
-XI. Forderungen
-  - 1. für ausstehende Beiträge
-    - a) laufende Beiträge
-    - b) Beiträge aus einer Übertragung gemäß § 48
-  - 2. für Zinsen
-    - a) abgegrenzte Zinsen
-    - b) Zinsforderungen aus einer Übertragung gemäß § 48
-  - 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
-  - 4. gegenüber der Pensionskasse AG
-  - 5. sonstige
-XII. Aktive Rechnungsabgrenzungsposten
-XIII. Sonstige Aktiva
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 2. aktienähnliche begebbare Wertpapiere
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 3. corporate bonds
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 4. sonstige Beteiligungswertpapiere
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - b) an nicht geregelten Märkten gehandelt
+- 5. Anteilscheine von Kapitalanlagefonds
+IX. Immobilien im Inland
+- 1. Grundstücke und Gebäude
+- 2. Anteilscheine von Immobilienfonds
+- 3. Aktien oder Geschäftsanteile von Kapitalgesellschaften
+X. Immobilien im Ausland
+- 1. Grundstücke und Gebäude
+- 2. Anteilscheine von Immobilienfonds
+- 3. Aktien oder Geschäftsanteile von Kapitalgesellschaften
+XI. sonstige Vermögenswerte auf Euro lautend
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Vermögenswerte
+- 2. an nicht geregelten Märkten gehandelte Vermögenswerte
+- 3. Anteilscheine von Kapitalanlagefonds
+XII. sonstige Vermögenswerte auf ausländische Währungen lautend
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Vermögenswerte
+- 2. an nicht geregelten Märkten gehandelte Vermögenswerte
+- 3. Anteilscheine von Kapitalanlagefonds
+XIII. Forderungen
+- 1. für ausstehende Beiträge
+  - a) laufende Beiträge
+  - b) Beiträge aus einer Übertragung gemäß § 48
+- 2. für Zinsen
+  - a) abgegrenzte Zinsen
+  - b) Zinsforderungen aus einer Übertragung gemäß § 48
+- 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
+- 4. gegenüber der Pensionskasse AG
+5.sonstige
+XIV. Aktive Rechnungsabgrenzungsposten
+XV. Sonstige Aktiva
 PASSIVA
 I. Deckungsrückstellung
 - 1. mit Mindestertragsgarantie
@@ -1340,6 +1372,7 @@ I. Deckungsrückstellung
     - cc) Arbeitnehmeranteil ohne unbeschränkte Nachschusspflicht des Arbeitgebers
     - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers
 II. Schwankungsrückstellung
+IIa. Schwankungsrückstellung gemäß § 49 Z 17
 III. Verbindlichkeiten
 - 1. aus dem Ankauf von Vermögenswerten
 - 2. gegenüber Leistungsberechtigten
@@ -1357,17 +1390,9 @@ Zinsenerträge aus Guthaben
 und Ausleihungen + ............ Zinsenerträge gemäß § 48 + ............ Erträge aus
 Schuldverschreibungen +- ........... Erträge aus sonstigen
 Wertpapieren +- ........... Grundstückserträge (nach Abzug von Aufwendungen) +- ........... Sonstige laufende
-Veranlagungserträge +- ...........
-Zinsenaufwendungen - ............
-Verwaltungskosten der
-Veranlagung - ------------ +- -----------
+Veranlagungserträge +- ........... Zinsenaufwendungen - ............ Verwaltungskosten der Veranlagung - ------------ +- -----------
 --------------
-II. Zuschüsse aus dem
-Pensionskassenvermögen zum
-Ausgleich von Mindererfolgen
-aus der Veranlagung
-(§ 2 Abs. 2 PKG) + ------------
---------------
+II. (Anm.: aufgehoben durch BGBl. I Nr. 8/2005)
 III. Veranlagungsüberschuß I +- -----------
 IV. Übertrag in die
 Ergebnisverwendung
@@ -1385,6 +1410,11 @@ II. Einstellung der in den
 Beiträgen enthaltenen
 Schwankungsrückstellung in
 die Schwankungsrückstellung - ------------
+IIa. Zuschüsse aus dem
+Pensionskassenvermögen zum
+Ausgleich von Mindererfolgen
+aus der Veranlagung (§ 2
+Abs. 2 und 3 PKG)
 III. Auszahlungen von Leistungen
 Alterspensionen,
 Hinterbliebenenpensionen
@@ -1459,6 +1489,9 @@ Auflösung gemäß § 24a Abs. 6 + ------------ + ------------
 VI. Auflösung einer negativen
 Schwankungsrückstellung
 gemäß § 24a Abs. 7 - ------------
+VIa. Auflösung einer negativen
+Schwankungsrückstellung gemäß
+§ 49 Z 17 PKG
 VII. Aufwendungen für
 die Ermittlung von - ............
 Überweisungsbeträgen
