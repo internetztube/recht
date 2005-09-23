@@ -178,7 +178,7 @@ oder einvernehmliche Beendigung des Beitrittsvertrages ist nur rechtswirksam, we
 (2) Der Anwartschaftsberechtigte kann die MV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 17 Abs. 1 Z 1, 3 oder 4 um ein bis sechs ganze Monate nach Fälligkeit vorzunehmen. An eine solche Anweisung ist die MV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor Fälligkeit gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist die Abfertigung im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40033033","since":"2002-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40062848","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Verfügungsmöglichkeiten des Anwartschaftsberechtigten über die Abfertigung**
 § 17. (1) Nach Beendigung des Arbeitsverhältnisses kann der Anwartschaftsberechtigte, ausgenommen in den in § 14 Abs. 2 genannten Fällen
@@ -186,7 +186,7 @@ oder einvernehmliche Beendigung des Beitrittsvertrages ist nur rechtswirksam, we
 - 2. den gesamten Abfertigungsbetrag bis zum Vorliegen der Voraussetzungen des Abs. 3 weiterhin in der MV-Kasse veranlagen;
 - 3. die Übertragung des gesamten Abfertigungsbetrages in die MV-Kasse des neuen Arbeitgebers verlangen;
 - 4. die Überweisung der Abfertigung
-  - a) an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 - EStG 1988, BGBl. Nr. 400), wobei abweichend von § 108b Abs. 1 Z 2 EStG 1988 vorgesehen werden kann, dass die Zusatzpension frühestens mit Vollendung des 40. Lebensjahres auszuzahlen ist, oder
+  - a) an ein Versicherungsunternehmen, bei dem der Arbeitnehmer bereits Versicherter im Rahmen einer betrieblichen Kollektivversicherung (§ 18f Versicherungsaufsichtgesetz, BGBl. Nr. 569/1978) ist oder an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 - EStG 1988, BGBl. Nr. 400), wobei abweichend von § 108b Abs. 1 Z 2 EStG 1988 vorgesehen werden kann, dass die Zusatzpension frühestens mit Vollendung des 40. Lebensjahres auszuzahlen ist oder
   - b) an ein Kreditinstitut seiner Wahl zum ausschließlichen Zwecke des Erwerbs von Anteilen an einem Pensionsinvestmentfonds durch Abschluss eines unwiderruflichen Auszahlungsplans gemäß § 23g Abs. 2 Z 2 des Investmentfondsgesetzes - InvFG 1993, BGBl. Nr. 532, oder
   - c) an eine Pensionskasse, bei der der Anwartschaftsberechtigte bereits Berechtigter im Sinne des § 5 des Pensionskassengesetzes - PKG, BGBl. Nr. 282/1990, ist, als Beitrag gemäß § 15 Abs. 3 Z 10 PKG
 verlangen.
