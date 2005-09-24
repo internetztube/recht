@@ -558,7 +558,9 @@ Veranlagungen in Vermögenswerte, die nicht zum Handel an geregelten Märkten zu
 - 4. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige Beteiligungswertpapiere;
 - 5. Immobilien;
 - 6. sonstige Vermögenswerte.
-(3) Veranlagungen in Vermögenswerte gemäß Abs. 2 Z 4 und 6 sind gemeinsam mit höchstens 70 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt. Abweichend davon sind solche Veranlagungen in einer Veranlagungs- und Risikogemeinschaft, in der Pensionskassenzusagen mit Mindestertragsgarantie und ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber verwaltet werden, mit höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+(3)
+- 1. Veranlagungen in Vermögenswerte gemäß Abs. 2 Z 4 und 6 sind gemeinsam mit höchstens 70 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+- 2. Abweichend von Z 1 sind Veranlagungen gemäß Abs. 2 Z 4 und 6 mit Ausnahme von investment grade corporate bonds in einer Veranlagungs- und Risikogemeinschaft, in der Pensionskassenzusagen mit Mindestertragsgarantie und ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber verwaltet werden, mit höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
 (4) Veranlagungen in Vermögenswerten, die auf eine andere Währung als die der Verbindlichkeiten lauten, sind mit höchstens 30 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt. Wird das Währungsrisiko durch Kurssicherungsgeschäfte beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
 (5) Die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungs- und Risikogemeinschaft leisten, ist mit Ausnahme von Veranlagungen in Schuldverschreibungen des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
 (6) Veranlagungen in Schuldverschreibungen, Aktien und aktienähnlichen Wertpapieren, die nicht zum Handel an einem geregelten Markt zugelassen sind, sind mit höchstens 30 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
@@ -1036,7 +1038,7 @@ Bis zur Erlassung von Verordnungen gemäß § 25 Abs. 9 und 10 durch die FMA, l�
   - b) Veranlagungen gemäß § 25 Abs. 2 Z 5 sind mit insgesamt höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
   - c) Veranlagungen gemäß § 25 Abs. 2 Z 6 sind mit insgesamt höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
   - d) Veranlagungen in Wertpapiere über Optionsrechte sind mit insgesamt höchstens 3 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-  - e) für Veranlagungs- und Risikogemeinschaften, in denen Pensionskassenzusagen mit Mindestertragsgarantie verwaltet werden, sind Veranlagungen gemäß § 25 Abs. 3 mit insgesamt höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
+  - e) für Veranlagungs- und Risikogemeinschaften, in denen Pensionskassenzusagen mit Mindestertragsgarantie verwaltet werden, sind Veranlagungen gemäß § 25 Abs. 3 Z 2 mit insgesamt höchstens 50 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt.
 - 19. Zu § 36 Abs. 2 und 4:
 Die Quartalsausweise haben erstmals zum 31. Dezember 2005 der durch Verordnung der FMA festgesetzten Gliederung zu entsprechen.
 
