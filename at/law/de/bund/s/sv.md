@@ -150,32 +150,31 @@ Suchtgiftbezug durch Ärzte und Tierärzte
 - 3. Zubereitungen aus Heroin, Cannabis, Cocablättern, Ecgonin und den im Anhang V dieser Verordnung angeführten Stoffen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12141431","since":"1998-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40069401","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
-§ 15. (1) Der Arzt darf an einem Tag für einen Patienten oder für den Praxisbedarf als Höchstmenge verschreiben:
-1. Alfentanil ....................................... 0,0100 g,
-2. Cocain ........................................... 0,1000 g,
-3. Dextromoramid .................................... 0,1000 g,
-4. Fentanyl ......................................... 0,1000 g,
-5. Hydrocodon ....................................... 0,2000 g,
-6. Hydromorphon ..................................... 0,0300 g,
-7. Methadon ......................................... 0,1000 g,
-8. Methylphenidat ................................... 0,1000 g,
-9. Morphin .......................................... 2,0000 g,
-10. Nicomorphin ...................................... 0,2000 g,
-11. Opium ............................................ 2,0000 g,
-12. Opiumextrakt ..................................... 1,0000 g,
-13. Opiumtinktur ..................................... 20,0000 g,
-14. Oxycodon ......................................... 0,2000 g,
+§ 15. (1) Der Arzt darf an einem Tag für den Praxisbedarf als Höchstmenge verschreiben:
+1. Alfentanil ............................... 0,1000 g,
+2. Cocain ................................... 0,1000 g,
+3. Dextromoramid ............................ 0,1000 g,
+4. Fentanyl ................................. 0,1000 g,
+5. Hydrocodon ............................... 0,2000 g,
+6. Hydromorphon ............................. 1,0000 g,
+7. Methadon ................................. 1,0000 g,
+8. Methylphenidat ........................... 1,7000 g,
+9. Morphin .................................. 6,0000 g,
+10. Nicomorphin .............................. 0,2000 g,
+11. Opium .................................... 2,0000 g,
+12. Opiumextrakt ............................. 1,0000 g,
+13. Opiumtinktur ............................. 20,0000 g,
+14. Oxycodon ................................. 2,4000 g,
 15. Pantopon oder ähnliche suchtgifthaltige
-Zubereitungen .................................... 0,4000 g,
-16. Pentazocin ....................................... 0,5000 g,
-17. Pethidin ......................................... 1,0000 g,
-18. Piritramid ....................................... 0,1500 g,
-19. Remifentanil ..................................... 0,0100 g,
-20. Sufentanil ....................................... 0,0005 g.
-(2) Erweisen sich in besonders schweren Fällen die im Abs. 1 angeführten Mengen für einen Patienten als unzureichend, so ist die Verschreibung vom Arzt durch den Vermerk „praescriptio indicata'' zu kennzeichnen. Auf Suchtgift-Dauerverschreibungen nach § 21 Abs. 1 und 2 kann dieser Vermerk entfallen.
-(3) Die Beschränkungen der Abs. 1 und 2 finden auf die Verschreibungen für den Bedarf von Krankenanstalten keine Anwendung.
+Zubereitungen ............................ 0,4000 g,
+16. Pentazocin ............................... 0,5000 g,
+17. Pethidin ................................. 1,0000 g,
+18. Piritramid ............................... 0,1500 g,
+19. Remifentanil ............................. 0,0250 g,
+20. Sufentanil ............................... 0,0020 g.
+(2) Die Beschränkungen des Abs. 1 finden auf die Verschreibungen für einen Patienten oder für den Bedarf von Krankenanstalten keine Anwendung.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12141432","since":"1998-01-01"} -->
@@ -206,20 +205,18 @@ Zubereitungen .................................... 0,4000 g,
 (2) Jede ärztliche oder tierärztliche Verschreibung von Suchtgift unterliegt den besonderen Formvorschriften der §§ 18 bis 22. Bei Verschreibung von Suchtgift für den Bedarf einer Krankenanstalt, der durch eine Anstaltsapotheke desselben Rechtsträgers gedeckt wird, sowie bei Verschreibung von Suchtgift für den Bedarf von Stationen innerhalb einer Krankenanstalt kann anstelle des Formblattes gemäß § 18 Abs. 1 auch ein anderes geeignetes Formblatt verwendet werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12141434","since":"1998-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40069402","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
-§ 18. (1) Suchtgifte der Anhänge I, II und IV dieser Verordnung dürfen, soweit nicht § 21 anzuwenden ist, nur auf dem hiefür vom Bundesministerium für Arbeit, Gesundheit und Soziales aufgelegten dreiteiligen Formblatt für die Suchtgift-Einzelverschreibung (Teile I, II und III) im Durchschreibeverfahren verschrieben werden. Zur Verschreibung anderer Arzneimittel darf dieses Formblatt nur verwendet werden, wenn die Verschreibung neben einem Suchtgift erfolgt.
-(2) Nur im Notfall (zB Leistung ärztlicher Erster Hilfe außerhalb der Ordination) ist die Verschreibung von Suchtgift ausnahmsweise auch auf anderen als den im Abs. 1 genannten Formblättern zulässig. Der Verschreibende hat in diesem Fall das Rezeptformular durch den Vermerk „Notfall'' zu kennzeichnen. Eine Ablichtung der Notfallverschreibung ist von der abgebenden Apotheke dem Bundesministerium für Arbeit, Gesundheit und Soziales spätestens am Ende des Folgemonats zu übersenden. Kann die Notfallverschreibung wegen Verwendung zu Verrechnungszwecken nicht in Form des Originals als Ausgangsbeleg im Sinne des § 9 dem Suchtgiftvormerkbuch angeschlossen werden, so ist statt dessen eine Abschrift oder Ablichtung als Ausgangsbeleg zu verwenden.
-(3) Die vom Bundesminister für Arbeit, Gesundheit und Soziales in fortlaufender Numerierung in der Österreichischen Staatsdruckerei aufzulegenden Formblätter für das Suchtgiftrezept sind, außer in Fällen begründeten Verdachtes des Suchtgiftmißbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte und Tierärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung zuzusenden. Die örtliche Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort des Arztes oder Tierarztes bzw. dem Sitz der Krankenanstalt, bei Wohnsitzärzten nach ihrem Wohnsitz.
-(4) Die Formblätter sind diebstahlsicher aufzubewahren. Ein etwaiger Verlust oder Diebstahl von Formblättern ist unbeschadet einer Anzeige bei der Sicherheitsbehörde vom Arzt oder Tierarzt unter Anführung der betreffenden Nummernfolge dem Bundesministerium für Arbeit, Gesundheit und Soziales unverzüglich bekanntzugeben.
-(5) Die Teile I und II des Formblattes sind zur Vorlage in der Apotheke bestimmt; Teil I kann zu Verrechnungszwecken verwendet werden; Teil III verbleibt beim Verschreibenden, der diese Durchschriften drei Jahre, nach dem Ausstellungsdatum geordnet, aufzubewahren und auf Verlangen der Behörden zu übersenden oder vorzulegen hat.
+§ 18. (1) Suchtgifte der Anhänge I, II und IV dieser Verordnung sind, soweit sie nicht im Rahmen der Substitutionsbehandlung verschrieben werden (§ 21) und soweit der Arzt zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers berechtigt ist, auf dem Rezeptformular der sozialen Krankenversicherung zu verschreiben. Andere sowie Tierärzte haben die Verschreibung auf einem Privatrezept vorzunehmen. In jedem Fall hat der Arzt oder Tierarzt durch Aufkleben der Suchtgiftvignette für die Suchtgift-Einzelverschreibung (§ 22 Abs. 1 Z 1) auf der Vorderseite des Rezeptes dieses als Suchtgift-Einzelverschreibung zu kennzeichnen.
+(2) Nur im Notfall (zB Leistung ärztlicher erster Hilfe außerhalb der Ordination) ist die Verschreibung von Suchtgift ausnahmsweise auch ohne Aufkleben der im Abs. 1 genannten Suchtgiftvignette oder, im Falle von Ärzten mit Berechtigung zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers, auf anderen als den im Abs. 1 erster Satz genannten Rezeptformularen zulässig. Die Verschreibung ist in diesen Fällen durch den Vermerk „Notfall“ zu kennzeichnen. Eine Ablichtung der Notfallverschreibung ist von der abgebenden Apotheke dem Bundesministerium für Gesundheit und Frauen spätestens am Ende des Folgemonats zu übersenden. Kann die Notfallverschreibung wegen Verwendung zu Verrechnungszwecken nicht in Form des Originals als Ausgangsbeleg im Sinne des § 9 dem Suchtgiftvormerkbuch angeschlossen werden, so ist statt dessen eine Abschrift oder Ablichtung als Ausgangsbeleg zu verwenden.
+(3) Die Verordnung des Suchtgiftes ist vom verschreibenden Arzt oder Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12141435","since":"1998-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40069403","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
-§ 19. (1) Die Verschreibung (Suchtgiftrezept) ist mit Kugelschreiber auszufertigen und hat folgende Angaben zu enthalten:
+§ 19. (1) Die Suchtgiftverschreibung ist, sofern sie nicht automationsunterstützt ausgefertigt wird, mit Kugelschreiber auszufertigen und hat folgende Angaben zu enthalten:
 - 1. den Namen und Berufssitz - bei Wohnsitzärzten den Wohnsitz - des Arztes oder Tierarztes (Stampiglie);
-- 2. den Namen und die Anschrift des Patienten, des Tierhalters oder der Krankenanstalt, für die das Arzneimittel bestimmt ist; bei Verschreibung für einen Patienten auch dessen Geburtsjahr; bei Verschreibung für den Praxisbedarf den Vermerk „pro ordinatione'';
+- 2. den Namen und die Anschrift des Patienten, des Tierhalters oder der Krankenanstalt, für die das Arzneimittel bestimmt ist; bei Verschreibung für einen Patienten auch dessen Geburtsjahr; bei Verschreibung für den Praxisbedarf den Vermerk „pro ordinatione”;
 - 3. die Bezeichnung des verordneten Arzneimittels;
 - 4. die Darreichungsform, Menge und Stärke des verordneten Arzneimittels; die Menge des enthaltenen Suchtgiftes ist ziffernmäßig und wörtlich so anzugeben, daß die verschriebene Suchtgiftmenge eindeutig ersichtlich ist; bei Arzneispezialitäten ist deren Handelsbezeichnung, die Packungsgröße und die Anzahl der verschriebenen Packungen wörtlich anzugeben; in Verschreibungen von Zubereitungen des Anhanges III dieser Verordnung sind die wörtlichen Angaben nicht erforderlich;
 - 5. bei Verschreibungen für einen Patienten oder ein krankes Tier eine genaue Gebrauchsanweisung;
@@ -229,20 +226,19 @@ Zubereitungen .................................... 0,4000 g,
 (3) Fehlen
 - 1. die wörtlichen Angaben gemäß Abs. 1 Z 4 oder
 - 2. die im Abs. 1 Z 5 angeführte Angabe oder
-- 3. der gemäß § 15 Abs. 2 oder § 16 Abs. 4 anzubringende Vermerk „praescriptio indicata'' oder
-- 4. der gemäß § 21 Abs. 1 anzubringende Vermerk „zur Schmerzbehandlung'' oder
-- 5. der gemäß § 21 Abs. 2 anzubringende Vermerk „zur Substitutionsbehandlung'',
-so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Gleichzeitig hat der Arzt auf dem bei ihm verbleibenden Teil III der Verschreibung diesen Nachtrag vorzunehmen und als Nachtrag kenntlich zu machen.
+- 3. das Ausstellungsdatum gemäß Abs. 1 Z 6 oder
+- 4. der gemäß 3 16 Abs. 4 anzubringende Vermerk „praescriptio indicata“ oder
+- 5. der gemäß § 21 Abs. 6 anzubringende Vermerk „zur Substitutionsbehandlung“,
+so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Gleichzeitig hat der Arzt in der Dokumentation der Verschreibung (§ 18 Abs. 3) diesen Nachtrag vorzunehmen und als Nachtrag kenntlich zu machen.
 (4) Fehlt die Angabe des Geburtsjahres (Abs. 1 Z 2), so hat der Apotheker dieses nach Feststellung zu ergänzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12141436","since":"1998-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40069404","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
 § 20. (1) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV dieser Verordnung verlieren ihre Gültigkeit, wenn die Abgabe nicht spätestens 14 Tage nach dem auf ihnen angegebenen Ausstellungsdatum erfolgt.
-(2) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV dieser Verordnung sind nach Abfertigung vom Apotheker, hausapothekenführenden Arzt oder Tierarzt einzuziehen.
+(2) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV dieser Verordnung sind, soweit es sich um Rezeptformulare der sozialen Krankenversicherung handelt, nach Abfertigung vom Apotheker oder hausapothekenführenden Arzt einzuziehen.
 (3) Bei jeder Abgabe eines suchtgifthaltigen Arzneimittels ist auf dem Rezept die Bezeichnung der Apotheke, der Tag der Abgabe und das Kennzeichen des Expedierenden zu vermerken.
-(4) Einzelverschreibungen von Zubereitungen des Anhanges III dieser Verordnung verlieren ihre Gültigkeit, wenn die erste Abgabe nicht spätestens einen Monat nach dem Ausstellungsdatum erfolgt, jedenfalls aber nach sechs Monaten. Sofern vom Verschreibenden auf dem Rezept nicht anderes vermerkt ist, darf die Abgabe mit Ausnahme der im Abs. 5 angeführten Zubereitungen fünfmal wiederholt werden.
-(5) Sofern der Verschreibende dies auf dem Rezept nicht ausdrücklich angeordnet hat, ist die wiederholte Abgabe von folgenden Zubereitungen verboten:
+(4) Sofern der Verschreibende dies auf dem Rezept nicht ausdrücklich angeordnet hat, ist die wiederholte Abgabe von folgenden Zubereitungen verboten:
 - 1. Zubereitungen von Codein, die außerdem keinen anderen Wirkstoff enthalten;
 - 2. Zubereitungen des Anhanges III, sofern diese außerdem Stoffe enthalten, deren wiederholte Abgabe nach dem Rezeptpflichtgesetz verboten ist;
 - 3. Zubereitungen von Dihydrocodein;
@@ -250,19 +246,30 @@ so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Glei
 - 5. Zubereitungen von Tramadol.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12141437","since":"1998-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40069405","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
-§ 21. (1) Für Schmerzpatienten, die wegen ihres Gesundheitszustandes Suchtgift, ausgenommen die im § 14 genannten Stoffe und Cocain, fortlaufend benötigen, können Einzelverschreibungen oder, bei Zweckmäßigkeit, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat ausgestellt werden. Jede Verschreibung hat als Überschrift die Kennzeichnung „zur Schmerzbehandlung'' zu enthalten.
-(2) Für Suchtkranke, die wegen ihres Gesundheitszustandes Suchtgift, ausgenommen die im § 14 genannten Stoffe und Cocain, fortlaufend benötigen, sind im Rahmen der Substitutionsbehandlung, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Jede Verschreibung hat als Überschrift die Kennzeichnung „zur Substitutionsbehandlung'' zu enthalten.
-(3) Der Arzt hat den Beginn der Geltungsdauer, für den ein vor Ablauf des nächstfolgenden Monats liegender Tag vorzusehen ist, auf der Suchtgift-Dauerverschreibung zu vermerken. Für die Dauerverschreibung darf nur das vierteilige Formblatt (Teile I, II, III und IV) im Durchschreibeverfahren verwendet werden.
-(4) Einzelverschreibungen dürfen im Rahmen von Substitutionsbehandlungen (Abs. 2) nur in begründeten Ausnahmefällen ausgestellt werden. Sie haben eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung zu enthalten. Der Arzt darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen. Eine Ablichtung der Einzelverschreibung ist von der Apotheke nach Abgabe des Substitutionsmittels, spätestens am Ende des Folgemonats, dem Bundesministerium für Arbeit, Gesundheit und Soziales zu übersenden.
+§ 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen (Abs. 5 und 6), Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem Formblatt für die Substitutionsverschreibung (§ 22 Abs. 1 Z 3) zu erfolgen, das durch
+- 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
+- 2. Aufkleben der Suchtgiftvignette für die Suchtgift-Dauerverschreibung (§ 22 Abs. 1 Z 2) auf der Vorderseite des Formblattes
+als Substitutions-Dauerverschreibung zu kennzeichnen ist. Der Arzt hat den Beginn der Geltungsdauer, für den ein vor Ablauf des nächstfolgenden Monats liegender Tag vorzusehen ist, auf der Substitutions-Dauerverschreibung zu vermerken.
+(2) Die Verschreibungsvorschriften des § 19 gelten auch für die Substitutions-Dauerverschreibung. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
+(3) Die Substitutions-Dauerverschreibung ist bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Nach Ablauf der Geltungsdauer ist die Verschreibung vom Apotheker oder hausapothekenführenden Arzt einzubehalten, soweit dies zu Verrechnungszwecken mit der sozialen Krankenversicherung erforderlich ist.
+(4) Einzelverschreibungen dürfen im Rahmen von Substitutionsbehandlungen nur in begründeten Ausnahmefällen ausgestellt werden. Die Verschreibung hat, soweit Abs. 5 nicht anderes bestimmt, auf dem Formblatt für die Substitutionsverschreibung (§ 22 Abs. 1 Z 3) zu erfolgen, das durch
+- 1. Markierung der Rubrik „Substitutions-Einzelverschreibung“ sowie
+- 2. Aufkleben der Suchtgiftvignette für die Suchtgift-Einzelverschreibung (§§ 18 Abs. 1, 22 Abs. 1 Z 1) auf der Vorderseite des Formblattes
+als Substitutions-Einzelverschreibung zu kennzeichnen ist. Der Arzt hat auf dem Formblatt eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung anzubringen. Er darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen. Eine Ablichtung der Einzelverschreibung ist von der Apotheke nach Abgabe des Substitutionsmittels, spätestens am Ende des Folgemonats, dem Bundesministerium für Gesundheit und Frauen zu übersenden.
+(5) Wahlweise kann von Ärzten, die zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers berechtigt sind, für die Einzelverschreibungen im Rahmen der Substitutionsbehandlung (Abs. 4) an Stelle des Formblattes für die Substitutionsverschreibung auch das Arzneimittel-Rezeptformular der sozialen Krankenversicherung (§ 18 Abs. 1) verwendet werden. In diesem Fall hat die Verschreibung als Überschrift die Kennzeichnung „zur Substitutionsbehandlung“ zu enthalten; sie ist ferner durch Aufbringen der Suchtgiftvignette für die Suchtgift-Einzelverschreibung (§ 22 Abs. 1 Z 1) auf der Vorderseite des Formblattes als Suchtgift-Einzelverschreibung zu kennzeichnen. Die Sätze 3 bis 5 des Abs. 4 sind anzuwenden.
+(6) Die Verordnung des Substitutionsmittels ist vom verschreibenden Arzt, die Vidierung der Substitutions-Dauerverschreibung vom Amtsarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben und den Abgabemodus zu enthalten. Bei Substitutions-Dauerverschreibungen ist ferner der Beginn und das Ende der Geltungsdauer zu dokumentieren, bei Substitutions-Einzelverschreibungen die die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung sowie die Anzahl der Tage, für die das Substitutionsmittel verordnet wurde. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40050858","since":"2004-03-27","amended_by":"BGBl. II Nr. 136/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40069406","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
-§ 22. (1) Die von der Bundesministerin für Gesundheit und Frauen in fortlaufender Nummerierung in der Österreichischen Staatsdruckerei aufzulegenden Formblätter für die Suchtgift-Dauerverschreibung sind, außer in Fällen begründeten Verdachts des Suchtgiftmissbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung zuzusenden. § 18 Abs. 3 zweiter Satz ist anzuwenden.
-(2) Die Teile I und II des Formblattes sind zur Vorlage in der Apotheke bestimmt. Sie sind bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Die Teile I und II verbleiben in der Apotheke, wobei Teil I zu Verrechnungszwecken verwendet werden kann. Teil III verbleibt beim vidierenden Amtsarzt. Teil IV verbleibt beim Verschreibenden, der diese Durchschriften drei Jahre, nach dem Ausstellungsdatum geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen hat.
-(3) § 18 Abs. 4 sowie die Verschreibungsvorschriften des § 19 gelten auch für die Suchtgift-Dauerverschreibung. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
+§ 22. (1) Das Bundesministerium für Gesundheit und Frauen hat für Zwecke der Verschreibung von Suchtgift in der Österreichischen Staatsdruckerei
+- 1. Suchtgiftvignetten für die Suchtgift-Einzelverschreibung,
+- 2. Suchtgiftvignetten für die Suchtgift-Dauerverschreibung sowie
+- 3. Formblätter für die Substitutionsverschreibung aufzulegen. Die Vignetten gemäß Z 1 und 2 sind jeweils in fortlaufender Nummerierung aufzulegen.
+(2) Die im Abs. 1 genannten Vignetten und Formblätter sind, außer in Fällen begründeten Verdachts des Suchtgiftmissbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte und Tierärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung zuzusenden. Die örtliche Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort des Arztes oder Tierarztes bzw. dem Sitz der Krankenanstalt, bei Wohnsitzärzten nach ihrem Wohnsitz.
+(3) Die Suchgiftvignetten sind diebstahlsicher aufzubewahren. Ein etwaiger Verlust oder Diebstahl von Suchgiftvignetten ist unbeschadet einer Anzeige bei der Sicherheitsbehörde vom Arzt oder Tierarzt oder von der Krankenanstalt unter Anführung der betreffenden Nummernfolge dem Bundesministerium für Gesundheit und Frauen unverzüglich bekannt zu geben. Eine Kopie der bei der Sicherheitsbehörde erstatteten Anzeige ist der Bekanntgabe anzuschließen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12141439","since":"1998-01-01"} -->
@@ -364,9 +371,9 @@ Suchtstofflabor der Vereinten Nationen
 § 32. Für Suchtgifte, die in für Erste Hilfe oder andere dringende Fälle an Bord von Schiffen oder Luftfahrzeugen im internationalen Verkehr notwendigen Mengen mitgeführt werden, gelten die §§ 25 bis 29 nicht.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12141449","since":"1998-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40069407","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
-Schluß- und Inkrafttretensbestimmungen
+**Schluss-, In-Kraft-Tretens- sowie Außer-Kraft-Tretensbestimmungen**
 § 33. Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
@@ -376,10 +383,37 @@ Schluß- und Inkrafttretensbestimmungen
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12141451","since":"1998-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40069408","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
+(3) Diese Verordnung in der Fassung BGBl. II Nr. 314/2005 tritt mit 1. Oktober 2005 in Kraft.
+(4) Mit Ablauf des 31. Dezember 2005 treten die §§ 36 und 37 dieser Verordnung in der Fassung BGBl. II Nr. 314/2005 außer Kraft und verlieren das Formblatt für die Suchtgift-Einzelverschreibung (Teile I, II und III) sowie das Formblatt für die Suchtgift-Dauerverschreibung (Teile I, II, III und IV) ihre Wirksamkeit. Die Abgabe von Arzneimitteln bei Vorlage solcher Formblätter ist nach diesem Zeitpunkt nicht mehr zulässig. Behörden sowie Ärzte, Tierärzte oder Krankenanstalten haben Restbestände von nicht zur Verwendung gelangten Formblättern längstens bis zum Ablauf des 15. Jänner 2005 zu vernichten.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40069409","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
+
+§ 36. (1) Unbeschadet des § 18 Abs. 1 darf für Suchtgift-Einzelverschreibungen wahlweise auch das vom Bundesministerium für Gesundheit und Frauen aufgelegte dreiteilige Formblatt für die Suchtgift-Einzelverschreibung (Teile I, II und III) im Durchschreibeverfahren verwendet werden. Zur Verschreibung anderer Arzneimittel darf dieses Formblatt nur verwendet werden, wenn die Verschreibung neben einem Suchtgift erfolgt.
+(2) Die vom Bundesministerium für Gesundheit und Frauen in fortlaufender Nummerierung in der Österreichischen Staatsdruckerei aufgelegten Formblätter für die Suchtgift-Einzelverschreibung können, außer in Fällen begründeten Verdachtes des Suchtgiftmissbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte und Tierärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich ausgefolgt oder über Anforderung zugesendet werden. Die örtliche Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort des Arztes oder Tierarztes bzw. dem Sitz der Krankenanstalt, bei Wohnsitzärzten nach ihrem Wohnsitz.
+(3) Die Formblätter sind diebstahlsicher aufzubewahren. Ein etwaiger Verlust oder Diebstahl von Formblättern ist unbeschadet einer Anzeige bei der Sicherheitsbehörde vom Arzt oder Tierarzt oder von der Krankenanstalt unter Anführung der betreffenden Nummernfolge dem Bundesministerium für Gesundheit und Frauen unverzüglich bekannt zu geben. Eine Kopie der bei der Sicherheitsbehörde erstatteten Anzeige ist der Bekanntgabe anzuschließen.
+(4) Die Teile I und II des Formblattes sind zur Vorlage in der Apotheke bestimmt; Teil I kann zu Verrechnungszwecken verwendet werden; Teil III verbleibt beim Verschreibenden, der diese Durchschriften drei Jahre, nach dem Ausstellungsdatum geordnet, aufzubewahren und auf Verlangen der Behörden zu übersenden oder vorzulegen hat.
+(5) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV dieser Verordnung sind nach Abfertigung vom Apotheker, hausapothekenführenden Arzt oder Tierarzt einzuziehen.
+(6) Einzelverschreibungen von Zubereitungen des Anhanges III dieser Verordnung verlieren ihre Gültigkeit, wenn die erste Abgabe nicht spätestens einen Monat nach dem Ausstellungsdatum erfolgt, jedenfalls aber nach sechs Monaten. Sofern vom Verschreibenden auf dem Rezept nicht anderes vermerkt ist, darf die Abgabe mit Ausnahme der im Abs. 7 angeführten Zubereitungen fünfmal wiederholt werden.
+(7) Sofern der Verschreibende dies auf dem Rezept nicht ausdrücklich angeordnet hat, ist die wiederholte Abgabe von folgenden Zubereitungen verboten:
+- 1. Zubereitungen von Codein, die außerdem keinen anderen Wirkstoff enthalten,
+- 2. Zubereitungen des Anhanges III, sofern diese außerdem Stoffe enthalten, deren wiederholte Abgabe nach dem Rezeptpflichtgesetz verboten ist,
+- 3. Zubereitungen von Dihydrocodein,
+- 4. Zubereitungen von Methaqualon,
+- 5. Zubereitungen von Tramadol.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40069410","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
+
+§ 37. (1) Unbeschadet des § 21 Abs. 1 darf für die Substitutions-Dauerverschreibung wahlweise auch das vom Bundesministerium für Gesundheit und Frauen aufgelegte vierteilige Formblatt (Teile I, II, III und IV) im Durchschreibeverfahren verwendet werden. Jede Verschreibung hat als Überschrift die Kennzeichnung „zur Substitutionsbehandlung“ zu enthalten. Der Arzt hat den Beginn der Geltungsdauer, für den ein vor Ablauf des nächstfolgenden Monats liegender Tag vorzusehen ist, auf der Suchtgift-Dauerverschreibung zu vermerken.
+(2) Unbeschadet des § 21 Abs. 4 und 5 dürfen für Suchtgift-Einzelverschreibungen im Rahmen der Substitutionsbehandlung, welche nur in begründeten Ausnahmefällen ausgestellt werden dürfen, wahlweise auch die Formblätter gemäß § 36 Abs. 1 verwendet werden. Sie haben eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung zu enthalten. Der Arzt darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen. Eine Ablichtung der Einzelverschreibung ist von der Apotheke nach Abgabe des Substitutionsmittels, spätestens am Ende des Folgemonats, dem Bundesministerium für Gesundheit und Frauen zu übersenden.
+(3) Die vom Bundesministerium für Gesundheit und Frauen in fortlaufender Nummerierung in der Österreichischen Staatsdruckerei aufgelegten Formblätter für die Suchtgift-Dauerverschreibung können, außer in Fällen begründeten Verdachts des Suchtgiftmissbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich ausgefolgt oder über Anforderung zugesendet werden. § 36 Abs. 2 zweiter Satz ist anzuwenden.
+(4) Die Teile I und II des Formblattes sind zur Vorlage in der Apotheke bestimmt. Sie sind bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Die Teile I und II verbleiben in der Apotheke, wobei Teil I zu Verrechnungszwecken verwendet werden kann. Teil III verbleibt beim vidierenden Amtsarzt. Teil IV verbleibt beim Verschreibenden, der diese Durchschriften drei Jahre, nach dem Ausstellungsdatum geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen hat.
+(5) § 36 Abs. 3 sowie die Verschreibungsvorschriften des § 19 gelten auch für die Suchtgift-Dauerverschreibung mittels Formblattes gemäß § 37 Abs. 1. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12141452","since":"1998-01-01"} -->
