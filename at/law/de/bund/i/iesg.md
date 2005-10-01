@@ -16,14 +16,14 @@ language_status: "official"
 <!-- {"label":"§ 1","id":"NOR40067795","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 **Voraussetzungen des Anspruches**
-§ 1. (1) Anspruch auf Insolvenz-Ausfallgeld haben Arbeitnehmer, Heimarbeiter und ihre Hinterbliebenen sowie ihre Rechtsnachfolger von Todes wegen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn über das Vermögen des Arbeitgebers (Auftraggebers) im Inland der Konkurs eröffnet wird, auch wenn das Arbeitsverhältnis (Auftragsverhältnis) beendet ist. Der Konkurseröffnung stehen gleich:
+§ 1. (1) Anspruch auf Insolvenz-Ausfallgeld haben Arbeitnehmer, Heimarbeiter und ihre Hinterbliebenen sowie ihre Rechtsnachfolger von Todes wegen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn sie in einem Arbeitsverhältnis (Auftragsverhältnis) stehen oder gestanden sind und gemäß § 3 Abs. 1 oder Abs. 2 lit. a bis d des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, als im Inland beschäftigt gelten (galten) und über das Vermögen des Arbeitgebers (Auftraggebers) im Inland der Konkurs eröffnet wird. Der Konkurseröffnung stehen gleich:
 - 1. die Eröffnung des Ausgleichsverfahrens,
 - 2. die Anordnung der Geschäftsaufsicht,
 - 3. die Ablehnung eines Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens,
 - 4. die Ablehnung der Eröffnung des Konkurses gemäß § 68 der Konkursordnung (KO), RGBl. Nr. 337/1914, oder die Löschung gemäß § 40 oder § 42 des Firmenbuchgesetzes (FBG), BGBl. Nr. 10/1991, wegen Vermögenslosigkeit,
 - 5. die Zurückweisung des Antrages auf Eröffnung des Konkurses gemäß § 63 KO,
 - 6. der Beschluss gemäß § 153 Abs. 1 oder § 154 Abs. 1 des Außerstreitgesetzes (AußStrG), BGBl. I Nr. 111/2003.
-Hat ein ausländisches Gericht eine derartige Entscheidung getroffen, die auf Grund von völkerrechtlichen Verträgen im Inland anerkannt wird, besteht nach Maßgabe dieses Bundesgesetzes gleichfalls Anspruch auf Insolvenz-Ausfallgeld.
+Hat ein ausländisches Gericht eine Entscheidung getroffen, die nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung), ABl. Nr. L 160 vom 30.06.2000 S. 1, oder gemäß § 240 KO oder nach den §§ 243 bis 251 KO (betreffend Kreditinstitute und Versicherungsunternehmen) im Inland anerkannt wird, besteht nach Maßgabe dieses Bundesgesetzes gleichfalls Anspruch auf Insolvenz-Ausfallgeld, wenn die Voraussetzungen des ersten Satzes mit Ausnahme der Konkurseröffnung im Inland erfüllt sind.
 (2) Gesichert sind aufrechte, nicht verjährte und nicht ausgeschlossene Ansprüche (Abs. 3) aus dem Arbeitsverhältnis, auch wenn sie gepfändet, verpfändet oder übertragen worden sind, und zwar:
 - 1. Entgeltansprüche, insbesondere auf laufendes Entgelt und aus der Beendigung des Arbeitsverhältnisses,
 - 2. Schadenersatzansprüche,
@@ -39,15 +39,16 @@ Dies sind insbesondere:
   - g) tarifmäßige Verfahrenskosten und Barauslagen für eine nachträgliche Prüfungstagsatzung hinsichtlich von Forderungen, die nach der allgemeinen Prüfungstagsatzung entstanden oder fällig geworden sind.
 (3) Insolvenz-Ausfallgeld gebührt nicht (ausgeschlossener Anspruch):
 - 1. für Ansprüche nach Abs. 2, die durch eine im Sinne der Anfechtungsordnung, RGBl. Nr. 337/1914, bzw. der Konkursordnung anfechtbare Rechtshandlung erworben wurden;
+- 1a. für Ansprüche nach Abs. 2, wenn der Anspruchsberechtigte im Zusammenhang mit der Insolvenz nach Abs. 1 wegen einer im § 11 Abs. 3 angeführten Straftat verurteilt wird;
 - 2. Für Ansprüche, die auf einer Einzelvereinbarung beruhen, die
   - a) nach dem Antrag auf Eröffnung des Konkurses, des Ausgleichsverfahrens oder auf Anordnung der Geschäftsaufsicht oder
   - b) in den letzten sechs Monaten vor der Eröffnung des Konkurses, des Ausgleichsverfahrens oder der Anordnung der Geschäftsaufsicht bzw. vor der Kenntnis vom Beschluß nach Abs. 1 Z 3 bis 6
 abgeschlossen wurde, soweit die Ansprüche über den durch Gesetz, Kollektivvertrag oder Betriebsvereinbarung [§ 97 Abs. 1 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974] zustehenden Anspruch oder die betriebsübliche Entlohnung hinausgehen oder auf sonstigen Besserstellungen beruhen, wenn die höhere Entlohnung sachlich nicht gerechtfertigt ist;
 - 3. für Ansprüche auf Kündigungsentschädigung, sofern dieser Anspruch das Entgelt für den Zeitraum von drei Monaten übersteigt, hinsichtlich jenes Betrages, den der Arbeitnehmer infolge des Unterbleibens der Arbeitsleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat;
-- 3a. für Ansprüche auf laufendes Entgelt, wenn für denselben Zeitraum Anspruch auf Kündigungsentschädigung nach Z 3 besteht, es sei denn, daß im Konkurs die Konkursmasse, ansonsten der Arbeitgeber nicht in der Lage ist, das laufende Entgelt zum Teil oder zur Gänze dem Anspruchsberechtigten zu zahlen, höchstens jedoch bis zum Zeitpunkt des arbeitsrechtlich frühestmöglichen Austritts wegen Vorenthaltung des gebührenden Entgeltes;
-- 4. für Entgeltansprüche - ausgenommen solche nach Abs. 4a -, wenn der als Insolvenz-Ausfallgeld begehrte Bruttobetrag im Zeitpunkt der bedungenen Zahlung den Grenzbetrag nach Maßgabe des Abs. 4 übersteigt.
-- 5. für Ansprüche nach Abs. 2, sofern auf Grund gesetzlicher Anordnung ein anderer als der Arbeitgeber (ehemaliger Arbeitgeber) zur Zahlung verpflichtet ist;
-- 6. für Ansprüche nach dem Betriebspensionsgesetz (BPG), BGBl. Nr. 282/1990, gegenüber einer Pensionskasse im Sinne des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990 oder einem Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes (VAG), BGBl. Nr. 569/1978.
+  - 3a. für Ansprüche auf laufendes Entgelt, wenn für denselben Zeitraum Anspruch auf Kündigungsentschädigung nach Z 3 besteht, es sei denn, daß im Konkurs die Konkursmasse, ansonsten der Arbeitgeber nicht in der Lage ist, das laufende Entgelt zum Teil oder zur Gänze dem Anspruchsberechtigten zu zahlen, höchstens jedoch bis zum Zeitpunkt des arbeitsrechtlich frühestmöglichen Austritts wegen Vorenthaltung des gebührenden Entgeltes;
+  - 4. für Entgeltansprüche - ausgenommen solche nach Abs. 4a -, wenn der als Insolvenz-Ausfallgeld begehrte Bruttobetrag im Zeitpunkt der bedungenen Zahlung den Grenzbetrag nach Maßgabe des Abs. 4 übersteigt.
+  - 5. für Ansprüche nach Abs. 2, sofern auf Grund gesetzlicher Anordnung ein anderer als der Arbeitgeber (ehemaliger Arbeitgeber) zur Zahlung verpflichtet ist;
+  - 6. für Ansprüche nach dem Betriebspensionsgesetz (BPG), BGBl. Nr. 282/1990, gegenüber einer Pensionskasse im Sinne des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990 oder einem Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes (VAG), BGBl. Nr. 569/1978.
 (4) Als Grenzbetrag gemäß Abs. 3 Z 4 gilt der zweifache Betrag der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, der
 - 1. bei Entgeltansprüchen, die nach Zeiträumen bemessen werden, mit der Anzahl der Tage des jeweiligen Entlohnungszeitraumes zu vervielfachen ist;
 - 2. bei Entgeltansprüchen, die nicht nach Zeiträumen bemessen werden, mit der Anzahl der Tage des jeweiligen Kalendervierteljahres zu vervielfachen ist, in welchem der Anspruch abzurechnen gewesen wäre.
@@ -55,13 +56,11 @@ Der jeweilige Grenzbetrag ist um die, vom Arbeitgeber bzw. der Masse auf den Ein
 (4a) Besteht Anspruch auf Abfertigung nach den §§ 23 und 23a AngG oder einer anderen gleichartigen österreichischen Rechtsvorschrift, gebührt Insolvenz-Ausfallgeld hiefür
 - a) bis zum Ausmaß der einfachen Höchstbeitragsgrundlage nach Abs. 4 pro Monatsbetrag Abfertigung in voller Höhe
 - b) und, soweit ein höherer Anspruch zusteht, bis zum Ausmaß der zweifachen Höchstbeitragsgrundlage nach Abs. 4 pro Monatsbetrag Abfertigung in halber Höhe.
-(5) Sofern der gesicherte Anspruch auf Grund der insolvenzrechtlichen Vorschriften im Konkurs (Ausgleichsverfahren) angemeldet werden kann, besteht Anspruch auf Insolvenz-Ausfallgeld nur dann, wenn der gesicherte Anspruch als Forderung in einem solchen Insolvenzverfahren angemeldet worden ist, es sei denn, daß dem Anspruchsberechtigten die Anmeldung nicht möglich war.
+(5) Sofern der gesicherte Anspruch auf Grund der insolvenzrechtlichen Vorschriften im Konkurs (Ausgleichsverfahren) angemeldet werden kann, besteht Anspruch auf Insolvenz-Ausfallgeld nur dann, wenn der gesicherte Anspruch als Forderung in einem solchen Insolvenzverfahren angemeldet worden ist, es sei denn, daß dem Anspruchsberechtigten die Anmeldung nicht möglich war. Wird Insolvenz-Ausfallgeld auf Grund einer ausländischen Entscheidung beantragt, hat der Antragsteller eine nach dem jeweiligen ausländischen Recht erforderliche Forderungsanmeldung der zuständigen Geschäftsstelle der IAF-Service GmbH zur Kenntnis zu bringen.
 (6) Keinen Anspruch auf Insolvenz-Ausfallgeld haben:
 - 1. Arbeitnehmer, die in einem Dienstverhältnis zum Bund, zu einem Bundesland, zu einer Gemeinde, zu einem Gemeindeverband oder zu einem Arbeitgeber stehen, der entweder nach den allgemein anerkannten Regeln des Völkerrechtes oder gemäß völkerrechtlichen Verträgen oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Immunität genießt, aus diesem Dienstverhältnis;
-- 2. die Mitglieder des Organes einer juristischen Person, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 102/2005)
-- 4. Gesellschafter, denen ein beherrschender Einfluß auf die Gesellschaft zusteht, auch wenn dieser Einfluß ausschließlich oder teilweise auf der treuhändigen Verfügung von Gesellschaftsanteilen Dritter beruht oder durch treuhändige Weitergabe von Gesellschaftsanteilen ausgeübt wird;
-- 5. Personen, die nach § 66a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609 der Arbeitslosenversicherungspflicht unterliegen.
+- 2. Gesellschafter, denen ein beherrschender Einfluß auf die Gesellschaft zusteht, auch wenn dieser Einfluß ausschließlich oder teilweise auf der treuhändigen Verfügung von Gesellschaftsanteilen Dritter beruht oder durch treuhändige Weitergabe von Gesellschaftsanteilen ausgeübt wird;
+- 3. Personen, die nach § 66a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609 der Arbeitslosenversicherungspflicht unterliegen.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40019644","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
