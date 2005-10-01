@@ -2313,45 +2313,20 @@ L 3.
 (7) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebühren die Vergütungen nach Abs. 1 und 2 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12101773","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
+<!-- {"label":"§ 62","id":"NOR40072622","since":"2005-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Vergütung für Schulpraktika
-§ 62. (1) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten der Wirtschaftspädagogischen Studienrichtung im Schulpraktikum betraut ist, gebührt für die Betreuung einer Gruppe von Studenten im Ausmaß von 12 Semesterwochenstunden eine Vergütung in der vierfachen Höhe des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
-(2) Für die im Zusammenhang mit den Unterrichtsstunden im Schulpraktikum der Wirtschaftspädagogischen Studienrichtung gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 55 vH des Gehaltes der Gehaltsstufe 11 der Verwendungsgruppe L PA. 33 vH dieser Vergütung gelten als Überstundenzuschlag.
-(3) Die Vergütung nach den Abs. 1 und 2 gebührt für die Betreuung einer Studentengruppe von vier Studenten. Umfaßt die Gruppe weniger Studenten, so vermindert sich der Vergütungsbetrag
-- 1. nach Abs. 1 um 10 vH,
-- 2. nach Abs. 2 um 20 vH
-je Studenten, um den die Zahl vier unterschritten wird. Auf die für die Höhe der Vergütung maßgebende Zahl der Studenten sind alle Studenten der Gruppe anzurechnen, die zumindest während des gesamten ersten Monats des Schulpraktikums tatsächlich am Schulpraktikum teilnehmen.
-(4) Die Vergütungen nach den Abs. 1 bis 3 gebühren im Verhältnis des Ausmaßes, in dem der Lehrer in diesem Schulpraktikum verwendet wird, zum Gesamtausmaß von 12 Semesterwochenstunden, wenn
-- 1. das Schulpraktikum nur sechs Semesterwochenstunden umfaßt,
-- 2. der Lehrer nur in einem Teil der 12 Semesterwochenstunden im Schulpraktikum verwendet wird,
-- 3. das Schulpraktikum nur zum Teil im betreffenden Semester liegt bzw.
-- 4. der Lehrer nur zum Teil im Schulpraktikum verwendet wird.
-(5) Die Vergütungen für Schulpraktika sind semesterweise im nachhinein abzurechnen.
-
-## § 62a
-<!-- {"label":"§ 62a","id":"NOR40060370","since":"2005-01-01"} -->
-
-§ 62a. (1) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten im Rahmen der Einführungsphase des Schulpraktikums betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 5 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
-(2) Für die Mitwirkung an den im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan von Universitätslehrern durchzuführenden Seminarstunden gebührt dem Lehrer der Verwendungsgruppe L 1 eine Vergütung. Die Vergütung beträgt 411,5 Euro, wenn auf jeden mitwirkenden Lehrer im Durchschnitt wenigstens 10 teilnehmende Studenten entfallen. Diese Vergütung vermindert sich um 5 vH je Studenten, um den die Verhältniszahl 10 unterschritten wird. Bei der Berechnung der Verhältniszahl sind Bruchteile des Berechnungsergebnisses von weniger als 0,5 zu vernachlässigen und Bruchteile von 0,5 und mehr als ganze Zahl zu werten.
-(3) Für die im Zusammenhang mit den Unterrichtsstunden im Rahmen der Einführungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 60,6 Euro.
-(4) Dem Lehrer der Verwendungsgruppe L 1, der mit der Betreuung von Studenten im Rahmen der Übungsphase des Schulpraktikums betraut ist, gebührt für die Betreuung einer Gruppe von Studenten im Ausmaß von 3 Semesterwochenstunden eine Vergütung in der Höhe des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
-(5) Für die im Zusammenhang mit den Unterrichtsstunden in der Übungsphase des Schulpraktikums gemäß dem Studienplan durchzuführenden Vor- und Nachbesprechungen gebührt eine Vergütung im Ausmaß von 606,3 Euro.
-(6) 33 vH der in den Abs. 2, 3 und 5 angeführten Vergütung gelten als Überstundenzuschlag.
-(7) Die Vergütung nach
-- 1. Abs. 4 gebührt für die Betreuung einer Studentengruppe von mindestens vier Studenten. Umfaßt die Gruppe weniger Studenten, so vermindert sich der Vergütungsbetrag um 10 vH je Studenten, um den die Zahl vier unterschritten wird.
-- 2. Abs. 3 und 5 gebührt für die Betreuung einer Studentengruppe von mindestens drei Studenten. Umfaßt die Gruppe weniger Studenten, so vermindert sich der Vergütungsbetrag um 15 vH je Studenten, um den die Zahl drei unterschritten wird.
-Auf die für die Höhe der Vergütung nach den Abs. 4 und 5 maßgebende Zahl der Studenten sind alle Studenten der Gruppe anzurechnen, die zumindest während des gesamten ersten Viertels der Übungsphase des Schulpraktikums tatsächlich an der Übungsphase teilnehmen.
-(8) Die Vergütung nach Abs. 1 gebührt im Verhältnis des Ausmaßes, in dem der Lehrer in der Einführungsphase des Schulpraktikums verwendet wird, zum Gesamtausmaß der Einführungsphase, wenn
-- 1. der Lehrer nicht zur Gänze in der Einführungsphase verwendet wird bzw.
-- 2. die Einführungsphase nur zum Teil im betreffenden Semester liegt.
-Diese Bestimmung ist auf die Vergütungen nach den Abs. 2 und 3 mit der Maßgabe anzuwenden, daß an die Stelle der Einführungsphase der dort umschriebene Teil der Einführungsphase tritt.
-(9) Die Vergütungen nach den Abs. 4, 5 und 7 gebühren im Verhältnis des Ausmaßes, in dem der Lehrer in der Übungsphase des Schulpraktikums verwendet wird, zum Gesamtausmaß der Übungsphase des Schulpraktikums, wenn
-- 1. die Übungsphase des Schulpraktikums weniger als 3 Semesterwochenstunden umfaßt,
-- 2. der Lehrer nur in einem Teil der 3 Semesterwochenstunden in der Übungsphase des Schulpraktikums verwendet wird,
-- 3. die Übungsphase des Schulpraktikums nur zum Teil im betreffenden Semester liegt bzw.
-- 4. der Lehrer nur zum Teil in der Übungsphase des Schulpraktikums verwendet wird.
-(10) Die Vergütungen für Schulpraktika sind semesterweise im nachhinein abzurechnen.
+Vergütung für die schulpraktische Ausbildung
+§ 62. (1) Dem Lehrer der Verwendungsgruppe L1, der mit der Betreuung von Studierenden im Rahmen der schulpraktischen Ausbildung des Lehramtsstudiums betraut ist, gebührt für diese Tätigkeit eine Vergütung nach Maßgabe der folgenden Absätze. Die genannten Vergütungen gebühren grundsätzlich für eine maximale Höchstgesamtdauer der schulpraktischen Ausbildung von 150 Stunden. Für die Betreuung von Studierenden der Wirtschaftspädagogischen Studienrichtung im Rahmen der schulpraktischen Ausbildung gebührt dem Lehrer der Verwendungsgruppe L1 für diese Tätigkeit die Vergütung grundsätzlich für eine Höchstgesamtdauer der schulpraktischen Ausbildung von 180 Stunden.
+(2) Für die schulpraktische Ausbildung gebühren für die Betreuung
+1. eines Studierenden .................................. 9,0 Euro,
+2. von zwei Studierenden .............................. 13,0 Euro,
+3. von drei Studierenden .............................. 17,0 Euro,
+4. ab vier Studierenden ................................ 19,0 Euro
+pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studierenden sind alle Studierenden der Gruppe anzurechnen, die zumindest während des gesamten ersten Viertels der jeweiligen Phase der schulpraktischen Ausbildung tatsächlich teilnehmen.
+(3) Sofern in einzelnen Studienplänen bzw. Curricula vorgesehen ist, dass die schulpraktische Ausbildung auch eine begleitende Orientierungs- und Reflexionseinheit jeweils unter kooperativer Leitung mit Universitätslehrern umfasst, sind diese auf die jeweilige Höchstgesamtdauer gemäß Abs. 1 anzurechnen.
+(4) Die Vergütungen für die schulpraktische Ausbildung sind semesterweise im Nachhinein abzurechnen.
+(5) Sofern ein Teil der schulpraktischen Ausbildung durch die Universität abgegolten wird, entfällt für diesen Teil die Vergütung gemäß Abs. 2. Gleiches gilt für begleitende universitäre Veranstaltungen zur schulpraktischen Ausbildung.
+(6) Mit den Vergütungen gemäß Abs. 2 sind sämtliche im Zusammenhang mit der Betreuung von Studierenden in der schulpraktischen Ausbildung stehenden Tätigkeiten abgegolten.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12104082","since":"1988-09-01","amended_by":"BGBl. Nr. 344/1989"} -->
