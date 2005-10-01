@@ -13,14 +13,13 @@ language_status: "official"
 # Gesundheitsüberwachung am Arbeitsplatz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40003209","since":"2000-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40069387","since":"2005-10-01","amended_by":"BGBl. II Nr. 294/2005"} -->
 
 **Anwendung von Bestimmungen der VGÜ**
-§ 1. (1) Die §§ 1 und 2, 3 Abs. 1 Z 1 und 3, §§ 4 bis 8 sowie die Anlagen 1 und 2 der Verordnung des Bundesministers für Arbeit und Soziales über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ), BGBl. II Nr. 27/1997, in der Fassung der Verordnung BGBl. II Nr. 412/1999 sind mit der Maßgabe anzuwenden, dass
-- 1. in allen Zitaten, ausgenommen in § 5 Abs. 4 der VGÜ, an Stelle des Begriffes “ArbeitnehmerInnenschutzgesetz” oder “ASchG” der Begriff “B-BSG” tritt,
-- 2. an die Stelle der Begriffe “Arbeitnehmer”, “Arbeitnehmerinnen” und “Arbeitgeber”, “Arbeitgeberin” die Begriffe “Bedienstete” und “der Dienstgeber” im jeweils richtigen grammatikalischen Zusammenhang treten und
+§ 1. Die §§ 1 und 2, 3 Abs. 1 Z 1 und 3, §§ 4 bis 8 sowie die Anlagen 1 und 2 der Verordnung des Bundesministers für Arbeit und Soziales über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ), BGBl. II Nr. 27/1997, in der jeweiligen Fassung sind mit der Maßgabe anzuwenden, dass
+- 1. in allen Zitaten, ausgenommen in § 5 Abs. 4 der VGÜ, an Stelle des Begriffes „ArbeitnehmerInnenschutzgesetz“ oder „ASchG“ der Begriff „B-BSG“ tritt,
+- 2. an die Stelle der Begriffe „Arbeitnehmer“, „Arbeitnehmerinnen“ und „Arbeitgeber“, „Arbeitgeberin“ die Begriffe „Bedienstete“ und „der Dienstgeber“ im jeweils richtigen grammatikalischen Zusammenhang treten und
 - 3. in den Anlagen die Hinweise auf Tätigkeiten im Rahmen von Gasrettungsdiensten, Grubenwehren, Gasschutzwehren sowie als deren ortskundige Führer entfallen.
-(2) Verweise auf die VGÜ beziehen sich auf die in Abs. 1 angeführte Fassung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40003210","since":"2000-02-01"} -->
