@@ -650,7 +650,7 @@ Ruhen des Anspruches
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 98/1997)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40044389","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40074720","since":"2005-10-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Erlöschen des Anspruches
 § 50. (1) Der Anspruch auf Studienbeihilfe erlischt mit Ende des Monats, in dem der Studierende
@@ -665,6 +665,9 @@ Erlöschen des Anspruches
 (3) Bei Studierenden an medizinisch-technischen Akademien erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Studierende gemäß § 17a Abs. 3 MTD-Gesetz vom weiteren Besuch der medizinisch-technischen Akademie ausgeschlossen wurde.
 (4) Bei Studierenden an Hebammenakademien erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Studierende gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Hebammenakademie ausgeschlossen wurde.
 (5) Bei Studierenden an Fachhochschul-Studiengängen erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem ein vorgeschriebenes Berufspraktikum negativ beurteilt wurde oder in dem der Studierende vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
+(6) Bei Studierenden eines Bakkalaureatsstudiums erlischt der Anspruch gemäß Abs. 1 Z 4 nicht, wenn
+- 1. für ein unmittelbar anschließendes Magisterstudium Studienbeihilfe bezogen wird und
+- 2. aus den ersten beiden Semestern des Magisterstudiums der gemäß § 48 Abs. 2 erforderliche Stu-dienerfolg nachgewiesen wird.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40062812","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
@@ -973,7 +976,7 @@ Studienunterstützungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40062818","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 75","id":"NOR40074830","since":"2005-10-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -1001,6 +1004,9 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (20) § 49 Abs. 1 in der ab 1. September 2003 geltenden Fassung ist auch auf Ansprüche auf Studienbeihilfe in den Studienjahren 2001/02 und 2002/03 anzuwenden.
 (21) Die Funktionsperiode der für das Studienjahr 2000/01 bestellten Senate der Studienbeihilfenbehörde endet mit 31. August 2001.
 (22) Der Nachweis des günstigen Studienerfolges gemäß § 48 Abs. 1 und 2 ist von Studierenden eines Magisterstudiums zu erbringen, die ihr Magisterstudium ab dem Studienjahr 2005/06 aufgenommen haben.
+(23) (Anm.: Tritt mit 17.2.2006 in Kraft.)
+(24) § 50 Abs. 6 ist erstmals für Studierende anzuwenden, die ein Magisterstudium im Studienjahr 2005/06 aufnehmen.
+(25) § 15 Abs. 3 Z 2 ist nicht anzuwenden, wenn unter Beibehaltung der Studienrichtung vom Diplomstudium auf das Bakkalaureatsstudium gewechselt wurde.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40044655","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
