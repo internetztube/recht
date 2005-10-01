@@ -139,12 +139,11 @@ können gegenüber Abs. 1 auf jeweils bis zur Hälfte verkürzte Zeitansätze zu
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40142057","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
 
-Erteilung oder Verlängerung des Nachweises über die
-Gefahrgutbeauftragtenschulung
+**Erteilung oder Verlängerung des Nachweises über die Gefahrgutbeauftragtenschulung**
 § 10. (1) Der Nachweis über die Gefahrgutbeauftragtenschulung ist nach erfolgreicher Teilnahme an einer von einem anerkannten Veranstalter (§ 2) durchgeführten Schulung zu erteilen oder zu verlängern.
 (2) Eine Teilnahme ist erfolgreich, wenn der Teilnehmer
 - 1. die Schulung ohne Fehlzeiten besucht hat und
-- 2. die Prüfung persönlich ohne fremde Hilfe erfolgreich abgelegt hat. Zulässige Hilfsmittel sind Taschenrechner, Unterlagen gemäß § 6 Z 2 und 3 sowie Textausgaben von Vorschriften, die für die Beförderung gefährlicher Güter von Bedeutung sind.
+- 2. die Prüfung persönlich und ohne fremde Hilfe, unter Verwendung von Textausgaben des GGBG und der gemäß § 2 GGBG in Betracht kommenden Vorschriften, erfolgreich abgelegt hat. Zulässige weitere Hilfsmittel sind Taschenrechner.
 (3) Konnten bei der Prüfung eines Teilnehmers die erforderlichen Kenntnisse und Fähigkeiten nicht festgestellt werden, so ist der Nachweis nicht oder entsprechend eingeschränkt auszustellen oder zu verlängern. Der Teilnehmer darf ohne neuerliche Schulung ein zweites Mal zur Prüfung antreten.
 (4) Die erfolgreiche Teilnahme an einer Schulung für einen weiteren besonderen Teil darf nur dann bescheinigt werden, wenn der Teilnehmer zuvor die Schulung mit dem allgemeinen Teil und einem besonderen Teil erfolgreich abgeschlossen hat.
 (5) Für die Gültigkeitsdauer des Nachweises ist das Datum der Prüfung der Erstschulung maßgebend.
@@ -293,25 +292,20 @@ Bei an Samstagen, Sonntagen oder gesetzlichen Feiertagen abgehaltenen Prüfungen
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40142058","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
 
-Dauer der Lehrgänge
-§ 17. (1) Die den Anträgen auf Anerkennung im Rahmen der vorgeschriebenen Unterlagen beizufügenden Lehrpläne und Zeitpläne haben mindestens folgende Zeitansätze zu berücksichtigen (UE = Unterrichtseinheiten von rund 45 Minuten):
-1. Erstschulung
-a) Basiskurs ............... 18 UE Theorie und 1 UE praktische
-Übungen,
-b) Aufbaukurs Tank ......... 12 UE Theorie und 1 UE praktische
-Übungen,
-c) Aufbaukurs Klasse 1 ..... 8 UE, davon 7 UE Theorie und 1 UE
-praktische Übungen,
-d) Aufbaukurs Klasse 7 ..... 8 UE, davon 7 UE Theorie und 1 UE
-praktische Übungen;
-2. Auffrischungsschulung ...... 1 Tag, davon 1 UE Theorie je
-Aufbaukurs und 1 UE praktische
-Übungen.
-(2) Abweichend von Abs. 1 Z 1 dürfen den Aufbaukursen Klasse 1 oder Klasse 7 auf jeweils 4 UE, davon 3 UE Theorie und 1 UE praktische Übungen, verkürzte Zeitansätze zugrundegelegt werden, wenn die Aufbaukurse vorgesehen sind
+**Dauer der Lehrgänge**
+§ 17. (1) Die den Anträgen auf Anerkennung im Rahmen der vorgeschriebenen Unterlagen beizufügenden Lehrpläne und Zeitpläne haben mindestens folgende Zeitansätze zu berücksichtigen (UE = Unterrichtseinheiten von grundsätzlich 45 Minuten):
+- 1. Erstschulung
+| a) Basiskurs ………………….. | 18 UE Theorie und 1 UE praktische Übungen, |
+| b) Aufbaukurs Tank …………. | 12 UE Theorie und 1 UE praktische Übungen, |
+| c) Aufbaukurs Klasse 1 ………………………………………… | 8 UE Theorie, |
+| d) Aufbaukurs Klasse 7 ………………………………………… | 8 UE Theorie; |
+- 2. Die Dauer der Auffrischungsschulung, einschließlich der praktischen Übungen, muss bei Mehrzweckkursen mindestens 16 UE und bei Einzelkursen mindestens die Hälfte der Dauer betragen, die für die entsprechenden Erstschulungen vorgesehen ist.
+(2) Abweichend von Abs. 1 Z 1 dürfen den Aufbaukursen Klasse 1 oder Klasse 7 auf jeweils 4 UE verkürzte Zeitansätze zugrundegelegt werden, wenn die Aufbaukurse vorgesehen sind
 - 1. als Teile von Gesamtlehrgängen oder
 - 2. im Rahmen von Lehrgängen für Gefahrgutlenker, die bereits an gleichwertigen Schulungen teilgenommen haben, die nach einem anderen System oder zu einem anderen Zweck durchgeführt wurden und die vorgeschriebenen Themen umfassen.
-(3) Werden Aufbaukurse Klasse 1 oder Klasse 7 und in Abs. 2 Z 2 genannte gleichwertige Schulungen durch denselben Veranstalter in kombinierter Weise durchgeführt, ist ein Zeitansatz von insgesamt mindestens 8 UE, davon 7 UE Theorie und 1 UE praktische Übungen, je kombiniertem Kurs zugrundezulegen.
+(3) Werden Aufbaukurse Klasse 1 oder Klasse 7 und in Abs. 2 Z 2 genannte gleichwertige Schulungen durch denselben Veranstalter in kombinierter Weise durchgeführt, ist ein Zeitansatz von insgesamt mindestens 8 UE je kombiniertem Kurs zugrundezulegen.
 (4) Verkürzungen auf Grund Abs. 2 Z 1 dürfen nicht mit sonstigen Verkürzungen kumuliert werden.
+(5) Ein Unterrichtstag darf höchstens 8 UE theoretischen Unterricht und nur die Zeit zwischen 8.00 Uhr und 22.00 Uhr umfassen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12159377","since":"1999-09-01"} -->
@@ -350,7 +344,7 @@ Aufbaukurs und 1 UE praktische
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40142059","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
 
-Durchführung der Lehrgänge, Kontrollen
+**Durchführung der Lehrgänge, Kontrollen**
 § 22. (1) Der Veranstalter hat die Lehrgänge in Räumlichkeiten durchzuführen, die so gelegen und beschaffen sind, daß
 - 1. Personen, Sachen oder die Umwelt nicht gefährdet werden,
 - 2. Personen nicht unzumutbar belästigt werden und
@@ -362,9 +356,14 @@ Durchführung der Lehrgänge, Kontrollen
 - 2. absolvierte Lehrgänge einschließlich durchgeführter Prüfungen,
 - 3. ausgestellte Bescheinigungen (jeweils mit Ausstellungsdatum und Ablaufdatum) und
 - 4. Verlängerungen der Gültigkeit der Bescheinigungen.
-(5) Der Veranstalter hat die Verzeichnisse gemäß Abs. 4 mindestens sieben Jahre lang aufzubewahren und dem Landeshauptmann, der den Bescheid über die Anerkennung der Lehrgänge erlassen hat, auf Verlangen vorzulegen. Ist die Anerkennung erloschen, so sind die Verzeichnisse dem Landeshauptmann ohne Aufforderung zur Hinterlegung für Kontrollzwecke zu übersenden.
+(5) Der Veranstalter hat die Verzeichnisse gemäß Abs. 4 sowie die schriftlichen Prüfungen und Aufzeichnungen gemäß § 23a mindestens sieben Jahre lang aufzubewahren und, soweit dies in § 14 GGBG vorgesehen ist, ohne Aufforderung in der vorgeschriebenen Art und Weise zu übermitteln, sonst auf Verlangen vorzulegen. Ist die Anerkennung erloschen, so sind die vorgenannten Unterlagen dem Landeshauptmann ohne Aufforderung zur Hinterlegung für Kontrollzwecke und zur Ausstellung von Duplikaten der Bescheinigungen gemäß § 23 zu übersenden.
 (6) Der Veranstalter hat dem Landeshauptmann, der den Bescheid über die Anerkennung erlassen hat, Termin und Ort der Lehrgänge rechtzeitig mitzuteilen.
-(7) Der Landeshauptmann, der den Anerkennungsbescheid erlassen hat, kann jederzeit unangesagte Kontrollen der Lehrgänge durchführen, um sich zu vergewissern, daß die Voraussetzungen für die Erteilung der Anerkennung weiterhin gegeben sind und die Lehrgänge entsprechend der Anerkennung durchgeführt werden. Wurde der Anerkennungsbescheid ohne Befristung erteilt, so ist eine solche Kontrolle jedenfalls wenigstens einmal innerhalb eines Zeitraums von fünf Jahren, gerechnet vom Datum des Bescheides oder vom Datum der letzten Kontrolle, durchzuführen.
+(7) Der Landeshauptmann, der den Anerkennungsbescheid erlassen hat, kann jederzeit unangesagte Kontrollen der Lehrgänge durchführen, um sich zu vergewissern, daß die Voraussetzungen für die Erteilung der Anerkennung weiterhin gegeben sind und die Lehrgänge entsprechend der Anerkennung durchgeführt werden. Wurde der Anerkennungsbescheid ohne Befristung erteilt, so ist eine solche Kontrolle jedenfalls wenigstens einmal innerhalb eines Zeitraums von fünf Jahren, gerechnet vom Datum des Bescheides oder vom Datum der letzten Kontrolle, durchzuführen. Der Landeshauptmann kann die Behebung von Mängeln verfügen. Seinen Anordnungen ist unverzüglich zu entsprechen. Die Anerkennung ist ganz oder hinsichtlich einzelner Lehrgänge zu widerrufen, wenn der anerkannte Lehrgangsveranstalter
+- 1. nicht mehr vertrauenswürdig ist oder
+- 2. nicht mehr über qualifiziertes Lehrpersonal verfügt oder
+- 3. hinsichtlich seiner Schulungsräumlichkeiten und Lehrmittel die einschlägigen Bestimmungen dieser Verordnung nicht mehr erfüllt oder
+- 4. die Bestimmungen des Anerkennungsbescheids nicht einhält oder
+- 5. zulässt, dass Prüfungen bei ihm nicht gemäß den Bestimmungen des GGBG und dieser Verordnung durchgeführt werden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12159382","since":"1999-09-01"} -->
@@ -379,6 +378,27 @@ Durchführung der Lehrgänge, Kontrollen
 (5) Für die Gültigkeitsdauer der Bescheinigung ist das Datum der Prüfung des Basiskurses maßgebend.
 (6) Hat der Lenker innerhalb eines Zeitraums von zwölf Monaten vor Ablauf der Gültigkeitsdauer der Bescheinigung eine Auffrischungsschulung erfolgreich besucht (Abs. 2), so ist die Bescheinigung um fünf Jahre, gerechnet ab dem Datum des Ablaufes ihrer Gültigkeit, zu verlängern. Wird die Auffrischungsschulung mehr als zwölf Monate vor dem Datum des Ablaufs der Gültigkeit der Bescheinigung erfolgreich besucht, so ist die Bescheinigung um fünf Jahre, gerechnet ab dem Datum der Prüfung der Auffrischungsschulung, zu verlängern.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40142060","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**Prüfungen nach der Erstschulung**
+§ 23a. (1) Nach Abschluss der Erstschulung ist vom Lehrpersonal des Schulungsveranstalters eine Prüfung gemäß den in § 2 Z 1 GGBG angeführten Vorschriften durchzuführen.
+(2) Die Prüfung ist schriftlich. Sie wird im Fall des Abs. 3 Z 2 durch mündliche Fragen ergänzt. Sie umfasst
+- 1. für den Basiskurs 25 Fragen, wobei die erreichbare Höchstpunktezahl 100 Punkte und die Dauer der Prüfung 50 Minuten beträgt und
+- 2. für jeden Aufbaukurs 15 Fragen, wobei die erreichbare Höchstpunktezahl 60 Punkte und die Dauer der Prüfung 30 Minuten beträgt.
+(3) Die Prüfung gilt für den Basiskurs und für jeden Aufbaukurs als bestanden, wenn der Teilnehmer jeweils
+- 1. mindestens 80% der Höchstpunktezahl erreicht oder
+- 2. mindestens 60% der Höchstpunktezahl erreicht und durch Beantwortung nachfolgender mündlicher Fragen, bei denen insbesondere die schriftlich falsch beantworteten Fragen zu vertiefen sind, einen der Z 1 entsprechenden Kenntnisstand nachweist.
+- (4) Wird die schriftliche Prüfung durch mündliche Fragen ergänzt, so hat der Veranstalter schriftliche Aufzeichnungen über die Fragen und die Beurteilung der Antworten zu führen.
+
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40142061","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**Prüfungen nach der Auffrischungsschulung**
+§ 23b. Nach Abschluss der Auffrischungsschulung ist eine Prüfung nach dem Verfahren des § 23a in folgendem Umfang durchzuführen:
+- 1. für den Basiskurs 15 Fragen, wobei die erreichbare Höchstpunktezahl 60 Punkte und die Dauer der Prüfung 30 Minuten beträgt und
+- 2. für jeden Aufbaukurs 10 Fragen, wobei die erreichbare Höchstpunktezahl 40 Punkte und die Dauer der Prüfung 20 Minuten beträgt.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12159383","since":"1999-09-01"} -->
 
@@ -391,19 +411,16 @@ Durchführung der Lehrgänge, Kontrollen
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40142062","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
 
-3. Abschnitt
-Schulung anderer an der Beförderung gefährlicher Güter beteiligter
-Personen
-Beförderung auf der Straße
-§ 25. Fällt eine in den gemäß § 2 Z 1 GGBG in Betracht kommenden Vorschriften vorgeschriebene Schulung nicht unter die vorstehenden Abschnitte dieser Verordnung und wird sie nicht vom Gefahrgutbeauftragten gemäß § 11 GGBG durchgeführt oder überwacht, so hat sie durch Lehrpersonal zu erfolgen, dessen Qualifikationen jenen der §§ 5 oder 18 entsprechen.
+**3. Abschnitt**
+**Unterweisung anderer Personen, die an der Beförderung gefährlicher Güter im Landverkehr beteiligt sind**
+**Lehrpersonal**
+§ 25. Sehen die gemäß § 2 Z 1 bis 3 GGBG in Betracht kommenden Vorschriften die Unterweisung von Personal vor, die nicht als Ausbildung von Gefahrgutbeauftragten, Gefahrgutlenkern und Sachkundigen besonders geregelt ist, so darf diese Unterweisung nur von Gefahrgutbeauftragten der betreffenden Unternehmen oder unter deren Überwachung durchgeführt werden oder durch Lehrpersonal erfolgen, das die Qualifikationen aufweist, die für die genannten besonders geregelten Ausbildungen für den jeweiligen Verkehrsträger vorgeschrieben sind.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40142063","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
 
-4. Abschnitt
-Sonstige Bestimmungen
-Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG
-§ 26. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 99/133/A notifiziert.
+**Dokumentation**
+§ 26. Die in den gemäß § 2 Z 1 bis 3 GGBG in Betracht kommenden Vorschriften vorgesehene Dokumentation von Unterweisungen gemäß § 25 ist zumindest fünf Jahre lang ab dem Zeitpunkt der Unterweisung aufzubewahren.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40066409","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
@@ -507,6 +524,23 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 - 2. einen Stationsbetrieb oder
 - 3. andere geeignete organisatorische Maßnahmen.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR40142064","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**Durchführung der Schulungen, Kontrollen**
+§ 34. (1) Der Veranstalter hat die Schulungen in Räumlichkeiten durchzuführen, die so gelegen und beschaffen sind, dass
+- 1. Personen, Sachen oder die Umwelt nicht gefährdet werden,
+- 2. Personen nicht unzumutbar belästigt werden und
+- 3. die Teilnehmer nicht durch andere Personen gestört werden.
+(2) Der Veranstalter hat die Identität der Teilnehmer festzustellen und deren Teilnahme durch Führung von Anwesenheitslisten zu bestätigen.
+(3) Der Veranstalter hat Verzeichnisse über die Teilnehmer an von ihm veranstalteten Schulungen mit folgenden Angaben zu führen:
+- 1. Namen, Geburtsdaten, Staatsangehörigkeit und Anschrift der Teilnehmer,
+- 2. absolvierte Schulungen einschließlich durchgeführter Prüfungen,
+- 3. ausgestellte Zeugnisse (jeweils mit Ausstellungsdatum und Ablaufdatum) und
+- 4. Verlängerungen der Geltungsdauer mit Ablaufdatum.
+(4) Der Veranstalter hat die Verzeichnisse gemäß Abs. 3 sowie die schriftlichen Prüfungen und Aufzeichnungen gemäß § 36 Abs. 5 mindestens vier Jahre lang aufzubewahren und dem Bundesminister für Verkehr, Innovation und Technologie auf Verlangen vorzulegen.
+(5) Der Bundesminister für Verkehr, Innovation und Technologie kann jederzeit unangesagte Kontrollen der Schulungen durchführen, um sich zu vergewissern, dass die Voraussetzungen für die Erteilung der Anerkennung weiterhin gegeben sind und die Schulungen entsprechend der Anerkennung durchgeführt werden.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40066417","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
 
@@ -519,6 +553,20 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 (4) Für die Gültigkeitsdauer des Zeugnisses ist das Datum der Prüfung der Erstschulung maßgebend.
 (5) Hat der Inhaber des Zeugnisses innerhalb eines Zeitraums von einem Jahr vor Ablauf der Gültigkeitsdauer an einer von einem anerkannten Schulungsveranstalter durchgeführten Wiederholungsschulung erfolgreich teilgenommen (Abs. 2), so ist das Zeugnis um drei Jahre, gerechnet ab dem Datum des Ablaufes der Geltungsdauer, zu verlängern. Hat der Inhaber des Zeugnisses mehr als ein Jahr vor dem Datum des Ablaufs der Geltungsdauer erfolgreich an einer solchen Wiederholungsschulung teilgenommen, so ist das Zeugnis um drei Jahre, gerechnet ab dem Datum der Prüfung der Wiederholungsschulung, zu verlängern.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR40142065","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**Prüfungen**
+§ 36. (1) Nach Abschluss der Schulung ist vom Lehrpersonal des Veranstalters eine Prüfung durchzuführen, in welcher der Schulungsteilnehmer nachzuweisen hat, dass er über die Kenntnisse, das Verständnis und die Fähigkeiten verfügt, die für die Tätigkeit der ihn betreffenden Personengruppe erforderlich sind, sowie im Falle der Wiederholungsschulung, dass er sich mit seinen Kenntnissen auf dem aktuellen Stand befindet.
+(2) Die Prüfung muss den Aspekten angepasst sein, mit denen die betreffende Personengruppe auf Grund der gemäß § 2 Z 4 GGBG in Betracht kommenden Vorschriften mindestens vertraut sein muss.
+(3) Die Prüfung ist schriftlich. Sie wird im Fall des Abs. 4 Z 2 durch eine mündliche Prüfung ergänzt. Sie umfasst
+- 1. bei der Prüfung nach der Erstschulung mindestens 20 Fragen mit direkter Antwort und bis zu fünf weitere Fragen mit zur Auswahl stehenden Antworten, wobei die erreichbare Höchstpunktezahl insgesamt 100 Punkte und die Dauer der Prüfung insgesamt 120 Minuten beträgt und
+- 2. bei der Prüfung nach der Wiederholungsschulung Fragen, deren Auswahl und Anzahl eine erreichbare Höchstpunktezahl von insgesamt 50 Punkten und eine Prüfungsdauer von 60 Minuten zugrunde liegt.
+(4) Die Prüfung gilt als bestanden, wenn der Teilnehmer jeweils
+- 1. mindestens 80% der Höchstpunktezahl erreicht oder
+- 2. mindestens 60% der Höchstpunktezahl erreicht und durch Beantwortung nachfolgender mündlicher Fragen, bei denen insbesondere die schriftlich falsch beantworteten Fragen zu vertiefen sind, einen der Z 1 entsprechenden Kenntnisstand nachweist.
+(5) Wird die schriftliche Prüfung durch mündliche Fragen ergänzt, so hat der Veranstalter schriftliche Aufzeichnungen über die Fragen und die Beurteilung der Antworten zu führen.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40066419","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
 
@@ -527,6 +575,19 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 - 1. die zur Abdeckung des Prüfungsstoffes erforderliche Anzahl von Lehrpersonen als Prüfer zu stellen,
 - 2. für geeignete Prüfungsräumlichkeiten zu sorgen und
 - 3. die Kosten der Prüfung zu tragen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40142066","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**5. Abschnitt**
+**Schulung von an der Beförderung gefährlicher Güter im Rahmen der Zivilluftfahrt beteiligten Personen**
+**Geltung, Organisation**
+§ 38. (1) Die in den gemäß § 2 Z 5 GGBG in Betracht kommenden Vorschriften für die darin genannten Personengruppen vorgeschriebene Ausbildung umfasst Erstschulungen und Wiederholungsschulungen.
+(2) Über die erfolgreiche Absolvierung der Erstschulung ist ein Zeugnis mit auf 24 Monate befristeter Geltung auszustellen. Das Datum des Ablaufs der Geltungsdauer muss auf dem Zeugnis deutlich vermerkt sein. Das Zeugnis und die darin enthaltenen Eintragungen dürfen auch in englischer Sprache verfasst sein.
+(3) Wird erfolgreich eine Wiederholungsschulung absolviert, so wird die Geltungsdauer des Zeugnisses gemäß § 46 Abs. 5 verlängert. Das neue Datum des Ablaufs der Geltungsdauer muss auf dem Zeugnis deutlich vermerkt sein.
+(4) Die Schulungen dürfen nur im Rahmen von Lehrgängen erfolgen, die gemäß § 33 GGBG anerkannt wurden. Diese Anerkennung gilt für Lehrgänge als erteilt, die
+- 1. im Rahmen von Programmen der Luftfahrtunternehmer für die Schulung ihres Personals oder des Personals von in ihrem Namen handelnden Unternehmen gemäß Luftverkehrsbetreiberzeugnis-Verordnung 2008 (AOCV 2008), BGBl. II Nr. 254/2008 in ihrer jeweils geltenden Fassung genehmigt worden sind oder
+- 2. von einer Ausbildungsgenehmigung gemäß § 46 Luftfahrtgesetz (LFG), BGBl. Nr. 253/1957 in der jeweils geltenden Fassung erfasst sind.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40066421","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
@@ -612,6 +673,23 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 - 2. einen Stationsbetrieb oder
 - 3. andere geeignete organisatorische Maßnahmen.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR40142067","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**Durchführung der Schulungen, Kontrollen**
+§ 45. (1) Der Veranstalter hat die Schulungen in Räumlichkeiten durchzuführen, die so gelegen und beschaffen sind, dass
+- 1. Personen, Sachen oder die Umwelt nicht gefährdet werden,
+- 2. Personen nicht unzumutbar belästigt werden und
+- 3. die Teilnehmer nicht durch andere Personen gestört werden.
+(2) Der Veranstalter hat die Identität der Teilnehmer festzustellen und deren Teilnahme durch Führung von Anwesenheitslisten zu bestätigen.
+(3) Der Veranstalter hat Verzeichnisse über die Teilnehmer an von ihm veranstalteten Schulungen mit folgenden Angaben zu führen:
+- 1. Namen, Geburtsdaten und Staatsangehörigkeit,
+- 2. absolvierte Schulungen einschließlich durchgeführter Prüfungen,
+- 3. ausgestellte Zeugnisse (jeweils mit Ausstellungsdatum und Ablaufdatum) und
+- 4. Verlängerungen der Geltungsdauer mit Ablaufdatum.
+(4) Der Veranstalter hat die Verzeichnisse gemäß Abs. 3 mindestens vier Jahre lang aufzubewahren und der Behörde, die den Bescheid über seine Anerkennung erlassen hat, auf Verlangen vorzulegen.
+(5) Der Veranstalter hat Informationen über Termin und Ort von Schulungen möglichst umgehend nach deren Festlegung der Behörde, die den Bescheid über seine Anerkennung erlassen hat, zur Verfügung zu stellen. Diese kann jederzeit unangesagte Kontrollen der Schulungen durchführen, um sich zu vergewissern, dass die Voraussetzungen für die Erteilung der Anerkennung weiterhin gegeben sind und die Schulungen entsprechend der Anerkennung und den geltenden Vorschriften durchgeführt werden.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40066428","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
 
@@ -647,3 +725,15 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 **Sonstige Bestimmungen**
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
 § 49. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.7.1998, S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5.8.1998, S. 18 unter der Notifikationsnummer 2004/263/A notifiziert.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40142068","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**Bezugnahme auf Richtlinien**
+§ 50. Mit dieser Verordnung wird die Richtlinie 2010/61/EU zur erstmaligen Anpassung der Anhänge der Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates über die Beförderung gefährlicher Güter im Binnenland an den wissenschaftlichen und technischen Fortschritt, ABl. Nr. L 233 vom 03.09.2010 S. 27, in österreichisches Recht umgesetzt.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40142069","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+
+**In-Kraft-Treten**
+§ 51. Die Änderungen dieser Verordnung durch die Verordnung BGBl. II Nr. 214/2005 treten mit 1. Oktober 2005 in Kraft.
