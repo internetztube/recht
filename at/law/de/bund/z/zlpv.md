@@ -13,7 +13,7 @@ language_status: "official"
 # Zivilluftfahrt-Personalverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40055997","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40069330","since":"2005-10-01"} -->
 
 ALLGEMEINER TEIL.
 § 1. Arten von Ausweisen.
@@ -78,8 +78,10 @@ Luftfahrtpersonal ! !
 I. Klasse ! I. Klasse ! kastanien-
 ! ! braun
 2a. freigabeberechtigtes ! JAR-66 Lizenz für ! weiß
-Personal gemäß JAR-66 ! Freigabeberechtigtes !
-! Personal !
+Personal gemäß JAR-66/ ! Freigabeberechtigtes !
+Teil-66 der Verordnung ! Personal, Part-66 !
+(EG) Nr. 2042/2003 ! Lizenz für Freigabe- !
+! berechtigtes Personal !
 ! !
 3. Flugdienstberater ! Flugdienstberater- !
 ! schein ! hellgrün
@@ -271,7 +273,7 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 (4) Ist für die Erlangung eines Zivilluftfahrerscheines die Ausführung von Flügen allein an Bord (Alleinflügen) außerhalb eines Übungsbereiches (Alleinflügen über Land) erforderlich, so hat die zuständige Behörde die Berechtigung zur Ausführung der erforderlichen Alleinflüge über Land innerhalb des Bundesgebietes auf dem Flugschülerausweis zu bescheinigen, wenn der Bewerber die zur Erlangung des angestrebten Ausweises erforderliche theoretische und praktische Prüfung abgelegt hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40056025","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40069331","since":"2005-10-01"} -->
 
 § 15. Arten der Prüfungskommissionen.
 (1) Der Bundesminister für Verkehr, Innovation und Technologie hat bei der zuständigen Behörde folgende Prüfungskommissionen für Zivilluftfahrtpersonal zu bilden:
@@ -292,7 +294,7 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 - o) eine Prüfungskommission für Luftfahrzeugwarte,
 - p) eine Prüfungskommission für Luftfahrzeugwarte I. Klasse,
 - q) eine Prüfungskommission für Flugdienstberater und
-- r) eine Prüfungskommission für freigabeberechtigtes Personal gemäß JAR-66/Part-66.
+- r) eine Prüfungskommission für freigabeberechtigtes Personal gemäß JAR-66/Teil-66 der Verordnung (EG) Nr. 2042/2003.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie hat bei der zuständigen Behörde folgende Prüfungskommissionen für Zivilfluglehrer und Lehrer des sonstigen zivilen Luftfahrtpersonals zu bilden:
 - a) eine Prüfungskommission für Zivilfluglehrer von Motorflugzeugpiloten,
 - b) eine Prüfungskommission für Hubschrauberfluglehrer,
@@ -423,7 +425,7 @@ in Flugbüchern.
 (2) Die Richtigkeit von Eintragungen in Flugbüchern darf für Flüge, die ein Pilot im Betrieb eines Luftbeförderungsunternehmens (§ 102 Abs. 1 des Luftfahrtgesetzes) und mit Zivilluftfahrzeugen mit einem Gewicht von mehr als 2000 kg ausgeführt hat, durch das betreffende Luftbeförderungsunternehmen bescheinigt werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40056033","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40069332","since":"2005-10-01"} -->
 
 § 27. Prüfungstaxen und Prüfervergütungen
 (1) Die Prüfungstaxe beträgt für die Prüfung von
@@ -435,8 +437,9 @@ und Flugdienstberatern ........................ 87 Euro
 3. Berufspiloten, Linienpiloten,
 Berufs-Hubschrauberpiloten, Luftschiffpiloten,
 Freigabeberechtigtem Personal gemäß
-JAR-66/Part-66, Zivilfluglehrern und Lehrern
-des sonstigen zivilen Luftfahrtpersonals ...... 109 Euro
+JAR-66/Teil-66 der Verordnung (EG) Nr. 2042/2003,
+Zivilfluglehrern und Lehrern des sonstigen zivilen
+Luftfahrtpersonals ............................ 109 Euro
 4. Sonderpiloten nach Maßgabe der an den Bewerber
 zu stellenden Anforderungen und der
 erforderlichen Anzahl von Prüfern ...... 29 Euro bis 87 Euro.
@@ -456,7 +459,8 @@ des sonstigen zivilen Luftfahrtpersonals ............... 5 Euro
 4. Luftschiffpiloten und Bordnavigatoren .................. 7 Euro
 5. Berufspiloten, Linienpiloten,
 Berufs-Hubschrauberpiloten, Freigabeberechtigtem
-Personal gemäß JAR-66/Part-66 und Zivilfluglehrern ..... 8 Euro
+Personal gemäß JAR-66/Teil-66 der Verordnung
+(EG) Nr. 2042/2003 und Zivilfluglehrern ................ 8 Euro
 6. Sonderpiloten nach Maßgabe der gemäß Abs. 1 Z 4
 festzusetzenden Prüfungstaxe und der Anzahl der
 Prüfer ..................................... 4 Euro bis 8 Euro.
@@ -1870,10 +1874,11 @@ I. Klasse.
 (4) Für die Verlängerung der Lehrberechtigung für Luftfahrzeugwarte I. Klasse hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Luftfahrzeugwartscheines I. Klasse erfolgreich als Luftfahrzeugwartlehrer tätig war.
 
 ## § 154a
-<!-- {"label":"§ 154a","id":"NOR40045112","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 154a","id":"NOR40069343","since":"2005-10-01"} -->
 
-2a. Freigabeberechtigtes Personal gemäß JAR-66
-Berechtigung
+2a. Freigabeberechtigtes Personal gemäß
+JAR 66/Teil-66 der Verordnung (EG) Nr. 2042/2003
+Berechtigung gemäß JAR-66
 § 154a. (1) Eine Berechtigung für freigabeberechtigtes Personal gemäß den Bestimmungen der Joint Aviation Authorities über freigabeberechtigtes Personal ist auf Antrag zu erteilen, wenn der Bewerber die Voraussetzungen gemäß den Bestimmungen der JAR-66 (Ausgabe vom 3. April 1998) erfüllt und den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance) entspricht. Der zeitliche und fachliche Umfang der Berechtigung sowie die Voraussetzungen für die Erneuerung oder Erweiterung der Berechtigung richten sich nach den Bestimmungen der JAR-66 und den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance). Für den über die Berechtigung auszustellenden Ausweis ist das Formular nach dem Muster des Anhangs II (Anm.: Anhang nicht darstellbar) dieser Verordnung zu verwenden. § 17 Abs. 3 ist nicht anzuwenden.
 (2) Vom Bewerber sind bei Antragstellung alle Umstände, die für die Erteilung der Berechtigung von Belang sind, darzulegen und glaubhaft zu machen.
 (3) Vor Erteilung der aufgabenbezogenen Berechtigung oder der Typenberechtigung ist vom Bewerber, wenn er nicht einen der angestrebten Berechtigung entsprechenden ordnungsgemäßen Abschluss in Theorie und Praxis einer aufgabenbezogenen Ausbildung bzw. eines Typenlehrganges in einem gemäß JAR-147 genehmigten Ausbildungsbetrieb oder die Theorieausbildung in einem gemäß JAR-147 genehmigten Ausbildungsbetrieb und die Praxisausbildung in einem JAR- 145-Betrieb mit einem entsprechend genehmigten Verfahren und Ausbildungsprogramm nachweisen kann, eine entsprechende praktische Prüfung abzulegen. Der Bewerber ist zur praktischen Prüfung nur zuzulassen, wenn er eine der angestrebten Berechtigung entsprechende Schulung oder Ausbildung nachweisen kann.
@@ -1897,10 +1902,13 @@ Ausbildungsbetriebe gemäß JAR-147
 § 154c. Alle Berechtigungen und Genehmigungen, die vor Inkrafttreten der §§ 154a und 154b auf Grund unmittelbarer Anwendung der JAR-66 und JAR-147 sowie den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance) erteilt worden sind, gelten als gemäß den §§ 154a und 154b erteilt.
 
 ## § 154d
-<!-- {"label":"§ 154d","id":"NOR40045115","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 154d","id":"NOR40069344","since":"2005-10-01"} -->
 
 Gemeinschaftsrechtliche Bestimmungen
-§ 154d. Mit 28. September 2003 sind für die Erteilung der Berechtigungen und Genehmigungen gemäß § 154a Abs. 1 und gemäß § 154b Abs. 1 und 2 bzw. für den Widerruf dieser Berechtigungen und Genehmigungen die gemäß der Verordnung (EG) Nr. 1592/2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, ABl. Nr. L 240 vom 7. September 2002 S 1, erlassenen Durchführungsbestimmungen samt dem Annex III (Part-66) und Annex IV (Part-147) verbindlich. § 154a Abs. 3 bis 5 und § 154b Abs. 3 und 4 sind sinngemäß anzuwenden.
+§ 154d. (1) Die Bestimmungen gemäß § 154a Abs. 1, 4 und 6 sind mit 28. September 2005 und die Bestimmungen gemäß § 154b sind mit 29. November 2003 nicht mehr anzuwenden. Ab diesen Zeitpunkten sind, unbeschadet des Abs. 2, die Bestimmungen des Anhanges III (Teil-66) und des Anhanges IV (Teil-147) der Verordnung (EG) Nr. 2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeit ausführen, ABl. Nr. L 315 vom 28.11.2003 S. 1, in der jeweils geltenden Fassung verbindlich. § 154a Abs. 2, 3 und 5 ist sinngemäß anzuwenden.
+(2) Gemäß Art. 7 Abs. 3 der Verordnung (EG) Nr. 2042/2003 wird festgelegt, dass ab 28. September 2006 für Luftfahrzeuge bis einschließlich 5700 kg höchstzulässige Abflugmasse Anträge auf Ausstellung einer entsprechenden Berechtigung gemäß Anhang III (Teil- 66) der Verordnung (EG) Nr. 2042/2003 bei der zuständigen Behörde gestellt werden können.
+(3) Ab dem Zeitpunkt der Umwandlung einer Berechtigung gemäß den §§ 140, 143, 144, 147, 150 und 151 in eine Berechtigung gemäß Anhang III (Teil-66) der Verordnung (EG) Nr. 2042/2003 dürfen weitere Berechtigungen für Tätigkeiten, die in den Anwendungsbereich des Teil-66 fallen, nur mehr auf Grundlage der Bestimmungen des Teil- 66 beantragt und erteilt werden.
+(4) Berechtigungen gemäß den §§ 140, 143, 144, 147, 150 und 151 dürfen, soweit für diese die Bestimmungen der Verordnung (EG) Nr. 2042/2003 verbindlich sind, nicht mehr ausgeübt werden.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR12146505","since":"1958-10-16"} -->
@@ -2161,11 +2169,16 @@ Der Hörtauglichkeitsgrad 1 ist gegeben, wenn der Bewerber nachstehenden Anforde
 Der Hörtauglichkeitsgrad 2 ist gegeben, wenn der Bewerber fähig ist, mit beiden Ohren zugleich eine Stimme im Konversationston in einem ruhigen Raum in einem Abstand von 2 m vom Sprecher und mit dem Rücken zu diesem zu hören.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40056094","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"Anl. 2","id":"NOR40069346","since":"2005-10-01"} -->
 
 Anhang II
 --------------------------
-(Anm.: Anhang nicht darstellbar!)
+(Anm.: Anhang nicht darstellbar, es wird auf die gedruckte Form
+des BGBl. bzw. auf das PDF-Format im RIS verwiesen:)
+Bundesgesetzblatt II Nr. 442/2003
+Bundesgesetzblatt II Nr. 354/2004
+Bundesgesetzblatt II Nr. 290/2005
+Bundesgesetzblatt II Nr. 290/2005
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12146519","since":"1958-10-16"} -->
