@@ -24,7 +24,7 @@ language_status: "official"
 (5) Drittland im Sinne dieses Bundesgesetzes ist ein Gebiet außerhalb des Gebietes der Europäischen Gemeinschaft.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40062105","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40062106","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 2. (1) Mineralöl im Sinne dieses Bundesgesetzes sind die Waren
 - 1. der Positionen 2705 bis 2712 und 2715 der Kombinierten Nomenklatur, ausgenommen Erdgas der Unterposition 2711 21 00 der Kombinierten Nomenklatur;
@@ -62,7 +62,7 @@ sowie Gemische dieser Waren mit anderen Mineralölen;
 - 3. der im Abs. 8 Z 4 bis 6 bezeichneten Art ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40062107","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40062108","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
@@ -159,7 +159,7 @@ Verordnung
 (7) Soweit einem Vergütungsantrag nach Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 entsprochen wird, unterbleibt eine schriftliche Erledigung. Der Vergütungsbetrag ist an die betreffende Vertretung oder internationale Einrichtung zu leisten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40062111","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40062112","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **2. Steuererstattung und Steuervergütung in besonderen Fällen**
 **Beimischung von biogenen Stoffen**
@@ -184,7 +184,7 @@ zu erstatten oder zu vergüten.
 (3) Eine Vergütung ist ausgeschlossen für Gasöl, das von Schienenfahrzeugen verwendet wurde, die auch zum Einsatz im nicht schienengebundenen Verkehr geeignet sind.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40062114","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 7a","id":"NOR40062115","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Agrardiesel**
 § 7a. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, ist auf Antrag ein gemäß Abs. 3 errechneter Betrag zu vergüten. Als land- und forstwirtschaftliche Zwecke gelten die Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung sowie land- und forstwirtschaftliche Nebengewerbe, soweit sie im Zusammenhang mit Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung stehen.
@@ -406,7 +406,7 @@ Begriff
 (2) Steuerlager im Sinne dieses Bundesgesetzes sind Herstellungsbetriebe oder Mineralöllager, soweit diesen eine Bewilligung nach § 27 oder § 29 erteilt worden ist, sowie in anderen Mitgliedstaaten gelegene Betriebe, die nach den Bestimmungen dieser Mitgliedstaaten als Steuerlager zugelassen sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40062120","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40062121","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Herstellungsbetriebe, Begriff**
 § 26. (1) Herstellungsbetriebe im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe, in welchen Mineralöl gewonnen oder bearbeitet (hergestellt) wird. Ein Bearbeiten ist auch das Mischen von Mineralölen miteinander oder mit anderen Stoffen, wenn das Gemisch ein Mineralöl ist, es sei denn, das Mischen erfolgt in einem Mineralöllager oder bei der Verwendung von steuerfreiem Mineralöl in einem Verwendungsbetrieb.
@@ -782,9 +782,10 @@ Werden im Betrieb ausschließlich biogene Stoffe verwendet, die im Betrieb selbs
 - 2. dem Abnehmer des Kraftstoffs oder Heizstoffs auf dessen Verlangen bekanntzugeben, ob, wo, wann und für welche abgegebenen Mengen die Steuerschuld entstanden ist.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12055304","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 60","id":"NOR40062123","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-§ 60. Wer Mineralöl, auf das nach § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unversteuert abgibt, hat die für den Abnehmer bestimmten Belege (Rechnungen, Lieferscheine, Lieferverträge und dergleichen) mit dem Hinweis zu versehen, daß dieses Mineralöl unversteuert nicht als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen oder zur Herstellung eines Mineralöls zum Verheizen verwendet werden darf. Dieser Hinweis kann bei der Abgabe in Behältnissen mit einem Rauminhalt von nicht mehr als zehn Litern entfallen.
+§ 60. (1) Wer Mineralöl, auf das nach § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unversteuert abgibt, hat die für den Abnehmer bestimmten Belege (Rechnungen, Lieferscheine, Lieferverträge und dergleichen) mit dem Hinweis zu versehen, daß dieses Mineralöl unversteuert nicht als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen oder zur Herstellung eines Mineralöls zum Verheizen verwendet werden darf. Dieser Hinweis kann bei der Abgabe in Behältnissen mit einem Rauminhalt von nicht mehr als zehn Litern entfallen.
+(2) Wer Gemische von Mineralölen und biogenen Stoffen abgibt, hat in die für den Abnehmer bestimmten Belege (Rechnungen, Lieferscheine, Lieferverträge und dergleichen) Angaben über die Art und Menge der beigemischten biogenen Stoffe aufzunehmen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12053743","since":"1995-01-01"} -->
