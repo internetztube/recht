@@ -13,12 +13,16 @@ language_status: "official"
 # Kriegsmaterialgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40018716","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40065226","since":"2005-10-01","amended_by":"BGBl. I Nr. 50/2005"} -->
 
 § 1. (1) Die Ein-, Aus- und Durchfuhr sowie die Vermittlung (Abs. 4) von Kriegsmaterial bedarf, unbeschadet der nach anderen Rechtsvorschriften notwendigen Bewilligungen, einer Bewilligung nach Maßgabe dieses Bundesgesetzes.
 (2) Als Ein-, Aus- und Durchfuhr von Kriegsmaterial ist das Verbringen von Kriegsmaterial über die Staatsgrenze anzusehen.
 (3) Für das Überfliegen der Staatsgrenze durch Staatsluftfahrzeuge gelten die luftfahrtrechtlichen Vorschriften.
-(4) Die Vermittlung von Kriegsmaterial ist ein Vorgang, bei dem eine Person mit Wohnsitz oder Sitz im Inland die Verbringung von Waren, die sich außerhalb des Zollgebietes der Europäischen Union befinden, in ein anderes Land außerhalb des Zollgebietes der Europäischen Union gestattet oder veranlasst; dies gilt auch für jede andere grenzüberschreitende Verbringung außerhalb des Zollgebietes der Europäischen Union.
+(4) Die Vermittlung ist ein Vorgang, bei dem ein österreichischer Staatsbürger mit Wohnsitz im Inland oder eine juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft mit Sitz im Inland oder eine andere Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft, die vom Inland aus tätig wird,
+- a) Verhandlungen über ein Rechtsgeschäft führt, das die Verbringung von Kriegsmaterial aus einem Drittstaat in einen anderen Drittstaat betrifft, oder
+- b) veranlasst, dass ein solches Rechtsgeschäft zu Stande kommt, oder
+- c) Kriegsmaterial kauft oder verkauft, wenn dadurch dessen Verbringung von einem Drittstaat in einen anderen Drittstaat bewirkt wird, oder
+- d) veranlasst, dass in ihrem Eigentum befindliches Kriegsmaterial von einem Drittstaat in einen anderen Drittstaat verbracht wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12008902","since":"1978-01-01"} -->
@@ -26,7 +30,7 @@ language_status: "official"
 § 2. Die Bundesregierung bestimmt im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung, welche Waffen, Munitions- und Ausrüstungsgegenstände nach dem jeweiligen Stand der militärtechnischen Entwicklung als Kriegsmaterial im Sinne dieses Bundesgesetzes anzusehen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40018718","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40065227","since":"2005-10-01","amended_by":"BGBl. I Nr. 50/2005"} -->
 
 § 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten nach Anhörung des Bundesministers für Landesverteidigung, soweit keine anderen gesetzlichen oder völkerrechtlichen Verpflichtungen entgegenstehen, unter Anwendung von Artikel 130 Abs. 2 B-VG erteilt. Hiebei ist darauf Bedacht zu nehmen, daß
 - 1. die Ein-, Aus- oder Durchfuhr völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich nicht zuwiderläuft;
@@ -44,18 +48,25 @@ durchzuführen, soweit dem keine völkerrechtlichen Verpflichtungen oder überwi
 (1b) Der Bundesminister für Inneres kann über das Vorliegen einer Voraussetzung nach Abs. 1a eine Feststellung der Bundesregierung einholen.
 (2) Die Erteilung der Bewilligung kann von der Vorlage einer sogenannten „Endverbrauchsbescheinigung“ abhängig gemacht werden.
 (3) Die Bewilligung kann angemessen befristet werden; sie ist zu widerrufen, wenn die Voraussetzungen für ihre Erteilung weggefallen sind. Abs. 1a ist sinngemäß anzuwenden.
-(4) Die Bewilligung kann aus den im Abs. 1 angeführten Gründen an Auflagen hinsichtlich des Transportmittels, des Transportweges, der Grenzübertrittsstelle(n) und der Transportsicherheit geknüpft werden.
-(5) Jede Bewilligung der Ausfuhr von Kriegsmaterial ist mit der Auflage zu versehen, daß dem Bundesministerium für Inneres unverzüglich die erfolgte Ausfuhr zu melden ist.
+(4) Die Bewilligung kann aus den im Abs. 1 angeführten Gründen an Auflagen insbesondere hinsichtlich des Transportmittels, des Transportweges, der Grenzübertrittsstelle(n) und der Transportsicherheit geknüpft werden.
+(5) Jede Bewilligung der Ausfuhr von Kriegsmaterial ist mit der Auflage zu versehen, daß dem Bundesministerium für Inneres unverzüglich die erfolgte Ausfuhr zu melden ist. Entsprechendes kann auch in anderen Bewilligungen gemäß § 1 vorgeschrieben werden.
 (6) Die Bewilligung darf für Kriegsmaterial, dessen Entwicklung oder Herstellung oder Einsatz nach österreichischer Rechtsordnung unzulässig ist, nicht erteilt werden.
 (7) Soweit dies sicherheitspolizeiliche Interessen erfordern, kann der Bundesminister für Inneres im Bescheid eine besondere Überwachung des Transportes im Bundesgebiet durch Organe des öffentlichen Sicherheitsdienstes anordnen; § 27a des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, in der jeweils geltenden Fassung bleibt unberührt.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40024612","since":"2001-11-22","amended_by":"BGBl. I Nr. 125/2001"} -->
+<!-- {"label":"§ 3a","id":"NOR40065229","since":"2005-10-01","amended_by":"BGBl. I Nr. 50/2005"} -->
 
-§ 3a. (1) In den ersten sechs Monaten jeden Jahres hat die Bundesregierung dem Nationalen Sicherheitsrat eine Übersicht der im vorangegangenen Jahr gemäß Abs. 3 übermittelten Übersichten und gemäß Abs. 4 und 5 ergangenen Mitteilungen zu erstatten.
+§ 3a. (1) In den ersten sechs Monaten jeden Jahres hat die Bundesregierung dem Nationalen Sicherheitsrat eine Übersicht der für das vorangegangene Jahr gemäß Abs. 3 übermittelten oder zur Übermittlung vorgesehenen Übersichten sowie der gemäß Abs. 4 und 5 ergangenen Mitteilungen zu erstatten.
 (2) Der Nationale Sicherheitsrat kann im Rahmen eines Bewilligungsverfahrens nach § 1 zu Fragen gemäß § 3 Abs. 1 Z 1 bis 4 gehört werden; in diesen Fällen steht auch dem Bundesminister für Inneres die Befugnis zu, die Einberufung dieses Rates zu verlangen.
-(3) Der Bundesminister für Inneres kann im Wege des Bundesministers für auswärtige Angelegenheiten eine Übersicht der nach diesem Bundesgesetz erteilten Einfuhrbewilligungen, gegliedert nach Kriegsmaterialien und unter Angabe des Herkunftslandes, und der gemäß § 3 Abs. 5 gemeldeten Ausfuhren von Kriegsmaterial, gegliedert nach Kriegsmaterialarten und unter Angabe des Bestimmungslandes sowie unter Angabe des jährlichen Gesamtwertes aller Ausfuhren, zum Zweck der zwischenstaatlichen Zusammenarbeit an den Generalsekretär der Vereinten Nationen, an das Sekretariat des Wassenaar Arrangements und an die anderen Mitgliedstaaten der Europäischen Union übermitteln.
-(4) Überdies kann der Bundesminister für Inneres im Wege des Bundesministers für auswärtige Angelegenheiten den anderen Mitgliedstaaten der Europäischen Union jede Verweigerung einer Bewilligung zur Ausfuhr von Kriegsmaterial unter Angabe des Bestimmungslandes, des vorgesehenen Empfängers sowie der Art und Menge des Kriegsmaterials und der für die Verweigerung maßgeblichen Umstände mitteilen.
+(3) Der Bundesminister für Inneres kann im Wege des Bundesministers für auswärtige Angelegenheiten Daten aus Verfahren und über Bescheide auf Grund dieses Bundesgesetzes an die Organe und Mitgliedstaaten der Europäischen Union, das Sekretariat des Wassenaar Arrangements sowie an andere Staaten, Internationale Organisationen und sonstige zwischenstaatliche Einrichtungen weitergeben, soweit dies auf Grund völkerrechtlicher Verpflichtungen oder außenpolitischer Interessen im Zusammenhang mit den internationalen Bestrebungen zur Kontrolle von Kriegsmaterialtransfers geboten ist. Sofern es sich dabei nicht nur um Übersichten handelt, darf an der vertraulichen Behandlung personenbezogener Daten durch den Empfänger kein Zweifel bestehen.
+(4) Jedenfalls kann der Bundesminister für Inneres im Wege des Bundesministers für auswärtige Angelegenheiten den Organen sowie den anderen Mitgliedstaaten der Europäischen Union jede Verweigerung einer Bewilligung zur Ausfuhr, Vermittlung oder Durchfuhr von Kriegsmaterial unter Angabe zumindest folgender Daten mitteilen:
+- 1. eine kurze Beschreibung der betroffenen Gegenstände einschließlich der erforderlichen technischen Spezifikationen,
+- 2. Menge und Wert der Gegenstände,
+- 3. Bestimmungsland,
+- 4. vorgesehener Empfänger,
+- 5. Vorgesehener Endverwender, falls dieser nicht mit dem vorgesehenen Empfänger übereinstimmt,
+- 6. Begründung für die Verweigerung und
+- 7. Zeitpunkt der Ablehnung.
 (5) Bevor eine Bewilligung nach § 3 erteilt wird, kann der Bundesminister für Inneres, sofern von einem Mitgliedstaat der Europäischen Union innerhalb der letzten drei Jahre für eine im Wesentlichen gleichartige Transaktion eine Bewilligung verweigert worden ist und ihm diese Verweigerung zur Kenntnis gebracht wurde, im Wege des Bundesministers für auswärtige Angelegenheiten den Mitgliedstaat, der die Bewilligung verweigert hat, konsultieren. Sofern hierauf dennoch eine Bewilligung erteilt wird, ist dies den Mitgliedstaaten samt den dafür maßgeblichen Umständen mitzuteilen.
 
 ## § 5
