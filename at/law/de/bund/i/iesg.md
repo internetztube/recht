@@ -13,7 +13,7 @@ language_status: "official"
 # Insolvenz-Entgeltsicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40069329","since":"2005-09-23","amended_by":"BGBl. I Nr. 102/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40067795","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 **Voraussetzungen des Anspruches**
 § 1. (1) Anspruch auf Insolvenz-Ausfallgeld haben Arbeitnehmer, Heimarbeiter und ihre Hinterbliebenen sowie ihre Rechtsnachfolger von Todes wegen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn über das Vermögen des Arbeitgebers (Auftraggebers) im Inland der Konkurs eröffnet wird, auch wenn das Arbeitsverhältnis (Auftragsverhältnis) beendet ist. Der Konkurseröffnung stehen gleich:
@@ -162,7 +162,7 @@ Vorschußzahlung
 § 4. In berücksichtigungswürdigen Fällen hat die Geschäftsstelle dem Anspruchsberechtigten einen Vorschuß auf das Insolvenz-Ausfallgeld zu gewähren, wenn der Anspruch auf Insolvenz-Ausfallgeld glaubhaft gemacht worden ist. Bei der Festsetzung der Höhe des Vorschusses ist auf die Höhe des zu erwartenden Insolvenz-Ausfallgeldes Bedacht zu nehmen. Bei der Gewährung des Vorschusses ist der Anspruch auf Zinsen außer Betrach zu lassen. Der Vorschuß ist auf das Insolvenz-Ausfallgeld anzurechnen. Wird ein Vorschuß gewährt, so ist dem Anspruchsberechtigten darüber eine Mitteilung auszustellen. § 7 Abs. 4 findet sinngemäß Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40019646","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40067797","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 § 5. (1) Für das Verfahren nach diesem Bundesgesetz ist jene Geschäftsstelle zuständig, in deren Sprengel sich das Gericht befindet, das den Konkurs eröffnet oder den Beschluss nach § 1 Abs. 1 Z 1 bis 6 gefasst hat:
 - 1. Geschäftsstelle Eisenstadt für die Sprengel der Landesgerichte Eisenstadt und Wiener Neustadt,
@@ -175,18 +175,18 @@ Vorschußzahlung
 - 8. Geschäftsstelle St. Pölten für die Sprengel der Landesgerichte Korneuburg, Krems und St. Pölten,
 - 9. Geschäftsstelle Wien für die Sprengel des Handelsgerichtes Wien und des Landesgerichtes für Zivilrechtssachen Wien.
 (2) Änderungen der örtlichen Zuständigkeit der Geschäftsstellen hat der Bundesminister für Wirtschaft und Arbeit durch Verordnung festzulegen, wobei auf die effiziente Vollziehung und die betriebswirtschaftlichen Erfordernisse der Insolvenz-Ausfallgeld-Fonds-Service GmbH Bedacht zu nehmen ist.
-(3) Hat ein ausländisches Gericht eine Entscheidung im Sinne des § 1 Abs. 1 getroffen, die im Inland anerkannt wird, so ist die Geschäftsstelle Wien zuständig.
+(3) Hat ein ausländisches Gericht eine Entscheidung im Sinne des § 1 Abs. 1 getroffen, die im Inland anerkannt wird, oder wurde ein Sekundärinsolvenzverfahren nach Art. 3 Abs. 3 der EU-Insolvenzverordnung eröffnet, so ist die Geschäftsstelle Wien zuständig. Ist jedoch im Inland ein Partikularverfahren nach Art. 3 Abs. 2 und 4 der EU-Insolvenzverordnung anhängig, so bleibt die nach Abs. 1 oder Abs. 2 zuständige Geschäftsstelle auch nach Eröffnung des Hauptinsolvenzverfahrens im Ausland weiterhin zuständig.
 (4) Der Antrag auf Insolvenz-Ausfallgeld kann bei jeder Geschäftsstelle eingebracht werden. Sofern es sich nicht um eine Geschäftsstelle nach Abs. 1 bis 3 handelt, ist der Antrag der zur Entscheidung zuständigen Geschäftsstelle unverzüglich zu übersenden. Wird der Antrag beim Konkursgericht bzw. Ausgleichsgericht (§ 104 Abs. 1 KO bzw. § 76 Abs. 1 AO) eingebracht, so ist der Antrag als an die zuständige Geschäftsstelle gerichtet anzusehen.
 (5) Der Insolvenz-Ausfallgeld-Fonds, die Insolvenz-Ausfallgeld-Fonds-Service GmbH und die gemäß Abs. 1 bis 3 zuständigen Geschäftsstellen sind ermächtigt, im Zuge des Verfahrens nach diesem Bundesgesetz anfallende Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zum Zweck des automationsunterstützten Datenverkehrs zu ermitteln und zu verarbeiten. Daten im vorstehenden Sinn sind Name und Anschrift des Anspruchsberechtigten, im Falle einer Rechtsvertretung die des Rechtsvertreters, Name bzw. Firmenbezeichnung des Arbeitgebers samt Anschrift einschließlich der Angabe der Wirtschaftsklasse, die Bezeichnung des Gerichtes und der Insolvenz nach § 1 Abs. 1 samt Aktenzeichen, die Ansprüche (Höhe des Bruttoanspruches, der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung und der gesetzlichen Abzüge) einschließlich ihrer zeitlichen Lagerung und arbeitsrechtlichen Qualifikation, für die Insolvenz-Ausfallgeld beantragt wird, der als Insolvenz-Ausfallgeld zugesprochene Betrag einschließlich dessen insolvenzrechtlichen Ranges und allfällige bereits zuerkannte Vorschüsse hierauf sowie bei Berücksichtigung von Pfändungen nach § 7 Abs. 6 bzw. § 8 Abs. 1 und von Vorschussrückzahlungen nach § 16 Abs. 2 und 4 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, die Anschrift bzw. Bezeichnung des betreibenden Gläubigers bzw. die Bezeichnung der regionalen Geschäftsstelle des Arbeitsmarktservice und die errechneten Beträge sowie bei Pfändungen auch Bezeichnung und Aktenzeichen des Gerichtes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40019647","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40067798","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 Antrag
-§ 6. (1) Der Antrag auf Insolvenz-Ausfallgeld ist bei sonstigem Ausschluß binnen sechs Monaten ab Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. binnen sechs Monaten ab Kenntnis von dem Beschluß nach § 1 Abs. 1 Z 3 bis 6 zu stellen. Diese Frist beginnt neuerlich zu laufen, wenn
+§ 6. (1) Der Antrag auf Insolvenz-Ausfallgeld ist bei sonstigem Ausschluss jeweils binnen sechs Monaten ab Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder eines Sekundärinsolvenzverfahrens nach Art. 3 Abs. 3 der EU-Insolvenzverordnung im Inland oder binnen sechs Monaten ab Kenntnis von einem Beschluss nach § 1 Abs. 1 Z 3 bis 6 zu stellen. Diese Frist beginnt neuerlich zu laufen, wenn
 - 1. der Anschlußkonkurs eröffnet wird;
 - 2. das Ausgleichsverfahren nach § 69 Abs. 1 AO eingestellt wird;
-- 3. das Arbeitsverhältnis nach Ablauf der Frist nach dem ersten Satz endet, mit dessen Ende;
+- 3. das Arbeitsverhältnis nach dem im ersten Satz maßgeblichen Zeitpunkt endet, mit dessen Ende;
 - 4. der Anspruchsberechtigte vor Ablauf der Frist nach dem ersten Satz stirbt;
 - 5. hinsichtlich von Ansprüchen nach § 1 Abs. 2 ein Gerichtsverfahren bis längstens zum Ablauf der Frist nach dem ersten Satz anhängig gemacht wird, mit der rechtskräftigen Beendigung dieses Verfahrens bzw. hinsichtlich von Ansprüchen im Sinne des § 7 Abs. 7 mit der Zustellung der Klage bzw. der Übermittlung der schriftlichen Aufforderung ohne nachfolgende Klage an den Arbeitnehmer;
 - 6. Kosten nach Ablauf der Frist nach dem ersten Satz entstehen bzw. festgestellt werden, hinsichtlich des Antrages auf diese Kosten.
@@ -221,10 +221,10 @@ Pfändung, Verpfändung und Übertragung
 (2) Im Falle der Pfändung, Verpfändung bzw. Übertragung gemäß Abs. 1, bei denen der Insolvenz-Ausfallgeld-Fonds Drittschuldner ist, sind die diesbezüglichen Urkunden oder gerichtlichen Entscheidungen der nach § 5 Abs. 1 bis 3 zuständigen Geschäftsstelle als anweisende Stelle im Sinne des § 295 der Exekutionsordnung zuzustellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40019651","since":"2003-01-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40067799","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 Widerruf und Rückforderung
-§ 9. (1) Sofern der Bezug von Insolvenz-Ausfallgeld oder einem Vorschuß darauf durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt wurde oder der Empfänger erkennen mußte, daß die Zahlung nicht oder nicht in dieser Höhe gebührte, ist die zu Unrecht bezogene Leistung mit Bescheid zu widerrufen und rückzufordern.
+§ 9. (1) Sofern der Bezug von Insolvenz-Ausfallgeld oder einem Vorschuß darauf durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt wurde oder der Empfänger erkennen mußte, daß die Zahlung nicht oder nicht in dieser Höhe gebührte, ist die zu Unrecht bezogene Leistung mit Bescheid zu widerrufen und rückzufordern. Gleiches gilt, wenn eine Verurteilung gemäß § 1 Abs. 3 Z 1a vorliegt. Die Erlassung eines Rückforderungsbescheides ist nicht mehr zulässig, wenn seit der Kenntnis des maßgeblichen Sachverhaltes durch die Geschäftsstelle mehr als fünf Jahre vergangen sind.
 (2) Ausfertigungen der Bescheide nach Abs. 1 sind auch dem Arbeitgeber (ehemaligen Arbeitgeber) und im Falle eines Konkursverfahrens dem Masseverwalter zuzustellen.
 
 ## § 10
@@ -233,12 +233,12 @@ Widerruf und Rückforderung
 § 10. Bei Streit über den Anspruch auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses sind die Bestimmungen des Arbeits- und Sozialgerichtsgesetzes sinngemäß anzuwenden. Dabei tritt an die Stelle des Versicherungsträgers die Geschäftsstelle der Insolvenz-Ausfallgeld-Fonds Service GmbH, die den Bescheid erlassen hat oder zu erlassen gehabt hätte. Die Gerichte erster Instanz haben den § 7 Abs. 4 sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40044108","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40067800","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 Übergang der Ansprüche
 § 11. (1) Die diesem Bundesgesetz unterliegenden gesicherten Ansprüche gegen den Arbeitgeber (gegen die Konkursmasse) gehen, soweit sie nicht bestritten sind, auf den Insolvenz-Ausfallgeld-Fonds mit der Antragstellung (§ 6 Abs. 1 bzw. § 4), sind die gesicherten Ansprüche nach § 1 Abs. 5 anzumelden, mit dieser Anmeldung über. Bestrittene Ansprüche gehen mit der Zahlung des mit Bescheid (§ 7 Abs. 2) zuerkannten Insolvenz-Ausfallgeldes auf den Insolvenz-Ausfallgeld-Fonds über. Mit dem Übergang ist unbeschadet § 47 Abs. 2 KO keine Änderung des Rechtsgrundes, des Ranges oder der Bevorrechtung der Forderung verbunden. Die gleichen Rechtsfolgen treten mit der Zustellung des rechtskräftigen Urteils (§ 10) ein.
 (2) Im Falle eines Widerrufes (§ 9 Abs. 1) tritt der Forderungsübergang in der Höhe des Widerrufungsbetrages außer Kraft. Zahlungen, die der Arbeitgeber (der Masseverwalter) bis zur Zustellung dieses Bescheides (§ 9 Abs. 2) an den Fonds geleistet hat, wirken schuldbefreiend; diese Zahlungen sind einem Rückzahlungspflichtigen anzurechnen.
-(3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Ausfallgeld-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Zwangsausgleich, Ausgleich, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Ausfallgeld-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge) einschließlich solcher allenfalls noch aushaftender Masse- bzw. bevorrechteter Forderungen (Geschäftsführungsforderungen) noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Ausfallgeld-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
+(3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Ausfallgeld-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Zwangsausgleich, Ausgleich, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Ausfallgeld-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge) einschließlich solcher allenfalls noch aushaftender Masse- bzw. bevorrechteter Forderungen (Geschäftsführungsforderungen) noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB), wegen betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (§ 153d StGB), wegen organisierter Schwarzarbeit (§ 153e StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Ausfallgeld-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40067801","since":"2005-08-01","amended_by":"BGBl. I Nr. 102/2005"} -->
@@ -278,7 +278,7 @@ Insolvenz-Ausfallgeld-Fonds
 - 5. vor Erlassung von Richtlinien des Insolvenz-Ausfallgeld-Fonds über die Verrechnung von Stundungszinsen für auf diesen nach § 11 übergegangene Forderungen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40053766","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"§ 13a","id":"NOR40067802","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 § 13a. (1) Der Anspruch des Arbeitnehmers auf Insolvenz-Ausfallgeld umfaßt auch die auf den Dienstnehmer entfallenden Beitragsanteile zur gesetzlichen Sozialversicherung.
@@ -286,12 +286,13 @@ Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 (3) Die von den Sozialversicherungsträgern im beantragten oder durchgeführten Insolvenzverfahren oder durch die Verwertung von Absonderungs- und diesen gleichgestellten Rechten sowie von Aussonderungsrechten nicht hereinbringbaren Dienstnehmerbeitragsanteile für die in Abs. 2 genannten Zeiträume sind vom zuständigen Sozialversicherungsträger für alle im laufenden Kalenderjahr im nachstehenden Sinne beendeten Insolvenzfälle dem Fonds bis Ende April des Folgejahres bekanntzugeben. Als Beendigung der Insolvenz gelten:
 - 1. die Aufhebung des Konkursverfahrens, im Falle eines Zwangsausgleiches dessen Erfüllung;
 - 2. die Erfüllung des Ausgleiches;
-- 3. das Erlöschen bzw. die Aufhebung der Geschäftsaufsicht;
+- 3. das Erlöschen oder die Aufhebung der Geschäftsaufsicht;
 - 4. die Abweisung eines Antrages auf Eröffnung eines Konkurses mangels hinreichenden Vermögens;
-- 5. die Ablehnung der Eröffnung des Konkurses gemäß § 68 KO;
-- 6. die Einstellung des Ausgleichsverfahrens gemäß § 69 Abs. 1 AO;
-- 7. der Beschluss gemäß § 153 Abs. 1 oder § 154 Abs. 1 AußStrG.
-(4) Wird ein Zwangsausgleich oder Ausgleich nicht erfüllt und werden von den Sozialversicherungsträgern noch aushaftende Dienstnehmerbeitragsanteile in einem nachfolgenden Konkursverfahren geltend gemacht, so hat die Verrechnung nach den Abs. 2 und 3 erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 und bei der Abweisung des Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens nach Abs. 3 Z 4 zu erfolgen. Erlischt die Geschäftsaufsicht durch Eröffnung des Ausgleichs- oder Konkursverfahrens, so hat die Verrechnung erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 bzw. mit der Erfüllung des Ausgleiches gemäß Abs. 3 Z 2 zu erfolgen; der erste Satz ist sinngemäß anzuwenden.
+- 5. die Ablehnung der Eröffnung des Konkurses gemäß § 68 KO oder die Löschung gemäß § 40 oder § 42 FBG wegen Vermögenslosigkeit;
+- 6. die Zurückweisung des Antrages auf Eröffnung des Konkurses gemäß § 63 KO;
+- 7. die Einstellung des Ausgleichsverfahrens gemäß § 69 Abs. 1 AO;
+- 8. der Beschluss gemäß § 153 Abs. 1 oder § 154 Abs. 1 AußStrG.
+(4) Wird ein Zwangsausgleich oder Ausgleich nicht erfüllt und werden von den Sozialversicherungsträgern noch aushaftende Dienstnehmerbeitragsanteile in einem nachfolgenden Konkursverfahren geltend gemacht, so hat die Verrechnung nach den Abs. 2 und 3 erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 und bei der Abweisung des Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens nach Abs. 3 Z 4 zu erfolgen. Erlischt die Geschäftsaufsicht durch Eröffnung des Ausgleichs- oder Konkursverfahrens, so hat die Verrechnung erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 bzw. mit der Erfüllung des Ausgleiches gemäß Abs. 3 Z 2 zu erfolgen; der erste Satz ist sinngemäß anzuwenden. Wird ein Sekundärinsolvenzverfahren (§ 6 Abs. 1) eröffnet, beziehen sich die im Abs. 3 Z 1 bis 8 genannten Zeitpunkte auf dieses Sekundärinsolvenzverfahren.
 (5) Auf die Jahresabrechnung nach Abs. 3 hat der Fonds dem Sozialversicherungsträger monatlich Abschlagszahlungen im Ausmaß von je einem Zwölftel der Summe der Vorjahresabrechnungen zu gewähren.
 
 ## § 13b
@@ -325,6 +326,14 @@ Rechtshilfe und Auskunftspflicht
 (3) Der Arbeitgeber, der Masseverwalter (Ausgleichsverwalter), die Arbeitnehmer sowie die Personen, die Einblick in die Arbeitsentgeltunterlagen haben oder hatten, sind verpflichtet, der Insolvenz-Ausfallgeld-Fonds-Service GmbH, deren Geschäftsstellen und Beauftragten sowie den Gerichten alle Auskünfte zu erteilen, die zur Durchführung dieses Bundesgesetzes erforderlich sind.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, auf automationsunterstütztem Wege gespeicherte Daten (§ 31 Abs. 4 Z 3 ASVG) über die Versicherungszeiten des Arbeitnehmers beim insolventen Arbeitgeber im Sinne des § 1 Abs. 1 und die Beträge, mit denen der Arbeitnehmer von diesem Arbeitgeber versichert worden ist, an die Insolvenz-Ausfallgeld-Fonds-Service GmbH und deren Geschäftsstellen sowie an die Gerichte und an das Bundesministerium für Wirtschaft und Arbeit zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben bilden.
 (5) Der Bundesminister für Inneres hat der IAF-Service GmbH und deren Geschäftsstellen die Meldedaten, die für diese zur Wahrnehmung der ihnen gesetzlich, insbesondere nach diesem Bundesgesetz und nach dem IAFG übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung aus dem Zentralen Melderegister (ZMR) gemäß § 16a Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Weise zur Verfügung zu stellen, dass diese den Gesamtdatensatz bestimmter Personen im Datenfernverkehr ermitteln können.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40067803","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
+
+Zusammenarbeit mit ausländischen Einrichtungen
+§ 14a. (1) Ist der insolvente Arbeitgeber auch in einem anderen EWR-Staat tätig, so hat die IAF-Service GmbH der zuständigen ausländischen öffentlichen Verwaltung oder Garantieeinrichtung (im Folgenden ausländische Einrichtung) den allenfalls vorhandenen inländischen Gerichtsbeschluss im Sinne des § 1 Abs. 1 und die im Zusammenhang mit Anträgen auf Insolvenz-Ausfallgeld ergangenen Entscheidungen mitzuteilen, soweit diese zur Aufgabenerfüllung der ausländischen Einrichtung unbedingt erforderlich sind. Nach Maßgabe der technischen Möglichkeiten können entsprechende Daten gemäß § 5 Abs. 5 auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden. Näheres kann durch eine Vereinbarung zwischen der IAF-Service GmbH und der jeweiligen ausländischen Einrichtung bestimmt werden. In der Vereinbarung kann auch geregelt werden, dass die jeweilige ausländische Einrichtung die IAF-Service GmbH und den Insolvenz-Ausfallgeld-Fonds insbesondere zur Wahrnehmung der sich nach § 11 ergebenden Rechte vertritt oder auch die IAF-Service GmbH eine solche ausländische Einrichtung im Inland vertritt. Eine derartige Vereinbarung bedarf der Zustimmung des Bundesministers für Wirtschaft und Arbeit.
+(2) Abs. 1 gilt auch dann, wenn die IAF-Service GmbH bei Anträgen auf Insolvenz-Ausfallgeld, die sich auf § 1 Abs. 1 letzter Satz stützen, die erforderlichen Informationen von der ausländischen Einrichtung benötigt.
+(3) Abs. 1 und 2 gelten auch für Vereinbarungen zwischen der IAF-Service GmbH und ausländischen Einrichtungen in Staaten außerhalb des EWR, wenn diese Staaten das Übereinkommen betreffend den Schutz der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers, BGBl. III Nr. 49/1997, ratifiziert haben. In einer solchen Vereinbarung ist auch festzulegen, dass die Übermittlung und Überlassung von Daten gemäß § 5 Abs. 5 nur erfolgen kann, wenn die im § 13 Abs. 2 des Datenschutzgesetzes 2000 genannten Voraussetzungen vorliegen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098266","since":"1978-01-01"} -->
