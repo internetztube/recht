@@ -147,7 +147,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (10) Die praktische Fahrprüfung ist abzubrechen, wenn dem Kandidaten nicht zugemutet werden kann, die Fahrt wegen eines unvorhergesehenen Ereignisses, wie etwa unverschuldeter Unfall, Witterungseinflüsse oder Fahrzeugdefekt, fortzusetzen. In diesem Fall kann der Kandidat bei der folgenden praktischen Prüfung verlangen, nur das Fahren im Verkehr zu wiederholen, falls die Überprüfungen am Fahrzeug und die Fahrübungen gemäß § 11 Abs. 4 Z 1 und 2 FSG abgelegt wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40050724","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40050725","since":"2005-10-01","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal aufweist.
@@ -209,7 +209,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 - b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
 - c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens 2 m breit und 2 m hoch ist.
 (3) Praktische Prüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit Anhänger abzunehmen, dessen Gesamtmasse mindestens 1000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist; die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein.
-(4) (Anm.: Tritt mit 1. 10. 2005 in Kraft)
+(4) Bei Fahrprüfungen für die Klasse A gemäß Abs. 2 Z 1 muss eine Funkverbindung verwendet werden, mit der der Fahrprüfer während der Prüfungsfahrt dem Kandidaten die jeweils zu fahrende Strecke mitteilt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40010448","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
