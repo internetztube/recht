@@ -37,10 +37,19 @@ language_status: "official"
 - 5. der Position 2207 der Kombinierten Nomenklatur, die durch alkoholische Gärung hergestellt werden und als Treibstoffe, als Zusatz oder Verlängerungsmittel von Treibstoffen dienen.
 (2) Kraftstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten Waren, die als Treibstoff oder als Zusatz oder Verlängerungsmittel von Treibstoffen dienen mit Ausnahme von Waren, die dem Erdgasabgabegesetz, BGBl. Nr. 201/1996, oder dem Kohleabgabegesetz, BGBl. I Nr. 71/2003, unterliegen.
 (3) Heizstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten sonstigen Kohlenwasserstoffe, die zum Verheizen dienen, mit Ausnahme von Torf und Waren, die dem Erdgasabgabegesetz oder dem Kohleabgabegesetz unterliegen.
-(4) Biogene Stoffe im Sinne dieses Bundesgesetzes sind:
-- 1. pflanzliche Fette und Öle, auch chemisch modifiziert, des Kapitels 15 der Kombinierten Nomenklatur;
-- 2. aus den unter Z 1 bezeichneten Waren hergestellte Methylester des Kapitels 38 der Kombinierten Nomenklatur;
-- 3. durch alkoholische Gärung hergestellter Ethylalkohol der Position 2207 der Kombinierten Nomenklatur.
+(4) Biogene Stoffe im Sinne dieses Bundesgesetzes sind
+- 1. “Bioethanol”, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter unvergällter Ethanol der Position 2207 10 00 der Kombinierten Nomenklatur mit einem Alkoholanteil von mindestens 99 Volumsprozent;
+- 2. “Fettsäuremethylester” (FAME, Biodiesel), das ist ein aus Biomasse (pflanzlichen oder tierischen Ölen oder Fetten) hergestellter Methylester;
+- 3. “Biogas”, das ist ein aus Biomasse und/oder aus biologisch abbaubaren Teilen von Abfällen mittels Pyrolyse oder Gärung hergestelltes und mit dem Ziel, Erdgasqualität zu erreichen, gereinigtes Gas;
+- 4. “Biomethanol”, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Methanol;
+- 5. “Biodimethylether”, das ist ein aus Biomasse hergestellter Dimethylether;
+- 6. “Bio-ETBE (Ethyl-Tertiär-Butylether)”, das ist ein auf der Grundlage von Bioethanol hergestellter ETBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 47%;
+- 7. “Bio-MTBE (Methyl-Tertiär-Butylether)”, das ist ein auf der Grundlage von Biomethanol hergestellter MTBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 36%;
+- 8. “Synthetische Biokraftstoffe”, das sind aus Biomasse gewonnene synthetische Kohlenwasserstoffe oder synthetische Kohlenwasserstoffgemische;
+- 9. “Biowasserstoff”, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Wasserstoff;
+- 10. “Reines Pflanzenöl”, das ist ein aus Biomasse (Ölsaaten) durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes, chemisch unverändertes Öl in roher oder raffinierter Form.
+(4a) “Biomasse” sind biologisch abbaubare Teile von entsprechend den Anhängen III und IV der Verordnung Nr. 1782/2003 mit gemeinsamen Regeln für Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik und mit bestimmten Stützungsregelungen für Inhaber landwirtschaftlicher Betriebe und zur Änderung der Verordnungen (EWG) Nr. 2019/93, (EG) Nr. 1452/2001, (EG) Nr. 1453/2001, (EG) Nr. 1454/2001, (EG) Nr. 1868/94, (EG) Nr. 1251/1999, (EG) Nr. 1254/1999, (EG) Nr. 1673/2000, (EWG) Nr. 2358/71 und (EG) Nr. 2529/2001, ABl. Nr. L 270 vom 21.10.2003 S. 1, produzierten Erzeugnissen, Abfällen oder Rückständen der Land- und Forstwirtschaft (einschließlich pflanzlicher und tierischer Stoffe) und damit verbundener Industriezweige sowie den biologisch abbaubaren Teil von Abfällen aus Industrie und Haushalten.
+(4b) Zur Förderung der Verwendung von biogenen Stoffen als Beitrag zur Strategie zur Reduktion von Treibhausgasemissionen und zur Steigerung der Energieselbstversorgung wird der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, durch Verordnung den Kreis der biogenen Stoffe auf Gemische von biogenen Stoffen der im Abs. 4 bezeichneten Art mit anderen Mineralölen zu erweitern sowie weiters durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Verfahren zur Begünstigung von biogenen Stoffen und Gemischen von biogenen Stoffen mit anderen Mineralölen näher zu regeln.
 (5) Flüssiggase im Sinne dieses Bundesgesetzes sind Waren der Unterpositionen 2711 12 bis 2711 19 00 und verflüssigte gasförmige Kohlenwasserstoffe der Unterposition 2901 10 der Kombinierten Nomenklatur.
 (6) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87, ABl. Nr. L 256 vom 7.9.1987 S. 1, in der Fassung des Anhangs der Verordnung (EG) Nr. 2031/2001, ABl. Nr. L 279 vom 23.10.2001 S. 1, und die zu ihrer Durchführung erlassenen Rechtsvorschriften.
 (7) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne dass dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, oder im Falle einer Entscheidung über Aktualisierungen von Positionen der Kombinierten Nomenklatur nach Artikel 2 Abs. 5 der Richtlinie 2003/96/EG zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (ABl. Nr. L 283 vom 31.10.2003 S. 51), so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
@@ -59,7 +68,8 @@ sowie Gemische dieser Waren mit anderen Mineralölen;
 (10) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für Mineralöl
 - 1. der im Abs. 8 Z 1 bezeichneten Art,
 - 2. der im Abs. 8 Z 2 bezeichneten Art, ausgenommen die im § 3 Abs. 1 Z 1 bis 4 und Z 7 genannten Mineralöle, und
-- 3. der im Abs. 8 Z 4 bis 6 bezeichneten Art ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
+- 3. der im Abs. 8 Z 4 bis 6 bezeichneten Art
+ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40062108","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -102,7 +112,8 @@ sowie Gemische dieser Waren mit anderen Mineralölen;
     - bb) ansonsten 325 Euro;
 - 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
-(2) Die Mineralölsteuer für Kraftstoffe beträgt 432 € für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 317 €.
+(1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, Biowasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 47% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 36% des beigemischten Bio-MTBE.
+(2) Die Mineralölsteuer für Kraftstoffe beträgt 445 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 325 Euro.
 (3) Die Mineralölsteuer für Heizstoffe beträgt 98 € für 1 000 l.
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
@@ -165,7 +176,7 @@ Verordnung
 **Beimischung von biogenen Stoffen**
 § 6. (1) Für biogene Stoffe, die im Steuergebiet in einem Steuerlager Mineralöl beigemischt wurden, ist auf Antrag des Betriebsinhabers von der Mineralölsteuer, die auf die beigemischten Mengen entfällt, je Liter ein Betrag von
 - 1. 0,243 €, wenn das Gemisch dem Steuersatz gemäß § 3 Abs. 1 Z 1 oder 2 unterliegt, und
-- 2. 0,302 €, wenn das Gemisch dem Steuersatz gemäß § 3 Abs. 1 Z 4 unterliegt,
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 180/2004)
 zu erstatten oder zu vergüten.
 (2) Kein Anspruch auf Erstattung oder Vergütung der Mineralölsteuer entsteht für jene Mengen an biogenen Stoffen,
 - 1. die Mineralöl beigemischt werden, dem im Steuergebiet außerhalb des Steuerlagers biogene Stoffe beigemischt wurden, oder
@@ -189,7 +200,7 @@ zu erstatten oder zu vergüten.
 **Agrardiesel**
 § 7a. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, ist auf Antrag ein gemäß Abs. 3 errechneter Betrag zu vergüten. Als land- und forstwirtschaftliche Zwecke gelten die Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung sowie land- und forstwirtschaftliche Nebengewerbe, soweit sie im Zusammenhang mit Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung stehen.
 (2) Vergütungsberechtigt ist der Betriebsinhaber eines land- und forstwirtschaftlichen Betriebes.
-(3) Der zu vergütende Betrag beträgt 0,204 € je Liter. Die Vergütung errechnet sich nach
+(3) Der zu vergütende Betrag beträgt 0,199 € je Liter. Die Vergütung errechnet sich nach
 - 1. dem tatsächlichen Verbrauch bis zu einer durch Verordnung gemäß Abs. 7 festzulegenden Obergrenze oder
 - 2. einem Pauschalverbrauchsatz, der sich aus der Art und dem Ausmaß der bewirtschafteten Fläche ergibt, in einem vereinfachten Verfahren gemäß Abs. 7.
 (4) Übersteigen insgesamt die gemäß Abs. 1 beantragten Vergütungssummen in einem Kalenderjahr den Betrag von 50 Millionen Euro, wird den Antragstellern der zu vergütende Betrag aliquot bis zu einem Gesamtbetrag der Vergütung von 50 Millionen Euro gekürzt.
@@ -420,7 +431,7 @@ wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren od
 - 2. das Beimischen von Schmierstoffen zu Mineralölen zur Herstellung von Zweitaktergemischen;
 - 3. das Beimischen von Kleinstmengen anderer Stoffe zum Verbessern oder zum Kennzeichnen von Mineralölen;
 - 4. ein Vorgang, bei dem gasförmige Kohlenwasserstoffe in einem nach § 4 Abs. 1 Z 11 befreiten Verfahren gewonnen werden;
-- 5. ein Vorgang, bei dem außerhalb eines Steuerlagers im Steuergebiet versteuertes Mineralöl der im § 3 Abs. 1 Z 1, Z 2, Z 4 und Z 7 lit. b bezeichneten Art mit im Steuergebiet versteuertem Mineralöl derselben Art vermischt wird und bei dem infolge des Schwefelgehaltes der vermischten Mineralöle für diese die Mineralölsteuer nicht zu demselben Steuersatz entrichtet wurde.
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 180/2004)
 - 6. die Herstellung von biogenen Stoffen in Anlagen, die der Selbstversorgung landwirtschaftlicher Betriebe dienen und soweit das Mineralöl ausschließlich in landwirtschaftlichen Betrieben im Steuergebiet verwendet wird. Auf derartige Betriebe finden die Bestimmungen der §§ 19 und 20 Anwendung.
 
 ## § 27
