@@ -302,15 +302,13 @@ tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2005, der unter B
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40031434","since":"2002-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40048630","since":"2005-10-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
 (2) Dem Kind eines verstorbenen Beamten, das das 18., aber noch nicht das 27. Lebensjahr vollendet hat, gebührt auf Antrag ein monatlicher Waisenversorgungsgenuss, solange es sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht.
-(3) Besucht ein Kind eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung, gilt das Erfordernis des Abs. 2 nur dann als erfüllt, wenn es ein ordentliches Studium ernsthaft und zielstrebig betreibt. Das Studium wird ernsthaft und zielstrebig betrieben, wenn das Kind im ersten Studienabschnitt nach jedem Studienjahr nachweist:
-- 1. die Ablegung einer Teilprüfung der ersten Diplomprüfung oder des ersten Rigorosums oder
-- 2. die Ablegung von Prüfungen aus Pflicht- oder Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden.
-(4) Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Die Erbringung des Studiennachweises ist Voraussetzung für den Anspruch ab dem zweiten und in den folgenden Studienjahren des ersten Studienabschnittes. Der Nachweis ist erstmals zu Beginn des Studienjahres 1993/94 und unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 genannten Einrichtungen zu erbringen.
+(3) Besucht das Kind eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung, gilt das Erfordernis des Abs. 2 nur dann als erfüllt, wenn es ein ordentliches Studium ernsthaft und zielstrebig betreibt. Das Studium wird ernsthaft und zielstrebig betrieben, wenn das Kind die vorgesehene Studienzeit pro Studienabschnitt um nicht mehr als ein Semester überschreitet. Wird ein Studienabschnitt in der vorgesehenen Studienzeit absolviert, kann einem weiteren Studienabschnitt ein Semester zugerechnet werden.
+(4) Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Anspruch ab dem zweiten Studienjahr besteht nur dann, wenn für das vorhergehende Studienjahr die Ablegung einer Teilprüfung einer Diplomprüfung oder eines Rigorosums oder von Prüfungen aus Pflicht- und Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden nachgewiesen wird. Der Nachweis ist unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 angeführten Einrichtungen zu erbringen.
 (5) Der Nachweiszeitraum nach den Abs. 3 und 4 wird verlängert durch
 - 1. eine vollständige Studienbehinderung infolge eines unvorhergesehenen oder unabwendbaren Ereignisses (zB Krankheit) oder
 - 2. ein nachgewiesenes Auslandsstudium.
