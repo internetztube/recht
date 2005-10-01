@@ -546,7 +546,7 @@ Tarifpost
 § 26. Für die Bewertung der gebührenpflichtigen Gegenstände gelten, insoweit nicht in den Tarifbestimmungen abweichende Bestimmungen getroffen sind, die Vorschriften des Bewertungsgesetzes 1955, BGBl. Nr. 148, mit der Maßgabe, daß bedingte Leistungen und Lasten als unbedingte, betagte Leistungen und Lasten als sofort fällige zu behandeln sind und daß bei wiederkehrenden Leistungen die Anwendung der Bestimmungen des § 15 Abs. 1 über den Abzug der Zwischenzinsen unter Berücksichtigung von Zinseszinsen und des § 16 Abs. 3 des vorerwähnten Gesetzes ausgeschlossen ist. (BGBl. Nr. 7/1951, Art. I Z 7; BGBl. Nr. 116/1957, Z 2; BGBl. Nr. 148/1955, § 86 Abs. 2 und 3.)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12051968","since":"1993-12-31","amended_by":"BGBl. Nr. 965/1993"} -->
+<!-- {"label":"§ 28","id":"NOR40068109","since":"2005-10-01","amended_by":"BGBl. I Nr. 105/2005"} -->
 
 § 28. (1) Zur Entrichtung der Gebühren sind verpflichtet:
 - 1. Bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -555,7 +555,7 @@ Tarifpost
 - 2. bei einseitig verbindlichen Rechtsgeschäften derjenige, in dessen Interesse die Urkunde ausgestellt ist;
 - 3. bei Gedenkprotokollen jene Personen, von denen in dem Protokolle bekundet wird, daß sie das Rechtsgeschäft abgeschlossen oder von dem Abschlusse des Rechtsgeschäftes Mitteilung gemacht haben.
 (2) Zur Entrichtung der Gebühr bei Wechseln sind der Aussteller, der Akzeptant und jeder Inhaber eines Wechsels zur ungeteilten Hand verpflichtet.
-(3) Zur Entrichtung der Gebühr bei Wetten anläßlich sportlicher Veranstaltungen und bei Glücksspielen (§ 1 Abs. 1 GSpG) sind die Vertragsteile sowie die Veranstalter, die Glücksspiele organisieren, zur ungeteilten Hand verpflichtet. Die Gewinste vermindern sich um die Gewinstgebühr. Bei Wetten und Glücksspielen hat der Veranstalter die Gebühr unmittelbar zu entrichten (§ 31 Abs. 3).
+(3) Zur Entrichtung der Gebühr bei Wetten anlässlich sportlicher Veranstaltungen sind die Vertragsteile und der Vermittler der Wetten und bei Glücksspielen (§ 1 Abs. 1 GSpG) die Vertragsteile sowie die Veranstalter, die Glücksspiele organisieren, zur ungeteilten Hand verpflichtet. Bei Wetten und Glücksspielen hat der Veranstalter und der Vermittler die Gebühr unmittelbar zu entrichten (§ 31 Abs. 3). Als Vermittlung im Sinne dieser Bestimmung gilt jedenfalls die Annahme und die Weiterleitung von Wetteinsätzen sowie die Mitwirkung am Zustandekommen der Wette auf andere Art und Weise.
 (4) Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, sowie die übrigen zur unmittelbaren Gebührenentrichtung verpflichteten Personen haben besondere Aufzeichnungen zu führen, aus denen die für die Berechnung der Gebühr erforderlichen Grundlagen zu entnehmen sind.
 (5) Bei Geschäften, die von zwei Teilen geschlossen werden, von denen der eine Teil von der Gebührenentrichtung befreit ist, dem anderen Teil aber diese Befreiung nicht zukommt, sind die Gebühren von dem nicht befreiten Teile zur Gänze zu entrichten.
 (6) Trifft die Verpflichtung zur Gebührenentrichtung zwei oder mehrere Personen, so sind sie zur ungeteilten Hand verpflichtet.
@@ -589,7 +589,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40062066","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40068110","since":"2005-10-01","amended_by":"BGBl. I Nr. 105/2005"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -709,38 +709,11 @@ wenn gegen die Leibrente bewegliche Sachen
 überlassen werden, vom Werte der Leibrente,
 mindestens aber vom Werte der Sachen ................... 2 v.H.;
 5. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-6. Wetten anlässlich sportlicher Veranstaltungen,
-I. wenn die Wette ausschließlich auf den Ausgang eines einzelnen
-Pferderennens oder darauf, dass Pferde im Laufe des Jahres
-eine gewisse Anzahl von Rennen gewinnen, oder auf den Ausgang
-mehrerer Pferderennen unter der Vereinbarung, dass das
-vorhandene Geld ganz oder teilweise für nachfolgende Rennen
-zur Verwendung kommt, abgeschlossen wird,
-a) bei Totalisateurwetten, vom Wert des bedungenen
-Entgelts ...................................... 2 vH,
-b) bei anderen als Totalisateurwetten
-aa) wenn das Pferderennen im Inland
-stattfindet,
-vom Wert des bedungenen Entgelts .......... 3 vH,
-bb) wenn das Pferderennen im Ausland
-stattfindet,
-vom Wert des bedungenen Entgelts .......... 5,7 vH
-II. wenn die Wette auf den Ausgang einer oder mehrerer
-sportlicher Veranstaltungen, außer im Rahmen des
-Totos oder den in Punkt I genannten Fällen,
-abgeschlossen wird,
-a) vom Wert des bedungenen Entgelts .............. 1,5 vH,
-b) von dem bei einer Wette erzielten Gewinst nach
-folgendem Tarif: Verhältnis der ermittelten
-Quote (Gewinst zuzüglich des Wetteinsatzes) zum
-Wetteinsatz
-bis zum 3fachen ............................... frei,
-mehr als das 3fache bis zum 6fachen ........... 1 vH,
-mehr als das 6fache bis zum 11fachen .......... 3 vH,
-mehr als das 11fache bis zum 15fachen ......... 5 vH,
-mehr als das 15fache bis zum 21fachen ......... 10 vH,
-mehr als das 21fache bis zum 25fachen ......... 20 vH,
-mehr als das 25fache .......................... 25 vH.
+6. Im Inland abgeschlossene Wetten anlässlich sportlicher
+Veranstaltungen, außer im Rahmen des Totos
+vom Wert des bedungenen Entgelts .............. 2 vH.
+Eine Wette gilt auch dann als im Inland abgeschlossen, wenn
+sie vom Inland in das Ausland vermittelt (§ 28 Abs. 3) wird.
 7. Glücksspiele (§ 1 Abs. 1 GSpG), die von einem
 Veranstalter angeboten oder organisiert werden,
 und sonstige Veranstaltungen, die sich an die
@@ -767,7 +740,7 @@ Von der Gebührenpflicht nach Z 7 sind ausgenommen:
 - - Ausspielungen, die gemäß § 4 Abs. 3 und Abs. 5 GSpG nicht dem Glücksspielmonopol des Bundes unterliegen.
   - 8. Ausspielungen, deren Durchführung nach den Bestimmungen des § 14 GSpG durch Erteilung einer Konzession übertragen wurden, 16 vH vom Einsatz, jedoch bei Ausspielungen gemäß § 12a GSpG in Verbindung mit § 14 GSpG von den Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne).
 (2) Die Gebühren nach Abs. 1 Z 6 bis 8 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
-(3) Die Gewinstgebühren nach Abs. 1 Z 6 II lit. b sind in der Weise zu berechnen, daß von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gebühr nicht weniger erübrigt wird als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der dieser Quote entsprechenden Gebühr.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 105/2005)
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
 (5) Die Gebühr nach Abs. 1 Z 7 lit. a und die Gebühr von 12 vH nach Abs. 1 Z 7 lit. c ermäßigen sich auf 5 vH, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird. Die widmungsgemäße Verwendung des Reinerträgnisses ist dem nach dem Veranstaltungsort für die Erhebung der Gebühren zuständigen Finanzamt über dessen Aufforderung nachzuweisen.
 (6) Gebührenfrei sind
