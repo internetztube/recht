@@ -37,10 +37,10 @@ Dieses Gesetz regelt
 (4) „Betriebsübergang“ im Sinne dieses Gesetzes ist der Übergang eines Betriebs, eines Unternehmens oder eines Betriebs- oder Unternehmensteils von einer Veräußerin oder einem Veräußerer auf eine Erwerberin oder einen Erwerber im Sinne des Art. 1 der Richtlinie 2001/23/EG des Rates vom 12. März 2001 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Unternehmens- oder Betriebsteilen, Abl. Nr. L 082 vom 22. März 2001, S. 16 (§ 10 dieses Gesetzes).
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40003916","since":"2004-03-01"} -->
+<!-- {"label":"§ 3","id":"LBG40005735","since":"2005-10-01","amended_by":"LGBl. Nr. 75/2005"} -->
 
-§ 3
-Voraussetzungen der Zuweisung, Vorgangsweise
+**§ 3**
+**Voraussetzungen der Zuweisung, Vorgangsweise**
 (1) Landesbedienstete können unter Wahrung ihrer Rechte und Pflichten einem Rechtsträger dauernd oder vorübergehend zugewiesen werden, wenn
   - 1. a) Tätigkeiten, die bisher in einer beim Land eingerichteten Organisationseinheit besorgt worden sind, von einem Rechtsträger besorgt werden sollen oder
   - b) ein Rechtsträger auf Grund der besonderen Qualifikation einer oder eines Landesbediensteten die Zuweisung beantragt,
@@ -48,7 +48,10 @@ Voraussetzungen der Zuweisung, Vorgangsweise
 - 3. keine wichtigen dienstlichen Gründe gegen die Zuweisung sprechen.
 (2) Abweichend von Abs. 1 Z 2 ist eine Zustimmung der oder des Landesbediensteten nicht erforderlich, wenn durch eine Maßnahme nach Abs. 1 Z 1 lit. a die mit dem Arbeitsplatz der oder des jeweiligen Landesbediensteten verbundenen Aufgaben ganz oder überwiegend wegfallen.
 (3) Die Zuweisung einer Landesbeamtin oder eines Landesbeamten ist mit Bescheid zu verfügen.
-(4) Die betroffenen Landesbediensteten sind von der beabsichtigten Zuweisung spätestens vier Wochen vorher unter Bekanntgabe des Grundes der Maßnahme, des Rechtsträgers, des neuen Dienstortes, der neuen Dienststelle, der dienst- und besoldungsrechtlichen Auswirkungen der Maßnahme und des Optionsrechts (§ 8) schriftlich zu verständigen.
+(4) Die betroffenen Landesbediensteten sind von der beabsichtigten Zuweisung unter Bekanntgabe des Grundes der Maßnahme, des Rechtsträgers, des neuen Dienstortes, der neuen Dienststelle, der dienst- und besoldungsrechtlichen Auswirkungen der Maßnahme und des Optionsrechts (§ 8) schriftlich zu verständigen. Einer Verständigung bedarf es nicht, wenn die oder der Landesbedienstete der Zuweisung schriftlich zustimmt. Die Zuweisung darf frühestens verfügt werden
+- 1. im Falle der schriftlichen Zustimmung der oder des Landesbediensteten mit dem auf das Einlangen der Zustimmung folgenden Tag,
+- 2. ansonsten nach Ablauf von vier Wochen nach der Zustellung der schriftlichen Verständigung.
+Die Zuweisung wird mit dem in der Zuweisungsverfügung bestimmten Tag, frühestens jedoch drei Monate vor der Zustellung der Zuweisungsverfügung wirksam.
 (5) Die Gewährung eines Sonderurlaubes für die Ausübung von Tätigkeiten nach Abs. 1 Z 1 ist nicht zulässig.
 
 ## § 4
@@ -64,40 +67,24 @@ Voraussetzungen der Zuweisung, Vorgangsweise
 (3) § 3 Abs. 4 ist anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40003918","since":"2004-03-01"} -->
+<!-- {"label":"§ 5","id":"LBG40005736","since":"2005-10-01","amended_by":"LGBl. Nr. 75/2005"} -->
 
-§ 5
-Ansprüche der zugewiesenen Landesbediensteten
+**§ 5**
+**Ansprüche der zugewiesenen Landesbediensteten**
 (1) Die zugewiesenen Landesbediensteten verbleiben für die Dauer der Zuweisung im Dienststand. Durch die Zuweisung tritt keine Änderung in der dienst- und besoldungsrechtlichen Stellung dieser Landesbediensteten ein.
 (2) Die Zeit der Dienstleistung beim Rechtsträger ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nach Maßgabe der dienst- und besoldungsrechtlichen Vorschriften voll zu berücksichtigen.
-(3) Zugewiesene Landesbedienstete haben gegenüber dem Land Anspruch auf Fortzahlung ihrer Bezüge. Vorrückung und Beförderung richten sich nach den besoldungsrechtlichen Vorschriften.
+(3) Zugewiesene Landesbedienstete haben gegenüber dem Land Anspruch auf Fortzahlung ihrer Bezüge. Dienst- und besoldungsrechtliche Maßnahmen, wie Vorrückung, Beförderung, Nebengebühren und Reisegebühren, richten sich nach den für die Landesbediensteten geltenden dienst- und besoldungsrechtlichen Vorschriften.
 (4) Sollte der Rechtsträger den zugewiesenen Landesbediensteten für die Dauer der Zuweisung über die besoldungsrechtlichen Ansprüche hinaus finanzielle Zuwendungen gewähren, so begründen diese keinen Anspruch gegenüber dem Land.
 (5) Dienstort der zugewiesenen Landesbediensteten im Sinne der dienst- und besoldungsrechtlichen Vorschriften ist die Gemeinde, in der die Arbeitsstätte des Rechtsträgers liegt, in der diese Landesbediensteten verwendet werden. Diese Arbeitsstätte gilt als Dienststelle der zugewiesenen Landesbediensteten im Sinne der dienst- und besoldungsrechtlichen Vorschriften.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40003919","since":"2004-03-01"} -->
+<!-- {"label":"§ 6","id":"LBG40005737","since":"2005-10-01","amended_by":"LGBl. Nr. 75/2005"} -->
 
-§ 6
-Diensthoheit und Dienstaufsicht
+**§ 6**
+**Diensthoheit und Dienstaufsicht**
 (1) Die Diensthoheit gegenüber den dem Rechtsträger zugewiesenen Landesbediensteten wird von der Landesregierung ausgeübt.
-(2) Das für Personalangelegenheiten zuständige Mitglied des Vorstandes oder der Geschäftsführung des Rechtsträgers ist Dienstbehörde erster Instanz für alle dem Rechtsträger nach § 3 Abs. 1 Z 1 lit. a zugewiesenen Landesbeamtinnen oder Landesbeamten. Der Instanzenzug gegen Bescheide der Dienstbehörde erster Instanz geht an die Landesregierung. Diese übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus. Die Zuständigkeit der Dienstbehörde erster Instanz umfasst alle Personalangelegenheiten, die nach den Dienstrechtsgesetzen der Landesregierung als Dienstbehörde obliegen, mit Ausnahme folgender Angelegenheiten:
-- 1. die Erlassung von Verordnungen auf Grund der Dienstrechtsgesetze,
-- 2. die generelle Richtlinienkompetenz für dienst- und besoldungsrechtliche Maßnahmen,
-- 3. allgemeine Auslegungs- und Anwendungsfragen der dienst- und besoldungsrechtlichen Vorschriften zur Sicherung eines einheitlichen Rechtsvollzuges,
-- 4. Ernennungen,
-- 5. die Durchführung der Ruhestandsversetzungen der zugewiesenen Landesbeamtinnen und Landesbeamten,
-- 6. der Widerruf der Zuweisung (§ 4).
-(3) Das für Personalangelegenheiten zuständige Mitglied des Vorstandes oder der Geschäftsführung des Rechtsträgers ist mit der Vertretung des Landes als Dienstgeber gegenüber den nach § 3 Abs. 1 Z 1 lit. a zugewiesenen Landesvertragsbediensteten betraut. Ausgenommen sind folgende Angelegenheiten:
-- 1. die Erlassung von Verordnungen auf Grund der Dienstrechtsgesetze,
-- 2. die generelle Richtlinienkompetenz für dienst- und besoldungsrechtliche Maßnahmen,
-- 3. allgemeine Auslegungs- und Anwendungsfragen der dienst- und besoldungsrechtlichen Vorschriften zur Sicherung eines einheitlichen Rechtsvollzuges,
-- 4. die Übernahme in ein öffentlich-rechtliches Dienstverhältnis zum Land,
-- 5. Überstellungen,
-- 6. die Beendigung des Dienstverhältnisses der oder des zugewiesenen Landesvertragsbediensteten,
-- 7. der Widerruf der Zuweisung (§ 4).
-(4) Die Landesregierung ist gegenüber den nach § 3 Abs. 1 Z 1 lit. b zugewiesenen Landesbeamtinnen und Landesbeamten Dienstbehörde und gegenüber den nach § 3 Abs. 1 Z 1 lit. b zugewiesenen Landesvertragsbediensteten mit der Vertretung des Landes als Dienstgeber betraut.
-(5) Das für Personalangelegenheiten zuständige Mitglied des Vorstandes oder der Geschäftsführung des Rechtsträgers ist fachlich und innerdienstlich Vorgesetzte oder Vorgesetzter der oder des zugewiesenen Landesbediensteten.
-(6) Die mit den Aufgaben der Dienstbehörde oder des Dienstgebers betrauten Organe des Rechtsträgers sind in diesen Angelegenheiten an die Weisungen der Landesregierung gebunden. Die Landesregierung kann die Bestellung zum Mitglied des Vorstandes oder zum Geschäftsführer widerrufen, wenn das Mitglied des Vorstandes oder der Geschäftsführer eine Weisung im Sinne des ersten Satzes nicht befolgt.
+(2) Die Landesregierung ist gegenüber den nach § 3 Abs. 1 Z 1 lit. b zugewiesenen Landesbeamtinnen und Landesbeamten Dienstbehörde und gegenüber den zugewiesenen Landesvertragsbediensteten mit der Vertretung des Landes als Dienstgeber betraut.
+(3) Das für Personalangelegenheiten zuständige Mitglied des Vorstandes oder der Geschäftsführung des Rechtsträgers ist fachlich und innerdienstlich Vorgesetzte oder Vorgesetzter der oder des zugewiesenen Landesbediensteten. Er ist in diesen Angelegenheiten an die Weisungen der Landesregierung gebunden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40003920","since":"2004-03-01"} -->
