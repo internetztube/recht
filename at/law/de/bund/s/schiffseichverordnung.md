@@ -48,42 +48,43 @@ language_status: "official"
 (2) Bei Fahrzeugen, die nicht zur Güterbeförderung bestimmt sind, wird die Wasserverdrängung in der Schwimmebene der größten Eintauchung und in der Leerebene oder nur in einer dieser Ebenen festgestellt; die Tragfähigkeit kann auf Antrag ermittelt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12151617","since":"1990-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40069586","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-ABSCHNITT 2
-Eichverfahren
-Antrag
-§ 5. (1) Die Neu- bzw. Nacheichung eines Fahrzeuges sowie die Verlängerung eines Eichscheines erfolgt über Antrag des Verfügungsberechtigten durch die Behörde; der Antrag ist nach dem Muster der Anlage 1 (Anm.: Anlage nicht darstellbar) zu stellen.
+**ABSCHNITT 2**
+**Eichverfahren**
+**Antrag**
+§ 5. (1) Die Neu- bzw. Nacheichung eines Fahrzeuges sowie die Verlängerung eines Eichscheines erfolgt über Antrag des Verfügungsberechtigten durch eine anerkannte Klassifikationsgesellschaft oder einen Ingenieurkonsulenten für Maschinenbau (Schiffstechnik).
 (2) Die Neueichung eines Fahrzeuges ist vom Verfügungsberechtigten spätestens zu dem Zeitpunkt zu beantragen, in dem er um Zulassung des Fahrzeuges ansucht.
 (3) Der Antrag auf Verlängerung eines Eichscheines ist spätestens drei Monate vor Ablauf seiner Geltungsdauer zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12151618","since":"1990-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40069587","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-Voraussetzungen
+**Voraussetzungen**
 § 6. (1) Voraussetzungen für eine Eichung sind, daß
-- 1. ein Antrag nach dem Muster der Anlage 1 (Anm.: Anlage nicht darstellbar) gestellt wird;
+- 1. ein Antrag gestellt wird;
 - 2. das Fahrzeug unbeladen und ohne losen Ballast bereitgestellt wird und die Verbrauchsstoffe und Vorräte auf ein vertretbares Mindestmaß (§ 17) begrenzt sind;
 - 3. das Fahrzeug vollständig ausgerüstet und eingerichtet ist;
 - 4. das Fahrzeug in ruhigem und strömungsfreiem Wasser liegt und mit einem geeigneten Fahrzeug oder Schwimmkörper umfahren werden kann.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12151619","since":"1990-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40069588","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-Eichschein
-§ 7. (1) Die Behörde stellt für jedes von ihr geeichte Fahrzeug einen Eichschein aus, und zwar
-- 1. für Fahrzeuge, die zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 2 (Anm.: Anlage nicht darstellbar);
-- 2. für Fahrzeuge, die nicht zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 3 (Anm.: Anlage nicht darstellbar).
-(2) Über jede Eichung ist ein Nachweis nach dem Muster der Anlage 4 (Anm.: Anlage nicht darstellbar) auszustellen.
-(3) Die Geltungsdauer eines Eichscheines darf auf höchstens zehn Jahre festgesetzt werden.
-(4) Ungeachtet der auf dem Eichschein angegebenen Geltungsdauer wird dieser ungültig, wenn das Fahrzeug solche Änderungen (Reparaturen, Umbauten, bleibende Formänderungen) erfährt, daß die Angaben des Eichscheines über die Wasserverdrängung für gegebene Eintauchungen oder über die größte Tragfähigkeit nicht mehr zutreffen. Bestehen Zweifel an der Richtigkeit der vorstehenden Angaben, so sind diese von Amts wegen zu überprüfen.
-(5) Der Verfügungsberechtigte ist verpflichtet, einen ungültig gewordenen Eichschein der Behörde binnen zwei Wochen zurückzustellen.
+**Eichschein**
+§ 7. (1) Die anerkannten Klassifikationsgesellschaften und die Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) stellen für jedes von ihnen geeichte Fahrzeug einen Eichschein aus, und zwar
+- 1. für Fahrzeuge, die zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 1;
+- 2. für Fahrzeuge, die nicht zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 2.
+(2) Die anerkannten Klassifikationsgesellschaften und die Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) haben die von ihnen durchgeführten Eichungen in geeigneter Weise zu dokumentieren. Diese Unterlagen sind mindestens 15 Jahre aufzubewahren.
+(3) Ein Eichschein gemäß Abs. 1 ist in dokumentenechter, wasserbeständiger Schrift auf wasserbeständigem Papier auszustellen. Die einzelnen Blätter des Eichscheins sind dauerhaft miteinander zu verbinden. Diese Verbindung ist mit einem Siegel zu versehen.
+(4) Die Geltungsdauer eines Eichscheines darf auf höchstens zehn Jahre festgesetzt werden.
+(5) Ungeachtet der auf dem Eichschein angegebenen Geltungsdauer wird dieser ungültig, wenn das Fahrzeug solche Änderungen (Reparaturen, Umbauten, bleibende Formänderungen) erfährt, dass die Angaben des Eichscheines über die Wasserverdrängung für gegebene Eintauchungen oder über die größte Tragfähigkeit nicht mehr zutreffen.
+(6) Der Verfügungsberechtigte ist verpflichtet, einen ungültig gewordenen Eichschein der Behörde binnen zwei Wochen zurückzustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12151620","since":"1990-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40069589","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-Verlängerung des Eichscheines
-§ 8. (1) Die Geltungsdauer eines Eichscheines ist zu verlängern, wenn nach einer Überprüfung an Bord und nach einer von der Behörde für notwendig gehaltenen Einsichtnahme in die der Ausstellung des Eichscheines zugrundeliegende Eichakte festgestellt wird, daß die Angaben des Eichscheines gültig bleiben.
+**Verlängerung des Eichscheines**
+§ 8. (1) Die Geltungsdauer eines Eichscheines ist zu verlängern, wenn nach einer Überprüfung an Bord und gegebenenfalls nach einer Einsichtnahme in die der Ausstellung des Eichscheines zugrundeliegende Dokumentation gemäß § 7 Abs. 2 festgestellt wird, dass die Angaben des Eichscheines gültig bleiben.
 (2) Zur Überprüfung, ob die Angaben des Eichscheines gültig bleiben, werden
 - 1. Länge, Breite und Leereintauchtiefe an der Stelle jeder Eichmarke kontrolliert und
 - 2. in Fällen, in denen das Fahrzeug bleibende Formänderungen aufweist, die betreffenden Breiten kontrolliert und mit den Berechnungsunterlagen der letzten Eichung verglichen, um festzustellen, ob diese Formänderungen vor oder nach der Eichung eingetreten sind. Die Angaben des Eichscheines sind nicht mehr als gültig anzusehen, wenn die auf Grund von Veränderungen der Leertauchung oder bleibender Veränderungen der Abmessungen des Fahrzeugskörpers errechnete größte Wasserverdrängung oder größte Tragfähigkeit um mehr als die in § 14 angegebenen Fehlergrenzen von den bei der letzten vollständigen Eichung festgestellten Werten abweichen.
@@ -97,26 +98,26 @@ Verlängerung des Eichscheines
 § 9. Wird der Name oder die Devise eines Fahrzeuges geändert, so wird die erforderliche Berichtigung in der im Eichschein dafür vorgesehenen Rubrik eingetragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12151622","since":"1990-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40069590","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-Berichtigungen im Eichschein
-§ 10. (1) Wird durch eine Veränderung des Fahrzeuges, welche die Ungültigkeit des Eichscheines nach § 7 Abs. 4 in Verbindung mit § 8 Abs. 2 nicht zur Folge hat, eine Berichtigung im Eichschein erforderlich, so ist diese sowie eine allfällige Befristung in den dafür vorgesehenen Rubriken im Eichschein durch die Behörde einzutragen.
-(2) Die Berichtigungen sind der Behörde mitzuteilen, die den Eichschein ausgestellt hat.
+**Berichtigungen im Eichschein**
+§ 10. (1) Wird durch eine Veränderung des Fahrzeuges, welche die Ungültigkeit des Eichscheines nach § 7 Abs. 5 in Verbindung mit § 8 Abs. 2 nicht zur Folge hat, eine Berichtigung im Eichschein erforderlich, so ist diese sowie eine allfällige Befristung über Antrag des Verfügungsberechtigten in den dafür vorgesehenen Rubriken des Eichscheines durch eine anerkannte Klassifikationsgesellschaft oder einen Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) einzutragen.
+(2) Die Berichtigungen sind der Behörde sowie der Klassifikationsgesellschaft oder dem Ingenieurkonsulenten mitzuteilen, die bzw. der den Eichschein ausgestellt hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12151623","since":"1990-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40069591","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-Vorläufige Eichbescheinigung
+**Vorläufige Eichbescheinigung**
 § 11. (1) Auf Antrag kann eine auf höchstens sechs Monate befristete Bescheinigung über das vorläufige Eichergebnis ausgestellt werden, und zwar
-- 1. für Fahrzeuge, die zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 5 (Anm.: Anlage nicht darstellbar);
-- 2. für Fahrzeuge, die nicht zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 6 (Anm.: Anlage nicht darstellbar).
+- 1. für Fahrzeuge, die zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 3;
+- 2. für Fahrzeuge, die nicht zur Beförderung von Gütern bestimmt sind, entsprechend dem Muster der Anlage 4.
 (2) Eine solche Bescheinigung verliert mit der Aushändigung des Eichscheines ihre Gültigkeit.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12151624","since":"1990-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40069592","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-Eichverzeichnis
-§ 12. Die Behörde trägt jeden von ihr ausgestellten Eichschein unter fortlaufender Nummer in ein Eichverzeichnis nach dem Muster der Anlage 7 (Anm.: Anlage nicht darstellbar) ein.
+**Eichverzeichnis**
+§ 12. Die Behörde trägt jeden gemäß § 7 ausgestellten Eichschein unter der Nummer des Eichzeichens in ein Eichverzeichnis nach dem Muster der Anlage 5 ein.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12151625","since":"1990-01-01"} -->
@@ -316,36 +317,37 @@ ist der für die betreffende Schiffsgattung allgemein gebräuchliche Wert anzune
 § 32. Diese Verordnung tritt mit 1. Jänner 1990 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12151645","since":"1990-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40069593","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Eichschein für Binnenschiffe**
+**(Schiff, das zur Beförderung von Gütern bestimmt ist)**
+(Anm.: Anlage 1 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 319/2005 konnte nicht eingearbeitet werden und lautet: „Die Bezeichnung der bisherigen Anlage 2 lautet neu: „Anlage 1“. In dieser Anlage wird jeweils die Wortfolge „Der Leiter des Schiffseichamtes“ durch die Wortfolge „Für den Leiter des Schiffseichamtes“ ersetzt.“.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12151646","since":"1990-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40069594","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Eichschein für Binnenschiffe**
+**(Schiff, das nicht zur Beförderung von Gütern bestimmt ist)**
+(Anm.: Anlage 2 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 319/2005 konnte nicht eingearbeitet werden und lautet: „Die Bezeichnung der bisherigen Anlage 3 lautet neu: „Anlage 2“. In dieser Anlage wird jeweils die Wortfolge „Der Leiter des Schiffseichamtes“ durch die Wortfolge „Für den Leiter des Schiffseichamtes“ ersetzt.“.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12151647","since":"1990-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40069595","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Vorläufige Bescheinigung**
+**(Güterbeförderung)**
+(Anm.: Anlage 3 ist als PDF dokumentiert.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12151648","since":"1990-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40069596","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Vorläufige Bescheinigung**
+**(keine Güterbeförderung)**
+(Anm.: Anlage 4 ist als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12151649","since":"1990-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40069597","since":"2005-10-05","amended_by":"BGBl. II Nr. 319/2005"} -->
 
-(Anm.: Die Anlage ist nicht darstellbar.)
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12151650","since":"1990-01-01"} -->
-
-(Anm.: Die Anlage ist nicht darstellbar.)
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12151651","since":"1990-01-01"} -->
-
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Eichverzeichnis**
+(Anm.: Anlage 5 ist als PDF dokumentiert.)
