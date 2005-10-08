@@ -22,7 +22,7 @@ language_status: "official"
 (2) Zur Erreichung dieses Zieles haben Hersteller, Importeure, sonstige Anmeldepflichtige sowie Vertreiber von Stoffen, Zubereitungen oder Fertigwaren nach Maßgabe dieses Bundesgesetzes und seiner Verordnungen durch eine Selbstkontrolle zu prüfen oder prüfen zu lassen, ob die von ihnen hergestellten oder in Verkehr gesetzten Stoffe, Zubereitungen oder Fertigwaren zu schädlichen Einwirkungen im Sinne des Abs. 1 führen können, und durch welche Maßnahmen diesen Einwirkungen begegnet werden kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40055255","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40055256","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) „Stoffe“ sind chemische Elemente und ihre Verbindungen in natürlicher Form oder hergestellt durch ein Produktionsverfahren, einschließlich der zur Wahrung der Produktstabilität notwendigen Zusatzstoffe und der bei der Herstellung unvermeidbaren Verunreinigungen, mit Ausnahme von Lösungsmitteln, die von dem Stoff ohne Beeinträchtigung seiner Stabilität und ohne Änderung seiner Zusammensetzung abgetrennt werden können. Als Stoffe gelten auch Gemische von Stoffen, welche auf Grund von chemischen Reaktionen entstehen oder in der Natur auftreten. Soweit in diesem Bundesgesetz oder den dazu ergangenen Verwaltungsakten nicht anderes bestimmt ist, sind von Regelungen, die sich auf Stoffe beziehen, Stoffe als solche sowie als Bestandteile von Zubereitungen erfaßt.
@@ -438,73 +438,47 @@ eine Gefahr für das Leben oder die Gesundheit von Menschen oder die Umwelt herb
 (3) Auf gefährliche Zubereitungen ist das Gebot des Abs. 2 nur insoweit anzuwenden, als eine Richtlinie der Europäischen Union dazu verpflichtet, Werbebeschränkungen für gefährliche Zubereitungen vorzusehen. Gleiches gilt für die Werbung für gefährliche Fertigwaren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12141696","since":"1997-03-01"} -->
+<!-- {"label":"§ 29","id":"NOR40055386","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **II. Abschnitt**
 **Besondere Bestimmungen über die Umweltverträglichkeit von verbrauchsintensiven Produkten**
-**Wasch- und Reinigungsmittel**
-§ 29. (1) Wasch- und Reinigungsmittel im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die zur Reinigung bestimmt sind oder bestimmungsgemäß die Reinigung unterstützen und erfahrungsgemäß nach ihrer Verwendung in die Gewässer gelangen. Dazu zählen auch Stoffe und Zubereitungen, die vor, während oder nach dem Waschvorgang dem Waschgut zugegeben werden.
-(2) Als Wasch- und Reinigungsmittel im Sinne dieses Bundesgesetzes gelten weiters Stoffe und Zubereitungen, die zwar nicht von Abs. 1 erfaßt sind, deren Zusammensetzung aber speziell auf das Zusammenwirken von Reinigungsvorgängen abgestellt ist und die außer den Hauptbestandteilen (grenzflächenaktive Substanzen) im allgemeinen ergänzende Bestandteile enthalten (Zusatzstoffe, Stellmittel, Streckmittel, Beimengungen und andere Nebenbestandteile).
-(3) Sofern Wasch- und Reinigungsmittel ausschließlich zu Forschungs- oder Analysezwecken, für Zwecke der Marktforschung oder ausschließlich zum Zweck der Verbringung in das Ausland in Verkehr gesetzt werden, fallen sie nicht in den Anwendungsbereich des II. Abschnittes dieses Bundesgesetzes. Ebenso unterliegen Wasch- und Reinigungsmittel, die als Biozidprodukte speziellen Zulassungsvorschriften unterworfen sind, nicht dem II. Abschnitt dieses Bundesgesetzes.
+**Detergenzien (Wasch- und Reinigungsmittel)**
+§ 29. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist die in Österreich für die Vollziehung der Verordnung (EG) Nr. 648/2004 über Detergenzien, ABl. Nr. L 104 vom 8.4.2004 S. 1, zuständige Behörde.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12141697","since":"1997-03-01"} -->
+<!-- {"label":"§ 30","id":"NOR40055387","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Registrierung**
-§ 30. (1) Der Bundesminister für Umwelt, Jugend und Familie kann, sofern dies im Hinblick auf die von derartigen Produkten ausgehenden Belastungen für die Umwelt und zur Erreichung der Ziele dieses Bundesgesetzes (§ 1) notwendig ist, ein Register über Wasch- und Reinigungsmittel führen, in das insbesondere Angaben über die Zusammensetzung, Umweltverträglichkeit und die verbrauchten Mengen aufzunehmen sind.
-(2) Zur Erstellung und Fortführung dieses Registers kann der Bundesminister für Umwelt, Jugend und Familie unter Bedachtnahme auf einschlägige Verpflichtungen aus Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen mit Verordnung österreichische Hersteller von Wasch- und Reinigungsmitteln sowie Vertreiber, die Wasch- und Reinigungsmittel in den Geltungsbereich dieses Bundesgesetzes verbringen (Registrierungspflichtige), verpflichten, folgende produktbezogene Angaben an den Bundesminister für Umwelt, Jugend und Familie zu übermitteln:
-- 1. den Handelsnamen des Wasch- oder Reinigungsmittels,
-- 2. den Namen und Sitz des Herstellers,
-- 3. den Namen und Sitz des für das Inverkehrsetzen im Inland Verantwortlichen, sofern der Hersteller seinen Sitz außerhalb von Österreich hat,
-- 4. die voraussichtlichen Verwendungszwecke und die voraussichtliche jährliche Produktions- oder Vertriebsmenge im Inland,
-- 5. die einzelnen Inhaltsstoffe in einer Form, die geringfügige Abweichungen einschließt (Rahmenrezeptur),
-- 6. die Dosierungsempfehlungen und Anwendungshinweise sowie Ergiebigkeitsdaten,
-- 7. die auf der Verpackung vorgenommene Inhaltsstoffdeklaration,
-- 8. die chemikalienrechtliche Einstufung und Kennzeichnung des Produkts und
-- 9. Daten zur Umweltverträglichkeit der Inhaltsstoffe (§ 31 Abs. 1).
-(3) Sofern dies im Interesse der Einfachheit, Raschheit und Zweckmäßigkeit der Verwaltung gelegen ist, hat der Bundesminister für Umwelt, Jugend und Familie in einer Verordnung gemäß Abs. 2 nähere Vorschriften über Art, Umfang, Inhalt und Form der im Rahmen der Registrierung erforderlichen Mitteilungen sowie deren Aktualisierung, die Gliederung des Registers und die Festlegung einer Registernummer zu erlassen. Dabei kann vorgesehen werden, daß sich die Registrierungspflichtigen zur Übermittlung der nach Abs. 2 erforderlichen Daten sowie zu deren Aktualisierung ausschließlich eines Computerprogramms zu bedienen haben, das ihnen vom Bundesminister für Umwelt, Jugend und Familie unentgeltlich zur Verfügung gestellt wird.
-(4) Für Wasch- und Reinigungsmittel mit gefährlichen Eigenschaften gemäß § 3 Abs. 1 Z 6 bis 9 kann in einer Verordnung gemäß Abs. 2 vorgesehen werden, daß der Registrierungspflichtige einen Ausdruck der Registrierung (Abs. 3) sowie ein ordnungsgemäß ausgefülltes Sicherheitsdatenblatt dem Bundesminister für Gesundheit und Konsumentenschutz zu übermitteln hat.
+**In-Verkehr-Setzen und Kennzeichnung von Detergenzien und Tensiden**
+§ 30. (1) Detergenzien (Wasch- und Reinigungsmittel) und für Detergenzien bestimmte Tenside im Sinne des Artikels 2 Z 5 der Verordnung (EG) Nr. 648/2004 über Detergenzien dürfen nur in Verkehr gesetzt werden, wenn sie den Bestimmungen der Verordnung (EG) Nr. 648/2004 über Detergenzien entsprechen. Soweit Detergenzien und Tenside gemäß § 24 und gemäß Art. 11 der genannten Verordnung (EG) zu kennzeichnen sind, ist die Kennzeichnung auf den Verpackungen deutlich sicht- und lesbar und dauerhaft, und wenn die Detergenzien oder Tenside zur Abgabe im Inland bestimmt sind, in deutscher Sprache, anzubringen.
+(2) Ist ein Detergens auf Grund seiner gefährlichen Eigenschaften (§ 3 Abs. 1) nach den Vorschriften des § 24 zu kennzeichnen, so genügt es, wenn die gemäß Abs. 1 vorgeschriebenen Kennzeichnungsangaben einmal in der Kennzeichnung enthalten sind.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann unter Bedachtnahme auf die Ziele dieses Bundesgesetzes sowie auf die Bestimmungen der Verordnung (EG) Nr. 648/2004 über Detergenzien im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit nähere Bestimmungen über die Kennzeichnung von Detergenzien sowie über die Abgabe von Dosierungsempfehlungen, die Beigabe von Messbechern oder die Ausrüstung mit Dosiereinrichtungen erlassen. Bei der Erlassung dieser Vorschriften ist auf den jeweiligen Stand der Technik (§ 2 Abs. 15) Bedacht zu nehmen.
+(4) Wasserversorgungsunternehmen sind verpflichtet, ihren Wasserabnehmern und - sofern diese nicht zugleich Wasserabnehmer sind - den Wasserletztverbrauchern auf Anfrage, mindestens aber einmal jährlich, den Härtegrad des Wassers in deutschen Härtegraden bekannt zu geben. Wenn es aus technischen Gründen nicht anders möglich ist, ist bloß eine Bandbreite der zu erwartenden Wasserhärte in deutschen Härtegraden bekannt zu geben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12141698","since":"1997-03-01"} -->
+<!-- {"label":"§ 31","id":"NOR40055388","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Daten zur Umweltverträglichkeit der Inhaltsstoffe**
-§ 31. (1) Registrierungspflichtige haben nach Maßgabe einer Verordnung gemäß § 30 Abs. 2 folgende ökotoxikologische Daten über die Inhaltsstoffe von registrierungspflichtigen Wasch- und Reinigungsmitteln zu ermitteln und dem Bundesminister für Umwelt, Jugend und Familie zu übermitteln:
-- 1. die chemische Bezeichnung,
-- 2. allfällige gefährliche Eigenschaften gemäß § 3 Abs. 1,
-- 3. Angaben zur Akuttoxizität für Wasserorganismen,
-- 4. Angaben zur biologischen Abbaubarkeit,
-- 5. Sämtliche verfügbaren Angaben zur Bioakkumulierbarkeit und zur Rohstoffbasis des organischen Anteils (zB petrochemische Herkunft, rezent biogene Basis) und
-- 6. sonstige dem Registrierungspflichtigen bekannte nachteilige Wirkungen auf Gewässer.
-(2) Für Inhaltsstoffe, die in einer Konzentration von weniger als 0,5% enthalten sind, entfallen die Pflichten nach Abs. 1.
+**Anträge auf Ausnahmegenehmigungen**
+§ 31. Anträge auf Ausnahmegenehmigungen im Sinne des Art. 5 der Verordnung (EG) Nr. 648/2004 über Detergenzien sind samt den erforderlichen Unterlagen beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einzubringen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft prüft die Anträge hinsichtlich der in Art. 6 der genannten Verordnung (EG) festgelegten Bedingungen und informiert die Europäische Kommission binnen sechs Monaten nach Eingang eines vollständigen Antrages über die Ergebnisse der Prüfung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12141699","since":"1997-03-01"} -->
+<!-- {"label":"§ 32","id":"NOR40055389","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Abbaubarkeit von in Wasch- und Reinigungsmitteln enthaltenen Stoffen**
-§ 32. Soweit es zum Schutz der Umwelt vor Gefahren oder Belastungen durch in Waschmitteln enthaltene Stoffe erforderlich ist, hat der Bundesminister für Umwelt, Jugend und Familie unter Bedachtnahme auf den Stand der Technik und auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen mit Verordnung Anforderungen an die Abbaubarkeit von Inhaltsstoffen sowie die zur Bestimmung der Abbaubarkeit insbesondere hinsichtlich deren Ausmaß und Dauer erforderlichen Verfahren festzusetzen.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12141700","since":"1997-03-01"} -->
-
-**Verbote und Beschränkungen von Inhaltsstoffen**
-§ 33. (1) Zum Schutz der Umwelt vor Gefahren oder Belastungen durch Inhaltsstoffe von Wasch- und Reinigungsmitteln hat der Bundesminister für Umwelt, Jugend und Familie unter Bedachtnahme auf den Stand der Technik, insbesondere auf die Möglichkeiten, bestimmte Inhaltsstoffe von Wasch- und Reinigungsmitteln durch andere Stoffe zu ersetzen, von denen weniger Gefahren und Belastungen für die Umwelt oder die Gesundheit von Menschen ausgehen, mit Verordnung Inhaltsstoffe zu bezeichnen und für diese Inhaltsstoffe Höchstmengen in Wasch- und Reinigungsmitteln festzusetzen oder die Verwendung dieser Stoffe in Wasch- und Reinigungsmitteln in sonstiger Weise zu beschränken oder zu verbieten.
+**Beschränkungen von Inhaltsstoffen**
+§ 32. (1) Zum Schutz der Umwelt von Gefahren oder Belastungen durch Inhaltsstoffe von Detergenzien hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, wenn dies nach dem Stand der Technik (§ 2 Abs. 15) und gemäß der Verordnung (EG) Nr. 648/2004 erforderlich ist, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit für bestimmte Inhaltsstoffe von Detergenzien oder bestimmte Tenside im Sinne des Art. 2 Abs. 6 der genannten Verordnung (EG) mit Verordnung Beschränkungen vorzusehen oder Inhaltsstoffe zu bezeichnen und für diese Inhaltsstoffe Höchstmengen in Detergenzien festzusetzen.
 (2) In einer Verordnung nach Abs. 1 ist erforderlichenfalls auch das zur Bestimmung der betroffenen Inhaltsstoffe anzuwendende Verfahren festzulegen.
 
-## § 34
-<!-- {"label":"§ 34","id":"NOR12141701","since":"1997-03-01"} -->
+## § 33
+<!-- {"label":"§ 33","id":"NOR40055390","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Kennzeichnung, Dosierung und Werbung**
-§ 34. (1) Wasch- und Reinigungsmittel dürfen nur in Verkehr gesetzt werden, wenn auf der Packung deutlich lesbar, unverwischbar und in deutscher Sprache jedenfalls folgende Angaben enthalten sind:
-- 1. der Handelsname oder die sonstige Bezeichnung des Wasch- oder Reinigungsmittels;
-- 2. Name (Firma) und Anschrift einer im Europäischen Wirtschaftsraum niedergelassenen natürlichen oder juristischen Person, die für das Inverkehrsetzen des Wasch- oder Reinigungsmittels verantwortlich ist;
-- 3. die Inhaltsstoffe nach Maßgabe einer Verordnung gemäß Abs. 2;
-- 4. die Ergiebigkeit nach Maßgabe einer Verordnung gemäß Abs. 2;
-- 5. gegebenenfalls die Registernummer (§ 30).
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat unter Bedachtnahme auf die Ziele dieses Bundesgesetzes sowie auf einschlägige Regelungen der Europäischen Union durch Verordnung nähere Bestimmungen über die Kennzeichnung von Wasch- und Reinigungsmitteln sowie über die Abgabe von Dosierungsempfehlungen, die Beigabe von Meßbechern oder die Ausrüstung mit Dosierungseinrichtungen zu erlassen. Bei der Erlassung dieser Vorschriften ist weiters auf den jeweiligen Stand der Technik bei Wasch- und Reinigungsmitteln einerseits sowie bei Waschmaschinen, Spülmaschinen und sonstigen Reinigungsgeräten andererseits Bedacht zu nehmen. Die Kennzeichnung soll gemeinsam mit den Dosierungsempfehlungen und den Angaben über die Wasserhärte den Konsumenten eine umwelt- und gesundheitsbewußte Produktwahl und Produktanwendung ermöglichen.
-(3) Ist ein Wasch- oder Reinigungsmittel auf Grund seiner gefährlichen Eigenschaften (§ 3 Abs. 1) nach den Vorschriften des § 24 gekennzeichnet, so genügt es, wenn die gemäß Abs. 1 vorgeschriebenen Kennzeichnungselemente einmal in der Kennzeichnung enthalten sind.
-(4) Die Verpackung, die Beipacktexte und die Werbung dürfen keine falschen Angaben oder Aussagen über die umweltbeeinträchtigende Wirkung des Produktes aufweisen.
-(5) Wasserversorgungsunternehmen sind verpflichtet, ihren Wasserabnehmern und - sofern diese nicht zugleich Wasserabnehmer sind - den Wasserletztverbrauchern auf Anfrage, mindestens aber einmal jährlich, den durchschnittlichen Härtegrad des Wassers in deutschen Härtegraden bekanntzugeben. Wenn es aus technischen Gründen nicht anders möglich ist, ist bloß eine Bandbreite der zu erwartenden Wasserhärte in deutschen Härtegraden bekanntzugeben.
+**Datenblatt für Inhaltsstoffe**
+§ 33. Die Verantwortlichen gemäß § 27 Abs. 1 halten das Datenblatt im Sinne des Art. 9 Abs. 3 der Verordnung (EG) Nr. 648/2004 über Detergenzien für die Information der Vergiftungsinformationszentrale des Österreichischen Bundesinstitutes für Gesundheitswesen bereit und übermitteln dieser das Datenblatt auf Anfrage.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40055391","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
+
+**Laborverzeichnis**
+§ 34. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft führt ein Verzeichnis anerkannter Labors, die den Anforderungen des IV. Abschnittes dieses Bundesgesetzes oder des Punktes 1 des Anhanges I der Verordnung (EG) Nr. 648/2004 über Detergenzien entsprechen und teilt dieses Verzeichnis den anderen Mitgliedstaaten und der Europäischen Kommission mit.
+(2) In dieses Verzeichnis sind jene Labors aufzunehmen, die dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nachgewiesen haben, dass sie die in Abs. 1 festgelegten Anforderungen erfüllen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12141702","since":"1997-03-01"} -->
@@ -819,7 +793,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40055442","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
+<!-- {"label":"§ 67","id":"NOR40055443","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Beschlagnahme**
 § 67. (1) Die Überwachungsorgane können unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes Stoffe, Zubereitungen und Fertigwaren, die diesem Bundesgesetz unterliegen, einschließlich ihrer Verpackung (im folgenden „Gegenstände“ genannt) vorläufig beschlagnahmen, wenn der begründete Verdacht besteht, daß sie
@@ -866,7 +840,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (4) Wenn die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vorliegen und zu erwarten ist, daß der vom Bescheid Betroffene in Hinkunft die Vorschriften dieses Bundesgesetzes und darauf beruhender Verwaltungsakte einhalten wird, hat die Behörde auf dessen Antrag die mit Bescheid getroffene Maßnahme zu widerrufen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40055445","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
+<!-- {"label":"§ 71","id":"NOR40055446","since":"2005-10-08","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **VI. Abschnitt**
 **Strafbestimmungen**
