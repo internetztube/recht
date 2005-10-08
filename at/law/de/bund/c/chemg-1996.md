@@ -46,6 +46,11 @@ language_status: "official"
 (13) „Europäischer Wirtschaftsraum“ ist die Gesamtheit der Staaten, die der Europäischen Union angehören oder das Abkommen über den Europäischen Wirtschaftsraum unterzeichnet haben, einschließlich der Republik Österreich, sofern im Folgenden nicht ausdrücklich anderes bestimmt wird. „EWR-Vertragsstaat“ ist jeder Staat, der dem Europäischen Wirtschaftsraum angehört.
 (14) „Pestizide“ sind Pflanzenschutzmittel im Sinne des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, Biozid-Produkte im Sinne des Biozid-Produkte-Gesetzes - BiozidG, BGBl. I Nr. 105/2000, und Arzneimittel im Sinne des Arzneimittelgesetzes, BGBl. Nr. 185/1983, die zur Desinfektion oder zur Behandlung von Krankheiten, die durch Insekten oder Parasiten verursacht werden können, bestimmt sind.
 (15) „Stand der Technik“ im Sinne dieses Bundesgesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand hinsichtlich fortschrittlicher Verfahren, Einrichtungen oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist sowie hinsichtlich nachhaltig einsetzbarer Stoffe, Zubereitungen und Fertigwaren, deren Gebrauchstauglichkeit gewährleistet ist. Bei der Bestimmung des Standes der Technik sind insbesondere jene vergleichbaren Verfahren, Einrichtungen, Stoffe, Zubereitungen, Fertigwaren oder Betriebsweisen heranzuziehen, welche am wirksamsten für die Erreichung eines allgemein hohen Schutzniveaus für die Gesundheit des Menschen und für die Umwelt insgesamt sind. Bei der Bestimmung des Standes der Technik sind die Verhältnismäßigkeit zwischen dem Aufwand für die erforderlichen Maßnahmen und dem Nutzen für die zu schützenden Interessen sowie der Vorsorgegrundsatz im Allgemeinen wie auch im Einzelfall zu berücksichtigen.
+(16) „Detergens“ (Wasch- und Reinigungsmittel) im Sinne dieses Bundesgesetzes ist ein Stoff, der Seifen oder andere Tenside enthält und für Wasch- und Reinigungsprozesse bestimmt ist, oder eine Zubereitung, die Seifen oder Tenside enthält und für Wasch- und Reinigungsprozesse bestimmt ist. Detergenzien können unterschiedliche Formen haben (beispielsweise Flüssigkeit, Pulver, Paste, Riegel, Tafel, geformte Stücke Figuren) und für Haushaltszwecke oder institutionelle oder gewerbliche (industrielle) Zwecke vertrieben oder verwendet werden. Als Detergenzien (Wasch- und Reinigungsmittel) gelten weiters:
+- 1. Waschhilfsmittel zum Einweichen (Vorwaschen), Spülen oder Bleichen von Kleidungsstücken, Haushaltswäsche und anderem Waschgut,
+- 2. Wäscheweichspüler zur Veränderung des Griffs von Textilien in Prozessen, die die Textilwäsche ergänzen,
+- 3. Putzmittel, wie Haushaltsallzweckreiniger und andere Mittel zur Reinigung von Oberflächen (beispielsweise Werkstoffe, Produkte, Maschinen, Geräte, Transportmittel und entsprechende Ausrüstung, Instrumente, Apparate) und
+- 4. Wasch- und Reinigungsmittel für alle anderen Wasch- und Reinigungsprozesse.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40055257","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
@@ -801,7 +806,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 - 2. entgegen der Verordnung (EG) Nr. 2037/2000 vom 29. Juni 2000 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. EG Nr. L 244 vom 29. 9. 2000, hergestellt, in Verkehr gesetzt oder verwendet werden,
 - 3. entgegen der Verordnung (EG) Nr. 304/2003 ein- oder ausgeführt werden oder entgegen der Verordnung (EG) Nr. 850/2004 hergestellt, in Verkehr gebracht, verwendet oder behandelt werden,
 - 4. ohne die erforderliche Anmeldung (§ 5) in Verkehr gesetzt werden,
-- 5. als Wasch- oder Reinigungsmittel entgegen einer Verordnung gemäß § 32 oder § 33 in Verkehr gesetzt werden,
+- 5. als Wasch- oder Reinigungsmittel (Detergenzien) oder Tenside entgegen der Verordnung (EG) Nr. 648/2004 oder entgegen einer Verordnung gemäß § 30 oder § 32 in Verkehr gesetzt werden,
 - 6. als Gifte ohne die erforderliche Berechtigung (§ 41) abgegeben oder erworben werden oder
 - 7. als Gifte gemäß § 35 Z 1 entgegen § 45 Abs. 3 außerhalb von Betriebsstätten, durch Automaten oder im Wege der Selbstbedienung abgegeben werden.
 Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann jenes Bundeslandes, in dem die vorläufige Beschlagnahme erfolgt ist, unverzüglich anzuzeigen. Die vorläufige Beschlagnahme tritt außer Kraft, wenn der Landeshauptmann nicht binnen zwei Wochen nach Einlangen der Anzeige die Beschlagnahme mit Bescheid gemäß § 69 anordnet.
@@ -855,7 +860,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 - 8. als Verantwortlicher im Sinne des § 27 die Nachforschungs- und Einstufungspflichten (§ 21) verletzt oder den Vorschriften über die Verpackung oder Kennzeichnung von Stoffen, Zubereitungen und Fertigwaren (§§ 23, 24 und 26) zuwiderhandelt, die nach diesem Bundesgesetz und den dazu ergangenen Verwaltungsakten bestehen,
 - 9. den Vorschriften betreffend das Sicherheitsdatenblatt (§ 25) zuwiderhandelt,
 - 10. bei der Werbung oder Verpackung den §§ 28 oder 34 Abs. 4 zuwiderhandelt,
-- 11. Wasch- oder Reinigungsmittel in Verkehr setzt, die den Anforderungen einer Verordnung gemäß § 32 oder § 33 nicht entsprechen,
+- 11. Wasch- oder Reinigungsmittel (Detergenzien) oder Tenside entgegen der Verordnung (EG) Nr. 648/2004 über Detergenzien, ABl. Nr. L 104 vom 8.4.2004 S. 1 oder entgegen den Anforderungen einer Verordnung gemäß § 30 oder § 32, oder ohne Erfüllung der Verpflichtung gemäß § 33 in Verkehr setzt,
 - 12. Gifte entgegen dem § 40 Abs. 1 in Verkehr setzt,
 - 13. Gifte abgibt oder erwirbt, ohne hiezu gemäß den §§ 41 oder 42 berechtigt zu sein,
 - 14. als Inhaber eines Betriebes, der Gifte herstellt oder in Verkehr setzt, entgegen § 44 keinen Beauftragten für den Giftverkehr bestellt,
