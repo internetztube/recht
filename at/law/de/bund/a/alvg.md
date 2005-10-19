@@ -829,10 +829,10 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 § 67. Hat ein Sozialhilfeträger einen Arbeitslosen für einen Zeitraum unterstützt und wird dem Arbeitslosen das Arbeitslosengeld (die Notstandshilfe) später für diese Zeit bewilligt, so hat die regionale Geschäftsstelle dem Sozialhilfeträger die Sozialhilfeleistung zu erstatten, jedoch nicht über den Betrag des Arbeitslosengeldes (der Notstandshilfe) hinaus. Die regionale Geschäftsstelle kann dafür dem Arbeitslosen die Beträge, zu deren Erstattung sie verpflichtet ist, auf das Arbeitslosengeld (die Notstandshilfe) anrechnen. Die regionale Geschäftsstelle kann die Erstattung dem Sozialhilfeträger insoweit verweigern, als sie das Arbeitslosengeld (die Notstandshilfe) bereits ausgezahlt hat, ohne die Vorleistung des Sozialhilfeträgers gekannt zu haben.
 
 ## Art. 6 § 68
-<!-- {"label":"Art. 6 § 68","id":"NOR12098236","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"Art. 6 § 68","id":"NOR40069447","since":"2005-10-19","amended_by":"BGBl. I Nr. 111/2005"} -->
 
 **Exekutions- und Verfügungsbeschränkungen**
-§ 68. (1) Die pfändbaren Ansprüche auf Leistungen nach diesem Bundesgesetz können nur zur Deckung gesetzlicher Unterhaltsansprüche gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b der Exekutionsordnung, RGBl. Nr. 79/1896, sinngemäß anzuwenden ist, rechtswirksam übertragen und verpfändet werden.
+§ 68. (1) Die pfändbaren Ansprüche auf Leistungen nach diesem Bundesgesetz können nur zur Deckung gesetzlicher Unterhaltsansprüche gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b der Exekutionsordnung, RGBl. Nr. 79/1896, sinngemäß anzuwenden ist, rechtswirksam verpfändet werden.
 (2) Die Exekutionsordnung regelt, inwieweit Ansprüche auf Leistungen nach diesem Bundesgesetz pfändbar sind.
 
 ## Art. 6 § 69
