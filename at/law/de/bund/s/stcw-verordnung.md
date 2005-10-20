@@ -26,37 +26,37 @@ language_status: "official"
 (2) Diese Verordnung gilt weiters für die Zulassung von Einrichtungen, die Seeleute ausbilden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40009673","since":"2000-07-21"} -->
+<!-- {"label":"§ 2","id":"NOR40070188","since":"2005-10-20","amended_by":"BGBl. II Nr. 346/2005"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gelten als
-- 1. "Kapitän": Person, die die Führung eines Schiffes innehat;
-- 2. "nautischer Offizier": fachkundiger Offizier gemäß Anhang I Kapitel II STCW-Richtlinie;
-- 3. "Erster Offizier": dem Kapitän im Rang nachfolgender Offizier, der bei Verhinderung des Kapitäns die Führung des Schiffes übernimmt;
-- 4. "technischer Offizier": fachkundiger Offizier gemäß Anhang I Kapitel III STCW-Richtlinie;
-- 5. "Leiter der Maschinenanlage": ranghöchster technischer Offizier, der für den maschinellen Antrieb sowie für den Betrieb und die Wartung der maschinellen und elektrischen Anlagen des Schiffes verantwortlich ist;
-- 6. "Zweiter technischer Offizier": dem Leiter der Maschinenanlage im Rang nachfolgender Offizier, der bei Verhinderung des Leiters der Maschinenanlage für den maschinellen Antrieb sowie für den Betrieb und die Wartung der maschinellen und elektrischen Anlagen des Schiffes verantwortlich ist;
-- 7. "technischer Offiziersassistent": in der Ausbildung zum technischen Offizier befindliche Person, die zum technischen Offiziersassistenten ernannt ist;
-- 8. "Funker": Person, die ein der Vollzugsordnung für den Funkdienst entsprechendes Zeugnis besitzt, das von den zuständigen Stellen ausgestellt oder anerkannt ist;
-- 9. "Schiffsmann/Schiffsleute": Mitglieder der Schiffsbesatzung mit Ausnahme des Kapitäns und der Offiziere;
-- 10. "Öltankschiff": Schiff, das zur Beförderung von Erdöl und Erdölerzeugnissen als Massengut gebaut und eingesetzt ist;
-- 11. "Chemikalientankschiff": Schiff, das zur Beförderung solcher flüssiger Erzeugnisse als Massengut gebaut oder eingerichtet und eingesetzt ist, die in Kapitel 17 des IMO-Codes für den Bau und die Ausrüstung von Schiffen, die gefährliche Chemikalien als Massengut befördern (IBC-Code in der jeweils geltenden Fassung), aufgeführt sind;
-- 12. "Flüssiggastankschiff": Schiff, das zur Beförderung solcher verflüssigter Gase und anderer Erzeugnisse als Massengut gebaut oder eingerichtet und eingesetzt ist, die in Kapitel 19 des IMO-Codes für den Bau und die Ausrüstung von Schiffen, die Flüssiggas als Massengut befördern (IGC-Code in der jeweils geltenden Fassung), aufgeführt sind;
-- 13. "Vollzugsordnung für den Funkdienst": die einen integrierenden Bestandteil des Internationalen Fernmeldevertrages, BGBl. III Nr. 17/1998, bildende Vollzugsordnung für den Funkdienst in der jeweils geltenden Fassung;
-- 14. "Passagierschiff": Seeschiff, das mehr als zwölf Passagiere befördert;
-- 15. "Fischereifahrzeug": Fahrzeug, das für den Fang von Fischen oder anderen Lebewesen des Meeres verwendet wird;
-- 16. "STCW-Übereinkommen": Internationales Übereinkommen über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten samt Entschließungen MSC.21(59) und MSC.33(63) über Änderungen des Übereinkommens, BGBl. III Nr. 27/1997 in der jeweils geltenden Fassung, einschließlich des einen integrierenden Bestandteil dieses Übereinkommens bildenden STCW-Codes;
-- 17. "STCW-Richtlinie": Richtlinie 94/58/EG des Rates vom 22. November 1994 über Mindestanforderungen für die Ausbildung von Seeleuten (CELEX-Nr. 394 L 0058, ABl. Nr. L 319 vom 12. 12. 1994, S 28 ff) in der Fassung der Richtlinie 98/35/EG des Rates vom 25. Mai 1998 zur Änderung der Richtlinie 94/58/EG über Mindestanforderungen für die Ausbildung von Seeleuten (CELEX-Nr. 398 L 0035, ABl. Nr. L 172 vom 17. 6. 1998, S 1 ff);
-- 18. "SOLAS-Übereinkommen": Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS 1974) und Protokoll von 1978 zum Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See samt Anlage (SOLAS PROT 1978), BGBl. Nr. 435/1988 in der jeweils geltenden Fassung;
-- 19. "Funkdienst": Wachdienst bzw. technische Wartung und Instandsetzung in Übereinstimmung mit der Vollzugsordnung für den Funkdienst und dem SOLAS-Übereinkommen;
-- 20. "Ro-Ro-Fahrgastschiff": Fahrgastschiff mit Ro-Ro-Frachträumen oder Sonderräumen, wie im SOLAS-Übereinkommen definiert;
-- 21. "Funktion": Zusammenfassung von im STCW-Code aufgeführten Aufgaben, Pflichten und Verantwortlichkeiten, die für den Betrieb des Schiffes, die Sicherheit des menschlichen Lebens auf See und den Schutz der Meeresumwelt erforderlich sind;
-- 22. "Unternehmen": der Schiffseigner oder jede andere Organisation oder Person, wie beispielsweise den Manager oder Bareboat-Charterer, der die Verantwortung für den Betrieb des Schiffes vom Schiffseigner übernommen und sich durch die Übernahme einer solchen Verantwortung damit einverstanden erklärt hat, dass er sämtliche dem Unternehmen mit diesen Regeln auferlegten Pflichten und Verantwortlichkeiten übernimmt;
-- 23. "Befähigungszeugnis": Dokument mit beliebiger Bezeichnung, das von oder mit Genehmigung der zuständigen Behörde eines Mitgliedstaates der Europäischen Union ausgestellt ist und dessen Inhaber ermächtigt, die darin genannten oder nach den nationalen Vorschriften zulässigen Aufgaben wahrzunehmen;
-- 24. "entsprechendes Zeugnis": gemäß den Bestimmungen dieser Richtlinie ausgestelltes und mit einem Vermerk versehenes Befähigungszeugnis, das dessen rechtmäßigen Inhaber berechtigt, während des Einsatzes auf der betreffenden Reise auf einem Schiff des jeweiligen Typs und Raumgehalts sowie der jeweiligen Leistung und Antriebsart in der Dienststellung zu dienen und die Funktionen wahrzunehmen, die die in dem Befähigungszeugnis festgelegte Verantwortungsebene betreffen;
-- 25. "Seefahrtzeit": Dienst an Bord eines Schiffes, der für die Erteilung eines Befähigungszeugnisses oder eines sonstigen Eignungsnachweises maßgebend ist;
-- 26. "Drittland": Staat, der nicht Mitglied der Europäischen Union ist;
-- 27. "Monat": ein Kalendermonat oder 30 Tage aus Zeiträumen von weniger als einem Monat.
+- 1. “Kapitän”: Person, die die Führung eines Schiffes innehat;
+- 2. “nautischer Offizier”: fachkundiger Offizier gemäß Anhang I Kapitel II STCW-Richtlinie;
+- 3. “Erster Offizier”: dem Kapitän im Rang nachfolgender Offizier, der bei Verhinderung des Kapitäns die Führung des Schiffes übernimmt;
+- 4. “technischer Offizier”: fachkundiger Offizier gemäß Anhang I Kapitel III STCW-Richtlinie;
+- 5. “Leiter der Maschinenanlage”: ranghöchster technischer Offizier, der für den maschinellen Antrieb sowie für den Betrieb und die Wartung der maschinellen und elektrischen Anlagen des Schiffes verantwortlich ist;
+- 6. “Zweiter technischer Offizier”: dem Leiter der Maschinenanlage im Rang nachfolgender Offizier, der bei Verhinderung des Leiters der Maschinenanlage für den maschinellen Antrieb sowie für den Betrieb und die Wartung der maschinellen und elektrischen Anlagen des Schiffes verantwortlich ist;
+- 7. “technischer Offiziersassistent”: in der Ausbildung zum technischen Offizier befindliche Person, die zum technischen Offiziersassistenten ernannt ist;
+- 8. “Funker”: Person, die ein der Vollzugsordnung für den Funkdienst entsprechendes Zeugnis besitzt, das von den zuständigen Stellen ausgestellt oder anerkannt ist;
+- 9. “Schiffsmann/Schiffsleute”: Mitglieder der Schiffsbesatzung mit Ausnahme des Kapitäns und der Offiziere;
+- 10. “Öltankschiff”: Schiff, das zur Beförderung von Erdöl und Erdölerzeugnissen als Massengut gebaut und eingesetzt ist;
+- 11. “Chemikalientankschiff”: Schiff, das zur Beförderung solcher flüssiger Erzeugnisse als Massengut gebaut oder eingerichtet und eingesetzt ist, die in Kapitel 17 des IMO-Codes für den Bau und die Ausrüstung von Schiffen, die gefährliche Chemikalien als Massengut befördern (IBC-Code in der jeweils geltenden Fassung), aufgeführt sind;
+- 12. “Flüssiggastankschiff”: Schiff, das zur Beförderung solcher verflüssigter Gase und anderer Erzeugnisse als Massengut gebaut oder eingerichtet und eingesetzt ist, die in Kapitel 19 des IMO-Codes für den Bau und die Ausrüstung von Schiffen, die Flüssiggas als Massengut befördern (IGC-Code in der jeweils geltenden Fassung), aufgeführt sind;
+- 13. “Vollzugsordnung für den Funkdienst”: die einen integrierenden Bestandteil des Internationalen Fernmeldevertrages, BGBl. III Nr. 17/1998, bildende Vollzugsordnung für den Funkdienst in der jeweils geltenden Fassung;
+- 14. “Passagierschiff”: Seeschiff, das mehr als zwölf Passagiere befördert;
+- 15. “Fischereifahrzeug”: Fahrzeug, das für den Fang von Fischen oder anderen Lebewesen des Meeres verwendet wird;
+- 16. “STCW-Übereinkommen”: Internationales Übereinkommen über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten samt Entschließungen MSC.21(59) und MSC.33(63) über Änderungen des Übereinkommens, BGBl. III Nr. 27/1997 in der jeweils geltenden Fassung, einschließlich des einen integrierenden Bestandteil dieses Übereinkommens bildenden STCW-Codes;
+- 17. „STCW-Richtlinie“: Richtlinie 94/58/EG über Mindestanforderungen für die Ausbildung von Seeleuten, ABl. Nr. L 319 vom 12.12.1994, S. 28, in der Fassung der Richtlinien 98/35/EG, ABl. Nr. L 172 vom 17.6.1998, S.1, 2001/25/EG, ABl. Nr. L 136 vom 18.5.2001, S. 17, 2003/103/EG, ABl. Nr. L 326 vom 13.12.2003, S. 28, 2005/23/EG, ABl. Nr. L 62 vom 9.3.2005, S. 14, und 2005/45/EG, ABl. Nr. L 255 vom 30.9.2005, S. 160.
+- 18. “SOLAS-Übereinkommen”: Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS 1974) und Protokoll von 1978 zum Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See samt Anlage (SOLAS PROT 1978), BGBl. Nr. 435/1988 in der jeweils geltenden Fassung;
+- 19. “Funkdienst”: Wachdienst bzw. technische Wartung und Instandsetzung in Übereinstimmung mit der Vollzugsordnung für den Funkdienst und dem SOLAS-Übereinkommen;
+- 20. “Ro-Ro-Fahrgastschiff”: Fahrgastschiff mit Ro-Ro-Frachträumen oder Sonderräumen, wie im SOLAS-Übereinkommen definiert;
+- 21. “Funktion”: Zusammenfassung von im STCW-Code aufgeführten Aufgaben, Pflichten und Verantwortlichkeiten, die für den Betrieb des Schiffes, die Sicherheit des menschlichen Lebens auf See und den Schutz der Meeresumwelt erforderlich sind;
+- 22. “Unternehmen”: der Schiffseigner oder jede andere Organisation oder Person, wie beispielsweise den Manager oder Bareboat-Charterer, der die Verantwortung für den Betrieb des Schiffes vom Schiffseigner übernommen und sich durch die Übernahme einer solchen Verantwortung damit einverstanden erklärt hat, dass er sämtliche dem Unternehmen mit diesen Regeln auferlegten Pflichten und Verantwortlichkeiten übernimmt;
+- 23. „Befähigungszeugnis“: Dokument mit beliebiger Bezeichnung, das von oder mit Genehmigung der zuständigen Behörde eines Mitgliedstaates der Europäischen Union gemäß der STCW-Richtlinie ausgestellt ist und dessen Inhaber ermächtigt, die darin genannten oder nach den nationalen Vorschriften zulässigen Aufgaben wahrzunehmen;
+- 24. “entsprechendes Zeugnis”: gemäß den Bestimmungen dieser Verordnung ausgestelltes und mit einem Vermerk versehenes Befähigungszeugnis, das dessen rechtmäßigen Inhaber berechtigt, während des Einsatzes auf der betreffenden Reise auf einem Schiff des jeweiligen Typs und Raumgehalts sowie der jeweiligen Leistung und Antriebsart in der Dienststellung zu dienen und die Funktionen wahrzunehmen, die die in dem Befähigungszeugnis festgelegte Verantwortungsebene betreffen;
+- 25. “Seefahrtzeit”: Dienst an Bord eines Schiffes, der für die Erteilung eines Befähigungszeugnisses oder eines sonstigen Eignungsnachweises maßgebend ist;
+- 26. “Drittland”: Staat, der nicht Mitglied der Europäischen Union ist;
+- 27. “Monat”: ein Kalendermonat oder 30 Tage aus Zeiträumen von weniger als einem Monat.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40009674","since":"2000-07-21"} -->
@@ -68,16 +68,16 @@ Begriffsbestimmungen
 (2) Besatzungsmitglieder, von denen Befähigungszeugnisse gemäß Regel III/10.4 des SOLAS-Übereinkommens verlangt werden, müssen eine Ausbildung gemäß dieser Verordnung absolviert haben und die darin vorgeschriebenen Befähigungszeugnisse besitzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40009675","since":"2000-07-21"} -->
+<!-- {"label":"§ 4","id":"NOR40070189","since":"2005-10-20"} -->
 
-Befähigungszeugnisse und Vermerke
-§ 4. (1) Die Befähigungszeugnisse werden gemäß § 5 erteilt.
+**Befähigungszeugnisse und Vermerke**
+§ 4. (1) Die Befähigungszeugnisse werden gemäß § 5 erteilt. Hinsichtlich der Sprachanforderungen gilt Regel I/2 Abs. 1 des STCW-Übereinkommens.
 (2) Vermerke in Befähigungszeugnisse für Kapitäne, Offiziere und Funker werden gemäß dieser Bestimmung eingetragen.
 (3) In Bezug auf Funker
 - 1. können die in den einschlägigen Regeln geforderten zusätzlichen Kenntnisse in die Prüfung zur Erteilung eines Befähigungszeugnisses nach der Vollzugsordnung für den Funkdienst einbezogen werden oder
 - 2. kann ein gesondertes Befähigungszeugnis erteilt werden, aus dem hervorgeht, dass der Inhaber die in den einschlägigen Regeln geforderten zusätzlichen Kenntnisse besitzt.
-(4) In den Vordruck der Befähigungszeugnisse können Vermerke aufgenommen werden, die gemäß Abschnitt A-I/2 des STCW-Codes erteilt werden. Falls sie so eingetragen sind, muss die Form der in Abschnitt A-I/2 Abs. 1 des STCW-Codes dargelegten Form entsprechen. Erfolgt die Erteilung in einer anderen Weise, muss die Form der Vermerke derjenigen von Abschnitt A-I/2 Abs. 2 des STCW-Codes entsprechen.
-(5) Befähigungszeugnisse, die nach dem Verfahren des § 8 Abs. 2 Z 1 anerkannt werden, müssen mit einem Anerkennungsvermerk versehen werden. Die Form des Vermerkes muss Abschnitt A-I/2 Abs. 3 des STCW-Codes entsprechen.
+(4) In den Vordruck der Befähigungszeugnisse können Vermerke aufgenommen werden, die gemäß Abschnitt A-I/2 des STCW-Codes erteilt werden. Falls sie so eingetragen sind, muss die Form der in Abschnitt A-I/2 Abs. 1 des STCW-Codes dargelegten Form entsprechen. Erfolgt die Erteilung in einer anderen Weise, muss die Form der Vermerke derjenigen von Abschnitt A-I/2 Abs. 2 des STCW-Codes entsprechen. Im übrigen werden die Vermerke gemäß Art. VI Abs. 2 des STCW-Übereinkommens erteilt.
+(5) Befähigungszeugnisse, die gemäß § 8 Abs. 1 anzuerkennen sind oder die gemäß § 8 Abs. 2 anerkannt werden, müssen mit einem Anerkennungsvermerk versehen werden. Die Form des Vermerkes muss Abschnitt A-I/2 Abs. 3 des STCW Codes entsprechen.
 (6) Die in den Abs. 4 und 5 genannten Vermerke
 - 1. können als getrennte Dokumente ausgestellt werden;
 - 2. müssen jeweils mit einer einmaligen Nummer versehen werden; für Vermerke, mit denen die Erteilung eines Befähigungszeugnisses beglaubigt wird, kann jedoch die gleiche Nummer wie für das betreffende Befähigungszeugnis verwendet werden, falls es sich dabei um eine einmalige Nummer handelt;
@@ -118,14 +118,12 @@ Befähigungszeugnisse und Vermerke
 (2) Jede Ausnahmegenehmigung für einen bestimmten Posten wird nur einer Person erteilt, die das erforderliche Befähigungszeugnis zur Wahrnehmung des nächstniedrigeren Postens besitzt. Ist für den nächstniedrigeren Posten kein Befähigungszeugnis vorgeschrieben, so kann einer Person eine Ausnahmegenehmigung erteilt werden, deren Befähigung und Erfahrung den Anforderungen des zu besetzenden Postens entsprechen, jedoch mit der Maßgabe, dass sich die betreffende Person, wenn sie nicht im Besitz eines entsprechenden Zeugnisses ist, einer von der Behörde anerkannten Prüfung unterziehen muss, um nachzuweisen, dass ihr eine solche Ausnahmegenehmigung ohne Bedenken erteilt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40009679","since":"2000-07-21"} -->
+<!-- {"label":"§ 8","id":"NOR40070190","since":"2005-10-20"} -->
 
-Anerkennung von Befähigungszeugnissen
-§ 8. (1) Für die Anerkennung von Befähigungszeugnissen gemäß § 2 Z 23 gelten die Richtlinie 89/48/EWG des Rates vom 21. Dezember 1989 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (CELEX-Nr. 389L0048, ABl. Nr. L 019 vom 24. 1. 1989, S 16 ff) und die Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 98/48/EWG (CELEX-Nr. 392L0051, ABl. Nr. L 209 vom 29. 1. 1992, S 25 ff).
-(2) Seeleute, die kein Befähigungszeugnis gemäß § 2 Z 23 besitzen, können von der Behörde zum Dienst an Bord zugelassen werden, sofern das Zeugnis nach folgendem Verfahren anerkannt wurde:
-- 1. Bei der Anerkennung eines von einem Drittland ausgestellten entsprechenden Zeugnisses durch Vermerkerteilung wird gemäß den Verfahren und Kriterien des Anhanges II STCW-Richtlinie verfahren.
-- 2. Die im Einklang mit den in Z 1 genannten Kriterien anerkannten Zeugnisse werden der Europäischen Kommission mitgeteilt.
-(3) Ungeachtet der Bestimmung des § 4 Abs. 5 kann die Behörde einem Seemann gestatten, auf einem österreichischen Seeschiff während höchstens drei Monaten Aufgaben wahrzunehmen, für die er ein von einem Drittland ausgestelltes entsprechendes gültiges Zeugnis einschließlich der vorgeschriebenen Vermerke besitzt, das aber noch nicht den Anerkennungsvermerk der österreichischen Behörde trägt und somit noch nicht für den Dienst an Bord zugelassen ist; diese Ausnahmegenehmigung wird für den Posten eines Funkoffiziers oder Funkers nur nach den einschlägigen Bestimmungen der Vollzugsordnung für den Funkdienst erteilt. Belege für die Beantragung eines Vermerkes bei der zuständigen Stelle müssen jederzeit vorgelegt werden können.
+**Anerkennung von Befähigungszeugnissen**
+§ 8. (1) Befähigungszeugnisse, die von einem Mitgliedstaat der Europäischen Union nach den Vorschriften der STCW-Richtlinie erteilt wurden, werden anerkannt.
+(2) Seeleute, die ein Befähigungszeugnis eines Drittlandes besitzen, können von der Behörde zum Dienst an Bord zugelassen werden, sofern ein entsprechender Beschluss der Europäischen Kommission über die Anerkennung des Drittlandes, welches das Befähigungszeugnis ausgestellt hat, vorliegt oder das Drittland bereits in die im Amtsblatt der Europäischen Kommission, Reihe C, veröffentlichte Liste anerkannter Drittländer aufgenommen wurde. Ergeht innerhalb von drei Monaten nach Antragstellung kein Beschluss der Europäischen Kommission, kann die Behörde das Drittland einseitig anerkennen, bis der Beschluss der Europäischen Kommission vorliegt, und die Zulassung aussprechen. Die Zulassung erfolgt durch Anbringung eines Anerkennungsvermerkes (§ 4 Abs. 5) unter Berücksichtigung der Bestimmungen des Anhanges II Z 4 und 5 der STCW-Richtlinie.
+(3) Für das Verfahren zur Anerkennung der Befähigungszeugnisse eines Drittlandes gelten die Bestimmungen des Art. 18 Abs. 3 der STCW-Richtlinie, für das Verfahren zur Entziehung der Befähigungszeugnisse eines Drittlandes gelten die Bestimmungen des Art. 18a der STCW-Richtlinie.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40009680","since":"2000-07-21"} -->
@@ -205,9 +203,9 @@ Anerkennung von Befähigungszeugnissen
 (6) Der Zeitplan für den Wachdienst ist an einem leicht zugänglichen Ort anzubringen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40009686","since":"2000-07-21"} -->
+<!-- {"label":"§ 15","id":"NOR40070191","since":"2005-10-20"} -->
 
-Verständigung an Bord
+**Verständigung an Bord**
 § 15. (1) Unbeschadet der Bestimmungen der Abs. 2 und 4 sind an Bord österreichischer Seeschiffe zu jeder Zeit geeignete Vorkehrungen zu treffen, um eine wirksame mündliche Verständigung betreffend die Sicherheit zwischen allen Mitgliedern der Besatzung zu ermöglichen, womit insbesondere gewährleistet werden soll, dass Mitteilungen und Anordnungen rechtzeitig ihren Empfänger erreichen und richtig verstanden werden.
 (2) An Bord von österreichischen Passagierschiffen wird zur Sicherstellung einer effizienten Leistung der Besatzung in Sicherheitsfragen eine Arbeitssprache festgelegt und im Schiffstagebuch festgehalten. Die geeignete Arbeitssprache wird je nach Umständen vom Unternehmen oder vom Kapitän festgelegt. Von allen Seeleuten wird verlangt, dass sie diese Sprache verstehen und gegebenenfalls in dieser Sprache Befehle und Anweisungen geben und Meldung machen können. Wenn Arbeitssprache nicht die deutsche Sprache ist, müssen alle auszuhängenden Pläne und Verzeichnisse eine Übersetzung in die Arbeitssprache umfassen.
 (3) An Bord von österreichischen Passagierschiffen muss das Personal, dem laut Sicherheitsrolle die Aufgabe zukommt, den Passagieren in Notsituationen zu helfen, ohne weiteres als solches erkennbar sein und sich in einem für diesen Zweck hinreichenden Maße verständlich machen können, wobei eine geeignete und angemessene Kombination aus den nachstehenden Kriterien zu berücksichtigen ist:
@@ -217,7 +215,7 @@ Verständigung an Bord
 - 4. die Frage, inwieweit den Passagieren vollständige Sicherheitsanweisungen in deren Muttersprache oder Muttersprachen zur Verfügung gestellt wurden;
 - 5. die Sprachen, in denen während einer Notsituation oder einer Übung Durchsagen erfolgen können, um den Passagieren Rettungshinweise zu geben und es den Besatzungsmitgliedern zu erleichtern, den Passagieren zu helfen.
 (4) An Bord von Öltankschiffen, Chemikalientankschiffen oder Flüssiggastankschiffen, die unter österreichischer Flagge fahren, müssen sich der Kapitän, die Offiziere und die Schiffsleute untereinander in einer gemeinsamen Arbeitssprache bzw. in gemeinsamen Arbeitssprachen verständigen können.
-(5) Außerdem sollten entsprechende Vorkehrungen getroffen werden, um eine Verständigung zwischen dem Schiff und den Behörden an Land in einer gemeinsamen Sprache oder in der Sprache dieser Behörden sicherzustellen.
+(5) Außerdem sollten entsprechende Vorkehrungen getroffen werden, um eine Verständigung zwischen dem Schiff und den Behörden an Land in einer gemeinsamen Sprache oder in der Sprache dieser Behörden sicherzustellen. Die Verständigung erfolgt entsprechend Regel V/14 Abs. 4 des SOLAS-Übereinkommens.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40009687","since":"2000-07-21"} -->
