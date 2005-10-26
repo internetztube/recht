@@ -125,7 +125,7 @@ language_status: "official"
 (2) Reisepässe gemäß § 4a sind mit Ablauf ihrer Gültigkeitsdauer der Ausstellungsbehörde zur Entwertung vorzulegen. Wird der Reisepaß einer anderen Paßbehörde vorgelegt, so hat diese die Ausstellungsbehörde davon in Kenntnis zu setzen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12063603","since":"1993-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40070370","since":"2005-10-26","amended_by":"BGBl. I Nr. 125/2005"} -->
 
 **Gültigkeitsdauer des gewöhnlichen Reisepasses**
 § 11. (1) Gewöhnliche Reisepässe sind mit einer Gültigkeitsdauer von zehn Jahren auszustellen, es sei denn, daß
@@ -135,6 +135,7 @@ language_status: "official"
 - 4. der Reisepaß als zweiter Reisepaß (§ 10) ausgestellt wird und bei Bedachtnahme auf den Reisegrund eine kürzere Gültigkeitsdauer ausreichend ist oder
 - 5. der Reisepaß von Amts wegen ausgestellt wird und bei Bedachtnahme auf den Reisegrund eine kürzere Gültigkeitsdauer geboten ist.
 (2) Die Verlängerung der Gültigkeitsdauer gewöhnlicher Reisepässe ist unzulässig.
+(3) Unbeschadet der Bestimmungen des Abs. 2 ist bei gewöhnlichen Reisepässen, die nach dem 31. Dezember 1995 ausgestellt wurden, auf Antrag eine Verlängerung der Gültigkeitsdauer bis zu einem Jahr, längstens jedoch bis zum 31. Dezember 2006 zulässig, soweit nicht Gründe für eine Passversagung (§ 14) oder Passentziehung (§ 15) vorliegen. § 14 Tarifpost 9 Abs. 1 Z 2 des Gebührengesetzes 1957, BGBl. Nr. 267, gilt diesfalls nicht.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40017733","since":"2001-05-01","amended_by":"BGBl. I Nr. 44/2001"} -->
