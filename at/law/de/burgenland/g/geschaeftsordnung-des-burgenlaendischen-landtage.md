@@ -998,9 +998,3 @@ Personenbezogene Bezeichnungen, die in diesem Gesetz nur in der männlichen Form
 (3) (Verfassungsbestimmung) Gleichzeitig treten die Bestimmungen der §§ 28 D und 80 A des Gesetzes vom 25. April 1924, betreffend die Geschäftsordnung des Burgenländischen Landtages, LGBl. Nr. 27 i. d.g.F. außer Kraft.
 (4) Die Bestimmungen des Gesetzes LGBl. Nr. 74/2005 treten mit Beginn der XIX. Gesetzgebungsperiode in Kraft.
 (Anm.: LGBl. Nr. 24/2002, LGBl. Nr. 74/2005)
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40005718","since":"2005-10-25","amended_by":"LGBl. Nr. 74/2005"} -->
-
-**Anlage**
-Inhaltsverzeichnis wurde vor § 1 eingefügt
