@@ -410,9 +410,10 @@ language_status: "official"
 Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12037057","since":"1993-09-01"} -->
+<!-- {"label":"Art. 11","id":"NOR40070518","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Artikel XI**
 **Inkrafttreten, Vollziehungsklausel**
 (1) Dieses Bundesgesetz tritt mit 1. September 1993 in Kraft, Art. V Z 10 jedoch bereits mit 1. Juli.
+(1a) § 1 Abs. 2 Z 3 und § 15 Abs. 3 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
 (2) Mit der Vollziehung der Art. V bis VIII dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des Art. IX der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. IV der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. I § 38 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. I § 22 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. X die jeweils betroffenen Bundesminister und im übrigen der Bundesminister für Justiz betraut.
