@@ -148,14 +148,15 @@ Zwangsstrafen
 (Anm.: Änderungen des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984)
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12086718","since":"1995-10-01"} -->
+<!-- {"label":"Art. 5","id":"NOR40070303","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Artikel V
-Inkrafttreten, Übergangsbestimmungen, Verweisungen,
+**ArtikelV**
+**Inkrafttreten, Übergangsbestimmungen, Verweisungen,**
 Vollziehungsklausel
-(1) Dieses Bundesgesetz tritt mit 1. Oktober 1995 in Kraft.
-(2) Die Regelung des § 31a Abs. 2 GGG gilt auch für die mit Wirkung vom 1. Dezember 1994 festgesetzten Gebührenbeträge der Gebührenstufe über 5 Millionen Schilling, jedoch nicht für Eingaben und Amtshandlungen, bezüglich deren der Anspruch auf die Gebühr vor dem Inkrafttreten der ersten in Durchführung des § 31a Abs. 2 GGG ergehenden Verordnung begründet worden ist. Diese Durchführungsverordnung kann bereits vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden; sie darf jedoch frühestens mit 1. Oktober 1995 in Kraft treten.
-(3) § 31a GGG ist für den in Artikel IV Z 2 lit. c dieses Bundesgesetzes zahlenmäßig angeführten Betrag mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühr die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt veröffentlichten Verbraucherpreisindex 1986 ist.
+(1) Dieses Bundesgesetz tritt mit 1.Oktober 1995 in Kraft.
+(1a) §1, §4 Abs.2, §5, §7, §10 und §14 des Art.I in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl.I Nr.120/2005, treten mit 1.Jänner 2007 in Kraft.
+(2) Die Regelung des §31a Abs.2 GGG gilt auch für die mit Wirkung vom 1.Dezember 1994 festgesetzten Gebührenbeträge der Gebührenstufe über 5 Millionen Schilling, jedoch nicht für Eingaben und Amtshandlungen, bezüglich deren der Anspruch auf die Gebühr vor dem Inkrafttreten der ersten in Durchführung des §31a Abs.2 GGG ergehenden Verordnung begründet worden ist. Diese Durchführungsverordnung kann bereits vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden; sie darf jedoch frühestens mit 1.Oktober 1995 in Kraft treten.
+(3) §31a GGG ist für den in ArtikelIV Z2 lit.c dieses Bundesgesetzes zahlenmäßig angeführten Betrag mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühr die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt veröffentlichten Verbraucherpreisindex 1986 ist.
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (5) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des Artikels IV im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
