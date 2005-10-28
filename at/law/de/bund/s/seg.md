@@ -606,11 +606,12 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40065381","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 67","id":"NOR40070332","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
 (2) § 37, § 40 Abs. 2, § 41 Abs. 1 bis 3, § 42, § 45, § 46 Abs. 1 und 3, § 51 Abs. 3, 3a und 4, § 52 Abs. 1, § 63 Abs. 2 und § 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft.
+(3) § 3, § 7 Abs. 2, § 25 Abs. 2, § 64 Abs. 1 Z 4 und § 65 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
