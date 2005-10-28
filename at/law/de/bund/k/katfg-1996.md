@@ -37,7 +37,7 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR40052442","since":"2004-06-05","amended_by":"BGBl. I Nr. 55/2004"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR40069474","since":"2005-10-28","amended_by":"BGBl. I Nr. 112/2005"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
@@ -56,6 +56,7 @@ language_status: "official"
   - f) zur Deckung außergewöhnlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zum Zukauf von Raufutter und Raufutterersatzprodukten entstanden sind, in der Höhe von maximal jenen Mitteln, die im Jahre 2002 nicht gemäß lit. e in Anspruch genommen werden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen, wobei ein 50%iger Anteil der Länder vorzusehen ist.
   - g) zur Deckung jener Erfordernisse, die durch Kostentragung gemäß § 31 Abs. 3a des Wasserrechtsgesetzes 1959, BGBl. Nr. 215, in der geltenden Fassung entstehen. Die Abwicklung obliegt den Ländern.
   - h) zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zum Zukauf von Raufutter und Raufutterersatzprodukten im Zusammenhang mit außergewöhnlichen Dürreschäden an Grünland und an Feldfutterflächen im Jahre 2003 entstanden sind, in der Höhe von maximal 3 Millionen Euro. Die nicht verbrauchten Mittel gemäß lit. e und f in Höhe von 1,443 Millionen Euro sind für diese Zwecke zu verwenden.
+  - i) zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zum Zukauf von Raufutter und Raufutterersatzprodukten in Folge der Hochwasserereignisse im Sommer 2005 entstehen, bis zu 1,5 Millionen Euro. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen, wobei ein gleich hoher Beitrag der Länder vorzusehen ist.
 
 ## Art. 66 § 5
 <!-- {"label":"Art. 66 § 5","id":"NOR40045227","since":"2003-10-29","amended_by":"BGBl. I Nr. 89/2003"} -->
@@ -83,6 +84,6 @@ language_status: "official"
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
 
 ## Art. 66 § 8
-<!-- {"label":"Art. 66 § 8","id":"NOR40036053","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"Art. 66 § 8","id":"NOR40069475","since":"2005-10-28","amended_by":"BGBl. I Nr. 112/2005"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e und f ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h und i ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
