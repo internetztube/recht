@@ -66,6 +66,12 @@ Bundesgesetz über die Umwandlung von Handelsgesellschaften (UmwG)
 (4) Der Vorstand (die Geschäftsführung) der umzuwandelnden Kapitalgesellschaft und die Gesellschafter der zu errichtenden Personengesellschaft haben die Umwandlung sowie die Errichtung der Personengesellschaft zur Eintragung bei dem Gericht, in dessen Sprengel die umzuwandelnde Kapitalgesellschaft ihren Sitz hat, anzumelden; hiebei sind die Vorschriften über die Anmeldung und Eintragung von Personengesellschaften zu beachten.
 (5) Die §§ 2 bis 4 sind sinngemäß anzuwenden. Die Personengesellschaft entsteht mit der Eintragung des Umwandlungsbeschlusses im Firmenbuch.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40070275","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**In-Kraft-Treten**
+§ 6. § 1, § 2, § 4 und § 5 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 4 ist in dieser Fassung auf Umwandlungen anzuwenden, die nach dem 31. Dezember 2006 zur Eintragung in das Firmenbuch angemeldet werden.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR12038595","since":"1996-07-01"} -->
 

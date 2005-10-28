@@ -248,10 +248,11 @@ Verhältnis zu anderen Gesetzen
 (2) Insoweit dieses Bundesgesetz nicht etwas anderes bestimmt, sind die Vorschriften des HGB und des ABGB in der jeweils geltenden Fassung auf die in diesem Bundesgesetz geregelten Vertragsverhältnisse anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12036566","since":"1993-03-01"} -->
+<!-- {"label":"§ 29","id":"NOR40070337","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 Schluß- und Übergangsbestimmungen
 Beginn der Wirksamkeit und Vollzugsvorschrift
 § 29. (1) Dieses Bundesgesetz tritt mit 1. März 1993 in Kraft.
 (2) Das Bundesgesetz vom 24. Juni 1921, BGBl. Nr. 348, über die Rechtsverhältnisse der selbständigen Handelsvertreter (Handelsvertretergesetz) in der Fassung der 4. EVHGB vom 24. Dezember 1938, dRGBl. I S 1999, des Bundesgesetzes vom 13. Juli 1960, BGBl. Nr. 153, und des Bundesgesetzes vom 15. Juni 1978, BGBl. Nr. 305, tritt mit Ausnahme der für andere Geschäftsvermittler geltenden Rechtsvorschriften im Sinn des § 29 mit Ablauf des 28. Februar 1993 außer Kraft; es bleibt auf am 28. Februar 1993 bestehende Vertragsverhältnisse bis 31. Dezember 1993 weiterhin anwendbar.
+(2a) § 5, § 19 und § 28 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
