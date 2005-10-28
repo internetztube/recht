@@ -153,7 +153,7 @@ Sonstige Beiträge und Überweisungen
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40064878","since":"2005-06-10","amended_by":"BGBl. I Nr. 45/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40069459","since":"2005-10-28","amended_by":"BGBl. I Nr. 114/2005"} -->
 
 Inkrafttreten
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -185,6 +185,7 @@ Inkrafttreten
 (26) § 1 Abs. 1 Z 6, Abs. 2 Z 8, 11 und 12 und Abs. 4, § 6 und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 (27) § 5b Abs. 2 Z 1 lit. e in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2004 tritt mit 1. Jänner 2005 in Kraft und gilt für die Auflösung von Dienstverhältnissen nach dem Ablauf des 31. Dezember 2004.
 (28) § 1 Abs. 2 Z 12 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2005 treten mit 1. Jänner 2006 in Kraft.
+(29) § 1 Abs. 2 Z 2 und 12 sowie § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40017953","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
