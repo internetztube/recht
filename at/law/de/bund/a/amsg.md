@@ -917,7 +917,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40066210","since":"2005-07-06","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 78","id":"NOR40069461","since":"2005-10-28","amended_by":"BGBl. I Nr. 114/2005"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -938,6 +938,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (16) § 38c samt Überschrift sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. Jänner 2005 in Kraft.
 (17) § 35, § 48 und § 49 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 (18) Die §§ 32 Abs. 5 und 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 treten mit 1. Juli 2005 in Kraft.
+(19) § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2005 tritt mit 1. Jänner 2006 in Kraft und mit 31. Dezember 2006 außer Kraft. Beihilfen können jedoch noch im Jahr 2007 für laufende Fördervereinbarungen ausbezahlt werden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40047277","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
