@@ -13,9 +13,10 @@ language_status: "official"
 # Reisekosten und Aufwandsentschädigung der Objektivierungskommission
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40001699","since":"2002-01-01","amended_by":"LGBl. Nr. 46/2001"} -->
+<!-- {"label":"§ 1","id":"LBG40006160","since":"2005-10-28","amended_by":"LGBl. Nr. 18/2006"} -->
 
-§ 1. Den Mitgliedern der Objektivierungskommission und der Beurteilungskommission gebührt der Ersatz der Reisekosten für die Beförderung mit einem Massenbeförderungsmittel. Bei mehreren Wagenklassen wird die niedrigste Wagenklasse vergütet. Bei Benützung eines Kraftfahrzeuges gebührt eine Entschädigung in der Höhe von 0,356 Euro je Fahrkilometer und, bei Mitbeförderung eines anderen Kommissionsmitgliedes, ein Zuschlag von 0,043 Euro je Fahrkilometer.
+**§ 1**
+Den Mitgliedern der Objektivierungskommission und der Beurteilungskommission gebührt der Ersatz der Reisekosten für die Beförderung mit einem Massenbeförderungsmittel. Bei mehreren Wagenklassen wird die niedrigste Wagenklasse vergütet. Bei Benützung eines Kraftfahrzeuges gebührt eine Entschädigung in der Höhe von 0,376 Euro je Fahrkilometer und, bei Mitbeförderung eines anderen Kommissionsmitgliedes, ein Zuschlag von 0,045 Euro je Fahrkilometer.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40001700","since":"2002-01-01","amended_by":"LGBl. Nr. 46/2001"} -->
