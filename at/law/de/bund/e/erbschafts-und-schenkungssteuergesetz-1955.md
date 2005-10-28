@@ -426,7 +426,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40062694","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40069490","since":"2005-10-28","amended_by":"BGBl. I Nr. 112/2005"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
@@ -442,6 +442,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - 9. § 15 Abs. 1 Z 19 in der Fassung des BGBl. I Nr. 133/2002 tritt mit 1. Juli 2002 in Kraft.
 - 10. § 15 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem 31.Dezember 2002 entsteht.
 - 11. § 15 Abs. 1 Z 10 und Z 16, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005, sind auf Vorgänge anzuwenden, für die die Steuerschuld nach dem 22. September 2005 entsteht.
+- 12. § 15 Abs. 1 Z 20 tritt mit 1. Juli 2005 in Kraft und ist auf alle Sachverhalte anzuwenden, für die die Steuerschuld nach dem 30. Juni 2005 entsteht.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
