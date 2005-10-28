@@ -41,23 +41,16 @@ language_status: "official"
 (5) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043006","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40069493","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Anzuwendende Vorschriften**
 § 2. Für die Beförderung gefährlicher Güter gemäß § 1 Abs. 1 gelten folgende Vorschriften:
 - 1. für die Beförderung gemäß § 1 Abs. 1 Z 1
-  - a) innerhalb Österreichs sowie mit einem in einem Mitgliedstaat des Europäischen Wirtschaftsraums registrierten oder zum Verkehr zugelassenen Fahrzeug von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich:
-die Anlagen A und B des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung BGBl. III Nr. 265/2002, wobei das Wort “Vertragspartei” durch das Wort “Mitgliedstaat” ersetzt wird;
-  - b) in allen übrigen Fällen:
-das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 265/2002;
+das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 156/2004 und der hierzu kundgemachten Fehlerberichtigungen;
 - 2. für die Beförderung gemäß § 1 Abs. 1 Z 2
-  - a) innerhalb Österreichs sowie von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich:
-die Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 181/2002, wobei die Ausdrücke “Vertragspartei” und “Staaten oder Eisenbahnen” durch das Wort “Mitgliedstaat” ersetzt werden;
-  - b) in allen übrigen Fällen:
-das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), Anhang B - Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern (CIM), Anlage I - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 181/2002;
-  - c) Beförderungen von oder nach den Republiken der ehemaligen Sowjetunion, die nicht Vertragsparteien des COTIF sind, mit Eisenbahnwagen, die zum Eisenbahnverkehr in einem Staat zugelassen sind, der nicht Vertragspartei des COTIF ist, dürfen auf österreichischem Gebiet auch auf Grund der Regelungen eines Sondertarifs durchgeführt werden. Eisenbahnunternehmen, die Beförderungen gemäß diesen Regelungen durchzuführen beabsichtigen, haben um Bewilligung durch den Bundesminister für Verkehr, Innovation und Technologie anzusuchen. Diese ist zu erteilen, wenn durch geeignete Maßnahmen und Auflagen sichergestellt ist, dass ein der Regelung in lit. b gleichwertiger Sicherheitsstandard gewahrt bleibt;
-- 3. für die Beförderung gemäß § 1 Abs. 1 Z 3:
-die §§ 5, 9, 12, 13, 14, 16, 35, 40, 103, 109 und 119 des Schiffahrtsgesetzes, BGBl. I Nr. 62/1997 in der Fassung BGBl. I Nr. 32/2002, und die Verordnung des Bundesministers für Wissenschaft und Verkehr über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 295/1997 in der jeweils geltenden Fassung;
+das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), Anhang B - Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern (CIM), Anlage I - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 123/2004 sowie der Änderung BGBl. III Nr. 109/2004 und der hierzu kundgemachten Fehlerberichtigungen;
+- 3. für die Beförderung gemäß § 1 Abs. 1 Z 3
+die §§ 5, 9, 12, 13, 14, 16, 35, 40, 103, 109 und 119 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 in der Fassung BGBl. I Nr. 41/2005 und die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 13/2005 in der jeweils geltenden Fassung;
 - 4. für die Beförderung gemäß § 1 Abs. 1 Z 4:
 Kapitel VII des SOLAS-Übereinkommens gemäß § 2 Abs. 1 SSEG, BGBl. Nr. 387/1996, in der Fassung BGBl. I Nr. 32/2002 mit nachstehenden Codes:
   - a) International Maritime Dangerous Goods Code (IMDG Code),
@@ -68,10 +61,10 @@ Kapitel VII des SOLAS-Übereinkommens gemäß § 2 Abs. 1 SSEG, BGBl. Nr. 387/19
   - f) Code for Existing Ships Carrying Liquified Gases in Bulk und
 - 5. für die Beförderung gemäß § 1 Abs. 1 Z 5:
 Anhang 18 des Abkommens über die internationale Zivilluftfahrt, BGBl. Nr. 97/1949, mit nachstehenden technischen Anweisungen:
-International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 2003-2004.
+International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 2005-2006.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043007","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40069494","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Begriffsbestimmungen**
 § 3. Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
@@ -85,6 +78,12 @@ International Civil Aviation Organization - Technical Instructions for the Safe 
 - 7a. Beförderung ist die Ortsveränderung der gefährlichen Güter einschließlich der transportbedingten Aufenthalte und einschließlich des verkehrsbedingten Verweilens der gefährlichen Güter in den Fahrzeugen, Tanks und Containern vor, während und nach der Ortsveränderung.
 Die vorliegende Definition schließt auch das zeitweilige Abstellen gefährlicher Güter für den Wechsel der Beförderungsart oder des Beförderungsmittels (Umschlag) ein. Dies gilt unter der Voraussetzung, dass die Beförderungsdokumente, aus denen Versand- und Empfangsort feststellbar sind, auf Verlangen vorgelegt werden, sowie - außer für Kontrollzwecke der zuständigen Behörde - unter der Voraussetzung, dass Versandstücke und Tanks während des zeitweiligen Aufenthalts nicht geöffnet werden.
 - 7b. Empfänger ist der Empfänger gemäß Beförderungsvertrag. Bezeichnet der Empfänger gemäß den für den Beförderungsvertrag geltenden Bestimmungen einen Dritten, so gilt dieser als Empfänger. Erfolgt die Beförderung ohne Beförderungsvertrag, so ist Empfänger das Unternehmen, welches die gefährlichen Güter bei der Ankunft übernimmt.
+- 7c. Sicherung sind Maßnahmen oder Vorkehrungen, die zu treffen sind, um den Diebstahl oder den Missbrauch gefährlicher Güter, durch den Personen, Güter oder die Umwelt gefährdet werden können, zu minimieren.
+- 7d. Gefährliche Güter mit hohem Gefahrenpotential sind gefährliche Güter, bei denen die Möglichkeit eines Missbrauchs zu terroristischen Zwecken und damit die Gefahr schwerwiegender Folgen, wie Verlust zahlreicher Menschenleben und massive Zerstörungen, besteht, und die als solche in den gemäß § 2 in Betracht kommenden Vorschriften angeführt sind.
+- 7e. Terminal ist ein Schnittpunkt des Kombinierten Verkehrs,
+  - a) in welchem der Umschlag von Fahrzeugen oder Containern durchgeführt wird und
+  - b) der auch der Lagerung dient und
+  - c) der in manchen Fällen auch Einrichtungen für Reparatur- und Wartungsarbeiten besitzt.
 - 8. Fahrzeug ist:
   - a) für Beförderungen gemäß § 1 Abs. 1 Z 1: ein Fahrzeug gemäß Artikel 2 der Richtlinie 94/55/EG;
   - b) für Beförderungen gemäß § 1 Abs. 1 Z 2: ein Fahrbetriebsmittel gemäß § 36 Abs. 3 des Eisenbahngesetzes 1957, BGBl. Nr. 60/1957;
@@ -145,11 +144,12 @@ Zulässigkeit der Verwendung von Verpackungen, Containern und Tanks
 - 4. wenn an ihnen die auf Grund der gemäß § 2 in Betracht kommenden Vorschriften vorgeschriebenen Aufschriften, Gefahrzettel, Großzettel (Placards), Tafeln und sonstigen Informationen über die gefährlichen Güter und über das Fahrzeug diesen Vorschriften entsprechend angebracht sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40030694","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40069495","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **3. Abschnitt**
 **Beförderung gefährlicher Güter, Pflichten von Beteiligten,**
-**Genehmigung, Ausnahmen, Gefahrgutbeauftragter, Sofortmaßnahmen**
+**Genehmigung, Ausnahmen, Gefahrgutbeauftragter, Sofortmaßnahmen,**
+**Meldungen von Ereignissen, Sicherung**
 **Pflichten von Beteiligten**
 § 7. (1) Die an der Beförderung gefährlicher Güter Beteiligten haben die nach Art und Ausmaß der vorhersehbaren Gefahren erforderlichen Vorkehrungen zu treffen, um Schadensfälle zu verhindern und bei Eintritt eines Schadens dessen Umfang so gering wie möglich zu halten. Sie haben jedenfalls die für sie jeweils geltenden Bestimmungen der gemäß § 2 in Betracht kommenden Vorschriften einzuhalten.
 Die Beteiligten haben im Fall einer möglichen unmittelbaren Gefahr für die öffentliche Sicherheit unverzüglich die Einsatz- und Sicherheitskräfte zu verständigen und mit den für den Einsatz notwendigen Informationen zu versehen.
@@ -185,7 +185,7 @@ Nimmt der Absender die Dienste anderer Beteiligter (Verpacker, Verlader, Befüll
 - 4. hat, wenn er die gefährlichen Güter dem Beförderer unmittelbar zur Beförderung übergibt, die Vorschriften für das Anbringen der Gefahrenkennzeichnungen an Fahrzeugen und Containern zu beachten und
 - 5. hat beim Verladen von Versandstücken die Zusammenladeverbote auch unter Berücksichtigung der bereits im Fahrzeug oder Container befindlichen gefährlichen Güter sowie die Vorschriften über die Trennung von Nahrungs-, Genuss- und Futtermitteln zu beachten.
 Der Verlader kann jedoch in den Fällen der Z 1, 4 und 5 auf die ihm von anderen Beteiligten zur Verfügung gestellten Informationen und Daten vertrauen.
-(9) Der Empfänger darf die Annahme des Gutes nicht ohne zwingenden Grund verzögern und hat nach dem Entladen zu prüfen, ob die ihn betreffenden Bestimmungen der gemäß § 2 in Betracht kommenden Vorschriften eingehalten sind. Im Rahmen des Abs. 1 hat er insbesondere:
+(9) Der Empfänger darf die Annahme des Gutes nicht ohne zwingenden Grund verzögern und hat zu prüfen, ob die ihn betreffenden Bestimmungen der gemäß § 2 in Betracht kommenden Vorschriften eingehalten sind. Im Rahmen des Abs. 1 hat er insbesondere:
 - 1. die in den gemäß § 2 in Betracht kommenden Vorschriften vorgesehenen Fällen vorgeschriebene Reinigung und Entgiftung von Fahrzeugen und Containern vorzunehmen und
 - 2. dafür zu sorgen, dass bei vollständig entladenen und gereinigten, entgasten und entgifteten Fahrzeugen und Containern keine Gefahrenkennzeichnungen mehr sichtbar sind.
 Ein Fahrzeug oder Container darf erst zurückgestellt oder wieder verwendet werden, wenn die vorstehend genannten Vorschriften beachtet worden sind. Nimmt der Empfänger die Dienste anderer Beteiligter (Entlader, Reiniger, Entgiftungsstelle usw.) in Anspruch, so hat er geeignete Maßnahmen zu ergreifen, damit gewährleistet ist, dass diesen Vorschriften entsprochen wird.
@@ -236,10 +236,10 @@ Die Bewilligung ist zeitlich zu befristen, unter Bedingungen oder mit Auflagen z
 (4) Befristete Abweichungen auf Grund von Österreich geschlossener Übereinkommen gemäß Abs. 2 gelten für alle auf österreichischem Gebiet durchgeführten Beförderungen einschließlich innerstaatlicher Beförderungen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40030699","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40069496","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Sicherheitsberater (Gefahrgutbeauftragter)**
-§ 11. (1) Unternehmen, deren Tätigkeiten die Beförderung gefährlicher Güter nach den gemäß § 2 Z 1, 2 oder 3 in Betracht kommenden Vorschriften oder das mit dieser Beförderung zusammenhängende Befüllen oder Verpacken sowie Be- oder Entladen, mit Ausnahme des Entladens am endgültigen Bestimmungsort, umfassen, haben eine oder mehrere qualifizierte Personen mit deren Zustimmung als Sicherheitsberater für die Gefahrgutbeförderung (Gefahrgutbeauftragte) zu benennen. Die Unternehmen haben dem Bundesminister für Verkehr, Innovation und Technologie binnen eines Monats nach Benennung oder Änderung der Benennung die Namen ihrer Gefahrgutbeauftragten mitzuteilen.
+§ 11. (1) Unternehmen, deren Tätigkeiten die Beförderung gefährlicher Güter nach den gemäß § 2 Z 1, 2 oder 3 in Betracht kommenden Vorschriften oder das mit dieser Beförderung zusammenhängende Befüllen oder Verpacken sowie Be- oder Entladen, mit Ausnahme des Entladens am endgültigen Bestimmungsort, umfassen, haben eine oder mehrere qualifizierte Personen mit deren Zustimmung als Sicherheitsberater für die Gefahrgutbeförderung (Gefahrgutbeauftragte) zu benennen. Die Unternehmen haben dem Bundesminister für Verkehr, Innovation und Technologie binnen eines Monats nach Benennung oder Änderung der Benennung die Namen ihrer Gefahrgutbeauftragten sowie den Beginn und gegebenenfalls das Ende von deren Funktionsdauer mitzuteilen.
 (2) Der Gefahrgutbeauftragte hat unter der Verantwortung des Unternehmensleiters im wesentlichen die Aufgabe, im Rahmen der betroffenen Tätigkeiten des Unternehmens nach Mitteln und Wegen zu suchen und Maßnahmen zu veranlassen, welche die Durchführung dieser Tätigkeiten unter Einhaltung der geltenden Bestimmungen und unter optimalen Sicherheitsbedingungen erleichtern. Der Unternehmensleiter ist verpflichtet, den Gefahrgutbeauftragten bei der Wahrnehmung seiner Aufgaben zu unterstützen, ihm hiefür ausreichend Zeit während der Arbeitszeit zu gewähren und Hilfsmittel, Aus- und Weiterbildungsmöglichkeiten u. dgl. zur Verfügung zu stellen. Die näheren Einzelheiten hinsichtlich Ausbildung, Kostentragung der Ausbildung, Gewährung von Freizeit unter Fortzahlung des Lohnes und sonstiger Unterstützungsmaßnahmen für Gefahrgutbeauftragte gemäß Abs. 4 Z 2 werden durch Verordnung geregelt. Die den Tätigkeiten des Unternehmens entsprechenden Aufgaben des Gefahrgutbeauftragten sind:
 - 1. Überwachung der Einhaltung der Vorschriften für die Beförderung gefährlicher Güter;
 - 2. Beratung des Unternehmens bei den Tätigkeiten im Zusammenhang mit der Beförderung gefährlicher Güter;
@@ -256,12 +256,13 @@ Die Bewilligung ist zeitlich zu befristen, unter Bedingungen oder mit Auflagen z
 - 9. Überprüfung, ob das mit der Gefahrgutbeförderung oder dem Be- oder Entladen der gefährlichen Güter betraute Personal über ausführliche und verständliche Arbeitsanleitungen und Anweisungen verfügt;
 - 10. Einführung von Maßnahmen zur Aufklärung über die Gefahren bei der Beförderung gefährlicher Güter oder beim Be- oder Entladen der gefährlichen Güter;
 - 11. Einführung von Maßnahmen zur Überprüfung des Vorhandenseins der im Beförderungsmittel mitzuführenden Papiere und Sicherheitsausrüstungen sowie der Vorschriftsmäßigkeit dieser Papiere und Ausrüstungen;
-- 12. Einführung von Verfahren zur Überprüfung der Einhaltung der Vorschriften für das Be- und Entladen.
+- 12. Einführung von Verfahren zur Überprüfung der Einhaltung der Vorschriften für das Be- und Entladen sowie
+- 13. Vorhandensein des Sicherungsplanes gemäß § 12b Abs. 7.
 (4) Die Funktion des Gefahrgutbeauftragten kann wahrgenommen werden:
 - 1. vom Leiter des Unternehmens,
 - 2. von einer Person mit anderen Aufgaben im Unternehmen oder
 - 3. von einer dem Unternehmen nicht angehörenden Person, wenn diese tatsächlich in der Lage ist, die Aufgaben des Gefahrgutbeauftragten zu erfüllen.
-(5) Der Gefahrgutbeauftragte muß Inhaber eines für den oder die betreffenden Verkehrsträger gültigen Schulungsnachweises nach dem Muster in Anhang III der Richtlinie 96/35/EG, nachstehend „Nachweis” genannt, sein, welcher der Behörde auf Verlangen vorzulegen ist. Zur Erlangung des Nachweises muß der Bewerber eine Schulung erhalten, die durch das Bestehen einer kommissionellen Prüfung nachgewiesen wird. Mit der Schulung sollen dem Bewerber in erster Linie eine ausreichende Kenntnis über die Risiken von Gefahrgutbeförderungen, eine ausreichende Kenntnis der Rechts- und Verwaltungsvorschriften für den oder die betreffenden Verkehrsträger sowie eine ausreichende Kenntnis der in den Abs. 2 und 3 festgelegten Aufgaben vermittelt werden. Die Sachgebiete der Prüfung müssen mindestens Kenntnisse über Unfallfolgen im Zusammenhang mit der Beförderung gefährlicher Güter und Kenntnisse der wichtigsten Unfallursachen sowie Bestimmungen in den gemäß § 2 in Betracht kommenden Vorschriften umfassen, die insbesondere folgende Bereiche betreffen:
+(5) Der Gefahrgutbeauftragte muß Inhaber eines für den oder die betreffenden Verkehrsträger gültigen Schulungsnachweises nach dem Muster in Anhang III der Richtlinie 96/35/EG, nachstehend “Nachweis” genannt, sein, welcher der Behörde auf Verlangen vorzulegen ist. Zur Erlangung des Nachweises muß der Bewerber eine Schulung erhalten, die durch das Bestehen einer kommissionellen Prüfung nachgewiesen wird. Mit der Schulung sollen dem Bewerber in erster Linie eine ausreichende Kenntnis über die Risiken von Gefahrgutbeförderungen, eine ausreichende Kenntnis der Rechts- und Verwaltungsvorschriften für den oder die betreffenden Verkehrsträger sowie eine ausreichende Kenntnis der in den Abs. 2 und 3 festgelegten Aufgaben vermittelt werden. Die Sachgebiete der Prüfung müssen mindestens Kenntnisse über Unfallfolgen im Zusammenhang mit der Beförderung gefährlicher Güter und Kenntnisse der wichtigsten Unfallursachen sowie Bestimmungen in den gemäß § 2 in Betracht kommenden Vorschriften umfassen, die insbesondere folgende Bereiche betreffen:
 - 1. Klassifizierung der gefährlichen Güter (Verfahren zur Klassifizierung von Lösungen und Mischungen, Aufbau der Stoffaufzählungen, Gefahrenklassen und Klassifizierungskriterien, Eigenschaften der beförderten gefährlichen Stoffe und Gegenstände, insbesondere physikalische und chemische sowie toxikologische Eigenschaften);
 - 2. Allgemeine Verpackungsvorschriften sowie Anforderungen für Tanks und Tankcontainer (Verpackungsarten sowie Verpackungskodierung und -kennzeichnung, Anforderungen an die Verpackungen und Vorschriften für die Prüfung, Zustand der Verpackungen und regelmäßige Kontrolle);
 - 3. Aufschriften und Gefahrzettel;
@@ -286,6 +287,8 @@ Verwaltungsabgaben in nachstehender Höhe sind zu entrichten:
 1. für den Anerkennungsbescheid ..................... 581 Euro und
 2. für einen Bescheid über die Änderung der
 Anerkennung ...................................... 145 Euro.
+(7a) Bei Schulungsveranstaltern im Bereich des Bundesheers und der Heeresverwaltung, bei denen ausschließlich Angehörige des Aktiv- und Milizstandes entsprechend den Bestimmungen der gemäß § 2 Z 1, 2 und 3 in Betracht kommenden Vorschriften über die Schulung der Gefahrgutbeauftragten geschult werden, bedarf es keiner Anerkennung gemäß Abs. 7. Von diesen Schulungsveranstaltern ausgestellte Bescheinigungen behalten ihre Gültigkeit bis zum Ablaufdatum auch dann, wenn deren Inhaber im Zeitraum zwischen Ausstellungs- und Ablaufdatum der Bescheinigung aus dem Aktiv- und Milizstand der genannten Institutionen ausscheiden. Eine Verlängerung der Gültigkeit kann diesfalls jedoch nur durch gemäß Abs. 7 Berechtigte erfolgen.
+(7b) Bei Schulungsveranstaltungen des Bundesministeriums für Inneres, bei denen Organe des öffentlichen Sicherheitsdienstes entsprechend den Bestimmungen der gemäß § 2 Z 1, 2 und 3 in Betracht kommenden Vorschriften über die Schulung der Gefahrgutbeauftragten geschult werden, bedarf es keiner Anerkennung gemäß Abs. 7. Von diesem Schulungsveranstalter ausgestellte Bescheinigungen behalten ihre Gültigkeit bis zum Ablaufdatum auch dann, wenn deren Inhaber im Zeitraum zwischen Ausstellungs- und Ablaufdatum der Bescheinigung aus dem Aktivstand ausscheiden. Eine Verlängerung der Gültigkeit kann diesfalls jedoch nur durch gemäß Abs. 7 Berechtigte erfolgen.
 (8) Der Gefahrgutbeauftragte hat dafür zu sorgen, daß nach einem Unfall, Zwischenfall oder schweren Verstoß, der sich während einer von dem jeweiligen Unternehmen durchgeführten Beförderung oder während des von dem Unternehmen vorgenommenen Be- oder Entladens ereignet hat, und bei dem Personen, Sachen oder die Umwelt zu Schaden gekommen sind oder eine konkrete Gefährdung bestanden hat, nach Einholung aller sachdienlichen Auskünfte ein Bericht für die Unternehmensleitung erstellt wird. Dieser Bericht enthebt nicht von Informationspflichten, die wegen anderer Rechtsvorschriften bestehen.
 (9) Die in den vorstehenden Abs. 1 bis 8 enthaltenen Verpflichtungen gelten nicht für Unternehmen, deren Tätigkeiten gemäß Abs. 1 sich auf die Beförderung gefährlicher Güter in begrenzten Mengen erstrecken, die unterhalb der in Artikel 3 lit. b der Richtlinie 96/35/EG angeführten Grenzwerte liegen.
 
@@ -297,8 +300,47 @@ Anerkennung ...................................... 145 Euro.
 - 1. sich nach Untersuchung eines Unfalls oder Zwischenfalls herausgestellt hat, daß in den gemäß § 2 Z 1 und 2 in Betracht kommenden Vorschriften bestimmte Verbesserungen zur Verringerung der mit der Beförderung verbundenen Risiken möglich und notwendig sind, und
 - 2. die Maßnahmen gemäß Z 1 der Europäischen Kommission mitgeteilt und von dieser genehmigt worden sind.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40069497","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+
+**Meldungen von Ereignissen**
+§ 12a. Meldungen von Ereignissen mit gefährlichen Gütern an die zuständige Behörde auf Grund der gemäß § 2 in Betracht kommenden Vorschriften sind an das Bundesministerium für Verkehr, Innovation und Technologie zu richten.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40069498","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+
+**Sicherung**
+§ 12b. (1) Alle an der Beförderung gefährlicher Güter beteiligten Personen müssen entsprechend ihren Verantwortlichkeiten die in den nachstehenden Absätzen angeführten Vorschriften für die Sicherung beachten.
+(2) Gefährliche Güter dürfen nur Beförderern zur Beförderung übergeben werden, deren Identität in geeigneter Weise festgestellt wurde.
+(3) Bereiche innerhalb von Terminals für das zeitweilige Abstellen, Plätzen für das zeitweilige Abstellen, Fahrzeugdepots, Liegeplätzen und Verschiebebahnhöfen, die für das zeitweilige Abstellen während der Beförderung gefährlicher Güter verwendet werden, müssen ordnungsgemäß gesichert, gut beleuchtet und, soweit möglich und angemessen, für die Öffentlichkeit unzugänglich sein. Um diese Bestimmungen zu erfüllen, haben Betreiber einer vorstehend angeführten Infrastruktur
+- 1. dafür zu sorgen, dass Informationen hinsichtlich des zeitweiligen Abstellens der gefährlichen Güter soweit möglich auf Personen begrenzt werden, die diese Informationen benötigen;
+- 2. dafür zu sorgen, dass die sich aus den Möglichkeiten des unbemerkten Zugangs zu den für das zeitweilige Abstellen während der Beförderung gefährlicher Güter verwendeten Bereichen und aus den Modalitäten des zeitweiligen Abstellens, wie Häufigkeit der Abstellvorgänge, Arten der Fahrzeuge sowie Arten und Mengen der betroffenen gefährlichen Güter ergebenden Gefährdungen bewertet und in einer Gefährdungsdokumentation, gegebenenfalls im Rahmen des Sicherungsplans (Abs. 7), festgehalten werden, die auf dem aktuellen Stand zu halten ist, und
+- 3. sich zu vergewissern, dass die der Bewertung laut Gefährdungsdokumentation entsprechenden Maßnahmen durchgeführt werden.
+(4) Jedes Mitglied der Besatzung eines Fahrzeugs oder Zuges, mit dem gefährliche Güter befördert werden, muss während der Beförderung einen Lichtbildausweis mit sich führen.
+(5) Kontrollen gemäß den §§ 15 bis 20 sowie Sicherheitsüberprüfungen an Be- und Entladeorten auf Grund der gemäß § 2 Z 1 in Betracht kommenden Vorschriften müssen sich auch auf angemessene Maßnahmen für die Sicherung erstrecken.
+(6) Die in den gemäß § 2 in Betracht kommenden Vorschriften vorgesehenen Unterweisungen von Personen, die an der Beförderung gefährlicher Güter beteiligt sind, müssen auch Bestandteile beinhalten, die der Sensibilisierung gegenüber der Sicherung dienen. Sie müssen sich auf die Art der Risiken für die Sicherung, deren Erkennung und die Verfahren zur Verringerung dieser Risiken sowie die bei Beeinträchtigung der Sicherung zu ergreifenden Maßnahmen beziehen sowie Kenntnisse über eventuelle Sicherungspläne entsprechend dem Arbeits- und Verantwortungsbereich des Einzelnen und dessen Rolle bei der Umsetzung dieser Pläne vermitteln. Auffrischungsunterweisungen im Bereich der Sicherung sind in regelmäßigen Abständen durchzuführen, unabhängig davon, ob geänderten Vorschriften Rechnung zu tragen ist.
+(7) Die an der Beförderung von gefährlichen Gütern mit hohem Gefahrenpotential beteiligten Beförderer, Absender, Empfänger, Verlader, Verpacker, Befüller, Betreiber eines Tankcontainers, eines ortsbeweglichen Tanks oder eines Kesselwagens sowie Betreiber der Schieneninfrastruktur müssen Sicherungspläne einführen und tatsächlich anwenden. Jeder Sicherungsplan muss mindestens die nachstehenden Elemente beinhalten:
+- 1. spezifische Zuweisung der Verantwortlichkeiten im Bereich der Sicherung an Personen, welche über die erforderlichen Kompetenzen und Qualifikationen verfügen und mit den entsprechenden Befugnissen ausgestattet sind;
+- 2. Verzeichnis der betroffenen gefährlichen Güter oder der Art der betroffenen gefährlichen Güter;
+- 3. Bewertung der üblichen Vorgänge und der sich daraus ergebenden Risiken für die Sicherung, einschließlich der transportbedingten Aufenthalte, des verkehrsbedingten Verweilens der Güter in den Fahrzeugen, Tanks oder Containern vor, während und nach der Ortsveränderung und des zeitweiligen Abstellens gefährlicher Güter für den Wechsel der Beförderungsart oder des Beförderungsmittels (Umschlag), soweit angemessen;
+- 4. klare Darstellung der Maßnahmen, die für die Verringerung der Risiken für die Sicherung entsprechend den Verantwortlichkeiten und Pflichten des Beteiligten zu ergreifen sind, einschließlich:
+  - a) Unterweisung;
+  - b) Sicherungspolitik (zB Maßnahmen bei erhöhter Bedrohung, Überprüfung bei Einstellung von Personal oder Versetzung von Personal auf bestimmte Stellen, usw.);
+  - c) Betriebsverfahren (zB Wahl und Nutzung von Strecken, sofern diese bekannt sind, Zugang zu gefährlichen Gütern während des zeitweiligen Abstellens, Nähe zu gefährdeten Infrastruktureinrichtungen, usw.);
+  - d) für die Verringerung der Risiken für die Sicherung zu verwendende Ausrüstungen und Ressourcen;
+- 5. wirksame und aktualisierte Verfahren, wie Bedrohungen, Verletzungen der Sicherung oder damit zusammenhängende Zwischenfälle zu melden sind und wie man sich dabei zu verhalten hat;
+- 6. Verfahren zur Bewertung und Erprobung der Sicherungspläne und Verfahren zur wiederkehrenden Überprüfung und Aktualisierung der Pläne;
+- 7. Maßnahmen zur Gewährleistung der physischen Sicherung der im Sicherungsplan enthaltenen Beförderungsinformation und
+- 8. Maßnahmen zur Gewährleistung, dass die Verbreitung der im Sicherungsplan enthaltenen Information betreffend den Beförderungsvorgang auf diejenigen Personen begrenzt ist, die diese Informationen benötigen. Diese Maßnahmen dürfen die Bereitstellung von Informationen auf Grund der gemäß § 2 in Betracht kommenden Vorschriften nicht ausschließen.
+(8) Es sind Schutzvorrichtungen oder -ausrüstungen zu verwenden oder Schutzverfahren anzuwenden, um zu verhindern, dass Züge oder Fahrzeuge, die gefährliche Güter mit hohem Gefahrenpotential befördern, oder deren Ladungen gestohlen werden. Maßnahmen sind zu treffen, um sicherzustellen, dass solche Vorrichtungen, Ausrüstungen oder Verfahren jederzeit funktionsfähig und wirksam sind. Die Anwendung dieser Schutzmaßnahmen darf die Reaktion auf Notfälle nicht gefährden.
+(9) Die Vorschriften der Abs. 1 bis 8 sowie die Bestimmung in § 11 Abs. 3 Z 13 gelten nicht, wenn
+- 1. bei der Beförderung gemäß § 1 Z 1 die in einer Beförderungseinheit in Versandstücken, in loser Schüttung und in Tanks insgesamt beförderten Mengen und
+- 2. bei der Beförderung gemäß § 1 Z 2 die in einem Fahrzeug oder Container in Versandstücken, in loser Schüttung und in Tanks insgesamt beförderten Mengen und
+- 3. bei der Beförderung gemäß § 1 Z 3, 4 oder 5 die in einem Fahrzeug in Versandstücken beförderten Mengen
+nicht größer sind als die Mengen, die in den gemäß § 2 in Betracht kommenden Vorschriften als von den Bestimmungen für die Sicherung freigestellt angeführt sind.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40043008","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40069499","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **4. Abschnitt**
 Besondere Bestimmungen über die Beförderung gefährlicher Güter auf
@@ -316,6 +358,8 @@ der Straße
 - 6. sich zu vergewissern, dass die für die Fahrzeuge vorgeschriebenen Großzettel (Placards) und Kennzeichnungen angebracht sind;
 - 7. sich zu vergewissern, dass die in den schriftlichen Weisungen für den Lenker vorgeschriebene Ausstattung im Fahrzeug mitgeführt wird, und
 - 8. sich zu vergewissern, dass das zuständige bei der Beförderung tätige Personal entsprechend den gemäß § 2 Z 1 in Betracht kommenden Vorschriften über seine Pflichten und über die Besonderheiten der Beförderung und über das Verhalten bei Unfällen oder Zwischenfällen ausreichend in Kenntnis gesetzt und unterwiesen worden ist.
+- 9. dafür zu sorgen, dass das Fahrzeug nur dann zur Beförderung gefährlicher Güter verwendet wird, wenn die Voraussetzungen gemäß § 6 erfüllt sind und
+- 10. das Lenken einer Beförderungseinheit, mit der gefährliche Güter befördert werden, nur Personen zu überlassen, die im Sinne des § 14 besonders ausgebildet sind.
 Dies ist gegebenenfalls anhand der Beförderungsdokumente und der Begleitpapiere durch eine Sichtprüfung des Fahrzeugs oder des Containers und gegebenenfalls der Ladung durchzuführen. Der Beförderer kann jedoch in den Fällen der Z 1, 2, 5 und 6 auf die ihm von anderen Beteiligten zur Verfügung gestellten Informationen und Daten vertrauen.
 (2) Der Lenker darf eine Beförderungseinheit, mit der gefährliche Güter befördert werden, nur in Betrieb nehmen oder lenken, wenn
 - 1. er über seine Pflichten und die Besonderheiten der Beförderung unterwiesen ist,
@@ -327,44 +371,55 @@ Der Lenker kann jedoch im Fall der Z 3 auf die ihm von anderen Beteiligten zur V
 - 1. des Blutes mehr als 0,1 g/l (0,1 Promille) oder
 - 2. der Atemluft mehr als 0,05 mg/l,
 so ist es ihm verboten, die Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb zu nehmen oder zu lenken.
-(5) Der Zulassungsbesitzer
-- 1. hat dafür zu sorgen, daß ein auf ihn zugelassenes Fahrzeug nur dann zur Beförderung gefährlicher Güter verwendet wird, wenn die Voraussetzungen gemäß § 6 erfüllt sind und
-- 2. darf das Lenken einer Beförderungseinheit, mit der gefährliche Güter befördert werden, nur Personen überlassen, die im Sinne des § 14 besonders ausgebildet sind.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 118/2005)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40030704","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40069500","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Besondere Ausbildung der Lenker**
 § 14. (1) Lenker von Beförderungseinheiten, mit denen gefährliche Güter befördert werden, müssen, soweit dies auf Grund der gemäß § 2 Z 1 in Betracht kommenden Vorschriften erforderlich ist, besonders ausgebildet sein. Art, Dauer, Umfang und Inhalt der besonderen Ausbildung sowie die über deren erfolgreiche Absolvierung ausgestellte Bescheinigung müssen den gemäß § 2 Z 1 in Betracht kommenden Vorschriften entsprechen. Die näheren Einzelheiten hinsichtlich Kostentragung, Gewährung von Freizeit unter Fortzahlung des Lohnes und sonstiger Unterstützung für die besondere Ausbildung werden durch Verordnung geregelt.
-(2) Der Veranstalter eines gemäß Abs. 3 anerkannten Lehrgangs ist berechtigt und verpflichtet, allen, die erfolgreich am Lehrgang teilgenommen haben, eine Bescheinigung gemäß Abs. 1 auszustellen.
+(2) Der Veranstalter eines gemäß Abs. 3 anerkannten Lehrgangs ist berechtigt und verpflichtet, allen, die erfolgreich am Lehrgang teilgenommen haben, eine Bescheinigung gemäß Abs. 1 auszustellen. Er hat Verzeichnisse aller von ihm nach dem 30. Juni 2005 ausgestellten oder verlängerten Bescheinigungen binnen eines Monats nach Ausstellung oder Verlängerung in elektronischer Form in einem gängigen Tabellenformat unaufgefordert dem Landeshauptmann zur Verfügung zu stellen, der die Lehrgänge gemäß Abs. 3 anerkannt hat. Dieser hat auf dem neuesten Stand befindliche Verzeichnisse über alle gültigen Schulungsbescheinigungen gemäß Abs. 1 zu führen, die auf Grund dieser Lehrgänge nach dem 30. Juni 2005 ausgestellt oder verlängert wurden. Die Verzeichnisse müssen mindestens die mit Verordnung des Bundesministers für Verkehr, Innovation und Technologie festgelegten Daten beinhalten.
 (3) Die besondere Ausbildung darf in Österreich nur im Rahmen von mittels Bescheid anerkannten Lehrgängen durchgeführt werden. Über den Antrag auf Anerkennung hat der Landeshauptmann zu entscheiden, in dessen örtlichem Wirkungsbereich Räumlichkeiten für die Durchführung der Lehrgänge gelegen sind. Befinden sich Räumlichkeiten auch im Wirkungsbereich von anderen Landeshauptmännern, so ist deren Stellungnahme einzuholen. Über Anträge auf Änderung der Anerkennung hat der Landeshauptmann zu entscheiden, der den Anerkennungsbescheid erlassen hat, über Berufungen der Bundesminister für Verkehr, Innovation und Technologie. Wird der Antrag von einer natürlichen Person gestellt, so muss diese das 24. Lebensjahr vollendet haben und vertrauenswürdig sein. Bei juristischen Personen müssen jene Personen vertrauenswürdig sein, denen ein maßgeblicher Einfluss auf den Betrieb der Geschäfte zusteht.
 (4) Die Anerkennung gemäß Abs. 3 ist zu erteilen, wenn der Antragsteller die Bedingungen der gemäß § 2 Z 1 in Betracht kommenden Vorschriften erfüllt.
 (5) Die Anerkennung gemäß Abs. 3 ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind.
 (6) Bei Schulungsveranstaltern im Bereich des Bundesheers und der Heeresverwaltung, bei denen ausschließlich Angehörige des Aktiv- und Milizstandes entsprechend den Bestimmungen der gemäß § 2 Z 1 in Betracht kommenden Vorschriften über die besondere Ausbildung der Lenker geschult werden, bedarf es keiner Anerkennung gemäß Abs. 3. Von diesen Schulungsveranstaltern ausgestellte Bescheinigungen behalten ihre Gültigkeit bis zum Ablaufdatum auch dann, wenn deren Inhaber im Zeitraum zwischen Ausstellungs- und Ablaufdatum der Bescheinigung aus dem Aktiv- und Milizstand der genannten Institutionen ausscheiden. Eine Verlängerung der Gültigkeit kann diesfalls jedoch nur durch gemäß Abs. 3 Berechtigte erfolgen.
-(7) Bei Schulungsveranstaltungen des Bundesministeriums für Inneres, bei denen Organe des öffentlichen Sicherheitsdienstes oder Zollorgane entsprechend den Bestimmungen der für die Beförderung gefährlicher Güter auf Straßen mit öffentlichem Verkehr in Betracht kommenden Vorschriften geschult werden, bedarf es keiner Anerkennung gemäß Abs. 3. Von diesem Schulungsveranstalter ausgestellte Bescheinigungen behalten ihre Gültigkeit bis zum Ablaufdatum auch dann, wenn deren Inhaber im Zeitraum zwischen Ausstellungs- und Ablaufdatum der Bescheinigung aus dem Aktivstand ausscheiden. Eine Verlängerung der Gültigkeit kann diesfalls jedoch nur durch gemäß Abs. 3 Berechtigte erfolgen.
+(7) Bei Schulungsveranstaltungen des Bundesministeriums für Inneres, bei denen Organe des öffentlichen Sicherheitsdienstes entsprechend den Bestimmungen der für die Beförderung gefährlicher Güter auf Straßen mit öffentlichem Verkehr in Betracht kommenden Vorschriften geschult werden, bedarf es keiner Anerkennung gemäß Abs. 3. Von diesem Schulungsveranstalter ausgestellte Bescheinigungen behalten ihre Gültigkeit bis zum Ablaufdatum auch dann, wenn deren Inhaber im Zeitraum zwischen Ausstellungs- und Ablaufdatum der Bescheinigung aus dem Aktivstand ausscheiden. Eine Verlängerung der Gültigkeit kann diesfalls jedoch nur durch gemäß Abs. 3 Berechtigte erfolgen.
 (8) Für die Bescheide gemäß Abs. 3 sind Verwaltungsabgaben in nachstehender Höhe zu entrichten:
 1. für den Anerkennungsbescheid ..................... 290 Euro und
 2. für den Bescheid über die Änderung der
 Anerkennung ...................................... 72 Euro.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40043009","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40069501","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Kontrollen auf der Straße**
 § 15. (1) Die Behörde, in deren örtlichem Wirkungsbereich sich ein Fahrzeug, mit dem gefährliche Güter auf der Straße befördert werden, befindet, und die ihr zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes können jederzeit an Ort und Stelle prüfen, ob die Zulässigkeit der Beförderung im Sinne dieses Bundesgesetzes gegeben ist. Zu dieser Kontrolle können auch Sachverständige herangezogen werden.
 (2) Der Einsatz von Organen gemäß Abs. 1 ist in dem für die Überwachung eines repräsentativen Anteils der Beförderungen gefährlicher Güter erforderlichen Ausmaß anzuordnen.
 (3) Die Kontrollen sind im Stichprobenverfahren durchzuführen und haben soweit möglich einen ausgedehnten Teil des Straßennetzes zu erfassen.
-(4) Die Kontrollen sind anhand der Prüfliste des Anhangs I der Richtlinie 95/50/EG des Rates vom 6. Oktober 1995 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17. Oktober 1995, S 35, geändert durch die Richtlinie 2001/26/EG des Europäischen Parlaments und des Rates vom 7. Mai 2001, ABl. Nr. L 168 vom 23. Juni 2001, S 23, durchzuführen und dürfen für einen Gefahrguttransport nicht länger als 90 Minuten dauern.
+(4) Die Kontrollen sind anhand der Prüfliste des Anhangs I der Richtlinie 95/50/EG des Rates vom 6. Oktober 1995 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17. Oktober 1995, S 35, in der Fassung der Richtlinie der Kommission 2004/112/EG, ABl. Nr. L 367 vom 14.12.2004, S. 23, durchzuführen und dürfen für einen Gefahrguttransport nicht länger als 90 Minuten dauern. Festgestellte Mängel sind gemäß § 15a einzustufen.
 (5) Lenker von Beförderungseinheiten, mit denen gefährliche Güter befördert werden, haben die Fahrzeuge auf Verlangen eines Organs des öffentlichen Sicherheitsdienstes an Ort und Stelle oder an einem von diesem Organ bezeichneten vom Weg zum Fahrtziel nicht mehr als 10 km entfernten geeigneten Platz kontrollieren zu lassen. Als geeignet gilt ein Platz, an dem Fahrzeuge, bei denen Verstöße festgestellt wurden, in einen vorschriftsmäßigen Zustand versetzt oder stillgelegt werden können, ohne daß dadurch ein Sicherheitsrisiko entsteht.
 (6) Der Lenker hat auf Verlangen der Behörde oder Organe gemäß Abs. 1 diesen die in den gemäß § 2 Z 1 in Betracht kommenden Vorschriften vorgeschriebenen Begleitpapiere und Ausstattungsgegenstände zur Überprüfung auszuhändigen und, wenn dies zur Prüfung im Sinne des Abs. 1 erforderlich ist, Teile und Ausrüstungsgegenstände des Kraftfahrzeuges oder Anhängers auf dem einfachsten Weg ohne Gefährdung von Personen zugänglich zu machen, insoweit ihm dies ohne Verwendung besonderer Werkzeuge und ohne besondere Fähigkeiten und Kenntnisse möglich und zumutbar ist. Wenn dies für eine Prüfung im Sinne des Abs. 1 erforderlich, ohne Gefährdung von Personen, Sachen oder der Umwelt möglich und nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften zulässig ist, sind auf Verlangen der Behörde gemäß Abs. 1 die hiefür notwendigen Mengen oder Teile beförderter Stoffe ohne Anspruch auf Entschädigung zur Verfügung zu stellen.
 (7) Eine Ausfertigung der Prüfliste gemäß Abs. 4 ist dem Lenker vom Organ des öffentlichen Sicherheitsdienstes nach durchgeführter Kontrolle auszuhändigen. Diese Ausfertigung ist vom Lenker während der weiteren Beförderung bis zum Ende der Beförderung mitzuführen und bei weiteren Kontrollen im Zuge dieser Beförderung auf Verlangen vorzuweisen.
 (8) Sobald feststeht, daß eine Kontrolle eines Gefahrguttransportes auf dem Gebiet des Europäischen Wirtschaftsraums bereits stattgefunden hat, dürfen weitere Kontrollen nur dann erfolgen, wenn für das Organ des öffentlichen Sicherheitsdienstes Grund zur Annahme besteht, daß seit der letzten Kontrolle eine wesentliche Änderung des zu überprüfenden Sachverhalts eingetreten ist. Bei Schwerpunktkontrollen von Gefahrguttransporten darf in jedem Fall neuerlich kontrolliert werden.
+(9) Im Rahmen der amtlichen Aufsicht gemäß § 47 Mineralölsteuergesetz 1995 und § 86 Alkoholsteuergesetz in Verbindung mit § 18 Zollrechts-Durchführungsgesetz dürfen bei Verbrauchsteuergegenständen, die gleichzeitig gefährliche Güter sind, außer den angeordneten und bereits durchgeführten Kontrollen während der Beförderung von Verbrauchsteuergegenständen auch Gefahrgutkontrollen durchgeführt werden. Bei diesen Kontrollen sind die für die Verbrauchsteuer zuständigen Zollbehörden von den geschulten Organen des öffentlichen Sicherheitsdienstes zu unterstützen.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40069502","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+
+**Mängeleinstufung**
+§ 15a. (1) Bei Kontrollen gemäß § 15 festgestellte Mängel sind entsprechend den Bestimmungen der nachstehenden Absätze und unter Berücksichtigung der besonderen Umstände der jeweiligen Beförderung in Gefahrenkategorie I, II oder III einzustufen. Dabei sind, soweit zutreffend, die in Anhang II der Richtlinie 95/50/EG über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17.10.1995, S. 35, in der Fassung der Richtlinie der Kommission 2004/112/EG, ABl. Nr. L 367 vom 14.12.2004, S. 23 zu den einzelnen Gefahrenkategorien angegebenen Beispiele heranzuziehen. Der Bundesminister für Verkehr, Innovation und Technologie hat darüber hinaus einen Mängelkatalog mit Empfehlungen für die Einstufung von Mängeln in die Gefahrenkategorien auszuarbeiten und den gemäß § 15 in Betracht kommenden Behörden und Organen zur Verfügung zu stellen.
+(2) In Gefahrenkategorie I ist einzustufen, wenn der Mangel geeignet sein könnte, eine große Gefahr des Todes oder der schweren Verletzung von Personen oder einer erheblichen Schädigung der Umwelt herbeizuführen.
+(3) In Gefahrenkategorie II ist einzustufen, wenn der Mangel geeignet sein könnte, eine Gefahr der schweren Verletzung von Personen oder einer erheblichen Schädigung der Umwelt herbeizuführen und nicht in Gefahrenkategorie I einzustufen ist.
+(4) In Gefahrenkategorie III ist einzustufen, wenn der Mangel mit geringer Gefahr hinsichtlich Verletzung von Personen oder Schädigung der Umwelt verbunden und nicht in Gefahrenkategorie I oder II einzustufen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40030707","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40069503","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Anordnung der Unterbrechung und vorläufige Untersagung der Beförderung**
-§ 16. (1) Bestehen Bedenken, ob die Zulässigkeit der Beförderung gegeben ist, so haben die Behörde oder Organe gemäß § 15 Abs. 1 die Unterbrechung der Beförderung anzuordnen. Die Anordnung der Unterbrechung ist aufzuheben, wenn festgestellte Mängel, die an Ort und Stelle ohne Gefährdung von Personen, Sachen oder der Umwelt und ohne Hilfe von besonders geschulten Personen sowie ohne besondere Werkzeuge und Vorrichtungen behoben werden können, behoben worden sind. Dies gilt nicht für die vorläufige Anordnung der Unterbrechung gemäß § 25 Abs. 3 dritter Satz.
+§ 16. (1) Bestehen Bedenken, ob die Zulässigkeit der Beförderung gegeben ist, so haben die Behörde oder Organe gemäß § 15 Abs. 1 die Unterbrechung der Beförderung anzuordnen. Die Anordnung der Unterbrechung ist aufzuheben, wenn
+- 1. keine Mängel festgestellt wurden oder
+- 2. nur Mängel festgestellt wurden, welche gemäß § 15a in Gefahrenkategorie III einzustufen sind, und die gegebenenfalls gemäß § 27 Abs. 4 festgesetzte Sicherheit geleistet wurde, oder
+- 3. festgestellte Mängel, welche gemäß § 15a in Gefahrenkategorie II oder I einzustufen sind und an Ort und Stelle (§ 15 Abs. 5) ohne Gefährdung von Personen, Sachen oder der Umwelt und ohne Hilfe von besonders geschulten Personen sowie ohne besondere Werkzeuge und Vorrichtungen behoben werden können, behoben worden sind, und die gegebenenfalls gemäß § 27 Abs. 4 festgesetzte Sicherheit geleistet wurde.
 (2) Solange die Anordnung der Unterbrechung aufrecht ist, darf die Beförderungseinheit, mit der gefährliche Güter befördert werden, nur nach den von der Behörde gemäß § 15 Abs. 1 oder von deren Organen erteilten Anweisungen in Betrieb genommen oder gelenkt werden. Bei drohender Zuwiderhandlung gegen die Anordnung der Unterbrechung oder gegen die Anweisungen sind die Behörde gemäß § 15 Abs. 1 und deren Organe berechtigt, die Fortsetzung der Beförderung durch angemessene Zwangsmaßnahmen, wie Abnahme der Fahrzeugschlüssel, Absperren der Fahrzeuge, Anlegen von technischen Sperren, zu verhindern. Die Zwangsmaßnahmen sind aufzuheben, wenn der Grund für ihre Anordnung weggefallen ist.
 (3) Bei Gefahr im Verzug haben die Behörden oder deren Organe die nächste Katastropheneinsatzstelle unter Bekanntgabe der im oder am Fahrzeug verfügbaren Informationen sowie der sonstigen zur Einleitung der notwendigen Katastrophenbekämpfungsmaßnahmen erforderlichen Angaben unverzüglich zu verständigen. Insoweit dies erforderlich ist, sind von der Behörde und deren Organen, allenfalls unter Heranziehung von Sachverständigen, die zur Verhinderung einer Gefährdung von Personen, Sachen und der Umwelt erforderlichen vorbeugenden Sicherheitsmaßnahmen zu treffen.
 (4) Ergibt sich aus den im oder am Fahrzeug verfügbaren Informationen oder aus den Feststellungen von Sachverständigen, daß die Fortsetzung der Beförderung zur Vermeidung von Gefahren unerläßlich ist, so ist die Anordnung der Unterbrechung aufzuheben. Für die weitere Beförderung sind jedoch von der Behörde gemäß § 15 Abs. 1 und deren Organen die erforderlichen Vorsichtsmaßnahmen zu treffen oder anzuordnen. Die Aufhebung darf nur unter der Bedingung ausgesprochen werden, daß diese Vorsichtsmaßnahmen eingehalten werden. Der Lenker und die Begleitpersonen haben diese Vorsichtsmaßnahmen zu beachten und die Anordnungen zu befolgen, soweit sie ihren Aufgabenbereich betreffen.
@@ -401,26 +456,26 @@ der Entziehung und Einschränkung der Beförderungsgenehmigung
 § 19. Nicht im Europäischen Wirtschaftsraum registrierten oder zum Verkehr zugelassenen Straßenfahrzeugen, mit denen gefährliche Güter entgegen den Bestimmungen dieses Bundesgesetzes befördert werden, ist von den Organen des öffentlichen Sicherheitsdienstes die Einfahrt in den Europäischen Wirtschaftsraum zu verweigern. Von der Verweigerung der Einfahrt kann abgesehen werden, wenn eine Gefährdung von Personen, Sachen und der Umwelt hiedurch nicht zu erwarten ist und sonst keine Bedenken gegen die Fortsetzung der Beförderung vorliegen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12159136","since":"1998-09-01"} -->
+<!-- {"label":"§ 20","id":"NOR40069504","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Kontrollen in Unternehmen**
 § 20. (1) Neben den Maßnahmen gemäß § 15 können - vorbeugend oder wenn unterwegs Verstöße festgestellt wurden, welche die Sicherheit der Beförderung gefährlicher Güter gefährden - auch Kontrollen in den Unternehmen durchgeführt werden.
 (2) Durch diese Kontrollen soll sichergestellt werden, daß die Beförderung gefährlicher Güter auf der Straße unter Sicherheitsbedingungen erfolgt, die den gemäß § 2 Z 1 in Betracht kommenden Vorschriften entsprechen.
-(3) Die Kontrollen sind in dem VAIG 1994, BGBl. Nr. 650/1994, unterliegenden Unternehmen von den für die Kontrolle der Einhaltung der ArbeitnehmerInnenschutzbestimmungen gemäß VAIG zuständigen Organen durchzuführen.
-(4) Werden Verstöße im Bereich der Gefahrguttransporte festgestellt, so sind die in Abs. 3 genannten Organe ermächtigt,
-- 1. für beabsichtigte Transporte das Verlassen des Unternehmens zu untersagen, bis diese in einen vorschriftsmäßigen Zustand versetzt worden sind, oder
-- 2. andere geeignete Maßnahmen vorzusehen.
-Über diese Untersagungen oder Maßnahmen ist auf Verlangen eine Bestätigung auszufertigen.
+(3) Zu diesen Kontrollen sind die gemäß § 25 zuständigen Behörden und die diesen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes ermächtigt. Diese können
+- 1. für beabsichtigte Transporte das Verlassen des Unternehmens untersagen, bis diese in einen vorschriftsmäßigen Zustand versetzt worden sind, oder
+- 2. andere geeignete Maßnahmen vorsehen.
+Für diese Untersagungen und anderen Maßnahmen gelten die §§ 15 bis 18 sinngemäß.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 118/2005)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40043010","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
+<!-- {"label":"§ 21","id":"NOR40069505","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Amtshilfe**
-§ 21. (1) Die Behörden gewähren Amtshilfe bei der Durchführung der Richtlinie 95/50/EG über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17. Oktober 1995, S 35, in der Fassung der Richtlinie 2001/26/EG, ABl. Nr. L 168 vom 23. Juni 2001, S 23.
+§ 21. (1) Die Behörden gewähren Amtshilfe bei der Durchführung der Richtlinie 95/50/EG über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17. Oktober 1995, S 35, in der Fassung der Richtlinie der Kommission 2004/112/EG, ABl. Nr. L 367 vom 14.12.2004, S. 23.
 (2) Schwerwiegende oder wiederholte Verstöße gegen die gemäß § 2 Z 1 in Betracht kommenden Vorschriften bei Beförderungen mit Fahrzeugen, die in einem Mitgliedstaat des Europäischen Wirtschaftsraums zugelassen sind, hat die Behörde an den Bundesminister für Inneres zwecks Weiterleitung an die zuständigen Behörden des Mitgliedstaats des Europäischen Wirtschaftsraums zu melden, in dem das Fahrzeug zugelassen ist oder das Unternehmen seinen Sitz hat. Verlangt die Behörde eines Mitgliedstaats des Europäischen Wirtschaftsraums Maßnahmen gegenüber dem Zulassungsbesitzer eines österreichischen Fahrzeugs, mit dem in einem Mitgliedstaat des Europäischen Wirtschaftsraums Übertretungen nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften gesetzt wurden, oder gegenüber einem Unternehmen mit Sitz in Österreich, so ist diesem Verlangen nach Maßgabe dieses Bundesgesetzes vom Bundesminister für Inneres nachzukommen. Den ersuchenden Behörden sind die getroffenen Maßnahmen vom Bundesminister für Inneres mitzuteilen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40043011","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40069506","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Kontrollberichte**
 § 22. (1) Jede Behörde, in deren Zuständigkeitsbereich
@@ -433,17 +488,17 @@ durchgeführt worden sind, hat dem Bundesminister für Inneres für jedes Kalend
 - 3. Anzahl der kontrollierten Fahrzeuge, aufgeschlüsselt nach der Zulassung (in Österreich, in anderen Mitgliedstaaten des Europäischen Wirtschaftsraums oder in Drittländern),
 - 4. Anzahl der festgestellten Verstöße und Art der Verstöße,
 - 5. Anzahl und Art der verhängten Sanktionen.
-(3) Der Bundesminister für Inneres hat aus diesen Berichten einen gesamtösterreichischen Bericht zu erstellen, diesen gemäß Artikel 9 Abs. 1 der Richtlinie 95/50/EG des Rates über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße der Europäischen Kommission zu übermitteln und dem Bundesministerium für Verkehr, Innovation und Technologie, dem Bundesministerium für Finanzen sowie allen Landeshauptmännern zur Verfügung zu stellen.
+(3) Der Bundesminister für Inneres hat aus diesen Berichten einen gesamtösterreichischen Bericht zu erstellen, diesen gemäß Artikel 9 Abs. 1 der Richtlinie 95/50/EG des Rates über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße der Europäischen Kommission zu übermitteln und dem Bundesministerium für Verkehr, Innovation und Technologie sowie allen Landeshauptmännern zur Verfügung zu stellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40030708","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40069507","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **5. Abschnitt**
 Besondere Bestimmungen über die Beförderung gefährlicher Güter auf
 der Eisenbahn
 **Besondere Pflichten von Beteiligten**
 § 23. (1) Unbeschadet der ihm gemäß § 7 Abs. 3 erwachsenden Verpflichtungen darf der Absender gefährliche Güter zur Beförderung auf der Eisenbahn nur übergeben, wenn er, sofern er auf Grund der gemäß § 2 Z 2 in Betracht kommenden Vorschriften hierzu verpflichtet ist, die erforderlichen Gefahrenkennzeichnungen am Fahrzeug, in dem gefährliche Güter befördert werden, vorschriftsmäßig angebracht hat oder diese mit den gefährlichen Gütern zwecks Anbringung übergeben hat.
-(2) Der Beförderer, der die gefährlichen Güter am Abgangsort übernimmt, hat im Rahmen des § 7 Abs. 1 durch repräsentative Stichproben insbesondere
+(2) Der Beförderer hat sich im Rahmen des § 7 Abs. 1 zu vergewissern, dass das zuständige bei der Beförderung tätige Personal entsprechend den gemäß § 2 Z 2 in Betracht kommenden Vorschriften über seine Pflichten, über die Besonderheiten des Schienenverkehrs und über das Verhalten bei Unfällen oder Zwischenfällen ausreichend in Kenntnis gesetzt und unterwiesen worden ist. Weiters hat der Beförderer, der die gefährlichen Güter am Abgangsort übernimmt, im Rahmen des § 7 Abs. 1 durch repräsentative Stichproben insbesondere
 - 1. zu prüfen, ob die zu befördernden gefährlichen Güter nach den gemäß § 2 Z 2 in Betracht kommenden Vorschriften zur Beförderung zugelassen sind;
 - 2. sich zu vergewissern, dass die vorgeschriebenen Unterlagen dem Beförderungsdokument beigefügt sind und weitergeleitet werden;
 - 3. sich durch eine Sichtprüfung zu vergewissern, dass die Fahrzeuge und die Ladung keine offensichtlichen Mängel, keine Undichtheiten oder Risse aufweisen, dass keine Ausrüstungsteile fehlen usw.;
@@ -456,37 +511,44 @@ Der Beförderer kann jedoch in den Fällen der Z 1, 2, 5 und 6 auf die ihm von a
 (3) Unbeschadet der ihm gemäß § 7 Abs. 6 erwachsenden Verpflichtungen hat der Befüller vor und nach dem Befüllen von Flüssiggas in Kesselwagen die hierfür geltenden besonderen Kontrollvorschriften einzuhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40030709","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40069508","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Abweichende Kennzeichnung bei der Stückgutbeförderung**
-§ 24. Bei Beförderungen von Versandstücken mit der Eisenbahn, die ausschließlich auf österreichischem Gebiet stattfinden, dürfen anstelle der gemäß den in § 2 Z 2 lit. a angeführten Vorschriften erforderlichen Großzettel (Placards) andere allgemeine orangefarbene Gefahrguthinweise an den Fahrzeugen angebracht werden.
+§ 24. Bei Beförderungen von Versandstücken auf der Eisenbahn, die ausschließlich auf österreichischem Gebiet stattfinden, dürfen anstelle der gemäß den in § 2 Z 2 angeführten Vorschriften erforderlichen Großzettel (Placards), mit Ausnahme solcher nach Muster 1, 1.5 oder 1.6, in die Wagenzettel integrierte rechteckige orangefarbene Gefahrguthinweise, die eine Grundlinie von 180 mm, eine Höhe von 76 mm und einen schwarzen Rand von 5 mm aufweisen, an den Fahrzeugen angebracht werden.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40030710","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 24a","id":"NOR40069509","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **6. Abschnitt**
-Besondere Bestimmungen über die Beförderung gefährlicher Güter
-auf Wasserstraßen
+**Besondere Bestimmungen über die Beförderung gefährlicher Güter**
+**auf Wasserstraßen**
 **Besondere Pflichten von Beteiligten**
-§ 24a. (1) Der Beförderer, der die gefährlichen Güter an der Ladestelle übernimmt, hat im Rahmen des § 7 Abs. 1, gegebenenfalls anhand der Beförderungspapiere, insbesondere
+§ 24a. (1) Der Beförderer hat im Rahmen des § 7 Abs. 1 insbesondere
 - 1. zu prüfen, ob die zu befördernden gefährlichen Güter nach den gemäß § 2 Z 3 in Betracht kommenden Vorschriften zur Beförderung zugelassen sind;
-- 2. sich zu vergewissern, dass die vorgeschriebenen Unterlagen an Bord mitgeführt werden;
-- 3. sich zu vergewissern, dass die Verpackungen, Großverpackungen, Großpackmittel (IBC), Tankfahrzeuge, Batterie-Fahrzeuge, Aufsetztanks, Gascontainer mit mehreren Elementen (MEGC) ortsbeweglichen Tanks oder Tankcontainer keine offensichtlichen Mängel, keine Undichtheiten oder Risse aufweisen, dass keine Ausrüstungsteile fehlen usw.;
-- 4. sich zu vergewissern, dass die für die Verpackungen, Großverpackungen, Großpackmittel (IBC), Tankfahrzeuge, Batterie-Fahrzeuge, Aufsetztanks, Gascontainer mit mehreren Elementen (MEGC) ortsbeweglichen Tanks oder Tankcontainer vorgeschriebenen Gefahrzettel, Großzettel (Placards) und Kennzeichnungen angebracht sind;
-- 5. sich zu vergewissern, dass die für das Schiff vorgeschriebenen Kennzeichnungen angebracht sind;
-- 6. sich zu vergewissern, dass die in den schriftlichen Weisungen vorgeschriebene Ausstattung an Bord mitgeführt wird, und
-- 7. sich zu vergewissern, dass beim Laden, Befördern, Löschen und sonstigen Handhaben von gefährlichen Gütern in Laderäumen oder Ladetanks die besonderen Vorschriften beachtet werden.
-Der Beförderer kann jedoch in den Fällen der Z 1 bis 4 und 7 auf die ihm von anderen Beteiligten zur Verfügung gestellten Informationen und Daten vertrauen.
+- 2. sich zu vergewissern, dass die vorgeschriebenen Unterlagen an Bord des Fahrzeugs mitgeführt werden;
+- 3. sich durch eine Sichtprüfung zu vergewissern, dass die Fahrzeuge und Ladungen keine offensichtlichen Mängel, keine Undichtheiten oder Risse aufweisen, keine Ausrüstungsteile fehlen usw.;
+- 4. sich zu vergewissern, dass die Fahrzeuge nicht überladen sind;
+- 5. sich zu vergewissern, dass die für das Fahrzeug vorgeschriebenen Kennzeichnungen angebracht sind;
+- 6. sich zu vergewissern, dass die in den schriftlichen Weisungen vorgeschriebene Ausstattung an Bord des Fahrzeugs mitgeführt wird;
+- 7. sich zu vergewissern, dass beim Laden, Befördern, Löschen und sonstigen Handhaben von gefährlichen Gütern in Laderäumen oder Ladetanks die besonderen Vorschriften beachtet werden, und
+- 8. sich zu vergewissern, dass das zuständige bei der Beförderung tätige Personal entsprechend den gemäß § 2 Z 3 in Betracht kommenden Vorschriften über seine Pflichten und über die Besonderheiten der Beförderung und über das Verhalten bei Unfällen oder Zwischenfällen ausreichend in Kenntnis gesetzt und unterwiesen worden ist.
+Dies ist gegebenenfalls anhand der Beförderungsdokumente und der Begleitpapiere durch eine Sichtprüfung des Fahrzeugs oder des Containers und gegebenenfalls der Ladung durchzuführen. Der Beförderer kann jedoch in den Fällen der Z 1, 2 und 7 auf die ihm von anderen Beteiligten zur Verfügung gestellten Informationen und Daten vertrauen.
 (2) Abweichend von § 3 Z 2 wird bei Tankschiffen mit leeren oder entladenen Ladetanks hinsichtlich der erforderlichen Beförderungspapiere der Schiffsführer als Absender angesehen.
 (3) Unbeschadet der ihm gemäß § 7 Abs. 6 erwachsenden Verpflichtungen hat der Befüller
 - 1. sofern erforderlich, bei der Beförderung von Stoffen mit einem Schmelzpunkt = 0 °C eine Heizinstruktion mitzugeben;
 - 2. sicherzustellen, dass der Grenzwertgeber für die Auslösung der Überlaufsicherung die von der Landanlage übergebene und gespeiste Stromschleife unterbricht und dass er Maßnahmen gegen ein Überlaufen vornimmt;
-- 3. sicherzustellen, dass im Bereich des Vor- und des Hinterschiffes geeignete Mittel vorhanden sind, um das Schiff auch in Notfällen zu verlassen, und
-- 4. sicherzustellen, dass in der Gasrückführ- oder Gaspendelleitung eine Flammendurchschlagsicherung vorhanden ist, welche das Schiff gegen Detonation und Flammendurchschlag von Land aus schützt.
-(4) Abweichend von § 3 Z 6 ist Verlader das Unternehmen, das verpackte gefährliche Güter in ein Schiff oder in ein Straßenfahrzeug oder in einen Großcontainer verlädt.
-(5) Unbeschadet der ihm gemäß § 7 Abs. 8 erwachsenden Verpflichtungen hat der Verlader
+- 3. sicherzustellen, dass im Bereich des Vor- und des Hinterschiffes geeignete Mittel vorhanden sind, um das Schiff auch in Notfällen zu verlassen,
+- 4. sicherzustellen, dass in der Gasrückführ- oder Gaspendelleitung eine Flammendurchschlagsicherung vorhanden ist, welche das Schiff gegen Detonation und Flammendurchschlag von Land aus schützt, und
+- 5. die sonstigen in den gemäß § 2 Z 3 in Betracht kommenden Vorschriften vorgesehenen Handlungen beim Beladen von Schiffen und Befüllen von Ladetanks vorzunehmen.
+(4) Unbeschadet der ihm gemäß § 7 Abs. 8 erwachsenden Verpflichtungen hat der Verlader
 - 1. sicherzustellen, dass im Bereich des Vor- und des Hinterschiffes geeignete Mittel vorhanden sind, um das Schiff auch in Notfällen zu verlassen, und
 - 2. die in den schriftlichen Weisungen geforderten Materialien und zusätzliche Schutzausrüstung dem Schiffsführer mitzugeben.
+(5) Unbeschadet der ihm gemäß § 7 Abs. 9 erwachsenden Verpflichtungen hat der Empfänger
+- 1. die in den gemäß § 2 Z 3 in Betracht kommenden Vorschriften vorgesehenen Handlungen beim Löschen von Schiffen vorzunehmen;
+- 2. sich zu vergewissern, dass im Bereich des Vor- und des Hinterschiffes geeignete Mittel vorhanden sind, um das Schiff auch in Notfällen zu verlassen;
+- 3. in den auf Grund der gemäß § 2 Z 3 in Betracht kommenden Vorschriften vorgesehenen Fällen sicherzustellen, dass in der Gasrückführ- oder Gaspendelleitung eine Flammendurchschlagsicherung vorhanden ist, welche das Schiff gegen Detonation und Flammendurchschlag von Land aus schützt;
+- 4. sich zu vergewissern, dass die von ihm zur Verfügung gestellten Dichtungen zwischen den Verbindungsflanschen der Schiff-Land Verbindung der Lade- und Löschleitungen aus Baustoffen bestehen, die weder durch die Ladung angegriffen werden oder eine Zersetzung der Ladung verursachen noch mit ihr schädliche oder gefährliche Verbindungen eingehen können, und
+- 5. sich zu vergewissern, dass für die gesamte Dauer des Umschlags eine stetige und zweckmäßige Überwachung sichergestellt ist.
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40030711","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
@@ -503,80 +565,89 @@ Der Beförderer kann jedoch in den Fällen der Z 1 bis 4 und 7 auf die ihm von a
 Anerkennung ...................................... 72 Euro.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40030712","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 24c","id":"NOR40069510","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **8. Abschnitt**
 **Besondere Bestimmungen über die Beförderung gefährlicher Güter**
 **im Rahmen der Zivilluftfahrt**
 **Besondere Ausbildung**
-§ 24c. (1) Sehen die gemäß § 2 Z 5 in Betracht kommenden Vorschriften eine besondere Ausbildung von an der Beförderung gefährlicher Güter Beteiligten vor, so darf diese in Österreich nur im Rahmen von Lehrgängen durchgeführt werden, die vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannt worden sind.
+§ 24c. (1) Sehen die gemäß § 2 Z 5 in Betracht kommenden Vorschriften eine besondere Ausbildung von an der Beförderung gefährlicher Güter Beteiligten vor, so darf diese in Österreich nur im Rahmen von Lehrgängen durchgeführt werden, die von der Austro Control GmbH mit Bescheid anerkannt worden sind.
 (2) Die Anerkennung ist zu erteilen, wenn die Anforderungen der gemäß § 2 Z 5 in Betracht kommenden Vorschriften erfüllt sind und wenn der Anerkennungswerber das 24. Lebensjahr vollendet hat und vertrauenswürdig ist. Bei juristischen Personen gelten diese Voraussetzungen für jene Personen, denen ein maßgeblicher Einfluss auf die Geschäfte zusteht. Die Anerkennung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind.
 (3) Für die Bescheide gemäß Abs. 1 sind Verwaltungsabgaben in nachstehender Höhe zu entrichten:
-1. für den Anerkennungsbescheid ..................... 290 Euro und
+1. für den Anerkennungsbescheid ..................... 581 Euro und
 2. für den Bescheid über die Änderung der
-Anerkennung ....................................... 72 Euro.
+Anerkennung ...................................... 145 Euro.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40060598","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 25","id":"NOR40069511","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **9. Abschnitt**
 **Behörden und Sachverständige, Strafbestimmungen, Schluß- und Übergangsbestimmungen**
 **Zuständige Behörden**
 § 25. (1) Für die auf Grund dieses Bundesgesetzes durchzuführenden Amtshandlungen und für die Durchführung der Verwaltungsstrafverfahren wegen Übertretungen im Sinne des § 27 sind, wenn in diesem Bundesgesetz nicht anderes bestimmt ist, die in den verkehrsträgerspezifischen generellen Vorschriften (§ 3 Z 9) bestimmten Behörden zuständig.
-(2) Bei Beförderungen gemäß § 1 Abs. 1 Z 1 hat an der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde und den Landeshauptmann die Bundespolizei mitzuwirken. Die Bundespolizei hat
+(2) Bei Beförderungen gemäß § 1 Abs. 1 Z 1 hat an der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde, die Bundespolizeidirektion und den Landeshauptmann die Bundespolizei mitzuwirken. Die Bundespolizei hat
 - 1. die Einhaltung der Vorschriften dieses Bundesgesetzes, der auf Grund dieses Bundesgesetzes erlassenen Verordnungen und der anderen gemäß § 2 in Betracht kommenden Vorschriften zu überwachen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu treffen und
 - 3. in den in diesem Bundesgesetz ausdrücklich vorgesehenen Fällen einzuschreiten.
-(3) Zollorgane haben bei Wahrnehmung der ihnen sonst obliegenden Aufgaben an der Vollziehung dieses Bundesgesetzes durch Überwachung der Einhaltung seiner Vorschriften, der auf Grund dieses Bundesgesetzes erlassenen Verordnungen und der anderen gemäß § 2 in Betracht kommenden Vorschriften mitzuwirken. Soweit die Zollorgane gemäß § 14 Abs. 7 geschult wurden, haben sie überdies auch die in Abs. 2 zweiter Satz Z 1 bis 3 genannten Befugnisse der Organe des öffentlichen Sicherheitsdienstes. Ergeben sich allerdings bei Kontrollen außerhalb von Zollamtsplätzen, insbesondere bei Kontrollen mobiler Einheiten (§ 8 Zollrechts-Durchführungsgesetz, BGBl. Nr. 659/1994) Bedenken, ob eine bestimmte Beförderung zulässig ist, so haben diese Zollorgane, sofern sich diese Bedenken nicht anders zerstreuen lassen, vorläufig die Unterbrechung der Beförderung anzuordnen und das unverzügliche Einschreiten von Organen des öffentlichen Sicherheitsdienstes zu veranlassen.
-(4) Die Erlassung von Verordnungen auf Grund dieses Bundesgesetzes obliegt dem Bundesminister für Verkehr, Innovation und Technologie.
+(3) Die Erlassung von Verordnungen auf Grund dieses Bundesgesetzes obliegt dem Bundesminister für Verkehr, Innovation und Technologie.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40030714","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40069512","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Sachverständige**
 § 26. (1) Behördlich anerkannte Prüfstellen und Sachverständige im Sinne der gemäß § 2 in Betracht kommenden Vorschriften sind, im Rahmen ihrer Befugnisse,
 - 1. Prüf-, Überwachungs- und Zertifizierungsstellen, die gemäß dem Akkreditierungsgesetz, BGBl. Nr. 468/1992, akkreditiert oder solche, deren Berichte oder Zertifizierungen gemäß § 3 des Akkreditierungsgesetzes als inländischen gleichzuhalten anerkannt worden sind, oder
-- 2. Ziviltechniker, die gemäß dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, befugt sind, bestimmte, in den gemäß § 2 in Betracht kommenden Vorschriften vorgeschriebene Untersuchungen und Prüfungen durchzuführen und darüber Befunde und Gutachten auszustellen, oder
-- 3. Prüfstellen und Sachverständige gemäß den verkehrsträgerspezifischen generellen Vorschriften.
+- 2. Ziviltechniker, die gemäß dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, und Technische Büros – Ingenieurbüros (Beratende Ingenieure), die gemäß § 134 GewO 1994 befugt sind, bestimmte, in den gemäß § 2 in Betracht kommenden Vorschriften vorgeschriebene Untersuchungen und Prüfungen durchzuführen und darüber Befunde und Gutachten auszustellen, oder
+- 3. die Bundesanstalt für Verkehr oder
+- 4. Prüfstellen und Sachverständige gemäß den verkehrsträgerspezifischen generellen Vorschriften.
+Für die gemäß Z 2, 3 oder 4 Tätigen dürfen keine Interessenskonflikte vorliegen.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie hat Prüfstellen und Sachverständigen gemäß Abs. 1 auf deren Antrag die zur Kennzeichnung der von ihnen geprüften, überprüften oder zugelassenen Verpackungen, einschließlich Großverpackungen und Großpackmittel (IBC) oder der von ihnen geprüften, überprüften oder zugelassenen Tanks auf Grund der gemäß § 2 in Betracht kommenden Vorschriften erforderliche Kurzbezeichnung oder Art der Zulassungsnummer zuzuweisen, aus welcher die Prüfstelle oder der Sachverständige feststellbar ist.
+(3) Die Kennzeichnung der Verpackungen und Tanks gemäß Abs. 2 hat „A/X..... – Y.....“ zu lauten, wobei X für die gemäß Abs. 2 zugewiesene bzw. gemäß § 29 Abs. 2 weiterhin gültige Kurzbezeichnung der Prüfstelle oder des Sachverständigen und Y für eine von der Prüfstelle oder dem Sachverständigen frei gewählte numerische oder alphanumerische Zeichenfolge zwecks Registrierung steht. Sind Gefäße nach den Bestimmungen der Verordnung des Bundesministers für Wirtschaft und Arbeit über ortsbewegliche Druckgeräte (ortsbewegliche Druckgeräteverordnung - ODGVO), BGBl. II Nr. 291/2001 in der jeweils geltenden Fassung gekennzeichnet, so gilt diese Kennzeichnung auch als solche gemäß diesem Absatz.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40030715","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40069513","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Strafbestimmungen, besondere Vorschriften für das Strafverfahren**
 § 27. (1) Wer
-- 1. als Beförderer gefährliche Güter entgegen § 13 Abs. 1a, § 23 Abs. 2 oder § 24a Abs. 1 befördert oder
-- 2. als Absender gefährliche Güter entgegen § 7 Abs. 3, § 13 Abs. 1 oder § 23 Abs. 1 zur Beförderung übergibt oder
-- 3. als Auftraggeber gefährliche Güter entgegen § 7 Abs. 4 befördern lässt oder
-- 4. Schulungskurse für Gefahrgutbeauftragte veranstaltet (§ 11), ohne dass diese vom Landeshauptmann anerkannt worden sind, oder
-- 5. Lehrgänge zur besonderen Ausbildung von Lenkern veranstaltet (§ 14), ohne dass diese vom Landeshauptmann anerkannt worden sind, oder
-- 6. Lehrgänge zur besonderen Ausbildung gemäß § 24b Abs. 1 veranstaltet, ohne dass diese vom Bundesminister für Verkehr, Innovation und Technologie anerkannt worden sind, oder
-- 7. Lehrgänge zur besonderen Ausbildung gemäß § 24c Abs. 1 veranstaltet, ohne dass diese vom Bundesminister für Verkehr, Innovation und Technologie anerkannt worden sind,
-begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 726 Euro bis 43 603 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+- 1. Schulungskurse für Gefahrgutbeauftragte veranstaltet (§ 11), ohne dass diese von der Behörde anerkannt worden sind, oder
+- 2. Lehrgänge zur besonderen Ausbildung von Lenkern veranstaltet (§ 14), ohne dass diese von der Behörde anerkannt worden sind, oder
+- 3. Lehrgänge zur besonderen Ausbildung gemäß § 24b Abs. 1 veranstaltet, ohne dass diese von der Behörde anerkannt worden sind, oder
+- 4. Lehrgänge zur besonderen Ausbildung gemäß § 24c Abs. 1 veranstaltet, ohne dass diese von der Behörde anerkannt worden sind,
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1000 Euro bis 50 000 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Wer
-- 1. als Verpacker entgegen § 7 Abs. 5 gefährliche Güter verpackt oder Versandstücke mit gefährlichen Gütern zur Beförderung vorbereitet oder
-- 2. als Befüller entgegen § 7 Abs. 6, § 23 Abs. 3 oder § 24a Abs. 3 Tanks, Ladetanks, Batterie-Fahrzeuge, Batteriewagen oder Gascontainer mit mehreren Elementen (MEGC) oder Fahrzeuge oder Container für Güter in loser Schüttung befüllt oder die gefährlichen Güter zur Beförderung vorbereitet oder Fahrzeuge nicht kontrolliert oder
-- 3. als Betreiber eines Tankcontainers, eines ortsbeweglichen Tanks oder eines Kesselwagens entgegen § 7 Abs. 7 nicht für die Einhaltung der ihn betreffenden Bestimmungen sorgt oder
-- 4. als Verlader gefährliche Güter entgegen § 7 Abs. 8 verlädt oder übergibt oder
-- 5. als Empfänger entgegen § 7 Abs. 9 die ihn betreffenden Bestimmungen nicht einhält oder
-- 6. entgegen § 11 Abs. 1 keinen oder einen nicht ausreichend qualifizierten Gefahrgutbeauftragten benennt oder den Namen nicht mitteilt oder einen Gefahrgutbeauftragten benennt oder einsetzt, obwohl dieser entgegen § 11 Abs. 5 keinen gültigen Schulungsnachweis besitzt, oder
-- 7. als Unternehmensleiter entgegen § 11 Abs. 2 seine Verantwortung hinsichtlich des Gefahrgutbeauftragten nicht wahrnimmt oder
-- 8. als Gefahrgutbeauftragter entgegen § 11 Abs. 2 seine Aufgaben nicht wahrnimmt oder
-- 9. als Lenker entgegen § 13 Abs. 2 bis 4, § 15 Abs. 5 und 6 oder § 18 Abs. 2 und 4 eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt, Begleitpapiere oder Ausstattungsgegenstände nicht mitführt oder nicht auf Verlangen aushändigt, der Behörde nicht auf Verlangen die notwendigen Mengen oder Teile der beförderten gefährlichen Güter zur Verfügung stellt oder die in § 18 Abs. 2 angeführten Nachweise oder sonstigen Unterlagen vorlegt oder den Bescheid über die Einschränkung der Beförderung oder der Beförderungsgenehmigung nicht mitführt oder nicht auf Verlangen aushändigt oder
-- 10. als Zulassungsbesitzer entgegen § 13 Abs. 5 nicht für die Einhaltung der dort enthaltenen Bestimmungen sorgt oder
-- 11. entgegen § 16 Abs. 2 erster Satz eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt oder
-- 12. entgegen § 16 Abs. 4 letzter Satz die getroffenen Vorsichtsmaßnahmen nicht beachtet oder Anordnungen nicht befolgt oder
-- 13. einer gemäß § 16 Abs. 5 getroffenen Entscheidung zuwiderhandelt oder
-- 14. die gemäß § 17 Abs. 1 und 2 angeordneten Maßnahmen nicht trifft oder nicht befolgt oder
-- 15. in sonstiger Weise den in § 2 Z 1 bis 3 angeführten Vorschriften oder den Vorschriften dieses Bundesgesetzes zuwiderhandelt oder
-- 16. den auf Grund dieses Bundesgesetzes erlassenen Verordnungen zuwiderhandelt oder
-- 17. den auf Grund der in § 2 Z 1 bis 3 angeführten Vorschriften, dieses Bundesgesetzes oder einer Verordnung erlassenen Bescheiden zuwiderhandelt,
-begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 3 633 Euro, im Fall der Z 9 in Verbindung mit § 13 Abs. 4 mit einer Geldstrafe von 363 Euro bis 3 633 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
-(3) Ist der Lenker auch Verpacker, Befüller oder Verlader (§ 7 Abs. 5, 6 oder 8), so schließt eine Übertretung nach Abs. 2 Z 9 in Verbindung mit § 13 Abs. 2 Z 3 eine solche nach Abs. 2 Z 1 in Verbindung mit § 7 Abs. 5, nach Abs. 2 Z 2 in Verbindung mit § 7 Abs. 6 oder nach Abs. 2 Z 4 in Verbindung mit § 7 Abs. 8 aus.
-(4) Als vorläufige Sicherheit im Sinne des § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung gemäß Abs. 1 ein Betrag bis 7 267 Euro, bei Verdacht einer Übertretung gemäß Abs. 2 ein Betrag bis 2 180 Euro festgesetzt werden. Der Lenker der Beförderungseinheit gilt als Vertreter des Beförderers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
-(5) Die Behörde hat im Straferkenntnis im Sinne des § 57 VStG auch über die aus einer Übertretung gemäß Abs. 1 oder 2 abgeleiteten privatrechtlichen Ansprüche des Straßenerhalters und der den Aufwand der Katastropheneinsatzorgane tragenden Gebietskörperschaft gegen die Beschuldigten zu entscheiden.
-(6) Bei der Einbringung von Fahrzeugen in das Bundesgebiet sind Übertretungen gemäß Abs. 1 oder 2 auch strafbar, wenn sie auf dem Wege von einer österreichischen Grenzabfertigungsstelle, die auf ausländischem Gebiet liegt, zur Staatsgrenze begangen werden. Auch der Versuch einer solchen Übertretung ist strafbar.
-(7) In den Fällen des Abs. 1 Z 1 gilt als Tatort der Ort der Betretung.
+- 1. als Absender gefährliche Güter entgegen § 7 Abs. 3 Z 1 zur Beförderung übergibt oder
+- 2. als Verlader gefährliche Güter entgegen § 7 Abs. 8 Z 1 verlädt oder übergibt oder
+- 3. als Beförderer gefährliche Güter entgegen § 13 Abs. 1a Z 1 oder 8, § 23 Abs. 2 1. Satz oder Z 1 oder 4 oder § 24a Abs. 1 Z 1 oder 8 befördert oder
+- 4. entgegen § 11 Abs. 1 keinen oder einen nicht ausreichend qualifizierten Gefahrgutbeauftragten benennt oder einen Gefahrgutbeauftragten benennt oder einsetzt, obwohl dieser entgegen § 11 Abs. 5 keinen gültigen Schulungsnachweis besitzt,
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 750 Euro bis 50 000 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(3) Wer
+  - 1. als Absender gefährliche Güter entgegen § 7 Abs. 3 Z 2 oder 4 oder § 13 Abs. 1 Z 1 oder § 23 Abs. 1 zur Beförderung übergibt oder
+  - 2. als Auftraggeber gefährliche Güter entgegen § 7 Abs. 4 befördern lässt oder
+  - 3. als Befüller entgegen § 7 Abs. 6, § 23 Abs. 3 oder § 24a Abs. 3 Tanks, Ladetanks, Batterie-Fahrzeuge, Batteriewagen oder Gascontainer mit mehreren Elementen (MEGC) oder Fahrzeuge oder Container für Güter in loser Schüttung befüllt oder die gefährlichen Güter zur Beförderung vorbereitet oder Fahrzeuge nicht kontrolliert oder
+  - 4. als Verlader gefährliche Güter entgegen § 7 Abs. 8 Z 2, 3, 4 oder 5 oder § 24a Abs. 4 verlädt oder übergibt oder
+  - 5. als Beförderer gefährliche Güter entgegen § 13 Abs. 1a Z 2, 3, 4, 6, 7, 9 oder 10 oder § 23 Abs. 2 Z 2, 3 oder 6 oder § 24a Abs. 1 Z 2, 3, 4, 5, 6 oder 7 befördert oder
+  - 6. als Lenker entgegen § 13 Abs. 2 bis 4, § 15 Abs. 5 und 6 oder § 18 Abs. 2 und 4 eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt, Begleitpapiere oder Ausstattungsgegenstände nicht mitführt oder nicht auf Verlangen aushändigt, der Behörde nicht auf Verlangen die notwendigen Mengen oder Teile der beförderten gefährlichen Güter zur Verfügung stellt oder die in § 18 Abs. 2 angeführten Nachweise oder sonstigen Unterlagen vorlegt oder den Bescheid über die Einschränkung der Beförderung oder der Beförderungsgenehmigung nicht mitführt oder nicht auf Verlangen aushändigt oder
+  - 7. als Verpacker entgegen § 7 Abs. 5 gefährliche Güter verpackt oder Versandstücke mit gefährlichen Gütern zur Beförderung vorbereitet oder
+  - 8. als Betreiber eines Tankcontainers, eines ortsbeweglichen Tanks oder eines Kesselwagens entgegen § 7 Abs. 7 nicht für die Einhaltung der ihn betreffenden Bestimmungen sorgt oder
+  - 9. als Empfänger entgegen § 7 Abs. 9 oder § 24a Abs. 5 die ihn betreffenden Bestimmungen nicht einhält oder
+- 10. als Unternehmensleiter entgegen § 11 Abs. 2 seine Verantwortung hinsichtlich des Gefahrgutbeauftragten nicht wahrnimmt oder
+- 11. als Gefahrgutbeauftragter entgegen § 11 Abs. 2 seine Aufgaben nicht wahrnimmt oder
+- 12. entgegen § 16 Abs. 2 erster Satz eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt oder
+- 13. entgegen § 16 Abs. 4 letzter Satz die getroffenen Vorsichtsmaßnahmen nicht beachtet oder Anordnungen nicht befolgt oder
+- 14. einer gemäß § 16 Abs. 5 getroffenen Entscheidung zuwiderhandelt oder
+- 15. die gemäß § 17 Abs. 1 und 2 angeordneten Maßnahmen nicht trifft oder nicht befolgt oder
+- 16. in sonstiger Weise den in § 2 Z 1 bis 4 angeführten Vorschriften oder den Vorschriften dieses Bundesgesetzes zuwiderhandelt oder
+- 17. den auf Grund dieses Bundesgesetzes erlassenen Verordnungen zuwiderhandelt oder
+- 18. den auf Grund der in § 2 Z 1 bis 4 angeführten Vorschriften, dieses Bundesgesetzes oder einer Verordnung erlassenen Bescheiden zuwiderhandelt,
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist,
+  - a) wenn gemäß § 15a in Gefahrenkategorie I einzustufen ist, mit einer Geldstrafe von 750 Euro bis 50 000 Euro oder
+  - b) wenn gemäß § 15a in Gefahrenkategorie II einzustufen ist, mit einer Geldstrafe von 100 Euro bis 4000 Euro oder
+  - c) wenn gemäß § 15a in Gefahrenkategorie III einzustufen ist mit einer Geldstrafe bis 70 Euro,
+im Fall der Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe zu bestrafen, die bei Geldstrafen gemäß lit. a oder b bis zu sechs Wochen betragen kann. Geldstrafen gemäß lit. c können auch durch Organstrafverfügung gemäß § 50 VStG eingehoben werden.
+(4) Als vorläufige Sicherheit im Sinne des § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung gemäß Abs. 2 oder gemäß Abs. 3 lit. a ein Betrag bis 7 500 Euro, bei Verdacht einer Übertretung gemäß Abs. 3 lit. b ein Betrag bis 2 500 Euro festgesetzt werden. Der Lenker der Beförderungseinheit gilt als Vertreter des Beförderers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
+(5) Die Behörde hat im Straferkenntnis im Sinne des § 57 VStG auch über die aus einer Übertretung gemäß Abs. 2 oder 3 abgeleiteten privatrechtlichen Ansprüche des Straßenerhalters und der den Aufwand der Katastropheneinsatzorgane tragenden Gebietskörperschaft gegen die Beschuldigten zu entscheiden.
+(6) Bei der Einbringung von Fahrzeugen in das Bundesgebiet sind Übertretungen gemäß Abs. 2 oder 3 auch strafbar, wenn sie auf dem Wege von einer österreichischen Grenzabfertigungsstelle, die auf ausländischem Gebiet liegt, zur Staatsgrenze begangen werden. Auch der Versuch einer solchen Übertretung ist strafbar.
+(7) In den Fällen des Abs. 2 Z 3 und Abs. 3 Z 5 gilt als Tatort der Ort der Betretung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12159144","since":"1998-09-01"} -->
@@ -597,14 +668,12 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 12. die Verordnung des Bundesministers für Verkehr über die Beförderung gefährlicher Güter mit österreichischen Frachtschiffen, BGBl. Nr. 565/1982.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12159145","since":"1998-09-01"} -->
+<!-- {"label":"§ 29","id":"NOR40069514","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
 **Übergangsbestimmungen**
-§ 29. (1) Fahrzeuge gemäß § 3 Z 8 lit. a, die vor dem 1. Jänner 1997 gebaut wurden, dürfen, wenn sie zwar nicht diesem Bundesgesetz entsprechen, aber nach den am 31. Dezember 1996 geltenden österreichischen Rechtsvorschriften gebaut wurden, bis zum 31. Dezember 2011 für den Vorschriften gemäß § 2 Z 1 lit. a unterliegende Beförderungen weiter verwendet werden, wenn sie auf dem nach den am 31. Dezember 1996 geltenden österreichischen Rechtsvorschriften erforderlichen Sicherheitsstand gehalten werden. Dasselbe gilt für die Weiterverwendung von Fahrzeugen gemäß § 3 Z 8 lit. b für den Vorschriften gemäß § 2 Z 2 lit. a unterliegende Beförderungen.
+§ 29. (1) Fahrzeuge gemäß § 3 Z 8 lit. a, die vor dem 1. Jänner 1997 gebaut wurden, dürfen, wenn sie zwar nicht diesem Bundesgesetz entsprechen, aber nach den am 31. Dezember 1996 geltenden österreichischen Rechtsvorschriften gebaut wurden, bis zum 31. Dezember 2011 für den Vorschriften gemäß § 2 Z 1 unterliegende Beförderungen weiter verwendet werden, wenn sie auf dem nach den am 31. Dezember 1996 geltenden österreichischen Rechtsvorschriften erforderlichen Sicherheitsstand gehalten werden. Dasselbe gilt für die Weiterverwendung von Fahrzeugen gemäß § 3 Z 8 lit. b für den Vorschriften gemäß § 2 Z 2 unterliegende Beförderungen.
 (2) Ungeachtet des in § 28 bestimmten Außerkrafttretens der dort genannten Rechtsvorschriften bleiben auf deren Grundlage erteilte Genehmigungen, Bewilligungen, Anerkennungen und Bestätigungen sowie ausgestellte Bescheinigungen und angebrachte Kennzeichnungen im bisherigen Ausmaß gültig. Hatten die betreffenden Erteilungen, Ausstellungen und Anbringungen eine befristete Geltung, so erlischt ihre Gültigkeit mit Fristablauf. Verlängerungen auf Grundlage dieses Bundesgesetzes oder einer Verordnung hierzu sind jedoch bei Einhaltung der Bestimmungen dieses Bundesgesetzes und der Verordnung zulässig.
-(3) Weiters bleiben als Übergangsbestimmungen in Kraft:
-- 1. § 1 Abs. 5 Z 1 des in § 28 Z 1 angeführten Bundesgesetzes bis 31. Dezember 1998 und
-- 2. § 17 der in § 28 Z 11 angeführten Verordnung bis 11. Februar 2001.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 118/2005)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40030716","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
@@ -616,22 +685,25 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 3. in allen übrigen Fällen der Bundesminister für Verkehr, Innovation und Technologie.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40043012","since":"2003-08-13"} -->
+<!-- {"label":"Art. 2","id":"NOR40069515","since":"2005-10-28"} -->
 
 **Artikel 2**
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
-**(Anm.: aus BGBl. I Nr. 63/2003, zu den §§ 2, 3, 13, 15, 21 und 22, BGBl. I Nr. 145/1998)**
-Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21. Juli 1998, S 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, unter der Notifikationsnummer 2002/350/A notifiziert.
+**(Anm.: aus BGBl. I Nr. 118/2005, zu den §§ 2, 3, 7, 11, 12a, 12b, 13, 14, 15, 15a, 16, 19, 20, 22, 23, 24, 24a, 24c, 25, 26, 27 und 29, BGBl. I Nr. 145/1998)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.7.1998, S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5.8.1998, S. 18, unter der Notifikationsnummer 2004/30/A notifiziert.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40043013","since":"2003-08-13"} -->
+<!-- {"label":"Art. 3","id":"NOR40069516","since":"2005-10-28"} -->
 
 **Artikel 3**
 **Bezugnahme auf Richtlinien**
-**(Anm.: aus BGBl. I Nr. 63/2003, zu § 2 Z 1 und 2, BGBl. I Nr. 145/1998)**
+**(Anm.: aus BGBl. I Nr. 118/2005, zu den §§ 0, 2, 3, 7, 11, 12a, 12b, 14, 15, 15a, 16, 19, 20, 21, 23, 27 und 29, BGBl. I Nr. 145/1998)**
 Es werden in österreichisches Recht umgesetzt:
-- 1. durch Artikel 1 Z 1 dieses Bundesgesetzes die Richtlinie 2003/28/EG zur vierten Anpassung der Richtlinie 94/55/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für den Gefahrguttransport auf der Strasse an den technischen Fortschritt, ABl. Nr. L 90 vom 8. April 2003, S 45 und
-- 2. durch Artikel 1 Z 2 dieses Bundesgesetzes die Richtlinie 2003/29/EG zur vierten Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt, ABl. Nr. L 90 vom 8. April 2003, S 47.
+- 1. durch Artikel 1 Z 1, 2, 4, 5, 8, 10, 13, 25 und 38 dieses Bundesgesetzes
+  - a) die Richtlinie 2004/111/EG zur fünften Anpassung der Richtlinie 94/55/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für den Gefahrguttransport auf der Straße an den technischen Fortschritt, ABl. Nr. L 365 vom 10.12.2004, S. 25 und
+  - b) die Richtlinie 2004/89/EG zur fünften Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt, ABl. Nr. L 293 vom 16.09.2004, S. 14 und
+  - c) die Richtlinie 2004/110/EG zur sechsten Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt, ABl. Nr. L 365 vom 10.12.2004, S. 24.
+- 2. durch Artikel 1 Z 1, 15, 16, 18 bis 23 und 37 dieses Bundesgesetzes die Richtlinie der Kommission 2004/112/EG zur Anpassung der Richtlinie 95/50/EG des Rates über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße an den technischen Fortschritt, ABl. Nr. L 367 vom 14.12.2004, S. 23.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40030718","since":"2002-05-25"} -->
