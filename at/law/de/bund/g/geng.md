@@ -613,6 +613,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94b. § 2 Abs. 3, § 29 Abs. 3 und § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
 
+## § 94c
+<!-- {"label":"§ 94c","id":"NOR40070231","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 94c. § 1, § 4, § 5a und § 22 in der Fassung des Handelsrechts-Änderungsgesetz, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 13 tritt mit Ablauf des 31. Dezember 2006 außer Kraft. Bestehende Genossenschaften können in ihrer Firma die Bezeichnung „registrierte Genossenschaft“ beibehalten.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
