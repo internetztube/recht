@@ -238,10 +238,11 @@ language_status: "official"
 § 29. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12039456","since":"1997-10-01"} -->
+<!-- {"label":"§ 30","id":"NOR40070522","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Inkrafttreten**
-§ 30. Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft.
+§ 30. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft.
+(2) § 22 Abs. 2, § 23 und § 24 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12039457","since":"1997-10-01"} -->
