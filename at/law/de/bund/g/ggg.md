@@ -1180,7 +1180,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40065532","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"Art. 6","id":"NOR40070524","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 ARTIKEL VI
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -1219,6 +1219,7 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 21. Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2004 tritt mit 8. Oktober 2004 in Kraft.
 - 22. § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2004 tritt mit 1. Dezember 2004 in Kraft. §§ 19 und 23 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2004 treten mit 1. Jänner 2005 in Kraft. § 15 sowie die Anmerkungen zur Tarifpost 12 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2004 treten mit 2. Jänner 2005 in Kraft; die Anmerkung 2 zur Tarifpost 12 in ihrer dadurch geänderten Fassung ist auf Anträge nach § 98 EheG anzuwenden, die nach dem 1. Jänner 2005 überreicht oder protokolliert werden.
 - 23. § 2 sowie die Tarifposten 10 und 14 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. Auf Schriften und Amtshandlungen, hinsichtlich derer der Anspruch auf die Gebühr vor dem 1. Jänner 2006 begründet wurde, sind diese Bestimmungen noch in ihrer bisherigen Fassung anzuwenden. Im Fall eines vor dem 1. Jänner 2006 gestellten Antrags auf Anerkennung als Revisionsverband ist auch dann die Tarifpost 14 Z 6 in ihrer bisherigen Fassung anzuwenden, wenn die Erledigung des Antrags nach dem 31. Dezember 2005 zur Ausfertigung an die Geschäftsstelle abgegeben wird.
+- 24. Die Tarifpost 10 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, tritt mit 1. Jänner 2007 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
