@@ -449,12 +449,6 @@ der Entziehung und Einschränkung der Beförderungsgenehmigung
 (4) Der Lenker hat den Bescheid über die Einschränkung der Beförderung oder der Beförderungsgenehmigung bei den Begleitpapieren mitzuführen und ihn auf Verlangen eines Organes des öffentlichen Sicherheitsdienstes diesem auszuhändigen.
 (5) Der Lenker gilt hinsichtlich der gemäß § 8 Abs. 8 sowie gemäß §§ 16 und 17 erlassenen Anordnungen und Bescheide als Vertreter des Beförderers, wenn nicht dieser selbst oder ein von ihm schriftlich Bevollmächtigter an der Beförderung teilnimmt.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR12159135","since":"1998-09-01"} -->
-
-**Einfahrt in den Europäischen Wirtschaftsraum**
-§ 19. Nicht im Europäischen Wirtschaftsraum registrierten oder zum Verkehr zugelassenen Straßenfahrzeugen, mit denen gefährliche Güter entgegen den Bestimmungen dieses Bundesgesetzes befördert werden, ist von den Organen des öffentlichen Sicherheitsdienstes die Einfahrt in den Europäischen Wirtschaftsraum zu verweigern. Von der Verweigerung der Einfahrt kann abgesehen werden, wenn eine Gefährdung von Personen, Sachen und der Umwelt hiedurch nicht zu erwarten ist und sonst keine Bedenken gegen die Fortsetzung der Beförderung vorliegen.
-
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40069504","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
 
