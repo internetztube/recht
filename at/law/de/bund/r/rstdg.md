@@ -735,10 +735,10 @@ Meldepflichten
 | 15. | Präsident des Obersten Gerichtshofes |
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12116592","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 65a","id":"NOR40069539","since":"2005-11-01","amended_by":"BGBl. I Nr. 121/2005"} -->
 
-Sprengelrichter
-§ 65a. (1) Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 2 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten für folgende Aufgaben einsetzen:
+**Sprengelrichter**
+§ 65a. (1) Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 3 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten für folgende Aufgaben einsetzen:
 - 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Richtern,
 - 2. Vertretung von Richtern hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
 - 3. Entlastung von Richtern, in deren Gerichtsabteilungen Rückstände bestehen oder zu entstehen drohen,
