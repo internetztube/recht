@@ -733,9 +733,10 @@ zurückzuführen ist.
 § 103. Das Seilbahnunternehmen ist verpflichtet, gegen die Folgen der gesetzlichen Haftpflicht eine entsprechende Haftpflichtversicherung abzuschließen und der Behörde im Rahmen des Betriebsbewilligungsverfahrens nachzuweisen.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40046232","since":"2003-11-22"} -->
+<!-- {"label":"§ 104","id":"NOR40069585","since":"2005-11-01","amended_by":"BGBl. I Nr. 123/2005"} -->
 
-§ 104. Das Seilbahnunternehmen hat dem Bundesminister für Verkehr, Innovation und Technologie die für die Seilbahnstatistik notwendigen Angaben rechtzeitig und vollständig zu liefern.
+§ 104. (1) Das Seilbahnunternehmen hat dem Bundesminister für Verkehr, Innovation und Technologie die für die Seilbahnstatistik notwendigen Angaben rechtzeitig und vollständig zu liefern.
+(2) Das Seilbahnunternehmen ist verpflichtet, Unfälle und Störungen im Seilbahnbetrieb der Unfalluntersuchungsstelle des Bundes (§ 3 Unfalluntersuchungsgesetz, BGBl. I Nr. 123/2005) unverzüglich zu melden. Der Bundesminister für Verkehr, Innovation und Technologie hat den Umfang und die Form der Meldungen der Seilbahnunternehmen durch Verordnung zu bestimmen.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40046233","since":"2003-11-22"} -->
