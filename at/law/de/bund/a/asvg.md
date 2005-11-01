@@ -800,7 +800,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 31 Abs. 9).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40066280","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 31c","id":"NOR40070787","since":"2005-11-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Krankenscheinersatz**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die ecard) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
@@ -810,8 +810,10 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 - 3. Bezieherinnen und Beziehern von Sonderunterstützung nach § 1 Abs. 1 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973,
 - 4. Personen, die eine einkommensabhängige Rentenleistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz beziehen,
 - 5. in der Krankenversicherung der Kriegshinterbliebenen sowie in der Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz versicherten Personen,
-- 6. Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 hievon befreit sind und
-- 7. als Angehörige geltenden Kindern (§ 123 Abs. 2 Z 2 bis 6) und von Angehörigen der Personen nach Z 1 bis 4.
+- 6. Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 hievon befreit sind,
+- 7. Versicherten nach § 8 Abs. 1 Z 4,
+- 8. Versicherten nach § 8 Abs. 1 Z 1 lit. c,
+- 9. als Angehörige geltenden Kindern (§ 123 Abs. 2 Z 2 bis 6) und von Angehörigen der Personen nach Z 1 bis 4, 7 und 8.
 (3) Das Service-Entgelt für ein Kalenderjahr ist jeweils am 15. November des vorangegangenen Jahres, erstmals am 15. November 2005, fällig und vom Versicherten/von der Versicherten für sich und seine/ihre Angehörigen einzuheben durch
 - 1. den Dienstgeber/die Dienstgeberin von in einem Beschäftigungsverhältnis (Dienst-, Lehr- oder Ausbildungsverhältnis) stehenden Personen,
 - 2. das Arbeitsmarktservice von krankenversicherten Leistungsbezieherinnen und Leistungsbeziehern nach dem AlVG,
