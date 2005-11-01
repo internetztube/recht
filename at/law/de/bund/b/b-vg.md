@@ -1011,9 +1011,9 @@ Artikel 88. (1) In der Gerichtsverfassung wird eine Altersgrenze bestimmt, nach 
 (3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstandes oder der höheren Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige Gericht stattfinden.
 
 ## Art. 88a
-<!-- {"label":"Art. 88a","id":"NOR40045804","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 88a","id":"NOR40069537","since":"2005-11-01","amended_by":"BGBl. I Nr. 121/2005"} -->
 
-Artikel 88a. Die Gerichtsverfassung kann bestimmen, dass bei einem übergeordneten Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 2 vH der bei den nachgeordneten Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten Gerichten wird von dem durch die Gerichtsverfassung hiezu berufenen Senat des übergeordneten Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneter Gerichte und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
+Artikel 88a. Die Gerichtsverfassung kann bestimmen, dass bei einem übergeordneten Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 3 vH der bei den nachgeordneten Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten Gerichten wird von dem durch die Gerichtsverfassung hiezu berufenen Senat des übergeordneten Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneter Gerichte und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
 
 ## Art. 89
 <!-- {"label":"Art. 89","id":"NOR40045805","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
