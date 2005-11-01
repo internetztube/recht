@@ -1660,7 +1660,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40067382","since":"2005-08-12","amended_by":"BGBl. I Nr. 98/2005"} -->
+<!-- {"label":"§ 173","id":"NOR40069579","since":"2005-11-01","amended_by":"BGBl. I Nr. 123/2005"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1683,6 +1683,8 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (17) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2004 dürfen bereits vor dem 1. Jänner 2005 bzw. 1. März 2005 erlassen werden, sie dürfen jedoch frühestens mit diesen Tagen in Kraft gesetzt werden.
 (18) § 24a Abs. 1, § 57a Abs. 1, § 142 samt Überschrift und § 169 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005, treten mit 1. August 2005 in Kraft.
 (19) § 136 samt Überschrift, § 169 Abs. 4 und § 174a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005, treten mit 1. Jänner 2006 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005 dürfen bereits vor dem 1. Jänner 2006 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
+(20) § 137 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2005 tritt mit 1. Jänner 2006 in Kraft. § 137 Abs. 7 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
+(21) § 12 Abs. 1, § 18, § 132 Abs. 2, § 136 Abs. 2 bis 5 und § 137 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2005, treten mit 2. Jänner 2006 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
