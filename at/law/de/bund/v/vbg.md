@@ -734,17 +734,17 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 (7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40060257","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40080154","since":"2005-11-01","amended_by":"BGBl. I Nr. 117/2006"} -->
 
 Heimaturlaub
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
 (2) Heimaturlaub gebührt an Stelle des Erholungsurlaubes nach einer ununterbrochenen Verwendungsdauer
-- 1. von jeweils zwölf Monaten in Abidjan, Abu Dhabi, Addis Abeba, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Lagos, Manila, Maskat, Mexiko, New Delhi, Peking, Rio de Janeiro, Riyadh, Sao Paulo, Shanghai, Teheran oder Tripolis,
+- 1. von jeweils zwölf Monaten in Abidjan, Abu Dhabi, Abuja, Addis Abeba, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Maskat, Mexiko, New Delhi, Peking, Rio de Janeiro, Riyadh, Sao Paulo, Shanghai, Teheran oder Tripolis,
 - 2. von jeweils 18 Monaten in Algier, Amman, Ankara, Beirut, Buenos Aires, Caracas, Harare, Kairo, Lima, Nairobi, Rabat, Santa Fe de Bogota, Santiago, Seoul oder Tokio oder
 - 3. von jeweils 24 Monaten an einem sonstigen Dienstort außerhalb Europas.
 Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzurlaub) unterbrochen.
 (3) Wird ein außerhalb Europas verwendeter Vertragsbediensteter unmittelbar an einen anderen außerhalb Europas gelegenen Dienstort versetzt, ist eine seit dem Dienstantritt oder seit dem letzten Heimaturlaub verbliebene restliche Verwendungsdauer am früheren Dienstort der Verwendungsdauer am neuen Dienstort im Verhältnis der nach Abs. 2 Z 1 bis 3 jeweils in Betracht kommenden Monate hinzuzuzählen.
-(4) Das Ausmaß des Heimaturlaubes beträgt 240 Stunden, jedoch im Fall einer Verwendung in Jakarta, Lagos, Maskat und Riyadh 320 Stunden.
+(4) Das Ausmaß des Heimaturlaubes beträgt 240 Stunden, jedoch im Fall einer Verwendung in Abuja, Jakarta, Maskat und Riyadh 320 Stunden.
 (5) Wird ein Vertragsbediensteter vor Ablauf der jeweils erforderlichen Verwendungsdauer gemäß Abs. 2 von einem außerhalb Europas gelegenen Dienstort an einen Dienstort innerhalb Europas versetzt, so gebührt ihm, sofern seit dem letzten Entstehen des Anspruches auf Heimaturlaub seine ununterbrochene Verwendung an Dienstorten gemäß Abs. 2 Z 1 mindestens acht Monate und an Dienstorten gemäß Abs. 2 Z 2 oder 3 mindestens ein Jahr gedauert hat, ein Heimaturlaub im entsprechenden aliquoten Ausmaß.
 (6) Entsteht der Anspruch auf Heimaturlaub in einem Kalenderjahr, für das der Erholungsurlaub bereits ganz oder teilweise verbraucht wurde, so verringert sich das Ausmaß des Heimaturlaubes um die bereits als Erholungsurlaub verbrauchte Zeit.
 (7) Die §§ 27a Abs. 9 und 10, 27b, 27e Abs. 1 und 27f bis 28 gelten auch für den Heimaturlaub.
