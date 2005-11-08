@@ -43,11 +43,11 @@ language_status: "official"
 - 6. Theologie.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40046280","since":"2003-11-05","amended_by":"BGBl. II Nr. 517/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40070885","since":"2005-11-08","amended_by":"BGBl. II Nr. 362/2005"} -->
 
-Bestellung der Mitglieder
-§ 4. (1) Die Mitglieder der Kommission werden vom Bundeskanzler auf zwei Jahre bestellt. Wiederbestellungen sind zulässig; maximal jedoch auf insgesamt sechs Jahre.
-(2) Aus dem Kreis der Mitglieder bestellt der Bundeskanzler den Vorsitzenden der Kommission und einen Stellvertreter des Vorsitzenden auf zwei Jahre.
+**Bestellung der Mitglieder**
+§ 4. (1) Die Mitglieder der Kommission werden vom Bundeskanzler auf zwei Jahre bestellt. Wiederbestellungen sind zulässig.
+(2) Aus dem Kreis der Mitglieder bestellt der Bundeskanzler den Vorsitzenden der Kommission und zwei Stellvertreter des Vorsitzenden auf zwei Jahre.
 (3) Die Mitgliedschaft in der Kommission ist ein unbesoldetes Ehrenamt. Es besteht jedoch Anspruch auf Ersatz der Reiseaufwendungen.
 
 ## § 5
