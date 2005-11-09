@@ -3215,7 +3215,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40065506","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 107","id":"NOR40070355","since":"2005-11-09","amended_by":"BGBl. I Nr. 124/2005"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3270,6 +3270,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (46) § 2 Z 59 und 60, § 66, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2005 treten mit 1. Juni 2005 in Kraft.
 (47) § 22 Abs. 6c, § 22c Abs. 4, § 23 Abs. 1 Z 2, Abs. 7 Z 5, Abs. 8 Z 1 und Abs. 8a Z 1, § 30 Abs. 7, Abs. 8, Abs. 9 und Abs. 10, § 39 Abs. 2a, § 42 Abs. 2 Z 2 und Abs. 6, der Entfall von § 43 Abs. 3, § 44 Abs. 1, 4 und 5a, der Entfall von § 63 Abs. 1a und Abs. 1b, § 63 Abs. 1c, Abs. 2, Abs. 3, Abs. 4 Z 2 bis 4, Abs. 5, Abs. 6, Abs. 6a und Abs. 7, § 65 Abs. 1 und Abs. 3a, § 68 Abs. 1, § 70 Abs. 1, § 73 Abs. 1 Z 15, § 75 Abs. 3 und Abs. 5a, § 93a Abs. 4 und 5, § 98 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2005 treten mit 1. Juli 2005 in Kraft. § 102a Abs. 8 tritt mit 1. Juli 2005 außer Kraft.
 (48) § 61 Abs. 2, § 62 Z 4 und 6a und § 62a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. § 62 Z 2 und § 63 Abs. 8 treten mit 1. Jänner 2006 außer Kraft.
+(49) § 21 Abs. 1 Z 3 und § 23 Abs. 5 fünfter Satz in der Fassung des Handelsrechts-Änderungsgesetzes – HaRÄG, BGBl. I Nr. 120/2005 (Anm.: richtig: in der Fassung BGBl. I Nr. 124/2005), treten mit 1. Jänner 2007 in Kraft. § 21 Abs. 1 Z 4 und § 23 Abs. 3 Z 1 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
