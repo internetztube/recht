@@ -18,13 +18,11 @@ language_status: "official"
 § 1. Im Interesse der Förderung des Tourismus wird der Regionalverband Leithaauen errichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12006333","since":"1997-05-27","amended_by":"LGBl. Nr. 24/1997"} -->
+<!-- {"label":"§ 2","id":"LBG40005998","since":"2005-11-11","amended_by":"LGBl. Nr. 92/2005"} -->
 
 § 2. Diesem Regionalverband gehören die örtlichen Tourismusverbände der Gemeinden
 Deutsch Jahrndorf
-Edelstal
 Gattendorf
-Kittsee
 Neudorf bei Parndorf
 Nickelsdorf
 Pama
