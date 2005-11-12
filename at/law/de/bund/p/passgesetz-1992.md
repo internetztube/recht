@@ -322,7 +322,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40032790","since":"2002-07-17","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40070371","since":"2005-11-12","amended_by":"BGBl. I Nr. 125/2005"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -333,6 +333,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (5) Reisepässe und Passersätze, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 44/2001 ausgestellt wurden, gelten bis zur Ausstellung eines neuen Reisedokumentes, sofern sie jedoch eine Gültigkeitsdauer vorsehen, bis zum Ablauf der Gültigkeitsdauer, als Reisedokumente weiter.
 (6) Die §§ 3 Abs. 3, 11a, 15a Abs. 1 und Abs. 2 Z 2, 16 Abs. 2 und 3, 18 Abs. 1, 19 Abs. 6 und 7, 22a, 22b Abs. 1 und 2 und 22c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2001 treten mit 1. Mai 2001 in Kraft, die §§ 3 Abs. 4 und 19 Abs. 2 in der Fassung desselben Bundesgesetzes treten mit 1. Oktober 2001 in Kraft; § 22b Abs. 4 tritt mit Ablauf des 30. April 2001 außer Kraft.
 (7) Die §§ 16 Abs. 1 Z 1, 19 Abs. 5, 20 Abs. 5 und 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Februar 2003 in Kraft. Reisepässe, Personalausweise und Sammelreisepässe, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 104/2002 von einer Bundespolizeidirektion ausgestellt wurden, behalten auch nach In-Kraft-Treten dieses Bundesgesetzes ihre Gültigkeit.
+(8) § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2005 tritt mit 26. Oktober 2005 in Kraft.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12065323","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
