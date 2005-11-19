@@ -501,11 +501,12 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (4) Die auf Grund des Kostenersatzes nach Abs. 2 für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind nach Abzug des laufenden Aufwandes des Bundes für den Betrieb des Adressregisters den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im nachhinein zu überweisen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12147478","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
+<!-- {"label":"§ 48","id":"NOR40070648","since":"2005-11-19","amended_by":"BGBl. I Nr. 136/2005"} -->
 
-§ 48. (1) Die Vermessungsbehörden sind, soweit nicht militärische Interessen entgegenstehen, berechtigt, neben den im § 47 angeführten Auszügen, Abschriften und Kopien sonstige Auszüge und Kopien von vermessungstechnischen Unterlagen, Luftbilder, Vordrucke, staatliche Landkarten und Kopien von Grundlagen staatlicher Landkarten gegen Kostenersatz abzugeben sowie die Verwertung gegen angemessene Vergütung zu gestatten.
-(2) Die Verkaufspreise und die Vergütungen gemäß Abs. 1 sind vom Bundesamt für Eich- und Vermessungswesen kostendeckend festzusetzen.
-(3) Das Bundesamt für Eich- und Vermessungswesen ist überdies berechtigt, Messungsaufnahmen aus Zivilluftfahrzeugen im Fluge gegen Kostenersatz durchzuführen.
+§ 48. (1) Neben den in § 47 angeführten Auszügen, Abschriften und Kopien sowie den in § 47a genannten Abfragen und Auszügen werden die im Rahmen der Aufgabenerfüllung der Landesvermessung gemäß § 1 erstellten raum- und ortsbezogenen Daten (Geobasisdaten) als Standardprodukte und nach Maßgabe der vorhandenen technischen Möglichkeiten im Rahmen von Geoinformationsdiensten abgegeben.
+(2) Einschränkungen sind aus den in § 2 Abs. 3 und § 3 des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005, angeführten Gründen zulässig.
+(3) Für die Abgabe von Geobasisdaten, die Geobasisdienste und die Verwertung der Geobasisdaten ist eine angemessene Vergütung zu entrichten. Die Vergütung in Standardentgelten und die Nutzungsbedingungen sind vom Bundesamt für Eich- und Vermessungswesen festzulegen. Die Standardentgelte haben grundsätzlich den zusätzlichen Aufwand für die Reproduktion und Verbreitung der Geobasisdaten abzudecken.
+(4) Das Bundesamt für Eich- und Vermessungswesen ist überdies berechtigt, Messungsaufnahmen aus Zivilluftfahrzeugen im Fluge gegen Kostenersatz durchzuführen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12147479","since":"1969-01-01"} -->
@@ -603,8 +604,8 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 58. (Anm.: Änderung des Gebührengesetzes 1957, BGBl. Nr. 267/1957)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40050148","since":"2004-02-28","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 59","id":"NOR40070652","since":"2005-11-19","amended_by":"BGBl. I Nr. 136/2005"} -->
 
-§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 3 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs. 6 und 7, 39, 43 Abs. 3, 44 Abs. 2, 45, 47 Abs. 3 und 52 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 14 und 48 Abs. 1 im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
+§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 3 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs. 6 und 7, 39, 43 Abs. 3, 44 Abs. 2, 45, 47 Abs. 3 und 52 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich des § 14 im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
 (2) Mit der Vollziehung der §§ 12 Abs. 3, 25 Abs. 4, 49, 50 und 53 bis 56 ist der Bundesminister für Justiz, hinsichtlich des § 53 Z 2, soweit es sich um die Gebührenbefreiung handelt, im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung des § 58 ist der Bundesminister für Finanzen betraut.
