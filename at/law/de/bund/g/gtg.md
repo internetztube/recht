@@ -13,14 +13,14 @@ language_status: "official"
 # Gentechnikgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12137644","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40070585","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Ziel des Gesetzes**
 § 1. Ziel dieses Bundesgesetzes ist es,
 - 1. die Gesundheit des Menschen einschließlich seiner Nachkommenschaft vor Schäden zu schützen, die
-  - a) unmittelbar durch Eingriffe am menschlichen Genom, durch Genanalysen am Menschen oder durch Auswirkungen gentechnisch veränderter Organismen auf den Menschen oder
+  - a) unmittelbar durch Eingriffe am menschlichen Genom, durch genetische Analysen am Menschen oder durch Auswirkungen gentechnisch veränderter Organismen auf den Menschen oder
   - b) mittelbar durch Auswirkungen gentechnisch veränderter Organismen auf die Umwelt entstehen können, sowie
 die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch gentechnisch veränderte Organismen zu schützen und dadurch ein hohes Maß an Sicherheit für den Menschen und die Umwelt zu gewährleisten und
 - 2. die Anwendungen der Gentechnik zum Wohle des Menschen durch Festlegung eines rechtlichen Rahmens für deren Erforschung, Entwicklung und Nutzung zu fördern.
@@ -48,7 +48,7 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
 (4) Die Verwendung von GVO im Rahmen einer gemäß § 77 zu genehmigenden klinischen Prüfung zum Zweck der somatischen Gentherapie gilt nicht als Freisetzung im Sinn dieses Bundesgesetzes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40057784","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40070587","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Grundsätze**
 § 3. Bei der Vollziehung dieses Bundesgesetzes sind die folgenden Grundsätze zu beachten:
@@ -56,10 +56,10 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
 - 2. Der Forschung auf dem Gebiet der Gentechnik und der Umsetzung ihrer Ergebnisse sind unter Beachtung der Sicherheit (§ 1 Z 1) keine unangemessenen Beschränkungen aufzuerlegen (Zukunftsprinzip).
 - 3. Die Freisetzung von GVO darf nur stufenweise erfolgen, indem die Einschließung der GVO stufenweise gelockert und deren Freisetzung nur ausgeweitet werden darf, wenn die Bewertung der vorhergegangenen Stufe ergibt, daß die nachfolgende Stufe mit dem Vorsorgeprinzip vereinbar erscheint (Stufenprinzip).
 - 4. Die Öffentlichkeit ist nach Maßgabe dieses Bundesgesetzes in die Vollziehung einzubinden, um deren Information und Mitwirkung sicherzustellen (demokratisches Prinzip).
-- 5. Bei Genanalysen und Gentherapien am Menschen ist auf die Wahrung der Menschenwürde Bedacht zu nehmen; der Verantwortung des Menschen für Tier, Pflanze und Ökosystem ist Rechnung zu tragen (ethisches Prinzip).
+- 5. Bei genetische Analysen und Gentherapien am Menschen ist auf die Wahrung der Menschenwürde Bedacht zu nehmen; der Verantwortung des Menschen für Tier, Pflanze und Ökosystem ist Rechnung zu tragen (ethisches Prinzip).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40057785","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40070588","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Sinne dieses Bundesgesetzes bedeuten:
@@ -84,14 +84,14 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
   - b) der Sicherheitsstufe 2: bis zu 100 Liter Kulturvolumen
   - c) der Sicherheitsstufen 3 und 4: bis zu 10 Liter Kulturvolumen
 und Arbeiten mit gentechnisch veränderten Pflanzen und Tieren;
-- 10. (Anm.: aufgehoben durch BGBl. I Nr. 94/2002)
+(Anm.: Z 10 aufgehoben durch BGBl. I Nr. 94/2002)
 - 11. Arbeiten im großen Maßstab: alle anderen als die unter Z 9 angeführten Arbeiten mit GVM;
 - 12. Unfall bei Arbeiten mit GVO im geschlossenen System: jedes Vorkommnis, das eine Kontamination mit oder eine bedeutende, mißbräuchliche oder unbeabsichtigte Vermehrung von gentechnisch veränderten Organismen oder Organismen, die unmittelbar in Arbeiten mit GVO einbezogen sind, außerhalb des geschlossenen Systems in einem Ausmaß mit sich bringt, das nach dem Stand von Wissenschaft und Technik in Anbetracht der Menge und der Eigenschaften dieser Organismen zu einer Gefährdung der Sicherheit (§ 1 Z 1) führen kann;
 - 13. Unfall im Zuge von Freisetzungen: jede unvorhergesehene Abweichung vom geplanten Versuchsablauf, bei der es zu einer Vermehrung von GVO über den vorgesehenen Versuchsbereich hinaus in einer solchen Weise kommt, daß sie nach dem Stand von Wissenschaft und Technik in Anbetracht der Menge und Eigenschaften dieser Organismen oder ihres genetischen Materials zu einer Gefährdung der Sicherheit (§ 1 Z 1) führen kann;
 - 14. Vektoren: Trägermoleküle und Trägermikroorganismen für das Einfügen von Nukleinsäuresequenzen in Zellen;
 - 15. Transgene Tiere: Tiere, die durch Einfügen eines oder mehrerer Gene in die Keimbahn oder durch Deletion eines oder mehrerer Gene aus der Keimbahn entstehen;
 - 16. Anwendungen von GVO an Tieren: Arbeiten mit GVO an Tieren;
-- 17. Arbeiten mit GVM zu Entwicklungszwecken: Arbeiten der Sicherheitsstufe 3 im großen Maßstab zur Entwicklung oder Steigerung der Effizienz von Produktionsverfahren bis zur Markteinführung des Produkts oder - sofern diese zeitlich vorangehen - bis zur ersten Registrierung oder Zulassung des Produktes im In- oder Ausland;
+- 17. Arbeiten mit GVM zu Entwicklungszwecken: Arbeiten der Sicherheitsstufe 3 im großen Maßstab zur Entwicklung oder Steigerung der Effizienz von Produktionsverfahren bis zur Markteinführung des Produkts oder sofern diese zeitlich vorangehen bis zur ersten Registrierung oder Zulassung des Produktes im In- oder Ausland;
 - 18. Betreiber: eine natürliche oder juristische Person oder eine Personengesellschaft des Handelsrechtes oder eine Erwerbsgesellschaft, die unter ihrem Namen eine gentechnische Anlage betreibt oder Arbeiten mit GVO oder Freisetzungen durchführt;
 - 19. Biologische Sicherheitsmaßnahmen: die Anwendung von nach dem Stand von Wissenschaft und Technik anerkannten Maßnahmen oder Systemen, die außerhalb des Verwendungsortes die Vermehrungsfähigkeit von GVO oder den Transfer von gentechnisch veränderter Nukleinsäure ausschließen oder zumindest minimieren;
 - 20. Freisetzung (Freisetzen): das absichtliche Ausbringen von GVO, einer Kombination von GVO oder einer Kombination von GVO mit anderen Organismen aus einem geschlossenen System in die Umwelt, sofern dies nicht im Rahmen einer Genehmigung zum In-Verkehr-Bringen zulässig ist.
@@ -100,8 +100,8 @@ und Arbeiten mit gentechnisch veränderten Pflanzen und Tieren;
   - b) nicht Gegenstand einer gemäß diesem Bundesgesetz genehmigungspflichtigen Freisetzung sein sollen oder
   - c) nicht für wissenschaftliche Zwecke einschließlich klinischer Prüfungen bestimmt sind;
 - 22. Keimbahn: die Gesamtheit der Zellenfolge, aus der Keimzellen hervorgehen, und die Keimzellen selbst;
-- 23. Genanalyse: die molekulargenetische Untersuchung an Chromosomen, Genen und DNS-Abschnitten eines Menschen zur Feststellung von Mutationen;
-- 24. Somatische Gentherapie am Menschen: Anwendung des somatischen Gentransfers dh., der gezielten Einbringung isolierter exprimierbarer Nukleinsäuren in somatische Zellen im Menschen, oder die Anwendung derart außerhalb des menschlichen Organismus veränderter Zellen am Menschen. Ein mit einer somatischen Gentherapie behandelter Mensch gilt nicht als GVO.
+- 23. Genetische Analyse: Laboranalyse, die zu Aussagen über konkrete Eigenschaften hinsichtlich Anzahl, Struktur oder Sequenz von Chromosomen, Genen oder DNA – Abschnitten oder von Produkten der DNA und deren konkrete chemische Modifikationen führt, und die damit nach dem Stand von Wissenschaft und Technik Aussagen über einen Überträgerstatus, ein Krankheitsrisiko, eine vorliegende Krankheit oder einen Krankheits- oder Therapieverlauf an einem Menschen ermöglicht.
+- 24. Somatische Gentherapie am Menschen: Anwendung der gezielten Einbringung isolierter exprimierbarer Nukleinsäuren in somatische Zellen im Menschen, die zur Expression der eingebrachten Nukleinsäuren führt, oder die Anwendung derart außerhalb des menschlichen Organismus gentechnisch veränderter somatischer Zellen oder Zellverbände am Menschen. Ein mit einer somatischen Gentherapie behandelter Mensch gilt nicht als GVO.
 Bei allen personenbezogenen Formulierungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 5
@@ -835,10 +835,10 @@ festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlage
 (3) Der Bundesminister für Gesundheit und Frauen hat nach Anhörung der Gentechnikkommission einen Vorschlag gemäß Abs. 2 zu erstatten, sobald abzusehen ist, daß solche Erzeugnisse in Österreich gewerbsmäßig in den Verkehr gebracht werden könnten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12137707","since":"1995-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40070592","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **IV. ABSCHNITT**
-**Genanalyse und Gentherapie am Menschen**
+**Genetische Analysen und Gentherapie am Menschen**
 **Verbot von Eingriffen in das Erbmaterial der menschlichen Keimbahn**
 § 64. Für Eingriffe in die menschliche Keimbahn gilt das Verbot des § 9 Abs. 2 Fortpflanzungsmedizingesetz, BGBl. Nr. 275/1992.
 
@@ -894,11 +894,11 @@ bestimmte Zwecke
 (2) Die Beratung muß die sachbezogene umfassende Erörterung aller Untersuchungsergebnisse und medizinischen Tatsachen sowie deren soziale und psychische Konsequenzen umfassen und darf im Falle einer pränatalen Genanalyse keinesfalls direktiv erfolgen. Dabei ist auf die Zweckmäßigkeit einer zusätzlichen nichtmedizinischen Beratung durch einen Psychotherapeuten oder Sozialarbeiter hinzuweisen; konkrete Hinweise auf solche Beratungsmöglichkeiten sind in Schriftform anzubieten.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12137713","since":"1995-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR40070602","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Einbeziehung von Verwandten**
-§ 70. Der die Genanalyse veranlassende Arzt hat,
-- 1. wenn zur Beurteilung des Ergebnisses einer Genanalyse die Einbeziehung von Verwandten der untersuchten Person erforderlich ist, oder
+§ 70. Der die genetische Analyse veranlassende Arzt hat,
+- 1. wenn zur Beurteilung des Ergebnisses einer genetischen Analyse die Einbeziehung von Verwandten der untersuchten Person erforderlich ist, oder
 - 2. wenn anzunehmen ist, daß eine ernste Gefahr einer Erkrankung von Verwandten der untersuchten Person besteht,
 der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandten zu einer humangenetischen Untersuchung und Beratung zu raten.
 
@@ -1082,29 +1082,29 @@ verursacht worden ist.
 § 80. Zur Beratung über alle sich aus der Vollziehung dieses Gesetzes ergebenden Fragen und zur Erstellung des Gentechnikbuches werden beim Bundesministerium für Gesundheit und Frauen die Gentechnikkommission (Kommission) und ihre wissenschaftlichen Ausschüsse eingerichtet.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40057840","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 81","id":"NOR40070641","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-Zusammensetzung der Gentechnikkommission
+**Zusammensetzung der Gentechnikkommission**
 § 81. (1) Der Kommission haben anzugehören:
 - 1. Der Kommission haben anzugehören:
   - a) zwei Vertreter des Bundesministeriums für Gesundheit und Frauen, davon eine Expertin für Frauenangelegenheiten,
   - b) zwei Vertreter des Bundesministeriums für Wirtschaft und Arbeit, davon ein Experte für den Bereich Arbeitnehmerschutz,
   - c) zwei Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, davon je einer aus den Bereichen Landwirtschaft und Umwelt,
-  - d) ein Vertreter des Bundesministeriums für Bildung, Wissenschaft und Kultur -
+  - d) ein Vertreter des Bundesministeriums für Bildung, Wissenschaft und Kultur
 das Vorschlagsrecht haben die entsendenden Bundesminister.
   - 2. a) ein Vertreter der Bundesarbeitskammer,
   - b) ein Vertreter des Österreichischen Gewerkschaftsbundes,
   - c) ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
-  - d) ein Vertreter der Wirtschaftskammer Österreich - das Vorschlagsrecht haben die entsendenden Organisationen;
-- 3. je ein Vertreter der wissenschaftlichen Ausschüsse - das Vorschlagsrecht haben die entsendenden Ausschüsse;
+  - d) ein Vertreter der Wirtschaftskammer Österreich das Vorschlagsrecht haben die entsendenden Organisationen;
+- 3. je ein Vertreter der wissenschaftlichen Ausschüsse das Vorschlagsrecht haben die entsendenden Ausschüsse;
 - 4. acht Sachverständige, die über Erfahrungen in den Bereichen der Mikrobiologie, Zellbiologie, Virologie, Molekularbiologie, Hygiene, Ökologie, Sicherheitstechnik und Soziologie verfügen. Jeder der genannten Bereiche muß durch mindestens einen Sachverständigen vertreten sein. Mindestens fünf dieser Experten müssen mit GVO gearbeitet haben; das Vorschlagsrecht hat die österreichische Akademie der Wissenschaften;
 - 5. je ein Sachverständiger für Fragen der Molekularbiologie über Vorschlag der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes;
-  - 6. a) ein Vertreter der wissenschaftlichen Philosophie - das Vorschlagsrecht hat die österreichische Rektorenkonferenz,
+  - 6. a) ein Vertreter der wissenschaftlichen Philosophie das Vorschlagsrecht hat die österreichische Rektorenkonferenz,
   - b) ein Vertreter einer theologischen Fakultät das Vorschlagsrecht haben die theologischen Fakultäten Österreichs,
-  - c) ein Arzt - das Vorschlagsrecht haben die drei medizinischen Fakultäten Österreichs,
-  - d) eine mit Umweltproblemen vertraute Person - das Vorschlagsrecht hat das Umweltbundesamt,
+  - c) ein Arzt das Vorschlagsrecht haben die drei medizinischen Universitäten Österreichs,
+  - d) eine mit Umweltproblemen vertraute Person das Vorschlagsrecht hat das Umweltbundesamt,
   - e) ein Vertreter, der durch die Österreichische Arbeitsgemeinschaft für Rehabilitation vorzuschlagen ist.
-(2) Die Mitglieder der Kommission sind vom Bundesminister für Gesundheit und Frauen auf Grund der Vorschläge gemäß Abs. 1 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls für fünf Jahre - ein Ersatzmitglied zu bestellen; das Vorschlagsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
+(2) Die Mitglieder der Kommission sind vom Bundesminister für Gesundheit und Frauen auf Grund der Vorschläge gemäß Abs. 1 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist ebenfalls für fünf Jahre ein Ersatzmitglied zu bestellen; das Vorschlagsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40057841","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
@@ -1129,14 +1129,14 @@ das Vorschlagsrecht haben die entsendenden Bundesminister.
 - 3. die Erstellung des Berichts über die Anwendung der Gentechnik (§ 99 Abs. 5).
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40057842","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 85","id":"NOR40070639","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Ständige wissenschaftliche Ausschüsse**
 § 85. (1) Der Bundesminister für Gesundheit und Frauen hat als wissenschaftliche Ausschüsse der Kommission
 - 1. einen wissenschaftlichen Ausschuß für Arbeiten mit GVO im geschlossenen System,
 - 2. einen wissenschaftlichen Ausschuß für Freisetzungen und Inverkehrbringen und
-- 3. einen wissenschaftlichen Ausschuß für Genanalyse und Gentherapie am Menschen einzurichten.
-(2) Die Mitglieder der wissenschaftlichen Ausschüsse sind vom Bundesminister für Gesundheit und Frauen auf Grund der Vorschläge gemäß §§ 86 bis 89 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls auf fünf Jahre - ein Ersatzmitglied zu bestellen; das Nominierungsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
+- 3. einen wissenschaftlichen Ausschuß für genetische Analyse und Gentherapie am Menschen einzurichten.
+(2) Die Mitglieder der wissenschaftlichen Ausschüsse sind vom Bundesminister für Gesundheit und Frauen auf Grund der Vorschläge gemäß §§ 86 bis 89 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist ebenfalls auf fünf Jahre ein Ersatzmitglied zu bestellen; das Nominierungsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40057843","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
@@ -1216,10 +1216,10 @@ zuzuziehen.
 § 90. Der Bundesminister für Gesundheit und Frauen hat für jeden wissenschaftlichen Ausschuß einen Bediensteten seines Bundesministeriums zum Vorsitzenden zu bestellen; dieser hat beratende Stimme. Für den Fall der Verhinderung des Vorsitzenden hat der Bundesminister für Gesundheit und Frauen für dessen Vertretung zu sorgen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12137734","since":"1994-07-13"} -->
+<!-- {"label":"§ 91","id":"NOR40070642","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Beschlußfassung in den wissenschaftlichen Ausschüssen über Anmeldungen und Anträge**
-§ 91. (1) Der zuständige wissenschaftliche Ausschuß hat der Behörde im Fall von Anmeldungen und Anträgen für Arbeiten mit GVO gemäß dem II. Abschnitt sowie im Fall von Anträgen für Freisetzungen von GVO in die Umwelt und von Anträgen für das Inverkehrbringen von Erzeugnissen gemäß dem III. Abschnitt binnen zehn Tagen ab Befassung durch die Behörde, in den Fällen, wo eine Anhörung stattzufinden hat, binnen zehn Tagen nach Beendigung der Anhörung, und im Fall von Anträgen betreffend Genanalyse und somatische Gentherapie am Menschen gemäß dem IV. Abschnitt längstens binnen 20 Tagen ab Befassung durch die Behörde ein begründetes Gutachten zu der Anmeldung bzw. zu dem Antrag schriftlich zu übermitteln.
+§ 91. (1) Der zuständige wissenschaftliche Ausschuß hat der Behörde im Fall von Anmeldungen und Anträgen für Arbeiten mit GVO gemäß dem II. Abschnitt sowie im Fall von Anträgen für Freisetzungen von GVO in die Umwelt und von Anträgen für das Inverkehrbringen von Erzeugnissen gemäß dem III. Abschnitt binnen zehn Tagen ab Befassung durch die Behörde, in den Fällen, wo eine Anhörung stattzufinden hat, binnen zehn Tagen nach Beendigung der Anhörung, und im Fall von Anträgen betreffend genetische Analyse und somatische Gentherapie am Menschen gemäß dem IV. Abschnitt längstens binnen 20 Tagen ab Befassung durch die Behörde ein begründetes Gutachten zu der Anmeldung bzw. zu dem Antrag schriftlich zu übermitteln.
 (2) Zur Vorbereitung des Gutachtens des wissenschaftlichen Ausschusses erstellen zwei nach den Bestimmungen der Geschäftsordnung ausgewählte Berichterstatter einen Vorschlag für das abzugebende Gutachten. Der wissenschaftliche Ausschuß entscheidet mit einfacher Mehrheit. Die Abstimmung kann auch schriftlich erfolgen; wird auf diese Weise bis vier Tage vor Ablauf der gemäß Abs. 1 genannten Fristen kein Gutachten angenommen, so ist vom Vorsitzenden jedenfalls eine Sitzung einzuberufen.
 (3) Wird innerhalb der in Abs. 1 genannten Fristen ein Gutachten vom wissenschaftlichen Ausschuß nicht angenommen, sind der Vorschlag der Berichterstatter und das Protokoll der Sitzung unverzüglich der Behörde vorzulegen.
 
@@ -1287,17 +1287,17 @@ zu enthalten.
 § 98. Für die laufenden Geschäfte der Kommission und ihrer Ausschüsse ist beim Bundesministerium für Gesundheit und Frauen eine Geschäftsstelle einzurichten. Diese ist von einem rechtskundigen Beamten zu leiten.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40057850","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 99","id":"NOR40070644","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Gentechnikbuch, Bericht über die Anwendung der Gentechnik**
-§ 99. (1) Dem Bundesminister für Gesundheit und Frauen obliegt die Herausgabe des Gentechnikbuches. Im Gentechnikbuch dokumentiert die Kommission den Stand von Wissenschaft und Technik für Arbeiten mit GVO, für Freisetzungen von GVO und für das Inverkehrbringen von Erzeugnissen, sowie für Genanalysen und somatische Gentherapie am Menschen.
+§ 99. (1) Dem Bundesminister für Gesundheit und Frauen obliegt die Herausgabe des Gentechnikbuches. Im Gentechnikbuch dokumentiert die Kommission den Stand von Wissenschaft und Technik für Arbeiten mit GVO, für Freisetzungen von GVO und für das Inverkehrbringen von Erzeugnissen, sowie für genetische Analysen und somatische Gentherapie am Menschen.
 (2) Die einzelnen Abschnitte des Gentechnikbuches sind der Kommission von dem jeweils zuständigen wissenschaftlichen Ausschuß zur Beschlußfassung vorzuschlagen. In den wissenschaftlichen Ausschüssen ist für einen derartigen Vorschlag eine Mehrheit von zwei Drittel der abgegebenen Stimmen erforderlich.
 (3) Die Kommission hat einzelne vom zuständigen wissenschaftlichen Ausschuß vorgeschlagene Abschnitte des Gentechnikbuches mit einfacher Mehrheit anzunehmen oder an diesen zur weiteren Bearbeitung zurückzuweisen.
 (4) In Vollziehung der §§ 8, 12, 17, 21, 35, 38, 50, 53, 56 und 72 können Teile des Gentechnikbuches als Verordnung erlassen werden. Diese Teile sind im Bundesgesetzblatt zu veröffentlichen. Der Bundesminister für Gesundheit und Frauen kann von der Erlassung von Verordnungen Abstand nehmen oder von ihm in Vollziehung der obgenannten Bestimmungen erlassene Verordnungen aufleben, wenn und insoweit das Gentechnikbuch hinreichend Klarheit über die in diesen Fällen zu beachtenden Grundsätze geschaffen hat und der angestrebte Regelungszweck durch das Gentechnikbuch sichergestellt wird.
-(5) Die Kommission hat auf der Grundlage der ihr von den ständigen wissenschaftlichen Ausschüssen übermittelten Berichte (§ 93 Abs. 3) in dreijährigen Abständen erstmals 1998 - einen Bericht zu erstellen, der eine zusammenfassende Darstellung
+(5) Die Kommission hat auf der Grundlage der ihr von den ständigen wissenschaftlichen Ausschüssen übermittelten Berichte (§ 93 Abs. 3) in dreijährigen Abständen erstmals 1998 einen Bericht zu erstellen, der eine zusammenfassende Darstellung
 - a) der in Österreich durchgeführten Arbeiten mit GVO in geschlossenen Systemen,
 - b) des in Österreich erfolgten Freisetzens von GVO und Inverkehrbringens von Erzeugnissen gemäß dem III. Abschnitt und
-- c) über allgemeine Angelegenheiten der in Österreich durchgeführten Genanalysen und Gentherapien am Menschen
+- c) über allgemeine Angelegenheiten der in Österreich durchgeführten genetischen Analysen und Gentherapien am Menschen
 zu enthalten hat. Die Kommission hat die dabei beobachteten Entwicklungen im Hinblick auf die Beachtung der in § 3 festgehaltenen Grundsätze zu bewerten und die bildungs- und forschungspolitischen und wirtschaftlichen Konsequenzen der beobachteten Entwicklung für Österreich zu untersuchen und darzustellen. Dieser Bericht ist vom Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur unter Beifügung einer Darstellung der von ihnen getroffenen Maßnahmen zur Förderung der Sicherheitsforschung (§ 102) dem Nationalrat vorzulegen.
 
 ## § 100
@@ -1329,19 +1329,19 @@ zu enthalten hat. Die Kommission hat die dabei beobachteten Entwicklungen im Hin
 - 2. für Anträge auf Zulassung als genetisch verändertes Futtermittel das Bundesamt für Ernährungssicherheit.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40057853","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 101","id":"NOR40070645","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Kontrollen, Wiederherstellung der Umwelt**
 § 101. (1) Die Organe der Behörde sind befugt, an Orten, bei denen Grund zur Annahme besteht, daß
 - 1. Arbeiten mit GVO durchgeführt werden,
 - 2. GVO freigesetzt werden,
 - 3. Erzeugnisse gemäß § 54 Abs. 1 in Verkehr gebracht werden,
-- 4. Genanalysen am Menschen gemäß § 65 durchgeführt werden oder dabei gewonnene Daten automationsunterstützt verarbeitet und gespeichert werden, oder
+- 4. genetische Analysen am Menschen gemäß § 65 durchgeführt werden oder dabei gewonnene Daten automationsunterstützt verarbeitet und gespeichert werden, oder
 - 5. Gentherapien am Menschen durchgeführt werden,
 Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bestimmungen dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen und Bescheide Überprüfungen durchzuführen, Einschau in die gemäß §§ 34 und 52 zu führenden Aufzeichnungen zu nehmen, sowie Proben im erforderlichen Ausmaß zu entnehmen.
 (2) Die Nachschau ist, außer bei Gefahr im Verzug, während der üblichen Geschäfts- oder Betriebsstunden und unter Beiziehung eines verantwortlichen Betriebsangehörigen vorzunehmen. Es ist darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betreibers sowie jeder nicht unbedingt erforderliche Eingriff in Rechte Dritter vermieden wird.
-(3) Der Betreiber sowie jedermann, der GVO in Verkehr bringt, hat die Kontrollen und Probenziehungen zu dulden, die erforderliche Unterstützung zu leisten, alle zur Kontrolle und Probenziehung erforderlichen Auskünfte zu erteilen und alle für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel und Informationen, wie insbesondere Sonden - soweit vorhanden -, Sequenzangaben und dergleichen zur Verfügung zu stellen.
-(4) Im Falle einer Probenziehung ist nach Möglichkeit eine Gegenprobe auszufolgen. Für die entnommene Probe ist auf Verlangen eine von der Behörde zu bestimmende Entschädigung in der Höhe des Materialwertes vom Bund zu leisten. Die Entschädigung entfällt, wenn auf Grund dieser Probe eine bestimmte Person bestraft worden ist oder wenn die Behörde durch Bescheid feststellt, daß - ohne daß eine bestimmte Person bestraft worden ist - der objektive Tatbestand einer Übertretung dieses Bundesgesetzes verwirklicht worden ist und die Entnahme der Probe zur Erhebung dieses Sachverhaltes beigetragen hat.
+(3) Der Betreiber sowie jedermann, der GVO in Verkehr bringt, hat die Kontrollen und Probenziehungen zu dulden, die erforderliche Unterstützung zu leisten, alle zur Kontrolle und Probenziehung erforderlichen Auskünfte zu erteilen und alle für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel und Informationen, wie insbesondere Sonden soweit vorhanden , Sequenzangaben und dergleichen zur Verfügung zu stellen.
+(4) Im Falle einer Probenziehung ist nach Möglichkeit eine Gegenprobe auszufolgen. Für die entnommene Probe ist auf Verlangen eine von der Behörde zu bestimmende Entschädigung in der Höhe des Materialwertes vom Bund zu leisten. Die Entschädigung entfällt, wenn auf Grund dieser Probe eine bestimmte Person bestraft worden ist oder wenn die Behörde durch Bescheid feststellt, daß ohne daß eine bestimmte Person bestraft worden ist der objektive Tatbestand einer Übertretung dieses Bundesgesetzes verwirklicht worden ist und die Entnahme der Probe zur Erhebung dieses Sachverhaltes beigetragen hat.
 (5) Die Behörde kann, sofern Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit es erfordern, mit der Durchführung von Kontrollen gemäß Abs. 1 Z 2 und 3 einschließlich der Kontrolle der Einhaltung der Überwachungspflichten gemäß § 58c auch externe Sachverständige oder sachverständige Einrichtungen gemäß deren jeweiligem Aufgabenbereich ganz oder teilweise beauftragen. Für Aufgaben der Umweltkontrolle ist insbesondere das Umweltbundesamt in Anspruch zu nehmen (§ 6 Abs. 4 Umweltkontrollgesetz).
 (6) Die Beauftragung gemäss Abs. 5 und die Abberufung haben mit Bescheid zu erfolgen. Die Beauftragung bedarf der Zustimmung des Beauftragten. Im Beauftragungsbescheid sind der örtliche und sachliche Umfang der Kontrolle, die vorgesehene Vergütung und die für die einwandfreie Durchführung der Kontrolltätigkeit notwendigen Bedingungen und Auflagen festzulegen. Durch die Beauftragung wird kein Dienstverhältnis begründet. Der Beauftragte ist an die Weisungen der Behörde gebunden. Eine Abberufung hat insbesondere zu erfolgen, wenn der Beauftragte seine Aufgaben nicht oder nur unzureichend erfüllt, oder die Voraussetzungen, unter denen die Beauftragung erfolgte, weggefallen sind.
 
@@ -1460,7 +1460,7 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 - 5. alle drei Jahre und zum ersten Mal am 1. September 1997 einen Bericht über die Maßnahmen zur Durchführung der Richtlinie 90/220/EWG zu übermitteln.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12137751","since":"1995-01-01"} -->
+<!-- {"label":"§ 108","id":"NOR40070649","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **XII. ABSCHNITT**
 **Übergangs-, Straf- und Schlußbestimmungen**
@@ -1468,7 +1468,7 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 § 108. (1) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits erfolgende Arbeiten und Arbeitsreihen mit GVO in geschlossenen Systemen sind vorbehaltlich einer späteren Entscheidung der Behörde weiterhin zulässig. Die Betreiber haben binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde eine Anmeldung gemäß § 19 oder einen Antrag gemäß § 20 vorzulegen.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits erfolgende Freisetzungen von GVO sind vorbehaltlich einer späteren Entscheidung der Behörde weiterhin zulässig. Der Betreiber hat binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde einen Antrag gemäß § 37 Abs. 2 vorzulegen.
 (3) Wer zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) Erzeugnisse gemäß § 54 Abs. 1 als Hersteller oder Importeur in Verkehr bringt, ist vorbehaltlich einer späteren Entscheidung der Behörde dazu auch weiterhin berechtigt. Er hat der Behörde binnen acht Monaten nach Inkrafttreten dieses Bundesgesetzes einen Antrag gemäß § 55 vorzulegen. Handelt es sich dabei um Pflanzenschutzmittel, so ist der Antrag bei der zur Vollziehung des Pflanzenschutzmittelgesetzes, BGBl. Nr. 476/1990, zuständigen Behörde einzubringen.
-(4) Einrichtungen, in denen zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) Genanalysen im Sinne des § 65 Abs. 1 Z 1 durchgeführt werden, dürfen diese vorbehaltlich einer späteren Entscheidung der Behörde weiterhin durchführen. Der Leiter einer solchen Einrichtung hat binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes (Art. III Abs. 1) der Behörde einen Antrag gemäß § 68 Abs. 2 vorzulegen.
+(4) Einrichtungen, in denen zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) genetische Analysen im Sinne des § 65 Abs. 1 Z 1 durchgeführt werden, dürfen diese vorbehaltlich einer späteren Entscheidung der Behörde weiterhin durchführen. Der Leiter einer solchen Einrichtung hat binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes (Art. III Abs. 1) der Behörde einen Antrag gemäß § 68 Abs. 2 vorzulegen.
 (5) Eine Krankenanstalt, in der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) somatische Gentherapien am Menschen durchgeführt werden, darf diese vorbehaltlich einer späteren Entscheidung der Behörde weiterhin durchführen. Die ärztlichen Leiter dieser Krankenanstalten haben binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde einen Antrag gemäß § 75 Abs. 2 vorzulegen.
 (6) Werden die Anmeldungen oder Anträge gemäß Abs. 1 bis 5 nicht oder nicht fristgerecht eingebracht, so erlöschen die Berechtigungen nach Ablauf der jeweils genannten Frist.
 (7) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits begonnene klinische Prüfungen zum Zweck der somatischen Gentherapie sind weiterhin bis zu ihrer Beendigung zulässig. Wer solche klinische Prüfungen durchführt, hat diesen Umstand binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde schriftlich zu melden.
@@ -1580,15 +1580,14 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 § 112. Durch dieses Bundesgesetz werden die Richtlinie 90/219/EWG in der Fassung der Richtlinie 98/81/EG und die Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L 106 vom 17. April 2001, in der Fassung der Verordnungen (EG) Nr. 1829/2003 und (EG) Nr. 1830/2003, ABl. Nr. L 268 vom 18. Oktober 2003, umgesetzt.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40021882","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"Art. 2","id":"NOR40070658","since":"2005-11-19"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. I Nr. 73/1998, zu den §§ 43, 79a bis 79j, 81, 85, 87, 89, 101e und 109, BGBl. Nr. 510/1994)**
-(1) Die §§ 4, 39a, 41, 43, 58, 60, 81, 85, 87, 89, 101b bis 101e, 105, 107, 109, ausgenommen Abs. 2 Z 3, und 111 Z 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/1998 treten mit 1. Juli 1998 in Kraft.
-(2) Die §§ 23, 40, 79a bis 79j, 101a, 109 Abs. 2 Z 3 und 111 Z 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/1998 treten mit 1. Oktober 1998 in Kraft.
-(2a) § 79j Abs. 1, § 109 Abs. 1, § 109 Abs. 2 und § 109 Abs. 3 treten in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 mit 1. Jänner 2002 in Kraft.
-(3) Die §§ 79a bis 79j sind auf Schäden und der § 101a ist auf Umweltbeeinträchtigungen, die vor deren Inkrafttreten verursacht worden sind, nicht anzuwenden.
-(4) Die Funktionsperiode der zum Zeitpunkt des Inkrafttretens gemäß Abs. 1 bestellten Mitglieder der wissenschaftlichen Ausschüsse endet am 31. Oktober 1998.
+**Schluss- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 127/2005, zu den §§ 1, 2, 3, 4, 11, 24, 30, 64, 65, 66, 67, 68, 68a, 69, 70, 71, 71a, 72, 73, 75, 76, 77, 78, 78a, 79, 81, 85, 88, 91, 99, 101, 101e, 108, 109 und Anlagen 2, 3 und 4, BGBl. Nr. 510/1994)**
+(1) Die §§ 2, 11, 24, 30, 65, 66, 67, 68, 68a, 69, 71, 71a, 72, 73, 74, 75, 76, 77, 78, 78a, 79, 88, 101e und 109 des Gentechnikgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2005 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 127/2005 folgenden Monatsersten in Kraft.
+(2) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängigen Verfahren sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen bis zum rechtskräftigen Abschluss fortzusetzen.
+(3) Verordnungen aufgrund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40057863","since":"2004-11-17"} -->
@@ -1725,29 +1724,58 @@ B) Arbeiten mit gentechnisch veränderten Pflanzen und Tieren
 - 5. notwendige Änderungen oder Ergänzungen der Beschreibung von Sicherheitsmaßnahmen, von Methoden zur schadlosen Beseitigung der GVO, von Methoden zur Identifizierung und zum Nachweis der GVO und von Maßnahmen zur Unfallverhütung.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40057862","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"Anl. 2","id":"NOR40070655","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-Anlage 2
---------
-An das
-Bundesministerium für
+**Anlage 2**
+An das Bundesministerium für
 Gesundheit und Frauen
 Radetzkystraße 2
-1030 Wien Datum:
-Formblatt zur Meldung von Genanalysen gemäß § 73
+| 1030 Wien | Datum: |
+Formblatt zur Meldung von genetischen Analysen gemäß § 73
 - 1. Einrichtung
 - 2. Beobachtungszeitraum
-- 3. Vorwiegender Anlaß der Untersuchungen (Mehrfachnennung möglich):
+- 3. Vorwiegender Anlass der Untersuchungen (Mehrfachnennung möglich):
 humangenetische-/Familienuntersuchung
 pränatale Untersuchung
 andere:
-Achtung: Geben Sie bitte die folgenden Angaben für jedes
-Untersuchungsmerkmal gesondert an.
-Genanalysen zum Zweck der Feststellung einer Prädisposition für eine Krankheit, insbesondere der Veranlagung für eine Erbkrankheit oder zur Feststellung eines Überträgerstatus.
+Achtung: Geben Sie bitte die folgenden Angaben für jedes Untersuchungsmerkmal gesondert an.
+Genetische Analysen zum Zweck der Feststellung einer Prädisposition für eine Krankheit, insbesondere der Veranlagung für eine Erbkrankheit oder zur Feststellung eines Überträgerstatus.
 A) Untersuchungsmerkmal (Fragestellung)
 B) Ausmaß dieser Untersuchung im Beobachtungszeitraum
-1 - 50 50 - 200 200 - 1 000 1 000
-C) Titel der Untersuchungsmethode (zB PCR), gegebenenfalls
-literaturgemäßes Zitat bzw. kurze Darstellung der Methode
-D) Anteil der positiven Befunde im Beobachtungszeitraum
-0.1% 0.1 - 1% 1 - 10% 10 - 50% 50%
+- 1-50 50-200 200-1000 1000
+C) Titel der Untersuchungsmethode (zB PCR), gegebenenfalls literaturgemäßes Zitat bzw. kurze Darstellung der Methode
+Anteil der positiven Befunde im Beobachtungszeitraum
+D) 0,1% 0,1-1% 1-10% 10-50% 50%
+E) Bestätigung über die erfolgreiche Teilnahme an den angebotenen Ringversuchen
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40070656","since":"2005-11-19"} -->
+
+**Anlage 3**
+An das Bundesministerium für
+Gesundheit und Frauen
+Radetzkystraße 2
+| 1030 Wien | Datum: |
+Formblatt zur Meldung des Beginnes einer klinischen Prüfung zum Zweck der somatischen Gentherapie gemäß § 79 GTG
+Einrichtung:
+Titel der klinischen Prüfung:
+Datum und Geschäftszahl des Bescheides:
+Beginn der klinischen Prüfung:
+Unterschrift:
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40070657","since":"2005-11-19"} -->
+
+**Anlage 4**
+An das Bundesministerium für
+Gesundheit und Frauen
+Radetzkystraße 2
+| 1030 Wien | Datum: |
+Formblatt zur Meldung des Verlaufes einer klinischen Prüfung zum Zweck der somatischen Gentherapie gemäß § 79 GTG
+Einrichtung:
+Datum und Geschäftszahl des Bescheides:
+Titel der klinischen Prüfung:
+Verlauf der klinischen Prüfung:
+Anzahl der behandelten Personen:
+Zeitpunkt der Beendigung
+Unterschrift:
