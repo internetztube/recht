@@ -928,7 +928,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40069448","since":"2005-10-28","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40071318","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1015,6 +1015,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (84) § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 tritt mit 1. Juli 2005 in Kraft.
 (85) § 7 Abs. 3 Z 2 und Abs. 6 sowie § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2005 treten mit 1. August 2005 in Kraft.
 (86) § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2005 tritt mit 1. Jänner 2006 in Kraft.
+(87) § 15 Abs. 3 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40068076","since":"2005-08-17","amended_by":"BGBl. I Nr. 102/2005"} -->
