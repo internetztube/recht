@@ -52,11 +52,11 @@ in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag 
 - 2. auf einen offensichtlichen Mißbrauch zum Nachteil des Anmelders oder seines Rechtsvorgängers.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40059620","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40070509","since":"2005-11-19","amended_by":"BGBl. I Nr. 130/2005"} -->
 
-Wirkung
-§ 4. (1) Das Gebrauchsmuster berechtigt den Gebrauchsmusterinhaber, andere davon auszuschließen, den Gegenstand der Erfindung betriebsmäßig herzustellen, in Verkehr zu bringen, feilzuhalten oder zu gebrauchen oder zu den genannten Zwecken einzuführen oder zu besitzen. Bei einem Verfahren erstreckt sich die Wirkung auch auf die durch dieses Verfahren unmittelbar hergestellten Erzeugnisse.
-(2) Der Schutzbereich des Gebrauchsmusters wird durch den Inhalt der geltenden Ansprüche bestimmt. Die Beschreibung und die Zeichnungen sind zur Auslegung der Ansprüche heranzuziehen. Dabei ist das Protokoll über die Auslegung des Art. 69 des Europäischen Patentübereinkommens, BGBl. Nr. 350/1979, sinngemäß anzuwenden.
+**Wirkung**
+§4. (1) Das Gebrauchsmuster berechtigt den Gebrauchsmusterinhaber, andere davon auszuschließen, den Gegenstand der Erfindung betriebsmäßig herzustellen, in Verkehr zu bringen, feilzuhalten oder zu gebrauchen oder zu den genannten Zwecken einzuführen oder zu besitzen. Bei einem Verfahren erstreckt sich die Wirkung auch auf die durch dieses Verfahren unmittelbar hergestellten Erzeugnisse. Die Wirkung des Gebrauchsmusters erstreckt sich nicht auf Studien und Versuche sowie die sich daraus ergebenden praktischen Anforderungen, soweit sie für die Erlangung einer arzneimittelrechtlichen Genehmigung, Zulassung oder Registrierung für das Inverkehrbringen erforderlich sind.
+(2) Der Schutzbereich des Gebrauchsmusters wird durch den Inhalt der geltenden Ansprüche bestimmt. Die Beschreibung und die Zeichnungen sind zur Auslegung der Ansprüche heranzuziehen. Dabei ist das Protokoll über die Auslegung des Art.69 des Europäischen Patentübereinkommens, BGBl. Nr.350/1979, sinngemäß anzuwenden.
 (3) Auf Fahrzeuge und auf Einrichtungen an Fahrzeugen, die nur vorübergehend aus Anlaß ihrer Benützung im Verkehr in das Inland gelangen, erstreckt sich die Wirkung eines Gebrauchsmusters nicht.
 
 ## § 4a
@@ -326,16 +326,16 @@ kann begehren, dass das Gebrauchsmuster dem Gebrauchsmusterinhaber aberkannt und
 (5) Auf die Übertragung des Rechtes aus der Anmeldung eines Gebrauchsmusters sind der Abs. 2 sowie § 43 Abs. 5 und 7 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40059634","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40070513","since":"2005-11-19","amended_by":"BGBl. I Nr. 130/2005"} -->
 
-V. ZUSTÄNDIGKEIT UND VERFAHREN
-Allgemeines
-§ 33. (1) Zur Beschlußfassung und zu den sonstigen Erledigungen in Angelegenheiten des Gebrauchsmusterschutzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Patentamt zuständig. Im Patentamt sind zuständig:
+**V. ZUSTÄNDIGKEIT UND VERFAHREN**
+**Allgemeines**
+§ 33. (1) Zur Beschlussfassung und zu den sonstigen Erledigungen in Angelegenheiten des Gebrauchsmusterschutzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Patentamt zuständig.
+Im Patentamt sind zuständig:
 - 1. die Technische Abteilung für das Anmeldeverfahren, die Erstellung des Recherchenberichtes und die Kenntnisnahme eines Verzichts auf ein Gebrauchsmuster;
 - 2. die Rechtsabteilung für das Verfahren in Angelegenheiten, die sich auf die Übertragung des Rechtes aus der Gebrauchsmusteranmeldung, auf andere rechtliche Verfügungen über ein solches Recht, auf registrierte Gebrauchsmuster - mit Ausnahme der Erstellung des Recherchenberichtes und der Kenntnisnahme eines Verzichts auf ein Gebrauchsmuster - oder auf Anträge auf Wiedereinsetzung in den vorigen Stand beziehen, soweit nicht die Beschwerde- oder die Nichtigkeitsabteilung zuständig ist;
 - 3. die Beschwerdeabteilung für das Beschwerdeverfahren;
-- 4. die Nichtigkeitsabteilung für das Verfahren über Anträge auf Nichtigerklärung, Aberkennung, Abhängigerklärung, auf Nennung als Erfinder, auf Anerkennung des Vorbenützerrechtes und über Feststellungsanträge;
-- 5. die Präsidialabteilung für die Bearbeitung der dem Präsidenten vorbehaltenen sowie aller nicht in die Zuständigkeit einer anderen Abteilung fallenden Angelegenheiten.
+- 4. die Nichtigkeitsabteilung für das Verfahren über Anträge auf Nichtigerklärung, Aberkennung, Abhängigerklärung, auf Nennung als Erfinder, auf Anerkennung des Vorbenützerrechtes und über Feststellungsanträge.
 (2) Die §§ 51 bis 56, 57 Abs. 2, §§ 57b bis 58b, 60 Abs. 1 und 2, §§ 61, 64, 66 bis 69, 76 bis 79, 82 bis 86, 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 34
@@ -505,6 +505,12 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (5) § 4 Abs. 1, §§ 4a, 8 Abs. 4, § 14 Abs. 4, § 15a Abs. 1, § 17 Abs. 2, § 18 Abs. 2 und 4, § 19 Abs. 3 und 5, §§ 20, 21, 27 Abs. 1, § 28 Abs. 1 Z 1 und Abs. 3, § 29 Abs. 1 und 6, § 33 Abs. 2, § 34a, die Überschrift des § 35, § 35 Abs. 2 bis 9, § 36 Abs. 2, § 37 Abs. 2 und 3, §§ 37a, 39 Abs. 1 und 2, §§ 41, 42, die Überschrift des IX. Abschnittes, die Überschrift des § 51a, § 51a, die Überschrift des § 52 und § 54 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 16 Abs. 3, § 35 Abs. 6 und 7, der VII. und VIII. Abschnitt in der bisher geltenden Fassung außer Kraft.
 (6) § 39 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (7) § 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR40070514","since":"2005-11-19","amended_by":"BGBl. I Nr. 130/2005"} -->
+
+§ 53a. (1) § 4 Abs. 1 und § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(2) Die §§ 15 und 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40059648","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
