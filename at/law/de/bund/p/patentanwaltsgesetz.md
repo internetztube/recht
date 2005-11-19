@@ -361,13 +361,13 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 § 29d. Zum Liquidator einer aufgelösten Patentanwalts-Gesellschaft darf nur ein Patentanwalt bestellt werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40022759","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 30","id":"NOR40070566","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 **ABSCHNITT IV**
 **Patentanwaltskammer**
 § 30. (1) Die Patentanwaltskammer ist eine Körperschaft öffentlichen Rechtes. Sie hat ihren Sitz in Wien.
-(2) Die Patentanwaltskammer ist berechtigt, das Bundeswappen mit der Aufschrift “Österreichische Patentanwaltskammer” zu führen.
-(3) Die Patentanwaltskammer untersteht nach Maßgabe der Bestimmungen dieses Bundesgesetzes der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie.
+(2) Die Patentanwaltskammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Patentanwaltskammer“ zu führen.
+(3) Die Patentanwaltskammer untersteht nach Maßgabe der Bestimmungen dieses Bundesgesetzes der Aufsicht des Präsidenten des Patentamtes.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12027652","since":"1967-07-07"} -->
@@ -484,12 +484,12 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (3) Rückständige Umlagen sind nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53, einzutreiben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40022772","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40070567","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 **ABSCHNITT V**
 **Disziplinarbestimmungen**
 § 44. (1) Die Aufsicht über die in der Liste der Patentanwälte eingetragenen Patentanwälte übt zunächst der Vorstand der Patentanwaltskammer gemäß den Bestimmungen dieses Abschnittes aus.
-(2) Das oberste Aufsichtsrecht steht dem Bundesminister für Verkehr, Innovation und Technologie zu.
+(2) Das Aufsichtsrecht steht dem Präsidenten des Patentamtes zu.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12027666","since":"1967-07-07"} -->
@@ -728,10 +728,12 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 § 79. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40022785","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 80","id":"NOR40070568","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 § 80. (1) § 1 Abs. 1 und 3, §§ 2, 3 Abs. 1 bis 3 und 5, § 7 Abs. 1 lit. a bis c, die Überschrift des II. Abschnitts, §§ 8, 11, 15a, 15b, 16a, 27 Abs. 1 und 7, § 35 Abs. 2 lit. a und c, § 76 Abs. 1, §§ 83a und 85 in der Fassung des Bundesgesetzes BGBl. Nr. 772/1992 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
 (2) Die §§ 1, 1a, 1b, 1c, 2, 3, 6 Abs. 2, § 7 Abs. 1 und 4, §§ 8, 9 Abs. 2 und 4, §§ 11, 15a, 15b, 16, 16a, 16b, 16c, 16d, 21a, 22, 23 Abs. 3, § 24 Abs. 2, §§ 25, 25a, 27 Abs. 7, §§ 29a, 29b, 29c, 29d, 30 Abs. 3, § 34 Abs. 4, § 35 Abs. 2 lit. a bis d, § 35 Abs. 4, § 37 Abs. 4, § 43 Abs. 3, § 44 Abs. 2, § 48 Abs. 4, §§ 49, 51 Abs. 2, §§ 60, 62 Abs. 3, § 74, der VI. Abschnitt, § 77 und der VIII. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2001 treten am Tag nach ihrer Kundmachung in Kraft.
+(3) § 30 Abs. 3 und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(4) § 16 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40022786","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
