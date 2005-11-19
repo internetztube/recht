@@ -753,6 +753,11 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
+## § 81a
+<!-- {"label":"§ 81a","id":"NOR40070575","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
+
+§ 81a. § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
 
