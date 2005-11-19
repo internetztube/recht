@@ -421,6 +421,11 @@ language_status: "official"
 (7) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über die Errichtung von Musteranmeldestellen (Musteranmeldestellenverordnung - MAStV), BGBl. Nr. 715/1990, tritt mit dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2003 außer Kraft. Die Rechtsvorschriften sind jedoch auf Muster, die vor dem In-Kraft-Treten des genannten Bundesgesetzes angemeldet worden sind, weiter anzuwenden.
 (8) § 20 Abs. 2, § 25 Abs. 3, § 26 Abs. 2, die Überschrift des § 27, §§ 27, 28 Abs. 1 bis 7, § 30 Abs. 2, 4 und 5, § 32 Abs. 2, §§ 34, 35, die Überschrift des VIII. Abschnittes, die Überschrift des § 44c, §§ 44c, 44d, die Überschrift des § 45, §§ 45a und 47 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 28 Abs. 5, der VI. Abschnitt und § 47 Z 3 in der bisher geltenden Fassung außer Kraft.
 
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR40070572","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
+
+§ 46a. § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40059619","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
