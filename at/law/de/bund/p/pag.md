@@ -417,13 +417,6 @@ Erneuerungsgebühren
 § 36. (1) Die §§ 3 und 4 sind hinsichtlich der Zahlung der Veröffentlichungsgebühren auch für Patentanmeldungen gemäß § 174 Abs. 5 des Patentgesetzes 1970 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 anzuwenden.
 (2) Für Patentanmeldungen gemäß Abs. 1 gelten vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 bewilligte Stundungen der Anmeldegebühr oder einer Jahresgebühr bis zum Ablauf der Zahlungsfrist für die vierte nach der Bekanntmachung der Patenterteilung fällig werdende Jahresgebühr. Die Stundung umfasst auch die Veröffentlichungsgebühren.
 
-## § 37
-<!-- {"label":"§ 37","id":"NOR40059744","since":"2005-07-01"} -->
-
-§ 37. Für ergänzende Schutzzertifikate, die vor dem 11.1.1997 wirksam geworden sind, werden die Jahresgebühren abweichend von § 18 Abs. 2 erster Satz von Jahr zu Jahr im vorhinein fällig, und zwar
-- 1. für auf Grund des Patentgesetzes 1970 erteilte Patente am Jahrestag der Bekanntmachung der Anmeldung des Gundpatentes im Patentblatt oder bei Patenten, die gemäß § 110 des Patentgesetzes in der vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 175/1998 geltenden Fassung erteilt wurden, am Jahrestag der endgültig beschlossenen Erteilung und
-- 2. für europäische Patente am letzten Tag des Monats, der durch seine Benennung dem Monat entspricht, in den der Anmeldetag fällt.
-
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40059745","since":"2005-07-01"} -->
 
@@ -436,10 +429,12 @@ Erneuerungsgebühren
 § 39. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40059747","since":"2005-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR40070581","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 § 40. (1) Dieses Bundesgesetz tritt mit Beginn des siebenten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2004 folgenden Monats in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
+(3) § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 131/2005 folgenden Tages außer Kraft.
+(4) § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40059748","since":"2005-07-01"} -->
