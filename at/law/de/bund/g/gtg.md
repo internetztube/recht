@@ -26,7 +26,7 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
 - 2. die Anwendungen der Gentechnik zum Wohle des Menschen durch Festlegung eines rechtlichen Rahmens für deren Erforschung, Entwicklung und Nutzung zu fördern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40057783","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40070586","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz gilt für
@@ -35,7 +35,7 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
 - 3. Freisetzungen von gentechnisch veränderten Organismen;
 - 4. das Inverkehrbringen von Erzeugnissen, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten;
 - 5. die Kennzeichnung von Erzeugnissen, die aus gentechnisch veränderten Organismen oder deren Teilen bestehen, solche enthalten oder aus solchen gewonnen wurden, ausgenommen solche Erzeugnisse, die aus gentechnisch veränderten Organismen, deren Teilen oder deren Kulturüberständen isoliert wurden;
-- 6. die Genanalyse und die Gentherapie am Menschen.
+- 6. die genetische Analyse und die Gentherapie am Menschen.
 (2) Sofern nicht mit gentechnisch veränderten Organismen oder mit gentechnisch veränderter Nukleinsäure gearbeitet wird, gilt dieses Bundesgesetz nicht für Arbeiten, die nicht zu gentechnisch veränderten Organismen führen, wie insbesondere
 - 1. In-Vitro-Befruchtung,
 - 2. Konjugation, Transduktion, Transformation oder jeden anderen natürlichen Prozeß,
@@ -45,7 +45,7 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
 - 6. Erzeugung somatisch-menschlicher oder somatisch-tierischer Hybridoma-Zellen, sofern es sich nicht um ein Vorhaben der Freisetzung oder des Inverkehrbringens handelt,
 - 7. Selbstklonierung nicht pathogener, natürlich vorkommender Mikroorganismen, die die Kriterien der Risikogruppe 1 erfüllen, sofern es sich nicht um ein Vorhaben der Freisetzung oder des Inverkehrbringens handelt. Als Selbstklonierung gilt auch die Klonierung mit gleichartigen Empfänger- und Spenderorganismen, die unter Verwendung von definierten, gut charakterisierten Vektoren durchgeführt werden.
 (3) Dieses Bundesgesetz gilt nicht für das Inverkehrbringen und Kennzeichnen von Arzneimitteln im Sinne des § 1 Abs. 1 und Abs. 2 Z 1 Arzneimittelgesetz und deren nachfolgende Verwendung.
-(4) Die Verwendung von GVO im Rahmen einer gemäß § 77 zu genehmigenden klinischen Prüfung zum Zweck der somatischen Gentherapie gilt nicht als Freisetzung im Sinn dieses Bundesgesetzes.
+(4) Die Verwendung von GVO im Rahmen einer gemäß § 75 zu genehmigenden klinischen Prüfung zum Zweck der somatischen Gentherapie gilt nicht als Freisetzung im Sinn dieses Bundesgesetzes.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40070587","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
@@ -171,14 +171,14 @@ wobei unter Tieren und Pflanzen organismen- und standortbedingt allenfalls betro
 (4) Abwasser, Abfall und Abluft aus geschlossenen Systemen, in denen Arbeiten mit GVO durchgeführt wurden, sind nach dem Stand von Wissenschaft und Technik so zu behandeln, daß entsprechend den Erfordernissen der jeweiligen Sicherheitsstufe der Kontakt der verwendeten GVO mit der Bevölkerung und der Umwelt mit dem Ziel begrenzt wird, eine unkontrollierte Vermehrung dieser GVO in der Außenwelt zu verhindern; unter Umweltbedingungen vermehrungsfähige GVO der Risikogruppen 2 bis 4 müssen dabei inaktiviert werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40031697","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40070589","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-Unfall, Notfallplan
-**§ 11. (1) Der Betreiber einer gentechnischen Anlage**
+**Unfall, Notfallplan**
+§ 11. (1) Der Betreiber einer gentechnischen Anlage
 - 1. hat unter Bedachtnahme auf die jeweilige Arbeit mit GVO alle nach dem Stand von Wissenschaft und Technik zur Vermeidung von Unfällen notwendigen Maßnahmen zu treffen und daher insbesondere Vorkehrungen zu treffen, durch die das Risiko und die Auswirkungen von Unfällen so gering wie möglich gehalten werden. Bei der Wahl der Maßnahmen sind bei Arbeiten mit GVM in den Sicherheitsstufen 3 oder 4 im kleinen Maßstab oder bei Arbeiten mit GVM in den Sicherheitsstufen 2, 3 oder 4 im großen Maßstab mögliche innerbetriebliche Gefahrenquellen, wie fehlerhafter Ablauf von Prozessen, Versagen von Anlageteilen oder Fehlverhalten des Personals, außerbetriebliche Risken und mögliche Eingriffe durch Unbefugte, angemessen zu berücksichtigen;
 - 2. darf Arbeiten mit GVM in den Sicherheitsstufen 3 oder 4 im kleinen Maßstab oder in den Sicherheitsstufen 2, 3 oder 4 im großen Maßstab nur aufnehmen, wenn ein Notfallplan vorliegt und dieser der Behörde und der zuständigen Feuerwehr übermittelt wurde. Der Notfallplan hat die im Falle eines Unfalls erforderlichen innerbetrieblichen Maßnahmen und Sicherungsanleitungen für die dort Beschäftigten und für die Feuerwehr zu enthalten; dem Notfallplan ist ein Schema für den Benachrichtigungsablauf und für Maßnahmen zur Inaktivierung ausgetretener GVM anzuschließen. Der Notfallplan ist der spezifischen Art der Arbeiten mit GVM und dem jeweiligen Stand von Wissenschaft und Technik anzupassen. Ein weiteres Exemplar des Notfallplans ist der Bezirksverwaltungsbehörde zu übermitteln; der Notfallplan ist zusätzlich in der Brandmeldezentrale der Anlage für die Feuerwehr leicht zugänglich aufzulegen;
 - 3. hat bei allen Arbeiten mit GVM in den Sicherheitsstufen 3 oder 4 im kleinen Maßstab und der Sicherheitsstufen 2, 3 oder 4 im großen Maßstab einen während der Arbeiten mit GVM anwesenden oder zumindest kurzfristig erreichbaren Bereitschaftsdienst einzurichten und diesen hinsichtlich der Maßnahmen des Notfallplans auszubilden;
-- 4. hat bei allen erstmaligen Arbeiten mit GVM in der Sicherheitsstufe 4 im kleinen Maßstab und in den Sicherheitsstufen 2, 3 oder 4 im großen Maßstab die Anrainer spätestens sechs Wochen ab Beginn der Arbeiten mit GVM in einer allgemein verständlichen Form über die nach dem Stand von Wissenschaft und Technik erforderlichen Sicherheitsmaßnahmen und das Verhalten im Falle eines Unfalles zu informieren;
+- 4. hat bei allen erstmaligen Arbeiten mit GVM in der Sicherheitsstufe 4 im kleinen Maßstab und in den Sicherheitsstufen 2, 3 oder 4 im großen Maßstab die Anrainer spätestens sechs Wochen ab Beginn der Arbeiten mit GVM in einer allgemein verständlichen Form über die nach dem Stand von Wissenschaft und Technik erforderlichen Sicherheitsmaßnahmen und das Verhalten im Falle eines Unfalles zu informieren; diese Informationen sind nach drei Jahren ab Beginn der Arbeiten zu überprüfen, erforderlichenfalls zu aktualisieren und gegenüber der betroffenen Öffentlichkeit zu erneuern, sowie danach in regelmäßigen, fünf Jahre nicht übersteigenden Zeiträumen zu wiederholen.
 - 5. hat bei allen Arbeiten mit GVM in der Sicherheitsstufe 4 im kleinen Maßstab und in den Sicherheitsstufen 2, 3 oder 4 im großen Maßstab die in der gentechnischen Anlage Beschäftigten einmal im Jahr durch Unterweisung in der gentechnischen Anlage über die im Falle eines Unfalls zur Verringerung der nachteiligen Folgen für die Sicherheit (§ Z 1) erforderlichen Maßnahmen zu informieren.
 (2) Bei Unfällen bei Arbeiten mit GVM der Sicherheitsstufe 2 im kleinen Maßstab und bei Unfällen bei Arbeiten mit transgenen Pflanzen und Tieren, die nicht der Risikogruppe 1 zugeordnet werden dürfen, sind der Unfallshergang und die ergriffenen Maßnahmen in den Aufzeichnungen gemäß § 34 Abs. 1 und 2 zu protokollieren. Über Unfälle bei Arbeiten mit GVM in den Sicherheitsstufen 3 und 4 im kleinen Maßstab und in den Sicherheitsstufen 2 bis 4 im großen Maßstab hat der Betreiber die Behörde über den Unfall zu unterrichten. Der Behörde sind hiebei vom Betreiber unverzüglich, spätestens jedoch binnen eines Monats nach Eintritt des Unfallgeschehens
 - 1. der Unfallshergang,
@@ -334,11 +334,11 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 (3) Die Behörde hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, den Zeitraum, innerhalb dessen eine Arbeit mit GVO durchgeführt werden darf, zu befristen oder für die Durchführung der Arbeiten und für die für die Sicherheit (§ 1 Z 1) der gentechnischen Anlage maßgeblichen Teile bestimmte geeignete Bedingungen oder Auflagen vorzuschreiben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40031723","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40070590","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Beginn der Arbeiten**
 § 24. (1) Die in § 19 Z 1 und 2 genannten Arbeiten dürfen 45 Tage nach ihrer Anmeldung aufgenommen werden, sofern nicht die Behörde innerhalb dieser Wartefrist eine andere Entscheidung gemäß § 23 Abs. 3 trifft. Wenn der Anmeldung das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt, dürfen diese Arbeiten bereits 30 Tage nach ihrer Anmeldung, sofern die Behörde dem früheren Arbeitsbeginn zugestimmt hat, auch vor Ablauf dieser Wartefrist aufgenommen werden.
-(2) Die in § 19 Z 1 und 2 genannten Arbeiten dürfen unmittelbar nach ihrer Anmeldung aufgenommen werden, wenn die Behörde für Arbeiten mit GVM in einer höheren Sicherheitsstufe in der selben gentechnischen Anlage bereits eine Anmeldung zur Kenntnis genommen oder eine Genehmigung erteilt hat.
+(2) Die in § 19 Z 1 und 2 genannten Arbeiten dürfen unmittelbar nach ihrer Anmeldung aufgenommen werden, wenn die Behörde für Arbeiten mit GVM in einer höheren Sicherheitsstufe in der selben gentechnischen Anlage bereits eine Anmeldung zur Kenntnis genommen oder eine Genehmigung erteilt hat. Stellt der Betreiber jedoch für die in § 19 Z 2 genannten Arbeiten einen Antrag auf Genehmigung dieser Arbeiten, so hat die Behörde binnen 45 Tagen nach Einlangen dieses Antrages zu entscheiden.
 (3) Die in § 19 Z 3 genannten Arbeiten dürfen unmittelbar nach ihrer Anmeldung aufgenommen werden. Stellt der Betreiber jedoch einen Antrag auf Genehmigung dieser Arbeiten, so hat die Behörde binnen 45 Tagen nach Einlangen dieses Antrags zu entscheiden.
 (4) Die in § 19 Z 4, 5 und 6 genannten Arbeiten dürfen, wenn auf sie die §§ 26 und 27 nicht anwendbar sind, 30 Tage nach ihrer Anmeldung aufgenommen werden, sofern nicht die Behörde innerhalb dieser Wartefrist eine andere Entscheidung gemäß § 23 Abs. 3 trifft; diese Arbeiten dürfen früher als 30 Tage nach ihrer Anmeldung aufgenommen werden, wenn die Behörde dem früheren Arbeitsbeginn zugestimmt hat. Für die in § 19 Z 5 und 6 genannten Arbeiten entfällt in diesen Fällen die Wartefrist, wenn der Anmeldung das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt und wenn auf sie die §§ 26 und 27 nicht anwendbar sind.
 (5) Die in § 20 genannten Arbeiten dürfen nicht vor ihrer Genehmigung durch die Behörde aufgenommen werden. Die Behörde hat über den Antrag auf Genehmigung erstmaliger Arbeiten mit GVM in der Sicherheitsstufe 3, wenn bereits eine Genehmigung für Arbeiten mit GVM in der selben gentechnischen Anlage in der Sicherheitsstufe 4 erteilt wurde, sowie über den Antrag auf Genehmigung weiterer Arbeiten mit GVM in der Sicherheitsstufe 3 in einer gentechnischen Anlage binnen 45 Tagen nach Einlangen zu entscheiden. Über den Antrag auf Genehmigung erstmaliger Arbeiten mit GVM in der Sicherheitsstufe 3 oder von Arbeiten mit GVM in der Sicherheitsstufe 4 in einer gentechnischen Anlage hat die Behörde, wenn dem Antrag das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt, binnen 60 Tagen, sonst binnen 90 Tagen zu entscheiden.
@@ -384,12 +384,12 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 § 29. Der Bundesminister für Gesundheit und Frauen hat, soweit dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit der Anhörung erforderlich ist, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über Kundmachung und Ablauf des Anhörungsverfahrens, Art und Umfang der Einsichtnahme in den Antrag und die dazugehörigen Unterlagen unter besonderer Berücksichtigung der Vertraulichkeit von Daten gemäß § 105, über die Anberaumung und den Ablauf des Anhörungstermines festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12137673","since":"1995-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40070591","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Sorgfalts-, Informations- und Mitteilungspflichten**
 § 30. (1) Wer Arbeiten mit GVO durchführt, hat alle nach dem Stand von Wissenschaft und Technik im Interesse der Sicherheit (§ 1 Z 1) notwendigen Vorkehrungen und Maßnahmen zu treffen.
 (2) Der Betreiber hat sich auch nach Beginn der Arbeiten mit GVO über alle im Zusammenhang mit der Durchführung dieser Arbeiten stehenden Tatsachen und Umstände zu informieren, die nach dem Stand von Wissenschaft und Technik geeignet sind, die Sicherheit (§ 1 Z 1) zu gefährden.
-(3) Der Betreiber hat Tatsachen und Umstände gemäß Abs. 2 unverzüglich der Behörde schriftlich zu melden.
+(3) Der Betreiber hat Tatsachen und Umstände gemäß Abs. 2 sowie die endgültige Einstellung aller Arbeiten mit GVO unverzüglich der Behörde schriftlich zu melden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12137674","since":"1995-01-01"} -->
@@ -843,55 +843,67 @@ festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlage
 § 64. Für Eingriffe in die menschliche Keimbahn gilt das Verbot des § 9 Abs. 2 Fortpflanzungsmedizingesetz, BGBl. Nr. 275/1992.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12137708","since":"1995-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40070593","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-**Genanalysen am Menschen zu medizinischen Zwecken**
-§ 65. (1) Eine Genanalyse am Menschen zu medizinischen Zwecken darf nur
-- 1. auf Veranlassung eines in Humangenetik ausgebildeten Arztes oder eines für das betreffende Indikationsgebiet zuständigen Facharztes zur
-  - a) Feststellung einer Prädisposition für eine Krankheit, insbesondere der Veranlagung für eine möglicherweise zukünftig ausbrechende Erbkrankheit, oder
-  - b) Feststellung eines Überträgerstatus oder
-- 2. auf Veranlassung des behandelnden oder diagnosestellenden Arztes zur
-  - a) Diagnose einer manifesten Erkrankung oder einer damit im Zusammenhang stehenden allfälligen künftigen Erkrankung oder
-  - b) Vorbereitung einer Therapie und Kontrolle des Therapieverlaufes oder
-  - c) Durchführung von Untersuchungen gemäß § 70 Z 1
-durchgeführt werden.
-(2) Eine Genanalyse im Sinne des Abs. 1 Z 1 darf nur nach Vorliegen einer schriftlichen Bestätigung der zu untersuchenden Person durchgeführt werden, daß sie zuvor durch einen Arzt oder Facharzt im Sinne des Abs. 1 Z 1 über Wesen, Tragweite und Aussagekraft der Genanalyse aufgeklärt worden ist und der Genanalyse zugestimmt hat. In den Fällen des Abs. 1 Z 2 hat der behandelnde Arzt den Patienten über Wesen, Tragweite und Aussagekraft der Genanalyse aufzuklären.
-(3) Eine Genanalyse im Sinne des Abs. 1 Z 1 darf im Rahmen einer pränatalen Untersuchung nur, soweit dies medizinisch geboten ist, und nach schriftlicher Bestätigung der Schwangeren, daß sie zuvor durch einen Arzt oder Facharzt im Sinne des Abs. 1 Z 1 über Wesen, Tragweite und Aussagekraft der Genanalyse und über Risken des vorgesehenen Eingriffes aufgeklärt worden ist und der Genanalyse zugestimmt hat, durchgeführt werden.
-(4) Die Bestätigung gemäß Abs. 2 bzw. 3 erteilt
-- 1. für eine unmündige Person ein Erziehungsberechtigter und
-- 2. für eine Person, der ein Sachwalter bestellt ist, dessen Wirkungsbereich die Zustimmung zur Genanalyse umfaßt, der Sachwalter.
+**Genetische Analysen am Menschen zu medizinischen Zwecken**
+§ 65. (1) Genetische Analysen am Menschen zu medizinischen Zwecken dürfen nur nach dem Stand von Wissenschaft und Technik durchgeführt werden. Sie werden in vier Typen unterschieden:
+- 1. Typ 1 dient der Feststellung einer bestehenden Erkrankung, der Vorbereitung einer Therapie oder Kontrolle eines Therapieverlaufs und basiert auf Aussagen über konkrete somatische Veränderung von Anzahl, Struktur, Sequenz oder deren konkrete chemische Modifikationen von Chromosomen, Genen oder DNA-Abschnitten
+- 2. Typ 2 dient der Feststellung einer bestehenden Erkrankung, welche auf einer Keimbahnmutation beruht
+- 3. Typ 3 dient der Feststellung einer Prädisposition für eine Krankheit, insbesondere der Veranlagung für eine möglicherweise zukünftig ausbrechende genetisch bedingte Erkrankung oder Feststellung eines Überträgerstatus, für welche nach dem Stand von Wissenschaft und Technik Prophylaxe oder Therapie möglich sind
+- 4. Typ 4 dient der Feststellung einer Prädisposition für eine Krankheit, insbesondere der Veranlagung für eine möglicherweise zukünftig ausbrechende genetisch bedingte Erkrankung oder Feststellung eines Überträgerstatus, für welche nach dem Stand von Wissenschaft und Technik keine Prophylaxe oder Therapie möglich sind.
+(2) Verwandtenuntersuchungen (§ 70) können Untersuchungen des Typs 2, 3 oder 4 sein.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12137709","since":"1995-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR40070594","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-**Genanalysen am Menschen für wissenschaftliche Zwecke und zur**
-**Ausbildung**
-§ 66. (1) Genanalysen am Menschen für wissenschaftliche Zwecke und zur Ausbildung dürfen nur mit ausdrücklicher und schriftlicher Zustimmung des Probenspenders oder an anonymisierten Proben durchgeführt werden. Eine Probe, die wissenschaftlichen Zwecken dient, gilt auch dann als anonymisiert, wenn sie ohne Namen nur mit einem Code versehen ist und dieser ausschließlich in der jeweiligen Einrichtung mit dem Namen des Probenspenders in Verbindung gebracht werden kann.
-(2) Ergebnisse aus Genanalysen gemäß Abs. 1 dürfen nur dann vernetzt oder veröffentlicht werden, wenn durch geeignete Maßnahmen sichergestellt ist, daß - abgesehen von Abs. 1 - der Probenspender nicht bestimmbar ist.
+**Genetische Analysen am Menschen für wissenschaftliche Zwecke und zur Ausbildung**
+§ 66. (1) Genetische Analysen am Menschen für wissenschaftliche Zwecke und zur Ausbildung dürfen nur mit ausdrücklicher und schriftlicher Zustimmung des Probenspenders oder an anonymisierten Proben durchgeführt werden. Eine Probe, die wissenschaftlichen Zwecken dient, gilt auch dann als anonymisiert, wenn sie ohne Namen nur mit einem Code versehen ist und dieser ausschließlich in der jeweiligen Einrichtung mit dem Namen des Probenspenders in Verbindung gebracht werden kann.
+(2) Ergebnisse aus genetische Analysen gemäß Abs. 1 dürfen nur dann vernetzt oder veröffentlicht werden, wenn durch geeignete Maßnahmen sichergestellt ist, daß abgesehen von Abs. 1 der Probenspender nicht bestimmbar ist.
+(3) Ein schriftlicher Widerruf der Zustimmung gemäß Abs. 1 ist jederzeit möglich. In diesem Fall dürfen diese Daten für neue Verwendungszwecke ab dem Zeitpunkt des Widerrufs nicht mehr herangezogen werden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12137710","since":"1995-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR40070596","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-Verbot der Erhebung und Verwendung von Daten aus Genanalysen für
-bestimmte Zwecke
-§ 67. Arbeitgebern und Versicherern einschließlich deren Beauftragten und Mitarbeitern ist es verboten, Ergebnisse von Genanalysen von ihren Arbeitnehmern, Arbeitsuchenden oder Versicherungsnehmern oder Versicherungswerbern zu erheben, zu verlangen, anzunehmen oder sonst zu verwerten.
+**Verbot der Erhebung und Verwendung von Daten aus genetischen Analysen für bestimmte Zwecke**
+§ 67. Arbeitgebern und Versicherern einschließlich deren Beauftragten und Mitarbeitern ist es verboten, Ergebnisse von genetischen Analysen von ihren Arbeitnehmern, Arbeitsuchenden oder Versicherungsnehmern oder Versicherungswerbern zu erheben, zu verlangen, anzunehmen oder sonst zu verwerten. Von diesem Verbot sind auch das Verlangen nach Abgabe und die Annahme von Körpersubstanz für genanalytische Zwecke umfasst.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40057830","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40070598","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-**Einrichtungen zur Durchführung von Genanalysen am Menschen zu**
-**medizinischen Zwecken**
-§ 68. (1) Die Durchführung von Genanalysen im Sinne des § 65 Abs. 1 Z 1 darf nur in hiefür zugelassenen Einrichtungen erfolgen.
-(2) Die Zulassung ist vom Leiter der Einrichtung, in der die Durchführung von derartigen Genanalysen beabsichtigt ist, beim Bundesminister für Gesundheit und Frauen zu beantragen.
-(3) Die Zulassung ist vom Bundesminister für Gesundheit und Frauen nach Anhörung des zuständigen wissenschaftlichen Ausschusses zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der Genanalysen und der Schutz der dabei anfallenden genanalytischen Daten gemäß § 71 sichergestellt ist.
-(4) Der Bundesminister für Gesundheit und Frauen hat die Zulassung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen oder bei Vorliegen schwerer Mängel sonst geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, bis zur Erfüllung dieser Auflagen keine Genanalysen gemäß § 65 Abs. 1 Z 1 mehr durchzuführen.
+**Durchführung von genetischen Analysen am Menschen zu medizinischen Zwecken – Behördliches Verfahren**
+§ 68. (1) Die Durchführung von genetischen Analysen im Sinne des § 65 Abs. 1 Z 3 und 4 darf nur in hiefür zugelassenen Einrichtungen und nur auf Veranlassung eines in Humangenetik/medizinischer Genetik ausgebildeten Facharztes oder eines für das Indikationsgebiet zuständigen behandelnden oder diagnosestellenden Facharztes erfolgen.
+(2) Die Zulassung ist vom Leiter der Einrichtung, in der die Durchführung von derartigen genetischen Analysen beabsichtigt ist, beim Bundesminister für Gesundheit und Frauen zu beantragen.
+(3) Die Zulassung ist vom Bundesminister für Gesundheit und Frauen nach Anhörung des zuständigen wissenschaftlichen Ausschusses erforderlichenfalls unter Festlegung geeigneter Auflagen und Bedingungen zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der genetischen Analysen und der Schutz der dabei anfallenden genetischen Daten gemäß § 71 sichergestellt ist.
+(4) Der Bundesminister für Gesundheit und Frauen hat die Zulassung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen oder bei Vorliegen schwerer Mängel sonst geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, bis zur Erfüllung dieser Auflagen keine genetischen Analysen gemäß § 65 Abs. 1 Z 3 oder 4 mehr durchzuführen.
+
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR40070599","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+
+**Leiter der Einrichtung und Laborleiter**
+§ 68a. (1) Der Leiter der Einrichtung hat für jede Einrichtung zur Durchführung von genetischen Analysen des Typs 2, 3 oder 4 einen Laborleiter zu bestellen. Dieser kann mit dem Leiter der Einrichtung ident sein. Der Leiter der Einrichtung hat der Behörde den Laborleiter unter Anschluss der für die bestellte Person erforderlichen Nachweise (Abs. 2) schriftlich bekannt zu geben.
+(2) Der Laborleiter muss
+- 1. ein Facharzt für Humangenetik/medizinische Genetik oder für medizinisch-chemische Labordiagnostik sein, oder
+- 2. über einen Universitätsabschluss aus einem naturwissenschaftlichen Fach, das eine Ausbildung in Molekulargenetik oder Molekularbiologie einschließt, und über eine mindestens zweijährige Erfahrung mit molekulargenetischen Untersuchungen am Menschen verfügen, oder
+- 3. über eine Facharztausbildung, die eine Ausbildung aus Humangenetik/Medizinischer Genetik einschließt, und eine mindestens zweijährige Erfahrung mit molekulargenetischen Untersuchungen am Menschen verfügen, oder
+- 4. sofern er sich auf genetische Analysen im Rahmen eines medizinischen Sonderfaches beschränkt, über die für dieses Sonderfach erforderliche Facharztausbildung und eine mindestens zweijährige Erfahrung auf dem Gebiet der molekulargenetischen Untersuchung am Menschen verfügen.
+(3) Dem Laborleiter obliegt die laufende Unterweisung der Mitarbeiter und die Leitung und Beaufsichtigung der Durchführung der genetischen Analysen. Er hat dabei die für das Labor geeigneten Datenschutz- und Qualitätssicherungsmaßnahmen, insbesondere die Teilnahme an Ringversuchen, zu treffen und für deren Einhaltung zu sorgen. Er hat sich hierzu, wenn zum Zeitpunkt der Zulassung der Einrichtung (§ 68 Abs. 3) keine Ringversuche angeboten wurden, regelmäßig in höchstens sechsmonatigen Abständen bei der Behörde zu erkundigen, ob bereits geeignete Ringversuche angeboten werden.
+(4) Scheidet der Laborleiter aus dieser Funktion aus oder wird seine Bestellung vom Leiter der Einrichtung widerrufen, so ist unverzüglich ein neuer Laborleiter zu bestellen.
+(5) Der Leiter der Einrichtung hat der Behörde das Ausscheiden und jeden Wechsel des Laborleiters unverzüglich unter Anschluss der für die vom Leiter der Einrichtung bestellte Ersatzperson erforderlichen Nachweise (Abs. 2) schriftlich bekannt zu geben.
+(6) Durch die Bestellung eines Laborleiters wird die Verantwortung des Leiters der Einrichtung für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte nicht berührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12137712","since":"1995-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40070600","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-**Beratung**
-§ 69. (1) Vor und nach Durchführung einer Genanalyse zur Feststellung einer Veranlagung für eine Erbkrankheit oder zur Feststellung eines Überträgerstatus hat eine ausführliche Beratung der zu untersuchenden Person, sofern diese Genanalyse im Rahmen einer pränatalen Untersuchung vorgenommen wird, der Schwangeren, in den Fällen des § 65 Abs. 4 auch der zustimmungsberechtigten Person, durch den diese Genanalyse gemäß § 65 Abs. 1 Z 1 veranlassenden Arzt stattzufinden.
-(2) Die Beratung muß die sachbezogene umfassende Erörterung aller Untersuchungsergebnisse und medizinischen Tatsachen sowie deren soziale und psychische Konsequenzen umfassen und darf im Falle einer pränatalen Genanalyse keinesfalls direktiv erfolgen. Dabei ist auf die Zweckmäßigkeit einer zusätzlichen nichtmedizinischen Beratung durch einen Psychotherapeuten oder Sozialarbeiter hinzuweisen; konkrete Hinweise auf solche Beratungsmöglichkeiten sind in Schriftform anzubieten.
+**Einwilligung und Beratung**
+§ 69. (1) Eine genetische Analyse des Typs 2, 3 oder 4 einschließlich einer genetischen Analyse im Rahmen einer pränatalen Untersuchung, darf nur nach Vorliegen einer schriftlichen Bestätigung der zu untersuchenden Person durchgeführt werden, dass sie zuvor durch einen in Humangenetik/medizinische Genetik ausgebildeten Facharzt oder einen für das Indikationsgebiet zuständigen Facharzt über deren Wesen, Tragweite und Aussagekraft aufgeklärt worden ist und aufgrund eines auf diesem Wissen beruhenden freien Einverständnisses der genetischen Analyse zugestimmt hat. Werden diese Untersuchungen pränatal durchgeführt, so müssen Aufklärung und Zustimmung der Schwangeren auch die Risken des vorgesehenen Eingriffes umfassen.
+(2) Die Bestätigung gemäß Abs. 1 erteilt
+- 1. für eine mündige minderjährige Person diese selbst nach Maßgabe des § 146c ABGB,
+- 2. für eine unmündige Person ein Erziehungsberechtigter und
+- 3. für eine Person, der ein Sachwalter bestellt ist, dessen Wirkungsbereich die Zustimmung zur genetischen Analyse umfasst, der Sachwalter.
+(3) Vor Durchführung einer genetischen Analyse gemäß Abs.1 hat eine ausführliche Beratung der zu untersuchenden Person sowie des allenfalls gemäß Abs. 2 vertretungsbefugten Erziehungsberechtigten oder Sachwalters über das Wesen, die Tragweite und die Aussagekraft der Analyse durch den diese genetische Analyse veranlassenden in Humangenetik/medizinischer Genetik ausgebildeten Facharzt bzw. den für das Indikationsgebiet zuständigen Facharzt stattzufinden.
+(4) Die Beratung nach Durchführung einer genetischen Analyse gemäß Abs.1 muss die sachbezogene umfassende Erörterung aller Untersuchungsergebnisse und medizinischen Tatsachen sowie mögliche medizinische, soziale und psychische Konsequenzen umfassen. Dabei ist bei entsprechender Disposition für eine erbliche Erkrankung mit gravierenden physischen, psychischen und sozialen Auswirkungen auch auf die Zweckmäßigkeit einer zusätzlichen nichtmedizinischen Beratung durch einen Psychologen oder Psychotherapeuten oder durch einen Sozialarbeiter schriftlich hinzuweisen. Zusätzlich kann auf andere Beratungseinrichtungen und Selbsthilfegruppen hingewiesen werden.
+(5) Beratungen vor und nach einer genetischen Analyse gemäß Abs.1 dürfen nicht direktiv erfolgen. Der Ratsuchende ist bereits bei Beginn der Beratungsgespräche darauf hinzuweisen, dass er auch nach erfolgter Einwilligung zur genetischen Analyse oder nach erfolgter Beratung jederzeit mitteilen kann, dass er das Ergebnis der Analyse und der daraus ableitbaren Konsequenzen nicht erfahren möchte.
+(6) Beratungen vor und nach einer genetischen Analyse gemäß Abs.1 sind mit einem individuellen Beratungsbrief an den Ratsuchenden abzuschließen, in dem die wesentlichen Inhalte des Beratungsgespräches in allgemein verständlicher Weise zusammengefasst sind.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40070602","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
@@ -903,35 +915,42 @@ bestimmte Zwecke
 der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandten zu einer humangenetischen Untersuchung und Beratung zu raten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12137714","since":"1995-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR40070603","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Datenschutz**
-§ 71. (1) Wer Genanalysen durchführt oder veranlaßt, hat die dabei gewonnenen Daten im Sinne dieses Bundesgesetzes geheimzuhalten und dabei die folgenden Bestimmungen zu beachten:
+§ 71. (1) Wer genetische Analysen durchführt oder veranlasst, hat die dabei gewonnenen personenbezogenen Daten geheim zu halten und die folgenden Bestimmungen zu beachten:
 - 1. Der untersuchten Person ist über deren Verlangen Einsicht in alle sie betreffenden Daten zu gewähren.
-- 2. Der untersuchten Person sind unerwartete Ergebnisse mitzuteilen, die von unmittelbarer klinischer Bedeutung sind oder nach denen sie ausdrücklich gefragt hat. Diese Mitteilung ist insbesondere dann, wenn die untersuchte Person nicht danach gefragt hat, so zu gestalten, daß sie auf die untersuchte Person nicht beunruhigend wirkt; in Grenzfällen kann diese Mitteilung gänzlich unterbleiben.
-- 3. Daten in nicht anonymisierter Form dürfen für einen anderen als den Zweck, für den sie ursprünglich erhoben worden sind, nur mit ausdrücklicher und schriftlicher Zustimmung der untersuchten Person verwendet werden.
-- 4. Daten dürfen nur weitergegeben werden
-  - a) an Personen, die in der Einrichtung, in der sie erhoben worden sind, mit der Ermittlung, Verarbeitung oder Auswertung der Daten unmittelbar befaßt sind,
+- 2. Der untersuchten Person sind unerwartete Ergebnisse mitzuteilen, die von unmittelbarer klinischer Bedeutung sind oder nach denen sie ausdrücklich gefragt hat. Diese Mitteilung ist insbesondere dann, wenn die untersuchte Person nicht danach gefragt hat, so zu gestalten, dass sie auf die untersuchte Person nicht beunruhigend wirkt; in Grenzfällen kann diese Mitteilung gänzlich unterbleiben.
+- 3. Daten in nicht anonymisierter Form (§ 66 Abs. 1) dürfen für einen anderen als den Zweck, für den sie ursprünglich erhoben worden sind, nur mit ausdrücklicher und schriftlicher Zustimmung der untersuchten Person verwendet werden.
+- 4. Daten dürfen unbeschadet der Bestimmungen des § 71a über die Dokumentation der Untersuchungsergebnisse nur übermittelt werden
+  - a) an Personen, die in der Einrichtung, in der sie erhoben worden sind, mit der Ermittlung, Verarbeitung oder Auswertung der Daten unmittelbar befasst sind,
   - b) an die untersuchte Person,
-  - c) an die in § 65 Abs. 3 und 4 genannten Personen,
-  - d) an den Arzt, der die Genanalyse veranlaßt hat, und an den behandelnden oder diagnosestellenden Arzt,
-  - e) an andere Personen nur, soweit die untersuchte Person hiezu ausdrücklich und schriftlich zugestimmt hat, wobei ein schriftlicher Widerruf dieser Zustimmung möglich ist.
+  - c) an die in § 69 Abs. 2 genannten Personen,
+  - d) an den Arzt, der die genetischen Analysen veranlasst hat, und an den behandelnden Arzt,
+  - e) an andere Personen nur, soweit die untersuchte Person hiezu ausdrücklich und schriftlich zugestimmt hat, wobei ein schriftlicher Widerruf dieser Zustimmung jederzeit möglich ist.
 - 5. Daten müssen vor dem Zugriff Unbefugter in geeigneter Weise geschützt werden.
-- 6. Daten, die nicht anonymisiert worden sind, dürfen nur in der Einrichtung, in der sie erhoben worden sind, und nur bei dem Arzt, der die Genanalyse veranlaßt hat, automationsunterstützt verarbeitet werden; sie sind von anderen Datenarten gesondert zu speichern und dürfen nur von den nach diesem Bundesgesetz berechtigten Personen und nur mit einer gesonderten Zugriffsmöglichkeit abrufbar sein.
-- 7. Die Verpflichtungen gemäß Z 3 bis 6 gelten auch für Personen, die bei der Durchführung von Genanalysen oder bei der Aufbewahrung oder Verwaltung der dabei erhobenen Daten mitwirken.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Datenschutzgesetz, BGBl. Nr. 565/1978, sowie Vorschriften, die besondere Verschwiegenheits- oder Meldepflichten beinhalten, unberührt.
+- 6. Die Verpflichtungen gemäß Z 3 bis 5 gelten auch für Personen, die bei der Durchführung von genetischen Analysen oder bei der Aufbewahrung oder Verwaltung der dabei erhobenen Daten mitwirken.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Datenschutzgesetz 2000 – DSG 2000, BGBl. I Nr. 165/1999, das Gesundheitstelematikgesetz, BGBl. I Nr. 179/2004, sowie Vorschriften, die besondere Verschwiegenheits- oder Meldepflichten beinhalten, unberührt.
+
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40070605","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+
+**Dokumentation der Untersuchungsergebnisse**
+§ 71a. (1) Ergebnisse aus genetischen Analysen des Typs 1 dürfen in jedem Fall, Ergebnisse aus genetischen Analysen des Typs 2 und 3 nur sofern der Patient dem nicht schriftlich widersprochen hat, in Arztbriefen und Krankengeschichten dokumentiert werden. Auf die Möglichkeit des Widerspruches ist in der Beratung gem. § 69 Abs. 3 hinzuweisen.
+(2) Ergebnisse aus genetischen Analysen des Typs 4, ebenso wie Ergebnisse des Typs 2 oder3, wenn die Dokumentation in Arztbriefen und Krankengeschichten wegen Widerspruches des Patienten nicht zulässig ist, dürfen nur in der Einrichtung, in der sie erhoben worden sind, und nur auf Veranlassung des behandelnden Arztes automationsunterstützt verarbeitet werden; sie sind von anderen Datenarten gesondert aufzubewahren oder zu speichern und dürfen nur von jenen Personen die in der Einrichtung mit der Ermittlung, Verarbeitung oder Auswertung der Daten unmittelbar befasst sind, und nur mit einer gesonderten Zugriffsmöglichkeit abrufbar sein.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40057831","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 72","id":"NOR40070607","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Verordnungsermächtigung**
-§ 72. Der Bundesminister für Gesundheit und Frauen hat, wenn dies zur Sicherung einer einwandfreien Durchführung von Genanalysen und von damit im Zusammenhang stehenden Beratungen geboten ist, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur unter Bedachtnahme auf den jeweiligen Stand von Wissenschaft und Technik nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung nähere Vorschriften über die personelle und sachliche Ausstattung der Einrichtungen gemäß § 68, die Veranlassung der Genanalysen gemäß § 65 Abs. 1 Z 1, die gemäß § 65 Abs. 2 und 3 zu erteilende Aufklärung, die Beratung gemäß § 69 Abs. 2 und den Datenschutz vorzuschreiben.
+§ 72. (1) Der Bundesminister für Gesundheit und Frauen hat, wenn dies zur Sicherung einer einwandfreien Durchführung von genetischen Analysen und von damit im Zusammenhang stehenden Beratungen geboten ist, unter Bedachtnahme auf den jeweiligen Stand von Wissenschaft und Technik nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung nähere Vorschriften über die personelle und sachliche Ausstattung der Einrichtungen gemäß § 68, einschließlich der Qualifikation des verantwortlichen Laborleiters gemäß § 68a, die Veranlassung der genetischen Analysen gemäß § 68 Abs. 1, die gemäß § 69 zu erteilende Aufklärung und Beratung, den Datenschutz gemäß § 71 und die Dokumentation der Untersuchungsergebnisse gemäß § 71a vorzuschreiben.
+(2) Der Bundesminister für Gesundheit und Frauen hat, wenn nach dem Stand von Wissenschaft und Technik ausreichende Erfahrungen mit der Sicherheit (§ 1 Z 1) bestimmter genetischer Analysen vorliegen, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung nähere Bestimmungen über die Anwendung vereinfachter behördlicher Verfahren bei weiteren Anträgen für eine bereits gemäß § 68 Abs. 3 zugelassene Einrichtung unter Berücksichtigung etablierter Methoden und etablierter Indikationsbereiche festzulegen. Diese Verfahren können, abweichend von § 91, eine behördliche Entscheidung nur unter Befassung der Berichterstatter, sowie eine Verkürzung der Entscheidungsfrist auf bis zu 30 Tage vorsehen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12137716","since":"1995-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR40070612","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Meldepflichten**
-§ 73. Der Leiter einer Einrichtung gemäß § 68 hat der Behörde in zweijährigen Abständen mittels Formblatt (Anlage 2) eine zusammenfassende Meldung über die in dieser Einrichtung gemäß § 65 Abs. 1 Z 1 durchgeführten Genanalysen zu übermitteln.
+§ 73. Der Leiter einer Einrichtung gemäß § 68 hat der Behörde alle im Hinblick auf die Durchführung von genetischen Analysen des Typs 3 oder 4 wesentlichen Änderungen der sachlichen und personellen Ausstattung der zugelassenen Einrichtung unverzüglich, sowie eine Zusammenfassung über die in dieser Einrichtung durchgeführten genetischen Analysen des Typs 3 oder 4 mittels Formblatt (Anlage 2) jeweils für das abgelaufene Jahr, beginnend mit 1. Februar 2006, zu melden.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12137717","since":"1995-01-01"} -->
@@ -943,37 +962,55 @@ der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandt
 und nur dann durchgeführt werden, wenn nach dem Stand von Wissenschaft und Technik ausgeschlossen werden kann, daß dadurch eine Veränderung des Erbmaterials der Keimbahn erfolgt. Ist nach dem Stand von Wissenschaft und Technik das Risiko einer Veränderung des Erbmaterials der Keimbahn nicht völlig auszuschließen, so darf die somatische Gentherapie nur angewendet werden, wenn dieses Risiko von dem von der Anwendung der somatischen Gentherapie zu erwartenden Vorteil für die Gesundheit dieses Menschen überwogen wird, und nur bei Menschen, die mit Sicherheit keine Nachkommen haben können; Zellen der Keimbahn eines auf diese Weise behandelten Menschen dürfen nicht zur Herstellung von Embryonen außerhalb des Körpers einer Frau verwendet werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40057832","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 75","id":"NOR40070613","since":"2005-12-01"} -->
 
-**Einrichtungen zur Durchführung der somatischen Gentherapie**
-§ 75. (1) Eine somatische Gentherapie an Menschen darf nur von einem Arzt in einer gemäß Abs. 3 zugelassenen Krankenanstalt durchgeführt werden.
-(2) Die Zulassung ist vom ärztlichen Leiter der Krankenanstalt, in der die Anwendung einer somatischen Gentherapie beabsichtigt ist, beim Bundesminister für Gesundheit und Frauen zu beantragen.
-(3) Die Zulassung ist vom Bundesminister für Gesundheit und Frauen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der somatischen Gentherapie am Menschen und der besondere Schutz allenfalls anfallender genanalytischer Daten gemäß § 71 sichergestellt ist.
-(4) Der Bundesminister für Gesundheit und Frauen hat die Zulassung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen und bei Vorliegen schwerer Mängel geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, bis zur Erfüllung dieser Auflagen keine somatische Gentherapie am Menschen mehr durchzuführen.
+**Durchführung der somatischen Gentherapie – behördliches Verfahren und Entscheidung**
+§ 75. (1) Eine somatische Gentherapie an Menschen darf nur von einem Arzt in einer Krankenanstalt und nur nach einer Genehmigung gemäß Abs. 3 durchgeführt werden.
+(2) Die Genehmigung ist vom ärztlichen Leiter der Krankenanstalt, in der die Anwendung einer somatischen Gentherapie beabsichtigt ist, gemeinsam mit dem Prüfungsleiter beim Bundesminister für Gesundheit und Frauen zu beantragen.
+(3) Die Genehmigung ist vom Bundesminister für Gesundheit und Frauen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission und des Arzneimittelbeirates soweit dessen Befassung auf Grund des Anlassfalles im Arzneimittelgesetz vorgesehen ist und erforderlichenfalls unter Festlegung von Auflagen und Bedingungen zu erteilen, wenn die Voraussetzungen des § 74 erfüllt sind und auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der somatischen Gentherapie am Menschen und der besondere Schutz allenfalls anfallender genanalytischer Daten gemäß § 71 sichergestellt ist. Falls im Rahmen einer klinischen Prüfung zum Zweck der somatischen Gentherapie am Menschen GVO verwendet werden, ist diese Genehmigung nur zu erteilen, wenn als Folge der durchgeführten Gentherapie nach dem Stand von Wissenschaft und Technik ein nachteilige Folgen für die Sicherheit (§ 1 Z 1) bewirkendes Ausbringen dieser GVO in die Umwelt nicht zu erwarten ist.
+(4) Der Bundesminister für Gesundheit und Frauen hat die Genehmigung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen und bei Vorliegen schwerer Mängel geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, diese Gentherapie bis zur Erfüllung dieser Auflagen nicht mehr durchzuführen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40057833","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 76","id":"NOR40070614","since":"2005-12-01"} -->
 
 **Klinische Prüfungen zum Zweck der somatischen Gentherapie**
-§ 76. Die Vorschriften des Arzneimittelgesetzes über klinische Prüfungen gelten für die klinische Prüfung im Rahmen einer somatischen Gentherapie am Menschen mit der Maßgabe, daß eine solche klinische Prüfung nur durchgeführt werden darf, wenn hiefür eine Genehmigung des Bundesministers für Gesundheit und Frauen vorliegt.
+§ 76. Die Vorschriften des Arzneimittelgesetzes über klinische Prüfungen gelten für die klinische Prüfung im Rahmen einer somatischen Gentherapie am Menschen mit der Maßgabe, daß eine solche klinische Prüfung nur durchgeführt werden darf, wenn hiefür eine Genehmigung gem. § 75 vorliegt.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40057834","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 77","id":"NOR40070635","since":"2005-12-01"} -->
 
-**Behördliche Entscheidung**
-§ 77. Der Bundesminister für Gesundheit und Frauen hat über Antrag des Prüfungsleiters nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission und des Arzneimittelbeirates - soweit dessen Befassung auf Grund des Anlaßfalles im Arzneimittelgesetz vorgesehen ist - eine Genehmigung zur Durchführung einer klinischen Prüfung zum Zweck der somatischen Gentherapie am Menschen zu erteilen, wenn die Voraussetzungen der §§ 74 und 75 erfüllt sind und - falls im Rahmen einer klinischen Prüfung zum Zweck der somatischen Gentherapie am Menschen GVO verwendet werden - keine Freisetzung dieser GVO als Folge der durchgeführten Gentherapie zu erwarten ist, außer es liegt eine Genehmigung zur Freisetzung (§ 40) vor.
+**Sorgfalts- und Mitteilungspflichten**
+§ 77. (1) Der für die Durchführung einer somatischen Gentherapie verantwortliche Arzt (§ 75 Abs. 1) hat sich auch nach deren Beginn bis zu ihrem Abschluss über alle im Zusammenhang mit dieser Gentherapie stehenden Tatsachen und Umstände zu informieren, die nach dem Stand von Wissenschaft und Technik geeignet sind, die Gesundheit des mit dieser Gentherapie behandelten Menschen oder des an der Gentherapie beteiligten Personals oder die Umwelt zu gefährden. Er hat sich dabei zu seiner Unterstützung einer Person mit mindestens zweijähriger Erfahrung auf dem Gebiet der Maßnahmen zur Gewährleistung der Sicherheit (§ 1 Z 1) zu bedienen, sofern er nicht selbst derartige Erfahrung besitzt.
+(2) Der verantwortliche Arzt hat Tatsachen und Umstände gemäß Abs. 1 unverzüglich dem Bundesminister für Gesundheit und Frauen schriftlich oder fernschriftlich mitzuteilen. Der Bundesminister für Gesundheit und Frauen hat daraufhin nach Befassung des wissenschaftlichen Ausschusses für genetische Analysen und Gentherapie am Menschen entsprechend der zu erwartenden oder schon festgestellten Gefährdung der Gesundheit des mit der somatischen Gentherapie behandelten Menschen die zur Hintanhaltung dieser Gefährdung erforderlichen Auflagen zu erteilen oder die Durchführung einer derartigen Gentherapie zu beschränken oder zu untersagen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12137721","since":"1995-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40070636","since":"2005-12-01"} -->
 
 **Anwendung von Rechtsvorschriften**
-§ 78. Die Durchführung einer somatischen Gentherapie am Menschen unterliegt nicht den Vorschriften des II. und III. Abschnittes dieses Bundesgesetzes.
+§ 78. (1) Die Durchführung einer somatischen Gentherapie am Menschen unterliegt nicht den Vorschriften des II. und III. Abschnittes dieses Bundesgesetzes.
+(2) Eine nach diesem Bundesgesetz durchgeführte klinische Prüfung gilt als klinische Prüfung nach dem Arzneimittelgesetz.
+
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR40070637","since":"2005-12-01"} -->
+
+**Meldepflichten**
+§ 78a. (1) Der für die Durchführung einer somatischen Gentherapie verantwortliche Arzt (§ 75 Abs. 1) hat den tatsächlichen Beginn einer somatischen Gentherapie, deren Verlauf, die Anzahl der behandelten Personen und den Zeitpunkt der Beendigung mittels Formblatt (Anlagen 3 und 4) der Behörde zu melden.
+(2) Der ärztliche Leiter der Krankenanstalt hat alle für die im Hinblick auf die Durchführung einer somatischen Gentherapie am Menschen wesentlichen Änderungen der sachlichen und personellen Ausstattung der zugelassenen Krankenanstalt unverzüglich der Behörde zu melden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12137722","since":"1995-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40070638","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-**Klinische Prüfung nach dem Arzneimittelgesetz**
-§ 79. Eine nach diesem Bundesgesetz durchgeführte klinische Prüfung gilt als klinische Prüfung nach dem Arzneimittelgesetz.
+**Register**
+§ 79. (1) Der Bundesminister für Gesundheit und Frauen hat elektronische Register einzurichten, in welchen alle nach diesem Bundesgesetz zugelassenen
+- 1. Einrichtungen zur Durchführung von genetischen Analysen (Genanalyseregister),
+- 2. Somatischen Gentherapien am Menschen (Gentherapieregister) und
+- 3. angebotenen Ringversuche (Ringversuchsregister)
+zu verzeichnen sind.
+(2) Im Genanalyseregister sind Name, Adresse, Homepage und der nach den durchgeführten Untersuchungen gegliederte Tätigkeitsbereich der Einrichtung zu führen.
+(3) Im Gentherapieregister sind Name, Adresse, Homepage und Tätigkeitsbereich der Einrichtung zu führen. Der Tätigkeitsbereich ist mittels Studientitel, Name des Studienleiters, und Indikation zu beschreiben. Für jede Gentherapie sind die verwendeten therapeutischen Gene und Gentransfersysteme, sowie Verlauf und Abschlussbericht in einem nichtöffentlichen Teil des Registers gesondert auszuweisen.
+(4) Der Bundesminister für Gesundheit und Frauen hat die Daten gemäß Abs. 2 und 3 unter Berücksichtigung allfälliger einzubeziehender Änderungen aufgrund von Meldepflichten gem. § 73 Abs. 1 oder § 78a Abs. 1 (insbesondere Verlauf und Abschlussbericht) in die Register zu übertragen.
+(5) Die Register sind laufend zu aktualisieren.
+(6) Die veröffentlichten Daten dürfen keine identifizierbaren Angaben über die behandelten Personen enthalten. Der Zugriff auf die Register ist jedermann einzuräumen. Dem Bundesminister für Gesundheit und Frauen und dem Bundesamt für Sicherheit im Gesundheitswesen ist im Umfang ihrer Zuständigkeit auch der nichtöffentliche Teil des Gentherapieregisters zugänglich.
 
 ## § 79a
 <!-- {"label":"§ 79a","id":"NOR12142360","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
@@ -1175,27 +1212,26 @@ das Vorschlagsrecht haben die entsendenden Bundesminister.
 (3) Bei der Begutachtung von Anträgen betreffend Freisetzungen und bei der Vorbereitung von Abschnitten des Gentechnikbuches und der Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem III. Abschnitt Teil A dieses Bundesgesetzes ist ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit beratender Stimme beizuziehen; diesem ist Gelegenheit zu geben, die Stellungnahme des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (§ 37 Abs. 6) zu erläutern.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12137731","since":"1994-07-13"} -->
+<!-- {"label":"§ 88","id":"NOR40070640","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
-Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für
-Genanalyse und Gentherapie am Menschen
+**Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für Genanalyse und Gentherapie am Menschen**
 § 88. (1) Dem wissenschaftlichen Ausschuß für Genanalyse und Gentherapie am Menschen obliegt die Begutachtung von Anträgen gemäß dem IV. Abschnitt sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem IV. Abschnitt dieses Bundesgesetzes.
 (2) Diesem wissenschaftlichen Ausschuß haben anzugehören:
 - 1. je ein Experte aus den Bereichen:
   - a) Molekularbiologie,
-  - b) ein Arzt mit Kenntnissen auf dem Gebiet der molekularen Pathologie (nominiert von den drei medizinischen Fakultäten Österreichs),
+  - b) ein Arzt mit Kenntnissen auf dem Gebiet der molekularen Pathologie (nominiert von den drei medizinischen Universitäten Österreichs),
   - c) zwei Vertreter des Obersten Sanitätsrates (nominiert von diesem selbst),
-  - d) wissenschaftliche Philosophie (nominiert von der Österreichischen Rektorenkonferenz),
+  - d) Philosophie (nominiert von der Österreichischen Rektorenkonferenz),
   - e) Theologie (nominiert von den theologischen Fakultäten Österreichs);
 - 2. zusätzlich zu den unter Abs. 3 Z 1 genannten Experten sind bei der Begutachtung von Anträgen für
-  - a) Genanalysen (§ 68 Abs. 2): je ein Experte aus den Bereichen
+  - a) genetische Analysen (§ 68 Abs. 2): je ein Experte aus den Bereichen
     - aa) Humangenetik (nominiert von den drei medizinischen Fakultäten Österreichs),
     - bb) molekulare Genanalytik,
     - cc) Soziologie,
     - dd) Sozialarbeit (nominiert von der Österreichischen Arbeitsgemeinschaft für Rehabilitation),
     - ee) Datenschutzrecht und
   - b) Gentherapien:
-    - aa) ein Arzt mit Kenntnissen über somatische Gentherapie (nominiert von den drei medizinischen Fakultäten Österreichs) und
+    - aa) ein Arzt mit Kenntnissen über somatische Gentherapie (nominiert von den drei medizinischen Universitäten Österreichs) und
     - bb) zwei der fünf Ständigen Mitglieder des Arzneimittelbeirates (nominiert von diesem selbst)
 zuzuziehen.
 
@@ -1383,12 +1419,12 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 - 6. Anleitungen und Empfehlungen für die Lagerung und Handhabung und eine Beschreibung der entstehenden Reststoffe und deren Behandlung sowie der Notfallpläne und adäquate Informationen zur Identifikation des GVO (insbesondere eingebrachte Nukleotidsequenzen).
 
 ## § 101e
-<!-- {"label":"§ 101e","id":"NOR40058359","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 101e","id":"NOR40070646","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Verordnungsermächtigung**
 § 101e. (1) Soweit dies zur Gewährleistung der Kontrolle der Sicherheit (§ 1 Z 1) von Erzeugnissen gemäß § 54 Abs. 1 erforderlich ist, hat der Bundesminister für Gesundheit und Frauen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Wissenschaft und Verkehr (Anm.: richtig: Bundesminister für Bildung, Wissenschaft und Kultur) unter Bedachtnahme auf Zweckmäßigkeit, Raschheit und Vollständigkeit sicherheitsrelevanter Angaben durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der gemäß § 57 Z 2 vorzunehmenden Unterrichtung der Behörde zu erlassen.
 (2) Zusätzlich sind in die Sicherheitsdokumentation Informationen aufzunehmen, die die Behörde gemäß § 57 Z 2 erhält.
-(3) Der Bundesminister für Gesundheit und Frauen hat, soweit dies zur Kontrolle von nachteiligen Auswirkungen von freigesetzten GVO und in Verkehr gebrachten Erzeugnissen (§ 54 Abs. 1) auf die Sicherheit (§ 1 Z 1) und zur Information der Öffentlichkeit erforderlich ist, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Vorschriften über das Gentechnikregister und die darin aufzunehmenden Daten und erforderliche Meldepflichten, auch im Hinblick auf die gemeinsame Nutzung dieser Daten durch Bundes- und Landesbehörden oder mit der Kontrolle beauftragte Einrichtungen, festzulegen.
+(3) Der Bundesminister für Gesundheit und Frauen hat, soweit dies zur Kontrolle von nachteiligen Auswirkungen von freigesetzten GVO und in Verkehr gebrachten Erzeugnissen (§ 54 Abs. 1) auf die Sicherheit (§ 1 Z 1) und zur Information der Öffentlichkeit erforderlich ist, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Vorschriften über das Gentechnikregister und die darin aufzunehmenden Daten und erforderliche Meldepflichten, auch im Hinblick auf die gemeinsame Nutzung dieser Daten durch Bundes- und Landesbehörden oder mit der Kontrolle beauftragte Einrichtungen, festzulegen. In dieser Verordnung kann hinsichtlich der Daten über die Orte des Anbaus von zum Inverkehrbringen zugelassenen gentechnisch veränderten Kulturpflanzen auch eine Meldepflicht des Landeshauptmannes vorgesehen werden, soweit dieser auf Grund bundes- oder landesrechtlicher Vorschriften über solche Daten verfügt; der in § 79k Abs. 1 genannten Eintragung in ein Register gemäß § 101c Abs. 2 wird auch durch die behördliche Eintragung dieses Anbaus in ein nach landesrechtlichen Vorschriften geführtes Register (Landes-Gentechnikbuch) entsprochen.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12137745","since":"1995-01-01"} -->
@@ -1474,12 +1510,12 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 (7) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits begonnene klinische Prüfungen zum Zweck der somatischen Gentherapie sind weiterhin bis zu ihrer Beendigung zulässig. Wer solche klinische Prüfungen durchführt, hat diesen Umstand binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde schriftlich zu melden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40057859","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 109","id":"NOR40070654","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
 
 **Strafbestimmungen, Beschlagnahme, Verfall**
 § 109. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36 300 Euro zu bestrafen, wer
-- 1. entgegen dem Verbot des § 67 von Arbeitnehmern oder von Arbeitssuchenden Ergebnisse von Genanalysen erhebt, verlangt, annimmt oder sonst verwertet,
-- 2. entgegen dem Verbot des § 67 von Versicherungsnehmern oder von Versicherungswerbern Ergebnisse von Genanalysen erhebt, verlangt, annimmt oder sonst verwertet.
+- 1. entgegen dem Verbot des § 67 von Arbeitnehmern oder von Arbeitssuchenden Ergebnisse von genetischen Analysen erhebt, verlangt, annimmt oder sonst verwertet,
+- 2. entgegen dem Verbot des § 67 von Versicherungsnehmern oder von Versicherungswerbern Ergebnisse von genetischen Analysen erhebt, verlangt, annimmt oder sonst verwertet.
 Der Versuch ist strafbar.
 (2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 21 800 Euro zu bestrafen, wer
 - 1. entgegen der Bestimmung des § 37 Abs. 1 eine Freisetzung ohne vorherige Genehmigung durchführt,
@@ -1498,7 +1534,7 @@ Der Versuch ist strafbar.
 - 10. entgegen den Bestimmungen des § 20 oder des § 23 Abs. 2 Arbeiten mit GVO ohne behördliche Genehmigung durchführt,
 - 11. einer gemäß § 22 Abs. 4 erteilten behördlichen Anordnung oder einer gemäß § 23 Abs. 3 erteilten Bedingung oder Auflage zuwiderhandelt,
 - 12. mit Arbeiten mit GVM oder transgenen Tieren oder Pflanzen früher als gemäß § 24 zulässig, beginnt,
-- 13. es unterläßt, sich gemäß § 30 Abs. 2 über Umstände, die die Sicherheit (§ 1 Z 1) gefährden können, zu informieren, oder solche Umstände gemäß § 30 Abs. 3 der Behörde zu melden,
+- 13. es unterläßt, sich gemäß § 30 Abs. 2 über Umstände, die die Sicherheit (§ 1 Z 1) gefährden können, zu informieren, oder der Meldepflicht gemäß § 30 Abs. 3 zuwiderhandelt.
 - 14. entgegen den Bestimmungen des § 31 es unterläßt, Änderungen der Sicherheitsausstattung der Behörde anzuzeigen,
 - 15. als Rechtsnachfolger es entgegen den Bestimmungen des § 32 oder des § 47 unterläßt, der Behörde den Wechsel in der Person des Betreibers bekanntzugeben,
 - 16. den gemäß § 33 erlassenen Auflagen, Anordnungen, Beschränkungen oder Verboten zuwiderhandelt,
@@ -1518,19 +1554,21 @@ Der Versuch ist strafbar.
 - 30. den durch Bescheid gemäß § 61 erlassenen Anordnungen zuwiderhandelt,
 - 31. den Vorschriften des § 62 über die Verpackung und Kennzeichnung von Erzeugnissen zuwiderhandelt,
 - 32. einer gemäß § 63 Abs. 2 erlassenen Verordnung zuwiderhandelt,
-- 33. Genanalysen am Menschen zu medizinischen Zwecken entgegen den Vorschriften des § 65 oder entgegen den Vorschriften des § 68 an hiefür nicht zugelassenen Einrichtungen durchführt,
-- 34. Genanalysen am Menschen für wissenschaftliche Zwecke oder zur Ausbildung entgegen den Vorschriften des § 66 Abs. 1 durchführt oder deren Ergebnisse entgegen den Vorschriften des § 66 Abs. 2 veröffentlicht oder vernetzt,
-- 35. entgegen einer gemäß § 68 Abs. 4 erlassenen Anordnung vor Erfüllung der Auflagen Genanalysen am Menschen durchführt,
-- 36. Genanalysen im Sinne des § 69 Abs. 1 veranlaßt, ohne die dort vorgesehene Beratung sicherzustellen,
+- 33. genetische Analysen am Menschen zu medizinischen Zwecken entgegen den Vorschriften des § 65 und des § 68 Abs. 1 an hiefür nicht zugelassenen Einrichtungen oder unter Nichteinhaltung der in der Zulassung gemäß § 68 Abs. 3 festgelegten Auflagen und Bedingungen oder entgegen einer gemäß § 68 Abs. 4 erlassenen Anordnung vor Erfüllung der Auflagen genetische Analysen am Menschen durchführt,
+- 34. genetische Analysen am Menschen für wissenschaftliche Zwecke oder zur Ausbildung entgegen den Vorschriften des § 66 Abs. 1 durchführt oder deren Ergebnisse entgegen den Vorschriften des § 66 Abs. 2 veröffentlicht oder vernetzt, oder Daten entgegen § 66 Abs. 3 nach erfolgtem Widerruf verwendet,
+- 35. als Laborleiter den Bestimmungen des § 68a Abs. 3 über die Teilnahme an Ringversuchen zuwiderhandelt, oder als Leiter der Einrichtung gegen die Meldepflicht des § 68a Abs. 5 verstößt
+- 36. genetische Analysen im Sinne des § 69 Abs. 1 veranlasst, ohne die dort vorgesehene Einwilligung und Beratung sicherzustellen,
 - 37. den Bestimmungen des § 71 Abs. 1 über Datenschutz zuwiderhandelt,
-- 38. den gemäß § 72 erlassenen Vorschriften über die Ausstattung von Einrichtungen, die Veranlassung von Genanalysen oder über den Datenschutz zuwiderhandelt,
-- 39. entgegen den Vorschriften des § 74 eine somatische Gentherapie am Menschen durchführt oder Zellen zur Herstellung von Embryonen verwendet, eine somatische Gentherapie entgegen der Vorschrift des § 75 Abs. 1 nicht an einer hierfür zugelassenen Krankenanstalt durchführt oder dabei die gemäß § 75 Abs. 4 erlassenen Verbote oder Auflagen nicht beachtet,
-- 40. entgegen der Vorschrift des § 76 eine klinische Prüfung zum Zwecke der somatischen Gentherapie ohne Genehmigung durchführt,
-- 41. wer entgegen der Bestimmung des § 79g eine Auskunft zu anderen Zwecken als zur Durchsetzung von Ansprüchen nach dem IVa. Abschnitt verwendet,
-- 42. der Verschwiegenheitspflicht gemäß § 96 zuwiderhandelt,
-- 43. entgegen den Vorschriften des § 101 Abs. 3 Kontrollen oder Probenziehungen nicht duldet, die erforderlichen Auskünfte nicht erteilt oder die für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel oder Informationen nicht zur Verfügung stellt,
-- 44. die gemäß § 103 Abs. 1 angeordneten vorläufigen Zwangsmaßnahmen nicht befolgt oder sich diesen widersetzt,
-- 45. entgegen den Vorschriften des § 108 Abs. 7 die Durchführung einer klinischen Prüfung zum Zweck der somatischen Gentherapie nicht meldet.
+- 38. den Bestimmungen des § 71a über die Dokumentation der Untersuchungsergebnisse zuwiderhandelt,
+- 39. den gemäß § 72 Abs. 1 erlassenen Vorschriften über die Ausstattung von Einrichtungen, die Veranlassung von genetische Analysen, den Datenschutz oder die Dokumentation über die Untersuchungsergebnisse zuwiderhandelt,
+- 40. als Leiter der Einrichtung den Meldepflichten des § 73 zuwiderhandelt,
+- 41. entgegen den Vorschriften des § 74 eine somatische Gentherapie am Menschen durchführt oder Zellen zur Herstellung von Embryonen verwendet oder eine somatische Gentherapie entgegen der Vorschrift des § 75 Abs. 1 durchführt ohne Arzt zu sein, oder entgegen der Vorschrift des § 75 Abs. 3 eine somatische Gentherapie ohne Genehmigung durchführt oder die in der Genehmigung gemäß § 75 Abs. 3 festgelegten Auflagen und Bedingungen nicht einhält oder die gemäß § 75 Abs. 4 erlassenen Verbote oder Auflagen nicht beachtet oder als für die Durchführung der somatischen Gentherapie verantwortlicher Arzt den Sorgfalts- und Mitteilungspflichten des § 77 zuwiderhandelt,
+- 42. entgegen der Vorschrift des § 76 eine klinische Prüfung zum Zwecke der somatischen Gentherapie ohne Genehmigung durchführt,
+- 43. wer entgegen der Bestimmung des § 79g eine Auskunft zu anderen Zwecken als zur Durchsetzung von Ansprüchen nach dem IVa. Abschnitt verwendet,
+- 44. der Verschwiegenheitspflicht gemäß § 96 zuwiderhandelt,
+- 45. entgegen den Vorschriften des § 101 Abs. 3 Kontrollen oder Probenziehungen nicht duldet, die erforderlichen Auskünfte nicht erteilt oder die für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel oder Informationen nicht zur Verfügung stellt,
+- 46. die gemäß § 103 Abs. 1 angeordneten vorläufigen Zwangsmaßnahmen nicht befolgt oder sich diesen widersetzt,
+- 47. entgegen den Vorschriften des § 108 Abs. 7 die Durchführung einer klinischen Prüfung zum Zweck der somatischen Gentherapie nicht meldet.
 (3a) Wer den Bestimmungen einer der in § 100a angeführten Rechtsvorschriften zuwiderhandelt begeht, sofern die Tat nicht den Tatbestand einer nach den in § 100a Abs. 1 angeführten Bundesgesetzen strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu € 7.260,-- zu bestrafen.
 (4) Erzeugnisse im Sinne des § 54 Abs. 1, die entgegen den Bestimmungen dieses Bundesgesetzes in Verkehr gebracht werden, sind von der Behörde zu beschlagnahmen; über die erfolgte Beschlagnahme ist binnen drei Tagen ein Bescheid zu erlassen. Im Verwaltungsstrafverfahren ist der Verfall solcher Erzeugnisse auszusprechen; liegt der objektive Tatbestand im Sinne des ersten Satzes vor, so ist der Verfall auch dann auszusprechen, wenn keine bestimmte Person wegen dieser Verwaltungsübertretung verfolgt oder bestraft werden kann. Die Beschlagnahme und der Verfall haben zu erfolgen ohne Rücksicht darauf, wem diese Erzeugnisse gehören.
 (5) Die Beschlagnahme und der Verfall im Sinne des Abs. 4 haben zu unterbleiben, wenn der Tatbestand des Abs. 2 Z 2 nicht verwirklicht ist und nach dem Stand von Wissenschaft und Technik eine Gefährdung der Sicherheit (§ 1 Z 1) nicht gegeben ist.
