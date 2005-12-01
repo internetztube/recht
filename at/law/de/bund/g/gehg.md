@@ -4301,14 +4301,14 @@ und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes entsprechen.
 gebührt.
 
 ## § 132a
-<!-- {"label":"§ 132a","id":"NOR40047633","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 132a","id":"NOR40072691","since":"2005-12-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 § 132a. Abweichend von § 100 Abs. 3 sind anspruchsbegründende Tätigkeiten im Sinne des § 100 Abs. 1 auch Tätigkeiten des gehobenen medizinisch-technischen Dienstes, des gehobenen Dienstes für Gesundheits- und Krankenpflege, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sofern diese im Rahmen einer einschlägigen Verwendung nach dem 1. Bundesgesetz über die Regelung der gehobenen
 medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
 - 2. GuKG,
 - 3. Bundesgesetz über Ausbildung, Tätigkeiten und Beruf der Sanitäter (Sanitätergesetz - SanG), BGBl. I Nr. 30/2002, oder
 - 4. MTF-SHD-G
-ausgeübt werden und die Militärperson oder der Beamte in Unteroffiziersfunktion die zur Ausübung erforderliche Berufsberechtigung bis zum Ablauf des 31. Dezember 2005 nachweist.
+ausgeübt werden und die Militärperson oder der Beamte in Unteroffiziersfunktion die zur Ausübung erforderliche Berufsberechtigung bis zum Ablauf des 31. Dezember 2006 nachweist.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12109285","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
