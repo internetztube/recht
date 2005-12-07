@@ -13,9 +13,9 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010409","since":"2005-04-20","amended_by":"LGBl. Nr. 27/2005"} -->
+<!-- {"label":"§ 1","id":"LBG40010410","since":"2005-12-07","amended_by":"LGBl. Nr. 94/2005"} -->
 
-A. Im Bezirk Neusiedl am See
+**A. Im Bezirk Neusiedl am See**
 Bahnhöfe
 - 1. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 2. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
@@ -24,8 +24,7 @@ Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bah
 - 4. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 3/1999)
 - 5. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
 - 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
-- 7. Pama:
-Von der Pama - Deutsch Jahrndorf Bezirksstraße (Bahn-km. 56,235), bis zur Einfahrt zu den Güterdienstanlagen des Bahnhofes Pama (Bahn-km. 56,235), 200 Meter.
+- 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 94/2005)
 - 8. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
 - 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 27/2005)
 - 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
@@ -35,13 +34,12 @@ Von der Pama - Deutsch Jahrndorf Bezirksstraße (Bahn-km. 56,235), bis zur Einfa
 - 14. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
 - 15. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 23/2003)
 - 16. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
-B. Im Bezirk Eisenstadt
+**B. Im Bezirk Eisenstadt**
 Bahnhöfe
 - 1. (aufgelassen gem. der Verordnung LGBl. Nr. 32/1981 und außer Kraft mit 53/1982)
 - 2. Schützen am Gebirge:
 Von der Eisenstädter Bundesstraße (Bahn-km. 13,663) bis zum Magazinsplatz des Bahnhofes Schützen am Gebirge, 55 Meter.
-- 3. Oggau:
-Von der Abzweigung der Gemeindestraße Oggau-Donnerskirchen (Bahn-km. 6,927) bis zum Aufnahmsgebäude des Bahnhofes Oggau, 150 Meter.
+- 3. (außer Kraft gem. LGBl. Nr. 94/2005)
 - 4. Donnerskirchen:
 Von der Abzweigung des Gemeindeweges Donnerskirchen-Bahnhof
 (Bahn-km. 19,490) bis zum Magazinsplatz des Bahnhofes
@@ -53,9 +51,9 @@ Donnerskirchen (Bahn-km. 19,462), 70 Meter.
 - 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 58/1999)
 - 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
 - 11. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 57/1995)
-C. Im Bezirk Mattersburg
+**C. Im Bezirk Mattersburg**
 (Tritt lt. LGBl. Nr. 50/1979 außer Kraft)
-D. Im Bezirk Oberullendorf
+**D. Im Bezirk Oberullendorf**
 Bahnhöfe
 - 1. Deutschkreutz:
 Von der Deutschkreutzer Bezirksstraße (Bahn-km. 9,440) bis zum Fuße der Güterschuppenrampenauffahrt des Bahnhofes Deutschkreutz (Bahn-km. 9,507), 80 Meter.
@@ -77,7 +75,7 @@ Von der Tatzmannsdorfer Bundesstraße, Günser Ast, bis zum Güterschuppen des B
 - 11. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 12. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 13. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
-E. Im Bezirk Oberwart.
+**E. Im Bezirk Oberwart.**
 Bahnhöfe
 - 1. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 72/2002)
 - 2. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 60/2003)
@@ -88,13 +86,13 @@ Bahnhöfe
 - 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 23/1998)
 - 8. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
 - 9. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
-F. Zum Bezirk Güssing.
+**F. Zum Bezirk Güssing.**
 Bahnhöfe
 - 1. Strem:
 Vom Ortsausgang bis zum Bahnhofvorplatz, 247 Meter.
 - 2. Urbersdorf:
 Von der Gemeinde Urbersdorf bis zum Bahnhofvorplatz, 76 Meter.
 - 3. (aufgehoben gem. der Verordnung LGBl. Nr. 7/1969)
-G. Im Bezirk Jennersdorf
+**G. Im Bezirk Jennersdorf**
 Bahnhof
 (aufgelassen gem. der Verordnung LGBl. Nr. 50/1979)
