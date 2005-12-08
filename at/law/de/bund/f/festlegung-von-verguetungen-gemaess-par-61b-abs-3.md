@@ -23,6 +23,7 @@ language_status: "official"
   - c) Öffentlichkeitsarbeit.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033386","since":"2001-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40071582","since":"2005-12-08","amended_by":"BGBl. II Nr. 403/2005"} -->
 
-§ 2. Diese Verordnung tritt rückwirkend mit 1. September 2001 in Kraft.
+§ 2. (1) Diese Verordnung tritt rückwirkend mit 1. September 2001 in Kraft.
+(2) § 1 Z 2 lit. c in der Fassung der Verordnung BGBl. II Nr. 403/2005 tritt rückwirkend mit 1. September 2005 in Kraft.
