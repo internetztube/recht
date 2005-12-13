@@ -45,12 +45,12 @@ Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)
 - 9. im Bereich des Zollamtes Wolfurt: Zollstellen Höchst, Wolfurt/Post und St. Margrethen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40051805","since":"2004-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40071589","since":"2005-12-13","amended_by":"BGBl. II Nr. 406/2005"} -->
 
 § 3. Die Einfuhrkontrollen nach Art. 1 Abs. 3 Buchstabe b der Verordnung (EG) Nr. 1661/1999 zur Festlegung der Durchführungsbestimmungen der Verordnung (EWG) Nr. 737/90 über die Einfuhrbedingungen für landwirtschaftliche Erzeugnisse mit Ursprung in Drittländern nach dem Unfall im Kernkraftwerk Tschernobyl sind durch folgende Zollstellen vorzunehmen:
 - 1. Zollamt Flughafen Wien;
 - 2. im Bereich des Zollamtes Wr. Neustadt: Zollstelle Drasenhofen;
-- 3. im Bereich des Zollamtes Eisenstadt: Zollstellen Berg, Heiligenkreuz und Nickelsdorf;
+- 3. im Bereich des Zollamtes Eisenstadt: Zollstellen Heiligenkreuz und Nickelsdorf;
 - 4. im Bereich des Zollamtes Graz: Zollstelle Spielfeld;
 - 5. im Bereich des Zollamtes Feldkirch: Zollstelle Tisis.
 
@@ -310,13 +310,13 @@ Zu § 104 Abs. 1 ZollR-DG
 § 29. Der Sachaufwand zur Bemessung der Barauslagenersätze für die Erteilung von Auskünften nach § 7 Abs. 3 ZollR-DG wird mit 4,3 Euro je aufgewendete angefangene Minute bestimmt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40066467","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 30","id":"NOR40071590","since":"2005-12-13","amended_by":"BGBl. II Nr. 406/2005"} -->
 
 Abschnitt I
 Schlussbestimmungen
 § 30. (1) Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 (2) Die Verordnung BGBl. Nr. 1104/1994 idFd BGBl. II Nr. 392/2003 tritt gleichzeitig außer Kraft.
-(3) Bis zum Ablauf des 31.12.2005 gelten bei Abfertigungen außerhalb des Amtsplatzes, sofern die Anmeldung außerhalb eines Informatikverfahrens abgegeben wird, die Bestimmungen des § 15 Z 2 und des § 17 Abs. 2 in der Fassung des BGBl. II Nr. 184/2004. Die §§ 25 und 26 der Fassung der Verordnung BGBl. II Nr. 215/2005 treten mit 1. Jänner 2006 in Kraft.
+(3) Bis zum Ablauf des 31. 3. 2006 gelten bei Abfertigungen außerhalb des Amtsplatzes, sofern die Anmeldung außerhalb eines Informatikverfahrens abgegeben wird, die Bestimmungen des § 15 Z 2 und des § 17 Abs. 2 in der Fassung des BGBl. II Nr. 184/2004. Die §§ 25 und 26 der Fassung der Verordnung BGBl. II Nr. 215/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40051833","since":"2004-05-01"} -->
