@@ -109,6 +109,14 @@ language_status: "official"
 § 11. (1) Eine Leistung aus dem Fonds hat zur Voraussetzung, dass der Leistungsempfänger eine Erklärung abgibt, mit Erhalt dieser Leistung für sich und seine Erben auf alle Ansprüche gegen Österreich und/oder österreichische Unternehmen, die sich aus oder im Zusammenhang mit der Zeit des Nationalsozialismus oder dem Zweiten Weltkrieg ergeben, zu verzichten.
 (2) Ein derartiger Verzicht schließt nicht aus, dass der Antragsteller einer Klage auf Naturalrestitution eines genau identifizierten Kunstgegenstandes gegen Österreich und/oder österreichische Unternehmen oder eine Klage auf Naturalrestitution gegen Länder oder Gemeinden, sofern diese nicht von der Möglichkeit nach § 38 Gebrauch gemacht haben, erhebt. Diese Erklärung umfasst nicht den Verzicht auf Rechte aus früheren, vor Gerichten in den Vereinigten Staaten von Amerika erzielten Vergleichen.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40071052","since":"2005-12-14","amended_by":"BGBl. I Nr. 142/2005"} -->
+
+**Vorläufige Leistungen**
+§ 11a. (1) Das Kuratorium ist im Einvernehmen mit dem Antragskomitee ermächtigt, die Erbringung vorläufiger Leistungen an Leistungsberechtigte zu beschließen.
+(2) Vorläufige Leistungen können nur unter der Voraussetzung der Erfüllung von § 44 Abs. 1 und ausschließlich an Leistungsberechtigte erbracht werden, über deren Forderungen, ausgenommen gegebenenfalls Forderungen aus Versicherungspolizzen, vom Antragskomitee entschieden wurde, und nachdem eine allfällige Frist zur Stellung eines Antrags auf neuerliche Entscheidung abgelaufen ist.
+(3) Richtlinien über die Erbringung vorläufiger Leistungen erlässt das Kuratorium mit der Maßgabe, dass vorläufige Leistungen so zu bemessen sind, dass sie die voraussichtliche Höhe der insgesamt nach diesem Bundesgesetz an den Antragsteller zu erbringenden Geldleistungen nicht übersteigen. Das Kuratorium kann in diesen Richtlinien vorsehen, dass eine vorläufige Leistung nur zu erbringen ist, wenn ihre richtliniengemäße Bemessung einen Mindestbetrag erreicht oder übersteigt.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40016498","since":"2001-05-28"} -->
 
@@ -149,10 +157,10 @@ language_status: "official"
 (2) Das Antragskomitee prüft alle Anträge nach erleichterten Beweisstandards. Im Forderungsverfahren sind die Leistungsvoraussetzungen in der Regel durch Vorlage unterstützender Unterlagen nachzuweisen. Sind keine entsprechenden Beweismittel vorhanden, kann das Vorliegen der Leistungsvoraussetzungen auch auf andere Weise glaubhaft gemacht werden. In den Fällen des Abs. 1 Z 1 und 3 wird, wenn keine gegenteiligen Beweise vorgelegt werden, eine eidesstattliche Erklärung einschließlich einer plausiblen Begründung, warum niemals über die Forderung entschieden oder eine Regelung getroffen wurde bzw. die erforderlichen Beweise dem Antragsteller nicht zugänglich waren, als ausreichend erachtet.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40016502","since":"2001-05-28"} -->
+<!-- {"label":"§ 16","id":"NOR40071053","since":"2005-12-14","amended_by":"BGBl. I Nr. 142/2005"} -->
 
 **Entscheidungen des Antragskomitees**
-§ 16. (1) Gelangt das Antragskomitee zu der Ansicht, im Fall des § 15 Abs. 1 Z 2 mit Einstimmigkeit, dass der Antragsteller die in § 15 genannten Beweiserfordernisse erfüllt, wird das Antragskomitee einen Gesamtbetrag aller anerkannten Forderungen des Antragstellers festlegen (Forderungsbetrag). Für jeden Antrag wird jeweils nur ein Forderungsbetrag festgelegt. Nach Ablauf der Antragsfrist gemäß § 8 und Entscheidung aller Anträge wird das Antragskomitee den jeweiligen Antragstellern auf Grundlage der festgelegten Forderungsbeträge und nach Maßgabe des gemäß § 5 für das Forderungsverfahren bereitgestellten Betrages eine verhältnismäßig zu kürzende Leistung (pro rata) zuerkennen (Zuerkennungsbetrag). Der Zuerkennungsbetrag je Antrag darf 2 Millionen US-Dollar nicht übersteigen. Nähere Bestimmungen werden in der Geschäfts- und Verfahrensordnung geregelt.
+§ 16. (1) Gelangt das Antragskomitee zu der Ansicht, im Fall des § 15 Abs. 1 Z 2 mit Einstimmigkeit, dass der Antragsteller die in § 15 genannten Beweiserfordernisse erfüllt, wird das Antragskomitee einen Gesamtbetrag aller anerkannten Forderungen des Antragstellers festlegen (Forderungsbetrag). Der Forderungsbetrag wird dem Antragsteller mitgeteilt, wobei das Antragskomitee jenen Teil des Forderungsbetrages, der Forderungen aus Versicherungspolizzen betrifft, und jenen Teil des Forderungsbetrages, der alle übrigen Forderungen betrifft, gesondert mitteilen kann. Nach Ablauf der Antragsfrist gemäß § 8 und Entscheidung aller Anträge wird das Antragskomitee den jeweiligen Antragstellern auf Grundlage der festgelegten Forderungsbeträge und nach Maßgabe des gemäß § 5 für das Forderungsverfahren bereitgestellten Betrages eine verhältnismäßig zu kürzende Leistung (pro rata) zuerkennen (Zuerkennungsbetrag). Der Zuerkennungsbetrag je Antrag darf 2 Millionen US-Dollar nicht übersteigen. Nähere Bestimmungen werden in der Geschäfts- und Verfahrensordnung geregelt.
 (2) Um sicherzustellen, dass ein Antragsteller keine Leistung für jene Verluste oder Schäden erhält, für die bereits auf Grund anderer Maßnahmen Entschädigung geleistet wurde, hat das Antragskomitee bei der Festlegung des Forderungsbetrages insbesondere folgende Rückstellungs- und Entschädigungsmaßnahmen zu berücksichtigen:
 - 1. Leistungen auf Grund des Bundesgesetzes, mit dem das Bundesgesetz über den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus geändert wird, BGBl. I Nr. 11/2001;
 - 2. Leistungen und Maßnahmen der deutschen Stiftung “Erinnerung, Verantwortung und Zukunft”, dBGBl. I Nr. 38/2000;
@@ -160,10 +168,10 @@ language_status: "official"
 - 4. Befriedigung von Ansprüchen auf Grund des Bank-Austria-Vergleiches.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40016503","since":"2001-05-28"} -->
+<!-- {"label":"§ 17","id":"NOR40071054","since":"2005-12-14","amended_by":"BGBl. I Nr. 142/2005"} -->
 
 **Antrag auf neuerliche Entscheidung**
-§ 17. Bei ablehnenden Entscheidungen des Antragskomitees über den Forderungsbetrag kann ein Antrag auf neuerliche Entscheidung gestellt werden. In einem solchen Antrag sind jene Gründe anzuführen, die für eine Abänderung der Erstentscheidung sprechen. Als solche Gründe kommen insbesondere der Hinweis auf neue Umstände oder auf tatsächliche oder rechtliche Irrtümer bei der Beurteilung durch das Antragskomitee in Betracht. Nähere Bestimmungen werden in der Geschäfts- und Verfahrensordnung geregelt.
+§ 17. Bei ablehnenden Entscheidungen des Antragskomitees über den Forderungsbetrag oder einen Teil des Forderungsbetrages kann ein Antrag auf neuerliche Entscheidung gestellt werden. In einem solchen Antrag sind jene Gründe anzuführen, die für eine Abänderung der Erstentscheidung sprechen. Als solche Gründe kommen insbesondere der Hinweis auf neue Umstände oder auf tatsächliche oder rechtliche Irrtümer bei der Beurteilung durch das Antragskomitee in Betracht. Nähere Bestimmungen werden in der Geschäfts- und Verfahrensordnung geregelt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40016504","since":"2001-05-28"} -->
@@ -196,14 +204,6 @@ language_status: "official"
 - 2. der Antragsteller für Verluste im Sinne des § 19 Z 2 nicht ausreichend entschädigt wurde; oder
 - 3. eine gemäß § 19 Z 3 erhobene Forderung berechtigt ist,
 kann das Antragskomitee eine Billigkeitszahlung zuerkennen.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40016507","since":"2001-05-28"} -->
-
-**Zahlung pro Haushalt**
-§ 21. (1) Billigkeitszahlungen des Fonds werden pro Haushalt geleistet. Das Antragskomitee darf pro Haushalt nicht mehr als eine Billigkeitszahlung zuerkennen. Nähere Bestimmungen werden in der Geschäfts- und Verfahrensordnung geregelt.
-(2) Als Haushalt im Sinne dieses Bundesgesetzes gilt jede häusliche Wohngemeinschaft auf dem Gebiet der heutigen Republik Österreich zwischen 12. März 1938 und 9. Mai 1945. Ein Haushalt setzt sich aus den Überlebenden, die während dieser Zeit gemeinsam in häuslicher Wohngemeinschaft lebten, und den Erben jener Mitglieder des Haushaltes, die nicht überlebten, zusammen.
-(3) Antragsteller im Billigkeitsverfahren haben auf ihren Anträgen nach Möglichkeit die Adresse oder Örtlichkeit des Haushaltes, für den sie eine Billigkeitszahlung beantragen, und die zu Anteilen an der Billigkeitszahlung berechtigten, übrigen Mitglieder des Haushaltes einschließlich der Erben jener, die nicht überlebten, anzugeben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40016508","since":"2001-05-28"} -->
@@ -270,10 +270,10 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 - 3. sich am 17. Jänner 2001 ausschließlich und unmittelbar im Eigentum des Bundes oder einer, unmittelbar oder mittelbar, im Alleineigentum des Bundes stehenden juristischen Person des öffentlichen oder privaten Rechts befanden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40055252","since":"2004-08-11","amended_by":"BGBl. I Nr. 108/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40071055","since":"2005-12-14","amended_by":"BGBl. I Nr. 142/2005"} -->
 
 **Antragsfrist**
-§ 29. Anträge an die Schiedsinstanz sind bis spätestens 31. Dezember 2004 schriftlich beim Fonds einzubringen.
+§ 29. Anträge an die Schiedsinstanz sind bis spätestens 31. Dezember 2006 schriftlich beim Fonds einzubringen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40016516","since":"2001-05-28"} -->
@@ -321,12 +321,12 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 § 36. Empfehlungen der Schiedsinstanz sind zu veröffentlichen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40016523","since":"2001-05-28"} -->
+<!-- {"label":"§ 37","id":"NOR40071056","since":"2005-12-14","amended_by":"BGBl. I Nr. 142/2005"} -->
 
 **Verfügung über Bundesvermögen**
 § 37. (1) Empfiehlt die Schiedsinstanz die Naturalrestitution oder die Übereignung eines vergleichbaren Vermögenswertes, so ist der Bundesminister für Finanzen ermächtigt, im Ausmaß der Empfehlung über Bestandteile des unbeweglichen oder beweglichen Bundesvermögens unabhängig von der Höhe des Schätzwertes durch unentgeltliche Übereignung zu verfügen.
 (2) Ist ein Vermögenswert ausschließlich und unmittelbar im Eigentum einer, unmittelbar oder mittelbar, im Alleineigentum des Bundes stehenden juristischen Person des öffentlichen oder privaten Rechts (§ 28 Abs. 1 Z 3 und Abs. 2 Z 3), so haben die Organe einer solchen juristischen Person Eigentümerweisungen des jeweils zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für Finanzen auf unentgeltliche Übereignung dieses Vermögenswertes zu befolgen.
-(3) Verfügungen können erst nach Ablauf der Antragsfrist gemäß § 29 erfolgen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 142/2005)
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40016524","since":"2001-05-28"} -->
