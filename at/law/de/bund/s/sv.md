@@ -212,7 +212,7 @@ Zubereitungen ............................ 0,4000 g,
 (3) Die Verordnung des Suchtgiftes ist vom verschreibenden Arzt oder Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40069403","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40071779","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
 § 19. (1) Die Suchtgiftverschreibung ist, sofern sie nicht automationsunterstützt ausgefertigt wird, mit Kugelschreiber auszufertigen und hat folgende Angaben zu enthalten:
 - 1. den Namen und Berufssitz - bei Wohnsitzärzten den Wohnsitz - des Arztes oder Tierarztes (Stampiglie);
@@ -228,7 +228,7 @@ Zubereitungen ............................ 0,4000 g,
 - 2. die im Abs. 1 Z 5 angeführte Angabe oder
 - 3. das Ausstellungsdatum gemäß Abs. 1 Z 6 oder
 - 4. der gemäß 3 16 Abs. 4 anzubringende Vermerk „praescriptio indicata“ oder
-- 5. der gemäß § 21 Abs. 6 anzubringende Vermerk „zur Substitutionsbehandlung“,
+- 5. der gemäß § 21 Abs. 5 anzubringende Vermerk „zur Substitutionsbehandlung“,
 so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Gleichzeitig hat der Arzt in der Dokumentation der Verschreibung (§ 18 Abs. 3) diesen Nachtrag vorzunehmen und als Nachtrag kenntlich zu machen.
 (4) Fehlt die Angabe des Geburtsjahres (Abs. 1 Z 2), so hat der Apotheker dieses nach Feststellung zu ergänzen.
 
@@ -290,43 +290,45 @@ Durchführungsübereinkommens
 Artikel 75 des Schengener Durchführungsübereinkommens. Vordrucke der Bescheinigung gemäß Abs. 2 werden vom Bundesminister für Arbeit, Gesundheit und Soziales aufgelegt und den Bezirksverwaltungsbehörden unentgeltlich ausgefolgt. Ärzten oder von ihnen ermächtigten Personen sind Vordrucke von der Bezirksverwaltungsbehörde unentgeltlich auszufolgen. Für Zwecke gemäß Abs. 2 dürfen Ablichtungen der Vordrucke einschließlich der Rückseiten hergestellt und verwendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12141441","since":"1998-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40071780","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
-Ein-, Aus- und Durchfuhr
-§ 25. (1) Die Ein- und Ausfuhr von Suchtgift ist, außer in den Fällen der §§ 24, 27 Abs. 6 und 31, verboten, sofern der Bundesminister für Arbeit, Gesundheit und Soziales hiezu nicht eine besondere Bewilligung erteilt hat. Die Durchfuhr von Suchtgift ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im § 2 Abs. 3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß § 2 Abs. 3 erteilten Bewilligung erteilt werden.
+**Ein-, Aus- und Durchfuhr**
+§25. (1) Die Ein- und Ausfuhr von Suchtgift ist, außer in den Fällen der §§24, 27 Abs.6 und 31a, verboten, sofern der Bundesminister für Gesundheit und Frauen hiezu nicht eine Bewilligung erteilt hat. Die Durchfuhr von Suchtgift ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im §2 Abs.3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß §2 Abs.3 erteilten Bewilligung erteilt werden.
 (2) Die Bewilligung zur Ein- oder Ausfuhr von Suchtgiften ist beim Bundesministerium für Arbeit, Gesundheit und Soziales unter Verwendung der hiefür aufgelegten Formblätter oder von Ablichtungen dieser Formblätter zu beantragen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12141442","since":"1998-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40071781","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
-§ 26. (1) Im Einfuhrantrag ist anzugeben:
+§26. (1) Im Einfuhrantrag ist anzugeben:
 - 1. der Name und die Anschrift des Importeurs;
 - 2. der Name und die Anschrift des Exporteurs;
 - 3. das Ausfuhrland;
   - 4. a) die Art und Menge der Suchtgifte und das Gewicht der darin enthaltenen Base in Gramm, bei Mohnstroh in Kilogramm; bei Zubereitungen des Anhanges III dieser Verordnung muß das Gewicht der Base nicht angegeben werden;
-  - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Suchtgiftgehalt pro Stück in Milligramm; bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die tatsächliche Füllmenge pro Stück, der Suchtgiftgehalt pro einem Milliliter in Milligramm;
+  - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Suchtgiftgehalt pro Stück in Milligramm;
+bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Suchtgiftgehalt pro 1 Milliliter in Milligramm;
 - 5. der Verwendungszweck;
 - 6. Ort und Datum des Antrags sowie die Unterschrift des Zeichnungsberechtigten.
 (2) Eine Einfuhrbewilligung ist nur nach Maßgabe des Bedarfes zu erteilen. Das Bundesministerium für Arbeit, Gesundheit und Soziales übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie zwei weitere Ausfertigungen der Einfuhrbewilligung an den Importeur. Dieser übermittelt eine Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die andere Ausfertigung dient der zollamtlichen Abfertigung.
-(3) Sofern Beginn und Ende der Geltungsdauer der Einfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Einfuhr bis zum 20. Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Einfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
+(3) Sofern Beginn und Ende der Geltungsdauer der Einfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Einfuhr bis zum 20.Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Einfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
 (4) Die wiederholte Verwendung einer Einfuhrbewilligung zu Teilbezügen ist nicht zulässig.
 (5) Die Einfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Nicht benützte Einfuhrbewilligungen sind spätestens nach Ablauf der Geltungsdauer an das Bundesministerium für Arbeit, Gesundheit und Soziales zurückzusenden.
 (6) Der Eingang der eingeführten Sendung beim Empfänger im Inland ist von diesem unter Angabe von Art und Menge des eingeführten Stoffes unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales mit dem von diesem hiefür aufgelegten Formblatt bekanntzugeben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12141443","since":"1998-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40071782","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
-§ 27. (1) Im Ausfuhrantrag sind anzugeben:
+§27. (1) Im Ausfuhrantrag sind anzugeben:
 - 1. der Name und die Anschrift des Exporteurs;
 - 2. der Name und die Anschrift des ausländischen Importeurs;
 - 3. das Bestimmungsland samt Bezeichnung und Anschrift der im Bestimmungsland für die Einfuhr zuständigen Behörde;
 - 4. die Einfuhrbewilligung der Behörde des Bestimmungslandes samt Geschäftszahl und Datum;
   - 5. a) die Art und Menge der Suchtgifte und das Gewicht der darin enthaltenen Base in Gramm, bei Mohnstroh in Kilogramm;
-  - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Suchtgiftgehalt pro Stück in Milligramm; bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die tatsächliche Füllmenge pro Stück, der Suchtgiftgehalt pro einem Milliliter in Milligramm;
+  - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Suchtgiftgehalt pro Stück in Milligramm;
+bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Suchtgiftgehalt pro 1 Milliliter in Milligramm;
 - 6. Ort und Datum des Antrags sowie die Unterschrift des Zeichnungsberechtigten.
 (2) Bei Ausfuhr nach Ländern, die keine Einfuhrbewilligung ausstellen, ist zu dem Ausfuhrantrag eine Bestätigung der zuständigen Behörde des Bestimmungslandes darüber einzubringen, daß der Empfänger zur Einfuhr der im Antrag bezeichneten Stoffe berechtigt ist.
-(3) Sofern Beginn und Ende der Geltungsdauer der Ausfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Ausfuhr bis zum 20. Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Ausfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales bewilligt die Ausfuhr unter Bedachtnahme auf die vom Exporteur beizubringende Einfuhrbewilligung oder Einfuhrbestätigung (Abs. 1 Z 4, Abs. 2) auf dem hiezu aufgelegten Formblatt in dreifacher Ausfertigung.
+(3) Sofern Beginn und Ende der Geltungsdauer der Ausfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Ausfuhr bis zum 20.Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Ausfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
+(4) Der Bundesminister für Arbeit, Gesundheit und Soziales bewilligt die Ausfuhr unter Bedachtnahme auf die vom Exporteur beizubringende Einfuhrbewilligung oder Einfuhrbestätigung (Abs.1 Z4, Abs.2) auf dem hiezu aufgelegten Formblatt in dreifacher Ausfertigung.
 (5) Das Bundesministerium für Arbeit, Gesundheit und Soziales übersendet eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Die beiden weiteren Ausfertigungen übersendet das Bundesministerium für Arbeit, Gesundheit und Soziales an den Exporteur; eine Ausfertigung dient zur zollamtlichen Abfertigung, die andere ist der Suchtgiftsendung anzuschließen.
 (6) Die Ausfuhr von Zubereitungen des Anhanges III dieser Verordnung ist auch ohne Erteilung einer Ausfuhrbewilligung gestattet.
 (7) Die Ausfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Endet die Geltungsdauer der ausländischen Einfuhrbewilligung zu einem früheren Zeitpunkt, so endet gleichzeitig auch die Geltungsdauer der Ausfuhrbewilligung.
@@ -355,14 +357,40 @@ Ein-, Aus- und Durchfuhr
 (2) Mohnstroh darf nur für floristische Zwecke und nur mit einem Zertifikat der Behörde des Ausfuhrlandes nach Österreich eingeführt werden, welches bestätigt, daß die Morphin-Alkaloide entzogen wurden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12141447","since":"1998-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40071783","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
-Suchtstofflabor der Vereinten Nationen
-§ 31. (1) Das Suchtstofflabor der Vereinten Nationen mit Sitz in Wien kann Suchtgifte nach dem in den Abs. 2 bis 4 geregelten vereinfachten Verfahren ein- oder ausführen.
-(2) Das Suchtstofflabor der Vereinten Nationen legt unter Bedachtnahme auf die in den §§ 26 Abs. 1 und 27 Abs. 1 angeführten Angaben Formblätter für Anträge auf Ein- und Ausfuhr von Suchtgift auf. Es gibt dem Bundesministerium für Arbeit, Gesundheit und Soziales den Vor- und Zunamen einer verantwortlichen Person bekannt, die berechtigt ist, Bewilligungen zur Ein- und Ausfuhr von Suchtgiften für das Suchtstofflabor der Vereinten Nationen zu erteilen. Dem Bundesministerium für Arbeit, Gesundheit und Soziales ist weiters die Stellung und Funktion dieser Person innerhalb der Vereinten Nationen bekanntzugeben und eine Unterschriftsprobe dieser Person vorzulegen.
-(3) Dem Bundesministerium für Arbeit, Gesundheit und Soziales sind ferner die gemäß Abs. 2 aufgelegten Formblätter vorzulegen.
-(4) Bei der Erteilung von Ein- und Ausfuhrbewilligungen gemäß Abs. 2 sind die §§ 25 bis 29 sinngemäß anzuwenden.
-(5) Die Vereinten Nationen legen dem Bundesministerium für Arbeit, Gesundheit und Soziales bis zum 31. Jänner jeden Jahres für das jeweils abgelaufene Kalenderjahr eine Gesamtaufstellung der getätigten Ein- und Ausfuhren, geordnet nach Substanzen sowie nach Ein- und Ausfuhrstaaten, vor. Diese Gesamtaufstellung ist von der benannten verantwortlichen Person zu zeichnen.
+**Suchtstofflabor der Vereinten Nationen**
+§31. (1) Für die Ein- oder Ausfuhr von Suchtgift durch das Suchtstofflabor der Vereinten Nationen mit Sitz in Wien kann, unbeschadet der §§25 Abs.2, 26 und 27, das in den Abs.2 bis 5 festgelegte vereinfachte Verfahren angewendet werden.
+(2) Das Suchtstofflabor der Vereinten Nationen gibt dem Bundesministerium für Gesundheit und Frauen den Vor- und Zunamen sowie die Stellung und Funktion innerhalb der Vereinten Nationen der für die Abwicklung des vereinfachten Verfahrens zur Ein- und Ausfuhr von Suchtgiften verantwortlichen Person schriftlich bekannt. Jede Änderung dieser die verantwortliche Person betreffenden Daten ist dem Bundesministerium für Gesundheit und Frauen unverzüglich schriftlich anzuzeigen.
+(3) Das Bundesministerium für Gesundheit und Frauen stellt dem Suchtstofflabor der Vereinten Nationen die zur Erteilung der Ein- und Ausfuhrbewilligung für Suchtgifte verwendeten Formulare zur Verfügung. Im Falle einer beabsichtigten Ein- oder Ausfuhr befüllt das Suchtstofflabor der Vereinten Nationen ein entsprechendes Formular mit den gemäß §§26 Abs.1 Z1 bis 5 oder 27 Abs.1 Z1 bis 5 erforderlichen Angaben und legt das soweit ausgefüllte Formular dem Bundesministerium für Gesundheit und Frauen zur Erteilung der Bewilligung vor.
+(4) Nach erteilter Einfuhrbewilligung übermittelt das Bundesministerium für Gesundheit und Frauen die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie eine weitere Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die verbleibende dritte Ausfertigung dient der zollamtlichen Abfertigung.
+(5) Nach erteilter Ausfuhrbewilligung übermittelt das Bundesministerium für Gesundheit und Frauen die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Von den verbleibenden beiden Ausfertigungen dient eine zur zollamtlichen Abfertigung, die andere ist der Suchtgiftsendung anzuschließen.
+(6) Die Vereinten Nationen legen dem Bundesministerium für Gesundheit und Frauen bis zum 31.Jänner jedes Jahres für das jeweils vorangegangene Kalenderjahr eine Gesamtaufstellung der getätigten Ein- und Ausfuhren, geordnet nach Substanzen sowie nach Ein- und Ausfuhrstaaten, vor. Diese Gesamtaufstellung ist von der gemäß Abs.2 benannten verantwortlichen Person zu zeichnen.
+(7) §26 Abs.2 erster Satz, 4 und 5 erster Satz sowie §27 Abs.2, 4, 6 und 7 gelten auch für vereinfachte Verfahren gemäß Abs.2 bis 5.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40071784","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
+
+Übermittlung von Proben sichergestellter Suchtgifte zwischen den nationalen Kontaktstellen der Mitgliedstaaten der Europäischen
+Union für Zwecke der Strafverfolgung, der Justiz oder der
+kriminaltechnischen Analyse
+§31a. (1) Das Bundesministerium für Inneres – Bundeskriminalamt ist nationale Kontaktstelle Österreichs gemäß Artikel3 Abs.1 des Beschlusses 2001/419/JI des Rates der Europäischen Union vom 28.Mai 2001 über die Übermittlung von Proben kontrollierter Stoffe, ABl. Nr.L150/1 vom 6.Juni 2001.
+(2) Das Bundesministerium für Inneres – Bundeskriminalamt kann Proben sichergestellter Suchtgifte nach dem Verfahren der Abs.3 bis 9 an die im Amtsblatt der Europäischen Union veröffentlichten nationalen Kontaktstellen anderer Mitgliedstaaten übermitteln sowie von diesen Kontaktstellen übermittelte Suchtgifte in Empfang nehmen.
+(3) Das Bundesministerium für Inneres – Bundeskriminalamt vereinbart mit jener nationalen Kontaktstelle des Mitgliedstaates,
+- 1. an die es eine Probe eines Suchtgiftes gemäß Abs.2 zu übermitteln beabsichtigt oder
+- 2. von der es eine derartige Probe übermittelt erhalten soll,
+vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe. Für die Übermittlung ist das im Beschluss 2001/19/JI vorgesehene Begleitformular zu verwenden. Dieses vollständig und ordnungsgemäß ausgefüllte Begleitformular wird der Probe für die gesamte Beförderungsdauer angeschlossen.
+(4) Das Bundesministerium für Inneres – Bundeskriminalamt trifft mit der Kontaktstelle des übermittelnden Staates bzw. des empfangenden Mitgliedstaates vor Übermittlung eine Vereinbarung über die Verwendung der Probe. Die Probe kann zur Aufklärung und Verfolgung von Straftaten oder zur kriminaltechnischen Analyse der Probe verwendet werden. Die übermittelte Probe darf nur jene Menge umfassen, die für die Zwecke der Strafverfolgung, der Justiz oder für die kriminaltechnische Analyse der Probe erforderlich ist.
+(5) Für die Beförderung der Probe sind Sicherheitsvorkehrungen vorzusehen. Als sicher gelten folgende Beförderungsarten:
+- 1. Beförderung durch einen österreichischen Beamten oder einen Beamten des empfangenden bzw. des übermittelnden Mitgliedstaates,
+- 2. Beförderung durch einen Boten,
+- 3. Beförderung über Diplomatenpost,
+- 4. Beförderung als (Express)-Einschreiben.
+(6) Macht die Übermittlung einer Probe die Beförderung durch das Hoheitsgebiet eines anderen Mitgliedstaats (Transit-Mitgliedstaat) erforderlich, so hat das Bundesministerium für Inneres - Bundeskriminalamt die nationale Kontaktstelle des Transit-Mitgliedstaats, durch dessen Hoheitsgebiet die Probe befördert wird, mittels einer Kopie des vollständig ausgefüllten Begleitformulars in Kenntnis zu setzen.
+(7) Wird die Beförderungsart gemäß Abs.5 Z1 gewählt, so darf der Beamte keine Uniform tragen. Er darf ferner im Zusammenhang mit der Beförderung keine anderen operativen Aufgaben wahrnehmen, es sei denn, dass dies mit den sonstigen Rechtsvorschriften vereinbar ist und zwischen dem die Probe übermittelnden und dem empfangenden Mitgliedstaat sowie einem allfälligen Transitstaat vereinbart wurde. Für Flugreisen im Rahmen der Beförderung einer Probe sind nur in einem Mitgliedstaat registrierte Fluggesellschaften in Anspruch zu nehmen.
+(8) Das Bundesministerium für Inneres - Bundeskriminalamt bestätigt dem übermittelnden Mitgliedstaat den Empfang der Probe unverzüglich nach deren Einlangen.
+(9) Das Bundesministerium für Inneres - Bundeskriminalamt hat das Bundesministerium für Gesundheit und Frauen mittels einer Kopie des Begleitformulars über eine bevorstehende Übermittlung bzw. den bevorstehenden Empfang einer Probe in Kenntnis zu setzen. Das Bundesministerium für Inneres - Bundeskriminalamt hat dem Bundesministerium für Gesundheit und Frauen ferner bis zum 31.Jänner jedes Jahres eine Gesamtaufstellung über alle im vorangegangenen Kalenderjahr übermittelten bzw. empfangenen Proben vorzulegen.
+(10) Die Bestimmungen der §§25 bis 30 über die Ein-, Aus- und Durchfuhr gelten für das in den Abs.1 bis 9 geregelte Verfahren nicht.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12141448","since":"1998-01-01"} -->
@@ -383,12 +411,12 @@ Suchtstofflabor der Vereinten Nationen
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40069408","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40071785","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
 (3) Diese Verordnung in der Fassung BGBl. II Nr. 314/2005 tritt mit 1. Oktober 2005 in Kraft.
-(4) Mit Ablauf des 31. Dezember 2005 treten die §§ 36 und 37 dieser Verordnung in der Fassung BGBl. II Nr. 314/2005 außer Kraft und verlieren das Formblatt für die Suchtgift-Einzelverschreibung (Teile I, II und III) sowie das Formblatt für die Suchtgift-Dauerverschreibung (Teile I, II, III und IV) ihre Wirksamkeit. Die Abgabe von Arzneimitteln bei Vorlage solcher Formblätter ist nach diesem Zeitpunkt nicht mehr zulässig. Behörden sowie Ärzte, Tierärzte oder Krankenanstalten haben Restbestände von nicht zur Verwendung gelangten Formblättern längstens bis zum Ablauf des 15. Jänner 2005 zu vernichten.
+(4) Mit Ablauf des 31. Dezember 2005 treten die §§ 36 und 37 dieser Verordnung in der Fassung BGBl. II Nr. 314/2005 außer Kraft und verlieren das Formblatt für die Suchtgift-Einzelverschreibung (Teile I, II und III) sowie das Formblatt für die Suchtgift-Dauerverschreibung (Teile I, II, III und IV) ihre Wirksamkeit. Die Abgabe von Arzneimitteln bei Vorlage solcher Formblätter ist nach diesem Zeitpunkt nicht mehr zulässig. Behörden sowie Ärzte, Tierärzte oder Krankenanstalten haben Restbestände von nicht zur Verwendung gelangten Formblättern längstens bis zum Ablauf des 15. Jänner 2006 zu vernichten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40069409","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
@@ -597,12 +625,11 @@ Zubereitungen von Dextropropoxyphen für orale Anwendung ohne einen weiteren den
 **III.2. Zubereitungen von Tramadol**
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40050859","since":"2004-03-27","amended_by":"BGBl. II Nr. 136/2004"} -->
+<!-- {"label":"Anl. 4","id":"NOR40071786","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
-Anhang IV
-IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):
+**Anhang IV**
+**IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
 Amphetamin
-2C-B
 Dexamphetamin
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
 Fenetyllin
@@ -618,24 +645,24 @@ Phenmetrazin
 Secobarbital
 Zipeprol
 die Isomere der unter IV.1. angeführten Suchtgifte
-die Ester, Äther und Molekülverbindungen der unter IV.1. angeführten
-Suchtgifte
+die Ester, Äther und Molekülverbindungen der unter IV.1. angeführten Suchtgifte
 die Salze der unter IV.1. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der unter IV.1. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
-IV.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach IV.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
+**IV.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach IV.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
 Buprenorphin
 Pentazocin
 Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40050860","since":"2004-03-27","amended_by":"BGBl. II Nr. 136/2004"} -->
+<!-- {"label":"Anl. 5","id":"NOR40071787","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
 
 Anhang V
 V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):
 N-Äthyl MDA
 Brolamfetamin, DOB
 Cathinon
+2C-B
 DET
 DMA
 DMHP
