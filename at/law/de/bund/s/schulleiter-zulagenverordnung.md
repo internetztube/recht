@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die der Aufsicht des Bundesministers für Unterricht und Kunst unterstehenden Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40072023","since":"2005-09-01","amended_by":"BGBl. II Nr. 415/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40072025","since":"2005-12-14","amended_by":"BGBl. II Nr. 415/2005"} -->
 
 § 2. (1) Gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 werden zugewiesen:
 ---------------------------------------------------------------------
@@ -248,7 +248,7 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 (Anm.: § 5 aufgehoben durch die Verordnung BGBl. Nr. 503/1977)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12117247","since":"1999-06-26","amended_by":"BGBl. II Nr. 193/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40072027","since":"2005-12-14","amended_by":"BGBl. II Nr. 415/2005"} -->
 
 § 6. (1) Diese Verordnung tritt am 1. September 1966, bezüglich des § 2 Abs. 3 jedoch mit 1. Jänner 1967 in Kraft.
 (2) Mit Ablauf des 31. August 1966 treten die Schulleiter-Zulagenverordnung 1956, BGBl. Nr. 235, und die Verordnung BGBl. Nr. 250/1962 zur Durchführung des § 57 des Gehaltsgesetzes 1956 außer Kraft.
@@ -256,3 +256,4 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 (4) § 2 Abs. 3 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 719/1995 tritt mit 1. September 1995 in Kraft.
 (5) § 2 Abs. 1, § 2 Abs. 1a, § 2 Abs. 3 und § 4 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 339/1998 treten mit 1. September 1998 in Kraft.
 (6) § 4 Z 11 in der Fassung der Verordnung BGBl. II Nr. 193/1999 tritt mit 1. September 1999 in Kraft.
+(7) § 2 Abs. 3 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 415/2005 tritt mit 1. September 2005 in Kraft.
