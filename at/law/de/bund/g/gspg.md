@@ -197,35 +197,25 @@ wenn
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40018937","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40071095","since":"2005-12-15","amended_by":"BGBl. I Nr. 143/2005"} -->
 
 **Konzessionsabgabe**
-§ 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
-(2) Die Konzessionsabgabe ist eine ausschließliche Bundesabgabe.
-(3) Die Bemessungsgrundlage der Konzessionsabgabe bildet für die in Z 1 bis 5 und 7 genannten Ausspielungen die Summe der Wetteinsätze der Glücksspiele während eines Kalenderjahres, für die in Z 6 genannten Ausspielungen die Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne). Die Konzessionsabgabe beträgt:
-1. für Lotto, Toto und Zusatzspiele nach § 8
-für die ersten 87 Millionen Euro .............. 18,5 vH,
-für die nächsten 14,5 Millionen Euro ........... 19,5 vH,
-für die nächsten 14,5 Millionen Euro ........... 20,5 vH,
-für die nächsten 14,5 Millionen Euro ........... 21,5 vH,
-für die nächsten 14,5 Millionen Euro ........... 22,5 vH,
-für die nächsten 14,5 Millionen Euro ........... 24 vH,
-für die nächsten 14,5 Millionen Euro ........... 26 vH,
-für alle weiteren Beträge ...................... 27,5 vH;
-2. für Sofortlotterien ............................ 17,5 vH;
-3. für die Klassenlotterie ........................ 2 vH;
-4. für das Zahlenlotto ............................ 27,5 vH;
-5. für Nummernlotterien ........................... 17,5 vH;
-6. für Elektronische Lotterien .................... 24 vH;
-7. für Bingo und Keno ............................. 27,5 vH.
+§17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
+(2) (Anm.: aufgehoben durch BGBl.I Nr.143/2005)
+(3) Die Bemessungsgrundlage der Konzessionsabgabe bildet für die in Z1 bis 5 und 7 genannten Ausspielungen die Summe der Wetteinsätze der Glücksspiele während eines Kalenderjahres, für die in Z6 genannten Ausspielungen die Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne). Die Konzessionsabgabe beträgt:
+1. für Lotto Toto und Zusatzspiel nach §8
+für die ersten 400 MillionenEuro .............. 18,5vH
+für alle weiteren Beträge ...................... 27,5vH
+2. für Sofortlotterien ............................ 17,5vH;
+3. für die Klassenlotterie ........................ 2vH;
+4. für das Zahlenlotto ............................ 27,5vH;
+5. für Nummernlotterien ........................... 17,5vH;
+6. für Elektronische Lotterien .................... 24vH;
+7. für Bingo und Keno ............................. 27,5vH.
 (4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich der Sitz des Konzessionärs liegt.
 (5) Die Konzessionsabgabe ist jeweils am 20. des der Leistung der Wetteinsätze folgenden Kalendermonats fällig; bei Sofortlotterien berechnet sich die Frist ab dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Wetteinsätze oder Spieleinsätze eingetreten ist. Bis zum Zeitpunkt der Fälligkeit hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze oder Spieleinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
-(6) Der Konzessionär trägt die Wettgebühren nach dem Gebührengesetz, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung für die durchgeführten Glücksspiele.
-(7) Der Bund sorgt für die generelle mediale Unterstützung, ausgenommen die Werbung im engeren Sinne wie insbesondere Inserate und Werbesendungen, der vom Konzessionär betriebenen Spiele. Zu diesem Zweck kann der Konzessionär von der von ihm gemäß Abs. 3 abzuführenden Konzessionsabgabe die von ihm geleisteten Beträge für die generelle mediale Unterstützung im folgenden Ausmaß von der von ihm für ein Kalenderjahr zu leistenden Konzessionsabgabe abziehen:
-von den ersten 134,5 Millionen Euro
-an Konzessionsabgabe ......................... 15 vH,
-von allen weiteren Beträgen an
-Konzessionsabgabe ............................ 4 vH.
+(6) Der Konzessionär trägt die Wettgebühren nach dem Gebührengesetz, BGBl. Nr.267/1957, in der jeweils geltenden Fassung für die durchgeführten Glücksspiele.
+(7) Der Konzessionär sorgt für die generelle mediale Unterstützung. Zur Erlangung dieser medialen Unterstützungsleistungen kann der Konzessionär privatrechtliche Vereinbarungen mit öffentlichen und privaten Medienpartnern sowie gemeinnützigen Organisationen abschließen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12050481","since":"1990-01-01"} -->
@@ -523,10 +513,10 @@ für alle weiteren Beträge .......... 80vH.
 § 49. Die dem Glücksspielmonopol unterliegenden Ziehungen bei Glückshäfen, Juxausspielungen und Tombolaspielen sind sicherheitspolizeilich zu überwachen. Die notwendigen Kosten der Überwachung hat der Veranstalter zu tragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40047185","since":"2003-12-20","amended_by":"BGBl. I Nr. 125/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40071099","since":"2005-12-15","amended_by":"BGBl. I Nr. 143/2005"} -->
 
-Behörden und Verfahren
-§ 50. Für Strafverfahren und für Betriebsschließungen nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz die unabhängigen Verwaltungssenate gemäß § 51 Abs. 1 VStG 1950 zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes bedienen.
+**Behörden und Verfahren**
+§50. Für Strafverfahren und für Betriebsschließungen nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz die unabhängigen Verwaltungssenate gemäß §51 Abs.1 VStG1950 zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes und der Organe der Abgabenbehörde bedienen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40041913","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
@@ -622,7 +612,7 @@ Teilnahme an ausländischen Glücksspielen
 (2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40068716","since":"2005-08-27","amended_by":"BGBl. I Nr. 105/2005"} -->
+<!-- {"label":"§ 59","id":"NOR40071100","since":"2005-12-15","amended_by":"BGBl. I Nr. 143/2005"} -->
 
 § 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -642,6 +632,7 @@ Teilnahme an ausländischen Glücksspielen
 (16) § 25 Abs. 1 und 6 bis 8, § 25a, § 51 Abs. 2 Z 5 und § 52 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 15. Juni 2003 in Kraft.
 (17) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft.
 (18) § 28 Abs. 3 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2005 tritt mit 1. Jänner 1999 in Kraft. § 17 Abs. 3 Z 1 und § 17 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2005 treten mit 1. Jänner 2006 in Kraft.
+(19) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12051274","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
