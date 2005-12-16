@@ -45,13 +45,6 @@ language_status: "official"
 (3) Nach der erstmaligen Feststellung eines Fehlbetrages ist in Folgejahren zusätzlich zur Berechnung gemäß Abs. 2 ein Vergleichswert zu ermitteln und jeweils dem Fehlbetrag gegenüber zu stellen, wobei die Berechnung gemäß Abs. 2 zu erfolgen hat. Der Durchrechnungszeitraum für die Ermittlung des Vergleichswertes verlängert sich dabei von 60 Monaten um jeweils zwölf Monate pro Folgejahr. Die Pension, die sich aus der Verrentung des höheren der beiden Werte ergibt, ist dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der Pensionskasse gutzuschreiben. Diese zusätzliche Berechnung ist jährlich solange weiter zu führen, bis aus ihr erstmals kein positiver Vergleichswert mehr entsteht. Ist in weiteren Folgejahren erneut ein Fehlbetrag gemäß Abs. 2 zu ermitteln, so ist der Abs. 3 sinngemäß anzuwenden.
 (4) Bei Ermittlung des Mindestertrages ist das für den Anwartschafts- und Leistungsberechtigten am jeweiligen Bilanzstichtag zugeordnete Vermögen heranzuziehen. Die FMA kann die für die Vollziehung der Abs. 2 und 3 notwendigen Berechnungsmodalitäten, insbesondere auch hinsichtlich des Soll- und Istwertes, der Ermittlung der Differenz gemäß Abs. 2, der Vergleichsrechnung gemäß Abs. 3 sowie der Gutschrift auf die Konten der Leistungsberechtigten durch Verordnung festsetzen, wobei sie dabei die anerkannten Regeln der Versicherungsmathematik, das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten zu beachten hat.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40028424","since":"2002-01-12"} -->
-
-**(Anm.: Zu den Anlagen 1 und 2, BGBl. Nr. 281/1990)**
-§ 3. (1) Die geänderten Formblätter sind erstmals auf nach dem 31. Dezember 2001 endende Geschäftsjahre anzuwenden.
-(2) Die Anwendung auf ein früheres Geschäftsjahr ist zulässig.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12076900","since":"1990-07-01"} -->
 
