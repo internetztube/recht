@@ -125,7 +125,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 (6) Hausapothekenführende Ärztinnen/Ärzte, für die ein Jahresumsatz nach § 5 in der Fassung vor der Novelle BGBl. II Nr. 629/2003 zum 31. Dezember 2003 in der Höhe bis einschließlich 65 400 Euro festgestellt wurde, haben ab 1. Jänner 2004 einen Sondernachlass in Höhe von 1 vH zu gewähren. Diese Sondernachlassgewährung ist für Umsätze in den Jahren 2004 bis einschließlich 2006 zu gewähren, sofern nicht die Voraussetzung des § 3a Abs. 1 eintritt. Dieser Sondernachlass ist von der ohne Mehrwertsteuer berechneten Endsumme der Rechnungsbeträge vor Abzug der Rezept- und Verordnungsgebühren sowie etwaiger Kostenanteile zu berechnen. Arzneispezialitäten mit einem Apothekeneinstandspreis von mehr als 200 Euro sind von der Nachlassgewährung ausgenommen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40065474","since":"2005-06-18","amended_by":"BGBl. II Nr. 185/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40072727","since":"2005-12-21","amended_by":"BGBl. II Nr. 433/2005"} -->
 
 § 11. (1) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 34/1993 tritt mit 1. Februar 1993 in Kraft.
 (2) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 399/1993 tritt mit 1. Juli 1993 in Kraft.
@@ -155,6 +155,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 (26) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 255/2004 tritt mit 1. Juli 2004 in Kraft.
 (27) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 477/2004 tritt mit 1. Jänner 2005 in Kraft.
 (28) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 185/2005 tritt mit 1. Juli 2005 in Kraft.
+(29) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 433/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40048939","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
