@@ -1,0 +1,36 @@
+---
+title: "Unbilligkeit der Einhebung im Sinn des § 236 BAO"
+short: "Unbilligkeit der Einhebung im Sinn des § 236 BAO"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 435/2005"
+source_id: "20004463"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Unbilligkeit der Einhebung im Sinn des § 236 BAO
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40072918","since":"2005-12-21"} -->
+
+§ 1. Die Unbilligkeit im Sinn des § 236 BAO kann persönlicher oder sachlicher Natur sein.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40072919","since":"2005-12-21"} -->
+
+§ 2. Eine persönliche Unbilligkeit liegt insbesondere vor, wenn die Einhebung
+- 1. die Existenz des Abgabepflichtigen oder seiner ihm gegenüber unterhaltsberechtigten Angehörigen gefährden würde;
+- 2. mit außergewöhnlichen wirtschaftlichen Auswirkungen verbunden wäre, etwa wenn die Entrichtung der Abgabenschuldigkeit trotz zumutbarer Sorgfalt nur durch Vermögensveräußerung möglich wäre und dies einer Verschleuderung gleichkäme.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40072920","since":"2005-12-21"} -->
+
+§ 3. Eine sachliche Unbilligkeit liegt bei der Einhebung von Abgaben insbesondere vor, soweit die Geltendmachung des Abgabenanspruches
+- 1. von Rechtsauslegungen des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes abweicht, wenn im Vertrauen auf die betreffende Rechtsprechung für die Verwirklichung des die Abgabepflicht auslösenden Sachverhaltes bedeutsame Maßnahmen gesetzt wurden;
+- 2. in Widerspruch zu nicht offensichtlich unrichtigen Rechtsauslegungen steht, die
+  - a) dem Abgabepflichtigen gegenüber von der für ihn zuständigen Abgabenbehörde erster Instanz geäußert oder
+  - b) vom Bundesministerium für Finanzen im Amtsblatt der österreichischen Finanzverwaltung veröffentlicht
+wurden, wenn im Vertrauen auf die betreffende Äußerung bzw. Veröffentlichung für die Verwirklichung des die Abgabepflicht auslösenden Sachverhaltes bedeutsame Maßnahmen gesetzt wurden;
+- 3. zu einer internationalen Doppelbesteuerung führt, deren Beseitigung ungeachtet einer Einigung in einem Verständigungsverfahren die Verjährung oder das Fehlen eines Verfahrenstitels entgegensteht.
