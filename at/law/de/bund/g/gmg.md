@@ -496,7 +496,7 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 § 52a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40064764","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
+<!-- {"label":"§ 53","id":"NOR40071369","since":"2005-12-24","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1994 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -505,6 +505,7 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (5) § 4 Abs. 1, §§ 4a, 8 Abs. 4, § 14 Abs. 4, § 15a Abs. 1, § 17 Abs. 2, § 18 Abs. 2 und 4, § 19 Abs. 3 und 5, §§ 20, 21, 27 Abs. 1, § 28 Abs. 1 Z 1 und Abs. 3, § 29 Abs. 1 und 6, § 33 Abs. 2, § 34a, die Überschrift des § 35, § 35 Abs. 2 bis 9, § 36 Abs. 2, § 37 Abs. 2 und 3, §§ 37a, 39 Abs. 1 und 2, §§ 41, 42, die Überschrift des IX. Abschnittes, die Überschrift des § 51a, § 51a, die Überschrift des § 52 und § 54 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 16 Abs. 3, § 35 Abs. 6 und 7, der VII. und VIII. Abschnitt in der bisher geltenden Fassung außer Kraft.
 (6) § 39 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (7) § 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(8) § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 53a
 <!-- {"label":"§ 53a","id":"NOR40070514","since":"2005-11-19","amended_by":"BGBl. I Nr. 130/2005"} -->
