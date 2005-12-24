@@ -629,13 +629,14 @@ ARTIKEL VI
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
 
 ## Art. 6a
-<!-- {"label":"Art. 6a","id":"NOR40065038","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
+<!-- {"label":"Art. 6a","id":"NOR40071363","since":"2005-12-24","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 Artikel VIa
 Schlussbestimmungen zu Novellen
 (1) Art. I §§ 43a, 44 und 45 sowie Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2000 treten mit 1. September 2000 in Kraft.
 (2) Art. I § 27 Abs. 1, § 44 Abs. 3 und 4, § 45 Abs. 2, § 46 Abs. 4, § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (3) Die §§ 1, 5, 6, 7, 7a, 7b, 7c, 8, 8a, 11, 12, 13, 14, 18, 20, 21, 24, 25, 27, 29, 31, 33, 34, 35, 36, 36a, 37, 38a, 39, 40, 41, 43, 44, 46, 50 und 51 des Art. I, Art. VIa, VIb und Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2005 treten mit 1. Juli 2005 in Kraft.
+(4) Art. I § 35 tritt mit 1.Jänner 2006 außer Kraft. Art. I § 41 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## Art. 6b
 <!-- {"label":"Art. 6b","id":"NOR40065039","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
