@@ -407,7 +407,7 @@ language_status: "official"
 § 45a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40059617","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40071374","since":"2005-12-24","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -420,6 +420,7 @@ language_status: "official"
 (6) § 1, die Überschrift des § 2, §§ 2, 2a, die Überschrift des § 2b, §§ 2b, 3, 4, die Überschrift des § 4a, §§ 4a, 5 Abs. 1, die Überschrift des § 5a, §§ 5a, 6, die Überschrift des § 11, §§ 11, 12, 16 Abs. 1, §§ 17, 20 Abs. 1 und 2, §§ 20a, 21, die Überschrift des § 23, § 23, die Überschrift des § 25, § 25 Abs. 1, § 26 Abs. 2, §§ 29, 31 Abs. 2 und 3, § 32 Abs. 1, 4, 5 und 7, § 41 Abs. 1, der VII. Abschnitt, die Bezeichnung des VIII. Abschnittes, §§ 46a und 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2003 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft. Zugleich treten die Überschrift des § 12, § 24 samt Überschrift und § 44 Abs. 3 außer Kraft.
 (7) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über die Errichtung von Musteranmeldestellen (Musteranmeldestellenverordnung - MAStV), BGBl. Nr. 715/1990, tritt mit dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2003 außer Kraft. Die Rechtsvorschriften sind jedoch auf Muster, die vor dem In-Kraft-Treten des genannten Bundesgesetzes angemeldet worden sind, weiter anzuwenden.
 (8) § 20 Abs. 2, § 25 Abs. 3, § 26 Abs. 2, die Überschrift des § 27, §§ 27, 28 Abs. 1 bis 7, § 30 Abs. 2, 4 und 5, § 32 Abs. 2, §§ 34, 35, die Überschrift des VIII. Abschnittes, die Überschrift des § 44c, §§ 44c, 44d, die Überschrift des § 45, §§ 45a und 47 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 28 Abs. 5, der VI. Abschnitt und § 47 Z 3 in der bisher geltenden Fassung außer Kraft.
+(9) § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR40070572","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
