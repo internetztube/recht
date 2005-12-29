@@ -889,7 +889,7 @@ aus der Ärzteliste
 § 61. Wenn einem Arzt die Ausübung des ärztlichen Berufes durch Disziplinarerkenntnis mit zeitlicher Beschränkung untersagt ist, so erlangt er mit dem Ablauf der Zeit, auf die sich die Untersagung erstreckt, wieder diese Berechtigung. Er hat vor der Wiederaufnahme der Berufsausübung der Österreichischen Ärztekammer den Ablauf der zeitlichen Beschränkung nachzuweisen. Zeiten, in denen der Arzt den Beruf trotz Verbotes ausgeübt hat, sind bei der Ermittlung des Tages des Ablaufes der zeitlichen Beschränkung ebensowenig zu berücksichtigen wie Zeiten, in denen er nicht in der Lage war, den ärztlichen Beruf tatsächlich auszuüben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12142700","since":"1998-11-11"} -->
+<!-- {"label":"§ 62","id":"NOR40071978","since":"2005-12-29","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 62. (1) In Wahrung des öffentlichen Wohles und bei Gefahr in Verzug hat der Landeshauptmann Ärzten die Ausübung des ärztlichen Berufes bis zum rechtskräftigen Abschluß eines Verfahrens über die Bestellung eines Sachwalters nach § 273 ABGB oder eines Strafverfahrens zu untersagen, wenn gegen sie
@@ -899,8 +899,8 @@ aus der Ärzteliste
 (2) Ist ein Verfahren über die Bestellung eines Sachwalters nach § 273 ABGB oder ein Strafverfahren im Sinne des Abs. 1 Z 2 oder 3 noch nicht eingeleitet, kann der Landeshauptmann Ärzten, die wegen einer psychischen Krankheit oder Störung oder wegen gewohnheitsmäßigen Mißbrauchs von Alkohol oder von Suchtmitteln zur Ausübung des ärztlichen Berufes nicht fähig sind, bei Gefahr im Verzug die Ausübung des ärztlichen Berufes bis zur Höchstdauer von sechs Wochen untersagen.
 (3) Wurde einem Arzt auf Grund des Abs. 2 die Ausübung des ärztlichen Berufes untersagt, so hat der Landeshauptmann unverzüglich das nach § 109 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung eines Sachwalters nach § 273 ABGB bzw. die Staatsanwaltschaft beim zuständigen Gerichtshof erster Instanz wegen allfälliger Einleitung eines Strafverfahrens in Kenntnis zu setzen.
 (4) Die Gerichte sind verpflichtet, dem Landeshauptmann sowie der Österreichischen Ärztekammer
-- 1. die Einleitung und Fortsetzung von Verfahren über die Bestellung eines Sachwalters sowie
-- 2. die Einleitung eines Strafverfahrens
+- 1. die Einleitung, Fortsetzung und den Ausgang von Verfahren über die Bestellung eines Sachwalters sowie
+- 2. die Einleitung und den Ausgang von gerichtlichen Strafverfahren
 unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Ebenso sind die Verwaltungsbehörden verpflichtet, dem Landeshauptmann Anzeigen wegen grober Verfehlungen im Sinne des Abs. 1 Z 3 und die von Amts wegen eingeleiteten Strafverfahren unverzüglich zur Kenntnis zu bringen. Diese Anzeigen sind bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch der vorgesetzten Dienststelle des Arztes zu erstatten.
 (5) Vor der Untersagung nach den Abs. 1 oder 2 ist die Österreichische Ärztekammer, bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist ihr in jedem Falle mitzuteilen. Gegen die Untersagung nach Abs. 2 hat die Österreichische Ärztekammer das Recht der Berufung.
 
@@ -1368,9 +1368,9 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Abs. 1 gilt für die Gewährung der Zusatzleistung sinngemäß.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40022927","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 100","id":"NOR40072008","since":"2005-12-29","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 100. (1) Invaliditätsversorgung ist zu gewähren, wenn der Kammerangehörige infolge körperlicher oder geistiger Gebrechen zur Ausübung des ärztlichen Berufes dauernd oder vorübergehend unfähig ist. Die Satzung kann festlegen, ab welchem Zeitraum der Berufsunfähigkeit eine vorübergehende Invaliditätsversorgung zu gewähren ist. Der Verwaltungsauschuß ist berechtigt, zur Feststellung der Voraussetzungen eine vertrauensärztliche Untersuchung anzuordnen.
+§ 100. (1) Invaliditätsversorgung ist zu gewähren, wenn der Kammerangehörige infolge körperlicher oder geistiger Gebrechen zur Ausübung des ärztlichen oder zahnärztlichen Berufes dauernd oder vorübergehend unfähig ist. Die Satzung kann festlegen, ab welchem Zeitraum der Berufsunfähigkeit eine vorübergehende Invaliditätsversorgung zu gewähren ist. Der Verwaltungsauschuß ist berechtigt, zur Feststellung der Voraussetzungen eine vertrauensärztliche Untersuchung anzuordnen.
 (2) Vorübergehende Berufsunfähigkeit liegt vor, wenn diese nach begründeter medizinischer Voraussicht in absehbarer Zeit zu beheben ist. Der Leistungsfall der vorübergehenden Berufsunfähigkeit liegt jedenfalls nicht vor, wenn diese weniger als drei Monate andauert.
 (3) Der Leistungsfall der vorübergehenden Berufsunfähigkeit liegt jedenfalls nicht vor, wenn diese weniger als drei Monate andauert. Die näheren Voraussetzungen für den Bezug der Invaliditätsversorgung sind in der Satzung zu regeln.
 
@@ -2434,11 +2434,13 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 § 207. Auf Turnusärzte, die ihre praktische Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt eines Sonderfaches der Heilkunde vor dem 1. Jänner 1997 begonnen haben und diese vor dem 31. Dezember 2006 beenden, sind die Ausbildungserfordernisse gemäß § 4 Abs. 4 Z 2 und Abs. 5 Z 2 nicht anzuwenden. Dies gilt nicht für Personen, die den ärztlichen Beruf gemäß §§ 4 Abs. 7, 32 und 33 auszuüben beabsichtigen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40061504","since":"2003-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 208","id":"NOR40072056","since":"2005-12-29","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 208. (1) Ausbildungsstätten, die die Voraussetzungen der §§ 6a Abs. 2 Z 5 und Abs. 4 oder 6b Abs. 2 Z 5 und Abs. 4 des Ärztegesetzes 1984 mit Ablauf des 31. Dezember 1997 nicht erfüllt haben, gelten hinsichtlich Ärzten, die ihre Ausbildung auf einer genehmigten Ausbildungsstelle in der betreffenden Einrichtung vor diesem Zeitpunkt begonnen haben, bis zur Beendigung der Ausbildung durch diese Ärzte, unabhängig vom Mangel der Voraussetzungen gemäß § 10 Abs. 2 Z 5 oder Abs. 4 oder § 11 Abs. 2 Z 5 dieses Bundesgesetzes, als anerkannte Ausbildungsstätten weiter.
 (2) §§ 10 Abs. 3 und 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2003 (5. Ärztegesetz-Novelle) treten mit 1. Jänner 2005 in Kraft.
 (3) Zum 1. Jänner 2005 in Ausbildungsstätten gemäß §§ 10 Abs. 3 und 11 Abs. 3 in Ausbildung stehende Turnusärzte sind berechtigt, ihre Ausbildung nach der Rechtslage vor In-Kraft-Treten der §§ 10 Abs. 3 und 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle) abzuschließen.
+(4) (Anm.: Tritt mit 1.1.2006 in Kraft.)
+(5) Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie Krankenabteilungen in Justizanstalten können von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung auf dem Gebiet der Psychiatrie sowie auf dem Gebiet der Kinder- und Jugend(neuro)psychiatrie anerkannt werden; dies gilt sowohl für eine Ausbildung zum Facharzt als auch für eine Ausbildung im Rahmen eines Additivfaches. Die Anerkennung kann auch rückwirkend erfolgen, wenn die vermittelten Kenntnisse und Fertigkeiten oder Erfahrungen einer Ausbildung in einer anerkannten Ausbildungsstätte gleichwertig sind. Im Übrigen sind § 10, ausgenommen Abs. 2 erster Teilsatz, und § 11, ausgenommen Abs. 2 erster Teilsatz, anzuwenden.
 
 ## § 209
 <!-- {"label":"§ 209","id":"NOR12142847","since":"1998-11-11"} -->
@@ -2522,3 +2524,11 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 betraut.
 (2) Mit der Vollziehung aller Angelegenheiten, die gemäß Art. 11 Abs. 1 Z 2 B-VG und Art. 12 Abs. 1 Z 1 B-VG in die Kompetenz der Länder fallen, ist die zuständige Landesregierung betraut.
 (3) Hinsichtlich der §§ 196 und 198 ist der Bundesminister für Arbeit, Gesundheit und Soziales mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG betraut.
+
+## § 223
+<!-- {"label":"§ 223","id":"NOR40072063","since":"2005-12-29","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 223. Mit 1. Jänner 2006 treten
+- 1. die Überschrift zum 1. Abschnitt des 1. Hauptstücks, § 1, § 4 Abs. 3 Z 2 und Abs. 6, § 25, § 27 Abs. 2 und 2a, § 31 Abs. 2 und 3, § 32 Abs. 1, 2 Z 1 und 8 Z 2, § 33 Abs. 1, 2 und 8 Z 2, § 34 samt Überschrift, § 35 Abs. 1 Z 2 und Abs. 5, § 36 Abs. 1, § 37 Abs. 3, § 41 Abs. 5, § 43 Abs. 2 und 6, § 44 Abs. 5, § 45 Abs. 2 und 3, § 52a Abs. 1, 2, 4, 7 und 10, § 59 Abs. 4 und 7, § 65 Abs. 3, § 68 Abs. 1 Z 1 und Abs. 2, § 71 samt Überschrift, § 73, § 74 Abs. 2, § 75 Abs. 1, die Einleitungsworte des § 76 zweiter Satz, § 76 Z 3, § 79, § 80 samt Überschrift, § 80a samt Überschrift, § 80b samt Überschrift, § 80c samt Überschrift, § 81 samt Überschrift, § 82 Abs. 2, § 83, § 84, § 84a Abs. 1, § 84b, § 85, § 86 samt Überschrift, § 91 Abs. 6 und 10, die Bezeichnung des § 92, § 93, § 94 Abs. 1, § 96 Abs. 1 und 2, § 96a, § 97, § 98 Abs. 1, 1a und 2, § 99 Abs. 1, § 104 Abs. 1 und 2, § 106 Abs. 1, 5 und 7, § 107 Abs. 2, § 108 Abs. 1, § 109 Abs. 1, 3, 5, 6, 7 und 9, § 110 Abs. 1 und 2, § 110a, § 112 Abs. 1, 2 und 4, § 113 Abs. 2, 4 und 5, § 114 Abs. 1, § 115 Abs. 1, § 116, § 116a, § 118 Abs. 3 Z 4, 5 und 6, § 118a Abs. 4 und 5, § 118c Abs. 1 samt Überschrift, § 120 Z 6, § 121 Abs. 1, § 121 Abs. 8 bis 10, § 122 Z 1, § 123, § 124 Abs. 2, § 125, § 126, die Überschrift zu § 127, § 127 Abs. 1, § 128 samt Überschrift, § 128a Abs. 1 und 4 Z 2, § 129, § 132 Abs. 5, § 136 Abs. 1 Z 2, § 195 Abs. 6f, § 199 Abs. 1 und 3, § 204 Z 1, § 208 Abs. 4, § 209 Abs. 1, § 210 Abs. 5 und §§ 219 bis 222 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2005 sowie
+- 2. der Entfall des Inhaltsverzeichnisses, des 2. Abschnitts im 1.Hauptstück, des § 23 samt Überschrift, des § 31 Abs. 4 und 5, des § 43 Abs. 7, des § 44 Abs. 4, des § 49 Abs. 6, des 1. Abschnitts im 2. Hauptstück, des § 91 Abs. 6 zweiten Satzes, des § 121 Abs. 11 und des § 211
+in Kraft.
