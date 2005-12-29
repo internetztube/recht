@@ -108,13 +108,15 @@ mitzuwirken.
 § 7a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40034571","since":"2002-08-14","amended_by":"BGBl. I Nr. 139/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40071728","since":"2005-12-29","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 § 8. (1) Die Bestimmungen der §§ 2 Abs. 2 und 3, 3, 4 und 6 dieses Bundesgesetzes treten am 1. Oktober 1973 in Kraft.
 (2) Mit Ausnahme der §§ 3, 4 und 6 tritt dieses Bundesgesetz hinsichtlich der Abgabe pharmazeutischer Spezialitäten, die bis 30. September 1973 gemäß den Bestimmungen der Spezialitätenordnung, BGBl. Nr. 99/1947, in der Fassung der Verordnungen BGBl. Nr. 112/1948 und BGBl. Nr. 126/1952 zugelassen wurden, erst am 1. Oktober 1974 in Kraft; bis zu diesem Zeitpunkt hat das Bundesministerium für Gesundheit und Umweltschutz die gemäß § 7 der Spezialitätenordnung erlassenen Bescheide hinsichtlich des Vermerkes, daß die pharmazeutische Spezialität nur über ärztliche oder tierärztliche Verschreibung abgegeben werden darf, entsprechend den Bestimmungen dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnung abzuändern.
 (3) Mit dem Inkrafttreten der auf Grund des § 2 Abs. 1 dieses Bundesgesetzes erlassenen Verordnung verliert die Verordnung vom 28. Jänner 1941 über die Abgabe stark wirkender Arzneimittel sowie Beschaffenheit und Bezeichnung der Arzneigläser und Standgefäße in den Apotheken in den Reichsgauen der Ostmark und im Reichsgau Sudetenland, DRGBl. I S. 47, ihre Wirksamkeit.
 (4) § 1 Abs. 1, § 2a, die §§ 6a und 6b sowie § 7a und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002, treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 (5) Die §§ 1 und 2, § 3 Abs. 1 lit. e und lit. h, § 4 Abs. 2 und § 6 Abs. 1 Z 1 und 2 dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2002, treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 139/2002 folgenden Monatsersten in Kraft.
+(6) § 1 Abs. 3a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2005 tritt mit 2. Jänner 2006 in Kraft.
+(7) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40027761","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
