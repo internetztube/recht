@@ -355,13 +355,13 @@ mindestens 45 Minuten für die Klassen C, C+E, D, D+E und die Unterklassen C1 un
 - 4. die Prüfungsgebühr für die Ablegung der Fahrprüfung sowie die Vergütung der im Rahmen der Fahrprüfung anfallenden behördlichen Aufwendungen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40030447","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40071519","since":"2005-12-29","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Prüfungsfahrzeuge**
 § 12. (1) Das für die Prüfung erforderliche Fahrzeug hat der Kandidat beizustellen und bei Fahrzeugen, die nicht ihm oder einer Fahrschule gehören, eine schriftliche Erklärung des Zulassungsbesitzers darüber vorzulegen, daß dieser der Verwendung des Fahrzeuges für die Prüfungsfahrt zustimmt. Kandidaten, die nach dem ärztlichen Gutachten „beschränkt geeignet” sind, haben das entsprechende Ausgleichkraftfahrzeug beizustellen.
 (2) Die Prüfung von Bewerbern um eine Lenkberechtigung, ausgenommen für die Klassen A und F, ist auf Fahrzeugen der angestrebten Klasse oder Unterklasse abzunehmen, die entweder:
 - 1. den Bestimmungen des § 112 Abs. 3 KFG 1967 über Schulfahrzeuge entsprechen und nicht auch in eine andere Klasse fallen, oder
-- 2. den Bestimmungen des § 122 Abs. 2 Z 3 lit. a und b KFG 1967 entsprechen, sofern die Verkehrssicherheit dadurch nicht gefährdet ist.
+- 2. zur Verwendung im Rahmen von Übungsfahrten (§ 122 KFG 1967) oder Ausbildungsfahrten (§ 19 Abs. 3 FSG) bestimmt waren.
 Die Prüfung für die Unterklasse C1 kann auch auf einem Kraftfahrzeug der Klasse C abgelegt werden.
 (3) Die Prüfung von Bewerbern um eine Lenkberechtigung für die Klassen A und F kann auf jedem Fahrzeug der entsprechenden Klasse abgenommen werden, sofern keine Bedenken gegen das beigestellte Fahrzeug bestehen.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die zusätzlichen Anforderungen an die für die jeweilige Klasse oder Unterklasse zur Abnahme der praktischen Prüfung zugelassenen Prüfungsfahrzeuge festzusetzen hinsichtlich:
@@ -444,7 +444,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (3) Die Aufhebung der Einschränkung der Lenkberechtigung für die Klasse A auf die Vorstufe A gilt ebenfalls als Ersterteilung für die Klasse A und unterliegt den Bestimmungen über den Probeführerschein (§ 4), es sei denn, die Probezeit ist auf Grund der Erteilung einer Lenkberechtigung für eine andere Klasse bereits abgelaufen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40030468","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40071542","since":"2005-12-29","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Vorgezogene Lenkberechtigung für die Klasse B**
 § 19. (1) Ein Bewerber um eine Lenkberechtigung für die Klasse B kann die theoretische und praktische Ausbildung in einer Fahrschule mit dem vollendeten 16. Lebensjahr beginnen, wenn er eine vorgezogene Lenkberechtigung für die Klasse B beantragt.
@@ -460,7 +460,7 @@ Ein Begleiter muß die Ausbildungsfahrten unentgeltlich durchführen und darf nu
 - 3. in einem besonderen Naheverhältnis zum Bewerber stehen und
 - 4. er darf innerhalb der in Z 2 angeführten Zeit nicht wegen eines schweren Verstoßes gegen kraftfahrrechtliche oder straßenpolizeiliche Vorschriften bestraft worden sein.
 Die Behörde hat dem Zentralen Führerscheinregister den Namen und die Führerscheinnummer des oder der Begleiter zu melden.
-(4) Ist einer der Begleiter nicht auch der Erziehungsberechtigte des Bewerbers, so ist der Behörde eine Zustimmungserklärung des Erziehungsberechtigten vorzulegen. Das oder die für die Ausbildungsfahrten zu verwendenden Kraftfahrzeuge müssen die Voraussetzungen des § 122 Abs. 2 Z 3 lit. a und b KFG 1967 erfüllen und sind bei Ausbildungsfahrten besonders zu kennzeichnen.
+(4) Ist einer der Begleiter nicht auch der Erziehungsberechtigte des Bewerbers, so ist der Behörde eine Zustimmungserklärung des Erziehungsberechtigten vorzulegen. Das oder die für die Ausbildungsfahrten zu verwendenden Kraftfahrzeuge sind bei Ausbildungsfahrten besonders zu kennzeichnen.
 (5) Ausbildungsfahrten dürfen nur unter Aufsicht eines Begleiters durchgeführt werden. Dieser Begleiter hat auf diesen Fahrten den Bewilligungsbescheid und seinen Führerschein, der Bewerber einen amtlichen Lichtbildausweis mitzuführen und auf Verlangen den gemäß § 35 Abs. 2 zuständigen Organen zur Überprüfung auszuhändigen. Der Begleiter hat die in § 114 Abs. 4 Z 1 bis 5 lit. a KFG 1967 genannten Pflichten zu erfüllen.
 (6) Bei der Durchführung von Ausbildungsfahrten darf sowohl beim Bewerber als auch beim Begleiter der Alkoholgehalt des Blutes nicht mehr als 0,1g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l betragen.
 (7) Die Bewilligung zur Durchführung von Ausbildungsfahrten ist einem Begleiter zu entziehen bei:
@@ -901,7 +901,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40063421","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 43","id":"NOR40071575","since":"2005-12-29","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -918,6 +918,10 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (12) Das Inhaltsverzeichnis, § 1 Abs. 1a, 3, 4 und 6, § 2 Abs. 1 bis 4, § 3 Abs. 3, § 4 Abs. 1 bis 4, 7 und 8, § 5 Abs. 2, 5 und 6, § 6 Abs. 1, § 7, § 8 Abs. 1, 3 bis 6, § 10 Abs. 1 und 4, § 11 Abs. 1, 2, 6, 6a und 7, § 12 Abs. 2 und 3, § 13 Abs. 2, § 15 Abs. 1, § 16, § 17, § 18 Abs. 1, § 19 Abs. 6 bis 10, § 20 Abs. 6, § 21 Abs. 4, § 23 Abs. 1, 3, 5 und 6, § 24 Abs. 1 und 3 bis 5, § 25 Abs. 1 und 3, § 26 Abs. 1, 2 und 4 bis 8, § 27 Abs. 1, § 28, § 30 Abs. 3, § 31 Abs. 1, 3, 3a und 4, § 32 Abs. 1 und 2, § 32a Abs. 4, § 34 Abs. 1, § 36 Abs. 1 und 2, § 37 Abs. 1, 3 und 5, § 37a, § 38 Abs. 1, § 39 Abs. 1, 2 und 5, § 40 Abs. 1, § 41 Abs. 5 und § 43 Abs. 9 jeweils in der Fassung BGBl. I Nr. 81/2002 treten mit 1. Oktober 2002 in Kraft.
 (13) Das Inhaltsverzeichnis, §§ 4a bis 4c, § 22 Abs. 7, § 24 Abs. 3 sowie § 40 Abs. 8 in der Fassung BGBl. I Nr. 129/2002 treten mit 1. Jänner 2003 in Kraft. Verordnungen auf Grund der §§ 4a bis 4c in der Fassung BGBl. I Nr. 129/2002 können bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 129/2002 folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit 1. Jänner 2003 in Kraft treten.
 (14) Das Inhaltsverzeichnis, § 7 Abs. 3, 4, 6 und 7, § 16 Abs. 2 Z 4 lit. i, Z 5 lit. f, Abs. 8 Z 5 und Abs. 9 zweiter Halbsatz, § 24 Abs. 3, § 25 Abs. 3, § 26, § 30a und § 30b jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2005 treten mit 1. Juli 2005 in Kraft. Bestrafungen aufgrund von Delikten, die vor dem 1. Juli 2005 begangen wurden, aber nach dem 1. Juli 2005 rechtskräftig werden, sind im Rahmen des Vormerksystems nicht zu berücksichtigen.
+(15) Es treten in Kraft:
+- 1. § 30a Abs. 2 Z 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2005 mit 1. Jänner 2006;
+- 2. § 2 Abs. 2, § 4 Abs. 3, § 6 Abs. 2 und Abs. 4, § 7 Abs. 3 Z 15, § 11 Abs. 6b und 7, § 13 Abs. 1, 2 und 4 bis 8, § 14 Abs. 1, § 15 Abs. 1 dritter und vierter Satz und Abs. 2 und 4, § 16 Abs. 2 hinsichtlich des den Führerschein herstellenden Unternehmens, § 16a Z 9, § 16b Abs. 4 Z 3, § 18 Abs. 1a, § 20 Abs. 4 und § 21 Abs. 2, § 24 Abs. 1 und 3, § 30a Abs. 4, § 31 Abs. 4, § 32 Abs. 1, § 34 Abs. 1, § 36 Abs. 2, § 37 Abs. 3 und 6, § 39 Abs. 6, § 41 Abs. 8 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2005 mit 1. März 2006;
+- 3. § 4 Abs. 2, § 4c Abs. 1, § 5, § 7 Abs. 7 und 8, § 8 Abs. 1, § 10 Abs. 1 und 2, § 11 Abs. 6, § 13 Abs. 3, § 14 Abs. 5 und 7, § 15 Abs. 1 erster und zweiter Satz und Abs. 3, §§ 16 bis 17 soweit sie nicht am 1. März 2006 in Kraft getreten sind, § 19 Abs. 3, § 20 Abs. 6, § 21 Abs. 4, § 22 Abs. 5, § 23, § 30 Abs. 1 und 3, § 32 Abs. 2, § 33 Abs. 3, § 36 Abs. 1, 4 und 5, § 38 Abs. 1, § 39 Abs. 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2005 mit 1. Oktober 2006. Ab 1. Jänner 2006 dürfen die Behörden und anderen künftig am Verfahren Beteiligten im Rahmen des Testbetriebes die nach diesem Bundesgesetz in der Fassung BGBl. I Nr. 152/2005 vorgesehenen Verfahrensabläufe erproben. Parallel dazu sind die Verfahren auf die bisherige Art und Weise durchzuführen. Verordnungen aufgrund des § 11 Abs. 7 und § 13 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2005 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden, dürfen jedoch frühestens mit 1. März 2006 in Kraft treten. Die in § 36 Abs. 1 Z 1 lit. d genannten Ermächtigungen dürfen bereits vor dem 1. Oktober 2006 ausgesprochen werden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40063422","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
