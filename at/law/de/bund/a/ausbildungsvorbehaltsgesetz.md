@@ -55,6 +55,11 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 
 § 2d. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
 
+## § 2e
+<!-- {"label":"§ 2e","id":"NOR40071656","since":"2005-12-29","amended_by":"BGBl. I Nr. 155/2005"} -->
+
+§ 2e. § 1 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 tritt mit 1. Jänner 2006 in Kraft.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
 
