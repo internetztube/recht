@@ -248,6 +248,12 @@ Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 142/2004**
 § 21h. Die §§ 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
 
+## § 21i
+<!-- {"label":"§ 21i","id":"NOR40071660","since":"2005-12-29","amended_by":"BGBl. I Nr. 155/2005"} -->
+
+**Schlussbestimmung zu Art. 10 des Bundesgesetzes BGBl. I Nr. 155/2005**
+§ 21i. Die §§ 2 Abs. 2, 5 Z 1 und 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
