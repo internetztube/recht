@@ -2493,10 +2493,10 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (2) § 22 Abs. 5 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40071330","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 214","id":"NOR40071331","since":"2005-12-29","amended_by":"BGBl. I Nr. 155/2005"} -->
 
-**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 132/2005**
-§ 214. Die §§ 2 Abs. 1 Z 2 sowie 24b Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005 treten mit 1. Jänner 2006 in Kraft.
+**Schlussbestimmung zu Art. 9 des Bundesgesetzes BGBl. I Nr. 155/2005**
+§ 214. Die §§ 60 samt Überschrift, 69 Abs. 3 und 4 sowie 128 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
