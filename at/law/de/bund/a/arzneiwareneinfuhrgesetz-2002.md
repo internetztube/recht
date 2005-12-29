@@ -27,15 +27,15 @@ language_status: "official"
 (2) Abs. 1 gilt nicht für Waren, die als Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, einzustufen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40051415","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40071758","since":"2005-12-29","amended_by":"BGBl. I Nr. 153/2005"} -->
 
 **Einfuhrbewilligung und Meldung**
-§ 2. (1) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4 in das Bundesgebiet dosiert oder in Aufmachung für den Kleinverkauf, ist, soweit dieses Bundesgesetz nichts anderes bestimmt, nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt oder in den Fällen der Abs. 6 und Abs. 7 bis 11 eine Meldung an das Bundesministerium für soziale Sicherheit und Generationen erfolgt ist.
+§ 2. (1) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4 in das Bundesgebiet dosiert oder in Aufmachung für den Kleinverkauf, ist, soweit dieses Bundesgesetz nichts anderes bestimmt, nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt oder in den Fällen der Abs. 6 und Abs. 7 bis 11 eine Meldung an das Bundesamt für Sicherheit im Gesundheitswesen erfolgt ist.
 (2) Als Einfuhr ist der Import aus einem Staat außerhalb der Europäischen Union in das Bundesgebiet in Form der Überführung in den zollrechtlichen freien Verkehr, zur aktiven Veredelung, zum Umwandlungsverfahren oder zur vorübergehenden Verwendung im Sinne des Art. 4 der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. Nr. L 302 vom 19. Oktober 1992) sowie das Verbringen aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet mit Ausnahme der nachweislichen Durchfuhr zu verstehen. Das Gleiche gilt, wenn über die Waren entgegen den Zollvorschriften verfügt wird.
 (3) Eine Einfuhrbewilligung ist nur zu erteilen für
 - 1. Arzneiwaren, die zur Wiederausfuhr aus dem Bundesgebiet bestimmt sind,
 - 2. Arzneiwaren, die für wissenschaftliche Zwecke nicht zur Anwendung an Mensch oder Tier bestimmt sind, sowie
-- 3. Arzneiwaren, die zur Anwendung an Mensch oder Tier für medizinische, veterinärmedizinische oder wissenschaftliche Zwecke benötigt werden. Für gemäß dem Arzneimittelgesetz, BGBl. Nr. 185/1983, oder der Verordnung (EWG) Nr. 2309/93 des Rates vom 22. Juli 1993 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimittel und zur Schaffung einer Europäischen Agentur für die Beurteilung von Arzneimitteln (ABl. Nr. L 214 vom 24. August 1993) zulassungspflichtigen Arzneispezialitäten, die in Österreich nicht zugelassen sind, beziehungsweise für die keine Genehmigung gemäß der Verordnung (EWG) Nr. 2309/93 ausgesprochen wurde, ist in diesen Fällen die Einfuhrbewilligung nur zu erteilen, wenn sie
+- 3. Arzneiwaren, die zur Anwendung an Mensch oder Tier für medizinische, veterinärmedizinische oder wissenschaftliche Zwecke benötigt werden. Für gemäß dem Arzneimittelgesetz, BGBl. Nr. 185/1983, oder nach dem Zentralen Verfahren (§ 2 Abs. 20 Arzneimittelgesetz) zulassungspflichtige Arzneispezialitäten, die in Österreich nicht zugelassen sind, beziehungsweise für die keine Genehmigung gemäß der Verordnung (EWG) Nr. 2309/93 bzw. der Verordnung (EG) Nr. 726/2004 ausgesprochen wurde, ist in diesen Fällen die Einfuhrbewilligung nur zu erteilen, wenn sie
   - a) für klinische oder nichtklinische Prüfungen bestimmt sind oder
   - b) zur ärztlichen oder tierärztlichen Behandlung benötigt werden, weil der Behandlungserfolg mit einer in Österreich zugelassenen und verfügbaren Arzneispezialität voraussichtlich nicht erzielt werden kann.
 (4) Die Einfuhrbewilligung ist nur zu erteilen, wenn gegen die Einfuhr der betreffenden Arzneiwaren aus gesundheitlichen Gründen keine Bedenken bestehen.
@@ -43,18 +43,18 @@ language_status: "official"
 (6) Für die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4, die
 - 1. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes nach Österreich verbracht werden,
 - 2. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes zum Zwecke der Wiederausfuhr in der für den Zielstaat bestimmten Aufmachung nach Österreich verbracht werden, oder
-- 3. für die klinische oder nichtklinische Prüfung bestimmt sind und in einer Vertragspartei des Europäischen Wirtschaftsraumes hergestellt worden sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes nach Österreich verbracht werden,
-ist in den Fällen des Abs. 3 eine Einfuhrbewilligung nicht erforderlich. Über die getätigte Einfuhr hat binnen sechs Monaten eine Meldung an das Bundesministerium für Gesundheit und Frauen zu erfolgen. Die Meldung hat die Bezeichnung und Menge der einzuführenden Arzneispezialität, Angaben zur näheren Zweckbestimmung der jeweiligen Einfuhr sowie die für den Anwender bestimmte Gebrauchsanweisung zu enthalten. Im Fall der Z 2 sind der Zielstaat, im Falle der Z 3 die Prüfzentren, für die die jeweiligen Arzneispezialitäten bestimmt sind, zu benennen.
+- 3. für die klinische oder nichtklinische Prüfung bestimmt sind und in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz hergestellt worden sind und aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz nach Österreich verbracht werden,
+ist in den Fällen des Abs. 3 eine Einfuhrbewilligung nicht erforderlich. Über die getätigte Einfuhr hat binnen sechs Monaten eine Meldung an das Bundesamt für Sicherheit im Gesundheitswesen zu erfolgen. Die Meldung hat die Bezeichnung und Menge der einzuführenden Arzneispezialität, Angaben zur näheren Zweckbestimmung der jeweiligen Einfuhr sowie die für den Anwender bestimmte Gebrauchsanweisung zu enthalten. Im Fall der Z 2 sind der Zielstaat, im Falle der Z 3 die Prüfzentren, für die die jeweiligen Arzneispezialitäten bestimmt sind, zu benennen.
 (7) Die Einfuhr von Tierarzneispezialitäten durch hausapothekenführende Tierärzte für den Eigenverbrauch (einschließlich der Abgabe im Rahmen eines ständigen Betreuungsverhältnisses im Sinne des § 24 Abs. 3 des Tierärztegesetzes bzw. des § 7 des Tierarzneimittelkontrollgesetzes, BGBl. I Nr. 28/2002), bedarf
 - 1. bei Tierarzneispezialitäten im Sinne des Abs. 3 Z 3 lit. b aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum,
 - 2. bei Tierarzneispezialitäten, die in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind und im Bundesgebiet zugelassenen Tierarzneispezialitäten entsprechen, abweichend von den in § 20a Arzneimittelgesetz angeführten Bestimmungen
-lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Generationen.
+lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 (8) Eine Tierarzneispezialität entspricht einer bereits zugelassenen Tierarzneispezialität im Sinne des Abs. 7 Z 2, wenn sie
 - 1. insofern denselben Ursprung wie die bereits zugelassene Tierarzneispezialität hat, als sie von demselben Unternehmen oder einem verbundenen Unternehmen oder in Lizenz nach der selben Formel hergestellt wurde,
 - 2. die gleichen Wirkstoffe mit annähernd gleichem Wirkungsgrad und mit entsprechendem Mindestreinheitsgrad enthält, keine therapeutisch relevanten Abweichungen zu erwarten sind und
 - 3. ansonsten mit dieser in Beschaffenheit und Zusammensetzung - abgesehen von offensichtlich für die Gesundheit von Mensch und Tier oder für die Umwelt oder für die Landwirtschaft unbedenklichen Abweichungen - sowie Kennzeichnung - ausgenommen Handelsbezeichnung und Zulassungsinhaber - und Eignung der Verpackung übereinstimmt.
 (9) Die Meldung gemäß Abs. 7 hat im Fall der Z 1 unter sinngemäßer Anwendung des Abs. 5 zu erfolgen. Im Fall des Abs. 7 Z 2 hat die Meldung eine Erklärung zu enthalten, dass die Tierarzneispezialität, die in das Bundesgebiet verbracht und dort in Verkehr gebracht werden soll, einer bestimmten im Bundesgebiet zugelassenen Tierarzneimittelspezialität entspricht, die Chargennummer, sowie die beabsichtigte Kennzeichnung und Gebrauchsinformation, wenn eine Abgabe im Rahmen eines ständigen Betreuungsverhältnisses im Sinne des § 24 Abs. 3 des Tierärztegesetzes beziehungsweise des § 7 des Tierarzneimittelkontrollgesetzes erfolgt.
-(10) Die Meldung im Sinne des Abs. 7 hat mindestens zwei Wochen vor dem Verbringen in das Bundesgebiet zu erfolgen. Das Verbringen ist vom Bundesminister für soziale Sicherheit und Generationen zu untersagen, wenn die Voraussetzungen nicht erfüllt sind. Erfolgt innerhalb von zwei Wochen nach Einlangen der Meldung im Bundesministerium für soziale Sicherheit und Generationen keine Untersagung des In-Verkehr-Bringens durch Bescheid, so gilt das Verbringen der Tierarzneispezialität in das Bundesgebiet als bewilligt.
+(10) Die Meldung im Sinne des Abs. 7 hat mindestens zwei Wochen vor dem Verbringen in das Bundesgebiet zu erfolgen. Das Verbringen ist vom Bundesamt für Sicherheit im Gesundheitswesen zu untersagen, wenn die Voraussetzungen nicht erfüllt sind. Erfolgt innerhalb von zwei Wochen nach Einlangen der Meldung im Bundesministerium für soziale Sicherheit und Generationen keine Untersagung des In-Verkehr-Bringens durch Bescheid, so gilt das Verbringen der Tierarzneispezialität in das Bundesgebiet als bewilligt.
 (11) Die Bestimmungen betreffend Wartezeiten haben sich nach den Zulassungsbestimmungen betreffend die Wartezeit der in Österreich zugelassenen Tierarzneimittelspezialität zu richten.
 (12) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 7 ist - wenn diese im Inland unter Anführung medizinischer Indikationen in Verkehr gebracht werden sollen - nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt worden ist. Die Einfuhrbewilligung ist zu erteilen, wenn gegen die Gewinnung, die Lagerung, den Transport, die Indikationen, die Zusammensetzung und die therapeutischen Anwendungsformen aus gesundheitlicher Sicht keine Bedenken bestehen. Die Einfuhrbewilligung ist auf einen Zeitraum von fünf Jahren zu befristen.
 
@@ -157,6 +157,13 @@ Dabei ist jedenfalls zu belegen:
 
 § 9. Zur Sicherung des Verfalles oder zu Zwecken der Beweissicherung können Waren auch durch die Organe der Zollverwaltung beschlagnahmt werden. Diese Organe haben die Beschlagnahme der zur Strafverfolgung zuständigen Behörde ungesäumt anzuzeigen und die beschlagnahmten Waren dieser abzuliefern.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40071763","since":"2005-12-29"} -->
+
+**Verordnungsermächtigung für Krisensituationen**
+§ 9a. (1) Im Falle einer Katastrophe, Epidemie, Pandemie, terroristischen Bedrohung, kriegerischen Auseinandersetzung oder sonstigen Krisensituation hat der Bundesminister für Gesundheit und Frauen, wenn die notwendige Versorgung der Bevölkerung sonst ernstlich und erheblich gefährdet wäre, durch Verordnung Ausnahmen von den §§ 2, 3, 5, 6 und 7 dieses Bundesgesetzes zu treffen, soweit und solange dies auf Grund der besonderen Situation erforderlich ist und der Schutz des Lebens und der Gesundheit von Mensch und Tier gewahrt bleibt.
+(2) Eine Verordnung gemäß Abs. 1 gilt höchstens für sechs Monate.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40027435","since":"2002-01-16"} -->
 
@@ -169,13 +176,14 @@ Dabei ist jedenfalls zu belegen:
 § 11. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40068985","since":"2005-09-15","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40071764","since":"2005-12-29"} -->
 
 § 12. (1) § 1 Abs. 1 Z 7, § 2 Abs. 12, § 4 Abs. 2, § 5 Abs. 6 dieses Bundesgesetzes treten mit dem Außer-Kraft-Treten des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Arzneiwareneinfuhrgesetz, BGBl. Nr. 179/1970, zuletzt geändert durch BGBl. I Nr. 98/2001, außer Kraft.
 (3) Zum Zeitpunkt des In-Kraft-Tretens der im Abs. 1 angeführten Bestimmungen anhängige Verfahren auf Erteilung einer Einfuhrbewilligung gemäß § 22 des Bundesgesetzes über natürliche Heilvorkommen und Kurorte sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
 (4) § 2 Abs. 1, Abs. 3 Z 3, Abs. 6, Abs. 7 und Abs. 10, § 4 Abs. 1, § 5 Abs. 1 Z 3a, § 6 Abs. 2 Schlusssatz, § 6 Abs. 3 Schlusssatz, § 6 Abs. 4 und § 7 Abs. 1, Abs. 2 erster Satz, Abs. 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 treten mit 1. Jänner 2006 in Kraft.
 (5) Bereits anhängige Verfahren nach den in Abs. 4 angeführten Bestimmungen sind nach der bis zum Ablauf des 31. Dezember 2005 in Geltung gestandenen Rechtslage fortzuführen.
+(4) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2005 tritt mit 2. Jänner 2006 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40027438","since":"2002-01-16"} -->
