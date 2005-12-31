@@ -727,7 +727,7 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 (6) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40054442","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 49","id":"NOR40071736","since":"2005-12-31","amended_by":"BGBl. I Nr. 159/2005"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -735,6 +735,7 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 (3) Mit Wirkung vom 1. Jänner 2002 erhält § 20a die Bezeichnung „§ 20“ und § 29b die Bezeichnung „§ 29“.
 (4) § 32 Abs. 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (5) § 36 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft. Auf Verfahren, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2004 beim Bundeskommunikationssenat anhängig gemacht wurden, sind die Bestimmungen des § 36 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 anzuwenden.
+(6) §§ 3, 9a, 14 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2005 treten am 1. Jänner 2006 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
