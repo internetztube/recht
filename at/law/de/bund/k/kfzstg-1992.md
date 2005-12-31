@@ -26,9 +26,9 @@ language_status: "official"
 (2) Anhänger mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen gelten als Kraftfahrzeuge im Sinne dieses Gesetzes. Für Anhänger, deren Anzahl die der ziehenden steuerpflichtigen Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen desselben Steuerschuldners übersteigt und die, bezogen auf die gesamte Anzahl der Anhänger des Steuerschuldners, die niedrigere Bemessungsgrundlage aufweisen, ist die Steuer nicht zu erheben. Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind aus dieser Berechnung auszuscheiden; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40013796","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40072282","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-Steuerbefreiungen
+**Steuerbefreiungen**
 § 2. (1) Von der Steuer sind befreit:
 - 1. Kraftfahrzeuge, die für den Bund oder eine andere Gebietskörperschaft zugelassen und zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes, der Zollwache oder der Justizwache bestimmt sind, sowie Heeresfahrzeuge;
 - 2. Kraftfahrzeuge, die ausschließlich oder vorwiegend für die Feuerwehr, für den Rettungsdienst oder als Krankenwagen bestimmt sind;
@@ -55,7 +55,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 - 13. Anhänger, die für die Beförderung von Schienenfahrzeugen auf der Straße eingerichtet sind und ausschließlich dafür verwendet werden;
 - 14. in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen in dem Kalendermonat, in welchem diese ausschließlich im Vor- und Nachlaufverkehr zum kombinierten Verkehr Straße/Schiene für die Zustellung und Abholung von Containern von mindestens 20 Fuß Länge, von auswechselbaren Aufbauten oder von bahnbeförderten Anhängern verwendet werden. Ein Vor- oder Nachlaufverkehr liegt nur dann vor, wenn von der Be- oder Entladestelle der nächstgelegene technisch geeignete inländische Ver- oder Entladebahnhof benützt wird.
 (2) Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt. In die Berechnung sind auch Kraftfahrzeuge, die der motorbezogenen Versicherungssteuer (§ 6 Abs. 3 VersStG 1953) unterliegen, einzubeziehen. Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen. Wird für eines der unter Wechselkennzeichen zugelassenen Kraftfahrzeuge motorbezogene Versicherungssteuer entrichtet, so ist diese, soweit sie auf den Steuerberechnungszeitraum (§ 6 Abs. 3) entfällt, auf die Kraftfahrzeugsteuer anzurechnen.
-(3) 1. Wird ein in einem inländischen Zulassungsverfahren zugelassenes Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen leer oder beladen im Huckepackverkehr im Inland mit der Eisenbahn befördert, so ermäßigt sich die Steuer für dieses Fahrzeug auf Antrag für jede Bahnbeförderung um 15% der monatlich für dieses Fahrzeug zu entrichtenden Steuer, höchstens jedoch um den Betrag, der für das Fahrzeug im Kalenderjahr an Steuer zu entrichten ist.
+(3) 1. Wird ein in einem inländischen Zulassungsverfahren zugelassenes Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen leer oder beladen im Huckepackverkehr im Inland mit der Eisenbahn befördert, so ermäßigt sich die Steuer für dieses Fahrzeug auf Antrag für jede Bahnbeförderung um 15% der monatlich für dieses Fahrzeug zu entrichtenden Steuer, höchstens jedoch um den Betrag, der für das Fahrzeug im Kalenderjahr an Steuer zu entrichten ist. Kann für das mit der Bahn beförderte Kraftfahrzeug die Ermäßigung nicht in Anspruch genommen werden, weil dieses Fahrzeug gemäß Abs. 1 Z 14 steuerbefreit ist, ermäßigt sich die Steuer auf Antrag für jede Bahnbeförderung dieses Fahrzeuges um 15% der monatlich für ein anderes Kraftfahrzeug desselben Steuerschuldners zu entrichtenden Steuer, soweit dessen höchstes zulässiges Gesamtgewicht jenes des mit der Bahn beförderten Fahrzeuges nicht übersteigt, höchstens jedoch um den Betrag, der für das mit der Bahn beförderte Fahrzeug im Kalenderjahr an Steuer zu entrichten ist.
 2. Der Nachweis, daß die Voraussetzungen für die Ermäßigung der Steuer erfüllt sind, ist für jedes Fahrzeug durch fortlaufend geführte Aufzeichnungen über die Bahnbeförderung und die vom Eisenbahnunternehmen darüber ausgestellte Rechnung zu erbringen.
 
 ## § 3
@@ -175,14 +175,15 @@ ab 1. Jänner 2001 ................................. 13 Euro.
 (4) Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 2 Abs. 1 Z 12, wenn die Bescheinigung dem Finanzamt überreicht wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40007757","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40072284","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-Inkrafttreten und Vollziehung
+**Inkrafttreten und Vollziehung**
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
 - 2. Die §§ 1 Abs. 2; 2 Abs. 1 Z 7, 8 und 13; 2 Abs. 3; 5 Abs. 1 Z 3; 5 Abs. 2; 6 Abs. 5 und 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 629/1994 sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1994 anzuwenden.
 - 3. § 2 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. Nr. 21/1995 ist auf die Besteuerung von Kraftfahrzeugen anzuwenden, für die der Zulassungsschein und die Kennzeichentafeln am 1. Jänner 1995 hinterlegt sind oder nach dem 1. Jänner 1995 hinterlegt werden.
 - 4. Die §§ 1 Abs. 1 Z 1; 1 Abs. 1 Z 3; 2 Abs. 2 und 5 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1996 anzuwenden.
 - 5. § 2 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf die Besteuerung von Kraftfahrzeugen anzuwenden, für die der Zulassungsschein und die Kennzeichentafeln nach dem 31. Mai 2000 hinterlegt werden.
+- 6. § 2 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist auf die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 2005 anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
