@@ -40,10 +40,10 @@ language_status: "official"
 § 4. Der die Planung und den Bau des Hochleistungsstreckenteiles Innsbruck-Staatsgrenze am Brenner oder von Teilen desselben umfassende Teilbetrieb Brenner Basistunnel der Brenner Eisenbahn GmbH ist mit allen seinen Aktiven und Passiven einschließlich der Mitgliedschaftsrechte an der „Brenner Basistunnel EWIV“ an die BBT AG im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften (Spaltung zur Aufnahme) zu übertragen. Hiezu ist ein Spaltungs- und Übernahmevertrag aufzustellen und abzuschließen, wobei der Spaltungsstichtag mit dem 31. Dezember 2003 festzulegen und die Spaltung bis spätestens am 30. September 2004 zur Eintragung in das Firmenbuch anzumelden ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40054181","since":"2004-07-28"} -->
+<!-- {"label":"§ 5","id":"NOR40071757","since":"2005-12-31","amended_by":"BGBl. I Nr. 163/2005"} -->
 
-**Beteiligung des Landes Tirol**
-§ 5. Der Bundesminister für Verkehr, Innovation und Technologie wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, dem Land Tirol 50 vH der Aktien an der BBT AG zu veräußern.
+**Beteiligung des Landes Tirol und der ÖBB-Infrastruktur Bau AG**
+§ 5. Der Bundesminister für Verkehr, Innovation und Technologie wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, dem Land Tirol 50 vH der Aktien an der BBT AG und der ÖBB-Infrastruktur Bau AG Anteile des Bundes an der Galleria die Base del Brennero - Brenner Basistunnel BBT SE zu veräußern.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40071759","since":"2005-01-01","amended_by":"BGBl. I Nr. 163/2005"} -->
@@ -79,7 +79,8 @@ language_status: "official"
 § 10. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich § 2 Abs. 2, § 5 und § 6 Abs. 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 8 der Bundesminister für Finanzen, im Übrigen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40054187","since":"2004-07-28"} -->
+<!-- {"label":"§ 11","id":"NOR40071762","since":"2005-12-31","amended_by":"BGBl. I Nr. 163/2005"} -->
 
 **In-Kraft-Treten**
-§ 11. § 6 dieses Bundesgesetzes tritt mit 1. Jänner 2005 in Kraft.
+§ 11. (1) § 6 dieses Bundesgesetzes tritt mit 1. Jänner 2005 in Kraft.
+(2) § 6 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2005 treten mit 1. Jänner 2005 in Kraft.
