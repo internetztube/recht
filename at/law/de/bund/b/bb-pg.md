@@ -993,7 +993,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40067095","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 62","id":"NOR40072895","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1024,6 +1024,7 @@ der Vollpension nicht überschreiten.
 - 2. § 60 Abs. 6 bis 9 mit 1. Jänner 2004,
 - 3. § 4, § 37 Abs. 3 und § 47 Abs. 2 lit. a sowie die Aufhebung des § 37a samt Überschrift mit 1. Jänner 2005,
 - 4. § 18 Abs. 1a, 2 und 4 bis 5 und Abschnitt V mit § 38 samt Überschrift sowie die Aufhebung der §§ 39 bis 41 samt Überschriften mit 1. Juli 2005.
+(13) § 66 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
@@ -1081,7 +1082,7 @@ der Vollpension nicht überschreiten.
 (6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40115921","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40115922","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Anwendung des APG**
 § 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des Abschnitts 3 APG eingerichtet und geführt.
