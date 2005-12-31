@@ -886,6 +886,18 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (9) Art. IV (§ 6 GOG) ist auf bereits vor dem 31. Dezember 2002 übernommene Waffen mit der Maßgabe anzuwenden, dass die sechsmonatige Ausfolgefrist erst mit 1. Jänner 2003 beginnt.
 (Anm: Abs. 10 betrifft andere Rechtsvorschrift)
 
+## Art. 13 § 14
+<!-- {"label":"Art. 13 § 14","id":"NOR40072341","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 89c, RGBl. Nr. 217/1896)**
+§ 14. § 89c Abs. 3 GOG (Art. IV) ist auf gerichtliche Erledigungen nach Maßgabe der personellen und technischen Möglichkeiten anzuwenden.
+
+## Art. 13 § 16
+<!-- {"label":"Art. 13 § 16","id":"NOR40072342","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu den §§ 91b und 91d, RGBl. Nr. 217/1896)**
+§ 16. §§ 91b Abs. 1 und 91d Abs. 1 GOG (Art. IV) sind nach Maßgabe der personellen und technischen Möglichkeiten anzuwenden.
+
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160069","since":"1991-01-01"} -->
 
