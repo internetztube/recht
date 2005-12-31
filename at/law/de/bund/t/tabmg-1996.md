@@ -345,7 +345,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Bei einer Auswahl nach kaufmännischen Grundsätzen ist insbesondere auf die Erfordernisse der Nahversorgung, die Ausbildung und berufliche Erfahrung der Bewerber und die Eignung der Geschäftslokale Bedacht zu nehmen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12054769","since":"1996-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40072384","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Ansprüche der Angehörigen von Tabaktrafikanten**
 § 31. (1) Hat der Inhaber eines Tabakfachgeschäftes den Bestellungsvertrag gekündigt, weil er nach den für ihn geltenden Sozialversicherungsvorschriften die Voraussetzungen für einen Pensionsanspruch aus dem Versicherungsfall des Alters erfüllt oder infolge Krankheit oder Behinderung zur Führung seines Tabakfachgeschäftes unfähig geworden ist, oder ist der Inhaber eines Tabakfachgeschäftes verstorben, so ist für das frei gewordene Tabakfachgeschäft ein sich darum bewerbender Angehöriger des bisherigen Inhabers zum Tabaktrafikanten zu bestellen, wenn die in den Abs. 3 bis 10 angeführten Voraussetzungen vorliegen und kein Ausschließungsgrund nach § 27 vorliegt.
@@ -359,7 +359,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 - 3. wenn auf Grund der Ertragslage des Tabakfachgeschäftes die Anstellung eines vollbeschäftigten Angestellten wirtschaftlich nicht vertretbar war; dies gilt jedoch nur hinsichtlich des Erfordernisses der Erwerbstätigkeit in Vollbeschäftigung, oder,
 - 4. wenn im Falle des Ablebens des Trafikanten besonders berücksichtigungswürdige Umstände für eine Verleihung an einen in der Tabaktrafik bereits erwerbstätig gewesenen Angehörigen vorliegen.
 (7) Von den Voraussetzungen des Abs. 5 kann mit Zustimmung der Besetzungskommission abgesehen werden, wenn die Nichtverleihung der Tabaktrafik für den Angehörigen eine besondere soziale Härte wäre.
-(8) Zeiten der Erwerbstätigkeit gemäß Abs. 3 gelten nur dann, wenn die Aufnahme und allfällige Beendigung der Erwerbstätigkeit der Monopolverwaltung GmbH jeweils unverzüglich schriftlich angezeigt wurde.
+(8) Zeiten der Erwerbstätigkeit gemäß Abs. 3 gelten nur dann, wenn die Aufnahme und allfällige Beendigung der Erwerbstätigkeit der Monopolverwaltung GmbH jeweils unverzüglich schriftlich angezeigt wurde. Diese Anzeige hat gemeinsam mit der Anmeldung (Änderungsmeldung bzw. Abmeldung) zur Sozialversicherung (§§ 33 ff. des Allgemeinen Sozialversicherungsgesetzes) im Wege der Sozialversicherungsträger und des Hauptverbandes der österreichischen Sozialversicherungsträger zu erfolgen. Der Hauptverband hat hiefür in den von ihm festzulegenden Datensätzen (§ 31 Abs. 4 Z 6, § 41 des Allgemeinen Sozialversicherungsgesetzes) Vorsorge zu treffen und die bei ihm einlangenden Meldungen unverzüglich elektronisch an die Monopolverwaltung zu übermitteln.
 (9) Für die Auswahl unter mehreren anspruchsberechtigten Angehörigen ist das Maß der Bedürftigkeit entscheidend. Bei gleicher Bedürftigkeit ist der Ehegatte vor anderen Angehörigen zu berücksichtigen.
 (10) Der Angehörige muß sich um das frei gewordene Tabakfachgeschäft binnen einem Monat nach dem Erlöschen des Bestellungsvertrages des bisherigen Tabaktrafikanten bei der Monopolverwaltung GmbH beworben haben. Die Tage des Postlaufes werden in diese Frist nicht eingerechnet.
 
