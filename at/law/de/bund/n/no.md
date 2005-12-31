@@ -1944,6 +1944,78 @@ Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
 **(Anm.: aus BGBl. I Nr. 76/2002, zu § 188, RGBl. Nr. 75/1871)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
 
+## Art. 13 § 4
+<!-- {"label":"Art. 13 § 4","id":"NOR40072237","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu den §§ 3 und 54, RGBl. Nr. 75/1871)**
+§ 4. §§ 3 lit. d und 54 Abs. 1 NO (Art. I) sind auf Erklärungen anzuwenden, die der Verpflichtete nach dem 31. Dezember 2005 abgibt.
+
+## Art. 13 § 5
+<!-- {"label":"Art. 13 § 5","id":"NOR40072238","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 6, RGBl. Nr. 75/1871)**
+§ 5. Zeiten nach § 6 Abs. 3 Z 2 NO in der Fassung des Art. I Z 4 dieses Bundesgesetzes sind auf Antrag des Notariatskandidaten auch dann anzurechnen, wenn sie vor dem In-Kraft-Treten dieser Bestimmung verbracht worden sind.
+
+## Art. 13 § 6
+<!-- {"label":"Art. 13 § 6","id":"NOR40072239","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 19, RGBl. Nr. 75/1871)**
+§ 6. § 19 Abs. 1 lit. a NO (Art. I) ist auf Resignationsanzeigen anzuwenden, die der Notar nach dem 31. Dezember 2005 abgibt.
+
+## Art. 13 § 7
+<!-- {"label":"Art. 13 § 7","id":"NOR40072240","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 19, RGBl. Nr. 75/1871)**
+§ 7. § 19 Abs. 1 lit. d und g NO (Art. I) ist in Ansehung von rechtskräftigen Entscheidungen anzuwenden, deren Entscheidungsdatum nach dem 31. Dezember 2005 liegt.
+
+## Art. 13 § 8
+<!-- {"label":"Art. 13 § 8","id":"NOR40072241","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 19, RGBl. Nr. 75/1871)**
+§ 8. § 19 Abs. 2 NO (Art. I) ist in Ansehung jener Erlöschensgründe anzuwenden, die sich nach § 19 Abs. 1 lit. a und d NO in der Fassung dieses Bundesgesetzes bestimmen. Gleiches gilt, wenn der Notar das 70. Lebensjahr nach dem 31. Dezember 2005 vollendet.
+
+## Art. 13 § 10
+<!-- {"label":"Art. 13 § 10","id":"NOR40072243","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 44, RGBl. Nr. 75/1871)**
+§ 10. § 44 Abs. 2 und 3 NO (Art. I) ist auf Notariatsurkunden anzuwenden, die nach dem 31. Dezember 2005 errichtet werden.
+
+## Art. 13 § 11
+<!-- {"label":"Art. 13 § 11","id":"NOR40072244","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 65, RGBl. Nr. 75/1871)**
+§ 11. § 65 Abs. 3 NO (Art. I) ist auf Notariatsakte anzuwenden, die nach dem 31. Dezember 2005 errichtet werden.
+
+## Art. 13 § 15
+<!-- {"label":"Art. 13 § 15","id":"NOR40073979","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 140e, RGBl. Nr. 75/1871)**
+§ 15. Auf alle Urkunden, die am 31. Dezember 2006 bereits im Urkundenarchiv des österreichischen Notariats (§ 140e NO) gespeichert sind, sind die bisher geltenden Bestimmungen weiter anzuwenden, es sei denn, sie werden den Anforderungen des § 91c GOG entsprechend in das dort vorgesehene Archiv eingestellt.
+
+## Art. 13 § 18
+<!-- {"label":"Art. 13 § 18","id":"NOR40072245","since":"2005-12-31"} -->
+
+**(Anm.: Zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23,**
+**25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67,**
+**68, 69, 69a, 70, 76, 77, 78, 79, 80, 81, 82, 83, 86, 87, 88, 89,**
+**90, 92, 93, 94, 96, 97, 99, 101, 102, 103, 104, 107, 110, 111,**
+**112, 113, 116, 119, 122, 123, 133, 134, 135, 137, 140a, 140b,**
+**140e, 141b, 141e, 141i, 146, 151, 154, 160, 178, 180 und 183,**
+**RGBl. Nr. 75/1871)**
+§ 18. Ein Notar, der vor dem 1. Jänner 2007 Urkunden, die einer Eintragung im Grundbuch oder Firmenbuch dienen sollen und die dem Notar in Papierform in Urschrift vorliegen, in das Urkundenarchiv des österreichischen Notariats zum Zweck der Vorlage im elektronischen Rechtsverkehr einspeichert, ist hiebei als Gerichtskommissär tätig und bestätigt mit seiner elektronischen Signatur die Vollständigkeit und Richtigkeit der Übertragung der Urschrift der Papierurkunde in die elektronische Form. Zur Vorlage der Originalurkunde im Grundbuchs- oder Firmenbuchverfahren ist es diesfalls ausreichend, dem Gericht einen Link auf die gespeicherte Urkunde zu übermitteln, der im Wege des elektronischen Rechtsverkehrs einen Zugriff auf die gespeicherte Urkunde ermöglicht.
+
+## Art. 13 § 19
+<!-- {"label":"Art. 13 § 19","id":"NOR40072246","since":"2005-12-31"} -->
+
+**(Anm.: Zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23,**
+**25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67,**
+**68, 69, 69a, 70, 76, 77, 78, 79, 80, 81, 82, 83, 86, 87, 88, 89,**
+**90, 92, 93, 94, 96, 97, 99, 101, 102, 103, 104, 107, 110, 111,**
+**112, 113, 116, 119, 122, 123, 133, 134, 135, 137, 140a, 140b,**
+**140e, 141b, 141e, 141i, 146, 151, 154, 160, 178, 180 und 183,**
+**RGBl. Nr. 75/1871)**
+§ 19. Liegt kein Grund für die Neuanschaffung oder Änderung des Amtssiegels vor, so können die bis zum 31. Dezember 2005 in Verwendung stehenden Amtssiegel nach der Notariatsordnung auch nach dem 31. Dezember 2005 weiterverwendet werden.
+
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40046867","since":"2005-01-01"} -->
 
