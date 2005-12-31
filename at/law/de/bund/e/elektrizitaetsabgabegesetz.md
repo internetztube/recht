@@ -23,12 +23,13 @@ language_status: "official"
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12057920","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40072286","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Steuerbefreiungen**
 § 2. Von der Abgabe sind befreit:
 - 1. Elektrizitätserzeuger, die die elektrische Energie für den Eigenbedarf erzeugen, wenn die Erzeugung pro Jahr nicht größer als 5 000 kWh ist,
 - 2. elektrische Energie, soweit sie für die Erzeugung und Fortleitung von elektrischer Energie, von Erdgas oder von Mineralöl verwendet wird.
+- 3. elektrische Energie, soweit sie für nichtenergetische Zwecke verwendet wird. Die Befreiung erfolgt im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet. Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes anzuwenden, wobei die Vergütung auch monatlich erfolgen kann.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40043789","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
