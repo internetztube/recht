@@ -874,11 +874,12 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 (2) Der Offenlegung dienen insbesondere die Abgabenerklärungen, Anmeldungen, Anzeigen, Abrechnungen und sonstige Anbringen des Abgabepflichtigen, welche die Grundlage für abgabenrechtliche Feststellungen, für die Festsetzung der Abgaben, für die Freistellung von diesen oder für Begünstigungen bilden oder die Berechnungsgrundlagen der nach einer Selbstberechnung des Abgabepflichtigen zu entrichtenden Abgaben bekanntgeben.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40047408","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 120","id":"NOR40072305","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **2. Anzeigepflicht.**
 §120. (1) Die Abgabepflichtigen haben ihrem zuständigen Finanzamt (§§55, 56 oder 58) alle Umstände anzuzeigen, die hinsichtlich einer Abgabe vom Einkommen, Vermögen, Ertrag oder Umsatz die persönliche Abgabepflicht begründen ändern oder beendigen. Sie haben dem Finanzamt auch den Wegfall von Voraussetzungen für die Befreiung von einer Abgabe vom Einkommen, Vermögen oder Ertrag anzuzeigen.
 (2) Wer einen land- und forstwirtschaftlichen Betrieb, einen gewerblichen Betrieb (eine Betriebsstätte) oder eine sonstige selbständige Erwerbstätigkeit begründet oder aufgibt, hat dies dem für die Erhebung der Abgaben vom Umsatz zuständigen Finanzamt anzuzeigen.
+(3) Weiters ist die Beseitigung einer im vorläufigen Bescheid genannten Ungewissheit (§200 Abs.1) und ein Eintritt eines im Bescheid angeführten, in Betracht kommenden rückwirkenden Ereignisses (§295a) dem für die Erhebung der betreffenden Abgabe zuständigen Finanzamt anzuzeigen.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12043894","since":"1962-01-01"} -->
@@ -1440,14 +1441,15 @@ C. Steuermeßbeträge.
 (4) Die Abs. 1 und 2 gelten sinngemäß für Bescheide, mit denen festgestellt wird, daß eine Veranlagung unterbleibt, oder die aussprechen, daß eine Abgabe nicht festgesetzt wird.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40032002","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 201","id":"NOR40072306","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 §201. (1) Ordnen die Abgabenvorschriften die Selbstberechnung einer Abgabe durch den Abgabepflichtigen an oder gestatten sie dies, so kann nach Maßgabe des Abs.2 und muss nach Maßgabe des Abs.3 auf Antrag des Abgabepflichtigen oder von Amts wegen eine erstmalige Festsetzung der Abgabe mit Abgabenbescheid erfolgen, wenn der Abgabepflichtige, obwohl er dazu verpflichtet ist, keinen selbst berechneten Betrag der Abgabenbehörde bekannt gibt oder wenn sich die bekanntgegebene Selbstberechnung als nicht richtig erweist.
 (2) Die Festsetzung kann erfolgen,
 - 1. von Amts wegen innerhalb eines Jahres ab Bekanntgabe des selbstberechneten Betrages,
 - 2. wenn der Antrag auf Festsetzung spätestens ein Jahr ab Bekanntgabe des selbstberechneten Betrages eingebracht ist,
-- 3. wenn kein selbst berechneter Betrag bekannt gegeben wird oder wenn bei sinngemäßer Anwendung des §303 Abs.4 die Voraussetzungen für eine Wiederaufnahme des Verfahrens von Amts wegen vorliegen würden, oder
-- 4. wenn sich die Selbstberechnung wegen Widerspruches mit zwischenstaatlichen abgabenrechtlichen Vereinbarungen oder mit Gemeinschaftsrecht der Europäischen Union als nicht richtig erweist.
+- 3. wenn kein selbstberechneter Betrag bekannt gegeben wird oder wenn bei sinngemäßer Anwendung des §303 Abs.4 die Voraussetzungen für eine Wiederaufnahme des Verfahrens von Amts wegen vorliegen würden,
+- 4. wenn sich die Selbstberechnung wegen Widerspruches mit zwischenstaatlichen abgabenrechtlichen Vereinbarungen oder mit Gemeinschaftsrecht der Europäischen Union als nicht richtig erweist, oder
+- 5. wenn bei sinngemäßer Anwendung des §293b oder des §295a die Voraussetzungen für eine Abänderung vorliegen würden.
 (3) Die Festsetzung hat zu erfolgen,
 - 1. wenn der Antrag auf Festsetzung binnen einer Frist von einem Monat ab Bekanntgabe des selbst berechneten Betrages eingebracht ist, oder
 - 2. wenn bei sinngemäßer Anwendung der §§303 bis 304 die Voraussetzungen für eine Wiederaufnahme des Verfahrens auf Antrag der Partei vorliegen würden.
@@ -1502,14 +1504,14 @@ C. Steuermeßbeträge.
 (4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben verjährt in fünf Jahren.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40047423","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 208","id":"NOR40072307","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§208. (1) Die Verjährung beginnt
-- a) in den Fällen des §207 Abs.2 mit dem Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist, soweit nicht im Abs.2 ein anderer Zeitpunkt bestimmt wird;
-- b) in den Fällen des §207 Abs.3 mit dem Ablauf des Jahres, in dem die Voraussetzung für die Verhängung der genannten Strafen oder für die Anforderung der Kostenersätze entstanden ist;
-- c) in den Fällen des §207 Abs.4 mit dem Ablauf des Jahres, in dem die rückzufordernden Beihilfen, Erstattungen, Vergütungen oder Abgeltungen geleistet wurden;
-- d) in den Fällen des §200 mit dem Ablauf des Jahres, in dem die Ungewißheit beseitigt wurde;
-- e) in den Fällen des §295a mit dem Ablauf des Jahres, in dem das Ereignis eingetreten ist.
+§ 208. (1) Die Verjährung beginnt
+- a) in den Fällen des § 207 Abs. 2 mit dem Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist, soweit nicht im Abs. 2 ein anderer Zeitpunkt bestimmt wird;
+- b) in den Fällen des § 207 Abs. 3 mit dem Ablauf des Jahres, in dem die Voraussetzung für die Verhängung der genannten Strafen oder für die Anforderung der Kostenersätze entstanden ist;
+- c) in den Fällen des § 207 Abs. 4 mit dem Ablauf des Jahres, in dem die rückzufordernden Beihilfen, Erstattungen, Vergütungen oder Abgeltungen geleistet wurden;
+- d) in den Fällen des § 200 mit dem Ablauf des Jahres, in dem die Ungewißheit beseitigt wurde;
+- e) in den Fällen des Eintritts eines rückwirkenden Ereignisses im Sinn des § 295a mit Ablauf des Jahres, in dem das Ereignis eingetreten ist.
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
@@ -1770,11 +1772,11 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (3) Wird die Abschreibung einer Abgabe widerrufen (§ 294), so lebt der Abgabenanspruch wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von einem Monat zu setzen.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40047426","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 236","id":"NOR40072308","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§236. (1) Fällige Abgabenschuldigkeiten können auf Antrag des Abgabepflichtigen ganz oder zum Teil durch Abschreibung nachgesehen werden, wenn ihre Einhebung nach der Lage des Falles unbillig wäre.
-(2) Abs.1 findet auf bereits entrichtete Abgabenschuldigkeiten sinngemäß Anwendung. Ein solcher Antrag ist nur innerhalb von fünf Jahren nach Ablauf des Jahres, in dem die Abgabe entrichtet wurde, zulässig.
-(3) Die Bestimmungen des §235 Abs.2 und 3 gelten auch für die Nachsicht von Abgabenschuldigkeiten.
+§ 236. (1) Fällige Abgabenschuldigkeiten können auf Antrag des Abgabepflichtigen ganz oder zum Teil durch Abschreibung nachgesehen werden, wenn ihre Einhebung nach der Lage des Falles unbillig wäre.
+(2) Abs. 1 findet auf bereits entrichtete Abgabenschuldigkeiten sinngemäß Anwendung.
+(3) Die Bestimmungen des § 235 Abs. 2 und 3 gelten auch für die Nachsicht von Abgabenschuldigkeiten.
 
 ## § 237
 <!-- {"label":"§ 237","id":"NOR40013981","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -2300,13 +2302,13 @@ eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 (3) Durch die Aufhebung des die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor seiner Wiederaufnahme befunden hat.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40047432","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 308","id":"NOR40073274","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **3. Wiedereinsetzung in den vorigen Stand.**
 § 308. (1) Gegen die Versäumung einer Frist (§§ 108 bis 110) ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 124/2003)
 (3) Der Antrag auf Wiedereinsetzung muß binnen einer Frist von drei Monaten nach Aufhören des Hindernisses bei der Abgabenbehörde, bei der die Frist wahrzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Vorlageantrages (§ 276 Abs. 2) bei der Abgabenbehörde erster oder zweiter Instanz eingebracht werden. Spätestens gleichzeitig mit dem Wiedereinsetzungsantrag hat der Antragsteller die versäumte Handlung nachzuholen.
-(4) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag (Abs. 2) unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung zuständig ist.
+(4) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, kann der Antrag unter gleichzeitiger Nachholung der versäumten Handlung auch bei der Abgabenbehörde erster Instanz eingebracht werden, die im Zeitpunkt der Antragstellung zur Abgabenerhebung zuständig ist.
 (5) (Anm.: aufgehoben durch BGBl. Nr. 680/1994)
 
 ## § 309
