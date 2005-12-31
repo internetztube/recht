@@ -977,7 +977,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40061724","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 93","id":"NOR40072838","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 8. ABSCHNITT
 Inkrafttreten
@@ -993,6 +993,7 @@ Inkrafttreten
 (8) § 28 und § 92b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (9) § 49 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 tritt am 1. Jänner 2004 in Kraft.
 (10) § 18 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. Jänner 2005 in Kraft und sind auf Dienstverhinderungen anzuwenden, die nach dem 31. Dezember 2004 eingetreten sind. § 6 Abs. 4 und 5, § 18 Abs. 2, § 23 Abs. 1a, § 28 Abs. 1 Z 1, § 29 samt Überschrift, § 36a Abs. 2, § 45 Abs. 1, § 48 Abs. 1, 5 und 6 bis 8, § 50 Abs. 3 und 4, § 51 Abs. 1, § 52 Abs. 5 und § 94 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten am 1. Jänner 2005 in Kraft. § 54 samt Überschrift tritt mit Ablauf des 31. Dezember 2004 außer Kraft, ausgenommen für das vor dem 1. Jänner 2005 begonnene Urlaubsjahr. § 55 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. Jänner 2005 in Kraft und gilt ab dem Urlaubsjahr, das nach dem 31. Dezember 2004 beginnt. Auf das vor dem 1. Jänner 2005 begonnene Urlaubsjahr ist § 55 samt Überschrift in der bis zum Ablauf des 31. Dezember 2004 geltenden Fassung weiterhin anwendbar. Mit Ablauf des 31. Dezember 2004 treten § 58 samt Überschrift und § 59 in der bis dahin geltenden Fassung außer Kraft.
+(11) § 48 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40061725","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
