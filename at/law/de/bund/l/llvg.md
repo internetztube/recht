@@ -46,18 +46,19 @@ language_status: "official"
 § 4. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40066816","since":"2005-08-11","amended_by":"BGBl. I Nr. 83/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40072858","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-§5. (1) Dieses Bundesgesetz tritt am 1.September 1969 in Kraft.
+§ 5. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
-(3) In der Fassung des Bundesgesetzes BGBl.I Nr.61/1997 treten in Kraft:
-- 1. §6 Abs.2 erster Satz mit 15.Februar 1997,
-- 2. §1 Abs.2 mit 1.September 1997.
-(4) §6 in der Fassung des Bundesgesetzes BGBl.I Nr.94/2000 tritt mit 1.April 2000 in Kraft.
-(5) §1 Abs.1 lit.a und Abs.2 lit.a in der Fassung des Bundesgesetzes BGBl.I Nr.87/2002 tritt mit 1.Jänner 2002 in Kraft.
-(6) §1 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2002 tritt mit 1.Juli 2002 in Kraft.
-(7) §1 Abs.2 lit.a in der Fassung des Bundesgesetzes BGBl.I Nr.176/2004 tritt mit 1.September 2004 in Kraft.
-(8) §1 Abs.1 lit.c und §1 Abs.2 lit.h in der Fassung des Bundesgesetzes BGBl.I Nr.83/2005 treten mit 1.September 2005 in Kraft.
+(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 6 Abs. 2 erster Satz mit 15. Februar 1997,
+- 2. § 1 Abs. 2 mit 1. September 1997.
+(4) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
+(5) § 1 Abs. 1 lit. a und Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 tritt mit 1. Jänner 2002 in Kraft.
+(6) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
+(7) § 1 Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. September 2004 in Kraft.
+(8) § 1 Abs. 1 lit. c und § 1 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2005 treten mit 1. September 2005 in Kraft.
+(9) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. September 2006 in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40035430","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
