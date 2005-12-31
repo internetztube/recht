@@ -614,7 +614,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen anrechenbaren Dienstzeit an der gesamten anrechenbaren Dienstzeit nach § 7 weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40115938","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40115939","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Anwendung des APG**
 §20. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für jeden Bundestheaterbediensteten ein Pensionskonto unter Anwendung des Abschnitts 3 APG eingerichtet und geführt.
@@ -654,7 +654,7 @@ Kontomitteilung
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40066970","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40072891","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -725,6 +725,7 @@ Kontomitteilung
 - 1. § 5b Abs. 7 und 8 und § 18a Abs. 1 Z 4 mit 1. Jänner 2002,
 - 2. § 5a Abs. 3 und § 18g Abs. 7 mit 1. Jänner 2005,
 - 3. § 9 samt Überschrift mit 1. Juli 2005.
+(28) § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
