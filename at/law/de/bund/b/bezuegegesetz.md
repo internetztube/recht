@@ -728,7 +728,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 11,7 Prozentpunkte.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40058643","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40072899","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -780,6 +780,7 @@ ABSCHNITT III
 (20) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten in Kraft:
 - 1. § 49h Abs. 3 und Art. VIIIb mit § 49q samt Überschriften mit 1. Dezember 2004,
 - 2. § 12 Abs. 3 bis 5, § 23g Abs. 3 und 5, § 26 Abs. 4, § 27 Abs. 3, § 27a, § 37 Abs. 4, § 39 Abs. 3, § 44c Abs. 4, § 44d Abs. 3, § 49g Abs. 7 und Artikel VIIIa samt Überschriften mit 1. Jänner 2005.
+(21) § 49l Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -971,12 +972,12 @@ Parallelrechnung
 weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist im Fall der Z 1 nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Artikels, im Fall der Z 2 nach dem APG zu bemessen.
 
 ## Art. 8a § 49m
-<!-- {"label":"Art. 8a § 49m","id":"NOR40058648","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 8a § 49m","id":"NOR40072901","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Anwendung des APG
-§ 49m. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für unter diesen Artikel fallende oberste Organe ein Pensionskonto unter Anwendung des Abschnittes 3 APG eingerichtet und geführt.
+**Anwendung des APG**
+§ 49m. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für unter diesen Artikel fallende oberste Organe ein Pensionskonto unter Anwendung des APG eingerichtet und geführt.
 (2) Die Einrichtung und Führung des Pensionskontos für die Zeit ab 1. Jänner 2005 obliegt den für die Vollziehung dieses Bundesgesetzes nach § 50 oder § 51 zuständigen Stellen.
-(3) Abschnitt 3 des APG ist mit der Maßgabe anzuwenden, dass an die Stelle der Beitragsgrundlagensumme die Bemessungsgrundlage für den Pensionsbeitrag (§ 12 Abs. 2 bzw. § 23g Abs. 2) bis zur monatlichen Höchstbeitragsgrundlage nach § 45 ASVG tritt.
+(3) Abschnitt 3 des APG ist mit der Maßgabe anzuwenden, dass an die Stelle der Beitragsgrundlagensumme die Bemessungsgrundlage für den Pensionsbeitrag bis zur monatlichen Höchstbeitragsgrundlage nach § 45 ASVG tritt.
 
 ## Art. 8a § 49n
 <!-- {"label":"Art. 8a § 49n","id":"NOR40058649","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
