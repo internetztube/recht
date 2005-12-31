@@ -115,7 +115,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40120949","since":"2004-05-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40120948","since":"2005-12-31","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
@@ -637,15 +637,15 @@ Wohnkostenzuschuss
 (2) Dem Beamten, der bis zum Bezug oder bis zur Erlangung einer Wohnung am ausländischen Dienstort eine vorübergehende Unterkunft benützen muss, gebührt auf die hierfür unbedingt notwendige Dauer ein Wohnkostenzuschuss zu den entstandenen Kosten für die angemessene Unterbringung des Beamten und seiner Familienangehörigen, für die er Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40060316","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 21d","id":"NOR40072497","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Zuschüsse für Familienangehörige
-§ 21d. Dem Beamten gebührt
-- 1. ein Ausbildungskostenzuschuss für jedes Kind, für das er Anspruch auf Kinderzuschlag gemäß § 21a Z 8 hat, zu den Kosten für die Schul- oder Berufsausbildung am ausländischen Dienst- und Wohnort bis zur Volljährigkeit des Kindes oder, wenn die Reifeprüfung oder ein gleichwertiges Diplom erst danach erlangt wird, bis zu diesem Zeitpunkt,
-- 2. ein Kinderzuschuss für jedes im § 21a Z 8 angeführte Kind des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, wenn es bisher ständig im Haushalt des Beamten gelebt hat, jedoch nach der Versetzung des Beamten aus Gründen der Erziehung, der Schul- oder Berufsausbildung oder anderen gleich bedeutenden Gründen (ausgenommen der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes) im Inland bleibt oder vom ausländischen Dienst- und Wohnort des Beamten ins Inland zurückkehrt,
-- 3. ein Ehegattenzuschuss, wenn der Beamte mit seinem Ehegatten bisher ständig einen gemeinsamen Haushalt geführt hat, der Ehegatte jedoch im Interesse eines Kindes aus den in Z 2 genannten Gründen nach der Versetzung des Beamten im Inland bleibt oder vom ausländischen Dienst- und Wohnort des Beamten ins Inland zurückkehrt, und
-- 4. ein Zuschuss zur Vorbeugung vor Tropenkrankheiten für Familienangehörige, für die der Beamte Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat, wenn am ausländischen Dienst- und Wohnort die besondere Gefahr einer parasitären oder tropischen Erkrankung besteht.
-Der Anspruch für einen Familienangehörigen auf einen Zuschuss nach Z 2 und 3 ist ausgeschlossen, solange der Beamte für diesen Familienangehörigen Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
+§21d. Dem Beamten gebührt
+- 1. ein Ausbildungskostenzuschuss für jedes Kind, für das er Anspruch auf Kinderzuschlag gemäß §21a Z8 hat, zu den Kosten für die Schul- oder Berufsausbildung am ausländischen Dienst- und Wohnort bis zur Volljährigkeit des Kindes oder, wenn die Reife- und Diplomprüfung bzw. Reifeprüfung oder ein gleichwertiges Diplom erst danach erlangt wird, bis zu diesem Zeitpunkt,
+- 2. ein Kinderzuschuss für jedes im §21a Z8 angeführte Kind des Beamten, für das er gemäß §4 Anspruch auf Kinderzulage hat, wenn es bisher ständig im Haushalt des Beamten gelebt hat, jedoch nach der Versetzung des Beamten aus Gründen der Erziehung, der Schul- oder Berufsausbildung oder anderen gleich bedeutenden Gründen (ausgenommen der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes) im Inland bleibt oder vom ausländischen Dienst- und Wohnort des Beamten ins Inland zurückkehrt,
+- 3. ein Ehegattenzuschuss, wenn der Beamte mit seinem Ehegatten bisher ständig einen gemeinsamen Haushalt geführt hat, der Ehegatte jedoch im Interesse eines Kindes aus den in Z2 genannten Gründen nach der Versetzung des Beamten im Inland bleibt oder vom ausländischen Dienst- und Wohnort des Beamten ins Inland zurückkehrt, und
+- 4. ein Zuschuss zur Vorbeugung vor Tropenkrankheiten für Familienangehörige, für die der Beamte Anspruch auf einen Zuschlag gemäß §21a Z7 oder 8 hat, wenn am ausländischen Dienst- und Wohnort die besondere Gefahr einer parasitären oder tropischen Erkrankung besteht.
+Der Anspruch für einen Familienangehörigen auf einen Zuschuss nach Z2 und 3 ist ausgeschlossen, solange der Beamte für diesen Familienangehörigen Anspruch auf einen Zuschlag gemäß §21a Z7 oder 8 hat.
 
 ## § 21e
 <!-- {"label":"§ 21e","id":"NOR40060317","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
@@ -702,7 +702,7 @@ Besondere Auszahlungsbestimmungen
 - 2. die Auslandsverwendungszulage und die Kaufkraftausgleichszulage bis zu drei Monate im Voraus. Ein solcher Vorgriff ist längstens binnen einem Jahr durch Abzug von den gebührenden Bezügen hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40066721","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40072504","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -763,7 +763,7 @@ die der besoldungsrechtlichen Stellung des Beamten entsprechen, sowie aus
 - 2. der Beamte eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12f Abs. 1, 2 und 4 ergibt.
 (3a) Für Zeiträume, in denen der Beamte eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 78d Abs. 1 Z 2 BDG 1979 in Anspruch nimmt, umfasst die Bemessungsgrundlage die in Abs. 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12e Abs. 1 ergibt.
-(4) Für Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 8 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, gemäß § 44 Abs. 7 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder gemäß § 44 Abs. 7 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 8 Abs. 9 des Bundeslehrer-Lehrverpflichtungsgesetzes, aus § 44 Abs. 8 des Landeslehrer-Dienstrechtsgesetzes 1984 oder aus § 44 Abs. 8 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ergibt.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 165/2005)
 (5) Für die Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, gemäß § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984 oder gemäß § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12f Abs. 3 ergibt.
 (6) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte eine Dienstfreistellung für Gemeindemandatare nach § 78a BDG 1979 unter anteiliger Kürzung seiner Bezüge nach § 12e Abs. 1 in Anspruch genommen hat, hat der Beamte einen Pensionsbeitrag auch von den entfallenden Bezügen zu leisten. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 12e Abs. 2 zu bemessen, die dem Ausmaß der Dienstfreistellung entsprechen und von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte.
 (6a) Der Beamte, der die Außerdienststellung nach § 78b BDG 1979 in Anspruch genommen hat, hat Pensionsbeiträge auch von den durch die Außerdienststellung entfallenden Bezügen zu entrichten.
@@ -1825,7 +1825,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40060343","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 59","id":"NOR40072602","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 212,7 Euro.
@@ -1858,7 +1858,7 @@ verwendet werden,
 gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt haben. Die Dienstzulage beträgt 350% der im § 58 Abs. 6 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (9) Erziehern der Verwendungsgruppe L 2b 1, die
   - 1. a) eine Befähigungsprüfung für Sozialpädagogik oder
-  - b) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Erzieher
+  - b) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Erzieher
 aufweisen und
 - 2. als
   - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
@@ -1870,7 +1870,7 @@ gebührt, sofern nicht Abs. 8 anzuwenden ist, für die Dauer dieser Verwendung e
 - 2. als Sondererzieher mit Befähigungsprüfung für Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher verwendet werden,
 gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage im Ausmaß von 400% der im § 58 Abs. 6 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (11) Kindergärtnerinnen der Verwendungsgruppe L 2a 1, die
-  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder
+  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
   - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte)
 aufweisen,
   - 2. a) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder
@@ -1883,7 +1883,7 @@ verwendet werden,
 - 5. eine vierjährige einschlägige Berufspraxis, davon eine zweijährige Praxis an Sonderkindergärten, zurückgelegt haben,
 gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage. Die Dienstzulage beträgt 400% der im § 58 Abs. 6 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wobei an die Stelle der Gehaltsstufen 1 bis 5 die Gehaltsstufen 1 bis 4, an die Stelle der Gehaltsstufen 6 bis 11 die Gehaltsstufen 5 bis 10 und an die Stelle der Gehaltsstufe 12 die Gehaltsstufe 11 treten. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (12) Erziehern der Verwendungsgruppe L 2a 1, die
-  - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reifeprüfung an einer höheren Schule oder
+  - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
   - b) eine Reife- und Befähigungsprüfung für Erzieher
 aufweisen,
 - 2. eine Befähigungsprüfung für Sondererzieher abgelegt haben,
@@ -2806,11 +2806,11 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 - 4. § 82 Abs. 7.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40042867","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 83a","id":"NOR40072635","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Besondere Bestimmungen für Beamte des Exekutivdienstes mit
-langer Exekutivdienstzeit
-§ 83a. (1) Für Beamte des Exekutivdienstes, die wegen dauernder Dienstunfähigkeit in den Ruhestand versetzt worden sind, beträgt das Ausmaß der Kürzung der Ruhegenussbemessungsgrundlage und der Bemessungsgrundlage der Vergleichsruhegenusszulage nach § 93 Abs. 12 des Pensionsgesetzes 1965 für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Tages liegt, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung nach § 15 BDG 1979, allenfalls in Verbindung mit § 236c Abs. 1 BDG 1979, bewirken können hätte oder nach § 13 Abs. 1 BDG 1979 in der ab 1. Jänner 2017 geltenden Fassung in den Ruhestand übergetreten wäre, höchstens jedoch für 36 Monate, abweichend von § 5 Abs. 2 des Pensionsgesetzes 1965 0,196 Prozentpunkte, wenn der Beamte eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 180 Monaten aufweist. Dieser Wert verringert sich für jeweils weitere zwölf Monate tatsächlich im Exekutivdienst zurückgelegter Dienstzeit um 0,0042 Prozentpunkte, darf jedoch 0,112 nicht unterschreiten.
+**Besondere Bestimmungen für Beamte des Exekutivdienstes mit**
+**langer Exekutivdienstzeit**
+§ 83a. (1) Für Beamte des Exekutivdienstes, die wegen dauernder Dienstunfähigkeit in den Ruhestand versetzt worden sind, beträgt das Ausmaß der Kürzung der Ruhegenussbemessungsgrundlage und der Bemessungsgrundlage der Vergleichsruhegenusszulage nach § 93 Abs. 12 des Pensionsgesetzes 1965 für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Tages liegt, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung nach § 15 BDG 1979, allenfalls in Verbindung mit § 236c Abs. 1 BDG 1979, bewirken können hätte oder nach § 13 Abs. 1 BDG 1979 in der ab 31. Dezember 2016 geltenden Fassung in den Ruhestand übergetreten wäre, höchstens jedoch für 36 Monate, abweichend von § 5 Abs. 2 des Pensionsgesetzes 1965 0,196 Prozentpunkte, wenn der Beamte eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 180 Monaten aufweist. Dieser Wert verringert sich für jeweils weitere zwölf Monate tatsächlich im Exekutivdienst zurückgelegter Dienstzeit um 0,0042 Prozentpunkte, darf jedoch 0,112 nicht unterschreiten.
 (2) Weist der Beamte des Exekutivdienstes, der eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 15 Jahren aufweist und dessen Versetzung in den Ruhestand innerhalb eines Zeitraums von 36 Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte, zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine für die Bemessung der Jubiläumszuwendung maßgebende Dienstzeit von mindestens 35, aber weniger als 40 Jahren auf, so kann ihm gemäß § 20c, aber abweichend vom § 20c Abs. 3, eine Jubiläumszuwendung im Ausmaß von 200 vH des Monatsbezuges im Zeitpunkt des Ausscheidens aus dem Dienststand gewährt werden. Dieses Ausmaß erhöht sich
 - 1. auf 250 vH, wenn die Versetzung in den Ruhestand innerhalb eines Zeitraums von 24 Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte, und
 - 2. auf 300 vH, wenn die Versetzung in den Ruhestand innerhalb eines Zeitraums von zwölf Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte.
@@ -3611,14 +3611,14 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 (15) (Anm.: Tritt mit 31.8.2010 in Kraft.)
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR40060395","since":"2004-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 113a","id":"NOR40072676","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Vorrückungsstichtag und europäische Integration
 § 113a. (1) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten
 - 1. gemäß § 12 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat, oder
 - 2. gemäß § 12 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001, oder
 - 3. gemäß § 12 Abs. 2f Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003, oder
-- 4. gemäß § 12 Abs. 2f Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004
+- 4. gemäß § 12 Abs. 2f Z 1
 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, und die nun auf Grund des jeweils angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern.
 (2) Antragsberechtigt sind weiters
 - 1. bei Zutreffen der Voraussetzungen auch ehemalige Beamte und
@@ -3627,7 +3627,7 @@ Zuständig ist in beiden Fällen jene Dienstbehörde, die zuletzt für die Beamt
 (3) Rechtswirksam sind Anträge
 - 1. gemäß Abs. 1 Z 1, wenn sie vor Ablauf des 31. Juli 2003,
 - 2. gemäß Abs. 1 Z 2, wenn sie vor Ablauf des 31. Juli 2002,
-- 3. gemäß Abs. 1 Z 3 oder Z 4, wenn sie vor Ablauf des 31. Dezember 2005
+- 3. gemäß Abs. 1 Z 3 oder Z 4, wenn sie vor Ablauf des 31. Dezember 2006
 gestellt werden.
 (4) Eine Verbesserung des Vorrückungsstichtages wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
 - 1. in den Fällen des Abs. 1 Z 1 mit 1. Jänner 1994,
@@ -5566,7 +5566,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40066737","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 175","id":"NOR40072704","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5844,8 +5844,17 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 (49) In der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten in Kraft:
 - 1. § 21g Abs. 11 und § 22 Abs. 1 mit 1. Jänner 2005,
 - 2. § 8 Abs. 3, § 12f Abs. 1 Z 2, § 15a Abs. 1 Z 2, § 20c Abs. 6, § 22 Abs. 3 Z 2, § 26 Abs. 3 Z 4, § 40b Abs. 5 Z 2, § 40c Abs. 4 Z 2 und 3, § 53b Abs. 4 Z 2 und 3, § 61 Abs. 12, § 83 Abs. 2 Z 2, § 112 Abs. 4 Z 2 und 3 und § 113h samt Überschrift mit 1. Juli 2005,
-- 3. § 20b Abs. 10 und § 22a samt Überschrift mit 1. Jänner 2006. Der Wirksamkeitsbeginn der Einbeziehung der Beamten in die Pensionskassenvorsorge ist im Kollektivvertrag nach § 22a zu vereinbaren.
+- 3. § 22a samt Überschrift mit 1. Jänner 2006. Der Wirksamkeitsbeginn der Einbeziehung der Beamten in die Pensionskassenvorsorge ist im Kollektivvertrag nach § 22a zu vereinbaren;
+- 4. § 20b Abs. 10 mit 1. Jänner 2007.
 (50) § 113h samt Überschrift tritt mit Ablauf des 30. Juni 2012 außer Kraft.
+(51) In der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten in Kraft:
+- 1. § 113h Abs. 1 und 5 mit 1. Juli 2005,
+- 2. § 62 samt Überschrift in der Fassung des Artikels 2 Z 13 sowie der Entfall des § 62a mit 1. Oktober 2005,
+- 3. § 132a mit 1. Dezember 2005,
+- 4. § 22 Abs. 9a, § 22a Abs. 5, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2 in der Fassung des Artikels 2 Z 8c, § 59a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2 in der Fassung des Artikels 2 Z 13a, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 1, 3 und 4 mit 1. Jänner 2006,
+- 5. § 59a Abs. 4 Z 4 mit 1. September 2006,
+- 6. § 12 Abs. 2 Z 8, § 12a Abs. 2 Z 3, § 55 Abs. 1, § 57 Abs. 2, § 59 Abs. 2, 3 und 4 in der Fassung des Artikels 2 Z 9 und Z 10, § 59d, § 61 Abs. 8, § 61a Abs. 2, § 61b Abs. 1 Z 1 bis 3, § 62 Abs. 1 und 2 in der Fassung des Artikels 2 Z 3, § 63 Abs. 1, § 63a, § 63b Abs. 1 und 5, § 114 Abs. 2 Z 4, § 116b samt Überschrift und § 116c samt Überschrift sowie der Entfall der §§ 58 Abs. 3 und 59e mit 1. Oktober 2007.
+(52) § 30 Abs. 4a, § 74 Abs. 4a und § 91 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft und mit Ablauf des 31. Dezember 2007 außer Kraft. Erklärungen für das Kalenderjahr 2006 können bis zum 31. März 2006 abgegeben werden.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
