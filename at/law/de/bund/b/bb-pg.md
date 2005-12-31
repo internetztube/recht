@@ -1085,7 +1085,7 @@ der Vollpension nicht überschreiten.
 <!-- {"label":"§ 67","id":"NOR40115922","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Anwendung des APG**
-§ 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des Abschnitts 3 APG eingerichtet und geführt.
+§ 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des APG eingerichtet und geführt.
 (2) Die Einrichtung und Führung der Pensionskonten obliegt der ÖBB Dienstleistungs GmbH.
 (3) Die Abschnitte 3 und 4 des APG sind mit folgenden Maßgaben anzuwenden:
 - 1. § 11 Z 1 APG ist mit der Maßgabe anzuwenden, dass anstelle der dort genannten Beitragsgrundlagensumme die Bemessungsgrundlage für den Pensionsbeitrag bis zur monatlichen Höchstbeitragsgrundlage nach § 45 ASVG zu erfassen ist. Die Zuordnung einer Bemessungsgrundlage zu einem Kalendermonat richtet sich danach, für welchen Zeitraum die ihr zugrunde liegende Geldleistung gebührt.
