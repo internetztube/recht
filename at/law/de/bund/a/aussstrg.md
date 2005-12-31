@@ -1745,6 +1745,12 @@ In-Kraft-Treten
 
 § 207. Die Bestimmungen über die freiwillige Feilbietung (§§ 191 bis 198) sind nur dann anzuwenden, wenn der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 bei Gericht eingelangt ist. Auf alle vorher anhängig gewordenen Verfahren über die freiwillige Schätzung oder die freiwillige Feilbietung sind die bisher in Geltung gestandenen Vorschriften weiter anzuwenden.
 
+## § 207b
+<!-- {"label":"§ 207b","id":"NOR40072372","since":"2005-12-31","amended_by":"BGBl. I Nr. 164/2005"} -->
+
+Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 164/2005
+§ 207b. §§ 187, 188, 189 und 190 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2005 treten mit 1. Jänner 2008 in Kraft und sind auf Beglaubigungen anzuwenden, die nach dem 1. Jänner 2008 erfolgen.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
